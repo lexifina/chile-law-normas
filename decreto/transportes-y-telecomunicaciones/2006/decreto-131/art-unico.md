@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar del 11 de marzo de 2006 a don Pablo Bello Arellano, RUN 13.039.655-0, en el cargo de Subsecretario de Telecomunicaciones, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
