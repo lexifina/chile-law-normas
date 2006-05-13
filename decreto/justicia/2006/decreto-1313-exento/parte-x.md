@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos de la Bomba Israel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de octubre de 2005 y 16 de febrero de 2006, ambas otorgadas en la Notaría Pública de Santiago, de doña Olimpia Schneider Moenne-Loccoz.
