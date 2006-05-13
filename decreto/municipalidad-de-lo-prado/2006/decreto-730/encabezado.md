@@ -1,0 +1,5 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "SERVICIO DE VIGILANCIA PRIVADA PARA RECINTOS MUNICIPALES"
+Lo Prado, 5 de mayo de 2006.- La alcaldía decretó hoy:
+Núm. 730.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Servicio de Vigilancia Privada para Recintos Municipales"; el Manual sobre Funciones y Procedimientos de Resguardo Municipal y de los Guardias de Seguridad"; el Memorándum Nº315-06 de la Dirección de Administración y Finanzas; el Memorándum Nº78 de fecha 2 de mayo de 2006 de Director de Secplac a través del cual remite Bases de la Propuesta antes citada para revisión y visación correspondiente; el Memorándum Nº159 de fecha 4 de mayo de 2006 de la Dirección de Asesoría Jurídica mediante el cual informa que las Bases de que se trata se encuentran ajustadas a derecho y solicita se dicte el respectivo decreto que las apruebe; el visto bueno anotado por la Sra. Alcaldesa (S) al margen de este último documento; y
+Teniendo presente: Las facultades que me confiere la Ley Nº18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
