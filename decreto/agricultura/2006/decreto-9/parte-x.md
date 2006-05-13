@@ -1,0 +1,6 @@
+1.- Acéptase, a contar del 17 de marzo de 2006, la renuncia voluntaria presentada por don Octavio Sotomayor Echenique al cargo de Director Nacional de la Oficina de Estudios y Políticas Agrarias.
+2.- Nómbrase, a contar del 17 de marzo de 2006, Director Nacional de la Oficina de Estudios y Políticas Agrarias, grado 1C de la Escala Unica de Remuneraciones, en calidad de titular, a don Reinaldo Ruiz Valdés.
+3.- El señor Ruiz asumirá sus funciones a partir del 17 de marzo del mismo año, sin esperar la total tramitación de este decreto.
+4.- Declárase que el señor Ruiz deberá rendir una fianza equivalente a dos años del sueldo que le corresponda.
+5.- Déjase constancia que el señor Reinaldo Ruiz Valdés, mientras desempeñe el cargo como Director Nacional de la Oficina de Estudios y Políticas Agrarias, conservará la propiedad como titular del cargo de Profesor Asociado, jornada completa, decreto universitario Nº 430, de 2005, de la Universidad de Talca, de conformidad a la letra e) del artículo 87 del DFL 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley 18.834.
+6.- La persona designada percibirá las remuneraciones que señala la ley con cargo al presupuesto vigente de la Oficina de Estudios y Políticas Agrarias, subtítulo 21, ítem 01, asignación 001.
