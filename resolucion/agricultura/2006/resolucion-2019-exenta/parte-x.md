@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 877, de 17 de febrero de 2006, que crea el Programa de Bioseguridad para Recintos Feriales, en el sentido de:
+Sustitúyase el punto Nº 2 por el siguiente: "Los Recintos Feriales deberán adoptar las medidas y exigencias que establecen la resolución exenta Nº 4.887 y las modificaciones aprobadas por la presente resolución, dentro del plazo de seis meses contados desde la entrada en vigencia de la misma".
