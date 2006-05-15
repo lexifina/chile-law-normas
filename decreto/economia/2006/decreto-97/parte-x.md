@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 11 de marzo de 2006, presentada por don Gerardo Francisco Vergara Cañumir (RUT Nº 10.982.436-4), al cargo de Secretario Regional Ministerial de Economía de la III Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Vergara Cañumir no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
