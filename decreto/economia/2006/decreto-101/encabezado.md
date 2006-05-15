@@ -1,0 +1,3 @@
+NOMBRA VICEPRESIDENTE EJECUTIVO DEL COMITE DE INVERSIONES EXTRANJERAS
+Núm. 101.- Santiago, 29 de marzo de 2006.- Visto: Lo dispuesto en el artículo 32 Nº 10, de la Constitución Política de la República de Chile; en los artículos 4º, 7 y 16, del Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, y en el artículo 15 bis del decreto ley Nº 600, de 1974, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 253, de 1993, del Ministerio de Economía, Fomento y Reconstrucción,
+Decreto:

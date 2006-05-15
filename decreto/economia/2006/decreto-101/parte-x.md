@@ -1,0 +1,1 @@
+Nómbrase, como titular, a contar del 27 de marzo de 2006, a don Carlos Eduardo Mena Keymer, Rol Unico Tributario Nº 5.892.298-6, en el cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
