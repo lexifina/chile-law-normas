@@ -84,5 +84,37 @@ officinalis Flores y
 hojas Cualquier Sin declaraciones
 adicionales
 desecadas origen
+Higo (Ficus
+carica) Frutos desecados Irán El envío deberá
+venir fumigado
+contra Trogoderma
+granarium (Col.:
+Dermestidae)
+Dátiles
+(Phoenix
+dactylifera)
+Frutos desecados Irán El envío deberá
+venir fumigado
+contra Trogoderma
+granarium (Col.:
+Dermestidae)
+Pistacho
+(Pistacia
+vera) Frutos desecados Irán El envío deberá
+venir fumigado
+contra Trogoderma
+granarium (Col.:
+Dermestidae)
 3. La partida debe venir libre de suelo, semillas y en envases nuevos de primer uso.
 4. Las cortezas de las diferentes especies deberán venir libres de daño de insectos.
+5. Se aceptará como tratamiento de fumigación contra Trogoderma granarium (Coleoptera: Dermestidae), el siguiente:
+Producto: Bromuro de Metilo (presión atmosférica normal)
+Dosis (gr/m3) Tiempo de Temperatura del
+Exposición (horas) Producto (°C)
+40 12 32 o más
+56 12 26,5 - 31,5
+72 12 21,0 - 26,0
+96 12 15,5 - 20,5
+120 12 10,0 - 15,0
+144 12 4,5 - 9,5
+El tratamiento requerido deberá estar detallado en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
