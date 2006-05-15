@@ -1,1 +1,1 @@
-Artículo transitorio: Se faculta al Secretario Ejecutivo para elaborar un reglamento especial para el funcionamiento de las Comisiones Regionales de Riego, el que será sometido a la aprobación del Consejo dentro de los noventa días siguientes a la publicación en el Diario Oficial, de la resolución que ratifique el presente acuerdo.
+Artículo transitorio: DEROGADO
