@@ -1,0 +1,1 @@
+Artículo transitorio.- Los planes y programas de estudio a que se refiere el artículo 5°, que pasa a ser artículo 7°, contenido en el número 6) del artículo 1° de la presente ley, deberán estar en ejecución en el mes de marzo de 2007.".
