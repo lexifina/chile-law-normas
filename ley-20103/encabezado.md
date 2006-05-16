@@ -1,0 +1,4 @@
+LEY NUM. 20.103
+FACULTA PARA REGULARIZAR CONSTRUCCIONES EN INMUEBLES EN LOS QUE FUNCIONEN JARDINES INFANTILES EN EL PLAZO QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
