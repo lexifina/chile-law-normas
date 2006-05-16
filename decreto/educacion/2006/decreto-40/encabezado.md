@@ -1,0 +1,9 @@
+FIJA A CONTAR DEL 1º DE FEBRERO DE 2006, VALORES INCREMENTO SUBVENCIONES DEL ARTICULO 9º Y DE LOS INCISOS 4º Y 5º ARTICULO 12 DEL DFL Nº 2, DE 1998
+Núm. 40.- Santiago, 31 de enero de 2006.- Considerando:
+Que, la ley Nº 19.933 incrementó los montos de la subvención que se entrega a los establecimientos educacionales, de acuerdo al artículo 9º e incisos 4º y 5º del artículo 12 del D.F.L. Nº 2, de 1998, de Educación;
+Que, la citada ley en sus artículos 7º y 8º dispone que los valores de incremento de dicha subvención, expresados en USE que regirán a contar del 1º de febrero de 2006, se formalizarán por decreto supremo del Ministerio de Educación dictado en el mes de enero de 2006;
+Que, el artículo 32 de la ley Nº 20.079 reemplazó en la letra c) del inciso primero del artículo 10 de la ley Nº19.933 las cantidades allí expresadas;
+Que, de conformidad con lo dispuesto en el artículo 1º de la ley Nº 20.079, que otorga un reajuste de remuneraciones a los trabajadores del sector público ascendente al 5%, a contar del 1º de diciembre de 2005, los valores mínimos de las horas cronológicas establecidas en el inciso cuarto del artículo 5º transitorio del D.F.L. Nº 1, de 1996, del Ministerio de Educación, fueron reajustados en el mismo porcentaje en que se reajustó el valor de la USE a contar de la fecha antes indicada;
+Que, en virtud de lo anteriormente señalado el incremento de subvenciones del artículo 9º y de los incisos cuarto y quinto del artículo 12 del D.F.L. Nº 2, de 1998, del Ministerio de Educación para el año 2006, corresponde a 0 (cero), y
+Visto: Lo dispuesto en las leyes Nºs. 18.956, 19.933 y 20.079, los decretos con fuerza de ley Nºs 1 y 2, de 1996 y 1998, del Ministerio de Educación, respectivamente, y en los artículos 32, Nº 6 y 35 de la Constitución Política de la República de Chile,
+Decreto:
