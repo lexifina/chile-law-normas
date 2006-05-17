@@ -1,0 +1,1 @@
+Artículo transitorio.- Las causas actualmente tramitadas en otros tribunales, y que a partir de la publicación de la presente ley deban ser conocidas por los jueces de Pichilemu y Temuco, continuarán tramitándose en los tribunales en que originalmente estaban siendo incoadas, hasta su total terminación.".
