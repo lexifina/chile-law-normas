@@ -1,0 +1,3 @@
+"Artículo único.- Sustitúyese el inciso segundo del
+artículo 124 de la Ley General de Pesca y Acuicultura contenida en el decreto supremo N° 430, de 1992, del Ministerio de Economía, Fomento y Reconstrucción, por el siguiente:
+"Si la infracción se cometiere o tuviere principio de ejecución en aguas interiores marinas, el mar territorial, en la zona económica exclusiva, o en el mar presencial o en la alta mar en el caso de letra h) del artículo 110, será competente el juez civil de las ciudades de Arica, Iquique, Tocopilla, Antofagasta, Chañaral, Caldera, Coquimbo, Valparaíso, San Antonio, Pichilemu, Constitución, Talcahuano, Temuco, Valdivia, Puerto Montt, Castro, Puerto Aysén, Punta Arenas o el de Isla de Pascua.".
