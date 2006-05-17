@@ -1,0 +1,2 @@
+Agréguese el siguiente párrafo, al artículo Nº 13 Punto b.
+1) Los Kioscos reemplazados por nuevas estructuras y los próximos proyectos de intervención Municipal en el Mobiliario Urbano, deberán contar con un basurero fijo metálico con diseño elaborado por la Dirección de Aseo y Ornato, siendo responsabilidad del permisionario la mantención del mismo, recoger la basura que genera directa o indirectamente y retiro en bolsas si no hubiese servicio de recolección y barrido diario.
