@@ -1,11 +1,14 @@
-1.- Reemplácense en el D.S. (M) Nº 371, de 1993, modificado por los D.S. (M) Nº 221, de 1996 y Nº 507, de 2002, las cartas SHOA Nºs 709 (1ª Ed. 1951) y 710 (4ª Ed. 1953) y planos específicos que se indican, por las cartas SHOA, Nºs 7210, 7340, 7350, 7370, 7390, en las A.A.A. de: Bahía Hueihue; Bahía Manao; Canal Llancahue; Canal Cholgo; Estero Comau; Canal Dalcahue a Canal Yal; Isla Mechuque a Isla Chaulinec, y sectores aledaños.
+1.- Reemplácense en el D.S. (M) Nº 371, de 1993, modificado por los D.S. (M) Nº 221, de 1996 y Nº 507, de 2002, las cartas SHOA Nºs 709 (1ª Ed.
+1951) y 710 (4ª Ed. 1953) y planos específicos que se indican, por las cartas SHOA, Nºs 7210, 7340, 7350, 7370, 7390, en las A.A.A. de: Bahía Hueihue; Bahía Manao; Canal Llancahue; Canal Cholgo; Estero Comau; Canal Dalcahue a Canal Yal; Isla Mechuque a Isla Chaulinec, y sectores aledaños.
 2.- Fíjanse como A.A.A., los terrenos de playa fiscales, playa de mar, porciones de agua y fondo, rocas, dentro y fuera de las bahías, comprendidas dentro de las líneas imaginarias que unen las coordenadas de los vértices que especifican su perímetro, señaladas en las cartas SHOA Nºs 7210, 7340, 7350, 7370 y 7390 vigentes.
 3.- Establécense las coordenadas de las A.A.A., en los puntos que se señalan, con el objeto de materializar su traspaso desde las cartas SHOA Nºs 709, 710 y planos específicos que se indican, a las nuevas cartas SHOA Nºs 7210, 7340, 7350, 7370, 7390.
-Asimismo, adecúanse las coordenadas de los puntos, en los sectores que se indican, referidos a las carta SHOA Nºs 709 y 710, las que permanecerán vigentes para representar áreas específicas, a fin de mantener la continuidad de las A.A.A. anteriormente establecidas en el D.S. (M) Nº 371, de 1993 y sus modificaciones posteriores.
+Asimismo, adecúanse las coordenadas de los puntos, en los sectores que se indican, referidos a las carta SHOA Nºs 709 y 710, las que permanecerán vigentes para representar áreas específicas, a fin de mantener la continuidad de las A.A.A. anteriormente establecidas en el D.S.
+(M) Nº 371, de 1993 y sus modificaciones posteriores.
 REEMPLAZO DE CARTAS DE REFERENCIA Y ADECUACION DE COORDENADAS GEOGRAFICAS DE LAS AREAS APROPIADAS PARA EL EJERCICIO DE LA ACUICULTURA EN LOS SECTORES QUE SE INDICAN:
 3.1.-AREA: Golfo de Ancud - Isla Mechuque a Isla Chaulinec (Plano Nº 15 - B).
 Carta de referencia vigente:
-Carta SHOA Nº 7390, escala 1:50.000, 1ª ed. Diciembre 1999, Datum WGS-84.
+Carta SHOA Nº 7390, escala 1:50.000, 1ª ed.
+Diciembre 1999, Datum WGS-84.
 Cartas y planos de referencia anteriores:
 Carta SHOA Nº 709: Golfo de Ancud:, escala 1:150.000, 1ª ed. 1951, Datum Local (Plano Nº 15).
 Plano Plano Nº 24, Ba. Pilcomayo: Carta SHOA Nº 721, escala 1:10.000, 1ª ed. 1969, Datum Local.
@@ -561,4 +564,5 @@ PUNTO LATITUD S. LONGITUD W.
 8 41° 58' 01,15" 73° 32' 53,20"
 Fondeadero: Radio de Borneo 2,8 Cables
 A 41° 57' 14,81" 73° 33' 33,30"
-4.- Déjase sin efecto: Decreto Nº 343 de 2003, devuelto con oficio de la Contraloría General de la República Nº 57712 de fecha 16 Dic. 2003.
+4.- Déjase sin efecto: Decreto Nº 343 de 2003,
+devuelto con oficio de la Contraloría General de la República Nº 57712 de fecha 16 Dic. 2003.
