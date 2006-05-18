@@ -1,1 +1,0 @@
-Por resolución exenta Nº 3.904, de 17 de noviembre de 2005, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 201111719 presentada por GRIEG SEAFOOD S.A., hoy Chile Seafood S.A., para instalar y operar un centro de cultivo ubicado en Canal Ninualac, al norte de Isla Melchor, XI Región.
