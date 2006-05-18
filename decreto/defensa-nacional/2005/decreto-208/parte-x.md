@@ -90,10 +90,8 @@ Punto Latitud S. Longitud W.
 8 39° 53' 18,60" 73° 23' 11,70"
 9 39° 53' 05,70" 73° 23' 11,70"
 2.- AREA: RIO VALDIVIA.
-Carta S.H.O.A. antigua N° 610, escala 1:15.000, 4ª
-ed. 1961, Datum Local.
-Carta S.H.O.A. vigente N° 6251, escala 1:10.000, 1ª
-ed. 30 Diciembre1996 c/c 1998, Datum SAD-69.
+Carta S.H.O.A. antigua N° 610, escala 1:15.000, 4ª ed. 1961, Datum Local.
+Carta S.H.O.A. vigente N° 6251, escala 1:10.000, 1ª ed. 30 Diciembre 1996 c/c 1998, Datum SAD-69.
 Sector: Ribera Sur del Río Valdivia.
 COORDENADAS VIGENTES SAD-56
 Punto Latitud S. Longitud W.
@@ -112,14 +110,8 @@ Punto Latitud S. Longitud W.
 3 39° 52' 06,00" 73° 21' 41,75"
 4 39° 51' 47,75" 73° 21' 41,75"
 3.- AREA: MAULLIN
-Carta S.H.O.A. antigua N° 7210, escala 1:50.000, 5ª
-ed. 16 Julio 1993, Datum SAD-69.
-Nota: Los Sectores incluidos en esta área,
-corresponden a la antigua área Canal Chacao, no
-obstante, para este caso seguirá vigente para las
-A.A.A. la presente carta, puesto que la vigente
-N°7210, escala 1:50.000, 6ª ed. diciembre 2002 Datum
-WGS-84, disminuyó sus márgenes.
+Carta S.H.O.A. antigua N° 7210, escala 1:50.000, 5ª ed. 16 Julio 1993, Datum SAD-69.
+Nota: Los Sectores incluidos en esta área, corresponden a la antigua área Canal Chacao, no obstante, para este caso seguirá vigente para las A.A.A. la presente carta, puesto que la vigente N°7210, escala 1:50.000, 6ª ed. diciembre 2002 Datum WGS-84, disminuyó sus márgenes.
 Sector: Banco de las Nutrias.
 COORDENADAS VIGENTES SAD69
 Punto Latitud S. Longitud W.
@@ -164,10 +156,8 @@ Punto Latitud S. Longitud W.
 4 41° 38' 00,00" 73° 33' 30,00"
 5 41° 37' 40,60" 73° 33' 30,00"
 4.- AREA: ACCESO RIO MAULLIN.
-Carta S.H.O.A. antigua N° 724, escala 1:20.000, 1ª
-ed. Dic. 1987, Datum SAD-69.
-Carta S.H.O.A. vigente N° 7211, escala 1:20.000, 1ª
-ed. Dic. 1987, Datum SAD-69.
+Carta S.H.O.A. antigua N° 724, escala 1:20.000, 1ª ed. Dic. 1987, Datum SAD-69.
+Carta S.H.O.A. vigente N° 7211, escala 1:20.000, 1ª ed. Dic. 1987, Datum SAD-69.
 Sector: Desembocadura Río San Pedro Nolasco.
 COORDENADAS VIGENTES SAD69
 Punto Latitud S. Longitud W.
@@ -203,10 +193,8 @@ Punto Latitud S. Longitud W.
 23 41° 34' 36,00" 73° 40' 24,85"
 24 41° 34' 36,00" 73° 39' 25,10"
 5.- AREA: PUERTO QUEMCHI.
-Carta S.H.O.A. antigua N° 710, escala 1:40.000, 4ª
-ed.5 Agosto 1952, Datum Local.
-Carta S.H.O.A. vigente N° 7362, escala 1:40.000, 4ª
-ed. 5 Agosto 1952 c/c 1990, Datum Local.
+Carta S.H.O.A. antigua N° 710, escala 1:40.000, 4ª ed.5 Agosto 1952, Datum Local.
+Carta S.H.O.A. vigente N° 7362, escala 1:40.000, 4ª ed. 5 Agosto 1952 c/c 1990, Datum Local.
 Sector: Puerto Huite a Estero Tubildad.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
@@ -239,10 +227,8 @@ Punto Latitud S. Longitud W.
 9 42° 08' 12,85" 73° 28' 06,15"
 10 42° 07' 19,10" 73° 25' 43,10"
 6.- AREA: CALETA AYACARA.
-Carta S.H.O.A. antigua N° 710, escala 1:25.000, 4ª
-ed. 5 Agosto 1952, Datum Local.
-Carta S.H.O.A. vigente N° 7362, escala 1:25.000, 4ª
-ed. 5 Agosto 1952 c/c 1990, Datum Local.
+Carta S.H.O.A. antigua N° 710, escala 1:25.000, 4ª ed. 5 Agosto 1952, Datum Local.
+Carta S.H.O.A. vigente N° 7362, escala 1:25.000, 4ª ed. 5 Agosto 1952 c/c 1990, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 42° 20' 26,45" 72° 46' 41,30"
@@ -257,10 +243,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 1.90 cables.
 A 42° 19' 19.35" 72° 47' 48.10"
 7.- AREA: CALETA POZA DE CHUMILDEN.
-Carta S.H.O.A. antigua N° 721, escala 1:5.000, 1ª
-ed. 1969, Datum Local.
-Carta S.H.O.A. vigente N° 7392, escala 1:5.000, 1ª
-ed. 1969, Datum Local.
+Carta S.H.O.A. antigua N° 721, escala 1:5.000, 1ª ed. 1969, Datum Local.
+Carta S.H.O.A. vigente N° 7392, escala 1:5.000, 1ª ed. 1969, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 42° 30' 10,30" 72° 48' 21,99"
@@ -275,10 +259,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 0.73 cable.
 A 42° 30' 11,41" 72° 47' 31,32"
 8.- AREA: BAHIA EDWARDS.
-Carta S.H.O.A. antigua N° 721, escala 1:12.000, 1ª
-ed. 1969, Datum Local.
-Carta S.H.O.A. vigente N° 7392, escala 1:12.000, 1ª
-ed. 1969, Datum Local.
+Carta S.H.O.A. antigua N° 721, escala 1:12.000, 1ª ed. 1969, Datum Local.
+Carta S.H.O.A. vigente N° 7392, escala 1:12.000, 1ª ed. 1969, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 42° 44' 52,38" 73° 00' 50,32"
@@ -290,10 +272,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 0.45 cable.
 A 42° 43' 50,81" 73° 01' 35,48"
 9.- AREA: CALETA ALQUI.
-Carta S.H.O.A. antigua N° 721, escala 1:6.000, 1ª
-ed. 1969, Datum Local.
-Carta S.H.O.A. vigente N° 7392, escala 1:6.000, 1ª
-ed. 1969, Datum Local.
+Carta S.H.O.A. antigua N° 721, escala 1:6.000, 1ª ed. 1969, Datum Local.
+Carta S.H.O.A. vigente N° 7392, escala 1:6.000, 1ª ed. 1969, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 42° 58' 42,58" 73° 29' 32,44"
@@ -305,10 +285,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 1.24 cables.
 A 42° 58' 45,87" 73° 30' 03,60"
 10.- AREA: ENSENADA CHAITEN.
-Carta S.H.O.A. antigua N° 721, escala 1:50.000, 1ª
-ed. 1969, Datum Local.
-Carta S.H.O.A. vigente N° 7421, escala 1:20.000, 2ª
-ed. 30 Noviembre 1999, Datum WGS-84.
+Carta S.H.O.A. antigua N° 721, escala 1:50.000, 1ª ed. 1969, Datum Local.
+Carta S.H.O.A. vigente N° 7421, escala 1:20.000, 2ª ed. 30 Noviembre 1999, Datum WGS-84.
 Sector: Isla Puduguapi a Chaitén.
 COORDENADAS VIGENTES WGS-84
 Punto Latitud S. Longitud W.
@@ -341,10 +319,8 @@ Punto Latitud S. Longitud W.
 2 42° 53' 17,60" 72° 46' 22,22"
 3 42° 52' 57,45" 72° 46' 36,12"
 11.- AREA: CALETA BUILL.
-Carta S.H.O.A. antigua N° 722, escala 1:15.000, 1ª
-ed. 1970, Datum Local.
-Carta S.H.O.A. vigente N° 7351, escala 1:15.000, 1ª
-ed. 1970, Datum Local.
+Carta S.H.O.A. antigua N° 722, escala 1:15.000, 1ª ed. 1970, Datum Local.
+Carta S.H.O.A. vigente N° 7351, escala 1:15.000, 1ª ed. 1970, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 42° 26' 42,58" 72° 41' 57,32"
@@ -360,10 +336,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 1.50 cables.
 A 42° 25' 10,30" 72° 42' 32,00"
 12.- AREA: ISLA TRANQUI A ISLA SAN PEDRO.
-Carta S.H.O.A. antigua N° 715, escala 1:60.000,
-1ª ed. 1949, Datum Local.
-Carta S.H.O.A. vigente N° 7431, escala 1:60.000, 1ª
-ed. 1949 c/c 1994, Datum Local.
+Carta S.H.O.A. antigua N° 715, escala 1:60.000, 1ª ed. 1949, Datum Local.
+Carta S.H.O.A. vigente N° 7431, escala 1:60.000, 1ª ed. 1949 c/c 1994, Datum Local.
 Sector: Sur de Isla Tranqui.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
@@ -469,10 +443,8 @@ Punto Latitud S. Longitud W.
 5 43° 12' 06,70" 73° 36' 02,10"
 6 43° 09' 16,60" 73° 36' 14,70"
 13.- AREA: ESTERO HUILDAD.
-Carta S.H.O.A. antigua N° 715, escala 1:20.000, 1ª
-ed. 1949, Datum Local.
-Carta S.H.O.A. vigente N° 7431, escala 1:20.000, 1ª
-ed. 1949 c/c 1994, Datum Local.
+Carta S.H.O.A. antigua N° 715, escala 1:20.000, 1ª ed. 1949, Datum Local.
+Carta S.H.O.A. vigente N° 7431, escala 1:20.000, 1ª ed. 1949 c/c 1994, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 43° 04' 16,30" 73° 31' 23,00"
@@ -496,10 +468,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 1.00 cable.
 A 43° 04' 25,90" 73° 32' 21,95"
 14.- AREA: PUERTO QUELLON (YAUQUIL).
-Carta S.H.O.A. antigua N° 715, escala 1:20.000, 1ª
-ed. 1949, Datum Local.
-Carta S.H.O.A. vigente N° 7431, escala 1:20.000, 1ª
-ed. 1949 c/c 1994, Datum Local.
+Carta S.H.O.A. antigua N° 715, escala 1:20.000, 1ª ed. 1949, Datum Local.
+Carta S.H.O.A. vigente N° 7431, escala 1:20.000, 1ª ed. 1949 c/c 1994, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 43° 07' 15,22" 73° 38' 08,45"
@@ -507,15 +477,9 @@ Punto Latitud S. Longitud W.
 3 43° 08' 38,55" 73° 37' 45,70"
 4 43° 08' 38,55" 73° 37' 48,00"
 15.- AREA: ISLAS DESERTORES A ISLAS GUAITECAS.
-Carta S.H.O.A. antigua N° 716, escala 1:200.000, 2ª
-ed. Feb. 1988, Datum Local.
-Carta S.H.O.A. vigente N° 7400, escala 1:200.000, 3ª
-ed. Septiembre 2000, Datum Local.
-Nota: Visto el Boletín Nº 4, del Servicio
-Hidrográfico y Oceanográfico de la Armada, Noticias
-a los Navegantes en la Sección Nº I, artículo 42-
-2005, reemplazar número de la carta "7400", por
-"7500".
+Carta S.H.O.A. antigua N° 716, escala 1:200.000, 2ª ed. Feb. 1988, Datum Local.
+Carta S.H.O.A. vigente N° 7400, escala 1:200.000, 3ª ed. Septiembre 2000, Datum Local.
+Nota: Visto el Boletín Nº 4, del Servicio Hidrográfico y Oceanográfico de la Armada, Noticias a los Navegantes en la Sección Nº I, artículo 42- 2005, reemplazar número de la carta "7400", por "7500".
 Sector: Sur Isla Chiloé.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
@@ -662,10 +626,8 @@ Punto Latitud S. Longitud W.
 1 42° 40' 12,00" 73° 35' 26,00"
 2 42° 40' 31,00" 73° 31' 58,00"
 16.- AREA: PUERTOS YELCHO y AUCHEMO
-Carta S.H.O.A. antigua N° 717, escala 1:40.000, 5ª
-ed. 1957, Datum Local.
-Carta S.H.O.A. vigente N° 7422, escala 1:40.000, 5ª
-ed. 1957, Datum Local.
+Carta S.H.O.A. antigua N° 717, escala 1:40.000, 5ª ed. 1957, Datum Local.
+Carta S.H.O.A. vigente N° 7422, escala 1:40.000, 5ª ed. 1957, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 43° 02' 45,30" 72° 52' 00,50"
@@ -706,10 +668,8 @@ A 43° 00' 13,85" 72° 45' 38,69"
 Coordenadas Fondeadero: Radio de borneo de 1.00 cable.
 B 43° 01' 02,60" 72° 49' 24,20"
 17.- AREA: BAHIA PUMALIN.
-Carta S.H.O.A. antigua N° 717, escala 1:30.000, 5ª
-ed. 1957, Datum Local.
-Carta S.H.O.A. vigente N° 7422, escala 1:30.000, 5ª
-ed. 1957, Datum Local.
+Carta S.H.O.A. antigua N° 717, escala 1:30.000, 5ª ed. 1957, Datum Local.
+Carta S.H.O.A. vigente N° 7422, escala 1:30.000, 5ª ed. 1957, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 42° 42' 52,51" 72° 51' 13,33"
@@ -719,10 +679,8 @@ Punto Latitud S. Longitud W.
 5 42° 39' 08,46" 72° 49' 52,00"
 6 42° 39' 08,46" 72° 49' 37,40"
 18.- AREA: PUERTO QUEILEN.
-Carta S.H.O.A. antigua N° 714, escala 1:30.000, 3ª
-ed. 1957, Datum Local.
-Carta S.H.O.A. vigente N° 7432, escala 1:30.000, ,
-3ª ed. 1957 c/c hasta Septiembre 1968, Datum Local.
+Carta S.H.O.A. antigua N° 714, escala 1:30.000, 3ª ed. 1957, Datum Local.
+Carta S.H.O.A. vigente N° 7432, escala 1:30.000, , 3ª ed. 1957 c/c hasta Septiembre 1968, Datum Local.
 Sector: Sur de Isla de Chiloé.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
@@ -744,10 +702,8 @@ Punto Latitud S. Longitud W.
 3 42° 52' 47,50" 73° 25' 39,35"
 4 42° 52' 51,35" 73° 24' 56,90"
 19.- AREA: CALETA MILAGRO.
-Carta S.H.O.A. antigua N° 701, escala 1:15.000, 3ª
-ed. 1958, Datum Local.
-Carta S.H.O.A. vigente N° 7111, escala 1:15.000, 3ª
-ed. 1958 c/c 1988, Datum Local.
+Carta S.H.O.A. antigua N° 701, escala 1:15.000, 3ª ed. 1958, Datum Local.
+Carta S.H.O.A. vigente N° 7111, escala 1:15.000, 3ª ed. 1958 c/c 1988, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 40° 20' 30,14" 73° 45' 39,49"
@@ -760,10 +716,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 1.50 cables.
 A 40° 19' 56,91" 73° 45' 38,85"
 20.- AREA: CALETA QUEDAL.
-Carta S.H.O.A. antigua N° 701, escala 1:5.000, 3ª
-ed. 1958, Datum Local.
-Carta S.H.O.A. vigente N° 7111, escala 1:5.000, 3ª
-ed. 1958 c/c 1988, Datum Local.
+Carta S.H.O.A. antigua N° 701, escala 1:5.000, 3ª ed. 1958, Datum Local.
+Carta S.H.O.A. vigente N° 7111, escala 1:5.000, 3ª ed. 1958 c/c 1988, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 40° 58' 17,35" 73° 56' 51,95"
@@ -775,10 +729,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 0.87 cable.
 A 40° 58' 15,70" 73° 56' 07,99"
 21.- AREA: CALETAS MUICOLPUE Y MANSA.
-Carta S.H.O.A. antigua N° 701, escala 1:15.000, 3ª
-ed. 1958, Datum Local.
-Carta S.H.O.A. vigente N° 7111, escala 1:15.000, 3ª
-ed. 1958 c/c 1988, Datum Local.
+Carta S.H.O.A. antigua N° 701, escala 1:15.000, 3ª ed. 1958, Datum Local.
+Carta S.H.O.A. vigente N° 7111, escala 1:15.000, 3ª ed. 1958 c/c 1988, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 40° 34' 34,97" 73° 47' 00,95"
@@ -796,10 +748,8 @@ A 40° 33' 22,10" 73° 46' 04,64"
 Coordenadas Fondeadero: Radio de borneo de 2.10 cables.
 B 40° 34' 11,70" 73° 46' 30,54"
 22.- AREA: CALETA LAMEGUAPI.
-Carta S.H.O.A. antigua N° 701, escala 1:15.000, 3ª
-ed. 1958, Datum Local.
-Carta S.H.O.A. vigente N° 7111, escala 1:15.000, 3ª
-ed. 1958 c/c 1988, Datum Local.
+Carta S.H.O.A. antigua N° 701, escala 1:15.000, 3ª ed. 1958, Datum Local.
+Carta S.H.O.A. vigente N° 7111, escala 1:15.000, 3ª ed. 1958 c/c 1988, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 40° 11' 20,10" 73° 44' 24,65"
@@ -812,10 +762,8 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 2.00 cables.
 A 40° 10' 48,53" 73° 43' 29,55"
 23.- AREA: BAHIA SAN PEDRO.
-Carta S.H.O.A. antigua N° 701, escala 1:35.000, 3ª
-ed. 1958, Datum Local.
-Carta S.H.O.A. vigente N° 7111, escala 1:35.000, 3ª
-ed. 1958 c/c 1988, Datum Local.
+Carta S.H.O.A. antigua N° 701, escala 1:35.000, 3ª ed. 1958, Datum Local.
+Carta S.H.O.A. vigente N° 7111, escala 1:35.000, 3ª ed. 1958 c/c 1988, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 40° 58' 08,15" 73° 55' 54,40"
@@ -835,10 +783,8 @@ A 40° 53' 26,10" 73° 52' 00,00"
 Coordenadas Fondeadero: Radio de borneo de 1.30 cables.
 B 40° 56' 22,69" 73° 52' 40,30"
 24.- AREA: CALETA Y RIO CHAIHUIN.
-Carta S.H.O.A. antigua N° 608, escala 1:40.000, 2ª
-ed. 1954, Datum Local.
-Carta S.H.O.A. vigente N° 6231, escala 1:40.000, 2ª
-ed. 1954 c/c 1969, Datum Local.
+Carta S.H.O.A. antigua N° 608, escala 1:40.000, 2ª ed. 1954, Datum Local.
+Carta S.H.O.A. vigente N° 6231, escala 1:40.000, 2ª ed. 1954 c/c 1969, Datum Local.
 COORDENADAS VIGENTES (LOCAL)
 Punto Latitud S. Longitud W.
 1 39° 55' 50,96" 73° 38' 57,31"
@@ -851,18 +797,7 @@ Punto Latitud S. Longitud W.
 Coordenadas Fondeadero: Radio de borneo de 3.40 cables.
 A 39° 55' 11,70" 73° 36' 26,70"
 25.- AREA: SENO RELONCAVI.
-Cartografía nueva, las cuales se encuentran
-referidas a la carta SHOA Nº 7320 escala 1:70.000,
-1ª edición noviembre 2004 Datum WGS - 84,
-corresponde al sector 100 del proyecto FIP 2003-23,
-denominadas "Bahía Chincui a Punta Capacho" y
-"Bahía Quillaipe a Punta Peñas" , y actualización
-de coordenadas geográficas de Areas Apropiadas para
-el ejercicio de la Acuicultura (A.A.A.). SHOA Nº
-13.000/7/73 de fecha 22 abril 2005. Esta nueva
-carta viene a eliminar las cartas 704 Puerto Montt
-a Isla Tac, 709 Ensenada Rolecha a Ensenada Quetén,
-y 732 Sureste de Isla Tenglo.
+Cartografía nueva, las cuales se encuentran referidas a la carta SHOA Nº 7320 escala 1:70.000, 1ª edición noviembre 2004 Datum WGS - 84, corresponde al sector 100 del proyecto FIP 2003-23, denominadas "Bahía Chincui a Punta Capacho" y "Bahía Quillaipe a Punta Peñas" , y actualización de coordenadas geográficas de Areas Apropiadas para el ejercicio de la Acuicultura (A.A.A.). SHOA Nº 13.000/7/73 de fecha 22 abril 2005. Esta nueva carta viene a eliminar las cartas 704 Puerto Montt a Isla Tac, 709 Ensenada Rolecha a Ensenada Quetén, y 732 Sureste de Isla Tenglo.
 Sector: Bahía Chincui a Punta Capacho.
 COORDENADAS VIGENTES (WGS-84)
 Punto Latitud S. Longitud W.
@@ -944,13 +879,9 @@ COORDENADAS VIGENTES (WGS-84)
 Punto Latitud S. Longitud W.
 1 41° 58' 18,4" 72° 48' 33,9"
 2 41° 55' 44,8" 72° 51' 11,7"
-26 .- AREA: CANAL CHACAO. (NOTA: SHOA 12210/7/17 de
-28 oct 2003, incluye correcciones de ajuste e
-coordenadas a las siguientes áreas.)
-Carta S.H.O.A. antigua N° 7210, escala 1:50.000,
-5ª ed. Julio 1993, Datum SAD-69.
-Carta S.H.O.A. vigente N° 7210, escala 1:50.000,
-6ª ed. Diciembre 2002, Datum WGS-84.
+26 .- AREA: CANAL CHACAO. (NOTA: SHOA 12210/7/17 de 28 oct 2003, incluye correcciones de ajuste e coordenadas a las siguientes áreas.)
+Carta S.H.O.A. antigua N° 7210, escala 1:50.000, 5ª ed. Julio 1993, Datum SAD-69.
+Carta S.H.O.A. vigente N° 7210, escala 1:50.000, 6ª ed. Diciembre 2002, Datum WGS-84.
 Sector: Península Lacui.
 COORDENADAS VIGENTES (WGS-84)
 Punto Latitud S. Longitud W.
@@ -1033,30 +964,29 @@ Punto Latitud S. Longitud W.
 6 41° 38' 30,00" 73° 31' 56,61"
 CORRECCIONES AL D.S. (M) Nº 079 de 22 de marzo de 2004
 27.- AREA: BAHIA HUEIHUE A BAHIA LINAO.
-Carta S.H.O.A. antigua N° 710, escala 1:60.000, 4ª
-ed. 5 Agosto 1952, Datum Local.
-Carta S.H.O.A. vigente N° 7362, escala 1:60.000,
-4ª ed. 5 Agosto 1952 c/c 1990, Datum Local.
+Carta S.H.O.A. antigua N° 710, escala 1:60.000, 4ª ed. 5 Agosto 1952, Datum Local.
+Carta S.H.O.A. vigente N° 7362, escala 1:60.000, 4ª ed. 5 Agosto 1952 c/c 1990, Datum Local.
 Sector: Fondeadero Hueldén.
-Las coordenadas geográficas antiguas están referidas
-al oficio D. SHOA Ord. N° 13.000/102 SSP. 03-JUL-01
+Las coordenadas geográficas antiguas están referidas al oficio D. SHOA Ord. N° 13.000/102 SSP. 03-JUL-01
 D.S. Nº 079 DICE DEBE DECIR
+DATUM LOCAL DATUM LOCAL
 NOTA: VER D.O. 17.09.2005, PAGINA 10
 Coordenadas Fondeadero: Radio de borneo de 1.50 cables.
 D.S. Nº 079 DICE DEBE DECIR
-SAD - 69 WGS - 84
+DATUM LOCAL DATUM LOCAL
 NOTA: VER D.O. 17.09.2005, PAGINA 10
 Sector: Península Guapilinao.
+D.S. Nº 079 DICE DEBE DECIR
+DATUM LOCAL DATUM LOCAL
 NOTA: VER D.O. 17.09.2005, PAGINA 10
 28.- AREA: BAHIA LINAO.
 Carta S.H.O.A. antigua N° 710, escala 1:20.000, 4ª ed. 5 Agosto 1952, Datum Local.
 Carta S.H.O.A. vigente N° 7362, escala 1:20.000, 4ª ed. 5 Agosto 1952 c/c 1990, Datum Local.
-Las coordenadas geográficas antiguas están referidas al oficio D. SHOA Ord. N° 13.000/102 SSP. 03-JUL-01. Sector: Bahía Linao.
+Las coordenadas geográficas antiguas están referidas al oficio D. SHOA Ord. N° 13.000/102 SSP. 03-JUL-01.
+Sector: Bahía Linao.
 D.S. Nº 079 DICE DEBE DECIR
-SAD - 69 WGS - 84
-Punto Latitud S Longitud W Punto Latitud S
-Longitud W
+DATUM LOCAL DATUM LOCAL
 NOTA: VER D.O. 17.09.2005, PAGINA 11
 Coordenadas Fondeadero: Radio de borneo de 2.40 cables.
 D.S. Nº 079 DICE DEBE DECIR
-NOTA: VER D.O. 17.09.2005, PAGINA 11
+SAD - 69 WGS - 84
