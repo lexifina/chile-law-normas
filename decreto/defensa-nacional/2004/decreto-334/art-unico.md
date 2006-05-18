@@ -1,6 +1,9 @@
 Artículo único: Modifícase el D.S. (M) Nº 371, de 1993, que fijó las áreas apropiadas para el ejercicio de la acuicultura de la X Región de Los Lagos, modificado por los D.S. (M) Nº 221, de 1996; D.S. (M) Nº 507, de 2002, y D.S. (M) Nº 79, de 2004, en el sentido que a continuación se señala.
-1.- Reemplácense íntegramente las cartas SHOA Nº 705, 3ª ed. 1947, Datum Local; Nº 706, 3ª ed. 1952, Datum Local; Nº 734, 6ª ed. 1982, Datum Local; parcialmente las cartas SHOA, Nº 704, 1ª ed. 1961, Datum Local y N° 7210, escala 1:50.000, 5ª ed. 1993, Datum SAD-69; por la carta SHOA Nº 7310, escala 1:40.000, 4ª ed. 1999, Datum WGS-84.
-Traspásense las áreas apropiadas para el ejercicio de la acuicultura de la X Región de Los Lagos, y sectores que se indican, desde la cartografía de referencia anteriormente utilizada a la carta SHOA Nº 7310, escala 1:40.000, 4ª ed. 1999, Datum WGS-84, las que en adelante pasarán a conformar el área denominada: Paso Guar a Golfo de Ancud.
+1.- Reemplácense íntegramente las cartas SHOA Nº 705, 3ª ed. 1947, Datum Local; Nº 706, 3ª ed. 1952, Datum Local; Nº 734, 6ª ed. 1982, Datum Local;
+parcialmente las cartas SHOA, Nº 704, 1ª ed.
+1961, Datum Local y N° 7210, escala 1:50.000, 5ª ed. 1993, Datum SAD-69; por la carta SHOA Nº 7310, escala 1:40.000, 4ª ed. 1999, Datum WGS-84.
+Traspásense las áreas apropiadas para el ejercicio de la acuicultura de la X Región de Los Lagos, y sectores que se indican, desde la cartografía de referencia anteriormente utilizada a la carta SHOA Nº 7310, escala 1:40.000, 4ª ed.
+1999, Datum WGS-84, las que en adelante pasarán a conformar el área denominada: Paso Guar a Golfo de Ancud.
 Establécense las coordenadas de las áreas apropiadas para el ejercicio de la acuicultura de la X Región de Los Lagos, en los puntos que se señalan, con el objeto de materializar su traspaso desde las cartas SHOA Nºs 704, 705, 706, 734 y 7210, a la nueva carta SHOA Nº 7310.
 1.1. Areas y sectores que se traspasan y cartas de referencia que se reemplazan:
 ÁREA: Puerto Abtao y todos los sectores en ella incluidos (Plano Nº 9).
@@ -14,7 +17,8 @@ Carta SHOA N° 706, escala 1:40.000, 3ª ed. 1952, Datum Local.
 ÁREA: Canal Calbuco y todos los sectores en ella incluidos (Plano Nº 12).
 Carta SHOA N° 734, escala 1:20.000, 6ª ed. 1982, Datum Local.
 Los sectores denominados Aguantao y Rivera Weste Canal San Antonio (Plano Nº 33), incluidos en el Área: Puerto Montt a Isla Tac.
-Carta SHOA N° 704, escala 1:150.000, 1ª ed. Agosto 1961, Datum Local.
+Carta SHOA N° 704, escala 1:150.000, 1ª ed.
+Agosto 1961, Datum Local.
 ÁREA: Ensenada Codihue (Plano Nº 3).
 Carta SHOA N° 7210, escala 1:50.000, 5ª ed. 1993, Datum SAD-69.
 1.2. Área que se conforma:
@@ -69,7 +73,7 @@ PUNTO LATITUD S. LONGITUD W.
 9 41° 51' 39,70" 72° 59' 00,00"
 10 41° 52' 04,90" 73° 00' 27,80"
 11 41° 51' 41,40" 73° 06' 09,00"
-12 41° 50' 43,70" 73° 06' 10,70"
+12 41° 50' 43,85" 73° 06' 28,34"
 13 41° 50' 44,00" 73° 06' 45,70"
 14 41° 50' 12,40" 73° 06' 45,70"
 15 41° 49' 59,40" 73° 06' 36,00"
@@ -96,8 +100,8 @@ Sector: Isla Quenu
 PUNTO LATITUD S. LONGITUD W.
 1 41° 50' 07,60" 73° 08' 38,00"
 2 41° 50' 20,60" 73° 08' 30,20"
-3 41° 50' 31,00" 73° 08' 39,80"
-4 41° 50' 32,10" 73° 09' 08,10"
+3 41° 50' 33,05" 73° 08' 42,19"
+4 41° 50' 34,22" 73° 09' 09,89"
 5 41° 49' 01,30" 73° 10' 28,80"
 6 41° 48' 53,50" 73° 09' 44,30"
 7 41° 49' 17,50" 73° 08' 37,60"
@@ -145,28 +149,29 @@ Sector: Sur este Península Challahue - Ensenada Codihue - Canales San Antonio, 
 PUNTO LATITUD S. LONGITUD W.
 1 41° 47' 06,60" 73° 11' 14,50"
 2 41° 47' 56,60" 73° 14' 34,40"
-3 41° 46' 51,00" 73° 18' 33,40"
-4 41° 46' 47,20" 73° 20' 00,20"
-5 41° 47' 57,00" 73° 21' 34,60"
-6 41° 48' 05,50" 73° 21' 09,70"
-7 41° 48' 19,80" 73° 21' 09,70"
-8 41° 48' 29,70" 73° 20' 49,90"
-9 41° 48' 53,90" 73° 20' 22,70"
-10 41° 49' 08,90" 73° 20' 19,00"
-11 41° 49' 23,50" 73° 20' 27,50"
-12 41° 49' 42,90" 73° 21' 22,80"
-13 41° 48' 38,00" 73° 21' 22,80"
-14 41° 48' 40,80" 73° 22' 00,00"
-15 41° 48' 34,00" 73° 22' 00,00"
-16 41° 46' 41,30" 73° 22' 58,00"
-17 41° 46' 34,60" 73° 22' 59,30"
-18 41° 46' 27,00" 73° 23' 35,80"
-19 41° 46' 18,60" 73° 24' 09,30"
-20 41° 46' 25,50" 73° 24' 24,50"
-21 41° 46' 01,30" 73° 23' 52,50"
-22 41° 46' 08,50" 73° 23' 59,70"
-23 41° 45' 57,80" 73° 22' 18,50"
-24 41° 46' 16,50" 73° 21' 14,40"
-25 41° 46' 28,50" 73° 20' 38,70"
-26 41° 46' 22,20" 73° 20' 37,70"
-27 41° 47' 40,50" 73° 11' 14,50"
+3 41° 46' 56,89" 73° 18' 33,26"
+4 41° 46' 51,00" 73° 18' 33,40"
+5 41° 46' 47,20" 73° 20' 00,20"
+6 41° 47' 57,00" 73° 21' 34,60"
+7 41° 48' 05,50" 73° 21' 09,70"
+8 41° 48' 19,80" 73° 21' 09,70"
+9 41° 48' 29,70" 73° 20' 49,90"
+10 41° 48' 53,90" 73° 20' 22,70"
+11 41° 49' 08,90" 73° 20' 19,00"
+12 41° 49' 23,50" 73° 20' 27,50"
+13 41° 49' 42,90" 73° 21' 22,80"
+14 41° 48' 38,00" 73° 21' 22,80"
+15 41° 48' 40,80" 73° 22' 00,00"
+16 41° 48' 34,00" 73° 22' 00,00"
+17 41° 46' 41,30" 73° 22' 58,00"
+18 41° 46' 34,60" 73° 22' 59,30"
+19 41° 46' 27,00" 73° 23' 35,80"
+20 41° 46' 18,60" 73° 24' 09,30"
+21 41° 46' 25,50" 73° 24' 24,50"
+22 41° 46' 01,30" 73° 23' 52,50"
+23 41° 46' 08,50" 73° 23' 59,70"
+24 41° 45' 57,80" 73° 22' 18,50"
+25 41° 46' 16,50" 73° 21' 14,40"
+26 41° 46' 28,50" 73° 20' 38,70"
+27 41° 46' 22,20" 73° 20' 37,70"
+28 41° 47' 40,50" 73° 11' 14,50"
