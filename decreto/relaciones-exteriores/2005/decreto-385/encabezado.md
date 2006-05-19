@@ -1,0 +1,6 @@
+PROMULGA REGLAS DE PROCEDIMIENTO PARA EL CAPITULO 22 Y MODIFICACIONES A LAS REGLAS DE ORIGEN ESPECIFICAS DEL ANEXO 4.1 DEL TRATADO DE LIBRE COMERCIO ENTRE CHILE Y LOS ESTADOS UNIDOS DE AMERICA
+Núm. 385.- Santiago, 28 de diciembre de 2005.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República y la ley 18.158.
+Considerando:
+Que el Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito en Miami, el 6 de junio de 2003, publicado en el Diario Oficial el 31 de diciembre de 2003 , estableció la Comisión de Libre Comercio en su artículo 21.1, Capítulo 21, que tiene, entre otras facultades, la de establecer reglas de procedimiento para resolver las controversias y modificar las reglas de origen específicas.
+Que dicha Comisión de Libre Comercio adoptó, con fecha 5 de diciembre de 2005, de conformidad con lo dispuesto en los artículos 21.1, numeral 3., letra b), literal (ii), y 22.10 de dicho Tratado, la Decisión que establece las Reglas de Procedimiento para el Capítulo 22 del Tratado y las modificaciones a las reglas de origen específicas establecidas en el Anexo 4.1.
+Decreto:
