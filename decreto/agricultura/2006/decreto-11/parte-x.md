@@ -1,0 +1,3 @@
+1.- Acéptase a contar del 17 de marzo de 2006, la renuncia presentada por don Carlos Adrián Weber Bonte al cargo de Director Ejecutivo de la Corporación Nacional Forestal, para el cual fue designado por decreto Nº 124, de 2000, del Ministerio de Agricultura.
+2.- Desígnase, a contar del 17 de marzo de 2006, Director Ejecutivo de la Corporación Nacional Forestal, grado 3° de la escala única de remuneraciones, a doña María Catalina Bau Aedo, quien asumirá sus funciones a partir de esa misma fecha, sin esperar la total tramitación de este decreto.
+3.- Declárase que la señora Bau deberá rendir una fianza equivalente a dos años del sueldo que le corresponda.
