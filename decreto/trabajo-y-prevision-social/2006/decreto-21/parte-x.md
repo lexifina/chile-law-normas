@@ -1,0 +1,1 @@
+Acéptase a contar desde el 17 de abril de 2006, la renuncia voluntaria que doña Adriana Vásquez Cousin, RUT Nº 5.796.204-6, grado 1B E.U.S., formula al cargo de Directora Nacional del Instituto de Normalización Previsional.
