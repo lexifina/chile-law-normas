@@ -1,0 +1,1 @@
+Déjanse sin efecto los decretos exentos Nº 75 de 2001, y Nº 292 de 2002, ambos del Ministerio de Agricultura, que autorizan la circulación de vehículos de propiedad de la Oficina de Estudios y Políticas Agrarias fuera de la jornada de trabajo y sin el distintivo estatal.
