@@ -1,0 +1,2 @@
+Por resolución exenta Nº 3.735 de fecha 18 de abril de 2006, del Ministerio de Educación, se amplía el período de acreditación del Centro de Formación Técnica ECATEMA de Santiago por un período de cinco años, a contar de diciembre del año 2005.
+Asimismo se requiere del Centro de Formación Técnica ECATEMA el cumplimiento de algunas acciones dentro del plazo señalado, lo que será verificado por la División de Educación Superior, como condición previa para la obtención de la Plena Autonomía, correspondiendo al Ministerio de Educación la verificación de su desarrollo.
