@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO QUE CONTIENE LAS CONDICIONES GENERALES PARA LA FIJACIÓN DE LA TARIFA DE ASEO QUE LAS MUNICIPALIDADES COBRARÁN POR EL SERVICIO DE EXTRACCIÓN USUAL Y ORDINARIA DE RESIDUOS SOLIDOS DOMICILIARIOS
+Núm. 69.- Santiago, 14 de febrero de 2006.- Vistos: Lo dispuesto en el artículo 32, N° 6 de la Constitución Política de la República de Chile; los artículos 6° al 9º del Decreto Ley N° 3.063, de 1979, modificados por las Leyes N°s. 19.704 y 20.033; la consulta efectuada a la Asociación Chilena de Municipalidades, mediante el Ord. N° 1925, de 2001, del Subsecretario de Economía, Fomento y Reconstrucción, evacuada mediante la comunicación de fecha 26 de junio del año 2001; el Ord.
+Nº 63 de 17 de abril de 2002 del Ministro del Interior (S); los Ords. Nº 3479, de 30 de julio de 2004, y Nº 5245, de 24 de Noviembre de 2004, ambos de la Subsecretaría de Desarrollo Regional y Administrativo;
+y, la Resolución N° 520, de 1996, de la Contraloría General de la República.
+Decreto:
+Apruébase el siguiente Reglamento que contiene las condiciones generales para la fijación de la tarifa de aseo que las Municipalidades cobrarán por el servicio de extracción usual y ordinaria de residuos sólidos domiciliarios:
