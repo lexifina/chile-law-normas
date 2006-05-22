@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2006, como Subsecretaria de Desarrollo Regional y Administrativo a doña Claudia Inés Serrano Madrid (8.122.096-4), quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
