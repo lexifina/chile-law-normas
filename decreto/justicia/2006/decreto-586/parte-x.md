@@ -1,0 +1,1 @@
+Créase en Iquique un cargo de Notario de la Segunda Serie, Tercera Categoría del Escalafón Secundario del Poder Judicial, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras de esa ciudad, debiendo su titular establecer su oficio en la comuna de Alto Hospicio.
