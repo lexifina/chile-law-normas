@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Carlos Alvarez Voullieme, Ministro de Economía, Fomento y Reconstrucción (S).- Francisco Vidal Salinas, Ministro del Interior.- Eduardo Dockendorff Vallejos, Ministro Secretario General de la Presidencia.
+Lo que transcribo para su conocimiento.- Saluda atentamente a usted, Claudio Castillo Castillo, Subsecretario de Economía, Fomento y Reconstrucción (S).
