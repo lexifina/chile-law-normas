@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro para el Desarrollo Cívico y la Cooperación: Integraciones", que podrá usar también el nombre "ONG Centro para el Desarrollo Cívico y la Cooperación: Integraciones", con domicilio en la Provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 368, con fecha 9 de febrero de 2005, y la escritura pública de fecha 7 de noviembre de 2005, ambos otorgados en la Notaría Pública de Puerto Montt, de don Hernán Tike Carrasco.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
