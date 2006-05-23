@@ -1,0 +1,1 @@
+Nómbrase, como titular, a contar del 11 de marzo de 2006, a don Carlos Hernández Salas, Rol Unico Tributario Nº 9.482.515-6, en el cargo de Subsecretario de Pesca, quien, por razones de buen servicio, deberá asumir sus funciones sin esperar la total tramitación de este decreto.
