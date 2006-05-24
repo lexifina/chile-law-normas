@@ -1,17 +1,24 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi correspondiente a la V Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2006, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta
-a) Armadores Artesanales del Puerto de San Antonio Asociación Gremial, Registro de Asociaciones Gremiales Nº 2510: 8.715 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 2.615 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
-- 4357 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
-- 1.743 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+a) Armadores Artesanales del Puerto de San Antonio
+Asociación Gremial, Registro de Asociaciones
+Gremiales Nº 2510: 8.215 toneladas anuales,
+fraccionadas de la siguiente manera:
+- 2.615 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante Decreto Exento N° 289 de 2006, citado en Visto, y el 30 de abril de 2006;
+- 3.857 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
+- 1.743 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 b) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 300 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 90 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
 - 150 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
 - 60 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-B) Pesquería artesanal de Sardina común a) Armadores Artesanales del Puerto de San Antonio Asociación Gremial, Registro de Asociaciones Gremiales Nº 2510: 2.074 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 622 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
-- 1.037 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
-- 415 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+B) Pesquería artesanal de Sardina común:
+a) Armadores Artesanales del Puerto de San Antonio
+Asociación Gremial, Registro de Asociaciones
+Gremiales Nº 2510: 1.724 toneladas anuales,
+fraccionadas de la siguiente manera:
+- 622 toneladas a ser capturadas en el período comprendido entre la fecha de inicio del Régimen Artesanal de Extracción por organización establecido mediante Decreto Exento N° 289 de 2006, citado en Visto, y el 30 de abril de 2006;
+- 687 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
+- 415 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 b) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 987 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 296 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 30 de abril de 2006;
 - 494 toneladas a ser capturadas en el periodo comprendido entre el 1º de mayo y el 31 de agosto de 2006; y
