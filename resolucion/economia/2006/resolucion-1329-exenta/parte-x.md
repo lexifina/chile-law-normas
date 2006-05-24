@@ -1,0 +1,8 @@
+1º.- Modifícase la Resolución Nº 516, modificada mediante Resolución Nº 837, ambas de 2006, de esta Subsecretaría, que estableció la distribución de la fracción artesanal de las pesquerías artesanales de Anchoveta y Sardina común en la VIII Región, sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de diciembre de 2006, en el sentido de reemplazar la asignación de Anchoveta y Sardina común efectuada a la Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.", Registro de Asociaciones Gremiales 392-8, por la siguiente:
+1) Pesquería artesanal de Anchoveta
+Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 5.331 toneladas anuales, fraccionadas de la siguiente manera:
+- 5.205 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y - 146 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
+2) Pesquería artesanal de Sardina común
+Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 11.510 toneladas anuales, fraccionadas de la siguiente manera:
+- 11.175 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y - 335 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
+2º-. Transcríbase copia de esta Resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
