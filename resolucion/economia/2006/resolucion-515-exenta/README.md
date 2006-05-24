@@ -1,6 +1,6 @@
 # Resolución 515 EXENTA de 2006, Ministerio de Economía: DISTRIBUCION DE LA FRACCION ARTESANAL DE PESQUERIA DE ANCHOVETA, SARDINA COMUN Y JUREL EN LA V REGION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=247446&idVersion=2006-03-17>
-- Date: 2006-03-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de marzo de 2006 (2006-03-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=247446&idVersion=2006-05-24>
+- Date: 2006-05-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de mayo de 2006 (2006-05-24))
 - Text layer: html
 - Units: full text (no article headings found)
