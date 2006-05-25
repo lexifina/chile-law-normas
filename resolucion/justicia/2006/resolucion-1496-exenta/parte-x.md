@@ -1,0 +1,1 @@
+Suprimir, a contar del día 1º de junio de 2006, la Suboficina de Registro Civil que funciona en el Hospital de Quilpué. Las actuaciones correspondientes a esta Suboficina se continuarán cumpliendo en la Oficina de Registro Civil e Identificación de Quilpué, la que se hará cargo también de la custodia de sus registros.
