@@ -1,0 +1,2 @@
+Artículo tercero. El gas a transportar provendrá de la planta gasificadora de Gas Natural Licuado, GNL, el cual estará constituido esencialmente por metano con muy bajas cantidades de etano y propano. La composición del gas cumplirá con las especificaciones de la Norma Chilena NCh2264.Of1999 "Gas natural - Especificaciones".
+El GNL sería importado de diferentes países productores, por lo cual su composición específica podrá variar en el tiempo, pero el producto gasificado deberá adecuarse y respetar lo establecido en la Norma Chilena antes señalada.

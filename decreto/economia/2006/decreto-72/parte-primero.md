@@ -1,0 +1,1 @@
+Artículo primero. Otórgase a Electrogas S.A., RUT Nº 96.806.130-5, concesión definitiva para establecer, operar y explotar el servicio público de transporte de gas de red, bajo el sistema de acceso abierto, entre las localidades de Quintero, comunas de Puchuncaví y Quillota, ambas de la Quinta Región.
