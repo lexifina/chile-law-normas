@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por Dra. Sonia Leonor Ibaceta Lorca, RUN 7.001.753-9, al cargo de Directora del Servicio de Salud Atacama, grado 2° E.U.S., titular, a contar del 1º de abril de 2006.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo.
