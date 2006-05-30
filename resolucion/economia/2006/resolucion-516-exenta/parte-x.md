@@ -16,15 +16,15 @@ e) Asociación Gremial de Armadores Artesanales de la Octava Región - ASPAS, Re
 f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sindical Único 08.05.057: 3.907 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 3.790 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 117 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 16 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 15 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1 tonelada a ser capturada en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 0 tonelada anual, la que se fraccionará de la siguiente manera:
+- 0 tonelada a ser capturada en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
+- 0 tonelada a ser capturada en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 15.802 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 15.328 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 474 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 33.497 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 32.492 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1.005 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 33.513 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 32.507 toneladas a ser capturadas en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
+- 1.006 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 26.637 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 25.838 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 799 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
@@ -85,15 +85,15 @@ e) Asociación Gremial de Armadores Artesanales de la Octava Región - ASPAS, Re
 f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sindical Único 08.05.057: 8.991 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 8.721 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 270 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 86 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 83 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 3 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 0 tonelada anual, la que se fraccionará de la siguiente manera:
+- 0 tonelada a ser capturada en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
+- 0 tonelada a ser capturada en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 36.357 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 35.266 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 1.091 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 77.071 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 74.759 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 2.312 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 77.157 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 74.842 toneladas a ser capturadas en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
+- 1.006 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 61.287 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 59.448 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 1.839 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
