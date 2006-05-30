@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION QUE INDICA
+Núm. 1.402 exenta.- Valparaíso, 23 de mayo de 2006.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría de Pesca mediante memorándum Nº 250, de fecha 18 de mayo de 2006; lo dispuesto en el DFL Nº 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº 1.554 y Nº 1.557, ambos de 2005, Nº 240, Nº 272, Nº 273, Nº 373, Nº 374 y Nº 499, todos de 2006, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones exentas Nº 334, Nº 512, Nº 844 y Nº 1.056, todas de 2006, de esta Subsecretaría,
+Resuelvo:
