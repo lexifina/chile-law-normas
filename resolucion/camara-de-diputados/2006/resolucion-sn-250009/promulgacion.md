@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Antonio Leal Labrín, Presidente de la Cámara de Diputados.- Adrián Alvarez Alvarez, Prosecretario de la Cámara de Diputados.
