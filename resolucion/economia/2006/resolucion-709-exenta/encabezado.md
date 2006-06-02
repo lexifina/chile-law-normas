@@ -1,0 +1,7 @@
+AUTORIZA A SEGURIDAD, CALIDAD Y CERTIFICACION ELECTRICA LTDA. COMO ORGANISMO DE CERTIFICACION DE PRODUCTOS ELECTRICOS QUE INDICA
+Núm. 709 exenta.- Santiago, 15 de mayo de 2006.- Vistos: Las facultades que me confiere lo dispuesto en la ley Nº18.410, Orgánica de esta Superintendencia, el decreto Nº399, de 1985, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento para la Certificación de Productos Eléctricos; y la resolución Nº520, de 1996, de la Contraloría General de la República, sobre exención del trámite de la toma de razón.
+Considerando:
+1º Que mediante ingreso Nº4826 de fecha 30.03.2006, la empresa Seguridad, Calidad y Certificación Eléctrica Ltda., nombre de fantasía SCCE Ltda., presentó los antecedentes de la solicitud para ser autorizado como organismo de certificación de productos eléctricos.
+2º Que los antecedentes presentados por SCCE Ltda. cumplen con lo indicado en el artículo 6, punto 6.1 del decreto Nº399, de 1985, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento para la Certificación de Productos Eléctricos.
+3º Que de acuerdo a lo informado por el Departamento de Productos, mediante informe técnico ACC-206257 DOC-59089, de fecha 27.04.2006, esta Superintendencia ha podido establecer que SCCE Ltda., cumple también con las exigencias técnicas, para ser autorizado como organismo de certificación de productos eléctricos.
+Resuelvo :
