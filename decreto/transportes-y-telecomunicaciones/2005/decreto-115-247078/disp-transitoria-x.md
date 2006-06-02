@@ -1,2 +1,1 @@
-Artículo transitorio: El presente Decreto regirá 180 días después de su publicación en el Diario Oficial.
-No obstante lo anterior, respecto de los vehículos que presten servicios interurbanos que soliciten su primera inscripción en el Registro Nacional señalado en el Decreto Supremo Nº212, de 1992, del Ministerio de Transportes y Telecomunicaciones, y aquellos cuyo año de fabricación sea 1992 o anteriores, el presente Decreto regirá transcurridos 90 días desde de su publicación en el Diario Oficial.
+Artículo transitorio: El presente Decreto entrará en vigencia el 1° de diciembre de 2006.
