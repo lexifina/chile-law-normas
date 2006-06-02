@@ -1,4 +1,0 @@
-FIJA ORDEN DE SUBROGANCIA SECRETARIO REGIONAL MINISTERIAL DE PLANIFICACION Y COORDINACION XI REGION
-Santiago, 3 de octubre de 2005.- Hoy se decretó lo que sigue:
-Núm 239.- Vistos: Lo dispuesto en la Ley 18.989, Orgánica del Ministerio de Planificación; en la Ley Nº 19.175, Orgánica Constitucional de Gobierno y Administración Regional, cuyo texto refundido fue fijado por el decreto supremo Nº 291, de 1993, del Ministerio del Interior; en el oficio reservado Nº 024, de 2005, del Secretario Regional Ministerial de Planificación y Coordinación, Región de Aysén del General Carlos Ibáñez del Campo; en la Ley Nº 18.834, Estatuto Administrativo, especialmente en su artículo 75º; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en la resolución Nº 520, de 1996 y sus modificaciones de la Contraloría General de la República, y el antecedente adjunto,
-Decreto:
