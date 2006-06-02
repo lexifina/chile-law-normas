@@ -1,0 +1,1 @@
+Por decreto exento Nº 1.687, de fecha 11 de noviembre de 2005, de Educación, se modifica el nombre de la Universidad Autónoma del Sur, la cual pasa a denominarse a contar de la aprobación de los estatutos "Universidad Autónoma de Chile".
