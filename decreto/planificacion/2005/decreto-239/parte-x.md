@@ -1,1 +1,0 @@
-Desígnase, a contar del 24 de octubre de 2005, como subrogante del cargo de Secretario Regional Ministerial de Planificación y Coordinación de la Región de Aysén del General Carlos Ibáñez del Campo, a don Jaime Durán Grau (RUT 5.421.215-1), suplente, grado 5º de la Escala Unica de Sueldos, Planta de Profesionales.
