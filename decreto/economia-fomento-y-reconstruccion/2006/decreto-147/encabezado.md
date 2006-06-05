@@ -1,0 +1,3 @@
+FIJA PRECIOS DE NUDO PARA SUMINISTROS DE ELECTRICIDAD
+Núm. 147.- Santiago, 28 de abril de 2006.- Visto: Lo dispuesto en el artículo 103° del DFL Nº 1, de 1982, del Ministerio de Minería; en el art. 79°- 5, 1º transitorio, 3º transitorio y 4º transitorio de la Ley Nº 20.018 publicada el 19 de mayo de 2005; lo establecido en la Resolución Exenta Nº544-2005 de la Comisión Nacional de Energía y sus posteriores modificaciones, y lo informado por la Comisión Nacional de Energía, en Oficio ORD. CNE Nº 0475, de fecha 13 de abril de 2006 y en Oficio ORD. CNE Nº 0519, de fecha 21 de abril de 2006,
+Decreto:
