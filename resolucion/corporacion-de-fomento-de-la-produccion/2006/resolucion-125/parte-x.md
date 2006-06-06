@@ -1,0 +1,2 @@
+1º Ejecútase el acuerdo de Consejo Nº 2.300, de 2004, adoptado por el Consejo de la Corporación en sesión Nº 362, con fecha 20 de mayo de 2004.
+2º Incorpórase en el número primero del punto II de la resolución (A) Nº 169, de 1995, que crea el "Comité Centro Nacional de la Productividad y la Calidad", a continuación de la expresión "C.N.P.C." la palabra "ChileCalidad", de modo que el texto modificado se lea "que podrá utilizar la sigla CNPC o ChileCalidad".
