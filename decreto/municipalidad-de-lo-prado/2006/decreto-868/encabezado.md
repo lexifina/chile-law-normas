@@ -1,0 +1,5 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "MANTENCION DEL ARBOLADO URBANO Y DESMALEZADO DE LA VIDA PUBLICA"
+Lo Prado, 29 de mayo de 2006.- La Alcaldía decretó hoy:
+Núm. 868.- Visos: Las bases administrativas especiales y especificaciones técnicas para la propuesta pública "Mantención del Arbolado Urbano y Desmalezado de la Vía Pública"; el memorándum N°029-06, de la Dirección de Aseo y Ornato de fecha 20 de abril de 2006, mediante el cual remite las bases administrativas de la licitación del servicio señalado anteriormente; el memorándum N°94 de fecha 22 de mayo de 2006 de Director de Secplac; el memorándum N°187 de fecha 25 de mayo de 2006 de la Dirección de Asesoría Jurídica mediante el cual informa que las bases de que se trata se ajustan a derecho y solicita se dicte el respectivo decreto que las apruebe; el visto bueno anotado por el Sr. Alcalde al margen de este último documento; y
+Teniendo presente: Las facultades que me confiere la ley N°18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
