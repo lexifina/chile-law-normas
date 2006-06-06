@@ -1,0 +1,1 @@
+Exclúyase a don Ramón Antonio Espejo Fuenzalida (RUN 3.180.070-6) de la Tercera Nómina Nacional de Síndicos fijada mediante decreto de Justicia Nº 97, de 23 de enero de 2004, tomado razón por la Contraloría General de la República el 12 de marzo del mismo año.
