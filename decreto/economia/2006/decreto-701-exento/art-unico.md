@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 114 de 2005, modificado mediante decretos exentos Nº 392 y Nº 1.306, de 2005, Nº 36, Nº 242 y Nº 274, de 2006, todos del Ministerio de Economía, Fomento y Reconstrucción, que sometió la pesquería artesanal de Merluza del sur Merluccius australis de la XI Región al Régimen Artesanal de Extracción, en el sentido de incorporar la siguiente organización de pescadores artesanales:
+Flota Sur 2: Cooperativa de Pescadores Milenaria de Caleta Andrade, Rol Nº 4357.
