@@ -1,0 +1,1 @@
+- Nelson Fierro Pino, Secretario Regional Ministerial de Transportes y Telecomunicaciones (S), Novena Región de la Araucanía.
