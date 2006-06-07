@@ -1,0 +1,8 @@
+MODIFICA RESOLUCION EXENTA Nº 101, DE 2006, DISPONE ASIGNACION DE RECURSOS POR ALTERNATIVA DE POSTULACION, TRAMOS Y/O TITULOS DENTRO DE LA REGION QUE SE DESTINARAN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO; Y APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL TITULO I, SUBSIDIO GENERAL; TITULO II, SUBSIDIO DE INTERES TERRITORIAL; TITULO III, SUBSIDIO DE REHABILITACION PATRIMONIAL, CORRESPONDIENTES AL PRIMER LLAMADO NACIONAL 2006; Y DEJA SIN EFECTO SOLICITUDES DE POSTULACION AL LLAMADO REFERIDO
+Santiago, 5 de junio de 2006.- Hoy se resolvió lo que sigue:
+Núm. 1.783 exenta.- Visto: El D.S. N° 40 (V. y U.), de 2004, que regula el Sistema de Subsidio Habitacional, en especial lo previsto en sus artículos 16, 17, 18 y 19 y en los Títulos I, II y III del Capítulo II de dicho reglamento; la resolución exenta N° 101, de este Ministerio, de fecha 13 de enero de 2006, publicada en el Diario Oficial del 23 de enero de 2006; y,
+Considerando:
+a) Que por el número 1º de la resolución exenta N° 101, de este Ministerio, de 2006, se llamó a postulación nacional al primer llamado 2006 del Sistema de Subsidio Habitacional, en sus Títulos I, II y III, fijándose los recursos destinados a cada Título.
+b) Que se hace necesario modificar la forma de distribución de recursos por Título, Región, alternativa de postulación y tramo de precio de vivienda dispuesta para dicho llamado, con el objeto de lograr una mejor utilización de los recursos dispuestos para ese llamado;
+c) Que el D.S. Nº 40 (V. y U.), de 2004, establece algunas inhabilidades para postular al Sistema de Subsidio Habitacional, así como las causales por las cuales este Ministerio podrá dejar sin efecto las solicitudes para postular a dicho beneficio, dicto la siguiente,
+Resolución:
