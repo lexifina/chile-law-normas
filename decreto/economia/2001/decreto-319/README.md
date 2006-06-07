@@ -1,6 +1,6 @@
 # Decreto 319 de 2001, Ministerio de Economía: APRUEBA REGLAMENTO DE MEDIDAS DE PROTECCION, CONTROL Y ERRADICACION DE ENFERMEDADES DE ALTO RIESGO PARA LAS ESPECIES HIDROBIOLOGICAS. DEROGA DECRETO Nº 162, DE 1985
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=194194&idVersion=2003-12-09>
-- Date: 2003-12-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de diciembre de 2003 (2003-12-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=194194&idVersion=2006-06-07>
+- Date: 2006-06-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de junio de 2006 (2006-06-07))
 - Text layer: html
-- Units: 83
+- Units: 84
