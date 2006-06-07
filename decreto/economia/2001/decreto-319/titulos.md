@@ -5,12 +5,13 @@ TITULO III De los programas sanitarios
 TITULO IV De la zonificacion
 TITULO V De los centros de cultivo
 TITULO VI De los centros de experimentación
-TITULO VII De las plantas procesadoras o reductoras
+TITULO VII DE LAS PLANTAS PROCESADORAS O REDUCTORAS Y DE LOS CENTROS DE MATANZA
 TITULO VIII De la producción de ovas de peces
 TITULO IX De la introducción de enfermedades de alto riesgo
-TITULO X Del transporte de especies hidrobiologicas y sus muestras
+Título X DE LOS VIVEROS O CENTROS DE ACOPIO
+TITULO XI Del transporte de especies hidrobiologicas y sus muestras
 TITULO XII De los tratamientos terapéuticos y profilácticos
-TITULO XII Del Comité Técnico
-TITULO XIII De los laboratorios de diagnóstico
-TITULO XIV Disposiciones Varias
+TITULO XIII Del Comité Técnico
+TITULO XIV De los laboratorios de diagnóstico
+TITULO XV Disposiciones Varias
 Disposiciones transitorias

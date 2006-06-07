@@ -1,11 +1,9 @@
 Artículo 2º. Para los efectos del presente Reglamento se dará a los siguientes términos los significados que se indican:
 1) Acuicultura: actividad que tiene por objeto la producción de especies hidrobiológicas organizada por el hombre.
-2) Análisis de riesgo: procedimiento de
-identificación y estimación de los riesgos asociados a una situación sanitaria particular y la evaluación de las consecuencias de la aceptación de esos riesgos.
+2) Análisis de riesgo: procedimiento de identificación y estimación de los riesgos asociados a una situación sanitaria particular y la evaluación de las consecuencias de la aceptación de esos riesgos.
 3) Autoridad oficial: órgano o institución que de conformidad a la legislación del país de origen es competente para fiscalizar, supervisar o garantizar la aplicación de las medidas zoosanitarias y fitosanitarias y otorgar los certificados correspondientes.
 4) Brote o foco: aparición identificada de casos de una enfermedad en una población de especies hidrobiológicas provocados por un agente infeccioso, asociados a mortalidades o signos clínicos.
-5) Centro o centro de cultivo: lugar e
-infraestructura donde se realizan actividades de acuicultura.
+5) Centro o centro de cultivo: lugar e infraestructura donde se realizan actividades de acuicultura.
 6) Centro de experimentación: lugar e infraestructura donde se mantienen o cultivan especies hidrobiológicas en condiciones controladas, con fines experimentales en el ámbito sanitario, con excepción de aquellos vinculados a laboratorios farmacéuticos.
 7) Control: conjunto de procedimientos que permiten disminuir la incidencia y prevalencia de una determinada enfermedad en una población de especies hidrobiológicas.
 8) Destrucción: operación de eliminación de material de alto riesgo por métodos que impiden la propagación de agentes patógenos.
@@ -30,3 +28,4 @@ infraestructura donde se realizan actividades de acuicultura.
 27) Virulencia: grado de patogenicidad de un organismo.
 28) Zona de vigilancia: zona geográfica delimitada por el Servicio que se sujeta a medidas de vigilancia o control rigurosas por encontrarse en el área aledaña a una zona infectada.
 29) Zonificación: delimitación de zonas geográficas o hidrográficas en función de la presencia o ausencia de enfermedades de alto riesgo y/o de su agente causal.
+30) Vivero o centro de acopio: Establecimiento que tiene por objeto la mantención temporal de recursos hidrobiológicos provenientes de centros de cultivo o actividades extractivas autorizados, para su posterior comercialización o transformación. 31) Centro de matanza: Establecimiento que tiene por objeto el sacrificio, desangrado y eventual eviscerado de recursos hidrobiológicos, para su posterior transformación. Se entenderá también por centro de matanza, los pontones destinados a los objetos antes indicados, sólo respecto de recursos hidrobiológicos provenientes de cultivo, quedando los demás sometidos a lo dispuesto en el artículo 162 de la ley.
