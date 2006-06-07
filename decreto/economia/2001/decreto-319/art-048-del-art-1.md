@@ -7,4 +7,4 @@ e) durante el traslado los individuos serán manipulados y mantenidos en condici
 f) el agua utilizada en el transporte terrestre solamente podrá ser cambiada en instalaciones autorizadas por el Servicio, de manera de mantener la calidad sanitaria de los ejemplares transportados, así como la del cuerpo de agua receptor;
 g) los ejemplares deberán estar debidamente identificados, indicando lugar de origen, destino y especie;
 h) el envío deberá ir acompañado de un documento que acredite la procedencia de las especies transportadas conforme a la normativa vigente;
-i) en el caso que se utilicen embarcaciones que requieran renovación constante de agua, deberán cumplirse las condiciones específicas que establezcan los programas sanitarios correspondientes.
+i) en el caso que se utilicen embarcaciones, sea que requieran o no de renovación constante de agua, deberán cumplirse las condiciones específicas que establezcan los programas sanitarios correspondientes.
