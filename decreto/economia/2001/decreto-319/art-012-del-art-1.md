@@ -10,4 +10,5 @@ h) procedimiento de desinfección de ovas;
 i) procedimiento de transporte,
 j) sistema de registro de datos y,
 k) procedimiento para la investigación oficial de enfermedades de etiología desconocida.
-l) procedimiento de control de los tratamientos terapéuticos y profilácticos, incluyendo las respectivas metodologías de análisis."
+l) procedimiento de control de los tratamientos terapéuticos y profilácticos, incluyendo las respectivas metodologías de análisis.
+m) Operación de viveros o centros de acopio.
