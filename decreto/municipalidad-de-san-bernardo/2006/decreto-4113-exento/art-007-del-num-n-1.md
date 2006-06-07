@@ -1,0 +1,1 @@
+Artículo 7º: El reglamento privilegiará el uso de las instalaciones por toda clase de organizaciones comunitarias e instituciones, velando por que la mayor cantidad de personas de la comuna tengan acceso a ellos. Asimismo, procurará que el uso solicitado por personas naturales no vaya en desmedro de las organizaciones comunitarias o funcionales.
