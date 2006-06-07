@@ -1,0 +1,1 @@
+Artículo 1º: La presente ordenanza se aplicará respecto de los recintos de propiedad municipal que sean aptos para el desarrollo de actividades deportivas del tipo competitivo o recreativo, y que no se encuentren cedidos en comodato o administración a alguna organización comunitaria o funcional.
