@@ -1,0 +1,1 @@
+2º.- Copia del presente decreto alcaldicio deberá publicarse en el Diario Oficial de la República el que, para dicho efecto, debe ser considerado como proveedor único, en los términos del artículo 8º letra d) de la ley Nº 19.886, de bases sobre contratos administrativos de suministros y prestación de servicios.
