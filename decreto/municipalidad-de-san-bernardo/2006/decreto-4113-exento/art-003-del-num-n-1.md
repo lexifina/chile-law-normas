@@ -1,0 +1,1 @@
+Artículo 3º: Será responsabilidad municipal la aplicación e implementación de las medidas indicadas en el art. 2º a través de sus organismos pertinentes, como son la Oficina de Prevención de Riesgos y el Departamento de Desarrollo Sustentable.
