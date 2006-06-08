@@ -1,0 +1,1 @@
+Artículo 2°.- La definición del porcentaje de los aportes establecidos en el artículo 36 letra b) y la dictación de la resolución señalada en el artículo 23, se harán efectivos dentro de los 30 días siguientes a la publicación en el Diario Oficial de este reglamento y tendrán vigencia hasta el 31 de diciembre de 2006.
