@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Asociación Voluntariado Internacional Mujer Educación Desarrollo", que podrá usar también el nombre "O.N.G. Vides Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 15, con fecha 18 de enero de 2006, ante el Notario Público Interino de La Cisterna, don Luis Alberto Maldonado Concha.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
