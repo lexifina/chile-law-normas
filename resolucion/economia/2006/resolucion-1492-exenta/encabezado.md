@@ -1,0 +1,3 @@
+RECTIFICA RESOLUCION N° 1.394, DE 2006
+Núm. 1.492 exenta.- Valparaíso, 2 de junio de 2006.- Visto: Lo informado por el Departamento de Análisis Sectorial de la Subsecretaría de Pesca en memorándum (D.D.P.) Nº 251, de fecha 18 de mayo de 2006; lo dispuesto en el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822, Nº 19.849 y Nº19.880; los decretos exentos Nº 1.557 de 2005, Nº 273, N°290 y Nº 374, todos de 2006, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones exentas Nº 516, Nº 837, Nº 1.329 y Nº 1.394, todas de 2006, de esta Subsecretaría,
+Resuelvo:
