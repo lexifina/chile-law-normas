@@ -91,9 +91,10 @@ g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Reg
 h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 36.357 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 35.266 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 1.091 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 77.157 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 74.842 toneladas a ser capturadas en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
-- 1.006 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
+i) Pesquería artesanal de Sardina común
+Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 77.157 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 74.842 toneladas a ser capturadas en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006, y
+- 2.315 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 61.287 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 59.448 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 1.839 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
