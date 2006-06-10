@@ -1,0 +1,10 @@
+ACUERDO DE COMPLEMENTACION ECONOMICA Nº35 CELEBRADO ENTRE LOS GOBIERNOS DE LOS ESTADOS PARTES DEL MERCOSUR Y EL GOBIERNO DE LA REPUBLICA DE CHILE
+Cuadragesimosegundo Protocolo Adicional
+Los Plenipotenciarios de la República Argentina, de la República Federativa del Brasil, de la República del Paraguay y de la República Oriental del Uruguay, en su condición de Estados Partes del Mercado Común del Sur (MERCOSUR) por una parte, y de la República de Chile por la otra, acreditados por sus respectivos Gobiernos según poderes que fueron otorgados en buena y debida forma, depositados oportunamente en la Secretaría General de la Asociación Latinoamericana de Integración (ALADI).
+Visto: La resolución MCS-CH Nº 07/05,
+Convienen:
+Artículo 1º.- Modificar el numeral 3 de las observaciones del ítem relativo a vinos finos de mesa (NALADISA 2204.21.10) registradas en el Anexo 7 del Acuerdo, referente al grado alcohólico máximo permitido, de 13 grados para 14 grados.
+Artículo 2º.- El presente Protocolo entrará en vigor bilateralmente en la fecha en que la República de Brasil y la República de Chile informen a la Secretaría General de la ALADI que lo han incorporado a su derecho interno, en los términos de sus respectivas legislaciones.
+La Secretaría General de la ALADI será depositaria del presente Protocolo, del cual enviará copias debidamente autenticadas a los Gobiernos signatarios.
+En fe de lo cual, los respectivos Plenipotenciarios suscriben el presente Protocolo en la ciudad de Montevideo, a los veintiséis días del mes de setiembre de dos mil cinco, en un original en los idiomas español y portugués, siendo ambos textos igualmente válidos.
+Por el Gobierno de la República Argentina, Juan Carlos Olima.- Por el Gobierno de la República Federativa del Brasil, Bernardo Pericás Neto.- Por el Gobierno de la República del Paraguay, Juan Carlos Ramírez Montalbetti.- Por el Gobierno de la República Oriental del Uruguay, Jorge Jure.- Por el Gobierno de la República de Chile, Carlos Appelgren Balbontín.
