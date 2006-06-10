@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Fundación Granja Educativa Terapéutica Caracol", pudiendo emplear como nombre de fantasía la denominación abreviada de "Fundación Granja Caracol", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de diciembre de 2005 y 9 de marzo de 2006, ambas otorgadas en la Notaría Pública de Santiago de don Eduardo Avello Concha.
