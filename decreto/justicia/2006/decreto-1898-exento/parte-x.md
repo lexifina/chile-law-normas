@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación Cultural del Hospital del Salvador", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de enero y 22 de marzo de 2006, ambas otorgadas en la Notaría Pública de Santiago de don Félix Jara Cadot.
