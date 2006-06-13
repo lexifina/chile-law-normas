@@ -1,0 +1,1 @@
+Desígnase a contar del 26 de mayo de 2006 a doña Ida del Carmen Mendoza Jarpa, RUT 6.508.537-2, Planta de Directivos, Jefe Oficina grado 13º EU, para que ejerza la función de Tesorero Provincial en la Tesorería Provincial de Chiloé.
