@@ -1,0 +1,33 @@
+PROMULGA PLAN REGULADOR COMUNAL DE SAN BERNARDO Y LO HERRERA
+Núm. 3.855 exento.- San Bernardo, mayo 2 de 2006.- Vistos:
+- Las publicaciones en el periódico La Tercera, ejemplares de los días 6, 20 y 27 de julio de 2003, anunciando exposiciones, el período de exposición pública y la celebración de audiencia pública de observaciones del Plan Regulador Comunal de San Bernardo;
+- La certificación del Sr. Secretario Municipal, de haberse despachado carta invitación certificada a las organizaciones funcionales y territoriales, y personeros relevantes de la comuna, a charlas expositivas del Plan Regulador Comunal;
+- La certificación del Sr. Secretario Municipal, de la celebración de cuatro (4) charlas expositivas del Plan Regulador Comunal, efectuadas con fechas 16, 18, 23 y 25 de julio de 2003;
+- La certificación del Sr. Secretario Municipal, de haberse llevado a efecto sesión del CESCO para charla expositiva de Plan Regulador Comunal, con fecha 25 de julio de 2003;
+- La certificación del Sr. Secretario Municipal, de haberse llevado a efecto el período de exposición pública del Plan Regulador Comunal, por treinta (30) días, entre el 28 de julio de 2003 y 26 de agosto de 2003;
+- La certificación del Sr. Secretario Municipal, de haberse llevado a efecto la audiencia pública de observaciones del Plan Regulador Comunal, el día 28 de agosto de 2003;
+- La certificación del Sr. Secretario Municipal, de haberse cumplido el plazo de observaciones al Plan Regulador Comunal, entre los días 29 de agosto de 2003 y 12 de septiembre de 2003, y la recepción de 20 presentaciones de interesados dentro de dicho plazo;
+- El pronunciamiento de Aguas Andinas, sobre el Estudio de Factibilidad de Agua Potable y Alcantarillado, emitido mediante carta N° 6.112, de fecha 6 de abril de 2004;
+- El pronunciamiento de la Secretaría Ministerial Metropolitana de Transportes y Telecomunicaciones, sobre el Estudio de Capacidad Vial, contenido en Ordinario S.M./AGD/N° 5.007, de fecha 19 de julio de 2004;
+- El Informe del Estudio de Análisis de Capacidad Vial, emitido por la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, contenida en Ordinario N° 3.914, de fecha 22 de diciembre de 2003;
+- La Resolución Exenta N° 150, de la Comisión Regional del Medioambiente de la Región Metropolitana de Santiago, de fecha 5 de mayo de 2004, con firma electrónica, que contiene la calificación ambiental favorable del Plan Regulador Comunal de San Bernardo;
+- La certificación del Sr. Secretario Municipal, sobre acuerdos N° 707 al N° 713, de respuesta a las observaciones recibidas, adoptados por el H. Concejo Municipal, en sesión extraordinaria N° 125, celebrada con fecha 23 de julio de 2004;
+- La certificación del Sr. Secretario Municipal, sobre acuerdos N° 714 a N° 723, de respuesta a las observaciones recibidas, adoptados por el H. Concejo Municipal, en sesión extraordinaria N° 126, celebrada con fecha 27 de julio de 2004;
+- La certificación del Sr. Secretario Municipal, sobre acuerdo N° 724, de aprobación del Plan Regulador Comunal, adoptado por el H. Concejo Municipal, en sesión extraordinaria N° 126, celebrada con fecha 27 de julio de 2004;
+- La certificación del Sr. Secretario Municipal, de haberse llevado a efecto sesión del CESCO con fecha 15 de noviembre de 2004, convocada expresamente para informar de las observaciones recibidas de la comunidad al proyecto de Plan Regulador Comunal, las respuestas entregadas por el municipio y la aprobación del proyecto por el H. Concejo Municipal;
+- El oficio ordinario N° 4.210, del SEREMI de Vivienda y Urbanismo de la Región Metropolitana de Santiago, de fecha 10 de diciembre de 2004, mediante el cual se pide complementar la documentación remitida;
+- El acuerdo del H. Concejo Municipal, adoptado en sesión extraordinaria de fecha 14 de diciembre de 2004, por el cual se autoriza a la Sra. Alcaldesa proceder a retirar el proyecto de Plan Regulador Comunal de San Bernardo y localidad de Lo Herrera;
+- El oficio ordinario N° 2.184, de la Ilustre Municipalidad de San Bernardo, de fecha 16 de diciembre de 2004, mediante el cual se informa del pronto cumplimiento de las primeras observaciones efectuadas por la Secretaría Regional Metropolitana de Vivienda y Urbanismo;
+- El oficio ordinario N° 568, del SEREMI de Vivienda y Urbanismo de la Región Metropolitana de Santiago, de fecha 21 de febrero de 2005, que contiene observaciones a los antecedentes administrativos y técnicos que componen la presentación;
+- El oficio ordinario N° 437, de la Ilustre Municipalidad de San Bernardo, de fecha 18 de marzo de 2005, que responde las observaciones formuladas por la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo;
+- El oficio ordinario N° 1.113, del SEREMI de Vivienda y Urbanismo de la Región Metropolitana de Santiago, de fecha 7 de abril de 2005, que requiere complementar antecedentes;
+- El oficio ordinario N° 2.185, del SEREMI de Vivienda y Urbanismo de la Región Metropolitana de Santiago, de fecha 29 de junio de 2005, que emite informe técnico favorable sobre los antecedentes administrativos y técnicos que conforman el Proyecto de Plan Regulador Comunal de San Bernardo;
+- El oficio ordinario N° 2.036, de la Ilustre Municipalidad de San Bernardo, de fecha 24 de noviembre de 2005, dirigido el Jefe de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo;
+- El ordinario N°11, del Jefe de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, de fecha 10 de enero de 2006;
+- El oficio ordinario N° 40, de la Contraloría General de la República, de fecha 2 de enero de 2006;
+- El oficio interno N° 36, de la Dirección de Asesoría Jurídica, de fecha 12 de enero de 2006;
+- El oficio interno N° 36, de la Secretaría Comunal de Planificación, de fecha 16 de enero de 2006;
+- El oficio ordinario N° 323, de la Ilustre Municipalidad de San Bernardo, de fecha 8 de febrero de 2006;
+- El oficio interno N° 11, de la Alcaldía de San Bernardo, de fecha 8 de febrero de 2006;
+- Lo dispuesto en los artículos 41 y siguientes de la Ley General de Urbanismo y Construcciones, lo normado en la Ordenanza General de Urbanismo y Construcciones y lo establecido en el artículo 65 letra b) de la ley N° 18.695, Orgánica Constitucional de Municipalidades; y demás facultades que me confiere este último cuerpo legal:
+Decreto:
