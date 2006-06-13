@@ -1,0 +1,1 @@
+Desígnase a contar del 25 de mayo de 2006 a don Víctor Fabián Hernández Frías, RUT 10.168.482-2, Planta de Directivos, Jefe Oficina grado 12º EU, para que ejerza la función de Tesorero Provincial en la Tesorería Provincial de Linares.
