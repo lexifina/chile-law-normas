@@ -1,0 +1,1 @@
+1. Pónese término a contar del 23 de mayo de 2006, a la designación de don José Luis Moreira Gutiérrez, RUT Nº 6.558.838-2, como miembro titular y Presidente de la Comisión de Apelaciones dispuesta por el decreto Nº 89 de 1996 de este Ministerio.
