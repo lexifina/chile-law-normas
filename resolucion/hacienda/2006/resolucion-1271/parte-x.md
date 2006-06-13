@@ -1,0 +1,2 @@
+Desígnase a la abogada doña María Isabel Barraza Bravo, RUT 1.349.102-9, Planta de Profesionales grado 12º EU, para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en las comunas de Ñuñoa y Peñalolén de la Región Metropolitana.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Santiago Oriente.
