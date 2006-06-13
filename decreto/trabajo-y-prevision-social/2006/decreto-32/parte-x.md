@@ -1,0 +1,1 @@
+1. Pónese término a contar del 23 de mayo de 2006, a la designación de don Gustavo Ernesto Molina Martínez, RUT Nº 3.189.614-2, como miembro titular y Presidente de la Comisión Ergonómica Nacional, dispuesta por el decreto Nº 42, del 18 de mayo de 2005.
