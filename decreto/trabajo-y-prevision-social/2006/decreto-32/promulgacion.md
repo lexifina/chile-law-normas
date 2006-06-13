@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- Osvaldo Andrade Lara, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Lissette García Bustamante, Subsecretaria de Previsión Social.
