@@ -38,21 +38,11 @@ Con signos de ingesta alcohólica o con hálito
 alcohólico 1
 Ebriedad manifiesta 2
 Estado de coma 3
-. Observaciones clínicas acerca de la presencia de
-Traumatismo Cráneo-Encefálico o de síntomas y/o signos
-del consumo de otras drogas por el examinado, u otras
-que serán relevantes para la determinación del estado de
-ebriedad y para la interpretación de su resultado.
-. Nombre completo del médico que efectuó la
-extracción de la muestra, escrito al menos con letra de
-molde, rut y su firma.
-. Impresión dactilar del pulgar derecho del
-examinado.
-. Número de Placa y firma del funcionario policial
-que solicitó la toma de la muestra.
-. Número del parte de Carabineros mediante el cual
-se dio cuenta de los hechos que motivaron la toma de
-muestra.
+. Observaciones clínicas acerca de la presencia de Traumatismo Cráneo-Encefálico o de síntomas y/o signos del consumo de otras drogas por el examinado, u otras que serán relevantes para la determinación del estado de ebriedad y para la interpretación de su resultado.
+. Nombre completo del médico que efectuó la extracción de la muestra, escrito al menos con letra de molde, rut y su firma.
+. Impresión dactilar del pulgar derecho del examinado.
+. Número de Placa y firma del funcionario policial que solicitó la toma de la muestra.
+. Número del parte de Carabineros mediante el cual se dio cuenta de los hechos que motivaron la toma de muestra.
 . Comisaría u otra unidad policial emisora del parte.
 . Juzgado al que se envía el parte de Carabineros.
 El formato tipo y las dimensiones corresponden al documento que proporcionará el Servicio Médico Legal denominado ''Boleta de Alcoholemia''.
@@ -116,8 +106,7 @@ E1.- Cuando se reciban oficios (Ordenes Judiciales) de los Tribunales o del Mini
 Tratándose de oficios que reiteren una solicitud de alcoholemia y habiéndose despachado el informe original, los datos de identificación del tribunal y el número de causa se ingresarán en los campos correspondientes a la emisión de copias de informe. Lo mismo se hará en caso de que los datos de la nueva solicitud no coincidan con los originales.
 Si el oficio recibido desde el tribunal se refiere a una muestra de una persona cuyo nombre o datos generales, que permitan establecer su identidad, no figura en la base de datos, se emitirá un oficio respuesta, comunicando al tribunal que no se halla registrada la muestra de la persona según los antecedentes enviados. El oficio será firmado por el Jefe del Departamento Laboratorio.
 Si el oficio recibido desde el tribunal se refiere a un examen procedente de un peritaje tanatológico o de Sexología Forense, o de cualquier otro peritaje clínico realizado en un establecimiento del Servicio Médico Legal, se realizarán las acciones necesarias a fin de enviar al tribunal el resultado del examen, procurando que a la brevedad éste reciba respuesta a la solicitud realizada al Servicio. Será responsabilidad del Servicio el entregar respuestas diligentes a los tribunales de justicia, sin perjuicio de la naturaleza de las muestras a que se refieran las solicitudes de estos órganos jurisdiccionales.
-El Servicio deberá responder mediante copia las solicitudes de informes de alcoholemia que efectúe un Fiscal que instruya un Sumario Administrativo.
-Previo a ello se deberá solicitar a dicho Fiscal la acreditación de su condición por medio de los actos administrativos dictados por autoridad competente y los documentos emanados de los Tribunales de Justicia o del Ministerio Público que lo faculten para acceder al resultado de la pericia, encontrándose eximidos de dicha autorización los Fiscales de la Contraloría General de la República. Esta norma será aplicable a la instrucción de Sumarios Administrativos y no se extiende a las Investigaciones Sumarias.
+El Servicio deberá responder mediante copia las solicitudes de informes de alcoholemia que efectúe un Fiscal que instruya un Sumario Administrativo o Investigación Sumaria. Previo a ello se deberá solicitar a dicho Fiscal la acreditación de su condición por medio de los actos administrativos dictados por autoridad competente y los documentos emanados de los Tribunales de Justicia o del Ministerio Público que lo faculten para acceder al resultado de la pericia, encontrándose eximidos de dicha autorización los Fiscales de la Contraloría General de la República.
 E2.- Los informes de alcoholemia serán impresos, en papel continuo y seriado con isotipo del Servicio, una vez concluido el proceso analítico y serán archivados en orden correlativo a la espera de la orden judicial que los solicite.
 El resultado del examen será estampado adicionalmente sobre el formulario del informe, ya impreso, con máquina protectora de cheques. En el caso de las regiones se tipeará manualmente cada informe y se estampará en forma manuscrita el resultado, mientras no cuenten con la referida máquina.
 Los informes no podrán presentar enmiendas de ninguna naturaleza, y frente a cualquier error en su preparación se deberá reemplazar por un nuevo documento.
