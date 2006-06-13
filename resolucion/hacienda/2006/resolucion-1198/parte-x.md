@@ -1,0 +1,1 @@
+Desígnase a contar del 15 de mayo de 2006 a don Marcos Antonio Maldonado Rodríguez, RUT 11.181.315-9, Planta de Directivos, Jefe Oficina grado 12º EU, para que ejerza la función de Tesorero Provincial en la Tesorería Provincial de Vallenar.
