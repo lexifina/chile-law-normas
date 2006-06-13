@@ -1,0 +1,3 @@
+AUTORIZA A CORPORACION NIÑO LEVANTATE PARA EFECTUAR COLECTA PUBLICA
+Núm. 852.- Santiago, 4 de mayo de 2006 .- Visto: Lo solicitado por la entidad denominada Corporación Niño, Levántate, mediante presentaciones de 05.09.05. y 06.04.06.; Lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones, la Ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; Art. 2º de la ley Nº 19.175; DFL. Nº 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96 de la Contraloría General de la República, y sus posteriores modificaciones.
+Resuelvo:
