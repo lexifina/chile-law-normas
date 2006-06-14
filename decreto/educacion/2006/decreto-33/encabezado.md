@@ -1,0 +1,5 @@
+MODIFICA DECRETO Nº 313 DE 2002 QUE REGLAMENTA PROGRAMA DE FONDO DE PROYECTOS DE MEJORAMIENTO EDUCATIVO
+Núm. 33.- Santiago, 25 de enero de 2006.- Considerando: Que, el decreto supremo Nº 313, de 2002, modificado por el decreto supremo Nº 160, de 2004 y Nº 55, de 2005, todos del Ministerio de Educación, reglamentó el Programa de Fondo de Proyectos de Mejoramiento Educativo conforme lo dispuesto en la Ley de Presupuestos del Sector Público;
+Que, la Ley de Presupuestos del Sector Público para el año 2006, en su asignación 09.01.03.24.03.148, glosa 8, referida al financiamiento del Proyecto de Mejoramiento Educativo (PME) de Enseñanza Básica y Media, introdujo modificaciones al mencionado cuerpo legal; y
+Visto: Lo dispuesto en la ley Nº 20.083 de Presupuestos para el Sector Público para el año 2006; decreto supremo Nº 313, de 2002, del Ministerio de Educación, que reglamenta el Programa de Fondo de Proyectos de Mejoramiento Educativo y su modificación contenida en el decreto supremo de Educación Nº 160, de 2004 y Nº 55, de 2005; y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile,
+Decreto:
