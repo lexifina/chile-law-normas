@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Pencahue", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el Instrumento protocolizado bajo el Nº1.468, de fecha 30 de marzo de 2006, en la Notaría Pública de Talca, de doña Andrea Soledad Moya Díaz.
