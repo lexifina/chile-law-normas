@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Protección y Difusión Ecológica Tierra del Fuego", la que para todos los efectos podrá utilizar el nombre de "Tierra del Fuego", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de noviembre de 2005 y 28 de febrero de 2006, ambas otorgadas en la Notaría Pública de Santiago, de don Pedro Ricardo Reveco Hormazábal.
