@@ -1,0 +1,1 @@
+Artículo 22: Durante cada año, la DO realizará una verificación de la Potencia Máxima a todas las unidades generadoras del sistema o subsistema. Los costos en que se incurra serán de cargo del propietario o titular de cada unidad generadora.

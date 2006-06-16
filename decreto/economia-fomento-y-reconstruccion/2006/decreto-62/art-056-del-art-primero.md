@@ -1,0 +1,2 @@
+Artículo 56: La Potencia de Suficiencia preliminar de cada unidad generadora se obtendrá mediante un análisis probabilístico, evaluando en valor esperado de la potencia que ella aporta a la Suficiencia de Potencia para el abastecimiento de la Demanda de Punta, considerando el conjunto de las unidades generadoras, su Potencia Inicial, afectada por las reducciones indicadas en el Artículo 50 y Artículo 51 del presente reglamento, y la indisponibilidad forzada de cada unidad.
+La Suficiencia de Potencia del sistema se entenderá igual a uno menos LOLPdm.
