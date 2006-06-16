@@ -1,0 +1,1 @@
+Artículo 5º transitorio: Para efectos de lo dispuesto en el Artículo 29 del presente reglamento, a más tardar 90 días después de que se publique el presente reglamento en el Diario Oficial, la DO deberá determinar la disponibilidad media anual observada durante el año 2004 y 2005 e informar los resultados a la Comisión y a la Superintendencia.

@@ -1,0 +1,3 @@
+Artículo 50: Para iniciar la determinación de la Potencia de Suficiencia preliminar, la Potencia Inicial determinada conforme al presente reglamento, será reducida en un factor proporcional a los consumos propios de cada unidad generadora.
+Los consumos propios de una unidad generadora corresponden a la porción de su potencia bruta utilizada para el abastecimiento exclusivo de sus servicios auxiliares.
+Los consumos que no estén dedicados exclusivamente a los servicios auxiliares de una unidad generadora, deberán ser considerados como un Retiro de Potencia y por ende deberán ser reconocidos por la empresa que corresponda, conforme al presente Título.

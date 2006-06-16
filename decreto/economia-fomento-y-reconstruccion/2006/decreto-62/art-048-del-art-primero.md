@@ -1,0 +1,1 @@
+Artículo 48: Por otra parte, el caudal afluente de cada unidad generadora hidroeléctrica, además del caudal de régimen natural, deberá considerar adecuadamente los caudales de filtraciones, hoyas intermedias, evaporación, caudales ecológicos y los compromisos de riego, según corresponda.

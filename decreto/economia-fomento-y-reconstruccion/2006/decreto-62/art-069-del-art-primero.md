@@ -1,0 +1,2 @@
+Artículo 69: La determinación del balance físico indicado se alcanzará considerando las inyecciones fijas. Sólo podrán ser modificados, proporcionalmente y de manera sucesiva hasta alcanzar el ajuste, todos los Retiros de Potencia contemplados en el balance señalado.
+El procedimiento iterativo de modificación proporcional de los retiros deberá aceptar una tolerancia adecuada a la representación o modelación que se utilice.

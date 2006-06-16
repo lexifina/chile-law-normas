@@ -1,0 +1,1 @@
+Artículo 24: En caso que una unidad generadora no sea programada para operar y por ende no sea posible verificar la Potencia Máxima por parte de la DO durante un año, para dicha unidad generadora se deberá emplear el valor utilizado en el último cálculo definitivo de transferencias de potencia.

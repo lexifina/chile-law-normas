@@ -1,0 +1,1 @@
+Artículo 66: A partir de la Potencia de Suficiencia definitiva, o inyecciones, y los compromisos de Demanda de Punta, o retiros, la DO deberá establecer un balance físico entre las inyecciones y retiros de todas las empresas propietarias de medios de generación operados en sincronismo que participan del cálculo, para cada sistema o subsistema.
