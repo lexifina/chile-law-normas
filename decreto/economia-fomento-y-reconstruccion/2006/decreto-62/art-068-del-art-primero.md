@@ -1,0 +1,1 @@
+Artículo 68: Las empresas propietarias de medios de generación que hayan solicitado participar de las transferencias de potencia, conforme al Artículo 8° del presente reglamento, serán incluidas en el balance físico de inyecciones y retiros conforme al mismo procedimiento indicado en los artículos precedentes.

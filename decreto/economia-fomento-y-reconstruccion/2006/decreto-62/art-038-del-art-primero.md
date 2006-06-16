@@ -1,0 +1,1 @@
+Artículo 38: En sistemas con capacidad instalada de generación hidroeléctrica mayor a 20 %, la Potencia Inicial de cada unidad generadora hidroeléctrica será determinada conforme a las disposiciones establecidas en los artículos siguientes.

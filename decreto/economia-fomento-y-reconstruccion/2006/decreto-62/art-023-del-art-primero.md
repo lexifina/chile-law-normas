@@ -1,0 +1,2 @@
+Artículo 23: Los criterios y condiciones bajo los cuales se debe realizar tal verificación deberán ser transparentes, no discriminatorios e informados con la debida antelación al propietario de la unidad generadora respectiva.
+Restricciones tales como bajo nivel del embalse o estanque de regulación, restricciones o congestiones en el Sistema de Transmisión, compromisos de riego, caudales afluentes deprimidos, interrupción en el suministro del Insumo Principal o Alternativo, u otras restricciones equivalentes, impedirán la ejecución de la referida verificación.

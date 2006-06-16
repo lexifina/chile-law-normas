@@ -1,0 +1,1 @@
+Artículo 64: Cada DO deberá llevar un registro de la potencia promedio horaria de cada uno de los clientes de las empresas propietarias u operadoras de medios de generación que participan de las transferencias de potencia en cada sistema o subsistema.
