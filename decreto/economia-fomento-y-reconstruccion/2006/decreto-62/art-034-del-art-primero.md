@@ -1,0 +1,2 @@
+Artículo 34: Los autoproductores deberán demostrar a la DO que están en condiciones de aportar excedentes obtenidos de capacidad instalada y demanda, de procesos dependientes e integrados, para ser representados como una central de potencia igual a su excedente de potencia.
+A partir de la Potencia Inicial del inciso precedente, cada autoproductor se incorporará al procedimiento de cálculo de las transferencias de potencia de manera equivalente al resto de las unidades generadoras, conforme a las disposiciones que se establecen en el presente reglamento.

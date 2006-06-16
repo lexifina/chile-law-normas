@@ -1,0 +1,1 @@
+Artículo 27: Los procedimientos y condiciones de aplicación que resulten necesarios para dar cumplimiento al control estadístico y verificaciones citadas precedentemente, serán establecidos en la norma técnica respectiva.

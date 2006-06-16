@@ -1,0 +1,2 @@
+Artículo 65: A partir de la Demanda de Punta del sistema o subsistema, y para cada una de las horas que determinan la señalada Demanda de Punta, se deberá determinar el Retiro de Potencia que se debe asignar a cada generador.
+Dicho Retiro de Potencia será determinado como el promedio de la demanda de potencia horaria consumida durante las horas que determinan la Demanda de Punta del sistema o subsistema, según corresponda.

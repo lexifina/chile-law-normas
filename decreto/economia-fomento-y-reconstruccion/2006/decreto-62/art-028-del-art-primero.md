@@ -1,0 +1,2 @@
+Artículo 28: A cada unidad generadora se le asignará una Potencia Inicial, menor o igual a su Potencia Máxima, la cual caracterizará la potencia que cada unidad puede aportar al sistema, en función de la incertidumbre asociada a la disponibilidad del Insumo Principal de generación.
+En caso que un Insumo Principal de generación presente incertidumbre respecto de su disponibilidad futura, la Potencia Inicial de cada unidad generadora deberá considerar los niveles de restricción observados para dicho insumo.

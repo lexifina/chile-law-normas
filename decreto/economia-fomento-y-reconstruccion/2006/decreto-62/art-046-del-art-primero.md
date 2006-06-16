@@ -1,0 +1,1 @@
+Artículo 46: Si como resultado de la prorrata indicada en el artículo precedente, la Potencia Inicial de alguna unidad generadora fuese mayor a su Potencia Máxima, se computará una Potencia Inicial igual a la Potencia Máxima y el resto de las unidades generadoras aumentarán su Potencia Inicial de manera proporcional.

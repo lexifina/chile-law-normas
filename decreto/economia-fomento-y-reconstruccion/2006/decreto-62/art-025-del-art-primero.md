@@ -1,0 +1,3 @@
+Artículo 25: La DO deberá llevar un control estadístico de los estados operativos de las unidades generadoras con el fin de representar los diversos estados y/o limitaciones que presenta la oferta de potencia de las mismas.
+Para tal efecto, se establecerá un Estado Disponible, un Estado No Disponible y los Estados Deteriorados que correspondan, en función de las características de cada unidad generadora, a fin de dar cumplimiento a lo señalado en el Título IV, Capítulo 2, del presente reglamento.
+A partir de los estados en que cada unidad estuvo en operación e indisponible, se deberá construir la indisponibilidad forzada a que se refiere el Artículo 52 y siguientes del presente reglamento.
