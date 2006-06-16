@@ -1,0 +1,1 @@
+Artículo 47: A las unidades generadoras que se encuentren en serie hidráulica se les aplicarán los mismos procedimientos indicados en los artículos precedentes, correspondiéndoles como caudal regulado la Potencia Inicial de la unidad generadora respectiva que se encuentra aguas arriba, convertida a caudal afluente equivalente promedio anual.

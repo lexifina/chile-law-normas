@@ -1,0 +1,2 @@
+Artículo 29: En caso que un Insumo Principal de generación sea suministrado desde redes o sistemas de transporte internacional como gasoductos o poliductos, la Potencia Inicial se determinará en base a la menor disponibilidad media anual observada, para los últimos 5 años anteriores al año de cálculo, para cada unidad generadora en forma independiente.
+Para tal efecto, la DO deberá implementar un control estadístico de la disponibilidad de los insumos indicados en el inciso precedente, conforme a lo indicado en el Artículo 26 del presente reglamento.
