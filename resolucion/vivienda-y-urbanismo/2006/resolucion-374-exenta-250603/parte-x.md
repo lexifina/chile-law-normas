@@ -1,0 +1,1 @@
+1.- Déjase sin efecto la resolución exenta Nº 232 del 20.04.2006 de esta Secretaría Ministerial, que convocó al concurso público del Programa Fondo Solidario, señalado en el visto a) de la presente resolución.
