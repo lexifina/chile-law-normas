@@ -1,0 +1,1 @@
+Artículo 73: Las unidades generadoras que se conecten en el Sistema de Distribución deberán considerarse inyectando potencia en la barra de más alta tensión de la subestación de distribución primaria asociada a dicha unidad.

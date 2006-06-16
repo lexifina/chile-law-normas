@@ -1,0 +1,1 @@
+Artículo 37: En sistemas con capacidad instalada de generación hidroeléctrica menor o igual a 20 %, para cada año de cálculo la Potencia Inicial de cada unidad generadora hidroeléctrica será determinada como el promedio de la potencia inyectada al sistema durante las horas de control tarifario de la potencia a clientes sometidos a regulación de precios.

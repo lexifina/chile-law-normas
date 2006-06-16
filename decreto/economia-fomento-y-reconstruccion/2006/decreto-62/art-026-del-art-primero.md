@@ -1,0 +1,2 @@
+Artículo 26: Además del control estadístico señalado en el artículo anterior, la DO deberá llevar un control estadístico de la disponibilidad de cualquier Insumo Principal suministrado desde redes o sistemas de transporte internacional como gasoductos o poliductos, para cada unidad generadora en forma independiente, en base al nivel diario de restricción.
+A partir de lo anterior, la DO establecerá el año de menor disponibilidad media anual a que se refiere el Artículo 29 y siguientes del presente reglamento, para cada unidad generadora en forma independiente.

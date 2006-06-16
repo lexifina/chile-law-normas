@@ -1,0 +1,3 @@
+Artículo 5°: Las reliquidaciones a que se refiere el artículo anterior deberán ser pagadas aplicando la tasa de interés corriente para operaciones no reajustables de menos o más de 90 días, según sea la fecha de devengo en relación con la del pago de las deudas.
+El interés se entenderá devengado a partir del término que expiraba el día 22 de cada mes siguiente a aquel en que se efectuaron las transferencias de potencia.
+En el caso de atraso o mora en los pagos correspondientes tanto al cálculo preliminar como definitivo, se utilizará el interés corriente para operaciones no reajustables a menos o más de 90 días, según corresponda, incrementado en un 50%.

@@ -1,0 +1,1 @@
+Artículo 61: El margen de reserva teórico o mínimo sobre-equipamiento en capacidad de generación que permite abastecer la potencia de punta en un sistema o subsistema eléctrico con una suficiencia determinada, dadas las características de las unidades generadoras y de los sistemas de transmisión del sistema eléctrico, será determinado conforme a lo establecido en este reglamento.
