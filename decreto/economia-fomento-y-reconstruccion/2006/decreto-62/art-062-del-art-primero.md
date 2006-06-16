@@ -1,0 +1,1 @@
+Artículo 62: A partir del Margen de Potencia correspondiente al cálculo definitivo de cada año, la Comisión determinará el margen de reserva teórico (en adelante, "MRT"), de cada subsistema o sistema, según corresponda. Dicho MRT será incluido por la Comisión en el informe técnico correspondiente a la fijación de precios de nudo más próxima.

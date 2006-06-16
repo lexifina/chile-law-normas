@@ -1,0 +1,1 @@
+Artículo 52: La indisponibilidad forzada será calculada en base al tiempo en que la unidad generadora estuvo en operación y el tiempo en que la unidad generadora estuvo indisponible, para una ventana móvil de 5 años consecutivos, durante todas las horas de cada año.

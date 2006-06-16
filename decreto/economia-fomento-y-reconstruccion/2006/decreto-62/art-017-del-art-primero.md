@@ -1,0 +1,2 @@
+Artículo 17: En el caso de medios de generación operados en sincronismo que se incorporen o excluyan durante un año, en el cálculo de las transferencias de potencia se considerarán tantos Subperíodos como incorporaciones o exclusiones correspondan, a fin de promediarlos y obtener valores únicos para cada unidad generadora durante todo el año.
+Se entenderá que una unidad generadora se incorpora o excluye, cuando tal situación es comunicada oficialmente al CDEC para efectos del despacho y demás labores de coordinación que debe realizar este organismo.
