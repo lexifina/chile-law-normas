@@ -1,0 +1,1 @@
+Artículo 6°: Los cálculos y pagos definitivos que determine la DO deberán ser realizados en los plazos que se señalan en el presente reglamento, sin perjuicio de las instancias de reclamación pertinentes, las que en ningún caso podrán interrumpir la cadena de pagos entre las empresas que participan de las transferencias de potencia.
