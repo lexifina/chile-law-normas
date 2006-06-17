@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Fundación denominada "Fundación Global Campus", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de septiembre de 2005 y 3 de abril de 2006, otorgadas en la Notaría Pública de Santiago, de don Pablo Roberto Poblete Saavedra, suplente del titular don Iván Torrealba Acevedo, la primera, y de don Raúl Undurraga Laso, la segunda.
