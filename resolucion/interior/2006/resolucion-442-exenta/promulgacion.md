@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Eduardo Klein Koch, Intendente Región de la Araucanía.- Ricardo Chancerel González, Asesor Gabinete Intendencia Región de la Araucanía.
