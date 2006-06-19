@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 4 de abril de 2006, presentada por don Claudio Elgueta Salinas (Rut Nº 9.191.728-9), (Ingeniero Civil Industrial) al cargo de Secretario Regional Ministerial de Economía en la VIII Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el señor Elgueta Salinas no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
