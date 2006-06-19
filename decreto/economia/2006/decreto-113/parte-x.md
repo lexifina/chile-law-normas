@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 5 de abril de 2006, presentada por don Jorge Navarrete Bustamante (Rut Nº 7.610.077-2), al cargo de Secretario Regional Ministerial de Economía en la VII Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el señor Navarrete Bustamante no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
