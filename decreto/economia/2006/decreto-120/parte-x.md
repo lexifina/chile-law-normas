@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 4 de abril de 2006, presentada por don Luis Malla Gárate (Rut Nº 10.481.060-8), (Contador Auditor) al cargo de Secretario Regional Ministerial de Economía en la I Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el señor Malla Gárate no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
