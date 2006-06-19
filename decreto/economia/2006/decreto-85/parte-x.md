@@ -1,0 +1,1 @@
+Nómbrase como titular, a contar del 15 de marzo de 2006, a doña Inés Montalva Rodríguez, rol único tributario Nº 7.790.419-0, en el cargo de Directora Nacional del Servicio Nacional de Pesca, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
