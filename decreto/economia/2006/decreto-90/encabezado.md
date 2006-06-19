@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA Y DESIGNA MIEMBROS EN EL CONSEJO DIRECTIVO DEL COMITE DE SISTEMA DE EMPRESAS CORFO
+Núm. 90.- Santiago, 23 de marzo de 2006 .- Visto: El acuerdo Nº 1.879, de 1997, del Consejo de la Corporación de Fomento de la Producción, puesto en ejecución por la resolución (A) Nº 18, del mismo año, de su Vicepresidente Ejecutivo, cuyo texto, coordinado, actualizado y refundido se contiene en la resolución (A) Nº 86, de 5 de abril de 2002, de dicho Vicepresidente, que crearon y reglamentaron el Comité Sistema de Empresas - SEP - de Corfo, y el artículo 32, Nº 6, de la Constitución Política de la República.
+Decreto:
