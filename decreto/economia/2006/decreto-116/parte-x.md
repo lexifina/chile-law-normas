@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar desde el 4 de abril de 2006, presentada por don Bernardo Troncoso Narváez (Rut Nº 9.400.812-3), (Ingeniero Ejecución Mecánica) al cargo de Secretario Regional Ministerial de Economía en la XII Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el señor Troncoso Narváez no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
