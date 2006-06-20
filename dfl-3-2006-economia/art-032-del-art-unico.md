@@ -1,0 +1,1 @@
+Artículo 32.- Las patentes podrán obtenerse para todas las invenciones, sean de productos o de procedimientos, en todos los campos de la tecnología, siempre que sean nuevas, tengan nivel inventivo y sean susceptibles de aplicación industrial.
