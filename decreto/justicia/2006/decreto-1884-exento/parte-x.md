@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Alianza Francesa de Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de mayo de 2005 y 23 de marzo de 2006, otorgada en la Notaría Pública de Osorno, de don Cristián Sanhueza Pimentel, la primera, y de Santiago, de don Raúl Iván Perry Pefaur, la segunda.
