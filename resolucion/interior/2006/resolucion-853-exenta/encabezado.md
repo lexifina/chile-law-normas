@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACION ORTODOXA SAN NEC-TARIO PARA EFECTUAR COLECTA PUBLICA
+Núm. 853 exenta.- Santiago, 4 de mayo de 2006.- Vistos: Lo solicitado por la entidad denominada Fundación Ortodoxa San Nectario, mediante presentación de 03.03.06.; Lo dispuesto en el DS Nº955 de 1974, de Interior, y sus modificaciones, la ley Nº19.880, sobre nuevo procedimiento administrativo; Art. 2º de la ley Nº19.175; DFL Nº29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo y resolución Nº520/96 de la Contraloría General de la República, y sus posteriores modificaciones.
+Resuelvo:
