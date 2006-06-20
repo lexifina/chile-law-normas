@@ -1,0 +1,1 @@
+Artículo 71.- Los derechos establecidos en beneficio del trabajador en los artículos precedentes, serán irrenunciables antes del otorgamiento de la patente, del modelo de utilidad o del esquema de trazado o topografía de circuitos integrados, según corresponda. Toda cláusula en contrario se tendrá por no escrita.
