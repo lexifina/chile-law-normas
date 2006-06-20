@@ -1,0 +1,2 @@
+Artículo 1º.- Las normas relativas a la existencia, alcance y ejercicio de los derechos de propiedad industrial, se regirán por la presente ley. Los derechos comprenden las marcas, las patentes de invención, los modelos de utilidad, los dibujos y diseños industriales, los esquemas de trazado o topografías de circuitos integrados, indicaciones geográficas y denominaciones de origen y otros títulos de protección que la ley pueda establecer.
+Asimismo, esta ley tipifica las conductas consideradas desleales en el ámbito de la protección de la información no divulgada.
