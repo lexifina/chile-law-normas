@@ -1,0 +1,1 @@
+Artículo 73.- Se entenderá por circuito integrado un producto, en su forma final o intermedia, destinado a realizar una función electrónica, en el que los elementos, al menos uno de los cuales deberá ser activo, y alguna o todas las interconexiones, formen parte integrante del cuerpo o de la superficie de una pieza de material.
