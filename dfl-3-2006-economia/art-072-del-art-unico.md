@@ -1,0 +1,1 @@
+Artículo 72.- Todas las controversias relacionadas con la aplicación de las disposiciones de este Título serán de competencia del Tribunal de Propiedad Industrial a que se refiere el Párrafo 3º del Título I de esta ley.
