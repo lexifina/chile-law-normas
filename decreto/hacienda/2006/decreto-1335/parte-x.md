@@ -1,0 +1,2 @@
+Desígnase a la abogada doña Ingrid Jenifer Flores Peña, RUT 12.559.483-2, Profesional grado 11º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de la provincia de Bío Bío.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional VIII Región.
