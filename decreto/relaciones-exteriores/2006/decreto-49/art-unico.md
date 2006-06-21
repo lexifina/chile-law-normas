@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Interamericana sobre Transparencia en las Adquisiciones de Armas Convencionales, adoptada el 7 de junio de 1999, en Ciudad de Guatemala, República de Guatemala; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
