@@ -1,0 +1,1 @@
+Déjase sin efecto la suspensión de internación a Chile de carnes de bovino provenientes de los Estados de Santa Catarina y Río Grande do Sul de la República Federativa de Brasil, establecida por resolución Nº 5.573, de 2005.
