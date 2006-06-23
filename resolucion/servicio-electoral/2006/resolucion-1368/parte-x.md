@@ -1,0 +1,2 @@
+1.- Acógese la solicitud de inscripción de la entidad denominada "Partido Regionalista de los Independientes" en las regiones I de Tarapacá, II de Antofagasta, III de Atacama, IX de la Araucanía, X de Los Lagos y XI Aisén del General Carlos Ibáñez del Campo.
+2.- Inscríbase al partido en el Registro de Partidos Políticos una vez transcurrido el plazo contemplado en el artículo 14 de la mencionada ley.
