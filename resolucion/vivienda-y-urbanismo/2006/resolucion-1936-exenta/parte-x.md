@@ -1,0 +1,1 @@
+Autorízase la realización de un llamado especial en la Región Metropolitana para la atención de trescientas familias de la comuna de Peñalolén, a las cuales sólo les será exigible el cumplimiento de los requisitos establecidos en los títulos III, IV y V del DS Nº 174 (V. y U.), de 2005.
