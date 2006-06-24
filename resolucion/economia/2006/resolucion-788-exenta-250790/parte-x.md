@@ -1,0 +1,3 @@
+1º Autorízase a Cesmec Ltda. para hacer uso del laboratorio GL Eletro - Eletronicos Ltda. - Laboratorio Elétrico, para que bajo su responsabilidad se efectúen los ensayos que establecen los protocolos establecidos por la Superintendencia para los sistemas A, B, C y D, a los productos individualizados en el Considerando 1º de la presente resolución.
+2º La presente resolución sólo es válida con los antecedentes tenidos a la vista por esta Superintendencia; cualquier modificación sobre el particular, deberá ser informada oportunamente a SEC por el interesado para su evaluación.
+3º La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial de la República de Chile por cuenta del interesado.
