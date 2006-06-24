@@ -1,0 +1,1 @@
+Artículo décimo: Las autoridades y directivos de los órganos de la Administración del Estado, dentro del ámbito de sus respectivas competencias, deberán prestar toda la colaboración que el Consejo les solicite.
