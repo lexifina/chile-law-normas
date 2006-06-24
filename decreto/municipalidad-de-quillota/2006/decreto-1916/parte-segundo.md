@@ -1,0 +1,1 @@
+Segundo: Adopten la Dirección de Administración y Finanzas y la Unidad de Comunicaciones las medidas pertinentes para la publicación y cumplimiento de esta resolución en la forma y plazos que la legislación vigente establece.
