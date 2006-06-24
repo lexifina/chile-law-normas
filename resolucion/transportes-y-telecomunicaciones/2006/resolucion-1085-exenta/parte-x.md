@@ -1,0 +1,1 @@
+Acredítase a la corporación de derecho privado "Automóvil Club de Chile", como entidad nacional facultada para otorgar Permisos Internacionales que habiliten a conducir en el extranjero, en concordancia con lo establecido en la Convención de Ginebra sobre Circulación por Carretera.
