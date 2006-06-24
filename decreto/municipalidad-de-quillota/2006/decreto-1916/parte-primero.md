@@ -1,0 +1,1 @@
+Primero: Establécese como tasa de Patente Municipal en la comuna de Quillota, el 5 por mil del Capital Propio de cada contribuyente, excepto en el territorio comprendido entre las calles Ariztía, Lorca Prieto, Línea Férrea y Camino Internacional Ruta 60 CH, denominado Parque Científico Tecnológico Industrial de Quillota, en el cual será de 4 por mil del Capital Propio.
