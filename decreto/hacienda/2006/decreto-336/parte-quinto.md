@@ -1,0 +1,1 @@
+Artículo quinto: El Consejo tendrá una Secretaría Ejecutiva responsable del cumplimiento de la agenda de trabajo del mismo y que actuará como vínculo con los organismos públicos relacionados con el tema.
