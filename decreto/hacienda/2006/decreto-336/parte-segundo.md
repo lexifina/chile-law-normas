@@ -1,0 +1,8 @@
+Artículo segundo: Las funciones y atribuciones del Consejo serán especialmente las siguientes:
+a) Realizar un diagnóstico sobre los méritos, limitaciones y desafíos del sistema previsional chileno a través del estudio y análisis de los resultados observados y proyectados del sistema de pensiones.
+b) Requerir a los organismos públicos la información y los estudios que considere necesarios para cumplir el mandato encomendado.
+c) Solicitar a los organismos competentes, la realización de estudios que permitan conocer la opinión ciudadana sobre materias relacionadas con la previsión social.
+d) Invitar a audiencias a organizaciones sociales y representantes del mundo laboral, empresarial y de las industrias de Administradoras de Fondos de Pensiones y de Compañías de Seguros, expertos nacionales e internacionales en la materia.
+e) Recomendar las medidas que estime pertinentes, orientadas a cumplir el mandato encomendado que entreguen una solución a los problemas por este Consejo detecte entre los cuales se debe incluir al menos medidas para aumentar la densidad de cotización de los afiliados; aumentar la incorporación de los trabajadores independientes al sistema previsional; eliminar discriminaciones contra las mujeres y los trabajadores de menores ingresos, y elevar el rendimiento de las cotizaciones efectuadas por los trabajadores.
+f) Asegurar que las recomendaciones que el Consejo formule cumplan con la sustentabilidad financiera en que se enmarca la política fiscal chilena.
+Sin perjuicio de lo anterior, el Consejo podrá asumir aquellas funciones y atribuciones pertinentes al cumplimiento de su objeto.
