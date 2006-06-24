@@ -1,0 +1,1 @@
+Primero: Nómbrase como Consejero del Instituto Nacional de Deportes de Chile a contar del día 1º de marzo de 2006, al General de Brigada don Marcos López Ardiles, cédula de identidad Nº6.374.281-3, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
