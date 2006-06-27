@@ -1,4 +1,0 @@
-DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE, LAS QUE INDICA
-Santiago, 16 de Enero de 1984.- Hoy se decretó lo que sigue:
-Núm. 11.- Visto: Lo solicitado por el Instituto Nacional de Normalización, por oficio Nº 6.692-400, de 2 de Enero de 1984; lo informado por el Departamento de Programación del Ministerio de Salud; lo dispuesto en el Libro Tercero, Título II, artículos 69 y siguientes del Código Sanitario; en el decreto Nº 735, de 7 de Noviembre de 1969, del Ministerio de Salud, que reglamenta los Servicios de Agua destinados al consumo humano; en los artículos 175 y siguientes del Título XIV del decreto supremo Nº 60, del 5 de Abril de 1982, del Ministerio de Salud, en el decreto ley Nº 2.763, de 1979, y lo señalado en la Ley Nº 15.840, sobre organización y atribuciones del Ministerio de Obras Públicas,
-Decreto:
