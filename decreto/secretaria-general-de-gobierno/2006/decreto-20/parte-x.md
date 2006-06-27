@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2006, como Directora Nacional, grado 1-C del Instituto Nacional del Deporte, a doña María Catalina Depassier Smith, RUT 10.239.120-9, quien por razones de buen servicio deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
