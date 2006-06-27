@@ -1,1 +1,0 @@
-Segundo.- Estas normas anulan y reemplazan a la norma NCh409, Of70, agua potable - requisitos, declarada Oficial de la República de Chile por decreto Nº 354 del Ministerio de Obras Públicas de fecha 22 de Abril de 1970.
