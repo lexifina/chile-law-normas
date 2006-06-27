@@ -1,5 +1,0 @@
-ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE INDICA A SERVICIO DE COOPERACION TECNICA
-Núm. 727 exento.- Santiago, 5 de noviembre de 2003.- Vistos: Artículos Nºs 1º, 2º, 3º y 6º del DL. Nº 799 de 1974 y sus modificaciones; decreto Nº 19 de 2001, de la Secretaría General de la Presidencia; circular Nº 35.593 de 1995 y resoluciones Nº 520 de 1996, 117 de 2001 y 470 de 2003, todas de la Contraloría General de la República; oficio SEGPRES (DI. EJEC.) Nº 225 de 1994; circular Nº 26/2003 de los Ministerios de Hacienda e Interior; decreto exento Nº 495 de 1999, de Economía; oficio Nº 021 de 2003, del SERCOTEC y antecedentes que se acompañan.
-Considerando:
-Que, el Servicio de Cooperación Técnica (SERCOTEC), ha solicitado asignar y autorizar para uso privativo del Sr. Gerente General de ese Servicio, un vehículo de su propiedad, autorizándolo para circular en días sábados en la tarde, domingos y festivos, exento del uso del disco fiscal, sin restricciones de horarios y, además, para ser estacionado en el domicilio particular de éste, en las labores que le son propias de acuerdo al cargo que representa,
-Decreto:
