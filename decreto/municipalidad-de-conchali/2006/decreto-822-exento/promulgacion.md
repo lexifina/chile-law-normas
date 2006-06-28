@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese el presente Decreto en el Diario Oficial y en la Página Web de Conchalí; y Transcríbase a los Departamentos Municipales, hecho Archívese.- Carlos Sottolichio Urquiza, Alcalde de Conchalí.- Adela Fuentealba Labbé, Abogada, Secretaria Municipal.
