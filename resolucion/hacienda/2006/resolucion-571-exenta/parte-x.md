@@ -1,0 +1,1 @@
+1.- Sustitúyase en el artículo primero transitorio de la resolución exenta Nº 481, de 15 de julio de 2003, en su texto modificado por la resolución exenta Nº 628, de 11 de julio de 2005, del Ministerio de Hacienda, la expresión "30 de junio" por la expresión "31 de julio".
