@@ -1,0 +1,1 @@
+1º.- Déjase sin efecto la resolución exenta Nº 239 de 20/04/2006, de esta Secretaría Ministerial, que convocó al concurso público del Programa Fondo Solidario, señalado en el visto a) de la presente resolución.
