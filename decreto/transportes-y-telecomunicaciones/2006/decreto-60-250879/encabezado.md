@@ -1,0 +1,6 @@
+NOMBRA A FUNCIONARIO QUE INDICA
+Núm. 60.- Santiago, 31 de marzo de 2006.- Vistos: Lo establecido en el artículo 32º, Nº10 de la Constitución Política de la República de Chile; los artículos 4º, 7º, 12º, 13º y 16º del DFL Nº29, de 2004, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº18.834, y los artículos 2º, letra k), 61º y 62º del DFL Nº1/19.175, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional,
+Considerando:
+Que, se encuentra vacante el cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la IV Región, y
+Que, el señor Intendente de la IV Región ha propuesto la terna para proveer el referido cargo,
+Decreto:
