@@ -1,0 +1,3 @@
+RECTIFICA RESOLUCION QUE INDICA
+Núm. 1.744 exenta.- Valparaíso, 21 de junio de 2006.- Visto: Lo informado por el Departamento de Análisis Sectorial de esta Subsecretaría de Pesca mediante Memorándum Nº 250, de fecha 18 de mayo de 2006; lo dispuesto en el D.F.L. N° 5 de 1983, la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los decretos exentos Nº 1554 y N° 1557, ambos de 2005, Nº 240, N° 272, N° 273, N° 373, N° 374 y Nº 499, todos de 2006, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones exentas Nº 334, N° 512, Nº 844, N° 1056 y N° 1402, todas de 2006, de esta Subsecretaría.
+Resuelvo:
