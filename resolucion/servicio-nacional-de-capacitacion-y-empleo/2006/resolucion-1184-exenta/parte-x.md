@@ -1,0 +1,1 @@
+Apruébase la sustitución de la "Guía Operativa Programa Bonificación a la Contratación de Mano de Obra en las Empresas año 2006", aprobada por resolución exenta Nº 930 de 27 de abril de 2006, por el nuevo texto que se adjunta y que forma parte integrante de esta resolución.
