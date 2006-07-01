@@ -1,0 +1,3 @@
+APRUEBA NORMAS DE CARACTER TECNICO MEDICO Y ADMINISTRATIVO PARA EL CUMPLIMIENTO DE LAS GARANTIAS EXPLICITAS EN SALUD DE LA LEY 19.966
+Núm. 58 exenta.- Santiago, 30 de enero de 2006.- Visto: Estos antecedentes; lo establecido en el artículo 4º, número 2, del decreto ley N° 2.763, de 1979; lo dispuesto en el inciso final del artículo 3°, del decreto supremo N° 228, de 23 de diciembre de 2005, del Ministerio de Salud, que aprueba las Garantías Explícitas en Salud del Régimen General de Garantías en Salud de la ley N° 19.966, y en la resolución N° 520 de 1996, de la Contraloría General de La República, dicto la siguiente
+Resolución:
