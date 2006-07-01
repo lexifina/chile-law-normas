@@ -1,0 +1,1 @@
+Artículo 9. Las Juntas Calificadoras (Central y Regionales) se constituirán el primer día hábil del mes de agosto de cada año, e iniciarán el proceso calificatorio el día siguiente hábil al de su constitución. La elección de los representantes del personal se efectuará en el mes de junio de cada año.
