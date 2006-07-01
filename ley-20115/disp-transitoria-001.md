@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Los precios, créditos e impuestos fijados para la semana que se inicia el 26 de junio de 2006, se mantendrán vigentes hasta el 5 de julio de 2006, imputándose o enterándose los créditos o impuestos de las importaciones al Fondo.
