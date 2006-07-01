@@ -1,6 +1,8 @@
-ESTABLECE NOMINA Y PROPORCION DE INCORPORACION DE ADITIVOS AUTORIZADOS PARA LA FABRICACION DE ALIMENTOS PARA ANIMALES Y DEROGA DISPOSICIONES QUE INDICA
-Núm. 1.856 exenta.- Santiago, 1 de julio de 1997.- Vistos: La Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero y el Decreto de Agricultura Nº 307 de 1979 que aprueba el Reglamento de Alimentos para Animales; y
+ESTABLECE NOMINA DE ADITIVOS AUTORIZADOS PARA LA ELABORACION Y FABRICACION DE ALIMENTOS Y SUPLEMENTOS PARA ANIMALES Y DEROGA RESOLUCIONES QUE INDICA
+Núm. 1.992 exenta.- Santiago, 5 de mayo de 2006.- Vistos: La Ley N° 18.755 de 1989, del Ministerio de Agricultura, modificada por la Ley N° 19.283 de 1994, el Decreto Supremo N° 307 de 1979, modificado por Res. N° 79 de 10 noviembre 2005, que aprueba el reglamento de Alimentos para Animales, Res. N° 3138 de fecha 22 octubre 1999, y
 Considerando:
-1. Que, el artículo 9 del Reglamento de Alimentos para Animales dispone que el Servicio establecerá la nómina de Aditivos y la proporción en que éstos pueden utilizarse en la fabricación de Alimentos y Suplementos; y
-2. Que, es conveniente adecuar las normas sobre la materia, a las Directivas de la Unión Europea y al Código Federal de Regulaciones de los Estados Unidos de Norteamérica.
-R e s u e l v o :
+- Que es importante verificar que los insumos que se utilizan en la alimentación animal, sean seguros y de calidad para las especies de destino,
+- Que es importante actualizar la normativa referente a aditivos utilizados en la alimentación animal, con el fin proteger y mantener la sanidad animal, la salud humana y el medio ambiente.
+- Que las modificaciones deben estar basadas tanto en los avances científicos como en el progreso tecnológico y que se encuentran contempladas en las disposiciones de Organismos Internacionales.
+- Que el artículo 9 del Reglamento de Alimentos para Animales señala que el Servicio establecerá la nómina de aditivos que pueden utilizarse en la elaboración y fabricación de alimentos y suplementos;
+Resuelvo:
