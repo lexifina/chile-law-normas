@@ -13,6 +13,8 @@ Condiciones Generales para el Llamado:
 a) Presentar antecedentes personales del postulante y su grupo familiar.
 b) Llenar Formulario de Postulación proporcionado por el Serviu
 c) Declaración Jurada de no ser propietario de otra Vivienda, o sitio salvo que sea parte del proyecto.
+c) Exímase de la obligación de constituir prohibición sobre las viviendas a las cuales se aplique los subsidios. Exceptúanse las viviendas correspondientes al proyecto Pampa y Sol de la comuna de Huara, correspondientes al 1º llamado extraordinario.
+d) Para la asignación de los proyectos, no se considerarán los criterios de selección de los mismos establecidos en el punto 7 de la resolución exenta Nº 2.587 (V. y U.) de 2002.
 2º El monto de recursos disponibles para el llamado dispuesto por la presente resolución alcanzan a 63.206 Unidades de Fomento.
 3º Declárase lugar hábil para formalizar la postulación, el siguiente:
 Iquique: Remodelación Oscar Bonilla, Block D-11, Oficina de Postulaciones y Asignaciones, Dirección Regional del Serviu Región de Tarapacá.
