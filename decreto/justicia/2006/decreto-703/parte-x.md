@@ -1,0 +1,3 @@
+1.- Declárese disuelta la Corporación denominada "Federación Deportiva de Ajedrez de Chile", con domicilio en la provincia de Santiago, Región Metropolitana y cancélese su personalidad jurídica concedida por decreto supremo de Justicia Nº 1.184, de fecha 15 de noviembre de 1988.
+2.- Los bienes y el patrimonio de la entidad, de acuerdo a lo establecido en sus estatutos pasarán al "Comité Olímpico de Chile", entidad que no cuenta con personalidad jurídica otorgada por este Ministerio.
+3.- La entrega de los bienes se hará por la Intendencia de la Región Metropolitana, bajo inventario valorizado, debiendo remitirse copia del inventario y del acta al Ministerio de Justicia.
