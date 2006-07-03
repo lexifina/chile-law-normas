@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Felipe Harboe Bascuñán, Ministro del Interior (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Jorge Claissac Schnake, Subsecretario del Interior Subrogante.
