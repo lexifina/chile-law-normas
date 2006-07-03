@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Hernán Lorenzo Monasterio Irazoque, RUN 6.498.802-6, en el cargo de Director del Fondo Nacional de Salud, grado 2º EUS., 40% de asignación de responsabilidad superior, 55% de asignación de dirección superior, en calidad de titular, a contar del 15 de marzo de 2006.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Fondo Nacional de Salud.
