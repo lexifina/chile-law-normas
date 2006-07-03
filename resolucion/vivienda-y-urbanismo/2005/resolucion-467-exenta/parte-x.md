@@ -6,6 +6,8 @@ Para este llamado extraordinario no serán exigibles los requisitos o condicione
 a) Acreditar que se cuenta con Ficha CAS.
 b) Acreditar Ahorro Mínimo del Programa.
 c) No ser propietario o asignatario de una vivienda, sitio u otro inmueble o haber recibido un Subsidio anterior, cuando la vivienda objeto del proyecto se encuentra dentro de la zona considerada patrimonial.
+c) Exímase de la obligación de constituir prohibición sobre las viviendas a las cuales se aplique los subsidios. Exceptúanse las viviendas correspondientes al proyecto Pampa y Sol de la comuna de Huara, correspondientes al 1º llamado extraordinario.
+d) Para la asignación de los proyectos, no se considerarán los criterios de selección de los mismos establecidos en el punto 7 de la resolución exenta Nº 2.587 (V. y U.) de 2002.
 CONDICIONES GENERALES PARA EL LLAMADO:
 a) Presentar antecedentes personales del postulante y su grupo familiar.
 b) Llenar Formulario de Postulación proporcionado por el Serviu.
