@@ -1,0 +1,2 @@
+Desígnase al abogado don Marcelo Valenzuela Abarca, RUT 8.643.714-7, Profesional grado 11º EU., para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en las comunas de Providencia y La Florida de la Región Metropolitana.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Santiago Oriente.
