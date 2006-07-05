@@ -1,0 +1,2 @@
+Desígnase a la abogada doña Margarita Ercilia Burgos Jara, RUT. 8.821.799-3, Planta de Directivos, Jefe Sección grado 8º EU., para que ejerza la función de Abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de la Región Metropolitana.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Metropolitana.
