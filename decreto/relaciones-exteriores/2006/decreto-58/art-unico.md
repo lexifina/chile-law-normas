@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo General de Cooperación entre los Gobiernos de la República de Chile y del Reino de Marruecos, suscrito en Rabat el 14 de mayo de 1999, cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
