@@ -5,7 +5,7 @@ Nómbrase a contar de esta fecha, como Ministros de Estado en las Carteras que s
 - Doña Paulina Eliana Veloso Valenzuela, en el Ministerio Secretaría General de la Presidencia.
 - Don Ricardo Andrés Lagos Weber, en el Ministerio Secretaría General de Gobierno.
 - Doña Ingrid Verónica Antonijevic Hahn, en el Ministerio de Economía, Fomento y Reconstrucción.
-- Doña Clarisa Rut Hardy Raskovan, en el Ministerio de Planificación y Cooperación.
+- Doña Clarisa Rut Hardy Raskovan, en el Ministerio de Planificación.
 - Don Martín Nicolás Zilic Hrepic, en el Ministerio de Educación.
 - Don Isidro del Carmen Solís Palma, en el Ministerio de Justicia.
 - Don Osvaldo Raúl Andrade Lara, en el Ministerio del Trabajo y Previsión Social.
