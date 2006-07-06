@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial, en un diario de circulación nacional y en la página web de Conama; y archívese.- Rodrigo Guzmán Rosen, Director Ejecutivo (S) Comisión Nacional del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud. Nury Valbuena Ovejero, Oficial de Partes, Comisión Nacional del Medio Ambiente (CONAMA).
