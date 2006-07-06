@@ -1,5 +1,4 @@
-CREA PROGRAMA OFICIAL DE TRAZABILIDAD SANITARIA DE
-BOVINOS
+CREA PROGRAMA OFICIAL DE TRAZABILIDAD SANITARIA DE BOVINOS
 Núm. 3.321 exenta.- Santiago, 13 de septiembre de 2004.- Visto: Lo establecido en la Ley Nº18.755, de 1989, Orgánica del Servicio Agrícola y Ganadero, modificada por la Ley Nº19.283; en el DFL RRA Nº16, de 1963, que establece normas sobre Sanidad Animal; en la Ley Nº19.162, de 1992, que establece Sistema Obligatorio de Clasificación de Ganado, Tipificación y Nomenclatura de sus carnes y regula funcionamiento de Mataderos, Frigoríficos y Establecimientos de la Industria de la Carne; en el decreto supremo Nº240, de 1993 del Ministerio de Agricultura, que establece el Reglamento General de Transporte de Ganado y Carne Bovina; en el decreto Nº56 del Ministerio de Agricultura, de 1983, que establece el Reglamento de Ferias de Animales; el decreto Nº46 del Ministerio de Agricultura, de 1978, que aprueba nuevo Reglamento para la prevención y control de la Fiebre Aftosa; la resolución Nº XXX adoptada por el Comité Internacional de la Oficina Internacional de Epizootias (OIE) en la 72ª Sesión General;
 Considerando:
 Que, es política del Supremo Gobierno, a través del Ministerio de Agricultura, el proteger, mantener e incrementar el patrimonio zoosanitario del país, correspondiendo ello al Servicio Agrícola y Ganadero;
