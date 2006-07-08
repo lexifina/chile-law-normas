@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACION PRO AYUDA AL INSTITUTO ONCOLOGICO DOCTOR CAUPOLICAN PARDO CORREA PARA EFECTUAR COLECTA PUBLICA, EN SANTIAGO
+Núm. 562 exenta.- Santiago, 28 de marzo de 2006.- Vistos: Lo solicitado por la entidad denominada Fundación Pro Ayuda al Instituto Oncológico Doctor Caupolicán Pardo Correa, mediante presentación de 06.02.06; lo dispuesto en el D. S. Nº 955 de 1974 de Interior, y sus modificaciones, la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; art. 2º de la ley Nº 19.175; D. F. L. Nº 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96 de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
