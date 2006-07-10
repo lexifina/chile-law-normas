@@ -1,0 +1,1 @@
+Artículo 7°.- Las infracciones a lo dispuesto en el presente Reglamento serán sancionadas de conformidad al procedimiento y con las penas establecidas en la Ley General de Pesca y Acuicultura, según corresponda."
