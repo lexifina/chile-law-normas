@@ -1,0 +1,1 @@
+Artículo 2°.- Previo al inicio de sus operaciones pesqueras, toda nave pesquera industrial deberá ser inscrita en el Registro Nacional Pesquero Industrial. Dicha inscripción es solemnidad habilitante para el ejercicio de la actividad pesquera extractiva para el armador en relación con la nave respectiva.
