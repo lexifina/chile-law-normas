@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden de la Sra. Presidenta de la República, Ingrid Antonijevic Hahn, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Carlos Hernández Salas, Subsecretario de Pesca.
