@@ -1,0 +1,1 @@
+Artículo 6º.- Para los efectos del presente Reglamento, la Subsecretaría de Pesca deberá remitir al Servicio Nacional de Pesca, por documento escrito o archivo electrónico, copia de las resoluciones que autoricen la realización de actividades pesqueras extractivas a una nave determinada, en el plazo de 5 días hábiles contados desde la fecha de su otorgamiento.

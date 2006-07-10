@@ -1,0 +1,1 @@
+"Artículo 1°.- El presente Reglamento tiene por objeto regular el procedimiento de inscripción de las naves pesqueras en el Registro Nacional Pesquero Industrial establecido en los artículos 41 y 42 de la Ley General de Pesca y Acuicultura, y establecer los antecedentes que deberán acompañarse a la solicitud respectiva.
