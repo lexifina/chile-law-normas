@@ -1,5 +1,0 @@
-ESTABLECE PROCEDIMIENTO PARA EXIMIR DEL CONTROL DE CALIDAD A REALIZAR EN CHILE DE PRODUCTOS COSMETICOS IMPORTADOS
-Núm. 7.270 exenta.- Santiago, 25 de agosto de 2005.- Vistos estos antecedentes, lo dispuesto en el artículo 56 del Reglamento del Sistema Nacional de Control de Cosméticos; decreto supremo 239 de 2002, que permite eximir del control de calidad en Chile a los productos importados, validando el control de calidad efectuado en el país de origen,
-Considerando: La necesidad de implementar un procedimiento ágil y expedito, sin perjuicio de la facultad que tiene el Instituto de Salud Pública de realizar un control en el mercado de productos cosméticos de acuerdo a lo señalado en el título V, artículo 50º, letra e) del DS 239/02.
-Teniendo presente: Las disposiciones de los artículos 94 y 102 del Código Sanitario, del Reglamento del Sistema Nacional de Control de Cosméticos DS 239 de 2002, del Ministerio de Salud, y en uso de las facultades que me confiere la letra b) del artículo 39 del decreto ley Nº 2.763 de 1979, dicto la siguiente,
-Resolución:
