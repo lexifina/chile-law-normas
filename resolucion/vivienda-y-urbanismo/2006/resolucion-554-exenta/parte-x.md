@@ -1,7 +1,8 @@
 Llámese a postular en la Región del Bío Bío, a todo interesado que cumpla con los requisitos y exigencias generales y especiales establecidas en la reglamentación vigente, de acuerdo a las siguientes condiciones y ofertas que a continuación se indica:
-NOTA: VER D.O. 16.06.2006, PAGINA 9
+VER DIARIO OFICIAL DE 16.06.2006, PAGINA 9.
 Requisitos y condiciones generales del llamado:
-1. Acreditar Inscripción Vigente en el Registro de Inscritos (Rukan), hasta el 30 de junio de 2006.
+1. Acreditar Inscripción Vigente en el Registro de
+Inscritos (Rukan), hasta el 30 de junio de 2006.
 2. Acreditación de Encuesta CAS II al día
 3. Fotocopia de cédula de identidad del postulante.
 4. Acreditar sitio propio.
