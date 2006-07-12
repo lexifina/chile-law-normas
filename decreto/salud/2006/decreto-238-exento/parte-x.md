@@ -5,4 +5,4 @@ por
 b) "4 años : DPT"
 por
 "4 años : DPT+Hib"
-2.- El presente decreto regirá a contar de la fecha de su publicación en el Diario Oficial y su vigencia se extenderá solamente hasta el 30 de junio del presente año, fecha a contar de la cual recuperarán su vigencia las normas que este decreto reemplaza.
+2.- El presente decreto regirá a contar de la fecha de su publicación en el Diario Oficial y su vigencia se extenderá solamente hasta el 31 de diciembre del presente año, fecha a contar de la cual recuperarán su vigencia las normas que este decreto reemplaza.
