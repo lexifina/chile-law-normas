@@ -1,0 +1,2 @@
+1.- Modifíquese la Ordenanza de Derechos, agregando el siguiente inciso penúltimo al Artículo 14: "Asimismo, se faculta al Alcalde para rebajar y/o eximir del pago por concepto de servicios de bodegaje en casos debidamente calificados, con acuerdo del Concejo Municipal."
+2.- Incorpórese la presente modificación al texto refundido de la ordenanza local de derechos de la comuna de Vitacura vigente para el año 2006.
