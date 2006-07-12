@@ -1,0 +1,8 @@
+POSTERGA PERMISOS DE SUBDIVISION, LOTEO O URBANIZACION PREDIAL Y DE CONSTRUCCIONES, POR EL PLAZO QUE INDICA
+Núm. 202/804 exento.- Cerrillos, 21 de junio de 2006.- Visto: La Providencia Alcaldicia
+Nº100/2709/2006;el Ordinario N°604/094/2006 del Asesor Urbanista; copia fotostática del Ordinario N°1702 del Secretario Ministerial Metropolitano de Vivienda y Urbanismo; el artículo N°117 de la Ley General de Urbanismo y Construcciones y el artículo N°1.4.18 de su Ordenanza General; el decreto exento N°202/1124/2004; y las facultades que confiere Ley N°18.695, Orgánica Constitucional de Municipalidades.
+Considerando:
+Que, mediante decreto exento N°202/1124/2004, se aprobó el Convenio de Cooperación Técnica y Económica, suscrito entre la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y la Municipalidad de Cerrillos, celebrado con el objeto de aunar esfuerzos, concretar acciones y coordinar inversiones para elaborar los instrumentos de planificación territorial necesarios para la comuna.
+El informe favorable de la Seremi Metropolitana de Vivienda y Urbanismo, de la solicitud de postergación de permisos de subdivisión, loteo o urbanización predial y de construcciones, en el área de la comuna más abajo individualizada.
+Que, el área que se señalará posteriormente, en la actualidad no cuenta con normas técnico urbanísticas ni definición de trazados viales, que posibiliten un desarrollo acorde a las expectativas de la planificación comunal definida por el municipio, en el estudio de modificación del Plan Regulador Comunal que se encuentra en elaboración, en la etapa final de formulación, para posteriormente iniciar el proceso aprobatorio correspondiente.
+Decreto:
