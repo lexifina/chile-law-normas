@@ -1,0 +1,3 @@
+LEY NUM. 20.112
+HACE APLICABLE EL PROCEDIMIENTO SIMPLIFICADO Y LA FRANQUICIA DE ARANCEL A TODO CONTRATO EN QUE SE APLIQUE CUALQUIER TIPO DE SUBSIDIO HABITACIONAL ESTATAL A LA ADQUISICION DE UNA VIVIENDA SOCIAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, originado en una moción de los Diputados señores Rodrigo Álvarez Zenteno, Marcelo Forni Lobos, José Antonio Kast Rist, Iván Norambuena Farías, Jorge Ulloa Aguillón, Ignacio Urrutia Bonilla, Gastón Von Muhlenbrock Zamora, y los entonces Diputados señores Pablo Longueira Montes, Pablo Prieto Lorca y Víctor Pérez Varela:
