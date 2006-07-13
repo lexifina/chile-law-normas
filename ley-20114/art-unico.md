@@ -1,0 +1,1 @@
+"Artículo único.- Sólo para los efectos de lo dispuesto en la ley N° 20.002, el plazo de reclamación de los avalúos de bienes raíces no agrícolas se extenderá hasta el último día del mes siguiente al de la publicación de la presente ley.".
