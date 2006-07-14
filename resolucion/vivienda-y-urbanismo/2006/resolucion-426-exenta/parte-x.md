@@ -1,0 +1,1 @@
+1º.- Déjase sin efecto la resolución exenta Nº 327, de 24/05/2006, de esta Secretaría Ministerial, que convocó al concurso público del Programa Fondo Solidario, señalado en el Visto a) de la presente resolución.
