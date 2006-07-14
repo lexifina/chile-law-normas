@@ -1,0 +1,1 @@
+Segundo: Déjese sin efecto a contar de esta fecha, el orden de subrogación del Director General de Relaciones Económicas Internacionales establecido por el decreto supremo Nº 250, de 2005, del Ministerio de Relaciones Exteriores.
