@@ -1,0 +1,1 @@
+1.- Aplíquese a la selección de los llamados a postulación que se efectúen durante el año 2006, correspondientes a los programas Fondo Solidario de Vivienda y Vivienda Social Dinámica sin Deuda, en todas las comunas de la XII Región, el puntaje máximo promedio nacional de la ficha CAS, esto es 543 puntos.
