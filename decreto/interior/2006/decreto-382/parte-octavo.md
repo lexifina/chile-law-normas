@@ -1,0 +1,1 @@
+Artículo octavo: Los recursos del Fondo señalado precedentemente que sean finalmente adjudicados a cada entidad ejecutora tendrán el carácter de subvención y deberán manejarse en cuentas corrientes o de ahorro exclusiva para tales fines.
