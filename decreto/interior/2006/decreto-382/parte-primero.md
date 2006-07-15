@@ -1,0 +1,1 @@
+Artículo primero: Sustitúyase el texto del decreto supremo Nº 3.875, de Interior, de 28 de diciembre de 2001 y sus modificaciones posteriores, que reglamenta el funcionamiento del Programa de Seguridad y Participación Ciudadana por el siguiente:
