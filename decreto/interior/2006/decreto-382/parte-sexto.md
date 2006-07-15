@@ -1,0 +1,1 @@
+Artículo sexto: La incorporación de nuevas comunas al "Fondo Nacional Concursable de Proyectos para el Programa Comuna Segura", deberá ajustarse a lo establecido en las Leyes de Presupuesto para el Sector Público de cada año.
