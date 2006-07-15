@@ -1,0 +1,1 @@
+Desde el 7 al 11 de junio de 2006 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior, don Andrés Zaldívar Larraín.
