@@ -1,0 +1,1 @@
+Artículo séptimo: La selección y ejecución de los Proyectos financiados con recursos del "Fondo Nacional Concursable de Proyectos para el Programa Comuna Segura", deberán ajustarse a las bases técnicas y administrativas elaboradas para tales efectos, las cuales deberán ser aprobadas por el Ministerio del Interior.
