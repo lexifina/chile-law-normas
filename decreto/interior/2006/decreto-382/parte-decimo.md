@@ -1,0 +1,1 @@
+Artículo décimo: Los fondos asignados por las Leyes de Presupuesto del Sector Público para la ejecución del Programa de Seguridad y Participación Ciudadana, podrán ser invertidos año a año, en las áreas o subprogramas señalados en el artículo tercero del presente decreto, en los porcentajes y montos que determine el Ministerio del Interior.
