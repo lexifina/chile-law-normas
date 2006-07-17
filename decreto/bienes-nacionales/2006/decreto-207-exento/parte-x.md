@@ -1,0 +1,1 @@
+Modifíquese el decreto (exento) Nº 139, de 28 de febrero de 2006, del Ministerio de Bienes Nacionales, en el sentido que se otorga un nuevo plazo de 30 (treinta) días, para la suscripcíón del contrato de concesión, contado desde la fecha de publicación en extracto en el Diario Oficial del presente decreto modificatorio.
