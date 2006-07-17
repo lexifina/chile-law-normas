@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de abril de 2006, la renuncia voluntaria presentada por doña Blanca Yáñez Berríos (RUT Nº 7.448.441-7), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Tarapacá (Iquique).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
