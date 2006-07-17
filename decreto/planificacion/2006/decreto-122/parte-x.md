@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de febrero de 2006, la renuncia voluntaria presentada por don Hugo Iván Corveleyn Olave (RUT Nº 6.966.264-1), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región del Maule (Talca).
+2.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
