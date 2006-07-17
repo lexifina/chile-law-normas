@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 1 de abril de 2006, la renuncia voluntaria presentada por don Juan Antiquera Muñoz (RUT Nº 6.042.686-4), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Magallanes y Antártica Chilena (Punta Arenas).
+2º.- Déclarase que el señor Antiquera Muñoz, reasumirá su grado 5º de la E.U.S., Planta de Profesional de este Ministerio, a contar del 1 de abril del presente año.
+3º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
