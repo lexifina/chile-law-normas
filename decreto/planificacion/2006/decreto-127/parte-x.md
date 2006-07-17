@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de abril de 2006, la renuncia voluntaria presentada por don José Miguel Ibar Rojas (RUT Nº 7.255.627-5) Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región del Bío Bío (Concepción).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
