@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de abril del 2006, la renuncia voluntaria presentada por doña Carmen Leyton Calderón (RUT Nº 10.538.592-7) Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Valparaíso (Valparaíso).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
