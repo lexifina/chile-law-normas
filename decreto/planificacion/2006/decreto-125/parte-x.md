@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de abril de 2006, la renuncia voluntaria presentada por don Patricio Gálvez Bertin (RUT Nº 10.041.311-6), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Aysén del General Carlos Ibáñez del Campo (Coyhaique).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
