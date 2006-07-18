@@ -1,0 +1,1 @@
+Artículo 3º: Los estándares de defensa serán exigibles a todos los prestadores de defensa penal pública, independiente de la fuente de su contratación y serán controlados mediante auditorías externas e inspecciones, de conformidad a lo establecido en la ley Nº 19.718 y el decreto supremo Nº 495/2002, del Ministerio de Justicia.
