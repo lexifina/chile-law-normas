@@ -1,0 +1,1 @@
+1º Déjese sin efecto las resoluciones indicadas en los vistos c) y d) en que se convoca al 2º Llamado a Concurso del Programa Fondo Solidario de Vivienda, modalidad adquisición de viviendas, año 2006, hasta que se disponga de nuevos recursos presupuestarios.
