@@ -1,0 +1,1 @@
+Segundo: Modifíquese, sin otro requisito que la sola petición del beneficiario por escrito, los Certificados de Bonificación que incluyan en el presupuesto de la Obra Bonificada el referido Costo ITO, en el entendido que dicha modificación se refiere exclusivamente al descuento del Costo ITO.
