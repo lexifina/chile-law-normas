@@ -1,0 +1,1 @@
+Tercero: En aquellos concursos en proceso de trámite, descuéntese del presupuesto de la obra del proyecto que postula el Costo ITO, previo a realizar la selección de los proyectos bonificados del concurso.
