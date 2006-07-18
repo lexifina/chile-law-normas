@@ -1,0 +1,1 @@
+Primero: Elimínese de las Bases de los Concursos de la ley Nº 18.450 la obligatoriedad de incorporar al presupuesto de la Obra, el Item Costo ITO, mientras no se implemente los procedimientos administrativos en la Dirección de Obras Hidráulicas del Ministerio de Obras Públicas, para la recepción de estos pagos.
