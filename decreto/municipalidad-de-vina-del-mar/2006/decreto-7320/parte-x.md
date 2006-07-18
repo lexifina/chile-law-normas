@@ -1,0 +1,3 @@
+I.- Promúlgase la modificación del Plan Regulador Comunal de Viña del Mar vigente, Decreto Alcaldicio Nº 10.949/2002, de las "Zonas de Renovación Urbana", consistente en su Memoria Explicativa, Ordenanza y Plano, cuyo texto definitivo fue fijado mediante Decreto Alcaldicio Nº 6.476 de fecha 19 de junio de 2006, cuya Ordenanza se adjunta y forma parte del presente decreto.
+II.- Publíquese el presente decreto y la ordenanza respectiva por una vez en el Diario Oficial.
+III.- Una vez efectuada la publicación, pasen los antecedentes al Departamento de Asesoría Urbana para la continuación del trámite legal previsto en la ley y Ordenanza General de Urbanismo y Construcción.
