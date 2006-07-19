@@ -1,0 +1,1 @@
+Nómbrase, a contar del 10 de abril de 2006 como Presidente del Directorio de Televisión Nacional de Chile a don Francisco Javier Vidal Salinas, RUT Nº 6.551.646-2, quien, por razones de buen servicio, asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
