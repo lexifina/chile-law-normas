@@ -1,0 +1,4 @@
+DEJA SIN EFECTO DECRETO Nº204, de 2000, Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA EN LA SECRETARIA REGIONAL MINISTERIAL X REGION DE LOS LAGOS
+Núm. 54.- Santiago, 14 de junio de 2006.- Vistos: Lo dispuesto en la ley 18.575, Orgánica de Bases Generales de la Administración del Estado; en la ley 18.834, Estatuto Administrativo; en el decreto ley Nº 3.274, de 1980, Ley Orgánica de este Ministerio; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando: Que es imprescindible establecer un orden para la subrogación del cargo de Secretario Regional Ministerial Grado 4º EUR., respecto de la Secretaría Regional Ministerial de Bienes Nacionales de la X Región de Los Lagos, atendida la naturaleza de la función ejercida por esta autoridad,
+Decreto:
