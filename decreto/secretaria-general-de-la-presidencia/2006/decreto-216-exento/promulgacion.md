@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese y archívese este decreto con los antecedentes que correspondan para un control posterior de la Contraloría General de la República.- Por orden de la Presidenta de la República, Paulina Veloso Valenzuela, Ministra Secretaría General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Edgardo Riveros Marín, Subsecretario General de la Presidencia.
