@@ -1,3 +1,0 @@
-Por resolución exenta No. 885 de fecha 14 de abril de 1988, del Subsecretario de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica DE ENAC, de la carrera y título técnico que se indica, para impartirse a contar del año 1988: Carrera: Contabilidad
-Título: Contador General
-Por este mismo cuerpo legal, se aprobaron las adecuaciones introducidas a las carreras de Secretariado Ejecutivo, Técnico en Asistencia Social, Asistente del Educador de Párvulos, Técnico Asistencial de Menores, Consejería Familiar y Turismo, del Centro de Formación Técnica mencionado, las que podrán aplicarse a contar del primer semestre 1988.
