@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "RENOVACION DE SEGUROS GENERALES PARA LA MUNICIPALIDAD DE LO PRADO PERIODO 2006-2007"
+Lo Prado, 14 de julio de 2006.- La Alcaldía decretó hoy:
+Núm. 1.181.- Vistos: Las Bases Administrativas Especiales para la Propuesta Pública "Renovación de Seguros Generales para la Municipalidad de Lo Prado"; el memorándum Nº132 de la Dirección de Secplac de fecha 6 de julio de 2006, a través del cual remite Bases de la Propuesta antes citada para revisión y visación correspondiente; el memorándum Nº222 de fecha 11 de julio de 2006 de la Dirección de Asesoría Jurídica mediante el cual informa que las Bases de que se trata se encuentran ajustadas a derecho y solicita se dicte el respectivo decreto que las apruebe; lo anotado por el Sr. Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la Ley Nº18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
