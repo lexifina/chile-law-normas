@@ -1,0 +1,2 @@
+1º.- Autorízase, para el solo efecto de restablecer el tránsito vehicular y por un período de treinta días, el uso del terreno colindante con el camino Colimahuida - Los Boldos, Rol U-182, específicamente en el kilómetro 3,9, aproximadamente, para la construcción de un camino by-pass.
+2º.- Evalúense los daños que se causaren al dueño del predio por la ocupación temporal del terreno en conformidad con lo establecido en el DL Nº 2.186, del año 1978.
