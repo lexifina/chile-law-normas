@@ -1,1 +1,0 @@
-Artículo único.- Modifícase el numeral 3) del artículo 1º del decreto exento Nº 234 del 2003 del Ministerio de Economía, Fomento y Reconstrucción, que estableció un área de manejo y explotación de recursos bentónicos en el sector denominado Bahía San Pedro de la X Región, en el sentido de sustituir en su vértice C la expresión "73°55'17,26" por la expresión "73°53'17,26".
