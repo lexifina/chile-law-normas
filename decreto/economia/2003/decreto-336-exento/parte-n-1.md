@@ -32,23 +32,19 @@ C 44º30'09,00" 072º37'03,00"
 D 44º30'11,00" 072º36'37,00"
 5) En el sector denominado Canal Yacaf, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
 Sector A
-(CARTA SHOA Nº8500; ESC. 1:250.000; 1ª ED. 1949)
-Vértices Latitud S. Longitud W.
-A 44º19'36,00" 072º54'40,40"
-B 44º19'20,00" 072º55'00,00"
-C 44º19'16,00" 072º55'24,00"
-D 44º19'50,00" 072º56'03,30"
-E 44º19'55,00" 072º54'57,00"
-6) En el sector denominado Cerro Colorado, un área
-inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
+CARTA IGM 4415-7240; 1ª ED. 1981; ESCALA 1:50.000
+Puntos Latitud Longitud
+A 44° 19' 31.17" 072 °54' 20.08"
+B 44° 19' 17.85" 072 °54' 41.87"
+C 44° 19' 13.15" 072 °55' 00.90" D 44° 19' 44.95" 072 °55' 34.09" E 44° 19' 49.80" 072 °54' 29.80"
+6) En el sector denominado Cerro Colorado, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
 Sector A
 (CARTA SHOA Nº7400; ESC. 1:200.000; 3ª ED. 2000)
 Vértices Latitud S. Longitud W.
 A 43º47'23,00" 072º58'57,00"
 B 43º47'30,00" 072º59'22,00"
 C 43º48'36,00" 072º58'38,00"
-7) En el sector denominado Cerro Colorado, un área
-inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
+7) En el sector denominado Cerro Colorado, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes:
 Sector B
 (CARTA SHOA Nº7400; ESC. 1:200.000; 3ª ED. 2000)
 Vértices Latitud S. Longitud W.
@@ -132,8 +128,7 @@ B 44º57'11,10" 073º29'43,40"
 C 44º57'16,00" 073º29'42,30"
 17) En el sector denominado Isla Costa, un área inscrita en la figura irregular, entre la línea de más baja marea y sus vértices, cuyas coordenadas son las siguientes
 (CARTA SHOA Nº8600; ESC. 1:70.000; 1ª ED. 1950)
-ECONOMIA
-Vértices Latitud S. Longitud W. Art. 2°
+Vértices Latitud S. Longitud W.
 A 45º14'17,00" 073º33'25,00"
 B 45º14'10,00" 073º33'09,60"
 C 45º13'53,00" 073º33'12,00"
