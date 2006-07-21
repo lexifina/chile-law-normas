@@ -1,0 +1,2 @@
+Desígnase al abogado don Rufino Hernán Sánchez Méndez, RUT 14.528.757-K, Profesional grado 11° EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de la provincia de Concepción, a contar del 1 de julio de 2006.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de la VIII Región.
