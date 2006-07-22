@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Beneficio por Término de Contrato de los Trabajadores de la Mutual de Seguridad C.CH.C.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de julio de 2005 y 9 de junio de 2006, otorgadas ante los Notarios Públicos de Santiago, don Jaime Morandé Orrego, la primera, y de San Miguel, don Alfredo Parra Ulloa, la última.
