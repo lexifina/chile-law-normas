@@ -1,1 +1,0 @@
-IV.- La Presente Resolución delegatoria comenzará a regir después de su Toma de Razón y publicación en el Diario Oficial, a contar del 1º de marzo de 1997, y en esa fecha quedarán derogadas, aun en la parte que no fueren contrarias a ella, las Resoluciones preexistentes sobre todas las materias que en ésta se tratan.
