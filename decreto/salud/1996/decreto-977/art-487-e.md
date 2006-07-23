@@ -1,0 +1,1 @@
+Artículo 487 E.- La rotulación de las aguas envasadas deberá incluir, la composición y concentración de las sales minerales o electrolitos, según corresponda a su definición, la que será adicional a los requisitos de rotulación establecidos en el Título II Párrafo II del presente Reglamento.
