@@ -1,0 +1,1 @@
+Artículo 487 B.- Las aguas envasadas sin gas deberán ser sometidas a procesos necesarios para asegurar su calidad sanitaria, estos procesos pueden ser: ozonificación, UV o cualquier otro que asegure la inocuidad del producto envasado.
