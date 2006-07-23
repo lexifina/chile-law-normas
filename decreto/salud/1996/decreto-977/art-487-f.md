@@ -1,0 +1,1 @@
+Artículo 487 F.- El anhídrido carbónico empleado en la elaboración de aguas envasadas, debe contener un mínimo de 98% de este gas y no más de 0,2% de monóxido de carbono y estará exento de sustancias extrañas que le confieran olor y/o sabor desagradable o de cualquier otra naturaleza.
