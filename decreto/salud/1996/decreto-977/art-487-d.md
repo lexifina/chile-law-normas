@@ -1,0 +1,1 @@
+Artículo 487 D.- A las aguas envasadas se les podrán incorporar nutrientes, en concentraciones según la normativa respectiva. Los nutrientes incorporados a estas aguas no deberán estar comprendidos en los programas de Salud Pública, en este tipo de productos.

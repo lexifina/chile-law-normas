@@ -92,9 +92,10 @@ Párrafo III Del café
 Párrafo IV De las hierbas aromáticas
 TITULO XXV De las comidas y platos preparados
 TITULO XXVI Del agua potable, de las aguas minerales y del hielo
-TITULO XXVII De las bebidas analcohólicas y jugos de frutas y hortalizas
+TITULO XXVII De las bebidas analcohólicas, jugos de frutas y hortalizas y aguas envasadas
 Párrafo I De las bebidas analcohólicas
 Párrafo II De los jugos, néctares y concentrados de frutas y hortalizas
+Párrafo III De las aguas envasadas
 TITULO XXVIII De los alimentos para regimenes especiales
 Párrafo I Disposiciones generales
 Párrafo II De las fórmulas para lactantes
