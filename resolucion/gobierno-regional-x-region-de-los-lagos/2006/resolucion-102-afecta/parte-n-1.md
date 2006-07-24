@@ -1,0 +1,1 @@
+1.- Apruébase la Actualización al Plan Regulador Comunal de Calbuco, Comuna de Calbuco, Provincia de Llanquihue, en conformidad a lo indicado en los planos PRCC-01B1; PRCC-01B2; PRCC-01A; PRCC-03 y PRCC-02, denominados "Actualización Plan Regulador Comunal de Calbuco", documentos elaborados en Convenio de Cooperación Técnica I. Municipalidad de Calbuco-Seremi Minvu Xa. Región.

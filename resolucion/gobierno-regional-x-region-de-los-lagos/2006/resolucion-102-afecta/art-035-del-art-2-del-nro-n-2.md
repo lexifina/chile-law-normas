@@ -1,0 +1,2 @@
+Artículo 35. Las avenidas, calles, pasajes y en general, todas las vías públicas del Plan Regulador Comunal de Calbuco, son las actualmente existentes en cada una de las localidades, manteniéndose sus anchos entre líneas oficiales, salvo aquellos casos en que expresamente se dispone en ensanche o apertura de nuevas vías.
+Los proyectos que por su naturaleza y características generen un impacto vial urbano, deberá atender lo establecido en la Ordenanza General de Urbanismo y Construcciones, según corresponda.
