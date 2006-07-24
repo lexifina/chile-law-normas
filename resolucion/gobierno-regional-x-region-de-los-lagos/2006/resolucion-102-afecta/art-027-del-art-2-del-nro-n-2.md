@@ -1,0 +1,1 @@
+Artículo 27. Todas aquellas edificaciones que por su naturaleza concentren población (Escuelas, Hospitales, Hogares de Ancianos, Cárceles, etc) no podrán situarse a una cota inferior a 10 metros sobre el nivel medio de las aguas del mar.
