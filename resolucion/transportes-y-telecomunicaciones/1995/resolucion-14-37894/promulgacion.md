@@ -1,1 +1,0 @@
-Anótese y publíquese.- Eduardo Salas Cerda, Secretario Regional Ministerial Transportes y Telecomunicaciones.
