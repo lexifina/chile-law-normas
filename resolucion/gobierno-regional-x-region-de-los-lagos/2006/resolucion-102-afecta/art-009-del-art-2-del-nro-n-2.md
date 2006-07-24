@@ -1,0 +1,1 @@
+Artículo 9. Adosamientos. Los adosamientos se ajustarán a las disposiciones contenidas en el Artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones y a las disposiciones específicas para las Zonas definidas en la presente Ordenanza.

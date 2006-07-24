@@ -1,0 +1,1 @@
+Artículo 21. Bienes Nacionales de Uso Público. Las condiciones de edificación para las construcciones complementarias a los Bienes Nacionales de Uso Público estarán determinadas en los proyectos específicos, los cuales serán aprobados por la Dirección de Obras Municipales en concordancia a lo señalado en el Artículo 2.1.30. de la Ordenanza General de Urbanismo y Construcciones.
