@@ -1,0 +1,1 @@
+Artículo 33. Plantas de Tratamiento de Aguas Servidas. Las Plantas de Tratamiento de Aguas Servidas deberán ubicarse fuera del Límite Urbano, respetando un distanciamiento mínimo de 200 metros del mismo, como resguardo para eventos en que falle alguno de los sistemas proyectados. No se permitirán en las Áreas de Protección de la Biodiversidad.

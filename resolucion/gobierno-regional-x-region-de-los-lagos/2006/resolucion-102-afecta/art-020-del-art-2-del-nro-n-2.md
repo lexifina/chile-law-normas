@@ -1,0 +1,3 @@
+Artículo 20. Terminales de Locomoción Colectiva, Carga y Transportes. Los Terminales de Locomoción Colectiva urbana e interurbana constituyen uso del suelo de tipo Infraestructura y su localización deberá cumplir con las normas establecidas en la Ordenanza General de Urbanismo y Construcciones, sólo se permitirán en las zonas en que expresamente así lo señalen la presente Ordenanza.
+Los terminales deberán absorber en el propio recinto las molestias que pudieran generar a fin de ser calificadas como actividad inofensiva, de lo contrario deberán localizarse en zonas en que se permite actividad molesta.
+El tamaño mínimo predial para estos terminales será de 1.000 m2.

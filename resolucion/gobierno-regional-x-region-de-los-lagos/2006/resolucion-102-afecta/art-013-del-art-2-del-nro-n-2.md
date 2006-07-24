@@ -1,0 +1,1 @@
+Artículo 13. Los Usos de Suelo con destino a equipamiento se ceñirán a lo establecido en la Ordenanza General de Urbanismo y Construcciones. Su escala y clase será la que se permita o prohiba en cada una de las zonas descritas en el Artículo 30 de la presente Ordenanza.
