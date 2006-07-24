@@ -2,7 +2,8 @@
 A) Pesquería artesanal de Anchoveta a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 98 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 95 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 3 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 5.331 toneladas anuales, fraccionadas de la siguiente manera: - 5.205 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
+b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 5.331 toneladas anuales, fraccionadas de la siguiente manera:
+- 5.205 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
 - 146 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 c) Asociación Gremial de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 1.496 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 1.451 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
@@ -68,10 +69,12 @@ w) Pescadores artesanales no afiliados a las organizaciones de pescadores artesa
 - 552 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 17 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
 B) Pesquería artesanal de Sardina común
-a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 425 toneladas anuales, las que se fraccionarán de la siguiente manera:
+a) Sindicato de Trabajadores Independientes
+Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 425 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 412 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 13 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 11.510 toneladas anuales, fraccionadas de la siguiente manera: - 11.175 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
+b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 11.510 toneladas anuales, fraccionadas de la siguiente manera:
+- 11.175 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
 - 335 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
 c) Asociación Gremial de de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 3.439 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 3.336 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
