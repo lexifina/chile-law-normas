@@ -1,0 +1,1 @@
+Artículo 32. Disposición de Residuos. Los Rellenos Sanitarios deberán ubicarse fuera del Límite Urbano, respetando un distanciamiento mínimo de 300 metros a viviendas existentes y de 600 metros a poblaciones o zonas habitacionales. No se permitirán en las Areas de Protección de la Biodiversidad.
