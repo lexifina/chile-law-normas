@@ -1,0 +1,1 @@
+Nómbrase, como titular, a contar del 1 de abril de 2006, a don Enrique Vergara Vial, Rol Unico Tributario N° 8.821.544-3, en el cargo de Fiscal Nacional Económico, Grado 1 de la Escala de Fiscalizadores de la Fiscalía Nacional Económica, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
