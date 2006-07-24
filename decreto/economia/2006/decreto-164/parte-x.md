@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo N° 100, de 29 de marzo de 2006, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido que el segundo apellido de don Oscar Andrés Torres es "Zagal" y no "Sagal" como se indica en el mismo.
