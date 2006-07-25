@@ -1,0 +1,3 @@
+AUTORIZA A LIGA CHILENA DE LA LACTANCIA MATERNA, PARA EFECTUAR COLECTA PUBLICA
+Núm. 1.245 exenta.- Santiago, 6 de julio de 2006.- Vistos: Lo solicitado por la entidad denominada Liga Chilena de la Lactancia Materna, mediante presentación de 11.04.06; lo dispuesto en el D.S. Nº955 de 1974 de Interior, y sus modificaciones, la ley Nº19.880,sobre Nuevo Procedimiento Administrativo; Art. 2º de la ley Nº19.175; DFL. Nº29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo, y resolución Nº520/96 de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
