@@ -1,0 +1,1 @@
+Artículo cuarto.- El mayor gasto que origine la aplicación de esta ley en el año 2006, se financiará con cargo al ítem 50-01-03-24-03.104 de la Partida Presupuestaria Tesoro Público, y en los años posteriores se consignará en el Presupuesto de la Policía de Investigaciones de Chile.".
