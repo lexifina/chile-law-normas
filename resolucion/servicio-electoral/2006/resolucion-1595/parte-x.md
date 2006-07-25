@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos de la entidad denominada "Partido Ecologista", en formación.
+2.- Requiérase al titular de la Trigésima Notaría de Santiago, don Gastón Iván Santibáñez Soto, para que haga constar la caducidad al margen de las escrituras públicas de constitución y rectificación del "Partido Ecologista", en formación, otorgadas en esa Notaría con fechas 11 y 26 de agosto y 15 de septiembre de 2005, respectivamente.
