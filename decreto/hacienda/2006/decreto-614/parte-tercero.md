@@ -1,0 +1,1 @@
+Tercero.- Nómbrase al señor Ministro de la Ilustrísima Corte de Apelaciones de Iquique, don Erico Gatica Muñoz, RUT 5.269.171-0, como Presidente titular en los Tribunales Especiales de Alzada de los Bienes Raíces de la Primera Serie y de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Iquique.
