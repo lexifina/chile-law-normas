@@ -1,0 +1,3 @@
+1.- El artículo 26º letra F del D.S. 1.876, señala que los productos farmacéuticos comprenderán los grupos que se indican: Letra F) Los productos biológicos, cuyo control de calidad sólo puede realizarse por métodos biológicos. Se incluyen: vacunas, sueros de origen humano y animal, alergenos, hemoderivados y biotecnológicos.
+2.- Atendida la imposibilidad técnica de reproducir exactamente los métodos de fabricación de los productos señalados en el punto Uno anterior, éstos deben entenderse excluidos de lo autorizado por el artículo 42 del D.S. 1.876 de 1995 del Ministerio de Salud.
+La presente resolución regirá a contar del día de su publicación en el Diario Oficial.
