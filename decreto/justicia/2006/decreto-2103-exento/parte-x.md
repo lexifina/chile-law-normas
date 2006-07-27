@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Los Angeles", con domicilio en la Provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de septiembre de 2005 y 23 de mayo de 2006, otorgadas ante los Notarios Públicos de Los Angeles, doña María Antonieta Carrillo Flores, la primera, y de Santiago, don Osvaldo Pereira González, la segunda.
