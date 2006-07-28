@@ -2,30 +2,51 @@ Artículo 17. Estacionamientos: Todos los proyectos de urbanización y edificaci
 VIVIENDA:
 Unifamiliar, Colectiva, : 1 por unidad de
 acogido a Ley de Copropiedad vivienda.
-DE TRANSPORTE:
-Terminal ferroviario : 10 cada 1 andén.
+TERMINALES DE TRANSPORTE TERRESTRE INTER-URBANO Y SERVICIOS DE LOCOMOCIÓN COLECTIVA URBANA:: Terminal ferroviario
+Inter.- urbanos : 15 cada 1 andén.
 Terminal rodoviario : 3 cada 1 andén.
-INDUSTRIAS:
-Industria y bodega de
-más de 200 m² : 1 cada 150 m²
-construidos,
-mínimo 3.
+Inter.- urbanos
+Estaciones de
+intercambio modal : 10 cada 1 andén
+Paraderos
+Ferroviarios : 3 cada 1 anden.
+Terminales de
+vehículos : 1 cada 5 vehículos.
+ACTIVIDADES PRODUCTIVAS: De carácter inofensivo o molesto con impactos mitigados y talleres
+inofensivos de más de
+50 m2 construidos : 2, con un
+incremento de 1 cada
+30 m2.
 EQUIPAMIENTO:
 Comercio:
-Supermercado, grandes
-tiendas, Centros comerciales
+Supermercado, grandes tiendas, Centros comerciales
 (abiertos o cerrados)
 mercados y locales de
 compraventa en general : 1 cada 50 m²
 construidos.
-Centros o Estaciones de
-Servicio automotor : 1 cada 100 m²
-construidos
-Discotecas, pub, restoranes
-y similares : 1 cada 15 m²
-construidos, para
-locales de más de
-60 m².
+Estaciones de Servicio Automotor : 1 por cada unidad de atención Centros de Servicio Automotor : 1 cada 25 m2 construidos
+Centros y Estaciones
+de Servicios Automotor,
+asociados a locales
+comerciales y/o
+servicios : 1 cada 15 m2
+construidos.
+Discotecas,
+Clubes Nocturnos : 1 cada 4 ocupantes,
+para locales con
+una carga de
+ocupación superior
+a 40 personas.
+Cafeterías
+pub, restoranes
+y similares : 1 cada 6
+ocupantes, para
+locales con una
+carga de ocupación
+superior a 40
+personas.
+Talleres mecánicos : 2 por cada unidad
+de atención.
 Culto y Cultura:
 Cines, teatro, auditorios y
 salas de espectáculos : 1 cada 15 m²
@@ -39,9 +60,7 @@ bibliotecas y galerías de
 arte : 1 cada 60 m²
 construidos.
 Deportivo:
-Clubes, centros deportivos,
-gimnasios y establecimientos
-destinados a la actividad
+Clubes, centros deportivos, gimnasios y establecimientos destinados a la actividad
 física en general : 4 cada 20 m²
 construidos, con
 un mínimo de 4.
@@ -56,22 +75,20 @@ con graderías : 1 cada 15
 aposentadurías
 Canchas sin graderías : 5 por cancha.
 Estadio : 1 cada 30
-espectadores.
+aposentadurías.
 Educación:
+Enseñanza Prebásica : 1 cada 1 aula.
 Enseñanza básica y media : 1 cada 45 alumnos
 más 1 cada 4
 docentes
 Enseñanza técnica y superior : 2 cada 30 alumnos
-más 1 cada 4
+mas 2 cada 4
 docentes.
 Centros de Capacitación e
 Investigación : 2 cada 60 m²
 construidos, con
-un mínimo de 2.
-Adicionalmente, los establecimientos educacionales
-deberán considerar al interior de sus predios el
-espacio para la llegada y salida de vehículos de
-transporte escolar.
+un mínimo de 5.
+Adicionalmente, los establecimientos de nivel prebásico, básico y medio, deberán considerar al interior de sus predios, los espacios para andenes de llegada y salida de vehículos de transporte escolar y particulares, estableciéndose un andén por cada 3 aulas, con un mínimo de 2.
 Esparcimiento y Turismo:
 Hoteles y similares : 2 cada 5 camas.
 Parque de entretenciones : 1 cada 200 m² de
@@ -80,30 +97,29 @@ recinto.
 Salones de juego : 2 cada 60 m²
 construidos
 Salud:
-Clínicas y hospitales : 2 cada 5 camas,
-con un mínimo de
-2.
-Consultorios : 2 cada 60 m²
+Clínicas y hospitales : 3 cada 5 camas
+con un mínimo de 5.
+Consultorios y policlínicos : 2 cada 60 m²
 construidos, con
-un mínimo de 2.
+un mínimo de 5
 Centros de tratamiento : 2 cada 30 m²
-construidos, con
-un mínimo de 2.
+y rehabilitación construidos, con
+un mínimo de 5.
+Hogares de acogida : 2 cada 100 m2 con
+un mínimo de 5.
 Seguridad:
 Cuarteles, bomberos y
 unidades policiales : 1 cada 30 m²
 construidos.
 Servicios:
 Servicios profesionales
-públicos y privados, como
-centros y consultas médicas
-y dentales, oficinas en
-general, bancos, financieras,
-centros de pago y servicios
-artesanales. : 1 cada 50 m²
+públicos y privados, como centros y consultas médicas y dentales, oficinas en general, bancos, financieras,
+centros de pago. : 2 cada 50 m2
 construidos.
+Servicios artesanales : 1 cada 30 m2, con
+un mínimo de 2.
 Social:
-Clubes Sociales, juntas de
-vecinos, centros de madres y
+Clubes Sociales, juntas de vecinos, centros de madres y
 locales comunitarios : 1 cada 50 m²
 construidos.
+Cuando se establezcan destinos mixtos, se atenderá la condición más restrictiva y los requerimientos mínimos para aquellos equipamientos no considerados en la tabla anterior, deberán asimilarse a los allí señalados.
