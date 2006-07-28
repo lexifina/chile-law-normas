@@ -1,0 +1,2 @@
+Artículo 31. Sin perjuicio de lo dispuesto en el artículo 29 de la presente Ordenanza Local, los anchos entre líneas oficiales de la vialidad estructurante existente y propuesta se entenderán como el estándar mínimo, pudiendo existir tramos con un ancho mayor.
+Cuando existan tramos con un ancho variable, donde se generen mediciones por debajo del estándar mínimo, éstos se aceptarán mientras se enmarquen en un rango igual o inferior a 0.20 mts.
