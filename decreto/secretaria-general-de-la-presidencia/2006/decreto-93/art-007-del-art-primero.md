@@ -1,0 +1,1 @@
+Artículo 7º.- Los sistemas de procesamiento de mensajes electrónicos que el órgano de la Administración el Estado ponga a disposición de sus usuarios deben entregar facilidades para su filtrado con una configuración que garantice un nivel de protección adecuado, con especial consideración respecto de la inviolabilidad de las comunicaciones electrónicas.
