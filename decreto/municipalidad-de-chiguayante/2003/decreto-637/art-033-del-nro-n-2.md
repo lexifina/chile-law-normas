@@ -1,0 +1,1 @@
+Artículo 33. Los tipos de estudios y/o exigencias especiales que se definan para cada caso particular descrito en el articulo precedente, podrán, por determinación de la Dirección de Obras Municipales en particular o por indicación de la asesoría externa, si la hubiese, ser eliminados o complementados con la exigencia de otros estudios que sean indispensables para mejor resolver.

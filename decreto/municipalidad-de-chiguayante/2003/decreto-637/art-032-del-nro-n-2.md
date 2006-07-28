@@ -1,0 +1,2 @@
+Artículo 32. Todo estudio técnico y/o de riesgo, que se deba incorporar en proyectos de edificación y/o urbanización, será de responsabilidad exclusiva del propietario o titular del proyecto siendo el profesional autor del estudio el responsable ante la veracidad, omisiones y/o errores que conlleven daños a la propiedad pública o privada.
+La Dirección de Obras Municipales podrá, dentro de este contexto, solicitar la asesoría de otras instituciones u organismos públicos o privados, así como también, de profesionales independientes según lo amerite cada caso en particular.
