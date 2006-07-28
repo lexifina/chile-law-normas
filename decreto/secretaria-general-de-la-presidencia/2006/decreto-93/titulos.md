@@ -1,0 +1,2 @@
+Artículo primero: Apruébase la siguiente norma técnica para los órganos de la Administración del Estado sobre adopción de medidas destinadas a minimizar los efectos perjudiciales de los mensajes electrónicos masivos no solicitados recibidos en las casillas electrónicas de dichas reparticiones y en las asignadas a sus funcionarios.
+NORMA TECNICA. PROCESAMIENTO Y MANEJO DE MENSAJES ELECTRONICOS MASIVOS NO DESEADOS
