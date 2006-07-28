@@ -1,0 +1,1 @@
+Artículo final.- Derógase a contar de la publicación de la presente resolución en el Diario Oficial la resolución exenta Nº 481, de 15 de julio de 2003, del Ministerio de Hacienda, publicada en el Diario Oficial de 24 de julio de 2003.
