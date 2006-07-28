@@ -1,0 +1,3 @@
+NOMBRA INTEGRANTES QUE INDICA EN LOS TRIBUNALES ESPECIALES DE ALZADA DE LOS BIENES RAICES DE LA PRIMERA Y DE LA SEGUNDA SERIE DE TALCA
+Núm. 572.- Santiago, 22 de mayo de 2006.- Vistos: Lo dispuesto en el artículo 121 del Código Tributario; el oficio Nº2.657, de 8 de septiembre de 2004 de la Ilustrísima Corte de Apelaciones de Talca, comunicando el Acuerdo de Pleno del día 6 del mismo mes y año; el oficio Ord. Nº 119, de 24 de abril de 2006, de la VII Dirección Regional Talca, del Servicio de Impuestos Internos; el Nº 25 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001, y el oficio Res. Nº 74, de 3 de mayo de 2006, del señor Director del Servicio de Impuestos Internos,
+Decreto:
