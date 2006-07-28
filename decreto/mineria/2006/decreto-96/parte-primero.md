@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar del 12 de mayo de 2006, la renuncia presentada por el Sr. Tomás Astorga Schneider al cargo de Secretario Ejecutivo de la Sección Chilena de la Comisión Administradora del Tratado de Integración y Complementación Minera entre las Repúblicas de Chile y Argentina.
