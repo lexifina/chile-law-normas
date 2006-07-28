@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Estudios Tributarios Nacionales e Internacionales", pudiendo actuar con el nombre de "CETNI", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de febrero de 2005 y 21 de febrero de 2006, ambas otorgadas en la Notaría Pública de Santiago de doña María Gloria Acharán Toledo.
