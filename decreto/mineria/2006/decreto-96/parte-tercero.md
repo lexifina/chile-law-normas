@@ -1,0 +1,1 @@
+Artículo tercero: La profesional individualizada en el numeral anterior, asumirá su cometido en la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto, por razones de buen funcionamiento de la Secretaría Ejecutiva.

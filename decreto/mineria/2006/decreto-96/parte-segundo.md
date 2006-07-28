@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase a la señora Leslie Schmidt Monje, RUT Nº 11.250.191-6, profesional contratada por el Ministerio de Minería, para que asuma la función de Secretaria Ejecutiva de la Sección Chilena de la Comisión Administradora del Tratado de Integración y Complementación Minera entre las Repúblicas de Chile y Argentina, a contar del 12 de mayo de 2006.
