@@ -1,8 +1,5 @@
 Artículo único.- Apruébanse los siguientes Términos de Referencia para el llamado a concurso de Proyectos de Mejoramiento Educativo año 2006, en las líneas de Apoyo a la Gestión Escolar y Apoyo al Desarrollo Curricular que se ejecutarán con cargo al Programa Fondo de Proyectos de Mejoramiento Educativo, cuyo texto es el siguiente:
-TERMINOS DE REFERENCIA PARA LA POSTULACION Y
-ADJUDICACION DE PROYECTOS DE MEJORAMIENTO EDUCATIVO
-(PME) DE APOYO A LA GESTION ESCOLAR Y DE APOYO AL
-DESARROLLO CURRICULAR, AÑO 2006.
+TERMINOS DE REFERENCIA PARA LA POSTULACION Y ADJUDICACION DE PROYECTOS DE MEJORAMIENTO EDUCATIVO (PME) DE APOYO A LA GESTION ESCOLAR Y DE APOYO AL DESARROLLO CURRICULAR, AÑO 2006.
 ANTECEDENTES GENERALES.
 De acuerdo a lo estipulado en la Ley Nº 20.083, de Presupuestos del Sector Público y lo establecido en el decreto supremo de Educación Nº 313 de 2002 y sus modificaciones, corresponde al Ministerio de Educación convocar a los establecimientos educacionales, regidos por el D.F.L. Nº 2 de 1998, de Educación y el decreto ley Nº 3.166 de 1980, a participar en el concurso de Proyectos de Mejoramiento Educativo 2006.
 Los Proyectos de Mejoramiento Educativo (PME) 2006 se desarrollarán en dos líneas de acción:
@@ -18,11 +15,12 @@ Se podrán participar en el desarrollo de las siguientes las líneas de acción:
 A. APOYO A LA GESTION ESCOLAR: Establecimientos educacionales que imparten Educación Básica y/o Media que ingresaron en los años 2004 o 2005 al Sistema de Aseguramiento de la Calidad de la Gestión Escolar, implementado por el Ministerio de Educación, que hayan cumplido con el proceso de autoevaluación y su validación por el Panel de Profesionales Externos y que al momento de esta convocatoria, sigan participando en dicho Sistema.
 B. APOYO AL DESARROLLO CURRICULAR:
 Establecimientos educacionales que lideren una Red Local de Profesores, correspondiente al Subsector de Aprendizaje Inglés, que se encuentren participando del Programa "Inglés Abre Puertas" implementado por el Ministerio de Educación y que al momento de esta convocatoria esté acreditada ante este Ministerio.
+Además podrán participar los establecimientos educacionales que lideran una Red Local de Profesores de los restantes Sectores y Subsectores de Aprendizaje y Especialidades del Currículo Oficial
 Se exceptúa la participación de los establecimientos educacionales que, al momento de esta convocatoria, estén ejecutando un Proyecto de Mejoramiento Educativo (PME) y aquellos que registren incumplimiento o demoras injustificadas en rendiciones de cuentas e informes respectivos correspondientes a adjudicaciones de concursos anteriores, previa certificación del Departamento Provincial de Educación respectivo.
 Los establecimientos educacionales convocados podrán presentar sólo una propuesta que involucre a la totalidad de la Comunidad Educativa.
 3. DISTRIBUCION Y ENTREGA DE LAS BASES
-Los sostenedores, administradores y docentes de establecimientos educacionales interesados en participar en la presente convocatoria podrán retirar en forma gratuita las bases en el Departamento Provincial de Educación respectivo o descargarlas desde el Sitio Web www.mineduc.cl, Sección Gestión y Mejoramiento Educativo, desde el 17 al 28 de abril de 2006.
-4. ELABORACION DE LOS PROYECTOS
+Los sostenedores, administradores y docentes de establecimientos educacionales interesados en participar en la presente convocatoria podrán retirar en forma gratuita las bases en el
+Departamento Provincial de Educación respectivo o descargarlas desde el Sitio Web www.mineduc.cl, Sección Gestión y Mejoramiento Educativo,. 4. ELABORACION DE LOS PROYECTOS
 Los establecimientos educacionales que cumplan con los requisitos establecidos en las presentes Bases Administrativas y Técnicas, interesados en participar en la presente convocatoria elaborarán sus propuestas de acuerdo a orientaciones técnicas y formatos que entregará el Ministerio de Educación, disponibles en www.mineduc.cl, Sección Gestión y Mejoramiento Educativo, y en los plazos establecidos en el punto 11.
 5. PRESENTACION DE LAS PROPUESTAS
 Las propuestas deberán ser presentadas a través de una aplicación electrónica que el Ministerio de Educación implementará especialmente para estos efectos.
@@ -65,7 +63,8 @@ La División de Educación General asignará cupos a cada región del país conf
 El Ministerio de Educación se reserva el derecho a declarar cupos desiertos en una determinada región del país, pudiendo reasignarlos si lo estimare conveniente.
 Los Proyectos de Mejoramiento Educativo tendrán una duración de dos años calendario, a contar de la fecha de total tramitación del acto administrativo que aprueba el respectivo convenio.
 9. DEL FINANCIAMIENTO
-El Ministerio de Educación financiará para la ejecución de cada proyecto en la línea de Apoyo a la Gestión Escolar hasta un máximo de $ 4.000.000.- (cuatro millones de pesos), y en la línea de Apoyo al Desarrollo Curricular hasta un máximo de $ 2.500.000.- (dos millones quinientos mil pesos).
+El Ministerio de Educación financiará para la ejecución de cada proyecto en la línea de Apoyo a la Gestión Escolar hasta un máximo de $ 4.000.000.- (cuatro millones de pesos), y en la línea de Apoyo al Desarrollo Curricular hasta un máximo de $ 2.500.000.- (dos millones quinientos
+mil pesos).
 El monto de cada proyecto a financiar por el Ministerio de Educación, a través de la respectiva Secretaría Regional Ministerial de Educación, se entregará en dos cuotas iguales (50% y 50%), en la siguiente forma:
 - El 50% del total del proyecto, correspondiente a la primera cuota, se transferirá dentro de los treinta días siguientes a la total tramitación del acto administrativo que apruebe el respectivo convenio.
 - El 50% restante se transferirá a partir del octavo mes de ejecución de la propuesta, previa entrega del Informe Técnico de Avance, acompañado con la rendición de al menos el 80% del monto entregado por el Ministerio, correspondiente a la primera cuota, obteniendo previamente para esto la certificación de conformidad del Departamento Provincial de Educación respectivo.
@@ -79,32 +78,23 @@ CONCURSO
 Procesos Línea Apoyo a la Línea Apoyo al
 Gestión Escolar Desarrollo
 Curricular
-Convocatoria. 16 de abril de 2006 16 de abril de 2006
-Retiro de
-Bases. entre el 17 y 28 de entre el 17 y 28 de
-abril de 2006 abril de 2006
-Presentación
-de las
-propuestas. hasta el 30 de
-junio de hasta el 2 de
-junio de
-2006. 2006
+Convocatoria. 16 de abril de hasta el 22 de mayo
+2006 de 2006
+Retiro de Bases. entre el 17 y 28 Hasta el 31de mayo
+de abril de 2006 de 2006.
+Presentación de
+las propuestas. hasta el 31 julio
+de 2006 hasta el 31 de
+julio de 2006
+Apertura de
+las propuestas 1 al 4 de agosto
+de 2006 1 al 4 de agosto
+de 2006
 Proceso de
-Evaluación. entre el 3
-y el 14 de entre el 9 y 14 de
-julio de 2006 junio de 2006
+Evaluación. Desde el 7 al 11
+de agosto de 2006 Desde el 7 al 11
+de agosto de 2006
 Proceso de
-Adjudicación. hasta el 20
-de julio hasta el 23 de
-junio
-de 2006 de 2006
-Elaboración
-y firma del hasta el 11 de agosto hasta el 30 de
-junio
-Convenio y
-tramitación
-de la de 2006 de 2006.
-resolución
-respectiva
-que lo
-aprueba.
+Adjudicación. Entre el 14 al Entre el 14 al 18
+18 de agosto de de agosto de
+2006 2006
