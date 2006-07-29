@@ -1,2 +1,0 @@
-1. Apruébase "Reglamento Específico para la Acreditación de Terceros en la Ejecución de Tratamientos y Timbrado de Maderas y de Embalajes de Madera de Exportación", el cual se entiende parte integrante de la presente resolución.
-2. El texto completo de la resolución señalada anteriormente, así como del "Reglamento Específico para la Acreditación de Terceros en la Ejecución de Tratamientos y Timbrado de Maderas y de Embalajes de Madera de Exportación", estarán a disposición de los usuarios en la página Web del Servicio Agrícola y Ganadero (www.sag.cl).
