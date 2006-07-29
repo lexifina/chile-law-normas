@@ -1,0 +1,3 @@
+1º Prohíbese la circulación de vehículos de carga de más de 2 ejes, de peso bruto superior a 20 toneladas, en el tramo de Camino La Pólvora comprendido entre el sector Las Tortugas (Km. 19.900) y Av. Altamirano de la comuna de Valparaíso, a contar del día 29 de julio de 2006 en ambos sentidos de tránsito.
+2º Exceptúanse de las prohibiciones anteriores los vehículos de emergencia que presten asistencia pública.
+3º Carabineros de Chile dispondrá de las medidas y desvíos necesarios que aseguren el buen desplazamiento de peatones y vehículos, así como del cumplimiento de las disposiciones contenidas en la presente resolución.
