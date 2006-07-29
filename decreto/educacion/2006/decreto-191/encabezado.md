@@ -1,0 +1,3 @@
+NOMBRA A DON SERGIO ROBERTO PULIDO ROCCATAGLIATA COMO RECTOR DE LA UNIVERSIDAD DE TARAPACA
+Núm. 191.- Santiago, 8 de junio de 2006.- Vistos: Lo dispuesto en el D.F.L. Nº 150, de 1981, de Educación; ley Nº19.305; decreto supremo de Educación Nº 159 de 2002; lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política del Estado; Oficio H.J.D. Nº 14/2006 de fecha 2 de mayo de 2006 de la Presidenta de la Junta Directiva de la Universidad de Tarapacá; Constancia de Acuerdo Nº 1217 de fecha abril de 2006 de la Secretaría General de la Universidad de Tarapacá; Oficio Tricel de dicha Universidad Nº 028/2006 del 26 de abril de 2006,
+Decreto:
