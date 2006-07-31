@@ -1,0 +1,2 @@
+Primero. Las resoluciones que fijen por primera vez las áreas autorizadas deberán publicarse en el Diario Oficial antes que comience el plazo para realizar las presentaciones a que se refiere el artículo 5º inciso 2º, correspondiente a la temporada inmediatamente siguiente a la publicación del presente reglamento.
+Los lugares históricos utilizados para la captación de semillas servirán de base para la primera declaración de áreas autorizadas.
