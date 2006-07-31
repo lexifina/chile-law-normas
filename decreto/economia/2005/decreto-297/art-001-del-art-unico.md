@@ -1,0 +1,3 @@
+Art. 1º.- Ámbito de aplicación
+El presente reglamento tiene por objeto regular las condiciones y requisitos exigidos para la instalación de colectores destinados a la captación de semillas de los recursos hidrobiológicos correspondientes a los grupos de especies de mitílidos y pectínidos.
+No obstante lo anterior, las disposiciones de este reglamento no se aplicarán a la instalación de colectores que se realicen en concesiones y autorizaciones de acuicultura, en áreas de manejo y explotación de recursos bentónicos, ni en reservas marinas decretadas de conformidad con lo dispuesto en el artículo 48 b) de la Ley General de Pesca y Acuicultura, las que se regirán por sus reglamentos específicos.
