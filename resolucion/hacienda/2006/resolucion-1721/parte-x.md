@@ -1,0 +1,2 @@
+Desígnase al abogado don Rufino Hernán Sánchez Méndez, RUT 14.528.757-K, profesional grado 11º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías con jurisdicción en todas las comunas de las provincias de Concepción y Arauco, con asiento en la Tesorería Regional del Bío Bío - Concepción, a contar del 3 de julio de 2006.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la VIII Región.
