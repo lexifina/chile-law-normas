@@ -1,0 +1,2 @@
+Art. 8.- Presentaciones para un mismo polígono
+Verificado los antecedentes respecto de un determinado polígono de conformidad con los artículos 6° y 7°, la Subsecretaría se abstendrá de examinar los demás antecedentes presentados con posterioridad para el mismo polígono, pero podrá informar a los interesados acerca de la existencia de otros polígonos en los cuales pueda desarrollar la actividad respectiva, cumpliendo los requisitos a que se refiere este reglamento.
