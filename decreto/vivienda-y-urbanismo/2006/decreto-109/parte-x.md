@@ -1,0 +1,2 @@
+1.- Acéptase, contar del día 1º abril de 2006, la renuncia voluntaria presentada a su cargo de Director Ejecutivo del Programa Chile Barrio, por doña Silvia Araos Herrera, Arquitecto, Cédula Nacional de Identidad Nº 7.751.044-3.
+2.- Desígnase Director Ejecutivo del Programa Chile Barrio a don René Morales Morales, Arquitecto, Cédula Nacional de Identidad Nº 04283683-4, quien desempeñará este rol ad honorem, a contar del día 1º de abril de 2006, sin esperar la total tramitación de este decreto.
