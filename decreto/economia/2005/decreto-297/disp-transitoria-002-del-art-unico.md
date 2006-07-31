@@ -1,0 +1,1 @@
+Segundo: Las presentaciones que tengan por objeto la instalación de colectores destinados a la captación de semillas de los recursos hidrobiológicos pertenecientes a los grupos de especies de los mitílidos y pectínidos, se someterán al presente reglamento una vez publicadas las resoluciones de la Subsecretaría de Pesca señaladas en el artículo 4° del presente reglamento.
