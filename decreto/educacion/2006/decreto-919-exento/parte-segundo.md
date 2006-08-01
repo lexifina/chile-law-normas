@@ -1,0 +1,1 @@
+Artículo segundo: No se requerirá la autorización del Consejo de Monumentos Nacionales para la realización de las intervenciones ordenadas en el marco de resoluciones emanadas de los Tribunales de Justicia, ni para inhumaciones y exhumaciones ordenadas por autoridad competente.
