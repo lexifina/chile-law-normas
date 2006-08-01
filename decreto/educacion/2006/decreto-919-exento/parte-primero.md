@@ -1,0 +1,2 @@
+Artículo primero: Declárase Monumento Nacional en la categoría de Monumento Histórico el Patio Nº 29 (actual Nº 162) del Cementerio General, ubicado en Av. Profesor Alberto Zañartu Nº 951 (Interior), Comuna de Recoleta, Provincia de Santiago, Región Metropolitana.
+El área protegida se delimita como se indica en el polígono señalizado con las letras A - B - C - D - A, del plano que forma parte del presente decreto.
