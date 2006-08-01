@@ -1,0 +1,1 @@
+Artículo tercero: Se excluyen del área protegida las instalaciones del emisario submarino de la Empresa Sanitaria de Valparaíso (ESVAL). Las coordenadas UTM de los puntos que determinan la línea que delimita las áreas de ESVAL excluidas se señalan en listado adjunto, que forma parte del presente decreto como Anexo Nº 2.
