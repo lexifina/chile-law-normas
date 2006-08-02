@@ -1,0 +1,3 @@
+AUTORIZA EFECTUAR COLECTA PUBLICA A PRO BASILICA SANTUARIO NACIONAL DE MAIPU, EN LA REGION METROPOLITANA DE SANTIAGO
+Núm. 1.017 exenta.- Santiago, 31 de mayo de 2006.- Vistos: Lo solicitado por la entidad denominada Pro Basílica Santuario Nacional de Maipú, mediante presentación de 19.05.06; lo dispuesto en el D.S. Nº 955, de 1974, de Interior, y sus modificaciones; la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; Art. 2º de la ley Nº 19.175; DFL Nº29, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96 de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
