@@ -1,0 +1,4 @@
+Artículo 2º.- Son Organizaciones Deportivas Profesionales aquéllas constituidas en conformidad a la ley Nº 20.019, que tengan por objeto organizar, producir, comercializar y participar en espectáculos deportivos profesionales que se encuentran incorporadas en el Registro de Organizaciones Deportivas Profesionales.
+Estas Organizaciones tendrán por característica que sus jugadores sean remunerados y se encuentren sujetos a contratos de trabajo de deportistas profesionales.
+Se entenderá por espectáculo deportivo profesional aquel en el que participen Organizaciones Deportivas Profesionales con el objeto de obtener un beneficio pecuniario.
+Este Reglamento no será aplicable a las actividades deportivas que sean parte de la tradición de las etnias originarias y a aquéllas de carácter folclórico o cultural. Tampoco se aplicará a personas naturales que desarrollen actividades deportivas profesionales.
