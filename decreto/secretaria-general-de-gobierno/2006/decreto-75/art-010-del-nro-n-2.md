@@ -1,0 +1,2 @@
+Artículo 10º.- Sin perjuicio de las demás normas estatutarias que rijan a las Organizaciones Deportivas Profesionales, sus estatutos deberán contemplar siempre la existencia de una Comisión de Auditoría o Revisora de Cuentas y de una Comisión de Etica o Tribunal de Honor.
+Adicionalmente, las Organizaciones Deportivas Profesionales definirán en sus estatutos los órganos representativos de la comunidad deportiva que puedan actuar como instancias asesoras en materias y políticas de desarrollo deportivo.
