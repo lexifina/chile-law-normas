@@ -1,0 +1,1 @@
+Artículo 4º.- Las Organizaciones Deportivas Profesionales tendrán el carácter de corporaciones, fundaciones o Sociedades Anónimas Deportivas Profesionales. Se integrarán a las respectivas federaciones deportivas nacionales, asociaciones o ligas, según lo dispongan los estatutos de estas últimas.
