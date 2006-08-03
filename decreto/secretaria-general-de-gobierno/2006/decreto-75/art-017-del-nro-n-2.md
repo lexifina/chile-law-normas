@@ -1,0 +1,1 @@
+Artículo 17º.- En todo lo no previsto por la ley Nº 20.019, las sociedades anónimas deportivas profesionales se regirán por las normas de la ley Nº 18.046, sobre Sociedades Anónimas, y su reglamentación complementaria en cuanto corresponda, con excepción de lo establecido en el artículo 14 de dicha ley.
