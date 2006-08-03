@@ -1,0 +1,1 @@
+Artículo 3º.- Las federaciones deportivas nacionales que deseen organizar, producir y comercializar espectáculos deportivos profesionales deberán estar constituidas por asociaciones, que podrán denominarse ligas deportivas profesionales, que tendrán este exclusivo objeto y que estarán formadas por Organizaciones Deportivas Profesionales.

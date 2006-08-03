@@ -1,0 +1,1 @@
+Artículo 15º.- Son Sociedades Anónimas Deportivas Profesionales aquellas que tienen por objeto exclusivo organizar, producir, comercializar y participar en actividades deportivas de carácter profesional y en otras relacionadas o derivadas de éstas.

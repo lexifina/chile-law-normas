@@ -1,0 +1,1 @@
+Artículo 27º.- Los estatutos deberán establecer si los miembros de la Comisión de Auditoría o Revisora de Cuentas serán remunerados y, en tal caso, la forma en que se determinará periódicamente su monto.
