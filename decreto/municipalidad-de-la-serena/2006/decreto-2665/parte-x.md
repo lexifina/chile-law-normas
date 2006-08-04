@@ -1,0 +1,1 @@
+Fíjese el valor de la patente por doce meses, en una tasa diferenciada de un dos y medio por mil de capital propio de cada contribuyente, para las zonas ZP-1-A y ZP-1-B, del respectivo Plan Regulador Comunal de La Serena, aprobado el 5 de agosto de 2004, la que regirá a partir del año 2007.
