@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Promoción y Desarrollo Social "Consejo Nacional Aymara de Mallkus y Tallas", que podrá usar también el nombre "O.N.G. Consejo Nacional Aymara de Mallkus y Tallas", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 115, con fecha 11 de abril de 2006, ante la Notario Público de Iquique doña Verónica Guajardo Contreras, suplente del titular don Carlos Vila Molina.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
