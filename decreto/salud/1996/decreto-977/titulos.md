@@ -11,7 +11,7 @@ Párrafo VIII De los requisitos de higiene en el expendio
 Párrafo IX De los requisitos de higiene de los mataderos
 Párrafo X De los requisitos de la inspección de los animales y sus carnes
 Párrafo XI De los requisitos de higiene de las salas de desosado de aves y otras especies distintas del ganado
-Párrafo XII De los requisitos de higiene del transporte y expendio de leche cruda
+Párrafo XII De los requisitos de higiene del transporte y expendio de leches crudas
 TITULO II De los alimentos
 Párrafo I Disposiciones generales
 Párrafo II De la rotulación y publicidad
@@ -33,9 +33,11 @@ Párrafo II Definiciones
 Párrafo III De las instalaciones y control del proceso
 Párrafo IV De los alimentos preservados por energía ionizante
 TITULO VII De la congelacion de los alimentos
-TITULO VIII De la leche y productos lácteos
+TITULO VIII De las leches y productos lácteos
 Párrafo I Disposiciones generales
 Párrafo II De los requisitos de la leche
+Párrafo II De los requisitos de la leche
+Párrafo III De la pasteurización de la leche
 Párrafo III De la pasteurización de la leche
 Párrafo IV Del envase, conservación y expendio de la leche pasteurizada
 Párrafo V De los productos lácteos
