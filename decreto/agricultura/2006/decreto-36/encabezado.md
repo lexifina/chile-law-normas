@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DE LA LEY Nº 20.089 QUE CREO EL SISTEMA NACIONAL DE CERTIFICACION DE PRODUCTOS ORGANICOS AGRICOLAS
+Santiago, 13 de abril de 2006.- Hoy se decretó lo que sigue:
+Núm. 36.- Visto: Lo dispuesto en el D.F.L. Nº 294, de 1960, Ley Orgánica del Ministerio de Agricultura; la ley Nº 18.755, que establece la organización y atribuciones del Servicio Agrícola y Ganadero; la ley Nº 20.089, que creó el Sistema Nacional de Certificación de Productos Orgánicos Agrícolas; el DFL Nº 1/19.653, que fijó el texto refundido, coordinado y sistematizado de la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 32º, Nº 6, de la Constitución Política de la República, y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando: Que con fecha 17 de enero de 2006, se publicó en el Diario Oficial la ley Nº 20.089, que creó el Sistema Nacional de Certificación de Productos Orgánicos Agrícolas, la que en su artículo 5º estableció que el reglamento para su aplicación debía aprobarse mediante decreto supremo del Ministerio de Agricultura.
+Decreto:
+Apruébase el siguiente texto de reglamento de la ley 20.089 que creó el Sistema Nacional de Certificación de Productos Orgánicos Agrícolas:
