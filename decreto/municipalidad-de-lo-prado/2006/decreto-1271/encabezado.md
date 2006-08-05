@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "REPOSICION CUBIERTA GIMNASIO MUNICIPAL DE LO PRADO"
+Lo Prado, 31 de julio de 2006.- La Alcaldía decretó hoy:
+Núm. 1.271.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Reposición Cubierta Gimnasio Municipal de Lo Prado"; el convenio suscrito entre el Instituto Nacional de Deportes de Chile y la Municipalidad de Lo Prado; el memorando Nº 143 del Director de Secplac de fecha 18 de julio de 2006, mediante el cual remite las bases de la licitación del proyecto ya señalado; el memorando Nº 232 de la Dirección de Asesoría Jurídica de fecha 25 de julio mediante el cual informa que las bases de que se trata se ajustan a derecho; el visto bueno anotado por el Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
