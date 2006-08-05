@@ -148,9 +148,7 @@ Adicionalmente, se deberán considerar los resultados y recomendaciones del estu
 CAPITULO II OBRAS DE URBANIZACION VIAL
 ARTICULO 10º El presente artículo define el listado de las obras generales que constituyen la infraestructura vial necesaria a ejecutar, total o parcialmente, para posibilitar el desarrollo de proyectos que se emplacen en las zonas. La ejecución de estas obras será determinada por el estudio de Impacto Vial del proyecto a realizar, de conformidad a lo dispuesto en el artículo 2.4.3 de la Ordenanza General de Urbanismo y Construcciones.
 Constituyen, además, obras de urbanización vial, el diseño y ejecución de obras de arte tales como: colectores de aguas lluvias, protección de quebradas y esteros (canalización, entubamiento y encauzamiento) y otras en cuanto afecten a la vialidad.
-SUPRIMIDO
-M 6 O Avda. Costanera Norte
-Ejecución entre Puente San Enrique y Límite
+SUPRIMIDO M 6 O Avda. Costanera Norte Ejecución entre Puente San Enrique y Límite
 comuna Vitacura.
 Cruce con Camino Los Refugios.
 Cruce con Dos Oriente (Los Quincheros).
@@ -327,9 +325,11 @@ TITULO III VIALIDAD
 ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros.
 a.- VIAS METROPOLITANAS
 VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
-b.- VIAS INTERCOMUNALES PRINCIPALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
-c.- VIAS INTERCOMUNALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7 RED VIAL LOCAL VER DIARIO OFICIAL DE 05.09.2002, PAGINA 8
-ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
+b.- VIAS INTERCOMUNALES PRINCIPALES
+VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
+c.- VIAS INTERCOMUNALES VER DIARIO OFICIAL DE 05.09.2002, PAGINA 7
+RED VIAL LOCAL
+VER DIARIO OFICIAL DE 05.09.2002, PAGINA 8 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
 Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el Plano Regulador, en los loteos y en las subdivisiones incorporadas a éstos.
 Igualmente, en el Plano de Vialidad del Plan Regulador Comunal quedan expresadas las vías nuevas, cuyas características se establecen en los cuadros de vialidad de la presente Ordenanza.
 ARTICULO 13º En base al Art. 3.3.2.3 del Plan Regulador Metropolitano de Santiago, se establece que en terrenos con pendientes mayores al 10%, no se permitirán los trazados de vialidades interiores con gradientes superiores al 15% y anchos menores de 6.0 mts.
@@ -628,8 +628,7 @@ PARQUES QUEBRADAS
 Son áreas verdes de propiedad pública o privada que se encuentran adyacente a los cauces de las siguientes quebradas y en los tramos que se indican en el plano PRC-LB 1, Zonificación.
 Corresponden a 25 mts de área verde a cada lado medidos desde el eje de la quebrada.
 N-4 Parque Quebrada El Gabino o El Garín
-N-5 Parque Quebrada El Manzano (Qda. Las Rosas)
-N-7 Parque Quebrada Las Hualtatas
+N-5 Parque Quebrada El Manzano (Qda. Las Rosas) N-7 Parque Quebrada Las Hualtatas
 N-8 Parque Quebrada El Carrizo
 N-10 Parque Quebrada Los Carboneros
 N-11 Parque Quebrada El Guindo
@@ -757,11 +756,7 @@ CODIGO PRODUCTO PRINCIPAL PROCESAMIENTO
 31171 Pan Fabricación
 31172 Galletas Fabricación
 31173 Pasteles Fabricación
-31171 Empanadas Fabricación
-31174 Fideos, tallarines y otras
-pastas Elaboración
-31191 Cacao y chocolate Fabricación
-31192 Confites Fabricación
+31171 ELIMINADO 31174 Fideos, tallarines y otras pastas Elaboración 31191 Cacao y chocolate Fabricación 31192 Confites Fabricación
 31211 Condimentos Elaboración
 31215 Té Elaboración
 31216 Café Tostado y
@@ -778,7 +773,7 @@ plisado
 y acabado
 32141 Tapices y alfombras Fabricación
 32151 Sogas y cordeles Fabricación
-32201 Prendas de vestir Confección
+31219 Industria alimenticia Fabricación no clasificada. de empanadas y comida para llevar 32201 Prendas de vestir Confección
 32202 Sombreros, guantes y otros
 accesorios Confección
 32204 Prendas de vestir de cuero Confección
@@ -876,8 +871,7 @@ ARTICULO 52º La extracción de áridos sólo se autorizará en el Río Mapocho,
 CAPITULO V INFRAESTRUCTURA
 ARTICULO 53º Dentro del territorio regido por este instrumento sólo se aceptarán las instalaciones de uso "Infraestructura", correspondientes a:
 - Terminales de Transporte Terrestre
-- Tratamiento y/o distribución de Agua Potable y/o
-Aguas Servidas
+- Tratamiento y/o distribución de Agua Potable y/o Aguas Servidas
 - Colectores de Aguas Lluvias
 Todas aquellas no mencionadas en esta Ordenanza se entenderán expresamente prohibidas.
 TITULO IX ZONIFICACION, USOS DE SUELO Y NORMAS ESPECIFICAS
@@ -914,7 +908,7 @@ Actividades Productivas en calles y pasajes cerrados y/o
 abiertos de ancho entre líneas oficiales inferior a 15 mts. y calzada menor a 7 mts. (N4) Los equipamientos que se desempeñen en uno o más locales diferentes deberán formar parte de un conjunto unitario de a lo menos 1.500 m² construidos.
 (N5) En la zona D, al oriente de la calle San José de la Sierra la rasante será de 46º y el distanciamiento de 20 metros, medidos desde el eje del deslinde con la Zona C2. (N6) Para el destino "Oficinas en general", se podrán utilizar las condiciones de edificación correspondientes
 al Uso Residencial.
-(N7) Los equipamientos que enfrenten a la Circunvalación Vial, en los tramos de Camino Los Trapenses y Paseo Pie Andino, sólo se podrán desarrollar en sitios de mínimo 10.000 m².
+(N7) Los equipamientos que enfrenten a la Circunvalación Vial, en las vías Camino Los Trapenses tramo Valle de la Unión - José Alcalde Délano y Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo, sólo podrán desarrollarse en sitios de mínimo 10.000 m2.
 ZONA A "PUEBLO LO BARNECHEA"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
@@ -1592,12 +1586,56 @@ Altura Máxima 10,50 mts
 Rasante y Distanciamiento O. Gral. de U. y C.
 Adosamiento No
 a.2.2) Equipamiento de Circunvalación
-Se podrá construir equipamiento en los sitios que enfrentan la Circunvalación Vial formada por las siguientes vías:
-- Camino Los Trapenses, desde José Alcalde Délano
-hasta la Av. Paseo Pie Andino.(N7) - Av. Paseo Pie Andino, desde Camino Los Trapenses hasta calle El Rodeo. - El Rodeo, desde la Av. Paseo Pie Andino hasta José Alcalde Délano.
+Se podrá construir equipamiento en los sitios que enfrentan la Circunvalación Vial formada por las
+siguientes vías: - - Camino Los Trapenses: tramo José Alcalde Délano - Valle de la Unión (N7) y tramo Valle de la Unión - Av. Paseo Pie Andino, este último tramo según lo graficado en el plano MPRC-LB-04. D.O. 25.05.2006
+- Av. Paseo Pie Andino, desde Camino Los Trapenses hasta calle El Rodeo.
+- El Rodeo, desde la Av. Paseo Pie Andino hasta José Alcalde Délano.
 - José Alcalde Délano, desde calle El Rodeo hasta Camino Los Trapenses.
 No podrán acogerse a los usos de suelo que más adelante se señalan los sitios que cumplan con las siguientes condiciones:
-- Se eximen de esta posibilidad aquellos sitios que, enfrentando la Circunvalación Vial indicada, se ubican en la vereda norte Avda. José Alcalde Délano entre el Estero Las Hualtatas y fondos de sitios de casas al poniente de la calle La Mañana y los sitios en la cuadra oriente de Camino Los Trapenses entre esquina Parque Las Pataguas a el límite norte del loteo Las Pataguas.
+- Se eximen de esta posibilidad aquellos sitios que, enfrentando la Circunvalación Vial indicada, se ubican en la vereda norte Avda. José Alcalde Délano entre el Estero Las Hualtatas y fondos de sitios de casas al poniente de la calle La Mañana y los sitios en la cuadra oriente de Camino Los Trapenses entre esquina Parque Las Pataguas a el límite norte del loteo Las Pataguas. El equipamiento permitido con frente a la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
+i) Camino Los Trapenses, tramo Valle de la Unión -
+Av. Paseo Pie Andino, según lo graficado en el plano MPRC-LB-04:
+Equipamiento
+Clase Actividad
+Educación Educación Media
+Educación Básica
+Jardines Infantiles
+Parvularios
+Culto Bibliotecas
+Cultura Salas de concierto
+Auditorios
+Teatros
+Casa de la Cultura
+Museos
+Social J. de Vecinos
+C. de Madres
+C. Sociales
+Seguridad Tenencias
+Retenes
+Bomberos
+Deportes Centros deportivos
+Piscinas
+Gimnasios
+Comercio (N4) Centros Comerciales
+Supermercados
+Locales comerciales
+Centros de Servicio Automotriz
+Locales de venta de combustibles
+líquidos Restaurantes
+Fuentes de soda
+Servicios (N4) Oficinas en general (abogados,
+dentistas, notarios, etc.)
+Bancos
+Correos
+Telégrafos
+Servicios de utilidad pública
+Lavanderías
+Peluquerías
+Costurerías y modas
+Servicios artesanales (reparación de
+objetos diversos)
+ii) Circunvalación Vial: Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses, y Camino Los Trapenses, tramo José Alcalde Délano -
+Valle La Unión:
 El equipamiento permitido con frente a la Circunvalación Vial será de los siguientes tipos:
 Tipo Equipamiento
 Salud (N4) Clínicas
@@ -1683,6 +1721,7 @@ Nota: Para efectos de aplicar rasante y distanciamiento en deslindes hacia sitio
 6.- Igualmente, en un conjunto de sitios existentes, construidos, que alcancen una superficie total de una o más hectáreas y que enfrenten la Circunvalación Vial en no menos de 50 mts., se podrá desarrollar un proyecto total de equipamiento, empleando cambios de destino si fuere necesario, siempre que el proyecto total cumpla como conjunto con las normas generales establecidas.
 En este caso no será obligatoria la fusión de los sitios, pero cada uno de ellos quedará destinado en forma exclusiva y permanente al uso de suelo de equipamiento según el cuadro del punto a.2.2)
 7.- Los casos, establecidos en los puntos 4, 5 y 6 precedentes, podrán aplicarse simultáneamente y se regirán por las normas sobre subdivisión y edificación establecidas en el cuadro del punto a.2.2)
+8.- Queda expresamente prohibido en terrenos con uso de suelo residencial exclusivo, otros usos y actividades entre ellas, el desarrollo de actividades complementarias al uso de equipamiento tales como carga y descarga de materiales e insumos, disposición y acopio de materiales, insumos y residuos, patio de maniobras, instalación de elementos publicitarios y otros. Dichas actividades sólo podrán desarrollarse en sitios con uso de suelo equipamiento.
 a.3) Areas Verdes
 Todo proyecto de área verde deberá ser ejecutado por un profesional especialista y aceptado por la Dirección de Aseo y Ornato en forma previa a la autorización de la Dirección de Obras.
 a.4) Actividades productivas
