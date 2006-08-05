@@ -1,0 +1,5 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "DISEÑOS DE ARQUITECTURA, ESTRUCTURA Y ESPECIALIDADES DEL PARQUE RECREATIVO Y DEPORTIVO SANTA ANITA DE LO PRADO"
+Lo Prado, 1 de agosto de 2006.- La Alcaldía decretó hoy:
+Núm. 1.284.- Vistos: Las Bases Administrativas Especiales y Técnicas para el llamado a Propuesta Pública "Diseños de Arquitectura, Estructura y Especialidades del Parque Recreativo y Deportivo Santa Anita de Lo Prado"; el acuerdo Nº 078-2006 del Concejo Municipal de Lo Prado; el memorándum Nº 150 de fecha 26 de julio de 2006 de Director de Secplac a través del cual remite Bases de la Propuesta antes citada para revisión y visación correspondiente; el memorándum Nº 241 de fecha 1 de agosto de 2006 de Dirección de Asesoría Jurídica, el cual informa que las mismas se ajustan a derecho y solicita disponer el decreto alcaldicio que las apruebe y llame a licitación; el visto bueno anotado por el Sr. Alcalde al margen del mismo documento; y
+Teniendo presente: Las facultades que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
