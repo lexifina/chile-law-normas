@@ -1,0 +1,3 @@
+1.- Desígnase a la Dra. María Carolina Asela Araya, RUN 10.419.176-2, en el cargo de Directora del Servicio de Salud Arica, grado 2° EUS, 40% de asignación de responsabilidad superior, 45% de asignación de dirección superior, más la asignación profesional correspondiente, conforme al art. 19º de la ley Nº 19.185, en calidad de suplente, a contar del 1º de abril de 2006.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y, por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21, Gastos en Personal, del Presupuesto del Servicio de Salud Arica.
