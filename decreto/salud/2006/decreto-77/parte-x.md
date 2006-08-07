@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. Eugenia Patricia Schnake Valladares, RUN 9.082.396-5, en el cargo de Directora del Servicio de Salud Llanquihue, Chiloé, Palena, en grado 2° EUS, 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185, y 45% de asignación de dirección superior, en calidad de suplente, a contar del 1º de abril de 2006.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- La Dra. Schnake Valladares, conserva el cargo 44 horas semanales ley Nº 19.664, titular de la Subsecretaría de Salud Pública.
+4.- Impútese el gasto correspondiente al Subtítulo 21, Gastos en Personal, del Presupuesto del Servicio de Salud Llanquihue, Chiloé, Palena.
