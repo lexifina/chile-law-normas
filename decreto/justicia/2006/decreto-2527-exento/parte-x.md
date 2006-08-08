@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Salud Mental y Derechos Humanos", que podrá usar también el nombre "O.N.G. CINTRAS", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 57, con fecha 20 de junio de 2006, ante el Notario Público de Santiago, don Alberto Herman Montauban.
+3.- Remítase copia del presente decreto al Ministerio de Planficación.
