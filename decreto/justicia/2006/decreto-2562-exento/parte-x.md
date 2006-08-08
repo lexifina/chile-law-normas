@@ -1,0 +1,1 @@
+Rectifícase el decreto exento de Justicia Nº 1.332, de 20 de abril de 2004, que aprobó la reforma de estatutos de la entidad denominada "Club Nacional de Enduro", en el sentido de que el nuevo nombre propuesto para la entidad es el de "Club Deportivo Nacional de Enduro", y no como se indicó en dicho decreto.
