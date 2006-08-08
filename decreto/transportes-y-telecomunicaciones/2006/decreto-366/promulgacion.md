@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, notifíquese a la interesada y publíquese en el Diario Oficial.- Por orden de la Presidenta de la República, Sergio Espejo Yaksic, Ministro de Transportes y Telecomunicaciones.

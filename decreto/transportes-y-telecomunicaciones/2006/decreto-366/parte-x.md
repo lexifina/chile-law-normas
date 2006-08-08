@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º, de la ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQJ-127, para la comuna de Quillota, V Región, otorgada a la Sociedad José Enrique Gaete y Compañía Limitada, RUT Nº 78.823.140-7, mediante el decreto supremo Nº 507 de 02.09.2004, del Ministerio de Transportes y Telecomunicaciones, por no publicación del citado decreto, dentro de los 30 días siguientes a la fecha de su notificación a la interesada.
