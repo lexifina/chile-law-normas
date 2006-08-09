@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Electrocoop", con domicilio en la provincia de Temuco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 29 de septiembre de 2005, otorgada en la Notaría Pública de Temuco, de don Juan Antonio Loyola Opazo.
