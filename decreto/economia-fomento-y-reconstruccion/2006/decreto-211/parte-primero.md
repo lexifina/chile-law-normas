@@ -82,9 +82,9 @@ Proyecto S/E 1ø
 Patria
 Proyecto El
 Farellón Punitaqui
-Proyecto
+279 29-nov-02 17-jul-03 Proyecto
 Electrificación
 El Quillay Combarbalá
-279 29-nov-02 17-jul-03 Proyecto L.M.T.
+Proyecto L.M.T.
 13,2 kV 3ø
 Extensión Paloma Ovalle
