@@ -1,0 +1,2 @@
+1.- Declárase Zona de Interés Turístico Nacional el Area de la Comuna de Panguipulli, ubicada en la Región de Los Lagos, cuyos límites están constituidos por los límites político-administrativos de dicha comuna.
+2.- A contar de la publicación en el Diario Oficial y hasta la aprobación del respectivo Plan de Ordenamiento, el Servicio Nacional de Turismo deberá pronunciarse sobre los proyectos específicos de inversión en el área señalada en Nº 1 precedente, en el plazo que señala la ley.
