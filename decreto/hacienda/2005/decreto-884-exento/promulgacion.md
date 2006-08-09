@@ -1,0 +1,2 @@
+Anótese, comuníquese y públíquese.- Por orden del Presidente de la República, Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.- Jaime Campos Quiroga, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., María Eugenia Wagner Brizzi, Subsecretaria de Hacienda.
