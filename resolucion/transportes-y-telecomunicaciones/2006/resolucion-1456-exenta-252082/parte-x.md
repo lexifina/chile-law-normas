@@ -1,0 +1,3 @@
+1.- Apruébese el concurso de antecedentes para adjudicarse permisos definitivos para la prestación de Servicios de Transporte Terrestre Internacional de Pasajeros entre las ciudades de Arica y Tacna, que se denominará "Concurso de Antecedentes para Adjudicarse Permisos Definitivos para prestar servicios de Transporte Internacional de Pasajeros entre Arica y Tacna, 2006".
+2.- Ofrézcanse mediante en el señalado concurso de antecedentes, 885 cupo - asientos, los cuales se dividirán en 404 cupo - asientos para taxis y 481 cupo - asientos para buses.
+3.- Publíquese el llamado al presente concurso en un diario de circulación nacional y en un diario de circulación de la ciudad de Arica.
