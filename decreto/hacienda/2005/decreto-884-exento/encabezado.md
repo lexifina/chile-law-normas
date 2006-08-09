@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARASE INTERNACIONAL LA FERIA DE EQUIPAMIENTO INDUSTRIAL PARA EL VINO, FRUTAS Y JUGOS DE FRUTAS "INTERVITIS INTERFRUCTA SUDAMERICA"
+Núm. 884 exento.- Santiago, 14 de diciembre de 2005.- Vistos: La solicitud del Presidente de la Asociación Gremial Agrícola Central Talca, de 29 de noviembre de 2005, y lo dispuesto en la ley Nº 11.534, en el decreto Nº 159, de 1979, del Ministerio de Hacienda, en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Decreto:
