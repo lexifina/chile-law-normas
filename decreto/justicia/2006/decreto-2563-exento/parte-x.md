@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Proyectamerica", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de mayo y 10 de julio de 2006, ambas otorgadas ante el Notario Público de Santiago, don Max Eduardo Ordóñez Urbina, suplente del titular don Pedro Sadá Azar.
