@@ -1,0 +1,1 @@
+Primera: Otórgase, a contar de la fecha de publicación de la presente ordenanza, el plazo de 30 días para que los propietarios de máquinas de destreza instaladas sin autorización municipal se ajusten a las disposiciones de la presente ordenanza.
