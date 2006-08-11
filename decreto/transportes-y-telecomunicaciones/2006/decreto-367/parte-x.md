@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Intermedio de Telecomunicaciones, otorgada por decreto supremo Nº 444, de 2001, del Ministerio de Transportes y Telecomunicaciones, a la empresa Telephone2 S.A., RUT Nº 96.934.840-3, con domicilio en Avenida Isidora Goyenechea Nº 3477, piso 19, comuna de Las Condes, Región Metropolitana.
