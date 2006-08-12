@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Cooperación sobre Asistencia a la Niñez y a la Adolescencia entre la República de Chile y la República del Ecuador, suscrito con fecha 1 de diciembre de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
