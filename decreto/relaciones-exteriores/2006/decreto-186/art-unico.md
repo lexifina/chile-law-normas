@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República de Islandia, para la Promoción y Protección Recíproca de las Inversiones, suscrito en Kristiansand el 26 de junio de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
