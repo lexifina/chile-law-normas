@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos del Centro de Referencia de Salud Dr. Salvador Allende Gossens", en adelante "CRS-SAG", con nombre abreviado "Corami", con domicilio en la provincia de Santiago, Region Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de noviembre de 2005 y 13 de marzo de 2006, ambas otorgadas ante el Notario Público de Santiago don Alberto Eduardo Rojas López.
