@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en el Campo de los Usos Pacíficos de la Energía Nuclear, entre la República de Chile y la República Federativa del Brasil, suscrito en la Ciudad de Arica el 20 de marzo de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
