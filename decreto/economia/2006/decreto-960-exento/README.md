@@ -1,0 +1,6 @@
+# Decreto 960 EXENTO de 2006, Ministerio de Economía: ESTABLECE VEDA BIOLOGICA PARA EL RECURSO ANCHOVETA EN AREA Y PERIODO QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=252154&idVersion=2006-08-12>
+- Date: 2006-08-12 (LeyChile (BCN), versión «Única» vigente desde el 12 de agosto de 2006 (2006-08-12); publicada en el Diario Oficial el 12 de agosto de 2006, promulgada el 8 de agosto de 2006)
+- Text layer: html
+- Units: 6
