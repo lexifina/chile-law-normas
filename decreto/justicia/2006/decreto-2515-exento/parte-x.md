@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Aprendizaje por el Teatro", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de agosto de 2005 y 6 de junio de 2006, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Avello Concha, la primera, y doña Antonieta Mendoza Escalas, la segunda.
