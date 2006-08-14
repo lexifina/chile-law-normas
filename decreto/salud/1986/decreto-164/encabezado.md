@@ -1,4 +1,0 @@
-ESTABLECE NUEVA ADVERTENCIA EN LA COMERCIALIZACION Y PUBLICIDAD DEL TABACO
-Santiago, 04 de Junio de 1986.- Hoy se decretó lo que sigue:
-Núm. 164.- Visto: Los informes contenidos en los oficios N°s. 3.481, de 07 de abril de 1981, y 3.353, de 10 de junio de 1986, del Ministerio de Salud, la conveniencia de modificar los decretos supremos N°s. 106 y 156, de 08 de abril y 02 de junio de 1981, respectivamente, de esta Secretaría de Estado, en el sentido de establecer una nueva advertencia en la comercialización y publicidad del tabaco; lo dispuesto en los artículos 1° 2°, 3°, 9°, 90 y 91 del Código Sanitario, en relación con los artículos lo, 4° y 6° del decreto ley No. 2.763, de 1979; y en uso de la facultad que me confiere el No. 8° del artículo 32 de la Constitución Política de la República,
-Decreto:
