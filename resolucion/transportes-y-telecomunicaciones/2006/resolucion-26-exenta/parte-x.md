@@ -1,0 +1,3 @@
+1.- Descripción del servicio: El servicio de importación, del producto de la Empresa de Correos de Chile denominado Encomienda Expresa CorreosChile - TNT creado por resolución exenta Nº 144 de 2002, corresponde a un servicio postal internacional comercializado en Chile, consistente en la admisión de un envío en país extranjero, según la cobertura internacional del servicio, para ser entregado en el territorio nacional, en la dirección que determinó el cliente al contratar el servicio.
+2.- Aplíquese, a contar de la fecha de la publicación de la presente resolución, la siguiente estructura tarifaria para el Servicio de importación del producto Encomienda Expresa Correos Chile TNT:
+VER DIARIO OFICIAL DE 14.08.2006, PÁGINAS 8 a 9.
