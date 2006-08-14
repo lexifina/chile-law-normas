@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 408, DE 1986
+Núm. 208.- Santiago, 4 de julio de 2006.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 54/2006 de fecha 17 de mayo de 2006; lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura, Nº 18.892, y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 19.880; el DS Nº 408 de 1986, del Ministerio de Economía, Fomento y Reconstrucción; la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+Que mediante DS Nº 408 de 1986, del Ministerio de Economía, Fomento y Reconstrucción, se prohibió el uso de los artes de pesca de arrastre y cerco en las áreas que indica.
+Que el artículo 5º de la Ley General de Pesca y Acuicultura establece la facultad para regular las actividades extractivas con artes, aparejos y otros implementos de pesca, que afecten el fondo marino, en las bahías y dentro de las áreas que se delimiten con líneas imaginarias entre puntos notables de la costa, mediante decreto supremo expedido por intermedio del Ministerio de Economía, Fomento y Reconstrucción y previo informe técnico de la Subsecretaría de Pesca.
+Que se ha evacuado informe técnico de la Subsecretaría de Pesca recomendando modificar la regulación vigente para la bahía que en él se indica.
+Decreto:
