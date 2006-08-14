@@ -1,2 +1,0 @@
-Tómese razón, registrarse, publíquese e insértese en la Recopilación Oficial de la Contraloría General de la República.- AUGUSTO PINOCHET UGARTE, General de Ejército, Presidente de la República.- Dr. Wioston Chinchón Bunting, Ministro de Salud.- Juan Carlos Délano Ortúzar, Ministro de Economía, Fomento y Reconstrucción.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud.- Dr. Augusto Schuster Cortés, Subsecretario de Salud.
