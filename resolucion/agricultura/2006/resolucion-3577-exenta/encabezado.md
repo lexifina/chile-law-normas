@@ -1,0 +1,7 @@
+ESTABLECE LA OBLIGACION DE DECLARAR TRIMESTRALMENTE LAS CANTIDADES DE BROMURO DE METILO ADQUIRIDAS, ALMACENADAS, DISTRIBUIDAS Y UTILIZADAS, POR ACTIVIDAD PRODUCTIVA ESPECIFICA
+Núm. 3.577 exenta.- Santiago, 3 de agosto de 2006.-Vistos: El decreto ley Nº 3.557 de 1980, modificado por la Ley Nº 19.283, Orgánica del Servicio Agrícola y Ganadero, las resoluciones de este origen Nº 3.670 de 1999, Nº 1.819 de 2005 y Nº 7.136 de 2005, decreto supremo Nº 238 de 1990 del Ministerio de Relaciones Exteriores, la ley Nº 20.096 de 2006, que establece mecanismos de control aplicables a las sustancias agotadoras de la capa de ozono, y
+Considerando:
+1. Que Chile suscribió el Convenio de Viena y el Protocolo de Montreal y sus enmiendas asociadas, en el ámbito de la protección de la capa de ozono, obligándose a disminuir el consumo de sustancias agotadoras de la capa de ozono, siendo una de ellas el bromuro de metilo, no incluyendo esa obligación el consumo de bromuro de metilo para aplicaciones de cuarentena y previas al envío.
+2. Que el Artículo 35 del decreto ley Nº 3.557 de 1980 que "Establece Disposiciones sobre Protección Agrícola", faculta al Servicio para regular, restringir o prohibir la importación, distribución y aplicación de plaguicidas que se consideren inconvenientes o peligrosos.
+3. Que la Ley Nº 20.096 , en su Título V, Artículo 27 , establece mecanismos de control aplicables a las sustancias agotadoras de la capa de ozono, las cuales deben ser implementadas por distintas instituciones públicas del Estado de Chile,
+Resuelvo:
