@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Adulto Mayor Ex Alumnos de la Universidad para la Tercera Edad Universidad de Chile", que también podrá usar el nombre de "Ex Alumnos de la U P T E", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 14.540, con fecha 14 de noviembre de 2005, en la Notaría Pública de Santiago de don Gastón Iván Santibáñez Soto.
