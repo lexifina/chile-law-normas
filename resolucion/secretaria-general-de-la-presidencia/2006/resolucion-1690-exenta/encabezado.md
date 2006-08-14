@@ -1,0 +1,6 @@
+DA INICIO A LA ELABORACION DE LA NORMA DE EMISION PARA CENTRALES TERMOELECTRICAS
+Núm. 1.690 exenta.- Santiago, 10 de julio de 2006.- Vistos: Lo dispuesto en la ley N°19.300, sobre Bases Generales del Medio Ambiente; lo prescrito en el decreto supremo Nº93 de 1995, del Ministerio Secretaría General de la Presidencia que aprueba el Reglamento para la Dictación de Normas de Calidad Ambiental y de Emisión, y
+Considerando:
+Que por acuerdo Nº99, adoptado en sesión del 26 de marzo de 1999, el Consejo Directivo de la Comisión Nacional de Medio Ambiente, aprobó el Cuarto Programa Priorizado de Normas, propuesto por su Director Ejecutivo, que considera la dictación de una norma de emisión para la quema de combustibles sólidos en centrales termoeléctricas e industrias afines. Que por acuerdo Nº 302 de 25 de mayo de 2006, el Consejo Directivo acordó instruir al Director Ejecutivo para que de inicio al proceso de elaboración de una norma de emisión para termoeléctricas, independientemente del combustible utilizado.
+Que de conformidad con lo preceptuado en el artículo 11° del D.S. Nº93 de 1995, del Ministerio Secretaría General de la Presidencia, corresponde a esta Dirección Ejecutiva dictar la resolución pertinente, que permita dar inicio al proceso de elaboración del anteproyecto de la norma.
+Resuelvo:
