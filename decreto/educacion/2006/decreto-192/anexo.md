@@ -1,0 +1,5 @@
+CONTRALORIA GENERAL DE LA REPUBLICA División de Toma de Razón y Registro Administración Descentralizada
+Cursa con alcance decreto Nº192, de 2006, del Ministerio de Educación
+Nº 36.305.- Santiago, 4 de agosto de 2006.- Esta Contraloría General ha tomado razón del documento individualizado en la suma, mediante el cual se acepta, a contar del 4 de mayo de 2006, la renuncia voluntaria de don Patricio Velasco Sanhueza al cargo de Director Ejecutivo de la Comisión Nacional de Investigación Científica y Tecnológica y, a continuación, se designa en él a don Jorge Martínez Winkler, a contar del 1 de junio de 2006, pero cumple con hacer presente que la dimisión del señor Velasco Sanhueza al mencionado cargo, ya fue aceptada en los mismos términos, mediante decreto Nº 166, de 2006, de esa Secretaría de Estado, el cual fue tomado razón por este Organismo de Control el 20 de julio del presente año.
+Saluda Atentamente a US.- Noemí Rojas Llanos, Contralor General de la República Subrogante.
+A la señora Ministra de Educación Presente
