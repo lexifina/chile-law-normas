@@ -1,0 +1,1 @@
+Artículo único.- Suspéndese entre el 15 de agosto y el 10 de septiembre de 2006, ambas fechas inclusive, la veda biológica del recurso Erizo (Loxechinus albus) establecida en el área marítima de la XII Región, mediante decreto exento Nº 275 de 1999, del Ministerio de Economía, Fomento y Reconstrucción.
