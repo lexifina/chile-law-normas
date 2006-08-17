@@ -1,0 +1,1 @@
+Artículo 4.-Se desafecta el sector de la Zona ZE - 2 definida en la Ordenanza Local del Plan Regulador de Futrono, ubicado al costado poniente de calle Padre Leodegario, entre Los Canelos y calle El Estanque y se incorpora a la Zona Z - 5 adyacente definida en igual forma por dicha Ordenanza Local, de acuerdo a lo graficado en el plano FUTR-MOD-01-C
