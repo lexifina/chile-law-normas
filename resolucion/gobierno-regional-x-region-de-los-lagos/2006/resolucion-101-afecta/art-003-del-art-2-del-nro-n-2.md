@@ -1,0 +1,1 @@
+Artículo 3.- Se modifica la Zona Z-6 del Plan Regulador vigente de Futrono, incorporándose a la Zona Z - 2 de dicho Plano el sector comprendido entre calle Bernardo O'Higgins y Límite Urbano oriente (tramos 4 - 5 y 5 - 6) según lo graficado en lámina FUTR - MOD - 01 - B
