@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial.- Por orden de la Presidenta de la República, Vivianne Blanlot Soza, Ministra de Defensa Nacional.- Paulina Veloso Valenzuela, Ministra Secretaría General de la Presidencia.- Eduardo Bitrán Colodro, Ministro de Obras Públicas.- María Soledad Barría Iroume, Ministra de Salud.- Patricia Poblete Bennet, Ministra de Vivienda y Urbanismo.- Alvaro Rojas Marín, Ministro de Agricultura.
+Lo que transcribe para su conocimiento.- Raúl Vergara Meneses, Subsecretario de Aviación.
