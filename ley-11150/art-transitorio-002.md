@@ -1,1 +1,1 @@
-Artículo 2.° Se autoriza a la Municipalidad de Santiago para modificar el Presupuesto de la Municipalidad de Santiago, correspondiente al año 1952, a fin de ajustarlo a los nuevos ingresos y egresos que se deriven de la aplicación de la presente ley.
+Artículo 2.° DEROGADO
