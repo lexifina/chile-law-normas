@@ -1,0 +1,2 @@
+Artículo 75 bis. La facultad de utilizar gratuitamente bienes nacionales de uso público para construir o instalar las infraestructuras necesarias para producir y/o distribuir servicios de utilidad pública por parte de empresas concesionarias, no se extiende a las obras de remoción, rotura o reposición de pavimentos.
+La construcción o instalación de los servicios a que se refiere el inciso anterior se hará bajo la dirección y fiscalización de los Servicios de Vivienda y Urbanización, dando cumplimiento a las demás disposiciones de la presente ley.
