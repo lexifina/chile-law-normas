@@ -1,1 +1,1 @@
-Artículo 5.° No estarán obligados a reunir los requisitos que establece el inciso 10.° del artículo 46.° de esta ley los actuales funcionarios que están desempeñando los cargos de Topógrafos, Niveladores y Dibujantes de la Municipalidad de Santiago. Sin embargo, dichos cargos serán considerados técnicos para todos los efectos legales.
+Artículo 5.° DEROGADO
