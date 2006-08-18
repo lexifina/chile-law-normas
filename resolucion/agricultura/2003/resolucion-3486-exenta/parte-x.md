@@ -27,14 +27,14 @@ Juglans major,
 Juglans nigra.
 Prunus cerasus X
 Prunus Cherry leaf roll virus (CLRV)
-canescens Peach latent mosaic viroid (PLMVd)
+canescens ELIMINADA
 Plum pox virus (PPV)
 Peach X disease phytoplasma
 Prunus persica
 X Prunus Peach X disease phytoplasma
 davidiana Plum pox virus (PPV)
 (Nemaguard) Peach yellows phytoplasma
-Peach latent mosaic viroid (PLMVd)
+ELIMINADA
 Xylella fastidiosa
 3. Agrégase al número 4.3, especies "Ornamentales", letra B, Sin Declaración Adicional, las siguientes especies:
 Agastache spp. Otocanthus spp.
