@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el decreto supremo Nº 96, de 2005, en su texto modificado por los decretos supremos N° 127 y N° 170, de 2005, N° 10, N° 64 y N° 134, de 2006, todos de Vivienda y Urbanismo, en el sentido de sustituir en el inciso primero del artículo 8°, la fecha "30 de junio de 2006" por "31 de agosto de 2006".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
