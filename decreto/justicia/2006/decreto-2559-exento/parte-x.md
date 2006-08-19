@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cruzada del Servicio Voluntario de Cáritas Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de agosto de 2005 y 17 de marzo de 2006, otorgadas en la Notaría Pública de Santiago de don Raúl Iván Perry Pefaur, la primera, y de doña Linda Scarlett Bosch Jiménez, la segunda, respectivamente .
