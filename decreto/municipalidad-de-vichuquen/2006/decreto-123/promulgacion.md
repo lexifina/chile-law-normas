@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la presente Ordenanza a todos los Departamentos Municipales, publíquese en el Diario Oficial, cúmplase y archívese.- Diego Cardoen Délano, Alcalde.- Marco Salazar Lira, Secretario Municipal.
