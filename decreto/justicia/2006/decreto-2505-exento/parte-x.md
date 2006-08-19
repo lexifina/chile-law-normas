@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Centro de los Bosques Nativos Forecos", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 30 de noviembre de 2005, 29 de marzo y 9 de junio de 2006, otorgadas ante la Notario Público de Valdivia, doña María Inés Morales Guarda, la primera, y ante la Notario Público de Santiago, doña María Gloria Acharán Toledo, las demás.
