@@ -1,0 +1,3 @@
+Artículo transitorio.- Las modificaciones al D.S.
+Nº 174 (V. y U.), de 2005, dispuestas por el presente decreto, regirán desde la fecha de su publicación el Diario Oficial, pudiendo aplicarse a llamados a concurso efectuados con anterioridad a su vigencia, sólo si éstas resultan más favorable para el beneficiario, en cuyo caso sólo se aplicarán a las actuaciones aún no realizadas y/o a los efectos aún no producidos a la fecha de publicación del presente decreto.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
