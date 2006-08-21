@@ -17,7 +17,7 @@ Párrafo 8°. Financiamiento de los Proyectos
 Párrafo 9°. Requisitos técnicos para Proyectos de Construcción
 TÍTULO VIII: PLAN DE HABILITACIÓN SOCIAL
 Párrafo 1°. Plan para Proyectos de Construcción.
-Párrafo 2°. Plan para Proyectos de Adquisición
+Párrafo 2°. Plan para Proyectos de Adquisición de Viviendas Construidas
 TÍTULO IX: PROYECTO DE ASISTENCIA TÉCNICA
 TÍTULO X: CONSTRUCCIÓN DE LAS VIVIENDAS
 TÍTULO XI: DOCUMENTOS QUE SE DEBEN ADJUNTAR A LA PRESENTACIÓN DE UN PROYECTO
@@ -26,16 +26,17 @@ Párrafo 2°. Antecedentes para Proyectos de Construcción en Nuevos Terrenos
 Párrafo 3°. Antecedentes para Proyectos de Densificación Predial
 Párrafo 4°. Antecedentes para Proyectos de Construcción en Sitio del Residente
 Párrafo 5°. Antecedentes para Proyectos de Adquisición y Rehabilitación de Inmuebles
-Párrafo 6°. Antecedentes para Proyectos de Adquisición de Viviendas Usadas
-Párrafo 7°. Antecedentes para Proyectos de Adquisición de Viviendas Nuevas
-TÍTULO XII: DEL PROCESO DE POSTULACIÓN Y SELECCIÓN
+Párrafo 6°. Antecedentes para Proyectos de Adquisición de Viviendas Construidas
+Párrafo 7º. Derogado Antecedentes para Proyectos de Adquisición de Viviendas Nuevas
+TÍTULO XII: DEL PROCESO DE POSTULACIÓN Y SELECCIÓN PARA PROYECTOS DE CONSTRUCCIÓN
 Párrafo 1°. De la Postulación.
 Párrafo 2°. De los Factores de Selección
 Párrafo 3°. Del Cálculo de Puntaje
 Párrafo 4°. De la Selección de los Proyectos
-Párrafo 5°. De la firma de los convenios
+Párrafo 5°. De la firma de los Convenios para Proyectos de Construcción
 Párrafo 6°. Vigencia del Subsidio
 Párrafo 7°. Reemplazo de postulantes
 @
 TÍTULO XIII: DEL PAGO DEL SUBSIDIO Y DE LOS ANTICIPOS
 TÍTULO XIV: DE LAS ENTIDADES DE GESTIÓN INMOBILIARIA SOCIAL (EGIS)
+TÍTULO XV: DE LA ADQUISICIÓN DE VIVIENDAS CONSTRUIDAS
