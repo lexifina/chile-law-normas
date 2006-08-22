@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACION REDES DE SANTA CLARA PARA EFECTUAR COLECTA PUBLICA
+Núm. 1.469 exenta.- Santiago, 9 de agosto de 2006.- Vistos: Lo solicitado por la entidad denominada Fundación Santa Clara, mediante presentación de 24.07.06; lo dispuesto en el DS Nº 955, de 1974, de Interior, y sus modificaciones, la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; art. 2º de la ley Nº 19.175; DFL Nº 29, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96, de la Contraloría General de la República, sus posteriores modificaciones,
+Resuelvo:
