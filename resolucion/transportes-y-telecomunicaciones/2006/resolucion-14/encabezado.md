@@ -1,3 +1,0 @@
-APRUEBA BASES TECNICAS Y ADMINISTRATIVAS PARA EL PROCESO DE LICITACION PUBLICA DE SERVICIOS DE TRANSPORTE COLECTIVO INTERNACIONAL REMUNERADO DE PASAJEROS ENTRE LAS CIUDADES DE ARICA Y TACNA, PROCESO 2006
-Núm. 14.- Santiago, 20 de enero de 2006.- Visto: Lo dispuesto en el decreto supremo Nº 163, de 1984, del Ministerio de Transportes y Telecomunicaciones; en el D.S. 257, de 1991, del Ministerio de Relaciones Exteriores; en el decreto supremo Nº 265, de 2006, del Ministerio de Relaciones Exteriores; en las Bases adjuntas y sus anexos, lo dispuesto en la resolución Nº 520, de 1996, de la Contraloría General de la República y demás normativa que resulte aplicable,
-Resuelvo:
