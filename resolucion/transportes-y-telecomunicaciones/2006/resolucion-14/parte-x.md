@@ -1,1 +1,0 @@
-Apruébanse las Bases Técnicas y Administrativas y sus anexos, que forman parte integrante de esta resolución, sobre "Licitación Pública de Servicios de Transporte Colectivo Internacional Remunerado de Pasajeros entre las ciudades de Arica y Tacna, Proceso 2006".
