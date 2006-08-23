@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución Nº 14, de 2006, del Ministerio de Transportes y Telecomunicaciones, que aprobó Bases Técnicas y Administrativas y Anexos de la "Licitación Pública de Servicios de Transporte Colectivo Internacional Remunerado de Pasajeros entre las ciudades de Arica y Tacna, Proceso 2006".
