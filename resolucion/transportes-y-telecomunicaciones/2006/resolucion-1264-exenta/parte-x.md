@@ -1,0 +1,3 @@
+1.- Postérguense las fechas de término de la Etapa 1 y de inicio de la Etapa 2, previstas en el punto 2.3.5 de las Bases de Licitación citadas en el Visto, hasta la fecha que en virtud de la fijación, mediante el correspondiente acto administrativo del Ministerio de Transportes y Telecomunicaciones, de la fecha de inicio de la Etapa de Régimen de la "Licitación Transantiago 2003", la cual será comunicada a todos los concesionarios, con una anticipación de, a lo menos, 30 días a dicha data.
+2.- Derógase la resolución exenta Nº 1.175, de 31 de marzo de 2005, de esta Secretaría Regional Ministerial.
+3.- La presente resolución entrará en vigencia desde la fecha de su publicación en el Diario Oficial.
