@@ -1,5 +1,5 @@
 1. Establécese los requisitos fitosanitarios de ingreso de los siguientes productos vegetales desecados de consumo, de las especies y orígenes que se señalan, los que deben constar como declaración adicional en el Certificado Fitosanitario oficial del país de origen.
-NOTA: VER DIARIO OFICIAL DE 01.08.2006, PAGINAS 8-9
+VER DIARIO OFICIAL DE 01.12.2006, PAGINAS 8-9
 2. En las plagas reglamentadas exigidas, se aceptará como Declaración Adicional que las mismas no se encuentran reportadas en el país de origen del producto vegetal desecado de consumo.
 3. La partida debe venir libre de suelo, semillas y en envases nuevos de primer uso.
 4. Las cortezas de las diferentes especies deberán venir libres de daño de insectos.
