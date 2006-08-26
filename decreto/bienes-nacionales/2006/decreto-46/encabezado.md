@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA A CARGO QUE INDICA DE DON NELSON ALVEAR CABEZAS. NOMBRA EN CARGO QUE SEÑALA A DON JORGE BURGOS SAAVEDRA
+Núm. 46.- Santiago, 5 de abril de 2006.- Visto: La renuncia que se acompaña; la terna enviada por la señora Intendenta de la Región del General Carlos Ibáñez del Campo; lo señalado en los artículos 146 a) y 147 de la ley Nº 18.834 y en el artículo 62 de la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y lo dispuesto en la Ley Nº 19.548, que fija la planta del personal; en la resolución Nº 38 de 1998 del Ministerio de Bienes Nacionales,
+Decreto:
