@@ -1,0 +1,1 @@
+Desde el 27 al 29 de julio de 2006 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el Título de Vicepresidente de la República el señor Ministro del Interior, don Belisario Velasco Baraona.
