@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil en las bandas de frecuencias 1.865 -
+1.870 MHz; 1.885 - 1.895 MHz; 1.945 - 1.950 MHz y 1.965 - 1.975 MHz, otorgada a la empresa Telefónica Móviles Chile S.A., R.U.T. Nº87.845.500-2, con domicilio en Av. El Bosque Sur Nº90, piso 13, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Elimínase la estación base denominada José Joaquín Pérez, ubicada en José Joaquín Pérez Nº8823, comuna de Cerro Navia, autorizada en virtud del decreto supremo Nº168 de 2004, del Ministerio de Transportes y Telecomunicaciones.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
