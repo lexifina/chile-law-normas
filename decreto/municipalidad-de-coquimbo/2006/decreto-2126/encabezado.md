@@ -1,0 +1,3 @@
+APRUEBA PLANO SECCIONAL ZONA DE CONSERVACION HISTORICA, SECTOR CENTRO DE COQUIMBO
+Núm. 2.126.- Coquimbo, 12 de julio de 2006.- Vistos: El Decreto Alcaldicio Nº 1.187 del 21 de abril de 2006, en donde se decreta la modificación del "Plano Seccional Zona de Conservación Histórica, Sector Centro de Coquimbo"; la Nota Interna Nº 479 de fecha 3 de julio de 2006, el acuerdo de Concejo Municipal Nº 5 de fecha 3 de julio de abril de 2006 de la Sesión Extraordinaria de Concejo Nº 51; el Plano Seccional de Conservación Histórica Sector Centro de Coquimbo; el artículo 46 de la Ley General de Urbanismo y Construcciones; el artículo 2.1.14 de la Ordenanza General de Urbanismo y Construcciones; y las atribuciones de mi cargo,
+Decreto:
