@@ -1,0 +1,3 @@
+DESIGNA NUEVO JEFE DE LA OFICINA PROVINCIAL CHILOE DE ESTA SECRETARIA REGIONAL MINISTERIAL DE SALUD, SEÑALA REEMPLAZOS EN LOS CASOS QUE INDICA, DELEGA FACULTAD DE FIRMA Y RECTIFICA RESOLUCIONES QUE SEÑALA
+Núm. 412 exenta.- Puerto Montt, 9 de agosto de 2006.- Visto: Lo dispuesto en el DFL Nº 1/2005, DFL 1/19.653 texto refundido, coordinado y sistematizado de la ley 18.575, ley 19.880, DS Nº 136/2004 del Ministerio de Salud, Res. Ex. Nº 4/2005, 58/2005 y 286/2006, todas de esta Secretaría Regional Ministerial, la resolución Nº 520/1996 de la Contraloría General de la República y sus modificaciones posteriores, y en uso de mis facultades legales,
+Resuelvo:
