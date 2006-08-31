@@ -1,0 +1,2 @@
+Artículo único: Agrégase a continuación del artículo segundo de la resolución exenta Nº 4.581, de 30 de mayo de 2006, el siguiente artículo tercero:
+"Artículo 3º: Asimismo, los docentes que debieron haberse sometido al proceso de evaluación de desempeño profesional docente durante el año 2005, y que se negaron a ello sin causa justificada, deberán evaluarse el año 2006, en los niveles y subsectores señalados en el artículo anterior, de acuerdo a lo que para cada caso corresponda.".
