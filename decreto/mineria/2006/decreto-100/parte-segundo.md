@@ -1,0 +1,1 @@
+Segundo: Desígnase a contar del 1º de junio de 2006 como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación de S.E. la Presidenta de la República, al Sr. Roberto Hojman Guiñerman (RUT Nº 6.227.269-4), por un período de tres años.
