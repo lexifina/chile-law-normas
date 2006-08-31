@@ -1,0 +1,6 @@
+ASIGNA Y AUTORIZA CIRCULACION DE VEHICULO QUE SEÑALA
+Núm. 917 exento.- Santiago, 14 de julio de 2006.- Vistos: Artículos Nºs 1º, 3º y 6º del DL Nº 799 de 1974 y sus modificaciones; decreto Nº 19 del 2001, de la Secretaría General de la Presidencia; oficio circular Nº 26/2003, de los Ministros de Hacienda e Interior; y resoluciones Nº 520 de 1996, 117 del 2001 y 470 del 2003, todas de la Contraloría General de la República.
+Considerando:
+Que, se hace necesario asignar para uso del Gabinete de la Ministra de Economía, Fomento y Reconstrucción, un vehículo de propiedad de esta Subsecretaría, el cual será destinado para el reemplazo del vehículo asignado a la señora Ministra de Economía, en la eventualidad que el vehículo Oficial de la autoridad citada, presente algún desperfecto o se encuentre en mantención y, además, para el traslado de los Asesores directos de este Gabinete, a actos oficiales, cometidos funcionales y seguimiento de las labores que realiza este Ministerio.
+Que, de acuerdo a lo antes expuesto, el vehículo asignado, está autorizado para circular en días, sábados en la tarde, domingos y festivos, exento del uso del disco fiscal distintivo y sin restricciones de horarios y, además, para ser estacionado en los domicilios que señalan, en forma habitual y eventual, de acuerdo a las necesidades de este Gabinete Ministerial.
+Decreto:
