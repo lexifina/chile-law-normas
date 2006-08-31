@@ -1,0 +1,2 @@
+1º Desígnase al Subsecretario de Planificación, don Gonzalo Arenas Valverde, RUT Nº 6.409.413-0, como Consejero de la Agencia de Cooperación Internacional de Chile, en representación de la Ministra de Planificación.
+2º Ratifícase todo lo obrado por el Subsecretario de Planificación en tal calidad, a contar del 23 de junio de 2006, fecha en que se comunicó al Ministerio de Relaciones Exteriores su designación.
