@@ -1,0 +1,1 @@
+Cuarto: Desígnase a contar del 1 de junio de 2006, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Armada, por el período de dos años, al Sr. Julio Vergara Aimone (RUT Nº 7.848.769-0).
