@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO SOBRE PROMOCION EN LA CARRERA FUNCIONARIA A QUE SE REFIERE EL ARTICULO 102 DEL DECRETO CON FUERZA DE LEY Nº 1, DE 2005, QUE FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DEL DECRETO LEY Nº 2.763 DE 1979 Y DE LAS LEYES Nº 18.933 Y Nº 18.469
+Núm. 216.- Santiago, 9 de noviembre de 2005.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República, el artículo 102 del decreto con fuerza de ley Nº 1, de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979 y de las leyes Nº 18.933 y Nº 18.469.
+Decreto:
+Apruébase el siguiente reglamento sobre sistema de promoción de la carrera funcionaria basado en un procedimiento de acreditación de competencias, de conformidad al artículo 102 del decreto con fuerza de ley Nº 1, de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979 y de las leyes Nº 18.933 y Nº 18.469.
