@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Andrés Velasco Brañes, Ministro de Hacienda.- Paulina Veloso Valenzuela, Ministra Secretaria General de la Presidencia.- Ingrid Antonijevic Hahn, Ministra de Economía, Fomento y Reconstrucción.- Martín Zilic Hrepic, Ministro de Educación.- Alvaro Rojas Marín, Ministro de Agricultura.
+Lo que transcribo a Us., para su coconomiento.- Pablo Piñera Echenique, Director General Administrativo.
