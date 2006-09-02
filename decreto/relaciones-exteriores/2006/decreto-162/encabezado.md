@@ -1,0 +1,7 @@
+CREA COMITE NACIONAL CITES
+Núm. 162.- Santiago, 4 de mayo de 2006.- Vistos: El artículo 32 Nº 6 de la Constitución Política de la República; el decreto con fuerza de ley Nº 161, de 1978 y el decreto supremo Nº 141, de 1975, ambos del Ministerio de Relaciones Exteriores, el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+a) Que el decreto supremo Nº 141, de 18 de febrero de 1975, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 25 de marzo del mismo año, promulgó la Convención sobre el Comercio Internacional de Especies Amenazadas de Fauna y Flora Silvestres (CITES), adoptada en Washington, Estados Unidos de América, el 3 de marzo de 1973.
+b) Que es indispensable implementar mecanismos normativos e institucionales encaminados a dar debido cumplimiento a los compromisos nacionales por CITES y coordinar los esfuerzos desarrollados por distintas instituciones que en el país se encuentran vinculadas con la materia.
+c) Que es necesario que los acuerdos, disposiciones y obligaciones que impone la Convención al país se asuman de manera unitaria, como Estado Parte, para lo cual es necesario coordinar el quehacer de las distintas entidades relacionadas con CITES, de manera que las determinaciones que se adopten sobre la materia, tengan un mayor respaldo y coherencia.
+Decreto:
