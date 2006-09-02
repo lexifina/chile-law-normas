@@ -1,0 +1,3 @@
+Artículo 4°.-
+Una vez presentada la solicitud, el Servicio realizará un examen acerca de la suficiencia formal de los antecedentes antes referidos. De no cumplirse con la totalidad de los requisitos exigidos, o resultar alguno de ellos manifiestamente incompleto, se requerirá al peticionario con el objeto de que subsane la falta o acompañe los documentos respectivos, de conformidad con lo dispuesto en el artículo 31 de la Ley Nº 19.880, de Bases de los Procedimientos Administrativos que rigen los Actos de los órganos de la Administración del Estado.
+Si el Servicio aprueba la suficiencia formal de la solicitud, enviará todos los antecedentes a la Subsecretaría.
