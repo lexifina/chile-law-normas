@@ -1,0 +1,1 @@
+"Artículo único.- Intercálase en el artículo 12 de la ley N°19.518, entre las frases "Ministerio de Educación," y "registrados para estos efectos", la expresión "las municipalidades" seguida de una coma (,).
