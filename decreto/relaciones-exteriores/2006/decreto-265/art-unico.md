@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Complementario al Convenio de Seguridad Social entre el Gobierno de la República de Chile y el Reino de España de 28 de enero de 1997, suscrito en Valencia el 14 de mayo de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
