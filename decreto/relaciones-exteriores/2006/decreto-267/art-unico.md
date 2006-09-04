@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal con Relación a los Impuestos a la Renta y su Protocolo entre la República de Chile y Nueva Zelandia, suscrito en Wellington el 10 de diciembre de 2003; cúmplanse y publíquense copia autorizada de sus textos en el Diario Oficial.
