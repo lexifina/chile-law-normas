@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco de Cooperación, entre el Gobierno de la República de Chile, por una parte, y el Gobierno de la Región Valona y el Gobierno de la Comunidad Francesa de Bélgica, por otra parte, suscrito en Santiago, el 31 de julio de 1997; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
