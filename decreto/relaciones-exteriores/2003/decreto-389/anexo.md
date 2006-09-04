@@ -1,9 +1,4 @@
-NOTAS EXPLICATIVAS RELATIVAS AL ANEXO III -DEFINICION
-DEL CONCEPTO DE PRODUCTOS ORIGINARIOS Y PROCEDIMIENTO DE
-COOPERACION ADMINISTRATIVA- PARA EL ACUERDO POR EL QUE
-SE ESTABLECE UNA ASOCIACION ENTRE LA COMUNIDAD EUROPEA Y
-SUS ESTADOS MIEMBROS, POR UNA PARTE, Y LA REPUBLICA DE
-CHILE, POR OTRA
+NOTAS EXPLICATIVAS RELATIVAS AL ANEXO III -DEFINICION DEL CONCEPTO DE PRODUCTOS ORIGINARIOS Y PROCEDIMIENTO DE COOPERACION ADMINISTRATIVA- PARA EL ACUERDO POR EL QUE SE ESTABLECE UNA ASOCIACION ENTRE LA COMUNIDAD EUROPEA Y SUS ESTADOS MIEMBROS, POR UNA PARTE, Y LA REPUBLICA DE CHILE, POR OTRA
 Letra f) del artículo 1 - 'Precio franco fábrica'
 El precio franco fábrica de un producto incluirá:
 - el valor de todos los materiales suministrados utilizados en la fabricación, y
@@ -31,8 +26,7 @@ Artículo 16 - Descripción de las mercancías en los certificados de circulaci�
 Caso de envíos importantes o descripción genérica de mercancías
 Siempre que la casilla prevista en el certificado de circulación EUR.1 para la descripción de las mercancías no sea suficiente para incluir las precisiones necesarias que permitan su identificación, especialmente en caso de grandes envíos, el exportador podrá especificar las mercancías a las que se refiere el certificado en las facturas que adjunte a las mismas y, si fuera preciso, en cualquier otro documento mercantil, siempre que:
 a) indique los números de las facturas en la casilla 10 del certificado de circulación EUR.1;
-b) las facturas y, en su caso, los demás documentos mercantiles vayan firmemente unidos al certificado antes de su presentación a la autoridad aduanera o a la autoridad gubernamental competente del país exportador, y
-c) la autoridad aduanera o la autoridad gubernamental competente haya sellado las facturas y, en su caso, los demás documentos mercantiles uniéndolos al certificado.
+b) las facturas y, en su caso, los demás documentos mercantiles vayan firmemente unidos al certificado antes de su presentación a la autoridad aduanera o a la autoridad gubernamental competente del país exportador, y c) la autoridad aduanera o la autoridad gubernamental competente haya sellado las facturas y, en su caso, los demás documentos mercantiles uniéndolos al certificado.
 Artículo 16 - Mercancías exportadas por un agente de aduanas
 Se podrá autorizar a los agentes de aduanas para que ejerzan las funciones de representante habilitado del propietario de las mercancías o de quien tenga un derecho similar de disponer de ellas, incluso cuando esta persona no esté establecida en el país de exportación, en la medida en que el agente esté en situación de demostrar el carácter originario de las mercancías.
 Artículo 16 - Documentos que acompañan a los certificados de circulación de mercancías EUR.1
@@ -71,8 +65,7 @@ El precio franco fábrica podrá utilizarse como base de valor para decidir si u
 En los casos en que no exista precio franco fábrica por el hecho de que el envío sea gratuito, para determinar el límite de valor se considerará como base el valor en aduana establecido por las autoridades del país de importación.
 Artículo 21 - Exportador autorizado
 El término "exportador" se referirá a personas u operadores, sean productores o comerciantes, en la medida en que se cumplan todas las demás condiciones establecidas en el Anexo III. Los agentes de aduanas no podrán ser considerados "exportadores autorizados" con arreglo a lo dispuesto en el Anexo III.
-El estatuto de exportador autorizado sólo podrá concederse previa solicitud por escrito del exportador.
-Al examinar dicha solicitud, las autoridades aduaneras o las autoridades gubernamentales competentes deberán tener especialmente en cuenta que:
+El estatuto de exportador autorizado sólo podrá concederse previa solicitud por escrito del exportador. Al examinar dicha solicitud, las autoridades aduaneras o las autoridades gubernamentales competentes deberán tener especialmente en cuenta que:
 - el exportador realice exportaciones con regularidad. Antes que el número de envíos o un importe determinado, las autoridades aduaneras o las autoridades gubernamentales competentes deberán tener en cuenta el carácter regular de las exportaciones;
 - el exportador debe estar en condiciones de demostrar, en cualquier momento, el carácter originario de las mercancías que exporta. Deberá tenerse en cuenta también que el exportador ha de conocer las normas de origen aplicables y debe disponer de todos los documentos justificativos del origen. En el caso de los productores, deberá comprobarse que la contabilidad de las existencias de la empresa permita determinar el origen o, en el caso de las empresas nuevas, que el sistema instalado permitirá proceder a esta misma determinación.
 En el caso de los operadores que sean sólo comerciantes, será necesario comprobar minuciosamente los flujos comerciales habituales del operador;
