@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al escritor y académico chileno don Guillermo Blanco Martínez, en reconocimiento a su extensa trayectoria literaria y pedagógica y por su contribución al enriquecimiento de nuestro patrimonio cultural.
