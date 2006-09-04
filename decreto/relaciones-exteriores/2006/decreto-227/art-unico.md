@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Cultural, entre el Gobierno de la República de Chile y el Gobierno del Reino de Tailandia, suscrito en Bangkok el 20 de enero de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
