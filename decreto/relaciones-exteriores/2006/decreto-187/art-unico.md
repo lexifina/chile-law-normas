@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia sobre Cooperación para la Utilización Pacífica de la Energía Atómica, suscrito en Moscú el 29 de junio de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
