@@ -1,0 +1,2 @@
+Artículo segundo: Desígnese, a contar de la fecha de esta resolución, al siguiente integrante del Consejo del Arte y la Industria Audiovisual, propuesto en conformidad a lo dispuesto en el artículo 5º letra n) de la ley Nº 19.981, sobre Fomento de Audiovisual:
+1) Roberto Paulsen Brito, RUT Nº 10.344.694-5, propuesto por la Fundación DUOC UC, Director de las carreras de Comunicación y Técnico Audiovisual en la sede Viña del Mar de esta entidad de formación académica.
