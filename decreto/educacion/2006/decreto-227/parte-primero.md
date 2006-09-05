@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, a contar de esta fecha y por el plazo legal de tres años, al Coronel don Pedro Reveco Fontaine como representante del Ministerio de Defensa Nacional ante el Consejo de Monumentos Nacionales.
