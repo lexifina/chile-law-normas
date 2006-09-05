@@ -1,0 +1,1 @@
+Apruébanse las bases del concurso para proveer el cargo de Jefe de Departamento equivalente al de Jefe de Departamento de Control de Gestión grado 3º E.U.S., contenidas en documento anexo a la presente resolución, las cuales forman parte integrante de la misma y fueron aprobadas por el comité de selección en sesión del día 11 de agosto de 2006.
