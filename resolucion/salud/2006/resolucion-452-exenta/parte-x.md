@@ -1,0 +1,3 @@
+1º.- Prohíbese, dentro de la Décima Región de Los Lagos, la venta, uso y tenencia de todo tipo de material empleado para elevar volantines, sea éste algodón, plástico, metal o cualquier otro, al cual se haya adherido algún elemento o compuesto abrasivo o cortante, cualquiera que sea la naturaleza del mismo.
+2º.- Previénese que el incumplimiento de lo dispuesto en el número anterior será sancionado en conformidad al procedimiento sumario sanitario establecido por el Libro X del Código Sanitario, sin perjuicio de proceder al decomiso de tales sustancias y productos.
+3º.- Establécese que los funcionarios de esta Autoridad Sanitaria estarán facultados para proceder al decomiso inmediato de este tipo de producto, sin perjuicio de lo establecido precedentemente.
