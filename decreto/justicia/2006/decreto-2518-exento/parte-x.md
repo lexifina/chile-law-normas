@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda en Odontología Preventiva Lin's", la que podrá usar también el nombre de fantasía "Corporación Lin's" con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de septiembre de 2005 y 12 de abril de 2006, ambas otorgadas en la Notaría Pública de Temuco, de don Jorge Elías Tadres Hales.
