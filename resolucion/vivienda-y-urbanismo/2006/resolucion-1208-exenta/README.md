@@ -1,6 +1,6 @@
 # Resolución 1208 EXENTA de 2006, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACION NACIONAL A SUBSIDIO HABITACIONAL RURAL AÑO 2006, EN SUS TITULOS I, II, Y III; Y LLAMA A POSTULACION EXTRAORDINARIA A SUBSIDIO HABITACIONAL RURAL PARA EL PLAN DE DESARROLLO INDIGENA (PRIMER LLAMADO EXTRAORDINARIO 2006 TITULO I) EN LA X REGION DE LOS LAGOS; FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA MODALIDAD DE POSTULACION, SU FORMA DE DISTRIBUCION REGIONAL, CUANDO CORRESPONDE, Y POR TIPO DE POSTULACION. AUTORIZA LOCALIDADES URBANAS DE EXCEPCION QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=249222&idVersion=2006-04-28>
-- Date: 2006-04-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de abril de 2006 (2006-04-28); publicada en el Diario Oficial el 28 de abril de 2006, promulgada el 26 de abril de 2006)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=249222&idVersion=2006-09-06>
+- Date: 2006-09-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de septiembre de 2006 (2006-09-06))
 - Text layer: html
 - Units: full text (no article headings found)
