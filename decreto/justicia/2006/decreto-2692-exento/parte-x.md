@@ -1,0 +1,1 @@
+Rectifícase el decreto exento de Justicia Nº 1.882, de 5 de junio de 2006, que concedió personalidad jurídica a la entidad denominada "Club de Leones de Puyehue", en el sentido de establecer que su domicilio corresponde a la Provincia de Osorno, Décima Región de Los Lagos, y no como se indicó en dicho decreto.
