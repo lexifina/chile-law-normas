@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto de Estudios de la Sociedad", que podrá usar el nombre de "IES", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de enero y 3 de julio de 2006, otorgadas ante los Notarios Públicos de Santiago, don Guillermo Le-Fort Campos, suplente del titular don Enrique Morgan Torres la primera, y don Enrique Morgan Torres la segunda.
