@@ -1,0 +1,8 @@
+MODIFICA RESOLUCION EXENTA N°1.208, DE 2006, APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL LLAMADO NACIONAL 2006, EN SUS TITULOS I, II Y III, Y APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL PRIMER LLAMADO EXTRAORDINARIO TITULO I 2006 PARA EL PLAN DE DESARROLLO INDIGENA EN LA X REGION DE LOS LAGOS DEL SISTEMA DE SUBSIDIO HABITACIONAL RURAL Y DEJA SIN EFECTO SOLICITUDES DE POSTULACION QUE INDICA. POR LAS RAZONES QUE SE SEÑALA
+Santiago, 1 de septiembre de 2006.- Hoy se resolvió lo que sigue:
+Núm. 3.120 exenta.- Visto:
+El D.S. N° 117 (V. y U.), de 2002 y sus modificaciones, que regula el Sistema de Subsidio Habitacional Rural, en especial lo previsto en su Título Preliminar, en sus artículos 4°, 5°, 11, 12, 13, 14; en sus Títulos I, II y III; la resolución exenta N° 1.208, de este Ministerio, de fecha 26 de abril de 2006 publicada en el Diario Oficial del 30 de abril de 2006, la resolución exenta N° 2.579, de fecha 11 de julio de 2002, publicada en el Diario Oficial del 13 de julio de 2002, y
+Considerando:
+a) La conveniencia de modificar la distribución regional de recursos dispuesta por resolución exenta N° 1.208, de este Ministerio, de 2006, considerando las características que presenta la postulación a los llamados efectuados por la citada resolución exenta N° 1.208, de 2006, con el objeto de lograr un mejor aprovechamiento de esos recursos.
+b) Que el D.S. N° 117 (V. y U.), de 2002, establece algunas inhabilidades para postular al Sistema de Subsidio Habitacional Rural, así como las causales por las cuales este Ministerio podrá dejar sin efecto las solicitudes para postular a dicho beneficio, dicto la siguiente,
+Resolución:
