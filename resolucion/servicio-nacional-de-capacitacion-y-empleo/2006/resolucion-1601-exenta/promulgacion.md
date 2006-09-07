@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial.- Póngase a disposición de los interesados la presente resolución y el texto del Manual de Procedimientos sobre Franquicia Tributaria mediante su publicación en el sitio web www.sence.cl.- Sergio Escobar Jofré, Director Nacional.
