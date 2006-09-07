@@ -1,0 +1,2 @@
+1.- Anúlase el llamado a postulación a Subsidio Habitacional para Vivienda Progresiva Primera Etapa - Modalidad Privada, convocado por resolución exenta Nº 227 del 13.04.2006 de esta Secretaría Ministerial.
+2.- El SERVIU IX Región deberá informar a los participantes sobre la anulación del citado Llamado, orientándolos hacia una nueva postulación dentro del marco de la Nueva Política Habitacional, por ser más beneficiosa para ellos.
