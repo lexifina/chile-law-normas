@@ -1,0 +1,3 @@
+NOMBRA A DON SERGIO ANTONIO BRAVO ESCOBAR COMO RECTOR DE LA UNIVERSIDAD DE LA FRONTERA
+Núm. 228.- Santiago, 20 de julio de 2006.- Visto: Lo dispuesto en los artículos 32 Nº10 y 35 de la Constitución Política del Estado; D.F.L. Nº156, de 1981, de Educación; ley Nº19.305; decreto supremo de Educación Nº180 de 2002; carta de 28 de junio de 2006 de Secretario General de la Universidad de La Frontera comunicando a la Sra. Presidenta de la República el resultado de la elección de Rector; y Acta de Escrutinio Final del Tribunal Calificador de Elecciones Académicas (TRICELA), de fecha 23 de junio de 2006,
+Decreto:
