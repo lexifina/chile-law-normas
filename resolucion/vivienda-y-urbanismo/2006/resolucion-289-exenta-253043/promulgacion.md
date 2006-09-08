@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- Rosa María Alfaro Torres, Secretaria Regional Ministerial de Vivienda Región de Tarapacá.
