@@ -79,3 +79,15 @@ comerciales 3 U.T.M. diario.
 Arriendo de Gimnasio
 Municipal para eventos
 con fines comerciales 10 U.T.M. diario.
+24. - Arriendo de Salón ubicado en
+General Bonilla 6100, diario 2 U.T.M.
+25. - Arriendo de Casino ubicado
+en General Bonilla 6100,
+diario 2 U.T.M.
+26. - Arriendo de Teatro Chico
+ubicado en General Bonilla
+6100, diario. 3 U.T.M.
+27. - Arriendo de Teatro Grande
+ubicado en General Bonilla
+6100, diario 4 U.T.M.
+D>

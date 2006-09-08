@@ -16,9 +16,9 @@ autorizadas a conductores que
 están en posesión de licencias
 conforme a la ley
 N° 18.290 25% U.T.M.
-4.- Control bianual para
-licencias de conducir
-antiguas A1 y A2 25% U.T.M.
+4.- Control cada cuatro años de
+licencias de conducir antiguas
+A1 y A2 35% U.T.M.
 Cada trámite adicional
 al control 5% U.T.M.
 5.- Extensión de tonelaje
@@ -66,27 +66,32 @@ público, semestral 10% U.T.M.
 14.- Reposición de señalización dañada
 en accidente de
 tránsito 2 U.T.M.
-Del pago de este derecho serán solidariamente
-responsables el conductor que haya cometido la
-infracción que ocasionó el accidente y el propietario
-del vehículo.
+Del pago de este derecho serán
+solidariamente responsables el
+conductor que haya cometido la
+infracción que ocasionó el
+accidente y el propietario del
+vehículo.
 15.- Inscripción de empadronamiento
-de carros y remolques con peso bruto inferior
-a 3.860 Kg. que se acoplen a un vehículo
+de carros y remolques con peso
+bruto inferior a 3.860 Kg. que
+se acoplen a un vehículo
 motorizado 30% U.T.M.
 16.- Duplicado de inscripción
 señalado en el punto 19
 precedente 10% U.T.M.
-17.- Alteración de características en el Registro de
-Empadronamiento de carros y remolques que se acoplan a
-un vehículo motorizado (incluye certificado de
-inscripción)
+17.- Alteración de características en
+el Registro de Empadronamiento de
+carros y remolques que se acoplan a
+un vehículo motorizado (incluye
+certificado de inscripción)
 10% U.T.M.
-18.- Placa provisoria para carros y remolques,
-incluyendo duplicado de placa.
-40% U.T.M.
-19.- Inscripción de empadronamiento para vehículos de
-tracción animal y humana, incluye placa y certificado de
+18.- Placa provisoria para carros y
+remolques, incluyendo duplicado
+de placa. 40% U.T.M.
+19.- Inscripción de empadronamiento para
+vehículos de tracción animal y humana,
+incluye placa y certificado de
 empadronamiento 10% U.T.M.
 20.- Duplicado de placa y/o
 certificado de empadronamiento de
