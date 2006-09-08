@@ -1,0 +1,4 @@
+Artículo Nº 5: Las Unidades Municipales encargadas de supervisar el cumplimiento de las resoluciones adoptadas por el Juez de Policía Local, respecto de la realización de trabajos comunitarios por los infractores que dicha autoridad señale, serán: El Departamento de Gestión Administrativa, respecto de la pintura de mobiliario urbano, edificios y recintos municipales, y labores de limpieza y aseo del entorno exterior de los mismos.
+La Dirección de Desarrollo Comunitario, respecto de la pintura de locales de organizaciones comunitarias y labores de limpieza y aseo del entorno exterior de los mismos.
+El Departamento de Educación Municipal (DAEM), respecto de la pintura de escuelas municipales y labores de limpieza y aseo del entorno exterior de las mismas.
+La Dirección de Aseo y Ornato, respecto del barrido de calles y limpieza de sitios eriazos.

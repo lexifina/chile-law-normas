@@ -1,0 +1,1 @@
+Artículo Nº 7: La Unidad Municipal encargada de supervisar el cumplimiento de las resoluciones dictadas de acuerdo a la presente Ordenanza, deberá llevar un libro de asistencia de las personas que realicen trabajos comunitarios ordenados por el Juez de Policía Local y registrará las observaciones que correspondan.
