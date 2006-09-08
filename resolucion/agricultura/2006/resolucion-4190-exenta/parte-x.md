@@ -1,0 +1,3 @@
+1. Déjase sin efecto la suspensión de internación a Chile de carne deshuesada de bovino y productos de origen animal que puedan portar el virus de Fiebre Aftosa procedentes de la zona de la República Argentina situada al norte del paralelo 42º, establecida por resolución Nº 720, del 8 de febrero de 2006, de la Dirección Nacional del Servicio Agrícola y Ganadero.
+2. Derógase la resolución Nº 2.888, del 13 de junio de 2005, de la Dirección Nacional del Servicio Agrícola y Ganadero.
+3. Declárase que a la zona de la República Argentina indicada se aplicará lo dispuesto en el Nº 3 de la resolución Nº833, de 2002, de la Dirección Nacional del Servicio Agrícola y Ganadero.
