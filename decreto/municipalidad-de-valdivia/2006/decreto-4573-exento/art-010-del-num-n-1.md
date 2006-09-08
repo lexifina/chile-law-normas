@@ -1,0 +1,1 @@
+Artículo Nº 10: La Unidad Municipal correspondiente encargada de supervisar el cumplimiento de las resoluciones del Juez de Policía Local de acuerdo a la presente Ordenanza, informará a aquél de cualquier situación de incumplimiento por parte de las personas que deban realizar trabajos en beneficio de la comunidad, al término del período fijado por el Tribunal.
