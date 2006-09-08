@@ -1,0 +1,1 @@
+Artículo Nº 2: El tiempo de duración de los trabajos estará determinado por la reducción del modo de la multa a días, a razón de un día por cada media Unidad Tributaria Mensual, que efectuará el Juez de Policía Local, los que se fraccionarán en horas para contemplar media jornada laboral, entendiéndose que la jornada completa comprende 8 horas.
