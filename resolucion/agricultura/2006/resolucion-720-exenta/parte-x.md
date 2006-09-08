@@ -1,2 +1,0 @@
-1. Suspéndase la internación a Chile de animales y productos de origen animal que puedan portar el virus de Fiebre Aftosa, procedentes de la Zona de la República Argentina situada al norte del paralelo 42°.
-2. Esta medida tendrá vigencia hasta que el Servicio Veterinario Oficial de la República Argentina acredite que la zona no registra focos de enfermedad, y el análisis de riesgo efectuado por el Servicio Agrícola y Ganadero indique un resultado de bajo a muy bajo riesgo de transmisión del virus de Fiebre Aftosa, y se dé cumplimiento a las normas vigentes.
