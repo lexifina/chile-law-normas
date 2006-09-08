@@ -84,7 +84,16 @@ trimestral 50% U.T.M.
 Por ocupación, por metro
 cuadrado o fracción,
 trimestral 1,5% U.T.M.
-11.- Actividades transitorias no
+11.- Máquinas de entretención
+certificadas ante el Municipio
+por los organismos competentes:
+Funcionamiento por máquina,
+semestral o fracción 1 U.T.M.
+Por ocupación de bien nacional
+de uso público, por máquina,
+por semestre o
+fracción 1 U.T.M.
+12.- Actividades transitorias no
 contempladas en los números
 anteriores, por mes o
 fracción 50% U.T.M.
