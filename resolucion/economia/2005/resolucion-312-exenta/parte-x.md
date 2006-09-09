@@ -1,1 +1,0 @@
-Por resolución exenta Nº 312, de 8 de febrero de 2005 de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 203104065 presentada por Francisco Antonio Velásquez Valdivia y Patricio Alejandro Paredes Villarroel, para instalar y operar un centro de cultivo ubicado en sector Aguantao, entre Punta San Antonio y Punta Aguantao, X Región.
