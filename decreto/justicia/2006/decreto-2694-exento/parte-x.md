@@ -1,0 +1,2 @@
+1.- Cóncedese personalidad jurídica a la entidad denominada "Corporación Sociedad Chilena de Musicología", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de junio de 2001 y 15 de julio de 2006, otorgadas ante los Notarios Públicos de Santiago, doña María Gloria Acharán Toledo, la primera, y don Sergio Novoa Galán, suplente de la titular doña María Gloria Acharán Toledo, la última.
