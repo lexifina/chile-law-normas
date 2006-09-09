@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 6 de marzo de 2006, la renuncia voluntaria presentada por don José Jara Ormeño (RUT Nº 9.972.322-K), profesional, Secretario Regional Ministerial, grado 4º de la Escala Unica de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Antofagasta. (Antofagasta).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo ni tiene cargos pendientes.
