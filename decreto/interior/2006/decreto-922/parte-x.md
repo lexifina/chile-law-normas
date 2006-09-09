@@ -1,0 +1,1 @@
+Desde el 6 al 9 de agosto de 2006 y mientras permanezca ausente del territorio nacional, me subrogará en el mando supremo de la nación con el título de Vicepresidente de la República el señor Ministro del Interior, don Belisario Velasco Baraona.
