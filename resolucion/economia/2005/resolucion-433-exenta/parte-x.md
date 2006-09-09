@@ -1,1 +1,0 @@
-Por resolución exenta Nº 433, de 17 de febrero de 2005, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 203101271 presentada por RODRIGO ANDRES REYES VILLARROEL, MIGUEL ANGEL REYES VILLARROEL y EDUARDO JAVIER PAILLACAR CONTRERAS, para instalar y operar un centro de cultivo ubicado en paso Maillén, Isla Maillén, sector sur de Punta Puchegui, X Región.
