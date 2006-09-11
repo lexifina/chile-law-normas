@@ -1,0 +1,1 @@
+Modifícase la resolución triministerial exenta Nº 35, del Ministerio de Economía, Fomento y Reconstrucción, del año 2006, únicamente en el sentido de incorporar al Banco Central de Chile, en la referida resolución.
