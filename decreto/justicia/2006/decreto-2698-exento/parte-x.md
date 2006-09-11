@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Voluntarias de la Luz", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de agosto de 2005, 8 de marzo y 10 de mayo de 2006, otorgadas ante los Notarios Públicos de Santiago, don Patricio Raby Benavente, la primera y segunda, y don Félix Jara Cadot, la última.
