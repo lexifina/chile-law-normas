@@ -1,0 +1,1 @@
+Artículo tercero: La concesionaria realizará un total de inversiones de US$1.852.456.- (un millón ochocientos cincuenta y dos mil cuatrocientos cincuenta y seis dólares), según Propuesta Técnica que consta en Anexo N°14 del presente decreto.
