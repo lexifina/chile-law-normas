@@ -52,37 +52,11 @@ Sur 2 -- 22-28 15-21
 Norte 1 -- 01-07 08-14
 Norte 2 15-21 08-14 22-28
 No obstante lo anterior, se permitirá realizar actividades extractivas en periodos distintos a los señalados, en los siguientes casos:
-i) En el evento que la respectiva organización de
-pescadores artesanales acredite ante la unidad
-ejecutora encargada de los mecanismos de control,
-la existencia de un contrato de compra de Merluza
-del sur que establezca las fechas de pesca y los
-volúmenes comprometidos.
-La unidad ejecutora deberá comunicar dicho
-contrato a la Dirección Regional de la XI Región,
-del Servicio Nacional de Pesca, para efectos de la
-visación respectiva, conforme el procedimiento que
-dicho organismo fiscalizador establezca a estos
-efectos.
-ii) La Subsecretaría de Pesca podrá autorizar la
-operación de una determinada flota en el período
-establecido para otra flota. La facultad anterior
-se ejercerá cuando la primera flota no haya podido
-iniciar operaciones de pesca dentro del período
-autorizado por razones climáticas u otra fuerza
-mayor debidamente acreditada.
-iii) La Subsecretaría de Pesca, en casos distintos a
-los antes señalados, podrá autorizar que una o más
-organizaciones de pescadores artesanales operen en
-un período distinto al autorizado a la respectiva
-flota, por motivos debidamente fundados.
-Se entenderá otorgada por la Subsecretaría de
-Pesca, la autorización para operar en un período
-distinto al señalado, cuando dicha autorización
-sea informada por el Director Regional de Pesca de
-la XI Región, el que deberá dar cuenta del
-acaecimiento de alguna de las causales antes
-indicadas.
+i) En el evento que la respectiva organización de pescadores artesanales acredite ante la unidad ejecutora encargada de los mecanismos de control, la existencia de un contrato de compra de Merluza del sur que establezca las fechas de pesca y los volúmenes comprometidos.
+La unidad ejecutora deberá comunicar dicho contrato a la Dirección Regional de la XI Región, del Servicio Nacional de Pesca, para efectos de la visación respectiva, conforme el procedimiento que dicho organismo fiscalizador establezca a estos efectos.
+ii) La Subsecretaría de Pesca podrá autorizar la operación de una determinada flota en el período establecido para otra flota. La facultad anterior se ejercerá cuando la primera flota no haya podido iniciar operaciones de pesca dentro del período autorizado por razones climáticas u otra fuerza mayor debidamente acreditada.
+iii) La Subsecretaría de Pesca, en casos distintos a los antes señalados, podrá autorizar que una o más organizaciones de pescadores artesanales operen en un período distinto al autorizado a la respectiva flota, por motivos debidamente fundados.
+Se entenderá otorgada por la Subsecretaría de Pesca, la autorización para operar en un período distinto al señalado, cuando dicha autorización sea informada por el Director Regional de Pesca de la XI Región, el que deberá dar cuenta del acaecimiento de alguna de las causales antes indicadas.
 4.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de los pescadores artesanales, armadores y sus embarcaciones que se encuentren inscritos en la pesquería artesanal de Merluza del sur de la XI Región y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 5.- Las fracciones asignadas a cada organización de pescadores artesanales se regirán por las siguientes reglas:
 a) En el caso que la fracción mensual sea extraída antes del período autorizado, se deberán suspender las actividades extractivas sobre Merluza del sur, respecto de la organización.
