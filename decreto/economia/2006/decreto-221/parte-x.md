@@ -1,0 +1,2 @@
+Acéptase, a contar del día 1 de junio de 2006, la renuncia voluntaria presentada por don Juan Francisco Li-Jo Lay, rol único tributario Nº 7.769.281-9, al cargo de Contralor Interno, grado 4º E.U.S., del Escalafón de Directivos Superiores de la Planta del Personal de la Empresa de Abastecimiento de Zonas Aisladas.
+El señor Li-Jo Lay, precedentemente individualizado, no se encuentra sometido a sumario administrativo.
