@@ -1,0 +1,1 @@
+Artículo cuarto: El Secretario Ministerial de Educación de la Región Metropolitana deberá rendir caución, en la forma establecida en la ley, cuando conduzca habitualmente el vehículo que ha sido asignado a la Secretaría Ministerial de Educación mencionada.
