@@ -1,0 +1,1 @@
+Artículo cuarto: El Jefe de la División de Planificación y Presupuesto deberá rendir caución, en la forma establecida en la ley, cuando conduzca habitualmente el vehículo que ha sido asignado a la División mencionada.
