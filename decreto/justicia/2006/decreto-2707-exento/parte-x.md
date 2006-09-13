@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia Comunidad Philadelphia", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de octubre de 2004 y 5 de julio de 2006, ambas otorgadas ante el Notario Público de Copiapó, don Eduardo Cabrera Cortés.
