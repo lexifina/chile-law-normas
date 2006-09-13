@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Hogar Luterano de Valdivia", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 28 de julio de 2005 y 15 de marzo de 2006, otorgadas ante los Notarios Públicos de Valdivia, doña Carmen Podlech Michaud, la primera, y de Santiago, don Leonardo Ortega Sandoval, suplente del titular, don Sergio Henríquez Silva, la segunda.
