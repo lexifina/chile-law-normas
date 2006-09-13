@@ -1,0 +1,1 @@
+Artículo cuarto: El Jefe de Gabinete del Subsecretario de Educación deberá rendir caución, en la forma establecida en la ley, cuando conduzca habitualmente el vehículo que ha sido asignado al Gabinete mencionado.
