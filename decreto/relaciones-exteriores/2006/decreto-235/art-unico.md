@@ -1,0 +1,3 @@
+Artículo único.- Promúlganse el Acuerdo entre la República de Chile y la Comunidad Europea relativo a la Modificación del Acuerdo sobre el Comercio de Vinos, contemplado en el Anexo V del Acuerdo por el que se Establece una Asociación entre la República de Chile, por una parte, y la Comunidad Europea y sus Estados Miembros, por otra, y los Acuerdos relativos a la modificación de los Apéndices I, II, III, IV y VI de dicho Acuerdo de Comercio, adoptados todos por Canjes de Notas fechadas en Bruselas el 24 de abril 2006;
+cúmplanse y publíquense copia autorizada de sus textos en el Diario Oficial.
+Los Apéndices I al IV se publicarán en la forma establecida en la ley Nº 18.158.
