@@ -1,0 +1,1 @@
+Desígnase como Administrador del Contrato de Prestación de Servicios de Información y Atención a los Usuarios de Transantiago (Contrato SIAUT) al profesional asesor de esta Subsecretaría de Transportes, don Juan Manuel Vargas Carvajal, ya individualizado.
