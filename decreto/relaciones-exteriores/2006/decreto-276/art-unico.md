@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio sobre Cooperación en los Usos Pacíficos de la Energía Nuclear y sus Anexos entre el Gobierno de la República de Chile y el Gobierno de la República de Corea, suscrito en Seúl el 12 de noviembre de 2002; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
