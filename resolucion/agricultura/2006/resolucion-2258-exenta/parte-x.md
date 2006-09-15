@@ -14,7 +14,7 @@ T° >21 48 36 31 28 24
 exigidas, en los tiempos establecidos en el
 cuadro.
 ** Tiempo de Exposición Mínimo: 24 horas
-ii) Fumigación con Fosfuro de Aluminio, Fosfina o Fosfamina (PH3):
+ii) Fumigación con Fosfina o Fosfamina (PH3):
 Dosis Tiempo de exposición Temperatura
 ambiente
 (g i.a. /m3) Días (horas)* (°C)
