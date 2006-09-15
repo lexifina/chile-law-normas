@@ -22,7 +22,7 @@ VER DIARIO OFICIAL DE 14.11.2005, PÁGINA 11.
 exigidas, en los tiempos establecidos en el
 cuadro.
 ** Tiempo de Exposición Mínimo: 24 horas.
-B. Fumigación con Fosfuro de Aluminio, Fosfina o Fosfamina (PH3):
+B. Fumigación con Fosfina o Fosfamina (PH3):
 VER DIARIO OFICIAL DE 14.11.2005, PÁGINA 11.
 * Se deberán realizar mediciones de concentración cada 12 hrs., durante el transcurso del tratamiento (7 días), y la concentración mínima no deberá ser inferior a 800 ppm.
 4. Los tratamientos de fumigación deberán ser supervisados por un inspector de SENAVE y dichos tratamientos deberán ser realizados por Empresas habilitadas y registradas por la autoridad competente, del país de origen.
