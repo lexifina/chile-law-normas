@@ -1,0 +1,1 @@
+1.- Déjese sin efecto la resolución exenta Nº 195, del 27 de marzo de 2006, de esta Secretaría Regional Ministerial, que dispuso el llamado a postulación Nº 2/2006, correspondiente al Programa de Vivienda Progresiva Privada 2006.
