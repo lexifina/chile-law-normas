@@ -1,1 +1,0 @@
-Anótese, comuníquese, publíquese en el Diario Oficial y en un diario de circulación regional y transcríbase.- Daniel Sepúlveda Voullieme, Secretario Regional Ministerial de Vivienda y Urbanismo V Región.
