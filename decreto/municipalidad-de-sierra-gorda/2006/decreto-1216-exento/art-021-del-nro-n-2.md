@@ -1,0 +1,1 @@
+Artículo 21º: Las Instituciones u Organizaciones no pueden solicitar nuevas solicitudes de aporte financiero que tengan rendiciones pendientes del año. En el caso de los aportes entregados mediante cuotas periódicas (según lo estipule el Convenio correspondiente), las respectivas rendiciones de cuotas deberán efectuarse antes de la entrega de la nueva remesa.
