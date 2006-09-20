@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Coro Voces Claretianas", que podrá usar también el nombre "O.N.G. Coro Voces Claretianas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 85, con fecha 3 de agosto de 2005, y la escritura pública de fecha 10 de abril de 2006, ambos otorgados en la Notaría Pública de San Miguel, de doña Mónica Lorena Figueroa Carvajal.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
