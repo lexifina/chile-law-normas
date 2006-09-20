@@ -1,0 +1,1 @@
+Artículo 18º: Las rendiciones de cuenta deberán detallarse en un formulario especial otorgado por la Dirección de Desarrollo Comunitario, al cual se le deberá adjuntar la documentación original que respalde los gastos efectuados, debidamente ordenados y deben estar visadas por el jefe de control para ser posteriormente ingresada al Departamento de Finanzas.

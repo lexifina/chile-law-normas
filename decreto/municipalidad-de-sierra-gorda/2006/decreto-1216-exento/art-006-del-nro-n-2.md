@@ -1,0 +1,1 @@
+Artículo 6º: Solamente las instituciones incorporadas al Registro Público señalado en el artículo 3º de esta ordenanza tendrán derecho a recibir recursos municipales en la forma de transferencia, subvenciones o donaciones, a partir del 1º de enero de 2006, de acuerdo a lo establecido en el artículo 1º transitorio de la ley 19.862.

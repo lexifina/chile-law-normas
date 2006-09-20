@@ -1,0 +1,1 @@
+Artículo 25º: La revisión de las rendiciones de cuenta estará a cargo del Departamento de Administración y Finanzas, la cual deberá ser aprobada por la Dirección de Control, que además deberá fiscalizar el cumplimiento de la finalidad para la cual fue otorgada la subvención.
