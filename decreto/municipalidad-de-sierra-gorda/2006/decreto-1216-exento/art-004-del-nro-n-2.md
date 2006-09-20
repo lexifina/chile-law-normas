@@ -1,0 +1,1 @@
+Artículo 4º: Las instituciones u organizaciones que reciban subvenciones sólo podrán destinarlas a los objetivos aprobados por la Municipalidad, no pudiendo destinarlas para el beneficio particular de los asociados de la entidad solicitante, ni a otros fines distintos a las actividades específicas aprobadas.
