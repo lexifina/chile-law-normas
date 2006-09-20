@@ -1,0 +1,1 @@
+Artículo 5º: La presente ordenanza no incluye a las Subvenciones y Aportes que la Municipalidad destine a las actividades de educación, salud o atención de menores; asimismo, no incluye aportes destinados al Cuerpo de Bomberos, ni Corporación Cultural.
