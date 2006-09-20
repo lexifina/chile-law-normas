@@ -1,0 +1,1 @@
+Artículo 10º: Los proyectos al "Fondo Concursable Comunitario de Subvenciones" deberán una vez al año ser presentados al Sr. Alcalde de la comuna a través de Secretaría Municipal con un plazo de término al 30 de septiembre de cada año, firmados por el representante legal de la institución u organización.
