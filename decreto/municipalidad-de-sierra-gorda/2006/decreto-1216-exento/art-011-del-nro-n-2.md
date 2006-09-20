@@ -1,0 +1,4 @@
+Artículo 11º: La Municipalidad de Sierra Gorda evaluará a través de una "Comisión de Evaluación Técnica y Económica" de los proyectos presentados, la cual estará presidida por: Directora Desarrollo Comunitario.
+Integrada por: Secretaria Comunal de Planificación, Jefe de Control y Jefe de Finanzas, y la Secretaria Municipal que hará las veces de Ministro de Fe.
+Dicha comisión elaborará un acta donde se dejará constancia de los fundamentos y el orden de prelación de los proyectos presentados y propondrá la adjudicación del proyecto pre-seleccionado.
+La presidenta de la Comisión procederá a confeccionar una lista priorizada de los proyectos sancionados por la Comisión Técnica y los montos que se sugiere sean asignados a los proyectos que se recomienda aprobar, la que será remitida al Sr. Alcalde para su posterior presentación al Concejo Municipal. Esta presentación deberá hacerse a más tardar al 30 de diciembre de cada año.
