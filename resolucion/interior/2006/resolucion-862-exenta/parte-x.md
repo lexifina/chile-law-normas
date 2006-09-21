@@ -1,0 +1,5 @@
+1.- Autorízase a la Fundación Ciudad del Niño Ricardo Espinosa para realizar colecta Pública Regional en las comunas de Concepción, Talcahuano y San Pedro, el día martes 17 de octubre de 2006.
+2.- Las utilidades producto de esta colecta deberán ser destinadas para ir en cumplimiento directo de la Institución.
+3.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por el Gobernador Provincial de Concepción, o por las personas que sean designadas para que representen a dicha autoridad.
+4.- La institución objeto de la presente autorización, deberá acreditar la publicación de la presente resolución en el Diario Oficial, con anterioridad a la fecha de la colecta y remitir a esta Indendencia, dentro de los sesenta días siguientes a dicha fecha, un informe detallado del monto de lo recaudado y de su inversión.
+5.- El incumplimiento a lo dispuesto en el Reglamento sobre realización de colectas, D.S. 955 (I) de 1974 y de sus modificaciones, será causal suficiente para denegar a la persona jurídicia infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil y penal en que pudiera incurrir.
