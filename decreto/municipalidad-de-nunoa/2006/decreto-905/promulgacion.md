@@ -1,0 +1,1 @@
+Anótese y transcríbase el presente decreto a todas las Direcciones Municipales.- Cúmplase y hecho, archívese.- Jorge Escárate Molina, Alcalde (S).- Miguel Angel Ponce de León González, Secretario Municipal.
