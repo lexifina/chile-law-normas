@@ -1,0 +1,1 @@
+Artículo 33°: Los requisitos y condiciones para la presentación de Estudios de Impacto sobre el Sistema de Transporte Urbano - EISTU, se regirá por lo establecido en el artículo 2.4.3. de la Ordenanza General de Urbanismo y Construcciones.
