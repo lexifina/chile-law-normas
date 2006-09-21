@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Liga Protectora de Estudiantes Coyhaique", con domicilio en la provincia de Coyhaique, Undécima Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de agosto de 2005 y 5 de junio de 2006, ambas otorgadas ante los notarios públicos de Coyhaique, don Julio Mario Angulo Matamala, interino de Coyhaique, la primera, y don Teodoro Durán Palma, la última.
