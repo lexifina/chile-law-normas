@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Luz de Esperanza", la que podrá usar también el nombre de "O.N.G. Luz de Esperanza", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.985, con fecha 3 de agosto de 2006, en la Notaría Pública de Santiago de don Pedro Ricardo Reveco Hormazábal.
