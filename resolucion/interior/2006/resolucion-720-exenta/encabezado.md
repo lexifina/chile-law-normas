@@ -1,0 +1,3 @@
+AUTORIZA AL CLUB DE DEPORTES COBRESAL PARA REALIZAR BINGO
+Núm. 720 exenta.- Copiapó, 28 de agosto de 2006.- Vistos: Lo dispuesto en el decreto Nº 955 de 03.04.1974, del Ministerio del Interior, y sus posteriores modificaciones, reglamentario del art. 1º de la ley Nº 10.262 y del art. 1º, párrafo IV de la ley Nº 16.436 para la realización de Rifas, Sorteos y Colectas; las facultades que me confiere el DS Nº 969 de 1975, del Ministerio del Interior; art. 2 letra P de la ley Nº 19.175; lo solicitado por el Club de Deportes Cobresal, mediante solicitud de fecha 21 de agosto de 2006; y resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520 de 1996, ambas de la Contraloría General de la República.
+Resuelvo:
