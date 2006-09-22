@@ -1,0 +1,1 @@
+Prorrógase, desde la fecha de la presente resolución, por una vez y por el período de treinta días, el plazo para que se suscriban los contratos por parte de los adjudicatarios en el marco del proceso de Licitación de Vías Gran Valparaíso a Servicios Urbanos de Transporte Público Remunerado de Pasajeros prestado con Buses y/o Trolebuses.
