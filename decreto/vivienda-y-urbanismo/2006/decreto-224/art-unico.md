@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. N°332 (V. y U.), de 2000, en el sentido de reemplazar en su artículo 2° la locución "con daños irreparables que justifiquen su demolición", por la expresión "con daños irreparables que justifiquen su demolición o con daños de consideración que permitan su reparación".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
