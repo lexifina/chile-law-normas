@@ -1,0 +1,1 @@
+Artículo segundo: Dentro de 120 días desde la fecha de esta resolución, la sociedad ya referida deberá acompañar al Ministerio de Educación copia del Reglamento para la liquidación y reparto de derechos señalado en el artículo cuadragésimo primero de los estatutos de dicha sociedad.
