@@ -1,142 +1,441 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Strangomera bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2006, se efectuará de la siguiente manera:
-A) Pesquería artesanal de Anchoveta a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 98 toneladas anuales, las que se fraccionarán de la siguiente manera:
+A) Pesquería artesanal de Anchoveta a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 124 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 95 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 3 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 5.331 toneladas anuales, fraccionadas de la siguiente manera:
-- 5.205 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
-- 146 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
-c) Asociación Gremial de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 1.496 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.451 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 45 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-d) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (AGEMAPAR), Registro de Asociaciones Gremiales 378-8: 2.741 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 2.659 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 82 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-e) Asociación Gremial de Armadores Artesanales de la Octava Región - ASPAS, Registro de Asociaciones Gremiales 395-8: 14.608 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 14.170 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 438 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sindical Único 08.05.057: 3.907 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 3.790 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 117 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 0 tonelada anual, la que se fraccionará de la siguiente manera:
-- 0 tonelada a ser capturada en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
-- 0 tonelada a ser capturada en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
-h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 15.802 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 15.328 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 474 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 33.513 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 32.507 toneladas a ser capturadas en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
-- 1.006 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
-j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 26.637 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 25.838 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 799 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-k) Sindicato de Trabajadores Independientes Pescadores de la Caleta Coliumo, Registro Sindical Único 08.06.027: 5.674 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 5.504 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 170 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical Único 08.06.023: 81 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 79 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 2 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical Único 08.06.024: 16 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 15 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1 tonelada a ser capturada en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-n) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas del Puerto Coronel de la VIII Región y del Golfo de Arauco, Registro Sindical Único 08.07.183: 27 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 26 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1 tonelada a ser capturada en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 108 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 105 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 3 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 32 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 31 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1 tonelada a ser capturada en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-q) Asociación Gremial de Pescadores Artesanales de San Vicente Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 1.925 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.867 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 58 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-r) Sindicato de Trabajadores Independientes Pescadores Artesanal, Armador, Acuicultores y Afines de Caleta Lota Bajo, Registro Sindical Único 08.05.269: 309 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 300 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 9 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-s) Sindicato de Trabajadores Independientes de Pescadores Artesanales Merluceros y Afines de Caleta Lo Rojas, Registro Sindical Único 08.07.227: 199 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 193 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 6 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-t) Sindicato de Trabajadores Independientes Pescadores, Armadores y Ramos afines de la Pesca Artesanal de Coronel, Registro Sindical Único 08.07.271: 617 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 598 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 19 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-u) Sindicato de Pescadores Artesanales y Armadores Artesanales de la Octava Región, Registro Sindical Único 08.05.339: 182 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 177 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 5 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-v) Sindicato de Trabajadores Independientes Ayudantes de Buzos, Pescadores artesanales, Algueras y Actividades conexas Tomé - Quichuito, Registro Sindical Único 08.06.043: 2.133 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 2.069 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 64 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-w) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 569 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 552 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 17 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+- 29 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.", Registro de Asociaciones Gremiales 392-8: 7.015 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 5.205 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
+- 1.810 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+c) Asociación Gremial de de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 2.041 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 1.482 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 559 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+d) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (AGEMAPAR), Registro de Asociaciones Gremiales 378-8: 3.675 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 2.659 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 1.016 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+e) Asociación Gremial de Armadores Artesanales de la Octava Región - ASPAS, Registro de Asociaciones Gremiales 395-8: 19.628 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 14.170 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 5.458 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sindical Único 08.05.057: 5.249 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 3.790 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 1.459 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 3 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 3 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 21.167 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 15.328 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 5.839 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 45.025 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 32.507 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 12.518 toneladas a ser capturadas en el
+periodo comprendido entre el 1º septiembre
+y el 31 de diciembre de 2006.
+j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 35.792 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 25.838 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 9.954 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+k) Sindicato de Trabajadores Independientes Pescadores de la Caleta Coliumo, Registro Sindical Único 08.06.027: 7.624 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 5.504 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 2.120 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical Único 08.06.023: 14 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 14 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical Único 08.06.024: 1 tonelada anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
+- 1 tonelada a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+n) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades conexas del Puerto Coronel de la VIII Región y del Golfo de Arauco, Registro Sindical Único 08.07.183: 31 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 26 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 5 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 176 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 136 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 40 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 4 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 4 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+q) Asociación Gremial de Pescadores Artesanales de San Vicente Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 2.587 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 1.867 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 720 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+r) Sindicato de Trabajadores Independientes Pescadores Artesanal, Armador, Acuicultores y Afines de Caleta Lota Bajo, Registro Sindical Único 08.05.269: 414 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 300 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 114 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+s) Sindicato de Trabajadores Independientes de Pescadores Artesanales Merluceros y Afines de Caleta Lo Rojas, Registro Sindical Único 08.07.227: 206 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 193 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 13 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+t) Sindicato de Trabajadores Independientes Pescadores, Armadores y Ramos afines de la Pesca Artesanal de Coronel, Registro Sindical Único 08.07.271: 811 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 598 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 213 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+u) Sindicato de Pescadores Artesanales y Armadores Artesanales de la Octava Región, Registro Sindical Único 08.05.339: 261 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 192 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 69 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+v) Sindicato de Trabajadores Independientes Ayudantes de Buzos, Pescadores artesanales, Algueras y Actividades conexas Tomé - Quichuito, Registro Sindical Único 08.06.043: 2.858 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 2.069 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 789 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+w) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 766 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 552 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 214 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
 B) Pesquería artesanal de Sardina común
-a) Sindicato de Trabajadores Independientes
-Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 425 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 412 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 13 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.": 11.510 toneladas anuales, fraccionadas de la siguiente manera:
-- 11.175 toneladas a ser capturadas en el periodo comprendido entre la Resolución N° 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
-- 335 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
-c) Asociación Gremial de de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 3.439 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 3.336 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 103 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-d) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (AGEMAPAR), Registro de Asociaciones Gremiales 378-8: 6.308 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 6.119 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 189 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-e) Asociación Gremial de Armadores Artesanales de la Octava Región - ASPAS, Registro de Asociaciones Gremiales 395-8: 33.611 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 32.603 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1.008 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sindical Único 08.05.057: 8.991 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 8.721 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 270 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 0 tonelada anual, la que se fraccionará de la siguiente manera:
-- 0 tonelada a ser capturada en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006; y
-- 0 tonelada a ser capturada en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
-h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 36.357 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 35.266 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1.091 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-i) Pesquería artesanal de Sardina común
-Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 77.157 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 74.842 toneladas a ser capturadas en el período comprendido entre la fecha de la resolución Nº 516 de 2006, de esta Subsecretaría y el 31 de agosto de 2006, y
-- 2.315 toneladas a ser capturadas en el período comprendido entre el 1º de septiembre y el 31 de diciembre de 2006.
-j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 61.287 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 59.448 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1.839 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-k) Sindicato de Trabajadores Independientes Pescadores de la Caleta Coliumo, Registro Sindical Único 08.06.027: 13.056 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 12.664 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 392 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical Único 08.06.023: 518 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 502 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 16 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical Único 08.06.024: 138 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 134 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 4 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-n) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades conexas del Puerto Coronel de la VIII Región y del Golfo de Arauco, Registro Sindical Único 08.07.183: 494 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 479 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 15 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 517 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 501 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 16 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 121 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 117 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 4 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-q) Asociación Gremial de Pescadores Artesanales de San Vicente Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 4.431 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 4.298 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 133 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-r) Sindicato de Trabajadores Independientes Pescadores Artesanales, Armadores, Acuicultores y Afines de Caleta Lota Bajo, Registro Sindical Único 08.05.269: 713 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 692 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 21 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-s) Sindicato de Trabajadores Independientes de Pescadores Artesanales Merluceros y Afines de Caleta Lo Rojas, Registro Sindical Único 08.07.227: 1.910 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.853 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 57 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-t) Sindicato de Trabajadores Independientes Pescadores, Armadores y Ramos afines de la Pesca Artesanal de Coronel, Registro Sindical Único 08.07.271: 1.420 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.377 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 43 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-u) Sindicato de Pescadores Artesanales y Armadores Artesanales de la Octava Región, Registro Sindical Único 08.05.339: 419 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 406 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 13 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-v) Sindicato de Trabajadores Independientes Ayudantes de Buzos, Pescadores Artesanales, Algueras y Actividades Conexas Tomé - Quichuito, Registro Sindical Único 08.06.043: 4.907 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 4.760 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 147 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
-w) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 1.315 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.276 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 39 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 440 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 412 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 28 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.", Registro de Asociaciones Gremiales 392-8: 12.475 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 11.175 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 1.300 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+c) Asociación Gremial de de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 4.137 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 3.734 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 403 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+d) Asociación Gremial El Morro de Armadores Pelágicos Artesanales (AGEMAPAR), Registro de Asociaciones Gremiales 378-8: 6.850 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 6.119 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 731 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+e) Asociación Gremial de Armadores Artesanales de la Octava Región - ASPAS, Registro de Asociaciones Gremiales 395-8: 36.522 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 32.603 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 3.919 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sindical Único 08.05.057: 9.769 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 8.721 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 1.048 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 2 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 2 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 39.468 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 35.266 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 4.202 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 83.832 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 74.842 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 8.990 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 66.595 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 59.448 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 7.147 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+k) Sindicato de Trabajadores Independientes Pescadores de la Caleta Coliumo, Registro Sindical Único 08.06.027: 14.187 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 12.664 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 1.523 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical Único 08.06.023: 126 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 104 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 22 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical Único 08.06.024: 0 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+n) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades conexas del Puerto Coronel de la VIII Región y del Golfo de Arauco, Registro Sindical Único 08.07.183: 497 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 479 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 18 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 659 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 618 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y
+el 31 de agosto de 2006;
+- 41 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 2 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 2 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+q) Asociación Gremial de Pescadores Artesanales de San Vicente Talcahuano, Registro de Asociaciones Gremiales Nº 18-8: 4.815 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 4.298 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de
+entrada en vigencia del Régimen establecido
+mediante Decreto Exento N° 290 de 2006, del
+Ministerio de Economía, Fomento y
+Reconstrucción, y el 31 de agosto de 2006;
+- 517 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+r) Sindicato de Trabajadores Independientes Pescadores Artesanal, Armador, Acuicultores y Afines de Caleta Lota Bajo, Registro Sindical Único 08.05.269: 774 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 692 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 82 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+s) Sindicato de Trabajadores Independientes de Pescadores Artesanales Merluceros y Afines de Caleta Lo Rojas, Registro Sindical Único 08.07.227: 1.914 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 1.853 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 61 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+t) Sindicato de Trabajadores Independientes Pescadores, Armadores y Ramos afines de la Pesca Artesanal de Coronel, Registro Sindical Único 08.07.271: 1.533 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 1.377 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 156 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+u) Sindicato de Pescadores Artesanales y Armadores Artesanales de la Octava Región, Registro Sindical Único 08.05.339: 593 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 540 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 53 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
+v) Sindicato de Trabajadores Independientes Ayudantes de Buzos, Pescadores artesanales, Algueras y Actividades conexas Tomé - Quichuito, Registro Sindical Único 08.06.043: 5.328 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 4.760 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 568 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31
+de diciembre de 2006.
+w) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 1.430 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 1.276 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 154 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
