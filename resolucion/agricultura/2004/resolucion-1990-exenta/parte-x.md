@@ -1,9 +1,8 @@
 1. Declárase el control obligatorio, en las comunas de Mostazal, San Clemente, Maule, San Pedro, Melipilla, María Pinto, Isla de Maipo y Paine, de las Regiones VI, VII y Metropolitana, de la plaga Abutilon theophrasti Medicus, de la familia Malvaceae.
 2. Facúltase a los Directores Regionales correspondientes para fijar las áreas bajo cuarentena, y notificar a los propietarios, arrendatarios o tenedores a cualquier título de los predios infestados las medidas fitosanitarias determinadas por el Servicio, las que serán de cargo de los afectados y de aplicación inmediata. Las medidas adoptadas deberán ser aplicadas, además, por las empresas procesadoras, en la recepción, procesamiento y transporte de los productos y subproductos provenientes de estos predios.
 3. Los predios afectados quedarán sometidos a control por un período mínimo de tres años. El control se realizará por medios químicos, mecánicos o culturales que eviten la floración de la maleza, en los terrenos afectados, cualquiera sea su destino. Si la maleza subsiste, se arrancará manualmente y se incinerará.
-Los potreros afectados no podrán ser destinados a la producción de semillas, ni a cultivos de forrajeras para alimentación animal.
-4. De los semilleros infestados
-4.1 En el caso de semilleros, se deberá comunicar al Servicio, previo a la cosecha del cultivo, el lugar en que se efectuará el proceso de selección de las semillas.
+Los potreros afectados no podrán ser destinados a cultivos de forrajeras para la alimentación animal.
+4. De los semilleros infestados 4.1 En el caso de semilleros, se deberá comunicar al Servicio, previo a la cosecha del cultivo, el lugar en que se efectuará el proceso de selección de las semillas.
 4.2 La selección de semillas procedentes de los semilleros infestados debe realizarse en forma independiente y separada de otros semilleros sanos de la misma especie y variedad y los restos resultantes de dicha selección deberán ser destruidos por trituración o incineración.
 4.3 Cuando se utilicen sacos para la cosecha de la semilla y su traslado hasta la planta seleccionadora, éstos deberán ser destruidos por incineración.
 5. De siembras comerciales y autoconsumo infestados
