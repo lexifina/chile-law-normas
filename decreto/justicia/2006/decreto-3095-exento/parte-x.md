@@ -1,0 +1,1 @@
+Rectifícase el decreto exento de Justicia Nº 2.546, de 31 de julio de 2006, que aprobó reforma de estatutos a la entidad denominada "Mutual Unión Social", en el sentido de establecer que su domicilio corresponde a la provincia de San Antonio, Quinta Región de Valparaíso, y no como se indicó en dicho decreto.
