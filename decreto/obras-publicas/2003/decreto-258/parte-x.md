@@ -6,7 +6,8 @@ Ruta 181 CH, Cruce Longitudinal (Victoria) - Curacautín - Túnel Las Raíces - 
 Ruta 182, Collipulli - Angol.
 Ruta 199 CH, Cruce Longitudinal (Freire) - Villarrica - Paso Mamuil Malal.
 Ruta R-60-P, Tres Pinos - Contulmo - Los Sauces, sector: Contulmo - Los Sauces.
-Ruta R-76-S, S-16, S-52, Traiguén - Galvarino - Nueva Imperial - Barros Arana, sector: Traiguén - Almagro. Ruta R-86, R-88, Victoria - Traiguén - Los Sauces - Huequén.
+Ruta R-76-S, S-16, S-52, Traiguén - Galvarino - Nueva Imperial - Barros Arana, sector: Traiguén - Almagro.
+Ruta R-86, R-88, Victoria - Traiguén - Los Sauces - Huequén.
 Ruta R-90-P, Traiguén - Lumaco - Relún - Límite Regional.
 Ruta S-10, Cruce Longitudinal - Galvarino.
 Ruta S-11-R, Lautaro - Curacautín.
@@ -112,7 +113,7 @@ Teodoro Schmidt:
 Trintre:
 . El tramo urbano de la Ruta R-86, desde el límite urbano Norte hasta el límite urbano Sur; a través de Avenida Cuatro.
 Victoria:
-. El tramo urbano de la Ruta 181 CH, desde el límite urbano Poniente hasta Chacabuco (empalme futuro by pass); a través de Saavedra.
+. El tramo urbano de la Ruta 181 CH, desde el límite urbano poniente hasta el límite urbano oriente, a través de: Saavedra, nuevo trazado según proyecto, Maturana, Arturo Prat, Carrera y Villa Alegre.
 Vilcún:
 . El tramo urbano de la Ruta S-31, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: López, Arturo Prat, Schmidt y Camino a Cherquenco.
 Villa García:
