@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial la presente resolución, sin perjuicio de poner a disposición de los interesados esta modificación mediante su inserción en el sitio web www.sence.cl.- Mauricio Dasso Dote, Director Nacional Subrogante.
