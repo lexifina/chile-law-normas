@@ -1,0 +1,14 @@
+SANCIONA LA ENMIENDA Nº 5 EL AGUILA AL PLAN REGULADOR COMUNAL DE VILLA ALEMANA
+Villa Alemana, 11 de julio de 2006.- Con esta misma fecha el Sr. Alcalde ha emitido el siguiente
+Núm. 971.- Vistos:
+El Ord. N°031 de fecha 06.07.2006, de la Asesor Urbanista, solicitando la dictación del Decreto Alcaldicio que sancione la Enmienda N°5 El Aguila al Plan Regulador Comunal, aprobado por Decreto Alcaldicio N°619 de fecha 09.05.2002, publicado en el Diario Oficial N°37.316 de fecha 24.07.2002;
+El Certificado N°852 de fecha 06.09.2006, emitido por el Secretario Municipal (S), sobre el acuerdo adoptado por el Concejo Municipal de Villa Alemana, en Sesión Ordinaria N°21, celebrada el 02.09.2006;
+Las publicaciones en el diario El Mercurio de Valparaíso, los días 11.11.2005, primera publicación, y 19.11.2005, segunda publicación, mediante las cuales se informó a la comunidad sobre la Enmienda al Plan Regulador Comunal N°5 El Aguila, y se comunicó a los vecinos la exhibición de los respectivos antecedentes desde el 23 de noviembre al 22 de diciembre de 2005 y el plazo para formular observaciones, convocándose a los vecinos a dos audiencias públicas, las que se llevaron a efecto el 22 noviembre y 23 de diciembre de 2005;
+El Certificado extendido por el Secretario Municipal (S), en el que certifica la realización de las dos audiencias públicas, celebradas con fecha 22 de noviembre y 23 de diciembre de 2005;
+El Certificado emitido por la Secretaria de Actas del Consejo Económico y Social Comunal de Villa Alemana, en el que certifica que en sesión extraordinaria celebrada con fecha 15.10.2003, el Consejo fue consultado sobre la Enmienda N°5 El Aguila al Plan Regulador Comunal y emitió su opinión favorable;
+El Certificado emitido por el Secretario Municipal (S), que establece que dentro del período de formulación de observaciones a la Enmienda N°5, no se recibió ninguna observación fundada al respecto;
+El Certificado emitido por el Secretario de Actas del Consejo Económico y Social Comunal de Villa Alemana, que certifica que el Consejo fue informado de no haber recibido ninguna observación fundada respecto de la Enmienda N°5 y ratificó su opinión favorable al respecto;
+El Certificado N°33 de fecha 18.01.2006, emitido por la Secretaria Municipal, sobre acuerdo unánime del Concejo Municipal, adoptado en la Sesión Extraordinaria N°23, celebrada con fecha 18.01.2006, relativo a la aprobación de la Enmienda N°5 El Aguila al Plan Regulador Comunal, constatando, además, el no haber sido presentada observación alguna por parte de la comunidad;
+Lo dispuesto en el Artículo 45°, inciso 2°, N°1, del D.F.L. Nº 458/76, Ley General de Urbanismo y Construcciones, y Artículo 2.1.13 del D.S. Nº 47/2002, Ordenanza General de Urbanismo y Construcciones;
+Lo dispuesto en el Art. 3° letra b) de la Ley 18.695, de 1988, Orgánica Constitucional de Municipalidades, y en uso de las facultades que me confiere dicho cuerpo legal,
+Decreto:
