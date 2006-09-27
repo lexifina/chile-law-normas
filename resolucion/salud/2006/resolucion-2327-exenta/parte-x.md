@@ -1,0 +1,1 @@
+Modifícase la resolución exenta 5.134/2003, en el sentido que se elimina el numeral 2 de su parte resolutiva, subsistiendo la citada resolución en todo aquello que no ha sido expresamente modificado por este acto.
