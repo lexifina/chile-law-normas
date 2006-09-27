@@ -1,0 +1,1 @@
+Postérgase la fecha de inicio de la puesta en marcha de los servicios de la Etapa de Régimen, establecida en el artículo 3.4.3 de las Bases de Licitación Transantiago 2003, quedando como nueva fecha de puesta en marcha de dicha etapa el día 10 de febrero de 2007.
