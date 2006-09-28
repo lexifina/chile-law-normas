@@ -1,6 +1,3 @@
-Trigésimo quinto.- Las Entidades Auditoras que directa o indirectamente incurran en alguna de las conductas que a continuación se señalan, serán sancionadas administrativamente con el cobro del 1UF, con cargo a la Boleta de Garantía de Cumplimiento de la macrozona correspondiente. Tales conductas son:
-a) Si el certificador se presenta al desembarque sin su T.I.C.
-b) Si el certificador se presenta al desembarque sin su Agenda.
-c) Si el certificador se presenta al desembarque sin su Ropa de trabajo y seguridad.
-d) Si los certificadores se presentan al desembarque sin su equipo de muestreo.
-e) Si la pareja de certificadores se presenta sin un teléfono celular.
+T I T U L O IV
+Disposiciones Varias
+Trigésimo tercero.- Las infracciones a la presente Resolución serán sancionadas de conformidad a lo establecido en el artículo 10 de la Ley 19.713 y el numeral 6 de las Bases Administrativas las que fueron aprobadas por la Resolución N° 893 de 2005 de este Servicio.

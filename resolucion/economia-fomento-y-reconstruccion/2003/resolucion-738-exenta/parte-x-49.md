@@ -1,6 +1,1 @@
-Quintuagésimo.- Conforme al destino de los
-productos de la nave extranjera, para efectos de la
-certificación existen tres modalidades:
-a. Transbordo barco a barco
-b. Desembarque a zona primaria con posterior embarque
-c. Desembarque con internación a planta nacional;
+Cuatrigésimo octavo.- Será responsabilidad del armador hacer llegar el formulario estadístico oficialmente certificado a este Servicio, de acuerdo a los procedimientos establecidos para la entrega de información estadísticas de naves de pabellón nacional que desembarcan en puertos extranjeros.
