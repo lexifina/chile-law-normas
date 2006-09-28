@@ -1,4 +1,5 @@
-Trigésimo cuarto.- Consecuentemente, los certificadores de las Entidades Auditoras que participan en el Programa C.D.I., que incurran en algunas de las conductas que a continuación se señalan, serán objeto de denuncia criminal y retirados del Programa por la Entidad Auditora. Tales conductas son:
-a) Informar y certificar volúmenes menores a los desembarcados.
-b) Informar presencia de especies distintas a las desembarcadas.
-c) Cambiar o alterar cualquier dato ya consignado en el certificado.
+T I T U L O III
+De las Tarifas de Certificación
+Trigésimo segundo.- Los costos por los servicios de certificación son de cargo de los Usuarios. Las tarifas de certificación y la periodicidad en los pagos se encuentran establecidas por resolución del Servicio, en conformidad al resultado de la licitación.
+A solicitud escrita, el Jefe del Departamento de Fiscalización del Servicio, resolverá breve y sumariamente, oyendo a ambas partes, cualquier consulta, discrepancia, duda o diferencia sobre la aplicación de estas tarifas.
+En caso que el Usuario no pague los servicios de certificación en los plazos señalados en la propuesta de la Entidad Auditora, esta última podrá suspender los servicios de certificación, hecho que deberá contar previamente con la autorización del Servicio. Al respecto, el Servicio concederá o negará la autorización previo análisis de la situación.

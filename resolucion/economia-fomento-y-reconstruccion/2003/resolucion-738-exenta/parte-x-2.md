@@ -11,7 +11,11 @@ Acuicultura.
 b) Sernapesca o
 Servicio : Servicio Nacional de Pesca.
 c) Registro : Registro Nacional de Entidades
-Auditoras.
+Auditoras de Desembarque
+(R.E.N.E.D.), creado por
+Resolución N° 879/2005, de D.O. 28.09.2006
+Sernapesca Registro Nacional
+de Entidades Auditoras.
 d) Programa C.D.I. : Programa Certificación de
 Desembarques Industriales.
 Programa a través del cual se
@@ -21,19 +25,19 @@ para la Certificación de los
 Desembarques de los recursos
 hidrobiológicos de origen
 Industrial.
-e) Entidad Auditora : Persona Jurídica, legalmente
-acreditada por el Servicio para
-desarrollar las funciones de
-certificación de desembarques
-industriales.
-f) Certificador : Persona designada por una
-Entidad Auditora y acreditado
-por Sernapesca para certificar
-la información de captura, por
-viaje de pesca, a que se
-refiere el artículo 63 de la
-Ley General de Pesca y
-Acuicultura.
+e) Entidad Auditora : Persona Jurídica acreditada ante
+Sernapesca en el Registro
+Nacional de Entidades Auditoras
+de Desembarque (R.E.N.E.D.)
+f) Certificador : Persona designada por la Entidad
+Auditora y acreditado por
+Sernapesca para verificar la
+información de captura, por
+viaje de pesca, a que se refiere
+la Ley General de Pesca y
+Acuicultura, encargado de firmar
+el formulario estadístico,
+cuando éste se haga en papel.".
 g) Usuarios : Armadores de naves pesqueras
 industriales nacionales y
 extranjeras que deben entregar
@@ -80,3 +84,30 @@ timbrado por el Servicio, donde
 el certificador registrará
 antecedentes operacionales de
 cada certificación.
+m) Certificación : Proceso documental desarrollado
+después que se ha constatado el
+volumen y la composición física
+del desembarque y la firma del
+documento estadístico oficial
+correspondiente.
+n) Supervisor : Personal de la Entidad Auditora
+encargado de firmar el
+formulario estadístico, cuando
+éste se envíe electrónicamente.
+ñ) FORM -DI-01 : Documento oficial a través del
+BF-01/02 cual el usuario debe informar
+cada desembarque y en el cual
+la Entidad Auditora deberá
+certificar la información de
+captura por viaje de pesca. Este
+documento puede ser en formato
+papel o electrónico.
+p) Certificación
+electrónica : Procedimiento de información y
+certificación del desembarque,
+a través de Internet.
+q) Comprobante de
+Verificación del
+desembarque : Constancia escrita de la
+verificación efectuada en
+terreno por los certificadores.

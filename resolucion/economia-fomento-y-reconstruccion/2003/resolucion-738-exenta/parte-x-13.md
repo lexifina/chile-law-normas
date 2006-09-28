@@ -1,3 +1,1 @@
-Párrafo 4º
-DE LA CERTIFICACION
-Décimo tercero.- Terminada la descarga, el representante del armador deberá llenar la parte superior del documento FORM DI - 01 o del BF - 01 / 02, según corresponda, consignando los datos finales de la captura desembarcada, la condición del recurso (entero, tronco, eviscerado) y la producción, cuando corresponda, refrendando el documento con su nombre, RUT y firma.
+Décimo primero.- Una vez que el representante del Usuario informe que ha finalizado la descarga, el certificador que estuvo en la nave al inicio verificará que las bodegas de la nave estén vacías, así como la línea de descarga cuando corresponda, para lo cual solicitará el funcionamiento de la yoma succionando agua durante cinco (5) minutos. La Entidad Auditora podrá aceptar un menor tiempo de succión, en casos debidamente calificados y autorizados por el Servicio.
