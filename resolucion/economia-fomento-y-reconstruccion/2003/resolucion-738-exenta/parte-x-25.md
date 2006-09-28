@@ -1,1 +1,1 @@
-Vigésimo quinto.- Cada vez que la Entidad Auditora requiera de nuevos formularios FORM-RMC-02, la persona autorizada por la Entidad Auditora para dicho trámite deberá requerirlo en la oficina de su jurisdicción.
+Vigésimo tercero.- Para el caso de las certificaciones en papel, la Entidad Auditora completará el formulario Registro de Movimientos FORM-RMC-02 diariamente, para lo cual utilizará un talonario de éstos para cada Usuario de su jurisdicción.
