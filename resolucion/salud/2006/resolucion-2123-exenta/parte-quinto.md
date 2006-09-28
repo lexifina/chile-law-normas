@@ -1,0 +1,1 @@
+Quinto: Notifíquese la presente resolución en forma personal o por cédula, por personal inspectivo de esta Autoridad Sanitaria Regional, a los productores y agricultores registrados ante esta autoridad y publíquese en el Diario Oficial para su difusión general.
