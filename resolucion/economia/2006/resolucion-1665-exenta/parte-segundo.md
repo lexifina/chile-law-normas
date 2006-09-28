@@ -1,0 +1,1 @@
+Artículo segundo: El armador artesanal o quien éste designe deberá entregar el formulario de desembarque (formulario DA) al funcionario del Servicio que se encuentre presente al momento del desembarque.

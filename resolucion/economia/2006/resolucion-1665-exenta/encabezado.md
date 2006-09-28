@@ -1,0 +1,9 @@
+ESTABLECE PROCEDIMIENTO PARA EL DESEMBARQUE DE LAS CAPTURAS DE SARDINA Y ANCHOVETA ARTESANALES EN LA VIII REGION, SOMETIDAS A REGIMEN ARTESANAL DE EXTRACCION
+Núm. 1.665 exenta.- Valparaíso, 22 de septiembre de 2006.- Vistos: El D.S. N° 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.892, Ley General de Pesca y Acuicultura y sus modificaciones; el D.F.L. N° 5 de 1983 del Ministerio de Economía, Fomento y Reconstrucción; la Ley Nº19.880; la Resolución 520 de 1996 de la Contraloría General de la República, el Decreto Exento Nº290 de 2006 del Ministerio de Economía, Fomento y Reconstrucción; las Resoluciones Nº516, 1092 y 2722, todas de 2006 de la Subsecretaría de Pesca:
+Considerando
+Que el Decreto Exento Nº 290 de 2006 del Ministerio de Economía, Fomento y Reconstrucción, sometió a las pesquerías de anchoveta y sardina común el régimen artesanal de extracción por organización de pescadores artesanales.
+Que por Resolución Nº 1092 de abril de 2006, de la Subsecretaría de Pesca, se estableció días de captura para las organizaciones artesanales participantes del régimen artesanal de extracción de la VIII Región.
+Que la Resolución Nº2722 de 2006, que modifica la Resolución Nº516 de 2006, ambas de la Subsecretaría de Pesca, establece que el Servicio, podrá establecer horarios de desembarque con el objeto de fiscalizar la medida de administración y los días de captura.
+Que de conformidad al D.F.L. Nº5, de 1983, al Servicio Nacional de Pesca, le corresponde adoptar las medidas y efectuar los controles que sean necesarios, para lograr un efectivo cumplimiento de la normativa vigente.
+Que corresponde a la Directora Nacional de Pesca dictar resoluciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos.
+Resuelvo :
