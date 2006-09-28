@@ -1,3 +1,1 @@
-Párrafo 5º
-PROCEDIMIENTOS POST CERTIFICACION
-Vigésimo segundo.- El Servicio entregará a cada Usuario un talonario FORM DI-01 o BF por cada nave inscrita, debidamente foliado y de uso exclusivo para esa nave. El talonario de formularios, así como su uso y abastecimiento, es de exclusiva responsabilidad del Usuario.
+Vigésimo.- Antes de 12 horas después de emitida la certificación, la Entidad Auditora deberá digitar la información de los FORM DI y BF, cuando corresponda, en la aplicación computacional que, para estos efectos, le entregará el Depto. SIEP del Servicio y la enviará vía Internet bajo los procedimientos y protocolos que, para estos efectos, le entregará el Servicio. Esta obligación se hará exigible una vez que el Servicio entregue, instale y ponga en marcha la aplicación computacional.
