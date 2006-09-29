@@ -1,0 +1,3 @@
+PONE TERMINO A ORDEN DE SUBROGANCIA Y ESTABLECE UN NUEVO ORDEN DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA VI REGION
+Núm. 104.- Santiago, 3 de julio de 2006.- Visto: Ordinario Nº1354, del 23 de junio de 2006; lo dispuesto en el artículo 81º del DFL 29/05 que fija el texto refundido, coordinado y sistematizado de la ley 18.834, y lo señalado en el NºI., 22 del artículo 1º del decreto supremo Nº19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24, 32, Nº8 y Nº12 y 35º de la Constitución Política de la República de Chile,
+Decreto:
