@@ -1,0 +1,1 @@
+Articulo 2°: Además esta ordenanza es complementaria al DS Nº 89/2002 del Ministerio de Salud que reglamenta la prevención de la rabia en el hombre y en los animales, y a toda norma futura que dicte el Ministerio de Salud en esta materia.
