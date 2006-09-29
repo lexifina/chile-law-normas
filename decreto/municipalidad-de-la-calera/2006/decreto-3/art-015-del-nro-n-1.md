@@ -1,0 +1,1 @@
+Artículo 15°: Los perros que hayan sido recogidos por la autoridad competente en calles o espacios de uso público, y que no hayan sido reclamados dentro de los 4 días hábiles siguientes a su aprehensión se considerarán perros vagos y podrán ser entregados a personas o instituciones que manifiesten su interés en recibirlos.

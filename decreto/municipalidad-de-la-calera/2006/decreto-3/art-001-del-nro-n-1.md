@@ -1,0 +1,2 @@
+Artículo 1°: Esta ordenanza tiene por objeto establecer la regulación de las medidas de protección y de tenencia de caninos, fija las normas básicas para su control, así como también las obligaciones a que estén afectos los propietarios responsables de su cuidado, para evitar accidentes por mordeduras, promover la higiene pública, evitar las enfermedades zoonóticas, y optimizar el control canino en el territorio comunal.
+Esta ordenanza será complementaria a las normas contenidas en el Código Sanitario.
