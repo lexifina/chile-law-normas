@@ -1,0 +1,1 @@
+Artículo 25°: Corresponderá al Cuerpo de Carabineros de Chile, a la autoridad Sanitaria de la V Región y/o a inspectores municipales fiscalizar el cumplimiento de las disposiciones contenidas en esta ordenanza, formulando las respectivas denuncias al Juzgado de Policía Local. Los inspectores municipales deberán actuar de oficio o ante cualquier reclamo de vecinos de la comuna.

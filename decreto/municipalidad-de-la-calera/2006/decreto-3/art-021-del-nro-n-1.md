@@ -1,0 +1,1 @@
+Artículo 21°: Las personas que se opongan sin justificación a la captura de perros vagos y/o callejeros podrán ser denunciadas al Juzgado de Policía Local y podrán ser sancionadas con una multa de hasta 1 UTM.

@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- Roberto Chahuan Chahuan, Alcalde; Norma Saavedra Silva, Secretaria Municipal. Transcríbase al Juzgado de Policía Local de La Calera; a la 7ª Comisaría de Carabineros de La Calera; Asesoría Jurídica; Departamento de Salud; Administración y Finanzas; Dirección de Desarrollo Comunitario; Contraloría Municipal; Departamento de Inspección; Oficina de Informaciones;
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Norma Saavedra Silva, Secretaria Municipal.
