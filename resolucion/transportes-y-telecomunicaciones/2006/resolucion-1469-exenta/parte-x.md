@@ -1,0 +1,2 @@
+1º.- Prohíbese, desde las 10:00 hasta las 14:00 horas del día 29 de septiembre de 2006, la circulación de todo tipo de vehículos motorizados en las pistas no segregadas de la calzada norte de la Avenida Libertador Bernardo O'Higgins (Alameda), en el tramo que se extiende entre Av. Vicuña Mackenna y la calle Teatinos.
+2º.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
