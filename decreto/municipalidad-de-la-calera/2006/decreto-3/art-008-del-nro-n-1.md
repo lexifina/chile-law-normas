@@ -1,0 +1,1 @@
+Artículo 8°: Será responsabilidad del propietario y/o tenedor del canino el retiro y limpieza de las heces u otros elementos que éste deposite o disperse en los espacios públicos, recogiendo éstos en bolsas o recipientes adecuados para este fin.
