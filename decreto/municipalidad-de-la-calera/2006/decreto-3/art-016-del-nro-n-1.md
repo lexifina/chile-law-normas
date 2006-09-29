@@ -1,0 +1,1 @@
+Artículo 16°: Si el animal no es retirado dentro del plazo estipulado en el artículo precedente o en el evento de no existir instituciones o persona que manifieste interés de tomar a su cargo la tenencia del perro será el municipio el que determinará su eutanasia o el destino de dicho animal de acuerdo a sus atribuciones legales.
