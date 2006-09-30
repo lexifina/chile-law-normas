@@ -1,0 +1,1 @@
+Décimo: Vigencia El presente Convenio entrará en vigencia a partir de la fecha de total tramitación del acto administrativo que lo apruebe y se extenderá hasta el fiel e íntegro cumplimiento de las labores encomendadas en este instrumento, lo que no podrá extenderse más allá del 31 de diciembre de 2006.

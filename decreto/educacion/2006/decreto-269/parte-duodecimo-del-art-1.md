@@ -1,0 +1,1 @@
+Duodécimo: Domicilio Para todos los efectos derivados de este Convenio, las partes fijan su domicilio en la comuna y ciudad de Santiago y se someten a la jurisdicción de sus Tribunales Ordinarios de Justicia.
