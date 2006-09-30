@@ -1,0 +1,1 @@
+Nómbrase, a contar del 21 de junio de 2006, como miembro del Directorio de Televisión Nacional de Chile a don Ignacio Walker Prieto, RUT Nº6.241.305-0 quien, por razones de buen servicio, asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
