@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Juvenil Museo Itinerante de Insectos", que también podrá usar el nombre de "Museo Itinerante de Insectos" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº6992, de fecha 8 de agosto de 2006, ante el Notario Público de Santiago, don Mario Bastías S., suplente del titular don Gonzalo de la Cuadra Fabres.
+3.- Remítase copia del presente decreto al Instituto Nacional de la Juventud.
