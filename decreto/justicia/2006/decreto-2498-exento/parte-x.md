@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio Evangélico Cristiano Apostólico Profecía Final", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de agosto, 3 de noviembre de 2005, 10 de marzo y 12 de mayo de 2006, todas otorgadas en la Notaría Pública de Copiapó, de don Hernán Cañas Valdés.
