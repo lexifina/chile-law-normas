@@ -88,8 +88,7 @@ de exposición
 establecidos en el punto
 6 de esta resolución.
 Garbanzo
-(Cicer
-arietinum) Países libres de T. Fumigados contra insectos
+(Cicer arietinum) Países libres de T. Fumigados contra insectos
 de la Familia
 granarium Bruchidae con producto,
 dosis y tiempo
@@ -214,8 +213,8 @@ da y encontrada libre de
 Tilletia indica (Karnal
 Bunt).
 México En el Certificado
-Fitosanitario oficial
-se deberá indicar la
+Fitosanitario oficial AGRICULTURA
+se deberá indicar la Nº 1
 siguiente Declaración
 Adicional: "La partida
 proviene del Valle de
@@ -223,11 +222,13 @@ Mexicali - México, área
 libre de Carbón Parcial
 del trigo (Tilletia indica
 Mitra.)
-4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor (Syzygium aromaticum), hojas prensadas de tabaco (Nicotiana tabacum), fibras prensada de algodón (Gossypium spp) y vainilla (Vanilla planifolia).
+4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor
+(Syzygium aromaticum), hojas prensadas de tabaco
+(Nicotiana tabacum), fibras prensada de algodón
+(Gossypium spp) y vainilla (Vanilla planifolia).
 5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
 6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
-6.1 Para Trogoderma granarium (Coleoptera: Dermestidae)
-Producto: Bromuro de Metilo (presión atmosférica normal)
+6.1 Para Trogoderma granarium (Coleoptera: Dermestidae) Producto: Bromuro de Metilo (presión atmosférica normal)
 Dosis Tiempo de Temperatura del
 Exposición Producto
 (gr/m3) (horas) (°C)
