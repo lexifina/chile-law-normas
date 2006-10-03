@@ -1,0 +1,1 @@
+Artículo 28º: Previo a la Recepción Final de los edificios de departamentos en altura, el propietario deberá entregar los bandejones existentes frente a la propiedad, sembrados con césped, y con jardines, excepto cuando se trate de Viviendas Sociales.
