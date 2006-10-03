@@ -1,0 +1,1 @@
+Artículo 18º: Al inicio de obras en las que se contemple la instalación de grúas, el propietario deberá informar por escrito a los vecinos colindantes las condiciones de seguridad que se adoptarán para su uso, sobre la calificación del operador, y los seguros contratados.
