@@ -1,0 +1,1 @@
+Artículo 15º: Con el objeto de garantizar la seguridad de transeúntes y/o vehículos, y sin perjuicio de lo señalado en el artículo anterior, la Dirección de Obras, de acuerdo a la naturaleza de la obra, podrá exigir instalaciones adicionales en los deslindes.
