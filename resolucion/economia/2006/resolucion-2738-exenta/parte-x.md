@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.738, de 25 de septiembre de 2006, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº205106021 presentada por OSCAR EMILIO VERA DIAZ, para instalar y operar un centro de cultivo ubicado en Bahía Quellón, al sureste de Punta Queupué, Isla Coldita, X Región.
