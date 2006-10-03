@@ -1,0 +1,1 @@
+Artículo 24º: El criterio de calificación del ruido en relación de la comunidad será el de la Norma Chilena Oficial N.Ch. 1619 declarada oficial de la República de Chile, por decreto supremo Nº 253 del 10 de agosto de 1970 del Ministerio de Salud Pública.
