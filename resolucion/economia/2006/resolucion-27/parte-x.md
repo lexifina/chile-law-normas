@@ -1,0 +1,7 @@
+1º.- Otórgase a la Empresa Eléctrica Pilmaiquén S.A. concesión provisional para realizar los estudios tendientes a evaluar la construcción de la Central Hidroeléctrica Maihue, de 48 MW de potencia, que se ubicará en la Comuna de Puyehue, X Región, en el río Pilmaiquén, a unos 28 km aguas abajo de la Central Pilmaiquén.
+Las obras se encuentran descritas en el plano NCRP-2, denominado "Central Maihue, Planta General de las Obras", de Hidrelec Proyectos de Ingeniería Ltda.
+2º.- La presente concesión provisional se otorga en conformidad con el D.F.L. Nº 1, de 1982, del Ministerio de Minería, y queda sometida a todas las disposiciones legales y reglamentarias vigentes o que se dicten en el futuro sobre la materia.
+3º.- El plazo de la concesión provisional será de dos años a contar de la fecha de reducción a escritura pública de la presente resolución.
+4º.- Durante el período de la concesión provisional los trabajos relacionados con los estudios básicamente consistirán en sondajes con toma de muestras del subsuelo, pruebas de permeabilidad del subsuelo, capacidad de soporte del suelo y adicionalmente se ejecutarán trabajos de topografía del área.
+El plazo para los referidos trabajos será de 24 meses a partir de la fecha de reducción a escritura pública de la presente resolución.
+5º.- La presente resolución deberá ser reducida a escritura pública, por el interesado, antes de treinta días contados desde su publicación en el Diario Oficial.
