@@ -1,0 +1,2 @@
+Artículo 30º: Las infracciones a las disposiciones de la presente Ordenanza serán denunciadas al Juzgado de Policía Local, y sancionadas con multas de una a cinco Unidades Tributarias Mensuales vigentes al momento de cometerse la infracción.
+Sin perjuicio de lo anterior, y en caso de permisos para ocupación de veredas y calzadas, cuando se produzcan daños a los árboles ubicados en ellas, o al mobiliario urbano, se hará efectiva la garantía a que se refiere el artículo 11 inciso 2º.

@@ -1,0 +1,1 @@
+Artículo 3º: La construcción, reconstrucción, reparación, alteración, ampliación, obras menores y demolición de edificios, obras de urbanización, excavaciones e instalaciones de faenas requerirán permiso de la Dirección de Obras Municipales a petición del propietario.

@@ -1,0 +1,1 @@
+Artículo 7º: No se podrá, bajo ninguna circunstancia, impedir el tránsito peatonal por las veredas del predio donde se ejecutan las obras, debiéndose adoptar todas las medidas que fueren necesarias, de modo que las personas no se vean obligadas a transitar por la calzada.
