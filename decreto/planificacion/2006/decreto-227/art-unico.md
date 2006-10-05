@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia al Consejo Directivo de la Comisión Nacional de Iniciativas Científicas para el Milenio, por parte del Consejero don Eric Goles Chacc, a contar de la fecha indicada en su carta renuncia.
