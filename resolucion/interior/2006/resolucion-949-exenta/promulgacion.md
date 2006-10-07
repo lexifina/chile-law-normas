@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Por orden de la Presidenta de la República, Jaime Bertín Valenzuela, Intendente Regional X Región Los Lagos.- Braulio Sanhueza Burgos, Secretario Abogado, Intendencia Regional.
