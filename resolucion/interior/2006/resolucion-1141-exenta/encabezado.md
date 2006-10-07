@@ -1,0 +1,3 @@
+AUTORIZA A CORPORACION ASOCIACION CHILENA PRONACIONES UNIDAS PARA EFECTUAR COLECTA PUBLICA
+Núm. 1.141 exenta.- Santiago, 14 de junio de 2006.- Vistos: Lo solicitado por la entidad denominada Corporación Asociación Chilena Pronaciones Unidas, mediante presentación de mayo 2006; lo dispuesto en el D.S. Nº955, de 1974, de Interior, y sus modificaciones; la ley Nº19.880 sobre Nuevo Procedimiento Administrativo; Art. 2º de la ley Nº19.175; DFL. Nº29, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo, y resolución Nº520/96 de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
