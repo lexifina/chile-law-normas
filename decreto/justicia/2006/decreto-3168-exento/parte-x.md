@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Iglesia Pentecostal Renacer en el Señor", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 6 de septiembre de 2005 y 7 de agosto de 2006, otorgadas ante los Notarios Públicos de Santiago, doña Claudia Marcela Gómez Lucares la primera, y don Eduardo Javier Diez Morello, la última.
