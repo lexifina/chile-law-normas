@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco de Cooperación sobre Cooperación en el Campo de las Actividades Espaciales entre el Gobierno de la República de Chile y el Gobierno de la República del Ecuador, suscrito en Quito el 1 de diciembre de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
