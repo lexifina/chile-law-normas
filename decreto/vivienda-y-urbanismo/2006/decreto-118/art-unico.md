@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el artículo 2º transitorio del D.S. Nº 46, (V. y U.), de 2005, modificado por el artículo 2º del D.S. Nº 206, (V. y U.), de 2005, en el sentido de reemplazar la expresión "hasta el 30 de junio de 2006,", por la locución "hasta el 31 de diciembre de 2006,".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
