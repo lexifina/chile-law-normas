@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 999 EXENTA, DE 2006
+Núm. 2.756 exenta.- Valparaíso, 4 de octubre de 2006.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca mediante Memorandum Técnico (R.Pesq.) Nº 86/2006, de fecha 26 de septiembre de 2006; lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 19 de la ley Nº 19.713; el D.S. Nº 308 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento de Observadores Científicos designados de conformidad con la ley Nº 19.713; la resolución exenta Nº 999 de 2006, de esta Subsecretaría de Pesca,
+Resuelvo:
