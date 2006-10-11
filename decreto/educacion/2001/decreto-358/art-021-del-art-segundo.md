@@ -1,0 +1,1 @@
+Artículo 21º.- El alumno o alumna beneficiaria de una pasantía en el extranjero deberá caucionar el cumplimiento de las obligaciones contraídas mediante la suscripción de un pagaré a favor del Fisco de Chile - Ministerio de Educación, ante Notario, por el monto que le hubiere sido asignado por el Ministerio de Educación para su pasantía.

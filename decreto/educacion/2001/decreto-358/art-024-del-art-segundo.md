@@ -1,0 +1,1 @@
+Artículo 24º.- Un decreto del Ministerio de Educación indicará la nómina definitiva de los beneficiarios de cada una de las becas que se concedan en virtud de la reglamentación contenida en el presente decreto, el monto de cada beneficio y la Institución de Educación Superior en que el alumno se encuentre matriculado.
