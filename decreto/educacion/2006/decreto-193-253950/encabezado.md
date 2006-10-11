@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 358 DE 2001, QUE FIJA EN SU ARTICULO SEGUNDO EL TEXTO REFUNDIDO DEL DECRETO Nº 757, DE 1998
+Núm. 193.- Santiago, 9 de junio de 2006.-
+Considerando:
+Que, el Programa del Supremo Gobierno 2006 - 2010, considera a la educación como base de las oportunidades de integración social, y contempla el fortalecimiento de las carreras pedagógicas, dando especial énfasis en que los estudiantes y profesionales del país dominen un idioma extranjero, especialmente el inglés, tiene contemplado desde la enseñanza básica hasta la superior, entregar las herramientas y recursos necesarios para ello.
+Que, el Ministerio de Educación, es la Secretaría de Estado encargada de dictar las políticas educacionales por lo que ha estimado pertinente modificar el artículo segundo del decreto supremo Nº 358, de 2001 que fijó el texto refundido del Decreto Supremo Nº 757, de 1998 que aprueba criterios y procedimientos para la asignación de Becas para estudiantes destacados de pedagogía, en los términos que señala, y
+Visto: Lo dispuesto en los artículos 1°, 2° y 4° la Ley Nº 18.956, que reestructura el Ministerio de Educación; la Ley Nº 20.083 de Presupuestos del Sector Público para el año 2006; decreto supremo de Educación Nº 358, de 2001, que modifica decreto supremo de Educación Nº 757, de 1998, modificado por decretos Nºs 635, de 1999 y 747, de 2000; y la resolución Nº 520 de 1996 de la Contraloría General de la República y sus modificaciones.
+Decreto:
