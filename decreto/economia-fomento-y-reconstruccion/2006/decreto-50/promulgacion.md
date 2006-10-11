@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Jorge Rodríguez Grossi, Ministro de Economía y Energía.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.
