@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Cooperación Financiera entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania, suscrito en Santiago el 4 de julio de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
