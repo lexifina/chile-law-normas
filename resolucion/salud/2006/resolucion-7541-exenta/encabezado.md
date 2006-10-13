@@ -1,0 +1,5 @@
+ADVERTENCIAS EN FOLLETOS DE INFORMACION AL PROFESIONAL Y AL PACIENTE EN PRODUCTOS FARMACEUTICOS QUE CONTIENEN CLOZAPINA, QUETIAPINA O ZIPRASIDONA
+Núm. 7.541 exenta.- Santiago, 29 de septiembre de 2006.- Visto: estos antecedentes: Las advertencias publicadas por la FDA (Food and Drug Administration de los Estados Unidos de Norteamérica), notificando reacciones adversas provocadas por los principios activos clozapina, quetiapina o ziprasidona; el acuerdo de la Tercera Sesión del Grupo de Trabajo para la Evaluación de Productos Farmacéuticos Nuevos, de fecha 17 de mayo de 2006;
+Considerando: La necesidad de que los profesionales de la salud y los usuarios de tales fármacos, o sus familiares, tengan conocimiento acerca de ciertos riesgos asociados al uso de productos farmacéuticos que contienen los principios activos señalados; y
+Teniendo presente: Lo dispuesto en los arts. 94º y 102º del Código Sanitario, 2º y 15º letra a) del DS Nº 1.876/95 y los arts. 37º letra b) y 39º letra b) del decreto ley Nº 2.763, de 1979, dicto la siguiente:
+Resolución:
