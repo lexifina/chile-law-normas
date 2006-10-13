@@ -70,7 +70,8 @@ de agosto de 2006;
 - 3 toneladas a ser capturadas en el periodo
 comprendido entre el 1º septiembre y el 31 de
 diciembre de 2006.
-h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 21.167 toneladas anuales, las que se fraccionarán de la siguiente manera:
+h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8:
+21.167 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 15.328 toneladas a ser capturadas en el
 periodo comprendido entre la fecha de entrada
 en vigencia del Régimen establecido mediante
@@ -110,16 +111,16 @@ de agosto de 2006;
 - 2.120 toneladas a ser capturadas en el periodo
 comprendido entre el 1º septiembre y el 31 de
 diciembre de 2006.
-l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical Único 08.06.023: 14 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 0 toneladas a ser capturadas en el periodo
+l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical único 08.06.023: 64 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 48 toneladas a ser capturadas en el periodo
 comprendido entre la fecha de entrada en
-vigencia del Régimen establecido mediante
-Decreto Exento N° 290 de 2006, del Ministerio
-de Economía, Fomento y Reconstrucción, y el 31
-de agosto de 2006;
-- 14 toneladas a ser capturadas en el periodo
-comprendido entre el 1º septiembre y el 31 de
-diciembre de 2006.
+vigencia del régimen establecido mediante
+decreto exento Nº 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 16 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de septiembre y el 31
+de diciembre de 2006.
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical Único 08.06.024: 1 tonelada anuales, las que se fraccionarán de la siguiente manera:
 - 0 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 1 tonelada a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
