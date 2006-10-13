@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional y Social Alquimia", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 3 de febrero de 2006, otorgada en la Notaría Pública de Concepción de don José Gerardo Bambach Echazarreta.
