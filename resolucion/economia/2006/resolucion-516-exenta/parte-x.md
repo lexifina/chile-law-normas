@@ -1,10 +1,24 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Strangomera bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2006, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 124 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 95 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 29 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+- 95 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el 31
+de agosto de 2006;
+- 29 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
 b) Asociación Gremial de Pequeños Armadores, Pescadores y Tripulantes "ITALMAR A.G.", Registro de Asociaciones Gremiales 392-8: 7.015 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 5.205 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
-- 1.810 toneladas a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
+- 5.205 toneladas a ser capturadas en el periodo
+comprendido entre la fecha de entrada en
+vigencia del Régimen establecido mediante
+Decreto Exento N° 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 1.810 toneladas a ser capturadas en el periodo
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
 c) Asociación Gremial de de Armadores Artesanales - ARMAR A.G., Registro de Asociaciones Gremiales 384-8: 2.041 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 1.482 toneladas a ser capturadas en el periodo
 comprendido entre la fecha de entrada en
@@ -95,16 +109,16 @@ de agosto de 2006;
 - 2.120 toneladas a ser capturadas en el periodo
 comprendido entre el 1º septiembre y el 31 de
 diciembre de 2006.
-l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical Único 08.06.023: 14 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 0 toneladas a ser capturadas en el periodo
+l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta Cocholgue, Registro Sindical único 08.06.023: 64 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 48 toneladas a ser capturadas en el periodo
 comprendido entre la fecha de entrada en
-vigencia del Régimen establecido mediante
-Decreto Exento N° 290 de 2006, del Ministerio
-de Economía, Fomento y Reconstrucción, y el 31
-de agosto de 2006;
-- 14 toneladas a ser capturadas en el periodo
-comprendido entre el 1º septiembre y el 31 de
-diciembre de 2006.
+vigencia del régimen establecido mediante
+decreto exento Nº 290 de 2006, del Ministerio
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 16 toneladas a ser capturadas en el periodo
+comprendido entre el 1º de septiembre y el 31
+de diciembre de 2006.
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical Único 08.06.024: 1 tonelada anuales, las que se fraccionarán de la siguiente manera:
 - 0 toneladas a ser capturadas en el periodo comprendido entre la fecha de entrada en vigencia del Régimen establecido mediante Decreto Exento N° 290 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, y el 31 de agosto de 2006;
 - 1 tonelada a ser capturadas en el periodo comprendido entre el 1º septiembre y el 31 de diciembre de 2006.
