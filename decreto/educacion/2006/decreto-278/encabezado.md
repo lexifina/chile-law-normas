@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DE LOS FONDOS DEL PROGRAMA REGIONAL DE INVESTIGACION CIENTIFICA Y TECNOLOGICA DEL GOBIERNO DE CHILE PARA EL AÑO 2006
+Núm. 278.- Santiago, 25 de agosto de 2006.- Vistos: El artículo 35 de la Constitución Política de la República de Chile; artículo 6° de la Ley N° 16.746; decreto supremo de Educación N° 491 de 1971; la Partida 09.08.01, Subtitulo 24 ítem 03 Asignación 166, Glosa 08, de la Ley Nº 20.083 de Presupuestos del Sector Público año 2006 y la resolución N° 520 de 1996 de Contraloría General de la República, y
+Considerando:
+La existencia de los Programas Regionales de Investigación Científica y Tecnológica, en adelante Programas Regionales, que tienen como objetivo fundamental corregir las desigualdades existentes en el nivel de desarrollo científico y tecnológico regional y expandir y descentralizar, desde una perspectiva geográfica e institucional, la distribución de los recursos humanos, financieros y materiales para la Investigación y Desarrollo; La asignación de recursos a las distintas líneas de acción que desarrollará el Programa Regional durante el año 2006;
+Decreto:
+Apruébese el siguiente Reglamento de Operación de los Fondos del Programa Regional de la Comisión Nacional de Investigación Científica y Tecnológica, conforme lo señalado por la Ley N° 20.083 de Presupuestos del Sector Público.
