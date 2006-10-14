@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Moebius Chile, La Sonrisa del Alma", con domicilio en la provincia de Cachapoal, Sexta Región de Rancagua.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de diciembre de 2004 y 28 de abril de 2006, otorgadas ante los Notarios Públicos de Rancagua, don Jaime Bernales Valenzuela, la primera, y de Santiago, don Alberto Mozó Aguilar, la segunda.
