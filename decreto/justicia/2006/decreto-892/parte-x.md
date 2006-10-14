@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 472, de 28 de abril de 2005, en el sentido de dejar establecido que don Carlos Alberto Correa Cruzat (RUN Nº 8.719.332-2), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
