@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo en Educación, en Ejercicio, Nutrición y Salud", que podrá usar también el nombre "O.N.G. Educarsalud", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 14.475-06, con fecha 23 de junio de 2006, ante el Notario Público de Santiago don Osvaldo Pereira González.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
