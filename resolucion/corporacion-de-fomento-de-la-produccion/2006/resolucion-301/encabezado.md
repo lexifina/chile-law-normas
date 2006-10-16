@@ -1,0 +1,13 @@
+DEJA SIN EFECTO RESOLUCION (A) N°193, DE 2006, Y FIJA TEXTO REFUNDIDO DEL REGLAMENTO DEL COMITE DENOMINADO "AGENCIA REGIONAL DE INNOVACION Y DESARROLLO PRODUCTIVO DE LA REGION DEL BIO BIO"
+Santiago, 8 de septiembre de 2006.- Hoy se resolvió lo que sigue:
+Núm. 301.- Visto:
+1. El Acuerdo de Consejo N° 2.118, de 2000, que crea el Comité Fondo de Innovación Tecnológica de la Región del Bío Bío, cuyo Reglamento fue aprobado por Resolución (A) N° 30, de 2001.
+2. El Acuerdo de Consejo N° 2.391, de 2006, que modifica el Acuerdo de Consejo N° 2.118, de 2000, y crea el Comité denominado "Agencia Regional de Desarrollo Productivo de la Región del Bío Bío", cuyo Reglamento fue aprobado por Resolución (A) N° 193, de 2006.
+3. Que mediante Acuerdo de Consejo N° 2.402, de 2006, se introdujo una serie de modificaciones al Acuerdo de Consejo N° 2.391, del mismo año, con el objeto de:
+a) Cambiar la denominación del Comité a fin de explicitar las dos funciones más relevantes que desarrollará y, al mismo tiempo, destacar la continuidad funcional entre la Agencia Regional y el Comité Innova Bío Bío que la precede;
+b) Modificar la integración del Consejo Estratégico del Comité, con miras a potenciar la participación de los representantes de la comunidad regional, es decir, de los consejeros regionales, y aumentar el número de representantes del sector privado, por tratarse de una región que cuenta con una fuerte presencia empresarial en diversos rubros o áreas productivas;
+c) Incorporar, dentro de las funciones que desempeñará el Comité, una que tienda a mejorar los niveles de coordinación entre las instituciones que desarrollan una labor de fomento productivo con aquellas que promueven el desarrollo científico y tecnológico, por tratarse de una región que cuenta con prestigiosas universidades, institutos tecnológicos y centros de investigación, que cumplen un rol relevante en la estructura productiva y económica de la misma; y
+d) Ajustar las restantes cláusulas al nuevo diseño que se adopta.
+4. Que para facilitar la comprensión de las disposiciones que regularán en definitiva el funcionamiento del Comité, el Consejo dispuso que al llevar a efecto el Acuerdo N° 2.402, de 2006, el Vicepresidente Ejecutivo deberá fijar el texto refundido de su Reglamento, aprobado por Resolución (A) N°193, de 2006.
+5. Las facultades que me confieren la Ley N° 6.640, el D.F.L. N° 211, de 1960, y el Reglamento General de la Corporación; lo dispuesto por el Acuerdo de Consejo N°7.178, de 1965; y lo establecido en la Resolución N° 55, de 1992, de la Contraloría General de la República, cuyo texto refundido, coordinado y sistematizado fue fijado mediante Resolución N° 520, de 1996, y sus modificaciones posteriores, todas emanadas del mismo organismo.
+Resuelvo:
