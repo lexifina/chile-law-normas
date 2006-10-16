@@ -1,61 +1,59 @@
 1) Renuévase la garantía del Estado a los créditos externos o internos que con motivo de la reestructuración de sus deudas actuales contrate la "Empresa de Transporte de Pasajeros Metro S.A.", hasta por la suma total de US$100.000.000.- (cien millones de dólares de los Estados Unidos de América), o su equivalente en otras monedas, más los reajustes, primas de seguro, intereses y comisiones que correspondan, cantidad que será destinada a financiar parcialmente la adquisición de material rodante, suministros y otros gastos asociados a la ejecución del Proyecto Nuevas Líneas de Metro S.A.
-La presente renovación de garantía se otorga de acuerdo a la autorización concedida a la "Empresa de Transporte de Pasajeros Metro S.A.", mediante decreto exento conjunto Nº 924 de 2005, de los Ministerios de Hacienda y de Economía, Fomento y Reconstrucción, según lo establecido en el artículo 11º de la ley Nº 18.196, en el artículo 15º de la ley Nº 18.382, en el artículo 44 del D.L. Nº 1.263, de 1975, como también en virtud de la autorización para renovar las garantías del Estado otorgadas a las deudas actuales de la "Empresa de Transporte de Pasajeros Metro S.A." que fueron objeto de renegociación o reestructuración, con o sin cambio de acreedor, según lo establecido en la ley Nº 19.986, de Presupuestos del Sector Público año 2005.
-2) Las condiciones financieras de los créditos serán las siguientes:
-a) Monto : Hasta US$100.000.000 (cien millones
-de dólares de los Estados Unidos de
-Norteamérica).
-Se podrá estructurar un tramo de
-estos créditos en moneda local
-(Unidades de Fomento).
-b) Plazo de
-Amortización : No menos de 10 años, a partir de la
-fecha de punto de partida de los
-reembolsos.
-c) Período de
-Gracia : No menos de 3 años, después de la
-fecha de entrada en vigencia o firma
-de los contratos.
-d) Amortización : En cuotas semestrales, consecutivas
+La presente renovación de garantía se otorga de acuerdo a la autorización concedida a la "Empresa de Transporte de Pasajeros Metro S.A.", mediante decreto exento conjunto Nº 571 de 2006, de los Ministerios de Hacienda y de Economía, Fomento y Reconstrucción, según lo establecido en el artículo 11º de la ley Nº 18.196, en el artículo 15º de la ley Nº 18.382, en el artículo 44 del D.L. Nº 1.263, de 1975, como también en virtud de la autorización para renovar las garantías del Estado otorgadas a las deudas actuales de la "Empresa de Transporte de Pasajeros Metro S.A." que fueron objeto de renegociación o reestructuración, con o sin cambio de acreedor, según lo establecido en la ley Nº 19.986, de Presupuestos del Sector Público año 2005.
+2) Las condiciones financieras del crédito serán las siguientes: a) Tipo de
+Operación : Crédito Financiero
+b) Monto : Hasta UF 9.200.000 (Nueve millones
+doscientas mil unidades de fomento)
+o su equivalente en otras monedas.
+c) Plazo de
+Amortización : No menos de 7 años y 6 meses, a
+partir de la fecha de punto de
+partida de los reembolsos.
+d) Período de
+Gracia : No menos de 4 años y 6 meses,
+después de la fecha de entrada en
+vigencia del contrato o firma del
+contrato.
+e) Amortización : En cuotas semestrales, consecutivas
 y aproximadamente iguales.
-e) Tasa de
-Interés : Tramo de crédito en US$: Tasa
-Variable, determinada al momento de
-cada utilización, indexada sobre
-Libor USD a 6 meses más un spread de
-hasta 0,95% al año.
-Tramo de crédito en moneda local
-(UF): tasa variable, determinada al
+f) Tasa de
+Interés : Tasa variable, determinada al
 momento de cada utilización,
-indexada sobre TAB, más un spread de
-hasta 0,95% al año.
-f) Comisión de
-Compromiso : Hasta un 0,30% anual pagadera
+indexada sobre TAB, más un spread
+determinado por la relación entre el
+monto garantizado y el monto
+utilizado del crédito:
+Relación >= 100%: Spread de hasta 0,48% al año.
+Relación < 100% y >= 75%: Spread de hasta 0,58% al año.
+Relación < 75% y >= 50%: Spread de hasta 0,68% al año.
+Relación < 50%: Spread de hasta 0,78% al año."
+g) Comisión de
+Compromiso : Hasta un 0,25% anual pagadera
 semestralmente sobre el importe del
 crédito no utilizado al inicio de
 cada semestre.
-g) Comisión de
+h) Comisión de
 Gestión : Hasta un 0,30% FLAT sobre el importe
 del principal del crédito pagadera a
 la firma del respectivo contrato.
-h) Structuring
-fee : Hasta un 0,45% FLAT sobre el importe
+i) Comisión de
+Estructuración: Hasta un 0,10% FLAT sobre el importe
 del principal del crédito pagadera a
 la firma del respectivo contrato.
-i) Comisión de
-Agente : Tramo Crédito US$: Hasta US$ 30.000
-al año.
-Tramo Crédito UF: Hasta US$ 20.000
-al año.
-j) Otros
-Gastos : Asimismo, podrán convenirse otras
+j) Comisión de
+Agente : Hasta US$20.000 anual.
+k) Otros Gastos : Asimismo, podrán convenirse otras
 obligaciones pecuniarias usuales
 para este tipo de operaciones en los
 mercados financieros internacionales
 y local, incluidos intereses penales
 y otros, así como el pago de gastos
 que se irroguen.
-k) Garantizador : República de Chile.
-l) Prepago : Sí
+l) Garantizador : República de Chile, hasta por la
+suma de MMUS$100 (cien millones de
+dólares de Estados Unidos de
+América).
+m) Prepago : Sí.
 3) Autorízase al Tesorero General de la República para que otorgue la garantía estatal a la presente contratación de créditos, conforme a lo establecido en el artículo 45 del D.L. Nº 1.263 de 1975, artículos 1º y 2º de la ley Nº 19.847 y la Glosa 05 de la Partida 12; Capítulo 02; Programa 11 de la Ley de Presupuestos para el 2005, Nº 19.986.
 4) Los documentos de deuda pública que se emitan conforme a la presente autorización deberán, además, ser refrendados por el Contralor General de la República, según lo dispuesto en el artículo 46 del D.L. Nº 1.263 de 1975.
 5) La "Empresa de Transporte de Pasajeros Metro S.A." deberá pagar al Fisco de Chile, por concepto de comisión de garantía estatal, la suma en moneda nacional que resulte de la aplicación de hasta un 0,1% sobre el monto de capital garantizado en moneda extranjera conforme a este decreto, pagadero a seis meses después de la firma del respectivo contrato o contratos y hasta un 0,1% anual, pagadero semestralmente en la misma fecha de pago de intereses del crédito con el grupo de bancos internacionales sobre la deuda insoluta correspondiente a dicho capital.
