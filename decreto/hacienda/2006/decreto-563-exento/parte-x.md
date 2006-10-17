@@ -1,0 +1,1 @@
+1.- Modifícase el decreto exento de Hacienda Nº169, de 7 de marzo de 2006, en el sentido de establecer que las fechas de funcionamiento de la Feria Internacional "Pro Tiempolibre 2006" X Feria Outdoors y Alternativas para el Tiempo Libre a que se refiere dicho decreto, serán desde el 9 al 12 de noviembre de 2006, y no aquellas fechas que se indican en el aludido decreto.
