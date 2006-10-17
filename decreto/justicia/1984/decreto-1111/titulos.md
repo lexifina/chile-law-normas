@@ -7,3 +7,4 @@ TITULO VI De la denegación, rectificación y modificación de las inscripciones
 TITULO VII De la alteración de características de un vehículo.
 TITULO FINAL De la vigencia del reglamento
 TITULO VIII De la información relativa a vehículos inscritos
+TITULO IX De la anotación de la denuncia por sustracción de un vehículo
