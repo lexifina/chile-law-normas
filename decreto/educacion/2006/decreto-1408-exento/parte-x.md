@@ -1,0 +1,3 @@
+1.- Se suspende a doña Amalia Mireya Madariaga Vallejos, RUT número 4.520.819-2, por el período de un año para actuar ante el Ministerio de Educación como representante legal de personas jurídicas sostenedoras de establecimientos educacionales.
+2.- La Jefa del Departamento Provincial de Educación Santiago Centro o quien ésta designe se encargará de notificar a doña Amalia Mireya Madariaga Vallejos el presente decreto, de acuerdo con el procedimiento establecido en el artículo 46 de la ley N° 19.880, debiendo dejarse constancia de haberse practicado dicha notificación.
+3.- La medida de suspensión antes señalada se llevará a efecto a contar de la fecha de publicación del presente decreto en el Diario Oficial.
