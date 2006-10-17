@@ -1,0 +1,2 @@
+Artículo único.- Introdúcese en el artículo 87 del decreto supremo Nº 537, de 5 de diciembre de 2001, del Ministerio de Relaciones Exteriores, que aprueba el Reglamento de Ceremonial Público y Protocolo, la siguiente modificación:
+En la letra A intercálense entre las palabras "b) Director del Servicio Nacional de la Mujer" y "Decano del Cuerpo Diplomático" las expresiones "c) Presidente del Consejo Nacional de la Cultura y las Artes".
