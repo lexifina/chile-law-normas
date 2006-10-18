@@ -1,0 +1,3 @@
+NOMBRA A DON JUAN LUIS IGLESIAS DIAZ COMO RECTOR DE LA UNIVERSIDAD DE ATACAMA
+Núm. 276.- Santiago, 22 de agosto de 2006.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política del Estado; D.F.L. Nº 151, de 1981, de Educación; Ley Nº 19.305; decreto supremo de Educación Nº 205 de 2002; oficio Ord. Nº 371, de 10 de agosto de 2006, de Presidente de la Junta Directiva de la Universidad de Atacama comunicando a la Sra. Presidenta de la República el resultado de la elección de Rector; decreto exento Nº 166 de 16 de junio de 2006 de la Universidad de Atacama; y Acta del Comité Electoral de 21 de julio de 2006 de la misma Universidad,
+Decreto:
