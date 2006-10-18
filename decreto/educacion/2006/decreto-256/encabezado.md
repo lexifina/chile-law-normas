@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS ALBERTO LOYOLA MORALES COMO RECTOR DE LA UNIVERSIDAD DE ANTOFAGASTA
+Núm. 256.- Santiago, 3 de agosto de 2006.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política del Estado; D.F.L. Nº 148, de 1981, de Educación; Ley Nº 19.305; decreto supremo de Educación Nº 182 de 2002; Oficio Nº 01/2006 de 24 de julio de 2006 de Presidente de la Junta Directiva y Secretario General (S) de la Universidad de Antofagasta comunicando a la Sra. Presidenta de la República el resultado de la elección de Rector; oficio TRICEL Nº 026/2006 de 11 de julio de 2006 del Presidente del Tribunal Calificador de Elecciones de la Universidad de Antofagasta y Acta de Votación de 28 de junio de 2006 de la citada Universidad,
+Decreto:
