@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Móvil de Radiocomunicaciones Especializado, señalada en la letra e) de los Vistos otorgada a la empresa Sociedad Ingeniería Emge Limitada, R.U.T. Nº77.585.980-6, con domicilio en calle Agustinas Nº1022, oficina 923, comuna de Santiago, Región Metropolitana, en el sentido que su nuevo titular es la empresa Gallyas S.A., R.U.T.
+Nº88.179.500-0, con domicilio en Avenida El Salvador Nº1318, comuna de Providencia, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
