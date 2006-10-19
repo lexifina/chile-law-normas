@@ -6,8 +6,7 @@ Modalidad : Arriendo o Comodato
 1.B. REQUISITOS DEL LLAMADO:
 1.- Acreditar inscripción Registro Serviu D.S. 62/84, Título VI
 2.- Fotocopia Cédula de Identidad
-3.- Tener fichas CAS vigente con un puntaje no superior a 527 ptos.
-2.- Las soluciones Habitacionales ofertadas son:
+3.- Sólo debe tener ficha CAS vigente. 2.- Las soluciones Habitacionales ofertadas son:
 2.A.- Programa Arriendo o Comodato Vivienda para Adulto Mayor.
 Of. Comunas Ubicación Cant.
 Población Viv. Subsidio U.F.
