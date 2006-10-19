@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Eduardo Klein Koch, Intendente, Región de la Araucanía.- Enrique Cárdenas Inostroza, Asesor Jurídico.
