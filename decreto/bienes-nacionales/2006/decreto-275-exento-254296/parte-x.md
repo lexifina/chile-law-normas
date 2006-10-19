@@ -1,0 +1,8 @@
+1.- Destínase al Ministerio de Bienes Nacionales, para la conservación del patrimonio de biodiversidad contenido en él, el inmueble fiscal signado como lote C, denominado Isla Rupert, ubicado en la comuna de Punta Arenas, Provincia de Magallanes, XII Región de Magallanes y de la Antártica Chilena, inscripción Fiscal en mayor cabida a fojas 221 vta. Nº 810 del Conservador de Bienes Raíces de Magallanes, del año 1906. Plano Nº XII-2-1458 C.R., superficie 46,93 hás.
+Deslindes.
+Norte: Segmento b4-b1, en línea sinuosa a 80 metros de la más Alta Marea, que lo separa de mar chileno, Estrecho de Magallanes-Paso Inglés, en una extensión de 705.75 metros.
+Este: Segmento b1-b2, en línea sinuosa a 80 metros de la más Alta Marea, que lo separa de mar chileno, Estrecho de Magallanes-Paso Inglés, en una extensión de 661.61 metros.
+Sur: Segmento b2-b3, en línea sinuosa a 80 metros de las más Alta Marea, que lo separa de mar chileno, Estrecho de Magallanes-Paso Inglés, en una extensión de 1054.58 metros.
+Oeste: Segmento b3-b4, en línea sinuosa a 80 metros de la más Alta Marea, que lo separa de mar chileno, Estrecho de Magallanes-Paso Inglés, en una extensión de 409.77 metros.
+2.- El Ministerio de Bienes Nacionales destinará el inmueble para sus fines propios, procurando su conservación ambiental y la protección del patrimonio y/o planificación, gestión y manejo sustentable de sus recursos, para lograr su desarrollo sustentable y el de los proyectos de inversión que en él se ejecuten, dentro de las facultades de administración y gestión que le confiere la ley.
+3.- Más aún, esta destinación tendrá como objetivo específico la conservación y protección del hábitat terrestre del Pingüino de Magallanes y Skuas, y sitio de anidación.
