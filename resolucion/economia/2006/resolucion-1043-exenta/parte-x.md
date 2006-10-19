@@ -1,1 +1,0 @@
-Por resolución exenta Nº 1.043, de 10 de abril de 2006, de esta Subsecretaría, modifícase la resolución Nº 3.277, de 2005, de esta Subsecretaría, que fija la nómina de especies hidrobiológicas vivas de importación autorizada, en el sentido de incorporar en ella cada vez que se refiera a "especies hidrobiológicas vivas" o simplemente a "especies" la expresión "no transgénica".
