@@ -1,0 +1,5 @@
+LLAMA A POSTULACION NACIONAL AL TERCER LLAMADO 2006 DEL SISTEMA DE SUBSIDIO HABITACIONAL EN SUS CLASES REGULADAS POR EL TITULO I, SUBSIDIO GENERAL; TITULO II, SUBSIDIO DE INTERES TERRITORIAL; TITULO III, SUBSIDIO DE REHABILITACION PATRIMONIAL. FIJA EL MONTO DE RECURSOS QUE SE DESTINARAN PARA EL SUBSIDIO DIRECTO EN CADA TITULO Y SU FORMA DE DISTRIBUCION
+Santiago, 17 de octubre de 2006.- Hoy se resolvió lo que sigue:
+Núm. 3.790 exenta.- Visto: El D.S. N° 40 (V. y U.), de 2004, que regula el Sistema Subsidio Habitacional; la Resolución Exenta N° 5.073, de fecha 30 diciembre de 2005; la Resolución Exenta N° 843, de fecha 6 de abril de 1995, publicada en el Diario Oficial del 19 de abril de 1995, y sus modificaciones; la Resolución Exenta Nº 1.366, de fecha 12 de junio de 2001, publicada en el Diario Oficial del 28 de junio de 2001, y sus modificaciones.
+Considerando: Que la Región de Los Lagos efectuará un llamado regional Título I del D.S. Nº 40 (V. y U.), de 2004, dirigido a las comunas de La Unión, Ancud y Castro, conforme a documentos que en fotocopia se acompañan; dicto la siguiente:
+Resolución:
