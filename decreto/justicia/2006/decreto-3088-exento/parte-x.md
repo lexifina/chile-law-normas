@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Barrio Andino Alto Macul", que podrá usar también el nombre "O.N.G. Barrio Andino Alto Macul", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de abril de 2005, 24 de marzo y 20 de julio de 2006, otorgadas ante los Notarios Públicos de Santiago, don Luis Poza Maldonado, la primera, doña Lilia Sierra Mejía, suplente del titular don Gonzalo Hurtado Morales, la segunda y don Gonzalo Hurtado Morales, la última.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
