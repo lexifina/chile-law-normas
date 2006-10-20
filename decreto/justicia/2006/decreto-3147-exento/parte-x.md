@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Sueño y Salud", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de marzo y 21 de julio de 2006, otorgadas ante los Notarios Públicos de Santiago, doña Antonieta Mendoza Escalas, la primera, y de don Fernando Alzate Claro, suplente de la titular doña Antonieta Mendoza Escalas, la última.
