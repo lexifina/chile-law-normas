@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo de Puerto Montt", que podrá usar también el nombre "O.N.G. Corporación de Desarrollo de Puerto Montt", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 100, con fecha 15 de mayo de 2006, ante la Notario Público de Puerto Montt, doña Claudia Brahm Bahamonde, suplente del titular don Hernán Tike Carrasco.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
