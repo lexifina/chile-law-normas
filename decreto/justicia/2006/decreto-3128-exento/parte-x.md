@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club de Tennis de La Serena", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo, y personalidad jurídica concedida por decreto supremo de Justicia Nº4.702, de 2 de septiembre de 1952, en los términos que da testimonio el instrumento protocolizado bajo el Nº395, de fecha 28 de octubre de 2005, ante la Notario Público de La Serena, doña Elena Leyton Carvajal.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo Club de Tenis La Serena".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
