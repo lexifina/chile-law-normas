@@ -19,7 +19,8 @@ CAPITULO V De los establecimientos de salud
 TITULO I De los establecimientos de atención primaria de los servicios de salud
 TITULO II De los Centros de Referencia de Salud
 TITULO III De los Centros de Diagnóstico Terapéutico
-TITULO IV De los Hospitales
+TITULO IV De los centros de especialidad
+TITULO V De los Hospitales
 1. NORMAS GENERALES
 2. DE LA DIRECCION
 3. DE LAS FUNCIONES ASISTENCIALES Y ADMINISTRATIVAS
