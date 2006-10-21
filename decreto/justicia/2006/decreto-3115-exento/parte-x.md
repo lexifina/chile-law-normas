@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Sagrado Corazón", la que también podrá actuar con el nombre de "Fundación SCJ", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 12 de mayo de 2006, otorgada ante el Notario Público Interino de La Cisterna, don Luis Alberto Maldonado Concha.
