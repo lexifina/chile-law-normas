@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 140, DE 2004, QUE APRUEBA EL REGLAMENTO ORGANICO DE LOS SERVICIOS DE SALUD
+Núm. 75.- Santiago, 9 de diciembre de 2005.- Visto: El decreto supremo Nº 140, de 24 de septiembre de 2004, del Ministerio de Salud, lo dispuesto en el decreto ley Nº 2.763, del año 1979 y las modificaciones introducidas por la ley 19.937, la ley Nº 18.575 y el artículo 32 número 8 de la Constitución Política de la República, Considerando: La necesidad de incorporar a las disposiciones contenidas en el Reglamento Orgánico de los Servicios de Salud, una nueva categoría de establecimientos de salud a fin de responder adecuadamente a las necesidades de coordinación de las Redes Asistenciales.
+Decreto:
