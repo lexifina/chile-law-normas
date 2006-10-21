@@ -1,0 +1,1 @@
+Tercero.- Procédase en el plazo de 60 días contados desde la fecha de publicación del presente decreto a la redacción de un texto refundido de la Ordenanza Local sobre Derechos Municipales de esta Municipalidad por parte de la Secretaría Municipal.
