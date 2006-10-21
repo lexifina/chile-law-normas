@@ -1,0 +1,3 @@
+PONE TERMINO A ORDEN DE SUBROGANCIA Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA IX REGION
+Núm. 115.- Santiago, 18 de agosto de 2006.- Visto: Reservado Nº 086, del 1 de agosto de 2006, del Intendente de la Regióm de la Araucanía, lo dispuesto en el artículo 81 del decreto con fuerza de ley Nº 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, lo señalado en el Nº I., 22 del artículo 1º del decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24, 32, Nº 8 y Nº 12 y 35 de la Constitución Política de la República de Chile,
+Decreto:
