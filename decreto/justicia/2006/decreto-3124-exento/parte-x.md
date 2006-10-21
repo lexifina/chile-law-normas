@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Elhun", y como nombre de fantasía "Elhun", con domicilio en la provincia de Coquimbo, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 22 de diciembre de 2005 y 22 de agosto de 2006, ambas otorgadas ante la Notario Público de La Serena de doña Elena Leyton Carvajal.
