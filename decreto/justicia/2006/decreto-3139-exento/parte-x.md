@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Formación Integral de la Mujer Casa Malen", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de agosto y 26 de diciembre de 2005 y 4 de agosto de 2006, todas otorgadas en la Notaría Pública de Santiago, de don Osvaldo Pereira González.
