@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organizacion No Gubernamental de Desarrollo San Alberto Hurtado Cruchaga", que podrá usar también el nombre "O.N.G. San Alberto Hurtado", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº34.560-2005, con fecha 31 de octubre de 2005, ante el Notario Público de Santiago, don Félix Jara Cadot.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
