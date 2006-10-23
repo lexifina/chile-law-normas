@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el artículo único del decreto exento Nº 1.032, del Ministerio del Interior de 2003, en lo que dice relación a la autorización para circular en días sábado en la tarde, domingo y festivos del vehículo destinado por el Ministerio Público a la Fiscalía local de Purén, placa patente VU.6136-2.
