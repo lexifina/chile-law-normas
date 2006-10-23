@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo de Conciencia, Cultura y Comunidad Internacional por una Sociedad Universal", que podrá usar también el nombre "O.N.G. La Casa Grande", con domicilio en la provincia del Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4526, con fecha 9 de junio de 2006, ante la Notario Público de Santiago, doña María Gloria Acharán Toledo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
