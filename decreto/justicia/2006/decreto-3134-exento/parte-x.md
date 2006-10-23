@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Estudios del Pensamiento Heterodoxo", que podrá usar también el nombre "O.N.G. CEPHET", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 19, con fecha 5 de junio de 2006, ante el Notario Público Interino de la Séptima Notaría de Santiago, don César Ricardo Sánchez García.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
