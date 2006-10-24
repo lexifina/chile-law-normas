@@ -1,0 +1,7 @@
+REGLAMENTA CURSOS, EXIGENCIAS Y REQUISITOS ESPECIALES QUE DEBERA EXIGIR LA ACADEMIA NACIONAL DE BOMBEROS A SUS POSTULANTES, PARA EL OTORGAMIENTO DEL CERTIFICADO QUE HABILITE A SOLICITAR LICENCIAS DE CONDUCTOR CLASE F
+Núm. 130.- Santiago, 28 de agosto de 2006.- Visto: Lo dispuesto en el artículo 32º número 6º, de la Constitución Política de la República de Chile; la ley Nº 18.059; la ley Nº18.290, de Tránsito y la ley Nº 20.078, que modifica el artículo 12º de la ley Nº 18.290, de Tránsito.
+Considerando:
+1) Que, las tareas de instrucción, educación técnica y valórica para la formación de bomberos es tarea exclusiva de la Academia Nacional de Bomberos, siendo parte de su labor el formar conductores de aquellos vehículos pertenecientes a los Cuerpos de Bomberos.
+2) Que, dicha formación deberá proporcionar a los participantes los conocimientos y destrezas que les permitan bajo supervisión, llevar a cabo en forma eficaz, eficiente y segura las órdenes recibidas antes, durante, y después de las operaciones de control y extinción de incendios o emergencias, relacionadas a la tarea del bombero.
+3) Que, de conformidad con lo previsto en el artículo único de la ley 20.078, citado en Visto, el Ministerio de Transportes y Telecomunicaciones establecerá, mediante Reglamento, los cursos, exigencias y requisitos especiales que deberán exigir la Academia Nacional de Bomberos a sus postulantes, para otorgarles el certificado que los habilite para solicitar la licencia de conductor especial Clase F,
+Decreto:
