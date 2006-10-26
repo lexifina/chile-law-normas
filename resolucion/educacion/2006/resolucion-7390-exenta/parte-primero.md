@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, a contar de la fecha de la presente resolución, como Secretario Abogado del Consejo de Calificación Cinematográfica a don Juan Andrés González Tugas, cédula nacional de identidad Nº 8.861.113-6, abogado, contratado de la Subsecretaria de Educación.
