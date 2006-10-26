@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Padre Nuestro", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de junio y 20 de septiembre de 2006, otorgadas ante los Notarios Públicos de Santiago don Eduardo Avello Concha, la primera, y doña Margarita Moreno Zamorano, suplente del titular don Eduardo Avello Concha, la última.
