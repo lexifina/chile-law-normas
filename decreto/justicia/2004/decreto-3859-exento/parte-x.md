@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Pescadores Artesanales y Armadores "Barranco Amarillo", que podrá usar la sigla "COPABA", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de diciembre de 2003 y 14 de septiembre de 2004, otorgadas en la Notaría Pública de Punta Arenas, de don Horacio Silva Reyes.
