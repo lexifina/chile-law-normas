@@ -1,0 +1,1 @@
+Transcríbase, comuníquese, publíquese íntegramente en el Diario Oficial y archívese en el Conservador de Bienes Raíces de Ovalle.- Hernán Rodríguez Baeza, Secretario Regional Ministerial de Vivienda y Urbanismo Región Coquimbo.
