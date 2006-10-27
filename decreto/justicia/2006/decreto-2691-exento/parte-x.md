@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Oncológica del Sur", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de abril de 2005 y 12 de abril de 2006, ambas otorgadas ante la Notario Público de Santa Juana doña María Isabel González Barrientos.
