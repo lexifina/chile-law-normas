@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que irrogue la presente ley durante el año 2006, se financiará con los recursos contemplados en el presupuesto del Servicio Nacional de Capacitación y Empleo.".
