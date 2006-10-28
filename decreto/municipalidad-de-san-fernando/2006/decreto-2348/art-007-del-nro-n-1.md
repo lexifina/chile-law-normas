@@ -1,0 +1,1 @@
+Artículo 7° : Las solicitudes de subvención para el año deberán ser presentadas en la Secretaría Comunal de Planificación entre el 02 de Enero y el 30 de Noviembre de cada año, excepcionalmente y por motivos de fuerza mayor, el señor Alcalde podrá autorizar a una Institución para ingresar su petición fuera de este plazo.
