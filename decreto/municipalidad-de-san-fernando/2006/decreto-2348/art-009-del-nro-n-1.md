@@ -1,0 +1,1 @@
+Artículo 9° : La Secretaría Comunal de Planificación evaluará las solicitudes de subvención, considerando para ello el cumplimiento de los requisitos legales. Si fuere necesario se podrá pedir a las instituciones información complementaria a la ya presentada.

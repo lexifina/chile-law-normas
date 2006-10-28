@@ -1,0 +1,1 @@
+Artículo 22°: Los gastos que se hagan con cargo a las subvenciones deberán efectuarse a partir de la fecha del decreto de otorgamiento de la subvención y dentro del año calendario correspondiente, por consiguiente no se aceptarán gastos efectuados fuera de dichas fechas.
