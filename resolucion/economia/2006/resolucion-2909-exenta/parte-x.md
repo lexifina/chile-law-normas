@@ -1,2 +1,0 @@
-Por resolución exenta Nº 2.909, de 19 de octubre de 2006, de esta Subsecretaría, autorízase a RENE JORGE PACHECO DIAZ, para iniciar actividades pesqueras de transformación, en orden a instalar y operar una planta ubicada en Las Conchuelas Nº 33, Caleta Chañaral de Aceituno, comuna de Freirina, III Región, donde podrá elaborar en las líneas de proceso de Alga Seca y Picado, los recursos hidrobiológicos indicados en la resolución extractada.
-Déjase sin efecto la resolución Nº 1.136, de 2006, de esta Subsecretaría, en virtud del contenido de la carta renuncia citada en Visto.
