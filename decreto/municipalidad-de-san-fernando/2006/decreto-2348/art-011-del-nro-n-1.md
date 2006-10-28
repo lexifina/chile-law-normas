@@ -1,0 +1,1 @@
+Artículo 11° : Las subvenciones aprobadas se entregarán una vez que haya finalizado el proceso administrativo que debe realizar la Secretaría Comunal de Planificación y la Dirección de Administración y Finanzas.
