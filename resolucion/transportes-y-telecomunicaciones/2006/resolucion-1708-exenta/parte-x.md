@@ -1,0 +1,2 @@
+1º Prohíbese, desde las 06:00 horas del día sábado 28 de octubre de 2006 y hasta el 22 de noviembre del mismo año, la circulación de todo tipo de vehículos motorizados por calle San Martín, entre las calles Balmaceda y Santo Domingo, de la comuna de Santiago.
+2º Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
