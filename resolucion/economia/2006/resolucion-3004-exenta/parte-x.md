@@ -1,0 +1,6 @@
+1º.- Modifícase la Resolución Exenta N° 236 de
+2006, de esta Subsecretaría, que estableció la
+distribución de la fracción artesanal de la pesquería
+artesanal de Anchoveta Engraulis ringens en la IV Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, en el sentido de incorporar el siguiente numeral 5°, nuevo:
+"5°-. Fíjase el día 15 de noviembre de 2006, inclusive, como plazo fatal para que las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción establecido mediante Decreto Exento N° 135 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, comuniquen por escrito a esta Subsecretaría las variaciones o modificaciones que en el número de pescadores o embarcaciones hayan experimentado las mismas.
+Para tales efectos, las organizaciones de pescadores artesanales antes indicadas deberán remitir una carta firmada por la directiva respectiva, acompañando los antecedentes indicados en el inciso 2° del artículo 7° del D.S. N° 296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento del Régimen Artesanal de Extracción establecido en el artículo 48 A de la Ley General de Pesca y Acuicultura".
