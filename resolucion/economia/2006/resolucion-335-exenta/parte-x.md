@@ -105,10 +105,12 @@ Reconstrucción, y el 30 de junio de 2006; y
 comprendido entre el 1º de julio y el 31 de
 diciembre de 2006.
 C) Pesquería artesanal de Jurel
-Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
+Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X
+Región:
 a) Asociación de Armadores Artesanales de la Décima
 Región A.G., Registro de Asociaciones Gremiales 156-
-10: 97,066% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
+10: 97,066% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X
+Región.
 b) Sindicato de Armadores y Tripulantes Cerqueros de
 la Isla de Chiloé, Registro Sindical Único 10.04.214: 0,394% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
 c) Asociación de Armadores Cerqueros de Chiloé A.G.,
@@ -132,7 +134,8 @@ b) Sindicato de Armadores y Tripulantes Cerqueros de la Isla de Chiloé, Registr
 c) Asociación de Armadores Cerqueros de Chiloé A.G., Registro de Asociaciones Gremiales 3532: 217 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 206 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006.
 - 11 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
-d) Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 344 toneladas anuales, las que se fraccionarán de la siguiente manera:
+d) Sindicato de Trabajadores Independientes
+Pescadores Artesanales Caleta San Rafael, Registro Sindical Único 10.01.0573: 344 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 328 toneladas a ser capturadas en el periodo comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006.
 - 16 toneladas a ser capturadas en el periodo comprendido entre el 1º de abril y el 31 de diciembre de 2006.
 e) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización:
@@ -195,3 +198,5 @@ a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 2º 
 b) En el evento que las fracciones señaladas en el numeral 1º de la presente resolución, sean extraídas antes del término del respectivo período autorizado, se deberán suspender las actividades extractivas sobre el recurso respectivo;
 c) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados; y
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo, se descontarán de la fracción autorizada para el periodo siguiente.
+7°-. Fíjase el día 15 de noviembre de 2006, inclusive, como plazo fatal para que las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción establecido mediante Decreto Exento N° 240 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, comuniquen por escrito a esta Subsecretaría las variaciones o modificaciones que en el número de pescadores o embarcaciones hayan experimentado las mismas.
+Para tales efectos, las organizaciones de pescadores artesanales antes indicadas deberán remitir una carta firmada por la directiva respectiva, acompañando los antecedentes indicados en el inciso 2° del artículo 7° del D.S. N° 296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento del Régimen Artesanal de Extracción establecido en el artículo 48 A de la Ley General de Pesca y Acuicultura.
