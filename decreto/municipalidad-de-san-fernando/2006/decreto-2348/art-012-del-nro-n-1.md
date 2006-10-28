@@ -1,0 +1,1 @@
+Artículo 12° : Las subvenciones se pondrán a disposición de las instituciones beneficiadas mediante cheques nominativos y cruzados a nombre de la institución y en casos excepcionales, justificados por el Jefe de la Dirección de Administración y Finanzas, se podrá girar a nombre del representante legal de la institución.
