@@ -1,0 +1,1 @@
+Artículo 21°: Las rendiciones de cuenta deberán detallarse en un formulario especial otorgado por el municipio, al cual se le deberá adjuntar la documentación original que respalde los gastos efectuados, debidamente ordenada. Estas rendiciones deben ser presentadas en la Dirección de Administración y Finanzas de la municipalidad para su revisión.
