@@ -1,0 +1,1 @@
+Artículo 18°: El Convenio a que se refiere el artículo precedente será redactado por el Asesor Jurídico o quien cumpla con la función, y una copia de ellos será archivada en la Secretaría Comunal de Planificación, y otra en la Dirección de Administración y Finanzas.
