@@ -1,0 +1,1 @@
+Artículo 24°: Como documento de respaldo de los gastos sólo se aceptarán boletas o facturas en original debidamente registradas ante el Servicio de Impuestos Internos a través del timbre reglamentario. No se aceptará otro tipo de documentos a los señalados o que presenten alteraciones o remarcaciones, modificaciones o enmendaduras.
