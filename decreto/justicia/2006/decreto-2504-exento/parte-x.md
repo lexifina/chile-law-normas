@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes y Recreación de Coyhaique", con domicilio en la provincia de Coyhaique, Décima Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 5 de diciembre de 2005, otorgada ante el Notario Público de Coyhaique don Luis Osvaldo Barría Alvarado, suplente del Interino don Julio Mario Angulo Matamala.
