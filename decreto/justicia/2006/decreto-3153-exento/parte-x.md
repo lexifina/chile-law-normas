@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Coaniquem Avances Tecnológicos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de julio de 2005 y 14 de junio de 2006, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera, y don Pablo Roberto Poblete Saavedra, suplente del titular don Iván Torrealba Acevedo, la última.
