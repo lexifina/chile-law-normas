@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº1.120, de 13 de julio de 2004, del Ministerio del Interior que autorizó el uso y circulación de la camioneta asignada a esa Gobernación Provincial placa patente Nº VC.9854-K, en los mismos términos del vehículo individualizado en el artículo anterior.
