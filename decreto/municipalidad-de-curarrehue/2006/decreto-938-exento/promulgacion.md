@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y transcríbase el presente decreto y hecho archívese.- Abel Painefilo Barriga, Alcalde Municipalidad de Curarrehue.- Patricia Arismendi Scheel, Secretaria Municipal.- Sandra Manríquez Yáñez, Unidad de Control.-
