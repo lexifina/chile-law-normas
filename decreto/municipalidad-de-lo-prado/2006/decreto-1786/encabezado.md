@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA
+"IMPLEMENTACION MODULOS FERIAS NAVIDEÑAS"
+Núm. 1.786.- Lo Prado, 25 de octubre de 2006.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Implementación Módulos Ferias Navideñas"; el memorando N° 217-06 del Director de Secpla, mediante el cual remite las bases de la licitación del proyecto ya señalado; el memorando N° 330 de la Dirección de Asesoría Jurídica de fecha 25 de octubre de 2006, mediante el cual informa que esa unidad no tiene observaciones que formular en relación a dichas bases; el visto bueno anotado por la Alcaldesa (S) y la orden de dictar decreto de aprobación de bases y llamado a propuesta pública, anotada al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
