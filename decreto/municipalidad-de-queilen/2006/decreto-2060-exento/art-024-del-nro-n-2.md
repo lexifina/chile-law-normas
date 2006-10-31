@@ -1,0 +1,2 @@
+Disposiciones generales
+Artículo 24º: En casos calificados, cuando la ley lo faculte, el Alcalde de la comuna podrá rebajar hasta el 90% de los derechos municipales establecidos en esta ordenanza, a las personas o entidades que realicen acciones de beneficencia, de culto religioso, de promoción de intereses comunitarios, de difusión cultural, artístico o deportivo y, en general la que por sus objetivos propios no persiguen fines de lucro.
