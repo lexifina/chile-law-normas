@@ -1,0 +1,1 @@
+Artículo 17º: Los derechos por uso, arriendo o venta de terrenos o nichos en el Cementerio Municipal, se cobrarán de acuerdo al Reglamento Interno sobre funcionamiento del Cementerio Municipal de Queilen y podrán ser cancelados al contado o en cuotas, previa firma de Convenio de pago, generado por la Dirección de Obras Municipales.
