@@ -1,0 +1,2 @@
+1º Autorízase el funcionamiento del Terminal No Urbano para servicios de Locomoción Colectiva prestado mediante buses tanto rural como interurbana de propiedad del señor Sigisfredo Eduardo Redlich Klenner, RUT 7.713.841-2, ubicado en calle José Joaquín Pérez Nº550 de la ciudad de Quirihue, provincia de Ñuble.
+2º El responsable antes individualizado deberá dar cumplimiento a lo establecido en la Ordenanza para Terminales de Locomoción Colectiva No Urbana de la I. Municipalidad de Quirihue.
