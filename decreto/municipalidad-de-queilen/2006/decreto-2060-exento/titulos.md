@@ -1,0 +1,1 @@
+2.- Apruébase la siguiente "Ordenanza sobre Derechos Municipales, Concesiones y Servicios"; la cual tiene por objeto regular la obtención de concesiones, permisos y/o servicios, solicitados por personas naturales o jurídicas, sean de derecho público o privado: ORDENANZA SOBRE DERECHOS MUNICIPALES, CONCESIONES, PERMISOS Y SERVICIOS
