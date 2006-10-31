@@ -1,0 +1,1 @@
+Por resolución exenta Nº2.981, de 24 de octubre de 2006, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº203101179 presentada por HECTOR RODRIGO CONTRERAS PEREZ y MARGOT DE LOURDES RUIZ MALDONADO, para instalar y operar un centro de cultivo ubicado en estero Reloncaví, sector sur de Farallones Marimeli, X Región.
