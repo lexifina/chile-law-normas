@@ -30,8 +30,8 @@ Gauss S-N Av. San Nicolás 07:30-
 Departamental 10:00
 Guardiamarina S-N San Nicolás Ventura 07:30-
 Riquelme Blanco Viel 10:00
-San Ignacio S-N Av. La Marina Av. Diez de 07:30-
-Julio 10:00
+San Ignacio S-N Av. La Marina Av. Matta 07:30-
+10:00
 EJE SAN LUIS (Punta Tarde)
 San Ignacio N-S Av. Diez de Av. La Marina 17:00-
 Julio 21:00
