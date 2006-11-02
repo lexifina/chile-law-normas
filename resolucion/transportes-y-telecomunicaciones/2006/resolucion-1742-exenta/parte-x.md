@@ -1,0 +1,2 @@
+1º.- Prohíbese, desde las 6:00 horas del día miércoles 1° de noviembre y hasta el 30 de noviembre del mismo año, la circulación de todo tipo de vehículos motorizados por calle Nataniel Cox, entre Av. Libertador Bernardo O'Higgins (Alameda) y calle Copiapó, de la comuna de Santiago.
+2º.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
