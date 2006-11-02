@@ -1,0 +1,1 @@
+Modifícase el numeral 2. del resuelvo de la resolución exenta Nº 257, de 2002, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de sustituir en el cuadro correspondiente al Eje San Luis (punta mañana) correspondiente a calle San Ignacio, la expresión "Av. Diez de Julio" por "Av. Matta".
