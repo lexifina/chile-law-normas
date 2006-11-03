@@ -1,0 +1,2 @@
+1º Apruébanse los respectivos contratos de concesión suscritos entre este Ministerio de Transportes y Telecomunicaciones y aquellos proponentes adjudicados en el proceso de licitación de uso de vías denominado "Licitación de Vías Gran Valparaíso a Servicios Urbanos de Transporte Público Remunerado de Pasajeros prestado con Buses y/o Trolebuses" y sus respectivos anexos.
+2º Los contratos aludidos y sus anexos, que por este acto se aprueban, se entenderá que forman parte integrante de la presente resolución.
