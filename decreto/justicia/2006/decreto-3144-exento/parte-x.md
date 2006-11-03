@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo Cultural, Educacional y Social Ancud", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de noviembre de 2005 y 26 de julio de 2006, ambas otorgadas ante la Notario Público de Ancud doña Martita Wörner Tapia.
