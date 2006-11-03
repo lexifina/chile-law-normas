@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 456, DE 1992
+Núm. 207.- Santiago, 11 de julio de 2005.- Visto: Lo informado por el Consejo de Fomento de la Pesca Artesanal mediante oficio Ord. Nº 220047205 de 2005, C.I. Subpesca Nº5.238 de 2005; lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República; el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley Nº 10.336; la ley Nº 19.886; el DS Nº 456 de 1992, del Ministerio de Economía, Fomento y Reconstrucción, y el DS Nº 250 de 2004, del Ministerio de Hacienda,
+Decreto:
