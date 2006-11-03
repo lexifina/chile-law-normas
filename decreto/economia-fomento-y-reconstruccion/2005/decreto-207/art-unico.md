@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el DS Nº 456 de 1992, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de reemplazar su artículo 16º por el que sigue:
+"Artículo 16º.- La contratación para la ejecución de los proyectos y programas que financie el Fondo, se regirá por las normas establecidas en la ley Nº 19.886 y su Reglamento, fijado por el decreto supremo Nº 250 de 2004, del Ministerio de Hacienda.".
