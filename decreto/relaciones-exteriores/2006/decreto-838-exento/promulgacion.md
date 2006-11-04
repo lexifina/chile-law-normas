@@ -1,0 +1,1 @@
+Regístrese, comuníquese y publíquese.- Por orden de la Presidenta de la República.- Albert Van Klaveren Stork, Ministro de Relaciones Exteriores (S).- Felipe Harboe Bascuñán, Ministro del Interior (S).- Pablo Piñera Echenique, Director General Administrativo.
