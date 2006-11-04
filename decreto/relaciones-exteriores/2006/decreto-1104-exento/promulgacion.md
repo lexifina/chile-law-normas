@@ -1,0 +1,1 @@
+Comuníquese y publíquese.- Por orden de la Presidenta de la República, Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Felipe Harboe Bascuñán, Ministro del Interior (S).- Pablo Piñera Echenique, Director General Administrativo.
