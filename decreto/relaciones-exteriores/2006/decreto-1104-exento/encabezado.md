@@ -1,0 +1,4 @@
+ASIGNA A AUTORIDADES QUE INDICA VEHICULOS QUE SEÑALA
+Núm. 1.104 exento.- Santiago, 27 de julio de 2006.- Visto: Lo dispuesto en los artículos 2º y 3º del decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, artículo 1º Nº 8, y en la resolución Nº 520, de 1996, que fija el texto refundido de la resolución Nº 55, de 1992, y sus modificaciones, de la Contraloría General de la República;
+Considerando: Que por la naturaleza de las funciones propias de esta Secretaría de Estado, en especial aquellas de representación políticas y protocolares que le competen, las cuales no tienen días ni horarios preestablecidos, se hace necesario que las autoridades que más adelante se indican puedan hacer uso privativo de vehículos fiscales, para el desempeño de las labores inherentes a sus cargos,
+Decreto:
