@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación San Esteban", que podrá usar también el nombre de "O.N.G. "San Esteban", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de octubre de 2005 y 17 de julio de 2006, ambas otorgadas ante el Notario Público de Puente Alto, don Eugenio Camus Mesa.
