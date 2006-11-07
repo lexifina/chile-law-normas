@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Estudios Jurídicos y Sociales", que podrá usar también el nombre "O.N.G. CEJUS", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº7.011, con fecha 29 de septiembre de 2005, y la escritura pública de fecha 2 de mayo de 2006, ambos otorgados en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
