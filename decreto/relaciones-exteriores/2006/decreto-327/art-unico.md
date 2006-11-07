@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo Administrativo para la Implementación del Convenio de Seguridad Social entre la República de Chile y la República del Perú, suscrito el 23 de agosto de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
