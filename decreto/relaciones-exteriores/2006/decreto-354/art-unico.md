@@ -1,0 +1,3 @@
+Artículo único: Promúlganse el Acuerdo Estratégico Transpacífico de Asociación Económica y sus Anexos; el Memorándum de Entendimiento sobre Cooperación Laboral y su Anexo 1, y el Acuerdo de Cooperación Ambiental, adoptados entre la República de Chile, Brunei Darussalam, Nueva Zelanda y la República de Singapur, todos suscritos el 18 de julio de 2005, en Wellington;
+cúmplanse y publíquense en el Diario Oficial copia autorizada de los textos del Acuerdo Estratégico Transpacífico de Asociación Económica; el Memorándum de Entendimiento sobre Cooperación Laboral y su Anexo 1, y el Acuerdo de Cooperación Ambiental.
+Los Anexos del Acuerdo Estratégico Transpacífico de Asociación Económica se publicarán en la forma establecida en la Ley 18.158.
