@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE SECRETARIA EJECUTIVA DE LA COMISION BICENTENARIO
+Núm. 1.029.- Santiago, 12 de septiembre de 2006.- Visto: La renuncia voluntaria adjunta, lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile, en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, ampliado por el decreto supremo Nº 150, de 2003, del mismo Ministerio; la resolución Nº 520, de 1996, de la Contraloría General de la República; el D.S. Nº 176, de 16 de octubre de 2000, del Ministerio Secretaría General de la Presidencia, y sus modificaciones posteriores; el D.S. Nº 9, de fecha 11 de enero de 2005, del mismo Ministerio,
+Decreto:
