@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar del 1 de junio de 2006 la renuncia voluntaria presentada por doña Patricia Paola Roa Ramírez, Cédula Nacional de Identidad Nº 10.381.131-7, como Secretaria Ejecutiva de la Comisión Asesora Presidencial para el Bicentenario de la República de Chile, creada por el decreto supremo Nº 176, de 2000, del Ministerio Secretaría General de la Presidencia.
