@@ -1,0 +1,4 @@
+1º Modifícase la resolución exenta Nº 363 de fecha 18 de octubre de 2005, en el sentido que el monto de los recursos a distribuir entre los tres proyectos seleccionados en el Segundo Llamado Extraordinario del año 2005 ascienden a la suma de 16.515,96 Unidades de Fomento.
+2º Establécese que este incremento de subsidio al Primer Llamado Extraordinario del año 2005, suplementará los siguientes proyectos, en las sumas que se indican:
+VER DIARIO OFICIAL DE 10.11.2006, PÁGINA 5.
+3º Rija en todas sus partes, con excepción de aquellas que se modifican por la presente resolución, lo dispuesto en la resolución Nº 363 del 18 de octubre de 2005 de esta Secretaría Regional Ministerial, que aprueba las nóminas de postulantes y proyectos seleccionados del segundo llamado extraordinario del Programa Fondo Concursable para Proyectos Habitacionales Solidarios, para la atención de los damnificados del sismo acaecido el 13 de junio de 2005 en la Región de Tarapacá.
