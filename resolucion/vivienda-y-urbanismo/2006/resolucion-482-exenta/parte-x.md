@@ -1,0 +1,4 @@
+1º Modifícase la resolución exenta Nº 429 de fecha 1 de diciembre de 2005, en el sentido que el monto de los recursos a distribuir entre los seis proyectos seleccionados en el tercer llamado extraordinario del año 2005 ascienden a la suma de 57.747,0962 Unidades de Fomento.
+2º Establécese que este incremento de subsidio al tercer llamado extraordinario del año 2005, suplementará los siguientes proyectos, en las sumas que se indican:
+VER DIARIO OFICIAL DE 10.11.2006, PÁGINA 5.
+3º Rija en todas sus partes, con excepción de aquellas que se modifican por la presente resolución, lo dispuesto en la resolución Nº 429 del 1 de Diciembre de 2005 de esta Secretaría Regional Ministerial, que aprueban las nóminas de postulantes y proyectos seleccionados del Tercer Llamado Extraordinario del Programa Fondo Concursable para Proyectos Habitacionales Solidarios, para la atención de los damnificados del sismo acaecido el 13 de Junio de 2005 en la Región de Tarapacá.
