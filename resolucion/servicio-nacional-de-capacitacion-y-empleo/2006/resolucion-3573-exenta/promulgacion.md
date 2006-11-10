@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial, póngase a disposición de los interesados la presente resolución y el texto de la guía operativa mediante su publicación en el sitio Web www.sence.cl.- Sergio Escobar Jofré, Director Nacional.
