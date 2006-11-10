@@ -1,0 +1,1 @@
+Artículo 3º: Cobertura Nacional limitada a y entre los sectores y comunas que a continuación se detalla: Santiago Centro, Providencia, Las Condes, Huechuraba sólo Ciudad Empresarial, Valparaíso Centro y Viña del Mar Centro; según malla de origen/destino y horarios de corte de admisión.
