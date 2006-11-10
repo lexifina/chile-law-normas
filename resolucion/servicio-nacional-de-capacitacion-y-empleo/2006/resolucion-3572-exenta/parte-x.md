@@ -1,0 +1,2 @@
+1.- Fíjase como fecha de presentación de contratos de aprendizaje para optar a las bonificaciones que consagra el artículo 57 de la ley Nº 19.518, el 2 de noviembre en adelante y hasta comprometer la totalidad de los recursos asignados al programa.
+2.- Publíquese esta resolución en el Diario Oficial, sin perjuicio de su inserción íntegra en la página web que tiene habilitada este Servicio Nacional, cuya dirección es www.sence.cl.
