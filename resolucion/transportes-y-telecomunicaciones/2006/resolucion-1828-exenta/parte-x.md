@@ -1,0 +1,2 @@
+1º Prohíbese, desde las 06:00 hrs. del día 11 de noviembre de 2006 y hasta el 31 de diciembre del mismo año, la circulación de todo tipo de vehículos motorizados por el eje San Diego-Bandera, entre las calles Alonso Ovalle y General Mackenna, de la comuna de Santiago.
+2º Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
