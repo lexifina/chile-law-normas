@@ -105,12 +105,10 @@ Reconstrucción, y el 30 de junio de 2006; y
 comprendido entre el 1º de julio y el 31 de
 diciembre de 2006.
 C) Pesquería artesanal de Jurel
-Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X
-Región:
+Area Sur de la X Región, comprendida entre el paralelo 40º 14' L.S. y el límite sur de la X Región:
 a) Asociación de Armadores Artesanales de la Décima
 Región A.G., Registro de Asociaciones Gremiales 156-
-10: 97,066% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X
-Región.
+10: 97,066% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
 b) Sindicato de Armadores y Tripulantes Cerqueros de
 la Isla de Chiloé, Registro Sindical Único 10.04.214: 0,394% de la fracción de la cuota global anual de captura que sea asignada al Area Sur de la X Región.
 c) Asociación de Armadores Cerqueros de Chiloé A.G.,
@@ -167,7 +165,8 @@ a) Asociación de Armadores Artesanales de la Décima Región A.G., Registro de 
 - 4.677 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
 - 1.169 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2006;
 - 1.169 toneladas a ser capturadas en el período comprendido entre el 1º de julio y el 31 de septiembre de 2006; y
-- 4.676 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2006.
+- 4.676 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de
+diciembre de 2006.
 b) Sindicato de Armadores y Tripulantes Cerqueros de
 la Isla de Chiloé, Registro Sindical Único 10.04.214: 48 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 19 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2006;
