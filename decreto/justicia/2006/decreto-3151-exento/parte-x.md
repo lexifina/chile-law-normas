@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Pescadores de Tierra del Fuego", y que podrá actuar con la sigla "CORPESGO", con domicilio en la provincia de Tierra del Fuego, Décimo Segunda Región de Magallanes y la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de enero y 6 de julio de 2006, ambas otorgadas ante el Notario Público de Punta Arenas don Horacio Silva Reyes.
