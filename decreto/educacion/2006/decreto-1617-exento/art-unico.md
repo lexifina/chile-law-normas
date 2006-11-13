@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción, desde el territorio nacional, de la campana del crucero ligero Dresden para ser exhibida en el Museo Histórico Militar de la ciudad de Dresde, Alemania, por el plazo de cinco años, contado desde el mes de noviembre de 2006 hasta el mes de octubre de 2011.
