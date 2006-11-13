@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo Relativo a la Modificación del Proyecto del Gobierno de Chile denominado "Educación y Desarrollo Humano", suscrito el 21 de noviembre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
