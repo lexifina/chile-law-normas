@@ -1,0 +1,1 @@
+Artículo primero: Declárase Duelo Oficial en la VIII Región del Bío- Bío, los días 13 y 14 de noviembre de 2006, con motivo del accidente ocurrido en las aguas del río Tucapel, el día 12 de noviembre del año en curso.
