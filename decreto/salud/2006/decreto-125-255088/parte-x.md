@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº 369, de 1985, del Ministerio de Salud, publicado en el Diario Oficial del 2 de enero de 1986, que aprueba el Reglamento del Régimen de Prestaciones de Salud, reemplazándose, en el párrafo segundo de la letra d), del artículo 69, la expresión "trabajadores" por "afiliados".
