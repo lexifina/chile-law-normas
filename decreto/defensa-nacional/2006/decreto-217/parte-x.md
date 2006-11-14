@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 28 de agosto de 2006, la renuncia presentada a su cargo de Subsecretario de Carabineros del Ministerio de Defensa Nacional, por don Marcelo Patricio Ortiz Aravena (RUN Nº 10.379.957-0).
