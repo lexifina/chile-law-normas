@@ -1,0 +1,10 @@
+Modifícase la concesión de Servicio Móvil de Radiocomunicaciones Especializado, otorgada a la empresa Centennial Cayman Corp. Chile S.A., R.U.T.
+Nº78.921.690-8, con domicilio en Nevería Nº4715, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar las direcciones y coordenadas geográficas de los sitios Departamental y Clínica Alemana, autorizados por decreto supremo Nº113 de 2004, cuyas ubicaciones son las que se indican a continuación:
+VER DIARIO DE 14.11.2006, PÁGINA 9.
+Las demás características técnicas, no consideradas en la presente modificación, permanecerán inalterables, de conformidad al decreto supremo Nº 113 de 2004, del Ministerio de Transportes y Telecomunicaciones.
+2. Los plazos de término de obras e inicio de servicio, serán los mismos señalados en el decreto supremo Nº163 de 22.04.2005.
+3. Apruébase el proyecto técnico base de la solicitud presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. La resolución exenta que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones en virtud de lo expuesto por la interesada en su solicitud indicada en la letra b) de los considerandos, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+5. La concesionaria podrá prestar inmediatamente los servicios propios de su concesión, sólo si a la referida fecha de publicación, la Subsecretaría hubiere recibido conforme las instalaciones y obras.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
