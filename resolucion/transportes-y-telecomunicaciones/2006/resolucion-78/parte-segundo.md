@@ -1,0 +1,2 @@
+Artículo segundo: Modifícase la resolución Nº 52, de 2004, del Ministerio de Transportes y Telecomunicaciones, en el sentido de reemplazar el número 4, del artículo 1º por el siguiente:
+"4.- Aprobar la utilización parcializada de las fórmulas establecidas para determinar las áreas mínimas de estacionamiento, maniobra y circulación interna AEMC, AE y AMC, tanto de terminales de vehículos (TV), como Depósitos de Vehículos (DV), según corresponda, todas contenidas en el artículo 45 bis B, del decreto supremo Nº 212 de 1992."
