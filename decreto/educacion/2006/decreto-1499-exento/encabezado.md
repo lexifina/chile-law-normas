@@ -1,5 +1,5 @@
 DECLARA PLENA AUTONOMIA DEL CENTRO DE FORMACION TECNICA DE ENAC
-Núm. 1.499 exento.- Santiago, 26 de octubre de 2006.- Considerando:
+Núm. 1.499 exento.- Santiago, 2 de octubre de 2006.- Considerando:
 Que, el Centro de Formación Técnica de ENAC, ha sido creado y organizado en virtud de las normas contenidas en el D.F.L. Nº 24 de 1981, mediante decreto exento de Educación Nº 44 del 23 de marzo de 1982, modificado por decretos exentos de Educación Nº 112 del 13 de julio de 1982 y Nº 499 del 5 de septiembre de 1996 e inscrito en el Registro correspondiente con el Nº 22;
 Que, de acuerdo a lo dispuesto en el artículo 83º; inciso 1º de la ley Nº 18.962, Orgánica Constitucional de Enseñanza, se considera de pleno derecho reconocido oficialmente;
 Que, el Centro de Formación Técnica de ENAC creado de acuerdo al D.F.L. Nº 24 de 1981 tenía más de seis años de actividades docentes a la fecha de la dictación de la ley Nº 18.962;
