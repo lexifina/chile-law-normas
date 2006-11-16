@@ -1,0 +1,2 @@
+Artículo primero: A los Secretarios Regionales corresponderá, especialmente, en materia de transportes, sin perjuicio de las demás funciones que les encomienden leyes y otros reglamentos, la siguiente:
+Autorizar actividades que se desarrollen en las vías de la red vial básica de la respectiva región, en conformidad a lo dispuesto en el inciso tercero, del artículo 169 de la ley Nº 18.290, de Tránsito.
