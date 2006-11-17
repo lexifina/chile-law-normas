@@ -1,0 +1,3 @@
+AUTORIZA A "CORPORACION NACIONAL DEL CANCER" PARA EFECTUAR COLECTA NACIONAL
+Núm. 1.876 exento.- Santiago, 10 de octubre de 2006.- Visto: Los antecedentes adjuntos, el informe del Departamento de Pensiones de Gracia, Rifas, Sorteos y Colectas, y teniendo presente lo dispuesto en el artículo 1º, párrafo IV de la ley Nº 16.436; el decreto supremo Nº 955, de 3 de junio de 1974, de Interior y sus modificaciones, Reglamento sobre Rifas, Sorteos y Colectas, y lo dispuesto en la resolución Nº 520 de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº 55 de 1992, ambas de la Contraloría General de la República,
+Decreto:
