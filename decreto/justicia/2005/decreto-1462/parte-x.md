@@ -1,0 +1,1 @@
+Modifícase el decreto supremo de Justicia Nº 138, de 1 de febrero de 1983, en el sentido de dejar establecido que don Ricardo Hoffmann León (RUN Nº 6.741.867-0), Síndico Privado de Quiebras, ejercerá sus funciones en las Regiones Metropolitana, Primera, Quinta, Séptima y Décima.
