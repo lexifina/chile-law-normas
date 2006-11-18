@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Empresarios del Maipo", y que tendrá como nombre de fantasía "Pro Maipo", con domicilio en la provincia del Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de noviembre de 2005, 5 de mayo y 10 de agosto de 2006, todas otorgadas ante el Notario Público de Santiago, don Iván Tamargo Barros.
