@@ -1,0 +1,3 @@
+1.- Sométase a consulta pública la siguiente propuesta de clasificación de especies realizada por el Comité de Clasificación, de conformidad lo dispone el artículo 25, del Reglamento para la Clasificación de Especies Silvestres:
+NOTA: VER DIARIO OFICIAL DE 20.11.2006, PAGINAS 4-5
+2.- Cualquier persona, natural o jurídica, podrá formular observaciones por escrito a la propuesta de clasificación, acompañando los antecedentes que las fundamentan, dentro del plazo de un (1) mes, contados desde la última publicación de la presente resolución, en cualquier oficina a lo largo del país de la Comisión Nacional del Medio Ambiente, o al correo electrónico: clasificacionespecies@conama.cl
