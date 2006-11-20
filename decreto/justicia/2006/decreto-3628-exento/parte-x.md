@@ -1,0 +1,2 @@
+1.- Concédese personsalidad jurídica a la entidad denominada "Societa' Dante Alighieri", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de abril y 16 de agosto de 2006, ambas otorgadas ante el Notario Público de Santiago, don Sergio Carmona Barrales.
