@@ -1,0 +1,1 @@
+Artículo transitorio 2.- Los Proyectos Calificados de acuerdo a las normas de los artículos 12 y 13 del D.S. N°174, (V. y U.), de 2005, vigentes con anterioridad a la fecha de publicación de este decreto, para postular en los futuros llamados a concurso deberán ser nuevamente calificados según las disposiciones del citado reglamento vigentes a la fecha de la nueva postulación.
