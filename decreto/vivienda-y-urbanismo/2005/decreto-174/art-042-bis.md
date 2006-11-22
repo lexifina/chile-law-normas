@@ -1,0 +1,1 @@
+Artículo 42 bis.- El SERVIU deberá notificar a las respectivas EGIS, mediante carta certificada, los proyectos postulados por su intermedio que hubieren resultado seleccionados, en un plazo no mayor a 5 días, contados desde la fecha de publicación de la resolución que aprueba la selección de los proyectos.
