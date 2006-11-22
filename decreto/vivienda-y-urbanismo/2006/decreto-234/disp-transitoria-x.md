@@ -1,0 +1,2 @@
+Artículo transitorio .- Las modificaciones al D.S. Nº 117, (V. y U.), de 2002, dispuestas por el presente decreto, regirán para los llamados que se efectúen a partir de la fecha de su publicación en el Diario Oficial.
+No obstante lo anterior, lo dispuesto en el artículo 7° Bis, agregado por el número 8 del artículo único del presente decreto, no se aplicará a los llamados a postulación que se realicen durante el año 2006.
