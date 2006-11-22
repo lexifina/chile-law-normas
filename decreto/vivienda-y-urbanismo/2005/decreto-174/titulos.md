@@ -1,4 +1,4 @@
-@@@
+CAPÍTULO PRIMERO: DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA I
 TÍTULO I: DEFINICIONES
 TÍTULO II: DE LOS SUBSIDIOS
 TÍTULO III: DE LOS POSTULANTES
@@ -10,7 +10,7 @@ Párrafo 1°. Clasificación de los proyectos
 Párrafo 2°. Módulo de Preparación de Proyectos
 Párrafo 3°. Ingreso al Banco de Proyectos
 Párrafo 4°. Proyectos en Estudio y con Observaciones
-Párrafo 5°. Proceso de Precalificación de los Proyectos
+Párrafo 5°. Proceso de Calificación de los Proyectos
 Párrafo 6°. Clasificación y Tipologías de Proyectos
 Párrafo 7°. Acreditación del Terreno
 Párrafo 8°. Financiamiento de los Proyectos
@@ -33,10 +33,12 @@ Párrafo 1°. De la Postulación.
 Párrafo 2°. De los Factores de Selección
 Párrafo 3°. Del Cálculo de Puntaje
 Párrafo 4°. De la Selección de los Proyectos
-Párrafo 5°. De la firma de los Convenios para Proyectos de Construcción
+Párrafo 5°. Firma del Convenio y Certificado de Subsidio
 Párrafo 6°. Vigencia del Subsidio
-Párrafo 7°. Reemplazo de postulantes
-@
+Párrafo 8°. Reemplazo de postulantes
+Párrafo 9º. Reemplazo de postulantes
 TÍTULO XIII: DEL PAGO DEL SUBSIDIO Y DE LOS ANTICIPOS
 TÍTULO XIV: DE LAS ENTIDADES DE GESTIÓN INMOBILIARIA SOCIAL (EGIS)
 TÍTULO XV: DE LA ADQUISICIÓN DE VIVIENDAS CONSTRUIDAS
+TITULO XVI: DEL SUBSIDIO DIFERENCIADO A LA LOCALIZACION
+CAPITULO SEGUNDO: DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA II
