@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional AraucaníAprende", la que podrá operar con el nombre de fantasía
+"AraucaníAprende", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de diciembre de 2005 y 18 de julio de 2006, otorgadas ante los notarios Públicos de Temuco, don Humberto Toro Martínez-Conde, la primera y don Walter Graf Castro, suplente del titular don Humberto Toro Martínez-Conde, la última.
