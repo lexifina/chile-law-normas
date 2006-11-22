@@ -1,1 +1,0 @@
-Por resolución Nº 2.676, de 15 de noviembre de 2002, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 97110262 presentada por PESQUERA QUELLON LIMITADA para instalar y operar un centro de cultivo ubicado en Canal Vicuña, XI Región.
