@@ -1,0 +1,2 @@
+Artículo único: Introdúcese la siguiente modificación al decreto supremo Nº 17, de 2006, del Ministerio de Economía, Fomento y Reconstrucción:
+b) Se reemplaza su disposición transitoria por la siguiente: "Este reglamento comenzará a regir el día 1 de mayo de 2007. Sin perjuicio de lo establecido en el artículo 9º, al calzado ingresado con anterioridad a la vigencia de este decreto se le aplicarán sus disposiciones al momento de su comercialización al consumidor final".
