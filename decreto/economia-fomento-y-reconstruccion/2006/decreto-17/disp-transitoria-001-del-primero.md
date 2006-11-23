@@ -1,1 +1,1 @@
-Artículo único.- Este reglamento comenzará a regir 180 días después de su publicación en el Diario Oficial.
+Artículo único.- Este reglamento comenzará a regir el día 1 de mayo de 2007. Sin perjuicio de lo establecido en el artículo 9º, al calzado ingresado con anterioridad a la vigencia de este decreto se le aplicarán sus disposiciones al momento de su comercialización al consumidor final.
