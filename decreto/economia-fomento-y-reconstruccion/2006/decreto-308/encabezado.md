@@ -1,0 +1,5 @@
+MODIFICA REGLAMENTO ROTULACION DEL CALZADO
+Núm. 308.- Santiago, 11 de octubre de 2006.- Visto: Lo dispuesto en el D.F.L. Nº 88, de 1953, del Ministerio de Hacienda; en el decreto supremo Nº 77, de 2004, del Ministerio de Economía, Fomento y Reconstrucción; en la ley Nº 19.496, sobre Protección de los Derechos de los Consumidores; en los artículos 24, 32 Nº 6 y 35, de la Constitución Política de la República de Chile, y en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+Que se ha solicitado al Ministerio de Economía, Fomento y Reconstrucción que se aclare el sentido del artículo 9º del decreto supremo Nº 17, de 2006, del Ministerio de Economía, Fomento y Reconstrucción y que se prorrogue la fecha de su entrada en vigencia debido a la existencia de inventarios en las distintas etapas de la cadena de distribución y comercialización del calzado, y a la necesidad de asegurar el cabal cumplimiento de las distintas disposiciones que contiene dicho decreto, en la venta al consumidor final,
+Decreto:
