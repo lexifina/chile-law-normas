@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Centro Nacional de Desarrollo Apícola de Chile", pudiendo actuar con el nombre de fantasía "Corporación Centro Apícola", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de enero y 20 de junio de 2006, ambas otorgadas ante el Notario Público de Santiago don Eduardo Avello Concha.
