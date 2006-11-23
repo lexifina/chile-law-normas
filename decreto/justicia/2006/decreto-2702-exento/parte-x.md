@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Social, Cultural y Deportiva Virquenco", que podrá usar también el nombre de "Corporación Virquenco", con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de marzo de 2005 y 17 de mayo de 2006, ambas otorgadas ante la Notario Público de Los Angeles, doña María Antonieta Carrillo Flores.
