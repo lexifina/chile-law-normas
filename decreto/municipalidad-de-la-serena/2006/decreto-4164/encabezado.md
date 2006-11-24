@@ -1,0 +1,4 @@
+SUSTITUYE ARTICULO 8º DE LA ORDENANZA LOCAL Nº 002/97
+Núm. 4.164/06.- La Serena, 14 de noviembre de 2006.- Vistos: Decreto Nº 0263/97 de fecha 11 de abril del año 1997 que aprueba la Ordenanza Local Nº 002/97, sobre Ocupación de Bienes Nacionales de Uso Público que corresponden a calles ciegas y pasajes en fondo de saco y que permite su cierro, publicada el día lunes 28 de abril de 1997 en el Diario Oficial; lo dispuesto en el texto refundido de la ley Nº 18.695 Orgánica Constitucional de Municipalidades y en uso de las facultades que me confiere la ley;
+Considerando: La solicitud presentada por vecinos que habitan el Pasaje O'Higgins, ubicado en el sector centro de La Serena; el acuerdo del Concejo Comunal en Sesión Ordinaria Nº 637, de fecha 16 de octubre de 2006, que aprueba la modificación al artículo 8º de la referida ordenanza municipal;
+Decreto:
