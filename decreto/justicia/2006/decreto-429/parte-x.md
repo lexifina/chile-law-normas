@@ -1,0 +1,1 @@
+Exclúyase a don Juan Carlos Saffie Duery (RUN 5.122.430-2) de la Primera Nómina Nacional de Síndicos fijada mediante decreto de Justicia Nº 138, de 1º de febrero de 1983, tomado razón por la Contraloría General de la República el 8 de febrero del mismo año.
