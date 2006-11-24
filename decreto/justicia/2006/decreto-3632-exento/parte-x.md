@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Ayuda al Niño Necesitado, Andrés Bustos Cruchaga", que para todos los efectos podrá identificarse como "Fundación ABC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 27 de julio de 2006, otorgada ante el Notario Público de Santiago, don Raúl Cifuentes Arce, suplente del titular don Félix Jara Cadot.
