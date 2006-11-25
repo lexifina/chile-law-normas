@@ -1,0 +1,2 @@
+1. Desígnase como representante del Ministerio de Transportes y Telecomunicaciones, ante la Comisión Nacional de Uso de Borde Costero del Litoral, a don Víctor Manuel González Cisternas, y a don Pablo Ortiz Méndez, como suplente.
+2. Déjese sin efecto resolución exenta Nº 806 de fecha 1º de agosto de 2003 en la que se designa representante ante la Comisión Nacional de Uso del Borde Costero del Litoral.
