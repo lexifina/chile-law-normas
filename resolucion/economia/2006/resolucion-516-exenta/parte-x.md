@@ -313,16 +313,16 @@ de Economía, Fomento y Reconstrucción, y el
 - 8.990 toneladas a ser capturadas en el periodo
 comprendido entre el 1º septiembre y el 31 de
 diciembre de 2006.
-j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373-8: 66.595 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 59.448 toneladas a ser capturadas en el
+j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373- 8: 66.995 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 59.848 toneladas a ser capturadas en el
 periodo comprendido entre la fecha de entrada
 en vigencia del Régimen establecido mediante
 Decreto Exento N° 290 de 2006, del Ministerio
-de Economía, Fomento y Reconstrucción, y el 31
-de agosto de 2006;
-- 7.147 toneladas a ser capturadas en el periodo
-comprendido entre el 1º septiembre y el 31 de
-diciembre de 2006.
+de Economía, Fomento y Reconstrucción, y el
+31 de agosto de 2006;
+- 7.147 toneladas a ser capturadas en el
+periodo comprendido entre el 1º septiembre y
+el 31 de diciembre de 2006.
 k) Sindicato de Trabajadores Independientes Pescadores de la Caleta Coliumo, Registro Sindical Único 08.06.027: 14.187 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 12.664 toneladas a ser capturadas en el
 periodo comprendido entre la fecha de entrada
@@ -403,16 +403,16 @@ de agosto de 2006;
 - 82 toneladas a ser capturadas en el periodo
 comprendido entre el 1º septiembre y el 31 de
 diciembre de 2006.
-s) Sindicato de Trabajadores Independientes de Pescadores Artesanales Merluceros y Afines de Caleta Lo Rojas, Registro Sindical Único 08.07.227: 1.914 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.853 toneladas a ser capturadas en el periodo
-comprendido entre la fecha de entrada en
-vigencia del Régimen establecido mediante
-Decreto Exento N° 290 de 2006, del Ministerio
+s) Sindicato de Trabajadores Independientes de Pescadores Artesanales Merluceros y Afines de Caleta Lo Rojas, Registro Sindical Único 08.07.227: 1.514 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 1.453 toneladas a ser capturadas en el
+periodo comprendido entre la fecha de entrada
+en vigencia del Régimen establecido mediante
+decreto exento N° 290 de 2006, del Ministerio
 de Economía, Fomento y Reconstrucción, y el
 31 de agosto de 2006;
 - 61 toneladas a ser capturadas en el periodo
-comprendido entre el 1º septiembre y el 31
-de diciembre de 2006.
+comprendido entre el 1º septiembre y el 31 de
+diciembre de 2006.
 t) Sindicato de Trabajadores Independientes Pescadores, Armadores y Ramos afines de la Pesca Artesanal de Coronel, Registro Sindical Único 08.07.271: 1.533 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 1.377 toneladas a ser capturadas en el periodo
 comprendido entre la fecha de entrada en
