@@ -1,0 +1,2 @@
+1.- Nómbrase integrante del Consejo Nacional de Televisión, en la vacante generada por la renuncia de D. Gabriel Villarroel Barrientos, a D. Gonzalo Cordero Mendoza, RUT Nº9.693.743-1, a contar de esta fecha y hasta el 9 de julio de 2012.
+2.- Por razones impostergables de buen servicio, la persona nombrada en este decreto deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
