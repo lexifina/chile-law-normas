@@ -53,16 +53,13 @@ II Los siguientes antecedentes administrativos:
 III Los siguientes antecedentes técnicos:
 1. Memoria Explicativa.
 2. Estudio de Factibilidad Sanitaria.
-3. Evaluación de Suficiencia en Infraestructura del
-Equipamiento de la comuna de San Miguel.
+3. Evaluación de Suficiencia en Infraestructura del Equipamiento de la comuna de San Miguel.
 4. Estudio de Capacidad Vial.
 5. Estudio de Riesgos y Restricciones.
 6. Informe de Justificación de Diferencias.
-7. Ordenanza Local del Plan Regulador Comunal de
-San Miguel.
+7. Ordenanza Local del Plan Regulador Comunal de San Miguel.
 8. Plano PRSM - 1 de Zonificación, escala 1:5000.
-9. Plano PRSM - 2 de Vialidad Estructurante, escala
-1:5000.
+9. Plano PRSM - 2 de Vialidad Estructurante, escala 1:5000.
 IV Memorándum Nº 353/2005, de 24 de octubre de 2005, del Secretario Comunal de Planificación al Secretario Municipal (S), adjuntando la totalidad de los antecedentes y solicitando la dictación del decreto que promulga la aprobación del Plan Regulador Comunal de San Miguel, para los efectos de completar el trámite de su entrada en vigencia.
 V Lo establecido en el artículo 43 de la Ley General de Urbanismo y Construcciones.
 VI Los artículos 2.1.10, y 2.1.11 de la Ordenanza General de Urbanismo y Construcciones; y
