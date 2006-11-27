@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fiscalía del Medio Ambiente", que podrá usar también el nombre de "FIMA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de marzo y 10 de agosto de 2006, ambas otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
