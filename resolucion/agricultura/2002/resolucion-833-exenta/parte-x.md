@@ -1,5 +1,5 @@
 Fijase las siguientes exigencias sanitarias para la internación a Chile de carnes de bovino enfriadas o congeladas:
-Las carnes de bovino que se importen al país deben estar amparadas por un certificado oficial otorgado por la autoridad sanitaria competente del país de origen, que estipule la zona de origen del producto, el nombre del frigorífico y su número, la identificación del producto, la especie animal, número de cajas o bolsas, la tipificación de la carne, el nombre de los cortes según nomenclatura oficial (NCh 1596 vigente) el exportador y destinatario y la identificación del medio de transporte.
+Las carnes de bovino que se importen al país, deberán venir amparadas por un Certificado Sanitario Oficial, otorgado al momento del embarque por la Autoridad Sanitaria Competente del país de procedencia, que se ajuste al modelo aprobado por el Servicio Agrícola y Ganadero, extendido en lengua española y en la lengua oficial del país de origen.
 El certificado de tipificación, emitido por un certificador oficial, se anexará al certificado sanitario.
 1. Paises o Zonas Libres de Fiebre Aftosa sin
 vacunacion
@@ -72,8 +72,7 @@ signos de Fiebre Aftosa.
 2.6.1 Al arribo al país la carne será sometida a controles y exámenes que determine el Servicio.
 El costo de estos controles será de cargo de los interesados.
 3. PAISES O ZONAS QUE HAN PERDIDO EL RECONOCIMIENTO
-DE LIBRES DE FIEBRE AFTOSA CON O SIN VACUNACIÓN
-OTORGADO POR LA OIE O POR CHILE.
+DE LIBRES DE FIEBRE AFTOSA CON O SIN VACUNACIÓN OTORGADO POR LA OIE O POR CHILE.
 Las carnes que provienen de países o zonas que han perdido el reconocimiento de libres de fiebre aftosa con o sin vacunación otorgado por la OIE o por Chile, sólo podrán ser importadas al país, si el análisis de riesgo país-producto efectuado por el Servicio Agrícola y Ganadero, de acuerdo a las recomendaciones de la OIE, indica como resultado una calificación de bajo a muy bajo riesgo de transmisión de Fiebre Aftosa.
 El Servicio Veterinario debe acreditar que el país o zona no registra focos de la enfermedad en los últimos 6 meses y que los productos autorizados estarán amparados por un certificado sanitario oficial del país exportador en que se haga constar el cumplimiento de los siguientes requisitos:
 3.1 DEL PAIS O ZONA
@@ -110,3 +109,4 @@ La medida tendrá vigencia hasta que el país recupere su condición sanitaria y
 de noviembre de 1992, 2096 de 18 de agosto de 2000, 2167 de 29 de agosto de 2000, 2194 de 31 de agosto de 2000, y 579 de 8 de marzo de 2001, todas del Servicio Agrícola y Ganadero.
 7. Esta resolución entrará en vigencia una vez
 publicada en el Diario Oficial.
+8. El Certificado Sanitario Oficial, deberá ajustarse al siguiente modelo: VER DIARIO OFICIAL DE 27.11.2006, PÁGINA 6 y 7.
