@@ -1,5 +1,5 @@
 Fíjanse las siguientes exigencias sanitarias para la internación a Chile de productos cárnicos procesados de ave (cecinas de ave), entendiéndose por tales los productos elaborados en base a carne de ave, adicionados o no de aditivos, condimentos, especias, agua o hielo:
-1.- Los productos cárnicos procesados de ave que se importen al país deben venir amparados por un certificado oficial otorgado por la autoridad sanitaria competente del país de origen, en el que establezca que se cumplen las condiciones sanitarias detalladas en esta resolución y que además estipule la zona y el establecimiento de procedencia, la identificación del producto, fecha de elaboración, cantidad y peso neto, el exportador y el destinatario, la identificación del medio de transporte y el número de unidades de embalaje.
+1. Los productos cárnicos procesados de ave que se importen al país, deberán venir amparados por un Certificado Sanitario Oficial, otorgado al momento del embarque por la Autoridad Sanitaria Competente del país de procedencia, que se ajuste al modelo aprobado por el Servicio Agrícola y Ganadero y extendido en lengua española y en la lengua oficial del país de origen.
 2.- De acuerdo al tipo de procesamiento se distinguirán tres categorías para los efectos de la presente resolución:
 a) Productos crudos, son aquellos productos que en su elaboración no son sometidos a cocción.
 b) Productos semicocidos o prefritos, son productos que durante su elaboración son sometidos a altas temperaturas por períodos muy cortos de tiempo.
@@ -17,3 +17,4 @@ d) Han sido inspeccionados pre y post mortem y reconocidos libres de enfermedade
 9. Los envases y embalajes deberán estar sellados y etiquetados. La etiqueta debe consignar la identificación del producto, su cantidad y peso neto, el establecimiento de elaboración y el país de procedencia.
 10. El transporte de los productos cárnicos desde el establecimiento de procedencia hasta su destino en Chile, se debe realizar en vehículos o compartimentos que aseguren la mantención de sus condiciones higiénico-sanitarias.
 11. A su llegada al país podrán ser sometidos a las pruebas que determine el SAG.
+12. El Certificado Sanitario Oficial, deberá ajustarse al siguiente modelo: VER DIARIO OFICIAL DE 27.11.2006, PÁGINA 6.
