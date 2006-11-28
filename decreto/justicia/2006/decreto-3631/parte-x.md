@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Cultural Tierra y Origen", que podrá usar también el nombre de "Corporación Tierra y Origen", con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de abril y 3 de agosto de 2006, ambas otorgadas ante el notario público de Los Angeles don Selim Parra Fuentealba.
