@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 312, DE 2002, QUE DETERMINA ACTIVIDADES A EJECUTAR Y FINANCIAR POR EL PROGRAMA DE EDUCACION MEDIA
+Núm. 263.- Santiago, 11 de agosto de 2006.- Considerando:
+Que, es deber del Estado por medio del Ministerio de Educación fomentar el desarrollo de la Educación en todos sus niveles;
+Que, el Supremo Gobierno ha dispuesto otorgar a partir del presente año un bono a los alumnos del último año de la Enseñanza Media Técnico Profesional en establecimientos afectos al D.F.L. Nº 2 de Educación de 1998 y al decreto ley Nº3.166 de 1980, matriculados para realizar su primera practica supervisada en el sector y especialidad correspondiente;
+Que la Ley de Presupuesto del Sector Público para el año 2006 contempla en el ítem 09-01-03-24-03-512, glosa 09, recursos destinados a apoyar a los establecimientos educacionales de enseñanza media regidos por el D.F.L. Nº 2, de 1998, y por el decreto ley Nº 3.166 de 1980, priorizando los establecimientos que requieren desarrollar procesos y actividades que les permitan aumentar la retención escolar de los alumnos con mayor vulnerabilidad social y educacional; y
+Visto: Lo dispuesto en las leyes Nos 18.956, 20.083 sobre Presupuesto para el Sector Público del año 2006, ítem 09-01-03-24-03-512, glosa 09; decreto con fuerza de ley Nº 1, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.962, Orgánica Constitucional de Enseñanza; decreto supremo Nº 312, de 2002 y sus modificaciones; y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile,
+Decreto:
