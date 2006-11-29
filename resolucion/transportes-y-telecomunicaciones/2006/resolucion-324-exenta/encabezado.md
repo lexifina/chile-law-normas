@@ -1,0 +1,6 @@
+MODIFICA PLAZO DE VIGENCIA DEL CERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL PARA SERVICIOS QUE INDICA
+Núm. 324 exenta.- La Serena, 3 de octubre de 2006.- Visto: La ley 19.040, la ley N° 18.059, lo dispuesto en el artículo 3° del decreto supremo N° 212, de 1992, modificado por el decreto supremo N° 56, de 2003, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº 74 de 2 de marzo de 2006 de esta Secretaría Regional y las demás leyes y reglamentos que sean pertinentes.
+Considerando:
+1.- Que, para efectos de lograr un mayor ordenamiento, control y fiscalización de los servicios de transporte público de pasajeros inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros de la IV Región, resulta conveniente el ejercer la potestad contemplada en el artículo 3° del D.S. N° 212, de 1992, citado en el Visto, y establecer la vigencia del certificado de inscripción, tanto de los servicios que se inscriban en el aludido Registro como de aquellos que ya estuvieren inscritos en el mismo.
+2.- Que a la fecha, dada la gran cantidad de servicios y vehículos de servicio público existentes en esta región aún no se ha podido terminar el proceso de migración de datos al nuevo Registro,
+Resuelvo:
