@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio Bautista Temuco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de septiembre de 2005 y 13 de septiembre de 2006, ambas otorgadas ante el Notario Público de Temuco, don Jorge Elías Tadres Hales.
