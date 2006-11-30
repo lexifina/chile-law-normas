@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Archipiélago Juan Fernández", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 6 de diciembre de 2005 y 1 de septiembre de 2006, otorgadas ante los Notarios Públicos de Santiago, don Osvaldo Pereira González, la primera y don Rodrigo Castro Díaz, suplente de la titular doña Nancy de la Fuente Hernández, la última.
