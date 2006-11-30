@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por la Dra. Verónica Loyola Arancibia, RUN: 7.818.940-1, al cargo de Directora del Servicio de Salud Viña del Mar - Quillota, grado 2º E.U.S., titular, a contar del 6 de septiembre de 2006.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Viña del Mar - Quillota.
