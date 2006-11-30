@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Reglamento Internacional para Prevenir los Abordajes, 1972, adoptadas por la resolución A. 910 (22), de 29 de noviembre de 2001; cúmplanse y publíquese copia autorizada de su texto en el Diario Oficial.
