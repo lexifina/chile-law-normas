@@ -132,8 +132,7 @@ de Atacama todo tipo de opera-
 ciones aduaneras.
 8. Puerto de Permanente Paso de personas y
 Mejillones todo tipo de
-9.Aeropuerto Permanente Paso de personas y
-Internacional todo tipo de opera-
+9.Aeropuerto Permanente Paso de personas y Internacional todo tipo de opera-
 Cerro Moreno ciones aduaneras.
 10.Puerto de Permanente Paso de personas y
 Antofagasta todo tipo de opera-
@@ -310,23 +309,16 @@ y todo tipo de
 2.Puerto de Permanente Paso de personas y
 Valparaíso todo tipo de opera-
 ciones aduaneras.
-3.Terminal Marítimo Permanente Operaciones de impor-
-Las Salinas tación y exportación
-de combustibles y
-lubricantes, aceites
-comestibles y productos
-químicos en general,
-todo a granel.
-4.Aeródromo Ocasional Paso de personas y
+3.Aeródromo Ocasional Paso de personas y
 Rodelillo todo tipo de opera-
 ciones aduaneras.
-5.Aeropuerto Permanente Paso de personas.
+4.Aeropuerto Permanente Paso de personas.
 Internacional
 Mataveri
-6.Puerto Ventanas Permanente Paso de personas y
+5.Puerto Ventanas Permanente Paso de personas y
 todo tipo de opera-
 ciones aduaneras.
-7.Aeródromo de la Permanente Paso de personas y
+6.Aeródromo de la Permanente Paso de personas y
 Base Aeronaval todo tipo de opera-
 Viña del Mar ciones aduaneras.
 H. SUJETOS A LA JURISDICCION DE LA ADUANA DE LOS ANDES:
@@ -481,6 +473,7 @@ Antonio Samoré y todo tipo de
 4. Paso Carirriñe Permanente Paso de personas y
 39°47' S todo tipo de
 71°40' W operaciones aduaneras
+D.O. 24.01.2005
 5. Paso Huahum Permanente Paso de personas y todo
 40°06' S tipo de operaciones
 71°41' W aduaneras
@@ -522,8 +515,7 @@ Puelo Fluvial y todo tipo de
 10.Paso Río Encuentro Permanente Paso de personas y todo
 43º35'S tipo de operaciones
 71º45'W aduaneras.
-11.Panguipulli Permanente Paso de personas y
-todo tipo
+11.Panguipulli Permanente Paso de personas y todo tipo
 de operaciones
 aduaneras.
 12.Muelle en Permanente Paso de personas y
@@ -535,6 +527,10 @@ de naves.
 Fluvial (Rafting)"
 40°06' S
 71°40' W
+14. Bahía de Chaitén Ocasional Paso de personas
+42º54'43,79" S y todo tipo de
+72º42'03,35" W operaciones
+aduaneras.
 Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Pampas- Permanente Paso de personas y
@@ -685,12 +681,10 @@ y líquidos
 52º20' S y operaciones de
 68º34' W importación de
 graneles gaseosos
-y líquidos
-25.Muelle Capitán Permanente Paso de personas y
-Juan Guillermos operaciones
-(Asmar-Magallanes) de ingreso de
-Mercancías
-amparadas por
+y líquidos 25.Muelle Capitán Permanente Paso de personas y DTO 86 EXENTO,
+Juan Guillermos operaciones HACIENDA
+(Asmar-Magallanes) de ingreso de D.O.08.04.1999
+Mercancías amparadas por
 reexpedición,
 ingreso de mercancías
 nacionales o
