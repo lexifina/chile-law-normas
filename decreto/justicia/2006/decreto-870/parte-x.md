@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº162, de 11 de febrero de 2005, en el sentido de dejar establecido que don Nelson Nicolás Machuca Casanovas (RUN Nº 13.028.800-6), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
