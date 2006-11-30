@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 1.876 DE 1995, QUE APRUEBA EL REGLAMENTO DEL SISTEMA NACIONAL DE CONTROL DE PRODUCTOS FARMACEUTICOS
+Núm. 121.- Santiago, 31 de agosto de 2006.- Vistos: lo dispuesto en los artículos 2º y 9º letra c) y en los Libros Cuarto y Sexto del Código Sanitario, decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud y en los artículos 4º Nºs. 1 y 2, 57 y 59 del decreto con fuerza de ley 1 de 2005, que fijó el texto refundido, entre otros, del decreto ley Nº 2.763 de 1979 y Teniendo presente las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política del Estado,
+Decreto:
