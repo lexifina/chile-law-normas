@@ -1,0 +1,4 @@
+1.- Desígnase a contar de la total tramitación y notificación del presente decreto supremo, a la Médico Cirujano doña Patricia Miriam Vaccia Izami, RUT Nº 6.503.033-0, como miembro titular y Presidenta de la Comisión de Apelaciones establecida en la ley Nº 19.404.
+2.- Fíjanse los honorarios de la Dra. Vaccia en $1.400.000.- mensuales.
+3.- Déjase establecido que la persona anteriormente mencionada tendrá derecho a un viático equivalente al grado 6º E.U.S., y a pasajes, toda vez que en el desempeño de sus funciones deba ausentarse de su residencia habitual, sea dentro o fuera del país.
+Impútese el gasto que demanda el presente decreto al ítem 15-03-02-21-03-001 (Honorarios), de la Subsecretaría de Previsión Social, Programa Comisión Ergonómica Nacional, del Presupuesto Corriente para el año 2006.
