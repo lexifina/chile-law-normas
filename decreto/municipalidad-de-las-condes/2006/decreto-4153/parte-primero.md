@@ -1,0 +1,1 @@
+Primero: Todo concesionario de Servicio de Telecomunicaciones, que ocupe bienes nacionales de uso público en la comuna de Las Condes, deberá cumplir las disposiciones de la presente ordenanza y tener sus cables en buen estado de mantenimiento, de modo que no puedan significar peligro de ninguna especie, para las personas.
