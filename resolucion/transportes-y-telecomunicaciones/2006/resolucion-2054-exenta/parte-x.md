@@ -1,0 +1,2 @@
+1º Apruébase el respectivo contrato de concesión suscrito entre este Ministerio de Transportes y Telecomunicaciones y aquel proponente adjudicado en el proceso de licitación de uso de vías denominado "Licitación de Vías de la Ciudad de Iquique a Servicios de Transporte Público Urbano Remunerado de Pasajeros Prestado con Buses-Proceso II" y sus respectivos anexos.
+2º El contrato aludido y sus anexos, que por este acto se aprueban, se entenderá que forman parte integrante de la presente resolución.
