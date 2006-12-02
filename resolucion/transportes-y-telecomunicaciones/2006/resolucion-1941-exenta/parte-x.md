@@ -1,0 +1,2 @@
+1.- Prohíbese, desde las 06:00 horas del día 30 de noviembre y hasta el 26 de diciembre del mismo año, la circulación de todo tipo de vehículos motorizados por calle Brasil, entre calle Barros Arana y Camino Lo Boza, comuna de Renca.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
