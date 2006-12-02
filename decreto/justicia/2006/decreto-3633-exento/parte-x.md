@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mundo Diferente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio y 28 de septiembre de 2006, otorgadas ante los Notarios Públicos de Santiago, don Pablo Roberto Poblete Saavedra, suplente del titular don Iván Torrealba Acevedo, la primera, y don Raúl Iván Perry Pefaur, la segunda.
