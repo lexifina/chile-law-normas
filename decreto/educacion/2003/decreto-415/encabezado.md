@@ -1,4 +1,0 @@
-ESTABLECE REGLAMENTO QUE REGULA EL INCENTIVO ANUAL POR LOGROS DE APRENDIZAJE EN EL AMBITO DE LA COMUNICACION VERBAL PARA EL PERSONAL DE JARDINES INFANTILES DE LA JUNTA NACIONAL DE JARDINES INFANTILES Y NORMAS ESPECIALES PARA SU OTORGAMIENTO EN EL AÑO 2003
-Núm. 415.- Santiago, 2 de diciembre de 2003.- Vistos: Lo dispuesto en artículo trigésimo cuarto de la ley Nº 19.882 y teniendo presente las facultades que me confieren los artículos 32 Nº 8 y 35 de la Constitución Política de la República, dicto el siguiente:
-D e c r e t o:
-Apruébase el siguiente reglamento que regula el incentivo anual por logros de aprendizaje en el ámbito de la comunicación verbal para el personal de jardines infantiles de la Junta Nacional de Jardines Infantiles que establece el artículo trigésimo cuarto de la ley Nº 19.882:
