@@ -1,0 +1,1 @@
+Quinto: Cada hecho que constituyere contravención a la presente ordenanza será denunciado al Juzgado de Policía Local que corresponda y las infracciones respectivas serán sancionadas con una multa que no excederá de 5 Unidades Tributarias.
