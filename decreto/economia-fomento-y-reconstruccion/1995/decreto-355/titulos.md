@@ -4,4 +4,6 @@ TITULO III Sujetos jurídicos destinatarios
 TITULO IV De la solicitud y su tramitación
 TITULO V Términos técnicos de referencia de los proyectos de manejo y explotación
 TITULO VI De la desafectación, ampliación, reducción y renuncias de áreas
+Título VII Otras actividades en áreas de manejo
+TITULO VIII De las instituciones ejecutoras
 TITULO FINAL
