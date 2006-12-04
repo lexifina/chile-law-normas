@@ -1,0 +1,1 @@
+Artículo Transitorio.- Cuando el proyecto de pavimentación se localice en algunos de los sectores del programa Recuperación de Barrios, el puntaje final obtenido conforme a lo establecido en la letra g) del número 9° será ponderado por 1.2.
