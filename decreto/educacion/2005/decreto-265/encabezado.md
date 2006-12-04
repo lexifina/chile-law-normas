@@ -1,0 +1,6 @@
+ESTABLECE NORMAS QUE REGULAN EL PROGRAMA DE BECAS PRESIDENTE DE LA REPUBLICA
+Núm. 265.- Santiago, 28 de diciembre de 2005.- Considerando:
+Que, la Ley Nº20.083, de Presupuestos del Sector Público para el año 2006, en la Partida 09, Capítulo 09, Programa 03 glosa 06 y en el Programa 30 glosa 02 se establece que mediante un decreto supremo dictado por el Ministerio de Educación, con la visación del Ministro de Hacienda, se reglamentará el funcionamiento para el año 2006 del Programa de Becas "Presidente de la República".
+Que, la administración de las mencionadas becas se encuentra entregada a la Junta Nacional de Auxilio Escolar y Becas, Programa Becas y Asistencialidad Estudiantil.
+Visto: Lo dispuesto en el artículo 32 Nº6 y 35 de la Constitución Política de la República de Chile; la Ley Nº15.720, que creó la Junta Nacional de Auxilio Escolar y Becas; el artículo 70 del D.L. Nº1.263, de 1975 Partida 09, Capítulo 09, Programa 03, Subtítulo 24 item 01, asignación 250, glosa 06, y la Partida 09, Capitulo 01, Programa 30 sub-título 24, ítem 01, asignación 004, glosa 02, de la ley Nº20.083 de Presupuestos del Sector Público para el año 2006 y resolución Nº520 de la Contraloría General de la República, y
+Decreto:
