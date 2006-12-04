@@ -1,6 +1,6 @@
 # Resolución 3796 EXENTA de 2006, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCION Nº 1.632 EXENTA, DE 2006, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACION DE RECURSOS POR ALTERNATIVA DE POSTULACION, TRAMOS Y/O TITULOS DENTRO DE LA REGION QUE SE DESTINARAN AL FINANCIMIENTO DEL SUBSIDIO DIRECTO; Y APRUEBA NOMINAS DE POSTULANTES SELECCIONADOS PARA EL TITULO I, SUBSIDIO GENERAL; TITULO II, SUBSIDIO DE INTERES TERRITORIAL; TITULO III, SUBSIDIO DE REHABILITACION PATRIMONIAL, CORRESPONDIENTES AL SEGUNDO LLAMADO NACIONAL 2006; Y DEJA SIN EFECTO SOLICITUDES DE POSTULACION AL LLAMADO REFERIDO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=254573&idVersion=2006-10-25>
-- Date: 2006-10-25 (LeyChile (BCN), versión «Texto Original» vigente desde el 25 de octubre de 2006 (2006-10-25); publicada en el Diario Oficial el 25 de octubre de 2006, promulgada el 18 de octubre de 2006)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=254573&idVersion=2006-12-04>
+- Date: 2006-12-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de diciembre de 2006 (2006-12-04))
 - Text layer: html
 - Units: full text (no article headings found)
