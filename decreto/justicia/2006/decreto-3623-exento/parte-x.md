@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Iglesia el Señor Proveerá", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de marzo y 5 de ocubre de 2006, otorgadas ante los Notarios Públicos de Santiago, doña María Gloria Acharán Toledo, la primera, y don Sergio Novoa Galán, suplente de la titular doña María Gloria Acharán Toledo, la última.
