@@ -1,0 +1,1 @@
+Artículo único: Determínase como subrogante del Secretario Regional Ministerial de Minería de la Región Metropolitana, al Director Regional del Servicio Nacional de Geología y Minería (SERNAGEOMIN) Zona Central (Regiones V, VI y Metropolitana).
