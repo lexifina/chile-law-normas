@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de la Capacitación José Obrero", que podrá también usar para todos los efectos legales el nombre de "Otec José Obrero", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de julio y 23 de octubre de 2006, ambas otorgadas en la notaría pública de Santiago, de don Juan Ricardo San Martín Urrejola.
