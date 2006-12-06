@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación y Ayuda Mutua en Materia de Prevención y Atención de Desastres entre la República de Chile y la República del Perú, suscrito en Lima el 10 de diciembre de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
