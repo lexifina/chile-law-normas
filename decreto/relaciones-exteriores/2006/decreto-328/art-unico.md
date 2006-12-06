@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y la República de Bolivia sobre Controles Integrados de Frontera, suscrito en Santiago el 17 de febrero de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
