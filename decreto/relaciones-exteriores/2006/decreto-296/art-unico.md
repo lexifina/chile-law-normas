@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase la resolución A.735 (18), por la cual se enmiendan los artículos, 16, 17 y 19 b) del Convenio Constitutivo de la Organización Marítima Internacional , adoptada el 4 de noviembre de 1993; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
