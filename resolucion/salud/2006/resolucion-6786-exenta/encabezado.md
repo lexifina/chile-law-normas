@@ -1,7 +1,0 @@
-DISPONE REQUISITOS SANITARIOS EXIGIBLES EN LOS CONTRATOS DE FABRICACION Y/O CONTROL DE CALIDAD DE PRODUCTOS FARMACEUTICOS
-Núm. 6.786 exenta.- Santiago, 1 de septiembre de 2006.- Visto estos antecedentes: - Las Prácticas de Buena Manufactura contenidas en los Informes 32 y 33 del Comité de Expertos de la OMS en Especificaciones para las Preparaciones Farmacéuticas, aprobadas por resolución exenta Nº 2.088/99, del Ministerio de Salud, en lo que respecta el punto Nº 8 "Producción y análisis por contrato".
-Considerando:
-- Que el Art. 132º del DS 1.876/95, del Ministerio de Salud, faculta al Instituto de Salud Pública de Chile a autorizar a los laboratorios de producción para elaborar productos por cuenta ajena, previa presentación del convenio notarial correspondiente.
-- La necesidad de incorporar requisitos sanitarios en los contratos de fabricación y/o de control de calidad de productos farmacéuticos, que garanticen el cumplimiento de las Buenas Prácticas de Manufactura y que definan las responsabilidades sanitarias de cada una de las partes afectas a este contrato, sin perjuicio de las demás disposiciones legales, comerciales y económicas que este contrato conlleva.
-Teniendo presente: Lo dispuesto en los Arts. 94º y 102º del Código Sanitario, 2º y 15º letra a) del DS Nº 1.876/95 y los Arts. 37º letra b) y 39º letra b) del decreto ley Nº 2.763 de 1979, dicto la siguiente:
-Resolución:
