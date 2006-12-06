@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Fomento Educacional de La Unión", con domicilio en la provincia de Valdivia, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 24 de mayo y 24 de octubre de 2006, otorgadas ante el Notario Público de La Unión, don Alberto Antonio Galilea Solá, la primera, y de Valdivia, doña María Inés Morales Guarda, la última.
