@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Alianza Francesa/Instituto chileno-francés de Coyhaique", con domicilio en la provincia de Coyhaique, Décima Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de mayo de 2005 y 5 de junio de 2006, ambas otorgadas en la Notaría Pública de Coyhaique, de don Teodoro Patricio Durán Palma.
