@@ -1,0 +1,1 @@
+Valparaíso, 9 de noviembre de 2006.- María Angela Barbieri Bellolio, Subsecretario de Pesca (S).
