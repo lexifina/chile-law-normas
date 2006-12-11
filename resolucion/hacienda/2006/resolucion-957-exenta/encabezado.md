@@ -1,0 +1,4 @@
+ESTABLECE DERECHO ANTIDUMPING A LAS IMPORTACIONES DE MERCANCIA QUE INDICA
+Núm. 957 exento.- Santiago, 7 de diciembre de 2006.- Vistos el oficio reservado Nº CD180, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de 7 de diciembre de 2006, el acta de la sesión Nº 285 de la misma Comisión, celebrada con fecha 5 de diciembre de 2006, y sus antecedentes; y
+Teniendo presente: lo dispuesto en el artículo 8 del decreto con fuerza de ley, DFL Nº 31 de 2005, que aprueba Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.525; el decreto supremo Nº 575, del Ministerio de Hacienda, de 1993; el Nº 2 de la Parte VI del artículo primero del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001; y la resolución Nº 520, de la Contraloría General de la República, dicto el siguiente:
+Decreto:
