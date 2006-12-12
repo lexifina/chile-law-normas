@@ -1,0 +1,3 @@
+1º Agréguese al numeral 2º del DS Nº1.513 del 12/10/2001, la siguiente vía en el tramo que se indica:
+- Costanera Sur Río Mapocho, M7O, entre Av. Américo Vespucio y Av. Presidente Kennedy, y su prolongación al Sur hasta Av. Andrés Bello en el sector de calle Tajamar.
+2º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
