@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 3 de abril del 2006, a don Fernando Cabrales Gómez (RUT Nº 7.994.797-0), profesional, en el cargo de Secretario Regional Ministerial grado 4º de la Escala Unica de Sueldos, planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Tarapacá. (Iquique).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Déjase constancia que durante el presente nombramiento el señor Cabrales Gómez, conservará la propiedad de su cargo de que es titular, de académico jornada completa, planta grado 8º B, en la Universidad de Tarapacá.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación. (SERPLAC I Región).
