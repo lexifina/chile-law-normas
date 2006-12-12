@@ -10,4 +10,8 @@
 - San Antonio, T.22.O., entre el río Mapocho y Avenida Las Condes (M.10.O.), en la comuna de Lo Barnechea.
 - Avenida Las Condes, M.10.O., entre San Antonio (T.22.O.) y Camino a Farellones (M.10.O.) en las comunas de Lo Barnechea y Las Condes.
 - Avenida Presidente Kennedy, M.10.O., entre el Puente Lo Saldes y la Avenida Las Condes, en las comunas de Las Condes y Vitacura, y su conexión a Costanera Norte Río Mapocho (M.6.O.) desde la Avenida Las Condes, M.10.O., a través de camino Los Trapenses Oriente-código M.20.O. (Avenida Tabancura), en la comuna de Vitacura.
+- Costanera Sur Río Mapocho, M7O, entre Av. Américo
+Vespucio y Av. Presidente Kennedy, y su O. PUBLICAS
+prolongación al Sur hasta Av. Andrés Bello en el Nº 1º
+sector de calle Tajamar.
 3. Establécese que las vías urbanas declaradas caminos públicos en el presente decreto sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, Plan Regulador Metropolitano de Santiago y Planes Comunales o Seccionales, según corresponda.
