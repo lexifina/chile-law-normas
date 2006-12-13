@@ -1,0 +1,8 @@
+ESTABLECE REQUISITOS FITOSANITARIOS PARA EL INGRESO DE FRUTOS FRESCOS DE MELON (Cucumis melo), SANDIA (Citrullus lanatus) Y ZAPALLO (Cucurbita maxima), PROCEDENTES DE LOS DEPARTAMENTOS DE TACNA Y MOQUEGUA, PERU, Y DEROGA RESOLUCION Nº 4.635, DE 2004
+Santiago, 1 de diciembre de 2006.- Hoy se resolvió lo que sigue:
+Núm. 5.944 exenta.- Visto: Lo dispuesto en el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola, la ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero de 1989, el decreto Nº 156 de 1998, modificado por el decreto Nº 92 de 1999, del Ministerio de Agricultura, las resoluciones Nº 3.815 de 2003, Nº 1.465 de 1981, Nº 4.635 de 2004 y Nº 133 de 2005, del Servicio Agrícola y Ganadero, y
+Considerando:
+1. Que por la resolución Nº 4.635, del 23 de noviembre de 2004, se establecieron los requisitos fitosanitarios de ingreso para la importación de frutos frescos de melón (Cucumis melo), sandía (Citrullus lanatus) y zapallo (Cucurbita maxima), para consumo, provenientes de Perú.
+2. Que SENASA - Perú, en la Reunión Bilateral de 25 de enero de 2006, solicitó reemplazar el "Plan de Trabajo para la exportación de cucurbitáceas de los Departamentos de Tacna y Moquegua, hacia Chile" por el establecimiento de requisitos fitosanitarios de ingreso.
+3. Que el Servicio ha evaluado los antecedentes proporcionados por SENASA - Perú y ha considerado factible reemplazar el "Plan de Trabajo para la exportación de cucurbitáceas de los Departamentos de Tacna y Moquegua, hacia Chile" por el establecimiento de requisitos de ingreso para estos artículos reglamentados, dada la instalación, por parte de SENASA, de un Sistema de Monitoreo específico para Anastrepha grandis en frutos de sandía, melón y zapallo, en los Departamentos de Tacna y Moquegua,
+Resuelvo:
