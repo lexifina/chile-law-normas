@@ -1,0 +1,1 @@
+1º.- Auméntanse los subsidios del Programa Mantención de Viviendas D.S. 149/2005, distribuidos por las resoluciones exentas Nºs 763 y 823, indicadas en los Vistos en 47 Subsidios para el Grupo Manantial de la Comuna de Linares por un monto de 2.820 UF lo que da un total de 1.585 subsidios por un monto de 95.100 UF, para el año 2006.
