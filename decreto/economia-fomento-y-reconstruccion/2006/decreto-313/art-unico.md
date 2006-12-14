@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el artículo 10 del D.S.
+Nº 456 de 1992 del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento del Fondo de Fomento para la Pesca Artesanal, en el sentido de incorporar a continuación de su inciso 2º, los siguientes nuevos incisos tercero y cuarto:
+"Por acuerdo del Consejo, podrán participar de sus reuniones ordinarias y extraordinarias, los consejeros suplentes del sector pesquero artesanal, quienes tendrán derecho a voz, pero en ningún caso podrán intervenir en las votaciones que se realicen para la adopción de sus acuerdos."
+"De igual forma, los consejeros representantes del sector artesanal podrán participar, si así lo acuerda el Consejo, en otras actividades relacionadas con la ejecución y supervisión del programa anual de inversión del Fondo."
