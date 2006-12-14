@@ -1,0 +1,2 @@
+1º.- Prohíbese, desde el 9 de diciembre de 2006 y hasta el 26 de diciembre del mismo año, la circulación de todo tipo de vehículos motorizados por calle Nataniel Cox, entre calle Copiapó y General Gana, de la comuna de Santiago.
+2º.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
