@@ -1,0 +1,2 @@
+Artículo 21. Excepción a reglas sobre traslados.
+La resolución que declara un área no libre de plaga podrá eximir de las obligaciones, prohibiciones y restricciones del presente párrafo a los traslados de especies hidrobiológicas que por sus características, condiciones de traslado o características del organismo que constituye plaga, no representen riesgo alguno de dispersión de la misma. Del mismo modo, podrán quedar eximidos los traslados de artefactos.
