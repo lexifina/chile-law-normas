@@ -1,0 +1,4 @@
+ESTABLECE, COMO MEDIDA DE SALVAGUARDIA DEFINITIVA, SOBRETASA ARANCELARIA AD VALOREM A IMPORTACIONES QUE INDICA
+Núm. 987 exento.- Santiago, 12 de diciembre de 2006.- Vistos: el oficio reservado Nº CD181, del Presidente de la Comisión Nacional, encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de 7 de diciembre de 2006, el acta de la sesión Nº 285 de la misma Comisión, celebrada con fecha 5 de diciembre de 2006, y sus antecedentes, y
+Teniendo presente: lo dispuesto en el artículo 7 del decreto con fuerza de ley Nº 31, de 2005, que aprueba el texto refundido, coordinado y sistematizado de la ley Nº 18.525, el decreto supremo Nº 909 de 1999, del Ministerio de Hacienda; el Nº 1 de la Parte VI del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y la resolución Nº 520, de la Contraloría General de la República, dicto el siguiente:
+Decreto:
