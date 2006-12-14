@@ -1,0 +1,5 @@
+Artículo 15. Condiciones generales.
+Todo traslado de organismos hidrobiológicos vivos, frescos o frescos enfriados, independientemente de su estado de desarrollo, destinado a su ingreso o cultivo en el medio acuático o que durante el traslado suponga contacto con el mismo deberá someterse a las disposiciones del presente párrafo.
+Asimismo, quedarán sometidos a las disposiciones del presente párrafo los traslados de los artefactos definidos en el artículo 3 letra u) del presente reglamento.
+Se excluirán los traslados de organismos hidrobiológicos que hubieren sido transformados total o parcialmente, los que hubieren sido eviscerados y aquellos que no tengan contacto alguno con el medio ambiente acuático.
+Las disposiciones del presente Título se entenderán sin perjuicio de las obligaciones que se deriven de la aplicación del Título X del decreto supremo Nº 319 de 2001, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento de medidas de protección, control y erradicación de enfermedades de alto riesgo para las especies hidrobiológicas.

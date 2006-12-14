@@ -1,0 +1,4 @@
+Artículo 9. Programas.
+El Servicio establecerá, en el plazo de 15 días desde la publicación de la resolución a que se refiere el artículo 4, mediante resolución fundada y previa consulta al Comité, el o los programas de vigilancia, detección, control y/o erradicación de plagas.
+En caso de haberse declarado un área no libre por la presencia de más de una especie constitutiva de plaga, el o los programas deberán contener las medidas para cada una de aquellas presentes en el área.
+Para el caso en que se detectare la presencia de una especie exótica invasiva, el Servicio podrá establecer de inmediato una emergencia de plaga, aplicándose medidas de contingencia conforme a lo señalado en el artículo 13. Tales medidas podrán adoptarse sin la necesidad de que la especie haya constituido previamente una plaga en el país. Para tal efecto el Servicio calificará la magnitud y riesgo del hallazgo.

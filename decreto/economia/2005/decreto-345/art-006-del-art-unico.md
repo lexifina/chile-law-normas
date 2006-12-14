@@ -1,0 +1,2 @@
+Artículo 6. Declaración de áreas libres.
+La Subsecretaría declarará por resolución fundada, previo informe técnico y consulta al Comité, un determinado sector o zona geográfica como área libre. En ella se especificarán la o las especies causantes de plaga de las cuales se encuentra libre, así como el territorio comprendido en la declaración. La declaración será procedente si el área no se encuentra en ninguna de las circunstancias establecidas para la declaración de las áreas no libres, y deberá estar fundada en seguimientos y vigilancia periódicos.
