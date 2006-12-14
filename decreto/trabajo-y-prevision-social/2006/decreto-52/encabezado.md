@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO PARA LA APLICACION DEL INCISO FINAL DEL ARTICULO 2º DE LA LEY Nº 17.322, MODIFICADO POR LA LEY Nº 20.023, QUE FACULTA EL USO DE LA FIRMA MECANIZADA O ELECTRONICA AVANZADA EN LAS RESOLUCIONES DE COBRANZA DE DEUDAS PREVISIONALES O DE SEGURIDAD SOCIAL
+Núm. 52.- Santiago, 12 de septiembre de 2006.- Visto: Lo dispuesto en el Nº 6 del artículo 32 de la Constitución Política de la República y lo prescrito en el inciso final del artículo 2º de la ley Nº 17.322, agregado por la letra e) del Nº 3 del artículo 1º de la ley Nº 20.023.
+Decreto:
+Apruébase el siguiente reglamento para la aplicación del inciso final del artículo 2º de la ley Nº 17.322, modificado por la ley Nº 20.023, que faculta el uso de la firma mecanizada o electrónica avanzada en las resoluciones de cobranza de deudas previsionales o de seguridad social.
