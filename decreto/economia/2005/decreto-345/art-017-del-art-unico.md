@@ -1,0 +1,2 @@
+Artículo 17. Traslado desde áreas no declaradas.
+Los traslados desde áreas no declaradas ubicadas en sectores adyacentes o colindantes con áreas no libres podrán quedar sujetos a los programas que establezca el Servicio, los que para dichas áreas colindantes o adyacentes sólo podrán aplicar las medidas de las letras d), e) y g) del artículo 11, sin perjuicio de lo dispuesto en el artículo 13 del presente reglamento.

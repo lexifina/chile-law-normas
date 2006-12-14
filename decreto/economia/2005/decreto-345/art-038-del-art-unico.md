@@ -1,0 +1,2 @@
+Artículo 38. Relación con otros reglamentos.
+Las disposiciones establecidas en el presente reglamento serán aplicables sin perjuicio de aquellas otras disposiciones reglamentarias y actos de aplicación sobre aguas de lastre y normas de emisión que corresponda ejecutar a otros órganos de la Administración del Estado. La coordinación institucional que pudiere resultar necesaria para la aplicación de dichas disposiciones y las del presente reglamento, así como las aclaraciones e informaciones relevantes para sus destinatarios serán de responsabilidad del Servicio.
