@@ -1,0 +1,1 @@
+Artículo 34. Normas de protección ambiental. Para los efectos de la presunción de la responsabilidad a que se refiere el inciso 1º del artículo 52 de la ley Nº 19.300, las disposiciones del presente reglamento serán consideradas como de protección ambiental.

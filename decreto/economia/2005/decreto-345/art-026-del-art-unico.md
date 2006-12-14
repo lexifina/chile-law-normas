@@ -1,0 +1,4 @@
+Artículo 26. Sistemas de retención o inactivación de organismos.
+Las fuentes potenciales dispersoras deberán contar con uno o más sistemas de retención o destrucción de todo organismo causante de plaga, de manera que éstos no ingresen vivos al cuerpo receptor.
+El Servicio podrá realizar o exigir muestreos y análisis de los desagües o descargas líquidas, a fin de verificar el adecuado cumplimiento de esta disposición. Los programas determinarán la metodología, número y frecuencia de los muestreos, en función del tipo de plaga, el tipo de fuente dispersora y la categoría del área en que se encuentre la fuente potencial dispersora de plaga.
+Las plantas de proceso que no cuenten con un sistema de retención o destrucción de organismos que constituyan plaga no podrán procesar organismos hidrobiológicos procedentes desde áreas no libres.

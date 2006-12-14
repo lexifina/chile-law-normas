@@ -1,0 +1,3 @@
+Artículo 29. Medidas específicas para centros de investigación.
+Los centros de investigación deberán adoptar medidas específicas para el manejo de especies hidrobiológicas sobre las que realizan su actividad o asociadas a éstas, dependiendo de sus características y potencialidades de constituirse en plaga o en vectores de las mismas. Los programas podrán incluir medidas específicas para esta clase de centros, las que necesariamente deberán incluirse y adoptarse tratándose de la investigación relacionada con especies exóticas o especies exóticas invasivas.
+Lo dispuesto en este artículo se aplicará sin perjuicio de lo previsto en el artículo 26 del presente reglamento.
