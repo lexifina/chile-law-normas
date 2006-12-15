@@ -1,0 +1,2 @@
+1.- Apruébase el Plan Regulador Comunal de Santa Juana, Provincia de Concepción, de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano de PRCSJ-1, confeccionado a escala 1:5.000 por el Municipio, documentos que por el presente decreto se aprueban.
+2.- Remítanse todos los antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío, para continuar su trámite de aprobación final.
