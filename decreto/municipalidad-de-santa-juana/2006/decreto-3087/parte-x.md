@@ -1,0 +1,2 @@
+1.- Promúlgase el Plan Regulador Comunal de Santa Juana, de la Provincia de Concepción, de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano de PRCSJ-1, confeccionado a escala 1:5.000 por el Municipio, documentos que por el presente decreto se aprueban.
+2.- Publíquese el presente decreto y texto completo de la ordenanza local en el Diario Oficial de la República de Chile.
