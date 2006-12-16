@@ -213,8 +213,8 @@ da y encontrada libre de
 Tilletia indica (Karnal
 Bunt).
 México En el Certificado
-Fitosanitario oficial AGRICULTURA
-se deberá indicar la Nº 1
+Fitosanitario oficial
+se deberá indicar la
 siguiente Declaración
 Adicional: "La partida
 proviene del Valle de
