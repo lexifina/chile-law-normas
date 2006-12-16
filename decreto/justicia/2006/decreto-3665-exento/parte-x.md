@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Promoción Local", que podrá usar también el nombre de "O.N.G. Corporación de Promoción Local", con domicilio en la provincia de Coyhaique, Undécima Región de Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de diciembre de 2005 y 22 de junio de 2006, ambas otorgadas en la Notaría Pública de Coyhaique, de don Teodoro Patricio Durán Palma.
