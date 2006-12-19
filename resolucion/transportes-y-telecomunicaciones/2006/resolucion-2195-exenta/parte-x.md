@@ -1,0 +1,3 @@
+1º. Prohíbese desde el día 16 al 26 de diciembre del presente año la circulación de todo tipo de vehículos motorizados, en la calzada Sur-Norte (oriente) del eje Punta Arenas-Santa Julia, entre calle Yungay (La Granja) y Aconcagua (La Florida).
+2º. Como consecuencia de lo anterior, el flujo de circulación de la calzada Norte-Sur (poniente) del citado eje, entre Yungay y Aconcagua, deberá ser implementado como bidireccional.
+3º. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
