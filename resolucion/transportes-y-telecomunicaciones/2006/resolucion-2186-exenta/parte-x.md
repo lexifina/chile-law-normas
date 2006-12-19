@@ -1,0 +1,2 @@
+1º.- Prohíbese, desde las 00:00 horas del día 13 de diciembre y hasta el 30 de diciembre del mismo año, la circulación de todo tipo de vehículos motorizados por calle Lo Martínez, entre calles Porto Alegre y José Toribio Medina, de La Pintana.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
