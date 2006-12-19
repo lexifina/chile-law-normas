@@ -1,0 +1,2 @@
+1.- Prohíbese, desde las 6:00 horas del día 11 de diciembre de 2006 y hasta el 26 de diciembre del mismo año, la circulación de todo tipo de vehículos motorizados por calle San Martín, entre Av. Libertador Bernardo O'Higgins (Alameda) y calle Santo Domingo, de comuna de Santiago.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
