@@ -1,0 +1,1 @@
+Artículo cuarto: El servicio de la deuda y las comisiones que se deriven de la utilización del préstamo serán efectuados por la Tesorería General de la República con cargo a los recursos que para tales efectos se dispongan anualmente en el presupuesto de la Subsecretaría de Desarrollo Regional y Administrativo.
