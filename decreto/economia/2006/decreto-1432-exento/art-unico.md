@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el artículo 1° del decreto exento Nº 239, modificado mediante decretos exentos N° 1108 y Nº 1241, todos de 2006, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de señalar que la veda biológica de Raya Dipturus spp., regirá entre el 1º de diciembre y el 15 de enero del año calendario siguiente, ambas fechas inclusive, en las siguientes áreas marítimas:
+a) Mar Territorial y la Zona Económica Exclusiva de la República, continentales e insulares, entre la I y la XII Región.
+b) Aguas interiores comprendidas entre el paralelo 41°28,6' L.S. y el límite sur de la XII Región.
