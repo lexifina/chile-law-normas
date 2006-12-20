@@ -1,0 +1,6 @@
+OFICIALIZA NOMINACION DE LOS MIEMBROS TITULARES Y SUPLENTES DEL CONSEJO NACIONAL DE PESCA EN REPRESENTACION DE LAS ORGANIZACIONES GREMIALES DEL SECTOR LABORAL Y SECTOR PESQUERO ARTESANAL
+Núm. 303.- Santiago, 26 de septiembre de 2006.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 85 de 2003, Nº 217 de 2003, Nº 147 de 2004 y Nº 56 de 2005, todos del Ministerio de Economía, Fomento y Reconstrucción; el Informe de Cómputos elaborado por la Comisión Asesora del Subsecretario de Pesca; la Ley Nº 10.336.
+Considerando:
+Que el artículo 146 de la Ley General de Pesca y Acuicultura dispone que el Presidente de la República deberá oficializar la nominación definitiva de los miembros titulares y suplentes del Consejo Nacional de Pesca.
+Que se ha evacuado el Informe de Cómputos relativo a las nominaciones de los cargos declarados vacantes de los representantes de las organizaciones gremiales legalmente constituidas del sector pesquero artesanal y laboral.
+Decreto:
