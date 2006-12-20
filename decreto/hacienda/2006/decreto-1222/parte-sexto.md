@@ -1,0 +1,1 @@
+Artículo sexto: Desígnase como Asesor Jurídico de la República de Chile, a la Fiscalía de la Tesorería General de la República, para los efectos de los dictámenes que requiera el KfW, en cumplimiento del Contrato de Préstamo.
