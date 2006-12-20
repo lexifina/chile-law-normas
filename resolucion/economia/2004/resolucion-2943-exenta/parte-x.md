@@ -1,1 +1,0 @@
-Por resolución exenta Nº2.943, de 18 de octubre de 2004, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº97103098 presentada por CARLOS VICTOR SANDOVAL DUNKLER, para instalar y operar un centro de cultivo ubicado en sector este de Punta Animo, X Región.
