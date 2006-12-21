@@ -1,0 +1,1 @@
+Artículo 30.- Las avenidas, calles y pasajes y en general todas las vías públicas del Plan Regulador Comunal de Ranquil, son las existentes, las que mantienen sus anchos entre líneas oficiales, salvo aquellos casos en que expresamente se determinen ensanches, prolongaciones o apertura de nuevas vías.

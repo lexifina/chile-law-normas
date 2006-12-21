@@ -1,0 +1,2 @@
+Artículo 16.- El destino Residencial es el definido en la Ordenanza General de Urbanismo y Construcciones.
+Las viviendas podrán consultar el funcionamiento de pequeño comercio, industrias artesanales o el ejercicio de una actividad profesional, en tanto su principal destino subsista como habitacional y no supere el 50% de su superficie. Con todo, cuando estas actividades complementarias a la vivienda sobrepasen la mitad de la superficie edificada de la misma, dichas actividades deberán cumplir con los usos de suelo permitidos para la zona donde se emplazan.

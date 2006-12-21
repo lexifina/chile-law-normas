@@ -1,0 +1,2 @@
+Artículo 28.- Los usos de suelo de Espacios Públicos, de Areas Verdes públicas, fiscales, municipales o privadas, y de Infraestructura de Vialidad, Aguas lluvias, Agua potable y Aguas servidas, se entenderán siempre permitidos en todas las zonas, por lo que no es necesario mencionarlos en cada una de ellas, salvo que expresamente se señalen como prohibidos.
+Asimismo, todos los destinos no indicados como permitidos se entenderán prohibidos.

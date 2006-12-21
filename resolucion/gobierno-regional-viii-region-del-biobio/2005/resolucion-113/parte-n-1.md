@@ -1,0 +1,1 @@
+1. Apruébase el Plan Regulador Comunal de Ranquil, de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Planos PRCÑ-01, PRCNA-01 y PRCSIP-01 elaborados por la I. Municipalidad de Ranquil, documentos que por la presente Resolución se aprueban.
