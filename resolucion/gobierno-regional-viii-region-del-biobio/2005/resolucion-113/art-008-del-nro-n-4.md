@@ -1,0 +1,1 @@
+Artículo 8.- Las disposiciones sobre rasantes y distanciamientos serán las señaladas en el Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones, o en el que corresponda ante una eventual modificación de la Ordenanza General.

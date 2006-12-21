@@ -1,0 +1,1 @@
+Artículo 25.- En las áreas verdes de uso público se deberá considerar la plantación de césped con mezcla municipal, complementada con vegetación baja y con especies arbóreas de hojas perenne y caducas propia de la zona. Todas las calles y avenidas deberán contemplar arborización. El mobiliario de ornato será el que determine la Dirección de Aseo y Ornato de la Municipalidad.

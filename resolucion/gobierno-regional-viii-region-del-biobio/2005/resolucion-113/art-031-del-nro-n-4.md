@@ -1,0 +1,1 @@
+Artículo 31.- Los perfiles geométricos viales, así como el ancho de sus calzadas, el diseño de sus empalmes, puentes y atraviesos, etc., serán definidos en los respectivos proyectos de ingeniería o estudios de vialidad, según corresponda.

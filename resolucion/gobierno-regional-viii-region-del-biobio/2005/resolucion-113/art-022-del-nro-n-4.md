@@ -1,0 +1,3 @@
+Artículo 22.- El destino Area Verde es el definido en la Ordenanza General de Urbanismo y Construcciones.
+La Municipalidad podrá autorizar construcciones en las áreas verdes de uso público, de acuerdo con lo establecido en el artículo 2.1.30 de la Ordenanza General de Urbanismo y Construcciones, o en el que corresponda ante una eventual modificación de éste.
+Sin perjuicio de lo anterior, los nuevos loteos y subdivisiones se atendrán para la definición de las áreas verdes y equipamiento, a lo establecido en los Artículos 2.2.2. al 2.2.8. de la Ordenanza General de Urbanismo y Construcciones, o en los que corresponda ante una eventual modificación de estos.
