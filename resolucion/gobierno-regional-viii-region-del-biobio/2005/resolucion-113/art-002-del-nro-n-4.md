@@ -1,0 +1,1 @@
+Artículo 2.- El área urbana reglamentada por el presente Plan Regulador está definida por el límite urbano de los centros urbanos de Ñipas, Nueva Aldea y San Ignacio de Palomares, que corresponde a las líneas poligonales cerradas entre los puntos 1 al 29 y 1, cuya descripción de puntos y tramos se describen en el Artículo 6 de esta Ordenanza.

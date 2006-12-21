@@ -1,0 +1,4 @@
+Artículo 27.- El presente Plan Regulador comprende las siguientes áreas atendiendo a su grado de consolidación:
+Areas Consolidadas: Son las áreas urbanas que se encuentran total o parcialmente ocupadas por el crecimiento físico del centro urbano, y por lo tanto, presentan un paisaje urbano característico.
+Areas de Extensión Urbana: Son las áreas urbanas planificadas externas a las áreas consolidadas, que presentan aptitudes para recibir el crecimiento urbano en extensión y se emplazan dentro del límite urbano propuesto.
+Areas de Protección y Restricción: Son las áreas planificadas que en razón de su especial naturaleza, pueden presentar diversos grados de ocupación, y están destinadas a usos de suelo específicos como protección y/o restricción. Se incluyen además, en estas áreas las zonas de ocupación condicionada y zonas patrimoniales.
