@@ -1,0 +1,4 @@
+Artículo 19.- El destino Infraestructura es el definido en la Ordenanza General de Urbanismo y Construcciones.
+Este destino se encuentra siempre permitido en el área territorial normada por el presente plan regulador comunal, a excepción de aquellos señalados en el artículo 23 y de los expresamente prohibidos en el artículo 29, ambos de la presente Ordenanza.
+Las antenas de telecomunicaciones requerirán un distanciamiento de 1/3 de su altura total y deberán ser autorizadas por la Dirección de Obras Municipales, de acuerdo a lo señalado en el artículo 2.6.3 de la Ordenanza General de Urbanismo y Construcciones, o en el que corresponda ante una eventual modificación de la Ordenanza General.
+Las restricciones que afecten a las franjas de terrenos destinadas a la protección de líneas de alta tensión, ductos subterráneos, trazados ferroviarios y cauces naturales de agua, serán las que determinen los servicios competentes.
