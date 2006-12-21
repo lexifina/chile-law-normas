@@ -1,0 +1,1 @@
+Exímese del pago de la tributación aduanera única contemplada en el artículo 6º de la ley Nº 17.238, a doña Diana Angélica Roa Sandoval, por el vehículo de características técnicas especiales que importe para su uso según lo dispuesto en la resolución de Hacienda Nº 135, de 2006.
