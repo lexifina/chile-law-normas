@@ -1,0 +1,1 @@
+Artículo 9.- Las disposiciones sobre adosamientos serán las señaladas en el Artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones, o en el que corresponda ante una eventual modificación de la Ordenanza General.
