@@ -1,0 +1,19 @@
+PROMULGA "PLAN REGULADOR COMUNAL DE RANQUIL"
+Núm. 113.- Concepción, 28 de noviembre de 2005.- Considerando:
+a) Ord. Nº 1.347 de fecha 10 de Junio de 2005, del señor Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, mediante el cual se remite el expediente del "Plan Regulador Comunal de Ranquil", para aprobación por parte del Consejo de Gobierno Regional y posterior promulgación;
+b) Ord. Nº 1.514 de fecha 21 de Junio de 2005, del señor Intendente Regional de la Región del Bío Bío, dirigido a la Comisión de Ordenamiento Territorial del Consejo de Gobierno Regional, mediante el cual se envía el expediente administrativo del "Plan Regulador Comunal de Ranquil" para su presentación al Consejo de Gobierno Regional;
+c) Informe Técnico de fecha 3 de mayo de 2005, del Jefe del Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío, que informa favorablemente el proyecto de Plan Regulador de Ranquil, de conformidad a lo establecido en la Memoria Explicativa, Estudio de Factibilidad Sanitaria, Ordenanza Local y los Planos PRCÑ-01, PRCNA-01 y PRCSIP-01 debidamente suscritos;
+d) Ord. Nº 145 de fecha 12 de abril de 2005, del Sr.
+Alcalde I. Municipalidad de Ranquil dirigido al señor Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, a través del cual remite copias del expediente solicitando la aprobación del Plan Regulador de Ranquil;
+e) Certificado Nº 31 de fecha 14 de marzo de 2005, del Sr. Secretario Municipal de la I.
+Municipalidad de Ranquil, donde consta que en Sesión Ordinaria Nº 09 de fecha 07 de marzo de 2005 del Honorable Concejo Municipal de Ranquil, se aprobó por unanimidad el proyecto del Plan Regulador de Ranquil, refrendado por Decreto Nº 230 de fecha 17 de marzo de 2005 del Sr. Alcalde de la I. Municipalidad de Ranquil;
+f) Resolución Exenta Nº 054 de fecha 11 de febrero de 2005, de la Comisión Regional del Medio Ambiente de la Región del Bío Bío, que califica favorablemente el proyecto de Plan Regulador Comunal de Ranquil;
+g) Certificado sin número de fecha 12 de septiembre de 2004, del Sr. Secretario Municipal de la I.
+Municipalidad de Ranquil, donde consta haberse expuesto el proyecto al público durante 30 días más 15 días siguientes para recibir observaciones por escrito, las que fueron respondidas de la misma forma;
+h) Certificado sin número de fecha 05 de agosto de 2004, del Sr. Secretario Municipal de la I.
+Municipalidad de Ranquil, donde consta que en sesión de fecha 05 de agosto de 2004 del Consejo Económico Social Comunal de Ranquil, se aprobó el proyecto Plan Regulador de Ranquil;
+i) Publicaciones efectuadas los días 1 y 8 de agosto de 2004 en el Diario "La Discusión" de Chillán, mediante las cuales el Sr. Alcalde de la I.
+Municipalidad de Ranquil informa e invita a participar a los vecinos de la comuna, de las actividades para la aprobación del Plan Regulador Comunal, incluidas las dos audiencias públicas;
+j) Certificado Nº 1799º14 del 18 de Agosto del 2005 de la Secretaria Ejecutiva y Ministro de Fe del Consejo de Gobierno Regional de la Región del Bío Bío, mediante el cual se acredita que en sesión ordinaria Nº 14 del 17 de Agosto del 2005, se aprobó el proyecto "Plan Regulador Comunal de Ranquil".
+Vistos: Lo dispuesto en el artículo 43º vigente, del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; en los artículos 2.1.10 y 2.1.11 vigentes, del D.S. Nº47 (V. y U.) de 1992, que contiene la Ordenanza General de Urbanismo y Construcciones; lo previsto en los artículos 20 letra f); 24 letra p) y artículo 36 letra c), de la Ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; Ley Nº 18.575 sobre Bases Generales de la Administración del Estado; lo dispuesto en la Resolución Nº 520 de 1996 de la Contraloría General de la República,
+Resuelvo:

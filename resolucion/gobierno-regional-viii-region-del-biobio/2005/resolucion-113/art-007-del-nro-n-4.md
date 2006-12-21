@@ -1,0 +1,1 @@
+Artículo 7.- El significado de los términos "Coeficiente de Ocupación de Suelo, Coeficiente de Constructibilidad, Densidad, Edificación Aislada, Pareada y Continua y Antejardín", es el establecido en la Ordenanza General de Urbanismo y Construcciones.
