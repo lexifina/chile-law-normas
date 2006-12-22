@@ -1,0 +1,2 @@
+1º Apruébase el respectivo contrato directo de concesión suscrito entre este Ministerio de Transportes y Telecomunicaciones y la empresa de Transportes "Buses del Gran Valparaíso S.A.", respecto de la Unidad de Negocio Nº 5, en el marco del proceso de licitación de uso de vías citado en el Visto, y sus respectivos anexos.
+2º El contrato aludido y sus anexos, que por este acto se aprueban, se entenderán que forman parte integrante de la presente resolución.
