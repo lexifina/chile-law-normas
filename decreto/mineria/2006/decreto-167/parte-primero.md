@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la cesión de contrato efectuada con fecha 18 de agosto de 2000, entre Outokumpu Exploraciones S.A. y Exploraciones e Inversiones PD Chile Limitada, la cual fue suscrita por el representante legal de CODELCO-CHILE, y debidamente aprobada por su Directorio por medio de acuerdo Nº38/2005, de fecha 9 de enero de 2006.
