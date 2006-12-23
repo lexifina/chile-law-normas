@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "ADECUACION Y AMPLIACION PARA SALAS CUNA: INSTITUTO PEDRO PRADO Y COLEGIO IGNACIO CARRERA PINTO"
+Lo Prado, 11 de diciembre de 2006.- La Alcaldía decretó hoy:
+Núm. 2.010.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Adecuación y Ampliación para Salas Cuna: Instituto Pedro Prado y Colegio Ignacio Carrera Pinto"; el Memorando N° 248 del Director de Secpla de fecha 6 de diciembre de 2006, mediante el cual remite las bases de la licitación del proyecto ya señalado; el Memorando N° 383 de la Dirección de Asesoría Jurídica de fecha 11 de diciembre de 2006, mediante el cual informa que las bases de que se trata se ajustan a derecho; el visto bueno anotado por el Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
