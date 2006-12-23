@@ -1,0 +1,1 @@
+Artículo segundo: Entiéndanse transferidos a Exploraciones e Inversiones PD Chile Limitada, a contar de la fecha de total tramitación del presente decreto, todos los derechos y obligaciones de titularidad de Outokumpu Exploraciones S.A., dimanantes del decreto supremo N°345, de 15 de diciembre de 1999, del Ministerio de Minería.

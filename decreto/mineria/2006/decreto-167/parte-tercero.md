@@ -1,0 +1,1 @@
+Artículo tercero: Considéranse parte integrante del presente decreto, para todos los efectos legales, todos los anexos precedentemente enumerados, los cuales se adjuntan al presente acto administrativo.
