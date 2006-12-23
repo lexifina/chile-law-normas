@@ -1,0 +1,4 @@
+APRUEBA CONVENIO MANDATO Y LLAMA A PROPUESTA PUBLICA "CONSTRUCCION VEREDAS COMUNA DE LO PRADO"
+Lo Prado, 11 de diciembre de 2006.- La Alcaldía decretó hoy:
+Núm. 2.013.- Vistos: El Convenio Mandato firmado con el Gobierno Regional el 25 de mayo de 2006, para la ejecución del proyecto F.N.D.R., Código BIP 30034864-0, denominado "Construcción veredas comuna de Lo Prado"; las Bases Administrativas, Normas Generales, documentos aprobados por el Gobierno Regional Metropolitano de Santiago, ratificados por resolución exenta Nº 131 de 25 de mayo de 2006; el Memorándum Nº 250 del Director de Secpla de fecha 11 de diciembre de 2006, mediante el cual solicita visto bueno para llamar a propuesta pública para la ejecución del proyecto; el visto bueno anotado por el Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
