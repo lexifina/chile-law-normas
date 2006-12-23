@@ -1,0 +1,2 @@
+Designáse, a contar del 18 de noviembre de 2006, y mientras se provee el cargo de Titular, como Secretario Ejecutivo Suplente, al señor José Antonio Ruiz Fernández, RUT Nº 6.575.059-7, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+El señor José Antonio Ruiz Fernández, mientras ejerza como Secretario Ejecutivo Suplente, conservará la propiedad de su cargo profesional, Nivel I, planta de la Comisión Nacional de Energía.
