@@ -1,0 +1,1 @@
+Acéptase, a contar del 18 de noviembre de 2006, la renuncia voluntaria presentada por el Sr. Pablo José Serra Banfi, RUT Nº 6.577.866-1, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, en el que fue designado por decreto supremo Nº 49, de 20 de marzo de 2006, del Ministerio de Minería.
