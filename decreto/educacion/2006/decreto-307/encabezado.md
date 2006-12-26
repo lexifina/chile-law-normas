@@ -1,0 +1,3 @@
+NOMBRA A DON PATRICIO JOSE SANHUEZA VIVANCO COMO RECTOR DE LA UNIVERSIDAD DE PLAYA ANCHA DE CIENCIAS DE LA EDUCACION
+Núm. 307.- Santiago, 3 de octubre de 2006.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política del Estado; D.F.L. Nº 2, de 1986, de Educación; Ley Nº 19.305; Decreto Supremo de Educación Nº 190, de 2002; Oficio Ord. Nº 114, de 11 de septiembre de 2006, de Secretario General (S) de la Universidad de Playa Ancha de Ciencias de la Educación comunicando a la Sra. Presidenta de la República el resultado de la elección de Rector; Certificados de 31 de agosto y 11 de septiembre, ambos del 2006 de Secretario General (S) de la misma Universidad,
+Decreto:
