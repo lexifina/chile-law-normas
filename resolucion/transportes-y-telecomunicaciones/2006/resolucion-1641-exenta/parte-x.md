@@ -1,0 +1,2 @@
+Agrégase a la Resolución Exenta N° 188, de 29 de enero de 1999, de la Subsecretaría de Telecomunicaciones, el siguiente artículo cuarto:
+"Lo dispuesto en la presente resolución no será obligatorio en aquellos casos en que el concesionario respectivo aplique a sus usuarios modalidades de cobro totalmente independientes de la duración de las comunicaciones, tales como, tarifa plana, tarifa variable por número de comunicaciones, o tarifa asociada a suministro de capacidad".
