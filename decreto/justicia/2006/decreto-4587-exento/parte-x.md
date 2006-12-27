@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Bosque Modelo Chiloé", con domicilio en la provincia de Chiloé, Décima Región de los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de mayo de 2005 y 8 de noviembre de 2006, otorgadas ante los Notarios Públicos de Castro, don Arcadio Pérez Bórquez, la primera, y doña Hilda Torres Mora, Suplente del Titular don Arcadio Pérez Bórquez, la última.
