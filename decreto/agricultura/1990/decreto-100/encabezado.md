@@ -1,6 +1,6 @@
 PROHIBE EL EMPLEO DEL FUEGO PARA DESTRUIR LA VEGETACION EN LAS PROVINCIAS QUE SE INDICAN DURANTE EL PERIODO QUE SE SEÑALA Y LA QUEMA DE NEUMATICOS U OTROS ELEMENTOS CONTAMINANTES
 Santiago, 16 de Julio de 1990.- Hoy se decretó lo que sigue:
-Núm. 100.- Visto: Lo informado por la Coorporación Nacional Forestal mediante ordinario N° 762, de 1990; lo dispuesto en el inciso final del art. 17° del decreto supremo N° 4363, de 1931, del Ministerio de Tierras y Colonización, que contiene el texto refundido de la Ley de Bosques; el artículo 11° del decreto con ley N° 3.557, de 1980; el decreto con fuerza de ley N° 294, de 1960, Orgánico del Ministerio de Agricultura; el artículo 19°. N° 8, de la Constitución Política de la República, y
+Núm. 100.- Visto: Lo informado por la Coorporación Nacional Forestal mediante ordinario N° 762, de 1990; lo dispuesto en el inciso final del art. 17° del decreto supremo N° 4363, de 1931, del Ministerio de Tierras y Colonización , que contiene el texto refundido de la Ley de Bosques; el artículo 11° del decreto con ley N° 3.557, de 1980 ; el decreto con fuerza de ley N° 294, de 1960, Orgánico del Ministerio de Agricultura; el artículo 19°. N° 8, de la Constitución Política de la República, y
 Considerando:
 Que es deber del Estado velar por el derecho a vivir en un medio ambiente libre de contaminación.
 Que durante los meses de Mayo a Agosto aumentan los niveles de contaminación ambiental en la ciudad de Santiago.
