@@ -1,0 +1,3 @@
+PROHIBE EL TRANSITO VEHICULAR EN CALLE PILOTO ULLOA DE LA CIUDAD DE CASTRO EN EL TRAMO Y FORMA QUE INDICA
+Núm. 886 exenta.- Puerto Montt, 25 de octubre de 2006.- Visto: El artículo 118º de la ley Nº 18.290 y la resolución Nº 59/85 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes. Considerando: El fax Nº 3 de 27.07.2006 del Sr. Alcalde de la I. Municipalidad de Castro, que da cuenta de la emergencia producida por el socavamiento del terreno en un tramo de calle Piloto Ulloa que pone en riesgo el tránsito vehicular, el que fue complementado por el Oficio Nº105 de 28.08.2006, de la Sra. Directora de Tránsito de la Municipalidad de Castro,
+Resuelvo:
