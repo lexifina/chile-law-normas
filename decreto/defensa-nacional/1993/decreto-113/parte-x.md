@@ -41,6 +41,13 @@ ALTITUD
 Distancia vertical entre un nivel, punto u
 objeto considerado como punto, y el nivel
 medio del mar.
+Altitud Mínima del Sector
+La altitud más baja que puede usarse y que
+permite conservar un margen vertical mínimo
+de 300 m. (1000 ft), sobre todos los obstáculos
+situados en un área comprendida dentro de un
+sector circular de 46 Km. (25 MN) de radio,
+centrado en una radioayuda para la navegación.
 ALTURA
 Distancia vertical entre un nivel, punto u
 objeto considerado como punto, y una
@@ -95,10 +102,18 @@ CENTRO NACIONAL DE ANALISIS Y PRONOSTICOS
 (C.N.A.)
 Organismo de la Dirección Meteorológica de
 Chile que actúa como Centro Meteorológico
-Nacional Central encargado de elaborar
-y difundir a los centros y subcentros
-Meteorológicos Regionales, información
-meteorológica procesada.
+Sinóptico Nacional Central encargado de
+elaborar y difundir a los centros y
+subcentros Meteorológicos
+Regionales, información meteorológica
+procesada.
+Centro Meteorológico Arturo Merino Benítez
+(CMAMB)
+Organismo de la Dirección Meteorológica de
+Chile, que actúa como centro Meteorológico
+Aeronáutico Central, encargado de elaborar y
+difundir información meteorológica procesada a
+las oficinas meteorológicas de su FIR.
 CENTRO METEOROLOGICO REGIONAL (C.M.R.)
 Dependencia encargada de elaborar y emitir
 pronósticos y análisis a escala regional,
@@ -171,13 +186,7 @@ Medida internacional de presión atmosférica
 equivalente a 1 000 dinas/cm2. Por
 consiguiente, un hPa equivale a un milibar.
 INFORMACION AIRMET:
-Informe que expide una oficina de vigilancia
-meteorológica respecto a la presencia real o
-prevista de determinados fenómenos
-meteorológicos en ruta que puedan afectar a
-la seguridad de los vuelos a baja altura en
-la región de información de vuelo de que se
-trate o en una subzona de la misma.
+ELIMINADA.
 INFORMACION METEOROLOGICA
 Informes meteorológicos, análisis,
 pronósticos y cualquier otra declaración
@@ -224,9 +233,7 @@ superficies o porción del espacio aéreo,
 representada gráficamente en un mapa.
 MEMORANDO CLIMATOLOGICO AERONAUTICO
 DESCRIPTIVO
-Descripción de las principales
-características meteorológicas, de interés
-aeronáutico, para un área o una ruta aérea.
+ELIMINADA.
 MODELO ATMOSFERICO:
 Representación teórica conceptual de la
 atmósfera, expresada mediante ecuaciones
@@ -240,6 +247,11 @@ de presión, 1 013,2 hectopascales (hPa), y
 que está separada de otras superficies
 análogas por determinados intervalos de
 presión.
+Nube de Importancia para las Operaciones
+Una nube en la que la altura de la base es
+inferior a 1500 m (5000 ft) o inferior a la
+altitud mínima de sector más alta, el valor
+que sea más elevado de esos dos.
 OBSERVACION METEOROLOGICA
 La evaluación de uno o más elementos
 meteorológicos.
@@ -249,15 +261,7 @@ vigilancia meteorológica para la región de
 información de vuelo (FIR) y/o región
 superior de la información de vuelo (UIR).
 PRONOSTICO DE AREA GAMET:
-Pronóstico de área en lenguaje claro y
-abreviado para vuelos a baja altura en una
-región de información de vuelo o en una
-subzona de la misma, preparado por la
-oficina meteorológica designada por la
-autoridad meteorológica correspondiente e
-intercambiado con las oficinas
-meteorológicas en regiones de información de
-vuelo adyacentes.
+ELIMINADA.
 PISTA
 Area rectangular definida en un aeródromo
 terrestre preparada para el aterrizaje y el
@@ -267,8 +271,8 @@ Plan del explotador para la realización
 segura del vuelo, basado en la consideración
 de la performance de la aeronave, en otras
 limitaciones de utilización y en las
-condiciones meteorológicas previstas a la
-ruta que ha de seguirse y a los aeródromos
+condiciones meteorológicas previstas en la
+ruta que ha de seguirse y en los aeródromos
 de que se trate.
 PRONOSTICO
 Declaración de las condiciones
@@ -306,11 +310,10 @@ SISTEMA NACIONAL DE PRONOSTICOS
 Sistema coordinador mediante el cual los
 Centros Meteorológicos Regionales
 Nacionales, suministran servicios
-meteorológicos aeronáuticos normalizados.
+de pronósticos meteorológicos aeronáuticos
+normalizados.
 SUBCENTRO METEOROLOGICO REGIONAL (SMR)
-Dependencia encargada de expedir y divulgar
-información meteorológica para espacios
-aéreos, rutas y terminales a su cargo.
+ELIMINADA.
 SUPERFICIE ISOBARICA TIPO
 Superficie isobárica utilizada con carácter
 mundial para representar y analizar las
@@ -337,6 +340,26 @@ Acción de notificar oportunamente
 cualquier condición meteorológica
 adversa que pueda afectar a las
 operaciones de vuelo.
+Visibilidad
+En sentido aeronáutico se entiende por
+visibilidad el valor más elevado entre los
+siguientes:
+a) La distancia máxima a la que pueda verse y
+reconocerse un objeto de color negro de
+dimensiones convenientes, situado cerca del
+suelo, al ser observado ante un fondo
+brillante;
+b) La distancia máxima a la que puedan verse e
+identificarse las luces de aproximadamente
+1000 candelas ante un fondo no iluminado.
+Visibilidad Reinante
+El valor de la visibilidad, observado de
+conformidad con la definición de "visibilidad",
+al que se llega o del cual se excede dentro de
+un círculo que cubre por lo menos la mitad del
+horizonte o por lo menos en la mitad de la
+superficie del aeródromo. Estas áreas podrían
+comprender sectores contiguos o no contiguos.
 ZONA DE JURISDICCION:
 Zona geográfica para la cual un Centro
 Meteorológico Regional tiene la
@@ -349,9 +372,16 @@ umbral, destinada a que los aviones que
 aterrizan hagan el primer contacto con la
 pista.
 1.2 Expresiones de significado restringido.
-1.2.1 Para los efectos de este reglamento, las
-expresiones que a continuación se indican,
-se utilizan con el siguiente significado:
+En relación con este Reglamento, las
+expresiones siguientes se utilizan con el
+significado restringido que se indica a
+continuación para evitar confusiones entre
+el Servicio Meteorológico considerado como
+entidad administrativa y el servicio que
+ésta suministra, se ha usado "autoridad
+meteorológica" para indicar el primer
+concepto y "servicio" para indicar el
+segundo;
 a) SUMINISTRAR
 Se usa únicamente en relación con el
 suministro de servicios;
@@ -391,21 +421,27 @@ navegación aérea.
 2.1.3 De acuerdo con el Convenio de Aviación Civil
 Internacional, y en conformidad a la Ley
 Orgánica de la Dirección General de
-Aeronáutica Civil, correponde a la Dirección
+Aeronáutica Civil, corresponde a la Dirección
 Meteorológica de Chile suministrar servicio
 meteorológico a la navegación aérea Nacional
-e Internacional. Subsecuentemente, dicha
+e Internacional. Consecuentemente, dicha
 Dirección Meteorológica podrá proponer las
 disposiciones complementarias de detalle de
 este normativa respecto de aquellas
 materias que, por su carácter, son
 susceptibles de frecuentes cambios, las que
 serán emitidas directamente por la mencionada
-Dirección General mediante Procedimiento
-derivados del presente Reglamento (DAP) o
-Normas aeronáuticas (DAN) sobre la materia,
-conforme a sus atribuciones legales.
-2.2. Suministro y uso de la información
+Dirección General mediante Procedimientos
+(DAP) o Normas Aeronáuticas (DAN), sobre
+la materia y derivados del presente
+Reglamento.
+2.1.4 La autoridad Meteorológica designada
+cumple con los requisitos de la OMM y
+OACI en cuanto a calificaciones e
+instrucción del personal meteorológico
+que suministra servicios para la
+navegación aérea internacional.
+2.2. Suministro, Calidad y uso de la información
 meteorológica.
 2.2.1 El servicio meteorológico para la
 navegación aérea a suministrar, se
@@ -416,6 +452,23 @@ disponibles en cada lugar.
 al personal aeronáutico se actualizará y
 presentará de tal forma que exija un mínimo
 de interpretación por parte de los usuarios.
+2.2.3 Para satisfacer la finalidad del
+servicio, la Autoridad meteorológica
+establece y aplica un sistema organizado
+que comprende normas y procedimientos
+que incrementa la calidad de la
+información meteorológica que ha de
+suministrarse a los usuarios indicados
+en 2.1.2.
+2.2.4 El intercambio de información
+meteorológica para fines operacionales,
+se incluye en el sistema organizado
+indicado en 2.2.3, en cuanto a
+procedimientos de verificación, de
+convalidación y supervisión de la
+conformidad de transmisión de los
+mensajes y boletines que es necesario
+intercambiar.
 2.3 Solicitud o cambios de servicios.
 2.3.1 El explotador que necesite servicio
 meteorológico, o cambios en el servicio
@@ -424,12 +477,12 @@ meteorológica competente con suficiente
 anticipación.
 2.3.2 El explotador que necesite servicio
 meteorológico lo notificará a la autoridad
-meteorológica respectiva, cuando:
-a) se proyecten nuevas rutas o nuevos tipos
+meteorológica respectiva, cuando se:
+a) proyecten nuevas rutas o nuevos tipos
 de operaciones;
-b) se tengan que hacer cambios de carácter
+b) tengan que hacer cambios de carácter
 duradero en las operaciones regulares, y
-c) se proyecten otros cambios que afecten al
+c) proyecten otros cambios que afecten al
 suministro del servicio meteorológico.
 Esta información contedrá todos los detalles
 necesarios para que la Dirección
@@ -472,42 +525,43 @@ miembros de las tripulaciones, personal
 de operaciones u otros usuarios, de
 acuerdo a los medios disponibles;
 e) exhibir la información meteorológica
-disponible; y
+disponible;
 f) intercambiar información meteorológica.
-3.1.2.1 Las funciones antes señaladas se cumplirán
-a través de los siguientes Centros,
-Subcentros y Estaciones meteorológicas
-existentes:
-a) Centro Nacional de Análisis y
-Pronósticos, que entrega información
-meteorológica en tiempo real y
-pronosticada, para ser empleada por
-los Centros y Subcentros Meteorológicos
-Regionales, como material básico para
-efectos de análisis y pronósticos.
-b) Centros Meteorológicos Regionales, que
-efectúan análisis meteorológicos
-expiden y divilgan pronósticos
-para las rutas y/o para los FIR
-correspondientes. Su ámbito de acción
-es coincidente con la extensión de
-cada una de las cinco Regiones de
-Información de Vuelo (FIR), en que se
-encuentra dividido el país, cuyos
+g) Proporcionar la información recibida sobre
+actividad volcánica precursora de erupción,
+erupciones volcánicas o nubes de cenizas
+volcánicas a la dependencia de servicios
+de tránsito aéreo, a la dependencia de
+servicios de información aeronáutica y la
+oficina de vigilancia meteorológica
+asociada según lo convenido entre las
+autoridades meteorológicas y ATS
+interesadas;
+h) Preparar y difundir información SIGMET y
+otra información relativa a su zona de
+responsabilidad;
+i) Proporcionarán información SIGMET, y cuando
+se requiera, otras informaciones
+meteorológicas a las dependencias de los
+servicios de tránsito aéreo asociadas.
+3.1.2.1 Las funciones antes señaladas se
+cumplirán a través del Centro
+Meteorológico Arturo Merino Benítez y
+Centros Meteorológicos Regionales, los
+cuales efectúan análisis
+meteorológicos, expiden y divulgan
+pronósticos para las rutas y/o para
+las áreas de responsabilidad
+meteorológica correspondientes, cuyos
 límites geográficos se presentan
-publicados como Apéndice ''A'' en el
-Reglamento de Servicios de Tránsito
-Aéreo DAR-11.
-c) Subcentros Meteorológicos Regionales,
-unidades meteorológicas encargadas de
-expedir y divulgar pronósticos para las
-rutas y terminales que tengan a su cargo.
-d) Estaciones Meteorológicas Aeronáuticas
-(EMA), que tienen como objetivo
-suministrar información meteorológica
-aeronáutica para satisfacer las
-necesidades locales, para cuyo efecto
-se encuentran ubicadas en los distintos
+publicados como Anexo "A".
+3.1.2.2 Además de los Centros Meteorológicos
+anteriormente mencionados, las
+Estaciones Meteorológicas Aeronáuticas
+(EMA) suministran información
+meteorológica proveniente de dichos
+Centros, para satisfacer las
+necesidades locales en los distintos
 aeródromos del país.
 CAPITULO 4
 Estaciones y Observaciones Meteorológicas.
@@ -517,9 +571,16 @@ podrá establecer en los aeródromos y
 otros puntos del territorio nacional,
 las estaciones meteorológicas que sean
 necesarias para la navegación aérea.
-4.1.2 Las estaciones meteorológicas aeronáuticas
-efectuarán observaciones ordinarias y
-especiales.
+4.1.2 Las estaciones meteorológicas
+aeronáuticas efectuarán observaciones
+ordinarias a intervalos fijos. En los
+aeródromos, las observaciones ordinarias
+se completarán con las observaciones
+especiales cuando ocurran cambios
+especificados en el "Procedimiento para
+la Elaboración de Observaciones
+Meteorológicas de Superficie e Informes
+Ordinarios y Especiales.
 4.1.3 En las estaciones meteorológicas
 aeronáuticas, los instrumentos
 meteorológicos deberán instalarse, funcionar
@@ -532,27 +593,30 @@ estaciones meteorológicas sean
 inspeccionadas con la frecuencia suficiente
 para asegurar una observación de un alto
 grado de calidad.
-4.2 Observaciones Meteorológicas.
-4.2.1 En los aeródromos, las observaciones
-ordinarias se efectuarán cada una hora, las
-que se complementarán con observaciones
-especiales al ocurrir cambios
-significativos. Estos cambios significativos
-que originen observaciones especiales, serán
-especificados en los Procedimientos
-correspondientes.
-4.2.2 En los aeródromos donde existan estaciones
-meteorológicas se harán observaciones
-durante las 24 horas cada día, a menos que
-exista otro acuerdo entre la Dirección
-Meteorológica de Chile y la autoridad
-competente que corresponda.
-4.2.3 La Autoridad Meteorológica Competente, en
-coordinación con la Autoridad del Servicio
-de Tránsito Aéreo, los explotadores y demás
-interesados, establecerá una lista de
-criterio respecto a las observaciones
-especiales.
+4.2 Observaciones e Informes Ordinarios
+4.2.1 En los aeródromos se harán observaciones
+ordinarias durante las 24 horas de cada
+día, a menos que se acuerde otra cosa
+entre la autoridad meteorológica, la
+autoridad ATS competente y el explotador
+interesado. Tales observaciones se harán
+cada una hora.
+4.2.2 Los informes de las observaciones
+ordinarias se expedirán como:
+a) Informes ordinarios locales (MET
+REPORT) solamente para su difusión en
+el aeródromo (previstos para las
+aeronaves que lleguen y que salgan); y
+b) METAR para su difusión a otros
+aeródromos fuera del aeródromo de
+origen (previstos principalmente para
+la planificación del vuelo)
+4.2.3 En los aeródromos que no estén en
+funcionamiento las 24 horas del día de
+conformidad con 4.2.1, se expedirán METAR
+antes de que se reanuden las operaciones
+en el aeródromo, en conformidad con el
+acuerdo regional de navegación aérea.
 4.2.4 Las observaciones efectuadas en los
 aeródromos deberán incluir la información
 sumplementaria de que se disponga, respecto a
@@ -564,6 +628,110 @@ y ascenso.
 especiales se prepararán conforme a claves
 meteorológicas internacionales establecidas
 para estos efectos.
+4.3 Observaciones e Informes Especiales
+4.3.1 La autoridad meteorológica, en acuerdo
+con la autoridad ATS competente, los
+explotadores y demás interesados,
+establecerá una lista de los criterios
+respecto a las observaciones especiales,
+las cuales se especifican en
+"Procedimiento para la elaboración de
+observaciones meteorológica de superficie
+e informes ordinarios y especiales".
+4.3.2 Los informes de observaciones especiales
+se expedirán como:
+a) Informes especiales locales (SPECIAL)
+solamente para su difusión en el
+aeródromo de origen (previstos para
+aeronaves que lleguen y que salgan); y
+b) SPECI para su difusión a otros
+aeródromos fuera del aeródromo de
+origen (previstos principalmente para
+la planificación del vuelo).
+4.3.3 En los aeródromos que no estén en
+funcionamiento las 24 horas del día de
+conformidad con 4.3.1, se expedirán
+SPECI, según sea necesario, una vez
+reanudada la expedición de METAR.
+4.4 Contenido de los Informes
+4.4.1 Los informes locales ordinarios y
+especiales, y los METAR y SPECI
+contendrán los siguientes elementos en el
+orden indicado:
+a) Identificación del tipo de informe;
+b) Indicador de lugar;
+c) Hora de observación;
+d) Identificación de un informe
+automatizado o perdido, de ser
+aplicable;
+e) Dirección y velocidad del viento en la
+superficie;
+f) Visibilidad;
+g) Alcance visual en la pista, cuando
+proceda;
+h) Tiempo presente;
+i) Cantidad de nubes, tipo de nubes
+(únicamente en el caso de nubes
+cumulonimbus y cumulus en forma de
+torre) y altura de la base de las
+nubes o, donde se mida, la visibilidad
+vertical;
+j) Temperatura del aire y del punto de
+rocío;
+k) QNH
+l) Tendencia
+4.4.2 Además de los elementos enumerados en
+4.4.1, se incluirá en los informes
+locales ordinarios y especiales, y en los
+METAR y SPECI la información
+suplementaria que se ha de colocar
+después del elemento k.
+4.4.3 La información suplementaria que se debe
+incluir en los informes ordinarios y
+especiales está contenida en el
+"Procedimiento para la elaboración de
+observaciones meteorológicas de
+superficie e informes ordinarios y
+especiales".
+4.5 Notificación de la Información
+Meteorológica a partir de Sistemas
+Automáticos de Observación
+Cuando se utilicen sistemas automáticos
+de observación, durante las horas fuera
+de funcionamiento del aeródromo, se
+expedirán METAR y SPECI a partir de estos
+sistemas y deberán ser calificados con la
+palabra "AUTO".
+4.6 Observaciones e Informes de Actividad
+Volcánica
+Los casos de actividad volcánica
+precursora de erupción, de erupciones
+volcánicas y de nubes de cenizas
+volcánicas se notificarán sin demora a
+la dependencia de servicios de tránsito
+aéreo, a la dependencia de los servicios
+de información aeronáutica y a la oficina
+de vigilancia meteorológica asociadas. La
+notificación se efectuará mediante un
+informe de actividad volcánica,
+incluyendo los siguientes datos en el
+orden indicado:
+a) Tipo de mensaje, Informe de Actividad
+Volcánica;
+b) Identificador de la estación,
+indicador de lugar o nombre de la
+estación;
+c) Fecha/hora del mensaje;
+d) Emplazamiento del volcán y nombre, si
+se conociera; y
+e) Descripción concisa del suceso,
+incluso, según corresponda, el grado
+de intensidad de la actividad
+volcánica, el hecho de una erupción,
+con su fecha y hora, y la existencia
+en la zona de una nube de cenizas
+volcánicas junto con el sentido de su
+movimiento y su altura.
 CAPITULO 5.
 Aeronotificaciones (AIREP).
 5.1 Suministro y entrega.
@@ -626,55 +794,28 @@ suministre servicio meteorológico a un
 vuelo solicite determinados datos; o bien
 b) por acuerdo entre una Autoridad
 Meteorológica Competente y un explotador.
-5.3 Registro y contenido de las
-aeronotificaciones.
-Las observaciones ordinarias y especiales,
-se registrarán en el formulario AIREP cuyo
-modelo y características están contenidos
-en los Procedimientos (DAP) respectivos.
-Dicho formato incluye en detalle la
-siguiente información:
-a) Identifiación de la aeronave,
-b) posición,
-c) hora,
-d) nivel de vuelo o altitud,
-e) temperatura del aire y viento,
-f) turbulencia y engelamiento,
-g) cenizas volcánicas,
-h) identificación de la posición siguiente
-y hora estimada sobre este punto, e
-i) información suplementaria.
-5.4 Notificación durante el vuelo.
-Las observaciones de aeronaves se notificarán
-por enlace de datos aeroterrestres. En los
-casos que no se cuente con enlace de datos
-aeroterrestres o el mismo no sea adecuado,
-se notificarán las observaciones de aeronave
-por comunicaciones orales.
-5.4.1 Las observaciones de aeronaves se notificarán
-durante el vuelo, en el momento en que se
-haga la observación o tan pronto como sea
-posible al Centro de Control de Area
-correspondiente, el cual debe informarlo a
-la brevedad al Centro Meteorológico Regional
-de la zona jurisdiccional, con el objeto de
-que la información sea utilizada como base
-para los pronósticos aeronáuticos del área
-de donde se generó.
-5.5 Notificación posterior al vuelo.
-Al llegar un vuelo al aeródromo,
-el explotador o un miembro de la
-tripulación de vuelo entregará a la Oficina
-Meteorológica de aeródromo, el formulario
-AIREP completado. Si no hay Oficina
-Meteorológica o si dicha oficina no es de
-fácil acceso para los miembros de las
-tripulaciones de vuelo que llegan, el
-formulario completo se despachará de
-conformidad con arreglos locales hechos por
-la Autoridad Meteorológica Competente y el
-explotador.
-5.6. Intercambio de aeronotificaciones entre
+5.3 Notificación durante el vuelo
+5.3.1 Las observaciones de aeronaves se
+notificarán por enlace de datos
+aeroterrestres. En los casos que no se
+cuente con enlace de datos
+aeroterrestres, o el mismo no sea
+adecuado, se notificarán las
+observaciones de aeronave por
+comunicaciones orales.
+5.3.2 Las observaciones de aeronave se
+notificarán durante el vuelo, en el
+momento en que se haga la observación o
+tan pronto como sea posible al Centro de
+Control de Area correspondiente, el cual
+debe informarlo a la brevedad al Centro
+Meteorológico Regional de la zona
+jurisdiccional, con el objeto que la
+información sea utilizada como base para
+los pronósticos aeronáuticos del área de
+donde se generó y se incorporen a los
+modelos numéricos de predicción.
+5.4. Intercambio de aeronotificaciones entre
 Oficinas Meteorológicas.
 Las Aeronotificaciones recibidas por
 una Oficina Meteorológica se cursarán al
@@ -687,215 +828,191 @@ CAPITULO 6.
 Pronósticos
 6.1 Interpretación y Utilización de los
 Pronósticos.
-Debido a la variabilidad de los elementos
-meteorológicos en el espacio y en el
-tiempo; a las limitaciones de las técnicas
-de predicción y a las limitaciones impuestas
+6.1.1 Debido a la variabilidad de los elementos
+meteorológicos en el espacio y en el tiempo;
+a las limitaciones de las técnicas de
+predicción y a las limitaciones impuestas
 por las definiciones de algunos de ellos, el
 valor especificado de cualesquiera de los
 elementos dados en un pronóstico se
 entenderá por el destinatario como el valor
 más probable que puede tener dicho elemento
 durante el período de pronóstico.
-Análogamente, cuando en un pronóstico se da
-la hora en que ocurre o cambia un elemento,
-esta hora se entenderá como la más probable.
-6.2 Contenido de un Pronóstico.
-Un pronóstico contendrá principalmente los
-siguientes elementos:
-a) viento de superficie,
-b) visibilidad,
-c) condiciones meteorológicas,
-d) nubosidad, y
-e) temperatura máxima y mínima del
-período y hora prevista.
-6.3 Precisión y validez del Pronóstico.
-6.3.1 Si la precisión de un pronóstico no se
-ajusta a los límites operacionales señalados
-en el Apéndice "A", será necesario emitir
-una enmienda al citado pronóstico.
-6.3.2 La emisión de un nuevo pronóstico cancela
+Análogamente, cuando en un pronóstico se
+proporciona la hora en que ocurre o cambia
+un elemento, esta hora se entenderá como la
+más probable.
+6.1.1.1 En el Anexo "A" figura orientación sobre la
+precisión de los pronósticos
+operacionalmente conveniente.
+6.1.2 La emisión de un nuevo pronóstico cancela
 automáticamente cualquier pronóstico del
 mismo tipo expedido previamente para el
 mismo lugar y por igual período o parte de
 éste.
-6.4 Designación y tipos de Pronósticos.
-La Autoridad Meteorológica Nacional
-designará las unidades meteorológicas
-encargadas de preparar y expedir, con
-arreglo a los Procedimientos (DAP)
-correspondientes, los siguientes tipos de
-pronósticos:
-a) De aeródromo,
-b) de aterrizaje y despegue,
-c) de ruta, y
-d) para vuelos a poca altura
-6.4.1 Pronósticos de Aeródromo
-6.4.1.1 La Dirección Meteorológica de Chile
-designará los Centros Meteorológicos
-Regionales (CMR) y Subcentros (SMR) que se
-encargarán de preparar y expedir los
-pronósticos de aeródromos conforme a los
-intervalos que ésta determine.
-6.4.1.2 Todo pronóstico de aeródromo consistirá en
-una declaración concisa, para un período
-determinado, de las condiciones
-meteorológicas previstas.
-6.4.1.3 Los pronónosticos de aeródromos
-y las enmiendas a los mismos que
-se difundan o se intercambien
-entre Centros Meteorológicos, se
-efectuarán conforme a los procedimientos
-internacionales adoptados por la Dirección
-Meteorológica de Chile.
-6.4.2 Pronósticos de aterrizaje y despegue.
-Los pronosticos de aterrizaje y despegue
-consistirán en una declaración concisa y
-clara de las condiciones meteorológicas
-previstas para el aeródromo de que se
-trate y contendrán alguno o todos los
-elementos indicados en 6.2.
-6.4.2.1 Pronósticos de aterrizaje.
-Los pronósticos de aterrizaje serán
-preparados por los Centros o Subcentros
-designados por la Dirección Meteorológica de
-Chile, en forma de Pronóstico completo o de
-Pronóstico tipo tendencia, según se
-determine y tendrán por objeto satisfacer
-las necesidades de los usuarios locales, y
-de las aeronaves que se encuentran
-aproximadamente a una hora de vuelo del
-aeródromo.
-6.4.2.1.1 Validez de los pronósticos de aterrizaje.
-La validez de un pronóstico de aterrizaje
-completo no excederá de dos horas a partir
-de la hora de expedición y el Pronóstico de
-tipo tendencia tendrá una validez de 2 horas
-a partir de la hora del informe.
-6.4.2.2 Pronósticos de despegue.
-Los pronósticos de despegue serán preparados
-por los Centros y Subcentros designados por
-la D.M.C. en forma concisa y contendrán
-información sobre las condiciones
-meteorológicas previstas para la (las)
-pista(s) en uso. Se cursarán a solicitud de
-los explotadores o miembros de la
-tripulación de vuelo.
-6.4.2.2.1 Validez de los Pronósticos de despegue.
-Los pronósticos de despegue tendrán validez
-dentro de las 3 horas anteriores a la hora
-prevista de salida, por lo cual deberán ser
-requeridas dentro de ese período.
-6.4.3 Pronósticos de ruta.
-Los pronósticos de ruta serán preparados
-por los Centros Meteorológicos Regionales
-designados por la Dirección Meteorológica
-de Chile y consistirán en una declaración
-de las condiciones meteorológicas previstas
-para las rutas, dentro de un área
-determinada y contendrán el comportamiento
-esperado de las siguientes variables:
-temperaturas y vientos en altitud,
-nubosidad y los fenómenos meteorológicos
-significativos en ruta, además de indicar
-los eventuales cambios que se puedan
-producir durante el período de validez.
-6.4.3.1 Validez y frecuencia de emisión de
-pronósticos de ruta.
-El período de validez y la frecuencia con
-que se expiden los pronósticos serán
-determinados por la Autoridad Aeronáutica
-en consulta con los usuarios, y de acuerdo
-con los lineamientos y rangos de cobertura
-establecidos por la DMC con el propósito de
-cubrir las áreas y rutas del país.
-6.4.4 Pronósticos para vuelos a poca altura.
-Los pronósticos para vuelos a poca altura
-serán preparados por los Centros
-Meteorológicos Regionales designados por la
-Dirección Meteorología de Chile y estarán
-orientados específicamente a la
-aeronavegación que opera bajo el nivel de
-vuelo 150 (15.0000 ft). Se elaborarán en
-lenguaje claro y abreviado como pronósticos
-de área en formato GAMET, empleando los
-valores numéricos y abreviaturas aprobadas
-por la Organización de Aviación
-Internacional (OACI). (Ver Apéndice ''B'').
-6.4.4.1 Los pronósticos para vuelos a poca altura
-respaldarán la expedición de la información
-AIRMET e incluirán dos secciones: la Sección
-I relativa a la información sobre fenómenos
-peligrosos en ruta, y la Sección II
-relacionada con la información adicional
-que requieren los vuelos a poca altura.
-6.4.4.2 La frecuencia y el período de validez de
-los pronósticos para vuelos a poca altura
-será de seis horas.
+6.2 Pronósticos de Aeródromo
+6.2.1 Los pronósticos de aeródromo serán
+preparados por el Centro Meteorológico AMB
+y los Centros Meteorológicos Regionales de
+la Dirección General de Aeronáutica Civil.
+6.2.2 Los pronósticos de aeródromo se expedirán
+con un mínimo de 2 horas de antelación
+previo a la validez y consistirán en una
+declaración concisa de las condiciones
+meteorológicas previstas en un período de 24
+horas.
+6.2.3 Los pronósticos de aeródromo y las enmiendas
+de los mismos se expedirán como TAF e
+incluirán la siguiente información en el
+orden indicado:
+a) Identificación del tipo de pronóstico;
+b) Indicador de lugar;
+c) Fecha y hora de expedición del
+pronóstico;
+d) Fecha y período de validez del
+pronóstico;
+e) Vientos de superficie;
+f) Visibilidad;
+g) Condiciones meteorológicas;
+h) Nubes; e
+i) Cambios significativos previstos de uno
+o más de estos elementos durante el
+período de validez.
+6.2.4 Las oficinas meteorológicas que preparan TAF
+mantendrán en constante estudio los
+pronósticos, y cuando sea necesario
+expedirán enmiendas sin demora. La longitud
+de los mensajes de pronósticos y el número
+de cambios en el pronóstico se mantendrán al
+mínimo posible.
+6.3 Pronósticos de Aterrizaje y Despegue.
+6.3.1 Los pronósticos de aterrizaje y despegue
+deberán ser preparados en los Centros
+Meteorológicos designados por la Dirección
+Meteorológica de Chile. Tales pronósticos
+tienen por objeto satisfacer las necesidades
+de los usuarios locales y de las aeronaves
+que se encuentren aproximadamente a una hora
+de vuelo del aeródromo.
+6.3.2 Los pronósticos de aterrizaje y despegue se
+prepararán en forma de pronóstico tipo
+Tendencia (TREND).
+6.3.3 El pronóstico de tendencia consistirá en una
+declaración concisa de los cambios
+significativos previstos en las condiciones
+meteorológicas en ese aeródromo, que se
+adjuntará al informe local ordinario o
+especial, o a un METAR o SPECI. El período
+de validez de un pronóstico de tendencia
+será de 2 horas a partir de la hora del
+informe que forma parte del pronóstico de
+aterrizaje.
+6.4 Pronósticos de Despegue
+6.4.1 Los pronósticos para el despegue se
+prepararán en el Centro Meteorológico AMB y
+Centros Meteorológicos Regionales de la
+Dirección Meteorológica de Chile en forma
+concisa y contendrán información sobre las
+condiciones meteorológicas previstas para la
+(las) pista (s) en uso.
+6.4.2 A solicitud, se proporcionará a los
+explotadores y miembros de la tripulación de
+vuelo un pronóstico de despegue, válido para
+la hora de despegue requerida y contendrá
+Viento, Temperatura, QNH y QFE.
+6.5 Pronósticos de Ruta.
+6.5.1 Los pronósticos de ruta los prepararán los
+Centros Meteorológicos designados por la
+Dirección Meteorológica de Chile, y se
+expedirán con un mínimo de 2 horas de
+antelación previo a la validez. Estos
+contendrán los vientos en altitud, las
+temperaturas en altitud, los fenómenos
+meteorológicos significativos en ruta, las
+nubes asociadas, la altitud de la isoterma
+cero, información del Jet Stream y
+Tropopausa cuando corresponda.
+6.5.2 Las oficinas meteorológicas que preparan
+pronósticos de ruta, mantendrán los
+pronósticos en continua revisión y expedirán
+enmiendas según sea necesario.
 CAPITULO 7
-Información Sigmet y Airmet, avisos de aeródromos
-y avisos de gradiente o cizalle del viento.
-7.1 Información SIGMET.
+Información SIGMET, Avisos de Aeródromos y Avisos
+de Gradiente o Cizalle del Viento
+7.1 Información SIGMET"
 7.1.1 La información SIGMET será expedida por un
-Centro Meteorológico Regional y consistirá
-en una descripción concisa de fenómenos
-meteorológicos específicos que puedan
-encontrarse en ruta y afectar la seguridad
-de las operaciones de aeronaves. Asimismo
-contendrá la evolución de esos fenómenos en
-el tiempo y en el espacio e incluirá el
-acaecimiento y/o la probabilidad que dicho
-fenómento ocurra a niveles de vuelo
+Centro Meteorológico designado por la
+Dirección Meteorológica de Chile y
+consistirá en una descripción concisa de
+fenómenos meteorológicos específicos que
+puedan encontrarse en ruta y afectar la
+seguridad de las operaciones de aeronaves.
+Asimismo, contendrá la evolución de esos
+fenómenos en el tiempo y en el espacio e
+incluirá al acaecimiento y/o la probabilidad
+que dicho fenómeno ocurra a niveles de vuelo
 subsónico o transónico.
-7.1.2 Los mensajes SIGMET se redactarán en
-lenguaje claro abreviado, usando las
-abreviaturas de la OACI aprobadas y valores
-alfanuméricos que no exigen explicación,
-complementados con el vocabulario nacional,
-tomado en su acepción corriente en aviación.
-7.2 Información AIRMET.
-7.2.1 La información AIRMET será expedida por
-los Centros Meteorológicos Regionales,
-teniendo presente la densidad del tránsito
-aéreo por debajo del nivel 150.
-7.2.2 La información AIRMET entregará una
-descripción concisa en lenguaje claro y
-abreviado del acaecimiento o acaecimiento
-previsto de fenómenos meteorológicos en
-ruta especificados que no hayan sido
-incluidos en la Sección I de los pronósticos
-de área en formato GAMET y que puedan
-afectar a la seguridad de vuelo,
-considerando además la evolución de estos
-fenómenos en el tiempo y en el espacio.
-7.3 Avisos de Aeródromos.
-Los avisos de aeródromos darán información
-concisa en lenguaje claro acerca de las
-condiciones meteorológicas que podrían
-tener un afecto adverso en las aeronaves
-en tierra, inclusive aeronaves estacionadas,
-y en las instalaciones y servicios del
-aeródromo. Los Centros o Subcentros
-designados para suministrar servicio a ese
-aeródromo expedirán avisos, de acuerdo
-con los arreglos locales, a:
-7.3.1 SUPRIMIDO
-7.4 Avisos de Gradiente o Cizalle del Viento.
-7.4.1 Los avisos de gradiente o cizalle de viento
-deberán dar información concisa de la
-presencia observada o prevista de gradiente
-o cizalle del viento que pudiera afectar
-adversamente a las aeronaves en la
-trayectoria de aproximación o en la
+7.1.2 El período de validez de los mensajes SIGMET
+no excederá de 4 horas y se expedirán con
+una antelación no mayor a 4 horas antes de
+la hora prevista de acaecimiento de los
+fenómenos.
+7.1.3 Los mensajes SIGMET relativos a nubes de
+cenizas volcánicas, se expedirán hasta 12
+horas antes del inicio de la validez, o tan
+pronto como sea posible si no se cuenta con
+dicho aviso anticipado sobre la existencia
+de estos fenómenos. Los SIGMET relativos a
+nubes de ceniza volcánica deberán
+actualizarse cada 6 horas.
+7.1.4 En el caso especial de los mensajes SIGMET
+relativos a nubes de cenizas volcánicas se
+incluirá una proyección relativa a la
+trayectoria de éstas, con información que se
+extenderá hasta 12 horas después del período
+de validez.
+7.1.5 Se mantendrá estrecha coordinación entre el
+Centro Meteorológico y el Centro de Control
+de Area para asegurar que la información
+acerca de cenizas volcánicas que se incluye
+en los mensajes SIGMET y NOTAM sea
+coherente.
+7.2 Avisos de Aeródromos
+7.2.1 Las oficinas meteorológicas designadas por
+la Dirección Meteorológica de Chile emitirán
+avisos de aeródromos, que contendrán
+información concisa, acerca de las
+condiciones meteorológicas que podrían tener
+un efecto adverso en las aeronaves en
+tierra, inclusive aeronaves estacionadas, y
+en instalaciones y servicios de aeródromo.
+7.2.2 Se cancelarán los avisos de aeródromo cuando
+ya no ocurran tales condiciones o cuando ya
+no se espere que ocurran en el aeródromo.
+7.3 Avisos de Gradiente o Cizalle del Viento
+7.3.1 Las oficinas meteorológicas designadas por
+la Dirección Meteorológica de Chile
+prepararán los avisos de gradiente o cizalle
+del viento. Estos proporcionarán información
+concisa de la presencia observada o prevista
+de gradiente o cizalle del viento que
+pudiera afectar adversamente a las aeronaves
+en la trayectoria de aproximación o en la
 trayectoria de despegue entre el nivel de
-la pista y una altura de 500 metros (1.600
-pies) sobre ésta.
-7.4.2 Cuando la topografía local haya demostrado
-que se originan gradientes o cizalles del
-viento notables a alturas por encima de los
-500 metros sobre el nivel de la pista, los
-500 metros no deberán considerarse como
-límite restrictivo.
+pista y una altura de 500 m. (1600 pies)
+sobre ésta.
+7.3.2 Cuando la topografía local haya demostrado
+que se originan gradientes o cizalle del
+viento notable a una altura por encima de
+los 500 m. sobre el nivel de la pista, los
+500 m. no deberán considerarse como límite
+restrictivo.
+7.3.3 Cuando los informes de aeronaves indiquen
+que ya no hay cizalle del viento o después
+de un tiempo acordado sin notificaciones, se
+cancelarán los avisos de cizalle del viento
+para aeronaves que llegan o aeronaves que
+salen.
 CAPITULO 8
 Información Climatológica Aeronáutica.
 8.1 Disposiciones Generales.
@@ -904,9 +1021,8 @@ necesaria para la planificación de
 operaciones de vuelo, se preparará en forma
 de:
 a) Tablas climatológicas de aeródromo;
-b) resúmenes climatológicos de aeródromo; y
-c) memorandos climatológicos aeronáuticos
-descriptivos.
+b) resúmenes climatológicos de aeródromo;
+c) ELIMINADA.
 8.1.2 La información climatológica aeronáutica
 deberá basarse en observaciones efectuadas
 a lo largo de varios años, y dicho período
@@ -933,32 +1049,30 @@ b) poner a disposición del usuario
 aeronáutico dichas tablas y resúmenes
 conforme a los procedimientos
 correspondientes.
-8.3 Memorandos Descriptivos.
-La Dirección Meteorológica de Chile, deberá
-preparar, publicar o poner a disposición
-memorandos climatológicos descriptivos para
-el territorio nacional.
+8.3 ELIMINADO.
 CAPITULO 9
 Servicio para Explotadores y Miembros de las
 Tripulaciones de Vuelo
 9.1 Disposiciones generales.
-Se proporcionará información meteorológica a
+9.1.1 Se proporcionará información meteorológica a
 los explotadores y a los miembros de las
 tripulaciones de vuelo para:
 a) La planificación previa al vuelo del
 explotador;
-b) el uso de los miembros de las
+b) La replanificación durante el vuelo que
+efectúan los explotadores;
+c) el uso de los miembros de las
 tripulaciones de vuelo antes de la
 salida; y
-c) las aeronaves en vuelo.
-9.1.1 La información meteorológica proporcionada
+d) las aeronaves en vuelo.
+9.1.2 La información meteorológica proporcionada
 a los explotadores y a los miembros de la
 tripulación de vuelo, tendrá en cuenta los
 fenómenos meteorológicos significativos a
 la ruta, las aeronotificaciones disponibles
 y toda otra información de interés para las
 operaciones de vuelo previstas.
-9.1.2 La información señalada en 9.1.1 será válida
+9.1.3 La información señalada en 9.1.1 será válida
 para la hora fijada o para un período
 apropiado y se extenderá hasta el aeródromo
 de aterrizaje previsto en el cual se
@@ -968,7 +1082,7 @@ que comprenden las condiciones
 meteorológicas previstas en el aeródromo de
 aterrizaje previsto y uno de alternativa
 designado por los explotadores.
-9.1.3 Se proporcionará información meteorológica a
+9.1.4 Se proporcionará información meteorológica a
 los explotadores y a los miembros de la
 tripulación de vuelo por uno o más de los
 siguientes medios, convenidos entre la
@@ -981,7 +1095,14 @@ b) Datos reticulares en forma digital;
 c) Exposición verbal;
 d) Respuestas a consultas; y
 e) Exhibición de la información.
-9.1.4 La Autoridad Meteorológica, en consulta con
+f) Carpetas meteorológicas;
+g) Página Web;
+h) Teléfono;
+i) Ftp;
+j) E-Mail;
+k) Fax; y
+l) AFTN.
+9.1.5 La Autoridad Meteorológica, en consulta con
 el explotador, determinará:
 a) el tipo y la forma de presentación de la
 información meteorológica que se ha de
@@ -994,10 +1115,8 @@ vuelo de los explotadores.
 temperatura en altitud y la información
 meteorológica significativa en ruta
 requeridas para la planificación previa al
-vuelo por el explotador, deberán
-proporcionarse, por lo general, tan pronto
-como estén disponibles pero al menos tres
-horas antes de la salida.
+vuelo por el explotador, se proporcionará
+de acuerdo a la disponibilidad de información.
 9.2.2 Cuando se determine que la información
 meteorológica que se entregó para la
 planificación del vuelo difiere de la
@@ -1014,7 +1133,9 @@ aeródromo de aterrizaje previsto, en los
 aeródromos de alternativa y en otros
 aeródromos que sean pertinentes, según lo
 convenido entre la Autoridad Meteorológica
-Competente y el explotador.
+Competente y el explotador, tan pronto como
+estén disponibles, pero al menos tres horas
+antes de la salida.
 9.4 Información para las aeronaves en vuelo.
 La Dirección Meteorológica de Chile
 encargada proporcionará la información
@@ -1029,16 +1150,14 @@ Información para los Servicios de Tránsito
 Aéreo y de Búsqueda y Salvamento.
 10.1 Información para las dependencias de los
 Servicios de Tránsito Aéreo.
-10.1.1 La Dirección Meteorológica de Chile
-designará la Oficina Meteorológica que habrá
-de estar asociada con cada dependencia de
-los Servicios de Tránsito Aéreo. La
-Autoridad Meteorológica Competente, previa
-coordinación con la Autoridad de los
-Servicios de Tránsito Aéreo, dispondrá que
-se proporcione la información meteorológica
-centralizada que sea necesaria para el
-desempeño de las funciones de ese Servicio.
+10.1.1 La Autoridad Meteorológica, previa
+coordinación con la Autoridad de los Servicios
+de Tránsito Aéreo, proporcionará la información
+meteorológica que sea necesaria para el
+desempeño de las funciones de ese Servicio, el
+cual proporcionará tan pronto como sea posible
+la información meteorológica para las
+operaciones aéreas.
 10.1.2 La asignación de las dependencias
 meteorológicas asociadas se hará en base al
 nivel de información que requieren los
@@ -1064,26 +1183,25 @@ existían en la última posición conocida de
 la aeronave de que no se tienen noticias,
 y a lo largo de la ruta prevista de esa
 aeronave.
-10.2.3 Cuando así sea solicitado por un Centro
+10.2.3 Cuando exista una solicitud de un Centro
 Coordinador de Salvamento, la dependencia
-meteorológica designada deberá hacer lo
-necesario para obtener detalles de la
-documentación de vuelo que se proporcionó a
-la aeronave de la cual no se tienen noticias,
-junto a toda enmienda del pronóstico que se
+meteorológica designada hará lo necesario
+para obtener detalles de la documentación
+de vuelo que se proporcionó a la aeronave
+de la cual no se tienen noticias, junto a
+toda enmienda del pronóstico que se
 transmitió a la aeronave en vuelo.
 CAPITULO 11
 Transmisión de Datos Meteorológicos
 Aeronáuticos.
 11.1. Necesidades en materia de transmisión de
 datos.
-11.1.1. La Dirección Meteorológica de Chile, en
-coordinación con los organismos adecuados,
-materializará la instalación y Mantención de
-equipos de transmisión de datos por los
-Centros Meteorológicos Regionales,
-Subcentros y Estaciones Meteorológicas
-Aeronáuticas.
+11.1.1. Los Centros Meteorológicos Regionales y
+las Estaciones Meteorológicas
+Aeronáuticas contarán con equipos de
+transmisión de datos conectados a la
+AFTN de acuerdo con lo dispuesto por la
+OACI.
 11.1.2. Los sistemas de transmisión de datos
 referidos en 11.1.1., tendrán por objeto
 el intercambio de información meteorológica
@@ -1103,9 +1221,9 @@ aproximadamente.
 11.1.4. Con respecto a la información
 meteorológica impresa, se mantendrán
 sistemas de transmisión de datos
-adecuados, que permitan un tiempo en el
-tránsito de mensajes, que no exceda los 5
-minutos.
+adecuados, que permitan una velocidad
+en el tránsito de mensajes, que no
+exceda los 5 minutos.
 11.1.5. Se mantendrán sistemas de transmisión de
 datos adecuados para permitir el intercambio
 de información meteorológica operacional
@@ -1115,17 +1233,12 @@ orales como impresos, se podrán complementar
 con nuevas tecnologías que permitan su
 optimización.
 11.2. Utilización del Servicio Fijo Aeronáutico.
-11.2.1. Los boletines con información
+Los boletines con información
 meteorológica operacional serán transmitidos
 mediante el servicio fijo aeronáutico,
 utilizando los correspondientes indicadores
 de prioridad.
-11.2.2. La información referida en 11.2.1. será
-transmitida al Banco de Datos Meteorológicos
-Operativos, u otro que designe la Autoridad
-Meteorológica, para su validación,
-almacenamiento y distribución nacional e
-internacional.
+SUPRIMIDO.
 11.3. Utilización del Servicio Móvil Aeronáutico.
 11.3.1. El contenido esencial de los boletines
 meteorológicos transmitidos por medio del
@@ -1133,15 +1246,13 @@ servicio móvil aeronáutico, no deberá sufrir
 modificación alguna con respecto al mensaje
 original.
 11.3.2. El contenido y formato de los informes,
-pronósticos e información SIGMET y AIRMET
-transmitidos a las aeronaves a través del
-servicio móvil aeronáutico, deberán ser
-compatibles con las disposiciones de los
-capítulos 4, 6 y 7 de este Reglamento.
-APENDICE "A".
-DAR - 03
-Precisión de los Pronósticos
-Operacionalmente Conveniente
+pronósticos e información SIGMET
+trasmitidos a las aeronaves a través del
+servicio móvil aeronáutico deberán ser
+proporcionados con la celeridad necesaria
+para las operaciones aéreas.
+Anexo "A"
+Precisión de los Pronósticos Operacionalmente Conveniente
 (Véase Capítulo 6, párrafos 6.1 y 6.3)
 Elemento que ha de Precisión de los Pronósticos
 Pronosticarse Operacionalmente Conveniente
@@ -1195,157 +1306,217 @@ y c)
 ficativas en ruta, Lugar: +- 100 km (60 NM)
 según se produzcan Extensión vertical: +- 600 m
 o no (2 000 ft)
-APENDICE ''B''
-GUIA PARA LA PREPARACION DE PRONOSTICOS
-DE AREA GAMET
-Los pronósticos de área del tipo GAMET se
-prepararán en lenguaje claro abreviado e
-incluirán dos secciones: la Sección I
-relativa a la información sobre fenómenos
-en ruta peligrosos para vuelos a poca altura,
-preparada para respaldar la expedición de
-información AIRMET, y la Sección II relativa
-a información adicional que requieren los
-vuelos a poca altura. Los pronósticos de
-área comprenderán la siguiente información:
-a) Indicador de lugar de la dependencia de
-servicios de tránsito aéreo que presta
-servicios a la región o regiones de
-información de vuelo a las que se
-refiere el pronóstico para vuelos a poca
-altura; por ejemplo, ''SCEZ'';
-b) Identificación del mensaje con la
-abreviatura ''GAMET'';
-c) Grupos de fecha-hora indicando el período
-de validez en UTC; por ejemplo,
-''VALIDO 220600/221200'';
-d) Indicador de lugar de la oficina
-meteorológica que originó el mensaje,
-seguido de un guión para separar el
-preámbulo del texto; por ejemplo,
-''SCEL-'';
-e) En la línea siguiente, el nombre de la
-región de información de vuelo o de una
-subzona de la misma, respecto a la cual
-se expide el pronóstico de área para
-vuelos a poca altura; por ejemplo
-''SANTIAGO FIR BLW FL 120''.
-f) En la línea siguiente, la indicación
-del comienzo de la primera sección del
-pronóstico de área, utilizando la
-abreviatura ''SECN I'';
-g) Velocidad media generalizada del viento
-en la superficie superior 60 km/h
-(30 kt); por ejemplo ''SFC WSPD: 10/12 30
-kt''.
-h) Zonas extensas donde la visibilidad en
-la superficie sea inferior a 5 000 m,
-comprendidos los fenómenos meteorológicos
-que reducen la visibilidad; por ejemplo,
-''SFC VIS: 06/08 3 000 m BR N DE 33 DEG S'';
-i) Tiempo significativo, es decir, tormentas
-y tempestades de arena y de polvo fuertes
-(excepto los fenómenos para los cuales ya se
-ha expedido un mensaje SIGMET); por ejemplo,
-''SIGWX: 11/12 ISOL TS'';
-j) Oscurecimiento debido a las montañas;
-por ejemplo, ''MT OBSC: MT PASSES S
-DE 36 DEG S'';
-k) Zonas extensas de nubes dispersas o de cielo
-cubierto con altura de la base de las nubes
-a menos de 300 m (1 000 ft) del suelo y/o
-todo acaecimiento de cumulonimbus (CB) o
-cúmulos en forma de torre (TCU) con
-indicaciones de la altura de sus bases y
-cimas; por ejemplo, ''SIG CLD: 06/09 OVC
-800/1 100 ft N DE 41 DEG S 10/12 ISOL
-TCU 1 200/8 000 ft'';
-l) Engelamiento (excepto el que ocurra en
-nubes convectivas y los engelamientos
-fuerte respecto a los cuales ya se ha
-expedido un mensaje SIGMET); por ejemplo,
-''ICE: MOD FL050/080'';
-m) Turbulencia (excepto la que se produzca
-en nubes convectivas y la turbulencia
-fuerte respecto a la cual ya se ha expedido
-un mensaje SIGMET); por ejemplo,
-''TURB: MOD ABV FL090'';
-n) Onda orográfica (excepto las ondas
-orográficas fuertes respecto a las cuales
-ya se ha expedido un mensaje SIGMET;
-por ejemplo ''MTW: MOD ABV FL080 E DE
-40 DEG S'';
-o) Mensaje SIGMET para la FIR de que se
-trate o la subzona para la cual tiene
-validez el pronóstico de área por ejemplo,
-''SIGMET APLICABLE: 3,5''.
-p) En la línea siguiente, la indicación del
-comienzo de la segunda sección del
-pronóstico de área, utilizando la
-abreviatura ''SECN II''.
-q) Los centros y frentes de presión y sus
-movimientos y evolución previstos; por
-ejemplo, ''PSYS: 06L 1004 hPa 220600
-31,5 DEG S 90,0 DEG W MOV NE 25KT WKN''.
-r) Vientos y temperaturas en altitud como
-mínimo para las altitudes siguientes:
-600, 1 500, 3 000 y 4 500 m (2 000, 5 000,
-10 000 y 15 000 ft); por ejemplo,
-''WIND/T: 2 000 ft 270/35 kt PS03 5 000
-ft 250/40 kt MS02 10 000 ft 240/45 kt
-MS11 15 000 ft 240/50 kt MS17''.
-s) Información sobre nubes que no figuran
-en k), indicando la cantidad de nubes,
-el tipo y la altura de las bases y cimas
-sobre el nivel del suelo; por ejemplo;
-''CLD: BKN SC 2 500/8 000 ft'';
-t) Indicación de la altura del nivel (niveles)
-de 0°C sobre el nivel del suelo, si quedan
-por debajo del límite superior del espacio
-aéreo respecto del cual se proporciona el
-pronóstico; por ejemplo ''FZLVL: 3 000 ft'';
-u) QNH mínimo previsto durante el período de
-validez; por ejemplo ''MNM QNH: 1004 hPa'';
-v) Temperatura de la superficie del mar y
-estado del mar si se requiere por acuerdo
-regional de navegación aérea; por ejemplo,
-''SEA: T15 HGT 5m''; y
-w) Ubicación de las erupciones volcánicas
-que produzcan nubes de cenizas de
-importancia para las operaciones de
-aeronaves, nombre del volcán y hora de
-la primera erupción, si se conoce,
-recordándose a los usuarios que deberían
-remitirse a los mensajes SIGMET expedidos
-para el área en cuestión; por ejemplo,
-''VA: MT. LONQUIMAY PSN 38,3 DEG S 71,5
-DEG W EN ERUPCION VA CLD TOP 4 900 ft
-DESPLAZAMIENTO DIR SE'':
-Finalmente, cuando proceda, se incluirá
-cada uno de los elementos enumerados de
-g) a o) y de q) a w) en el pronóstico de
-área GAMET, a renglón seguido se indicará
-el lugar (haciendo referencia cuando sea
-posible, a la latitud y longitud y/o
-lugares o características geográficas
-reconocidas internacionalmente) y el
-nivel cuando corresponda. Los elementos
-g) a o) respecto a los cuales no se
-prevé que se produzca un fenómeno
-peligroso, o que ya se hayan notificado
-mediante un mensaje SIGMET se omitirán
-del pronóstico de área. En el caso de
-que no se produzcan fenómenos meteorológicos
-peligrosos para vuelos a poca altura y no
-corresponda suministrar información
-SIGMET, el término ''PELIGROSOS
-WX NIL'' sustituirá a todos los elementos
-enumerados de g) a o). En el caso de que
-los fenómenos meteorológicos
-peligrosos para los vuelos a poca altura
-se hayan incluido en los pronósticos de
-área GAMET y el fenómeno pronosticado no
-ocurra o deje de figurar en el pronóstico,
-se expedirá un GAMET AMD, enmendando
-únicamente el elemento meteorológico en
-cuestión.
+Plantilla Para Avisos de Aeródromo
+M = inclusión obligatoria, parte de cada mensaje
+C = Inclusión condicional, incluido siempre que sea
+posible
+Elemento Contenido Plantilla Ejemplo
+Detallado
+Indicador de Indicador de lugar del nnnn SCEL
+lugar del aeródromo
+aeródromo (M)
+Identificación
+del tipo de Tipo de mensaje y AD WRNG AD WRNG 2
+mensaje número secuencial
+(M)
+Período de Fecha y hora del período VALID
+validez de validez nnnnnn/nnnnnn
+del aviso en UTC VALID
+(M) 211230/211530
+SI HA DE CANCELAR EL AVISO DE AERODROMO, VEANSE LOS
+DETALLES AL FINAL DE LA PLANTILLA
+Fenómeno Descripción del TC nnnnnnnnnn o TC ANDREW
+fenómeno que
+causa la (HVY)) TS O HVY SN 25 CM
+expedición del
+aviso de GR O SFC WSPD 80KMH
+aeródromo (HVY) SN (nnCM) MAX 120
+SA
+(HVY) FZDZ
+(HVY) DS o
+SFC WSPD nn(N)KMH
+o
+VA
+Fenómeno Indicación de
+observado si se observó OBS (AT nnnnZ) o OBS AT
+la información y 1200Z
+o si se espera FCST o FCST
+pronosticado
+(M) que continúe OBS (AT nnnnZ)
+o se pronostica AND OBS AT 1220Z
+que continúe FCST AND FCST
+Cambios Cambios previstos
+de de intensidad INTSF o WKN
+intensidad WKN o
+(C) NC
+O
+Cancelación
+del aviso Cancelación del
+de aviso de
+aeródromo aeródromo CNL AD WRNG n CNL AD WRNG 2
+mencionando nnnnnn/nnnnnn 211230/211530
+su
+identificación
+"ANEXO "B"
+Areas de Responsabilidad Meteorológica
+1. CMR Antofagasta
+1.1 Límites horizontales (laterales)
+Límite Norte Latitud 18º 21' 00" S. con
+longitud 90º 00' 00" W. luego
+siguiendo el paralelo 18º 21'
+00" S. hasta frontera chileno
+- peruana.
+Límite Este Frontera chileno - boliviana,
+frontera chileno - argentina,
+luego a lo largo de dicha
+frontera hasta la latitud 28º
+30' 00"S.
+Límite Sur Latitud 28º 30' 00" S. con
+frontera chileno - argentina,
+luego siguiendo el paralelo
+28º 30' 00" S. hasta la
+longitud 90º 00' 00" W.
+Límite Oeste Latitud 28º 30' 00" S. con
+longitud 90º 00' 00" W. luego
+subiendo por el meridiano 90º
+00' 00" W. hasta la latitud
+18º 21' 00" S.
+1.2 Límites verticales
+Límite inferior Tierra y/o agua.
+Límite superior Nivel de vuelo máximo
+operativo.
+2. CMR Isla de PASCUA
+2.1 Límites horizontales (laterales)
+Límite Norte Latitud 24º 00' 00" S. con
+longitud 120º 00' 00" W luego
+siguiendo el paralelo 24º 00'
+00" S. hasta la longitud 90º
+00' 00" W.
+Límite Este Latitud 24º 00' 00" S. con
+longitud 90º 00' 00" W. luego
+bajando por el meridiano 90º
+00' 00" W. hasta latitud 32º
+00' 00".
+Límite Sur Latitud 32º 00' 00" S, con
+longitud 90º 00' 00" W luego
+siguiendo el paralelo 32º 00'
+00" hasta la longitud 120º 00'
+00".
+Límite Oeste latitud 32º 00' 00" S. con
+longitud 20º 00' 00" W luego
+subiendo por el meridiano 20º
+00' 00" W. hasta la latitud
+24º 00' 00" S.
+2.2 Límites verticales
+Límite inferior Tierra y/o agua.
+Límite superior Nivel de vuelo máximo
+operativo.
+3. CM AMB
+3.1 Límites horizontales (laterales)
+Límite Norte Latitud 28º 30' 00" S. con
+longitud 90º 00' 00" W. luego siguiendo el
+paralelo 28º 30' 00" S. hasta frontera chileno
+- argentina.
+Límite Este Latitud 28º 30' 00" S. con
+frontera chileno - argentina
+luego a lo largo de dicha
+frontera hasta latitud 38º
+30' 00" S.
+Límite Sur Latitud 38º 30' 00" S. con
+frontera chileno - argentina,
+luego siguiendo el paralelo
+38º 30' 00" S. hasta la
+longitud 90º 00' 00" W.
+Límite Oeste Latitud 38º 30' 00" S. con
+longitud 90º 00' 00" W. luego
+subiendo por el meridiano 90º
+00' 00" W. hasta la latitud
+28º 30' 00" S.
+3.2 Límites verticales
+Límite inferior Tierra y/o agua.
+Límite superior Nivel de vuelo máximo
+operativo.
+4. CMR Puerto Montt
+4.1 Límites horizontales (laterales)
+Límite Norte Latitud 38º 30'00" S. con
+longitud 90º 00' 00" W. luego
+siguiendo el paralelo 38º 30'
+00" S. hasta frontera chileno
+- argentina.
+Límite Este Latitud 38º 30' 00" S. con
+frontera chileno - argentina,
+luego a lo largo de dicha
+frontera hasta la latitud
+47º 00' 00" S.
+Límite Sur Latitud 47º 00' 00" S. con
+frontera chileno - argentina,
+luego siguiendo el paralelo
+47º 00' 00" S. hasta longitud
+90º 00' 00" W.;
+Límite Oeste Latitud 47º 00' 00" S. con
+longitud 90º 00' 00" W. luego
+subiendo por el meridiano 90º
+00' 00" W. hasta latitud 38º
+30' 00" S.
+4.2 Límites verticales
+Límite inferior Tierra y/o agua.
+Límite superior Nivel de vuelo máximo
+operativo.
+5. CMR Punta Arenas
+5.1 Límites horizontales (laterales)
+Límite Norte Desde latitud 47º 00' 00" S.
+con longitud 90º 00' 00" W.,
+luego siguiendo el paralelo
+47º 00' 00" S. hasta frontera
+chileno - argentina.
+Límite Este Latitud 47º 00' 00" S. con
+frontera chileno - argentina,
+luego a lo largo de dicha
+frontera hasta latitud 58º
+21' 06".
+S. con longitud 67º 16' 00"
+W., luego siguiendo el
+paralelo 58º 21' 06" S. hasta
+longitud 53º 00' 00" W.
+bajando por el meridiano 53º
+00' 00" W. hasta la latitud
+60º 00' 00".
+Límite Sur Desde latitud 60º 00' 00" S.
+con longitud 90º 00' 00" W.,
+luego siguiendo el paralelo
+60º 00' 00" S. hasta frontera
+chileno - argentina.
+Límite Oeste Desde latitud 47º 00' 00" S.
+con longitud 90º 00' 00" W.,
+bajando por el meridiano 90º
+00' 00" W. hasta latitud 60º
+00' 00" S.
+5.2 Límites verticales
+Límite inferior Tierra y/o agua.
+Límite superior Nivel de vuelo máximo
+operativo.
+6. CMR Antártica
+6.1 Límites horizontales (laterales)
+Límite Norte Desde latitud 60º 00' 00" S.
+con longitud 90º 00' 00" W.,
+luego siguiendo el paralelo
+60º 00' 00" S. hasta longitud
+20º 00' 00".
+Límite Este Latitud 60º 00' 00" S. con
+longitud 20º 00' 00", luego
+a lo largo de dicha longitud
+hasta latitud 70º 00' 00" S.
+Límite Sur Desde latitud 70º 00' 00" S
+con longitud 90º 00' 00" W.,
+luego siguiendo el paralelo
+70º 00' 00" S., hasta
+longitud 20º 00' 00" W.
+Límite Oeste Latitud 60º 00' 00" S. con
+longitud 90º 00' 00" W.,
+luego a lo largo de dicha
+longitud hasta la latitud 70º
+00' 00" S.
+6.2 Límites verticales
+Límite inferior Tierra y/o agua.
+Límite superior Nivel de vuelo máximo
+operativo.
