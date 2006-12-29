@@ -1,0 +1,3 @@
+Transitorio 4.- En el caso de los centros de cultivo cuya categoría no esté establecida en la resolución que aprueba el proyecto técnico, se utilizará la categoría señalada en la Resolución de Calificación Ambiental o la producción señalada en ella.
+En el caso de los proyectos que no deben someterse al SEIA, la categoría se establecerá con la producción señalada en el Informe Técnico que sustente la resolución que lo aprueba.
+En el caso de los centros que fueron autorizados antes de la vigencia del SEIA, la categoría se establecerá con la máxima producción anual declarada al Servicio durante los dos años anteriores a la toma de muestras.

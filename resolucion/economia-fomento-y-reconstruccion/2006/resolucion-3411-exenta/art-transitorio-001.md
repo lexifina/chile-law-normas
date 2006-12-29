@@ -1,0 +1,2 @@
+Transitorio 1.- Sin perjuicio de lo dispuesto en el numeral 33, la Resolución Exenta Nº 404 de 2003 de la Subsecretaría de Pesca mantendrá su vigencia para la evaluación y análisis de las CPS y las INFA que se hubieren presentado con anterioridad a la entrada en vigencia de la presente resolución.
+Asimismo, los informes que elabore la Subsecretaría en procesos de reclamación serán evacuados conforme a lo dispuesto en la Resolución 404 de 2003 cuando se refieran a CPS e INFA presentados en el período a que se refiere el inciso anterior.
