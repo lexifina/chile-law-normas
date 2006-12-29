@@ -1,0 +1,3 @@
+Artículo 8º Una vez acreditadas las condiciones y efectuadas las operaciones descritas en los artículos precedentes la Superintendencia emitirá un documento electrónico que certificará el día y hora de la realización del trámite, documento que será respaldado mediante firma electrónica avanzada.
+La conclusión del procedimiento descrito precedentemente, deberá ser notificado al propietario de las instalaciones mediante carta certificada dirigida al domicilio proporcionado por el Agente Declarador. Desde dicho momento, el propietario asumirá la responsabilidad de mantener las instalaciones cumpliendo con las normas de seguridad correspondientes.
+El propietario se entenderá notificado una vez transcurrido el plazo a que hace mención el artículo 22 de la ley Nº 18.410.

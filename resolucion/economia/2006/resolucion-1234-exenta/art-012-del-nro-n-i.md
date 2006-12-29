@@ -1,0 +1,1 @@
+Artículo 12º Los documentos electrónicos, la declaración y uso de la firma electrónica por las personas naturales y jurídicas de derecho privado y la Superintendencia, y los derechos y obligaciones de los usuarios se regirá por lo dispuesto en la Ley Nº 19.799, su reglamento y las normas técnicas que se dicten al efecto.
