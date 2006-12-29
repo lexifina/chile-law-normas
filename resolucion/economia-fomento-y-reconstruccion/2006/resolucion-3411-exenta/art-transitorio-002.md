@@ -1,0 +1,1 @@
+Transitorio 2.- Los laboratorios dispondrán de veinticuatro meses, desde la publicación en el Diario Oficial de la presente resolución, para cumplir con la exigencia contenida en el numeral 19 de la misma. En el tiempo intermedio, los laboratorios podrán seguir realizando la toma de muestra y su análisis.
