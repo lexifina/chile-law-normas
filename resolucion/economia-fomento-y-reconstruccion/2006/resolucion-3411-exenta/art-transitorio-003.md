@@ -1,0 +1,1 @@
+Transitorio 3.- Los centros de cultivo que no hayan presentado el estudio de corrientes de acuerdo con la metodología señalada en el numeral 9 de la Resolución Nº 404/2003 de la Subsecretaría de Pesca, deben presentarlo en la siguiente INFA, utilizando desde ya la metodología señalada en el numeral 23 de la presente resolución.
