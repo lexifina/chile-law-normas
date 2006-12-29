@@ -1,0 +1,3 @@
+Artículo 9º Una vez emitido el correspondiente certificado de registro, solo podrán rectificarse las omisiones y los errores de información o referencia que hayan sido ingresados al sistema, previa aprobación de SEC.
+La SEC autorizará las rectificaciones mencionadas solo si las mismas son de carácter administrativo y no implican una modificación de las condiciones técnicas o de las condiciones esenciales de la declaración efectuada.
+La modificación o rectificación de documentos electrónicos correspondientes a una declaración ya inscrita en el sistema, constituye una nueva declaración, y por ende, para implementar dicha modificación o rectificación, deberá llevarse a cabo el mismo procedimiento descrito en los artículos 7º y 8º precedentes.
