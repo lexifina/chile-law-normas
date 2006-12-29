@@ -1,0 +1,1 @@
+Artículo 6º.- Mediante decreto del Ministerio de Educación, las menciones obtenidas antes de la vigencia de esta ley, en programas no acreditados conforme a la ley Nº 20.129, podrán ser autorizadas en casos excepcionales.
