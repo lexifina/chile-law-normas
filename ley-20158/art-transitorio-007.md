@@ -1,0 +1,1 @@
+Artículo 7º.- Durante el primer año de su vigencia, la Bonificación de Reconocimiento Profesional establecida en los artículos 1º a 10 de esta ley, se pagará sólo a los docentes que acrediten su título y/o mención dentro del mismo año 2007.".
