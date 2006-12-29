@@ -1,0 +1,1 @@
+Artículo 1º Este procedimiento establece las disposiciones para la realización, por vía electrónica, ante la Superintendencia de Electricidad y Combustibles, de los trámites relacionados con la declaración de obras de generación, producción, almacenamiento, transporte y distribución de energía eléctrica y de combustibles gaseosos o líquidos, en adelante, "los trámites".
