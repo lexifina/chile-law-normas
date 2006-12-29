@@ -1,0 +1,1 @@
+Anótese, comuníquese, notifíquese y publíquese en el Diario Oficial y en uno de circulación regional.- Fernando Velásquez Brzovic, Secretario Regional Ministerial de Vivienda y Urbanismo (S) Región de Coquimbo.
