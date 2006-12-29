@@ -1,0 +1,1 @@
+1. Establézcase como agrupación de comunas en la Región de Coquimbo, para efectos del Subsidio Diferenciado a la Localización, regulado por el artículo 67 del D.S. 174, a las comunas de La Serena y Coquimbo.
