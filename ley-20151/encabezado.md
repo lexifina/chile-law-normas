@@ -1,0 +1,4 @@
+LEY NUM. 20.151
+PRORROGA LA APLICACION DE LOS COEFICIENTES DE DISTRIBUCION DEL FONDO COMUN MUNICIPAL VIGENTES DURANTE EL AÑO 2006 PARA EL AÑO 2007
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
