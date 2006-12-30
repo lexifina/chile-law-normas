@@ -1,0 +1,7 @@
+MODIFICA RESOLUCION Nº 1.307, DE 2006
+Núm. 3.490 exenta.- Valparaíso, 27 de diciembre de 2006.- Visto: El oficio ordinario Nº1.326, de fecha 3 de octubre de 2006, del Intendente de la VI Región del Libertador Bernardo O'Higgins; el oficio ordinario Nº 13.000/24/213 S.S.P., de fecha 30 de octubre de 2006, del Director del Servicio Hidrográfico y Oceanográfico de la Armada; lo informado por el Departamento de Acuicultura de esta Subsecretaría mediante memorándum (D.AC.) Nº 376 de fecha 10 de noviembre de 2006; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción, la resolución Nº 1.307 de 2006, de esta Subsecretaría.
+Considerando:
+Que mediante resolución Nº 1.307 de 2006, de esta Subsecretaría, se propuso áreas apropiadas para el ejercicio de la acuicultura en aguas terrestres y marítimas en la VI Región.
+Que mediante oficio citado en Visto, el Intendente de la VI Región del Libertador Bernardo O'Higgins, informó que producto del resultado de la participación ciudadana, se hace necesario modificar el sector del área de la Laguna Cahuil reduciéndola hasta el emplazamiento de la antigua balsa que cruzaba dicha laguna.
+Que asimismo por interés de la ciudadanía se hace necesario modificar los sectores B y C de las aguas marítimas señalados en la resolución Nº 1.307 de 2006, de esta Subsecretaría,
+Resuelvo:
