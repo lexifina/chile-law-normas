@@ -1,0 +1,5 @@
+Interprétanse el inciso primero del artículo 24º
+bis de la Ley General de Telecomunicaciones y el
+artículo 14º del Decreto Supremo Nº 189 de 1994 de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, respecto del indicativo de portador, en el siguiente sentido:
+a) Tanto la igualdad en el número de dígitos de los indicativos de portador, como la inseparabilidad respecto de la concesión respectiva, no se aplican a aquellos casos en que la concesión respectiva se utiliza para la explotación regular de servicios complementarios y no para la explotación regular del servicio telefónico de larga distancia;
+b) En consecuencia, en el caso descrito en la letra anterior, la Subsecretaría de Telecomunicaciones está legalmente habilitada para retirar un indicativo de portador, sin perjuicio de que se pueda establecer una numeración adecuada para que el concesionario respectivo pueda enrutar hacia su plataforma las comunicaciones dirigidas a servicios complementarios.
