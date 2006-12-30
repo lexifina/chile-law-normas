@@ -1,0 +1,2 @@
+Artículo 5º.- Los armadores industriales que realicen actividades pesqueras extractivas sobre el recurso Merluza del sur, deberán informar sus capturas de conformidad con lo dispuesto en los artículos 63 y 64 de la ley general de Pesca y Acuicultura, artículo 10 de la Ley N° 19.713 y las normas reglamentarias vigentes o que se establezcan.
+La misma obligación tendrán las personas naturales o jurídicas que realicen actividades pesqueras de transformación sobre Merluza del sur, según corresponda.
