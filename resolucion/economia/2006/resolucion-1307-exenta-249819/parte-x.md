@@ -5,7 +5,7 @@ Punto Latitud (S) Longitud (W)
 A 33º53'59,20" 71º49'57,20"
 B 33º53'42,30" 71º49'30,00"
 Se excluyen de esta delimitación todos aquellos cuerpos de agua que desemboquen en este río.
-b) Area Laguna de Cahuil: En un sector de esta laguna, de ribera a ribera, desde la línea imaginaria trazada entre los puntos A y B, correspondiente a la ubicación del puente, hasta la línea imaginaria formada por la latitud (S) 34º31'41,60", de conformidad con las cartas IGM, "Pichilemu", escala 1:50.000, 1ª Edición 1995, datum PSAD-56, "San Antonio de Petrel", escala 1:50.000, 1ª Edición 1995, datum PSAD-56 y "Paredones", escala 1:50.000, 1ª Edición 1995, datum PSAD-56, siendo los puntos A y B los siguientes:
+b) Area Laguna de Cahuil: En un sector de esta laguna, de ribera a ribera, desde la línea imaginaria trazada entre los puntos A y B, correspondiente a la ubicación del puente, hasta la línea imaginaria formada por la longitud 72º00'14,10", de conformidad con las cartas IGM, "Pichilemu", escala 1:50.000, 1ª Edición 1995, datum PSAD-56, "San Antonio de Petrel", escala 1:50.000, 1ª Edición 1995, datum PSAD-56 y "Paredones", escala 1:50.000, 1ª Edición 1995, datum PSAD-56, siendo los puntos A y B los siguientes:
 Punto Latitud (S) Longitud (W)
 A 34º28'37,20" 72º00'59,30"
 B 34º28'32,00" 72º00'56,20"
@@ -14,9 +14,9 @@ II.- Aguas Marítimas:
 1) Cinco sectores, considerando para cada uno de éstos los terrenos de playa fiscales, playa de mar, porciones de agua y fondo, rocas, dentro y fuera de las bahías, hasta la franja de una milla náutica, aguas adentro, medida desde la línea de costa, y delimitadas por las líneas imaginarias formadas por las siguientes latitudes (S), de conformidad con la carta S.H.O.A. Nº 5000, escala 1:500.000, 10ª Edición 1981, datum PSAD-56:
 a) Sector A: Desde latitud (S) 33º53'50,00" hasta la
 latitud (S) 33º56'30,00"
-b) Sector B: Desde latitud (S) 33º58'30,00" hasta la
+b) Sector B: Desde latitud (S) 34º00'00,00" hasta la
 latitud (S) 34º02'00,00"
-c) Sector C: Desde latitud (S) 34º08'30,00" hasta la
+c) Sector C: Desde latitud (S) 34º10'00,00" hasta la
 latitud (S) 34º20'30,00"
 d) Sector D: Desde latitud (S) 34º28'30,00" hasta la
 latitud (S) 34º36'00,00"
