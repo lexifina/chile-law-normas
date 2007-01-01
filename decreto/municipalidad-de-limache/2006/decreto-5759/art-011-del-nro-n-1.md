@@ -1,0 +1,1 @@
+Artículo 11º: La Ilustre Municipalidad de Limache y/o la persona encargada de controlar estos estacionamientos no se responsabilizarán por daños o pérdidas que afecten a los vehículos que se ubiquen en estas áreas.
