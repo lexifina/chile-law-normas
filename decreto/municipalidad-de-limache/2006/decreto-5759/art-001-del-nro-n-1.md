@@ -1,0 +1,1 @@
+Artículo 1º: Las normas contenidas en la presente Ordenanza reglamentarán el estacionamiento de vehículos en determinados sectores del área urbana de la ciudad de Limache, autorizando en ellos el estacionamiento de los vehículos por un tiempo máximo de una "hora libre de pago", sin perjuicio del acatamiento a las normas contenidas en la Ley de Tránsito (18.290).
