@@ -1,0 +1,1 @@
+Artículo 12º: La fiscalización y supervigilancia del cumplimiento de las disposiciones de la presente ordenanza corresponderán a Carabineros de Chile y a los Inspectores Municipales. Las infracciones a la presente Ordenanza se sancionarán con multa ascendente a una tributaria mensual.

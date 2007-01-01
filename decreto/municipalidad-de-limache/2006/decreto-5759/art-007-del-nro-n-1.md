@@ -1,0 +1,1 @@
+Artículo 7º: Si el vehículo utiliza el plazo máximo de estacionamiento, sólo podrá estacionarse nuevamente en el mismo sector una vez transcurrido un intervalo de mínimo una hora, contada desde la salida anterior.
