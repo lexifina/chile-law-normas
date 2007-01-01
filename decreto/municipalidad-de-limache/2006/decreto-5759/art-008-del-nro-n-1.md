@@ -1,0 +1,3 @@
+Artículo 8º: En la zona de estacionamiento controlado, todo vehículo deberá estacionarse correctamente en el espacio demarcado, de manera que no sobresalga ni ocupe parte alguna de otro lugar de estacionamiento.
+Las infracciones que se cometan a la Ley de Tránsito en la zona de estacionamientos controlados (tales como estacionarse en el tramo de los diez metros iniciales de la esquina, en doble fila, en aceras y en otros lugares prohibidos) se sancionarán conforme a las disposiciones de dicha Ley.
+Asimismo, se recuerda la prohibición de lavar vehículos y efectuar trabajos mecánicos que no sean de emergencia en la vía pública. (Ley 18.290, Art. 165 Nº 9).
