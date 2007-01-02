@@ -1,0 +1,5 @@
+1.- Establécese la prohibición de circulación de los taxis colectivos urbanos para la ciudad de Ovalle, en el período comprendido entre el 2 de enero y el 29 de diciembre de 2007, de acuerdo al último dígito de su placa patente única, según el siguiente calendario:
+VER DIARIO OFICIAL DE 02.01.2007, PÁGINA 15.
+2.- La prohibición señalada precedentemente regirá de lunes a viernes, exceptuando festivos, a contar de las 7:00 y hasta las 24:00 hrs., y se extenderá a todas las vías públicas urbanas de la comuna de Ovalle.
+3.- Exceptúase de la restricción a los vehículos que circulen en la condición de fuera de servicio en viajes que no signifiquen transporte público de pasajeros ni privado remunerado. Los vehículos que hagan uso de esta excepción no deberán portar sobre el techo el letrero del recorrido y deberán exhibir además un letrero Fuera de Servicio sobre el panel de instrumentos al interior del vehículo, que sea visible desde el exterior del vehículo.
+4.- El cumplimiento de la presente resolución deberá ser fiscalizada por Carabineros de Chile, inspectores fiscales y municipales.
