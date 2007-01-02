@@ -1,0 +1,3 @@
+FIJA PRECIOS DE NUDO PARA SUMINISTROS DE ELECTRICIDAD
+Núm. 340.- Santiago, 30 de octubre de 2006.- Visto: Lo dispuesto en los artículos 79º-1, 79º-4, 79º-5, 90º, 96º, 99º, 101º ter y 103 del Decreto con Fuerza de Ley Nº 1, del Ministerio de Minería, de 1982, en adelante, "LGSE", y sus modificaciones incorporadas por las leyes Nº 19.940, de 13 de marzo de 2004 y 20.018, de 19 de mayo de 2005; en los artículos 1º transitorio, 3º transitorio y 4º transitorio de la citada Ley Nº 20.018; lo informado por la Comisión Nacional de Energía, en Oficio ORD. CNE Nº 1404, de fecha 16 de octubre de 2006; y lo establecido en la Resolución Nº 520 de 1996 de la Contraloría General de la República.
+Decreto:
