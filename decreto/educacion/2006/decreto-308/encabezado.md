@@ -1,0 +1,3 @@
+NOMBRA A DON NIBALDO BERNARDO AVILES PIZARRO COMO RECTOR DE LA UNIVERSIDAD DE LA SERENA
+Núm. 308.- Santiago, 3 de octubre de 2006.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política del Estado; DFL Nº 158 de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 230, de 2002; Carta de 15 de septiembre de 2006, de Presidente Junta Directiva de la Universidad de La Serena; decretos Nºs 892, 904 y 91, todos de 2006, de Rectoría de la Universidad de La Serena y Actas de Escrutinio de fechas 6 y 13 de septiembre de 2006, de la Junta Electoral de dicha Universidad,
+Decreto:
