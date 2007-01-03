@@ -1,0 +1,2 @@
+Artículo segundo: La sociedad Minera Tierra Fértil S.C.M., en el ejercicio del derecho que se le concede en virtud de esta autorización, deberá cumplir con las disposiciones legales sobre producción y comercialización de fertilizantes preceptuados por el D.F.L. Nº R.R.A. 25 de 1963, de Hacienda, y por el D.L.
+Nº 3.557, de 1980; como de igual modo otorgar las facilidades necesarias a los funcionarios del Servicio Agrícola y Ganadero a objeto de visitar el desarrollo de las faenas extractivas a lo menos dos veces al año.
