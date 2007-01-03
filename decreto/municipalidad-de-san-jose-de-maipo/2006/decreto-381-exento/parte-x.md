@@ -1,0 +1,2 @@
+1.- Apruébese la ordenanza que regula la explotación comercial de equipos de juegos electrónicos, mecánicos y manuales, ya sea de habilidad y/o destreza de la comuna de San José de Maipo, la cual forma parte integrante de este decreto.
+2.- Publíquese en el Diario Oficial, hasta el día 31 de diciembre del 2006, para lo cual deberá solicitarse por Alcaldía la respectiva solicitud de pedido para la sección de Adquisi-ciones.
