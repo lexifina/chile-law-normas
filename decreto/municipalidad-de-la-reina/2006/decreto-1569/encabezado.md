@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA DE ASEO DE LA COMUNA DE LA REINA
+Núm. 1.569.- La Reina, 23 de noviembre de 2006.- Vistos: El Acuerdo Nº 1277, de fecha 14 de Noviembre de 2006, del Concejo Municipal; Decreto Alcaldicio Nº 530, de fecha 25 de Agosto de 1986, que aprueba la Ordenanza de Aseo de la Comuna de La Reina; Decreto Alcaldicio Nº 464, de fecha 3 de Agosto de 1992, Nº 510, de fecha 24 de Agosto de 1992 y 561, de fecha 8 de Septiembre de 1992, que aprueba modificaciones a la Ordenanza mencionada; y en uso de las atribuciones que me confieren los artículos 20 y 63 de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades,
+Decreto :
