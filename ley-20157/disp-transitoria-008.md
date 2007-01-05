@@ -1,0 +1,1 @@
+Artículo octavo.- Las modificaciones a que se refieren los numerales 3), 4) y 5) del artículo 2° de esta ley, comenzarán a regir a partir del día 1 del mes siguiente al de publicación del correspondiente reglamento.
