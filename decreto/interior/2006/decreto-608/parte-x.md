@@ -1,0 +1,1 @@
+Nómbrase Secretario Ejecutivo de la Comisión Asesora Presidencial para el Bicentenario de la República de Chile, creada por el decreto supremo Nº 176 de 2000, del Ministerio Secretaría General de la Presidencia, a don Pedro Buttazzoni Alvarez, cédula de identidad nacional número 3.632.447-3.
