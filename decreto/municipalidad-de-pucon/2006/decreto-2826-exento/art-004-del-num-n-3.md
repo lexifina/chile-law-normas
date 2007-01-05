@@ -1,0 +1,2 @@
+Artículo 4º: Los establecimientos de expendio de bebidas alcohólicas deberán mantener, en forma visible, al interior del local, el horario de funcionamiento correspondiente según ordenanza. La infracción a este artículo será sancionada con una multa de 5 UTM (vigente) que será aplicada por el Juez de Policía Local previa denuncia de Carabineros de Chile o inspectores municipales, debiendo instalar además un letrero en cada barra que posea el local el cual debe disponer:
+"PROHIBIDO EL EXPENDIO DE BEBIDAS ALCOHOLICAS A MENORES DE 18 AÑOS".

@@ -1,0 +1,2 @@
+Artículo 10º. El Alcalde con acuerdo del H. Concejo podrá rechazar la renovación de una o más patentes de alcoholes, cuando éstas encuentren con infracción o infracciones a la ley Nº 19.925 o a la presente ordenanza o si se acreditare en dichos locales, la emisión de ruidos molestos, alteración del orden público y/o molestias a los vecinos. Los recintos que cuenten con estacionamiento privado tendrán la responsabilidad de mantener el orden y seguridad en éste.
+No podrán en los estacionamientos consumir bebidas alcohólicas y producir ruidos molestos.
