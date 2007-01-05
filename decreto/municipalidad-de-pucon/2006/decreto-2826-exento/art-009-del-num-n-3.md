@@ -1,0 +1,1 @@
+Artículo 9º. La reiteración de la infracción señalada en el artículo precedente, será sancionada con la caducidad de la patente de alcoholes, previo acuerdo del Concejo Municipal previo informe fundado del Departamento de Rentas y debidamente aprobado por el Honorable Concejo Municipal.

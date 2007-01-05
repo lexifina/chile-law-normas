@@ -1,0 +1,1 @@
+Artículo 8º: La infracción al horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas será sancionada con multa de 5 UTM, la que será aplicada por el Juez de Policía Local, previa denuncia formulada por Carabineros de Chile o inspectores municipales.
