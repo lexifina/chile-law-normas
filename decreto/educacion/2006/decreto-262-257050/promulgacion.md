@@ -1,0 +1,2 @@
+Anótese, tómese de razón y publíquese.- Por orden del Presidente de la República, Marigen Hornkohl, Ministro de Educación.- Nicolás Eyzaguirre Guzmán, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Pedro Montt Leiva, Subsecretario de Educación.
