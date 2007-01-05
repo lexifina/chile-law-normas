@@ -1,0 +1,1 @@
+Artículo 12º. Las infracciones a la presente ordenanza que no se encuentren especialmente tipificadas en la ley Nº 19.925 serán sancionadas con la multa de 1 a 5 UTM, la que será sancionada por el juez correspondiente, previa denuncia de Carabineros de Chile o inspectores municipales.
