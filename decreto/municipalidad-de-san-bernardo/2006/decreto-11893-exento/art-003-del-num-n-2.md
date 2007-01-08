@@ -1,0 +1,1 @@
+Artículo 3º: Las Ordenanzas Municipales entrarán a regir por regla general desde día de su publicación íntegra en los medios descritos en el artículo precedente, salvo que en ellas mismas o en leyes especiales se establezca una fecha distinta de vigencia.
