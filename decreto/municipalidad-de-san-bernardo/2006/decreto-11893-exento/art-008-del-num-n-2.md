@@ -1,0 +1,1 @@
+Artículo 8º: Los decretos alcaldicios dictados con motivo de la interposición de un reclamo de ilegalidad contra alguna resolución municipal, de acuerdo con lo que dispone el Art. 140 de Ley 18.695, Orgánica Constitucional de Municipalidades, serán notificados personalmente o por cédula por el Secretario Municipal o por el funcionario que designe para el efecto.

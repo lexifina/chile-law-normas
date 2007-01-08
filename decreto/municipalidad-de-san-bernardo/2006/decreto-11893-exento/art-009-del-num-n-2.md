@@ -1,0 +1,1 @@
+Artículo 9º: Los decretos alcaldicios que afecten a otros servicios públicos serán notificados mediante un oficio ordinario suscrito por la autoridad máxima del municipio, al que se adjuntará copia autorizada de ellos y se dirigirá al Jefe Superior del servicio respectivo.
