@@ -1,0 +1,1 @@
+Artículo 11º: Los decretos alcaldicios que contengan llamados a remates o subastas públicas, se les hará publicar por el Secretario Municipal en alguno de los 4 diarios de mayor circulación de la comuna, durante los días que el mismo decreto establezca, sin perjuicio de la publicación en el Diario Oficial que corresponda.
