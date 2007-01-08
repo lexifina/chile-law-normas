@@ -1,0 +1,3 @@
+ADJUDICA CONCESION ONEROSA DIRECTA DE INMUEBLES FISCALES EN LA REGION DE TARAPACA A LA EMPRESA NACIONAL DE MINERIA
+Núm. 403 exento.- Santiago, 22 de noviembre de 2006.- Considerando: Que el Ministerio de Bienes Nacionales ha estimado procedente otorgar la presente concesión onerosa en forma directa, toda vez que el proyecto presentado por la peticionaria consiste en el desarrollo de un proyecto minero basado en la explotación de la mina "Salamanqueja" que le pertenece, además de la construcción y puesta en operación de una planta SX-EW, lo que permitirá disponer de un mercado para la compra de minerales oxidados para la pequeña minería de la zona.
+Decreto
