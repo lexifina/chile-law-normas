@@ -39,10 +39,8 @@ Punto Latitud S. Longitud W.
 5 49°05'30,50" 74°22'41,00"
 6 49°05'25,00" 74°23'01,70"
 3.2 Area: Bahía Liberta y Puerto Gray.
-Carta S.H.O.A. antigua Nº 908, Escala 1:20.000, 1ª
-Edición 1952, Datum Local.
-Carta S.H.O.A. vigente Nº 9511, Escala 1:20.000, 5ª
-Edición, 30 de diciembre de 1997, Datum WGS-84.
+Carta S.H.O.A. antigua Nº 908, Escala 1:20.000, 1ª Edición 1952, Datum Local.
+Carta S.H.O.A. vigente Nº 9511, Escala 1:20.000, 5ª Edición, 30 de diciembre de 1997, Datum WGS-84.
 Sector: Bahía Liberta y Puerto Gray
 Punto Latitud S. Longitud W.
 1 48°55'21,80" 74°20'38,30"
@@ -56,6 +54,8 @@ Punto Latitud S. Longitud W.
 9 48°54'40,00" 74°19'44,40"
 10 48°54'35,20" 74°20'38,30"
 11 48°54'23,50" 74°20'38,30"
+12 48º55'31,50" 74º18'34,00"
+13 48º55'36,60" 74º18'34,00"
 Coordenadas Fondeadero: Radio de borneo de 1.0 cable.
 A 48°55'08,70" 74°19'07,70"
 3.3 Area: Puerto Edén.
@@ -103,12 +103,9 @@ Punto Latitud S. Longitud W.
 7 49°07'05,30" 74°23'40,60"
 8 49°06'57,80" 74°23'31,60"
 3.4 Area: Estero Falcon y Estero Backout.
-Carta S.H.O.A. antigua Nº 906, Escala 1:200.000,
-1ª Ed. octubre 1951 Datum Local.
-Carta S.H.O.A. antigua Nº 917, Escala 1:40.000,
-1ª Ed. abril 1979 Datum Local.
-Carta S.H.O.A. vigente Nº 9500, Escala 1:100.000,
-1ª Ed. 30 de diciembre 1997, Datum SAD-69.
+Carta S.H.O.A. antigua Nº 906, Escala 1:200.000, 1ª Ed. octubre 1951 Datum Local.
+Carta S.H.O.A. antigua Nº 917, Escala 1:40.000, 1ª Ed. abril 1979 Datum Local.
+Carta S.H.O.A. vigente Nº 9500, Escala 1:100.000, 1ª Ed. 30 de diciembre 1997, Datum SAD-69.
 Sector: Acceso Estero Falcon
 Punto Latitud S. Longitud W.
 1 49°32'27,00" 74°02'07,00"
@@ -131,10 +128,8 @@ Punto Latitud S. Longitud W.
 5 49°39'05,00" 74°31'21,00"
 6 49°37'36,00" 74°31'21,00"
 3.5 Area: Seno Penguin
-Carta S.H.O.A. antigua Nº 914, Escala 1:150.000,
-1ª Ed. 1952 Datum Local.
-Carta S.H.O.A. vigente Nº 10310 Escala 1:50.000,
-1ª Ed. 30 de diciembre 1996, Datum SAD-69.
+Carta S.H.O.A. antigua Nº 914, Escala 1:150.000, 1ª Ed. 1952 Datum Local.
+Carta S.H.O.A. vigente Nº 10310 Escala 1:50.000, 1ª Ed. 30 de diciembre 1996, Datum SAD-69.
 Sector: Ribera Norte Seno Penguin
 Punto Latitud S. Longitud W.
 1 49°58'55,30" 74°01'09,20"
@@ -625,10 +620,10 @@ Carta S.H.O.A. antigua Nº 1108 Escala 1:20.000, 1ª Edición 1937, Datum Local.
 Carta S.H.O.A. vigente Nº 11700, escala 1:20.000, 5ª Ed. abril 2001, Datum Local.
 Sector: Puerto Guzmán
 Punto Latitud S. Longitud W.
-1 53°02'51,20" 73°01'42,32"
-2 53°02'15,84" 73°02'18,21"
-3 53°02'06,72" 73°01'57,32"
-4 53°02'45,77" 73°01'25,29"
+1 53º02'54,60" 73º01'42,40"
+2 53º02'19,30" 73º02'18,60"
+3 53º02'10,30" 73º01'57,60"
+4 53º02'48,70" 73º01'25,70"
 3.14 Area: Puerto Gómez
 Carta S.H.O.A. antigua Nº 1108 Escala 1:10.000, 1ª Edición 1937, Datum Local.
 Carta S.H.O.A. vigente Nº 11700, escala 1:10.000, 5ª Ed. abril 2001, Datum Local.
@@ -744,8 +739,7 @@ Coordenadas Fondeadero: Radio de borneo de 1.0 cable.
 A 53°11'19,96" 72°11'48,20"
 3.19 Area: Caleta Ocasión (Seno Otway).
 Carta S.H.O.A. antigua Nº 1111 Escala 1:10.000, 2ª Edición 1943, Datum Local.
-Carta S.H.O.A. Nº 11811, escala 1:10.000, 2ª Ed.
-1943 c/c septiembre 1966, Datum Local.
+Carta S.H.O.A. Nº 11811, escala 1:10.000, 2ª Ed. 1943 c/c septiembre 1966, Datum Local.
 Sector: Caleta Ocasión
 Punto Latitud S. Longitud W.
 1 53°15'36,16" 72°14'56,59"
@@ -991,7 +985,7 @@ Punto Latitud S. Longitud W.
 3 53°09'51,00" 72°48'02,00"
 Sector: Ensenada Colo Colo a Punta Enfilación (Estero Pérez de Arce)
 Punto Latitud S. Longitud W.
-1 53°10'34,00" 72°00'06,00"
+1 53º10'34,00" 73º00'06,00"
 2 53°08'50,00" 72°58'06,00"
 3 53°13'44,00" 72°46'25,00"
 4 53°15'28,00" 72°42'41,00"
