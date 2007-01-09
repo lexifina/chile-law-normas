@@ -1,0 +1,1 @@
+Artículo tercero.- Sustitúyese, en el artículo 327 del Código Civil, la frase "desde que en la secuela del juicio se le ofrezca fundamento plausible", por la siguiente: "con el solo mérito de los documentos y antecedentes presentados".
