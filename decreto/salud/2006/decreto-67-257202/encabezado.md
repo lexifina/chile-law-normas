@@ -1,0 +1,3 @@
+COMPLEMENTA DECRETO QUE DESIGNA A LOS SECRETARIOS REGIONALES MINISTERIALES DE SALUD
+Núm. 67.- Santiago, 15 de abril de 2006.- Visto: Lo dispuesto en los artículos: 4º inciso primero, 7º letra b), 16º y 87º letra e) del DFL Nº 29 de 2005 que fija el texto refundido, coordinado y sistematizado de la ley 18.834; artículo 14º de la ley 15.076; artículo 62º del decreto supremo Nº 291 de 1993 del Ministerio del Interior, que fija el texto refundido de la ley 19.175, DFL Nº 05/04 del Ministerio de Salud que fija la planta de personal de la Subsecretaría de Salud Pública y teniendo presente las facultades que me confiere el artículo 32º Nº 12 de la Constitución Política de la República de Chile,
+Decreto:
