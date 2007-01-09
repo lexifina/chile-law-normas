@@ -1,5 +1,5 @@
 PROMULGA MODIFICACIONES AL PLAN REGULADOR COMUNAL DE LA SERENA
-Núm. 166.- La Serena, 2 de octubre de 2006.- Vistos:
+Núm. 106.- La Serena, 2 de octubre de 2006.- Vistos:
 . Los artículos 20 letra f), 24 letra p) y 36 letra c) de la Ley Orgánica Constitucional de Gobierno y Administración Regional Nº 19.175, modificada por la ley Nº 20.035;
 . Lo dispuesto en los artículos 41, 42, 43, 44 y 45 de la Ley General de Urbanismo y Construcciones, cuyo texto fue fijado por el DFL Nº 458 de 1975, modificado por el artículo 3º de la ley 19.778 de 10 de diciembre de 2001; en los artículos 2.1.1.;
 2.1.2.; 2.1.3, 2.1.4.; 2.1.6.; 2.1.10.; 2.1.11. y 2.1.12. de la Ordenanza General de Urbanismo y Construcciones, aprobada por decreto supremo Nº 47 de 1992, del Ministerio de Vivienda y Urbanismo, modificado por decreto supremo Nº 75, de 25 de junio de 2001 y decreto supremo Nº 33, de 20 de abril de 2002, de la misma Secretaría de Estado;
