@@ -1,0 +1,4 @@
+NOMBRA DIRECTORA NACIONAL DE LA OFICINA NACIONAL DE EMERGENCIA
+Santiago, 13 de noviembre de 2006.- Hoy se decretó lo que sigue:
+Núm. 1.241.- Visto: Los antecedentes adjuntos, teniendo presente que se encuentra vacante el cargo de Director Nacional de la Oficina Nacional de Emergencia; lo dispuesto en el artículo 32º Nº 10 de la Constitución Política de la República de Chile; los artículos 12º, 13º y 16º del DFL Nº 29, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, Estatuto Administrativo; los artículos 48º y siguientes de la ley Nº 19.882, sobre nuevo trato laboral, que regula nuevas políticas de personal a los funcionarios públicos y las publicaciones del llamado a concurso en los diarios El Mercurio y el Diario Oficial, de fechas 28 de mayo y 1 de junio de 2006, respectivamente,
+Decreto:
