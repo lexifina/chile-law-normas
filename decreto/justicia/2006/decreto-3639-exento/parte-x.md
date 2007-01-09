@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Kalfutray", que podrá usar también el nombre "O.N.G. Kalfutray", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 12, con fecha 25 de septiembre de 2006, ante el Notario Público de Puerto Varas - Llanquihue, don Ricardo Fontecilla Gallardo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
