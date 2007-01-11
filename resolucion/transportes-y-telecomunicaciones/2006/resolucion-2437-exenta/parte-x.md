@@ -1,0 +1,1 @@
+Reemplázanse el Manual de Normas Gráficas de Transantiago y los archivos magnéticos que contienen las plantillas de diseño de los contenidos del Manual, todos aprobados a través del artículo 1º de la resolución exenta Nº 1.794, de 2004, del Ministerio de Transportes y Telecomunicaciones, los que se acompañan y forman parte integrante de la presente resolución.
