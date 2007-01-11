@@ -1,0 +1,4 @@
+MODIFICA DECRETOS Nº 40, DE 2004; Nº 174, DE 2005, Nº 117, DE 2002, TODOS ELLOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, EN EL SENTIDO DE OTORGAR MAYOR MONTO DE SUBSIDIO A QUIENES ACREDITEN CONDICION DE DISCAPACITADOS EN LA FORMA QUE SEÑALA
+Santiago, 29 de Noviembre de 2006.- Hoy se decretó lo que sigue:
+Núm. 300.- Visto: El D.S. Nº 40 (V. y U.), de 2004, y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional; el D.S. Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda; el D.S. Nº 117 (V. y U.), de 2002, y sus modificaciones, que reglamenta el Sistema de Subsidio Habitacional Rural; el D.L. N° 1.305, de 1975; la Ley N° 16.391 y en especial lo dispuesto en el artículo 21 inciso cuarto; las facultades que me confiere el número 6° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto :
