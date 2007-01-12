@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "VENTA DEL SEGURO AUTOMOTRIZ OBLIGATORIO 2007"
+Lo Prado, 22 de diciembre de 2006.- La Alcaldía decretó hoy:
+Núm. 2.071.- Vistos: Las Bases Administrativas y Técnicas Especiales para la Propuesta Pública "Venta del Seguro Automotriz Obligatorio 2007"; el Memorando N° 259 del Director de Secplac de fecha 20 de diciembre de 2006, mediante el cual remite las bases de la licitación de la propuesta ya señalada; el Memorando N° 395 de la Dirección de Asesoría Jurídica de fecha 22 de diciembre de 2006 mediante el cual informa que las bases de que se trata se ajustan a derecho; el visto bueno anotado por el Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
