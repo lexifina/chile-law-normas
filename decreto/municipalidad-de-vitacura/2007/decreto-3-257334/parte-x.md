@@ -1,0 +1,2 @@
+1. Corríjase el error de transcripción producido por el decreto alcaldicio Nº 3/3239 de fecha 18.1206 en donde se señala como el decreto alcaldicio a modificar al Nº 3/736 de fecha 22.03.06, debiendo decir decreto alcaldicio sección 1ª Nº 3/763 de fecha 22 de marzo de 2006.
+2. Infórmese de lo anterior a la Seremi de Vivienda y Urbanismo, a la Secretaria Municipal y Oficina de Partes de este municipio.
