@@ -1,5 +1,3 @@
-ARTICULO 25°: El permiso se otorgará por razones de necesidad social a criterio exclusivo del Alcalde, para lo cual la Dirección Social confeccionará una lista de postulantes, los que serán calificados mediante puntajes que tomarán en cuenta los siguientes aspectos, a lo menos:
-a) Comportamiento social del postulante.
-b) Necesidad social e inhabilidad de desarrollar otra actividad (impedimentos de orden físico, económico).
-c) Certificado de salud compatible.
-Sin embargo, en caso de fallecimiento de un concesionario, la Municipalidad podrá renovar la concesión al cónyuge sobreviviente o hijos menores que así lo solicitaren, debidamente representados, en un plazo no superior a 60 días de la fecha del fallecimiento.
+ARTICULO 25°: El permiso se otorgará por razones comerciales y/o a criterio exclusivo del Alcalde, por decreto alcaldicio fundado. Sin embargo, en caso de fallecimiento del titular de un permiso, la Municipalidad podrá renovar y/o conceder la titularidad del mismo a su cónyuge sobreviviente y/o hijos mayores de 18 años que así lo solicitaren, todo ello previa presentación de los documentos legales pertinentes. Los interesados tendrán el plazo de 60 días contados desde la fecha de defunción del titular para realizar el trámite.
+En aquellos casos en que la salud del titular no sea compatible con la actividad a desarrollar, deberá presentar certificado médico que así lo acredite y una autorización o cesión de derechos a nombre de la persona a quien hace entrega de su kiosco, otorgada ante notario público.
+El no cumplimiento de lo señalado en los párrafos anteriores en los plazos establecidos dará lugar a la declaración de caducidad de la patente, en forma inmediata.
