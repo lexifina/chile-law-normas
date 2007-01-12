@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutualista del Personal del Liceo Josefina Aguirre Montenegro", con domicilio en la provincia de Coyhaique, Décimo Primera Región del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de junio, 11 de agosto y 13 de octubre de 2006, todas otorgadas ente el Notario Público de Coyhaique, don Teodoro Patricio Durán Palma.
