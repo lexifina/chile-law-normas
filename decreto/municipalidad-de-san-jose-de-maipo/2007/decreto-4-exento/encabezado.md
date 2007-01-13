@@ -1,0 +1,10 @@
+APRUEBA ORDENANZA QUE REGULA LA EXPLOTACION Y EXTRACCION DE ARIDOS
+Núm. 4 exento.- San José de Maipo, 9 de enero de 2007.- Vistos:
+1.- El Memo Nº 433/06 de fecha 22.12.2006, enviado por el Director Jurídico al Sr. Alcalde solicitando incorporar en Sesión Extraordinaria del Concejo Municipal el día 28 de Diciembre análisis y aprobación de la Ordenanza de Aridos.
+2.- Certificado Nº 145 mediante el cual el Secretario Municipal certifica que en Sesión extraordinaria Nº 27 de fecha 28.12.2006, el Concejo Municipal aprobó por unanimidad de los Concejales presentes "Dejar pendiente Aprobación de la Ordenanza Municipal de Aridos, para la Sesión Ordinaria del Concejo Municipal del día Miércoles 03 de Enero del 2007".
+3.- Certificado Nº 06 mediante el cual el Secretario Municipal certifica que en Sesión Ordinaria Nº 67 de fecha 03.01.2007 el Concejo Municipal aprobó por unanimidad de los concejales presentes con las siguientes observaciones y modificaciones: Artículo 8º Inciso 3º Letras b y c y el 4º Inciso. Artículo 20 se modifican los Incisos 1º,2º y 4º. Artículo 34 se modifica de acuerdo al Inciso 3º del Artículo 8º. Artículo 46 se modifican los párrafos 6º y 7º de la Letra e. Artículo 58 se modifica Artículo 59 se modifica el primer punto de la letra e. Artículo 61 se modifica.
+4.- Memo Nº 006 de fecha 03.01.2007, mediante el cual el Sr. Asesor Jurídico envía la "Ordenanza de Aridos" aprobada por unanimidad por el concejo Municipal con esta fecha, con las respectivas correcciones y modificaciones efectuadas por el Concejo Municipal.
+5.- Decreto Exento Nº 022 del 22.11.2006 que designa como Secretario Municipal, a don Nolberto Sandoval Castillo, Grado 8º E.U.M., a contar del 27.11.2006.
+6.- El Decreto Alcaldicio Nº 068 del 06.12.2004 por el cual asume la Alcaldía de la Ilustre Municipalidad de la Comuna de San José de Maipo, don Víctor Cáceres Riquelme, a contar de igual fecha y por un período de cuatro años.
+Y teniendo presente: Las facultades que me confieren la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, sus posteriores modificaciones y la Resolución Nº 55 del 24.01.1992, de Contraloría General de la República,
+Decreto :
