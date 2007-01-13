@@ -1,0 +1,1 @@
+Créase una Segunda Notaría en San Carlos con asiento en la comuna de Ñiquén, la cual tendrá competencia sobre todas las comunas correspondientes al territorio jurisdiccional del Juzgado de Letras de San Carlos.
