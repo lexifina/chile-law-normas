@@ -1,0 +1,1 @@
+Déjense sin efecto las resoluciones exentas Nº118, de 21 de enero de 2000, y Nº419, de 12 de abril de 2000, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
