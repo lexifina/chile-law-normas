@@ -1,0 +1,1 @@
+Fusiónase el cargo de Receptor Judicial de Hualaihué, creado por decreto supremo Nº 172, de fecha 09.02.2004, del Ministerio de Justicia, con el de Secretario del Juzgado de Letras, Garantía y Familia con asiento en esa comuna.
