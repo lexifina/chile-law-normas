@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las empresas que a la fecha de publicación de la presente ley, desarrollen actividades reguladas por la misma, deberán presentar su solicitud de inscripción, dentro del plazo de 180 días a contar de su vigencia.
