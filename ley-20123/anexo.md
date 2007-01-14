@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que regula el trabajo en régimen de subcontratación, el funcionamiento de las empresas de servicios transitorios y el contrato de trabajo de servicios transitorios
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que el Honorable Senado envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de los artículos 183-H, artículo 183-I, inciso tercero, artículo 183-K, incisos tercero y cuarto, artículo 183-L y artículo 183-M, inciso tercero, todos del artículo tercero permanente del mismo, y por sentencia de 30 de agosto de 2006, dictada en los autos Rol Nº 536-2006, declaró:
+1. Que la frase "previa consignación de la tercera parte de la multa aplicada, en caso que correspondiere" contenida en el inciso tercero del artículo 183-I, que el artículo tercero del proyecto introduce en el Código del Trabajo, es inconstitucional y debe eliminarse de su texto;
+2. Que el inciso tercero del artículo 183-I, que el artículo tercero del proyecto introduce en el Código del Trabajo es constitucional, sin perjuicio de lo resuelto en el número anterior.
+3. Que los artículos 183-H, 183-K, incisos tercero y cuarto, 183-L y 183-M, inciso tercero, que el artículo tercero del proyecto introduce en el Código del Trabajo son constitucionales.
+Santiago, 30 de agosto de 2006.- Rafael Larraín Cruz, Secretario.
