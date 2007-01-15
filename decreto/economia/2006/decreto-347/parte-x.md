@@ -1,0 +1,2 @@
+Modifícase el decreto Nº 325, de fecha 17.10.06, que designa subrogantes del Secretario Regional Ministerial de Economía, Fomento y Reconstrucción de la Región del Bío Bío, en el sentido de sustituir al funcionario designado en el Nº1 del orden de subrogación, por don Osvaldo Trujillo Villarroel, RUT 8.364.586-5, Secretario Regional Ministerial de Hacienda.
+El resto de las disposiciones del decreto mencionado, permanecen inalterables.
