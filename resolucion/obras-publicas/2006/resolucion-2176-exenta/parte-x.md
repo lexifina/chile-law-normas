@@ -1,0 +1,4 @@
+1. Apruébase el listado de derechos de aprovechamiento de aguas superficiales y subterráneas afectos al pago de patente, cuyos titulares ordenados por Región y Provincia son los que se señalan a continuación:
+NOTA: VER DIARIO OFICIAL DE 15.01.2007, PRIMER CUERPO, PAGINAS 8-19
+2. Comuníquese la presente resolución a la Tesorería General de la República, al Departamento Legal de la DGA, al Centro de Información de Recursos Hídricos, a las Direcciones Regionales y Oficinas Provinciales, a la Unidad de Fiscalización y demás oficinas que corresponda.
+3. Publíquese la presente resolución el 15 de enero de 2007 por una vez en el Diario Oficial y en un diario o periódico de cada provincia y si no lo hubiere, en uno de la capital de la región correspondiente. La publicación será complementada mediante mensaje radial de un extracto de ésta, en una emisora con cobertura territorial del área correspondiente.
