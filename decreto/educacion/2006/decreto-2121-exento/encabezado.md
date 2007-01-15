@@ -1,0 +1,3 @@
+FIJA MONTO MAXIMO DE DERECHOS DE MATRICULA QUE PODRAN COBRAR LOS ESTABLECIMIENTOS SUBVENCIONADOS DE ENSEÑANZA MEDIA, AMBAS MODALIDADES, Y LOS ADMINISTRADOS POR EL DECRETO LEY Nº 3.166, DE 1980, PARA EL AÑO ESCOLAR 2007 Y ESTABLECE SISTEMA DE REBAJAS O EXENCIONES A DICHO MONTO
+Núm. 2.121 exento.- Santiago, 26 de diciembre de 2006.- Visto: Lo dispuesto en los artículos 16 y 23, inciso 3º, del D.F.L. Nº 2, de 1998, de Educación; en la Ley Nº 19.876; en el decreto ley Nº 3.166, de 1980; en los decretos supremos de Educación Nºs. 5.077, de 1980 y 632, de 1983; en la resolución Nº 520, de 1996, de la Contraloría General de la República; y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile,
+Decreto:
