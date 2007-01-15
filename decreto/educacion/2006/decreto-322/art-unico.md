@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 17 de octubre de 2006, la renuncia a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad Metropolitana de Ciencias de la Educación presentada por don Eduardo Castro Silva.
