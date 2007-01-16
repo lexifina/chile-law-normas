@@ -1,0 +1,3 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la entidad denominada "Fundación Andes", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 597, de fecha 3 de julio de 1985, con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Destínanse las propiedades de la entidad disuelta a la institución denominada "Aldeas de Niños S.O.S.", que goza de personalidad jurídica mediante decreto supremo de Justicia Nº 1.179, de fecha 15 de abril de 1966.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana.
