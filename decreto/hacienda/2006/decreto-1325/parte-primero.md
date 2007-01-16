@@ -1,0 +1,1 @@
+Artículo primero: Incorpórense al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley Nº 19.882, la Dirección de Bibliotecas, Archivos y Museos, la Junta Nacional de Jardines Infantiles, la Comisión Nacional de Investigación Científica y Tecnológica y el Consejo de Rectores.
