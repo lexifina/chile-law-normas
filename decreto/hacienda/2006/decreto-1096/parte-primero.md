@@ -1,0 +1,1 @@
+Artículo primero: Incorpórense, al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley 19.882, el Servicio Nacional de Pesca, el Servicio Nacional de Turismo y la Superintendencia de Electricidad y Combustibles, todos servicios públicos dependientes o relacionados con el Ministerio de Economía, Fomento y Reconstrucción.
