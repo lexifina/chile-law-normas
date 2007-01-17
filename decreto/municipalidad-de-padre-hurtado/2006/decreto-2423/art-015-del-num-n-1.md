@@ -1,0 +1,5 @@
+Artículo 15º: Sin perjuicio de lo indicado en el artículo anterior, el control del cumplimiento de las normas contenidas en esta Ordenanza corresponderá a inspectores municipales y a Carabineros de Chile.
+Las infracciones serán denunciadas al Juzgado de Policía Local y serán sancionadas con multas de hasta cinco Unidades Tributarias Mensuales.
+El Juez de Policía Local, de acuerdo a sus facultades, determinará la gravedad de la falta y sancionará en consecuencia.
+En caso de reincidencia, el Alcalde podrá decretar la clausura de los establecimientos infractores, por un plazo de hasta diez días, y en caso de una nueva condena, podrá dejar sin efecto la autorización de funcionamiento de los establecimientos.
+Se entenderá que hay reincidencia cuando la persona natural o jurídica que explota un local o establecimiento, ya sea propietaria, arrendataria o mera tenedora, hubiere sido condenada por infracción a la presente Ordenanza dos veces durante un año calendario mediante sentencia judicial ejecutoriada.

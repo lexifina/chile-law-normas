@@ -1,0 +1,10 @@
+Artículo 12º: Los contribuyentes que en un local que no se encuentre destinado principalmente a la explotación de juegos electrónicos, deberán pagar un derecho semestral o fracción correspondiente a los meses a explotar, equivalente a 3 (tres) Unidades Tributarias Mensuales por máquina de destreza autorizada a funcionar.
+La instalación y funcionamiento de máquinas de destreza que no cuenten con la debida autorización, hará aplicable al establecimiento de comercio donde se encuentren ubicadas las referidas máquinas, las denuncias, y, o las sanciones que correspondan.
+Para cada máquina el contribuyente deberá obtener una autorización previa por parte de la Municipalidad, solicitándose ésta a la Dirección de Administración y Finanzas, acompañándose los siguientes documentos:
+a. Patente comercial del local donde se han de instalar las máquinas;
+b. Minuta de descripción de la máquina;
+c. Factura de compra, contrato de arrendamiento u otro título que acredite la posesión o tenencia de la máquina, con indicación del nombre completo o razón social, RUT y domicilio del vendedor o arrendador.
+d. Copia del contrato de arrendamiento, de
+inscripción de dominio u otro título que acredite derecho a instalar la máquina en el local.
+e. Para el caso de las máquinas electrónicas o electromecánicas de habilidad o destreza que dispongan de premios en dinero, copia autorizada de informe técnico que avale dicho carácter, emitido por una institución técnica pública, contemplándose al efecto el que emita el Laboratorio de Criminalística de la Policía de Investigaciones de Chile, o de una Universidad autónoma o de un organismo técnico dependiente ella, como el DICTUC, con el nombre y firma del autor del informe.
+Recibidos estos antecedentes, la Dirección de Administración y Finanzas procederá a emitir el giro respectivo para su pago en Tesorería Municipal, y al empadronamiento numerado de la máquina, conjuntamente con la instalación de sello, y o de distintivo, luego de lo cual el contribuyente podrá instalar la máquina dentro del local.

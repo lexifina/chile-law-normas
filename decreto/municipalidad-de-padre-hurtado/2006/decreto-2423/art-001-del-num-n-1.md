@@ -1,0 +1,1 @@
+Artículo 1º: La presente ordenanza regula la forma en que podrá funcionar la explotación comercial de máquinas de entretenimientos electrónicos o electromecánicos que sean de habilidad o destreza, como flippers, salas de vídeos y otros.
