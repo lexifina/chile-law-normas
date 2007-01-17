@@ -1,0 +1,2 @@
+Artículo 10º: En los establecimientos destinados principalmente a este tipo de actividades, queda estrictamente prohibido el expendio y consumo de bebidas alcohólicas, por lo que no se les podrá otorgar patente de esta naturaleza.
+La infracción a esta prohibición será sancionada de acuerdo a las normas de esta Ordenanza, sin perjuicio de las penas contempladas en la Ley Nº 19.925, Ley sobre Expendio y Consumo de Bebidas Alcohólicas.
