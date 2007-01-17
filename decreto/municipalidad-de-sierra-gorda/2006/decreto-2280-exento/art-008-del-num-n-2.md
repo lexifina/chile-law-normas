@@ -1,0 +1,1 @@
+Artículo 8°: Todos los vehículos que estén destinados al transporte de residuos sólidos, deberán contar con los implementos suficientes, con el fin de evitar que dichas cargas se escurran o viertan en la vía pública.

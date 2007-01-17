@@ -1,0 +1,3 @@
+Artículo 25º: El servicio de recolección de residuos domiciliarios a cargo de Servicios Generales de la Municipalidad de Sierra Gorda, tendrá la calidad de Ordinario o Especial.
+a) El servicio Ordinario: Es aquel que incluye el retiro de residuos domiciliarios o comerciales que hace el camión recolector directamente de los contenedores de uso público. Comprende los días lunes, miércoles y viernes desde 8:30, en la localidad de Sierra Gorda y 15:30 en la localidad de Baquedano.
+b) El servicio Especial: Es aquel servicio solicitado por un vecino, para retirar desechos o chatarras en un punto definido, y en general, toda prestación por parte del Municipio que no corresponda al servicio ordinario de recolección.
