@@ -1,0 +1,1 @@
+Artículo 48º: Deróganse todas las Normas, Ordenanzas, Reglamentos y Decretos Alcaldicios sobre esta materia en todo aquello que contravenga lo dispuesto en la presente Ordenanza y déjese sin efecto cualquier orden, instrucción o resolución dictada anteriormente sobre esta materia, en todo aquello que contravenga lo dispuesto en la presente Ordenanza.
