@@ -1,0 +1,1 @@
+Artículo 39º: Corresponderá al personal de Carabineros de Chile, al personal fiscalizador Municipal, indistintamente y debidamente acreditados, denunciar las contravenciones a la presente Ordenanza, controlar el cumplimiento de sus disposiciones y notificar su infracción al Juzgado de Policía Local respectivo, para la aplicación de las sanciones que procedan.

@@ -1,0 +1,1 @@
+Artículo 46º: Quedarán exentos del pago del servicio quienes cumplan con las condiciones que se derivan de la aplicación de la ficha de protección social y quienes cumplan con el requisito establecido expresamente en la Ley de Rentas singularizada en esta ordenanza.

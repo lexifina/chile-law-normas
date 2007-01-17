@@ -1,0 +1,1 @@
+Artículo 4°: La presente ordenanza tiene por objeto alcanzar los objetivos señalados e incentivar a quienes viven, trabajan o visitan la comuna para que respeten sus disposiciones, contribuyan y participen en el mantenimiento del aseo y ornato en las vías públicas y lugares de uso público.

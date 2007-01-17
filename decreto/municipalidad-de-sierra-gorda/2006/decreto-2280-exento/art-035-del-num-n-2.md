@@ -1,0 +1,1 @@
+Artículo 35º: Se prohíbe la incineración en lugares cerrados o en forma libre y a cielo abierto, de desechos domiciliarios, comerciales o industriales, es decir en cualquier sitio público y/o privado de la comuna.
