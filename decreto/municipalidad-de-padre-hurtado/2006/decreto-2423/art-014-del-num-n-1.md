@@ -1,0 +1,1 @@
+Artículo 14º: Corresponderá a la autoridad sanitaria correspondiente y al Departamento de Salud de la Municipalidad fiscalizar y controlar el cumplimiento de las normas sobre ruidos molestos generados por fuentes fijas y sobre las condiciones sanitarias y ambientales de los locales en que se instale este tipo de actividad.

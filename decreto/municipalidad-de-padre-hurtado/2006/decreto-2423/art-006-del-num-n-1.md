@@ -1,0 +1,1 @@
+Artículo 6º: Por sus condiciones acústicas, estos establecimientos se clasifican como locales ruidosos y, por lo tanto, no podrán instalarse a una distancia inferior a 150 metros del eje medio de las entradas de los establecimientos educacionales de enseñanza prebásica, básica, media y técnica y de los establecimientos de salud.
