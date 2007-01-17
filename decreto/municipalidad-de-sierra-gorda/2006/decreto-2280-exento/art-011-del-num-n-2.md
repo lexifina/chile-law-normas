@@ -1,0 +1,1 @@
+Artículo 11°: En los paraderos de buses o en los lugares de estacionamiento de vehículos o camiones de carga, los comerciantes aledaños a estos lugares deberán mantener aseadas las calzadas y veredas.

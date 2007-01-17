@@ -1,0 +1,2 @@
+Artículo 2°: Es obligación de la Municipalidad cuidar el Aseo, Ornato y Extracción Domiciliaria de Residuos Sólidos de la Comuna, para lo cual dispondrá de camiones recolectores de residuos sólidos domiciliarios y contenedores (depósitos) de basura distribuidos de acuerdo a las necesidades de los vecinos.
+Para efectos de la presente ordenanza se define por residuos sólidos domiciliarios, aquellos desechos orgánicos u inorgánicos de origen doméstico o comercial; utilizándose como sinónimos: desechos, residuos, desperdicios, basura, desechos domiciliarios y comerciales.
