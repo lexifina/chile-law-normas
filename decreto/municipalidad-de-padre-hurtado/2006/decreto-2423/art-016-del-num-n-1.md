@@ -1,0 +1,1 @@
+Artículo 16º: El Alcalde podrá clausurar los establecimientos o locales comerciales que contravengan la Ley General de Urbanismo y Construcciones y su Ordenanza, el Código Sanitario y la presente Ordenanza. Esta clausura se mantendrá mientras no sean subsanadas las infracciones.
