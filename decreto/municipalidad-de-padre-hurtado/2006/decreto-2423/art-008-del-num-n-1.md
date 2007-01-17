@@ -1,0 +1,1 @@
+Artículo 8º: El horario de funcionamiento de las máquinas de habilidad o destreza que otorguen algún premio, sea en dinero o especies, no podrá superar a las 22 horas de cada día y no podrán iniciarse antes de las 9 horas de cada día.
