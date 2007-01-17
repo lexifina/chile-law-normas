@@ -1,0 +1,1 @@
+Artículo 10º: Anualmente al finalizar el cierre del periodo de inscripción de la convocatoria anual establecida, se llevará a cabo el estudio de los antecedentes académicos de los postulantes al beneficio. El procedimiento estará a cargo de la Dirección de Desarrollo Comunitario de la I. Municipalidad de Sierra Gorda.
