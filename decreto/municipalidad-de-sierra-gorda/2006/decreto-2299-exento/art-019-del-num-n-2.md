@@ -1,0 +1,1 @@
+Artículo 19º: El incumplimiento comprobado de cualquiera de las obligaciones de la presente reglamentación por parte del becario o desaparición de las causas que motivaron el otorgamiento de la Beca, dará lugar a la suspensión del beneficio.
