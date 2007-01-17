@@ -1,0 +1,1 @@
+Artículo 2°: Las Becas tienen por objetivo facilitar la iniciación y/o prosecución de los estudios de enseñanza media y superior para quienes demuestren un nivel de excelencia en su rendimiento académico y den cumplimiento a las disposiciones particulares del presente Reglamento.
