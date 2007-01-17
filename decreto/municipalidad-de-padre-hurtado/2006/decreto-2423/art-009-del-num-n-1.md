@@ -1,0 +1,1 @@
+Artículo 9º: No podrán jugar estas máquinas los escolares con uniforme o con poleras, buzos, chalecos u otro vestuario que identifiquen al estudiante con un establecimiento educacional. Esta prohibición regirá durante todo el horario normal escolar, quedando comprendido este las 9:00 y las 17:00 horas.
