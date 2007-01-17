@@ -1,0 +1,1 @@
+Artículo 9°: Todo comerciante que expenda boletos para juegos de azar, comestibles de consumo inmediato, que generen desechos como helados, caramelos, de que se desprendan envoltorios, deberán contar en su local con depósitos lavables y de buena presentación para su acumulación y posteriormente depositarlo en los contenedores de uso público.

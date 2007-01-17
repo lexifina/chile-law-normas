@@ -1,0 +1,1 @@
+Artículo 19º: Los contenedores que disponga la Municipalidad para el almacenamiento de residuos domiciliarios ubicados en la vía pública, deberán permanecer con su tapa cerrada, a fin que se impida el desbordamiento de residuos, o la generación de moscas u otros vectores biológicos.

@@ -1,0 +1,1 @@
+Artículo 7°: Será obligación de los ocupantes de cualquier inmueble, depositar los residuos domiciliarios y comerciales, en los contenedores de uso público para su transporte y disposición final, sin perjuicio de lo dispuesto en el artículo Nº 25 de la presente ordenanza. Se prohíbe hacer dicha entrega a particulares que no cuenten con las autorizaciones correspondientes.
