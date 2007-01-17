@@ -1,0 +1,1 @@
+Artículo 13º: El otorgamiento de las becas se efectuará mediante Decreto Alcaldicio dictado al efecto y su notificación se ejecutará en el mismo acto con copias a funcionarios participantes del procedimiento, concejales e integrantes del comité de becas e interesados.
