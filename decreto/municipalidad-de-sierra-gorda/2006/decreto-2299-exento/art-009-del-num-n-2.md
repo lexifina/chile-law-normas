@@ -1,0 +1,1 @@
+Artículo 9º: El período de postulación por primera vez y/o postulaciones para la renovación del beneficio será fijado anualmente por la Dirección de Desarrollo Comunitario de la Municipalidad. Deberá tener la más amplia difusión dentro de la comunidad en general.

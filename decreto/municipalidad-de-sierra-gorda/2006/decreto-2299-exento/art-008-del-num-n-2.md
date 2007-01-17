@@ -1,0 +1,1 @@
+Artículo 8º: La Beca tendrá un período de duración de un año académico, 10 meses contados de marzo a diciembre, y podrá ser renovada al año siguiente ajustándose a los requisitos consignados en el presente Reglamento.

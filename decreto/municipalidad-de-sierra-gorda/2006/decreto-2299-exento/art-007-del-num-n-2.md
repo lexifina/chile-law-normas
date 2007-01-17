@@ -1,0 +1,11 @@
+Artículo 7°: Las postulaciones a las becas serán recibidas en la oficina de la Dirección de Desarrollo Comunitario de la Municipalidad durante el mes de enero de cada año, mediante el formulario de postulación y los documentos que se señalan a continuación:
+- Certificado de nacimiento original.
+- Fotocopia de la cédula de identidad por ambos lados.
+- Comprobante de matrícula y/o certificado de alumno regular.
+- Concentración de notas y/o certificados de estudios del período anterior a la postulación.
+- Certificado de residencia extendido por la Junta de vecinos correspondiente a su domicilio.
+- En el caso de los estudiantes de enseñanza media, haber aprobado el curso anterior con a lo menos un promedio académico de 5.8.
+- En el caso de los estudiantes de educación superior el mínimo de promedio académico exigido será de nota 5.0 anual y un 70% de las asignaturas cursadas en el año aprobado, como mínimo.
+- Cumplir con el procedimiento de inscripción y postulación a la Beca.
+- No podrán postular alumnos que hayan obtenido un título de Educación Superior y que se encuentren cursando estudios de post grado.
+- No podrán postular a la Beca los alumnos que hayan perdido el beneficio en el ciclo lectivo anterior a la convocatoria de inscripción.
