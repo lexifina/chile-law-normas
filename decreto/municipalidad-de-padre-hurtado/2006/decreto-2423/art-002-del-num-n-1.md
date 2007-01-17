@@ -1,0 +1,1 @@
+Artículo 2º: Las disposiciones de la presente ordenanza son complementarias a las normas legales que regulan esta materia tales como: Ley General de Urbanismo y Construcciones, Ley de Rentas Municipales, Código Sanitario, Ley de Casinos de Juegos y cualquier otro texto legal sobre esta materia.
