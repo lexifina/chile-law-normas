@@ -1,0 +1,1 @@
+Artículo 5°: El servicio de extracción, transporte y tratamiento de los desechos domiciliarios y comerciales generados en la comuna, así como el barrido y en general la limpieza de las vías públicas y lugares de uso público, es de responsabilidad Municipal, sin perjuicio de las obligaciones que esta ordenanza impone a los vecinos.

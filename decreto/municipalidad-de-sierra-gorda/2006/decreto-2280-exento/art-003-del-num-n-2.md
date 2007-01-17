@@ -1,0 +1,1 @@
+Artículo 3°: Los vecinos y quienes ejerzan actividad o transiten por la comuna de Sierra Gorda tienen derecho a hacerlo en un medio libre de contaminación y es deber del Municipio resguardarlo y preservarlo de las situaciones que atenten contra la calidad de vida de las personas, sin perjuicio de las facultades que legalmente competen a otras autoridades.
