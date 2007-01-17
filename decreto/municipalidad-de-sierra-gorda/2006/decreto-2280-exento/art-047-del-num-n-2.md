@@ -1,0 +1,1 @@
+Artículo 47º: El municipio procederá a recaudar los pagos por el servicio prestado a través de un recaudador privado, a través de una convención formal que cumpla con los requisitos establecidos en la Ley de Rentas y en el manual Mideplan sobre cálculo de la tarifa para la extracción de la basura.
