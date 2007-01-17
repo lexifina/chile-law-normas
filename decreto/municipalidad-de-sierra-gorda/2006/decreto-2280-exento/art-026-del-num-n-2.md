@@ -1,0 +1,1 @@
+Artículo 26º: Cuando el retiro y transporte de excedentes, a que se refiere el artículo anterior se efectúe por medios propios o se contrate a terceros, será obligatorio solicitar al Departamento de Servicios Generales de la Municipalidad una autorización para depositarlos en el botadero municipal.
