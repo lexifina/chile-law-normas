@@ -1,0 +1,2 @@
+Artículo 6º: Para ser aspirante al beneficio de Beca, el postulante deberá reunir los siguientes requisitos:
+c) Ser ciudadano chileno, habitante permanente, no interrumpido, por más de 2 años controlada desde la fecha de realización del concurso, en la comuna de Sierra Gorda y estar cursando estudios de enseñanza media o ser estudiante de cualquier carrera técnica y/o profesional en establecimientos de educación reconocidos por el Estado.

@@ -1,0 +1,6 @@
+Artículo 18º: Los alumnos adjudicatarios de la Beca deberán conocer y aceptar las disposiciones de la presente reglamentación, cumpliendo las obligaciones en él establecidas como condición indispensable para el mantenimiento del beneficio. Dichas obligaciones generales serán las siguientes:
+a. Enviar a la Dirección de Desarrollo Comunitario, con una frecuencia mensual, un reporte, vía fax, carta certificada o correo electrónico un informe de las calificaciones obtenidas en ese período, el procedimiento para constatar la veracidad de la información lo definirá y calificará privativamente la Dirección de Desarrollo Comunitario.
+b. Entregar en DIDECO un certificado de notas por cada trimestre emitido por la institución educacional en que cursa estudios.
+c. Entregar en DIDECO un certificado de antecedentes disciplinarios y asistencia, por cada trimestre escolar, emitido por la institución educacional en que cursa estudios.
+d. Colaborar con la comunidad con medio mes de trabajo no remunerado anual (15 días hábiles en el año) en área de trabajo y oportunidad que el alumno libremente defina, previa aprobación de la Dideco.
+e. Informar oportunamente acerca de cambios de domicilio, cuenta corriente u ahorro, establecimiento educacional, carrera o cualquier antecedente válido.
