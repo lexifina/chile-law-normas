@@ -1,0 +1,1 @@
+Artículo 14º: Para conservar el beneficio de la Beca, durante el período por el cual fue otorgado, el beneficiario deberá seguir rigurosamente el procedimiento establecido en el artículo N° 18 del presente reglamento.

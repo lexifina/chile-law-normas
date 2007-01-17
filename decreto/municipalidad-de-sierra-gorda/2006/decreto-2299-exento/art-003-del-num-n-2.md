@@ -1,0 +1,1 @@
+Artículo 3°: Las Becas constituyen un beneficio de carácter propio, individual, personal e intransferible del alumno, no se encuentra vinculable ni obligada ante la presencia de otros beneficios de similar naturaleza otorgada por Instituciones Nacionales, Provinciales, Fundaciones Internacionales y Nacionales y Empresas.
