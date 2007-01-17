@@ -1,0 +1,5 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para la X Región de Los Lagos, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio, aprobada por decreto supremo de Hacienda Nº 692, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+Arquitectos:
+Sonia Catalina Gallegos Blanch Solange Alejandra Lagos Díaz Verónica Paz Olivier Valdebenito Patricio Benjamín Natalio García Toso Macarena Paz Silva Buston Juan Pablo Oliva González Karen Alicia Ernst Elizalde Andrés Rainer Schulz Villanueva Ricardo Antonio Strickler Arellano Carmen Gloria Gatica Villarroel
+Ingenieros agrónomos:
+Mónica del Carmen Conejeros Rudloff Marlene Teresa Ríos Marcuello Andrés Echeverría Campo José Cristian Larraín Barros Cristian Larraín Arnolds Juan Andrés Tepper Lavanderos Norman Estanislao Calderón Pontiggia Luis Fernando Sagües Garay Eduardo Alejandro Silva Aracena
