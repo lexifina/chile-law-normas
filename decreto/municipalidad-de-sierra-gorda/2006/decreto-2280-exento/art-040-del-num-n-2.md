@@ -1,0 +1,1 @@
+Artículo 40º: Sin perjuicio de lo establecido en el artículo anterior, cualquier vecino de la comuna podrá denunciar toda infracción a la presente Ordenanza ante los Inspectores Municipales o Carabineros de Chile, quienes darán curso inmediato al procedimiento respectivo, en su defecto podrán interponer la demanda respectiva ante el Tribunal competente.

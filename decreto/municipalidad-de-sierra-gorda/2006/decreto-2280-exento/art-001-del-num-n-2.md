@@ -1,0 +1,1 @@
+Artículo 1°: Las relaciones de la Municipalidad de Sierra Gorda, con los vecinos de la Comuna en lo que se refiere a Aseo, Ornato y Extracción Domiciliaria de Residuos Sólidos se regirá, por lo dispuesto en la Ley Orgánica Constitucional de Municipalidades Nº 18.695.

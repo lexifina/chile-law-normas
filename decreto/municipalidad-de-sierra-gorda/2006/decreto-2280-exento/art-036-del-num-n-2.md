@@ -1,0 +1,1 @@
+Artículo 36º: En casos calificados, podrá solicitar una autorización a la Coordinación de Salud de la Municipalidad de Sierra Gorda, para incinerar desechos sólidos sin producir gases tóxicos, o malos olores, y siempre que no liberen a la atmósfera cenizas o residuos sólidos.

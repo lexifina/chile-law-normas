@@ -1,0 +1,2 @@
+Artículo 30º: Se prohíbe arrojar y almacenar basuras, escombros, chatarra o desperdicios de cualquier tipo en terrenos de particulares sin la autorización expresa del propietario del mismo y/o del Municipio y/o del Servicio de Salud.
+Se prohíbe depositar directamente sobre la calzada o acera todo tipo de escombro o materiales de construcción provenientes de obras de demolición, remodelación o construcción. Para ello la empresa o el propietario del inmueble deberá contratar los servicios de un contenedor o depósito hermético, con capacidad suficiente y apto para tal efecto.

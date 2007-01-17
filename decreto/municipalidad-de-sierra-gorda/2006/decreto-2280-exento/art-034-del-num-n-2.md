@@ -1,0 +1,1 @@
+Artículo 34º: De igual manera el traslado por vía terrestre de sólidos o líquidos, deberá circular en vehículos especialmente acondicionados, con el fin de evitar que dichas cargas se escurran o viertan en la vía pública.

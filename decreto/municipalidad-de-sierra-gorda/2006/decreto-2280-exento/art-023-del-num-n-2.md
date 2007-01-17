@@ -1,0 +1,1 @@
+Artículo 23º: Se prohíbe depositar escombros, residuos domiciliarios, desperdicios, en sitios eriazos particulares, lugares de uso público que la Municipalidad no haya autorizado. La contravención de la norma implicará la aplicación de una multa que fluctuará entre las 4 UTM y las 5 UTM, o será sancionada según lo expresado en el Título VI, Capítulo I: Las sanciones.
