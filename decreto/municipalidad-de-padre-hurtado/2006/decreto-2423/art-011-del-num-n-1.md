@@ -1,0 +1,1 @@
+Artículo 11º: En todo establecimiento de entretenciones electrónicas y similares, durante su horario de funcionamiento, deberá permanecer una persona adulta, responsable del funcionamiento y orden del local.

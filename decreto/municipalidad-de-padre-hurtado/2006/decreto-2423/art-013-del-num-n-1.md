@@ -1,0 +1,1 @@
+Artículo 13º: Se prohíbe la instalación de todo juego electrónico o electromecánico, de habilidad o destreza, en bien nacional de uso público, esto es veredas, calles, accesos a locales, etc., el incumplimiento trae aparejada sanciones que afectan al establecimiento de comercio con el que se relacionan.
