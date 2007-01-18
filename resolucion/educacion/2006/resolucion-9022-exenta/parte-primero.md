@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, a contar de la fecha de la presente resolución, como Secretario Abogado del Consejo de Calificación Cinematográfica a don Osvaldo Arturo Garay Opaso, Cédula Nacional de Identidad Nº10.407.789-7, abogado, contratado de la Subsecretaría de Educación.
