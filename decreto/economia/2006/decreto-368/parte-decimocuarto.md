@@ -1,0 +1,1 @@
+Artículo decimocuarto. La inversión total comprometida por GASODUCTO DEL PACÍFICO S.A. para desarrollar el proyecto completo de transporte de gas de red en la zona definida en el artículo segundo del presente decreto, es de US$ 10.000.000.
