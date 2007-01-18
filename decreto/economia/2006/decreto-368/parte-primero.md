@@ -1,0 +1,1 @@
+Artículo primero. Otórgase a Gasoducto del Pacífico S.A., RUT N° 96.762.250-8, concesión definitiva para establecer, operar y explotar el servicio público, bajo el sistema de acceso abierto, de transporte de gas de red en la Octava Región, comunas de Pemuco, y Cabrero, denominado Lateral Charrúa.
