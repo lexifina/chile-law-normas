@@ -1,0 +1,1 @@
+Anótese, publíquese, transcríbase la presente Ordenanza a las Direcciones y Departamentos Municipales, quedando una copia de ésta en Secretaría Municipal a disposición del público, y archívese.- Eduardo Sanhueza Alvarado, Alcalde de Huailahué.- Luis Curihuinca Barrientos, Secretario Municipal.
