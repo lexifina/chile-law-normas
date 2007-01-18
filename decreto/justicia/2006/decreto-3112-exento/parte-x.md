@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fuente de Vida", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de mayo de 2003, 24 de junio de 2004 y 17 de julio de 2006, otorgadas ante los Notarios Públicos de Chillán, don Sergio Condeza Neuber, la primera y la última, y don Edgardo Anzieta Villalobos, suplente del titular, don Sergio Condeza Neuber, la segunda.
