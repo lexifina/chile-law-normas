@@ -6,4 +6,5 @@ a) La Ley General de Telecomunicaciones N°
 b) El Decreto Ley N° 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones; y
 c) La Resolución N° 55, de 1992, de la Contraloría General de la República.
 Considerando:
-Que es obligación de las concesionarias de servicio público telefónico establecer y aceptar interconexiones, según las normas técnicas, procedimientos y plazos que establezca la Subsecretaría de Telecomunicaciones, con objeto de que los suscriptores y usuarios del servicio público telefónico puedan comunicarse entre sí; y en uso de mis atribuciones legales dicto la siguiente Resolución:
+Que es obligación de las concesionarias de servicio público telefónico establecer y aceptar interconexiones, según las normas técnicas, procedimientos y plazos que establezca la Subsecretaría de Telecomunicaciones, con objeto de que los suscriptores y usuarios del servicio público telefónico puedan comunicarse entre sí; y en uso de mis atribuciones legales dicto la siguiente
+Resolución:
