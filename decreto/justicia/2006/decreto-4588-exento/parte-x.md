@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Centro de Educación y Desarrollo Para la Vida", que podrá usar también el nombre "O.N.G. C.E.D.E.V.", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº2288, con fecha 30 de agosto de 2006, y la escritura pública de fecha 14 de noviembre de 2006, ante los Notarios Públicos de Santiago, don Pedro Ricardo Reveco Hormazábal, el primero y de Coquimbo don Sergio Yaber Lozano, la última.
+3.- Remítase copia del presente Decreto al Ministerio de Planificación.
