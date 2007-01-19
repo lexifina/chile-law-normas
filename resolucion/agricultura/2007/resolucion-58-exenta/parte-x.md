@@ -1,0 +1,2 @@
+1. Declárese libre de la Mosca del Mediterráneo, Ceratitis capitata ( Wied.), el Area Regulada de la comuna de Recoleta, Provincia de Santiago, Región Metropolitana establecida por la resolución Nº 520 de 2006 y suspéndase la disposición de medidas fitosanitarias establecidas por la resolución Nº 259 de 2006 para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Deróganse las resoluciones Nº 259 y Nº 520 de 2006, a contar del 12 de enero de 2007 y aplíquese lo establecido en la resolución de este Servicio Nº 3.513 de 1995.
