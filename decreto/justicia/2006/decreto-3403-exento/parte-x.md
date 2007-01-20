@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Suboficiales en Retiro de la Escuela Militar (CIRSOREM)", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de marzo y 13 de septiembre de 2006, ambas otorgadas ante la Notario Público de Santiago, doña María Angélica Zagal Cisternas.
