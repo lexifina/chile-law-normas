@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Nuestro Hogar", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de septiembre de 2004 y 17 de octubre de 2006, ambas otorgadas ante el Notario Público de Concepción, don José Gerardo Bambach Echazarreta.
