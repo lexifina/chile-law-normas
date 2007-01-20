@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Teatro del Lago", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de febrero y 21 de noviembre de 2006, otorgadas ante los Notarios Públicos de Santiago don Rodrigo Castro Díaz, suplente de la titular doña Nancy De la Fuente Hernández, la primera, y doña Nancy De la Fuente Hernández, la última.
