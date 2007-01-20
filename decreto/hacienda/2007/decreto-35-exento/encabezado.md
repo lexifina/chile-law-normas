@@ -1,0 +1,4 @@
+MODIFICA DERECHO ANTIDUMPING A LAS IMPORTACIONES DE MERCANCIAS QUE INDICA
+Núm. 35 exento.- Santiago, 18 de enero de 2007.- Vistos: El oficio reservado Nº CD 182, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de fecha 15 de enero de 2007, el acta de la sesión Nº 286 de la misma Comisión, celebrada con fecha 9 de enero de 2007; y
+Teniendo presente: lo dispuesto en el artículo 8 del decreto con fuerza de ley, DFL Nº 31 de 2005, que aprueba Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.525; el decreto supremo Nº 575, del Ministerio de Hacienda, de 1993; el Nº 2 de la parte VI del artículo primero del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001; y la resolución Nº 520, de la Contraloría General de la República, dicto el siguiente:
+Decreto:
