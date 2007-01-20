@@ -1,0 +1,4 @@
+COMPLEMENTA RESOLUCION Nº 5.131 EXENTA, DE 2006
+Núm. 120 exenta.- Santiago, 9 de enero de 2007.- Visto estos antecedentes: lo dispuesto en los artículos 17 y 56 del Reglamento del Sistema Nacional de Control de Cosméticos; decreto supremo 239 de 2002, que permite eximir del control de calidad en Chile a los productos importados, validando el control de calidad efectuado en el país de origen, considerando la necesidad de aclarar y complementar procedimiento para implementar eximición de control de calidad descrito en la resolución exenta Nº 5.131 del 28.06.2006.
+Teniendo presente: las disposiciones de los artículos 94 y 102 del Código Sanitario, del Reglamento del Sistema Nacional de Control de Cosméticos D.S. 239 de 2002, del Ministerio de Salud y en uso de las facultades que me confiere la letra b) del artículo 39 del decreto ley Nº 2.763 de 1979, dicto la siguiente:
+Resolución:
