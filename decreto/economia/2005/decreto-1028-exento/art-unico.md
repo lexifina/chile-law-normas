@@ -1,2 +1,0 @@
-Artículo único.- Rectifícase el artículo 1º, letras a), b) y c) del decreto exento Nº 362 de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que establece las áreas de manejo y explotación de recursos bentónicos denominadas Tubul sector A, Tubul Sector B, y Tubul Sector C, en la VIII Región, en el sentido de reemplazar la referencia a la carta base IGM Nº 3145- 7130, 1ª ED. 1967, Esc. 1:50.000, por la siguiente:
-(CARTA SHOA Nº 6121, 4ª ED. 1999, ESC. 1:80.000)
