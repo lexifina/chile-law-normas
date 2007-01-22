@@ -1,0 +1,9 @@
+1° Autorízase a Certificación Industrial Certank Ltda., RUT 77.025.460-4, representada legalmente por el Sr. Ricardo Andrónico Hernández Buón, RUT 5.976.088-2, y el Sr. Víctor Segundo Hidalgo Navarro, RUT 6.076.409-3, ubicada en Palestrina N°2527, comuna de San Joaquín, Santiago, como Organismo de Inspección y como Laboratorio o Entidad de Certificación de los productos de gas y actividades relacionadas, indicadas en la Tabla I, del Considerando 1º, de la presente Resolución, pudiendo con ello otorgar los correspondientes certificados de aprobación, dado que cumple con los requisitos establecidos en la Resolución SEC N° 527 de 1985 y sus modificaciones.
+2° La presente autorización sólo será válida para ejercer con la infraestructura física y humana evaluada por SEC, en la dirección individualizada anteriormente y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente aquellas citadas en los vistos de la presente Resolución y lo establecido en los Protocolos y Norma Chilena Oficial indicados en la Tabla I, del considerando 1°, de la presente resolución.
+3° Se mantiene el código SEC 32, asignado en su oportunidad a la empresa Certificación Industrial Certank Ltda., como código identificador para dicho Organismo.
+4° Los profesionales habilitados para firmar los certificados de aprobación correspondientes a dicho Organismo de Inspección y Laboratorio o Entidad de Certificación, y que cumplen con los requisitos establecidos en la normativa legal vigente, serán los siguientes:
+* Sr. Ricardo Andrónico Hernández Buón, RUT
+5.976.088-2; y
+* Sr. Víctor Segundo Hidalgo Navarro,
+RUT 6.076.409-3.
+5° La presente Resolución entrará en vigencia a partir de la fecha de publicación en el Diario Oficial, trámite que será de cuenta de Certificación Industrial Certank Ltda.
