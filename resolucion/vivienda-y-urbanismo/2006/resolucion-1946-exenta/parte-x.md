@@ -1,0 +1,1 @@
+1.- Rectifica la resolución exenta Nº1.767, de fecha 22 de diciembre de 2006, de esta Secretaría Regional Ministerial en lo referido a que donde se indica, erróneamente, "Comuna de Hualqui", debe decir "Comuna de Hualpén".
