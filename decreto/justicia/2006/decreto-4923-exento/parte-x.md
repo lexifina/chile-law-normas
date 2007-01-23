@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Cholchol", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 503, con fecha 6 de julio de 2006, ante el Notario Público de Nueva Imperial, de doña Edita Inés Lagos Gutiérrez, suplente del titular don Alvaro Gabriel Gajardo Swinburn.
