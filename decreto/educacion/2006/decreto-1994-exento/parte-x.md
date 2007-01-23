@@ -1,0 +1,1 @@
+Por decreto exento Nº 1.994, de fecha 5 de diciembre de 2006, de Educación, cancélase la personalidad jurídica del Instituto Profesional Aquatech (en formación) y elimínase del Registro de Institutos Profesionales Nº 113, de fecha 19 de mayo.
