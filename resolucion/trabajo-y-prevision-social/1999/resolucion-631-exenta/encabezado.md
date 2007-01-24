@@ -1,5 +1,4 @@
 FIJA VALOR DE DOCUMENTOS QUE SEÑALA
-(Resolución)
 Núm. 631 exenta.- Santiago, 14 de junio de 1999.- Vistos:
 Lo dispuesto en el artículo único del D.L. Nº 2.136 de 1978, sustituido por el artículo 83 de la ley Nº 18.768;
 Las facultades que me confiere el D.F.L. Nº 2, de 1967, del Ministerio del Trabajo y Previsión Social Lo establecido en el inciso final del artículo 38 del Código del Trabajo.
