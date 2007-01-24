@@ -1,0 +1,1 @@
+1° Reconócese los certificados de aprobación otorgados por el Organismo de Certificación extranjero denominado Instituto del Gas Argentino (IGA), para los productos de gas indicados en la tabla I precedente, de acuerdo a lo dispuesto en el apartado 5.4, de la resolución exenta SEC N° 527/85 y sus modificaciones.
