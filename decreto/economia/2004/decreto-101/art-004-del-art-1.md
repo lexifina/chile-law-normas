@@ -1,0 +1,1 @@
+Artículo 4. El Acta deberá contener el nombramiento de un consejo de administración, de un gerente y/o socios administradores, y de una junta de vigilancia o inspector de cuentas, en su caso, quienes ejercerán dichos cargos en carácter de provisorios hasta la celebración de la primera junta general de socios, con las facultades que el estatuto les atribuya.

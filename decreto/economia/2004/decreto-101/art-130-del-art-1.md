@@ -1,0 +1,1 @@
+Artículo 130. El último consejo de administración y cualquier miembro de la cooperativa, deberá proporcionar a la comisión liquidadora toda la información y antecedentes que ésta le solicite para facilitar el cumplimiento de sus funciones.

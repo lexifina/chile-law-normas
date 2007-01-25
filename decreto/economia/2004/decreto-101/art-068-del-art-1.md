@@ -1,0 +1,1 @@
+Artículo 68. Salvo estipulación en contrario, quienes sean designados en carácter de apoderados de los socios personas jurídicas, conservarán los cargos que ejerzan en los estamentos directivos y fiscalizadores de las cooperativas, federaciones, confederaciones e institutos auxiliares, mientras mantengan su representación.
