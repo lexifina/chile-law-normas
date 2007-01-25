@@ -1,0 +1,1 @@
+Artículo 38. A falta de otra disposición en los estatutos, la calificación de los poderes se efectuará por una comisión integrada por el presidente del consejo de administración, un miembro de la junta de vigilancia y el gerente de la entidad, y el resultado del proceso de calificación será comunicado a la junta al momento de su constitución.

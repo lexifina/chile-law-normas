@@ -1,0 +1,2 @@
+Artículo 114. Los balances clasificados y los estados de situación y demás demostraciones financieras que la normativa establezca, deberán confeccionarse en los formularios diseñados por el Departamento de Cooperativas.
+En el formulario del balance general clasificado deberán anotarse, además, para efectos de comparación, los saldos de las cuentas al cierre del ejercicio anterior que el Departamento de Cooperativas determine.

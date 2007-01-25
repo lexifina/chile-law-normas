@@ -1,0 +1,1 @@
+Artículo 94. Los saldos insolutos de las cuotas de participación suscritas y no pagadas en la fecha pactada, deberán ser reajustados en la misma proporción en que varíe el valor de la Unidad de Fomento, entre la fecha de la suscripción y la de su pago efectivo. La variación que se produzca afectará los resultados no operacionales de la cooperativa en el respectivo ejercicio.

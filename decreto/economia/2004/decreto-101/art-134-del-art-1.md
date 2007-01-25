@@ -1,0 +1,1 @@
+Artículo 134. La junta de vigilancia o el inspector de cuentas, según corresponda, que hayan estado vigentes a la fecha de la disolución de la cooperativa, continuarán en funciones en tanto no se designe a sus reemplazantes.

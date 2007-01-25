@@ -1,0 +1,7 @@
+Artículo 100. Las reservas son incrementos efectivos de patrimonio y tienen su origen en disposiciones legales y estatutarias, y en acuerdos de la junta general de socios.
+Los fondos de reserva tienen por objeto proporcionar una mayor estabilidad económica a la cooperativa, conservar su capital social y dar una mayor garantía a los acreedores y a los socios.
+Existirán los siguientes tipos de reserva:
+a) Reserva Legal. Es la definida en el tercer inciso del artículo 38° de la Ley General de Cooperativas.
+Esta reserva se destinará principalmente a cubrir las pérdidas que se produzcan en un ejercicio económico, y asegurar la normal realización de las operaciones de las cooperativas.
+b) Reservas Voluntarias. Son aquellas constituidas o incrementadas anualmente por acuerdos de las juntas generales de socios, distintas de las reservas legales, que se hayan pronunciado acerca de la distribución del remanente generado en los ejercicios anteriores, y aquellas establecidas por los estatutos de las cooperativas. El destino de estas reservas será el que acuerde la Junta General de Socios o el estatuto social.
+Salvo disposición estatutaria en otro sentido, las donaciones, las devoluciones de excedentes no retirados por los socios dentro del plazo de cinco años, contados desde la fecha en que se acordó su pago, y los fondos sin destinación específica que perciba una cooperativa incrementarán la reserva legal en aquellas cooperativas que tuvieren dicho fondo. Aquellas que no cuenten con dicho fondo crearán e incrementarán una reserva especial para tal efecto.

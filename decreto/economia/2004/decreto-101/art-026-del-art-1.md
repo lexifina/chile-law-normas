@@ -1,0 +1,1 @@
+Artículo 26. La junta general de socios es la autoridad suprema de la cooperativa. Todos los socios que de acuerdo a los estatutos no se encontraren suspendidos de sus derechos sociales tendrán derecho a asistir y participar en ellas de conformidad con las normas de la ley, el estatuto social y el presente reglamento.

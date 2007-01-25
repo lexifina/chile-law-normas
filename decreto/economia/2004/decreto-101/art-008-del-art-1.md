@@ -1,0 +1,1 @@
+Artículo 8. Además de las menciones del artículo 3° de este Reglamento, los apoderados de las cooperativas en formación deberán insertar en el acta de la Junta General Constitutiva, la constancia de la aprobación del estudio socio económico por parte del Departamento de Cooperativas.
