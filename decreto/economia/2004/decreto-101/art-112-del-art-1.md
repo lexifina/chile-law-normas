@@ -1,0 +1,2 @@
+Artículo 112. Las cooperativas deberán confeccionar un balance general clasificado y un balance a ocho columnas, al 31 de diciembre de cada año, sin perjuicio de las demostraciones financieras adicionales que los organismos fiscalizadores establezcan para los distintos tipos de cooperativas.
+El primer balance deberá igualmente efectuarse al 31 de diciembre, aunque comprenda un período inferior a un año.

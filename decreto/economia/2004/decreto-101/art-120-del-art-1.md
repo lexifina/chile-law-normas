@@ -1,0 +1,1 @@
+Artículo 120. Los auditores externos estarán facultados para examinar todos los libros, registros, documentos y antecedentes de la cooperativa sometida a su dictamen, incluso los de sus entidades filiales, debiendo éstas y aquéllas otorgarles todas las facilidades necesarias para el desempeño de su labor.

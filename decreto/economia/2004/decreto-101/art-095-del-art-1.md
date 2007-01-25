@@ -1,0 +1,1 @@
+Artículo 95. Las cuotas de participación suscritas y parcialmente pagadas, gozarán de los derechos relativos al pago de interés al capital, si el estatuto lo permite, a las devoluciones de capital y a los excedentes provenientes de operaciones con personas que no sean socias, en proporción a la parte efectivamente pagada.

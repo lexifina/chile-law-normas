@@ -1,0 +1,1 @@
+Artículo 167. Para el mejor desempeño de las funciones de fomento, de supervisión y fiscalizadoras del Departamento de Cooperativas, la Subsecretaría de Economía, Fomento y Reconstrucción podrá celebrar convenios o establecer programas conjuntos con otros organismos públicos, de conformidad a la ley.

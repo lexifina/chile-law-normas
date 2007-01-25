@@ -1,0 +1,2 @@
+Artículo 59. De la renuncia de los consejeros conocerá el propio consejo de administración.
+De la renuncia simultánea de la totalidad de los miembros del consejo de administración en ejercicio conocerá la próxima junta general, pasando a integrar en su reemplazo los suplentes designados previamente. A falta de éstos, la junta deberá proceder de inmediato a elegir a los reemplazantes hasta completar los cargos vacantes.

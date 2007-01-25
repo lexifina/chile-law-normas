@@ -1,0 +1,1 @@
+Artículo 6. Mientras no se haya dado cumplimiento a todas las formalidades establecidas en la ley y en el presente reglamento para constituir legalmente una cooperativa, ésta no podrá iniciar sus actividades ni realizar operaciones del giro. Lo anterior, sin perjuicio de la posibilidad de sanear los vicios de conformidad a la ley.

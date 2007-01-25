@@ -1,0 +1,1 @@
+Artículo 93. La capitalización total o parcial de los intereses al capital acordada por la junta general de socios, podrá dar lugar a la emisión de nuevas cuotas de participación, o al aumento del valor de las existentes.

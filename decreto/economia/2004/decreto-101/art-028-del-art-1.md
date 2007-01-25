@@ -1,0 +1,1 @@
+Artículo 28. En las juntas generales de socios que deban celebrarse obligatoriamente conforme lo señalado en la letra f) del artículo 6° de la Ley General de Cooperativas, deberán tratarse a lo menos las materias enumeradas en las letras a), b) y c) en su caso, del artículo 23 del mismo cuerpo legal.

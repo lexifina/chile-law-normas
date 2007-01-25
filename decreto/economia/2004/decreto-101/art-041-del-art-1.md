@@ -1,0 +1,1 @@
+Artículo 41. Los poderes otorgados y válidamente calificados para una junta general de socios que no se celebrare en primera citación por falta de quórum, defectos en su convocatoria o suspensión dispuesta por el consejo de administración o el Departamento de Cooperativas cuando corresponda, conservarán su valor para la que se celebre en su reemplazo.

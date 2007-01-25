@@ -1,0 +1,1 @@
+Artículo 158. Los estatutos y los acuerdos de juntas generales de socios no podrán contemplar el pago anticipado de intereses al capital, así como tampoco celebrar pactos sobre intereses en forma previa al conocimiento de los resultados del ejercicio anterior, por parte de la junta general respectiva.

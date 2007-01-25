@@ -1,0 +1,1 @@
+Artículo 42. La representación legal para los efectos de la asistencia a juntas generales de las personas jurídicas, así como de los menores de edad u otras personas incapaces, se ajustará a las normas de su respectivo estatuto jurídico.

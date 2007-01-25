@@ -1,0 +1,2 @@
+Artículo 154. Las cooperativas de ahorro y crédito podrán establecer en sus estatutos las normas sobre protección de datos de carácter personal de sus socios que estimen necesarias, atendida la naturaleza de sus operaciones.
+A falta de disposición estatutaria, los datos personales de los socios, incluyendo las operaciones de depósitos, ahorros y demás captaciones de cualquier naturaleza que reciban las cooperativas de ahorro y crédito, quedarán sujetos al tratamiento de reserva establecido por la Ley 19.628, de 1999, sobre Protección de Datos de Carácter Personal.

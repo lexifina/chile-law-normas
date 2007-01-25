@@ -1,0 +1,2 @@
+Artículo 11. De conformidad con lo dispuesto en el artículo 15 de la Ley General de Cooperativas, la adquisición, el ejercicio y la pérdida de la calidad de socio y las prestaciones mutuas a que haya lugar por estas causas, se regirán por los estatutos.
+Las normas contenidas en este título relativas a dichas materias, tienen el carácter de supletorias de las disposiciones estatutarias, y sólo se aplicarán en silencio de las mismas.

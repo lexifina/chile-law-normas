@@ -1,0 +1,1 @@
+Artículo 163. Las federaciones, confederaciones e institutos auxiliares de cooperativas deberán cumplir los encargos que les efectúe el organismo fiscalizador o los árbitros a que alude el artículo 115 de la Ley General de Cooperativas, aun cuando la cooperativa en la cual hayan de cumplirlos no sea uno de sus miembros.

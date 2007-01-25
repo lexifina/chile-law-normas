@@ -1,0 +1,1 @@
+Artículo 98. El capital de las cooperativas será variable e ilimitado, a partir del mínimo que fijen los estatutos y se formará e incrementará con las sumas destinadas a su pago que hayan efectuado los socios por la suscripción de las cuotas de participación.

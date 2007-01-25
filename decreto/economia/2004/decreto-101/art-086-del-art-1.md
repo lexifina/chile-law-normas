@@ -1,0 +1,1 @@
+Artículo 86. Los ejecutivos, trabajadores y asesores de una cooperativa, actuando en ejercicio de sus funciones, no podrán realizar actividades de tipo electoral, a favor o en contra de los candidatos a miembros del consejo de administración o de la junta de vigilancia.
