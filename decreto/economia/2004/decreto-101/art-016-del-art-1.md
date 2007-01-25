@@ -1,0 +1,1 @@
+Artículo 16. El consejo de administración tendrá la obligación de mantener en la sede principal y en sus sucursales y establecimientos, a disposición de cada socio una copia de los estatutos y reglamentos vigentes de la cooperativa, y los antecedentes indicados en la letra d) del artículo 2º de este reglamento.

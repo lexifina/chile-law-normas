@@ -1,0 +1,1 @@
+Artículo 175. El Departamento de Cooperativas, mediante normas de aplicación general, establecerá normas de transparencia, información y contables aplicables a las relaciones societarias y económicas entre las cooperativas y sus empresas filiales, en los términos del artículo 110 de la Ley General de Cooperativas.

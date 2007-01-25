@@ -1,0 +1,1 @@
+Artículo 50. Será aplicable a las asambleas locales, en lo pertinente, lo dispuesto en los artículos 29, 30, 31, 32, 33, 34, 35, 36, 37, 39, 40, 42, 43, 44, 45 y 46 incisos 1, 2, 3 y 4, de este reglamento.

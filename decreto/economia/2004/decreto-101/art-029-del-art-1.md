@@ -1,0 +1,1 @@
+Artículo 29. Las juntas generales de socios se deben celebrar dentro de la ciudad o comuna que corresponda al domicilio social fijado en el estatuto, a menos que el mismo estatuto establezca que se puedan o deban celebrar en otro lugar que deberá especificar.

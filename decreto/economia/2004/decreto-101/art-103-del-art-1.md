@@ -1,0 +1,1 @@
+Artículo 103. Corresponderá al Departamento de Cooperativas, de conformidad con sus facultades, dictar las normas que faciliten la aplicación de las disposiciones del presente párrafo, así como aquellas que estime necesarias para una correcta avaluación de los activos y pasivos.

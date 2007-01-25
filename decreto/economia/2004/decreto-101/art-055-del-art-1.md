@@ -1,0 +1,5 @@
+Artículo 55. En el evento que el estatuto contemple la existencia de consejeros suplentes, éstos reemplazarán a los titulares que por fallecimiento, imposibilidad o cualquier otra causa, no pudiesen desempeñar sus funciones. El reemplazo podrá ser definitivo, en caso de renuncia o vacancia del cargo, o transitorio, en caso de ausencia o impedimento temporal del titular.
+Los suplentes que adquieran en forma definitiva el carácter de consejeros por renuncia o vacancia del titular, durarán el plazo que falte a éste en su cargo.
+Los suplentes podrán participar en las reuniones del consejo, siempre que sean expresamente invitados por el mismo organismo, o que el estatuto de la cooperativa disponga su participación con derecho a voz.
+Los suplentes reemplazarán a los titulares que corresponda, sólo en su calidad de consejeros, y en ningún caso en el cargo que éstos ocupen en la mesa directiva.
+Salvo lo previsto en el inciso quinto del artículo 46 de este reglamento, los suplentes reemplazarán a los titulares en el orden de las mayorías relativas obtenidas en la respectiva elección.
