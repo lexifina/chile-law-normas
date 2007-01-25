@@ -1,0 +1,1 @@
+Artículo 151. Una vez verificada la disolución, la comisión liquidadora no podrá autorizar la incorporación de nuevos socios, excepción hecha de los que se incorporen en virtud de una transferencia total de las cuotas de participación de un socio.

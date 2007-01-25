@@ -1,0 +1,1 @@
+Artículo 89. Las disposiciones del artículo anterior no serán aplicables a los socios de las cooperativas de trabajo, ni de las cooperativas que por su naturaleza o giro incorporen a éstos en calidad de trabajadores.

@@ -1,0 +1,1 @@
+Artículo 113. La junta de vigilancia deberá velar por la realización al 31 de diciembre de cada año al menos, de un arqueo de caja y de documentos valorados, revisión de las conciliaciones bancarias y un inventario de documentos por cobrar, de cuyo resultado deberá dejarse expresa constancia en el informe en que se pronuncie sobre el balance del ejercicio respectivo.
