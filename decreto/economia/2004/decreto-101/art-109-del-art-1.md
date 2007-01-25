@@ -1,0 +1,1 @@
+Artículo 109. Las cooperativas, federaciones, confederaciones e institutos auxiliares, deberán someterse a las normas especiales contables que fije el Departamento de Cooperativas o el organismo fiscalizador respectivo.

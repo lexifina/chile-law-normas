@@ -1,0 +1,1 @@
+Artículo 156. El reglamento interno a que hace referencia el segundo inciso del artículo 90 de la Ley General de Cooperativas, mediante el cual estas instituciones deben fijar su política general de créditos, podrá omitir el detalle de los procesos de evaluación y demás antecedentes que a juicio de cada consejo de administración sean propios de su estrategia de negocios.

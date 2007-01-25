@@ -1,0 +1,2 @@
+Artículo 162. Las federaciones, confederaciones e institutos auxiliares de cooperativas, son considerados cooperativas para todos los efectos legales y reglamentarios.
+Para la constitución de estos organismos se aplicarán las reglas generales, aun cuando quienes los integren sean de aquellas cooperativas sometidas a las normas especiales de constitución establecidas en el artículo 12 de la Ley General de Cooperativas.
