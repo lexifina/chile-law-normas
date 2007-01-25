@@ -1,0 +1,1 @@
+Artículo 45. La junta general de socios, con la aprobación de la mayoría simple de los socios presentes o representados en ella, podrá conferirle el carácter de reservadas a ciertas materias tratadas en dichas juntas.
