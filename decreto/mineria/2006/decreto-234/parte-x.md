@@ -1,0 +1,1 @@
+Pónese término a contar del 03 de diciembre de 2006, a la designación del señor José Antonio Ruiz Fernández, en el cargo de Secretario Ejecutivo Suplente de la Comisión Nacional de Energía, en el cual fuera designado mediante decreto Nº 222, de 21 de noviembre de 2006, del Ministerio de Minería.
