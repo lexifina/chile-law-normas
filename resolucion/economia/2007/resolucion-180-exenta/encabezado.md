@@ -1,0 +1,6 @@
+REGULA APAREJO DE PESCA PARA RECURSOS HIDROBIOLOGICOS QUE INDICA
+Núm. 180 exenta.- Valparaíso, 19 de enero de 2007.- Visto: Lo informado por la División de Administración Pesquera de esta Subsecretaría mediante memorándum técnico (R. Pesq.) Nº 01-2007, de fecha 3 de enero de 2007, y por el Consejo Zonal de Pesca de la V a IX Regiones e Islas Oceánicas mediante oficios ord. Nº 430052206, de fecha 5 de diciembre de 2006, y Nº 430001707, de fecha 10 de enero de 2007; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que resulta necesario establecer una medida de administración destinada a regular los aparejos de pesca utilizados en el área marítima correspondiente a Caleta Cocholgüe en la VIII Región, para la extracción de los recursos hidrobiológicos Luga luga Mazzaella membranacea, Luga cuchara Mazzaella laminaroides, Luga negra Sarcothalia crispata, Luga roja Gigartina skottsbergii y Chicorea de mar Chondracanthus chamissoi.
+Que la Ley General de Pesca y Acuicultura establece en su artículo 4º letra b) la facultad y el procedimiento para regular las dimensiones y características de las artes y los aparejos de pesca,
+Resuelvo:
