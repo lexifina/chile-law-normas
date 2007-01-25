@@ -1,0 +1,1 @@
+Artículo 5. A falta de pacto que disponga otra cosa, las ganancias y pérdidas generadas por las comunidades de hecho a que alude el inciso segundo del artículo 10 de la Ley General de Cooperativas, se repartirán, soportarán y restituirán entre los miembros de las comunidades, a prorrata de sus aportes efectivamente pagados.

@@ -1,0 +1,1 @@
+Artículo 143. El consejo de administración determinará las localidades, condiciones, aportes de capital expresado en pesos y número de cuotas de participación que deberá suscribir y aportar cada socio, como asimismo el plazo en que deberá enterarlo, y las características generales de los programas habitacionales que acuerde desarrollar.

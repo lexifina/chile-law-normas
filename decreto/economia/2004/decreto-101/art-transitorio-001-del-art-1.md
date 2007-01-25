@@ -1,0 +1,1 @@
+Artículo 1º: Para los efectos de lo dispuesto en el artículo 7° transitorio de la Ley General de Cooperativas, se entenderá por saldo deudor, el saldo de las deudas contraídas por la cooperativa que se encontraren pendientes de pago al 4 de mayo del 2003.

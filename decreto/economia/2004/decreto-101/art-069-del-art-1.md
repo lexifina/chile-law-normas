@@ -1,0 +1,3 @@
+Artículo 69. Salvo disposición expresa de los estatutos, los acuerdos del consejo se adoptarán por la mayoría de los consejeros presentes con derecho a voto. Cada consejero tendrá derecho a un voto. El voto del presidente o de quien haga sus veces dirimirá los empates.
+Los consejeros en ejercicio que hayan participado en la sesión respectiva no podrán negarse a firmar el acta que se levante de la misma, sin perjuicio del derecho de dejar constancia de su voto disidente, si corresponde. El secretario dejará constancia de la falta de cumplimiento de esta disposición.
+El acta deberá quedar firmada y salvada, si correspondiere, antes de la sesión ordinaria siguiente que se celebre o en la sesión más próxima que se lleve a efecto.

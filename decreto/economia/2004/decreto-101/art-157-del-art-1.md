@@ -1,0 +1,1 @@
+Artículo 157. Los cambios de domicilio de la casa matriz, sucursales o agencias deberán ser informados al Departamento de Cooperativas, con una anticipación no inferior a 15 días de la fecha en que deba producirse el cambio.

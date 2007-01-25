@@ -1,0 +1,1 @@
+Artículo 116. Una copia del balance clasificado de cada año, deberá ser enviada a cada socio, conjuntamente con la citación a la junta de socios que deberá emitir un pronunciamiento sobre dicho estado.

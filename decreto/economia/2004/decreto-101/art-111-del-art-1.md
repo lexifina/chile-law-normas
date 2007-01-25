@@ -1,0 +1,1 @@
+Artículo 111. Las cuentas de los estados contables deberán reflejar en forma clara y precisa los bienes, derechos y obligaciones de la entidad. Por ello no podrán incluirse cuentas que no cumplan los requisitos mencionados, tales como cuentas por operaciones pendientes, cuentas por aclarar, valores por asignar y otras cuya denominación no evidencie su origen y contenido.

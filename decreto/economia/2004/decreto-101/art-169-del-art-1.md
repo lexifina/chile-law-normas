@@ -1,0 +1,1 @@
+Artículo 169. Sólo contando con autorización previa del Departamento de Cooperativas, las entidades de supervisión auxiliar podrán emitir recomendaciones respecto a las medidas que deban adoptar las cooperativas para mejorar su funcionamiento y el período durante el cual deberán aplicarse, las que deberán comunicar al citado Departamento en forma simultánea a su emisión.

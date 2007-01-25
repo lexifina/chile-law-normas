@@ -1,0 +1,1 @@
+Artículo 85. Conforme dispongan los estatutos, el gerente de la cooperativa no podrá realizar en forma particular actividades que compitan o sean similares con el giro propio de la cooperativa y sus empresas relacionadas.

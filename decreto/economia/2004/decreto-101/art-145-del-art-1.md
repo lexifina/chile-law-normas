@@ -1,0 +1,1 @@
+Artículo 145. Los gastos de administración de las cooperativas abiertas de vivienda, es decir, aquellos que no forman parte del costo de la solución habitacional, se financiarán con comisiones o cuotas sociales en la forma prevista en los estatutos.

@@ -1,0 +1,2 @@
+Artículo 58. Si la junta general de socios llamada a renovar los cargos no se realizare, o si en ella no se verificasen las elecciones correspondientes, se entenderá prorrogado el mandato de los miembros del consejo de administración hasta la celebración de la próxima junta general.
+Lo anterior, sin perjuicio de la responsabilidad de los consejeros y del gerente a que se alude en el inciso primero del artículo 25 de la Ley General de Cooperativas, y las eventuales sanciones que procedan.
