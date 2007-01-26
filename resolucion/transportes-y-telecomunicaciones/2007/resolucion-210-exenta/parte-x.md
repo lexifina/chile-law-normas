@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Las Industrias, entre Av. Lo Ovalle y calle Yungay, de la comuna de La Granja, desde el 23 de enero de 2007 y hasta el 25 de mayo del mismo año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
