@@ -4,9 +4,11 @@ Párrafo 1º Del ámbito de aplicación
 Párrafo 2º De los procedimientos generales de oposición y registro
 Párrafo 3º Del Tribunal de Propiedad Industrial
 Párrafo 4º Del pago de derechos
+Párrafo 5º Del procedimiento de nulidad de registro
 TITULO II De las marcas comerciales
 TITULO III De las invenciones
 Párrafo I. de las Invenciones en general
+Párrafo II. De la Protección Suplementaria
 TITULO IV De los modelos de utilidad
 TITULO V De los dibujos y diseños industriales
 TITULO VI De las invenciones en servicio
