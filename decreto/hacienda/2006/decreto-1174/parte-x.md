@@ -1,0 +1,1 @@
+Acéptase, a contar del 29 de agosto de 2006, la renuncia presentada por don Francisco Javier Fernández Fredes, Cédula Nacional de Identidad Nº 4.488.063-6, al cargo de abogado integrante, en calidad de titular, del Tribunal de Contratación Pública, creado por el artículo 22 de la ley Nª 19.886.
