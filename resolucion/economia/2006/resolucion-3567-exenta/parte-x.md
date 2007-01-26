@@ -1,0 +1,9 @@
+Por resolución exenta Nº 3.567, de 28 de diciembre de 2006, de esta Subsecretaría, autorízase a INVERSIONES Y ALIMENTOS INTERMARK LIMITADA, para continuar desarrollando actividades pesqueras con la nave "Gringo", cuyas características náuticas son las siguientes:
+Matrícula 1778.
+Eslora de arqueo 21,95 m.
+T.R.G. (Nacional) 81,92 t.
+Potencia principal 425,00 Hp.
+Potencia auxiliar 4,25 Hp.
+La peticionaria podrá desarrollar actividades extractivas con la embarcación individualizada precedentemente, en las áreas marítimas que a continuación se indican, por fuera del área de reserva artesanal, donde podrá capturar los siguientes recursos hidrobiológicos: a) En el área marítima correspondiente a la III Región, con arrastre: Langostino colorado; b) En el área marítima comprendida entre la III y IV regiones, con arrastre: Langostino amarillo, Camarón nailon, Besugo.
+Autorízase a Inversiones y Alimentos Intermark Limitada para ampliar actividades pesqueras con la nave "Gringo", individualizada en el numeral 1º de la presente resolución, por fuera del área de reserva artesanal, en las áreas marítimas, sobre los recursos y con los artes que a continuación se indican: a) En la III Región, con arrastre: Cojinoba del sur, Congrio dorado, Merluza común; b) Entre la I y II regiones, con arrastre: Centolla Lithodes wiracocha, Centolla Lithodes panamensis, Centolla Neolithodes diomedae, Centellón Paralomis papillata, Centollón del norte, Camarón de profundidad, Gamba; c) Entre la III a VI regiones, por fuera del área de reserva artesanal, con trampas: Centolla Lithodes wiracocha, Centolla Lithodes panamensis, Centellón Paralomis papillata, Centollón del norte, Camarón de profundidad, Gamba.
+Déjanse sin efecto las resoluciones Nº 150 de 1992, Nº 960 de 1994, Nº 1.933 de 1999, Nº 1.605 y Nº1.606, ambas de 2003, todas de esta Subsecretaría, que autorizaron a Sociedad Pesca Marina Limitada, para realizar actividades pesqueras extractivas con la nave "Gringo".
