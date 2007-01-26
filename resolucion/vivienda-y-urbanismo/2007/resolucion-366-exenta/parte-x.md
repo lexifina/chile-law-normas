@@ -1,0 +1,34 @@
+1º.- Determínense los siguientes puntajes máximos de corte de pobreza regional o nacional, según se señala, para poder participar en postulaciones al Fondo Solidario de Vivienda a que se refiere el artículo 4º del D.S. Nº 174 (V. y U.), de 2005:
+Región Puntaje de Corte Pobreza a Utilizar
+I 553
+II 563
+III 554
+IV 533
+V 555
+VI 532
+VII 527
+VIII 529
+IX 543*
+X 543*
+XI 543*
+XII 543*
+RM 564
+* Corresponde a puntaje de corte nacional.
+2º.- Determínense los siguientes puntajes máximos de corte regional o nacional, según se señala, que establecen límite para el segundo quintil, para poder participar en postulaciones al Fondo Solidario de Vivienda a que se refiere el artículo 77 del D.S. Nº 174 (V. y U.), de 2005, y en postulaciones al Subsidio Habitacional Rural a que se refiere el artículo 7º Bis del D.S. Nº 117 (V. y U.), de 2002:
+Región Puntaje de Corte Segundo
+Quintil a Utilizar
+I 599
+II 621
+III 597*
+IV 597*
+V 609
+VI 597*
+VII 597*
+VIII 597*
+IX 597*
+X 597*
+XI 597*
+XII 614
+RM 621
+* Corresponde a puntaje de corte nacional.
+3º.- Los puntajes dispuestos en el número 1º y 2º de esta resolución, comenzarán a regir para las postulaciones que se efectúen a partir del 1º de enero del año 2007 para el Fondo Solidario de Vivienda a que se refiere el D.S. Nº 174 (V. y U.), de 2005, y para el Subsidio Habitacional Rural a que se refiere el D.S. Nº 117 (V. y U.), de 2002.
