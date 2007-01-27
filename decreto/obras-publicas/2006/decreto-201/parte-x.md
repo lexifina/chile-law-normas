@@ -92,27 +92,74 @@ Orrego Abajo, tramo: Camino Costero Interior
 Variante Las Pataguas - Orrego Abajo.
 3º Declárese Caminos Públicos en las áreas urbanas de las siguientes Capitales de provincia, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Valparaíso:
-. El tramo urbano del Nuevo Camino La Pólvora, desde el Puerto de Valparaíso hasta el límite urbano Sur; a través de Nuevo trazado de acceso al Puerto y Av. Altamirano.
-. El tramo urbano de la Ruta 68, desde Av. Argentina hasta el límite urbano Sur; a través de Av. Santos Ossa.
+. El tramo urbano del Nuevo Camino La Pólvora, desde
+el Puerto de Valparaíso hasta el límite urbano Sur;
+a través de Nuevo trazado de acceso al Puerto y Av.
+Altamirano.
+. El tramo urbano de la Ruta 68, desde Av. Argentina
+hasta el límite urbano Sur; a través de Av. Santos
+Ossa.
 La Ligua:
-. El tramo urbano de la Ruta E-35, desde Ruta E-39 hasta el límite urbano Sur; a través de calle sin nombre, en el sector El Rayado.
-. El tramo urbano de la Ruta E-39, desde el límite urbano Poniente hasta Ruta E-35; a través de Portales.
-. El tramo urbano del trazado proyectado por Plan Intercomunal de Valparaíso en plano MPIV-02 del By Pass La Ligua.
+. El tramo urbano de la Ruta E-35, desde Ruta E-39
+hasta el límite urbano Sur; a través de calle sin
+nombre, en el sector El Rayado.
+. El tramo urbano de la Ruta E-39, desde el límite
+urbano Poniente hasta Ruta E-35; a través de
+Portales.
+. El tramo urbano del trazado proyectado por Plan
+Intercomunal de Valparaíso en plano MPIV-02 del By
+Pass La Ligua.
 Los Andes:
-. El tramo urbano de la Ruta 60 CH, nuevo trazado en construcción, desde el límite urbano Norte hasta empalmar con Ruta 57; a través de vía proyectada.
-. El tramo urbano de la Ruta 60 CH, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: San Rafael, Av. Argentina Poniente, Av. Argentina, Av. Argentina Oriente, General del Canto y Camino Internacional.
-. El tramo urbano de la Ruta 57, desde el límite urbano Oriente hasta Ruta 60 CH; a través de By Pass Auco - Los Andes.
+. El tramo urbano de la Ruta 60 CH, nuevo trazado en
+construcción, desde el límite urbano Norte hasta
+empalmar con Ruta 57; a través de vía proyectada.
+. El tramo urbano de la Ruta 60 CH, desde el límite
+urbano Poniente hasta el límite urbano Oriente; a
+través de: San Rafael, Av. Argentina Poniente, Av.
+Argentina, Av. Argentina Oriente, General del Canto
+y Camino Internacional.
+. El sistema vial que interconecta la Ruta 60 CH
+con la Ruta-57CH, a través de: Av. Santa Teresa
+y Calle Larga, desde su intersección con Av.
+Argentina hasta el límite urbano Sur, y el tramo
+urbano del By Pass Auco-Los Andes, desde el
+límite urbano Oriente hasta su intersección con
+la Ruta 60 CH; a través de By Pass Auco - Los
+Andes.
 San Antonio:
-. El tramo urbano de la Ruta G-82, desde el límite urbano Oriente hasta la intersección de Av. Balmaceda con Av. Centenario; a través de Camino de Acceso a San Antonio.
-. El tramo urbano de la Ruta 78, desde la entrada Sur al Recinto Portuario hasta el límite urbano Oriente; a través de: 1º de Enero, Aníbal Pinto, Diputado Carlos Demarchi, 10 Sur y Av. Circunvalación Barrancas.
-. El tramo urbano de la Ruta 66, desde la Ruta G-904 hasta el límite urbano Sur; a través de Calle del Puente. Y su prolongación al Norte hasta Av. Circunvalación Barrancas; a través de Av. Chile.
-. El tramo urbano de la Ruta G-904, desde la Ruta 66 hasta el límite urbano Sur; a través de Camino San Juan - Leyda.
+. El tramo urbano de la Ruta G-82, desde el límite
+urbano Oriente hasta la intersección de Av.
+Balmaceda con Av. Centenario; a través de Camino de
+Acceso a San Antonio.
+. El tramo urbano de la Ruta 78, desde la entrada Sur
+al Recinto Portuario hasta el límite urbano
+Oriente; a través de: 1º de Enero, Aníbal Pinto,
+Diputado Carlos Demarchi, 10 Sur y Av.
+Circunvalación Barrancas.
+. El tramo urbano de la Ruta 66, desde la Ruta G-904
+hasta el límite urbano Sur; a través de Calle del
+Puente. Y su prolongación al Norte hasta Av.
+Circunvalación Barrancas; a través de Av. Chile.
+. El tramo urbano de la Ruta G-904, desde la Ruta 66
+hasta el límite urbano Sur; a través de Camino San
+Juan - Leyda.
 San Felipe:
-. El tramo urbano de la Ruta 60 CH nuevo trazado en construcción, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de nuevo trazado en construcción.
-. El tramo urbano de la Ruta E-85 desde su conexión con la Ruta 60 CH nuevo trazado en construcción hasta el límite urbano Oriente; a través de Nueva Avenida Circunvalación y Tocornal.
-. El tramo urbano de la Ruta 60 CH, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Ruta 60.
-. El tramo urbano de la Ruta E-71, desde el límite urbano Norte hasta el límite urbano Sur; a través de: Camino a Encón, Alameda Maipú y J.M. Velasco.
-. El tramo urbano de la Ruta E-89, desde Ruta 60 CH hasta el límite urbano Sur; a través de San Martín.
+. El tramo urbano de la Ruta 60 CH nuevo trazado en
+construcción, desde el límite urbano Poniente hasta
+el límite urbano Oriente; a través de nuevo trazado
+en construcción.
+. El tramo urbano de la Ruta E-85 desde su conexión
+con la Ruta 60 CH nuevo trazado en construcción
+hasta el límite urbano Oriente; a través de Nueva
+Avenida Circunvalación y Tocornal.
+. El tramo urbano de la Ruta 60 CH, desde el límite
+urbano Poniente hasta el límite urbano Oriente; a
+través de Ruta 60.
+. El tramo urbano de la Ruta E-71, desde el límite
+urbano Norte hasta el límite urbano Sur; a través
+de: Camino a Encón, Alameda Maipú y J.M. Velasco.
+. El tramo urbano de la Ruta E-89, desde Ruta 60 CH
+hasta el límite urbano Sur; a través de San Martín.
 4º Declárese Caminos Públicos en las áreas urbanas de las siguientes Ciudades, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Cabildo:
 . El Sistema Vial Urbano que interconecta las Rutas E-35 y E-41, dentro de los límites urbanos; a través de: Av. Costanera Sur, San José y camino a Alicahue.
@@ -124,4 +171,5 @@ Putaendo:
 . El Sistema Vial Urbano que interconecta las Rutas E-41 y E-71, dentro de los límites urbanos; a través de: Puentes Putaendo y Granalla y sus respectivas conexiones con La Costanera, La Costanera y Eduardo Weggener.
 Viña del Mar:
 . El tramo urbano de la Ruta 60 CH, desde el límite urbano Norte hasta el límite urbano Sur; a través de Gran Vía Las Palmas.
+. Calle Larga: El tramo urbano de la Ruta 57 CH, desde el límite urbano norte, hasta el límite urbano sur; a través de Calle Larga.
 5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
