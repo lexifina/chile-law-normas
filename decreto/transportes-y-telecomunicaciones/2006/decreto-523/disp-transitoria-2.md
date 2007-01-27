@@ -1,0 +1,1 @@
+2ª Transitoria: Las licencias categoría Novicio A y Novicio B que estuvieren vigentes a la fecha de entrada en vigor del presente reglamento, se considerarán, para los efectos del mismo, como correspondientes a la categoría Novicio, por lo cual el prefijo CB se reemplazará por CA.
