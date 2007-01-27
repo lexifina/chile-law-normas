@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Fitoterapia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de septiembre y 30 de noviembre de 2006, otorgadas ante los Notarios Públicos de Santiago, don Héctor Bown Ortega, la primera, y don Humberto Quezada Moreno, la última.
