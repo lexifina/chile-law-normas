@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Corporación Municipal de Educación, Salud y Atención de Menores de Puente Alto", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de marzo, 16 de octubre y 22 de diciembre de 2006, todas otorgadas ante el Notario Público de Santiago, don Eugenio Camus Mesa.
