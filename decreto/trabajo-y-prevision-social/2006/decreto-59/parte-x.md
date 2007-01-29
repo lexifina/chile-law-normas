@@ -1,0 +1,1 @@
+1. Acéptase a contar de l 1 de octubre de 2006, la renuncia voluntaria de don Raúl Galleguillos Peña y Lillo, RUT Nº 4.796.778-3, como miembro titular de la Comisión Ergonómica Nacional, dispuesto por decreto exento Nº 89, del 18 de octubre de 1996.
