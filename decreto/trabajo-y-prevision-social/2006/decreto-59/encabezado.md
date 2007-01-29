@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA A DESIGNACION COMO MIEMBRO TITULAR DE LA COMISION ERGONOMICA NACIONAL AL SEÑOR RAUL GALLEGUILLOS PEÑA Y LILLO
+Núm. 59.- Santiago, 20 de octubre de 2006.- Vistos: Lo dispuesto en el artículo 3º de la ley Nº 19.404 y en su reglamento aprobado por el decreto supremo Nº 71, de 1996, y modificado por el decreto supremo Nº 130 del mismo año, ambos del Ministerio del Trabajo y Previsión Social; en el D.E. Nº 89, de 1996 y en el D.S. Nº 1 de 2006, ambos del Ministerio del Trabajo y Previsión Social, la renuncia presentada por el señor Galleguillos Peña y Lillo y, teniendo presente el dictamen Nº 23.494 de 18 de mayo de 2006 de la Contraloría General de la República,
+Decreto:
