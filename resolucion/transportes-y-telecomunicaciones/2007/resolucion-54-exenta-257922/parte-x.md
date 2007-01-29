@@ -1,0 +1,1 @@
+Autorízase que la calle San Martín, comprendida entre las calles Antonio Varas y Urmeneta, de la comuna de Puerto Montt, sea destinada para la localización de la carpa que albergará la XIII Feria del Libro de Puerto Montt, entre los días 17 y 31 de enero de 2007.
