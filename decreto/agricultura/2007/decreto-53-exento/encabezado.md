@@ -1,0 +1,8 @@
+ESTABLECE PUNTOS HABILITADOS DE FRONTERA PARA EL TRANSITO POR EL TERRITORIO NACIONAL DE VEGETALES, ANIMALES, PRODUCTOS Y SUBPRODUCTOS DE ORIGEN VEGETAL Y ANIMAL E INSUMOS AGRICOLAS Y PECUARIOS, Y DEROGA DECRETO QUE INDICA
+Santiago, 17 de enero de 2007.- Hoy se decretó lo que sigue:
+Núm. 53 exento.- Visto: Lo dispuesto en el Art. 4° de la ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley N° 19.283; los decretos N°s. 186 de 1994 y 73 de 1985, ambos del Ministerio de Agricultura; el decreto exento N° 53 de 1997 del mismo origen; la adhesión de Chile a la Organización Mundial de Sanidad Animal y la Convención Internacional de Protección Fitosanitaria (CIPF) de la Organización de las Naciones Unidas para la Agricultura y Alimentación (FAO); el Acuerdo sobre la Aplicación de Medidas Sanitarias y Fitosanitarias de la Organización Mundial del Comercio (OMC), y
+Considerando:
+Que el tránsito por el territorio nacional de vegetales, animales, productos y subproductos de origen animal y vegetal e insumos agrícolas y pecuarios, desde y hacia terceros países, sólo puede efectuarse por puntos habilitados de frontera que para tales efectos haya autorizado la autoridad competente.
+Que la actual definición de riesgo sanitario y fitosanitario, acordado en el ámbito internacional, contempla la aplicación del concepto del análisis de riesgo.
+Que conforme al acuerdo sobre la Aplicación de Medidas Sanitarias y Fitosanitarias de la OMC, cuando se establezcan tales medidas, los países miembros se asegurarán de que ellas no impliquen un grado de restricción al comercio mayor del requerido, para lograr un adecuado nivel de protección sanitaria o fitosanitaria, teniendo en cuenta su viabilidad técnica y económica,
+Decreto:
