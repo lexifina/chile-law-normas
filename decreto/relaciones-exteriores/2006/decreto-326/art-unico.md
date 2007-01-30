@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo Relativo al proyecto: "Apoyo al Programa Chile Barrio en Abastecimiento de Agua y Saneamiento para el Mejoramiento del Ambiente Urbano de Hualpén", suscrito en Santiago el 2 de agosto de 2006; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
