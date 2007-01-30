@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Red de Fomento y Desarrollo Humano y Acción Social", que podrá usar también el nombre "O.N.G. Red y Acción", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 68, con fecha 19 de julio de 2006, y la escritura pública de fecha 19 de diciembre de 2006, ambos otorgados en la Notaría Pública de Concepción, de don Julio Kuncar Silhi, suplente del titular don Francisco Molina Valdés.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
