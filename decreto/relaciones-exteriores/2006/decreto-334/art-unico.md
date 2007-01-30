@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo Relativo al proyecto: "Promoción del Transporte Ambientalmente Sostenible en Ciudades Intermedias de la República de Chile", suscrito, en Santiago, el 18 de agosto de 2006; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
