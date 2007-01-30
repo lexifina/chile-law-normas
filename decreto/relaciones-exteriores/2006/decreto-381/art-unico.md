@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre los Gobiernos de la República de Chile y del Reino de Marruecos para la Cooperación en Materia de Pesca Marítima y Acuicultura, suscrito en Santiago el 2 de diciembre de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
