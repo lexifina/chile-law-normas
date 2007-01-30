@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Materia de Turismo entre el Gobierno de la República de Chile y el Gobierno de la República Socialista de Vietnam, suscrito en Hanoi el 23 de enero de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
