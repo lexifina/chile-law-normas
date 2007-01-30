@@ -1,0 +1,1 @@
+Artículo primero: Incorpórese al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley 19.882, el Instituto de Desarrollo Agropecuario, servicio público del Ministerio de Agricultura.
