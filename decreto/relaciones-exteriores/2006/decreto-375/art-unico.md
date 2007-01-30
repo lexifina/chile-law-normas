@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención de las Naciones Unidas contra la Corrupción, adoptada en Nueva York, el 31 de octubre de 2003 y firmada por Chile el 11 de diciembre de igual año, cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
