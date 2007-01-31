@@ -1,4 +1,4 @@
-Artículo segundo transitorio.- Para aquellos impuestos girados con anterioridad a la fecha de publicación de la presente resolución, que se encuentren sujetos a cobranza administrativa y judicial y cuyo monto neto sea igual o menor a cinco millones de pesos, se dictan las siguientes normas o criterios de condonación:
+Artículo segundo transitorio.- Para aquellos impuestos girados hasta el 31 de enero de 2007, que se encuentren sujetos a cobranza administrativa y judicial y cuyo monto neto sea igual o menor a cinco millones de pesos, se dictan las siguientes normas o criterios de condonación:
 a) El Servicio de Tesorerías podrá aplicar los siguientes porcentajes de condonación a estas deudas, en el caso que sean pagadas de contado:
 1. Condonación de hasta un 80% sobre el interés penal establecido en el artículo Nº 53 del Código Tributario.
 2. Condonación de hasta un 80% sobre la multa contemplada en el artículo Nº 97, Nº 2 inciso 1º del Código Tributario.
