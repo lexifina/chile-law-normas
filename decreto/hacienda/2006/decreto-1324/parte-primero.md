@@ -1,0 +1,1 @@
+Artículo primero: Incorpórense al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley Nº 19.882, la Dirección de Obras Portuarias, la Dirección de Aeropuertos y la Dirección de Obras Hidráulicas.
