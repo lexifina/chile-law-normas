@@ -1,0 +1,1 @@
+Artículo primero: Incorpórese al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley Nº 19.882, la Fiscalía Nacional Económica, servicio público del Ministerio de Economía, Fomento y Reconstrucción.
