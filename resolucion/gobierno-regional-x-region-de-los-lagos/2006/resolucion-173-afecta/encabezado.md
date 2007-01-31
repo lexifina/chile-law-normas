@@ -1,0 +1,8 @@
+APRUEBA MODIFICACION AL PLAN REGULADOR COMUNAL DE OSORNO AMPLIACION RADIO URBANO SECTOR LAS QUEMAS
+Núm. 173 afecta.- Puerto Montt, 15 de diciembre de 2006.- Vistos:
+a) El decreto exento Nº 6.522 de 22/08/2006, de la I.
+Municipalidad de Osorno, por el cual se aprueba la Modificación al Plan Regulador Comunal de esa comuna, según el Plano Código PRC-OSO-M 02/2003, denominado "Modificación Plan Regulador Comunal de Osorno, ampliación radio urbano sector Las Quemas", elaborado a escala 1:5000, por la I. Municipalidad de Osorno;
+b) La Res. Ex. Nº 1.214, de 17/11/06, de la Seremi de Vivienda y Urbanismo de esta Región, la que aprueba el Informe Técnico del 10/11/06, del Jefe de la UDUI, de esa Seremi, por el que se recomienda acoger en forma favorable la proposición de modificación del Plan Regulador Comunal de Osorno, ampliación radio urbano, sector Las Quemas;
+c) El Certificado Nº 0314, de 04/12/06 del Secretario Ejecutivo del Core, que informa que en la sesión ordinaria Nº 22, de 22/11/06, el Core aprobó la modificación al Plan Regulador Comunal de Osorno;
+d) Lo dispuesto en los Arts. 43, 44, 45 y 46 del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los Arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por DS Nº 47 (V. y U.) de 1992; lo establecido en los Arts. 24 letra "o" y 36 letra "c" de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 520 de 1996, de la Contraloría General de la República y el DS 270 del 11 de marzo del 2006 de Interior, que me nombra como Intendente Regional.
+Resuelvo:

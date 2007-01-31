@@ -1,0 +1,1 @@
+Artículo 3.- Modifícase el Plano Regulador en conformidad a lo indicado en el Plano Código PRC-OSOM 0212003, denominado "Modificación al Plan Regulador Comunal de Osorno-Ampliación Radio Urbano Sector Las Quemas", elaborado a escala 1:5.000, por la I. Municipalidad de Osorno.
