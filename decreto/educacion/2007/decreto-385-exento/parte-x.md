@@ -1,0 +1,1 @@
+Declárase Monumento Nacional en la categoría de Monumento Histórico la Scuola Italiana "Arturo Dell'Oro", ubicada en Avenida Pedro Montt Nº 2447, comuna de Valparaíso, V Región de Valparaíso, lo que comprende el cuerpo fachada, el Aula Magna y el patio que conforman ambos volúmenes, según se indica en el polígono marcado en plano adjunto, que forma parte del presente decreto.
