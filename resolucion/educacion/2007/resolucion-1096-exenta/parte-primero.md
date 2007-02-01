@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, en calidad de subrogante del Secretario Abogado del Consejo de Calificación Cinematográfica a don Juan Andrés González Tugas, cédula nacional de identidad Nº 8.861.113-6 abogado, contratado en grado 9 de la EUS. de la Subsecretaría de Educación.
