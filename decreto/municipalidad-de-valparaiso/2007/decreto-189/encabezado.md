@@ -1,0 +1,3 @@
+APRUEBA LA AMPLIACION DEL PLAZO DE POSTERGACION DE PERMISOS DE CONSTRUCCION DE EDIFICIOS EN EL SECTOR DE PLAYA ANCHA
+Núm. 189.- Valparaíso, 24 de enero de 2007.- Vistos: El acuerdo Nº 11 de 17 de enero de 2007, adoptado en la Segunda Sesión Ordinaria del Concejo Municipal; el ordinario Nº 126 de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso de 19 de enero 2007; el artículo 117º inciso 2º del DFL 458-76, Ley General de Urbanismo y Construcciones; la ley 18.695; la resolución Nº 520 de 1996 de la Contraloría General de la República; el decreto alcaldicio Nº 1.373 de 6 de diciembre de 2004, y en mi calidad de Alcalde de Valparaíso,
+Decreto:
