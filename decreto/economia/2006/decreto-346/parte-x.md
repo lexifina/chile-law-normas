@@ -1,0 +1,2 @@
+Declárase vacante, a contar del 15 de noviembre de 2006, el cargo de Gerente, Grado 4º, del Escalafón de Directivos Superiores, de la Planta del Personal de la Empresa de Abastecimiento de Zonas Aisladas, servido por doña Mireya Elizabeth Rodríguez Medina, rol único tributario Nº 8.857.571-7, por no haber presentado su renuncia dentro del plazo de 48 horas de requerida, fijado por el artículo 148 del Estatuto Administrativo.
+Por razones de impostergable buen servicio, el presente decreto surtirá sus efectos en la fecha indicada, aun antes de su actual tramitación.
