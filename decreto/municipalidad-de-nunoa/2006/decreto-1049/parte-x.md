@@ -1,4 +1,5 @@
-1.- Postérgase, en forma selectiva, el otorgamiento de permisos de construcciones, por el plazo de tres meses, en parte de las zonas Z-3 y Z-4 del Plan Regulador Comunal vigente, en los siguientes términos:
+1.- Postérgase, en forma selectiva, el otorgamiento de permisos de construcciones, por el plazo de tres meses, en parte de las zonas Z-3 y Z-4 del Plan Regulador Comunal vigente, en los siguientes
+términos:
 a) Zona Z-3: En 9 Polígonos graficados en el plano A U-16 postergación de permisos de edificaciones de más de 5 pisos o 14 metros de altura, en terrenos de hasta 2.000 metros cuadrados, y postergación de permisos de edificaciones de más de 7 pisos o 20 metros de altura, en terrenos de más de 2.000 metros cuadrados.
 b) Zona Z-4: En 3 Polígonos graficados en plano A U-
 16 postergación de permisos de edificación de más de 3 pisos u 8 metros de altura, en terrenos de hasta 1.000 metros cuadrados, y postergación de permisos de edificaciones de más de 5 pisos o 14 metros de altura, en terrenos de más de 1.000 metros cuadrados.
