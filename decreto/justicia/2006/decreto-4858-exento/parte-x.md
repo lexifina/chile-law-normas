@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Mejillones", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de marzo y 22 de septiembre de 2006, ambas otorgadas ante el Notario Público de Antofagasta, don Héctor Efraín Basualto Bustamante.
