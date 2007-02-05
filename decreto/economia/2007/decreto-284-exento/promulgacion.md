@@ -1,0 +1,2 @@
+Anótese, comuníquse y publíquese.- Por orden de la Presidenta de la República, Ana María Correa López, Ministro de Economía, Fomento y Reconstrucción (S).
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Carlos Hernández Salas, Subsecretario de Pesca.
