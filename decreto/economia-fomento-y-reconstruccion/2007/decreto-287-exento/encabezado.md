@@ -1,0 +1,8 @@
+ESTABLECE CUOTA ANUAL DE CAPTURA PARA EL RECURSO GAMBA EN AREA QUE INDICA, CORRESPONDIENTE AL AÑO 2007
+Núm. 287 exento.- Santiago, 29 de enero de 2007.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico (R.Pesq.) Nº 128 de fecha 28 de diciembre de 2006; lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892, y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822, Nº 19.849 y Nº 19.880; el DS Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520 de 1996, de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la I y II regiones, III y IV regiones, V a IX regiones e Islas Oceánicas, y X y XI regiones.
+Considerando:
+Que la Subsecretaría de Pesca ha recomendado establecer una cuota anual de captura para el recurso Gamba Haliporoides diomedeae, en el área marítima comprendida entre la I y la X regiones.
+Que el artículo 3º letras c) y e) de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para fijar cuotas anuales de captura por especie en un área determinada y establecer porcentajes de desembarque de especies como fauna acompañante.
+Que en la fijación de la respectiva cuota anual de captura se ha previsto la reserva fundada para fines de investigación a que se refiere el artículo 3º letra c) de la Ley General de Pesca y Acuicultura.
+Que se han comunicado previamente estas medidas de administración a los Consejos Zonales de Pesca correspondientes.
+Decreto:
