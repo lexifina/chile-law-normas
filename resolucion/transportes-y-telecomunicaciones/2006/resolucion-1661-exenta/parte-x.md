@@ -1,4 +1,4 @@
-Por resolución exenta del Ministerio de Transportes y Telecomunicaciones Nº 1.661, de 26.12.2006, que se extracta, se asignó en el concurso público correspondiente al tercer cuatrimestre de 2005, a la sociedad Marcial Pacheco y Hermanos Compañía Limitada, RUT Nº 77.168.240-5, con domicilio en calle Los Montes Nº 52, comuna de Río Claro, VII Región, una concesión de Radiodifusión Sonora en Frecuencia Modulada, para la localidad de San Rafael, VIII Región, con las características técnicas siguientes:
+Por resolución exenta del Ministerio de Transportes y Telecomunicaciones Nº 1.661, de 26.12.2006, que se extracta, se asignó en el concurso público correspondiente al tercer cuatrimestre de 2005, a la sociedad Marcial Pacheco y Hermanos Compañía Limitada, RUT Nº 77.168.240-5, con domicilio en calle Los Montes Nº 52, comuna de Río Claro, VII Región, una concesión de Radiodifusión Sonora en Frecuencia Modulada, para la localidad de San Rafael, VII Región, con las características técnicas siguientes:
 - Potencia máxima : 100 Watts.
 - Frecuencia : 103,9 MHz.
 - Sistema radiante : Direccional con
@@ -14,8 +14,8 @@ altura del centro de
 radiación de 20 m.
 - Pérdidas en cables,
 conectores y otras : 1,6 dB.
-- Diagrama de radiación horizontal, de acuerdo a la
-siguiente tabla:
+- Diagrama de radiación horizontal, de acuerdo a las
+siguientes tablas:
 Radiales
 principales 0° 45° 90° 135° 180° 225° 270° 315°
 Pérdida
