@@ -1,0 +1,1 @@
+Artículo quinto: El concesionario sólo podrá argumentar motivos de fuerza mayor o caso fortuito para el caso de no cumplir las actividades e inversiones comprometidas en el plazo y porcentaje establecidos en el artículo tercero del presente decreto, situación que deberá ser calificada en su oportunidad por el Ministerio de Minería.
