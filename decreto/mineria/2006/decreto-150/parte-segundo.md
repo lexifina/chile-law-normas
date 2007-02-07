@@ -1,0 +1,1 @@
+Artículo segundo: El objetivo general de la concesión consiste en determinar la potencialidad de energía geotérmica del área solicitada, a la vez que establecer las posibilidades de utilización de ella, de acuerdo con las características físico-químicas de los fluidos geotermales que sean estudiados, principalmente para la generación de energía eléctrica.
