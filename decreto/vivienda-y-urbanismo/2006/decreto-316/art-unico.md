@@ -1,0 +1,2 @@
+Artículo único.- Facúltase al Ministerio de Vivienda y Urbanismo, durante dieciocho meses, para que en casos calificados, otorgue, mediante resoluciones fundadas, prórrogas o nuevo plazo de vigencia a subsidios habitacionales correspondientes al Fondo Concursable para Proyectos Habitacionales Solidarios, regulado por el D.S. Nº 155 (V. y U.), de 2001.
+Sólo podrá ejercer esta facultad, respecto a proyectos de construcción de viviendas.
