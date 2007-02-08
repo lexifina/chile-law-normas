@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Banco de Alimentos Chile", que podrá usar también el nombre "O.N.G. Banco de Alimentos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1.655, con fecha 24 de agosto de 2006, y la escritura pública de fecha 7 de noviembre de 2006, ante el Notario Público de Santiago, don Cosme Fernando Gomila Gatica, el primero, y doña María Gloria Acharán Toledo, la última.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
