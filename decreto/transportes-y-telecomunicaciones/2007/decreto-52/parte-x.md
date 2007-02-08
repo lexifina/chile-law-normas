@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público Telefónico, otorgada a la empresa Compañía de Telecomunicaciones de Chile S.A., RUT Nº 90.635.000-9, con domicilio en Av. Providencia Nº 111, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Déjense sin efecto los decretos supremo Nº 3 y Nº 4 ambos del año 2006.
+2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
