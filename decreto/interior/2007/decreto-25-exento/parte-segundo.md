@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nª 402, de 23 de febrero de 2006, del Ministerio del Interior, que autorizó el uso y circulación de los vehículos del Ministerio Público que individualizaba, por cuanto los contratos de arriendo de los citados vehículos han sido finiquitados.
