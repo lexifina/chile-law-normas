@@ -1,0 +1,4 @@
+LEY NUM. 20.163
+CONCEDE AMNISTIA EN FAVOR DE PERSONAS QUE HAN INFRINGIDO LAS DISPOSICIONES SOBRE RECLUTAMIENTO DE LAS FUERZAS ARMADAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
