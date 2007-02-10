@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Décimo Quinto Protocolo Adicional y su Anexo al Acuerdo de Complementación Económica Nº 22 entre la República de Chile y la República de Bolivia, suscrito el 15 de marzo de 2006; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
