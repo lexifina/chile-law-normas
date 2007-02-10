@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Séptimo Protocolo Adicional y sus Anexos al Acuerdo de Complementación Económica N° 24 entre la República de Chile y la República de Colombia, suscrito el 14 de septiembre de 2006; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
