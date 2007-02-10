@@ -1,0 +1,4 @@
+APRUEBA PROTOCOLOS DE ENSAYOS PARA LA CERTIFICACION DE LOS PRODUCTOS ELECTRICOS, DE GAS Y DE COMBUSTIBLES LIQUIDOS QUE SEÑALA
+Núm. 74 exenta.- Santiago, 16 de enero de 2007.- Visto: Lo dispuesto en la ley 18.410, orgánica de esta Superintendencia, y en la resolución exenta N° 520, de 1996, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando: Que de acuerdo a lo dispuesto en el artículo 3° N° 14 de la ley N° 18.410, corresponde a esta Superintendencia establecer las pruebas y ensayos que deben realizar los laboratorios o entidades de control de seguridad y calidad, para otorgar los certificados de aprobación a los productos eléctricos, de gas y de combustibles líquidos que cumplan con las especificaciones normales y no constituyan peligro para las personas o cosas.
+Resuelvo:
