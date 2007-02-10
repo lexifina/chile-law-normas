@@ -1,0 +1,8 @@
+PROMULGA EL SEPTIMO PROTOCOLO ADICIONAL AL ACUERDO DE COMPLEMENTACION ECONOMICA N° 24 CON COLOMBIA Y SUS ANEXOS
+Núm. 378.- Santiago, 23 de noviembre de 2006.- Vistos: Los artículos 32, N° 15, y 54, N° 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que por decreto supremo N° 568, de 1981, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de 24 de agosto de 1981, fue promulgado el Tratado de Montevideo 1980, que creó la Asociación Latinoamericana de Integración (ALADI).
+Que la resolución N° 2, de 12 de agosto de 1980, del Consejo de Ministros de Relaciones Exteriores de ALADI, publicada en el Diario Oficial de 23 de febrero de 1981, estableció normas básicas y de procedimiento que regulan la celebración de Acuerdos de Alcance Parcial en las que no participa la totalidad de los miembros del Tratado de Montevideo 1980.
+Que con fecha 14 de septiembre de 2006 la República de Chile y la República de Colombia suscribieron el Séptimo Protocolo Adicional y sus Anexos al Acuerdo de Complementación Económica N° 24, publicado en el Diario Oficial de 27 de abril de 1994 , por el cual Chile otorga a Colombia, a partir del año 2007, dos contingentes arancelarios libres de derechos de aduana ad-valorem y específicos. Uno de 6.000 toneladas anuales, para ser utilizado indistintamente en las subpartidas arancelarias 1701.91 y 1701.99 y otro de 15.000 toneladas anuales para el ítem arancelario 1701.91.00, entre otras materias.
+Que se dio cumplimiento a lo dispuesto en el artículo 11° del mencionado Protocolo Adicional y, que, en consecuencia, éste entró en vigor el 8 de noviembre de 2006.
+Decreto:
