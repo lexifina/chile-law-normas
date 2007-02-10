@@ -1,0 +1,1 @@
+Desígnase, a contar del 4 de diciembre de 2006, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, al señor Rodrigo Iglesias Acuña, RUT Nº 8.510.167-6, ingeniero civil de industrias, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
