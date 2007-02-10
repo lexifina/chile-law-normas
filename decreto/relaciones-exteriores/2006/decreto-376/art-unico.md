@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Asociación Estratégica entre la República de Chile y los Estados Unidos Mexicanos, suscrito en Viña del Mar, el 26 de enero de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
