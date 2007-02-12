@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El presente decreto con fuerza de ley entrará en vigencia el 1 de enero de 2007 o en la fecha de su publicación en el Diario Oficial si esta última fuese posterior a aquella.
