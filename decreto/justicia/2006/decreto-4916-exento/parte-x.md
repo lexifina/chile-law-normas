@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Retrouvaille Chile", que podrá también actuar ante todo tipo de instituciones públicas o privadas con el nombre de fantasía de "Retrouvaille", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Aprúebanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de enero y 10 de julio de 2006, ambas otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
