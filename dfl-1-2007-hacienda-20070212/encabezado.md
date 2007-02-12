@@ -1,0 +1,3 @@
+REFUNDE EN UN SOLO FONDO LOS RECURSOS ADICIONALES DE ESTABILIZACION DE LOS INGRESOS FISCALES A QUE SE REFIERE EL DECRETO LEY Nº 3.653, DE 1981, Y LOS DEL FONDO DE COMPENSACION PARA LOS INGRESOS DEL COBRE, CONSTITUIDO CONFORME AL CONVENIO DE PRESTAMO BIRF Nº 2.625 CH, Y FIJA LA NORMATIVA PARA SU OPERACIÓN
+D.F.L. Nº 1.- Santiago, 11 de diciembre de 2006.- Vistos: El artículo 32 número 3 y el artículo 64, ambos de la Constitución Política de la República, la ley Nº 20.128, en especial la facultad que me ha conferido el artículo 10 de la mencionada ley, dicto el siguiente
+Decreto con fuerza de ley:
