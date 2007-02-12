@@ -1,0 +1,5 @@
+TITULO PRIMERO "Conceptos y definiciones"
+TITULO SEGUNDO "Arancel de los servicios"
+TITULO TERCERO "Del procedimiento"
+TITULO CUARTO "De las impugnaciones a la resolución que fija el monto a pagar"
+TITULO QUINTO "Del pago"
