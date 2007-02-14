@@ -1,0 +1,1 @@
+Artículo 2º.- A contar de la fecha de publicación de esta ley y por el plazo de tres años, los condominios de viviendas sociales estarán exentos del pago de los derechos arancelarios que correspondan a notarios, conservadores y archiveros, respecto de las actuaciones a que se refiere el artículo 1º transitorio.".
