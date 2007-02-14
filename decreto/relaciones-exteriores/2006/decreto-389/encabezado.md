@@ -1,0 +1,8 @@
+PROMULGA EL ACUERDO QUE MODIFICA EL CONVENIO DE SEGURIDAD SOCIAL CON SUECIA Y EL PROTOCOLO QUE MODIFICA EL ACUERDO ADMINISTRATIVO PARA LA APLICACION DEL CONVENIO DE SEGURIDAD SOCIAL
+Núm. 389.- Santiago, 12 de diciembre de 2006.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), incisos primero y cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fecha 12 de diciembre de 2005, se suscribieron, en Estocolmo, Suecia, el Acuerdo que Modifica el Convenio de Seguridad Social entre la República de Chile y el Reino de Suecia firmado en Estocolmo el 13 de marzo de 1995; y el Protocolo que Modifica el Acuerdo Administrativo de 3 de octubre de 1996 para la Aplicación del Convenio de Seguridad Social entre ambos países, instrumentos que fueron publicados en el Diario Oficial de 22 de diciembre de 1995 y 14 de diciembre de 1996, respectivamente.
+Que el Acuerdo que Modifica el Convenio de Seguridad Social fue aprobado por el Congreso Nacional, según consta en el oficio Nº 6396, de 4 de octubre de 2006, de la Honorable Cámara de Diputados, y que, habiéndose dado cumplimiento a lo dispuesto en el párrafo a) del artículo 5 del mencionado Acuerdo, éste entrará en vigor el 1º de enero de 2007.
+Que, a su vez, el Protocolo que Modifica el Acuerdo Administrativo para la Aplicación de Convenio de Seguridad Social se suscribió en conformidad a lo dispuesto en el artículo 19 letra a) del Convenio de Seguridad Social entre la República de Chile y el Reino de Suecia suscrito el 13 de marzo de 1995, enmendado por el Acuerdo del 12 de diciembre de 2005 antes aludido.
+Que, en conformidad a lo previsto en el artículo 7 del indicado Protocolo, éste entrará en vigor, igualmente, el 1º de enero de 2007.
+Decreto:
