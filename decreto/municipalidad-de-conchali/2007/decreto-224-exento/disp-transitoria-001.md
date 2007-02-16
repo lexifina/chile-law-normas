@@ -1,0 +1,2 @@
+Primera: Otórguese, a contar de la fecha de publicación de la presente Ordenanza, el plazo de 45 días para que los propietarios de máquinas de destreza instaladas sin autorización municipal se ajusten a las disposiciones de la presente Ordenanza.
+La Unidad de Inspección General notificará a cada contribuyente afectado de lo contemplado en esta Ordenanza, en especial del plazo para que regularice su situación; vencido el plazo los infractores deberán ser notificados al Juzgado de Policía Local para la aplicación de la multa correspondiente.
