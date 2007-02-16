@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones que introduce el artículo 1º, de la presente ley, regirán respecto de las rentas de fuente extranjera afectas a impuesto en Chile que se perciban o devenguen, según corresponda, a contar del 1 de enero de 2007.".
