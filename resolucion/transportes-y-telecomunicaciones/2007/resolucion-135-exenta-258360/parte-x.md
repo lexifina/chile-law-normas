@@ -34,6 +34,7 @@ Pullinque
 11° --- --- Chile Chico
 13° --- La Islita, Lo El Monte,
 Barnechea, Pomaire Las Condes,
-Paine, Pirque, Maipú,
+Maipú, Paine,
+Pirque,
 Quinta Normal,
 San Bernardo
