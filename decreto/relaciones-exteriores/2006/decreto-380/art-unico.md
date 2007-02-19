@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Modificación al párrafo 4 de las Reglas de Financiación, anexas a los Estatutos de la Organización Mundial de Turismo, adoptada, en Seúl/Osaka, del 24 al 29 de septiembre de 2001, por la resolución A/RES/422(XIV); cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
