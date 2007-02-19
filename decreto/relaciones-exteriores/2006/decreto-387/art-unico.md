@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Addendum Nº 3 al Convenio entre el Gobierno de la República de Chile y la Comunidad Europea de Financiación Específico del Programa "Apoyo a la Creación y Desarrollo de Empresas Innovadoras" suscrito el 31 de agosto y el 23 de noviembre de 2006, en Bruselas; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
