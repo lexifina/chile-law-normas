@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 6 de enero de 2007 y por el plazo de dos años, a don Máximo Pacheco Gómez, RUT Nº 1.700.917-6, como representante del Gobierno ante el Consejo de la Editorial Jurídica de Chile o Editorial "Andrés Bello".
