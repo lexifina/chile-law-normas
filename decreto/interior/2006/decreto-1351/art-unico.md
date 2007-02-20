@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el decreto supremo N° 169 de 2006, del Ministerio del Interior, en el sentido de agregar la siguiente oración al final de la letra a) del artículo segundo: "El saldo será financiado por el Ministerio del Interior.".
