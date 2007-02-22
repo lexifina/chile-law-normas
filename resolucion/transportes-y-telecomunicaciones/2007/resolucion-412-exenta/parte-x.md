@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por calle Bascuñán Guerrero, entre Grajales y Av. Ramón Subercaseaux, comuna de Santiago, desde el 19 de febrero de 2007 y hasta el 29 de octubre del mismo año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
