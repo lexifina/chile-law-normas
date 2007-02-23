@@ -1,0 +1,1 @@
+Artículo segundo: Este aumento se entregará en la misma oportunidad y procedimientos establecido en el artículo 37º del citado cuerpo legal y su objeto, al igual que el monto permanente, deberá ser destinado a los gastos que irrogue el mantenimiento de los establecimientos educacionales a que se refiere el artículo 52º del decreto supremo de Educación Nº 775, de 1998.
