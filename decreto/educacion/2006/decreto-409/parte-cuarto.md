@@ -1,0 +1,1 @@
+Artículo cuarto: Impútese el gasto que demanda el presente acto administrativo a la Partida 09, Capítulo 01, Programa 20, Subtítulo 24, Item 01, Asignación 264 del Presupuesto de la Subsecretaría de Educación.

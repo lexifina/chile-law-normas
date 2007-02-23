@@ -1,0 +1,1 @@
+Artículo tercero: El sostenedor entregará a la Dirección Provincial de Educación correspondiente, durante el primer semestre del año, un informe con los gastos realizados en cada establecimiento educacional con cargo a la subvención anual de apoyo al mantenimiento.

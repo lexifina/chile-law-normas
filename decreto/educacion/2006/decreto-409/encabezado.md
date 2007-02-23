@@ -1,0 +1,6 @@
+INCREMENTA LOS VALORES DE LA SUBVENCION ANUAL DE APOYO AL MANTENIMIENTO PARA CADA NIVEL Y MODALIDAD QUE INDICA
+Núm. 409.- Santiago, 28 de diciembre de 2006.- Visto: La ley Nº 18.956, que Reestructura el Ministerio de Educación; el artículo 37º del DFL Nº 2 de Educación, de 1998; la ley Nº 20.141 de Presupuestos del Sector Público año 2007; la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones; y
+Considerando:
+Que, el artículo 37º del DFL Nº 2 de Educación, de 1998, establece, a contar del año 1998, una subvención anual de apoyo al mantenimiento de los establecimientos educacionales regidos por los Títulos I y II de ese decreto con fuerza de ley.
+Que, la Partida 09 Capítulo 01, Programa 20, Subtítulo 24, Item 01, Asignación 264, Glosa 09 de la ley Nº 20.141, de Presupuestos del Sector Público año 2007, establece que el monto correspondiente a la subvención anual de apoyo al mantenimiento incrementará por única vez en un 44% el valor unitario por alumno para cada nivel y modalidad de enseñanza establecido en el artículo 37º del DFL Nº 2 de Educación de 1998, mediante decreto supremo del Ministerio de Educación, suscrito también por el Ministerio de Hacienda, antes del 31 de diciembre de 2006,
+Decreto:
