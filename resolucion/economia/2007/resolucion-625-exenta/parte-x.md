@@ -1,0 +1,1 @@
+Por resolución exenta Nº 625 del 16 de febrero de 2007, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 205111160 presentada por SOCIEDAD DE ACUICULTURA RIO HUEMULES LIMITADA para instalar y operar un centro de cultivo ubicado en canal Bynon, al sureste de Isla Benjamín, sector 1, XI Región.
