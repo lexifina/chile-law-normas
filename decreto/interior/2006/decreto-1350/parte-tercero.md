@@ -1,0 +1,1 @@
+Artículo tercero: La ayuda especificada en el artículo primero, fue despachada a la Provincia de Salta, República Argentina, en un avión Hércules C-130 de la Fuerza Aérea de Chile, con fecha 14 de abril del presente año. El costo de traslado se pagará, por partes iguales, por los Ministerios del Interior, Relaciones Exteriores y Defensa Nacional.
