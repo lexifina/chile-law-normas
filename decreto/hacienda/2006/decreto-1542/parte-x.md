@@ -1,0 +1,2 @@
+1. Acéptase la renuncia de don Joseph Rafael Ramos Quiñones, RUT Nº 14.698.893-8, a su calidad de integrante y Presidente de la Comisión de Usuarios del Sistema de Seguro de Desempleo, establecida en el párrafo 8º, artículos 55 a 58, de la ley Nº 19.728.
+2. Nómbrase a doña Andrea Isabel Repetto Lisboa, RUT Nº8.795.355-6, integrante y Presidenta de la Comisión de Usuarios del Sistema de Seguro de Desempleo, establecida en el párrafo 8º, artículos 55 a 58, de la ley Nº 19.728.
