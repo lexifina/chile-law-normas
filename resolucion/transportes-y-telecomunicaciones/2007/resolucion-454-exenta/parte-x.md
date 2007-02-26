@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados en Alberto Llona, entre calle Vicente Reyes y Av. 5 de Abril, comuna de Maipú, a contar del día 23 de febrero de 2007 y hasta el día 9 de septiembre del mismo año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
