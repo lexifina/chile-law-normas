@@ -1,0 +1,1 @@
+Artículo transitorio segundo: En lo relativo a lo dispuesto en el artículo 24 letra l) y artículo 25 letra f), ello será aplicable solamente para negocios de expendio y/o consumo de bebidas alcohólicas nuevos que deseen obtener patente de alcoholes o los que teniéndola deseen trasladarse de lugar de funcionamiento.

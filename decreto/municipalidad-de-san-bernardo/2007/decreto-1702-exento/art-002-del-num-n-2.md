@@ -1,0 +1,4 @@
+Artículo 2°: Las patentes se concederán en la forma que determina la ley 19.925, Ley de Rentas Municipales, ley 18.695 y la presente ordenanza municipal.
+Su otorgamiento será mediante decreto alcaldicio, previo pronunciamiento del Concejo Municipal y cumplidas que sean las disposiciones aludidas precedentemente, como las señaladas en la presente ordenanza.
+Los establecimientos de expendio de bebidas alcohólicas no podrán funcionar sin que haya pagado previamente la patente que corresponda, ni podrán continuar funcionando sin tenerla al día, salvo que este hecho no fuere imputable al deudor y lo probare documentalmente, circunstancias que corresponderá apreciar al alcalde.
+Para la apreciación aludida en el inciso que precede, se entenderá como hecho no imputable al deudor, las razones de fuerza mayor que le impidieran cumplir con su obligación, entendiéndose por tales aquellas descritas en el artículo 45 del Código Civil u otras análogas.
