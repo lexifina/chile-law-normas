@@ -1,0 +1,1 @@
+Artículo transitorio primero: La zonificación a que se hace referencia en los artículos 27, 28 y 29 de la presente Ordenanza será aplicable solamente para negocios de expendio y/o consumo de bebidas alcohólicas nuevos que deseen obtener patente de alcoholes o los que teniéndola deseen trasladarse de lugar de funcionamiento.

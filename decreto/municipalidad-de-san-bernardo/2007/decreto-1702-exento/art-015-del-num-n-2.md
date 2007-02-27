@@ -1,0 +1,3 @@
+Artículo 15°: Las patentes limitadas de alcoholes que se encuentren en mora, se rematarán de acuerdo a lo establecido en el artículo 7° de la ley N° 19.925.
+Los interesados en el remate antes señalado deberán presentar, en el momento de la subasta, los antecedentes indicados en las letras a) y b) del artículo 3° así como boleta bancaria o vale vista que garantice la seriedad de su oferta y cuyo monto se fijará en el decreto que ordena el remate.
+Asimismo, el municipio, a través del Departamento de Rentas Municipales, deberá, a solicitud del interesado, informar de los lugares prohibidos para el ejercicio de la actividad, ya sea por zonificación o uso del suelo.

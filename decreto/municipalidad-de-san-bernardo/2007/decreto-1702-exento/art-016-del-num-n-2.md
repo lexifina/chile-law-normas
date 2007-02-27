@@ -1,0 +1,1 @@
+Artículo 16°: El adjudicatario de la patente deberá cancelar el valor de su oferta así como el semestre vencido a más tardar el día siguiente hábil de la fecha del remate. Si así no lo hiciera, mediante Decreto Alcaldicio se tendrá por desestimada su oferta, se hará efectiva la garantía depositada y se ordenará un nuevo remate de la patente.

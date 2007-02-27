@@ -1,0 +1,1 @@
+Artículo 9°: Dictado el decreto alcaldicio, la Secretaría Municipal enviará copia del mismo y del expediente al Departamento de Rentas Municipales, el cual procederá a girar y enrolar la patente. Sólo una vez pagada ésta, el contribuyente podrá iniciar su actividad.

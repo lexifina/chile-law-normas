@@ -1,0 +1,1 @@
+Artículo 29°: La misma restricción se aplicará en los condominios y conjuntos de viviendas sociales acogidos a la Ley de Copropiedad Inmobiliaria. No obstante, en aquellos condominios y conjuntos habitacionales que no sean de viviendas sociales y que consideren zonas de equipamiento, se autorizará el comercio de expendio de alcoholes.
