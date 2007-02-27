@@ -1,0 +1,1 @@
+Apruébase la complementación al Contrato de Prestación de Servicios Complementarios de Administración Financiera de los Recursos del Sistema de Pasajeros de Santiago, suscrita entre el Ministerio de Transportes y Telecomunicaciones y el Administrador Financiero de Transantiago S.A., de fecha 9 de febrero de 2007.
