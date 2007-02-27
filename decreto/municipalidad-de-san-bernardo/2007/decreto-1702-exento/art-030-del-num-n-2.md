@@ -1,0 +1,1 @@
+Artículo 30°: Corresponderá fiscalizar el estricto cumplimiento de las normas contenidas en la presente ordenanza, a Carabineros de Chile e Inspectores Municipales, quienes pondrán en conocimiento de los Juzgados de Policía Local toda infracción mediante la denuncia correspondiente.

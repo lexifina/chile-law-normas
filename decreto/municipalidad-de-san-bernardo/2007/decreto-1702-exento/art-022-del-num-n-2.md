@@ -1,0 +1,1 @@
+Artículo 22°: Para el caso contemplado en el artículo precedente, la I. Municipalidad de San Bernardo, mediante decreto alcaldicio, concederá un plazo, que no podrá exceder de 30 (treinta) días corridos, para que se efectúen los arreglos y reparaciones que sean necesarios. Si éstos no se hicieren en el término fijado, se procederá a la clausura del establecimiento.

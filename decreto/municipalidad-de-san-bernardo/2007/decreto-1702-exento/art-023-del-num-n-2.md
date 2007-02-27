@@ -1,0 +1,2 @@
+Artículo 23°: Todos los establecimientos de expendio de bebidas alcohólicas, a excepción de hoteles y casas de pensión, deberán estar absolutamente independientes de la casa habitación del comerciante o de cualquiera otra persona.
+El Municipio quedará facultado para caducar inmediatamente toda patente de alcoholes que, habiéndose otorgado en cumplimiento a la normativa vigente, posteriormente su titular o usuario alterare las condiciones del inmueble previamente consideradas.
