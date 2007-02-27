@@ -1,0 +1,1 @@
+Artículo 31°: Las sanciones a los infractores derivadas del conocimiento y juzgamiento que los Tribunales de Policía Local hagan de las denuncias efectuadas por Carabineros e Inspectores Municipales, corresponderán a aquellas consagradas en la Ley de Alcoholes, Ley de Rentas Municipales, la presente Ordenanza Municipal y demás normas pertinentes.

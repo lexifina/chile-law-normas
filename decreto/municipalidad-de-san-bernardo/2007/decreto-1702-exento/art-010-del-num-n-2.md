@@ -1,0 +1,1 @@
+Artículo 10°: Las patentes otorgadas de conformidad a la presente ordenanza, podrán ser transferidas a otro contribuyente o trasladadas del local en que se autorizó la actividad, previa autorización expresa de la Municipalidad.
