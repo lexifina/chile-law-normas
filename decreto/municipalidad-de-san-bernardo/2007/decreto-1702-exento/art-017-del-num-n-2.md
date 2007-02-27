@@ -1,0 +1,1 @@
+Artículo 17°: Concluido el proceso de remate, el adjudicatario, dentro del plazo de 10 días hábiles, deberá solicitar la autorización de funcionamiento, aplicándose el procedimiento establecido en los artículos 2° y siguientes del Título II.
