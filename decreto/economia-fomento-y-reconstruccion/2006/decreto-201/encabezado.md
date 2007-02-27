@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 464, DE 1995
+Núm. 201.- Santiago, 23 de junio de 2006.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 464 de 1995 y Nº 85 de 2004, ambos del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando:
+Que el D.F.L Nº 5 de 1983, citado en Visto, señala que al Ministerio de Economía, Fomento y Reconstrucción corresponde planificar y coordinar la política pesquera nacional e impartir las instrucciones generales de carácter obligatorio para su cumplimiento.
+Que los artículos 18 N° 1 letra c) y 19 N° 2 letra b) del mismo cuerpo legal señalan que corresponde a la Subsecretaría de Pesca, entre otras competencias, elaborar y coordinar información sobre el sector pesquero, como también actualizar los datos e información sobre el desarrollo y estado de explotación de los recursos hidrobiológicos en las aguas de interés nacional.
+Que es necesario explicitar la facultad de la Subsecretaría de Pesca de sistematizar, utilizar y disponer de la información a que se refiere el artículo 1º del D.S. Nº 464 de 1995, citado en Visto, con la finalidad de mejorar el diseño, manejo y aprovechamiento de las bases de datos e información que dicen relación con recursos hidrobiológicos.
+Que por otra parte, es necesario modificar la exigencia relativa a la periodicidad en la entrega de la información requerida a las personas naturales y jurídicas que realizan actividades pesqueras y de acuicultura,
+Decreto:
