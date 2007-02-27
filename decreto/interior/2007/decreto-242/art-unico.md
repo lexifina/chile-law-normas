@@ -1,0 +1,1 @@
+Artículo único: Declárase Zona Seca el sector de Limache Viejo de la comuna de Limache, V Región, a contar de las 08.00 horas del día sábado 24 de febrero hasta las 08.00 del día lunes 26 de febrero de 2007, ambas fechas inclusive.
