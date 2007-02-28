@@ -1,0 +1,5 @@
+Artículo único: Modifícase el D.S. N°1.216, de 2001, del Ministerio de Hacienda en los siguientes términos:
+1° Sustitúyase en el artículo 9° la siguiente frase, según se indica:
+En el inciso segundo sustitúyase la frase "dentro de 30 días corridos al vencimiento del período respectivo.", por la frase "debidamente notificadas al personal subalterno. Para el cumplimiento de lo anterior, contarán con un plazo de 30 días corridos al vencimiento del período respectivo o el día hábil siguiente si fuese día inhábil o feriado".
+2° Sustitúyase en el artículo 10° la siguiente frase según se indica:
+En el inciso primero sustitúyase la frase "Los jefes directos deberán entregar las precalificaciones en la unidad de personal antes del día 21 de marzo del año respectivo.", por la frase "Los jefes directos deberán entregar las precalificaciones en la unidad de personal, debidamente notificadas al personal subalterno. Para el cumplimiento de lo anterior, deberán proporcionar las precalificaciones notificadas antes del día 21 de marzo del año respectivo, o el día hábil siguiente si éste fuese día inhábil o feriado".
