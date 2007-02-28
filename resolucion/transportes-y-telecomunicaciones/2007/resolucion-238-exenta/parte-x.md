@@ -1,0 +1,2 @@
+1.- Apruébanse las modificaciones a los contratos de concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses, de 9 de febrero de 2007, suscritos entre el Ministerio de Transportes y Telecomunicaciones y las empresas concesionarias de las Unidades de Negocio que a continuación se indican:
+VER DIARIO OFICIAL DE 28.02.2007, PÁGINA 4.
