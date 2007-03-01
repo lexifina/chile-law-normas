@@ -1,6 +1,6 @@
 # Decreto 1334 de 2005, Ministerio de Obras Públicas, publicado el 16 de enero de 2006
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=246408&idVersion=2006-01-16>
-- Date: 2006-01-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de enero de 2006 (2006-01-16); publicada en el Diario Oficial el 16 de enero de 2006, promulgada el 28 de noviembre de 2005)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=246408&idVersion=2007-03-01>
+- Date: 2007-03-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de marzo de 2007 (2007-03-01))
 - Text layer: html
 - Units: full text (no article headings found)
