@@ -1,0 +1,4 @@
+APRUEBA MANUAL DE PROCEDIMIENTO E INSTRUCTIVOS DE REGISTRO DE MEDICAMENTOS DE USO VETERINARIO
+Núm. 127 exenta.- Santiago, 10 de enero de 2007.- Vistos: las disposiciones contenidas en el artículo 3º letra ñ) y artículos 41º y 42º de la ley 18.755 modificada por la ley 19.283, el Reglamento de Productos Farmacéuticos de Uso Exclusivamente Veterinario, aprobado por decreto supremo Nº 25 de 14 de febrero de 2005 del Ministerio de Agricultura.
+Considerando: Que es necesario crear un manual de procedimiento e instructivos relacionados al registro de medicamentos de uso veterinario, correspondientes a productos farmacológicos e inmunológicos, con el fin de detallar y orientar al solicitante cómo realizar una presentación de solicitud de registro y qué información incorporar en el respectivo expediente.
+Resuelvo:
