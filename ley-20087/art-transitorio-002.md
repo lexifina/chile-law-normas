@@ -1,0 +1,1 @@
+Artículo 2º transitorio.- Las causas que se hubieren iniciado antes de la vigencia de esta ley seguirán substanciándose, hasta la dictación de la sentencia de término, conforme al procedimiento en vigor al momento de la notificación de la demanda.".
