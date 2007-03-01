@@ -1,0 +1,1 @@
+- Adison González Vergara, Secretario Municipal (S).
