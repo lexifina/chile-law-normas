@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación con tus Manos", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de enero y 20 de noviembre de 2006, otorgadas ante los Notarios Públicos de Concepción, doña Constanza Cornejo Ortiz, suplente del titular don José Gerardo Bambach Echazarreta, la primera, y don José Gerardo Bambach Echazarreta, la última.
