@@ -1,4 +1,4 @@
-I.- Otórgase en concesión gratuita a la "Corporación Parque por la Paz Villa Grimaldi" o "Parque por la Paz", RUT Nº 73.296.600-5, el inmueble fiscal ubicado en Avenida José Arrieta Nº 8401, comuna de Peñalolén, provincia de Santiago, Región Metropolitana de Santiago, inscrito a Fs. 18.853 Nº 16.801, Registro de Propiedad de 2004, Conservador de Bienes Raíces de Santiago, de una superficie de 8.895,00 metros cuadrados, Plano Nº XIII-1-15913-C.U.
+I.- Otórgase en concesión gratuita a la "Corporación Parque por la Paz Villa Grimaldi" o "Parque por la Paz", RUT Nº 73.296.600-5, el inmueble fiscal ubicado en Avenida José Arrieta Nº 8401 ( ex 8200), comuna de Peñalolén, provincia de Santiago, Región Metropolitana de Santiago, inscrito a Fs. 18.853 Nº 16.801, Registro de Propiedad de 2004, Conservador de Bienes Raíces de Santiago, de una superficie de 8.895,00 metros cuadrados, Plano Nº XIII-1-15913-C.U.
 Deslinda:
 Norte : en 84,80 metros con Avenida José Arrieta;
 Sur : en 77,75 metros con otra propiedad;
