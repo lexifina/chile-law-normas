@@ -1,0 +1,2 @@
+CONSULTA DE IMPORTADORA CORAL LTDA. SOBRE COMERCIALIZACION DE PRODUCTOS UTILIZANDO MARCAS DETERMINADAS
+En los autos Rol NC Nº 181-07, caratulados "Consulta de Importadora Coral Ltda., sobre comercialización de productos utilizando marcas determinadas", el Tribunal de Defensa de la Libre Competencia, con fecha veintitrés de enero de dos mil siete, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
