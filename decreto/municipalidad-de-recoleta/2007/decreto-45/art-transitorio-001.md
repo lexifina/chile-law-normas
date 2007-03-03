@@ -1,0 +1,1 @@
+Artículo 1º: Los actuales negocios a que se refiere esta ordenanza que cuenten con patente vigente, deberán adecuarse a las nuevas disposiciones que ésta contempla, dentro de un plazo de (90) noventa días, contado desde la fecha de su publicación. Si no lo hicieren, se procederá a la clausura de ellos, de acuerdo a las normas del artículo 15º.
