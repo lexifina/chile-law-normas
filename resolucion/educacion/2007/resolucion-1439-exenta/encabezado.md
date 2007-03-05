@@ -1,0 +1,8 @@
+DESIGNA INTEGRANTE DEL CONSEJO DE CALIFICACION CINEMATOGRAFICA A DON MARCELO ANTONIO GAETE ARDILES
+Núm. 1.439 exenta.- Santiago, 9 de febrero de 2007.
+Considerando:
+Que, de acuerdo a lo dispuesto en el artículo 4º de la ley 19.846 sobre Calificación de la Producción Cinematográfica, procede que se integre el mencionado Consejo de acuerdo con las designaciones realizadas por instituciones y organizaciones señaladas en dicho artículo.
+La comunicación de la Federación Plataforma Audiovisual de Chile, de fecha 1 de febrero de 2007, por la cual designa como su representante ante el Consejo de Calificación Cinematográfica, por el correspondiente período legal, a don Marcelo Antonio Gaete Ardiles.
+El oficio Nº 05991, de la Contraloría General de la República, de 23 de diciembre de 2005, por el cual la designación de Consejeros en el Consejo de Calificación Cinematográfica es una materia exenta del trámite de toma de razón, conforme a la resolución Nº 520, de dicho órgano de control, y
+Visto: Lo dispuesto en las leyes Nºs 18.956 y 19.846; resolución Nº 520, de 1996, de la Contraloría General de la República,
+R e s u e l v o:
