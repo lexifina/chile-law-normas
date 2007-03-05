@@ -1,0 +1,2 @@
+1º Nómbrase, en calidad de titular, a contar del 27 de noviembre de 2006, a don Juan Alberto Parra Salinas (RUT Nº 12.276.368-4), en el cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena (Conadi), grado 2º de la Escala Unica de Sueldos.
+2º La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
