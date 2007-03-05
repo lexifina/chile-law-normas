@@ -1,0 +1,1 @@
+Artículo primero: Se designa ante el Consejo de Calificación Cinematográfica a doña María Gisela Tapia Soko, Educadora de Párvulos, RUT 4.826.603-7, en representación del Ministerio de Educación, a contar del 1 de febrero de 2007 por el período legal de cuatro años.
