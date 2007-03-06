@@ -1,0 +1,1 @@
+Exclúyase a don Jaime Edgardo San Martín Urrejola (RUN Nº 5.216.828-7) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 468, de 17 de junio 2003, tomado razón por la Contraloría General de República el 26 de junio del mismo año.
