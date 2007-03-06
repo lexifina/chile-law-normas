@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 77, de 2005, del Ministerio de Salud, que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de enero a diciembre de 2006, en la siguiente forma:
+1º.- Sustitúyese en su artículo 1º la cifra "de $197.929.457.146 (Ciento noventa y siete mil novecientos veintinueve millones cuatrocientos cincuenta y siete mil ciento cuarenta y seis pesos)" por la siguiente: "$198.602.423.912 (Ciento noventa y ocho mil seiscientos dos millones cuatrocientos veintitrés mil novecientos doce pesos)".
+2º.- Reemplázase en la letra a) de su artículo 2º la cifra "$1.429 (mil cuatrocientos veintinueve pesos)" por la siguiente "$1.488 (mil cuatrocientos ochenta y ocho pesos).".
