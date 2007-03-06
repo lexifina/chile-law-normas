@@ -1,0 +1,2 @@
+Artículo transitorio: Las empresas o personas que tengan antenas parabólicas y torres, para transmisión de ondas de radios, televisión, telefonía móvil, o cualquier otro tipo de señales electromagnéticas, ubicadas en la zona urbana de la comuna, tendrán un plazo de 6 meses para dar cumplimiento a la presente ordenanza.
+Transcurrido dicho plazo se aplicará lo dispuesto en el artículo 10º de esta ordenanza.
