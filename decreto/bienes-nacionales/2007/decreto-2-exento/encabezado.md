@@ -1,0 +1,2 @@
+MODIFICA DECRETO Nº 351 EXENTO, DE 2006, EN PARTE QUE INDICA
+Núm. 2 exento.- Santiago, 29 de enero de 2007.
