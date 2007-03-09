@@ -1,0 +1,1 @@
+Artículo cuarto: Déjase sin efecto la resolución Nº 96, de 10 de mayo de 2004, del Consejo Nacional de la Cultura y las Artes así como cualquiera otra que haya fijado orden de subrogación del cargo de Subdirector(a) Nacional del Consejo Nacional de la Cultura y las Artes.
