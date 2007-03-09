@@ -1,0 +1,1 @@
+Artículo segundo: Atendidas las modificaciones introducidas por el artículo precedente a la resolución Nº 89, de 6 de mayo de 2004, del Consejo Nacional de la Cultura y las Artes, fíjase su texto refundido en los siguientes términos:
