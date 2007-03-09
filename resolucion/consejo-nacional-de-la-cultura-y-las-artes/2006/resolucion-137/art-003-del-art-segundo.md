@@ -1,0 +1,1 @@
+Artículo 3º: Cada Departamento estará dirigido por un Jefe, planta directivo de exclusiva confianza, quien será responsable de velar por el cumplimiento de las funciones asignadas al respectivo Departamento y las labores que se le encomienden directamente en el marco de sus funciones.
