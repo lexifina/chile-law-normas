@@ -1,0 +1,4 @@
+DISPONE ORDEN DE SUBROGANCIA DE SUBSECRETARIO DEL TRABAJO
+Núm. 17.- Santiago, 16 de enero de 2007.- Vistos: Lo dispuesto en los artículos 40 y 49 del decreto con fuerza de ley Nº 1/19.653 que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575; en el artículo 81 del decreto con fuerza de ley Nº 29 que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834; en el decreto con fuerza de ley Nº 1, de 1967, Orgánico de la Subsecretaría del Trabajo; en el decreto con fuerza de ley Nº 2 de 1990 del Ministerio del Trabajo y Previsión Social, y en el Nº 22 del decreto Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia, y
+Considerando: Que, por razones de buen servicio es necesario establecer la subrogancia del cargo de Subsecretario del Trabajo cuando éste se encuentre imposibilitado de ejercerlo por ausencia temporal o impedimento transitorio.
+Decreto:
