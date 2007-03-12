@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organizacion No Gubernamental de Desarrollo Consultorías Profesionales, Resolución de Conflictos y Capacitación", que podrá usar también el nombre "O.N.G. Corecyc", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2.169, con fecha 15 de noviembre de 2006, en la Notaría Pública de Santiago de don Cosme Fernando Gomila.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
