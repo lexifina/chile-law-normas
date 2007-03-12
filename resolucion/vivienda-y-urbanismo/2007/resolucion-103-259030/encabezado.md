@@ -1,0 +1,4 @@
+MODIFICA RESOLUCION N°533 (V. Y U.), DE 1997, E INCORPORA DISPOSICIONES SOBRE ASISTENCIA TECNICA E INSPECCION TECNICA DE OBRAS PARA EL PROGRAMA DE PROTECCION DEL PATRIMONIO FAMILIAR
+Santiago, 29 de enero de 2007.- Hoy se resolvió lo que sigue:
+Núm. 103.- Visto: El artículo 25 del D.F.L. N°458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; la Resolución N°533, de 1997 y sus modificaciones, en especial la dispuesta por la Resolución N°639, de 2006, ambas de Vivienda y Urbanismo; el D.S.N°255 (V. y U.), de 2006, que reglamenta el Programa de Protección del Patrimonio Familiar; la Ley N°19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios y su Reglamento contenido en el D.S. N°250, de Hacienda, de 2004, y lo dispuesto en el artículo 21 inciso cuarto de la Ley N°16.391, dicto la siguiente,
+Resolución:
