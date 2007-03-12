@@ -1,4 +1,5 @@
-ARTICULO PRELIMINAR Para los efectos de la presente resolución se estará a los siguientes vocablos y sus definiciones:
+ARTICULO PRELIMINAR
+Para los efectos de la presente resolución respecto del Programa Fondo Solidario de Vivienda y del Sistema de Subsidio Rural, se estará a los siguientes vocablos y sus definiciones:
 Convenio Marco: el suscrito entre el MINVU y una Entidad de Gestión Inmobiliaria Social en los términos del artículo 43 del D.S. N°174 (V. y U.), de 2006, en el caso del Programa Fondo Solidario de Vivienda; y el suscrito entre el MINVU y un Prestador de Servicios de Asistencia Técnica en los términos del artículo 17 del D.S. N° 117 (V. y U.), de 2002, en el caso del Sistema de Subsidio Rural.
 Entidad(es) de Gestión Inmobiliaria Social o EGIS: personas jurídicas, de derecho público o privado, con o sin fines de lucro, que prestan los servicios de asistencia técnica que se señalan en la presente resolución para el programa Fondo Solidario de Vivienda regulado por el D.S. N°174 (.V. y U.), de 2005.
 Inspección Técnica de Obras o ITO: la labor de inspección de las obras que forman parte del proyecto habitacional, la que debe ser realizada directamente por el SERVIU o contratada al efecto por éste.
