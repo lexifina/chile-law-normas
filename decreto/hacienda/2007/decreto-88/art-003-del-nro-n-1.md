@@ -1,0 +1,1 @@
+Artículo 3°.- El premio consistirá en un monto equivalente a un 5% sobre los estipendios que sirven de base de cálculo a la asignación de modernización de la ley N° 19.553 o los que se consideren para estos efectos en virtud de lo señalado en el inciso segundo del artículo 1° de este reglamento.

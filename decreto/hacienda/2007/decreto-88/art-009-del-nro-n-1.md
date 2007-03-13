@@ -1,0 +1,1 @@
+Artículo 9°.- El Director Nacional del Servicio Civil, dictará una resolución a más tardar dentro del mes de abril de cada año, otorgando el Premio Anual por Excelencia Institucional a la institución que, de acuerdo a lo dispuesto en el artículo sexto de la ley N° 19.882 resulte ganadora del premio del año correspondiente.
