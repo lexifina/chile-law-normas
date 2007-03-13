@@ -1,0 +1,3 @@
+1° Reconócese el Certificado de Conformidad N°11312BL3311, otorgado por el Organismo de Certificación "CERTIGAZ", con domicilio en el extranjero, para los productos de gas señalado en la Tabla 1 precedente, de acuerdo a lo dispuesto en el punto 5.4, de la resolución exenta SEC N°527/85 y sus modificaciones.
+2° La presente resolución sólo es válida con los antecedentes tenidos a la vista por esta Superintendencia, cualquier modificación, sobre el particular, deberá ser informada oportunamente a SEC por el interesado, para su evaluación.
+3° La presente resolución deberá ser publicada en el Diario Oficial, por cuenta del interesado.
