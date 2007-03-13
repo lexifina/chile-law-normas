@@ -1,0 +1,5 @@
+Artículo décimo. Con el objeto de efectuar un control adecuado de las obras a ejecutar, el titular de la concesión deberá:
+a) Informar a la Superintendencia de Electricidad y Combustibles del inicio de la construcción de las obras de la red de distribución, en forma previa a su ejecución, acompañando un cronograma detallado de los trabajos a realizar.
+b) Comunicar mensualmente a la Superintendencia de Electricidad y Combustibles el grado de avance y desviaciones del proyecto original.
+c) Contar con un informe de auditoría técnica independiente referente a la ejecución de las obras, de acuerdo a lo señalado en el decreto supremo Nº 254 de 1995, del Ministerio de Economía, Fomento y Reconstrucción, de las redes de distribución de acero que operen a presiones mayores de 1 MPa.
+d) Informar a la Superintendencia de Electricidad y Combustibles, según lo dispuesto en el artículo 3º de la Ley Nº 18.410 de 1985 y sus modificaciones, mediante una comunicación previa, de la puesta en servicio de las nuevas instalaciones, acompañando el informe de auditoría técnica independiente, señalado en la letra c) anterior.
