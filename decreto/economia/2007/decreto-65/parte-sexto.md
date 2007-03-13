@@ -1,0 +1,1 @@
+Artículo sexto. En lo restante, se mantiene el texto vigente establecido en los decretos supremos Nºs. 338, de 1997; 131, de 1998; 292, de 1999 y 77, de 2006, todos del Ministerio de Economía, Fomento y Reconstrucción.
