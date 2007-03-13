@@ -1,0 +1,1 @@
+Artículo 11.- La Dirección Nacional tomará las providencias necesarias para dar cobertura y difusión a la entrega del Premio Anual por Excelencia Institucional a que se refiere el presente reglamento.
