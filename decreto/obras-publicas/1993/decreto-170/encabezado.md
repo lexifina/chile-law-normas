@@ -5,4 +5,5 @@ La necesidad de racionalizar, con el objeto de otorgarle mayor operatividad, el 
 N° 106 del Decreto M.O.P. N° 294/84, que fija texto refundido y actualizado de la Ley N° 15.840/64.
 La conveniencia de contar con un Reglamento único que regule tanto las adquisiciones de bienes muebles nacionales como aquellas por concepto de importación.
 Decreto:
-Deróganse los Decretos M.O.P. N° 61 y N° 62 de 1983, que reglamentan las adquisiciones de bienes muebles nacionales y bienes muebles por importación, y Apruébase el siguiente nuevo Reglamento sobre las mismas materias:
+Deróganse los Decretos M.O.P. N° 61 y N° 62 de 1983, que reglamentan las adquisiciones de bienes muebles nacionales y bienes muebles por importación, y
+Apruébase el siguiente nuevo Reglamento sobre las mismas materias:
