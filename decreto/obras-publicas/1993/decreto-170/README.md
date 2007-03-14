@@ -1,6 +1,6 @@
 # Decreto 170 de 1993, Ministerio de Obras Públicas: DEROGA DECRETOS N°S. 61 Y 62, DE 1983, Y APRUEBA NUEVO REGLAMENTO SOBRE ADQUISICIONES DE BIENES MUEBLES NACIONALES Y POR IMPORTACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10429&idVersion=1993-07-08>
-- Date: 1993-07-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de julio de 1993 (1993-07-08); publicada en el Diario Oficial el 8 de julio de 1993, promulgada el 7 de junio de 1993)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10429&idVersion=2007-03-14>
+- Date: 2007-03-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de marzo de 2007 (2007-03-14))
 - Text layer: html
 - Units: 8
