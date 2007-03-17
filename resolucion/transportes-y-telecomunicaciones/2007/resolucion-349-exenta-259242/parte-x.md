@@ -1,0 +1,2 @@
+Apruébanse los Addendums a las modificaciones de fecha 9 de febrero de 2007, a los contratos de concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses, suscritos entre el Ministerio de Transportes y Telecomunicaciones y las empresas concesionarias de las Unidades de Negocio que a continuación se indican, en las fechas que se señalan:
+VER DIARIO OFICIAL DE 17.03.2007, PÁGINA 8.
