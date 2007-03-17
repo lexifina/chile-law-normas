@@ -1,5 +1,5 @@
 FIJA LA ESTRUCTURA, NIVEL Y MECANISMO DE INDEXACION DE LAS TARIFAS DE LOS SERVICIOS AFECTOS A FIJACION TARIFARIA SUMINISTRADOS POR WILL S.A.
-Santiago, 9 de noviembre de 2007.- Con esta fecha se ha decretado lo que sigue:
+Santiago, 9 de noviembre de 2006.- Con esta fecha se ha decretado lo que sigue:
 Núm. 661.- Vistos:
 a) Lo dispuesto en el artículo 32º Nº6 de la Constitución Política de la República;
 b) La ley Nº18.168, General de Telecomunicaciones, en adelante la Ley, y, en particular, lo previsto en su Título V y artículos 7º, 24° bis y 25º;
