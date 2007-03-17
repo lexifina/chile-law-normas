@@ -1,0 +1,1 @@
+Artículo segundo: Integra a contar del 9 de enero de 2007, por un nuevo período legal de cuatro años, el Consejo de Calificación Cinematográfica don Carlos Vega Pizarro, Rut 5.662.691-3, en representación del Colegio de Profesores de Chile A.G.
