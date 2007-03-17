@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Universitas Albertiana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de noviembre de 2005, 15 de marzo, 5 de julio y 16 de agosto de 2006, todas otorgadas ante la Notario Público de San Miguel, doña Mónica Lorena Figueroa Carvajal.
