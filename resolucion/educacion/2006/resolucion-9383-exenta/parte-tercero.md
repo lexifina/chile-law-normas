@@ -1,0 +1,1 @@
+Artículo tercero: Integran a contar del 10 de enero de 2007, por un período legal de cuatro años, el Consejo de Calificación Cinematográfica don David Vega Meigg, Rut 4.338.619-0; don Luis Fernando Bocaz Quevedo, Rut 3.274.882-1; doña Gladys Ruby Pinto Celedón, Rut 1.849.506-6, en representación del Consejo de Rectores de las Universidades Chilenas.
