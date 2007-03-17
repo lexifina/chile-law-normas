@@ -1,5 +1,4 @@
-1º.- La distribución de la fracción artesanal de
-la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Clupea bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2007, se efectuará de la siguiente manera:
+1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Clupea bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2007, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta
 a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical único 08.05.178:296 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 266 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
@@ -165,8 +164,7 @@ a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 1.- 
 b) En el evento que las fracciones señaladas en el numeral 1.- de la presente resolución, sean extraídas antes del término del respectivo período autorizado, se deberán suspender las actividades extractivas sobre el recurso respectivo;
 c) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados;
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo se descontarán de la fracción autorizada para el período siguiente a la misma organización; y
-e) Los remanentes no capturados de la fracción se someterán a las siguientes reglas:
-1. Caso de los remanentes no capturados al término del primer período: acrecerán a la cuota asignada a la organización respectiva para el segundo período;
+e) Los remanentes no capturados de la fracción se someterán a las siguientes reglas: 1. Caso de los remanentes no capturados al término del primer período: acrecerán a la cuota asignada a la organización respectiva para el segundo período;
 2. Caso de los remanentes no capturados al término del segundo período por organizaciones sometidas al Régimen Artesanal de Extracción que tengan asignada una cuota igual o superior a 1%, y que hayan capturado 70% o menos de la cuota asignada al término de dicho pe-ríodo:
 i) el 50% de los remanentes calculados de la diferencia entre la cuota capturada y el 70% de la misma, será redistribuido para el período siguiente. Dicha redistribución se efectuará a favor de las organizaciones de pescadores artesanales que hayan capturado un 70% o más de la fracción autorizada en el segundo período.
 ii) el 50% restante de los remanentes no capturados en el segundo período acrecerán a la cuota asignada a la organización respectiva para el período siguiente; y
