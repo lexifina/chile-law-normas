@@ -1,0 +1,1 @@
+Artículo primero: Integran a contar del 10 de enero de 2007, por el período legal de cuatro años, el Consejo de Calificación Cinematográfica doña Ana Mireya Letelier Gajardo, Rut Nº 4.751.112-7 y doña Karin Grethe Riedemann Hall, Rut 6.062.202-7, ambas en representación de Corporación de las Universidades Privadas.
