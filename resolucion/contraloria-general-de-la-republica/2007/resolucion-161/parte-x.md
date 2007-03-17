@@ -1,0 +1,1 @@
+Derógase el numeral 6 "Normas aplicables a organizaciones no gubernamentales receptoras de transferencias de fondos públicos", de la resolución Nº 759, de 2003, de esta Contraloría General de la República.
