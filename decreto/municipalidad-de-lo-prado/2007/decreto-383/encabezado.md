@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "REPARACION TECHUMBRE JUZGADO DE POLICIA LOCAL Y CAMBIO DE CUBIERTA BIBLIOTECA MUNICIPAL"
+Lo Prado, 9 de marzo de 2007.- La alcaldía decretó hoy:
+Núm. 383.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Reparación Techumbre Juzgado de Policía Local y Cambio de Cubierta Biblioteca Municipal"; el Memorando N° 34 del Director de Secplac de fecha 1 de marzo de 2007, mediante el cual remite las bases de la licitación del proyecto ya señalado; el Memorando N° 091 de la Dirección de Asesoría Jurídica de fecha 6 de marzo de 2006, mediante el cual informa que las bases de que se trata se ajustan a derecho; el visto bueno anotado por el Alcalde al margen de este último documento, y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
