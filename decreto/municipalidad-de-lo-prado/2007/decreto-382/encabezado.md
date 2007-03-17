@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "REPARACION VIAS BAJO TRANSITO COMUNA DE LO PRADO"
+Lo Prado, 9 de marzo de 2007.- La alcaldía decretó hoy:
+Núm. 382.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Reparación Vías Bajo Tránsito Comuna de Lo Prado"; el Memorando N° 36 del Director de Secplac de fecha 6 de marzo de 2007, mediante el cual remite las bases de la licitación del proyecto ya señalado; el Memorando N° 090 de la Dirección de Asesoría Jurídica de igual fecha, mediante el cual informa que las bases de que se trata se ajustan a derecho; el visto bueno anotado por el Alcalde al margen de este último documento; y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades,
+Decreto :
