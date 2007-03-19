@@ -1,0 +1,1 @@
+Acéptase la renuncia a contar desde el 18 de diciembre de 2006, a su cargo de Director de Previsión (Grado 3), de la E.U.S., de la Dirección de Previsión de Carabineros de Chile, presentada por el señor General Inspector (R) de Carabineros don Gustavo Adolfo Lagos Robles (RUN Nº 4.181.778-K).
