@@ -1,0 +1,1 @@
+Nómbrase, a contar desde esta fecha, Director de la Dirección de Previsión de Carabineros de Chile (Grado 3), de la E.U.S. al General Inspector (R) de Carabineros don Juan Ronaldo Donati Pino (RUN Nº 5.570.473-2), quien por razones impostergables del buen servicio, asumirá de inmediato sus funciones.
