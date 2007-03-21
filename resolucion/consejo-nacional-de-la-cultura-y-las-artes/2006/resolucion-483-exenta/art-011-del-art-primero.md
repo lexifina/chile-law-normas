@@ -1,0 +1,3 @@
+Artículo 11.- Sesiones Extraordinarias. El Presidente del Directorio, de propia iniciativa o a petición de otros cuatro de sus miembros, convocará a sesiones extraordinarias. En este último caso los consejeros deberán formular su solicitud por escrito, indicando la o las materias a tratarse en la sesión, sin que corresponda al Presidente calificar su procedencia.
+En las sesiones extraordinarias sólo podrán tratarse las materias para las cuales han sido convocadas.
+Las citaciones a sesiones extraordinarias se harán por cualquier medio fehaciente con, a lo menos, cinco días de anticipación, y en ellas se deberán indicar las materias a tratar, enviando previamente la información relevante para esa sesión.

@@ -1,0 +1,1 @@
+Artículo 10.- Sesiones Ordinarias. El Directorio celebrará sesiones ordinarias una vez al mes, en la ciudad sede del Consejo, y en los días y horarios que acuerden los dos tercios de los consejeros en ejercicio. La asistencia a estas sesiones no requerirá de citación.

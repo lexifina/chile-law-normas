@@ -1,0 +1,1 @@
+Artículo 7º.- De la Subrogancia. En caso de ausencia del Ministro Presidente del Consejo, presidirá las sesiones del Directorio el Subdirector Nacional del Consejo o el funcionario que corresponda, según la estructura orgánica del Consejo.
