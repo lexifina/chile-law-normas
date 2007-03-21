@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio Alemán de Santiago (Anexo Vitacura)", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 236, con fecha 30 de Noviembre de 1983, ante el Notario Público de Santiago, don Víctor Manuel Correa Valenzuela.
-3.- La corporación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
