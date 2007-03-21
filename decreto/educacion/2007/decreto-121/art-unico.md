@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto la renuncia a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de Playa Ancha presentada por don Lautaro Ríos Alvarez, RUT Nº2.613.326-2.
