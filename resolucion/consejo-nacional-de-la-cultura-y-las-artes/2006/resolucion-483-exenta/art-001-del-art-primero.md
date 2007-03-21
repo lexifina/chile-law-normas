@@ -1,0 +1,1 @@
+Artículo 1º.- Ambito de Aplicación. El presente reglamento regula el funcionamiento interno del Directorio del Consejo Nacional de la Cultura y las Artes, establecido en el Párrafo 2º, del Título I, de la ley Nº 19.891.
