@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados desde el 17 de marzo de 2007 al 30 de agosto del presente año, por las calles Carmen y Sierra Bella, ambas en el tramo comprendido entre calle Maule y Placer, de la comuna de Santiago.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
