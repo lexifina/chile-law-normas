@@ -1,0 +1,1 @@
+Artículo primero: Apruébese el Reglamento Interno del Directorio del Consejo Nacional de la Cultura y las Artes, cuyo texto es el siguiente: REGLAMENTO INTERNO DEL DIRECTORIO DEL CONSEJO NACIONAL DE LA CULTURA Y LAS ARTES

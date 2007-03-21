@@ -1,0 +1,1 @@
+Artículo 20.- Vigencia. El presente reglamento, luego de aprobado por el Directorio, empezará a regir en la fecha de la total tramitación de la resolución del Presidente del Consejo Nacional de la Cultura que así lo disponga.
