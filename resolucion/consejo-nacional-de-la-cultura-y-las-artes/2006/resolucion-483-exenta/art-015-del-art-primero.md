@@ -1,0 +1,4 @@
+Artículo 15.- De las Actas del Consejo. De cada sesión del Directorio se levantará un acta que contendrá un resumen general de lo tratado y especificará los acuerdos que se adopten.
+Los consejeros tendrán derecho a solicitar que se deje constancia en actas de los hechos que sean de su interés, así como de su oposición a determinados acuerdos.
+Las actas de sesiones del Directorio serán públicas, se consignarán en un libro especial foliado que llevará el Secretario del Directorio, cuidando siempre que se impidan alteraciones o intercalaciones posteriores. Para su validez bastará con que lleven al pié la firma del Presidente y del Secretario, sin perjuicio de que podrán suscribirlas todos los consejeros interesados.
+Los acuerdos del Directorio se numerarán en orden correlativo, el que se hará constar en el acta respectiva.
