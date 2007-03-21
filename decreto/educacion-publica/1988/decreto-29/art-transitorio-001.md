@@ -1,2 +1,0 @@
-ARTICULO TRANSITORIO: Para los efectos del llamado público al Primer Concurso de Becas de Postgrado 1988, el monto a que ascenderá la beca otorgada para cursar un postgrado que conduzca a la obtención del grado académico de doctorado será de $ 1.000.000.- anual, y de $ 500.000.- anual tratándose del grado académico de magister.
-El beneficio antes indicado se entregará mensualmente a partir del mes de marzo de 1988.
