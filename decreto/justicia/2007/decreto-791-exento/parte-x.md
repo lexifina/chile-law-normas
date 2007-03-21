@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación ZEN" que podrá usar también el nombre de fantasía "ZEN", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de mayo, 21 de agosto y 13 de octubre de 2006, otorgadas en la Notaría Pública de La Serena, de doña Elena Leyton Carvajal, la primera y la segunda, y don Oscar Fernández Mora, la última.
