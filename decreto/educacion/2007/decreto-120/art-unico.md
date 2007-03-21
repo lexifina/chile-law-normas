@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia a su designación como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena presentada por don Ricardo Brodsky Baudet, RUT Nº 7.255.194-K.
