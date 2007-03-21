@@ -1,0 +1,1 @@
+Artículo 16.- Deber de Reserva. Los Consejeros están obligados a guardar reserva respecto de aquellas materias a las que tengan acceso en razón de su cargo y que no hayan sido divulgadas oficialmente por el Consejo Nacional de la Cultura y las Artes.

@@ -1,0 +1,2 @@
+Artículo 13.- Información a Consejeros. Los Consejeros serán informados de los asuntos a tratar y recibirán los documentos de apoyo que así lo requieran, por intermedio del Secretario del Directorio, con, a lo menos, cinco días de antelación a la sesión ordinaria que deba celebrarse para tratar dicha materia.
+El Directorio podrá encomendar la realización de informes o estudios específicos sobre los asuntos de su competencia, procurando no afectar la gestión del Consejo Nacional de la Cultura y las Artes.
