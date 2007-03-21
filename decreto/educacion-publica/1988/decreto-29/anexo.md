@@ -1,7 +1,0 @@
-CONTRALORIA GENERAL DE LA REPUBLICA División Jurídica Cursa con alcance decreto N° 29, de 1988, del Ministerio de Educación Pública
-N° 9.071.- Santiago, 15 de Abril de 1988.
-La Contraloría General ha dado curso al documento del rubro, que aprueba el reglamento de un programa nacional de becas de postgrado, que tiene por objeto financiar los estudios conducentes a la obtención de los grados académicos de Doctor o Magister, por cuanto se ajusta a derecho.
-No obstante, cumple con hacer presente, respecto del N° 2 del artículo 3°, que exige a los postulantes "poseer grado académico de licenciado o título profesional", que para optar al grado de Magister se requiere poseer el grado de Licenciado o un título profesional cuyo nivel y contenido sean equivalentes a los necesarios para obtener el grado de Licenciado, y que para optar al grado de Doctor se precisa haber obtenido un grado de Licenciado o Magister en la respectiva disciplina, conforme a lo dispuesto en los incisos tercero y cuarto del artículo 9° del DFL. N° 1, de 1980, del Ministerio de Educación Pública, que establece normas sobre organización y funcionamiento de las Universidades, preceptos cuyo texto fue fijado por el artículo 1°, numeral 1, del DFL. N° 50, de 1981, de la Secretaría de Estado mencionada.
-Con el alcance que antecede se ha tomado razón del decreto del epígrafe.
-Dios guarde a US.- Osvaldo Iturriaga Ruiz, Contralor General de la República.
-Al señor Ministro de Educación Pública Presente
