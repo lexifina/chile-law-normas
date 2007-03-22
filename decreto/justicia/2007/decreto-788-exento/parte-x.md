@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena para el Estudio de los Trastornos Alimentarios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de abril, 9 de agosto y 28 de noviembre de 2006, todas otorgadas en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
