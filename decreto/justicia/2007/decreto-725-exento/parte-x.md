@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Atlético Comercio F.C.", con domicilio en la provincia de Talca, Séptima Región del Maule, y personalidad jurídica concedida por decreto supremo de Justicia Nº 5.094, de 27 de octubre de 1949, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4180, de fecha 13 de octubre de 2006, en la Notaría Pública de Talca, de don Ignacio Vidal Domínguez.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo Atlético Comercio F.C.".
+3.- Remítase copia del presente decreto al Instituto Nacional de Deportes de Chile.
