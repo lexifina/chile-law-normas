@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Paulina Veloso Valenzuela, Ministra Secretaría General de la Presidencia.- Alejandro Ferreiro Yazigi, Ministro de Economía, Fomento y Reconstrucción.- Alvaro Rojas Marín, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Edgardo Riveros Marín, Subsecretario General de la Presidencia.
