@@ -1,0 +1,1 @@
+Artículo primero: Incorpóranse, al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley Nº 19.882, la Dirección Nacional de Fronteras y Límites del Estado y la Agencia de Cooperación Internacional de Chile.
