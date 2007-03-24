@@ -1,0 +1,1 @@
+Artículo primero: Incorpóranse, al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley 19.882, la Dirección Administrativa del Ministerio de Defensa Nacional, la Caja de Previsión de la Defensa Nacional, la Dirección de Previsión de Carabineros de Chile y la Dirección de Aeronáutica Civil, todos servicios públicos del Ministerio de Defensa Nacional.
