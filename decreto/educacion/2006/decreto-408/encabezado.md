@@ -1,0 +1,6 @@
+REGLAMENTA LA EJECUCION DE LA BONIFICACION PRACTICAS PROFESIONALES, EDUCACION MEDIA TECNICO PROFESIONAL
+Núm. 408.- Santiago, 26 de diciembre de 2006.- Considerando:
+Que la Ley Nº 20.141, de Presupuestos del Sector Público para el año 2007, Partida 09, Capítulo 01, Programa 03, Subtítulo 24, Item 03, Asignación 518, Glosa 11, consigna fondos destinados a financiar las prácticas profesionales de los estudiantes de enseñanza media técnico profesional y que se matriculen en el plan de práctica supervisada de los establecimientos educacionales regidos por el D.F.L. (Ed.) Nº 2, de 1998, y decreto ley Nº 3.166, de 1980, conforme al decreto supremo reglamentario que dictará el Ministerio de Educación antes del 31 de diciembre de 2006, con la visación del Ministerio de Hacienda.
+Que, en cumplimiento de la norma legal precitada, se hace necesario reglamentar en lo sustantivo y procedimental los recursos destinados a tales efectos, y
+Visto: Lo dispuesto en los artículos 1º, 2º y 4º la ley Nº 18.956, que reestructura el Ministerio de Educación; la Ley Nº 20.141, de Presupuestos del Sector Público para el año 2007, y la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus modificaciones.
+Decreto:
