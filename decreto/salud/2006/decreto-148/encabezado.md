@@ -1,0 +1,3 @@
+PONE TERMINO Y ESTABLECE UN NUEVO ORDEN DE SUBROGANCIA DEL SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA I REGION
+Núm. 148.- Santiago, 15 de diciembre de 2006.- Visto: Oficio Nº 433 del 17 de agosto de 2006 de la Intendenta de la I Región; lo dispuesto en el artículo 81º del DFL 29/05 que fija el texto refundido, coordinado y sistematizado de la ley 18.834, y lo señalado en el Nº I., 22 del artículo 1º del decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24, 32, Nº8 y Nº12 y 35º de la Constitución Política de la República de Chile,
+Decreto:
