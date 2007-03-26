@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Ornitológico Quinta Región", que podrá usar el nombre de fantasía "COV", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de mayo y 19 de octubre de 2005 y 7 de junio de 2006, todas otorgadas ante el Notario Público de Valparaíso, don Marcos Andrés Díaz León.
