@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica don Eduardo Llanos Melussa, Psicólogo, RUT: 7.103.060-1, en representación del Colegio de Psicólogos de Chile (A.G.), a contar del 10 de enero de 2007, por el período legal de cuatro años.
