@@ -1,0 +1,2 @@
+1.- Créase en Quintero un Conservador para el servicio de las comunas que constituyen el territorio jurisdiccional del Juzgado de Letras de esa ciudad, el cual tendrá a su cargo todos los registros a que se refiere el artículo 446 del Código Orgánico de Tribunales.
+2.- Fusiónase el cargo que se crea por el número 1.- anterior con el de Notario de Quintero, servido actualmente por don Marcelo Razón Sánchez.
