@@ -1,0 +1,3 @@
+PONE TERMINO A ORDEN DE SUBROGANCIA Y ESTABLECE UNO NUEVO PARA EL CARGO DE SUBSECRETARIO(A) DE SALUD PUBLICA
+Núm. 86.- Santiago, 18 de mayo de 2006.- Visto: Memorando B Nº 129 de la Subsecretaría de Salud Pública; lo dispuesto en el artículo 81º del DFL 29/05 que fija el texto refundido, coordinado y sistematizado de la ley 18.834, y lo señalado en el Nº I, 22 del artículo 1º del decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24, 32, Nº 8 y Nº 12 y 35º de la Constitución Política de la República de Chile:
+Decreto:
