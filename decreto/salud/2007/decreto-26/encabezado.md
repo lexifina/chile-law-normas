@@ -1,0 +1,3 @@
+PONE TERMINO Y ESTABLECE ORDEN DE SUB-ROGANCIA DEL CARGO DE SUBDIRECTOR DEL FONDO NACIONAL DE SALUD
+Núm. 26.- Santiago, 2 de febrero de 2007.- Visto: lo solicitado en el ordinario 3.3D/Nº 316/2007 del Fondo Nacional de Salud, lo dispuesto en el Art. 81º del DFL 29/04, lo establecido en el decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia; DFL Nº 1/05 que fija texto refundido, coordinado y sistematizado del D.L. Nº 2763/79 y las leyes 18.933 y 18.469; la res. exenta Nº 3A/Nº 1455/02 modificada por res. exentas 1G/Nº 3.709/02, 3A/1.814/03 y 3A/1.738/06 y teniendo presente las facultades que me confieren los artículos 24, 32, Nº 8 y Nº 12 y 35 de la Constitución Política de la República de Chile,
+Decreto:
