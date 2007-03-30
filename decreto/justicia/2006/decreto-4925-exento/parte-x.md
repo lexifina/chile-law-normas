@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Arquitectos de la Araucanía Lacustre", que podrá usar también el nombre "O.N.G. Arquitectos de la Araucanía", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 69, con fecha 9 de noviembre de 2005, y la escritura pública de fecha 24 de noviembre de 2006, ambos ante el Notario Público de Santiago, don Pablo Roberto Poblete Saavedra, suplente del titular don Iván Torrealba Acevedo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
