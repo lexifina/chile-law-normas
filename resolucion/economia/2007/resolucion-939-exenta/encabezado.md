@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION Nº 3.588 EXENTA, DE 2006, QUE AUTORIZO REEMPLAZO DE NUMERO DE INSCRIPCIONES VACANTES QUE INDICA EN PESQUERIA ARTESANAL QUE SEÑALA
+Núm. 939 exenta.- Valparaíso, 27 de marzo de 2007.- Visto: Lo dispuesto en el D.F.L. Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.713, Nº 19.822, Nº 19.849, Nº 19.800 y Nº 19.984; los decretos supremos Nº 388 de 1995 y Nº 44 de 2003, ambos del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 56 de 2003 y Nº 3.588 de 2006, ambas de esta Subsecretaría de Pesca.
+Resuelvo:
