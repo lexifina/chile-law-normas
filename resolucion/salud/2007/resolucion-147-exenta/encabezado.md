@@ -1,0 +1,3 @@
+ESTABLECE NORMAS TECNICO ADMINISTRATIVAS PARA LA APLICACION DEL ARANCEL DEL REGIMEN DE PRESTACIONES DE SALUD DEL LIBRO II DEL DFL N° 1 DE 2005, DEL MINISTERIO DE SALUD, EN LA MODALIDAD DE ATENCION INSTITUCIONAL
+Núm. 147 exenta.- Santiago, 27 de marzo de 2007.- Visto: Lo establecido en el articulo 4º y 7º del Libro I, y en Libro Il, excepto sus artículos 142, 143 y 144, todos del Decreto con Fuerza de Ley Nº 1 de 2005, del Ministerio de Salud y lo dispuesto en la Resolución Exenta Nº 176 de 1999 y sus modificaciones posteriores, de los Ministerios de Salud y de Hacienda, que aprobó el Arancel del Régimen de Prestaciones de Salud, dicto la siguiente:
+Resolución:
