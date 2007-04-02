@@ -1,2 +1,0 @@
-1. Establécese que el Director de Planificación, grado 03 de la E.U.S., para el caso de ausencia o impedimento, será subrogado por el Primer Secretario o Cónsul de 1ª Clase, 4ª Categoría Exterior, grado 07 de la E.U.S., señor Carlos Francisco Cornejo Rodríguez (RUN Nº 9.383.129-2).
-2. El Director de Planificación Subrogante asumirá sus funciones, en caso de ser necesario, sin esperar la total tramitación de la presente resolución.
