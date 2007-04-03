@@ -1,0 +1,6 @@
+DICTA REGLAMENTO DE RECONOCIMIENTO DE AÑOS DE SERVICIO A FUNCIONARIOS DE LA MUNICIPALIDAD DE LOTA
+Núm. 3.- Lota, 15 de octubre de 2006.- Vistos:
+a) Decreto Subdere Nº 2.118, publicado en el Diario Oficial con fecha dieciséis de octubre de 1997, que estableció el Día Nacional del Funcionario Municipal, instituido el 28 de octubre de cada año en reconocimiento y homenaje a la importante contribución histórica y futura de los funcionarios en el desarrollo de las comunas y en suma del país.
+b) Dictamen de Contraloría General de la República Nº 21.756, de 13 de junio de 2002, que permite entregar estímulo de reconocimiento a los años de servicio de los funcionarios municipales, y
+c) D.F.L. Nº 1/19.704, del 31 de mayo de 2002, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 18.695 Orgánica Constitucional de Municipalidades.
+Considerando: Que por la trayectoria en el municipio, resulta en justicia reconocer la labor de los funcionarios municipales que han cumplido quinquenios de años de servicio en el Municipio o que se acojan a pensión, y en uso de lo dispuesto en el artículo 12º y las facultades que me confiere el artículo 63º, ambos de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, vengo en dictar el siguiente reglamento:
