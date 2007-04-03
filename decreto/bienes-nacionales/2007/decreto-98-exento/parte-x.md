@@ -1,0 +1,2 @@
+I.- Modifíquense los decretos (exentos) Nºs 597, 683 y 717 de 2004; 156, 157, 167 y 240 de 2005, todos del Ministerio de Bienes Nacionales, en el sentido que se otorga un nuevo plazo de 30 días para la suscripción de los contratos de concesión de uso gratuito, contados desde la fecha de publicación del extracto en el Diario Oficial, del presente decreto modificatorio.
+II.- El presente decreto formará parte integrante de los que se modifican, para todos los efectos legales los que mantendrán su vigencia en todo lo demás.
