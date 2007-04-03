@@ -1,0 +1,6 @@
+ESTABLECE NORMAS SOBRE ASIGNACION DE CUOTAS INDIVIDUALES DE EXTRACCION PARA LA PESQUERIA DEL RECURSO LOCO
+Núm. 952 exenta.- Valparaíso, 28 de marzo de 2007.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 13 de fecha 2 de marzo de 2007; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las Leyes Nº 19.384 y Nº 19.880; el decreto supremo Nº 574 de 1992, y los decretos exentos Nº 409 de 2003 y Nº 621 de 2007, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución exenta Nº 539 de 2003, de esta Subsecretaría.
+Considerando:
+Que el Reglamento del Régimen Bentónico de Extracción del Recurso Loco, contenido en el D.S. Nº 574 de 1992, citado en Visto establece la facultad y el procedimiento para determinar las cuotas individuales, iniciales y suplementarias de extracción del referido recurso.
+Que asimismo, el referido Reglamento faculta a la Subsecretaría de Pesca para definir el período de entrega efectiva de los respectivos certificados de cuotas individuales de extracción.
+Resuelvo:
