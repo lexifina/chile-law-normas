@@ -1,0 +1,1 @@
+Artículo único: Intégrese, en calidad de consejero del Consejo Nacional del Libro y la Lectura, al Sr. Juan Araya Grandón, RUT Nº 3.053.710-6, designado por el Consejo de Rectores de Universidades Chilenas por el tiempo que faltare para completar el período para el cual fue designada su antecesora, doña Diamela Eltit González.
