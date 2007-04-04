@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.
+Lo que transcribo para su conocimiento.- Pablo Piñera Echenique, Director General Administrativo.
