@@ -39,10 +39,7 @@ l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta 
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical único 08.06.024: 0,013 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 0,012 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 0,001 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-n) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades conexas del Puerto Coronel de la VIII Región y del Golfo de Arauco, Registro Sindical único 08.07.183: 100 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 90 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
-- 10 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 282 toneladas anuales, las que se fraccionarán de la siguiente manera:
+n) ELIMINADO o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 282 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 254 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 28 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 0,034 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -75,9 +72,10 @@ x) Asociación Gremial de pescadores Artesanales Caleta Lota-A.G. APESCA LOTA, R
 y) Asociación Gremial de Armadores Pesqueros Artesanales de Lebu, Registro de Asociaciones Gremiales 356-8:147 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 132 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 15 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007
-z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de 2004, citado en Visto: 2.033 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 1.831 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
-- 202 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
+z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de 2004, citado en Visto:
+Anchoveta
+Ene-Abril May-Ago Sep-Dic Total
+Cuota Residual 2.748 324 162 3.234
 B) Pesquería artesanal de Sardina común
 a) Sindicato de Trabajadores Independientes Pescadores Artesanales y Ramos Afines Hermandad Porteña, Registro Sindical Único 08.05.178: 388 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 349 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
@@ -118,10 +116,7 @@ l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta 
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical único 08.06.024: 0,017 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 0,015 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 0,002 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-n) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas del Puerto Coronel de la VIII Región y del Golfo de Arauco, Registro Sindical único 08.07.183: 131 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 118 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
-- 13 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 371 toneladas anuales, las que se fraccionarán de la siguiente manera:
+n) ELIMINADO o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 371 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 334 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 0,045 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -154,9 +149,10 @@ x) Asociación Gremial de Pescadores Artesanales Caleta Lota - A.G. APESCA LOTA,
 y) Asociación Gremial de Armadores Pesqueros Artesanales de Lebu, Registro de Asociaciones Gremiales 356-8: 192 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 173 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 19 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de 2004, citado en Visto: 2.674 toneladas anuales, las que se fraccionarán de la siguiente manera:
-- 2.407 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
-- 267 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
+z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de 2004, citado en Visto:
+Sardina común
+Ene-Abril May-Ago Sep-Dic Total
+Cuota Residual 3.610 424 210 4.244
 2.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta y Sardina común, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 3.- La cuota asignada a cada organización, conforme al numeral 1.- de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 4.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 1.- de la presente Resolución se regirán por las siguientes reglas:
