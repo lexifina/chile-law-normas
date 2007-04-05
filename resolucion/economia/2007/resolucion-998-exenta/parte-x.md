@@ -1,0 +1,1 @@
+Numeral único.- Modifícase los numerales 5.- y 6.- de la resolución Nº 2.112, de 2005, de la Subsecretaría de Pesca, que creó la Comisión de Manejo de Pesquerías Bentónicas de la Zona Contigua X y XI Regiones, en el sentido reemplazar, donde dice "Grupo Técnico Asesor (GTA)", por "Comité Científico".
