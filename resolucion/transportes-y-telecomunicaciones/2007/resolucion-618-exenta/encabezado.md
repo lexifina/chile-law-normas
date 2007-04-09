@@ -1,0 +1,6 @@
+MODIFICA RESOLUCION Nº 462 EXENTA, DE 2007
+Núm. 618 exenta.- Santiago, 29 de marzo de 2007.- Visto: La ley Nº 18.059; los artículos 2, 113 y 118 de la ley Nº 18.290, de Tránsito, la ley Nº 19.300 de Bases del Medio Ambiente; el decreto supremo Nº 58/2004, que Reformula y Actualiza el Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana (PPDA) del Ministerio Secretaría General de la Presidencia; el decreto supremo Nº 83/85 y las resoluciones Nºs 59/85 y 39/92, todas del Ministerio de Transportes y Telecomunicaciones; la resolución Nº 117, de 2003, del citado Ministerio, que aprueba Bases de "Licitación Transantiago 2003"; y las demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que análisis técnicos efectuados por la Unidad Gestión y Desarrollo de esta Secretaría Regional, han concluido con la necesidad de extender las pistas sólo buses a nuevas vías de ciudad de Santiago, a fin de facilitar el desplazamiento de los buses urbanos de Licitación Transantiago 2003, disminuyendo con ello los tiempos de viaje y de espera de los usuarios.
+2.- Que, en consecuencia, existe una causa justificada en los términos del artículo 118 de la ley Nº 18.290, para disponer la medida que se establece en el resuelvo del presente acto administrativo,
+Resuelvo:
