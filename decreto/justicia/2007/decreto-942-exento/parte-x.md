@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Costella Montt", con domicilio en la Provincia del Loa, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 6 de octubre, 27 de noviembre de 2006, 29 de enero y 14 de febrero de 2007, todas otorgadas ante el Notario Público de Santiago don Pedro Ricardo Reveco Hormazábal.
