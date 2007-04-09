@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al Sacerdote estadounidense radicado en la República de El Salvador, don Dominic Flavián Mucci Gaglini, en reconocimiento a su extensa trayectoria educativa en beneficio de los niños salvadoreños.
