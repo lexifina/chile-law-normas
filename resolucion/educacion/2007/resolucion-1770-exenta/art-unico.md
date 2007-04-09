@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Caballero, al geógrafo y académico chileno don Eusebio Flores Silva, en reconocimiento a su extensa trayectoria pedagógica y por su valioso aporte a las ciencias sociales.
