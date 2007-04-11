@@ -77,10 +77,10 @@ Estadísticas, correspondiente al mes de
 julio de 2006 (124,29).
 PGAS : Precio vigente del Gas Natural en Punta
 Arenas, informado por la empresa,
-correspondiente al promedio de los 6
-meses anteriores a aquel mes en que se
-aplique la indexación, expresado en
-[$/m3].
+correspondiente al promedio de la ventana
+de 6 meses, que finaliza el mes anterior
+a aquel mes en que se aplique la
+indexación, expresado en [$/m3].
 PGASo : Precio vigente del Gas Natural en Punta
 Arenas, informado por la empresa,
 correspondiente al promedio del período
@@ -88,8 +88,9 @@ febrero-julio de 2006 (36,12 [$/m3]).
 PPD : Precio vigente del Petróleo Diesel en
 Puerto Natales y Porvenir, informado por
 la empresa, correspondiente al promedio
-de 6 meses anteriores a aquel mes en que
-se aplique la indexación, expresado en
+de la ventana de 6 meses, que finaliza
+el mes anterior a aquel mes en que se
+aplique la indexación, expresado en
 [$/m3].
 PPDo : Precio vigente del Petróleo Diesel en
 Puerto Natales y Porvenir, informado por
@@ -97,12 +98,16 @@ la empresa, correspondiente al promedio
 del período febrero-julio de 2006
 (353.393,45 [$/m3] y 347.991,54 [$/m3],
 respectivamente).
-PPI : U. S. Producer Price Index, publicado
+PPI : U. S. Producer Price Index, referido
+al índice del ítem Capital Equipment
+(código WPUSOP3200) publicado
 por el Bureau of Labour Statistics -
 U.S. Department of Labour,
 correspondiente al mes anterior a aquel
 mes en que se aplique la indexación.
-PPIo : U. S. Producer Price Index, publicado
+PPIo : U. S. Producer Price Index, referido
+al índice del ítem Capital Equipment
+(código WPUSOP3200) publicado
 por el Bureau of Labour Statistics -
 U.S. Department of Labour,
 correspondiente al mes de julio de 2006
@@ -126,12 +131,11 @@ Finalmente, cada vez que la empresa modifique sus tarifas, ésta deberá comunic
 2.1 Cliente
 Se considerará cliente a toda empresa distribuidora de servicio público que esté recibiendo energía eléctrica de una empresa generadora, aunque no esté vigente un contrato entre las partes para ese objeto.
 2.2 Entrega y medida
-Cuando la medida se efectúe en un nivel de tensión o en un punto diferente al de entrega, ésta se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera a la tensión y punto de entrega.
-Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
+Cuando la medida se efectúe en un nivel de tensión o en un punto diferente al de entrega, ésta se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera a la tensión y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado, a los precios de nudo en la barra de retiro correspondiente.
 2.3 Horas de punta y fuera de punta de los sistemas eléctricos
 2.3.1 Sistemas de Punta Arenas, Puerto Natales y Porvenir
-En los Sistemas de Punta Arenas, Puerto Natales y Porvenir, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los sábado, domingo y festivos inmediatamente anteriores o siguientes a un día laboral festivo en dichos meses. El resto de las horas del año serán fuera de punta.
+En los Sistemas de Punta Arenas, Puerto Natales y Porvenir, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los domingo y festivos y sábado inmediatamente anteriores o siguientes a un día laboral festivo en dichos meses. El resto de las horas del año serán fuera de punta.
 En los Sistemas de Punta Arenas, Puerto Natales y Porvenir, para los efectos de las disposiciones establecidas en el Decreto que fija las fórmulas tarifarias aplicables a suministros de precio regulado efectuados por las empresas concesionarias de distribución, se entenderá por horas de punta el período comprendido entre las 17:00 y las 22:00 horas de cada día de los meses de mayo, junio, julio, agosto y septiembre.
 2.4 Determinación de la demanda máxima y del cargo por demanda máxima
 Los clientes podrán optar por cualquiera de los sistemas de facturación siguientes:
@@ -178,10 +182,7 @@ a) Medir y registrar energía activa, reactiva inductiva y reactiva capacitiva.
 b) Calcular el cuociente entre energía reactiva inductiva y energía activa.
 c) Conforme al cuociente anterior y de acuerdo al nivel de tensión del punto de compra, aplicar los cargos por energía reactiva inductiva presentados en el Cuadro 3.1.
 Cuadro 3.1:
-Cargos aplicables a la Energía Reactiva
-Inductiva para los Sistemas Punta Arenas, Puerto
-Natales y Porvenir según Nivel de Tensión de
-Punto de Compra
+Cargos aplicables a la Energía Reactiva Inductiva para los Sistemas Punta Arenas, Puerto Natales y Porvenir según Nivel de Tensión de Punto de Compra
 NOTA: VER DIARIO OFICIAL DE 12.01.2007, PAGINA 10
 Se exceptúa la aplicación de los cargos por potencia, definidos en este punto, para:
 a) Las horas del período comprendido entre las 00:00 y 08:00 hrs. de cada día, y
