@@ -1,0 +1,1 @@
+Primero: Postérgase por tres meses los permisos de subdivisión, loteo o urbanización predial y de construcción, que puedan presentarse dentro de la Zona ZU-5, en el cuadrante comprendido entre las calles Avda. España, José Soler, Benedicto León y Bilbao, por estimar que el sector de urbanización está afectado por estudios sobre modificaciones al Plan Regulador.
