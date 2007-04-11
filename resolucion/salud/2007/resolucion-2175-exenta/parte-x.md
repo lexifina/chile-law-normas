@@ -1,0 +1,1 @@
+Acógese la solicitud presentada, con fecha 14 de marzo de 2007, por D. Michael Grasty C., en el sentido que se deja sin efecto la resolución exenta 193, de 12 de enero de 2007, de este Instituto, en virtud de las razones anotadas en los considerandos segundo a séptimo precedentes.
