@@ -77,8 +77,9 @@ Estadísticas, correspondiente al mes de
 julio de 2006 (124,29).
 PPD : Precio vigente del Petróleo Diesel en
 Coyhaique, informado por la Empresa,
-correspondiente al promedio de los 6
-meses anteriores a aquel mes en que se
+correspondiente al promedio de la
+ventana de 6 meses, que finaliza
+el mes anterior a aquel mes en que se
 aplique la indexación, expresado en
 [$/m3].
 PPDo : Precio vigente del Petróleo Diesel en
@@ -86,12 +87,16 @@ Coyhaique, informado por la Empresa,
 correspondiente al promedio del período
 febrero-julio de 2006 (322.012,72
 [$/m3]).
-PPI : U. S. Producer Price Index, publicado
-por el Bureau of Labour Statistics -
-U.S. Department of Labour,
-correspondiente al mes anterior a aquel
-mes en que se aplique la indexación.
-PPIo : U. S. Producer Price Index, publicado
+PPI : U. S. Producer Price Index, referido al
+índice del item Capital Equipment (código
+WPUSOP3200) publicado por el Bureau of
+Labour Statistics - U.S. Department of
+Labour, correspondiente al mes anterior
+a aquel mes en que se aplique la
+indexación.
+PPIo : U. S. Producer Price Index, referido
+al índice del item Capital Equipment
+(código WPUSOP3200) publicado
 por el Bureau of Labour Statistics -
 U.S. Department of Labour,
 correspondiente al mes de julio de 2006
@@ -104,7 +109,7 @@ TAXo : Tasa arancelaria vigente, aplicable a la
 importación de equipos electromecánicos
 correspondiente al mes de julio de 2006
 (6%).
-El precio de combustible aplicable en las fórmulas de indexación del precio de energía, referido a los Sistemas Aysén, Palena y General Carrera, será el pagado por la empresa en dichos lugares, sin incluir IVA.
+El precio de combustible aplicable en las fórmulas de indexación del precio de energía, referido a los Sistemas Aysén, Palena y General Carrera, será el pagado por la empresa sin incluir IVA.
 Corresponderá a la Comisión establecer y comunicar periódicamente el valor de los índices contenidos en las fórmulas de indexación señaladas, para que la empresa determine los valores de los precios de nudo de energía y de potencia a ser aplicados. Para tal efecto, la Comisión informará la actualización de los índices antes mencionados, durante los meses de abril y octubre de cada año.
 Sin perjuicio de lo anterior, las fórmulas de indexación se aplicarán según lo dispuesto en el artículo Nº 104 del DFL Nº 1 de 1982, del Ministerio de Minería, modificado según Ley Nº 19.940 del 13 de marzo de 2004.
 Finalmente, cada vez que la empresa modifique sus tarifas, ésta deberá comunicar los nuevos valores a la Comisión y a la Superintendencia de Electricidad y Combustibles, en adelante la Superintendencia, y publicarlos en un diario de circulación nacional.
@@ -112,12 +117,11 @@ Finalmente, cada vez que la empresa modifique sus tarifas, ésta deberá comunic
 2.1 Cliente
 Se considerará cliente a toda empresa distribuidora de servicio público que esté recibiendo energía eléctrica de una empresa generadora, aunque no esté vigente un contrato entre las partes para ese objeto.
 2.2 Entrega y medida
-Cuando la medida se efectúe en un nivel de tensión o en un punto diferente al de entrega, ésta se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera a la tensión y punto de entrega.
-Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
+Cuando la medida se efectúe en un nivel de tensión o en un punto diferente al de entrega, ésta se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera a la tensión y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado, a los precios de nudo en la barra de retiro correspondiente.
 2.3 Horas de punta y fuera de punta de los sistemas eléctricos
 2.3.1 Sistemas de Aysén, Palena y General Carrera
-En los Sistemas de Aysén, Palena y General Carrera, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los sábado, domingo y festivos inmediatamente anteriores o siguientes a un día laboral festivo en dichos meses. El resto de las horas del año serán fuera de punta.
+En los Sistemas de Aysén, Palena y General Carrera, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los domingo, festivos y sábado, inmediatamente anteriores o siguientes a un día laboral festivo en dichos meses. El resto de las horas del año serán fuera de punta.
 En los Sistemas de Aysén, Palena y General Carrera, para los efectos de las disposiciones establecidas en el Decreto que fija las fórmulas tarifarias aplicables a suministros de precio regulado efectuados por las empresas concesionarias de distribución, se entenderá por horas de punta el período comprendido entre las 17:00 y las 22:00 horas de cada día de los meses de mayo, junio, julio, agosto y septiembre.
 2.4 Determinación de la demanda máxima y del cargo por demanda máxima
 Los clientes podrán optar por cualquiera de los sistemas de facturación siguientes:
@@ -127,8 +131,7 @@ En el caso que un cliente no opte por uno de los sistemas de facturación mencio
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cuyos precios de nudo se calculan sobre la base de los precios de nudo en la misma barra de retiro, los clientes podrán solicitar al vendedor, o a los vendedores, que para los fines de facturación, se consideren las demandas máximas de cada punto afectadas por un coeficiente, para compensar el posible efecto de diversidad. El valor de dicho coeficiente y demás normas de aplicación a este respecto se establecerán de común acuerdo entre el vendedor, o los vendedores, y el cliente.
 Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios de medición y registro de demanda, en los grupos de puntos de suministro cuyos precios de nudo se calculen sobre la base de precios en la misma barra de retiro, para establecer mensualmente el factor de diversidad del grupo correspondiente. En este caso, la demanda máxima en horas de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta del grupo. Asimismo, la demanda máxima en horas fuera de punta a considerar en cada punto de entrega para fines de facturación será su aporte a la demanda máxima conjunta en horas fuera de punta del grupo. La empresa vendedora tendrá acceso a los equipos para su control e inspección. Lo anterior será igualmente aplicable en el caso de más de un suministrador.
 2.4.1 Demanda máxima leída
-En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega.
-Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
+En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
 En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado.
 Para los efectos de facturación se consideran los dos casos siguientes:
 Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
