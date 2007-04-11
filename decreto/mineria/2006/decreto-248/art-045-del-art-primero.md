@@ -1,0 +1,1 @@
+Artículo 45°. Sin perjuicio de lo establecido en el artículo anterior, antes que se cumpla la vida útil estimada del depósito, el Usuario deberá disponer de un Proyecto de Cierre del mismo y de las obras anexas, aprobado por el Servicio, considerando lo establecido en el artículo transitorio del Reglamento de Seguridad Minera.

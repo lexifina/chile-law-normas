@@ -1,0 +1,2 @@
+Artículo 48°. En el caso de los Tranques de Relaves, la laguna de aguas claras debe mantenerse lo más alejada posible del muro de contención con el fin de evitar humectar demasiado el muro, con el objeto de evitar su saturación, y el consecuente aumento de la presión de poros y el eventual colapso.
+Los relaves saturados son altamente susceptibles a licuefacción sísmica, en especial, si su permeabilidad y densidad son bajas; por esta razón, es necesario mantener una constante recuperación de las aguas claras del depósito.

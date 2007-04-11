@@ -1,0 +1,1 @@
+Artículo 36°. El Servicio evaluará la situación y enviará personal técnico, si lo amerita, para cuantificar los daños causados por la emergencia y la efectividad de las medidas adoptadas por el Usuario para subsanarlos.

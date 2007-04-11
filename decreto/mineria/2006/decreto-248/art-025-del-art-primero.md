@@ -1,0 +1,1 @@
+Artículo 25°. Si la construcción u operación del depósito no se ajusta al proyecto aprobado y el Usuario no da cumplimiento con lo indicado en los artículos anteriores, el Servicio podrá ordenar el cese de la construcción u operación en su caso.
