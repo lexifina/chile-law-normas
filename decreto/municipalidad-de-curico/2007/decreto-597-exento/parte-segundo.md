@@ -1,0 +1,1 @@
+Segundo: Procédase, a través de la Dirección de Obras Municipales, a realizar los trámites ante la Seremi de Vivienda, de acuerdo a lo dispuesto en el Art. 117, de la Ley General de Urbanismo y Construcción.
