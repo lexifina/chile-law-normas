@@ -1,0 +1,1 @@
+Artículo 29°. Cualquier Autoridad Fiscalizadora que en cumplimiento de sus funciones, detecte irregularidades en la Operación de depositación de relaves, lo comunicará de inmediato al Servicio para que, en uso de sus facultades, adopte las providencias que estime necesarias.

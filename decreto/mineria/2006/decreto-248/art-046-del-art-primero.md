@@ -1,0 +1,1 @@
+Artículo 46°. El Proyecto de Cierre contendrá un plan de acondicionamiento del depósito para soportar condiciones en el largo plazo, considerando medidas de refuerzo y rehabilitación, tal que proteja la salud y seguridad de las personas, y restituya el terreno en condiciones aceptables, conforme a lo prometido y aceptado en su Plan de Cierre.

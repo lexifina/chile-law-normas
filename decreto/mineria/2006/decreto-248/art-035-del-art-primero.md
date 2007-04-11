@@ -1,0 +1,1 @@
+Artículo 35°. El Usuario deberá notificar, de inmediato, al Servicio la ocurrencia de cualquier emergencia, indicando las características del siniestro, los daños causados, los riesgos potenciales de un posible empeoramiento de la situación y las medidas adoptadas para subsanar la emergencia.
