@@ -1,0 +1,1 @@
+Artículo 1. Los depósitos en operación que no cuenten con un proyecto aprobado por el Servicio, deberán regularizar esta situación presentando los antecedentes indicados en el artículo 14 para proyectos de nuevos depósitos y conforme a los procedimientos establecidos en este Reglamento, dentro del plazo de seis (6) meses, contados desde la fecha de publicación.

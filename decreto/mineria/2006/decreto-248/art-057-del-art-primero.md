@@ -1,0 +1,1 @@
+Artículo 57°. En caso de precipitación de nieve o granizo sobre el prisma resistente y en que, a la vez, se produzca la posibilidad de que debido a bajas temperaturas puedan intercalarse capas de agua a estado sólido, que puedan crear planos de falla en el muro, deberá paralizarse la depositación de arenas en el muro, hasta que pase la situación de riesgo.

@@ -1,0 +1,1 @@
+Artículo 54°. El muro de inicio o muro de partida debe tener una altura mínima equivalente a 1/10 de la altura final del muro de contención proyectado, con un mínimo de dos (2) metros de altura. El muro de inicio debe contar con un sistema de impermeabilización en su coronamiento y en su talud interno.
