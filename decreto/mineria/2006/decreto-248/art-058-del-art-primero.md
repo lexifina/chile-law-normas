@@ -1,0 +1,1 @@
+Artículo 58º. Las contravenciones al presente Reglamento y a las resoluciones que para su cumplimiento se dispongan, en que incurran las empresas mineras, serán sancionadas en conformidad a lo dispuesto en los artículos 590 y siguientes del Reglamento de Seguridad Minera.

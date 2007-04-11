@@ -1,0 +1,1 @@
+Artículo 39°. Cuando el Usuario deba suspender las operaciones del depósito de relaves, ya sea en forma temporal o definitiva, deberá adoptar las medidas necesarias para evitar el riesgo de accidente, comunicándolas previamente al Servicio para su aprobación. El Servicio deberá pronunciarse en un plazo máximo de quince (15) días hábiles.

@@ -1,0 +1,1 @@
+Artículo 40°. Si el cese de operaciones excede el plazo de dos (2) años, el usuario deberá presentar al Servicio para su aprobación un proyecto de Plan de Cierre, a menos que solicite una prórroga, como se establece en el artículo 23 del Reglamento de Seguridad Minera.
