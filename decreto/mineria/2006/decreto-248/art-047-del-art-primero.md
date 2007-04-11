@@ -1,0 +1,1 @@
+Artículo 47°. En el evento de que un depósito de relaves que ha sido cerrado en forma definitiva, cumpliendo con los artículos anteriores y se desee ponerlo nuevamente en operación, se deberá presentar un nuevo proyecto, según el artículo 14, incluyendo un proyecto de cierre.

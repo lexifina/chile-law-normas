@@ -1,0 +1,1 @@
+Artículo 13°. En el caso de la presentación de un proyecto de Tranque de Relaves, conforme a lo que se establece en el artículo 14 el Servicio aprobará sólo los proyectos donde el volumen de la cubeta sea a lo menos tres veces el volumen de los muros de contención.
