@@ -1,0 +1,1 @@
+Artículo 11°. Las consecuencias derivadas de una mala operación, incorrecta aplicación de reglamentos o incumplimiento parcial o total de las instrucciones o normativas del Servicio, serán de responsabilidad directa del Usuario o Proponente.

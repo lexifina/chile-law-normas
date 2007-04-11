@@ -1,0 +1,1 @@
+Artículo 24°. El Servicio realizará inspecciones técnicas periódicas, con el objeto de verificar en terreno que el depósito construido se ajuste a lo especificado en el proyecto aprobado. Los representantes del Servicio deberán registrar sus observaciones en el Libro Sernageomin, de acuerdo con lo establecido en el Reglamento de Seguridad Minera.

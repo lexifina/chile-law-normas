@@ -1,0 +1,2 @@
+Artículo 10°. Las modificaciones durante la construcción u operación del depósito de relaves, o de un proyecto aprobado, deberán ser informadas al Servicio antes de su implementación, para obtener su aprobación. A tal efecto, el usuario deberá presentar oportunamente los antecedentes técnicos de las modificaciones.
+En caso de modificaciones a los proyectos aprobados, el Servicio emitirá una nueva Resolución. Lo anterior, sin perjuicio de lo dispuesto por la legislación ambiental vigente.
