@@ -1,26 +1,42 @@
 1. Establécese:
 a) A partir del 30 de marzo de 2007, como área reglamentada, el polígono de 18 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
-DATUM: Wgs 84 (HUSO 19J)
-Coordenadas UTM
+DATUM: PSAD-56
+COORDENADAS UTM
 Vértice Este Norte
-1 370215 6979460
-2 372644 6978146
-3 374515 6976553
-4 375988 6974563
-5 377341 6972094
-6 377580 6968233
-7 375550 6965088
-8 373798 6963614
-9 372046 6962898
-10 370374 6962659
-11 368583 6962778
-12 365756 6963734
-13 363328 6966282
-14 361098 6969745
-15 361257 6974364
-16 362054 6976076
-17 363885 6977986
-18 366473 6979260
+1 368990 6963050
+2 367736 6963386
+3 365495 6964680
+4 364268 6966040
+5 362517 6967553
+6 361772 6968617
+7 360926 6970548
+8 360590 6971802
+9 360590 6974390
+10 361475 6976821
+11 362220 6977885
+12 363138 6978803
+13 364202 6979548
+14 365379 6980097
+15 367927 6980546
+16 369221 6980433
+17 370475 6980097
+18 372291 6979625
+19 373468 6979076
+20 375450 6977413
+21 376522 6975648
+22 377493 6974358
+23 378042 6973181
+24 378378 6971927
+25 378384 6971860
+26 378539 6970409
+27 378426 6969115
+28 378090 6967861
+29 377541 6966684
+30 376796 6965620
+31 375878 6964702
+35 374814 6963957
+33 372383 6963072
+34 371089 6962959
 b) El polígono que determina el área reglamentada incorpora parcialmente el área urbana de la comuna de Copiapó y parcialmente la comuna de Tierra Amarilla.
 c) Todos los productos vegetales hospederos de "Mosca del Mediterráneo" producidos en el área reglamentada, los cuales hayan sido embalados y/o inspeccionados hasta 30 de marzo de 2007, no estarán afectos a las medidas de cuarentena establecidas en esta resolución.
 2. Dispónese la ejecución de las siguientes medidas fitosanitarias en el área reglamentada:
