@@ -1,0 +1,1 @@
+Artículo 52°. En la Operación del Depósito de Relaves, el operador deberá monitorear y controlar las instalaciones para verificar que ellas cumplan las especificaciones y requerimientos impuestos por las respectivas Autoridades Fiscalizadoras.

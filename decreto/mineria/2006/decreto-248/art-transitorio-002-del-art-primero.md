@@ -1,0 +1,1 @@
+Artículo 2. El Servicio, mediante Resolución, determinará dentro de los sesenta (60) días hábiles siguientes a la publicación del presente Reglamento, el contenido del formulario para el informe trimestral sobre la operación y mantención del depósito de relaves.

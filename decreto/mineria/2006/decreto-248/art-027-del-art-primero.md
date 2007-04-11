@@ -1,0 +1,1 @@
+Artículo 27°. El Usuario deberá comunicar al Servicio la fecha exacta de la puesta en operación del depósito de relaves, y cualquier alteración que se produzca respecto al cronograma propuesto, con el fin de obtener el visto bueno del Servicio.
