@@ -1,0 +1,1 @@
+Artículo 19°. Será responsabilidad exclusiva del Usuario velar que la Construcción del depósito se ajuste al proyecto aprobado y cumpla con todas las especificaciones técnicas contenidas en la Resolución aprobatoria.

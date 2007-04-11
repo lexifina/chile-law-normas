@@ -1,0 +1,1 @@
+Artículo 16°. El Servicio deberá remitir sus observaciones dentro de los sesenta (60) días hábiles siguientes a la fecha de presentación de la solicitud o de la fecha de la recepción de la respuesta a las observaciones formuladas.

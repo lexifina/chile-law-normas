@@ -1,0 +1,1 @@
+Artículo 41°. Cuando el usuario decida reiniciar las operaciones después de un cierre temporal, deberá solicitar autorización al Servicio. Además, tomará medidas para evitar condiciones de riesgo a la seguridad de las personas en la puesta en marcha, y continuará operando el depósito de relaves de acuerdo al proyecto aprobado por el Servicio.

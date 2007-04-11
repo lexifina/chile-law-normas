@@ -1,0 +1,1 @@
+Artículo 3°. Corresponde al Servicio Nacional de Geología y Minería la aplicación y fiscalización del presente Reglamento, sin perjuicio de las atribuciones que en materia de fiscalización posean otros órganos del Estado.
