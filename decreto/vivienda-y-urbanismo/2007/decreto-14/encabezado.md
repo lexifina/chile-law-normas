@@ -1,0 +1,4 @@
+REGLAMENTA PROGRAMA DE RECUPERACION DE BARRIOS
+Núm. 14.- Santiago, 22 de enero de 2007.- Visto: El D.L. Nº 539, de 1974; el D.L. Nº 1.305, de 1975; la ley Nº 16.391 y en especial lo previsto en el artículo 2° número 15, los artículos 13°, 21° inciso cuarto, 34° números 10 y 12, y 58° número 2 inciso tercero; los artículos 41 y transitorio de la ley N° 19.537; la ley N° 19.175, en su texto refundido fijado por el DFL N° 1-19.175, de 2005; la ley N° 18.695 en su texto refundido fijado por el DFL N° 1-19.704 de 2001; la ley N° 19.418; la ley N°20.141 de Presupuestos del Sector Público para el año 2007 Partida 18, Capítulo 01 Programa 04 y las facultades que me confiere el número 6º del artículo 32 de la Constitución Política de la República de Chile,
+Decreto :
+Apruébase el siguiente reglamento del Programa de Recuperación de Barrios:
