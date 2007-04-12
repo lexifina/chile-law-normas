@@ -1,0 +1,2 @@
+1.- Recházase el recurso de reposición interpuesto por don Carlos Gendelman Chael en representación de Restaurante L'mento, del decreto alcaldicio Ex. Nº 288 de fecha 8 de febrero de 2007, que eliminó del Rol General de Patentes las patentes roles Nº 401772-2 y Nº 401773-0 para el giro de Restaurante Diurno y Restaurante Nocturno respectivamente, que amparaban el establecimiento comercial ubicado en calle Santa Isabel Nº 0429.
+2.- Notifíquese al recurrente personalmente o por cédula dejada en su domicilio por intermedio de la Oficina de Partes.
