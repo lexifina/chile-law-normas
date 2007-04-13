@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal para el Desarrollo Cultural de Temuco", la que podrá usar también el nombre de "Corporacion Cultural de Temuco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio, 22 de agosto y 27 de septiembre de 2006 y 25 de enero de 2007, todas otorgadas ante el Notario Público de Temuco don Humberto Toro Martínez-Conde.
