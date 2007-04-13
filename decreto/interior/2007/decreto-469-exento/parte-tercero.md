@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto las autorizaciones para circular en días sábado en la tarde, domingo y festivos, y para eximir del uso de disco fiscal a los vehículos asignados a las mismas fiscalías antes individualizadas, dispuestas en los decretos exentos Nºs 1.032 y 1.398, de junio y septiembre de 2003 y 689, de mayo de 2004, todos del Ministerio del Interior.
