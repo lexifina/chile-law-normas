@@ -1,0 +1,1 @@
+Artículo Primero: Autorízase a don Alfredo Antonio Martínez Seguel, chileno, RUT Nº4.150.755-1, para ejecutar labores mineras de explotación en las covaderas de guano rojo amparadas por la concesión minera "Troya 2 1/19", ubicadas en Punta Vergara, Comuna de Porvenir, Región de Magallanes y Antártica Chilena.
