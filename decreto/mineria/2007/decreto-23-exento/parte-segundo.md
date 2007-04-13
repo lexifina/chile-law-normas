@@ -1,0 +1,1 @@
+Artículo Segundo: El permiso concedido en el artículo primero de este decreto queda sujeto a la condición resolutoria de que se revoque la calificación ambiental favorable emitida por la Comisión Regional del Medio Ambiente de la Región de Magallanes y Antártica Chilena, obrante en su resolución exenta Nº005, de 18 de enero de 2006.
