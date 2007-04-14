@@ -1,0 +1,1 @@
+Nómbrase, a contar desde el 10 de abril de 2007 y por el plazo establecido en el artículo 98 de la Constitución Política de la República, a don Ramiro Mendoza Zúñiga, RUT Nº7.578.740-5, en el cargo de Contralor General de la República.
