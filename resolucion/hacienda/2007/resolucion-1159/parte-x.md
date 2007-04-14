@@ -1,0 +1,2 @@
+Desígnase al abogado don Manuel Alejandro Lisboa Cordero, RUT 12.412.872-2, Profesional grado 11º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la provincia de Colchagua y Cardenal Caro, con asiento en la Tesorería Provincial de Colchagua, a contar del 1 de abril de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional de la VI Región.
