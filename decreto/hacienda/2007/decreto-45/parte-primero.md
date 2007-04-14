@@ -1,0 +1,1 @@
+Artículo primero: Incorpórense, al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley Nº 19.882, la Dirección General de Aguas, la Dirección de Arquitectura, la Dirección de Vialidad, la Dirección de Contabilidad y Finanzas y la Fiscalía del Ministerio de Obras Públicas, todos servicios públicos del Ministerio de Obras Públicas.
