@@ -1,0 +1,2 @@
+Desígnase al abogado don Roberto Ceppi de Lecco Infante, RUT 4.649.328-1, Profesional grado 9º EU., a contrata, para que ejerza la función de abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 26 de marzo de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional Metropolitana.
