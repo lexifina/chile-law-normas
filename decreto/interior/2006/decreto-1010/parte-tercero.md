@@ -1,0 +1,1 @@
+Artículo tercero: Autorízase, asimismo, al Ministerio de Salud para agregar a esta ayuda medicamentos e insumos médicos por un valor de $4.202.708.- (cuatro millones doscientos dos mil setecientos ocho pesos), suma que será financiada por esta Cartera.
