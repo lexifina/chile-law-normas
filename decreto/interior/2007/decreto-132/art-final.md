@@ -1,0 +1,2 @@
+Artículo final.- Derógase el Decreto Supremo Nº 130, de 2003, del Ministerio del Interior y el Reglamento por el aprobado.
+No obstante, durante los años 2007 y 2008, se mantendrán vigentes las disposiciones sobre distribución de los recursos por concepto de Estímulo a la Eficiencia, contenidas en el Título III del Párrafo 2º del referido decreto, entendiéndose, en consecuencia, que las normas del presente decreto en relación a dicho estímulo serán aplicables a contar de la distribución que corresponda para el año 2009.
