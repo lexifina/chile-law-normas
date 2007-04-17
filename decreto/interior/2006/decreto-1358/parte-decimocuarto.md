@@ -1,0 +1,1 @@
+Artículo Decimocuarto: Para realizar operaciones de importación y exportación con alguna de las sustancias de la lista III, bastará estar inscrito en el Registro Especial de Sustancias Químicas Controladas, no siendo necesario en consecuencia realizar las comunicaciones previstas en los artículos precedentes.

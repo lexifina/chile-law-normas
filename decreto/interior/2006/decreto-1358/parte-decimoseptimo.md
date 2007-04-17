@@ -1,0 +1,1 @@
+Artículo Decimoséptimo: El producto de las multas que se apliquen por las infracciones antes señaladas, ingresará al fondo especial a que se refiere el artículo 46 de la ley Nº 20.000, destinándose a los fines que dicha disposición indica.
