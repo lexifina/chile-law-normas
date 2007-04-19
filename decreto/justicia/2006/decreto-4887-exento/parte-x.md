@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Ciudadano "Chañaral"", con domicilio en la provincia de Chañaral, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 2 de mayo, 31 de julio y 2 de octubre de 2006, todas otorgadas en la Notaría Pública de Chañaral, de doña Irma Cáceres Peña.
