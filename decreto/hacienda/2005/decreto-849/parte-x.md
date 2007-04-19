@@ -1,1 +1,0 @@
-Desígnase, a contar de la fecha del presente decreto y por un período de tres años como miembro del Consejo de Monumentos Nacionales, al Abogado Consejero del Consejo de Defensa del Estado don Pedro Pierry Arrau.
