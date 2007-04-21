@@ -1,0 +1,2 @@
+Desígnase a la Abogada doña Carla Andrea Inés Garbarino Arcaya, RUT 9.044.267-8, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la XII Región, a contar del 1 de abril de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes a la Tesorería Regional de la XII Región.
