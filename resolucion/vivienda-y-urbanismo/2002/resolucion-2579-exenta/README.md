@@ -1,6 +1,6 @@
 # Resolución 2579 EXENTA de 2002, Ministerio de Vivienda y Urbanismo: FIJA MENCIONES Y DATOS QUE DEBERAN CONTENER LAS SOLICITUDES DE INSCRIPCION PARA LLAMADOS A POSTULACION DEL SISTEMA DE SUBSIDIO HABITACIONAL PARA LA ATENCION DEL SECTOR RURAL (TITULO I); PARA LLAMADOS A POSTULACION COLECTIVA PARA VIVIENDAS RURALES EMPLAZADAS EN ASENTAMIENTOS POBLACIONALES (TITULO II) Y PARA LLAMADOS A POSTULACION PARA MEJORAMIENTO DE LA VIVIENDA RURAL EXISTENTE (TITULO III); DOCUMENTOS QUE DEBERAN ACOMPAÑARSE A ELLAS O EXHIBIRSE; Y SU FORMA DE PRESENTACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200435&idVersion=2006-05-16>
-- Date: 2006-05-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de mayo de 2006 (2006-05-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200435&idVersion=2007-04-23>
+- Date: 2007-04-23 (LeyChile (BCN), versión «Última Versión» vigente desde el 23 de abril de 2007 (2007-04-23))
 - Text layer: html
 - Units: full text (no article headings found)
