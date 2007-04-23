@@ -1,0 +1,2 @@
+Desígnase a la Abogada doña María Soledad Meneses Osorio, RUT 13.185.066-2, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la V Región, con asiento en la Tesorería Provincial de Quillota, a contar del 9 de abril de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de la V Región.
