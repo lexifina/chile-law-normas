@@ -1,0 +1,2 @@
+Desígnase a la Abogada doña Claudia Andrea Guajardo Arriagada, RUT 12.291.369-4, Profesional grado 11º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la IX Región, a contar del 1 de abril de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías dependientes de la Tesorería Regional de la IX Región.
