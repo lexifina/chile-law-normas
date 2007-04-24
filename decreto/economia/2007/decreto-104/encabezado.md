@@ -1,0 +1,3 @@
+OTORGA A LA EMPRESA ELECTRICA CONAFE CONCESION DEFINITIVA DE SERVICIO PUBLICO DE DISTRIBUCION EN LA IV REGION
+Núm. 104.- Santiago, 23 de marzo de 2007.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio ORD. Nº 1.213 de 2007, y lo dispuesto en los artículos 11º y 29º del D.F.L. Nº 1, de 1982, del Ministerio de Minería, Ley General de Servicios Eléctricos, cuyo texto refundido, coordinado y sistematizado fue fijado mediante el D.F.L. Nº 4/20.018 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, en adelante la ley, y en la ley Nº 18.410.
+Decreto:
