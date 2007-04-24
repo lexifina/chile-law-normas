@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Michelle Bachelet Jeria, Presidenta de la República.- Sergio Espejo Yaksic, Ministro de Transportes y Telecomunicaciones.- Paulina Veloso Valenzuela, Ministra Secretaria General de la Presidencia.
