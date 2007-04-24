@@ -1,4 +1,4 @@
 CREA BECA DE MONITORES DE TALLERES DE APRENDIZAJE
 Núm. 132.- Santiago, 17 de mayo de 2004.- Considerando: Que, mediante decreto supremo Nº 311 de 2002, del Ministerio de Educación (publicado en el Diario Oficial el 12 de marzo de 2003), se fija el Reglamento del Programa de Educación Básica, el cual contempla las líneas de acción y actividades que comprende el desarrollo de este Programa para los establecimientos educacionales subvencionados regidos por el D.F.L. Nº 2 de 1998, del Ministerio de Educación; y
-Visto: Lo dispuesto en la ley Nº 18.956, que reestructura el Misterio de Educación; decreto supremo Nº 311 de 2002, del Ministerio de Educación, ley Nº 19.915, de presupuesto del sector público para el año 2004, y la resolución Nº 520 de 1996 de la Contraloría General de la República,
+Visto: Lo dispuesto en la ley Nº 18.956, que reestructura el Misterio de Educación; decreto supremo Nº 311 de 2002, del Ministerio de Educación, ley Nº 20.141, de presupuesto del sector público para el año 2007, y la resolución Nº 520 de 1996 de la Contraloría General de la República,
 Decreto:
