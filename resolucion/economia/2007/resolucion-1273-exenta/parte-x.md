@@ -1,0 +1,1 @@
+Fíjase como fecha y hora de inicio del acto de entrega del informe de cómputos de resultados del proceso de elección de representantes de los cargos declarados vacantes de los Consejos Zonales de Pesca, el día 15 de mayo de 2007, a las 10:00 horas, en las dependencias de la Subsecretaría de Pesca, ubicadas en Bellavista Nº 168, piso 19, Valparaíso.
