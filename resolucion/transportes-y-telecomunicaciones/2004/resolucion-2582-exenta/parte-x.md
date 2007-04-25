@@ -1,18 +1,19 @@
-1º Fíjanse al interior de la zona urbana de la comuna de San Felipe, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva interurbana o rural, para ingresar y salir del terminal rodoviario ubicado en Av. Yungay Nº300 de San Felipe:
+1º Fíjanse al interior de la zona urbana de la comuna de San Felipe, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva interurbana o rural, para ingresar y salir del terminal rodoviario ubicado en Av. Yungay Nº300 de San Felipe: RES
 a) Servicios desde y hacia Valparaíso:
-Acceso: Ruta 60 Ch - Av. José Manso de Velasco
-- Av. Maipú - Av. Chacabuco - Av.Yungay - San
-Martín - Terminal.
-Salida: Terminal - Av. Yungay - Av.Chacabuco -
-Av. Maipú - Av. José Manso de Velasco - Ruta 60
-Ch.
-b )Servicios desde y hacia Santiago:
-Acceso: Ruta E-89 - Ruta 60 Ch - Av. José Manso
-de Velasco - Av. Maipú - Av. Chacabuco -
-Av.Yungay - San Martín - Terminal.
-Salida: Terminal - Av. Yungay - Av.Chacabuco -
-Av. Maipú - Av. José Manso de Velasco - Ruta 60
-Ch - Ruta E-89.
+Ingreso: Ruta 60 CH - Av. José Manso de Velasco -
+Av. Bernardo O'Higgins - Av. Yungay - San Martín -
+Terminal.
+Salida: Terminal - Av. Yungay - Carlos Condell -
+Av. Yungay - Av. Bernardo O'Higgins - Av. Maipú-
+Av. José Manso de Velasco - Ruta 60 CH.
+b) Servicios desde y hacia Santiago:
+Ingreso: Ruta E 89 - Ruta 60 CH - Av. José Manso
+de Velasco - Av. Bernardo O'Higgins - Av. Yungay -
+San Martín - Terminal.
+Salida: Terminal - Av. Yungay - Carlos Condell -
+Av. Yungay - Av. Bernardo O'Higgins - Av. Maipú -
+Av. José Manso de Velasco - Ruta 60 CH - Ruta E
+89.
 c) Servicios desde y hacia la comuna de Los
 Andes:
 c.1) Por Curimón
