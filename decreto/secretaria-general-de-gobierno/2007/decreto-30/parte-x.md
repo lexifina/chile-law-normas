@@ -1,0 +1,1 @@
+Acéptase, a contar del 23 de enero de 2007, la renuncia como Directora del Instituto Nacional del Deporte de Chile, Grado 1C, presentada por doña María Catalina Depassier Smith, RUT 10.239.120-9, quien no se encuentra sometida a Sumario Administrativo ni tiene cargos pecuniarios.
