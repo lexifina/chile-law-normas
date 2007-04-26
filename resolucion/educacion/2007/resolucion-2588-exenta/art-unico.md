@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador al montañista don Claudio Lucero Martínez, en reconocimiento a su extensa trayectoria en el montañismo nacional y mundial y por sus cualidades y valores personales, atributos que constituyen un ejemplo para nuestros jóvenes.
