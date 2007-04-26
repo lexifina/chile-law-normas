@@ -1,0 +1,1 @@
+Artículo quinto: El concesionario de explotación deberá informar al Ministerio de Minería en el curso del mes de marzo de cada año, sobre las labores de explotación comercial o industrial efectuadas durante el año calendario precedente, según lo dispone el artículo 37 de la ley Nº19.657.
