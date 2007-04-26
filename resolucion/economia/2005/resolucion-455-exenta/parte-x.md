@@ -1,1 +1,0 @@
-Por resolución exenta Nº 455, de 18 de febrero de 2005, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 203111326 presentada por JUAN BAUTISTA GONZALEZ BLANCO, para instalar y operar un centro de cultivo ubicado en Seno Aysén, lado este de Punta Minna, XI Región.
