@@ -1,0 +1,14 @@
+CONTRALORIA GENERAL DE LA REPUBLICA
+División de Contabilidad Subdivisión de Crédito Público y Bienes Nacionales
+Cursa con alcances decreto Nº 1.165 de 2006, del Ministerio de Hacienda
+Nº 17.532.- Santiago, 19 de abril de 2007.-
+La Contraloría General ha tomado razón del documento del epígrafe, que aprueba las Bases Administrativas y Especificaciones Técnicas de la Licitación Pública Internacional para la adquisición de servidores y software de virtualización para el Proyecto Administración del Gasto Público (SIGFE), con cargo a los recursos del préstamo Nº 7141 - CH-BIRF, por cuanto se ajusta a derecho.
+No obstante, cumple con hacer presente, en relación a lo previsto en el Nº 2, Sección IV, Condiciones Generales del Contrato, que entiende que éstas serán aplicables en la medida que no sean reemplazadas por las condiciones especiales u otros documentos que formen parte de los pliegos de condiciones de la licitación, pero no por el contrato mismo, salvo en lo expresamente autorizados por ellas. Lo contrario significaría infringir los principios de estricta sujeción a las bases e igualdad de los licitantes.
+Por otra parte, es conveniente precisar que el vocablo "rescisión" consignado en los Nºs. 23, 24, 25, 26 y 27 de la referida Sección IV y Nºs. 15, 17 y 18 a) de la Sección V Condiciones Especiales del Contrato, debe entenderse referido al término anticipado del mismo, por las causales definidas en los numerales precedentemente mencionados.
+Sin perjuicio de lo anterior, es dable agregar que las modificaciones al contrato que se efectúen con arreglo a lo estipulado en los Nºs. 7.1 de la Sección II, Instrucciones a los Licitantes y 19 de las Condiciones Generales, sólo podrán ocurrir por circunstancias de fuerza mayor que fundamente tal decisión, las que deberán constar en actos formales, sujetos al control previo de legalidad. Lo mismo, respecto a las prórrogas dispuestas por el Nº 7.3 de las citadas Instrucciones a los Licitantes.
+Además, corresponde manifestar que lo expresado en la Sección II, 5.2, 15.7, 21.4, 24.2 y 28.2, de forma meramente facultativa como "podrá" o que "puede dar lugar", ha de entenderse en términos perentorios.
+Asimismo, cabe manifestar que el plazo de capacitación se contará desde la total tramitación del decreto que aprueba la adjudicación y el respectivo contrato y no como se señala en la Sección VI Plan de Entregas.
+Finalmente, es del caso anotar que el acuerdo previo a que se alude de la Sección VII, Especificaciones Técnicas, Nº 1 Condiciones Generales, Actualización Técnica, se efectuará con la Dirección de Presupuestos y no como se indica en el citado acápite.
+Con los alcances que anteceden, se ha tomado razón del decreto de la suma.
+Saluda atentamente a US., Noemí Rojas Llanos, Subcontralor General de la República.
+Al señor Ministro de Hacienda Presente.
