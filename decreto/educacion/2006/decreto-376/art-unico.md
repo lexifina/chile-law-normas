@@ -1,0 +1,4 @@
+Artículo único: Modifícase el Decreto Supremo Nº 177, de 1996, de Educación, en la siguiente forma:
+- Agréganse al artículo 15 los siguientes incisos tercero y cuarto nuevos, pasando el actual inciso tercero a ser quinto y último.
+"El acta podrá ser elaborada y enviada a sus destinatarios a través de medios electrónicos, debiendo en este caso dejarse en el establecimiento un extracto que, a lo menos, contendrá el número correspondiente al acta de la visita y la fecha en que ésta se realizó, el nombre del o los funcionarios del Ministerio de Educación que concurrieron al plantel y un resumen de las presuntas infracciones o el código correspondiente a dichas infracciones.
+El formulario que contiene el extracto del acta también será firmado por los inspectores conjuntamente con el Director del establecimiento, dejándose constancia en caso que el Director se niegue a suscribirlo.".
