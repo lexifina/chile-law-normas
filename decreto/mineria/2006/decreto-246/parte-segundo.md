@@ -1,0 +1,1 @@
+Artículo segundo: Téngase como objeto de la concesión, iniciar la explotación del reservorio geotérmico descubierto en los años 70 y 80 en el sector de El Tatio, a través de una planta de generación eléctrica de una capacidad de 40 MW, que utiliza los fluidos geotérmicos del área geotermal del Tatio.
