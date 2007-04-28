@@ -1,0 +1,3 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para la VIII Región, del Biobío, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio, aprobada por decreto supremo de Hacienda N° 692, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+Ingenieros Civiles Industriales:
+Pamela Viviana Aguayo Ortiz Patricio Fernando Casagrande Ulloa Jaime Andrés Vargas Oyarzún Juan Manuel Badilla Méndez Cristián Waldemar Roloff Haberling Mauricio Andrés Boehmwald Rivera.
