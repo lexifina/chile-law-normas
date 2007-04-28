@@ -1,0 +1,1 @@
+Establécese que durante el período comprendido entre la publicación de la presente Resolución y el 30 de agosto de 2007, el Ministerio de Transportes y Telecomunicaciones, podrá ejercer la facultad para adecuar el mecanismo de reajustabilidad de las tarifas iniciales a usuarios.
