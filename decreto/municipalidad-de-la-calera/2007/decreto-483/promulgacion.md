@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, en la página web de la Municipalidad y archívese.- Roberto Chahuán Chahuán, Alcalde.- Pablo Solervicens Mortara, Secretario Municipal (S). Transcríbase a la Contraloría Municipal, Asesoría Jurídica, Administración y Finanzas, Rentas y Patentes, Dirección de Obras y a la Oficina de Partes.
+Lo transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Pablo Solervicens Mortara, Secretario Municipal (S).
