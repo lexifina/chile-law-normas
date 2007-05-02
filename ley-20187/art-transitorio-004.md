@@ -1,0 +1,2 @@
+Artículo 4°.- Las embarcaciones artesanales que se encuentren inscritas en el Registro Pesquero Artesanal a la fecha de publicación de la presente ley, deberán adecuar sus características principales en el plazo de dos años contado desde la fecha de publicación del reglamento a que se refiere el artículo 2°, N°15, de la Ley General de Pesca y Acuicultura.
+Mientras no se dicte el reglamento antes mencionado, ninguna embarcación artesanal podrá desembarcar más de 80 toneladas por viaje de pesca.".
