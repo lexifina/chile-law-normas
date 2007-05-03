@@ -1,0 +1,1 @@
+Artículo segundo: El Manual de Procedimientos a que se refiere el presente decreto, deberá ser elaborado y publicado en el Sistema de Información por parte de las entidades regidas por la Ley de Compras dentro de 180 días contados desde su entrada en vigencia.
