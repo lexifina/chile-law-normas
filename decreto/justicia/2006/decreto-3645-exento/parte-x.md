@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Atlético Baquedano de Peñablanca", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por decreto supremo de Justicia Nº 1.187, de 6 de marzo de 1953, en los términos que da testimonio el instrumento protocolizado bajo el Nº 96, de fecha 2 de febrero de 2005, en la Notaría Pública de Villa Alemana, de doña Marianne Hauser Soto.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo y Social Atlético Baquedano Peñablanca".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
