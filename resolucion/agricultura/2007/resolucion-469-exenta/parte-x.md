@@ -47,8 +47,7 @@ c) Todos los productos vegetales hospederos de "Mosca del Mediterráneo" produci
 2. Dispónese la ejecución de las siguientes medidas fitosanitarias en el área reglamentada:
 a) Recolección y posterior destrucción por fuego o enterramiento de los frutos caídos.
 b) Descarga de los frutos de plantas hospedantes y destrucción de los mismos.
-c) Poda de los árboles para facilitar las
-pulverizaciones, o con fines de control fitosanitario.
+c) Poda de los árboles para facilitar las pulverizaciones, o con fines de control fitosanitario.
 d) Remoción del suelo bajo la proyección de la copa de los árboles y aplicación de insecticida al suelo.
 e) Inmovilización de frutos hospederos del área reglamentada definida en el número 1 de la presente Resolución, salvo autorización expresa del Servicio, previo tratamiento cuarentenario para la destrucción de estados de desarrollo del insecto, u otras condiciones fijadas por el Servicio.
 f) Aplicación de cebo-insecticida sobre el follaje, en la dosis y frecuencia que este Servicio determine.
