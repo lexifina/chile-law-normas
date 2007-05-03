@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Andrés Velasco Brañes, Ministro de Hacienda.- Alejandro Ferreiro Yazigi, Ministro de Economía, Fomento y Reconstrucción.- Yasna Provoste Campillay, Ministra de Educación.- Alvaro Rojas Marín, Ministro de Agricultura.- Eduardo Bitrán Colodro, Ministro de Obras Públicas.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, María Olivia Recart Herrera, Subsecretaria de Hacienda.
