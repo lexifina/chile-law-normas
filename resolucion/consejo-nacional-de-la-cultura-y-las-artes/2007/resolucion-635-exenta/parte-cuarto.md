@@ -1,0 +1,1 @@
+Artículo cuarto: Adóptense, por el Departamento de Administración General, las medidas conducentes a la publicación de la presente resolución en el Diario Oficial de la República, en cumplimiento de lo dispuesto en el artículo 48 de la Ley Nº19.880, que establece las Bases de los procedimientos administrativos que rigen los actos de los Organos de la Administración Pública.
