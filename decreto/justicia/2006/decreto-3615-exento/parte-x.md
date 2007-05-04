@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Sobreviven", que podrá usar también el nombre "O.N.G. Sobreviven", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 3814, con fecha 2 de agosto de 2005, y la escritura pública de fecha 10 de agosto de 2006, el primero en la Notaría Pública de Santiago, de don Raúl Undurraga Laso, y la segunda, ante el Notario Público de Santiago, don Enrique Mira Gazmuri, suplente de don Raúl Undurraga Laso.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
