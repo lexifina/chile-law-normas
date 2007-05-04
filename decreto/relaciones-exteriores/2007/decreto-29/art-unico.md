@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio sobre Cooperación y Asistencia Mutua en Materia Aduanera entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia, suscrito en Moscú el 4 de octubre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
