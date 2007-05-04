@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo con el Programa de las Naciones Unidas para el Desarrollo relativo al Proyecto: "Apoyo al Proceso de Reforma Municipal para el Logro de los Objetivos de Desarrollo del Milenio", adoptado en Santiago, el 19 y 22 de diciembre de 2006; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
