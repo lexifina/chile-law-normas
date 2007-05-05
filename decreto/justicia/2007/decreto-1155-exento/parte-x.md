@@ -1,0 +1,2 @@
+1.- Concédese personalidad juridíca a la entidad denominada 'Centro de Estudios Laborales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 18 de diciembre de 2006, otorgada ante el Notario Público de Santiago, don Félix Jara Cadot.
