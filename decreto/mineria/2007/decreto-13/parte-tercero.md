@@ -1,0 +1,2 @@
+Artículo tercero: La concesionaria realizará las siguientes actividades e inversiones: Estudio de impacto ambiental US$2.000; Ingreso SEIA (Día Perforaciones) US$2.000.-; Prospección geológica US$2.000.-; Prospección geoquímica US$2.000.-; Prospección geofísica US$16.000.-; Modelo geotérmico integrado US$1.100.-; Informe y decisión técnica final US$800.-; Proposición de perforaciones US$400.-; Ingeniería caminos y plataforma US$2.000.-;
+Preparación perforación pozos profundos US$400.-; Gastos de administración US$6.300.-. Total de inversiones comprometidas US$35.000.-
