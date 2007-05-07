@@ -1,0 +1,8 @@
+1º Autorízase a los funcionarios de la Dirección del Servicio de Salud Llanquihue Chiloé Palena; don Yuri Carvajal Bañados, médico medicina integral (209) 44 horas, cédula nacional de identidad Nº 8.284.315-9, titular; don Alvaro Muñoz Pezoa, cédula nacional de identidad Nº 12.326.211-5, profesional grado 13 EUS, contrata; don Antonio Hausdorf Rebhein, cédula nacional de identidad Nº 10.291.115-6, profesional grado 13 EUS, contrata; doña Mónica Winkler Rietzch, cédula nacional de identidad Nº 7.031.353-7, Jefe Departamento de Atención Primaria (806), 33 horas, titular; doña Virginia Zúñiga Vilches, cédula nacional de identidad Nº 5.742.056-1, coordinadora paramédico grado 10 EUS, titular; don Osvaldo Gaete Carrasco, cédula nacional de identidad Nº 13.104.389-9, médico en etapa de destinación y formación, (798), 44 horas, contrata; doña Verónica Bosque Cardemil, cédula nacional de identidad Nº 6.507.843-0, profesional (132) grado 5 EUS, titular; don Federico Venegas Cancino, cédula nacional de identidad Nº 6.178.414-4, subdirector médico, 33 horas, titular; y a don Jaime Jeldres Vargas, cédula nacional de identidad Nº 7.114.882-3, médico obstetricia y ginecología 22/28 horas, titular, para que, en el cumplimiento de sus funciones, usen el vehículo asignado a la Dirección del Servicio de Salud Llanquihue Chiloé Palena que se singulariza a continuación:
+Tipo : Station Wagon Marca Ford
+Modelo : Eco Sport XLS 1.6 Año 2006
+Nº Motor : CDJA68735706
+Nº chassis : 9BFZE10N668735706
+Color : Azul
+Inscripción : ZX-1722-6
+2º Los funcionarios autorizados deberán rendir caución en los términos establecidos en el artículo Nº 7 del decreto ley Nº 799, de 1974, y deberán asimismo dar cumplimiento a todas las demás normas complementarias.
