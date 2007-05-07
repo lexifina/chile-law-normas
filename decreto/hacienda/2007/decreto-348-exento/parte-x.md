@@ -1,0 +1,3 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para la III Región de Atacama, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio, aprobada por decreto supremo de Hacienda N° 692, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+Ingenieros Civiles Industriales:
+Patricio Fernando Casagrande Ulloa Pamela Viviana Aguayo Ortiz Cristian Waldemar Roloff Haberling Mauricio Andrés Boehmwald Rivera Jaime Andrés Vargas Oyarzún Juan Manuel Badilla Méndez Jaime Patricio Marín Salgado Mirko Knezevic Araya
