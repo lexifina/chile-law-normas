@@ -121,16 +121,16 @@ Grupo 5 8.336
 Grupo 6 7.344
 Grupo 7 31.004
 La definición de los grupos es la siguiente:
-* Grupo 1 : PH y temperatura.
-* Grupo 2 : sólidos suspendidos y sólidos
+. Grupo 1 : PH y temperatura.
+. Grupo 2 : sólidos suspendidos y sólidos
 sedimentables.
-* Grupo 3 : DBO5, aceites y grasas, Cn y B.
-* Grupo 4 : Cd, Ni, Pb, Cu, Al, Mn, Cr total,
+. Grupo 3 : DBO5, aceites y grasas, Cn y B.
+. Grupo 4 : Cd, Ni, Pb, Cu, Al, Mn, Cr total,
 Cr+6, P total, nitrógeno amoniacal,
 sulfuros y sulfatos.
-* Grupo 5 : PE.
-* Grupo 6 : As y Hg.
-* Grupo 7 : HC.
+. Grupo 5 : PE.
+. Grupo 6 : As y Hg.
+. Grupo 7 : HC.
 3.1.2. Valor por costos administrativos
 Costo Administrativo $ / Control
 Cargo por Empresa 11.464
@@ -175,7 +175,7 @@ La empresa podrá cobrar por concepto de revisión de proyectos de construcción
 Concepto Valor a cobrar Rango de inversión del
 proyecto (I)
 Valor Máximo $1.662.212*IN9 I >$ 200.000.000
-Porcentaje $1,1%*I $10.000.000 < I <$200.000.000
+Porcentaje $1,1%.I $10.000.000 < I <$200.000.000
 Valor Mínimo $136.810*IN9 I < $10.000.000
 Donde I corresponde al monto total de la construcción del proyecto.
 El índice IN9 corresponde al definido en el punto 1.2.2 de este decreto.
@@ -208,15 +208,15 @@ servidas ($/m3): AFRT.
 AFRT = CCT*IN14
 4.2. DEFINICION Y VALOR DE LOS COSTOS DE CAPACIDAD POR SISTEMA
 La definición de las variables incorporadas en las fórmulas anteriores y sus respectivos valores son los indicados a continuación para los sistemas señalados en el punto 1.2 de este decreto.
-Variable Definición Valor ($/m3)
-CCP Costo de capacidad del sistema de
-producción de agua potable. 1.651,76
+Variable Definición Valor($/m3)
+CCP Costo de capacidad del sistema
+de producción de agua potable 343,74
 CCD Costo de capacidad del sistema
-de distribución de agua potable. 2.667,40
-CCR Costo de capacidad del sistema de
-recolección de aguas servidas. 2.457,35
-CCT Costo de capacidad del sistema de
-disposición de aguas servidas 326,18
+de distribución de agua potable 539,81
+CCR Costo de capacidad del sistema
+de recolección de aguas servidas 492,27
+CCT Costo de capacidad del sistema
+de disposición de aguas servidas 70,41
 Los índices IN11, IN12, IN13 e IN14, corresponden a los definidos en el punto 1.2.2 de este decreto.
 4.3. COBRO DE LOS APORTES DE FINANCIAMIENTO
 REEMBOLSABLES
@@ -225,7 +225,8 @@ Los aportes de financiamiento reembolsables a cobrar al interesado corresponder�
 por capacidad de producción de agua potable
 ($/m3)
 Se podrá cobrar un aporte reembolsable de AFRP pesos por metro cúbico de capacidad de producción de agua potable.
-En caso que los sistemas de producción incorporen la fluoruración del agua potable el costo de capacidad del sistema de producción se incrementará en $ 56,07 por metro cúbico.
+En caso que los sistemas de producción incorporen la fluoruración del agua potable el costo de capacidad del sistema de producción se incrementará
+en $ 12,07 por metro cúbico.
 4.3.2. Aportes de financiamiento reembolsables por
 capacidad de distribución de agua potable
 ($/m3)
