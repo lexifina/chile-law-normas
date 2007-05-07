@@ -1,0 +1,10 @@
+ESTABLECE PROTOCOLOS DE ANALISIS Y ENSAYOS PARA LA INSPECCION EN TERRENO DE QUEMADORES EN USO INDUSTRIALES QUE UTILIZAN COMBUSTIBLES GASEOSOS
+Núm. 499 exenta.- Santiago, 12 de abril de 2007.- Vistos: Lo dispuesto en la ley N° 18.410; la Norma Española UNE-60-740-1985; la Norma Española UNE-EN676; la resolución SEC N° 1128 de 2006, la resolución SEC N° 527, de 1985 y sus modificaciones, y la resolución N° 520 de 1996, de la Contraloría General de la República, y
+Considerando:
+1° Que existe un gran número de instalaciones industriales en uso que han visto la necesidad de regularizar su declaración en esta Superintendencia.
+2° Que la gran mayoría de dichas instalaciones cuenta con quemadores de gas de tipo atmosférico y de tiro forzado, que no se encuentran certificados.
+3° Que la declaración de las instalaciones incluye dentro de los requisitos, los certificados de los artefactos de gas instalados, de acuerdo a lo que dispone la resolución SEC N° 1128 de 2006.
+4° Que esta Superintendencia a fin de permitir la regularización de las instalaciones antes señaladas y considerando lo antes expuesto, desarrolló dos proyectos de protocolos que permitirán evaluar la condición de los quemadores de tipo automático de aire forzado y de tipo atmosférico, estableciendo así, un mecanismo de verificación del correcto funcionamiento de los quemadores utilizados en las instalaciones de tipo industrial mediante su inspección, y su posterior declaración.
+5° Que mediante oficio Circular SEC N° 4761 del 03.11.2006 se procedió a realizar la consulta pública sobre los proyectos de los "Protocolos de inspección de quemadores en uso", otorgando plazo hasta el 20.11.2006 a fin de que las empresas relacionadas con la materia enviaran sus observaciones y comentarios en relación a la aplicación de dichos protocolos, los que fueron debidamente considerados.
+6° Que habiendo recibido observaciones y comentarios dentro del plazo señalado en el Considerando anterior, se incluyeron aquellos pertinentes y con el debido fundamento en el formato definitivo de los proyectos de protocolos,
+Resuelvo:
