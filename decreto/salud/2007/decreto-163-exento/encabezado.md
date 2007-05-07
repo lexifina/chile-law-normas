@@ -1,0 +1,6 @@
+AUTORIZA USO DE VEHICULO FISCAL A FUNCIONARIOS DEL SERVICIO DE SALUD LLANQUIHUE, CHILOE Y PALENA QUE INDICA
+Núm. 163 exento.- Santiago, 28 de marzo de 2007.- Vistos: estos antecedentes: Oficio Nº J/0191, de la Directora del Servicio de Salud Llanquihue Chiloé Palena; lo dispuesto en el decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto con fuerza de ley Nº 1 de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979 y de las Leyes Nº 18.933 y Nº 18.469; en el decreto supremo Nº 140 de 2004 del Ministerio de Salud, Reglamento de los Servicios de Salud; en la resolución Nº 520, de 1996, de la Contraloría General de la República y
+Considerando:
+1º Que, la Directora del Servicio de Salud Llanquihue, Chiloé y Palena, Dra. Eugenia Schnake Valladares, mediante Oficio Nº J/0191, de 22 de enero de 2007, ha solicitado al Ministerio de Salud autorización para que nueve funcionarios de dicho Servicio puedan usar uno de los vehículos fiscales asignados.
+2º Que, dicha petición se funda en que la autorización solicitada permitirá realizar en forma oportuna y eficiente las labores propias de los funcionarios, tales como visitas a los diversos establecimientos que componen la Red Asistencial del citado Servicio de Salud.
+Decreto:
