@@ -1,0 +1,1 @@
+Artículo 1º Transitorio.- La primera elección de los representantes de los estudiantes ante la Comisión Nacional de Acreditación deberá efectuarse antes del 31 de julio del año 2007 de acuerdo al procedimiento establecido en el presente Reglamento.
