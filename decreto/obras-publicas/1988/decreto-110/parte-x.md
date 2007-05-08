@@ -10,7 +10,12 @@ B) OSORNO
 2.- El tramo urbano de la Ruta 215-CH, Osorno Paso Puyehue, desde su intersección con la Ruta 5, Longitudinal Sur, hasta el límite urbano oriente de dicha ciudad.
 3.- El tramo urbano de la Ruta U-55-V. Osorno Puerto Octay, desde su intersección con la Ruta 5. Longitudinal Sur, hasta el límite urbano sur de dicha ciudad.
 4.- El sistema vial que interconecta la Ruta U16, Osorno-Trumao, con la Ruta 5. Longitudinal Sur, a través del Camino a Trumao, calle Luis Cruz, Camino a Pilauco y su prolongación hasta Puente Bulnes, en el Río Damas.
-5.- El sistema vial que interconecta la Ruta U-22, Osorno-Trinidad, con la Ruta U-40. Osorno-Bahía Mansa, comprendido entre el límite urbano norte y el límite urbano poniente de la ciudad de Osorno a través de: - El camino a San Juan de la Costa, desde el límite urbano norte hasta su intersección con la prolongación de la calle Pedro Montt y el camino a Bahía Mansa. - El camino a Bahía Mansa, desde su intersección con el camino a San Juan de la Costa y la prolongación de la calle Pedro Montt; hasta el límite urbano poniente.
+5.- El sistema vial que interconecta la Ruta U-22,
+Osorno - Trinidad, la Ruta U-40, Osorno - Baha Mansa con la Ruta U-16, Osorno - Trumao, desde el lmite urbano nor-poniente y poniente; a travs de:
+- Calle U-22, calle Chorrillos hasta su interseccin con calle Camino U-40.
+- Calle Camino U-40, calle Independencia, Av.
+Repblica, Calle Victoria y Puente Algarrobo hasta su interseccin con Av. Hroes de La Concepcin.
+- Av. Repblica, desde su interseccin con calle Victoria, nuevo emplazamiento Puente San Pedro, Av. Juan Mackenna, Av. Diego Portales, Nuevo Puente Portales, calle Manuel Bulnes y Puente Bulnes, hasta su interseccin con calle U-150, Camino a Pilauco.
 C) PUERTO MONTT.
 - El tramo urbano de la Ruta 5, Longitudinal Sur, comprendido entre el límite urbano norte y el límite urbano poniente de dicha ciudad.
 D) CASTRO.
