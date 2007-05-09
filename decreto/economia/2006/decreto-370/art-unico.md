@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese la lista de máquinas y equipos establecida por el decreto del Ministerio de Economía, Fomento y Reconstrucción Nº 204 de 2002, por la contenida en el anexo del presente decreto que forma parte integrante de él.
