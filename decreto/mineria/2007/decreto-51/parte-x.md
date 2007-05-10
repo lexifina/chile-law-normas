@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del día 5 de marzo de 2007, la renuncia voluntaria presentada por doña María Francisca Ortega Frei, RUT Nº8.493.264-7, funcionaria grado 5º de la E.U.S., en el cargo de Secretaria Regional Ministerial de Minería de la Región Metropolitana de la Secretaría y Administración General del Ministerio de Minería, en el que fue nombrada mediante decreto supremo Nº67, de fecha 7 de abril de 2006.
+2º.- Declárase que la funcionaria antes mencionada no se encuentra sujeta a sumario administrativo, ni tiene cargos pendientes.
