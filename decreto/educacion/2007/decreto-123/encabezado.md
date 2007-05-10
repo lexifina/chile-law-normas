@@ -1,0 +1,6 @@
+MODIFICA DECRETO SUPREMO Nº 313, DE 2002, QUE REGLAMENTA PROGRAMA DE FONDO DE PROYECTOS DE MEJORAMIENTO EDUCATIVO
+Núm. 123.- Santiago, 21 de febrero de 2007.- Considerando:
+Que, el decreto supremo Nº 313 de 2002, modificado por los decretos supremos Nº 160, de 2004, Nº 55, de 2005 y Nº 33, de 2006, todos del Ministerio de Educación, reglamentó el Programa de Fondo de Proyectos de Mejoramiento Educativo conforme lo dispuesto en la Ley de Presupuestos del Sector Público;
+Que la Ley de Presupuestos del Sector Público para el año 2007, en su asignación 09.01.03.24.03.148, Glosa 05, que contempla el financiamiento para el Programa Fondo de Proyectos de Mejoramiento Educativo, introdujo modificaciones en lo que respecta a su ejecución presupuestaria durante el año 2007, y
+Visto: Lo dispuesto en la ley Nº 20.141 de Presupuestos del Sector Público para el año 2007; decreto supremo de Educación Nº 313, de 2002, que reglamenta el Programa de Fondo de Proyectos de Mejoramiento Educativo y sus modificaciones, contenidas en el decreto supremo de Educación Nº 160, de 2004, en decreto supremo de Educación Nº 55, de 2005, y en decreto supremo de Educación Nº 33, de 2006, y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
+Decreto:
