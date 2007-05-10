@@ -1,0 +1,1 @@
+- Por orden del Subsecretario de Telecomunicaciones, Wenceslao Moreno Ceolán, Jefe Departamento Radiodifusión.
