@@ -234,7 +234,39 @@ el funcionamiento de los Comités "Agencias
 Regionales de Desarrollo Productivo", de lo
 cual también deberá dar cuenta semestralmente
 al Consejo de la Corporación.
-III Apruébanse las siguientes disposiciones
-transitorias o provisionales:
+9. Normas especiales aplicables al Comité "Agencia
+Regional de Desarrollo Productivo de la Región
+de Coquimbo"
+El Consejo Estratégico del Comité Agencia
+Regional de Desarrollo Productivo de la Región
+de Coquimbo, estará compuesto por los
+siguientes integrantes:
+a) El respectivo Intendente Regional,
+b) El Secretario Regional Ministerial de Economía,
+c) Un directivo de la Corporación designado por
+su Vicepresidente Ejecutivo,
+d) Nueve representantes del sector privado,
+designados por el Intendente de la Región,
+previa consulta con el Vicepresidente Ejecutivo
+de la Corporación,
+e) Dos representantes del sector público en la
+región, designados por el Intendente de la
+región respectiva,
+f) Un representante del Servicio de Cooperación
+Técnica, Sercotec, designado por su Gerente
+General,
+g) El Secretario Regional Ministerial de
+Agricultura,
+h) El Secretario Regional Ministerial de
+Minería,
+i) El Secretario Regional Ministerial de
+Planificación y Coordinación,
+j) El Director Regional del Instituto de
+Desarrollo Agropecuario (Indap).
+En caso de ausencia o impedimento de las autoridades a que se refieren las letras a), b), g), h), i) y j) precedentes, éstas serán reemplazadas por quienes los subroguen, y tratándose de las autoridades o personas a que se refieren las letras c), d), e) y f) precedentes, serán reemplazadas por quienes sean designados, en calidad de suplentes, por la misma autoridad y con arreglo al mismo procedimiento indicado en cada una de esas letras.
+Corresponderá al Intendente de la Región seleccionar, entre los 9 representantes del sector privado que componen el Consejo Estratégico, a las 3 personas que integrarán el respectivo Subcomité Regional de Innovación.
+El quórum para sesionar del respectivo Consejo Estratégico será de a lo menos 10 miembros.
+En todo lo demás, el Comité Agencia Regional de Desarrollo Productivo de la Región de Coquimbo se regirá por las disposiciones contenidas en los numerales 1 al 8 de este Reglamento.
+III Apruébanse las siguientes disposiciones transitorias o provisionales:
 1. Para todos los efectos jurídicos, se entenderá que el Comité "Agencia Regional de Desarrollo Productivo de la Región de Magallanes y Antártica Chilena" será el continuador legal y reglamentario del "Comité Regional de Fomento de la Producción de Magallanes y la Antártica Chilena" y del "Comité Regional de Innovación de la Región de Magallanes".
 2. Los Consejos Estratégicos de los Comités "Agencias Regionales de Desarrollo Productivo" deberán constituirse dentro del plazo de 1 mes, contado desde la fecha de la última resolución o acto por medio del cual se designen a las personas referidas en las letras c), d), e) y f) del N° 3 del numeral II de la presente resolución. Los Comités "Agencias Regionales de Desarrollo Productivo" comenzarán a funcionar con arreglo a lo dispuesto en el numeral II de esta resolución, una vez que se constituya formalmente el Consejo Estratégico del respectivo Comité "Agencia Regional de Desarrollo Productivo". Hasta el momento en que se constituyan los correspondientes Consejos Estratégicos, los Comités "Agencias Regionales de Desarrollo Productivo", para los fines indicados en el inciso segundo del N° 2 del numeral II de la presente resolución, se regirán conforme a las normas que actualmente regulan a los Comités Regionales de Innovación.
