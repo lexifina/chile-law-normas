@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Desarrollo Regional de la Araucanía", la que para todos los efectos podrá usar la sigla "FUDEAR", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de enero de 2005 y 1 de diciembre de 2005, ambas otorgadas en la Notaría Pública de Temuco, de don Jorge Elías Tadres Hales.
