@@ -1,0 +1,4 @@
+Apruébanse las enmiendas al Plan Regulador Comunal de Huechuraba, de conformidad al informe Técnico favorable emitido por la Secretaría Comunal de Planificación, contenido en el Ordinario Nº 1.300/27 de 27 de marzo de 2007, de Alcaldía, consistente en:
+Enmienda Nº 1: "EPRCH-1, Desafectación de la prohibición para la instalación de locales destinados exclusivamente a la venta de bebidas alcohólicas en las zonas: ZH1, ZH2, ZC1 y ZC2 del Plan Regulador Comunal de Huechuraba".
+Enmienda Nº 2: "EPRCH-2, Enmienda de antejardines para la Avda. El Guanaco, Avda. El Guanaco Norte y Avda. El Carmen de Huechuraba, en las zonas: ZC2, ZC3, ZH2, ZH3 y ZH6 del Plan Regulador Comunal de Huechuraba".
+Dicha documentación, como asimismo un volumen de la Documentación Administrativa principal del proceso de su aprobación, se anexa a este decreto y forman parte integrante del mismo.

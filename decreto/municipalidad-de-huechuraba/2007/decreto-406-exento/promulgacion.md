@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial junto a la Ordenanza Local respectiva, y transcríbase el presente decreto a los Departamentos Municipales, hecho, archívese.- María Carolina Plaza Guzmán, Alcaldesa de Huechuraba.- Carlos Tapia Sieglitz, Abogado, Secretario Municipal.
