@@ -1,0 +1,1 @@
+Artículo único.- Derógase la resolución exenta Nº282, de 1996, modificada por la resolución exenta Nº309, de 2000, ambas de la Subsecretaría de Telecomunicaciones, que fijó la norma técnica para la utilización de la tecnología CT2 Plus, en circuitos de abonado de la red pública telefónica.
