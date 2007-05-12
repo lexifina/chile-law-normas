@@ -1,0 +1,3 @@
+AMPLIA LISTA DE PERITOS PARA LA III REGION DE ATACAMA
+Núm. 378 exento.- Santiago, 2 de mayo de 2007.- Visto: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4° del decreto ley N° 2.186, de 1978, modificado por el artículo único de la ley N° 18.932; el decreto supremo de Hacienda N° 692, de 1978; el N° 20 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia N° 19, de 2001; la resolución N° 520, de 1996, de la Contraloría General de la República, que fijó el texto refundido, coordinado y sistematizado de la resolución N° 55, de 1992, de esa Contraloría General; y el oficio Ord. N° 126, de 18 de abril de 2007, del señor Intendente (S) III Región de Atacama.
+Decreto:
