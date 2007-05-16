@@ -1,0 +1,1 @@
+Artículo transitorio: Dentro del plazo de 30 días a contar de la publicación en el Diario Oficial del presente decreto, la Subsecretaría de Telecomunicaciones deberá modificar la norma técnica concerniente al medidor de consumo telefónico, aprobada por resolución exenta Nº1.346, de 1999, para adecuarla a las nuevas disposiciones.
