@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Especial en Materia de Sobrevuelos de Aeronaves de Estado entre la República de Chile y la República Argentina y su Anexo Nº 1, suscrito en Buenos Aires el 16 de diciembre de 1998; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
