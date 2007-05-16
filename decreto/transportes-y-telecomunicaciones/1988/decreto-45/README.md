@@ -1,6 +1,6 @@
 # Decreto 45 de 1988, Ministerio de Transportes y Telecomunicaciones: APRUEBA PLAN TECNICO FUNDAMENTAL DE TRANSMISION TELEFONICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=244103&idVersion=2002-01-04>
-- Date: 2002-01-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de enero de 2002 (2002-01-04))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=244103&idVersion=2007-05-16>
+- Date: 2007-05-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de mayo de 2007 (2007-05-16))
 - Text layer: html
 - Units: 67
