@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 29 de marzo de 2007, la renuncia voluntaria presentada a su cargo de Ministra Presidenta de la Comisión Nacional de Energía, por doña Karen Paulina Poniachik Pollak.
+2. Nómbrase, a contar del 29 de marzo de 2007, como Ministro Presidente de la Comisión Nacional de Energía, a don Marcelo Tokman Ramos (16.654.431-9) quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
