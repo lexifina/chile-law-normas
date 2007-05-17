@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo N° 239, de 2004, del Ministerio de Educación, en la forma que se indica:
+Reemplázanse los Objetivos Fundamentales y Contenidos Mínimos Obligatorios de los Subsectores de Aprendizaje Lengua Castellana y Comunicación y de Educación Matemática por los que a continuación se incluyen en Anexo, que forma parte del presente decreto, y que se publicará íntegramente en el Diario Oficial conjuntamente con él.
