@@ -1,0 +1,7 @@
+APRUEBA BASES CONCURSO DE PROYECTOS 2007 DE INVESTIGACION EN CIENCIAS SOCIALES
+Santiago, 1 de marzo de 2007.- Hoy se decreto lo que sigue:
+Núm. 70.- Visto: La ley Nº 18.989, Orgánica del Ministerio de Planificación; el decreto supremo Nº 151, de 1999, de esta Secretaría de Estado, que crea la Comisión Nacional de Iniciativas Científicas para el Milenio; el decreto supremo Nº434, de 1991, de esta Secretaría de Estado; la resolución Nº520, de 1996, de la Contraloría General de la República, y
+Considerando:
+Que la Comisión Nacional de Iniciativas Científicas para el Milenio (ICM), tiene por objeto asesorar al Presidente de la República en todo cuanto diga relación con la proposición de políticas que apunten al fomento de las capacidades de investigación científica; a la realización de investigaciones; a la preparación de científicos jóvenes en la investigación práctica y a la diseminación de nuevos conocimientos científicos mediante programas educativos y de extensión.
+Que la Secretaría Ejecutiva de la Iniciativa Científica Milenio ha estimado conveniente y oportuno llamar a concurso para la creación de Núcleos Milenio de Investigación en Ciencias Sociales, conforme la decisión del Consejo Directivo de la Comisión previamente referida, acordada en su Sesión Nº 19, de 29 de noviembre de 2005, en el sentido de abrir un área, dentro del Programa ICM, para las Ciencias Sociales y las Humanidades, recomendando al efecto la implementación de un nuevo fondo concursable en las áreas antes mencionadas,
+Decreto:
