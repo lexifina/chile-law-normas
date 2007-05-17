@@ -1,0 +1,2 @@
+Increméntese en un 30% el coeficiente de constructibilidad y coeficiente de ocupación de suelo de las zonas Z-2, y Z-3, del Plan Regulador de Rengo, y Z-1 y Z-2, del Plan Regulador de Rosario.
+Reemplácese en los artículos 8º y 9º de las ordenanzas de los planes reguladores de las zonas urbanas de la comuna de Rengo por las siguientes enmiendas: donde dice "artículo 478" debe decir "artículo 2.6.2"; y donde dice "artículo 479" debe decir "artículo 2.6.3", ambos alcances corresponden a actualizaciones del D. S. MINVU Nº 47/92, que entraron en vigencia el 24 de agosto de 2001.
