@@ -1,0 +1,42 @@
+1. Modifícase la resolución Nº 218 de 2007, en el sentido que se establece como nueva área reglamentada el polígono de 35 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
+DATUM: SUD69 (HUSO 19)
+Coordenadas
+UTM
+Nº Vértice X Y
+1 344604 6276849
+2 343280 6276966
+3 342043 6277417
+4 340878 6278057
+5 339728 6278916
+6 338957 6279862
+7 338331 6280969
+8 337850 6282220
+9 337632 6283501
+10 337632 6284826
+11 337887 6286136
+12 338342 6287300
+13 339019 6288458
+14 339848 6289404
+15 340925 6290248
+16 342206 6290961
+17 343441 6291357
+18 344757 6291532
+19 346477 6291404
+20 347773 6291084
+21 348952 6290589
+22 350051 6289864
+23 351033 6288937
+24 351797 6287863
+25 352343 6286717
+26 352684 6285466
+27 352821 6284124
+28 352684 6282873
+29 352343 6281599
+30 351779 6280417
+31 351033 6279380
+32 350069 6278452
+33 348889 6277795
+34 348167 6277504
+35 346513 6276980
+2. Esta nueva área reglamentada, se considera como tal desde el 28 de febrero de 2007, fecha de las detecciones que modificaron las coordenadas UTM.
+3. Amplíase la aplicación de las regulaciones cuarentenarias establecidas en la resolución N° 218 a la nueva área definida en la presente resolución.
