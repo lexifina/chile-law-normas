@@ -1,0 +1,1 @@
+Apruébase el Acuerdo Marco para el Financiamiento Transitorio de Transantiago suscrito entre el Ministerio de Transportes y Telecomunicaciones, la Empresa de Transporte de Pasajeros Metro S.A. y el Administrador Financiero de Transantiago S.A., con fecha 9 de mayo de 2007, mediante escritura pública otorgada en la Notaría de Santiago de don Alberto Mozó Aguilar.
