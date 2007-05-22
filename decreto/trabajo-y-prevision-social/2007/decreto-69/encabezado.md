@@ -1,0 +1,8 @@
+ASIGNA FONDOS A CONVENIO ENTRE LA SUBSECRETARIA DEL TRABAJO Y EL SERVICIO NACIONAL DE CAPACITACION Y EMPLEO Y DISPONE EXCEPCIONES QUE INDICA
+Núm 69.- Santiago, 30 de marzo de 2007.- Vistos: Lo dispuesto en la partida 15-01-03 de la ley Nº 20.141, de Presupuestos del Sector Público para el año 2007; en el Nº 3, letra b), del decreto Nº 320, de 14 de diciembre de 2006, del Ministerio del Trabajo y Previsión Social, el decreto Nº 4, de 16 de enero de 2007, del Ministerio del Trabajo y Previsión Social.
+Considerando:
+1.- Que mediante convenio de transferencia de recursos celebrado con fecha 16 de enero de 2007, aprobado por decreto Nº 4 de la misma fecha, la Subsecretaría del Trabajo y el Servicio Nacional de Capacitación y Empleo, acordaron aplicar el "Programa Inversión en la Comunidad", letra b) del numeral 3 del decreto reglamentario Nº 320, de 2006, para lo cual la SUBTRAB, previa remesa enviada por el Ministerio de Hacienda se comprometió a transferir al SENCE, los recursos necesarios para financiar el costo de la línea indicada.
+2.- Que, se ha determinado como necesario para el cumplimiento de los objetivos del programa aumentar los recursos asignados en la cantidad de M $6.254.400.-
+(seis mil doscientos cincuenta y cuatro millones cuatrocientos mil pesos).
+3.- Que, mediante oficio Nº 339, de fecha 23 de marzo de 2007, el Servicio Nacional de Capacitación y Empleo expone la necesidad de modificar el inciso segundo del numeral cuarto decreto 320 de 14 de diciembre de 2006, en el sentido de ampliar el plazo ahí contemplado de 30 a 120 días para los fines que indica en el documento señalado.
+Decreto:
