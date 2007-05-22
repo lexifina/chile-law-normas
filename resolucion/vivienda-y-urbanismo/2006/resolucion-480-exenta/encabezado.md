@@ -12,3 +12,4 @@ h) El ordinario Nº 1.950, de fecha 5 de julio de 2006, de esta Seremi, conjunta
 i) El oficio Nº 1.093, de fecha 22 de septiembre de 2006, de la Subsecretaría de Vivienda y Urbanismo, que autoriza de forma extraordinaria el aumento de subsidio en aquellos casos que se produjo diferencia con el monto promedio considerado, en relación a los cinco Llamados Extraordinarios del año 2005 efectuados con ocasión del sismo que afectó a la Región.
 j) Las facultades que me otorgan los D. S. Nº 397, de 1976, y el D.S. Nº 65, del 6 de abril 2006, ambos de V. y U., y la resolución Nº 520, de 1996, de la Contraloría General de la República, dicto la siguiente:
 Resolución:
+LD>
