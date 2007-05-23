@@ -1,0 +1,2 @@
+Artículo único. Facúltase a los Secretarios Regionales Ministeriales de Vivienda y Urbanismo durante seis meses, para que en casos calificados, otorguen, por una sola vez, mediante resoluciones fundadas, prórrogas o nuevo plazo de vigencia hasta por 12 meses, a Certificados de Subsidio Habitacional regulados por el D.S. Nº 84 (V. y U), de 2005, que no hubieren podidos ser presentados a cobro en los plazos señalados en el aludido reglamento.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
