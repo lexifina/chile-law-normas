@@ -1,0 +1,4 @@
+APRUEBA NORMA GENERAL TECNICA Nº 97 SOBRE DIRECTRICES PARA LA ELABORACION DE QUESOS ARTESANALES
+Núm. 244 exenta.- Santiago, 8 de mayo de 2007.- Visto: lo solicitado por memorándum Nº B 34/740/2005, de la División de Políticas Públicas Saludables y Promoción; lo establecido en los artículos 4º Nº 2 y 7º del Libro I del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979; lo dispuesto en el Título III del Libro Cuarto del Código Sanitario; en el inciso segundo del artículo 234, del decreto supremo Nº 977 de 1996, del Ministerio de Salud que aprueba el Reglamento Sanitario de los Alimentos; y en la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando: la necesidad de establecer las directrices para la elaboración de los quesos artesanales que consigna el Reglamento Sanitario de los Alimentos ya en vigencia, dicto la siguiente
+Resolución:
