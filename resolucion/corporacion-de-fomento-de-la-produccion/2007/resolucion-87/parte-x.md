@@ -1,0 +1,138 @@
+1°. Déjase sin efecto la resolución (exenta) Nº 804, de 2002, referida al Reglamento del Fondo de Promoción de Inversiones para las Zonas Productivas Rezagadas o de Reconversión Productiva.
+2°. Déjase sin efecto la resolución (exenta) Nº 732, de 2003, referidas al Reglamento del Fondo de Asistencia a la Promoción de Inversiones en las Zonas Productivas de Reconversión.
+3°. Apruébase el siguiente Reglamento para el Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo, que es del siguiente tenor:
+REGLAMENTO DEL FONDO DE PROMOCION DE INVERSIONES PARA LAS ZONAS EXTREMAS Y PARA LAS ZONAS EN REZAGO PRODUCTIVO
+I. ANTECEDENTES GENERALES
+I.1 OBJETO:
+El objeto del Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo es promover las inversiones productivas y de servicios y fomentar la creación de nuevas fuentes laborales en dichas Zonas a través de los subsidios que contempla este Reglamento.
+Se entenderá por Zonas Extremas, aquellas que por razones geopolíticas, de alto costo de vida y dificultad en la salida de producto se entienden inscritas en esta categoría. Corresponderán a las provincias de Arica y Parinacota de la I Región, la provincia de Palena de la X Región y las Regiones XI y XII.
+Se entenderá por Zonas en Rezago Productivo, aquellas que han sufrido el cierre de su principal fuente productiva o el cierre significativo de sus empresas o fuentes productivas. Corresponderán a la provincia de Arauco y las comunas de Lota y Coronel, de la provincia de Concepción, de la VIII Región, y a las Areas Industriales y Turísticas de la provincia de Valparaíso, de la V Región, que el Vicepresidente Ejecutivo determine mediante resolución.
+I.2 VIGENCIA DEL FONDO.
+El Fondo operará hasta el 31 de diciembre de 2007.
+II. BENEFICIARIOS
+Podrán postular a los incentivos del presente Fondo, las empresas privadas, sean personas naturales o jurídicas, nacionales o extranjeras, que desarrollen nuevos proyectos de inversión o ampliación sustancial de los existentes, localizados o que se localicen en las Zonas Extremas o de Rezago Productivo y que contemplen una inversión de al menos US$100.000.
+Se entenderá por empresa privada a aquella constituida exclusivamente por personas naturales o jurídicas del sector privado, y también a aquellas en las cuales exista una participación de empresas o entidades públicas que en total no superen el 40% de su capital. La calidad de empresa para las personas naturales se acreditará por medio de la declaración de Inicio de Actividades ante el Servicio de Impuestos Internos y la calidad de contribuyentes de primera categoría de la Ley de Impuesto a la Renta.
+Por excepción, las empresas que desarrollen nuevos proyectos de inversión o ampliación sustancial de los existentes, localizados o que se localicen en la comuna de Lota de la provincia de Concepción de la VIII Región; en las comunas de la provincia de Arauco, de la VIII Región, excluida únicamente la comuna de Arauco; y en las comunas de las provincias de Palena, de la X Región, y de Parinacota de la I Región, podrán contemplar una inversión de al menos US$50.000.
+III. INCENTIVOS
+El financiamiento de los subsidios provendrá de los recursos que se asignen para ello en el Presupuesto anual de la Corporación.
+Los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial- y el Comité de Asignación de Fondos -CAF-, en su caso, aprobarán el otorgamiento y el monto de los subsidios presentados y evaluados por las Direcciones Regionales de Corfo respectivas, según los criterios señalados en el punto Nº IV del presente Reglamento.
+Para todos los subsidios o incentivos a que se refieren las disposiciones siguientes, el valor del dólar que regirá es el valor oficial del dólar observado establecido por el Banco Central para el día de aprobación del subsidio por parte del Comité respectivo.
+Los incentivos asociados al Fondo son los siguientes:
+III.1 SUBSIDIO A ESTUDIOS DE PREINVERSION Y/O DE FACILITACION DE LA PUESTA EN MARCHA
+Se podrá subsidiar la realización, según sea el caso, de estudios de preinversión y/o la facilitación a la puesta en marcha, sin que, en conjunto, excedan de un tope máximo de US$8.000.- por empresa, en los siguientes términos:
+i) ESTUDIOS DE PREINVERSION
+Se podrán financiar los siguientes estudios:
+* Estudios de Prefactibilidad.
+* Estudios de factibilidad.
+* Estudios de localización.
+* Otros estudios previos y necesarios para la
+materialización de la inversión (ej. Estudio de
+impacto ambiental, estudio de mecánica de suelos,
+estudio arquitectónico y/o de ingeniería, etc.).
+El monto del subsidio para estudios de preinversión no podrá exceder del 60% del costo total del estudio y tendrá un tope máximo por empresa de US$8.000.
+POSTULACION
+Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa, y adjuntar los siguientes antecedentes en los términos establecidos en dicho formulario:
+a) Antecedentes legales y financieros de la empresa postulante.
+b) Antecedentes del consultor o ejecutor del estudio.
+c) Perfil del Proyecto.
+d) Términos de Referencia del Estudio.
+Los antecedentes requeridos en los literales c) y d) deberán confeccionarse con estricta sujeción al formulario de postulación de CORFO.
+Los ejecutores de los estudios de preinversión podrán ser, indistintamente, consultores externos propuestos por la empresa beneficiaria o la propia empresa beneficiaria.
+En caso que los estudios sean realizados por consultores externos, éstos deberán firmar el perfil del proyecto y los términos de referencia, y además deberán adjuntar los siguientes antecedentes: Currículum Vitae en que conste la experiencia laboral del consultor y de los profesionales que conforman su equipo de trabajo; fotocopia del certificado de título del consultor; fotocopia de la cédula nacional de identidad en caso de ser persona natural, o los mismos antecedentes legales que presenta la empresa postulante en caso de ser persona jurídica.
+FORMALIZACION Y CONTENIDO DEL CONTRATO
+El contrato se celebrará entre CORFO, la empresa beneficiaria y el ejecutor del estudio, si éste fuese un consultor externo, una vez aprobado el otorgamiento del subsidio por el Comité CAZ Especial o CAF, según corresponda.
+El contrato deberá contemplar o contener a lo menos los siguientes aspectos:
+a) Tener por objeto lo establecido en el punto Nº I.1 de este Reglamento.
+b) Incluir el perfil del proyecto y los términos de referencia del estudio de preinversión, firmados por el representante legal de la empresa y el consultor externo, si corresponde.
+c) La empresa beneficiaria deberá declarar que acepta las condiciones de operación del Fondo y el derecho de la Corporación a supervisar las actividades contenidas en los términos de referencia.
+d) La empresa beneficiaria deberá entregar a la Corporación, si ésta lo requiere, una información periódica que le permita a CORFO efectuar un adecuado control de los términos de referencia. Los términos de referencia sólo podrán modificarse por causa justificada, calificada privativamente por la Corporación.
+e) En caso de incumplimiento total o parcial de los términos de referencia, la Corporación podrá adoptar las medidas que estime oportunas en resguardo de sus intereses, incluyendo el término del contrato y la ejecución de la garantía entregada por la empresa beneficiaria, si corresponde.
+PAGO DEL SUBSIDIO
+El Subsidio se pagará una vez finalizado el estudio y aprobado por CORFO, contra entrega de factura exenta de la empresa beneficiaria.
+Si el estudio fue realizado por un consultor externo a la empresa, se deberá presentar la factura o boleta de honorarios del mismo, otorgada a nombre de la empresa beneficiaria, o en casos calificados, copia legalizada de tales documentos.
+En casos calificados, CORFO podrá definir una modalidad de pago alternativa, mediante el otorgamiento de anticipos contra boleta de garantía bancaria tomada a favor de la Corporación de Fomento de la Producción pagadera a la vista y a su sola presentación, equivalente al 100% del monto del anticipo respectivo, debiendo tomarse las medidas que procedan para cautelar los intereses de la Corporación. En este evento se deberá proceder a rendir cuentas conforme a lo dispuesto en la resolución 759 de 2003, de la Contraloría General de la República.
+ii) SUBSIDIO A LA FACILITACION DE LA PUESTA EN MARCHA.
+Se podrá subsidiar la ejecución de un plan de trabajo consistente en un conjunto de actividades que faciliten la puesta en marcha de la inversión.
+El monto del subsidio a la facilitación de la puesta en marcha será de hasta el 60% del costo del plan de trabajo aprobado, con un tope máximo de US$8.000.- por empresa.
+POSTULACION
+Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa, y adjuntar los siguientes antecedentes, en los términos establecidos en dicho formulario.
+a) Antecedentes legales y financieros de la empresa postulante.
+b) Antecedentes legales y financieros del facilitador, si éste fuera un consultor externo.
+c) Plan de Negocios del Proyecto, que incluye el Plan de Inversión.
+d) Plan de Trabajo.
+FORMALIZACION Y CONTENIDO DEL CONTRATO
+El contrato se celebrará entre CORFO y la empresa beneficiaria, una vez aprobado el otorgamiento del subsidio por el Comité CAZ ESPECIAL o CAF, según corresponda.
+El contrato deberá contemplar o contener a lo menos los siguientes aspectos:
+a) Tener por objeto lo establecido en el punto Nº I.1 de este Reglamento.
+b) Incluir el plan de negocios del proyecto y el plan de trabajo firmados por el representante legal de la empresa inversionista y el facilitador, si corresponde.
+c) La empresa beneficiaria deberá declarar que acepta las condiciones de operación del Fondo y el derecho de la Corporación a supervisar las actividades contenidas en el plan de trabajo. El Plan de Trabajo sólo podrá modificarse por causa justificada, calificada privativamente por la Corporación.
+d) En caso de incumplimiento total o parcial del Plan de Trabajo, la Corporación podrá adoptar las medidas que estime oportunas en resguardo de sus intereses, las que podrán incluir el término del contrato y la ejecución de la boleta de garantía bancaria entregada por la empresa beneficiaria, si corresponde.
+PAGO DEL SUBSIDIO
+El pago del subsidio se realizará una vez materializadas las actividades que faciliten la puesta en marcha de la inversión, previa verificación de su cumplimiento por CORFO.
+Sin perjuicio de si la facilitación fue realizada por personal interno o externo a la empresa, ésta deberá presentar un informe de las actividades realizadas firmado por el representante legal.
+Si la facilitación fue realizada por un facilitador externo a la empresa, se deberá presentar copia de la factura o boleta de honorarios del mismo otorgada a nombre de la empresa beneficiaria, o en casos calificados, copia legalizada de tales documentos.
+Si la facilitación fue realizada por la empresa, se deberá presentar factura exenta, que de cuenta de los gastos realizados.
+En casos calificados CORFO, podrá definir una modalidad de pago alternativa, mediante el otorgamiento de anticipos contra boleta de garantía bancaria tomada a favor de la Corporación de Fomento de la Producción pagadera a la vista y a su sola presentación, equivalente al 100% del monto del anticipo respectivo, debiendo tomar las medidas que procedan para cautelar los intereses de la Corporación. En este evento se deberá proceder a rendir cuentas conforme a lo dispuesto en la resolución 759 de 2003, de la Contraloría General de la República.
+III.2 SUBSIDIO A LA INVERSION EN ACTIVOS FIJOS
+Se podrá subsidiar la materialización de inversiones en activos fijos originadas por el proyecto de inversión, que entre otros, incluye:
+* Compra de terrenos.
+* Urbanización de terrenos.
+* Construcción de infraestructura industrial.
+* Equipamiento tecnológico.
+Para las Zonas Extremas el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos inmovilizados con un tope máximo de US$70.000.- por empresa.
+Para las Zonas en Rezago Productivo el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos y con un tope máximo de US$210.000 para la provincia de Arauco y las comunas de Lota y Coronel de la provincia de Concepción de la VIII Región y de US$70.000 para las áreas Industriales y Turísticas de la provincia de Valparaíso de la V Región.
+Se considerarán las inversiones efectuadas con posterioridad a la fecha del Acuerdo del Comité. Así mismo, podrán considerarse las inversiones efectuadas con posterioridad a la fecha de postulación y anteriores a la del respectivo Acuerdo del Comité, siempre y cuando tales inversiones hayan sido previstas en la postulación.
+A) POSTULACION
+Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa y adjuntar los siguientes antecedentes, en los términos establecidos en dicho formulario.
+a) Antecedentes legales y financieros de la empresa postulante.
+b) Plan de Negocios del Proyecto, que incluye el Plan de Inversión.
+B) FORMALIZACION Y CONTENIDO DEL CONTRATO
+El contrato se celebrará entre CORFO y la empresa inversionista cuando se haya cumplido, a satisfacción de CORFO, el hito de materialización del proyecto de inversión establecido por la respectiva Dirección Regional.
+El cumplimiento del hito de materialización del proyecto de inversión deberá ser acreditado por parte de la empresa mediante la presentación de los antecedentes necesarios que así lo demuestren y/o a través de la inspección en terreno por parte de un ejecutivo de la Corporación.
+El contrato deberá contemplar o contener a lo menos los siguientes aspectos:
+a) Tener por objeto lo establecido en el punto Nº I.1 de este Reglamento.
+b) Incluir el plan de negocios del proyecto y el plan de inversión firmados por el representante legal de la empresa.
+c) La empresa beneficiaria deberá declarar que acepta las condiciones de operación del Fondo y el derecho de la Corporación a supervisar las actividades contenidas en el plan de inversiones, por sí o por terceros. El Plan de Inversiones sólo podrá modificarse por causa justificada, calificada privativamente por la Corporación.
+d) En caso de incumplimiento total o parcial del Plan de Inversión, la Corporación podrá adoptar las medidas que estime oportunas en resguardo de sus intereses, incluidas el término del contrato y la ejecución de la boleta de garantía bancaria entregada por la empresa beneficiaria, si corresponde.
+e) En el caso de compra de terrenos, la empresa beneficiaria deberá restituir el subsidio en el evento que se resuelva, rescinda o rescilie el contrato de compraventa respectivo, o en caso de imposibilidad jurídica de formalizar la transferencia de dominio.
+f) CORFO se reserva el derecho, al momento de suscribir el contrato, de exigir a la empresa beneficiaria la entrega de una boleta bancaria de garantía o póliza de seguro de ejecución inmediata, a nombre de la Corporación pagadera a la vista y a su sola presentación, equivalente al 5% del monto total del Subsidio en Activos Fijos, la cual tiene por objeto garantizar el fiel cumplimiento de todas y cada una de las obligaciones establecidas en el contrato.
+C) PAGO DEL SUBSIDIO
+El Subsidio se pagará una vez materializada la inversión en activo fijo y verificada por CORFO, contra entrega de fotocopia de las facturas que certifiquen la inversión realizada y documentos que acrediten su pago, o en casos calificados, copia legalizada de tales documentos.
+III.3 SUBSIDIO A LA INVERSION EN INMUEBLES DE INTERES TURISTICO O PATRIMONIAL EN LA COMUNA DE LOTA Y COMUNA DE VALPARAISO
+Se podrá subsidiar la materialización de las siguientes Inversiones:
+* Compra de Inmuebles de Interés Turístico o
+Patrimonial.
+* Remodelación de Inmuebles de Interés Turístico o
+Patrimonial.
+* Re-habilitación o restauración de Inmuebles de
+Interés Turístico o Patrimonial.
+Los inmuebles objeto de esta subvención deberán estar localizados en la Comuna de Lota o Valparaíso y estar destinados, total o parcialmente, a proyectos de inversión turísticos o patrimonial.
+Se considerarán las inversiones efectuadas con posterioridad a la fecha del Acuerdo del CAZ o CAF, en su caso. Así mismo, podrán considerarse las inversiones efectuadas con posterioridad a la fecha de postulación y anteriores a la del respectivo Acuerdo del Comité, siempre y cuando tales inversiones hayan sido previstas en la postulación.
+El monto del subsidio no podrá exceder el 40% del monto de la inversión con un tope máximo de US$70.000.-
+A) POSTULACION
+Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa y adjuntar los siguientes antecedentes, en los términos establecidos en dicho formulario:
+a) Antecedentes legales y financieros de la empresa postulante.
+b) Plan de Negocios del Proyecto, que incluye el Plan de Inversión.
+B) FORMALIZACION Y CONTENIDO DEL CONTRATO
+El contrato se celebrará entre CORFO y la empresa inversionista cuando se haya cumplido, a satisfacción de CORFO, el hito de materialización del proyecto de inversión establecido por la respectiva Dirección Regional.
+El cumplimiento del hito de materialización del proyecto de inversión deberá ser acreditado por parte de la empresa mediante la presentación de los antecedentes necesarios que así lo demuestren y/o a través de la inspección en terreno por parte de un ejecutivo de la Corporación.
+El contrato deberá contemplar o contener a lo menos los siguientes aspectos:
+a) Tener por objeto lo establecido en el punto Nº I.1 de este Reglamento.
+b) Incluir el plan de negocios del proyecto y el plan de inversión firmados por el representante legal de la empresa.
+c) La empresa beneficiaria deberá declarar que acepta las condiciones de operación del Fondo y el derecho de la Corporación a supervisar las actividades contenidas en el plan de inversiones, por sí o por terceros. El Plan de Inversiones sólo podrá modificarse por causa justificada, calificada privativamente por la Corporación.
+d) En caso de incumplimiento total o parcial del plan de inversión la Corporación podrá adoptar las medidas que estime oportunas en resguardo de sus intereses, las que pueden incluir el término del contrato y la ejecución de las garantías entregadas, si corresponde.
+e) En el caso de compra de terrenos, la empresa beneficiaria deberá restituir el subsidio en el evento que se resuelva, rescinda o rescilie el contrato de compraventa respectivo, o en caso de imposibilidad jurídica de formalizar la transferencia de dominio.
+f) CORFO se reserva el derecho, al momento de suscribir el contrato, de exigir a la empresa beneficiaria la entrega de una boleta bancaria de garantía o póliza de seguro de ejecución inmediata, tomada a nombre de la Corporación pagadera a la vista y a su sola presentación, equivalente al 5% del monto total del Subsidio, la cual tiene por objeto garantizar el fiel cumplimiento de todas y cada una de las obligaciones establecidas en el contrato.
+C) PAGO DEL SUBSIDIO
+El Subsidio se pagará una vez materializada la inversión y verificada por CORFO, contra entrega de facturas que certifiquen la inversión realizada y documentos que acrediten su pago, o en casos calificados, copia legalizada de tales documentos.
+IV. EVALUACION
+Para la obtención de cada uno de los subsidios, la evaluación de CORFO y del CAZ Especial o CAF, en su caso, deberá ser positiva respecto al proyecto de inversión de la empresa postulante de acuerdo con todos los antecedentes presentados, teniendo en consideración las perspectivas de desarrollo del sector específico en que se inserta el proyecto.
+CRITERIOS DE EVALUACION PARA LA SELECCION DE LOS PROYECTOS Y EL OTORGAMIENTO DE LOS SUBSIDIOS.
+La selección de los proyectos elegibles y el otorgamiento de los montos de los subsidios específicos se guiarán, a lo menos, por los siguientes criterios de evaluación:
+a) Fortaleza de la empresa postulante: experiencia en el rubro, situación financiera, estrategia comercial y dominio de competencias claves.
+b) Evaluación del Proyecto (Plan de Negocios y Plan de Inversión): rentabilidad, fortaleza del modelo de negocio, riesgo, estructura de financiamiento de la inversión y plazos de ejecución.
+c) Impacto económico en la región o el país: generación de empleo, transferencia de tecnología, acceso a nuevos mercados, desarrollo de territorios y potencialidades de encadenamiento productivo.
+d) Capacidades del equipo ejecutivo.
+Corresponderá a los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial- el conocimiento y la aprobación por unanimidad, de los proyectos que postulen al presente Fondo, así como la asignación de recursos para su realización y al Comité de Asignación de Fondos -CAF-, la facultad de resolver la aprobación y asignación de recursos para la realización de los proyectos que postulen al presente Fondo aprobados por mayoría en los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial-.
+V. EJECUCION DE LOS ACUERDOS.
+Corresponderán a los Directores Regionales de la I, V, VIII, X, XI y XII Regiones las facultades de dictar las resoluciones correspondientes y suscribir y llevar a efecto los contratos que permitan formalizar los proyectos aprobados por los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial- y por el Comité de Asignación de Fondos-CAF-, en su caso.
