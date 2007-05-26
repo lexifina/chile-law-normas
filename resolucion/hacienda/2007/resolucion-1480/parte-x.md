@@ -1,0 +1,2 @@
+Desígnase al abogado, don Ricardo Enrique Cristi Carrasco, RUT 9.376.961-9, profesional grado 11º EU, a contrata, dependiente de la Tesorería Regional Metropolitana, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 1 de mayo de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Metropolitana.
