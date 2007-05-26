@@ -1,0 +1,16 @@
+Modifícase la resolución exenta Nº 1.964, de este Ministerio, de 2007, sustituyendo el cuadro inserto en su número 1º por el siguiente:
+Región Título I Título II Título III Total
+I 33.814 2.000 35.814
+II 37.312 2.400 39.712
+III 22.684 600 23.284
+IV 66.886 2.000 68.886
+V 89.782 20.000 3.000 112.782
+VI 47.064 31.400 78.464
+VII 81.938 6.000 87.938
+VIII 140.768 16.000 156.768
+IX 46.110 7.600 53.710
+X 92.114 2.800 1.000 95.914
+XI 8.480 400 8.880
+XII 26.500 26.500
+R.M. 399.090 144.000 1.750 544.840
+Total 1.092.542 235.200 5.750 1.333.492
