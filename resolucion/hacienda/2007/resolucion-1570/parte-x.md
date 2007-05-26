@@ -1,0 +1,2 @@
+Desígnase a la abogada, doña Claudia Fabiola Mora Tapia, RUT 9.770.767-7, Profesional grado 8º EU., a contrata, dependiente de la División de Cobranzas y Quiebras, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas del territorio nacional, a contar del 8 de mayo de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías, pertenecientes a cualquier Tesorería Regional o Provincial y la designada mediante esta resolución.
