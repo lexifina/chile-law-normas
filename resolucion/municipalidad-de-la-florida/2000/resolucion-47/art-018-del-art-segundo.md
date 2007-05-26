@@ -5,4 +5,8 @@ Artículo 18. Accesibilidad y Desplazamiento en las Edificaciones. Sin perjuicio
 4. Adicionalmente, a los estándares de servicios higiénicos, se deberá consultar tanto para servicios higiénicos del personal como para servicios higiénicos públicos, un baño independiente para personas discapacitadas de ambos sexos. La dimensión mínima debe permitir la instalación de un inodoro y un lavamanos y, el ingreso y evolución de una silla de ruedas.
 La puerta de acceso debe abrirse hacia afuera y estar correctamente señalizada.
 5. Los supermercados y grandes tiendas, deberán disponer al menos de una caja que permita el acceso a ella de personas con discapacidad en sillas de ruedas.
-6. En todos los edificios de equipamiento se destinará una parte de los mesones de atención de público, mesas de lectura, cajas, entre otros a la atención de personas con discapacidad en sillas de rueda, por lo tanto, deberán diseñarse con una altura que permita a éstas acceder fácilmente a ellos.
+6. En todos los edificios de equipamiento se destinará una parte de los mesones de atención de público, mesas de lectura, cajas, entre otros a la atención de personas con discapacidad en sillas de rueda, por lo tanto, deberán diseñarse con una altura que permita a éstas acceder
+fácilmente a ellos.
+7. Los hogares de acogida y las edificaciones
+destinadas al hospedaje de discapacitados y/o
+personas de la tercera edad, deberán cumplir con las normas antes mencionadas y con lo señalado en la Ordenanza General de Urbanismo y Construcciones.
