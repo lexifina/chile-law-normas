@@ -1,0 +1,1 @@
+Desígnase a contar del 23 de abril de 2007, a don Marcos Antonio Maldonado Rodríguez, RUT 11.181.315-9, suplente Planta de Directivos, Director Regional Tesorero grado 6º EU, para que ejerza la función de Director Regional Tesorero en la Tesorería Regional de Atacama.
