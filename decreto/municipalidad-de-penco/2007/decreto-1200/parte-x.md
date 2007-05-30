@@ -1,0 +1,1 @@
+1. Apruébase el acuerdo citado en Certificado Nº 147 emitido por la Secretaria Municipal donde el Concejo Municipal se pronuncia favorablemente y aprueba el nuevo Plan Regulador Comunal de Penco y en el cual el texto completo de la Ordenanza pasa a formar parte integrante de la presente Acta.
