@@ -1,0 +1,3 @@
+Artículo único: Incorpórense al reglamento particular del Servicio de Bienestar del Fondo de Solidaridad e Inversión Social aprobado por el decreto supremo Nº 18 del año 2002 del Ministerio del Trabajo y Previsión Social, las siguientes modificaciones:
+1.- Sustitúyase la letra a) del artículo 9, por la siguiente: "a) Matrimonio: Cuando el afiliado contraiga matrimonio. Si ambos contrayentes fueren afiliados, se otorgará la ayuda sólo a uno de ellos.".
+2.- Sustitúyase la letra b) del artículo 9, por la siguiente: "b) Nacimiento: Se concederá una ayuda por el nacimiento de cada hijo. Si ambos padres estuvieren afiliados al Servicio de Bienestar, tendrá derecho al beneficio sólo uno de ellos.".
