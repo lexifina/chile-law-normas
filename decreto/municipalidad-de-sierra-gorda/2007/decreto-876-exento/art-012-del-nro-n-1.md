@@ -1,0 +1,1 @@
+Artículo 12: La Municipalidad en consonancia con la legislación vigente podrá exigir la inclusión en las obras contenidas en un determinado proyecto de inversión, medidas de mitigación y compensación que minimicen la magnitud de los impactos ambientales.
