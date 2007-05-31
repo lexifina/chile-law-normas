@@ -1,0 +1,1 @@
+Artículo 2: La ordenanza de Aseo y Ornato y Tarifa de Extracción Domiciliaria de Residuos Sólidos de la Comuna de Sierra Gorda se entenderá complementaria en los términos y aspectos medio ambientales que la presente no dispusiese.

@@ -1,0 +1,1 @@
+Artículo 9: Los titulares de proyectos de transporte, de acopio o de almacenamiento de sustancias peligrosas, motivo de esta normativa deberán incluir dentro de los proyectos, charlas educativas y simulacros de emergencia, debiendo integrar a la Ilustre Municipalidad de Sierra Gorda, Bomberos y Carabineros en la mencionada capacitación.

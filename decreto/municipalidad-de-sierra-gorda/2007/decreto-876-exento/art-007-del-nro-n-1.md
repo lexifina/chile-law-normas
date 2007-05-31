@@ -1,0 +1,1 @@
+Artículo 7: Cualquier incidente que involucre derrame de sustancias peligrosas en cualquier punto geográfico de la comuna de Sierra Gorda, deberá ser informado a la Municipalidad, Carabineros, Cuerpo de Bomberos de Baquedano y Sierra Gorda y a los demás organismos pertinentes, inmediatamente de ocurrido el hecho.
