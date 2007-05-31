@@ -1,0 +1,1 @@
+Artículo 5: Toda consecuencia a la inobservancia, a la falta o a la mala aplicación de lo previsto en los artículos anteriores (2, 3, 4 respectivamente), serán causales de infracción respecto del propietario, encargado y/o representante legal de acuerdo a lo señalado en el Capítulo V de esta ordenanza.

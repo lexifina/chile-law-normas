@@ -1,0 +1,1 @@
+Artículo 10: Los titulares de proyectos de transporte, de acopio o de almacenamiento de sustancias peligrosas motivo de esta normativa deberán efectuar la devolución de todos los equipos e insumos y/o gastos que pudiesen generar a bomberos u otros servicios de emergencia comunal.
