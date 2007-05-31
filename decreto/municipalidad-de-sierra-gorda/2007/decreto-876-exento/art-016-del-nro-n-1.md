@@ -1,0 +1,1 @@
+Artículo 16: Corresponderá a Inspectores Municipales, Inspectores de Salud y Carabineros de Chile controlar las disposiciones contenidas en la presente ordenanza y notificar su infracción al Juzgado de Policía Local.
