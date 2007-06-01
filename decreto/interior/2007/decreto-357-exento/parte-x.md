@@ -6,8 +6,8 @@ Color : Blanco
 Año : 2004
 Nº Motor : 1KZ1118112
 Nº Chassis : 8AJ33GNL549810574
-I.R.N.V.M. : YA 8586-7
-Placa Unica : YA 8586-7
+I.R.N.V.M. : YA 8587-5
+Placa Unica : YA 8587-5
 Vehículo : Camioneta
 Marca : Chevrolet
 Modelo : DMAX CC 3DD AC WT
