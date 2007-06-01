@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el decreto exento Nº 357, de fecha 8 de marzo de 2007, de Interior, en el sentido que la patente única del primer vehículo individualizado en su Artículo único, correspondiente a una camioneta, marca Toyota, año 2004, número de motor 1KZ1118112, es YA 8587-5, y no aquella que se señaló en el referido decreto.
