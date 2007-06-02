@@ -1,0 +1,3 @@
+1.- Apruébese la siguiente modificación de la Ordenanza sobre Cobro de Derechos del Servicio Domiciliario por Extracción de Basura de la comuna de Lo Prado:
+1.- Agréguese al artículo 15º: "6) Los adultos mayores que tengan una pensión igual o inferior a $200.000.- y todo aquel que padezca una enfermedad catastrófica invalidante que sea titular del cobro quedarán exentos del pago; los que tengan una pensión entre $200.000.- y $400.000.- la rebaja del 50%; los que tengan una pensión superior a $400.000.- la rebaja del 25%".
+2.- Publíquese la presente modificación por una sola vez en el Diario Oficial.
