@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 5 de marzo de 2007, la renuncia a su designación como representante del Presidente de la República ante el Consejo Superior de la Universidad de Los Lagos, presentada por don Héctor Alejandro Gallardo Vidal, RUT Nº 9.346.986-0.
