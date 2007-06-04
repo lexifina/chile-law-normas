@@ -1,0 +1,1 @@
+Por decreto exento Nº 549, de fecha 5 de marzo de 2007, del Ministerio de Educación, se reemplazan, a contar del año 2007, las normas de evaluación, promoción y titulación del Centro de Formación Técnica UDA, que fueran aprobadas por decreto exento de Educación Nº 850, del 26 de octubre de 2001.
