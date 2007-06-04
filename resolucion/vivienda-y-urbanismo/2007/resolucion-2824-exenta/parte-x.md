@@ -1,0 +1,1 @@
+Autorízase para participar en las asignaciones de subsidio que se efectúen durante el año 2007, de conformidad con el D.S. N° 149 (V. y U.) 2005, a los Conjuntos Habitacionales señalados en el Considerando b) de esta resolución, con viviendas de una antigüedad superior de 15 años contados desde la fecha de su recepción por la Dirección de Obras Municipales respectivas.
