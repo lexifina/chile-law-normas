@@ -1,0 +1,1 @@
+Artículo 29.- Para el cobro judicial de la obligación caucionada, la prenda será realizada de acuerdo con las reglas del juicio ejecutivo en las obligaciones de dar establecidas en el Título I del Libro III del Código de Procedimiento Civil, con las modificaciones que se señalan en los artículos siguientes.

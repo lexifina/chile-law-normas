@@ -1,0 +1,1 @@
+Artículo 34.- Si las especies a realizar fueren animales, el tribunal podrá disponer que se vendan en la feria que indique, debiendo en tal caso publicarse avisos durante dos días en el periódico que el tribunal señale.
