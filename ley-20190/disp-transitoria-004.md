@@ -1,0 +1,1 @@
+ARTICULO CUARTO.- Las administradoras de los fondos fiscalizados por la Superintendencia de Valores y Seguros tendrán un plazo de un año desde la publicación de la presente ley para adaptar los reglamentos internos o contratos de administración de los fondos que administran a las modificaciones introducidas en la presente ley.
