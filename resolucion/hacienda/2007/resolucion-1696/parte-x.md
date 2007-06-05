@@ -1,0 +1,2 @@
+Desígnase a la abogada doña Andrea Rosas Bernal, RUT 9.668.371-5, Profesional grado 11º EU., a contrata, dependiente de la Tesorería Regional Metropolitana, para que ejerza la función de abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 1 de junio de 2007.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías dependientes de la Tesorería Regional Metropolitana.
