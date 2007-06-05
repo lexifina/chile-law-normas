@@ -1,0 +1,1 @@
+Artículo 36.- En los juicios civiles a que se refiere esta ley, no se considerará el fuero personal de los litigantes, ni se suspenderá su tramitación por la declaración de quiebra, excepto lo prescrito en los artículos 125 y 126 de la ley Nº 18.175.
