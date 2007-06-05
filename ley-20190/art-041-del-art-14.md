@@ -1,0 +1,1 @@
+Artículo 41.- Las disposiciones de esta ley comenzarán a regir transcurridos 90 días desde la fecha en que se publique en el Diario Oficial el decreto que contiene el Reglamento a que se refiere el artículo 28.
