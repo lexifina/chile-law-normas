@@ -1,0 +1,7 @@
+POSTERGA POR PLAZO QUE INDICA PERMISOS QUE SEÑALA
+Núm. 754 Secc. 2ª.- Santiago, 24 de mayo de 2007.
+Considerando:
+Que se encuentra en elaboración el proyecto de Modificación del Plan Regulador Comunal de Santiago en el Sector denominado "Centro Histórico";
+La conveniencia de evitar una proliferación de permisos de construcción con uso residencial que destruyan el patrimonio histórico arquitectónico existente en el sector "Centro Histórico".
+Vistos: antecedentes Nº 2935/07; lo dispuesto en el artículo 117º, de la Ley General de Urbanismo y Construcciones; acuerdo Nº 206, de fecha 8 de octubre de 2003, del H. Concejo de Santiago, que autoriza a la Asesoría Urbana de Santiago, para que inicie el procedimiento de rigor que permita modificar el Plan Regulador Comunal de Santiago, en el sector 2, que, de acuerdo a plano adjunto al acuerdo, corresponde al Sector Centro Histórico; oficio Nº 24, de fecha 2 de mayo de 2007, de la Asesoría Urbana; oficio Nº 837, de 3 de mayo de 2007, de la Alcaldía de Santiago y plano adjunto Nº 164, "Postergación de Permisos de Construcción con Uso Residencial Sector Centro Histórico"; oficio Nº 26, de fecha 3 de mayo en curso, de la Asesoría Urbana; oficio Nº 1628, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; oficio Nº 41, de 24 de mayo de 2007, de la Asesoría Urbana, y en ejercicio de las atribuciones que me confiere la ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades,
+Decreto:
