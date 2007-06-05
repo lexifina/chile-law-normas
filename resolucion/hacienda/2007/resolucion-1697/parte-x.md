@@ -1,0 +1,2 @@
+Desígnase a la abogada doña María José Pantoja Ferrer, RUT. 13.673.530-6, Profesional grado 11° EU., a contrata, dependiente de la División de Cobranzas y Quiebras, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas del territorio nacional, a contar del 1 de junio de 2007.
+Establécese la subrogación recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías, dependientes de cualquier Tesorería Regional o Provincial y la designada en esta resolución.
