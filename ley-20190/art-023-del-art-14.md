@@ -1,0 +1,1 @@
+Artículo 23.- Salvo los casos contemplados en los artículos 17 y 22, las acciones que se establecen en este Título se tramitarán con arreglo al procedimiento prescrito en el Título IV, Párrafo 2°, del Libro III del Código de Procedimiento Civil.

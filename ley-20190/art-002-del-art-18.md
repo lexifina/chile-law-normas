@@ -1,0 +1,1 @@
+Artículo 2°.- La calidad de acreedor o deudor se puede tener al tiempo de celebrarse el contrato o adquirirse con posterioridad, por acuerdo entre las partes involucradas o por simple adhesión al contrato, de acuerdo con las formalidades y modalidades estipuladas en el mismo.

@@ -1,0 +1,1 @@
+Artículo 32.- Si la prenda recayere sobre créditos con flujos periódicos, el mandamiento de ejecución que se despache para el primero de los pagos se considerará suficiente para el pago de los restantes, sin necesidad de nuevo requerimiento.
