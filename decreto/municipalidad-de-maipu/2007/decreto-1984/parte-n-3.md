@@ -1,0 +1,1 @@
+3.- Publíquese en el Diario Oficial y archívense copias autorizadas en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo.
