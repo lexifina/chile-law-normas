@@ -1,0 +1,1 @@
+Artículo 71º: Las sesiones del Concejo son públicas y en consecuencia a ellas puede asistir cualquier ciudadano, salvo que los dos tercios de los Concejales presentes acordaren que la sesión sea secreta.

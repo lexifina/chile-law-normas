@@ -1,0 +1,1 @@
+Artículo 23º: La realización de los plebiscitos comunales se regulará, en lo que sea aplicable, por las normas establecidas en la Ley Nº18.700, Orgánica Constitucional sobre Votaciones Populares y Escrutinios, con excepción de lo dispuesto en el artículo 175 bis.
