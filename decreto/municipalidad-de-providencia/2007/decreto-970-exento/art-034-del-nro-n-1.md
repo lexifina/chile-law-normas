@@ -1,0 +1,1 @@
+Artículo 34º: El Concejo fijará el día, hora y lugar en el que se realizará la audiencia pública y fijará el o los temas a tratar, lo que será comunicado por el Secretario Municipal a los representantes de los requirentes y se pondrá en conocimiento de la comunidad mediante aviso colocado en la Oficina de Informaciones.
