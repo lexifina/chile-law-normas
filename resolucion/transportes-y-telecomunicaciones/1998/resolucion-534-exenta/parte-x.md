@@ -8,9 +8,12 @@ Ruta 5.
 b) Servicios de locomoción colectiva proveniente del sur
 Acceso Ruta 5 - Avda. Manso de Velasco - Avda. San Martín - Avda.
 B. O'Higgins - Montt - Maipú - Terminal.
-Salida Terminal - Merced - Maipú - Estado - Avda. B. O'Higgins -
-Avda. San Martín - Avda. Manso de Velasco - Ruta 5.
-c) Servicios de locomoción colectiva proveniente de la costa
+Salida
+Terminal - Merced - Maipú - Estado - O'Higgins -
+San José - Peña - Buen Pastor - Alameda- - Ruta 5. TRANSPORTES
+Nº 1
+c) Servicios de locomoción colectiva proveniente de
+la costa
 Acceso Ruta J60 - Balmaceda - Freire - Avda. B. O'Higgins - Avda.
 C. Henríquez - Maipú - Terminal.
 Salida Terminal - Merced - Maipú - Estado - Avda. B. O'Higgins -
