@@ -1,0 +1,2 @@
+Artículo 33º: El Secretario Municipal llevará un libro foliado de "Ingreso de solicitudes de audiencias públicas". Recibida una solicitud, el Secretario Municipal la anotará en el Libro señalado y la remitirá al Alcalde, con copia a cada uno de los Concejales, acompañada de un informe respecto del cumplimiento de los requisitos mencionados en el artículo precedente.
+La solicitud será analizada en la sesión del Concejo siguiente.

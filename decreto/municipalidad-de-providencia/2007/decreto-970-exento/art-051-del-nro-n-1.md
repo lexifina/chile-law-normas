@@ -1,0 +1,1 @@
+Artículo 51º: Las Uniones Comunales de organizaciones comunitarias tanto territoriales como funcionales, podrán ejercer ante la autoridad municipal las instancias de participación señaladas en los artículos 48 y 50 precedentes, cuando ellas involucren a dos o más organizaciones y cuenten con la representación expresa dada por el Directorio de cada una de ellas.

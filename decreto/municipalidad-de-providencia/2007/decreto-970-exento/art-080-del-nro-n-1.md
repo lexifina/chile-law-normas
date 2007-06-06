@@ -1,0 +1,1 @@
+Artículo 80º: El Presidente de cada Junta de Vecinos deberá comunicar a la Municipalidad, en el mes de marzo de cada año, la nómina de las personas designadas "Vecinos Vigilantes", debiendo informar oportunamente cualquier cambio que se produzca en ella.

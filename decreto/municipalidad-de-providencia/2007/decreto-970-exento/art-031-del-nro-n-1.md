@@ -1,0 +1,1 @@
+Artículo 31º: Las audiencias públicas son el medio por el cual el Alcalde y el Concejo conocerán directamente de la comunidad local de las materias que estimen de interés comunal, como asimismo las que no menos de cien ciudadanos de la Comuna les plantee.

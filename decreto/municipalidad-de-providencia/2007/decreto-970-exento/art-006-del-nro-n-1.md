@@ -1,0 +1,1 @@
+Artículo 6º: Se entenderá por plebiscito comunal la consulta que la Municipalidad realice a la ciudadanía local para que ésta manifieste su opinión en relación a materias determinadas de interés comunal que se indican en el artículo siguiente.
