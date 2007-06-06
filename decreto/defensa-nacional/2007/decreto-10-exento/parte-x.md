@@ -1,7 +1,6 @@
 1. Fíjase para regir en el Primer Semestre del año 2007 las Tasas de Derechos a las solicitudes y diligencias relacionadas con la Ley N° 17.798, sobre Control de Armas y Elementos Similares, de acuerdo al siguiente detalle:
 ITEM SOLICITUD TASA
-I. SOLICITUD Y DILIGENCIAS RELACIONADAS CON
-ARMAS Y MUNICIONES.
+I. SOLICITUD Y DILIGENCIAS RELACIONADAS CON ARMAS Y MUNICIONES.
 Inscripciones:
 01* Solicitud para construir, legalizar,
 ampliar, modificar, inscribir o renovar
@@ -299,7 +298,7 @@ Adquisiciones:
 (usuarios inscritos efectuar conversión
 a dinamita al 60% si corresponde):
 a) Hasta 70 kgs. de dinamita al 60% o
-su equivalente en otros explosivos $ 15.100.-
+su equivalente en otros explosivos $ 5.500.-
 b) Sobre 70 kgs. y hasta 1.000 kgs. de
 dinamita al 60% o su equivalente en
 otros explosivos $ 22.410.-
@@ -326,8 +325,7 @@ artificiales (sólo espectáculos
 pirotécnicos a comerciantes inscritos) $ 32.200.-
 36 Solicitud para realizar un espectáculo
 pirotécnico $ 32.200.-
-III. SOLICITUDES Y DILIGENCIAS RELACIONADAS
-CON COMERCIO, NACIONAL Y EXTERIOR.
+III. SOLICITUDES Y DILIGENCIAS RELACIONADAS CON COMERCIO, NACIONAL Y EXTERIOR.
 A. IMPORTACIONES DEFINITIVAS
 37 Solicitud para importar todo tipo de
 elementos sometidos a control (incluye
@@ -353,8 +351,7 @@ f) Otros elementos sometidos a control
 de recarga, bastones eléctricos,
 etc.)
 B. INTERNACIONES DEFINITIVAS
-1. ARMAS DE FUEGO, REPUESTOS, ACCESORIOS,
-COMPONENTES Y MAQUINAS AFINES
+1. ARMAS DE FUEGO, REPUESTOS, ACCESORIOS, COMPONENTES Y MAQUINAS AFINES
 38 Solicitud para internar un arma de fuego
 (incluye hasta 2 cargadores por arma) $ 25.490.-
 39 Solicitud para internar un arma de fuego
@@ -440,9 +437,7 @@ retardo $ 23.250.-
 56 Solicitud para internar cada 10.000 mts.
 de cordón detonante, mecha para minas o
 cordón de ignición y otros similares. $ 23.250.-
-4. PRODUCTOS QUIMICOS SUSCEPTIBLES DE
-SER EMPLEADOS EN LA ELABORACIÓN DE
-EXPLOSIVOS
+4. PRODUCTOS QUIMICOS SUSCEPTIBLES DE SER EMPLEADOS EN LA ELABORACIÓN DE EXPLOSIVOS
 57 Solicitud de internar cada 15 toneladas
 de productos químicos y cada 20 uu. de
 gases irritantes $ 32.200.-
@@ -453,8 +448,7 @@ conforme al valor total en la factura
 cada US$ 100 o su equivalencia en otras
 monedas (sólo para espectáculos
 pirotécnicos) $ 3.340.-
-6. MATERIAL BELICO (PARA INSTITUCIONES
-ARMADAS)
+6. MATERIAL BELICO (PARA INSTITUCIONES ARMADAS)
 59 Solicitud para internar cada un elemento
 mayor, vehículos, armas pesadas, naves
 o aeronaves $ 32.200.-
@@ -462,8 +456,7 @@ o aeronaves $ 32.200.-
 livianas o cada 100 repuestos y/o
 accesorios de uso bélico $ 32.200.-
 C. EXPORTACIONES DEFINITIVAS
-61 Solicitud para exportar los siguientes
-elementos (exportadores inscritos):
+61 Solicitud para exportar los siguientes elementos (exportadores inscritos):
 a) Vehículos, carros, tanques, naves,
 aeronaves, por cada uno $ 32.200.-
 b) Armamento Mayor, por cada pieza $ 32.200.-
@@ -482,13 +475,11 @@ Munición enajenada por las FF.AA.,
 Carabineros, Investigaciones o
 Gendarmería, cada 500 bombas o
 300.000 cartuchos $ 32.200.-
-62 Solicitud para exportar, por cada uno de
-los siguientes elementos:
+62 Solicitud para exportar, por cada uno de los siguientes elementos:
 Bombas, misiles, torpedos u objetos
 explosivos de peso superior a 100
 kgs. o 200 lbs. (completas o desarmadas) $ 32.200.-
-63 Solicitud de particulares para exportar
-lo siguiente:
+63 Solicitud de particulares para exportar lo siguiente:
 a) Por arma de fuego inscrita $ 16.640.-
 b) Por cada arma de fuego no inscrita
 (compra directa en Fábrica o
@@ -503,10 +494,8 @@ elementos de salvataje del tipo
 marítimo, terrestre y aéreo, fuegos
 artificiales y otros productos sometidos
 a control (total por rubro) $ 32.200.-
-IV. OTRAS SOLICITUDES Y DILIGENCIAS
-RELACIONADAS CON LA LEY N° 17.798
-A. GUIA DE LIBRE TRANSITO Y
-TRANSPORTE DE ARMAS
+IV. OTRAS SOLICITUDES Y DILIGENCIAS RELACIONADAS CON LA LEY N° 17.798
+A. GUIA DE LIBRE TRANSITO Y TRANSPORTE DE ARMAS
 65 Solicitud de Guía de Libre Tránsito
 (empresas, personas jurídicas,
 comerciantes y clubes deportivos) para
@@ -527,8 +516,7 @@ voluntaria de armamento $ 0.-
 armas para deportistas o cazadores,
 sólo para uso en tales fines, por el
 período de 2 años, renovable por arma $ 16.640.-
-B. ACTUALIZACIONES DE DATOS, PERMISO
-Y SOLICITUDES ESPECIALES
+B. ACTUALIZACIONES DE DATOS, PERMISO Y SOLICITUDES ESPECIALES
 69 Solicitudes de:
 a) Solicitud para actualizar datos de
 resoluciones de inscripciones en el
