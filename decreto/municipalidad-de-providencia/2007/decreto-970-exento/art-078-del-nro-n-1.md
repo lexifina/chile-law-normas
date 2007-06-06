@@ -1,0 +1,1 @@
+Artículo 78º: En cada operativo de "Providencia en Acción", además de las direcciones municipales se podrá invitar a participar a organismos e instituciones externas de atención social, como: INP, Corporación de Asistencia Judicial, SERVIU, Registro Civil, entre otros.

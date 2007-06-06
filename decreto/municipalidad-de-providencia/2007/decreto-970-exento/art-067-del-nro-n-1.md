@@ -1,0 +1,1 @@
+Artículo 67º: El Fondo de Desarrollo Vecinal tiene por objeto brindar apoyo financiero a proyectos específicos de desarrollo comunitario presentados por las Juntas de Vecinos a la Municipalidad, de acuerdo a lo dispuesto en el Art. 45 de la Ley Nº 19.418 de Juntas de Vecinos y Organizaciones Comunitarias.

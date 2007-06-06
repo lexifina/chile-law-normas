@@ -1,0 +1,1 @@
+Artículo 82º: Los plazos de días establecidos en esta Ordenanza serán de días hábiles, salvo aquellos establecidos en los artículos 40 y 41 que serán de días corridos en conformidad a lo dispuesto por el artículo 143 de la Ley 18.695.

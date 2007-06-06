@@ -1,0 +1,1 @@
+Artículo 8º: El Alcalde, con el acuerdo del Concejo, o por requerimiento de los dos tercios (2/3) de éste, o por solicitud de los ciudadanos que se precisan en el artículo 10, someterá a plebiscito comunal las materias de administración local que se indiquen en la respectiva convocatoria.

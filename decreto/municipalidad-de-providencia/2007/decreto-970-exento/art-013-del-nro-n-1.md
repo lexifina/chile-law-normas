@@ -1,0 +1,1 @@
+Artículo 13º: El decreto alcaldicio que convoque a plebiscito comunal se publicará dentro de los quince días siguientes a su dictación en el Diario Oficial y en un periódico de los de mayor circulación comunal. Asimismo, se difundirá mediante avisos fijados en la sede del Municipio y en otros lugares públicos.
