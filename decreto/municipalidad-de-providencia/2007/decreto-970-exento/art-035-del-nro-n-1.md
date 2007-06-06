@@ -1,0 +1,2 @@
+Artículo 35º: Las audiencias públicas serán presididas por el Alcalde o por quien lo subrogue. El quórum necesario para declararla constituida será el de la mayoría absoluta de los Concejales; su protocolo, disciplina y orden será el mismo que el de las sesiones del Concejo.
+El Secretario Municipal participará como ministro de fe y actuará de secretario de la audiencia, levantando acta resumida de lo tratado en ella.

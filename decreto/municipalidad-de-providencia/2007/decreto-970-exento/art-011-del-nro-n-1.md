@@ -1,0 +1,1 @@
+Artículo 11º: Dentro del décimo día de adoptado el acuerdo del Concejo o de recepcionado oficialmente el requerimiento del Concejo o de los ciudadanos en los términos señalados en el artículo anterior, el Alcalde dictará un decreto alcaldicio para convocar a plebiscito comunal.
