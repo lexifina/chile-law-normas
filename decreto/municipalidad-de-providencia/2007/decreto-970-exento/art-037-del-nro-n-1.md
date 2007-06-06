@@ -1,0 +1,1 @@
+Artículo 37º: La resolución recaída sobre las inquietudes, problemas o necesidades planteadas en la audiencia, será comunicada por escrito a los representantes de los requirentes dentro de los treinta días siguientes a la realización de la audiencia.

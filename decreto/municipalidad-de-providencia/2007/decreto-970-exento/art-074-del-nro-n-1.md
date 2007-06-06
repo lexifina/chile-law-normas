@@ -1,0 +1,1 @@
+Artículo 74º: "Providencia en Acción" es un programa que la Municipalidad realizará en las unidades vecinales de la Comuna, con el objeto de acercar los servicios municipales a los vecinos y éstos a la Municipalidad.

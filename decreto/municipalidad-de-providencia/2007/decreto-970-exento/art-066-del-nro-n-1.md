@@ -1,0 +1,2 @@
+Artículo 66º: Aprobada la subvención por el Concejo Municipal, la Municipalidad y la entidad beneficiaria celebrarán un convenio en que se establecerán las obligaciones de ambas partes, a menos que en la solicitud de subvención se especifiquen claramente y el Municipio la otorgue en esas condiciones.
+La institución beneficiaria deberá rendir cuenta de la subvención otorgada de conformidad a lo establecido en la Ordenanza sobre Subvenciones Municipales.
