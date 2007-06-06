@@ -1,0 +1,2 @@
+Artículo 59º: La Municipalidad comunicará a la comunidad el hecho de haberse dictado una Ordenanza Municipal y sus modificaciones, mediante la publicación de un aviso en el diario de mayor circulación local y publicará su texto íntegro en el Diario Oficial, todo ello de conformidad con las disposiciones legales vigentes y la Ordenanza sobre Notificaciones y Publicaciones de Resoluciones Municipales.
+Los decretos alcaldicios que dispongan modificaciones en el sentido de tránsito en las vías públicas se publicarán por tres días en un diario de mayor circulación en la Comuna.

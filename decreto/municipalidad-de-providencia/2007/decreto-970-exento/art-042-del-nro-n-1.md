@@ -1,0 +1,2 @@
+Artículo 42º: Si la presentación se refiere a alguna materia que el Municipio considerará en su planificación y gestión futura, ello será informado al requirente.
+Si se refiere a un tema que involucre políticas estratégicas municipales o impacto social, las directrices las entregará el Alcalde y Jefe de Gabinete, quienes se asesorarán, cuando corresponda, por el Director Jurídico y/o por el Director de la unidad respectiva.

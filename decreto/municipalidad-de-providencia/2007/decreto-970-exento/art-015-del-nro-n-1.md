@@ -1,0 +1,1 @@
+Artículo 15º: Los resultados del plebiscito comunal serán obligatorios para la autoridad municipal siempre y cuando vote más del 50% de los ciudadanos inscritos en los Registros Electorales de la Comuna.

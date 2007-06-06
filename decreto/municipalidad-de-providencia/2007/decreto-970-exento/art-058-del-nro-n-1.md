@@ -1,0 +1,1 @@
+Artículo 58º: La Municipalidad informará a la comunidad en forma oportuna y clara de los proyectos, programas, actividades u otros temas de interés vecinal, a través de la Oficina de Informaciones u otros medios que estime apropiados.
