@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra d) de los Vistos, otorgada a la empresa VTR Net S.A., RUT Nº 96.792.320-6, en el sentido que su nuevo titular es la empresa VTR Globalcom S.A., RUT Nº 78.452.650-K, ambas con domicilio en Reyes Lavalle Nº 3340, piso 10, comuna de Las Condes, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
