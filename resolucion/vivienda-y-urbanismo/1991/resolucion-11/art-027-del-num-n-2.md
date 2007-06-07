@@ -1,1 +1,0 @@
-ARTICULO 27. Las líneas oficiales se determinarán simétricamente hacia ambos costados de la vía a partir del eje central de la calzada existente. Para situaciones diferentes en que sea imposible lograr esta simetría, las líneas de cierro serán determinadas por la Dirección de Obras Municipales.
