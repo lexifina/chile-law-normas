@@ -1,0 +1,1 @@
+Cuarto: Téngase presente, que la administración de los Centros Cerrados de Privación de Libertad, de Internación en Régimen Semicerrado y de Internación Provisoria, creados precedentemente en virtud del presente decreto supremo, se regirá según lo previsto en el artículo 43 de la ley 20.084 que ha sido modificada por la ley Nº 20.191.
