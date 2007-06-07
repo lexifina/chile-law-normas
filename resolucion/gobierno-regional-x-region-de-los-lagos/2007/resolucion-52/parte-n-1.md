@@ -1,0 +1,1 @@
+1.- Apruébase la actualización al Plan Regulador Comunal de Castro, comuna de Castro, Provincia de Chiloé, en conformidad a lo indicado en la memoria explicativa, la ordenanza local, el estudio de factibilidad de agua potable y alcantarillado y el plano PRC-CAS-01-2005, a escala 1:7.500, confeccionado por la I. Municipalidad de Castro.

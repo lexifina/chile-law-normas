@@ -1,0 +1,2 @@
+Artículo 18.- Sitios de Interés Arqueológico. Los proyectos de edificación, que se construyan en sitios declarados de Interés Arqueológico por parte del Consejo de Monumentos Nacionales, requerirán de una autorización emitida por dicho Consejo antes de ejecutarse.
+La declaratoria de un Sitio de Interés Arqueológico deberá estar basada en un Estudio Arqueológico que defina los deslindes de cada Sitio, los cuales se entenderán incorporados al presente Plan Regulador.
