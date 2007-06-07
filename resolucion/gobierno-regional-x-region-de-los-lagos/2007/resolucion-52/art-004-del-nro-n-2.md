@@ -1,0 +1,1 @@
+4.- DÉjese sin efecto la resolución Nº 11 de fecha 7 de junio de 1991, de la Seremi del Minvu, que aprueba el Plan Regulador Comunal de Castro, publicado en el D.O. del 12 de agosto de 1991, una vez que finalice la tramitación de este nuevo PRC.

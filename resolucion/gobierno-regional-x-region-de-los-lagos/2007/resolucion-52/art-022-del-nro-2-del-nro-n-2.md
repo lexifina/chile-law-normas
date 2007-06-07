@@ -1,0 +1,2 @@
+Artículo 22.- Las avenidas, calles, pasajes y en general, todas las vías públicas del Plan Regulador son las actualmente existentes, manteniendo sus anchos entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan ensanches o aperturas de nuevas vías.
+El ancho entre líneas oficiales de aquellas avenidas, calles y pasajes, que no se encuentren descritas en el Artículo 24 de la presente Ordenanza Local, se determinarán de acuerdo a los respectivos planos de loteo y subdivisión.

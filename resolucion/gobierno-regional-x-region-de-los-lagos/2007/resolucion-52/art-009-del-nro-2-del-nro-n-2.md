@@ -1,0 +1,2 @@
+Artículo 9.-
+Los establecimientos destinados a Discotecas, Pubs y los destinados a Juegos electrónicos deberán someterse a las exigencias establecidas en las Normas Oficiales sobre condiciones acústicas de los locales, y en particular, a lo establecido en el D.S. Nº 286 del Ministerio de Salud, de 14 de diciembre de 1984 y sus modificaciones posteriores, que aprueba el Reglamento sobre niveles máximos permisibles de ruidos molestos generados por fuentes fijas.
