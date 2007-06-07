@@ -1,0 +1,2 @@
+Artículo 23. Establécese la obligatoriedad de techos acusados en las edificaciones nuevas dentro de las zonas ZU-1, ZU-2. Se entenderá por techo acusado, a la cubierta a la vista con pendientes no menores de 30 grados ni mayores a 75 grados.
+Queda establecido que el interior de estos techos podrá albergar espacios habitables (Mansardas), permitiéndose fenestraciones en las cubiertas, ya sean éstas ventanas, lucernas, claraboyas o similares.
