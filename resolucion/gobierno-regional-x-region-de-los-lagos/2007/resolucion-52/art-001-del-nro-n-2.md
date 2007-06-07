@@ -1,0 +1,1 @@
+1.- Apruébase Nuevo Plan Regulador Comunal de Castro, que contiene los siguientes documentos: memoria explicativa, ordenanza local, estudio de factibilidad de agua potable y alcantarillado, y plano en escala 1:7.500.

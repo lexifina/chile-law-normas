@@ -1,0 +1,15 @@
+Artículo 17.- Conos de Aproximación de aeronaves.
+Todos los proyectos de edificación ubicados en las Areas de aproximación de aeronaves al aeródromo Gamboa denominadas: "a", "b", "c", "d", "e" y "f" descritas a continuación, deberán cumplir obligatoriamente con las normas y alturas que se indican para cada una de ellas:
+Area "a" Terrenos comprendidos bajo la superficie de las trayectorias de aproximación-despegue, se ubica en los primeros 500 m., medidos desde los extremos frontales de la franja de la pista, la cual dista a su vez, 30 m. del término de pista del Aeródromo.
+Esta área constituye una zona de alto riesgo de accidentes de aviación, y la restricción de altura quedará determinada por la superficie de rasante aplicada a partir de los extremos frontales de la franja de pista, con una pendiente del 5%.
+Por constituir una área de alto de riesgo no se permiten edificaciones residenciales ni equipamientos que impliquen la presencia permanente de personas; sólo podrán existir instalaciones industriales inofensivas y áreas verdes, todos los cuales deberán ser compatibles con lo establecido en el presente Plan Regulador.
+Area "b" Terrenos comprendidos bajo la superficie de las trayectorias de aproximación-despegue, cuya longitud es de 800 m. medidos a continuación del término del área "a" de alto riesgo.
+Esta área constituye una zona de mediano riesgo, y la restricción de altura quedará determinada por la superficie de la rasante aplicada a partir de los extremos frontales de la franja de Pista, con una pendiente del 5%, hasta alcanzar y mantener 45 m. de altura con respecto al umbral de la Pista.
+Area "c" Terreno comprendido bajo la superficie de las trayectorias de aproximación-despegue. Se ubica a continuación del área "b" hasta alcanzar el área "e". La restricción de altura del área "c" será 45 m. respecto a la cota del umbral de Pista.
+Area "d" Terrenos comprendidos bajo la superficie horizontal interna, definida por el círculo de 2000 m. de radio, cuyo centro corresponderá al centro geométrico de la pista.
+La restricción de altura para el área "d" será uniforme, de 45 m. medidos desde el nivel medio de la Pista.
+Area "e" Terrenos comprendidos bajo la superficie cónica del aeródromo, en una franja concéntrica al área "d". Tiene 700 m. de ancho, medidos hacia el exterior y a continuación de ésta.
+La restricción de altura para el área "e", quedará determinada por la superficie de rasante, con una pendiente de un 5% aplicada a partir del borde exterior del área "d", y una altura de 45 m. medidos desde el nivel medio de la Pista.
+Area "f" Terrenos comprendidos bajo la superficie de transición, en una franja de 225 m. de ancho, medidos a partir de cada costado de la franja de la Pista.
+La restricción de altura para el área "f" quedará determinada por la superficie de rasante, aplicada a partir de los bordes laterales de la franja de Pista, con una pendiente de 20% hacia el exterior de la franja, hasta alcanzar una altura de 45 m. medidos con referencia al nivel de la Pista.
+Nota: Las áreas descritas y sus indicaciones quedarán sin efecto al momento que dicho aeródromo sea trasladado de lugar.
