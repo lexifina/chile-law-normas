@@ -1,0 +1,1 @@
+Artículo primero: Incorpóranse, al Sistema de Alta Dirección Pública, conforme a lo establecido en la ley 19.882, el Instituto de Salud Pública, el Hospital Padre Alberto Hurtado, el Centro de Referencia de Salud Peñalolén Cordillera Oriente y el Centro de Referencia de Salud de Maipú, todos servicios públicos del Sector Salud.
