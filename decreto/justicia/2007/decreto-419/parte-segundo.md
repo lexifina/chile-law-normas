@@ -1,0 +1,1 @@
+Segundo: Téngase presente, que la administración de los Centros de Internación en Régimen Semicerrado, creados precedentemente en virtud del presente Decreto Supremo, se regirá según lo previsto en el artículo 43 de la Ley 20.084, que ha sido modificado por la Ley N° 20.191, de 2007.
