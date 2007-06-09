@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de la Carne", y que podrá actuar bajo la sigla "CORPCARNE", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de noviembre de 2006 y 21 de marzo de 2007, otorgadas ante los Notarios Públicos de Osorno, don Fernando Muñoz Bertin, la primera y de Santiago, doña Antonieta Mendoza Escalas, la última.
