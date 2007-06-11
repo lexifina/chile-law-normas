@@ -1,0 +1,1 @@
+Artículo 18°. El Contratista y los Subcontratistas del Contratista, gozarán de los derechos y estarán sujetos a las obligaciones contempladas en el decreto ley N° 1.089, de 1975 y sus modificaciones posteriores.
