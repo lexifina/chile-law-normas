@@ -1,0 +1,1 @@
+Artículo 2°. Un 50% de los derechos del Contrato del Bloque Coirón corresponderán a la Empresa Nacional del Petróleo (ENAP), el otro 50% corresponderá a la empresa o Consorcio que resulten favorecidas en el llamado a licitación por este Bloque. ENAP y la empresa o Consorcio favorecidas constituirán el Contratista del Bloque Coirón.
