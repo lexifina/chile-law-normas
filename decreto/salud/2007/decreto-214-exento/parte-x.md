@@ -1,0 +1,4 @@
+1º.- Modifícanse los siguientes decretos supremos del Ministerio de Salud, que establecen la sede y territorio de los Servicios de Salud que se señalan, en la forma que a continuación se indica:
+a).- El decreto supremo Nº 415, de 20 de diciembre de 1984, modificado por el decreto Nº 85, de 20 de marzo de 1985, que establece sede y territorio del Servicio de Salud Valparaíso - San Antonio, excluyendo del territorio de su competencia la provincia de Isla de Pascua.
+b).- El artículo 4º del decreto supremo Nº 2, de 3 de enero de 1985, que establece sede y territorio del Servicio de Salud Metropolitano Oriente, de la Región Metropolitana de Santiago, incluyendo en su territorio de competencia la provincia de Isla de Pascua.
+2º.- El presente decreto entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
