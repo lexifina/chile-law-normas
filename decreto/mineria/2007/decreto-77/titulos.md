@@ -1,0 +1,1 @@
+Artículo único: Apruébanse los requisitos, términos y condiciones que deberá cumplir el contrato especial de operación para la exploración y explotación de yacimientos de hidrocarburos, en adelante "el Contrato", que el Estado de Chile suscriba con el Contratista, en el Bloque Bahía Inútil, ubicado en la XII Región de Magallanes y Antártica Chilena, cuyo tenor es el siguiente:
