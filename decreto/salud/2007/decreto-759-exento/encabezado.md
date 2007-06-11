@@ -1,0 +1,4 @@
+DECLARA FUENTE CURATIVA EL AGUA DE LAS VERTIENTES LONTUECITO Nos 1 Y 2, VII REGION
+Núm. 759 exento.- Santiago, 30 de mayo de 2007.- Visto: lo solicitado por el Seremi de Salud de la VII Región en su oficio Ord. Nº814/06; lo informado por la División de Políticas Públicas Saludables y Promoción en su memorando Nº B496, de 14 de mayo de 2007; lo dictaminado por la Contraloría General de la República en su oficio Nº 49715, de 27 de diciembre de 1999; lo dispuesto en los artículos 1º, 2º y 4º del decreto con fuerza de ley Nº237, de 15 de mayo de 1931, del Ministerio de Justicia; en el Título I del Reglamento sobre Aguas Minerales; decreto supremo Nº 106, de 1997, del Ministerio de Salud, y en los artículos 1º, 4º y 7º del DFL Nº1/05, del Ministerio de Salud, que fijó el texto refundido, entre otros, del decreto ley Nº2.763, de 1979; y
+Teniendo presente: Las facultades que me confiere el artículo 35 de la Constitución Política del Estado, dicto el siguiente,
+Decreto:
