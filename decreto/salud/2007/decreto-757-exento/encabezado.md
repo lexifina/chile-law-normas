@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPUBLICA DE CHILE LAS DE PROTECCION ACUSTICA QUE INDICA
+Núm. 757 exento.- Santiago, 30 de mayo de 2007.- Visto: lo solicitado por el Instituto Nacional de Normalización en sus oficios de 22 y 28 de marzo de 2007, Ref. 3030-0069-07 y 3000-131-07, respectivamente; lo establecido en los artículos 1º, 4º y 7º del decreto con fuerza de ley Nº 1 de 2005 del Ministerio de Salud que fijó el texto refundido, entre otros, del decreto ley Nº 2.763 de 1979; el decreto Nº 72 de 2004, del Ministerio de Salud; y teniendo presente lo dispuesto en el artículo 35 de la Constitución Política de la República,
+Decreto:
