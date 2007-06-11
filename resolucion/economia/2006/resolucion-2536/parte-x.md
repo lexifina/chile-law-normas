@@ -38,6 +38,8 @@ Iridovirosis de la Dorada Japonesa Iridovirus de la
 Dorada Japonesa
 LISTA 2 DE PECES
 Enfermedad Agente Causal
+Caligidosis Caligus
+rogercresseyi
 Necrosis Pancreática Virus de la Necrosis
 Infecciosa Pancreática
 Infecciosa
