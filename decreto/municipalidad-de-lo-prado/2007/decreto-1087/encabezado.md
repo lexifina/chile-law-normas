@@ -1,0 +1,4 @@
+APRUEBA BASES Y LLAMA A PROPUESTA PUBLICA "SERVICIO DE ARRIENDO DE VEHICULOS PARA LA MUNICIPALIDAD DE LO PRADO"
+Lo Prado, 6 de junio de 2007.- La Alcaldía decretó hoy:
+Núm. 1.087.- Vistos: Las Bases Administrativas Especiales y Especificaciones Técnicas para la Propuesta Pública "Servicio de Arriendo de Vehículos para la Municipalidad de Lo Prado"; el memorándum N° 93 del Director de Secplac de fecha 1 de junio de 2007, mediante el cual remite las bases de la licitación del proyecto ya señalado; el memorándum N°220 de la Dirección de Asesoría Jurídica de fecha 5 de junio de 2007, mediante el cual informa que las bases de que se trata se ajustan a derecho; el visto bueno anotado por el Alcalde al margen de este último documento, y Teniendo presente: Las facultades que me confiere la ley N° 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
