@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Belisario Velasco Baraona, Ministro del Interior.- Albert Van Klaveren Stork, Ministro de Relaciones Exteriores Subrogante.- Vivianne Blanlot Soza, Ministra de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Felipe Harboe Bascuñán, Subsecretario del Interior.
