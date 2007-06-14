@@ -1,0 +1,1 @@
+Artículo 6º transitorio. El certificado que debe ser remitido en noviembre de 2007 comprenderá los resultados de la auditoría realizada respecto del período que esté comprendido en los informes trimestrales de calidad de servicio que se hayan rendido hasta esa fecha.
