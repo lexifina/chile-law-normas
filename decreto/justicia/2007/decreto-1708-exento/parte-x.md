@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Víctimas de la Delincuencia", que podrá usar también el nombre de "O.N.G. Víctimas de la Delincuencia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 338, con fecha 12 de marzo de 2007, en la Notaría Pública de Santiago, de don Alberto Mozó Aguilar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
