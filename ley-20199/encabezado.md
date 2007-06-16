@@ -1,0 +1,4 @@
+LEY NUM. 20.199
+MODIFICA LA LEY N° 19.665, CON EL FIN DE POSPONER LA FECHA DE NOMBRAMIENTO DE LOS JUECES DE GARANTIA Y DE TRIBUNAL ORAL EN LO PENAL, EN LA REGION METROPOLITANA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
