@@ -1,10 +1,10 @@
 1º Prohíbese la circulación de todo tipo de vehículos motorizados en las vías y por los períodos que indican en el siguiente cuadro:
 Vía Tramo Período
 Av. Santa Rosa Victoria -
-Copiapó (Santiago) 23 de enero al 25
-de mayo de 2007.
+Copiapó (Santiago) 23 de enero al 28
+de julio de 2007.
 San Francisco Eleuterio Ramírez -
-Ñuble (Santiago) 23 de enero al 2
-de septiembre de
+Ñuble (Santiago) 23 de enero al 29
+de octubre de
 2007.
 2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
