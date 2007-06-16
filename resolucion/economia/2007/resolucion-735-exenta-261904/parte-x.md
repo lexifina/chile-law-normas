@@ -1,0 +1,3 @@
+1º Autorízase a la empresa Centro de Estudios, Medición y Certificación de Calidad, CESMEC Ltda., RUT 81.185.000-4, con domicilio en Avda. Marathón Nº 2595, comuna de Macul, representada por el Sr. Eugenio Ossa Soffia, como Organismo de Certificación para otorgar los certificados de aprobación de seguridad de los productos eléctricos y de combustibles individualizados en el Considerando 1º, bajo el código Nº 01 para productos eléctricos y Nº 01 para productos de combustibles.
+2º La presente resolución será válida mientras el Organismo de Certificación cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+3º La presente resolución entrará en vigencia una vez que ésta haya sido publicada en el Diario Oficial por cuenta del interesado.
