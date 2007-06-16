@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 234, citada en el Visto, en el sentido de reemplazar en el cuadro inserto en el numeral 1.- del Resuelvo, las fechas "25 de mayo de 2007" y "2 de septiembre de 2007", por: "28 de julio de 2007" y "29 de octubre de 2007", respectivamente.
