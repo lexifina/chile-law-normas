@@ -7,8 +7,7 @@ a) Asociación de Armadores Cerqueros de Valdivia ACERVAL A.G., Registro de Asoc
 b) Sindicato de Pescadores y Armadores Artesanales Cerqueros de Valdivia, Registro Sindical Unico 10.02.0381: 2.209 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 1.988 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 221 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
-c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409:
-5.244 toneladas anuales, las que se fraccionarán de la siguiente manera:
+c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409: 5.244 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 4.720 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 524 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
 d) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 267 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -22,8 +21,7 @@ a) Asociación de Armadores Cerqueros de Valdivia ACERVAL A.G., Registro de Asoc
 b) Sindicato de Pescadores y Armadores Artesanales Cerqueros de Valdivia, Registro Sindical Unico 10.02.0381: 3.974 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 3.577 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 397 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
-c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409:
-10.849 toneladas anuales, las que se fraccionarán de la siguiente manera:
+c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409: 10.849 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 9.764 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 1.085 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
 d) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 582 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -41,8 +39,7 @@ b) Sindicato de Pescadores y Armadores Artesanales Cerqueros de Valdivia, Regist
 - 3 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2007;
 - 3 toneladas a ser capturadas en el período comprendido entre el 1° de julio y el 30 de septiembre de 2007; y
 - 11 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2007.
-c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409:
-1.624 toneladas anuales, las que se fraccionarán de la siguiente manera:
+c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409: 1.624 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 650 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2007;
 - 162 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2007;
 - 162 toneladas a ser capturadas en el período comprendido entre el 1° de julio y el 30 de septiembre de 2007; y
