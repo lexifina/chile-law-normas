@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Pablo Rodríguez Olivares, Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana. Secretaría Regional Ministerial V Región Valparaíso
