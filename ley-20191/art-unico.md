@@ -12,10 +12,15 @@ h) Amonestación.
 Penas accesorias:
 a) Prohibición de conducción de vehículos motorizados, y
 b) Comiso de los objetos, documentos e instrumentos de los delitos según lo dispuesto en el Código Penal, el Código Procesal Penal y las leyes complementarias.".
+2) Modifícase el artículo 19, en la siguiente forma:
+a) Introdúcese el siguiente inciso primero, pasando el actual a ser inciso segundo:
+"Artículo 19.- En el caso del numeral 1 del artículo 23, el tribunal sólo podrá imponer complementariamente la sanción de internación en régimen semicerrado, después del segundo año del tiempo de la condena.", y
+b) En el actual inciso primero, que pasa a ser segundo, agrégase, entre las palabras "los" y "casos", la expresión "demás".
 3) Sustitúyense los artículos 21, 22 y 23, por los siguientes:
 "Artículo 21.- Reglas de determinación de la extensión de las penas. Para establecer la duración de la sanción que deba imponerse con arreglo a la presente ley, el tribunal deberá aplicar, a partir de la pena inferior en un grado al mínimo de los señalados por la ley para el ilícito correspondiente, las reglas previstas en el Párrafo 4 del Título III del Libro I del Código Penal, con excepción de lo dispuesto en el artículo 69 de dicho Código.
 Artículo 22.- Aplicación de los límites máximos de las penas privativas de libertad. Si la sanción calculada en la forma dispuesta en el artículo precedente supera los límites máximos dispuestos en el artículo 18, su extensión definitiva deberá ajustarse a dichos límites.
 Artículo 23.- Reglas de determinación de la naturaleza de la pena. La determinación de la naturaleza de la pena que deba imponerse a los adolescentes con arreglo a la presente ley, se regirá por las reglas siguientes:
+1. Si la extensión de la pena supera los cinco años de privación de libertad, el tribunal deberá aplicar la pena de internación en régimen cerrado con programa de reinserción social.
 2. Si la pena va de tres años y un día a cinco años de privación de libertad o si se trata de una pena restrictiva de libertad superior a tres años, el tribunal podrá imponer las penas de internación en régimen cerrado con programa de reinserción social, internación en régimen semicerrado con programa de reinserción social o libertad asistida especial.
 3. Si la pena privativa o restrictiva de libertad se extiende entre quinientos cuarenta y un días y tres años, el tribunal podrá imponer las penas de internación en régimen semicerrado con programa de reinserción social, libertad asistida en cualquiera de sus formas y prestación de servicios en beneficio de la comunidad.
 4. Si la pena privativa o restrictiva de libertad se ubica entre sesenta y uno y quinientos cuarenta días, el tribunal podrá imponer las penas de internación en régimen semicerrado con programa de reinserción social, libertad asistida en cualquiera de sus formas, prestación de servicios en beneficio de la comunidad o reparación del daño causado.
