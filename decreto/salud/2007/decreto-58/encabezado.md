@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 977, DE 1996
+Núm. 58.- Santiago, 27 de febrero de 2007.- Visto: Estos antecedentes, lo dispuesto en los artículos 2º, 9º, letra c) y 109 y en Título III del Libro Cuarto del Código Sanitario aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en el artículo Nº 4º Nº 2 y 7º, del Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº2.763, de 1979, y en la resolución Nº 520, de 1996, de la Contraloría General de la República. Considerando: La necesidad de introducir precisiones al texto del decreto supremo Nº 977 de 1996, del Ministerio de Salud, que faciliten la implementación del etiquetado nutricional obligatorio, y
+Teniendo presente: Las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República,
+Decreto:
