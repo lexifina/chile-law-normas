@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar de esta fecha, la resolución exenta Nº 3.362 de 16 de octubre de 2006, que delega facultades en el Jefe del Departamento Programas Sociales de Capacitación o en quien lo subrogue, las que a futuro sólo podrán ser ejercidas por este Director Nacional.
