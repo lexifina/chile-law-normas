@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar del 2 de abril de 2007, por el período legal de tres años, al arquitecto don Fernando Riquelme Sepúlveda, como representante de la Facultad de Arquitectura y Urbanismo de la Universidad de Chile ante el Consejo de Monumentos Nacionales.
