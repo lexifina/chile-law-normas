@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 1.628 EXENTO, DE 2006, EN LA FORMA QUE INDICA
+Núm. 954 exento.- Santiago, 17 de mayo de 2007.- Visto: Lo dispuesto en el artículo 10º de la ley Nº 18.267; en el artículo 19 de la ley Nº 18.956; decreto con fuerza de ley Nº 1, de 2005, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.962, Orgánica Constitucional de Enseñanza; decretos leyes Nºs 401, de 1974 y 2.136 de 1978; decreto supremo Nº 19, de 2001 del Ministerio Secretaría General de la Presidencia; resolución Nº 520, de 1996, de la Contraloría General de la República; y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile.
+Decreto:
