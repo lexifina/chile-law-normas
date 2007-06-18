@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica la Población para Suboficiales de la Escuela de Aplicación de Caballería, ubicada entre Avenida Manuel Montt, calle Leopoldo Urrutia, Avenida Antonio Varas y calle Sargento Navarrete, comuna de Ñuñoa, provincia de Santiago, Región Metropolitana.
+El área protegida se delimita por el polígono A-B-C-D-E-F-A, como se señala en el plano adjunto, que forma parte del presente decreto.
