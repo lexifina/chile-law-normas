@@ -1,0 +1,2 @@
+Artículo segundo: Declárase Monumento Histórico los 4 Buscarriles, que prestan servicio en el Ramal Ferroviario Talca-Constitución, incluyendo sus acoplados, marca Ferrostaal, modelo SB-56, de trocha métrica, disposición de ejes B-2, de 13,46 metros de largo en la máquina, más 12,038 el acoplado, con capacidad para 80 personas en conjunto, numerados como se indica:
+ADiT 256-AiT256 ADiT 255-AiT255 ADiT 253-AiT253 ADiT 252-AiT252
