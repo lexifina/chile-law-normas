@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Defendamos la Ciudad", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de septiembre de 2006 y 27 de febrero de 2007, ambas otorgadas ante los Notarios Públicos de Santiago, doña Mercedes Moreno Güemes, suplente del titular don Camilo Valenzuela Riveros, la primera, y don Camilo Valenzuela Riveros, la última.
