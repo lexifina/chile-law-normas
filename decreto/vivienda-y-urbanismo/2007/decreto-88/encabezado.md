@@ -1,0 +1,4 @@
+MODIFICA D.S. Nº 40, DE 2004, EN EL SENTIDO DE ESTABLECER NUEVOS TIPOS DE PROYECTOS Y MODALIDAD DE POSTULACION; FORMA DE DETERMINAR MONTOS DE SUBSIDIO QUE INDICA; ELIMINAR REQUISITO DE INSCRIPCION EN REGISTRO UNICO; FIJAR NUEVO PROCEDIMIENTO DE CALCULO DEL FACTOR DE PUNTAJE POR CARACTERIZACION SOCIOECONOMICA Y ESTABLECER UN MONTO ADICIONAL PARA CASOS DE APLICACION DE SUBSIDIO QUE INDICA, A PROYECTOS HABITACIONALES DE INTEGRACION SOCIAL
+Santiago, 25 de abril de 2007.- Hoy se decretó lo que sigue:
+Núm. 88.- Visto: El D.S. Nº 40 (V. y U.) de 2004, que reglamenta el Sistema de Subsidio Habitacional; la ley Nº 16.391 y en especial lo previsto en el artículo 21 inciso cuarto; el D.L. Nº 1.305, de 1975; y las facultades que me confiere el número 6º del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
