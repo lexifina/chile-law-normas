@@ -1,0 +1,1 @@
+1.- Desígnase en calidad de subrogante por el término de 3 días, a contar del 28 de febrero y hasta el 2 de marzo del año 2007, para que reemplace al señor Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores, a don Andrés Velasco Brañes, Ministro de Hacienda.
