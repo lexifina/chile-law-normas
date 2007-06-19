@@ -1,0 +1,2 @@
+Nómina Seleccionados Abril 2007
+NOTA: VER DIARIO OFICIAL DE 19.06.2007, PAGINAS 5-11
