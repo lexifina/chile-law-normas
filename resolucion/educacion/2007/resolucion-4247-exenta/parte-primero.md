@@ -1,0 +1,1 @@
+Artículo primero: Delégase en los Secretarios Regionales Ministeriales de Educación la facultad de fijar el costo de los pases escolares correspondientes a los estudiantes de educación superior en la región respectiva el cual constituirá el valor máximo a cobrarse por el citado documento.
