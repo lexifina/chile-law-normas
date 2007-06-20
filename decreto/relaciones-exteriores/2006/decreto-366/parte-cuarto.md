@@ -1,0 +1,1 @@
+Artículo cuarto.- Los documentos S/2006/814, S/2006/815 y S/2006/853, este último que sustituyó al S/2006/816 señalados en el párrafo 8(a) (ii) de la resolución 1.718, del año 2006, serán remitidos al Ministerio de Defensa Nacional y al Ministerio de Salud por recaer en materias de competencia de esas Secretarías de Estado.
