@@ -1,0 +1,1 @@
+Artículo tercero.- Una copia íntegra y autorizada de la resolución 1.718, de 14 de octubre de 2006, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
