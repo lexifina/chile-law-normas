@@ -1,0 +1,1 @@
+Artículo segundo: Exímese al vehículo singularizado anteriormente de la obligación de uso del disco distintivo estatal a que se refiere el artículo 3º del decreto ley Nº 799, de 1974, del Ministerio del Interior.
