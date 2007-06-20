@@ -1,0 +1,1 @@
+Artículo único:- Promúlgase el Acuerdo sobre el Libre Ejercicio de Actividades Remuneradas para Familiares Dependientes del Personal Diplomático, Consular, Administrativo y Técnico de las Misiones Diplomáticas y Oficinas Consulares; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
