@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Enmienda al Artículo XIII del Convenio Constitutivo de la Unión Latina, adoptada en París, el 6 y 7 de diciembre de 1994; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
