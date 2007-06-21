@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del día 16 de abril de 2007 a don Edwin Patricio Bustos Streeter, médico cirujano, RUT Nº05.906.296-4, en el cargo de Director Nacional del Servicio Médico Legal, Grado 2 E.U.S. de la planta de directivos de dicho Servicio.
