@@ -1,0 +1,1 @@
+Artículo único:.- Promúlganse el Acuerdo por el que se crea la Organización Internacional de la Viña y el Vino y sus Anexos, adoptado, en París, el 3 de abril de 2001; cúmplanse y publíquese copia autorizada de su texto en el Diario Oficial.
