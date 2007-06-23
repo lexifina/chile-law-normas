@@ -1,0 +1,1 @@
+Artículo vigésimo sexto: La realización de los controles de consumo de sustancias o drogas estupefacientes o sicotrópicas ilegales, a que se hace referencia en este reglamento será siempre de costo del Ministerio del Interior.
