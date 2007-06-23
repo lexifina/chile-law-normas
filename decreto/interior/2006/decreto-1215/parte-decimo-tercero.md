@@ -1,0 +1,7 @@
+Artículo décimo tercero: La autoridad superior del órgano de la Administración del Estado deberá nombrar a un profesional de su dependencia, el cual deberá tener la calidad de funcionario público, para que actúe como encargado de relacionarse con el laboratorio que se haya adjudicado el control de consumo de sustancias o drogas estupefacientes o sicotrópicas ilegales. Será responsabilidad de este encargado:
+- Mantener una base de datos reservada con la identificación de las personas que de acuerdo a la ley Nº 18.575 pueden ser sometidas a este tipo de controles, en la que a cada individuo se le asigne un código único e irreemplazable.
+- Notificar a la persona seleccionada de manera aleatoria, que debe someterse a control y, posteriormente, informarle su resultado.
+- Facilitar que los seleccionados declaren, antes de donar la muestra de orina, a ser controlada, cualquier medicamento que pudiera afectar con un resultado positivo los controles a realizarse.
+Esta declaración deberá ser respaldada con una certificación médica dentro de los siguientes cinco días a la realización del examen.
+- Participar en la toma de muestras y adoptar las medidas para asegurar su inviolabilidad e individualidad.
+El profesional del respectivo órgano que actuará como encargado de relacionarse con el laboratorio, deberá mantener reserva de acuerdo a la normativa vigente de los procedimientos y controles que se realicen como de la identidad de las personas que se sometan a dichos exámenes.
