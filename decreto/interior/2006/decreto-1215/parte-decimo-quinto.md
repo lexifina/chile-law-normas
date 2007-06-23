@@ -1,0 +1,1 @@
+Artículo décimo quinto: El procedimiento de control de consumo de sustancias o drogas estupefacientes o sicotrópicas ilegales del respectivo órgano de la Administración del Estado, consistirá en un control de orina con el fin de descartar el consumo reciente de las mencionadas sustancias.
