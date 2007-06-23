@@ -1,0 +1,1 @@
+Artículo décimo séptimo: Cualquier persona que tenga conocimiento de los controles de consumo deberá mantener reserva en relación a la realización y resultado de los mismos, y a la identidad de el o las personas controladas.
