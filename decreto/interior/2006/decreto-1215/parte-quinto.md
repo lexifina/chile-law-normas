@@ -1,0 +1,1 @@
+Artículo quinto: La política de prevención que ejecutarán los órganos de la Administración del Estado se realizará en tres niveles de intervención, vale decir, primaria, secundaria y terciaria, según la situación en que se encuentren los funcionarios en relación con el consumo indebido de sustancias o drogas estupefacientes o sicotrópicas.

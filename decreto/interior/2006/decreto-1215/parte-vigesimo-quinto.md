@@ -1,0 +1,1 @@
+Artículo vigésimo quinto: El incumplimiento de cualquiera de las normas previstas en el artículo precedente, será sancionado con la medida disciplinaria de destitución del infractor. Lo anterior será sin perjuicio de la aplicación de las reglas sobre salud irrecuperable o incompatible con el desempeño del cargo, si procedieren.

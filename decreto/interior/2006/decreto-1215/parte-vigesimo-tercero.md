@@ -1,0 +1,3 @@
+Artículo vigésimo tercero: Si el afectado por un resultado positivo en alguno de los controles de consumo de este Reglamento, rechazara dicho resultado, deberá manifestar formalmente y por escrito al momento de ser comunicado dicho resultado que no lo acepta como válido y solicita que la contramuestra sea sometida a control.
+Si el resultado de la contramuestra es positivo, la autoridad superior deberá comunicar dicho resultado al afectado, quien deberá someterse a exámenes médicos para los efectos de determinar si tiene dependencia de sustancias o drogas estupefacientes o sicotrópicas ilegales.
+En el caso que dichos resultados sean negativos, se tendrán como resultados definitivos y válidos.

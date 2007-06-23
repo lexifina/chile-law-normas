@@ -1,0 +1,1 @@
+Artículo duodécimo: El control de consumo de sustancias o drogas estupefacientes o sicotrópicas ilegales será adjudicado a un laboratorio a través de un proceso de licitación pública, conforme a las normas establecidas en la ley Nº 19.886 y su Reglamento, o los textos que los reemplacen. El referido laboratorio deberá encontrarse autorizado por la autoridad competente.
