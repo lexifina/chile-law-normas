@@ -1,0 +1,2 @@
+Desígnase al abogado don Silvio Adaos Seriche, RUT 3.933.418-6, Profesional grado 6º EU, a contrata, dependiente de la Tesorería Regional Metropolitana, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 11 de junio de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Región Metropolitana.
