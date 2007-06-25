@@ -1,0 +1,5 @@
+NOMBRA FISCAL REGIONAL DE LA XIV REGION DE LOS RIOS
+Núm. 1.- Santiago, 11 de junio de 2007.- Considerando:
+1º Que el Pleno de la I. Corte de Apelaciones de Valdivia adoptó el Acuerdo Pleno Nº 67 de 24 de abril de 2007, disponiendo llamar a concurso público de antecedentes para la integración de la terna del cargo del Fiscal Regional de la XIV Región de Los Ríos, de acuerdo a lo previsto en el artículo 80 E, actual artículo 87 de la Constitución Política, en el artículo 29 de la ley Nº 19.640 y artículos 3º y 4º transitorios del mismo cuerpo legal y oficio Nº 445 de 9 de abril de 2007 del Fiscal Nacional.
+2º Que mediante oficio Nº 423 de 30 de mayo de 2007, el Presidente (S) de la I. Corte de Apelaciones de Valdivia remitió a este Fiscal Nacional la correspondiente terna, junto al expediente sobre concurso público abierto de conformidad a lo indicado en el Considerando precedente, para proveer el cargo de Fiscal Regional del Ministerio Público de Región de Los Ríos, y Visto, lo dispuesto en los artículos 87 de la Constitución Política de la República y en los artículos 29, 71 y 74 de la ley Nº 19.640, Orgánica Constitucional del Ministerio Público,
+Resuelvo:
