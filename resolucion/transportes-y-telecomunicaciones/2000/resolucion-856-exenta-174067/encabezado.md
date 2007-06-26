@@ -1,5 +1,4 @@
 FIJA NORMA DE EXAMENES PARA OPTAR A LICENCIAS DEL SERVICIO DE AFICIONADOS A LAS RADIOCOMUNICACIONES
-(Resolución)
 Santiago, 4 de agosto de 2000.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 856 exenta.- Vistos:
 a) El Decreto Ley Nº 1.762 de 1977;
