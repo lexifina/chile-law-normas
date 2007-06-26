@@ -1,1 +1,0 @@
-Disposición transitoria: En el caso de exámenes para optar a licencias del servicio de aficionados a las radiocomunicaciones correspondientes al año dos mil, el plazo contemplado en el inciso final del artículo cuarto será de veinte días corridos.
