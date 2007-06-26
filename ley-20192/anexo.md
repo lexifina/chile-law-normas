@@ -1,0 +1,5 @@
+Tribunal Constitucional
+Proyecto de ley que modifica diversas disposiciones del Código de Procedimiento Civil. Boletín Nº 3984-07
+El Secretario del Tribunal Constitucional, quien suscribe certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del inciso tercero del artículo 416 bis incorporado al Código de Procedimiento Civil por el artículo único, letra c), y el artículo transitorio del mismo proyecto Rol Nº 780-07-CPR, y que por sentencia de 14 de mayo, declaró:
+Que no corresponde a este Tribunal pronunciarse sobre las disposiciones contenidas en el inciso tercero del artículo 416 bis incorporado al Código de Procedimiento Civil por el artículo único, letra c), del proyecto remitido y en el artículo transitorio del mismo, por versar sobre materias que no son propias de ley orgánica constitucional.
+Santiago, 14 de mayo de 2007.- Rafael Larraín Cruz, Secretario.
