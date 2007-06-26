@@ -1,0 +1,1 @@
+Artículo único.- Derógase la resolución exenta Nº 153, de 1986, de la Subsecretaría de Telecomunicaciones, que fijó la norma para la adecuada operación de las estaciones del Sistema de Radiocomunicación Personal.
