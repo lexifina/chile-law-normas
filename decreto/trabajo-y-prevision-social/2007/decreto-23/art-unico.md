@@ -1,0 +1,5 @@
+Artículo único.- Modifícase el reglamento particular del Servicio de Bienestar del Servicio Salud Metropolitano Oriente aprobado por DS Nº 161 de 1995, del Ministerio del Trabajo y Previsión Social, del siguiente modo:
+a) Incorpórase el siguiente inciso tercero al artículo 16 de dicho Reglamento:
+"El Servicio de Bienestar, a través del Director del Servicio de Salud o del funcionario en quien éste delegue esta atribución, podrá vender los excedentes de regalos navideños a sus afiliados, cuando excepcionalmente sobraran. Los recursos que se generen serán destinados a otras actividades propias del Servicio de Bienestar que estén contempladas en su reglamento." y
+b) Incorpórase el siguiente inciso segundo al artículo 8 de dicho Reglamento.
+"El Bienestar podrá financiar con cargo a sus propios recursos, de acuerdo a sus disponibilidades presupuestarias, y contratar seguros de vida para sus afiliados, seguros de salud, para solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dicho seguro.".
