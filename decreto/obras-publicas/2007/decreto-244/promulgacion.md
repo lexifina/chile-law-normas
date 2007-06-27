@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Eduardo Bitrán Colodro, Ministro Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Juan Eduardo Saldivia, Subsecretario de Obras Públicas.
