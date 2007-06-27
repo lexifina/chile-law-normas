@@ -1,0 +1,1 @@
+Acéptase, desde el 3 de abril de 2007, la renuncia voluntaria presentada por don Gonzalo Sanhueza Téllez, RUT Nº 13.095.724-2, al cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Unica de Sueldos, destinado en la IX Región de la Araucanía.
