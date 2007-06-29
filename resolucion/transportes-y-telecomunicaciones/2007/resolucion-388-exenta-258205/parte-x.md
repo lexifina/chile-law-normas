@@ -2,59 +2,76 @@
 a) EJE SANTA ROSA - MAC IVER
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-AV. SANTA ROSA Placer Victoria Habitual S-N
-CHILOÉ Victoria Av. Manuel Antonio Habitual S-N
+AV. SAN Placer Victoria Habitual S-N
+ISIDRO
+CHILOÉ Victoria Av. Manuel
+Antonio Habitual S-N
 Matta
-SERRANO Av. Manuel Antonio Copiapó Habitual S-N
-Matta
-AV. SANTA ROSA Copiapó Av. Libertador Habitual S-N
-Bernardo O'Higgins
+SERRANO Av. Manuel
+Antonio
+Matta Copiapó Habitual S-N
+AV. SANTA ROSA Copiapó Av. Habitual S-N
+Libertador
+Bernardo
+O'Higgins
 (Alameda)
-MAC IVER Av. Libertador Ismael Valdés Habitual S-N
-Bernardo O'Higgins Vergara
+MAC IVER Av.
+Libertador Ismael
+Bernardo Valdés Habitual S-N
+O'Higgins Vergara
 (Alameda)
 b) EJE SAN DIEGO - BANDERA
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 SAN DIEGO Tarapacá Paso Bajo Habitual S-N
-nivel (Alameda)
-BANDERA Paso Bajo Av. General Mackenna Habitual S-N
-nivel (Alameda)
+nivel
+(Alameda)
+BANDERA Paso Bajo Av. General
+nivel Mackenna Habitual S-N
+(Alameda)
 c) EJE SAN ANTONIO - SAN FRANCISCO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-SAN ANTONIO Ismael Valdés Av. Libertador Habitual N-S
-Vergara Bernardo O'Higgins
+SAN ANTONIO Ismael Av. Habitual N-S
+Valdés Libertador
+Vergara Bernardo
+O'Higgins
 (Alameda)
-SAN FRANCISCO Av. Libertador Tarapacá Habitual N-S
-Bernardo O'Higgins
+SAN FRANCISCO Av. Tarapacá Habitual N-S
+Libertador
+Bernardo
+O'Higgins
 (Alameda)
 ARTURO PRAT Tarapacá Ñuble Habitual N-S
 SAN FRANCISCO Ñuble Placer Habitual N-S
 d) EJE COMPAÑÍA - MERCED
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-COMPAÑÍA Teatinos Plaza de Armas Habitual P-O
-MERCED Plaza de Armas Mac Iver Habitual P-O
+COMPAÑÍA Teatinos Plaza de Habitual P-O
+MERCED Plaza de Armas Habitual P-O
+Armas Mac Iver
 e) SANTO DOMINGO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-SANTO DOMINGO Ismael Valdés Teatinos Habitual O-P
+SANTO DOMINGO Ismael Teatinos Habitual
+Valdés O-P
 Vergara
 f) AV. JOSÉ JOAQUÍN PÉREZ
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-AV. JOSÉ Av. Teniente Cruz Av. Walker Martínez Sólo calzada P-O
-JOAQUÍN PÉREZ
+AV. JOSÉ Av. Teniente Av. Walker Sólo calzada
+JOAQUÍN PÉREZ Cruz Martínez P-O
 g) SAN PABLO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-SAN PABLO Av. La Estrella Barros Arana Sólo calzada P-O
+SAN PABLO Av. La Barros Sólo calzada
+Estrella Arana P-O
 h) IRARRÁZAVAL
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
 AV. IRARRÁZAVAL Av. Ossa Av. General Sólo calzada
-Bustamante norte de O-P
+Bustamante norte de
+O-P
 2.- Los vehículos que podrán circular por estas vías exclusivas serán los siguientes:
 a) Buses de servicios de transporte público urbano de pasajeros;
 b) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo;
@@ -62,8 +79,7 @@ c) Buses de servicios rurales de transporte público de pasajeros, cuyo ruteo in
 d) Buses de servicios interurbanos de transporte público de pasajeros, cuyo ruteo incluya algún tramo de las vías exclusivas señaladas, de acuerdo a lo dispuesto en la resolución exenta Nº 82/2001, de esta Secretaría Regional Ministerial;
 e) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
 f) Vehículos de transporte remunerado de escolares;
-g) Vehículos acondicionados para personas
-discapacitadas a que se refiere el artículo 60 de la ley Nº 17.238;
+g) Vehículos acondicionados para personas discapacitadas a que se refiere el artículo 60 de la ley Nº 17.238;
 Los vehículos no contemplados en las letras precedentes y que deban necesariamente utilizar estas vías exclusivas con el único objetivo de ingresar o egresar desde sus lugares de residencia o estacionamiento habitual, podrán hacerlo restringidamente siempre y cuando acrediten dicha circunstancia. Para tal efecto, deberán ingresar y salir de la vía exclusiva de que se trate en los cruces más próximos al lugar en que se ubique la respectiva residencia o estacionamiento.
 3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N°18.290.
 4.- La vigencia de la presente medida será reevaluada en atención a los resultados que arroje sobre los tiempos de viaje de los usuarios del transporte público.
