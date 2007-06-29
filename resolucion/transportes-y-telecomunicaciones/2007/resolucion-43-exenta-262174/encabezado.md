@@ -1,0 +1,3 @@
+FORMALIZA FIJACION DE TARIFAS POSTALES QUE INDICA
+Núm. 43 exenta.- Santiago, 26 de junio de 2007.- Vistos: El DFL Nº 10, de 1981 y el decreto Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 43/2007 del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Novena Ordinaria del 10 de mayo de 2007; la resolución Nº 520/1996 de la Contraloría General de la República; y en uso de las facultades que me confieren la resolución Nº 1 del 2002, y la resolución exenta Nº 15 del 2006, ambas de la Empresa de Correos de Chile, dicto lo siguiente:
+Resolución
