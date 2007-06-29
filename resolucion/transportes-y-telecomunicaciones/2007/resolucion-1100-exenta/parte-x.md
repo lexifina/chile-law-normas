@@ -1,0 +1,1 @@
+Modifícase el numeral 1. del Resuelvo de la resolución exenta Nº 388, de 2007, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de sustituir en el cuadro correspondiente al "Eje Santa Rosa-Mac Iver", en su parte correspondiente al tramo Placer-Victoria, la expresión: "Av. Santa Rosa" por "San Isidro".
