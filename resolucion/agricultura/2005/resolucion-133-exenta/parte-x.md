@@ -1,14 +1,14 @@
 1. Los embalajes de madera de un espesor superior a los 5 mm, utilizados para el transporte de cualquier envío procedentes del extranjero o en tránsito por el territorio nacional, incluida la madera de estiba de carga, deberán ser fabricados con madera descortezada y tratada en el país de origen de la madera con alguno de los tratamientos siguientes:
 1.1 Tratamiento térmico, en adelante HT: El embalaje de madera deberá calentarse en horno conforme a una curva específica de tiempo/temperatura, mediante la cual el centro de la madera ha alcanzado una temperatura mínima de 56°C durante un período mínimo de 30 minutos.
 El Secado en Estufa, en adelante KD y la Impregnación Química a Presión podrá considerarse como tratamiento térmico, en la medida que cumpla con las especificaciones del HT.
-1.2 Fumigación con bromuro de metilo, en adelante MB: La norma mínima para el tratamiento de fumigación con bromuro de metilo es la siguiente:
-Temperatura Dosis Registro mínimo de concentración
-(g/m³) durante
-(g/m³) 30 min 2 h 4 h 16 h
-21° C o mayor 48 36 24 17 14
-16° C o mayor 56 42 28 20 17
-11° C o mayor 64 48 32 22 19
-La temperatura mínima no deberá ser inferior a 10°C y 16 horas de tiempo de exposición mínimo.
+1.2 Fumigación con Bromuro de Metilo, en adelante MB: La norma mínima para el tratamiento de fumigación con Bromuro de Metilo aplicado a embalajes de madera es la siguiente:
+Temperatura Dosis Registro mínimos de
+concentración (g/m3) para:
+( g/m3) 2h 4h 12h 24h
+21° C o mayor 48 36 31 28 24
+16° C o mayor 56 42 36 32 28
+10° C o mayor 64 48 42 36 32
+La temperatura mínima de la cámara de fumigación no deberá ser inferior a 10º C y el tiempo de exposición deberá ser 24 horas. La concentración deberá medirse como mínimo a las 2, 4 y 24 horas.
 2. Todo embalaje de madera que ingrese al país deberá presentar la siguiente Marca para certificar que ha sido sometido a alguno de los tratamientos fitosanitarios aprobados, señalados precedentemente.
 VER DIARIO OFICIAL DE 26.01.2005, PÁGINA 4.
 La Marca deberá incluir:
