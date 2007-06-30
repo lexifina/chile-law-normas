@@ -1,0 +1,1 @@
+Artículo 2°.- Sin perjuicio de lo dispuesto en el artículo 13 del Reglamento General, en el caso que el afiliado dejare de prestar servicios en la Superintendencia de Salud y tuviere obligaciones pendientes con el Servicio, aquél podrá autorizar al Subdepartamento de Personas de la Superintendencia el descuento total de lo adeudado, de los haberes que tuviere a su favor.
