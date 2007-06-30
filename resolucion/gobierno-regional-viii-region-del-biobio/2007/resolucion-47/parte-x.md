@@ -1,0 +1,3 @@
+Promúlgase el Plan Regulador Comunal de Portezuelo de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano PRCP-01 confeccionado a escala 1:5.000 por la Municipalidad de Portezuelo, documentos que por la presente resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Portezuelo.
+Publíquese la presente resolución y el texto completo de la Ordenanza en el Diario Oficial de la República de Chile, un extracto de ambos en un diario de mayor circulación en la comuna y archívese el plano PRCP-01 en el Conservador de Bienes Raíces respectivo.
