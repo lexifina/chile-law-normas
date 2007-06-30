@@ -1,0 +1,1 @@
+Artículo 3°.- Al implementarse por primera vez el Servicio, no se exigirá el requisito estipulado en el artículo 3, inciso primero del presente Reglamento, esto es, contar con dos años de antigüedad para ser representante de los afiliados.
