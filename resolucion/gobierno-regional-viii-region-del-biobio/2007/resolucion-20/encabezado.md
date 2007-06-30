@@ -1,0 +1,18 @@
+DEJA SIN EFECTO RESOLUCION Nº 27, DE 2006, Y PROMULGA "PLAN REGULADOR COMUNAL DE QUIRIHUE"
+Núm. 20.- Concepción, 31 de enero de 2007.- Considerando:
+a) Ord. Nº 187 de 19/01/07 de la Secretaría Regional Ministerial Minvu Región del Bío Bío que remite expedientes subsanados y minuta de respuestas a Sra. Intendenta Región del Bío Bío para continuar trámite en Contraloría General.
+b) Resolución Nº 27 de 26/04/06 de Gobierno Regional Región del Bío Bío que promulga el Plan Regulador Comunal de Quirihue.
+c) Oficio Nº 3.604 de 10/07/06 de Contraloría General de la República, que devolvió con observaciones y sin tramitar la resolución Nº 27 antes señalada.
+d) Ord. Nº 1.548 de 24/08/06 de Jefe División y Control de Gestión del Gobierno Regional que solicita al Dpto. Desarrollo Urbano de la Seremi Minvu subsanar las observaciones formuladas por Contraloría General.
+e) Ord. Nº 1.655 de 11/09/06 de la Secretaría Regional Ministerial Minvu Región del Bío Bío, que solicitó a la Municipalidad de Quirihue subsanar las observaciones formuladas por Contraloría General.
+f) Ord. Nº 966 ingresado el 26/09/06 de Alcalde Municipalidad de Quirihue que remite expediente corregido y Minuta Respuestas de las observaciones de Contraloría General.
+g) Ord. Nº 2.685 de 19/12/05 del Sr. Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, mediante el cual se remite el expediente del "Plan Regulador Comunal de Quirihue" para aprobación por parte del Consejo de Gobierno Regional y posterior promulgación.
+h) Informe Técnico de 07/12/05 del Dpto. Desarrollo Urbano e Infraestructura de la Seremi Minvu Región del Bío Bío, que informa favorablemente el proyecto de Plan Regulador Comunal de Quirihue.
+i) Resolución exenta Nº 108 de 25/04/05 de la Comisión Regional de Medio Ambiente, mediante la cual se califica favorablemente el proyecto "Plan Regulador Comunal de Quirihue".
+j) Ord. Nº 1.098 de 11/10/05 del señor Alcalde de Quirihue dirigido al señor Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío, que remite expedientes técnicos y administrativos y solicita continuar tramite de aprobación del PRC.
+k) Certificado de 12/08/05 del Secretario Municipal de Quirihue que acredita que el Concejo Municipal en Sesión Ordinaria de 05/08/05 aprobó el proyecto de Plan Regulador Comunal de Quirihue.
+l) Decreto Alcaldicio Nº 616 de 22/08/05, por el cual se aprueba el PRC de Quirihue, según Acuerdo adoptado por el Concejo Municipal en Sesión Ordinaria de fecha 05/08/05.
+m) Certificado Nº 1921o2 de la Secretaria Ejecutiva y Ministro de Fe del Consejo de Gobierno Regional de la Región del Bío Bío que acredita que en Sesión Ordinaria Nº 2 de 25 de enero de 2006 se acordó la aprobación del Plan Regulador Comunal de Quirihue e Informe de la Comisión de Planificación y Desarrollo Territorial del Consejo Regional.
+n) El proyecto de Plan Regulador Comunal de Quirihue que consta de la Memoria Explicativa, el Estudio de Factibilidad, la Ordenanza Local y el Plano PRCQ-01, elaborados por la Municipalidad de Quirihue,
+Vistos: Lo dispuesto en el artículo 43º vigente, del DFL Nº 458 (V. y U.) de 1976, Ley General de Urbanismo y Construcciones; en los artículos 2.1.10 y 2.1.11 vigentes, del DS. Nº 47 (V. y U.) de 1992, que contiene la Ordenanza General de Urbanismo y Construcciones; lo previsto en los artículos 20 letra f); 24 letra p) y artículo 36 letra c), de la Ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; Ley Nº 18.575 sobre Bases Generales de la Administración del Estado; lo dispuesto en la resolución Nº 520 de 1996 de la Contraloría General de la República,
+Resuelvo:
