@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 1 de abril de 2007, como Intendente Titular en la Región de Tarapacá grado 1-A EUR., en el Escalafón del Servicio de Gobierno Interior, a la Abogada doña Antonella Paola Sciaraffia Estrada (10.108.553-8), actual Suplente en el mismo cargo, quien, por razones impostergables de buen servicio, debió asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185, y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales de la señorita Sciaraffia Estrada se encuentran registrados en la Contraloría General de la República.
+4.- Impútese el gasto correspondiente al ítem 21.01.004, del Presupuesto del Servicio de Gobierno Interior.
