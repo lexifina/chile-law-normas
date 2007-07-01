@@ -1,0 +1,3 @@
+MODIFICA NORMAS DE CARACTER TECNICO MEDICO Y ADMINISTRATIVO PARA EL CUMPLIMIENTO DE LAS GARANTIAS EXPLICITAS EN SALUD DE LA LEY 19.966
+Núm. 296 exenta.- Santiago, 1 de junio de 2007.- Visto: estos antecedentes; lo establecido en el artículo 4º, número 2, del D. F. L. N° 1 de 2005, de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979 y de las Leyes Nº 18.469 y Nº 18.933; lo dispuesto en el inciso final del artículo 3°, del decreto supremo N° 44, de 9 de enero de 2007, del Ministerio de Salud, que aprueba las Garantías Explícitas en Salud del Régimen General de Garantías en Salud de la ley N° 19.966, y en la resolución N° 520 de 1996, de la Contraloría General de la República, dicto la siguiente,
+Resolución:
