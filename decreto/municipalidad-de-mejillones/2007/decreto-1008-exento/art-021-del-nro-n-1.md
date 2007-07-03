@@ -1,0 +1,1 @@
+Artículo 21: Si un animal retirado de la vía pública, bienes nacionales de uso público y/o sitios eriazos, presentare síntomas sospechosos de rabia, será puesto a disposición de la Autoridad Sanitaria, conforme con lo dispuesto en el Código Sanitario, quedando sujeto a los procedimientos que dicho organismo determine.
