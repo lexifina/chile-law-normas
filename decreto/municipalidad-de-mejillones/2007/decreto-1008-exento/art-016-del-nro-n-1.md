@@ -1,0 +1,1 @@
+Artículo 16: En caso de lesiones a personas u otros animales, por parte de perros u otros animales domésticos, independiente de las acciones legales adoptadas por los afectados, el propietario del animal causante de las lesiones será multado por falta muy grave a la presente ordenanza.

@@ -1,0 +1,1 @@
+Artículo 19: Corresponderá a los Inspectores municipales, y a Carabineros de Chile la fiscalización del cumplimiento de las disposiciones de la presente ordenanza, sin perjuicio de las facultades que en el ámbito de sus funciones posee el personal o funcionarios de la Autoridad Sanitaria.
