@@ -1,0 +1,1 @@
+Artículo 18: Cuando una mascota sea encargada a terceros por viaje o ausencia prolongada del dueño, y éste escape y sea capturado, aún cuando el dueño no se localice dentro del plazo establecido en la presente Ordenanza, será exclusiva responsabilidad de los dueños el no cumplimiento de sus obligaciones.
