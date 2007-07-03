@@ -1,0 +1,2 @@
+Por resolución exenta de Educación Nº 5.095, de 20 de junio de 2007, se ha aprobado al Colegio Alemán de Santiago, en representación de la Asociación de Colegios Alemanes de Chile, planes de estudio de 1º a 4º año de Enseñanza Media para los Colegios Alemanes que se individualizan en el artículo 1º de la presente resolución, los que serán aplicados a contar del año escolar 2007.
+Además, se aprueban programas de estudio para los cursos de 1º a 4º año de Enseñanza Media.
