@@ -1,0 +1,1 @@
+Artículo 8: En los edificios, Block de departamentos y condominios, queda prohibida la manutención de animales domésticos, salvo que exista una autorización concedida por la totalidad de los copropietarios, en cuyo caso deberán permanecer confinados dentro de la vivienda, salvo disposición contraria del reglamento de copropiedad.
