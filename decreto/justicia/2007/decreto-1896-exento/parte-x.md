@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Social y Deportivo Español de San Antonio", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso, y personalidad jurídica concedida por decreto supremo de Justicia Nº 1.148, de 12 de abril de 1966, en los términos que da testimonio el instrumento protocolizado bajo el Nº 77, de fecha 25 de septiembre de 2006, ante el Notario Público de Santiago, don Alberto Eduardo Rojas López.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo Club Social y Deportivo Español de San Antonio".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
