@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Ministro Secretario General de Gobierno, don Ricardo Lagos Weber, desde las 18:00 hrs. del lunes 16 de abril hasta las 20:00 hrs. del miércoles 18 del mismo mes.
