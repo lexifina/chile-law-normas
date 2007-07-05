@@ -1,0 +1,2 @@
+Apruébase la reforma de estatutos de la Administradora de Fondos de Pensiones Planvital S.A., como asimismo su texto refundido, acordada en la décima octava junta general extraordinaria de accionistas, celebrada el día 27 de abril de 2007, que consta del acta reducida a escritura pública con fecha 4 de mayo de 2007, ante el Notario de Santiago, don Félix Jara Cadot, modificada por escritura pública de fecha 12 de junio de 2007, ante el mismo Notario Público.
+Cúmplase con lo dispuesto en el artículo 131 de la ley Nº 18.046.
