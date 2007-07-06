@@ -1,0 +1,6 @@
+Artículo único: Modifícase el decreto supremo Nº 99, de 1998, de Ministerio de Transportes y Telecomunicaciones, en los siguientes términos:
+1.- Reemplázase el Artículo Transitorio por el siguiente:
+"Artículo Transitorio: Los taxis inscritos que cuenten con el autoadhesivo de color verde o amarillo a que se refiere el D.S. Nº 211, de 1991, de este Ministerio, que estén dotados de un motor que no corresponda al modelo original de fábrica, dentro de un plazo de 15 días contados desde la publicación del decreto Nº 31, del 16 de abril de 2007, del Ministerio de Transportes y Telecomunicaciones, podrán efectuar su revisión técnica en dicha condición, en cuyo caso la vigencia de la misma será de hasta 120 días contados desde la fecha de publicación del decreto antes referido.".
+2.- Modifícase en el Artículo Transitorio Bis lo siguiente:
+a) En el párrafo primero, reemplázase la expresión "de color verde a que se refiere el inciso tercero del numeral 2º del presente decreto" por "de color verde o amarillo a que se refiere el artículo anterior" y "hasta la fecha de término del plazo de 120 días" por "hasta la fecha de publicación del decreto Nº 31, del 16 de abril de 2007".
+b) En el párrafo segundo, reemplázase la expresión "30 de junio de 2006" por "60 días contados desde la publicación del decreto Nº 31/2007 antes referido".
