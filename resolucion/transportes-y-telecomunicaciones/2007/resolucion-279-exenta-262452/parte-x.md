@@ -1,0 +1,1 @@
+Declárase que al 23 de marzo de 2006, fecha de publicación en el Diario Oficial de la resolución exenta Nº 909, de diciembre de 2005, de esta Seremitt, el Gabinete Técnico de Los Muermos ha dado pleno cumplimiento a los requisitos exigidos para su aprobación.
