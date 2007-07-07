@@ -1,0 +1,4 @@
+APRUEBA NORMA TECNICA ADMINISTRATIVA SOBRE INCORPORACION A NOMINA DE EVENTOS BIOTECNOLOGICOS EN ALIMENTOS DE CONSUMO HUMANO
+Núm. 83 exenta.- Santiago, 14 de febrero de 2007.- Visto: Estos antecedentes; lo dispuesto en los artículos 4º y 7º, del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979; en los artículos 6º, 7º y 8º, del decreto supremo Nº 140, de 2004, del Ministerio de Salud; en el inciso segundo del artículo 3º y Nº 14 del artículo 106 del decreto supremo Nº 977, de 1996, del mismo Ministerio; en la resolución Nº 520 de 1996 de la Contraloría General de la República; y
+Considerando: La necesidad de establecer normas técnicas administrativas que regulen los eventos biotecnológicos en alimentos de uso humano, dicto la siguiente
+Resolución:
