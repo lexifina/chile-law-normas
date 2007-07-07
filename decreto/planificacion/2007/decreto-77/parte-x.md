@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 9 de abril de 2007, la renuncia voluntaria presentada por don Eduardo Vicencio Salgado, (RUT. Nº 6.490.421-3), profesional, Secretario Regional Ministerial, grado 4º de la escala única de sueldos, planta de directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Araucanía. (Temuco).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
