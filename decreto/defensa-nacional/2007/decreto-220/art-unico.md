@@ -1,0 +1,2 @@
+Artículo único: Introdúcese la siguiente modificación al decreto supremo Nº 364 de 1980 del Ministerio de Defensa Nacional, Subsecretaría de Marina, que aprobó el reglamento de recepción y despacho de naves.
+Sustitúyase en el artículo 33 letra c), después de la coma, la expresión "establecidos en el Convenio Internacional de Seguridad de la Vida Humana en el Mar" por "establecidos en los convenios suscritos por Chile, vigentes de conformidad al derecho interno".
