@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Renuevo Centro Integral", que podrá usar también el nombre "O.N.G. Renuevo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 10, con fecha 5 de marzo de 2007, y la escritura pública de fecha 2 de abril de 2007, ante los Notarios Públicos de Santiago, don Bernardo Mauricio Iturra Muñoz, suplente del titular don Claudio Hernán Mesina Schulz, el primero, y don Claudio Hernán Mesina Schulz, la última.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
