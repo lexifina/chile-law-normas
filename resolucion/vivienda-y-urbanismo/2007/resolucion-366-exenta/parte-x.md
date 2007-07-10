@@ -32,3 +32,9 @@ XII 614
 RM 621
 * Corresponde a puntaje de corte nacional.
 3º.- Los puntajes dispuestos en el número 1º y 2º de esta resolución, comenzarán a regir para las postulaciones que se efectúen a partir del 1º de enero del año 2007 para el Fondo Solidario de Vivienda a que se refiere el D.S. Nº 174 (V. y U.), de 2005, y para el Subsidio Habitacional Rural a que se refiere el D.S. Nº 117 (V. y U.), de 2002.
+4.- Determínase el siguiente puntaje de corte para el I y II Quintil, para todas las regiones del país, según se señala en la tabla siguiente, para poder participar en postulaciones al Fondo Solidario Vivienda a que se refieren los artículos 4 y 77 del DS Nº 174 (V. y U.), de 2005, y en postulaciones al Subsidio Habitacional Rural a que se refiere el artículo 7 bis del DS Nº 117 (V. y U.), de 2002, de acuerdo al puntaje de la Ficha de Protección Social:
+Puntaje de Ficha de Protección Social
+Puntaje de Corte Puntaje de Corte
+Primer Quintil Segundo Quintil
+8.500 11.734
+5.- Los puntajes dispuestos en el número 4 de esta resolución comenzarán a regir para las postulaciones que se efectúen a partir del 31 de mayo del año 2007 para el Fondo Solidario de Vivienda a que se refiere el DS Nº 174 (V. y U.), de 2005, y para el Subsidio Habitacional Rural a que se refiere el DS Nº 117 (V. y U.), de 2002.
