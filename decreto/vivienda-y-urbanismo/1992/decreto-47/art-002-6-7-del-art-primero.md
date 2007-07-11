@@ -1,1 +1,1 @@
-Artículo 2.6.7. Los proyectos que cumplan con la condición de localización y ampliación, podrán exceder hasta en un 100% el coeficiente de constructibilidad establecido en el Plan Regulador respectivo.
+Artículo 2.6.7. Los proyectos que cumplan con la condición de localización y ampliación a que se refieren las letras a) o b) del númeral 3. del artículo 2.6.4. de esta Ordenanza, podrán aumentar hasta en un 50% el coeficiente de constructibilidad establecido en el Plan Regulador respectivo.

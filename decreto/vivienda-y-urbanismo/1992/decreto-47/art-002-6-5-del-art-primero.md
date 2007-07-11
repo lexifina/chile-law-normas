@@ -1,2 +1,2 @@
-AArtículo 2.6.5. Los proyectos que cumplan con la condición de dimensión a que se refieren las letras a) y b) del número 1, del artículo 2.6.4., podrán exceder hasta en un 50% el coeficiente de constructibilidad establecido por el Plan Regulador respectivo.
+Artículo 2.6.5. Los proyectos que cumplan con la condición de dimensión a que se refieren las letras a) o b) del número 1, del artículo 2.6.4., podrán exceder hasta en un 50% el coeficiente de constructibilidad establecido por el Plan Regulador respectivo.
 Los proyectos que cumplan con la condición de dimensión a que se refiere la letra c) del número 1. del artículo 2.6.4., podrán exceder hasta en un 30% el coeficiente de constructibilidad establecido por el Plan Regulador respectivo.
