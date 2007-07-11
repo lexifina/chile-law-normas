@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Generación", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de agosto de 2002, 26 de enero de 2005 y 11 de agosto de 2006, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot, la primera y segunda, y don René Benavente Cash, la última.
