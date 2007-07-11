@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 1º de la resolución exenta Nº 1.498, de 1999, de la Subsecretaría de Telecomunicaciones, en el siguiente sentido: - Donde dice "radioenlaces fijos", debe decir "radioenlaces".
