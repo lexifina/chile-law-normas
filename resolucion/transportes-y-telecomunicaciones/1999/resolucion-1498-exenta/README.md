@@ -1,6 +1,6 @@
 # Resolución 1498 EXENTA de 1999, Ministerio de Transportes y Telecomunicaciones: REGULA EL USO DE LA BANDA DE FRECUENCIA DE FRECUENCIAS 3.400 - 3.600 MHz
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=146292&idVersion=2003-08-11>
-- Date: 2003-08-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de agosto de 2003 (2003-08-11))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=146292&idVersion=2007-07-11>
+- Date: 2007-07-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de julio de 2007 (2007-07-11))
 - Text layer: html
 - Units: 10
