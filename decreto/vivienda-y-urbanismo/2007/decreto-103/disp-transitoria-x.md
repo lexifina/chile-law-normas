@@ -1,0 +1,2 @@
+Artículo transitorio: La facultad conferida por el artículo 2.6.19. de la Ordenanza General de Urbanismo y Construcciones podrá ser ejercida hasta por el plazo de dos años, contado desde la fecha de publicación del presente decreto en el Diario Oficial, conforme al procedimiento previsto en el inciso segundo del artículo 2.1.14. de dicha Ordenanza.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
