@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominda "Corporación Scuola Italiana Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de noviembre de 2005, 3 de agosto y 29 de noviembre de 2006, otorgadas ante los Notarios Públicos de Valparaíso, don Osvaldo Valdés Matus, suplente del titular don Eduardo Bravo Ubilla, la primera, y don Eduardo Bravo Ubilla, las últimas.
