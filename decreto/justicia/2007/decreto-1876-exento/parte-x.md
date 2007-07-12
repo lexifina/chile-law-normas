@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Cultural Andaluz de Chile", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de octubre de 2006 y 8 de febrero de 2007, ambas otorgadas en la Notaría Pública de Viña del Mar, de don Raúl Farren Paredes.
