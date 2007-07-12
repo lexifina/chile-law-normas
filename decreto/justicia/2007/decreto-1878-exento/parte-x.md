@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Liceo Polivalente Moderno Cardenal Caro", con domicilio en la provincia del Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de noviembre de 2006 y 5 de marzo de 2007, otorgadas ante los Notarios Públicos de Buin, don Rubén Bravo Valenzuela, la primera, y doña Francis Evelyn Silva Díaz, suplente del titular don Rubén Bravo Valenzuela, la última.
