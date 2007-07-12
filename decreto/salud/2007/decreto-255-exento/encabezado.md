@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 2, DE 1985, QUE ESTABLECE LA SEDE Y TERRITORIO DE LOS SERVICIOS DE SALUD DE LA REGION METROPOLITANA DE SANTIAGO
+Núm. 255 exento.- Santiago, 28 de junio de 2007.- Visto: Lo establecido en los artículos 4º, 7º y 16 del Libro I del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979; en el artículo 1º del decreto supremo Nº 140, de 2004, del Ministerio de Salud; en el artículo 32 Nº 6 y en el inciso segundo del artículo 35 de la Constitución Política de la República; en la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando: La necesidad de modificar los límites de los territorios de los Servicios de Salud Metropolitano Central y Metropolitano Occidente, con el objeto de facilitar la coordinación entre los mismos en materia de atención primaria de salud,
+Decreto:
