@@ -1,0 +1,1 @@
+1.- Desígnase en calidad de subrogante por el término de 1 día, el 12 de febrero del año 2007, para que reemplace al señor Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores, a don Belisario Velasco Baraona, Ministro del Interior.
