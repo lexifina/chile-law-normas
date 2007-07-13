@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 1 día, el 19 de abril del año 2007, para que reemplace al señor Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores, a don José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.
