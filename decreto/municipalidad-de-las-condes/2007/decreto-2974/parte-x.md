@@ -1,0 +1,2 @@
+1. Apruébase el "Plano Seccional Centro Comercial Mall Plaza", que detalla la zonificación del Plan Regulador Comunal, en el Area de edificación Ee1 y la zona de uso del suelo UEe1.
+2.- Publíquese el presente decreto alcaldicio, conjuntamente con el Acuerdo Nº 74 adoptado en Sesión Ordinaria Nº568 del Concejo Municipal de fecha 6 de junio de 2007, en el Diario Oficial. Asimismo, publíquese el Acuerdo del Concejo Municipal en un diario de prensa escrito, de amplia circulación en la comuna.
