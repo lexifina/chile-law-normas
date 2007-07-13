@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Promoción y Acción Social", que podrá usar también el nombre "O.N.G. Qallaykuy", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 14.277, con fecha 14 de agosto de 2006, y la escritura pública de fecha 23 de octubre de 2006, ambos ante el Notario Público de Santiago, don Félix Jara Cadot.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
