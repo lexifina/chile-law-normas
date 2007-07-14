@@ -1,0 +1,6 @@
+# Resolución 123 AFECTA de 2006, Gobierno Regional Vi Región del Libertador General Bernardo O\u2019higgins: APRUEBA MODIFICACION DEL PLAN REGULADOR INTERCOMUNAL DE RANCAGUA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=262671&idVersion=2007-07-14>
+- Date: 2007-07-14 (LeyChile (BCN), versión «Única» vigente desde el 14 de julio de 2007 (2007-07-14); publicada en el Diario Oficial el 14 de julio de 2007, promulgada el 31 de octubre de 2006)
+- Text layer: html
+- Units: full text (no article headings found)
