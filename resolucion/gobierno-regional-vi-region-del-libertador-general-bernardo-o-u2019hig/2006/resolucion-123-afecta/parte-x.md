@@ -1,0 +1,3 @@
+1. Téngase por aprobada la Modificación del Plan Regulador Intercomunal de Rancagua.
+2. Promúlgase y llévese a efecto la Modificación del Plan Regulador Intercomunal de Rancagua.
+3. Remítase el Plano PRIR 1, junto con un ejemplar de la Memoria Explicativa conteniendo la Ordenanza y de la publicación en el Diario Oficial de la resolución aprobatoria del Gobierno Regional del Libertador Bernardo O'Higgins, para que sean archivados en el Gobierno Regional; en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; en la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Libertador Bernardo O'Higgins, y otra en el Conservador de Bienes Raíces correspondiente.
