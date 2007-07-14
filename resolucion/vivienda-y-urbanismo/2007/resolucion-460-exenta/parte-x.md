@@ -1,35 +1,35 @@
 1°.- Llámase a Postulación para el otorgamiento de subsidios habitacionales en la modalidad del Sistema de Subsidio Habitacional Rural, en su Titulo I, por el monto de Unidades de Fomento (U.F.) que en cada caso se indica, conforme a las disposiciones del D.S.N° 117 (V. y U.), de 2002, y sus modificaciones:
 Región Monto UF
-1 25.902
-2 9.231
-3 55.042
-4 239.133
-5 173.915
-6 145.006
-7 379.161
-8 242.835
-9 71.335
-10 265.960
-11 14.020
-12 8.302
+1 25.902,0
+2 9.231,0
+3 55.042,0
+4 239.133,0
+5 173.915,0
+6 145.006,0
+7 451.415,0
+8 250.785,5
+9 92.865,0
+10 265.960,0
+11 14.020,0
+12 8.302,0
 13 42.293,5
-País 1.672.135,5
+Total País 1.773.870,0
 2°.- Llámase además a Postulación para el otorgamiento de subsidios habitacionales en la modalidad del Sistema de Subsidio Habitacional Rural, en su Título II, por el monto de Unidades de Fomento (U.F.) que en cada caso se indica, conforme a las disposiciones del D.S.N° 117 (V. y U.), de 2002, y sus modificaciones:
 Región Monto UF
-1 5.891
-2 0
-3 9.510
-4 99.204
-5 42.770
-6 153.026
-7 0
-8 22.567
-9 46.112
-10 44.212
-11 0
-12 0
-13 213.258
-País 636.550
+1 5.891,0
+2 0,0
+3 9.510,0
+4 99.204,0
+5 42.770,0
+6 153.026,0
+7 0,0
+8 14.616,5
+9 24.582,0
+10 44.212,0
+11 0,0
+12 0,0
+13 141.004,5
+Total País 534.816,0
 3º.- De acuerdo a lo dispuesto en el artículo 5° del D.S. N° 117 (V. y U.), de 2002, el "período de postulación" para los llamados de subsidio habitacional dispuestos en los números 1º y 2º de esta Resolución, se extenderá desde el 1 de febrero al 30 de noviembre del año 2007, ambas fechas incluidas, período durante el cual se podrán ingresar los antecedentes requeridos al Banco de Proyectos.
 Se efectuarán procesos de selección en forma mensual con los postulantes o proyectos previamente calificados con anterioridad al inicio de cada proceso, cada uno de los cuales se realizará el último día hábil de cada mes, a partir del mes de marzo del año 2007, hasta agotar la totalidad de los recursos dispuestos para la región en cada Titulo según lo indicado en los números 1º y 2º de esta Resolución.
 La selección de los postulantes y proyectos se hará en base al orden de prelación de éstos, de acuerdo al respectivo proceso de selección en que participen.
