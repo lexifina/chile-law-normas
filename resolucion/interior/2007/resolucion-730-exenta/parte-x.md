@@ -1,0 +1,1 @@
+Proclámase a don Mario Segundo Tuki Hey, don Raúl Teao Hey, don Jorge Emilio Pont Chávez, doña Luz del Carmen Zasso Paoa y don Marcelo Icka Paoa, como miembros representantes de la comunidad Rapa Nui o Pascuense en la Comisión de Desarrollo de Isla de Pascua por un periodo de cuatro años.
