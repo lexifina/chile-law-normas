@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal del Banco Internacional", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 5635-2006, de fecha 18 de julio de 2006, y la escritura pública de fecha 11 de enero de 2007, ambos ante el Notario Público de Santiago doña María Virginia Wielandt Covarrubias, suplente del titular don Patricio Raby Benavente.
