@@ -1,0 +1,2 @@
+1.- Modifícase el párrafo 2º del número 7 del decreto Nº 19 de 2007 del Ministerio del Trabajo y Previsión Social reemplazándolo por el siguiente:
+"Para la línea de acción señalada en la letra d) del punto 3 anterior, se privilegiará a aquellas entidades sin fines de lucro que tengan como objetivo principal la promoción de la negociación colectiva y cuenten con el patrocinio de organizaciones sindicales de grado superior de nivel nacional.".
