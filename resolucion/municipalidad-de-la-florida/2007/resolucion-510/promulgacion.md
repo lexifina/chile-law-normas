@@ -1,0 +1,1 @@
+Anótese, comuníquese, manténgase una copia íntegra de este texto en la Oficina de Partes y Archivo, Sugerencias y Reclamos y hecho, archívese.- María Loreto Silva Rebeco, Administradora Municipal.- Dina Castillo González, Secretaria Municipal.
