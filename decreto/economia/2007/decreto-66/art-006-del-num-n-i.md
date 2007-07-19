@@ -1,0 +1,1 @@
+Artículo 6º. Las instalaciones de gas en servicio que reciban suministro de alguno de los tipos de gases señalados en el artículo 1º de este reglamento, deberán ser inspeccionadas por entidades de certificación de instalaciones de gas, mencionadas en el artículo anterior, debidamente registradas en la Superintendencia.

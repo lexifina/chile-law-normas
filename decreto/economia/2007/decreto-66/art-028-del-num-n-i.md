@@ -1,0 +1,1 @@
+Artículo 28. Las empresas de gas deberán otorgar suministro provisorio a una Instalación Interior de Gas, de acuerdo a las condiciones y requisitos establecidos en el "Reglamento de Servicio de Gas de Red" o disposición que lo reemplace.

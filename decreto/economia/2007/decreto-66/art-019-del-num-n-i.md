@@ -1,0 +1,1 @@
+Artículo 19. Las empresas constructoras o propietario primer vendedor, deberán cumplir con lo establecido en el artículo 5.9.3 de la "Ordenanza General de Urbanismo y Construcciones" o disposición que la reemplace.
