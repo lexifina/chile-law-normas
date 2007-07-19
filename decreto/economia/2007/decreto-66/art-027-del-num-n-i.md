@@ -1,0 +1,1 @@
+Artículo 27. Las empresas de gas que ejecuten o requieran intervenir instalaciones de gas, por cuenta propia o de terceros, las deberán realizar de acuerdo al presente reglamento y demás disposiciones legales, reglamentarias y técnicas.

@@ -1,0 +1,1 @@
+Artículo 31. En caso de suspensión de suministro de gas por parte de la empresa, deberá tomar las precauciones necesarias y suficientes para evitar que el consumidor o usuario pueda otorgarse suministro de gas por su cuenta.
