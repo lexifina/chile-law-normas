@@ -1,0 +1,1 @@
+Artículo 23. Los fabricantes, importadores y comercializadores representantes de marca de artefactos a gas, son responsables de mantener capacitados a sus servicios técnicos en todas las materias relacionadas con la conexión, operación y mantenimiento de sus artefactos, conservando registro de ello.

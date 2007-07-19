@@ -1,0 +1,1 @@
+Artículo 20. Las empresas constructoras deberán ejecutar las partes de las instalaciones de gas que les correspondan, incluidas las obras complementarias, de acuerdo a las especificaciones técnicas de diseño del proyecto de la instalación respectiva y a las disposiciones del presente reglamento.
