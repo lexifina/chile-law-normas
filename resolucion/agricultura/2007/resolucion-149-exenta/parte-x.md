@@ -1,7 +1,8 @@
 1. Modifícase la resolución Nº 144, de 2007, en el sentido que se establece como nueva área reglamentada el polígono de 34 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
-DATUM: PSAD-56
-COORDENADAS UTM
-Vértice Este Norte
+DATUM: PSAD 56 (HUSO 19)
+Coordenadas UTM
+Vértice
+Este Norte
 1 368990 6963050
 2 367736 6963386
 3 365495 6964680
@@ -16,11 +17,11 @@ Vértice Este Norte
 12 363138 6978803
 13 364202 6979548
 14 365379 6980097
-15 367927 6980546
-16 369221 6980433
-17 370475 6980097
-18 372291 6979625
-19 373468 6979076
+15 367939 6980692
+16 369269 6980794
+17 370711 6980636
+18 372497 6979994
+19 373577 6979259
 20 375450 6977413
 21 376522 6975648
 22 377493 6974358
@@ -33,7 +34,7 @@ Vértice Este Norte
 29 377541 6966684
 30 376796 6965620
 31 375878 6964702
-35 374814 6963957
+32 374814 6963957
 33 372383 6963072
 34 371089 6962959
 2. Esta nueva área reglamentada se considera como tal desde el 4 de abril de 2007, fecha de la detección que modificó las coordenadas UTM.
