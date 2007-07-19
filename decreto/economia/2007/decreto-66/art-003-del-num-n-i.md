@@ -1,0 +1,1 @@
+Artículo 3º. La Superintendencia de Electricidad y Combustibles, en adelante, la Superintendencia, es el organismo encargado de fiscalizar y supervigilar el correcto y oportuno cumplimiento del presente reglamento.

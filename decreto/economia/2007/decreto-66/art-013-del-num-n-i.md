@@ -1,0 +1,1 @@
+Artículo 13. El Instalador de Gas, con el propósito de garantizar la factibilidad del proyecto de una instalación de gas, deberá tener en cuenta los proyectos de otras especialidades, asociados a dicha instalación, entre otros, los del ámbito eléctrico, sanitario o de comunicaciones.
