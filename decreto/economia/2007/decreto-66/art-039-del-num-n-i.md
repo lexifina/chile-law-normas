@@ -1,0 +1,1 @@
+Artículo 39. El propietario o consumidor deberá otorgar las facilidades correspondientes a la Superintendencia, Entidades de Certificación de Instalaciones de Gas, Organismos de Certificación de medidores, empresas de gas, para comprobar el estado de las instalaciones de gas o verificar sus condiciones operacionales.
