@@ -1,2 +1,2 @@
-1.- Prohíbese, la circulación de todo tipo de vehículos motorizados por la calzada norte de Av. Senador Jaime Guzmán, entre las calles Maruri y Caupolicán, de la comuna de Renca, desde el día 23 de enero de 2007 y hasta el 31 de julio del mismo año.
+1º Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada sur de Av. Senador Jaime Guzmán, entre calles Maruri y Caupolicán, comuna de Renca, desde el día 10 de julio de 2007 y hasta el 31 de diciembre del presente año.
 2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
