@@ -1,0 +1,1 @@
+Artículo 17. El Instalador de Gas, al término de la ejecución de la Instalación Interior de Gas, deberá verificar que ésta corresponda al proyecto final, incluido su plano definitivo de como ha sido construida la instalación ("As built").

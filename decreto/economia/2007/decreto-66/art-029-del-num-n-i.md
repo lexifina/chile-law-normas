@@ -1,0 +1,1 @@
+Artículo 29. Las empresas de gas, previo a otorgar suministro definitivo, deberán verificar que la instalación de gas, a la cual otorgará suministro, según el tipo de que se trate, cumplan los requisitos sobre puesta en servicio establecidos en el artículo 87 del presente reglamento.
