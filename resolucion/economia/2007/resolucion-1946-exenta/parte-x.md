@@ -1,0 +1,8 @@
+Por resolución exenta Nº 1.946 de 28 de junio de 2007 de esta Subsecretaría, autorízase a PESCA CHILE S.A. para realizar actividades extractivas en alta mar con la nave "Cote Saint Jacques", cuyas características náuticas son las siguientes:
+Señal distintiva CB-5117.
+Puerto de matrícula Valparaíso.
+Matrícula 2787.
+Eslora de arqueo 43,56 m.
+T.R.G. (Internacional) 606,00.
+Manga 10,00 m.
+Puntal 7,00 m.
