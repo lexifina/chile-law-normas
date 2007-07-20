@@ -1,7 +1,7 @@
 1.- Apruébanse las Bases Administrativas Generales, Especificaciones Técnicas, Documentos Anexos y Calendario Resumen, debidamente visados por las unidades competentes para el llamado a propuesta pública de la concesión denominada "Servicio de Recolección Transporte y Descarga Intermedia o Final de los Residuos Sólidos Domiciliarios de la Comuna de La Florida"; antecedentes todos que se entienden formar parte de esta resolución para todos los efectos legales. Podrán presentarse a la licitación las personas naturales o jurídicas que cumplan con los requisitos establecidos en las Bases que se encuentren previamente inscritos en "Chile Compras".
 2.- Publíquese en el portal "Chile Compras" el día 17 de julio de 2007.
 3.- Publíquese aviso en dos diarios de mayor circulación en la Región Metropolitana y publíquese en el Diario Oficial, el texto íntegro de la presente resolución, que llama a propuesta pública de la concesión denominada "Servicio de Recolección Transporte y Descarga Intermedia o Final de los Residuos Sólidos Domiciliarios de la Comuna de La Florida".
-4.- Las consultas se podrán formular hasta las 17:00 horas del día 30 de agosto de 2007, en soporte digital a través del foro del portal Chile Compras.
+4.- Las consultas se podrán formular hasta las 14:00 horas del día 30 de agosto de 2007, en soporte digital a través del foro del portal Chile Compras.
 5.- Las aclaraciones serán a través del foro del mismo portal el día 10 de septiembre de 2007.
 6.- La apertura del portal de Chile Compras será el 17 de septiembre de 2007 a las 12:00 horas de cierre del portal.
 7.- La entrega de sobres será el día 17 de septiembre de 2007, desde las 9:00 horas hasta las 11:45 horas, en la Oficina de Partes, Avenida Vicuña Mackenna Nº 7210.
