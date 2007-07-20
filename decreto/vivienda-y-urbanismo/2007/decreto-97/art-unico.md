@@ -1,0 +1,6 @@
+Artículo único.- Modifícase el DS Nº 255 (V. y U.), de 2006, en la siguiente forma:
+1. Reemplázase el inciso segundo del artículo 3°, por el siguiente:
+"Mediante resoluciones del Ministro de Vivienda y Urbanismo, visadas por la Dirección de Presupuestos del Ministerio de Hacienda, se fijará anualmente la cantidad de recursos que se destinarán a financiar los subsidios de este Programa. De la cantidad de recursos dispuesta a nivel nacional, podrá reservarse hasta un 30% para la atención extraordinaria de personas inscritas en el registro regulado por el DS Nº 62 (V. y U.), de 1984, mediante resoluciones fundadas del Ministro de Vivienda y Urbanismo, en las cuales se podrá eximir de uno o más requisitos exigidos por el presente reglamento.".
+2. Agrégase la siguiente oración a la letra g) del artículo 16, reemplazando previamente por un punto el punto y coma con que finaliza dicha letra:
+"Excepcionalmente el SERVIU podrá actuar como Prestador de Servicios de Asistencia Técnica cuando no se cuente con personas inscritas en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo o con Municipios dispuestos a patrocinar un proyecto.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
