@@ -1,0 +1,2 @@
+Artículo 40º
+En caso que un cliente con opción tarifaria con cargo adicional de invierno hubiere sido sujeto de los pagos a que se refiere el Artículo 23º por variaciones de consumo practicadas en los meses de octubre a abril, el límite de invierno que se establezca para el cliente en función de los consumos en los meses indicados se calculará substituyendo el consumo efectivo de cada mes afecto a pago por el respectivo consumo de referencia determinado para el cliente en el mes correspondiente.

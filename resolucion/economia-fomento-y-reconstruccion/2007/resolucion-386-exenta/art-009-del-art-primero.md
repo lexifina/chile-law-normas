@@ -1,0 +1,4 @@
+Artículo 9º
+A efectos de lo indicado en el artículo precedente, las generadoras podrán ofrecer a los consumidores señalados, en forma individual a algunos de ellos, o mediante una convocatoria general a través de los medios que éstas estimen, el efectuar los convenios a que se refiere el artículo anterior.
+Las condiciones de estos convenios, tales como el plazo de duración, los incentivos a otorgar, los criterios, la forma y los períodos requeridos para registrar y computar las reducciones o aumentos de consumo según sea el caso, y las demás cláusulas a incluir en ellos, tales como cláusulas penales u otras, serán libremente acordadas entre cada generador y el consumidor respectivo.
+Los convenios que se efectúen entre generadores y consumidores conforme lo dispuesto en el inciso precedente requerirán el consentimiento expreso del consumidor correspondiente mediante su suscripción, condición sin la cual el convenio carecerá de validez.
