@@ -1,0 +1,3 @@
+Artículo 13º
+Las ofertas deberán publicarse en uno o más diarios de amplia circulación en la zona geográfica, provincia o comuna en la cual se localizan los consumidores pertenecientes al Grupo de Consumo al cual la oferta va dirigida. Lo anterior, sin perjuicio de la difusión que respecto de ella los generadores estimen necesario efectuar a través de otros medios de comunicación. La publicación deberá efectuarse al menos durante dos días consecutivos.
+Se exceptuarán de lo dispuesto en el inciso anterior las ofertas dirigidas a consumidores finales abastecidos desde instalaciones de generación-transporte, en cuyo caso el generador que corresponda deberá comunicar la oferta por escrito a cada uno de estos consumidores.

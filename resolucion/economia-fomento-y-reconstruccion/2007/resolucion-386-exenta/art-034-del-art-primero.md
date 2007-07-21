@@ -1,0 +1,3 @@
+Artículo 34
+Los costos de implementación semanales derivados de ofertas dirigidas a usuarios de capacidad conectada inferior a 500 kW, serán remunerados en partes iguales por cada generadora que mantenga una oferta vigente en la semana correspondiente. Al momento de informar los costos a remunerar por los generadores que corresponda, la distribuidora deberá adjuntar las facturas correspondientes a la componente CPSTR del costo, si fuere el caso.
+Los costos de implementación de los convenios con usuarios de capacidad superior a 500 kW, serán solventados por los respectivos generadores titulares de estos convenios.
