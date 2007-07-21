@@ -1,0 +1,2 @@
+Artículo 21º
+Las mediciones que se practiquen a efectos de computar las reducciones o aumentos de consumo que se produzcan en respuesta las ofertas dirigidas a los usuarios de menos de 500 kW, serán las que se registren conforme a los procesos de lectura y facturación habituales ejecutados por las concesionarias de distribución o por los propios generadores según se trate respectivamente del caso 1 ó 2 a que se refiere el Artículo 2º.
