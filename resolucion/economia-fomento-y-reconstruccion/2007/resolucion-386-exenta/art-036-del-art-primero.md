@@ -1,0 +1,9 @@
+Artículo 36º
+La especificación de los grupos de consumo que la distribuidora deberá poner a disposición de los generadores conforme se señala en el Artículo 6º deberá considerar para cada Grupo de Consumo lo siguiente:
+1. Identificación del Grupo de Consumo. Corresponde a un nombre genérico que efectúa una referencia general a la zona correspondiente. Dicho denominador será consignado en la boleta del usuario correspondiente conforme se señala en el Artículo 6º.
+2. Identificación de los puntos de suministro vinculados al Grupo de Consumo, especificando nombre de la subestación correspondiente, y barras de suministro.
+3. Número total de clientes finales sometidos a regulación de precios localizados en el Grupo de Consumo, separados en clientes con capacidad conectada inferior y superior o igual a 500 kW, y desglosados por opción tarifaria.
+4. Serie de consumo mensual promedio de cada opción tarifaria en el Grupo de Consumo para los últimos 24 meses, para usuarios con capacidad conectada inferior a 500 kW.
+5. Identificación de cada uno de los clientes regulados de capacidad conectada igual o superior a los 500 kW pertenecientes al Grupo de Consumo.
+Se incluirá la razón social del cliente, su dirección, la opción tarifaria y la serie de consumo mensual para los últimos 24 meses.
+En todo caso, la información a que se refiere el número 5 del presente artículo, sólo podrá ser puesta a disposición de los generadores que corresponda previo consentimiento expreso del cliente respectivo, y ante consulta por escrito de la distribuidora que le da suministro. El formato de consulta al cliente que deberá ser utilizado por las distribuidoras a estos efectos deberá ser aprobado por la Comisión antes de su utilización, y copia de las respuestas correspondientes, deberán ser remitidas a dicho organismo.

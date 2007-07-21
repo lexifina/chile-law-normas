@@ -1,0 +1,3 @@
+Artículo 11º
+Independientemente de las condiciones pactadas, corresponderá a la empresa concesionaria efectuar las lecturas de consumo respecto de las cuales serán determinadas las reducciones o aumentos practicadas por el consumidor respectivo.
+Estas lecturas podrán ser las mismas practicadas para el registro y facturación del consumo del cliente, o vinculadas a las mediciones especiales que sean requeridas conforme lo pactado en el convenio. En este último caso, los costos adicionales que dichas lecturas y/o mediciones especiales importen a la empresa concesionaria, serán de cargo del generador y su monto será determinado conforme se señala en el Artículo 31º y siguientes.

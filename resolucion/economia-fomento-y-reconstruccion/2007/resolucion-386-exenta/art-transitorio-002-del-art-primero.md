@@ -1,0 +1,3 @@
+Artículo 2º
+Las empresas generadoras están facultadas para efectuar ofertas y/o convenios destinados a lograr aumentos o reducciones de consumo de clientes sometidos a regulación de precios abastecidos desde instalaciones de empresas distribuidoras que se encuentren en la situación de suministro prevista en el Artículo 27º Transitorio de la Ley General de Servicios Eléctricos.
+En este caso, y a efecto de los procedimientos de imputación a que se refiere el Capítulo 5 de la presente resolución, se entenderá que las generadoras participan del abastecimiento de las distribuidoras señaladas en la proporción que prevén las normas que regulan la aplicación de lo dispuesto en el señalado Artículo 27º Transitorio.
