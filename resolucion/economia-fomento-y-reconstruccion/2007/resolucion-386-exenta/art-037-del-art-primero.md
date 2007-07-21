@@ -1,0 +1,6 @@
+Artículo 37º
+El Consumo de Referencia (Fk) de cada cliente se establecerá para cada período "k" de facturación conforme la siguiente expresión:
+VER DIARIO OFICIAL 21.07.2007 PAG. 8
+En caso en que en alguno de los períodos j considerados en la expresión anterior existiere ofertas por aumento o reducción de consumos dirigidas al cliente, o correspondiere a un período con racionamiento, se reemplazará la demanda Dj por Fj.
+En el caso en que para algún cliente, vista su antigüedad, no se disponga de registros de consumo suficientes para la determinación de Fk en las condiciones señaladas, la distribuidora estimará los antecedentes faltantes conforme la potencia leída o contratada del cliente, según corresponda, su opción tarifaria, y el factor de carga de clientes de similares características dentro de la opción tarifaria correspondiente. Asimismo, para clientes que no contaren con historia de consumo, la distribuidora determinará directamente el valor Fk utilizando los mismos criterios.
+En todo caso, será responsabilidad de las distribuidoras mantener registros mensuales de consumo histórico de sus clientes para una ventana móvil de al menos tres años. Esta obligación será exigible a partir de 36 meses contados desde la publicación de la presente resolución.

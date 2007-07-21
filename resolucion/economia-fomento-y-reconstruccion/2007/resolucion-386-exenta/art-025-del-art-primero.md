@@ -1,0 +1,2 @@
+Artículo 25º
+Corresponderá a las empresas concesionarias de distribución imputar a los suministros de cada generador que haya efectuado una oferta dirigida a los usuarios regulados de éstas, los montos agregados de las reducciones o aumentos de consumo que estos usuarios hayan practicado en respuesta a las ofertas señaladas. Esta asignación se realizará a efectos de la facturación a pagar por el suministro de los generadores, así como del cómputo de las correspondientes transferencias entre generadores que deben determinarse en el CDEC respectivo.

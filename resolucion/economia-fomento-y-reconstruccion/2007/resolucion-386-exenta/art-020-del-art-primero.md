@@ -1,0 +1,2 @@
+Artículo 20º
+Una vez formulada la oferta, sea directamente o a través de las empresas distribuidoras en los términos señalados en las disposiciones anteriores, ella se entenderá aceptada tácitamente por parte de los usuarios de menos de 500 kW destinatarios por la sola reducción o aumento del consumo, según el caso, y los generadores quedarán obligados a cumplir las condiciones de precio y demás condiciones ofrecidas para el periodo indicado en sus ofertas.
