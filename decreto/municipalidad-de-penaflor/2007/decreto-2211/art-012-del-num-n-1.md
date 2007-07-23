@@ -1,0 +1,1 @@
+Art. 12º. Las normas precedentes tendrán cabal aplicación tanto para los casos contemplados en la ley 18.287 como en la ley 20.084, haciéndose extensiva a cualquier otra situación análoga de penalidad.
