@@ -1,0 +1,1 @@
+Art. 5º.- La unidad municipal encargada de supervisar el cumplimiento de las resoluciones adoptadas por el Juez respecto de la realización de trabajos comunitarios por los infractores que dicha autoridad señale, será la Dirección de Asesoría Jurídica, quien delegará esta facultad al Director que corresponda según la naturaleza de los trabajos elegidos por el infractor.

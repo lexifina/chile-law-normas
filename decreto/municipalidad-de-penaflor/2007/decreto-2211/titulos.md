@@ -1,0 +1,1 @@
+1.- Apruébase el texto refundido de la Ordenanza sobre Trabajos en Beneficio de la Comunidad para Cumplir Sentencias Dictadas por los Tribunales de Justicia, que sigue: ORDENANZA SOBRE TRABAJOS EN BENEFICIO DE LA COMUNIDAD PARA CUMPLIR SENTENCIAS DICTADAS POR LOS TRIBUNALES DE JUSTICIA
