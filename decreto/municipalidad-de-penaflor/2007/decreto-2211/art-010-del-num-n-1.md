@@ -1,0 +1,1 @@
+Art. 10º. El Director de Asesoría Jurídica informará al Juez correspondiente, cualquier situación de incumplimiento por parte de las personas que deban realizar trabajos en beneficio de la comunidad, al término del periodo fijado por el tribunal.
