@@ -1,0 +1,1 @@
+Reconócense los Estados de Coahuila, Durango, Jalisco, Nayarit, Nueva León, Tamaulipas y la Región Lagunera de los Estados Unidos de México como zonas libres de Peste Porcina Clásica, para los efectos de intercambios comerciales de porcinos, productos y subproductos de origen porcino.
