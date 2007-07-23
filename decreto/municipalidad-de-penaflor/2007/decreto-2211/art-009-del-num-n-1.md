@@ -1,0 +1,1 @@
+Art. 9º.- El Director de Asesoría Jurídica informará al Tribunal, el cumplimiento de los trabajos en los días ordenados por el Juez. El informe señalado deberá emitirse y entregarse, dentro del tercer día hábil siguiente a la ejecución de la última jornada de trabajo realizada por la persona beneficiada.

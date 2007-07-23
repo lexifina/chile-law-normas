@@ -1,0 +1,1 @@
+Art. 3º.- Los trabajos señalados en días lunes a sábado, se considerarán en horario de 8:30 a 18:00 horas como máximo, sin perjuicio del establecimiento de otros horarios a convenir, atendidas las disponibilidades del infractor y del municipio.
