@@ -1,8 +1,0 @@
-ESTABLECE PROCEDIMIENTOS DE CONTROL PARA LA PESQUERIA MERLUZA DEL SUR, ADMINISTRADO BAJO REGIMEN ARTESANAL DE EXTRACCION EN LA XI REGION
-Núm. 24 exenta.- Valparaíso, 16 de enero de 2006.- Visto: Lo dispuesto en el DS 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el DFL Nº 5, de 1983; la ley 19.880; la resolución Nº 520, de la Contraloría General de la República; los decretos Nº 114, Nº 392, Nº 1.306 y Nº 1.564, de 2005, y Nº 36, de 2006, todos del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones Nº 4.526, de 2005; Nº 77 y Nº 81, ambas de 2006, todas de la Subsecretaría de Pesca; las resoluciones Nº 18, de 2005, y Nº 1, de 2006, ambas del Servicio Nacional de Pesca.
-Considerando:
-Que, en conformidad con el decreto exento Nº 114, modificado mediante decretos exentos Nº 392 y Nº 1.306, todos de 2005, y decreto exento Nº 36, de 2006, todos del Ministerio de Economía, Fomento y Reconstrucción, se ha establecido el Régimen Artesanal de Extracción para la pesquería artesanal de la Merluza del sur en aguas interiores de la XI Región, bajo la modalidad de Organizaciones de Pescadores Artesanales.
-Que, es necesario establecer procedimientos de control de la cuota de captura asignada en conformidad con la medida de administración.
-Que corresponde al Servicio Nacional de Pesca ejecutar la política pesquera nacional y fiscalizar su cumplimiento.
-Que corresponde al Director Nacional de Pesca dictar resoluciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de recursos hidrobiológicos,
-Resuelvo:
