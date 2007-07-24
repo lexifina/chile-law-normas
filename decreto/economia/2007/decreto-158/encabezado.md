@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 69, DE 2006, QUE APRUEBA REGLAMENTO QUE CONTIENE LAS CONDICIONES GENERALES PARA LA FIJACION DE LA TARIFA DE ASEO QUE LAS MUNICIPALIDADES COBRARAN POR EL SERVICIO DE EXTRACCION USUAL Y ORDINARIA DE RESIDUOS SOLIDOS DOMICILIARIOS
+Núm. 158.- Santiago, 14 de mayo de 2007.- Vistos: Lo dispuesto en el artículo 32, Nº 6 de la Constitución Política de la República de Chile; los artículos 6º al 9º del decreto ley Nº 3.063, de 1979, modificados por las leyes Nºs 19.704 y 20.033; el decreto Nº 69, del año 2006, del Ministerio de Economía, Fomento y Reconstrucción; y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+1.- Que la ley Nº 20.033, en su artículo 4º número 13, a) y b), modificó la fecha de publicación de las ordenanzas municipales, por lo que se hace necesario ajustar el procedimiento seguido para fijar tarifas por parte de los Municipios establecido en el artículo 3º del decreto Nº 69, del año 2006, del Ministerio de Economía, Fomento y Reconstrucción;
+2.- Que sólo una parte de los Municipios del país cuentan con la capacitación necesaria para la correcta aplicación de este reglamento, y en consecuencia se hace necesario contar con más tiempo para completar esta capacitación a nivel nacional,
+Decreto:
