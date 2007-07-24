@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alejandro Ferreiro Yazigi, Ministro de Economía, Fomento y Reconstrucción.- Belisario Velasco Baraona, Ministro del Interior.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.
+Lo que transcribe para su conocimiento.- Le saluda atentamente a usted, Ana María Correa López, Subsecretaria de Economía.
