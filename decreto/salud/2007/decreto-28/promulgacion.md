@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- María Soledad Barría Iroume, Ministra de Salud.- Belisario Velasco Baraona, Ministro del Interior.- María Olivia Recart Herrera, Ministra de Hacienda Subrogante.

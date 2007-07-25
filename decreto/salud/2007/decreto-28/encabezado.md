@@ -1,0 +1,4 @@
+MODIFICA DECRETO N° 153, DE 2006
+Núm. 28.- Santiago, 9 de febrero de 2007.- Visto: lo dispuesto en los artículos 1°, 4° y 7° del DFL N° 1 de 2005, del Ministerio de Salud; en los artículos 28, 29, 30 y 49 de la ley N° 19.378, Estatuto de Atención Primaria de Salud Municipal; en los decretos Nos. 1.889 y 2.296, ambos de 1995, del Ministerio de Salud, y
+Considerando: La necesidad de reparar la equivocación detectada en el decreto N° 153, de 2006, del Ministerio de Salud, incluyendo a las comunas de la Región del Maule y Ñuble que, por un error, fueron omitidas en la distribución de fondos para el pago de la asignación de desempeño difícil en la atención primaria de salud, y excluyendo las comunas de Catemu y Los Andes, incluidas equivocadamente, corrigiendo a causa de ello, la distribución general de estos recursos entre las demás comunas,
+Decreto :
