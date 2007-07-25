@@ -1,0 +1,2 @@
+Comuníquese al Departamento Legal, Operaciones, Administración, Finanzas, Planificación, de Personas, y sucursales, a la Dirección Regional INP V Región de Valpaaíso y a sus Subdepartamentos Legal y Operaciones; a las Divisiones Auditoría y Control y Comunicaciones.
+Regístrese y distribúyase por Secretaría General.- Rafael del Campo Mullins, Director Nacional Instituto de Normalización Previsional.
