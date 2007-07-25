@@ -72,7 +72,8 @@ x) Asociación Gremial de pescadores Artesanales Caleta Lota-A.G. APESCA LOTA, R
 y) Asociación Gremial de Armadores Pesqueros Artesanales de Lebu, Registro de Asociaciones Gremiales 356-8:147 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 132 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 15 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007
-z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de 2004, citado en Visto:
+z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de
+2004, citado en Visto:
 Anchoveta
 Ene-Abril May-Ago Sep-Dic Total
 Cuota Residual 2.748 324 162 3.234
@@ -115,8 +116,10 @@ l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta 
 - 19 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical único 08.06.024: 0,017 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 0,015 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
-- 0,002 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-n) ELIMINADO o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 371 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0,002 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de
+diciembre de 2007.
+n) ELIMINADO
+o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 371 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 334 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 0,045 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -160,8 +163,7 @@ a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 1.- 
 b) En el evento que las fracciones señaladas en el numeral 1.- de la presente resolución, sean extraídas antes del término del respectivo período autorizado, se deberán suspender las actividades extractivas sobre el recurso respectivo;
 c) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados;
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo se descontarán de la fracción autorizada para el período siguiente a la misma organización; y
-e) Los remanentes no capturados de la fracción se someterán a las siguientes reglas:
-1. Caso de los remanentes no capturados al término del primer período: acrecerán a la cuota asignada a la organización respectiva para el segundo período;
+e) Los remanentes no capturados de la fracción se someterán a las siguientes reglas: 1. Caso de los remanentes no capturados al término del primer período: acrecerán a la cuota asignada a la organización respectiva para el segundo período;
 2. Caso de los remanentes no capturados al término del segundo período por organizaciones sometidas al Régimen Artesanal de Extracción que tengan asignada una cuota igual o superior a 1%, y que hayan capturado 70% o menos de la cuota asignada al término de dicho pe-ríodo:
 i) el 50% de los remanentes calculados de la diferencia entre la cuota capturada y el 70% de la misma, será redistribuido para el período siguiente. Dicha redistribución se efectuará a favor de las organizaciones de pescadores artesanales que hayan capturado un 70% o más de la fracción autorizada en el segundo período.
 ii) el 50% restante de los remanentes no capturados en el segundo período acrecerán a la cuota asignada a la organización respectiva para el período siguiente; y
