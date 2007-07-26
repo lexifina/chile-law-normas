@@ -1,0 +1,1 @@
+CERTIFICADO Nº 530 María Andrea Guzmán Rodríguez, Secretario Municipal (S), certifica que, en sesión ordinaria Nº 81, celebrada el día jueves 7 de junio de 2007, el Honorable Concejo Municipal de San Joaquín aprobó, por unanimidad, el Plano Seccional "Vicuña Mackenna Nº 01/07".- San Joaquín, 11 de junio de 2007.
