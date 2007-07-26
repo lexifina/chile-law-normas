@@ -1,0 +1,1 @@
+CERTIFICADO Nº 531 María Andrea Guzmán Rodríguez, Secretario Municipal (S), certifica que, en sesión ordinaria Nº 81, celebrada el día jueves 7 de junio del 2007, el Honorable Concejo Municipal de San Joaquín aprobó, por mayoría, el Plano Seccional "Avenida Salvador Allende Nº 02/07".- San Joaquín, 11 de junio de 2007.
