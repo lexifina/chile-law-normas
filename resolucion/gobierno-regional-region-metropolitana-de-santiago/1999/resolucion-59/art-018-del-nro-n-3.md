@@ -1,1 +1,2 @@
-Artículo 18.- En los predios cuyos deslindes constituyen límites entre áreas de edificación, o enfrenten calles en que se encuentren dos áreas de edificación diferentes, se aplicarán las condiciones sobre rasantes, distanciamientos mínimos, y adosamientos reglamentadas para el área más restrictiva.
+Artículo 18.- DEROGADO MEDIANTE MODIFICACION
+AL PRCV Nº 17
