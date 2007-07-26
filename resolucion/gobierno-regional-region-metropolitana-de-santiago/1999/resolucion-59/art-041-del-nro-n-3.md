@@ -164,7 +164,8 @@ En el territorio comunal se consideran los siguientes:
 Los proyectos que se emplacen en estos Parques adyacentes a sistemas viales metropolitanos y/o fajas de protección de cauces de agua, deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.3.4.
 o.- E-e4: Edificación Especial Nº 4 Areas Verdes Complementarias
 Corresponden a recintos de carácter público o privado según se establece en el art. 5.2.4. de la Ordenanza del Plan Regulador Metropolitano de Santiago y corresponden a:
-Equipamiento Recreacional Deportivo Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
+Equipamiento Recreacional Deportivo
+Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
 En el territorio comunal se establecen las siguientes:
 - Club de Polo San Cristóbal -1 M.E. de Balaguer 5561
 - Club de Polo San Cristóbal -2 Sta. María 5600
@@ -256,7 +257,11 @@ En primer piso no se autoriza la construcción de departamentos de uso residenci
 Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en las Normas Generales de Edificación de la Ordenanza Local en todos sus artículos.
 Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en el artículo 8.4.1.3 de la Ordenanza del PRMS, respecto a las limitaciones establecidas para las áreas de Resguardo de Aeropuertos, Aeródromos y Radio Ayudas.
 t.- Area E-Ae 4: Edificación Aislada especial Nº 4, Loteos Santa Teresa y El Portezuelo
-1.- Esta Area comprende los terrenos delimitados por el polígono A-B-C-D-E-FG-H-I-J-K-L-M-N-Ñ- O-P-Q-R-S-T-U-V-W-X-Y-Z-A1-B1-C1-A, graficado en el Plano MR-13-02 y detallado en el Plano MR-13-07.
+1.- Esta Area comprende los terrenos delimitados
+por el polígono A-B-C-D-E-FG-H-I-J-K-L-M-N-Ñ-
+O-P-Q-R-S-T-U-V-W-X-Y-Z-A1-B1-C1-A, graficado
+en el Plano MR-13-02 y detallado en el Plano
+MR-13-07.
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
 Notas:
 . Esta norma puede usarse solo para edificios de uso residencial.
@@ -267,7 +272,8 @@ Notas:
 Sector 1
 Sector 2
 Sector 3
-3.1 Sector 1 (Polígono A-B-C-D-E-F-G-D1-E1-F1-X-Y- Z-A1-B1-C1-A del Plano MR-13-07)
+3.1 Sector 1 (Polígono A-B-C-D-E-F-G-D1-E1-F1-X-Y-
+Z-A1-B1-C1-A del Plano MR-13-07)
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
 Notas:
 . El área libre deberá ubicarse a nivel del terreno natural o en otros planos que estén directamente comunicados con el área libre a nivel del terreno.
@@ -297,7 +303,8 @@ Notas:
 3.3.2 Para los usos de Equipamiento permitidos (incluido o no la clase Servicios), se deberá utilizar la siguiente tabla:
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 33.
 Notas:
-(1) En este sector se establecen algunos distanciamientos a medianeros especiales, según plano MR-13-08.
+(1) En este sector se establecen algunos
+distanciamientos a medianeros especiales, según plano MR-13-08.
 . Para la aprobación de proyectos destinados al Uso de Suelo de Equipamiento (excepto Servicios) en cualquiera de los dos Subsectores o parte de ellos, será condición previa que se construya o garantice una solución vial segregada de acceso al Sector 3, desde y hacia la Costanera Norte Av. Santa María.
 . Se deberá proponer una solución vial técnica y económicamente factible para materializar un acceso directo desde la lateral oriente-poniente a Costanera Norte en el sector.
 Se establecen distanciamientos a medianeros especiales especificados en el plano MR-13-08, con destino exclusivamente vial o de Area verde, que separe el sector 3 de los Sectores 1 y 2, y que separe los subsectores 1 y 2 entre sí. Esta superficie será destinada a uso público (5.400 m2 para el Subsector 1 y 8.800 m2 para el Subsector 2), y no podrá ser disminuida, debiendo destinarse todo remanente a Area Verde. Los subsectores 1 y 2 podrán realizar, en estos espacios reservados, la parte de vialidad que los circunda independientes entre sí, pero si lo hacen ambos a la vez, puede no materializarse los distanciamientos especiales determinados en el mismo plano entre los subsectores 1 y 2.
