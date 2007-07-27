@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.151, de 20 de julio de 2007, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 206101032 presentada por CULTIVOS AZULES S.A., para instalar y operar un centro de cultivo ubicado en Canal Hornopirén, al norte de La Arena, X Región.
