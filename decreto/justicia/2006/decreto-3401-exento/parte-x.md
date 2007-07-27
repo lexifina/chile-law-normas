@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Academia de la Lengua Rapa Nui", con domicilio en la provincia de Isla de Pascua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de julio de 2005, 31 de marzo y 7 de septiembre de 2006, otorgadas ante los Notarios Públicos de Isla de Pascua don Jacobo Hey Paoa, la primera, y don Osvaldo Pereira González, las últimas.
