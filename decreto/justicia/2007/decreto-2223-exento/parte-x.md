@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Inclusiva", la que podrá denominarse "Baninclusiva", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 24 de abril de 2007, otorgada ante Notario Público de Santiago don Patricio Zaldívar Mackenna.
