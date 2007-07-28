@@ -1,0 +1,4 @@
+1.- Elimínese del artículo 2º de la Ordenanza Municipal sobre Patentes de Alcoholes y Horario de Funcionamiento de Establecimiento de Expendio de Bebidas Alcohólicas, la referencia al "Servicio de Salud Metropolitano del Ambiente", y sustitúyase por "Servicio de Salud Sexta Región".
+2.- Elimínese de la letra c) del artículo 5º, la referencia al horario de funcionamiento en día sábado y feriados, donde dice "el cierre será 24:00 horas del día siguiente", debe decir "el cierre será a las 24:00 horas".
+3.- Déjese sin efecto publicación efectuada en diario El Rancagüino con fecha 21/08/06, de conformidad a lo decretado precedentemente.
+4.- Publíquese ordenanza municipal sobre Patentes de Alcoholes y Horario de Funcionamiento de Establecimiento de Expendio de Bebidas Alcohólicas, en el Diario Oficial, cuyo texto corregido se anexa al presente decreto.
