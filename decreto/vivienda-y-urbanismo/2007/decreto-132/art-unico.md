@@ -1,0 +1,3 @@
+Artículo único.- Agrégase el siguiente artículo transitorio al D.S. N° 63 (V. y U.) de 1997:
+"Artículo transitorio.- El requisito de haber asistido a los cursos de capacitación que señala el inciso segundo del artículo 6° del D.S. N°63 (V. y U.), de 1997, agregado por el número 5 del artículo único del D.S.N°95 (V. y U.), de 2007, para inscribirse en 4ª. Categoría sin acreditar experiencia, no será exigible hasta que mediante resoluciones del Ministro de Vivienda y Urbanismo se disponga su aplicación.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
