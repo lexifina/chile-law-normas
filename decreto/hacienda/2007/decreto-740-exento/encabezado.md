@@ -1,0 +1,4 @@
+DEJA SIN EFECTO SOBRETASA ARANCELARIA QUE SEÑALA
+Núm. 740 exento.- Santiago, 25 de julio de 2007.- Vistos: el oficio reservado Nº CD185, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de 23 de julio de 2007; el acta de la sesión Nº 294 de la misma Comisión, celebrada con fecha 19 de julio de 2007, y sus antecedentes;
+Teniendo presente: lo dispuesto en el artículo 7 del decreto con fuerza de ley, DFL Nº 31, de 2005, que aprueba el texto refundido, coordinado y sistematizado de la ley Nº 18.525; el decreto supremo Nº 909, del Ministerio de Hacienda, de 1999; el Nº 1 de la Parte VI del artículo primero del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001, y la resolución Nº 520, de la Contraloría General de la República, de 1996, dicto el siguiente:
+Decreto:
