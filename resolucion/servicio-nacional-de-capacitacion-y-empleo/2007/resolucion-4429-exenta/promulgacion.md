@@ -1,0 +1,1 @@
+- Yasna Neira Altamirano, Jefa Departamento de Capacitación en Empresas.
