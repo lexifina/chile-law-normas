@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.201, de 20 de julio de 2007, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 205111032 presentada por INVERSIONES CONCOTO LIMITADA, hoy Pesquera Los Fiordos Limitada, para instalar y operar un centro de cultivo ubicado en Isla Garrao, costa este, XI Región.
