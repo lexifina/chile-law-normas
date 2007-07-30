@@ -1,0 +1,1 @@
+Artículo décimo quinto.- Interprétase que la restricción de los grados 11º al 17º que establece el artículo 36 de la ley 20.143, se refiere sólo a la planta de directivos de carrera; y declárase como bien pagado a todos los funcionarios pertenecientes a la planta de profesionales o asimilados a ella, el bono que ese artículo establece.
