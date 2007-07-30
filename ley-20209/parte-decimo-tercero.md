@@ -1,0 +1,1 @@
+Artículo décimo tercero.- Los funcionarios a que se refiere el artículo 4º de esta ley que, a la fecha de su publicación, carezcan de licencia de enseñanza media y se encuentren cumpliendo funciones de conductor de ambulancia, tendrán derecho a la bonificación mensual en la medida que accedan a uno de los cupos a que se refiere el inciso cuarto de dicho artículo.
