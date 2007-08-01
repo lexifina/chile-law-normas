@@ -1,0 +1,1 @@
+Artículo único: Confírmase, a contar de la fecha del presente decreto, a don Sergio Solís Mateluna, RUT Nº7.256.370-0, como representante de la Presidenta de la República ante el Consejo Superior de la Universidad "Federico Santa María", quien continuará desempeñándose sin solución de continuidad.
