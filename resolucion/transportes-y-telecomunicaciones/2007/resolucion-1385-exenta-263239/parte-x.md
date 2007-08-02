@@ -1,0 +1,2 @@
+1º Modifíquese la Resolución Exenta N°773, de 2007, en el sentido que el Ministerio de Transportes y Telecomunicaciones podrá ejercer la facultad para adecuar el mecanismo de reajustabilidad de las tarifas iniciales a usuarios a más tardar el 31 de diciembre de 2007.
+2º Reemplácese en el punto 3.3 del documento denominado "Mecanismo de Excepción", que acompaña la resolución exenta N° 44, de 2007, que forma parte integrante de dicha resolución, la expresión "10 de agosto de 2007" por "1 de enero de 2008".
