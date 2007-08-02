@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Camiña", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 44, con fecha 17 de mayo de 2006, ante el Notario Público de Iquique, de doña Verónica Guajardo Contreras, suplente del titular don Carlos Vila Molina.
