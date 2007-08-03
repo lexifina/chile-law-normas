@@ -1,0 +1,3 @@
+DESIGNA NUEVOS REEMPLAZOS DEL JEFE DE LA OFICINA PROVINCIAL DE CHILOE DE ESTA SECRETARIA REGIONAL MINISTERIAL DE SALUD Y DELEGA FACULTAD DE FIRMA QUE SEÑALA
+Núm. 428 exenta.- Puerto Montt, 10 de julio de 2007.- Visto: Lo dispuesto en el D.F.L. Nº 1/2005, del Ministerio de Salud, D.F.L. 1/19.653 texto refundido, coordinado y sistematizado de la ley 18.575, ley 19.880, D.S. Nº 136/2004 del Ministerio de Salud, Res. Ex. Nº 4/2005, 58/2005, 60/2005 y 412/2006 todas de esta Secretaría Regional Ministerial, la resolución Nº 520/1996 de la Contraloría General de la República y sus modificaciones posteriores, el oficio Nº C-624 de fecha 05.07.2007 del Jefe de la Oficina Provincial de Chiloé, y en uso de mis facultades legales,
+Resuelvo:
