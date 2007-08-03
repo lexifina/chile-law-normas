@@ -1,7 +1,0 @@
-Modifícase el decreto de Hacienda Nº 288 de 1999, en el cual se individualiza el inmueble de propiedad de la "Sociedad Productora y Distribuidora S.A." (Soprodi S.A.) RUT Nº 85.241.400-6, ubicado en la Provincia de Arica, Primera Región de Tarapacá, en donde funciona el Centro de Exportación entregado en concesión a la mencionada sociedad, a fin de incorporar un inmueble, contiguo a los mencionados en el aludido decreto, cuya individualización es la siguiente:
-- Lote número Tres raya A, de mil seiscientos sesenta y siete coma sesenta y cinco metros cuadrados, procedente de la subdivisión del Lote número tres que corresponde a la propiedad ubicada en calle Barros Arana Nº 3098, de la Comuna y Provincia de Arica, según plano de subdivisión predial inscrito en el Registro de Planos y Documentos del Conservador de Bienes Raíces de Arica bajo el número 30, del año 2000. Los deslindes particulares del Lote número Tres raya A son:
-- Al Norte, en línea quebrada de 4 y 42 metros, con calle Pucarani.
-- Al Sur, en línea quebrada de 18,62 metros, 6,52 metros y 26,45 metros, con Lote número Tres raya B.
-- Al Oriente, en 35,80 metros, con predio rol número 986-025.
-- Al Poniente, en 35,05 metros, con calle Diego Barros Arana.
-El título se encuentra inscrito a nombre de "Soprodi S.A.", a fojas 2845, número 1382, en el Registro de Propiedad correspondiente al año 2000, del Conservador de Bienes Raíces de Arica.
