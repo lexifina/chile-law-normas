@@ -1,0 +1,1 @@
+Derógase el decreto de Hacienda Nº 73, de 2001, que incorporó el Lote Nº 3-A, individualizado en dicho decreto, al recinto en donde funciona el Centro de Exportación, ubicado en la Provincia de Arica, Primera Región, que mantiene en concesión la "Sociedad Productora y Distribuidora S.A." (SOPRODI S.A.), RUT Nº 85.241.400-6.
