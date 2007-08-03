@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 27 de julio de 2007.- MICHELLE BACHELET JERIA, Presidenta de la República.- Clarisa Hardy Raskovan, Ministra de Planificación.- Andrés Velasco Brañes, Ministro de Hacienda.- Carlos Maldonado Curti, Ministro de Justicia.- Osvaldo Andrade Lara, Ministro del Trabajo y Previsión Social.- Laura Albornoz Pollmann, Ministra Directora Servicio Nacional de la Mujer.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud., Gonzalo Arenas Valverde, Subsecretario de Planificación.
