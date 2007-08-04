@@ -1,0 +1,1 @@
+Artículo único.- Suspéndase entre el 1º de agosto y el 31 de agosto, ambos de 2007, ambas fechas inclusive, la veda biológica del recurso loco Concholepas concholepas en el área marítima comprendida entre la VII y la XI Regiones, establecida en el artículo 1º letra b) del decreto exento Nº 409 de 2003, del Ministerio de Economía, Fomento y Reconstrucción.
