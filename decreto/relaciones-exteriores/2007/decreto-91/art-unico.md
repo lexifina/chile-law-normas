@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación entre el Gobierno de la República de Chile y el Gobierno de la República de Turquía sobre Entrenamiento Militar, Industria de Defensa, Tecnología y Ciencia, suscrito en Ankara el 19 de abril de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
