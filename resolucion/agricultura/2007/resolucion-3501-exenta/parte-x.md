@@ -1,0 +1,1 @@
+1.- Derógase la resolución de este origen Nº 1.521, de 25 de mayo de 1999, que establece referencias de límites máximos de residuos para definir el período de resguardo de productos farmacéuticos de uso exclusivamente veterinario.
