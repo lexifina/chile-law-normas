@@ -1,5 +1,4 @@
 ESTABLECE REFERENCIAS DE LIMITES MAXIMOS DE RESIDUOS DE MEDICAMENTOS VETERINARIOS, PARA DEFINIR EL PERIODO DE RESGUARDO DE PRODUCTOS FARMACEUTICOS DE USO EXCLUSIVAMENTE VETERINARIO
-(Resolución)
 Núm. 1.521 exenta.- Santiago, 25 de mayo de 1999.- Vistos: Lo dispuesto en el DFL RRA Nº 16 de 1963 sobre Sanidad y Protección Animal; las disposiciones contenidas en el artículo 3º letra ñ) y artículos 41º y 42º de la ley 18.755 modificada por la ley 19.283 y el Reglamento de Productos Farmacéuticos de Uso Exclusivamente Veterinario, aprobado por decreto supremo Nº 139 de 7 de junio de 1995 del Ministerio de Agricultura
 Considerando:
 1.- Que la Comisión del Codex Alimentarius, organismo internacional que se ocupa de la ejecución del programa conjunto FAO/OMS sobre Normas Alimentarias, ha fijado límites máximos de residuos para algunas drogas de uso veterinario basándose en las recomendaciones formuladas por el Comité Mixto FAO/OMS de Expertos en Aditivos Alimentarios (JECFA).
