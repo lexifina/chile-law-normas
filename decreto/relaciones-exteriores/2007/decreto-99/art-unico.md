@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica sobre Cooperación en Materia de Pesca y Acuicultura, suscrito en Santiago el 7 de noviembre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
