@@ -1,0 +1,1 @@
+Artículo sexto: Los fondos recibidos para el presente Convenio ingresarán al presupuesto de la Dirección de Presupuestos desde el presente año y serán ejecutados por resolución del Director de Presupuestos.
