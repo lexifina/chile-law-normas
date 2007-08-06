@@ -1,0 +1,1 @@
+Artículo séptimo: Los gastos en que se incurra por concepto de contraparte local se imputarán al presupuesto vigente de la Dirección de Presupuestos, partida Nº 08-02-01, señalado en la ley N° 20.141.
