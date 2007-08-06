@@ -1,0 +1,1 @@
+Artículo cuarto: Permítese reconocer como parte de los recursos de la contrapartida local al Programa contenido en el Convenio a los gastos efectuados desde el 6 de febrero de 2006, de acuerdo a la forma establecida en la legislación chilena.
