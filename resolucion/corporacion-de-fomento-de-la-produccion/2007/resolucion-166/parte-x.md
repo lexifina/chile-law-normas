@@ -1,0 +1,190 @@
+1° EJECUTASE EL ACUERDO DE CONSEJO N° 2.433, DE 2007, que autorizó la creación de un instrumento de Cobertura a Préstamos de largo plazo de Bancos e Intermediarios Financieros con Clasificación de Riesgo, denominado "FOGAIN".
+2° Apruébase el texto del "REGLAMENTO de COBERTURA A PRESTAMOS DE LARGO PLAZO DE BANCOS E INTERMEDIARIOS FINANCIEROS (FOGAIN)" que es del siguiente tenor:
+REGLAMENTO
+de
+COBERTURA A PRESTAMOS
+DE LARGO PLAZO
+DE BANCOS E INTERMEDIARIOS FINANCIEROS
+(FOGAIN)
+1. Objetivo General del Instrumento
+El presente Reglamento establece las condiciones y procedimientos de un instrumento de la Corporación de Fomento de la Producción, en adelante también "CORFO" o "la Corporación", consistente en un programa para el otorgamiento de una Cobertura complementaria de riesgo para las operaciones de crédito de dinero u otras equivalentes, incluyendo la modalidad de leasing financiero, en adelante también indistintamente "la Cobertura", "el instrumento" o "FOGAIN", que los bancos y otros intermediarios financieros nacionales con clasificación de riesgo, en adelante también "el Intermediario", otorguen a empresas privadas, pequeñas y medianas (personas jurídicas y personas naturales con giro), para proyectos de inversión.
+El objetivo del Programa es incentivar el desarrollo de alternativas de financiamiento de largo plazo para las pequeñas y medianas empresas sin cobertura del Fondo de Garantía para Pequeños Empresarios (FOGAPE) creado por el Decreto Ley Nº 3.472, de 1980. La finalidad del instrumento será la de compensar parcialmente las pérdidas que sufran los bancos y otros intermediarios financieros, ante el incumplimiento de pago de las obligaciones por parte del deudor.
+2. Beneficiarios
+Sólo podrán optar a la Cobertura las empresas privadas (personas jurídicas y personas naturales con giro) productoras de bienes o servicios, en adelante también "los beneficiarios" o "el deudor principal".
+La Cobertura podrá ser solicitada por el Intermediario sólo para los beneficiarios anteriormente señalados que estén clasificados en categorías de riesgo A (A1, A2, A3), B o C1, de acuerdo a criterios de la Superintendencia de Bancos e Instituciones Financieras, que presenten capacidad de pago suficiente para el cumplimiento de sus obligaciones y viabilidad en los negocios para los cuales requieren financiamiento; incluyendo:
+a) Medianas y pequeñas empresas con ventas hasta por
+UF 100.000 al año, excluido el IVA.
+b) Empresas emergentes sin historia, pero con
+proyección de ventas acotadas al límite señalado.
+3. Intermediarios elegibles
+Son elegibles para participar en el instrumento de Cobertura, los Intermediarios que cumplan con los siguientes requisitos:
+a) Instituciones financieras bancarias nacionales y
+eventualmente, Intermediarios financieros
+nacionales que tengan clasificación de riesgo
+BBB+ o superior.
+b) Que acojan sus carteras de deudores a normas de
+clasificación de riesgo equivalente a las señaladas
+por la Superintendencia de Bancos e Instituciones
+Financieras (SBIF), circunstancia que deberá ser
+acreditada a CORFO.
+Dichas instituciones deberán tener registrados en la Corporación los poderes de sus representantes autorizados para actuar frente a CORFO. No será necesario cumplir con esta exigencia si ella ha sido cumplida en otros programas, instrumentos o líneas de refinanciamiento o intermediación financiera de CORFO y las representaciones señaladas se mantienen vi-gentes. Los Intermediarios autorizados deberán verificar que los beneficiarios cumplan con las disposiciones establecidas en este Reglamento.
+4. Condiciones de las operaciones elegibles
+Las Coberturas se otorgarán para operaciones de crédito de dinero u otras equivalentes, incluyendo la modalidad de leasing financiero, en adelante también "las operaciones", aprobadas para el financiamiento de inversiones y, en el caso que se otorguen para refinanciamiento de pasivos, los créditos originales otorgados por un intermediario diferente al nuevo acreedor y los recursos de la operación a refinanciar deberán haberse destinado al financiamiento de inversiones. En este caso será responsabilidad del nuevo Intermediario verificar el uso de los recursos de la operación primitiva y realizar una nueva clasificación de riesgo del deudor, la que deberá corresponder a las categorías señaladas en el párrafo segundo del numeral 2. En ambos casos, se podrá considerar un porcentaje menor destinado a capital de trabajo, el que no podrá superar el 30% del monto del crédito.
+Quedarán excluidas de la Cobertura aquellas operaciones que signifiquen:
+a) Financiamiento de proyectos inmobiliarios, con
+fines meramente especulativos, de loteo o
+subdivisión, de construcción de viviendas, de
+construcción de oficinas o departamentos, u otras
+operaciones equivalentes, y
+b) La compra de acciones o de participaciones en
+empresas o sociedades o de otros valores
+mobiliarios.
+Independiente de las exclusiones señaladas, no podrán otorgarse nuevas Coberturas para operaciones efectuadas por beneficiarios respecto de los cuales algún intermediario hubiere hecho efectivo el pago de alguna Cobertura estipulada en el presente Reglamento. El plazo mínimo de las operaciones que se acojan al instrumento deberá ser de 3 años, y su plazo máximo se definirá entre el beneficiario y el Intermediario. Corresponderá a cada Intermediario velar porque las operaciones sean destinadas a los fines para los cuales fueron aprobadas, debiendo establecer al efecto los controles adecuados, dejando constancia del uso de los recursos en las respectivas carpetas comerciales.
+5. Administración de los recursos destinados a la Cobertura
+Con cargo a lo dispuesto en el Decreto Supremo Nº 793, de 2004, del Ministerio de Hacienda, y sus modificaciones posteriores, en adelante también "el Decreto", que creó el denominado "Fondo de Cobertura de Riesgos", y a los recursos presupuestarios asignados para el financiamiento de la Cobertura, CORFO financiará los siniestros respaldados por este instrumento. La operación de este instrumento especial de Cobertura será llevada en una cuenta o registro financiero de ingresos y gastos separada e independiente por la Corporación, en adelante también "la Cuenta". La Cuenta antes señalada incrementará sus recursos, separadamente, por el producto de las inversiones realizadas por la Corporación en el mercado de capitales en instrumentos financieros de renta fija y de corto plazo; por las comisiones que se perciban; por las recuperaciones que se obtengan de las obligaciones pagadas por CORFO y que sean resultado de la cobranza de la operación respectiva realizada por ella misma o a través del Intermediario, ya sea mediante la liquidación de garantías o del ejercicio de sus demás derechos como acreedores o como propietarios de los bienes entregados en leasing financiero; y por los recursos que se le alleguen mediante transferencias presupuestarias. A su vez, del monto de la Cuenta se rebajarán las sumas que la Corporación deba pagar como consecuencia del pago de las Coberturas.
+Por otro lado, de la base de cálculo de los montos comprometidos por Coberturas en la Cuenta, se rebajarán las sumas que, a título de amortizaciones o Rentas, los beneficiarios hicieren a las operaciones otorgadas por el Intermediario, amparadas por la Cobertura, y los montos correspondientes a las operaciones y a las participaciones que hayan quedado sin efecto total o parcialmente y que deban por tanto ser descontados de dicha cuenta.
+En virtud de lo dispuesto en el Decreto, la Corporación limitará los pagos por siniestralidad hasta el monto de los recursos que se consideren en la contabilidad de la Cuenta de este instrumento. Este límite de responsabilidad quedará expresamente reflejado en los Contratos de Participación que se otorguen.
+Se deja expresamente establecido que conforme a lo dispuesto por los artículos 1° y 7° Bis del Decreto, la Corporación se encuentra autorizada para otorgar las presentes Coberturas contingentes hasta por el equivalente a 10 veces el monto de la Cuenta.
+6. Operaciones garantizadas por la Cobertura
+El monto máximo de la Cobertura de las operaciones será de hasta el 50% del saldo de capital insoluto del crédito. En el caso de las empresas que cuenten con certificación vigente de cumplimiento de los requisitos establecidos por las normas: Norma Chilena Oficial NCh 2909, Of. 2004; Norma Chilena Oficial NCh ISO 9001, Of. 2001; o ISO 9001/2000, el monto máximo de la Cobertura se elevará hasta el 70% del saldo de capital insoluto del crédito. Con todo, en ambos casos, el monto de la Cobertura tendrá como tope máximo UF 5.000 por beneficiario.
+Podrá otorgarse por lo tanto, Cobertura a más de una operación por el mismo RUT de beneficiario mientras exista margen disponible en la Cuenta, calculado conforme a las normas que establece este numeral, y mientras cada una de las Coberturas otorgadas no superen el límite porcentual señalado o, en el conjunto de las Coberturas de un mismo RUT de beneficiario, no se exceda el tope máximo de UF 5.000 antes indicado.
+Dicha Cobertura no incluirá intereses, comisiones, gastos de cobranza, créditos o beneficios tributarios, o costas procesales o personales.
+Los Intermediarios participantes que otorguen financiamientos acogidos a la Cobertura, deberán establecer los procedimientos que sean necesarios para verificar que estos recursos han sido destinados a los fines para los que fueron otorgados, conforme a lo establecido en el numeral 1 anterior.
+En consecuencia, en las respectivas carpetas de las operaciones de crédito o de leasing, los Intermediarios deberán archivar los antecedentes que permitan comprobar el adecuado uso de los recursos, debiendo contener a lo menos copia de la documentación tributaria (fotocopias de facturas, boletas u otras) y un informe de terreno respecto de su aplicación.
+Los Intermediarios podrán novar al deudor del crédito o al arrendatario del leasing, siempre que la calificación del mismo y de la operación estén conformes con las restricciones de elegibilidad establecidas para el instrumento. Dicha novación deberá ser expresamente autorizada por el Comité Ejecutivo de Créditos de la Corporación, en adelante también "CEC".
+La Cobertura podrá ser expresada en Unidades de Fomento o en Dólares de los Estados Unidos de América. El pago de la Cobertura lo efectuará CORFO en Pesos, moneda nacional, de acuerdo al valor de la Unidad de Fomento o a la paridad del Dólar de los Estados Unidos de América para el tipo de cambio observado, vigentes a la fecha del pago.
+El monto por concepto de Cobertura se pagará al Intermediario acreedor del crédito; y para el caso de operaciones de Leasing, el porcentaje antes indicado estará calculado en base a las rentas impagas por el arrendatario promitente comprador al Intermediario arrendador promitente vendedor, en virtud del contrato de leasing, no incluyendo intereses, multas, penas ni los beneficios o créditos tributarios que sean aplicables a la operación.
+Será responsabilidad de los Intermediarios mantener y entregar de manera oportuna la información necesaria para determinar los saldos de deuda vigentes tanto para las operaciones de crédito como para las de leasing, debiendo, además, entregar la tabla de desarrollo de las operaciones financiadas al momento de solicitar la Cobertura.
+Para efectos del cálculo del margen de Cobertura disponible para un beneficiario y de la Cobertura porcentual que aplicará a una operación de financiamiento específica, los Intermediarios deberán atenerse, secuencialmente, a las siguientes reglas:
+a) El margen de Cobertura disponible para un mismo RUT de beneficiario corresponderá a la diferencia entre el monto máximo de las Coberturas que puede recibir, equivalente a UF 5.000, y el saldo del monto de Coberturas efectivas que éste tenga vigentes con el Fondo; y,
+b) El equivalente porcentual de Cobertura asignada a una operación corresponderá al margen de Cobertura calculado según lo señalado en la letra a) anterior dividido por el monto de la operación de crédito en cuestión, expresado como porcentaje sin decimales.
+En el caso de que dicha relación supere el límite del 50%, o del 70% definido para las empresas que cuenten con la certificación a que se refiere el párrafo primero del presente numeral, aplicará la restricción de los topes porcentuales señalados.
+El saldo del monto de las Coberturas para un beneficiario se ampliará en la medida que se produzcan amortizaciones o pagos totales o parciales del capital inicial de los créditos o de las rentas de las operaciones ya acogidas a la Cobertura.
+Con todo, un intermediario podrá asignar a una operación una Cobertura porcentual menor a la que resulte de aplicar las reglas señaladas.
+7. Incorporación de operaciones a la Cobertura
+Los Intermediarios solicitarán a CORFO acoger una operación al Instrumento, correspondiéndole al CEC aprobar el otorgamiento de las Coberturas, de acuerdo al siguiente procedimiento general que establece un sistema de concurso permanente o de ventanilla abierta de acceso a la Cobertura, y sin perjuicio de lo dispuesto en las Bases especiales de Licitación de cupos o montos respectivas.
+Los Intermediarios acompañarán en su solicitud a la Gerencia de Intermediación Financiera de la Corporación, en adelante también "la Gerencia", al menos los siguientes antecedentes, por cada operación:
+* Identificación del beneficiario (RUT Empresa;
+Nombre Empresa; Sector Económico; Localización,
+descripción de las características y objetivos del
+proyecto y declaración del cumplimiento de las
+condiciones de elegibilidad establecidas en los
+números 2 y 4 anteriores.
+* Declaración emitida por el Intermediario sobre la
+aprobación de la operación y el detalle de sus
+condiciones financieras, indicando tipo de
+operación (Crédito; Leasing; otra), monto, moneda
+de operación, período de gracia, número y
+periodicidad de las cuotas, tasa de Cobertura y
+tasa de interés, así como también la clasificación
+de riesgo del beneficiario al momento de la
+aprobación de la operación; y la tabla de
+desarrollo de la operación, con el debido desglose
+de capital e intereses.
+* Descripción de garantías adicionales (Hipoteca o
+Prenda General; Hipoteca o Prenda Específica,
+Fianza General; Fianza Específica; Aval, Otras, Sin
+Garantía Adicional) que se constituirán a favor del
+Intermediario.
+* Exigencia establecida por el Intermediario respecto
+a seguros que deberá contratar el beneficiario
+sobre los bienes que se darán en garantía, si
+existiesen.
+* Declaración de cumplimiento de la condición
+establecida en el numeral 6 anterior, en el caso de
+las empresas que cuenten con alguna de las
+certificaciones señaladas.
+CORFO podrá solicitar cualquier antecedente adicional que conforme a disposiciones legales, reglamentarias o administrativas, se pueda ver mandatada a demandar para resolver la formalización de una Cobertura.
+La aprobación del CEC quedará sin efecto si el Intermediario no concretare la operación con su cliente dentro de los 360 días corridos, contados desde la aprobación de la Cobertura. En casos especiales, el CEC podrá definir un plazo distinto al señalado u otorgar una prórroga a ese plazo. Asimismo, la aprobación y vigencia de la Cobertura está condicionada al pago de la comisión a que se refiere el número 8 de este Reglamento.
+El Intermediario podrá reprogramar la operación original acogida a la Cobertura para lo cual sólo deberá informar al CEC de dicha reprogramación dentro de los 30 días siguientes a su formalización para efectos de mantener vigente la Cobertura. El CEC otorgará dicha autorización siempre que no involucre una novación por cambio de deudor, que la Cobertura se mantenga por la tasa porcentual respectiva aplicada sobre el mismo capital inicial de la operación y que se cumplan las demás condiciones del presente Reglamento y/o de las bases respectivas.
+CORFO podrá licitar cupos entre los intermediarios para acceder al Instrumento, por el total o sólo por una parte de los recursos de la Cuenta, para lo cual deberá especificar en las bases especiales de cada licitación de estos cupos las condiciones exigidas para participar en ellas. Como estas licitaciones sólo se refieren a cupos dentro del programa, en ningún caso podrán entenderse como licitaciones o aprobaciones de coberturas en particular. La aprobación de las bases especiales de las licitaciones de cupos serán de competencia del Vicepresidente Ejecutivo; las adjudicaciones de cupos respectivas por su parte, serán de competencia del CEC.
+Los Intermediarios que se hubieren adjudicado cupos del Instrumento, deberán comunicar a la Gerencia en las condiciones y plazos indicados en el numeral 8, las operaciones otorgadas y acogidas a la Cobertura con estos recursos. La exigibilidad de la Cobertura estará condicionada a que se hubieren cumplido todos los requisitos establecidos en este Reglamento y en las bases de la respectiva licitación.
+CORFO podrá efectuar nuevas licitaciones de cupos considerando para ello los saldos disponibles en la Cuenta y las liberaciones de compromisos que se generen como consecuencia de las amortizaciones de las deudas con Cobertura o del prepago de las acreencias de los Intermediarios.
+CORFO, mediante Resolución fundada, podrá marginar de los llamados a Licitación Privada de cupos a aquellos Intermediarios que presentaren una alta siniestralidad o que no hubieren otorgado e identificado las operaciones en el plazo y condiciones que se establezcan en el presente Reglamento y/o en las bases de licitación, según corresponda.
+Con cargo a los saldos disponibles en la Cuenta luego de procesos licitatorios de cupos, podrán autorizarse por el CEC Coberturas mediante concurso permanente o ventanilla abierta, para operaciones de Intermediarios que no se hubieren adjudicado cupos en alguna licitación, siempre que en estos casos las condiciones de dichas operaciones sean equivalentes a la mejor de las ofertas adjudicadas en el último proceso de licitación de cupos o montos.
+La Corporación podrá igualmente asociar el uso de las Coberturas dispuestas en el presente Reglamento a las demás líneas e instrumentos de financiamiento que administra la Gerencia, siempre que el uso de los recursos sea coincidente con los criterios y condiciones establecidas en el presente Reglamento.
+8. Comisión Anual
+El Intermediario o adjudicatario interesado en solicitar las Coberturas establecidas por el presente Reglamento deberá enviar una solicitud de Coberturas por las operaciones que haya aprobado, como máximo, dentro de 60 días hábiles bancarios contados desde dicha aprobación. La solicitud de Cobertura debe contener al menos, la información solicitada en el número 7 anterior. La Gerencia realizará la revisión de los antecedentes proporcionados por el Intermediario, pudiendo requerir información complementaria. A partir de los antecedentes recibidos, la Gerencia presentará la solicitud de Cobertura al CEC, el que deberá resolver, entendiéndose cubierto el riesgo de aquellas operaciones que reúnan los requisitos para acceder a la Cobertura, desde la fecha de ingreso en la Oficina de Partes de CORFO de la solicitud respectiva, sujeto a la condición resolutoria del pago oportuno de la comisión a que se hace alusión posteriormente.
+A partir de la fecha de emisión del respectivo Acuerdo del CEC, la Corporación comunicará al Intermediario dentro del plazo máximo de 15 días hábiles bancarios tanto la aprobación de las Coberturas, correspondientes a las operaciones que hubieran cumplido con las condiciones establecidas en el presente Reglamento o bases respectivas, así como la devolución de aquellas operaciones que no hubiesen cumplido con dichas condiciones.
+Durante los 30 días corridos contados desde el despacho de dicha notificación, el Intermediario deberá enterar el monto correspondiente al pago de la comisión por el derecho de recibir la Cobertura. El no pago de la comisión en el plazo señalado significará la resolución definitiva de la Cobertura. Efectuado el pago de la comisión, se entenderá que la Cobertura se encuentra aprobada por el plazo de un año contado desde la fecha indicada en el párrafo segundo del presente numeral. Para mantener la vigencia de las Coberturas ya otorgadas, anualmente y dentro de los 30 días anteriores a su vencimiento, la Gerencia remitirá a cada Intermediario la nómina respectiva de las Coberturas de las operaciones aprobadas y vigentes que se encuentren en dicha condición. En el plazo de 30 días hábiles bancarios posteriores a la fecha de despacho de dicha notificación, el Intermediario deberá pagar el monto correspondiente al total de las comisiones del listado enviado, con lo que la Cobertura se extenderá a los 12 meses siguientes. El no pago de la comisión de mantención de la Cobertura en el plazo señalado, derivará en la caducidad definitiva de la misma. El Intermediario que por cualquier motivo hubiere eliminado operaciones de la nómina antes referida, para efectos de recalcular la comisión sobre el saldo deudor de las operaciones correspondientes y dentro del plazo señalado en el párrafo anterior, deberá informar a la Gerencia las operaciones a las que no aplica la comisión y pagar las mismas sobre la nómina restante.
+La comisión aplicable a las operaciones será determinada por el CEC y corresponderá a un porcentaje anual aplicado sobre el monto de la Cobertura. Dicha comisión permanecerá vigente por todo el periodo de la operación y no será reembolsada en caso de prepago del crédito, por renuncia a la Cobertura o por la aplicación de las causales de no pago señaladas en el numeral 11 siguiente.
+El porcentaje de comisión a pagar por cada Intermediario para las nuevas operaciones, se determinará cada año en función de un polinomio que considerará, entre otros, los niveles de morosidad y de siniestralidad de la cartera de cada uno de ellos, correspondiéndole al CEC aprobar dichos porcentajes de comisión.
+En la eventualidad de que los niveles de morosidad o siniestralidad de la cartera de algunos intermediarios superen los límites definidos al efecto por el CEC, CORFO se reserva el derecho a suspender temporal o definitivamente el ingreso de nuevas operaciones del Intermediario a la Cobertura. Lo señalado aplicará independientemente de los saldos disponibles de Cobertura que mantenga vigentes el Intermediario en cuestión.
+El cobro de la comisión señalada deberá ser informado expresamente por el Intermediario a los beneficiarios de la Cobertura.
+9. Procedimiento de pago de la Cobertura
+En caso de mora del beneficiario, para hacer efectivo el desembolso de la Cobertura, el Intermediario deberá presentar a CORFO, dentro del plazo de 1 año contado desde la fecha de vencimiento de la respectiva operación o desde la mora en el pago de la Renta para el caso de Leasing, y una vez que haya iniciado las correspondientes acciones de cobro, un requerimiento fundamentado y escrito, acompañando una "Declaración Jurada" del Gerente General o de quien esté autorizado para actuar frente a CORFO para este efecto, con los siguientes antecedentes:
+a) Copia del título ejecutivo, incluidas sus
+modificaciones.
+b) Copia de los informes de las tasaciones a valores
+comerciales y de liquidación respectivas de los
+bienes entregados como garantías reales y de la
+ejecución de las garantías personales. En el caso
+de operaciones de leasing deberán adjuntarse además
+los antecedentes del bien entregado en arriendo.
+c) Copia de la demanda judicial, que incluya la
+constancia de la notificación judicial al deudor
+principal o en su caso a sus avalistas, fiadores o
+codeudores solidarios, dentro del plazo legal
+correspondiente para estos efectos.
+d) Documentación que compruebe el uso del crédito o
+finalidad de la operación.
+e) Documentación que acredite la calidad del
+beneficiario al momento de cursar la operación
+(nivel de ventas, clasificación del deudor, etc.).
+f) Recuperaciones y saldos deudores calculados a la
+fecha de la presentación de la demanda judicial.
+La liquidación de la operación, para efectos de esta Cobertura, sólo podrá considerar el saldo de capital expresado en Unidades de Fomento, excluyendo las menciones señaladas en el párrafo tercero del número 6 anterior. Se deja expresa constancia que cualquiera sea el monto de la operación acogida a la cobertura o el tope máximo de Cobertura disponible por beneficiario, CORFO sólo cubrirá como máximo la tasa porcentual de Cobertura calculada de la forma expresada en el numeral 6.
+En todo caso CORFO podrá solicitar antecedentes adicionales relativos a la ejecución del crédito y a las acciones judiciales para el cobro del crédito, según las pautas que el Intermediario aplica generalmente en su actividad normal.
+Para efectos de la presente Cobertura, se entenderá que el Intermediario ha ejercido las correspondientes acciones judiciales sólo:
+(i) Cuando se haya notificado la demanda al deudor
+principal y en su caso a sus avalistas, fiadores
+o codeudores solidarios;
+(ii) Cuando el deudor principal y sus avalistas,
+fiadores o codeudores solidarios, según
+corresponda, hayan sido buscados, no siendo
+ubicados y no siendo posible su notificación
+mediante alguna de las formas que establecen los
+artículos 40 y 44 del Código de Procedimiento
+Civil;
+(iii) Cuando se haya resuelto por el tribunal
+competente declarar la quiebra del deudor
+principal, si la solicitud respectiva la hubiere
+presentado el Intermediario; o cuando se haya
+verificado el crédito en la quiebra del deudor
+principal por resolución del tribunal competente,
+si la solicitud de quiebra no la hubiere
+presentado el Intermediario.
+CORFO revisará los antecedentes presentados y efectuará el pago u objetará la petición según corresponda, dentro de los 30 días hábiles bancarios siguientes a la solicitud del Interme-diario.
+9 Bis. Recuperaciones posteriores al pago de la Cobertura
+Con posterioridad al pago de la Cobertura, el Intermediario y sólo con cargo a los recuperos obtenidos, tendrá la obligación de reintegrar los recursos pagados por CORFO, debiendo realizar las gestiones de cobro pertinentes a fin de procurar dichos recuperos. Con todo, la restitución a CORFO será una vez pagados los gastos de cobranza y el saldo de la deuda de capital con el Intermediario.
+La entrega a CORFO de las sumas que le correspondan en virtud de la distribución de las recuperaciones detalladas, deberá ser hecha por el Intermediario dentro de los 10 días hábiles siguientes a la fecha en que las haya percibido.
+En los casos en que, además de la operación acogida a la Cobertura, el Intermediario sea acreedor de otros créditos otorgados al mismo deudor principal o beneficiario, los montos por concepto de recuperaciones que se obtengan como resultado de la cobranza judicial, deberán ser prorrateados entre todas las deudas y abonados en forma proporcional al monto de capital pendiente de pago de cada una de ellas, vigente a la fecha del recupero. Dicho prorrateo no es aplicable a las obligaciones que gozan de alguna preferencia legal para su pago, siempre que esas preferencias se hayan hecho valer en el proceso en el cual se han obtenido dichas recuperaciones.
+Con todo, los recuperos que se obtengan directamente por la liquidación de las garantías asociadas a la operación acogida a la Cobertura, no podrán imputarse a las demás obligaciones que tenga el deudor principal con el Intermediario.
+Para los efectos de este numeral, en el caso de operaciones de Leasing se entenderán también como recuperos, toda cantidad de dinero que el Intermediario reciba por la venta, remate o enajenación a cualquier título, en condiciones y a valores de mercado, respecto del bien entregado en leasing.
+El producto de la cobranza de las operaciones acogidas a la Cobertura y pagadas por CORFO, será distribuido en el siguiente orden de preferencia:
+a) Los capitales no cubiertos por el instrumento y los gastos de la cobranza judicial y/o extrajudicial en que incurra el Intermediario, tanto en relación con la parte acogida a la Cobertura como con la no acogida a la Cobertura.
+b) La suma desembolsada por CORFO en cumplimiento de la Cobertura otorgada.
+c) Los intereses compensatorios y moratorios a que tenga derecho el Intermediario, tanto en relación con la parte acogida a la Cobertura, sólo hasta la fecha en que pagó CORFO, como de aquella parte no acogida del crédito.
+d) Cualquier otra suma a que tenga derecho CORFO.
+10. Procedimiento de utilización de la Cobertura
+El Intermediario que desee acoger sus operaciones a la Cobertura dispuesta por este Reglamento, deberá suscribir con CORFO un Contrato de Participación, en adelante también el "Contrato", en el cual deberá establecerse a lo menos el procedimiento para hacer efectiva la Cobertura considerando el límite de responsabilidad por siniestralidad sólo por hasta el monto de los recursos que se consideren en la contabilidad de la Cuenta de este instrumento señalado en el numeral 5 anterior, la obligación del Intermediario de notificar a los beneficiarios sobre el pago de la Comisión por la presente Cobertura, de informar mensualmente a CORFO el estado de pagos de cada operación con Cobertura vigente para mantener un seguimiento de la cartera, según el formato que se establezca en el Contrato y de reintegrar los recursos pagados por CORFO con cargo a las gestiones de recupero. La Cobertura se libera al momento del pago del capital del crédito, o mediante el pago de la última cuota pactada del arriendo, en caso de las operaciones de leasing.
+11. Causales de no pago de la Cobertura
+No procederá el pago de la Cobertura cuando dentro del plazo de 1 año contado desde la fecha de vencimiento de la respectiva operación o desde la mora en el pago de la Renta para el caso de Leasing:
+a) El Intermediario no haya notificado judicialmente la demanda al deudor principal y en su caso a alguno de sus avalistas, fiadores o codeudores solidarios;
+b) El Intermediario, en el caso previsto en el punto 9 (ii) de este Reglamento, no haya, a lo menos, efectuado ante el tribunal competente las diligencias para la notificación conforme a los artículos 40 y 44 del Código de Procedimiento Civil. Para efectos de este plazo, no se considerará el feriado judicial.
+Asimismo, no procederá el pago de la Cobertura:
+c) Cuando el Intermediario haya incumplido su obligación de pagar la comisión anual;
+d) Cuando el Intermediario no entregue a CORFO, en los plazos requeridos, la información señalada en el numeral 9 del presente reglamento.
+Se extinguirá también el derecho de solicitar el pago de la Cobertura:
+e) Si CORFO comprobare que, a sabiendas del Intermediario, el crédito o el beneficiario como sujeto de crédito no reunía los requisitos de elegibilidad establecidos en este Reglamento;
+f) En caso que el Intermediario fuere deudor de CORFO y se constituyere en mora en sus obligaciones de pago;
+g) Si CORFO comprobare que, el beneficiario ha utilizado los recursos de la operación acogida a la Cobertura para fines diferentes de los señalados en el numeral 1 del presente Reglamento, mediando hecho o culpa de parte del Intermediario.
+Si dentro de los tres años siguientes contados desde el pago de la Cobertura, CORFO comprobare alguna de las circunstancias precedentemente descritas o que no fueron iniciadas las acciones judiciales en los términos establecidos en el presente Reglamento o las mismas fueron abandonadas luego de iniciadas sin la debida justificación, el Intermediario deberá restituir a CORFO el monto percibido de la Cobertura, expresado en Unidades de Fomento, aumentado en el porcentaje establecido en el contrato respectivo.
+12. Obligación de información y sanciones por incumplimiento
+Los Intermediarios deberán informar mensualmente a CORFO el estado de pagos de cada operación con Cobertura vigente, de manera de mantener un seguimiento de la cartera.
+Los Intermediarios deberán mantener identificadas todas las operaciones que se otorguen con la Cobertura señalada en este reglamento.
+El incumplimiento de lo establecido en los párrafos anteriores facultará a la Corporación para aplicar las multas convenidas en el Contrato, pudiendo descontarlas de los pagos por si-niestros.
+13. Administración y Fiscalización de la Cobertura CORFO, con sujeción a lo señalado en el Decreto Supremo de Hacienda N° 793, de 2004 y sus modificaciones, a las normas del presente Reglamento, y al contrato respectivo, velará por el correcto uso y administración de la Cobertura.
+Sin perjuicio de las facultades que posee al respecto la Contraloría General de la República, las operaciones de la Cobertura y los documentos y demás antecedentes contables relativos a la Cuenta, podrán ser auditados e informados por asesores externos designados por CORFO.
+14. Vigencia del Instrumento de Cobertura
+Este instrumento de Cobertura comenzará a regir a contar de la total tramitación de la Resolución que apruebe el presente Reglamento.
