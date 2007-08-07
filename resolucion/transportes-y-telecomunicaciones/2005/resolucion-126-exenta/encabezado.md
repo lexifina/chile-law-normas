@@ -1,4 +1,0 @@
-ESTABLECE PLAZO DE VIGENCIA DEL CERTIFICADO DE INSCRIPCION EN EL REGISTRO NACIONAL PARA SERVICIOS QUE INDICA
-Núm. 126 exenta.- Concepción, 10 de junio de 2005.- Visto: La ley 19.040, lo dispuesto en el artículo 3º del decreto supremo Nº 212, de 1992, modificado por el decreto supremo Nº 56, de 2003, ambos del Ministerio de Transportes y Telecomunicaciones, y las demás leyes y reglamentos que sean pertinentes.
-Considerando: Que, para efectos de lograr un mayor ordenamiento, control y fiscalización de los servicios de transporte público de pasajeros inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros de la VIII Región, resulta conveniente el ejercer la potestad contemplada en el artículo 3º del DS Nº 212, de 1992, ya citado, y establecer la vigencia del certificado de inscripción, tanto de los servicios que se inscriban en el aludido Registro, como de aquellos que ya estuvieren inscritos en el mismo,
-Resuelvo:
