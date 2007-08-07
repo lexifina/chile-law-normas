@@ -1,0 +1,1 @@
+Oficial.- Póngase a disposición de los interesados la presente resolución y el texto de las normas técnicas de administración y operación del programa, mediante su publicación en el sitio web www.sence.cl.- Carlos Varas González, Director Nacional Subrogante.
