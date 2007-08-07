@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Octava Activa", que podrá usar también el nombre "O.N.G. Octava Activa", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 296, con fecha 11 de septiembre de 2006, y la escritura pública de fecha 19 de febrero de 2007, otorgados en la Notaría Pública de Chillán de don Sergio Condeza Neuber, el primero, y de Santiago, don Alberto Mozó Aguilar, la última.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
