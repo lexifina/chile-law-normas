@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto los decretos exentos Nºs 145, modificado por el Nº 324, de 27 de marzo y 15 de mayo de 1996, respectivamente, ambos del Ministerio del Interior, que autorizó la circulación y uso del vehículo patente PC 3200-6, de uso del Director del Servicio que fuera dado de baja por resolución Nº 212, de 9 de marzo de 2004.
