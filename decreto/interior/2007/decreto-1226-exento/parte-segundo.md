@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 583 y resolución exenta Nº 2.354, ambas de 2004 del Ministerio del Interior, que autorizó la circulación y uso del vehículo patente XR-8810-1, de uso del Director del Servicio que fuera dado de baja por resolución Nº 0442/7.
