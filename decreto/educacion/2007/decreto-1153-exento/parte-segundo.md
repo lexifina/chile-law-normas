@@ -1,0 +1,1 @@
+Artículo segundo.- Autorízase al vehículo indicado en este decreto para circular los días sábados en la tarde, domingos y festivos y sin el disco distintivo señalado en el artículo 3º del decreto ley Nº 799 de 1974.
