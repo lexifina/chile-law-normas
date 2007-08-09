@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACION DE VEHICULO EN TERMINOS QUE SEÑALA Y DEJA SIN EFECTO DECRETOS QUE INDICA
+Santiago, 11 de julio de 2007.- Hoy se decretó lo que sigue:
+Núm. 1.226 exento.- Visto: El oficio ordinario Nº 1.186, de 26 de junio de 2007, del Sr. Director del Servicio Electoral; lo dispuesto en los artículos 1º y 3º del decreto ley Nº 799, de 1974 y sus modificaciones, del Ministerio del Interior; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en la circular Nº 26 de abril de 2003, de Hacienda e Interior y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 y sus modificaciones, de la Contraloría General de la República, y
+Considerando: Que, atendidas las exigencias propias del cargo del señor Director del Servicio Electoral, la necesidad de libre desplazamiento en el ejercicio de las labores inherentes a su investidura y razones de seguridad en las funciones fiscalizadoras, las que frecuentemente se extienden a días y horas inhábiles,
+Decreto:
