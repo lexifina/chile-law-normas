@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria a contar desde el 22 de marzo de 2007, presentada por don Luis Alberto Guzmán Contreras, RUT Nº 08.508.992-7 (Ingeniero Civil Industrial), al cargo de Secretario Regional Ministerial de Economía en la I Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el señor Guzmán Contreras no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
