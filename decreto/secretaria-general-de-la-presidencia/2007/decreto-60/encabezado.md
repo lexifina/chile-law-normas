@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 19, DE 2001, QUE FACULTA A LOS MINISTROS DE ESTADO PARA FIRMAR DETERMINADOS ACTOS "POR ORDEN DEL PRESIDENTE DE LA REPUBLICA"
+Núm. 60.- Santiago, 13 de abril de 2007.- Vistos: Los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile; los artículos 5º y 41 de la ley Nº 18.575, cuyo texto refundido, coordinado y sistematizado fue establecido en el DFL Nº 1/19.653 de 2001; la ley Nº 19.882; el DS. Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia y sus modificaciones; y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando: La necesidad de actualizar la delegación contenida en el decreto supremo Nº 19 de 2001, incluyendo aquellas materias en que se requiere agilizar el despacho de los respectivos actos administrativos,
+Decreto :
