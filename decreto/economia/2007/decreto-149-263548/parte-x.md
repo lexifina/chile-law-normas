@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria a contar del 11 de abril de 2007, presentada por don Fernando Pizarro Balbontín, RUT Nº 7.055.303-1, al cargo de Secretario Regional Ministerial de Economía en la II Región, grado 5º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el señor Pizarro Balbontín no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
