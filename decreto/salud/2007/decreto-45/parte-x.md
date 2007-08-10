@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Dagoberto Duarte Quapper, RUN 6.490.681-K, en el cargo de Director del Servicio de Salud Valparaíso San Antonio, grado 2º EUS., 40% de asignación de responsabilidad superior, 75% de asignación de Alta Dirección Pública, más la asignación profesional correspondiente, conforme al Art. 19º de la ley Nº 19.185, en calidad de suplente, a contar del 4 de junio de 2007.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gasto en Personal del Presupuesto del Servicio de Salud Valparaíso San Antonio.
