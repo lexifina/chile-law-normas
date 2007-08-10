@@ -10,4 +10,10 @@ de octubre de
 Av. Santa Rosa Placer-Victoria 25 de junio al 7
 (Santiago) de septiembre de
 2007.
+San Francisco Av. Libertador
+Bernardo 3 de agosto al 10
+O'Higgins de noviembre de
+(Alameda)- 2007
+Eleuterio Ramírez
+(Santiago)
 2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
