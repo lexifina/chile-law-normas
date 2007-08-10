@@ -1,0 +1,3 @@
+1º.- Suspéndase transitoriamente, por el período de un año, contado desde el 22 de agosto de 2007, la inscripción en el Registro Pesquero Artesanal, en todas sus categorías, en las secciones de las pesquerías que a continuación se indica:
+a) Alfonsino Beryx splendens: I a la XII Región; y b) Besugo Epigonus crassicaudus: III a la X Región.
+2°.- Asimismo, suspéndase por el mismo período, en las regiones precitadas, las inscripciones en el Registro Pesquero Artesanal de todas las especies que constituyan fauna acompañante de los recursos señalados precedentemente, según corresponda al arte o aparejo de pesca.
