@@ -1,0 +1,1 @@
+Artículo único: Declárase desierto el Llamado a Concurso efectuado por la resolución exenta Nº 1.496, de 15 de febrero de 2007 y provéase el cargo de Jefe del Departamento de Administración Regional, grado 8º EUS, con desempeño en la Secretaría Ministerial de Educación de la XI Región de Aysén, a través de Concurso Público.
