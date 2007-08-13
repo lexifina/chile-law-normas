@@ -1,0 +1,1 @@
+Artículo único.- Declárase Monumento Nacional en la categoría de Monumento Histórico la Iglesia y el Convento de San Francisco, ubicados en calle Yerbas Buenas Nº 181 esquina calle Pérez Rosales, insertos en la Zona Típica o Pintoresca calle General Pedro Lagos, comuna de Valdivia, provincia de Valdivia, X Región de Los Lagos.
