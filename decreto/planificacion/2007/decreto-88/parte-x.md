@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 3 de mayo de 2007, la renuncia voluntaria presentada por don Juan Alberto Parra Salinas, (RUT. Nº 12.276.368-4), Profesional, al cargo de Director Nacional de la Corporación Nacional de Desarrollo Indígena (CONADI), grado 2º de la Escala Unica de Sueldos.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
