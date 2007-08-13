@@ -1,0 +1,2 @@
+1º.- Modifícase la resolución exenta Nº 3.137 (V. y U.), de fecha 12 de junio de 2007, de este ministerio, en el sentido de sustituir en su número 2º resolutivo la expresión "320.000 Unidades de Fomento" por "1.600.000 Unidades de Fomento".
+2º.- Déjase establecido que la resolución exenta Nº 3.137 (V. y U.), de 2007, se mantendrá plenamente vigente en todo lo no modificado por la presente resolución.
