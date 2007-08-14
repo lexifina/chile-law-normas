@@ -1,0 +1,2 @@
+1.- Apruébase, a partir desde esta fecha, el Arsenal Farmacológico Básico para los Consultorios y demás establecimientos de Atención Primaria ubicados en el territorio de competencia del Servicio de Salud Bío-Bío, copia del cual se adjunta y se entiende formando parte de la presente resolución.
+2.- Transcríbanse copias al Ministerio de Salud, Secretaría Ministerial de Salud VIII Región, Superintendencia de Salud y Servicio de Salud Bío-Bío.
