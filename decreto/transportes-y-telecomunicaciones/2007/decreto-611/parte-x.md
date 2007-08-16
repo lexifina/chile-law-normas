@@ -1,0 +1,3 @@
+Modifícase la Concesión de Servicio Móvil de Radiocomunicaciones Especializado, señalada en la letra d) de los Vistos, cuyo titular era Host Chile S.A., RUT Nº 96.546.090-K, en el sentido que su nuevo titular es la Empresa de Telecomunicaciones Comunica Limitada, RUT Nº 76.613.570-6, con domicilio en calle General Amengual Nº 0169, comuna de Estación Central, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
