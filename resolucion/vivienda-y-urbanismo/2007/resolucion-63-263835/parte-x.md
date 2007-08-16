@@ -1,0 +1,6 @@
+1º Procédase a expropiar el bien ubicado en Avenida Balmaceda sin número, sin Rol de avalúo, de la comuna de Antofagasta, que corresponde a obras civiles y demás instalaciones anexas en tierra firme del muelle denominado Chango López, de dominio de la Compañía Explotadora de Minas San Andrés Limitada.
+La parte del bien que se ordena expropiar tiene una superficie aproximada de 2.807,09 metros cuadrados, que se individualiza en el Plano E-261 confeccionado por el Dpto. Técnico de Serviu II Región, archivado bajo el Nº 244, al final de Registro de Propiedad del año 2007, del Conservador de Bienes Raíces de Antofagasta.
+2º El monto provisional de la indemnización se ha fijado en la suma de $35.000.000, la que se pagará al contado con el reajuste del artículo 5º del D.L.
+Nº2.186, en caso de ser procedente, reajuste que deberá ser imputado presupuestariamente al momento de la materialización del pago, si ello ocurriere.
+3º Por razones de urgencia la presente resolución deberá tramitarse en el plazo de cinco días.
+4º Impútese el gasto que demande el cumplimiento de la presente resolución al Subtítulo 31, Asignación 02, Item 003, de la partida terrenos del proyecto "Construcción Avenida Costanera entre Uribe y Zenteno de Antofagasta", Código B.I.P. 20165499-0.
