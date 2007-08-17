@@ -1,0 +1,2 @@
+Por resolución exenta Nº 4.451 de fecha 24 de mayo de 2007 del Ministerio de Educación, se amplía el período de acreditación del Centro de Formación Técnica ESI, por cinco años, a contar de noviembre del año 2006.
+Requiérase del Centro de Formación Técnica ESI el cumplimiento de acciones dentro del plazo precedentemente señalado, lo que será verificado por la División de Educación Superior, como condición previa para la obtención de la Plena Autonomía, correspondiendo al Ministerio de Educación la verificación de su desarrollo.
