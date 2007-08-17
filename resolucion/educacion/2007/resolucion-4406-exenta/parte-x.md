@@ -1,0 +1,2 @@
+Por resolución exenta Nº 4.406, de fecha 23 de mayo de 2007 del Ministerio de Educación, se amplía el período de acreditación del Centro de Formación Técnica SOEDUC Aconcagua, por un año, a contar de diciembre de 2006.
+Requiérase del Centro de Formación Técnica SOEDUC Aconcagua el cumplimiento de algunas acciones dentro del plazo señalado, lo que será verificado por la División de Educación Superior, como condición previa para la obtención de la Plena Autonomía, correspondiendo al Ministerio de Educación la verificación de su desarrollo.
