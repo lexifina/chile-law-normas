@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Ejecutores y Consultores del FOSIS a la sociedad "Sercont Auditores Consultores Limitada" RUT Nº76.060.120-9, por incumplimiento contractual con el FOSIS, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del FOSIS.
