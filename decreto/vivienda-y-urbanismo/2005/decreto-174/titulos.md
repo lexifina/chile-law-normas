@@ -1,6 +1,7 @@
+CAPÍTULO PRELIMINAR
+TÍTULO I: DE LOS SUBSIDIOS
+TÍTULO II: DEFINICIONES
 CAPÍTULO PRIMERO: DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA I
-TÍTULO I: DEFINICIONES
-TÍTULO II: DE LOS SUBSIDIOS
 TÍTULO III: DE LOS POSTULANTES
 TÍTULO IV: DEL AHORRO
 TÍTULO V: IMPEDIMENTOS O PROHIBICIONES PARA POSTULAR
@@ -15,19 +16,17 @@ Párrafo 6°. Clasificación y Tipologías de Proyectos
 Párrafo 7°. Acreditación del Terreno
 Párrafo 8°. Financiamiento de los Proyectos
 Párrafo 9°. Requisitos técnicos para Proyectos de Construcción
-TÍTULO VIII: PLAN DE HABILITACIÓN SOCIAL
-Párrafo 1°. Plan para Proyectos de Construcción.
-Párrafo 2°. Plan para Proyectos de Adquisición de Viviendas Construidas
-TÍTULO IX: PROYECTO DE ASISTENCIA TÉCNICA
+TÍTULO VIII: PROYECTO DE ASISTENCIA TECNICA Y SOCIAL
+TITULO IX: PLAN DE HABILITACIÓN SOCIAL
 TÍTULO X: CONSTRUCCIÓN DE LAS VIVIENDAS
 TÍTULO XI: DOCUMENTOS QUE SE DEBEN ADJUNTAR A LA PRESENTACIÓN DE UN PROYECTO
 Párrafo 1°. Antecedentes obligatorios para la presentación de todos los tipos de proyectos
-Párrafo 2°. Antecedentes para Proyectos de Construcción en Nuevos Terrenos
+Párrafo 2°. Antecedentes para Proyectos de Construcción
 Párrafo 3°. Antecedentes para Proyectos de Densificación Predial
 Párrafo 4°. Antecedentes para Proyectos de Construcción en Sitio del Residente
 Párrafo 5°. Antecedentes para Proyectos de Adquisición y Rehabilitación de Inmuebles
-Párrafo 6°. Antecedentes para Proyectos de Adquisición de Viviendas Construidas
-Párrafo 7º. Derogado Antecedentes para Proyectos de Adquisición de Viviendas Nuevas
+Párrafo 6°. Antecedentes para Proyectos de Adquisición de Vivienda
+Párrafo 7°. Antecedentes para Proyectos de Construcción Colectiva en Zonas Rurales
 TÍTULO XII: DEL PROCESO DE POSTULACIÓN Y SELECCIÓN PARA PROYECTOS DE CONSTRUCCIÓN
 Párrafo 1°. De la Postulación.
 Párrafo 2°. De los Factores de Selección
@@ -39,6 +38,6 @@ Párrafo 8°. Reemplazo de postulantes
 Párrafo 9º. Reemplazo de postulantes
 TÍTULO XIII: DEL PAGO DEL SUBSIDIO Y DE LOS ANTICIPOS
 TÍTULO XIV: DE LAS ENTIDADES DE GESTIÓN INMOBILIARIA SOCIAL (EGIS)
-TÍTULO XV: DE LA ADQUISICIÓN DE VIVIENDAS CONSTRUIDAS
+TÍTULO XV: DE LA ADQUISICION DE VIVIENDAS EXISTENTES
 TITULO XVI: DEL SUBSIDIO DIFERENCIADO A LA LOCALIZACION
 CAPITULO SEGUNDO: DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA II
