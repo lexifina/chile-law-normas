@@ -15,5 +15,6 @@ En estos casos, la ampliación, restauración, remodelación, reparación o reha
 Los proyectos que cumplan con alguna de las condiciones señaladas en el inciso anterior deberán, además, cumplir copulativamente con los siguientes requisitos:
 a) Que el terreno enfrente en al menos 20 metros a una vía existente o proyectada en el Plan Regulador respectivo, de un ancho mínimo de 20 m., con calzada de no menos de 14 m.
 En el caso que la calzada no se encuentre materializada con las características señaladas, deberá ser ensanchada por el proyecto, hasta encontrarse o empalmarse con una calzada existente de al menos el mismo ancho.
-b) Que se ejecute un proyecto de mejoramiento en el espacio público que enfrenta el terreno, en toda el área comprendida entre la línea oficial y la solera, de acuerdo al diseño y características establecidos en el respectivo plan seccional.
+b) Que se ejecute un proyecto de mejoramiento en el espacio público que enfrenta el terreno, en toda el área comprendida entre la línea oficial y la solera, de acuerdo al diseño y características establecidos en el respectivo plano seccional.
+Sólo se podrán hacer las exigencias a que alude la letra b) del inciso anterior, cuando las Municipalidades hayan establecido las características y el diseño de los proyectos de mejoramiento del espacio público mediante planos seccionales.
 Las obras que se deban realizar en conformidad al presente artículo deberán contar con recepción final previa o conjuntamente con las obras de edificación.
