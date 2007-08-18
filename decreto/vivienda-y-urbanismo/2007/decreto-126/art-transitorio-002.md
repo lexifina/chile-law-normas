@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- El Ministro de Vivienda y Urbanismo podrá disponer, mediante resoluciones, la no aplicación de una o más de las modificaciones introducidas por el presente decreto al D.S. N°174 (V. y U.), de 2005, en alguna o en todas las selecciones a realizarse durante el año 2007.
