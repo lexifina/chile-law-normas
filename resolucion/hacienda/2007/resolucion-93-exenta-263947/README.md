@@ -1,0 +1,6 @@
+# Resolución 93 EXENTA de 2007, Ministerio de Hacienda: EXTRACTO DE RESOLUCION EXENTA DEL SERVICIO DE IMPUESTOS INTERNOS Nº 93, DEL 16 DE AGOSTO DE 2007, QUE ACTUALIZA NORMAS SOBRE OBLIGACION DE PRESENTAR DECLARACION JURADA SOBRE OPERACIONES DE CREDITO DE DINERO ACOGIDAS A LA EXENCION DEL IMPUESTO DE TIMBRES Y ESTAMPILLAS ESTABLECIDA EN EL Nº 11 DEL ARTICULO 24º DEL DL Nº 3.475, DE 1980, QUE BENEFICIA A DICHAS OPERACIONES CUANDO ESTEN DESTINADAS AL FINANCIAMIENTO DE EXPORTACIONES, Y REEMPLAZA RESOLUCION EXENTA Nº 02, DE 14.01.2003
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=263947&idVersion=2007-08-20>
+- Date: 2007-08-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de agosto de 2007 (2007-08-20); publicada en el Diario Oficial el 20 de agosto de 2007, promulgada el 16 de agosto de 2007)
+- Text layer: html
+- Units: full text (no article headings found)
