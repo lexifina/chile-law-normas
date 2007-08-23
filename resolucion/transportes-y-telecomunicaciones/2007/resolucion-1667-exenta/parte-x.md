@@ -1,0 +1,2 @@
+1º Prohíbese, desde el 17 de agosto de 2007 y hasta el 16 de octubre del mismo año, la circulación de todo tipo de vehículos motorizados por calle José Manuel Balmaceda, entre calles Blanco Encalada y Caupolicán, de la comuna de Renca.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
