@@ -1,0 +1,1 @@
+Artículo tercero.- Una copia íntegra y autorizada de las resoluciones 1.737, de 23 de diciembre de 2006, y 1.747, de 24 de marzo de 2007, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
