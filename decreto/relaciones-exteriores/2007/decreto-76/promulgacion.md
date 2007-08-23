@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República de Chile.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Belisario Velasco Baraona, Ministro del Interior.- José Goñi Carrasco, Ministro de Defensa Nacional.- Andrés Velasco Brañes, Ministro de Hacienda.- Karen Poniachik Pollak, Ministra de Minería.
+Lo que transcribo a Us. para su conocimiento.- Pablo Piñera Echenique, Director General Administrativo.

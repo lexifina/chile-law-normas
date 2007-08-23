@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de Chile decide dar estricto y fiel cumplimiento a la resolución 1.737, de 23 de diciembre de 2006 y 1.747, de 24 de marzo de 2007, del Consejo de Seguridad de la Organización de las Naciones Unidas, por las cuales se adoptan medidas contra la República Islámica del Irán.
