@@ -1,0 +1,1 @@
+Artículo segundo.- A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán porque, en la órbita de sus atribuciones, se dé cumplimiento a lo dispuesto en las resoluciones Nºs 1.737, del año 2006, y 1.747, del año 2007.
