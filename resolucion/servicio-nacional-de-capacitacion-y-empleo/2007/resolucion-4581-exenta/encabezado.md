@@ -1,0 +1,5 @@
+DELEGA FACULTADES QUE INDICA EN EL JEFE DEL DEPARTAMENTO DE CAPACITACION EN EMPRESAS
+Núm 4.581 exenta.- Santiago, 25 de julio de 2007.- Teniendo presente:
+Que es necesario para el adecuado y eficaz funcionamiento del Servicio, que determinadas materias propias de capacitación sean resueltas por el Jefe del Departamento de Capacitación en Empresas.
+Visto: Lo dispuesto en el inciso primero del artículo 41 del decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley Nº 19.880; lo preceptuado en la resolución Nº 520, de 1996, que fija el texto refundido, coordinado y sistematizado de la resolución Nº55, de 1992, de la Contraloría General de la República, que establece normas sobre exención del trámite de toma de razón y las facultades que me otorga el artículo 85 Nº 5 de la ley Nº 19.518.
+Resuelvo:
