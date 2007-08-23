@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DE LICENCIAS AL PERSONAL AERONAUTICO, DAR 01
+Núm. 25.- Santiago, 26 de marzo de 2007.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política del Estado; la ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil; el Reglamento de Licencias al Personal Aeronáutico, aprobado por decreto supremo Nº 11 de 8 de enero de 2004, del Ministerio de Defensa Nacional (Av.).
+Considerando: La necesidad de lograr un mayor grado de uniformidad en las normas y estandarización a nivel global de las disposiciones sobre Licencias al Personal Aeronáutico, e incorporar la enmienda Nº 166 de 2005 al Anexo 1 de la OACI; lo propuesto por la Dirección General de Aeronáutica Civil, mediante oficio ordinario Nº 05/0/1190/5887 del 20.Oct.2006; y el oficio ordinario de la Subsecretaría de Aviación (Auditoría) Nº 570 de fecha 23.Mar.2007,
+Decreto:
