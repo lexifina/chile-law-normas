@@ -1,0 +1,1 @@
+Artículo cuarto.- Los documentos S/2006/814, S/2006/815 y S/2006/985 serán remitidos al Ministerio de Defensa Nacional y al Ministerio de Minería por recaer en materias que inciden en la competencia de esas Secretarías de Estado.
