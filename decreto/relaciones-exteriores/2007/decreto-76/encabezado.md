@@ -1,0 +1,3 @@
+DA CUMPLIMIENTO A LAS RESOLUCIONES 1.737, DE 2006, Y 1.747, DE 2007, DEL CONSEJO DE SEGURIDAD DE LA ORGANIZACION DE LAS NACIONES UNIDAS, QUE ADOPTAN MEDIDAS CONTRA LA REPUBLICA ISLAMICA DEL IRAN
+Núm. 76.- Santiago, 30 de marzo de 2007.- Vistos: Los artículos 32 Nº 15 y 54 Nº 1), inciso cuarto, de la Constitución Política de la República, y el artículo 25 de la Carta de la Organización de las Naciones Unidas. Considerando: Que el Consejo de Seguridad de la Organización de las Naciones Unidas aprobó el 23 de diciembre de 2006 la resolución 1.737, y el 24 marzo de 2007 la resolución 1.747.
+Decreto:
