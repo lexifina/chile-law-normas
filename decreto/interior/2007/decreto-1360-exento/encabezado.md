@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACION DE VEHICULOS EN LOS TERMINOS QUE SEÑALA
+Santiago, 7 de agosto de 2007.- Hoy se decretó lo que sigue:
+Núm. 1.360 exento.- Visto: El oficio Nº 232, de 30 de julio de 2007 de la Sra. Directora de la Oficina Nacional de Emergencia; lo dispuesto en el artículo 1º del decreto ley Nº799, de 1974, y sus modificaciones; en el oficio Nº 0779, de 5 de diciembre de 2001, del Ministerio del Interior; en el oficio circular Nº 26, de 15 de abril de 2003, de Hacienda e Interior; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55, de 1992, y sus modificaciones, de la Contraloría General de la República, y Considerando: Que por la naturaleza de las funciones propias de la Oficina Nacional de Emergencia, las que obligan a mantener operativos todos sus recursos en días y horas inhábiles,
+Decreto:
