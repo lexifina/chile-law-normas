@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante al Ministro Secretario General de Gobierno, don Ricardo Lagos Weber, desde las 20:10 hrs. del viernes 13.jul., hasta las 19:30 hrs. del lunes 16.jul.2007.
