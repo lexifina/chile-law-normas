@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 17 de abril de 2007, la renuncia presentada por la Sra. Leslie Schmidt Monje al cargo de Secretaria Ejecutiva de la Sección Chilena de la Comisión Administradora del Tratado sobre Integración y Complementación Minera suscrito entre las Repúblicas de Chile y Argentina.
