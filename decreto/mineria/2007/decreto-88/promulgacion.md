@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- BELISARIO VELASCO BARAONA, Vicepresidente de la República.- Karen Poniachik Pollak, Ministra de Minería.- Albert Van Klaveren Stork, Ministro de Relaciones Exteriores (S).
