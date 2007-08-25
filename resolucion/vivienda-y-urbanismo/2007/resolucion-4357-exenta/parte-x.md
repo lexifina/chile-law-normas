@@ -1,0 +1,1 @@
+1º. Amplíase hasta el 31 de diciembre de 2007 el plazo para acreditar la inscripción de dominio de terreno del proyecto "San Expedito" de la comuna de La Ligua, seleccionado en el llamado 3/2007 del Fondo Solidario de Vivienda de la Región de Valparaíso.
