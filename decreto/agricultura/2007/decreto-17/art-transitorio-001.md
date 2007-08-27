@@ -1,0 +1,1 @@
+Artículo 1º transitorio. La presente norma técnica entrará en vigencia a la fecha de su publicación en el Diario Oficial y será complementaria de las normas contenidas en la Ley 20.089 y su Reglamento.
