@@ -1,0 +1,1 @@
+Artículo 2º: Los postes que no hayan sido formalmente recepcionados por la Dirección de Obras Municipales de la Comuna, deberán ser regularizados dentro del plazo de noventa días a contar de la publicación de la presente ordenanza. En caso de incumplimiento vencido este plazo se entenderán recibidas por la Dirección de Obras Municipales.
