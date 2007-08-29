@@ -1,0 +1,1 @@
+Artículo décimo quinto.- El Jefe Superior del Servicio al que pertenece el funcionario beneficiario, dictará una resolución que ordene el pago del bono especial de retiro y determine el monto a que éste asciende.
