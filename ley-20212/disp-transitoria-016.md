@@ -1,0 +1,1 @@
+Artículo décimo sexto.- El bono se devengará y pagará, por la institución en que el funcionario haya cesado en funciones o terminado su contrato de trabajo, en una sola cuota a contar del mes subsiguiente al de la total tramitación del acto administrativo que concede el bono especial de retiro.

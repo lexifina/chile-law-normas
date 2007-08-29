@@ -1,0 +1,1 @@
+Artículo décimo cuarto.- El departamento de personal o la unidad que desempeñe dichas tareas, efectuará la verificación de los requisitos para acceder al bono especial de retiro dentro del plazo de quince días contados desde la presentación de la comunicación señalada en el artículo décimo segundo precedente.
