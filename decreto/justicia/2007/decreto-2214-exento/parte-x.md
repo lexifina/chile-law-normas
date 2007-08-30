@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Deportivo Juventud Sergio Ceppi", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto supremo de Justicia Nº 2.941, de 20 de diciembre de 1966, en los términos que da testimonio el instrumento protocolizado bajo el Nº 215, de fecha 30 de noviembre de 2004, ante el Notario Público de La Cisterna, don Juan Eugenio del Real Armas.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo Sergio Ceppi".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
