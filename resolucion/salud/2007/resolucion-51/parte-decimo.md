@@ -1,0 +1,5 @@
+Artículo décimo: Para caucionar el cumplimiento de las obligaciones señaladas en las Lits. b), c), d), e), f) y g) del artículo anterior, el becario suscribirá ante Notario Público una letra de cambio o pagaré en favor del Fisco de Chile - Ministerio de Salud, por el monto total que le haya sido asignado.
+La satisfacción de la obligación establecida en el inciso inmediatamente precedente será requisito de toda entrega o remesa de las sumas que conciernan a los becarios en razón de los beneficios y asignaciones, que el artículo octavo de este Reglamento les acuerda.
+La documentación relativa a las referidas cauciones deberá ser mantenida en custodia por la respectiva institución empleadora.
+Si el becario faltare gravemente a las obligaciones consignadas en las Lits. b) y c) del artículo anterior, se podrá decretar la suspensión del pago de los beneficios a él acordados.
+La acreditación del cumplimiento de la obligación establecida en la Lit. a) del inciso primero del artículo anterior será requisito para el início de toda actividad de capacitación o perfeccionamiento en la respectiva entidad ejecutora.
