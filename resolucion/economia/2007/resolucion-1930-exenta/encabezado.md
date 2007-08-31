@@ -1,0 +1,8 @@
+ESTABLECE PROCEDIMIENTOS PARA VISACION DE DOCUMENTOS QUE ACREDITE EL ORIGEN LEGAL DE LOS RECURSOS Y PRODUCTOS DERIVADOS DE LA ACUICULTURA
+Núm. 1.930 exenta.- Valparaíso, 22 de agosto de 2007.- Vistos: Lo dispuesto en la Ley Nº18.892 y sus modificaciones; D.F.L. Nº5 y el D.S. Nº290 de 1993 y sus modificaciones, ambos del Ministerio de Economía, Fomento y Reconstrucción; lo informado por el Departamento de Fiscalización e Inspección Pesquera, del Servicio Nacional de Pesca.
+Considerando:
+Que el Reglamento de Concesiones y Autorizaciones de Acuicultura, establece que, para la comercialización y transporte de las especies producidas en establecimientos de acuicultura o productos elaborados a partir de éstas, deberán acreditar su procedencia, a través de la visación por parte del Servicio Nacional de Pesca, de facturas, guías de despacho y, en casos calificados, de guías de libre tránsito.
+Que el procedimiento de visación documental, que acredita el origen legal de los recursos provenientes de centros de acuicultura y sus productos derivados, debe ser expedito, oportuno y eficiente.
+Que es necesario acreditar el origen legal de un determinado recurso y sus productos derivados, cuando el mismo recurso se encuentra en estado silvestre y afectado por una medida de administración específica.
+Que el procedimiento de visación documental que acredita el origen legal de los recursos hidrobiológicos y sus productos derivados, provenientes o con destino a centros de acuicultura, plantas elaboradoras y empresas comercializadoras, debe ser fijado por el Servicio Nacional de Pesca.
+Resuelvo:
