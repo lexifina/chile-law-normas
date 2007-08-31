@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Transporte Aéreo entre el Gobierno de la República de Chile y el Gobierno de la República del Paraguay, suscrito en Santiago el 5 de mayo de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
