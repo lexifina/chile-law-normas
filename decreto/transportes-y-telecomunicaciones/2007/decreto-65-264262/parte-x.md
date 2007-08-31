@@ -1,0 +1,1 @@
+Certifico, que ha concluído el proceso de renegociación de los contratos con los concesionarios de Vías de la Licitación Transantiago 2003, acompañándose al presente decreto copia de la modificación de contratos de concesión suscritas, a esta fecha, entre este Ministerio y los concesionarios y de la Resolución exenta Nº 1.506 de 2007, aprobatoria de dichos instrumentos.
