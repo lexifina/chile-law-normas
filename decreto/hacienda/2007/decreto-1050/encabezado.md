@@ -1,0 +1,3 @@
+FIJA FECHA DE PAGO DEL ULTIMO CUATRIMESTRE DEL AÑO 2007 PARA EL PERSONAL DEL SECTOR PUBLICO
+Núm. 1.050.- Santiago, 6 de agosto de 2007.- Visto: la facultad que me otorga el Nº 6 del artículo 32 de la Constitución Política de la República de Chile y lo dispuesto en el inciso primero del artículo 94 de la ley Nº 18.834, y sin perjuicio de mantenerse la vigencia del decreto Nº 159, de 1982, del MInisterio de Hacienda,
+Decreto:
