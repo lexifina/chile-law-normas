@@ -1,0 +1,2 @@
+Artículo único: Promúlganse el Acuerdo de Asociación Económica Estratégica entre la República de Chile y Japón, sus Anexos, y el Acuerdo de Implementación, ambos suscritos en Tokio, el 27 de marzo de 2007; cúmplanse y publíquense en el Diario Oficial copia autorizada de los Acuerdos señalados.
+Los Anexos del Acuerdo de Asociación Económica Estratégica se publicarán en la forma establecida en la Ley 18.158.
