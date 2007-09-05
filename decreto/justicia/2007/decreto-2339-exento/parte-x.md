@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación Chilena de Coaching", la que podrá también usar el nombre de "ACC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de enero, 2 de agosto y 6 de noviembre de 2006 y 6 de marzo de 2007, otorgadas ante los Notarios Públicos de Santiago, don Eduardo Avello Concha, la primera y la segunda, y don René Benavente Cash, las últimas.
