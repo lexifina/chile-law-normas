@@ -1,0 +1,1 @@
+Desígnase a contar del 6 de agosto de 2007 a doña Marcela Loreto Soto Venegas, RUT 8.869.670-0, Planta Profesionales grado 10º EU., para que ejerza la función de Tesorero Provincial en la Tesorería Provisional de La Florida.
