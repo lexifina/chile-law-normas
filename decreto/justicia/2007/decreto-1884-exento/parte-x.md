@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Anglicana de Misión y Desarrollo Social" que podrá usar también el nombre "O.N.G. Camdes", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2.138, con fecha 29 de diciembre de 2006, en la Notaría Pública de Concepción, de don Ramón García Carrasco.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
