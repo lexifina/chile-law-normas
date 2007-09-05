@@ -1,0 +1,2 @@
+Desígnase al Abogado don Sergio Antonio Majul Salazar, RUT 16.431.458-8, Profesional grado 11º EU., a contrata, dependiente de la Tesorería Regional de La Serena para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la IV Región, a contar del 20 de agosto de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la IV Región.
