@@ -1,3 +1,0 @@
-ESTABLECE ADVERTENCIA PARA ENVASES Y ACCIONES PUBLICITARIAS DE PRODUCTOS HECHOS CON TABACO
-Núm. 95.- Santiago, 21 de junio de 2006.- Vistos: Lo establecido en la ley Nº 19.419, y las modificaciones introducidas por la ley Nº 20.105; las obligaciones internacionales asumidas por el Estado de Chile al ratificar el Convenio Marco para el Control del Tabaco de la Organización Mundial de la Salud; lo dispuesto en el decreto con fuerza de ley Nº 1, de 2005, de este Ministerio, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2763, de 1979, y de las leyes Nº 18.933 y Nº 18.469; y el artículo 32 número 6 de la Constitución Política de la República;
-Decreto:
