@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DE LA DIRECCIÓN DE SEGURIDAD PÚBLICA E INFORMACIONES
+Núm. 38.- Santiago, 18 de junio de 2007.- Visto: lo dispuesto en las leyes Nº 11.764, artículo 134º, Nº 16.395, artículo 24º y Nº 17.538, artículo único; la ley Nº 19.974 de 2004; el decreto supremo Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y la facultad que me confiere el artículo 32º Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
