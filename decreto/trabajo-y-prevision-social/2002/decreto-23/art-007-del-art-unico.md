@@ -1,2 +1,2 @@
-Artículo 7º.- Los fondos del Servicio serán depositados en una cuenta corriente subsidiaria de la Cuenta Unica Fiscal del Banco del Estado de Chile, y contra ella podrán girar en calidad de titulares el Jefe y el Jefe del Departamento de Administración que integra el Consejo.
-En caso de ausencia o impedimento de uno de ellos, podrá girar en calidad de suplente el funcionario que en dicha condición haya sido nominado por el Consejo.
+"Artículo 7º.- Los fondos del Servicio serán depositados en una cuenta corriente subsidiaria de la Cuenta Unica Fiscal del Banco Estado, y contra ella podrán girar en calidad de titulares, el Jefe del Servicio de Bienestar y el funcionario del Departamento de Recursos Humanos que se designe para estos efectos.
+En caso de ausencia de los anteriores firmarían los subrogantes de los funcionarios indicados.
