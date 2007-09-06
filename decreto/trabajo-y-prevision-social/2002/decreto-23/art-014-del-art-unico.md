@@ -1,1 +1,1 @@
-Artículo 14º.- El Servicio podrá celebrar y financiar la Navidad y Fiestas Patrias para sus afiliados y cargas familiares, cuando corresponda, siempre que sus recursos presupuestarios lo permitan.
+Artículo 14.- Siempre que sus recursos presupuestarios lo permitan, el Servicio podrá financiar celebraciones, otorgar aguinaldos y entregar regalos para Fiestas Patrias y Navidad; para sus afiliados y cargas familiares.
