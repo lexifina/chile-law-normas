@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Decimosexto Protocolo Adicional y su Anexo al Acuerdo entre la República de Chile y la República de Bolivia, suscrito en Montevideo, República Oriental del Uruguay, el 29 de agosto de 2006; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
