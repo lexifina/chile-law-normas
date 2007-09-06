@@ -8,9 +8,11 @@ c) Fallecimiento: Se concederá una ayuda por el fallecimiento del afiliado y de
 4º A los padres,
 5º A la persona que acredite haber efectuado los gastos de funeral;
 d) Educación: Se concederá una asignación de escolaridad a los afiliados y cargas familiares, que se encuentren cursando estudios regulares en los niveles prebásico, básico, medio, técnico o de educación superior, en algún establecimiento educacional del Estado o reconocido por éste;
-e) Becas de Estudio: En caso de extrema necesidad económica, así calificada por el Consejo, se concederá una ayuda económica destinada a complementar los gastos derivados de la educación de un afiliado o de sus hijos causantes de asignación familiar;
-f) Ayuda Médica: En caso de enfermedad grave y tratamiento médico prolongado de alto costo, así calificados por el Consejo a fin de complementar las prestaciones contempladas en el artículo 9º;
-g) Catástrofe: En caso de daños graves a consecuencia de incendio, terremoto, inundación u otra catástrofe que afecte al afiliado. Para obtener esta ayuda, es requisito la comprobación de los hechos por parte del Jefe del Servicio de Bienestar;
+e) Becas de Estudio: En caso de extrema necesidad económica, así calificada por el Consejo, se concederá una ayuda económica destinada a complementar los gastos derivados de la educación de un afiliado o de sus hijos causantes de
+asignación familiar;
+f) Ayuda Médica: En caso de enfermedad o accidentes graves, o tratamiento médico prolongado de alto costo, así calificados por el Consejo;
+g) ) Catástrofe: Se concederá ayuda en dinero o en especies al afiliado que sufriere daños graves por situaciones imprevistas y fortuitas derivadas de accidentes, catástrofes, fenómenos naturales, incendios, movimientos telúricos, inundaciones o cualquier otro siniestro.
+Para acceder a este beneficio se requerirá la evidencia y veracidad de los efectos del hecho que hayan perjudicado al afiliado mediante informe de un profesional del Servicio;
 h) Bono Habitacional: De acuerdo a los programas habitacionales, aprobados por el Consejo, se podrá otorgar una ayuda económica cuyo fin sea la adquisición o pago de una vivienda para el afiliado, e
 i) Desgravamen: Al fallecimiento de un afiliado se entenderán condonadas automáticamente las deudas que tuviere pendientes con el Servicio por concepto de préstamos que éste le hubiese otorgado.
 El monto de las ayudas contempladas en las letras a), b), c), d), e), f), g) y h) será determinado por el Consejo, conforme a lo señalado en la letra g) del artículo 29 del Reglamento General.
