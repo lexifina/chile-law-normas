@@ -1,1 +1,1 @@
-Artículo 9º.- El Servicio podrá otorgar a sus afiliados y causantes de asignación familiar, en la medida que los recursos lo permitan, los beneficios indicados en el artículo 15º del Reglamento General.
+Artículo 9º.- El Servicio podrá otorgar a sus afiliados y cargas familiares, en la medida que la disponibilidad de los recursos lo permita, los beneficios indicados en el artículo 15º del Reglamento General.
