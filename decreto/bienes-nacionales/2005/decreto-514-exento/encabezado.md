@@ -1,0 +1,5 @@
+OTORGA CONCESIÓN GRATUITA DE INMUEBLE FISCAL EN LA REGIÓN DE ANTOFAGASTA, A LA CORPORACIÓN MUSEO DEL SALITRE CHACABUCO
+Núm. 514 exento.- Santiago, 30 de septiembre de 2005.-Considerando:
+Que la Corporación Museo del Salitre Chacabuco, es una entidad sin fines de lucro y solicita se le otorgue concesión del inmueble en el que se emplaza la Ex Oficina Salitrera Chacabuco, para ejecutar el proyecto de habilitación y administración turística del referido bien, declarado Monumento Histórico, a través de la restauración de sus principales estructuras y edificaciones en el marco de un plan de manejo e instalación de un Museo, cuyo objetivo es la conservación y desarrollo sustentable del inmueble.
+Que el Ministerio de Bienes Nacionales, ha estimado procedente otorgar la presente concesión gratuita, atendida la naturaleza jurídica de la entidad peticionaria, la finalidad para la cual fue creada, así también, por las características del proyecto, que se encuentra enmarcado, en su primera etapa, en el proyecto FNDR "Construcción del Museo del Salitre y Habilitación Turística del Monumento Nacional Chacabuco",
+Decreto:
