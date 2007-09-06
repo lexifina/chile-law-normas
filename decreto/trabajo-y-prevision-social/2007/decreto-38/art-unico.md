@@ -1,0 +1,11 @@
+Artículo único: Modifícase el Reglamento Particular del Servicio de Bienestar de la Dirección de Seguridad Pública e informaciones, actual Agencia Nacional de Inteligencia, aprobado por el DS. Nº 68 de 1999, del Ministerio del Trabajo y Previsión Social, del siguiente modo:
+1) En el artículo 1º de dicho Reglamento, al principio de dicho artículo, reemplácese el término "El Servicio de Bienestar de la Dirección de Seguridad Pública e Informaciones" por el término "El Servicio de Bienestar de la Agencia Nacional de Inteligencia".
+2) En el artículo 1º del referido Reglamento, agréguese el siguiente inciso segundo, pasando el actual inciso segundo a ser inciso tercero:
+"Podrán ser afiliados del Servicio de Bienestar las personas que tengan la calidad de funcionarios de planta o a contrata y aquellos que hayan jubilado siendo funcionarios de la institución".
+3) Agréguese al Reglamento señalado el siguiente nuevo artículo 7º bis, a continuación del artículo 7º:
+"El Servicio de Bienestar podrá financiar con cargo a sus propios recursos, de acuerdo a las disponibilidades presupuestarias del ejercicio correspondiente, la contratación de seguros de vida y/o seguros de salud, de carácter colectivo, que incluyan, entre otras prestaciones, el reembolso por gastos médicos o por medicamentos no cubiertos en copagos por los sistemas de salud previsional o de los propios beneficios otorgados por el Bienestar, con el objetivo de solventar y cubrir, total o parcialmente, aquellos gastos de salud de sus afiliados y/o cargas familiares sin cobertura dentro de los programas tradicionales de salud previsional.
+Sin perjuicio de lo anterior, los propios afiliados del Bienestar podrán concurrir a sufragar dichos seguros.
+El concepto de salud al que se hace referencia anteriormente es amplio e integral".
+4) Reemplácese al final del inciso segundo del artículo 10º el guarismo "3" por el guarismo "6".
+5) Al artículo 9º bis A establecido por el artículo único del DS. Nº 39 de 2001, del Ministerio del Trabajo y Previsión Social, agréguese el siguiente inciso tercero:
+"Siempre que exista la disponibilidad presupuestaria necesaria, podrá otorgar bonos por navidad, fiestas patrias, vacaciones e invierno en beneficio de todos sus afiliados que tengan un mínimo de seis meses de antigüedad en el Servicio de Bienestar".
