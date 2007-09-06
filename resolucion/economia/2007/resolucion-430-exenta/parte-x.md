@@ -7,7 +7,8 @@ a) Asociación de Armadores Cerqueros de Valdivia ACERVAL A.G., Registro de Asoc
 b) Sindicato de Pescadores y Armadores Artesanales Cerqueros de Valdivia, Registro Sindical Unico 10.02.0381: 2.209 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 1.988 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 221 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
-c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409: 5.244 toneladas anuales, las que se fraccionarán de la siguiente manera:
+c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409:
+5.244 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 4.720 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 524 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
 d) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 267 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -21,7 +22,8 @@ a) Asociación de Armadores Cerqueros de Valdivia ACERVAL A.G., Registro de Asoc
 b) Sindicato de Pescadores y Armadores Artesanales Cerqueros de Valdivia, Registro Sindical Unico 10.02.0381: 3.974 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 3.577 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 397 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
-c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409: 10.849 toneladas anuales, las que se fraccionarán de la siguiente manera:
+c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409:
+10.849 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 9.764 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007; y
 - 1.085 toneladas a ser capturadas en el período comprendido entre el 1° de mayo y el 31 de diciembre de 2007.
 d) Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren ninguna organización: 582 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -39,7 +41,8 @@ b) Sindicato de Pescadores y Armadores Artesanales Cerqueros de Valdivia, Regist
 - 3 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2007;
 - 3 toneladas a ser capturadas en el período comprendido entre el 1° de julio y el 30 de septiembre de 2007; y
 - 11 toneladas a ser capturadas en el período comprendido entre el 1° de octubre y el 31 de diciembre de 2007.
-c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409: 1.624 toneladas anuales, las que se fraccionarán de la siguiente manera:
+c) Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Unico 10.02.0409:
+1.624 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 650 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 31 de marzo de 2007;
 - 162 toneladas a ser capturadas en el período comprendido entre el 1° de abril y el 30 de junio de 2007;
 - 162 toneladas a ser capturadas en el período comprendido entre el 1° de julio y el 30 de septiembre de 2007; y
@@ -58,3 +61,5 @@ c) Las fechas de suspensión de las faenas de captura serán determinadas por el
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo, se descontarán de la fracción autorizada para el periodo siguiente; y
 e) Los remanentes no capturados de la fracción autorizada en el período respectivo acrecentarán a la fracción autorizada para el periodo siguiente a la misma organización.
 5.- Recházase el programa de administración de capturas presentado por el Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, mediante C.I. SUBPESCA N° 11831 y N° 12.000, ambos de 2006, en virtud de lo dispuesto en el artículo 19 del DS N° 296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, en relación con lo informado mediante memorándum N° 548, de fecha 15 de diciembre de 2006, del Departamento de Análisis Sectorial de esta Subsecretaría.
+6º.- Fíjase el día 31 de octubre de 2007, inclusive, como plazo fatal para que las organizaciones ECONOMIA de pescadores artesanales sometidas al Régimen Artesanal Nº 1 de Extracción establecido mediante decreto exento Nº240 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, comuniquen por escrito a esta Subsecretaría las variaciones o modificaciones que en el número de pescadores o embarcaciones hayan experimentado las mismas.
+Para tales efectos, las organizaciones de pescadores artesanales antes indicadas deberán remitir una carta firmada por la directiva respectiva, acompañando los antecedentes indicados en el inciso 2º del artículo 7º del D.S. Nº296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento del Régimen Artesanal de Extracción establecido en el artículo 48 A de la Ley General de Pesca y Acuicultura.
