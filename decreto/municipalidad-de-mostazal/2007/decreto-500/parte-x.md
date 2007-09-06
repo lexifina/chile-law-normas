@@ -1,0 +1,2 @@
+1º Incorpórese a la ordenanza municipal Nº 23 de la Municipalidad de Mostazal para el año 2007, en el Título IV, artículo 6º del Departamento de Rentas Municipales el Nº 23 que señala: "Los beneficiarios del Programa Chile Solidario - Programa Puente, cancelarán el 50% de los derechos por permisos comerciales municipales, exceptuando las patentes comerciales".
+2º En todo lo no modificado se mantiene en su total validez los términos de la ordenanza municipal Nº 23 de la Municipalidad de Mostazal.
