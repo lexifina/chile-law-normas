@@ -1,0 +1,1 @@
+Artículo transitorio: El plazo de dos años indicado en la modificación Nº 4 del presente decreto no se aplicará a los integrantes del Consejo Administrativo elegido por los afiliados en funciones a la fecha de publicación del mismo.
