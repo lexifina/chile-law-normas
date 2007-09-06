@@ -1,1 +1,2 @@
-Artículo 13º.- El Servicio, toda vez que sus recursos lo permitan, promoverá y financiará programas o actividades orientadas al desarrollo del perfil sociocultural, deportivo, recreativo y/o artístico de los afiliados y/o su grupo familiar.
+Artículo 13º.- El Servicio podrá financiar gastos con ocasión de saludos de nacimiento de hijo, matrimonio u otro cualquier acontecimiento de significativa importancia para sus afiliados, siempre que la disponibilidad presupuestaria lo permita, como asimismo adquirir coronas de condolencias en caso de fallecimiento de algún miembro de su grupo familiar directo.
+Este artículo es compatible con los beneficios establecidos en las letras a, b y c del artículo 10.

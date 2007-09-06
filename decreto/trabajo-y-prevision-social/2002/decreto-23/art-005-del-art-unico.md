@@ -1,1 +1,3 @@
-Artículo 5º.- El Consejo sesionará ordinariamente una vez al mes, en el día y hora que se fije en la primera reunión del año. Las sesiones, tanto ordinarias como extraordinarias, serán convocadas por el Presidente del Consejo mediante citación escrita.
+Artículo 5º.- El Consejo sesionará ordinariamente, a lo menos, cada tres meses, en el día y hora que se fije en la citación respectiva.
+El Presidente del Consejo, o el Jefe del Servicio de Bienestar citará por escrito, mediante cualquier medio idóneo que permita la debida anticipación y publicidad; se considerarán tales las comunicaciones vía fax o correo electrónico, con tal que hayan sido emitidas con, a lo menos, veinticuatro horas de anticipación.
+Las sesiones extraordinarias se efectuarán cuando proceda en conformidad al artículo 23 del Reglamento General, siendo la forma de citación la indicada en el inciso precedente.
