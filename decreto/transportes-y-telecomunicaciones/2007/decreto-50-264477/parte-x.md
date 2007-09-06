@@ -1,0 +1,1 @@
+Derógase el artículo 3º del decreto supremo Nº 102, de 1981, del Ministerio de Transportes y Telecomunicaciones, que reglamenta la licitación pública para asignar frecuencias internacionales a empresas aéreas nacionales.
