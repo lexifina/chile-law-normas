@@ -1,0 +1,3 @@
+ADJUDICA CONCESIÓN ONEROSA EN PROPUESTA PÚBLICA, DE INMUEBLE FISCAL EN LA REGIÓN DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO, A DON RAFAEL LUIS ARRATIA VALDEBENITO
+Núm. 339 exento.- Santiago, 26 de julio de 2007.- Considerando: Que mediante Acta de Resolución de fecha 26 de enero de 2005, la Autoridad Superior de este Ministerio, y vistas las calificaciones efectuadas por el Comité Concesional Regional, según lo establecido en las Bases, determinó adjudicar, entre otros, la concesión onerosa del inmueble fiscal singularizado como Lote "a", ubicado en Río Rodríguez, comuna de Cisnes, provincia de Aysén, XI Región Aysén del General Carlos Ibáñez del Campo, a don Rafael Luis Arratia Valdebenito,
+Decreto:
