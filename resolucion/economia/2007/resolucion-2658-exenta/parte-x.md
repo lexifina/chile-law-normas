@@ -1,0 +1,2 @@
+1.- Suspéndase hasta el 15 de marzo de 2009, la inscripción en el Registro Pesquero Artesanal de la I Región, en todas sus categorías, en la sección pesquería del recurso culengue Gari solida, por haber alcanzado el estado de plena explotación en dicha área de pesca.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
