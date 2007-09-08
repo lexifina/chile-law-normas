@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.649, de 31 de agosto de 2007, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 204106036 presentada por PATAGONIA SALMON FARMING S.A., para instalar y operar un centro de cultivo ubicado en canal Guamblad, al noroeste de Punta Guamblín, Isla San Pedro, X Región.
