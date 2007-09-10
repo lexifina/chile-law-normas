@@ -1,0 +1,1 @@
+Artículo Primero.- Concédese, por una sola vez, un bono de $77.000.- al personal de planta y a contrata, incluidos los suplentes, que se desempeñe en la Dirección Nacional de la Junta Nacional de Jardines Infantiles. Este bono no será imponible ni tributable y se pagará, en una sola cuota, en el mes siguiente a la publicación de la presente ley.
