@@ -1,0 +1,1 @@
+Primero: Que, reuniendo los requisitos exigidos por la ley, nómbrase como Consejero del Consejo Nacional de Televisión a la señora María Elena Hermosilla Pacheco, RUT Nº 4.771.353-6, por el período que concluye el 17 de octubre de 2008.
