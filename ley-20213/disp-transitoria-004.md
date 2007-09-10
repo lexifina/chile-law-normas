@@ -1,0 +1,1 @@
+Artículo Cuarto.- El mayor gasto fiscal que signifique la aplicación de esta ley se financiará con cargo al presupuesto de la Junta Nacional de Jardines Infantiles, y en lo que no fuere posible para el año 2007, con cargo al ítem 50-01-03-24-03.104, de la Partida Tesoro Público.".
