@@ -1,0 +1,2 @@
+Nómbrase, a contar del 10 de julio de 2007, a don Rodrigo Eduardo Silva Guzmán, RUT Nº 9.707.168-3, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la IX Región de la Araucanía.
+El señor Silva Guzmán, por razones impostergables de buen servicio, deberá asumir en la fecha que se señala las funciones del cargo en que se le nombra, sin esperar la total tramitación de este decreto.
