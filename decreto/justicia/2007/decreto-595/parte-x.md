@@ -1,0 +1,1 @@
+Creáse una Segunda Notaría en Colina, con asiento en la comuna de Lampa, la cual tendrá competencia sobre todas las comunas correspondientes al territorio jurisdiccional del Juzgado de Letras de Colina.
