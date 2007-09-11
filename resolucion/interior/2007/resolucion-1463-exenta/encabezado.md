@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACIÓN PARA LA DIGNIDAD DEL HOMBRE PRO DIGNITATE HOMINIS PARA EFECTUAR COLECTA PÚBLICA
+Núm. 1.463 exenta.- Santiago, 23 de agosto de 2007.- Vistos: Lo solicitado por la entidad denominada Fundación para la Dignidad del Hombre Pro Dignitate Hominis, mediante presentaciones de 22.06.07 y 08.08.07; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones; la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; art. 2º de la ley Nº 19.175; DFL Nº 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96 de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
