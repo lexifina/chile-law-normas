@@ -1,0 +1,3 @@
+Artículo Transitorio.- A partir de la publicación en el Diario Oficial del presente decreto, quedarán suspendidas las importaciones de las sustancias controladas que señala el artículo 3º por un plazo de treinta días.
+Transcurrido este plazo, podrán reanudarse las importaciones de estas sustancias controladas si y solo si los datos oficiales del Servicio Nacional de Aduanas indican que las importaciones efectivas a esa fecha no han sobrepasado los volúmenes máximos totales señalados en el artículo 5°.
+En el caso del inciso anterior, el Director Nacional de Aduanas dictará un procedimiento especial y único para la distribución entre los interesados de los volúmenes restantes de las sustancias controladas, hasta completar los volúmenes máximos totales.
