@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Paulina Veloso Valenzuela, Ministra Secretaria General de la Presidencia.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Alejandro Ferreiro Yazigi, Ministro de Economía, Fomento y Reconstrucción.- Andrés Velasco Brañes, Ministro de Hacienda.- Alvaro Rojas Marín, Ministro de Agricultura.- María Soledad Barría Iroume, Ministra de Salud.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Edgardo Riveros Marín, Subsecretario General de la Presidencia.
