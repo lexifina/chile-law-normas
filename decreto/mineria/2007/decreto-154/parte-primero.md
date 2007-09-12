@@ -1,0 +1,1 @@
+Artículo primero: Declárese desierta la licitación pública de la concesión de exploración de energía geotérmica en el área denominada "San Pedro N°1", ubicada en la comuna de San Pedro de Atacama, provincia de El Loa, Segunda Región.
