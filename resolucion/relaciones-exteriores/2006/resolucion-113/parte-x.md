@@ -1,2 +1,0 @@
-1. Establécese que el Director de la Academía Diplomática "Andrés Bello", grado 3 de la E.U.S., para el caso de ausencia o impedimento, será subrogado por el Ministro Consejero o Cónsul General de 1ª Clase, 2ª Categoría Exterior, grado 4 de la E.U.S., señor Enrique Miguel Melkonian Stuermer (RUN Nº 5.741.079-5).
-2. El Director de la Academia Diplomática "Andrés Bello" Subrogante asumirá sus funciones, en caso de ser necesario, sin esperar la total tramitación de la presente resolución.
