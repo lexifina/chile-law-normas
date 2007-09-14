@@ -1,0 +1,1 @@
+Artículo 1°.- Lo dispuesto en el artículo 146º bis introducido a la Ley General de Servicios Eléctricos por el artículo único de la presente ley, se aplicará para aquellos juicios que se inicien a contar de la fecha de publicación de esta ley en el Diario Oficial.

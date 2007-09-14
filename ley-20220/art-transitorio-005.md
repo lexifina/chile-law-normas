@@ -1,0 +1,1 @@
+Artículo 5º.- En tanto las disposiciones reglamentarias correspondientes no entren en vigencia, los plazos a que se refiere el artículo 146° quáter que se introduce a la Ley General de Servicios Eléctricos serán de 24 meses para unidades generadoras y de 12 meses para los sistemas de transmisión.".
