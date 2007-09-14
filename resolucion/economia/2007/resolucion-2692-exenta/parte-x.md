@@ -1,0 +1,1 @@
+Por resolución Nº 2.692 exenta, de 5 de septiembre de 2007, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 201103284 presentada por SOCIEDAD COMERCIAL INVERSIONES LATITUD SUR LIMITADA, para instalar y operar un centro de cultivo ubicado en canal Hudson, al sureste de Punta Coquemcura, Isla Quinchao, X Región.
