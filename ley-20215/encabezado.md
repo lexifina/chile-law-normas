@@ -1,0 +1,4 @@
+LEY NÚM. 20.215
+MODIFICA NORMAS RELATIVAS A LOS TRABAJADORES DEPENDIENTES DEL COMERCIO EN LOS PERÍODOS DE FIESTAS PATRIAS, NAVIDAD Y OTRAS FESTIVIDADES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
