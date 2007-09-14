@@ -1,0 +1,2 @@
+Desígnase al Abogado, don Roberto Ceppi de Lecco Infante, RUT. 4.649.328-1, Profesional grado 9º EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, con asiento en la Tesorería Provincial de La Florida, a contar del 3 de septiembre de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la Región Metropolitana.
