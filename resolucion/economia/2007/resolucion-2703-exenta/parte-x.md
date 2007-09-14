@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.703, de 5 de septiembre de 2007, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 206106064, presentada por INVERTEC PESQUERA MAR DE CHILOÉ S.A., para instalar y operar un centro de cultivo ubicado en bahía Quellón, al noroeste de Punta Paula, Isla Coldita, X Región.
