@@ -1,0 +1,15 @@
+EXPROPIA PARTE DE INMUEBLE QUE INDICA
+Antofagasta, 22 de agosto de 2007.- Con esta fecha se ha dictado la siguiente:
+Núm. 78.- Vistos:
+a) El artículo 51 de la ley Nº 16.391, sustituido por el DL Nº 1.523 de 1976, en relación con el art. 50 del mismo cuerpo legal, que autoriza las expropiaciones y declara de utilidad pública los inmuebles que sean indispensables para el cumplimiento de los programas de construcción de viviendas, equipamiento comunitario, obras de infraestructura y remodelaciones que apruebe el Ministerio de Vivienda y Urbanismo;
+b) El DS Nº 172 (V. y U.) de 2004, publicado en el Diario Oficial de 31 de diciembre de 2004 y en el diario "El Mercurio de Antofagasta", del 29 de septiembre de 2005, que aprueba el programa de expropiaciones para la ejecución de las obras del proyecto "Mejoramiento Avenida Argentina entre Díaz Gana y Coviefi, Antofagasta", en la II Región de Antofagasta;
+c) La necesidad de llevar a cabo el proyecto denominado "Mejoramiento Avenida Argentina entre Díaz Gana y Coviefi, Antofagasta" (Código BIP 30068877-0);
+d) Que para el efecto señalado precedentemente es necesario la expropiación de parte del inmueble ubicado en Pasaje Quillota Nº 317, rol de avalúo Nº 335-11, de la comuna de Antofagasta, de dominio de don Luis Humberto Rivera;
+e) El informe favorable de la Secretaría Ministerial de Vivienda y Urbanismo - II Región, contenido en el Ord. Nº 887 de fecha 4 de noviembre de 2004;
+f) El informe de fecha 22 de noviembre de 2005, de los peritos Sr. Jorge Oyarzún Asún, constructor civil; Sra. Eleonora Román Latorre, arquitecto, y Sr. Héctor Villegas González, constructor civil, en el que se fijó como monto provisional de la indemnización la suma de $8.421.660.- a la fecha indicada;
+g) El informe legal de fecha 12 de diciembre de 2006 del Departamento Jurídico que concluye que el dominio del inmueble señalado corresponde a don Luis Humberto Rivera, conforme a la inscripción de fs. 4.610 Nº 5.278 del Registro de Propiedad del Conservador de Bienes Raíces de Antofagasta, correspondiente al año 2006;
+h) El Plano E-264 confeccionado por el Dpto.
+Técnico de Serviu II Región en el que se grafica la propiedad que se requiere expropiar; dicho plano fue debidamente aprobado por la Dirección de Obras Municipales de Antofagasta y se archivó bajo el Nº 1023, al final del Registro de Propiedad del año 2007, del Conservador de Bienes Raíces de Antofagasta;
+i) La resolución Nº 55, de 1992, cuyo texto refundido fue fijado por la resolución Nº 520 de 1996, ambas de la Contraloría General de la República;
+j) Las facultades que me confiere el DL Nº 1.305 de 1975, el DS Nº 355 de 1976 y decreto Nº 62 que me nombra Directora de Serviu Región de Antofagasta, dicto la siguiente
+Resolución:
