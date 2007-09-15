@@ -1,0 +1,6 @@
+1º Procédase a expropiar parte del inmueble ubicado en Pasaje Quillota Nº 317, rol de avalúo Nº 335-11, de la comuna de Antofagasta, de dominio de don Luis Humberto Rivera.
+La parte del inmueble que se ordena expropiar tiene una superficie aproximada de 22,95 metros cuadrados que se individualiza en el Plano E- 264 confeccionado por el Dpto. Técnico de Serviu II Región archivado bajo el Nº 1023, al final del Registro de Propiedad del año 2007, del Conservador de Bienes Raíces de Antofagasta.
+2º El monto provisional de la indemnización fijado en la suma de $8.421.660.- se pagará al contado con el reajuste del artículo 5º del DL Nº 2.186, en caso de ser procedente, reajuste que deberá ser imputado presupuestariamente al momento de la materialización del pago, si ello ocurriere.
+3º El Departamento de Administración y Finanzas pondrá a disposición del Dpto. Jurídico la suma señalada precedentemente en la forma y oportunidad en que ésta lo requiera.
+4º Por razones de urgencia la presente resolución deberá tramitarse en el plazo de cinco días.
+5º Impútese el gasto que demande el cumplimiento de la presente resolución al Item 31-02-003 Código BIP 30068877-0 del Presupuesto vigente para el año 2007.
