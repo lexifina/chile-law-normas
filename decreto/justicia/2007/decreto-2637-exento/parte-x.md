@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes de La Pintana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de agosto de 2005, 4 de septiembre de 2006 y 19 de febrero de 2007, todas otorgadas ante el Notario Público de Santiago, don Eugenio Camus Mesa.
