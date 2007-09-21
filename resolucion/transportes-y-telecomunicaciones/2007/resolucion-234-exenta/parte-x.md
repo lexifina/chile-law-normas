@@ -16,4 +16,6 @@ O'Higgins de noviembre de
 (Alameda)- 2007
 Eleuterio Ramírez
 (Santiago)
+Av. Santa Rosa Arauco-Victoria 20 de septiembre al
+(Santiago) 10 de abril de 2008
 2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
