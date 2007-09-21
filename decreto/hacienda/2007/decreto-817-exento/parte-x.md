@@ -1,0 +1,4 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para VII Región del Maule, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio aprobada por decreto supremo de Hacienda Nº 692, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+Ingenieros Agrónomos:
+Eduardo Alejandro Silva Aracena Carlos Gerardo Ruiz Sánchez Carolina Claudia Verdejo Díaz Loreto Isabel Hernández Ríos Luis Fernando Sagües Garay María Esperanza Sepúlveda Sanhueza Mirna Deyanira del Carmen Luna Moraga Patricia Andrea Araneda Guerra Fernando Javier Espina Oettinger Andrea Paola Yáñez Campos Gregorio Antonio Valenzuela González Jorge Bruno Eduardo Hidalgo Campos
+Mónica del Carmen Conejeros Rudloff Susana Claudia Conejeros Rudloff
