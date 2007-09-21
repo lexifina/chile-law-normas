@@ -1,24 +1,14 @@
 1.- Establécense, de lunes a viernes, excepto festivos, entre las 7:30 hrs. y las 10:00 hrs., como medidas de gestión de tránsito en la ciudad de Santiago, vías exclusivas para el transporte público, en los tramos y sentidos de circulación que se describen en los siguientes cuadros:
 a) EJE SANTA ROSA - MAC IVER
-VÍA DESDE HASTA SENTIDO VÍA
-EXCLUSIVA
-AV. SAN Placer Victoria Habitual S-N
-ISIDRO
-CHILOÉ Victoria Av. Manuel
-Antonio Habitual S-N
-Matta
-SERRANO Av. Manuel
-Antonio
-Matta Copiapó Habitual S-N
-AV. SANTA ROSA Copiapó Av. Habitual S-N
-Libertador
-Bernardo
-O'Higgins
+Vía Desde Hasta Sentido vía
+exclusiva
+Av. Santa Rosa Placer Arauco Habitual S-N
+San Isidro Arauco Victoria Habitual S-N
+Av. Santa Rosa Victoria Av. Libertador Habitual S-N
+Bernardo O'Higgins
 (Alameda)
-MAC IVER Av.
-Libertador Ismael
-Bernardo Valdés Habitual S-N
-O'Higgins Vergara
+Mac Iver Av. Libertador Ismael Valdés Habitual S-N
+Bernardo O'Higgins Vergara
 (Alameda)
 b) EJE SAN DIEGO - BANDERA
 VÍA DESDE HASTA SENTIDO VÍA
@@ -79,7 +69,8 @@ c) Buses de servicios rurales de transporte público de pasajeros, cuyo ruteo in
 d) Buses de servicios interurbanos de transporte público de pasajeros, cuyo ruteo incluya algún tramo de las vías exclusivas señaladas, de acuerdo a lo dispuesto en la resolución exenta Nº 82/2001, de esta Secretaría Regional Ministerial;
 e) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
 f) Vehículos de transporte remunerado de escolares;
-g) Vehículos acondicionados para personas discapacitadas a que se refiere el artículo 60 de la ley Nº 17.238;
+g) Vehículos acondicionados para personas
+discapacitadas a que se refiere el artículo 60 de la ley Nº 17.238;
 Los vehículos no contemplados en las letras precedentes y que deban necesariamente utilizar estas vías exclusivas con el único objetivo de ingresar o egresar desde sus lugares de residencia o estacionamiento habitual, podrán hacerlo restringidamente siempre y cuando acrediten dicha circunstancia. Para tal efecto, deberán ingresar y salir de la vía exclusiva de que se trate en los cruces más próximos al lugar en que se ubique la respectiva residencia o estacionamiento.
 3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N°18.290.
 4.- La vigencia de la presente medida será reevaluada en atención a los resultados que arroje sobre los tiempos de viaje de los usuarios del transporte público.
