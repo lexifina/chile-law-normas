@@ -1,0 +1,2 @@
+1º.- Prohíbese, desde el 7 de septiembre de 2007 y hasta el 11 de noviembre del mismo año, la circulación de todo tipo de vehículos motorizados por Avenida José Joaquín Pérez, entre Av. Cardenal Raúl Silva Henríquez y Puelche, de la comuna de Cerro Navia.
+2º.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
