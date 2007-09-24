@@ -1,0 +1,1 @@
+Artículo 6º.- El Consejo Administrativo sesionará ordinariamente a lo menos una vez cada tres meses, en el día y hora que fijen sus miembros. Las sesiones extraordinarias se celebrarán cuando corresponda, en conformidad al artículo 23 del Reglamento General. Ambas sesiones se citarán por escrito por el Presidente del referido Consejo.

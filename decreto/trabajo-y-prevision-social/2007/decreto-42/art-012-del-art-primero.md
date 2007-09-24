@@ -1,0 +1,1 @@
+Artículo 12º.- El Servicio podrá celebrar y efectuar aportes para la Navidad y otras efemérides y/o festividades calificadas por el Consejo Administrativo, dirigidas a los afiliados y sus cargas familiares, siempre que sus recursos presupuestarios lo permitan.
