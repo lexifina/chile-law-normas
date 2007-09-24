@@ -1,0 +1,1 @@
+Artículo 16º.- El Servicio podrá establecer una bonificación por alojamiento de sus beneficiarios en residenciales u hospedajes que mantengan un convenio con el Servicio. El porcentaje de la bonificación será determinado por el Consejo Administrativo.
