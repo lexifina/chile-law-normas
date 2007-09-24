@@ -1,0 +1,1 @@
+Artículo 11º.- Para solicitar los beneficios señalados en las letras a), b), c), d), g) y h) del artículo 10º, el afiliado deberá presentar una solicitud de ayuda acompañada del certificado y/o solicitud respectiva emitida por la Oficina de Registro Civil e Identificación o por el establecimiento educacional o Institución de Salud, según corresponda.
