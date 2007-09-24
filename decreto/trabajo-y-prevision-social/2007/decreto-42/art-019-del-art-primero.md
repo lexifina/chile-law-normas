@@ -1,0 +1,3 @@
+Artículo 19º.- El reintegro de los préstamos señalados en el artículo 17º, deberá hacerse en cuotas mensuales sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que se devengará y los reajustes que se apliquen a estos préstamos, serán determinados anualmente por el Consejo Administrativo, antes del inicio de cada ejercicio financiero, en conformidad a lo estipulado en la ley Nº18.010.
+Para solicitar un nuevo préstamo de aquellos señalados por el artículo 17º, será necesario haber servido íntegramente la deuda por el mismo concepto, excepto los señalados en la letra b) de dicho artículo 17º.
