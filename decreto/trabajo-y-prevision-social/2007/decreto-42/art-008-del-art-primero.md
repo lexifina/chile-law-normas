@@ -1,0 +1,2 @@
+Artículo 8º.- Los fondos del Servicio serán depositados en cuentas corrieentes bancarias subsidiarias de la Cuenta Única Fiscal y contra ellas podrán girar conjuntamente el Jefe del Servicio y el funcionario designado por el Director de la Institución.
+En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que el Director del Servicio de Salud haya designado en calidad de Suplentes.
