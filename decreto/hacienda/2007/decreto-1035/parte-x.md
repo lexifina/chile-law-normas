@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha y hasta el 6 de octubre de 2008, en el cargo de Consejero Titular de la Junta General de Aduanas, a don Federico Mekis Martínez, RUT Nº 7.022.691-K, en reemplazo de don Raúl Patricio Valdés Aldunate, cuya renuncia fue aceptada por decreto de Hacienda Nº 1.080, de 2006.
