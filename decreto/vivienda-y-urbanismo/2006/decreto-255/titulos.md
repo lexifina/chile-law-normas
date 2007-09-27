@@ -1,27 +1,25 @@
-PARRAFO I. DEFINICIONES.
-PARRAFO II. LOS SUBSIDIOS.
+PÁRRAFO I. LOS SUBSIDIOS.
+PÁRRAFO II. DEFINICIONES.
 PARRAFO III. TITULOS DEL PROGRAMA.
-Título I: Mejoramiento del Entorno.
+Título I: Mejoramiento del Entorno y del Equipamiento Comunitario
 Título II: Mejoramiento de la Vivienda.
 Título III: Ampliación de la Vivienda.
 PARRAFO IV. LOS PROYECTOS.
 PARRAFO V. EL AHORRO Y SUS INSTRUMENTOS.
-PARRAFO VI. LA INSCRIPCION EN EL REGISTRO.
+PARRAFO VI. POSTULACIÓN AL PROGRAMA.
 PARRAFO VII. LOS LLAMADOS A POSTULACION.
 PARRAFO VIII. ALTERNATIVAS DE POSTULACION Y COMPATIBILIDADES.
 PARRAFO IX. REQUISITOS PARA POSTULAR.
 Requisitos Generales para postular a cualquiera de los tres Títulos.
-De los Postulantes al Título I Mejoramiento del Entorno.
-De los Postulantes al Título II Mejoramiento de la Vivienda.
-De los Postulantes al Título III Ampliación de la Vivienda.
+EPIGRAFE ELIMINADO
 PARRAFO X. ANTECEDENTES PARA POSTULAR.
 Antecedentes generales para la postulación a cualquiera de los Títulos.
-Antecedentes especiales para la postulación al Título I Mejoramiento del Entorno.
+Antecedentes especiales para la postulación al Título I Mejoramiento del Entorno y del Equipamiento Comunitario.
 Antecedentes especiales para la postulación al Título II Mejoramiento de la Vivienda o al Título III Ampliación de la Vivienda.
 PARRAFO XI. PROCESO DE SELECCION.
 PARRAFO XII. FACTORES DE PUNTAJE.
 PÁRRAFO XIII. RENUNCIAS Y REEMPLAZOS.
-PARRAFO XIV. EL CERTIFICADO DE SUBSIDIO Y SU VIGENCIA.
+PÁRRAFO XIV. EL CERTIFICADO DE SUBSIDIO, SU VIGENCIA Y FIRMA DE CONVENIO.
 PARRAFO XV. DEL CONTRATISTA O CONSTRUCTOR.
 PARRAFO XVI. PAGO DEL CERTIFICADO DE SUBSIDIO.
 PARRAFO XVII. PRORROGAS.
