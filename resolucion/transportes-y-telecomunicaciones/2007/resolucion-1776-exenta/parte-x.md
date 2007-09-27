@@ -1,0 +1,1 @@
+Apruébase el addendum de 30 de agosto de 2007, suscrito entre el Ministerio de Transportes y Telecomunicaciones y la empresa concesionaria de la Unidad de Negocio Alimentadora Nº3, Unión del Transporte S.A. al Contrato de Concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses.
