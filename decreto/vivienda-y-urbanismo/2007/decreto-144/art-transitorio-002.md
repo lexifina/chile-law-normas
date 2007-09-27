@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- No obstante lo dispuesto en el artículo anterior, la norma contenida en la letra b) del artículo 16, en su texto reemplazado por el número 14 del artículo único del presente decreto, relativa al puntaje máximo del instrumento de caracterización socioeconómica, regirá para los llamados que se efectúen a partir del 1° de Junio de 2008.
