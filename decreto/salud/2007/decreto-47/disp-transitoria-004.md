@@ -1,0 +1,1 @@
+Artículo cuarto.- Cada entidad administradora pagará directamente el beneficio, una vez que esté totalmente tramitado el documento que disponga el cese de funciones. El término de la relación laboral se producirá cuando el empleador pague la totalidad del beneficio, de lo que se dejará constancia formal.
