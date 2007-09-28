@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Amistad de los Pueblos del Mundo L'AMAP Chile", que podrá usar también el nombre de "O.N.G. L'AMAP Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de marzo de 2006, 13 de febrero y 1 de agosto de 2007, todas otorgadas en la Notaría Pública de Santiago, de doña Nelly Dunlop Rudolffi.
