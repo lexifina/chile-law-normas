@@ -6,30 +6,30 @@ Región Monto UF
 4 239.133,0
 5 173.915,0
 6 145.006,0
-7 572.566,0
-8 382.518,0
-9 177.037,0
-10 265.960,0
-11 14.020,0
+7 636.006,0
+8 451.864,0
+9 193.873,0
+10 278.465,0
+11 14.112,0
 12 8.302,0
 13 42.293,5
-TOTAL PAIS 2.110.925,5
+TOTAL PAIS 2.273.144,5
 2°.- Llámase además a Postulación para el otorgamiento de subsidios habitacionales en la modalidad del Sistema de Subsidio Habitacional Rural, en su Título II, por el monto de Unidades de Fomento (U.F.) que en cada caso se indica, conforme a las disposiciones del D.S.N° 117 (V. y U.), de 2002, y sus modificaciones:
 Región Monto UF
-1 5.891,0
+1 0,0
 2 0,0
-3 9.510,0
-4 40.400,0
-5 42.770,0
-6 53.230,0
+3 0,0
+4 15.000,0
+5 15.000,0
+6 15.541,5
 7 0,0
 8 0,0
 9 0,0
-10 44.212,0
+10 15.000,0
 11 0,0
 12 0,0
-13 1.747,5
-TOTAL PAIS 197.760,5
+13 0,0
+TOTAL PAIS 60.541,5
 3º.- De acuerdo a lo dispuesto en el artículo 5° del D.S. N° 117 (V. y U.), de 2002, el "período de postulación" para los llamados de subsidio habitacional dispuestos en los números 1º y 2º de esta Resolución, se extenderá desde el 1 de febrero al 30 de noviembre del año 2007, ambas fechas incluidas, período durante el cual se podrán ingresar los antecedentes requeridos al Banco de Proyectos.
 Se efectuarán procesos de selección en forma mensual con los postulantes o proyectos previamente calificados con anterioridad al inicio de cada proceso, cada uno de los cuales se realizará el último día hábil de cada mes, a partir del mes de marzo del año 2007, hasta agotar la totalidad de los recursos dispuestos para la región en cada Titulo según lo indicado en los números 1º y 2º de esta Resolución.
 La selección de los postulantes y proyectos se hará en base al orden de prelación de éstos, de acuerdo al respectivo proceso de selección en que participen.
