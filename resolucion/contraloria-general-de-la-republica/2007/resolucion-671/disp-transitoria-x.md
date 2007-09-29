@@ -1,0 +1,1 @@
+Artículo transitorio: Durante su implementación, las Contralorías Regionales de Los Lagos y de la Araucanía le prestarán la colaboración necesaria para el debido cumplimiento de sus funciones en cuanto a los recursos humanos y materiales correspondientes, sin perjuicio del apoyo de la Sede Central del Organismo.
