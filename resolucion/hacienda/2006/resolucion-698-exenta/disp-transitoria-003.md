@@ -1,1 +1,1 @@
-Artículo tercero transitorio.- Las normas de condonación establecidas en los artículos 1º y 2º transitorio, estarán vigentes hasta el día 28 de febrero de 2008.
+Artículo tercero transitorio.- Las normas de condonación establecidas en los artículos 1º y 2º transitorio, estarán vigentes hasta el día 31 de marzo de 2008.
