@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Por orden de la Presidenta de la República, Jaime Bertín Valenzuela, Intendente Regional Región de "Los Lagos".- María Soledad Rosa López, Secretaria Abogada Intendencia Región de "Los Lagos".
