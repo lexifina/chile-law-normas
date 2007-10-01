@@ -1,4 +1,5 @@
-Artículo único: Adécuanse las Plantas y Escalafones del personal de la Dirección de Industria y Comercio a lo dispuesto en el artículo 5° de la Ley N° 18.834 en la forma que se señala:
+Artículo único: Adécuanse las Plantas y Escalafones del personal de la Dirección de Industria y Comercio a lo dispuesto en el artículo 5° de la Ley N° 18.834 en la
+forma que se señala:
 _____________________________________________________
 SITUACION ACTUAL
 _____________________________________________________
