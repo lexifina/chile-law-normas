@@ -80,8 +80,7 @@ Auxiliares 21 2
 Auxiliar 22 1
 Auxiliares 23 2
 Auxiliares 24 6
-Establécense los siguientes requisitos para el ingreso
-y promoción en las plantas y cargos que se indican:
+Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indican:
 PLANTAS DE DIRECTIVOS:
 CARGOS DE CARRERA
 Jefe Sección grado 11 a) Título de Técnico en
