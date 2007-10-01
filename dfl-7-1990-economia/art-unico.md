@@ -1,4 +1,5 @@
-Artículo único. Adécuanse las plantas y escalafones del personal del Servicio Nacional de Turismo a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala:
+Artículo único. Adécuanse las plantas y escalafones del personal del Servicio Nacional de Turismo a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la
+forma que se señala:
 ______________________________________________________
 SITUACION ACTUAL
 ______________________________________________________
@@ -197,18 +198,18 @@ Auxiliar 21° 1
 Auxiliar 22° 1
 Auxiliar 23° 1
 Establécense los siguientes requisitos de ingreso y promoción en las plantas y cargos que se indican:
-Cargo Requisitos Adicionales Alternativamente Jefe de Sección:
+Cargo Requisitos Adicionales Alternativamente
+Jefe de Sección:
 a) Título profesional o técnico de una carrera de a lo menos 4 semestres de duración otorgado por una Universidad o por un Instituto Profesional del Estado o reconocido por éste, o
 b) Desempeño de a lo menos un año en el sector público o privado de la actividad turística.
-Planta Profesional Dirección Nacional y Regional
-1. Los cargos de grados 6°, 7°, 8°, 9°, alternativamente:
+Planta Profesional Dirección Nacional y Regional 1. Los cargos de grados 6°, 7°, 8°, 9°, alternativamente:
 Título de Ingeniero Civil o Industrial o Químico, Ingeniero Comercial, Abogado, Administrador Público, Arquitecto, Geógrafo, Contador Público y/o Auditor.
 2. El cargo de grado 10°, alternativamente: Alguno de los títulos indicados en el punto 1 o los títulos de Diseñador, Asistente Social, Periodista.
 3. Los cargos de grado 12, 13, 14 y 15, alternativamente: Alguno de los títulos indicados en los puntos 1 y 2 o el título profesional otorgado por un establecimiento de educación superior del Estado o reconocido por éste. De los grados 12, 14 y 15 se reservarán 1, 3 y 2 cargos respectivamente como nivel de ingreso para los profesionales indicados en los puntos 1 y 2 precedentes.
-Planta Técnicos-Dirección Nacional y Regional
-a) Título de Técnico, otorgado por un instituto o establecimiento de educación superior del Estado o reconocido por éste.
+Planta Técnicos-Dirección Nacional y Regional a) Título de Técnico, otorgado por un instituto o establecimiento de educación superior del Estado o reconocido por éste.
 b) Título de técnico otorgado por un establecimiento de educación Media-Técnico Profesional del Estado o reconocido por éste.
 c) Haber aprobado a lo menos 4 semestres de una carrera impartida por una Universidad del Estado o reconocida por éste.
-Planta de Administrativos- Dirección Nacional y Regional
-- Licencia de Educación Media o equivalente. Planta de Auxiliares- Dirección Nacional y Regional
-- Haber aprobado la Educación Básica.
+Planta de Administrativos- Dirección Nacional y
+Regional
+- Licencia de Educación Media o equivalente.
+Planta de Auxiliares- Dirección Nacional y Regional - Haber aprobado la Educación Básica.
