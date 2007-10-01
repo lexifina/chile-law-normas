@@ -1,4 +1,5 @@
-Artículo único: Adécuanse las plantas y escalafones del personal del Servicio Nacional de Pesca, a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala:
+Artículo único: Adécuanse las plantas y escalafones del personal del Servicio Nacional de Pesca, a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la
+forma que se señala:
 -------------------------------------------------------
 Situación Actual
 -------------------------------------------------------
