@@ -102,8 +102,7 @@ Auxiliares 22° 05
 Auxiliares 23° 08
 Auxiliar 24° 01
 25
-Establécense los siguientes requisitos para el ingreso
-y promoción en las plantas y cargos que se indican:
+Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se indican:
 A) PLANTA DIRECTIVA
 Para el cargo grado 6°: Título profesional de una
 carrera de a lo menos 10
@@ -124,5 +123,4 @@ Estado o reconocido por éste.
 C) PLANTA ADMINISTRATIVA
 Licencia de Educación Media o equivalente
 D) PLANTA AUXILIARES
-Educación Básica y Licencia de Conducir cuando
-corresponda.
+Educación Básica y Licencia de Conducir cuando corresponda.
