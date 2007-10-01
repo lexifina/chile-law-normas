@@ -1,4 +1,5 @@
-Artículo único: Adécuanse las plantas y escalafones del personal de la Subsecretaría de Justicia a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala:
+Artículo único: Adécuanse las plantas y escalafones del personal de la Subsecretaría de Justicia a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la
+forma que se señala:
 -------------------------------------------------------
 SITUACION ACTUAL ADECUACION SEGUN ARTICULO 5°
 LEY N° 18.834
