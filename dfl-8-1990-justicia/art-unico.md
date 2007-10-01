@@ -1,4 +1,5 @@
-Artículo único: Adécuanse las plantas y escalafones del personal del Servicio Nacional de Menores a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la forma que se señala:
+Artículo único: Adécuanse las plantas y escalafones del personal del Servicio Nacional de Menores a lo dispuesto en el artículo 5° de la Ley N° 18.834, en la
+forma que se señala:
 ______________________________________________________
 PLANTA NACIONAL
 ______________________________________________________
@@ -137,8 +138,7 @@ ____
 PROFESIONALES
 Profesionales 5° 4
 Profesional 6° 1
-Profesionales 6° 2
-Profesionales 7° 4
+Profesionales 6° 2 Profesionales 7° 4
 Profesional 8° 1
 Profesionales 8° 2
 Profesionales 9° 2
@@ -152,15 +152,13 @@ Profesionales 13° 3
 Profesionales 14° 3
 Profesionales 15° 2
 Profesional 16° 1
-Profesional 17° 1
-____
+Profesional 17° 1 ____
 37
 TECNICOS
 Técnico 10° 1
 Técnico 12° 1
 Técnico 12° 1
-Técnico 14° 1
-Técnicos 15° 1
+Técnico 14° 1 Técnicos 15° 1
 Técnicos 16° 2
 ___
 7
@@ -168,8 +166,7 @@ ADMINISTRATIVOS
 Administrativo 13° 1
 Administrativos 14° 3
 Administrativos 15° 5
-Administrativos 19° 9
-Administrativos 20° 4
+Administrativos 19° 9 Administrativos 20° 4
 Administrativos 21° 5
 Administrativos 22° 2
 Administrativos 23° 2
@@ -182,9 +179,7 @@ AUXILIARES
 Auxiliares 19° 2
 Auxiliares 20° 1
 Auxiliares 22° 3
-Auxiliar 26° 1
-___
-7
+Auxiliar 26° 1 ___ 7
 TOTAL PLANTA NACIONAL 95
 ____
 ______________________________________________________
@@ -335,9 +330,7 @@ PROFESIONALES
 Profesionales 7° 2
 Profesionales 8° 2
 Profesional 8° 1
-Profesionales 9° 3
-Profesional 9° 1
-Profesionales 10° 4
+Profesionales 9° 3 Profesional 9° 1 Profesionales 10° 4
 Profesionales 11° 4
 Profesionales 12° 3
 Profesional 12° 1
@@ -358,22 +351,18 @@ Profesional 16° 1
 Profesional 17° 1
 Profesional 18° 1
 Profesional 21° 1
-____
-70
-(68)
+____ 70 (68)
 TECNICOS
 Técnico 10° 1
 Técnico 12° 1
 Técnicos 15° 2
-Técnico 16° 1
-___
+Técnico 16° 1 ___
 5
 ADMINISTRATIVOS
 Administrativo 13° 1
 Administrativo 14° 3
 Administrativo 15° 5
-Administrativo 19° 1
-Administrativo 19° 1
+Administrativo 19° 1 Administrativo 19° 1
 Administrativos 20° 4
 Administrativos 21° 2
 Administrativo 22° 1
@@ -385,8 +374,7 @@ AUXILIARES
 Auxiliares 19° 2
 Auxiliares 20° 2
 Auxiliar 22° 1
-Auxiliares 23° 2
-___
+Auxiliares 23° 2 ___
 7
 TOTAL PLANTA REGIONAL 120
 ____
