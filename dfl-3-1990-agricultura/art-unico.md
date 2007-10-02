@@ -1,4 +1,5 @@
-Artículo único.- Adecuanse las plantas y escalafones del personal del Instituto de Desarrollo Agropecuario a lo dispuesto en el artículo 5° de la ley N° 18.834, en la forma que se señala:
+Artículo único.- Adecuanse las plantas y escalafones del personal del Instituto de Desarrollo Agropecuario a lo dispuesto en el artículo 5° de la ley N° 18.834, en
+la forma que se señala:
 _____________________________________________________
 SITUACION ACTUAL
 _____________________________________________________
@@ -243,8 +244,7 @@ Jefes Departamento 5 5
 Directores Regionales 5 12
 Director Regional 5 1
 Jefes Departamento 6 7
-____
-28
+____ 28
 II.- CARGOS DE CARRERA
 Jefes de Oficina 9 29
 Jefes de Oficina 10 6
@@ -329,8 +329,8 @@ CARGOS DE EXCLUSIVA CONFIANZA El cargo de Jefe Departamento Fiscalía requiere e
 CARGOS DE CARRERA PLANTA DE DIRECTIVOS Directivos grados 9° al 12°.
 a) Título profesional otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste, y ejercicio profesional de tres años con, a lo menos, uno en funciones de Jefatura, o
 b) Desempeño de, a lo menos, ocho y diez años en cargos de la planta de Técnicos o Administrativos, respectivamente, o en cargos que hubieren pertenecido a escalafones que han pasado a integrar estas plantas y, para ambos casos, curso de gestión directiva de 90 horas a lo menos.
-PLANTA DE PROFESIONALES Título Profesional otorgado por un Establecimiento de Educación del Estado o reconocido por éste.
-Para ingresar o ser ascendido a grado 12° se exigirá a lo menos, alternativamente:
+PLANTA DE PROFESIONALES
+Título Profesional otorgado por un Establecimiento de Educación del Estado o reconocido por éste. Para ingresar o ser ascendido a grado 12° se exigirá a lo menos, alternativamente:
 a) Título profesional de una carrera de ocho semestres o más, otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste.
 b) Título profesional otorgado por un Establecimiento de Educación Superior del Estado o reconocido por éste, y seis años de antigüedad en la Institución, dos de los cuales deberán ser en el grado inmediatamente inferior.
 Para ingresar o ser ascendido al grado 15° se exigerá a lo menos, alternativamente:
