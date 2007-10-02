@@ -1,0 +1,1 @@
+Artículo Primero: Modifícase la planta de personal de la Comisión Nacional del Medio Ambiente, en el sentido de crear un cargo de Director Regional, grado 6, en la planta de personal de Directivos, de la señalada Comisión, fijada en el artículo 88 de la ley Nº 19.300.
