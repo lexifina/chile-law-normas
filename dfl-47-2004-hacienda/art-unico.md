@@ -40,10 +40,8 @@ Jefe Departamento Jurídico 4º 1
 Directores Regionales 6º 4
 Directores Regionales 7º 4
 Directores Regionales 8º 4
-5.- SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES
-Grado E.F. Nº de cargos
-Primer Nivel Jerárquico
-Superintendente de Electricidad
+5.- SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES Grado E.F. Nº de cargos
+Primer Nivel Jerárquico Superintendente de Electricidad
 y Combustibles 1º 1
 Segundo Nivel Jerárquico
 Jefes Departamentos de Ingeniería 2º 2
