@@ -1,0 +1,1 @@
+Artículo Primero: Modifícase la planta de personal de la Subsecretaría de Salud Pública, en el sentido de crear un cargo de Secretario Regional Ministerial de Salud, grado 2, en la planta de personal de Directivos de Exclusiva Confianza, de la señalada Subsecretaría, fijada en el artículo 1° del decreto con fuerza de ley Nº 5, de 2004, del Ministerio de Salud.
