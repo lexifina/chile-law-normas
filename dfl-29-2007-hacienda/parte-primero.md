@@ -1,0 +1,1 @@
+Artículo Primero: Modifícase la planta de personal de la Secretaría y Administración General del Ministerio de Minería, en el sentido de crear un cargo de Secretario Regional Ministerial, grado 5, en la planta de personal de Directivos, fijada en el artículo segundo del decreto con fuerza de ley Nº 6, de 1990, del Ministerio de Minería.
