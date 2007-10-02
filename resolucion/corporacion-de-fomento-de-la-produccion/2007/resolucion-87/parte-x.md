@@ -19,17 +19,14 @@ Los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial- y el Comit
 Para todos los subsidios o incentivos a que se refieren las disposiciones siguientes, el valor del dólar que regirá es el valor oficial del dólar observado establecido por el Banco Central para el día de aprobación del subsidio por parte del Comité respectivo.
 Los incentivos asociados al Fondo son los siguientes:
 III.1 SUBSIDIO A ESTUDIOS DE PREINVERSION Y/O DE FACILITACION DE LA PUESTA EN MARCHA
-Se podrá subsidiar la realización, según sea el caso, de estudios de preinversión y/o la facilitación a la puesta en marcha, sin que, en conjunto, excedan de un tope máximo de US$8.000.- por empresa, en los siguientes términos:
+Se podrá subsidiar la realización, según sea el caso, de estudios de preinversión y/o la facilitación a la puesta en marcha, sin que, en conjunto, excedan de un tope máximo de US$8.000.- por proyecto, en los siguientes términos:
 i) ESTUDIOS DE PREINVERSION
 Se podrán financiar los siguientes estudios:
-* Estudios de Prefactibilidad.
-* Estudios de factibilidad.
-* Estudios de localización.
-* Otros estudios previos y necesarios para la
-materialización de la inversión (ej. Estudio de
-impacto ambiental, estudio de mecánica de suelos,
-estudio arquitectónico y/o de ingeniería, etc.).
-El monto del subsidio para estudios de preinversión no podrá exceder del 60% del costo total del estudio y tendrá un tope máximo por empresa de US$8.000.
+. Estudios de Prefactibilidad.
+. Estudios de factibilidad.
+. Estudios de localización.
+. Otros estudios previos y necesarios para la materialización de la inversión (ej. Estudio de impacto ambiental, estudio de mecánica de suelos, estudio arquitectónico y/o de ingeniería, etc.).
+El monto del subsidio para estudios de preinversión no podrá exceder del 60% del costo total del estudio y tendrá un tope máximo por proyecto de US$8.000.
 POSTULACION
 Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa, y adjuntar los siguientes antecedentes en los términos establecidos en dicho formulario:
 a) Antecedentes legales y financieros de la empresa postulante.
@@ -53,7 +50,7 @@ Si el estudio fue realizado por un consultor externo a la empresa, se deberá pr
 En casos calificados, CORFO podrá definir una modalidad de pago alternativa, mediante el otorgamiento de anticipos contra boleta de garantía bancaria tomada a favor de la Corporación de Fomento de la Producción pagadera a la vista y a su sola presentación, equivalente al 100% del monto del anticipo respectivo, debiendo tomarse las medidas que procedan para cautelar los intereses de la Corporación. En este evento se deberá proceder a rendir cuentas conforme a lo dispuesto en la resolución 759 de 2003, de la Contraloría General de la República.
 ii) SUBSIDIO A LA FACILITACION DE LA PUESTA EN MARCHA.
 Se podrá subsidiar la ejecución de un plan de trabajo consistente en un conjunto de actividades que faciliten la puesta en marcha de la inversión.
-El monto del subsidio a la facilitación de la puesta en marcha será de hasta el 60% del costo del plan de trabajo aprobado, con un tope máximo de US$8.000.- por empresa.
+El monto del subsidio a la facilitación de la puesta en marcha será de hasta el 60% del costo del plan de trabajo aprobado, con un tope máximo de US$8.000.- por proyecto.
 POSTULACION
 Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa, y adjuntar los siguientes antecedentes, en los términos establecidos en dicho formulario.
 a) Antecedentes legales y financieros de la empresa postulante.
@@ -75,11 +72,11 @@ Si la facilitación fue realizada por la empresa, se deberá presentar factura e
 En casos calificados CORFO, podrá definir una modalidad de pago alternativa, mediante el otorgamiento de anticipos contra boleta de garantía bancaria tomada a favor de la Corporación de Fomento de la Producción pagadera a la vista y a su sola presentación, equivalente al 100% del monto del anticipo respectivo, debiendo tomar las medidas que procedan para cautelar los intereses de la Corporación. En este evento se deberá proceder a rendir cuentas conforme a lo dispuesto en la resolución 759 de 2003, de la Contraloría General de la República.
 III.2 SUBSIDIO A LA INVERSION EN ACTIVOS FIJOS
 Se podrá subsidiar la materialización de inversiones en activos fijos originadas por el proyecto de inversión, que entre otros, incluye:
-* Compra de terrenos.
-* Urbanización de terrenos.
-* Construcción de infraestructura industrial.
-* Equipamiento tecnológico.
-Para las Zonas Extremas el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos inmovilizados con un tope máximo de US$70.000.- por empresa.
+. Compra de terrenos.
+. Urbanización de terrenos.
+. Construcción de infraestructura industrial.
+. Equipamiento tecnológico.
+Para las Zonas Extremas el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos inmovilizados con un tope máximo de US$70.000.- por proyecto.
 Para las Zonas en Rezago Productivo el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos y con un tope máximo de US$210.000 para la provincia de Arauco y las comunas de Lota y Coronel de la provincia de Concepción de la VIII Región y de US$70.000 para las áreas Industriales y Turísticas de la provincia de Valparaíso de la V Región.
 Se considerarán las inversiones efectuadas con posterioridad a la fecha del Acuerdo del Comité. Así mismo, podrán considerarse las inversiones efectuadas con posterioridad a la fecha de postulación y anteriores a la del respectivo Acuerdo del Comité, siempre y cuando tales inversiones hayan sido previstas en la postulación.
 A) POSTULACION
@@ -100,12 +97,9 @@ C) PAGO DEL SUBSIDIO
 El Subsidio se pagará una vez materializada la inversión en activo fijo y verificada por CORFO, contra entrega de fotocopia de las facturas que certifiquen la inversión realizada y documentos que acrediten su pago, o en casos calificados, copia legalizada de tales documentos.
 III.3 SUBSIDIO A LA INVERSION EN INMUEBLES DE INTERES TURISTICO O PATRIMONIAL EN LA COMUNA DE LOTA Y COMUNA DE VALPARAISO
 Se podrá subsidiar la materialización de las siguientes Inversiones:
-* Compra de Inmuebles de Interés Turístico o
-Patrimonial.
-* Remodelación de Inmuebles de Interés Turístico o
-Patrimonial.
-* Re-habilitación o restauración de Inmuebles de
-Interés Turístico o Patrimonial.
+. Compra de Inmuebles de Interés Turístico o Patrimonial.
+. Remodelación de Inmuebles de Interés Turístico o Patrimonial.
+. Re-habilitación o restauración de Inmuebles de Interés Turístico o Patrimonial.
 Los inmuebles objeto de esta subvención deberán estar localizados en la Comuna de Lota o Valparaíso y estar destinados, total o parcialmente, a proyectos de inversión turísticos o patrimonial.
 Se considerarán las inversiones efectuadas con posterioridad a la fecha del Acuerdo del CAZ o CAF, en su caso. Así mismo, podrán considerarse las inversiones efectuadas con posterioridad a la fecha de postulación y anteriores a la del respectivo Acuerdo del Comité, siempre y cuando tales inversiones hayan sido previstas en la postulación.
 El monto del subsidio no podrá exceder el 40% del monto de la inversión con un tope máximo de US$70.000.-
@@ -131,7 +125,8 @@ CRITERIOS DE EVALUACION PARA LA SELECCION DE LOS PROYECTOS Y EL OTORGAMIENTO DE 
 La selección de los proyectos elegibles y el otorgamiento de los montos de los subsidios específicos se guiarán, a lo menos, por los siguientes criterios de evaluación:
 a) Fortaleza de la empresa postulante: experiencia en el rubro, situación financiera, estrategia comercial y dominio de competencias claves.
 b) Evaluación del Proyecto (Plan de Negocios y Plan de Inversión): rentabilidad, fortaleza del modelo de negocio, riesgo, estructura de financiamiento de la inversión y plazos de ejecución.
-c) Impacto económico en la región o el país: generación de empleo, transferencia de tecnología, acceso a nuevos mercados, desarrollo de territorios y potencialidades de encadenamiento productivo.
+c) Impacto económico en la región o el país:
+generación de empleo, transferencia de tecnología, acceso a nuevos mercados, desarrollo de territorios y potencialidades de encadenamiento productivo.
 d) Capacidades del equipo ejecutivo.
 Corresponderá a los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial- el conocimiento y la aprobación por unanimidad, de los proyectos que postulen al presente Fondo, así como la asignación de recursos para su realización y al Comité de Asignación de Fondos -CAF-, la facultad de resolver la aprobación y asignación de recursos para la realización de los proyectos que postulen al presente Fondo aprobados por mayoría en los Comités de Asignación Zonal de Fondos Especiales -CAZ Especial-.
 V. EJECUCION DE LOS ACUERDOS.
