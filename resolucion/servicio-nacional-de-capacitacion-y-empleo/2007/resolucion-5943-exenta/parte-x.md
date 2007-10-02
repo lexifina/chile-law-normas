@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 5.943 de 20 de septiembre de 2007, del Servicio Nacional de Capacitación y Empleo, cancela inscripción en el Registro Nacional del organismo técnico de capacitación "Manager Asesorías y Capacitación Limitada" (Manager Ltda.) RUT 77.812.070-4, contenida en resolución exenta Nº 2.456, de 29 de septiembre de 2006.
