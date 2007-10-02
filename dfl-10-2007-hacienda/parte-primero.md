@@ -1,0 +1,3 @@
+Artículo Primero: Modifícanse las plantas de personal que se indican seguidamente, en el sentido que se expresa:
+1. Créanse un cargo de Director Regional, grado 5, y cuatro cargos de Jefe de Departamento, grado 8, en la planta de personal de Directivos del Servicio de Impuestos Internos, contenida en el artículo único del decreto con fuerza de ley N° 1 y en el artículo 1° del decreto con fuerza de ley N° 40, ambos de 2004, del Ministerio de Hacienda.
+2. Créase un cargo de Director Regional Tesorero, grado 6, en la planta de personal de Directivos del Servicio de Tesorerías, contenida en el artículo 14° del decreto con fuerza de ley N° 1, de 1994, del Ministerio de Hacienda, y en el decreto con fuerza de ley Nº 39, de 2003, del mismo Ministerio.
