@@ -1,0 +1,1 @@
+Artículo Primero: Modifícase la planta de personal de la Subsecretaría de Obras Públicas, en el sentido de crear un cargo de Secretario Regional Ministerial, grado 3º, en la planta de personal de Cargos de Exclusiva Confianza, Directivos, de la señalada Subsecretaría, fijada en el artículo 1° del decreto con fuerza de ley Nº 135, de 1991, del Ministerio de Obras Públicas.
