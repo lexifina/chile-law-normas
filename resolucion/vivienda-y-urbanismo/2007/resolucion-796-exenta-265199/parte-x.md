@@ -1,0 +1,4 @@
+1.- Prorrógase la postergación de permisos de subdivisión, loteo y urbanización predial y de construcción, por un período de nueve (9) meses a contar del 04-10-2007 y hasta el 04-07-2008, en el sector Miraflores de Viña del Mar, de conformidad a lo establecido en el artículo 117º, inciso segundo, del DFL Nº 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones, con lo que se cumple el plazo máximo permitido de (12) doce meses.
+2.- El sector donde será aplicable lo indicado en el Resuelvo 1 de la presente resolución, corresponde al área definida por la poligonal A-B-C-D-E-F-G-H-I-J-K-L-
+M-N-O-P-Q-R-S-T-U-V-W-X-Y-A, graficada en el plano "Postergación de Permisos sector Miraflores Bajo" de junio de 2007, elaborado por la Asesoría Urbana Municipal.
+3.- Esta resolución deberá publicarse en el Diario Oficial y en algún diario de los de mayor circulación en la comuna.
