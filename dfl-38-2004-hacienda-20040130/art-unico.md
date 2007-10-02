@@ -11,6 +11,7 @@ Jefe de Departamento 3º 1
 Jefe de Departamento 4º 1
 Jefe de Departamento 5º 1
 2.- JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS
+NTA 2
 Grado EUS Nº de Cargos
 Primer Nivel Jerárquico:
 Secretario General 4º 1
