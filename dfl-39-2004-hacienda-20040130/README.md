@@ -1,6 +1,6 @@
 # DFL 39: DETERMINA PARA LOS SERVICIOS PUBLICOS QUE INDICA, DEPENDIENTES O RELACIONADOS CON EL MINISTERIO DE HACIENDA, LOS CARGOS QUE TENDRAN LA CALIDAD DE ALTOS DIRECTIVOS PUBLICOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=220663&idVersion=2004-01-30>
-- Date: 2004-01-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de enero de 2004 (2004-01-30); publicada en el Diario Oficial el 30 de enero de 2004, promulgada el 22 de diciembre de 2003)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=220663&idVersion=2007-10-02>
+- Date: 2007-10-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de octubre de 2007 (2007-10-02))
 - Text layer: html
 - Units: 1
