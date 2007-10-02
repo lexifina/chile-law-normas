@@ -172,7 +172,7 @@ Administrativos 22° 2
 Administrativos 23° 2
 Administrativos 25° 2
 Administrativos.- suprimidos 26° 3
-____
+____ Art. 8º Nº 2
 36
 (33)
 AUXILIARES
@@ -368,10 +368,10 @@ Administrativos 21° 2
 Administrativo 22° 1
 Administrativos 23° 2
 Administrativos 25° 4
-____
+____ Art. 8º Nº 2
 24
 AUXILIARES
-Auxiliares 19° 2
+Auxiliares 19° 2 LEY 19269
 Auxiliares 20° 2
 Auxiliar 22° 1
 Auxiliares 23° 2 ___
