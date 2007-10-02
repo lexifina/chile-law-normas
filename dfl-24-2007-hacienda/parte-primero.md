@@ -1,0 +1,1 @@
+Artículo Primero: Modifícase la planta de personal de la Subsecretaría de Transportes, en el sentido de crear un cargo de Secretario Regional Ministerial, grado 4, en la planta de personal de Directivos de la señalada Subsecretaría, fijada en el artículo 1° de la ley Nº 19.254.
