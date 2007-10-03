@@ -1,0 +1,4 @@
+LEY NUM. 20.219
+DESTINA RECURSOS PARA EL FONDO DE DESARROLLO DE LA REGIÓN DE MAGALLANES Y DE LA ANTÁRTICA CHILENA Y MODIFICA OTROS CUERPOS LEGALES QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
