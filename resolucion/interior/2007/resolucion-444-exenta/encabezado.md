@@ -1,0 +1,3 @@
+MINISTERIO DEL INTERIOR;SUBSECRETARíA DEL INTERIOR; INTENDENCIA REGIÓN DE LA ARAUCANÍA AUTORIZA A CORPORACIÓN DEL NIÑO LEUCÉMICO "CONILE", DE TEMUCO, PARA REALIZAR COLECTA PÚBLICA
+Núm. 444 exenta.- Temuco, 21 de septiembre de 2007.- Vistos: Los antecedentes adjuntos, el informe favorable emitido por el Departamento de Protección Civil y Social de esta Intendencia, a través del Memo Nº 083 de 14.09.2007; lo dispuesto en el decreto reglamentario Nº 955 de 03.06.74, de Interior, y sus modificaciones, sobre Rifas, Sorteos y Colectas, y la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Resuelvo:
