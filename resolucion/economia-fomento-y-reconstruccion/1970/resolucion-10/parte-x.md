@@ -1,7 +1,5 @@
 "1° Declárase Normas Oficiales de la República de Chile las siguientes normas técnicas aprobadas por el Consejo del Instituto Nacional de Investigaciones Tecnológicas y Normalización:
-NCh 495. Of. 69, Papeles y Cartones. Expresión de dimensiones y sentido de fabricación.
-NCh496. Of69, Papel. Papel en bobinas y resmas. Dimensiones.
-NCh586. Of69, Vidrio. Artículos en general. Determinación del peso.
+NCh 495. Of. 69, ANULADA NCh496. Of69, Papel. Papel en bobinas y resmas. Dimensiones. NCh586. Of69, Vidrio. Artículos en general. Determinación del peso.
 NCh5888. Of69, Vidrio Envases. Determinación del color por comparación.
 NCh589. Of69. Vidrio Envases. Comprobación de las dimensiones.
 NCh736. Of 69, Papel. Series auxiliares de formatos finales.
