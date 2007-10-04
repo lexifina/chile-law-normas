@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Paulina Veloso Valenzuela, Ministra Secretaria General de la Presidencia.- María Soledad Barría Iroumé, Ministra de Salud.
