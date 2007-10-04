@@ -1,0 +1,1 @@
+1º. Amplíase hasta el 31 de diciembre de 2007 el plazo para dar inicio a las obras, del proyecto "Comité Hierro Nuevo" de la comuna de Vicuña, seleccionado en el llamado del mes de abril del año 2007 del programa Fondo Solidario de Vivienda.
