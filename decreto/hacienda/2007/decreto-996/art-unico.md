@@ -1,0 +1,1 @@
+Artículo único: Desígnese como consejeros de la letra b) del artículo cuadragésimo tercero de la ley Nº 19.882, a la Sra. María Luisa Brahm Barril, RUT Nº 7.052.396-5, y al Sr. Rafael Blanco Suárez, RUT Nº 7.776.049-0, por un período de seis años como consejeros del Consejo de Alta Dirección Pública, a partir del 19 de julio de 2007.
