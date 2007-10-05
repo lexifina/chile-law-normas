@@ -1,0 +1,5 @@
+1º: Desígnase a don Luis Alejandro Henríquez Muñoz, cédula de identidad número 5.950.486-K, Profesional grado 10º, destacado en el Departamento Provincial de Educación de Curicó, como Administrador provisional del Colegio Especial San Francisco, de Curicó, hasta el término del año escolar 2007.
+El funcionario designado Administrador tendrá las facultades dispuestas en el artículo 2132 del Código Civil, especialmente la de percibir la subvención que corresponda al mencionado establecimiento educacional.
+El citado funcionario deberá dar cuenta documentada de su gestión a la Subsecretaria de Educación dentro de los 30 días siguientes al término de sus funciones, la cual deberá ser ingresada en un registro de carácter público.
+2º: Por razones urgentes, el Administrador designado asumirá sus funciones sin esperar la total tramitación de la presente resolución.
+3º: El Jefe del Departamento Provincial de Curicó o quien éste designe deberá notificar la presente resolución al funcionario nominado Administrador provisional.
