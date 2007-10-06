@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Chilena de Estudios Canadienses", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de mayo de 2006, 17 de mayo y 28 de junio de 2007, otorgadas ante los Notarios Públicos de Santiago, don Roberto Fernando Puga Pino, suplente del titular don Rubén Galecio Gómez, la primera, y don Rubén Galecio Gómez, las últimas.
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Carlos Maldonado Curti, Ministro de Justicia.
