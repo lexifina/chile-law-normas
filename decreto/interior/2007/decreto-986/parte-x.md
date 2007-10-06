@@ -1,0 +1,1 @@
+Desde el 23 al 24 de septiembre de 2007 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro de Relaciones Exteriores, don Alejandro Foxley Rioseco.
