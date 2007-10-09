@@ -1,0 +1,1 @@
+Artículo tercero: En el caso de las multas aplicadas por el Juez de Policía Local, el tiempo de duración de los trabajos estará determinado por la reducción del monto de la multa a días, de acuerdo a la legislación vigente, que efectuará el Juez, pudiendo fraccionarse en horas, entendiéndose que la jornada completa diaria comprende 8 horas.

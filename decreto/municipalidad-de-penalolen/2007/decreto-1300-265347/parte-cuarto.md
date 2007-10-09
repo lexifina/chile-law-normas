@@ -1,0 +1,3 @@
+Artículo cuarto: El Juez de Policía Local, al conceder la conmutación de la multa por la realización de trabajos en beneficio de la comunidad, señalará expresamente el tipo de trabajo, el lugar donde deba realizarse, fecha de inicio y duración. Esta resolución deberá ser comunicada por escrito a la Unidad de Seguridad Ciudadana o la que la reemplace.
+Asimismo, deberá ordenar al infractor presentarse en la Unidad encargada de controlar el cumplimiento del trabajo, en el plazo o fecha que se indique por dicha resolución.
+Los trabajos se desarrollarán, de preferencia, sin afectar la jornada laboral o de estudio que tenga el infractor, durante un máximo de ocho horas a la semana, y podrán incluir días sábado, domingo y festivos.
