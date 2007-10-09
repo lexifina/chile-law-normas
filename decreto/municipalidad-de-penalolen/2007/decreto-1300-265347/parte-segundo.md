@@ -1,0 +1,2 @@
+Artículo segundo: La sanción de prestación de servicios en beneficio de la comunidad consiste en la realización de actividades no remuneradas a favor de la colectividad o en beneficio de personas en situación de precariedad, de acuerdo a un Plan establecido por la Municipalidad.
+En todas aquellas circunstancias en que la legislación vigente permita trabajo comunitario, se respetarán las leyes aplicables a cada caso.

@@ -1,0 +1,1 @@
+Artículo primero: La presente Ordenanza tiene por objeto regular la aplicación por parte de la Municipalidad de Peñalolén de la normativa contenida en distintos textos legales y que dice relación con la realización de servicios comunitarios como salida alternativa al cumplimiento de sanciones de multas y sentencias aplicadas por cualquier Tribunal de la República.
