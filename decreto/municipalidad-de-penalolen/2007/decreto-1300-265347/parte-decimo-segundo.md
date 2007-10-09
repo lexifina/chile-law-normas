@@ -1,0 +1,1 @@
+Artículo décimo segundo: La supervisión y cumplimiento del servicio comunitario será responsabilidad directa de la Unidad Municipal en la que el individuo preste el servicio, la que comunicará mediante la vía más expedita a la Unidad de Seguridad Ciudadana o a la que la reemplace, el cumplimiento o no del trabajo comunitario.
