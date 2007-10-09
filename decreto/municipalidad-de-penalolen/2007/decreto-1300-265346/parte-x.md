@@ -1,0 +1,3 @@
+1.- Adiciónese al Capítulo IV, artículo 9 II de la Ordenanza Local sobre Comercio Estacionado y Ambulante de la Comuna de Peñalolén la siguiente letra c):
+c) Carros recolectores de residuos domiciliarios, inscritos en el Departamento de Microempresa del Centro Yunus o la entidad que lo reemplace, previa aceptación y aprobación del interesado en el curso de capacitación que se requiere para estos efectos.
+2.- La modificación introducida en la Ordenanza Local sobre Comercio Estacionado y Ambulante de la Comuna de Peñalolén, por referirse a un servicio nuevo, comenzará a regir el primer día hábil del mes de agosto de 2007.
