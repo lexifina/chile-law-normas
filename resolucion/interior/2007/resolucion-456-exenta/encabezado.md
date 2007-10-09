@@ -1,0 +1,3 @@
+AUTORIZA A "LIGA PROTECTORA DE ESTUDIANTES DE TEMUCO" PARA REALIZAR COLECTA PÚBLICA
+Núm. 456 exenta.- Temuco, 28 de septiembre de 2007.- Vistos: Los antecedentes adjuntos, el informe favorable emitido por el Departamento Social de esta Intendencia, a través del memo Nº 086 de 26.09.2007, lo dispuesto en el decreto reglamentario Nº 955 de 03.06.74, de Interior y sus modificaciones, sobre Rifas, Sorteos y Colectas, y lo dispuesto en la resolución Nº 520, de 1996, que fija el texto refundido, coordinado y sistematizado en la resolución Nº 55 de 1992, ambas de la Contraloría General de la República,
+Resuelvo:
