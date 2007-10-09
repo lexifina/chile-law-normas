@@ -1,0 +1,4 @@
+MODIFICA ORDENANZA LOCAL SOBRE COMERCIO ESTABLECIDO Y AMBULANTE
+Núm. 1.300/4.239.- Peñalolén, 13 de julio de 2007.- Vistos: El texto refundido, coordinado y sistematizado de la Ordenanza Local sobre Comercio Estacionado y Ambulante de la Comuna de Peñalolén Nº 29, de fecha 10 de abril de 2003, y sus posteriores modificaciones; la necesidad de modificar la referida Ordenanza por el programa denominado "Promoción y desarrollo de un modelo de microempresas de recolección y reciclaje innovador y replicable a nivel local"; el memorándum Nº 617, de fecha 22 de mayo de 2007, emanado de la Dirección de Administración y Finanzas, que solicita la creación del permiso ambulante de carros recolectores de residuos domiciliarios a la Dirección Jurídica; lo dispuesto por esta Alcaldía, y
+Teniendo presente: Las facultades que me confiere la ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
