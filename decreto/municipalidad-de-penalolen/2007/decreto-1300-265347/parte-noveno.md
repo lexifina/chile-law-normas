@@ -1,0 +1,1 @@
+Artículo noveno: La Unidad Municipal encargada de supervisar el cumplimiento de las resoluciones adoptadas por el Juez, respecto de la realización de trabajos comunitarios, será Seguridad Ciudadana o la que la reemplace.
