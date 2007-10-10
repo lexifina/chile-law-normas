@@ -1,0 +1,20 @@
+Modifícase la concesión de Servicio Público Móvil de Radiocomunicaciones Especializado, otorgada a la empresa Multikom S.A., RUT Nº 78.456.640-4, con domicilio en Manquehue Sur Nº 520, piso 1, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1.- Autorízase a la concesionaria para modificar los plazos de término e inicio de obras, autorizados mediante decreto supremo Nº 112 de 2004 y modificado por el decreto supremo Nº 161 de 2005, ambos del Ministerio de Transportes y Telecomunicaciones, como se indica a continuación:
+Etapas Término de Inicio de Observación
+las obras los servicios
+1 a 31 23 meses 24 meses Todos estos
+plazos están
+referidos a la
+fecha de
+vencimiento de los
+plazos autorizados
+mediante decreto
+supremo Nº 161 de
+2005 del Ministerio
+de Transportes y
+Telecomunicaciones,
+considerando
+individualmente
+cada etapa.
+2.- Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3.- Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
