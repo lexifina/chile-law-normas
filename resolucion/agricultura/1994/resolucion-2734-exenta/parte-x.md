@@ -10,7 +10,7 @@ Fíjanse las siguientes exigencias sanitarias para la internación a Chile de cu
 3.3. Inmersión por 24 horas en una solución de aldehído fórmico al 1 %.
 4. En caso que los cueros procedan de un país reconocido por Chile como libre de Fiebre aftosa, no se exigirá lo establecido en el punto 3, debiéndose señalar dicha condición en el certificado sanitario de exportación.
 5. No presentan restos de huesos, cartílagos, elementos cárneos, sangre, tierra, estiércol, ni otros elementos ajenos al cuero o a los productos utilizados en su preparación o tratamiento.
-6. Los cueros curtidos, semicurtidos, wet-blue o piquelados sólo deberán cumplir lo establecido en el punto 8 de esta Resolución.
+6. Los cueros curtidos, semicurtidos, wet-blue, o piquelados sólo deberán cumplir lo establecido en el punto 7 de esta resolución.
 7. El transporte de los cueros desde el establecimiento de procedencia hasta su destino en Chile se debe realizar en vehículos o compartimentos que aseguren la mantención de sus condiciones higiénico sanitarias.
 8.- Los cueros deberán estar amparados por un certificado oficial, otorgado al momento del embarque por la autoridad sanitaria competente del país de origen, que acredite el cumplimiento de las exigencias sanitarias, y estipule el país y el establecimiento de procedencia, la identificación del producto, cantidad y peso neto.
 9. Al arribo al país los cueros serán sometidos a los controles y exámenes que determine el Servicio Agrícola y Ganadero, los que serán con cargo a los usuarios.
