@@ -1,0 +1,1 @@
+Apruébase la modificación del Contrato de Concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses, suscrito entre el Ministerio de Transportes y Telecomunicaciones y la empresa concesionaria de la Unidad de Negocio Alimentadora N° 1, RedBus Urbano S.A., el 2 de octubre de 2007.
