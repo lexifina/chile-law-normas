@@ -1,0 +1,1 @@
+Exclúyase a don Alejandro Leopoldo Ávila Bravo (RUN Nº 6.824.843-4) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 846, de 24 de septiembre de 1997, tomado razón por la Contraloría General de la República el 30 de octubre del mismo año.
