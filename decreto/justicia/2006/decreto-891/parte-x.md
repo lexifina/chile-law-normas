@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº335, de 8 de mayo de 2003, en el sentido de dejar establecido que don Nicolás Antonio Patricio Suárez Blanco (RUN Nº3.634.272-2), Síndico Privado de Quiebras, ejercerá sus funciones en las Regiones Metropolitana, Primera, Quinta, Octava y Novena.
