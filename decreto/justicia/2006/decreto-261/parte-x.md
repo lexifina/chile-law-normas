@@ -1,0 +1,1 @@
+Exclúyase a don Jorge Octavio Aguilar Vinagre (RUN Nº 6.376.125-7) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 671, de 26 de agosto de 2004, tomado razón por la Contraloría General de la República el 12 de octubre del mismo año.
