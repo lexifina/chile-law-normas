@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº165, de 21 de diciembre de 2002, en el sentido de dejar establecido que don Mauricio Andrés Valenzuela del Río (RUN Nº10.509.798-0), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
