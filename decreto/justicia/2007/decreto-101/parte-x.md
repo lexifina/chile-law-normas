@@ -1,0 +1,1 @@
+Exclúyase a don Luis Horacio Quiroga Arrau (RUN Nº 6.054.691-6) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 606, de 1 de septiembre de 2003, tomado razón por la Contraloría General de la República el 3 de octubre del mismo año.
