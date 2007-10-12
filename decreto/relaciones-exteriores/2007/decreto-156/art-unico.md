@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Organización de las Naciones Unidas, suscrito en Santiago, el 19 de junio de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
