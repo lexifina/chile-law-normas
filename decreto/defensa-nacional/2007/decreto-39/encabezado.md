@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DE SERVICIO DE TRÁNSITO AÉREO, DAR 11
+Núm. 39.- Santiago, 25 de abril de 2007.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política del Estado; la ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil; el Reglamento de Servicio de Tránsito Aéreo, aprobado por decreto supremo Nº 1.087 del 9 de diciembre de 1997, del Ministerio de Defensa Nacional.
+Considerando: La necesidad de contar con un nuevo texto reglamentario que contenga normas sobre los Servicios de Tránsito Aéreo, acorde a los cambios originados por el avance de la tecnología aeronáutica y a la incorporación de diversas enmiendas hasta la última Nº 44 realizada por la Organización de Aviación Civil Internacional al anexo 11 del Convenio de Aviación Civil Internacional, y lo solicitado por la Dirección General de Aeronáutica Civil,
+Decreto:
