@@ -1,0 +1,9 @@
+MODIFICA DECRETO Nº 65, DE 2007, EN LOS TÉRMINOS QUE INDICA
+Núm. 130.- Santiago, 2 de agosto de 2007.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile; la glosa 04 asociada al programa 20-03-02 de la ley Nº 20.141, que aprueba el presupuesto del sector público para el año 2007; el artículo 44 de la ley Nº 19.712, del Deporte, de 2001, y el artículo 1º numeral I.21 de la resolución Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia.
+Considerando:
+1. Que, de acuerdo a la Ley del Deporte, el Director Nacional del Instituto Nacional de Deportes de Chile debe convocar a concurso público para el financiamiento de proyectos mediante el Fondo Nacional para el Fomento del Deporte.
+2. Que es necesario garantizar el financiamiento para las actividades deportivas de las distintas categorías deportivas del Instituto Nacional de Deportes de Chile, así como también las que digan relación con el desarrollo de las organizaciones deportivas vinculadas a éste.
+3. Que, el financiamiento de las actividades precedentes mediante concurso público del Fondo Nacional para el Fomento del Deporte requiere una adecuada asesoría técnica.
+4. Que, a dicho efecto es importante contar con la opinión de representantes del mundo deportivo, tanto del ámbito público como privado.
+5. Que, el decreto Nº 65, de 17 de abril de 2007, del Ministerio Secretaría General de Gobierno que crea Consejo Consultivo para la Modalidad de Asignación Directa del Fondeporte y regula su integración y funcionamiento, omitió señalar que en virtud de la glosa 04 asociada al programa 20-03-02 de la ley Nº 20.141, a dicho órgano asesor también le corresponderá informar en el caso de la modalidad de los concursos públicos a que ella se refiere, a proposición del Instituto Nacional de Deportes de Chile, modifíquense los artículos que se señalan a continuación.
+Decreto:
