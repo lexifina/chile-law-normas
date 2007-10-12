@@ -1,0 +1,2 @@
+Anótese, tómese de razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Clarisa Hardy R., Ministra de Planificación.
+Lo que comunico a Ud. para su conocimiento.- Gonzalo Arenas Valverde, Subsecretario de Planificación.
