@@ -1,0 +1,1 @@
+Nómbrase a contar del 31 de julio de 2007, como Director Nacional, Grado 1-C del Instituto Nacional de Deportes, a don Jaime Augusto Pizarro Herrera, RUT Nº8.869.393-0, quien por razones de buen servicio deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
