@@ -1,0 +1,1 @@
+Artículo Transitorio Segundo: Mientras el Presidente de la República no designe los nuevos miembros del Consejo Directivo, hasta completar su integración de acuerdo con lo dispuesto en el artículo tercero, éste podrá continuar sesionando con los miembros y quórum actuales.
