@@ -1,0 +1,2 @@
+Desígnase al abogado don Santiago Gary Jiménez Quiroga, RUT 9.746.173-2, Profesional grado 11° EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la V Región, con asiento en la Tesorería Provincial de San Antonio, a contar del 1 de octubre de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la V Región.
