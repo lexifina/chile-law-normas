@@ -22,8 +22,13 @@ lóbulo
 Estudio Principal : Calle Navarro Nº 323,
 comuna San Felipe, V
 Región.
-- Coordenadas geográficas : 32°44'55" Latitud Sur
-70°43'37" Longitud Oeste.
+- Ubicación Planta RECTIFICACION
+Transmisora y Sistema
+Radiante
+esquina Calle Real, comuna
+de San Felipe, V Región.
+- Coordenadas geográficas : 32°47'57" Latitud Sur
+70°40'34" Longitud Oeste.
 Datum: Provisorio
 Sudamericano 1956.
 - El radioenlace estudio principal-planta será de 10 watts de potencia máxima, con una antena de 10 dBd. de ganancia máxima.
