@@ -1,0 +1,1 @@
+Artículo 17º: Las cuotas que el afiliado adeude al Servicio por préstamos o por concepto de crédito de casas comerciales no podrán en ningún caso exceder del 30% de la remuneración imponible del afiliado o de su pensión, según corresponda. Se podrá eximir de este porcentaje los casos debidamente calificados por el Consejo Administrativo.
