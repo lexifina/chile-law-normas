@@ -1,1 +1,0 @@
-Art. 13°: El Servicio de Bienestar brindará atención social y jurídica, según los programas y actividades individuales en beneficio de sus afiliados activos y pasivos, y de sus cargas familiares, de acuerdo a las necesidades e intereses detectados, y los recursos disponibles.
