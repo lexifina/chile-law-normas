@@ -1,0 +1,3 @@
+Artículo 16º: El reintegro de los préstamos señalados en el artículo 14º deberá hacerse en cuotas mensuales iguales y sucesivas. Las referidas cuotas serán descontadas a partir del mes siguiente al de su otorgamiento.
+La tasa de interés que devengarán estos préstamos será determinada anualmente por el Consejo Administrativo, antes del inicio de cada ejercicio financiero, y consistirá en un porcentaje del interés corriente para operaciones no reajustables fijado por la Superintendencia de Bancos e Instituciones Financieras, vigente al día 1º del mes en que se otorga el préstamo.
+Para solicitar un nuevo préstamo de aquellos señalados en las letras b), c), d) y e) del artículo 14º, será necesario haber cancelado como mínimo el 75% de la deuda por el mismo concepto.
