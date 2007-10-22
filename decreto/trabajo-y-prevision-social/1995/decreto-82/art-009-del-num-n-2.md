@@ -10,10 +10,11 @@ f) Medicamentos;
 g) Implantes;
 h) Marcapasos;
 i) Tratamientos médicos especializados;
-j) Consulta y tratamientos especializados para la recuperación de la salud, efectuados por personal profesional o técnico autorizado de colaboración médica;
-k) Adquisición de anteojos, lentes de
+j) Consulta y tratamientos especializados para la recuperación de la salud, efectuados por personal profesional o técnico autorizado de
+colaboración médica;
+k) Adquisición o reparación de anteojos, lentes de
 contacto, audífonos y aparatos ortopédicos;
-l) Toma de muestra de exámenes a domicilio;
+l) Toma de muestra de exámenes a domicilio; D.O. 22.10.2007
 m) Atención de urgencia, primeros auxilios y enfermería;
 n) Atención obstétrica;
 ñ) Traslado de enfermos y
