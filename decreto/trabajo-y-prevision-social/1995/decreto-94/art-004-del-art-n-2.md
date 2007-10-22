@@ -1,3 +1,0 @@
-Art. 4°: Cada afiliado votará por una sola persona y se elegirán como representante los afiliados que obtengan las más altas mayorías. Se entenderán elegidos suplentes los afiliados que tengan las siguientes mayorías. Cuando proceda, un representante titular y suplente de los afiliados serán designados por la Asociación de Funcionarios.
-Los Suplentes reemplazarán a los Titulares de acuerdo al orden que resulte de las votaciones obtenidas por ellos.
-Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo durarán dos años en sus funciones, y podrán ser reelegidos hasta por dos períodos adicionales.
