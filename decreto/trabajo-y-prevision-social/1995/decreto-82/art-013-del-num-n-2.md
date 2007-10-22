@@ -1,3 +1,4 @@
 Artículo 13°.- Los préstamos señalados en el artículo anterior se reajustarán y expresarán en unidades de fomento, y devengarán un interés de hasta el 12% anual, según lo determine el Consejo Administrativo, pudiendo establecerse tasas de interés diferenciadas según la naturaleza del préstamo respectivo.
 Será requisito para el otorgamiento de los préstamos la constitución de la garantía de uno o más codeudores solidarios afiliados al Servicio con una antigüedad, de a lo menos seis (6) meses, sin perjuicio de otro tipo de garantía que estime el Consejo Administrativo.
-Para solicitar un nuevo préstamo de los señalados en el artículo anterior, será necesario haber servido, a lo menos, el 50% de la deuda por el mismo concepto, descontándose el saldo respectivo del nuevo préstamo.
+Para solicitar un nuevo préstamo de los señalados en el artículo anterior, será necesario haber servido y transcurrido, a lo menos, el 50% de la deuda y del plazo pactado, descontándose el saldo respectivo del nuevo préstamo.
+En los casos de prepago total de un préstamo, no podrá solicitarse un nuevo préstamo sino una vez transcurrido el plazo previsto en dicho préstamo.
