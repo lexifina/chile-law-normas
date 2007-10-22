@@ -1,0 +1,1 @@
+Nómbrase, como titular, a contar de la fecha de este decreto, a don Jorge Chocair Santibáñez, Rol Único Tributario Nº 4.180.961-2, en el cargo de Subsecretario de Pesca, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
