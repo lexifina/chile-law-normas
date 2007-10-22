@@ -1,1 +1,1 @@
-Artículo 6°.- Además de las indicadas en el Reglamento General, será atribución del Consejo Administrativo, dar cuenta de la marcha del Servicio y del Balance Anual, en Asamblea de Afiliados que deberá citarse para ser celebrada dentro de la primera quincena del mes de abril de cada año.
+Artículo 6°.- Además de las indicadas en el Reglamento General, será atribución del Consejo Administrativo, publicar una Memoria Anual en la que debe dar cuenta de la marcha del Servicio y del Balance Anual, en el mes de marzo de cada año.
