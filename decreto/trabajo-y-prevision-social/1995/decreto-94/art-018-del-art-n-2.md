@@ -1,2 +1,0 @@
-Art. 18°: El derecho a solicitar los beneficios que conceda el Servicio de Bienestar caducará luego de transcurridos 10 meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlos.
-En caso de los funcionarios que se acojan a jubilación, este plazo comenzará a regir desde la fecha en que se declara la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y la del cese de sus funciones.
