@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 436, de 1º de marzo de 2005, del Ministerio del Interior , en lo que se refiere a la autorización de circulación de los vehículos arrendados en esa oportunidad para las Fiscalías señaladas anteriormente, por cuanto los contratos de arrendamiento respectivos han sido finiquitados.
