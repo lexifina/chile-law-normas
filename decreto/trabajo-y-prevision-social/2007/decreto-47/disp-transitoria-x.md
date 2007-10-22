@@ -1,0 +1,1 @@
+Artículo transitorio.- La modificación introducida al artículo 4º, entrará en vigencia a contar del 1º de enero de 2008, y el período de duración de los representantes previamente elegidos se extenderá hasta el 31 de marzo de 2008.
