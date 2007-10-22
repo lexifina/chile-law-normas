@@ -1,1 +1,0 @@
-Artículo 14 bis: En la medida de sus disponibilidades presupuestarias, previo acuerdo de los 2/3 de los miembros presentes del Consejo Administrativo, el Servicio de Bienestar podrá cooperar para la celebración y financiamiento de las festividades de Navidad u otorgar regalos a los afiliados y a sus cargas familiares.

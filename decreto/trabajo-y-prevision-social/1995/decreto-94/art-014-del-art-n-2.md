@@ -1,4 +1,0 @@
-Art. 14°: El Servicio de Bienestar podrá organizar y promover actividades de estímulo para sus afiliados, para las cuales podrá destinar el 1% de sus recursos financieros. No obstante, cada premio por afiliado no podrá exceder del 5% de los recursos anuales destinados a este beneficio.
-Además podrá administrar, y reparar casinos, jardines infantiles y recintos deportivos para vacaciones y alojamiento de los afiliados del Servicio de Bienestar, y sus cargas familiares; quedando expresamente excluida de dicha facultad la de contratar personal, la que corresponderá al Director Nacional de Estadísticas.
-En cuanto a la administración, y reparación de los recintos a su cargo, el Servicio de Bienestar sólo podrá destinar, a lo más, el 10% del total de sus recursos financieros.
-Además, podrá administrar la Sala Cuna sin cargo a sus recursos.

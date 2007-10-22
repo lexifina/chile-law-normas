@@ -1,2 +1,0 @@
-Art. 12°: El Servicio de Bienestar propiciará el progreso social, cultural, educacional, deportivo y recreativo tanto de sus afiliados como de sus cargas familiares, utilizando al máximo los recursos y facilidades que le proporcionen el Instituto Nacional de Estadísticas, otras entidades y la propia comunidad.
-El Consejo Administrativo fijará anualmente el porcentaje del Presupuesto del Servicio de Bienestar que se destinará a estos fines.

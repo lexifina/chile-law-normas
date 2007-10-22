@@ -1,2 +1,0 @@
-Art. 10°: Para conceder un Préstamo el Consejo Administrativo deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además, será requisito indispensable la constitución de la garantía de dos codeudores solidarios, que sean funcionarios de Planta o a Contrata de la Institución y su solvencia será calificada por dicho Consejo Administrativo.
-Para solicitar cualquier tipo de préstamo el afiliado deberá tener, por lo menos, 6 meses de afiliación ininterrumpida al Servicio de Bienestar.
