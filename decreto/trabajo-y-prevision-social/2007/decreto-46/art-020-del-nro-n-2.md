@@ -1,0 +1,1 @@
+Artículo 20º: Los afiliados tendrán derecho a percibir la totalidad de los beneficios médicos que otorgue el Servicio a partir del mes siguiente a la fecha del ingreso de su primer aporte. Los demás beneficios podrán solicitarse tres meses después que el afiliado se incorpore al Servicio de Bienestar, o dentro de los plazos especiales establecidos en este Regla-mento.

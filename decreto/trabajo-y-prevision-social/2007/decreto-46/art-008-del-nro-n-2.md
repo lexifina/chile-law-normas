@@ -1,0 +1,1 @@
+Artículo 8º: Para solicitar los beneficios indicados en las letras a), b), c), d), e) y f) del artículo anterior deberá presentar una solicitud de ayuda, acompañada del certificado respectivo emitido por la oficina del Registro Civil e Identificación y/o el establecimiento educacional que corresponda.

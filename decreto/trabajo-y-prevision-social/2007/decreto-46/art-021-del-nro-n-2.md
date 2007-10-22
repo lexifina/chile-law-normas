@@ -1,0 +1,2 @@
+Artículo 21º: El derecho de solicitar los beneficios que conceda el Servicio de Bienestar caducará luego de transcurridos 6 meses, desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlos.
+En caso que los funcionarios se acojan a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y la del cese de funciones.
