@@ -1,2 +1,0 @@
-Art. 16°: Los fondos del Servicio de Bienestar deberán ser depositados en una Cuenta Subsidiaria de la Cuenta Unica Fiscal del Banco del Estado de Chile, y contra ella sólo podrán girar conjuntamente el Jefe del Servicio de Bienestar y el funcionario designado como Contador del mismo.
-En caso de ausencia o impedimento de los giradores mencionados en el inciso anterior de este artículo, ellos serán reemplazados por los funcionarios que el Director Nacional de Estadísticas haya designado en calidad de suplentes.
