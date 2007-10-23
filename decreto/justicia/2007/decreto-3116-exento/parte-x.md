@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Medicina del Sueño", que podrá usar también el nombre de "SOCHIMES", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de julio de 2006 y 26 de julio de 2007, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot, la primera, y don Pablo Alberto González Caamaño, la segunda.
