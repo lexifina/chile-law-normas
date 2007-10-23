@@ -1,0 +1,9 @@
+APRUEBA DOCUMENTO "CLASIFICADOR CHILENO DE ACTIVIDADES ECONÓMICAS, CIIU.CL, NORMA TÉCNICA" E INSTRUCCIONES Y ATRIBUCIONES QUE INDICA
+Núm. 127.- Santiago, 11 de abril de 2007.- Vistos: El oficio Nº 478, de fecha 03.04.07 del Instituto Nacional de Estadísticas, INE; la ley Nº 17.374, especialmente el artículo 2º letra b), y el artículo 7º letras c) y d); lo dispuesto en el decreto supremo Nº 86 de 2005, del Ministerio de Economía, Fomento y Reconstrucción; la facultad que me concede el artículo 32º de la Constitución Política y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+Que al Instituto Nacional de Estadísticas le corresponde, en conformidad con su Ley Orgánica, ejercer las funciones que se señalan en la ley 17.374.
+Que las Naciones Unidas y otros Organismos Internacionales han promovido para fines de comparabilidad internacional una serie de clasificadores, los cuales han sido periódicamente actualizados, pero que sin embargo, y así ha ocurrido en el caso de Chile, no siempre se usa el mismo clasificador dentro de cada país, con las consiguientes pérdidas de oportunidad.
+Que la utilización de dichos clasificadores aumenta el valor de la producción estadística al multiplicar sus usos posibles.
+Que la Comisión Nacional de Estadísticas, organismo técnico adjunto a la Directora Nacional del Instituto Nacional de Estadísticas, ha estudiado y aprobado el documento "Clasificador Chileno de Actividades Económicas, CIIU.cl, Norma Técnica".
+Que para la aprobación señalada en el párrafo anterior, dicha Comisión se basó en el informe y recomendaciones del Comité Técnico Interinstitucional de Nomenclaturas, constituido por representantes técnicos del Instituto Nacional de Estadísticas, del Banco Central de Chile, del Servicio de Impuestos Internos y del Servicio de Aduanas,
+Decreto:
