@@ -1,0 +1,3 @@
+1.- Levántese zona de control sanitario y medidas zoosanitarias establecidas por el Servicio para el control de la enfermedad de Newcastle Velogénico, en zona que indica, declarada en resolución exenta Nº1.030, de fecha 20 de julio de 2007, publicada en el Diario Oficial de la República con fecha 27 de julio de 2007.
+2.- Entiéndase derogada la resolución exenta Nº1.030, de fecha 20 de julio de 2007, publicada en el Diario Oficial de la República con fecha 27 de julio de 2007. Desde la publicación de la presente resolución en el Diario Oficial de la República de Chile.
+3.- Publíquese la presente resolución en el Diario Oficial y en el periódico regional de mayor circulación en la Región.
