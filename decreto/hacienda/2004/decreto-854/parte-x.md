@@ -311,6 +311,12 @@ Mantenimiento y Reparaciones
 de Vehículos
 012 Otros Materiales, Repuestos
 y Utiles Diversos
+013 Equipos Menores
+014 Productos Elaborados de Cuero,
+Caucho y Plásticos
+015 Productos Agropecuarios y
+Forestales
+016 Materias Primas y Semielaboradas
 999 Otros
 Subt. Item Asig.
 05 Servicios Básicos
@@ -342,6 +348,8 @@ de Equipos Informáticos
 07 Publicidad y Difusión
 001 Servicios de Publicidad
 002 Servicios de Impresión
+003 Servicios de Encuadernación y
+Empaste
 999 Otros
 08 Servicios Generales
 001 Servicios de Aseo
@@ -358,6 +366,8 @@ Tránsito.
 008 Salas Cunas y/o Jardines
 Infantiles
 009 Servicios de Pago y Cobranza
+010 Servicios de Suscripción y
+Similares.
 999 Otros
 09 Arriendos
 001 Arriendo de Terrenos
@@ -371,6 +381,8 @@ Infantiles
 001 Gastos Financieros por Compra y
 Venta de Títulos y Valores
 002 Primas y Gastos de Seguros
+003 Servicios de Giros y Remesas
+004 Gastos Bancarios
 999 Otros
 11 Servicios Técnicos y Profesionales
 001 Estudios e Investigaciones
@@ -385,6 +397,7 @@ de Consumo
 Protocolo y Ceremonial
 004 Intereses, Multas y Recargos
 005 Derechos y Tasas
+006 Contribuciones
 999 Otros
 23 PRESTACIONES DE SEGURIDAD SOCIAL
 01 Prestaciones Previsionales
@@ -424,6 +437,8 @@ Cuidado del Niño
 Empleador
 001 Indemnización de Cargo Fiscal
 002 Beneficios Médicos
+003 Fondo Retiro Funcionarios
+Públicos Ley Nº 19.882
 24 TRANSFERENCIAS CORRIENTES
 01 Al Sector Privado
 02 Al Gobierno Central
@@ -854,7 +869,7 @@ públicos.
 Comprende las siguientes asignaciones:
 001 Amortización
 002 Intereses
-003 Otros Gastos Financieros".
+003 Otros Gastos Financieros.
 Sub. Item Asig.
 03 SERVICIO DE LA DEUDA EXTERNA
 Aporte complementario que entrega el
@@ -1210,6 +1225,11 @@ personales, necesarios para el
 cumplimiento de las funciones y
 actividades de los organismos del
 sector público.
+Asimismo, incluye los gastos derivados
+del pago de determinados impuestos,
+tasas, derechos y otros gravámenes de
+naturaleza similar, que en cada caso
+se indican en los ítem respectivos.
 01 ALIMENTOS Y BEBIDAS
 Son los gastos que por estos conceptos se
 realizan para la alimentación de
@@ -1485,32 +1505,42 @@ necesarios para la mantención, seguridad
 y reparación de bienes inmuebles,
 instalaciones, maquinarias y equipos
 no incluidos en los rubros anteriores.
-999 Otros
-Comprende los gastos por concepto de
-adquisiciones de:
-- Equipos Menores Diversos.
-- Productos Elaborados de Cuero, Caucho y
-Plásticos, tales como pieles, cueros,
+013 Equipos Menores
+Son los gastos por concepto de adquisiciones
+de equipos e implementos menores diversos
+para uso institucional.
+014 Productos Elaborados de Cuero, Caucho y
+Plásticos
+Son los gastos por concepto de adquisición de
+productos elaborados de cuero, caucho y
+plásticos, tales como pieles, cueros,
 curtidos y por curtir, bolsas, correas,
-monturas y otros productos de
-talabartería (a excepción de calzado,
-carteras y otras prendas de vestir),
-artículos de caucho tales como
-mangueras, cojines, etc. (a excepción
-de neumáticos y cámaras para vehículos
-motorizados), bolsas de polietileno y
-artículos de plásticos varios.
-- Productos Agropecuarios y Forestales
-necesarios para la confección y
-mantenimiento de jardines, campos
-deportivos, etc.
-- Materias primas y semielaboradas de
-origen agropecuario y forestal, minero
-e industrial que requieran los
-organismos del sector público, para la
-producción de bienes, a excepción de
-aquellos considerados como material de
-enseñanza.
+monturas y otros productos de talabartería (a
+excepción de calzado, carteras y otras
+prendas de vestir), artículos de caucho
+tales como mangueras, cojines, etc. (a
+excepción de neumáticos y cámaras para
+vehículos motorizados), bolsas de polietileno
+y artículos de plásticos varios.
+015 Productos Agropecuarios y Forestales
+Son los gastos por concepto de adquisición de
+productos agropecuarios y forestales
+necesarios para la confección y mantenimiento
+de jardines, campos deportivos, y otros de
+similar naturaleza.
+016 Materias Primas y Semielaboradas
+Son los gastos por concepto de adquisición de
+materias primas y semielaboradas de origen
+agropecuario y forestal, minero e industrial
+que requieran los organismos del sector
+público, para la producción de bienes, a
+excepción de aquellos considerados como
+material de enseñanza.
+999 Otros
+Son los gastos por concepto de
+adquisición de otros materiales de uso
+o consumo no contemplados en las
+asignaciones anteriores.
 05 SERVICIOS BASICOS
 Son los gastos por concepto de consumos
 de energía eléctrica, agua potable,
@@ -1677,9 +1707,17 @@ folletos, revistas y otros elementos que
 se destinen para estos fines,
 reproducción de memorias, instrucciones,
 manuales y otros similares.
+003 Servicios de Encuadernación y
+Empaste
+Comprende los gastos por concepto de
+servicios de encuadernación y empaste
+de documentos, informes, libros y
+similares.
 999 Otros
-Servicios de encuadernación, empaste y
-otros.
+Son los gastos por concepto de otros
+servicios de publicidad y difusión no
+contemplados en las asignaciones
+anteriores.
 08 SERVICIOS GENERALES
 Incluye las siguientes asignaciones:
 001 Servicios de Aseo
@@ -1741,16 +1779,19 @@ Son los gastos por concepto de
 contratación de servicios por el pago
 y/o recaudación de beneficios, y las
 notificaciones por mora.
-999 Otros
+010 Servicios de Suscripción y
+Similares
 Son los gastos por concepto de
-suscripciones a revistas y diarios, y
-suscripciones o contrataciones de
+suscripciones a revistas y diarios,
+y suscripciones o contrataciones de
 servicios nacionales e internacionales
-de información por medios electrónicos
-de transmisión de datos, textos o
-similares.
-Otros servicios no incluidos en los
-rubros anteriores.
+de información por medios
+electrónicos de transmisión de datos,
+textos o similares.
+999 Otros
+Son los gastos por concepto de otros
+servicios generales no contemplados
+en las asignaciones anteriores.
 09 ARRIENDOS
 001 Arriendo de Terrenos
 Son los gastos por concepto de arriendo
@@ -1811,13 +1852,19 @@ seguro de transporte internacional cuando
 se involucra en el costo de artículos,
 materiales y equipos importados sean o
 no facturados conjuntamente.
-999 Otros
-Son los gastos por concepto de servicios
-de giros y remesas y gastos bancarios, no
+003 Servicios de Giros y Remesas
+Son los gastos por concepto de
+servicios de giros y remesas de
+dinero y valores financieros.
+004 Gastos Bancarios
+Corresponde a los gastos bancarios, no
 vinculados a los de la deuda interna y
-externa, y otras comisiones, intereses y
-gastos financieros no incluidos en los
-rubros anteriores.
+externa.
+999 Otros
+Son los gastos por concepto de otros
+servicios financieros y de seguros no
+contemplados en las asignaciones
+anteriores.
 11 SERVICIOS TECNICOS Y PROFESIONALES
 001 Estudios e Investigaciones
 Son los gastos por concepto de estudios
@@ -1843,11 +1890,14 @@ sean parte integrante de proyectos de
 inversión, los que corresponde imputar
 al ítem 31.02 "Proyectos".
 002 Cursos de Capacitación
-Corresponde incluir en este rubro los gastos por la prestación de servicios de capacitación o perfeccionamiento necesarios para mejorar la gestión institucional. Tales prestaciones podrán ser convenidas con el personal propio o ajeno al Servicio, o a través de organismos externos de capacitación.
+Corresponde incluir en este rubro los gastos por
+la prestación de servicios de capacitación o
+perfeccionamiento necesarios para mejorar la gestión
+institucional. Tales prestaciones podrán ser convenidas con el personal propio o ajeno al Servicio, o a través de organismos externos de capacitación.
 Comprende:
-- Pagos a Profesores y Monitores
-- Cursos contratados con Terceros
-Los demás gastos correspondientes a la ejecución de los programas de capacitación que se aprueben, deberán imputarse a los rubros que correspondan a la naturaleza de éstos
+- Pagos a Profesores y Monitores - Cursos contratados con Terceros
+Los demás gastos correspondientes a la ejecución de los programas de capacitación que se aprueben, deberán imputarse a los rubros que correspondan a la naturaleza
+de éstos
 003 Servicios Informáticos
 Son los gastos por concepto de
 contratación de consultorías para la
@@ -1919,6 +1969,12 @@ documentos y similares. Incluye las tasas
 municipales y otras que los organismos
 deban abonar en cumplimiento de sus
 funciones.
+006 Contribuciones
+Comprende el pago por el tributo que se
+aplica sobre el avalúo fiscal de las
+propiedades, determinado por el SII de
+acuerdo con las normas de la Ley Sobre
+Impuesto Territorial.
 999 Otros
 Son los gastos no considerados en otros
 ítem que puedan producirse exclusivamente
@@ -1991,6 +2047,8 @@ esta ley.
 Considera las siguientes asignaciones:
 001 Indemnización de Cargo Fiscal
 002 Beneficios Médicos
+003 Fondo Retiro Funcionarios Públicos
+Ley Nº 19.882.
 24 TRANSFERENCIAS CORRIENTES
 Comprende los gastos correspondientes a
 donaciones u otras transferencias
@@ -2740,6 +2798,5 @@ el Código del Trabajo
 002 Dieta Parlamentaria
 003 Dietas a Juntas, Consejos y Comisiones
 5. Las clasificaciones establecidas en el presente decreto regirán a contar del 1° de enero del año 2005.
-6. Declárese que no obstante las asignaciones generales fijadas expresamente en el clasificador de ingresos y gastos del presente decreto, las Municipalidades y servicios incorporados a la gestión municipal, por aplicación del D.F.L. (I) N° 1-3.063, de 1980 y Ley N° 18.096, continuarán utilizando, para los efectos de ejecución e información presupuestaria, las clasificaciones establecidas en el D. (H) N° 1.256, del 28 de diciembre de 1990 con sus modificaciones, hasta el 31 de diciembre de 2006.
-|!
+6. Declárese que no obstante las asignaciones generales fijadas expresamente en el clasificador de ingresos y gastos del presente decreto, las Municipalidades y servicios incorporados a la gestión municipal, por aplicación del D.F.L. (I) N° 1-3.063, de 1980 y Ley N° 18.096, continuarán utilizando, para los efectos de ejecución e información presupuestaria, las clasificaciones establecidas en el D. (H) N° 1.256, del 28 de diciembre de 1990 con sus modificaciones, hasta el 31 de diciembre de 2007. |!
 |
