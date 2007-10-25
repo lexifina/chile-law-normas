@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mapuche Coyam", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de octubre de 2005, 17 de marzo de 2006, 15 de febrero, 21 de junio y 26 de junio de 2007, otorgadas ante el Notario Público de Santiago, don Patricio Raby Benavente.
