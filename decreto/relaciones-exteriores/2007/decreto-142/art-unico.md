@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo sobre el Beneficio de Litigar sin Gastos y la Asistencia Jurídica Gratuita entre los Estados Partes del MERCOSUR, y la República de Bolivia y la República de Chile, suscrito en Florianópolis, República Federativa del Brasil, el 15 de diciembre de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
