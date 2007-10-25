@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo sobre Supresión de Visa para los Titulares de Pasaportes Diplomáticos y Oficiales entre la República de Chile y el Gobierno de Jamaica, suscrito en Kingston, el 9 de junio de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
