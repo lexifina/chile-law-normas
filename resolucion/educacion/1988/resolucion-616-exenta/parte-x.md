@@ -1,3 +1,0 @@
-Por resolución exenta No. 616 de fecha 23 de marzo de 1988 del Subsecretario de Educación Pública, se aprobó el siguiente plan y programas de estudio al Centro de Formación Técnica La Calera, de la carrera y título técnico que se indica, para impartirse a contar del año 1988:
-Carrera: Secretariado Ejecutivo mención Computación Título: Secretario (a) Ejecutivo (a) con mención en Computación.
-Para optar al título correspondiente, los alumnos deberán aprobar todas las asignaturas del plan de estudio y cumplir con las normas de evaluación, promoción y titulación aprobadas por resolución exenta de Educación No. 1.347 de 1987, para el Centro mencionado.
