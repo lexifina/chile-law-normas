@@ -1,0 +1,1 @@
+Artículo 1º: Para los efectos de esta ordenanza, se denominan estacionamientos a aquellos lugares que quedan incluidos en la plataforma vial, permitidos por la autoridad para estacionar, esto es, para paralizar un vehículo con o sin conductor, por un período mayor que el necesario para dejar o recibir pasajeros.

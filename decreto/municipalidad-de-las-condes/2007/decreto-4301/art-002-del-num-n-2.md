@@ -1,0 +1,1 @@
+Artículo 2º: Mediante decretos alcaldicios dictados previo acuerdo del Concejo Municipal, se fijarán las zonas en que se aplicará la presente Ordenanza y, asimismo, las tarifas, los días y horarios en que regirá el estacionamiento tarifado de vehículos en las respectivas zonas. Estos decretos deberán publicarse en el Diario Oficial.
