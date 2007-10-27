@@ -1,0 +1,2 @@
+1° Modifícase, de acuerdo al cuadro adjunto, la nómina de proyectos seleccionados, a través de la Resolución Exenta N° 2832 de fecha 25.05.07, eliminando los proyectos correspondientes a la Región de Antofagasta y los recursos asignados a esta por conceptos de subsidio, asistencia técnica y localización, quedando estos recursos nuevamente en el programa normal de la Región:
+VER DIARIO OFICIAL DE 27.10.2007, PÁGINA 5.
