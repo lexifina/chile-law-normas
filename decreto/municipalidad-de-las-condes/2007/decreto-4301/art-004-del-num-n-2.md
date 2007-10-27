@@ -1,0 +1,1 @@
+Artículo 4º: Todo vehículo deberá estacionarse correctamente en el respectivo espacio demarcado destinado a ello, de manera que no sobresalga ni ocupe parte alguna de otro lugar de estacionamiento o de las vías públicas, ni entorpezca el libre acceso o salida de los mismos.
