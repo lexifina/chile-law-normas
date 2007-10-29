@@ -1,0 +1,1 @@
+Desígnase al abogado don Pablo Alberto Valenzuela Ramírez, RUT 12.609.744-1, Profesional grado 11° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la XV Región, a contar del 1 de octubre de 2007.
