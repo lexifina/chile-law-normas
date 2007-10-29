@@ -1,0 +1,1 @@
+Desígnase al abogado don Osvaldo Miguel Brahm Arce, RUT 6.349.582-4, Planta Profesionales grado 8° EU., para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la XIV Región, a contar del 1 de octubre de 2007.
