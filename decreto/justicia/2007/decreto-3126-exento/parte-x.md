@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Misión Batuco", con domicilio en la Provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de mayo y 27 de agosto de 2007, otorgadas ante el Notario Público de Santiago, don Óscar Peluchonneau Cádiz, suplente del titular don Alberto Mozó Aguilar, la primera, y don Alberto Mozó Aguilar, la segunda.
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Carlos Maldonado Curti, Ministro de Justicia.
