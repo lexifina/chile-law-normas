@@ -1,0 +1,1 @@
+Artículo primero: Modifícase la Planta de Oficiales Penitenciarios de Gendarmería de Chile, fijada por el artículo octavo del decreto con fuerza de ley Nº 1.791, de 1980, del Ministerio de Justicia, en el sentido de crear dos cargos de Inspector, grado 4.
