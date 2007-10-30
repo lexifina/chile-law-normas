@@ -1,0 +1,1 @@
+Suspéndese el procedimiento de concesión del subsidio forestal que correspondería aplicar conforme a lo dispuesto en el inciso cuarto del artículo 12 del decreto ley Nº 701 y manténgase el aplicado hasta el año 2005.
