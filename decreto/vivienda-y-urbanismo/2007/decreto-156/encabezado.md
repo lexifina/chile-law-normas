@@ -1,0 +1,7 @@
+MODIFICA DECRETO SUPREMO N°153, DE 1983
+Santiago, 16 de agosto de 2007.- Hoy se decretó lo que sigue:
+Núm. 156.- Visto: Lo dispuesto en los artículos 32 número 6 de la Constitución Política de la República de Chile; en los artículos 5° y 41 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, en su texto refundido, coordinado y sistematizado fijado por el DFL. N° 1/19.653 de 2000, del Ministerio Secretaría General de la Presidencia; el artículo 2° del D.S. N°19, de 2001, del Ministerio Secretaría General de la Presidencia; el D.S. N°153, de 1983, del Ministerio de Vivienda y Urbanismo; la resolución N° 55, de 1992, en su texto refundido, coordinado y sistematizado fijado por la resolución N° 520, de 1996, ambas de la Contraloría General de la República y,
+Considerando:
+a) La necesidad de actualizar algunas disposiciones del decreto supremo N° 153, de 1983, del Ministerio de Vivienda y Urbanismo, y sus modificaciones, que facultó a las autoridades del Ministerio de Vivienda y Urbanismo para suscribir determinados actos administrativos bajo la fórmula "Por Orden del Presidente de la República", a fin de agilizar la gestión administrativa.
+b) Que de acuerdo a lo dispuesto en el artículo 2° del decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, siguen vigentes las delegaciones de firma dispuestas en el decreto a que alude el numeral anterior,
+Decreto:
