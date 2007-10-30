@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Club de Amigos Los Gallos", que podrá usar también el nombre "O.N.G. Club de Amigos Los Gallos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 53, con fecha 29 de octubre de 2002, y las escrituras públicas de fechas 17 de junio de 2003 y 17 de abril de 2007, todas otorgadas en la Notaría Pública de Santiago, de don Sergio Rodríguez Garcés.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
