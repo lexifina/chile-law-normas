@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Trekkingchile", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de febrero, 22 de mayo y 5 de junio de 2007, todas otorgadas en la Notaría Pública de Talca de don Ignacio Vidal Domínguez.
