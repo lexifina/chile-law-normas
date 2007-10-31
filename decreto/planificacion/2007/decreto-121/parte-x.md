@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 6 de agosto de 2007, la renuncia voluntaria presentada por doña Paula Quintana Meléndez (RUT Nº 8.328.157-K), profesional, Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Valparaíso (Valparaíso).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo ni tiene cargos pen-dientes.
