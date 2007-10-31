@@ -1,5 +1,4 @@
 ESTABLECE PROCEDIMIENTOS PARA CONTROL DE LA PESQUERIA DEL RECURSO JUREL, DURANTE EL PERIODO DE VIGENCIA DE LA VEDA
-(Resolución)
 Núm. 597 exenta.- Valparaíso, 8 de abril de 1997.- Visto: Lo dispuesto en la Ley General de Pesca y Acuicultura, Nº 18.892 y sus modificaciones; el D.F.L.
 Nº 5, de 1983 y sus modificaciones; el Decreto Exento Nº 186, de 1997, del Ministerio de Economía, Fomento y Reconstrucción; la Resolución Nº 520, de 1996, de la Contraloría General de la República.
 Considerando:
