@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Nacional Bicentenario", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de julio y 10 de septiembre de 2007, otorgadas ante los Notarios Públicos de Santiago, don Pablo Alberto González Caamaño, la primera, y don José Gabriel Araya Maggi, suplente del titular don Pablo Alberto González Caamaño, la última.
