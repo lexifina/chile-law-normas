@@ -1,0 +1,1 @@
+Artículo único. Modifíquese el artículo 3º de la resolución exenta Nº 826 de 2007, de la Subsecretaría de Telecomunicaciones, citada en la letra d) de los Vistos, en el sentido de eliminar la frase "conforme con lo dispuesto en el artículo 13ºC de la Ley General de Telecomunicaciones".
