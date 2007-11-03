@@ -1,0 +1,1 @@
+Cuarto: La Dirección de Obras Municipales deberá incluir la presente postergación de otorgamiento de permisos en los certificados de informaciones previas u otros que corresponda a contar de su entrada en vigencia.

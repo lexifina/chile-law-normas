@@ -1,0 +1,1 @@
+Segundo: La postergación de permisos referida en el Resuelvo Primero entrará en vigencia a contar del vencimiento de la postergación dispuesta por decreto alcaldicio Nº 671 de San Pedro de la Paz, de fecha 25 de julio de 2007, publicado en el Diario Oficial de fecha 2 de agosto de 2007 y se extenderá por tres meses.
