@@ -1,0 +1,1 @@
+Artículo primero: Declárase desierto parcialmente el Llamado a Concurso Interno efectuado por la resolución exenta de Educación Nº 1.475, de 2007, para proveer los cargos de Jefe del Departamento de Educación Regional, grado 8º EUS, con desempeño en las Secretarías Ministeriales de Educación de la IV, V, VII, VIII y IX Regiones y Región Metropolitana.
