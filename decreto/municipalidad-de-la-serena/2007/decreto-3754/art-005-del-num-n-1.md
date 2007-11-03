@@ -1,0 +1,1 @@
+Artículo 5º: La tarifa anual tendrá una vigencia de tres años y se fijará de acuerdo al procedimiento que se señala en el Título II de esa Ordenanza. La tarifa anual se convertirá en pesos al valor de la unidad tributaria mensual correspondiente al 30 de junio del año anterior a su entrada en vigencia.

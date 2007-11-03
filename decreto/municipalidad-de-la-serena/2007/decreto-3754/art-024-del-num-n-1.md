@@ -1,0 +1,1 @@
+Artículo 24º: Para los efectos de la aplicación de rebajas y exenciones para el año 2008, las solicitudes a que se refiere el artículo 19 deberán presentarse preferentemente a partir de la publicación de la presente Ordenanza hasta el día 31 de marzo de 2008.
