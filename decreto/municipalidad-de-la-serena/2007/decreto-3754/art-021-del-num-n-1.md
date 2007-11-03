@@ -1,0 +1,1 @@
+Artículo 21º: La cobranza de los derechos tanto por el servicio de extracción usual y ordinario de residuos domiciliarios, como del servicio extraordinario de extracción de residuos domiciliarios, se encontrará a cargo del Departamento de Rentas Municipales.

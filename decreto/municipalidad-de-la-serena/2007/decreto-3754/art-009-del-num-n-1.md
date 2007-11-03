@@ -1,0 +1,2 @@
+Artículo 9º: Cuando un local comercial, industria, oficina de profesionales, etc., definidos en los artículos 23 y 32 de la Ley de Rentas Municipales, tengan dos o más patentes y siempre y cuando corresponda a un mismo usuario, el cobro por extracción domiciliaria de basura se aplicará sólo a una de ellas.
+También están afectos al pago del servicio las personas naturales o jurídicas que estén exentas de la contribución de patentes, señaladas en los artículos 12 y 27 del DL Nº 3.063 sobre Rentas Municipales.
