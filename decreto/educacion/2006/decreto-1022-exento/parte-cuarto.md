@@ -1,1 +1,0 @@
-Artículo cuarto: La autoridad señalada en el artículo 2º deberá rendir caución, en la forma establecida en la ley, cuando conduzca habitualmente el vehículo que ha sido asignado a la Secretaría Ministerial de Educación de la IX Región de la Araucanía.
