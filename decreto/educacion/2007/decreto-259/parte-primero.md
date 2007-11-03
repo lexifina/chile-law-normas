@@ -1,0 +1,1 @@
+ARTÍCULO PRIMERO: El presente decreto determina las menciones profesionales que excepcionalmente darán derecho al complemento de la Bonificación de Reconocimiento Profesional para los profesionales de la educación que se desempeñan en el sector municipal, particular subvencionado y en establecimientos de educación técnico-profesional regidos por el Decreto Ley Nº 3.166, de 1980.
