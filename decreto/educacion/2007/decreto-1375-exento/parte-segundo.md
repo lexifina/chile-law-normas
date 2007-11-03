@@ -1,0 +1,1 @@
+Artículo segundo: Deróganse los decretos exentos de Educación Nºs. 444 de 27 de julio de 1995; 574 de 30 mayo 1997; 508 de 16 de abril de 1998; 153 de 12 de abril de 2001; 1.022 de 21 de julio y 1.172 de 14 de septiembre, ambos de 2006, y artículo 4º del decreto exento Nº 873 de 2004.
