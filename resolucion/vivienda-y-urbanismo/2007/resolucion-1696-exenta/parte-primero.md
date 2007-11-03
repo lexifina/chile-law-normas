@@ -1,0 +1,2 @@
+Primero: Prorrógase por tres meses la postergación de otorgamiento de permisos de edificación que se refieren a edificios en altura mayores a cinco pisos en la parte del Sector S-3, del Plan Regulador Comunal de Concepción, comuna de San Pedro de la Paz, correspondiente al denominado sector Huertos Familiares, el cual se emplaza dentro de los siguientes limítes:
+Norte: Calle Enrique Soro Oriente: Calle Los Pensamientos Poniente: Calle Los Claveles Sur: Línea Férrea
