@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Redes Turísticas Contacto Puyehue", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de julio de 2006, 16 de enero y 12 de junio de 2007, otorgadas ante los Notarios Públicos de Osorno, don Óscar Aníbal Henríquez Marino, la primera y la segunda, y el Notario Público Interino de Osorno, don Américo Arturo Acuña Rosas, la última.
