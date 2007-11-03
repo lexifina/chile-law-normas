@@ -1,0 +1,1 @@
+Artículo segundo: Provéanse los cinco (5) cargos de Jefe del Departamento de Educación Regional grado 8º EUS, con desempeño en las Secretarías Ministeriales de Educación de la IV, VII, VIII, IX Regiones y Región Metropolitana, a través de Concurso Público.
