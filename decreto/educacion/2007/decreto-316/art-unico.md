@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y por el plazo legal de tres años a la arqueóloga señora Victoria Castro Rojas, como representante de la Sociedad Chilena de Arqueología ante el Consejo de Monumentos Nacionales.
