@@ -1,0 +1,2 @@
+Artículo 25º: El valor de la tarifa por el servicio de extracción usual y ordinario de residuos domiciliarios, para el año 2008, será de 0.801254 UTM anual, la que se cobrará en la forma que determina la presente Ordenanza.
+Asimismo, la extracción de basura por cada litro que exceda los 60 litros diarios pagará además 0.0003 UTM por litro, con tope de 999 litros, mientras que por cada 1.000 litros o metro cúbico o fracción de m3 por sobre los 1.000 litros se pagará 0,25 UTM.
