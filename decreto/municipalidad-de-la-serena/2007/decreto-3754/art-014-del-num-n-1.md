@@ -1,0 +1,1 @@
+Artículo 14º: En todo caso, las personas naturales o jurídicas que se encuentren en la situación prevista en el artículo duodécimo, podrán optar por ejecutar por sí mismas o por contratar con terceros los servicios de extracción y de transporte de sus residuos sólidos, en conformidad con las reglamentaciones sanitarias y ambientales, y las ordenanzas municipales.

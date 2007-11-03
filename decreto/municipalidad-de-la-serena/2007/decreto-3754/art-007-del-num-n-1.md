@@ -1,0 +1,1 @@
+Artículo 7º: La Dirección de Administración y Finanzas se encontrará a cargo de elaborar el estudio tarifario del servicio de extracción de residuos sólidos domiciliarios respecto de la extracción usual y ordinaria, que servirá de base para el cálculo de la tarifas correspondientes, todo lo cual deberá ser informado al Alcalde y presentado al Concejo para su aprobación.

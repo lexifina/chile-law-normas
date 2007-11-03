@@ -1,0 +1,1 @@
+Artículo 10º: Tratándose de propiedades que sirvan como vivienda y además como locales comerciales, industriales, oficinas de profesionales y otros, el pago del derecho ordinario o especial del servicio deberá aplicarse por vivienda y en las patentes que correspondan de acuerdo al artículo anterior.
