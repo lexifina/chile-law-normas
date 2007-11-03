@@ -1,0 +1,1 @@
+Artículo 23º: El usuario que se encuentre en mora en el pago de una o más cuotas trimestrales o semestrales quedará obligado además al pago de reajustes e intereses en la forma y condiciones establecidas en los artículos 53º, 54º y 55º del Código Tributario.

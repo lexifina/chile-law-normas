@@ -1,0 +1,1 @@
+Artículo 13º: La vigencia de las tarifas que se determinen conforme el artículo anterior regirán por un período de tres años, sin embargo, podrán ser recalculadas conforme a variaciones objetivas en los ítem de costos.

@@ -1,0 +1,1 @@
+Artículo 26º: Déjese sin efecto la "Ordenanza Municipal sobre Condiciones Generales para Determinar Tarifas de Aseo, Exenciones Parciales y Totales" aprobada por Decreto Alcaldicio Nº 0737/96, de 24 de diciembre de 1996.
