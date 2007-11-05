@@ -1,0 +1,3 @@
+1.- Cancélese la entidad denominada "Make a Wish Fundation of Chile, Pide un Deseo" o "Fundación Pide un Deseo", con domicilio en la provincia de Santiago, Región Metropolitana, personalidad jurídica concedida por decreto supremo de Justicia Nº 1.137, de 5 de noviembre de 1996.
+2.- Dispóngase que los bienes de la entidad referida en el numeral 1 precedente, de acuerdo con lo establecido en sus estatutos, pasen al Servicio Nacional de Menores.
+3.- Practíquese por la Intendencia de la Región Metropolitana la entrega de los bienes de la entidad disuelta bajo inventario valorizado, debiendo remitirse copia del inventario y del acta que se levante al efecto, al Ministerio de Justicia.
