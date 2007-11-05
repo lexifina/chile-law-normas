@@ -1,0 +1,1 @@
+Artículo primero: Señálase como afectada por la catástrofe derivada de las prolongadas e intensas heladas que generaron las bajas temperaturas que han afectado a diversas zonas del país, ocurridas en el mes de agosto del año en curso, a la comuna de Putaendo, provincia de San Felipe de Aconcagua de la Región de Valparaíso.
