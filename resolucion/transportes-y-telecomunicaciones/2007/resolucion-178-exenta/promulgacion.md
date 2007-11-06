@@ -1,0 +1,1 @@
+- Omar Hernández Alcayaga, Secretario Regional Ministerial Transportes y Telecomunicaciones (S), Región del Biobío.
