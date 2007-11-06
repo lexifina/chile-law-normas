@@ -1,0 +1,3 @@
+1.- Apruébase la solicitud de disolución de la personalidad jurídica concedida a la institución denominada "Fundación Patrimonio Natural y Biodiversidad", que cuenta con personalidad jurídica concedida por decreto supremo de Justicia Nº 329, de fecha 2 de abril de 1996, con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Los bienes y el patrimonio de la entidad disuelta pasarán de acuerdo a sus estatutos a la Corporación Nacional Forestal o a la Institución que la reemplace en el futuro.
+3.- La entrega de los bienes a la institución que corresponda se hará por la Intendencia de la Región Metropolitana, bajo inventario valorado que se levantará en acta triplicada, debiendo remitirse copia de dicho inventario al Ministerio de Justicia.
