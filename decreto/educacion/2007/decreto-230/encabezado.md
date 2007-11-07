@@ -1,0 +1,7 @@
+ESTABLECE NORMAS QUE REGULAN EL PROGRAMA PROMOCIÓN DE TALENTOS EN ESCUELAS Y LICEOS
+Núm. 230.- Santiago, 22 de junio de 2007.- Considerando:
+Que la ley Nº 20.141, de Presupuestos del Sector Público para el año 2007, en su Partida 09, Capítulo 09, Programa 04, Subtítulo 24, Item 03, Asignación 601, Glosa 013, contempla la suma de M$ 434.700 para el programa denominado Promoción de Talentos en Escuelas y Liceos, destinado a entregar becas para estudiantes con talentos académicos de establecimientos subvencionados municipales, que cursan entre segundo ciclo de educación básica y 4º de educación media, el cual se ejecutará a través de convenios con instituciones de educación superior reconocidas por el Estado.
+Que la Glosa 13 dispone que, mediante decreto del Ministerio de Educación, con visación de la Dirección de Presupuestos, se determinará la forma en que se seleccionarán los becarios, las condiciones y la modalidad de operación del programa.
+Que, en cumplimiento de la norma que regula el Programa Promoción de Talentos en Escuelas y Liceos, corresponde reglamentarlo en lo sustantivo y procedimental, y
+Visto: Lo dispuesto en el artículo 32 Nº 6 y 35 de la Constitución Política de la República de Chile; Partida 09, Capítulo 09, Programa 03, Subtítulo 24, Item 01, Asignación 250, Glosa 06, y la Partida 09, Capítulo 01, Programa 34, Sub-título 24, Ítem 03, Asignación 601, Glosa 13, de la ley Nº 20.141, de Presupuestos del Sector Público para el año 2007, y resolución Nº 520, de 1996 y sus modificaciones de la Contraloría General de la República.
+Decreto:
