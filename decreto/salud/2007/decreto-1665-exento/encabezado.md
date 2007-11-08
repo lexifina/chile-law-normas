@@ -1,0 +1,6 @@
+DISPONE VACUNACIÓN OBLIGATORIA CONTRA LA RUBÉOLA DE POBLACIÓN QUE INDICA
+Núm. 1.665 exento.- Santiago, 29 de octubre de 2007.- Visto: lo dispuesto en los artículos 32 y 33 del Código Sanitario; en los artículos 1º, 4º y 7º del Libro I y en el Libro II del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que respectivamente aprueban el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de la ley Nº 18.469; lo informado por la División de Prevención y Control de Enfermedades en su memorándum B211/Nº 59, de 19 de octubre de 2007; en el Nº 2 del decreto Nº 72, de 2004, del Ministerio de Salud, y teniendo presente las facultades que me otorgan los artículos 32 Nº 6 y 35 de la Constitución Política de la República, y
+Considerando:
+- La circunstancia que se ha presentado un brote de rubéola que afecta principalmente a los hombres entre 19 y 29 años de edad, para lo que la vacunación es el único medio de prevención.
+- Que la importancia de esta vacunación radica en evitar que mujeres en edad fértil puedan ser contagiadas por los hombres, que no estando protegidos por la vacuna, puedan adquirir esta enfermedad y la transmitan a mujeres que están en el primer trimestre del embarazo, pudiendo dar como resultado el nacimiento de niños con malformaciones congénitas, que producen principalmente ceguera y sordera,
+Decreto:
