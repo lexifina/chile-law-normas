@@ -1,0 +1,1 @@
+Exclúyase a don Francisco Gabriel Téllez Schwerter (RUN Nº2.932.560-K), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 1.071, de 22 de noviembre de 2002, tomado razón por la Contraloría General de la República el 13 de diciembre del mismo año.
