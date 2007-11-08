@@ -1,0 +1,6 @@
+1. Déjase sin efecto la asignación de subsidios del Programa de Vivienda Progresiva y del Sistema de Subsidio Habitacional Rural Título II, otorgados mediante las resoluciones exentas señaladas en el visto b) de esta resolución a 1.183 familias de 25 Comités cuyo listado se incluye en considerando b).
+2. Asígnase 1.183 Subsidios del Fondo Solidario de Vivienda en sus modalidades de Construcción en Nuevos Terrenos y Colectiva en Zonas Rurales, por los montos de subsidio que se señalan en considerando b) de esta resolución, a las familias integrantes de los 25 Comités, identificadas en el mismo considerando, cuyas nóminas se adjuntan.
+3. Exímase a las familias de los Comités
+identificados en el considerando b) de esta resolución, de los requisitos de acreditar ahorro y puntaje según Ficha CAS o Ficha de Protección Social.
+4. Si existieren giros anticipados a cuenta de los subsidios originalmente otorgados, considérense éstos a cuenta de los nuevos subsidios asignados mediante la presente resolución.
+5. Los subsidios habitacionales que se otorguen conforme a lo dispuesto en el número anterior, se imputarán a los recursos autorizados para el Programa Fondo Solidario de Vivienda en la resolución exenta N° 4.790 y sus modificaciones, de este Ministerio, de fecha 14 de diciembre de 2006.
