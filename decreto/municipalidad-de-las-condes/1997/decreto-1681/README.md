@@ -1,6 +1,6 @@
 # Decreto 1681 de 1997, Municipalidad de las Condes: APRUEBA ORDENANZA QUE REGULA USO DE EQUIPOS DE;CALEFACCION A LEÑA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=74755&idVersion=1997-08-11>
-- Date: 1997-08-11 (LeyChile (BCN), versión «Texto Original» vigente desde el 11 de agosto de 1997 (1997-08-11); publicada en el Diario Oficial el 11 de agosto de 1997, promulgada el 8 de agosto de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=74755&idVersion=2007-11-08>
+- Date: 2007-11-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de noviembre de 2007 (2007-11-08))
 - Text layer: html
 - Units: 14
