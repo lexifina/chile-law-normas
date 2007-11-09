@@ -1,1 +1,0 @@
-Artículo único.- Apruébase el ''Manual de Inspección Técnica de Obras'', el cual se acompaña y se entenderá formar parte integrante del presente decreto y de los contratos de ejecución de obras que celebren los Servicios de Vivienda y Urbanización.
