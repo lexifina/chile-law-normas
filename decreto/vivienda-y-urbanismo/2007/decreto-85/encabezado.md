@@ -1,0 +1,3 @@
+APRUEBA NUEVO MANUAL DE INSPECCIÓN TÉCNICA DE OBRAS Y DEROGA DECRETO Nº 137, DE 1998
+Núm. 85.- Santiago, 13 de abril de 2007.- Visto: La ley Nº 16.391; el D.L. Nº 1.305 de 1975; el artículo 25 del DFL. Nº 458 (V. y U), de 1975, en su texto sustituido por el número 9) del artículo único de la ley Nº 19.472; el DS. Nº 355 (V. y U.), de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización; el DS. Nº 236 (V. y U.), de 2002, que Aprueba Bases Generales Reglamentarias de Contratación de Obras a Suma Alzada; el DS. Nº 137 (V. y U.), de 1998, y las facultades que me otorga el Nº 6 del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
