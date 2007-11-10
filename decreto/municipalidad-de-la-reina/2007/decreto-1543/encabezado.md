@@ -1,0 +1,3 @@
+RECTIFICA DECRETO Nº 1.526, DE 2007, ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 1.543.- La Reina, 30 de octubre de 2007.- Vistos: El decreto alcaldicio Nº 1.526, de fecha 25 de octubre de 2007, que modifica la ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios; el decreto alcaldicio Nº 177, de fecha 30 de enero de 2007, que complementa el decreto alcaldicio Nº 474, de fecha 7 de abril de 2006, sobre delegación de firma del señor Alcalde, y en uso de las atribuciones que me confieren los artículos 20 y 63 de la ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades,
+Decreto:
