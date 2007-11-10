@@ -36,7 +36,7 @@ por mes o fracción de mes 3 UTM
 PUNTO Nº 24
 Donde dice: $2.000.-
 Debe decir: $2.600.-
-PUNTO Nº 34
+PUNTO Nº 32
 Donde dice: $250.-
 Debe decir: $300.-
 Artículo Décimo Séptimo
