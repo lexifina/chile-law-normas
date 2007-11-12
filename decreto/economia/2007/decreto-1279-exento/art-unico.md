@@ -1,0 +1,2 @@
+Artículo único.- Asígnase para uso privativo de la Subsecretaria de Economía, Fomento y Reconstrucción, el vehículo que se señala, el cual podrá circular en días sábados en la tarde, domingos y festivos, exento del uso del disco fiscal distintivo a que se refiere el artículo 3º del decreto ley Nº 799, de 1974:
+Tipo de Vehículo: Automóvil marca Subaru, modelo: New Legacy XA 4D 2.0, Nº motor: C351407, Nº chasis: G011358, color: azul atlantic, año 2005, placa única: YH.8397-2.
