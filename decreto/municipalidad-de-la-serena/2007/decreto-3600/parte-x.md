@@ -1,0 +1,2 @@
+1.- Álcese la clausura impuesta al Establecimiento Educacional Carlos Martel ubicado en Avenida Larraín Alcalde Nº 4501, La Serena, por haber obtenido el Permiso de Demolición, dando cumplimiento a lo dispuesto en la Ley General de Urbanismo y Construcciones.
+2.- Funcionarios de la Dirección de Obras Municipales deberán dar cumplimiento al alzamiento de la clausura, debiendo retirar los candados y sellos, levantando acta de lo obrado.
