@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase y publíquese en la página web www.sanfelipedeaconcagua.cl y dése cuenta a todas las Unidades Municipales.- Jaime Amar Amar, Alcalde.- Ema García Iturrieta, Secretaria Municipal.
