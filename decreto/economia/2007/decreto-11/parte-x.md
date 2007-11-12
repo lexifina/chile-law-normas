@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 2 de septiembre de 2006, presentada por don Nelson Molina Segura (RUT Nº 07.651.431-3), al cargo de Secretario Regional Ministerial de Economía de la XI Región, grado 5º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Molina Segura no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
