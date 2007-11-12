@@ -1,0 +1,7 @@
+LEY NÚM. 20.217
+MODIFICA EL CÓDIGO DE PROCEDIMIENTO CIVIL Y LA LEY Nº
+19.799 SOBRE DOCUMENTO ELECTRÓNICO, FIRMA ELECTRÓNICA Y
+LOS SERVICIOS DE CERTIFICACIÓN DE DICHAS FIRMAS
+Teniendo presente que el H. Congreso Nacional ha
+dado su aprobación al siguiente:
+Proyecto de ley:
