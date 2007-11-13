@@ -1,0 +1,3 @@
+1.- Apruébase, a partir desde esta fecha, nuevo Arsenal Farmacológico Básico para los Consultorios de Atención Primaria (Centros de Salud y Centros de Salud Familiar) ubicados en el territorio de competencia del Servicio de Salud Ñuble, copia del cual se adjunta y se entiende formando parte de la presente resolución.
+2.- Déjase sin efecto la resolución exenta Nº 28.228, de 22.12.2005, de Secretaría Ministerial de Salud VIII Región, que aprobara texto del Arsenal Farmacológico Básico para Consultorios de Atención Primaria ubicados en la jurisdicción del Servicio de Salud Ñuble.
+3.- Transcríbanse copias al Ministerio de Salud, Secretaría Ministerial de Salud VIII Región y Servicio de Salud Ñuble.
