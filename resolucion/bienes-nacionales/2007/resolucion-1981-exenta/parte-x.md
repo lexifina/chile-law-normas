@@ -1,0 +1,2 @@
+1º Apruébase el Manual de Tasación del Ministerio de Bienes Nacionales, sobre inmuebles rurales y urbanos de la propiedad fiscal, elaborado por el Departamento de Estudios Territoriales de la División del Catastro Nacional de los Bienes del Estado.
+2º A contar de la total tramitación de la presente resolución, los funcionarios del Ministerio de Bienes Nacionales y profesionales que realicen trabajos de tasación de la propiedad fiscal para el Ministerio de Bienes Nacionales, deberán adecuar su gestión conforme a lo establecido en dicho manual.
