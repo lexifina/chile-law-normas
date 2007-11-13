@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de noviembre de 2007, a don Washington Fernandois Fuentes, RUT 6.711.245-8, Planta de Directivos, Jefe Departamento grado 5º EU, para que ejerza la función de Director Regional Tesorero en la Tesorería Regional de Valparaíso.
