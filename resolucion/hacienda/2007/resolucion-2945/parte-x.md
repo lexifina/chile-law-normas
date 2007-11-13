@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de octubre de 2007, a don Mario Antonio Aravena Bozo, RUT 9.377.633-K, Director Regional Tesorero grado 6º EU, para que ejerza la función de Director Regional Tesorero en la Tesorería Regional de Los Ríos.
