@@ -239,7 +239,8 @@ a) Para los proyectos de Construcción en Nuevos Terrenos y Densificación Predi
 Factor Corrector del Avalúo Fiscal * Avalúo Fiscal
 del inmueble
 Donde:
-El "factor corrector del avalúo fiscal", a que se refieren los artículos 65, 65 bis y 68 del D.S. Nº174 (V. y U.), de 2005, se definirá según la siguiente fórmula:
+El "factor corrector del avalúo fiscal", a que se refieren los artículos 65, 65 bis y 68 del D.S.
+Nº174 (V. y U.), de 2005, se definirá según la siguiente fórmula:
 Nº Viviendas
 Factor Corrector del
 Avalúo Fiscal = 0,025 * + 1,2
@@ -249,13 +250,18 @@ Superficie Neta = Superficie del terreno de acuerdo
 a la definición que se utiliza para
 el cálculo de la Densidad Neta,
 definido en la O.G.U.C.
-b) Para los proyectos de Adquisición de Viviendas Construidas y Adquisición de Viviendas Existentes:
-Factor Corrector del Avalúo
-Fiscal * Avalúo Fiscal del Terreno
+b) Para operaciones de Adquisición de Viviendas
+Construidas, el monto del Subsidio Diferenciado
+a la Localización se calculará según la siguiente
+fórmula:
+Factor Corrector del Avalúo Fiscal * Avalúo Fiscal del Terreno
 Donde:
-El factor corrector del avalúo fiscal será 1 (uno) y el avalúo fiscal se determinará mediante alguna de las siguientes fórmulas:
-1.- Utilizando el valor del avalúo fiscal del terreno señalado en el certificado de avalúo fiscal detallado que proporciona el Servicio de Impuestos Internos:
-Valor del terreno en el certificado de Avalúo Fiscal detallado
-2.- Descontando del avalúo fiscal simple, el valor de la superficie construida total del inmueble. El valor de las superficies construidas se calculará según lo indicado en la resolución vigente del Ministerio de Vivienda y Urbanismo que fija los valores unitarios para aplicar en el cálculo de los derechos de permisos municipales. La superficie construida máxima a descontar según esta fórmula será de 70 m2:
-Avalúo Fiscal - (Superficie Construida * Valor de la Clasificación de la Construcción).
+El Factor Corrector del Avalúo, a que se refiere el artículo 65 bis del DS Nº 174 (V. y U.) de 2005, se definirá según la siguiente fórmula:
+VER DIARIO OFICIAL 13.11.2007 PÁGINA 10
+En caso que la vivienda a adquirir sea una unidad perteneciente a una Copropiedad Tipo A, se entenderá como Superficie del Lote la superficie construida de la unidad.
+El Avalúo fiscal del terreno se podrá determinar de alguna de las siguientes maneras:
+1.- Utilizando el valor del avalúo fiscal del terreno señalado en el Certificado de Avalúo Fiscal detallado que proporciona el Servicio de Impuestos Internos:
+Valor del Terreno en el certificado de Avalúo Fiscal Detallado.
+2. Descontando del avalúo fiscal simple, el valor de la superficie construida total del inmueble. El valor de las superficies construidas se calculará, en todos los casos, tomando el valor de la clasificación C-5 indicado en la resolución vigente del Ministerio de Vivienda y Urbanismo que fija los valores unitarios para aplicar en el cálculo de los derechos para los permisos municipales. La superficie máxima construida a descontar según esta fórmula será de 70 m²:
+VER DIARIO OFICIAL 13.11.2007 PÁGINA 10
 3º.- Derógase, a partir de la fecha de publicación de esta resolución en el Diario Oficial, la resolución exenta N° 4.398 (V. y U.), de fecha 24 noviembre de 2006, que aprobó el listado de ciudades de 30.000 habitantes o más para efectos de optar al subsidio diferenciado a la localización, que fijó el factor corrector de avalúo, a que se refiere el D.S. Nº 174 (V. y U.), de 2005 y que fijó el monto máximo por beneficiario del subsidio diferenciado a la localización para dichas ciudades.
