@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de octubre de 2007, a don Juan Andrés Landeros Opazo, RUT 4.933.935-6, suplente Planta de Directivos, Director Regional Tesorero grado 6º EU, para que ejerza la función de Director Regional Tesorero en la Tesorería Regional de Arica y Parinacota.
