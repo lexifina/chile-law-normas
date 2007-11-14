@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno de Chile decide dar estricto y fiel cumplimiento a la resolución 1.727, de 15 de diciembre de 2006, del Consejo de Seguridad de la Organización de las Naciones Unidas, por la cual adopta medidas contra Côte d'Ivoire.
