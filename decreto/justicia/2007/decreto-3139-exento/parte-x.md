@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Círculo de Submarinistas Valparaíso, Quinta Región", con domicilio en la provincia de
+Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por decreto supremo de Justicia Nº 364, de 8 de mayo de 1986, en los términos que da testimonio la escritura pública de fecha 2 de agosto de 2006, otorgada ante el Notario Público de Viña del Mar, don Luis Enrique Tavolari Oliveros.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Círculo de Submarinistas de Valparaíso, Quinta Región".
