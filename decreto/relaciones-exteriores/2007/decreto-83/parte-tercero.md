@@ -1,0 +1,1 @@
+Artículo tercero.- Una copia íntegra y autorizada de las resoluciones 1.727 de 15 de diciembre de 2006, 1.572 de 15 de noviembre de 2004 y 1.643 de 15 de diciembre de 2005, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
