@@ -1,0 +1,2 @@
+1.- Declárase oficial la exposición ganadera denominada "Expoláctea Austral 2008", organizada por la Sociedad Agrícola y Ganadera de Valdivia F.G., que tendrá lugar en la Isla Teja, de la ciudad de Valdivia, desde el 18 al 20 de enero de 2008, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
