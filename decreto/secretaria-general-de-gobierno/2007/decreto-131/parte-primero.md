@@ -1,0 +1,1 @@
+Primero: Que, reuniendo los requisitos exigidos por la ley, nómbrase como miembro del Directorio de Televisión Nacional de Chile a don Edmundo Pérez Yoma, RUT Nº3.831.105-0, por el período que concluye el 23 de mayo de 2012.
