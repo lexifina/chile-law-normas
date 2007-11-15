@@ -1,0 +1,1 @@
+Primero: Que, reuniendo los requisitos exigidos por la ley, nómbrase como miembro del Directorio de Televisión Nacional de Chile, a doña Marcia Scantlebury Elizalde, RUT Nº 5.169.753-7, por el período que
