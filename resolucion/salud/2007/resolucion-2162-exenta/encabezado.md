@@ -1,0 +1,2 @@
+LLAMADO A CONCURSO LEY 18.834
+(Resolución Exenta Nº 2.162 del 2007)
