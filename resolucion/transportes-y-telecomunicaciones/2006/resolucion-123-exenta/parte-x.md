@@ -28,8 +28,7 @@ Ingreso : Ruta S-30 - Recabarren - Francisco Salazar
 Terminal.
 Egreso : Terminal - Balmaceda - Caupolicán -
 Francisco Salazar - Recabarren - Ruta S-30.
-TERMINAL DE BUSES RODOVIARIO DE LA ARAUCANIA ( Vicente
-Pérez Rosales Nº 01609)
+TERMINAL DE BUSES RODOVIARIO DE LA ARAUCANIA ( Vicente Pérez Rosales Nº 01609)
 1. Servicio Rural Norte (Ruta 5):
 Ingreso : Ruta 5 - Rudecindo Ortega - Caupolicán -
 Bulnes - Balmaceda - Cruz - Caupolicán -
@@ -62,6 +61,13 @@ Egreso : Terminal - Reyes Católicos - Rudecindo
 Ortega - Caupolicán - Zenteno - Balmaceda -
 Caupolicán - Francisco Salazar - Recabarren
 - Ruta S-30.
+Ingreso: Ruta S-20 - Pedro de Valdivia - Lautaro -
+Caupolicán - Balmaceda - Cruz - Caupolicán -
+Rudecindo Ortega - Reyes Católicos -
+Terminal.
+Egreso: Terminal - Reyes Católicos - Rudecindo Ortega
+- Caupolicán - Zenteno - Balmaceda - Prieto
+Norte - Pedro de Valdivia - Ruta S-20.
 TERMINAL DE BUSES BURMA EXPRESS ( Cruz Nº 020)
 1. Servicio Rural Norte (Ruta 5):
 Ingreso : Ruta 5 - Rudecindo Ortega - Caupolicán -
@@ -120,7 +126,6 @@ Bulnes - Balmaceda - Terminal.
 Egreso : Terminal - Miraflores - Aldunate -
 Caupolicán - Rudecindo Ortega - Ruta 5.
 2. Servicio Rural Sur:
-Ingreso : Ruta 5 - Caupolicán - Balmaceda - Terminal.
-Egreso : Terminal - Miraflores - Aldunate -
+Ingreso : Ruta 5 - Caupolicán - Balmaceda - Terminal. Egreso : Terminal - Miraflores - Aldunate -
 Balmaceda - Caupolicán - Ruta 5.
 2º.- La presente resolución entrará en vigencia a contar del 10 de marzo del 2006, y se hará exigible la obligación que en ella se dispone, en la fecha indicada.
