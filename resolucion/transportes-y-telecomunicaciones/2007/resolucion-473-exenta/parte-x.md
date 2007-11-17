@@ -1,0 +1,4 @@
+1.- Prohíbese la circulación de todo tipo de vehículo motorizado y no motorizado por la Ruta CH-115 de la provincia de Talca, en el tramo comprendido desde el Km. 102,700 (sector Puente La Mina) al Km. 109,500 (sector Quebrada Los Toros), en horario de las 10:00 a las 18:00 horas de lunes a viernes.
+2.- La presente resolución entrará en vigencia desde la fecha de publicación en el Diario Oficial hasta el día 31 de enero de 2008.
+3.- Carabineros de Chile dispondrá de las indicaciones necesarias que aseguren el cumplimiento de lo dispuesto en la presente resolución, pudiendo adoptar la aplicación de medidas de excepción en el caso que sea necesario. La Dirección de Vialidad deberá instalar y mantener la señalización de tránsito reglamentaria en las vías señaladas.
+4.- Carabineros de Chile, inspectores fiscales e inspectores municipales fiscalizarán el fiel cumplimiento de la presente resolución.
