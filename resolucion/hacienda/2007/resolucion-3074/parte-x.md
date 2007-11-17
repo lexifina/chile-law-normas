@@ -1,0 +1,2 @@
+Desígnase al Abogado don Leonardo Alberto Suazo Torres, RUT 10.334.095-0, Profesional grado 11º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la VIII Región, con asiento en la Tesorería Regional de Concepción, a contar del 1 de noviembre de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la VIII Región.
