@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Vipassana Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de noviembre de 2004, 30 de enero de 2006 y 3 de abril de 2007, todas otorgadas ante el Notario Público de Santiago, don Pablo Roberto Poblete Saavedra, suplente del titular don Iván Torrealba Acevedo.
