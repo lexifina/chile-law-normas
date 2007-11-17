@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo Nº 49, del Ministerio de Minería, sustituyendo en sus artículos 1º y 2° la mención "al Ministerio de Minería" por la de "a la Comisión Nacional de Energía", y en su Artículo 6°, la mención "el Ministerio de Minería" por la de "la Comisión Nacional de Energía".
