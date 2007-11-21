@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 9 de agosto de 2007, la renuncia voluntaria presentada por doña Myriam Pilowsky Korenblit (RUT Nº 5.489.662-K), Profesional, Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana (Santiago).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
