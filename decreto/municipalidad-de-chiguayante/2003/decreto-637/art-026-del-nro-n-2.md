@@ -3,7 +3,8 @@ a) Los usos de suelo del tipo Espacio Público y Área Verde, se entenderán com
 b) Las instalaciones necesarias para el uso de Infraestructura, podrán emplazarse en áreas de utilidad pública, previa autorización del municipio quien velará por la seguridad y resguardo del bien público y sus usuarios.
 c) Las condiciones de subdivisión y edificación establecidas son sin perjuicio de la aplicación del artículo 6.1.8 de la Ordenanza General de Urbanismo y Construcciones.
 e) La prohibición de adosamiento en predios sobre 500m2, cualquiera sea su destino, será aplicable sólo cuando éstos posean un frente predial igual o superior a 15 m.
-AREA URBANA CONSOLIDADA Zona Residencial ZU1-A.
+AREA URBANA CONSOLIDADA
+Zona Residencial ZU1-A.
 Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones, considerándose para los efectos de lo establecido en el Art. 2.1.26 de la Ordenanza General de Urbanismo y Construcciones, un máximo de 50% de la superficie total edificada.
 - Equipamiento: De todas las clases, excepto estaciones de servicio automotor con y sin venta de combustibles líquidos, grandes tiendas, cárceles y centros de detención; centros de orientación o rehabilitación conductual;
@@ -742,8 +743,7 @@ Usos Permitidos:
 - Equipamiento: De las siguientes clases:
 - Comercio: Excepto estaciones o centros de servicio automotor, discotecas, bares, fuentes de soda y playas de estacionamiento. Los mercados y supermercados sólo podrán emplazarse en cuanto no superen una carga de ocupación equivalente a 45 personas (puestos de venta) y de 120 personas (área público) respectivamente.
 - Culto y cultura
-- Seguridad: Excepto cárceles, centros de detención
-y similares.
+- Seguridad: Excepto cárceles, centros de detención y similares.
 - Servicios.
 - Social.
 - Educación: Sólo enseñanza prebásica.
@@ -1022,8 +1022,7 @@ Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones
 - Equipamiento: De toda clase, excepto cárceles y centros de detención; cementerios, crematorios, estaciones de servicio automotor, centros de orientación o rehabilitación conductual, discotecas.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones.
-- Se permiten Terminales de Transporte Urbano en aquellos lotes que enfrentan las calles M.
-Rodríguez y 12 de Octubre, en proyección hasta la línea férrea.
+- Se permiten Terminales de Transporte Urbano en aquellos lotes que enfrentan las calles M. Rodríguez y 12 de Octubre, en proyección hasta la línea férrea.
 Usos Prohibidos:
 - Actividades productivas
 - Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local.
@@ -1132,7 +1131,12 @@ Usos Prohibidos:
 - Residencial
 - Actividades productivas
 - Todos los usos de equipamiento e infraestructura
-exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular las contenidas en la presente Ordenanza Local.
+exceptuados y/o no mencionados como permitidos,
+según corresponda, con las excepciones que puedan
+aplicarse según lo establecido en la Ordenanza
+General de Urbanismo y Construcciones y en
+particular las contenidas en la presente Ordenanza
+Local.
 Condiciones de Subdivisión, Urbanización y Edificación:
 1. Superficie Predial Mínima : 300 m2
 2. Coeficiente Máximo de
@@ -1147,7 +1151,54 @@ Edificación : Libre
 máximo 2,00 m de
 altura.
 Las obras de infraestructura que se emplacen en esta zona deberá considerar el diseño necesario para mantener y resguardar sus características naturales de paisaje, vegetación, hidrológicas y de valor ambiental, como por ejemplo, la morfología del terreno, la presencia de bosques nativos y el normal escurrimiento de las aguas lluvias de los sistemas hídricos.
-En esta zona se deberá, además, cumplir con lo establecido en los capítulos VIII.1 y VIII.4 del Plan Regulador Metropolitano de Concepción, según corresponda.
+En esta zona se deberá, además, cumplir con lo establecido en los capítulos VIII.1 y VIII.4 del Plan Regulador Metropolitano de Concepción, según
+corresponda.
+ZONA ESPECIAL DE EQUIPAMIENTO - ÁREAS VERDES Y ESPACIOS
+PÚBLICOS ZU8-3
+Usos Permitidos:
+- Equipamiento: De las siguientes clases:
+- Servicios: Excepto los artesanales.
+- Comercio: Excepto estaciones o
+centros de servicio automotor,
+discotecas, bares, fuentes de soda y
+playas de estacionamiento.
+Los equipamientos descritos sólo
+podrán emplazarse en predios ubicados
+al Norte del Parque Los Castaños o
+que enfrenten a eje vial Orozimbo
+Barbosa.
+- Infraestructura: Vial, redes de distribución y servicio domiciliario, de aguas lluvia, agua potable y aguas servidas, redes de comunicación, de distribución de energía, gas, gasoductos, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
+Usos Prohibidos:
+- Residencia
+- Actividades Productivas
+- Todos los usos de equipamiento, residencia e
+infraestructura exceptuados y/o no mencionados como
+permitidos, según corresponda, con las excepciones
+que puedan aplicarse, según lo establezca en la
+Ordenanza General de Urbanismo y Construcciones y en
+la presente Ordenanza Local, en especial, la indicada
+en su artículo 12.
+- Moteles y conjuntos de vivienda social y progresiva,
+según artículos 2.1.25 y 6.1.2, de la Ordenanza
+General de Urbanismo y Construcciones.
+Condiciones de Subdivisión, Urbanización y Edificación:
+1. Superficie Predial Mínima : 200 m2
+2. Coeficiente Máximo de Ocupación de Suelo : 0,6
+4. Coeficiente Máximo de Constructibilidad : 3,0
+5. Sistema de Agrupamiento : Aislado, sin adosamiento
+para predios sobre 500
+m2.
+Distanciamiento mínimo
+hacia deslinde de 8,00
+metros.
+6. Altura Máxima de
+Edificación : 21,00 metros, equivalente
+a 6 pisos más mansarda.
+7. Antejardín Mínimo : 2,00 metros
+4,00 m. frente a vialidad
+estructurante.
+8. Cierros : 80% transparentes, máximo
+2,00 m. de altura.
 ZONA ESPECIAL DE INDUSTRIA CONSOLIDADA ZI.
 Esta zona corresponde a los polígonos industriales existentes graficados en el plano PRCH-2.
 Usos Permitidos:
@@ -1193,7 +1244,11 @@ Edificación : 2 pisos más mansarda
 7. Antejardín Mínimo : No se consulta
 Para la zona ZR1 ubicada entre el valle de Lonco y el límite comunal con Concepción, las construcciones se permitirán en terrenos cuya pendiente natural no supere el 45% de pendiente y las condiciones de subdivisión, urbanización y edificación serán las siguientes:
 VER DIARIO OFICIAL DE 28.07.2006, PÁGINA 26.
-A Subdivisión predial mínima en m2 B Coeficiente máximo de ocupación de suelo C Coeficiente máximo de constructibilidad D Sistema de agrupamiento 1 No se permiten construcciones
+A Subdivisión predial mínima en m2
+B Coeficiente máximo de ocupación de suelo
+C Coeficiente máximo de constructibilidad
+D Sistema de agrupamiento
+1 No se permiten construcciones
 Densidad Bruta Máxima : la resultante de aplicar el
 cuadro.
 Altura Máxima de
