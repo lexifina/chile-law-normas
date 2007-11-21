@@ -1,0 +1,3 @@
+1º.- Nómbrase a contar del 9 de agosto de 2007, a don Gustavo Manuel Santa-Ana Godoy (RUT Nº 4.550.834-K) profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana (Santiago).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto supremo a la partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación (Serplac Región Metropolitana).
