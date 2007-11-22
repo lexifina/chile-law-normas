@@ -1,0 +1,1 @@
+Apruébase la modificación del Contrato de Concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses de 13 de noviembre de 2007, suscrito entre el Ministerio de Transportes y Telecomunicaciones y la empresa concesionaria de la Unidad de Negocio Troncal Nº 4, Express de Santiago Uno S.A.
