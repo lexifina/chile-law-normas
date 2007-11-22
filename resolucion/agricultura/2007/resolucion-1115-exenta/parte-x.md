@@ -1,0 +1,2 @@
+1. Declárese libre de la Mosca del Mediterráneo, Ceratitis capitata Wied, el área reglamentada del área rural de la comuna de Copiapó, Región de Atacama, establecida por la resolución exenta Nº 629 de 2007 y suspéndase la disposición de medidas fitosanitarias establecida por la resolución exenta Nº 597 de 2007, para la erradicación del brote de Mosca del Mediterráneo en el área rural de la comuna de Copiapó.
+2. Deróganse las resoluciones exentas Nº 597 y Nº 629 de 2007, a contar de la fecha de la presente resolución.
