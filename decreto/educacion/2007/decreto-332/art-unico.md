@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por el período legal de tres años, a la señora Marta Cruz Coke Madrid, como experta en Conservación y Restauración de Monumentos, en el Consejo de Monumentos Nacionales.
