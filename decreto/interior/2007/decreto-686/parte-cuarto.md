@@ -1,0 +1,1 @@
+Artículo cuarto: A cargo de la entrega en territorio peruano viajan el señor Francisco José Bartolucci Schiappacasse, Rut 10.012.040-12, funcionario del Ministerio de Relaciones Exteriores, y el señor Ricardo Arturo Herrera Tapia, Rut 7.698.968-0, funcionario de ONEMI, cuyos viáticos serán de cargo de las respectivas instituciones.
