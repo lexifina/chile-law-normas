@@ -1,0 +1,7 @@
+LLAMA A POSTULACIÓN EXTRAORDINARIA 2007 DEL SISTEMA DE SUBSIDIO HABITACIONAL RURAL, EN LAS REGIONES DEL BÍO BÍO Y DE LA ARAUCANÍA. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN AL SUBSIDIO DIRECTO Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 20 de noviembre de 2007.- Hoy se resolvió lo que sigue:
+Núm. 6.263 exenta.- Visto:
+a) El D.S. Nº 145 (V. y U.), de 2007, que regula el Sistema de Subsidio Habitacional Rural; la resolución exenta Nº4.790 de fecha 14 de diciembre de 2006 y sus modificaciones, y la resolución exenta Nº 460, de 24 de enero de 2007, y sus modificaciones, en especial la dispuesta por resolución exenta Nº2.579, de fecha 15 de mayo de 2007, todas de Vivienda y Urbanismo;
+b) Las resoluciones exentas Nºs915 y 916 de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de la Araucanía, ambas de fecha 30 de noviembre de 2006, que aprueban los convenios de colaboración suscritos entre esa Secretaría Ministerial, el Serviu Región de la Araucanía y la Secretaría Ministerial de Bienes Nacionales de esa Región, y la Corporación Nacional de Desarrollo Indígena (Conadi), respectivamente;
+c) Lo solicitado por el Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío mediante oficio Nº2.339 de fecha 24 de octubre de 2007, y por el Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de la Araucanía mediante oficios Nº649 de fecha 19 de junio de 2007, Nº878 de fecha 14 de agosto de 2007, y Nº1.155 de fecha 26 de octubre de 2007, dicto la siguiente,
+Resolución:
