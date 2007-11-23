@@ -1,0 +1,8 @@
+SEÑALA COMO AFECTADA POR LA CATÁSTROFE A LA REGIÓN DE ANTOFAGASTA
+Santiago, 14 de noviembre de 2007.- Hoy se decretó lo que sigue:
+Núm. 1.174.- Visto: Lo dispuesto en el artículo 32º Nº 6 de la Constitución Política de la República de Chile; en el decreto supremo Nº 104, de 29 de enero de 1977, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282, sobre Disposiciones Permanentes para casos de Sismo o Catástrofe y sus modificaciones; en la ley Nº 20.141, Ley de Presupuestos para el Sector Público para el año 2007, y
+Considerando:
+1. Que como es de conocimiento público, la zona norte del país se vio efectada el día de hoy por un sismo con características de terremoto;
+2. Que dicho fenómeno alcanzó una intensidad de 7.8 grados en la escala de Richter en las comunas y localidades de la Región de Antofagasta, provocando la muerte de personas, lesionando a más de un centenar y ocasionando derrumbes y daños de consideración en un gran porcentaje de las edificaciones y viviendas de las comunas de Tocopilla, María Elena, Calama, localidad de Quillagua y poblados interiores de dicha Región, dejando un importante número de damnificados;
+3. Que los daños producidos por el movimiento sísmico y sus réplicas son de una magnitud tal que afectan el normal desarrollo de las actividades en la zona, y en algunos casos ponen en riesgo la integridad física de sus habitantes, lo que obliga a adoptar medidas de carácter extraordinario destinadas a enfrentar la situación de emergencia y adoptar las soluciones que se requieran para la reconstrucción de dicha zona y la protección de los ciudadanos,
+Decreto:
