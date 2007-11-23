@@ -30,7 +30,8 @@ celular, por digestión
 enzimática.
 3. No se considerará en esta resolución plántulas u otros órganos colocados en agar u otro substrato, ni cualquier otro material que no presente signos evidentes de haber sido desarrollado in vitro.
 4. La internación al país de material vegetal producido mediante la técnica de cultivo de tejido in vitro deberá cumplir con los siguientes requisitos:
-4.1 El material vegetal debe estar amparado por un Certificado Fitosanitario Oficial otorgado por la autoridad fitosanitaria competente del país de origen, en que se consigne como Declaración Adicional, que el material a internar ha sido producido mediante la técnica de cultivo de tejido in vitro. 4.2 Debe venir en envases transparentes, cerrados, en condiciones asépticas y que contengan un Nº 1 medio de cultivo estéril. Los envases deben contar con la hermeticidad requerida para asegurar las condiciones fitosanitarias.
+4.1 El material vegetal debe estar amparado por un Certificado Fitosanitario Oficial otorgado por la autoridad fitosanitaria competente del país de origen, en que se consigne como Declaración Adicional, que el material a internar ha sido producido mediante la técnica de cultivo de tejido in vitro.
+4.2 Debe venir en envases transparentes, cerrados, en condiciones asépticas y que contengan un medio de cultivo estéril. Los envases deben contar con la hermeticidad requerida para asegurar las condiciones fitosanitarias.
 Se aceptará el ingreso de material in vitro sin medio de cultivo cuando el material a importar se hubiere producido en medio líquido, mediante las técnicas de Inmersión Temporal o biorreactores, entre otras, situación que deberá ser consignado en el Certificado Fitosanitario. En esta condición el envío también deberá venir en envases herméticos y asépticos.
 4.3. En el Certificado Fitosanitario deberá consignarse además, como Declaración Adicional, que los materiales proceden de plantas madres que han sido analizadas mediante técnicas analíticas adecuadas y encontradas libres de las plagas que se detallan a continuación para cada especie, indicando la técnica utilizada para el diagnóstico de cada organismo:
 FRUTALES:
@@ -462,13 +463,8 @@ corresponder a un profesional del agro o del
 semestres de duración; fono; fax y correo
 electrónico.
 11. El envío deberá ser remitido al Depósito Particular debidamente sellado y bajo responsabilidad del importador, debiendo ser abierto solamente en presencia de un inspector del Servicio.
-12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del
-envío al país.
-13. Al momento de la recepción en el depósito
-particular, los profesionales de la Oficina
-del Servicio procederán a captar muestras por
-especie y variedad/clon, para ser analizadas
-en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
+12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del envío al país.
+13. Al momento de la recepción en el depósito particular, los profesionales de la Oficina del Servicio procederán a captar muestras por especie y variedad/clon, para ser analizadas en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
 14. De no ser posible el muestreo al momento de la recepción del envío en el Depósito Particular, por razones de índole operativo, la captación de la muestra podrá aplazarse hasta que se logre las condiciones adecuadas.
 Del mismo modo y a solicitud del importador, podrá aplazarse el muestreo cuando la cantidad de material ingresado sea inferior a 100 plántulas por variedad/clon. En este caso se procederá de la siguiente forma, de acuerdo al tipo de Depósito en que se mantenga el envío:
 14.1 Si se trata de un laboratorio, el muestreo
@@ -514,7 +510,6 @@ importador.
 Si el material corresponde a especies del género Prunus afectas al control obligatorio de Plum Pox Virus (PPV), deberá previo a su liberación, comunicar si el material ingresará a un Plantel de Plantas Madres libres de PPV, dando cumplimiento a la normativa vigente para esta plaga.
 23. Los envíos que provengan de Centros Reconocidos oficialmente por el Servicio, según lo establecido en la Res. Nº 2.863 de 2001, no cumplirán con régimen de Depósito Particular.
 24. A solicitud del importador se podrá conducir el Depósito Particular en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas del Servicio. En este caso, el sistema de certificación deberá atenerse a todas las normas dispuestas en esta resolución, teniendo prioridad las medidas de bioseguridad y los controles requeridos en el proceso de importación. Esta conducción conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
-25. Las plantas o partes de plantas cultivadas in
-vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
+25. Las plantas o partes de plantas cultivadas in vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
 26. Derógase la resolución del Servicio Nº 1.717 de 5 de junio de 1998 y toda otra norma que trate sobre la materia contenida en la presente resolución.
 27. La presente resolución entrará en vigencia 60 días después de su publicación en el Diario Oficial.
