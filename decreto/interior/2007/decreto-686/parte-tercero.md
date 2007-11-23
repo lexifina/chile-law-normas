@@ -1,0 +1,1 @@
+Artículo tercero: La ayuda especificada en el artículo primero se despachará el día martes 26 de junio del año en curso, a la ciudad de Lima, República de Perú, en avión Hércules C-130 de la Fuerza Aérea de Chile. Los costos de operación aérea deben ser asumidos de manera compartida por los Ministerios del Interior, Defensa y Relaciones Exteriores.
