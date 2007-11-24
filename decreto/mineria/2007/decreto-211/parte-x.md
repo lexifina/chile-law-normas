@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 25 de octubre de 2007, la renuncia voluntaria presentada por don Álvaro Gómez Vega, RUT Nº 7.169.436-4, funcionario grado 5º de la E.U.S., al cargo de Secretario Regional Ministerial de Minería de la Región de Tarapacá, de la Secretaría y Administración General del Ministerio de Minería, en el que fue nombrado mediante decreto supremo Nº 67, de fecha 7 de abril de 2006.
+2º Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
