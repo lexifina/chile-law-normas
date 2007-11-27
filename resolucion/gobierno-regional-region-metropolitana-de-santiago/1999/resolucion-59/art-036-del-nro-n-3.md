@@ -62,5 +62,10 @@ E-e4 E: e especial aislada 4
 E-e5 E: e especial aislada 5
 E-e6 E: e especial aislada 6
 E-e7 E: e especial aislada 7
+E-Ae5 E: edificación aislada e: especial 5
+media
+alta
+E-Ae6 E: edificación aislada e: especial
+alta 6
 Zonas de Usos del Suelo
 VER DIARIO OFICIAL DE 30.12.1999.
