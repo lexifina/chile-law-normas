@@ -10,7 +10,7 @@ Nacionales 30.540
 Araucanía Subsidio directo Convenio
 Conadi "Plan de Desarrollo
 Indígena" 230.440
-3º.- De acuerdo a lo dispuesto en el artículo 14 del D.S. Nº145 (V. y U.), de 2007, el "período de postulación", para el llamado dispuesto en el número 1º de esta resolución, se extenderá desde el 21 de diciembre del año 2007 al 30 de agosto del año 2008, ambas fechas incluidas, período durante el cual se podrán ingresar los antecedentes requeridos al Banco de Proyectos.
+3º.- De acuerdo a lo dispuesto en el artículo 14 del D.S. Nº145 (V. y U.), de 2007, el "período de postulación", para el llamado dispuesto en el número 1º de esta resolución, se extenderá desde el 28 de diciembre del año 2007 al 30 de agosto del año 2008, ambas fechas incluidas, período durante el cual se podrán ingresar los antecedentes requeridos al Banco de Proyectos.
 Se efectuarán procesos de selección en forma mensual con los proyectos previamente calificados con anterioridad al inicio de cada proceso, cada uno de los cuales se realizará el último día hábil de cada mes, a partir del mes de diciembre del año 2007, hasta agotar la totalidad de los recursos dispuestos en el número 2º de esta resolución.
 La selección de los postulantes y proyectos se hará en base al orden de prelación de éstos, de acuerdo al respectivo proceso de selección en que participen.
 4º.- La certificación que acredite el ahorro de cada postulante debe contener la información referida al último día del mes anterior al del ingreso de los antecedentes al Banco.
