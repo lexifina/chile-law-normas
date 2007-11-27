@@ -1,13 +1,16 @@
 Artículo 35.- Los estacionamientos se regirán por lo dispuesto en la Ordenanza General de Urbanismo y Construcciones, y por las normas y estándares establecidos en el Plan Regulador Metropolitano de Santiago. Cuando de la aplicación de la norma o estándar resulten cifras fraccionarias, éstas se aproximarán al entero superior.
-Las dimensiones libres mínimas de un estacionamiento para un vehículo serán: 2,50 mts. de ancho, 5,00 mts. de largo y 2,40 de altura bajo viga. Deberán cumplir además, con las siguientes condiciones que se establecen en este artículo:
+Las dimensiones libres mínimas de un estacionamiento para un vehículo serán: 2,50 mts. de ancho, 5,00 mts. de largo y 2,40 de altura bajo viga.
+Deberán cumplir además, con las siguientes condiciones que se establecen en este artículo:
 a. Las viviendas deberán disponer de una cantidad mínima de estacionamientos, conforme a la siguiente tabla:
 - Uno por vivienda de menos de 70 m² útiles.
 - Dos por vivienda de 70 hasta menos de 110 m² útiles.
-- Dos y medio por vivienda de 110 hasta menos de 140 m² útiles.
+- Dos y medio por vivienda de 110 hasta menos de 140 m²
+útiles.
 - Tres por vivienda de 140 hasta menos de 180 m² útiles.
 - Tres y medio por vivienda de 180 m² útiles o mayores.
 b. Los destinos de comercio, servicios públicos o edificios de uso público en general, cualquiera sea su superficie, deberá disponer de un estacionamiento por cada 30 m² útiles, con un mínimo de tres estacionamientos. Aquellos que se desarrollen en edificaciones de más de 200 m² útiles, deberán disponer de un 15% más de estacionamientos; en estos casos se podrá utilizar hasta el 20% del área de antejardín.
-Los supermercados, mercados, grandes tiendas, centros comerciales de todo tamaño, y agrupaciones comerciales de más de 500 m² útiles edificados, deberán contemplar un estacionamiento por cada 25 m² útiles. Adicionalmente deberán disponer de estacionamientos para buses, camiones o similares, según los siguientes tramos de superficie útil construida:
+Los supermercados, mercados, grandes tiendas, centros comerciales de todo tamaño, y agrupaciones comerciales de más de 500 m² útiles edificados, deberán contemplar un estacionamiento por cada 25 m² útiles.
+Adicionalmente deberán disponer de estacionamientos para buses, camiones o similares, según los siguientes tramos de superficie útil construida:
 Hasta 1000 m² 1 estacionamiento de 30 m²
 1000 a 3000 m² 2 estacionamientos de 30 m² c/u
 3000 a 6000 m² 3 estacionamientos de 30 m² c/u
@@ -36,7 +39,8 @@ En aquellos proyectos que consideren accesos y salidas independientes con un sen
 En los estacionamientos ubicados en piso zócalo o en superficie, cuyo ángulo en relación al pasillo sea inferior a 90°, el ancho mínimo de pasillo será: para 45°, 4 mts; para 30°, 3.30 mts; y para 0°, 3,00 mts. En todos estos casos se deberán considerar accesos y salidas independientes, salvo que se disponga de áreas de retorno.
 Para cambio de destino de vivienda existente, que habiliten estacionamientos en superficie, se autoriza un ancho de 3,0 m para los accesos y pasillos de circulación.
 g. En los edificios de destino residencial, acogidos a la Ley de Copropiedad Inmobiliaria, se exigirá un 20% adicional de estacionamientos para visitas, sobre el total de estacionamientos exigibles.
-En los edificios de instituciones de salud, previsión o consultas médicas, bancos y otros locales con afluencia de público, se exigirá un 30% adicional de estacionamientos, calculados sobre el total de estacionamientos exigibles.
+En los edificios de instituciones de salud, previsión o consultas médicas, bancos y otros locales con afluencia de público, se exigirá un 30% adicional de estacionamientos, calculados sobre el total de
+estacionamientos exigibles.
 Los estacionamientos adicionales que se generen de la aplicación del presente artículo, no podrán venderse ni asignarse y deberán mantenerse disponibles para el uso público. Estos estacionamientos adicionales deberán tener fácil acceso desde la vía pública, y podrán ubicarse ocupando hasta el 20% de la superficie de antejardín.
 h. Los accesos y salidas de los estacionamientos deberán consultar un tramo horizontal dentro del predio, de un largo no inferior a 5 metros y no podrán modificar las características peatonales de la acera, interrumpir su continuidad, disminuir su ancho, bajar su nivel o colocar pavimentos distintos de los aprobados por la Dirección de Obras Municipales. Igualmente, no podrán eliminarse lo árboles existentes en la acera, sin la autorización del Departamento de Parques y Jardines de esta Municipalidad, los cuales deberán ser replantados o bien repuestos, en el lugar que el Depto. de Parques y Jardines determine.
 i. En los casos de recintos al aire libre o construidos que consulten dos o más usos de suelo, se sumarán las exigencias mínimas de estacionamientos para cada uno de los usos.
@@ -51,4 +55,4 @@ m. La distancia mínima entre una intersección jerarquizada y el acceso más ce
 2) En vías de la Red Vial Comunal: 15 mts. para un acceso aguas arriba de la intersección y 10 mts. para un acceso aguas abajo de la intersección.
 3) Para las intersecciones jerarquizadas de la Red Vial Comunal, y además semaforizadas, de dos vías, las distancias mínimas anteriormente señaladas, se incrementan en 5 mts. aguas arriba de la intersección, y en 2 mts. aguas abajo de la intersección.
 Para los efectos de la aplicación de estas disposiciones, las distancias se medirán entre la intersección en proyección de ambas líneas de solera y el punto más próximo del acceso correspondiente.
-n. Sin perjuicio de lo establecido por la Ordenanza General de Urbanismo y Construcciones, cuando en un predio se contemple el emplazamiento de un número de estacionamientos superior a 50 unidades, deberá acompañarse a la solicitud de permiso un estudio de factibilidad vial y transporte que sirven al proyecto, considerando las materias definidas en la Ordenanza del Plan Regulador Metropolitano de Santiago.
+n. Los proyectos deberán contar con la aprobación de un Estudio de Impacto sobre el Sistema de Transporte Urbano (EISTU), si corresponde, en conformidad con lo dispuesto por la Ley General de Urbanismo y Construcciones. Al efecto, se deberá utilizar la metodología aprobada por resolución exenta Nº 2.379, del Ministerio de Vivienda y Urbanismo, de fecha 10 de julio de 2003, publicada en el Diario Oficial del 8 de septiembre de 2003, previo a la obtención del permiso de obras y al inicio de la construcción.
