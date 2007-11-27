@@ -1,0 +1,19 @@
+ADJUDICA CONTRATO DE CONCESIÓN PARA LA EJECUCIÓN, CONSERVACIÓN Y EXPLOTACIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "AEROPUERTO DIEGO ARACENA DE IQUIQUE, I REGIÓN"
+Núm. 710.- Santiago, 8 de octubre de 2007.- Vistos:
+- El artículo 87 del DFL MOP Nº 850, de 1997, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos;
+- El D.S. MOP N° 900, de 1996, que fija el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas; - El D.S. MOP N° 956, de 1997, Reglamento de la Ley de Concesiones de Obras Públicas;
+- El Oficio Gab. Pres. Nº 399, de fecha 29 de Marzo de 2007, de su Excelencia la Presidenta de la República, que aprueba la obra pública fiscal denominada "Aeropuerto Diego Aracena de Iquique, I Región", por el sistema de Concesiones.
+- El Oficio Ord. D.P. Nº 04/A/5/1255/1719, de fecha 05 de Abril de 2007, del señor Director General de Aeronáutica Civil, que aprueba las Bases de Licitación para la ejecución de la obra pública fiscal denominada "Aeropuerto Diego Aracena de Iquique, I Región".
+- El Oficio Ord. Nº 316, de fecha 12 de Abril de 2007, del señor Ministro de Hacienda, que aprueba las Bases de Licitación y el Prospecto de Inversión de la obra pública fiscal denominada "Aeropuerto Diego Aracena de Iquique, I Región", a ejecutar por el sistema de concesiones.
+- El Convenio de Mandato suscrito por el señor Director General de Aeronáutica Civil y el señor Ministro de Obras Públicas, con fecha 15 de Noviembre de 2006. - La publicación del Llamado a Precalificación para el Registro Especial Internacional para el "Programa de Relicitaciones de Concesiones de Infraestructura Aeroportuaria", del cual forma parte el proyecto "Aeropuerto Diego Aracena de Iquique, I Región", efectuada en el Diario El Mercurio, con fecha 07 de Enero de 2007.
+- La publicación del Llamado a Precalificación para el Registro Especial Internacional para el "Programa de Relicitaciones de Concesiones de Infraestructura Aeroportuaria", del cual forma parte el proyecto "Aeropuerto Diego Aracena de Iquique, I Región", efectuada en el Diario Oficial, con fecha 09 de Enero de 2007.
+- La publicación del Llamado a Licitación Pública Internacional del proyecto de Concesión "Aeropuerto Diego Aracena de Iquique, I Región", efectuada en el Diario El Mercurio, con fecha 15 de Abril de 2007. - La Resolución DGOP N° 72, de fecha 20 de Abril de 2007, que aprueba las Bases de Licitación de la obra pública fiscal denominada "Aeropuerto Diego Aracena de Iquique, I Región";
+- Las Resoluciones DGOP N° 149, de fecha 13 de Julio de 2007; N° 154, de fecha 26 de Julio de 2007; N° 178, de fecha 10 de Agosto de 2007 y N° 184, de fecha 17 de Agosto de 2007; que aprueban las Circulares Aclaratorias Nos. 1, 2, 3 y 4 respectivamente de las referidas Bases de Licitación;
+- El Acta de Recepción de ofertas y Apertura de Ofertas Técnicas de la Licitación de fecha 10 de Septiembre de 2007;
+- El Oficio DGOP Nº 867 de fecha 20 de Septiembre de 2007, mediante el cual el Director General de Obras Públicas solicitó a los Licitantes y Grupos Licitantes, las aclaraciones y rectificaciones que se indicaron, y la carta de respuesta del Grupo Licitante Adjudicatario TIC -007-07 ingresada en la Oficina de Partes de la DGOP, con fecha 24 de Septiembre de 2007;
+- El Acta de Evaluación de las Ofertas Técnicas de fecha 25 de Septiembre de 2007;
+- El Acta de Apertura de las Ofertas Económicas de fecha 26 de Septiembre de 2007;
+- El Acta de Calificación de las Ofertas Económicas de fecha 01 de Octubre de 2007;
+- El informe de la Dirección General de Aeronáutica Civil de fecha 02 de Octubre de 2007, contenido en el Ord. Nº04/A/5/4025/4914.
+- El Acta de Adjudicación del Director General de Obras Públicas de fecha 04 de Octubre de 2007,
+Decreto:
