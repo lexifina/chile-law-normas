@@ -127,6 +127,7 @@ Son áreas verdes de uso público de carácter metropolitano según se establece
 En el territorio comunal se consideran los siguientes:
 - Parque Metropolitano San Cristóbal
 - Parque del Río Mapocho
+- Quebrada el Abuelo
 Las instalaciones y edificaciones que se emplacen en el Parque Metropolitano San Cristóbal, o en el Parque del Río Mapocho dentro del sector que se extiende desde el puente Centenario hacia el Sur- poniente, deberán atenerse en su uso, ocupación y condiciones técnico-urbanísticas solamente a lo dispuesto en el Art. 2.1.30 de la Ordenanza General de Urbanismo y Construcciones y en los Artículos 5.2.1 y 5.2.2 de la Ordenanza del Plan Regulador Metropolitano de Santiago. Los restantes sectores del Parque del Río Mapocho, hacia el oriente del Puente Centenario, además de estar sujetos a las disposiciones señaladas anteriormente, estarán afectos a las siguientes normas complementarias:
 Antejardín Separación a Adosamiento Rasante Altura
 medianero máxima
@@ -219,7 +220,7 @@ El Area E-e6 comprende el entorno de calle El Mañío, la cual constituye un esp
 En proyectos sin densificación:
 En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5.
 En proyectos de densificación:
-En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5, salvo en los siguientes aspectos:
+En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicaránL las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5, salvo en los siguientes aspectos:
 a) Será exigible un antejardín de 3 m por El Mañío y de 5 m por Av. Vitacura, para cuerpos de edificación de hasta dos pisos y 7 m de altura máxima, los que podrán ocupar hasta un 0,40 de la superficie del terreno, con un 0,30 mínimo de área libre, y podrán adosarse a los medianeros entre propiedades que enfrentan El Mañío en las condiciones establecidas en la OGUC. Sobre dichos dos pisos, la edificación deberá distanciarse en un mínimo de 7 m de la Línea Oficial y atenerse a la separación a medianeros, al coeficiente de ocupación de suelo y a las demás normas de las Areas E-Aa1 o E-Am5, según corresponda.
 b) Los accesos vehiculares de los terrenos esquina no deberán hacerse por la calle El Mañío.
 r.- Area E -e 7, Edificación Especial Nº 7, Sector Av. Luis Carrera.
@@ -257,11 +258,7 @@ En primer piso no se autoriza la construcción de departamentos de uso residenci
 Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en las Normas Generales de Edificación de la Ordenanza Local en todos sus artículos.
 Todas las edificaciones del Area de Edificación Aislada especial Nº 3, E-Ae3, deberán atenerse a lo indicado en el artículo 8.4.1.3 de la Ordenanza del PRMS, respecto a las limitaciones establecidas para las áreas de Resguardo de Aeropuertos, Aeródromos y Radio Ayudas.
 t.- Area E-Ae 4: Edificación Aislada especial Nº 4, Loteos Santa Teresa y El Portezuelo
-1.- Esta Area comprende los terrenos delimitados
-por el polígono A-B-C-D-E-FG-H-I-J-K-L-M-N-Ñ-
-O-P-Q-R-S-T-U-V-W-X-Y-Z-A1-B1-C1-A, graficado
-en el Plano MR-13-02 y detallado en el Plano
-MR-13-07.
+1.- Esta Area comprende los terrenos delimitados por el polígono A-B-C-D-E-FG-H-I-J-K-L-M-N-Ñ- O-P-Q-R-S-T-U-V-W-X-Y-Z-A1-B1-C1-A, graficado en el Plano MR-13-02 y detallado en el Plano MR-13-07.
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
 Notas:
 . Esta norma puede usarse solo para edificios de uso residencial.
@@ -303,8 +300,7 @@ Notas:
 3.3.2 Para los usos de Equipamiento permitidos (incluido o no la clase Servicios), se deberá utilizar la siguiente tabla:
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 33.
 Notas:
-(1) En este sector se establecen algunos
-distanciamientos a medianeros especiales, según plano MR-13-08.
+(1) En este sector se establecen algunos distanciamientos a medianeros especiales, según plano MR-13-08.
 . Para la aprobación de proyectos destinados al Uso de Suelo de Equipamiento (excepto Servicios) en cualquiera de los dos Subsectores o parte de ellos, será condición previa que se construya o garantice una solución vial segregada de acceso al Sector 3, desde y hacia la Costanera Norte Av. Santa María.
 . Se deberá proponer una solución vial técnica y económicamente factible para materializar un acceso directo desde la lateral oriente-poniente a Costanera Norte en el sector.
 Se establecen distanciamientos a medianeros especiales especificados en el plano MR-13-08, con destino exclusivamente vial o de Area verde, que separe el sector 3 de los Sectores 1 y 2, y que separe los subsectores 1 y 2 entre sí. Esta superficie será destinada a uso público (5.400 m2 para el Subsector 1 y 8.800 m2 para el Subsector 2), y no podrá ser disminuida, debiendo destinarse todo remanente a Area Verde. Los subsectores 1 y 2 podrán realizar, en estos espacios reservados, la parte de vialidad que los circunda independientes entre sí, pero si lo hacen ambos a la vez, puede no materializarse los distanciamientos especiales determinados en el mismo plano entre los subsectores 1 y 2.
@@ -320,3 +316,24 @@ Sólo podrá destinarse a Equipamiento el primer nivel de subterráneo con un l�
 . Los edificios de 4 o más pisos, que formen parte de un conjunto arquitectónico, deberán constituirse como cuerpos independientes, evitando de esta manera situar la torre sobre la placa.
 . Se permite ocupar sólo un 5% del nivel natural de terreno para estacionamiento.
 . La carga y descarga de productos deberá desarrollarse en un recinto interior cerrado y techado.
+u.- Área E-Ae5, Edificación Aislada Especial Nº 5, Sector Costanera Sur Tramo Oriente:
+Esta área comprende los terrenos situados dentro de la manzana comprendida entre San Damián, Av. Las Condes, San Francisco de Asís y Av. Costanera Sur, señalados como área E-Ae5 en el Plano MR-19-01.
+Dentro de esta área, los proyectos que no sean de densificación se regirán por las normas del área E- Am5 (Edificación Aislada media Nº5). En lo que respecta a proyectos de densificación, se aplicará el siguiente cuadro:
+Área E-Ae5: Edificación Aislada especial Nº 5
+VER DIARIO OFICIAL 27.11.2007 PÁGINA 5
+Notas:
+a) En caso de proyectos que contemplen una vía abierta al uso público, de al menos 20 m de ancho, que conecte Av. Las Condes con Av. Costanera Sur, la altura podrá aumentarse hasta 12 pisos y 42 m.
+Esta cesión puede ser compartida por 2 o más propietarios.
+b) Al menos el 50% del perímetro de fachadas de las edificaciones en altura de 4 o más pisos deberá llegar al terreno natural.
+c) El propietario deberá remodelar el área frente a la propiedad comprendida entre la solera y la línea de edificación, de acuerdo al respectivo Plano de Tratamiento del Espacio Público aprobado por el Asesor Urbanista.
+d) El propietario deberá soterrar los cables aéreos existentes en el frente del predio.
+e) Los 3 primeros pisos destinados a comercio podrán tener 6 m. de altura cada uno.
+v.- Área E-Ae6, Edificación Aislada Especial Nº 6, Sector Costanera Sur tramo Oriente:
+Esta área comprende los terrenos situados dentro de la manzana comprendida entre San Damián, Av. Las Condes, San Francisco de Asís y Av. Costanera Sur, señalados como área E-Ae6 en el Plano MR-19-01. Dentro de esta área, los proyectos en la subdivisión predial existente que no sean de densificación se regirán por las normas del área E- Am5 (Edificación Aislada media Nº 5). En lo que respecta a proyectos de densificación, se aplicará el siguiente cuadro:
+Área E-Ae6: Edificación Aislada especial Nº 6
+VER DIARIO OFICIAL 27.11.2007 PÁGINA 5
+Notas:
+a) Los edificios en altura de 4 o más pisos deberán ubicarse centrados en el eje señalado en el Plano MR-19-01.
+b) Al menos el 50% del perímetro de las fachadas de dichos edificios en altura deberá llegar al terreno natural.
+c) El propietario deberá remodelar el área frente a la propiedad comprendida entre la solera y la línea de edificación, de acuerdo al respectivo Plano de Tratamiento del Espacio Público aprobado por el Asesor Urbanista.
+d) El propietario deberá soterrar los cables aéreos existentes en el frente del predio.
