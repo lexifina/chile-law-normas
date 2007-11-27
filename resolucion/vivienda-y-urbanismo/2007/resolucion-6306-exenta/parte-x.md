@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 6.263 (V. y U.), de 2007, que llama a postulación extraordinaria 2007 del Sistema de Subsidio Habitacional Rural, en las Regiones del Bío Bío y de la Araucanía, en el sentido de reemplazar en el resuelvo 3º, la locución "desde el 21 de diciembre del año 2007" por la expresión "desde el 28 de diciembre de 2007".
