@@ -1,0 +1,1 @@
+Artículo 11º: El Alcalde decretará la demolición de todas las instalaciones a que se refiere el artículo anterior, que se construyan en el área urbana de la comuna de La Reina, previo informe de la Dirección de Obras Municipales, de acuerdo a lo establecido en la Ley General de Urbanismo y Construcciones.
