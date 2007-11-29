@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese, regístrese en el Ministerio de Bienes Nacionales y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Goñi Carrasco, Ministro de Defensa Nacional.- Alejandro Ferreiro Yazigi, Ministro de Economía, Fomento y Reconstrucción.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.
+Lo que se transcribe para su conocimiento.- Carolina Echeverría Moya, Subsecretaria de Marina.
