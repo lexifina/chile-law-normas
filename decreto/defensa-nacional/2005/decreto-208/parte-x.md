@@ -879,9 +879,8 @@ COORDENADAS VIGENTES (WGS-84)
 Punto Latitud S. Longitud W.
 1 41° 58' 18,4" 72° 48' 33,9"
 2 41° 55' 44,8" 72° 51' 11,7"
-26 .- AREA: CANAL CHACAO. (NOTA: SHOA 12210/7/17 de 28 oct 2003, incluye correcciones de ajuste e coordenadas a las siguientes áreas.)
-Carta S.H.O.A. antigua N° 7210, escala 1:50.000, 5ª ed. Julio 1993, Datum SAD-69.
-Carta S.H.O.A. vigente N° 7210, escala 1:50.000, 6ª ed. Diciembre 2002, Datum WGS-84.
+26 .- ÁREA CANAL CHACAO.
+Carta S.H.O.A. vigente Nº 7210, escala 1:50.000, 6ª ed. Diciembre 2002, Datum WGS-84.
 Sector: Península Lacui.
 COORDENADAS VIGENTES (WGS-84)
 Punto Latitud S. Longitud W.
@@ -982,8 +981,7 @@ NOTA: VER D.O. 17.09.2005, PAGINA 10
 28.- AREA: BAHIA LINAO.
 Carta S.H.O.A. antigua N° 710, escala 1:20.000, 4ª ed. 5 Agosto 1952, Datum Local.
 Carta S.H.O.A. vigente N° 7362, escala 1:20.000, 4ª ed. 5 Agosto 1952 c/c 1990, Datum Local.
-Las coordenadas geográficas antiguas están referidas al oficio D. SHOA Ord. N° 13.000/102 SSP. 03-JUL-01.
-Sector: Bahía Linao.
+Las coordenadas geográficas antiguas están referidas al oficio D. SHOA Ord. N° 13.000/102 SSP. 03-JUL-01. Sector: Bahía Linao.
 D.S. Nº 079 DICE DEBE DECIR
 DATUM LOCAL DATUM LOCAL
 NOTA: VER D.O. 17.09.2005, PAGINA 11
