@@ -1,0 +1,3 @@
+NOMBRA A DOÑA JEANNETTE CURAQUEO QUEUPIL SECRETARIA REGIONAL MINISTERIAL DE ECONOMÍA DE LA IX REGIÓN
+Núm. 243.- Santiago, 10 de agosto de 2007.- Visto: Ley Nº 20.141; Arts. Nºs 3º, 7º y 14º DFL Nº 29/2004, del Ministerio de Hacienda, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, Estatuto Administrativo; Art. Nº 19º de la Ley Nº 19.185; DFL Nº 1/18.834 de 1990 del Ministerio de Economía, Fomento y Reconstrucción, lo dispuesto en el DFL 1-19.175, de 2005 del Ministerio del Interior; resoluciones Nºs 520 de 1996, 117 de 2001 y 470 de 2003, todas de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
