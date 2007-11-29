@@ -12,8 +12,7 @@ m.
 - Pérdidas en cables,
 conectores y otras : 6,57 dB (incluye atenuador
 de 3,1 dB).
-- Diagrama de radiación horizontal, de acuerdo a las
-siguientes tablas:
+- Diagrama de radiación horizontal, de acuerdo a las siguientes tablas:
 Radiales
 principales 0° 45° 90° 135° 180° 225° 270° 315°
 Pérdida
@@ -34,12 +33,9 @@ Copiapó, III Región.
 - Coordenadas geográficas: 27°21'34" Latitud Sur
 70°16'49" Longitud Oeste.
 : Datum: Provisorio
-Sudamericano 1969.
-- El radioenlace estudio-planta será de 10 Watts de
-potencia máxima, con una antena de 10 dBd de ganancia
-máxima.
+Sudamericano 1956.
+- El radioenlace estudio-planta será de 10 Watts de potencia máxima, con una antena de 10 dBd de ganancia máxima.
 Los plazos serán los que se indican a continuación:
-Inicio de Obras: 10 días; Término de Obras: 40 días;
-Inicio de Servicio: 60 días.
+Inicio de Obras: 10 días; Término de Obras: 40 días; Inicio de Servicio: 60 días.
 Todos estos plazos se cuentan a partir de la fecha de publicación en el Diario Oficial del decreto que otorgue la concesión.
 La presente publicación se hace de acuerdo a lo dispuesto en el artículo 13A de la ley Nº 18.168, General de Telecomunicaciones, a objeto que quien tenga interés en ello pueda reclamar de la resolución exenta que se extracta, la cual asignó concesión, dentro del plazo de 10 (diez) días hábiles, contados desde la presente publicación. La reclamación deberá presentarse por escrito ante el Ministerio de Transportes y Telecomunicaciones, ser fundada, adjuntar todos los medios de prueba que acrediten los hechos que la fundamentan y fijar domicilio dentro del radio urbano de la comuna de Santiago.
