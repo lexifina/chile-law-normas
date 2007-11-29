@@ -1,0 +1,1 @@
+Segunda: La Resolución Exenta que determine los aspectos mínimos a certificar, aludida en el artículo 10°, será publicada por Subtel dentro del plazo de 60 días corridos a contar de la publicación de esta norma en el Diario Oficial. Las concesionarias deberán enviar el primer certificado en la primera quincena de noviembre de 2008.
