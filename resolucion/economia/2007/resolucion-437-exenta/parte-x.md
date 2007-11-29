@@ -21,10 +21,12 @@ f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sind
 g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 288 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 259 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 29 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 15.687 toneladas anuales, las que se fraccionarán de la siguiente manera:
+h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8:
+15.687 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 14.118 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 1.569 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 33.692 toneladas anuales, las que se fraccionarán de la siguiente manera:
+i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región -
+ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 33.692 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 30.323 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 3.369 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 j) Asociación Gremial de Productores Pelágicos, Armadores Artesanales de las Intercomunas de Lota, Coronel y Otras - AGREMAR A.G. Octava Región, Registro de Asociaciones Gremiales 373- 8: 23.104 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -39,7 +41,8 @@ l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta 
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical único 08.06.024: 0,013 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 0,012 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 0,001 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-n) ELIMINADO o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 282 toneladas anuales, las que se fraccionarán de la siguiente manera:
+n) ELIMINADO
+o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 282 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 254 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 28 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 0,034 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -72,8 +75,7 @@ x) Asociación Gremial de pescadores Artesanales Caleta Lota-A.G. APESCA LOTA, R
 y) Asociación Gremial de Armadores Pesqueros Artesanales de Lebu, Registro de Asociaciones Gremiales 356-8:147 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 132 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 15 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007
-z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de
-2004, citado en Visto:
+z) Cuota residual, establecida de conformidad con lo dispuesto en el artículo 15 del DS. Nº 296 de 2004, citado en Visto:
 Anchoveta
 Ene-Abril May-Ago Sep-Dic Total
 Cuota Residual 2.748 324 162 3.234
@@ -99,7 +101,8 @@ f) Sindicato de Trabajadores Artesanales Caleta Tumbes Talcahuano, Registro Sind
 g) Asociación Gremial de Pescadores Artesanales y Algueros de Caleta Chome, Registro de Asociaciones Gremiales 153-8: 377 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 340 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
-h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8: 20.608 toneladas anuales, las que se fraccionarán de la siguiente manera:
+h) Asociación Gremial de Pescadores Artesanales de Coronel, Registro de Asociaciones Gremiales 5-8:
+20.608 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 18.547 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 2.061 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 i) Asociación Gremial de Armadores y Productores Pelágicos Artesanales de la Octava Región - ARPROPELAR A.G., Registro de Asociaciones Gremiales 353-8: 44.263 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -116,10 +119,8 @@ l) Sindicato de Trabajadores Independientes Pescadores Artesanales de la Caleta 
 - 19 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 m) Sindicato de Trabajadores Independientes de Pescadores de Tomé, Registro Sindical único 08.06.024: 0,017 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 0,015 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
-- 0,002 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de
-diciembre de 2007.
-n) ELIMINADO
-o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 371 toneladas anuales, las que se fraccionarán de la siguiente manera:
+- 0,002 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
+n) ELIMINADO o) Sindicato de Trabajadores Independientes Pescadores Artesanales, Buzos Mariscadores y Actividades Conexas de la Caleta San Vicente, Registro Sindical Único 08.05.216: 371 toneladas anuales, las que se fraccionarán de la siguiente manera:
 - 334 toneladas a ser capturadas en el período comprendido entre la fecha de la presente resolución y el 30 de abril de 2007;
 - 37 toneladas a ser capturadas en el período comprendido entre el 1º de mayo y el 31 de diciembre de 2007.
 p) Asociación Gremial de Pescadores Artesanales de Caleta Infiernillo, Registro de Asociaciones Gremiales Nº 98-8: 0,045 toneladas anuales, las que se fraccionarán de la siguiente manera:
@@ -163,7 +164,8 @@ a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 1.- 
 b) En el evento que las fracciones señaladas en el numeral 1.- de la presente resolución, sean extraídas antes del término del respectivo período autorizado, se deberán suspender las actividades extractivas sobre el recurso respectivo;
 c) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados;
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo se descontarán de la fracción autorizada para el período siguiente a la misma organización; y
-e) Los remanentes no capturados de la fracción se someterán a las siguientes reglas: 1. Caso de los remanentes no capturados al término del primer período: acrecerán a la cuota asignada a la organización respectiva para el segundo período;
+e) Los remanentes no capturados de la fracción se someterán a las siguientes reglas:
+1. Caso de los remanentes no capturados al término del primer período: acrecerán a la cuota asignada a la organización respectiva para el segundo período;
 2. Caso de los remanentes no capturados al término del segundo período por organizaciones sometidas al Régimen Artesanal de Extracción que tengan asignada una cuota igual o superior a 1%, y que hayan capturado 70% o menos de la cuota asignada al término de dicho pe-ríodo:
 i) el 50% de los remanentes calculados de la diferencia entre la cuota capturada y el 70% de la misma, será redistribuido para el período siguiente. Dicha redistribución se efectuará a favor de las organizaciones de pescadores artesanales que hayan capturado un 70% o más de la fracción autorizada en el segundo período.
 ii) el 50% restante de los remanentes no capturados en el segundo período acrecerán a la cuota asignada a la organización respectiva para el período siguiente; y
