@@ -481,9 +481,8 @@ Punto Latitud S. Longitud W.
 9 52°47'19,45" 73°48'12,00"
 10 52°46'20,00" 73°47'00,00"
 11 52°46'20,00" 73°41'15,00"
-3.12 Area: Seno Skyring, Seno Otway y Areas Adyacentes.
-Carta S.H.O.A. antigua Nº 1114 Escala 1:260.000, 4ª Edición 15 de septiembre 1987, Datum Local.
-Carta S.H.O.A. vigente Nº 11700, escala 1:260.000, 5ª Ed. abril 2001, Datum Local.
+.12 Área: Seno Skyring, Seno Otway y Áreas Adyacentes (Plano Nº 20) Carta SHOA antigua Nº 1114, escala 1:260.000, 4ª ed. 15 de septiembre 1987, Datum Local.
+Carta SHOA vigente Nº 11700, escala 1:260.000, 5ª ed. abril 2001, Datum Local.
 Sector: Ensenada Rodríguez
 Punto Latitud S. Longitud W.
 1 52°33'41,00" 72°48'35,00"
@@ -503,16 +502,14 @@ Punto Latitud S. Longitud W.
 2 52°37'00,00" 72°13'47,00"
 3 52°38'02,00" 72°17'28,00"
 4 52°31'00,00" 72°18'49,00"
-Sector: Isla Juan
-Punto Latitud S. Longitud W.
-1 52°32'57,00" 72°00'00,00"
-2 52°33'50,00" 72°00'00,00"
-3 52°34'11,00" 72°04'13,00"
-4 52°33'08,00" 72°04'14,00"
-5 52°33'01,00" 72°04'14,00"
-6 52°32'46,00" 72°04'06,00"
-7 52°32'46,00" 72°02'55,00"
-8 52°31'49,00" 72°02'55,00"
+Sector: Isla Juan Punto Latitud S. Longitud W. 1 52 32' 57,00" 72 00' 00,00"
+2 52 33' 50,00" 72 00' 00,00"
+3 52 34' 11,00" 72 04' 13,00"
+4 52 33' 08,00" 72 04' 14,00"
+5 52 33' 01,00" 72 04' 14,00"
+6 52 32' 46,00" 72 04' 06,00"
+7 52 32' 46,00" 72 03' 30,00"
+8 52 32' 00,00" 72 03' 30,00"
 Sector: Ensenada Moreno
 Punto Latitud S. Longitud W.
 1 52°32'26,00" 71°49'43,00"
