@@ -1,0 +1,1 @@
+Tercera: Las disposiciones contenidas en la presente resolución regirán a contar de su publicación en el Diario Oficial, precisándose que el primer informe que entreguen las concesionarias - a más tardar el 20 de diciembre - deberá reportar los reclamos recibidos los meses de octubre y noviembre del año en curso.
