@@ -1,0 +1,1 @@
+Tercera: Las disposiciones contenidas en esta resolución regirán a contar de su publicación en el Diario Oficial, precisándose que los informes que entreguen las concesionarias sobre los reclamos recibidos durante el segundo semestre del año 2007, deberán ajustarse a los criterios establecidos en la presente norma.
