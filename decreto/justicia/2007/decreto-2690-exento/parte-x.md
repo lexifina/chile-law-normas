@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Social Las Higueras", con domicilio en la provincia de Chañaral, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fecha 19 de noviembre de 2004, 13 de marzo y 6 de junio de 2006, todas otorgadas en la Notaría Pública de Chañaral, de doña Irma Cáceres Peña.
