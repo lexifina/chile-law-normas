@@ -1,0 +1,1 @@
+Anótese, comuníquese, notifíquese, publíquese en el Diario Oficial y en la página web del municipio, manténgase una copia íntegra de este texto en la Oficina de Partes y Archivo, Sugerencias y Reclamos y hecho, archívese.- Pablo Zalaquett Said, Alcalde.- Dina Castillo González, Abogada, Secretaria Municipal.
