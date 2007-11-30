@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que en conformidad a lo previsto en el artículo 5º inciso final de la ley Nº 19.981, sobre Fomento Audiovisual, los consejeros designados a proposición de entidades representativas durarán dos años en sus funciones, pudiendo ser designados hasta por un nuevo período consecutivo y no percibirán remuneración por el ejercicio de sus funciones.
