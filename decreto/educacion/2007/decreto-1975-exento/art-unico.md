@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la Parroquia San Luis de Gonzaga de Sauzal, ubicada en la comuna de Cauquenes, provincia de Cauquenes, VII Región del Maule.
+El área protegida posee una superficie de 1.490 m² que corresponde al predio donde se emplaza la Parroquia, la Casa Parroquial y un entorno de media calzada hacia cada calle del frente y costado de dicha Parroquia, como se indica en el polígono señalado en el plano que forma parte del presente decreto.
