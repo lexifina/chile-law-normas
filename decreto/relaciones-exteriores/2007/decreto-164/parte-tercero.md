@@ -1,0 +1,1 @@
+Artículo tercero.- El Comité será presidido por el Director Nacional de Fronteras y Límites del Estado y actuará como Secretario el Director del Servicio Hidrográfico y Oceanográfico de la Armada de Chile o su representante.
