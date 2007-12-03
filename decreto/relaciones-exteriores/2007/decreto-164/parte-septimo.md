@@ -1,0 +1,1 @@
+Artículo séptimo.- Para el cumplimiento de los objetivos planificados por el Comité, los organismos y empresas antes individualizados, así como las universidades invitadas, participarán en el Comité y prestarán colaboración dentro del ámbito de sus funciones y atribuciones.

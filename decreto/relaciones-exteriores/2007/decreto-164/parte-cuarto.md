@@ -1,0 +1,1 @@
+Artículo cuarto.- El Comité podrá invitar en calidad de asesores, a universidades, centros de investigación y académicos de reconocida trayectoria, especializados en materias marítimas, geológicas, geofísicas y ciencias afines, cuya participación o colaboración estime conveniente para su buen funcionamiento.
