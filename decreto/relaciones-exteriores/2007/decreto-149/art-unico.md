@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Cooperación en el Ámbito de la Acción Contra la Delincuencia Organizada entre el Gobierno de la República de Chile y el Gobierno de la República de Polonia, suscrito en Santiago el 13 de octubre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
