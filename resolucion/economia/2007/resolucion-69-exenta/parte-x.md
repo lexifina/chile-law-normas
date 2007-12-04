@@ -1,14 +1,12 @@
 1º.- La distribución de la fracción artesanal de la pesquería artesanal de Merluza del sur Merluccius australis correspondiente a la XI Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el año 2007, se efectuará de la siguiente manera:
 VER DIARIO OFICIAL DE 19.01.2007, PÁGINA 6.
-Los excesos en que haya incurrido cada una de las organizaciones de pescadores artesanales antes señaladas al 31 de diciembre de 2006, se descontarán de las fracciones mensuales autorizadas para el año 2007, de la siguiente manera: 9,09% enero; 9,09% febrero; 9,09% marzo; 9,09% abril; 9,09% mayo; 9,09% junio; 9,09% julio; 9,09% septiembre; 9,09% octubre; 9,09% noviembre;
-9,1% diciembre.
+Los excesos en que haya incurrido cada una de las organizaciones de pescadores artesanales antes señaladas al 31 de diciembre de 2006, se descontarán de las fracciones mensuales autorizadas para el año 2007, de la siguiente manera: 9,09% enero; 9,09% febrero; 9,09% marzo; 9,09% abril; 9,09% mayo; 9,09% junio; 9,09% julio; 9,09% septiembre; 9,09% octubre; 9,09% noviembre; 9,1% diciembre.
 2.- Para efectos de computar adecuadamente las capturas autorizadas, el Servicio Nacional de Pesca deberá dividir por el factor 0,9 las toneladas desembarcadas de merluza del sur que se encuentren enteras evisceradas.
 Asimismo, para fines de determinar la materia prima de merluza del sur en relación a sus productos derivados, se utilizarán los factores de conversión que establezca el Servicio Nacional de Pesca para estos efectos.
 3.- Las actividades extractivas de las organizaciones sometidas al Régimen Artesanal de Extracción, antes individualizadas, durante el año 2007, se efectuarán en las siguientes fechas:
 VER DIARIO OFICIAL DE 19.01.2007, PÁGINA 6.
 No obstante lo anterior, se permitirá realizar actividades extractivas en periodos distintos a los señalados, en los siguientes casos:
-i) En el evento que la respectiva organización de
-pescadores artesanales acredite ante la unidad ejecutora encargada de los mecanismos de control, la existencia de un contrato de compra de Merluza del sur que establezca las fechas de pesca y los volúmenes comprometidos.
+i) En el evento que la respectiva organización de pescadores artesanales acredite ante la unidad ejecutora encargada de los mecanismos de control, la existencia de un contrato de compra de Merluza del sur que establezca las fechas de pesca y los volúmenes comprometidos.
 La unidad ejecutora deberá comunicar dicho contrato a la Dirección Regional de la XI Región, del Servicio Nacional de Pesca, para efectos de la visación respectiva, conforme el procedimiento que dicho organismo fiscalizador establezca a estos efectos.
 ii) La Subsecretaría de Pesca podrá autorizar la operación de una determinada flota en el período establecido para otra flota. La facultad anterior se ejercerá cuando la primera flota no haya podido iniciar operaciones de pesca dentro del período autorizado por razones climáticas u otra fuerza mayor debidamente acreditada.
 iii) La Subsecretaría de Pesca, en casos distintos a los antes señalados, podrá autorizar que una o más organizaciones de pescadores artesanales operen en un periodo distinto al autorizado a la respectiva flota, por motivos debidamente fundados.
