@@ -1,0 +1,1 @@
+Artículo 2º: Nómbranse a contar de la fecha del presente decreto, como representantes de la Presidenta de la República ante la Junta Directiva de la Universidad de Playa Ancha de Ciencias de la Educación, a don Francisco Guillermo Acevedo Toro, RUT Nº 4.013.788-2, don Juan Pablo Prieto Cox, RUT Nº 7.927.737-1 y don Eduardo Arturo Dockendorff Vallejos, RUT Nº 6.260.047-0.
