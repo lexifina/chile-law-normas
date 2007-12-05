@@ -1,0 +1,1 @@
+1.- Apruébase el Plan Regulador Comunal de Machalí y Coya, en conformidad a lo indicado en la Memoria Explicativa, el Estudio de Factibilidad de agua y alcantarillado, la Ordenanza Local, planos PRC-MACH-1/5000 y PRC-COY-1/5000, resolución de calificación ambiental (RCA) y respuestas del Concejo Municipal a las observaciones formuladas al mencionado Plan.
