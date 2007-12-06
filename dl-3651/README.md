@@ -1,6 +1,6 @@
 # Decreto Ley 3.651: FIJA PLANTA DE LA CONTRALORIA GENERAL DE LA REPUBLICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=7213&idVersion=2007-10-02>
-- Date: 2007-10-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de octubre de 2007 (2007-10-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=7213&idVersion=2007-12-06>
+- Date: 2007-12-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de diciembre de 2007 (2007-12-06))
 - Text layer: html
 - Units: 3
