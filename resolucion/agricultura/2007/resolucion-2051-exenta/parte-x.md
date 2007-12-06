@@ -1,0 +1,2 @@
+1. Declárese libre de la Mosca del Mediterráneo, Ceratitis capitata (Wied.), el Área Regulada de la comuna El Bosque, provincia de Santiago, Región Metropolitana, establecida por la resolución Nº 617 de 2007, y suspéndase la disposición de medidas fitosanitarias establecidas por la resolución Nº 218, de 2007, para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Deróganse las resoluciones Nº 218 y Nº617 de 2007, a contar del 2 de diciembre de 2007, y aplíquese lo establecido en la resolución de este servicio Nº 3513 de 1995.
