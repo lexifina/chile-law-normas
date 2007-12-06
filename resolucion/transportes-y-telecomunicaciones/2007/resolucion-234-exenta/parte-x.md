@@ -16,9 +16,9 @@ O'Higgins de noviembre de
 (Alameda)- 2007
 Eleuterio Ramírez
 (Santiago)
-Ñuble - Placer 28 de septiembre al
-(Santiago) al 28 de noviembre
-de 2007.
+Ñuble - Franklin 04 de diciembre 2007
+(Santiago) al 31 de enero
+de 2008.
 Av. Santa Rosa Arauco-Victoria 20 de septiembre al
 (Santiago) 10 de abril de 2008
 2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, fiscalizarán el estricto cumplimiento de la medida precedentemente descrita.
