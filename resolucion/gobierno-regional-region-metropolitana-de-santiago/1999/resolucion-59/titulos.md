@@ -12,3 +12,6 @@ CAPITULO IV Zonificación y Normas Específicas
 3.- Condiciones de Edificación por Areas
 4.- Usos del Suelo Permitidos por Zonas
 CAPITULO V VIALIDAD
+CAPÍTULO VI: DE LA PUBLICIDAD
+1.- De la Publicidad en Espacio Público
+2.- De la Publicidad en Espacio Privado
