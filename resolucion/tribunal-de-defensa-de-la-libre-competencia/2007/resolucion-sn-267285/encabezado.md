@@ -1,0 +1,2 @@
+CONSULTA DE COMERCIAL CHENA AMÉRICA LTDA. SOBRE LEGITIMIDAD DE IMPORTACIÓN DE PRODUCTOS ORIGINALES
+En los autos Rol NC Nº224-07, caratulados "Consulta de Comercial Chena América Ltda., sobre legitimidad de importación de productos originales", el Tribunal de Defensa de la Libre Competencia, con fecha seis de noviembre de dos mil siete, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
