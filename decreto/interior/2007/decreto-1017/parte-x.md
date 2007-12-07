@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 2 de octubre de 2007, como Intendente Regional de Los Ríos titular grado 1º-A EUR, del Escalafón del Servicio de Gobierno Interior, al médico veterinario don Iván Alberto Flores García (6.944.574-8), quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2. Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales del señor Flores García se encuentran registrados en la Contraloría General de la República.
+4. Impútese, el gasto correspondiente al ítem 05.02.01.21.01., del Presupuesto del Servicio de Gobierno Interior.
