@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial. Pónganse a disposición de los interesados la presente resolución y el texto de las normas técnicas de administración y operación del Programa, mediante su publicación en el sitio web www.sence.cl.- Fernando Rouliez Fleck, Director Nacional.
