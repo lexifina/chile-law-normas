@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Pather Nostrum", que podrá usar también el nombre de "O.N.G. Pather Nostrum", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de febrero y 27 de junio de 2007 otorgadas ante el Notario Público de Curacaví, doña Nancy Patricia Gárate González, la primera, y de Casablanca, don Hugo Monroy Foix, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
