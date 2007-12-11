@@ -1,0 +1,2 @@
+1º.- Delégase en los Secretarios Regionales Ministeriales de Salud la facultad de firmar "Por Orden de la Subsecretaria de Salud Pública" los convenios celebrados con municipalidades y con entidades prestadoras de atención de salud, hasta un monto de 2.000 unidades tributarias mensuales, para efectos de llevar a cabo acciones de promoción de la salud.
+2º.- La presente resolución comenzará a regir desde la fecha de su publicación en el Diario Oficial.
