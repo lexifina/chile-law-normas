@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, Direcciones y Departamentos Municipales, H. Concejo Municipal. Publíquese en el diario El Día, diario La Nación y Diario Oficial, archívese.- Marta Lobos Inzunza, Alcaldesa.- Claudio Rentería Larrondo, Secretario Municipal.
