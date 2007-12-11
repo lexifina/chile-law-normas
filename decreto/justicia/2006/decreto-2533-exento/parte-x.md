@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Hombre y Naturaleza", que podrá usar también el nombre de "O.N.G. Hombre y Naturaleza", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 71, con fecha 9 de agosto de 2005, ante el Notario Público Interino de Santiago don Aníbal Opazo Callis, y la escritura pública de fecha 19 de abril de 2006, otorgada ante el Notario Público de Santiago don Osvaldo Pereira González.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
