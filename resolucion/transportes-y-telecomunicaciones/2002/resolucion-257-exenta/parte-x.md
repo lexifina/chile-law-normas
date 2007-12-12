@@ -55,8 +55,7 @@ Irarrázaval-
 Blest Gana P-O Av. Américo Av. Tobalaba 07:30-
 Vespucio 10:00
 EJE HAYDN
-Av. Central- S-N Av. Salvador Av. Carlos 07:30-
-Av. 1º de Mayo Allende Valdovinos 10:00
+FILA SUPRIMIDA
 Puente Las S-N Av. Carlos Av. Isabel 07:30-
 Flores Valdovinos Riquelme 10:00
 Debussy S-N Av. Isabel Diagonal 07:30-
