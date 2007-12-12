@@ -1,14 +1,16 @@
-1.- Establécense, de lunes a viernes, excepto festivos, entre las 7:30 hrs. y las 10:00 hrs., como medidas de gestión de tránsito en la ciudad de Santiago, vías exclusivas para el transporte público, en los tramos y sentidos de circulación que se describen en los siguientes cuadros:
+1.- Establécense, de lunes a viernes, excepto festivos, entre las 7:30 hrs. y las 10:00 hrs. y entre las 17:00 hrs. y las 21:00 hrs., como medidas de gestión de tránsito en la ciudad de Santiago, vías exclusivas para el transporte público, en los tramos y sentidos de circulación que se describen en los siguientes cuadros:
 a) EJE SANTA ROSA - MAC IVER
-Vía Desde Hasta Sentido vía
-exclusiva
-Av. Santa Rosa Placer Arauco Habitual S-N
-San Isidro Arauco Victoria Habitual S-N
-Av. Santa Rosa Victoria Av. Libertador Habitual S-N
-Bernardo O'Higgins
+Vía Desde Hasta Sentido Vía
+Exclusiva
+Av. Santa Rosa Lo Ovalle Placer Ambos sentidos
+Av. Santa Rosa Placer Av. Libertador Habitual S-N
+Bernardo
+O'Higgins
 (Alameda)
-Mac Iver Av. Libertador Ismael Valdés Habitual S-N
-Bernardo O'Higgins Vergara
+Mac Iver Av. Ismael Valdés Habitual S-N
+Libertador Vergara
+Bernardo
+O'Higgins
 (Alameda)
 b) EJE SAN DIEGO - BANDERA
 VÍA DESDE HASTA SENTIDO VÍA
@@ -20,31 +22,29 @@ BANDERA Paso Bajo Av. General
 nivel Mackenna Habitual S-N
 (Alameda)
 c) EJE SAN ANTONIO - SAN FRANCISCO
-VÍA DESDE HASTA SENTIDO VÍA
-EXCLUSIVA
-SAN ANTONIO Ismael Av. Habitual N-S
-Valdés Libertador
-Vergara Bernardo
-O'Higgins
+Vía Desde Hasta Sentido Vía
+Exclusiva
+San Antonio Ismael Av. Libertador Habitual N-S
+Valdés Bernardo
+Vergara O'Higgins
 (Alameda)
-SAN FRANCISCO Av. Tarapacá Habitual N-S
+San Francisco Av. Placer Habitual N-S
 Libertador
 Bernardo
 O'Higgins
 (Alameda)
-ARTURO PRAT Tarapacá Ñuble Habitual N-S
-SAN FRANCISCO Ñuble Placer Habitual N-S
 d) EJE COMPAÑÍA - MERCED
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-COMPAÑÍA Teatinos Plaza de Habitual P-O
-MERCED Plaza de Armas Habitual P-O
-Armas Mac Iver
+COMPAÑÍA Manuel Plaza de Habitual P-O
+MERCED Rodríguez Armas
+Plaza de Santa Habitual P-O
+Armas Lucía
 e) SANTO DOMINGO
 VÍA DESDE HASTA SENTIDO VÍA
 EXCLUSIVA
-SANTO DOMINGO Ismael Teatinos Habitual
-Valdés O-P
+SANTO DOMINGO Ismael Manuel Habitual
+Valdés Rodríguez O-P
 Vergara
 f) AV. JOSÉ JOAQUÍN PÉREZ
 VÍA DESDE HASTA SENTIDO VÍA
@@ -62,16 +62,57 @@ EXCLUSIVA
 AV. IRARRÁZAVAL Av. Ossa Av. General Sólo calzada
 Bustamante norte de
 O-P
-2.- Los vehículos que podrán circular por estas vías exclusivas serán los siguientes:
-a) Buses de servicios de transporte público urbano de pasajeros;
-b) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo;
-c) Buses de servicios rurales de transporte público de pasajeros, cuyo ruteo incluya algún tramo de las vías exclusivas señaladas, de acuerdo a lo dispuesto en la resolución exenta Nº 81/2001, de esta Secretaría Regional Ministerial;
-d) Buses de servicios interurbanos de transporte público de pasajeros, cuyo ruteo incluya algún tramo de las vías exclusivas señaladas, de acuerdo a lo dispuesto en la resolución exenta Nº 82/2001, de esta Secretaría Regional Ministerial;
-e) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
+i) SAN MARTÍN
+Vía Desde Hasta Sentido Vía
+Exclusiva
+San Martín Balmaceda Av. Libertador Habitual N-S
+Bernardo O'Higgins
+(Alameda)
+2.- Los vehículos que podrán circular por estas
+vías exclusivas serán los siguientes:
+a) Buses de servicios de transporte público urbano
+de pasajeros;
+b) Taxis en cualquiera de sus modalidades, incluida
+la submodalidad de taxi ejecutivo;
+c) Buses de servicios rurales de transporte público
+de pasajeros, cuyo ruteo incluya algún tramo de
+las vías exclusivas señaladas, de acuerdo a lo
+dispuesto en la resolución exenta Nº 81/2001, de
+esta Secretaría Regional Ministerial;
+d) Buses de servicios interurbanos de transporte
+público de pasajeros, cuyo ruteo incluya algún
+tramo de las vías exclusivas señaladas, de
+acuerdo a lo dispuesto en la resolución exenta
+Nº 82/2001, de esta Secretaría Regional
+Ministerial;
+e) Vehículos de emergencia, del Programa de
+Fiscalización de la Subsecretaría de Transportes
+y de los municipios, destinados a cumplir
+funciones de seguridad ciudadana, debidamente
+identificados como tales;
 f) Vehículos de transporte remunerado de escolares;
 g) Vehículos acondicionados para personas
-discapacitadas a que se refiere el artículo 60 de la ley Nº 17.238;
-Los vehículos no contemplados en las letras precedentes y que deban necesariamente utilizar estas vías exclusivas con el único objetivo de ingresar o egresar desde sus lugares de residencia o estacionamiento habitual, podrán hacerlo restringidamente siempre y cuando acrediten dicha circunstancia. Para tal efecto, deberán ingresar y salir de la vía exclusiva de que se trate en los cruces más próximos al lugar en que se ubique la respectiva residencia o estacionamiento.
-3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N°18.290.
-4.- La vigencia de la presente medida será reevaluada en atención a los resultados que arroje sobre los tiempos de viaje de los usuarios del transporte público.
-5.- El presente acto administrativo entrará en vigencia a contar del 10 de febrero de 2007.
+discapacitadas a que se refiere el artículo 60
+de la ley Nº 17.238;
+Los vehículos no contemplados en las letras
+precedentes y que deban necesariamente utilizar estas
+vías exclusivas con el único objetivo de ingresar o
+egresar desde sus lugares de residencia o
+estacionamiento habitual, podrán hacerlo
+restringidamente siempre y cuando acrediten dicha
+circunstancia. Para tal efecto, deberán ingresar y salir
+de la vía exclusiva de que se trate en los cruces más
+próximos al lugar en que se ubique la respectiva
+residencia o estacionamiento.
+3.- Carabineros de Chile, inspectores municipales e
+inspectores del Ministerio de Transportes y
+Telecomunicaciones, son los encargados de fiscalizar el
+estricto cumplimiento de la medida precedentemente
+descrita, de conformidad a lo dispuesto en la ley
+N°18.290.
+4.- La vigencia de la presente medida será
+reevaluada en atención a los resultados que arroje sobre
+los tiempos de viaje de los usuarios del transporte
+público.
+5.- El presente acto administrativo entrará en
+vigencia a contar del 10 de febrero de 2007.
