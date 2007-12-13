@@ -1,0 +1,4 @@
+LEY NÚM. 20.228
+OTORGA CARÁCTER PERMANENTE A LA PATENTE ESPECIAL PARA PEQUEÑOS MINEROS Y MINEROS ARTESANALES REGULADA EN EL ARTÍCULO 142 DEL CÓDIGO DE MINERÍA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
