@@ -1,0 +1,1 @@
+Artículo cuarto: Las delegaciones antedichas entrarán en vigor desde la publicación de la presente resolución en el Diario Oficial, salvo la señalada en el numeral 20 del artículo primero de esta resolución, que entrará en vigor el 1 de enero de 2008.
