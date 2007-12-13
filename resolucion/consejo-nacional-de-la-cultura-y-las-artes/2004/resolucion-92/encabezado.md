@@ -1,5 +1,4 @@
-DELEGA EN FUNCIONARIOS QUE INDICA LAS FACULTADES QUE
-SEÑALA
+DELEGA EN FUNCIONARIOS QUE INDICA LAS FACULTADES QUE SEÑALA
 Núm. 92.- Valparaíso, 10 de mayo de 2004.
 Considerando:
 Que la ley Nº 19.891 que crea el Consejo Nacional de la Cultura y las Artes, en su artículo 9º, Nº 3) establece que el Presidente del Consejo Nacional de la Cultura y las Artes como jefe superior del servicio, tiene la facultad de delegar en funcionarios de la institución, las funciones y atribuciones que estime conveniente.
