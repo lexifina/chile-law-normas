@@ -1,0 +1,4 @@
+1º.- Nómbrase en carácter de transitorio y provisionalmente a contar del 16 de agosto del 2007, a don Heriberto Serqueira Leiva (RUT. Nº 3.875.057-7), Profesional, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social, grado 1Cº de la Escala única de Sueldos.
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio, sin esperar la total tramitación de este decreto.
+3º.- Déjase constancia que durante el presente nombramiento, el señor Serqueira Leiva conservará la propiedad del cargo grado 3º de la Escala única de Sueldos, Planta de Directivos del Fondo de Solidaridad e Inversión Social.
+4º.- Impútese el gasto que demande este decreto a la partida 21-01-01, Subtítulo 21, "Gasto de Personal", Item 01 Personal de Planta del presupuesto vigente del Fondo de Solidaridad e Inversión Social.
