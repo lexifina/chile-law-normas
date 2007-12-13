@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Ejecutores y Consultores del FOSIS a "Corporación Centro para el Desarrollo de la Araucanía" RUT Nº 75.786.200-K, por incumplimiento contractual con el FOSIS, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del FOSIS.
