@@ -1,0 +1,1 @@
+Apruébanse las Bases Técnicas y Administrativas y sus Anexos, que forman parte integrante de esta resolución, sobre "Licitación de vías Gran Valparaíso a servicios urbanos de transporte público remunerado de pasajeros prestado con buses y/o trolebuses - Proceso II".
