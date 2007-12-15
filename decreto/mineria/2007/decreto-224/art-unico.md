@@ -1,0 +1,1 @@
+Artículo único.- Determínase como Subrogante de la Secretaria Regional Ministerial de Minería de la Región del Libertador Bernardo O'Higgins, a la señora Secretaria Regional Ministerial de Serplac de la Región de O'Higgins, doña Rosa Zconni Quiroz.
