@@ -1,0 +1,5 @@
+Que, en virtud de lo dispuesto en el artículo 1º inciso 1, artículo 35 inciso 2º y artículo 36 de la ley 19.880, se abre un período de prueba por un término de 30 días, contado desde la fecha de notificación de la presente resolución al interesado, por carta certificada, fijando como hechos, sobre los que deberá recaer la prueba, los siguientes:
+a) Efectividad, que las demoras en los ingresos de las solicitudes, referidas a los expedientes mencionados en la notificación, no le son imputables a la Empresa Contratista;
+b) Efectividad, que los expedientes que figuran en la nómina fueron ingresados a la Unidad Técnica y que esa información es comprobable en la base informática del Sistema del Servicio;
+c) Efectividad, que existe un desfase entre la información de que dispone y la que efectivamente consta en el sistema y en los registros de la Empresa Contratista;
+d) Efectividad, que la Empresa Contratista Geoanálisis Ltda. ha entregado títulos de dominio con regularidad y el número de éstos.
