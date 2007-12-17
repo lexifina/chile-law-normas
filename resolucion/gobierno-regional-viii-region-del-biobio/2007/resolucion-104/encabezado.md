@@ -1,0 +1,11 @@
+PROMULGA "PLAN REGULADOR COMUNAL DE QUILLON"
+(Resolución)
+Núm. 104.- Concepción, 31 de octubre de 2007.- Considerando:
+1) El proyecto de Plan Regulador Comunal de Quillón que consta de la Memoria Explicativa, el Estudio de Factibilidad Sanitaria, la Ordenanza Local y el Plano PRCQ-01, confeccionado a escala 1:10.000 por la Municipalidad de Quillón.
+2) El acuerdo del Concejo Municipal de Quillón, de Sesión Nº 06 de 12/02/07, donde consta la aprobación del Plan Regulador Comunal.
+3) La resolución exenta Nº 408 de 01/12/06 de la Comisión Regional del Medio Ambiente, Región del Bío Bío, que calificó favorablemente el proyecto del Plan Regulador Comunal de Quillón.
+4) El Ord. Nº 261 de 01/06/07 de Alcalde de Quillón a Secretario Regional Ministerial de Vivienda y Urbanismo, que envía para Informa favorable el expediente de Plan Regulador Comunal.
+5) El Ord. Nº 1245 de 19 de Junio de 2007 del Secretario Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío, a Intendenta Regional, que acompaña el Informe Técnico favorable y el expediente Técnico y Administrativo del Plan Regulador Comunal de Quillón.
+6) Certificado Nº 2261º16 de fecha 27 de Septiembre de 2007 extendido por la Secretaria Ejecutiva y Ministro de Fe del Consejo de Gobierno Regional, mediante el cual se acredita que en Sesión Ordinaria Nº 16 de fecha 22 de Agosto de 2007 el Consejo de Gobierno de la Región del Bío Bío aprobó por la unanimidad de la sala el proyecto "Plan Regulador Comunal de Quillón".
+Vistos: Lo dispuesto en la Ley Nº 18.695 de 1988 Orgánica Constitucional de Municipalidades y sus modificaciones posteriores; lo dispuesto en el artículo 43º del DFL Nº 458 (VyU) de 1976 Ley General de Urbanismo y Construcciones; en los artículos 2.1.10 al 2.1.11 del D.S. Nº 47 (VyU) de 1992 Ordenanza General de Urbanismo y Construcciones, modificado por el D.S. Nº 75 (VyU) de 2001, por el D.S. Nº 217 (V y U) de 2001 y por el D.S. Nº 33 (VyU) de 2002; en los artículos 1º y 2º de la Ley Nº 19.778 de 2001 que modificó la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional, en materia de planes reguladores; y lo dispuesto en la Resolución Nº 520 de 1996 de la Contraloría General de la República.
+Resuelvo:
