@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE COBRO DE SERVICIO DOMICILIARIO DE ASEO
+Núm. 2.183.- Panquehue, 12 de diciembre de 2007.- Vistos: Estos antecedentes: El Acuerdo Nº289 adoptado en sesión Ordinaria Nº133 de fecha 10 de diciembre de 2007 del Concejo Municipal; el Decreto Alcaldicio Nº37 de fecha 16.01.2006 que Refunde y Modifica Ordenanzas sobre Cobro de Servicio Domiciliario de Aseo; el DL Nº3.063 sobre Rentas Municipales y sus modificaciones; el oficio Nº004902 de fecha 03.09.2007 de la Contraloría Regional de Valparaíso; en Uso de las Facultades que me confiere la Ley Nº18.695, Orgánica Constitucional de Municipalidades y sus modificaciones y lo dispuesto en el Decreto Nº1.775 del 09.12.2004 que nombra Alcalde,
+Decreto:
