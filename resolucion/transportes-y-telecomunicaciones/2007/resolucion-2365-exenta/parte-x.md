@@ -1,0 +1,2 @@
+1º Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada oriente de Av. Las Industrias, entre Av. Presidente Salvador Allende y Av. Carlos Valdovinos, de la comuna de San Joaquín, desde el 30 de noviembre de 2007 y hasta el 31 de marzo de 2008.
+2º Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
