@@ -1,5 +1,4 @@
-1. Para los propósitos de la presente resolución se entenderá por grano toda semilla destinada exclusivamente al consumo o industrialización y no para la siembra, y que no ha sido sometida a ningún procesamiento industrial.
-2. Para la importación de los granos y otros productos que se identifican en la presente resolución, se deberá dar cumplimiento a los siguientes requisitos generales:
+1. Para los propósitos de la presente resolución se entenderá por grano toda semilla destinada exclusivamente al consumo o industrialización y no para la siembra, y que no ha sido sometida a ningún procesamiento industrial. 2. Para la importación de los granos y otros productos que se identifican en la presente resolución, se deberá dar cumplimiento a los siguientes requisitos generales:
 Que la partida venga amparada por un Certificado Fitosanitario Oficial original del país de origen, en el que conste el cumplimiento de los requisitos fitosanitarios que se establecen en esta resolución.
 Que vengan libres de suelo.
 Que, cuando se utilicen envases, éstos sean nuevos.
@@ -88,7 +87,8 @@ de exposición
 establecidos en el punto
 6 de esta resolución.
 Garbanzo
-(Cicer arietinum) Países libres de T. Fumigados contra insectos
+(Cicer
+arietinum) Países libres de T. Fumigados contra insectos
 de la Familia
 granarium Bruchidae con producto,
 dosis y tiempo
@@ -150,6 +150,18 @@ miliaceum = P.
 americanum,
 Setaria
 italica)
+Maravilla Comunidad El envío debe ser
+(Helianthus Europea sometido a un
+annuus) tratamiento de
+fumigación contra
+Trogoderma granarium
+(Col.: Dermestidae),
+indicando producto,
+dosis y tiempo de
+exposición establecido
+en el punto 6.1 de la
+resolución Nº 2.677
+de 1999.
 Mostaza Cualquier origen Sin declaraciones
 adicionales
 (Sinapis alba, Brassica
@@ -222,13 +234,11 @@ Mexicali - México, área
 libre de Carbón Parcial
 del trigo (Tilletia indica
 Mitra.)
-4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor
-(Syzygium aromaticum), hojas prensadas de tabaco
-(Nicotiana tabacum), fibras prensada de algodón
-(Gossypium spp) y vainilla (Vanilla planifolia).
+4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor (Syzygium aromaticum), hojas prensadas de tabaco (Nicotiana tabacum), fibras prensada de algodón (Gossypium spp) y vainilla (Vanilla planifolia).
 5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
 6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
-6.1 Para Trogoderma granarium (Coleoptera: Dermestidae) Producto: Bromuro de Metilo (presión atmosférica normal)
+6.1 Para Trogoderma granarium (Coleoptera: Dermestidae)
+Producto: Bromuro de Metilo (presión atmosférica normal)
 Dosis Tiempo de Temperatura del
 Exposición Producto
 (gr/m3) (horas) (°C)
