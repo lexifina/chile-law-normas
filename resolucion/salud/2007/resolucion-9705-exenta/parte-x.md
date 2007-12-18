@@ -1,0 +1,8 @@
+1. Prohíbese el uso del excipiente Dietilenglicol en productos farmacéuticos formulados para ser administrados por la vía oral, bucal y respiratoria.
+2. Reemplázase dicho excipiente en todas las formulaciones destinadas a ser administradas por las vías anteriormente citadas, por otro que cumpla los mismos fines; esta modificación deberá realizarse en el formulario correspondiente y se aceptará con la sola presentación de esta resolución exenta adjunta.
+3. Exígese a cada fabricante de productos farmacéuticos, nacional o extranjero, la determinación cuantitativa de la impureza Dietilenglicol a cada lote de glicerol (materia prima) recepcionado, mediante el certificado de análisis correspondiente.
+Déjase establecido una tolerancia máxima permitida de un 0,1% de Dietilenglicol en dicha materia prima.
+4. Prohíbese el uso del ingrediente cosmético Diethylene glycol en estos productos que puedan facilitar el ingreso al torrente sanguíneo del ingrediente mencionado, es decir, productos para el área de los ojos, boca, genitales, también en aquellos productos para ser usados después de afeitarse.
+5. Reemplázase dicho ingrediente de las formulaciones cosméticas que lo contengan por uno que cumpla los mismos fines y no tengan el riesgo descrito para el Diethylene glycol. La modificación deberá realizarse en el formulario correspondiente y se aceptará con la sola presentación de esta resolución adjunta.
+6. Esta resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial.
+7. Para cumplir lo solicitado en los puntos 2 y 5 de esta resolución, los titulares con registros sanitarios farmacéuticos y cosméticos vigentes dispondrán de un plazo de 90 días a partir de esa fecha para realizar las modificaciones pertinentes.
