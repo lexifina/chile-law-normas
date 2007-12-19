@@ -19,10 +19,10 @@ además, un certificado emitido por dicho
 Prestador de Servicios de Asistencia Técnica
 que acredite el cumplimiento de estas
 exigencias;
-c) Permiso de edificación de la Dirección de
+b) Permiso de edificación de la Dirección de
 Obras Municipales correspondiente;
-f) Certificado de subsidio habitacional, y
-g) Informe emitido por el Inspector Técnico de
+c) Certificado de subsidio habitacional, y
+d) Informe emitido por el Inspector Técnico de
 Obras a que se refiere el artículo 9° en que
 se señale el valor del avance de las obras
 ejecutadas conforme, expresado en su
