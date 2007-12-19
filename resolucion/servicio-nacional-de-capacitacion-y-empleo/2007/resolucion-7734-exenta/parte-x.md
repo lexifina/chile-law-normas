@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº7.734, de 5 de diciembre de 2007, del Servicio Nacional de Capacitación y Empleo, cancela inscripción en el Registro Nacional del Organismo Técnico de Capacitación "Ser & Cap Limitada" (B & V Limitada) RUT 76.547.160-5, contenida en resolución exenta Nº3.926, de 16 de octubre de 2006.-
