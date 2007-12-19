@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº7.732, de 5 de diciembre de 2007, del Servicio Nacional de Capacitación y Empleo, cancela inscripción en el Registro Nacional del Organismo Técnico de Capacitación "Asesoría en Capacitación y Perfeccionamiento de Personal Limitada" (Ascaper Limitada), RUT. 79.872.150-K, contenida en resolución exenta Nº3.958, de 16 de octubre de 2006.
