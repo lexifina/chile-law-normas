@@ -1,0 +1,4 @@
+AUTORIZA A CUERPO DE BOMBEROS DE CHILLÁN PARA REALIZAR RIFA
+Núm. 962 exenta.- Concepción, 23 de octubre de 2007.- Considerando: La carta del 16 de octubre de 2007 del Cuerpo de Bomberos de Chillán, suscrita por los Sres. Orlando Rodríguez Brunet, Secretario General, y don Eduardo Vargas Acuña, Superintendente del Cuerpo de Bomberos de Chillán, respectivamente.
+Vistos: Los antecedentes adjuntos, y teniendo presente lo dispuesto en el art. 1º, párrafo IV de la ley Nº 16.436, el decreto supremo Nº 955, de 3 de junio de 1974, del Ministerio del Interior, y sus modificaciones, Reglamento sobre Rifas, Sorteos y Colectas; decreto supremo Nº 969, de 29 de julio de 1975, del Ministerio del Interior, y lo señalado en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Resuelvo:
