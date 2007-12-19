@@ -2,7 +2,7 @@ Artículo único: Apruébase el siguiente Reglamento del Sistema de Subsidio Hab
 Título I. Del Sistema de Subsidio Habitacional Rural
 Título II. Definiciones
 Título III. De los Subsidios
-Título III. De los Postulantes
+Título III Bis. De los Postulantes
 Título IV. Asistencia Técnica y Social
 Título V. Del Proyecto Habitacional
 Título VI. Del Proceso de Postulación y Selección Habitacional
