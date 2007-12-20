@@ -1,0 +1,2 @@
+1.- Prohíbese, desde el 15 de diciembre de 2007 y hasta el 2 de mayo de 2008, la circulación de todo tipo de vehículos motorizados por Av. Pedro Fontova, entre Av. Principal Capitán Ignacio Carrera Pinto (sector Plaza La Palmilla) y Huechuraba, de la comuna de Conchalí.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
