@@ -1,0 +1,2 @@
+1.- Prohíbese, desde el 15 de diciembre de 2007 y hasta el 28 de enero de 2008, la circulación de todo tipo de vehículos motorizados por calle El Guanaco, entre Av. Zapadores y Av. Diego Silva Henríquez, de la comuna de Conchalí.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº18.290.
