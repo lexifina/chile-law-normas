@@ -1,0 +1,2 @@
+1º.- Declárase Norma Oficial de la República de Chile, la norma técnica que se indica a continuación: Nch 3085.Of2007 Mecánica de suelos - Métodos de ensayo - Corte directo de suelos bajo condición consolidada drenada.
+2°.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo, que la declara norma oficial de la República.
