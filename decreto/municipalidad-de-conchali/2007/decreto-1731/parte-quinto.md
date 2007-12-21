@@ -1,0 +1,2 @@
+Quinto: El decreto aprobatorio de cierre deberá consignar el nombre de la calle o pasaje autorizado, horario de apertura y cierre de portones, la superficie afecta al cobro de derechos municipales por ocupación de Bien Nacional de Uso Público y el nombre del delegado de los beneficiarios ante el municipio.
+En caso que la comunidad beneficiaria del cierre decida el cambio de su representante, deberá comunicarlo oportunamente a la Dirección de Obras Municipales.
