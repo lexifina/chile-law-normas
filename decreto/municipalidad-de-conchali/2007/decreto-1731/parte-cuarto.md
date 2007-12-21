@@ -1,0 +1,1 @@
+Cuarto: La Dirección de Obras Municipales analizará el proyecto presentado y se pronunciará sobre él en un plazo no superior a los 15 días informando al Alcalde y al Concejo. Lo anterior será refrendado por el respectivo decreto.
