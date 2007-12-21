@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la "Asociación de Canalistas Canal Huilquilemu", domiciliada en la comuna de Talca, provincia de Talca, Séptima Región del Maule, en la forma que da cuenta la escritura pública otorgada ante el notario público de Talca, don Héctor Manuel Ferrada Escobar, de fecha 25 de julio de 2007.
