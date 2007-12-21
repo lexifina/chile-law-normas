@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Minera Florida", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de junio y 12 de octubre de 2007, otorgadas ante el Notario Público de Santiago, doña Antonieta Mendoza Escalas, la primera y don Juan Ricardo San Martín Urrejola, la segunda.
