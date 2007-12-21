@@ -1,0 +1,2 @@
+Décimo tercero: La fiscalización del cumplimiento de las disposiciones de esta Ordenanza estará a cargo del Departamento Inspección, la que deberá llevar un registro de las autorizaciones y coordinará su acción con las unidades que corresponda.
+Las infracciones a la presente Ordenanza, serán denunciadas al Juzgado de Policía Local de Conchalí, quien podrá aplicar multas de hasta 3 UTM, en conformidad a la ley.
