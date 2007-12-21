@@ -1,0 +1,1 @@
+Artículo transitorio: Prorrógase hasta el día 31 de marzo de 2008 el plazo establecido en el inciso final del artículo 5º del decreto supremo Nº 229, publicado en el Diario Oficial con fecha 8 de octubre de 2007, del Ministerio de Economía, Fomento y Reconstrucción.
