@@ -1,0 +1,8 @@
+DA INICIO A LA REVISIÓN DE LA NORMA DE EMISIÓN PARA OLORES MOLESTOS (COMPUESTOS SULFURO DE HIDRÓGENO Y MERCAPTANOS: GASES TRS) ASOCIADOS A LA FABRICACIÓN DE PULPA SULFATADA CONTENIDA EN EL DECRETO Nº 167, DE 1999
+Núm. 3.502 exenta.- Santiago, 17 de diciembre de 2007.-
+Vistos: Lo dispuesto en la ley N° 19.300, sobre Bases del Medio Ambiente; en el decreto supremo 93 de 1995, del Ministerio Secretaría General de la Presidencia, que establece el Reglamento para la Dictación de Normas de Calidad Ambiental y de Emisión; el Acuerdo N° 308 del Consejo Directivo de la Comisión Nacional del Medio Ambiente (CONAMA), de fecha 26 de julio de 2006; el aviso en extracto del Undécimo Programa Priorizado de Normas, publicado en el Diario Oficial de fecha 1° de febrero de 2007, y lo dispuesto en la resolución N° 520, de 1996, de la Contraloría General de la República, que fija el texto refundido, coordinado y sistematizado de la resolución N° 55.
+Considerando:
+Que mediante Acuerdo N° 308 de fecha 26 de julio de 2006, el Consejo Directivo de la Comisión Nacional del Medio Ambiente aprobó el Undécimo Programa Priorizado de Normas, y un aviso en extracto del señalado programa fue publicado en el Diario Oficial el 1° de febrero de 2007.
+Que, en el citado Programa se incluyó la revisión de la Norma de Emisión para Compuestos Odoríferos Asociados a la Fabricación de Pulpa Sulfatada, DS N° 167/99 Minsegpres.
+Que, de conformidad con lo preceptuado en el artículo 11 del decreto supremo N° 93 de 1995, del Ministerio Secretaría General de la Presidencia, corresponde a esta Dirección Ejecutiva dictar la resolución pertinente que permita iniciar la elaboración del anteproyecto de la norma de calidad mencionada en el párrafo anterior,
+Resuelvo:
