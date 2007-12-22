@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a don Hernán Somerville Senn (Cédula Nacional de Identidad Nº4.132.185-7) para que en calidad de Comisionado General, organice y lleve adelante la participación de Chile en la Exposición Mundial 2010 (Expo-Shangai 2010), a realizarse en la República Popular China, ciudad de Shanghai, entre los días 1º de mayo y 31 de octubre del año 2010.
