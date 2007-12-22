@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Desierto de Atacama", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de noviembre de 2006 y 14 de agosto de 2007, otorgadas ante los Notarios Públicos de Antofagasta, don Héctor Efraín Basualto Bustamante, la primera, y don Julio Abasolo Aravena, la segunda.
