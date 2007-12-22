@@ -127,7 +127,6 @@ Son áreas verdes de uso público de carácter metropolitano según se establece
 En el territorio comunal se consideran los siguientes:
 - Parque Metropolitano San Cristóbal
 - Parque del Río Mapocho
-- Quebrada el Abuelo
 Las instalaciones y edificaciones que se emplacen en el Parque Metropolitano San Cristóbal, o en el Parque del Río Mapocho dentro del sector que se extiende desde el puente Centenario hacia el Sur- poniente, deberán atenerse en su uso, ocupación y condiciones técnico-urbanísticas solamente a lo dispuesto en el Art. 2.1.30 de la Ordenanza General de Urbanismo y Construcciones y en los Artículos 5.2.1 y 5.2.2 de la Ordenanza del Plan Regulador Metropolitano de Santiago. Los restantes sectores del Parque del Río Mapocho, hacia el oriente del Puente Centenario, además de estar sujetos a las disposiciones señaladas anteriormente, estarán afectos a las siguientes normas complementarias:
 Antejardín Separación a Adosamiento Rasante Altura
 medianero máxima
@@ -165,8 +164,7 @@ En el territorio comunal se consideran los siguientes:
 Los proyectos que se emplacen en estos Parques adyacentes a sistemas viales metropolitanos y/o fajas de protección de cauces de agua, deberán respetar en sus usos y ocupaciones, las condiciones establecidas en la Ordenanza del Plan Regulador Metropolitano de Santiago, en especial lo dispuesto en el artículo 5.2.3.4.
 o.- E-e4: Edificación Especial Nº 4 Areas Verdes Complementarias
 Corresponden a recintos de carácter público o privado según se establece en el art. 5.2.4. de la Ordenanza del Plan Regulador Metropolitano de Santiago y corresponden a:
-Equipamiento Recreacional Deportivo
-Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
+Equipamiento Recreacional Deportivo Son áreas existentes o proyectadas de propiedad fiscal, municipal o privada, de uso controlado y restringido, destinadas a acoger actividades deportivas y/o espectáculos de concurrencia masiva de público, definidas en el art. 5.2.4.1. de la Ordenanza del Plan Regulador Metropolitano de Santiago.
 En el territorio comunal se establecen las siguientes:
 - Club de Polo San Cristóbal -1 M.E. de Balaguer 5561
 - Club de Polo San Cristóbal -2 Sta. María 5600
@@ -220,7 +218,7 @@ El Area E-e6 comprende el entorno de calle El Mañío, la cual constituye un esp
 En proyectos sin densificación:
 En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5.
 En proyectos de densificación:
-En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicaránL las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5, salvo en los siguientes aspectos:
+En los terrenos con frente a El Mañío que forman esquina con Av. Vitacura se aplicarán las normas del Area E-Aa1 y en los demás terrenos con frente a El Mañío las del Area E-Am5, salvo en los siguientes aspectos:
 a) Será exigible un antejardín de 3 m por El Mañío y de 5 m por Av. Vitacura, para cuerpos de edificación de hasta dos pisos y 7 m de altura máxima, los que podrán ocupar hasta un 0,40 de la superficie del terreno, con un 0,30 mínimo de área libre, y podrán adosarse a los medianeros entre propiedades que enfrentan El Mañío en las condiciones establecidas en la OGUC. Sobre dichos dos pisos, la edificación deberá distanciarse en un mínimo de 7 m de la Línea Oficial y atenerse a la separación a medianeros, al coeficiente de ocupación de suelo y a las demás normas de las Areas E-Aa1 o E-Am5, según corresponda.
 b) Los accesos vehiculares de los terrenos esquina no deberán hacerse por la calle El Mañío.
 r.- Area E -e 7, Edificación Especial Nº 7, Sector Av. Luis Carrera.
@@ -269,8 +267,7 @@ Notas:
 Sector 1
 Sector 2
 Sector 3
-3.1 Sector 1 (Polígono A-B-C-D-E-F-G-D1-E1-F1-X-Y-
-Z-A1-B1-C1-A del Plano MR-13-07)
+3.1 Sector 1 (Polígono A-B-C-D-E-F-G-D1-E1-F1-X-Y- Z-A1-B1-C1-A del Plano MR-13-07)
 VER DIARIO OFICIAL DE 30.01.2006, PÁGINA 32.
 Notas:
 . El área libre deberá ubicarse a nivel del terreno natural o en otros planos que estén directamente comunicados con el área libre a nivel del terreno.
@@ -329,7 +326,8 @@ c) El propietario deberá remodelar el área frente a la propiedad comprendida e
 d) El propietario deberá soterrar los cables aéreos existentes en el frente del predio.
 e) Los 3 primeros pisos destinados a comercio podrán tener 6 m. de altura cada uno.
 v.- Área E-Ae6, Edificación Aislada Especial Nº 6, Sector Costanera Sur tramo Oriente:
-Esta área comprende los terrenos situados dentro de la manzana comprendida entre San Damián, Av. Las Condes, San Francisco de Asís y Av. Costanera Sur, señalados como área E-Ae6 en el Plano MR-19-01. Dentro de esta área, los proyectos en la subdivisión predial existente que no sean de densificación se regirán por las normas del área E- Am5 (Edificación Aislada media Nº 5). En lo que respecta a proyectos de densificación, se aplicará el siguiente cuadro:
+Esta área comprende los terrenos situados dentro de la manzana comprendida entre San Damián, Av. Las Condes, San Francisco de Asís y Av. Costanera Sur, señalados como área E-Ae6 en el Plano MR-19-01.
+Dentro de esta área, los proyectos en la subdivisión predial existente que no sean de densificación se regirán por las normas del área E- Am5 (Edificación Aislada media Nº 5). En lo que respecta a proyectos de densificación, se aplicará el siguiente cuadro:
 Área E-Ae6: Edificación Aislada especial Nº 6
 VER DIARIO OFICIAL 27.11.2007 PÁGINA 5
 Notas:
