@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Las disposiciones sobre evaluación, calificación y promoción escolar que contiene el presente reglamento se aplicarán a partir del año lectivo 2008, conforme a la gradualidad de la aplicación del nuevo marco curricular establecida en el artículo 4º del decreto Nº 239, de 2004.
