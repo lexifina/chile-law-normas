@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en Grado de Comendador a la académica señora Erika Himmel König, en reconocimiento a su extensa trayectoria en el ámbito de la educación, tanto a nivel nacional como internacional.
