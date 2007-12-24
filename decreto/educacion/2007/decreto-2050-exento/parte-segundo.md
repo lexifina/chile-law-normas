@@ -1,0 +1,1 @@
+Artículo segundo: Las labores de mantención, reparaciones e intervenciones de rutina que se deban realizar en los bienes señalados en el artículo anterior no requerirán autorización previa del Consejo de Monumentos Nacionales.
