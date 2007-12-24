@@ -1,0 +1,1 @@
+Artículo segundo: Provéanse los tres (3) cargos de Jefe del Departamento de Administración Regional, grado 8º EUS, con desempeño en las Secretarías Ministeriales de Educación de la IV, V y VII Región, a través de Concurso Público.
