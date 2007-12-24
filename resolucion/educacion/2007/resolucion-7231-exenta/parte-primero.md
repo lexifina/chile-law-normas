@@ -1,0 +1,1 @@
+Artículo primero: Declárase parcialmente desierto el Llamado a Concurso Interno efectuado por la resolución exenta de Educación Nº 1.599, de 2007, para proveer los cargos de Jefe del Departamento de Administración Regional, grado 8º EUS, con desempeño en las Secretarías Ministeriales de Educación de la IV, V, VII y XII Región.
