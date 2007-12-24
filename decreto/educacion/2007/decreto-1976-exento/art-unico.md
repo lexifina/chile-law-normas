@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el Santuario Inmaculada Concepción de Corinto, ubicado en la comuna de Pencahue, provincia de Talca, VII Región del Maule.
+Que, el área protegida posee una superficie de 9.130 m2, que corresponden al predio donde se emplaza el Santuario, que corresponden a 1.008 m2 construidos y una plaza, como se indica en el polígono señalado en el plano que forma parte del presente decreto.
