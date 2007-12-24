@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto la designación de don Alexis Corona Contador como administrador provisional del Colegio Ciudad de Paz, de Viña del Mar, dispuesta por resolución exenta Nº 3.806, de 2007, de esta Subsecretaría, dado que dicho establecimiento educacional dejó de tener reconocimiento oficial a contar del 1 de agosto de 2007.
