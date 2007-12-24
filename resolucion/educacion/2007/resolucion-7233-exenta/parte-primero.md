@@ -1,0 +1,1 @@
+Artículo primero: Declárase parcialmente desierto el Llamado a Concurso Interno efectuado por la resolución exenta de Educación Nº 1.600, de 2007, para proveer los cargos de Jefe del Departamento de Planificación Regional, grado 8º EUS, con desempeño en las Secretarías Ministeriales de Educación de la IV, VII y XII Región.
