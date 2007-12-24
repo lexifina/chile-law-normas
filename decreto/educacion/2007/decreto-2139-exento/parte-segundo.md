@@ -1,0 +1,1 @@
+Artículo segundo: Las labores de mantención, reparaciones e intervenciones de rutina que se realicen en los elementos protegidos por el presente decreto no requerirán autorización previa del Consejo de Monumentos Nacionales.
