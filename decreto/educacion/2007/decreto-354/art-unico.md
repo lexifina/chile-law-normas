@@ -1,0 +1,1 @@
+Artículo único: Prorrógase la designación, a contar del 28 de octubre de 2007, por un período legal de tres años, a don Gastón Fernández Montero, en representación de la Sociedad Chilena de Historia y Geografía, como miembro del Consejo de Monumentos Nacionales.
