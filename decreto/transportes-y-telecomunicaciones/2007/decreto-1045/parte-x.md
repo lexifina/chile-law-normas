@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Conect S.A., RUT Nº96.965.220-K, con domicilio en Manquehue Sur Nº 520, piso 1, -comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para aumentar el plazo de inicio de servicio a 24 meses, correspondiente a la Fase 2, autorizado mediante decreto supremo Nº 193 de 2002 y modificado por los decretos supremos Nº 435 de 2003 y Nº 509 de 2005, todos del Ministerio de Transportes y Telecomunica-ciones.
+El plazo está referido a la fecha de publicación en el Diario Oficial del presente decreto.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan LAS telecomunicaciones, en lo que le sean aplicables.
