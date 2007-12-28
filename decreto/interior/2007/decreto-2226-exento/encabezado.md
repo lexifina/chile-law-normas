@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS EN LOS TÉRMINOS QUE SEÑALA
+Santiago, 21 de noviembre de 2007.- Hoy se decretó lo que sigue:
+Núm. 2.226 exento.- Visto: El memorando Nº 461, de 9 de noviembre de 2007, de la señora Jefe de Servicios Generales del Ministerio del Interior; el oficio Ord. Nº 1.771, de 9 de noviembre de 2007, de la señora Gobernadora Provincial de Cautín; lo dispuesto en el decreto ley Nº 799, de 1974 y sus modificaciones, del Ministerio del Interior; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº 26, de abril de 2003, de Hacienda e Interior y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55 de 1992 y sus modificaciones, ambas de la Contraloría General de la República, y
+Considerando: Que atendidas las exigencias propias del cargo y gestión de los Intendentes Regionales y de Gobernadores Provinciales y actividades y tareas que se desarrollan y que se extienden habitualmente a días y horas inhábiles, y motivos de seguridad y libre desplazamiento en el ejercicio de aquellas labores,
+Decreto:
