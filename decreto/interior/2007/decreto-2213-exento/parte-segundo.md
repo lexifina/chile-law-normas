@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 1.413, de 27 de agosto de 2004, del Ministerio del Interior, respecto del vehículo asignado entonces al uso del Fiscal Regional de la Región Metropolitana Sur, por haber sido dado de baja.
