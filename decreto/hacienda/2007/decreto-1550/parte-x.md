@@ -1,0 +1,2 @@
+Desígnase a don José Fernando de Gregorio Rebeco, RUT Nº 7.040.498-2, Presidente del Consejo del Banco Central de Chile, a contar desde el 7 de diciembre de 2007 y por el tiempo que le reste como consejero de dicho organismo.
+El señor De Gregorio Rebeco, por razones de buen servicio, asumirá las funciones en que se le nombra en la fecha señalada, sin esperar la total tramitación del presente decreto.
