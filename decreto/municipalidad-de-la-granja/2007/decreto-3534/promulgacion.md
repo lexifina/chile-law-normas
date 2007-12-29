@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese en extracto en el Diario Oficial el presente decreto y en la página Web de La Granja.- Galo Ojeda Gutiérrez, Alcalde Subrogante.- Patricio Fuentes Angulo, Secretario Municipal Subrogante.
