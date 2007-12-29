@@ -1,0 +1,10 @@
+1º Apruébase la modificación al Plan Regulador
+Comunal de Puerto Varas contenida en el proyecto de
+Enmienda al Plan Regulador Comunal de Puerto Varas,
+Sector Plaza Oriente; en la zona y aspectos que se
+indican a continuación:
+Artículo 1.- Apruébese la Enmienda al Plan Regulador Comunal de Puerto Varas, aprobado por resolución Nº 2, del 2 de enero de 1990, del Secretario Regional Ministerial de Vivienda y Urbanismo X Región, en el sentido de aumentar en un sector de la Zona T1 existente el coeficiente de constructibilidad y de ocupación de suelo en el máximo contemplado en la Ordenanza General de Urbanismo y Construcciones en un 30% con respecto a la normativa en vigencia, manteniéndose las demás normas urbanísticas del área primitiva las cuales se conservan y se deben aplicar integralmente, de acuerdo a la Enmienda al Plan Regulador Comunal vigente de Puerto Varas, graficada en el plano código PRC-PVAR-01-2007, Sector Plaza Oriente, inscrita dentro del micro polígono de estudio 1-5-6-7-1; su Memoria Explicativa Complementaria y Ordenanza, situación que se aprueba de acuerdo a los artículos que más adelante se exponen.
+Artículo 2.- Modifíquense los coeficientes de constructibilidad y de ocupación de suelo de un sector de la Zona T1 existente circunscrita en el micro polígono 1-5-6-7-1, en el máximo contemplado en la Ordenanza General de Urbanismo y Construcciones de un 30% con respecto a la normativa en vigencia, quedando de la siguiente forma:
+Coeficiente de Constructibilidad: 3,380 Coeficiente de Ocupación de Suelo: 0,975.
+Manteniéndose las demás normas urbanísticas del área primitiva las cuales se conservan y se deben aplicar integralmente, conforme a lo establecido en el polígono graficado en el plano mencionado en el artículo 1 precedente, quedando ésta definida como Zona T1a.
+Artículo 7.- Remítase copia del presente decreto, Memoria Explicativa, Ordenanza y Plano según corresponda, a la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Los Lagos, a la División de Desarrollo Urbano del mismo Ministerio, de acuerdo a lo previsto en el artículo 2.1.13 de la Ordenanza General de Urbanismo y Construcciones.
