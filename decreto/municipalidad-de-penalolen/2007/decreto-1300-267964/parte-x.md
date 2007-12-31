@@ -1,0 +1,10 @@
+1.- Agréguese un Artículo Segundo bis a la Ordenanza Local sobre entretenimientos electrónicos, Flippers, Billares y Pool de la Comuna de Peñalolén que estipulará lo siguiente:
+Artículo Segundo bis: En el evento que en los establecimientos regulados por la presente Ordenanza, se incluya la mantención de máquinas de habilidad o destreza, éstas deberán mantenerse en un lugar aislado.
+Tales máquinas se regirán por la Ordenanza de Máquinas de Habilidad o Destreza, en que se pueda obtener ganancia de dinero para el usuario, salvo en lo que respecta al número máximo de máquinas por local, el que en estos establecimientos no estará limitado.
+La mantención de estas máquinas estará afecta al pago de un derecho por máquina ascendente a 1,5 .U.T.M. semestral.
+2.- Para efectos de la aplicación del nuevo artículo segundo bis, adiciónese las disposiciones transitorias primera y segunda que establecen lo siguiente:
+Disposiciones Transitorias
+Primera: La presente modificación de Ordenanza entrará en vigencia a contar del mes de enero de 2008. Sin perjuicio de lo anterior, los comerciantes que posean máquinas de destreza instaladas sin autorización, dispondrán de un plazo de sesenta días para ajustarse a las disposiciones de la presente Ordenanza.
+Segunda: En el evento que las máquinas existentes contravengan las disposiciones de la presente Ordenanza, la Municipalidad ordenará al comerciante que las posee, su retiro dentro del plazo de treinta días, bajo apercibimiento de que la Municipalidad proceda al retiro a costa del propietario, presumiendo como tal al titular de la patente comercial del local o propietario del inmueble respectivo, sin perjuicio de cursar las denuncias respectivas al juzgado de Policía Local.
+3.- Las modificaciones introducidas en la Ordenanza Local sobre Entretenimientos Electrónicos, Flippers, Billares y Pool de la Comuna de Peñalolén, comenzará a regir a partir del mes de enero de 2008.
+4.- Publíquese en el Diario Oficial la modificación a la Ordenanza Local sobre Entretenimientos Electrónicos, Flippers, Billares y Pool de la Comuna de Peñalolen.
