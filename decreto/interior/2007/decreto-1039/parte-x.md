@@ -1,0 +1,4 @@
+1. Nómbrase a contar del 8 de octubre de 2007, como Gobernadora Provincial titular del Tamarugal, grado 3º EUR en el escalafón del Servicio de Gobierno Interior, a la Geógrafa doña Gabriela Minleng Hip Hidalgo (9.943.356-6), quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales de la señora Hip Hidalgo se encuentran registrados en la Contraloría General de la República.
+4. Impútese, el gasto correspondiente, al ítem 05.02.01.21.01.004, del Presupuesto del Servicio de Gobierno Interior.
