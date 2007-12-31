@@ -1,0 +1,2 @@
+1º.- Se suspende por el plazo de un año a doña Luzmira López Cousinard, cédula nacional Nº 6.615.908-6, y don Francisco Fernández Canales, cédula nacional Nº 6.076.656-8, para actuar como representantes legales de personas jurídicas sostenedoras de establecimientos educacionales, de conformidad con el artículo 52 del DFL Nº 2, de 1998, de Educación.
+2º.- La notificación del presente decreto a doña Luzmira López Cousinard y a don Francisco Fernández Canales, se entenderá efectuada a través de la publicación de este acto administrativo en el Diario Oficial.
