@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 8 de octubre de 2007, como Gobernador Provincial titular de Arica, grado 3º EUR. del Escalafón del Servicio de Gobierno Interior, a don Luis Eduardo Gutiérrez Torres (4.060.940-7), quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2. Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales del señor Gutiérrez Torres se encuentran registrados en la Contraloría General de la República.
+4. Impútese, el gasto correspondiente, al ítem 05.02.01.21.01.004, del Presupuesto del Servicio de Gobierno Interior.
