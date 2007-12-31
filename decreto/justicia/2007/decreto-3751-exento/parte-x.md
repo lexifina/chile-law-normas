@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Buzos Tácticos Tridente", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de agosto de 2006 y 17 de mayo de 2007, otorgadas ante los Notarios Públicos de Valparaíso, don Eduardo Bravo Ubilla, la primera y don Osvaldo Valdés Matus, suplente del titular don Eduardo Bravo Ubilla, la última.
