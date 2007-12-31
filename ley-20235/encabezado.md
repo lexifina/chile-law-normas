@@ -1,0 +1,4 @@
+LEY NÚM. 20.235
+REGULA LA FIGURA DE LAS PERSONAS COMPETENTES Y CREA LA COMISIÓN CALIFICADORA DE COMPETENCIAS DE RECURSOS Y RESERVAS MINERAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
