@@ -1,0 +1,4 @@
+1º Amplíase la autorización a la empresa CESMEC Ltda., RUT 81.185.000-4, con domicilio en Av. Marathon Nº 2595, comuna de Macul, representada por el Sr. Eugenio Ossa Soffia, como Laboratorio de Ensayos de los productos eléctricos detallados en el Considerando 1º, según el alcance de la acreditación otorgada por el Instituto Nacional de Normalización, INN, señalada en el Considerando 2º precedente.
+2º La presente autorización será válida sólo para ensayar los productos señalados en el Considerando 1º, pertenecientes a las clases climáticas SN (templado extendido) y N (templado).
+3º La presente resolución será válida mientras el Laboratorio de Ensayos cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+4º Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
