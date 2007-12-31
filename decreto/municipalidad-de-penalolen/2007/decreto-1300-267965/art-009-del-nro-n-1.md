@@ -1,0 +1,1 @@
+Artículo 9°: En el evento de otorgarse el permiso requerido, la Municipalidad la inscribirá en un Registro correlativo de inscripción, debiendo el solicitante mantener en lugar visible el permiso otorgado por el Municipio, en que conste el número de registro municipal, modelo de máquina, fecha de otorgamiento y vigencia del permiso y lugar en que debe emplazarse.
