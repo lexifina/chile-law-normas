@@ -1,0 +1,8 @@
+PROPONE MODIFICACIÓN DE ÁREAS APROPIADAS PARA EL EJERCICIO DE LA ACUICULTURA EN LA XI REGIÓN
+Núm. 3.614 exenta.- Valparaíso, 21 de diciembre de 2007.- Visto: lo informado por el Departamento de Acuicultura de esta Subsecretaría mediante Memorándum (D.AC.) Nº 259 de fecha 8 de noviembre de 2007 y en el Informe Técnico N° 1472 de fecha 9 de noviembre de 2007; los Oficios D. SHOA. ORDINARIO N° 13.000/24/201 de fecha 12 de septiembre de 2005, N° 13.000/24/163, de fecha 12 de agosto de 2006 y N° 13.000/24/205 de fecha 19 de octubre de 2006; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. N° 359 de 1994, N° 100 de 1995, N° 350 de 1996, N° 27 y N° 153, ambos de 2004, todos del Ministerio de Defensa Nacional.
+Considerando:
+Que mediante D.S. N° 153 de 2004, del Ministerio de Defensa Nacional, se declaró áreas de usos preferentes específicos en los espacios del borde costero del litoral de la XI Región de Aysén del General Carlos Ibáñez del Campo.
+Que el numeral 4. del D.S. antes individualizado, establece que la Subsecretaría de Pesca elaborará los informes técnicos que permitan la desafectación de las áreas aptas para el ejercicio de la acuicultura señaladas en el anexo 4ª de la Memoria de Zonificación.
+Que asimismo la Memoria de Zonificación del D.S. N° 153 de 2004, antes señalado comprende zonas de afectación de áreas apropiadas para el ejercicio de la acuicultura.
+Que en virtud de lo anterior se proponen las siguientes modificaciones a las áreas apropiadas para el ejercicio de la acuicultura de la XI Región de Aysén del General Carlos Ibáñez del Campo.
+Resuelvo:
