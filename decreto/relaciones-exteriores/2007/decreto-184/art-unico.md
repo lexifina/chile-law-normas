@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre los Privilegios e Inmunidades del Tribunal Internacional del Derecho del Mar, adoptado en Nueva York, el 23 de mayo de 1997, por los Estados Partes de la Convención de las Naciones Unidas sobre el Derecho del Mar; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
