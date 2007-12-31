@@ -1,0 +1,1 @@
+Artículo segundo.- Las personas jurídicas a que se hace referencia en el inciso primero del artículo 6°, deberán constituir legalmente la Comisión Minera dentro de los noventa días siguientes a la entrada en vigencia de esta ley. Dicho plazo se podrá prorrogar, por igual término, por una sola vez.
