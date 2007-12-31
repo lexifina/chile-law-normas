@@ -1,0 +1,2 @@
+1º Modifíquese la Resolución Exenta N° 1385, de 2007, en el sentido que el Ministerio de Transportes y Telecomunicaciones podrá ejercer la facultad para adecuar el mecanismo de reajustabilidad de las tarifas iniciales a usuarios a más tardar el 30 de abril de 2008.
+2º Reemplácese en el punto 3.3 del documento denominado "Mecanismo de Excepción", que acompaña la Resolución Exenta N° 44, de 2007, que forma parte integrante de dicha Resolución, la expresión "1 de enero de 2008", modificada mediante Resolución Exenta N° 1385, por "30 de abril de 2008".
