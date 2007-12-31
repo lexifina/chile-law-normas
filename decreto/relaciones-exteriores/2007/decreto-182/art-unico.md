@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Enmienda al Artículo I de la Convención sobre Prohibiciones o Restricciones del Empleo de Ciertas Armas Convencionales que Puedan Considerarse Excesivamente Nocivas o de Efectos Indiscriminados, adoptada en Ginebra, el 21 de diciembre de 2001; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
