@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República del Paraguay sobre Cooperación en Materia de Salud, suscrito en Santiago el 30 de agosto de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
