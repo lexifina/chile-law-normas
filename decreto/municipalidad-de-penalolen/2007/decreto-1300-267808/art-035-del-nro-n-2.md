@@ -1,0 +1,1 @@
+Artículo 35º: Todo comerciante en artículos alimenticios deberá acreditar, cuando fuere necesario, procedencia u origen de éstos, por medio de facturas o guías. Para los efectos de su examen bromatológico.
