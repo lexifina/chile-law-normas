@@ -1,0 +1,1 @@
+Artículo 33: Las entidades públicas o privadas que por Ley se encontraren exentas del pago de derechos municipales, deberán acreditar tal situación ante la Municipalidad con la documentación respectiva.
