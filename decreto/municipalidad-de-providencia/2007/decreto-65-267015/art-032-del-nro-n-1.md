@@ -1,0 +1,1 @@
+Artículo 32°: Las iglesias, hospitales públicos e instituciones de beneficiencia exentas del pago de patente municipal, que generen un volumen de basura superior a 60 litros de promedio diario, pagarán un 1% de los derechos por retiro de excedentes de basura.
