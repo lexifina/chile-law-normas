@@ -1,0 +1,1 @@
+3.- Derógase a contar del 1° de Enero de 2008 la Ordenanza N°11 de 11 de Octubre de 2001, sobre Condiciones necesarias para la fijación de tarifas del servicio domiciliario por extracción de basuras y exenciones total y parcial.-
