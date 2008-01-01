@@ -1,0 +1,1 @@
+Artículo 28º: Los locales que expenden encurtidos, frutas o legumbres conservados en vinagre, deberán hacerlo exhibiendo estas mercaderías en vitrinas u otros dispositivos similares que los proteja del medio ambiente.
