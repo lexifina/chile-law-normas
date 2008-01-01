@@ -1,0 +1,1 @@
+Artículo 9º: El trámite de obtención de permisos se hará a través de la Dirección de Operaciones e Inspección, Departamento de Inspección en primera instancia, y será otorgado finalmente por la Dirección Administración y Finanzas Municipal, Departamento de Rentas.
