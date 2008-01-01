@@ -1,0 +1,1 @@
+Artículo 26º: Cada puesto será identificado con un letrero pizarra provisto por el Municipio, donde se consigne el nombre del titular del permiso, número de rol del permiso, fotografía del titular y rubro. El letrero pizarra deberá estar ubicado en lugar visible al público.
