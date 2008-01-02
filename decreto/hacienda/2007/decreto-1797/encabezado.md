@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 793, DE 2004, QUE AUTORIZA A CORFO PARA CONTRAER OBLIGACIONES INDIRECTAS, COBERTURAS O SUBSIDIOS CONTINGENTES QUE SE INDICAN
+Núm. 1.797.- Santiago, 28 de diciembre de 2007.- Vistos: El artículo 25 de la ley 6.640, el artículo 10 letra l) del decreto supremo 360, de 1945, del ex Ministerio de Economía y Comercio, el artículo 44 del DL Nº 1.263, de 1975; el artículo 32 número 6° de la Constitución Política de la República de Chile; el artículo 3 del DL 1.056, de 1975; y los decretos supremos N° 793, de 2004, N° 583, de 2006, y N° 527, de 2007, todos del Ministerio de Hacienda.
+Decreto:
