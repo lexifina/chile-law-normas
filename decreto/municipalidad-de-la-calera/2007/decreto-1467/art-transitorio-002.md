@@ -1,0 +1,1 @@
+Artículo 2º: La Dirección de Obras Municipales deberá notificar a los beneficiarios a que se refiere el artículo anterior del contenido de la presente ordenanza y deberá prestarles la asesoría necesaria para que puedan regularizar su situación.
