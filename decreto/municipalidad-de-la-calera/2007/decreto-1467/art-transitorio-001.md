@@ -1,0 +1,1 @@
+Artículo 1º: Los beneficiarios que hayan obtenido autorizaciones para el cierre de calles o pasajes con anterioridad a la vigencia de la presente ordenanza, conservarán dichas autorizaciones en los términos en que hayan sido otorgadas, sin perjuicio de dar cumplimiento a lo establecido en el artículo 10º de la presente ordenanza.
