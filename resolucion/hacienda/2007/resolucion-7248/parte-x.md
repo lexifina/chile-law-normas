@@ -1,0 +1,1 @@
+Reemplaza instrucciones relativas a errores y márgenes de tolerancia por diferencias de peso de las mercancías registradas en los controles de ingreso a zona primaria y el efectivamente embarcado, estableciéndose un procedimiento para declarar y subsanar dichas diferencias y errores.
