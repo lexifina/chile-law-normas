@@ -1,0 +1,1 @@
+1.- Fíjase la tarifa de aseo Municipal para el año 2008 en la cantidad de $24.628 (veinticuatro mil seiscientos veintiocho pesos), siendo la cuota trimestral de $6.157 (seis mil ciento cincuenta y siete pesos).
