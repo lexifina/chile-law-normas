@@ -1,0 +1,106 @@
+1.- Para el período comprendido entre el 1° de enero y el 31 de diciembre de 2008, la distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta, Sardina común y Jurel, correspondiente a la X Región, antes denominada Área Sur de la X Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, se efectuará de la siguiente manera:
+A) Pesquería artesanal de Anchoveta
+Organización Ene-Jun Jul-Dic Total
+Asociaciones de
+Armadores Artesanales
+de la Décima
+Región A.G., Registro
+de Asociación Gremial
+156-10 6.665 1.666 8.331
+Asociación de Armadores
+Cerqueros de Chiloé A.G.,
+Registro de Asociaciones
+Gremiales 3532 257 64 321
+Sindicato de Armadores y
+Tripulantes Cerqueros de la
+Isla de Chiloé, Registro
+Sindical Único 10.04.214 211 53 264
+Sindicato de Trabajadores
+Independientes Pescadores
+Artesanales Caleta San
+Rafael, Registro Sindical
+Único 10.01.0573 552 138 690
+Pescadores artesanales
+no afiliados a las
+organizaciones
+de pescadores artesanales
+antes individualizadas, sea
+que estén afiliados a
+otras organizaciones
+o no integren
+ninguna organización 99 25 124
+B) Pesquería artesanal de Sardina común
+Organización Ene-Jun Jul-Dic Total
+Asociaciones de Armadores
+Artesanales de la Décima
+Región A.G., Registro de
+Asociación Gremial 156-10 6.586 1.647 8.233
+Asociación de Armadores
+Cerqueros de Chiloé A.G.,
+Registro de Asociaciones
+Gremiales 3532 415 104 519
+Sindicato de Armadores y
+Tripulantes Cerqueros de la
+Isla de Chiloé, Registro
+Sindical Único 10.04.214 187 47 234
+Sindicato de Trabajadores
+Independientes Pescadores
+Artesanales Caleta San
+Rafael, Registro Sindical
+Único 10.01.0573 531 133 664
+Pescadores artesanales no
+afiliados a las organizaciones
+de pescadores artesanales
+antes individualizadas, sea
+que estén afiliados a otras
+organizaciones o no integren
+ninguna organización 88 21 109
+C) Pesquería artesanal de Jurel
+Organización Ene-Mar Abr-Jun Jul-Sep Oct-Dic Total
+Asociaciones
+de Armadores
+Artesanales
+de la Décima
+Región A.G.,
+Registro de
+Asociación
+Gremial
+156-10 5.470 1.367 1.367 5.470 13.674
+Asociación de
+Armadores
+Cerqueros de
+Chiloé A.G.,
+Registro de
+Asociaciones
+Gremiales
+3532 0,451 0,113 0,113 0,451 1,128
+Sindicato de
+Armadores y
+Tripulantes
+Cerqueros de
+la Isla de
+Chiloé, Registro
+Sindical Único
+10.04.214 22 5 5 22 54
+Pescadores
+artesanales no
+afiliados a las
+organizaciones
+de pescadores
+artesanales antes
+individualizadas,
+sea que estén
+afiliados a otras
+organizaciones o no
+integren ninguna
+organización 145 36 36 145 362
+2.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
+3.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
+4.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 1º de la presente resolución se regirán por las siguientes reglas:
+a) Una vez agotada la fracción autorizada de Anchoveta conforme al numeral 1.- de la presente resolución, se permitirá su captura en calidad de fauna acompañante en la pesca dirigida a Sardina común hasta un 20% medido en peso por viaje de pesca, conforme lo indicado en el decreto exento Nº 1787 de 2007, citado en Visto. Las capturas efectuadas en esta calidad se imputarán a prorrata a las fracciones autorizadas para los períodos siguientes conforme a la presente resolución. La misma regla se aplicará respecto de las fracciones autorizadas de Sardina común;
+b) En el evento que las fracciones señaladas en el numeral 1.- de la presente resolución sean extraídas antes del término del respectivo período autorizado, se deberán suspender las actividades extractivas sobre el recurso respectivo.
+Durante la suspensión de actividades pesqueras extractivas artesanales se permitirá la captura de Sardina común o Anchoveta, según corresponda, destinada a carnada. Para estos efectos, las embarcaciones artesanales inscritas en las señaladas pesquerías deberán cumplir con las normas de fiscalización que establezca el Servicio Nacional de Pesca.
+Las capturas efectuadas conforme la excepción establecida en el inciso anterior, se descontarán de las fracciones asignadas en el numeral 1.- de la presente resolución, autorizadas para ser extraídas en el período siguiente;
+c) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados;
+d) Los excesos en la extracción de la fracción autorizada en el período respectivo se descontarán de la fracción autorizada para el periodo siguiente a la misma organización, y
+e) Los remanentes no capturados de la fracción autorizada en el período respectivo acrecentarán a la fracción autorizada para el período siguiente a la misma organización.
