@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo de Justicia Nº 541 de 30 de julio de 2007, que aprobó como edición Oficial del Código Orgánico de Tribunales el texto actualizado a esa fecha por la Editorial Jurídica de Chile, en el sentido que en su considerando 2º debe decir "Código Orgánico de Tribunales", y no "Código Tributario", como se indica en dicho decreto.
