@@ -1,0 +1,1 @@
+Artículo primero: Apruébese la prórroga del plazo establecido en el artículo Primero Transitorio de la resolución exenta CNE Nº 386, de junio de 2007, en su inciso primero, a 6 meses, contados desde la publicación en el Diario Oficial de la mencionada resolución Nº 386. En consecuencia, el nuevo plazo vence el día 21 de enero de 2008.
