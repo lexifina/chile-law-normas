@@ -1,0 +1,1 @@
+Artículo 13 bis.- Los centros de cultivo con sistemas de producción intensivos deberán mantener una distancia mínima de 2.778 metros respecto de parques marinos o reservas marinas. Los centros de cultivo con sistemas de producción extensivos deberán mantener una distancia mínima de 400 metros respecto de dichas áreas.
