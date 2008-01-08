@@ -1,0 +1,1 @@
+Artículo 19º: El Consejo podrá delegar en el Jefe del Servicio la facultad de acoger o denegar solicitudes de beneficios, de otras prestaciones y de préstamos, hasta por los respectivos montos que fije el Consejo en la tabla anual de beneficios.
