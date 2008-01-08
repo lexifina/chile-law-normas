@@ -1,0 +1,2 @@
+Artículo 15º: Para conceder un préstamo, el Consejo considerará las posibilidades de recuperación de los dineros prestados y será requisito indispensable constituir garantía de dos codeudores solidarios, que sean funcionarios de planta o contrata de la Institución y cuya solvencia será calificada por dicho Consejo. En el caso de préstamos médicos sólo se exigirá constituir la referida garantía para aquellos préstamos superiores a 8 UF.
+Para solicitar cualquier tipo de préstamo, el afiliado deberá tener por lo menos seis meses de afiliación ininterrumpida al Servicio.
