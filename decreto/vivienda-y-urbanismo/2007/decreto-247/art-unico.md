@@ -1,0 +1,2 @@
+Artículo único. Modifícase el D.S. Nº 111 (V. y U.), de 2007, en el sentido de agregar el siguiente número a su artículo 2º.:
+"4.- Que se trate de una vivienda de conjuntos habitacionales de viviendas Serviu o Serviu-Banca emplazados en las comunas de Tocopilla, María Elena, Calama, localidad de Quillagua o poblados interiores de la región de Antofagasta, que hubiere resultado afectada a consecuencia del sismo ocurrido en esa región.". Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
