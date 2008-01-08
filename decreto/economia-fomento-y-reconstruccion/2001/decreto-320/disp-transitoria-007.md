@@ -1,0 +1,1 @@
+Artículo séptimo transitorio: La distancia mínima a que se refiere el artículo 13 bis no será exigible a las solicitudes acogidas a trámite por el Servicio con antelación a la publicación del presente decreto supremo, ni a las que se hubieren otorgado con anterioridad a él.
