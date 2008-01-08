@@ -1,0 +1,6 @@
+Artículo 14º: El Servicio podrá conceder los préstamos no reajustables que a continuación se señalan, cuando sus recursos financieros lo permitan:
+a) Préstamos médicos: Se otorgarán como complemento de las ayudas económicas a que se refiere el artículo 7º de este Reglamento, por las prestaciones médicas de los afiliados y cargas familiares.
+Estos préstamos se concederán de acuerdo a las necesidades de los afiliados, pudiéndose otorgar varios, todos debidamente acreditados con documentación de las prestaciones médicas. Para conceder estos préstamos el Servicio considerará la capacidad del afiliado para su restitución.
+b) Préstamos de auxilio: Se otorgarán ante problemas económicos, gastos imprevistos y otros debidamente justificados.
+c) Préstamos habitacionales: Se otorgarán por una sola vez al afiliado para complementar ahorro para la vivienda, absorber gastos operacionales de adquisición de la vivienda y para financiar gastos por terminación o ampliación de la vivienda.
+El monto máximo de los préstamos antes señalados será determinado anualmente por el Consejo y su reintegro deberá efectuarse en un plazo no superior a 12 meses, salvo en casos especiales que ameriten un plazo mayor, con acuerdo del Consejo.
