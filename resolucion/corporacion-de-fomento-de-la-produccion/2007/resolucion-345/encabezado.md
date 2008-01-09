@@ -1,0 +1,13 @@
+MODIFICA RESOLUCIÓN (A) Nº 67, DE 2007, RELATIVA AL COMITÉ DE ASIGNACIÓN DE FONDOS Y COMITÉS DE ASIGNACIÓN ZONAL DE FONDOS
+Santiago, 6 de diciembre de 2007.- Hoy se resolvió lo que sigue:
+Núm. 345.- Visto:
+1. Lo dispuesto en la ley Nº 20.174 y ley Nº 20.175, que crean la XIV Región de Los Ríos, capital Valdivia, y la XV Región de Arica y Parinacota, capital Arica, respectivamente.
+2. Que mediante el Acuerdo de Consejo Nº 2.454, de 5 de octubre de 2007, ejecutado por la resolución (E) Nº 1.338, de 17 de octubre del mismo año, se crearon las nuevas Direcciones Regionales de CORFO en las regiones de Los Ríos y de Arica y Parinacota, con sede en las respectivas capitales regionales.
+3. Lo dispuesto en el Acuerdo de Consejo Nº 2.465, de 9 de noviembre de 2007, ejecutado por la resolución (E) Nº1.612, de 26 de noviembre del presente.
+4. Las características geográfico-económicas y empresariales de las citadas regiones.
+5. El Acuerdo de Consejo Nº 2.455, de 5 de octubre de 2007, que creó el "Fondo para el Financiamiento de Programas de Formación para la Competitividad" - FOPAC, cuyo numeral 7º establece que corresponderá al Comité de Asignación de Fondos - CAF la facultad de resolver la aprobación y asignación de recursos para la realización de las actividades y subvenciones que contemple el Fondo.
+6. El Acuerdo de Consejo Nº 2.444, de 3 de mayo de 2007, que crea el instrumento para el Fortalecimiento de Clusters, destinado a apoyar la coordinación y articulación de proyectos y acciones vinculadas a los sistemas productivos integrados que emerjan a la luz de las prioridades nacionales, cuyo numeral 3º establece que corresponderá al Comité de Asignación de Fondos - CAF la facultad de resolver la aprobación de los Clusters que postulen al Instrumento y asignar los recursos necesarios para la ejecución del respectivo Plan de Acción.
+7. Que conforme a lo dispuesto en el inciso séptimo del artículo 3º de la ley Nº 19.880, las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+8. La resolución (A) Nº 67, de 15 de febrero de 2007, que aprueba el Reglamento del Comité de Asignación de Fondos - CAF y de los Comités de Asignación Zonal de Fondos - CAZ.
+9. Las facultades que me otorga el Acuerdo de Consejo Nº 2.305, de 2004 y sus modificaciones posteriores; lo dispuesto en el Reglamento General de la Corporación; y lo establecido en la resolución Nº 55, de 1992, de la Contraloría General de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520, de 1996, y sus modificaciones posteriores, todas emanadas del mismo organismo.
+Resuelvo:
