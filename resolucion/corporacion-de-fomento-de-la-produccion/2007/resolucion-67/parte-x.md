@@ -22,26 +22,36 @@ TODOCHILE en las fases de pertinencia y asignación de fondos, previo conocimien
 16.- Recomendar criterios de asignación de los recursos para los demás programas de la Corporación con la finalidad de mantener una adecuada coordinación de sus actividades.
 17.- Nombrar un Presidente para cada Comité de Asignación Zonal de Fondos-CAZ, de entre sus Directores Regionales Titulares, definiendo además su subrogación.
 18.- Nombrar sus representantes ante los Comités Zonales.
+19.- Resolver la aprobación y asignación de recursos para la realización de las actividades y subvenciones que contemple el Fondo para el Financiamiento de Programas de Formación para la Competitividad - FOPAC.
+20.- Resolver la aprobación de los Clusters que postulen al Instrumento para el Fortalecimiento de Clusters y asignar los recursos necesarios para la ejecución del respectivo Plan de Acción.
 El Comité sesionará con asistencia de a lo menos cuatro de sus miembros; será presidido por el Vicepresidente Ejecutivo, y en caso de ausencia de éste por quien lo subroga legalmente; adoptará acuerdos por mayoría y se reunirá cada vez que sea convocado por su Presidente a través de la Secretaría Ejecutiva, la que estará radicada en la Gerencia Corporativa.
 2º. COMITES DE ASIGNACION ZONAL DE FONDOS-CAZ.
-1.- Existirán cinco Comités de Asignación Zonal de Fondos: Norte, Metropolitano, Centro, Sur y Austral, los que estarán integrados por el o los Directores Regionales de CORFO de las regiones que para cada uno de ellos se indica, más uno o más miembros designados por el Comité de Asignación de Fondos-CAF:
-Comité de Asignación Zonal de Fondos Norte, CAZ-NORTE:
-* Región de Tarapacá
-* Región de Antofagasta
-* Región de Atacama
-* Región de Coquimbo
-Comité de Asignación Zonal de Fondos Metropolitano, CAZ-METROPOLITANO:
-* Región Metropolitana de Santiago
-Comité de Asignación Zonal de Fondos Centro, CAZ-CENTRO:
-* Región de Valparaíso
-* Región del Libertador General Bernardo O'Higgins * Región del Maule
-Comité de Asignación Zonal de Fondos Sur, CAZ-SUR:
-* Región del Bío Bío
-* Región de La Araucanía
-Comité de Asignación Zonal de Fondos Austral, CAZ-AUSTRAL:
-* Región de Los Lagos
-* Región de Aysén del General Carlos Ibáñez del Campo
-* Región de Magallanes y Antártica Chilena.
+1.- Existirán cinco Comités de Asignación Zonal de Fondos: Norte, Metropolitano, Centro, Sur y Austral, los que estarán integrados por el o los Directores Regionales de CORFO de las regiones que para cada uno de ellos se indica, más uno o más miembros designados por el Comité de Asignación de Fondos - CAF:
+Comité de Asignación Zonal de Fondos Norte,
+CAZ - Norte:
+. Región de Arica y Parinacota
+. Región de Tarapacá
+. Región de Antofagasta
+. Región de Atacama
+. Región de Coquimbo
+Comité de Asignación Zonal de Fondos
+Metropolitano, CAZ - Metropolitano:
+. Región Metropolitana de Santiago
+Comité de Asignación Zonal de Fondos Centro,
+CAZ - Centro:
+. Región de Valparaíso
+. Región del Libertador General Bernardo O'Higgins
+. Región del Maule
+Comité de Asignación Zonal de Fondos Sur, CAZ -
+Sur:
+. Región del Bío-Bío
+. Región de la Araucanía
+. Región de Los Ríos
+Comité de Asignación Zonal de Fondos Austral, CAZ - Austral:
+. Región de Los Lagos
+. Región de Aysén del General Carlos Ibáñez
+del Campo
+. Región de Magallanes y Antártica Chilena.
 2.- Se delega en estos Comités las siguientes facultades:
 a) La aprobación y asignación de recursos, por unanimidad, para los Programas y Proyectos de Fomento de cada Dirección Regional que lo integran, con excepción de aquellos Programas y Proyectos de Fomento cuya aprobación y asignación de recursos corresponde a los Comités Agencias Regionales de Desarrollo Productivo. Se exceptúan también los Programas Territoriales Integrados y los Programas del Fondo de Desarrollo y Modernización de Microempresas, respecto de los cuales los CAZ deben formular al CAF su recomendación.
 b) El conocimiento y la aprobación, por unanimidad, de los Subsidios a Estudios de Preinversión o de Asesorías especializadas en la Etapa de Preinversión del Programa de Promoción y Atracción de Inversiones a Regiones - TODOCHILE de cada Dirección Regional que lo integran, así como la asignación de recursos para su realización. Se delega también en los CAZ la facultad de tomar conocimiento de los Programas de Inversión Regionales que postulen al Programa de Promoción y Atracción de Inversiones a Regiones - TODOCHILE de cada Dirección Regional que lo integran, y formular al CAF su recomendación.
@@ -56,6 +66,6 @@ Se delega en este Comité el conocimiento y la aprobación, por unanimidad, de l
 En caso que por ausencia o impedimento alguno de los miembros del Comité no pueda firmar el Acta, el Secretario dejará constancia escrita de tal circunstancia.
 Los Secretarios de los Comités deberán realizar las citaciones y redactar las actas de las sesiones con los respectivos acuerdos, para que, por quien corresponda, se dicten las resoluciones y ejecuten los acuerdos que procedan.
 4º. EJECUCION DE SUS ACUERDOS.
-1.- Serán ejecutados por el Gerente Corporativo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 1, 15, 16, 17 y 18, y en el artículo 2º numeral 6.
-2.- Serán ejecutados por el Gerente de Fomento los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 2, 3, 4, 5 y 7.
+1.- Serán ejecutados por el Gerente Corporativo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 1, 15, 16, 17, 18 y 20, y en el artículo 2º numeral 6. 2.- Serán ejecutados por el Gerente de Fomento los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 2, 3, 4, 5 y 7.
 3.- Serán ejecutados por el Director Regional que presentó el Programa o Proyecto, los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 6, 8, 9, 10, 11, 12, 13 y 14, y en el artículo 2º numerales 2 y 3.
+4.- Serán ejecutados por el Gerente de Inversión y Desarrollo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numeral 19.
