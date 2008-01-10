@@ -1,0 +1,1 @@
+1º. Amplíase hasta el 27 de enero de 2008 el plazo para dar inicio a las obras del Proyecto "Ramón Angel Jara", de la comuna de Quilpué, 16 familias, cuya EGIS es la Consultora SCAA, beneficiado en selección de junio de 2007 del Fondo Solidario de Vivienda de la Región de Valparaíso.
