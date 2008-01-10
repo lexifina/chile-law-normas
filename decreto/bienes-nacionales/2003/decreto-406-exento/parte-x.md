@@ -1,8 +1,10 @@
 I.- Adjudícase la concesión onerosa directa a la sociedad Nueva Almería S.A., RUT 96.956.300-2, los inmuebles fiscales ubicados en el lugar denominado La Huayca-Matilla, comuna de Pozo Almonte, provincia Iquique, I Región de Tarapacá, inscritos en mayor cabida a Fs. 1.388 vta. Nº 1.365, Registro de Propiedad de 1983, CBR de Pozo Almonte, de una superficie total de 1.668,38 Hás., Plano Nº I-2-5421-CR.
 Deslindes y superficies de cada lote:
 LOTE Nº 18 (Superf. 32,40 Hás.); NORTE, camino público a La Huayca y a Matilla, en 775,00 metros; ESTE, camino vecinal proyectado, en 416,00 metros; SUR, Lote Nº 40, en 775,00 metros; y, OESTE, Lote Nº 17, en 416,00 metros.
-LOTE Nº 19 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 20, en 610,00 metros; SUR, Lote Nº 43, en 650,00 metros; y, OESTE, camino vecinal proyectado, en 610,00 metros.
-LOTE Nº 20 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 21, en 610,00 metros; SUR, Lote Nº 44, en 650,00 metros; y, OESTE, Lote Nº 19, en 610,00 metros.
+LOTE Nº 19 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 20, en 610,00 metros; SUR, Lote Nº 43, en 650,00 metros;
+y, OESTE, camino vecinal proyectado, en 610,00 metros.
+LOTE Nº 20 (Superf. 39,65 Hás.); NORTE, camino público a La Huayca y a Matilla, en 650,00 metros; ESTE, Lote Nº 21, en 610,00 metros; SUR, Lote Nº 44, en 650,00 metros;
+y, OESTE, Lote Nº 19, en 610,00 metros.
 LOTE Nº 21 (Superf. 40,87 Hás.); NORTE, camino público a La Huayca y a Matilla, en 670,00 metros; ESTE, camino vecinal proyectado, en 610,00 metros; SUR, Lote Nº 45, en 670,00 metros; y, OESTE, Lote Nº 20, en 610,00 metros.
 LOTE Nº 22 (Superf. 61,00 Hás.); NORTE, camino público a La Huayca y a Matilla, en 1.000,00 metros; ESTE, Lote Nº 23, en 610,00 metros; SUR, Lote Nº 46, en 1.000,00 metros; y, OESTE, camino vecinal proyectado, en 610,00 metros.
 LOTE Nº 23 (Superf. 61,00 Hás.); NORTE, camino público a La Huayca y a Matilla, en 1.000,00 metros; ESTE, camino vecinal proyectado, en 610,00 metros; SUR, Lote Nº 47, en 1.000,00 metros; y, OESTE, Lote Nº 22, en 610,00 metros.
