@@ -1,0 +1,1 @@
+Artículo cuarto: Autorízase a quienes suscriban el Convenio referido en el artículo primero de este decreto a aceptar estipulaciones de sumisión al derecho o Tribunales extranjeros, a renunciar a la inmunidad de ejecución y a señalar domicilio y designar mandatarios en el extranjero.
