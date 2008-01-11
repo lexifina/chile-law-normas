@@ -1,0 +1,1 @@
+Artículo quinto: Permítese reconocer como parte de los recursos de la contrapartida local al Programa contenido en el Contrato a los gastos efectuados desde el 21 de febrero de 2007, de acuerdo a la forma establecida en la legislación chilena.
