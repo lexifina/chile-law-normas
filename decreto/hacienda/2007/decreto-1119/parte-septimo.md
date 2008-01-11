@@ -1,0 +1,3 @@
+Artículo séptimo: Los fondos recibidos para el presente Convenio ingresarán al presupuesto de la Dirección de Presupuestos desde el presente año, y serán ejecutados por Resolución del Director de Presupuestos.
+El gasto de US$ 60.000 que devengue la contratación que se viene sancionando se imputará a Subt. 22, Item 11, Asig. 001; de la Partida 08, Capítulo 02, Programa 01 del Presupuesto de la Dirección de Presupuestos correspondiente al año 2007.
+El saldo de US$ 139.750 se pagará con cargo al presupuesto de la Dirección de Presupuestos vigente para el año 2008, de acuerdo a la disponibilidad presupuestaria.
