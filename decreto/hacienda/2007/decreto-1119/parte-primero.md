@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la contratación de una asesoría con el Banco Internacional para la Reconstrucción y el Desarrollo (BIRF), destinada a evaluar el Programa de Mejoramiento de Gestión (en adelante también PMG) de la Dirección de Presupuestos.
