@@ -1,0 +1,5 @@
+LLAMA A POSTULACIÓN NACIONAL PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR EL TÍTULO I, MEJORAMIENTO DEL ENTORNO Y DEL EQUIPAMIENTO COMUNITARIO;
+TÍTULO II, MEJORAMIENTO DE LA VIVIENDA; Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO EN CADA TÍTULO Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 4 de enero de 2008.- Hoy se resolvió lo que sigue:
+Núm. 100 exenta.- Visto: El DS Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, y en especial lo dispuesto en sus Párrafos VII y XI, y la resolución exenta Nº 6.655, de fecha 7 diciembre de 2007, del Ministerio de Vivienda y Urbanismo, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2008 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006, dicto la siguiente
+Resolución:
