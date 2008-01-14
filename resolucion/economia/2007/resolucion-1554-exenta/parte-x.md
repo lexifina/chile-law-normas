@@ -1,0 +1,3 @@
+1º. Autorízase a la empresa Silab Ingenieros S.A., RUT 96.757.180-6, con domicilio en Avda. Vasco de Gama Nº 6266, comuna de Peñalolén, ciudad de Santiago, representada por el Sr. Giacomo Biancardi Pastene, como Laboratorio de Ensayo de los productos eléctricos detallados en el Considerando 1º, según el alcance de la acreditación otorgada por el Instituto Nacional de Normalización, INN, señalada en el Considerando 2º precedente.
+2º. La presente resolución será válida mientras el Laboratorio de Ensayo cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+3º. Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
