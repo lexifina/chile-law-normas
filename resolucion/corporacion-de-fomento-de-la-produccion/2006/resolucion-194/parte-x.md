@@ -1,69 +1,17 @@
 I Cámbiese la denominación de los "Comités Regionales de Innovación", creados en virtud del Acuerdo N° 2.381, de 2005, cuyo Reglamento fue aprobado mediante la Resolución (A) N° 159, de 2005, en los términos que a continuación se indican:
-a. El "Comité Regional de Innovación de la Región de Tarapacá" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-TARAPACÁ", que podrá usar indistintamente el nombre
-"AGENCIA REGIONAL DE TARAPACÁ".
-b. El "Comité Regional de Innovación de la Región de
-Antofagasta" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-ANTOFAGASTA", que podrá usar indistintamente el
-nombre "AGENCIA REGIONAL DE ANTOFAGASTA".
-c. El "Comité Regional de Innovación de la Región de
-Atacama" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-ATACAMA", que podrá usar indistintamente el nombre
-"AGENCIA REGIONAL DE ATACAMA".
-d. El "Comité Regional de Innovación de la Región de
-Coquimbo" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-COQUIMBO", que podrá usar indistintamente el
-nombre "AGENCIA REGIONAL DE COQUIMBO".
-e. El "Comité Regional de Innovación de la Región de
-Valparaíso" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-VALPARAÍSO", que podrá usar indistintamente el
-nombre "AGENCIA REGIONAL DE VALPARAÍSO".
-f. El "Comité Regional de Innovación de la Región del
-Libertador Bernardo O'Higgins" pasará a
-denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO
-PRODUCTIVO DE LA REGIÓN DEL LIBERTADOR BERNARDO
-O'HIGGINS", que podrá usar indistintamente el
-nombre "AGENCIA REGIONAL DE O'HIGGINS".
-g. El "Comité Regional de Innovación de la Región del
-Maule" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DEL
-MAULE", que podrá usar indistintamente el nombre
-"AGENCIA REGIONAL DE MAULE".
-h. El "Comité Regional de Innovación de la Región de
-La Araucanía" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-LA ARAUCANÍA", que podrá usar indistintamente el
-nombre "AGENCIA REGIONAL DE LA ARAUCANÍA".
-i. El "Comité Regional de Innovación de la Región de
-Los Lagos" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-LOS LAGOS", que podrá usar indistintamente el
-nombre "AGENCIA REGIONAL DE LOS LAGOS".
-j. El "Comité Regional de Innovación de la Región de
-Aysén" pasará a denominarse COMITÉ "AGENCIA
-REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE
-AYSÉN", que podrá usar indistintamente el nombre
-"AGENCIA REGIONAL DE AYSÉN".
-k. El "Comité Regional de Innovación de la Región de
-Magallanes y Antártica Chilena" pasará a
-denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO
-PRODUCTIVO DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA
-CHILENA", que podrá usar indistintamente el nombre
-"AGENCIA REGIONAL DE MAGALLANES".
-l. El "Comité Regional de Innovación de la Región
-Metropolitana" pasará a denominarse COMITÉ
-"AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA
-REGIÓN METROPOLITANA", que podrá usar
-indistintamente el nombre "AGENCIA REGIONAL DE
-SANTIAGO".
-Además, créanse los siguientes Comités:
-a. El Comité "Agencia Regional de Desarrollo Productivo de la Región de Los Ríos", que podrá
-utilizar indistintamente el nombre "Agencia Regional de Los Ríos".
+a. El "Comité Regional de Innovación de la Región de Tarapacá" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE TARAPACÁ", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE TARAPACÁ".
+b. El "Comité Regional de Innovación de la Región de Antofagasta" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE ANTOFAGASTA", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE ANTOFAGASTA".
+c. El "Comité Regional de Innovación de la Región de Atacama" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE ATACAMA", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE ATACAMA".
+d. El "Comité Regional de Innovación de la Región de Coquimbo" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE COQUIMBO", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE COQUIMBO".
+e. El "Comité Regional de Innovación de la Región de Valparaíso" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE VALPARAÍSO", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE VALPARAÍSO".
+f. El "Comité Regional de Innovación de la Región del Libertador Bernardo O'Higgins" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DEL LIBERTADOR BERNARDO O'HIGGINS", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE O'HIGGINS".
+g. El "Comité Regional de Innovación de la Región del Maule" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DEL MAULE", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE MAULE".
+h. El "Comité Regional de Innovación de la Región de La Araucanía" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE LA ARAUCANÍA", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE LA ARAUCANÍA".
+i. El "Comité Regional de Innovación de la Región de Los Lagos" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE LOS LAGOS", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE LOS LAGOS".
+j. El "Comité Regional de Innovación de la Región de Aysén" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE AYSÉN", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE AYSÉN".
+k. El "Comité Regional de Innovación de la Región de Magallanes y Antártica Chilena" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE MAGALLANES".
+l. El "Comité Regional de Innovación de la Región Metropolitana" pasará a denominarse COMITÉ "AGENCIA REGIONAL DE DESARROLLO PRODUCTIVO DE LA REGIÓN METROPOLITANA", que podrá usar indistintamente el nombre "AGENCIA REGIONAL DE SANTIAGO".
+Además, créanse los siguientes Comités: a. El Comité "Agencia Regional de Desarrollo Productivo de la Región de Los Ríos", que podrá utilizar indistintamente el nombre "Agencia Regional de Los Ríos".
 b. El Comité "Agencia Regional de Desarrollo Productivo de la Región de Arica y Parinacota", que podrá utilizar indistintamente el nombre "Agencia Regional de Arica y Parinacota". II Apruébase el siguiente Reglamento por el cual deberán regirse los Comités indicados en el número precedente:
 1. Los Comités "AGENCIAS REGIONALES DE DESARROLLO PRODUCTIVO" serán unidades dependientes de la Corporación, actuarán bajo la personalidad jurídica de ésta y se regirán por lo dispuesto en el artículo 7° del D.F.L. N° 211, de 1960 y, adicionalmente, por las normas del presente Reglamento, sin perjuicio de la normativa aplicable a la Corporación.
 2. Cada Comité tendrá por objeto promover el desarrollo productivo regional y contribuir al mejoramiento de la competitividad regional, para lo cual podrá, entre otras actividades:
@@ -145,32 +93,13 @@ región respectiva.
 f) Un representante del Servicio de Cooperación
 Técnica, SERCOTEC, designado por su Gerente
 General.
-En caso de ausencia o impedimento de las
-autoridades a que se refieren las letras a), b) y c)
-precedentes, éstas serán reemplazadas por quienes los
-subroguen y, tratándose de las autoridades o personas
-indicadas en las letras d), e) y f), serán reemplazadas por quienes sean designados, en calidad de suplentes, por las mismas autoridades y con arreglo al mismo procedimiento indicado en cada una de esas letras. Cada persona o autoridad tendrá su respectivo suplente, el que no podrá reemplazar a ningún otro miembro titular del Consejo Estratégico en caso de ausencia o impedimento.
-La Presidencia del Consejo Estratégico recaerá en
-el Intendente Regional titular y la Vicepresidencia en
-la persona o autoridad que el propio Consejo Estratégico
-designe de entre sus miembros titulares, a propuesta del
-Intendente Regional. La calidad de Presidente o Vicepresidente y el ejercicio de las facultades que corresponden a dichos cargos, no se extenderá a las autoridades que subroguen al Intendente titular, o a las personas o autoridades que reemplacen al miembro titular del Consejo Estratégico que haya sido designado como Vicepresidente, en caso de ausencia o impedimento de éstos.
-El Consejo Estratégico estará facultado para
-definir las orientaciones y prioridades estratégicas de
-la respectiva Agenda Regional de Desarrollo Productivo,
-como asimismo del Comité; fijar su estructura técnica y
-administrativa, aprobar el presupuesto anual de gastos y los reglamentos internos del Comité; designar al Director de la Agencia Regional de Desarrollo Productivo y sus reemplazantes, a propuesta del Vicepresidente Ejecutivo de la Corporación; pronunciarse sobre la cuenta del Director; disponer la celebración de convenios de colaboración con entidades públicas y privadas cuyo fin sea facilitar el cumplimiento del objeto del Comité; asignar el cumplimiento de determinadas tareas o cometidos a miembros o empleados del Comité, y, en general, adoptar todos los acuerdos que sean necesarios para la realización de la misión y los objetivos del Comité.
-Para el exclusivo desempeño de las funciones
-indicadas en el párrafo segundo del numeral 2 de este
-Reglamento, existirá un Subcomité Regional de Innovación
-integrado por las autoridades y personas indicadas en
-las letras b), c), d) y e) del párrafo primero del presente numeral, más un representante de la Comisión Nacional de Investigación Científica y Tecnológica, Conicyt. Actuará como presidente del Subcomité Regional de Innovación la autoridad indicada en la letra b) y como Vicepresidente la autoridad indicada en la letra c) precedentes. En caso de ausencia o impedimento del representante de Conicyt, éste será reemplazado por quien designe la referida entidad en calidad de suplente. La calidad de Presidente o Vicepresidente no se extenderá a las autoridades que subroguen al Secretario Regional Ministerial de Economía, o a las personas o autoridades que reemplacen al directivo de Corfo designado por su Vicepresidente Ejecutivo en carácter de titular, en caso de ausencia o impedimento de éstos.
-También existirá un Subcomité Regional Coordinador
-de Acciones de Fomento Productivo para el desempeño de
-las funciones indicadas en la letra d) del párrafo
-primero del numeral 2 del presente Reglamento, y las
-demás tareas o cometidos que el Consejo Estratégico estime conveniente asignarle y que se encuentren comprendidas dentro del objeto precisado en dicho párrafo. Este Subcomité estará integrado por un representante de la Corporación de Fomento de la Producción (Corfo), del Instituto de Desarrollo Agropecuario (Indap), del Servicio de Cooperación Técnica (Sercotec), del Fondo de Solidaridad e Inversión Social (Fosis), de la Dirección General de Relaciones Económicas Internacionales (Prochile), del Servicio Nacional de Turismo (Sernatur), y del Servicio Nacional de Capacitación y Empleo (Sence), designados por los respectivos jefes superiores del servicio o gerentes generales, más tres autoridades o personas designadas por el Intendente Regional que pertenezcan a otras entidades públicas de fomento de la región. En caso de ausencia o impedimento de alguno de ellos será reemplazado por quien se designe, en calidad de suplente, por la misma autoridad que designa al titular. La responsabilidad del funcionamiento de este Subcomité recaerá en el Director de la Agencia Regional.
+En caso de ausencia o impedimento de las autoridades a que se refieren las letras a), b) y c) precedentes, éstas serán reemplazadas por quienes los subroguen y, tratándose de las autoridades o personas indicadas en las letras d), e) y f), serán reemplazadas por quienes sean designados, en calidad de suplentes, por las mismas autoridades y con arreglo al mismo procedimiento indicado en cada una de esas letras. Cada persona o autoridad tendrá su respectivo suplente, el que no podrá reemplazar a ningún otro miembro titular del Consejo Estratégico en caso de ausencia o impedimento.
+La Presidencia del Consejo Estratégico recaerá en el Intendente Regional titular y la Vicepresidencia en la persona o autoridad que el propio Consejo Estratégico designe de entre sus miembros titulares, a propuesta del Intendente Regional. La calidad de Presidente o Vicepresidente y el ejercicio de las facultades que corresponden a dichos cargos, no se extenderá a las autoridades que subroguen al Intendente titular, o a las personas o autoridades que reemplacen al miembro titular del Consejo Estratégico que haya sido designado como Vicepresidente, en caso de ausencia o impedimento de éstos.
+El Consejo Estratégico estará facultado para definir las orientaciones y prioridades estratégicas de la respectiva Agenda Regional de Desarrollo Productivo, como asimismo del Comité; fijar su estructura técnica y administrativa, aprobar el presupuesto anual de gastos y los reglamentos internos del Comité; designar al Director de la Agencia Regional de Desarrollo Productivo y sus reemplazantes, a propuesta del Vicepresidente Ejecutivo de la Corporación; pronunciarse sobre la cuenta del Director; disponer la celebración de convenios de colaboración con entidades públicas y privadas cuyo fin sea facilitar el cumplimiento del objeto del Comité; asignar el cumplimiento de determinadas tareas o cometidos a miembros o empleados del Comité, y, en general, adoptar todos los acuerdos que sean necesarios para la realización de la misión y los objetivos del Comité.
+Para el exclusivo desempeño de las funciones indicadas en el párrafo segundo del numeral 2 de este Reglamento, existirá un Subcomité Regional de Innovación integrado por las autoridades y personas indicadas en las letras b), c), d) y e) del párrafo primero del presente numeral, más un representante de la Comisión Nacional de Investigación Científica y Tecnológica, Conicyt. Actuará como presidente del Subcomité Regional de Innovación la autoridad indicada en la letra b) y como Vicepresidente la autoridad indicada en la letra c) precedentes. En caso de ausencia o impedimento del representante de Conicyt, éste será reemplazado por quien designe la referida entidad en calidad de suplente. La calidad de Presidente o Vicepresidente no se extenderá a las autoridades que subroguen al Secretario Regional Ministerial de Economía, o a las personas o autoridades que reemplacen al directivo de Corfo designado por su Vicepresidente Ejecutivo en carácter de titular, en caso de ausencia o impedimento de éstos.
+También existirá un Subcomité Regional Coordinador de Acciones de Fomento Productivo para el desempeño de las funciones indicadas en la letra d) del párrafo primero del numeral 2 del presente Reglamento, y las demás tareas o cometidos que el Consejo Estratégico estime conveniente asignarle y que se encuentren comprendidas dentro del objeto precisado en dicho párrafo. Este Subcomité estará integrado por un representante de la Corporación de Fomento de la Producción (Corfo), del Instituto de Desarrollo Agropecuario (Indap), del Servicio de Cooperación Técnica (Sercotec), del Fondo de Solidaridad e Inversión Social (Fosis), de la Dirección General de Relaciones Económicas Internacionales (Prochile), del Servicio Nacional de Turismo (Sernatur), y del Servicio Nacional de Capacitación y Empleo (Sence), designados por los respectivos jefes superiores del servicio o gerentes generales, más tres autoridades o personas designadas por el Intendente Regional que pertenezcan a otras entidades públicas de fomento de la región. En caso de ausencia o impedimento de alguno de ellos será reemplazado por quien se designe, en calidad de suplente, por la misma autoridad que designa al titular. La responsabilidad del funcionamiento de este Subcomité recaerá en el Director de la Agencia Regional.
 El Consejo Estratégico, el Subcomité Regional de Innovación y el Subcomité Regional Coordinador de Acciones de Fomento Productivo se reunirán las veces y en la forma que cada uno de ellos determine. Las citaciones las hará el Director de la Agencia Regional. El quórum para sesionar del Subcomité Regional de Innovación será de a lo menos seis miembros. El quórum para sesionar del Consejo Estratégico y del Subcomité Regional Coordinador de Acciones de Fomento Productivo será de a lo menos cinco miembros, y los Acuerdos de estos órganos se adoptarán por mayoría absoluta de los presentes. Con todo el Consejo Estratégico no podrá sesionar sin la asistencia del Intendente Regional o de quien lo subrogue. En caso de sesionar con la asistencia del Intendente Regional Subrogante corresponderá al Vicepresidente ejercer las atribuciones señaladas en el numeral 4 del presente Reglamento.
+Se entenderá que participan en las sesiones de sus órganos colegiados aquellos miembros que, a pesar de no encontrarse presentes, estén comunicados simultánea y permanentemente a través de conferencia telefónica o de video conferencia, debiendo dejarse constancia de dicha forma de participación en el acta correspondiente, bajo certificación de quien presidió la sesión y de quien haga las veces de secretario.
 4. Son atribuciones del Presidente o del
 Vicepresidente, en su caso:
 a) Presidir las reuniones del Consejo
@@ -193,12 +122,10 @@ e) Ejercer las demás facultades y cumplir las
 otras obligaciones que el Consejo Estratégico
 o el Subcomité Regional de Innovación, según
 corresponda, le señalen.
-5. Cada Comité tendrá un Director, designado por el
-Consejo Estratégico a propuesta del
-Vicepresidente Ejecutivo de la Corporación,
-previo concurso público. En caso de ausencia
-o impedimento del Director, cumplirá sus funciones la persona que el Consejo Estratégico designe de entre los empleados del Comité, previa consulta con el Vicepresidente Ejecutivo de la Corporación.
-Corresponderá al Director o, en su caso, a quien lo reemplace, ejercer las siguientes funciones:
+5. Cada Comité tendrá un Director, designado por el Consejo Estratégico a propuesta del Vicepresidente Ejecutivo de la Corporación, previo concurso público. En caso de ausencia o impedimento del Director, cumplirá sus funciones la persona que el Consejo Estratégico designe de entre los empleados del Comité, previa consulta con el Vicepresidente Ejecutivo de la Corporación.
+Corresponderá al Director o, en su caso, a
+quien lo reemplace, ejercer las siguientes
+funciones:
 a) Llevar a efecto los Acuerdos que adopte el
 Consejo Estratégico, el Subcomité Regional de
 Innovación y el Subcomité Regional Coordinador
@@ -346,7 +273,8 @@ Tratándose del Subcomité Coordinador de Acciones de Fomento Productivo estará
 d) El Consejo Estratégico del Comité "Agencia Regional de Desarrollo Productivo de la Región de Los Lagos" estará compuesto, adicionalmente, por un representante del sector privado correspondiente a la pesca artesanal, designado por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación.
 e) El Consejo Estratégico del Comité "Agencia Regional de Desarrollo Productivo de la Región de Tarapacá" estará compuesto, adicionalmente, por tres representantes del sector público, designados por el Intendente, y por tres representantes del sector privado, designados por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación.
 f) El Consejo Estratégico del Comité "Agencia Regional de Desarrollo Productivo de la Región de Valparaíso" estará compuesto, adicionalmente, por tres representantes del sector privado, designados por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación.
-Tratándose del Subcomité Coordinador de Acciones de Fomento Productivo estará compuesto, adicionalmente, por el Seremi de Economía de la Región. Tratándose del Subcomité Regional de Innovación estará compuesto, adicionalmente, por un representante del sector privado, designado por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación; dos representantes del sector público, designados por el Intendente, y por un representante del Ministerio de Hacienda en la Región.
+Tratándose del Subcomité Coordinador de Acciones de Fomento Productivo estará compuesto, adicionalmente, por el Seremi de Economía de la Región. Tratándose del Subcomité Regional de Innovación estará compuesto, adicionalmente, por un representante del sector privado, designado por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación; dos representantes del sector público, designados por el Intendente, y por un representante del Ministerio de Hacienda en la
+Región.
 III Apruébanse las siguientes disposiciones
 transitorias o provisionales:
 1. Para todos los efectos jurídicos, se entenderá que el Comité "Agencia Regional de Desarrollo Productivo de la Región de Magallanes y Antártica Chilena" será el continuador legal y reglamentario del "Comité Regional de Fomento de la Producción de Magallanes y la Antártica Chilena" y del "Comité Regional de Innovación de la Región de Magallanes".
