@@ -1,0 +1,2 @@
+Artículo único.- Introdúcese en el artículo 87 del decreto supremo Nº 537, de 5 de diciembre de 2001, del Ministerio de Relaciones Exteriores, que aprueba el Reglamento de Ceremonial Público y Protocolo, la siguiente modificación:
+En la letra A intercálese entre las palabras "Jefe de Gabinete del Presidente de la República" y "Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción" las expresiones "Encargada de la Unidad Temática del Área Social del Programa de Apoyo a las actividades de la Presidenta de la República."
