@@ -1,4 +1,0 @@
-1º Desígnase a contar del 1º de diciembre de 2006, a don Alberto Ayala Gutiérrez, Fiscal Regional de la II Región como Fiscal Nacional subrogante durante la ausencia o impedimento del titular.
-2º Desígnase a contar de esa misma fecha, a doña Sonia Rojas Valdebenito, Fiscal Regional Metropolitana Santiago-Centro, como Fiscal Nacional subrogante durante la ausencia o impedimento del primer subrogante don Alberto Ayala Gutiérrez.
-2º Desígnase a don Jorge Abbott Charme Fiscal Regional de la V Región de Valparaíso, como tercer Fiscal Nacional subrogante durante la ausencia o impedimento del segundo subrogante doña Sonia Rojas Valdebenito.
-3º Déjense sin efecto las designaciones efectuadas por resolución FN/MP TR Nº3/2005 de 13 de diciembre de 2005 y cualquier otra designación que se hubiere efectuado para subrogar al Fiscal Nacional.
