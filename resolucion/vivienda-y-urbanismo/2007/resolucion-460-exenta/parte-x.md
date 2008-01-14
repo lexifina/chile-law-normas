@@ -1,13 +1,14 @@
 1°.- Llámase a Postulación para el otorgamiento de subsidios habitacionales en la modalidad del Sistema de Subsidio Habitacional Rural, en su Titulo I, por el monto de Unidades de Fomento (U.F.) que en cada caso se indica, conforme a las disposiciones del D.S.N° 117 (V. y U.), de 2002, y sus modificaciones:
-Región Monto UF
-1 25.902,0
+Región Monto UF RES 91 EXENTA,
+VIVIENDA
+1 25.902,0 Nº 1 a)
 2 9.231,0
 3 55.042,0
 4 139.133,0
-5 163.078,0
-6 146.926,5
+5 160.584,0
+6 149.116,5
 7 695.054,0
-8 506.082,0
+8 506.386,0
 9 205.829,0
 10 317.703,0
 11 19.110,0
@@ -15,8 +16,9 @@ Región Monto UF
 13 42.293,5
 Total País 2.333.686,0
 2°.- Llámase además a Postulación para el otorgamiento de subsidios habitacionales en la modalidad del Sistema de Subsidio Habitacional Rural, en su Título II, por el monto de Unidades de Fomento (U.F.) que en cada caso se indica, conforme a las disposiciones del D.S.N° 117 (V. y U.), de 2002, y sus modificaciones:
-Región Monto UF
-1 0,0
+Región Monto UF RES 91 EXENTA,
+VIVIENDA
+1 0,0 Nº 1 b)
 2 0,0
 3 0,0
 4 0,0
