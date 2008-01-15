@@ -1,0 +1,1 @@
+Artículo único: Los municipios del país tendrán plazo hasta el 30 de marzo de 2008 para elaborar y publicar el Manual de Procedimiento de Adquisiciones a que se refiere el artículo 4º del decreto supremo de Hacienda Nº 250, de 2004, Reglamento de la ley Nº 19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios.
