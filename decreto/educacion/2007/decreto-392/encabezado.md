@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JUAN SILVESTRE RIQUELME ZUCCHET AL CARGO DE RECTOR DE LA UNIVERSIDAD DE VALPARAÍSO
+Núm. 392.- Santiago, 27 de noviembre de 2007.- Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile; D. F. L.
+Nº 147 de 1981, de Educación; ley Nº 19.305; decreto supremo de Educación Nº 122, de fecha 20 de febrero de 2007, carta renuncia de fecha 1º de octubre de 2007 del Sr. Juan Silvestre Riquelme Zucchet, Rector de la Universidad de Valparaíso,
+Decreto:
