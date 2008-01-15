@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 1º de marzo de 2008, la renuncia voluntaria presentada por don Juan Silvestre Riquelme Zucchet, RUT Nº 5.175.068-3, al cargo de Rector de la Universidad de Valparaíso.
