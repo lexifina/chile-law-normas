@@ -1,0 +1,8 @@
+REGLAMENTA ASIGNACIÓN DE RECURSOS PARA FINANCIAR INTERVENCIONES DE INFRAESTRUCTURA, EQUIPAMIENTO Y MOBILIARIO PARA ESTABLECIMIENTOS DE ADMINISTRACIÓN DELEGADA REGIDOS POR DECRETO LEY Nº 3.166, DE 1980
+Núm. 101.- Santiago, 29 de enero de 2007.- Considerando:
+Que la ley Nº 19.532 dispone que los establecimientos educacionales regidos por el decreto ley Nº 3.166 de 1980, deberán ingresar al régimen de jornada escolar completa diurna;
+Que, en el marco de la política de formación y capacitación permanente, el Ministerio de Educación se ha propuesto desarrollar una estrategia de mejoramiento continuo que posibilite que los establecimientos de educación técnico-profesional de propiedad estatal, regidos por el decreto ley Nº 3.166, se constituyan en establecimientos de referencia en el ámbito de la educación y formación técnica;
+Que la Ley Nº 20.141, de Presupuestos para el Sector Público para el año 2007, ha dispuesto fondos para financiar intervenciones en infraestructura, equipamiento y mobiliario para los establecimientos regidos por el decreto ley Nº 3.166;
+Que, además, dicha ley dispone que por decreto supremo del Ministerio de Educación, suscrito además por el Ministro de Hacienda, se regulará la forma en que se asignarán estos recursos, y
+Visto: Lo dispuesto en las leyes Nº 18.956, Nº 19.532, Nº 19.886 y Nº 20.141; decreto ley Nº 3.166; decreto supremo Nº 755, del Ministerio de Educación, de 1997; decreto supremo Nº 250, del Ministerio de Hacienda, de 2004; artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, y la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Decreto:
