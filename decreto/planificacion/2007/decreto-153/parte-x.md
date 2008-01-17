@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 3 de octubre de 2007, la renuncia voluntaria presentada por don Fernando Cabrales Gómez, (RUT Nº 7.994.797-0), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de Tarapacá, (Iquique).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
