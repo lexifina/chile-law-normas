@@ -1,0 +1,1 @@
+2. Déjese sin efecto en todo lo relacionado con subvenciones el DA Nº 82 del 06.01.2004, el cual continúa vigente en lo relacionado con el Registro de Personas Jurídicas Receptoras de Fondos Públicos.
