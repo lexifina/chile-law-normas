@@ -1,0 +1,1 @@
+Art. 5º. Dicha solicitud con los antecedentes será estudiada por una Comisión que estará formada por: Dirección de Desarrollo Comunitario, Departamento de Finanzas y Secretaría Municipal; cada una analizará el proyecto en función a los requisitos solicitados en el Art. 2º de la presente ordenanza; esta información deberá ser debidamente certificada por la unidad correspondiente.

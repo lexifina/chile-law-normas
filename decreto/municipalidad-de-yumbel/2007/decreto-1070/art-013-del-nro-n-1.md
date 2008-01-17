@@ -1,0 +1,1 @@
+Art. 13º. Los proyectos que no fueran seleccionados durante la primera etapa serán devueltos a las organizaciones mediante oficio, los cuales se podrán volver a repostular en la segunda etapa en el mes de julio, siempre que existan los recursos económicos que permitan hacer un segundo llamado.
