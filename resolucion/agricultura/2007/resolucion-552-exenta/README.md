@@ -1,6 +1,6 @@
 # Resolución 552 EXENTA de 2007, Ministerio de Agricultura: ESTABLECE REGULACIONES CUARENTENARIAS PARA EL CONTROL Y ERRADICACION DE LA MOSCA DEL MEDITERRANEO (CERATITIS CAPITATA W.) EN LOS LUGARES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=260563&idVersion=2007-05-18>
-- Date: 2007-05-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de mayo de 2007 (2007-05-18))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=260563&idVersion=2008-01-17>
+- Date: 2008-01-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de enero de 2008 (2008-01-17))
 - Text layer: html
 - Units: full text (no article headings found)
