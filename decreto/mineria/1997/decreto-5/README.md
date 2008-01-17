@@ -1,6 +1,6 @@
 # Decreto 5 de 1997, Ministerio de Minería: ESTABLECE REQUISITOS, TERMINOS Y CONDICIONES DEL CONTRATO ESPECIAL DE OPERACION PARA LA EXPLORACION Y EXPLOTACION DE YACIMIENTOS DE HIDROCARBUROS QUE EL ESTADO DE CHILE SUSCRIBIRA CON LA EMPRESA NACIONAL DEL PETROLEO, Y CON CORDEX PETROLEUMS, INC. EN EL BLOQUE FELL, DUODECIMA REGION DE MAGALLANES Y ANTARTICA CHILENA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=61566&idVersion=2005-01-13>
-- Date: 2005-01-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de enero de 2005 (2005-01-13))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=61566&idVersion=2008-01-17>
+- Date: 2008-01-17 (LeyChile (BCN), versión «Última Versión» vigente desde el 17 de enero de 2008 (2008-01-17))
 - Text layer: html
 - Units: 19
