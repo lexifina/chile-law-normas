@@ -1,0 +1,1 @@
+Art. 8º. El Concejo Municipal se pronunciará sobre la propuesta de subvenciones realizadas por la Administración, ajustándose al presupuesto vigente. Para aquellas peticiones que se efectúen en otros períodos, deberá requerirse el respectivo informe de las Finanzas sobre disponibilidades presupuestarias.
