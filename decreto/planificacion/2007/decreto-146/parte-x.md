@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 10 de septiembre de 2007, la renuncia voluntaria presentada por don Sergio Celis González, (RUT Nº 10.724.205-8), Profesional, Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Región del Maule, (Talca).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
