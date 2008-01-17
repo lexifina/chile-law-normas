@@ -1,0 +1,2 @@
+1. Declárase libre de la Mosca del Mediterráneo, Ceratitis capitata (Wied.), el Área Regulada de la comuna de La Granja, Provincia de Santiago, Región Metropolitana, establecida por la resolución Nº 619, de 2007, y suspéndase la disposición de medidas fitosanitarias establecidas por la resolución Nº 552, de 2007, para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Deróganse las resoluciones Nº 552 y Nº 619, de 2007, a contar del 13 de enero de 2008 y aplíquese lo establecido en la resolución de este Servicio Nº 3.513, de 1995.
