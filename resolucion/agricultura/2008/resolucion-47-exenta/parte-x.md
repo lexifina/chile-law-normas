@@ -1,0 +1,2 @@
+1. Declárase libre de la Mosca del Mediterráneo, Ceratitis capitata (Wied.), el Área Regulada de la comuna de Lampa, provincia de Chacabuco, Región Metropolitana establecida por la resolución Nº 618, de 2007, y suspéndase la disposición de medidas fitosanitarias establecidas por la resolución Nº 469, de 2007, para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Deróganse las resoluciones Nº 469, Nº 531 y Nº 618, de 2007, a contar del 13 de enero de 2008 y aplíquese lo establecido en la resolución de este Servicio Nº 3.513, de 1995.
