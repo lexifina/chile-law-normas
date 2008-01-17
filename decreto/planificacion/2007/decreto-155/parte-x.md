@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 2 de octubre de 2007, a don Pablo Leonardo Agüero Ramírez, (RUT Nº 8.629.912-7), Profesional, en el cargo de Secretario Regional Ministerial, grado 4° de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Los Ríos y la provincia de Ranco en su territorio.
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- La persona antes mencionada tendrá derecho a percibir mensualmente la Asignación Profesional, como asimismo la Asignación de Responsabilidad Superior, ambas a contar del 2 de octubre de 2007.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación (SERPLAC X Región).
