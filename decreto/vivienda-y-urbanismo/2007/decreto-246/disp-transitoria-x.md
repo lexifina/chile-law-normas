@@ -1,0 +1,2 @@
+Artículo transitorio.- La resolución del Director de Obras Municipales que disponga la subdivisión del condominio conforme al procedimiento establecido en el artículo 1º transitorio de la Ley Nº 20.168, deberá inscribirse en el Conservador de Bienes Raíces conjuntamente con el plano respectivo.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
