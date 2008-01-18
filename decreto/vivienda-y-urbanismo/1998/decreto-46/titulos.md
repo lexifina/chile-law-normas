@@ -15,3 +15,4 @@ Párrafo 5º: De las Subadministraciones
 Párrafo 6º: De la Administración Conjunta
 T I T U L O X De la seguridad del condominio
 T I T U L O XI Del término de la copropiedad inmobiliaria
+TITULO XII De los condominios de viviendas sociales
