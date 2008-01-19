@@ -1,0 +1,2 @@
+Desígnase a la Abogado doña Patricia Alejandra Marre Cabib, RUT 11.617.209-7, profesional grado 11° EU., a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la III Región, a contar del 17 de diciembre de 2007.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional de la III Región.
