@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Corporación Crea Más", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de abril de 2006, 26 de febrero, 24 de mayo y 22 de agosto de 2007, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha, la primera, tercera y cuarta, y de doña Margarita Moreno Zamorano, suplente del titular don Eduardo Avello Concha, la segunda.
