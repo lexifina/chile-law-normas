@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. 11 de Septiembre, entre Av. Manuel Montt y Av. Antonio Varas, de la comuna de Providencia, desde las 00:00 horas del día 16 de enero de 2008 y hasta el 31 de enero del mismo año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida procedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
