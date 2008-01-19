@@ -1,0 +1,2 @@
+Sustitúyase el numeral 1.- del resuelvo de la resolución exenta Nº 3.044, de 31 de diciembre de 2007, de esta Secretaría Regional, por el siguiente:
+"Autorízase la realización de actividades deportivo- recreativas, en el marco del evento denominado "Costanera en Buena", todos los días domingo, a partir del 6 de enero 2008 y hasta el 24 de febrero de dicho año, entre las 9:00 y las 14:00 horas, en el eje de Av. Cardenal José María Caro, entre Puente El Abasto y Puente Pío Nono, de la comuna de Santiago".
