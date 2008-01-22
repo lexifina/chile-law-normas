@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Isidora Goyenechea, entre calles Luz y Carmencita, de la comuna de Las Condes, desde el 15 de enero de 2008 y hasta el 15 de julio de dicho año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº18.290.
