@@ -1,0 +1,1 @@
+Nómbrase en calidad de Suplente, desde el 4 de enero de 2008 y mientras se nombre al titular, como Ministro del Interior, a don Felipe Harboe Bascuñán (8.826.664-1), actual Subsecretario del Interior, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
