@@ -1,0 +1,3 @@
+SANCIONA APROBACIÓN PLANO SECCIONAL MESETA MEJILLONES
+Núm. 1.687 exento.- Mejillones, 11 de septiembre de 2007.- Vistos: el decreto alcaldicio Nº 26/2004 - Registro de fecha 06.12.2004; el estudio "Levantamiento Plano Seccional Meseta Mejillones"; el Acuerdo del Concejo Municipal de Mejillones, adoptado en sesión Nº29/07 ordinaria, el 18 de agosto de 2007, por el que se aprobó el "Plano Seccional Meseta Mejillones"; lo establecido en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones, y lo previsto en el artículo Nº 65, letra b) de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, y sus modificaciones posteriores,
+Decreto:
