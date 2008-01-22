@@ -1,0 +1,3 @@
+NOMBRA A DON PABLO CÉSAR PALZA MAZUELOS COMO SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA REGIÓN DE ARICA Y PARINACOTA
+Núm. 308.- Santiago, 22 de octubre de 2007.- Visto: ley Nº 20.141; Arts. Nºs. 3º, 7º y 14º DFL Nº29/2004, del Ministerio de Hacienda que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, Estatuto Administrativo; Art. Nº 19º de la ley Nº 19.185; DFL Nº 1/18.834 de 1990, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el DFL 1-19.175 de 2005, del Ministerio del Interior; DFL Nº 7 de 2007, del Ministerio de Hacienda; resoluciones Nºs. 520 de 1996, 117 de 2001, y 470 de 2003, todas de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
