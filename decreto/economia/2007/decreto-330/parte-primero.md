@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase Subsecretario de Economía, Fomento y Reconstrucción Subrogante durante los días 28 y 29 de noviembre de 2007, a don José Tomás Morel Lara, RUT 8.273.459-7, Jefe División Política Comercial e Industrial, Grado 5 E.U.S. de la Planta de Directivos de la Subsecretaría de Economía, Fomento y Reconstrucción.
