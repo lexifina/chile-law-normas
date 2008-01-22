@@ -1,0 +1,3 @@
+1.-Autorízase en la Región de Magallanes y Antártica Chilena, la inscripción de minibuses en el Registro Nacional de Servicios de Transporte de Pasajeros, para operar en el transporte rural correspondiente al tramo Río de los Ciervos - Punta Arenas.
+2.- Los minibuses, cuya inscripción se autoriza por la presente resolución, deberán cumplir con las exigencias contenidas en el D.S. N°º212, de 1992, citado en el Visto y demás normativa aplicable, tanto para su inscripción como durante la prestación del servicio.
+3.- Este Secretario Regional autorizará la prestación del servicio respectivo con minibuses, por medio de Resolución Exenta, considerando el número de minibuses que se requiera para la prestación del servicio indicado.
