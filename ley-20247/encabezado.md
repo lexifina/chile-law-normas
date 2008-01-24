@@ -1,0 +1,4 @@
+LEY NÚM. 20.247
+MODIFICA EL DFL. Nº 2, DEL MINISTERIO DE EDUCACIÓN, DE 1998, ESTABLECIENDO UN AUMENTO DE LAS SUBVENCIONES A ESTABLECIMIENTOS EDUCACIONALES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
