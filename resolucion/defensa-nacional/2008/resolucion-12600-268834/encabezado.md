@@ -1,0 +1,7 @@
+FACULTA AL JEFE DEL DEPARTAMENTO JURÍDICO PARA FIRMAR DOCUMENTACIÓN QUE INDICA
+D.G.T.M. y M.M. Ord. Núm. 12.600/19.- Valparaíso, 15 de enero de 2008.- Visto: Lo dispuesto por los artículos 1º, 4º, 7º, 15º y 18º del decreto con fuerza de ley Nº 292, de 1953, sobre Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante; los artículos 2º, 3º, 5º, 6º y 8º inciso segundo, del decreto supremo Nº 163, de 1981, texto fijado por decreto supremo Nº 143, de 1996, ambos del Ministerio de Defensa Nacional, Subsecretaría de Marina, que aprobó el Reglamento del Registro de Naves y Artefactos Navales, y las facultades que me confieren los artículos 10º, 15º, 18º y 20º del decreto ley Nº 2.222, de 1978, sobre Ley de Navegación, y el artículo 10º, inciso segundo del decreto con fuerza de ley 292, de 1953, texto fijado por el artículo único de la ley 19.722, de 2001, y
+Considerando:
+1.- Que el decreto ley Nº 2.222, de 1978, sobre Ley de Navegación, entrega a la Dirección General del Territorio Marítimo y de Marina Mercante la responsabilidad de los registros de matrícula de naves y artefactos navales mayores.
+2.- La necesidad de desconcentrar las funciones de registro, extensión y certificaciones relativas a los registros de matrícula de naves y artefactos navales mayores, en construcción, y de hipoteca, gravámenes y prohibiciones, a cargo de esta Dirección General.
+3.- Que la delegación de facultades permite un funcionamiento eficaz y eficiente de la Administración del Estado y de las necesidades del servicio público marítimo,
+Resuelvo:
