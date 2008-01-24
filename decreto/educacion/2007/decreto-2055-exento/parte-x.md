@@ -1,0 +1,1 @@
+Por decreto exento Nº 2.055, de fecha 24 de octubre de 2007, del Ministerio de Educación, se reemplazan, a contar del año 2007, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Eurotec, que fueran aprobadas por decreto exento de Educación Nº 1.920, del 28 de diciembre de 2005.
