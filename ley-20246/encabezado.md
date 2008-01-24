@@ -1,0 +1,4 @@
+LEY NÚM. 20.246
+ADICIONA RECURSOS AL MECANISMO DE ESTABILIZACIÓN DE PRECIOS DE COMBUSTIBLES DERIVADOS DEL PETRÓLEO ESTABLECIDO EN LA LEY N° 20.063
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
