@@ -1,5 +1,6 @@
 PROMULGA EL CONVENIO INTERNACIONAL DEL SISTEMA ARMONIZADO DE DESIGNACIÓN Y CODIFICACIÓN DE MERCANCÍAS, SU PROTOCOLO DE ENMIENDA Y LAS ENMIENDAS A LA NOMENCLATURA DEL CONVENIO
-Núm. 171.- Santiago, 9 de octubre de 2007.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso primero, de la Constitución Política de la República y la ley Nº 18.158.
+Núm. 171.- Santiago, 9 de octubre de 2007.- Vistos:
+Los artículos 32, Nº 15, y 54, Nº 1), inciso primero, de la Constitución Política de la República y la ley Nº 18.158.
 Considerando:
 Que, con fecha 14 de junio de 1983, se adoptó, en Bruselas, el Convenio Internacional del Sistema Armonizado de Designación y Codificación de Mercancías.
 Que, igualmente, el Protocolo de Enmiendas a dicho Convenio, se adoptó, en Bruselas, el 24 de junio de 1986.
