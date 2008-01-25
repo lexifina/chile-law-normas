@@ -11,11 +11,12 @@ b) Contribuir en la definición de la identidad productiva de las distintas regi
 c) Fomentar la capacidad de planificación estratégica y coordinación de los instrumentos y programas de fomento y la cooperación entre actores públicos y privados en favor de la promoción, atracción y materialización de los flujos de inversiones productivas en las regiones, de modo de aprovechar de mejor manera el potencial y las oportunidades para el crecimiento económico que estas regiones poseen.
 d) Generar un entorno favorable a la atracción y materialización de inversiones, mediante el establecimiento de capacidad local, servicios integrados, especialistas y equipos facilitadores regionales al servicio de las necesidades del inversionista local, nacional o extranjero.
 e) Contribuir a la materialización de nuevas inversiones productivas regionales, derivadas del esfuerzo público y privado en el ámbito del fomento al emprendimiento de nuevos negocios y la innovación tecnológica empresarial.
+Para los efectos de la aplicación de los beneficios de este Programa se excluyen del concepto de inversiones productivas, las siguientes: i) Las inversiones inmobiliarias, salvo aquellas que estén destinadas expresamente al desarrollo de la actividad turística.
+ii) Las inversiones destinadas a actividades meramente comerciales, tales como, comercio minorista, supermercados y, en general, todas aquellas inversiones cuyo objeto sea la mera transferencia o desplazamiento de bienes, que no agreguen un componente de valor consistente en la generación de nuevos bienes y servicios de carácter productivo.
 II. LINEAS DE FINANCIAMIENTO
 El Programa TODOCHILE comprende dos líneas de financiamiento:
-* SUBSIDIO A ESTUDIOS DE PREINVERSION O DE ASESORIAS
-ESPECIALIZADAS EN LA ETAPA DE PREINVERSIÓN
-* PROGRAMAS DE INVERSION
+. SUBSIDIO A ESTUDIOS DE PREINVERSION O DE ASESORIAS ESPECIALIZADAS EN LA ETAPA DE PREINVERSIÓN
+. PROGRAMAS DE INVERSION
 III. SUBSIDIO A ESTUDIOS DE PREINVERSION O DE ASESORIAS ESPECIALIZADAS EN LA ETAPA DE PREINVERSION.
 III.1 Tipos de Estudios o Asesorías financiables.
 Se podrán financiar los siguientes tipos de Estudios o Asesorías:
@@ -24,6 +25,7 @@ Se podrán financiar los siguientes tipos de Estudios o Asesorías:
 3. Otros estudios necesarios para la materialización de una determinada inversión, tales como:
 estudios de declaraciones de impacto ambiental, estudios de impacto ambiental, estudios de mecánica de suelos, estudios arquitectónico, estudios de ingeniería, entre otros, y
 4. Asesorías especializadas en la etapa de preinversión necesarias para materializar el Proyecto de inversión.
+Las empresas postulantes podrán solicitar el subsidio, ya sea, para estudios de preinversión o asesorías especializadas; o bien, en forma proporcional para unos u otros. La postulación para estos efectos podrá ser simultánea o sucesiva, hasta un máximo de dos postulaciones. Todo lo anterior, en la medida que no excedan del monto máximo por proyecto referido en el numeral III.5.
 III.2 Beneficiarios.
 Empresas privadas, sean personas naturales o jurídicas, nacionales o extranjeras, que pretendan desarrollar proyectos de inversión en diversas regiones del país, con exclusión de la Región Metropolitana.
 Se entenderá por empresa privada aquella constituida exclusivamente por personas naturales o jurídicas del sector privado y también aquellas en las cuales exista una participación de empresas o entidades públicas que en total no superen el 40% de su capital.
@@ -66,6 +68,7 @@ La Gerencia de Inversión y Desarrollo establecerá los procedimientos para dete
 III.9 Aprobación.
 Corresponderá a los Comités de Asignación Zonal de Fondos - CAZ, el conocimiento y la aprobación, por unanimidad, de los proyectos que postulen al presente Programa, así como la asignación de recursos para su realización y al Comité de Asignación de Fondos - CAF, la facultad de resolver la aprobación y asignación de recursos para la realización de los proyectos que postulen al presente Programa, aprobados por mayoría en los Comités de Asignación Zonal de Fondos - CAZ.
 Tratándose de solicitudes de modificaciones a proyectos que hayan sido aprobados originalmente por el CAF, no se requerirá el conocimiento y recomendación previa del CAZ respectivo.
+Para los efectos de la procedencia del subsidio, se considerarán las actividades realizadas con cargo a los estudios de preinversión o asesorías especializadas que hayan sido efectuadas con posterioridad a la fecha del Acuerdo del CAZ o CAF, respectivo. Sin perjuicio de lo anterior, podrán considerarse las actividades efectuadas entre la fecha de postulación y el respectivo Acuerdo del Comité correspondiente, siempre y cuando tales actividades hayan sido previstas en la postulación
 III.10 Ejecución.
 Delégase en los Directores Regionales de las Regiones I a la XII, las facultades de dictar las Resoluciones correspondientes y suscribir y llevar a efecto los contratos que permitan formalizar los proyectos aprobados por los Comités de Asignación Zonal de Fondos - CAZ y por el Comité de Asignación de Fondos - CAF.
 III.11 Condiciones Generales del Contrato.
@@ -113,6 +116,7 @@ generación de empleo, acceso a nuevos mercados, desarrollo de territorios y con
 iii) Pertinencia y mérito de la iniciativa en función de los focos de atracción de inversiones definidos por CORFO.
 d) Aprobación:
 Corresponderá al Comité de Asignación de Fondos -CAF- de resolver la aprobación de los programas de Inversión regionales en las fases de pertinencia y asignación de fondos, previo conocimiento y recomendación del CAZ respectivo.
+Tratándose de solicitudes de modificaciones a Programas que hayan sido aprobados originalmente por el CAF, no se requerir el conocimiento y recomendación previa del CAZ respectivo.
 e) Ejecución:
 Corresponderá a los Directores regionales de las regiones I a la XII, dictar las resoluciones y suscribir los contratos que permitan su ejecución.
 B) PROGRAMA DE INVERSION TRANSVERSAL
