@@ -1,193 +1,711 @@
-1° Apruébase el siguiente PLAN GENERAL DE USO DEL ESPECTRO RADIOELÉCTRICO.
+1° Apruébase el siguiente PLAN GENERAL DE USO DEL
+ESPECTRO RADIOELÉCTRICO.
 PLAN GENERAL DE USO DEL ESPECTRO RADIOELÉCTRICO
 CAPÍTULO I
 TERMINOLOGÍA
 ARTÍCULO 1
 TÉRMINOS Y DEFINICIONES
 Sección I Términos generales
-1.1 ADMINISTRACIÓN: Todo departamento o servicio gubernamental responsable del cumplimiento de las obligaciones derivadas de la Constitución de la Unión Internacional de Telecomunicaciones (UIT), del Convenio UIT y sus Reglamentos. De acuerdo a lo establecido por la Ley N° 18.168, Ley General de Telecomunicaciones, la Administración Chilena de Telecomunicaciones es la Subsecretaría de Telecomunicaciones.
-1.2 TELECOMUNICACIÓN: Toda transmisión, emisión o recepción de signos señales, escritos, imágenes, sonidos o informaciones de cualquier naturaleza por línea física, radioelectricidad, medios ópticos u otros sistemas electromagnéticos.
-1.3 RADIO: Término general que se aplica al empleo de las ondas radioeléctricas.
-1.4 ONDAS RADIOELÉCTRICAS U ONDAS HERTZIANAS: Ondas electromagnéticas, cuya frecuencia se fija convencionalmente por debajo de 3000 GHz, que se propagan por el espacio sin guía artificial.
-1.5 RADIOCOMUNICACIÓN: Toda telecomunicación transmitida por medio de las ondas radioeléctricas.
-1.6 RADIOCOMUNICACIÓN TERRENAL: Toda radiocomunicación distinta de la radiocomunicación espacial o de la radioastronomía.
-1.7 RADIOCOMUNICACIÓN ESPACIAL: Toda radiocomunicación que utilice una o varias estaciones espaciales, uno o varios satélites reflectores u otros objetos situados en el espacio.
-1.8 RADIODETERMINACIÓN: Determinación de la posición, velocidad u otras características de un objeto, u obtención de información relativa a estos parámetros, mediante las propiedades de propagación de las ondas radioeléctricas.
-1.9 RADIONAVEGACIÓN: Radiodeterminación utilizada para fines de navegación, inclusive para señalar la presencia de obstáculos.
-1.10 RADIOLOCALIZACIÓN: Radiodeterminación utilizada para fines distintos de los de radionavegación.
-1.11 RADIOGONIOMETRÍA: Radiodeterminación que utiliza la recepción de ondas radioeléctricas para determinar la dirección de una estación o de un objeto.
-1.12 RADIOASTRONOMÍA: Astronomía basada en la recepción de ondas radioeléctricas de origen cósmico.
-1.13 TIEMPO UNIVERSAL COORDINADO (UTC): Escala de tiempo basada en el segundo (SI), definida en la Recomendación UIT-R TF 460-6.
-El UTC es equivalente a la hora solar media en el meridiano origen (0° de longitud), anteriormente expresada en GMT.
-1.14 APLICACIONES INDUSTRIALES, CIENTÍFICAS Y MÉDICAS (de la energía radioeléctrica) (ICM): Aplicación de equipos o de instalaciones destinados a producir y utilizar en un espacio reducido energía radioeléctrica con fines industriales, científicos, médicos, domésticos o similares, con exclusión de todas las aplicaciones de telecomunicación.
+1.1 ADMINISTRACIÓN: Todo departamento o servicio
+gubernamental responsable del cumplimiento de las
+obligaciones derivadas de la Constitución de la
+Unión Internacional de Telecomunicaciones (UIT),
+del Convenio UIT y sus Reglamentos. De acuerdo a
+lo establecido por la Ley N° 18.168, Ley General
+de Telecomunicaciones, la Administración Chilena
+de Telecomunicaciones es la Subsecretaría de
+Telecomunicaciones.
+1.2 TELECOMUNICACIÓN: Toda transmisión, emisión o
+recepción de signos señales, escritos, imágenes,
+sonidos o informaciones de cualquier naturaleza
+por línea física, radioelectricidad, medios
+ópticos u otros sistemas electromagnéticos.
+1.3 RADIO: Término general que se aplica al empleo de
+las ondas radioeléctricas.
+1.4 ONDAS RADIOELÉCTRICAS U ONDAS HERTZIANAS: Ondas
+electromagnéticas, cuya frecuencia se fija
+convencionalmente por debajo de 3000 GHz, que se
+propagan por el espacio sin guía artificial.
+1.5 RADIOCOMUNICACIÓN: Toda telecomunicación
+transmitida por medio de las ondas
+radioeléctricas.
+1.6 RADIOCOMUNICACIÓN TERRENAL: Toda
+radiocomunicación distinta de la
+radiocomunicación espacial o de la
+radioastronomía.
+1.7 RADIOCOMUNICACIÓN ESPACIAL: Toda
+radiocomunicación que utilice una o varias
+estaciones espaciales, uno o varios satélites
+reflectores u otros objetos situados en el
+espacio.
+1.8 RADIODETERMINACIÓN: Determinación de la posición,
+velocidad u otras características de un objeto, u
+obtención de información relativa a estos
+parámetros, mediante las propiedades de
+propagación de las ondas radioeléctricas.
+1.9 RADIONAVEGACIÓN: Radiodeterminación utilizada
+para fines de navegación, inclusive para señalar
+la presencia de obstáculos.
+1.10 RADIOLOCALIZACIÓN: Radiodeterminación utilizada
+para fines distintos de los de radionavegación.
+1.11 RADIOGONIOMETRÍA: Radiodeterminación que utiliza
+la recepción de ondas radioeléctricas para
+determinar la dirección de una estación o de un
+objeto.
+1.12 RADIOASTRONOMÍA: Astronomía basada en la
+recepción de ondas radioeléctricas de origen
+cósmico.
+1.13 TIEMPO UNIVERSAL COORDINADO (UTC): Escala de
+tiempo basada en el segundo (SI), definida en la
+Recomendación UIT-R TF 460-6.
+El UTC es equivalente a la hora solar media en el
+meridiano origen (0° de longitud), anteriormente
+expresada en GMT.
+1.14 APLICACIONES INDUSTRIALES, CIENTÍFICAS Y MÉDICAS
+(de la energía radioeléctrica) (ICM): Aplicación
+de equipos o de instalaciones destinados a
+producir y utilizar en un espacio reducido
+energía radioeléctrica con fines industriales,
+científicos, médicos, domésticos o similares, con
+exclusión de todas las aplicaciones de
+telecomunicación.
 Sección II Términos específicos relativos a la gestión de frecuencias
 2.1 ATRIBUCIÓN (de una banda de frecuencias):
-Inscripción en el Cuadro de atribución de bandas de frecuencias, de una banda de frecuencias determinada, para que sea utilizada por uno o varios servicios de radiocomunicación terrenal o espacial o por el servicio de radioastronomía en condiciones especificadas.
-Este término se aplica también a la banda de frecuencias considerada.
-2.2 ADJUDICACIÓN (de una frecuencia o de un canal radio eléctrico): Inscripción de un canal determinado en un plan, adoptado por una Conferencia competente, para ser utilizado por una o varias administraciones para un servicio de radiocomunicación terrenal o espacial en uno o varios países o zonas geográficas determinados y según condiciones especificadas.
-2.3 ASIGNACIÓN (de una frecuencia o de un canal radioeléctrico): Autorización que da una administración, para que una estación radioeléctrica utilice una frecuencia o un canal radioeléctrico determinado en condiciones especificadas.
+Inscripción en el Cuadro de atribución de bandas
+de frecuencias, de una banda de frecuencias
+determinada, para que sea utilizada por uno o
+varios servicios de radiocomunicación terrenal o
+espacial o por el servicio de radioastronomía en
+condiciones especificadas.
+Este término se aplica también a la banda de
+frecuencias considerada.
+2.2 ADJUDICACIÓN (de una frecuencia o de un canal
+radio eléctrico): Inscripción de un canal
+determinado en un plan, adoptado por una
+Conferencia competente, para ser utilizado por
+una o varias administraciones para un servicio de
+radiocomunicación terrenal o espacial en uno o
+varios países o zonas geográficas determinados y
+según condiciones especificadas.
+2.3 ASIGNACIÓN (de una frecuencia o de un canal
+radioeléctrico): Autorización que da una
+administración, para que una estación
+radioeléctrica utilice una frecuencia o un canal
+radioeléctrico determinado en condiciones
+especificadas.
 Sección III Servicios radioeléctricos
-3.1 SERVICIO DE RADIOCOMUNICACIÓN: Servicio definido en esta sección que implica la transmisión, la emisión o la recepción de ondas radioeléctricas para fines específicos de telecomunicación.
-Todo servicio de radiocomunicación que se mencione en el presente Decreto, salvo indicación expresa en contrario, corresponde a una radiocomunicación terrenal.
-3.2 SERVICIO FIJO: Servicio de radiocomunicación entre puntos fijos determinados.
-3.3 SERVICIO FIJO POR SATÉLITE. Servicio de radiocomunicación entre estaciones terrenas situadas en puntos fijos determinados, cuando se utilizan uno o más satélites; en algunos casos, este servicio incluye enlaces entre satélites que pueden realizarse también dentro del servicio entre satélites; el servicio fijo por satélite puede también incluir enlaces de conexión para otros servicios de radiocomunicación espacial.
-3.4 SERVICIO ENTRE SATÉLITES: Servicio de radiocomunicación que establece enlaces entre satélites artificiales.
-3.5 SERVICIO DE OPERACIONES ESPACIALES: Servicio de radiocomunicación que concierne exclusivamente al funcionamiento de los vehículos espaciales, en particular el seguimiento espacial, la telemedida espacial y el telemando espacial.
-Estas funciones serán normalmente realizadas dentro del servicio en el que funcione la estación espacial.
-3.6 SERVICIO MÓVIL: Servicio de radiocomunicación entre estaciones móviles y estaciones terrestres o entre estaciones móviles.
-3.7 SERVICIO MÓVIL POR SATÉLITE: Servicio de radiocomunicación:
-- entre estaciones terrenas móviles y una o varias estaciones espaciales o entre estaciones espaciales utilizadas por este servicio; o
-- entre estaciones terrenas móviles por intermedio de una o varias estaciones espaciales.
-También pueden considerarse incluidos en este servicio los enlaces de conexión necesarios para su explotación.
-3.8 SERVICIO MÓVIL TERRESTRE: Servicio móvil entre estaciones de base y estaciones móviles terrestres o entre estaciones móviles terrestres.
-3.9 SERVICIO MÓVIL TERRESTRE POR SATÉLITE: Servicio móvil por satélite en el que las estaciones terrenas móviles están situadas en tierra.
-3.10 SERVICIO MÓVIL MARÍTIMO: Servicio móvil entre estaciones costeras y estaciones de barco, entre estaciones de barco, o entre estaciones de comunicaciones a bordo asociadas; también pueden considerarse incluidas en este servicio las estaciones de embarcación o dispositivo de salvamento y las estaciones de radiobaliza de localización de siniestros.
-3.11 SERVICIO MÓVIL MARÍTIMO POR SATÉLITE: Servicio móvil por satélite en el que las estaciones terrenas móviles están situadas a bordo de barcos; también pueden considerarse incluidas en este servicio las estaciones de embarcación o dispositivo de salvamento y las estaciones de radiobaliza de localización de siniestros.
-3.12 SERVICIO DE OPERACIONES PORTUARIAS: Servicio móvil marítimo en un puerto o en sus cercanías, entre estaciones costeras y estaciones de barco, o entre estaciones de barco, cuyos mensajes se refieren únicamente a las operaciones, movimiento y seguridad de los barcos y, en caso de urgencia, a la salvaguardia de las personas.
-Quedan excluidos en este servicio los mensajes con carácter de correspondencia pública.
-3.13. SERVICIO DE MOVIMIENTOS DE BARCOS: Servicio de seguridad, dentro del servicio móvil marítimo, distinto del servicio de operaciones portuarias, entre estaciones costeras y estaciones de barco, o entre estaciones de barco, cuyos mensajes se refieren únicamente a los movimientos de los barcos.
-Quedan excluidos de este servicio los mensajes con carácter de correspondencia pública.
-3.14 SERVICIO MÓVIL AERONÁUTICO: Servicio móvil entre estaciones aeronáuticas y estaciones de aeronave, o entre estaciones de aeronave, en el que también pueden participar las estaciones de embarcación o dispositivo de salvamento; también pueden considerarse incluidas en este servicio las estaciones de radiobaliza de localización de siniestros que operan en las frecuencias de socorro y de urgencia designadas.
+3.1 SERVICIO DE RADIOCOMUNICACIÓN: Servicio definido
+en esta sección que implica la transmisión, la
+emisión o la recepción de ondas radioeléctricas
+para fines específicos de telecomunicación.
+Todo servicio de radiocomunicación que se
+mencione en el presente Decreto, salvo indicación
+expresa en contrario, corresponde a una
+radiocomunicación terrenal.
+3.2 SERVICIO FIJO: Servicio de radiocomunicación
+entre puntos fijos determinados.
+3.3 SERVICIO FIJO POR SATÉLITE. Servicio de
+radiocomunicación entre estaciones terrenas
+situadas en puntos fijos determinados, cuando se
+utilizan uno o más satélites; en algunos casos,
+este servicio incluye enlaces entre satélites que
+pueden realizarse también dentro del servicio
+entre satélites; el servicio fijo por satélite
+puede también incluir enlaces de conexión para
+otros servicios de radiocomunicación espacial.
+3.4 SERVICIO ENTRE SATÉLITES: Servicio de
+radiocomunicación que establece enlaces entre
+satélites artificiales.
+3.5 SERVICIO DE OPERACIONES ESPACIALES: Servicio de
+radiocomunicación que concierne exclusivamente al
+funcionamiento de los vehículos espaciales, en
+particular el seguimiento espacial, la telemedida
+espacial y el telemando espacial.
+Estas funciones serán normalmente realizadas
+dentro del servicio en el que funcione la
+estación espacial.
+3.6 SERVICIO MÓVIL: Servicio de radiocomunicación
+entre estaciones móviles y estaciones terrestres
+o entre estaciones móviles.
+3.7 SERVICIO MÓVIL POR SATÉLITE: Servicio de
+radiocomunicación:
+- entre estaciones terrenas móviles y una o varias
+estaciones espaciales o entre estaciones
+espaciales utilizadas por este servicio; o
+- entre estaciones terrenas móviles por intermedio
+de una o varias estaciones espaciales.
+También pueden considerarse incluidos en este
+servicio los enlaces de conexión necesarios para
+su explotación.
+3.8 SERVICIO MÓVIL TERRESTRE: Servicio móvil entre
+estaciones de base y estaciones móviles
+terrestres o entre estaciones móviles
+terrestres.
+3.9 SERVICIO MÓVIL TERRESTRE POR SATÉLITE: Servicio
+móvil por satélite en el que las estaciones
+terrenas móviles están situadas en tierra.
+3.10 SERVICIO MÓVIL MARÍTIMO: Servicio móvil entre
+estaciones costeras y estaciones de barco, entre
+estaciones de barco, o entre estaciones de
+comunicaciones a bordo asociadas; también pueden
+considerarse incluidas en este servicio las
+estaciones de embarcación o dispositivo de
+salvamento y las estaciones de radiobaliza de
+localización de siniestros.
+3.11 SERVICIO MÓVIL MARÍTIMO POR SATÉLITE: Servicio
+móvil por satélite en el que las estaciones
+terrenas móviles están situadas a bordo de
+barcos; también pueden considerarse incluidas en
+este servicio las estaciones de embarcación o
+dispositivo de salvamento y las estaciones de
+radiobaliza de localización de siniestros.
+3.12 SERVICIO DE OPERACIONES PORTUARIAS: Servicio
+móvil marítimo en un puerto o en sus cercanías,
+entre estaciones costeras y estaciones de barco,
+o entre estaciones de barco, cuyos mensajes se
+refieren únicamente a las operaciones,
+movimiento y seguridad de los barcos y, en caso
+de urgencia, a la salvaguardia de las personas.
+Quedan excluidos en este servicio los mensajes
+con carácter de correspondencia pública.
+3.13. SERVICIO DE MOVIMIENTOS DE BARCOS: Servicio de
+seguridad, dentro del servicio móvil marítimo,
+distinto del servicio de operaciones portuarias,
+entre estaciones costeras y estaciones de barco,
+o entre estaciones de barco, cuyos mensajes se
+refieren únicamente a los movimientos de los
+barcos.
+Quedan excluidos de este servicio los mensajes
+con carácter de correspondencia pública.
+3.14 SERVICIO MÓVIL AERONÁUTICO: Servicio móvil entre
+estaciones aeronáuticas y estaciones de
+aeronave, o entre estaciones de aeronave, en el
+que también pueden participar las estaciones de
+embarcación o dispositivo de salvamento; también
+pueden considerarse incluidas en este servicio
+las estaciones de radiobaliza de localización de
+siniestros que operan en las frecuencias de
+socorro y de urgencia designadas.
 3.15 SERVICIO MÓVIL AERONÁUTICO POR SATÉLITE:
-Servicio móvil por satélite en el que las estaciones terrenas móviles están situadas a bordo de aeronaves; también pueden considerarse incluidas en este servicio las estaciones de embarcación o dispositivo de salvamento y las estaciones de radiobaliza de localización de siniestros.
-3.16 SERVICIO MÓVIL AERONÁUTICO (R)1 : Servicio móvil aeronáutico reservado a las comunicaciones aeronáuticas relativas a la seguridad y regularidad de los vuelos, principalmente en las rutas nacionales o internacionales de la aviación civil.
+Servicio móvil por satélite en el que las
+estaciones terrenas móviles están situadas a
+bordo de aeronaves; también pueden considerarse
+incluidas en este servicio las estaciones de
+embarcación o dispositivo de salvamento y las
+estaciones de radiobaliza de localización de
+siniestros.
+3.16 SERVICIO MÓVIL AERONÁUTICO (R)1 : Servicio móvil
+aeronáutico reservado a las comunicaciones
+aeronáuticas relativas a la seguridad y
+regularidad de los vuelos, principalmente en las
+rutas nacionales o internacionales de la
+aviación civil.
 3.17 SERVICIO MÓVIL AERONÁUTICO (R) POR SATÉLITE:
-Servicio móvil aeronáutico por satélite reservado a las comunicaciones relativas a la seguridad y regularidad de los vuelos, principalmente en las rutas nacionales o internacionales de la aviación civil.
-3.18 SERVICIO MÓVIL AERONÁUTICO (OR)2 : Servicio móvil aeronáutico destinado a asegurar las comunicaciones, incluyendo las relativas a la coordinación de los vuelos, principalmente fuera de las rutas nacionales o internacionales de la aviación civil.
+Servicio móvil aeronáutico por satélite
+reservado a las comunicaciones relativas a la
+seguridad y regularidad de los vuelos,
+principalmente en las rutas nacionales o
+internacionales de la aviación civil.
+3.18 SERVICIO MÓVIL AERONÁUTICO (OR)2 : Servicio
+móvil aeronáutico destinado a asegurar las
+comunicaciones, incluyendo las relativas a la
+coordinación de los vuelos, principalmente
+fuera de las rutas nacionales o internacionales
+de la aviación civil.
 3.19 SERVICIO MÓVIL AERONÁUTICO (OR) POR SATÉLITE:
-Servicio móvil aeronáutico por satélite destinado a asegurar las comunicaciones, incluyendo las relativas a la coordinación de los vuelos, principalmente fuera de las rutas nacionales e internacionales de la aviación civil.
-3.20 SERVICIO DE RADIODIFUSIÓN: Servicio de radiocomunicación cuyas emisiones se destinan a ser recibidas directamente por el público en general. Dicho servicio abarca emisiones sonoras, de televisión o de otro género.
-3.21 SERVICIO DE RADIODIFUSIÓN POR SATÉLITE: Servicio de radiocomunicación en el cual las señales emitidas o retransmitidas por estaciones espaciales están destinadas a la recepción directa por el público en general.
-En el servicio de radiodifusión por satélite la expresión ''recepción directa'' abarca tanto la recepción individual como la recepción comunal.
-3.22 SERVICIO DE RADIODETERMINACIÓN: Servicio de radiocomunicación para fines de radiodeterminación.
+Servicio móvil aeronáutico por satélite
+destinado a asegurar las comunicaciones,
+incluyendo las relativas a la coordinación de
+los vuelos, principalmente fuera de las rutas
+nacionales e internacionales de la aviación
+civil.
+3.20 SERVICIO DE RADIODIFUSIÓN: Servicio de
+radiocomunicación cuyas emisiones se destinan a
+ser recibidas directamente por el público en
+general. Dicho servicio abarca emisiones
+sonoras, de televisión o de otro género.
+3.21 SERVICIO DE RADIODIFUSIÓN POR SATÉLITE: Servicio
+de radiocomunicación en el cual las señales
+emitidas o retransmitidas por estaciones
+espaciales están destinadas a la recepción
+directa por el público en general.
+En el servicio de radiodifusión por satélite la
+expresión ''recepción directa'' abarca tanto la
+recepción individual como la recepción comunal.
+3.22 SERVICIO DE RADIODETERMINACIÓN: Servicio de
+radiocomunicación para fines de
+radiodeterminación.
 3.23 SERVICIO DE RADIODETERMINACIÓN POR SATÉLITE:
-Servicio de radiocomunicación para fines de radiodeterminación, y que implica la utilización de una o más estaciones espaciales.
-Este servicio puede incluir también los enlaces de conexión necesarios para su funcionamiento.
-3.24 SERVICIO DE RADIONAVEGACIÓN: Servicio de radiodeterminación para fines de radionavegación.
+Servicio de radiocomunicación para fines de
+radiodeterminación, y que implica la utilización
+de una o más estaciones espaciales.
+Este servicio puede incluir también los enlaces
+de conexión necesarios para su funcionamiento.
+3.24 SERVICIO DE RADIONAVEGACIÓN: Servicio de
+radiodeterminación para fines de
+radionavegación.
 3.25 SERVICIO DE RADIONAVEGACIÓN POR SATÉLITE:
-Servicio de radiodeterminación por satélite para fines de radionavegación.
-También pueden considerarse incluidos en este servicio los enlaces de conexión necesarios para su explotación.
-3.26 SERVICIO DE RADIONAVEGACIÓN MARÍTIMA: Servicio de radionavegación destinado a los barcos y a su explotación en condiciones de seguridad.
-3.27 SERVICIO DE RADIONAVEGACIÓN MARÍTIMA POR SATÉLITE: Servicio de radionavegación por satélite en el que las estaciones terrenas están situadas a bordo de barcos.
+Servicio de radiodeterminación por satélite para
+fines de radionavegación.
+También pueden considerarse incluidos en este
+servicio los enlaces de conexión necesarios para
+su explotación.
+3.26 SERVICIO DE RADIONAVEGACIÓN MARÍTIMA: Servicio
+de radionavegación destinado a los barcos y a su
+explotación en condiciones de seguridad.
+3.27 SERVICIO DE RADIONAVEGACIÓN MARÍTIMA POR
+SATÉLITE: Servicio de radionavegación por
+satélite en el que las estaciones terrenas están
+situadas a bordo de barcos.
 3.28 SERVICIO DE RADIONAVEGACIÓN AERONÁUTICA:
-Servicio de radionavegación destinado a las aeronaves y a su explotación en condiciones de seguridad.
-3.29 SERVICIO DE RADIONAVEGACIÓN AERONÁUTICA POR SATÉLITE: Servicio de radionavegación por satélite en el que las estaciones terrenas están situadas a bordo de aeronaves.
-3.30 SERVICIO DE RADIOLOCALIZACIÓN: Servicio de radiodeterminación para fines de radiolocalización.
+Servicio de radionavegación destinado a las
+aeronaves y a su explotación en condiciones de
+seguridad.
+3.29 SERVICIO DE RADIONAVEGACIÓN AERONÁUTICA POR
+SATÉLITE: Servicio de radionavegación por
+satélite en el que las estaciones terrenas están
+situadas a bordo de aeronaves.
+3.30 SERVICIO DE RADIOLOCALIZACIÓN: Servicio de
+radiodeterminación para fines de
+radiolocalización.
 3.31 SERVICIO DE RADIOLOCALIZACIÓN POR SATÉLITE:
-Servicio de radiodeterminación por satélite utilizado para la radiolocalización.
-Este servicio puede incluir asimismo los enlaces de conexión necesarios para su explotación.
-3.32 SERVICIOS DE AYUDAS A LA METEOROLOGÍA: Servicio de radiocomunicación destinado a las observaciones y sondeos utilizados en meteorología, con inclusión de la hidrología.
-3.33 SERVICIO DE EXPLORACIÓN DE LA TIERRA POR SATÉLITE: Servicio de radiocomunicación entre estaciones terrenas y una o varias estaciones espaciales, que puede incluir enlaces entre estaciones espaciales y en el que:
-se obtiene información sobre las características de la Tierra y sus fenómenos naturales, incluidos datos relativos al estado del medio ambiente, por medio de sensores pasivos y de sensores activos a bordo de satélites de la Tierra;
-se reúne información análoga por medio de plataformas situadas en el aire o sobre la superficie de la Tierra;
-- dichas informaciones pueden ser distribuidas a estaciones terrenas dentro de un mismo sistema;
-- puede incluirse asimismo la interrogación a las plataformas.
-Este servicio puede incluir también los enlaces de conexión necesarios para su explotación.
-3.34 SERVICIO DE METEOROLOGÍA POR SATÉLITE: Servicio de exploración de la Tierra por satélite con fines meteorológicos.
-3.35 SERVICIO DE FRECUENCIAS PATRÓN Y DE SEÑALES HORARIAS: Servicio de radiocomunicación para la transmisión de frecuencias especificadas, de señales horarias, o de ambas, de reconocida y elevada precisión, para fines científicos, técnicos y de otras clases, destinadas a la recepción general.
-3.36 SERVICIO DE FRECUENCIAS PATRÓN Y DE SEÑALES HORARIAS POR SATÉLITE: Servicio de radiocomunicación que utiliza estaciones espaciales situadas en satélites de la Tierra para los mismos fines que el servicio de frecuencias patrón y de señales horarias.
-Este servicio puede incluir también los enlaces de conexión necesarios para su explotación.
-3.37 SERVICIO DE INVESTIGACIÓN ESPACIAL: Servicio de radiocomunicación que utiliza vehículos espaciales u otros objetos espaciales para fines de investigación científica o tecnológica.
-3.38 SERVICIOS DE AFICIONADOS: Servicio de radiocomunicación que tiene por objeto la instrucción individual, la intercomunicación y los estudios técnicos, efectuados por aficionados, esto es, por personas debidamente autorizadas que se interesan en la radiotecnia con carácter exclusivamente personal y sin fines de lucro.
-3.39 SERVICIO DE AFICIONADOS POR SATÉLITE: Servicio de radiocomunicación que utiliza estaciones espaciales situadas en satélites de la Tierra para los mismos fines que el servicio de aficionados.
-3.40 SERVICIO DE RADIOASTRONOMÍA: Servicio que entraña el empleo de la radioastronomía.
-3.41 SERVICIO DE SEGURIDAD: Todo servicio radioeléctrico que se explote de manera permanente o temporal para garantizar la seguridad de la vida humana y la salvaguardia de los bienes.
+Servicio de radiodeterminación por satélite
+utilizado para la radiolocalización.
+Este servicio puede incluir asimismo los enlaces
+de conexión necesarios para su explotación.
+3.32 SERVICIOS DE AYUDAS A LA METEOROLOGÍA: Servicio
+de radiocomunicación destinado a las
+observaciones y sondeos utilizados en
+meteorología, con inclusión de la hidrología.
+3.33 SERVICIO DE EXPLORACIÓN DE LA TIERRA POR
+SATÉLITE: Servicio de radiocomunicación entre
+estaciones terrenas y una o varias estaciones
+espaciales, que puede incluir enlaces entre
+estaciones espaciales y en el que:
+se obtiene información sobre las características
+de la Tierra y sus fenómenos naturales,
+incluidos datos relativos al estado del medio
+ambiente, por medio de sensores pasivos y de
+sensores activos a bordo de satélites de la
+Tierra;
+se reúne información análoga por medio de
+plataformas situadas en el aire o sobre la
+superficie de la Tierra;
+- dichas informaciones pueden ser distribuidas a
+estaciones terrenas dentro de un mismo sistema;
+- puede incluirse asimismo la interrogación a las
+plataformas.
+Este servicio puede incluir también los enlaces
+de conexión necesarios para su explotación.
+3.34 SERVICIO DE METEOROLOGÍA POR SATÉLITE: Servicio
+de exploración de la Tierra por satélite con
+fines meteorológicos.
+3.35 SERVICIO DE FRECUENCIAS PATRÓN Y DE SEÑALES
+HORARIAS: Servicio de radiocomunicación para la
+transmisión de frecuencias especificadas, de
+señales horarias, o de ambas, de reconocida y
+elevada precisión, para fines científicos,
+técnicos y de otras clases, destinadas a la
+recepción general.
+3.36 SERVICIO DE FRECUENCIAS PATRÓN Y DE SEÑALES
+HORARIAS POR SATÉLITE: Servicio de
+radiocomunicación que utiliza estaciones
+espaciales situadas en satélites de la Tierra
+para los mismos fines que el servicio de
+frecuencias patrón y de señales horarias.
+Este servicio puede incluir también los enlaces
+de conexión necesarios para su explotación.
+3.37 SERVICIO DE INVESTIGACIÓN ESPACIAL: Servicio de
+radiocomunicación que utiliza vehículos
+espaciales u otros objetos espaciales para fines
+de investigación científica o tecnológica.
+3.38 SERVICIOS DE AFICIONADOS: Servicio de
+radiocomunicación que tiene por objeto la
+instrucción individual, la intercomunicación y
+los estudios técnicos, efectuados por
+aficionados, esto es, por personas debidamente
+autorizadas que se interesan en la radiotecnia
+con carácter exclusivamente personal y sin fines
+de lucro.
+3.39 SERVICIO DE AFICIONADOS POR SATÉLITE: Servicio
+de radiocomunicación que utiliza estaciones
+espaciales situadas en satélites de la Tierra
+para los mismos fines que el servicio de
+aficionados.
+3.40 SERVICIO DE RADIOASTRONOMÍA: Servicio que
+entraña el empleo de la radioastronomía.
+3.41 SERVICIO DE SEGURIDAD: Todo servicio
+radioeléctrico que se explote de manera
+permanente o temporal para garantizar la
+seguridad de la vida humana y la salvaguardia de
+los bienes.
 1(R) : en rutas
 2(OR) : fuera de rutas
 Sección IV Estaciones y sistemas radioeléctricos
-4.1 ESTACIÓN: Uno o más transmisores o receptores, o una combinación de transmisores y receptores, incluyendo las instalaciones accesorias, necesarias para asegurar un servicio de radiocomunicación, o el servicio de radioastronomía en un lugar determinado.
-Las estaciones se clasificarán según el servicio en el que participen de una manera permanente o temporal.
-4.2 ESTACIÓN TERRENAL: Estación que efectúa radiocomunicaciones terrenales.
-Toda estación que se mencione en el presente Decreto, salvo indicación expresa en contrario, corresponde a una estación terrenal.
-4.3 ESTACIÓN TERRENA: Estación situada en la superficie de la Tierra o en la parte principal de la atmósfera terrestre destinada a establecer comunicación:
+4.1 ESTACIÓN: Uno o más transmisores o receptores, o
+una combinación de transmisores y receptores,
+incluyendo las instalaciones accesorias,
+necesarias para asegurar un servicio de
+radiocomunicación, o el servicio de
+radioastronomía en un lugar determinado.
+Las estaciones se clasificarán según el servicio
+en el que participen de una manera permanente o
+temporal.
+4.2 ESTACIÓN TERRENAL: Estación que efectúa
+radiocomunicaciones terrenales.
+Toda estación que se mencione en el presente
+Decreto, salvo indicación expresa en contrario,
+corresponde a una estación terrenal.
+4.3 ESTACIÓN TERRENA: Estación situada en la
+superficie de la Tierra o en la parte principal
+de la atmósfera terrestre destinada a establecer
+comunicación:
 - con una o varias estaciones espaciales; o
-- con una o varias estaciones de la misma naturaleza, mediante el empleo de uno o varios satélites reflectores u otros objetos situados en el espacio.
-4.4 ESTACIÓN TERRENA TERRESTRE: Estación terrena del servicio fijo por satélite o, en ciertos casos, del servicio móvil por satélite situada en un punto determinado o en una zona determinada en tierra y destinada a asegurar el enlace de conexión del servicio móvil por satélite.
-4.5 ESTACIÓN TERRENA DE BASE: Estación terrena del servicio fijo por satélite, o en ciertos casos del servicio móvil terrestre por satélite, situada en un punto determinado o en una zona determinada en tierra y destinada a asegurar el enlace de conexión del servicio móvil terrestre por satélite.
-4.6 ESTACIÓN TERRENA MÓVIL TERRESTRE: Estación terrena móvil del servicio móvil terrestre por satélite capaz de desplazarse por la superficie dentro de los límites geográficos de un país o de un continente.
-4.7 ESTACIÓN ESPACIAL: Estación situada en un objeto que se encuentra, que está destinado a ir o que ya estuvo, fuera de la parte principal de la atmósfera de la Tierra.
-4.8 ESTACIÓN DE EMBARCACIÓN O DISPOSITIVO DE SALVAMENTO: Estación móvil del servicio móvil marítimo o del servicio móvil aeronáutico, destinada exclusivamente a las necesidades de los náufragos e instalada en una embarcación, balsa o cualquier otro equipo o dispositivo de salvamento.
+- con una o varias estaciones de la misma
+naturaleza, mediante el empleo de uno o varios
+satélites reflectores u otros objetos situados
+en el espacio.
+4.4 ESTACIÓN TERRENA TERRESTRE: Estación terrena del
+servicio fijo por satélite o, en ciertos casos,
+del servicio móvil por satélite situada en un
+punto determinado o en una zona determinada en
+tierra y destinada a asegurar el enlace de
+conexión del servicio móvil por satélite.
+4.5 ESTACIÓN TERRENA DE BASE: Estación terrena del
+servicio fijo por satélite, o en ciertos casos
+del servicio móvil terrestre por satélite,
+situada en un punto determinado o en una zona
+determinada en tierra y destinada a asegurar el
+enlace de conexión del servicio móvil terrestre
+por satélite.
+4.6 ESTACIÓN TERRENA MÓVIL TERRESTRE: Estación
+terrena móvil del servicio móvil terrestre por
+satélite capaz de desplazarse por la superficie
+dentro de los límites geográficos de un país o de
+un continente.
+4.7 ESTACIÓN ESPACIAL: Estación situada en un objeto
+que se encuentra, que está destinado a ir o que
+ya estuvo, fuera de la parte principal de la
+atmósfera de la Tierra.
+4.8 ESTACIÓN DE EMBARCACIÓN O DISPOSITIVO DE
+SALVAMENTO: Estación móvil del servicio móvil
+marítimo o del servicio móvil aeronáutico,
+destinada exclusivamente a las necesidades de los
+náufragos e instalada en una embarcación, balsa o
+cualquier otro equipo o dispositivo de
+salvamento.
 4.9 ESTACIÓN FIJA: Estación del servicio fijo.
-4.10 ESTACIÓN EN PLATAFORMA A GRAN ALTITUD: Estación situada sobre un objeto a una altitud de 20 a 50 km y en un punto nominal, fijo y especificado con respecto a la Tierra.
-4.11 ESTACIÓN FIJA AERONÁUTICA: Estación del servicio fijo aeronáutico.
-4.12 ESTACIÓN MÓVIL: Estación del servicio móvil destinada a ser utilizada en movimiento o mientras esté detenida en puntos no determinados.
-4.13 ESTACIÓN TERRENA MÓVIL: Estación terrena del servicio móvil por satélite destinada a ser utilizada en movimiento o mientras esté detenida en puntos no determinados.
-4.14 ESTACIÓN TERRESTRE: Estación del servicio móvil no destinada a ser utilizada en movimiento.
-4.15 ESTACIÓN DE BASE: Estación terrestre del servicio móvil terrestre.
-4.16 ESTACIÓN MÓVIL TERRESTRE: Estación móvil del servicio móvil terrestre que puede cambiar de lugar dentro de los límites geográficos de un país o de un continente.
-4.17 ESTACIÓN COSTERA: Estación terrestre del servicio móvil marítimo.
-4.18 ESTACIÓN TERRENA COSTERA: Estación terrena del servicio fijo por satélite o en algunos casos del servicio móvil marítimo por satélite instalada en tierra, en un punto determinado, con el fin de establecer un enlace de conexión en el servicio móvil marítimo por satélite.
-4.19 ESTACIÓN DE BARCO: Estación móvil del servicio móvil marítimo a bordo de un barco no amarrado de manera permanente y que no sea una estación de embarcación o dispositivo de salvamento.
-4.20 ESTACIÓN TERRENA DE BARCO: Estación terrena móvil del servicio móvil marítimo por satélite instalada a bordo de un barco.
-4.21 ESTACIÓN DE COMUNICACIONES A BORDO: Estación móvil de baja potencia del servicio móvil marítimo destinada a las comunicaciones internas a bordo de un barco, entre un barco y sus botes y balsas durante ejercicios u operaciones de salvamento, o para las comunicaciones dentro de un grupo de barcos empujados o remolcados, así como para las instrucciones de amarre y atraque.
-4.22 ESTACIÓN PORTUARIA: Estación costera del servicio de operaciones portuarias.
-4.23 ESTACIÓN AERONÁUTICA: Estación terrestre del servicio móvil aeronáutico.
-En ciertos casos, una estación aeronáutica puede estar instalada, por ejemplo, a bordo de un barco o de una plataforma sobre el mar.
-4.24 ESTACIÓN TERRENA AERONÁUTICA: Estación terrena del servicio fijo por satélite o, en algunos casos, del servicio móvil aeronáutico por satélite instalada en tierra en un punto determinado, con el fin de establecer un enlace de conexión en el servicio móvil aeronáutico por satélite.
-4.25 ESTACIÓN DE AERONAVE: Estación móvil del servicio aeronáutico instalada a bordo de una aeronave, que no sea una estación de embarcación o dispositivo de salvamento.
-4.26 ESTACIÓN TERRENA DE AERONAVE: Estación terrena móvil del servicio móvil aeronáutico por satélite instalada a bordo de una aeronave.
-4.27 ESTACIÓN DE RADIODIFUSIÓN: Estación del servicio de radiodifusión.
-4.28 ESTACIÓN DE RADIODETERMINACIÓN: Estación del servicio de radiodeterminación.
-4.29 ESTACIÓN MÓVIL DE RADIONAVEGACIÓN: Estación del servicio de radionavegación destinada a ser utilizada en el movimiento o mientras esté detenida en puntos no especificados.
-4.30 ESTACIÓN TERRESTRE DE RADIONAVEGACIÓN: Estación del servicio de radionavegación no destinada a ser utilizada en movimiento.
-4.31 ESTACIÓN MÓVIL DE RADIOLOCALIZACIÓN: Estación del servicio de radiolocalización destinada a ser utilizada en movimiento o mientras esté detenida en puntos no especificados.
-4.32 ESTACIÓN TERRESTRE DE RADIOLOCALIZACIÓN: Estación del servicio de radiolocalización no destinada a ser utilizada en movimiento.
-4.33 ESTACIÓN DE RADIOGONIOMETRÍA: Estación de radiodeterminación que utiliza la radiogoniometría.
-4.34 ESTACIÓN DE RADIOFARO: Estación del servicio de radionavegación cuyas emisiones están destinadas a permitir a una estación móvil determinar su marcación o su dirección con relación a la estación de radiofaro.
-4.35 ESTACIÓN DE RADIOBALIZA DE LOCALIZACIÓN DE SINIESTROS: Estación del servicio móvil cuyas emisiones están destinadas a facilitar las operaciones de búsqueda y salvamento.
-4.36 RADIOBALIZA DE LOCALIZACIÓN DE SINIESTROS POR SATÉLITE: Estación terrena del servicio móvil por satélite cuyas emisiones están destinadas a facilitar las operaciones de búsqueda y salvamento.
-4.37 ESTACIÓN DE FRECUENCIAS PATRÓN DE SEÑALES HORARIAS: Estación del servicio de frecuencias patrón y de señales horarias.
-4.38 ESTACIÓN DE AFICIONADO: Estación del servicio de aficionados.
-4.39 ESTACIÓN DE RADIOASTRONOMÍA: Estación del servicio de radioastronomía.
-4.40 ESTACIÓN EXPERIMENTAL: Estación que utiliza las ondas radioeléctricas para efectuar experimentos que pueden contribuir al progreso de la ciencia o de la técnica.
-En esta definición no se incluye a las estaciones de aficionado.
-4.41 TRANSMISOR DE SOCORRO DE BARCO: Transmisor de barco para ser utilizado exclusivamente en una frecuencia de socorro, con fines de socorro, urgencia o seguridad.
-4.42 RADAR: Sistema de radiodeterminación basado en la comparación entre señales de referencia y señales radioeléctricas reflejadas o retransmitidas desde la posición a determinar.
-4.43 RADAR PRIMARIO: Sistema de radiodeterminación basado en la comparación entre señales de referencia y señales radioeléctricas reflejadas desde la posición a determinar.
-4.44 RADAR SECUNDARIO: Sistema de radiodeterminación basado en la comparación entre señales de referencia y señales radioeléctricas retransmitidas desde la posición a determinar.
-4.45 BALIZA DE RADAR (RACON): Receptor transmisor asociado a un punto de referencia fijo de navegación que al ser activado por la señal procedente de un radar, transmite de forma automática una señal distintiva, la cual puede aparecer en la pantalla del radar y proporcionar información de distancia, marcación e identificación.
+4.10 ESTACIÓN EN PLATAFORMA A GRAN ALTITUD: Estación
+situada sobre un objeto a una altitud de 20 a 50
+km y en un punto nominal, fijo y especificado con
+respecto a la Tierra.
+4.11 ESTACIÓN FIJA AERONÁUTICA: Estación del servicio
+fijo aeronáutico.
+4.12 ESTACIÓN MÓVIL: Estación del servicio móvil
+destinada a ser utilizada en movimiento o
+mientras esté detenida en puntos no determinados.
+4.13 ESTACIÓN TERRENA MÓVIL: Estación terrena del
+servicio móvil por satélite destinada a ser
+utilizada en movimiento o mientras esté detenida
+en puntos no determinados.
+4.14 ESTACIÓN TERRESTRE: Estación del servicio móvil
+no destinada a ser utilizada en movimiento.
+4.15 ESTACIÓN DE BASE: Estación terrestre del servicio
+móvil terrestre.
+4.16 ESTACIÓN MÓVIL TERRESTRE: Estación móvil del
+servicio móvil terrestre que puede cambiar de
+lugar dentro de los límites geográficos de un
+país o de un continente.
+4.17 ESTACIÓN COSTERA: Estación terrestre del servicio
+móvil marítimo.
+4.18 ESTACIÓN TERRENA COSTERA: Estación terrena del
+servicio fijo por satélite o en algunos casos del
+servicio móvil marítimo por satélite instalada en
+tierra, en un punto determinado, con el fin de
+establecer un enlace de conexión en el servicio
+móvil marítimo por satélite.
+4.19 ESTACIÓN DE BARCO: Estación móvil del servicio
+móvil marítimo a bordo de un barco no amarrado de
+manera permanente y que no sea una estación de
+embarcación o dispositivo de salvamento.
+4.20 ESTACIÓN TERRENA DE BARCO: Estación terrena móvil
+del servicio móvil marítimo por satélite
+instalada a bordo de un barco.
+4.21 ESTACIÓN DE COMUNICACIONES A BORDO: Estación
+móvil de baja potencia del servicio móvil
+marítimo destinada a las comunicaciones internas
+a bordo de un barco, entre un barco y sus botes y
+balsas durante ejercicios u operaciones de
+salvamento, o para las comunicaciones dentro de
+un grupo de barcos empujados o remolcados, así
+como para las instrucciones de amarre y atraque.
+4.22 ESTACIÓN PORTUARIA: Estación costera del servicio
+de operaciones portuarias.
+4.23 ESTACIÓN AERONÁUTICA: Estación terrestre del
+servicio móvil aeronáutico.
+En ciertos casos, una estación aeronáutica puede
+estar instalada, por ejemplo, a bordo de un barco
+o de una plataforma sobre el mar.
+4.24 ESTACIÓN TERRENA AERONÁUTICA: Estación terrena
+del servicio fijo por satélite o, en algunos
+casos, del servicio móvil aeronáutico por
+satélite instalada en tierra en un punto
+determinado, con el fin de establecer un enlace
+de conexión en el servicio móvil aeronáutico por
+satélite.
+4.25 ESTACIÓN DE AERONAVE: Estación móvil del servicio
+aeronáutico instalada a bordo de una aeronave,
+que no sea una estación de embarcación o
+dispositivo de salvamento.
+4.26 ESTACIÓN TERRENA DE AERONAVE: Estación terrena
+móvil del servicio móvil aeronáutico por satélite
+instalada a bordo de una aeronave.
+4.27 ESTACIÓN DE RADIODIFUSIÓN: Estación del servicio
+de radiodifusión.
+4.28 ESTACIÓN DE RADIODETERMINACIÓN: Estación del
+servicio de radiodeterminación.
+4.29 ESTACIÓN MÓVIL DE RADIONAVEGACIÓN: Estación del
+servicio de radionavegación destinada a ser
+utilizada en el movimiento o mientras esté
+detenida en puntos no especificados.
+4.30 ESTACIÓN TERRESTRE DE RADIONAVEGACIÓN: Estación
+del servicio de radionavegación no destinada a
+ser utilizada en movimiento.
+4.31 ESTACIÓN MÓVIL DE RADIOLOCALIZACIÓN: Estación del
+servicio de radiolocalización destinada a ser
+utilizada en movimiento o mientras esté detenida
+en puntos no especificados.
+4.32 ESTACIÓN TERRESTRE DE RADIOLOCALIZACIÓN: Estación
+del servicio de radiolocalización no destinada a
+ser utilizada en movimiento.
+4.33 ESTACIÓN DE RADIOGONIOMETRÍA: Estación de
+radiodeterminación que utiliza la
+radiogoniometría.
+4.34 ESTACIÓN DE RADIOFARO: Estación del servicio de
+radionavegación cuyas emisiones están destinadas
+a permitir a una estación móvil determinar su
+marcación o su dirección con relación a la
+estación de radiofaro.
+4.35 ESTACIÓN DE RADIOBALIZA DE LOCALIZACIÓN DE
+SINIESTROS: Estación del servicio móvil cuyas
+emisiones están destinadas a facilitar las
+operaciones de búsqueda y salvamento.
+4.36 RADIOBALIZA DE LOCALIZACIÓN DE SINIESTROS POR
+SATÉLITE: Estación terrena del servicio móvil por
+satélite cuyas emisiones están destinadas a
+facilitar las operaciones de búsqueda y
+salvamento.
+4.37 ESTACIÓN DE FRECUENCIAS PATRÓN DE SEÑALES
+HORARIAS: Estación del servicio de frecuencias
+patrón y de señales horarias.
+4.38 ESTACIÓN DE AFICIONADO: Estación del servicio de
+aficionados.
+4.39 ESTACIÓN DE RADIOASTRONOMÍA: Estación del
+servicio de radioastronomía.
+4.40 ESTACIÓN EXPERIMENTAL: Estación que utiliza las
+ondas radioeléctricas para efectuar experimentos
+que pueden contribuir al progreso de la ciencia o
+de la técnica.
+En esta definición no se incluye a las estaciones
+de aficionado.
+4.41 TRANSMISOR DE SOCORRO DE BARCO: Transmisor de
+barco para ser utilizado exclusivamente en una
+frecuencia de socorro, con fines de socorro,
+urgencia o seguridad.
+4.42 RADAR: Sistema de radiodeterminación basado en la
+comparación entre señales de referencia y señales
+radioeléctricas reflejadas o retransmitidas desde
+la posición a determinar.
+4.43 RADAR PRIMARIO: Sistema de radiodeterminación
+basado en la comparación entre señales de
+referencia y señales radioeléctricas reflejadas
+desde la posición a determinar.
+4.44 RADAR SECUNDARIO: Sistema de radiodeterminación
+basado en la comparación entre señales de
+referencia y señales radioeléctricas
+retransmitidas desde la posición a determinar.
+4.45 BALIZA DE RADAR (RACON): Receptor transmisor
+asociado a un punto de referencia fijo de
+navegación que al ser activado por la señal
+procedente de un radar, transmite de forma
+automática una señal distintiva, la cual puede
+aparecer en la pantalla del radar y proporcionar
+información de distancia, marcación e
+identificación.
 4.46 SISTEMA DE ATERRIZAJE CON INSTRUMENTOS (ILS):
-Sistema de radionavegación que proporciona a las aeronaves, inmediatamente antes de su aterrizaje y en el curso de éste, una orientación horizontal y vertical, y una indicación, en ciertos puntos fijos, de la distancia hasta el punto de referencia de aterrizaje.
-4.47 RADIOALINEACIÓN DE PISTA: Dispositivo de orientación en sentido horizontal que forma parte de un sistema de aterrizaje con instrumentos y que indica la desviación horizontal de la aeronave con relación al trayecto óptimo de descenso, según el eje de la pista de aterrizaje.
-4.48 RADIOALINEACIÓN DE DESCENSO: Dispositivo de orientación en sentido vertical que forma parte de un sistema de aterrizaje con instrumentos y que indica la desviación vertical de la aeronave con relación al trayecto óptimo de descenso.
-4.49 RADIOBALIZA: Transmisor del servicio de radionavegación aeronáutica que radia verticalmente un haz de configuración espacial, destinado a facilitar datos de posición a la aeronave.
-4.50 RADIOALTÍMETRO: Equipo de radionavegación instalado a bordo de una aeronave o de un vehículo espacial, que permite determinar la altura a que se encuentra la aeronave o el vehículo espacial sobre la superficie de la Tierra u otra superficie.
-4.51 RADIOSONDA: Transmisor radioeléctrico automático del servicio de ayudas a la meteorología, que suele instalarse en una aeronave, globo libre, paracaídas o cometa, y que transmite datos meteorológicos.
-4.52 SISTEMA ADAPTATIVO: Sistema de radiocomunicación que varía sus características radioeléctricas en función de la calidad del canal.
-4.53 SISTEMA ESPACIAL: Cualquier conjunto coordinado de estaciones terrenas, de estaciones espaciales, o de ambas, que utilicen la radiocomunicación espacial para determinados fines.
-4.54 SISTEMA DE SATÉLITES: Sistema espacial que comprende uno o varios satélites artificiales de la Tierra.
-4.55 RED DE SATÉLITE: Sistema de satélites o parte de un sistema de satélites que consta de un solo satélite y de las estaciones terrenas asociadas.
-4.56 ENLACE POR SATÉLITE: Enlace radioeléctrico efectuado entre una estación terrena transmisora y una estación terrena receptora por medio de un satélite.
-Un enlace por satélite está formado por un enlace ascendente y un enlace descendente.
-4.57 ENLACE MULTISATÉLITE: Enlace radioeléctrico efectuado entre una estación terrena transmisora y una estación terrena receptora por medio de dos satélites por lo menos y sin ninguna estación terrena intermedia.
-Un enlace multisatélite está formado por un enlace ascendente, uno o varios enlaces entre satélites y un enlace descendente.
-4.58 ENLACE DE CONEXIÓN: Enlace radioeléctrico establecido desde una estación terrena situada en un emplazamiento dado hacia una estación espacial, o viceversa, por el que se transmite información para una radiocomunicación espacial de un servicio distinto del servicio fijo por satélite. El emplazamiento dado puede hallarse en un punto fijo especificado o en cualquier punto fijo dentro de zonas especificadas.
+Sistema de radionavegación que proporciona a las
+aeronaves, inmediatamente antes de su aterrizaje
+y en el curso de éste, una orientación horizontal
+y vertical, y una indicación, en ciertos puntos
+fijos, de la distancia hasta el punto de
+referencia de aterrizaje.
+4.47 RADIOALINEACIÓN DE PISTA: Dispositivo de
+orientación en sentido horizontal que forma parte
+de un sistema de aterrizaje con instrumentos y
+que indica la desviación horizontal de la
+aeronave con relación al trayecto óptimo de
+descenso, según el eje de la pista de aterrizaje.
+4.48 RADIOALINEACIÓN DE DESCENSO: Dispositivo de
+orientación en sentido vertical que forma parte
+de un sistema de aterrizaje con instrumentos y
+que indica la desviación vertical de la aeronave
+con relación al trayecto óptimo de descenso.
+4.49 RADIOBALIZA: Transmisor del servicio de
+radionavegación aeronáutica que radia
+verticalmente un haz de configuración espacial,
+destinado a facilitar datos de posición a la
+aeronave.
+4.50 RADIOALTÍMETRO: Equipo de radionavegación
+instalado a bordo de una aeronave o de un
+vehículo espacial, que permite determinar la
+altura a que se encuentra la aeronave o el
+vehículo espacial sobre la superficie de la
+Tierra u otra superficie.
+4.51 RADIOSONDA: Transmisor radioeléctrico automático
+del servicio de ayudas a la meteorología, que
+suele instalarse en una aeronave, globo libre,
+paracaídas o cometa, y que transmite datos
+meteorológicos.
+4.52 SISTEMA ADAPTATIVO: Sistema de radiocomunicación
+que varía sus características radioeléctricas en
+función de la calidad del canal.
+4.53 SISTEMA ESPACIAL: Cualquier conjunto coordinado
+de estaciones terrenas, de estaciones espaciales,
+o de ambas, que utilicen la radiocomunicación
+espacial para determinados fines.
+4.54 SISTEMA DE SATÉLITES: Sistema espacial que
+comprende uno o varios satélites artificiales de
+la Tierra.
+4.55 RED DE SATÉLITE: Sistema de satélites o parte de
+un sistema de satélites que consta de un solo
+satélite y de las estaciones terrenas asociadas.
+4.56 ENLACE POR SATÉLITE: Enlace radioeléctrico
+efectuado entre una estación terrena transmisora
+y una estación terrena receptora por medio de un
+satélite.
+Un enlace por satélite está formado por un enlace
+ascendente y un enlace descendente.
+4.57 ENLACE MULTISATÉLITE: Enlace radioeléctrico
+efectuado entre una estación terrena transmisora
+y una estación terrena receptora por medio de dos
+satélites por lo menos y sin ninguna estación
+terrena intermedia.
+Un enlace multisatélite está formado por un
+enlace ascendente, uno o varios enlaces entre
+satélites y un enlace descendente.
+4.58 ENLACE DE CONEXIÓN: Enlace radioeléctrico
+establecido desde una estación terrena situada en
+un emplazamiento dado hacia una estación
+espacial, o viceversa, por el que se transmite
+información para una radiocomunicación espacial
+de un servicio distinto del servicio fijo por
+satélite. El emplazamiento dado puede hallarse en
+un punto fijo especificado o en cualquier punto
+fijo dentro de zonas especificadas.
 Sección V Términos referentes a la explotación
-5.1 CORRESPONDENCIA PÚBLICA: Toda telecomunicación que deban aceptar para su transmisión las oficinas y estaciones por el simple hecho de hallarse a disposición del público.
-5.2 TELEGRAFÍA: Forma de telecomunicación en la cual las informaciones transmitidas están destinadas a ser registradas a la llegada en forma de documento gráfico3 ; estas informaciones pueden representarse en ciertos casos en otras formas o almacenarse para una utilización ulterior.
-5.3 TELEGRAMA: Escrito destinado a ser transmitido por telegrafía para su entrega al destinatario.
-Este término comprende también el radiotelegrama, salvo especificación en contrario.
-5.4 RADIOTELEGRAMA: Telegrama cuyo origen o destino es una estación móvil o una estación terrena móvil, transmitido en todo o en parte de su recorrido, por las vías de radiocomunicación del servicio móvil o del servicio móvil por satélite.
-5.5 COMUNICACIÓN RADIOTÉLEX: Comunicación télex cuyo origen o destino es una estación móvil o una estación terrena móvil, transmitida en todo o en parte de su recorrido, por las vías de radiocomunicación del servicio móvil o del servicio móvil por satélite.
+5.1 CORRESPONDENCIA PÚBLICA: Toda telecomunicación
+que deban aceptar para su transmisión las
+oficinas y estaciones por el simple hecho de
+hallarse a disposición del público.
+5.2 TELEGRAFÍA: Forma de telecomunicación en la cual
+las informaciones transmitidas están destinadas a
+ser registradas a la llegada en forma de
+documento gráfico3 ; estas informaciones pueden
+representarse en ciertos casos en otras formas o
+almacenarse para una utilización ulterior.
+5.3 TELEGRAMA: Escrito destinado a ser transmitido
+por telegrafía para su entrega al destinatario.
+Este término comprende también el radiotelegrama,
+salvo especificación en contrario.
+5.4 RADIOTELEGRAMA: Telegrama cuyo origen o destino
+es una estación móvil o una estación terrena
+móvil, transmitido en todo o en parte de su
+recorrido, por las vías de radiocomunicación del
+servicio móvil o del servicio móvil por satélite.
+5.5 COMUNICACIÓN RADIOTÉLEX: Comunicación télex cuyo
+origen o destino es una estación móvil o una
+estación terrena móvil, transmitida en todo o en
+parte de su recorrido, por las vías de
+radiocomunicación del servicio móvil o del
+servicio móvil por satélite.
 5.6 TELEGRAFÍA POR DESPLAZAMIENTO DE FRECUENCIA:
-Telegrafía por modulación de frecuencia en la que la señal telegráfica desplaza la frecuencia de la onda portadora entre valores predeterminados.
-5.7 FACSÍMIL: Forma de telegrafía que permite la transmisión de imágenes fijas, con o sin medios tonos, con miras a su reproducción en forma permanente.
-5.8 TELEFONÍA: Forma de telecomunicación destinada principalmente al intercambio de información por medio de la palabra.
-5.9 CONFERENCIA RADIOTELEFÓNICA: Conferencia telefónica cuyo origen o destino es una estación móvil o una estación terrena móvil, transmitida, en todo o en parte de su recorrido, por las vías de radiocomunicación del servicio móvil o del servicio móvil por satélite.
-5.10 EXPLOTACIÓN SÍMPLEX: Modo de explotación que permite transmitir alternativamente, en uno u otro sentido de un canal de telecomunicación, por ejemplo, mediante control manual4 .
-5.11 EXPLOTACIÓN DÚPLEX: Modo de explotación que permite transmitir simultáneamente en los dos sentidos de un canal de telecomunicación.
-5.12 EXPLOTACIÓN SEMIDÚPLEX: Modo de explotación símplex en un extremo del circuito de telecomunicación y de explotación dúplex en el otro.
-5.13 TELEVISIÓN: Forma de telecomunicación que permite la transmisión de imágenes no permanentes de objetos fijos o móviles.
-5.14 RECEPCIÓN INDIVIDUAL: (en el servicio de radiodifusión por satélite): Recepción de las emisiones de una estación espacial del servicio de radiodifusión por satélite con instalaciones domésticas sencillas y, en particular, aquellas que disponen de antenas de pequeñas dimensiones.
-5.15 RECEPCIÓN COMUNAL (en el servicio de radiodifusión por satélite): Recepción de las emisiones de una estación espacial del servicio de radiodifusión por satélite con instalaciones receptoras que en ciertos casos pueden ser complejas y comprender antenas de mayores dimensiones que las utilizadas para la recepción individual y destinadas a ser utilizadas:
-- por un grupo del público en general, en un mismo lugar; o
-- mediante un sistema de distribución que dé servicio a una zona limitada.
-5.16 TELEMEDIDA: Aplicación de las telecomunicaciones que permite indicar o registrar automáticamente medidas a cierta distancia del instrumento de medida.
-5.17 RADIOMEDIDA: Telemedida realizada por medio de las ondas radioeléctricas.
-5.18 TELEMEDIDA ESPACIAL: Telemedida utilizada para la transmisión, desde una estación espacial, de resultados de mediciones efectuadas en un vehículo espacial, con inclusión de las relativas al funcionamiento del vehículo espacial.
-5.19 TELEMANDO: Utilización de las telecomunicaciones para la transmisión de señales destinadas a iniciar, modificar o detener a distancia el funcionamiento de los dispositivos de un equipo.
-5.20 TELEMANDO ESPACIAL: Utilización de las radiocomunicaciones para la transmisión de señales radioeléctricas a una estación espacial destinadas a iniciar, modificar o detener el funcionamiento de los dispositivos de un equipo situado en el objeto espacial asociado, incluida la estación espacial.
-5.21 SEGUIMIENTO ESPACIAL: Determinación de la órbita, velocidad o posición instantánea de un objeto en el espacio por medio de radiodeterminación, con exclusión del radar primario, con el propósito de seguir los desplazamientos del objeto.
+Telegrafía por modulación de frecuencia en la que
+la señal telegráfica desplaza la frecuencia de la
+onda portadora entre valores predeterminados.
+5.7 FACSÍMIL: Forma de telegrafía que permite la
+transmisión de imágenes fijas, con o sin medios
+tonos, con miras a su reproducción en forma
+permanente.
+5.8 TELEFONÍA: Forma de telecomunicación destinada
+principalmente al intercambio de información por
+medio de la palabra.
+5.9 CONFERENCIA RADIOTELEFÓNICA: Conferencia
+telefónica cuyo origen o destino es una estación
+móvil o una estación terrena móvil, transmitida,
+en todo o en parte de su recorrido, por las vías
+de radiocomunicación del servicio móvil o del
+servicio móvil por satélite.
+5.10 EXPLOTACIÓN SÍMPLEX: Modo de explotación que
+permite transmitir alternativamente, en uno u
+otro sentido de un canal de telecomunicación, por
+ejemplo, mediante control manual4 .
+5.11 EXPLOTACIÓN DÚPLEX: Modo de explotación que
+permite transmitir simultáneamente en los dos
+sentidos de un canal de telecomunicación.
+5.12 EXPLOTACIÓN SEMIDÚPLEX: Modo de explotación
+símplex en un extremo del circuito de
+telecomunicación y de explotación dúplex en el
+otro.
+5.13 TELEVISIÓN: Forma de telecomunicación que permite
+la transmisión de imágenes no permanentes de
+objetos fijos o móviles.
+5.14 RECEPCIÓN INDIVIDUAL: (en el servicio de
+radiodifusión por satélite): Recepción de las
+emisiones de una estación espacial del servicio
+de radiodifusión por satélite con instalaciones
+domésticas sencillas y, en particular, aquellas
+que disponen de antenas de pequeñas dimensiones.
+5.15 RECEPCIÓN COMUNAL (en el servicio de
+radiodifusión por satélite): Recepción de las
+emisiones de una estación espacial del servicio
+de radiodifusión por satélite con instalaciones
+receptoras que en ciertos casos pueden ser
+complejas y comprender antenas de mayores
+dimensiones que las utilizadas para la recepción
+individual y destinadas a ser utilizadas:
+- por un grupo del público en general, en un
+mismo lugar; o
+- mediante un sistema de distribución que dé
+servicio a una zona limitada.
+5.16 TELEMEDIDA: Aplicación de las telecomunicaciones
+que permite indicar o registrar automáticamente
+medidas a cierta distancia del instrumento de
+medida.
+5.17 RADIOMEDIDA: Telemedida realizada por medio de
+las ondas radioeléctricas.
+5.18 TELEMEDIDA ESPACIAL: Telemedida utilizada para
+la transmisión, desde una estación espacial, de
+resultados de mediciones efectuadas en un
+vehículo espacial, con inclusión de las
+relativas al funcionamiento del vehículo
+espacial.
+5.19 TELEMANDO: Utilización de las telecomunicaciones
+para la transmisión de señales destinadas a
+iniciar, modificar o detener a distancia el
+funcionamiento de los dispositivos de un equipo.
+5.20 TELEMANDO ESPACIAL: Utilización de las
+radiocomunicaciones para la transmisión de
+señales radioeléctricas a una estación espacial
+destinadas a iniciar, modificar o detener el
+funcionamiento de los dispositivos de un equipo
+situado en el objeto espacial asociado, incluida
+la estación espacial.
+5.21 SEGUIMIENTO ESPACIAL: Determinación de la
+órbita, velocidad o posición instantánea de un
+objeto en el espacio por medio de
+radiodeterminación, con exclusión del radar
+primario, con el propósito de seguir los
+desplazamientos del objeto.
 Sección VI Características de las emisiones y de los equipos
 6.1 RADIACIÓN (radioeléctrica): Flujo saliente de energía de una fuente cualquiera en forma de ondas radioeléctricas, o esta misma energía.
 6.2 EMISIÓN: Radiación producida, o producción de radiación, por una estación transmisora radioeléctrica.
@@ -204,7 +722,8 @@ Por ejemplo, la energía radiada por el oscilador local de un receptor radioelé
 6.10 EMISIONES NO DESEADAS: Conjunto de las emisiones no esenciales y de las emisiones fuera de banda.
 6.11 DOMINIO FUERA DE BANDA (de una emisión): Gama de frecuencias externa e inmediatamente adyacente a la anchura de banda necesaria pero excluyendo el dominio no esencial, en la que generalmente predominan las emisiones fuera de banda. Las emisiones fuera de banda, definidas en función de su fuente, ocurren en el dominio fuera de banda y, en menor medida, en el dominio no esencial. Las emisiones no esenciales pueden asimismo ocurrir en el dominio fuera de banda así como en el dominio no esencial.
 6.12 DOMINIO NO ESENCIAL (de una emisión): Gama de frecuencias más allá del dominio fuera de banda en la que generalmente predominan las emisiones no esenciales.
-6.13 BANDA DE FRECUENCIAS ASIGNADA: Banda de frecuencias en el interior de la cual se autoriza la emisión de una estación determinada; la anchura de esta banda es igual a la anchura de banda necesaria más el doble del valor absoluto de la tolerancia de frecuencia. Cuando se trata de estaciones espaciales, la banda de frecuencia asignada incluye el doble del desplazamiento máximo debido al efecto Doppler que puede ocurrir con relación a un punto cualquiera de la superficie de la Tierra.
+6.13 BANDA DE FRECUENCIAS ASIGNADA: Banda de frecuencias en el interior de la cual se autoriza la emisión de una estación determinada;
+la anchura de esta banda es igual a la anchura de banda necesaria más el doble del valor absoluto de la tolerancia de frecuencia. Cuando se trata de estaciones espaciales, la banda de frecuencia asignada incluye el doble del desplazamiento máximo debido al efecto Doppler que puede ocurrir con relación a un punto cualquiera de la superficie de la Tierra.
 6.14 FRECUENCIA ASIGNADA: Centro de la banda de frecuencias asignadas a una estación.
 6.15 FRECUENCIA CARACTERÍSTICA: Frecuencia que puede identificarse y medirse fácilmente en una emisión determinada.
 Una frecuencia portadora puede designarse, por ejemplo, como una frecuencia característica.
@@ -222,7 +741,8 @@ En ausencia de especificaciones en una Recomendación UIT-R para la clase de emi
 - potencia de la portadora (PZ o pZ).
 Las relaciones entre la potencia en la cresta de la envolvente, la potencia media y la potencia de la portadora, para las distintas clases de emisión, en condiciones normales de funcionamiento y en ausencia de modulación, se indican en las Recomendaciones UIT-R que pueden tomarse como guía para determinar tales relaciones.
 El símbolo p indica la potencia en vatios y el símbolo P la potencia en decibelios relativa a un nivel de referencia.
-6.23 POTENCIA EN LA CRESTA DE LA ENVOLVENTE (de un transmisor radioeléctrico): La media de la potencia suministrada a la línea de alimentación de la antena por un transmisor en condiciones normales de funcionamiento, durante un ciclo de radiofrecuencia, tomado en la cresta más elevada de la envolvente de modulación.
+6.23 POTENCIA EN LA CRESTA DE LA ENVOLVENTE (de un transmisor radioeléctrico): La media de la potencia suministrada a la línea de alimentación
+de la antena por un transmisor en condiciones normales de funcionamiento, durante un ciclo de radiofrecuencia, tomado en la cresta más elevada de la envolvente de modulación.
 6.24 POTENCIA MEDIA (de un transmisor radioeléctrico):
 La media de la potencia suministrada a la línea de alimentación de la antena por un transmisor en condiciones normales de funcionamiento, evaluada durante un intervalo de tiempo suficientemente largo comparado con el período correspondiente a la frecuencia más baja que existe realmente como componente en la modulación.
 6.25 POTENCIA DE LA PORTADORA (de un transmisor radioeléctrico): La media de la potencia suministrada a la línea de alimentación de la antena por un transmisor durante un ciclo de radiofrecuencia en ausencia de modulación.
@@ -264,13 +784,14 @@ Sección VIII Términos técnicos relativos al espacio
 8.10 PERÍODO (de un satélite): Intervalo de tiempo comprendido entre dos pasos consecutivos de un satélite por un punto característico de su órbita.
 8.11 ALTITUD DEL APOGEO O DEL PERIGEO: Altitud del apogeo o del perigeo con respecto a una superficie de referencia dada que sirve para representar la superficie de la Tierra.
 8.12 SATÉLITE GEOSINCRÓNICO: Satélite de la Tierra cuyo período de revolución es igual al período de rotación de la Tierra alrededor de su eje.
-8.13 SATÉLITE GEOESTACIONARIO: Satélite geosincrónico cuya órbita circular y directa se encuentra en el plano ecuatorial de la Tierra y que, por consiguiente, está fijo con respecto a la Tierra; por extensión, satélite geosincrónico que está aproximadamente fijo con respecto a la Tierra.
+8.13 SATÉLITE GEOESTACIONARIO: Satélite geosincrónico cuya órbita circular y directa se encuentra en el plano ecuatorial de la Tierra y que, por consiguiente, está fijo con respecto a la Tierra;
+por extensión, satélite geosincrónico que está aproximadamente fijo con respecto a la Tierra.
 8.14 ÓRBITA DE LOS SATÉLITES GEOESTACIONARIOS: La órbita de un satélite geosincrónico cuya órbita circular y directa se encuentra en el plano del ecuador de la Tierra.
 8.15 HAZ ORIENTABLE DE LA ANTENA DEL SATÉLITE: Haz de antena de satélite cuya puntería puede modificarse.
 ARTÍCULO 2
-NOMENCLATURA DE LAS BANDAS DE FRECUENCIAS Y DE LAS
-LONGITUDES DE ONDA EMPLEADAS EN LAS RADIOCOMUNICACIONES
-1. El espectro radioeléctrico se subdivide en nueve bandas de frecuencias, que se designan por números enteros, en orden creciente, de acuerdo con el siguiente cuadro. Dado que la unidad de frecuencia es el hertzio (Hz), las frecuencias se expresan: en kilohertzios (kHz) hasta 3.000 kHz, inclusive.
+NOMENCLATURA DE LAS BANDAS DE FRECUENCIAS Y DE LAS LONGITUDES DE ONDA EMPLEADAS EN LAS RADIOCOMUNICACIONES
+1. El espectro radioeléctrico se subdivide en nueve bandas de frecuencias, que se designan por números enteros, en orden creciente, de acuerdo con el siguiente cuadro. Dado que la unidad de frecuencia es el hertzio (Hz), las frecuencias se expresan:
+en kilohertzios (kHz) hasta 3.000 kHz, inclusive.
 en megahertzios (MHz) por encima de 3 MHz hasta 3.000 MHz, inclusive.
 en gigahertzios (GHz) por encima de 3 GHz hasta 3.000 GHz, inclusive.
 Para las bandas de frecuencias por encima de 3.000 GHz, es decir, para las ondas centimilimétricas, micrométricas y decimicrométricas, conviene utilizar el terahertzio (THz).
@@ -318,10 +839,7 @@ Las emisiones se denominarán conforme a su anchura de banda necesaria y su clas
 Sección I Anchura de banda necesaria
 1. La anchura de banda necesaria, que se define en el punto 6.18 del artículo 1, se expresará mediante 3 cifras y una letra. La letra ocupará la posición de la coma decimal, representando la unidad de la anchura de banda. Esta expresión no podrá comenzar por cero ni por K, M o G.
 2. La anchura de banda necesaria:
-Entre 0,001 y 999 Hz se expresará en Hz (letra H);
-entre 1,00 y 999 kHz se expresará en kHz (letra K);
-entre 1,00 y 999 MHz se expresará en MHz (letra M);
-entre 1,00 y 999 GHz se expresará en GHz (letra G);
+Entre 0,001 y 999 Hz se expresará en Hz (letra H); entre 1,00 y 999 kHz se expresará en kHz (letra K); entre 1,00 y 999 MHz se expresará en MHz (letra M); entre 1,00 y 999 GHz se expresará en GHz (letra G);
 Ejemplos:
 0,002 Hz = H002 6 kHz = 6K00 1,25 MHz = 1M25
 0,1 Hz = H100 12,5 kHz = 12K5 2 MHz = 2M00
@@ -531,45 +1049,232 @@ BANDA DE FRECUENCIAS ATRIBUCIÓN A LOS SERVICIOS
 k H z
 VER DIARIO OFICIAL DE 18.04.2006, PÁGINA 17 A 25.
 Sección V Notas al Cuadro de Atribución de Bandas de Frecuencias
-1. Las estaciones de los servicios a los que se han atribuido las bandas 14 - 19,95 kHz y 20,05 70 kHz podrán transmitir frecuencia patrón y señales horarias. Tales estaciones quedarán protegidas contra interferencias perjudiciales.
-2. La utilización de las bandas 14 19,95 kHz, 20,05 70 kHz, y 70 90 kHz, por el servicio móvil marítimo está limitada a las estaciones costeras radiotelegráficas (A1A y F1B solamente).
-3. La utilización de las bandas 70 90 kHz y 110 130 kHz por el servicio de radionavegación está limitada a los sistemas de onda continua siempre y cuando no causen interferencia perjudicial a otros servicios a que están atribuidas esas bandas.
-4. Las estaciones del servicio de radionavegación marítima en las bandas 70 - 90 kHz y 110 - 130 kHz podrán establecerse y funcionar, a reserva de obtener el acuerdo de coordinación internacional.
-No obstante, las estaciones de los servicios fijo, móvil marítimo y de radiolocalización no deben causar interferencia perjudicial a las estaciones del servicio de radionavegación marítima que se establezcan como consecuencia de tales acuerdos.
-5. Cuando se exploten estaciones del servicio de radionavegación en la banda 90-110 kHz se deberá coordinar, en caso de ser necesario, las características técnicas y de explotación de modo que se evite interferencia perjudicial a los servicios proporcionados por estas estaciones.
-6. Las emisiones de las clases A1A o F1B, A2C, A3C, F1C o F3C son las únicas autorizadas para las estaciones del servicio fijo en las bandas atribuidas a estos servicios entre 90 kHz y 160 kHz, y para las estaciones del servicio móvil marítimo en las bandas atribuidas a este servicio entre 110 kHz y 160 kHz, donde excepcionalmente podrán también utilizar las clases de emisión J2B o J7B.
-7. La banda 285-325 kHz atribuida al servicio de radionavegación marítima, puede utilizarse para transmitir información suplementaria útil a la navegación utilizando técnicas de banda estrecha, a condición de no causar interferencia perjudicial a las estaciones de radiofaro que funcionen en el servicio de radionavegación.
-8. La frecuencia 410 kHz está designada para radiogoniometría en el servicio de radionavegación marítima. Los demás servicios de radionavegación a los que se ha atribuido la banda 405 415 kHz no deberán causar interferencia perjudicial a la radiogoniometría en la banda 406,5 - 413,5 kHz.
-9. El uso de las bandas 415 495 kHz y 505 510 kHz por el servicio móvil marítimo está limitado a la radiotelegrafía.
-10. Cuando se establezcan estaciones costeras del servicio NAVTEX en las frecuencias 490 kHz, 518 kHz y 4 209,5 kHz, coordinar las características de explotación de conformidad con los procedimientos de la Organización Marítima Internacional (OMI).
-11. La utilización de la banda 435-495 kHz por el servicio de radionavegación aeronáutica está limitada a los radiofaros no direccionales que no utilicen transmisiones vocales.
-12. La frecuencia de 490 kHz se utilizará en el Sistema Mundial de Socorro y Seguridad Marítima exclusivamente para la transmisión por estaciones costeras de avisos a los navegantes, boletines meteorológicos e informaciones urgentes con destino a los barcos empleando la telegrafía de impresión directa de banda estrecha.
-13. La frecuencia de 500 kHz es una frecuencia internacional de socorro y llamada de radiotelegrafía Morse.
-14. La frecuencia 518 kHz y 4209,5 kHz se utilizan exclusivamente para la transmisión por estaciones costeras de avisos a los navegantes, boletines meteorológicos e informaciones urgentes con destino a los barcos empleando la telegrafía de impresión directa de banda estrecha (sistema NAVTEX Internacional).
-15. En la banda 525 535 kHz, la potencia de la portadora de las estaciones de radiodifusión no deberá exceder de 1 kW durante el día y de 250 watts durante la noche.
-16. Las asignaciones de frecuencias en la banda 535 1605 kHz, están determinadas por la Conferencia Administrativa Regional de Radiodifusión por ondas hectométricas (Región 2), Río de Janeiro 1981.
-17. La asignación de frecuencias en la banda 1605 1705 kHz, para las estaciones del servicio de radiodifusión, están determinadas por el Plan del Servicio de Radiodifusión establecido en la Conferencia Administrativa Regional de Radiocomunicaciones, Río de Janeiro 1988.
-18. En la banda 1605-1705 kHz, cuando una estación del servicio de radiodifusión resulte afectada, la zona de servicio de las estaciones del servicio móvil marítimo en la Región 1 se limitará a la determinada por la propagación de la onda de superficie.
-19. Las estaciones costeras y las estaciones de barco que utilicen la radiotelefonía, en la banda 2065 2107 kHz, sólo podrán efectuar emisiones de clase J3E, sin que la potencia en la cresta de la envolvente exceda de 1 kW. De preferencia se utilizarán las siguientes frecuencias portadoras: 2065,0 kHz, 2079,0 kHz, 2082,5 kHz, 2086,0 kHz, 2093,0 kHz, 2096,5 kHz, 2100,0 kHz y 2103,5 kHz.
-20. A reserva de no causar interferencia perjudicial al servicio móvil marítimo, las frecuencias comprendidas entre 2065 kHz y 2107 kHz podrán utilizarse por las estaciones del servicio fijo, que comuniquen únicamente dentro de las fronteras nacionales, y cuya potencia media no exceda de 50W.
-21. La frecuencia de 2182 kHz es una frecuencia internacional de socorro y de llamada en radiotelefonía.
-22. Las frecuencias de 2187,5 kHz, 4207,5 kHz, 6312 kHz, 8414,5 kHz, 12577 kHz y 16804,5 kHz son frecuencias internacionales de socorro para llamada selectiva digital.
-23. Las frecuencias de 2174,5 kHz, 4177,5 kHz, 6268 kHz, 8376,5 kHz, 12520 kHz y 16695 kHz, son frecuencias internacionales de socorro para telegrafía de impresión directa de banda estrecha.
-24. Las frecuencias de 2182 kHz, 3023kHz, 5680 kHz, 8364 kHz, 121,5 MHz, 156,8 MHz y 243 MHz pueden además utilizarse, de conformidad con los procedimientos en vigor para los servicios de radiocomunicación terrenal, en operaciones de búsqueda y salvamento de vehículos espaciales tripulados.
-También pueden utilizarse las frecuencias 10003 kHz, 14993 kHz y 19993 kHz, aunque en este caso las emisiones deben restringirse a una banda de ± 3 kHz, en torno a dichas frecuencias.
-25. Para las estaciones del servicio de radiodifusión tropical, al norte del trópico de Capricornio, que utilizan las bandas de 2300 - 2495 kHz, 3200 3400 kHz, 4750 4995 kHz y 5005 5060 kHz, funcionarán con una potencia que no excederá el valor necesario para asegurar económicamente un servicio de buena calidad dentro de los límites del país.
-26. Las frecuencias portadoras (frecuencia de referencia) de 3023 kHz y de 5680 kHz, podrán utilizarse para las comunicaciones entre estaciones móviles, marítimas y aeronáuticas que participen en operaciones coordinadas de búsqueda y salvamento, así como para las comunicaciones entre tales estaciones y las estaciones terrestres participantes en dichas operaciones.
-27. La utilización de la banda 3155-3195 kHz es para proporcionar un canal común mundial destinado a los sistemas de comunicación inalámbrica de baja potencia para personas de audición deficiente. Se podrán asignar canales adicionales a estos dispositivos en las bandas comprendidas entre 3155 kHz y 3400 kHz para atender necesidades locales.
-Las frecuencias en la gama de 3000 kHz a 4000 kHz son adecuadas para los dispositivos de comunicación para personas de audición deficiente concebidos para funcionar a corta distancia dentro del campo de inducción.
-28. Las frecuencias comprendidas entre la banda 4000 4063 kHz, destinadas al servicio móvil marítimo, está limitada a las estaciones de barco que funcionan en radiotelefonía.
-29. Las frecuencias comprendidas en las bandas 4063 4123 kHz, 4130 - 4438 kHz, 6200 6213,5 kHz y 6220,5 - 6525 kHz, podrán ser utilizadas por estaciones del servicio fijo que comuniquen dentro del territorio nacional a condición de que no causen interferencia perjudicial al servicio móvil marítimo, y utilizando potencia media menor o igual a 50 watts.
-30. La utilización de las frecuencias portadoras de 4125 kHz y 6215 kHz son para el tráfico de socorro y seguridad en radiotelefonía. También estas frecuencias pueden ser utilizadas por las estaciones de aeronave para comunicar con estaciones del servicio móvil marítimo con fines de socorro y seguridad incluyendo las operaciones de búsqueda y salvamento.
-La frecuencia de 4177,5 kHz se utiliza exclusivamente para tráfico de socorro y seguridad empleando la telegrafía de impresión directa de banda estrecha.
-La frecuencia de 4209,5 kHz se utiliza exclusivamente para transmisiones por estaciones costeras de avisos a los navegantes, boletines meteorológicos e informaciones urgentes con destino a los barcos, empleando la telegrafía de impresión directa de banda estrecha.
-La frecuencia de 4210 kHz se utiliza exclusivamente para la transmisión por las estaciones costeras de informaciones relativas a la seguridad marítima mediante telegrafía de impresión directa de banda estrecha.
-Las frecuencias 4210 kHz, 6314 kHz, 8416,5 kHz, 12579 kHz, 16806,5 kHz, 19680,5 kHz, 22376 kHz y 26100,5 kHz son las frecuencias internacionales de transmisión de información relativa a seguridad marítima.
-31. La utilización de las bandas 5900-5950 kHz, 7300-7350 kHz, 9400-9500 kHz, 11600-11650 kHz, 12050-12100 kHz, 13570-13600 kHz, 13800-13870 kHz, 15600-15800 kHz, 17480-17550 kHz y 18900-19020 kHz por el servicio de radiodifusión a partir del 1 de abril de 2007, estará sujeta a la introducción de las emisiones moduladas digitalmente.
-32. La banda 5 900-5 950 kHz está atribuida, hasta el 1 de abril de 2007, al servicio fijo a título primario, así como al servicio móvil salvo móvil aeronáutico (R) a título primario. Después del 1 de abril de 2007, las frecuencias de esta banda podrán ser utilizadas por estaciones del servicio antes mencionado, estableciéndose comunicación sólo dentro del país en que están situadas, a condición de que no se cause interferencia perjudicial al servicio de radiodifusión. Cuando se utilicen frecuencias para estos servicios, se deberá utilizar la mínima potencia necesaria y a tener en cuenta la utilización estacional de frecuencias por el servicio de radiodifusión publicada de conformidad con el Reglamento de Radiocomunicaciones de la UIT.
+1. Las estaciones de los servicios a los que se han
+atribuido las bandas 14 - 19,95 kHz y 20,05 70
+kHz podrán transmitir frecuencia patrón y señales
+horarias. Tales estaciones quedarán protegidas
+contra interferencias perjudiciales.
+2. La utilización de las bandas 14 19,95 kHz, 20,05
+70 kHz, y 70 90 kHz, por el servicio móvil
+marítimo está limitada a las estaciones costeras
+radiotelegráficas (A1A y F1B solamente).
+3. La utilización de las bandas 70 90 kHz y 110
+130 kHz por el servicio de radionavegación está
+limitada a los sistemas de onda continua siempre
+y cuando no causen interferencia perjudicial a
+otros servicios a que están atribuidas esas bandas.
+4. Las estaciones del servicio de radionavegación
+marítima en las bandas 70 - 90 kHz y 110 - 130 kHz
+podrán establecerse y funcionar, a reserva de
+obtener el acuerdo de coordinación internacional.
+No obstante, las estaciones de los servicios fijo,
+móvil marítimo y de radiolocalización no deben
+causar interferencia perjudicial a las estaciones
+del servicio de radionavegación marítima que se
+establezcan como consecuencia de tales acuerdos.
+5. Cuando se exploten estaciones del servicio de
+radionavegación en la banda 90-110 kHz se deberá
+coordinar, en caso de ser necesario, las
+características técnicas y de explotación de modo
+que se evite interferencia perjudicial a los
+servicios proporcionados por estas estaciones.
+6. Las emisiones de las clases A1A o F1B, A2C, A3C,
+F1C o F3C son las únicas autorizadas para las
+estaciones del servicio fijo en las bandas
+atribuidas a estos servicios entre 90 kHz y 160
+kHz, y para las estaciones del servicio móvil
+marítimo en las bandas atribuidas a este servicio
+entre 110 kHz y 160 kHz, donde excepcionalmente
+podrán también utilizar las clases de emisión J2B
+o J7B.
+7. La banda 285-325 kHz atribuida al servicio de
+radionavegación marítima, puede utilizarse para
+transmitir información suplementaria útil a la
+navegación utilizando técnicas de banda estrecha,
+a condición de no causar interferencia perjudicial
+a las estaciones de radiofaro que funcionen en el
+servicio de radionavegación.
+8. La frecuencia 410 kHz está designada para
+radiogoniometría en el servicio de radionavegación
+marítima. Los demás servicios de radionavegación a
+los que se ha atribuido la banda 405 415 kHz no
+deberán causar interferencia perjudicial a la
+radiogoniometría en la banda 406,5 - 413,5 kHz.
+9. El uso de las bandas 415 495 kHz y 505 510 kHz
+por el servicio móvil marítimo está limitado a la
+radiotelegrafía.
+10. Cuando se establezcan estaciones costeras del
+servicio NAVTEX en las frecuencias 490 kHz, 518 kHz
+y 4 209,5 kHz, coordinar las características de
+explotación de conformidad con los procedimientos
+de la Organización Marítima Internacional (OMI).
+11. La utilización de la banda 435-495 kHz por el
+servicio de radionavegación aeronáutica está
+limitada a los radiofaros no direccionales que no
+utilicen transmisiones vocales.
+12. La frecuencia de 490 kHz se utilizará en el Sistema
+Mundial de Socorro y Seguridad Marítima
+exclusivamente para la transmisión por estaciones
+costeras de avisos a los navegantes, boletines
+meteorológicos e informaciones urgentes con destino
+a los barcos empleando la telegrafía de impresión
+directa de banda estrecha.
+13. La frecuencia de 500 kHz es una frecuencia
+internacional de socorro y llamada de
+radiotelegrafía Morse.
+14. La frecuencia 518 kHz y 4209,5 kHz se utilizan
+exclusivamente para la transmisión por estaciones
+costeras de avisos a los navegantes, boletines
+meteorológicos e informaciones urgentes con destino
+a los barcos empleando la telegrafía de impresión
+directa de banda estrecha (sistema NAVTEX
+Internacional).
+15. En la banda 525 535 kHz, la potencia de la
+portadora de las estaciones de radiodifusión no
+deberá exceder de 1 kW durante el día y de 250
+watts durante la noche.
+16. Las asignaciones de frecuencias en la banda 535
+1605 kHz, están determinadas por la Conferencia
+Administrativa Regional de Radiodifusión por ondas
+hectométricas (Región 2), Río de Janeiro 1981.
+17. La asignación de frecuencias en la banda 1605
+1705 kHz, para las estaciones del servicio de
+radiodifusión, están determinadas por el Plan del
+Servicio de Radiodifusión establecido en la
+Conferencia Administrativa Regional de
+Radiocomunicaciones, Río de Janeiro 1988.
+18. En la banda 1605-1705 kHz, cuando una estación del
+servicio de radiodifusión resulte afectada, la zona
+de servicio de las estaciones del servicio móvil
+marítimo en la Región 1 se limitará a la
+determinada por la propagación de la onda de
+superficie.
+19. Las estaciones costeras y las estaciones de barco
+que utilicen la radiotelefonía, en la banda 2065
+2107 kHz, sólo podrán efectuar emisiones de clase
+J3E, sin que la potencia en la cresta de la
+envolvente exceda de 1 kW. De preferencia se
+utilizarán las siguientes frecuencias portadoras:
+2065,0 kHz, 2079,0 kHz, 2082,5 kHz, 2086,0 kHz,
+2093,0 kHz, 2096,5 kHz, 2100,0 kHz y 2103,5 kHz.
+20. A reserva de no causar interferencia perjudicial
+al servicio móvil marítimo, las frecuencias
+comprendidas entre 2065 kHz y 2107 kHz podrán
+utilizarse por las estaciones del servicio fijo,
+que comuniquen únicamente dentro de las fronteras
+nacionales, y cuya potencia media no exceda de 50W.
+21. La frecuencia de 2182 kHz es una frecuencia
+internacional de socorro y de llamada en
+radiotelefonía.
+22. Las frecuencias de 2187,5 kHz, 4207,5 kHz, 6312
+kHz, 8414,5 kHz, 12577 kHz y 16804,5 kHz son
+frecuencias internacionales de socorro para llamada
+selectiva digital.
+23. Las frecuencias de 2174,5 kHz, 4177,5 kHz, 6268
+kHz, 8376,5 kHz, 12520 kHz y 16695 kHz, son
+frecuencias internacionales de socorro para
+telegrafía de impresión directa de banda estrecha.
+24. Las frecuencias de 2182 kHz, 3023kHz, 5680 kHz,
+8364 kHz, 121,5 MHz, 156,8 MHz y 243 MHz pueden
+además utilizarse, de conformidad con los
+procedimientos en vigor para los servicios de
+radiocomunicación terrenal, en operaciones de
+búsqueda y salvamento de vehículos espaciales
+tripulados.
+También pueden utilizarse las frecuencias 10003
+kHz, 14993 kHz y 19993 kHz, aunque en este caso las
+emisiones deben restringirse a una banda de ± 3
+kHz, en torno a dichas frecuencias.
+25. Para las estaciones del servicio de radiodifusión
+tropical, al norte del trópico de Capricornio, que
+utilizan las bandas de 2300 - 2495 kHz, 3200 3400
+kHz, 4750 4995 kHz y 5005 5060 kHz, funcionarán
+con una potencia que no excederá el valor necesario
+para asegurar económicamente un servicio de buena
+calidad dentro de los límites del país.
+26. Las frecuencias portadoras (frecuencia de
+referencia) de 3023 kHz y de 5680 kHz, podrán
+utilizarse para las comunicaciones entre estaciones
+móviles, marítimas y aeronáuticas que participen en
+operaciones coordinadas de búsqueda y salvamento,
+así como para las comunicaciones entre tales
+estaciones y las estaciones terrestres
+participantes en dichas operaciones.
+27. La utilización de la banda 3155-3195 kHz es para
+proporcionar un canal común mundial destinado a los
+sistemas de comunicación inalámbrica de baja
+potencia para personas de audición deficiente. Se
+podrán asignar canales adicionales a estos
+dispositivos en las bandas comprendidas entre 3155
+kHz y 3400 kHz para atender necesidades locales.
+Las frecuencias en la gama de 3000 kHz a 4000 kHz
+son adecuadas para los dispositivos de comunicación
+para personas de audición deficiente concebidos
+para funcionar a corta distancia dentro del campo
+de inducción.
+28. Las frecuencias comprendidas entre la banda 4000
+4063 kHz, destinadas al servicio móvil marítimo,
+está limitada a las estaciones de barco que
+funcionan en radiotelefonía.
+29. Las frecuencias comprendidas en las bandas 4063
+4123 kHz, 4130 - 4438 kHz, 6200 6213,5 kHz y 6220,5
+- 6525 kHz, podrán ser utilizadas por estaciones
+del servicio fijo que comuniquen dentro del
+territorio nacional a condición de que no causen
+interferencia perjudicial al servicio móvil
+marítimo, y utilizando potencia media menor o igual
+a 50 watts.
+30. La utilización de las frecuencias portadoras de
+4125 kHz y 6215 kHz son para el tráfico de socorro
+y seguridad en radiotelefonía. También estas
+frecuencias pueden ser utilizadas por las
+estaciones de aeronave para comunicar con
+estaciones del servicio móvil marítimo con fines
+de socorro y seguridad incluyendo las operaciones
+de búsqueda y salvamento.
+La frecuencia de 4177,5 kHz se utiliza
+exclusivamente para tráfico de socorro y seguridad
+empleando la telegrafía de impresión directa de
+banda estrecha.
+La frecuencia de 4209,5 kHz se utiliza
+exclusivamente para transmisiones por estaciones
+costeras de avisos a los navegantes, boletines
+meteorológicos e informaciones urgentes con destino
+a los barcos, empleando la telegrafía de impresión
+directa de banda estrecha.
+La frecuencia de 4210 kHz se utiliza exclusivamente
+para la transmisión por las estaciones costeras de
+informaciones relativas a la seguridad marítima
+mediante telegrafía de impresión directa de banda
+estrecha.
+Las frecuencias 4210 kHz, 6314 kHz, 8416,5 kHz,
+12579 kHz, 16806,5 kHz, 19680,5 kHz, 22376 kHz y
+26100,5 kHz son las frecuencias internacionales de
+transmisión de información relativa a seguridad
+marítima.
+31. La utilización de las bandas 5900-5950 kHz,
+7300-7350 kHz, 9400-9500 kHz, 11600-11650 kHz,
+12050-12100 kHz, 13570-13600 kHz, 13800-13870 kHz,
+15600-15800 kHz, 17480-17550 kHz y 18900-19020 kHz
+por el servicio de radiodifusión a partir del 1 de
+abril de 2007, estará sujeta a la introducción de
+las emisiones moduladas digitalmente.
+32. La banda 5 900-5 950 kHz está atribuida, hasta el 1
+de abril de 2007, al servicio fijo a título
+primario, así como al servicio móvil salvo móvil
+aeronáutico (R) a título primario. Después del 1 de
+abril de 2007, las frecuencias de esta banda podrán
+ser utilizadas por estaciones del servicio antes
+mencionado, estableciéndose comunicación sólo
+dentro del país en que están situadas, a condición
+de que no se cause interferencia perjudicial al
+servicio de radiodifusión. Cuando se utilicen
+frecuencias para estos servicios, se deberá
+utilizar la mínima potencia necesaria y a tener
+en cuenta la utilización estacional de frecuencias
+por el servicio de radiodifusión publicada de
+conformidad con el Reglamento de
+Radiocomunicaciones de la UIT.
 33. Las bandas:
 6765 - 6795 kHz (frecuencia central 6780 kHz),
 61 - 61,5 GHz (frecuencia central 61,25 GHz),
@@ -577,15 +1282,61 @@ Las frecuencias 4210 kHz, 6314 kHz, 8416,5 kHz, 12579 kHz, 16806,5 kHz, 19680,5 
 244 - 246 GHz (frecuencia central 245 GHz)
 están designadas para aplicaciones industriales,
 científicas y médicas (ICM).
-34. Hasta el 29 de marzo de 2009, la banda 6765-7000 kHz está atribuida al servicio fijo a título primario y al servicio móvil terrestre a título secundario. Después de esa fecha, esta banda estará atribuida a los servicios fijo y móvil, salvo móvil aeronáutico (R), a título primario.
-35. Hasta el 29 de marzo de 2009, la utilización de la banda 7100-7300 kHz por el servicio de aficionados no deberá imponer limitaciones al servicio de radiodifusión destinado a utilizarse dentro de la Región 1 y de la Región 3. Después del 29 de marzo de 2009, la utilización de la banda 7200-7300 kHz por el servicio de radioaficionados no deberá imponer limitaciones al servicio de radiodifusión destinado a utilizarse en la Región 1 y en la Región 3.
-36. La banda 7350-7400 kHz está atribuida, hasta el 29 de marzo de 2009, al servicio fijo a título primario y al servicio móvil terrestre a título secundario. Después del 29 de marzo de 2009, las frecuencias de esta banda podrán ser utilizadas por estaciones de los servicios antes mencionados, para comunicar únicamente dentro de las fronteras del país en el cual estén situadas, a condición de que no se cause interferencia perjudicial al servicio de radiodifusión.
-37. Hasta el 29 de marzo de 2009, la banda 7450-8100 kHz está atribuida al servicio fijo a título primario y al servicio móvil terrestre a título secundario.
-38. Las condiciones de utilización de las frecuencias portadoras 8291 kHz, 12290 kHz y 16420 kHz están descritas en los Artículos 31 y 52 y en el Apéndice 13 del Reglamento de Radiocomunicaciones de la UIT.
-39. Las bandas 9400-9500 kHz, 11600-11650 kHz, 12050-12100 kHz, 15600-15800 kHz, 17480-17550 kHz y 18900-19020 kHz están atribuidas al servicio fijo a título primario hasta el 1 de abril de 2007.
-Después del 1 de abril de 2007, las frecuencias de estas bandas podrán ser utilizadas por las estaciones en el servicio fijo, estableciéndose comunicación sólo dentro del país en que están situadas, a condición de que no se cause interferencia perjudicial al servicio de radiodifusión.
-40. A condición de no causar interferencia perjudicial al servicio de radiodifusión, las frecuencias de las bandas 9775 9900 kHz, 11650 11700 kHz y 11975 12050 kHz, podrán ser utilizadas por estaciones del servicio fijo que comuniquen únicamente dentro de las fronteras nacionales, no excediendo la potencia radiada total de cada estación de 250 watts.
-41. Al hacer asignaciones a estaciones de otros servicios a los que están atribuidas las bandas:
+34. Hasta el 29 de marzo de 2009, la banda 6765-7000
+kHz está atribuida al servicio fijo a título
+primario y al servicio móvil terrestre a título
+secundario. Después de esa fecha, esta banda estará
+atribuida a los servicios fijo y móvil, salvo móvil
+aeronáutico (R), a título primario.
+35. Hasta el 29 de marzo de 2009, la utilización de la
+banda 7100-7300 kHz por el servicio de aficionados
+no deberá imponer limitaciones al servicio de
+radiodifusión destinado a utilizarse dentro de la
+Región 1 y de la Región 3. Después del 29 de marzo
+de 2009, la utilización de la banda 7200-7300 kHz
+por el servicio de radioaficionados no deberá
+imponer limitaciones al servicio de radiodifusión
+destinado a utilizarse en la Región 1 y en la
+Región 3.
+36. La banda 7350-7400 kHz está atribuida, hasta el 29
+de marzo de 2009, al servicio fijo a título
+primario y al servicio móvil terrestre a título
+secundario. Después del 29 de marzo de 2009, las
+frecuencias de esta banda podrán ser utilizadas por
+estaciones de los servicios antes mencionados, para
+comunicar únicamente dentro de las fronteras del
+país en el cual estén situadas, a condición de que
+no se cause interferencia perjudicial al servicio
+de radiodifusión.
+37. Hasta el 29 de marzo de 2009, la banda 7450-8100
+kHz está atribuida al servicio fijo a título
+primario y al servicio móvil terrestre a título
+secundario.
+38. Las condiciones de utilización de las frecuencias
+portadoras 8291 kHz, 12290 kHz y 16420 kHz están
+descritas en los Artículos 31 y 52 y en el Apéndice
+13 del Reglamento de Radiocomunicaciones de la UIT.
+39. Las bandas 9400-9500 kHz, 11600-11650 kHz,
+12050-12100 kHz, 15600-15800 kHz, 17480-17550 kHz y
+18900-19020 kHz están atribuidas al servicio fijo
+a título primario hasta el 1 de abril de 2007.
+Después del 1 de abril de 2007, las frecuencias de
+estas bandas podrán ser utilizadas por las
+estaciones en el servicio fijo, estableciéndose
+comunicación sólo dentro del país en que están
+situadas, a condición de que no se cause
+interferencia perjudicial al servicio de
+radiodifusión.
+40. A condición de no causar interferencia perjudicial
+al servicio de radiodifusión, las frecuencias de
+las bandas 9775 9900 kHz, 11650 11700 kHz y
+11975 12050 kHz, podrán ser utilizadas por
+estaciones del servicio fijo que comuniquen
+únicamente dentro de las fronteras nacionales,
+no excediendo la potencia radiada total de cada
+estación de 250 watts.
+41. Al hacer asignaciones a estaciones de otros
+servicios a los que están atribuidas las bandas:
 13360-13410 kHz 14,47-14,5 GHz 129,23-129,49 GHz
 25550-25670 kHz 22,01-22,21 GHz 130-134 GHz
 37,5-38,25 MHz 22,21-22,5 GHz 136-148,5 GHz
@@ -604,7 +1355,13 @@ Después del 1 de abril de 2007, las frecuencias de estas bandas podrán ser uti
 4990-5000 MHz 102-109,5 GHz
 6650-6675,2 MHz 111,8-114,25 GHz
 10,6-10,68 GHz 128,33-128,59 GHz
-se tomarán todas las medidas prácticamente posibles para proteger el servicio de radioastronomía contra las interferencias perjudiciales. Las emisiones desde estaciones a bordo de vehículos espaciales o aeronaves pueden constituir fuentes de interferencia particularmente graves para el servicio de radioastronomía.
+se tomarán todas las medidas prácticamente posibles
+para proteger el servicio de radioastronomía contra
+las interferencias perjudiciales. Las emisiones
+desde estaciones a bordo de vehículos espaciales o
+aeronaves pueden constituir fuentes de
+interferencia particularmente graves para el
+servicio de radioastronomía.
 42. Las bandas:
 13553-13567 kHz (frecuencia central 13560 kHz),
 26957-27283 kHz (frecuencia central 27120 kHz),
@@ -613,68 +1370,352 @@ se tomarán todas las medidas prácticamente posibles para proteger el servicio 
 2400-2500 MHz (frecuencia central 2450 MHz),
 5725-5875 MHz (frecuencia central 5800 MHz) y
 24-24,25 GHz (frecuencia central 24,125 GHz)
-están designadas para aplicaciones industriales, científicas y médicas (ICM). Los servicios de radiocomunicación que funcionan en estas bandas deben aceptar la interferencia perjudicial resultante de estas aplicaciones y, en particular, a un servicio de radionavegación o cualquier otro servicio de seguridad. En esta materia se emplearán como guía, las últimas Recomendaciones UIT-R pertinentes.
-43. Las bandas 13570-13600 kHz y 13800-13870 kHz están atribuidas, hasta el 1 de abril de 2007, al servicio fijo a título primario y al servicio móvil salvo móvil aeronáutico (R) a título secundario, a reserva del procedimiento descrito en la Resolución 21 (Rev.CMR-95). Después del 1 de abril de 2007, las frecuencias de estas bandas podrán ser utilizadas por las estaciones de los servicios antes mencionados, estableciéndose comunicación sólo dentro del país en que están situadas, a condición de que no se cause interferencia perjudicial al servicio de radiodifusión. Cuando utilicen frecuencias para estos servicios, se utilizará la mínima potencia necesaria y a tener en cuenta la utilización estacional de frecuencias por el servicio de radiodifusión publicada de conformidad con el Reglamento de Radiocomunicaciones de la UIT.
-44. La banda 21870-21924 kHz es utilizada por el servicio fijo para el suministro de servicios relacionados con la seguridad de los vuelos de aeronave.
-45. La utilización de la banda 23200-23350 kHz por el servicio fijo está limitada al suministro de servicios relacionados con la seguridad de los vuelos de aeronave.
-46. La utilización de la banda 23350 - 24000 kHz, por el servicio móvil marítimo está limitada a la radiotelegrafía entre barcos.
-47. La frecuencia de 75 MHz se asigna a las radiobalizas. No se asignarán frecuencias próximas a los límites de la banda de guarda a las estaciones de otros servicios que, por su potencia o su posición geográfica, puedan causar interferencias perjudiciales a las radiobalizas aeronáuticas o imponerles otras limitaciones.
-Debe hacerse todo lo posible para seguir mejorando las características de los receptores a bordo de aeronaves y limitar la potencia de las estaciones que transmitan en frecuencias próximas a los límites de 74,8 MHz y 75,2 MHz.
-48. La banda 108-117,975 MHz puede también utilizarse por el servicio móvil aeronáutico (R) a título primario, limitada a los sistemas que transmiten información de navegación para vigilancia y navegación aeronáutica en conformidad con las normas reconocidas de la aviación internacional, y no debe causar interferencias perjudiciales a las estaciones del servicio de radionavegación aeronáutica que funcionen de acuerdo con las normas internacionales aeronáutica ni reclamar protección frente a ellas.
-49. La banda 117,975-136 MHz está también atribuida, a título secundario, al servicio móvil aeronáutico por satélite (R).
-50. Las bandas 121,45 - 121,55 MHz y 242,95 - 243,05 MHz, están también atribuidas al servicio móvil por satélite para la recepción a bordo de satélites de emisiones de radiobalizas de localización de siniestros que transmiten en 121,5 MHz y 243 MHz.
-51. En la banda 117,975-136 MHz, la frecuencia de 121,5 MHz es la frecuencia aeronáutica de emergencia y, de necesitarse, la frecuencia de 123,1 MHz es la frecuencia aeronáutica auxiliar de la de 121,5 MHz.
-52. No se autorizará ninguna nueva asignación de frecuencia en la banda 136-137 MHz a estaciones del servicio de meteorología por satélite.
-53. La utilización de la banda 137 - 138 MHz por el servicio móvil por satélite está sujeta a coordinación internacional.
-54. Al efectuar las asignaciones a las estaciones espaciales del servicio móvil por satélite en las bandas 137-138 MHz, 387-390 MHz y 400,15-401 MHz, se adoptarán todas las medidas posibles para proteger el servicio de radioastronomía en las bandas 150,05-153 MHz, 322-328,6 MHz, 406,1-410 MHz y 608-614 MHz de la interferencia perjudicial producida por las emisiones no deseadas.
-55. La utilización de las bandas 137-138 MHz, 148-150,05 MHz, 399,9-400,05 MHz, 400,15-401 MHz, 454-456 MHz y 459-460 MHz por el servicio móvil por satélite está limitada a los sistemas de satélites no geoestacionarios.
-56. En la banda 148 - 149,9 MHz, pueden asignarse frecuencias para el servicio de operaciones espaciales (Tierra - espacio). La anchura de banda de cada emisión no deberá ser superior a + 25 kHz.
-57. La utilización de la banda 148-149,9 MHz por el servicio móvil por satélite está sujeta a la coordinación internacional. El servicio móvil por satélite no limitará el desarrollo y utilización de los servicios fijo, móvil y de operaciones espaciales en la banda 148-149,9 MHz.
-58. Las emisiones del servicio de radionavegación por satélite en las bandas 149,9 - 150,05 MHz y 399,9 - 400,05 MHz, pueden además ser utilizadas por las estaciones terrenas receptoras del servicio de investigación espacial.
-59. La utilización de las bandas 149,9-150,05 MHz y 399,9-400,05 MHz por el servicio móvil por satélite (Tierra-espacio) está limitada al servicio móvil terrestre por satélite (Tierra-espacio) hasta el 1 de enero de 2015.
-60. La atribución de las bandas 149,9-150,05 MHz y 399,9-400,05 MHz al servicio de radionavegación por satélite será efectiva hasta el 1 de enero de 2015.
-61. En las bandas 156,00 MHz - 156,7625 MHz, 156,8375 MHz - 157,450 MHz, 160,6 MHz - 160,975 MHz y 161,475 MHz - 162,05 MHz, se dará prioridad al servicio móvil marítimo únicamente en aquellas frecuencias de estas bandas que se hayan asignado a las estaciones de dicho servicio.
-La frecuencia 156,525 MHz se utilizará exclusivamente para la llamada selectiva digital con fines de socorro, seguridad y llamada en el servicio móvil marítimo en ondas métricas.
-62. La frecuencia de 156,8 MHz, es la frecuencia internacional de socorro, seguridad y llamada del servicio móvil marítimo radiotelefónico en ondas métricas.
-63. En la banda 216 - 225 MHz, no se autorizará nuevas estaciones del servicio de radiolocalización. Las estaciones de dicho servicio autorizadas antes del 1º de enero de 1990 podrán continuar funcionando a título secundario.
-64. La banda 235 - 322 MHz, y 335,4 - 399,9 MHz, pueden utilizarse por el servicio móvil por satélite, a condición de que las estaciones de este servicio no produzcan interferencia perjudicial a otros servicios.
-65. Las bandas 312-315 MHz (Tierra-espacio) y 387-390 MHz (espacio-Tierra) del servicio móvil por satélite podrán también ser utilizadas por los sistemas de satélites no geoestacionarios.
-66. La frecuencia 243 MHz, se utilizará en esta banda por las estaciones de embarcaciones o dispositivo de salvamento, así como por los equipos destinados a operaciones de salvamento.
-67. La banda 267 - 272 MHz puede ser utilizada, a título primario en el país, para telemedida espacial.
-68. La utilización de la banda 328,6-335,4 MHz por el servicio de radionavegación aeronáutica está limitada a los sistemas de aterrizaje con instrumentos (radioalineación de descenso).
-69. Las emisiones deben restringirse a una banda de + 25 kHz respecto de la frecuencia patrón 400,1 MHz.
-70. La banda 400,15-401 MHz está también atribuida al servicio de investigación espacial en sentido espacio-espacio para las comunicaciones con vehículos espaciales tripulados. En esta aplicación el servicio de investigación espacial no se considerará un servicio de seguridad.
-71. La utilización de la banda 400,15-401 MHz por el servicio móvil por satélite está sujeta a la coordinación internacional.
-72. La banda 406 - 406,1 MHz está reservada únicamente para la utilización y desarrollo de sistemas de radiobalizas de localización de siniestros, de pequeña potencia (que no exceda de 5 watts) que utilicen técnicas espaciales.
-73. La utilización de la banda 410-420 MHz por el servicio de investigación espacial está limitada a las comunicaciones en un radio de 5 km a partir de un vehículo espacial tripulado en órbita. La densidad de flujo de potencia sobre la superficie de la Tierra producida por emisiones de actividades fuera del vehículo espacial no excederán de -153 dB(W/m2) para 0°£ d £ 5°, 153 + 0,077 (d-5) dB(W/m2) para 5° £ d £ 70° y 148 dB(W/m2) para 70° £ d £ 90°, siendo d el ángulo de incidencia de la onda de radiofrecuencia y 4 kHz la anchura de banda de referencia.
-74. La utilización de la banda 432 - 438 MHz por sensores del servicio de exploración de la Tierra por satélite (activo) será conforme con la Recomendación UIT-R SA.1260-1.
-75. El servicio de aficionados por satélite podrá explotarse en las bandas 435 - 438 MHz, 1260-1270 MHz, 2400 - 2450 MHz y 5650 - 5670 MHz, siempre que no cause interferencia perjudicial a otros servicios.
-Toda interferencia perjudicial causada por emisiones de una estación del servicio de aficionados por satélite deberá ser eliminada en forma inmediata.
-La utilización de las bandas 1260 - 1270 MHz y 5650 - 5670 MHz por el servicio de aficionados por satélite se limitará al sentido Tierra - espacio.
-76. Las estaciones espaciales del servicio de aficionados por satélite que funcionen en bandas compartidas con otros servicios estarán dotadas de dispositivos apropiados para el control de sus emisiones para el caso de que se notifique interferencia perjudicial.
-77. La banda 449,75-450,25 MHz puede utilizarse por el servicio de operaciones espaciales (Tierra-espacio) y el servicio de investigación espacial (Tierra-espacio).
-78. La utilización de las bandas 454-456 MHz y 459-460 MHz por el servicio móvil por satélite está sujeta a coordinación internacional.
-79. La utilización de las bandas 455 456 MHz y 459-460 MHz, por las estaciones del servicio móvil por satélite no causará interferencia perjudicial a las estaciones de los servicios fijo y móvil ni permitirá reclamar protección con respecto a dichas estaciones.
-80. La utilización de las bandas 455 456 MHz y 459-460 MHz, por las estaciones del servicio móvil por satélite no restringirá el desarrollo y utilización de los servicios fijo y móvil.
-81. En el servicio móvil marítimo, las frecuencias de 457,525 MHz, 457,550 MHz, 457,575 MHz 467,525 MHz, 467,550 MHz y 467,575 MHz pueden ser utilizadas por las estaciones de comunicaciones a bordo. Cuando sea necesario, pueden introducirse para las comunicaciones a bordo los equipos diseñados para una separación de canales de 12,5 kHz que empleen también las frecuencias adicionales de 457,5375 MHz, 457,5625 MHz, 467,5375 MHz y 467,5625 MHz. Las características de los equipos utilizados deberán satisfacer lo dispuesto en la Recomendación UIT R M.1174.
-82. Las bandas 460 - 470 MHz y 1690 - 1710 MHz pueden también ser utilizadas por las aplicaciones del servicio de exploración de la Tierra por satélite distintas de las del servicio de meteorología por satélite, para las transmisiones espacio - Tierra, a reserva de no causar interferencia perjudicial a las estaciones de otros servicios.
-83. Las asignaciones en la banda 470 - 512 MHz para los servicios FIJO y MÓVIL y 614 - 806 MHz para el servicio fijo deberán coordinarse internacionalmente con los países limítrofes cuando puedan causar interferencia perjudicial.
-84. Las frecuencias en la banda 614 MHz - 806 MHz que se asignen al servicio fijo, estarán destinadas al transporte de programas del servicio de radiodifusión, tomando en consideración el Plan de Radiodifusión Televisiva.
-85. Las frecuencias en las bandas 512 MHz - 608 MHz y 614 MHz - 806 MHz, que se asignen al servicio fijo, en carácter secundario, estarán destinadas a servicios limitados de televisión, para emisiones fuera de los horarios de transmisión de los servicios de radiodifusión televisiva autorizados o que autorice en el futuro el Consejo Nacional de Televisión, en los correspondientes canales.
-86. En las bandas 512,00 - 608,00 MHz y 614,00 - 806,00 MHz, no se realizará nuevas asignaciones de frecuencia para estaciones de radiodifusión televisiva analógicas.
-87. La atribución de la banda 903-905 MHz al servicio móvil, salvo móvil aeronáutico, es a título primario, a reserva de obtener los acuerdos internacionales.
-88. La banda 960 1215 MHz se reserva en todo el mundo para el uso y el desarrollo de equipos electrónicos de ayudas a la navegación aérea instalados a bordo de aeronaves y de las instalaciones con base en tierra directamente asociadas.
-89. Las estaciones del servicio de radionavegación por satélite en la banda 1164-1215 MHz funcionarán de conformidad con las disposiciones de la Resolución 609 (CMR 03) y no reclamarán protección con relación a las estaciones del servicio de radionavegación aeronáutica en la banda 960-1215 MHz.
-90. La utilización de las bandas 1164-1300 MHz, 1559-1610 MHz y 5010-5030 MHz por los sistemas y redes del servicio de radionavegación por satélite sobre los cuales la Oficina de Radiocomunicaciones haya recibido la información de coordinación o notificación completa, según el caso, después del 1 de enero de 2005 está sujeta a las disposiciones respectivas y se aplicará igualmente la Resolución 610 (CMR 03).
-91. La utilización por el servicio de radionavegación por satélite de la banda 1 215-1 300 MHz estará sujeta a la condición de no causar interferencias perjudiciales al servicio de radionavegación, autorizado en otros países ni reclamar protección de los mismos. Además, la utilización del servicio de radionavegación por satélite en la banda 1 215-1 300 MHz estará sujeta a la condición de no causar interferencia perjudicial al servicio de radiolocalización.
-92. La utilización de sistemas del servicio de radionavegación por satélite (espacio-espacio) que funcionan en las bandas 1215-1300 MHz y 1559-1610 MHz no está prevista para aplicaciones de los servicios de seguridad, y no deberá imponer limitaciones adicionales a otros sistemas o servicios que funcionen con arreglo al Cuadro.
-93. En la banda 1215-1260 MHz los sensores activos a bordo de vehículos espaciales de los servicios de exploración de la Tierra por satélite y de investigación espacial no causarán interferencia perjudicial o impondrán limitaciones al funcionamiento o al desarrollo del servicio de radiolocalización, el servicio de radionavegación por satélite y otros servicios que cuentan con atribuciones a título primario, ni reclamarán protección contra éstos.
-94. El empleo de las bandas 1300 1350 MHz, 2700 2900 MHz y 9000 9200 MHz por el servicio de radionavegación aeronáutica está limitado a los radares terrestres y a los respondedores aeroportados asociados que emitan sólo en frecuencias de estas bandas y, únicamente, cuando sean accionados por los radares que funcionen en la misma banda.
-95. El empleo de la banda 1300-1350 MHz por las estaciones terrenas del servicio de radionavegación por satélite y las estaciones del servicio de radiolocalización no deberá ocasionar interferencias perjudiciales ni limitar el funcionamiento y desarrollo del servicio de radionavegación aeronáutica.
+están designadas para aplicaciones industriales,
+científicas y médicas (ICM). Los servicios de
+radiocomunicación que funcionan en estas bandas
+deben aceptar la interferencia perjudicial
+resultante de estas aplicaciones y, en particular,
+a un servicio de radionavegación o cualquier otro
+servicio de seguridad. En esta materia se emplearán
+como guía, las últimas Recomendaciones UIT-R
+pertinentes.
+43. Las bandas 13570-13600 kHz y 13800-13870 kHz están
+atribuidas, hasta el 1 de abril de 2007, al
+servicio fijo a título primario y al servicio móvil
+salvo móvil aeronáutico (R) a título secundario, a
+reserva del procedimiento descrito en la Resolución
+21 (Rev.CMR-95). Después del 1 de abril de 2007,
+las frecuencias de estas bandas podrán ser
+utilizadas por las estaciones de los servicios
+antes mencionados, estableciéndose comunicación
+sólo dentro del país en que están situadas, a
+condición de que no se cause interferencia
+perjudicial al servicio de radiodifusión. Cuando
+utilicen frecuencias para estos servicios, se
+utilizará la mínima potencia necesaria y a tener
+en cuenta la utilización estacional de frecuencias
+por el servicio de radiodifusión publicada de
+conformidad con el Reglamento de
+Radiocomunicaciones de la UIT.
+44. La banda 21870-21924 kHz es utilizada por el
+servicio fijo para el suministro de servicios
+relacionados con la seguridad de los vuelos de
+aeronave.
+45. La utilización de la banda 23200-23350 kHz por el
+servicio fijo está limitada al suministro de
+servicios relacionados con la seguridad de los
+vuelos de aeronave.
+46. La utilización de la banda 23350 - 24000 kHz,
+por el servicio móvil marítimo está limitada a la
+radiotelegrafía entre barcos.
+47. La frecuencia de 75 MHz se asigna a las
+radiobalizas. No se asignarán frecuencias próximas
+a los límites de la banda de guarda a las
+estaciones de otros servicios que, por su potencia
+o su posición geográfica, puedan causar
+interferencias perjudiciales a las radiobalizas
+aeronáuticas o imponerles otras limitaciones.
+Debe hacerse todo lo posible para seguir mejorando
+las características de los receptores a bordo de
+aeronaves y limitar la potencia de las estaciones
+que transmitan en frecuencias próximas a los
+límites de 74,8 MHz y 75,2 MHz.
+48. La banda 108-117,975 MHz puede también utilizarse
+por el servicio móvil aeronáutico (R) a título
+primario, limitada a los sistemas que transmiten
+información de navegación para vigilancia y
+navegación aeronáutica en conformidad con las
+normas reconocidas de la aviación internacional, y
+no debe causar interferencias perjudiciales a las
+estaciones del servicio de radionavegación
+aeronáutica que funcionen de acuerdo con las normas
+internacionales aeronáutica ni reclamar protección
+frente a ellas.
+49. La banda 117,975-136 MHz está también atribuida, a
+título secundario, al servicio móvil aeronáutico
+por satélite (R).
+50. Las bandas 121,45 - 121,55 MHz y 242,95 - 243,05
+MHz, están también atribuidas al servicio móvil
+por satélite para la recepción a bordo de satélites
+de emisiones de radiobalizas de localización de
+siniestros que transmiten en 121,5 MHz y 243 MHz.
+51. En la banda 117,975-136 MHz, la frecuencia de 121,5
+MHz es la frecuencia aeronáutica de emergencia y,
+de necesitarse, la frecuencia de 123,1 MHz es la
+frecuencia aeronáutica auxiliar de la de 121,5 MHz.
+52. No se autorizará ninguna nueva asignación de
+frecuencia en la banda 136-137 MHz a estaciones del
+servicio de meteorología por satélite.
+53. La utilización de la banda 137 - 138 MHz por el
+servicio móvil por satélite está sujeta a
+coordinación internacional.
+54. Al efectuar las asignaciones a las estaciones
+espaciales del servicio móvil por satélite en las
+bandas 137-138 MHz, 387-390 MHz y 400,15-401 MHz,
+se adoptarán todas las medidas posibles para
+proteger el servicio de radioastronomía en las
+bandas 150,05-153 MHz, 322-328,6 MHz, 406,1-410 MHz
+y 608-614 MHz de la interferencia perjudicial
+producida por las emisiones no deseadas.
+55. La utilización de las bandas 137-138 MHz,
+148-150,05 MHz, 399,9-400,05 MHz, 400,15-401 MHz,
+454-456 MHz y 459-460 MHz por el servicio móvil por
+satélite está limitada a los sistemas de satélites
+no geoestacionarios.
+56. En la banda 148 - 149,9 MHz, pueden asignarse
+frecuencias para el servicio de operaciones
+espaciales (Tierra - espacio). La anchura de banda
+de cada emisión no deberá ser superior a + 25 kHz.
+57. La utilización de la banda 148-149,9 MHz por el
+servicio móvil por satélite está sujeta a la
+coordinación internacional. El servicio móvil por
+satélite no limitará el desarrollo y utilización
+de los servicios fijo, móvil y de operaciones
+espaciales en la banda 148-149,9 MHz.
+58. Las emisiones del servicio de radionavegación por
+satélite en las bandas 149,9 - 150,05 MHz y 399,9
+- 400,05 MHz, pueden además ser utilizadas por las
+estaciones terrenas receptoras del servicio de
+investigación espacial.
+59. La utilización de las bandas 149,9-150,05 MHz y
+399,9-400,05 MHz por el servicio móvil por satélite
+(Tierra-espacio) está limitada al servicio móvil
+terrestre por satélite (Tierra-espacio) hasta el 1
+de enero de 2015.
+60. La atribución de las bandas 149,9-150,05 MHz y
+399,9-400,05 MHz al servicio de radionavegación por
+satélite será efectiva hasta el 1 de enero de 2015.
+61. En las bandas 156,00 MHz - 156,7625 MHz, 156,8375
+MHz - 157,450 MHz, 160,6 MHz - 160,975 MHz y
+161,475 MHz - 162,05 MHz, se dará prioridad al
+servicio móvil marítimo únicamente en aquellas
+frecuencias de estas bandas que se hayan asignado
+a las estaciones de dicho servicio.
+La frecuencia 156,525 MHz se utilizará
+exclusivamente para la llamada selectiva digital
+con fines de socorro, seguridad y llamada en el
+servicio móvil marítimo en ondas métricas.
+62. La frecuencia de 156,8 MHz, es la frecuencia
+internacional de socorro, seguridad y llamada del
+servicio móvil marítimo radiotelefónico en ondas
+métricas.
+63. En la banda 216 - 225 MHz, no se autorizará nuevas
+estaciones del servicio de radiolocalización. Las
+estaciones de dicho servicio autorizadas antes del
+1º de enero de 1990 podrán continuar funcionando a
+título secundario.
+64. La banda 235 - 322 MHz, y 335,4 - 399,9 MHz,
+pueden utilizarse por el servicio móvil por
+satélite, a condición de que las estaciones de este
+servicio no produzcan interferencia perjudicial a
+otros servicios.
+65. Las bandas 312-315 MHz (Tierra-espacio) y 387-390
+MHz (espacio-Tierra) del servicio móvil por
+satélite podrán también ser utilizadas por los
+sistemas de satélites no geoestacionarios.
+66. La frecuencia 243 MHz, se utilizará en esta banda
+por las estaciones de embarcaciones o dispositivo
+de salvamento, así como por los equipos destinados
+a operaciones de salvamento.
+67. La banda 267 - 272 MHz puede ser utilizada, a
+título primario en el país, para telemedida
+espacial.
+68. La utilización de la banda 328,6-335,4 MHz por el
+servicio de radionavegación aeronáutica está
+limitada a los sistemas de aterrizaje con
+instrumentos (radioalineación de descenso).
+69. Las emisiones deben restringirse a una banda de
++ 25 kHz respecto de la frecuencia patrón 400,1
+MHz.
+70. La banda 400,15-401 MHz está también atribuida al
+servicio de investigación espacial en sentido
+espacio-espacio para las comunicaciones con
+vehículos espaciales tripulados. En esta aplicación
+el servicio de investigación espacial no se
+considerará un servicio de seguridad.
+71. La utilización de la banda 400,15-401 MHz por el
+servicio móvil por satélite está sujeta a la
+coordinación internacional.
+72. La banda 406 - 406,1 MHz está reservada únicamente
+para la utilización y desarrollo de sistemas de
+radiobalizas de localización de siniestros, de
+pequeña potencia (que no exceda de 5 watts) que
+utilicen técnicas espaciales.
+73. La utilización de la banda 410-420 MHz por el
+servicio de investigación espacial está limitada
+a las comunicaciones en un radio de 5 km a partir
+de un vehículo espacial tripulado en órbita. La
+densidad de flujo de potencia sobre la superficie
+de la Tierra producida por emisiones de actividades
+fuera del vehículo espacial no excederán de -153
+dB(W/m2) para 0°£ d £ 5°, 153 + 0,077 (d-5)
+dB(W/m2) para 5° £ d £ 70° y 148 dB(W/m2) para 70°
+£ d £ 90°, siendo d el ángulo de incidencia de la
+onda de radiofrecuencia y 4 kHz la anchura de banda
+de referencia.
+74. La utilización de la banda 432 - 438 MHz por
+sensores del servicio de exploración de la Tierra
+por satélite (activo) será conforme con la
+Recomendación UIT-R SA.1260-1.
+75. El servicio de aficionados por satélite podrá
+explotarse en las bandas 435 - 438 MHz, 1260-1270
+MHz, 2400 - 2450 MHz y 5650 - 5670 MHz, siempre
+que no cause interferencia perjudicial a otros
+servicios.
+Toda interferencia perjudicial causada por
+emisiones de una estación del servicio de
+aficionados por satélite deberá ser eliminada en
+forma inmediata.
+La utilización de las bandas 1260 - 1270 MHz y 5650
+- 5670 MHz por el servicio de aficionados por
+satélite se limitará al sentido Tierra - espacio.
+76. Las estaciones espaciales del servicio de
+aficionados por satélite que funcionen en bandas
+compartidas con otros servicios estarán dotadas
+de dispositivos apropiados para el control de sus
+emisiones para el caso de que se notifique
+interferencia perjudicial.
+77. La banda 449,75-450,25 MHz puede utilizarse por
+el servicio de operaciones espaciales
+(Tierra-espacio) y el servicio de investigación
+espacial (Tierra-espacio).
+78. La utilización de las bandas 454-456 MHz y 459-460
+MHz por el servicio móvil por satélite está sujeta
+a coordinación internacional.
+79. La utilización de las bandas 455 456 MHz y 459-460
+MHz, por las estaciones del servicio móvil por
+satélite no causará interferencia perjudicial a las
+estaciones de los servicios fijo y móvil ni
+permitirá reclamar protección con respecto a dichas
+estaciones.
+80. La utilización de las bandas 455 456 MHz y 459-460
+MHz, por las estaciones del servicio móvil por
+satélite no restringirá el desarrollo y utilización
+de los servicios fijo y móvil.
+81. En el servicio móvil marítimo, las frecuencias de
+457,525 MHz, 457,550 MHz, 457,575 MHz 467,525 MHz,
+467,550 MHz y 467,575 MHz pueden ser utilizadas por
+las estaciones de comunicaciones a bordo. Cuando
+sea necesario, pueden introducirse para las
+comunicaciones a bordo los equipos diseñados para
+una separación de canales de 12,5 kHz que empleen
+también las frecuencias adicionales de 457,5375
+MHz, 457,5625 MHz, 467,5375 MHz y 467,5625 MHz. Las
+características de los equipos utilizados deberán
+satisfacer lo dispuesto en la Recomendación UIT R
+M.1174.
+82. Las bandas 460 - 470 MHz y 1690 - 1710 MHz pueden
+también ser utilizadas por las aplicaciones del
+servicio de exploración de la Tierra por satélite
+distintas de las del servicio de meteorología por
+satélite, para las transmisiones espacio - Tierra,
+a reserva de no causar interferencia perjudicial a
+las estaciones de otros servicios.
+83. Las asignaciones en la banda 470 - 512 MHz para los
+servicios FIJO y MÓVIL y 614 - 806 MHz para el
+servicio fijo deberán coordinarse
+internacionalmente con los países limítrofes cuando
+puedan causar interferencia perjudicial.
+84. Las frecuencias en la banda 614 MHz - 806 MHz que
+se asignen al servicio fijo, estarán destinadas al
+transporte de programas del servicio de
+radiodifusión, tomando en consideración el Plan de
+Radiodifusión Televisiva.
+85. Las frecuencias en las bandas 512 MHz - 608 MHz y
+614 MHz - 806 MHz, que se asignen al servicio fijo,
+en carácter secundario, estarán destinadas a
+servicios limitados de televisión, para emisiones
+fuera de los horarios de transmisión de los
+servicios de radiodifusión televisiva autorizados
+o que autorice en el futuro el Consejo Nacional
+de Televisión, en los correspondientes canales.
+86. En las bandas 512,00 - 608,00 MHz y 614,00 - 806,00
+MHz, no se realizará nuevas asignaciones de
+frecuencia para estaciones de radiodifusión
+televisiva analógicas.
+87. La atribución de la banda 903-905 MHz al servicio
+móvil, salvo móvil aeronáutico, es a título
+primario, a reserva de obtener los acuerdos
+internacionales.
+88. La banda 960 1215 MHz se reserva en todo el mundo
+para el uso y el desarrollo de equipos electrónicos
+de ayudas a la navegación aérea instalados a bordo
+de aeronaves y de las instalaciones con base en
+tierra directamente asociadas.
+89. Las estaciones del servicio de radionavegación por
+satélite en la banda 1164-1215 MHz funcionarán de
+conformidad con las disposiciones de la Resolución
+609 (CMR 03) y no reclamarán protección con
+relación a las estaciones del servicio de
+radionavegación aeronáutica en la banda 960-1215
+MHz.
+90. La utilización de las bandas 1164-1300 MHz,
+1559-1610 MHz y 5010-5030 MHz por los sistemas y
+redes del servicio de radionavegación por satélite
+sobre los cuales la Oficina de Radiocomunicaciones
+haya recibido la información de coordinación o
+notificación completa, según el caso, después del
+1 de enero de 2005 está sujeta a las disposiciones
+respectivas y se aplicará igualmente la Resolución
+610 (CMR 03).
+91. La utilización por el servicio de radionavegación
+por satélite de la banda 1 215-1 300 MHz estará
+sujeta a la condición de no causar interferencias
+perjudiciales al servicio de radionavegación,
+autorizado en otros países ni reclamar protección
+de los mismos. Además, la utilización del servicio
+de radionavegación por satélite en la banda 1 215-1
+300 MHz estará sujeta a la condición de no causar
+interferencia perjudicial al servicio de
+radiolocalización.
+92. La utilización de sistemas del servicio de
+radionavegación por satélite (espacio-espacio) que
+funcionan en las bandas 1215-1300 MHz y 1559-1610
+MHz no está prevista para aplicaciones de los
+servicios de seguridad, y no deberá imponer
+limitaciones adicionales a otros sistemas o
+servicios que funcionen con arreglo al Cuadro.
+93. En la banda 1215-1260 MHz los sensores activos a
+bordo de vehículos espaciales de los servicios de
+exploración de la Tierra por satélite y de
+investigación espacial no causarán interferencia
+perjudicial o impondrán limitaciones al
+funcionamiento o al desarrollo del servicio de
+radiolocalización, el servicio de radionavegación
+por satélite y otros servicios que cuentan con
+atribuciones a título primario, ni reclamarán
+protección contra éstos.
+94. El empleo de las bandas 1300 1350 MHz, 2700 2900
+MHz y 9000 9200 MHz por el servicio de
+radionavegación aeronáutica está limitado a los
+radares terrestres y a los respondedores
+aeroportados asociados que emitan sólo en
+frecuencias de estas bandas y, únicamente, cuando
+sean accionados por los radares que funcionen en
+la misma banda.
+95. El empleo de la banda 1300-1350 MHz por las
+estaciones terrenas del servicio de radionavegación
+por satélite y las estaciones del servicio de
+radiolocalización no deberá ocasionar
+interferencias perjudiciales ni limitar el
+funcionamiento y desarrollo del servicio de
+radionavegación aeronáutica.
 96. Las bandas 1370 1400 MHz, 2640 - 2655 MHz, 4950
-4990 MHz y 15,20 15,35 GHz están también atribuidas, a título secundario, a los servicios de investigación espacial (pasivo) y de exploración de la Tierra por satélite (pasivo).
-97. La banda 1390-1392 MHz también se atribuye a título secundario al servicio fijo por satélite (Tierra espacio), y la banda 1430-1432 MHz también se atribuye a título secundario al servicio fijo por satélite (espacio Tierra). Estas atribuciones están limitadas a la utilización para enlaces de conexión de las redes de satélites no geoestacionarios del servicio móvil por satélite con enlaces de servicio por debajo de 1GHz.
-98. Se prohíben todas las emisiones en las siguientes bandas:
+4990 MHz y 15,20 15,35 GHz están también
+atribuidas, a título secundario, a los servicios
+de investigación espacial (pasivo) y de exploración
+de la Tierra por satélite (pasivo).
+97. La banda 1390-1392 MHz también se atribuye a título
+secundario al servicio fijo por satélite (Tierra
+espacio), y la banda 1430-1432 MHz también se
+atribuye a título secundario al servicio fijo por
+satélite (espacio Tierra). Estas atribuciones están
+limitadas a la utilización para enlaces de conexión
+de las redes de satélites no geoestacionarios del
+servicio móvil por satélite con enlaces de servicio
+por debajo de 1GHz.
+98. Se prohíben todas las emisiones en las siguientes
+bandas:
 1400-1427 MHz,
 2692-2700 MHz,
 10,68-10,7 GHz,
@@ -697,138 +1738,868 @@ aeronaves
 200-209 GHz,
 226-231,5 GHz,
 250-252 GHz.
-99. En las bandas 1400 - 1727 MHz, 101 - 120 GHz y 197 - 220 GHz ciertos países realizan operaciones de investigación pasiva en el marco de un programa de búsqueda de emisiones intencionales de origen extraterrestre.
-100. La utilización de las bandas 1435-1452 y 1492-1535 MHz por el servicio móvil aeronáutico para la telemedida aeronáutica tiene prioridad sobre otros usos por el servicio móvil.
-101. Una Conferencia de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones planificará el uso la banda 1452-1492 MHz para el servicio de radiodifusión por satélite y definirá los procedimientos para el uso coordinado con la radiodifusión terrenal. En el intertanto se podrá introducir sistemas terrenales del servicio de radiodifusión sonora digital en toda la banda y sistemas de radiodifusión sonora digital por satélite, sólo en los 25 MHz superiores, en ambos casos a reserva de realizar las coordinaciones internacionales que corresponda. (Resolución 528 Conferencia de Radiocomunicaciones de la UIT, (CAMR-92) revisada por la CMR-03).
-En la banda 1452-1467 MHz los enlaces del servicio fijo asignados con anterioridad al 23 de noviembre de 1998 mantendrán la categoría de servicio primario hasta que una futura Conferencia de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones (UIT) planifique el uso de la banda.
-En la banda 1467-1492 MHz los enlaces del servicio fijo, amparados en concesiones o permisos de servicios limitados, otorgados con anterioridad al 23 de noviembre de 1998 mantendrán la categoría de servicio secundario, por lo cual ante requerimiento de la Subsecretaría de Telecomunicaciones, en caso de que se interfiera a un servicio primario, el servicio fijo estará obligado a interrumpir sus transmisiones dentro del plazo que ésta fije para tal efecto.
+99. En las bandas 1400 - 1727 MHz, 101 - 120 GHz y 197
+- 220 GHz ciertos países realizan operaciones de
+investigación pasiva en el marco de un programa de
+búsqueda de emisiones intencionales de origen
+extraterrestre.
+100. La utilización de las bandas 1435-1452 y 1492-1535
+MHz por el servicio móvil aeronáutico para la
+telemedida aeronáutica tiene prioridad sobre otros
+usos por el servicio móvil.
+101. Una Conferencia de Radiocomunicaciones de la Unión
+Internacional de Telecomunicaciones planificará el
+uso la banda 1452-1492 MHz para el servicio de
+radiodifusión por satélite y definirá los
+procedimientos para el uso coordinado con la
+radiodifusión terrenal. En el intertanto se podrá
+introducir sistemas terrenales del servicio de
+radiodifusión sonora digital en toda la banda y
+sistemas de radiodifusión sonora digital por
+satélite, sólo en los 25 MHz superiores, en ambos
+casos a reserva de realizar las coordinaciones
+internacionales que corresponda. (Resolución 528
+Conferencia de Radiocomunicaciones de la UIT,
+(CAMR-92) revisada por la CMR-03).
+En la banda 1452-1467 MHz los enlaces del servicio
+fijo asignados con anterioridad al 23 de noviembre
+de 1998 mantendrán la categoría de servicio
+primario hasta que una futura Conferencia de
+Radiocomunicaciones de la Unión Internacional de
+Telecomunicaciones (UIT) planifique el uso de la
+banda.
+En la banda 1467-1492 MHz los enlaces del servicio
+fijo, amparados en concesiones o permisos de
+servicios limitados, otorgados con anterioridad al
+23 de noviembre de 1998 mantendrán la categoría de
+servicio secundario, por lo cual ante requerimiento
+de la Subsecretaría de Telecomunicaciones, en caso
+de que se interfiera a un servicio primario, el
+servicio fijo estará obligado a interrumpir sus
+transmisiones dentro del plazo que ésta fije para
+tal efecto.
 102. En las bandas:
 1452-1492 MHz, 1525-1559 MHz, 1613,8-1626,5 MHz,
 2655-2670 MHz, 2670-2690 MHz, 21,4-22 GHz,
 se aplica la Resolución 739 (CMR-03).
-103. La utilización de la banda 1518-1525 MHz por el servicio móvil por satélite está sujeta a la coordinación internacional. Las estaciones del servicio móvil por satélite en la banda de 1518-1525 MHz no pueden reclamar protección contra las estaciones del servicio fijo.
-104. Para la utilización de las bandas 1518-1525 MHz y 1668-1675 MHz por el servicio móvil por satélite, véase la Resolución 225 (Rev.CMR 03).
-105. Las bandas 1525 - 1544 MHz, 1545 - 1559 MHz, 1626,5 - 1645,5 MHz y 1646,5 - 1660,5 MHz no se utilizarán para enlaces de conexión de ningún servicio. No obstante, en circunstancias excepcionales, se podrá autorizar a una estación terrena situada en un punto fijo determinado de cualquiera de los servicios móviles por satélite a comunicar a través de estaciones espaciales que utilicen estas bandas.
-106. En lo que respecta a la utilización de las bandas 1525-1544 MHz, 1545-1559 MHz, 1610-1626,5 MHz, 1626,5-1645,5 MHz, 1646,5-1660,5 MHz, 1990-2010 MHz, 2170-2200 MHz y 2483,5-2500 MHz, por el servicio móvil por satélite, véanse las Resoluciones 212 (Rev.CMR 97) y 225 (CMR 2000).
-107. Cuando se aplican los procedimientos de coordinación internacional al servicio móvil por satélite en las bandas 1530 - 1544 MHz y 1626,5 - 1645,5 MHz, deberán satisfacerse en primer lugar las necesidades de espectro para socorro, emergencia y seguridad del Sistema Mundial de Socorro y Seguridad Marítimos (SMSSM). Las comunicaciones de socorro, emergencia y seguridad del servicio móvil marítimo por satélite tendrán acceso prioritario y disponibilidad inmediata frente a todas las demás comunicaciones móviles por satélite en la misma red. Los sistemas móviles por satélite no causarán interferencias inaceptables ni podrán reclamar protección contra las comunicaciones de socorro, emergencia y seguridad del SMSSM. Se tendrá en cuenta la prioridad de las comunicaciones relacionadas con la seguridad en los demás servicios móviles por satélite.
-108. La utilización de las bandas 1525 - 1559 MHz y 1626,5 - 1660,5 MHz por los servicios móviles por satélite está sujeta a la coordinación internacional.
-109. El empleo de las bandas 1544 1545 MHz (espacio - Tierra) y 1645,5 - 1646,5 MHz (Tierra - espacio) por el servicio móvil por satélite está limitado a las operaciones de socorro y seguridad.
-110. En la banda 1545 - 1555 MHz las transmisiones directas del servicio móvil aeronáutico (R), desde estaciones aeronáuticas terrenales a estaciones de aeronave, o entre estaciones de aeronave, están también autorizadas cuando esas transmisiones están destinadas a aumentar o a completar los enlaces establecidos entre estaciones de satélite y estaciones de aeronave.
-111. En las bandas 1545 1555 MHz y 1646,5 1656,5 MHz, deberán satisfacerse en primer lugar las necesidades de espectro del servicio móvil aeronáutico por satélite (R) para la transmisión de mensajes con prioridad 1 a 6 con arreglo al Artículo del Reglamento de Radiocomunicaciones de la UIT. Las comunicaciones del servicio móvil aeronáutico por satélite (R) con prioridad 1 a 6 con arreglo al Artículo 44 del citado Reglamento, tendrán acceso prioritario y disponibilidad inmediata, de ser necesario mediante precedencia, sobre todas las demás comunicaciones móviles por satélite en la misma red. Los sistemas móviles por satélite no causarán interferencias inaceptables ni podrán reclamar protección contra las comunicaciones del servicio móvil aeronáutico por satélite (R) con prioridad 1 a 6 con arreglo al citado Artículo 44. Se tendrá en cuenta la prioridad de las comunicaciones relacionadas con la seguridad en los demás servicios móviles por satélite.
-112. La utilización de la banda 1610-1626,5 MHz por el servicio móvil por satélite (Tierra-espacio) y por el servicio de radiodeterminación por satélite (Tierra-espacio) está sujeta a la coordinación internacional. Una estación terrena móvil que funcione en cualquiera de estos servicios en esta banda no dará una densidad máxima de p.i.r.e. mayor de -15 dB(W/4 kHz) en el tramo de la banda utilizado por los sistemas que funcionan conforme a las disposiciones del número 5.366, del Reglamento de Radiocomunicaciones de la UIT, a menos que acuerden otra cosa las administraciones afectadas. En el tramo de la banda no utilizado por dichos sistemas la densidad de p.i.r.e. media no excederá de -3 dB(W/4 kHz). Las estaciones del servicio móvil por satélite no solicitarán protección frente a las estaciones del servicio de radionavegación aeronáutica, las estaciones que funcionen de conformidad con las disposiciones del citado número 5.366.
-113. La utilización de la banda 1613,8-1626,5 MHz por el servicio móvil por satélite (espacio-Tierra) está sujeta a la coordinación internacional.
-114. La banda 1610 1626,5 MHz se reserva, en todo el mundo, para el uso y el desarrollo de equipos electrónicos de ayuda a la navegación aérea instalados a bordo de aeronaves, así como de las instalaciones con base en tierra o a bordo de satélites, directamente asociadas a dichos equipos. 115. Previo acuerdo entre las administraciones las
-bandas 1610 1626,5 MHz y 5000 5150 MHz están también atribuidas, a título primario, al servicio móvil aeronáutico por satélite (R).
-116. En lo que respecta al servicio de radiodeterminación por satélite y al servicio móvil por satélite, las disposiciones relativas a la interferencia perjudicial sobre el servicio de radionavegación no se aplican a la banda de frecuencias 1610-1626,5 MHz, salvo al servicio de radionavegación aeronáutica por satélite.
-117. En la banda 1646,5 1656,5 MHz las transmisiones directas de estaciones de aeronave del servicio móvil aeronáutico (R) a estaciones aeronáuticas terrenales, o entre estaciones de aeronave, están también autorizadas si esas transmisiones están destinadas a aumentar o completar los enlaces establecidos entre estaciones de aeronave y estaciones de satélite.
-118. Las estaciones terrenas móviles que funcionan en la banda 1660 - 1660,5 MHz no causarán interferencia perjudicial a las estaciones que funcionan en el servicio de radioastronomía.
-119. En la banda 1660,5-1668,4 MHz se debe asegurar toda la protección posible a la futura investigación de radioastronomía, en particular eliminando tan pronto como sea posible las emisiones aire-tierra del servicio de ayudas a la meteorología en la banda 1664,4-1668,4 MHz.
-120. La utilización de la banda 1668-1675 MHz por el servicio móvil por satélite está sujeta a coordinación internacional.
-121. A fin de proteger el servicio de radioastronomía en la banda 1668-1670 MHz, las estaciones terrenas de una red del servicio móvil por satélite que funcionen en esta banda no rebasarán los valores de la densidad de flujo de potencia combinada de -181 dB(W/m2) en 10 MHz y -194 dB(W/m2) en todo tramo de 20 kHz en cualquier estación de radioastronomía inscrita en el Registro Internacional de Frecuencias de la UIT, durante más del 2% del tiempo en periodos de integración de 2000 seg.
-122. Para la compartición de la banda 1668-1675 MHz entre el servicio móvil por satélite y los servicios fijo, móvil y de investigación espacial (pasivo), se aplicará la Resolución 744 (CMR-03).
-123. En la banda 1670-1675 MHz, las estaciones del servicio móvil por satélite no causarán interferencia perjudicial a las actuales estaciones terrenas del servicio de meteorología por satélite, ni limitarán su desarrollo.
-124. La banda 1718,8-1722,2 MHz, está también atribuida, a título secundario, al servicio de radioastronomía para la observación de rayas espectrales.
-125. La banda 1750-1850 MHz está también atribuida, a título primario, al servicio de operaciones espaciales (Tierra-espacio) y al servicio de investigación espacial (Tierra-espacio).
-126. Los servicios móviles deben cumplir las Normas Técnicas que dicte la Subsecretaría de Telecomunicaciones.
-127. Los enlaces fijos de las instituciones a que se refiere el artículo 11° de la Ley General de Telecomunicaciones, coordinados con anterioridad al 28 de octubre de 1995, continuarán en la categoría de servicio primario, de acuerdo a los plazos que se determinen en coordinación con la Subsecretaría de Telecomunicaciones.
-128. Los enlaces fijos, distintos de los especificados en la nota 127, que mantuvieron la categoría de servicio primario hasta el treinta de junio de 1996, con posterioridad a esa fecha, ante requerimiento de la Subsecretaría de Telecomunicaciones, en caso que interfieran al servicio móvil o móvil por satélite, estarán obligados a interrumpir sus transmisiones dentro del plazo que dicha Subsecretaría fije para tal efecto, el que en ningún caso podrá ser inferior a seis ni superior a dieciocho meses.
-129. Para la aplicación de la nota 128, será responsabilidad del concesionario o permisionario con enlaces fijos autorizados en esta banda, solicitar oportunamente las modificaciones pertinentes para asegurar el funcionamiento de los servicios autorizados. En caso que la referida modificación contemple el reemplazo de frecuencias, la Subsecretaría de Telecomunicaciones deberá disponer las correspondientes frecuencias de reemplazo.
-130. La utilización de las bandas 2010-2025 MHz y 2160-2170 MHz por el servicio móvil por satélite estará sujeta a la coordinación internacional.
-131. Al hacer asignaciones al servicio móvil en las bandas 2025-2110 MHz y 2200-2290 MHz, no introducirán sistemas móviles de alta densidad como los descritos en la Recomendación UIT R SA.1154 y tendrán en cuenta esta Recomendación para la introducción de cualquier otro tipo de sistema móvil.
-132. Se deberán tomar todas las medidas viables para garantizar que las transmisiones espacio-espacio entre dos o más satélites no geoestacionarios de los servicios de investigación espacial, operaciones espaciales y exploración de la Tierra por satélite en las bandas 2025-2110 MHz y 2200-2290 MHz, no imponen ninguna restricción a las transmisiones Tierra-espacio, espacio-Tierra y otras transmisiones espacio-espacio de esos servicios y en esas bandas, entre satélites geoestacionarios y no geoestacionarios.
-133. La utilización de la banda 2483,5 - 2500 MHz por el servicio móvil por satélite y el servicio de radiodeterminación por satélite está sujeta a coordinación internacional. Se deberán tomar todas las medidas necesarias para evitar la interferencia perjudicial al servicio de radioastronomía procedente de las emisiones en la banda 2483,5 - 2500 MHz, especialmente la interferencia provocada por la radiación del segundo armónico que caería en la banda 4990 - 5000 MHz atribuida al servicio de radioastronomía a escala mundial.
-134. No se permitirá la instalación de sistemas que utilicen la técnica de dispersión troposférica en la banda 2500 2690 MHz.
-135. Los radares instalados en tierra, que funcionen en la banda 2700 2900 MHz para las necesidades de la meteorología, están autorizados a funcionar sobre una base de igualdad con las estaciones del servicio de radionavegación aeronáutica.
-136. En la banda 2900-3100 MHz, las estaciones del servicio de radiolocalización no causarán interferencia perjudicial a los sistemas de radar que operan en el servicio de radionavegación ni reclamarán protección respecto a ellos.
-137. En la banda 2900-3100 MHz, el uso del sistema interrogador-transpondedor a bordo de barcos (SIT, shipborne interrogator-transponder) se limitará a la sub banda 2930-2950 MHz.
-138. La utilización de la banda 2900 - 3100 MHz por el servicio de radionavegación aeronáutica se limita a los radares instalados en tierra.
-139. En las bandas 2900-3100 MHz y 9300-9500 MHz, la respuesta procedente de transpondedores de radar no podrá confundirse con la de balizas radar (racons) y no causará interferencia a radares de barco o aeronáuticos del servicio de radionavegación.
-140. La utilización de la banda 4200 - 4400 MHz por el servicio de radionavegación aeronáutico se reserva exclusivamente a los radioaltímetros instalados a bordo de aeronaves y a los respondedores asociados instalados en tierra.
-Sin embargo, puede autorizarse en esta banda, a título secundario, la detección pasiva en los servicios de exploración de la Tierra por satélite y de investigación espacial (los radioaltímetros no proporcionarán protección alguna).
-141. El servicio de frecuencias patrón y de señales horarias por satélite puede ser autorizado a utilizar la frecuencia de 4202 MHz para las emisiones espacio - Tierra y la frecuencia de 6427 MHz para las emisiones Tierra espacio. Tales emisiones deberán estar contenidas dentro de los límites de ±2 MHz de dichas frecuencias y estarán sujetas al acuerdo obtenido entre las administraciones interesadas.
-142. La utilización de las bandas 4500 - 4800 MHz (espacio-Tierra) y 6725 - 7025 MHz (Tierra-espacio) por el servicio fijo por satélite se ajustará a las disposiciones del apéndice S30B del Reglamento de Radiocomunicaciones de la UIT. La utilización de las bandas 10,7 - 10,95 GHz (espacio-Tierra), 11,2 - 11,45 GHz (espacio-Tierra) y 12,75 - 13,25 GHz (Tierra-espacio) por los sistemas de satélites geoestacionarios del servicio fijo por satélite se ajustará a las disposiciones del apéndice S30B. La utilización de las bandas 10,7 - 10,95 GHz (espacio-Tierra), 11,2 - 11,45 GHz y 12,75 - 13,25 GHz (Tierra-espacio) por los sistemas de satélites no geoestacionarios del servicio fijo por satélite se ajustará a las disposiciones de la Resolución 130 de la Conferencia Mundial de Radiocomunicaciones de 1997 (CMR-97) de la UIT.
-143. En las bandas 4825 4835 MHz y 4950 4990 MHz, la atribución al servicio móvil está limitada al servicio móvil, salvo móvil aeronáutico.
-144. Para no causar interferencia al sistema de aterrizaje por microondas que funciona por encima de 5030 MHz, la densidad de flujo de potencia combinada producida en la superficie de la Tierra en la banda 5030-5150 MHz por todas las estaciones espaciales de cualquier sistema de radionavegación por satélite (espacio-Tierra) que funciona en la banda 5010-5030 MHz no debe rebasar el nivel de -124,5 dB(W/m2) en una anchura de banda de 150 kHz. Para no causar interferencia perjudicial al servicio de radioastronomía en la banda 4990-5000 MHz, los sistemas del servicio de radionavegación por satélite que funcionan en la banda 5010-5030 MHz deberán cumplir los límites aplicables a la banda 4990-5000 MHz, definidos en la Resolución 741 (CMR-03).
-145. La banda 5030 5150 MHz se utilizará en el sistema internacional normalizado (sistema de aterrizaje por microondas) de aproximación y aterrizaje de precisión. Se dará prioridad a las necesidades de este sistema sobre otras utilizaciones de esta banda.
-146. La banda 5091 - 5150 MHz está también atribuida al servicio fijo por satélite (Tierra - espacio) a título primario. La atribución está limitada a los enlaces de conexión de los sistemas del servicio móvil por satélite no geoestacionarios y está sujeta a coordinación internacional.
-En la banda 5091 - 5150 MHz, se aplican también las siguientes condiciones:
-Antes del 1° de enero del 2018, la utilización de la banda 5091 - 5150 MHz por los enlaces de conexión de los sistemas de satélites no geoestacionarios del servicio móvil por satélite se llevará a cabo de acuerdo con la Resolución 114 (CMR-95) de la UIT.
-Antes del 1° de enero del 2018 las necesidades de los sistemas internacionales normalizados para el servicio de radionavegación aeronáutica existentes y proyectados, que no puedan acomodarse en la banda 5000 - 5091 MHz, tendrán prioridad sobre otros usos de esta banda.
-Después del 1° de enero del año 2012 no se efectuarán nuevas asignaciones a estaciones terrenas que provean enlaces de conexión para sistemas del servicio móvil por satélite no geoestacionarios.
-Después del 1° de enero del año 2018 el servicio fijo por satélite pasará a tener categoría secundaria.
-147. La banda 5150 - 5216 MHz está también atribuida, a título primario, al servicio de radiodeterminación por satélite (espacio-Tierra).
-El uso de esta banda por el servicio de radiodeterminación por satélite está limitado a los enlaces de conexión del servicio de radiodeterminación por satélite que funciona en las bandas 1610 - 1626,5 MHz y/o 2483,5 - 2500 MHz.
-148. La utilización de las bandas 5150-5350 MHz y 5470-5725 MHz por las estaciones del servicio móvil será conforme a la Resolución 229 (CMR-03).
-149. En la banda 5150-5250 MHz, las estaciones del servicio móvil no reclamarán protección contra las estaciones terrenas del servicio fijo por satélite.
-150. La atribución al servicio fijo por satélite (Tierra - espacio) está limitada a los enlaces de conexión de los sistemas de satélites no geoestacionarios del servicio móvil por satélite y está sujeta a coordinación internacional.
-151. La banda 5150 - 5216 MHz está también atribuida a título primario al servicio fijo por satélite (espacio-Tierra). Esta atribución está limitada a los enlaces de conexión de los sistemas de satélites no geoestacionarios del servicio móvil por satélite y está sujeta a coordinación internacional. La densidad de flujo de potencia en la superficie de la Tierra producida por las estaciones espaciales del servicio fijo por satélite que funcionen en el sentido espacio Tierra en la banda 5150-5216 MHz no deberá rebasar en ningún caso el valor de -164 dB(W/m2) en cualquier banda de 4 kHz para todos los ángulos de llegada.
-152. En la banda 5150 - 5250 MHz, las estaciones del servicio móvil no reclamarán protección contra las estaciones terrenas del servicio fijo por satélite ni les causarán interferencias.
-153. La atribución de la banda 5250 - 5255 MHz al servicio de investigación espacial a título primario está limitada a los sensores activos a bordo de vehículos espaciales. Otra utilización de la banda por el servicio de investigación espacial es a título secundario.
-154. En la banda 5 250-5 350 MHz se incluye la utilización del servicio fijo para la implementación de los sistemas de acceso inalámbrico fijo y deberá ser conforme con la Recomendación UIT-R F.1613. Además, el servicio fijo no reclamará protección contra el servicio de radiodeterminación, el servicio de exploración de la Tierra por satélite (activo) y el servicio de investigación espacial (activo). Tras la implementación de los sistemas de acceso inalámbrico fijo del servicio fijo con protección de los sistemas de radiodeterminación existentes, las futuras aplicaciones del servicio de radiodeterminación no impondrán restricciones más estrictas a los sistemas de acceso inalámbrico fijo del servicio fijo.
-155. En la banda 5250 - 5350 MHz, las estaciones del servicio móvil no reclamarán protección contra los servicios de radiolocalización, de exploración de la Tierra por satélite (activo) y de investigación espacial (activo). Estos servicios no impondrán al servicio móvil, basándose en las características del sistema y en los criterios de interferencia, criterios de protección más estrictos que los previstos en las Recomendaciones UIT R M.1638 y UIT R SA.1632.
-156. Los servicios de exploración de la Tierra por satélite (activo) y de investigación espacial (activo) en la banda de frecuencias 5250 - 5350 MHz no reclamarán protección contra el servicio de radiolocalización.
-157. El servicio de exploración de la Tierra por satélite (activo) y el servicio de investigación espacial (activo) que funcionan en la banda de frecuencias 5350 - 5570 MHz no ocasionarán interferencia perjudicial al servicio de radionavegación aeronáutica en la banda 5350 - 5460 MHz, ni al servicio de radionavegación en la banda 5460 - 5470 MHz ni al servicio de radionavegación marítima en la banda 5470 - 5570 MHz.
-158. El servicio de investigación espacial (activo) que funciona en la banda 5350 - 5460 MHz no debe ocasionar interferencia perjudicial a otros servicios a los cuales esta banda se encuentra atribuida ni tampoco reclamar protección contra esos servicios.
-159. En la banda de frecuencias 5350 - 5470 MHz, las estaciones del servicio de radiolocalización no causarán interferencia perjudicial a los sistemas de radares del servicio de radionavegación aeronáutica que funcionen de conformidad con la nota 89, ni reclamarán protección contra ellos.
-160. La utilización de la banda 5.350 - 5.470 MHz por el servicio de radionavegación aeronáutica se limita a los radares aeroportados y a las radiobalizas de a bordo asociadas.
-161. En la banda 5470 - 5725 MHz, las estaciones del servicio móvil no reclamarán protección contra los servicios de radiodeterminación. Los servicios de radiodeterminación no impondrán al servicio móvil, basándose en las características del sistema y en los criterios de interferencia, criterios de protección más estrictos que los previstos en la Recomendación UIT R M.1638.
-162. En la banda de frecuencias 5470 - 5650 MHz, las estaciones del servicio de radiolocalización, excepto los radares en tierra utilizados con fines meteorológicos en la banda 5600 - 5650 MHz, no causarán interferencia perjudicial a los sistemas de radares del servicio de radionavegación marítima, ni reclamarán protección contra ellos.
-163. Los radares instalados en tierra, que funcionan en la banda 5.600 5.650 MHz para las necesidades de la meteorología, están autorizados a funcionar sobre una base de igualdad con las estaciones del servicio de radionavegación marítima.
-164. En las bandas 5925-6425 MHz y 14-14,5 GHz, las estaciones terrenas situadas a bordo de barcos pueden comunicar con las estaciones espaciales del servicio fijo por satélite.
-165. En la banda 6425 7075 MHz se llevan a cabo mediciones con sensores pasivos de microondas por encima de los océanos.
-166. En la banda 7075 7250 MHz se realizan mediciones con sensores pasivos de microondas.
-167. Al hacer asignaciones en la banda 6700-7075 MHz a estaciones espaciales del servicio fijo por satélite, se deberá adoptar todas las medidas posibles para proteger las observaciones de las rayas espectrales del servicio de radioastronomía en la banda 6650-6675,2 MHz contra la interferencia perjudicial procedente de emisiones no deseadas.
-168. La atribución espacio-Tierra al servicio fijo por satélite en la banda 6700 - 7075 MHz está limitada a enlaces de conexión para sistemas de satélites no geoestacionarios del servicio móvil por satélite y está sujeta a coordinación internacional.
-169. Las administraciones que sometan asignaciones en la banda 7025-7075 MHz (Tierra-espacio) para sistemas de satélite del sistema fijo por satélite (SFS) con satélites geoestacionarios (OSG) después del 17 de noviembre de 1995 consultarán, sobre la base de las Recomendaciones UIT-R pertinentes, a las administraciones que han notificado y puesto en servicio sistemas de satélite no geoestacionarios en esta banda de frecuencias antes del 18 de noviembre de 1995 a petición de estas últimas administraciones. Esta consulta se hará con miras a facilitar las operaciones compartidas de los sistemas del SFS/OSG y no OSG en esta banda.
-170. A reserva de obtener el acuerdo entre las administraciones la banda 7145 - 7235 MHz puede utilizarse para transmisiones Tierra - espacio del servicio de investigación espacial. La utilización de la banda 7145 7190 MHz está limitada al espacio lejano; no se efectuará ninguna emisión destinada al espacio lejano en la banda 7190 7235 MHz.
-171. Las bandas 7250 7375 MHz (espacio - Tierra) y 7900 8025 MHz (Tierra espacio) pueden también ser utilizadas por el servicio móvil por satélite.
-La utilización de estas bandas por este servicio debe ser objeto de un acuerdo entre las administraciones.
-172. La utilización de la banda de frecuencias 7450-7550 MHz por el servicio de meteorología por satélite (espacio-Tierra) queda circunscrita a los sistemas de satélites geoestacionarios. Los sistemas de meteorología por satélites no geoestacionarios notificados antes del 30 de noviembre de 1997 en dicha banda pueden continuar funcionando a título primario hasta el final de su vida útil.
-173. La utilización de la banda 7750-7850 MHz por el servicio de meteorología por satélite (espacio-Tierra) está limitada a los sistemas de satélites no geoestacionarios.
-174. No se permite a las estaciones de aeronave transmitir en la banda 8025-8400 MHz.
-175. En el servicio de investigación espacial, la utilización de la banda 8400 - 8450 MHz está limitada al espacio lejano.
-176. En la banda 8550-8650 MHz, las estaciones del servicio de exploración de la Tierra por satélite (activo) y del servicio de investigación espacial (activo) no causarán interferencia perjudicial a las estaciones de los servicios de radiolocalización ni limitarán su utilización o desarrollo.
-177. La utilización de la banda 8750 - 8850 MHz por el servicio de radionavegación aeronáutica se limita a las ayudas a la navegación, a bordo de aeronaves, que utilizan el efecto Doppler con una frecuencia central de 8800 MHz.
-178. En las bandas 8850 9000 MHz y 9200 9225 MHz, el servicio de radionavegación marítima está limitado a los radares costeros.
-179. En la banda 9200-9500 MHz pueden utilizarse transpondedores de búsqueda y salvamento (SART), teniendo debidamente en cuenta la correspondiente Recomendación UIT-R.
-180. La utilización de la banda 9300 - 9500 MHz por el servicio de radionavegación aeronáutica se limita a los radares meteorológicos de aeronaves y a los radares instalados en tierra. Además, se permiten las balizas de radar instaladas en tierra del servicio de radionavegación aeronáutica en la banda 9300 9320 MHz, a condición de que no causen interferencia perjudicial al servicio de radionavegación marítima. En la banda 9300 - 9500 MHz, los radares instalados en tierra utilizados para las necesidades de la meteorología tendrán prioridad sobre los demás dispositivos de radiolocalización.
-181. En la banda 9500-9800 MHz, las estaciones del servicio de exploración de la Tierra por satélite (activo) y del servicio de investigación espacial (activo) no causarán interferencia perjudicial a estaciones de los servicios de radionavegación y de radiolocalización ni limitarán su utilización o desarrollo.
-182. La banda 9975 10025 MHz está también atribuida a título secundario al servicio de meteorología por satélite para ser utilizada por los radares meteorológicos.
-183. En la banda 10,6 10,68 GHz, la p.i.r.e. máxima de las estaciones de los servicios fijo y móvil, salvo móvil aeronáutico, debe limitarse a 40 dBW, y la potencia suministrada a la antena no debe exceder de -3 dBW. Estos límites pueden rebasarse a reserva de obtener el acuerdo entre las administraciones.
-184. La utilización de las bandas 10,95-11,2 GHz (espacio-Tierra), 11,45-11,7 GHz (espacio-Tierra), 11,7-12,2 GHz (espacio-Tierra), 13,75-14,5 GHz (Tierra espacio), 17,8-18,6 GHz (espacio-Tierra), 19,7-20,2 GHz (espacio-Tierra), 27,5 28,6 GHz (Tierra-espacio) y 29,5-30 GHz (Tierra-espacio) por un sistema de satélites no geoestacionarios del servicio fijo por satélite está sujeta a la aplicación de las disposiciones de coordinación con otros sistemas de satélites no geoestacionarios del servicio fijo por satélite. Los sistemas de satélites no geoestacionarios del servicio fijo por satélite no reclamarán protección con relación a las redes de satélites geoestacionarios del servicio fijo por satélite que funcionen de conformidad con el Reglamento de Radiocomunicaciones de la UIT, sea cual sea la fecha en que la Oficina reciba la información completa de coordinación o de notificación, según proceda, de los sistemas de satélites no geoestacionarios del servicio fijo por satélite y la información completa de coordinación o de notificación, según proceda, de las redes de satélites geoestacionarios. Los sistemas de satélites no geoestacionarios del servicio fijo por satélite se explotarán en las bandas precitadas de forma que cualquier interferencia inaceptable que pueda producirse durante su explotación se elimine rápidamente.
-185. En la banda 11,7 12,1 GHz, los transpondedores de estaciones espaciales del servicio fijo por satélite pueden ser utilizados adicionalmente para transmisiones del servicio de radiodifusión por satélite a condición de que dichas transmisiones no tengan una p.i.r.e. máxima superior a 53 dBW por canal de televisión y no causen una mayor interferencia ni requieran mayor protección contra interferencias que las asignaciones de frecuencias coordinadas del servicio fijo por satélite.
-186. La banda 12,2-12,7 GHz está también atribuida, al servicio fijo por satélite (espacio Tierra) a título primario y su utilización está limitada a los sistemas de satélites no geoestacionarios y sujeta a lo dispuesto en el número 9.12 del Reglamento de Radiocomunicaciones de la UIT para la coordinación con otros sistemas de satélites no geoestacionarios del servicio fijo por satélite.
-Los sistemas de satélites no geoestacionarios del servicio fijo por satélite no reclamarán protección con relación a las redes de satélites geoestacionarios del servicio de radiodifusión por satélite que funcionen de conformidad con el Reglamento de Radiocomunicaciones de la UIT, sea cual sea la fecha en que la Oficina reciba la información completa de coordinación o de notificación, según proceda, de los sistemas de satélites no geoestacionarios del servicio fijo por satélite y la información completa de coordinación o de notificación, según proceda, de las redes de satélites geoestacionarios.
-187. La utilización de las bandas 11,7 GHz - 12,2 GHz por el servicio fijo por satélite y 12,2 GHz - 12,7 GHz por el servicio de radiodifusión por satélite, está limitada a los sistemas nacionales y subregionales.
-188. En la banda 12,2-12,7 GHz, los servicios de radiocomunicación terrenal existentes y futuros no causarán interferencia perjudicial a los servicios de radiocomunicación espacial que funcionen de conformidad con el Plan de radiodifusión por satélite.
-189. El servicio de radionavegación aeronáutico en la banda 13,25 13,4 GHz se limitará a las ayudas a la navegación que utilizan el efecto Doppler.
-190. A reserva de obtener el acuerdo entre las administraciones la banda 13,25 - 13,4 GHz puede también utilizarse, a título secundario, por el servicio de investigación espacial (Tierra - espacio).
-191. La atribución de la banda 13,4-13,75 GHz al servicio de investigación espacial a título primario está limitada a los sensores activos a bordo de vehículos espaciales. Otra utilización de la banda por el servicio de investigación espacial es a título secundario.
-192. En la banda 13,4-13,75 GHz los servicios de exploración de la Tierra por satélite (activo) y de investigación espacial (activo) no causarán interferencia perjudicial al servicio de radiolocalización, ni limitarán su utilización y desarrollo.
-193. En la banda 13,75-14 GHz una estación terrena de una red de satélite geoestacionario del servicio fijo por satélite tendrá un diámetro de antena mínimo de 1,2 m y una estación terrena de un sistema de satélite no geoestacionario del servicio fijo por satélite tendrá un diámetro de antena mínimo de 4,5 m. Además, el promedio en un segundo de la p.i.r.e. radiada por una estación de los servicios de radiolocalización o de radionavegación no deberá rebasar el valor de 59 dBW para ángulos de elevación superiores a 2° y de 65 dBW para ángulos inferiores. Antes de que una administración ponga en funcionamiento una estación terrena de una red de satélite geoestacionario del servicio fijo por satélite en esta banda con un diámetro de antena menor de 4,5 m, se asegurará de que la densidad de flujo de potencia producida por esta estación terrena no rebase el valor de:
-- - 115 dB(W/(m2 10 MHz)) para más del 1% del tiempo producido a 36 m sobre el nivel del mar en la línea de bajamar oficialmente reconocida por el Estado con litoral costero;
-- - 115 dB(W/(m2 10 MHz)) para más del 1% del tiempo producido a 3 m de altura sobre el suelo en la frontera de una administración que esté instalando o tenga previsto instalar radares móviles terrestres en esta banda, a menos que se haya obtenido un acuerdo previamente.
-Para estaciones terrenas del servicio fijo por satélite que tengan un diámetro de antena igual o mayor que 4,5 m, la p.i.r.e. de cualquier emisión debería ser de al menos 68 dBW y no debería rebasar los 85 dBW.
-194. En la banda 13,75-14 GHz las estaciones espaciales geoestacionarias del servicio de investigación espacial, acerca de las cuales la oficina ha recibido la información para publicación anticipada antes del 31 de enero de 1992, funcionarán en igualdad de condiciones que las estaciones del servicio fijo por satélite, fecha a partir de la cual las nuevas estaciones espaciales geoestacionarias del servicio de investigación espacial funcionarán con categoría secundaria.
-Hasta el momento en que las estaciones espaciales geoestacionarias del servicio de investigación espacial sobre las que la oficina ha recibido información para publicación anticipada antes del 31 de enero de 1992 cesen su funcionamiento en esta banda:
-- en la banda 13,77-13,78 GHz la densidad de p.i.r.e. de las emisiones procedentes de cualquier estación terrena del servicio fijo por satélite que funcione con una estación espacial en la órbita de los satélites geoestacionarios no deberá ser superior a:
-i) 4,7D 28 dB(W/40 kHz), donde D es el diámetro (m) de la antena de estación terrena del servicio fijo por satélite para diámetros de la antena de estación terrena iguales o mayores que 1,2 m y menores de 4,5 m;
-ii) 49,2 20 log(D/4,5) dB(W/40 kHz), donde D es el diámetro (m) de la antena de estación terrena del servicio fijo por satélite para diámetros de antena de estación terrena iguales o mayores que 4,5 m y menores de 31,9 m;
-iii) 66,2 dB(W/40 kHz) para cualquier estación terrena del servicio fijo por satélite para diámetros de antena iguales o mayores que 31,9 m;
-iv) 56,2 dB(W/4 kHz) para emisiones de banda estrecha (menos de 40 kHz de anchura de banda necesaria) de estaciones terrenas del servicio fijo por satélite y de cualquier estación terrena del servicio fijo por satélite con un diámetro de antena de 4,5 m o superior;
-- la densidad de p.i.r.e. de las emisiones procedentes de cualquier estación terrena del servicio fijo por satélite que funcione con una estación espacial no geoestacionaria no deberá ser superior a 51 dBW en una banda de 6 MHz entre 13,772 y 13,778 GHz.
-Puede utilizarse control automático de potencia para aumentar la densidad de p.i.r.e. en estas gamas de frecuencias a fin de compensar la atenuación debida a la lluvia, siempre que la densidad de flujo de potencia en la estación espacial del servicio fijo por satélite no rebase el valor resultante de la utilización por una estación terrena de una p.i.r.e. que cumpla los límites anteriores en condiciones de cielo despejado.
-195. La utilización de la banda 14 14,3 GHz por el servicio de radionavegación deberá realizarse de tal manera que se asegure una protección suficiente a las estaciones espaciales del servicio fijo por satélite.
-196. En la banda 14,0 14,5 GHz, las estaciones terrenas de aeronave del servicio móvil aeronáutico por satélite con categoría secundaria pueden funcionar con estaciones espaciales del servicio fijo por satélite.
-197. La banda 14 14,5 GHz puede ser utilizada, en el servicio fijo por satélite (Tierra espacio), para enlaces de conexión destinados al servicio de radiodifusión por satélite, a reserva de una coordinación con las otras redes del servicio fijo por satélite.
-198. En la banda 14-14,5 GHz, las estaciones terrenas situadas a bordo de barcos cuya p.i.r.e. sea mayor que 21 dBW deberán funcionar en las mismas condiciones que las estaciones terrenas a bordo de buques.
-199. La utilización de la banda 14,5 - 14,8 GHz por el servicio fijo por satélite (Tierra - espacio) está limitada a los enlaces de conexión para el servicio de radiodifusión por satélite.
-200. La utilización de la banda 15,43 - 15,63 GHz por el servicio fijo por satélite (espacio - Tierra) y (Tierra - espacio) queda limitada a los enlaces de conexión de los sistemas de satélites no geoestacionarios del servicio móvil por satélite a reserva de efectuar la debida coordinación internacional. En el sentido espacio - Tierra, no debe ocasionarse interferencia perjudicial a las estaciones del servicio de radioastronomía que utilicen la banda 15,35 - 15,4 GHz.
-201. Las estaciones del servicio de radionavegación aeronáutica operarán de acuerdo a la Recomendación UIT-R S.1340. Los enlaces de conexión que operan en esta banda deberán hacerlo en conformidad con la Recomendación UIT-R S.1340 y el número S4.10 del Reglamento de Radiocomunicaciones de la UIT.
-202. Los sensores activos a bordo de vehículos que funcionan en la banda de frecuencias 17,2-17,3 GHz no causarán interferencia perjudicial ni obstaculizarán el desarrollo del servicio de radiolocalización y de otros servicios con atribución a título primario.
-203. En la banda 17,3-17,8 GHz la compartición entre el servicio fijo por satélite (Tierra-espacio) y el servicio de radiodifusión por satélite deberá efectuarse también de acuerdo con lo dispuesto en el § 1 del Anexo 4 al Apéndice 30A, del Reglamento de Radiocomunicaciones de la UIT.
-204. La utilización de la banda 17,3 18,1 GHz por el servicio fijo por satélite (Tierra espacio) está limitada a los enlaces de conexión para el servicio de radiodifusión por satélite.
-205. La UIT ha identificado las siguientes bandas para su utilización por las aplicaciones de alta densidad del servicio fijo por satélite:
+103. La utilización de la banda 1518-1525 MHz por el
+servicio móvil por satélite está sujeta a la
+coordinación internacional. Las estaciones del
+servicio móvil por satélite en la banda de
+1518-1525 MHz no pueden reclamar protección contra
+las estaciones del servicio fijo.
+104. Para la utilización de las bandas 1518-1525 MHz y
+1668-1675 MHz por el servicio móvil por satélite,
+véase la Resolución 225 (Rev.CMR 03).
+105. Las bandas 1525 - 1544 MHz, 1545 - 1559 MHz, 1626,5
+- 1645,5 MHz y 1646,5 - 1660,5 MHz no se utilizarán
+para enlaces de conexión de ningún servicio. No
+obstante, en circunstancias excepcionales, se podrá
+autorizar a una estación terrena situada en un
+punto fijo determinado de cualquiera de los
+servicios móviles por satélite a comunicar a través
+de estaciones espaciales que utilicen estas bandas.
+106. En lo que respecta a la utilización de las bandas
+1525-1544 MHz, 1545-1559 MHz, 1610-1626,5 MHz,
+1626,5-1645,5 MHz, 1646,5-1660,5 MHz, 1990-2010
+MHz, 2170-2200 MHz y 2483,5-2500 MHz, por el
+servicio móvil por satélite, véanse las
+Resoluciones 212 (Rev.CMR 97) y 225 (CMR 2000).
+107. Cuando se aplican los procedimientos de
+coordinación internacional al servicio móvil por
+satélite en las bandas 1530 - 1544 MHz y 1626,5 -
+1645,5 MHz, deberán satisfacerse en primer lugar
+las necesidades de espectro para socorro,
+emergencia y seguridad del Sistema Mundial de
+Socorro y Seguridad Marítimos (SMSSM). Las
+comunicaciones de socorro, emergencia y seguridad
+del servicio móvil marítimo por satélite tendrán
+acceso prioritario y disponibilidad inmediata
+frente a todas las demás comunicaciones móviles por
+satélite en la misma red. Los sistemas móviles por
+satélite no causarán interferencias inaceptables ni
+podrán reclamar protección contra las
+comunicaciones de socorro, emergencia y seguridad
+del SMSSM. Se tendrá en cuenta la prioridad de las
+comunicaciones relacionadas con la seguridad en los
+demás servicios móviles por satélite.
+108. La utilización de las bandas 1525 - 1559 MHz y
+1626,5 - 1660,5 MHz por los servicios móviles por
+satélite está sujeta a la coordinación
+internacional.
+109. El empleo de las bandas 1544 1545 MHz (espacio -
+Tierra) y 1645,5 - 1646,5 MHz (Tierra - espacio)
+por el servicio móvil por satélite está limitado
+a las operaciones de socorro y seguridad.
+110. En la banda 1545 - 1555 MHz las transmisiones
+directas del servicio móvil aeronáutico (R), desde
+estaciones aeronáuticas terrenales a estaciones de
+aeronave, o entre estaciones de aeronave, están
+también autorizadas cuando esas transmisiones están
+destinadas a aumentar o a completar los enlaces
+establecidos entre estaciones de satélite y
+estaciones de aeronave.
+111. En las bandas 1545 1555 MHz y 1646,5 1656,5
+MHz, deberán satisfacerse en primer lugar las
+necesidades de espectro del servicio móvil
+aeronáutico por satélite (R) para la transmisión
+de mensajes con prioridad 1 a 6 con arreglo al
+Artículo del Reglamento de Radiocomunicaciones de
+la UIT. Las comunicaciones del servicio móvil
+aeronáutico por satélite (R) con prioridad 1 a 6
+con arreglo al Artículo 44 del citado Reglamento,
+tendrán acceso prioritario y disponibilidad
+inmediata, de ser necesario mediante precedencia,
+sobre todas las demás comunicaciones móviles por
+satélite en la misma red. Los sistemas móviles por
+satélite no causarán interferencias inaceptables ni
+podrán reclamar protección contra las
+comunicaciones del servicio móvil aeronáutico por
+satélite (R) con prioridad 1 a 6 con arreglo al
+citado Artículo 44. Se tendrá en cuenta la
+prioridad de las comunicaciones relacionadas con la
+seguridad en los demás servicios móviles por
+satélite.
+112. La utilización de la banda 1610-1626,5 MHz por el
+servicio móvil por satélite (Tierra-espacio) y por
+el servicio de radiodeterminación por satélite
+(Tierra-espacio) está sujeta a la coordinación
+internacional. Una estación terrena móvil que
+funcione en cualquiera de estos servicios en esta
+banda no dará una densidad máxima de p.i.r.e. mayor
+de -15 dB(W/4 kHz) en el tramo de la banda
+utilizado por los sistemas que funcionan conforme
+a las disposiciones del número 5.366, del
+Reglamento de Radiocomunicaciones de la UIT, a
+menos que acuerden otra cosa las administraciones
+afectadas. En el tramo de la banda no utilizado por
+dichos sistemas la densidad de p.i.r.e. media no
+excederá de -3 dB(W/4 kHz). Las estaciones del
+servicio móvil por satélite no solicitarán
+protección frente a las estaciones del servicio
+de radionavegación aeronáutica, las estaciones
+que funcionen de conformidad con las disposiciones
+del citado número 5.366.
+113. La utilización de la banda 1613,8-1626,5 MHz por el
+servicio móvil por satélite (espacio-Tierra) está
+sujeta a la coordinación internacional.
+114. La banda 1610 1626,5 MHz se reserva, en todo el
+mundo, para el uso y el desarrollo de equipos
+electrónicos de ayuda a la navegación aérea
+instalados a bordo de aeronaves, así como de las
+instalaciones con base en tierra o a bordo de
+satélites, directamente asociadas a dichos equipos.
+115. Previo acuerdo entre las administraciones las
+bandas 1610 1626,5 MHz y 5000 5150 MHz están
+también atribuidas, a título primario, al servicio
+móvil aeronáutico por satélite (R).
+116. En lo que respecta al servicio de
+radiodeterminación por satélite y al servicio móvil
+por satélite, las disposiciones relativas a la
+interferencia perjudicial sobre el servicio de
+radionavegación no se aplican a la banda de
+frecuencias 1610-1626,5 MHz, salvo al servicio de
+radionavegación aeronáutica por satélite.
+117. En la banda 1646,5 1656,5 MHz las transmisiones
+directas de estaciones de aeronave del servicio
+móvil aeronáutico (R) a estaciones aeronáuticas
+terrenales, o entre estaciones de aeronave, están
+también autorizadas si esas transmisiones están
+destinadas a aumentar o completar los enlaces
+establecidos entre estaciones de aeronave y
+estaciones de satélite.
+118. Las estaciones terrenas móviles que funcionan en
+la banda 1660 - 1660,5 MHz no causarán
+interferencia perjudicial a las estaciones que
+funcionan en el servicio de radioastronomía.
+119. En la banda 1660,5-1668,4 MHz se debe asegurar
+toda la protección posible a la futura
+investigación de radioastronomía, en particular
+eliminando tan pronto como sea posible las
+emisiones aire-tierra del servicio de ayudas a
+la meteorología en la banda 1664,4-1668,4 MHz.
+120. La utilización de la banda 1668-1675 MHz por el
+servicio móvil por satélite está sujeta a
+coordinación internacional.
+121. A fin de proteger el servicio de radioastronomía
+en la banda 1668-1670 MHz, las estaciones terrenas
+de una red del servicio móvil por satélite que
+funcionen en esta banda no rebasarán los valores
+de la densidad de flujo de potencia combinada de
+-181 dB(W/m2) en 10 MHz y -194 dB(W/m2) en todo
+tramo de 20 kHz en cualquier estación de
+radioastronomía inscrita en el Registro
+Internacional de Frecuencias de la UIT, durante
+más del 2% del tiempo en periodos de integración
+de 2000 seg.
+122. Para la compartición de la banda 1668-1675 MHz
+entre el servicio móvil por satélite y los
+servicios fijo, móvil y de investigación espacial
+(pasivo), se aplicará la Resolución 744 (CMR-03).
+123. En la banda 1670-1675 MHz, las estaciones del
+servicio móvil por satélite no causarán
+interferencia perjudicial a las actuales estaciones
+terrenas del servicio de meteorología por satélite,
+ni limitarán su desarrollo.
+124. La banda 1718,8-1722,2 MHz, está también atribuida,
+a título secundario, al servicio de radioastronomía
+para la observación de rayas espectrales.
+125. La banda 1750-1850 MHz está también atribuida, a
+título primario, al servicio de operaciones
+espaciales (Tierra-espacio) y al servicio de
+investigación espacial (Tierra-espacio).
+126. Los servicios móviles deben cumplir las Normas
+Técnicas que dicte la Subsecretaría de
+Telecomunicaciones.
+127. Los enlaces fijos de las instituciones a que se
+refiere el artículo 11° de la Ley General de
+Telecomunicaciones, coordinados con anterioridad
+al 28 de octubre de 1995, continuarán en la
+categoría de servicio primario, de acuerdo a los
+plazos que se determinen en coordinación con la
+Subsecretaría de Telecomunicaciones.
+128. Los enlaces fijos, distintos de los especificados
+en la nota 127, que mantuvieron la categoría de
+servicio primario hasta el treinta de junio de
+1996, con posterioridad a esa fecha, ante
+requerimiento de la Subsecretaría de
+Telecomunicaciones, en caso que interfieran al
+servicio móvil o móvil por satélite, estarán
+obligados a interrumpir sus transmisiones dentro
+del plazo que dicha Subsecretaría fije para tal
+efecto, el que en ningún caso podrá ser inferior
+a seis ni superior a dieciocho meses.
+129. Para la aplicación de la nota 128, será
+responsabilidad del concesionario o permisionario
+con enlaces fijos autorizados en esta banda,
+solicitar oportunamente las modificaciones
+pertinentes para asegurar el funcionamiento de
+los servicios autorizados. En caso que la referida
+modificación contemple el reemplazo de frecuencias,
+la Subsecretaría de Telecomunicaciones deberá
+disponer las correspondientes frecuencias de
+reemplazo.
+130. La utilización de las bandas 2010-2025 MHz y
+2160-2170 MHz por el servicio móvil por satélite
+estará sujeta a la coordinación internacional.
+131. Al hacer asignaciones al servicio móvil en las
+bandas 2025-2110 MHz y 2200-2290 MHz, no
+introducirán sistemas móviles de alta densidad
+como los descritos en la Recomendación UIT R
+SA.1154 y tendrán en cuenta esta Recomendación para
+la introducción de cualquier otro tipo de sistema
+móvil.
+132. Se deberán tomar todas las medidas viables para
+garantizar que las transmisiones espacio-espacio
+entre dos o más satélites no geoestacionarios de
+los servicios de investigación espacial,
+operaciones espaciales y exploración de la Tierra
+por satélite en las bandas 2025-2110 MHz y
+2200-2290 MHz, no imponen ninguna restricción a
+las transmisiones Tierra-espacio, espacio-Tierra
+y otras transmisiones espacio-espacio de esos
+servicios y en esas bandas, entre satélites
+geoestacionarios y no geoestacionarios.
+133. La utilización de la banda 2483,5 - 2500 MHz por
+el servicio móvil por satélite y el servicio de
+radiodeterminación por satélite está sujeta a
+coordinación internacional. Se deberán tomar todas
+las medidas necesarias para evitar la interferencia
+perjudicial al servicio de radioastronomía
+procedente de las emisiones en la banda 2483,5
+- 2500 MHz, especialmente la interferencia
+provocada por la radiación del segundo armónico
+que caería en la banda 4990 - 5000 MHz atribuida
+al servicio de radioastronomía a escala mundial.
+134. No se permitirá la instalación de sistemas que
+utilicen la técnica de dispersión troposférica en
+la banda 2500 2690 MHz.
+135. Los radares instalados en tierra, que funcionen
+en la banda 2700 2900 MHz para las necesidades
+de la meteorología, están autorizados a funcionar
+sobre una base de igualdad con las estaciones del
+servicio de radionavegación aeronáutica.
+136. En la banda 2900-3100 MHz, las estaciones del
+servicio de radiolocalización no causarán
+interferencia perjudicial a los sistemas de radar
+que operan en el servicio de radionavegación ni
+reclamarán protección respecto a ellos.
+137. En la banda 2900-3100 MHz, el uso del sistema
+interrogador-transpondedor a bordo de barcos
+(SIT, shipborne interrogator-transponder) se
+limitará a la sub banda 2930-2950 MHz.
+138. La utilización de la banda 2900 - 3100 MHz por
+el servicio de radionavegación aeronáutica se
+limita a los radares instalados en tierra.
+139. En las bandas 2900-3100 MHz y 9300-9500 MHz, la
+respuesta procedente de transpondedores de radar no
+podrá confundirse con la de balizas radar (racons)
+y no causará interferencia a radares de barco o
+aeronáuticos del servicio de radionavegación.
+140. La utilización de la banda 4200 - 4400 MHz por el
+servicio de radionavegación aeronáutico se reserva
+exclusivamente a los radioaltímetros instalados a
+bordo de aeronaves y a los respondedores asociados
+instalados en tierra.
+Sin embargo, puede autorizarse en esta banda, a
+título secundario, la detección pasiva en los
+servicios de exploración de la Tierra por satélite
+y de investigación espacial (los radioaltímetros
+no proporcionarán protección alguna).
+141. El servicio de frecuencias patrón y de señales
+horarias por satélite puede ser autorizado a
+utilizar la frecuencia de 4202 MHz para las
+emisiones espacio - Tierra y la frecuencia de
+6427 MHz para las emisiones Tierra espacio. Tales
+emisiones deberán estar contenidas dentro de los
+límites de ±2 MHz de dichas frecuencias y estarán
+sujetas al acuerdo obtenido entre las
+administraciones interesadas.
+142. La utilización de las bandas 4500 - 4800 MHz
+(espacio-Tierra) y 6725 - 7025 MHz (Tierra-espacio)
+por el servicio fijo por satélite se ajustará a las
+disposiciones del apéndice S30B del Reglamento de
+Radiocomunicaciones de la UIT. La utilización de
+las bandas 10,7 - 10,95 GHz (espacio-Tierra), 11,2
+- 11,45 GHz (espacio-Tierra) y 12,75 - 13,25 GHz
+(Tierra-espacio) por los sistemas de satélites
+geoestacionarios del servicio fijo por satélite se
+ajustará a las disposiciones del apéndice S30B. La
+utilización de las bandas 10,7 - 10,95 GHz
+(espacio-Tierra), 11,2 - 11,45 GHz y 12,75 - 13,25
+GHz (Tierra-espacio) por los sistemas de satélites
+no geoestacionarios del servicio fijo por satélite
+se ajustará a las disposiciones de la Resolución
+130 de la Conferencia Mundial de
+Radiocomunicaciones de 1997 (CMR-97) de la UIT.
+143. En las bandas 4825 4835 MHz y 4950 4990 MHz,
+la atribución al servicio móvil está limitada al
+servicio móvil, salvo móvil aeronáutico.
+144. Para no causar interferencia al sistema de
+aterrizaje por microondas que funciona por encima
+de 5030 MHz, la densidad de flujo de potencia
+combinada producida en la superficie de la Tierra
+en la banda 5030-5150 MHz por todas las estaciones
+espaciales de cualquier sistema de radionavegación
+por satélite (espacio-Tierra) que funciona en la
+banda 5010-5030 MHz no debe rebasar el nivel
+de -124,5 dB(W/m2) en una anchura de banda de 150
+kHz. Para no causar interferencia perjudicial al
+servicio de radioastronomía en la banda 4990-5000
+MHz, los sistemas del servicio de radionavegación
+por satélite que funcionan en la banda 5010-5030
+MHz deberán cumplir los límites aplicables a la
+banda 4990-5000 MHz, definidos en la Resolución
+741 (CMR-03).
+145. La banda 5030 5150 MHz se utilizará en el sistema
+internacional normalizado (sistema de aterrizaje
+por microondas) de aproximación y aterrizaje de
+precisión. Se dará prioridad a las necesidades de
+este sistema sobre otras utilizaciones de esta
+banda.
+146. La banda 5091 - 5150 MHz está también atribuida al
+servicio fijo por satélite (Tierra - espacio) a
+título primario. La atribución está limitada a los
+enlaces de conexión de los sistemas del servicio
+móvil por satélite no geoestacionarios y está
+sujeta a coordinación internacional.
+En la banda 5091 - 5150 MHz, se aplican también las
+siguientes condiciones:
+Antes del 1° de enero del 2018, la utilización de
+la banda 5091 - 5150 MHz por los enlaces de
+conexión de los sistemas de satélites no
+geoestacionarios del servicio móvil por satélite se
+llevará a cabo de acuerdo con la Resolución 114
+(CMR-95) de la UIT.
+Antes del 1° de enero del 2018 las necesidades de
+los sistemas internacionales normalizados para el
+servicio de radionavegación aeronáutica existentes
+y proyectados, que no puedan acomodarse en la banda
+5000 - 5091 MHz, tendrán prioridad sobre otros usos
+de esta banda.
+Después del 1° de enero del año 2012 no se
+efectuarán nuevas asignaciones a estaciones
+terrenas que provean enlaces de conexión para
+sistemas del servicio móvil por satélite no
+geoestacionarios.
+Después del 1° de enero del año 2018 el servicio
+fijo por satélite pasará a tener categoría
+secundaria.
+147. La banda 5150 - 5216 MHz está también atribuida,
+a título primario, al servicio de
+radiodeterminación por satélite (espacio-Tierra).
+El uso de esta banda por el servicio de
+radiodeterminación por satélite está limitado a
+los enlaces de conexión del servicio de
+radiodeterminación por satélite que funciona en
+las bandas 1610 - 1626,5 MHz y/o 2483,5 - 2500 MHz.
+148. La utilización de las bandas 5150-5350 MHz y
+5470-5725 MHz por las estaciones del servicio móvil
+será conforme a la Resolución 229 (CMR-03).
+149. En la banda 5150-5250 MHz, las estaciones del
+servicio móvil no reclamarán protección contra las
+estaciones terrenas del servicio fijo por satélite.
+150. La atribución al servicio fijo por satélite (Tierra
+- espacio) está limitada a los enlaces de conexión
+de los sistemas de satélites no geoestacionarios
+del servicio móvil por satélite y está sujeta a
+coordinación internacional.
+151. La banda 5150 - 5216 MHz está también atribuida a
+título primario al servicio fijo por satélite
+(espacio-Tierra). Esta atribución está limitada a
+los enlaces de conexión de los sistemas de
+satélites no geoestacionarios del servicio móvil
+por satélite y está sujeta a coordinación
+internacional. La densidad de flujo de potencia en
+la superficie de la Tierra producida por las
+estaciones espaciales del servicio fijo por
+satélite que funcionen en el sentido espacio Tierra
+en la banda 5150-5216 MHz no deberá rebasar en
+ningún caso el valor de -164 dB(W/m2) en cualquier
+banda de 4 kHz para todos los ángulos de llegada.
+152. En la banda 5150 - 5250 MHz, las estaciones del
+servicio móvil no reclamarán protección contra las
+estaciones terrenas del servicio fijo por satélite
+ni les causarán interferencias.
+153. La atribución de la banda 5250 - 5255 MHz al
+servicio de investigación espacial a título
+primario está limitada a los sensores activos a
+bordo de vehículos espaciales. Otra utilización de
+la banda por el servicio de investigación espacial
+es a título secundario.
+154. En la banda 5 250-5 350 MHz se incluye la
+utilización del servicio fijo para la
+implementación de los sistemas de acceso
+inalámbrico fijo y deberá ser conforme con la
+Recomendación UIT-R F.1613. Además, el servicio
+fijo no reclamará protección contra el servicio de
+radiodeterminación, el servicio de exploración de
+la Tierra por satélite (activo) y el servicio de
+investigación espacial (activo). Tras la
+implementación de los sistemas de acceso
+inalámbrico fijo del servicio fijo con protección
+de los sistemas de radiodeterminación existentes,
+las futuras aplicaciones del servicio de
+radiodeterminación no impondrán restricciones más
+estrictas a los sistemas de acceso inalámbrico fijo
+del servicio fijo.
+155. En la banda 5250 - 5350 MHz, las estaciones del
+servicio móvil no reclamarán protección contra los
+servicios de radiolocalización, de exploración de
+la Tierra por satélite (activo) y de investigación
+espacial (activo). Estos servicios no impondrán al
+servicio móvil, basándose en las características
+del sistema y en los criterios de interferencia,
+criterios de protección más estrictos que los
+previstos en las Recomendaciones UIT R M.1638 y
+UIT R SA.1632.
+156. Los servicios de exploración de la Tierra por
+satélite (activo) y de investigación espacial
+(activo) en la banda de frecuencias 5250 - 5350
+MHz no reclamarán protección contra el servicio
+de radiolocalización.
+157. El servicio de exploración de la Tierra por
+satélite (activo) y el servicio de investigación
+espacial (activo) que funcionan en la banda de
+frecuencias 5350 - 5570 MHz no ocasionarán
+interferencia perjudicial al servicio de
+radionavegación aeronáutica en la banda 5350 - 5460
+MHz, ni al servicio de radionavegación en la banda
+5460 - 5470 MHz ni al servicio de radionavegación
+marítima en la banda 5470 - 5570 MHz.
+158. El servicio de investigación espacial (activo) que
+funciona en la banda 5350 - 5460 MHz no debe
+ocasionar interferencia perjudicial a otros
+servicios a los cuales esta banda se encuentra
+atribuida ni tampoco reclamar protección contra
+esos servicios.
+159. En la banda de frecuencias 5350 - 5470 MHz, las
+estaciones del servicio de radiolocalización no
+causarán interferencia perjudicial a los sistemas
+de radares del servicio de radionavegación
+aeronáutica que funcionen de conformidad con la
+nota 89, ni reclamarán protección contra ellos.
+160. La utilización de la banda 5.350 - 5.470 MHz por
+el servicio de radionavegación aeronáutica se
+limita a los radares aeroportados y a las
+radiobalizas de a bordo asociadas.
+161. En la banda 5470 - 5725 MHz, las estaciones del
+servicio móvil no reclamarán protección contra
+los servicios de radiodeterminación. Los servicios
+de radiodeterminación no impondrán al servicio
+móvil, basándose en las características del sistema
+y en los criterios de interferencia, criterios de
+protección más estrictos que los previstos en la
+Recomendación UIT R M.1638.
+162. En la banda de frecuencias 5470 - 5650 MHz, las
+estaciones del servicio de radiolocalización,
+excepto los radares en tierra utilizados con fines
+meteorológicos en la banda 5600 - 5650 MHz, no
+causarán interferencia perjudicial a los sistemas
+de radares del servicio de radionavegación
+marítima, ni reclamarán protección contra ellos.
+163. Los radares instalados en tierra, que funcionan
+en la banda 5.600 5.650 MHz para las necesidades
+de la meteorología, están autorizados a funcionar
+sobre una base de igualdad con las estaciones del
+servicio de radionavegación marítima.
+164. En las bandas 5925-6425 MHz y 14-14,5 GHz, las
+estaciones terrenas situadas a bordo de barcos
+pueden comunicar con las estaciones espaciales del
+servicio fijo por satélite.
+165. En la banda 6425 7075 MHz se llevan a cabo
+mediciones con sensores pasivos de microondas por
+encima de los océanos.
+166. En la banda 7075 7250 MHz se realizan mediciones
+con sensores pasivos de microondas.
+167. Al hacer asignaciones en la banda 6700-7075 MHz a
+estaciones espaciales del servicio fijo por
+satélite, se deberá adoptar todas las medidas
+posibles para proteger las observaciones de las
+rayas espectrales del servicio de radioastronomía
+en la banda 6650-6675,2 MHz contra la interferencia
+perjudicial procedente de emisiones no deseadas.
+168. La atribución espacio-Tierra al servicio fijo por
+satélite en la banda 6700 - 7075 MHz está limitada
+a enlaces de conexión para sistemas de satélites no
+geoestacionarios del servicio móvil por satélite
+y está sujeta a coordinación internacional.
+169. Las administraciones que sometan asignaciones en la
+banda 7025-7075 MHz (Tierra-espacio) para sistemas
+de satélite del sistema fijo por satélite (SFS) con
+satélites geoestacionarios (OSG) después del 17 de
+noviembre de 1995 consultarán, sobre la base de las
+Recomendaciones UIT-R pertinentes, a las
+administraciones que han notificado y puesto en
+servicio sistemas de satélite no geoestacionarios
+en esta banda de frecuencias antes del 18 de
+noviembre de 1995 a petición de estas últimas
+administraciones. Esta consulta se hará con miras
+a facilitar las operaciones compartidas de los
+sistemas del SFS/OSG y no OSG en esta banda.
+170. A reserva de obtener el acuerdo entre las
+administraciones la banda 7145 - 7235 MHz puede
+utilizarse para transmisiones Tierra - espacio del
+servicio de investigación espacial. La utilización
+de la banda 7145 7190 MHz está limitada al
+espacio lejano; no se efectuará ninguna emisión
+destinada al espacio lejano en la banda 7190 7235
+MHz.
+171. Las bandas 7250 7375 MHz (espacio - Tierra) y
+7900 8025 MHz (Tierra espacio) pueden también
+ser utilizadas por el servicio móvil por satélite.
+La utilización de estas bandas por este servicio
+debe ser objeto de un acuerdo entre las
+administraciones.
+172. La utilización de la banda de frecuencias 7450-7550
+MHz por el servicio de meteorología por satélite
+(espacio-Tierra) queda circunscrita a los sistemas
+de satélites geoestacionarios. Los sistemas de
+meteorología por satélites no geoestacionarios
+notificados antes del 30 de noviembre de 1997 en
+dicha banda pueden continuar funcionando a título
+primario hasta el final de su vida útil.
+173. La utilización de la banda 7750-7850 MHz por el
+servicio de meteorología por satélite
+(espacio-Tierra) está limitada a los sistemas de
+satélites no geoestacionarios.
+174. No se permite a las estaciones de aeronave
+transmitir en la banda 8025-8400 MHz.
+175. En el servicio de investigación espacial, la
+utilización de la banda 8400 - 8450 MHz está
+limitada al espacio lejano.
+176. En la banda 8550-8650 MHz, las estaciones del
+servicio de exploración de la Tierra por satélite
+(activo) y del servicio de investigación espacial
+(activo) no causarán interferencia perjudicial a
+las estaciones de los servicios de
+radiolocalización ni limitarán su utilización o
+desarrollo.
+177. La utilización de la banda 8750 - 8850 MHz por el
+servicio de radionavegación aeronáutica se limita
+a las ayudas a la navegación, a bordo de aeronaves,
+que utilizan el efecto Doppler con una frecuencia
+central de 8800 MHz.
+178. En las bandas 8850 9000 MHz y 9200 9225 MHz, el
+servicio de radionavegación marítima está limitado
+a los radares costeros.
+179. En la banda 9200-9500 MHz pueden utilizarse
+transpondedores de búsqueda y salvamento (SART),
+teniendo debidamente en cuenta la correspondiente
+Recomendación UIT-R.
+180. La utilización de la banda 9300 - 9500 MHz por el
+servicio de radionavegación aeronáutica se limita a
+los radares meteorológicos de aeronaves y a los
+radares instalados en tierra. Además, se permiten
+las balizas de radar instaladas en tierra del
+servicio de radionavegación aeronáutica en la banda
+9300 9320 MHz, a condición de que no causen
+interferencia perjudicial al servicio de
+radionavegación marítima. En la banda 9300 - 9500
+MHz, los radares instalados en tierra utilizados
+para las necesidades de la meteorología tendrán
+prioridad sobre los demás dispositivos de
+radiolocalización.
+181. En la banda 9500-9800 MHz, las estaciones del
+servicio de exploración de la Tierra por satélite
+(activo) y del servicio de investigación espacial
+(activo) no causarán interferencia perjudicial a
+estaciones de los servicios de radionavegación y de
+radiolocalización ni limitarán su utilización o
+desarrollo.
+182. La banda 9975 10025 MHz está también atribuida a
+título secundario al servicio de meteorología por
+satélite para ser utilizada por los radares
+meteorológicos.
+183. En la banda 10,6 10,68 GHz, la p.i.r.e. máxima
+de las estaciones de los servicios fijo y móvil,
+salvo móvil aeronáutico, debe limitarse a 40 dBW, y
+la potencia suministrada a la antena no debe
+exceder de -3 dBW. Estos límites pueden rebasarse
+a reserva de obtener el acuerdo entre las
+administraciones.
+184. La utilización de las bandas 10,95-11,2 GHz
+(espacio-Tierra), 11,45-11,7 GHz (espacio-Tierra),
+11,7-12,2 GHz (espacio-Tierra), 13,75-14,5 GHz
+(Tierra espacio), 17,8-18,6 GHz (espacio-Tierra),
+19,7-20,2 GHz (espacio-Tierra), 27,5 28,6 GHz
+(Tierra-espacio) y 29,5-30 GHz (Tierra-espacio)
+por un sistema de satélites no geoestacionarios del
+servicio fijo por satélite está sujeta a la
+aplicación de las disposiciones de coordinación con
+otros sistemas de satélites no geoestacionarios del
+servicio fijo por satélite. Los sistemas de
+satélites no geoestacionarios del servicio fijo por
+satélite no reclamarán protección con relación a
+las redes de satélites geoestacionarios del
+servicio fijo por satélite que funcionen de
+conformidad con el Reglamento de
+Radiocomunicaciones de la UIT, sea cual sea la
+fecha en que la Oficina reciba la información
+completa de coordinación o de notificación, según
+proceda, de los sistemas de satélites no
+geoestacionarios del servicio fijo por satélite y
+la información completa de coordinación o de
+notificación, según proceda, de las redes de
+satélites geoestacionarios. Los sistemas de
+satélites no geoestacionarios del servicio fijo por
+satélite se explotarán en las bandas precitadas de
+forma que cualquier interferencia inaceptable que
+pueda producirse durante su explotación se elimine
+rápidamente.
+185. En la banda 11,7 12,1 GHz, los transpondedores
+de estaciones espaciales del servicio fijo por
+satélite pueden ser utilizados adicionalmente para
+transmisiones del servicio de radiodifusión por
+satélite a condición de que dichas transmisiones
+no tengan una p.i.r.e. máxima superior a 53 dBW por
+canal de televisión y no causen una mayor
+interferencia ni requieran mayor protección contra
+interferencias que las asignaciones de frecuencias
+coordinadas del servicio fijo por satélite.
+186. La banda 12,2-12,7 GHz está también atribuida, al
+servicio fijo por satélite (espacio Tierra) a
+título primario y su utilización está limitada a
+los sistemas de satélites no geoestacionarios y
+sujeta a lo dispuesto en el número 9.12 del
+Reglamento de Radiocomunicaciones de la UIT para
+la coordinación con otros sistemas de satélites no
+geoestacionarios del servicio fijo por satélite.
+Los sistemas de satélites no geoestacionarios del
+servicio fijo por satélite no reclamarán protección
+con relación a las redes de satélites
+geoestacionarios del servicio de radiodifusión por
+satélite que funcionen de conformidad con el
+Reglamento de Radiocomunicaciones de la UIT, sea
+cual sea la fecha en que la Oficina reciba la
+información completa de coordinación o de
+notificación, según proceda, de los sistemas de
+satélites no geoestacionarios del servicio fijo por
+satélite y la información completa de coordinación
+o de notificación, según proceda, de las redes de
+satélites geoestacionarios.
+187. La utilización de las bandas 11,7 GHz - 12,2 GHz
+por el servicio fijo por satélite y 12,2 GHz - 12,7
+GHz por el servicio de radiodifusión por satélite,
+está limitada a los sistemas nacionales y
+subregionales.
+188. En la banda 12,2-12,7 GHz, los servicios de
+radiocomunicación terrenal existentes y futuros no
+causarán interferencia perjudicial a los servicios
+de radiocomunicación espacial que funcionen de
+conformidad con el Plan de radiodifusión por
+satélite.
+189. El servicio de radionavegación aeronáutico en la
+banda 13,25 13,4 GHz se limitará a las ayudas a
+la navegación que utilizan el efecto Doppler.
+190. A reserva de obtener el acuerdo entre las
+administraciones la banda 13,25 - 13,4 GHz puede
+también utilizarse, a título secundario, por el
+servicio de investigación espacial (Tierra -
+espacio).
+191. La atribución de la banda 13,4-13,75 GHz al
+servicio de investigación espacial a título
+primario está limitada a los sensores activos a
+bordo de vehículos espaciales. Otra utilización
+de la banda por el servicio de investigación
+espacial es a título secundario.
+192. En la banda 13,4-13,75 GHz los servicios de
+exploración de la Tierra por satélite (activo) y
+de investigación espacial (activo) no causarán
+interferencia perjudicial al servicio de
+radiolocalización, ni limitarán su utilización y
+desarrollo.
+193. En la banda 13,75-14 GHz una estación terrena de
+una red de satélite geoestacionario del servicio
+fijo por satélite tendrá un diámetro de antena
+mínimo de 1,2 m y una estación terrena de un
+sistema de satélite no geoestacionario del servicio
+fijo por satélite tendrá un diámetro de antena
+mínimo de 4,5 m. Además, el promedio en un segundo
+de la p.i.r.e. radiada por una estación de los
+servicios de radiolocalización o de radionavegación
+no deberá rebasar el valor de 59 dBW para ángulos
+de elevación superiores a 2° y de 65 dBW para
+ángulos inferiores. Antes de que una administración
+ponga en funcionamiento una estación terrena de una
+red de satélite geoestacionario del servicio fijo
+por satélite en esta banda con un diámetro de
+antena menor de 4,5 m, se asegurará de que la
+densidad de flujo de potencia producida por esta
+estación terrena no rebase el valor de:
+- - 115 dB(W/(m2 10 MHz)) para más del 1% del
+tiempo producido a 36 m sobre el nivel del mar en la
+línea de bajamar oficialmente reconocida por el
+Estado con litoral costero;
+- - 115 dB(W/(m2 10 MHz)) para más del 1% del
+tiempo producido a 3 m de altura sobre el suelo en
+la frontera de una administración que esté instalando
+o tenga previsto instalar radares móviles terrestres
+en esta banda, a menos que se haya obtenido un
+acuerdo previamente.
+Para estaciones terrenas del servicio fijo por
+satélite que tengan un diámetro de antena igual o
+mayor que 4,5 m, la p.i.r.e. de cualquier emisión
+debería ser de al menos 68 dBW y no debería rebasar
+los 85 dBW.
+194. En la banda 13,75-14 GHz las estaciones espaciales
+geoestacionarias del servicio de investigación
+espacial, acerca de las cuales la oficina ha
+recibido la información para publicación anticipada
+antes del 31 de enero de 1992, funcionarán en
+igualdad de condiciones que las estaciones del
+servicio fijo por satélite, fecha a partir de la
+cual las nuevas estaciones espaciales
+geoestacionarias del servicio de investigación
+espacial funcionarán con categoría secundaria.
+Hasta el momento en que las estaciones espaciales
+geoestacionarias del servicio de investigación
+espacial sobre las que la oficina ha recibido
+información para publicación anticipada antes
+del 31 de enero de 1992 cesen su funcionamiento
+en esta banda:
+- en la banda 13,77-13,78 GHz la densidad de
+p.i.r.e. de las emisiones procedentes de cualquier
+estación terrena del servicio fijo por satélite
+que funcione con una estación espacial en la
+órbita de los satélites geoestacionarios no deberá
+ser superior a:
+i) 4,7D 28 dB(W/40 kHz), donde D es el diámetro
+(m) de la antena de estación terrena del
+servicio fijo por satélite para diámetros de
+la antena de estación terrena iguales o
+mayores que 1,2 m y menores de 4,5 m;
+ii) 49,2 20 log(D/4,5) dB(W/40 kHz), donde D es el
+diámetro (m) de la antena de estación terrena
+del servicio fijo por satélite para diámetros
+de antena de estación terrena iguales o
+mayores que 4,5 m y menores de 31,9 m;
+iii) 66,2 dB(W/40 kHz) para cualquier estación
+terrena del servicio fijo por satélite para
+diámetros de antena iguales o mayores que 31,9
+m;
+iv) 56,2 dB(W/4 kHz) para emisiones de banda
+estrecha (menos de 40 kHz de anchura de banda
+necesaria) de estaciones terrenas del servicio
+fijo por satélite y de cualquier estación
+terrena del servicio fijo por satélite con un
+diámetro de antena de 4,5 m o superior;
+- la densidad de p.i.r.e. de las emisiones
+procedentes de cualquier estación terrena del
+servicio fijo por satélite que funcione con una
+estación espacial no geoestacionaria no deberá
+ser superior a 51 dBW en una banda de 6 MHz entre
+13,772 y 13,778 GHz.
+Puede utilizarse control automático de potencia
+para aumentar la densidad de p.i.r.e. en estas
+gamas de frecuencias a fin de compensar la
+atenuación debida a la lluvia, siempre que la
+densidad de flujo de potencia en la estación
+espacial del servicio fijo por satélite no rebase
+el valor resultante de la utilización por una
+estación terrena de una p.i.r.e. que cumpla los
+límites anteriores en condiciones de cielo
+despejado.
+195. La utilización de la banda 14 14,3 GHz por el
+servicio de radionavegación deberá realizarse de
+tal manera que se asegure una protección suficiente
+a las estaciones espaciales del servicio fijo por
+satélite.
+196. En la banda 14,0 14,5 GHz, las estaciones
+terrenas de aeronave del servicio móvil aeronáutico
+por satélite con categoría secundaria pueden
+funcionar con estaciones espaciales del servicio
+fijo por satélite.
+197. La banda 14 14,5 GHz puede ser utilizada, en el
+servicio fijo por satélite (Tierra espacio), para
+enlaces de conexión destinados al servicio de
+radiodifusión por satélite, a reserva de una
+coordinación con las otras redes del servicio fijo
+por satélite.
+198. En la banda 14-14,5 GHz, las estaciones terrenas
+situadas a bordo de barcos cuya p.i.r.e. sea mayor
+que 21 dBW deberán funcionar en las mismas
+condiciones que las estaciones terrenas a bordo de
+buques.
+199. La utilización de la banda 14,5 - 14,8 GHz por el
+servicio fijo por satélite (Tierra - espacio) está
+limitada a los enlaces de conexión para el servicio
+de radiodifusión por satélite.
+200. La utilización de la banda 15,43 - 15,63 GHz por el
+servicio fijo por satélite (espacio - Tierra) y
+(Tierra - espacio) queda limitada a los enlaces de
+conexión de los sistemas de satélites no
+geoestacionarios del servicio móvil por satélite a
+reserva de efectuar la debida coordinación
+internacional. En el sentido espacio - Tierra, no
+debe ocasionarse interferencia perjudicial a las
+estaciones del servicio de radioastronomía que
+utilicen la banda 15,35 - 15,4 GHz.
+201. Las estaciones del servicio de radionavegación
+aeronáutica operarán de acuerdo a la Recomendación
+UIT-R S.1340. Los enlaces de conexión que operan en
+esta banda deberán hacerlo en conformidad con la
+Recomendación UIT-R S.1340 y el número S4.10 del
+Reglamento de Radiocomunicaciones de la UIT.
+202. Los sensores activos a bordo de vehículos que
+funcionan en la banda de frecuencias 17,2-17,3 GHz
+no causarán interferencia perjudicial ni
+obstaculizarán el desarrollo del servicio de
+radiolocalización y de otros servicios con
+atribución a título primario.
+203. En la banda 17,3-17,8 GHz la compartición entre
+el servicio fijo por satélite (Tierra-espacio) y
+el servicio de radiodifusión por satélite deberá
+efectuarse también de acuerdo con lo dispuesto en
+el § 1 del Anexo 4 al Apéndice 30A, del Reglamento
+de Radiocomunicaciones de la UIT.
+204. La utilización de la banda 17,3 18,1 GHz por el
+servicio fijo por satélite (Tierra espacio) está
+limitada a los enlaces de conexión para el servicio
+de radiodifusión por satélite.
+205. La UIT ha identificado las siguientes bandas para
+su utilización por las aplicaciones de alta
+densidad del servicio fijo por satélite:
 18,3 - 19,3 GHz (espacio-Tierra)
 19,7 - 20,2 GHz (espacio-Tierra)
 40 - 40,5 GHz (espacio-Tierra)
@@ -844,8 +2615,7 @@ Esta identificación no impide el empleo de tales bandas por otras aplicaciones 
 207. La atribución de la banda 17,7-17,8 GHz al servicio móvil se hace a título primario, hasta el 31 de marzo de 2007.
 208. La banda 18,1 18,3 GHz está también atribuida, a título primario, al servicio de meteorología por satélite (espacio - Tierra). Su utilización está limitada solamente a los satélites geoestacionarios.
 209. La utilización de la banda 18,1-18,4 GHz por el servicio fijo por satélite (Tierra espacio) se limita a los enlaces de conexión de los sistemas de satélites geoestacionarios del servicio de radiodifusión por satélite.
-210. Las emisiones del servicio fijo y del servicio fijo por satélite en la banda 18,6-18,8 GHz, se limitará a la potencia suministrada por el transmisor a la antena y la p.i.r.e. a fin de reducir al mínimo los riesgos de interferencia a los sensores pasivos.
-211. Los enlaces del servicio fijo de las instituciones a que se refiere el artículo 11° de la Ley General de Telecomunicaciones, coordinados con anterioridad al 18 de enero de 2000, continuarán en la categoría de servicio primario, de acuerdo a los plazos que se determinen en coordinación con la Subsecretaría de Telecomunicaciones.
+210. Las emisiones del servicio fijo y del servicio fijo por satélite en la banda 18,6-18,8 GHz, se limitará a la potencia suministrada por el transmisor a la antena y la p.i.r.e. a fin de reducir al mínimo los riesgos de interferencia a los sensores pasivos. 211. Los enlaces del servicio fijo de las instituciones a que se refiere el artículo 11° de la Ley General de Telecomunicaciones, coordinados con anterioridad al 18 de enero de 2000, continuarán en la categoría de servicio primario, de acuerdo a los plazos que se determinen en coordinación con la Subsecretaría de Telecomunicaciones.
 212. Los enlaces del servicio fijo, distintos de los especificados en la nota 211, mantendrán la categoría de servicio primario hasta el primero de enero del año 2002. Con posterioridad a esa fecha, y ante requerimiento de la Subsecretaría de Telecomunicaciones, en caso que dichos enlaces interfieran al servicio fijo por satélite, los enlaces del servicio fijo deberán interrumpir sus transmisiones dentro del plazo que ésta fije para tal efecto, el que en ningún caso podrá ser inferior a seis ni superior a dieciocho meses.
 Será responsabilidad de la concesionaria o permisionaria con enlaces del servicio fijo autorizados en esta banda, solicitar oportunamente la modificación pertinente para asegurar el funcionamiento de los servicios autorizados. En caso que las referidas modificaciones contemplen el reemplazo de frecuencias, la Subsecretaría de Telecomunicaciones deberá disponer las correspondientes frecuencias de reemplazo.
 213. La utilización de la banda 18,6-18,8 GHz por el servicio fijo por satélite se limita a los sistemas de satélites geoestacionarios y sistemas de satélites con una órbita cuyo apogeo sea superior a 20000 km.
@@ -877,11 +2647,17 @@ Será responsabilidad de la concesionaria o permisionaria con enlaces del servic
 239. En la banda 35,5-36,0 GHz, la densidad de flujo de potencia media en la superficie de la Tierra radiada por cualquier sensor a bordo de un vehículo espacial del servicio de exploración de la Tierra por satélite (activo) o del servicio de investigación espacial (activo), para cualquier ángulo mayor que 0,8°, medido a partir del centro del haz, no rebasará el valor de -73,3 dB(W/m2) en esta banda.
 240. La densidad de flujo de potencia equivalente (dfpe) producida en la banda 42,5-43,5 GHz por todas las estaciones espaciales de cualquier sistema de satélites no geoestacionarios, en el servicio fijo por satélite (espacio-Tierra) o en el servicio de radiodifusión por satélite (espacio-Tierra) en la banda 42-42,5 GHz, no superará los valores en el emplazamiento de cualquier estación de radioastronomía durante más del 2% del tiempo.
 241. La densidad de flujo de potencia producida en la banda 42,5-43,5 GHz por toda estación espacial geoestacionaria del servicio fijo por satélite (espacio-Tierra) o del servicio de radiodifusión por satélite (espacio-Tierra) en la banda 42-42,5 GHz no superará, en el emplazamiento de cualquier estación de radioastronomía, los siguientes valores:
--137 dB(W/m2) en 1 GHz y -153 dB(W/m2) en cualquier banda de 500 kHz de la banda 42,5-43,5 GHz en el emplazamiento de una estación de radioastronomía registrada como telescopio de parábola única, y
--116 dB(W/m2) en cualquier banda de 500 kHz de la banda 42,5-43,5 GHz en el emplazamiento de una estación de radioastronomía registrada como estación de interferometría con línea de base muy larga.
+-137 dB(W/m2) en 1 GHz y -153 dB(W/m2) en cualquier banda de 500 kHz de la banda 42,5-43,5 GHz en el emplazamiento de una estación de radioastronomía registrada como telescopio de parábola única, y -116 dB(W/m2) en cualquier banda de 500 kHz de la banda 42,5-43,5 GHz en el emplazamiento de una estación de radioastronomía registrada como estación de interferometría con línea de base muy larga.
 Estos valores deberán aplicarse a cualquier estación de radioastronomía que:
-- esté en funcionamiento antes del 5 de julio de 2003 y se notifique a la Oficina antes del 4 de enero de 2004; o bien que
-- se haya notificado antes de la fecha de recepción de la información completa prevista en el Apéndice 4 del Reglamento de Radiocomunicaciones de la UIT para la coordinación o notificación, según proceda, sobre la estación espacial a la que se aplican los límites.
+- esté en funcionamiento antes del 5 de julio de
+2003 y se notifique a la Oficina antes del 4 de
+enero de 2004; o bien que
+- se haya notificado antes de la fecha de recepción
+de la información completa prevista en el Apéndice
+4 del Reglamento de Radiocomunicaciones de la UIT
+para la coordinación o notificación, según
+proceda, sobre la estación espacial a la que se
+aplican los límites.
 Las demás estaciones de radioastronomía notificadas tras estas fechas, pueden recabar el acuerdo con las administraciones que hayan autorizado las estaciones espaciales. Se aplicará la Resolución 743 (CMR-03). Los límites de esta nota pueden sobrepasarse en el emplazamiento de una estación de radioastronomía de cualquier país cuya administración lo admita.
 242. En las bandas 42,5-43,5 GHz y 47,2-50,2 GHz se ha atribuido al servicio fijo por satélite para las transmisiones Tierra-espacio mayor porción de espectro que la que figura en la banda 37,5-39,5 GHz para las transmisiones espacio-Tierra, con el fin de acomodar los enlaces de conexión de los satélites de radiodifusión.
 243. La atribución al servicio fijo en las bandas 47,2-47,5 GHz y 47,9-48,2 GHz está destinada para las estaciones en plataformas a gran altitud.
@@ -901,16 +2677,24 @@ Las demás estaciones de radioastronomía notificadas tras estas fechas, pueden 
 257. La utilización de la banda 94-94,1 GHz por los servicios de exploración de la Tierra por satélite (activo) y de investigación espacial (activo) está limitada a los radares a bordo de vehículos espaciales para determinación de las nubes.
 258. En las bandas 94-94,1 GHz y 130-134 GHz, las transmisiones de las estaciones espaciales del servicio de exploración de la Tierra por satélite (activo) dirigidas al haz principal de una antena de radioastronomía pueden afectar a algunos receptores de radioastronomía. Las agencias espaciales que explotan los transmisores y las estaciones de radioastronomía pertinentes deberían planificar de consenso sus operaciones a fin de evitar este problema en la mayor medida posible.
 259. En las bandas 105-109,5 GHz, 111,8-114,25 GHz, 155,5-158,5 GHz y 217-226 GHz, el uso de esta atribución se limita estrictamente a las misiones espaciales de radioastronomía.
-260. El uso de la banda 116-122,25 GHz por el servicio entre satélites está limitado a los satélites en órbita geoestacionaria. A todas las altitudes de 0 a 1000 km por encima de la superficie de la Tierra y en la vecindad de todas las posiciones orbitales geoestacionarias ocupadas por sensores pasivos, la densidad de flujo de potencia de una sola fuente producida por una estación del servicio entre satélites, para todas las condiciones y todos los métodos de modulación, no deberá exceder de -148 dB(W/(m2 × MHz)) cualquiera que sea el ángulo de llegada.
+260. El uso de la banda 116-122,25 GHz por el servicio entre satélites está limitado a los satélites en órbita geoestacionaria. A todas las altitudes de 0 a 1000 km por encima de la superficie de la Tierra y en la vecindad de todas las posiciones orbitales geoestacionarias ocupadas por sensores pasivos, la densidad de flujo de potencia de una sola fuente producida por una estación del servicio entre satélites, para todas las condiciones y todos los métodos de modulación, no deberá exceder de -148 dB(W/(m2 . MHz)) cualquiera que sea el ángulo de llegada.
 261. La atribución al servicio de exploración de la Tierra por satélite (activo) está limitada a la banda 133,5-134 GHz.
 262. En la banda 155,5-158,5 GHz, la atribución a los servicios de exploración de la Tierra por satélite (pasivo) y de investigación espacial (pasivo) caducará el 1 de enero de 2018.
 263. La fecha de entrada en vigor de la atribución a los servicios fijo y móvil en la banda 155,5 158,5 GHz será el 1 de enero de 2018.
-264. El uso de las bandas 174,8-182 GHz y 185-190 GHz por el servicio entre satélites está limitado a los satélites en órbita geoestacionaria. A todas las altitudes de 0 a 1000 km por encima de la superficie de la Tierra y en la vecindad de todas las posiciones orbitales geoestacionarias ocupadas por sensores pasivos, la densidad de flujo de potencia de una sola fuente producida por una estación del servicio entre satélites, para todas las condiciones y todos los métodos de modulación, no deberá exceder de -144 dB(W/(m2×MHz)) cualquiera que sea el ángulo de llegada.
+264. El uso de las bandas 174,8-182 GHz y 185-190 GHz por el servicio entre satélites está limitado a los satélites en órbita geoestacionaria. A todas las altitudes de 0 a 1000 km por encima de la superficie de la Tierra y en la vecindad de todas las posiciones orbitales geoestacionarias ocupadas por sensores pasivos, la densidad de flujo de potencia de una sola fuente producida por una estación del servicio entre satélites, para todas las condiciones y todos los métodos de modulación, no deberá exceder de -144 dB(W/(m2.MHz)) cualquiera que sea el ángulo de llegada.
 265. Las bandas 200-209 GHz, 235-238 GHz, 250-252 GHz y 265-275 GHz son utilizadas por sensores pasivos en tierra para efectuar mediciones atmosféricas destinadas al monitoreo de los constituyentes atmosféricos.
 266. La banda 237,9-238 GHz también está atribuida al servicio de exploración de la Tierra por satélite (activo) y al servicio de investigación espacial (activo) únicamente para los radares de nubes a bordo de vehículos espaciales.
 267. La banda de frecuencias 275-1000 GHz puede ser utilizada para la experimentación y el desarrollo de distintos servicios activos y pasivos. Se ha reconocido que en esta banda es necesario efectuar las siguientes mediciones de rayas espectrales para los servicios pasivos:
-- servicio de radioastronomía: 275-323 GHz, 327-371 GHz, 388-424 GHz, 426-442 GHz, 453-510 GHz, 623-711 GHz, 795-909 GHz y 926-945 GHz;
-- servicio de exploración de la Tierra por satélite (pasivo) y servicio de investigación espacial (pasivo): 275-277 GHz, 294-306 GHz, 316-334 GHz, 342-349 GHz, 363-365 GHz, 371-389 GHz, 416-434 GHz, 442-444 GHz, 496-506 GHz, 546-568 GHz, 624-629 GHz, 634-654 GHz, 659-661 GHz, 684-692 GHz, 730-732 GHz, 851-853 GHz y 951-956 GHz.
+- servicio de radioastronomía: 275-323 GHz, 327-371
+GHz, 388-424 GHz, 426-442 GHz, 453-510 GHz, 623-711
+GHz, 795-909 GHz y 926-945 GHz;
+- servicio de exploración de la Tierra por satélite
+(pasivo) y servicio de investigación espacial
+(pasivo): 275-277 GHz, 294-306 GHz, 316-334 GHz,
+342-349 GHz, 363-365 GHz, 371-389 GHz, 416-434
+GHz, 442-444 GHz, 496-506 GHz, 546-568 GHz,
+624-629 GHz, 634-654 GHz, 659-661 GHz, 684-692
+GHz, 730-732 GHz, 851-853 GHz y 951-956 GHz.
 En esta parte del espectro, todavía en gran parte inexplorada, los futuros trabajos de investigación podrían conducir al descubrimiento de nuevas rayas espectrales y bandas que interesan a los servicios pasivos. Se deberán adoptar todas las medidas prácticamente posibles para proteger los servicios pasivos contra las interferencias perjudiciales hasta la fecha en que se establezca el Cuadro de atribución en estas bandas.
 2° Para los términos no definidos en el presente decreto se hará uso de las definiciones contenidas en el Convenio Internacional de Telecomunicaciones y en el Reglamento de Radiocomunicaciones de la Unión Internacional de Telecomunicaciones.
 3° Derógase el Decreto Supremo N° 15 de 1983, del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones. Asimismo, cualquier referencia que otro documento efectúe al citado decreto, debe entenderse hecha al presente decreto.
