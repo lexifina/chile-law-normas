@@ -1,0 +1,4 @@
+1.- Otórgase el Premio Nacional de Artes Plásticas 2007, por acuerdo del Jurado, al señor Luis Guillermo Núñez Henríquez, RUT Nº 2.627.414-1.
+2.- Páguese al Sr. Luis Guillermo Núñez Henríquez la suma de $14.366.725.- (catorce millones trescientos sesenta y seis mil setecientos veinticinco pesos), por concepto de "Premio Nacional de Artes Plásticas 2007".
+3.- El gasto que demanda el pago de este Premio Nacional se imputará al Subtítulo 24 "Transferencias Corrientes", Ítem 01 "Al Sector Privado", Asignación 185 "Premios Nacionales y Premio Luis Cruz Martínez" del Presupuesto de la Subsecretaría de Educación del Ministerio de Educación: 09.01.01.24.01.185.
+4.- El señor Luis Guillermo Núñez Henríquez tiene derecho a percibir la Pensión Vitalicia a que se refiere el artículo 17 Nº 3 de la ley Nº 19.169, de 1992.
