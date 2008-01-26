@@ -1,0 +1,1 @@
+Modifícase el numeral 3º inciso 1º de la resolución exenta Nº 3.550, de 2007, de esta Subsecretaría de Pesca que creó el Comité Científico para las Pesquerías Demersales de la Zona Sur Austral, en el sentido de incorporar al Centro de Estudios Pesqueros (CEPES) S.A. y a la Universidad Austral de Chile como miembros del señalado Comité.
