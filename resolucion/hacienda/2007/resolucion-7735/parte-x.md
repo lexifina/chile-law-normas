@@ -1,0 +1,1 @@
+Establece exigencia de declarar en el Documento Único de Salida legalización (segundo mensaje), si la mercancía amparada por el respectivo documento de destinación aduanera se acogerá o no en el país de destino a una preferencia arancelaria contemplada en un acuerdo comercial suscrito por nuestro país.
