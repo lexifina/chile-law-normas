@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Rancagua Activa", que podrá usar también el nombre de "O.N.G. Rancagua Activa", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 8.163, con fecha 13 de agosto de 2007, ante el Notario Público de Santiago, don Mario Bastías Segura, reemplazante del titular don Gonzalo de la Cuadra Fabres.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
