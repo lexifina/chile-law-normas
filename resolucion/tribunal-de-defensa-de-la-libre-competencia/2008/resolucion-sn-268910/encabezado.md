@@ -1,0 +1,2 @@
+CONSULTA DE EMPRESA PORTUARIA VALPARAÍSO, RELATIVA A MODIFICACIÓN DE RESTRICCIONES A INTEGRACIÓN HORIZONTAL INTRAPORTUARIA E INTERPORTUARIA
+En los autos Rol NC N° 239-08, caratulados "Consulta de Empresa Portuaria Valparaíso, relativa a la modificación de restricciones a la integración horizontal intraportuaria e interportuaria", el Tribunal de Defensa de la Libre Competencia, con fecha quince de enero de dos mil ocho, ha ordenado publicar, en extracto, la siguiente resolución, de igual fecha:
