@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Donante de Sangre Altruista", la que podrá usar también el nombre de "O.N.G. Donante de Sangre Altruista", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de noviembre de 2006, 4 de junio y 30 de octubre de 2007, todas otorgadas en la Notaría Pública de Santiago, de don Osvaldo Pereira González.
