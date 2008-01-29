@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la cartera de Secretaría General de Gobierno, a don Francisco Vidal Salinas (6.551.646-2), quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
