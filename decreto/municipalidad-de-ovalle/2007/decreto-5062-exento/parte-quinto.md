@@ -1,0 +1,1 @@
+ARTÍCULO QUINTO: Sólo se podrán estacionar las taxis colectivos rurales que actualmente cuentan con estacionamiento autorizado en la vía pública con un máximo de 03 vehículos por cada línea o agrupación.
