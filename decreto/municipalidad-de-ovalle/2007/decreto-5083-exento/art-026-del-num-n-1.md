@@ -1,0 +1,2 @@
+Artículo 26º: En general, la venta de todo producto alimenticio se hará dentro de las normas de higiene y acorde a los Reglamentos y normas sanitarias en vigencia y aquellas que se dicten con posterioridad por la autoridad correspondiente.
+Quienes comercialicen productos alimenticios deberán acreditar la procedencia u origen de los mismos, mediante facturas o guías de despachos al momento de ser exigidas por las inspecciones de los organismos respectivos.

@@ -1,0 +1,1 @@
+Artículo 9º: Ningún alimento podrá mantener contacto directo con el suelo, por lo cual será obligatorio almacenarlos y exponerlos en mesones o vitrinas especiales según las características de cada producto.

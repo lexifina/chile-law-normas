@@ -1,0 +1,1 @@
+Artículo 44º: Durante las horas de cierre del Mercado Municipal no podrá quedar estacionado ningún vehículo en el recinto, excepto aquellos que sean de propiedad del personal de seguridad de turno o de la Municipalidad o los autorizados por la Administración, siempre que estén debidamente identificados.

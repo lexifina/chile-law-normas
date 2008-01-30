@@ -1,0 +1,1 @@
+Artículo 33º: Toda persona que ejerza una actividad comercial en el interior del Mercado Municipal, deberá pagar, como exigencia fundamental, sus respectivos derechos municipales en porcentajes de Unidad Tributaria Mensual (UTM), según los siguientes criterios:

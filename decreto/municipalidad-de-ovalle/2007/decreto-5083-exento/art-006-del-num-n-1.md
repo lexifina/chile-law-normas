@@ -1,0 +1,1 @@
+Artículo 6º: La mantención y reparación de las instalaciones, pisos, cortinas metálicas, vidrios, lavamanos u otros y en general del equipamiento, de cada local, serán de exclusiva responsabilidad de los locatarios.
