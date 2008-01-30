@@ -1,0 +1,1 @@
+ARTÍCULO NOVENO: Para efectuar las labores asociadas a la carga y/o descarga se deben respetar las normas que limitan la emisión de ruidos, según lo establecido en el Decreto Nº 146/97 de la CONAMA, y/o normas posteriores que las modifiquen.

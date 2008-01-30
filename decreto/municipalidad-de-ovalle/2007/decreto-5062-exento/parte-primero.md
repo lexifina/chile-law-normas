@@ -1,0 +1,3 @@
+ARTÍCULO PRIMERO: Prohíbase la circulación y estacionamiento de Camiones articulados o simples con carro que se encuentren en servicio, en las calles o avenidas que se indican a continuación:
+Socos, Libertad, Vicuña Mackenna, Independencia y Tanque entre Ariztía Poniente y Miguel Aguirre, además de Miguel Aguirre, Arauco y Coquimbo entre Socos y Tanque, y aquellas que se determinen mediante Decreto Alcaldicio previa resolución fundada del Director de Tránsito.
+Además, prohíbase el estacionamiento para todo tipo de vehículos en calle Vicuña Mackenna, en el tramo comprendido entre Carmen y Victoria.
