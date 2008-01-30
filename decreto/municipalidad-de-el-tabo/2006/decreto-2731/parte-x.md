@@ -1,0 +1,1 @@
+1. Apruébase la modificación al Plan Regulador de la comuna de El Tabo de acuerdo a plano que modifica un sector del fundo La Laguna, concerniente a traslado de equipamiento deportivo y trazado vial que conecta a dicho predio con la calle Maipú.
