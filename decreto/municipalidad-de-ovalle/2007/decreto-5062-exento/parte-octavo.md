@@ -1,0 +1,1 @@
+ARTÍCULO OCTAVO: Respetar lo dispuesto en los Decretos Nº 158 de fecha 29 de enero de 1980 y Nº 200 de fecha 14 de julio de 1993, ambos del Ministerio de Obras Públicas, que establecen pesos máximos por eje, y/o normas posteriores que las modifiquen.
