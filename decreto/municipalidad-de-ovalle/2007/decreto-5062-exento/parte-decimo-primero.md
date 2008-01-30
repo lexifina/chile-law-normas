@@ -1,0 +1,1 @@
+ARTÍCULO DÉCIMO PRIMERO: Las empresas o personas que con motivo de una carga y/o descarga de especies, dañaren bienes nacionales de uso público, tales como: pavimentos, mobiliario urbano, jardines, señalizaciones, etc., deberán dar cuenta al Municipio inmediatamente del hecho ocurrido, para efectuar la reparación de los daños ocasionados.
