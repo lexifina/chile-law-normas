@@ -1,0 +1,1 @@
+Artículo 16º: Cualquier persona podrá permanecer en el recinto entre la hora de apertura y cierre, sin embargo, el personal municipal podrá solicitar el desalojo de personas que causen desorden y/o alteración al orden público, sin perjuicio de la seguridad interna que se adopte. Este sistema será supervisado por la Administración del Mercado Municipal.

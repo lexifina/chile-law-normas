@@ -1,0 +1,1 @@
+Artículo 38º: La Municipalidad podrá clausurar el local por no pago de tres meses de los derechos municipales. Si el arrendatario no regularizare esta situación dentro del plazo de 15 días hábiles desde que se clausuró el local, la Municipalidad podrá poner término al permiso municipal o concesión.
