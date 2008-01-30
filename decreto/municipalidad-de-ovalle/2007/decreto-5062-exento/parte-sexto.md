@@ -1,0 +1,1 @@
+ARTÍCULO SEXTO: Autorízase como parada de buses no urbanos, sólo para tomar y/o dejar pasajeros y su equipaje, la ampliación de la calzada de la Avenida Manuel Peñafiel, ubicada al Norte del primer cruce posterior al de Avenida La Feria.

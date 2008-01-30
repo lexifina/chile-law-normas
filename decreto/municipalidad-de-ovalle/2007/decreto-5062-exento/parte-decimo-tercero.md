@@ -1,0 +1,1 @@
+ARTÍCULO DÉCIMO TERCERO: Las infracciones a las disposiciones de la presente Ordenanza, serán denunciadas al Juzgado de Policía Local y sancionadas con multas de hasta 2 unidades tributarias mensuales, excepto en aquellas contravenciones cuyas multas estén establecidas en la Ley de Tránsito.
