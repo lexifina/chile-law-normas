@@ -1,0 +1,1 @@
+Artículo 5º: Cada locatario tendrá derecho a máximo dos espacios para desarrollar su actividad o giro comercial, esto previa evaluación técnica y comercial y V°B° por parte del Departamento de Fomento Productivo.

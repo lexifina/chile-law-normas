@@ -1,0 +1,1 @@
+Artículo 46º: Todo local dispondrá de una superficie que será otorgada por la Administración Municipal, en la cual podrá instalar los avisos publicitarios adosados que considere necesarios. La utilización y derechos municipales para tal efecto se regirán según el Reglamento Interno del uso del espacio.
