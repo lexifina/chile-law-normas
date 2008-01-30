@@ -1,0 +1,1 @@
+Artículo 25º: Será un deber del administrador municipal apoyar y colaborar con la ejecución de proyectos que vayan en directo beneficio del mercado y que sean ejecutados por otras unidades municipales

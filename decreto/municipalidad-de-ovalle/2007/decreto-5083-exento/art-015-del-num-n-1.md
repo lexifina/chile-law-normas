@@ -1,0 +1,1 @@
+Artículo 15º: El personal de seguridad del recinto exigirá el retiro de aquellos locatarios y dependientes que permanezcan en el Mercado sobre el tiempo señalado en el artículo anterior, y procederán a dejar constancia en el libro diario respectivo.

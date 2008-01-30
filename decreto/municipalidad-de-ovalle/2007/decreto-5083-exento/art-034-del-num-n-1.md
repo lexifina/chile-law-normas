@@ -1,0 +1,1 @@
+Artículo 34º: El pago de los derechos municipales deberá ser efectuado mensualmente y tendrá como vencimiento el día 5 de cada mes. El Municipio, entregará un comprobante por el pago establecido precedentemente, donde deberá especificarse nombre, cédula nacional de identidad, monto de lo pagado, fecha, rubro y Nº de local.

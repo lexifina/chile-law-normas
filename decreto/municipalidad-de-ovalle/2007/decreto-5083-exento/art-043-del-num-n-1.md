@@ -1,0 +1,3 @@
+Artículo 43º: El patio principal será utilizado para la carga y descarga de mercaderías de los locales que funcionan en el Mercado. Dicha actividad se deberá realizar de Lunes a Domingo entre las 06:30 a 07:45 hrs.
+Cada vehículo no podrá sobrepasar el tiempo establecido para la carga y descarga, utilizando vehículos con un máximo de 3.000 kgs. En todo caso, cualquier requerimiento especial deberá ser tratado con la Administración del Mercado Municipal.
+Queda estrictamente prohibido realizar faenas de carga y descarga, para los locales del Mercado Municipal, en la vía pública frente al recinto.

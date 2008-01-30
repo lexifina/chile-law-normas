@@ -1,0 +1,1 @@
+Artículo 2º: Los locales que se encuentran en el Mercado regulado por la presente Ordenanza serán asignados por medio de un Permiso Municipal, entregado por la Municipalidad de Ovalle, de acuerdo a su giro comercial, previo contrato arriendo o bien, por medio de una Concesión que deberá constar por escrito.
