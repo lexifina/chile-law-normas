@@ -1,5 +1,4 @@
-FIJA NORMA TECNICA PARA EL SERVICIO PUBLICO TELEFONICO
-LOCAL INALAMBRICO EN LA BANDA DE FRECUENCIAS 3.400 - 3.600 MHz
+FIJA NORMA TECNICA PARA EL SERVICIO PUBLICO TELEFONICO LOCAL INALAMBRICO EN LA BANDA DE FRECUENCIAS 3.400 - 3.600 MHz
 Santiago, 22 de octubre de 1999.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 1.498 exenta.- Vistos:
 a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones.
