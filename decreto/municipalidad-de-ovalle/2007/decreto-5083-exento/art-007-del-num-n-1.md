@@ -1,0 +1,1 @@
+Artículo 7º: Las instalaciones, transformaciones y reparaciones de los locales, efectuadas por los locatarios, deberán ser solicitadas a la Administración Municipal y previa autorización de la Dirección de Obras Municipales, pasando a dominio municipal desde el momento que se construyan.

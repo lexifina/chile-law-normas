@@ -1,0 +1,1 @@
+Artículo 22º: El cobro de los derechos municipales a los locatarios y comerciantes ocasionales, será realizado por el Recaudador municipal asignado para tal efecto por la Dirección de Finanzas Municipales.

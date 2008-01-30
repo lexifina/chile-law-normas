@@ -1,0 +1,1 @@
+Artículo 23º: Serán colaboradores directos de la Administración los Inspectores Municipales que sean asignados a cumplir funciones de ordenamiento y fiscalización en el Mercado, quienes deberán actuar conforme a las disposiciones que considera la presente Ordenanza y las obligaciones que provengan de Rentas y Patentes Municipales.
