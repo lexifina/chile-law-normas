@@ -1,0 +1,1 @@
+Artículo 13º: Sin perjuicio de lo señalado en el artículo anterior, la Municipalidad de Ovalle podrá prolongar o acortar dichos horarios, si las circunstancias así lo ameritan, como asimismo, en fechas que lo justifiquen.

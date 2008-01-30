@@ -1,0 +1,1 @@
+Artículo 5: Quedará facultada la Administración Municipal para realizar convenios, repactaciones y consideraciones especiales a aquellos locatarios que producto del proyecto de Puesta En Valor del mercado Municipal debieron trasladarse a locales con diferentes valores de arriendo.

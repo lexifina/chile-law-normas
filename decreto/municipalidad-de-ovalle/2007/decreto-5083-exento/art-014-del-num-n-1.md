@@ -1,0 +1,1 @@
+Artículo 14º: Sólo en caso de aseo o acondicionamiento de los locales, los locatarios y sus dependientes podrán permanecer en el recinto hasta media hora después del cierre del Mercado Municipal al público.
