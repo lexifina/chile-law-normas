@@ -1,0 +1,3 @@
+Por decreto exento Nº 2.429 de fecha 10 de diciembre de 2007, se reconoce oficialmente al Instituto Profesional Chileno Norteamericano, inscrito en el Registro de Institutos Profesionales bajo el Nº 117 de fecha 22 de diciembre de 2006.
+El Instituto Profesional Chileno Norteamericano podrá iniciar sus actividades académicas, impartiendo las carreras profesionales y títulos profesionales que se indican en la ciudad de Santiago:
+Carrera : Traducción Inglés-Español (jornada diurna) Título Profesional: Traductor Inglés-Español Salida Intermedia: Técnico de Nivel Superior de Asistente Traductor de Alta Gerencia.
