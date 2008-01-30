@@ -1,0 +1,1 @@
+Artículo 20º: La jefatura y vigilancia del Mercado Municipal estará a cargo de un funcionario Municipal, denominado ADMINISTRADOR, el que será designado y dependerá directamente de la Administración Municipal.

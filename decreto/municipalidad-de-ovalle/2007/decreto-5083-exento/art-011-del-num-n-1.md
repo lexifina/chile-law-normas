@@ -1,0 +1,2 @@
+Artículo 11º: Todo precio deberá anunciarse en un lugar visible (pizarras carteles, etc.) en la forma y tamaño que autorice o fije la Administración Municipal mediante el reglamento interno el cual será parte integrante de esta presente ordenanza y que los locatarios conocerán y aceptarán al momento de firmar su contrato de arriendo o concesión.
+En el evento que exista una Ley de carácter específico que regule dicha materia, prevalecerá por sobre esta disposición.
