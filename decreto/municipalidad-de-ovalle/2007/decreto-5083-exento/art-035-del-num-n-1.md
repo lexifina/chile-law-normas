@@ -1,0 +1,1 @@
+Artículo 35º: Además de los derechos mensuales, los locatarios deberán pagar en forma semestral las patentes municipales respectivas, de acuerdo a lo establecido en el DL 3063 Ley de Rentas Municipales.

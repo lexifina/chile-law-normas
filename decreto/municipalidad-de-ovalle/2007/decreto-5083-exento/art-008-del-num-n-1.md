@@ -1,0 +1,1 @@
+Artículo 8º: Todos los locales del Mercado Municipal deberán cumplir para su funcionamiento con las disposiciones sanitarias vigentes y del SII las que posteriormente se dictaren, además de todas las obligaciones dispuestas en las leyes de la República, ordenanzas, decretos y reglamentos municipales que involucren este bien inmueble.
