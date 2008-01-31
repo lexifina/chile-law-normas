@@ -1,0 +1,3 @@
+Artículo único: Desígnanse como integrantes del Consejo del Fondo Nacional de la Discapacidad por el período legal de cuatro años, a las personas que se indican:
+- Don Adelmo Bórquez Macías, Cédula Nacional de Identidad Nº 6.279.003-2, en representación de la Organización Comunitaria Funcional Unión de Padres y Amigos de Personas con Discapacidad Mental de Temuco (UNPADE-TEMUCO), en representación de Organizaciones de Personas con Discapacidad que no persiguen fines de lucro.
+- Don Mauricio Gómez Chamorro, Cédula Nacional de Identidad Nº 7.902.905-K, en representación de la Fundación Rodrigo Zaldívar Larraín también denominada "Fundación Rostros Nuevos", en representación de Instituciones Privadas de Beneficencia constituidas para atender a Personas con Discapacidad.
