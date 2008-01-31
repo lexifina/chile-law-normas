@@ -1,0 +1,1 @@
+Artículo 1º.- El presente Plano Seccional fija con exactitud los trazados y anchos definitivos de las vías declaradas de utilidad pública por el artículo 17 Zona S-13 del Plan Regulador Comunal de Viña del Mar vigente.
