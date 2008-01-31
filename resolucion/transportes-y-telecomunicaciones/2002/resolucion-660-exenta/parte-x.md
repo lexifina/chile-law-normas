@@ -1,2 +1,0 @@
-1º.- Delégase en el Jefe de la División Planificación Estratégica, Control de Gestión y Política Tecnológica, la facultad de suscribir bajo la fórmula "Por Orden del Subsecretario de Telecomunicaciones", las resoluciones que autorizan financiamiento y asistencia a cursos de capacitación a los funcionarios y al personal contratado a honorarios con derecho a capacitación financiados a través del fondo "Gastos Compartidos", asignados en el presupuesto de capacitación de cada año.
-2º.- Derógase la resolución exenta Nº 1.027, de 28 de junio de 2000.
