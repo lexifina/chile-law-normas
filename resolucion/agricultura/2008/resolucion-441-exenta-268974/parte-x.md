@@ -1,0 +1,4 @@
+1. Apruébese el sistema de control, inspección y certificación de carnes de pollo y pavo de los Estados Unidos de América, para exportar sus productos a Chile.
+2. Incorpórense en la Nómina de Establecimientos Habilitados para exportar sus productos a Chile del sitio Web Institucional, los mataderos, frigoríficos y establecimientos procesadores de carnes de pollo y pavo, comunicados oficialmente al SAG por el Servicio de Inspección y Seguridad Alimentaria (FSIS).
+3. Dispóngase una auditoría periódica del sistema de inspección, control y certificación de establecimientos productores de carnes de pollo y pavo de Estados Unidos de América, y en aquellas situaciones que la condición sanitaria lo amerite.
+4. Ríjase la internación de los productos para los cuales ha sido aprobado el Sistema, por las exigencias sanitarias específicas del SAG y las regulaciones estipuladas por las autoridades competentes nacionales.
