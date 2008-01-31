@@ -1,0 +1,3 @@
+1. Apruébase la guía que contiene recomendaciones para la selección, uso, limpieza, mantención y almacenamiento de equipos de protección respiratoria, denominada "Guía para la Selección y Control de Protección Respiratoria" y sus anexos.
+2. La guía y sus anexos se expresan en documentos adjuntos a la presente resolución, que se entenderán formar parte de ésta, y cuyos originales, se mantendrán en poder de la Oficina de Partes de este Instituto. Adicionalmente estos documentos estarán a disposición de los usuarios en la página web del Instituto de Salud Pública de Chile (www.ispch.cl).
+Todas las copias de los documentos en referencia deberán guardar estricta concordancia con el texto original correspondiente.
