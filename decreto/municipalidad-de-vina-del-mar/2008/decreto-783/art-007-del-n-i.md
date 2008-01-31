@@ -1,0 +1,1 @@
+Artículo 7º.- De conformidad con la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales la responsabilidad de aplicación de las normas de la presente ordenanza y a la Secretaria Ministerial de Vivienda y Urbanismo de la V Región, la supervigilancia en su cumplimiento y la interpretación técnica de las mismas.
