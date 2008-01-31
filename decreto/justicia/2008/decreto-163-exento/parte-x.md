@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Estrella de los Caminos", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de enero, 22 de junio y 9 de octubre de 2007, otorgadas ante el Notario Público de Iquique, don Carlos Ernesto Vila Molina.
