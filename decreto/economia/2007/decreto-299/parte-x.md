@@ -1,0 +1,1 @@
+Nómbrase hasta el 12 de mayo de 2012, a don Joaquín Gustavo Morales Godoy, abogado, cédula nacional de identidad Nº 9.017.606-4 en el cargo de Ministro Suplente Abogado del Tribunal de la Libre Competencia.
