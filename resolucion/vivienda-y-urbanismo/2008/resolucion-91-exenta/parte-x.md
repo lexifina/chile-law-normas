@@ -1,23 +1,19 @@
 1º Modifícase la resolución exenta Nº 460, de este Ministerio, de 2007, de la siguiente forma:
-a) Sustitúyase el cuadro inserto en el número 1º,
-por la siguiente tabla:
+a) Sustitúyase el cuadro inserto en el número 1º, por la siguiente tabla:
 Región Monto UF
-1 25.902,0
-2 9.231,0
-3 55.042,0
-4 139.133,0
-5 160.584,0
-6 149.116,5
-7 695.054,0
-8 506.386,0
-9 205.829,0
-10 317.703,0
-11 19.110,0
-12 8.302,0
-13 42.293,5
-Total país 2.333.686,0
-b) Sustitúyase el cuadro inserto en el número 2º,
-por la siguiente tabla:
+1 25.902,00
+2 9.231,00
+3 59.674,00
+4 139.133,00
+5 160.584,00
+6 149.116,50
+7 695.054,00
+8 506.386,00
+9 205.829,00
+10 317.703,00
+11 19.110,00
+12 8.302,00
+b) Sustitúyase el cuadro inserto en el número 2º, por la siguiente tabla:
 Región Monto UF
 1 0,0
 2 0,0
@@ -40,7 +36,8 @@ Título I Total Nº de
 Subsidio Asistencia Familias
 Técnica
 II 2.124 156 2.280 6
+III 4.320 312 4632 12
 V 9.222 706 9.928 28
 VI 2.034 156 2.190 6
 VIII 280 24 304 1
-Total 13.660 1.042 14.702 41
+Total 17.980 1.354 19.334 53
