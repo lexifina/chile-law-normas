@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de La Florida, señal distintiva XQJ-029 individualizada en la letra e) de los Vistos, cuyo titular era Radiodifusora Evengelista Limitada.
