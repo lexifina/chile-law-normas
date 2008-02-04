@@ -1,0 +1,1 @@
+Artículo segundo: Facúltase al Ministro de Relaciones Exteriores para aprobar, bajo la fórmula "Por orden de la Presidenta de la República", la adquisición del bien raíz singularizado en el artículo anterior.
