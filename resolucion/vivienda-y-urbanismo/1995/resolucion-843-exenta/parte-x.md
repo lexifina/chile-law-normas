@@ -41,8 +41,8 @@ calle O'Higgins; calle 21 de
 Mayo; calle San Martín y
 calle Guillermo Matta.
 TALTAL Polígono delimitado por
-calles Esmeralda, San VIVIENDA
-Martín, Riquelme y Juan Nº 1
+calles Esmeralda, San
+Martín, Riquelme y Juan
 Martínez.
 III DE ATACAMA COPIAPO Polígono delimitado por
 Avda. Circunvalación; calle
@@ -107,7 +107,7 @@ Libertad a 30 metros de
 calle El Mirador.
 ILLAPEL Polígono delimitado por el
 eje de calle Alvarez Pérez;
-eje de calle Rancagua; eje Nº 1
+eje de calle Rancagua; eje
 de calle Constitución; eje
 de calle Los Angeles; eje
 de calle Independencia; eje
@@ -125,9 +125,9 @@ de Avda. Vial Recabarren; eje
 de calle Ecuador hasta su
 intersección con eje de calle
 Alvarez Pérez.
-V DE VALPARAISO VALPARAISO Polígono delimitado por el RES 1181 EXENTA,
-deslinde norte propiedad VIVIENDA
-Estadio Italiano; eje de Nº 1
+V DE VALPARAISO VALPARAISO Polígono delimitado por el
+deslinde norte propiedad
+Estadio Italiano; eje de
 calle El Sauce; eje calle
 Alcalde Urízar; eje
 calle Barros Arana; eje
@@ -217,8 +217,8 @@ eje Avda. España; deslinde
 sur Escuela Industrial y
 eje Avda. Bellamar.
 VIÑA Polígono definido por los
-DEL MAR siguientes puntos: la VIVIENDA
-intersección del eje de Nº 1º
+DEL MAR siguientes puntos: la
+intersección del eje de
 Puente Mercado con el eje
 de Av. Marina; punto de
 inflexión del eje de Av.
@@ -328,7 +328,7 @@ Av. Marina.
 SAN ANTONIO
 Pedro Montt; Avda. José M.
 Balmaceda Fernández; calle
-Arévalo; línea paralela a D.O. 22.03.1999
+Arévalo; línea paralela a
 150 m. al nor-este del
 eje de calle Portales;
 prolongación calle Dgo.
@@ -382,9 +382,9 @@ SAN FELIPE Polígono delimitado por
 Avda. Chacabuco; Yungay;
 Libertador Bernardo
 O'Higgins y Maipú.
-QUILLOTA Polígono delimitado por RES 839 EXENTA,
-calle Chacabuco; Bulnes; VIVIENDA
-18 de Septiembre; Molinare; Nº 5
+QUILLOTA Polígono delimitado por
+calle Chacabuco; Bulnes;
+18 de Septiembre; Molinare;
 Serrano; Merced; Benavides;
 Fredes; Los Parrones;
 Merced; Simón Alamos;
@@ -404,8 +404,8 @@ calle A. Bello; Avda,
 Alcalde Gonzalo lizasoaín y
 calle Blanco.
 VI DEL LIBERTADOR RANCAGUA
-GENERAL BERNARDO Los Alpes; Ruta 5 Sur; calle VIVIENDA
-O'HIGGINS La Cruz; Avda. Libertador Nº1
+GENERAL BERNARDO Los Alpes; Ruta 5 Sur; calle
+O'HIGGINS La Cruz; Avda. Libertador
 Bernardo O'Higgins; Avda.
 Ramón Freire; Avda. Millán;
 Avda. La Marina; Límite Sur
@@ -454,8 +454,8 @@ Avda. Brasil; calle
 Esperanza y calle Yungay.
 VIII REGIÓN
 DEL BÍO BÍO CONCEPCIÓN Polígono delimitado por
-calles Irarrázabal; Maipú; VIVIENDA
-Arturo Prat; Pedro de Nº 1
+calles Irarrázabal; Maipú;
+Arturo Prat; Pedro de
 Valdivia; Planta La
 Mochita; Costanera Norte
 Río Bío Bío; Ladera Norte
@@ -485,8 +485,8 @@ Squella (Plaza Ignacio
 Carrera Pinto); Serrano;
 Villagrán; Matta; A. Prat y
 P. Aguirre Cerda.
-por calle Baldomero Lillo y VIVIENDA
-su prolongación hacia el sur Nº 1
+por calle Baldomero Lillo y
+su prolongación hacia el sur
 oriente; línea paralela
 trazada a 150 m. al oriente
 de calle Carlos Cousiño; cota
@@ -513,7 +513,7 @@ Almirante Latorre; calle
 Villagrán y calle Lientur.
 A-B Eje de calle Ercilla.
 B-C Eje de calle Almirante Latorre.
-C-D Eje de calle Villagrán. D.O. 04.10.2007
+C-D Eje de calle Villagrán.
 D-E Eje de calle Lientur.
 E-F Eje de calle Ercilla.
 F-G Eje calzada sur de Avda.
@@ -537,10 +537,10 @@ R-S Eje de calle Los Claveles.
 S-T Eje de calle Amador Fuentealba.
 T-A Eje de calle Galvarino.
 VIII DEL
-BIO BIO CHILLAN Línea trazada a 70 m. al RES 515 EXENTA,
-norte del eje de la Avda. VIVIENDA
-Ecuador, entre los puntos A N° 1
-y B; línea trazada a 70 m. D.O. 22.02.2002
+BIO BIO CHILLAN Línea trazada a 70 m. al
+norte del eje de la Avda.
+Ecuador, entre los puntos A
+y B; línea trazada a 70 m.
 al oriente del eje de Avda.
 O'Higgins, entre los puntos
 B y C; línea trazada a 70 m.
@@ -568,8 +568,8 @@ hacia el norte entre los
 puntos J y A.
 VIII DEL
 BÍO BÍO TOMÉ Polígono delimitado por eje
-de calles A. Luco; Manuel VIVIENDA
-Montt; Aníbal Pinto; N° 1
+de calles A. Luco; Manuel
+Montt; Aníbal Pinto;
 Sargento Aldea; O'Higgins;
 Blanco Encalada; Mariano
 Egaña; Ignacio Palma; Las
@@ -593,8 +593,8 @@ escalera Carlos Mahns y
 prolongación pasaje Reyes
 hasta A. Luco.
 IX DE LA TEMUCO
-ARAUCANÍA Polígono delimitado por el VIVIENDA
-eje de calle Balmaceda; eje Nº 1
+ARAUCANÍA Polígono delimitado por el
+eje de calle Balmaceda; eje
 de calle Caupolicán; eje de
 calle Valparaíso; eje de Avda.
 Costanera Proyectada; Estero
@@ -609,8 +609,8 @@ Caupolicán; eje de calle
 Rodríguez y eje de Avda.
 Prieto.
 PADRE Polígono delimitado por
-LAS CASAS deslinde poniente de VIVIENDA
-Población Bellavista; Nº 1
+LAS CASAS deslinde poniente de
+Población Bellavista;
 Ribera Sur Río Cautín;
 deslinde Sur Complejo
 Deportivo Municipal Las
@@ -738,8 +738,8 @@ y Ecuador; calle Vicente
 Pérez Rosales; calle
 Miraflores y Avda. Angelmó.
 VALDIVIA Sector 1 :Polígono
-delimitado por Arauco; VIVIENDA
-Errázuriz; Beneficencia; Nº 4
+delimitado por Arauco;
+Errázuriz; Beneficencia;
 Aníbal Pinto; Baquedano;
 Orostegui; Coronel Bueras;
 Pedro Montt; Avda. 22 de
@@ -781,10 +781,10 @@ prolongación Estero
 Angachilea; Gabriela
 Mistral; Avda. René
 Schneider.
-OSORNO Sector 1: Polígono RES 839 EXENTA,
-delimitado por calle VIVIENDA
-Manuel Bulnes; borde Nº 7
-del Río Damas; calle D.O. 01.04.1997
+OSORNO Sector 1: Polígono
+delimitado por calle
+Manuel Bulnes; borde
+del Río Damas; calle
 Blanco Encalada;
 calle 5 de Abril; calle
 Pedro de Valdivia; Avda.
@@ -853,7 +853,7 @@ URBANA DE LA
 CIUDAD DE
 SANTIAGO Area delimitada por el
 costado oeste del Cerro
-San Urbana de la Cristóbal Nº 1
+San Urbana de la Cristóbal
 hasta calle Schlack;
 Avda. Perú; calle
 Dominica; calle Pío Nono;
@@ -873,8 +873,8 @@ calle Pedro Donoso; calle
 Colombia; calle Héroes
 de la Concepción.
 LA PINTANA Sector delimitado por
-el eje de calle Lo Martínez, VIVIENDA
-eje Avda. Santa Rosa; eje Nº 1
+el eje de calle Lo Martínez,
+eje Avda. Santa Rosa; eje
 calle Lo Blanco; eje calle
 Porto Alegre; fondos de
 sitios acera sur de calle
@@ -916,9 +916,9 @@ Avda. Manuel Rodríguez;
 calle San Martín; calle
 Maipú y Avda. Libertador
 Bernardo O'Higgins.
-COLINA Polígono delimitado por RES 2717 EXENTA,
-Domingo Silva, Pedro VIVIENDA
-Aguirre Cerda, Fondos de Nº 1
+COLINA Polígono delimitado por
+Domingo Silva, Pedro
+Aguirre Cerda, Fondos de
 sitio al Sur de Avda. San
 Alberto, Carretera General
 San Martín, Avda. San
@@ -935,8 +935,8 @@ Budi, Carretera General San
 Martín, Límite Centro de
 Readaptación Social.
 SAN BERNARDO Polígono delimitado por
-calle San José; Límite VIVIENDA
-oriente del Seccional Nº 1
+calle San José; Límite
+oriente del Seccional
 Maestranza San Bernardo;
 calle Almirante Riveros;
 Avda. Portales Oriente;
@@ -945,8 +945,8 @@ Zambrano; calle Enrique
 Madrid Osorio; Avda. Las
 Américas.
 ÑUÑOA Sector A: Polígono de-
-limitado por eje de calle VIVIENDA
-Caupolicán; eje Avda. Nº 1
+limitado por eje de calle
+Caupolicán; eje Avda.
 Salvador, eje calle Dublé
 Almeyda; eje calle Matta
 Oriente; fondos de sitios
@@ -974,16 +974,16 @@ Rosita Renard; eje de calle
 Pucará; eje de calle
 Coventry.
 Area adyacente Polígono delimitado
-a la determinada por calle Alberto VIVIENDA
-para la ciudad Figueroa; Avda. Perú; Nº 1º
+a la determinada por calle Alberto
+para la ciudad Figueroa; Avda. Perú;
 de Santiago y calle Rapa Nui;
 que se incorpora línea trazada
 a ella. a 1,50 m. del eje del
 Canal La Pólvora
 hacia el Oeste.
 Metropolitana Conchalí Zona A: Polígono delimitado
-por eje de las calles VIVIENDA
-14 de la Fama; Fermín Nº 1
+por eje de las calles
+14 de la Fama; Fermín
 Vivaceta; Dorsal;
 Independencia; La Palma;
 Pedro Fontova; Vascongado,
@@ -1115,8 +1115,8 @@ y su prolongación al norte
 de Goycolea, hasta eje
 Avda. Ossa.
 METROPOLITANA LO PRADO Polígono delimitado:
-Al norte por Eje Tramo Calle VIVIENDA
-Las Cañas; Eje Tramo Calle San Nº 1º
+Al norte por Eje Tramo Calle
+Las Cañas; Eje Tramo Calle San
 Germán; Eje Tramo Avda. San
 Pablo; Deslinde Oriente Lote
 Aguas Andinas; Deslinde Norte
