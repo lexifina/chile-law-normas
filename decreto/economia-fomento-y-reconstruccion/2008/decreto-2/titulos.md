@@ -1,0 +1,1 @@
+Artículo único: Apruébase el siguiente reglamento del artículo 146º ter de la Ley, sobre los requisitos y condiciones que han de cumplir las personas naturales o jurídicas para integrar el registro público que deberá mantener la Superintendencia de conformidad a lo dispuesto en dicho artículo, junto con las causales de exclusión del mismo:
