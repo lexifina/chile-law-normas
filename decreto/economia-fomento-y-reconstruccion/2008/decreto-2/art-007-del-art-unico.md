@@ -1,0 +1,1 @@
+Artículo 7º.- Cualquier irregularidad en la veracidad o autenticidad de los antecedentes, datos y certificados presentados, será causal suficiente para rechazar la solicitud o posterior inscripción en el registro, sin perjuicio de las demás acciones y sanciones que correspondan de conformidad a la normativa vigente.
