@@ -1,0 +1,1 @@
+Artículo 10º.- La Superintendencia podrá, en cualquier momento, dejar sin efecto la inscripción en el registro, mediante resolución fundada, en caso de verificarse alguna de las causales descritas en el artículo anterior. En tal caso se procederá a cancelar la inscripción en el registro público.
