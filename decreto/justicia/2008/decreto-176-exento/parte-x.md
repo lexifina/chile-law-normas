@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Pensamiento y Acción Crítica Valparaíso", que podrá usar también el nombre de "O.N.G. C.E.P.A.C. Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2148-2007, con fecha 20 de junio de 2007, ante el Notario Público de Valparaíso don Ricardo Maure Gallardo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
