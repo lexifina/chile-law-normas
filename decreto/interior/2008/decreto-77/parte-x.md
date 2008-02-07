@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Interior, a don Edmundo Pérez Yoma (3.831.105-0), quien, por razones impostergables de buen servicio, debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
