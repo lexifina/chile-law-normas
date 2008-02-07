@@ -1,0 +1,1 @@
+Artículo único.- Delégase en los Intendentes de todas las regiones del país, en su calidad de órganos ejecutivos de los respectivos Gobiernos Regionales, la facultad de visar las resoluciones que aprueben los contratos a honorarios de personas naturales, a que se refiere el inciso tercero del artículo 19 de la ley Nº 20.232, que celebre el correspondiente Gobierno Regional.
