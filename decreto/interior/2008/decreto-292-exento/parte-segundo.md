@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 335, de 5 de marzo de 2002, de Interior, que autorizó al vehículo placa patente UV-6437-2, propiedad del Servicio Electoral para circular en días sábado en la tarde, domingo, y festivos, el que fuera dado de baja por resolución exenta Nº 1.320 de 2007, del mencionado servicio.
