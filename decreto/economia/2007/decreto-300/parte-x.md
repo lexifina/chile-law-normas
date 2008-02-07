@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria a contar del 19 de octubre de 2007, presentada por don Francisco José Villalón Laidlaw (RUT Nº 10.033.397-K), al cargo de Secretario Regional Ministerial de Economía de la IV Región, grado 5° EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Villalón Laidlaw no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
