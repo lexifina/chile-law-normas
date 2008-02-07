@@ -37,8 +37,8 @@ Año : 2008
 Color : Azul
 Nº Chasis : KMHJM81VP8U762993
 Nº Motor : D4EA7368489
-I.R.N.V.M. : BDRD.56-K
-Placa Fiscal : BDRD.56-K
+I.R.N.V.M. : BDRD.58-K
+Placa Fiscal : BDRD.58-K
 Gobernación Provincial de El Loa
 Vehículo : Camioneta
 Marca : Chevrolet
