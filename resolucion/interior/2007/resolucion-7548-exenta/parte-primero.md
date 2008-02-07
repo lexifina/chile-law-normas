@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase el error de escrituración numérico en que se ha incurrido en el artículo primero del decreto exento Nº 2.226, de 2007, del Ministerio del Interior, en términos que, en lo referido a la Gobernación Provincial de Valparaíso, donde dice "56. -K" debe decir "58. -K".
