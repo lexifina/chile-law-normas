@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre Cooperación Financiera 2007 "Programa Energías Renovables y Eficiencia Energética", suscrito en Santiago el 20 de noviembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
