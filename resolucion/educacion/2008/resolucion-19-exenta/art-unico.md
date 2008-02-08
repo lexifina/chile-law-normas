@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en grado de Comendador, al profesor y servidor público, don Ramón Iván Núñez Prieto, por su destacada trayectoria en el campo de la educación y del servicio público.
