@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Rincón de la Familia", que podrá usar también el nombre de "Rincón de la Familia", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de marzo y 22 de octubre de 2007, ambas otorgadas en la Notaría Pública de Puerto Montt, de doña Carmen Raquel Ojeda Cáceres.
