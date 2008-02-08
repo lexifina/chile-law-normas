@@ -1,0 +1,12 @@
+ORDENANZA ENMIENDA Nº 8
+Artículo Nº 1: Límite Área Enmienda Nº 8
+El área de aplicación de la presente Enmienda Nº 8 al Plan Regulador Comunal de Villa Alemana, corresponde a las zonas V1, V2, V3, y E2 definidas en el Plan Regulador Comunal, PRC-VA-01 en lo relativo al Coeficiente de ocupación de suelo y al Coeficiente máximo de constructibilidad y para la disminución del antejardín de calles Ibáñez y Porvenir Sur, al área comprendida y delimitada por las poligonales cerradas 1 y 2 respectivamente, determinadas de acuerdo a la siguiente descripción:
+Polígono 1: Comprende el área cerrada determinada por los puntos A, B, C, D, E, A. cuya descripción es la siguiente:
+VER DIARIO OFICIAL DE 08.01.2008, PÁGINA 11.
+Polígono 2: Comprende el área cerrada determinada por los puntos A, B, C, D, A. cuya descripción es la siguiente:
+VER DIARIO OFICIAL DE 08.01.2008, PÁGINA 11.
+Ambos polígonos se encuentran graficados en el Plano PE-8, elaborado por la Asesoría Urbana. Artículo Nº 2: Incorpórese a las Condiciones de Edificación y Urbanización establecidas en el artículo Nº 18 para las Zonas V1, V2, V3 y E2 de la Ordenanza Local del Plan Regulador Comunal lo siguiente:
+2.1.- Para los usos de vivienda de las zonas V1, V2, V3 y E2, en el caso de ampliaciones que se construyan, para viviendas que cuenten con permiso y recepción definitiva municipal a la fecha de la entrada en vigencia de la presente Enmienda y que sean calificadas como viviendas sociales por la Dirección de Obras Municipales, y de viviendas pertenecientes a Loteos DFL2 con construcción simultánea que cuenten con permiso y recepción definitiva, se incrementarán, en un 30%, el coeficiente máximo de ocupación predial y el coeficiente máximo de constructibilidad.
+2.2.- Disminúyese en un 100% el antejardín mínimo establecido para las propiedades con frente a calle Ibáñez, Concepción y Reynicke y con frente a calle Porvenir Sur entre calles San Enrique y Huanhualí en el área comprendida en los polígonos 1 y 2 graficados en el plano PE-8. Para estos casos la condición de antejardín tendrá carácter de optativo.
+2.3.- Se ratifica en todos sus términos y en lo pertinente, todas las demás condiciones de edificación y urbanización establecidas para cada zona, según corresponda.
+Luis Parot Donoso, Alcalde Subrogante.- Paulo Pérez Villablanca, Secretario Municipal (S).- Patricia Sánchez Rojas, Arquitecto, Asesor Urbanista.- Jorge Jorquera Ortiz, Arquitecto, Director de Obras.
