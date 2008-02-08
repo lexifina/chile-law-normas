@@ -1,0 +1,5 @@
+1º.- Nómbrase, a contar del 8 de octubre de 2007, a don Livio Belair Santi (RUT Nº 7.040.098-7), profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación, Región de Arica y Parinacota y la provincia del Tamarugal en la Región de Tarapacá.
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Déjase constancia que durante el presente nombramiento el señor Belair Santi, conservará la propiedad de su cargo de Vicerrector de Sede Esmeralda- Iquique, Escala Directiva Superior, Grado 4º ERUT de la Universidad de Tarapacá.
+4º.- La persona antes mencionada tendrá derecho a percibir mensualmente la asignación profesional, como asimismo la asignación de responsabilidad superior, ambas a contar del 8 de octubre de 2007.
+5º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación (SERPLAC I Región).
