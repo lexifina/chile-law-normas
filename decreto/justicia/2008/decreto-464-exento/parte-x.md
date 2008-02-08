@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Adulto Mayor Red Nacional de Acción Común de Adultos Mayores", que podrá usar también el nombre de "RedNACAM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº13, con fecha 25 de julio de 2007, ante el Notario Público de Santiago, don Elías Jarufe Rojas.
