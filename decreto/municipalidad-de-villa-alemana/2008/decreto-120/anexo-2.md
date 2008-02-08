@@ -1,0 +1,6 @@
+CERTIFICADO Nº 1327/
+El Secretario Municipal (S) que suscribe certifica que, en la Sesión Ordinaria Nº 109 del Concejo Municipal de Villa Alemana, celebrada el 28 de noviembre de 2007, se adoptó por unanimidad el siguiente acuerdo:
+. Aprobar definitivamente la Enmienda Nº 8 al Plan Regulador Comunal, sobre condiciones de edificación de las zonas V1, V2, V3, en cuanto a incrementar en un 30% el coeficiente de ocupación de suelo y coeficiente de constructibilidad y disminuir en un 100% los antejardines establecidos para las construcciones con frente a vías estructurantes de parte de la zona E2 del Plan Regulador, correspondiente a las calles Ibáñez entre Caupolicán y Fresia, Reinicke entre Ibáñez y Concepción y a las construcciones con frente a la vía estructurante de parte de la zona V2, correspondiente a calle Porvenir Sur entre calle San Enrique y calle Huanhualí.
+. Asesoría Urbana deberá solicitar la dictación del Decreto Alcaldicio correspondiente.
+Se extiende el presente certificado para Asesoría Urbana, Dirección de Obras Municipales, Secretaría Comunal de Planificación, Departamento de Control y Alcaldía.
+Villa Alemana, 29 de noviembre de 2007.- Paulo Pérez Villablanca, Secretario Municipal (S).
