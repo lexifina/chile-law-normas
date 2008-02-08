@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- María Olivia Recart, Ministra de Hacienda (S).- Edmundo Pérez Yoma, Ministro del Interior.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a Ud., Manuel Brito Viñales, Jefe de Gabinete Subrogante Subsecretaría de Hacienda.
