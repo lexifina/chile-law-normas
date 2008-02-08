@@ -1,0 +1,3 @@
+1º Autorízase a la empresa CESMEC LTDA., RUT 81.185.000-4, con domicilio en Av. Marathon Nº 2595, comuna de Macul, representada por el Sr. Eugenio Ossa Soffia, como Organismo de Certificación de los productos de combustibles detallados en el Considerando 1º, que se encuentran dentro del alcance de la acreditación otorgada por el Instituto Nacional de Normalización, INN, señalada en el Considerando 2º precedente.
+2º La presente resolución será válida mientras el Organismo de Certificación cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+3º Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
