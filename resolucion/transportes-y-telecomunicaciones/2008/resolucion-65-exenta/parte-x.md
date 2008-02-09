@@ -1,0 +1,2 @@
+1.- Autorízase a la Ilustre Municipalidad de Antofagasta para instalar en las calles de la comuna de Antofagasta, el modelo de señales verticales, Tipo II, que se especifican en el Anexo que se adjunta a esta resolución.
+2.- Los colores utilizados en las señales antes mencionadas deberán cumplir con los Niveles Mínimos de Retrorreflexión especificados en el punto 2.3.4, sección 2 del Manual de Señalización de Tránsito, Señales Verticales.
