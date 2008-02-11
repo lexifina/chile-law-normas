@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese a la empresa por la Secpla; transcríbase a las Direcciones Municipales correspondientes y al Ministerio de Hacienda. Publíquese en el Diario Oficial por el Departamento de Relaciones Públicas. Cúmplase y hecho.- Jorge Escárate Molina, Alcalde (S).- Cecilia Arancibia Chicaguala, Secretario Municipal (S).
