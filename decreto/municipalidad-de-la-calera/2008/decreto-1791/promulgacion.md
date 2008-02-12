@@ -1,0 +1,1 @@
+- Roberto Chahuán Chahuán, Alcalde.- María Susana Belmar Ahonzo, Secretaria Municipal.
