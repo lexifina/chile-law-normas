@@ -1,0 +1,5 @@
+1. Asígnanse 104 Subsidios del Fondo Solidario de Vivienda en su modalidad de Construcción en Nuevos Terrenos, por el monto de 335 UF a cada una de las familias de los comités que se señalan en Considerando a) de esta Resolución, según la siguiente nómina:
+VER DIARIO OFICIAL DE 12.02.2008, PÁGINA 5.
+Los subsidios habitacionales que se otorguen a estas familias se imputarán a los recursos autorizados a la Región del Maule, para el Programa Fondo Solidario de Vivienda del año 2008.
+2. Exímase a las familias identificadas en el punto anterior de esta Resolución de los requisitos de acreditar el ahorro mínimo de 10 UF y el puntaje de la Ficha de Protección Social, debiendo exigírseles que acrediten las 3 UF de ahorro que acreditaron al postular al Programa de Vivienda Progresiva.
+3. Serviu evaluará que el proyecto presentado para la ejecución de estos subsidios cumpla con los estándares de la Nueva Política Habitacional conforme al Cuadro Normativo e Itemizado Técnico del D.S. Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda.
