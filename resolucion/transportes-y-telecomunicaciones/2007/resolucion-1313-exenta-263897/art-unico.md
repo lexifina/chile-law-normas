@@ -67,18 +67,18 @@ Concesión.
 c) Verificación
 Operación Software
 del equipamiento.
-30 de enero de 2008 a) Verificación
+30 de abril de 2008 a) Verificación
 capacitación
 mecánicos revisores
 plantas de revisión
 técnica.
-1 de febrero de 2008 a) Inicio Tercera Etapa
+5 de mayo de 2008 a) Inicio Tercera Etapa
 Plan de Difusión.
 b) Inicio marcha blanca
 operación
 equipamiento ASM en
 Plantas de Revisión
 Técnica.
-1 de marzo de 2008 a) Inicio definitivo
+1 de septiembre de 2008 a) Inicio definitivo
 Control en Plantas de
 Revisión Técnica.
