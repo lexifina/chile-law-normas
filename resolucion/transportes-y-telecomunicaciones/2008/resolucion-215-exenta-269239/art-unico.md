@@ -1,0 +1,1 @@
+Artículo único. Reemplázase en el artículo único de la resolución exenta Nº 1.313/2007, del Ministerio de Transportes y Telecomunicaciones, las fechas "30 de enero de 2008", "1 de febrero de 2008" y "1 de marzo de 2008" por "30 de abril de 2008", "5 de mayo de 2008" y "1 de septiembre de 2008, respectivamente.".
