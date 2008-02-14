@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Jesús Ayuda", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de abril y 14 de noviembre de 2007, otorgadas ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo, la primera, y de Viña del Mar, doña Eliana Gabriela Gervasio Zamudio, la segunda.
