@@ -1,11 +1,11 @@
 1º.- La presente resolución fija el sistema de postulación al Programa de Pavimentación Participativa, reglamentado por el D.S. Nº 114 (V. y U.), de 1994, y sus modificaciones, para lo cual las inscripciones respectivas tendrán carácter permanente. Corresponderá a las Secretarías Regionales Ministeriales de Vivienda y Urbanismo efectuar los procesos de selección e informar los períodos y fechas de dichos procesos.
 Formando parte de las actividades de aplicación del Programa, las Secretarías Regionales Ministeriales deberán realizar tareas para su difusión anual en las comunas y sectores habitacionales que tienen déficit de pavimentos, especialmente en aquéllas que no se han integrado al Programa, como también en sectores postergados en materia de adelantos urbanos.
 En el desarrollo de estas actividades de difusión y de capacitación, la Secretaría Regional Ministerial de Vivienda y Urbanismo deberá contar con una estrategia que considere el objetivo, las realidades locales y asegure contenidos mínimos de información para ser entregados a los beneficiarios, que les permita igualdad de oportunidades para integrarse y participar en el Programa.
+Las calles y pasajes que se postulan al Programa deberán estar emplazados en centros poblados urbanos o rurales. Tratándose de centros poblados rurales, la aplicación del Programa será evaluada y definida por la respectiva Secretaría Regional Ministerial de Vivienda y Urbanismo, en adelante SEREMI MINVU, a solicitud de la correspondiente Municipalidad. Para estos efectos las SEREMI MINVU podrán aplicar un catastro de pavimentos, el que anualmente mantendrán actualizado en función de las obras de pavimentación que se construyan, a fin de conocer el déficit vigente en cada comuna.
 2º.- Los interesados en participar en los procesos de selección que efectúen las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, deberán concurrir a inscribirse a través de grupos organizados, denominados Comités de Pavimentación, que tengan representante legal o mandatario que los represente con facultades suficientes, que actuarán en nombre y representación de cada integrante que postula por su intermedio.
 3º.- Las solicitudes de inscripción para postular obras de pavimentación conforme al Programa de Pavimentación Participativa, deberán contener las menciones y datos que se señalan a continuación, que deberán ser consignados por el representante legal o mandatario del Comité interesado, en el formulario correspondiente que proporcionará la Secretaría Regional Ministerial de Vivienda y Urbanismo, directamente o a través de la Municipalidad respectiva, debiendo acompañarse a dicha solicitud los documentos que en cada caso se indica:
 a) Nómina que incluya individualización completa de cada integrante del Comité, señalando sus nombres y apellidos, domicilios, su Cédula Nacional de Identidad, y firma de cada uno de ellos.
-b) Identificación de la comuna, calle o pasaje y el tramo.
-Se deberá señalar si el proyecto postula a pavimentación o a repavimentación. c) Oficio del SERVIU correspondiente a la Región en que se ubica la obra de pavimentación, en que conste la aprobación del proyecto respectivo. El proyecto de pavimentación deberá contener, a lo menos, los siguientes antecedentes: Memoria explicativa y de cálculos; informe de mecánica de suelos; topografía, catastro y levantamiento de obras y servicios que interfieren con las obras de pavimentación; especificaciones técnicas generales y específicas; cubicación y presupuesto; planos del proyecto; plano del loteo y/o perfiles tipos de las vías, aprobados por la respectiva Dirección de Obras Municipales; otros antecedentes técnicos que requiera el SERVIU para el correcto diseño de las obras de pavimentación.
+b) Identificación de la comuna, centro poblado (ciudad, pueblo o villorrio), calle o pasaje y el tramo respectivo. Se deberá señalar si el proyecto postula a pavimentación o a repavimentación. c) Oficio del SERVIU correspondiente a la Región en que se ubica la obra de pavimentación, en que conste la aprobación del proyecto respectivo. El proyecto de pavimentación deberá contener, a lo menos, los siguientes antecedentes: Memoria explicativa y de cálculos; informe de mecánica de suelos; topografía, catastro y levantamiento de obras y servicios que interfieren con las obras de pavimentación; especificaciones técnicas generales y específicas; cubicación y presupuesto; planos del proyecto; plano del loteo y/o perfiles tipos de las vías, aprobados por la respectiva Dirección de Obras Municipales; otros antecedentes técnicos que requiera el SERVIU para el correcto diseño de las obras de pavimentación.
 Tratándose de obras de repavimentación, se deberá incluir adicionalmente lo siguiente: monografía de los pavimentos existentes (materialidad; ubicación, tipo y magnitud de deterioros; espesores de capas estructurales; otro que requiera el SERVIU); obras de pavimentación que se mantienen; materiales que se reciclan (localización; tipo; cantidad; costo). El respectivo SERVIU deberá verificar en terreno los antecedentes técnicos de estos proyectos.
 Los ingenieros proyectistas deberán estar inscritos en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo.
 d) Indicación del monto total del aporte que efectuará el Comité, que deberá ser a lo menos el definido para las siguientes tres categorías:
@@ -35,231 +35,258 @@ habitacionales particulares de
 personas de escasos recursos a la
 categoría 2, previo informe social
 de la Municipalidad.
+Aquellas Municipalidades a las cuales el Programa les fija un 0% de aporte, eximirán, a su vez, de efectuar aporte a los Comités de Pavimentación de su comuna calificados como pobres, en virtud de un informe social que lo justifique, efectuado de acuerdo a la encuesta CASEN. Se deberá acompañar a la postulación la lista de los Comités de Pavimentación favorecidos con esta medida, firmada por el Alcalde.
 e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación: Región
 Comuna Aporte
 Comunal
 (en %) Comuna Aporte
 Comunal
 (en %)
-Región I deTarapacá
-Arica 9 Pozo Almonte 16
-Camarones 7 Pica 23
-Putre 13 Huara 16
-General lagos 5 Colchane 17
-Iquique 10 Camiña 9
-Alto hospicio 5
-Región II de Antofagasta
-Tocopilla 8 Antofagasta 9
-Maria Elena 5 Tal Tal 7
-Calama 8 Mejillones 11
-San. Pedro. de
-Aatacama 14 Sierra Gorda 12
-Ollagüe 5
-Región III de Atacama
-Chañaral 8 Vallenar 8
-Diego de Almagro 8 Freirina 7
-Copiapó 8 Huasco 9
-Caldera 8 Alto del
-Carmen 10
-Tierra Amarilla 8
-Región IV de Coquimbo
-La Serena 9 Monte Patria 8
-La Higuera 14 Combarbalá 8
-Coquimbo 9 Punitaqui 8
-Andacollo 8 Illapel 8
-Vicuña 8 Salamanca 8
-Paihuano 8 Los Vilos 9
-Ovalle 8 Canela o Mincha 9
-Río Hurtado 9
-Región V Valparaíso
-La Ligua 8 Hijuelas 7
-Petorca 7 Limache 8
-Cabildo 7 Olmué 8
-Zapallar 15 Valparaíso 9
-Papudo 7 Viña del Mar 10
-Los Andes 8 Con Con 13
-San Esteban 8 Quintero 10
-Calle Larga 7 Puchuncaví 11
-Rinconada 8 Quilpue 8
-San Felipe 8 Villa Alemana 9
-Putaendo 7 Casablanca 11
-Santa María 6 Juan Fernández 5
-Panquehue 7 San aantonio 9
-Llay - Llay 7 Cartagena 12
-Catemu 7 El Tabo 18
-Quillota 8 El Quisco 17
-La Cruz 7 Algarrobo 16
-Calera 7 Santo Domingo 15
-Nogales 7 Isla de Pascua 5
-Región VI del Libertador General Bernardo O'Higgins
-Rancagua 8 Las Cabras 8
-Graneros 8 San Fernando 8
-Mostazal 8 Chimbarongo 8
-Codegua 7 Placilla 6
-Machalí 8 Nancagua 7
-Olivar 7 Chépica 6
-Requínoa 8 Santa Cruz 7
-Rengo 8 Lolol 7
-Malloa 7 Pumanque 6
-Quinta. de Tilcoco 7 Palmilla 6
-San Vicente 8 Peralillo 7
-Pichidegua 7 Pichilemu 9
-Peumo 7 Navidad 11
-Coltauco 8 Litueche 6
-Coínco 6 La Estrella 10
-Doñihue 8 Marchigüe 6
-Paredones 7
-Región VII del Maule
-Curicó 8 Empedrado 5
-Teno 7 Pencahue 6
-Romeral 8 Constitución 9
-Molina 8 Curepto 7
-Sagrada Familia 7 Linares 8
-Hualañé 7 Yerbas Buenas 7
-Licantén 7 Colbún 7
-Vichuquén 7 Longaví 7
-Rauco 6 Parral 8
-Talca 8 Retiro 7
-Pelarco 6 Villa Aalegre 6
-San Rafael 6 San Javier 7
-Río Claro 6 Cauquenes 8
-San Clemente 8 Pelluhue 14
-Maule 7 Chanco 7
-Región VIII del Bío Bío
-Chillán 8 Tomé 9
-Chillán Viejo 9 Florida 7
-San Carlos 7 Hualquil 7
-Ñiquén 7 Coronel 5
-San Fabián 5 Lota 8
-Coihueco 7 Santa Juana 8
-Pinto 7 Lebu 7
-San Ignacio 7 Arauco 7
-El Carmen 7 Curanilahue 7
-Pemuco 6 Los Alamos 6
-Yungay 8 Cañete 7
-Bulnes 7 Contulmo 7
-Quillón 8 Tirúa 6
-Ranquil 7 Los Angeles 8
-Portezuelo 5 Cabrero 7
-Coelemu 7 Tucapel 7
-Trehuaco 6 Antuco 5
-Cobquecura 6 Quilleco 7
-Quirihue 7 Santa Bárbara 7
-Ninhue 7 Quillaco 5
-San Nicolás 7 Mulchén 7
-Concepción 10 Negrete 6
-San Pedro de la Paz 8 Nacimiento 8
-Chiguayante 8 Laja 7
-Talcahuano 8 San Rosendo 6
-Penco 8 Yumbel 10
-Alto del Bío-Bío 5 Hualpén 5
-Región IX de la Araucanía
-Angol 5 Cunco 7
-Renaico 6 Melipeuco 5
-Collipulli 7 Curarrehue 6
-Lonquimay 6 Pucón 8
-Curacautín 8 Villarrica 8
-Ercilla 6 Freire 8
-Victoria 7 Pitrufquén 7
-Traiguén 6 Gorbea 7
-Lumaco 7 Loncoche 7
-Purén 7 Toltén 7
-Los Sauces 6 Teodoro
-Schmidt 7
-Temuco 8 Saavedra 7
-Padre Las Casas 8 Carahue 8
-Lautaro 7 Nueva
-Imperial 8
-Perquenco 5 Galvarino 7
-Vilcún 7 Chol-Chol 5
-Región X de Los Lagos
-Valdivia 9 Cochamó 5
-San José. Mariquina 7 Calbuco 8
-Lanco 7 Maullín 7
-Los Lagos 7 Los Muermos 6
-Futrono 7 Fresia 6
-Corral 7 Llanquihue 7
-Máfil 6 Frutillar 7
-Panguipulli 8 Castro 9
-La Unión 7 Ancud 8
-Paillaco 7 Quemchi 7
-Río Bueno 7 Dalcahue 8
-Lago Ranco 7 Curaco de
-Vélez 6
-Osorno 8 Quinchao 9
-San Pablo 6 Puqueldón 6
-Puyehue 7 Chonchi 8
-Puerto Octay 7 Queilén 7
-Purranque 7 Quellón 7
-Río Negro 7 Chaitén 7
-San Juan de la Costa 7 Hualaihue 7
-Puerto Montt 8 Futaleufú 5
-Puerto Varas 9 Palena 5
-Región XI de Aysén del General Carlos Ibáñez del Campo
-Coihaique 9 Chile Chico 6
-Lago Verde 5 Río Ibáñez 5
-Aysén 8 Cochrane 5
-Cisnes 7 O'Higgins 5
-Guaitecas 5 Tortel 9
-Región XII de Magallanes y de la Antártica Chilena
-Natales 9 Porvenir 6
-Torres del Paine 5 Primavera 5
-Punta Arenas 9 Timaukel 5
-Río Verde 5 Navarino 5
-Laguna Blanca 5 Antártica 5
-San Gregorio 5
-Región Metropolitana
-Santiago 23 Quinta Normal 8
-Independencia 9 Lo Prado 8
-Conchalí 9 Pudahuel 8
-Huechuraba 11 Cerro Navia 8
-Recoleta 8 Renca 8
-Providencia 25 Quilicura 16
-Vitacura 21 Colina 8
-Lo Barnechea 17 Lampa 9
-Las Condes 18 Til - Til 8
-Ñuñoa 11 Puente Alto 7
-La Reina 9 San José de
-Maipo 9
-Macul 9 Pirque 16
-Peñalolén 8 San Bernardo 8
-La Florida 8 Buin 8
-San Joaquín 9 Paine 8
-La Granja 8 Calera de
-Tango 10
-La Pintana 8 Melipilla 8
-San Ramón 8 María Pinto 8
-San Miguel 10 Curacaví 8
-La Cisterna 8 Alhué 5
-El Bosque 8 San Pedro 6
-Pedro Aguirre. Cerda 8 Talagante 8
-Lo Espejo 8 Peñaflor 8
-Estación Central 8 Padre Hurtado 8
-Cerrillos 11 Isla de Maipo 7
-Maipú 8 El Monte 7
+REGION XIV DE ARICA Y PARINACOTA
+ARICA 7 PUTRE 5
+CAMARONES 5 GENERAL LAGOS 5
+REGIÓN I DE TARAPACÁ
+IQUIQUE 9 HUARA 5
+POZO ALMONTE 10 COLCHANE 0
+PICA 7 CAMIÑA 6
+ALTO HOSPICIO 5
+REGIÓN II DE ANTOFAGASTA
+TOCOPILLA 7 ANTOFAGASTA 8
+MARIA ELENA 5 TAL TAL 7
+CALAMA 7 MEJILLONES 9
+SAN. PEDRO. DE
+AATACAMA 7 SIERRA GORDA 12
+OLLAGÜE 5
+REGIÓN III DE ATACAMA
+CHAÑARAL 7 VALLENAR 8
+DIEGO DE ALMAGRO 8 FREIRINA 7
+COPIAPÓ 7 HUASCO 9
+CALDERA 7 ALTO DEL
+CARMEN 12
+TIERRA AMARILLA 8
+REGIÓN IV DE COQUIMBO
+LA SERENA 7 MONTE PATRIA 7
+LA HIGUERA 5 COMBARBALÁ 8
+COQUIMBO 9 PUNITAQUI 0
+ANDACOLLO 0 ILLAPEL 7
+VICUÑA 6 SALAMANCA 6
+PAIHUANO 6 LOS VILOS 6
+OVALLE 6 CANELA O MINCHA 6
+RÍO HURTADO 5
+REGIÓN V VALPARAÍSO
+LA LIGUA 6 HIJUELAS 6
+PETORCA 5 LIMACHE 6
+CABILDO 5 OLMUÉ 6
+ZAPALLAR 10 VALPARAÍSO 7
+PAPUDO 5 VIÑA DEL MAR 10
+LOS ANDES 7 CON CON 8
+SAN ESTEBAN 5 QUINTERO 7
+CALLE LARGA 5 PUCHUNCAVÍ 8
+RINCONADA 5 QUILPUE 7
+SAN FELIPE 7 VILLA ALEMANA 7
+PUTAENDO 5 CASABLANCA 6
+SANTA MARÍA 5 JUAN FERNÁNDEZ 5
+PANQUEHUE 7 SAN ANTONIO 7
+LLAY - LLAY 6 CARTAGENA 0
+CATEMU 7 EL TABO 8
+QUILLOTA 6 EL QUISCO 9
+LA CRUZ 5 ALGARROBO 10
+CALERA 6 SANTO DOMINGO 10
+NOGALES 6 ISLA DE PASCUA 5
+REGIÓN VI DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
+RANCAGUA 7 LAS CABRAS 6
+GRANEROS 6 SAN FERNANDO 7
+MOSTAZAL 5 CHIMBARONGO 6
+CODEGUA 5 PLACILLA 5
+MACHALÍ 0 NANCAGUA 5
+OLIVAR 7 CHÉPICA 5
+REQUÍNOA 6 SANTA CRUZ 6
+RENGO 6 LOLOL 5
+MALLOA 5 PUMANQUE 5
+QTA. DE TILCOCO 5 PALMILLA 5
+SAN VICENTE 6 PERALILLO 5
+PICHIDEGUA 6 PICHILEMU 6
+PEUMO 5 NAVIDAD 5
+COLTAUCO 5 LITUECHE 5
+COÍNCO 5 LA ESTRELLA 5
+DOÑIHUE 6 MARCHIGÜE 5
+PAREDONES 5
+REGIÓN VII DEL MAULE
+CURICÓ 8 EMPEDRADO 0
+TENO 7 PENCAHUE 5
+ROMERAL 8 CONSTITUCIÓN 7
+MOLINA 8 CUREPTO 5
+SAGRADA FAMILIA 7 LINARES 6
+HUALAÑÉ 7 YERBAS BUENAS 6
+LICANTÉN 7 COLBÚN 7
+VICHUQUÉN 7 LONGAVÍ 5
+RAUCO 6 PARRAL 0
+TALCA 8 RETIRO 0
+PELARCO 6 VILLA ALEGRE 5
+SAN RAFAEL 6 SAN JAVIER 7
+RÍO CLARO 6 CAUQUENES 0
+SAN CLEMENTE 8 PELLUHUE 6
+MAULE 7 CHANCO 5
+REGIÓN VIII DEL BÍO BÍO
+CHILLÁN 7 TOMÉ 0
+CHILLÁN VIEJO 5 FLORIDA 5
+SAN CARLOS 6 HUALQUIL 7
+ÑIQUÉN 5 CORONEL 5
+SAN FABIÁN 0 LOTA 0
+COIHUECO 0 SANTA JUANA 5
+PINTO 0 LEBU 0
+SAN IGNACIO 0 ARAUCO 7
+EL CARMEN 0 CURANILAHUE 0
+PEMUCO 0 LOS ALAMOS 0
+YUNGAY 6 CAÑETE 6
+BULNES 5 CONTULMO 0
+QUILLÓN 5 TIRÚA 0
+RANQUIL 5 LOS ANGELES 7
+PORTEZUELO 0 CABRERO 7
+COELEMU 7 TUCAPEL 5
+TREHUACO 5 ANTUCO 5
+COBQUECURA 5 QUILLECO 0
+QUIRIHUE 0 SANTA BÁRBARA 6
+NINHUE 0 QUILLACO 0
+SAN NICOLÁS 0 MULCHÉN 0
+CONCEPCIÓN 7 NEGRETE 0
+SAN PEDRO DE LA PAZ 7 NACIMIENTO 0
+CHIGUAYANTE 6 LAJA 7
+TALCAHUANO 8 SAN ROSENDO 5
+PENCO 6 YUMBEL 8
+HUALPÉN 5 ALTO BÍO-BÍO 0
+REGIÓN IX DE LA ARAUCANÍA
+ANGOL 5 CUNCO 5
+RENAICO 0 MELIPEUCO 5
+COLLIPULLI 0 CURARREHUE 5
+LONQUIMAY 0 PUCÓN 8
+CURACAUTÍN 0 VILLARRICA 6
+ERCILLA 0 FREIRE 6
+VICTORIA 6 PITRUFQUÉN 5
+TRAIGUÉN 0 GORBEA 0
+LUMACO 0 LONCOCHE 0
+PURÉN 0 TOLTÉN 5
+LOS SAUCES 0 TEODORO
+SCHMIDT 6
+TEMUCO 7 SAAVEDRA 0
+PADRE LAS CASAS 7 CARAHUE 0
+LAUTARO 6 NUEVA
+IMPERIAL 0
+PERQUENCO 0 GALVARINO 0
+VILCÚN 6 CHOL-CHOL 5
+REGION XV DE LOS RIOS
+VALDIVIA 7 MÁFIL 5
+SN. J. MARIQUINA 6 PANGUIPULLI 7
+LANCO 5 LA UNIÓN 6
+LOS LAGOS 5 PAILLACO 5
+FUTRONO 5 RÍO BUENO 0
+CORRAL 5 LAGO RANCO 5
+REGIÓN X DE LOS LAGOS
+OSORNO 7 FRUTILLAR 5
+SAN PABLO 5 CASTRO 7
+PUYEHUE 5 ANCUD 7
+PUERTO OCTAY 5 QUEMCHI 5
+PURRANQUE 6 DALCAHUE 5
+RÍO NEGRO 5 CURACO DE
+VÉLEZ 5
+S. JUAN DE LA COSTA 5 QUINCHAO 5
+PUERTO MONTT 7 PUQUELDÓN 5
+PUERTO VARAS 7 CHONCHI 6
+COCHAMÓ 5 QUEILÉN 7
+CALBUCO 6 QUELLÓN 6
+MAULLÍN 7 CHAITÉN 5
+LOS MUERMOS 5 HUALAIHUE 7
+FRESIA 5 FUTALEUFÚ 5
+LLANQUIHUE 6 PALENA 5
+REGIÓN XI DE AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
+COIHAIQUE 7 CHILE CHICO 5
+LAGO VERDE 5 RÍO IBÁÑEZ 5
+AYSÉN 6 COCHRANE 5
+CISNES 7 O'HIGGINS 5
+GUAITECAS 5 TORTEL 5
+REGIÓN XII DE MAGALLANES Y DE LA ANTÁRTICA CHILENA
+NATALES 7 PORVENIR 5
+TORRES DEL PAINE 5 PRIMAVERA 5
+PUNTA ARENAS 8 TIMAUKEL 5
+RÍO VERDE 5 NAVARINO 5
+LAGUNA BLANCA 5 ANTÁRTICA 5
+SAN GREGORIO 5
+REGIÓN METROPOLITANA
+SANTIAGO 25 QUINTA NORMAL 7
+INDEPENDENCIA 8 LO PRADO 7
+CONCHALÍ 7 PUDAHUEL 7
+HUECHURABA 10 CERRO NAVIA 7
+RECOLETA 8 RENCA 7
+PROVIDENCIA 25 QUILICURA 8
+VITACURA 25 COLINA 8
+LO BARNECHEA 12 LAMPA 7
+LAS CONDES 25 TIL - TIL 7
+ÑUÑOA 10 PUENTE ALTO 7
+LA REINA 8 S. JOSÉ DE
+MAIPO 7
+MACUL 8 PIRQUE 8
+PEÑALOLÉN 7 SAN BERNARDO 7
+LA FLORIDA 7 BUIN 6
+SAN JOAQUÍN 7 PAINE 6
+LA GRANJA 7 CALERA DE
+TANGO 7
+LA PINTANA 7 MELIPILLA 7
+SAN RAMÓN 7 MARÍA PINTO 6
+SAN MIGUEL 8 CURACAVÍ 8
+LA CISTERNA 7 ALHUÉ 5
+EL BOSQUE 7 SAN PEDRO 6
+PEDRO A. CERDA 7 TALAGANTE 6
+LO ESPEJO 6 PEÑAFLOR 6
+ESTACIÓN CENTRAL 8 PADRE HURTADO 6
+CERRILLOS 8 ISLA DE MAIPO 6
+MAIPÚ 8 EL MONTE 7
 El monto de aporte mínimo municipal anteriormente definido es válido tanto para calles como para pasajes.
 f) Individualización completa del representante legal o mandatario del Comité, con indicación de su Cédula Nacional de Identidad, acompañando fotocopia de dicha cédula, como asimismo del instrumento en que conste su designación, extendido con una anticipación no mayor de seis meses a la fecha de la postulación.
 g) Acreditación de existencia de redes públicas de alcantarillado de aguas servidas y agua potable.
 h) Acta de Reunión en que conste que el proyectista expuso el proyecto al respectivo Comité de Pavimentación, acogiendo las observaciones planteadas por sus integrantes, que fueren atendibles, y que dicho Comité está de acuerdo con el diseño realizado.
-i) Presupuesto del proyecto que señale claramente el valor unitario del metro cuadrado de pavimento a aplicar, el cual deberá ser igual o inferior a los valores indicados para cada región en el siguiente cuadro:
+i) Presupuesto del proyecto que señale claramente el valor unitario del metro cuadrado de pavimentación o de repavimentación a aplicar, según sea el caso, el cual deberá ser igual o inferior a los valores indicados para cada región en las siguientes tablas respectivamente:
 Región Valores Límites de
 Pavimentación (en $/m2)
 Pasajes Calles
+XV 18.000 24.000
 I 18.000 24.000
-II 28.000 30.000
-III 18.000 18.000
-IV 17.000 22.000
-V 24.000 29.000
-VI 24.000 28.000
+II 28.000 33.000
+III 18.000 22.500
+IV 17.000 22.500
+V 26.000 30.000
+VI 25.000 29.000
 VII 17.000 20.000
-VIII 21.000 24.000
+VIII 24.000 30.000
 IX 20.000 23.000
-X 27.000 35.000
-XI 35.000 45.000
+XIV 27.000 32.000
+X 27.000 32.000
+XI 34.000 47.000
 XII 41.500 52.500
-RM 27.500 30.000
-Se eximen de la aplicación de Valores Límites de Pavimentación, las comunas insulares de Isla de Pascua y archipiélago de Juan Fernández, pertenecientes a la V Región, atendida su situación de aislamiento. Los montos de los aportes definidos en las letras d) y e) anteriores serán calculados en base al valor total de la obra según el valor referencial del metro cuadrado de pavimento a que se refiere el número 7º de la presente resolución.
+RM 29.000 29.000
+Región Valores Límites de
+Pavimentación (en $/m2)
+Pasajes Calles
+XV 18.000 24.000
+I 18.000 24.000
+II 20.000 23.000
+III 22.000 26.000
+IV 20.000 23.000
+V 31.000 36.000
+VI 26.000 32.000
+VII 23.000 27.000
+VIII 29.000 34.000
+IX 22.000 25.000
+XIV 30.000 36.000
+X 30.000 36.000
+XI 37.500 52.000
+XII 41.500 52.500
+RM 30.000 30.000
+j) Tabla que consigne los siguientes datos estadísticos de cada familia beneficiaria del Programa, integrante del respectivo Comité de Pavimentación. Por cada vivienda se registrarán los siguientes datos: cantidad de integrantes, edades, sexo, ingresos del grupo familiar, sexo del jefe de hogar. La SEREMI MINVU deberá mantener los antecedentes recogidos en la postulación del Comité de Pavimentación, de los grupos familiares que lo integran, según cuadro modelo, y de la evaluación efectuada al finalizar la ejecución de las obras de pavimentación, para los efectos de su posterior sistematización y análisis en estudios de evaluación de impacto y de beneficios del Programa.
+Se eximen de la aplicación de Valores Límites de Pavimentación, las comunas insulares de Isla de Pascua y archipiélago de Juan Fernández, pertenecientes a la V Región, atendida su situación de aislamiento.
+Los montos de los aportes definidos en las letras d) y e) anteriores serán calculados en base al valor total de la obra según el valor referencial del metro cuadrado de pavimento a que se refiere el número 7º de la presente resolución.
 En casos calificados por el Municipio se podrá aplicar combinaciones de aportes entre el Comité y el Municipio, diferentes a las referidas en las letras d) y e), siempre que sumados ambos alcancen el aporte mínimo requerido por el programa.
+En el caso que el proyecto de ingeniería de pavimentación o de repavimentación sea financiado por el Comité o por la Municipalidad, éste será considerado como parte del aporte mínimo requerido por el Programa o podrá incrementar dicho aporte mínimo, según corresponda. El aporte mínimo deberá alcanzar al 3% del costo total de las obras de pavimentación, calculado en base al valor referencial de m2.
+Las SEREMI MINVU, en materia de postulación, y los Servicios de Vivienda y Urbanización en relación al diseño de los proyectos de pavimentación, en la medida que sus recursos lo permitan, brindarán Asistencia Técnica a las Municipalidades y a los Comités de Pavimentación de sectores y comunas de más escasos recursos, que aún no se han integrado al Programa.
 4º.- El ahorro en dinero deberá estar depositado, a la fecha de la inscripción, a nombre de cada miembro del respectivo Comité o a nombre del Comité, en una Cuenta de Ahorro. El ahorro se acreditará al momento de la inscripción, presentando fotocopia de la libreta de ahorro correspondiente.
 5º.- El ahorro acreditado deberá haberse puesto a disposición de la Municipalidad correspondiente, con anterioridad a la firma del convenio a que se refiere el número 10.
 6º.- El proceso de selección de proyectos será efectuado por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, y su fecha de cierre será el 30 de octubre de cada año. Si el Gobierno Regional no fijare la distribución comunal de los recursos asignados a la región, hasta 30 días antes de la fecha de cierre anteriormente señalada, la Secretaría Regional Ministerial de Vivienda y Urbanismo podrá distribuir esos recursos en la forma propuesta por ella al Gobierno Regional.
@@ -273,10 +300,10 @@ b) Nivel de Confiabilidad en el diseño de 70%, o índice equivalente.
 8º.- De los proyectos válidamente postulados, es decir, que cumplen con todos los requisitos del Programa, se priorizarán y seleccionarán aquéllos que obtengan el mayor puntaje hasta completar los marcos presupuestarios correspondientes, como resultado de considerar los siguientes factores:
 a) Monto de los aportes del Comité y del Municipio, expresados en porcentajes con respecto al valor referencial del metro cuadrado de pavimentación de calle o pasaje, según corresponda.
 b) Magnitud del proyecto, entendiéndose por tal su
-importancia urbana, considerándose para estos efectos el ancho y la longitud de la vía a pavimentar o repavimentar. c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo de 50 años.
+importancia urbana, considerándose para estos efectos el ancho y la longitud de la vía a pavimentar o repavimentar. c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo
+de 50 años.
 d) Grado de cobertura o eficacia del proyecto, expresado como la superficie de calzada a construir en m² por unidad de viviendas beneficiadas (M2/VIV.). e) Antigüedad de la postulación, expresada como el número de veces que un Comité ha participado válidamente en procesos de selección de proyectos.
-f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la respectiva región. g) Acción de pavimentación, la que se refiere a obras de pavimentación de calzadas en tierra o a obras de repavimentación de calzadas con pavimento que presentan alto nivel de deterioro.
-En ambos casos pueden incluir las respectivas aceras.
+f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la respectiva región. g) Acción de pavimentación, la que se refiere a obras de pavimentación de calzadas en tierra o a obras de repavimentación de calzadas con pavimento que presentan alto nivel de deterioro. En ambos casos pueden incluir las respectivas aceras.
 9º.- Para calcular el puntaje por concepto de cada uno de los factores definidos en el número anterior, se procederá de la siguiente forma:
 a) Corresponderá 1 punto de base, más 0,5 punto por cada 1% de aporte que exceda el aporte mínimo exigido. El porcentaje de aporte se calcula en base al valor referencial de la obra, con un límite máximo de un 50%. Si el proyecto de ingeniería fuere financiado por el Comité, se considerará como aporte adicional equivalente a un 3% del valor de la obra, calculado en base al valor referencial del metro cuadrado de pavimento, incluido en todo caso dentro del 50% antes señalado.
 b) Magnitud o importancia urbana del proyecto:
