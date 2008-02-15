@@ -1,0 +1,3 @@
+1º Derógase el Nº 2 del decreto supremo del Ministerio de Hacienda Nº 431, de 2003, y el Nº 2 del decreto supremo del Ministerio de Hacienda Nº 42, de 2004.
+2º Desígnase a don José Fernando De Gregorio Rebeco, RUT Nº 7.040.498-2, Presidente del Consejo y del Banco Central de Chile, como Gobernador Propietario, en representación del Gobierno de Chile, del Fondo Monetario Internacional.
+3º Desígnase a don Jorge Desormeaux Jiménez, RUT Nº 5.921.048-3, Vicepresidente del Consejo y del Banco Central de Chile, como Gobernador Suplente, en representación del Gobierno de Chile, del Fondo Monetario Internacional.
