@@ -1,0 +1,1 @@
+Autorízase el funcionamiento del Terminal de Buses No Urbano Rodoviario Santa Cruz, ubicado en Pacífico Marín Nº 67, de la comuna de Santa Cruz, cuya propiedad corresponde a la Sociedad Inmobiliaria e Inversiones R. & T. Limitada, representada legalmente por Erasmo Rocco Adonis.
