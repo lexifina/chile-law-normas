@@ -1,0 +1,1 @@
+1.- Créase en la comuna de Angol, una Junta Inscriptora temporal, con sede en la localidad de Huequén, la que funcionará durante el año 2008, desde el sábado 1 de marzo, y en el año 2009 desde el miércoles 1 de abril y hasta el cierre del período de inscripciones electorales, respectivamente, cuyo territorio será comunal.
