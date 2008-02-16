@@ -3,7 +3,7 @@ Para estos efectos, se deja establecido que los procesos de selección se efectu
 2º.- Los subsidios habitacionales se otorgarán hasta enterar el monto de unidades de fomento (UF) que en cada caso se indica, los que se distribuirán regionalmente, según el siguiente cuadro:
 NOTA: VER DIARIO OFICIAL DE 14.01.2008, PAGINA 8
 3º.- El proceso de selección se iniciará el último día hábil de cada mes. La primera selección se iniciará el día viernes 29 de febrero de 2008.
-4º.- Para participar en un proceso de selección las personas interesadas, deberán acreditar haber enterado el ahorro mínimo exigido según el Título al cual postulan y haber sido encuestados con Ficha CAS o Ficha de Protección Social.
+4º.- Para participar en un proceso de selección las personas interesadas, deberán acreditar haber enterado el ahorro mínimo exigido según el Título al cual postulan y haber sido encuestados con Ficha de Protección Social.
 5º.- Los proyectos deberán ingresarse en las oficinas de partes del Serviu correspondiente a la región en la que se postula o de sus Delegaciones Provinciales, según proceda.
 6º.- En cada selección mensual el número de proyectos seleccionados alcanzará hasta el número de subsidios susceptibles de financiar con los recursos disponibles de los destinados en el número 2º de la presente resolución, incluidos los servicios de asistencia técnica que correspondan.
 7º.- En cada selección mensual se aplicarán los factores de puntaje establecidos en el artículo 28 del DS Nº 255 (V. y U.), de 2006.
