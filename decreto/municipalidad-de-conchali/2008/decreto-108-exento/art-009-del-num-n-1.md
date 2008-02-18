@@ -1,0 +1,1 @@
+Artículo 9º: Se entiende por comercio estacionado aquel que haya obtenido el permiso de ocupación de un bien nacional de uso público y la consiguiente autorización para ejercer dicho comercio en quioscos, carros o estructuras reglamentarias adecuadas para el giro que se pretende desarrollar, indicándose en cada caso su ubicación.

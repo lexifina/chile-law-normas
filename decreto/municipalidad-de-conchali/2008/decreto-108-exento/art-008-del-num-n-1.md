@@ -1,0 +1,2 @@
+Artículo 8º: Los permisos a que se refiere esta Ordenanza deben ser pagados por periodos anticipados, de tal forma que ningún comerciante puede ejercer la actividad, si previamente no ha pagado el derecho correspondiente. En todo caso, si el comerciante no paga el permiso dentro de los plazos legales, la Municipalidad puede proceder a su caducación, por el solo ministerio de la Ley, sin derecho a reclamación alguna.
+El Municipio, debe girar en la misma oportunidad que gire el derecho municipal, el impuesto a la renta y el impuesto al valor agregado, si este procediera.

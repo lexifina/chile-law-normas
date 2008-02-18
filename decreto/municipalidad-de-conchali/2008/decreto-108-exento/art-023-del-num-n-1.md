@@ -1,0 +1,2 @@
+Artículo 23º: En caso de muerte o enfermedad inhabilítante del titular, se permitirá que el permiso se transfiera a su cónyuge, conviviente y/o herederos. Se procederá previa calificación social, por parte del departamento respectivo, de estos últimos.
+El Departamento de Patentes individualizará a todos los comerciantes de Feria Libre y Persa, y mantendrá el rol respectivo. Asimismo, anotará las modificaciones que sean procedentes y registrará las sanciones que se les hubiere aplicado y llevará un registro de comerciantes postulantes en lista de espera.
