@@ -1,0 +1,1 @@
+Artículo 50º: Toda agresión verbal o física de la que sea objeto un Inspector Municipal por algún comerciante o cualquier persona que tenga algún vínculo con el mismo, será causal de caducidad inmediata y definitiva de la patente del titular.

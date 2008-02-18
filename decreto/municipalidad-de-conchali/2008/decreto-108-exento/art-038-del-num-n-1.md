@@ -1,0 +1,1 @@
+Artículo 38º: El Municipio y las autoridades sanitarias propenderán a que, por distintas vías de financiamiento y ejecución, los comerciantes de Ferias Libres y Persa tengan una capacitación sanitaria y profesional, por lo menos una vez al año.

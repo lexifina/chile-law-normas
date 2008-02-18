@@ -1,0 +1,1 @@
+Artículo 34º: Los carros y vehículos destinados a la venta de carne y sus derivados: aves, leche y productos lácteos, pescados y mariscos, deben contar con autorización del Servicio de Salud del Ambiente para su funcionamiento y para este efecto deben estar equipados con algún sistema de frío.
