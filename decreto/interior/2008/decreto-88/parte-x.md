@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Obras Públicas a don Sergio Bitar Chacra (4.227.646-4), quien, por razones impostergables de buen servicio, debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
