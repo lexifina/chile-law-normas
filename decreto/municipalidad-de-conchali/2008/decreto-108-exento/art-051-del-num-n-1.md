@@ -1,0 +1,1 @@
+Artículo 51º: Todo comerciante, ayudante o familiar del mismo que se encuentre en estado de ebriedad o con manifestaciones claras de haber ingerido alcohol y/o drogas, o provoque cualquier tipo de desorden o escándalo, será denunciado al Juzgado de Policía Local, motivo suficiente para caducar la patente otorgada, sin perjuicio de lo establecido en las leyes respectivas.

@@ -1,0 +1,1 @@
+Artículo 35º: Los comerciantes tienen la obligación de mantener en buenas condiciones de aseo su puesto o carro, deberán acumular los desperdicios en receptáculos con tapa o en envases desechables. Los alimentos no pueden permanecer en contacto directo con el suelo.
