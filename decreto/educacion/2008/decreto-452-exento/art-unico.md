@@ -1,0 +1,2 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de 294 piezas que se detallan a continuación, de propiedad del Museo Chileno de Arte Precolombino, para ser exhibidas en la Exposición 'MAPUCHE: SEMILLAS DE CHILE', que tendrá lugar en Beijing, República Popular de China, entre el 15 de abril y el 20 de junio de 2008, sin perjuicio que la autorización se otorga desde el mes de febrero a junio del mismo año:
+NOTA: VER DIARIO OFICIAL DE 18.02.2008. PAGINAS 3-7
