@@ -1,0 +1,1 @@
+Artículo 21º: La Dirección del Tránsito dictará las medidas necesarias para el estacionamiento de vehículos en general, como asimismo, medidas de protección en las bocacalles y normas adecuadas para un expedito tránsito en las calles adyacentes.

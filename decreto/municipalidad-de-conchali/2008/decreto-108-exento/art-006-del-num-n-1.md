@@ -1,0 +1,1 @@
+Artículo 6º: El comercio en la vía pública debe ser ejercido personalmente por el titular del permiso. Queda prohibido el traspaso del permiso a cualquier título o el arrendamiento del puesto respectivo.

@@ -1,0 +1,1 @@
+Artículo 49º: Los Inspectores Municipales deben velar por el cumplimiento de las disposiciones contenidas en la presente Ordenanza. Tanto éstos, como Carabineros de Chile deberán denunciar al Juzgado de Policía Local las infracciones cometidas.

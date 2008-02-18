@@ -1,0 +1,1 @@
+Artículo 20º: La ubicación de las Ferias Libres y Persas es determinada en forma conjunta por la Dirección de Inspección General, el Departamento de Patentes Comerciales, la Dirección de Obras, la Dirección de Tránsito y la Organización ferial.
