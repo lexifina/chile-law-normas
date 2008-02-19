@@ -1,0 +1,2 @@
+1.- Déjanse sin efecto la Circular Nº 1, de 7 de enero de 2004, a contar del día 17 de marzo de 2008; la Circular Nº 5, de 6 de abril de 1998, y la resolución Nº 3.741, de 22 de mayo de 2001.
+2. Déjase establecido que a contar de esa fecha, las solicitudes de registro sanitario deberán presentarse directamente en la Oficina de Partes del Instituto, acompañando la documentación específica que el trámite requiera, así como el comprobante de pago del arancel que corresponda.
