@@ -1,0 +1,6 @@
+ESTABLECE OBJETIVOS, LÍNEAS DE ACCIÓN Y PROCEDIMIENTOS DEL PROGRAMA CAPACITACIÓN ESPECIAL DE JÓVENES
+Núm. 222.- Santiago, 27 de diciembre de 2007.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República y las glosas 4, 5 y 7 asociadas a la partida 15-05-01-24-01-445 de la ley Nº 20.232 de Presupuestos del Sector Público para el año 2008, y la resolución Nº 520, del año 1996, de la Contraloría General de la República, y sus modificaciones.
+Considerando:
+1.- La ley Nº 20.232 de Presupuestos del Sector Público para el año 2008, ha contemplado la asignación 15-05-01-24-01-445, que tiene por objetivo financiar un Programa de Capacitación Especial de Jóvenes, cuya gestión encomienda al Servicio Nacional de Capacitación y Empleo.
+2.- Que la glosa Nº 7, de la asignación indicada establece que las líneas de acción comprendidas en este Programa y los demás procedimientos, modalidades y mecanismos de control a que estará afecto serán regulados en uno o más decretos del Ministerio del Trabajo, suscritos además por el Ministerio del Interior y visados por la Dirección de Presupuestos, los que podrán ser dictados bajo la fórmula "Por orden del Presidente de la República", a contar de la publicación de esta ley.
+Decreto:
