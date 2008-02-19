@@ -1,0 +1,1 @@
+Desígnase a contar del 11 de enero de 2008 a don Mauricio Jélvez Maturana, RUT: 9.804.416-7, Ingeniero Comercial, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
