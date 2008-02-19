@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Belisario Velasco Baraona, Ministro del Interior.- Carlos Maldonado Curti, Ministro de Justicia.- María Soledad Barría Iroumé, Ministra de Salud.- Álvaro Rojas Marín, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Felipe Harboe Bascuñán, Subsecretario del Interior.
