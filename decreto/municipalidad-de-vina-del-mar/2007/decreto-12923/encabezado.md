@@ -1,0 +1,4 @@
+FIJA TEXTO DEFINITIVO DE LA MODIFICACIÓN AL PLAN REGULADOR COMUNAL VIGENTE "SECTOR PETROLERAS LAS SALINAS"
+Viña del Mar, 26 de diciembre de 2007.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 12.923.- Vistos: Estos antecedentes; los Decretos Alcaldicios Nºs. 8.033/2001 y 10.949/2002; la resolución exenta Nº 357/2007 de la Comisión Regional del Medio Ambiente de la V Región de Valparaíso; la Carta Nº 716/2007 del señor Secretario de dicha Comisión; el Ordinario Nº 1.374/2006 del señor Director de Asesoría Jurídica; el Memorando Nº 111/2007 del señor Director del Departamento de Asesoría Urbana; la Providencia del señor Administrador Municipal, de fecha 18 de diciembre de 2007; el Ingreso Secretaría Abogado Nº 1.967/2007; lo dispuesto en la ley y Ordenanza General de Urbanismo y Construcciones; las facultades establecidas en los arts. 56 y 63 de la ley Nº 18.695,
+Decreto:
