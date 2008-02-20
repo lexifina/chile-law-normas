@@ -1,0 +1,5 @@
+OTORGA APROBACIÓN DEFINITIVA A LA MODIFICACIÓN AL PLAN REGULADOR COMUNAL SECTOR PETROLERAS LAS SALINAS
+Viña del Mar, 6 de febrero de 2008.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 1.871.- Vistos: estos antecedentes; el expediente alcaldicio Nº 600/2007; el decreto alcaldicio Nº 12.923/2007; el ordinario Nº 600/2007 de la señora Alcalde; el ordinario Nº 143/2008 del señor Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso; el ingreso Alcaldía Nº 457/2008; la providencia de la señora Alcalde, de fecha 25 de enero de 2008; el memorando Nº 111/2008 del señor Secretario Comunal de Planificación; el ingreso Secretaría Abogado Nº 223/2008; lo dispuesto en el art. 43º del DFL 458-76, Ley General de Urbanismo y Construcciones y art. 2.1.11 de su Ordenanza General DS Nº 47/1992 y las facultades establecidas en los art. 56 y 63 de la ley Nº 18.695;
+Considerando: La revisión y el informe técnico favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso, mediante ordinario Nº 143 de fecha 23 de enero de 2008,
+Decreto:
