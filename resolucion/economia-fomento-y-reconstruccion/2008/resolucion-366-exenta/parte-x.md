@@ -20,7 +20,7 @@ Registro Sindical Único
 Asociación Gremial de
 Armadores Cerqueros de
 la Región de Los Ríos
-- ACER A.G., Registro
+. ACER A.G., Registro
 de Asociaciones
 Gremiales 3793 de 2007 3.649 405 4.054
 Pescadores artesanales
@@ -53,7 +53,7 @@ Registro Sindical Único
 Asociación Gremial de
 Armadores Cerqueros de
 la Región de Los Ríos
-- ACER A.G., Registro de
+. ACER A.G., Registro de
 Asociaciones Gremiales
 3793 de 2007 4.458 496 4.954
 Pescadores artesanales
@@ -87,7 +87,7 @@ Registro Sindical
 Asociación Gremial de
 Armadores Cerqueros de
 la Región de Los Ríos
-- ACER A.G., Registro de
+. ACER A.G., Registro de
 Asociaciones Gremiales
 3793 de 2007 13 3 3 13 32
 Pescadores artesanales
@@ -111,6 +111,4 @@ c) Las fechas de suspensión de las faenas de captura serán determinadas por el
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo se descontarán de la fracción autorizada para el período siguiente a la misma organización, y
 e) Los remanentes no capturados de la fracción autorizada en el período respectivo acrecentarán a la fracción autorizada para el período siguiente a la misma organización.
 5.- Sin perjuicio de lo dispuesto en el numeral 1.-, las capturas de Jurel efectuadas entre el 1° de enero de 2008 y la fecha de publicación de la presente resolución en el Diario Oficial, deberán ser descontadas de las cuotas asignadas a las organizaciones de pescadores artesanales antes individualizados, en proporción a los desembarques informados por las embarcaciones artesanales cuyos armadores hayan sido incluidos en la nómina indicada en el numeral 2º de la presente resolución.
-6.- Apruébanse, en los términos establecidos por el Servicio Nacional de Pesca mediante Oficio citado en Visto, los programas de administración de capturas presentados por el Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Único 10.02.0409, y por la Asociación de Armadores Cerqueros de Valdivia ACERVAL A.G., Registro de Asociaciones Gremiales 207-10, los que se entienden formar parte integrante de la presente resolución.
-Las cuotas asignadas a las organizaciones antes indicadas conforme al numeral 1º de la presente resolución serán distribuidas al interior de cada una de ellas de acuerdo con el programa antes indicado. Sin perjuicio de lo anterior, la estimación de la proporción de especies en el desembarque de los pesquerías de Anchoveta y Sardina común se efectuará conforme el procedimiento y metodología establecido en la resolución exenta N° 1.317 de 2007, de esta Subsecretaría.
-El Servicio Nacional de Pesca podrá mediante resolución establecer medidas y procedimientos para permitir una adecuada fiscalización del cumplimiento de las disposiciones del citado programa de administración.
+6.- SUPRIMIDO
