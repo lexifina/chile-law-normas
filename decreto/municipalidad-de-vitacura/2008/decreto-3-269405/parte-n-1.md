@@ -1,0 +1,1 @@
+1. Promúlgase la modificación Nº 18 al Plan Regulador Comunal de Vitacura, que comprende la versión del Texto Refundido, Modificado, Actualizado y Sistematizado de la Ordenanza y la modificación del plano de Usos de Suelo del Plan Regulador Comunal de Vitacura.
