@@ -1,0 +1,2 @@
+Artículo 7
+La aprobación de proyectos de urbanización producto de los proyectos de loteo y/o subdivisión, como asimismo, la ejecución y recepción de las obras de alcantarillado, aguas servidas, aguas lluvias, agua potable, luz eléctrica, gas, pavimentación, defensa, servicio al terreno, y telecomunicaciones, se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones; la Ordenanza General de Urbanismo y Construcciones y de la presente Ordenanza.
