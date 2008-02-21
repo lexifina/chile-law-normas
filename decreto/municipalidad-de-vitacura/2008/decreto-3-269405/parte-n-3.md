@@ -1,0 +1,1 @@
+3. Publíquese el presente Decreto en el Diario Oficial, junto al Texto aprobatorio de la Modificación Nº 18 y al nuevo Texto de la 'Ordenanza del Plan Regulador', aprobados por el Decreto del punto 10 de los Vistos, en conformidad a lo dispuesto en el Artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones.
