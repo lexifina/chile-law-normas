@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental Corporación de Ayuda a Enfermos Cardiópatas", que podrá usar también el nombre de "O.N.G. Corporación Cardio Amigos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de diciembre de 2005 y 30 de julio de 2007, otorgadas ante el Notario Público de Santiago doña Olimpia Schneider Moenne-Loccoz, la primera, y don René Benavente Cash, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
