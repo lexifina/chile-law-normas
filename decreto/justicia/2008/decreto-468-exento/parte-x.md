@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Andino Club Pamir A.C.P." con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto supremo de Justicia Nº3.588, de 21 de julio de 1959, en los términos que da testimonio el instrumento protocolizado bajo el Nº400, de fecha 30 de agosto de 2007, ante el Notario Público de Santiago, don Clovis Toro Campos.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo Andino Club Pamir, ACP".
+3.- Remítase copia del presente decreto al Instituto Nacional de Deportes de Chile.

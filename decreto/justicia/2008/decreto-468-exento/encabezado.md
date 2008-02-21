@@ -1,0 +1,4 @@
+APRUEBA REFORMAS DE ESTATUTOS A "ANDINO CLUB PAMIR A.C.P." DE SANTIAGO
+Santiago, 31 de enero de 2008.- Hoy se decretó lo que sigue:
+Núm. 468 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo de Justicia Nº 110, de 1979, publicado en el Diario Oficial de 20 de marzo de 1979, y sus modificaciones, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, en el decreto supremo Nº782, de 2003, modificado por los decretos supremos Nº800, de 2003; Nº1.191, de 2003 y Nº1.034, de 2004, todos de Justicia; en la resolución Nº 520, de 1996, modificada por resolución Nº 661, de 2002, publicada en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República; en la ley Nº19.712 y su Reglamento, contenido en el decreto supremo Nº59, de 2001, del Ministerio Secretaría General de Gobierno,
+Decreto:
