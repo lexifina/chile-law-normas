@@ -1,0 +1,1 @@
+1º Acéptase a contar del 11 de enero de 2008, la renuncia voluntaria presentada por la señora Marisol Aravena Puelma, RUT Nº 8.679.507-8, al cargo de Subsecretaria del Ministerio de Minería, en el que fue designada por decreto supremo Nº40, de 14 de marzo de 2006.
