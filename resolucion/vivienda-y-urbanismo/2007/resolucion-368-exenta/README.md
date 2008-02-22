@@ -1,6 +1,6 @@
 # Resolución 368 EXENTA de 2007, Ministerio de Vivienda y Urbanismo: DISPONE RECURSOS DE SUBSIDIOS HABITACIONALES EN LA MODALIDAD ADQUISICION DE VIVIENDAS CONSTRUIDAS DEL FONDO SOLIDARIO DE VIVIENDA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257865&idVersion=2007-01-26>
-- Date: 2007-01-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de enero de 2007 (2007-01-26); publicada en el Diario Oficial el 26 de enero de 2007, promulgada el 19 de enero de 2007)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257865&idVersion=2008-02-22>
+- Date: 2008-02-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de febrero de 2008 (2008-02-22))
 - Text layer: html
 - Units: full text (no article headings found)
