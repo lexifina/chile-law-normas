@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Goñi Carrasco, Ministro de Defensa Nacional.- Belisario Velasco Baraona, Ministro del Interior.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Eduardo Bitrán Colodro, Ministro de Obras Públicas.- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribe para su conocimiento.- Raúl Vergara Meneses, Subsecretario de Aviación.
