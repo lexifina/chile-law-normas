@@ -1,0 +1,2 @@
+Artículo noveno: La Dirección General de Aeronáutica Civil informará anualmente al Comité Nacional de Seguridad de la Aviación Civil, los fondos asignados dentro de su presupuesto para el funcionamiento de este Comité.
+En todo aquello no regulado en el presente decreto y que afecte el funcionamiento del Comité, será el Presidente de éste quien adoptará las medidas necesarias para su solución, conforme a las normas de general aplicación y a la normativa vigente.
