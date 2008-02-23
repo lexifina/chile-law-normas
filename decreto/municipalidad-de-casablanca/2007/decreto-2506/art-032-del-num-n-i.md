@@ -1,0 +1,1 @@
+Artículo 32.- El Municipio podrá exigir periódicamente un informe de descarga, que deberá incluir los caudales afluentes, concentración de contaminantes y en general una definición completa de las características del vertido especificando las condiciones de operación. Sin perjuicio de las atribuciones que a este respecto tengan otros organismos competentes.

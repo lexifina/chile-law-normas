@@ -1,0 +1,1 @@
+Artículo 14.- Se prohíbe la construcción e instalación de antenas para telefonía celular o de telecomunicaciones en general en la zona urbana, y en la zona rural cuando se encuentren cercanas a centros poblados o afecten visiblemente el paisaje, a excepción de las usadas por los servicios públicos.

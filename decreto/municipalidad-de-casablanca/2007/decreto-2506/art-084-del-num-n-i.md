@@ -1,0 +1,1 @@
+Artículo 84.- En el caso de personas jurídicas la multa se aplicará a estas entidades, sin perjuicio de los apremios personales que corresponda respecto de la persona natural que materializó la infracción de las multas impuestas.
