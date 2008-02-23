@@ -1,0 +1,2 @@
+Artículo 23.- Aquellas iniciativas nuevas que no entren al sistema de SEIA o DIA, pero que por su envergadura o extensión sean consideradas como importantes de tener una evaluación ambiental previa por la DOM, deberán presentar sus antecedentes a la DOM para una evaluación ambiental rápida (cuyo resultado será entregado en un plazo no superior a 15 días).
+En caso que la evaluación resulte negativa el proyecto deberá someterse a evaluación ambiental en la modalidad voluntaria del SEIA.

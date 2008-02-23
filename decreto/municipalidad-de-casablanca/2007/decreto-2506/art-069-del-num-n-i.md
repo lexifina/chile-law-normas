@@ -1,0 +1,5 @@
+Artículo 69.- La entrada y circulación de vehículos en los parques será regulada de forma específica y concreta para cada uno de ellos mediante la correspondiente señalización que a tal efecto se instale en los mismos.
+a) Bicicletas.- Las bicicletas podrán transitar por los parques, plazas o jardines públicos, en las calzadas donde esté expresamente permitida la circulación de vehículos y en aquellas zonas especialmente señalizadas al efecto, siempre que no causen molestias a los demás usuarios de dichas zonas.
+b) Circulación de vehículos de transporte.- Los vehículos de transporte no podrán circular por los parques, cerrados al tráfico, salvo:
+1º.- Los destinatarios al servicio de quioscos y otras instalaciones similares, siempre que su peso sea inferior a 1.5 toneladas, y en horas que se indiquen para el reparto de mercancías.
+2º.- Los vehículos al servicio del Municipio, así como los de sus proveedores debidamente autorizados, y los que transporten elementos, herramientas o personal de la Dirección de Aseo y Ornato.

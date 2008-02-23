@@ -1,0 +1,1 @@
+Artículo 76.- Queda prohibido regalar, vender o mover de las casas contaminadas con termita de cualquier tipo las maderas u otros materiales de construcción provenientes de la demolición de las mismas.

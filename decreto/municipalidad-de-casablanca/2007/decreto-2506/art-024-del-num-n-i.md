@@ -1,0 +1,2 @@
+Artículo 24.- Se prohíbe ubicar en la zona urbana de la Comuna mataderos, lecherías, criaderos de aves u ganado mayor y menor o en zonas rurales ubicados a menos de 1000 metros de centros poblados si generan excesivo mal olor o insectos.
+De igual manera se prohíbe tener por casa ubicadas en estas zonas más de 2 perros o gatos adultos. En todo caso cualquier animal que se considere doméstico deberá ser registrado y su dueño tendrá la obligación que esto así ocurra, el registro se hará anualmente.
