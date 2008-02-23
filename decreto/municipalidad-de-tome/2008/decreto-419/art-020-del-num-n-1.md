@@ -1,0 +1,1 @@
+Artículo 20º.- Esta oficina tiene por objeto ingresar la correspondencia dirigida al municipio a través del Alcalde; recoger las inquietudes de los ciudadanos, e ingresar las denuncias que se señalan más adelante, sugerencias y reclamos pertinentes.

@@ -1,0 +1,1 @@
+Artículo 45º.- Todo ciudadano tiene derecho a informarse de las decisiones que adopte la autoridad comunal, salvo las excepciones calificadas por la propia autoridad. Para tal efecto, la Municipalidad se procurará los medios para entregar la información que considere oportuna y conforme a sus recursos económicos.

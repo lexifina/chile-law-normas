@@ -1,0 +1,1 @@
+Artículo 36º.- Las organizaciones comunitarias no persiguen fines de lucro por ser instituciones de cooperación entre los vecinos y entre éstos con la Municipalidad para resolver problemas comunes de la unidad vecinal o de la comuna. No representan intereses políticos ni partidistas y no pueden ser instrumento para tal finalidad por sus dirigentes.
