@@ -1,0 +1,1 @@
+Artículo 25.- Las chimeneas que por su funcionamiento provoquen impactos negativos sobre la calidad del aire de su entorno inmediato, deberán paralizar su funcionamiento hasta mejorar la calidad de las emisiones. En el caso de las fuentes móviles de emisión atmosférica no se permitirá la presencia de vehículos que manifiestamente empeoren la calidad del aire.

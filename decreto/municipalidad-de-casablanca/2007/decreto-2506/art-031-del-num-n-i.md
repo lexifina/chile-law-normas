@@ -1,0 +1,2 @@
+Artículo 31.- El Municipio podrá realizar labores de inspección y control de las instalaciones y su vertido (incluidas las plantas de tratamiento) consistiendo en: revisión de instalaciones, comprobación de libros de registros, toma de muestras o análisis in situ, levantamiento de acta de inspección y cualquier otro tópico relevante con el vertido.
+Sin perjuicio de las atribuciones que a este respecto tengan otros organismos competentes.

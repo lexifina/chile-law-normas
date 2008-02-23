@@ -1,0 +1,1 @@
+Artículo 77.- En zonas consideradas contaminadas con termita subterránea, y ante cualquier nueva construcción se deberá contar con una barrera química autorizada previa construcción de radieres o cimientos. Se deberá informar el momento de su colocación a la DOM.

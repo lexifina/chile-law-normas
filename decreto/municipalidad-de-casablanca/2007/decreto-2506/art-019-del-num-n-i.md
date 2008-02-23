@@ -1,0 +1,1 @@
+Artículo 19.- Para la fabricación de carbón de espino se deberá presentar solicitud a la unidad ambiental municipal por cuanto el espino es una especia protegida (flora nativa). En esta solicitud se expresará cantidad promedio a producir, y plan de manejo del recurso debidamente autorizado. La reposición deberá ser dentro de los límites comunales.
