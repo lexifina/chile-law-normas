@@ -1,0 +1,1 @@
+Artículo 28.- Todas las aguas residuales domésticas deberán verterse a la red de alcantarillado. En caso de no existir deberán ser evacuados a través de un sistema autónomo de saneamiento, previamente autorizado por la Autoridad Sanitaria. Asimismo se prohíbe la construcción de letrinas sanitarias con descarga a cursos de agua.

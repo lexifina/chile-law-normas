@@ -1,0 +1,1 @@
+Artículo 36.- La Municipalidad será la encargada de aprobar el circuito urbano y rural, la hora de recolección propuesta por la empresa contratada, para la recolección de residuos sólidos domiciliarios.

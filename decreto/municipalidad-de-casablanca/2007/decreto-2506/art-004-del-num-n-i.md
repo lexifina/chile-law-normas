@@ -1,0 +1,1 @@
+Artículo 4.- La Municipalidad estará facultada para realizar inspecciones, pruebas, mediciones y análisis de niveles de contaminación o coordinarse con los organismos del Estado que tenga competencia o bien podrá solicitar a otras entidades gubernamentales competentes, para un adecuado cumplimiento de la Ordenanza.
