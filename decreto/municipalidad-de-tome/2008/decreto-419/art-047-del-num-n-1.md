@@ -1,0 +1,1 @@
+Artículo 47º.- Las organizaciones comunales con personalidad jurídica vigente, podrán proponer la ejecución de actividades propias de la competencia municipal, con financiamiento compartido que no persigan fines de lucro. Para este efecto deberán postular a subvención municipal.
