@@ -1,0 +1,1 @@
+Artículo 44.- Los propietarios de establos o caballerizas harán por su propia cuenta el manejo o transporte de estiércol y desperdicios, pero si los conservan para venderlos para abono de la tierra deberán depositarlos en lugares que deberán cumplir con los requisitos de higiene y salubridad previa autorización de la Autoridad Sanitaria para constituir una Planta de Compostaje.
