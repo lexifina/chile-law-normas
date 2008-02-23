@@ -1,0 +1,1 @@
+Artículo quinto: El Comité realizará, como mínimo, una sesión al año, siendo convocada por su Presidente. En casos determinados, podrán sesionar extraordinariamente a requerimiento de a lo menos dos de los integrantes.
