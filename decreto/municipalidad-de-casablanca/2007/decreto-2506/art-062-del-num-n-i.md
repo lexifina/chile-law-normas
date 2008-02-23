@@ -1,0 +1,1 @@
+Artículo 62.- Queda prohibido botar escombros u otros materiales en los bienes nacionales de uso público, los cuales sólo se podrán almacenar temporalmente en la vía pública, previo permiso municipal y pago del derecho respectivo.

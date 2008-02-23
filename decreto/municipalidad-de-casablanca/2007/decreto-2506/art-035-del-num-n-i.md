@@ -1,0 +1,1 @@
+Artículo 35.- Se deberá en forma obligatoria hacer una declaración de todo pozo o noria construida en cada propiedad pública o privada, declarando su posición geo referenciada, profundidad y caudal. En todo caso deberá igualmente contar con los derechos de agua correspondientes para dicha construcción.

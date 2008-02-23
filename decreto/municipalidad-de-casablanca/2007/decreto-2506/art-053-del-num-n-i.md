@@ -1,0 +1,1 @@
+Artículo 53.- Los comerciantes ambulantes que usen un medio de transporte para su actividad, deberán estar provistos de recipientes para depositar los desperdicios de las mercancías o artículos que expendan al público y mantener limpio ese medio.

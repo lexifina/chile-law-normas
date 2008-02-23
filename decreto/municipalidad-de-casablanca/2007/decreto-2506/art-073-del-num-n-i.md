@@ -1,0 +1,1 @@
+Artículo 73.- Los inmuebles a ser demolidos deberán ser previamente desratizados, a lo menos 30 días antes de empezar la faena, por empresas autorizadas las cuales serán fiscalizadas por la Dirección de Salud e Higiene Ambiental de la Municipalidad, sin perjuicio de las atribuciones que al respecto tiene la Autoridad Sanitaria.

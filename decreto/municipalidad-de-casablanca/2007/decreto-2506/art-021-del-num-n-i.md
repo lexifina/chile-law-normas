@@ -1,0 +1,1 @@
+Artículo 21.- Queda prohibida la tala del bosque nativo aun cuando se encuentren en propiedad privada sin solicitar autorización de la Unidad Ambiental Municipal, presentando un plan de manejo del mismo, sin perjuicio de las competencias que para este caso tiene CONAF u otra entidad.

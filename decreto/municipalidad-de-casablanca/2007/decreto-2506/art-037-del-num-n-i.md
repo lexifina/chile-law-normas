@@ -1,0 +1,1 @@
+Artículo 37.- La municipalidad o la empresa por ella contratada será la única encargada de la disposición final de los residuos domiciliarios, entendiéndose por tal la que resulta del transporte de los residuos hacia el relleno sanitario u otro sistema de acopio o tratamiento, dispuesto por el municipio en conformidad a la normativa legal vigente.

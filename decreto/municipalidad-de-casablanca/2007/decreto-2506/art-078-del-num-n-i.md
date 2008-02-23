@@ -1,0 +1,1 @@
+Artículo 78.- La fiscalización del cumplimiento de la presente Ordenanza depende del cuerpo de inspectores municipales, sin perjuicio de lo cual la Municipalidad solicitará la intervención de Carabineros cuando fuera necesario.
