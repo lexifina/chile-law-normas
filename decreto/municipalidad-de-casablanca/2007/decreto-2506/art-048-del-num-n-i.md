@@ -1,0 +1,1 @@
+Artículo 48.- Queda también prohibido almacenar o disponer temporalmente basuras o desperdicios, de cualquier naturaleza, en los predios particulares, sin previa autorización de la Autoridad Sanitaria.

@@ -1,0 +1,1 @@
+Artículo 61.- Se prohíbe botar papeles, basuras de cualquier tipo y en general, toda clase de objetos, desechos en la vía pública, parques jardines o en los cauces naturales o artificiales; sumideros y otras obras de evacuación de aguas lluvia o de regadío así como en acequias, esteros o canales

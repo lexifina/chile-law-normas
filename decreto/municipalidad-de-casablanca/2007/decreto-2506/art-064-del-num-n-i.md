@@ -1,0 +1,1 @@
+Artículo 64.- Los lugares a que se refiere la presente Ordenanza, por su calificación de bienes de dominio y uso público, no podrán ser objeto de privatización de su uso en actos organizados que, por su finalidad, contenido, características o fundamento, presuponga la utilización de tales recintos con fines particulares, en detrimento de su propia naturaleza y destino.

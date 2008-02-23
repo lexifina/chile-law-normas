@@ -1,0 +1,1 @@
+Artículo 59.- Los propietarios o encargados de establecimientos comerciales o industriales que tuvieren vitrinas, aparadores, ventanas, escaparates o cualquier otro medio para exponer sus artículos a la vista del público, cuidarán de que los vidrios y cristales estén siempre limpios.

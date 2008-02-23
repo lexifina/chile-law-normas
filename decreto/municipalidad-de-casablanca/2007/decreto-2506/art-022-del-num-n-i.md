@@ -1,0 +1,1 @@
+Artículo 22.- Queda prohibida la introducción de controles biológicos sin informar en forma previa a la unidad ambiental, donde se expresará tipo de control biológico a introducir, vida media, hábitat normal y empresa que asesora. Sin perjuicio de la información anterior se deberá contar con la autorización previa del Servicio Agrícola y Ganadero y demás entidades competentes.

@@ -1,0 +1,2 @@
+Artículo 2.- La presente ordenanza tendrá por objeto establecer un marco normativo que regule, proteja y conserve el medio ambiente, contribuyendo al mejoramiento de la calidad de vida de los habitantes de la comuna, fomentando el respeto y la protección a la vida humana, animal, vegetal y el equilibrio ecológico existente en la comuna.
+De esta manera se pretende reguardar el derecho constitucional de los habitantes de la comuna a vivir en un ambiente libre de contaminación y conminarlos a valorar la conservación del patrimonio ambiental de la comuna de Casablanca.
