@@ -1,0 +1,1 @@
+Artículo 19º.- De conformidad con lo dispuesto en el artículo 98 de la Ley Orgánica Constitucional de Municipalidades, este municipio mantendrá en funcionamiento una oficina de partes, reclamos, sugerencias e informaciones, la cual se denominará "Oficina de Partes" y se encontrará abierta a la comunidad en general.

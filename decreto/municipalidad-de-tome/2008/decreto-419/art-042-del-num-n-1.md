@@ -1,0 +1,1 @@
+Artículo 42º.- Las Juntas de Vecinos son competentes para absolver las consultas del municipio acerca del otorgamiento, renovación y traslado de las patentes de alcoholes, según lo dispuesto en el artículo 58º letra n) de la ley Nº 19.602.
