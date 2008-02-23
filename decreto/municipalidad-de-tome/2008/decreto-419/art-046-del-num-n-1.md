@@ -1,0 +1,1 @@
+Artículo 46º.- La Municipalidad podrá generar información respecto de actividades y eventos a través de los medios de comunicación que existan en la comuna, sin perjuicio de que se entregue información en alguna sesión ordinaria de Concejo, salvo que dos tercios de concejales presentes acuerden que la respectiva sesión sea secreta.

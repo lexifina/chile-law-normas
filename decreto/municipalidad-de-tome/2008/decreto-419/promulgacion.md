@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial de la República y transcríbase la presente Ordenanza a las Direcciones, Departamentos y Oficinas Municipales, quedando una copia de ésta en Secretaría Municipal; posteriormente, archívese.- Eduardo Aguilera Aguilera, Alcalde.- Eduardo Henríquez Salinas, Abogado Secretario Municipal.
