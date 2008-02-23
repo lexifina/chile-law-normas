@@ -1,0 +1,1 @@
+Artículo 47: Se prohíbe seleccionar o extraer parte de la basura que permanece en las bolsas o recipientes para su retiro en la vía pública o en el vertedero municipal. A excepción de aquellos que cuenten con la autorización sanitaria y el permiso municipal correspondiente.
