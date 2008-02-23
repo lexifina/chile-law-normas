@@ -1,0 +1,1 @@
+Artículo 33º.- En esta materia y sin perjuicio de las disposiciones ya indicadas, la realización de plebiscitos comunales se regirá por lo dispuesto en el artículo 104 de la Ley Orgánica Constitucional de Municipalidades.

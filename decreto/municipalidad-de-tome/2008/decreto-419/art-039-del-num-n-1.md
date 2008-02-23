@@ -1,0 +1,1 @@
+Artículo 39º.- Tienen un patrimonio propio e independiente de los asociados individualmente considerados. Los efectos de los contratos y convenios que celebre, sólo crean derechos y obligaciones para ellas y no para los asociados, a menos que las tengan en su carácter de representantes.

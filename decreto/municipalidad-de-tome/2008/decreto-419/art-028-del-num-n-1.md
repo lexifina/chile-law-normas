@@ -1,0 +1,2 @@
+Artículo 28º.- El alcalde dictará un decreto convocando a plebiscito dentro del décimo día de adoptado el acuerdo del Concejo o de recepcionado oficialmente el requerimiento del Concejo o de los ciudadanos, en la forma señalada en artículo anterior.
+Este decreto contendrá la o las materias sometidas a plebiscito. Además señalará la fecha de su realización, debiendo efectuarse, en todo caso, no antes de sesenta ni después de noventa días, contados desde la publicación de dicho decreto en el Diario Oficial.

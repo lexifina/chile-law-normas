@@ -1,0 +1,1 @@
+Artículo 12º.- Estas audiencias podrán ser decretadas por el Alcalde, acordadas por el Concejo por dos tercios de sus miembros en ejercicio o solicitadas por un número de al menos 100 ciudadanos, de conformidad con los requisitos que se señalan a continuación:

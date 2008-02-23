@@ -1,0 +1,1 @@
+Artículo 8º.- Los consejeros durarán cuatro años en sus funciones. El CESCO será presidido por el Alcalde. En ausencia de éste, presidirá el Consejo, el vicepresidente que el propio CESCO haya elegido con anterioridad de entre sus miembros.
