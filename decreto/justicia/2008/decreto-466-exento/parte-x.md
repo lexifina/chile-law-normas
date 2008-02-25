@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Seguridad Humana Sustentable, Ausencia de Miedos, Ausencia de Carencias", la que podrá usar también el nombre de "O.N.G. Seguridad Humana Sustentable", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 69, con fecha 7 de diciembre de 2007, en la Notaría Pública de Talcahuano de don Ernesto Valenzuela Norambuena.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
