@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del 4 de enero de 2008, como Intendente titular de la Región Metropolitana, grado 1ºA de la EUR. del Escalafón del Servicio de Gobierno Interior, a don Álvaro Erazo Latorre (7.046.842-5), quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Los antecedentes personales del señor Erazo Latorre se encuentran registrados en la Contraloría General de la República.
+4.- Impútese el gasto correspondiente al ítem 05.02.01.21.01.001 del Presupuesto del Servicio de Gobierno Interior.
