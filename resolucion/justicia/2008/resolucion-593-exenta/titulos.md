@@ -1,0 +1,6 @@
+2.- Subsista en todo lo que no contravenga al presente acto, el contenido de las resoluciones arancelarias previas.
+TÍTULO PRIMERO "CONCEPTOS Y DEFINICIONES"
+TÍTULO SEGUNDO .ARANCEL DE LOS SERVICIOS.
+TÍTULO TERCERO .DEL PROCEDIMIENTO.
+TÍTULO CUARTO .DE LAS IMPUGNACIONES A LA RESOLUCIÓN QUE FIJA EL MONTO A PAGAR.
+TÍTULO QUINTO .DEL PAGO.
