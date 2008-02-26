@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto "Evaluación, Diseño e Implementación de un Sistema de Protección Social", suscrito en Santiago, con fechas 20 de septiembre y 6 de noviembre de 2007; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
