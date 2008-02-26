@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto "Apoyo al Fortalecimiento de la Calidad de la Educación", suscrito, en Santiago, con fechas 29 de noviembre y 20 de diciembre de 2007; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
