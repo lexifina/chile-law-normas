@@ -1,0 +1,1 @@
+Artículo único:.- Promúlgase el Acuerdo en Materia de Cooperación Económica y Técnica entre la República de Chile y la República de Indonesia, suscrito en Yakarta, el 28 de abril de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
