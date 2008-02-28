@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Patrimonio y Paisaje", que también podrá usar el nombre de "Patrimonio y Paisaje", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de enero y 5 de septiembre de 2007, ambas otorgadas en la Notaría Pública de Buin, de don Rubén Bravo Valenzuela.
