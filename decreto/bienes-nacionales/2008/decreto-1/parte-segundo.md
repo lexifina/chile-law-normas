@@ -1,0 +1,2 @@
+Artículo segundo: Nómbrase como titular, a contar del 11 de enero de 2008, a don Neftalí Carabantes Hernández (RUN. 8.608.030-3), abogado, en el cargo de Subsecretario de Bienes Nacionales, Autoridad de Gobierno, Grado C, con residencia en Santiago, quien por razones de buen servicio deberá asumir de inmediato sus funciones.
+Asimismo, el señor Carabantes Hernández, tendrá derecho a percibir el monto señalado en el artículo 19º de la ley 19.185 de 1992.
