@@ -1,0 +1,1 @@
+Artículo 3º.- Con el objeto de dar cumplimiento a lo dispuesto en el artículo precedente, los Municipios deberán depositar el valor del arancel que les sea pagado por los infractores, en la cuenta corriente bancaria del 'Consorcio Indecs/Adexus' o en la que éste indique al Ministerio de Transportes y Telecomunicaciones.
