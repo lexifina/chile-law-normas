@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 7 de enero de 2008, la renuncia presentada por don Alvaro Fernando Erazo Latorre, C. N. de Id. Nº 7.046.842-5, al cargo de Director del Consejo Directivo del Banco del Estado de Chile.
