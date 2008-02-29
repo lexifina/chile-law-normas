@@ -1,0 +1,3 @@
+1º Autorízase a la empresa Lenor Chile Ltda., RUT 76.955.780-6, con domicilio en Av. Santa Elena Nº 2392, oficina Nº 608, comuna de San Joaquín, representada por el Sr. Julio H. Made, como Organismo de Certificación para otorgar los certificados de aprobación de seguridad, de los productos eléctricos individualizados en el considerando 1º de la presente resolución exenta, bajo el código Nº 04 para productos eléctricos.
+2º La presente resolución será válida mientras el Organismo de Certificación cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+3º La presente resolución entrará en vigencia una vez que ésta haya sido publicada en el Diario Oficial por cuenta del interesado.
