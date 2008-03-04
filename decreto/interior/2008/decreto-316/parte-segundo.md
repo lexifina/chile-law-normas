@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que el adelanto de la hora oficial de Chile Insular Occidental dispuesta en el decreto supremo 1.142 de 1980, modificado por el D.S. 61 de 1982, ambos del Ministerio del Interior, durará en lo que respecta al año 2008, hasta las 24 hrs. del último sábado del mes de marzo.
