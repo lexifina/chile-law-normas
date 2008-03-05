@@ -1,0 +1,3 @@
+Nómbrase, a contar del 14 de enero de 2008, a don René David Navarro Albiña, RUT: 13.015.942-7, como Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
+La persona que por este decreto se nombra, tendrá derecho a percibir la asignación profesional correspondiente al grado 4º de la E.U.S., y asumirá sus funciones sin esperar la total tramitación del presente documento, por razones impostergables de buen servicio.
+El señor Navarro Albiña está obligado a rendir fianza equivalente a dos años de sueldo.
