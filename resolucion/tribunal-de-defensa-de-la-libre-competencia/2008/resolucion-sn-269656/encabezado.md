@@ -1,0 +1,2 @@
+CONSULTA DE ARMASUR A.G., SOBRE MODIFICACIÓN DE PRECEPTOS LEGALES EN EL MERCADO DE CRUCEROS MARÍTIMOS TURÍSTICOS
+En los autos Rol NC Nº 244-08, caratulados "Consulta de Armasur A.G., sobre modificación de preceptos legales en el mercado de cruceros marítimos turísticos", el Tribunal de Defensa de la Libre Competencia, con fecha treinta de enero de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
