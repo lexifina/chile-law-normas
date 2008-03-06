@@ -1,0 +1,1 @@
+Anótese, comuníquese a las empresas generadoras y concesionarias de servicio público de distribución del SIC y publíquese en el Diario Oficial.- Rodrigo Iglesias Acuña, Secretario Ejecutivo Comisión Nacional de Energía.
