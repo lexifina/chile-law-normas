@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Evangélica Amigos de Jesús", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de noviembre de 2005 y 4 de septiembre de 2007, otorgada ante la Notario Público de Lota, doña Miriam de Lourdes López Toledo, Suplente de la Titular doña Mariana Cristina Abuter Game, la primera, y don Raúl Iván Perry Pefaur, la última.
