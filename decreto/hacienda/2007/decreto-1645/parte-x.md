@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 5 de diciembre de 2007, la renuncia presentada por don Francisco Vidal Salinas, C.N. de Id. Nº 6.551.646-2, al cargo de Director del Consejo Directivo del Banco del Estado de Chile.
