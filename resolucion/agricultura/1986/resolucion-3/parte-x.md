@@ -2,7 +2,7 @@ Desígnase como Receptores Judiciales para que permanentemente practiquen las si
 I-II Región
 - Abel Montoya Araya.
 IV Región
-- Pedro Humberto Estay Contreras.
+- ELIMINADO
 - Guillermo Ernesto Cortés Reyes.
 VI Región
 - Samuel Morales Farías.
