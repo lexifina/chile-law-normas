@@ -1,0 +1,1 @@
+Artículo 2º.- La coherencia antes mencionada se funda en el hecho que una misma empresa es la que provee el servicio de distribución y los servicios no consistentes en suministro de energía, por lo cual los estudios de costo deben considerar que es una la empresa que produce ambos servicios.
