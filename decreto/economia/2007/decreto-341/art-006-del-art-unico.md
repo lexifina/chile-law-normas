@@ -1,0 +1,1 @@
+Artículo 6º.- Dentro del plazo de quince días contados desde la recepción por parte de las empresas de las Bases Técnicas Preliminares antes referidas, las que además serán publicadas en el sitio de dominio electrónico de la Comisión, las empresas distribuidoras podrán presentar a la Comisión sus observaciones a dichas bases.

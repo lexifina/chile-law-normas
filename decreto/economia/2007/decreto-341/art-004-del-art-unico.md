@@ -1,0 +1,1 @@
+Artículo 4º.- La adjudicación del estudio de costos mencionado en el artículo anterior deberá efectuarse en los plazos que correspondan, de forma de dar cabal cumplimiento a lo señalado en el artículo 188º de la ley.

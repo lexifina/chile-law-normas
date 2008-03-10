@@ -1,0 +1,1 @@
+Artículo 10.- El estudio correspondiente será licitado y supervisado por la Comisión. La licitación se llevará a cabo de acuerdo con la ley Nº 19.886 y con las normas legales y administrativas vigentes para estos efectos. Asimismo, la adjudicación del estudio se llevará a cabo en conformidad a las normas legales y reglamentarias vigentes.
