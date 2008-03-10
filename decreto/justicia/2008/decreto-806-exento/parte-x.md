@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Cultural Sinceridad", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de junio y 29 de diciembre de 2006, 9 de agosto y 27 de noviembre de 2007, otorgadas ante los Notario Públicos de Santiago, don Sergio Carmona Barrales, la primera, y don Félix Jara Cadot, las últimas.
