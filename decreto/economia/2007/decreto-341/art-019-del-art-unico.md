@@ -1,0 +1,1 @@
+Artículo 19.- A más tardar dentro de los treinta días siguientes a la publicación del decreto que fija los precios no consistentes en suministro de energía a que se refiere el número cuatro del artículo 147º de la ley, la Comisión deberá hacer públicos, por un medio electrónico, los contenidos básicos del estudio de costos y los antecedentes relevantes del proceso.

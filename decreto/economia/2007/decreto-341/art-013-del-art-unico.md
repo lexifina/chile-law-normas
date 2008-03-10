@@ -1,0 +1,1 @@
+Artículo 13.- La Comisión, en un plazo máximo de tres días contados desde la recepción conforme del estudio encargado por la misma, deberá publicar el capítulo correspondiente a los servicios no consistentes en suministro de energía de dicho estudio en su sitio de dominio electrónico y comunicarlo a las empresas distribuidoras, vía correo electrónico.
