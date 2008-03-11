@@ -1,0 +1,1 @@
+Artículo 1º La primera elección de los integrantes del Consejo Administrativo se llevará a efecto dentro de los noventa días siguientes a la fecha de la publicación del presente Estatuto y asumirán a contar del día 1º del mes siguiente al que se realizó la votación.
