@@ -1,0 +1,5 @@
+DECLARA ZONA DE ESCASEZ A LAS CUENCAS DE LOS RÍOS QUE INDICA, UBICADOS EN LAS REGIONES DE COQUIMBO Y DEL MAULE
+Núm. 134.- Santiago, 5 de febrero de 2008.- Vistos: El informe Técnico "Segunda Calificación Cuencas en Situación de Extraordinaria Sequía", de febrero 2008, de la Dirección General de Aguas; la resolución D.G.A.
+Nº39, de 9 de febrero de 1984; el decreto supremo del Ministerio Secretaría General de la Presidencia Nº19, de 22 de enero de 2001; las facultades que me concede el artículo 314 inciso 1º del Código de Aguas; y
+Considerando: Que, la cuenca del río Quilimarí, ubicado en la provincia de Choapa, de la región de Coquimbo; y la cuenca del río Mataquito en la provincia de Curicó y Talca, ubicado en la región del Maule, se encuentra actualmente afectadas por una sequía de carácter extraordinaria, de acuerdo a la calificación previa realizada por el Informe Técnico "Segunda Calificación Cuencas en Situación de Extraordinaria Sequía", de febrero 2008 de la Dirección General de Aguas,
+Decreto:
