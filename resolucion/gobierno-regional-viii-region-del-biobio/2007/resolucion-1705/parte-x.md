@@ -1,0 +1,3 @@
+Promúlgase el Plan Regulador Comunal de Los Álamos de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Planos PRCLA-01 y PRCLA- 02 confeccionado a escala 1:5.000 por la Municipalidad de Los Álamos, documentos que por la presente resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Los Álamos.
+Publíquese la presente resolución y el texto completo de la Ordenanza Local en el Diario Oficial de la República de Chile, un extracto de ambos en un diario de mayor circulación en la comuna y archívese ambos planos en el Conservador de Bienes Raíces respectivo.
