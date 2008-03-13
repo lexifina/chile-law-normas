@@ -1,0 +1,1 @@
+Artículo segundo: Dejáse sin efecto el decreto exento Nº 1.148 de 2001, del Ministerio del Interior, en la parte que autoriza al vehículo placa patente UR.7663-1, de la dotación del Servicio Electoral, para circular los días sábados en la tarde, domingos y festivos y que fuera dado de baja por resolución exenta Nº 95 de 2008, de ese Servicio.
