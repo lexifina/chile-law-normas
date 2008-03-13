@@ -3,7 +3,7 @@ Dichas vías, cuyos tramos y sentidos de circulación de exclusividad se describ
 a) EJE SANTA ROSA - MAC IVER
 Vía Desde Hasta Sentido Vía
 Exclusiva
-Av. Santa Rosa Lo Ovalle Placer Ambos sentidos
+Eliminado.
 Av. Santa Rosa Placer Av. Libertador Habitual S-N
 Bernardo
 O'Higgins
