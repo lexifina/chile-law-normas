@@ -1,0 +1,7 @@
+1.- Establécense como pistas de uso exclusivo para buses de transporte público urbano de pasajeros, aquellas del costado izquierdo de la calzada de Av. San Francisco, según sentido de circulación habitual norte- sur, entre Placer y Carlos Silva Vildósola, de las comunas de San Miguel y Santiago.
+2.- Podrán también excepcionalmente circular en las referidas pistas:
+a) Vehículos de emergencia, de Gendarmería de Chile y del Programa de Fiscalización de la Subsecretaría de Transportes que estén destinados a labores de fiscalización y control.
+b) Vehículos de uso municipal asignados a cumplir funciones de apoyo a la función policial, siempre que se encuentren debidamente identificados.
+c) Vehículos utilizados por la inspección fiscal del "Contrato de Concesión Habilitación Corredor de Transporte Público Av. Santa Rosa Sector Alameda - A. Vespucio", que se encuentren debidamente identificados como tales y, aquellos vehículos del concesionario de dicha obra, destinados a labores de mantención de la misma, siempre que estos circulen con la señalética identificatoria que corresponda.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley N°18.290.
+4.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
