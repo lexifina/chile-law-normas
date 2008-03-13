@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA A PERSONA QUE INDICA
+Núm 2.- Santiago, 14 de enero de 2008.- Visto: El D.F.L. Nº 241, de 1960, Estatuto Orgánico de la Junta de Aeronáutica Civil; el DFL (H) Nº 29 publicado en el Diario Oficial del 16.03.2005, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.834, de 1989, sobre Estatuto Administrativo, la resolución Nº 55 de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520 de 1996, ambas de la Contraloría General de la República; la Ley Nº 19.254, de 1993, de Ministerio de Transportes y Telecomunicaciones, que fijó la Planta de la Junta de Aeronáutica Civil; el decreto Nº 95, de fecha 1 de mayo de 2006, de la Junta de Aeronáutica Civil, que nombra Secretario General; y
+Considerando: La renuncia voluntaria presentada por don Jorge Frei Toledo, al cargo Secretario General, Jefe Superior del Servicio, Grado 2º E.U.S., a contar del 11 de enero de 2008,
+Decreto:
