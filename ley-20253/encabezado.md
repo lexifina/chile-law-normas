@@ -1,0 +1,4 @@
+LEY NÚM. 20.253
+MODIFICA EL CÓDIGO PENAL Y EL CÓDIGO PROCESAL PENAL EN MATERIA DE SEGURIDAD CIUDADANA, Y REFUERZA LAS ATRIBUCIONES PREVENTIVAS DE LAS POLICÍAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
