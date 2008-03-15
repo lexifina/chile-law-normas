@@ -1,0 +1,1 @@
+Artículo sexto: La incorporación de nuevas comunas para la implementación y ejecución en el territorio de su jurisdicción del Programa de Seguridad y Participación Ciudadana, deberá ajustarse a lo establecido en las Leyes de Presupuesto para el Sector Público de cada año.
