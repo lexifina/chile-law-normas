@@ -1,0 +1,1 @@
+Artículo único.- Determínase como Subrogante de la Secretaría Regional Ministerial de Minería de la IV Región de Coquimbo, a los señores José Domingo Gómez Astudillo, Director Regional de Sernageomin, y Fernando Mercado Bravo, Seremi de Economía, por las fechas indicadas en el considerando Nº 2.
