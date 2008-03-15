@@ -1,0 +1,2 @@
+Artículo séptimo: Sustitúyese el tenor del artículo octavo, del decreto supremo Nº382, de Interior, de 23 de marzo de 2006, por el siguiente texto:
+"Artículo octavo: Los recursos transferidos a las Municipalidades con cargo al Programa de Seguridad y Participación Ciudadana, no se incorporarán al presupuesto del municipio, debiendo ser administrados en una cuenta corriente exclusiva para tal fin."
