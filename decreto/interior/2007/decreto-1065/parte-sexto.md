@@ -1,0 +1,2 @@
+Artículo sexto: Reemplácese el tenor del artículo séptimo, del decreto supremo Nº382, de Interior, de 23 de marzo de 2006, por el siguiente texto:
+"Artículo séptimo: La selección y ejecución de los proyectos financiados con recursos del "Fondo destinado a apoyar la labor de las Municipalidades en materia de seguridad pública", deberán ajustarse a las orientaciones técnicas y administrativas que serán elaboradas y aprobadas por el Ministerio del Interior."
