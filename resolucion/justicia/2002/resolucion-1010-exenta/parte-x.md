@@ -7,7 +7,8 @@ e) Las leyendas impresas en cada una de las páginas del pasaporte estarán escr
 2.- El pasaporte y el documento de viaje para extranjeros, deberán contener las siguientes menciones:
 La Página de Datos Personalizada contendrá una zona de inspección visual y otra de lectura mecánica y deberá incluir la siguiente información impresa computacionalmente:
 2.1.- Zona de Inspección Visual:
-a) Estado que lo expide: República de Chile b) Nombre del Documento: Pasaporte/Passport o Documento de Viaje/Travel Document
+a) Estado que lo expide: República de Chile
+b) Nombre del Documento: Pasaporte/Passport o Documento de Viaje/Travel Document
 c) Tipo: P o DV, según corresponda
 d) Código del país: CHL
 e) Número pasaporte o documento de viaje, según corresponda (RUN)
@@ -16,12 +17,14 @@ g) Nombre(s)
 h) Nacionalidad
 i) Número cuadernillo
 j) Fecha de nacimiento
-k) Autoridad emisora: Registro Civil e Identificación l) Sexo
+k) Autoridad emisora: Registro Civil e Identificación
+l) Sexo
 m) Lugar de nacimiento
 n) Fecha de emisión
 o) Fecha de vencimiento
 p) Firma digitalizada del titular
-q) Fotografía en colores digitalizada del titular r) Imagen fantasma de la fotografía del titular
+q) Fotografía en colores digitalizada del titular
+r) Imagen fantasma de la fotografía del titular
 2.2.- Zona de Lectura Mecánica:
 Contendrá dos líneas de 44 caracteres OCR-B
 Línea Superior:
@@ -42,3 +45,4 @@ j) Dígito verificador
 k) Dígito de verificación general
 4.- Esta resolución entrará en vigencia cuando el Servicio comience a entregar los nuevos documentos.
 Déjase sin efecto, en lo que se refiere a la emisión de nuevos pasaportes, la resolución exenta Nº 1.108 de 1989 del Servicio de Registro Civil e Identificación.
+4.- En los pasaportes ordinarios podrá no consignarse, excepcionalmente, la información relativa al lugar de nacimiento cuando este hecho no pueda ser constatado en los Registros del Servicio; cuando la respectiva inscripción se encuentre en proceso de determinación, o bien cuando ocurrido el nacimiento en el extranjero el titular así lo solicite.
