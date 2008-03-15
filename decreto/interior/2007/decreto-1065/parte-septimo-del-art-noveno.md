@@ -1,0 +1,1 @@
+Artículo séptimo: La selección y ejecución de los proyectos financiados con recursos del "Fondo destinado a apoyar la labor de las municipalidades en materia de seguridad pública", deberán ajustarse a las orientaciones técnicas y administrativas que serán elaboradas y aprobadas por el Ministerio del Interior.
