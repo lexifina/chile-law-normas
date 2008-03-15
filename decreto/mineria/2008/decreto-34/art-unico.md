@@ -1,0 +1,1 @@
+Artículo único.- Determínase como Subrogante de la Secretaría Regional Ministerial de Minería de la II Región de Antofagasta, a los señores Ramón Arestegui Gómez, Seremi de Agricultura, y Renato Agurto Vargas, Seremi de Economía.
