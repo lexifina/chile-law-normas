@@ -1,0 +1,1 @@
+Artículo octavo: Los recursos transferidos a las Municipalidades con cargo al Programa de Seguridad y Participación Ciudadana, no se incorporarán al presupuesto del municipio, debiendo ser administrados en una cuenta corriente exclusiva para tal fin.
