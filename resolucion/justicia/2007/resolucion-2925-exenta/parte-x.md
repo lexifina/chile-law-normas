@@ -1,0 +1,2 @@
+Agrégase, a la resolución exenta Nº 1.010, de fecha 22 de abril de 2002, el siguiente numeral cuarto:
+"4.- En los pasaportes ordinarios podrá no consignarse, excepcionalmente, la información relativa al lugar de nacimiento cuando este hecho no pueda ser constatado en los Registros del Servicio; cuando la respectiva inscripción se encuentre en proceso de determinación, o bien cuando ocurrido el nacimiento en el extranjero el titular así lo solicite.".
