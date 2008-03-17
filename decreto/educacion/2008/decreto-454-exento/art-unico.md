@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la Escuela Antigua de Cerro Castillo, ubicada a 3 kilómetros de la Villa Cerro Castillo, de la Comuna de Río Ibáñez, Provincia General Carrera, XI Región de Aysén del General Carlos Ibáñez del Campo y el sector delimitado por el polígono A-B-C-D-E-A, como se indica en plano adjunto que forma parte del presente decreto.
+El área protegida tiene una superficie aproximada de 3,8 hás.
