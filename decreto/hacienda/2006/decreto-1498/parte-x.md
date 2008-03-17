@@ -81,7 +81,7 @@ aprobadas en la Ley de Presupuestos, con las
 modificaciones de ingresos y de gastos, que
 procedan, tanto en la entidad otorgante como
 en el organismo receptor.
-2. Por decretos del Ministerio de Hacienda, que deberá también suscribir el Ministro del ramo correspondiente, se efectuarán:
+2. Sólo por decreto del Ministerio de Hacienda, se efectuarán:
 a) TRASPASOS, en Gastos:
 2.1 De subtítulos a subtítulos, o a sus ítem
 cuando corresponda.
@@ -124,20 +124,12 @@ corresponda.
 2.11 Modificaciones de la distribución del aporte
 fiscal libre entre los diferentes programas
 del mismo capítulo.
-No obstante, por aplicación de las normas
-señaladas en las letras a) y b) precedentes,
-el subtítulo 21 no podrá ser incrementado ni
-disminuido, debiendo éste regirse en materia
-de traspasos por la norma 1.7 de este Título.
-Asimismo, las disposiciones a que se refieren
-las letras a) y b) tampoco se aplicarán al
-subtítulo 35 el cual se regirá por las normas
-1.2 y 1.3 señaladas en el presente Título, ni
-a los demás casos que tienen normas
-específicas en los Títulos I y II del presente
-decreto.
-III. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS
-REGIONALES
+No obstante lo dispuesto precedentemente, los decretos que contengan creaciones de asignaciones identificatorias de estudios
+básicos, proyectos y programas de inversión,
+a que se refiere la norma 2.9, deberán ser
+suscritos, además, por el Ministro del ramo
+correspondiente.
+III. PROGRAMAS DE INVERSION REGIONAL DE LOS GOBIERNOS REGIONALES
 1. Por resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 1.1 Creaciones, supresiones, incrementos o
 reducciones de asignaciones identificatorias
@@ -168,8 +160,7 @@ Programas respectivos.
 Las resoluciones deberán contar con la
 visación que se disponga en el respectivo
 documento delegatorio.
-IV. TRIBUNALES REGIDOS POR LAS LEYES Nºs. 18.460 Y
-18.593
+IV. TRIBUNALES REGIDOS POR LAS LEYES Nºs. 18.460 Y 18.593
 1. Por resolución de la Dirección de Presupuestos se efectuarán:
 1.1 Creaciones, incrementos, reducciones y
 ajustes, de ingresos y gastos.
@@ -219,7 +210,8 @@ reducciones, en los casos en que éstas tengan
 asignadas cantidades.
 VI. SERVICIOS INCORPORADOS A LA GESTION MUNICIPAL
 1. Por decreto del Alcalde respectivo, con acuerdo del Concejo y con envío de copia a la Dirección de Presupuestos, se efectuarán:
-1.1 Incrementos, reducciones y ajustes, de ' ingresos y gastos.
+1.1 Incrementos, reducciones y ajustes, de
+. ingresos y gastos.
 VII. DETERMINASE que:
 a) Las normas del presente decreto que se refieren a los ítem comprenden, también, a las asignaciones en que están subdivididos o puedan subdividirse.
 b) Los decretos a que se refieren los Títulos I y II, sólo deberán ser firmados por el Ministro de Hacienda. En los casos que se incluyan materias no consideradas en dichos títulos, deberán ser firmados además por el Ministro del ramo.
