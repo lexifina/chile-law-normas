@@ -1,6 +1,6 @@
 # DFL 4: FIJA PLANTAS DEL PERSONAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=252892&idVersion=2007-10-02>
-- Date: 2007-10-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de octubre de 2007 (2007-10-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=252892&idVersion=2008-03-17>
+- Date: 2008-03-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de marzo de 2008 (2008-03-17))
 - Text layer: html
 - Units: 8
