@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar de esta fecha, como representante de la Ministra de Educación en la Fundación de Artes Visuales de Santiago, a la escritora doña María Carolina Rivas Cruz, R.U.T. Nº 6.977.513-6.
