@@ -1,0 +1,6 @@
+# Decreto 448 EXENTO de 2008, Ministerio de Educación: FIJA ARANCELES POR LOS SERVICIOS QUE SE INDICAN DURANTE EL AÑO 2008
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=269899&idVersion=2008-03-17>
+- Date: 2008-03-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de marzo de 2008 (2008-03-17); publicada en el Diario Oficial el 17 de marzo de 2008, promulgada el 31 de enero de 2008)
+- Text layer: html
+- Units: 4
