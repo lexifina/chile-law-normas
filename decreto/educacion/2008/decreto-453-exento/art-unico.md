@@ -1,0 +1,2 @@
+Artículo único: Amplíase la Zona Típica o Pintoresca de Valparaíso, declarada por decreto exento de Educación Nº 605, de 31 de agosto de 2001, conocida como Zona Típica o Pintoresca Área Histórica de Valparaíso, al sector comprendido entre los numerales 98 al 132, señalados en el plano adjunto, que forma parte del presente decreto.
+El área de ampliación protegida posee una superficie de 103.226 m2.
