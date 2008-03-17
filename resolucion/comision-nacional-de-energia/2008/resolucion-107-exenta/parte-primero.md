@@ -1,0 +1,1 @@
+Artículo primero: Modífiquese el número 1 del artículo 17º de la resolución exenta CNE Nº 386 de 2007, en el sentido de reemplazar la frase "miércoles inmediatamente anterior" por la frase "martes inmediatamente anterior".
