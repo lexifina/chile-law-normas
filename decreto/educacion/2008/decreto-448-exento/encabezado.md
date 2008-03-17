@@ -1,0 +1,3 @@
+FIJA ARANCELES POR LOS SERVICIOS QUE SE INDICAN DURANTE EL AÑO 2008
+Núm. 448 exento.- Santiago, 31 de enero de 2008.- Visto: Lo dispuesto en el artículo 10º de la Ley Nº 18.267; en el artículo 19 de la Ley Nº 18.956; Ley Nº 20.129; Decreto con Fuerza de Ley Nº 1, de 2005, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.962, Orgánica Constitucional de Enseñanza; Decretos Leyes Nºs. 401, de 1974 y 2.136, de 1978; Decreto Supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; Resolución Nº 520, de 1996 de la Contraloría General de la República; y en los artículos 32 Nº6 y 35 de la Constitución Política de la República de Chile,
+Decreto :
