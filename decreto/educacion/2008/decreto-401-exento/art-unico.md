@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la calzada de la calle Antonio Ricaurte, ubicada entre las calles 10 de Julio Huamachuco por el sur, y Argomedo por el norte, en la comuna y provincia de Santiago, Región Metropolitana.
+El área protegida tiene una superficie aproximada de 1.320 m2., como se señala en el polígono A-B-C-D-E-F-G-H-I-J-K-L-M-N-Ñ-O-P-Q-R-S-T-A que se grafica en el plano adjunto, que forma parte del presente decreto.
