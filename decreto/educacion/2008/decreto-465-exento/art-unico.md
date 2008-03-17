@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el inmueble conocido como Casa Abaroa, ubicado en calle Carrera Nº 1715, comuna y provincia de Antofagasta, Región de Antofagasta, y su predio, delimitado por el polígono A-B-C-D-A, según se detalla en plano que se adjunta y que forma parte del presente decreto.
