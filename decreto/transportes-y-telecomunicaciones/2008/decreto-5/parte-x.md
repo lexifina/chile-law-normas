@@ -1,0 +1,1 @@
+Acéptase, a contar del 9 de enero de 2008, la renuncia voluntaria a doña Karina Alejandra Vargas Brizuela, RUT: 13.422.337-5, al cargo de Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
