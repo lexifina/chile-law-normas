@@ -1,0 +1,1 @@
+Artículo tercero: Compleméntase el decreto supremo de Educación Nº 746, de 05 de octubre de 1977, que declaró Monumento Histórico el Teatro Municipal de Pisagua, en el sentido de fijar los límites del área protegida al polígono señalado con las letras C, D, E, F, C, y que posee una superficie de 1.180,12 m2, como se indica en el plano adjunto que forma parte del presente decreto.
