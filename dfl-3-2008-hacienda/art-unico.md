@@ -1,0 +1,1 @@
+Artículo único: Créanse en la planta de personal de Directivos afectos al artículo 8º de la ley Nº 18.834 del Ministerio de Educación, fijada por el artículo 4º del decreto con fuerza de ley Nº 4, de 2006, del Ministerio de Educación, seis cargos de Jefes de Departamento, grado 8º.
