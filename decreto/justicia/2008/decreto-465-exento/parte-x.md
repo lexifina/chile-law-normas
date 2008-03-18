@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Adulto Mayor de la Provincia de Cachapoal", que podrá usar el nombre de "Camca", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.186, con fecha 24 de septiembre de 2007, ante el Notario Público de Rancagua, don Jaime Bernales Valenzuela.
