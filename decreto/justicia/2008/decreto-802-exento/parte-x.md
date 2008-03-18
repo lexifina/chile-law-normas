@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Federación de Clubes de Leones del Distrito T - Tres", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de marzo, 4 de septiembre y 31 de diciembre de 2007, todas otorgadas en la Notaría Pública de Los Ángeles, de don Axel Rolando Montero Burgueño.
