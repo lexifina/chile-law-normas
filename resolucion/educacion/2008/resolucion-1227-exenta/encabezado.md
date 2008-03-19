@@ -1,0 +1,7 @@
+FIJA PARA EL AÑO 2008 LA DISTRIBUCIÓN REGIONAL DE CUPOS PARA PERCIBIR LA ASIGNACIÓN DE EXCELENCIA PEDAGÓGICA ESTABLECIDA EN LA LEY Nº 19.715
+Núm. 1.227 exenta.- Santiago, 15 de febrero de 2008.- Considerando:
+Que la ley Nº 19.715 otorgó un mejoramiento especial de remuneraciones para los profesionales de la educación, siendo parte de él la creación de una Asignación de Excelencia Pedagógica para fortalecer la calidad de la educación y reconocer y destacar el mérito de los docentes de aula.
+Que, conforme lo dispuesto en el decreto con fuerza de ley Nº 1, de 2002, del Ministerio de Educación, corresponde a esta Secretaría de Estado fijar anualmente los cupos disponibles para la Asignación de Excelencia Pedagógica en cada región, en proporción al número de docentes de aula que podrán acreditarse en cada una de ellas.
+Que la ley Nº 20.232, de Presupuestos del Sector Público para el año 2008, contempla la disponibilidad presupuestaria necesaria para la acreditación de un máximo de 6.000 cupos para docentes de aula, que podrán ser acreditados y seleccionados para acceder a la Asignación de Excelencia Pedagógica correspondiente al año 2008, cuyo pago podrá efectuarse el año 2009, y
+Visto: Lo dispuesto en la Ley Nº 18.956, que reestructuró el Ministerio de Educación; en la Ley Nº 19.715; en la Ley Nº 20.232, de Presupuestos del Sector Público para el año 2008; el decreto con fuerza de ley Nº 1, de 2002, del Ministerio de Educación; y en la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus modificaciones,
+Resuelvo:
