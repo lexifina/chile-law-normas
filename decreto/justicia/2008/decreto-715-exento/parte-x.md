@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Certificación de Leña y Productos Forestales del Bosque Nativo", denominada también "Corporación de Certificación de Leña", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de octubre de 2006, 9 de julio y 5 de noviembre de 2007, todas otorgadas en la Notaría Pública de Chillán, de don Joaquín Tejos Henríquez.
