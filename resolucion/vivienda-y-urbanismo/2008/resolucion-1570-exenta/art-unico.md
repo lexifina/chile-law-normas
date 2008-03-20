@@ -1,0 +1,2 @@
+Artículo único: Modifícase la resolución exenta Nº 89 (V. y U.), de 1999, en el sentido de reemplazar el segundo inciso del numeral 7 por el siguiente:
+"Los proyectos debidamente priorizados por la citada Comisión Calificadora Regional, deberán ser enviados al nivel central hasta el día 31 de julio de cada año inclusive o el día hábil siguiente si éste fuera festivo, para dar inicio a la distribución regional de fondos.".
