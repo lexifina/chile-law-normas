@@ -1,0 +1,2 @@
+Artículo único. Modifícase el artículo 1º del DS.
+Nº 153, de 1983, del Ministerio de Vivienda y Urbanismo, en el sentido de sustituir en el numeral 1.7. del apartado I la locución "cuya cuantía sea superior a 1000 unidades tributarias y no excedan de dos mil unidades tributarias mensuales", por la expresión "cuya cuantía sea superior a dos mil unidades tributarias mensuales y no excedan de cinco mil unidades tributarias mensuales".
