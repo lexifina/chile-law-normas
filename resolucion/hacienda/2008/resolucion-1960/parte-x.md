@@ -1,0 +1,2 @@
+Además, podrá aceptarse el ingreso documental de aquellas mercancías que por sus características puedan ser depositadas en Zona Franca, cuando su traslado desde la Zona Primaria pueda ocasionar trastornos o perjuicios en las vías de acceso, lo cual deberá ser calificado previamente por el Sr. Director Regional de la Aduana respectiva.
+Texto íntegro de la resolución citada se encuentra en la página web del Servicio Nacional de Aduanas (www.aduana.cl).
