@@ -370,7 +370,7 @@ i) ELIMINADA
 Con todo, los condominios interesados en postular para la ejecución de obras de mejoramiento que no hayan sido consideradas en la tabla de valores referenciales a que alude el inciso anterior, deberán acompañar como antecedente, a lo menos, tres presupuestos elaborados por empresas inscritas en el Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo, que deberán incluir las partidas de obras a ejecutar y sus cantidades estimadas, los gastos generales, utilidades e impuestos que correspondan. Estos presupuestos serán estudiados por Serviu para analizar su correspondencia y validar su estimación de costos.
 La nómina de empresas inscritas en el Registro de Contratistas del Ministerio de Vivienda y Urbanismo estará a disposición de los interesados en postular a obras de mejoramiento, en la Secretaría Regional Ministerial de Vivienda y Urbanismo y en el Serviu respectivo.
 7.- La Secretaría Regional Ministerial de Vivienda y Urbanismo respectiva, informará técnicamente los proyectos que se postulen, luego de lo cual éstos se priorizarán por la Comisión Calificadora Regional, a que se refiere el artículo 8º del D.S. Nº 127, (V. y U.), de 1998.
-Los proyectos postulados deberán ser priorizados hasta el día 25 de meyo de cada año inclusive, o el día hábil siguiente si éste fuere festivo. El listado priorizado de proyectos deberá ser enviado al nivel central hasta el día 31 de mayo de cada año inclusive o el día hábil siguiente si éste fuera festivo, para dar inicio a la distribución regional de fondos.
+Los proyectos debidamente priorizados por la citada Comisión Calificadora Regional, deberán ser enviados al nivel central hasta el día 31 de julio de cada año inclusive o el día hábil siguiente si éste fuera festivo, para dar inicio a la distribución regional de fondos.
 La priorización de proyectos deberá efectuarse teniendo en consideración los siguientes parámetros, obteniendo los puntajes que en cada caso se indican:
 7.1. Tipo de Obra:
 7.1.1. Mejoramiento seguridad construcciones: 13 Puntos
@@ -394,7 +394,10 @@ se le sumarán 5 puntos.
 Progresivas: 27 Puntos
 7.2.2. Otro tipo de Viviendas Sociales: 20 Puntos
 7.3. Aporte
-El puntaje del aporte se calculará en forma lineal, correspondiendo 0 punto al aporte mínimo del 5% y 9 puntos al aporte máximo del 30%, a los que se refiere la letra b) del número 4.
+El puntaje del aporte se calculará en forma
+lineal, correspondiendo 0 punto al aporte mínimo del
+5% y 9 puntos al aporte máximo del 30%, a los que se
+refiere la letra b) del número 4.
 Si algún Municipio aporta más del mínimo que le corresponde conforme a la letra c) del número 4., el exceso sobre dicho mínimo se sumará al aporte de los beneficiarios para los efectos del cálculo del puntaje a que se refiere el inciso anterior de este número.
 7.4. Valor de los proyectos
 Este parámetro se valorará en forma inversa a su costo total, es decir, a menor costo, mayor puntaje.
@@ -407,8 +410,10 @@ Hasta 0,1 27
 Más de 0,1 y hasta 15 1
 Más de 15 0
 En los casos en que el costo por vivienda supere las 15 UF, este diferencial deberá ser aportado por el Municipio y/o por los beneficiarios para los efectos de materializar el proyecto.
-7.6. Antigüedad de la postulación Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
-7.7. Cumplimiento del pago de la deuda de la vivienda El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
+7.6. Antigüedad de la postulación
+Aquellos proyectos que no resulten seleccionados, podrán repostular en el llamado siguiente, obteniendo 10 puntos por cada vez que se presenten.
+7.7. Cumplimiento del pago de la deuda de la vivienda
+El cumplimiento del pago de los deudores Serviu se valorará incrementando proporcionalmente el puntaje total obtenido en las variables anteriores, de acuerdo al siguiente porcentaje:
 100% de deudores al día en su deuda: 15% incremento
 puntaje.
 80% de deudores al día en su deuda : 0% incremento
