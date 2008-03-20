@@ -1,0 +1,1 @@
+Acéptase a contar del 25 de febrero de 2008, la renuncia voluntaria formulada por don Andrés Marcelo Silva Gálvez, RUN 10.352.474-1, al cargo de Secretario Regional Ministerial grado 3 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Valparaíso.
