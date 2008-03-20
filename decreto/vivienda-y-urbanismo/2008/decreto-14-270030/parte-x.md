@@ -1,0 +1,1 @@
+Acéptase a contar del 12 de enero de 2008, la renuncia voluntaria formulada por don Hugo Edmundo Vidal Merino, RUN 09.395.261-8, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de la Araucanía.
