@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Grabaciones La Voz de Dios Chile", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de febrero y 13 de agosto de 2007, otorgadas ante los Notarios Públicos de Chiguayante, doña Guacolda Elizabeth Aedo Ormeño, la primera, y de Concepción, don Gastón Álvaro Aranis Quiroz, suplente del titular don Juan Espinosa Bancalari, la segunda.
