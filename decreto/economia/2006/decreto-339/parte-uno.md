@@ -59,9 +59,9 @@ correspondiente al mes de julio del año
 2006 (IPM: 245,84).
 IMO : Índice Nominal Costo Mano de Obra,
 publicado por el Instituto Nacional de
-Estadísticas, correspondiente al mes
-anterior a aquel mes en que se aplique
-la indexación.
+Estadísticas, correspondiente al segundo
+mes anterior a aquel mes en que se
+aplique la indexación.
 IMOo : Índice Nominal Costo Mano de Obra,
 publicado por el Instituto Nacional de
 Estadísticas, correspondiente al mes de
@@ -133,11 +133,14 @@ Se considerará cliente a toda empresa distribuidora de servicio público que es
 2.2 Entrega y medida
 Cuando la medida se efectúe en un nivel de tensión o en un punto diferente al de entrega, ésta se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera a la tensión y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado, a los precios de nudo en la barra de retiro correspondiente.
-2.3 Horas de punta y fuera de punta de los sistemas eléctricos
-2.3.1 Sistemas de Punta Arenas, Puerto Natales y Porvenir
+2.3 Horas de punta y fuera de punta de los sistemas
+eléctricos
+2.3.1 Sistemas de Punta Arenas, Puerto Natales y
+Porvenir
 En los Sistemas de Punta Arenas, Puerto Natales y Porvenir, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los domingo y festivos y sábado inmediatamente anteriores o siguientes a un día laboral festivo en dichos meses. El resto de las horas del año serán fuera de punta.
 En los Sistemas de Punta Arenas, Puerto Natales y Porvenir, para los efectos de las disposiciones establecidas en el Decreto que fija las fórmulas tarifarias aplicables a suministros de precio regulado efectuados por las empresas concesionarias de distribución, se entenderá por horas de punta el período comprendido entre las 17:00 y las 22:00 horas de cada día de los meses de mayo, junio, julio, agosto y septiembre.
-2.4 Determinación de la demanda máxima y del cargo por demanda máxima
+2.4 Determinación de la demanda máxima y del cargo por
+demanda máxima
 Los clientes podrán optar por cualquiera de los sistemas de facturación siguientes:
 1. Demanda máxima leída
 2. Potencia contratada
@@ -182,7 +185,10 @@ a) Medir y registrar energía activa, reactiva inductiva y reactiva capacitiva.
 b) Calcular el cuociente entre energía reactiva inductiva y energía activa.
 c) Conforme al cuociente anterior y de acuerdo al nivel de tensión del punto de compra, aplicar los cargos por energía reactiva inductiva presentados en el Cuadro 3.1.
 Cuadro 3.1:
-Cargos aplicables a la Energía Reactiva Inductiva para los Sistemas Punta Arenas, Puerto Natales y Porvenir según Nivel de Tensión de Punto de Compra
+Cargos aplicables a la Energía Reactiva
+Inductiva para los Sistemas Punta Arenas, Puerto
+Natales y Porvenir según Nivel de Tensión de
+Punto de Compra
 NOTA: VER DIARIO OFICIAL DE 12.01.2007, PAGINA 10
 Se exceptúa la aplicación de los cargos por potencia, definidos en este punto, para:
 a) Las horas del período comprendido entre las 00:00 y 08:00 hrs. de cada día, y
@@ -191,7 +197,8 @@ b) Todas las horas de los días domingos o festivos.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva
 El recargo por energía reactiva que se aplique a la facturación de un mes cualquiera, será el más alto que resulte de comparar los recargos calculados de acuerdo con los numerales 3.1 y 3.2 precedentes.
-4 Precios de Nudo Aplicables a Clientes Regulados en Zonas de Concesión de Empresas Distribuidoras
+4 Precios de Nudo Aplicables a Clientes Regulados en
+Zonas de Concesión de Empresas Distribuidoras
 Para efecto de la determinación de los precios de nudo a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución, según lo establecido en el Decreto del Ministerio de Economía, Fomento y Reconstrucción correspondiente, se considerarán los precios que resultan de aplicar las siguientes fórmulas, para cada concesionario y sector de nudo en donde se ubica el cliente de la empresa concesionaria, considerando la siguiente clasificación:
 NOTA: VER DIARIO OFICIAL DE 12.01.2007, PAGINA 10
 Para cada concesionario y sector de nudo los precios de nudo de energía y potencia se calcularán de la siguiente forma:
