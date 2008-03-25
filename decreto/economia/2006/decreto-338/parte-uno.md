@@ -59,9 +59,9 @@ correspondiente al mes de julio del año
 2006 (IPM: 245,84).
 IMO : Índice Nominal Costo Mano de Obra,
 publicado por el Instituto Nacional de
-Estadísticas, correspondiente al mes
-anterior a aquel mes en que se aplique
-la indexación.
+Estadísticas, correspondiente al segundo
+mes anterior a aquel mes en que se
+aplique la indexación.
 IMOo : Índice Nominal Costo Mano de Obra,
 publicado por el Instituto Nacional de
 Estadísticas, correspondiente al mes de
@@ -94,7 +94,7 @@ Labour Statistics - U.S. Department of
 Labour, correspondiente al mes anterior
 a aquel mes en que se aplique la
 indexación.
-PPIo : U. S. Producer Price Index, referido
+PPIo : U. S. Producer Price Index, referido DTO 102, ECONOMIA
 al índice del item Capital Equipment
 (código WPUSOP3200) publicado
 por el Bureau of Labour Statistics -
@@ -119,11 +119,13 @@ Se considerará cliente a toda empresa distribuidora de servicio público que es
 2.2 Entrega y medida
 Cuando la medida se efectúe en un nivel de tensión o en un punto diferente al de entrega, ésta se afectará por un coeficiente que, tomando en consideración las pérdidas, las refiera a la tensión y punto de entrega. Si la energía se entrega a través de líneas de terceros, serán de cargo del cliente los pagos en que se incurra por este concepto.
 Si un mismo cliente recibe energía en dos o más puntos de entrega, cada suministro será facturado por separado, a los precios de nudo en la barra de retiro correspondiente.
-2.3 Horas de punta y fuera de punta de los sistemas eléctricos
+2.3 Horas de punta y fuera de punta de los sistemas
+eléctricos
 2.3.1 Sistemas de Aysén, Palena y General Carrera
 En los Sistemas de Aysén, Palena y General Carrera, para los efectos de las disposiciones establecidas en el presente artículo, se entenderá por horas de punta el período del día comprendido entre las 17:00 y las 22:00 horas durante los meses de mayo, junio, julio, agosto y septiembre, exceptuándose los domingo, festivos y sábado, inmediatamente anteriores o siguientes a un día laboral festivo en dichos meses. El resto de las horas del año serán fuera de punta.
 En los Sistemas de Aysén, Palena y General Carrera, para los efectos de las disposiciones establecidas en el Decreto que fija las fórmulas tarifarias aplicables a suministros de precio regulado efectuados por las empresas concesionarias de distribución, se entenderá por horas de punta el período comprendido entre las 17:00 y las 22:00 horas de cada día de los meses de mayo, junio, julio, agosto y septiembre.
-2.4 Determinación de la demanda máxima y del cargo por demanda máxima
+2.4 Determinación de la demanda máxima y del cargo por
+demanda máxima
 Los clientes podrán optar por cualquiera de los sistemas de facturación siguientes:
 1. Demanda máxima leída
 2. Potencia contratada
@@ -134,8 +136,12 @@ Los clientes tendrán el derecho de instalar a su cargo los equipos necesarios d
 En esta modalidad de facturación se toman como referencia las demandas máximas leídas en horas de punta y en horas fuera de punta, aplicándose para el kW de demanda máxima leída en horas de punta el precio de nudo de la potencia de punta en el punto de entrega. Adicionalmente la empresa compradora deberá convenir una potencia máxima conectada con la empresa vendedora.
 En el caso que no existan o no hayan existido instrumentos que permitan obtener dichas demandas máximas directamente, la empresa vendedora las determinará mediante algún método adecuado.
 Para los efectos de facturación se consideran los dos casos siguientes:
-Caso a): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas de punta.
-Caso b): Empresas distribuidoras cuya mayor demanda máxima leída se produce en horas fuera de punta.
+Caso a): Empresas distribuidoras cuya mayor
+demanda máxima leída se produce en horas de
+punta.
+Caso b): Empresas distribuidoras cuya mayor
+demanda máxima leída se produce en horas fuera
+de punta.
 Para la clasificación de las empresas distribuidoras en los casos a) o b) señalados anteriormente, se considerarán las demandas máximas leídas en los últimos 12 meses de consumo, incluido el mes que se factura.
 Se entenderá por demanda máxima leída el más alto valor de las demandas integradas en períodos sucesivos de 15 minutos.
 Para las empresas distribuidoras clasificadas en el caso a), la demanda de facturación, en la cual se basa el cargo mensual por demanda máxima, será el promedio de las dos más altas demandas máximas leídas en las horas de punta de los últimos 12 meses, incluido el propio mes que se factura.
@@ -177,7 +183,8 @@ b) Todas las horas de los días domingos o festivos.
 La facturación por consumos efectuados en instalaciones cuyo factor de potencia medio mensual sea inferior a 0,93, se recargará en un 1% por cada 0,01 en que dicho factor baje de 0,93.
 3.3 Facturación de la energía reactiva
 El recargo por energía reactiva que se aplique a la facturación de un mes cualquiera, será el más alto que resulte de comparar los recargos calculados de acuerdo con los numerales 3.1 y 3.2 precedentes.
-4 Precios de Nudo Aplicables a Clientes Regulados en Zonas de Concesion de Empresas Distribuidoras
+4 Precios de Nudo Aplicables a Clientes Regulados en
+Zonas de Concesion de Empresas Distribuidoras
 Para efecto de la determinación de los precios de nudo a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución, según lo establecido en el Decreto del Ministerio de Economía, Fomento y Reconstrucción correspondiente, se considerarán los precios que resultan de aplicar las siguientes fórmulas, para cada concesionario y sector de nudo en donde se ubica el cliente de la empresa concesionaria, considerando la siguiente clasificación:
 NOTA: VER DIARIO OFICIAL DE 12.01.2007, PAGINA 6
 Para cada concesionario y sector de nudo los precios de nudo de energía y potencia se calcularán de la siguiente forma:

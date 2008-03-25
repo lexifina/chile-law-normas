@@ -1,6 +1,6 @@
 # Decreto 338 de 2006, Ministerio de Economía: FIJA PRECIOS A NIVEL DE GENERACION Y TRANSMISION EN SISTEMAS AYSEN, PALENA Y GENERAL CARRERA, Y ESTABLECE PLANES DE EXPANSION EN LOS SISTEMAS SEÑALADOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257483&idVersion=2007-04-11>
-- Date: 2007-04-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de abril de 2007 (2007-04-11))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257483&idVersion=2008-03-25>
+- Date: 2008-03-25 (LeyChile (BCN), versión «Última Versión» vigente desde el 25 de marzo de 2008 (2008-03-25))
 - Text layer: html
 - Units: full text (no article headings found)
