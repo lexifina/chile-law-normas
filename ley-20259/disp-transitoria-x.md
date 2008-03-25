@@ -1,0 +1,1 @@
+Artículo Transitorio.- El mayor gasto fiscal que pudiere irrogar la aplicación del artículo 4° de la presente ley durante el año 2008, se financiará mediante reasignaciones presupuestarias del programa Subsidios de la Partida Presupuestaria Tesoro Público.".
