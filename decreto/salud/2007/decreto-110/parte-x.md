@@ -1,0 +1,3 @@
+1.- Desígnase a Dña. Maritza López Valencia, RUN 10.731.993-K, en el cargo de Directora del Servicio de Salud Iquique, en grado 2º E.U.S. y con 55% de asignación de alta dirección pública, en calidad de titular y por un período de tres años, a contar del 1º de diciembre de 2007.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21, Gastos en Personal, del Presupuesto del Servicio de Salud Iquique.
