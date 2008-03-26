@@ -1,0 +1,1 @@
+Desígnase a contar del 24 de marzo de 2008 a don Guido Díaz Maldonado, Rut 5.939.869-5, suplente Planta de Profesionales grado 9º E.U., para que ejerza la función de Tesorero Provincial en la Tesorería Provincial de Melipilla.
