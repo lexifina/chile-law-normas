@@ -1,7 +1,6 @@
 1°.- Establécese el uso de un nuevo procedimiento de tipo general, para la presentación de las declaraciones de cada uno de los trámites que a continuación se indican:
 a) TE1: Declaración de Instalación Eléctrica Interior:
-Este trámite se utiliza para declarar los
-siguientes tipos de instalaciones:
+Este trámite se utiliza para declarar los siguientes tipos de instalaciones:
 i) Instalaciones eléctricas interiores
 domiciliarias, comerciales e industriales
 ii) Alumbrados exteriores de terrenos privados
@@ -15,8 +14,7 @@ vi) Redes de distribución privadas
 vii) Semáforos
 viii) Ascensores
 b) TE2: Declaración de Puesta en Servicio de Obras de Alumbrado Público: Este trámite se utiliza para declarar los Alumbrados destinados al Uso Público instalados en avenidas, calles, pasajes, etc. y catalogados como bienes de uso público.
-c) TE3: Declaración de Aumento de Potencia del Empalme de Viviendas (casas o departamentos) de hasta 25 A:
-Este trámite se utiliza en aquellos casos en que el aumento de demanda no implica una modificación o ampliación de la instalación eléctrica original.
+c) TE3: Declaración de Aumento de Potencia del Empalme de Viviendas (casas o departamentos) de hasta 25 A: Este trámite se utiliza en aquellos casos en que el aumento de demanda no implica una modificación o ampliación de la instalación eléctrica original.
 d) TC1: Declaración de Puesta en Servicio de Red de Distribución de Gas de Red. Este trámite se utiliza para declarar todo conjunto de tuberías, equipos y accesorios, destinados a distribuir gas de red y que se instalen entre la fuente de abastecimiento de gas y el término de la acometida. (Art. 3° D.S. N° 67, de 2004 del Ministerio de Economía, Fomento y Reconstrucción).
 VER DIARIO OFICIAL DE 29.12.2006, PÁGINA 24.
 e) TC2: Declaración de Central de Gas Licuado de Petróleo (GLP) y Red de Distribución de GLP en Media Presión: Este trámite se utiliza para declarar los siguientes tipos de instalaciones:
@@ -36,8 +34,7 @@ iii) Abastecimiento Vehicular para Propio Consumo.
 iv) Abastecimiento Vehicular en Instalación de
 Expendio a Público.
 g) TC5: Declaración de Instalación de Centrales Térmicas: Este trámite se utiliza para declarar las calderas de uso colectivo, que funcionan con gas, cuyo destino sea suministrar calefacción o agua caliente sanitaria.
-h) TC6: Declaración Instalaciones Interiores de Gas:
-Este trámite se utiliza para declarar las siguientes instalaciones:
+h) TC6: Declaración Instalaciones Interiores de Gas: Este trámite se utiliza para declarar las siguientes instalaciones:
 i) Instalaciones interiores de gas residenciales
 y comerciales, nuevas o bien en uso que hayan
 sufrido modificaciones.
@@ -49,28 +46,10 @@ proceso de conversión y que hayan sufrido
 modificaciones en su trazado y/o potencia
 instalada.
 Para estos efectos se entenderá por:
-o Conversión: Proceso realizado por la Empresa
-Distribuidora de Gas, mediante el cual una
-instalación abastecida con un tipo de gas, es
-adaptada o modificada para abastecerla con otro
-tipo de gas.
-o Instalación de gas: Todos los instrumentos,
-maquinarias, equipos, redes, aparatos,
-accesorios y obras complementarias destinadas al
-transporte y distribución de gas, incluyendo las
-instalaciones interiores de gas.
-o Instalación interior de gas: Instalación de gas
-construida dentro de una propiedad particular y
-para uso exclusivo de sus ocupantes, ubicada
-tanto al interior como al exterior de los
-edificios o construcciones.
-Comienza a la salida del medidor, cuando es
-abastecida desde una red de distribución; o a
-la salida del regulador de presión, cuando es
-abastecida mediante un equipo de GLP o una
-central de GLP sin medidores y están destinadas
-a conducir el gas hasta los artefactos y evacuar
-los gases producto de la combustión.
+o Conversión: Proceso realizado por la Empresa Distribuidora de Gas, mediante el cual una instalación abastecida con un tipo de gas, es adaptada o modificada para abastecerla con otro tipo de gas.
+o Instalación de gas: Todos los instrumentos, maquinarias, equipos, redes, aparatos, accesorios y obras complementarias destinadas al transporte y distribución de gas, incluyendo las instalaciones interiores de gas.
+o Instalación interior de gas: Instalación de gas construida dentro de una propiedad particular y para uso exclusivo de sus ocupantes, ubicada tanto al interior como al exterior de los edificios o construcciones.
+Comienza a la salida del medidor, cuando es abastecida desde una red de distribución; o a la salida del regulador de presión, cuando es abastecida mediante un equipo de GLP o una central de GLP sin medidores y están destinadas a conducir el gas hasta los artefactos y evacuar los gases producto de la combustión.
 VER DIARIO OFICIAL DE 29.12.2006, PÁGINA 25.
 i) TC7: Declaración Instalaciones Industriales de Gas: Este procedimiento se utiliza para declarar toda instalación interior de gas de un recinto o edificación destinada a procesos productivos o manufactureros, que no sean de tipo residencial, ni comercial.
 Posibles instalaciones comprendidas en un recinto industrial.
@@ -110,8 +89,7 @@ interiores de gas TC6 4 días 10 días
 Declaración de instalaciones
 industriales de gas TC7 7 días 15 días
 Los plazos mínimos establecidos en la tabla anterior se exceptúan para el trámite TE1 "Declaración de Instalación Eléctrica Interior", cuando se esté declarando un empalme provisorio, caso en el cual el plazo de tramitación será de 1 día.
-4°.- DOCUMENTACION Y FORMULARIOS NECESARIOS PARA LA
-INSCRIPCION DE LAS DECLARACIONES.
+4°.- DOCUMENTACION Y FORMULARIOS NECESARIOS PARA LA INSCRIPCION DE LAS DECLARACIONES.
 En caso que el declarante se encuentre registrado ante la SEC como instalador autorizado para realizar el trámite pertinente, además de acompañar los antecedentes exigidos para el mismo, deberá exhibir su cédula de identidad vigente.
 Si el declarante no se encuentra registrado como instalador autorizado y el procedimiento establecido permite que realice la declaración, deberá adjuntar los antecedentes que acrediten su condición profesional en la forma que para cada trámite se establezca, además de la documentación exigida para el trámite de que se trate.
 4.1. DECLARACION DE INSTALACION ELECTRICA INTERIOR (TE1)
@@ -152,8 +130,7 @@ declarante participó en la obra civil de
 la construcción (solo en caso que el
 profesional sea Constructor Civil ó
 Arquitecto).
-4.2. DECLARACION DE PUESTA EN SERVICIO DE OBRAS DE
-ALUMBRADO PUBLICO (TE2)
+4.2. DECLARACION DE PUESTA EN SERVICIO DE OBRAS DE ALUMBRADO PUBLICO (TE2)
 4.2.1. Documentación del declarante no registrado
 como instalador autorizado:
 a) Copia autorizada del Certificado de
@@ -188,8 +165,7 @@ declarante participó en la obra civil de
 la construcción (solo en el caso que el
 profesional sea Constructor Civil ó
 Arquitecto).
-4.3. DECLARACION DE AUMENTO DE POTENCIA DEL EMPALME DE
-VIVIENDAS (TE3):
+4.3. DECLARACION DE AUMENTO DE POTENCIA DEL EMPALME DE VIVIENDAS (TE3):
 4.3.1. Documentación del declarante no registrado
 como instalador autorizado:
 a) Copia autorizada del Certificado de
@@ -212,8 +188,7 @@ b) Un (1) Anexo A, contenido en circular N°
 c) Fotocopia de Boleta de Consumo reciente
 emitida por la respectiva Empresa
 Eléctrica.
-4.4. DECLARACION DE PUESTA EN SERVICIO DE RED DE
-DISTRIBUCION DE GAS DE RED (TC1)
+4.4. DECLARACION DE PUESTA EN SERVICIO DE RED DE DISTRIBUCION DE GAS DE RED (TC1)
 4.4.1. Antecedentes del Trámite:
 Se deberá acompañar Una (1) carpeta que
 contendrá los siguientes documentos:
@@ -245,9 +220,7 @@ reglamentos o estudios técnicos de
 referencia para los criterios y el
 cálculo. Esta memoria debe estar firmada
 por el instalador que declara.
-4.5. DECLARACION DE CENTRAL DE GAS LICUADO DE PETROLEO
-Y RED DE DISTRIBUCION DE GLP EN MEDIA PRESION
-(TC2).
+4.5. DECLARACION DE CENTRAL DE GAS LICUADO DE PETROLEO Y RED DE DISTRIBUCION DE GLP EN MEDIA PRESION (TC2).
 4.5.1. Antecedentes del Trámite:
 Se deberá acompañar Una (1) carpeta que
 contendrá los siguientes documentos:
@@ -293,8 +266,7 @@ g) Un (1) anexo con la información técnica y
 operacional firmado por el instalador que
 declara (disponible en página Web de la
 SEC).
-4.6. DECLARACION DE INSTALACIONES DE COMBUSTIBLES
-LIQUIDOS (TC4)
+4.6. DECLARACION DE INSTALACIONES DE COMBUSTIBLES LIQUIDOS (TC4)
 4.6.1. Documentación del declarante no registrado
 como instalador autorizado:
 a) Copia autorizada del Certificado de
@@ -365,24 +337,40 @@ l) Un (1) Documento Memoria Descriptiva de
 la instalación, firmada por el ingeniero
 declarante (disponible en página Web de
 la SEC).
-4.7. DECLARACION DE INSTALACION DE CENTRALES TERMICAS
-(TC5)
-4.7.1. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
+4.7 DECLARACIÓN DE INSTALACIÓN DE CENTRALES TÉRMICAS (TC5) 4.7.1. Antecedentes del Trámite:
+Se deberá acompañar una (1) carpeta que
 contendrá los siguientes documentos:
-a) Tres (3) formularios TC5: Declaración
-de Instalación de Centrales Térmicas.
-b) Un (1) Informe Técnico de Instalación
-Central Térmica, de acuerdo a Oficio
-Circular Nº 6433 de SEC del 11 de
-Noviembre de 2002.
-c) Un (1) Plano de la instalación firmado
-por el declarante y el propietario de
-la instalación.
-d) Una (1) Memoria de Cálculo del Proyecto
+a) Tres (3) Formularios TC5: Declaración
+de Instalación de Centrales Térmicas
+(disponible en www.sec.cl).
+b) Plano o planos de la instalación
+firmados por el declarante, propietario
+y entidad de certificación.
+c) Una (1) Memoria de Cálculo de Tuberías
 firmada por el declarante.
-4.8. DECLARACION DE INSTALACIONES INTERIORES DE GAS
-(TC6)
+d) Un (1) Informe Técnico de instalación
+de artefactos y un (1) Informe Técnico
+de conducto, según formato Oficio
+Circular Nº 496/2008 (disponible en
+www.sec.cl).
+En caso de acogerse al Artículo Transitorio
+del decreto supremo Nº 66, en conformidad a
+lo prescrito en la resolución exenta Nº
+1.191, de fecha 31 de agosto de 2007, el
+declarante deberá adjuntar, además, los
+siguientes antecedentes:
+. Una (1) copia de la solicitud de permiso
+de edificación.
+. Una (1) declaración jurada.
+. Fotografía o copia del libro de obra, en
+los casos en que sea aplicable, y
+. Un (1) Informe Técnico de artefactos no
+contemplados de acuerdo a formato de
+Oficio Circular Nº 6433/2002 (disponible
+en www.sec.cl), el que reemplazará a los
+informes señalados en la letra d),
+anterior.
+4.8. DECLARACION DE INSTALACIONES INTERIORES DE GAS (TC6)
 4.8.1. Documentación del declarante no registrado
 como instalador autorizado:
 a) Copia autorizada del Certificado de
@@ -393,26 +381,42 @@ arquitecto o constructor civil.
 b) Cédula de Identidad: Exhibir su original
 vigente..
 4.8.2. Antecedentes del Trámite:
-Se deberá acompañar Una (1) carpeta que
+Se deberá acompañar una (1) carpeta que
 contendrá los siguientes documentos:
-a) Tres (3) formularios de Declaración
-Instalaciones Interiores de Gas
-(disponible en página Web de la SEC).
-b) Una (1) Memoria de Cálculo del Proyecto
+a) Tres (3) Formularios TC6: Declaración
+de Instalaciones Interiores de Gas
+(disponible en www.sec.cl).
+b) Un (1) Informe Técnico de Instalación
+de Artefactos y un (1) Informe Técnico
+de Conductos, según formato Oficio
+Circular Nº 496/2008 (disponible en
+www.sec.cl), según corresponda.
+c) Plano o planos de la instalación
+firmado por el declarante, propietario
+y entidad de certificación.
+d) Una (1) Memoria de Cálculo de Tuberías
 firmada por el declarante.
-c) Informe Técnico de artefactos no
-contemplados en el DS Nº 222/1995, en
-formato oficio circular Nº 6433.
-d) Un (1) Plano de la instalación firmado
-por el declarante y el propietario de la
-instalación.
-e) Un (1) Plano de Loteo, cuando se declaren
-10 ó más viviendas.
-f) Un (1) Certificado de Proyecto de
-Vivienda Social emitido por la Dirección
-de Obras del Municipio correspondiente.
-4.9. DECLARACION DE INSTALACIONES INDUSTRIALES DE GAS
-(TC7)
+e) Un (1) Plano de Loteo en el caso que se
+declaren 10 o más viviendas.
+f) Un (1) Certificado de Vivienda Social.
+En caso de acogerse al Artículo Transitorio
+del decreto supremo Nº 66, en conformidad a
+lo prescrito en la resolución exenta Nº
+1.191, de fecha 31 de agosto de 2007, el
+declarante deberá adjuntar, además, los
+siguientes antecedentes:
+. Una (1) copia de la solicitud de permiso
+de edificación.
+. Una (1) declaración jurada.
+. Fotografía y/o copia del libro de obra,
+en los casos en que sea aplicable, y
+. Un (1) Informe Técnico de artefactos no
+contemplados, según formato de Oficio
+Circular Nº 6433/2002 (disponible en
+www.sec.cl), el que reemplazará los
+informes señalados en la letra b),
+anterior.
+4.9. DECLARACION DE INSTALACIONES INDUSTRIALES DE GAS (TC7)
 4.9.1. Antecedentes del Trámite:
 Se deberá acompañar Una (1) carpeta que
 contendrá los siguientes documentos:
