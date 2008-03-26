@@ -1,0 +1,1 @@
+Acéptase a contar del 7 de enero de 2008 la renuncia voluntaria formulada por don Nelson Antonio Morales Lazo, RUN 10.024.577-9, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 3 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la Seremi Región Metropolitana.
