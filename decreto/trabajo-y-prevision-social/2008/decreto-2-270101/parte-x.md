@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de enero de 2008 la renuncia voluntaria que doña Lissette Ivonne García Bustamante, RUT Nº 9.197.746-K, grado "C" EUS, formula a su cargo de Subsecretaria de Previsión Social.
