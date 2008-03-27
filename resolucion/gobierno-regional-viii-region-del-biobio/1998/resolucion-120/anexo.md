@@ -2,7 +2,7 @@ PLAN REGULADOR COMUNAL DE SANTA BARBARA LOCALIDADES DE SANTA BARBARA Y RALCO
 ORDENANZA LOCAL
 Capitulo I
 Disposiciones Generales
-Artículo 1º.- La presente Ordenanza Local contiene las normas referentes al límite urbano, zonificación, usos de suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad, las que regirán dentro del área territorial del Plan Regulador Comunal de Santa Bárbara, localidades de Santa Bárbara y Ralco, de acuerdo a lo graficado en los Planos PRSB-01, láminas 1 y 2, en adelante el Plano, con cuya información gráfica son complementarias.
+Artículo 1º.- La presente Ordenanza Local contiene las normas referentes al límite urbano, zonificación, usos de suelo, condiciones de subdivisión predial, de edificación, de urbanización y vialidad, las que regirán dentro del área territorial del Plan Regulador Comunal de Santa Bárbara, localidades de Santa Bárbara y Ralco, de acuerdo a lo graficado en los Planos PRSB-01, láminas 1 y 2 y el Plano MPRSB-03, en adelante el Plano, con cuya información gráfica son complementarias.
 Artículo 2º.- El área territorial del presente Plan Regulador Comunal, queda delimitada por el límite urbano constituido por las líneas poligonales cerradas A-B-C-D-E-F-G-H-I-J-K-L-M-N-A y A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-A respectivamente, cuyos puntos y tramos se describen en el artículo 6º de la presente Ordenanza.
 Artículo 3º.- Todas aquellas materias atingentes al desarrollo urbano, que no estuvieren normadas por las disposiciones de esta Ordenanza, deberán regirse por la Ley General de Urbanismo y Construcciones, la Ordenanza General de Urbanismo y Construcciones, y demás disposiciones legales y reglamentarias vigentes sobre la materia.
 Artículo 4º.- De conformidad a la Ley General de Urbanismo y Construcciones, corresponde a la Dirección de Obras Municipales de Santa Bárbara la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío, la supervigilancia de su cumplimiento y la interpretación técnica de ellas.
@@ -313,70 +313,18 @@ Artículo 9º.- Adosamiento.
 Las disposiciones sobre adosamiento serán las señaladas en las normas establecidas en el artículo 2.6.2. de la Ordenanza General de Urbanismo y Construcciones.
 Artículo 10º.- Cierros exteriores.
 Los cierros exteriores que se construyan en las localidades de Santa Bárbara y Ralco deberán tener una altura máxima de 2,00 mts. y un porcentaje mínimo de transparencia de un 70%.
-En los sitios esquina se respetará lo dispuesto en el artículo 2.5.3. de la Ordenanza General de Urbanismo y Construcciones.
-En los sitios eriazos, se cumplirá con lo establecido en el artículo 2.5.1. de la Ordenanza General de Urbanismo y Construcciones, para cuyo efecto se han fijado las
-siguientes normas:
+En los sitios esquina de calles y pasajes se exigir ochavos según lo dispuesto en los Artículos 2.5.3 y 2.5.4. de la Ordenanza General de Urbanismo y Construcciones. La longitud mínima del ochavo será de 4 m. y no podrá exceder de 8 m.
+En los sitios eriazos, se cumplirá con lo establecido en el artículo 2.5.1. de la Ordenanza General de Urbanismo y Construcciones, para cuyo efecto se han fijado las siguientes normas:
 -Deberán tener un carácter de cierro definitivo.
 -Podrán ser opacos en un 100% de su longitud.
 -La altura máxima será de 2.00 metros.
--Deberán contar con un diseño tipo que proporcionará la
-Dirección de Obras Municipales especificando su
-materialidad.
+-Deberán contar con un diseño tipo que proporcionará la Dirección de Obras Municipales especificando su materialidad.
 Sin perjuicio de lo anterior, en aquellos sectores en que se hubiere definido alguna tipología especial de edificación los cierros deberán consultar a su vez aquellas normas específicas que determine esa tipología.
 Artículo 11º.- Antejardines.
 Los antejardines se regirán por lo que se establece para cada zona urbana en el artículo 21º de la presente Ordenanza y su profundidad no será inferior a 3 metros. No obstante lo anterior y en aquellas zonas en que no se establezcan antejardines, será obligatorio exigirlos en la misma profundidad mínima de 3 mts. en aquellos costados de cuadra en que el 50% o más de su longitud, ya disponga de ellos.
 Artículo 12º.- Estacionamientos.
 No será obligatorio consultar estacionamientos, pero los predios o recintos destinados a actividades que signifiquen carga y descarga de mercaderías, materiales y maderas, tales como industrias, barracas, recintos de acopio, almacenamiento, etc. deberán disponer de espacios interiores donde realizar estas labores.
-Artículo 13º.- Usos de suelo con destino de equipamiento.
-Los edificios destinados al equipamiento deberán emplazarse de conformidad con las condiciones de uso de suelo establecidas para cada zona de la presente Ordenanza y a la clasificación de los distintos tipos que se establecen en el listado siguiente, sin perjuicio de su cumplimiento con las normas pertinentes, relativas a su habitabilidad, contenidas en los artículos 4.1.1. al 4.1.9. de la Ordenanza General de Urbanismo y Construcciones.
-Tipo Equipamiento Comunal Equipamiento Vecinal
-Salud Hospital, clínicas, Dispensarios y
-postas. consultorios.
-Educación Liceos, academias, Escuelas, jardines
-institutos, colegios, infantiles.
-escuelas.
-Seguridad Regimiento, comisarías, Retenes.
-tenencias, bomberos.
-Culto Templos, parroquias. Capillas.
-Cultura Biblioteca, salas Bibliotecas.
-de concierto, auditorios,
-teatros, casa de la cultura.
-Organización Juntas de Vecinos. Juntas de vecinos,
-comunitario centros de madres y
-sociales.
-Areas Verdes Parques, plazas. Plazas, jardines, juegos
-infantiles.
-Deportes Estadios, canchas, Canchas.
-piscinas, centros
-deportivos,
-gimnasios.
-Esparcimiento Teatro, cines, Balnearios, zonas de
-y Turismo clubes sociales, picnic y camping.
-discotecas,
-restaurantes,
-quintas de recreo,
-hosterías,
-hospederías,
-residenciales,
-balnearios.
-Tipo Equipamiento Comunal Equipamiento Vecinal
-Comercio Centros comerciales, Locales comerciales,
-minorista mercados, supermercados, ferias libres.
-ferias libres,
-locales comerciales.
-Servicios Municipios, juzgados, Correos.
-Públicos correos, telégrafos,
-servicios
-de utilidad pública.
-Servicios Oficinas en general, Oficinas.
-profesionales bancos.
-Servicios
-artesanales Garages, talleres Talleres como:
-Lavanderías,
-tales como: Lavanderías, peluquerías,
-peluquerías, costurerías, costurerías, modas,
-modas, jardines de plantas, jardines de plantas,
-talleres pequeños. talleres pequeños.
+Artículo 13º.- Usos de suelo con destino de Equipamiento. Los edificios destinados al equipamiento deberán emplazarse de conformidad con las condiciones de uso de suelo establecidas para cada zona de la presente Ordenanza y a la clasificación de los distintos tipos o clases que se establecen en la Ordenanza General de Urbanismo y Construcciones.
 Artículo 14º.- Usos de Suelo con destino de talleres, industria, almacenamiento y servicios artesanales.
 a) La definición de estas actividades está considerada como sigue:
 Industrias: Predios, recintos, instalaciones, construcciones y/o edificios en que se realizan actividades de producción, extracción, procesamiento y/o transformación de productos finales, intermedios o insumos, para lo cual se emplean más de 10 personas. Talleres: Predios, recintos, instalaciones, construcciones y/o edificios en que se desarrollan las actividades antes señaladas para las industrias, o parte de ellas como montajes y/o reparaciones, etc. ocupando para ello no más de 10 personas, salvo panaderías o similares.
@@ -387,8 +335,7 @@ Sin perjuicio de las demás disposiciones establecidas en el artículo 21º de l
 Artículo 16º.- Usos de Suelo Prohibidos. Quedan prohibidos dentro del límite urbano, además de los establecidos como tales en el artículo 21º de la presente Ordenanza, los siguientes usos de suelo:
 -Planta de tratamiento de Aguas Servidas.
 -Vertedero de basuras.
--Industrias y almacenamiento peligroso e insalubre o
-contaminante.
+-Industrias y almacenamiento peligroso e insalubre o contaminante.
 Artículo 17º.- Bienes Nacionales de Uso Público. En las áreas de uso público, como son las avenidas, las calles y los pasajes, las riberas de ríos y las áreas verdes, no podrán realizarse construcciones de ningún tipo, salvo aquellas que sean complementarias a su uso específico tales como kioscos, embarcaderos, fuentes de agua, juegos infantiles y otras similares según corresponda. Las condiciones de edificación para estas construcciones complementarias serán determinadas en los proyectos específicos, los cuales serán aprobados por el Director de Obras Municipales. Sin perjuicio de lo anterior los nuevos loteamientos y subdivisiones prediales se atendrán para la definición de las áreas verdes y equipamiento a lo establecido en los artículos 2.2.2 al 2.2.8 de la Ordenanza General de Urbanismo y Construcciones.
 Artículo 18º.- Urbanización.
 La aprobación de proyectos de urbanización como asimismo la ejecución de las obras de alcantarillado de aguas servidas y aguas lluvias, de agua potable, luz eléctrica, gas y pavimentación se regirán por las disposiciones de la Ley General de Urbanismo y Construcciones, y la Ordenanza General de Urbanismo y Construcciones, y las Normas Técnicas oficiales emanadas del Instituto Nacional de Normalización, y de los Servicios respectivos.
@@ -741,25 +688,13 @@ Altura máxima de
 edificación : respetando rasantes.
 Antejardín : 3 m.
 ZONA EX7.
-Usos permitidos : Instalaciones ferroviarias;
-industrias y almacenamiento
-inofensivo.
-Usos prohibidos : Todos los usos no mencionados
-precedentemente.
-Superficie predial mínima : 2.000 m2.
-Frente mínimo : 25 m.
-Coeficiente de ocupación
-máximo de suelo : 0.5
-Coeficiente de
-constructibilidad : 1.0
-Sistema de agrupamiento : Aislado.
-Altura máxima de
-edificación : respetando rasantes.
-Antejardín : 10 m.
+ELIMINADA
 ZONA EX8.
-Usos permitidos : Vivienda; equipamiento comunal y
+Usos permitidos : Vivienda; equipamiento
+comunal y
 vecinal de todo tipo.
-Usos prohibidos : Todos los usos no mencionados
+Usos prohibidos : Todos los usos no
+mencionados
 precedentemente.
 Superficie predial mínima : 1.000 m2.
 Frente mínimo : 20 m.
@@ -770,14 +705,18 @@ constructibilidad : 0.6
 Sistema de agrupamiento : Aislado.
 Altura máxima de
 edificación : respetando rasantes.
-Antejardín : 3 m. Frente al camino a Santa
+Antejardín : 3 m. Frente al camino
+a Santa
 Bárbara será de 5 m.
 Densidad habitacional
 máxima : 20 viv/há.
 ZONA EX9.
-Usos permitidos : Vivienda; equipamiento de nivel
-comunal y vecinal de todo tipo.
-Usos prohibidos : Todos los usos no mencionados
+Usos permitidos : Vivienda; equipamiento
+de nivel
+comunal y vecinal de
+todo tipo.
+Usos prohibidos : Todos los usos no
+mencionados
 precedentemente.
 Superficie predial mínima : 300 m2.
 Frente mínimo : 15 m.
@@ -847,14 +786,12 @@ Zona EX7. P 40
 John Kennedy A. Prat y
 Carrera. E 13
 Diego Portales Límite Urbano
-y Avenida La
-Feria. E 17
-Avda. La
-Feria y
-San Martín. E 15
-Avda.
-San Martín
-y Costanera. P 15
+y Avda.
+La Feria E 17
+Avda. La Feria
+y A. Prat E 15
+A. Prat y
+Costanera E-P 12
 Calle Nueva 1 Costanera y Avda.
 La Feria. P 15
 A Los Mayos Avda. La Feria y
@@ -927,14 +864,40 @@ Zenteno Harry Grem y
 Costanera P 11,00
 Salamanca Arturo Prat y
 Costanera P 14,00
-P. Aguirre Cerda Baquedano y
+P. Aguirre
+Cerda Baquedano y
 Avda. La Feria P 15,00
 Baquedano y
 Costanera. E 15,00
+O'Higgins Camilo Henrquez y
+Baquedano P 13
+Freire Diego Portales y
+Pasaje G. Mistral P 11
+Calle Nueva 4 Baquedano y Avda.
+F. Puga E 13
+(ex La Feria)
+Padre Remigio Araucaria y Pasaje de
+Pob. Brbara P 11
+Gubaro de Braganza
+Padre Hurtado Carrera y Freire E-P 11
+Baquedano Nueva 1 y Nueva 5 P 15
+Nueva 5 Nueva 2 y Avda.
+F. Puga P 15
+Nueva 6 Camino Nuevo y
+Camino Nuevo E-P 12
+Nueva 7 Nueva 6 y Camino
+Nuevo P 12
+Nueva 8 Nueva 6 y Camino
+Nuevo E-P 11
+Teniente Merino C. Henrquez y Av.
+F. Puga E-P 12
+John Kennedy C. Henrquez y Av.
+F. Puga P 12
 LOCALIDAD DE RALCO
 Nombre Tramo Ancho entre
-existente E líneas oficiales.
-proyectado P Mts.
+existente E líneas
+proyectado P oficiales.
+Mts.
 Pasaje Nº 4 D. Salvo y
 Pasaje Nº 6. E 10
 Pasaje Nº 6 y
@@ -959,3 +922,28 @@ Pasaje 5 Pasaje 4 y
 Calle 4. P 10
 Calle 10 Calle 4 y
 Pasaje 4. P 10
+CAPITULO VI
+Normas Complementarias
+Artículo 26º.- Sin perjuicio de las demás disposiciones establecidas en la presente Ordenanza y de lo dispuesto en la Ordenanza General de Urbanismo y Construcciones, en todas las obras que se emplacen en aquellas zonas de restricción o terrenos que se vean afectados por algún riesgo natural o antrópico, será exigible un estudio de riesgos suscrito por un profesional especialista, que defina condiciones de seguridad para urbanizar y/o construir en dichos predios. Sin este estudio no se podrá autorizar permisos de movimientos de tierra, loteos, urbanización o de construcción.
+El estudio de riesgo debe determinar las características naturales y los riesgos que afectan a determinado sector, debiendo definirse en dicho estudio, las medidas de mitigación necesarias para garantizar la seguridad de los asentamientos humanos y de las personas.
+Cuando exista riesgo de inundación el estudio de riesgo deberá contemplar a lo menos, los niveles de crecidas del curso de agua, las obras de protección y de tratamiento de riberas, las cotas de relleno adecuadas y las especificaciones técnicas de dichos rellenos.
+Cuando exista riesgo de anegamiento el estudio de riesgo deberá contemplar, a lo menos, la magnitud de los eventos de anegamiento, los niveles freáticos y duración del fenómeno, y determinar las obras de drenaje y rellenos necesarios para garantizar la seguridad de los asentamientos.
+Cuando exista riesgo de deslizamientos y derrumbes el estudio de riesgo deberá contemplar, a lo menos, la mecánica de suelo, recomendaciones sobre tratamiento de taludes y determinar las obras de mitigación necesarias para garantizar la seguridad de los asentamientos y de las futuras obras.
+Quedan expresamente prohibidas las construcciones de cualquier destino, en terrenos de pendientes de más de 60% y en quebradas de escurrimiento permanente o intermitente, las que deberán ser reforestadas y mantenidas con vegetación nativa, para asegurar el escurrimiento de las aguas, la estabilidad de los suelos y la vegetación del área circundante.
+Para todo proyecto de edificación, urbanización o loteo colindante a las áreas de quebradas y drenajes, los límites detallados de estas áreas podrán ser definidos conjuntamente por el Director de Obras Municipales y/o el Asesor Urbanista a partir de estudios topográficos que precisen el área de influencia de estas quebradas considerando a lo menos los criterios de continuidad vegetacional y de inflexión de las curvas de nivel.
+Las obras de arte y viales deberán adoptar todos los resguardos en su diseño para evitar afectar la continuidad del sistema natural de drenaje y evacuación de aguas lluvias, lo que deberá ser concordante con lo señalado en la ley Nº 19.525 (D.O. de 10.11.1997) que regula sistemas de evacuación y drenaje de aguas lluvias. En caso de intervenciones de cauces naturales o artificiales se deberá cumplir con lo estipulado en los artículos 41 y 171 del Código de Aguas.
+Artículo 27º.- Las normas sobre riesgo de incendios forestales se aplicarán en aquellos sectores de las zonas del plan regulador comunal que, por su condición de contacto entre las áreas habitadas y la vegetación, presenten un alto riesgo de incendio forestal. Para tal efecto, se definen las siguientes normas mínimas de construcción, urbanización, vialidad y prevención de incendios forestales:
+Las construcciones colindantes con áreas de vegetación continua y permanente (pastizal, matorral, plantaciones forestales, etc.) deberán considerar en todos sus elementos constructivos exteriores y revestimiento una resistencia al fuego no menor a F-180. Las condiciones de emplazamiento de estas construcciones deberán presentar una adecuada accesibilidad tal que permita tránsito en ambos sentidos y contar con suministro de agua en la forma de grifos y/o piscinas.
+Los proyectos de loteo colindantes con áreas de vegetación continua y permanente deberán reservar una faja de a lo menos 25 metros de ancho, en la cual no se permitirán edificaciones. Dicha faja deberá considerar una accesibilidad adecuada y/o una vía de borde apta para el tránsito vehicular, según lo permitan las condiciones topográficas y una red hídrica que contemple grifos, piletas (públicas o privadas) emplazados a no más de 100 metros al interior del loteo.
+Los costados de las calzadas de las vías estructurantes, colindantes con áreas de vegetación continua y permanente, deberán contemplar tres fajas consecutivas de seguridad:
+. Berma o faja de a lo menos 3 metros de ancho, sin vegetación.
+. Faja cortafuego de a lo menos 6 metros de ancho, libre de bosques y matorrales.
+. Faja de a lo menos 5 m de ancho de bosque podado y libre de residuos.
+Para las áreas de contacto señaladas en este artículo se deberá considerar una faja de 100 metros de ancho mínimo, cuyas condiciones serán normadas por una ordenanza municipal específica para prevenir y mitigar riesgos de incendios forestales, que contemple al menos lo siguiente:
+. Reducción de combustible seco en áreas exteriores.
+. Mantener cercos y techos de las casas colindantes limpios de vegetación y basuras.
+. Eliminación de posibles fuentes generadoras de incendios forestales.
+. Implementación de planes vecinales de emergencia.
+. Prohibición del uso del fuego para la eliminación de residuos vegetales provenientes de cualquier actividad, entre los meses de noviembre y abril.
+Artículo 28.- Las actividades agropecuarias que se desarrollan en el área normada por el presente plan regulador se permitirán sólo hasta que no se produzcan incompatibilidades con las nuevas urbanizaciones en otros usos permitidos, es decir, mientras no constituya riesgo sanitario (molestia o daño) para la salud de las personas y su medio ambiente. La actividad pecuaria será regulada por una ordenanza especial municipal.
+Artículo 29.- Todo proyecto u obra a realizarse en el álveo de cualquier cauce y/o cuerpo hídrico superficial, deberá dar cumplimiento a lo establecido en los artículos 41 y 171 del Código de Aguas, es decir, previo a la ejecución de éstas se deberá remitir a la DGA para su autorización, todos los antecedentes técnicos respectivos para así dar cumplimiento a lo establecido en dichos articulados. Estas obras deberán también dar cumplimiento a la ley 19.300 y al D.S. Nº 95/01 del MINSEGPRES, si corresponde.
