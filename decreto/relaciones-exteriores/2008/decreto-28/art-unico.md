@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América que enmienda el Anexo 4.1. del Tratado de Libre Comercio, adoptado por Cambio de Notas suscritas en Washington el 30 de noviembre de 2007; cúmplase y publíquese en la forma establecida en la ley 18.158.
