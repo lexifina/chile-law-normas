@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Bienestar", que podrá usar también el nombre de "ONG Bienestar", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.819, con fecha 31 de julio de 2007, ante el Notario Público de Temuco don Walter Graf Castro, suplente del titular don Humberto Toro Martínez-Conde.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
