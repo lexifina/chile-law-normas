@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Infantil Ayekantun", que podrá usar también el nombre "O.N.G. Ayekantun", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 248, con fecha 22 de mayo de 2007, ante el Notario Público de Curicó, don Alfredo Rosas Roa, suplente del titular don René León Manieu.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
