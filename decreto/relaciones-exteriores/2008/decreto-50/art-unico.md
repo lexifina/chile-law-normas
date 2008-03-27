@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento en Materia de Cooperación Turística entre el Gobierno de la República de Chile y el Gobierno de la República de Costa Rica, suscrito en Santiago, el 7 de noviembre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
