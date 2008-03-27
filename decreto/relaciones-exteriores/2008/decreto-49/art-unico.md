@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Kenia sobre la Creación de una Comisión Mixta de Cooperación Bilateral, suscrito en Nairobi el 14 de noviembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
