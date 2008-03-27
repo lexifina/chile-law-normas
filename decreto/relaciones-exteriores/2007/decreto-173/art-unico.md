@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo sobre Cooperación, Preparación y Lucha contra los Sucesos de Contaminación por Sustancias Nocivas y Potencialmente Peligrosas y su Anexo, adoptado el 15 de marzo de 2000 en la Conferencia Diplomática de la Organización Marítima Internacional, celebrada en Londres; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
