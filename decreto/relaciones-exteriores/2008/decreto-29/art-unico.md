@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo entre la República de Chile y la República Argentina sobre Cooperación entre las Academias Diplomáticas de Ambos Países, suscrito en Buenos Aires, el 26 de abril de 1996, y su Protocolo Adicional, adoptado en Buenos Aires, el 14 de diciembre de 2007; cúmplanse y publíquense copia autorizada de sus textos en el Diario Oficial.
