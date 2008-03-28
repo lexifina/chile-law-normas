@@ -1,0 +1,2 @@
+Desígnase a la abogado doña Carolina Maeva Flores Vargas, RUT 11.862.357-6, profesional grado 11º EU, a contrata, para que ejerza la función de abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 17 de marzo de 2008, con asiento en la Tesorería Regional Metropolitana.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Tesorería Regional Metropolitana.
