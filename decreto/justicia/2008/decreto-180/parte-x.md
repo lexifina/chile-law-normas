@@ -1,0 +1,1 @@
+Modifícase nuevamente el párrafo primero del decreto de Justicia Nº 854, de 19 de noviembre de 2003, en el sentido de dejar establecido que don Eugenio Benítez Ramírez (RUN Nº 4.559.006-2), Síndico Privado de Quiebras, ejercerá sus funciones en todo el territorio nacional.
