@@ -1,0 +1,3 @@
+ESTABLECE UN MECANISMO TRANSITORIO DE DEVOLUCIÓN DEL IMPUESTO ESPECÍFICO AL PETRÓLEO DIESEL EN FAVOR DE LAS EMPRESAS GENERADORAS ELÉCTRICAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
