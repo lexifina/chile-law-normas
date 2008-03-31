@@ -1,0 +1,1 @@
+Artículo cuarto: Tratándose de menores de edad, si se estableciere responsabilidad de ellos en cualquiera de las situaciones contempladas en los artículos anteriores, los padres o adultos que lo tuvieren a su cargo, deberán pagar la multa que al efecto se imponga, bajo el apercibimiento que establezca la resolución impuesta por el tribunal.
