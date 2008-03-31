@@ -1,0 +1,1 @@
+Artículo 10º: La reubicación temporal o definitiva de los permisos de ocupación de bien nacional de uso público que ampara el comercio en la vía pública, se hará mediante autorización municipal escrita y procederá sólo en aquellos casos de fuerza mayor o por necesidades de bien común, previo informe de la Dirección de Obras Municipales y de la Sección de Inspección.
