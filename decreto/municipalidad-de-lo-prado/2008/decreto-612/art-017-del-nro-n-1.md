@@ -1,0 +1,1 @@
+Artículo 17º: No se otorgará por un período de, a lo menos, tres (3) años un nuevo permiso al comerciante que se le hubiere caducado el anterior, por infracción grave a la presente ordenanza, calificada así por decreto alcaldicio fundado.

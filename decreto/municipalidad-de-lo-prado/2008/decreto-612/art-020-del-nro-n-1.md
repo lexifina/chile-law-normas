@@ -1,0 +1,1 @@
+Artículo 20º: Los comerciantes que sean sorprendidos manteniendo o expendiendo alimentos en mal estado de conservación, sufrirán, además del denuncio al Juzgado de Policía Local el decomiso de estas mercaderías.
