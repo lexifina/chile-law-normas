@@ -1,0 +1,1 @@
+Artículo 8º: El alcalde tendrá la facultad de caducar los permisos municipales, los que son esencialmente precarios, pudiendo ponerles término en cualquier momento mediante decreto expresando causa, sin generar derecho a indemnización de ningún tipo.

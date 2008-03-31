@@ -1,0 +1,1 @@
+Artículo 7º: El alcalde anualmente dictará un decreto alcaldicio que señala el número de permisos para ejercer el comercio ambulante en la comuna y la zona donde se podrá ejercer esta actividad. No se otorgarán nuevos permisos estacionados en aquellos sectores que la autoridad determine como saturados.
