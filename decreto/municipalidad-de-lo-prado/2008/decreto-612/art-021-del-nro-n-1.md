@@ -1,0 +1,1 @@
+Artículo 21º: Los comerciantes sin permiso municipal, serán sancionados con el comiso de las mercaderías, de las instalaciones y demás elementos usados en la comisión de la infracción, y además, multa de cero coma cinco a uno coma cinco Unidades Tributarias Mensuales, fijada por el Juzgado de Policía Local de Lo Prado.
