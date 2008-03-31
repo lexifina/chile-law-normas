@@ -1,0 +1,1 @@
+1º.- Acéptase, a contar del 11 de enero del 2008, la renuncia no voluntaria presentada por don Eduardo Gonzalo Arenas Valverde (RUT Nº 6.409.413-0), al cargo de Subsecretario del Ministerio de Planificación.
