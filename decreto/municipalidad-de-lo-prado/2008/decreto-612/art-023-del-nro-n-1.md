@@ -1,0 +1,1 @@
+Artículo 23º: Todo carro u otra instalación que permanezca en la vía pública o en propiedades municipales por más de treinta (30) días sin ser utilizado o en estado de abandono, por causa injustificada, o en el caso que éste se encuentre con el permiso terminado, podrá ser retirado por la Dirección de Obras Municipales.
