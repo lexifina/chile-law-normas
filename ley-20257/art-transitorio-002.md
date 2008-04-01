@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- La Comisión Nacional de Energía, mediante resolución exenta, establecerá las disposiciones de carácter técnico que sean necesarias para la adecuada implementación de las normas que esta ley introduce a la Ley General de Servicios Eléctricos y para la aplicación de la disposición transitoria precedente.
