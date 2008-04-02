@@ -1,0 +1,1 @@
+Artículo segundo.- Nómbrase en el cargo de Subsecretario de Economía, Fomento y Reconstrucción, como titular, a contar del 11 de enero de 2008, a don Jean Jacques Duhart Saurel, cédula nacional de identidad número 8.464.851-5, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
