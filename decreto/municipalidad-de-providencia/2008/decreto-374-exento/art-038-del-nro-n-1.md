@@ -1,0 +1,1 @@
+ARTICULO 38°: La Municipalidad habilitará y mantendrá en funcionamiento una Oficina de Atención al Vecino e Informaciones, la que tendrá por objeto informar, atender y procurar dar solución a las presentaciones o reclamos efectuados por la comunidad, dando cumplimiento a la Ley N°18.695 de 1988, Orgánica Constitucional de Municipalidades.

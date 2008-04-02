@@ -1,0 +1,1 @@
+ARTICULO 74°: 'Providencia más cerca de Usted' es un programa que la Municipalidad realizará en las unidades vecinales o barrios de la Comuna, con el objetivo de acercar la Oficina de Atención al Vecino e Informaciones a los vecinos y usuarios de la comuna, con el propósito de hacer más efectiva la comunicación entre ambas partes.
