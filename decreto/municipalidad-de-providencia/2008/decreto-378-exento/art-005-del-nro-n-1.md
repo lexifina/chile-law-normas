@@ -1,0 +1,1 @@
+ARTICULO 5º.- Toda patente comercial, industrial, de servicio o de alcoholes contemplará la posibilidad de un permiso para publicitar la misma, siempre que se ciña a la normativa definida por la presente Ordenanza, según la Zona de Uso del Suelo en que se ubique.
