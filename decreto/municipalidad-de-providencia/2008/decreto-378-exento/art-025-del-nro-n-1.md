@@ -1,0 +1,1 @@
+ARTICULO 25º.- Las infracciones a la presente Ordenanza serán denunciadas al Juzgado de Policía Local y sancionadas con una multa de una a cinco unidades tributarias mensuales. Las reincidencias darán lugar a la clausura del local correspondiente por un mínimo de tres días hábiles.

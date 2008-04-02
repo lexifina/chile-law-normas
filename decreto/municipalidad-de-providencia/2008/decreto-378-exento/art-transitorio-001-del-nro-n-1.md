@@ -1,0 +1,2 @@
+ARTICULO 1º TRANSITORIO
+Todo letrero o elemento de publicidad que a la fecha de publicación de la presente Ordenanza en el Diario Oficial esté autorizado en la Comuna y no cumpla con las disposiciones de esta Ordenanza, tendrá un plazo de dos años a partir de dicha fecha para regularizar su situación, de lo contrario se le aplicarán las multas correspondientes y se procederá al retiro inmediato de dicha publicidad.
