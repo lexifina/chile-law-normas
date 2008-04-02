@@ -1,0 +1,1 @@
+ARTICULO 6º.- Todo propietario o usuario de cualquier forma de publicidad en el territorio comunal estará obligado a mantenerla en buen estado de conservación y limpieza, pudiendo la Municipalidad demandar su mejoramiento, ya sea en cuanto a su calidad, materialidad, limpieza y/o estética, cuando así lo estime conveniente para lograr una adecuada presentación del espacio público.
