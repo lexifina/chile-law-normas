@@ -1,0 +1,2 @@
+ARTICULO 30º: En caso que el Comité de Administración no diere cumplimiento a las obligaciones de la presente Ordenanza será notificado el presidente de éste; si se reincidiera en la infracción será citado al Juzgado de Policía Local y la Municipalidad se reserva el derecho a solucionar el problema administrativamente.
+Los costos de las soluciones administrativas que debe adoptar el Municipio para garantizar el correcto funcionamiento del servicio serán de cargo de los arrendatarios en las mismas proporciones ya indicadas.
