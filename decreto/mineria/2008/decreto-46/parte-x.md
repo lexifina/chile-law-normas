@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 1º de marzo de 2008, la renuncia voluntaria presentada por don Carlos Ricardo Iribarren Otárola, RUT Nº 8.582.817-7, funcionario grado 5º de la EUS, al cargo de Secretario Regional Ministerial de Minería de la II Región de Antofagasta, de la Secretaría y Administración General del Ministerio de Minería, en el que fue nombrado mediante decreto supremo Nº 230, de fecha 26 de noviembre de 2007.
+2º Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
