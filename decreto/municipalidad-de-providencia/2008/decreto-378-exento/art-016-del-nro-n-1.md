@@ -1,0 +1,1 @@
+ARTICULO 16º.- Los avisos de venta y los de proveedores colocados en las obras en construcción requerirán permiso y deberán pagar los derechos correspondientes. Estos avisos deberán ajustarse al proyecto presentado y debidamente autorizado por la Dirección de Obras Municipales.
