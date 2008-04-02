@@ -1,0 +1,1 @@
+ARTICULO 21º: En los plebiscitos municipales no se podrá realizar propaganda electoral por televisión y no serán aplicables los preceptos contenidos en los Artículos 31 y 31 bis de la Ley Orgánica Constitucional sobre Votaciones Populares y Escrutinios.
