@@ -1,0 +1,1 @@
+ARTICULO 7º.- Los avisos con dispositivos eléctricos no podrán interferir los radio receptores, televisores u otros servicios de utilidad pública, situación que será calificada por la Superintendencia de Servicios Eléctricos y de Gas (SEG).

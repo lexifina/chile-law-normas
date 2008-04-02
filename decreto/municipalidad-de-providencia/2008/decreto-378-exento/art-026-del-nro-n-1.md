@@ -1,0 +1,1 @@
+ARTICULO 26º.- Sin perjuicio de lo dispuesto en el artículo anterior, se procederá al retiro inmediato de los elementos publicitarios realizados con posterioridad a la aprobación de esta Ordenanza que no cumplan con las exigencias correspondientes. Estos elementos se guardarán en la bodega municipal durante 90 días y posteriormente se procederá a su remate.

@@ -1,0 +1,1 @@
+ARTICULO 12º.- Para cambiar la ubicación de un aviso o introducir alteraciones en su estructura será necesario solicitar un nuevo permiso. El cambio de leyendas y figuras, siempre que no se innove la estructura, requerirá sólo autorización de la Dirección de Obras.
