@@ -1,0 +1,1 @@
+ARTICULO 19º: Los arrendatarios y terceros que deseen hacer publicidad en el recinto del Mercado, deberán dar cumplimiento a las normas aplicables de la Ordenanza Municipal correspondiente y pagar los derechos municipales que procedan.

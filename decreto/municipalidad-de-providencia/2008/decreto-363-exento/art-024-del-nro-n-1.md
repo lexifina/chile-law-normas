@@ -1,0 +1,1 @@
+ARTICULO 24º: Los arrendatarios del Mercado pagarán por concepto de gastos comunes una cantidad proporcional a sus rentas de arrendamiento y metros cuadrados ocupados, según la tabla de porcentajes que se señala en el Artículo 26º.
