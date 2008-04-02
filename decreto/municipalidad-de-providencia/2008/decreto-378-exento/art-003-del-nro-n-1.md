@@ -1,0 +1,1 @@
+ARTICULO 3º.- Se entenderá por publicidad toda actividad y/o manifestación física (formas y colores) que se efectúe como manera de promover la comercialización de un producto o servicio. Se entenderá por propaganda toda actividad o manifestación física (formas y colores) que se efectúe como manera de promover ideas o acciones.

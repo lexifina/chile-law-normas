@@ -1,0 +1,1 @@
+ARTICULO 18º.- Además de los antecedentes señalados en el artículo anterior, los avisos o letreros luminosos, iluminados y/o proyectados, requerirán la firma de un instalador autorizado por la Superintendencia de Servicios Eléctricos y Gas (SEG), indicándose su número de inscripción, nombre, dirección y teléfono.

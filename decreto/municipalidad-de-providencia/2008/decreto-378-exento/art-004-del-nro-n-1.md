@@ -1,0 +1,1 @@
+ARTICULO 4º.- El otorgamiento de todo permiso estará subordinado a las exigencias del desarrollo armónico de la Comuna, de acuerdo al Plan Regulador, por lo que la publicidad se subordinará a los usos del suelo permitidos, restringidos o prohibidos en cada Zona de uso.

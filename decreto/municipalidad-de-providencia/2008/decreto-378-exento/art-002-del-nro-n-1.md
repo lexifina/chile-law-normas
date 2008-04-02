@@ -1,0 +1,1 @@
+ARTICULO 2º.- Se regirá por la presente Ordenanza y requerirá permiso o autorización municipal y estará afecta al pago de derechos, toda publicidad o propaganda que se realice en la vía pública y la que ejecuten las empresas que realicen la actividad económica de publicidad, que puede ser vista u oída desde la vía pública.
