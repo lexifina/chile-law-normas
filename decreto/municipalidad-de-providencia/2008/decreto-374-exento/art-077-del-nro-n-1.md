@@ -1,0 +1,1 @@
+ARTICULO 77°: Los vecinos dispondrán de personal municipal que ingresará electrónicamente sus sugerencias, inquietudes o problemas que les afecten, los cuales serán remitidos para su solución y/o respuesta a la Dirección Municipal competente. Copia de la respuesta al vecino requirente será registrada por la Oficina de Atención al Vecino e Informaciones.

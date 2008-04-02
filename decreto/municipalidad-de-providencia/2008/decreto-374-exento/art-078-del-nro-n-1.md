@@ -1,0 +1,1 @@
+ARTICULO 78°: En cada operativo de 'Providencia más cerca de Usted' se podrá invitar a participar a una o más Direcciones Municipales, como también, a organismos o instituciones externas de atención social, según las necesidades detectadas por la Dirección de Gabinete Alcaldía.
