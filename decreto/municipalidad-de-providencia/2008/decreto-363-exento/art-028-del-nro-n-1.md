@@ -1,0 +1,2 @@
+ARTICULO 28º: Cada arrendatario deberá pagar la cuota que le corresponde en los gastos comunes indicados en el artículo 25 letra d) u otros en que incurra la Municipalidad por concepto de gastos extraordinarios de reparación del inmueble, y similares junto con la respectiva renta de arrendamiento en la Tesorería Municipal.
+Si se incurre en mora en el pago de los gastos comunes éstos devengarán intereses penales equivalentes al 1,5% mensual que se liquidarán y pagarán al momento del pago efectivo.

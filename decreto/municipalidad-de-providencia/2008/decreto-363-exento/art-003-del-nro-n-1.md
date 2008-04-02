@@ -1,0 +1,1 @@
+ARTICULO 3º: El comercio en el Mercado sólo podrá efectuarse en los lugares que se destinen con este objeto y en ningún caso se autorizará ventas en el pórtico del edificio y en sus pasillos interiores.
