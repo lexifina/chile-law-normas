@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE MINERÍA DE LA II REGIÓN DE ANTOFAGASTA
+Núm. 46.- Santiago, 21 de febrero de 2008.- Visto: La renuncia que se acompaña; en el DFL Nº 29, de 16 de junio de 2004, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el DFL Nº 6 de 1990 del Ministerio de Minería; en el decreto supremo Nº 230 de 2007, del Ministerio de Minería; en la resolución Nº 520, de 1996 y sus modificaciones posteriores, de la Contraloría General de la República,
+Decreto:
