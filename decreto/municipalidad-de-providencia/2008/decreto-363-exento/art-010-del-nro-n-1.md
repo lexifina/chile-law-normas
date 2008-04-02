@@ -1,0 +1,1 @@
+ARTICULO 10º: El arrendamiento de los locales y pilastras quedará sometido a las disposiciones de esta ordenanza, la que se considera como Reglamento particular para los efectos del Art. 1923 del Código Civil.

@@ -1,0 +1,2 @@
+ARTICULO 7º: El arrendamiento de los locales y pilastras del Mercado se hará previo llamado a propuesta, de acuerdo con las bases que determine la Municipalidad.
+Sin embargo, en caso de fallecimiento del arrendatario o incapacidad total sobreviniente no se rematará el derecho de llave si sus herederos optaren por escrito en perseverar en el arrendamiento, dentro de los treinta días contados desde el fallecimiento del causante. Si no lo hicieren, se entenderá que el arrendamiento terminó, procediéndose al llamado a propuesta correspondiente.

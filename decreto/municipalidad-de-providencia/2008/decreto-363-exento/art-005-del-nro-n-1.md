@@ -1,0 +1,1 @@
+ARTICULO 5º: Los locales y pilastras del Mercado están determinados en ubicación, forma, numeración y denominación, en el plano oficial confeccionado por la Municipalidad, el que forma parte integrante de esta Ordenanza.
