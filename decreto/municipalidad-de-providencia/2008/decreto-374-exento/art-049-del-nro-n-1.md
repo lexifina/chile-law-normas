@@ -1,0 +1,1 @@
+ARTICULO 49º: Según lo dispuesto en el Artículo 65 letra ñ) de la Ley Nº18.695, el Municipio debe consultar a las Juntas de Vecinos acerca del otorgamiento, renovación, caducidad y traslado de las patentes de alcoholes.

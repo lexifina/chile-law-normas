@@ -1,0 +1,1 @@
+ARTICULO 68º: Las modalidades de postulación y operación del Fondo de Desarrollo Vecinal están regulados en el Reglamento Municipal dictado conforme a lo previsto en el artículo 45 de la Ley Nº19.418.
