@@ -1,0 +1,1 @@
+Artículo 16°: En caso que la Municipalidad deje sin efecto el permiso, los beneficiarios deberán proceder, a su costa, al retiro del cierro metálico y cualquier otro elemento que hubiese sido colocado en la calle o pasaje, dentro del plazo de 30 días de notificado al representante de los beneficiarios el Decreto Alcaldicio que pone término al permiso.

@@ -1,0 +1,1 @@
+Artículo 4°: La solicitud se deberá presentar dirigida al Alcalde, firmada ante Notario por la totalidad de los propietarios y ocupantes del pasaje o calle sin salida con indicación del nombre completo, RUT, domicilio o residencia de cada uno de ellos y la calidad en la cual comparecen.

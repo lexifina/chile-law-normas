@@ -1,0 +1,1 @@
+Artículo 6°: La Dirección de Obras Municipales solicitará informe a la Dirección del Tránsito y al Departamento de Asesoría Urbana respecto del proyecto presentado, hecho lo cual informará al Alcalde para su aprobación.
