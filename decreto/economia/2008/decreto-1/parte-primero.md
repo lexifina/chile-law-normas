@@ -1,0 +1,1 @@
+Artículo primero.- Acéptase la renuncia al cargo de Subsecretaria de Economía, Fomento y Reconstrucción de la señora Ana María Correa López, cédula nacional de identidad número 4.702.311-4. Déjase constancia que la señora Correa López no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
