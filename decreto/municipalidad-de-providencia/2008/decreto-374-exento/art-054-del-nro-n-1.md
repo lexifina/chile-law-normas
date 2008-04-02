@@ -1,0 +1,1 @@
+ARTICULO 54º: Las encuestas serán dispuestas por el Alcalde a través de un Decreto Alcaldicio, en el cual deberá indicar el objeto de la misma, el segmento o sector a la que está dirigida, y el período en el cual será ejecutada.
