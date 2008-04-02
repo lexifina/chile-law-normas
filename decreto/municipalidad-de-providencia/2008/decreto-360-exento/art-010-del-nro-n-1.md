@@ -1,0 +1,2 @@
+Artículo 10°: Los beneficiarios deberán arbitrar las medidas necesarias para el acceso a la calle o pasaje objeto del cierro, a fin de asegurar la debida fluidez de tránsito peatonal y vehicular desde y hacia esa vía.
+Asimismo deberán asegurar y facilitar el ingreso de vehículos de emergencia, tales como ambulancias, policiales, carros de bomberos y similares y permitir el ingreso del personal de las empresas de servicios públicos: electricidad, teléfonos, agua potable, gas, TV cable, correos, etc.
