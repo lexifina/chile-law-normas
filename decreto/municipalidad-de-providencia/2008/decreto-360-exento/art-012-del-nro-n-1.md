@@ -1,0 +1,1 @@
+Artículo 12°: Para los efectos de la extracción de basura, la Dirección de Aseo, Ornato y Mantención determinará, de acuerdo a las características de la calle o pasaje, si es posible el ingreso del camión recolector o si los beneficiarios deben colocarla en bolsas plásticas cerradas en el exterior del cierre.
