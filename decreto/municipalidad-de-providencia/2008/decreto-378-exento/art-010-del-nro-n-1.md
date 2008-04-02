@@ -1,0 +1,1 @@
+ARTICULO 10º.- Toda publicidad o propaganda que importe o no una alteración de las fachadas, deberá someterse a la aprobación de la Dirección de Obras Municipales. No se aceptarán carteles adheridos o colgados a los edificios, debiendo la publicidad constituir un elemento arquitectónico más del inmueble en el cual se instala.
