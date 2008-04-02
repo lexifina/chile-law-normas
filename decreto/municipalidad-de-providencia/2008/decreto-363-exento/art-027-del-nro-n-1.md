@@ -1,0 +1,1 @@
+ARTICULO 27º: El hecho que uno o más de los arrendatarios no hagan uso de un determinado servicio o bien común o que su local lo mantenga inactivo por cualquier causa, no le exime en caso alguno de la obligación de contribuir en su cuota a los gastos comunes.

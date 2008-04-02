@@ -1,0 +1,1 @@
+ARTICULO 4º: El horario de funcionamiento del Mercado se regirá por las normas generales, debiendo respetarse un horario mínimo todos los días de la semana de 8 horas y 4 horas los domingos y festivos.

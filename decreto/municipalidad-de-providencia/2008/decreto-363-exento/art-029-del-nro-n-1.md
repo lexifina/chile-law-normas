@@ -1,0 +1,1 @@
+ARTICULO 29º: Las infracciones a las disposiciones de la presente Ordenanza serán sancionadas con multas de hasta tres Unidades Tributarias Mensuales y su conocimiento corresponderá al Juzgado de Policía Local, sin perjuicio de las facultades que tiene la Municipalidad para dar por terminados los contratos en los casos previstos en la presente Ordenanza.
