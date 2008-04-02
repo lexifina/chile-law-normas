@@ -1,0 +1,1 @@
+ARTICULO 76°: La Dirección de Gabinete Alcaldía fijará un calendario dependiendo de las necesidades, para la realización del programa 'Providencia más cerca de Usted' el cual lo dará a conocer a la comunidad. La fecha de ejecución del programa deberá ser difundida con la debida anticipación, indicando dónde se instalará el módulo de atención y su horario.

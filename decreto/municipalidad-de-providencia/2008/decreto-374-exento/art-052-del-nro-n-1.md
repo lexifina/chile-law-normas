@@ -1,0 +1,1 @@
+ARTICULO 52º: Las solicitudes, proyectos o programas que presente la Unión Comunal deberán ser evaluados técnicamente por la Secretaría Comunal de Planificación y la Dirección de Desarrollo Comunitario.
