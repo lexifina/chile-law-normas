@@ -91,9 +91,8 @@ mayo a agosto de 2007 (PMM10: 42,897
 A más tardar el primer día hábil del mes en que se aplique la indexación, la Comisión Nacional de Energía publicará en su sitio de dominio electrónico el valor de PMM1i y PMM2i.
 Los precios medios de los contratos de clientes libres considerados en el cálculo de PMM1i y PMM2i, serán indexados mediante el IPC disponible al mes anterior al cual se aplique la indexación.
 Las fórmulas de indexación se aplicarán según lo dispuesto en el artículo Nº 172 de la LGSE.
-1.3 Abono o Cargo por diferencia entre precio de nudo y
-costo marginal
-A los precios básicos de la energía del Sistema Interconectado Central establecidos en el numeral 1.1 precedente se deberá agregar un monto de 8,708 [$/kWh], resultante de la aplicación del Artículo 27º transitorio de la LGSE, conforme a lo establecido en los numerales 2.2 y 6 del presente artículo.
+1.3 Abono o Cargo por diferencia entre precio de nudo y costo marginal. En el Sistema Interconectado Central se deberá considerar un monto de 8,708 [$/kWh], resultante de la aplicación del artículo 27º transitorio de la LGSE.
+Dicho monto será aplicado en las fórmulas tarífarias para clientes regulados, conforme a lo establecido en el numeral 6 del presente artículo, debiendo ser reliquidado de acuerdo a lo dispuesto en el numeral 6.1 del mismo artículo.
 2 Subestaciones principales y secundarias
 2.1 Subestaciones principales
 Los precios de nudo y sus correspondientes fórmulas de indexación, en las subestaciones de centrales generadoras cuya potencia instalada supere la potencia de influencia de la subestación troncal más cercana, serán iguales a los precios en dicha subestación troncal para el mismo nivel de tensión señalado en el numeral 1.1 y numeral 1.2 del presente artículo, respectivamente. Estas subestaciones de centrales generadoras, en conjunto con las subestaciones troncales, se denominarán subestaciones principales.
@@ -104,41 +103,19 @@ b) Sistema Interconectado Central
 NOTA: VER DIARIO OFICIAL DE 25.01.2008, PAGINA 6
 2.2 Precios de nudo en subestaciones principales y secundarias
 Los precios de nudo en subestaciones principales en niveles de tensión diferentes a los señalados en el numeral 1.1 del presente artículo y en subestaciones secundarias, incluidas las subestaciones secundarias de centrales generadoras y las subestaciones primarias de distribución, se determinarán incrementando los precios de la energía y de la potencia de punta de la subestación principal que corresponda conforme se establece en el numeral 2.3.1 del presente artículo, en los cargos que resulten de la aplicación de las fórmulas siguientes, y verificando que no se exceda los límites denominados costos de conexión directa, de acuerdo con las condiciones de aplicación que se establece en el numeral 2.3.3 del presente artículo.
-Cargo por concepto de transformación, transporte de energía y abono o cargo:
-NOTA: VER DIARIO OFICIAL DE 25.01.2008, PAGINA 6
+Cargo por concepto de transformación, transporte de energía:
+VER DIARIO OFICIAL DE 03.04.2008, PGINA 3.
 Cargo por concepto de transformación y transporte de potencia:
 donde:
-PBEP es el precio básico de la energía en la
-subestación principal, según lo señalado en el
-numeral 1.1 del presente artículo. Este precio se
-expresa en [$/kWh].
-CBTE es el cargo base por transformación de energía
-desde el nivel de tensión en que se dispone del
-precio básico en la subestación principal hacia
-el nivel de tensión en que se desea calcular el
-precio de nudo. Se expresa en (%).
-CBTP es el cargo base por transformación de potencia
-desde el nivel de tensión en que se dispone del
-precio básico en la subestación principal hacia
-el nivel de tensión en que se desea calcular el
-precio de nudo. Se expresa en [$/kW/mes].
-n es el número de tramos de líneas de transmisión
-hasta el punto en que se desea calcular el precio
-de nudo, para un mismo nivel de tensión.
-CBLEi es el cargo base por transporte de energía,
-denominado CBLE, correspondiente al tramo i,
-expresado en [%/km].
-CBLPi es el cargo base por transporte de potencia,
-denominado CBLP, correspondiente al tramo i,
-expresado en [$/kW-mes/km].
+PBEP es el precio básico de la energía en la subestación principal, según lo señalado en el numeral 1.1 del presente artículo. Este precio se expresa en [$/kWh].
+CBTE es el cargo base por transformación de energía desde el nivel de tensión en que se dispone del precio básico en la subestación principal hacia el nivel de tensión en que se desea calcular el precio de nudo. Se expresa en (%).
+CBTP es el cargo base por transformación de potencia desde el nivel de tensión en que se dispone del precio básico en la subestación principal hacia el nivel de tensión en que se desea calcular el precio de nudo. Se expresa en [$/kW/mes]. n es el número de tramos de líneas de transmisión hasta el punto en que se desea calcular el precio de nudo, para un mismo nivel de tensión. CBLEi es el cargo base por transporte de energía, denominado CBLE, correspondiente al tramo i, expresado en [%/km].
+CBLPi es el cargo base por transporte de potencia, denominado CBLP, correspondiente al tramo i, expresado en [$/kW-mes/km].
 FE Parámetro de enmallamiento para ajuste de costo
 de inversión aplicable a tramo i, [p.u.].
 kmi es la longitud de cada tramo i, calculada de
-acuerdo a lo indicado en el numeral 2.3.2 del
-presente artículo expresada en kilómetros.
-AC Abono o cargo aplicable para el Sistema
-Interconectado Central indicado en el numeral 1.3
-del presente artículo, en [$/kWh].
+acuerdo a lo indicado en el numeral 2.3.2 del presente artículo expresada en kilómetros.
+AC ELIMINADA
 Estos cargos permiten obtener los factores de penalización de energía y de potencia en estos nudos e incorporan todos los costos de inversión, operación, mantenimiento, y pérdidas de potencia y energía en las instalaciones. Los valores para CBTE, CBLE, CBTP, y CBLP se indican a continuación. Por definición, los precios de nudo en subestaciones primarias de distribución no incluirán cargos por transporte de energía ni cargos por transporte de potencia en niveles de tensión de distribución.
 2.2.1 Valor de CBTE (%) desde la tensión señalada en el numeral 1.1
 Sistema Interconectado del Norte Grande
@@ -197,12 +174,8 @@ En aquellas subestaciones de generación-transporte secundarias, con niveles de 
 2.2.6 Coeficiente FE
 El valor del coeficiente FE, es el factor de enmallamiento a aplicar en un tramo de línea para cada uno de los tramos de las líneas de 110 [kV] que se indican en el cuadro a) y que forman parte de la ruta para la determinación del precio en los puntos de inyección a distribución que se indican en el cuadro b).
 El valor del coeficiente FE será igual a 1,0 en los siguientes casos:
-. Para el resto de las líneas de transmisión
-secundaria del sistema.
-. Para los tramos de líneas de 110 [kV] que se
-indican en a) pero que no forman parte de la ruta
-que determina el precio en los puntos del cuadro
-b).
+. Para el resto de las líneas de transmisión secundaria del sistema.
+. Para los tramos de líneas de 110 [kV] que se indican en a) pero que no forman parte de la ruta que determina el precio en los puntos del cuadro b).
 NOTA: VER DIARIO OFICIAL DE 25.01.2008, PAGINA 8
 2.3 Condiciones de aplicación
 2.3.1 Subestación principal a considerar para efectos del cálculo de precios de nudo en otras subestaciones de generación-transporte
@@ -216,20 +189,9 @@ Estos precios máximos se determinarán comparando mensualmente, para un consumo
 Precio alternativo de la energía = PNET . (1+ µ ) Precio alternativo de la potencia de punta = PNPT . (1+ µ ) si DEM mayor que 20 [MW]: µ = 0,150 + 0,014 . KM si DEM menor o igual a 20 [MW]: µ =0,150 + 0,011 .
 (20-DEM) + 0,014 . KM
 En que:
-PNET: Precio de nudo de la energía en la subestación
-principal más cercana en nivel de tensión igual o
-superior a 154 [kV], más el cargo o abono a que
-se refiere el numeral 1.3 del presente artículo.
-PNPT: Precio de nudo de la potencia de punta en la
-subestación principal más cercana en nivel de
-tensión igual o superior a 154 [kV].
-DEM: Suma de todas las demandas máximas en horas de
-punta vigentes para fines de facturación en nivel
-de voltaje de alta tensión de distribución y
-superiores, expresados en [MW].
-KM: Distancia en kilómetros, en línea recta desde la
-subestación en que se efectúa la venta a la línea
-de 154 [kV] o 220 [kV] según corresponda.
+PNET: Precio de nudo de la energía en la subestación principal más cercana en nivel de tensión igual o superior a 154 [kV], más el cargo o abono a que se refiere el numeral 1.3 del presente artículo. PNPT: Precio de nudo de la potencia de punta en la subestación principal más cercana en nivel de tensión igual o superior a 154 [kV].
+DEM: Suma de todas las demandas máximas en horas de punta vigentes para fines de facturación en nivel de voltaje de alta tensión de distribución y superiores, expresados en [MW].
+KM: Distancia en kilómetros, en línea recta desde la subestación en que se efectúa la venta a la línea de 154 [kV] o 220 [kV] según corresponda.
 Si el precio medio de la electricidad en la alternativa de conexión directa resulta menor que el precio medio sin considerar dicha opción, se deberán reducir en la misma proporción los precios de energía y de potencia de punta correspondientes a la opción que no considera la conexión directa, hasta igualar ambos precios medios. En caso contrario, los precios correspondientes a la opción directa no serán considerados.
 Para el caso en que el nivel de tensión de suministro sea superior al de alta tensión de distribución, el cliente podrá solicitar la aplicación de un coeficiente que refleje la alternativa de conexión directa. El valor de dicho coeficiente se establecerá de común acuerdo entre el vendedor y el cliente.
 2.3.4 Información
@@ -333,17 +295,39 @@ transporte i.
 Ri : Factor de recargo en el precio de la energía por concepto de pérdidas de energía en transporte desde la subestación troncal de generación-
 transporte i.
 Ki : Cargo adicional, en [$/kW/mes], en el precio de la potencia de punta por concepto de inversión, operación, mantenimiento y pérdidas de potencia en transporte desde la subestación troncal de generación-transporte i.
-CBTEi :Cargo por transformación de energía desde la subestación troncal de generación-transporte i hasta el nivel de distribución, explicitado en el numeral 2.2.1 del presente artículo, en [%].
-CBTPi: Cargo por transformación de potencia de punta desde la subestación troncal de generación-
+CBTEi :Cargo por transformación de energía desde la subestación troncal de generación-transporte i hasta el nivel de distribución, explicitado en el numeral 2.2.1 del presente artículo, en [%]. CBTPi: Cargo por transformación de potencia de punta desde la subestación troncal de generación-
 transporte i hasta el nivel de distribución, explicitado en el numeral 2.2.3 del presente artículo, en [$/kW/mes].
-n : Número de subestaciones troncales de generación- transporte consideradas en la determinación de los precios Pe y Pp correspondientes al cliente de acuerdo al sector en que éste se encuentra.
-CBLP Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en el numeral 2.2.4 del presente artículo .
-CBLPo Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en el cuadro siguiente:
+n : Número de subestaciones troncales de generación- transporte consideradas en la determinación de los precios Pe y Pp correspondientes al cliente de acuerdo al sector en que éste se encuentra. CBLP Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en el numeral 2.2.4 del presente artículo . CBLPo Cargo por transporte de potencia en nivel de distribución en el sistema eléctrico al cual pertenece el sector de nudo, explicitado en el cuadro siguiente:
 Valor de CBLPo [$/kW/mes/km]
 NOTA: VER DIARIO OFICIAL DE 25.01.2008, PAGINA 11
 Por sector de nudo en donde se ubica el cliente, se entenderá a aquellos sectores geográficos asociados a una o más subestaciones principales a partir de las cuales se determina un costo medio mínimo en los puntos de inyección al sistema de distribución desde el cual se abastece el cliente, considerando para la identificación de la subestación señalada los criterios indicados en el numeral 2.3.1 del presente artículo del artículo primero del presente decreto.
 A continuación se indican, para cada concesionario de servicio público de distribución y sector de nudo donde se ubica el cliente, los valores de los parámetros Ni, Ri, Ki en cada una de las subestaciones troncales de generación- transporte consideradas para efectos de representar los costos de generación-transporte en su estructura de precios a nivel de distribución.
 NOTA: VER DIARIO OFICIAL DE 25.01.2008, PAGINAS 11-12
+6.1 Reliquidación del Abono o Cargo por diferencia entre precio de nudo y costo marginal.
+En la oportunidad que las concesionarias de servicio público de distribución informen a la Superintendencia de Electricidad y Combustibles las facturaciones correspondientes a cada mes, éstas deberán informar a la Dirección de Peajes del CDEC respectivo los montos recaudados por el abono o cargo por diferencia entre el precio de nudo y el costo marginal a que se refiere el numeral 1.3 del presente artículo.
+El monto recaudado deberá determinarse conforme a la siguiente expresión:
+MRAC = AC * (EFACTAT * PEAT + EFACTBT * PEAT * PEBT)
+En que:
+MRAC: Monto recaudado por la empresa distribuidora,
+en [$].
+AC: Abono o cargo aplicable, indicado en el
+numeral 1.3 del presente artículo, en [$/kWh].
+EFACTAT: Energía facturada por la empresa distribuidora
+a clientes regulados finales en el nivel de
+alta tensión de distribución, en [kWh].
+EFACTBT: Energía facturada por la empresa distribuidora
+a clientes regulados finales en el nivel de
+baja tensión de distribución, en [kWh].
+PEAT: Factor de expansión de pérdidas de energía en
+alta tensión, definido en el número 6.8.6 del
+decreto Nº 276/2004 del Ministerio de
+Economía, Fomento y Reconstrucción.
+PEBT: Factor de expansión de pérdidas de energía en
+baja tensión, definido en el número 6.8.6 del
+decreto Nº 276/2004 del Ministerio de
+Economía, Fomento y Reconstrucción.
+Cuando la energía facturada esté conformada por fracciones de tiempo en que se hayan incluidos distintos cargos o abonos, resultantes de la aplicación del artículo 27º transitorio de la LGSE, el monto recaudado se determinará a partir de la proporción de días en los cuales se encuentre vigente el cargo o abono que en cada caso corresponda.
+La Dirección de Peajes del CDEC respectivo deberá establecer un balance que permita distribuir los montos recaudados conforme al presente numeral, entre las empresas generadoras que corresponda.
 7 PAGO DE LAS FACTURAS
 Los clientes deberán pagar las facturas dentro del plazo de 20 días a contar de la fecha de su emisión, en la forma que acuerden con la entidad suministradora.
 8 GRAVÁMENES E IMPUESTOS
