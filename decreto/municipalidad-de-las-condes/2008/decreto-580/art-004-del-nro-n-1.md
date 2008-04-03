@@ -1,0 +1,1 @@
+Artículo 4º Esta beca deberá ser postulada por los interesados o sus apoderados en forma anual a partir del mes de diciembre de cada año. Los trámites de postulación serán canalizados por la Dirección de Desarrollo Comunitario, con la colaboración de la Corporación de Educación y Salud de la Municipalidad de Las Condes, en el área de competencia de cada una.

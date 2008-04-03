@@ -1,0 +1,1 @@
+Artículo 12º El puntaje final de cada postulante será la suma de las ponderaciones de los criterios socioeconómico y académico. En caso de empate en puntajes, se dirimirá teniendo presente el ingreso per cápita del grupo familiar y estado de avance y continuidad en la carrera del postulante.

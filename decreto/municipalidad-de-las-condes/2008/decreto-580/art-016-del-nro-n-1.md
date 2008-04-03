@@ -1,0 +1,1 @@
+Artículo 16º La Beca de Estudios de la Municipalidad de Las Condes consistirá en un monto de dinero anual que se pagará en dos cuotas semestrales, previa presentación, por parte del becado o institución, que el beneficiario continúa como alumno regular.
