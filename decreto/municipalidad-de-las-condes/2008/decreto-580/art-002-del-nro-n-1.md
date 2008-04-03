@@ -1,0 +1,1 @@
+Artículo 2º La Beca de Estudios de la Municipalidad de Las Condes se ha establecido como una forma de premiar y asistir a alumnos de destacado rendimiento académico y cuyas familias sostenedoras tengan residencia permanente en la comuna y se encuentren en dificultades socioeconómicas acreditadas.
