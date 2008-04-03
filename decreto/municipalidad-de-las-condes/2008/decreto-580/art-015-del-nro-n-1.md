@@ -1,0 +1,1 @@
+Artículo 15º La evaluación se realizará inmediatamente después de finalizada la postulación, a excepción de la Educación Superior, que será durante el mes de marzo. Los antecedentes necesarios deberán ser presentados por los interesados o sus apoderados después de efectuada e informada la preselección.

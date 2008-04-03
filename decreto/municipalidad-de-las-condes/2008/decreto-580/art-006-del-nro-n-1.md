@@ -1,0 +1,1 @@
+Artículo 6º Es requisito general para acceder a la Beca de Estudios de la Municipalidad de Las Condes que los postulantes sean personas con residencia permanente en la comuna de Las Condes y con una antigüedad no inferior a dos años y cumplan con los requisitos específicos establecidos.
