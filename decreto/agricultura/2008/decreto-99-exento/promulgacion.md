@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden de la Presidenta de la República, Marigen Hornkohl Venegas, Ministra de Agricultura.- Alberto Arenas de Mesa, Ministro de Hacienda (S).- Alberto Van Klaveren Stork, Ministro de Relaciones Exteriores (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Reinaldo Ruiz Valdés, Subsecretario de Agricultura.
