@@ -1,0 +1,2 @@
+Artículo 14º Las funciones de la Comisión de Selección serán las de evaluar y proponer la asignación de las becas al Alcalde.
+La comisión se constituirá durante la segunda semana de abril de cada año. Reunida la Comisión de Selección, ésta emitirá un informe final dirigido al Alcalde con los postulantes beneficiados con las respectivas Becas de Estudios; lo anterior, para su conocimiento y trámites posteriores.
