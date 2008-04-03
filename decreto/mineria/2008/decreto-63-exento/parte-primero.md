@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a la sociedad Minera Lo Valdés Limitada para ejecutar labores mineras en las concesiones mineras "Volcán 1 al 5" y "Luz 1 al 200", situadas al interior del área de protección establecida por medio del decreto supremo Nº78 de 2006, del Ministerio de Minería, que declaró como zona de interés científico para efectos mineros parte del Cajón del Maipo.
