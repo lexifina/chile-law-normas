@@ -6,55 +6,51 @@ Armadores Artesanales
 de la Décima
 Región A.G., Registro
 de Asociación Gremial
-156-10 6.665 1.666 8.331
+156-10 7.446 1.862 9.308
 Asociación de Armadores
 Cerqueros de Chiloé A.G.,
 Registro de Asociaciones
-Gremiales 3532 257 64 321
+Gremiales 3532 287 72 359
 Sindicato de Armadores y
-Tripulantes Cerqueros de la
-Isla de Chiloé, Registro
-Sindical Único 10.04.214 211 53 264
-Sindicato de Trabajadores
-Independientes Pescadores
-Artesanales Caleta San
-Rafael, Registro Sindical
-Único 10.01.0573 552 138 690
+Tripulantes Cerqueros de la Isla de Chiloé, Registro
+Sindical Único 10.04.214 236 59 295
+Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical
+Único 10.01.0573 617 154 771
 Pescadores artesanales
 no afiliados a las
-organizaciones
-de pescadores artesanales
-antes individualizadas, sea
-que estén afiliados a
-otras organizaciones
+organizaciones de
+pescadores artesanales
+antes individualizadas,
+sea que estén afiliados
+a otras organizaciones
 o no integren
-ninguna organización 99 25 124
+ninguna organización 109 27 136
 B) Pesquería artesanal de Sardina común
 Organización Ene-Jun Jul-Dic Total
 Asociaciones de Armadores
 Artesanales de la Décima
 Región A.G., Registro de
-Asociación Gremial 156-10 6.586 1.647 8.233
+Asociación Gremial 156-10 14.254 3.564 17.818
 Asociación de Armadores
 Cerqueros de Chiloé A.G.,
 Registro de Asociaciones
-Gremiales 3532 415 104 519
+Gremiales 3532 898 224 1.122
 Sindicato de Armadores y
 Tripulantes Cerqueros de la
 Isla de Chiloé, Registro
-Sindical Único 10.04.214 187 47 234
+Sindical Único 10.04.214 404 101 505
 Sindicato de Trabajadores
 Independientes Pescadores
 Artesanales Caleta San
 Rafael, Registro Sindical
-Único 10.01.0573 531 133 664
+Único 10.01.0573 1.150 288 1.438
 Pescadores artesanales no
 afiliados a las organizaciones
 de pescadores artesanales
 antes individualizadas, sea
 que estén afiliados a otras
 organizaciones o no integren
-ninguna organización 88 21 109
+ninguna organización 192 48 240
 C) Pesquería artesanal de Jurel
 Organización Ene-Mar Abr-Jun Jul-Sep Oct-Dic Total
 Asociaciones
