@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Espiritual, Cultural y de las Artes Servidores de la Luz", que podrá usar también el nombre de "O.N.G. Servidores de la Luz", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 2, con fecha 2 de mayo de 2007 y la escritura pública de fecha 11 de septiembre de 2007, ambos ante el Notario Público de Iquique, doña María Antonieta Niño de Zepeda Parra.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
