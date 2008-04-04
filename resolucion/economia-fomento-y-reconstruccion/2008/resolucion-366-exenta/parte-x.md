@@ -1,28 +1,30 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi, correspondiente al área marítima de la XIV Región, antes denominada Área Norte de la X Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2008, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta:
-Organización Ene-Abr May-Dic Total
+Organización Ene-Abr May-Ago Sep-Dic Total
 Asociación de Armadores
 Cerqueros de Valdivia
 ACERVAL A.G., Registro
-de Asociaciones Gremiales
-207-10 3.724 414 4.138
-Sindicato de Pescadores y
-Armadores Artesanales
+de Asociaciones
+Gremiales 207-10 3.929 462 231 4.622
+Sindicato de
+Trabajadores
+Independientes
+Pescadores Artesanales
+y Armadores Cerqueros
+de Valdivia, Registro
+Sindical Único
+10.02.0409 6.872 808 404 8.084
+Sindicato de Pescadores
+y Armadores Artesanales
 Cerqueros de Valdivia,
 Registro Sindical Único
-10.02.0381 0 0 0
-Sindicato de Trabajadores
-Independientes Pescadores
-Artesanales y Armadores
-Cerqueros de Valdivia,
-Registro Sindical Único
-10.02.0409 6.514 724 7.238
+10.02.0381 0 0 0 0
 Asociación Gremial de
 Armadores Cerqueros de
 la Región de Los Ríos
-. ACER A.G., Registro
-de Asociaciones
-Gremiales 3793 de 2007 3.649 405 4.054
+- ACER A.G., Registro
+de Asociación
+Gremial 3793 3.849 453 226 4.528
 Pescadores artesanales
 no afiliados a las
 organizaciones de
@@ -31,31 +33,30 @@ antes individualizadas,
 sea que estén afiliados
 a otras organizaciones
 o no integren ninguna
-organización 327 36 363
+organización 345 41 21 407
 B) Pesquería artesanal de Sardina común:
-Organización Ene-Abr May-Dic Total
+Organización Ene-Abr May-Ago Sep-Dic Total
 Asociación de Armadores
 Cerqueros de Valdivia
 ACERVAL A.G., Registro de
 Asociaciones Gremiales
-207-10 5.009 556 5.565
-Sindicato de Pescadores y
-Armadores Artesanales
-Cerqueros de Valdivia,
-Registro Sindical Único
-10.02.0381 0 0 0
-Sindicato de Trabajadores
-Independientes Pescadores
+207-10 10.240 1.205 602 12.047
+Sindicato de Trabajadores Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical Único
-10.02.0409 8.688 965 9.653
+10.02.0409 17.760 2.089 1.044 20.893
+Sindicato de Pescadores
+y Armadores Artesanales
+Cerqueros de Valdivia,
+Registro Sindical Único
+10.02.0381 0 0 0 0
 Asociación Gremial de
 Armadores Cerqueros de
 la Región de Los Ríos
-. ACER A.G., Registro de
-Asociaciones Gremiales
-3793 de 2007 4.458 496 4.954
+- ACER A.G., Registro de
+Asociación Gremial
+3793 de 2007 9.114 1.072 536 10.722
 Pescadores artesanales
 no afiliados a las
 organizaciones de
@@ -64,7 +65,7 @@ antes individualizadas,
 sea que estén afiliados
 a otras organizaciones
 o no integren ninguna
-organización 460 51 511
+organización 940 111 56 1.107
 C) Pesquería artesanal de Jurel:
 Organización Ene- Abr- Jul- Oct- Total
 Mar Jun Sep Dic
@@ -78,8 +79,7 @@ y Armadores Artesanales
 Cerqueros de Valdivia,
 Registro Sindical
 Único 10.02.0381 0 0 0 0 0
-Sindicato de Trabajadores
-Independientes Pescadores
+Sindicato de Trabajadores Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical
