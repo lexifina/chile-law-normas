@@ -1,0 +1,2 @@
+Desígnase al abogado don Esteban Andrés Cuello Mena, RUT 10.384.473-8, Profesional, grado 11º EU, a contrata, para que ejerza la función de Abogado del Servicio de Tesorerías, con jurisdicción en todas las comunas de la Región Metropolitana, a contar del 24 de marzo de 2008, con asiento en la Tesorería Regional Provincial de Melipilla.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías pertenecientes a la Tesorería Provincial de Melipilla.
