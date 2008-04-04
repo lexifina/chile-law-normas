@@ -17,22 +17,8 @@ Temperatura de pulpa (°C.) Días de exposición
 7. AQSIQ realizará una inspección del envío y emitirá el Certificado Fitosanitario Oficial que lo ampare y en el cual deberá constar, como declaración adicional, lo siguiente:
 "El envío cumple con los requisitos establecidos en el Protocolo de Requisitos Fitosanitarios para la Exportación de cítricos de China a Chile y se encuentra libre de las plagas cuarentenarias de importancia para Chile."
 8. Adicionalmente, los envíos deberán cumplir los siguientes requisitos:
-8.1.1 Cada partida deberá venir lavada, cepillada
-y encerada.
-8.1.2 El tratamiento de post cosecha para
-Xanthomonas axonopodis pv. citri, el cual
-deberá corresponder a una de las siguientes
-alternativas:
-* Inmersión o aspersión continua con
-solución de cloro 200 ppm a pH 6.0 -7.5
-por un mínimo de 2 minutos más cera; o
-* Lavado con solución de tetrahidrato de
-orthophenylphenato de sodio a un nivel de
-concentración de al menos 1,86% pero no
-más de 2,0% y es mantenida a un nivel de
-pH de 11,7-12,0 y dejando la fruta
-humedecerse por al menos 1 minuto, más
-cera.
+8.1.1 Cada partida deberá venir lavada.
+8.1.2 ELIMINADO
 8.1.3 El envío deberá venir en envases y material
 de acomodación de primer uso, cerrados, no
 permitiéndose el reenvase.
