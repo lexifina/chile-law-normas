@@ -1,0 +1,5 @@
+1º.- Modifíquese el numeral 2° letras A) y B), de la resolución exenta N° 413 de 2008 de esta Subsecretaría de Pesca, modificada por resoluciones citadas en visto, que distribuye la fracción artesanal de pesquería de Anchoveta Engraulis ringens y Sardina común Clupea bentincki en la VIII Región, sometidas al Régimen Artesanal de Extracción de conformidad con lo dispuesto en el decreto exento N° 145 de 2008 del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de modificar la asignación para los recursos anchoveta y sardina común de la embarcación Barba Negra I (RPA 922487) y Mar Primero (RPA 924797), ambos del Sindicato de Trabajadores Independientes Pescadores Artesanales, Lancheros, Acuicultores y Actividades Conexas de Caleta Lota abajo, Registro Sindical Único 08.07.0106 de acuerdo a lo siguiente:
+A) Pesquería artesanal de Anchoveta
+NOTA: VER DIARIO OFICIAL DE 04.04.2008, PAGINA 9
+B) Pesquería artesanal de Sardina común
+NOTA: VER DIARIO OFICIAL DE 04.04.2008, PAGINA 9
