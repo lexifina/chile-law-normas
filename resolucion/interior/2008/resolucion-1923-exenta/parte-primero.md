@@ -1,0 +1,1 @@
+Artículo primero.- Rectifícase el error de escrituración numérico en que se ha incurrido en el decreto exento Nº 292 del Ministerio del Interior, en el sentido que su efectiva fecha de dictación es el 11 de enero de 2008, y no de 2007 como erróneamente se indicó.
