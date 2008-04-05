@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y un diario de circulación regional, y transcríbase.- Nerina Paz López, Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso Subrogante.
