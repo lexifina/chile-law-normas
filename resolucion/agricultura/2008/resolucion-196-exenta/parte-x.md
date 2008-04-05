@@ -1,49 +1,37 @@
 1. Establécese:
 a) A partir del día 13 de febrero de 2008, como área reglamentada, el polígono de 35 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
-DATUM: WGS 84 (HUSO 19)
-Vértice Coordenadas UTM
-Norte Este
-1 6301546 343991
-2 6300585 343001
-3 6299859 341902
-4 6299341 340690
-5 6299048 339405
-6 6298989 338089
-7 6299166 336783
-8 6299573 335530
-9 6300197 334370
-10 6301019 333339
-11 6302011 332472
-12 6303142 331797
-13 6304376 331334
-14 6305672 331098
-15 6306990 331098
-16 6308287 331334
-17 6309520 331797
-18 6310651 332472
-19 6311732 333416
-20 6312554 334446
-21 6313178 335606
-22 6313585 336859
-23 6313762 338165
-24 6313703 339481
-25 6313410 340766
-26 6312892 341978
-27 6312166 343077
-28 6311255 344030
-29 6310189 344804
-30 6309002 345376
-31 6307732 345727
-32 6306420 345845
-33 6305107 345727
-34 6303837 345376
-35 6302650 344804
+Datum: WGS 84 Datum: WGS 84
+Coordenadas Coordenadas
+UTM UTM
+Nº Nº D.O. 05.04.2008
+Vértices Este Norte Vértices Este Norte
+1 331219 6310368 21 347530 6304365
+2 331895 6311500 22 346958 6303178
+3 332762 6312492 23 346060 6301965
+4 333792 6313313 24 345108 6301054
+5 334953 6313938 25 343827 6300251
+6 336206 6314345 26 342692 6299491
+7 337340 6314499 27 341481 6298973
+8 338763 6314997 28 340196 6298680
+9 340069 6315174 29 338880 6298621
+10 341385 6315115 30 337230 6298909
+11 342670 6314822 31 335825 6299090
+12 343881 6314304 32 334572 6299497
+13 344981 6313578 33 333411 6300121
+14 345933 6312667 34 332381 6300943
+15 346708 6311601 35 331514 6301935
+16 347280 6310414 36 330838 6303066
+17 347530 6309530 37 330375 6304300
+18 347880 6308260 38 330140 6305596
+19 347998 6306947 39 330140 6306914
+20 347880 6305635 40 330375 6308211
 b) El polígono que determina el área reglamentada incorpora completamente a la comuna de Quilicura y parcialmente las siguientes comunas: Cerro Navia, Colina, Conchalí, Huechuraba, Independencia, Lampa, Lo Prado, Pudahuel, Quinta Normal y Renca.
 c) Todos los productos vegetales hospederos de "Mosca del Mediterráneo" producidos en el área reglamentada, los cuales hayan sido embalados y/o inspeccionados hasta el día 12 de febrero de 2008, no estarán afectos a las medidas de cuarentena establecidas en esta resolución.
 2. Dispónese la ejecución de las siguientes medidas fitosanitarias en el área reglamentada:
 a) Recolección y posterior destrucción por fuego o enterramiento de los frutos caídos.
 b) Descarga de los frutos de plantas hospedantes y destrucción de los mismos.
-c) Poda de los árboles para facilitar las pulverizaciones, o con fines de control fitosanitario.
+c) Poda de los árboles para facilitar las
+pulverizaciones, o con fines de control fitosanitario.
 d) Remoción del suelo bajo la proyección de la copa de los árboles y aplicación de insecticida al suelo.
 e) Inmovilización de frutos hospederos del área reglamentada definida en el número 1 de la presente resolución, salvo autorización expresa del Servicio, previo tratamiento cuarentenario para la destrucción de estados de desarrollo del insecto, u otras condiciones fijadas por el Servicio.
 f) Aplicación de cebo-insecticida sobre el follaje, en la dosis y frecuencia que este Servicio determine.
