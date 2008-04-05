@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA FERIA DE EQUIPAMIENTO INDUSTRIAL PARA EL VINO, FRUTAS Y JUGOS DE FRUTAS "INTERVITIS INTERFRUCTA SUDAMÉRICA"
+Núm. 4 exento.- Santiago, 3 de enero de 2008.- Vistos: la solicitud del Presidente de la Asociación Gremial Agrícola Central, de 4 de diciembre de 2007, y lo dispuesto en la ley Nº 11.534; en el decreto Nº 159, de 1979, del Ministerio de Hacienda; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y en la resolución Nº 520 de 1996, de la Contraloría General de la República,
+Decreto:
