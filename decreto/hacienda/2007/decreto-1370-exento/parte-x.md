@@ -1,0 +1,5 @@
+1. Ratifícase el acuerdo relativo a la aprobación Programa Marco del Poder Judicial, de la Academia Judicial y de la Corporación Administrativa del Poder Judicial, adoptado por la Comisión Resolutiva Interinstitucional en la sesión 7ª, celebrada el día 19 de diciembre de 2007.
+2. Ratifícase el acuerdo relativo a la determinación de las Metas de Eficiencia Institucional del Poder Judicial, de la Academia Judicial y de la Corporación Administrativa del Poder Judicial para el año 2008, adoptado por la Comisión Resolutiva Interinstitucional, en la sesión 7ª, celebrada el día 19 de diciembre de 2007, y que a continuación se reproducen:
+NOTA: VER DIARIO OFICIAL DE 07.04.2008, PAGINAS 3-4
+3. Ratifícase el acuerdo relativo a la definición de las Metas de Desempeño Colectivo de las unidades organizacionales del Poder Judicial, de la Academia Judicial y de la Corporación Administrativa del Poder Judicial para el año 2008 adoptado por la Comisión Resolutiva Interinstitucional, en la sesión 8ª, celebrada el día 26 de diciembre de 2007, y que a continuación se reproducen:
+NOTA: VER DIARIO OFICIAL DE 07.04.2008, PAGINAS 4-6
