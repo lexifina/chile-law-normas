@@ -1,0 +1,1 @@
+Exclúyase a don Aldo Enrique Flores Puentes (RUN Nº 10.154.984-4) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 474, de 28 de abril de 2005, tomado razón por la Contraloría General de la República el 25 de mayo del mismo año.
