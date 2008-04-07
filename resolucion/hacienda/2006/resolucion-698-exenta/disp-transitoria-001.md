@@ -1,4 +1,4 @@
-Artículo primero transitorio.- Para aquellos impuestos girados hasta el 30 de junio de 2007 que se encuentren sujetos a cobranza administrativa y judicial se dictan las siguientes normas o criterios de condonación:
+Artículo primero transitorio.- Para aquellos impuestos girados hasta el 31 de marzo de 2008 que se encuentren sujetos a cobranza administrativa y judicial se dictan las siguientes normas o criterios de condonación:
 a) El Servicio de Tesorerías podrá aplicar los siguientes porcentajes de condonación a estas deudas pagadas de contado:
 1. Condonación de hasta un 50% sobre el interés penal establecido en el artículo Nº 53 del Código Tributario.
 2. Condonación de hasta un 50% sobre la multa contemplada en el artículo Nº 97, Nº 2 inciso 1º del Código Tributario.
