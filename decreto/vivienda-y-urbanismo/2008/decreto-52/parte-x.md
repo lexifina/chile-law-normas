@@ -1,0 +1,1 @@
+Acéptase a contar del 25 de febrero de 2008, la renuncia voluntaria formulada por don Ricardo Trincado Cvjetkovic, RUN. 9.215.014-3, al cargo de Director SERVIU grado 3 EUR., de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación del SERVIU Metropolitano de Santiago.
