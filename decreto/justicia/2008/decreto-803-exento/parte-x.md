@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional y Social Angella", pudiendo usar el nombre de fantasía "FESA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de julio y 6 de noviembre de 2007, ambas otorgadas en la Notaría Pública de Santiago, de don Sergio Rodríguez Garcés.
