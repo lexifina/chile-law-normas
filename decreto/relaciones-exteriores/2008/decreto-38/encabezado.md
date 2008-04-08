@@ -1,0 +1,7 @@
+PROMULGA EL PROTOCOLO ADICIONAL ESPECÍFICO AL TRATADO SOBRE INTEGRACIÓN Y COMPLEMENTACIÓN MINERA CON LA REPÚBLICA ARGENTINA PARA LA ETAPA DE PROSPECCIÓN Y/O EXPLORACIÓN DEL PROYECTO MINERO "LAS FLECHAS" Y EL PROTOCOLO DE ENMIENDA AL ARTÍCULO 8 DEL PROTOCOLO ADICIONAL ESPECÍFICO AL TRATADO SOBRE INTEGRACIÓN Y COMPLEMENTACIÓN MINERA CON LA REPÚBLICA ARGENTINA PARA LA ETAPA DE PROSPECCIÓN Y/O EXPLORACIÓN DEL PROYECTO MINERO "VICUÑA"
+Núm. 38.- Santiago, 22 de enero de 2008.- Vistos: El artículo 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fecha 28 de noviembre de 2007, el Gobierno de la República de Chile y el Gobierno de la República Argentina suscribieron, en Buenos Aires, el Protocolo Adicional Específico al Tratado sobre Integración y Complementación Minera para la Etapa de Prospección y/o Exploración del Proyecto Minero "Las Flechas" y el Protocolo de Enmienda al Artículo 8 del Protocolo Adicional Específico al Tratado de Integración y Complementación Minera para la Etapa de Prospección y/o Exploración del Proyecto Minero "Vicuña".
+Que dichos Protocolos fueron adoptados en el marco del Tratado sobre Integración y Complementación Minera, suscrito el 29 de diciembre de 1997, y su Protocolo Complementario, suscrito el 20 de agosto de 1999, ambos publicados en el Diario Oficial de 7 de febrero de 2001 .
+Que, en conformidad a lo dispuesto en el Artículo 47 del Protocolo Adicional Específico y el Artículo 3 del Protocolo de Enmienda, éstos entraron en vigor en la fecha de su firma,
+Decreto:
