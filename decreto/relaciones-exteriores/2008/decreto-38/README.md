@@ -1,0 +1,6 @@
+# Decreto 38 de 2008, Ministerio de Relaciones Exteriores: PROMULGA EL PROTOCOLO ADICIONAL ESPECÍFICO AL TRATADO SOBRE INTEGRACIÓN Y COMPLEMENTACIÓN MINERA CON LA REPÚBLICA ARGENTINA PARA LA ETAPA DE PROSPECCIÓN Y/O EXPLORACIÓN DEL PROYECTO MINERO LAS FLECHAS Y EL PROTOCOLO DE ENMIENDA AL ARTÍCULO 8 DEL PROTOCOLO ADICIONAL ESPECÍFICO AL TRATADO SOBRE INTEGRACIÓN Y COMPLEMENTACIÓN MINERA CON LA REPÚBLICA ARGENTINA PARA LA ETAPA DE PROSPECCIÓN Y/O EXPLORACIÓN DEL PROYECTO MINERO "VICUÑA"
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=270356&idVersion=2008-04-08>
+- Date: 2008-04-08 (LeyChile (BCN), versión «Única» vigente desde el 8 de abril de 2008 (2008-04-08); publicada en el Diario Oficial el 8 de abril de 2008, promulgada el 22 de enero de 2008)
+- Text layer: html
+- Units: 1
