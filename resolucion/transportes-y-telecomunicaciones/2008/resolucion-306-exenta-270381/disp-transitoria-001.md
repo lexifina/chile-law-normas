@@ -1,0 +1,1 @@
+Artículo único: El certificado que debe ser remitido en noviembre del presente año, solo comprenderá los resultados de la auditoría practicada a los informes de reclamos enviados los tres primeros trimestres del año 2008.
