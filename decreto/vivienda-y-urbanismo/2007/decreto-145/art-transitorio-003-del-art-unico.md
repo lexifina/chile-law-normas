@@ -1,1 +1,1 @@
-Artículo 3° transitorio.- Exceptúase hasta el 31 de marzo de 2008 de la obligación de suscripción previa de Convenio Marco entre el MINVU y el Prestador de Servicios de Asistencia Técnica, exigida en el inciso segundo del artículo 9° del presente reglamento.
+Artículo 3° transitorio.- DEROGADO
