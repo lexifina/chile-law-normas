@@ -1,1 +1,1 @@
-Artículo 3° transitorio.- La exigencia que los Prestadores de Servicios de Asistencia Técnica o los Municipios deban suscribir previamente Convenio con el MINVU para participar en este Programa, contenida en el artículo 32 bis, agregado por el número 30 del artículo único del presente decreto, empezará a regir transcurridos 90 días desde la publicación del presente decreto.
+Artículo 3° transitorio.- DEROGADO
