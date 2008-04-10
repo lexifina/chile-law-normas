@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA PRESENTADA POR DON GUILLERMO ALEJANDRO ARENAS ESCUDERO AL CARGO DE DIRECTOR NACIONAL DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN
+Santiago, 24 de marzo de 2008.- Hoy se decretó lo que sigue:
+Núm. 212.- Vistos: Lo dispuesto en la Ley Nº19.477, Orgánica del Servicio de Registro Civil e Identificación; en los artículos Nº146, letra a) y Nº147, del DFL Nº29, de 2004, del Ministerio de Hacienda, que aprueba el texto refundido, coordinado y sistematizado de la Ley Nº18.834, sobre Estatuto Administrativo y el decreto Nº511, de fecha 7 de abril de 2006, del Ministerio de Justicia,
+Decreto:
