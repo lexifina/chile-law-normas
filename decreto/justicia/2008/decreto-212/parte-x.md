@@ -1,0 +1,1 @@
+Acéptase a contar del 24 de marzo de 2008, la renuncia voluntaria presentada por don Guillermo Alejandro Arenas Escudero, RUN Nº05.645.851-4, al cargo de Director Nacional del Servicio de Registro Civil e Identificación.
