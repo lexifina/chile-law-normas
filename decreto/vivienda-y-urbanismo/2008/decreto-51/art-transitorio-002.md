@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- El requisito del artículo 32 bis del D.S. N°255 (V. y U.), de 2006, reemplazado por el artículo 2° del presente decreto, en orden a que los Prestadores de Servicios de Asistencia Técnica deban suscribir previamente Convenio con la SEREMI respectiva para participar en este Programa, sólo será exigible a partir desde el 01 de agosto de 2008.".
