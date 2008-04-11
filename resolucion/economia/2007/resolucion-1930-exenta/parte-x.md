@@ -55,7 +55,7 @@ pesqueros.
 i.- Planilla electrónica: Documento en formato digital
 oficial que contiene la
 información del Sistema SIVAX.
-j.- Planilla de Administración Global o PAG :
+j.- Planilla de Administración Global o PAG:
 Corresponde a la planilla
 electrónica oficial, a través
 de la cual se llevará un
@@ -255,7 +255,7 @@ presencia física de una guías visada o con
 una guía sin visación.
 i) Modificar la distribución de etiquetas sin
 autorización previa del Servicio
-19° El Director Regional de Pesca competente podrá aplicar revocar la autorización para operar en el Sistema SIVAX por motivo fundado, en cuyo caso, la empresa deberá volver al sistema tradicional, vale decir, se le visarán documentos cada vez que lo requiera, previo al traslado de los recursos o productos derivados de ellos. Para estos efectos se considerarán como motivo fundado las siguientes causales, entre otras:
+19° El Director Regional de Pesca competente podrá revocar la autorización para operar en el Sistema SIVAX por motivo fundado, en cuyo caso, la empresa deberá volver al sistema tradicional, vale decir, se le visarán documentos cada vez que lo requiera, previo al traslado de los recursos o productos derivados de ellos. Para estos efectos se considerarán como motivo fundado las siguientes causales, entre otras:
 a) Ser reincidente en cualquiera de las
 siguientes faltas señaladas en el numeral 18°
 letras a), b), c), d) y e)
@@ -270,6 +270,7 @@ timbraje de documentos tributarios.
 e) Por utilizar etiquetas adulteradas,
 falsificadas, dañadas o con manifiesta
 contradicción con el documento tributario.
+En todo caso, el Director Regional, fundado en razones de buen servicio público, podrá suspender a determinadas empresas, de forma total o parcial, de operar con el sistema Sivax.
 20° Las medidas establecidas en los numerales 18° y 19°, no obsta a que, si procediere, se cursen las respectivas notificaciones por infracción a la Ley General de Pesca y Acuicultura y sus modificaciones.
 21° Producto de la aplicación del numeral 19°, la empresa podrá presentar una reconsideración ante la Dirección Nacional del Servicio, quien previo informe del Departamento de Fiscalización e Inspección Pesquera decidirá, si la empresa es excluida del Sistema, pudiendo ser permanente o transitoria, o si se mantiene, en forma normal o condicional.
 22° Las empresas inscritas y operando en el Sistema SIVAX deberán observar y acatar las indicaciones que sean efectuadas por los funcionarios del Servicio.
