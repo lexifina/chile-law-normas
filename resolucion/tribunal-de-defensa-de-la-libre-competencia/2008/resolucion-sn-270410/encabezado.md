@@ -1,0 +1,2 @@
+SOLICITUD DE INFORME DE LA SUPERINTENDENCIA DE ELECTRICIDAD Y COMBUSTIBLES SOBRE RÉGIMEN TARIFARIO DE SERVICIOS DE REPROGRAMACIÓN DE MEDIDORES
+En los autos Rol NC Nº 258-08, caratulados "Solicitud de informe de la Superintendencia de Electricidad y Combustibles sobre régimen tarifario de servicios de reprogramación de medidores", el Tribunal de Defensa de la Libre Competencia, con fecha primero de abril de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
