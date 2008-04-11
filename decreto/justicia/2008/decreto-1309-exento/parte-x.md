@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Hospital San José de Melipilla", que podrá usar también el nombre de "Fundación HSJM", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de febrero de 2005, 5 de enero, 13 de marzo y 18 de octubre de 2007, todas otorgadas en la Notaría Pública de Melipilla, de don Waldo Domke Cádiz.
