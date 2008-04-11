@@ -1,1 +1,0 @@
-Artículo Transitorio: Cuando el proyecto de Espacio Público a recuperar se localice en alguno de los barrios incluidos en el Programa de Recuperación de Barrios del Ministerio de Vivienda y Urbanismo, su puntaje final de postulación será ponderado por el factor 1,1.
