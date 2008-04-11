@@ -1,0 +1,1 @@
+3.- Promúlgase la Enmienda Nº1 al Plan Regulador Comunal de Macul, denominada "Disminución de anchos de Antejardines en un 100% y aumento de los Coeficientes de Constructibilidad y de Ocupación de Suelo en un 30% en las Zonas de Equipamiento Recreacional y Deportivo Comunal, ZE-dc";
