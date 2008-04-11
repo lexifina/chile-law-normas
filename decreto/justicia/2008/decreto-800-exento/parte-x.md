@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación San Luis", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de septiembre de 2006, 24 de septiembre de 2007 y 29 de enero de 2008, otorgadas ante el Notario Público de Coquimbo don Oscar Suárez Álvarez.
