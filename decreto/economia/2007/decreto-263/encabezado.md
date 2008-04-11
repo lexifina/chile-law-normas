@@ -1,0 +1,3 @@
+OTORGA A LA EMPRESA ELÉCTRICA DE MAGALLANES S.A. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA XII REGIÓN, COMUNA DE CABO DE HORNOS
+Núm. 263.- Santiago, 29 de agosto de 2007.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 3.513, de 2007, y lo dispuesto en los artículos 11º y 29º del D.F.L. Nº 4/20018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del D.F.L. Nº 1, de 1982, del Ministerio de Minería, en adelante Ley General de Servicios Eléctricos, y en la ley Nº 18.410,
+Decreto:
