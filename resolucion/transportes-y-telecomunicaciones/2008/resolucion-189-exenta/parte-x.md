@@ -1,0 +1,1 @@
+Modifícase el punto 2 de la resolución exenta Nº 473 citada en el Visto, respecto de su vigencia, la cual será desde la fecha de publicación de la presente resolución en el Diario Oficial hasta el 30 de mayo de 2008, de lunes a viernes entre las 12:00 horas y las 18:00 horas, ambos días inclusive.
