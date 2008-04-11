@@ -4,7 +4,8 @@ CAPITULO I
 Disposiciones Generales
 Artículo 1° La presente Ordenanza Local del Plan Regulador Comunal de Macul en adelante la Ordenanza, describe el límite urbano de la Comuna, las diversas zonas que la integran con los usos de suelo correspondientes a cada una de ellas, la vialidad estructurante, y las condiciones para la subdivisión, urbanización del terreno y de edificación. Esta normativa conforma un sólo cuerpo legal con la Memoria Explicativa, el Estudio de Factibilidad Sanitaria y los planos PRMAC-1 y PRMAC-2, en los que están graficadas todas ellas.
 Artículo 2° El área territorial de la comuna normada por el Plan Regulador Comunal de Macul y esta Ordenanza Local corresponde al área urbana comprendida en la línea poligonal cerrada definida por los puntos 1-2- 3-4-1, en el plano PRMAC-1. La descripción de los puntos y tramos del límite urbano se detalla en el Artículo 6° de la presente Ordenanza.
-Artículo 3° En todo lo no previsto expresamente por la presente Ordenanza, regirán las disposiciones de la Ley General de Urbanismo y Construcciones (D.F.L. 458 del MINVU, D.O. 13-4-76), de la Ordenanza General de Urbanismo y Construcciones (D.S. 47 del MINVU, D.O. 19-5-92) y por el Plan Regulador Metropolitano de Santiago, incluyendo las áreas de restricción y normas correspondientes, referidas a obras de infraestructura, aeropuertos, u otros elementos significativos. En materias relacionadas con la calidad ambiental rigen además las disposiciones de la Ley 19.300 o Ley de Bases del Medio Ambiente y su Reglamento del Sistema de Evaluación de Impacto Ambiental, aprobado por D.S. 30 del M.S.G.P. (D.O. 07.12.02).
+Artículo 3° En todo lo no previsto expresamente por la presente Ordenanza, regirán las disposiciones de la Ley General de Urbanismo y Construcciones (D.F.L. 458 del MINVU, D.O. 13-4-76), de la Ordenanza General de Urbanismo y Construcciones (D.S. 47 del MINVU, D.O.
+19-5-92) y por el Plan Regulador Metropolitano de Santiago, incluyendo las áreas de restricción y normas correspondientes, referidas a obras de infraestructura, aeropuertos, u otros elementos significativos. En materias relacionadas con la calidad ambiental rigen además las disposiciones de la Ley 19.300 o Ley de Bases del Medio Ambiente y su Reglamento del Sistema de Evaluación de Impacto Ambiental, aprobado por D.S. 30 del M.S.G.P. (D.O. 07.12.02).
 Artículo 4° De conformidad a la Ley General de Urbanismo y Construcciones, corresponderá a la Dirección de Obras Municipales de Macul la aplicación de las normas contenidas en la presente Ordenanza, y a la Secretaría Regional Ministerial de Vivienda y Urbanismo la supervigilancia de su cumplimiento y la interpretación de ellas, de conformidad a lo dispuesto en los artículos 4° y 12° de la Ley General de Urbanismo y Construcciones.
 Artículo 5° La contravención a las disposiciones de la presente Ordenanza será sancionada de acuerdo a lo dispuesto en el Artículo 20º y demás pertinentes de la Ley General de Urbanismo y Construcciones.
 CAPITULO II
@@ -67,7 +68,8 @@ Los sitios eriazos deberán disponer de un cierro a fin de evitar que sean utili
 La Dirección de Obras Municipales deberá velar para que los ensanches que se ejecuten, adopten la línea oficial de cierro fijada para cada cuadra.
 Artículo 11º Volúmenes Exteriores en volado: Los cuerpos salientes en fachadas sobre el espacio público deben cumplir con la normativa establecida en el artículo 2.7.1. de la Ordenanza General de Urbanismo y Construcciones.
 Sobre el terreno correspondiente a antejardines de 5 mts. a lo menos, podrán existir volados de hasta 1.8 mts. del plano de fachada, siempre que estén abiertos por 3 lados, a partir de 3 mts. de altura sobre el terreno. Éstos no podrán cerrarse parcial o totalmente. Las zonas verticales de seguridad, definidas en la Ordenanza General de Urbanismo y Construcciones, no podrán sobresalir del plano de fachadas sobre el antejardín.
-Artículo 12° Excavaciones para subterráneos: Estas deberán cumplir con las disposiciones del Art. 5.8.11 de la Ordenanza General de Urbanismo y Construcciones.
+Artículo 12° Excavaciones para subterráneos: Estas deberán cumplir con las disposiciones del Art.
+5.8.11 de la Ordenanza General de Urbanismo y Construcciones.
 En las zonas ZM-1, ZM-2, ZM-3, ZM-4, ZM-5, ZR-6, ZI-m, las excavaciones para subterráneos no podrán exceder del 70% de la superficie predial no pudiendo para ello ocupar el antejardín. La parte de ellos ubicada bajo los patios destinados como área libre deberán tener una losa superior que permita un relleno de tierra de al menos 0,50 mts.
 Artículo 13° Estacionamientos:
 Las normas referidas a los estacionamientos serán las establecidas en el artículo 7.1.2 del Plan Regulador Metropolitano de Santiago, y por los artículos 2.4.1 al 2.4.5 de la Ordenanza General de Urbanismo y Construcciones y las de la presente Ordenanza.
@@ -88,26 +90,21 @@ VIVIENDA COLECTIVA, LEY 19.537 Y RESIDENCIAS PARA ADULTOS MAYORES AUTOVALENTES. 
 - De más de 150 m2 2 por cada vivienda
 EQUIPAMIENTO DE SALUD
 - Hospitales y Clínicas. 0,2 por cada cama
-- Policlínicos, Consultorios,
-Postas,
-Casas de reposo, Centros de
+- Policlínicos, Consultorios, Postas, Casas de reposo, Centros de
 Rehabilitación 1 por cada 120 m2 útiles
 EQUIPAMIENTO DE EDUCACION (1)
 - Establecimientos de
 Enseñanza Técnica 1 por cada 20 alumnos
 y Superior.
-- Establecimientos de Enseñanza
-Media y Básica y Básica
+- Establecimientos de Enseñanza Media y Básica y Básica
 Especial. 1 por cada 80 alumnos
 - Establecimientos de Enseñanza
 Prebásica. 1 por cada 60 alumnos.
 - Centros de Investigación 1 por cada 200 m2
 útiles.
-- Centros de Capacitación,
-Orientación o Rehabilitación
+- Centros de Capacitación, Orientación o Rehabilitación
 Conductual. 1 por cada 200 m2 útiles
-EQUIPAMIENTO DEPORTIVO
-- Centros y Clubes Deportivos
+EQUIPAMIENTO DEPORTIVO - Centros y Clubes Deportivos
 y Gimnasios 1 por cada 60 m2 útiles
 - Estadios 1 por cada 25
 espectadores
@@ -118,8 +115,7 @@ y Bowling 2 por cada cancha
 - Piscinas 1 por cada 12 m2
 de piscina.
 - Sauna y Baños Turcos No se exige.
-EQUIPAMIENTO DE ESPARCIMIENTO
-- Zoológicos, Entretenciones
+EQUIPAMIENTO DE ESPARCIMIENTO - Zoológicos, Entretenciones
 al aire libre, Zonas
 de Picnic y Parques de
 Entretenciones. 1 por cada 200 m2
@@ -127,8 +123,7 @@ de recinto. (2)
 - Casinos de Juegos. 1 por cada 70 m2 útiles.
 - Juegos Electrónicos o
 mecánicos. No se exige.
-EQUIPAMIENTO DE CULTO Y CULTURA
-- Catedral, Iglesia, Templos,
+EQUIPAMIENTO DE CULTO Y CULTURA - Catedral, Iglesia, Templos,
 Santuarios, Sinagogas,
 Mezquitas y similares. 1 por cada 50 m2 útiles.
 - Salas de exposición o
@@ -139,20 +134,14 @@ de Arte, Bibliotecas. 1 por cada 150 m2
 útiles.
 - Cines, teatros, auditorios. 1 por cada 50
 espectadores (2)
-- Establecimientos de Medios
-de Comunicación;
+- Establecimientos de Medios de Comunicación;
 Canales de Televisión, Radio
 y Prensa escrita. 1 por cada 150 m2
 útiles.
-EQUIPAMIENTO DE COMERCIO
-- Supermercados, Mercados,
-Grandes Tiendas,
-Agrupaciones Comerciales
-de más de 500 m2 edificados.
+EQUIPAMIENTO DE COMERCIO - Supermercados, Mercados, Grandes Tiendas, Agrupaciones Comerciales de más de 500 m2 edificados.
 Mínimo 3 estacionamientos. 1 por cada 50 m2
 útiles. (2)
-- Agrupaciones Comerciales
-de 200 a 500 m2 edificados.
+- Agrupaciones Comerciales de 200 a 500 m2 edificados.
 Mínimo 3 estacionamientos. 1 por cada 70 m2 útiles.
 - Agrupaciones Comerciales
 de menos de 200 m2
@@ -160,8 +149,7 @@ edificados. 1 por cada 120m2 útiles.
 - Hotel, Apart-Hotel,
 Residenciales. 1 por cada 2 camas. (2)
 - Moteles. 1 por cada 2 camas. (2)
-- Materiales de construcción,
-Ferias, Venta de Automóviles,
+- Materiales de construcción, Ferias, Venta de Automóviles,
 Estación de Servicio
 Automotriz.
 Mínimo 3 estacionamientos. 1 por cada 150 m2
@@ -175,8 +163,7 @@ de recinto. (2)
 - Restaurantes, Fuentes de
 Soda, Bares y Discotecas. 1 por cada 30 m2 útiles.
 (2)
-EQUIPAMIENTO DE SERVICIOS PUBLICOS O PRIVADOS Y
-PROFESIONALES.
+EQUIPAMIENTO DE SERVICIOS PUBLICOS O PRIVADOS Y PROFESIONALES.
 - Oficinas o Agrupaciones
 de oficinas de más
 de 200 m2 edificados.
@@ -208,17 +195,14 @@ inofensivos de más de
 500 m2 edificados.
 Mínimo 3 estacionamientos 1 por cada 70 m2 útiles,
 (2)
-ACTIVIDADES PRODUCTIVAS Y ALMACENAMIENTO
-- Industria y Almacenamiento
-de más de 200 m2 edificados.
+ACTIVIDADES PRODUCTIVAS Y ALMACENAMIENTO - Industria y Almacenamiento de más de 200 m2 edificados.
 Mínimo 3 estacionamientos. 1 por cada 200 m2 útiles
 - Industria y Almacenamiento
 hasta 200 m2 edificados. 1 por cada 200 m2
 útiles.
 - Talleres inofensivos
 de más de 200 m2 edificados.
-Mínimo 3 estacionamientos. 1 por cada 70 m2 útiles.
-- Talleres inofensivos hasta
+Mínimo 3 estacionamientos. 1 por cada 70 m2 útiles. - Talleres inofensivos hasta
 200 m2 edificados. 1 por cada 70 m2 útiles.
 (Se consultarán estacionamientos para buses, camiones u otros similares, en la misma proporción que las señaladas para el comercio).
 Para los edificios destinados a almacenamiento molesto y/o inofensivo, se consultarán adicionalmente estacionamientos de 35 m2, para camiones o similares en las siguientes proporciones:
@@ -245,19 +229,10 @@ EQUIPAMIENTO DE SEGURIDAD.
 - Unidades Policiales, Cuarteles
 de Bomberos. 1 por cada 70 m2
 útiles.
-EQUIPAMIENTO SOCIAL
-- Sedes de Juntas Vecinales,
+EQUIPAMIENTO SOCIAL - Sedes de Juntas Vecinales,
 Centros de Madres, Clubes
 Sociales y Locales
 Comunitarios. No se exigen.
-NOTAS:
-(1) Según lo señalado en el Articulo 7.1.2.9 del P.R.M.S., deberá contemplarse un 15% más de estacionamientos para visitas.
-(2) Adicionalmente, se dispondrán estacionamientos para buses, camiones u otros similares, de 30 m2 cada uno, en proporción a su superficie útil o de recinto según se indique, de acuerdo a los siguientes tramos:
-- entre 200 y 1.000 m2 1 estacionamiento
-- entre 1.000 y 3.000 m2 2 estacionamientos
-- entre 3.000 y 6.000 m2 3 estacionamientos
-- entre 6.000 y 12.000 m2 4 estacionamientos
-- sobre 12.000 m2 5 estacionamientos
 Artículo 14° Edificaciones y cambios de destino en predios existentes.
 Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación que se emplacen en predios existentes que no cumplan con las superficies mínimas establecidas en esta Ordenanza, se aprobarán dándose cumplimiento a las demás normas que se establecen en ella y en conformidad al artículo 5.1.4 de la Ordenanza General de Urbanismo y Construcciones. Los cambios de destino de la edificación existente sólo podrán autorizarse previo cumplimiento de lo dispuesto en los artículos 57º y demás pertinentes de la Ley General de Urbanismo y Construcciones, y del artículo 13º de la presente Ordenanza.
 Las actividades mal emplazadas en zonas donde su uso se encuentra prohibido se atendrán a las disposiciones del Art. 62º de la Ley General de Urbanismo y Construcciones.
@@ -287,12 +262,14 @@ De conformidad a lo dispuesto en la Ley 17.288 de Monumentos Históricos, TITULO
 v En dicho marco fue declarado Monumento Nacional:
 * El Edificio correspondiente a las Antiguas Edificaciones y Bodegas de la Viña Santa Carolina, ubicadas en Av. Rodrigo de Araya Nº 1431.
 La intervención de estos inmuebles requerirá, además del permiso de la Dirección de Obras Municipales, la autorización previa del Consejo de Monumentos Nacionales.
-v Por otra parte, de acuerdo a lo dispuesto en el artículo 60 de la Ley General de Urbanismo y Construcciones y artículo 2.1.38 de la Ordenanza General de Urbanismo y Construcciones, se declaran de conservación histórica los siguientes inmuebles:
+v Por otra parte, de acuerdo a lo dispuesto en el artículo 60 de la Ley General de Urbanismo y Construcciones y artículo 2.1.38 de la Ordenanza General de Urbanismo y Construcciones, se declaran de conservación histórica los siguientes
+inmuebles:
 * Edificio Consistorial, ubicado en Macul Nº 2995,
 * Edificio ubicado en Av. Macul Nº 2955,
 * Edificio ubicado en Av. Macul Nº 2996,
 * Iglesia El Buen Pastor, ubicada en Avda. Macul Nº 136 esquina Avda. Rodrigo de Araya.
-* Iglesia de La Sagrada Familia, ubicado en Av. Macul Nº 5660 (Congregación Salesianos Macul).
+* Iglesia de La Sagrada Familia, ubicado en Av.
+Macul Nº 5660 (Congregación Salesianos Macul).
 Los inmuebles antes citados, para el efecto de ser refaccionados o demolidos requerirán, además del permiso de la Dirección de Obras Municipales, la autorización previa de la Secretaría Regional de Vivienda y Urbanismo.
 Artículo 20º Espacios Públicos Patrimoniales De conformidad a lo dispuesto en el DS 245 de 19-12-2001 del MINVU sobre espacios públicos concursables con fines patrimoniales, se designan con dicho objeto los siguientes:
 * Avenida Macul entre Av. Rodrigo de Araya y Av. Quilín.
@@ -301,12 +278,44 @@ Artículo 20º Espacios Públicos Patrimoniales De conformidad a lo dispuesto en
 Artículo 21º Actividades Productivas y de Servicios de Carácter similar al Industrial.
 Las actividades productivas según su rubro o giro de actividad, se clasificarán de acuerdo al Art. 4.14.1. de la O.G.U.C., en función de obtener la respectiva patente.
 De acuerdo al Art. 4.14.2. de la O.G.U.C., que señala que "Los establecimientos industriales o de bodegaje serán calificados caso a caso por el Servicio de Salud del Ambiente respectivo, en consideración a los riesgos que su funcionamiento pueda causar a sus trabajadores, vecindario y comunidad; para estos efectos, se calificarán como sigue:
-v Peligroso el que por el alto riesgo potencial permanente y por la índole eminentemente peligrosa, explosiva o nociva de sus procesos, materias primas, productos intermedios o finales o acopio de los mismos, pueden llegar a causar daño de carácter catastrófico para la salud o la propiedad, en un radio que excede los límites del propio predio.
-v Insalubre o contaminante: el que por destinación o por las operaciones o procesos que en ellos se practican o por los elementos que se acopian, dan lugar a consecuencias tales como vertimientos, desprendimientos, emanaciones, trepidaciones, ruidos, que puedan llegar a alterar el equilibrio del medio ambiente por el uso desmedido de la naturaleza o por la incorporación a la biosfera de sustancias extrañas, que perjudican directa o indirectamente la salud humana y ocasionen daños a los recursos agrícolas, forestales, pecuarios, piscícolas, u otros. Tanto estas actividades como las definidas de carácter Peligroso, no serán permitidas en esta comuna.
-v Molesto: aquel cuyo proceso de tratamientos de insumos, fabricación o almacenamiento de materias primas o productos finales, pueden ocasionalmente causar daños a la salud o la propiedad, y que normalmente quedan circunscritos al predio de la propia instalación, o bien, aquellos que puedan atraer insectos o roedores, producir ruidos o vibraciones, u otras consecuencias, causando con ello molestias que se prolonguen en cualquier período del día o de la noche.
-v Inofensivo: aquel que no produce daños ni molestias a la comunidad, personas o entorno, controlando y neutralizando los efectos del proceso productivo o de acopio, siempre dentro del propio predio e instalaciones, resultando éste inocuo.
-El tipo de uso actividades productivas comprende las de carácter industrial y las de carácter similar al industrial, en las cuales se incluyen todo tipo de industrias y aquellas instalaciones de impacto similar tales como Grandes Depósitos, Talleres o Bodegas Industriales. Los tipos que se indican se definen como sigue:
-* Industria: Son aquellas que desarrollan procesos de producción, procesamiento y/o transformación de productos finales, intermedios o materias primas, para lo cual se emplean más de 10 personas en forma permanente dedicadas a los procesos productivos, y se utilizan maquinarias y tecnología para el apoyo o realización total de las actividades.
+v Peligroso el que por el alto riesgo potencial
+permanente y por la índole eminentemente
+peligrosa, explosiva o nociva de sus procesos,
+materias primas, productos intermedios o finales
+o acopio de los mismos, pueden llegar a causar
+daño de carácter catastrófico para la salud o
+la propiedad, en un radio que excede los límites
+del propio predio.
+v Insalubre o contaminante: el que por destinación
+o por las operaciones o procesos que en ellos se
+practican o por los elementos que se acopian,
+dan lugar a consecuencias tales como vertimientos,
+desprendimientos, emanaciones, trepidaciones,
+ruidos, que puedan llegar a alterar el equilibrio
+del medio ambiente por el uso desmedido de la
+naturaleza o por la incorporación a la biosfera
+de sustancias extrañas, que perjudican directa o
+indirectamente la salud humana y ocasionen daños
+a los recursos agrícolas, forestales, pecuarios,
+piscícolas, u otros. Tanto estas actividades como
+las definidas de carácter Peligroso, no serán
+permitidas en esta comuna.
+v Molesto: aquel cuyo proceso de tratamientos de
+insumos, fabricación o almacenamiento de materias
+primas o productos finales, pueden ocasionalmente
+causar daños a la salud o la propiedad, y que
+normalmente quedan circunscritos al predio de la
+propia instalación, o bien, aquellos que puedan
+atraer insectos o roedores, producir ruidos o
+vibraciones, u otras consecuencias, causando con
+ello molestias que se prolonguen en cualquier
+período del día o de la noche.
+v Inofensivo: aquel que no produce daños ni molestias
+a la comunidad, personas o entorno, controlando y
+neutralizando los efectos del proceso productivo
+o de acopio, siempre dentro del propio predio e
+instalaciones, resultando éste inocuo.
+El tipo de uso actividades productivas comprende las de carácter industrial y las de carácter similar al industrial, en las cuales se incluyen todo tipo de industrias y aquellas instalaciones de impacto similar tales como Grandes Depósitos, Talleres o Bodegas Industriales. Los tipos que se indican se definen como sigue: * Industria: Son aquellas que desarrollan procesos de producción, procesamiento y/o transformación de productos finales, intermedios o materias primas, para lo cual se emplean más de 10 personas en forma permanente dedicadas a los procesos productivos, y se utilizan maquinarias y tecnología para el apoyo o realización total de las actividades.
 * Taller Artesanal: Son aquellas que desarrollan procesos de producción, procesamiento y/o transformación de productos finales, intermedios o materias primas, donde se emplean permanentemente como máximo 3 personas dedicadas al proceso mismo.
 Corresponden además, a oficios menores, artesanales, de servicios y/o reparaciones, realizadas preferentemente en forma manual.
 Cuando estos talleres funcionen dentro de la misma vivienda, no podrán exceder del 50% de su superficie.
@@ -320,24 +329,101 @@ Tipología y Escalas del Equipamiento
 Artículo Nº 22 Equipamiento:
 De conformidad a lo dispuesto en el artículo 2.1.33. de la Ordenanza General de Urbanismo y Construcciones y para los efectos de la presente Ordenanza constituyen Equipamiento los terrenos y edificios urbanos destinados a complementar las funciones básicas de habitar, producir y circular.
 Las clases de equipamiento se refieren a los conjuntos de actividades que genéricamente se señalan en este artículo, pudiendo una construcción concentrar mas de un equipamiento en ellas.
-v Comercio, en establecimientos destinados principalmente a las actividades de compraventa de mercaderías diversas, tales como: centros y locales comerciales, grandes tiendas, supermercados, mercados, estaciones o centros de servicio automotor, restaurantes, fuentes de soda, bares, discotecas, y similares. Para el caso de hoteles, apart-hoteles y residenciales deberá considerarse el Art. 2.1.25. de la O.G.U.C.
-v Científico, en establecimientos destinados principalmente a la investigación, divulgación y formación científica, al desarrollo y transferencia tecnológica y a la innovación técnica.
-v Culto y Cultura, en establecimientos destinados principalmente a actividades de desarrollo espiritual, religioso o cultural, tales como: catedrales, templos, santuarios, sinagogas, mezquitas, centros culturales, museos, bibliotecas, salas de concierto o espectáculos, cines, teatros, galerías de arte, auditorios, centros de convenciones, exposiciones o difusión de toda especie; y medios de comunicación, entre otros, canales de televisión, radio y prensa escrita.
-v Deporte, en establecimientos destinados principalmente a actividades de práctica o enseñanza de cultura física, tales como: estadios, centros y clubes deportivos, gimnasios, Multicanchas; piscinas, saunas, baños turcos; recintos destinados al deporte o actividades física en general, cuente o no con áreas verdes.
-v Educación, en establecimientos destinados principalmente a la formación o capacitación en educación superior, técnica, media, básica, básica especial y prebásica y a centros de capacitación, de orientación o de rehabilitación conductual.
-v Esparcimiento, en establecimientos o recintos destinados principalmente a actividades recreativas, tales como: parques de Entretenciones, parques zoológicos, casinos, juegos electrónicos o mecánicos, y similares.
-v Salud, en establecimientos destinados principalmente a la prevención, tratamiento y recuperación de la salud, tales como: Hospitales, Clínicas, Policlínicos, Consultorios, Postas, Centros de Rehabilitación, Cementerios y Crematorios.
-v Seguridad, en establecimientos destinados principalmente a unidades o cuarteles de instituciones encargadas de la seguridad pública, tales como unidades policiales, cuarteles de bomberos, o destinados a cárceles y centros de detención, entre otros.
-v Servicios, en establecimientos destinados principalmente a actividades que involucren la prestación de servicios profesionales, públicos o privados, tales como oficinas, centros médicos o dentales, notarías, instituciones de salud previsional, administradoras de fondos de pensiones, compañías de seguros, correos, telégrafos, centros de pago, bancos y financieras; y servicios artesanales, tales como reparación de objetos diversos.
-v Social, en establecimientos destinados principalmente a actividades comunitarias tales como: sedes de juntas de vecinos, centros de madres, clubes sociales y locales comunitarios.
+v Comercio, en establecimientos destinados
+principalmente a las actividades de compraventa
+de mercaderías diversas, tales como: centros y
+locales comerciales, grandes tiendas,
+supermercados, mercados, estaciones o centros de
+servicio automotor, restaurantes, fuentes de soda,
+bares, discotecas, y similares. Para el caso de
+hoteles, apart-hoteles y residenciales deberá
+considerarse el Art. 2.1.25. de la O.G.U.C.
+v Científico, en establecimientos destinados
+principalmente a la investigación, divulgación
+y formación científica, al desarrollo y
+transferencia tecnológica y a la innovación
+técnica.
+v Culto y Cultura, en establecimientos destinados
+principalmente a actividades de desarrollo
+espiritual, religioso o cultural, tales como:
+catedrales, templos, santuarios, sinagogas,
+mezquitas, centros culturales, museos, bibliotecas,
+salas de concierto o espectáculos, cines, teatros,
+galerías de arte, auditorios, centros de
+convenciones, exposiciones o difusión de toda
+especie; y medios de comunicación, entre otros,
+canales de televisión, radio y prensa escrita.
+v Deporte, en establecimientos destinados
+principalmente a actividades de práctica o
+enseñanza de cultura física, tales como: estadios,
+centros y clubes deportivos, gimnasios,
+Multicanchas; piscinas, saunas, baños turcos;
+recintos destinados al deporte o actividades física
+en general, cuente o no con áreas verdes.
+v Educación, en establecimientos destinados
+principalmente a la formación o capacitación en
+educación superior, técnica, media, básica, básica
+especial y prebásica y a centros de capacitación,
+de orientación o de rehabilitación conductual.
+v Esparcimiento, en establecimientos o recintos
+destinados principalmente a actividades
+recreativas, tales como: parques de Entretenciones,
+parques zoológicos, casinos, juegos electrónicos o
+mecánicos, y similares.
+v Salud, en establecimientos destinados
+principalmente a la prevención, tratamiento y
+recuperación de la salud, tales como: Hospitales,
+Clínicas, Policlínicos, Consultorios, Postas,
+Centros de Rehabilitación, Cementerios y
+Crematorios.
+v Seguridad, en establecimientos destinados
+principalmente a unidades o cuarteles de
+instituciones encargadas de la seguridad pública,
+tales como unidades policiales, cuarteles de
+bomberos, o destinados a cárceles y centros de
+detención, entre otros.
+v Servicios, en establecimientos destinados
+principalmente a actividades que involucren la
+prestación de servicios profesionales, públicos
+o privados, tales como oficinas, centros médicos
+o dentales, notarías, instituciones de salud
+previsional, administradoras de fondos de
+pensiones, compañías de seguros, correos,
+telégrafos, centros de pago, bancos y financieras;
+y servicios artesanales, tales como reparación de
+objetos diversos.
+v Social, en establecimientos destinados
+principalmente a actividades comunitarias tales
+como: sedes de juntas de vecinos, centros de
+madres, clubes sociales y locales comunitarios.
 Los servicios artesanales y los profesionales se entenderán siempre incluidos en cualquier uso de suelo destinado a equipamiento. Asimismo, los demás servicios se entenderán también incluidos en cualquier tipo de equipamiento, salvo prohibición expresa del Instrumento de planificación territorial respectivo.
 Cuando un proyecto contemple actividades de dos o más tipos de equipamiento se admitirán todas ellas si al menos dos tercios de la superficie edificada con tal destino fuere compatible con uso de suelo contemplado en el presente plan, y las demás actividades no estuvieren expresamente prohibidas en el mismo.
 Artículo Nº 23 Escalas del Equipamiento Para los efectos de la aplicación del presente plan y de conformidad a lo dispuesto en el artículo 2.1.36 de la O.G.U.C. se distinguirán cuatro escalas de equipamiento, independientes de su clase. Estas escalas se dividirán de acuerdo a la carga de ocupación y cantidad de estacionamientos requeridos para el equipamiento y su ubicación estará condicionada a la categoría de la vía que enfrentan y por la cual acceden.
 Las escalas son las siguientes:
-1. Equipamiento Mayor: el que contempla una carga de ocupación sobre las 4.000 personas y requiere más de 800 estacionamientos; en este caso, sólo se podrá ubicar en predios que enfrenten vías expresas.
-2. Equipamiento Mediano: el que contempla una carga de ocupación de hasta 4.000 personas y no requiere más de 800 estacionamientos; en este caso, se podrá ubicar en predios que enfrenten vías troncales o expresas. También el que contempla una carga de ocupación de hasta 3.000 personas y no requiera más de 500 estacionamientos; en este caso, se podrá ubicar en predios que enfrentan vías colectoras, troncales o expresas.
-3. Equipamiento Menor: el que contempla una carga de ocupación de hasta 1.000 personas y no requiere más de 250 estacionamientos; en este caso, se podrá ubicar en predios que enfrenten vías de servicio, colectoras, troncales o expresas.
-4. Equipamiento Básico: el que contempla una carga de ocupación de hasta 250 personas y no requiere más de 50 estacionamientos; en este caso, se podrá ubicar en predios que enfrenten vías locales, de servicio, colectoras, troncales o expresas.
+1. Equipamiento Mayor: el que contempla una carga de
+ocupación sobre las 4.000 personas y requiere más
+de 800 estacionamientos; en este caso, sólo se
+podrá ubicar en predios que enfrenten vías
+expresas.
+2. Equipamiento Mediano: el que contempla una carga
+de ocupación de hasta 4.000 personas y no requiere
+más de 800 estacionamientos; en este caso, se podrá
+ubicar en predios que enfrenten vías troncales o
+expresas. También el que contempla una carga de
+ocupación de hasta 3.000 personas y no requiera
+más de 500 estacionamientos; en este caso, se
+podrá ubicar en predios que enfrentan vías
+colectoras, troncales o expresas.
+3. Equipamiento Menor: el que contempla una carga de
+ocupación de hasta 1.000 personas y no requiere
+más de 250 estacionamientos; en este caso, se
+podrá ubicar en predios que enfrenten vías de
+servicio, colectoras, troncales o expresas.
+4. Equipamiento Básico: el que contempla una carga
+de ocupación de hasta 250 personas y no requiere
+más de 50 estacionamientos; en este caso, se podrá
+ubicar en predios que enfrenten vías locales, de
+servicio, colectoras, troncales o expresas.
 Para la aplicación de las normas anteriores se entenderá que los trazados viales urbanos se clasificarán de acuerdo al Capítulo 3 del Título 2 de la Ordenanza General de Urbanismo y Construcciones, como sigue:
 * Vías Expresas
 * Vías Troncales
@@ -355,17 +441,35 @@ Sus zonas se detallan en el artículo siguiente:
 Artículo 25° Las zonas en que se ordena el territorio comunal se detallan en el siguiente cuadro, estableciéndose en este los Usos de Suelo, sus respectivas Zonas y límites, los cuales además están graficados en el plano PRMAC-1 y son las siguientes:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 7.
 Los límites entre las referidas zonas tendrán las siguientes características:
-* Cuando el límite corresponda a una calle, se entenderá que está ubicada en el eje de la misma.
-* Cuando el límite entre dos zonas cruce por el interior de un predio, la normativa correspondiente a la porción que da a la calle se aplicará a la porción interior. Cuando las dos porciones del predio enfrenten calles, la normativa correspondiente a la de mayor superficie se aplicará a todo el predio
-* La fusión de terrenos no autoriza extender una zona más allá del límite que figura graficado en el plano PRMAC-1. En estos casos se aplica la norma anterior.
+* Cuando el límite corresponda a una calle, se
+entenderá que está ubicada en el eje de la misma.
+* Cuando el límite entre dos zonas cruce por el
+interior de un predio, la normativa
+correspondiente a la porción que da a la calle
+se aplicará a la porción interior. Cuando las
+dos porciones del predio enfrenten calles, la
+normativa correspondiente a la de mayor
+superficie se aplicará a todo el predio
+* La fusión de terrenos no autoriza extender una
+zona más allá del límite que figura graficado
+en el plano PRMAC-1. En estos casos se aplica
+la norma anterior.
 Se consideran además, las siguientes áreas de restricción y/o resguardo, las cuales han sido graficadas en los planos PRMAC-1 y PRMAC-2 :
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 7.
 El cumplimiento de las respectivas normas para las zonas antes mencionadas, debe entenderse complementado con las normas de restricción que corresponden a las siguientes áreas:
 * AR-1 de Protección de canales;
-* AR-2 de Resguardo de los Aeródromos El Bosque aprobada por Decreto Supremo Nº 146 de 16-03-92 del Ministerio de Defensa, publicado en el D.O del 23-05-92; y para el Aeródromo Eulogio Sánchez Errázuriz (Tobalaba) aprobada por D.S. Nº 14 publicado en el D.O. de fecha 28-03-92, que a su vez fueron incorporadas en el artículo 8.4.1.3. de la Ordenanza del P.R.M.S.; y
+* AR-2 de Resguardo de los Aeródromos El Bosque
+aprobada por Decreto Supremo Nº 146 de 16-03-92 del
+Ministerio de Defensa, publicado en el D.O del
+23-05-92; y para el Aeródromo Eulogio Sánchez
+Errázuriz (Tobalaba) aprobada por D.S. Nº 14
+publicado en el D.O. de fecha 28-03-92, que a
+su vez fueron incorporadas en el artículo
+8.4.1.3. de la Ordenanza del P.R.M.S.; y
 * AR-3 de Resguardo de líneas de alta tensión.
 Las áreas afectas a estas normativas se individualizan en los planos PRMAC-1 y PRMAC-2 como franjas de resguardo de Canales (AR-1), Conos de Aproximación de Aeródromos (AR-2) y franjas de resguardo de Líneas de Alta Tensión (AR-3).
-En todas las zonas del Plan se entenderá permitido el uso de suelo de "Espacio Público", y de "Infraestructura" solo en lo que se refiere a Infraestructura Vial, de Aguas Lluvias y de Telecomunicaciones.
+En todas las zonas del Plan se entenderá permitido el uso de suelo de "Espacio Público", y de
+"Infraestructura" solo en lo que se refiere a Infraestructura Vial, de Aguas Lluvias y de Telecomunicaciones.
 De conformidad a lo dispuesto en los artículos 2.1.24 al 2.1.31 de la Ordenanza General de Urbanismo y Construcciones, los usos de suelo a que se refiere el Capítulo de Zonificación de la presente Ordenanza, con sus respectivas normas y condiciones de edificación, son los siguientes:
 ZM-1 ZONA RESIDENCIAL MIXTA, DENSIDAD ALTA
 Usos permitidos:
@@ -402,10 +506,12 @@ profesionales, etc.
 SOCIAL Juntas de vecinos, Sede social, Centros
 de madres, Centros abiertos.
 Usos prohibidos:
-Industrias.
-Almacenamiento, excepto como complemento de actividades comerciales no pudiendo exceder el 30% del total edificado.
-Terminales de buses y rodoviarios.
-Todos aquellos no incluidos como permitidos.
+. Industrias.
+. Almacenamiento, excepto como complemento de
+actividades comerciales no pudiendo exceder
+el 30% del total edificado.
+. Terminales de buses y rodoviarios.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 8.
 Disposiciones complementarias:
@@ -418,13 +524,26 @@ Quilín : 1.000 mín - 2.000 máx.
 Rodrigo de Araya : 1.000 mín - 2.000 máx
 ² Nodo Av. A. Vespucio
 con Av. Quilín : 1.000 mín - 2.000 máx.
-* Los predios existentes inferiores a 500 m2 se regirán por las mismas normas del primer tramo del cuadro.
-* Todos los proyectos considerados para estas áreas deberán incluir un Estudio Geotécnico.
-* Los estacionamientos se rigen por las Normas del artículo 13º de esta misma Ordenanza; a nivel de suelo sólo podrán ocupar el 30 % del área libre, y en ningún caso en el antejardín.
-* Los servicios artesanales sólo se autorizarán como parte de un equipamiento mayor, tales como en supermercados o centros comerciales.
-* Los predios destinados a equipamiento tendrán una superficie mínima de 400 m2, pudiendo aumentar el coeficiente de ocupación del suelo hasta 0.7 en los dos primeros pisos.
-* Los predios que enfrentan la Avda. Américo Vespucio deberán respetar un antejardín mínimo de 10 mts.
-ZM-2 ZONA RESIDENCIAL MIXTA, DENSIDAD ALTA, COMERCIAL
+* Los predios existentes inferiores a 500 m2 se
+regirán por las mismas normas del primer tramo
+del cuadro.
+* Todos los proyectos considerados para estas áreas
+deberán incluir un Estudio Geotécnico.
+* Los estacionamientos se rigen por las Normas del
+artículo 13º de esta misma Ordenanza; a nivel de
+suelo sólo podrán ocupar el 30 % del área libre,
+y en ningún caso en el antejardín.
+* Los servicios artesanales sólo se autorizarán
+como parte de un equipamiento mayor, tales como
+en supermercados o centros comerciales.
+* Los predios destinados a equipamiento tendrán una
+superficie mínima de 400 m2, pudiendo aumentar el
+coeficiente de ocupación del suelo hasta 0.7 en
+los dos primeros pisos.
+* Los predios que enfrentan la Avda. Américo Vespucio
+deberán respetar un antejardín mínimo de 10 mts.
+ZM-2 ZONA RESIDENCIAL MIXTA, DENSIDAD ALTA,
+COMERCIAL
 Usos permitidos:
 v RESIDENCIAL,
 v AREAS VERDES,
@@ -462,19 +581,35 @@ SERVICIOS Municipios, Juzgados, Correos, Servicios
 de utilidad pública, Bancos, Oficinas
 profesionales. Talleres Artesanales
 Usos prohibidos:
-Terminales de buses y rodoviarios.
-Industrial y almacenamiento, excepto como complemento de actividades comerciales no pudiendo exceder el 30% del total edificado.
-Todos aquellos no incluidos como permitidos
+. Terminales de buses y rodoviarios.
+. Industrial y almacenamiento, excepto como
+complemento de actividades comerciales no
+pudiendo exceder el 30% del total edificado.
+. Todos aquellos no incluidos como permitidos
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 8.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+8.
 Disposiciones complementarias:
 * Densidad bruta mínima: 1.000 hab/há.
 * Densidad bruta máxima: 2.500 hab/há.
-* Los estacionamientos a nivel de terreno sólo podrán ocupar el 50 % del área libre, y en ningún caso en el antejardín.
-* El equipamiento comercial y talleres de esta zona deberán tener una superficie mínima de 350 m2, o formar parte de un conjunto de esas dimensiones, y cumplir la norma de estacionamiento señaladas en el artículo 13º de esta misma Ordenanza.
-* Los edificios destinados a culto y a salas de cultura física, deberán disponer de un terreno mínimo de 300 m2.
-* En los predios destinados a equipamiento el coeficiente de ocupación del suelo podrá aumentarse hasta 0.7 en los dos primeros pisos.
-* Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de esta misma Ordenanza (AR-3).
+* Los estacionamientos a nivel de terreno sólo podrán
+ocupar el 50 % del área libre, y en ningún caso en
+el antejardín.
+* El equipamiento comercial y talleres de esta zona
+deberán tener una superficie mínima de 350 m2, o
+formar parte de un conjunto de esas dimensiones,
+y cumplir la norma de estacionamiento señaladas
+en el artículo 13º de esta misma Ordenanza.
+* Los edificios destinados a culto y a salas de
+cultura física, deberán disponer de un terreno
+mínimo de 300 m2.
+* En los predios destinados a equipamiento el
+coeficiente de ocupación del suelo podrá aumentarse
+hasta 0.7 en los dos primeros pisos.
+* Todos los proyectos que se desarrollen en las
+proximidades de líneas de alta tensión deberán
+cumplir con los distanciamientos establecidos en
+el artículo 26º de esta misma Ordenanza (AR-3).
 ZM-3 ZONA RESIDENCIAL MIXTA, DENSIDAD ALTA, CIVICA
 Usos permitidos:
 v RESIDENCIAL,
@@ -509,19 +644,31 @@ administración pública, Municipio,
 Juzgados, Correos, Bancos, Oficinas
 profesionales
 Usos prohibidos:
-Terminales de buses y rodoviarios.
-Industria de todo tipo y talleres.
-Todos aquellos no incluidos como permitidos
+. Terminales de buses y rodoviarios.
+. Industria de todo tipo y talleres.
+. Todos aquellos no incluidos como permitidos
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 8.
 Disposiciones complementarias:
 * Densidad bruta mínima: 1.000 hab/há.
 * Densidad bruta máxima: 2.500 hab/há.
-* El desarrollo del centro cívico será dirigido por el Municipio sobre la base de un Plano Seccional ad-hoc.
-* Los predios existentes inferiores a 1.000 m2 de superficie se regirán por las mismas normas del primer tramo del cuadro anterior.
-* Los estacionamientos se rigen por las Normas del artículo 13º de esta misma ordenanza; al nivel de suelo sólo podrán ocupar el 30 % del área libre, y en ningún caso en el antejardín.
-* Los servicios artesanales sólo se autorizarán como parte de un equipamiento mayor, tales como supermercados y centros comerciales.
-* Los predios destinados a equipamiento tendrán una superficie mínima de 500 m2, pudiendo aumentarse el coeficiente de ocupación del suelo hasta un 0.7 en los dos primeros pisos.
+* El desarrollo del centro cívico será dirigido por
+el Municipio sobre la base de un Plano Seccional
+ad-hoc.
+* Los predios existentes inferiores a 1.000 m2 de
+superficie se regirán por las mismas normas del
+primer tramo del cuadro anterior.
+* Los estacionamientos se rigen por las Normas del
+artículo 13º de esta misma ordenanza; al nivel de
+suelo sólo podrán ocupar el 30 % del área libre,
+y en ningún caso en el antejardín.
+* Los servicios artesanales sólo se autorizarán
+como parte de un equipamiento mayor, tales como
+supermercados y centros comerciales.
+* Los predios destinados a equipamiento tendrán
+una superficie mínima de 500 m2, pudiendo
+aumentarse el coeficiente de ocupación del suelo
+hasta un 0.7 en los dos primeros pisos.
 ZM-4 ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA
 Usos permitidos:
 v RESIDENCIAL,
@@ -561,21 +708,40 @@ Artesanales de Panadería y otros tales
 como: gasfitería, peluquería, taller de
 modas, joyería, etc.
 Usos prohibidos:
-Terminales de buses y rodoviarios.
-Industrial de todo tipo y almacenamiento.
-Todos aquellos no incluidos como permitidos
+. Terminales de buses y rodoviarios.
+. Industrial de todo tipo y almacenamiento.
+. Todos aquellos no incluidos como permitidos
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 9.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+9.
 Disposiciones complementarias:
 * Densidad bruta mínima: 500 hab/há.
 * Densidad bruta máxima: 2.000 hab/há.
-* Los predios existentes inferiores a 500 m2 de superficie se regirán por las mismas normas del primer tramo cuadro anterior.
-* Los estacionamientos se rigen por las Normas del artículo 13º de esta misma ordenanza; al nivel de suelo sólo podrán ocupar el 30 % del área libre, y en ningún caso en el antejardín.
-* Los servicios artesanales sólo se autorizarán como parte de un equipamiento mayor, tales como supermercados o centros comerciales.
-* Los predios destinados a equipamiento tendrán una superficie mínima de 500 m2, pudiendo aumentarse el coeficiente de ocupación del suelo hasta 0.7 en los dos primeros pisos.
-* Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26º de esta misma Ordenanza (AR-2).
-* Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de esta misma Ordenanza (AR-3).
-ZM-5 ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA, COMERCIAL
+* Los predios existentes inferiores a 500 m2 de
+superficie se regirán por las mismas normas del
+primer tramo cuadro anterior.
+* Los estacionamientos se rigen por las Normas del
+artículo 13º de esta misma ordenanza; al nivel
+de suelo sólo podrán ocupar el 30 % del área
+libre, y en ningún caso en el antejardín.
+* Los servicios artesanales sólo se autorizarán
+como parte de un equipamiento mayor, tales como
+supermercados o centros comerciales.
+* Los predios destinados a equipamiento tendrán una
+superficie mínima de 500 m2, pudiendo aumentarse
+el coeficiente de ocupación del suelo hasta 0.7
+en los dos primeros pisos.
+* Todos los proyectos que se desarrollen dentro de
+los límites de las áreas de restricción de
+aeródromos graficadas en el plano PRMAC-1, deberán
+ceñirse además a lo dispuesto en el artículo 26º
+de esta misma Ordenanza (AR-2).
+* Todos los proyectos que se desarrollen en las
+proximidades de líneas de alta tensión deberán
+cumplir con los distanciamientos establecidos en
+el artículo 26º de esta misma Ordenanza (AR-3).
+ZM-5 ZONA RESIDENCIAL MIXTA, DENSIDAD MEDIA,
+COMERCIAL
 Usos permitidos:
 v RESIDENCIAL,
 v AREAS VERDES,
@@ -613,17 +779,26 @@ electricidad automotriz, alineación y
 balanceo, tubos de escape. Talleres de
 imprenta, Panaderías.
 Usos prohibidos:
-Equipamientos no mencionados como permitidos.
-Industrial de todo tipo y almacenamiento.
-Todos aquellos no incluidos como permitidos.
+. Equipamientos no mencionados como permitidos.
+. Industrial de todo tipo y almacenamiento.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 9.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+9.
 Disposiciones complementarias:
 * Densidad bruta mínima: 500 hab/há.
 * Densidad bruta máxima: 1.000 hab/há.
-* Los estacionamientos se rigen por las Normas del artículo 13º de esta misma ordenanza; a nivel de suelo sólo podrán ocupar el 30 % del área libre, y en ningún caso en el antejardín.
-* Los servicios artesanales sólo se autorizarán como parte de un equipamiento mayor, tales como supermercados o centros comerciales.
-* Los predios destinados a equipamiento tendrán una superficie mínima de 300 m2, pudiendo aumentarse el coeficiente de ocupación del suelo hasta 0.7 en los dos primeros pisos.
+* Los estacionamientos se rigen por las Normas del
+artículo 13º de esta misma ordenanza; a nivel de
+suelo sólo podrán ocupar el 30 % del área libre,
+y en ningún caso en el antejardín.
+* Los servicios artesanales sólo se autorizarán como
+parte de un equipamiento mayor, tales como
+supermercados o centros comerciales.
+* Los predios destinados a equipamiento tendrán
+una superficie mínima de 300 m2, pudiendo
+aumentarse el coeficiente de ocupación del suelo
+hasta 0.7 en los dos primeros pisos.
 ZR-6 - ZONA RESIDENCIAL, DENSIDAD BAJA
 Usos permitidos:
 v RESIDENCIAL,
@@ -655,27 +830,51 @@ física.
 SERVICIOS Servicios de utilidad pública. Oficinas
 profesionales. Panaderías.
 Usos prohibidos:
-Industrial de todo tipo, talleres y almacenamiento.
-Talleres molestos calificados por SESMA.
-Todos aquellos no incluidos como permitidos.
+. Industrial de todo tipo, talleres y
+almacenamiento.
+. Talleres molestos calificados por SESMA.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINAS 9 a 10.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINAS
+9 a 10.
 Disposiciones complementarias:
 * Densidad bruta mínima: 200 hab/há.
 * Densidad bruta máxima: 400 hab/há.
-* Los sitios en que se instale equipamiento de salud, educación, comercio, culto, cultura u oficinas profesionales, deberán tener una superficie mínima de 300 m2 y no podrán enfrentar calles de un ancho inferior a 12 mts.
-* Los tres pisos de altura indicados en el cuadro anterior, incluyen éstos más la mansarda.
+* Los sitios en que se instale equipamiento de
+salud, educación, comercio, culto, cultura u
+oficinas profesionales, deberán tener una
+superficie mínima de 300 m2 y no podrán
+enfrentar calles de un ancho inferior a 12 mts.
+* Los tres pisos de altura indicados en el cuadro
+anterior, incluyen éstos más la mansarda.
 * Los talleres no podrán tener más de seis operarios.
-En relación con su superficie no podrán ocupar más del 5% de la manzana, incluido el comercio. Además deberán enfrentar vías de más de 11 metros.
-* Los edificios destinados a culto y a salas de cultura física, deberán disponer de un terreno mínimo de 300 m2.
-* Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26º de esta misma Ordenanza (AR-2).
-* Todos los proyectos que se desarrollen en las proximidades de líneas de alta tensión deberán cumplir con los distanciamientos establecidos en el artículo 26º de esta misma Ordenanza (AR-3).
+En relación con su superficie no podrán ocupar más
+del 5% de la manzana, incluido el comercio. Además
+deberán enfrentar vías de más de 11 metros.
+* Los edificios destinados a culto y a salas de
+cultura física, deberán disponer de un terreno
+mínimo de 300 m2.
+* Todos los proyectos que se desarrollen dentro de
+los límites de las áreas de restricción de
+aeródromos graficadas en el plano PRMAC-1, deberán
+ceñirse además a lo dispuesto en el artículo 26º
+de esta misma Ordenanza (AR-2).
+* Todos los proyectos que se desarrollen en las
+proximidades de líneas de alta tensión deberán
+cumplir con los distanciamientos establecidos en
+el artículo 26º de esta misma Ordenanza (AR-3).
 ZI e - ZONA INDUSTRIAL EXCLUSIVA
 Usos permitidos:
-v INDUSTRIAL, ALMACENAMIENTO Y ACTIVIDADES DE SERVICIO DE IMPACTO SIMILAR AL INDUSTRIAL CALIFICADOS COMO MOLESTOS Y/O INOFENSIVOS.
-v TALLERES CALIFICADOS COMO MOLESTOS Y/O INOFENSIVOS.
-v ANTENAS, PARABOLAS Y TORRES DE TELECOMUNICACIONES.
-v ACTIVIDADES COMPLEMENTARIAS A LA VIALIDAD Y TRANSPORTE CALIFICADAS COMO MOLESTAS E INOFENSIVAS.
+v INDUSTRIAL, ALMACENAMIENTO Y ACTIVIDADES DE
+SERVICIO DE IMPACTO SIMILAR AL INDUSTRIAL
+CALIFICADOS COMO MOLESTOS Y/O INOFENSIVOS.
+v TALLERES CALIFICADOS COMO MOLESTOS Y/O
+INOFENSIVOS.
+v ANTENAS, PARABOLAS Y TORRES DE
+TELECOMUNICACIONES.
+v ACTIVIDADES COMPLEMENTARIAS A LA VIALIDAD Y
+TRANSPORTE CALIFICADAS COMO MOLESTAS E
+INOFENSIVAS.
 v VIVIENDA PARA CUIDADOR
 v AREAS VERDES
 v EQUIPAMIENTO:
@@ -692,105 +891,351 @@ DEPORTES Campos deportivos, Canchas.
 SERVICIOS Servicios de utilidad pública. Oficina
 profesional. Talleres de todo tipo.
 Usos prohibidos:
-Residencial.
-Todos aquellos no incluidos como permitidos.
+. Residencial.
+. Todos aquellos no incluidos como permitidos.
 Cuadros de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 10.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+10.
 Disposiciones complementarias:
-* Los predios existentes inferiores a 500m2 de superficie se regirán por las mismas normas del primer tramo del cuadro anterior.
-* Las superficies prediales mínimas y distanciamientos a los deslindes de los predios de esta zona, se detallan en el siguiente cuadro de normas complementarias:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 10.
-* En los terrenos industriales sólo podrá consultarse una vivienda para el cuidador.
-* De conformidad a lo dispuesto en la Ordenanza del Plan Regulador Metropolitano de Santiago las industrias molestas que se ubiquen en esta zona deberán respetar una distancia de al menos 5 mts. entre sus edificios y el deslinde del predio industrial.
-* Se permitirá el adosamiento en un solo costado del predio, debiendo mantener un acceso al patio posterior. Dicho adosamiento se permitirá siempre que la actividad a desarrollar sea calificada como inofensiva por el SESMA.
-* Los pareos de construcciones inofensivas tendrán una altura máxima de 7 mts.
-* Las construcciones existentes ya sean pareadas o continuas podrán ampliarse en el resto del terreno en 1 o 2 pisos, manteniendo esas características.
-* Se exigirá el 10 % de la superficie del predio para su arborización, sin que ésta exceda de 200 m2.
-* Los predios que enfrenten zonas residenciales y los ubicados frente a Avda. Marathon y Avda. Vicuña Mackenna deberán respetar un antejardín mínimo de 10 mts. Los predios que enfrentan Av. Quilín deberán respetar un antejardín mínimo de 5 mts.
-* Las nuevas construcciones industriales deberán cumplir con la normativa señalada en el artículo 21º de la Ordenanza de este Plan Regulador Comunal.
-Las industrias existentes podrán mantener sus características actuales siempre que introduzcan las mitigaciones señaladas en esta Ordenanza.
-* El Director de Obras y la autoridad sanitaria competente, podrán exigir, cuando sea necesario, la aplicación de las medidas de mitigación que se detallan para esta Zona:
+* Los predios existentes inferiores a 500m2 de
+superficie se regirán por las mismas normas del
+primer tramo del cuadro anterior.
+* Las superficies prediales mínimas y
+distanciamientos a los deslindes de los predios de
+esta zona, se detallan en el siguiente cuadro de
+normas complementarias:
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004,
+PÁGINA 10.
+* En los terrenos industriales sólo podrá consultarse
+una vivienda para el cuidador.
+* De conformidad a lo dispuesto en la Ordenanza del
+Plan Regulador Metropolitano de Santiago las
+industrias molestas que se ubiquen en esta zona
+deberán respetar una distancia de al menos 5 mts.
+entre sus edificios y el deslinde del predio
+industrial.
+* Se permitirá el adosamiento en un solo costado del
+predio, debiendo mantener un acceso al patio
+posterior. Dicho adosamiento se permitirá siempre
+que la actividad a desarrollar sea calificada como
+inofensiva por el SESMA.
+* Los pareos de construcciones inofensivas tendrán
+una altura máxima de 7 mts.
+* Las construcciones existentes ya sean pareadas o
+continuas podrán ampliarse en el resto del terreno
+en 1 o 2 pisos, manteniendo esas características.
+* Se exigirá el 10 % de la superficie del predio
+para su arborización, sin que ésta exceda de 200
+m2.
+* Los predios que enfrenten zonas residenciales y
+los ubicados frente a Avda. Marathon y Avda.
+Vicuña Mackenna deberán respetar un antejardín
+mínimo de 10 mts. Los predios que enfrentan Av.
+Quilín deberán respetar un antejardín mínimo de
+5 mts.
+* Las nuevas construcciones industriales deberán
+cumplir con la normativa señalada en el artículo
+21º de la Ordenanza de este Plan Regulador Comunal.
+Las industrias existentes podrán mantener sus
+características actuales siempre que introduzcan
+las mitigaciones señaladas en esta Ordenanza.
+* El Director de Obras y la autoridad sanitaria
+competente, podrán exigir, cuando sea necesario,
+la aplicación de las medidas de mitigación que se
+detallan para esta Zona:
 v Arborización
-Se aumentará la arborización en los espacios públicos a modo de cortina verde en las vías principales que enmarcan los polígonos de las Zonas Industriales, mediante un programa que contemple el ordenamiento de las especies vegetales en las aceras y bandejones y en sectores pertenecientes al perímetro de los polígonos de estas zonas, en las vías principales que se indican:
-² Av. Quilín esquina Av. Marathon, aceras sur y poniente,
-² Calle Til Til, acera oriente entre Av. Quilín y Domingo Arteaga,
-² Av. Marathon esquina Av. Rodrigo de Araya, aceras Poniente y Sur.
-Se debe incluir además la arborización al interior de los predios industriales, teniendo presente lo señalado en el Art. 6.1.3.1. de la Ordenanza del P.R.M.S., en orden a que la arborización, ni ningún otro elemento, impida el libre desplazamiento de los vehículos de emergencia en las fajas destinadas a generar el distanciamiento de las edificaciones respecto de los medianeros, debiendo ejecutarse dicha arborización - correspondiente a un 10% de la superficie del predio- en los espacios del antejardín y otros que no dificulten la funcionalidad de la industria.
-El programa de arborización consistirá en la plantación de especies semi-persistentes de renovación lenta, utilizándose para ello las siguientes especies:
-² En vías interiores (no avenidas) se ocupará el Fresno, el Aislantus, la Grevillea y el Liquidámbar.
-² En las avenidas se ocuparán el Aislantus, el Brachychito y el Fresno.
+Se aumentará la arborización en los espacios
+públicos a modo de cortina verde en las vías
+principales que enmarcan los polígonos de las
+Zonas Industriales, mediante un programa que
+contemple el ordenamiento de las especies vegetales
+en las aceras y bandejones y en sectores
+pertenecientes al perímetro de los polígonos de
+estas zonas, en las vías principales que se
+indican:
+² Av. Quilín esquina Av. Marathon, aceras sur y
+poniente,
+² Calle Til Til, acera oriente entre Av. Quilín y
+Domingo Arteaga,
+² Av. Marathon esquina Av. Rodrigo de Araya,
+aceras Poniente y Sur.
+Se debe incluir además la arborización al interior
+de los predios industriales, teniendo presente lo
+señalado en el Art. 6.1.3.1. de la Ordenanza del
+P.R.M.S., en orden a que la arborización, ni ningún
+otro elemento, impida el libre desplazamiento de
+los vehículos de emergencia en las fajas destinadas
+a generar el distanciamiento de las edificaciones
+respecto de los medianeros, debiendo ejecutarse
+dicha arborización - correspondiente a un 10% de la
+superficie del predio- en los espacios del
+antejardín y otros que no dificulten la
+funcionalidad de la industria.
+El programa de arborización consistirá en la
+plantación de especies semi-persistentes de
+renovación lenta, utilizándose para ello las
+siguientes especies:
+² En vías interiores (no avenidas) se ocupará el
+Fresno, el Aislantus, la Grevillea y el
+Liquidámbar.
+² En las avenidas se ocuparán el Aislantus, el
+Brachychito y el Fresno.
 v Muros Cortafuegos.
-Se evaluará en terreno, de acuerdo a un catastro a realizar, en qué predios industriales existirá la necesidad de la construcción o ampliación de muros Cortafuegos, en reemplazo de la arborización requerida, los que serán exigibles solamente en los lugares donde la plantación de los árboles constituya un posible medio de propagación de incendios de un predio a otro. El muro cortafuego deberá diseñarse además, para aminorar los efectos no sólo del fuego sino que de los ruidos y otras emisiones que pudieran generar algún grado de contaminación y riesgo entre predios industriales.
-Los proyectos serán elaborados por cada industrial y serán aprobados técnicamente por el Municipio a través de la Dirección de Obras.
+Se evaluará en terreno, de acuerdo a un catastro
+a realizar, en qué predios industriales existirá
+la necesidad de la construcción o ampliación de
+muros Cortafuegos, en reemplazo de la arborización
+requerida, los que serán exigibles solamente en los
+lugares donde la plantación de los árboles
+constituya un posible medio de propagación de
+incendios de un predio a otro. El muro cortafuego
+deberá diseñarse además, para aminorar los efectos
+no sólo del fuego sino que de los ruidos y otras
+emisiones que pudieran generar algún grado de
+contaminación y riesgo entre predios industriales.
+Los proyectos serán elaborados por cada industrial
+y serán aprobados técnicamente por el Municipio a
+través de la Dirección de Obras.
 v Mejoramiento de Fachadas.
-Se evaluará en terreno, de acuerdo a un catastro a realizar, la existencia de inmuebles industriales de deficiente presencia, debiendo sus propietarios efectuar los mejoramientos de sus frontis y de las condiciones de aislación de estas fachadas respecto de los ruidos generados en el interior de los recintos industriales, mediante la arborización de sus antejardines y la construcción de muros Cortafuegos.
-v Fiscalización de Emplazamientos de Sistemas de Almacenamiento de Combustibles Líquidos y Gaseosos.
-El Municipio a través de un programa llevado a cabo por la Dirección de Obras Municipales y un organismo competente, revisará las instalaciones de los sistemas de almacenamiento de los combustibles, tales como gas licuado y derivados del petróleo, utilizados por las industrias en sus procesos, respecto a los distanciamientos exigidos en con relación a las vías públicas.
-En el evento de efectuarse una modificación de gran magnitud de las instalaciones y si la factibilidad lo permite, se sugerirá al industrial utilizar gas natural de cañería, cuyo comportamiento y manejo disminuyen significativamente los riesgos de incendio.
+Se evaluará en terreno, de acuerdo a un catastro
+a realizar, la existencia de inmuebles industriales
+de deficiente presencia, debiendo sus propietarios
+efectuar los mejoramientos de sus frontis y de las
+condiciones de aislación de estas fachadas respecto
+de los ruidos generados en el interior de los
+recintos industriales, mediante la arborización de
+sus antejardines y la construcción de muros
+Cortafuegos.
+v Fiscalización de Emplazamientos de Sistemas de
+Almacenamiento de Combustibles Líquidos y Gaseosos.
+El Municipio a través de un programa llevado a cabo
+por la Dirección de Obras Municipales y un
+organismo competente, revisará las instalaciones
+de los sistemas de almacenamiento de los
+combustibles, tales como gas licuado y derivados
+del petróleo, utilizados por las industrias en sus
+procesos, respecto a los distanciamientos exigidos
+en con relación a las vías públicas.
+En el evento de efectuarse una modificación de
+gran magnitud de las instalaciones y si la
+factibilidad lo permite, se sugerirá al industrial
+utilizar gas natural de cañería, cuyo
+comportamiento y manejo disminuyen
+significativamente los riesgos de incendio.
 v Control de Emisión de Ruidos Molestos.
-En relación con la emisión de ruidos molestos generados por fuentes fijas, el Municipio impulsará el cumplimiento de disposiciones específicas establecidas en el Decreto Supremo N° 146/97 del Ministerio Secretaría General de la Presidencia (Minsegpres), relacionado con la Norma de Emisión de Ruidos molestos generados por fuentes fijas en los limites de las Zonas Industriales, dictada con el N° 146 de fecha 24 de septiembre de l997 y solicitará los certificados respectivos emitidos por el Sesma a las industrias que sea necesario, con el objeto de que ellas realicen las obras u modificaciones que cumplan con esta medida.
+En relación con la emisión de ruidos molestos
+generados por fuentes fijas, el Municipio impulsará
+el cumplimiento de disposiciones específicas
+establecidas en el Decreto Supremo N° 146/97 del
+Ministerio Secretaría General de la Presidencia
+(Minsegpres), relacionado con la Norma de Emisión
+de Ruidos molestos generados por fuentes fijas en
+los limites de las Zonas Industriales, dictada con
+el N° 146 de fecha 24 de septiembre de l997 y
+solicitará los certificados respectivos emitidos
+por el Sesma a las industrias que sea necesario,
+con el objeto de que ellas realicen las obras u
+modificaciones que cumplan con esta medida.
 v Plan de Prevención de Incendios.
-Se deberán ejecutar acciones coordinadas entre la Municipalidad, los industriales y la Superintendencia de Bomberos para implementar un Plan de Prevención de Incendios, teniendo en consideración el tipo de insumos y productos que se elaboran y/o almacenan en las zonas industriales.
-La fiscalización de los planes de prevención la efectuará la Superintendencia de Bomberos. Este organismo deberá informar al Municipio sobre los resultados de su evaluación y las medidas que ha recomendado. A su vez, periódicamente se deberá efectuar una supervisión del cumplimiento de las medidas de prevención recomendadas.
-v Anillo Perimetral de Amortiguación (Buffer), en Zona Industrial Exclusiva (ZI-e):
-Se creará un "Anillo Perimetral de Amortiguación o Buffer" con el propósito de establecer un distanciamiento entre las Zonas Residenciales y las edificaciones de la Zona Industrial circunscrita por el siguiente polígono:
+Se deberán ejecutar acciones coordinadas entre la
+Municipalidad, los industriales y la
+Superintendencia de Bomberos para implementar
+un Plan de Prevención de Incendios, teniendo en
+consideración el tipo de insumos y productos que
+se elaboran y/o almacenan en las zonas
+industriales.
+La fiscalización de los planes de prevención la
+efectuará la Superintendencia de Bomberos. Este
+organismo deberá informar al Municipio sobre los
+resultados de su evaluación y las medidas que ha
+recomendado. A su vez, periódicamente se deberá
+efectuar una supervisión del cumplimiento de las
+medidas de prevención recomendadas.
+v Anillo Perimetral de Amortiguación (Buffer), en
+Zona Industrial Exclusiva (ZI-e):
+Se creará un "Anillo Perimetral de Amortiguación
+o Buffer" con el propósito de establecer un
+distanciamiento entre las Zonas Residenciales y
+las edificaciones de la Zona Industrial
+circunscrita por el siguiente polígono:
 ² Av. Rodrigo de Araya por el norte,
 ² Exequiel Fernández, por el oriente,
 ² Av. Quilín, por el sur, y
-² Calles General Oscar Bonilla, Los Plátanos, Av. Pedro de Valdivia, Los Espinos y Joaquín Rodríguez, por el poniente.
-Este Anillo Perimetral tendrá un ancho mínimo de 25 mts., los que deberán incluir los 20 mts. correspondientes a las vías públicas que enfrenta la zona, más 5 mts. hacia el interior de la Línea Oficial de los predios industriales que conforman el "buffer", el que puede ser parte del área correspondiente al espacio destinado a antejardín.
+² Calles General Oscar Bonilla, Los Plátanos,
+Av. Pedro de Valdivia, Los Espinos y Joaquín
+Rodríguez, por el poniente.
+Este Anillo Perimetral tendrá un ancho mínimo de
+25 mts., los que deberán incluir los 20 mts.
+correspondientes a las vías públicas que enfrenta
+la zona, más 5 mts. hacia el interior de la Línea
+Oficial de los predios industriales que conforman
+el "buffer", el que puede ser parte del área
+correspondiente al espacio destinado a antejardín.
 v Estacionamientos.
-Se definirán áreas de estacionamiento frente a los predios industriales, en los espacios de las platabandas o bandejones existentes en las vías indicadas con alta carga vehicular, de acuerdo a los diseños que se indican en la norma establecida en el "Volumen 3 "Recomendaciones para el Diseño de Elementos de Infraestructura Vial Urbana" del Manual de Vialidad Urbana, aprobado por D.S. Nº 12 (V. y U.), de 1984, publicado en el Diario Oficial de 3 de Marzo de 1984".
-Esta medida de ordenamiento se ejecutará en función del perfil de cada calle, considerando para ello las dimensiones de la platabanda para diseñar los estacionamientos en espacios en 90°, en 45° o 30°, considerando un porcentaje adecuado para vehículos de carga.
-Se ejecutarán los diseños técnicos a proposición del Municipio, definiendo tipologías de estacionamiento en relación con la norma vigente y según lo concluido en Estudio de Impacto Vial de Las Zonas Industriales de Macul. Será de responsabilidad directa de los industriales la elaboración técnica de los proyectos específicos y la ejecución de las obras en los distintos sectores señalados, las que serán fiscalizadas por la Dirección de Tránsito del Municipio.
-Las vías en que se dispondrán estas áreas de estacionamientos en el espacio existentes de uso publico, serán:
-² Av. Pedro de Valdivia entre Av. Quilín y Los Plátanos, acera oriente, ordenando a la vez la existencia de un paradero cubierto para peatones,
+Se definirán áreas de estacionamiento frente a los
+predios industriales, en los espacios de las
+platabandas o bandejones existentes en las vías
+indicadas con alta carga vehicular, de acuerdo a
+los diseños que se indican en la norma establecida
+en el "Volumen 3 "Recomendaciones para el Diseño de
+Elementos de Infraestructura Vial Urbana" del
+Manual de Vialidad Urbana, aprobado por D.S. Nº 12
+(V. y U.), de 1984, publicado en el Diario Oficial
+de 3 de Marzo de 1984".
+Esta medida de ordenamiento se ejecutará en función
+del perfil de cada calle, considerando para ello
+las dimensiones de la platabanda para diseñar los
+estacionamientos en espacios en 90°, en 45° o 30°,
+considerando un porcentaje adecuado para vehículos
+de carga.
+Se ejecutarán los diseños técnicos a proposición
+del Municipio, definiendo tipologías de
+estacionamiento en relación con la norma vigente
+y según lo concluido en Estudio de Impacto Vial de
+Las Zonas Industriales de Macul. Será de
+responsabilidad directa de los industriales la
+elaboración técnica de los proyectos específicos
+y la ejecución de las obras en los distintos
+sectores señalados, las que serán fiscalizadas
+por la Dirección de Tránsito del Municipio.
+Las vías en que se dispondrán estas áreas de
+estacionamientos en el espacio existentes de uso
+publico, serán:
+² Av. Pedro de Valdivia entre Av. Quilín y Los
+Plátanos, acera oriente, ordenando a la vez la
+existencia de un paradero cubierto para
+peatones,
 ² Los Olmos, Los Plátanos y Los Espinos,
-² Los Tres Antonios entre Los Espinos y Los Plátanos, en ambos costados,
-² Calle Til Til entre José Ananías y Domingo Arteaga,
-² Av. Exequiel Fernández, estacionamientos paralelos a la calzada.
-² En Av. Vicuña Mackenna deberá implementarse el diseño tipo existente, o similar, en el costado suroriente con calle Domingo Arteaga.
-v Área de Protección para Refugios Peatonales En los casos señalados, donde existen servicios de locomoción colectiva, la distancia de los estacionamientos que se propongan deberán situarse a lo menos 35 metros medidos desde la esquina más próxima, con el objeto de ubicar el refugio peatonal para la parada de la locomoción a modo de no producir conflictos e interferencia entre estas paradas y los estacionamientos.
-² Se generará en los lugares indicados un área de protección para estos refugios peatonales, específicamente en las paradas de las Avdas. Pedro de Valdivia con Los Plátanos y en Avda. Vicuña Mackenna con Avda. Rodrigo de Araya.
-Los proyectos serán elaborados y ejecutados por la Municipalidad de Macul a través de la Dirección de Tránsito y Transporte Público.
-v Mejoramiento Accesos Vehiculares a Industrias con el objeto de priorizar el paso de peatones.
-La corrección de accesos vehiculares a las industrias tiene por objeto priorizar el paso de peatones, que consiste en nivelar las aceras y rebajar las soleras frente a los accesos, de acuerdo a lo establecido en las normas técnicas del "Volumen 3 "Recomendaciones para el Diseño de Elementos de Infraestructura Vial Urbana" del Manual de Vialidad Urbana, aprobado por D.S. Nº 12 (V. y U.), de 1984, publicado en el Diario Oficial de 3 de Marzo de 1984".
-Estas acciones serán elaborados y ejecutados por cada industria, y serán aprobados técnicamente por el Municipio a través de la Dirección de Tránsito.
-La fiscalización de esta medida quedará en manos del Municipio.
-Estas obras se ejecutarán en los sectores que se indican:
-² Sector Av. Marathón, acera poniente, entre Av. Rodrigo de Araya y José Ananías;
-² Sector Av. Rodrigo de Araya con Av. Vicuña Mackenna.
-v Cierre Bandejón Central en Av. Vicuña Mackenna altura calle Aysen.
-Tiene por propósito de evitar el cruce hacia el Sur-poniente de la avenida y reforzar el carácter de vía Troncal. Se pretende priorizar rerutear dicho movimiento por Av. Quilín y habilitando el sentido de tránsito bidireccional de esta última calle, entre Av. Vicuña Mackenna y Til Til.
-Este proyecto será elaborado técnicamente y ejecutado por el Municipio, quién proveerá de la señalización de tránsito complementaria que sea necesaria para disponer del correcto funcionamiento de esta medida.
+² Los Tres Antonios entre Los Espinos y Los
+Plátanos, en ambos costados,
+² Calle Til Til entre José Ananías y Domingo
+Arteaga,
+² Av. Exequiel Fernández, estacionamientos
+paralelos a la calzada.
+² En Av. Vicuña Mackenna deberá implementarse
+el diseño tipo existente, o similar, en el
+costado suroriente con calle Domingo Arteaga.
+v Área de Protección para Refugios Peatonales
+En los casos señalados, donde existen servicios
+de locomoción colectiva, la distancia de los
+estacionamientos que se propongan deberán situarse
+a lo menos 35 metros medidos desde la esquina más
+próxima, con el objeto de ubicar el refugio
+peatonal para la parada de la locomoción a modo
+de no producir conflictos e interferencia entre
+estas paradas y los estacionamientos.
+² Se generará en los lugares indicados un área
+de protección para estos refugios peatonales,
+específicamente en las paradas de las Avdas.
+Pedro de Valdivia con Los Plátanos y en Avda.
+Vicuña Mackenna con Avda. Rodrigo de Araya.
+Los proyectos serán elaborados y ejecutados por
+la Municipalidad de Macul a través de la Dirección
+de Tránsito y Transporte Público.
+v Mejoramiento Accesos Vehiculares a Industrias
+con el objeto de priorizar el paso de peatones.
+La corrección de accesos vehiculares a las
+industrias tiene por objeto priorizar el paso de
+peatones, que consiste en nivelar las aceras y
+rebajar las soleras frente a los accesos, de
+acuerdo a lo establecido en las normas técnicas
+del "Volumen 3 "Recomendaciones para el Diseño de
+Elementos de Infraestructura Vial Urbana" del
+Manual de Vialidad Urbana, aprobado por D.S. Nº 12
+(V. y U.), de 1984, publicado en el Diario Oficial
+de 3 de Marzo de 1984".
+Estas acciones serán elaborados y ejecutados por
+cada industria, y serán aprobados técnicamente por
+el Municipio a través de la Dirección de Tránsito.
+La fiscalización de esta medida quedará en manos
+del Municipio.
+Estas obras se ejecutarán en los sectores que se
+indican:
+² Sector Av. Marathón, acera poniente, entre Av.
+Rodrigo de Araya y José Ananías;
+² Sector Av. Rodrigo de Araya con Av. Vicuña
+Mackenna.
+v Cierre Bandejón Central en Av. Vicuña Mackenna
+altura calle Aysen.
+Tiene por propósito de evitar el cruce hacia el
+Sur-poniente de la avenida y reforzar el carácter
+de vía Troncal. Se pretende priorizar rerutear
+dicho movimiento por Av. Quilín y habilitando el
+sentido de tránsito bidireccional de esta última
+calle, entre Av. Vicuña Mackenna y Til Til.
+Este proyecto será elaborado técnicamente y
+ejecutado por el Municipio, quién proveerá de
+la señalización de tránsito complementaria que sea
+necesaria para disponer del correcto funcionamiento
+de esta medida.
 v Mejoramiento de Radios de Giro.
-Con el objeto de mejorar la funcionalidad de las vías en las Zonas Industriales, se ha definido el mejoramiento de algunos radios de giro que no cumplen con la norma establecida, para que además posibiliten el desplazamiento de los camiones de carga que se ven dificultados en sus maniobras para los virajes.
+Con el objeto de mejorar la funcionalidad de las
+vías en las Zonas Industriales, se ha definido el
+mejoramiento de algunos radios de giro que no
+cumplen con la norma establecida, para que además
+posibiliten el desplazamiento de los camiones de
+carga que se ven dificultados en sus maniobras para
+los virajes.
 Esta medida se implementará en:
-² Av. Pedro de Valdivia con Av. Rodrigo de Araya, costado sur-poniente,
+² Av. Pedro de Valdivia con Av. Rodrigo de Araya,
+costado sur-poniente,
 ² Av. Rodrigo de Araya con los Tres Antonios,
-² Av. Rodrigo de Araya con Av. Vicuña Mackenna, costado sur-oriente,
-² Calle Aysen con Av. Marathon, costado nor-poniente.
-Los proyectos serán elaborados por la I. Municipalidad de Macul en coordinación con la Secretaría Ministerial de Transportes R.M.
+² Av. Rodrigo de Araya con Av. Vicuña Mackenna,
+costado sur-oriente,
+² Calle Aysen con Av. Marathon, costado
+nor-poniente.
+Los proyectos serán elaborados por la I.
+Municipalidad de Macul en coordinación con la
+Secretaría Ministerial de Transportes R.M.
 v Semaforización y Optimización de Semáforos.
-Esta medida corresponde a la Optimización, Implementación y Mejoramiento de cruces que presentan diferentes niveles de servicio, de acuerdo a los criterios recomendados en el Manual de Señalización de Tránsito Mintratel. La proposición de optimización de semáforos en los cruces que se mencionan, se justifica por el volumen vehicular existente, conforme a los parámetros mínimos para la instalación de estos dispositivos que dispone la norma vigente (Manual de Señalización de Tránsito).
+Esta medida corresponde a la Optimización,
+Implementación y Mejoramiento de cruces que
+presentan diferentes niveles de servicio, de
+acuerdo a los criterios recomendados en el Manual
+de Señalización de Tránsito Mintratel. La
+proposición de optimización de semáforos en los
+cruces que se mencionan, se justifica por el
+volumen vehicular existente, conforme a los
+parámetros mínimos para la instalación de estos
+dispositivos que dispone la norma vigente (Manual
+de Señalización de Tránsito).
 a. Optimización de semáforos:
 ² Av. Vicuña Mackenna con Av. Rodrigo de Araya.
 ² Av. Vicuña Mackenna con Av. Carlos Valdovinos.
 ² Av. Vicuña Mackenna con Av. Escuela Agrícola.
 b. Implementación de semáforos:
 ² Av. Escuela Agrícola con Av. Marathon.
-² Av. Vicuña Mackenna con Av. Quilín (calzada oriente).
+² Av. Vicuña Mackenna con Av. Quilín (calzada
+oriente).
 ² Av. Marathon con Av. Quilín.
-Los proyectos serán elaborados por la I. Municipalidad de Macul en coordinación con la Secretaría Ministerial de Transportes R.M. y la Unidad Operativa de Control de Tránsito (UOCT)
-v Fiscalización Señales de Tránsito y Demarcación Vial.
-La Municipalidad a través de la Dirección de Tránsito mantendrá implementado un programa de fiscalización por el cual se revisará el estado de las señales de tránsito y demarcación vial. Se incorporará además toda la señalética correspondiente a las áreas de estacionamientos dispuestos en los sectores indicados.
-* Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26º de esta misma Ordenanza (AR-2).
+Los proyectos serán elaborados por la I.
+Municipalidad de Macul en coordinación con la
+Secretaría Ministerial de Transportes R.M. y la
+Unidad Operativa de Control de Tránsito (UOCT)
+v Fiscalización Señales de Tránsito y Demarcación
+Vial.
+La Municipalidad a través de la Dirección de
+Tránsito mantendrá implementado un programa de
+fiscalización por el cual se revisará el estado
+de las señales de tránsito y demarcación vial. Se
+incorporará además toda la señalética
+correspondiente a las áreas de estacionamientos
+dispuestos en los sectores indicados.
+* Todos los proyectos que se desarrollen dentro de
+los límites de las áreas de restricción de
+aeródromos graficadas en el plano PRMAC-1, deberán
+ceñirse además a lo dispuesto en el artículo 26º
+de esta misma Ordenanza (AR-2).
 ZI-i ZONA INDUSTRIAL INOFENSIVA
 Usos permitidos:
-v INDUSTRIAL, ALMACENAMIENTO Y ACTIVIDADES DE SERVICIO DE IMPACTO SIMILAR AL INDUSTRIAL, DE CARACTER INOFENSIVO.
+v INDUSTRIAL, ALMACENAMIENTO Y ACTIVIDADES DE
+SERVICIO DE IMPACTO SIMILAR AL INDUSTRIAL, DE
+CARACTER INOFENSIVO.
 v TALLERES CALIFICADOS COMO INOFENSIVOS.
-v ANTENAS, PARABOLAS Y TORRES DE TELECOMUNICACIONES.
-v ACTIVIDADES COMPLEMENTARIAS DE VIALIDAD Y TRANSPORTE INOFENSIVAS.
+v ANTENAS, PARABOLAS Y TORRES DE
+TELECOMUNICACIONES.
+v ACTIVIDADES COMPLEMENTARIAS DE VIALIDAD Y
+TRANSPORTE INOFENSIVAS.
 v VIVIENDA PARA CUIDADOR.
 v AREAS VERDES.
 v EQUIPAMIENTO:
@@ -809,20 +1254,55 @@ DEPORTES Campos deportivos, Canchas.
 SERVICIOS Servicios de utilidad pública. Oficina
 profesional. Talleres de todo tipo.
 Usos prohibidos:
-Residencial.
-Todos aquellos no incluidos como permitidos.
+. Residencial.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 11.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+11.
 Disposiciones complementarias:
-* Los predios existentes inferiores a 500 m2 se regirán por las mismas normas del primer tramo del cuadro anterior.
-* Las superficies prediales mínimas y distanciamientos a los deslindes de los predios de esta zona, se detallan en el siguiente cuadro de normas complementarias:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 12.
-* En los terrenos industriales sólo podrá consultarse una vivienda para cuidador.
-* Los predios que enfrentan a Av. Quilín deberán respetar un antejardín mínimo de 5mts.
-* Las nuevas construcciones industriales deberán cumplir con la normativa señalada en el artículo 21º de esta Ordenanza.
+* Los predios existentes inferiores a 500 m2 se
+regirán por las mismas normas del primer tramo
+del cuadro anterior.
+* Las superficies prediales mínimas y
+distanciamientos a los deslindes de los predios de
+esta zona, se detallan en el siguiente cuadro de
+normas complementarias:
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004,
+PÁGINA 12.
+* En los terrenos industriales sólo podrá consultarse
+una vivienda para cuidador.
+* Los predios que enfrentan a Av. Quilín deberán
+respetar un antejardín mínimo de 5mts.
+* Las nuevas construcciones industriales deberán
+cumplir con la normativa señalada en el artículo
+21º de esta Ordenanza.
 * Los pareos tendrán una altura máxima de 7 mts.
-* Las industrias existentes podrán mantener sus características actuales siempre que introduzcan las mitigaciones señaladas en esta Ordenanza, en la oportunidad que el municipio lo exija.
-* Dado que las Zonas ZI-i corresponden a microzonas aisladas en el territorio comunal, compuestas por una o más manzanas o partes de ellas, insertas en áreas predominantemente residenciales, y ante la eventualidad de la desactivación de las industrias existentes en ellas en una proporción mayor al 50 % de la superficie que ocupan dentro de una manzana de la microzona correspondiente, podrán quedar sin efecto las disposiciones de esta microzona ZI-i, pudiendo aplicarse aquellas de mayor intensidad de uso de la Zona Residencial Mixta colindante. En el caso de aquellas microzonas que no colindan con Zonas Residenciales Mixtas, se podrán aplicar las disposiciones de la Zona Residencial Mixta de mayor intensidad de uso que la enfrenta. De igual modo, para aquellas que colindan y enfrentan con Zonas Residenciales Mixtas diferentes, se podrán aplicar las disposiciones de la Zona Residencial Mixta colindante de mayor intensidad de uso; y para aquellas que enfrentan sólo a Zonas Industriales, se podrán aplicar las disposiciones de la Zona Residencial ZR-6.
+* Las industrias existentes podrán mantener sus
+características actuales siempre que introduzcan
+las mitigaciones señaladas en esta Ordenanza, en
+la oportunidad que el municipio lo exija.
+* Dado que las Zonas ZI-i corresponden a microzonas
+aisladas en el territorio comunal, compuestas por
+una o más manzanas o partes de ellas, insertas en
+áreas predominantemente residenciales, y ante la
+eventualidad de la desactivación de las industrias
+existentes en ellas en una proporción mayor al
+50 % de la superficie que ocupan dentro de una
+manzana de la microzona correspondiente, podrán
+quedar sin efecto las disposiciones de esta
+microzona ZI-i, pudiendo aplicarse aquellas de
+mayor intensidad de uso de la Zona Residencial
+Mixta colindante. En el caso de aquellas microzonas
+que no colindan con Zonas Residenciales Mixtas, se
+podrán aplicar las disposiciones de la Zona
+Residencial Mixta de mayor intensidad de uso que
+la enfrenta. De igual modo, para aquellas que
+colindan y enfrentan con Zonas Residenciales Mixtas
+diferentes, se podrán aplicar las disposiciones de
+la Zona Residencial Mixta colindante de mayor
+intensidad de uso; y para aquellas que enfrentan
+sólo a Zonas Industriales, se podrán aplicar las
+disposiciones de la Zona Residencial ZR-6.
 ZI m - INDUSTRIAL MIXTA, Densidad alta
 Usos permitidos:
 v INDUSTRIAL Y TALLERES DE CARACTER INOFENSIVO.
@@ -861,132 +1341,278 @@ de utilidad pública. Bancos, Oficina
 profesional. Servicios Artesanales de
 Garajes, Panaderías y Talleres.
 Usos prohibidos:
-Actividades productivas de carácter industrial, no mencionadas como permitidas.
-Todos aquellos no incluidos como permitidos.
+. Actividades productivas de carácter industrial,
+no mencionadas como permitidas.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 12.
 Disposiciones complementarias:
-* Los predios existentes inferiores a 1.000 m2 de superficie se regirán por las mismas normas del primer tramo del cuadro de normas urbanísticas anterior.
+* Los predios existentes inferiores a 1.000 m2 de
+superficie se regirán por las mismas normas del
+primer tramo del cuadro de normas urbanísticas
+anterior.
 * Densidad bruta mínima: 1.000 hab/há.
 * Densidad bruta máxima: 2.000 hab/há.
-* Las superficies prediales mínimas y distanciamientos a los deslindes de los predios de esta zona, se detallan en el siguiente cuadro de normas complementarias:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 12.
-* Los terrenos para comercio y talleres deberán disponer de un patio mínimo de 100m2 para carga y descarga de camiones, y enfrentar calles de un ancho mínimo de 15 mts.
-* Las guarderías de camiones o micros sólo podrán instalarse en predios mayores a 1.000 m2 y frente a calles de 20 o más metros de ancho.
-* Los talleres deberán mantenerse aislados de las viviendas colindantes, pero podrán construirse pareados o continuos entre ellos, siempre que cumplan con las normas de prevención contra incendios.
-* Las industrias que se ubiquen en esta zona deberán respetar una distancia mínima de 5 mts. entre sus edificios y el deslinde del predio industrial.
-* Los predios que enfrentan a la Av. Vicuña Mackenna entre calles Juan Mitjans por el norte y Av. Quilín por el sur, que colindan con la zona ZI-e, deberán considerar una faja de aislación y distanciamiento de 20 mts. de ancho en su perímetro oriente, cuando éstos sean destinados a otros usos diferentes que el actual.
-* Se podrá aumentar el coeficiente de ocupación de suelo del predio hasta 0.7 en los dos primeros pisos, destinándose ellos, exclusivamente al uso de equipamiento.
-* Todos los proyectos que se desarrollen dentro de los límites de las áreas de restricción de aeródromos graficadas en el plano PRMAC-1, deberán ceñirse además a lo dispuesto en el artículo 26º de esta misma Ordenanza (AR-2).
+* Las superficies prediales mínimas y
+distanciamientos a los deslindes de los predios
+de esta zona, se detallan en el siguiente cuadro
+de normas complementarias:
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004,
+PÁGINA 12.
+* Los terrenos para comercio y talleres deberán
+disponer de un patio mínimo de 100m2 para carga
+y descarga de camiones, y enfrentar calles de un
+ancho mínimo de 15 mts.
+* Las guarderías de camiones o micros sólo podrán
+instalarse en predios mayores a 1.000 m2 y frente
+a calles de 20 o más metros de ancho.
+* Los talleres deberán mantenerse aislados de las
+viviendas colindantes, pero podrán construirse
+pareados o continuos entre ellos, siempre que
+cumplan con las normas de prevención contra
+incendios.
+* Las industrias que se ubiquen en esta zona deberán
+respetar una distancia mínima de 5 mts. entre sus
+edificios y el deslinde del predio industrial.
+* Los predios que enfrentan a la Av. Vicuña Mackenna
+entre calles Juan Mitjans por el norte y Av. Quilín
+por el sur, que colindan con la zona ZI-e, deberán
+considerar una faja de aislación y distanciamiento
+de 20 mts. de ancho en su perímetro oriente, cuando
+éstos sean destinados a otros usos diferentes que
+el actual.
+* Se podrá aumentar el coeficiente de ocupación de
+suelo del predio hasta 0.7 en los dos primeros
+pisos, destinándose ellos, exclusivamente al uso
+de equipamiento.
+* Todos los proyectos que se desarrollen dentro de
+los límites de las áreas de restricción de
+aeródromos graficadas en el plano PRMAC-1, deberán
+ceñirse además a lo dispuesto en el artículo 26º de
+esta misma Ordenanza (AR-2).
 ZE-i ZONA DE Equipamiento INTERCOMUNAL
-Campus San Joaquín de la Pontificia Universidad Católica de Chile.
+. Campus San Joaquín de la Pontificia Universidad
+Católica de Chile.
 Usos permitidos:
-v EQUIPAMIENTO EDUCACIONAL UNIVERSITARIO Y DE EDUCACION SUPERIOR.
+v EQUIPAMIENTO EDUCACIONAL UNIVERSITARIO Y DE
+EDUCACION SUPERIOR.
 v VIVIENDA PARA CUIDADOR.
-v COMERCIO COMPLEMENTARIO AL EQUIPAMIENTO EDUCACIONAL.
+v COMERCIO COMPLEMENTARIO AL EQUIPAMIENTO
+EDUCACIONAL.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 12.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+12.
 ZE-d ZONAS DE Equipamiento ReCREACIONAL y dePORTIVO
 Corresponde a las siguientes:
 * Estadio Monumental David Arellano.
 * Complejo Deportivo Juan Pinto Durán.
 Usos permitidos:
-v EQUIPAMIENTO DE LOS SIGUIENTES TIPOS: DEPORTES, ESTADIOS, CASINO DE APOYO, ADMINISTRACION.
+v EQUIPAMIENTO DE LOS SIGUIENTES TIPOS: DEPORTES,
+ESTADIOS, CASINO DE APOYO, ADMINISTRACION.
 v ÁREAS VERDES.
 v DEPARTAMENTOS PARA DEPORTISTAS EN TRANSITO.
 v VIVIENDA PARA CUIDADOR.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 12.
 Disposiciones complementarias:
-* Las zonas de equipamiento recreacional y deportivo se regularán además por lo dispuesto en el capítulo 5.2 (Sistema Metropolitano de Áreas Verdes y Recreación), artículo 5.2.4.1 del PRMS.
-* Las canchas deportivas, piscinas y graderías al aire libre no se contabilizan para el cálculo de ocupación del terreno.
+* Las zonas de equipamiento recreacional y deportivo
+se regularán además por lo dispuesto en el capítulo
+5.2 (Sistema Metropolitano de Áreas Verdes y
+Recreación), artículo 5.2.4.1 del PRMS.
+* Las canchas deportivas, piscinas y graderías al
+aire libre no se contabilizan para el cálculo de
+ocupación del terreno.
 PI PARQUE INTERCOMUNAL
 Corresponde a lo siguiente:
 * Parque Macul Oriente
 Usos permitidos:
-v ACTIVIDADES RECREACIONALES, DEPORTIVAS, DE CULTO, CULTURALES, CIENTIFICAS, DE ESPARCIMIENTO Y TURISMO AL AIRE LIBRE: MOBILIARIO URBANO, JUEGOS INFANTILES Y SIMILARES.
+v ACTIVIDADES RECREACIONALES, DEPORTIVAS, DE
+CULTO, CULTURALES, CIENTIFICAS, DE ESPARCIMIENTO
+Y TURISMO AL AIRE LIBRE: MOBILIARIO URBANO,
+JUEGOS INFANTILES Y SIMILARES.
 v AREAS VERDES.
-v ANTENAS Y TORRES DE TELECOMUNICACION, SIEMPRE QUE NO HAYA JUEGOS INFANTILES EN UN RADIO DE 50 mts.
+v ANTENAS Y TORRES DE TELECOMUNICACION, SIEMPRE
+QUE NO HAYA JUEGOS INFANTILES EN UN RADIO DE 50
+mts.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 13.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+13.
 Disposiciones complementarias:
-* Las condiciones técnico-urbanísticas para las instalaciones y edificaciones complementarias, como asimismo las zonas de estacionamiento, serán determinadas en los proyectos específicos cuya aprobación efectuará la D.O.M., previo informe favorable de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo.
-* Estas normas se aplican a las áreas verdes existentes y proyectadas.
-* En las áreas verdes que corresponden al tipo de Uso "Espacio Público", entendido como el que se emplaza en plazas y áreas verdes públicas en su calidad de Bienes Nacionales de Uso Público, se permitirá que manteniendo su carácter, puedan autorizarse determinadas construcciones siempre que se trate de edificios de uso público o con destinos complementarios al área verde, en el marco de lo establecido en el Art. 15º de esta Ordenanza.
+* Las condiciones técnico-urbanísticas para las
+instalaciones y edificaciones complementarias,
+como asimismo las zonas de estacionamiento, serán
+determinadas en los proyectos específicos cuya
+aprobación efectuará la D.O.M., previo informe
+favorable de la Secretaría Ministerial
+Metropolitana de Vivienda y Urbanismo.
+* Estas normas se aplican a las áreas verdes
+existentes y proyectadas.
+* En las áreas verdes que corresponden al tipo de
+Uso "Espacio Público", entendido como el que se
+emplaza en plazas y áreas verdes públicas en su
+calidad de Bienes Nacionales de Uso Público, se
+permitirá que manteniendo su carácter, puedan
+autorizarse determinadas construcciones siempre
+que se trate de edificios de uso público o con
+destinos complementarios al área verde, en el marco
+de lo establecido en el Art. 15º de esta Ordenanza.
 AP AVENIDAS - PARQUE
 Corresponde a las siguientes:
-* Avenida Parque Quilín (Parque adyacente a sistema vial),
+* Avenida Parque Quilín (Parque adyacente a sistema
+vial),
 * Avenida Marathon (Parque adyacente a sistema vial),
-* Parque Isabel Riquelme (Zanjón de la Aguada), (Parque adyacente a cauce).
+* Parque Isabel Riquelme (Zanjón de la Aguada),
+(Parque adyacente a cauce).
 Usos permitidos:
-v ACTIVIDADES RECREACIONALES, DEPORTIVAS, DE CULTO, CULTURALES, CIENTIFICAS, DE ESPARCIMIENTO Y TURISMO AL AIRE LIBRE: MOBILIARIO URBANO, JUEGOS INFANTILES Y SIMILARES.
+v ACTIVIDADES RECREACIONALES, DEPORTIVAS, DE
+CULTO, CULTURALES, CIENTIFICAS, DE ESPARCIMIENTO
+Y TURISMO AL AIRE LIBRE: MOBILIARIO URBANO,
+JUEGOS INFANTILES Y SIMILARES.
 v AREAS VERDES.
-v ANTENAS Y TORRES DE TELECOMUNICACION, SIEMPRE QUE NO HAYA JUEGOS INFANTILES EN UN RADIO DE 50 mts.
+v ANTENAS Y TORRES DE TELECOMUNICACION, SIEMPRE
+QUE NO HAYA JUEGOS INFANTILES EN UN RADIO DE 50
+mts.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 13.
 Disposiciones complementarias:
-* Las condiciones técnico-urbanísticas para las instalaciones y edificaciones complementarias, como asimismo las zonas de estacionamiento, serán determinadas en los proyectos específicos cuya aprobación efectuará la D.O.M., previo informe favorable de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo.
-* Estas normas se aplican a las áreas verdes existentes y proyectadas.
-* En las áreas verdes que corresponden al tipo de Uso "Espacio Público", entendido como el que se emplaza en bandejones del sistema vial en su calidad de Bienes Nacionales de Uso Público, se permitirá que manteniendo su carácter, puedan autorizarse determinadas construcciones siempre que se trate de edificios de uso público o con destinos complementarios al área verde, en el marco de lo establecido en el Artículo 15º de esta Ordenanza.
+* Las condiciones técnico-urbanísticas para las
+instalaciones y edificaciones complementarias,
+como asimismo las zonas de estacionamiento, serán
+determinadas en los proyectos específicos cuya
+aprobación efectuará la D.O.M., previo informe
+favorable de la Secretaría Ministerial
+Metropolitana de Vivienda y Urbanismo.
+* Estas normas se aplican a las áreas verdes
+existentes y proyectadas.
+* En las áreas verdes que corresponden al tipo de
+Uso "Espacio Público", entendido como el que se
+emplaza en bandejones del sistema vial en su
+calidad de Bienes Nacionales de Uso Público, se
+permitirá que manteniendo su carácter, puedan
+autorizarse determinadas construcciones siempre
+que se trate de edificios de uso público o con
+destinos complementarios al área verde, en el marco
+de lo establecido en el Artículo 15º de esta
+Ordenanza.
 EDIFICIOS PATRIMONIALES:
 * MONUMENTO NACIONAL (MN)
-² Antiguas Edificaciones (casas y bodegas) y Parque de la Viña Santa Carolina, ubicadas en Av. Rodrigo de Araya Nº 1431.
+² Antiguas Edificaciones (casas y bodegas) y
+Parque de la Viña Santa Carolina, ubicadas
+en Av. Rodrigo de Araya Nº 1431.
 Usos permitidos:
-v LOS UNICOS USOS DE SUELO PERMITIDOS EN ELLOS Y EN LAS AREAS DONDE SE EMPLAZAN SERAN LOS QUE NO PRODUZCAN MENOSCABO EN SUS VALORES Y QUE ADEMAS CONTRIBUYAN A LA PRESERVACIÓN Y CONSERVACIÓN DE LOS MISMOS. EN ESTOS EDIFICIOS NO SE PERMITIRA LA MODIFICACION O ALTERACION ESTILISTICA DE ELLOS.
+v LOS UNICOS USOS DE SUELO PERMITIDOS EN ELLOS
+Y EN LAS AREAS DONDE SE EMPLAZAN SERAN LOS
+QUE NO PRODUZCAN MENOSCABO EN SUS VALORES Y
+QUE ADEMAS CONTRIBUYAN A LA PRESERVACIÓN Y
+CONSERVACIÓN DE LOS MISMOS. EN ESTOS EDIFICIOS
+NO SE PERMITIRA LA MODIFICACION O ALTERACION
+ESTILISTICA DE ELLOS.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Disposiciones complementarias:
-* Los inmuebles antes citados, para el efecto de ser refaccionados o demolidos requerirán, además del permiso de la Dirección de Obras Municipales, la autorización previa del Consejo de Monumentos Nacionales, en el marco de lo establecido en el Artículo 19º de esta Ordenanza.
-ZE-dc ZONA DE Equipamiento ReCREACIONAL y dePORTIVO COMUNAL
+* Los inmuebles antes citados, para el efecto de ser
+refaccionados o demolidos requerirán, además del
+permiso de la Dirección de Obras Municipales, la
+autorización previa del Consejo de Monumentos
+Nacionales, en el marco de lo establecido en el
+Artículo 19º de esta Ordenanza.
+ZE-dc ZONA DE Equipamiento ReCREACIONAL y dePORTIVO
+COMUNAL
 Usos permitidos:
-v ACTIVIDADES RECREACIONALES, DEPORTIVAS, CULTURALES, DE CULTO, DE ESPARCIMIENTO Y AREAS VERDES: MOBILIARIO URBANO, JUEGOS INFANTILES Y SIMILARES.
+v ACTIVIDADES RECREACIONALES, DEPORTIVAS,
+CULTURALES, DE CULTO, DE ESPARCIMIENTO Y
+AREAS VERDES: MOBILIARIO URBANO, JUEGOS
+INFANTILES Y SIMILARES.
 v AREAS VERDES.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 13.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+13.
 Disposiciones complementarias:
-* Las canchas y multicanchas deportivas, piscinas y graderías al aire libre no se contabilizan para el cálculo de ocupación del terreno.
-* En el caso de las zonas de equipamiento recreacional y deportivo existentes, las edificaciones complementarias techadas sólo podrán ocupar un 5 % de la superficie y tendrán un coeficiente máximo de constructibilidad de 0,05.
+* Las canchas y multicanchas deportivas, piscinas
+y graderías al aire libre no se contabilizan para
+el cálculo de ocupación del terreno.
+* En el caso de las zonas de equipamiento
+recreacional y deportivo existentes, las
+edificaciones complementarias techadas sólo podrán
+ocupar un 5 % de la superficie y tendrán un
+coeficiente máximo de constructibilidad de 0,05.
 AV-c AREAS VERDES COMUNALES
 Usos permitidos:
-v ACTIVIDADES RECREACIONALES, CULTURALES, DE ESPARCIMIENTO: MOBILIARIO URBANO, JUEGOS INFANTILES Y SIMILARES.
+v ACTIVIDADES RECREACIONALES, CULTURALES, DE
+ESPARCIMIENTO: MOBILIARIO URBANO, JUEGOS
+INFANTILES Y SIMILARES.
 v AREAS VERDES.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Cuadro de normas urbanísticas:
-VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA 13.
+VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINA
+13.
 Disposiciones complementarias:
-* Aquellas que corresponden al tipo de Uso "Área Verde", entendidas como parques, plazas y áreas libres destinadas a área verde, sean éstas fiscales, municipales o de dominio privado, se permitirá que manteniendo su carácter, puedan autorizarse determinadas construcciones de uso público con destinos complementarios al área verde.
-* Estas normas aplican a las áreas verdes existentes y proyectadas.
-* Las condiciones técnico-urbanísticas para las instalaciones y edificaciones complementarias, como asimismo las zonas de estacionamiento, serán determinadas en los proyectos específicos cuya aprobación efectuará la D.O.M.
+* Aquellas que corresponden al tipo de Uso "Área
+Verde", entendidas como parques, plazas y áreas
+libres destinadas a área verde, sean éstas
+fiscales, municipales o de dominio privado, se
+permitirá que manteniendo su carácter, puedan
+autorizarse determinadas construcciones de uso
+público con destinos complementarios al área verde.
+* Estas normas aplican a las áreas verdes existentes
+y proyectadas.
+* Las condiciones técnico-urbanísticas para las
+instalaciones y edificaciones complementarias, como
+asimismo las zonas de estacionamiento, serán
+determinadas en los proyectos específicos cuya
+aprobación efectuará la D.O.M.
 EDIFICIOS PATRIMONIALES
 * INMUEBLES DE CONSERVACION HISTORICA (ICH):
 ² Edificio Consistorial ubicado en Macul Nº 2995,
 ² Edificio ubicado en Av. Macul Nº 2955,
 ² Edificio ubicado en Av. Macul Nº 2996,
-² Iglesia El Buen Pastor, ubicada en Avda. Macul Nº 136 esquina Avda. Rodrigo de Araya.
-² Iglesia de La Sagrada Familia, ubicado en Av. Macul Nº 5660 (Congregación Salesianos Macul).
+² Iglesia El Buen Pastor, ubicada en Avda. Macul
+Nº 136 esquina Avda. Rodrigo de Araya.
+² Iglesia de La Sagrada Familia, ubicado en
+Av. Macul Nº 5660 (Congregación Salesianos
+Macul).
 Usos permitidos:
-v LOS UNICOS USOS DE SUELO PERMITIDOS EN ELLOS Y EN LAS AREAS DONDE SE EMPLAZAN SERAN LOS QUE NO PRODUZCAN MENOSCABO EN SUS VALORES Y QUE ADEMÁS CONTRIBUYAN A LA PRESERVACION Y CONSERVACION DE LOS MISMOS. EN ESTOS EDIFICIOS NO SE PERMITIRÁ LA MODIFICACIÓN O ALTERACIÓN ESTILÍSTICA DE ELLOS.
+v LOS UNICOS USOS DE SUELO PERMITIDOS EN ELLOS
+Y EN LAS AREAS DONDE SE EMPLAZAN SERAN LOS QUE
+NO PRODUZCAN MENOSCABO EN SUS VALORES Y QUE
+ADEMÁS CONTRIBUYAN A LA PRESERVACION Y
+CONSERVACION DE LOS MISMOS. EN ESTOS EDIFICIOS
+NO SE PERMITIRÁ LA MODIFICACIÓN O ALTERACIÓN
+ESTILÍSTICA DE ELLOS.
 Usos prohibidos:
-Todos aquellos no incluidos como permitidos.
+. Todos aquellos no incluidos como permitidos.
 Disposiciones complementarias:
-* Los inmuebles antes citados, para el efecto de ser refaccionados o demolidos requerirán, además del permiso de la Dirección de Obras Municipales, la autorización previa de la Secretaría Regional de Vivienda y Urbanismo, en el marco de lo establecido en el Articulo 19º de esta Ordenanza.
+* Los inmuebles antes citados, para el efecto de ser
+refaccionados o demolidos requerirán, además del
+permiso de la Dirección de Obras Municipales, la
+autorización previa de la Secretaría Regional de
+Vivienda y Urbanismo, en el marco de lo establecido
+en el Articulo 19º de esta Ordenanza.
 Artículo 26° Areas de Restricción y/o Resguardo.
 AR - 1 Areas de Protección de Canales de Riego Las fajas laterales transitables para limpieza de los canales se rigen por el Código de Aguas o DFL 1.122 de 1981 (D.O. 29-10-1981). Estas exigen una franja libre de 3 m a cada lado del eje del canal y para el caso del Zanjón de La Aguada, dichas fajas están incluidas en el perfil de la Av. La Aguada; y en el caso del Canal Quilín, están incluidas en el espacio destinado a la Avenida Parque Quilín.
-AR - 2 Areas de Resguardo de Aeródromos
-Las áreas de aproximación a los aeródromos se rigen por el DFL 221 de 1931 o Ley sobre Navegación Aérea, y por las normas de la Dirección de Aeronáutica Civil. Para ello se utilizan las "Normas y Métodos Internacionales de Navegación Aérea", Anexo 14, Volumen I, Diseño y Operaciones de Aeródromos, que según la "Zona, franja o radio de protección de obras de infraestructura peligrosa, tales como aeropuertos..." afectan parcialmente al territorio de Macul con las áreas de resguardo de los aeródromos Eulogio Sánchez (Tobalaba) y El Bosque:
-* Las que genera el aeródromo Eulogio Sánchez (Tobalaba), para Macul, corresponden a la identificada como área "e" de riesgo bajo, cuya rasante varía entre 45 mts. y 90 mts., que incide en el extremo nor-oriente de la comuna, en las proximidades de la Rotonda Grecia.
-* La que genera el aeródromo de El Bosque, corresponde al área "c" de riesgo bajo de aproximación de aeródromos; y se localiza en el sector nor-poniente de la comuna. En ella se permiten alturas máximas que varían entre 97 mts.
+AR - 2 Areas de Resguardo de Aeródromos Las áreas de aproximación a los aeródromos se rigen por el DFL 221 de 1931 o Ley sobre Navegación Aérea, y por las normas de la Dirección de Aeronáutica Civil. Para ello se utilizan las "Normas y Métodos Internacionales de Navegación Aérea", Anexo 14, Volumen I, Diseño y Operaciones de Aeródromos, que según la "Zona, franja o radio de protección de obras de infraestructura peligrosa, tales como aeropuertos..." afectan parcialmente al territorio de Macul con las áreas de resguardo de los aeródromos Eulogio Sánchez (Tobalaba) y El Bosque:
+* Las que genera el aeródromo Eulogio Sánchez
+(Tobalaba), para Macul, corresponden a la
+identificada como área "e" de riesgo bajo, cuya
+rasante varía entre 45 mts. y 90 mts., que incide
+en el extremo nor-oriente de la comuna, en las
+proximidades de la Rotonda Grecia.
+* La que genera el aeródromo de El Bosque,
+corresponde al área "c" de riesgo bajo de
+aproximación de aeródromos; y se localiza en el
+sector nor-poniente de la comuna. En ella se
+permiten alturas máximas que varían entre 97 mts.
 y 126 mts.
 Por ende, en ninguna de las áreas señaladas se impide la edificación en altura, no obstante lo cual debe tenerse en consideración que el cumplimiento de las respectivas normas para las zonas antes mencionadas, debe entenderse complementado con las normas de restricción aéreas de los Aeródromos El Bosque aprobada por Decreto Supremo Nº 146 de 16-03-92 del Ministerio de Defensa, publicado en el D.O del 23-05-92; y para el Aeródromo Eulogio Sánchez Errázuriz (Tobalaba) aprobada por D.S. Nº 14 publicado en el D.O. de fecha 28-03-92, que a su vez fueron incorporadas en el artículo 8.4.1.3. de la Ordenanza del P.R.M.S.
 Para el caso de la comuna de Macul, ambos sectores afectados están graficados en los Planos PRMAC-1 y PRMAC-2:
@@ -1002,12 +1628,18 @@ ANCHO TOTAL
 154 15 30
 220 20 40
 500 27 54
-Las líneas de alta tensión que existen en Macul corresponden a las de 110 Kv. Su trazado, como sus fajas de protección figuran graficadas en los planos PRMAC-1 y PRMAC-2.
+Las líneas de alta tensión que existen en Macul
+corresponden a las de 110 Kv. Su trazado, como sus fajas
+de protección figuran graficadas en los planos PRMAC-1 y
+PRMAC-2.
 Estas disposiciones afectan a:
 * Av. Dr. Amador Neghme ex Av. Las Torres.
-* Av. La Aguada (Zanjón de la Aguada), entre Av. Dr. Amador Neghme R. y Av. Vicuña Mackenna.
-* Av. Quilín, entre Av. Vicuña Mackenna y Av. Castillo Urizar.
-* Av. Castillo Urizar, entre Av. Quilín y Av. Rodrigo de Araya.
+* Av. La Aguada (Zanjón de la Aguada), entre Av.
+Dr. Amador Neghme R. y Av. Vicuña Mackenna.
+* Av. Quilín, entre Av. Vicuña Mackenna y Av.
+Castillo Urizar.
+* Av. Castillo Urizar, entre Av. Quilín y Av. Rodrigo
+de Araya.
 CAPITULO VI
 Instalación de torres y antenas para cualquier tipo de telecomunicación
 Artículo 27° El presente título regula la instalación de antenas de telecomunicaciones y torres de sustentación de las mismas, ya sean para el servicio de radio, televisión, telefonía celular y cualquier otro tipo de señales electromagnéticas que sean transmitidas y/o retransmitidas en la comuna. Se exceptuará de su aplicación a los radioaficionados.
@@ -1027,11 +1659,11 @@ f) No se permitirá la instalación de antenas sobre estructuras y edificios dec
 Artículo 32º Para la instalación y operación de antenas se deberán cumplir los siguientes requisitos:
 a) Dar aviso previo de instalación a la Dirección de Obras Municipales, acompañando los planos de las instalaciones proyectadas, según lo dispuesto en él articulo 5.1.2 de la O.G.U.C.
 b) Cumplir con los distanciamientos exigidos en la Ordenanza General de Urbanismo y Construcciones, en el Decreto Supremo Nº 505 del 5 de mayo del 2000 del Ministerio de Transporte y Telecomunicaciones y en la presente Ordenanza.
-c) Acompañar fotocopia legalizada de las autorizaciones y aprobaciones del Ministerio de Transporte y Telecomunicaciones y de la Dirección de Aeronáutica Civil previo a su funcionamiento.
+c) Acompañar fotocopia legalizada de las
+autorizaciones y aprobaciones del Ministerio de Transporte y Telecomunicaciones y de la Dirección de Aeronáutica Civil previo a su funcionamiento.
 Artículo 33º La fiscalización del cumplimiento de las disposiciones de esta ordenanza corresponderá a la Dirección de Obras Municipales que denunciará las infracciones al Juzgado de Policía Local.
 Las infracciones serán sancionadas con multas de hasta 5 UTM mensuales sin perjuicio de otras acciones que pueda incoar la Municipalidad a través de la Dirección Jurídica, para eliminar las situaciones irregulares.
-CAPITULO VII
-Vialidad Estructurante
+CAPITULO VII Vialidad Estructurante
 Artículo 34° Las avenidas, calles, pasajes y, en general, todas las vías públicas consultadas en este Plan Regulador y en el Plan Regulador Metropolitano de Santiago, son las actualmente existentes, que ya constituyen o tienen la calidad de bienes nacionales de uso público. Éstas mantienen sus anchos actuales entre líneas oficiales, salvo aquellas para las cuales este Plan Regulador Comunal o el Plan Regulador Metropolitano de Santiago disponen un mayor ancho entre líneas oficiales, la prolongación de las existentes o bien la apertura de vías nuevas; por lo tanto sus respectivas condiciones se señalan en el Cuadro de Vialidad del Artículo 38º de esta misma Ordenanza.
 Artículo 35° Los perfiles geométricos y estructurales de estas vías, incluyen el ancho y ubicación de sus calzadas, el diseño de los empalmes o cruces, etc., los cuales se definirán a través de los respectivos proyectos de loteo, planos seccionales o proyectos de vialidad que aprueben el SERVIU y la Municipalidad de Macul.
 Artículo 36° Las avenidas con carácter de Vías Regionales como el anillo de Circunvalación Américo Vespucio son administradas por la Dirección Regional de Vialidad M.O.P. y por ello su trazado, ejecución de obras y mantención quedan sujetos a las disposiciones normativas de ese organismo.
