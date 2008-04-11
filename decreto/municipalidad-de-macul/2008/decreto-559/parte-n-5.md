@@ -1,0 +1,1 @@
+5).- Publíquese por la Dirección de Administración y Finanzas, en forma íntegra, el presente decreto que incluye la Ordenanza respectiva, en el Diario Oficial, con cargo a la cuenta 22.07.001 del Presupuesto Municipal y en la página Web del Municipio;
