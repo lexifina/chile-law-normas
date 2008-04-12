@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 10 de septiembre de 2007 a doña Sonia Patricia Miranda Salas (RUT Nº 10.246.596-2), Profesional, en el cargo de Secretaria Regional Ministerial, grado 4° de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, de la Región del Maule (Talca).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º- La persona antes mencionada tendrá derecho a percibir mensualmente la Asignación Profesional, como asimismo la Asignación de Responsabilidad Superior, ambas a contar del 10 de septiembre de 2007.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación. (Serplac VII Región).
