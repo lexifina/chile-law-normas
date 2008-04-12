@@ -1,6 +1,0 @@
-AUTORIZA CIRCULACION DE VEHICULO DE LA COMISION NACIONAL DE INVESTIGACION CIENTIFICA Y TECNOLOGICA
-Núm. 166 exento.- Santiago, 18 de abril de 2001.- Visto: Lo dispuesto en el DL Nº 799 de 1974; DFL Nº 12-2.345 de 1979; artículo 14º de la ley Nº 18.267; DS Nº 19/2001 del Ministerio Secretaría General de la Presidencia, párrafo I, art. 1º Nº 7/8; resolución Nº 520 de 1996 y sus modificaciones de Contraloría General de la República y en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile,
-Considerando:
-a.- Que el Presidente de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), necesita disponer en forma permanente de 1 vehículo motorizado que le permita cumplir las funciones inherentes a su cargo y que éstas no solamente se desarrollan en los días laborales hábiles, siendo frecuente que se realicen los fines de semana y en horarios que exceden la jornada ordinaria de trabajo;
-b.- Que la naturaleza de la función que desempeña el Presidente de la Comisión ya mencionada, y para el cumplimiento eficiente, oportuno y seguro de ella, hace necesario mantener el vehículo en circulación durante los días sábado en la tarde, domingo y festivos,
-D e c r e t o:
