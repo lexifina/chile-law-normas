@@ -1,0 +1,3 @@
+Artículo único: Fíjanse los límites del Monumento Histórico del edificio de los ex Arsenales de Guerra, así declarado por decreto supremo de Educación Nº 722, de 1990, al siguiente polígono de protección, señalizado con las letras A, B, C, D, E, F, G, H, A, como se indica en plano adjunto que forma parte del presente decreto.
+El límite de los lados poniente, norte y oriente corresponde a la solera de la acera inmediata al predio del Monumento Histórico y por el sur el límite corresponde al fondo del predio de dicho Monumento Histórico.
+El área protegida tiene una superficie aproximada de 17.000 m2, según plano adjunto.
