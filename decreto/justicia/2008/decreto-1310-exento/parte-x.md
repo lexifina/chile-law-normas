@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cinco al día-Chile", la que podrá usar también el nombre de "Cinco al día-Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de diciembre de 2006, 9 de mayo y 5 de diciembre de 2007, todas otorgadas en la Notaría Pública de Santiago, de don Eduardo Avello Concha.
