@@ -1,0 +1,3 @@
+ESTABLECE NORMAS PARA OTORGAR BENEFICIOS A DEUDORES DE LOS CRÉDITOS A QUE SE REFIERE EL INCISO PRIMERO DEL ARTÍCULO 1º DE LA LEY Nº 19.199, Y A LOS DEUDORES CUYA CARTERA ADMINISTRA EL MINISTERIO DE BIENES NACIONALES DE ACUERDO A LA LEY 19.229
+DFL Nº 39.- Santiago, 28 de noviembre de 2007.- Vistos: Lo dispuesto en el artículo 64 de la Constitución Política de la República de Chile y la facultad que me confiere el artículo único de la ley Nº 20.165, que permite renegociar, reprogramar o condonar parcialmente los créditos hipotecarios y saldos relacionados con préstamos para vivienda que se indican,
+Decreto con fuerza de ley:
