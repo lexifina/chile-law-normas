@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación University of Notre Dame Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio y 22 de octubre de 2007, otorgadas ante el Notario Público de Santiago, don Enrique Morgan Torres, la primera y don Guillermo Le-Fort Campos, suplente del titular don Enrique Morgan Torres, la segunda.
