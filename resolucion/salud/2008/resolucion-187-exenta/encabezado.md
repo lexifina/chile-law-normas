@@ -1,0 +1,3 @@
+APRUEBA NORMA TÉCNICA PARA LA DETERMINACIÓN DE IMPLEMENTACIÓN DEL ANÁLISIS DE PELIGROS Y DE PUNTOS CRÍTICOS DE CONTROL (HACCP) EN ESTABLECIMIENTOS DE ALIMENTOS
+Núm. 187 exenta.- Santiago, 31 de marzo de 2008.- Considerando: la necesidad de proporcionar, a la Autoridad Sanitaria Regional, las directrices necesarias para la determinación de los establecimientos de alimentos que deberán implementar en sus procesos el sistema HACCP, conforme a lo establecido en el artículo 69 del Reglamento Sanitario de los Alimentos, aprobado por decreto supremo Nº 977, de 1996, del Ministerio de Salud, dicto la siguiente
+Resolución:
