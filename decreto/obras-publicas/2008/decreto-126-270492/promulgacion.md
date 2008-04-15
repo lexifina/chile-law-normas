@@ -1,0 +1,1 @@
+- Santiago, cuatro de abril de dos mil ocho.- Magaly Espinosa Sarria, Superintendenta de Servicios Sanitarios.
