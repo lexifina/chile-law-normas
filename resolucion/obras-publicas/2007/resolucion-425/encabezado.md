@@ -1,0 +1,9 @@
+DEJA SIN EFECTO RESOLUCIÓN D.G.A. Nº 341, DE 2005, Y ESTABLECE NUEVO TEXTO DE RESOLUCIÓN QUE DISPONE NORMAS DE EXPLORACIÓN Y EXPLOTACIÓN DE AGUAS SUBTERRÁNEAS
+Núm. 425.- Santiago, 31 de diciembre de 2007.- Vistos: Las necesidades del Servicio; lo dispuesto en los artículos 58 y 59 del Código de Aguas; lo previsto por la Ley Nº 20.017, de 16 de junio de 2005 y por la Ley Nº 20.099, de fecha 15 de mayo 2006; lo dispuesto en la resolución D.G.A. Nº 341, de fecha 7 de octubre de 2005; las facultades que me confiere el artículo 300 letra c) del Código de Aguas; y,
+Considerando:
+Que, mediante resolución D.G.A. Nº 341, de 2005, la Dirección General de Aguas dejó sin efecto la resolución D.G.A. Nº 186, de 1996, estableciendo un nuevo texto de resolución que dispuso normas de aplicación general destinadas a regular la exploración y explotación de aguas subterráneas.
+Que, las Leyes Nº 20.017, de 2005 y Nº 20.099 de 2006, modificaron el D.F.L. Nº 1.122, de fecha 29 de octubre de 1981, que fijó el texto del Código de Aguas.
+Que, como consecuencia de lo antes indicado, constituye una necesidad urgente reemplazar el texto de la resolución D.G.A. Nº 341, de 2005, con el objeto de adecuar y perfeccionar las normas que en ella se contienen, a la actual legislación.
+Que, además, resulta procedente profundizar algunos conceptos técnicos, contenidos en la resolución Nº 341, de 2005, de la Dirección General de Aguas, como también incorporar otros nuevos para hacer frente a la diversidad de problemas que actualmente se generan.
+Que, en virtud de lo precedentemente expuesto, se hace necesario dejar sin efecto la resolución D.G.A. Nº 341, de 2005, y reemplazarla por otro acto administrativo que establezca normas que se adecuen a la actual legislación, y que sean necesarias para enfrentar los nuevos desafíos que presentan las aguas subterráneas en el país,
+Resuelvo:
