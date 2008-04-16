@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 88, DE 2007, QUE ESTABLECE NUEVO REGLAMENTO SOBRE EL PREMIO ANUAL POR EXCELENCIA INSTITUCIONAL, DEL ARTÍCULO 6º DE LA LEY Nº 19.882
+Núm. 130.- Santiago, 25 de enero de 2008.- Vistos: Lo dispuesto en el artículo sexto de la ley Nº 19.882, modificado por la ley Nº 20.212, y teniendo presente las facultades que me confieren los artículos 32 Nº 6 y 35 de la Constitución Política de la República; lo dispuesto en el decreto supremo 88 del Ministerio de Hacienda de 2007; y Considerando: Que, es necesario adecuar la reglamentación sobre el premio anual por excelencia institucional, establecida mediante decreto Nº 88, de 2007, del Ministerio de Hacienda, a fin de hacerla consistente con las modificaciones introducidas por la ley Nº 20.212,
+Decreto:
