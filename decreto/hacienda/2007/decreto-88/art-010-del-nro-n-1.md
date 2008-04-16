@@ -1,1 +1,1 @@
-Artículo 10.- En caso de que ningún servicio cumpla con los requisitos establecidos en la ley para el otorgamiento del citado premio en el año respectivo, deberá declararse desierto su otorgamiento.
+Artículo 10º.- En caso que ninguna de las instituciones a que se refiere el artículo sexto de la ley Nº 19.882 cumpla con los requisitos exigidos en dicho artículo y en el presente reglamento, el premio se declarará desierto.
