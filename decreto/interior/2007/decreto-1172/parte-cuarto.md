@@ -1,0 +1,1 @@
+Artículo cuarto: A cargo de la entrega en territorio dominicano viajó el señor Mario Acuña Fuentes, RUT 6.561.701-3, Jefe de Adquisiciones de Onemi, cuyo viático fue imputado con cargo al presupuesto del citado servicio.
