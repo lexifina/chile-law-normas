@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 403, de fecha 23 de febrero de 2006, de Interior, por haberse puesto término a los contratos de arrendamiento de los vehículos incluidos en él.
