@@ -1,0 +1,3 @@
+Artículo primero: Modifíquese el artículo 37º modificado a través de resolución exenta Nº 866, de 14 de diciembre de 2007, que a su vez modificó la resolución exenta CNE Nº 386 de 2007, en el siguiente sentido:
+Intercálase entre el penúltimo y último inciso el siguiente párrafo:
+"En caso que, una vez considerados todos los criterios anteriormente expuestos, el valor resultante Fk de un cliente sea superior a la potencia conectada del mismo cliente multiplicada por Nk y por 21, la distribuidora estimará Fk conforme a su potencia leída o contratada, su opción tarifaria, y el factor de carga de clientes de similares características dentro de la opción tarifaria correspondiente.".
