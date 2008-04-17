@@ -1,0 +1,3 @@
+Artículo único: Incorpórase a la nómina de vehículos destinados para el uso del Ministerio del Interior Nivel Central individualizados en el Artículo Primero del decreto exento Nº 2.239, de 2007, del Ministerio del Interior, los vehículos que a continuación se indican, y quedan afectos a las demás disposiciones del citado decreto:
+1) Automóvil marca Honda, modelo Legend 3.5 AT, color gris grafito, número de motor J35A84100519, número de chasis o vin JHMKB16508C200898, placa patente BHDW.68-5, año 2008.
+2) Camioneta marca Chevrolet, modelo Luv D-MAX 3.0, número de motor 571708, número de chasis o vin 8GGTFRK818A166364, placa patente BGCX.92-4, año 2008.
