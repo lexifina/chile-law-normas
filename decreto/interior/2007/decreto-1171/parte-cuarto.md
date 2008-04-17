@@ -1,0 +1,1 @@
+Artículo cuarto: A cargo de la entrega en territorio dominicano viaja el señor Jorge Tornquist Miranda, RUT 7.411.394-K, Jefe de la División Presupuesto de ONEMI, cuyo viático será con cargo al presupuesto del citado Servicio.
