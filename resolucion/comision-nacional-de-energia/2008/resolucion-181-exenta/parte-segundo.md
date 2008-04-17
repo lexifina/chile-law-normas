@@ -1,0 +1,1 @@
+Artículo segundo: La modificación señalada en el artículo primero precedente entrará en vigencia a contar de la fecha de dictación de la presente resolución. Artículo tercero: Publíquese la presente resolución en el sitio de dominio electrónico de la Comisión Nacional de Energía.
