@@ -1,0 +1,2 @@
+Apruébase, como disposición complementaria de seguridad en los puertos, naves y aguas de jurisdicción nacional, el siguiente instrumento de la Organización Marítima Internacional, cuyo texto se encuentra depositado en la Dirección General del Territorio Marítimo y de Marina Mercante.
+- Circular MSC.1/Circ. 1214, sobre normas de funcionamiento de los sistemas y servicios que deben permanecer operativos en los buques de pasaje para el regreso a puerto en condiciones de seguridad y la evaluación y abandono ordenados tras un siniestro.
