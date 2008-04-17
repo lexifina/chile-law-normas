@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 25, de fecha 3 de enero de 2007, del Ministerio del Interior, por haberse puesto término a los contratos de arrendamiento de los vehículos incluidos en él.
