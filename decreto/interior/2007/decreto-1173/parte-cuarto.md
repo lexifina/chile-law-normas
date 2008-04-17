@@ -1,0 +1,1 @@
+Artículo cuarto: A cargo de la entrega en territorio mexicano viaja el señor Héctor Latapiat Cordero, RUT 6.058.108-8, Jefe de la Unidad de Control de ONEMI, cuyo viático será con cargo al presupuesto del citado Servicio.
