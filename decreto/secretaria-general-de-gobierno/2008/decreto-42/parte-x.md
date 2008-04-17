@@ -1,0 +1,1 @@
+Nómbrase a contar del 28 de enero de 2008, como Presidente del Directorio de Televisión Nacional de Chile, a don Mario Egidio Papi Beyer, RUT Nº 5.204.014-0, quien por razones de buen servicio deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
