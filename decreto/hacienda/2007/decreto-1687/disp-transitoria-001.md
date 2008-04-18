@@ -1,0 +1,3 @@
+Artículo primero: Durante el año 2008, el componente variable de la asignación a que se refiere el artículo 9º de la ley Nº 20.212 se pagará en relación al cumplimiento de metas que se definan para el último trimestre del año 2007, sin sujeción a las exigencias y plazos que para la formulación y ejecución de las Metas de Eficiencia Institucional establece el Título I del presente reglamento.
+Las metas se formularán en base a las propuestas que presenten los Servicios y que aprueben conjuntamente el Ministro del ramo y el Ministro de Hacienda, ajustándose al Programa Marco establecido por el Ministerio de Hacienda.
+Para estos efectos, las metas y sus indicadores deberán quedar fijadas a más tardar el 15 de octubre de 2007.
