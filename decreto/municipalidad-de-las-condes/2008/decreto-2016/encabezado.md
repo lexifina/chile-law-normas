@@ -1,0 +1,3 @@
+DEJA SIN EFECTO DECRETO ALCALDICIO SECCIÓN 1ª Nº 3.628, DE 2006
+Secc. 1ª Nº 2.016.- Las Condes, 15 de abril de 2008.- Vistos y teniendo presente, el DA Nº 3.628 de fecha 22 de septiembre de 2006; el artículo 145 y demás pertinentes de la Ley General de Urbanismo y Construcciones, artículo 5.1.4. numeral 3º, de la Ordenanza General de Urbanismo y Construcciones; y en uso de las facultades que me confieren los artículos 56 y 63 del DFL Nº 1 del Ministerio del Interior de fecha 9 de mayo de 2006, publicado en el Diario Oficial de fecha 26 de julio de 2006, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
