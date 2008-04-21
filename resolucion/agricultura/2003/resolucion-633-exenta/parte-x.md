@@ -284,6 +284,7 @@ Solanum commersonii Potato spindle tuber viroid
 (PSTVd)
 Solanum maglia Potato spindle tuber viroid
 (PSTVd)
+Allium porrum (Puerro) Sin declaración adicional
 FORESTALES :
 Especie Fitopatógenos a Certificar
 Acer spp. Sin Declaración Adicional
@@ -317,11 +318,9 @@ Aronia melanocarpa Apple stem grooving virus
 B. SIN DECLARACION ADICIONAL:
 Aster spp. (Aster) Laelia spp. (Orquídea)
 Bletia spp. (Orquídea) Lavandula spp. (Lavándula)
-Bletilla spp. (Orquídea) Lilium spp. (Lilium)
-Brassolaeliocattleya spp.
+Bletilla spp. (Orquídea) Lilium spp. (Lilium) Brassolaeliocattleya spp.
 (Orquídea) Lobelia spp. (Lobelia)
-Catasetum spp. (Orquídea) Lycaste spp. (Orquídea)
-Cattleya spp. (Orquídea) Magnolia spp. (Magnolia)
+Catasetum spp. (Orquídea) Lycaste spp. (Orquídea) Cattleya spp. (Orquídea) Magnolia spp. (Magnolia)
 Chrysanthemun
 morifolium,
 Ch. frutescens, Morus spp. (Morera)
@@ -341,8 +340,7 @@ Dendrobium spp.
 Disa spp. (Orquídea) Phychopsis spp. (Orquídea)
 Epidendrum spp.
 (Orquídea) Phragmipedium spp. (Orquídea)
-Epipactis spp. (Orquidea) Primula spp. (Prímula)
-Eulophia spp. (Orquídea) Rhododendron spp.
+Epipactis spp. (Orquidea) Primula spp. (Prímula) Eulophia spp. (Orquídea) Rhododendron spp.
 (Rododendro, Azalea)
 Fuchsia spp. (Fucsia) Saintpaulia spp. (Violeta
 africana)
@@ -463,8 +461,13 @@ corresponder a un profesional del agro o del
 semestres de duración; fono; fax y correo
 electrónico.
 11. El envío deberá ser remitido al Depósito Particular debidamente sellado y bajo responsabilidad del importador, debiendo ser abierto solamente en presencia de un inspector del Servicio.
-12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del envío al país.
-13. Al momento de la recepción en el depósito particular, los profesionales de la Oficina del Servicio procederán a captar muestras por especie y variedad/clon, para ser analizadas en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
+12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del
+envío al país.
+13. Al momento de la recepción en el depósito
+particular, los profesionales de la Oficina
+del Servicio procederán a captar muestras por
+especie y variedad/clon, para ser analizadas
+en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
 14. De no ser posible el muestreo al momento de la recepción del envío en el Depósito Particular, por razones de índole operativo, la captación de la muestra podrá aplazarse hasta que se logre las condiciones adecuadas.
 Del mismo modo y a solicitud del importador, podrá aplazarse el muestreo cuando la cantidad de material ingresado sea inferior a 100 plántulas por variedad/clon. En este caso se procederá de la siguiente forma, de acuerdo al tipo de Depósito en que se mantenga el envío:
 14.1 Si se trata de un laboratorio, el muestreo
@@ -485,7 +488,11 @@ realizará una vez que las plantas se hayan
 desarrollado de tal forma que permita
 extraer parte de la planta como muestra.
 15. El material una vez muestreado deberá permanecer en el Depósito Particular a la espera de los resultados de los análisis.
-16. Los envíos que hayan sido muestreados y se encuentren cumpliendo régimen de Depósito Particular en un laboratorio, a la espera de los resultados de los análisis, podrán ser traslados, previa autorización del Servicio a una estructura de confinamiento, de acuerdo a lo establecido en el número 9 de la resolución Nº 633/2003.
+16. Los envíos que hayan sido muestreados y se
+encuentren cumpliendo régimen de Depósito
+Particular en un laboratorio, a la espera de
+los resultados de los análisis, podrán ser
+traslados, previa autorización del Servicio a una estructura de confinamiento, de acuerdo a lo establecido en el número 9 de la resolución Nº 633/2003.
 17. Si el Depósito Particular corresponde a una estructura de confinamiento, ésta deberá ser de uso exclusivo para el envío. Dentro de ella se deberá mantener el material separado e identificado por variedad/clon.
 Si los Depósitos Particulares corresponden a laboratorios, los materiales se deberán mantener en condiciones de resguardo, separados y claramente delimitados de cualquier otro material vegetal existente en él, debiéndose mantener el envío en bandejas o repisas de uso exclusivo, de manera de conservar la identificación del material. El envío deberá mantenerse separado por especie y variedad/clon y cada envase, tanto del material original como del derivado del mismo, rotulado e identificado. Los antecedentes requeridos para la identificación del material son: número del CDA, nombre o código de la variedad (ambos antecedentes deberán ir necesariamente en la etiqueta del frasco), fecha y número del repique, como mínimo.
 18. En los Depósitos Particulares no podrán realizarse multiplicaciones o repiques, destrucción de material u otras labores de manejo, sin la autorización del Servicio, para lo cual el importador o responsable técnico deberá solicitarlo a la Oficina del Servicio correspondiente, con 24 horas de anticipación. El importador deberá llevar un libro de registro foliado de todas las labores (multiplicaciones, repiques, destrucciones, etc.), el cual deberá contar con los siguientes antecedentes: Número de CDA, fecha de recepción, especie, variedad, cantidad inicial de plantas y envases, tipo de labor, fecha de ejecución de la labor, material resultante y nombre de la persona que registra el evento.
@@ -510,6 +517,7 @@ importador.
 Si el material corresponde a especies del género Prunus afectas al control obligatorio de Plum Pox Virus (PPV), deberá previo a su liberación, comunicar si el material ingresará a un Plantel de Plantas Madres libres de PPV, dando cumplimiento a la normativa vigente para esta plaga.
 23. Los envíos que provengan de Centros Reconocidos oficialmente por el Servicio, según lo establecido en la Res. Nº 2.863 de 2001, no cumplirán con régimen de Depósito Particular.
 24. A solicitud del importador se podrá conducir el Depósito Particular en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas del Servicio. En este caso, el sistema de certificación deberá atenerse a todas las normas dispuestas en esta resolución, teniendo prioridad las medidas de bioseguridad y los controles requeridos en el proceso de importación. Esta conducción conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
-25. Las plantas o partes de plantas cultivadas in vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
+25. Las plantas o partes de plantas cultivadas in
+vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
 26. Derógase la resolución del Servicio Nº 1.717 de 5 de junio de 1998 y toda otra norma que trate sobre la materia contenida en la presente resolución.
 27. La presente resolución entrará en vigencia 60 días después de su publicación en el Diario Oficial.
