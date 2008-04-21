@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Africa Dream", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de febrero y 28 de agosto de 2007 y 4 de febrero de 2008, otorgadas ante los Notarios Públicos de Santiago, doña Margarita Moreno Zamorano, suplente del titular don Eduardo Avello Concha, la primera y la tercera, y don Eduardo Avello Concha, la segunda.
