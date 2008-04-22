@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Juan Bustos Ramírez, Presidente de la Cámara de Diputados.- Adrián Álvarez Álvarez, Secretario Accidental de la Cámara de Diputados.
