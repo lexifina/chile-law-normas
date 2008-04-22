@@ -328,7 +328,7 @@ Av. Marina.
 SAN ANTONIO
 Pedro Montt; Avda. José M.
 Balmaceda Fernández; calle
-Arévalo; línea paralela a
+Arévalo; línea paralela a D.O. 22.03.1999
 150 m. al nor-este del
 eje de calle Portales;
 prolongación calle Dgo.
@@ -566,6 +566,47 @@ y J; y eje de calle Ejército
 de Chile y su prolongación
 hacia el norte entre los
 puntos J y A.
+Tramo Descripción
+A-B Fondos de sitio que dan al Norte de Avenida
+Ecuador.
+B-C Fondos de sitio que dan al Oriente de Avenida
+O'Higgins.
+C-D Fondos de sitio que dan al Norte de calle
+Cocharcas.
+D-E Fondos de sitio que dan al Poniente de calle
+Independencia.
+E-F Eje de calle Constitución.
+F-G Eje de calle Independencia.
+G-H Eje de Avenida Libertad.
+H-I Fondos de sitio que dan al Poniente de calle
+Independencia.
+I-J Fondos de sitio que dan al Norte de calle
+Gamero.
+J-K Eje Avenida Argentina.
+K-L Fondos de sitio que dan al Norte de calle
+Manuel Montt.
+L-M Eje calle La Concepción.
+M-N Fondos de sitio que dan al Norte de Avenida
+Francisco Ramírez.
+N-Ñ Fondos de sitio que dan al Oriente de calle La
+Concepción.
+Ñ-O Eje Avenida Francisco Ramírez.
+O-P Puente Avenida Francisco Ramírez.
+P-Q Eje Avenida Libertad Oriente.
+Q-R Fondos de sitio que dan al Oriente de calle
+Hernando de Magallanes.
+R-S Deslinde de sitios que colindan al Sur con Villa
+El Nevado y su proyección.
+S-T Borde Norte Estero Las Toscas.
+T-U Eje calle Hernando de Magallanes.
+U-V Eje Avenida Francisco Ramírez.
+V-W Eje Avenida Argentina y calle Nogales.
+W-X Eje Avenida Schleyer y su proyección hacia calle
+Jesuitas.
+X-Y Fondos de sitio que dan al Poniente de Avenida
+Brasil.
+Y-Z Eje calle Sepúlveda Bustos.
+Z-A Eje calle Ejército de Chile.
 VIII DEL
 BÍO BÍO TOMÉ Polígono delimitado por eje
 de calles A. Luco; Manuel
