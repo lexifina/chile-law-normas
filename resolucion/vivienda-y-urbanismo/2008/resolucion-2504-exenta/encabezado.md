@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN EXENTA N° 843, DE VIVIENDA Y URBANISMO, DE FECHA 6 DE ABRIL DE 1995
+Santiago, 17 de abril de 2008.- Hoy se resolvió lo que sigue:
+Núm. 2.504 exenta.- Visto: El D.S. N° 40 (V. y U.), de 2004 y sus modificaciones, que regula el Sistema de Subsidio Habitacional, y en especial lo dispuesto en su Título II; el D.S. N° 120 (V. y U.), de 1995 y sus modificaciones, que reglamenta los Títulos III, IV y V de la ley N° 19.281, sobre Arrendamiento de Viviendas con Promesa de Compraventa, y en especial lo dispuesto en su artículo 23; la resolución exenta N° 843, de fecha 6 de abril de 1995, publicada en el Diario Oficial del 19 de abril de 1995, y sus modificaciones; y, Considerando: a) Lo solicitado por el Sr. Secretario Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío, mediante Oficio Ord. N° 393/DDUI N° 114 de fecha 18/02/2008, dicto la siguiente
+Resolución:
