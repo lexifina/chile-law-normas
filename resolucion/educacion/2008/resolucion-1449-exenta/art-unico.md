@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al cineasta y escritor salvadoreño don Alejandro Cotto, por su significativo aporte a la cinematografía latinoamericana, al desarrollo de los vínculos culturales de diversos países de América y por su férrea defensa de los valores universales de las personas.
