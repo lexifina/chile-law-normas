@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de marzo de 2008, la renuncia no voluntaria presentada por don Eduardo Nicolás Sepúlveda Crerar, Cédula de Identidad Nº 05.770.040-8 al cargo de Defensor Nacional de la Defensoría Penal Pública.
