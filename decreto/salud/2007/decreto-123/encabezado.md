@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DEL DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO NORTE, DR. ANTONIO INFANTE BARROS
+Núm. 123.- Santiago, 28 de diciembre de 2007.- Visto: La renuncia no voluntaria presentada por el Dr. Antonio Infante Barros; lo dispuesto en el artículo quicuagésimo octavo de la ley Nº 19.882; los artículos 148 y 154 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
