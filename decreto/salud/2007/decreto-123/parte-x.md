@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Antonio Infante Barros, RUN: 5.542.172-2, al cargo de Director del Servicio de Salud Metropolitano Norte, grado 2º E.U.S. titular, a contar del 1 de enero de 2008.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Metropolitano Norte.
