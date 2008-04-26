@@ -1,0 +1,2 @@
+Nómbrase, a contar desde el 1 de marzo de 2008, a doña Viviana Julieta Betancourt Gallegos, RUT Nº 8.982.891-6, en el cargo de Directora del Consejo Directivo del Banco del Estado de Chile.
+La señora Viviana Julieta Betancourt Gallegos, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación del presente decreto.
