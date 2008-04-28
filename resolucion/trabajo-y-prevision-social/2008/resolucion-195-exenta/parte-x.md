@@ -1,0 +1,5 @@
+1º Díctase y téngase por aprobada la Guía Técnica de Evaluación de Riesgos de Manejo o Manipulación Manual de Carga a que se refiere el artículo 14 del D.S. Nº 63, de 2005, del Ministerio del Trabajo y Previsión Social.
+2º Un ejemplar del texto oficial de la Guía Técnica de Evaluación de Riesgos de Manejo o Manipulación Manual de Carga, autorizado con la firma del Subsecretario de Previsión Social, se depositará en esa Subsecretaría y a él deberán ajustarse las copias que se otorguen así como las publicaciones que se efectúen.
+3º La Subsecretaría de Previsión Social difundirá por medios impresos y digitales el texto de la Guía Técnica de Evaluación de Riesgos de Manejo o Manipulación Manual de Carga.
+4º Téngase como parte integrante de esta resolución el texto íntegro de la Guía Técnica de Evaluación de Riesgos de Manejo o Manipulación Manual de Carga.
+5º La presente resolución entrará en vigencia a contar del día primero del mes siguiente a la fecha de la publicación de esta resolución.
