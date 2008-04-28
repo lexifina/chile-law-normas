@@ -1,0 +1,1 @@
+Artículo 2º Transitorio.- Las Concesionarias dispondrán de un plazo de 60 días corridos después de publicado en el Diario Oficial el presente decreto supremo para dar cumplimiento de lo señalado en el Artículo 3º del presente reglamento.

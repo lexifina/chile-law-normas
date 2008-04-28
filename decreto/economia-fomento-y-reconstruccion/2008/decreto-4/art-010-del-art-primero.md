@@ -1,0 +1,1 @@
+Artículo 10.- Las exigencias de seguridad y calidad de servicio que se establezcan para cada licitación deberán ser homogéneas, conforme a la normativa vigente, y no discriminatorias para los oferentes. Ningún oferente podrá ofrecer calidades especiales de servicio, ni incluir regalías o beneficios adicionales al suministro.
