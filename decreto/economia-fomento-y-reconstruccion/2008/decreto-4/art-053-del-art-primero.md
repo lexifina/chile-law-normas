@@ -1,0 +1,1 @@
+Artículo 53.- Para que una oferta pueda ser considerada admisible, su precio no deberá ser superior a los valores máximos señalados en el Decreto de Precio de Nudo vigente al momento del llamado a licitación.

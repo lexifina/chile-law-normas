@@ -1,0 +1,6 @@
+Artículo 68.- El total de la energía reactiva que los Adjudicatarios facturarán mensualmente a la Concesionaria por compras para clientes sometidos a regulación de precios en los respectivos Puntos de Suministro o Compra, se establecerá conforme a los siguientes criterios:
+a) El compromiso de suministrar energía reactiva del Adjudicatario corresponderá al Suministro Adjudicado en el proceso de Licitación respectivo;
+b) Las condiciones de aplicación para efectos de la facturación de la energía reactiva corresponderán a los fijados en el último Decreto de Precios de Nudo vigente para cada mes de facturación;
+c) La energía reactiva mensual a facturar por la totalidad de las empresas suministradoras de la Concesionaria no podrá exceder al total efectivamente demandado por los clientes sometidos a regulación de precios de ésta en el respectivo mes;
+d) En cada Punto de Compra la Concesionaria determinará, a prorrata de la energía activa mensual facturada por el Adjudicatario en dicho mes respecto del total de los suministradores de la Concesionaria para el consumo de sus clientes sometidos a regulación de precios, los montos de energía reactiva que el Adjudicatario facturará en dicho mes; y
+e) En caso de tratarse de Suministros compartidos se aplicarán además los criterios que establece el Artículo 23 del presente reglamento.

@@ -1,0 +1,1 @@
+Artículo 31.- Las Bases serán elaboradas por las Concesionarias que soliciten el Suministro, en adelante, el "Licitante". Antes de su publicación, requerirán la aprobación de la Comisión, la cual podrá exigir su modificación con el objeto de dar cumplimiento a lo establecido en el Artículo 4° del presente reglamento.
