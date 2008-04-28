@@ -1,6 +1,0 @@
-MODIFICA RESOLUCION EXENTA Nº 98/2001
-Núm. 124 exenta.- Santiago, 10 de marzo de 2004.- Visto: Lo dispuesto en el artículo 1º de la Constitución Política de la República de Chile, artículo 3º de la Ley Nº 18.575 de Bases Generales de la Administración del Estado, la Ley Nº 18.059; los artículos 113 y 118 de la Ley Nº 18.290, de Tránsito; el decreto supremo Nº 83/85, del Ministerio de Transportes y Telecomunicaciones; la resolución Nº 59/85 de la misma Secretaría de Estado, la resolución exenta Nº 98, de 30 de marzo de 2001, modificada por las resoluciones exentas Nº 109/2001, 228/2002 y 113/2003, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana,
-Considerando:
-1. Que las diversas obras de infraestructura en actual ejecución, tanto las realizadas por el Metro S.A. como las efectuadas por las concesionarias de autopistas, están provocado una ostensible disminución en la capacidad vial de la ciudad de Santiago.
-2. Que para ampliar la capacidad vial de la ciudad de Santiago, reducida considerablemente por el impacto de las obras de infraestructura en actual ejecución, resulta necesario dejar sin efecto algunas de las restricciones que afectan la circulación del transporte privado de personas,
-Resuelvo:
