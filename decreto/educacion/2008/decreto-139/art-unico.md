@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a doña Cecilia García- Huidobro Modorer (RUT Nº 6.869.537-6) y a don Hugo Antonio Pirovich Battiza (RUT Nº 5.035.869-0), por el plazo legal de cuatro años, a contar del 15 de enero de 2008 y hasta el 14 de enero de 2012, como representantes de S.E. la Presidenta de la República en el Directorio del Consejo Nacional de la Cultura y las Artes.
