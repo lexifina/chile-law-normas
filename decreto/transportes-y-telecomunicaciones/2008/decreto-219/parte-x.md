@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Nueva Imperial, señal distintiva XQD -286, individualizada en la letra e) de los Vistos, cuyo titular era Fast Net Comunicaciones S.A.
