@@ -1,0 +1,1 @@
+Prohíbase la circulación de los vehículos de carga con más de dos ejes, provenientes desde el Norte por la Avenida Tomás Argomedo en el tramo comprendido entre las calles Jorge Ramírez y El Arenal, de la comuna de Quinta de Tilcoco.
