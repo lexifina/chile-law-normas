@@ -1,0 +1,3 @@
+Artículo transitorio. La presente ordenanza empezará a regir a contar del trigésimo día, contado desde la fecha de su publicación en el Diario Oficial.
+No obstante lo señalado precedente, las líneas de M. DE QUINTA NORMAL buses interprovinciales o rurales que operen actualmente en la comuna de Quinta Normal tendrán un plazo de 6 meses, a contar de la fecha de publicación de la presente ordenanza, para adecuar sus servicios a las disposiciones aquí establecidas.
+El Departamento de Relaciones Públicas, publicará en el Diario Oficial, lo señalado en el presente M. DE QUINTA NORMAL decreto alcaldicio.
