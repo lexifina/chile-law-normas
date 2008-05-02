@@ -1,0 +1,4 @@
+LEY NÚM. 20.263
+PERFECCIONA LA ADMINISTRACIÓN TRIBUTARIA Y ADUANERA PARA FACILITAR EL CUMPLIMIENTO TRIBUTARIO DE LOS CONTRIBUYENTES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
