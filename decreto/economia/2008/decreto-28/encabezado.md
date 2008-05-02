@@ -1,0 +1,6 @@
+ESTABLECE ORDEN DE SUBROGACIÓN QUE INDICA
+Núm. 28.- Santiago, 15 de febrero de 2008.- Vistos: Lo dispuesto en el artículo 32º Nº 6 y en el inciso 1º del artículo 35º, ambos de la Constitución Política de la República; en la letra a) del artículo 81º, del D.F.L. Nº 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y lo establecido en la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones.
+Considerando:
+1.- Que a fin de asegurar una mayor continuidad, eficiencia y eficacia en el ejercicio de las tareas que le corresponde ejecutar al Ministerio de Economía, Fomento y Reconstrucción, se hace necesario que el Subsecretario de Economía asuma la calidad de Ministro cada vez que el titular esté impedido por cualquier causa para ejercer dicho cargo, dado que el Subsecretario de Pesca tiene su domicilio en la ciudad de Valparaíso, hecho que, por consiguiente, dificulta o entorpece el adecuado desempeño de las tareas aludidas.
+2.- Que, conforme lo establecido en la letra a) del artículo 81º de la ley Nº 18.834, es posible establecer, por la autoridad facultada para hacer el nombramiento, un orden de subrogación distinto respecto de los cargos de exclusiva confianza, lo que se cumple en la especie,
+Decreto:
