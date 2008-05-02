@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Los contribuyentes podrán solicitar autorización para llevar contabilidad en moneda extranjera conforme a lo dispuesto en el número 2) del artículo 18 del Código Tributario, con aplicación al año comercial 2008, hasta el último día hábil del mes de mayo de 2008.
