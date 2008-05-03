@@ -1,0 +1,4 @@
+1º. Desígnase a Dn. Mario Jerez Espina, RUN 10.273.354-1, en el cargo de Director de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, en grado 2° EUS y con 35% de Asignación de Alta Dirección Pública, en calidad de titular a contar del 1º de febrero de 2008.
+2º. Déjase constancia que esta designación corresponde a la primera renovación del nombramiento original que se contiene en el decreto supremo Nº 39, de 28 de enero de 2005, del Ministerio de Salud, publicado en el Diario Oficial el 24 de agosto de 2005.
+3º. El desempeño de estas funciones está afecto a rendición de fianza y por razones de buen servicio la persona en referencia asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
+4º. Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud.
