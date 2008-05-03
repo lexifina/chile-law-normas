@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Voy a Cambiar el Mundo", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de julio y 15 de noviembre de 2007, otorgadas ante el Notario Público de Valparaíso don Marcos Andrés Díaz León.
