@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Carlos Fredy Böttner Arenas, RUN 5.979.640-2, en el cargo de Director del Servicio de Salud Metropolitano Norte, grado 2º EUS., 40% de asignación de responsabilidad superior, 75% de asignación de dirección superior, más la asignación profesional correspondiente, conforme al Art. 19º de la Ley Nº 19.185, en calidad de suplente, a contar del 3 de enero de 2008.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Dr. Böttner Arenas conserva el cargo de médico cirujano liberado de guardia, adicional en extinción, que sirve en calidad de titular en el Servicio de Salud Metropolitano Norte.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Metropolitano Norte.
