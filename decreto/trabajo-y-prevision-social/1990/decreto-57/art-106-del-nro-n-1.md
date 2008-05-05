@@ -1,0 +1,2 @@
+Artículo 106º. Junto con la designación de cada una de las personas a que se refiere el artículo precedente, deberá también designarse un miembro suplente, quien reemplazará al respectivo titular en caso de ausencia o impedimento de éste. Las personas que hayan sido nombradas como miembros suplentes deberán cumplir con los mismos requisitos y se regirán por las mismas normas que el respectivo miembro titular.
+El Superintendente de Pensiones dictará una resolución que dé cuenta de la conformación del Consejo Técnico de Inversiones, la que se publicará en el Diario Oficial.
