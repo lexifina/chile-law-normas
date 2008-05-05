@@ -1,0 +1,1 @@
+Artículo 103º. El Consejo Técnico de Inversiones a que se refiere el artículo 167 de la ley, deberá efectuar informes, propuestas y pronunciamientos respecto de las inversiones de los Fondos de Pensiones, y las demás funciones que establece la ley, con el objeto de procurar el logro de una adecuada rentabilidad y seguridad para los Fondos.
