@@ -16,3 +16,8 @@ TITULO VIII De los Fondos de Pensiones
 3. Traspasos que pueden efectuar los Pensionados
 TITULO X De la Garantía Estatal
 TITULO XI Del Bono de Reconocimiento
+Título XII Del Consejo Técnico de Inversiones
+Párrafo 1º De las funciones y atribuciones
+Párrafo 2º De los miembros del Consejo
+Párrafo 3º De la designación de los miembros del Consejo
+Párrafo 4º De las incompatibilidades e inhabilidades
