@@ -1,0 +1,1 @@
+Artículo 110º. Con a lo menos 15 días de anticipación a la fecha en que inicien sus funciones, las entidades llamadas a efectuar las designaciones a que se refiere el artículo 107º informarán a la Superintendencia de Pensiones el nombre de las personas designadas como miembros del Consejo, y sus respectivos suplentes.
