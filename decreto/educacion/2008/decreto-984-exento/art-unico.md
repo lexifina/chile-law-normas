@@ -1,0 +1,2 @@
+Artículo Único: Declárase Monumento Nacional en las categoría de Zona Típica la Hacienda Lo Vicuña y de Monumento Histórico la Capilla Lo Vicuña, ubicadas en la comuna de Putaendo, Provincia de San Felipe de Aconcagua, V Región de Valparaíso, delimitado cada Monumento por los siguientes polígonos, como se indica en el plano adjunto, que forma parte del presente decreto:
+Hacienda Lo Vicuña: A-B-C-D-E-F-G-H-I-J-K-L-M-A Capilla Lo Vicuña : 1-2-3-4-1
