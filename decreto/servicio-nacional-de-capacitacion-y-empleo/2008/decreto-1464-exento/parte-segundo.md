@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 1.761, de 27 de octubre de 2004 del Ministerio del Interior, que autorizó la circulación y exención del disco fiscal del vehículo del Ministerio Público asignado a la Fiscalía IV Región de Coquimbo, vehículo que será dado de baja.
