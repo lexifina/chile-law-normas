@@ -1,0 +1,2 @@
+Artículo Único: Autorízase la extracción desde el territorio nacional de las obras del pintor Juan Mauricio Rugendas, que a continuación se detallan, pertenecientes todas al Museo Nacional de Bellas Artes y al Museo Histórico Nacional, según se indica, para ser exhibidas en la exposición .CHILE Y JUAN MAURICIO RUGENDAS., que tendrá lugar en la ciudad de Augsburgo, Alemania, entre el 30 de abril y el 20 de julio de 2008:
+NOTA: VER DIARIO OFICIAL DE 06.05.2008, PAGINA 3
