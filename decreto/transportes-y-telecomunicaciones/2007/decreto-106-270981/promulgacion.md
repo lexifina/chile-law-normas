@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.- Belisario Velasco Baraona, Ministro del Interior.- José Goñi Carrasco, Ministro de Defensa Nacional.- Andrés Velasco Brañes, Ministro de Hacienda.- María Soledad Barría Iroumé, Ministra de Salud.- Cecilia Leiva Montenegro, Ministra de Agricultura (S).
+Lo que transcribo para su conocimiento.- Saluda a Ud., Roberto Vásquez Díaz, Jefe Depto. Administrativo (S).
