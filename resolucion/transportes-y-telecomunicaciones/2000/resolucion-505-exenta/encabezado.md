@@ -1,5 +1,4 @@
 FIJA NORMA TECNICA SOBRE REQUISITOS DE SEGURIDAD APLICABLES A LAS INSTALACIONES DE SERVICIOS DE TELECOMUNICACIONES QUE GENERAN ONDAS ELECTROMAGNETICAS
-(Resolución)
 Santiago, 5 de mayo de 2000.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 505 exenta.- Vistos:
 a) El decreto ley N°1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones;
