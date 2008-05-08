@@ -1,0 +1,1 @@
+SEGUNDA: En caso de existir antenas de servicios de telecomunicaciones que no cumplan con lo dispuesto en el artículo 3° de la presente norma, las entidades responsables de su cumplimiento dispondrán de plazo hasta el 31 de julio de 2009 para ajustarse a lo establecido en dicho artículo.
