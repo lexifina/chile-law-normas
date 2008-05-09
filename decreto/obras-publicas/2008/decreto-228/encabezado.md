@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA VOLUNTARIA Y DESIGNA EN CARGO DE SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS A PROFESIONAL QUE INDICA
+Núm. 228.- Santiago, 25 de marzo de 2008.- Vistos: Las facultades previstas en el Art. 32º, Nº 12 de la Constitución Política de la República; lo establecido en los Arts. 26º y 49º, incisos segundo y final, de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo previsto en los Arts.
+4º, 7º, letra b), 14º y 16º de la ley Nº18.834, según textos fijados por el D.F.L. MINSEGPRES Nº1-19.653, de 2000, y D.F.L. Nº 29, de 2004, del Ministerio de Hacienda, respectivamente; lo establecido en los Arts.
+61º y 62º del D.F.L. Nº 1-19.175, de 2005, del Ministerio del Interior, Orgánica Constitucional sobre Gobierno y Administración Regional; en el D.F.L. MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas, y habiéndose oído la opinión del Ministro de Obras Públicas respecto a la proposición emitida por el Intendente Regional de la X Región de Los Lagos,
+Decreto:
