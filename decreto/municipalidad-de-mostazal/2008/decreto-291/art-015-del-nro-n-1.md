@@ -1,0 +1,1 @@
+Artículo 15. Existirá un Registro de maestros especializados y seleccionados por la Administración del Cementerio de conformidad a los antecedentes que tengan para efectuar los trabajos señalados en el título precedente.

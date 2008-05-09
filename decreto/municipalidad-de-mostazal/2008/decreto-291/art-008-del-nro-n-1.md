@@ -1,0 +1,1 @@
+Artículo 8. En los casos en que se solicite la inhumación de un cadáver que no corresponda a una sepultura familiar, la autorización deberá realizarse personalmente por el propietario firmado un documento en la administración. En los casos en que el propietario no pueda hacerlo personalmente podrá realizarlo mediante un poder notarial especial.

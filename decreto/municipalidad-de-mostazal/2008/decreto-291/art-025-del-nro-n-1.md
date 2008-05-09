@@ -1,0 +1,1 @@
+Artículo 25. La supervisión y el control directo de los contratistas estarán asignados al funcionario encargado del Cementerio respectivo, el cual tendrá el apoyo de la Dirección de Obras Municipales para fiscalizar en caso de construcciones deficientes.
