@@ -1,0 +1,1 @@
+Artículo 18. Una copia actualizada de este Registro estará a cargo del Administrador de los Cementerios, quien será el responsable de la inscripción, manutención y vigencia. Este Registro tendrá duración un año podrá renovarse por igual período siempre y cuando se cumplan los requisitos generales y particulares para ser contratista de la Municipalidad de Mostazal.

@@ -1,0 +1,1 @@
+Artículo 28. La administración dispondrá, además, de personal de terreno especializado en realizar inhumaciones, exhumaciones, traslados, reducciones y otros. Fuera de estas actividades, ejecutarán labores de portería en la recepción y faenas en aseo y ornato.
