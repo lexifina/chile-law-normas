@@ -1,0 +1,1 @@
+Artículo 14.- Los artículos 11, 12 y 13 señalados no se aplicarán al combustible utilizado en pruebas experimentales temporales autorizadas por resolución exenta de la Superintendencia previa consulta a la Comisión Nacional del Medio Ambiente. El combustible que se utilice en dichas pruebas no podrá comercializarse en instalaciones de abastecimiento vehicular.

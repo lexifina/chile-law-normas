@@ -1,0 +1,1 @@
+Artículo 9º.- En las Regiones de Aysén y del General Carlos Ibáñez del Campo y de Magallanes y de la Antártica Chilena el valor máximo del punto de escurrimiento será de -9 ºC entre el 15 de abril y el 15 de septiembre de cada año, ambas fechas incluidas.

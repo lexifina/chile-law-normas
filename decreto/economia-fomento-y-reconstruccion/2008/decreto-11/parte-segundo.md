@@ -1,0 +1,1 @@
+Artículo segundo.- Intercálase, en el artículo 1º del decreto exento Nº 174, del Ministerio de Economía, Fomento y Reconstrucción, de 2001, a continuación de la expresión 'con igual objeto', la expresión 'con excepción de la mezcla con biodiesel', precedida de una coma (,).
