@@ -1,0 +1,1 @@
+Artículo 29. Por las funciones específicas que desarrolla, el personal del recinto cumplirá un horario de 44 horas semanales, de lunes a viernes. Las labores ejecutadas fuera de este horario se sujetarán al régimen que fije el Municipio.
