@@ -1,0 +1,1 @@
+Artículo 13. La Administración del Cementerio se reserva el derecho de autorizar o rechazar cualquier tipo de construcción o reparación si ésta no cumple con las normas de seguridad o no guarda relación con el entorno armónico y estético del resto del patio donde se construye. La Municipalidad o administración podrá establecer áreas de construcción en altura o subterráneos.

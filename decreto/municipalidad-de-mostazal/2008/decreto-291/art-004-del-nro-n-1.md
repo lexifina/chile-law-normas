@@ -1,0 +1,1 @@
+Artículo 4. Para los efectos de este reglamento se entenderá por Cementerio, el establecimiento destinado a la inhumación o la incineración de cadáveres o de restos humanos y a la conservación de cenizas provenientes de incineraciones.

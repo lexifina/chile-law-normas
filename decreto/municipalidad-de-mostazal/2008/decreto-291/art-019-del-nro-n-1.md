@@ -1,0 +1,1 @@
+Artículo 19. Para iniciar la construcción en una sepultura, su modificación o veredación, los interesados deberán presentar los antecedentes que acrediten su calidad de propietarios, límites exactos y dibujo de lo proyectado. En todo caso las obras deberán ser aprobadas previamente por el Municipio.

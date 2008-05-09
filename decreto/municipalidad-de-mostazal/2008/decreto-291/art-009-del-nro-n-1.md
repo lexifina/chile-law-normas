@@ -1,0 +1,1 @@
+Artículo 9. Para los efectos de iniciar la construcción de una sepultura ya sea bóveda, mausoleo o capilla deberá, además, contar con la autorización respectiva, haber cancelado los derechos correspondientes estipulados en la Ordenanza pertinente.

@@ -1,0 +1,1 @@
+Artículo 21. Para realizar trabajos de construcciones, reparaciones o ampliaciones, el interesado solicitará el permiso detallando la obra a ejecutar, a fin de determinar el valor de los derechos a pagar. Este trámite se realizará en la Dirección de Obras Municipales.

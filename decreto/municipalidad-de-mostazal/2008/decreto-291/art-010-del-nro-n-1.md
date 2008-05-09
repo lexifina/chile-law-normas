@@ -1,0 +1,1 @@
+Artículo 10. Para los efectos de realizar cualquier trabajo, ya sea construcción o reparación de una sepultura, nicho o mausoleo, el propietario deberá haber autorizado la construcción correspondiente.
