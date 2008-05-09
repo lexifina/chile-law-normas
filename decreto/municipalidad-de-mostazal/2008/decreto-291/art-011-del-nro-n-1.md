@@ -1,0 +1,1 @@
+Artículo 11. Desde el momento de hallarse terminada la construcción de una sepultura de familia, o desde su adquisición, en su caso, pesan sobre sus propietarios y familiares con derecho a sepultación en ella, la obligación de mantenerla en buen estado de conservación y aseo en conformidad con lo dispuesto en el artículo del R.G.C.

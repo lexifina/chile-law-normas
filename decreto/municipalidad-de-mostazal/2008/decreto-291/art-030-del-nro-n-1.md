@@ -1,0 +1,1 @@
+Artículo 30. El funcionario de terreno, para realizar su actividad, tendrá el siguiente equipo de seguridad, botas de goma de seguridad, traje de agua, overol, cotona, casco, guantes de goma y de algodón, máscara protectora de gases, etc.
