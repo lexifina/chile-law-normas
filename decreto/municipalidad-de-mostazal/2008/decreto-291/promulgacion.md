@@ -1,0 +1,1 @@
+La presente Ordenanza empezará a regir desde la dictación del decreto alcaldicio y desde su publicación en el Diario Oficial.- Mirenchu Beitía Navarrete, Alcaldesa.- Alejandra Salas Gómez, Secretaria Municipal (S).

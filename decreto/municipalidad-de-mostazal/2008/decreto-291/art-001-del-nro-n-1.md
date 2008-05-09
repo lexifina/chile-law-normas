@@ -1,0 +1,1 @@
+Artículo 1. El Cementerio administrado por la Municipalidad de Mostazal se encuentra ubicado en el sector Los Lagartos S/N, San Francisco de Mostazal, y depende de la Sección Cementerios de la Dirección de Obras Municipales.
