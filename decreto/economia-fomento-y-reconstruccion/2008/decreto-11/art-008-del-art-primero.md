@@ -1,0 +1,1 @@
+Artículo 8º.- En adición a las especificaciones indicadas para el biodiesel en el artículo 7º precedente, el proveedor de biodiesel deberá mantener a libre disposición del usuario información sobre los siguientes parámetros: punto de enturbiamiento (niebla) en grados Celsius, y los monodiglicéridos, diglicéridos y triglicéridos expresados en porcentaje másico.

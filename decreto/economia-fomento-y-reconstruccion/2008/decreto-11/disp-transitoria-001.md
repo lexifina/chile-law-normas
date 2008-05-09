@@ -1,0 +1,1 @@
+Artículo único transitorio.- Los métodos de ensayo para los parámetros señalados en los artículos 4º y 7º del presente decreto, deberán aprobarse por la Superintendencia dentro de los quince días siguientes a la publicación del presente decreto en el Diario Oficial.
