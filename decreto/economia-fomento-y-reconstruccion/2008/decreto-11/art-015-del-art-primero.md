@@ -1,0 +1,1 @@
+Artículo 15.- Las personas naturales y jurídicas que realicen las actividades de producción, importación, transporte, almacenamiento, distribución, mezcla y comercialización de biocombustibles y sus instalaciones, deberán inscribirse en un registro que para tal efecto establezca la Superintendencia.

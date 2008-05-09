@@ -1,0 +1,1 @@
+Artículo 1°. Para los efectos del presente decreto, bioetanol es el alcohol etílico anhidro desnaturalizado, para uso como combustible líquido, obtenido a partir de biomasa, según las especificaciones que se detallan en el artículo 4º del presente decreto.
