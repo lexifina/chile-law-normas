@@ -1,0 +1,1 @@
+Artículo 33. Todos los formularios que serán los utilizados en el Cementerio administrado por la Municipalidad de Mostazal, deberán ser aprobados en un Anexo a la presente Ordenanza, entrando en vigencia junto con la dictación de su decreto de aprobación o publicación en el Diario Oficial.
