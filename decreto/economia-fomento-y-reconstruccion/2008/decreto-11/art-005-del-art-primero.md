@@ -1,0 +1,1 @@
+Artículo 5°.- Para los efectos del presente decreto, biodiesel es todo combustible líquido compuesto por una mezcla de ésteres alquílicos obtenidos a partir de aceites vegetales, grasa animal o aceite comestible usado, según las especificaciones que se detallan en el artículo 7º del presente decreto.
