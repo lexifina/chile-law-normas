@@ -1,0 +1,1 @@
+Artículo 16. Sin perjuicio de lo indicado en el artículo anterior, si algún propietario desea contratar para algún trabajo un maestro no inscrito en el registro mencionado, podrá hacerlo bajo su exclusiva responsabilidad. Con todo, el encargado de la obra está obligado a cumplir con todas las exigencias para este tipo de faena, según lo determine la Administración del Cementerio.
