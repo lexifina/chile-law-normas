@@ -1,0 +1,1 @@
+Artículo 2°. La desnaturalización del alcohol etílico deberá realizarse según la reglamentación vigente para alcoholes etílicos del Servicio Agrícola y Ganadero, con gasolina automotriz que cumpla con las normativas vigentes.
