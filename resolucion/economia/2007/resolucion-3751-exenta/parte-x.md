@@ -30,27 +30,18 @@ Organización Ene-Jun Jul-Dic Total
 Asociaciones de Armadores
 Artesanales de la Décima
 Región A.G., Registro de
-Asociación Gremial 156-10 14.254 3.564 17.818
+Asociación Gremial 156-10 19.322 4.831 24.153
 Asociación de Armadores
 Cerqueros de Chiloé A.G.,
 Registro de Asociaciones
-Gremiales 3532 898 224 1.122
+Gremiales 3532 1.217 304 1.521
 Sindicato de Armadores y
-Tripulantes Cerqueros de la
-Isla de Chiloé, Registro
-Sindical Único 10.04.214 404 101 505
-Sindicato de Trabajadores
-Independientes Pescadores
-Artesanales Caleta San
-Rafael, Registro Sindical
-Único 10.01.0573 1.150 288 1.438
-Pescadores artesanales no
-afiliados a las organizaciones
-de pescadores artesanales
-antes individualizadas, sea
-que estén afiliados a otras
-organizaciones o no integren
-ninguna organización 192 48 240
+Tripulantes Cerqueros de la Isla de Chiloé, Registro
+Sindical Único 10.04.214 548 137 685
+Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical
+Único 10.01.0573 1.559 390 1.949
+Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren
+ninguna organización 260 65 325
 C) Pesquería artesanal de Jurel
 Organización Ene-Mar Abr-Jun Jul-Sep Oct-Dic Total
 Asociaciones
