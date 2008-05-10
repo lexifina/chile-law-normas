@@ -23,7 +23,7 @@ del Puerto de San
 Antonio Asociación
 Gremial, Registro de
 Asociaciones Gremiales
-Nº 2510 2.073 244 122 2.439
+Nº 2510 2.811 330 165 3.306
 Pescadores artesanales
 no afiliados a las
 organizaciones de
@@ -32,7 +32,7 @@ antes individualizadas,
 sea que estén afiliados
 a otras organizaciones
 o no integren ninguna
-organización 951 112 56 1.119
+organización 1.289 152 76 1.517
 C) Pesquería artesanal de Jurel
 Organización Ene-Mar Abr-Jun Jul-Sep Oct-Dic Final
 Armadores
