@@ -40,12 +40,12 @@ Asociación de Armadores
 Cerqueros de Valdivia
 ACERVAL A.G., Registro de
 Asociaciones Gremiales
-207-10 10.240 1.205 602 12.047
+207-10 13.881 1.633 816 16.330
 Sindicato de Trabajadores Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical Único
-10.02.0409 17.760 2.089 1.044 20.893
+10.02.0409 24.073 2.832 1.416 28.321
 Sindicato de Pescadores
 y Armadores Artesanales
 Cerqueros de Valdivia,
@@ -56,7 +56,7 @@ Armadores Cerqueros de
 la Región de Los Ríos
 - ACER A.G., Registro de
 Asociación Gremial
-3793 de 2007 9.114 1.072 536 10.722
+3793 12.354 1.453 727 14.534
 Pescadores artesanales
 no afiliados a las
 organizaciones de
@@ -65,7 +65,7 @@ antes individualizadas,
 sea que estén afiliados
 a otras organizaciones
 o no integren ninguna
-organización 940 111 56 1.107
+organización 1.274 150 75 1.499
 C) Pesquería artesanal de Jurel:
 Organización Ene- Abr- Jul- Oct- Total
 Mar Jun Sep Dic
