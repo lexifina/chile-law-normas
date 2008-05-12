@@ -1,0 +1,4 @@
+1. Ordenar a la propietaria Irelva Elisa Barrales Araya, o quien sus derechos represente, la construcción de muro de contención considerado en proyecto aprobado bajo el Permiso de Obra Nueva Nº1856-1987 en la propiedad Rol de Avalúo Nº4657-83, ubicada en calle Oxalix Nº153, Jardín del Mar, Reñaca, obra que cuenta con el patrocinio como profesional responsable al arquitecto Rodrigo Vargas Garrido.
+2. Se concede un plazo de 45 días a contar de la presente fecha, en el cual deberán realizar la obra faltante y proveer a esta D.O.M. de la solicitud de recepción de las obras autorizadas.
+3. Sin perjuicio de lo expuesto deberán adoptar las medidas de seguridad a objeto de precaver cualquier daño a la propiedad vecina y sus moradores.
+4. Dejar constancia que el incumplimiento de lo ordenado será causal suficiente para aplicar las sanciones y resoluciones que establece la legislación vigente sobre la materia.
