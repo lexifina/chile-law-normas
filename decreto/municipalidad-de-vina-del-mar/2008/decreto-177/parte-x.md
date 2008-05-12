@@ -1,0 +1,3 @@
+I.- Declárase la inhabilidad del inmueble ubicado en calle Oxálix Nº 153, Jardín del Mar, Reñaca, emplazado en predio Rol de Avalúo Nº 4657-83, de propiedad de doña Irelva Elisa Barrales Araya, el que cuenta con Permiso Obra Nueva Nº 1856-1987, pero, a la fecha, no tiene recepción de obras, faltando por construir muro de contención en sector afectado por corte de terreno, que realizaron al levantar esta edificación.
+II.- Establécese que la inhabilidad será inmediata, una vez efectuada la notificación del presente decreto se mantendrá hasta que se construya el muro de contención y se obtenga la recepción final de la obra.
+III.- Notifíquese el presente decreto por el Secretario Municipal de conformidad con las normas vigentes.
