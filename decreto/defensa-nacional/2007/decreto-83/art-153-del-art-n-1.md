@@ -1,0 +1,1 @@
+Artículo 153.- Las personas naturales o jurídicas que necesiten trasladar armas y municiones sin poseer permiso para portarlas ni para transportarlas, deberán solicitar previamente una Guía de Libre Tránsito ante la Autoridad Fiscalizadora correspondiente al lugar donde se encuentran inscritas las armas.

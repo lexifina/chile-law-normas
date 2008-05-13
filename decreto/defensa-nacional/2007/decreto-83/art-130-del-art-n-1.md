@@ -1,0 +1,1 @@
+Artículo 130.- La Dirección General o las Autoridades Fiscalizadoras, en su caso, deberán dar respuesta por escrito y a la brevedad a los requerimientos del Poder Judicial y del Ministerio Público, tanto a la consulta como a su respuesta.

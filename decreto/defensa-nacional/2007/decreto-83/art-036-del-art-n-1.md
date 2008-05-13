@@ -1,0 +1,1 @@
+Artículo 36.- El Ministro de Defensa Nacional podrá autorizar la fabricación, por parte de industrias privadas, de los elementos considerados de posesión prohibida para los particulares, solamente para ser destinados a las instituciones autorizadas en el artículo tercero de la ley o su exportación acorde con las convenciones internacionales ratificadas por Chile.

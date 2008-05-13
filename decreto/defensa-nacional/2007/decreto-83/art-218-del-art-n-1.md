@@ -1,0 +1,1 @@
+Artículo 218.- Las empresas o contratistas que explotan en beneficio propio una pertenencia minera, deberán solicitar su inscripción como Consumidor Habitual de Explosivos y legalizar el o los Almacenes de Explosivos ante la Autoridad Fiscalizadora correspondiente a la jurisdicción del lugar donde se encuentra la faena.

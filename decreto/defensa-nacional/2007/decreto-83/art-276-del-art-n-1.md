@@ -1,0 +1,1 @@
+Artículo 276.- En caso de tempestad eléctrica, el vehículo deberá detenerse en un lugar despoblado, retirándose las personas que lo tienen a su cargo, a un sitio a cubierto de los riesgos de una posible explosión.

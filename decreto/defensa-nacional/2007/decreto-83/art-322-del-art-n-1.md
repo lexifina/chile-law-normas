@@ -1,0 +1,1 @@
+Artículo 322.- Las armas, municiones y demás elementos sujetos a control por la ley 17.798, que sean almacenados para efectos de análisis, certificación técnica, custodia, comiso u otra actividad, deberán contar con todas las medidas de seguridad en su almacenamiento.

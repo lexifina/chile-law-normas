@@ -1,0 +1,1 @@
+Artículo 105.- Si los contratos de comodato son celebrados entre empresas agrícolas, salmoneras u otras que deban controlar fauna dañina y no tengan acreditado un servicio de Vigilantes Privados, las armas no podrán ser utilizadas en labores de seguridad y protección y sólo se autorizarán escopetas cuyo funcionamiento sea de repetición o tiro a tiro.

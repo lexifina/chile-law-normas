@@ -1,0 +1,2 @@
+Artículo 275.- La carga máxima admisible para el transporte de elementos explosivos en camión será de 30 toneladas. Cualquiera sea su cantidad dentro de este límite, deberá estar firmemente estibada y asegurada en el vehículo, evitando golpes y fricciones entre los envases de los explosivos. Además deberá estar cubierta con una lona gruesa incombustible que la proteja del sol, lluvia, humedad o chispas que puedan afectarla.
+Los explosivos no podrán ser transportados en camiones con remolque de ningún tipo.

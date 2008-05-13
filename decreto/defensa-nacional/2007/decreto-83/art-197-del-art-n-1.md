@@ -1,0 +1,1 @@
+Artículo 197.- Aquellos Deportistas Calificados que al momento de revalidar su inscripción, no se encuentren en actividad de alta competencia deportiva, deberán transferir sus armas o inscribirse como Coleccionistas y regirse bajo las condiciones que establece este tipo de inscripción.

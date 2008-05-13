@@ -1,0 +1,1 @@
+Artículo 310.- Todos los artificios pirotécnicos o productos sujetos a control usados en interiores y para producir efectos especiales en escenarios, se deben encontrar clasificados en el grupo N°3 cumpliendo con lo establecido en el presente Reglamento.

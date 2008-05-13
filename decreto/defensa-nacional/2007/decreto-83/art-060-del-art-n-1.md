@@ -1,0 +1,1 @@
+Artículo 60.- Toda persona natural o jurídica que desee importar, internar o exportar elementos sujetos a control, deberá solicitar directamente autorización a la Dirección General o a través de las Autoridades Fiscalizadoras, conforme a los documentos que se detallan en el presente Reglamento.

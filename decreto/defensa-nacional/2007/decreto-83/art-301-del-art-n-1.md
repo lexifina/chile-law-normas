@@ -1,0 +1,1 @@
+Artículo 301.- Por cada elemento que se inscriba para ser fabricado, se deberá presentar ante la Autoridad Fiscalizadora una ficha técnica y las hojas de datos de seguridad, en que se especifiquen las características técnicas del Artificio Pirotécnico conforme a las normas chilenas oficiales. Estos antecedentes serán remitidos al Banco de Pruebas de Chile.

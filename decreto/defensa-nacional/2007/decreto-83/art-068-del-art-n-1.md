@@ -1,0 +1,1 @@
+Artículo 68.- La Resolución para Exportar sólo habilita para sacar del país las armas, explosivos y elementos consignados en ella. El control de los aspectos referidos al comercio exterior, son de competencia del Servicio Nacional de Aduanas.
