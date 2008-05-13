@@ -1,0 +1,1 @@
+Artículo 128.- La munición destinada a la instalación de prueba debe ser usada sólo en este recinto, existiendo prohibición absoluta de venta o empleo fuera de éste, responsabilidad que recaerá en el representante legal de la instalación.

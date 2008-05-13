@@ -1,0 +1,1 @@
+Artículo 191.- Las personas que se encuentren inscritas como coleccionistas deberán dar cumplimiento a las medidas de seguridad antes indicadas, para lo cual la Autoridad Fiscalizadora al momento de la renovación de la inscripción, deberá verificar su implementación.

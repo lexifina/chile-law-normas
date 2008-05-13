@@ -1,0 +1,1 @@
+Artículo 202.- Las características de los elementos a que se refiere este capitulo serán determinadas por el Banco de Pruebas de Chile, el que analizará las muestras proporcionadas por los comerciantes sobre la base de las tablas de muestreo de las normas chilenas.

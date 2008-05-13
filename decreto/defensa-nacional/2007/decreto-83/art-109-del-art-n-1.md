@@ -1,0 +1,1 @@
+Artículo 109.- Cada vez que se ponga término a un contrato de comodato celebrado entre la empresa y un funcionario, ésta deberá informar dentro del plazo de cinco días, a través de la Autoridad Fiscalizadora, con el fin de ser registrado en la base de datos de la Dirección General.

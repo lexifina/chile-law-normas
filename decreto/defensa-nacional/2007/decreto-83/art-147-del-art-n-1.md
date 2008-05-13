@@ -1,0 +1,1 @@
+Artículo 147.- Los Permisos de Transporte de armas para uso deportivo y de caza en ningún caso constituirán autorización para portar el arma. Estas deberán ser trasladadas al lugar en que se realiza la actividad deportiva o de caza descargadas y en sus respectivas cajas, estuches o fundas.

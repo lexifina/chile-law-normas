@@ -1,0 +1,1 @@
+Artículo 219.- Toda persona natural o jurídica, que por la naturaleza de sus actividades deba utilizar productos químicos que se encuentren sometidos a control, para los efectos de este Reglamento, serán considerados Consumidores de Productos Químicos.

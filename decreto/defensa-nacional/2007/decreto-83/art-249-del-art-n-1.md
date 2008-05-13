@@ -1,0 +1,1 @@
+Artículo 249.- Con estos documentos, la Autoridad Fiscalizadora coordinará con la empresa o persona encargada de los trabajos una visita al lugar donde se realizarán las tronaduras, verificando en el terreno los antecedentes entregados.

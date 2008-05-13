@@ -1,0 +1,2 @@
+Artículo 131.- La Dirección General de Movilización Nacional proporcionará a Carabineros de Chile y Policía de Investigaciones de Chile, acceso permanente a la base de datos, para consultas del registro nacional de armas.
+Sólo tendrán acceso a esta información los funcionarios designados por cada Institución y que deben corresponder a los grados de Oficiales Superiores y Prefectos, que cuenten con su respectiva clave de acceso.

@@ -1,0 +1,1 @@
+Artículo 119.- La capacidad máxima en cada local de venta y almacenamiento de armas, municiones, pólvora y otros elementos similares sujetos a control, será propuesto a la Dirección General para su aprobación por la Autoridad Fiscalizadora.

@@ -1,0 +1,1 @@
+Artículo 63.- Si la cantidad de elementos sujetos a control solicitados a Internar es inferior a lo que señala la Resolución de Importación, el saldo podrá completarse por única vez en un plazo de 120 días posteriores a aquella internación, requiriéndose para ello una nueva Resolución para internar.

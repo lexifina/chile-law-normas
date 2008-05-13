@@ -1,0 +1,3 @@
+Artículo 184.- Toda persona natural o jurídica que requiera inscribir más de dos armas de colección, deberá estar previamente inscrita en el registro de coleccionistas de armas de fuego.
+A esta inscripción podrán optar quienes se encuentren en posesión de armas antiguas o de aquellas que por su valor histórico, diseño especial, línea secuencial de fabricación, mecanismos especiales u otros aspectos que merezcan ser calificados como tales. Las armas podrán mantener las características y estado original de fabricación.
+No obstante lo anterior, las armas que sean inscritas para colección deberán corresponder a las permitidas por la Ley.
