@@ -1,0 +1,1 @@
+Artículo 298.- Los fabricantes de Artificios Pirotécnicos deberán considerar en su proceso de fabricación a personal debidamente calificado y autorizado por la Autoridad Fiscalizadora como Manipuladores de Artificios Pirotécnicos. Este personal deberá cumplir con los requisitos establecidos en el presente reglamento.

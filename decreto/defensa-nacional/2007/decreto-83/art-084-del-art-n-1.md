@@ -1,0 +1,1 @@
+Artículo 84.- En caso que un Padrón de Inscripción se extravíe o deteriore, el poseedor del arma u otra persona que ésta designe, mediante un poder notarial, deberá solicitar una copia de padrón, en cualquier Autoridad Fiscalizadora del país.

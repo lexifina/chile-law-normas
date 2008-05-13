@@ -1,0 +1,1 @@
+Artículo 149.- Este permiso tendrá una duración de dos años, contados desde la fecha en que fue otorgado. La Dirección General y Autoridades Fiscalizadoras podrán en virtud de una resolución fundada, denegar, suspender, condicionar o limitar este permiso.

@@ -1,0 +1,1 @@
+Artículo 104.- Las personas jurídicas o naturales que tengan autorizado el servicio de Vigilantes Privados, deberán llevar un registro diario, en que conste: nombre del receptor del arma, identificación del arma, hora de entrega y devolución, y firma del vigilante.

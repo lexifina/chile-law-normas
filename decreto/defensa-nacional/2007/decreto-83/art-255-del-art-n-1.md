@@ -1,0 +1,1 @@
+Artículo 255.- Los Almacenes de Explosivos deberán estar cercados en un radio de 25 metros por una malla o cerco de alambre con una altura mínima de 2,40 mts., con puerta y candado; la llave se mantendrá en poder del personal de vigilancia o de seguridad.

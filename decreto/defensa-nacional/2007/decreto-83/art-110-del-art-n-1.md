@@ -1,0 +1,1 @@
+Artículo 110.- Los contratos de comodato de los Bancos e Instituciones financieras deberán ser suscritos ante Notario Público y deberán contener un listado de armas inscritas por la entidad y la relación de vigilantes privados requeridos conforme al Estudio de Seguridad aprobado por Carabineros de Chile.

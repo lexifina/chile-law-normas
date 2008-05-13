@@ -1,0 +1,1 @@
+Artículo 311.- Los Artificios Pirotécnicos clasificados en el grupo N° 3 son aquellos destinados a presentar espectáculos, los que por su magnitud y efectos, sólo pueden ser manipulados por personal especializado, teniendo como objetivo, que los elementos no representen riesgo al público.

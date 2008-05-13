@@ -1,0 +1,2 @@
+Artículo 163.- Los representantes legales de las empresas que cuenten con Vigilantes Privados y necesiten trasladar armas y municiones para prácticas o examen de tiro, deberán solicitar ante la Autoridad Fiscalizadora una Guía de Libre Tránsito, acompañando fotocopia de documento otorgado por Carabineros de Chile, en que conste esta actividad y la fecha y lugar donde se realizará .
+Esta Guía de Libre Tránsito tendrá una vigencia de 15 días corridos.

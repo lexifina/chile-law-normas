@@ -1,0 +1,1 @@
+Artículo 29.- La Dirección General suspenderá o revocará las autorizaciones otorgadas para la instalación y funcionamiento de ellas, si se establece que no se cumplen íntegramente las condiciones que fueron impuestas para su construcción u operación.

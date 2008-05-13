@@ -1,0 +1,2 @@
+Artículo 146.- Las armas inscritas a nombre de Representaciones Diplomáticas podrán ser usadas en Seguridad y Protección, pudiendo otorgarse este tipo de permisos de porte de arma, para aquellos funcionarios que se encuentren desempeñando labores de seguridad y que por motivos de trabajo sea necesario portarlas fuera del bien raíz en que se encuentra inscrita el arma.
+Para la renovación de los permisos de Porte de Armas de Defensa Personal y de Seguridad y Protección, se cumplirán los mismos requisitos de una solicitud por primera vez.

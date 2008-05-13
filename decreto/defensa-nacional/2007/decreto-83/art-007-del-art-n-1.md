@@ -1,0 +1,1 @@
+Artículo 7.- Las actividades relacionadas con el control de las armas y elementos, sólo podrán ser desempeñadas por personas que posean los conocimientos y preparación que amerite cada actividad, ofrezcan suficientes garantías personales y que cuenten con los requisitos establecidos en el presente Reglamento.

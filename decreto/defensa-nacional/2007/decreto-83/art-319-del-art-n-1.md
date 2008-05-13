@@ -1,0 +1,1 @@
+Artículo 319.- En toda actuación se deberá cancelar la tasa de derechos vigente a la fecha que se efectúa el trámite, y sólo quedarán exentas aquellas que expresamente se especifican en el presente Reglamento.

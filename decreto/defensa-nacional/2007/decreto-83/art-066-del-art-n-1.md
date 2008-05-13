@@ -1,0 +1,1 @@
+Artículo 66.- Las personas naturales o jurídicas que deseen exportar en forma definitiva o temporal, podrán solicitar el permiso directamente en la Dirección General, o por intermedio de las Autoridades Fiscalizadoras.

@@ -1,0 +1,1 @@
+Artículo 33.- La Autoridad Fiscalizadora remitirá las muestras, prototipos y documentación al Banco de Pruebas de Chile u otro organismo designado por la Dirección General, para el informe de calidad.
