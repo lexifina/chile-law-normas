@@ -1,0 +1,1 @@
+Artículo 227.- El examen de conocimientos para los Manipuladores independientes de Productos Químicos y Artificios Pirotécnicos será propuesto a la Dirección General por el IDIC., en su calidad de Banco de Pruebas de Chile.

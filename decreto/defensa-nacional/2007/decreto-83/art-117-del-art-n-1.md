@@ -1,0 +1,1 @@
+Artículo 117.- Las personas jurídicas que deseen entregar armas en consignación, deberán previamente solicitar se ponga término a los contratos de comodato autorizados por la Dirección General de Movilización Nacional.

@@ -1,0 +1,1 @@
+Artículo 201.- Los comerciantes remitirán mensualmente, durante los cinco primeros días de cada mes el Informe mensual de Movimiento Comercial a la Autoridad Fiscalizadora con jurisdicción donde se encuentra inscrito el local comercial.

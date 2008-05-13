@@ -1,0 +1,1 @@
+Artículo 232.- Las instalaciones destinadas al almacenamiento de explosivos, artificios o sustancias químicas utilizadas como materias primas en su elaboración, sólo podrán ser ubicadas en los lugares permitidos por la Municipalidad correspondiente y acorde con los respectivos instrumentos de planificación territorial.

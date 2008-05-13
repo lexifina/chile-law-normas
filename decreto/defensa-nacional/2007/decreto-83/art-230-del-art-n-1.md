@@ -1,0 +1,1 @@
+Artículo 230.- Para renovar la Licencia de Programador Calculista y de Manipulador, el usuario deberá concurrir a la Autoridad Fiscalizadora del lugar,presentando Certificado de Antecedentes para Fines Especiales y una foto tamaño carné con nombre y RUN. En caso de no renovar en el plazo estipulado deberá presentar todos los antecedentes como una nueva inscripción.

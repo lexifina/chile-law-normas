@@ -1,0 +1,4 @@
+Artículo 81.- Las personas que deseen adquirir, tener o poseer más de dos armas, deberán inscribirse en alguno de los siguientes registros:
+a) Coleccionistas, quienes podrán poseer la cantidad de armas permitidas que estén en condiciones de mantener bajo adecuadas medidas de seguridad, lo que será determinado por las respectivas Autoridades Fiscalizadoras. Estas armas podrán mantenerse con sus características y estado original.
+b) Deportista o cazador, a quien se autoriza la inscripción de hasta seis armas para dichos fines.
+c) En caso que un deportista o cazador por las disciplinas que practique, nivel de competición u otros motivos, necesite poseer una mayor cantidad de armas de fuego, o consumir una mayor cantidad de munición, deberá solicitar a través de la Autoridad Fiscalizadora a la Dirección General, la inscripción como Deportista Calificado.

@@ -1,0 +1,1 @@
+Artículo 222.- Para almacenar los productos químicos, los Consumidores Habituales deberán contar con instalaciones o bodegas que reúnan las condiciones de seguridad y dispongan de adecuada vigilancia y control, medidas que deben ser controladas por la Autoridad Fiscalizadora.

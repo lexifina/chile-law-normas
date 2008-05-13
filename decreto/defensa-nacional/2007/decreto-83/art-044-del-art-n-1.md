@@ -1,0 +1,1 @@
+Artículo 44.- Los importadores, exportadores, fabricantes y reparadores, además de su inscripción como tales, deberán inscribirse como comerciantes o consumidores habituales, si los productos que importan o reparan son destinados a la venta en el mercado nacional, internacional o propio consumo.

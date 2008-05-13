@@ -1,0 +1,1 @@
+Artículo 290.- Para ejercer sus actividades específicas, los importadores, exportadores, fabricantes y comerciantes de Artificios Pirotécnicos deberán cumplir con los requisitos establecidos en el título cuarto del presente reglamento.

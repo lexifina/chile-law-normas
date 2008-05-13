@@ -1,0 +1,1 @@
+Artículo 145.- Este permiso podrá ser solicitado sólo para Vigilantes Privados, y en ningún caso podrá ser otorgado para guardias, nocheros, rondines, porteros o cualquier otra persona que cumpla actividades de protección, control o vigilancia.

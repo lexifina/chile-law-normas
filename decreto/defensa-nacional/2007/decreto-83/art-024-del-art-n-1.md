@@ -1,0 +1,1 @@
+Artículo 24.- Las plantas deberán dar cumplimiento a las disposiciones de distancia de seguridad, vigilancia y control administrativo de Almacenes de Explosivos, establecidos en el Título Sexto capítulo IV del presente reglamento.

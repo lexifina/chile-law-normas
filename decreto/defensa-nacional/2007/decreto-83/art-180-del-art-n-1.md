@@ -1,0 +1,1 @@
+Artículo 180.- En caso que la renovación de inscripción de una Máquina Recargadora no se efectúe en la fecha que corresponde, la Autoridad Fiscalizadora deberá tomar las medidas administrativas o denuncios judiciales que procedan.
