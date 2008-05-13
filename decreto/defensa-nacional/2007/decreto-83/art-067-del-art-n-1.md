@@ -1,0 +1,1 @@
+Artículo 67.- La Resolución para Exportar servirá por una sola vez y tendrá una vigencia de seis meses a contar de la fecha de su otorgamiento. Cumplido dicho plazo, quedará nula, debiendo solicitarse una nueva.

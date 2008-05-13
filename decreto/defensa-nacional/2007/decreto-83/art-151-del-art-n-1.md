@@ -1,0 +1,1 @@
+Artículo 151.- Los Clubes de Tiro deberán retirar la credencial, cuando un socio se retire o deje de pertenecer a éste. Además deberán enviar trimestralmente en los meses de Enero, Abril, Julio y Octubre a la Autoridad Fiscalizadora una relación actualizada de sus socios.

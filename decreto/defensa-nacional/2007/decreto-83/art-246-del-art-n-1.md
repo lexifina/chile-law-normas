@@ -1,0 +1,1 @@
+Artículo 246.- Estos camiones fábricas o cargadores serán autorizados por la Dirección General mediante una resolución, la cual tendrá una vigencia de un año calendario y serán controlados durante su operación por la Autoridad Fiscalizadora con jurisdicción sobre el lugar de la faena.

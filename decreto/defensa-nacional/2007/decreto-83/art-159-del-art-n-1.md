@@ -1,0 +1,1 @@
+Artículo 159.- Las armas inscritas entregadas por personas naturales o jurídicas en consignación, deberán ser trasladadas hasta las casas comerciales con su respectiva Guía de Libre Tránsito. Una fotocopia de este documento permanecerá con el arma y tendrá una vigencia de 30 días corridos.

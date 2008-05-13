@@ -1,0 +1,1 @@
+Artículo 8.- Las sociedades, empresas y personas naturales extranjeras que se dediquen en el territorio nacional a cualquiera de las actividades normadas en la Ley 17.798 y en este Reglamento, deberán desempeñarse en conformidad a la normativa vigente.

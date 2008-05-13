@@ -1,0 +1,1 @@
+Artículo 231.- En toda actividad que se requiera el uso de explosivos, deberá contarse con las instalaciones adecuadas para el almacenamiento de éstos, y de las materias primas necesarias para su obtención si el explosivo se fabrica en el lugar de la faena.

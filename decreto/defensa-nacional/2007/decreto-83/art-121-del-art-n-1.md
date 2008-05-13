@@ -1,0 +1,1 @@
+Artículo 121.- El Depósito General de Armas y los Depósitos de las Autoridades Fiscalizadoras de Regiones que cuenten con capacidad, podrán guardar armas y municiones de importadores y comerciantes que voluntariamente lo soliciten.

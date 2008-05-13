@@ -1,0 +1,2 @@
+Artículo 186.- La Inscripción como Coleccionista deberá ser renovada cada cinco años contados desde la fecha de la inscripción. Aquellas personas que ya se encuentran inscritas tendrán un plazo de 180 días para cumplir con los nuevos requisitos fijados por el presente reglamento.
+La Autoridad Fiscalizadora antes de entregar la tarjeta de renovación de la inscripción, deberá coordinar con el poseedor o tenedor de las armas, con el objeto de verificar en el bien raíz donde éstas se encuentran inscritas, las medidas de seguridad, almacenamiento y cantidades autorizadas.

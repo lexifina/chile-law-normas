@@ -1,0 +1,1 @@
+Artículo 260.- Al menos una vez al año las Autoridades Fiscalizadoras Regionales, controlarán con la Autoridad Local correspondiente, la ubicación y distancias de seguridad de los polvorines, enviando una copia de esta inspección a la D.G.M.N.

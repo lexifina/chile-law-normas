@@ -1,0 +1,1 @@
+Artículo 265.- La destrucción de fulminantes, estopines, o detonadores, de naturaleza sensible a los golpes, fricciones y chispas de cualquier origen, se materializará recubriéndolos con arena u otro material similar, e inflamándolos con un detonador eléctrico o de mecha.
