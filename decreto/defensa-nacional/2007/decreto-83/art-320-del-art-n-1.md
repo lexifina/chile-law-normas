@@ -1,0 +1,1 @@
+Artículo 320.- Las Autoridades Fiscalizadoras deberán solicitar a los usuarios de las diferentes actuaciones, sólo la documentación dispuesta en el presente Reglamento. La Dirección General será el único organismo autorizado mediante una Resolución fundada, para requerir nuevos antecedentes o complementar los ya existentes.

@@ -1,0 +1,1 @@
+Artículo 42.- Aprobada la solicitud por la Dirección General, las Autoridades Fiscalizadoras procederán a entregar al interesado una copia de la resolución que autoriza la inscripción en el registro nacional.

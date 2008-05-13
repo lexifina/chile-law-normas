@@ -1,0 +1,1 @@
+Artículo 132.- El acceso a la base de datos a través del sistema de consultas por parte de los organismos mencionados en el artículo anterior, se otorgará con fines de prevención e investigación de delitos, quedando prohibido el uso de esta información para fines distintos a los indicados.

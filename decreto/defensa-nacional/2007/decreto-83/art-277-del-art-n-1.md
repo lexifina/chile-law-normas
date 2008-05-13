@@ -1,0 +1,1 @@
+Artículo 277.- La alimentación del personal a cargo del vehículo en lo posible será llevada por cada persona. Las detenciones para alimentación o descanso se hará en lugares donde no exista peligro para personas, edificios o instalaciones, y en ningún momento se podrá dejar sin vigilancia el vehículo y su carga.

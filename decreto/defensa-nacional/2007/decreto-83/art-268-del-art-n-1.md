@@ -1,0 +1,1 @@
+Artículo 268.- Al momento de solicitar la Guía de Libre Tránsito, el interesado deberá hacer entrega de una copia a la Autoridad Fiscalizadora correspondiente, de la hoja de Datos de Seguridad, establecida en la norma chilena oficial NCh 2245 Of. 93.

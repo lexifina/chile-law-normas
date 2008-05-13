@@ -1,0 +1,1 @@
+Artículo 321.- Cuando personal de las Autoridades Fiscalizadoras deban concurrir a una inspección, presentarán una resolución firmada por la Autoridad Fiscalizadora o jefe del departamento de Control de Armas y Explosivos, la cual deberá consignar la autorización para realizar esta actividad.

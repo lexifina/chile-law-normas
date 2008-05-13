@@ -1,0 +1,1 @@
+Artículo 299.- Se desempeñará como supervisor en el proceso de fabricación de los Elementos Pirotécnicos, un Manipulador de Artificios Pirotécnicos inscrito y capacitado en prevención de riesgos y control de calidad, para lo cual la empresa certificará dichos conocimientos ante la Autoridad Fiscalizadora.

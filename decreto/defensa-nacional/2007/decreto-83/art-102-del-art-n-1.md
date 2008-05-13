@@ -1,0 +1,1 @@
+Artículo 102.- Cada vigilante privado podrá recibir en comodato todas las armas que autorice la Dirección General, no pudiendo exceder el número de 20 por vigilante, las cuales deben encontrarse inscritas en el lugar correspondiente donde cumple sus funciones. El vigilante puede portar sólo una cada vez.

@@ -1,0 +1,1 @@
+Artículo 48.- Previamente a cada convención, las personas naturales o jurídicas, cumpliendo con los requisitos dispuestos para cada actuación, solicitarán a la Autoridad Fiscalizadora la autorización para realizarla, otorgando ésta una Autorización de Compra que caducará dentro del plazo de 10 días corridos, a contar de la fecha de su recepción por el interesado.

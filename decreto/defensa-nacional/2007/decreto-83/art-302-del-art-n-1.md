@@ -1,0 +1,1 @@
+Artículo 302.- El Instituto de Investigaciones y Control del Ejército en su función de Banco de Pruebas de Chile, incluirá en el catálogo nacional de Artificios Pirotécnicos el elemento autorizado a fabricar.
