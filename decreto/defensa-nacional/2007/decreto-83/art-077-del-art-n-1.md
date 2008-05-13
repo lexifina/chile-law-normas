@@ -1,0 +1,3 @@
+Artículo 77.- Las personas que inscriban armas de fuego deberán acreditar cada cinco años contados desde la fecha de inscripción, que cumplen con los requisitos establecidos en las letras c) y d) del artículo anterior, debiendo presentar además un Certificado de Antecedentes para Fines Especiales.
+Este trámite deberá realizarse ante la Autoridad Fiscalizadora correspondiente al domicilio en que se encuentre inscrita el arma en ese momento.
+Las Autoridades Fiscalizadoras al momento de la acreditación, deberán entregar un nuevo padrón de inscripción, en que certifique su cumplimiento y la fecha en que deberá efectuarse nuevamente la referida acreditación.

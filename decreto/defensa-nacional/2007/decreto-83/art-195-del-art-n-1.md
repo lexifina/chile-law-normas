@@ -1,0 +1,3 @@
+Artículo 195.- Los Deportistas que soliciten esta inscripción, deberán además cumplir con las medidas de seguridad para el almacenamiento de las armas y municiones dispuestas en el artículo N° 187° para los coleccionistas que almacenan hasta 30 armas de fuego.
+La Autoridad Fiscalizadora previa coordinación con el solicitante, efectuará la verificación de las medidas de seguridad y certificará la cantidad de armas que puede almacenar.
+La Autoridad Fiscalizadora remitirá todos los antecedentes a la Dirección General, para su estudio y resolución, sobre la solicitud de la tenencia de una mayor cantidad de armas y municiones en la condición de deportista calificado.

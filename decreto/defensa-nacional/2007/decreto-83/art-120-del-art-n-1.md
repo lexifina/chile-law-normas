@@ -1,0 +1,1 @@
+Artículo 120.- La Dirección General, mediante una resolución que será renovada anualmente, podrá autorizar excepcionalmente y cuando el comerciante cuente con medidas especiales de seguridad, el almacenamiento de armas, municiones, pólvora y elementos similares, en una cantidad superior a lo establecido.

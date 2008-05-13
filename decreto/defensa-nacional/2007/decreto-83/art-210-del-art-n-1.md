@@ -1,0 +1,1 @@
+Artículo 210.- La Dirección General, con la asesoría del Banco de Pruebas de Chile, establecerá y mantendrá actualizado el listado Nacional de Explosivos y Productos Químicos, establecerá y actualizará cuando sea necesario, la equivalencia de explosivos en relación con la dinamita 60%.

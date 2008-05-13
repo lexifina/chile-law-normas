@@ -1,0 +1,1 @@
+Artículo 318.- Todo trámite regulado en este reglamento deberá ser realizado personalmente por el interesado, si es persona natural, o por el representante legal debidamente acreditado, cuando se tratare de una persona jurídica. En caso contrario, lo podrá realizar un tercero previa autorización notarial para el efecto.

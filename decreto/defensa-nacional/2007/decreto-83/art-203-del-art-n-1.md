@@ -1,0 +1,1 @@
+Artículo 203.- Sólo podrán ser comercializados por personas naturales o Jurídicas aquellos elementos de efecto lacrimógeno elaborados sobre la base de productos naturales como extracto de ají y pimienta.

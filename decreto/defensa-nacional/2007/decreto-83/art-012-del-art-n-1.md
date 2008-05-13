@@ -1,0 +1,1 @@
+Artículo 12.- La Autoridad Fiscalizadora Regional tendrá bajo su responsabilidad la supervigilancia, coordinación, control y apoyo de las Autoridades Fiscalizadoras Locales que sean de su jurisdicción, pudiendo actuar con las facultades mencionadas en el artículo N° 15° de este Reglamento.

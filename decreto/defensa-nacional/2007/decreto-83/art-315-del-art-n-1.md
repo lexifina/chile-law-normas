@@ -1,0 +1,1 @@
+Artículo 315.- El Certificado de Antecedentes para Fines Especiales solicitado como requisito para las diferentes actuaciones tendrá una vigencia de sesenta días, para estos efectos contados desde la fecha que fue emitido por la Autoridad respectiva.
