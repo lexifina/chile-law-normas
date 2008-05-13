@@ -1,0 +1,1 @@
+Artículo 74.- Toda arma de fuego de uso permitido, debe ser inscrita a nombre de su poseedor o tenedor, ante la Dirección General o la Autoridad Fiscalizadora; en el caso de personas jurídicas, ante la A.F. correspondiente al lugar donde se guardan las armas.

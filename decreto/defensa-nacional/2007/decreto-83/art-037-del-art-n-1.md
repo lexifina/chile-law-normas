@@ -1,0 +1,1 @@
+Artículo 37.- La Dirección General y Autoridades Fiscalizadoras estarán facultadas para inspeccionar en cualquier momento las instalaciones, líneas de producción, bodegas y almacenamiento de los productos.

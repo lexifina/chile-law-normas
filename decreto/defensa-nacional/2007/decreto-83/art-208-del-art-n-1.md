@@ -1,0 +1,1 @@
+Artículo 208.- Los productos químicos sujetos a control son aquellas sustancias o elementos sólidos o líquidos, cuya combinación o transformación, mediante proceso físico o químico, llegue a convertirlo en explosivo, o bien, en materia prima o componente esencial de éste.

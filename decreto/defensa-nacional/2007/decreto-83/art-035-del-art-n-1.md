@@ -1,0 +1,1 @@
+Artículo 35.- Los fabricantes de armas de fuego deberán incorporar en cada producto el nombre del fabricante, lugar de fabricación, marca, modelo y número de serie, y en los cartuchos y municiones número de lote, año de fabricación u otra especificación que disponga la Dirección General.

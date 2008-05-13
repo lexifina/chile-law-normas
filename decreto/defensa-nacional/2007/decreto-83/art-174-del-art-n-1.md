@@ -1,0 +1,1 @@
+Artículo 174.- La Dirección General o la A.F. respectiva, podrá autorizar la adquisición y tenencia de una cantidad mayor a la máxima establecida, para lo cual el interesado deberá enviar una solicitud justificando su petición.

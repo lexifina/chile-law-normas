@@ -1,0 +1,1 @@
+Artículo 103.- El pago correspondiente a la tasa de derechos vigente, deberá ser aplicada sólo una vez por cada solicitud presentada por la empresa, no importando la cantidad de contratos de comodato que se adjunten.

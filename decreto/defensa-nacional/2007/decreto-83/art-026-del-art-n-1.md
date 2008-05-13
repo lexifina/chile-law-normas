@@ -1,0 +1,1 @@
+Artículo 26.- Del cumplimiento de lo dispuesto, deberán observarse así mismo también, los requisitos que impongan otros organismos del Estado en materias tales como seguridad industrial, higiene e impacto ambiental, legislación laboral y normas municipales.

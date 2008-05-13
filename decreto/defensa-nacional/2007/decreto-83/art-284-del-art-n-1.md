@@ -1,0 +1,1 @@
+Artículo 284.- Se entiende por . Elementos Pirotécnicos. todas aquellas sustancias o mezcla de sustancias no detonantes, destinadas a producir un efecto luminoso, sonoro, gaseoso o fumígeno, luces de diferentes colores con propósitos de entretención o señales de emergencia.

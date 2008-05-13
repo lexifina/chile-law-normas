@@ -1,0 +1,1 @@
+Artículo 223.- La Autoridad Fiscalizadora deberá remitir esta documentación a la Dirección General, declarando su conformidad con las instalaciones de almacenamiento y con los antecedentes del solicitante y representante legal.

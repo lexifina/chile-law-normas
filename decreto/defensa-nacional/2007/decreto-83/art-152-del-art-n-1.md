@@ -1,0 +1,1 @@
+Artículo 152.- En el caso de las Autoridades Fiscalizadoras Regionales, los permisos de porte de arma de Seguridad y Protección y transporte de armas de caza o deporte, podrán ser firmados por esta autoridad u otra de su dependencia que designe mediante una Resolución.

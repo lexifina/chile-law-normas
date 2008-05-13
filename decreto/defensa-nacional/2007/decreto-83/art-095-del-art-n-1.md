@@ -1,0 +1,1 @@
+Artículo 95.- La Dirección General podrá autorizar a personas naturales y jurídicas debidamente calificadas, la tenencia de más de dos armas de fuego, quienes deberán presentar una solicitud conteniendo los motivos, la cual será aprobada o rechazada por una resolución fundada. Lo anterior sin perjuicio de las normas establecidas para deportistas, cazadores o coleccionistas.

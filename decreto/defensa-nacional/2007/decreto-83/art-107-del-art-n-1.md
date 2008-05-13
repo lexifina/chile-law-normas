@@ -1,0 +1,1 @@
+Artículo 107.- Las Autoridades Fiscalizadoras deberán controlar que las armas incluidas en los Contratos de Comodato se encuentren dentro del territorio de su jurisdicción y su uso sea para Seguridad y Protección, salvo lo dispuesto en el artículo 105.
