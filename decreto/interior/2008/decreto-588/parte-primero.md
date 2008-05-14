@@ -1,0 +1,1 @@
+Artículo primero: Señálase a toda la provincia de Palena, Región de Los Lagos, como afectada por la catástrofe derivada de la erupción del Volcán Chaitén, ubicado a no más de 10 Km. de la ciudad del mismo nombre, ocurrida en la madrugada del día 2 de mayo de 2008.
