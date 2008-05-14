@@ -1,0 +1,11 @@
+MODIFICA DECRETO SUPREMO Nº 66, DE 2006, DEL MINISTERIO DE EDUCACIÓN, QUE FIJA EL MECANISMO DE MEDICIÓN Y PONDERACIÓN DE LOS FACTORES ESTABLECIDOS EN EL ARTÍCULO 16 DE LA LEY Nº 19.410
+Núm. 132.- Santiago, 31 de enero de 2008.-
+Considerando: Que, el artículo 15 de la Ley Nº 19.410 creó una subvención por desempeño de excelencia para los establecimientos subvencionados que hayan sido calificados como de excelente desempeño;
+Que, la misma ley, en su artículo 16, creó un Sistema Nacional de Evaluación del Desempeño de los establecimientos educacionales subvencionados, el cual permitirá efectuar la selección y determinación de los establecimientos educacionales que percibirán la subvención por desempeño de excelencia;
+Que, la Ley Nº 20.158 modificó el articulo 15 de la Ley Nº 19.410, incorporando al Sistema Nacional de Evaluación del Desempeño a los establecimientos educacionales que se rigen por el Decreto Ley Nº 3.166, de 1980, de Educación;
+Que, la Ley Nº 20.201 modificó el articulo 16 de la Ley Nº 19.410, en lo referente a la medición de los factores del Sistema Nacional de Evaluación del Desempeño para escuelas especiales;
+Que, a su vez, la Ley Nº 20.244 creó una subvención por desempeño de excelencia para el personal asistente de la educación que se desempeña en los establecimientos educacionales subvencionados y en los regidos por el Decreto Ley Nº 3.166, de 1980, que resulten calificados como de excelente desempeño sobre la base del sistema establecido en los artículos 15 y siguientes de la Ley Nº 19.410;
+Que, un instrumento de este tipo debe ser esencialmente flexible y dinámico para permitir su perfeccionamiento y el cumplimiento de las políticas y programas que desarrolla el Ministerio de Educación;
+Que es necesario introducir modificaciones al Decreto que reglamentó la entrega de dicho aporte con el objeto de actualizarlo y asegurar la correcta utilización de los recursos, y
+Visto: Lo dispuesto en el inciso 2º del artículo 15 y en el inciso final del artículo 16 de la Ley Nº 19.410; en el artículo 11 de la Ley Nº 20.158; en el artículo 2º de la Ley Nº 20. 201; en el artículo 2º de la Ley Nº 20.244; en los artículos 32 Nº 6 y 35 de la Constitución Política de la República y en la Resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones,
+Decreto:
