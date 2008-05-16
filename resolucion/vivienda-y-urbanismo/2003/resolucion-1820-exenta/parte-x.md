@@ -36,7 +36,8 @@ personas de escasos recursos a la
 categoría 2, previo informe social
 de la Municipalidad.
 Aquellas Municipalidades a las cuales el Programa les fija un 0% de aporte, eximirán, a su vez, de efectuar aporte a los Comités de Pavimentación de su comuna calificados como pobres, en virtud de un informe social que lo justifique, efectuado de acuerdo a la encuesta CASEN. Se deberá acompañar a la postulación la lista de los Comités de Pavimentación favorecidos con esta medida, firmada por el Alcalde.
-e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación: Región
+e) Indicación del monto total del aporte que efectuará el Municipio, que no podrá ser inferior al señalado a continuación:
+Región
 Comuna Aporte
 Comunal
 (en %) Comuna Aporte
@@ -287,6 +288,7 @@ Los montos de los aportes definidos en las letras d) y e) anteriores serán calc
 En casos calificados por el Municipio se podrá aplicar combinaciones de aportes entre el Comité y el Municipio, diferentes a las referidas en las letras d) y e), siempre que sumados ambos alcancen el aporte mínimo requerido por el programa.
 En el caso que el proyecto de ingeniería de pavimentación o de repavimentación sea financiado por el Comité o por la Municipalidad, éste será considerado como parte del aporte mínimo requerido por el Programa o podrá incrementar dicho aporte mínimo, según corresponda. El aporte mínimo deberá alcanzar al 3% del costo total de las obras de pavimentación, calculado en base al valor referencial de m2.
 Las SEREMI MINVU, en materia de postulación, y los Servicios de Vivienda y Urbanización en relación al diseño de los proyectos de pavimentación, en la medida que sus recursos lo permitan, brindarán Asistencia Técnica a las Municipalidades y a los Comités de Pavimentación de sectores y comunas de más escasos recursos, que aún no se han integrado al Programa.
+Quedarán exentos de concurrir con los aportes señalados en este número, tanto los comités de pavimentación como las municipalidades respectivas, aquellos proyectos correspondientes a programas de inversión sectorial vigentes, de arrastre o nuevos, emplazados en las comunas que sean declaradas zonas afectadas por sismos o catástrofes, conforme al D.S. Nº 104, de Interior, de 1977, que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº 16.282. Este beneficio regirá durante la vigencia de la declaratoria antes mencionada.
 4º.- El ahorro en dinero deberá estar depositado, a la fecha de la inscripción, a nombre de cada miembro del respectivo Comité o a nombre del Comité, en una Cuenta de Ahorro. El ahorro se acreditará al momento de la inscripción, presentando fotocopia de la libreta de ahorro correspondiente.
 5º.- El ahorro acreditado deberá haberse puesto a disposición de la Municipalidad correspondiente, con anterioridad a la firma del convenio a que se refiere el número 10.
 6º.- El proceso de selección de proyectos será efectuado por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo, y su fecha de cierre será el 30 de octubre de cada año. Si el Gobierno Regional no fijare la distribución comunal de los recursos asignados a la región, hasta 30 días antes de la fecha de cierre anteriormente señalada, la Secretaría Regional Ministerial de Vivienda y Urbanismo podrá distribuir esos recursos en la forma propuesta por ella al Gobierno Regional.
@@ -300,10 +302,14 @@ b) Nivel de Confiabilidad en el diseño de 70%, o índice equivalente.
 8º.- De los proyectos válidamente postulados, es decir, que cumplen con todos los requisitos del Programa, se priorizarán y seleccionarán aquéllos que obtengan el mayor puntaje hasta completar los marcos presupuestarios correspondientes, como resultado de considerar los siguientes factores:
 a) Monto de los aportes del Comité y del Municipio, expresados en porcentajes con respecto al valor referencial del metro cuadrado de pavimentación de calle o pasaje, según corresponda.
 b) Magnitud del proyecto, entendiéndose por tal su
-importancia urbana, considerándose para estos efectos el ancho y la longitud de la vía a pavimentar o repavimentar. c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo
+importancia urbana, considerándose para estos efectos el ancho y la longitud de la vía a pavimentar o repavimentar.
+c) Antigüedad del conjunto habitacional, expresada en años, que se acreditará con certificado de la Dirección de Obras Municipales, considerándose para estos efectos un mínimo de 5 años y un máximo
 de 50 años.
-d) Grado de cobertura o eficacia del proyecto, expresado como la superficie de calzada a construir en m² por unidad de viviendas beneficiadas (M2/VIV.). e) Antigüedad de la postulación, expresada como el número de veces que un Comité ha participado válidamente en procesos de selección de proyectos.
-f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la respectiva región. g) Acción de pavimentación, la que se refiere a obras de pavimentación de calzadas en tierra o a obras de repavimentación de calzadas con pavimento que presentan alto nivel de deterioro. En ambos casos pueden incluir las respectivas aceras.
+d) Grado de cobertura o eficacia del proyecto, expresado como la superficie de calzada a construir en m² por unidad de viviendas beneficiadas (M2/VIV.).
+e) Antigüedad de la postulación, expresada como el número de veces que un Comité ha participado válidamente en procesos de selección de proyectos.
+f) Costo del pavimento o eficiencia del proyecto, que relaciona el costo referencial del pavimento adoptado con el costo referencial del pavimento de menor valor de la respectiva región.
+g) Acción de pavimentación, la que se refiere a obras de pavimentación de calzadas en tierra o a obras de repavimentación de calzadas con pavimento que presentan alto nivel de deterioro.
+En ambos casos pueden incluir las respectivas aceras.
 9º.- Para calcular el puntaje por concepto de cada uno de los factores definidos en el número anterior, se procederá de la siguiente forma:
 a) Corresponderá 1 punto de base, más 0,5 punto por cada 1% de aporte que exceda el aporte mínimo exigido. El porcentaje de aporte se calcula en base al valor referencial de la obra, con un límite máximo de un 50%. Si el proyecto de ingeniería fuere financiado por el Comité, se considerará como aporte adicional equivalente a un 3% del valor de la obra, calculado en base al valor referencial del metro cuadrado de pavimento, incluido en todo caso dentro del 50% antes señalado.
 b) Magnitud o importancia urbana del proyecto:
