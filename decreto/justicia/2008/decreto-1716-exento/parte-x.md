@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Adulto Mayor Quijotes de la Lectura", que podrá usar también el nombre de "Quijotes de la Lectura Adulto Mayor", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 245, con fecha 17 de enero de 2008, ante la Notario Público de Santiago doña María Gloria Acharán Toledo.
