@@ -1,0 +1,4 @@
+FIJA TARIFA DE PILOTAJE POR TRAMO PUERTO WILLIAMS - PUERTO NATALES
+Núm. 12.100/33 VRS.- Valparaíso, 9 de mayo de 2008.- Visto: Las facultades que me confiere el artículo 308 letra f) del Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante, aprobado por D.S. (M.) Nº 427, de fecha 25 de junio de 1979, para incluir nuevos tramos a la respectiva tabla, con sus factores multiplicadores que se aplican a la Base de Tarifa para el cálculo de la Tarifa Global definida en el mismo reglamento.
+Considerando: Que existe la cartografía adecuada y que es conveniente satisfacer los requerimientos de las agencias de naves y armadores, para que sus naves de turismo puedan acceder a lugares de interés turístico en el tramo que se señala, adicional a las ya indicadas en la reglamentación precitada.
+Resuelvo:
