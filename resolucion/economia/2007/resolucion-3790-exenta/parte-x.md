@@ -14,7 +14,7 @@ Norte RSU/RGA Ene-Jun Jul-Dic Total
 Sindicato de
 Trabajadores
 Independientes
-de Caleta 08.06.23 1017,676 1017,676 2035,352
+de Caleta 08.06.23 517,676 1.017,676 1.535,352
 Cocholgüe,
 VIII Región
 Sindicato de
@@ -111,7 +111,7 @@ Centro RSU Ene-Jun Jul-Dic Total
 Sindicato de
 Trabajadores
 Independientes
-de Pescadores 08.07.227 685,530 685,530 1371,059
+de Pescadores 08.07.227 185,530 685,530 871,059
 Artesanales
 Merluceros y
 Afines de
