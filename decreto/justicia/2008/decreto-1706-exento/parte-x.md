@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Colegio San Nicolás Diácono", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.266, con fecha 25 de julio de 2007, y la escritura pública de fecha 22 de noviembre de 2007, ambos ante el Notario Público de Santiago, don Fernando Alzate Claro, suplente de la Titular doña Antonieta Mendoza Escalas.
