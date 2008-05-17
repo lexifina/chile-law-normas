@@ -1,2 +1,2 @@
-Artículo 13°.- El derecho a solicitar los beneficios que conceda el Departamento caducará luego de transcurrido 10 meses desde la fecha en que haya ocurrido el hecho constitutivo de la causal que se invoque para solicitarlo.
+Artículo 13°.- El derecho a solicitar los beneficios que conceda el departamento caducará luego de transcurridos seis meses desde la fecha de ocurrencia del hecho constitutivo de la causal que se invoque para solicitarlos.
 En el caso de los funcionarios que se acogen a jubilación, este plazo comenzará a regir desde la fecha en que se declare la calidad de tal, para los beneficios causados en el período comprendido entre esta fecha y la del cese de sus funciones.
