@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultura Arte +", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras púbicas de fechas 5 de julio y 14 de noviembre de 2007, y 8 de febrero de 2008, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot, la primera y la segunda, y don Raúl Cifuentes Arce, la última.
