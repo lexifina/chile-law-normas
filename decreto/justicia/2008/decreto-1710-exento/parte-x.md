@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ibbychile", pudiendo usar también para fines de difusión y publicidad el nombre de "IBBY", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 21 de septiembre de 2007, otorgada ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
