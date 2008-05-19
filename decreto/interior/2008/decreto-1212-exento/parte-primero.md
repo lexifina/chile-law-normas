@@ -1,0 +1,1 @@
+Artículo primero: Autorízase el uso y circulación, exento de la obligación de llevar pintado el disco fiscal a que se refiere el artículo 3º del decreto ley 799, de 1974, del Ministerio del Interior, al vehículo que individualiza asignado a la Gobernación de Malleco, placa patente BDZF 21-5 y al vehículo asignado a la Gobernación del Biobío, placa patente BDDP 12-8.
