@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Cultural Ojo en Tinta", la que podrá usar también el nombre de "O.N.G. Corporación Cultural Ojo en Tinta", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 842-2007, con fecha 22 de junio de 2007 y la escritura pública de fecha 24 de octubre de 2007, ambos ante el Notario Público de Santiago, don Alberto Mozó Aguilar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
