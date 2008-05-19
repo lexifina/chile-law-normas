@@ -1,0 +1,1 @@
+Artículo único: Amplíase la nómina de conductores autorizados para conducir los vehículos individualizados en el artículo primero del decreto exento Nº 2.239, de 2007, del Ministerio del Interior Nivel Central, incorporando a ella a don Mauricio Hernán Vega Gutiérrez, RUT 10.084.912-7.
