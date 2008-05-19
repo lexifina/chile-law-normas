@@ -1,0 +1,1 @@
+Artículo segundo: Modifícase el decreto exento Nº 799, de 31 de enero de 2008, del Ministerio del Interior que, entre otros, autorizó el uso y circulación en los términos que indica su artículo único, del vehículo asignado a la Intendencia Regional de Arica y Parinacota, en el sentido de que su efectiva placa fiscal es BGCY 65-3 y no la BCCY 65-3, como lo indica.
