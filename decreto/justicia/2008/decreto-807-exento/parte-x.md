@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chilena de Enfermedades Lisosomales", pudiendo usar el nombre abreviado "Fundación FELCH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de marzo y 27 de octubre de 2005, 28 de mayo y 30 de octubre de 2007, todas otorgadas en la Notaría Pública de Santiago, de don Osvaldo Pereira González.
