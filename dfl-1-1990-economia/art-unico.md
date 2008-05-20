@@ -275,7 +275,8 @@ Media Técnico-Profesional.
 PLANTA ADMINISTRATIVOS
 ----------------------
 Los cargos de esta planta
-requerirán Licencia de Educación Media o equivalente. Los siguientes cargos además requerirán:
+requerirán Licencia de Educación Media o equivalente.
+Los siguientes cargos además requerirán:
 Cargos de grados 10° Título de Secretaria Ejecutiva,
 y experiencia de 4 años.
 Cargos de grados 11° Título de Secretaria Ejecutiva
