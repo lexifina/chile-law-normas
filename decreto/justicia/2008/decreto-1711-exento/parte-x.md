@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados del Colegio Dunalastair de Chicureo", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de diciembre de 2007 y 7 de febrero de 2008, otorgadas ante el Notario Público de Santiago, don René Benavente Cash.
