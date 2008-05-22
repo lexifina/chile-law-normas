@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Reconocimiento Mutuo de Licencias de Conductor entre el Gobierno de la República de Chile y el Gobierno de la República de Corea, suscrito en Seúl el 3 de mayo de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
