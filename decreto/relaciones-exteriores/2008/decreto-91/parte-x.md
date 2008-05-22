@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 2 días, a contar del 20 al 21 de febrero del año 2008, al Ministro de Interior, señor Edmundo Pérez Yoma, para que reemplace al señor Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.
