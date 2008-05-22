@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Nuestra Señora de la Paz", con domicilio en la provincia de Valparaíso, Quinta Región, de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de enero y 9 de noviembre de 2007, ambas otorgadas en la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
