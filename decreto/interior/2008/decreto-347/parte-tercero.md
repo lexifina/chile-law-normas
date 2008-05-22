@@ -1,0 +1,1 @@
+Artículo tercero: La ayuda especificada en el artículo primero fue despachada a la ciudad de Santa Cruz de la Sierra, Bolivia, en un avión Hércules de la Fuerza Aérea el día 7 de febrero del presente año.
