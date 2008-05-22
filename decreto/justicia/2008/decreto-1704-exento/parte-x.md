@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Estudios para el Desarrollo Sustentable", que podrá usar también el nombre de "O.N.G. CEEDES", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2.411, con fecha 4 de julio de 2007, y la escritura pública de fecha 19 de diciembre de 2007, ambos ante el Notario Público de Santiago, don Enrique Tornero Figueroa.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
