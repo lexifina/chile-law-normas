@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º de la ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQJ-186, para la comuna de Renca, Región Metropolitana, otorgada a Inversiones e Inmobiliaria Gibraltar Limitada, RUT Nº 79.945.290-1, mediante el decreto supremo Nº 195 de 15.03.2007, del Ministerio de Transportes y Telecomunicaciones, por la no publicación del citado decreto, dentro de los 30 días siguientes a la fecha de su notificación.
