@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 19, DE 2001
+Núm. 41.- Santiago, 11 de abril de 2008.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; en los artículos 5º y 41º del DFL Nº 1/19.653 de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones posteriores.
+Considerando: La necesidad de actualizar algunas disposiciones del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que facultó a los Ministros de Estado para suscribir determinados decretos supremos bajo la fórmula "Por orden del Presidente de la República".
+Decreto:
