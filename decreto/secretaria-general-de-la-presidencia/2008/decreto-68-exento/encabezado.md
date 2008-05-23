@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA Y LOS EXIME DE USO DE DISCO DISTINTIVO FISCAL
+Núm. 68 exento.- Santiago, 30 de enero de 2008.- Vistos: Lo establecido en los artículos 1º y 3º del DL Nº 799, de 1974, y sus modificaciones posteriores; la ley Nº 18.993; el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; y la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones posteriores.
+Considerando: Que, por la naturaleza de las funciones que deben desempeñarse en el Ministerio Secretaría General de la Presidencia, especialmente, de coordinacion con el Congreso Nacional y de asesoría a la Presidencia de la República, es imprescindible disponer en forma permanente, incluyendo los días sábados en la tarde, domingos y festivos, de los vehículos que más adelante se individualizan, y, del mismo modo, resulta necesario que dichos vehículos circulen sin disco distintivo fiscal.
+Decreto:
