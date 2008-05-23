@@ -1,0 +1,10 @@
+CREA CONSEJOS ASESORES REGIONALES DE MAYORES
+Núm. 8.- Santiago, 2 de enero de 2008.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; en la ley Nº 19.828; en el DS Nº 95, de 2003, del Ministerio Secretaría General de la Presidencia; y en la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones posteriores.
+Considerando:
+1. Que, en atención al acelerado envejecimiento poblacional, en el año 2002 la Organización de Naciones Unidas realizó la segunda Asamblea Mundial sobre Envejecimiento, en Madrid, España.
+2. Que, la Estrategia Regional de Implementación para América Latina y el Caribe del Plan de Acción Internacional de Madrid sobre el Envejecimiento, se realizó en Santiago de Chile en noviembre de 2003, la cual declaró como uno de sus objetivos, la creación de las condiciones adecuadas para articular la plena participación de las personas mayores en la sociedad, con el fin de favorecer su empoderamiento como grupo social y fortalecer el ejercicio de su ciudadanía activa.
+3. Que, por su parte, la ley Nº 19.828 creó el Servicio Nacional del Adulto Mayor.
+4. Que, el Gobierno de Chile, en el marco de lo señalado precedentemente, a través del Servicio Nacional del Adulto Mayor, ha realizado acciones tendientes a la profundización de la democracia, aportando a la participación social de sus ciudadanos, teniendo entre sus misiones contribuir a la ciudadanía activa de las personas mayores, fortaleciendo sus organizaciones y favoreciendo la representatividad territorial.
+5. Que, en esta línea, el Servicio Nacional del Adulto Mayor ha desarrollado un programa, que tiene por objeto específico aportar a la participación social de las personas mayores y, en este marco, fomentar y apoyar la formación de Consejos Asesores Regionales de Mayores en todas las regiones de Chile.
+6. Que, resulta necesario, entonces, formalizar la creación de los Consejos Asesores Regionales de Mayores, como organismos asesores del Servicio Nacional del Adulto Mayor.
+Decreto:
