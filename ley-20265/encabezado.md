@@ -1,0 +1,4 @@
+LEY NÚM. 20.265
+ELIMINA EL COMPONENTE FIJO DEL IMPUESTO ESPECÍFICO QUE GRAVA LA UTILIZACIÓN DE LOS COMBUSTIBLES GAS NATURAL COMPRIMIDO Y GAS LICUADO DE PETRÓLEO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
