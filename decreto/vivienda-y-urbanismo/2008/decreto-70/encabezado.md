@@ -1,0 +1,8 @@
+NOMBRA EN LA PLANTA DEL PARQUE METROPOLITANO DE SANTIAGO A LA PERSONA QUE INDICA
+Santiago, 19 de marzo de 2008.- Hoy se decretó lo que sigue:
+Núm. 70.- Visto: El oficio Nº 124, de 1 de febrero de 2008, de la Dirección Nacional del Servicio Civil; el decreto Nº 310 de 31 de marzo de 2004, modificado por el decreto Nº762 de 18 de agosto de 2004, ambos del Ministerio de Hacienda; la ley Nº 19.882 que regula la nueva política de personal a los funcionarios públicos que indica; lo dispuesto en los artículos 4º y 7º del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; la ley Nº 19.179; la resolución Nº 55, de 1992, de la Contraloría General de la República, en su texto refundido fijado por la resolución Nº520, de 1996, de ese mismo Organismo Contralor; y,
+Teniendo presente:
+a) Que con arreglo a las disposiciones de la ley Nº 19.882 sobre selección de los Altos Directivos Públicos, la Directora de la Dirección Nacional del Servicio Civil ha remitido el oficio señalado en los Vistos, al cual se adjuntan los antecedentes de respaldo del concurso llevado a cabo por dicha institución para la provisión del cargo de Director/a del Parque Metropolitano de Santiago, grado 3 EUR.
+b) Que, mediante decreto Nº 1.317 de fecha 25 de octubre de 2007, del Ministerio de Hacienda, se fijó el porcentaje de asignación de alta dirección pública para el cargo de Director/a del Parque Metropolitano de Santiago.
+c) Que el nombramiento que se dispone no excede la dotación de cargos que fijó el presupuesto de la Nación, para el año 2008,
+Decreto:
