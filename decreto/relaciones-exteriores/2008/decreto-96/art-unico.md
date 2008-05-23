@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América relativo al Programa Beca Igualdad de Oportunidades, suscrito en Washington, el 8 de agosto de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
