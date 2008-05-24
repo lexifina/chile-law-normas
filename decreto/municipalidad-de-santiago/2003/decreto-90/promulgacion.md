@@ -1,1 +1,0 @@
-Anótese y transcríbase a todas las reparticiones municipales, Jefatura de Zona Metropolitana de Carabineros, a todas las Comisarías de Carabineros de la comuna, Intendencia Región Metropolitana, y pase a la Dirección Area Social para su conocimiento y fines consiguientes.- Joaquín Lavín Infante, Alcalde de Santiago.- Alfredo Egaña Respaldiza, Secretario Municipal.
