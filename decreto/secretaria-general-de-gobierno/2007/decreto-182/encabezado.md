@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE SECRETARIA REGIONAL MINISTERIAL DE GOBIERNO
+Núm. 182.- Santiago, 17 de diciembre de 2007.- Visto: La carta renuncia adjunta; lo establecido en los artículos 61, 62 y 63 de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; los artículos 7 y 146 letra a) del DFL Nº 29 de 2004 del Ministerio de Hacienda, publicado en el Diario Oficial de 16 de marzo de 2005, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, y la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus posteriores modificaciones,
+Decreto:
