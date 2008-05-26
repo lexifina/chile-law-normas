@@ -1,0 +1,3 @@
+1º Acéptase la renuncia voluntaria presentada a su cargo por doña Beatriz Valenzuela Van Treek, RUT Nº 9.649.470-K, Directivo, Secretario Regional Ministerial de Obras Públicas de la VI Región Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Rancagua, a contar del 1 de abril de 2008.
+2º Establécese, que la funcionaria precedentemente indicada no se encuentra sometida a Sumario Administrativo.
+3º Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon VI Región, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesada y demás Servicios que correspondan.
