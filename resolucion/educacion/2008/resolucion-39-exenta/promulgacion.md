@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Cristian Palma A., Rep. Corporación de Fomento de la Producción.- Pamela Cuzmar Poblete, Tesorera General de la República.- Juan Antonio Rock, Rep. Universidades Consejo de Rectores.- Jaime Alcalde C., Rep. Institutos Profesionales y Centros de Formación Técnica.- Jorge Rodríguez C., Rep. de la Dirección de Presupuesto Ministerio de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Alejandra Contreras Altmann, Directora Ejecutiva Comisión Administradora del Sistema de Créditos para Estudios Superiores.
