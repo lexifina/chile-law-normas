@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 1 día, el 10 de abril del año 2008, para que reemplace al señor Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores, a don Francisco Vidal Salinas, Ministro Secretario General de Gobierno.
