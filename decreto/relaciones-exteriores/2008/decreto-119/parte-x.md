@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 3 días, a contar del 11 al 13 de abril del año 2008, para que reemplace al señor Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores, a don José Goñi Carrasco, Ministro de Defensa Nacional.
