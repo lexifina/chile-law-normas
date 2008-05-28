@@ -1,0 +1,1 @@
+Vistos, reanúdese el procedimiento, a fin de que la Fiscalía Nacional Económica, las autoridades y empresas directamente concernidas y todos los agentes económicos con interés legítimo, puedan aportar antecedentes en este proceso dentro del plazo de 16 días hábiles, contados desde la publicación de la presente resolución en el Diario Oficial.
