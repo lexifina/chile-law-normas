@@ -1,5 +1,0 @@
-1. Asígnase 80 Subsidios del Fondo Solidario de Vivienda en sus modalidades de Construcción en Nuevos Terrenos por un monto de 410 UF, a las familias integrantes de los 2 Comités, identificadas en el considerando b) de esta resolución.
-2. Exímese a las familias de los 2 Comités identificadas en el considerando b) de esta resolución, de los requisitos de acreditar ahorro y puntaje según Ficha CAS o Ficha de Protección Social.
-3. El Serviu Región de Los Lagos deberá proceder a dejar sin efecto la resolución N° 3.609, de 24 de diciembre de 2003 mediante la cual dispuso la asignación de subsidios del Programa de Vivienda Progresiva a 80 familias de los dos Comités identificados en el considerando b) de esta resolución.
-4. Si se hubiere girado anticipos a cuenta de los subsidios otorgados conforme a la resolución citada en la letra b) de los Vistos, su monto se deducirá de los subsidios asignados mediante la presente resolución.
-5. Los subsidios habitacionales que se otorguen conforme a lo dispuesto en esta resolución, se imputarán a los recursos del Programa Fondo Solidario de Vivienda del año 2008 autorizados para la Región de Los Lagos.
