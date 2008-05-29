@@ -1,5 +1,4 @@
 CREA COMISION NACIONAL ASESORA EN MATERIAS FITOSANITARIAS
-(Resolución)
 Núm. 4.108 exenta.- Santiago, 21 de diciembre de 1998.- Vistos: el ordinario Nº 382, de 14 de julio de 1998, del Sr. Ministro de Agricultura; el ordinario Nº 300, de 22 de diciembre de 1997, de esta Dirección Nacional; la resolución exenta Nº 2.357 de 31 de julio de 1998 de la Dirección Nacional; lo dispuesto en los artículos 1, 2, 3, 6 y 7 letras c), f), h) y r) de la ley Nº 18.755, modificada por la ley Nº 19.283; lo indicado en el decreto supremo Nº 470 de 9 de diciembre de 1996, del Ministerio de Agricultura; lo señalado en la resolución Nº 55, de 24 de enero de 1992, cuyo texto refundido, coordinado y sistematizado se fijó por resolución Nº 520, de 15 de noviembre de 1996, ambas de la Contraloría General de la República; las facultades que invisto como Director Nacional de la Institución.
 Considerando:
 1.- Que el Servicio Agrícola y Ganadero, en adelante el SAG, es el Organismo Oficial Fitosanitario del país.
