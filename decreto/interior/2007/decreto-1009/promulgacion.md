@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Felipe Harboe Bascuñán, Ministro del Interior Subrogante.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- José Goñi Carrasco, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Jorge Claissac Schnake, Subsecretario del Interior Subrogante.
