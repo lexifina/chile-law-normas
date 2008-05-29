@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase el error de escrituración incurrido en el decreto supremo Nº 1.009 de 28 de septiembre de 2007, de Interior, suprimiéndose en el segundo considerando la frase final: "elementos de soporte y combate para brigadistas colombianos para combatir y prevenir estos incendios".
