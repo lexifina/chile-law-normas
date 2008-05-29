@@ -1,0 +1,2 @@
+Artículo cuarto: Declárase que para los efectos de la entrega de la donación señalada se comisionó al señor Fernando Morales Godoy, Tercer Secretario del Servicio Exterior, RUT Nº 13.672.631-5, y al señor Mario Acuña Fuentes, Jefe Stock Emergencia Onemi, RUT Nº 6.561.701-3 cuyos viáticos serán con cargo al presupuesto de ambas instituciones, Ministerio de Relaciones Exteriores y Onemi, respectivamente.
+Durante la permanencia en el extranjero, los funcionarios antes individualizados conservaron la propiedad de su cargo, percibiendo sus rentas en moneda nacional.
