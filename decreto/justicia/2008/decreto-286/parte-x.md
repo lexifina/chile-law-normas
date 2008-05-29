@@ -1,0 +1,1 @@
+Exclúyase a don René Antonio Morales Pineda (RUN Nº8.005.644-3), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº963, de 21 de octubre de 2002, tomado razón por la Contraloría General de la República el 15 de noviembre del mismo año.
