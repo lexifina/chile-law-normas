@@ -1,0 +1,1 @@
+Exclúyase a don Roberto Truffello Jaume (RUN Nº 2.488.227-6), de la Segunda Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 262, de 11 de marzo de 1983, totalmente tramitado el 5 de abril del mismo año y publicado en el Diario Oficial de 7 de abril de 1983.
