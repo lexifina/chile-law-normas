@@ -1,0 +1,1 @@
+Exclúyase a don Pedro Gutiérrez Stevenson (RUN Nº 4.552.129-K), de la Primera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 138, de 1 de febrero de 1983, tomado razón por la Contraloría General de la República el 8 de febrero del mismo año.
