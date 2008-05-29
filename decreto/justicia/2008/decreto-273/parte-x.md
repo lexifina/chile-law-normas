@@ -1,0 +1,1 @@
+Exclúyase a don Jorge Fernando Hernán Medina Chuecas (RUN Nº 5.087.657-8), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 458, de 4 de junio de 2004, tomado razón por la Contraloría General de la República el 8 de julio del mismo año.
