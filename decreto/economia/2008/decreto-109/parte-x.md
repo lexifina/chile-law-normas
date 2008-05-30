@@ -1,0 +1,2 @@
+Nómbrase, en calidad de titular, a contar del día 24 de febrero de 2008, en el cargo de Fiscal, Grado 3º, del Escalafón de Directivos Superiores de la Escala de Sueldos de la Empresa de Abastecimiento de Zonas Aisladas, a don Carlos Arturo Gaete Manríquez, RUT Nº 5.387.858-K, Abogado.
+Por razones de buen servicio, el Sr. Gaete Manríquez asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
