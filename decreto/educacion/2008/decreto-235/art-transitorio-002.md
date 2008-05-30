@@ -1,0 +1,4 @@
+Artículo 2º Transitorio.- Mientras no se establezcan los estándares nacionales, los establecimientos serán clasificados en la categoría En Recuperación cuando mantengan al menos dos mediciones, considerando las tres últimas mediciones SIMCE y concurran los siguientes requisitos:
+a) Que su puntaje promedio SIMCE sea inferior a 220 puntos, considerando las mediciones disponibles para el establecimiento, y
+b) Que la proporción de alumnos sobre los 250 puntos del SIMCE sea inferior al 20% en alguna de estas mediciones disponibles para el establecimiento.
+En todo caso, durante los dos primeros años de vigencia de la Ley Nº 20.248 no será aplicable la categoría de En Recuperación que se dispone en este artículo, debiendo durante este lapso clasificarse como Emergente a los establecimientos educacionales que no cumplan las condiciones para ser clasificados como Autónomos.
