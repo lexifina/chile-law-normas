@@ -1,0 +1,1 @@
+Artículo 7º Transitorio.- Para los efectos de lo dispuesto en el artículo 24 de este reglamento, durante el año 2008 la rendición de cuentas abarcará un período inferior al año calendario, debiendo iniciarse en la fecha que se comenzaron a percibir las subvenciones y/o aportes contemplados en la Ley Nº 20.248 y finalizando la misma al 31 de diciembre del mismo año.
