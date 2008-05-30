@@ -1,0 +1,3 @@
+1º Establécense los Protocolos CL Nº 01-2008 y CL Nº 02-2008, que contienen las normas técnicas que deben aplicarse como métodos de análisis y/o ensayo para los productos Bioetanol y Biodiesel, respectivamente, los que se adjuntan y forman parte de la presente resolución.
+2º Que estos Protocolos deben aplicarse para la determinación de la conformidad del producto con las especificaciones establecidas en el decreto supremo Nº 11, en la producción, importación, transporte, almacenamiento, distribución y comercialización de biodiesel y bioetanol, según la reglamentación vigente.
+3º Los Protocolos señalados en el resuelvo 1º, de la presente resolución, entrarán en vigencia a partir de su publicación en el Diario Oficial.

@@ -1,0 +1,6 @@
+ESTABLECE PROTOCOLOS DE NORMAS TÉCNICAS PARA ANÁLISIS Y/O ENSAYOS PARA BIOETANOL Y BIODIESEL, SEGÚN SE INDICA
+Núm. 746 exenta.- Santiago, 23 de mayo de 2008.- Visto: Lo dispuesto en la ley 18.410 de 1985, Orgánica de la Superintendencia de Electricidad y Combustibles; en el decreto supremo Nº 11 de 2008, que "Aprueba definiciones y especificaciones de calidad para la producción, importación, transporte, almacenamiento, distribución y comercialización, de Bioetanol y Biodiesel"; lo informado por la Comisión Nacional de Energía en su oficio Nº 510 de fecha 3 de abril de 2008, y la resolución Nº 520 de 1996, de la Contraloría General de la República.
+Considerando:
+1º Que es necesario establecer los métodos de ensayo que deben utilizarse para la determinación de los parámetros especificados para el Bioetanol y Biodiesel, de acuerdo a lo estipulado en el artículo único transitorio del decreto supremo Nº 11 del Ministerio de Economía, Fomento y Reconstrucción.
+2º Que esta Superintendencia ha realizado una recopilación y revisión de las normas técnicas aplicables como métodos de ensayo de los parámetros especificados para dichos combustibles, como asimismo ha considerado lo informado por la Comisión Nacional de Energía mediante oficio Nº 510 de 2008.
+Resuelvo:
