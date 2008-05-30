@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DE LA LEY Nº 20.248, QUE ESTABLECE UNA SUBVENCIÓN ESCOLAR PREFERENCIAL PARA NIÑOS Y NIÑAS PRIORITARIOS
+Núm. 235.- Santiago, 3 de abril de 2008.- Considerando:
+Que la Ley Nº 20.248 crea la Subvención Escolar Preferencial destinada al mejoramiento de la calidad de la educación de los establecimientos educacionales, la que se impetrará por los alumnos prioritarios que estén cursando primer o segundo nivel de transición de la educación parvularia y educación general básica;
+Que la misma ley dispone que en el plazo de tres meses, contado desde la fecha de su entrada en vigencia, deberá dictarse su reglamento, a fin de regular las materias que la ley deriva a este instrumento jurídico y aquellas que sean necesarias para la operación del régimen de subvención escolar preferencial, y
+Visto: Lo dispuesto en el D.F.L. Nº 1, de 2005, del Ministerio de Educación, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.962, Orgánica Constitucional de Enseñanza; la Ley Nº 18.956, que reestructura el Ministerio de Educación; la Ley Nº 20.248, de Subvención Escolar Preferencial; en el Decreto con Fuerza de Ley N° 2, de 1998, del Ministerio de Educación, y en los artículos 32 N° 6 y 35 de la Constitución Política de la República de Chile,
+Decreto :
