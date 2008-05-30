@@ -1,0 +1,5 @@
+1.- La medición de la longitud total y superficie máxima de las redes de pared de la pesquería de Pez espada Xiphias gladius a que se refieren los artículos 5º, 6º y 7º del D.S. Nº 293 de 1990, del Ministerio de Economía, Fomento y Reconstrucción, se efectuará considerando la sumatoria total de los paños de red encabalgados y armados que opere, transporte o mantenga a bordo cada embarcación.
+No se considerará para estos efectos el material utilizado como repuesto o remiendo el que no podrá exceder de un paño de red mayor a 100 metros de longitud máxima, sin encabalgar ni armar.
+2.- La presente regulación regirá en el área marítima de la XV a la XII Región, con excepción del área marítima comprendida entre la V a IX regiones e Islas Oceánicas.
+3.- La infracción a las disposiciones de la presente resolución será sancionada de conformidad con el procedimiento y las penas contempladas en los títulos IX y X de la Ley General de Pesca y Acuicultura.
+4.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
