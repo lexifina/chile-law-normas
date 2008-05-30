@@ -1,5 +1,6 @@
 Apruébase el siguiente Arancel de Acciones de Protección de la Salud para su aplicación por los Servicios de Salud:
-ARANCEL DE ACCIONES DE PROTECCION DE LA SALUD I.- Normas Generales:
+ARANCEL DE ACCIONES DE PROTECCION DE LA SALUD
+I.- Normas Generales:
 a) En el caso de prestaciones que se otorguen fuera de la jornada ordinaria de trabajo, por causas no imputables al Servicio de Salud, el valor de la prestación u hora de trabajo en su caso según arancel se recargará en un 50%. La fracción de hora, cuando corresponda, se cobrará por hora completa cuando exceda de 30 minutos.
 b) Respecto de las prestaciones que requieran para su ejecución de apoyo de análisis de laboratorio, éstos se cobrarán aparte del valor de la prestación de acuerdo a su correspondiente arancel.
 c) El pago del correspondiente arancel deberá efectuarse por el interesado al momento de solicitar la prestación; en el caso que ésta deba cumplirse fuera de la jornada ordinaria de trabajo, deberá pagarse contra presentación de la respectiva liquidación.
