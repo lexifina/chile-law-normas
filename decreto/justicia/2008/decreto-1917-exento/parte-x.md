@@ -1,0 +1,1 @@
+Modifícase el artículo 2º de decreto exento Nº 834, de 27 de febrero de 2008, de Justicia, incorporándose a continuación del punto final, que pasa a ser coma, la siguiente frase: "a contar del año 2009".
