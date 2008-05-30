@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO DEL COMITÉ NACIONAL DE INVESTIGACIONES ANTÁRTICAS
+Núm. 112.- Santiago, 31 de marzo de 2008.- Vistos: El artículo 32 Nº 6 de la Constitución Política de la República, los decretos con fuerza de ley Nºs 161, de 1978 y 82, de 1979, los decretos supremos Nºs 429, de 2000 y 641, de 1990, todos del Ministerio de Relaciones Exteriores, y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+1. La necesidad de que el Comité Nacional de Investigaciones Antárticas responda adecuadamente a la estructura actual y a las nuevas orientaciones del Comité Científico de Investigaciones Antárticas (SCAR), a los objetivos de la Política Antártica Chilena y a la legislación vigente en el país en materias antárticas.
+2. La necesidad de consolidar la ciencia antártica chilena sobre bases de excelencia, ampliando la participación científica mediante mecanismos concursables a nivel nacional, sujetos a estándares internacionalmente válidos y orientándose tanto a problemas teóricos, como prácticos, incluyendo los de naturaleza económica, priorizando los temas de interés nacional.
+3. La necesidad de que el Comité Nacional de Investigaciones Antárticas mantenga una más estrecha colaboración con el Ministerio de Relaciones Exteriores y con el Instituto Antártico Chileno, encargado de asesorar a dicho Ministerio en el cumplimiento de las obligaciones asumidas por el Gobierno de Chile en el artículo 3º del Tratado Antártico, del 1º de diciembre de 1959 y su Protocolo sobre Protección del Medio Ambiente de 4 de octubre de 1991.
+4. La conveniencia de adecuar el Reglamento del Comité Nacional de Investigaciones Antárticas a los actuales requerimientos de la política exterior chilena en materia antártica, todo lo cual hace necesaria la dictación de un nuevo Reglamento.
+Decreto:
+Apruébase el siguiente Reglamento del Comité Nacional de Investigaciones Antárticas:
