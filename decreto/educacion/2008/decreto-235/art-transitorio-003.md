@@ -1,0 +1,2 @@
+Artículo 3º Transitorio.- Para efectos de la clasificación dispuesta en los artículos 1º y 2º transitorios deberán considerarse los grupos de establecimientos similares establecidos por el SIMCE.
+Asimismo, y para los efectos de lo dispuesto en los artículos 1º y 2º transitorios, se considerarán las pruebas nacionales para el nivel de 4º año de la educación general básica de lenguaje, matemáticas y comprensión del medio social y natural, cuyos puntajes se ponderarán de igual manera.

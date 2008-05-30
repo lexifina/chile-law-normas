@@ -1,0 +1,1 @@
+Artículo 6º Transitorio.- Durante el primer año de vigencia de la Ley Nº 20.248, los establecimientos educacionales podrán postular para ese año al régimen de subvención escolar preferencial, sin que les sea aplicable el plazo del artículo 12 del presente decreto.
