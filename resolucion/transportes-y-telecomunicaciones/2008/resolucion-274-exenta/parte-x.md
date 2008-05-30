@@ -1,0 +1,4 @@
+1.- Déjese sin efecto suspensión para otorgar Licencias de Conductor y funcionamiento del Gabinete Psicotécnico de la Ilustre Municipalidad de Lonquimay, suspensión decretada a través de resolución exenta Nº 132, de fecha 11 de mayo de 2005, de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones.
+2.- Rija en todas sus partes resolución exenta Nº 450, de fecha 27 de septiembre de 2004, de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, que otorga autorización a la Ilustre Municipalidad de Lonquimay para otorgar Licencias de Conductor y Funcionamiento del Gabinete Psicotécnico.
+3.- La presente resolución producirá sus efectos legales a contar de su fecha de publicación en el Diario Oficial.
+4.- Déjese sin efecto resolución exenta Nº 717, de fecha 26 de diciembre de 2007, de esta Seremitt.
