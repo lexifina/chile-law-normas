@@ -1,0 +1,1 @@
+Exclúyase a don Óscar Enrique Rojas Bustamante (RUN Nº3.252.696-9), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 905, de 3 de octubre de 1997, tomado razón por la Contraloría General de la República el 31 de octubre del mismo año.
