@@ -1,0 +1,2 @@
+SOLICITUD DE INFORME DE LA EMPRESA PORTUARIA SAN ANTONIO SOBRE LICITACIÓN DEL FRENTE DE ATRAQUE SITIO 9 DEL PUERTO DE SAN ANTONIO
+En los autos Rol NC Nº 274-08, caratulados "Solicitud de informe de la Empresa Portuaria San Antonio sobre licitación del frente de atraque Sitio 9 del Puerto de San Antonio", el Tribunal de Defensa de la Libre Competencia, con fecha veintisiete de mayo de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
