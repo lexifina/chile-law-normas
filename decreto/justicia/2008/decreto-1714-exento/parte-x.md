@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Alter Vía", que podrá usar también el nombre de "O.N.G. Alter Vía", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 425, con fecha 19 de marzo de 2008, ante el Notario Público de Rancagua, don Jaime Bernales Larraín, suplente del titular don Jaime Bernales Valenzuela.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
