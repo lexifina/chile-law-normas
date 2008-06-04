@@ -1,0 +1,1 @@
+Artículo 4° transitorio: La alusión que en la letra d) del artículo 38 de este Reglamento, se hace al Instituto de Seguridad Laboral, se entenderá hecha al Instituto de Normalización Previsional, mientras el primero no entre en funcionamiento.

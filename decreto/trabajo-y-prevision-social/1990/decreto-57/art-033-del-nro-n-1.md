@@ -4,7 +4,7 @@ b. Supervisar y dirigir todo proceso interno y externo de la tramitación de los
 c. Representar a la Comisión ante las autoridades de organismos públicas y privados.
 d. Citar a reunión extraordinaria de la Comisión;
 e. Revisar previamente todos los expedientes de los casos a tratar en la reunión de la Comisión, solicitando mayores antecedentes o devolviéndolos cuando lleguen incompletos o imperfectos;
-f. Citar a comparecer ante él a los afiliados que tienen en trámite su calificación de invalidez, cuando lo estime conveniente;
+f. Citar a comparecer ante él a las personas que tienen en trámite su calificación de invalidez, cuando lo estime conveniente;
 g. Autorizar a la Comisión para solicitar los peritajes y exámenes de laboratorio a que se refiere el Título V siguiente, evaluar la calidad de los mismos y hacer las recomendaciones pertinentes sobre dicha materia a la Superintendencia.
 h. Distribuir entre los demás miembros de la Comisión los casos a estudiar, de acuerdo con sus especialidades;
 i. Firmar el acta de cada sesión de la Comisión juntamente con los demás miembros;
