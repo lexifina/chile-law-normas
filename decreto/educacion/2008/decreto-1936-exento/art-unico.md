@@ -1,0 +1,6 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica o Pintoresca el sector que se indica de la Oficina Salitrera María Elena, ubicada en la comuna de María Elena, provincia de Tocopilla, II Región de Antofagasta.
+El límite de la Zona Típica o Pintoresca está definido por el polígono 1-2-3-4-5-6-1 con los límites según las cotas del plano que se incluye y al norte con la línea férrea y que excluye el área industrial.
+Dentro del polígono mencionado se circunscribe el polígono A-B-C-D-E-F-G-H-I-J-K-L-M-N-Ñ-O-P-Q-R-S-
+T-U-V-W-A, que corresponde a la parte más representativa y auténtica del trazado original de la localidad. El objetivo de este polígono es mantener y reforzar los valores ambientales de la Oficina Salitrera María Elena.
+La superficie restante entre los polígonos descritos será un área más flexible, cuyo objeto es dotar de un área de amortiguación a la zona fundacional, por lo cual en aquella área se permitirán modificaciones, con excepción de aquellas que pudiesen afectar los valores medioambientales o paisajísticos del lugar, por lo que no se permitirán edificaciones de gran escala, esto es, con una altura mayor a 12 mts. o por superficie de ocupación de suelo mayor a 2.000 m².
+La superficie total del área protegida es 256 hás.
