@@ -1,0 +1,3 @@
+1. Declárese Zona de Interés Turístico Nacional un área de la comuna de Colchane en la Región de Tarapacá, según mapa disponible en el archivo técnico de Sernatur, y cuyos límites y vértices del polígono (coordenadas UTM) son los siguientes:
+NOTA: VER DIARIO OFICIAL DE 04.06.2008, PAGINA 7
+2. A contar de la publicación en el Diario Oficial y hasta la aprobación del respectivo Plan de Ordenamiento, el Servicio Nacional de Turismo deberá pronunciarse sobre los proyectos específicos de inversión en el área señalada en Nº 1 precedente, en un plazo no superior a los 20 días, contados desde que se certifique que el acto se encuentra en estado de resolverse, a petición del interesado.
