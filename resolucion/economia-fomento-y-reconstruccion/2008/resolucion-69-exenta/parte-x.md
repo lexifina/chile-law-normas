@@ -4,8 +4,8 @@ Los excesos en que haya incurrido cada una de las organizaciones de pescadores a
 9,1% diciembre.
 2.- Para efectos de computar adecuadamente las capturas autorizadas, el Servicio Nacional de Pesca deberá dividir por el factor 0,9 las toneladas desembarcadas de Merluza del sur que se encuentren enteras evisceradas.
 Asimismo, para fines de determinar la materia prima de Merluza del sur en relación a sus productos derivados, se utilizarán los factores de conversión que establezca el Servicio Nacional de Pesca para estos efectos.
-3.- Las actividades extractivas de las organizaciones sometidas al Régimen Artesanal de Extracción, antes individualizadas, durante el año 2008, se efectuarán en las siguientes fechas:
-NOTA: VER DIARIO OFICIAL DE 16.01.2008, PAGINA 8
+3.- Las actividades extractivas de las organizaciones sometidas al Régimen Artesanal de Extracción, durante periodo junio-diciembre de 2008, se efectuarán en las siguientes fechas:
+NOTA: VER DIARIO OFICIAL DE 04.06.2008, PAGINA 3
 No obstante lo anterior, se permitirá realizar actividades extractivas en períodos distintos a los señalados, en los siguientes casos:
 i) En el evento que la respectiva organización de pescadores artesanales acredite ante la unidad ejecutora encargada de los mecanismos de control, la existencia de un contrato de compra de Merluza del sur que establezca las fechas de pesca y los volúmenes comprometidos.
 La unidad ejecutora deberá comunicar dicho contrato a la Dirección Regional de la XI Región, del Servicio Nacional de Pesca, para efectos de la visación respectiva, conforme el procedimiento que dicho organismo fiscalizador establezca a estos efectos.
