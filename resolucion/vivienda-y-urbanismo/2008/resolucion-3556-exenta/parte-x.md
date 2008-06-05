@@ -1,0 +1,2 @@
+1° Modificase el número 3° de la resolución N° 5.345 (V. y U.), de 2007, en su texto modificado por el número 3° de la resolución exenta Nº 5.656 (V. y U.), de fecha 26 de octubre de 2007, que aprueba nómina de proyectos de construcción del Fondo Solidario de Vivienda correspondiente a concurso del mes de septiembre, pre-seleccionados con Calificación Condicional y su cuadro de resumen por región, por los siguientes:
+NOTA: VER DIARIO OFICIAL DE 05.06.2008, PAGINA 6
