@@ -144,7 +144,7 @@ Troncal: Tramo:
 Manuel Castillo hasta el Límite Urbano.
 - Av. Senador
 Luis Valente R. entre Vicuña Mackenna y
-Rotonda B. O'Higgins.
+Rotonda B. O.Higgins.
 - 18 de Septiembre entre Rotonda Alcalde M.
 Castillo y E. Flores.
 - Senador Humberto Palza Hasta el límite urbano
@@ -160,13 +160,13 @@ Lastarria.
 - Senador Luis
 Valente R. entre P. Lynch y Vicuña
 Mackenna.
-Colectora -
+Colectora .
 Distribuidora: Tramo:
 - San Marcos en toda su extensión.
 - R. Sotomayor entre M. Lira y Santo
 Domingo.
 - Manuel Rodríguez en toda su extensión.
-- B. O'Higgins en toda su extensión.
+- B. O.Higgins en toda su extensión.
 - Chacabuco en toda su extensión.
 - Colón en toda su extensión.
 - Baquedano en toda su extensión.
