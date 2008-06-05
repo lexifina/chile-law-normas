@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Croacia sobre Cooperación en el Campo de la Cultura, suscrito en Santiago el 10 de abril de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
