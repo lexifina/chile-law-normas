@@ -1,0 +1,1 @@
+Artículo único: Desígnase como integrante del Consejo del Fondo Nacional de la Discapacidad, por el período legal de cuatro años, a don Milton González Alarcón, Cédula de Identidad Nº 6.784.603-6, en representación de la Sociedad Pro Ayuda del Niño Lisiado, representante de instituciones privadas de beneficencia, constituidas para atender a personas con discapacidad.
