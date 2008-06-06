@@ -36,6 +36,9 @@ Girodactilosis Gyrodactylus salaris
 Iridovirosis de
 la Dorada Japonesa Iridovirus de la Dorada
 Japonesa
+Enfermedad del Virus de la enfermedad
+Páncreas del páncreas, de la
+familia Togaviridae
 LISTA 2 DE PECES
 Enfermedad Agente Causal
 Necrosis Pancreática
@@ -96,8 +99,7 @@ Baculovirosis esférica Baculovirus tipo
 Penaeus monodon
 Necrosis Hipodérmica y Virus de la Necrosis
 Hipodérmica
-Hematopoyética Infecciosa y Hematopoyética Infecciosa
-Plaga del Cangrejo de Río Aphanomyces astaci
+Hematopoyética Infecciosa y Hematopoyética Infecciosa Plaga del Cangrejo de Río Aphanomyces astaci
 Virosis Mortal
 de los Genitores Virus de la Virosis Mortal
 de los Genitores
