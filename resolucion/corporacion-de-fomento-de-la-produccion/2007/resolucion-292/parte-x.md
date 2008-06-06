@@ -31,16 +31,17 @@ b) Aprobar los proyectos de inversión de Alta Tecnología para la Provincia de 
 c) Supervigilar, coordinar y orientar la aplicación del Programa.
 I.3 Vigencia del Programa.
 El Programa operará hasta el 31 de diciembre de 2011.
-II. Beneficiarios y Proyectos Elegibles Beneficiarios:
+II. Beneficiarios y Proyectos Elegibles
+Beneficiarios:
 Podrán postular a los incentivos del Programa de Promoción y Atracción de Inversiones de Alta Tecnología, las empresas o entidades tecnológicas extranjeras con proyectos de inversión de alta tecnología localizados en cualquiera de las regiones del país y que contemplen una inversión igual o superior a US$500.000.
 Para estos efectos se entenderá por empresas o entidades tecnológicas extranjeras, las siguientes:
-* Las empresas constituidas en el exterior, y
-* Las empresas creadas en Chile, conforme a la ley chilena, cuyo capital ha sido aportado mayoritariamente directa o indirectamente, a través de empresas constituidas en el exterior.
-* Las entidades tecnológicas constituidas en el exterior o constituidas legalmente en Chile como persona jurídica.
+. Las empresas constituidas en el exterior, y . Las empresas creadas en Chile, conforme a la ley chilena, cuyo capital ha sido aportado mayoritariamente directa o indirectamente, a través de empresas constituidas en el exterior.
+. Las entidades tecnológicas constituidas en el exterior o constituidas legalmente en Chile como persona jurídica.
 Excepcionalmente, podrán postular a este Programa los Centros, Entidades o Instituciones Tecnológicas Nacionales, con personalidad jurídica propia, en la medida que concurran con una empresa o entidad tecnológica extranjera, bajo una modalidad asociativa tales como convenios de colaboración, asociatividad, coejecución y otros similares que expresen la voluntad y demuestren factibilidad de ejecutar en forma conjunta un proyecto de desarrollo tecnológico en el país.
 Para esta modalidad de postulación, de carácter asociativa, el monto de inversión del proyecto que se pretenda ejecutar podrá ser inferior a US$500.000.
 En el caso que postule un consorcio, bastará que la inversión la realice una de las empresas integrantes del mismo, para que las distintas empresas del consorcio puedan beneficiarse con los subsidios contemplados en este Reglamento. Deberán designar todas ellas un mandatario común y se exigirá que todas las empresas que lo integren se comprometan a desarrollar un proyecto común.
 En el caso de empresas que estén relacionadas en propiedad o gestión con otra en conformidad a lo estipulado en la ley Nº 18.046 (Ley sobre Sociedades Anónimas) o que pertenezca a un grupo empresarial en conformidad a lo estipulado en la ley Nº 18.045 (Ley de Mercado de Valores) bastará que la postulación y/o inversión la realice una de ellas pudiendo otra distinta ejecutar el proyecto y/o beneficiarse con los subsidios contemplados en este Reglamento.
+Las empresas o entidades ya instaladas en el país, que no hayan postulado a este Programa en la oportunidad que concretaron su inversión, podrán hacerlo, en la medida que, ajustándose al objeto del Programa, presenten un proyecto nuevo de inversión, o bien, proyectos de ampliación de inversiones, en los términos referidos en los párrafos siguientes.
 Proyectos Elegibles:
 Las empresas o entidades tecnológicas postulantes a los subsidios deberán acreditar que la inversión corresponde a proyectos de alta tecnología, los que deberán ser calificados por CORFO.
 Se consideran proyectos de inversión de alta tecnología aquellos que favorezcan en forma intensiva el desarrollo y/o uso de nuevas tecnologías en los campos de las tecnologías de información y comunicaciones, biotecnología, nuevos materiales, electrónica e ingeniería de procesos.
@@ -55,9 +56,12 @@ f) Centros de Integración y Desarrollo Tecnológico.
 g) Centros de Investigación Tecnológica.
 h) Centro de Ensayos Clínicos.
 Estos proyectos podrán ser desarrollados en diversos sectores y/o áreas productivas, como por ejemplo:
-* Industrias verticales como sector financiero, transporte, bienes de consumo, energía, telecomunicaciones y retail, entre otras.
-* Cluster productivos como sector minero, acuicultura, fruticultura, agroindustria e industria del vino, entre otros.
-* Industrias tecnológicas, como tecnologías de información, tecnología médica, biotecnología, microelectrónica y nuevos materiales, entre otras.
+. Industrias verticales como sector financiero, transporte, bienes de consumo, energía, telecomunicaciones y retail, entre otras.
+. Cluster productivos como sector minero, acuicultura, fruticultura, agroindustria e industria del vino, entre otros.
+. Industrias tecnológicas, como tecnologías de información, tecnología médica, biotecnología, microelectrónica y nuevos materiales, entre otras.
+Ampliación de Inversiones:
+Las empresas o entidades que hayan ejecutado proyectos de inversión bajo las normas del Programa, podrán postular proyectos de ampliación de sus inversiones, en la medida que ajustándose al objeto del programa, importen una generación relevante de empleos, o bien, acrediten una inversión adicional de, a lo menos, US$250.000.
+Corresponderá a la Gerencia de Inversión y Desarrollo evaluar y calificar la procedencia de las solicitudes que se presenten, la cual ponderará los fundamentos de las mismas, y las presentará al Comité Programa de Promoción y Atracción de Inversiones de Alta Tecnología, el cual decidirá en definitiva sobre su aprobación.
 III. Incentivos
 El financiamiento de los subsidios provendrá de los recursos que se asigne para ello en el presupuesto anual de la Corporación.
 El Comité aprobará el otorgamiento y el monto de los subsidios presentados y evaluados por la Gerencia de Inversión y Desarrollo, según los criterios señalados en el punto Nº IV del presente Reglamento.
@@ -65,10 +69,11 @@ Para todos los subsidios o incentivos a que se refieren las disposiciones siguie
 Los incentivos asociados al Programa son los siguientes:
 III.1 Subsidio a Estudios de Preinversión.
 Se podrá subsidiar la realización, según sea el caso, de los siguientes estudios:
-* Estudios de factibilidad.
-* Estudios de localización.
-* Estudios de due dilligence o de prospección de mercados en Chile.
-* Otros estudios previos y necesarios para la materialización de la inversión (ej. Estudio de impacto ambiental, estudio de mecánica de suelos, estudio arquitectónico y/o de ingeniería).
+. Estudios de factibilidad.
+. Estudios de localización.
+. Estudios de due dilligence o de prospección de
+mercados en Chile.
+. Otros estudios previos y necesarios para la materialización de la inversión (ej. Estudio de impacto ambiental, estudio de mecánica de suelos, estudio arquitectónico y/o de ingeniería).
 El monto del subsidio para estudios de preinversión no podrá exceder del 60% del costo total del estudio y tendrá un tope máximo por empresa o entidad tecnológica de US$30.000.
 A) Postulación
 Al momento de postular a este subsidio, la empresa o entidad tecnológica deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal, y adjuntar los siguientes antecedentes en los términos establecidos en dicho formulario:
@@ -152,10 +157,10 @@ Además, la empresa o entidad tecnológica beneficiaria podrá reemplazar al o a
 En casos calificados CORFO, a través del Gerente de Inversión y Desarrollo, podrá definir una modalidad de pago alternativa, mediante el otorgamiento de anticipos contra garantías, debiendo tomar las medidas que procedan para cautelar los intereses de la Corporación. En este evento se deberá proceder a rendir cuentas conforme a lo dispuesto en la resolución Nº 759 de 2003, de la Contraloría General de la República.
 III.4 Subsidio a la Inversión en Activos Fijos Inmovilizados.
 Se podrá subsidiar la materialización de inversiones en activos fijos inmovilizados originadas por el proyecto de inversión, que entre otros, incluye:
-* Compra de terrenos.
-* Urbanización de terrenos.
-* Construcción de infraestructura industrial.
-* Equipamiento tecnológico.
+. Compra de terrenos.
+. Urbanización de terrenos.
+. Construcción de infraestructura industrial.
+. Equipamiento tecnológico.
 El monto del subsidio no podrá ser superior al 40% de la inversión en activos fijos inmovilizados con un tope máximo de US$2.000.000.- por empresa o entidad tecnológica.
 Si una empresa o entidad tecnológica postula a los subsidios a la inversión en activos fijos inmovilizados y al arrendamiento a largo plazo de inmuebles, el monto máximo que se le otorgue por ambos, no podrá ser superior a US$2.000.000 por proyecto.
 Se considerarán las inversiones efectuadas con posterioridad a la fecha del Acuerdo del Comité. Así mismo, podrán considerarse las inversiones efectuadas entre la fecha de postulación y el respectivo Acuerdo del Comité, siempre y cuando tales inversiones hayan sido previstas en la postulación.
@@ -265,5 +270,8 @@ c) Impacto económico en la región o el país:
 Generación de empleo, transferencia de tecnología, acceso a nuevos mercados, desarrollo de territorios, potencialidades de encadenamiento productivo.
 d) Capacidades del equipo ejecutivo.
 El Comité de Alta Tecnología deberá aprobar el otorgamiento de los subsidios presentados y evaluados por la Gerencia de Inversión y Desarrollo según los criterios señalados precedentemente.
-V. Ejecución de los Acuerdos
+V. MODIFICACIÓN DE INCENTIVOS NO PERCIBIDOS.
+Los beneficiarios del Programa, cuyos proyectos se encuentren actualmente en ejecución y a quienes se les haya aprobado y otorgado subvenciones o subsidios por Acuerdos del Comité Programa de Promoción y Atracción de Inversiones de Alta Tecnología, que aún no hayan sido íntegramente percibidos bajo las normas reglamentarias vigentes a la época de su otorgamiento, podrán solicitar modificaciones al monto de las subvenciones o subsidios otorgados, en la medida que las modificaciones al Reglamento del Programa de Alta Tecnología contemplen subvenciones o subsidios que les resulten más beneficiosos.
+Para ello, los beneficiarios deberán justificar su solicitud expresando las razones objetivas que sustentan su petición, las que en todo caso serán evaluadas y calificadas por la Gerencia de Inversión y Desarrollo, quien ponderará los fundamentos de tales solicitudes y las presentará al Comité Programa de Promoción y Atracción de Inversiones de Alta Tecnología, el cual decidirá en definitiva sobre su aprobación.
+VI. Ejecución de los Acuerdos
 El Gerente de Inversión y Desarrollo dictará las resoluciones que deban emitirse en virtud de este Reglamento y suscribirá y llevará a efecto los contratos que formalicen las respectivas subvenciones.
