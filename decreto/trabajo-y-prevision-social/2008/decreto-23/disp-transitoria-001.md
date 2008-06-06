@@ -1,0 +1,1 @@
+Artículo primero. Durante los dos primeros años de vigencia del Título I de la ley Nº 20.255, para los efectos de la aplicación de la letra b) del artículo 3º de dicha ley, el Instituto de Previsión Social utilizará como instrumento técnico de focalización la Ficha de Protección Social que establece el decreto supremo Nº 291, de 2006, del Ministerio de Planificación.
