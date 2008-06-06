@@ -1,1 +1,0 @@
-Anótese, tómese de razón por la Contraloría General de la Republica y publíquese en el Diario Oficial.- Carlos Alvarez Voullième, Vicepresidente Ejecutivo.- Jaime Arellano Quintana, Fiscal.- Yerko Koscina Peralta, Secretario General.
