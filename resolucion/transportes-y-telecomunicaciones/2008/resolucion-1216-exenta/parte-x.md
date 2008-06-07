@@ -1,0 +1,5 @@
+Modifícase el numeral 1. del Resuelvo de la resolución exenta Nº 131, de 24 de enero de 2005, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en los siguientes sentidos:
+a) Sustitúyase la letra b2) por la siguiente:
+"b2) Rural Periférico: Este comprenderá a los servicios cuyos trazados o itinerarios se prestan desde vías o localidades ubicadas fuera del Radio Urbano de la ciudad de Santiago hasta ciudades y localidades situadas, tanto en la Región Metropolitana, como fuera del ámbito geográfico de la misma".
+b) Sustitúyase la letra c) por la siguiente:
+c) El Registro de Servicios Interurbanos de Transporte Público de Pasajeros de la Región Metropolitana. Este comprenderá a todos los servicios inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros de la Región Metropolitana que superen los 200 km. de recorrido y aquellos que sin excederlos unen la ciudad de Santiago con localidades o ciudades costeras ubicadas en la V Región o, con cualquier otra ciudad o localidad situada fuera del límite de la Región Metropolitana.
