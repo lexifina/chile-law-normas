@@ -1,0 +1,4 @@
+Ley Núm. 20.266
+CREA CARGOS EN DIRECCIÓN REGIONAL DEL SERVICIO ELECTORAL DE LA REGIÓN DE ARICA Y PARINACOTA Y DICTA NORMA RELATIVA A PARTIDOS POLÍTICOS EN NUEVAS REGIONES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
