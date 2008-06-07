@@ -11,10 +11,15 @@ al interior de éste, en parte de sus
 itinerarios o trazados.
 b2) RURAL PERIFÉRICO: Este comprenderá a los
 servicios cuyos trazados o itinerarios se
-prestan exclusivamente en vías ubicadas fuera
-del Radio Urbano de la Ciudad de Santiago,
-pero al interior de la Región Metropolitana.
-c) EL REGISTRO DE SERVICIOS INTERURBANOS DE TRANSPORTE PÚBLICO DE PASAJEROS DE LA REGIÓN METROPOLITANA.
-Este comprenderá a todos los servicios que superan los 200 Km. de recorrido, y los que sin exceder los 200 Km. unen la ciudad de Santiago con localidades o ciudades costeras ubicadas en la V Región, que se hayan inscrito en el Registro Nacional de Servicios de Transporte Público de Pasajeros de la Región Metropolitana.
+prestan desde vías o localidades ubicadas
+fuera del Radio Urbano de la ciudad de
+Santiago hasta ciudades y localidades
+situadas, tanto en la Región Metropolitana,
+como fuera del ámbito geográfico de la misma.
+c) El Registro de Servicios Interurbanos de Transporte
+Público de Pasajeros de la Región Metropolitana.
+Este comprenderá a todos los servicios inscritos
+en el Registro Nacional de Servicios de Transporte
+Público de Pasajeros de la Región Metropolitana que superen los 200 km. de recorrido y aquellos que sin excederlos unen la ciudad de Santiago con localidades o ciudades costeras ubicadas en la V Región o, con cualquier otra ciudad o localidad situada fuera del límite de la Región Metropolitana.
 Los Servicios señalados en las letras a) y b1) anteriores estarán contenidos dentro del Registro de Servicios de Transporte de Pasajeros de Santiago, al que aluden los artículos 11 y 12 de la ley 19.040.
 A los vehículos de los servicios señalados en las letras b2) y c) anteriores no les será aplicable lo dispuesto en los artículos 11 y 12 de la ley 19.040 2.- Derógase la Resolución Exenta Nº 730 de 1999, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
