@@ -1,0 +1,6 @@
+1.- Nómbrase a contar del día 21 de abril de 2008 a don Eduardo Alejandro Morales Espinosa, RUN Nº 7.477.825-9, como Defensor Nacional Transitorio y Provisional de la Defensoría Penal Pública, Directivo, grado 3º de la Escala de Sueldos del Servicio, en la forma establecida en el artículo quincuagésimo noveno de la ley Nº 19.882, en tanto finaliza el concurso público abierto, y de amplia difusión, destinado a proveer dicho cargo.
+2.- La persona nombrada, por razones de buen servicio, asume sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto, considerando que sus antecedentes ya fueron acreditados ante la Contraloría General de la República.
+3.- El Sr. Eduardo Alejandro Morales Espinosa conservará la propiedad de su cargo de Defensor Regional de la V Región de Valparaíso, Titular, grado 3º de la Escala de Sueldos del Servicio, y percibirá las remuneraciones asignadas al cargo de Defensor Nacional Transitorio y Provisional de la Defensoría Penal Pública, Directivo, grado 3º de la Escala de Sueldos del Servicio.
+4.- El presente nombramiento tiene el carácter de transitorio y provisional, no pudiendo exceder de un período improrrogable de un año.
+Impútese el gasto a:
+10-09-01-21-01-001.
