@@ -1,0 +1,6 @@
+MODIFICA DECRETO QUE INDICA. OFICIALIZA CARGO CONSEJO NACIONAL DE PESCA QUE INDICA
+Núm. 19.- Santiago, 8 de febrero de 2008.- Visto: lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 85 y Nº 217, ambos de 2003, Nº147 de 2004, Nº 56 de 2005 y Nº 303 de 2006, todos del Ministerio de Economía, Fomento y Reconstrucción; la carta de renuncia de fecha 30 de octubre de 2007 de don José Benito Ortiz Torres.
+Considerando:
+Que mediante decreto supremo Nº 303 de 2006, del Ministerio de Economía, Fomento y Reconstrucción, se oficializó la nómina de los miembros del Consejo Nacional de Pesca, de conformidad con lo dispuesto en el artículo 146 de la Ley General de Pesca y Acuicultura.
+Que en el artículo 27 del Reglamento para la Elección de los Consejeros del Consejo Nacional de Pesca, D.S. Nº 85 de 2003, del Ministerio de Economía, Fomento y Reconstrucción, se establece la facultad de los Consejeros para renunciar anticipadamente a sus cargos y el procedimiento para proveer los cargos vacantes, tanto titulares como suplentes,
+Decreto:
