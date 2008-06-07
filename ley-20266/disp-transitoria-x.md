@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que represente la aplicación de esta ley durante el presente año, se financiará con cargo al presupuesto del Servicio Electoral, según correspondiere y, en lo que no alcanzare, con cargo a aquellos recursos que se consulten en la Partida Presupuestaria Tesoro Público.".
