@@ -1,0 +1,3 @@
+OTORGA A HIDROMAULE S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LA CENTRAL HIDROELÉCTRICA DE PASADA LIRCAY EN LA REGIÓN DEL MAULE, PROVINCIA DE TALCA, COMUNA DE SAN CLEMENTE
+Núm. 129.- Santiago, 25 de abril de 2008.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. N° 1879, de fecha 21 de abril de 2008, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley N° 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
