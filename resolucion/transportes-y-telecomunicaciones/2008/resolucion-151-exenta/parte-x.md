@@ -1,0 +1,4 @@
+1.- Autorízase en forma excepcional al Sr. Luis Vargas López, para inscribir en el Registro de Servicios de Transporte de Pasajeros de esta Región, en el servicio rural entre las localidades de Alcones Bajos - Alcones Altos - Pejerrey - Las Torcazas - Cerro Negro, comuna de Ovalle, el Minibús PPU. XZ.5391;
+2.- La excepción referida precedentemente regirá una vez que el interesado cumpla con todos los requisitos para obtener Certificado de Inscripción del Registro de Servicios de Transporte de Pasajeros;
+3.- Esta autorización mantendrá su vigencia mientras el contrato de adjudicación del subsidio se encuentre vigente.
+4.- Cualquier incumplimiento en la prestación del servicio autorizado, dará origen a algunas de las sanciones que se contemplan en el decreto supremo Nº 212, de 1992, citado en Visto, previo el procedimiento administrativo allí reglamentado.
