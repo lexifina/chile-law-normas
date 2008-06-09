@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Latinoamericana de Investigación de la Propiedad Intelectual para el Desarrollo", la que también podrá usar el nombre de "Corporación Innovarte", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio y 7 de diciembre de 2007, y 14 de marzo de 2008, otorgadas ante el Notario Público de Santiago, don Sergio Carmona Barrales.
