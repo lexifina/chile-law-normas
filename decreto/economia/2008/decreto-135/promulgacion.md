@@ -1,0 +1,1 @@
+Tómese razón, regístrese, comuníquese y publíquese.- MICHELLE BACHELLET JERIA, Presidenta de la República.- Hugo Lavados Montes, Ministro de Economía, Fomento y Reconstrucción.- Andrés Velasco Brañes, Ministro de Hacienda.
