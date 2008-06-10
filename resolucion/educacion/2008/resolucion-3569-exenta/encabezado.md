@@ -1,0 +1,8 @@
+FIJA CÓDIGOS DE OBSERVACIÓN DEL SISTEMA DE INSPECCIÓN DEL MINISTERIO DE EDUCACIÓN
+Núm. 3.569 exenta.- Santiago, 16 de mayo de 2008.- Considerando:
+Que es deber del Estado velar por la eficiencia y eficacia de los procedimientos administrativos que rigen sus actos, procurando la simplificación y rapidez de los trámites con el objeto de lograr el mejor aprovechamiento de los medios disponibles;
+Que, en este contexto, el Ministerio de Educación está implementando un proyecto denominado "Sistema Integral de Apoyo a la Gestión de los Establecimientos Educacionales", lo anterior implica, entre otros aspectos, mejorar la gestión en el área de la fiscalización;
+Que, para estos fines, el Ministerio de Educación, a partir de un trabajo del equipo técnico de Inspección Nacional y previa consulta a los equipos de Inspección Regional, ha sistematizado los Códigos en el área de la Inspección, lo que permitirá fortalecer la función de fiscalización.
+Que, es necesario fijar los Códigos de Observación con el objeto de informar a los sostenedores de establecimientos educacionales y a los funcionarios del Ministerio de Educación, y,
+Visto: Lo dispuesto en la ley Nº 18.956 que reestructura el Ministerio de Educación, el DFL Nº 1, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.962, Orgánica Constitucional de Enseñanza; el decreto con fuerza de ley Nº 2, de 1998; el decreto supremo de Educación Nº 8.144, de 1980 y sus modificaciones; el decreto supremo de Educación Nº 177, de 1996 y sus modificaciones; resolución exenta Nº 8.756, de 2005 y la resolución Nº 520, de 1996, de la Contraloría de la República y sus modificaciones,
+Resuelvo:

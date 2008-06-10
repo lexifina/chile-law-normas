@@ -1,0 +1,2 @@
+1º: Fíjense los Códigos de Observación contenidos en Anexo I, que pasa a formar parte integrante de esta resolución, los que servirán de base para la función de inspección, en el marco del proyecto de apoyo a la gestión de establecimientos educacionales.
+2º: Declárese que estos Códigos de Observación deberán ser usados por la inspección en la fiscalización a los establecimientos educacionales, de acuerdo a la legislación vigente.
