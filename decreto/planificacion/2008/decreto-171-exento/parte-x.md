@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Ejecutores y Consultores del FOSIS a la sociedad "Organismo Técnico de Capacitación Gentium Limitada" por incumplimiento contractual con el FOSIS, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del FOSIS.
