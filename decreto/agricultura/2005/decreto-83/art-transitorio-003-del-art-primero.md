@@ -1,0 +1,1 @@
+Artículo 3º. En los concursos que sean llamados durante el año 2008, no será aplicable la norma establecida en el artículo 34 del Reglamento, respecto del ordenamiento de los planes de manejo según la cantidad de veces que los predios hubieren obtenido incentivos del Sistema.
