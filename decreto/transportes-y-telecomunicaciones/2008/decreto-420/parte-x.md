@@ -1,0 +1,2 @@
+1. Modifícase, de oficio, la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Chonchi, señal distintiva XQD-500, cuyo titular es la sociedad Comunicaciones Alcides Alejandro Gómez Haro E.I.R.L, RUT Nº 76.577.970-7, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de concesión a 99,1 MHz.
+2. Es obligación de la concesionaria, el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y modificaciones, en lo que le sean aplicables.
