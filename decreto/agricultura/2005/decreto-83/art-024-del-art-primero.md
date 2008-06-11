@@ -13,4 +13,7 @@ k) Coordinación de las propuestas de modificación de la normativa del programa
 l) Definición del parámetro (pH o porcentaje de saturación de aluminio) a utilizar en los programas específicos de enmiendas calcáreas y de praderas.
 m) Definición de la superficie máxima a considerar de la unidad muestral compuesta de los análisis de fertilidad de suelo.
 n) Procedimiento para el orden de presentación de los documentos y antecedentes de cada solicitud.
-Para favorecer el manejo y operación integrada y coherente del Programa a nivel Regional, las proposiciones que el Comité Técnico Regional establezca para los puntos a), b), c), d), e), g), i), j), k), l) y m), también deberán ser puestas a disposición de INDAP.
+ñ) Definición de los criterios para aplicar la excepción de representar a través de un mismo análisis de suelo más de un potrero.
+o) Definición de las prácticas que favorezcan la biodiversidad susceptibles de puntaje adicional.
+p) Definición de los plazos de ejecución de las prácticas en consideración a que la vigencia del sistema de incentivos para la recuperación de suelos degradados que establece el DFL. Nº235, de 1999, del Ministerio de Agricultura, concluye el 15 de noviembre de 2009.
+Para favorecer el manejo y operación integrada y coherente del Programa a nivel regional, las proposiciones que el Comité Técnico Regional respectivo establezca para los literales a), b), c), d) e), g), i), j), k), l), m), ñ), o) y p) de este artículo, también deberán ser puestas a disposición de INDAP.
