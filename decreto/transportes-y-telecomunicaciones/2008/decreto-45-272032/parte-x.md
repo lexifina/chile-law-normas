@@ -1,0 +1,2 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Laja, señal distintiva XQC-496, cuyo titular es la Sociedad de Comunicaciones Futuro Limitada, RUT Nº 77.849.380-2, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de la concesión a la 101,1 MHz.
+2. Es obligación de la concesionaria, el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
