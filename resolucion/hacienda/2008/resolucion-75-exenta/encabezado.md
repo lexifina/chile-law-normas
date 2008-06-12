@@ -1,0 +1,2 @@
+FIJA PROCEDIMIENTO PARA SOLICITAR BENEFICIOS ESTABLECIDOS EN LOS ARTÍCULOS 3° Y 5° TRANSITORIOS DE LA LEY N° 20.265, PUBLICADA EN EL D.O. DE 23 DE MAYO DE 2008
+Extracto de resolución exenta del Servicio de Impuestos Internos N° 75, del 9 de junio de 2008, que establece:
