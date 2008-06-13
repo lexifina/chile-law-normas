@@ -1,0 +1,1 @@
+Acéptase a contar del 15 de abril de 2008, la renuncia a su calidad de miembro del Consejo Directivo del Comité Sistema de Empresas - SEP - de la Corporación de Fomento de la Producción y a su calidad de Presidente de dicho Consejo, a don Patricio Rojas Saavedra, RUT Nº 3.244.374-5.
