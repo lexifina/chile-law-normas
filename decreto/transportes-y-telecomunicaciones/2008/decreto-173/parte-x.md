@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa VTR Banda Ancha (Chile) S.A., R.U.T. Nº 96.787.750-6, con domicilio en Reyes Lavalle Nº 3340, piso 9, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos autorizados, mediante decreto supremo Nº 744 de 2007, del Ministerio de Transportes y Telecomunicaciones, para instalar, operar y explotar el servicio público de telefonía móvil, como se indica a continuación:
+NOTA: VER DIARIO OFICIAL DE 13.06.2008, PAGINA 12
+2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
