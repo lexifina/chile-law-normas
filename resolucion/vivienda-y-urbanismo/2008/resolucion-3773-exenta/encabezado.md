@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIÓN EXENTA N° 6.313, DE 2007, QUE MODIFICA RESOLUCIÓN EXENTA 367, DE 2007, Y APRUEBA SELECCIÓN DE PROYECTOS DE CONSTRUCCIÓN DEL FONDO SOLIDARIO DE VIVIENDA CORRESPONDIENTE A CONCURSO DEL MES DE OCTUBRE DE 2007
+Santiago, 9 de junio de 2008.- Hoy se resolvió lo que sigue:
+Núm. 3.773 exenta.- Visto:
+1) El D.S. Nº 174, (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+2) La Resolución Exenta Nº 4.790, de fecha 14 de diciembre de 2006, del Ministerio de Vivienda y Urbanismo, y sus modificaciones, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2007 y señala el monto de los recursos destinados, entre otros, a la atención a través de los programas regulados por el D.S Nº 174, (V. y U.), de 2005;
+3) La Resolución Exenta Nº 367, (V. y U.), de fecha 19 de enero de 2007, publicada en el Diario Oficial del 26 de enero de 2007, y sus modificaciones, que llama a concurso para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda;
+4) La Resolución Exenta N° 6.313, (V. y U.), de fecha 23 de noviembre de 2007, que modifica la Resolución Exenta N° 367, (V. y U.), de 2007, y aprueba selección de proyectos de construcción del Fondo Solidario de Vivienda correspondiente a concurso del mes de octubre y deja sin efecto la Resolución Exenta N°6.025, (V. y U.), de 2007, y
+Considerando: El Oficio N° 336 de fecha 2 de abril de 2008, en el cual el Director Serviu de la Región Metropolitana solicita rectificar los montos de subsidio diferenciado a la localización de los proyectos:
+"Tecnoingeniería Conquista de Paine I", "Tecnoingeniería Conquista de Paine II", de la comuna de Paine, "Ayres de Colina" de Colina, "La Islita 2", "La Islita 4", "La Islita 5", "La Islita 6", "La Islita 8" y "La Islita 9", todos de Isla de Maipo "Comité Cambio 2000 segunda etapa" de Lampa y "Tecnoingeniería Estrella de Belén II" de Paine, dicto la siguiente
+Resolución:
