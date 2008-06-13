@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 1º de junio de 2008, la renuncia voluntaria presentada por don Miguel Ángel Avendaño Berríos, R.U.T. Nº 7.683.788-0, al cargo de Rector de la Universidad Tecnológica Metropolitana.
