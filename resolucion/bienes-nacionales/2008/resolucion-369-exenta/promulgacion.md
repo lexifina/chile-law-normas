@@ -1,0 +1,1 @@
+Anótese, regístrese, notifíquese y publíquese.- María Angélica Fuentes Fuentealba, Intendenta Región del Biobío.- Mauricio Ortiz Solorza, Secretario Regional Ministerial Bienes Nacionales Región del Biobío.
