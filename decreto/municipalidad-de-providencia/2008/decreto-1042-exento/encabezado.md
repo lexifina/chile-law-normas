@@ -1,0 +1,17 @@
+PROMULGA DOCUMENTO FE DE ERRATA PLAN REGULADOR COMUNAL DE PROVIDENCIA 2007
+Núm. 1.042 exento.- Providencia, 4 de junio de 2008.- Vistos: Lo dispuesto por los artículos 41 y siguientes de la Ley General de Urbanismo y Construcciones; en los artículos 2.1.10 y siguientes de la Ordenanza General de Urbanismo y Construcciones y artículos 5 letras d) y k), 6, 12, 63 letra i) y 65 letra b) de la Ley N°18.695 de 1988, Orgánica Constitucional de Municipalidades, y
+Considerando:
+1.- Que por decreto alcaldicio ex. Nº 131 del 19 de enero de 2007, se promulga la aprobación del Plan Regulador Comunal de Providencia, que pasa a denominarse Plan Regulador Comunal de Providencia 2007, derogándose el Plan Regulador Comunal de Providencia, aprobado por decreto supremo Nº424 del 21 de noviembre de 1975 del Ministerio de Vivienda y Urbanismo excepto el seccional EXCCU, RM-PIS-88/19, decreto supremo Minvu N°232 de 14 de Diciembre de 1988.-
+2.- Que por Oficio Nº 1360 del 14 de Febrero de 2007, la Secpla Municipalidad de Providencia solicita a la Secretaría Regional Metropolitana de Vivienda y Urbanismo informe el procedimiento para incluir fe de errata en el Plan Regulador Comunal;
+3.- Que por Ord Nº 724 del 23 de febrero de 2007, la Secretaria Regional Metropolitana de Vivienda y Urbanismo informa solicitud municipal sobre procedimiento para informar fe de errata al Plan Regulador Comunal;
+4.- Que por memorándum Nº 5.449 del 21 de marzo de 2007, la Secpla Municipalidad de Providencia solicita al director jurídico y al director de obras municipales revisar y otorgar visto bueno al consolidado fe de errata PRCP 2007;
+5.- Que por oficio Nº 3.321 del 23 de mayo de 2007, la Secpla Municipalidad de Providencia solicita a la Secretaría Regional Metropolitana de Vivienda y Urbanismo informe sobre consolidado fe de errata PRCP 2007;
+6.- Que por Ord Nº 2.054 del 12 de junio de 2007, la Secretaría Regional Metropolitana de Vivienda y Urbanismo informa observaciones a documento fe de errata PRCP 2007;
+7.- Que por oficio Nº 4.361 del 5 de julio de 2007, la Secpla Municipalidad de Providencia solicita a la Secretaría Regional Metropolitana de Vivienda y Urbanismo informe definitivo sobre consolidado fe de errata PRCP 2007;
+8.- Que por Ord Nº 2.606 del 20 de julio de 2007, la Secretaría Regional Metropolitana de Vivienda y Urbanismo indica procedimiento y nuevas observaciones sobre consolidado fe de errata PRCP 2007;
+9.- Que por oficio Nº 5.527 del 23 de agosto de 2007, el alcalde de la Municipalidad de Providencia vuelve a solicitar a la Secretaría Regional Metropolitana de Vivienda y Urbanismo informe final sobre consolidado fe de errata PRCP 2007;
+10.- Que por Ord Nº 3.544 del 4 de octubre de 2007, la Secretaria Regional Metropolitana de Vivienda y Urbanismo informa pronunciamiento final favorable a proposición de documento fe de erratas PRCP 2007, que rectifica el Plan Regulador Comunal de Providencia 2007.
+11.- Que por memorándum Nº 23.418 del 12 de noviembre de 2007, la Secpla Municipalidad de Providencia envía al alcalde los antecedentes definitivos del documento fe de errata PRCP 2007, para aprobación del Concejo Municipal;
+12.- Que por memorándum Nº 5.557 del 17 de marzo y N°9.347 de 6 de mayo, ambos de 2008, la Secpla Municipalidad de Providencia solicita al alcalde someta a aprobación del Concejo el documento fe de errata PRCP 2007;
+13.- El acuerdo Nº828 adoptado en sesión ordinaria Nº139 de 6 de mayo de 2008, del Concejo Municipal,
+Decreto:
