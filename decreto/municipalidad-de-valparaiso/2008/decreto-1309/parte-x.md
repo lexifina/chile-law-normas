@@ -1,0 +1,1 @@
+Aprobar la enmienda propuesta para el Plan Regulador en el Sector de Placilla de Peñuelas, Zona HM1, que aumenta en un 20% (de 0.7 a 0.84) el coeficiente de constructibilidad para las viviendas ubicadas en dicha zona.
