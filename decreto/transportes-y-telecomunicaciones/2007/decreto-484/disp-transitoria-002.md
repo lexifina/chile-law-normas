@@ -1,0 +1,1 @@
+Segundo: Para efectos de lo señalado en el Artículo 23º, la Subsecretaría de Telecomunicaciones establecerá la normativa técnica relativa a la forma en la cual se encaminarán las comunicaciones respectivas.
