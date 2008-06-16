@@ -1,0 +1,4 @@
+ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULO QUE INDICA
+Núm. 345 exento.- Santiago, 4 de abril de 2008.- Visto: Los artículos Nos. 1, 2, 3 y 6 del decreto ley Nº 799, de 1974, del Ministerio del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520, de 1996, de la Contraloría General de la República, y el oficio circular Nº 26, de 2003, de los Ministros de Hacienda e Interior.
+Considerando: Que se debe autorizar para circular en sábados en la tarde, domingos y festivos, el vehículo que se asigna a la Secretaría Regional Ministerial de Economía, Fomento y Reconstrucción de la Región de O.Higgins, en razón de las funciones que le corresponden al respectivo Secretario Regional Ministerial, en lo que se refiere a la economía regional, lo que hace necesario que aquel concurra a reuniones y actividades con representantes de los sectores público y privado.
+Decreto:
