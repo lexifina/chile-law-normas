@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIÓN DE "PLANO SECCIONAL ZONA PORTUARIA BAHÍA DE MEJILLONES"
+Núm. 997 exento.- Mejillones, mayo 23 de 2008.- Vistos: el decreto alcaldicio Nº 26/2004 - Registro de fecha 06.12.2004; la modificación del Plan Seccional Zona Portuaria Bahía de Mejillones; el acuerdo del Concejo Municipal tomado en sesión Nº 17/2008 Ordinaria de fecha 05.05.08, mediante el cual se aprueba la modificación del Plano Seccional Zona Portuaria Bahía de Mejillones y de acuerdo a la disposición legal de la Ordenanza General de Urbanismo y Construcción; y en uso de las atribuciones legales que me confiere el texto refundido de la ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones, dicto el siguiente:
+Decreto:
