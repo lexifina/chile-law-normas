@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de NO RENOVACIÓN, a contar del 1º de julio de 2008 de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular Rentas e Inversiones San Alfonso S.A., Rut Nº 77.922.720-0, como asimismo su arrendataria Sociedad de Espectáculos La Merced Limitada, Rut Nº 78.908.520-K, no ejercen la actividad en el local de Avda. Las Condes Nº9183, para la cual fue otorgada la patente:
+Rol Nº 401059-0 Cabaré.
+2. El Departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, ley de bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado.
