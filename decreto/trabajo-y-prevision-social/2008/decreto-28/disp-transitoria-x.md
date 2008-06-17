@@ -1,0 +1,1 @@
+Artículo transitorio.- Para efectos de lo dispuesto en el presente reglamento, serán asimismo considerados carentes de recursos los pensionados a que se refiere el inciso segundo del artículo segundo transitorio de la ley Nº 20.255.
