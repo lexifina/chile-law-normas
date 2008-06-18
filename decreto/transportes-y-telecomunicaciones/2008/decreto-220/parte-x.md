@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º, de la Ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQK-050, para la comuna de Santa Cruz, VI Región, renovada a la Ilustre Municipalidad de Santa Cruz, RUT Nº 69.090.600-7, mediante el decreto supremo Nº 608 de 24.10.2006, del Ministerio de Transportes y Telecomunicaciones, por no publicación en el Diario Oficial del citado decreto, dentro de los 30 días siguientes a la fecha de su notificación a la interesada.
