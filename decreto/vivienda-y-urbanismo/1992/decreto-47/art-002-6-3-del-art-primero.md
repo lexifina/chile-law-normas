@@ -5,9 +5,9 @@ El nivel de aplicación general de las rasantes corresponde al nivel de suelo na
 En todos los casos las rasantes se aplicarán haciéndolas rotar verticalmente sobre sus puntos de aplicación, con el grado de inclinación que corresponda según el presente artículo.
 El ángulo máximo de las rasantes con respecto al plano horizontal, expresado en grados sexagesimales, será el que se indica en la siguiente tabla:
 Regiones Angulo de las rasantes
-I a III Región 80°
+I a III y XV Región 80°
 IV a IX Región y R.M. 70°
-X a XII Región 60°
+X a XII y XIV Región 60°
 En cualquier caso, los edificios aislados de cinco o más pisos ubicados en zonas sin límite de altura, no podrán ocupar un volumen edificado superior al 90% del volumen teórico.
 Los distanciamientos, medidos en cada una de las alturas de la edificación que se señalan en la siguiente tabla, consideradas separadamente, serán:
 Altura de la Distanciamiento
@@ -41,4 +41,4 @@ Los distanciamientos a que se refiere el inciso anterior tendrán un mínimo de 
 Además del cumplimiento de los distanciamientos señalados, dichas antenas deberán cumplir las regulaciones sectoriales que establezca el Ministerio de Transportes y Telecomunicaciones o la Subsecretaría respectiva, en virtud de la ley Nº 18.168, Ley General de Telecomunicaciones. La persona natural o jurídica responsable de la operación de las antenas deberá dar cumplimiento a dichas regulaciones, especialmente en lo que se refiere a las edificaciones cercanas a la antena, sean éstas existentes o que se construyan con posterioridad a la instalación de la misma.
 Las instalaciones y equipos que sobrepasen la altura de 2 m, tales como salas de máquinas, estanques, chimeneas, ductos, equipos de climatización y paneles solares, ubicadas sobre el terreno o incorporadas a la edificación, deberán considerarse como fachadas sin vano y cumplir con los distanciamientos y rasantes exigidos en el presente artículo.
 Las salas de máquinas, chimeneas, estanques, miradores y similares elementos exteriores ubicados en la parte superior de los edificios podrán sobrepasar la altura de edificación máxima permitida, siempre que se encuentren contempladas en el proyecto aprobado, cumplan con las rasantes correspondientes y no ocupen más del 20% de la superficie de la última planta del edificio. El piso mecánico no se contabilizará para la altura máxima permitida siempre que se ubique en la parte superior de los edificios y se contemplen paramentos que impidan la visión de las instalaciones desde el exterior.
-Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las regiones I, II, XI y XII, los Planes Reguladores Comunales podrán disponer menores exigencias.
+Los Planes Reguladores Comunales, según sean las características ambientales, topográficas o de asoleamiento, podrán disponer mayores exigencias que las señaladas en las tablas contenidas en el presente artículo. Excepcionalmente, para las Regiones I, II, XI, XII y XV, los Planes Reguladores Comunales podrán disponer menores exigencias.
