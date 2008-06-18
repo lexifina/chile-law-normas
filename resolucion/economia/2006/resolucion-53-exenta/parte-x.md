@@ -1,18 +1,18 @@
 Artículo único: Díctase la Norma Técnica sobre "Definición de Zonas Rurales y Exigencias de Calidad de Servicio", propuesta por la Comisión Nacional de Energía, cuyo texto es el siguiente:
 1.- DEFINICION DE ZONAS RURALES.
 Defínase los siguientes tipos de zonas rurales:
-Zona rural tipo 1
-Zona rural tipo 2
+Zona rural tipo 1 Zona rural tipo 2
 1.1- Condiciones de clasificación para zona rural tipo 1
 Se entenderán como zonas rurales tipo 1, a aquellas comunas que cumplen simultáneamente con las siguientes dos condiciones:
 Condición 1:
 - Población total inferior a 70.000 habitantes;
-- Población total mayor a 70.000 habitantes y relación entre viviendas urbanas y superficie total de la comuna, inferior a 350 viviendas/km2 (NºViv.Urb./km2 < 350).
+- Población total mayor a 70.000 habitantes y relación entre viviendas urbanas y superficie total de la comuna, inferior a 350 viviendas/km2 (NºViv.Urb./km2 >350).
 Condición 2:
 - Número de clientes de la empresa dentro de la comuna inferior a 10.000;
-- Número de clientes de la empresa dentro de la comuna mayor a 10.000 y una relación entre la potencia total vendida y los kilómetros de línea de media tensión, inferior a 15 kW/km (kW/kmMT < 15).
+- Número de clientes de la empresa dentro de la comuna mayor a 10.000 y una relación entre la potencia total vendida y los kilómetros de línea de media tensión, inferior a 15 kW/km (kW/kmMT >15).
 1.2- Condiciones de clasificación para zona rural tipo 2
-Se entenderá como zonas rurales tipo 2 a aquellas zonas que cumplen con las condiciones establecidas para ser clasificada como zona rural tipo 1 y, adicionalmente, en forma simultánea, se cumplen las siguientes condiciones: Condición 1: Ser suministradas por un alimentador cuya longitud total conectado a través de líneas de media tensión sea superior a 75 km;
+Se entenderá como zonas rurales tipo 2 a aquellas zonas que cumplen con las condiciones establecidas para ser clasificada como zona rural tipo 1 y, adicionalmente, en forma simultánea, se cumplen las siguientes condiciones:
+Condición 1: Ser suministradas por un alimentador cuya longitud total conectado a través de líneas de media tensión sea superior a 75 km., límite mínimo que no será aplicable a los territorios insulares;
 Condición 2: Ser suministradas por un alimentador cuya relación entre la suma de las potencias de las subestaciones de distribución (transformación MT/BT), conectadas a dicho alimentador mediante líneas de media tensión y medida en kVA, respecto de la suma de las longitudes de esas mismas líneas de media tensión expresada en kilómetros, sea inferior a 50 kVA/km.
 1.3- Información a considerar para la clasificación de zona rural
 Para realizar la clasificación como zona rural tipo 1 o tipo 2, se deberá utilizar al menos la siguiente información:
