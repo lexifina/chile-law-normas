@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA DE DON CRISTIÁN MANRÍQUEZ SANDOVAL AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA XI REGIÓN DE AYSÉN
+Núm. 104.- Santiago, 19 de mayo de 2008.- Visto: La renuncia que se acompaña; en el D.F.L. Nº 29, de 16 de junio de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el D.F.L. Nº 6, de 1990, del Ministerio de Minería; en el decreto supremo Nº 67, de 2006, del Ministerio de Minería; en la resolución Nº 520, de 1996, y sus modificaciones posteriores, de la Contraloría General de la República,
+Decreto:
