@@ -1,0 +1,2 @@
+Artículo único: Modifícase la resolución ministerial exenta Nº 53 de esta Secretaría de Estado, de 23 de octubre de 2006, que dicta Norma Técnica sobre Definición de Ruralidad y Exigencias de Calidad de Servicio, en el siguiente sentido:
+Agréguese en el artículo único, Nº 1, punto 1.2, en la Condición 1, después del guarismo "75 Km.", la siguiente frase ", límite mínimo que no será aplicable a los territorios insulares;"
