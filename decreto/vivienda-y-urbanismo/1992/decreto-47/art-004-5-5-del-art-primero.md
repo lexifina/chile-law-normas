@@ -8,11 +8,11 @@ ___________|____________________|_____________________|
 | | | Estu- | |Estu- |
 | | | diantil | |diantil |
 |==========|=========|==========|==========|==========|
-|I a IV | 14 | 6 | 8 | 6 |
+|I a IV y XV 14 | 6 | 8 | 6 |
 |V a VII y | | | | |
 |RM | 17 | 7 | 8 | 6 |
-|VIII a XII| 20 | 8 | 8 | 6 |
-|__________|_________|__________|__________|__________|
+|VIII a XII 20 | 8 | 8 | 6 |
+|_y XIV____|_________|__________|__________|__________|
 En los locales de Educación Superior y de Adultos se autorizará, como complemento, el uso de sistemas mecánicos de ventilación e iluminación artificial, cuando los niveles mínimos establecidos no se logren con ventilación e iluminación natural.
 En los recintos docentes, el estándar de iluminación deberá provenir de ventanas ubicadas en las paredes y se podrá complementar con iluminación cenital.
 Las ventanas de los recintos docentes ubicados en pisos superiores al del terreno natural, deberán proveerse de antepechos de una altura no inferior a 0,95 m.
