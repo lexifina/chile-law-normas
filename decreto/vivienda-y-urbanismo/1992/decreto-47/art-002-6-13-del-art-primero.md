@@ -4,7 +4,7 @@ El citado nivel medio corresponderá al suelo natural o a la altura máxima de l
 2. En terrenos que tengan una pendiente promedio superior al 10% la sombra proyectada se calculará sobre un plano paralelo a la pendiente promedio para cada orientación.
 3. En edificios de planta ortogonal se podrá tomar la orientación predominante de cada fachada.
 4. Las superficies de sombra se trazarán sobre el plano sólo en las orientaciones sur, oriente y poniente, abatiendo los vértices superiores de los volúmenes según el ángulo, con respecto a la horizontal y expresado en grados sexagesimales, que para cada caso señala la siguiente tabla:
-Sombra I a III IV a IX X a XII
+Sombra I a III y XV IV a IX X a XII y XIV
 proyectada Región Región y R.M. Región
 Hacia el Sur 63º 57º 51º
 Hacia el Oriente 28º 26º 24º
