@@ -103,7 +103,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Mediana": isla continua, realzada altimétricamente mediante soleras, que separa flujos vehiculares.
 "Modificación de proyecto": variantes, alteraciones o cambios que se solicite introducir a un proyecto o a una obra de construcción entre la fecha del permiso y la recepción definitiva de las obras, signifiquen o no un aumento de superficie, o cambios en la clasificación o destino de las construcciones.
 "Monumento Nacional": edificio, conjunto o área declarada como tal conforme a la ley Nº 17.288 sobre Monumentos Nacionales, mediante decreto del Ministerio de Educación.
-"Muro cortafuego": el que cumple con la resistencia al fuego requerida según el caso, de acuerdo con el artículo 4.3.3. de esta Ordenanza.
+"Muro cortafuego": ": el que cumple con la resistencia al fuego requerida según el caso, de acuerdo con el artículo 4.3.3. de esta Ordenanza.
 "Muro de separación": el que divide un predio o un edificio de un mismo dueño.
 "Muro divisorio": el que separa dos propiedades distintas.
 "Muro exterior": el que limita exteriormente un edificio.
@@ -144,6 +144,8 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Propietario primer vendedor": titular del dominio del inmueble en que se ejecutó una obra y que realiza, a cualquier título, después de su recepción definitiva, la primera enajenación de la totalidad o de cada una de las unidades vendibles.
 "Proyectista": profesional competente que tiene a su cargo la confección del proyecto de una obra sometida a las disposiciones de la Ley General de Urbanismo y Construcciones.
 "Proyecto": conjunto de antecedentes de una obra que incluye planos, memorias, especificaciones técnicas y, si correspondiere, presupuestos.
+"Proyecto no residencial": aquel en que el destino de infraestructura, de equipamiento y/o de actividades productivas es superior al 30% de la superficie total edificada y aquel en el cual el destino de vivienda es inferior al 70% de la superficie total edificada.
+"Proyecto residencial": aquel en que el destino habitacional es superior al 70% de la superficie total edificada.
 "Publicidad": acción que se realiza a través de medios de difusión para promover la venta de inmuebles.
 "Puerta de escape": puerta de salida que forma parte de un sistema de evacuación.
 "Rasante": recta imaginaria que, mediante un determinado ángulo de inclinación, define la envolvente teórica dentro de la cual puede desarrollarse un proyecto de edificación.
@@ -202,7 +204,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Zona central": regiones V a VII y metropolitana.
 "Zona de conservación histórica": área o sector identificado como tal en un Instrumento de Planificación Territorial, conformado por uno o más conjuntos de inmuebles de valor urbanístico o cultural cuya asociación genera condiciones que se quieren preservar.
 "Zona de Protección Costera": área de tierra firme de ancho variable, de una extensión mínima de 80 metros medidos desde la línea de la playa, en la que se establecen condiciones especiales para el uso del suelo, con el objeto de asegurar el ecosistema de la zona costera y de prevenir y controlar su deterioro.
-"Zona norte": regiones I a IV.
-"Zona sur": regiones VIII a XII.
+"Zona norte": regiones I a IV y XV.
+"Zona sur": regiones VIII a XII y XIV.
 "Zona vertical de seguridad": vía vertical de evacuación protegida de los efectos del fuego que, desde cualquier nivel hasta el de salida, permite a los usuarios evacuar el edificio sin ser afectados por el fuego, humo o gases.
 Las definiciones de los vocablos contenidos en este artículo prevalecerán sobre toda otra que contengan los Instrumentos de Planificación Territorial relativas a la misma materia.
