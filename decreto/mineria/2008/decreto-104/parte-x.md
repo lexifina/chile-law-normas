@@ -1,0 +1,2 @@
+1º Acéptase, a contar del día 6 de mayo de 2008, la renuncia voluntaria presentada por don Cristian Manríquez Sandoval, R.U.T. Nº 11.808.935-9, funcionario grado 5º de la E.U.S., al cargo de Secretario Regional Ministerial de Minería de la XI Región de Aysén, de la Secretaría y Administración General del Ministerio de Minería, en el que fue nombrado mediante decreto supremo Nº 67, de fecha 7 de abril de 2006.
+2º Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
