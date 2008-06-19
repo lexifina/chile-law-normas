@@ -1,0 +1,1 @@
+Intercálase en la letra d), del artículo 5º del decreto supremo Nº 375, del Ministerio de Hacienda, de 2003, a continuación de la coma (,) que sigue a la palabra "transferencia", lo siguiente: "el procedimiento utilizado en su asignación, si es por concurso, asignación directa u otro,".
