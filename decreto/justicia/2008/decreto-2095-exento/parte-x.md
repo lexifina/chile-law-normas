@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Rotaria de Servicio a la Comunidad", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de septiembre de 2007 y 2 de abril de 2008, otorgadas ante los Notarios Públicos de Santiago, don Raúl Mella Santibáñez, suplente del titular don Gastón Iván Santibáñez Soto, la primera, y don Gastón Iván Santibáñez Soto, la segunda.
