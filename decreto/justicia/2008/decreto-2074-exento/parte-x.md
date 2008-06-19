@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Osteogénesis Imperfecta", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de octubre de 2005, 3 de mayo y 12 de noviembre de 2007, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola, la primera y segunda, y don Iván Torrealba Acevedo, la última.
