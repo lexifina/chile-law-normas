@@ -1,0 +1,1 @@
+Artículo primero.- Determínase que las Municipalidades de Panquehue, Marchihue, Palmilla, Río Claro, Alto Bío Bío, Macul, Quinta Normal, Trehuaco, El Carmen, Pemuco y Primavera, cumplen con los requisitos para celebrar los convenios que establece el decreto supremo de Educación Nº 103, de 2007, para la construcción, diseño y habilitación de bibliotecas públicas.
