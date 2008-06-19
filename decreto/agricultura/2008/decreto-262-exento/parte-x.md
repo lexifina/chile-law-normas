@@ -1,0 +1,2 @@
+1.- Declárase Oficial la LXXVIII Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco EXPOSOFO 2008 y la Feria Internacional Agroalimentaria de la Araucanía, organizadas por la Sociedad de Fomento Agrícola de Temuco, Asociación Gremial, que tendrán lugar en la ciudad de Temuco desde el 11 al 16 de noviembre de 2008, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición y feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
