@@ -1,0 +1,1 @@
+Acéptase, a contar del día 9 de abril de 2008, la renuncia voluntaria presentada por don Fernando Cristián Arancibia Meza, RUN Nº 9.614.885-2, al cargo de Secretario Regional Ministerial de Justicia de la XI Región, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
