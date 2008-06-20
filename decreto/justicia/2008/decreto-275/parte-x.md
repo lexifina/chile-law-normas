@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de mayo de 2008, la renuncia voluntaria presentada por doña Margarita Loreto Navarrete Zurita, RUN Nº 11.846.193-2, al cargo de Secretaria Regional Ministerial de Justicia de la VI Región, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
