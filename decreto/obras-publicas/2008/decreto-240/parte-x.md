@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 1 de mayo del año 2008, a doña María Eugenia Wagner Brizzi, RUT Nº 7.107.202-9, ingeniero comercial, al cargo de Directora Nacional de la Dirección de Contabilidad y Finanzas, Jefe Superior de Servicio, Grado 2º, de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Declárase que no se encuentra comprometida la responsabilidad administrativa de la funcionaria precedentemente indicada.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, a la interesada y demás servicios que correspondan.
