@@ -1,0 +1,4 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ARAUCANÍA NORTE
+Núm. 170 exento.- Santiago, 26 de mayo de 2008.- Visto: Oficio Ord. Nº 251, de 13 de marzo de 2008, del Director del Servicio de Salud Araucanía Norte; lo dispuesto en el artículo 81 del DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; decreto supremo Nº 140, de 2004, del Ministerio de Salud; en el artículo 1 Nº 22 del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones; y teniendo presente las facultades que me confieren los artículos 24 y 32 Nºs.
+8, 12 y 35 de la Constitución Política de la República,
+Decreto:
