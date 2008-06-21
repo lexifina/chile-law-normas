@@ -1,0 +1,2 @@
+Artículo único. Agrégase al artículo 7º de la norma de calidad para el Servicio Público de Telefonía Móvil, resolución Nº 1.490, de 2006, el siguiente inciso final:
+"Para efectos del cumplimiento de estos valores mínimos, no se considerarán los contadores que provengan de estaciones base que se encuentren al amparo de una concesión otorgada por subsidio del Fondo de Desarrollo de las Telecomunicaciones.".
