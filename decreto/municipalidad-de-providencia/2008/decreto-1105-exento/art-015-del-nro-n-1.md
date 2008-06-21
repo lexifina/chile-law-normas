@@ -1,0 +1,1 @@
+Artículo 15º.- Previo el otorgamiento de patentes o permiso municipal, la instalación y funcionamiento de cualquier establecimiento de alimentos, deberá contar con autorización sanitaria de la Secretaría Regional Ministerial de Salud Región Metropolitana, cuando corresponda. Del mismo modo, dichos establecimientos al cambiar de giro, deberán contar con la autorización precitada.
