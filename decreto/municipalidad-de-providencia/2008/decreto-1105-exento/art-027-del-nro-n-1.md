@@ -1,0 +1,2 @@
+Artículo 27º.- Se prohíbe el funcionamiento de los establecimientos docentes, comerciales, industriales o mineros, en que se utilicen y manipulen substancias radioactivas o equipos que generen radiaciones ionizantes, sin previa autorización sanitaria competente.
+Los inspectores municipales comprobarán en dichos establecimientos que el personal que manipule sustancias radioactivas o que opere equipos que generen radiaciones ionizantes, estén premunidos de las autorizaciones sanitarias suficientes.
