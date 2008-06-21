@@ -1,0 +1,1 @@
+Artículo 7º.- Las chimeneas de descarga de contaminantes al ambiente, o las chimeneas de los equipos de combustión, deberán sobrepasar en tres metros como mínimo la altura del edificio más cercano al lugar donde estén instaladas.
