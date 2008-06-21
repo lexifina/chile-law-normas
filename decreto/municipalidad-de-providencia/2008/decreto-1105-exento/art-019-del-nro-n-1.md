@@ -1,0 +1,1 @@
+Artículo 19º.- Los carros y vehículos de estas ferias o mercados destinados a la venta de carne y sus derivados, aves, leche y productos lácteos, pescados y mariscos, deberán contar con autorización de la Secretaría Regional Ministerial de Salud Región Metropolitana para su funcionamiento; para este efecto deberán estar equipados con algún sistema de frío.

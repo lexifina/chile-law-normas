@@ -1,0 +1,2 @@
+Artículo 16º.- Todo lugar destinado al funcionando de ferias libres, de chacareros y mercado de producciones será determinado por la Municipalidad, previa aprobación de la Secretaría Regional Ministerial de Salud Región Metropolitana.
+Se entenderá por feria libre, feria de chacareros y mercado de productores, el comercio que se ejerza en días, horas y lugares abiertos expresamente determinados para el expendio de alimentos de origen animal, entre productores y consumidores.
