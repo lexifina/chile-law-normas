@@ -1,0 +1,1 @@
+Artículo 11º.- Se prohíbe descargar aguas servidas o construir letrinas en cursos de aguas. Los desechos o residuos industriales o mineros deberán ser previamente tratados para hacerlos inofensivos antes de ser vaciados a los cursos de agua o sistemas de alcantarillado.
