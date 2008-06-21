@@ -1,0 +1,1 @@
+Artículo 1º.- Sin perjuicio de las atribuciones y competencia que el Código Sanitario radica en la Secretaría Regional Ministerial de Salud Región Metropolitana, la presente Ordenanza reglamenta las condiciones sanitarias básicas que deben cumplir las viviendas y los establecimientos o locales de comercio, de industrias y de servicios instalados en el territorio de la comuna.
