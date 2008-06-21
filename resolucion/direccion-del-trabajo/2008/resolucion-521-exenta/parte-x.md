@@ -1,0 +1,2 @@
+1) Delégase en los Directores Regionales del Trabajo respectivos la facultad de resolver las solicitudes de entrega de actos administrativos, documentos o antecedentes que se encuentren en poder de este Servicio y que puedan afectar derechos o intereses de terceros, para lo cual deberán dar cumplimiento al procedimiento establecido en el artículo 13 de la ley Nº 18.575.
+2) Publíquese la presente resolución exenta en el Diario Oficial, de conformidad a lo dispuesto en el artículo 48 de la ley Nº 19.880.
