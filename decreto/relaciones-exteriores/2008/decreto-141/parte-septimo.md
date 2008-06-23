@@ -1,0 +1,1 @@
+Artículo séptimo.- En relación a los procedimientos aduaneros correspondientes a la recepción y despacho de mercancías, los organismos aduaneros competentes podrán convenir reglamentaciones operativas, en concordancia con las reglas generales aplicables.
