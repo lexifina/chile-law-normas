@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Apostólica La Obra de María", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escritura públicas de fechas 10 de diciembre de 2007 y 18 de marzo de 2008, otorgadas ante los notarios públicos de Talca, doña Patricia Katy María Mihovilovic Lemaitre, suplente del titular don Juan Bianchi Astaburuaga, la primera y don Juan Bianchi Astaburuaga la segunda.
