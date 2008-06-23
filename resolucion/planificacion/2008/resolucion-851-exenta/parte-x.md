@@ -1,0 +1,2 @@
+1º Desígnase al Subsecretario de Planificación, don Eduardo Abedrapo Bustos, RUT. Nº 9.006.919-5, como Consejero de la Agencia de Cooperación Internacional de Chile, en representación de la Ministra de Planificación.
+2º Ratifícase todo lo obrado por el Subsecretario de Planificación en tal calidad, a contar del 22 de mayo de 2008, fecha en que se comunicó al Ministerio de Relaciones Exteriores su designación.
