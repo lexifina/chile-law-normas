@@ -1,0 +1,1 @@
+Artículo cuarto.- La Empresa Portuaria Iquique definirá el lugar que ocupará físicamente la oficina de la agencia aduanera boliviana dentro del recinto portuario, conforme a las características generales de las oficinas portuarias.
