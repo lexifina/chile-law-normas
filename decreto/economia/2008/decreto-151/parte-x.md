@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria a contar del 1 de abril de 2008, presentada por doña Juana Núñez Flores (RUT Nº 07.343.169-7), al cargo de Secretaria Regional Ministerial de Economía de la Región de Atacama, grado 05° EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que la Sra. Núñez Flores no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
