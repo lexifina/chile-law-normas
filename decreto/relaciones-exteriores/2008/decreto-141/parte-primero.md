@@ -1,0 +1,1 @@
+Artículo primero.- Habilítase el Puerto de Iquique para el régimen de libre tránsito a favor de la República de Bolivia, conforme al Tratado, para las mercaderías de ultramar y que vengan manifestadas en libre tránsito a Bolivia y para las mercaderías provenientes de Bolivia a terceros países, bajo el mismo régimen.
