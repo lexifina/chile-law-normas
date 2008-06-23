@@ -1,0 +1,1 @@
+Artículo tercero.- La agencia aduanera que constituya la República de Bolivia en el Puerto de Iquique, desempeñará las funciones aduaneras previstas en el Tratado y serán de su cargo los costos de su instalación y operación.

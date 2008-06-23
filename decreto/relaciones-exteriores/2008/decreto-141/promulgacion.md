@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Andrés Velasco Brañes, Ministro de Hacienda.- Hugo Lavados Montes, Ministro de Economía, Fomento y Reconstrucción.- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.- Romy Schmidt Crnosija, Ministra de Bienes Nacionales.
+Lo que transcribo a US. para su conocimiento.- Gonzalo Arenas Valverde, Embajador, Director General Administrativo.
