@@ -1,0 +1,2 @@
+Artículo primero transitorio.- Excepcionalmente, durante el período comprendido entre el 1 de julio del año 2008 y el 30 de junio del año 2009, ambas fechas inclusive, el porcentaje de recuperación a que se refiere el inciso segundo del artículo 1° de la ley Nº 19.764, será 45%.
+El porcentaje de recuperación a que se refiere el inciso anterior regirá respecto de los peajes pagados a contar del 1 de julio de 2008.
