@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en extracto en el Diario Oficial, los días primero o quince del mes, por una vez, y en el diario El Mercurio de Valparaíso; notifíquese, inscríbase en el Conservador de Bienes Raíces y archívese.- Raúl Bustamante Bertoglio, Alcalde.- Sergio Castro Quiroz, Secretario Municipal (S).
