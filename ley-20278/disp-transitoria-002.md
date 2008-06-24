@@ -1,0 +1,2 @@
+Artículo segundo transitorio.- Excepcionalmente, durante el período comprendido entre el 1 de julio del año 2008 y el 30 de junio del año 2009, ambas fechas inclusive, el porcentaje de 25% a que se refiere el inciso segundo del artículo 2° de la ley Nº 19.764 será de 80%.
+Lo dispuesto en el inciso anterior se aplicará al impuesto específico que se encuentre recargado en facturas emitidas por las empresas distribuidoras o expendedoras del combustible a partir del 1 de julio de 2008 y hasta el 30 de junio de 2009.
