@@ -1,0 +1,1 @@
+Artículo 17º.- Sin perjuicio de lo establecido en los dos artículos anteriores, los afiliados podrán contribuir al financiamiento de las actividades en ellos señaladas mediante aportes voluntarios, cuyo monto y forma corresponderá al Consejo determinar, sin que ello signifique que pierdan el carácter de voluntario, antes señalado.
