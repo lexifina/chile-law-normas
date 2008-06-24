@@ -1,0 +1,1 @@
+Artículo quinto transitorio.- El mayor gasto que irrogue la aplicación del artículo segundo transitorio de esta ley se financiará con traspasos desde el ítem 50-01-03.24.104, de la partida Tesoro Público, de la Ley de Presupuestos vigente.".
