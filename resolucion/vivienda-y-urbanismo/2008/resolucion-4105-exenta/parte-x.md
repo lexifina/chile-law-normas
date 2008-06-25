@@ -1,0 +1,1 @@
+Amplíase el plazo para presentar a Serviu Región de Atacama los permisos de edificación de los proyectos de la Región Atacama identificados en Considerando a) de esta resolución, hasta el 28 de julio de 2008.
