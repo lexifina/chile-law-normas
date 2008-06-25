@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Educación Ambiental Ecogestión", que podrá usar también el nombre "O.N.G. Ecogestión", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 94, con fecha 28 de marzo de 2006, ante el notario público de Coquimbo, don Mariano Torrealba Ziliani.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
