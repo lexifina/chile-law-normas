@@ -1,6 +1,6 @@
 DISPONE MEDIDAS APLICABLES A VEHICULOS DE SERVICIOS DE LOCOMOCION COLECTIVA URBANA EN CIUDADES QUE INDICA Y MODIFICA DECRETO N° 168, DE 1993
-Núm. 1.- Santiago, 3 de Enero de 1994.- Visto: Lo dispuesto por los artículos 1° y 19° números 8, 21 y 24 de la Constitución Política de la República de Chile;
-56°, 88°, 89° y 98° de la ley N°18.290; la resolución N°157, de 1990, del Ministerio de Transportes y Telecomunicaciones; el artículo 3° de la ley N° 18.696, Considerando:
+Núm. 1.- Santiago, 3 de Enero de 1994.- Visto: Lo dispuesto por los artículos 1° y 19° números 8, 21 y 24 de la Constitución Política de la República de Chile; 56°, 88°, 89° y 98° de la ley N°18.290; la resolución N°157, de 1990, del Ministerio de Transportes y Telecomunicaciones; el artículo 3° de la ley N° 18.696,
+Considerando:
 a) Que, la Resolución N°157, de 1990, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, estableció, entre otras materias, un programa de retiro por antigüedad de buses y taxibuses destinados al servicio de transporte público remunerado de pasajeros;
 b) Que, no obstante la vigencia de las disposiciones anteriores, se ha estimado conveniente, por razones de seguridad debido a que los vehículos se encuentran sometidos a desgastes mayores, establecer un programa adicional de retiro para buses de locomoción colectiva que prestan servicios urbanos en ciudades de mayor tamaño del país;
 c) Que, asimismo, se hace necesario como consecuencia del crecimiento experimentado por estas ciudades, establecer condiciones que promuevan un mejoramiento de los niveles de calidad de los servicios de transporte público de pasajeros;
