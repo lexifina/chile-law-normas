@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Héctor Luis Iribarren Valdés, RUT 6.637.710-5, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la VI Región, grado 4º de la E.U.S., a contar del 1 de marzo de 2008.
+2.- Se establece que el señor Iribarren Valdés no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna en esta Subsecretaría.
