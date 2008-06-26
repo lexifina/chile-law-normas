@@ -1,0 +1,2 @@
+Se modifican e incorporan nuevas instrucciones para los efectos de uniformar los procedimientos del Compendio de Normas Aduaneras y el Manual de Tramitaciones Electrónicas, relativas a la operación de revisión documental y aforo de las mercancías, tanto para aquellas declaraciones cursadas bajo la modalidad de trámite anticipado o normal y que arriben al país por vía marítima, aérea o terrestre.
+Texto íntegro de la resolución citada se encuentra publicada en la página web del Servicio Nacional de Aduanas (www.aduana.cl).
