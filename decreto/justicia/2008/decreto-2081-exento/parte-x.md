@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación para el Desarrollo Indígena Urbano", que podrá usar también el nombre "O.N.G. Corporación Leftraru", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio los instrumentos protocolizados bajo el Nº 1.569, con fecha 4 de abril de 2007 y Nº 6.365, de fecha 28 de diciembre de 2007, ambas en la Notaría Pública de Santiago, de doña María Gloria Acharán Toledo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
