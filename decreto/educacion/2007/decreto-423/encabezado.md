@@ -1,0 +1,7 @@
+REGLAMENTA RECURSOS DE PLAN DE EQUIPAMIENTO DE ESTABLECIMIENTOS DE ENSEÑANZA MEDIA TÉCNICO PROFESIONAL DEL SECTOR MUNICIPAL, REGIDOS POR EL DECRETO CON FUERZA DE LEY Nº 2, DE 1998
+Núm. 423.- Santiago, 27 de diciembre de 2007.- Considerando:
+Que, en el marco de la política de formación y capacitación permanente, el Ministerio de Educación se ha propuesto desarrollar una estrategia de mejoramiento continuo que permita a los establecimientos de enseñanza media técnico profesional del sector municipal (municipalidades y corporaciones municipales), regidos por el decreto con fuerza de ley Nº 2, de 1998, del Ministerio de Educación, contar con el equipamiento necesario para desarrollar su proceso de enseñanza y aprendizaje;
+Que, la ley Nº 20.232, de Presupuestos para el Sector Público para el año 2008, ha dispuesto fondos para financiar el equipamiento para el proceso de enseñanza y aprendizaje en los establecimientos señalados en el párrafo anterior;
+Que, además, el citado cuerpo legal dispone que dicho equipamiento se financiará con cargo a los señalados recursos conforme a decreto que dicte el Ministerio de Educación, visado por la Dirección de Presupuestos, y
+Visto: Lo dispuesto en la ley Nº 20.232 de Presupuestos del Sector Público para el año 2008, Partida 09, Capítulo 01, Programa 01, Subtítulo 33, Ítem 03, Asignación 001, Glosa 10; la ley Nº 18.956; la Constitución Política de la República, artículos 32 Nº 6 y 35, y la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Decreto:
