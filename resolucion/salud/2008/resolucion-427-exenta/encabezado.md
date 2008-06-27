@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN N° 931 EXENTA, DE 2007
+Núm. 427 exenta.- Santiago, 10 de junio de 2008.- Visto: la solicitud de la División de Atención Primaria emitida por memorando N° 11 de 2008; lo dispuesto en las leyes N° 19.378, 19.813 y 20.157; en el artículo 6° del decreto N° 324 de 2002 y en el decreto N° 47 de 2007 y en la resolución exenta N° 931 de 2007, todos del Ministerio de Salud; en los artículos 4° y 7° del decreto con fuerza de ley N° 1 de 2005, del Ministerio de Salud, y en la resolución N° 520 de 1996, de la Contraloría General de la República, y
+Considerando: La necesidad de corregir algunos errores que por inadvertencia aparecen en la resolución N° 931 de 2007, del Ministerio de Salud, que aprueba metas sanitarias y de mejoramiento de la atención primaria de salud para el año 2008, dicto la siguiente:
+Resolución:
