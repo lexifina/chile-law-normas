@@ -1,0 +1,1 @@
+Publíquese el presente decreto, en el Diario Oficial y/o en un diario de mayor circulación en la comuna y además en la página web del municipio.- Claudio Arriagada Macaya, Alcalde I. Municipalidad de La Granja.- Galo Ojeda Gutiérrez, Abogado, Secretario Municipal.
