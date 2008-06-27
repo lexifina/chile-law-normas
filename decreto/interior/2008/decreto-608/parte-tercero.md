@@ -1,0 +1,1 @@
+Artículo tercero: La autoridad designada, con motivo de la designación dispuesta, tendrá derecho a que se le paguen las remuneraciones correspondientes y se le otorguen los viáticos en los términos que dispone la legalidad vigente.
