@@ -1,0 +1,3 @@
+I.- Otórgase la aprobación definitiva a la Modificación al Plan Regulador Comunal Vigente "Sector Laderas de Miraflores Bajo" de Viña del Mar, cuyo texto fue fijado por decreto alcaldicio N° 7.192, de fecha 3 de junio de 2008, cuya copia se adjunta a páginas 1 a 17, dándose por expresa e íntegramente reproducido y que forma parte del presente decreto, para todos los efectos legales.
+II.- Publíquense el presente decreto alcaldicio y el adjunto, por una vez en el Diario Oficial.
+III.- Pasen los antecedentes al Departamento de Asesoría Urbana para la continuación del trámite legal previsto en la Ley y Ordenanza General de Urbanismo y Construcciones.
