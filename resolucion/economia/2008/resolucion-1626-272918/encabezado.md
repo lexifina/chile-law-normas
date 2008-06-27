@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIÓN EXENTA Nº 879 QUE CREA REGISTRO NACIONAL DE ENTIDADES AUDITORAS DE DESEMBARQUE INDUSTRIAL (R.E.N.E.D.) Y ESTABLECE REQUISITOS PARA LA ACREDITACIÓN AL TENOR DE LA LEY 19.713
+Núm. 1.626.- Valparaíso, 20 de junio de 2008.- Vistos: La Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado mediante DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; la ley 19.713 y sus modificaciones; la ley 19.880; el DFL Nº 5, de 1983; resolución Nº 520, de 1996, de la Contraloría General de la República; la resolución Nº 879, de 2005, del Servicio Nacional de Pesca.
+Considerando:
+Que el artículo 10 de la ley 19.713 establece la obligación a los armadores pesqueros industriales de entregar la información de captura por viaje de pesca a que se refiere el artículo 63 de la Ley de Pesca, certificada por una entidad auditora externa acreditada por el Servicio Nacional de Pesca.
+Que, de conformidad con lo establecido en el inciso segundo de la citada disposición legal, el Servicio Nacional de Pesca, mediante resolución, deberá establecer la forma, requisitos y condiciones para la acreditación de entidades auditoras.
+Que, por resolución exenta Nº 879, de 2005, citada en Vistos, se crea el Registro Nacional de Entidades Auditoras de Desembarque Industrial (R.E.N.E.D.) y establece requisitos para la acreditación al tenor de la ley Nº 19.713.
+Que es necesario modificar la referida resolución, con el objeto de abordar el proceso anual de apertura de nuevas inscripciones y renovación de la inscripción en el Registro de Entidades Auditoras de Desembarque Industrial.
+Resuelvo:
