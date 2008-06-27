@@ -1,0 +1,1 @@
+Artículo segundo: Modifíquese la disposición primera transitoria, en el sentido que la Norma Técnica, con las modificaciones introducidas en el artículo primero de esta resolución, entrará en vigencia el día 1 de septiembre de 2008.
