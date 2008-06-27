@@ -38,14 +38,12 @@ El Porcentaje de compensación mínimo esperado a nivel de país para el año 20
 Las comunas y/o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, que estén bajo este porcentaje de compensación deberán intencionar gradualmente el logro de la meta.
 Las que tengan porcentajes de compensación superiores deberán, a lo menos, mantenerla de acuerdo a lo obtenido a diciembre 2007.
 Indicador:
-Nº personas con Diabetes de 15 a 64 años bajo
-control compensados con HbA1c < 7 x 100
+Nº personas con Diabetes de 15 a 64 años bajo control compensados con HbA1c < 7 x 100
 ______________________________________________________
 Total pacientes Diabéticos de 15 a 64 años bajo control
 5. Compensación de personas hipertensas bajo control en el grupo de 15 a 64 años. Meta = 55%
 Indicador:
-Nº personas con HTA de 15 a 64 años bajo control
-compensados con P.A. < 130/85 mmHg. x 100
+Nº personas con HTA de 15 a 64 años bajo control compensados con P.A. < 130/85 mmHg. x 100
 ______________________________________________________
 Total pacientes con HTA de 15 a 64 años bajo control
 El Porcentaje de compensación mínimo esperado a nivel de país para el año 2008 es de 55% en las personas con hipertensión arterial bajo control.
@@ -62,24 +60,17 @@ Las entidades administradoras de salud municipal o los establecimientos municipa
 7. Mantener o disminuir el % Promedio Nacional de 55%, de la población de mujeres con malnutrición por exceso (obesas más sobrepeso) al control del 6º mes post parto.
 Meta: Mantener o disminuir el 55% de mujeres obesas más sobrepeso al 6º mes post parto.
 Indicador:
-Nº de mujeres obesas y con sobrepeso en el control
-del 6º mes post parto a dic. 2007 x 100
-____________________________________________________
-Total de mujeres en control al 6º mes post parto
+N° de mujeres obesas y con sobrepeso en el control del 6° mes post parto a dic. 2008 x100 ____________________________________________________
+Total de mujeres en control al 6° mes post parto
 Se espera detener el aumento de la malnutrición por exceso, manteniendo o reduciendo el 55% de obesidad más sobrepeso de las mujeres bajo control, al 6º mes post parto.
 Las comunas y/o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, que estén bajo esta prevalencia deben mantenerla o disminuirla.
 Quienes tengan prevalencias superiores deberán intencionar gradualmente su disminución.
 Indicador:
-Nº de mujeres obesas y con sobrepeso en el control
-del 6º mes post parto a dic. 2007 x 100
-______________________________________________________
-Total de mujeres en control al 6º mes post parto
+N° de mujeres obesas y con sobrepeso en el control del 6° mes post parto a dic. 2008 x100 ____________________________________________________ Total de mujeres en control al 6° mes post parto
 8. Mejoramiento de la atención proporcionada a los usuarios.
-Agenda de todos los profesionales del centro de salud, diferida y escalonada, administrada en el SOME = 100%
-Esta meta es dicotómica, por tanto las Entidades Administradoras deberán implementar, para todos los profesionales antes mencionados, agenda manual o electrónica centralizada en los establecimientos de su dependencia, de manera que el 100% de las horas de los profesionales médicos, odontólogos, asistentes sociales, psicólogos, enfermeras, matronas, kinesiólogos, fonoudiálogos, terapeutas ocupacionales, nutricionista, que laboran en los establecimientos, sean otorgadas a través del SOME.
+Agenda de todos los profesionales del centro de salud, diferida y escalonada, administrada en el SOME = 100% Esta meta es dicotómica, por tanto las Entidades Administradoras deberán implementar, para todos los profesionales antes mencionados, agenda manual o electrónica centralizada en los establecimientos de su dependencia, de manera que el 100% de las horas de los profesionales médicos, odontólogos, asistentes sociales, psicólogos, enfermeras, matronas, kinesiólogos, fonoudiálogos, terapeutas ocupacionales, nutricionista, que laboran en los establecimientos, sean otorgadas a través del SOME.
 9. Los establecimientos de la comuna cuentan con actas de constitución de los Consejos Consultivos.
-Meta= 90%
-Esta es una Meta de mejoramiento de la gestión y participación de la comunidad organizada en las tareas de salud del establecimiento, que es concordante con el Modelo de Salud Familiar y que favorece el trabajo comunitario.
+Meta= 90% Esta es una Meta de mejoramiento de la gestión y participación de la comunidad organizada en las tareas de salud del establecimiento, que es concordante con el Modelo de Salud Familiar y que favorece el trabajo comunitario.
 Se espera poder tener un 90% de establecimientos de la comuna con Consejo Consultivo constituido.
 Para efectos del cumplimiento de esta meta se entenderá por Consejo Consultivo a los Consejos de Desarrollo, Consejo Local de Salud, Comité de Salud u otras instancias de Coordinación Permanente de la comunidad con el equipo de salud, incluidos los directivos del establecimiento.
 Esta Meta se acreditará mediante las actas de Constitución de los Consejos Consultivos a nivel de Consultorios.
@@ -88,11 +79,11 @@ Número de establecimientos con Acta de Constitución
 de Consejo Consultivo x 100
 ______________________________________________________
 Número de establecimientos de Salud de la Comuna
-10. Nº de niños y niñas vacunados con la 3ª dosis de la vacuna pentavalente del PNI en la población de niños y niñas residentes en la comuna. Meta de 90% Se espera aumentar la Cobertura de Vacunación con la Tercera dosis de la Vacuna Pentavalente del PNI.
-La meta de cobertura de vacunación con la vacuna pentavalente tercera dosis del PNI exigido para el año 2008 es de 90%, por lo que se espera que las comunas logren dichas coberturas.
+10. Nº de niños y niñas vacunados con la 3ª dosis de la vacuna pentavalente del PNI en la población de niños y niñas residentes en el Servicio de Salud al cual pertenece la Comuna. Meta de 90%
+Se espera aumentar la Cobertura de Vacunación con la Tercera dosis de la Vacuna Pentavalente del PNI.
+La meta de cobertura de vacunación con la vacuna pentavalente tercera dosis del PNI exigido para el año 2008 es de 90% por lo que se espera que los Servicios de Salud a los que pertenecen las comunas logren dichas coberturas.
 La Tercera dosis de esta vacuna debe ser colocada a los seis meses de edad, considerándose para estos efectos vacunación oportuna a los niños y niñas vacunados, hasta los seis meses veintinueve días.
 Indicador:
-Nº de niños y niñas vacunados con la 3ª dosis de
-vacuna pentavalente residente en la comuna x 100
+Nº de Niños y Niñas vacunados con la 3ª dosis de vacuna pentavalente residente en el Servicio de Salud al que pertenece la comuna x 100
 _____________________________________________________
-Nº de niños y niñas residentes en la comuna
+Nº de Niños y Niñas residentes en el Servicio de Salud respectivo
