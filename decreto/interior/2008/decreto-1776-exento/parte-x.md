@@ -1,0 +1,5 @@
+1.- Autorízase a la entidad denominada "Sociedad de Asistencia y Capacitación Protectora de la Infancia", para realizar una Colecta Pública en las Regiones Valparaíso, Libertador General Bernardo O'Higgins, Maule, Bío Bío, la Araucanía, Los Lagos y Metropolitana, el día viernes 1 de agosto de 2008.
+2.- Las utilidades, producto de esta colecta, serán destinadas a la remodelación y equipamiento de los programas: Escuela Básica Mixta "Luis García de la Huerta y Residencia Rural Codao" ambas ubicadas en la comuna de Peumo.
+3.- Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por el Intendente o Gobernador respectivo, o las personas que se designen en su representación.
+4.- La referida institución deberá remitir al Ministerio del Interior, dentro del plazo de sesenta días, contados desde la fecha de realización de la colecta, un informe detallado y documentado de los ingresos obtenidos y de su inversión.
+5.- La autorización que se concede mediante el presente decreto exento a la entidad recurrente, la obliga a cumplir con las disposiciones que establece el decreto Nº 955, de fecha 03.06.74.
