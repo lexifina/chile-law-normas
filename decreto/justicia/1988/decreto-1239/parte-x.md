@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Trabajadores San Pablo", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio el instrumento protocolizado bajo el N° 6, con fecha 10 de septiembre de 1986, ante el Notario Público de Coquimbo, don Oscar Suárez Alvarez, y la escritura pública otorgada el 10 de noviembre de 1988, ante el Notario Público de Viña del Mar, don Gilberto Harris Dazarola.
-3.- La entidad cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del Decreto Ley N° 349 de 1974, y sus modificaciones.
