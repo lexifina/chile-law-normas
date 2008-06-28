@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Carabineros de Nombramiento Institucional en Retiro de Curacautín", con domicilio en la provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de agosto de 2005, 23 de abril de 2007 y 1 de febrero de 2008, otorgadas ante la Notario Público de Curacautín, doña María Elena Pezoa Contreras.
