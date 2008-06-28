@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorando de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de la India sobre Cooperación Antártica, suscrito en Santiago, el 21 de abril de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
