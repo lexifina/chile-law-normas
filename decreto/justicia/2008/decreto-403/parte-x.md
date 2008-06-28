@@ -1,0 +1,4 @@
+1.- Cancélase la personalidad jurídica de la "Asociación de Trabajadores San Pablo", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo, concedida por decreto supremo de Justicia Nº 1.239, de 29 de noviembre de 1988, conforme a lo previsto en los artículos 25 y 36 del decreto supremo de Justicia Nº 110, de 1979 y sus modificaciones.
+2.- Dispóngase que los bienes de la "Asociación de Trabajadores San Pablo", de acuerdo con lo establecido en el artículo 54 de sus estatutos, pasen a la Federación Nacional de Trabajadores de la Salud (FENATS).
+3.- Practíquese por el Gobierno Regional de la Región de Coquimbo la entrega de los bienes, de acuerdo a lo dispuesto en el artículo 561 del Código Civil y 54 de los estatutos sociales, de la
+"Asociación de Trabajadores San Pablo" bajo inventario valorizado, debiendo remitirse copia del inventario y del acta que se levante al efecto, al Ministerio de Justicia.
