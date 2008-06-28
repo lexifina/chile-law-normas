@@ -1,0 +1,1 @@
+Artículo cuarto. Déjase establecido que la vigencia del presente Decreto con Fuerza de Ley, se producirá a contar del primer día del mes siguiente a la fecha de publicación en el Diario Oficial del Decreto con Fuerza de Ley Nº 1, de 2008, del Ministerio de Salud, que crea el Servicio de Salud Chiloé.
