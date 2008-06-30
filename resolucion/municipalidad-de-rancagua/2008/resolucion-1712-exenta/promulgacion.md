@@ -1,0 +1,1 @@
+Carlos Arellano Baeza, Alcalde de Rancagua.- Carlos Morales Lara, Secretario Municipal.
