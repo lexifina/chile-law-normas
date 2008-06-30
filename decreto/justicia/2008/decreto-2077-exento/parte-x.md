@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional para el Desarrollo, Integración y Autonomía de Niños, Niñas, Jóvenes y Adultos de Chile", que podrá usar también la sigla "DIA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de octubre de 2006 y 26 de julio de 2007, otorgadas ante el Notario Público de Santiago, don Alberto Mozó Aguilar.
