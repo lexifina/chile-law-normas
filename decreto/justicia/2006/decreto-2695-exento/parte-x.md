@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Seamos", que podrá usar también el nombre "O.N.G. Seamos", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 52, con fecha 19 de mayo de 2006, ante el Notario Público de Iquique, doña Verónica Guajardo Contreras, suplente del titular don Carlos Vila Molina.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
