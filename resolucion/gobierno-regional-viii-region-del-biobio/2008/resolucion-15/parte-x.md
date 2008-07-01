@@ -1,0 +1,3 @@
+Promúlgase el Plan Regulador Comunal de Ninhue de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano PRCQ-01 confeccionado a escala 1:10.000 por la Municipalidad de Ninhue, documentos que por la presente Resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Ninhue.
+Publíquese la presente Resolución y el texto completo de la Ordenanza Local en el Diario Oficial de la República de Chile y archívese el plano y la Ordenanza correspondiente en el Conservador de Bienes Raíces respectivo.
