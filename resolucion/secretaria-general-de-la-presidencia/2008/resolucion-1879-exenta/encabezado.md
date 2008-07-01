@@ -1,0 +1,2 @@
+ANTEPROYECTO DE NORMAS SECUNDARIAS DE CALIDAD AMBIENTAL PARA LA PROTECCIÓN DE LAS AGUAS CONTINENTALES SUPERFICIALES DE LA CUENCA DEL RÍO BAKER
+Por resolución exenta Nº1.879 de 16 de Junio de 2008, del director ejecutivo de la Comisión Nacional del Medio Ambiente, se aprobó el anteproyecto mencionado y se ordenó someterlo a consulta. La misma resolución ordena publicarlo en extracto que es del tenor siguiente:
