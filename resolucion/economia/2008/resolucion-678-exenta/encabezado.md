@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPÚBLICA DE CHILE LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACIÓN
+Núm. 678 exenta.- Santiago, 17 de junio de 2008.- Vistos: Lo informado por el Instituto Nacional de Normalización por medio de su oficio Nº 3000-0213-08 de 16 de mayo de 2008; lo dispuesto en el artículo 4º, Nº 16, del D.F.L. Nº 88 de 1953 del Ministerio de Hacienda, lo previsto en el Párrafo VI, número 3º de la ley Nº 16.436 respecto de las funciones del Subsecretario de Economía, Fomento y Reconstrucción; ar-tículo 32º Nº 6 de la Constitución Política de la República de Chile, y la resolución Nº 520, de 1996 de la Contraloría General de la República,
+Resuelvo:
