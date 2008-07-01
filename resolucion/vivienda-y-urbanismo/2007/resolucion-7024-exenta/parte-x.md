@@ -7,17 +7,17 @@ Tarapacá 422.464
 Antofagasta 581.743
 Atacama 226.310
 Coquimbo 477.536
-Valparaíso 1.009.499
+Valparaíso 1.125.022
 L.B. O'Higgins 262.890
-Maule 605.914
+Maule 692.963
 Bío-Bío 1.167.340
 Araucanía 495.596
 Los Ríos 293.250
 Los Lagos 660.441
-Aysén 157.393
+Aysén 424.123
 Magallanes 132.757
 Metropolitana 3.740.350
-Total País 10.588.943
+Total País 11.058.245
 3º.- Adicionalmente se destinarán para los concursos mensuales a realizar según lo establecido en el número 1º de esta resolución 1.815.108 Unidades de Fomento para otorgar subsidios diferenciados a la localización de los proyectos de construcción que cumplan con lo dispuesto en el Título XVI del D.S Nº 174 (V. y U.), de 2005.
 4° Los puntajes de corte, su cálculo y procedimiento serán determinados conforme a lo establecido en la resolución exenta N° 4.545 (V. y U.), de 2007.
 5º.- En cada concurso establecido en el número 1º de esta resolución, el número de proyectos seleccionados y preseleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar incluidos sus respectivos servicios de asistencia técnica, con los recursos previstos en la tabla anterior.
