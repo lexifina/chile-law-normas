@@ -1,0 +1,4 @@
+APRUEBA PROCEDIMIENTO E INSTRUCTIVO DE REGISTRO PROVISIONAL DE PRODUCTOS INMUNOLÓGICOS DE USO EN SALMÓNIDOS
+Núm. 3.245 exenta.- Santiago, 16 de junio de 2008.- Vistos: Las disposiciones contenidas en el artículo 3º letra ñ) y artículos 41º y 42º de la ley 18.755 modificada por la ley 19.283; el Reglamento de Productos Farmacéuticos de Uso Exclusivamente Veterinario, aprobado por decreto supremo Nº25, de 14 de febrero de 2005, del Ministerio de Agricultura.
+Considerando: Que es necesario disponer de procedimientos e instructivos relacionados al registro provisional de medicamentos de uso veterinario, correspondientes a productos inmunológicos de uso en salmónidos, con el fin de detallar y orientar al solicitante para presentar una solicitud de registro provisional y la información que debe incorporar en el respectivo expediente,
+Resuelvo:
