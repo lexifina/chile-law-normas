@@ -1,0 +1,1 @@
+Artículo transitorio.- La modificación prevista en el artículo 2° de esta ley regirá a contar del día 1 de marzo de 2011. Con todo, a contar del 1 de marzo de 2009 el ingreso mínimo mensual para los trabajadores de casa particular será equivalente a 83% del ingreso mínimo mensual y a contar del 1 de marzo de 2010 alcanzará el 92% de dicho ingreso.
