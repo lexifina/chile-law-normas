@@ -1,0 +1,1 @@
+1. Declárase prorrogada para el año 2008 la vigencia del decreto Nº 313 de 1997 modificado por decretos Nºs. 1.354 de 1999, 3 de 2004 y 57 de 2007, que estableció un factor adicional de incremento basado en indicadores de escolaridad, para el personal del Ministerio de Relaciones Exteriores.
