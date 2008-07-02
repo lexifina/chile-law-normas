@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Adulto Mayor Dipreca", que podrá usar el nombre de "CORAMDI", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 16, con fecha 3 de enero de 2008, ante el Notario Público de Santiago, don Óscar Ernesto Navarrete Villalobos, suplente del titular don Juan Ricardo San Martín Urrejola.
