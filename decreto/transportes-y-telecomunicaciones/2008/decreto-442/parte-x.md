@@ -1,0 +1,8 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Telefónica Móviles Chile S.A., RUT Nº 87.845.500-2, con domicilio en Av. El Bosque Sur Nº 90, piso 13, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Instalar, operar y explotar doce (12) radioenlaces, según se indica a continuación.
+Asignación de frecuencias:
+NOTA: VER DIARIO OFICIAL DE 02.07.2008, PAGINAS 26-27
+2. Se entenderá que cada radioenlace constituye una etapa del proyecto. Para cada una de las etapas, los plazos máximos se indican a continuación.
+NOTA: VER DIARIO OFICIAL DE 02.07.2008, PAGINA 27
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
