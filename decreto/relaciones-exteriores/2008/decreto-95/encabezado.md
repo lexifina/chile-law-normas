@@ -1,0 +1,7 @@
+NOMBRA A DOÑA MARÍA CRISTINA LAZO VERGARA EN EL CARGO DE DIRECTORA EJECUTIVA DE LA AGENCIA DE COOPERACIÓN INTERNACIONAL DE CHILE
+Núm. 95.- Santiago, 25 de febrero de 2008.- Vistos: Lo dispuesto en los artículos 24 y 32, Nº 10, de la Constitución Política de la República; lo dispuesto en la ley Nº 18.989, modificada por la ley Nº 19.999; lo establecido en los artículos cuadragésimo octavo y siguientes de la ley Nº 19.882; en los artículos 7, 12 y 13 del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado del Estatuto Administrativo aprobado por la ley Nº 18.834, y en la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Considerando:
+1º Que el Consejo de Alta Dirección Pública, a través de la Dirección Nacional del Servicio Civil, ha convocado el concurso público para proveer el cargo de Director Ejecutivo de la Agencia de Cooperación Internacional de Chile, que corresponde al Primer Nivel Jerárquico; en lo dispuesto en el artículo cuadragésimo octavo y siguientes de la ley Nº 19.882, que regulan la provisión de los cargos adscritos al Sistema de Alta Dirección Pública;
+2º Que, en conformidad a la ley, el concurso referido finalizó con la emisión de una nómina de candidatos elegibles, y
+3º Que, en uso de las facultades constitucionales y legales que me confiere el ordenamiento jurídico, he resuelto nombrar en el cargo señalado a la persona que más adelante se indica,
+Decreto:
