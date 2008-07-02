@@ -1,0 +1,1 @@
+Pronunciada por los Ministros señores Eduardo Jara Miranda, Presidente; Sra. Andrea Butelmann Peisajoff, Sr. Radoslav Depolo Razmilic y Sr. Julio Peña Torres.- Alejandro Domic Seguich, Secretario Abogado (S).
