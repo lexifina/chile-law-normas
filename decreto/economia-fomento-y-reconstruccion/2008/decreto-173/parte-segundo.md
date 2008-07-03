@@ -1,0 +1,1 @@
+Artículo segundo: Ordénase a la Adjudicataria extender en 120 días el plazo de vencimiento de la boleta de garantía entregada para garantizar el cumplimiento de Hito Relevante N° 3, en mérito de lo dispuesto en el artículo precedente, así como de lo establecido en sexto numeral del epígrafe A2 del artículo segundo del Decreto N° 231 y el numeral 12.1. de las Bases de Licitación.
