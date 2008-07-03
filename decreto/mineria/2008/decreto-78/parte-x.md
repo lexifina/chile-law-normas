@@ -1,0 +1,3 @@
+1° Renuévase el funcionamiento de la Comisión Técnica Asesora del Presidente de la República en las negociaciones con la Organización Mundial de la Salud (OMS), creada por decreto supremo N°296 de 1993 y prorrogada por los decretos supremos recientemente mencionados, por un nuevo período de un (1) año.
+2° Modifícase el artículo segundo número I del Decreto Supremo N°125, de 2000, de Minería, en el siguiente sentido:
+"f) La Corporación Nacional del Cobre de Chile (CODELCO-CHILE), por medio de un representante designado por la Vicepresidencia Corporativa de Finanzas, Promoción y Sustentabilidad".
