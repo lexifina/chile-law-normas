@@ -1,0 +1,1 @@
+Artículo transitorio: El presente decreto tendrá una vigencia de un año a contar de su publicación. Transcurrido el referido plazo regirán las especificaciones fijadas inicialmente por el decreto supremo Nº 319, del Ministerio de Economía, Fomento y Reconstrucción para el Petróleo Diésel Grado B.
