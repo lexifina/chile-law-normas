@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Apoyo e Integración de Pacientes con Psoriasis", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de junio de 2007 y 29 de enero de 2008, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha, la primera y doña Margarita Moreno Zamorano, suplente del titular don Eduardo Avello Concha, la segunda.
