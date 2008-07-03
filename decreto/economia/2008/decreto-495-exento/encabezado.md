@@ -1,0 +1,4 @@
+ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN
+Núm. 495 exento.- Santiago, 14 de mayo de 2008.- Visto: Los artículos Nºs. 1, 2, 3 y 6 del decreto ley Nº 799, de 1974, del Ministerio del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 520, de 1996, de la Contraloría General de la República, y el oficio circular Nº 26, de 2003, de los Ministros de Hacienda e Interior.
+Considerando: Que se debe autorizar para circular en sábado en la tarde, domingo y festivos, exentos del uso del disco distintivo fiscal, los vehículos que se asignan a la Corporación de Fomento de la Producción, en razón de las funciones que le corresponden a la referida Corporación, en lo que se refiere a fomento productivo y promoción de inversiones, concurrir a reuniones y actividades con empresarios,
+Decreto:
