@@ -1,1 +1,1 @@
-Artículo 11.- Derógase la aplicación de la resolución exenta Nº 1.719, de 28 de septiembre de 1990, sólo en la Región Metropolitana y respecto de los trabajadores que se desempeñan a bordo de buses que conforman el Plan Transantiago.
+Artículo 11.- La presente resolución regirá desde el día 1º del mes subsiguiente al de su publicación en el Diario Oficial.
