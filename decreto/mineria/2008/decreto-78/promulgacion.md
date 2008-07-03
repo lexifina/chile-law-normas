@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Santiago González Larraín, Ministro de Minería.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- María Soledad Barría Iroume, Ministra de Salud.
+Lo que transcribo a usted, para su conocimiento.- Saluda atentamente a usted, Verónica Baraona del Pedregal, Subsecretaria de Minería.
