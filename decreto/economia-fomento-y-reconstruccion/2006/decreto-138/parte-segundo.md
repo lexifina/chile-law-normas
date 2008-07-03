@@ -6,7 +6,7 @@ con "Orden de Proceder a Contratista de Ingeniería", a más tardar 2 meses desp
 b) Hito 2: Emisión de la carta de HQI Transelec S.A.
 con "Orden de Proceder a Contratista por Suministro", a más tardar 14 meses después de la publicación del Decreto de Adjudicación en el Diario Oficial.
 c) Hito 3: Emisión de la carta de HQI Transelec S.A.
-con aceptación de la construcción del "25% de las Fundaciones de la Línea Construidas", a más tardar 22 meses después de la publicación del Decreto de Adjudicación en el Diario Oficial.
+con aceptación de la construcción del "25% de las Fundaciones de la Línea Construidas", a más tardar 26 meses después de la publicación del Decreto de Adjudicación en el Diario Oficial.
 d) Hito 4: "Puesta en Servicio" de la línea Alto Jahuel - El Rodeo - Chena, a más tardar 30 meses después de la publicación del Decreto de Adjudicación en el Diario Oficial.
 2. Auditoría Técnica del Proyecto.
 La DP del CDEC-SIC, mediante auditorías técnicas de la ejecución del Proyecto, deberá supervisar el avance y cumplimiento de los hitos relevantes antes identificados, aprobar el cumplimiento de los mismos, e informará los eventuales incumplimientos de plazos y condiciones técnicas al Ministerio, para efecto de que se hagan efectivas las garantías correspondientes.
