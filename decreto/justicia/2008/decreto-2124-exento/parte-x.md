@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Andino de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto supremo de Justicia Nº1.298, de 16 de mayo de 1934, en los términos que da testimonio la escritura pública de fecha 23 de julio de 2007, otorgada ante el Notario Público de Santiago, don Alberto Mozó Aguilar.
+2.- Remítase copia del presente decreto al Instituto Nacional de Deportes de Chile.
