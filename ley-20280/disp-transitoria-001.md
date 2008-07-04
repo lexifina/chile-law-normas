@@ -1,0 +1,1 @@
+Artículo primero.-Las adecuaciones introducidas en la ley Nº 17.235, sobre Impuesto Territorial, por el artículo 1º de la presente ley, tendrán la misma vigencia que las modificaciones efectuadas a dicha ley por los artículos 1º y 2º de la ley Nº20.033.
