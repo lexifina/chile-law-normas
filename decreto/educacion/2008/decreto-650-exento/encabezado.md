@@ -1,0 +1,4 @@
+ASIGNA VEHÍCULO A LA SUBDIRECCIÓN NACIONAL DEL CONSEJO NACIONAL DE LA CULTURA Y LAS ARTES Y AUTORIZA CIRCULACIÓN EN CONDICIONES QUE INDICA
+Núm. 650 exento.- Santiago, 14 de marzo de 2008.- Considerando: Que, la Subdirección Nacional del Consejo Nacional de la Cultura y las Artes es la autoridad encargada de supervisar las diversas unidades administrativas de dicho Servicio y dada la naturaleza de las funciones inherentes al cargo necesita contar con un medio de transporte en forma permanente, y
+Visto: Lo dispuesto en el decreto ley Nº 799, de 1974; DFL. Nº 12-2.345, de 1979; artículo 14º de la ley Nº 18.267; decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de 2002; Ord. Nº D-7.429, de Jefe División Jurídica del Ministerio del Interior, de 18.05.2007; resolución Nº 520, de 1996, de la Contraloría General de la República y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile,
+Decreto:
