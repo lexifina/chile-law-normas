@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación San Francisco de Asís", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de mayo y 22 de noviembre de 2007 y 15 de febrero de 2008, otorgadas ante el notario público de Castro, don Arcadio Pérez Bórquez, la primera y tercera, y doña Hilda Torres Mora, suplente del titular don Arcadio Pérez Bórquez, la segunda.
