@@ -1,0 +1,6 @@
+1. Acéptase, a contar del 21 de abril de 2008, la renuncia voluntaria presentada por doña Fabiana Alejandra Flores Pérez (RUT 11.333.668-4) al cargo de Secretaria Regional Ministerial, Grado 4º EUR, de la Planta de Directivos de este Ministerio de Bienes Nacionales con residencia en Antofagasta.
+2. Se deja constancia que la Sra. Flores Pérez no está sujeta a Investigación Sumaria ni a Sumario Administrativo.
+3. Nómbrase, a contar del 21 de abril de 2008, a don Fernando Álvarez Castillo (RUT Nº 10.194.859-5) en el cargo de Secretario Regional Ministerial de Bienes Nacionales, Grado 4º EUR, en la Región de Antofagasta, con residencia en Antofagasta.
+4. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+5. Asimismo, la persona antes señalada tendrá derecho a percibir la asignación en el monto que ha establecido el artículo 19º de la ley Nº 19.185.
+6. El gasto que demande este nombramiento deberá imputarse a la partida 14, capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21, "Gastos de Personal", Ítem 01 "Personal de Planta", del presupuesto vigente para el año 2008.
