@@ -1,0 +1,1 @@
+Artículo transitorio.- Para el encasillamiento del personal no serán exigibles los requisitos que se establecen en el artículo 2° del presente decreto con fuerza de ley. A igual norma se sujetarán los funcionarios que tengan la calidad de contratados, para los efectos de su asimilación.
