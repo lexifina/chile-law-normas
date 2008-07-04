@@ -1,0 +1,1 @@
+1º Nómbrase, a contar del 24 de abril de 2008, a don Álvaro Henríquez Aguirre, RUT 10.297.919-2, en el cargo suplente de Subsecretario de Transportes, quien por razones impostergables de buen servicio, asumirá sus funciones sin esperar la total tramitación del presente decreto.
