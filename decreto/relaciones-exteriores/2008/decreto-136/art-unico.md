@@ -1,0 +1,3 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República de Panamá adoptado por Cambio de Notas fechadas el 4 de marzo y 10 de abril de 2008, respectivamente, mediante el cual se adoptaron las Reglamentaciones Uniformes y sus Anexos para la Interpretación, Aplicación y Administración del Capítulo 3 (Trato Nacional y Acceso de Mercancías al Mercado), Capítulo 4 (Reglas de Origen y Procedimientos de Origen) y Capítulo 5
+(Administración de Aduanas) del Tratado de Libre Comercio entre la República de Chile y la República de Panamá; cúmplase y publíquese en el Diario Oficial copia autorizada del Acuerdo.
+Los Anexos de las Reglamentaciones Uniformes se publicarán en la forma establecida en la ley 18.158.
