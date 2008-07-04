@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de mayo de 2008, la renuncia voluntaria a doña Ángela Patricia Villarroel Mansilla, RUT 9.903.878-0, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
