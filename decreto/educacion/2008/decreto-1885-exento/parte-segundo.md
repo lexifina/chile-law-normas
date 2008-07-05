@@ -1,0 +1,1 @@
+Artículo segundo: Las labores de mantención, reparaciones e intervenciones de rutina que se realicen en este espacio indígena protegido, no requerirá autorización previa del Consejo de Monumentos Nacionales para llevarse a cabo, correspondiendo a las autoridades ancestrales que las propias comunidades reconocen, adoptar las decisiones que procedan.
