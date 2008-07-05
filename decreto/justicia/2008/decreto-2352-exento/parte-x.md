@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios Avanzados en Zonas Áridas", la que podrá usar además como nombre de fantasía "CEAZA", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de diciembre de 2007 y 27 de febrero de 2008, ambas otorgadas en la Notaría Pública de Santiago de don Sebastián Aninat Salas, suplente del titular don Álvaro Bianchi Rosas.
