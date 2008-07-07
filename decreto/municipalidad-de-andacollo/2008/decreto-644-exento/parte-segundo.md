@@ -1,0 +1,1 @@
+Artículo Segundo: Se prohíbe a toda persona pegar o colgar de cualquier modo, afiches publicitarios o de propaganda, de cualquier tipo, en los bienes señalados en el artículo primero de esta Ordenanza.
