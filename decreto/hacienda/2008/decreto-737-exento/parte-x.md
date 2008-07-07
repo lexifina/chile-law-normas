@@ -1,0 +1,3 @@
+1.- Establécese un derecho antidumping provisional de 30,3% a las importaciones de harina de trigo provenientes de Argentina, clasificadas en el código arancelario 1101.0000.
+2.- El derecho antidumping provisional que se establece mediante el presente decreto, en conformidad con lo dispuesto en el artículo 19 del decreto supremo de Hacienda Nº 575, de 1993, regirá desde su publicación en el Diario Oficial hasta la publicación en éste de la decisión que resuelva la aplicación o no de medidas definitivas.
+3.- Corresponderá al Servicio Nacional de Aduanas adoptar las medidas conducentes para controlar la correcta aplicación del derecho antidumping establecido en el presente decreto.
