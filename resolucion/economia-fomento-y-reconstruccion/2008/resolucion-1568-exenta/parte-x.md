@@ -49,7 +49,7 @@ Registro de Asociaciones
 Gremiales 356-8 457 1 458
 Asociación Gremial de
 Pequeños Armadores,
-Pescadores y Tripulantes -
+Pescadores y Tripulantes .
 ITALMAR A.G., Registro de
 Asociaciones Gremiales 392-8 1.366 2 1.368
 Asociación Gremial de
@@ -67,13 +67,13 @@ Registro de Asociaciones
 Gremiales 428-8 9.824 10 9.834
 Asociación Gremial de
 Pescadores Artesanales de
-San Vicente - Talcahuano,
+San Vicente . Talcahuano,
 Registro de Asociaciones
 Gremiales 18-8 3.088 4 3.092
 Asociación Gremial de
 Armadores y Productores
 Pelágicos Artesanales
-de la Octava Región -
+de la Octava Región .
 ARPROPELAR A.G., Registro
 de Asociaciones
 Gremiales 353-8 8.394 9 8.403
@@ -223,8 +223,8 @@ Registro Sindical
 Sindicatos de Pescadores
 Artesanales, Buzos,
 Mariscadores y Actividades
-Conexas 'Marcelo Aravena
-Thompson', Registro
+Conexas .Marcelo Aravena
+Thompson., Registro
 Sindical Único 08.05.0216 0,006 0,000 0,006
 Cuota Residual 1.650 2 1.652
 B) Pesquería artesanal de Sardina común
@@ -253,7 +253,7 @@ Artesanales, SIARPAR A.G.,
 Registro de Asociaciones
 Gremiales 448-8 2.187 3 2.190
 Asociación Gremial de
-Armadores Artesanales -
+Armadores Artesanales .
 ARMAR A.G., Registro de
 Asociaciones
 Gremiales 384-8 3.681 4 3.685
@@ -276,7 +276,7 @@ Registro de Asociaciones
 Gremiales 356-8 1.030 2 1.032
 Asociación Gremial de
 Pequeños Armadores,
-Pescadores y Tripulantes -
+Pescadores y Tripulantes .
 ITALMAR A.G., Registro de
 Asociaciones
 Gremiales 392-8 3.008 3,22 3.011,22
@@ -298,7 +298,7 @@ Asociaciones
 Gremiales 428-8 22.147 23 22.170
 Asociación Gremial de
 Pescadores Artesanales
-de San Vicente -
+de San Vicente .
 Talcahuano, Registro de
 Asociaciones
 Gremiales 18-8 6.964 7 6.971
@@ -461,8 +461,8 @@ Registro Sindical
 Sindicatos de Pescadores
 Artesanales, Buzos,
 Mariscadores y Actividades
-Conexas ' Marcelo Aravena
-Thompson', Registro
+Conexas . Marcelo Aravena
+Thompson., Registro
 Sindical Único 08.05.0216 0,015 0,000 0,015
 Cuota Residual 3.719 4 3.723
 a) En su numeral 2°, en el sentido de reemplazar las asignaciones para las unidades de asignación individual, por las siguientes:
@@ -500,7 +500,7 @@ RPA Embarcación Ene-Ago Sep-Dic TOTAL
 951040 DON JOAQUIN II 339 1 340
 902566 DON CHELO II 522 1 523
 923170 MARCO POLO 1.065 2 1.067
-926460 CANDELARIA 757 1 758
+926460 CANDELARIA 1.257 1 1.258
 Sindicato de Trabajadores Independientes Pescadores Artesanales, Lancheros, Acuicultores y Actividades Conexas de Caleta Lota Bajo, Registro Sindical Único 08.07.0106
 RPA Embarcación Ene-Ago Sep-Dic TOTAL
 5192 DON ANTONIO I 400 1 401
@@ -526,7 +526,7 @@ RPA Embarcación Ene-Ago Sep-Dic TOTAL
 910400 DON JEAN II 1.113 1 1.114
 922474 DON ALFONSO III 409 1 410
 922993 KIPPERNES 791 1 792
-923213 DON BORIS 256 1 257
+923213 DON BORIS 1.455 1 1.457
 925973 CRISTIAN GUILLERMO 619 1 620
 Sindicato de Trabajadores Independientes Pescadores, Armadores y Ramos Afines SIPEAYRAS de Lota., Registro Sindical Único 08.07.0296
 RPA Embarcación Ene-Ago Sep-Dic TOTAL
@@ -561,7 +561,7 @@ RPA Embarcación Ene-Ago Sep-Dic TOTAL
 902405 GRACIELA NICOLE 366 1 367
 902556 LA MISIONERA 58 1 59
 902770 DON HUMBERTO M 1.429 2 1.431
-910624 TIO CHITO 1.468 2 1.470
+910624 TIO CHITO 1.501 2 1.503
 910846 DON MIGUEL II 505 1 506
 922964 HUMBOLDT II 58 1 59
 922986 YOLANDA S 599 1 600
