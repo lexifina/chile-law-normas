@@ -1,6 +1,6 @@
 # Decreto 404 de 1983, Ministerio de Salud: REGLAMENTO DE ESTUPEFACIENTES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=13057&idVersion=2004-07-12>
-- Date: 2004-07-12 (LeyChile (BCN), versión «Intermedio» vigente desde el 12 de julio de 2004 (2004-07-12))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=13057&idVersion=2008-07-11>
+- Date: 2008-07-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de julio de 2008 (2008-07-11))
 - Text layer: html
 - Units: 37
