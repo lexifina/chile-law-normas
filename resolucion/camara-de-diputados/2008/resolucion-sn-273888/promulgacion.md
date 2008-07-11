@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Juan Bustos Ramírez, Presidente de la Cámara de Diputados.- Carlos Loyola Opazo, Secretario General de la Cámara de Diputados.
