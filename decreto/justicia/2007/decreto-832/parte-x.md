@@ -1,0 +1,1 @@
+Modifícase el párrafo primero del decreto de Justicia Nº 457, de 4 de junio de 2004, en el sentido de dejar establecido que don Francisco Javier Cuadrado Sepúlveda (RUN Nº 9.473.544-0), Síndico Privado de Quiebras, ejercerá sus funciones en las regiones Metropolitana, Cuarta, Quinta, Sexta, Séptima, Octava y Décima.
