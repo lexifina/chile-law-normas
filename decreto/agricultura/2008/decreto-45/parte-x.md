@@ -1,0 +1,1 @@
+Acéptase, a contar del 15 de abril de 2008, la renuncia voluntaria presentada por don Mario Moreno Opazo, al cargo de Secretario Regional Ministerial de la XI Región, Directivo de grado 5° de la Escala Única de Remuneraciones, para el cual fue nombrado por decreto Nº 25 de 2006, del Ministerio de Agricultura.
