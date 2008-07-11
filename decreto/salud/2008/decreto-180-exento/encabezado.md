@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 50, DE 2005, QUE ESTABLECE EL ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL CENTRO DE REFERENCIA DE SALUD DE MAIPÚ
+Núm. 180 exento.- Santiago, 5 de junio de 2008.- Vistos: El ordinario Nº 178, del 24 de abril de 2008; el DFL Nº 31, de 2000, del Ministerio de Salud; lo dispuesto en el artículo 81º de la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1º del DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
