@@ -1,3 +1,5 @@
+TITULO V
+De las Listas de Estupefacientes
 LISTA I
 ACETILMETADOL (3-acetoxi-6-dimetilamino-4,4-
 difenilheptano)
@@ -147,7 +149,8 @@ MORFERIDINA (éster etílico del ácido
 fenilpiperidín-4-carboxílico)
 MORFINA 7,8-didehidro-4,5-epoxi-17-
 metil-morfinano-3,6-diol)
-MORFINA BROMOMETILATO metil bromero de morfina
+MORFINA BROMOMETILATO
+metil bromero de morfina
 y otros derivados de
 la morfina con
 nitrógeno pentavalente,
