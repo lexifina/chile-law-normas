@@ -1,0 +1,6 @@
+DESIGNA REPRESENTANTES DE S.E. LA PRESIDENTA DE LA REPÚBLICA, EN EL CONSEJO DIRECTIVO DE LA COMISIÓN CHILENA DEL COBRE
+Núm. 112.- Santiago, 30 de mayo de 2008.- Vistos: Lo dispuesto en el artículo 32 Nº10 de la Constitución Política de la República; en el Decreto Ley Nº1.349, de 1976, modificado por la Ley Nº18.940, de 1990; en la Resolución Nº 520, de la Contraloría General de la República y sus posteriores modificaciones; en los antecedentes que se acompañan; en uso de las facultades que me confiere la ley, y,
+Considerando:
+1.- Que, por medio del Decreto Supremo Nº104, de fecha 1º de junio de 2006, del Ministerio de Minería, don Bernardo Reyes Cabrera y don Cristobal Jimeno Chadwick fueron designados como Consejeros de la Comisión Chilena del Cobre en representación de S.E. el Presidente de la República, por un periodo de dos (2) años a contar de la fecha mencionada, por lo que es necesario designar dos nuevos representantes en dicho Consejo.
+2.- Que, el Decreto Ley Nº1349, de 1976, Ley Orgánica de la Comisión Chilena del Cobre, en su artículo 4º, letra e), dispone que uno de los representantes de S.E. el Presidente de la República debe tener título de Ingeniero Civil en Minas.
+Decreto:
