@@ -71,9 +71,13 @@ Sin perjuicio de la fecha de emisión de la póliza y de los endosos a las misma
 CORFO, a través de COMSA, entregará un cofinanciamiento a la prima de las pólizas de seguro que contraten los beneficiarios y que cumplan con los requisitos indicados en el presente reglamento.
 Las condiciones del cofinanciamiento son las siguientes:
 a. El subsidio general cubrirá el 50% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en Unidades de Fomento.
-b. El subsidio general incluirá, además, un subsidio de un monto fijo de UF 1,50 por cada póliza de seguro.
+b. El subsidio general incluirá, además, un subsidio de un monto fijo de UF 1,50 por cada
+póliza de seguro.
 c. El monto total del subsidio que cada
-beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier tipo, no podrá ser superior a UF 55 por cada temporada agrícola.
+beneficiario reciba por la contratación de
+pólizas de seguro agrícola, de cualquier tipo,
+no podrá ser superior a UF 80 por cada
+temporada agrícola.
 Lo anterior no obsta a las condiciones especiales previstas en el Nº8 transitorio.
 Para que el beneficiario tenga derecho al subsidio señalado procedentemente, deberá pagar, a satisfacción de la Compañía, la parte no subsidiada de la prima neta y la totalidad del Impuesto al Valor Agregado, IVA, correspondiente a la prima de la respectiva póliza de seguro. En caso de incumplimiento total o parcial del pago de la prima se deberá proceder de la forma establecida en el punto 5.
 Las Compañías se obligan a emitir las respectivas facturas y notas de créditos a nombre del Asegurado, por la totalidad de la prima, incluyendo la parte de la prima subsidiada.
@@ -96,15 +100,22 @@ Dentro de los 5 días hábiles siguientes a la resolución del Director Ejecutiv
 También estará facultada para efectuar el seguimiento y evaluación periódica de avance y resultado del Programa de Seguro Agrícola y/o de pólizas individuales.
 La utilización del subsidio en operaciones no elegibles dará lugar a la aplicación, por parte de COMSA, de una multa a la Compañía Aseguradora infractora de hasta 10 veces el valor del subsidio incorrectamente pagado.
 8. NORMA TRANSITORIA
-8.1 Hasta el día 21 de julio de 2008 y sólo para el caso de los cultivos de maíz grano, tomate consumo, tomate industrial y trigo de secano, las condiciones del cofinanciamiento serán las siguientes:
-a. El subsidio cubrirá el 65% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en Unidades de Fomento.
+8.1 Hasta el día 21 de julio de 2008 y sólo para el
+caso de los cultivos de maíz grano, tomate
+consumo y tomate industrial, las condiciones del cofinanciamiento serán las siguientes:
+a. El subsidio cubrirá el 65% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en unidades de fomento.
 b. El subsidio especial de la letra anterior, incluirá, además, un subsidio de un monto fijo de UF 1,00 por cada póliza de seguro.
 c. El monto total del subsidio que cada
-beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier tipo, no podrá ser superior a UF 55 por cada temporada agrícola.
-8.2 En caso que estas pólizas de seguro agrícola deban ser modificadas por endosos con ajuste de prima, esto implicará derechos y obligaciones de los beneficiarios y de las Compañías respecto del subsidio especial de la letra a. del punto 8.1 anterior, en lo siguiente:
+beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier tipo, no podrá ser superior a UF 80 por cada temporada agrícola.
+8.2 Hasta el 30 de junio de 2010, y sólo para el caso de los cultivos de trigo y arroz, las condiciones del cofinanciamiento serán las siguientes:
+a. El subsidio cubrirá el 75% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en unidades de fomento.
+b. El subsidio especial de la letra anterior, incluirá, además, un subsidio de un monto fijo de UF 0,60 por cada póliza de seguro.
+c. El monto total del subsidio que cada
+beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier tipo, no podrá ser superior a UF 80 por cada temporada agrícola.
+8.3 En caso que las pólizas de seguro agrícola, a que se refieren los numerales 8.1 y 8.2 anteriores, deban ser modificadas por endosos con ajuste de prima, esto implicará derechos y obligaciones de los beneficiarios y de las compañías respecto del subsidio especial indicado en las letras "a." de los numerales 8.1 y 8.2, en lo siguiente:
 a. Para endosos con aumento de prima, el
-beneficiario tendrá derecho a cobrar el complemento de subsidio aplicando a la prima de dicho endoso las condiciones indicadas en el punto 8.1 letras a) o c).
-b. Para endosos con disminución de prima, la Compañía, en representación del beneficiario, estará obligada a devolver el subsidio aplicando a la prima de dicho endoso las condiciones indicadas en el punto 8.1 letras a) o c).
-8.3 En todo lo demás, respecto de los subsidios por cultivos de maíz grano, tomate consumo, tomate industrial y trigo de secano, serán aplicables todas las demás disposiciones del presente Reglamento, y especialmente, lo dispuesto en los numerales 3 y 4 en lo no expresamente modificado en este numeral.
+beneficiario del cofinanciamiento indicado en el numeral 8.1 o en el numeral 8.2, tendrá derecho a cobrar el complemento de subsidio aplicando a la prima de dichos endosos, las condiciones indicadas en los numerales 8.1 u 8.2, respectivamente, y conforme a las disposiciones de las letras "a." y "c.", según corresponda.
+b. Para endosos con disminución de prima, la Compañía, en repesentación del beneficiario del cofinanciamiento indicado en el numeral 8.1 o en el numeral 8.2, estará obligada a devolver el subsidio aplicando a la prima de dichos endosos, las condiciones indicadas en los numerales 8.1 u 8.2, respectivamente, y conforme a las disposiciones de las letras "a." y "c.", según corresponda.
+8.4 En todo lo demás, respecto de los subsidios especiales a que se refieren los numerales 8.1 y 8.2 anteriores, serán aplicables todas las demás disposiciones del presente Reglamento, y especialmente lo dispuesto en los numerales 3 y 4 en lo no expresamente modificado en este numeral 8.
 3º Este Reglamento comenzará a regir a partir de la total tramitación de la presente resolución y de su publicación en el Diario Oficial.
 4º Déjense sin efecto la resolución (A) Nº347, de 2006, y la resolución (A) Nº364, de 2007, esta última, sin tramitar.
