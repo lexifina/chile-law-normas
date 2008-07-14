@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA Y DESIGNA A PROFESIONAL QUE INDICA EN CARGO DE DIRECTORA GENERAL DE OBRAS PÚBLICAS
+Núm. 331.- Santiago, 20 de mayo de 2008.- Visto: La renuncia adjunta; las facultades previstas en el artículo 32º, Nº 10 de la Constitución Política de la República; lo prescrito en los artículos 40º, inciso tercero, y 49º, inciso final, de la ley Nº 18.575; y en la ley Nº 18.834, artículos 4º, inciso segundo, 7º letra c), 14º, 16º, inciso segundo y 147º, según textos fijados por el DFL Minsegpres Nº 1-19.653, de 2000, y DFL Nº 29, de 2004, del Ministerio de Hacienda, respectivamente; lo establecido en el DFL MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas.
+Decreto:
