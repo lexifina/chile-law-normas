@@ -1,0 +1,5 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 22 de mayo de 2008, a don Patricio Rodrigo Aguilera Poblete, RUN Nº 9.482.486-9, ingeniero civil, al cargo de Director General de Obras Públicas, Jefe Superior de Servicio, Grado 1 B de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Declárase que no se encuentra comprometida la responsabilidad administrativa del profesional precitado.
+3º.- Desígnase, a contar del 22 de mayo de 2008, a la arquitecto señora Sonia Leonor Tschorne Berestesky, RUN Nº 7.289.989-K, en el cargo de Directora General de Obras Públicas, Jefa Superior de Servicio, Grado 1 B de la Escala Única de Sueldos, con residencia en Santiago.
+4º.- Establécese, que por razones de imprescindible necesidad del Servicio, los actos sancionados en el presente decreto surtirán todos los efectos legales a contar de las fechas señaladas precedentemente.
+5º.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los Subtítulos 21-02-001, personal de planta y 21-02-002, asignación profesional, de la Ley de Presupuestos año 2008.
