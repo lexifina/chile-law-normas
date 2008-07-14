@@ -1,0 +1,2 @@
+Nómbrase, a contar de la fecha del presente decreto y por el período de dos años, a don Carlos Domingo Homero Rubio Sandoval, RUT Nº 5.013.193-9, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación del Presidente de la República.
+Por razones de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada sin esperar la total tramitación de este decreto.
