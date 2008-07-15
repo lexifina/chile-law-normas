@@ -1,0 +1,1 @@
+Nómbrase a contar del 8 de enero de 2008, como Consejero del Instituto Nacional de Deportes de Chile, al señor contraalmirante don Roberto Macchiavello Marcelí, RUT Nº7.646.975-K, quien por razones de buen servicio deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
