@@ -1,0 +1,1 @@
+Desde el 30 de junio al 01 de julio de 2008 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior, don Edmundo Pérez Yoma.
