@@ -1,1 +1,0 @@
-Mediante resolución exenta Nº 4.038, de 4 de junio de 2008, el Servicio Nacional de Capacitación y Empleo, cancela la inscripción en el Registro Nacional de Organismos Técnicos de Capacitación a la sociedad "Sociedad de Capacitación, Educación y Desarrollo Limitada" (Cedes Consultores Ltda.), RUT 77.924.720-1, contenida en la resolución exenta Nº3.311, de 13 de octubre de 2006.
