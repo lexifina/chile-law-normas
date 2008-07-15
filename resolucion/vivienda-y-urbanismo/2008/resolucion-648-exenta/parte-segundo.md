@@ -1,0 +1,1 @@
+Segundo: La postergación de permisos referida en el Resuelvo Primero entrará en vigencia a contar del vencimiento de la postergación dispuesta por Decreto Alcaldicio N° 374 de 08/04/08 de San Pedro de la Paz, publicado en el Diario Oficial de fecha 16 de Abril de 2008 y se extenderá por seis meses.
