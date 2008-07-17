@@ -1,0 +1,2 @@
+1.- Modifícase el artículo 4° de la ordenanza de kioscos, anaqueles y stands, en el sentido de señalar que durante el segundo semestre del año 2008 el permiso de ocupación de Bien Nacional de Uso Público se podrá cancelar en cinco cuotas iguales, de julio a noviembre, sin intereses.
+2.- En lo no modificado, la ordenanza de kioscos, anaqueles y stands, aprobada por decreto alcaldicio N° 110 del 30.01.1992 y modificada por los decretos alcaldicios N° 196 del 21.02.1992, N° 963 del 17.08.1992, N° 744 del 03.08.1998 y N° 612 del 22.06.2000, permanecerá inalterada.
