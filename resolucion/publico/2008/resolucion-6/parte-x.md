@@ -1,0 +1,8 @@
+1º Nómbrase a don Juan Pablo Kinast Gómez, abogado, RUT Nº 8.641.601-8, en el cargo de Fiscal Regional de la VII Región del Maule, con la remuneración equivalente a la del Presidente de la I. Corte de Apelaciones de Talca, incluidas todas las asignaciones que correspondan a dicho cargo.
+2º El Fiscal Regional designado se regirá en el desempeño de su cargo por las disposiciones constitucionales y legales que fueren aplicables, en especial por las de la ley Nº 19.640 y por los reglamentos e instrucciones generales dictadas por el Fiscal Nacional en uso de las atribuciones que esta última ley le confiere.
+3º El Fiscal Regional asumirá sus funciones a contar de esta fecha y una vez que haya sido
+íntegramente tramitada la presente resolución.
+4º El Fiscal Regional designado, antes de asumir el cargo, para los efectos previstos en el artículo 9º bis de la Ley Orgánica Constitucional del Ministerio Público, Nº 19.640, deberá efectuar una declaración jurada que acredite no tener dependencia de sustancias o drogas estupefacientes o sicotrópicas ilegales o, si la tuviere, que su consumo esté justificado por un tratamiento médico.
+5º El Fiscal Regional designado, conforme a lo previsto en los artículos 9º y 9º ter de la ley Nº 19.640 deberá, dentro del plazo de treinta días contado desde que asuma el cargo, efectuar una declaración jurada de intereses y una declaración jurada de patrimonio.
+6º Devuélvase el expediente de concurso público de la I. Corte de Apelaciones de Talca una vez tramitada esta resolución de nombramiento.
+7º Impútese el gasto correspondiente al subtítulo 21. Item 01. asignación 001.
