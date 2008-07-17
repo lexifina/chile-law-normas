@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, en la página web de la Municipalidad y archívese.- Roberto Chahuán Chahuán, Alcalde.- Jorge Héctor Torres Jaña, Secretario Municipal (S).- Douglas Bernardo Peña Sandoval, Contralor Municipal.
