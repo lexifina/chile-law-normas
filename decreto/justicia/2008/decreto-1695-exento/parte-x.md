@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo e Investigación Ambiental", que podrá también usar la sigla "E-Korp Ambiente", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de mayo de 2006, 10 de mayo y 23 de octubre de 2007, todas otorgadas en la Notaría Pública de La Serena, de don Óscar Fernández Mora.
