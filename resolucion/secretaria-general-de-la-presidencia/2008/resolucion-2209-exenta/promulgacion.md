@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, en un diario de circulación nacional y en la página web de Conama y archívese.- Álvaro Sapag Rajevic, Director Ejecutivo Comisión Nacional del Medio Ambiente.
