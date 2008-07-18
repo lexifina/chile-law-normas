@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Mozambique sobre Cooperación e Intercambio en Materia de Pesca y Acuicultura, suscrito en Santiago el 8 de mayo de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
