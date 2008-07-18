@@ -1,2 +1,0 @@
-Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.- José Miguel Insulza Salinas, Ministro del Interior.
-Lo que transcribo para su conocimiento.- Saluda atentamente a usted, Claudio Castillo Castillo, Subsecretario de Economía, Fomento y Reconstrucción (S).
