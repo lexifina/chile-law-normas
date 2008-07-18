@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 1 de abril de 2008, presentada por don Fernando Mercado Bravo (RUT Nº12.468.165-0), al cargo de Secretario Regional Ministerial de Economía de la Región de Coquimbo, grado 5º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Mercado Bravo no se encuentra sometido a investigación sumaria, ni a sumario administrativo en trámite.
