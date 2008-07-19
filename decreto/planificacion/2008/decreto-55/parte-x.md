@@ -1,0 +1,3 @@
+1º.- Nómbrase, a contar del 14 de abril de 2008, a don Pedro Antonio Miric Parra (RUT Nº 8.798.029-4), Profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Antofagasta (Antofagasta).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001 'Sueldos y Sobresueldos del Personal de Planta', del presupuesto del Ministerio de Planificación (Serplac Región de Antofagasta).
