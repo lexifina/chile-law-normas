@@ -1,0 +1,3 @@
+1º.- Nómbrase a contar del 1 de abril de 2008, a doña Erika Janett Rojas Tello (RUT Nº9.712.927-4), profesional, en el cargo de Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Coquimbo (La Serena).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, 'Sueldos y Sobresueldos del Personal de Planta', del presupuesto del Ministerio de Planificación (Serplac IV Región).
