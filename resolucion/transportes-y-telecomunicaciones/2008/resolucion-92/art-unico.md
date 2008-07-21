@@ -1,0 +1,2 @@
+Artículo único: En la resolución Nº 1, de 2001, del Ministerio de Transportes y Telecomunicaciones, agrégase en el artículo 2º, a continuación del punto final que pasa a ser punto seguido, el párrafo siguiente:
+"Asimismo, se permitirá la publicidad en el extremo inferior de la luneta trasera del vehículo, mediante el uso de una lámina adhesiva de un alto no superior a 15 centímetros, la que en todo caso no deberá obstaculizar la plena visibilidad de la tercera luz de freno.".
