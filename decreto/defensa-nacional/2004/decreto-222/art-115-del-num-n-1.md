@@ -1,0 +1,1 @@
+Art. 115 Denominación del Cargo La persona a cargo del Departamento de Tecnologías de Información y Comunicaciones se denominará Director(a) del Departamento Tecnologías de Información y Comunicaciones.
