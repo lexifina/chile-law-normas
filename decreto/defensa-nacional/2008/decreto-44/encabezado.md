@@ -1,0 +1,4 @@
+MODIFICA .REGLAMENTO AERONÁUTICO DAR 12, SERVICIOS DE BÚSQUEDA Y SALVAMENTO S.A.R..
+Núm. 44.- Santiago, 31 de marzo de 2008.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile; la ley Nº 16.752, Orgánica de la Dirección General de Aeronáutica Civil; el Reglamento de Servicios de Búsqueda y Salvamento, aprobado por decreto supremo Nº 531 del 8 de septiembre del 1993, del Ministerio de Defensa Nacional, Subsecretaría de Aviación.
+Considerando: La necesidad de contar con un nuevo texto reglamentario que contenga normas sobre los Servicios de Búsqueda y Salvamento, acorde a los cambios originados por el avance de la tecnología aeronáutica y a la incorporación de la enmienda Nº 18 realizada por la Organización de Aviación Civil Internacional al Anexo 12 del Convenio de Aviación Civil Internacional, y lo solicitado por la Dirección General de Aeronáutica Civil.
+Decreto:
