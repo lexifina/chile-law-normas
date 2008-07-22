@@ -1,1 +1,1 @@
-Art. 103. Denominación del cargo: La persona a cargo del Subdepartamento "Comercial" se denominará Jefe (a) del Subdepartamento "Comercial".
+Art. 103 Denominación del Cargo La persona a cargo del Subdepartamento Presupuesto se denominará Jefe(a) del Subdepartamento Presupuesto.
