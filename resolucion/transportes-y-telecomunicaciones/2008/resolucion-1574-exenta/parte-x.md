@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada poniente de Av. Santa Rosa, entre calle Los Franciscanos y Santo Tomás, de la comuna de San Ramón, desde el 19 de julio de 2008 y hasta el 11 de enero de 2009.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
