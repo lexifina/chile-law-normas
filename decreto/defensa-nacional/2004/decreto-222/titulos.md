@@ -19,7 +19,7 @@ Subdepartamento "Planificación y Control"
 Subdepartamento "Operaciones"
 Subdepartamento "Licencias"
 Subdepartamento "Aeronavegabilidad"
-Subdepartamento "Inspección Ayudas a la Navegación"
+Subdepartamento Transporte Público
 Departamento "Aeródromos y Servicios Aeronáuticos"
 Subdepartamento "Servicios de Aeródromos"
 Subdepartamento "Servicios de Tránsito Aéreo"
@@ -28,6 +28,7 @@ Subdepartamento Zona Aeroportuaria "Norte"
 Subdepartamento Zona Aeroportuaria "Central"
 Subdepartamento Zona Aeroportuaria "Sur"
 Subdepartamento Zona Aeroportuaria "Austral"
+Subdepartamento Inspección en Vuelo
 "Dirección Meteorológica de Chile" (Ley Nº 17.931 de fecha 8 de mayo 1973)
 Subdepartamento "Pronósticos"
 Subdepartamento "Climatología y Meteorología Aplicada"
@@ -38,6 +39,12 @@ Subdepartamento "Personal"
 Departamento "Logística"
 Subdepartamento "Sistemas"
 Subdepartamento "Soporte Logístico"
-Departamento "Comercial y Finanzas"
-Subdepartamento "Comercial"
-Subdepartamento "Finanzas"
+DEPARTAMENTO FINANZAS
+Subdepartamento Presupuesto
+Subdepartamento de Contabilidad y Tesorería
+DEPARTAMENTO COMERCIAL
+Subdepartamento de Comercialización
+DEPARTAMENTO TECNOLOGÍAS DE INFORMACIÓN Y COMUNICACIONES.
+Subdepartamento Gestión TICs.
+Subdepartamento Soporte TICs.
+ANEXO "A" ORGANIGRAMA DE LA D.G.A.C
