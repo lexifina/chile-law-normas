@@ -19,5 +19,5 @@ p.- Efectuar todas aquellas actividades tendientes a la materialización del pro
 q.- Velar por que el personal institucional ejecute sus funciones exento de riesgos y en un adecuado ambiente de trabajo.
 r.- Velar por el mejoramiento de la calidad de vida de los funcionarios y su grupo familiar.
 s.- Ejercer las atribuciones legales delegadas por el Director General de Aeronáutica Civil.
-t.- Administrar los recursos humanos, materiales, financieros e informáticos bajo su responsabilidad, velando por su empleo eficiente y oportuno.
-u.- Determinar los requerimientos de capacitación de su personal, considerando las necesidades del Servicio y de desarrollo profesional.
+t.- SUPRIMIDA
+u.- SUPRIMIDA
