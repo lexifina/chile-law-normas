@@ -1,11 +1,9 @@
-Art. 100. Funciones específicas:
-a.- Asesorar al Director General en todas aquellas materias que se relacionen con la gestión financiera, presupuestaria y comercial institucional.
-b.- Gestionar en materias de su competencia, y en concordancia con los objetivos y políticas institucionales, con los organismos gubernamentales y con los usuarios del sistema aeronáutico.
-c.- Proponer políticas, definir objetivos funcionales, y elaborar procedimientos e informes de su ámbito de acción, para contribuir a la planificación, toma de decisiones y control de las actividades institucionales.
-d.- Proponer el otorgamiento de concesiones o la celebración de arrendamientos u otra clase de contratos en los aeródromos sometidos a la administración institucional, como asimismo en los terrenos e instalaciones que le hayan sido destinados.
-e.- Elaborar el Anteproyecto de Presupuesto Anual Institucional y controlar su ejecución, conforme a la normativa gubernamental.
-f.- Contribuir con el conocimiento e información técnica para la elaboración de la reglamentación aeronáutica en su ámbito de acción.
-g.- Elaborar la normativa subsidiaria en relación con el reglamento de tasas y derechos aeronáuticos.
-h.- Ejercer las atribuciones legales delegadas por el Director General de Aeronáutica Civil.
-i.- Administrar los recursos humanos, materiales, financieros e informáticos bajo su responsabilidad, velando por su empleo eficiente y oportuno.
-j.- Determinar los requerimientos de capacitación de su personal, considerando las necesidades del Servicio y de desarrollo profesional.
+Art. 100 Funciones Específicas
+a.- Asesorar al Director General en todas aquellas materias que se relacionen con la gestión financiera, contable y presupuestaria institucional.
+b.- Consolidar y presentar el anteproyecto
+presupuestario conforme a la planificación institucional y a la normativa gubernamental.
+c.- Ejercer el control de los recursos económicos y financieros a nivel institucional.
+d.- Generar y entregar información financiera para apoyar la toma de decisiones en los distintos niveles institucionales.
+e.- Mantener actualizada y difundir la normativa y procedimientos bajo sus áreas de responsabilidad.
+f.- Evaluar e implementar los proyectos y sistemas del Área Financiera Contable.
+g.- Administrar los recursos bajo su responsabilidad velando por su empleo eficiente y oportuno.
