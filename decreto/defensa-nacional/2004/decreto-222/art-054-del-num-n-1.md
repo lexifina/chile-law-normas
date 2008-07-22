@@ -12,7 +12,8 @@ j.- Evaluar la gestión operativa, técnica y administrativa de los aeródromos.
 k.- Implementar las acciones necesarias para la conservación del medio ambiente en los aeródromos y su entorno.
 l.- Suministrar los servicios aeronáuticos, velando por la mantención y desarrollo de sus capacidades, manteniendo contacto con las empresas aéreas y usuarios de la infraestructura y servicios aeroportuarios, con el objeto de satisfacer necesidades y lograr acuerdos tendientes a entregar un mejor servicio.
 m.- Organizar y controlar el tránsito aéreo en el espacio aéreo nacional y espacio delegado y proporcionar servicios de tránsito aéreo en los aeródromos públicos de dominio fiscal, municipal o particular, cuando la seguridad de vuelo así lo requiera.
-n.- Diseñar y publicar los procedimientos instrumentales y visuales para la navegación aérea.
+n.- Diseñar y publicar los procedimientos
+instrumentales y visuales para la navegación aérea.
 ñ.- Velar por la adecuada administración y coordinación de la emisión de Notam.
 o.- Proponer al Departamento Planificación la actualización o establecimiento de Cartas de Acuerdo Internacionales, cuando se requiera.
 p.- Administrar las Telecomunicaciones Aeronáuticas, dentro del territorio nacional y espacios aéreos delegados, velando por el cumplimiento de sus procedimientos, operación y desarrollo.
@@ -24,3 +25,4 @@ u.- Elaborar la normativa subsidiaria en relación con el reglamento del aire, l
 v.- Ejercer las atribuciones legales delegadas por el Director General de Aeronáutica Civil.
 w.- Administrar los recursos humanos, materiales, financieros e informáticos bajo su responsabilidad, velando por su empleo eficiente y oportuno.
 x.- Determinar los requerimientos de capacitación de su personal, considerando las necesidades del servicio y de desarrollo profesional.
+y.- Verificar y certificar el correcto funcionamiento de las ayudas a la navegación aérea e inspeccionar el funcionamiento técnico operativo de aeródromos, de las rutas y de las instalaciones terrestres aeronáuticas asociadas.
