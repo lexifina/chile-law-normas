@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Estudios Marina", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de marzo, 17 de julio y 13 de noviembre de 2007 y 10 de marzo de 2008, todas otorgadas en la Notaría Pública de Valparaíso de don Manuel Jordán López.
