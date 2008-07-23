@@ -1,0 +1,2 @@
+CONSULTA DE PUERTO PANUL S.A. SOBRE RESTRICCIONES A PARTICIPACIÓN EN LICITACIONES DEL PUERTO DE SAN ANTONIO
+En los autos Rol NC Nº 284-08, acumulado al Rol NC Nº 274-08, caratulados "Consulta de Puerto Panul S.A., sobre restricciones a participación en licitaciones del Puerto de San Antonio", el Tribunal de Defensa de la Libre Competencia, con fecha diecisiete de julio de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
