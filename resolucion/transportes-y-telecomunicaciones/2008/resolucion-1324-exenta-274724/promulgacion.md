@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese en el Diario Oficial a costa del solicitante.- Pablo Rodríguez Olivares, Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
