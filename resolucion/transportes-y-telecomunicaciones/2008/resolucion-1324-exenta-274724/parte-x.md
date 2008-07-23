@@ -1,0 +1,3 @@
+1.- Autorízase el funcionamiento de Terminal No Urbano, de propiedad de don Bruno Angel René Keller Riveros, RUT Nº 3.161.897-5, para servicios de locomoción colectiva rural prestados mediante buses, ubicado en Av. Costanera/Lo Espinoza Nº 3057-3091, comuna de Quinta Normal, ciudad de Santiago.
+2.- El propietario antes individualizado deberá dar cumplimiento a lo establecido en el decreto municipal Nº 309/2008, citado en el Visto, que aprueba "Ordenanza Municipal Terminales Locomoción Colectiva No Urbana, Comuna de Quinta Normal".
+3.- Manténgase el presente documento en lugar visible en el terminal, para cuando sea requerido por las autoridades competentes.
