@@ -122,10 +122,10 @@ ORLANDO 14.425.816-9
 65 RODRIGUEZ NUÑEZ CRISTIAN
 JAVIER 12.065.959-6
 66 ROJAS MUÑOZ RAUL
-FERNANDO 12.379.657-8
+FERNANDO 10.703.334-3
 67 RUIZ HERRERA RICARDO
 ANTONIO 12.697.773-5
-68 SALAS JIMÉNEZ NELSON
+68 SALAS JIMÉNEZ NELSON D.O. 23.07.2008
 ENRIQUE 12.300.071-4
 69 SALGADO ZAMORA CHRISTIAN
 ORLANDO 13.190.565-3
@@ -156,7 +156,7 @@ MARCELO 12.104.665-2
 MAURICIO 11.946.106-5
 83 YÁNEZ BARRERA OMAR
 EDMUNDO 12.571.067-0
-Las personas antes designadas, previo al cumplimiento de sus funciones a bordo de naves pesqueras industriales, deberán contar con el permiso de embarco para desempeñarse como 'Observador Científico', emitido por la Dirección General del Territorio Marítimo y Marina Mercante. El cumplimiento de esta exigencia deberá acreditarse ante la Autoridad Marítima Local. Asimismo deberán contar con un seguro de vida.
+Las personas antes designadas, previo al cumplimiento de sus funciones a bordo de naves pesqueras industriales, deberán contar con el permiso de embarco para desempeñarse como .Observador Científico., emitido por la Dirección General del Territorio Marítimo y Marina Mercante. El cumplimiento de esta exigencia deberá acreditarse ante la Autoridad Marítima Local. Asimismo deberán contar con un seguro de vida.
 b) Observadores científicos autorizados para efectos de recopilar información biológico-
 pesquera en puntos de desembarque y plantas de proceso:
 N° APELLIDO APELLIDO NOMBRES RUT
