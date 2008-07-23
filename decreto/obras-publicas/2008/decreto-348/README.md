@@ -1,0 +1,6 @@
+# Decreto 348 de 2008, Ministerio de Obras Públicas: DECLARA NORMA OFICIAL DE LA REPÚBLICA DE CHILE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=274709&idVersion=2008-07-23>
+- Date: 2008-07-23 (LeyChile (BCN), versión «Única» vigente desde el 23 de julio de 2008 (2008-07-23); publicada en el Diario Oficial el 23 de julio de 2008, promulgada el 28 de mayo de 2008)
+- Text layer: html
+- Units: 3
