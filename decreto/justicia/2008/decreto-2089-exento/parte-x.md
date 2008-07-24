@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Fundación "Mirada más humana.org", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de julio y 4 de diciembre de 2007, otorgadas ante el Notario Público de Santiago don Fernando Alzate Claro, suplente de la titular doña Antonieta Mendoza Escalas, la primera, y doña Antonieta Mendoza Escalas, la segunda.
