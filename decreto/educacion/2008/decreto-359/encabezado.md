@@ -1,0 +1,4 @@
+NOMBRA A DON ALDO SALVADOR VALLE ACEVEDO COMO RECTOR DE LA UNIVERSIDAD DE VALPARAÍSO
+Núm. 359.- Santiago, 16 de junio de 2008.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política del Estado; D.F.L. Nº 147, de 1981, de Educación; ley Nº 19.305; decretos supremos de Educación Nºs. 122, de 2007, y 392, de 2008; oficio Ord.
+Nº 328, de 28 de mayo de 2008, del Presidente de la Junta Directiva de la Universidad de Valparaíso; acta de 27 de mayo de 2008 de la Junta Directiva de la Universidad de Valparaíso; certificado de 20 de mayo de 2008 de Secretario General (S) de la Universidad de Valparaíso; informe del Tribunal Calificador de Elecciones de fecha 19 de mayo de 2008 y resolución exenta Nº 1, de 9 de abril de 2008, de la Junta Directiva de la Universidad de Valparaíso,
+Decreto:
