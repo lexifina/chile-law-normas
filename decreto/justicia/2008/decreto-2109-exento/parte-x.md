@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Gestión Regional de Energías Renovables Grener Chile", que podrá usar también el nombre de "O.N.G. Grener Chile", con domicilio en la provincia de Valdivia, XIV Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2567/07, con fecha 28 de diciembre de 2007, ante el Notario Público de Valdivia don Nazael H. Riquelme Espinoza.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
