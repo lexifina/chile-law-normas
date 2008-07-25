@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de San Miguel, señal distintiva XQ-J089, individualizada en la letra e) de los Vistos, cuyo titular era la Congregación Evangélica de Cristo.
