@@ -7,6 +7,7 @@ Señor Miguel Alex Schweitzer Walters, RUT 4.221.875-8.
 Señor Enrique Silva Cimma, RUT 1.095.630-7.
 Señor Juan Gabriel Valdés Soublette, RUT 5.083.368-2.
 Señor Ignacio Walker Prieto, RUT 6.241.305-0.
+Señor Gabriel Valdés Subercaseaux, RUN: 601.411-9.
 b) Profesores de derecho internacional y personas de reconocida versación en materia de política internacional:
 Señor Edgardo Boeninger Kausel, RUT 1.779.646-1.
 Señor Andrés Bianchi Larre, RUT 3.367.092-3.
@@ -20,3 +21,4 @@ Señor Francisco Orrego Vicuña, RUT 4.853.674-3.
 Señor Marcos Robledo Hoecker, RUT 9.403.294-6.
 Señor Teodoro Ribera Neumann, RUT 7.837.945-6.
 Señor Hernán Somerville Senn, RUT 4.132.185-7.
+Señor Eduardo Aninat Ureta, RUN: 5.892.294-3 Señor Jorge Montero Figueroa, RUN: 6.406.787-7
