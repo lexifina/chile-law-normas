@@ -1,0 +1,2 @@
+1. Apruébase la modificación al Plan Regulador de la Comuna de El Tabo de acuerdo a Plano Seccional que modifica un sector del Estero de Chépica, y que concierne a los lotes Nºs 46 y 47, trazado de calles y áreas de restricción colindantes, superficie de área verde y cesión de calle al uso público.
+2. Autorízase la cesión al uso público de una parte del lote 47-C, de acuerdo a plano mencionado en punto 7 de los Vistos.
