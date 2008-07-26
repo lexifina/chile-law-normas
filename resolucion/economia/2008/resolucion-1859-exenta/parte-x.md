@@ -1,0 +1,1 @@
+Fíjase como fecha y hora de inicio del acto de entrega del informe de cómputos de los resultados del proceso extraordinario de elección de representantes del Consejo Nacional de Pesca del sector Laboral, Encarnadores Artesanales, el día viernes 1 de agosto de 2008, a las 10:00 horas, de conformidad con lo dispuesto en el artículo 23 del D.S. Nº 85 de 2003, citado en Vistos.
