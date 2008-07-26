@@ -1,2 +1,2 @@
-1.- Prohíbese, desde 5 de febrero de 2007 y hasta el 31 de julio de 2008, la circulación de todo tipo de vehículos motorizados por calle Agustinas, entre calle San Antonio y Miraflores, de la comuna de Santiago.
+1.- Prohíbese, desde 5 de febrero de 2007 y hasta el 31 de octubre de 2008, la circulación de todo tipo de vehículos motorizados por calle Agustinas, entre calle San Antonio y Miraflores, de la comuna de Santiago.
 2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
