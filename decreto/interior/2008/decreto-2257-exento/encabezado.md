@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS EN LOS TÉRMINOS QUE SEÑALA
+Santiago, 1 de julio de 2008.- Hoy se decretó lo que sigue:
+Núm. 2.257 exento.- Visto: Lo solicitado por oficio Nº 642, de 2 de junio de 2008, del señor Intendente Regional de la Región de Los Ríos; lo dispuesto en el decreto ley Nº 799, de 1974, y sus modificaciones, del Ministerio del Interior; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº 26, de abril de 2003, de Hacienda e Interior, y en la resolución Nº 520, de 1996, que fijó el texto refundido de la resolución Nº 55, de 1992, y sus modificaciones, ambas de la Contraloría General de la República, y
+Considerando: Que muchas de las labores que se efectúan a nivel regional necesariamente deben extenderse más allá de los horarios mormales de trabajo y frecuentemente a días y horas inhábiles, atendida la complejidad de éstas y las extensas zonas jurisdiccionales que deben cubrirse, y motivos de seguridad y libre desplazamiento en el ejercicio de aquellas labores,
+Decreto:
