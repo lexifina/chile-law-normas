@@ -1,0 +1,1 @@
+Acéptase, a contar del 1º de mayo de 2008, la renuncia voluntaria formulada por don Roberto Román Rivera Romero, RUN. 9.762.483-6, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Antofagasta.
