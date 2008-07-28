@@ -1,0 +1,1 @@
+Artículo segundo: Los vehículos indicados deberán ser conducidos por las personas habilitadas y responsables que señale el CONACE y que hayan cumplido con todos los requisitos que dispone el DL. 799. El lugar de aparcamiento de los citados vehículos será el que señale la respectiva Intendencia u Oficina Central en Santiago.
