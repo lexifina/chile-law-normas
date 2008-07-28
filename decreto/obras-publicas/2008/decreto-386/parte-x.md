@@ -1,0 +1,2 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 27 de mayo de 2008, a don Sergio Fernando Arévalo Macías, RUN 9.000.429-8, ingeniero civil, al cargo de Director Nacional de Obras Portuarias, Jefe Superior de Servicio, grado 2º de la Escala Única de Sueldos, con residencia en Santiago.
+2º.- Déjase constancia que el funcionario aludido no se encuentra sometido a investigación sumaria ni a sumario administrativo. Asimismo, se declara que no tiene cargos pendientes con este servicio.
