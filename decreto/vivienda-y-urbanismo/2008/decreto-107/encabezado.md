@@ -1,0 +1,11 @@
+NOMBRA TRANSITORIA Y PROVISIONALMENTE EN LA PLANTA NACIONAL DE CARGOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, SUS SECRETARÍAS MINISTERIALES Y LOS SERVICIOS REGIONALES DE VIVIENDA Y URBANIZACIÓN, A LA PERSONA QUE INDICA
+Santiago, 7 de mayo de 2008.- Hoy se decretó lo que sigue:
+Núm. 107.- Visto: Lo dispuesto en los artículos 4º, 7º y 87 letra e) del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; la ley Nº 19.179; el artículo quincuagésimo noveno de la ley Nº 19.882; el DFL Nº 41, de 2003, del Ministerio de Hacienda; el DS Nº 310 modificado por el DS Nº 762, ambos de Hacienda, de 2004; la resolución Nº 55, de 1992, de la Contraloría General de la República, en su texto refundido fijado por la resolución Nº 520, de 1996, de ese mismo Organismo Contralor; y
+Teniendo presente:
+a) Que por decreto (V. y U.) Nº 93 de 4 de mayo de 2007, se nombró transitoria y provisionalmente a don Marcelo Alejandro Mardones Molina, RUN 11.984.499-1, como Director Serviu grado 3 EUR, a contar del 4 de abril y hasta el 30 de junio de 2007.
+b) Que por decreto (V. y U.) Nº 137 de 17 de julio de 2007, se renovó el nombramiento transitoria y provisionalmente a don Marcelo Alejandro Mardones Molina, RUN 11.984.499-1, como Director Serviu grado 3 EUR, hasta el 31 de agosto de 2007.
+c) Que por decreto (V. y U.) Nº 172 de 28 de septiembre de 2007, se renovó el nombramiento transitoria y provisionalmente a don Marcelo Alejandro Mardones Molina, RUN 11.984.499-1, como Director Serviu grado 3 EUR, hasta el 31 de octubre de 2007.
+d) Que por decreto (V. y U.) Nº 242 de 15 de noviembre de 2007, se renovó el nombramiento transitoria y provisionalmente a don Marcelo Alejandro Mardones Molina, RUN 11.984.499-1, como Director Serviu grado 3 EUR, hasta el 31 de diciembre de 2007.
+e) Que por decreto (V. y U.) Nº 61 de 20 de febrero de 2008, se renovó el nombramiento transitoria y provisionalmente a don Marcelo Alejandro Mardones Molina, RUN 11.984.499-1, como Director Serviu grado 3 EUR, hasta el 31 de marzo de 2008.
+f) Que por razones de servicio, es necesario renovar el nombramiento del Sr. Marcelo Alejandro Mardones Molina en los términos establecidos en el artículo quincuagésimo noveno de la ley Nº 19.882,
+Decreto:
