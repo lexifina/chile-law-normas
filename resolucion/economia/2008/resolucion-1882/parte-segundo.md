@@ -1,0 +1,1 @@
+Artículo Segundo: Las plantas de proceso o de matanza deberán llevar un registro del proceso de desinfección de los residuos líquidos tratados, con medición de dosis y niveles residuales, conforme al método de desinfección aplicado y éste debe estar disponible para las inspecciones rutinarias de Sernapesca.
