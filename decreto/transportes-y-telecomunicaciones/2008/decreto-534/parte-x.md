@@ -1,0 +1,2 @@
+Certifícase, de conformidad con lo dispuesto en el
+artículo 23º, de la ley, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQK-057, para la comuna de Talca, VII Región, renovada al Centro Cultural y Comunicacional Eco, RUT 72.556.200-4, mediante decreto supremo Nº 250 de 26.03.2007, del Ministerio de Transportes y Telecomunicaciones, por no publicación en el Diario Oficial del citado decreto, dentro de los 30 días siguientes a la fecha de su notificación a la interesada.
