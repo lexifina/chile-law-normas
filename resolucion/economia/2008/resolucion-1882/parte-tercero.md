@@ -1,0 +1,1 @@
+Artículo Tercero: La aplicación de cloro como método de desinfección conforme a la presente resolución, regirá por el plazo de tres meses contado desde su publicación, al término del cual deberá ser objeto de reevaluación en cuanto a su eficacia y efectos. Lo anterior, sin perjuicio de la eventual revisión de los demás métodos de tratamiento que se autorizan.
