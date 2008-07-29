@@ -1,0 +1,1 @@
+Artículo Quinto: El incumplimiento de las medidas establecidas en la presente resolución, será sancionado con arreglo a lo dispuesto en los Títulos IX y X de la Ley General de Pesca y Acuicultura, en relación al artículo 77 del D.S. Nº319 de 2001 del Ministerio de Economía, Fomento y Reconstrucción.
