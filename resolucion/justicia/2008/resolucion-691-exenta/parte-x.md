@@ -17,4 +17,6 @@ la Ley N° 18.290.
 ix. Fecha de ingreso de la multa en el Registro
 de Multas del Tránsito no Pagadas.
 x. Fecha de emisión del certificado.
+xi. Número identificador (ID) de la multa.
+xii. Fecha de infracción.
 c.- Si no constaren multas en el Registro, se incluirá la leyenda "No Registra Anotaciones en el Registro de Multas de Tránsito No Pagadas".
