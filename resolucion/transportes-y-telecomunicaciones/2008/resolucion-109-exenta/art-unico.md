@@ -1,0 +1,1 @@
+Artículo único: Establécese en 30 días corridos, el plazo mínimo para comunicar, tanto a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Ríos, como a los usuarios, de parte de los servicios de transporte público de pasajeros, el cambio tarifario a que alude el artículo 41º bis del reglamento precitado en el visto.
