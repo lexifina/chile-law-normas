@@ -1,0 +1,3 @@
+1º Nómbrase, a contar de la fecha del presente decreto a don Adrián Ignacio Peña Jara, RUT 7.295.956-6, en el cargo Suplente de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, mientras se provee el cargo con un titular.
+2º La persona que por este documento se nombra, conservará su cargo en propiedad, de acuerdo a lo establecido en los artículos 80º, 81º letra d) y 82º de la ley Nº 18.834, que corresponde al cargo de Profesional, grado 6º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
+3º Por razones impostergables de buen servicio, el funcionario asumirá sus funciones sin esperar la total tramitación del presente decreto.
