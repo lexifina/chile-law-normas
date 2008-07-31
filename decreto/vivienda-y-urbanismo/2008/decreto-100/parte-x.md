@@ -1,0 +1,1 @@
+Acéptase a contar del 1º de abril de 2008, la renuncia voluntaria formulada por don Pedro Antonio Muñoz Muñoz, RUN 8.516.901-7, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Los Lagos.
