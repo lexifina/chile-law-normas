@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.918, de 24 de julio de 2008, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 207124038, presentada por INVERTEC PESQUERA MAR DE CHILOÉ S.A. para instalar y operar un centro de cultivo ubicado en Seno O'Ryan, al sureste de Punta Leopoldo-2, Tierra del Fuego, XII Región.
