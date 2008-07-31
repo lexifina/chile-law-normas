@@ -1,0 +1,1 @@
+Postérgase, por un plazo de tres meses, a contar de la fecha de publicación en el Diario Oficial del presente decreto, los permisos de subdivisión, loteo, urbanización y construcción en el cuadrante comprendido entre las calles Pdte. Ibáñez, Chorrillos, Yerbas Buenas y prolongación Cabildo de la ciudad de Linares.
