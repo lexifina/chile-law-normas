@@ -1,0 +1,2 @@
+CONSULTA DE CENTRALES HIDROELÉCTRICAS DE AYSÉN S.A. RELATIVA A LA ADQUISICIÓN O SOLICITUD DE NUEVOS DERECHOS DE APROVECHAMIENTO DE AGUAS EN LA CUENCA DEL RÍO AYSÉN
+En los autos Rol NC Nº280-08, caratulados "Consulta de Centrales Hidroeléctricas de Aysén S.A., relativa a la adquisición o solicitud de nuevos derechos de aprovechamiento de aguas en la cuenca del Río Aysén", el Tribunal de Defensa de la Libre Competencia, con fecha primero de julio de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
