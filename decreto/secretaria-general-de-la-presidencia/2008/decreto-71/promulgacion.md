@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.- Edmundo Pérez Yoma, Ministro del Interior.
