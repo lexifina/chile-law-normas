@@ -9,8 +9,7 @@ e) Formulación de los mecanismos que sean pertinentes para la coordinación de 
 3) La "Comisión Bicentenario" estará integrada por los siguientes miembros:
 a) El Ministro del Interior, quien la presidirá.
 b) El Ministro Presidente del Consejo Nacional de la Cultura y las Artes, quien será su vicepresidente.
-c) El Presidente del Senado.
-d) El Presidente de la Corte Suprema.
+c) El Presidente del Senado. d) El Presidente de la Corte Suprema.
 e) El Presidente de la Cámara de Diputados.
 f) El Contralor General de la República.
 g) El Jefe del Estado Mayor de la Defensa Nacional.
@@ -59,19 +58,22 @@ Sin perjuicio de lo anterior, la "Comisión Bicentenario" podrá invitar a otros
 31.- Eugenio Tironi Barros
 32.- Matías de la Fuente Condemarín
 6) El "Comité de Participación Internacional" tendrá por objeto realizar propuestas a la "Comisión Bicentenario" respecto de políticas, planes, programas, proyectos y actividades para el bicentenario de la República de Chile, e involucrar en su implementación y promoción a las colonias de chilenos residentes en el extranjero. Los miembros del Comité serán designados oportunamente.
-7) La Secretaría Ejecutiva tendrá por objeto prestar el apoyo técnico y administrativo que sea necesario para el funcionamiento de la "Comisión Bicentenario", el "Comité Asesor Bicentenario" y el "Comité de Participación Internacional" y dependerá de del Ministerio del Interior.
+7) La Secretaría Ejecutiva tendrá por objeto prestar el apoyo técnico y administrativo que sea necesario para el funcionamiento de la "Comisión Bicentenario", el "Comité Asesor Bicentenario" y el "Comité de Participación Internacional" y dependerá de la Presidencia de la República.
 La Secretaría Ejecutiva se denominará "Secretaría Ejecutiva Bicentenario" y estará a cargo de un Secretario Ejecutivo nombrado por el Presidente de la República.
 La Secretaría Ejecutiva Bicentenario deberá coordinar el funcionamiento de la Comisión Bicentenario y de sus Comités, y contará con las atribuciones necesarias para el cumplimiento de los acuerdos que aquellos adopten.
 Para el cumplimiento de sus cometidos, la Secretaría Ejecutiva Bicentenario desempeñará, en especial, las siguientes funciones:
 a) Prestar asesoría técnica a la Comisión Bicentenario, al Comité Asesor Bicentenario y al Comité de Participación Internacional y velar por el cumplimiento de sus acuerdos;
-b) Velar por la correcta ejecución de las actividades que la Comisión Bicentenario y sus Comités acuerden desarrollar;
+b) Velar por la correcta ejecución de las
+actividades que la Comisión Bicentenario y sus Comités acuerden desarrollar;
 c) Elaborar y proponer a la Comisión y a los Comités, estudios, planes, metodologías y procedimientos para el desarrollo de su cometido;
 d) Proponer la formulación de planes, políticas, medidas, proyectos y actividades para el Bicentenario de la República de Chile, para ser incorporados al programa que la Comisión propondrá al Presidente de la República;
 e) Servir de instancia canalizadora respecto de las colaboraciones y aportes que entidades públicas y privadas destinen al programa del Bicentenario de la República de Chile, mediante convenios de cooperación, de colaboración, de apoyo, o de asesoría;
-f) Asesorar a la Comisión en las materias relativas con el apoyo internacional para el Programa Bicentenario;
+f) Asesorar a la Comisión en las materias
+relativas con el apoyo internacional para el Programa Bicentenario;
 g) Formular y proponer a la Comisión y a los Comités, según corresponda, programas de difusión de las actividades relativas al Programa Bicentenario, e informar de los resultados obtenidos en su implementación;
-h) Actuar como coordinador de la Comisión Bicentenario y de los Comités, tanto en su funcionamiento interno, como frente a los Ministerios y demás organismos de la Administración del Estado, en todo lo relativo a la formulación del Programa Bicentenario. En esta virtud, los órganos de la Administración del Estado y sus funcionarios deberán proporcionarle, dentro del ámbito de sus respectivas competencias y atribuciones, la colaboración que sea pertinente para el desarrollo de sus funciones.
-La Secretaría Ejecutiva Bicentenario estará administrativamente radicada en el Ministerio del Interior, secretaría que le proporcionará los expertos, profesionales y demás funcionarios que sean necesarios para el cumplimiento de su función, ajustándose a la normativa estatutaria vigente y a las disponibilidades presupuestarias.
+h) Actuar como coordinador de la Comisión
+Bicentenario y de los Comités, tanto en su funcionamiento interno, como frente a los Ministerios y demás organismos de la Administración del Estado, en todo lo relativo a la formulación del Programa Bicentenario. En esta virtud, los órganos de la Administración del Estado y sus funcionarios deberán proporcionarle, dentro del ámbito de sus respectivas competencias y atribuciones, la colaboración que sea pertinente para el desarrollo de sus funciones.
+La Secretaría Ejecutiva Bicentenario estará administrativamente radicada en la Presidencia de la República, que le proporcionará los expertos, profesionales y demás funcionarios que sean necesarios para el cumplimiento de su función, ajustándose a la normativa estatutaria vigente y a las disponibilidades presupuestarias.
 La Secretaría Ejecutiva Bicentenario podrá realizar los estudios, proyectos, investigaciones y programas que sean conducentes o necesarios para el cumplimiento de sus funciones, así como conformar los equipos especiales de trabajo que dichas funciones exijan, dentro de las disponibilidades presupuestarias y conforme a la legislación vigente.
 El funcionamiento interno de la Secretaría Ejecutiva Bicentenario será establecido por el Secretario Ejecutivo.
 8) Los miembros de la Comisión y de los Comités individualizados precedentemente desempeñarán sus funciones ad honórem.
