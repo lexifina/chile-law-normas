@@ -1,0 +1,39 @@
+1° Ejecútanse los Acuerdos de Consejo N° 2.495 y N°2.499, ambos de 2008, que crearon el "Comité de Capital de Riesgo" de CORFO.
+2° Apruébase el siguiente texto del "Reglamento del Comité de Capital de Riesgo":
+REGLAMENTO DEL COMITÉ DE CAPITAL DE RIESGO
+1° Créase el Comité de Capital de Riesgo, en adelante también "el Comité", en el que se delegan las facultades señaladas en el numeral 4 siguiente. Dicho Comité tendrá por objeto tanto decidir, en conformidad al artículo 19 de la ley Nº 20.190 y a su reglamento y al decreto supremo de Hacienda Nº 1.435 de 2007, la inversión, suscripción, pago y enajenación de cuotas emitidas por los fondos de inversión, regidos por las disposiciones de la ley Nº 18.815 y su reglamento, como aprobar los préstamos a fondos que tengan políticas de inversión que prioricen el desarrollo de proyectos nuevos de alto valor agregado, sean regulados por la mencionada ley Nº 18.815 y su reglamento o por la Ley 18.657 y su reglamento; y en todos los casos, en relación con el o los programas de fomento de la industria de capital de riesgo que desarrolle la Corporación, en adelante también "los Programas".
+2° El Comité estará constituido por:
+a) El Vicepresidente Ejecutivo de CORFO o un miembro designado por éste.
+b) Dos miembros designados por el Consejo de CORFO, a propuesta del Ministro de Economía, Fomento y Reconstrucción.
+c) Un miembro designado por el Ministro de
+Economía, Fomento y Reconstrucción.
+d) Un miembro designado por el Ministro de
+Hacienda.
+En caso de ausencia o impedimento de las personas a que se refieren las letras precedentes, estas serán reemplazadas por las personas designadas al efecto en calidad de suplentes por las respectivas autoridades unipersonales o colegiadas, en el orden que éstas determinen en su resolución o acuerdo.
+La inasistencia no justificada a tres reuniones consecutivas o a cuatro en total dentro de un año calendario, importará la revocación de los nombramientos y su reemplazo por las personas que hayan sido designadas en calidad de suplentes, según el orden fijado en la resolución o acuerdo respectivo.
+Actuará como ministro de fe del Comité, el Secretario General de la Corporación.
+3° Para el desempeño de las funciones delegadas en el numeral 4, el Comité se reunirá las veces y en la forma que el mismo determine y sesionará con la mayoría absoluta de sus miembros, y los acuerdos se adoptarán por la mayoría de los miembros presentes.
+Las actividades que desarrolle el Comité para el cumplimiento de sus fines se financiarán con los recursos de la Corporación.
+4° Serán atribuciones del Comité de Capital de Riesgo, las siguientes:
+a) Aprobar préstamos o líneas de crédito a fondos de inversión regulados por las leyes números 18.815 y 18.657 que tengan políticas de inversión que prioricen el desarrollo de proyectos nuevos de alto valor agregado. El pago de los intereses estará vinculado al desempeño del proyecto.
+b) Decidir la inversión o adquisición, por medio de la celebración de contratos de promesa o de suscripción y pago de cuotas, y la enajenación de cuotas emitidas por dichos fondos de inversión, para lo cual deberán valorar los antecedentes habidos al instante de decidir la inversión en un Fondo en particular, debiendo especialmente, tomar en cuenta en dicho instante, no sólo la rentabilidad económica sino también la rentabilidad social de los Fondos en que participará CORFO, en conformidad a su rol de fomento productivo de la industria de capital de riesgo.
+c) Supervisar y monitorear tanto las inversiones y préstamos que realice CORFO como los Fondos y Administradoras que participen en los Programas.
+d) En general, ejecutar y celebrar todos los actos y contratos necesarios para la consecución de sus fines.
+e) Dictar la normativa reglamentaria de los programas de fomento de la industria de capital de riesgo que desarrolle la Corporación.
+5° Al Vicepresidente Ejecutivo de la Corporación o al miembro designado por él, tocará presidir el Comité.
+Serán atribuciones del Presidente o de quien lo reemplace, en su caso:
+a) Presidir las reuniones del Comité. A falta del Presidente presidirá las reuniones el representante designado por el Ministro de Economía, Fomento y Reconstrucción.
+b) Convocar a sesiones del Comité por iniciativa propia, cuando lo juzgue necesario, o cada vez que se lo soliciten dos de sus miembros titulares, a lo menos.
+c) Velar tanto por el cumplimiento de las normas aplicables al Comité como de los acuerdos que se adopten.
+d) Decidir, con su voto, los empates que se produzcan en las sesiones del Comité.
+e) Suscribir los contratos de mutuo, apertura de líneas de crédito, y contratos de promesa o de suscripción y pago y enajenación de cuotas.
+6° Al Gerente de Intermediación Financiera de CORFO corresponderá:
+a) Ejecutar mediante resolución, los acuerdos que adopte el Comité.
+b) Proponer al Comité, previa evaluación técnica, la aprobación o rechazo de las solicitudes de inversión o de crédito presentadas por los interesados en optar a los recursos o
+préstamos establecidos para los Programas.
+c) Difundir, cuando se estime conveniente, los resultados obtenidos en la ejecución de las inversiones o préstamos financiados por el Comité.
+7° Al Vicepresidente Ejecutivo de CORFO corresponderá:
+a) Modificar el presente Reglamento cuando lo estime procedente.
+b) Adoptar todas las medidas necesarias o que estime conveniente para asegurar la mejor implementación del presente Reglamento.
+8° Desde la fecha de publicación del presente Reglamento, quedarán sin efecto el Acuerdo de Consejo N° 1.854, de 1996, el literal c) del N° 2 del Acuerdo de Consejo N° 2.375, de 2005, y las funciones que el Comité Ejecutivo de Créditos poseía respecto de la aprobación de préstamos a fondos de inversión regulados por las Leyes Nºs 18.815 y 18.657.
+Todos los derechos y obligaciones contraídos por la Corporación relacionados con dichas materias serán ejercidos, a partir de dicha publicación, por el Comité de Capital de Riesgo.
