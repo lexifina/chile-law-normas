@@ -1,0 +1,8 @@
+ESTABLECE GUÍAS TÉCNICAS PARA LA REALIZACIÓN DE LOS ESTUDIOS DE BIOEQUIVALENCIA DE PRODUCTOS FARMACÉUTICOS MONODROGA DE LIBERACIÓN CONVENCIONAL Y FORMULARIOS PARA LA PRESENTACIÓN DE ANTECEDENTES REQUERIDOS PARA LA REALIZACIÓN DE DICHOS ESTUDIOS
+Núm. 4.886 exenta.- Santiago, 22 de julio de 2008.- Vistos:
+- La necesidad de hacer operativa la norma de equivalencia terapéutica establecida en la resolución exenta 727/05 del MINSAL que dice relación con los criterios para establecer equivalencia terapéutica en productos farmacéuticos en Chile.
+- La metodología para establecer equivalencia terapéutica, esto es, según estudios in vivo o in vitro, de acuerdo al tipo de principio activo, establecida en la resolución exenta 726/05 del MINSAL.
+- La necesidad de que en el país los medicamentos cumplan requisitos de calidad, eficacia y seguridad, y de equivalencia terapéutica cuando corresponda, para garantizar su intercambiabilidad.
+- Las recomendaciones de OMS/OPS, que establecen que el proceso de implementación de la exigencia regulatoria de los estudios de bioequivalencia para establecer la Equivalencia Terapéutica, debe ser gradual y acorde con la realidad nacional en los países en vías de desarrollo de la región.
+Teniendo presente: El imperativo de establecer un marco documental para la realización de los estudios de bioequivalencia en el país y para la aplicación de la exigencia de bioequivalencia, lo dispuesto en el decreto supremo 1.876, de 1995, del Ministerio de Salud, DFL Nº 1 de 2005 y el decreto supremo Nº56, de 24 de marzo de 2006, del Ministerio de Salud, dicto lo siguiente:
+Resolución:
