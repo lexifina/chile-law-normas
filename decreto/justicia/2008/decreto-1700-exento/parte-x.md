@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio Nuestra Señora de la Presentación", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de noviembre de 2005 y 20 de noviembre de 2007, ambas otorgadas en la Notaría Pública de Putaendo, de doña Cristina Evelyn Lolas Chabán.
