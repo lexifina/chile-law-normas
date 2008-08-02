@@ -4,7 +4,7 @@ Artículo 81. Sistema de Evacuación de Artefactos a Gas de Circuito Abierto, Ti
 a) Los conductos individuales de evacuación de gases producto de la combustión se deberán conectar directamente a los artefactos a gas, con su recorrido a la vista o a través del interior del conducto técnico, evacuando los gases de la combustión directamente al sombrerete.
 Los conductos individuales de evacuación de gases producto de la combustión deberán disponer de un punto de muestreo, a la vista, consistente en un orificio de 9 (mm) de diámetro, situado a una distancia de al menos dos (2) diámetros del collarín del artefacto a gas correspondiente, para introducir la sonda que mida la composición de los gases producto de la combustión y el tiro del conducto de evacuación de tales gases. Normalmente, dicho orificio deberá permanecer sellado, una vez terminadas las mediciones anteriores, con material resistente a la temperatura, no inflamable y que no se deteriore rápidamente en el tiempo, entre otros, silicona para alta temperatura.
 b) Los conductos individuales de evacuación de gases producto de la combustión en edificios no colectivos de tres (3) o menos pisos, no requerirán de conducto técnico, siempre que tales conductos estén a una distancia de al menos 15 (cm) de elementos combustibles, distancia que se podrá reducir a 2 (cm) siempre que se interponga un material no combustible.
-c) El sistema de evacuación de gases producto de la combustión constituido por conductos individuales se deberá sustentar en normas oficiales chilenas sobre la materia, de aplicación obligatoria y ante la falta de éstas, en normas extranjeras pertinentes y prácticas recomendadas de ingeniería, reconocidas internacionalmente, teniendo en cuenta su compatibilidad con los requisitos de diseño derivados de la arquitectura. Su diseño deberá contemplar la accesibilidad grado 1 para la realización de las actividades para su mantenimiento, reparación o renovación parcial o total del sistema, que, además, garantice un funcionamiento seguro en el largo plazo.
+c) El diseño de los conductos individuales deberá contemplar una accesibilidad grado 1 para la realización de las actividades propias de su mantenimiento y reparación.
 d) El conducto individual de evacuación de gases producto de la combustión deberá ser de material no quebradizo y no combustible, interiormente liso, sin rugosidades, rígido, resistente a la corrosión y capaz de soportar temperaturas de trabajo de hasta 300 (ºC) sin presentar señales de deterioro, que comprometan, significativamente, su integridad o funcionamiento seguro.
 e) Las uniones del collarín del artefacto a gas con el conducto individual de evacuación de gases producto de la combustión, así como, las juntas o uniones entre sus diferentes tramos y accesorios, deberán ser ejecutadas mediante un método que asegure la estanquidad de dicho conducto.
 Para efectos del cálculo del conducto individual o chimenea, se deberán aplicar, según el tipo de gas abastecido, GN, GN diluido, normalmente GC, y GLP, los nomogramas de las Figura 38. Dimensiones de chimenea para Artefactos de tiro natural a Gas Natural., Figura 39. Dimensiones de chimenea para Artefactos de tiro natural a Gas Natural Diluido. y Figura 40. Dimensiones de chimenea para Artefactos de tiro natural a Gas Licuado de Petróleo., en los cuales se presenta la altura del conducto o chimenea para artefactos de tiro natural que operan con tales gases combustibles. En estos casos, se ingresa con la potencia útil nominal máxima del artefacto a gas y se selecciona una curva del diámetro del conducto o chimenea, obteniéndose, en la intersección entre ambos, la altura de éste(a).
@@ -63,7 +63,7 @@ físico-químicas de los gases productos
 de la combustión, entre otros, conductos
 que sirvan a artefactos de condensación.
 81.1.3 Tubos y elementos de pared única.
-El conducto individual de evacuación de gases producto de la combustión deberá ser estanco, con una fuga máxima de hasta 1,0 (m3/h) por cada metro de longitud.
+El conducto individual de evacuación de gases producto de la combustión deberá ser estanco.
 81.1.4 Dimensiones y tolerancias de tubos y elementos de pared única.
 a) Las dimensiones de los tubos rectos, curvas y accesorios de conexión, deberán cumplir con las características establecidas en la Tabla XXXII.
 Dimensiones y tolerancias de los Tubos Rectos, Curvas y Accesorios de Conexión para Conductos de Evacuación de Pared Única, las cuales, no son aplicables a aquellos con esmalte vítreo.
@@ -136,9 +136,11 @@ Los conductos de evacuación de gases producto de la combustión se deberán dis
 81.4.1 Los artefactos de circuito abierto, de tiro
 natural, que evacuen sus gases producto de la
 combustión mediante conductos individuales que
-descarguen directamente en fachada, deberán tener
-una potencia útil nominal de hasta 24,4 (kW) (21
-Mcal/h), cuyo conducto deberá cumplir con, al
+descarguen directamente en fachada, instalados
+tanto al interior como al exterior del
+inmueble, deberán tener una potencia útil
+nominal de hasta 24,4 (kW) (21 Mcal/h),
+cuyo conducto deberá cumplir con, al
 menos, los siguientes requisitos:
 a) Ser metálico de acuerdo con lo prescrito en el literal b) del numeral 81.1.2 precedente, interiormente liso, sin rugosidad, rígido y capaz de soportar temperaturas de trabajo, de hasta 300 (ºC), sin presentar señales de deterioro, que comprometan, significativamente, su integridad o funcionamiento seguro.
 b) El diámetro interior mínimo deberá ser el especificado por el fabricante del artefacto a gas, diámetro que en función de la potencia útil nominal del artefacto, no deberá ser inferior al valor establecido en la Tabla XXXIII. Diámetro Interior Mínimo para Conductos de Evacuación con Descarga Directa en Fachadas.

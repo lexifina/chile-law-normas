@@ -5,9 +5,9 @@ Para el cálculo de la capacidad de los cilindros portátiles de GLP se deberán
 Una clasificación del nivel de consumo de GLP de los consumidores de una instalación, según la superficie construida de la vivienda se establece en la Tabla XVI. Clasificación de los Consumidores según la Superficie Construida de la Vivienda.
 .
 Tabla XVI. Clasificación de los Consumidores según la Superficie Construida de la Vivienda.
-63.2 El consumo promedio diario doméstico, expresado en (kW/día), según la clase y cantidad de los artefactos, nivel de consumo y temperatura de cálculo (ºC) del ambiente se entrega en la Tabla XVII. Consumo diario en kW/día según clase de artefactos. Nivel de consumo y temperatura de cálculo.
+63.2 El consumo promedio diario doméstico, expresado en (kW), según la clase y cantidad de los artefactos, nivel de consumo y temperatura de cálculo (ºC) del ambiente se entrega en la Tabla XVII. Consumo diario en kW/día según clase de artefactos. Nivel de consumo y temperatura de cálculo.
 .
-Tabla XVII. Consumo diario (kW/día) según clase de artefactos. Nivel de consumo y temperatura de cálculo.
+Tabla XVII. Consumo diario (kWh/día) según clase de artefactos. Nivel de consumo y temperatura de cálculo.
 63.3 Cálculo de la cantidad de cilindros de GLP para una instalación interior.
 La cantidad de cilindros de GLP para una instalación interior se determina considerando la razón de vaporización y el consumo de la instalación, según se detalla a continuación.
 63.3.1 Razón de vaporización.

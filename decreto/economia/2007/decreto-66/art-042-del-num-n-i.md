@@ -106,7 +106,7 @@ autoridad competente.
 Para mayor detalle referirse a las láminas II y III de "NCh15/0.Of2000", "NCh15/2.Of2001" o "NCh15/5.Of2000", según corresponda, o disposiciones que las reemplacen.
 d) Tubería. Detallar la información concerniente al diámetro de la tubería de gas, los cambios de dirección, los puntos de subida o bajada, de llegada de la tubería a cada uno de los pisos y los ambientes por donde pasa dicha tubería.
 42.4.3 Cuadro de Rotulación.
-Se deberá situar un recuadro en el ángulo inferior derecho del plano, el cual deberá estar seccionado de derecha a izquierda según se detalla a continuación. Dicho recuadro, en los planos entregados físicamente, deberá presentar dimensiones interiores de 80 x 320 (mm).
+Se deberá situar un recuadro en el ángulo inferior derecho del plano, el cual deberá estar seccionado de derecha a izquierda según se detalla a continuación. Dicho recuadro, en los planos entregados físicamente, deberá presentar dimensiones interiores de 80 x 265 (mm).
 a) Sección 1. Ubicación.
 Esta deberá contener un croquis de la ubicación de la instalación, indicando las calles circundantes a la propiedad, referencia a una avenida o calle principal, indicando el Norte en el croquis. Esta sección, en los planos entregados físicamente, deberá presentar dimensiones interiores de 80 x 80 (mm).
 b) Sección 2. Identificación de la Instalación Interior de Gas.
