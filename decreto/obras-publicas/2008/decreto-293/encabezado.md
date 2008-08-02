@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO SOBRE FINANCIAMIENTO DE PROYECTOS DE INVERSIÓN EN CONSERVACIÓN, REHABILITACIÓN Y MEJORAMIENTO DE HUELLAS Y CAMINOS VECINALES PRIVADOS DE USO PÚBLICO A QUE SE REFIERE EL PÁRRAFO 3 DE LA GLOSA Nº 5 DE LA PARTIDA 12, CAPÍTULO 02, PROGRAMA 04, DE LA LEY Nº 20.232 DE PRESUPUESTOS DEL SECTOR PÚBLICO PARA EL AÑO 2008
+Núm. 293.- Santiago, 25 de abril de 2008.- Vistos: La facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile, y lo dispuesto en la ley Nº20.232, de 2007,
+Decreto:
+Apruébase el siguiente Reglamento sobre financiamiento de proyectos de inversión en conservación, rehabilitación y mejoramiento de huellas y caminos vecinales privados de uso público a que se refiere el párrafo 3 de la glosa Nº 5 de la Partida 12, Capítulo 02, Programa 04 de la ley Nº 20.232 de presupuestos del sector público para el año 2008.
