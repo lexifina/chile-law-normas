@@ -1,8 +1,8 @@
 Artículo 78. Instalación de Calderas a Gas de Potencia Nominal superior a 70 (kW) para uso en calefacción y/o agua caliente sanitaria.
 En este artículo se establecen los requisitos específicos para las instalaciones de calderas a gas de potencia nominal superior a 70 (kW), diseñadas para producir agua caliente a temperaturas de hasta 110 (ºC) (383 K) o de vapor cuya presión no exceda de 50 (kPa), destinadas a calefacción y/o agua caliente sanitaria, así como las modificaciones o ampliaciones de instalaciones que, cuyo resultado supere el valor de la potencia nominal citada, como asimismo los requisitos que deberán tener los recintos para que éstas sean instaladas.
 78.1 Recinto.
-78.1.1 Cuando el gas utilizado sea más denso que el aire, entre otros, el GLP, el recinto, no deberá estar en un nivel inferior al del terreno circundante ni tener comunicación, a menos de dos (2) metros, con niveles inferiores, entre otros, cámaras, alcantarillado, colectores de aguas lluvias, desagües, sumideros, pozos, subterráneos, piletas, conductos de ventilación a ras de piso o suelo.
-78.1.2 El recinto deberá ser cerrado con acceso sólo al personal autorizado y construido de acuerdo a los requisitos establecidos en el numeral 5.9.4 de la "Ordenanza General de Urbanismo y Construcciones" o disposición que la reemplace. En caso que tal recinto se encuentre junto a escaleras o ascensores, deberá estar separado de éstos por un muro del material establecido en el numeral 5.9.4 de la OGUC, citado precedentemente.
+78.1.1 Cuando el gas utilizado sea más denso que el aire, entre otros, el GLP, el recinto, no deberá estar en un nivel inferior al del terreno circundante ni tener comunicación, a menos de dos (2) metros, con niveles inferiores, entre otros, cámaras, alcantarillado, colectores de aguas lluvias, desagües, sumideros, pozos, subterráneos, piletas, conductos de ventilación a ras de piso o suelo. Los artefactos que operen con gases menos densos que el aire, entre otros GN, se deberán instalar en recintos situados desde un nivel mínimo correspondiente a un primer subterráneo o piso zócalo.
+78.1.2 El recinto deberá ser cerrado con acceso sólo al personal autorizado. En caso que tal recinto se encuentre junto a escaleras o ascensores, deberá estar separado de éstos por un muro del material establecido en el numeral 5.9.4 de la Ordenanza General de Urbanismo y Construcciones.
 78.1.3 En el caso que se sitúe en zonas de tránsito de personas, se deberá mantener una franja libre alrededor del artefacto, de al menos un (1) metro, que garantice el acceso para el mantenimiento del mismo.
 78.1.4 El recinto no deberá tener fuentes de ignición, entre otros, estufas, artefactos que puedan producir chispas, grupos electrógenos cuyo motor tenga tubo de escape con salida de chispas hacia el interior del recinto o cuyas conexiones eléctricas estén sueltas o en mal estado.
 78.1.5 Al interior del recinto, en un lugar destacado y en forma visible, a simple vista, se deberán disponer advertencias de seguridad, ya sea a través de letreros, autoadhesivos, placas o pintados, inscripción u otro sistema similar, que cumpla con los requisitos generales establecidos en el numeral 60.3 precedente y la siguiente leyenda:
@@ -17,7 +17,8 @@ b) Al interior, distanciados a no más de 15 (m), incluido el extintor exterior.
 c) Se prohíbe el uso de extintores automáticos sobre los quemadores.
 78.2.2 Resistencia mecánica de los cerramientos.
 a) Potencia instalada total de las calderas inferior a 600 (kW).
-Los cerramientos -paredes y techos exteriores- de la sala deberán contar con un elemento o disposición constructiva de baja resistencia mecánica, de una superficie de a lo menos 1 (m2), en comunicación directa a una zona exterior o patio descubierto con dimensiones de a lo menos de 2 x 2 metros.
+Los cerramientos -paredes y techos exteriores- de la sala deberán contar con un elemento o disposición constructiva de baja
+resistencia mecánica, de una superficie de a lo menos 1 (m2), en comunicación directa a una zona exterior o patio descubierto con dimensiones de a lo menos de 2 x 2 metros.
 b) Potencia instalada total de las calderas de al menos 600 (kW).
 El elemento o disposición constructiva antes citado deberá tener una superficie, expresada en (m2), de a lo menos la centésima parte del volumen del recinto expresado en (m3), con un mínimo de un (m2).
 La superficie del elemento o disposición constructiva de baja resistencia mecánica, no se deberá practicar a patios que contengan escaleras o ascensores, excluyendo aquellos que tengan exclusivamente el contrapeso del ascensor; sino que deberá ser, siempre, parte de la pared de la sala en contacto directo con el exterior, pudiendo ser parte de dicha superficie, la sección de ventilación y/o la puerta directa al exterior. Si tal elemento o disposición se divide en varias secciones, se deberá aumentar la superficie de baja resistencia mecánica exigida en un 10 (%), con un mínimo de 250 (cm2) por cada sección.
@@ -30,8 +31,6 @@ b) La puerta de acceso o cualquier otra abertura de la Sala de Calderas hacia pa
 c) Las dimensiones mínimas de la puerta de acceso a la sala deberán ser 0,8 (m) de ancho y 2 (m) de alto, según se muestra en las Figuras 24.
 Sala de Calderas - Quemador Acoplado, 25. Sala de Calderas - Separadas y 26. Sala de Calderas en Batería; salvo para el caso de modificaciones de instalaciones en uso, en las que se deberán adaptar a la factibilidad constructiva, siendo reducidas hasta 0,6 (m) de ancho y 1,8 (m) de alto.
 d) Las puertas de acceso a la(s) sala(s) de caldera(s) deberá(n) ser de fácil apertura desde el interior, abrirse hacia el exterior y estar provistas de cerradura exterior con llave, además de cumplir con lo establecido en el numeral 5.9.4 de la "Ordenanza General de Urbanismo y Construcciones" o disposición que la reemplace. Se deberá asegurar su fácil apertura y el desplazamiento expedito al interior de la Sala de Calderas, eliminando la existencia de eventuales obstáculos, entre otros, herramientas, vestimenta o muebles, los que deberán estar en un lugar establecido para ello.
-"CALDERAS A GAS"
-"PROHIBIDA LA ENTRADA A TODA PERSONA AJENA AL SERVICIO"
 .
 (1) Podrá reducirse en modelos cuyo mantenimiento lo permita.
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
@@ -51,6 +50,7 @@ entre otros, tipo parrilla.
 ilustrativo.
 Figura 26. Sala de Calderas en Batería.
 e) Al exterior de la puerta, en un lugar destacado y en forma visible, a simple vista, se deberán disponer advertencias de seguridad, ya sea a través de letreros, autoadhesivos, placas o pintados, inscripción u otro sistema similar, que cumpla con los requisitos generales establecidos en el numeral 60.3 precedente y las siguientes leyendas:
+"CALDERAS A GAS" "PROHIBIDA LA ENTRADA A TODA PERSONA AJENA AL SERVICIO"
 78.2.4 Dimensiones.
 Las dimensiones de la Sala de Calderas deberán permitir el fácil acceso a las partes o componentes internos de la(s) caldera(s) y el desarrollo normal de las actividades asociadas a su operación y control, como asimismo del mantenimiento del sistema.
 En todos los casos y para cualquier tipo de caldera, se deberá disponer, entre la parte más saliente de las caras de ésta y la pared opuesta u otro elemento, de una distancia de al menos un (1) metro y cuando la caldera lleve acoplado un quemador exterior a la misma, que le sobresalga, dicha distancia deberá ser de al menos 0,5 (m) al quemador, según se muestra en la distancia "B" de las Figuras 24, 25 y 26, precedentes, según corresponda.
@@ -59,7 +59,6 @@ En todo caso se deberá cumplir con las instrucciones del fabricante y considera
 En el caso que las calderas a instalar sean del tipo mural y/o modular formado por baterías de éstas o cuando las paredes laterales de las calderas a instalar no precisen acceso, se podrá reducir la distancia entre ellas, teniendo en cuenta el espacio necesario para la ejecución de las operaciones de desmontaje de la envolvente y del mantenimiento de las mismas.
 78.2.5 Condiciones interiores.
 Los niveles acústicos y de iluminación, normal y de emergencia, en caso de falla del suministro eléctrico, deberán cumplir con, al menos, los requisitos que a continuación se indican:
-siguientes características:
 a) El nivel acústico en los recintos deberá cumplir con la reglamentación nacional, entre otras, D.S. N° 146/1997 del Ministerio Secretaría General de la Presidencia de la República, "Establece Norma de Emisión de Ruidos Molestos Generados por Fuentes Fijas" y "Reglamento sobre condiciones en el lugar de trabajo", o disposiciones que las reemplacen.
 b) El nivel lumínico deberá ser uniforme y cumplir con lo establecido en el "Reglamento sobre condiciones en el lugar de trabajo". Los sistemas de iluminación deberán contar con canalización eléctrica, portalámparas antideflagrantes o similares, interruptor de luces, junto a la puerta de acceso, al interior del recinto, acorde a la clasificación de zonas establecida en "NCh1437/2.Of1979" o disposición que la reemplace.
 78.3 Red Interior de Gas.
@@ -82,8 +81,7 @@ voltajes mayores que 400 (V), en al menos
 50 (cm).
 b) Exterior.
 Las tuberías de acero o cobre al exterior, se deberán separar, de conductores eléctricos aéreos, la distancia que se establece a continuación:
-b.1 Al menos 15 (cm), de conductores con
-aislación con un voltaje superior a 25
+b.1 Al menos 15 (cm), de conductores con aislación con un voltaje superior a 25
 (V), distancia que podrá ser reducida
 hasta un (1) cm, siempre que se interponga
 material aislante eléctrico o sistema
@@ -118,10 +116,13 @@ a.2 Todas las uniones deberán ser soldadas,
 prohibiéndose el uso de uniones mediante
 bridas, roscadas o de presión, entre
 otras.
-a.3 La ejecución de los trabajos de soldadura
-deberá ser realizado por soldadores
-calificados por organismos competentes
-para tal efecto.
+a.3 Los trabajos de soldadura deberán ser
+realizados de acuerdo a los procedimientos
+correspondientes y mediante métodos que
+cumplan las normas oficiales chilenas, y
+ante la falta de éstas, conforme a normas
+extranjeras reconocidas o aceptadas
+internacionalmente.
 a.4 Las redes enterradas deberán contar con
 protección contra daños por acción
 mecánica según se dispone en el numeral
@@ -187,8 +188,9 @@ tuberías sostenidas por éstos.
 v. Las tuberías de acero ASTM A-53 clase
 40 y cobre tipo "L", deberán tener
 entre sus soportes una distancia que
-sea superior a la establecida en la
-Tabla XXIX. Soporte de las Tuberías.
+no sea superior a la establecida en
+la Tabla XXIX. Soporte de las
+Tuberías.
 vi. El tipo de perfil y abrazadera, según
 diámetro de tubería, se muestra en la
 Figura 27. Soporte de Tubería y está
@@ -231,19 +233,16 @@ d) Soldaduras.
 d.1 Las uniones soldadas entre tuberías,
 tramos de éstas y sus uniones con otros
 componentes de la red, sean metálicas o
-de plástico, deberán ser ejecutadas por
-soldadores calificados por organismos
-competentes, en el procedimiento
-correspondiente y mediante métodos que
-cumplan las normas oficiales chilenas,
-de aplicación obligatoria y ante la falta
-de éstas, a normas extranjeras reconocidas
-o aceptadas internacionalmente, entre
-otras, para tuberías de acero, Código ASME
-BPVC-IX - 2001 BPVC Sección IX - Welding
-and Brazing Qualifications y API - 1104.
-API Standard 1104, "Welding of Pipelines
-and Related Facilities".
+de plástico, deberán ser ejecutadas de
+acuerdo al procedimiento correspondiente
+y mediante métodos que cumplan las normas
+oficiales chilenas, o normas extranjeras
+reconocidas o aceptadas internacionalmente,
+entre otras, para tuberías de acero,
+Código ASME BPVC-IX - 2001 BPVC Sección
+IX - Welding and Brazing Qualifications
+y API - 1104. API Standard 1104, "Welding
+of Pipelines and Related Facilities".
 d.2 Las soldaduras de las tuberías de acero
 deberán ser ejecutadas de acuerdo al
 procedimiento de Arco Manual (SMAW -
@@ -264,15 +263,13 @@ de la raíz deberá ser de al menos 1,59
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 28. Tubería Exterior - Uniones Soldadas.
 d.5 Tipo de Inspección a soldaduras.
-Cuando las uniones son de tipo soldada,
-dependiendo del diámetro de las tuberías se
-deberán ensayar y evaluar según lo establecido
-en la Tabla XXXI. Ensayo y evaluación de
-uniones soldadas.
+Cuando las uniones son de tipo soldada, dependiendo del diámetro de las tuberías se deberán ensayar y evaluar según lo establecido en la Tabla XXXI. Ensayo y evaluación de uniones soldadas.
 .
 Tabla XXXI. Ensayo y evaluación de uniones soldadas.
 e) Protección contra la corrosión.
-Las tuberías expuestas a la intemperie deberán ser protegidas contra la corrosión, aplicando el procedimiento establecido en las normas oficiales chilenas sobre la materia, de aplicación obligatoria, que corresponda, tales como, NCh2588/2.Of2001 - Tuberías y piezas especiales de acero para agua potable - Revestimientos en base a resinas epóxicas - Parte 2: Preparación de superficies y aplicación, para preparación de superficies y aplicación de pinturas epóxicas en el exterior de tuberías de acero, o algún método de protección pasiva mediante el uso de revestimientos adecuados, debidamente justificado de acuerdo al artículo 7° del presente reglamento, o en su defecto aplicar lo siguiente:
+Las tuberías expuestas a la intemperie deberán ser protegidas contra la corrosión, aplicando el procedimiento establecido en las normas oficiales chilenas sobre la materia, tales como, NCh2588/2.Of2001 - Tuberías y piezas especiales de acero para agua potable -
+Revestimientos en base a resinas epóxicas -
+Parte 2: Preparación de superficies y aplicación, para preparación de superficies y aplicación de pinturas epóxicas en el exterior de tuberías de acero, o algún método de protección pasiva mediante el uso de revestimientos adecuados, debidamente justificado de acuerdo al artículo 7° del presente reglamento, o en su defecto aplicar lo siguiente:
 e.1 Tubería Exterior.
 Las tuberías de fábrica, de acero negro,
 tendidas a la vista, se deberán someter
@@ -378,18 +375,18 @@ La máxima presión de operación a que deberá ser sometida una tubería deber�
 78.3.5 Hermeticidad de la red interior de gas.
 Una vez finalizada la ejecución de la Red Interior de Gas, se deberá someter a exámenes y controles, entre otros, la Prueba de Hermeticidad, para verificar el estado de sus tuberías y conexiones.
 La Prueba de Hermeticidad tiene el propósito de verificar la estanqueidad o hermeticidad de las tuberías y elementos que componen la red bajo inspección, es decir, que a lo largo de ésta, no se presenten fugas de gas.
-La Prueba de Hermeticidad ya citada deberá ser supervisada por un Instalador de Gas de la clase correspondiente o efectuada por una Entidad de Certificación de Instalaciones de Gas, autorizada por la Superintendencia, de acuerdo al procedimiento que a continuación se establece.
-a) La prueba de hermeticidad, se deberá realizar con el tipo de gas a abastecer, aire o gas inerte, entre otros, nitrógeno (N2), prueba que se podrá efectuar por tramos o de forma completa a toda la instalación de gas, bajo inspección.
+La prueba de hermeticidad que efectúe una entidad de certificación autorizada por la Superintendencia, deberá realizarse de acuerdo al procedimiento que a continuación se establece:
+a) La prueba de hermeticidad, se deberá realizar con aire o gas inerte, entre otros, nitrógeno (N2), prueba que se podrá efectuar por tramos o de forma completa a toda la instalación de gas, bajo inspección.
 b) Previo al inicio de esta prueba, se deberá comprobar que estén cerradas las válvulas o llaves que delimitan la red o el tramo de ésta bajo inspección y que estén abiertas las llaves o válvulas intermedias.
-c) La presión mínima de la prueba de hermeticidad es de 1,5 veces la presión de servicio de la red o tramo de ésta, bajo inspección, medida con un manómetro de Bourdon, graduado en un rango de 0 - 1.000 (kPa) y calibrado en divisiones de hasta un (1) (kPa) u otro instrumento de características similares o superior, con calibración vigente para el rango de medición. Aumentar la presión de servicio mediante incrementos de hasta el 10 (%) de ésta e interrumpir el abastecimiento de gas, otorgando el tiempo necesario para la estabilización de ésta, hasta alcanzar la presión de inspección.
+c) La presión mínima de la prueba de hermeticidad es de 3 veces la presión de servicio de la red o tramo de ésta, bajo inspección, medida con un manómetro de características apropiadas para la presión a registrar, con calibración vigente para el rango de medición. La presión se deberá aumentar mediante incrementos de hasta un 10 (%), otorgando el tiempo necesario para la estabilización de ésta, hasta alcanzar la presión de prueba.
 d) Esperar por lo menos quince (15) minutos, para permitir la estabilización de la red, ya sea por cambios de temperatura y/o presión ambiente, o bolsas de aire en la tubería. Si se observa un aumento de presión en el manómetro, significa que la temperatura del circuito está aumentando y se deberá esperar un tiempo adicional hasta su estabilización. Una vez confirmada dicha estabilización, se deberá efectuar la lectura inicial de la presión y comenzar el conteo de tiempo de la prueba de hermeticidad.
 e) La duración de la prueba depende del volumen de la red o del tramo de ésta a inspeccionar, tiempo que deberá ser calculado mediante la aplicación de la siguiente fórmula (f.11):
 Tiempo de prueba (minuto) = Volumen de la tubería (m3) * 214 (f.11)
 En todo caso, éste deberá ser de al menos quince (15) minutos, con un máximo de una (1) hora.
 f) Posteriormente, probar todas las válvulas intermedias, dispuestas dentro de la red o tramo bajo inspección, las cuales deberán estar en posición abierta, colocando en el extremo una tapa tornillo para instalaciones roscadas o flanche ciego para instalaciones soldadas.
-g) Comprobar que las juntas o uniones de la red o tramo de ésta bajo inspección, no presenten eventuales fugas, para lo cual se deberá recorrer con un detector de gas con alarma auditiva que actúe a una concentración del 20 (%) del límite inferior de explosividad del gas que se trate o mediante la aplicación de agua jabonosa u otro método similar. Dicho recorrido se deberá efectuar teniendo en consideración la densidad del gas abastecido, si es mayor o menor que la del aire y a una velocidad de desplazamiento que permita al detector de gas efectuar lecturas estables y fidedignas.
+g) Comprobar que las juntas o uniones de la red o tramo de ésta bajo inspección, no presenten fugas, lo cual se deberá efectuar mediante la aplicación de agua jabonosa u otro método similar.
 h) Observar y registrar la lectura de la presión en el manómetro durante la realización de la prueba, con el propósito de registrar cualquier movimiento perceptible de dicha lectura, desde el momento en que se efectuó la lectura inicial de la presión, según el literal d) precedente hasta transcurrido el tiempo calculado según el literal e) precedente.
-i) La prueba de hermeticidad se deberá considerar aprobada, sólo si la lectura de la presión, durante el desarrollo de ésta, presenta una disminución igual o inferior a 1 (kPa).
+i) La prueba de hermeticidad se deberá considerar aprobada, sólo si no se produce variación entre la lectura de la presión inicial y la final.
 j) Se deberá elaborar un documento de respaldo de la ejecución de la(s) prueba(s) de hermeticidad dispuesta(s) que registre, a lo menos, las condiciones operacionales empleadas (presión, flujo, temperatura), tiempo empleado y el personal responsable de su ejecución.
 k) Para instalaciones de gas que cuenten con un regulador de segunda etapa, la Instalación Interior de Gas comienza a la salida de dicho regulador.
 l) De ser detectadas fugas de gas o de ser rechazada la red o tramo de ésta, bajo inspección, deberán localizarse las eventuales fugas y disponer de su reparación a cargo de un Instalador de Gas de la clase correspondiente, para posteriormente repetir la prueba.
@@ -399,9 +396,7 @@ a) Inspección visual.
 Ésta se deberá efectuar, a simple vista y sin el concurso de equipamiento o instrumental de apoyo, de forma exhaustiva, particularmente a las uniones soldadas, de las redes de gas existentes, entre otras, aquellas constituidas por tuberías de acero con presiones de operación desde 50 (kPa) (0,5 bar) o convertidas de un tipo de gas a otro, para detectar, entre otras, las siguientes averías:
 a.1 Abolladuras.
 a.2 Soldaduras defectuosas, entre otras
-causas, falta de penetración, hendiduras
-o grietas.
-a.3 Corrosión generalizada.
+causas, falta de penetración, hendiduras o grietas. a.3 Corrosión generalizada.
 a.4 Corrosión puntual o hendiduras con una
 profundidad superior a un tercio del
 espesor de la tubería.
@@ -428,7 +423,7 @@ Las salas con planta de forma geométrica irregular o techos con diferentes nive
 78.5.1 Entrada(s) de aire.
 El suministro de aire necesario para la combustión de la(s) caldera(s), equipos instalados y la ventilación del recinto en que éstos se encuentran emplazados, se deberá obtener mediante tomas de aire, lo cual se podrá asistir con un elemento mecánico capaz de suministrar el flujo de aire requerido. El aire deberá llegar a la(s) sala(s) de caldera(s) a través de una abertura de ventilación o de un conducto u otras aberturas.
 Las aberturas de ventilación o conductos deberán ser de dimensiones tales que permitan el ingreso del flujo de aire requerido y estar dispuestas de forma que no puedan ser obstruidos o inundados, además de protegidos para evitar la entrada de cuerpos extraños. En tal caso, la superficie libre de las rejillas de protección deberá ser de al menos el tamaño requerido para las aberturas de ventilación.
-Las aberturas de ventilación inferiores que desembocan en otros recintos, deberán estar dispuestas de manera que su borde superior quede a lo menos 0,5 (m) del nivel del suelo, piso o losa de edificación de la Sala de Calderas, aberturas que deberán distar, a lo menos 0,5 (m) de cualquier otra abertura distinta de la entrada de aire practicada en la sala. Para facilitar la ventilación se podrán disponer aberturas en lados opuestos de la sala.
+Las aberturas de ventilación inferiores que desembocan en otros recintos, deberán estar dispuestas de manera que su borde superior quede a lo más 0,5 (m) del nivel del suelo, piso o losa de edificación de la Sala de Calderas, aberturas que deberán distar, a lo menos 0,5 (m) de cualquier otra abertura distinta de la entrada de aire practicada en la sala. Para facilitar la ventilación se podrán disponer aberturas en lados opuestos de la sala.
 78.5.2 Aberturas en paredes exteriores.
 La superficie libre total de las aberturas de ventilación deberá ser la equivalente a 5 (cm2) por cada (kW) de potencia instalada total en el recinto.
 En caso que el aire para la combustión sea suministrado, a los quemadores, directamente del exterior por medio de conductos, igual se deberán efectuar aberturas en las paredes exteriores para la ventilación de la(s) sala(s) de caldera(s) y su superficie libre total, "S", deberá ser mayor que la determinada por la fórmula (f.12).
@@ -485,7 +480,7 @@ actúe en caso de falla del medio de
 introducción de aire, ya sea, por medio de un
 control automático u otro sistema similar.
 78.5.6 Ventilación superior de la Sala de Calderas.
-Las aberturas de ventilación superiores deberán estar dispuestas en la parte superior de las paredes, de manera que su borde superior quede a lo menos a 0,3 (m) del cielorraso o techo de la Sala de Calderas, aberturas que deberán comunicar con el exterior, ya sea directamente o a través de conductos.
+Las aberturas de ventilación superiores deberán estar dispuestas en la parte superior de las paredes, de manera que su borde inferior quede a lo menos a 0,3 (m) del cielorraso o techo de la Sala de Calderas, aberturas que deberán comunicar con el exterior, ya sea directamente o a través de conductos.
 a) Ventilación directa al exterior.
 Estas aberturas se deberán practicar en dos locaciones distintas, ya sea en extremos de las paredes o paredes opuestas, cuya superficie libre total, "S", deberá ser mayor que la determinada por la fórmula (f.14).
 S = 10 x A (f.14)
@@ -505,17 +500,6 @@ donde: Q : Caudal de aire, expresado en
 A : Superficie de planta de la Sala
 de Calderas, expresada en (m2).
 78.6 Instalación Eléctrica.
-78.6.1 Las conexiones eléctricas de los equipos a gas y
-la instalación eléctrica del edificio, deberán
-cumplir con "NCh Elec. 4/2003" o disposición que
-la reemplace.
-78.6.2 Las conexiones hacia el artefacto quemador,
-deberán ser realizadas con cable flexible o
-conductores en tubería flexible.
-78.6.3 La instalación eléctrica deberá ser canalizada
-en tubería plástica rígida o tubería de acero
-con accesorios de fijación de tubos y las cajas
-de derivación se deberán mantener con tapa. El
-tablero eléctrico del recinto deberá contar con
-tapa y las lámparas e interruptores del recinto
-se deberán mantener en buen estado.
+78.6.1 Las conexiones eléctricas de los equipos a gas y la instalación eléctrica del edificio, deberán cumplir con "NCh Elec. 4/2003" o disposición que la reemplace.
+78.6.2 Las conexiones hacia el artefacto quemador, deberán ser realizadas con cable flexible o conductores en tubería flexible.
+78.6.3 La instalación eléctrica deberá ser canalizada en tubería plástica rígida o tubería de acero con accesorios de fijación de tubos y las cajas de derivación se deberán mantener con tapa. El tablero eléctrico del recinto deberá contar con tapa y las lámparas e interruptores del recinto se deberán mantener en buen estado.
