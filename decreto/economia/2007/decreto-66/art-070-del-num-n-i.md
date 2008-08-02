@@ -19,7 +19,7 @@ artefactos Tipo A de uso doméstico para cocinar.
 recintos de baño, duchas y aseo, cuyo único acceso
 sea a través de una puerta que comunique con éstos,
 no deberán contar con artefactos a gas de circuito
-abierto.
+abierto de tiro natural.
 70.1.6 Dos recintos se deberán considerar como uno,
 sólo si se comunican entre sí mediante una o varias
 aberturas permanentes, cuya superficie libre total
