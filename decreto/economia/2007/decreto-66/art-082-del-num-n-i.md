@@ -1,5 +1,5 @@
 Artículo 82. Sistema de Evacuación de Artefactos a Gas de Tiro Forzado o Circuito Estanco en fachada o Patio de Ventilación.
-La evacuación de gases producto de la combustión de artefactos a gas, de circuito abierto de tiro forzado o sistema de extracción forzada, así como los de cámara estanca, se deberá efectuar, mediante un conducto vertical a cubierta o en fachada, específicamente diseñado para ello. En el caso de tales artefactos, en uso, se permite el acople de un dispositivo de ayuda a la evacuación de gases producto de la combustión.
+La evacuación de gases producto de la combustión de artefactos a gas, de circuito abierto de tiro forzado o sistema de extracción forzada, así como los de cámara estanca, se deberá efectuar, mediante un conducto vertical a cubierta o en fachada, específicamente diseñado para ello.
 Cuando la evacuación de gases producto de la combustión de tales artefactos, se realice mediante conductos de evacuación directa en fachada, éstos se deberán instalar de acuerdo a las instrucciones del fabricante, particularmente, en lo que respecta a su diámetro, configuración y longitud máxima.
 .
 Tabla XXXIV. Valoración de Singularidades del Conducto de Evacuación Directa de Gases de Artefactos a Gas de Circuito Abierto y Tiro Natural.

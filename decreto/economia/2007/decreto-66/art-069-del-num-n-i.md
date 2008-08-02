@@ -8,7 +8,7 @@ Los artefactos a gas deberán ser instalados o conectados a una Instalación Int
 Esta sólo deberá ser efectuada por un Instalador de Gas, de la clase correspondiente.
 69.4 Artefactos a gas fijos.
 Aquellos señalados en el literal a) del numeral 10.11.3 precedente, deberán estar adecuadamente asegurados, afianzados o fijados, de modo que ni éstos, ni sus conexiones a las tuberías, sean sometidas a tensiones, fuerzas o esfuerzos indeseables.
-69.5 Restricciones de uso de los Artefactos a Gas.
+69.5 Restricciones de uso de los Artefactos a Gas en recintos interiores.
 69.5.1 Sólo se deberán instalar los siguientes artefactos tipo A:
 a) Para cocción y preparación de alimentos y bebidas, entre otros, cocinas, hornos.
 b) Calefactores, siempre que tales artefactos dispongan de sensor de atmósfera.
