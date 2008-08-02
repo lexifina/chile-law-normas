@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Justicia y Bienestar Cordillera", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de noviembre de 2007 y 25 de enero de 2008, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur, la primera, y don Ulises Aburto Spitzer, suplente del titular don Raúl Iván Perry Pefaur, la segunda.
