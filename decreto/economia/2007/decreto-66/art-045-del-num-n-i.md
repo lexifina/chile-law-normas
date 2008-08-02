@@ -49,12 +49,10 @@ Estos compuestos para juntas o selladores, deberán ser resistentes a la acción
 45.2.6 Uniones para Tuberías Metálicas.
 El tipo de unión utilizado para las tuberías metálicas deberá ser el adecuado para las condiciones de presión y temperatura de operación, en cuya selección se deberá tener en cuenta la hermeticidad de la junta y la resistencia mecánica, bajo las condiciones de servicio.
 La unión deberá resistir la fuerza máxima extrema producto de la presión interna y de todas las fuerzas adicionales ocasionadas por la expansión o contracción producida por cambios de temperatura, vibración, fatiga o al peso de los tubos y sus contenidos.
-a) Tubos rígidos.
-Las uniones de este tipo de tubos deberán ser del tipo roscadas, bridadas o soldadas. Las uniones soldadas de los tubos de cobre deberán ser realizadas con aleaciones para soldadura fuerte, cuya composición no deberá contener más de 0,05 (%) de fósforo.
-La soldadura deberá ser realizada con equipos apropiados, entre otros, oxipropano, oxiacetileno u otro similar, que permitan alcanzar la temperatura adecuada para obtener una soldadura fuerte y de la calidad requerida y por soldadores calificados por organismos competentes que para tal efecto establezca la Superintendencia.
+a) Las uniones de este tipo de tubos deberán ser del tipo roscadas, bridadas o soldadas. Las uniones soldadas de los tubos de cobre o acero deberán ser realizadas mediante soldadura fuerte, la que en el caso del acero no deberá contener más de 0,05 (%) de fósforo.
 b) Tubería Flexible.
 Las uniones de estas tuberías deberán ser realizadas con accesorios certificados para soldar tubería de gas.
-La soldadura deberá cumplir con lo señalado en el inciso final del literal a) precedente.
+La soldadura deberá cumplir con lo señalado en el literal a) precedente.
 c) Juntas abocardadas.
 Estas juntas deberán ser utilizadas, sólo, en Sistemas de Tuberías construidos con tubos no ferrosos, en los que sea adecuado este tipo de junta, para sus condiciones de operación, en los cuales se hayan tomado las precauciones de diseño para evitar la separación de tales juntas.
 d) Accesorios (incluidos, válvulas, tamices, filtros).
@@ -185,10 +183,10 @@ dividiendo el consumo expresado en (Mcal/h)
 por el valor del poder calorífico en
 (Mcal/m3) del gas abastecido. El poder
 calorífico del gas se encuentra en la Tabla
-VI. Propiedades Físicas de los Gases y
-Condiciones de Referencia.
+VI. Propiedades Físicas Referenciales de
+los Gases y Condiciones de Referencia:
 .
-Tabla V. Potencia Aproximada de los Artefactos Domésticos para Gas, de Uso Común.
+Tabla VI. Propiedades Físicas Referenciales de los Gases y Condiciones de Referencia.
 b.2 Como base, para dimensionar la tubería de
 una instalación interior de gas, se deberá
 considerar que todos los artefactos o
@@ -229,6 +227,7 @@ Las capacidades de los tubos se pueden calcular utilizando las siguientes fórmu
 .
 .
 Tabla IX. Factor de Fricción K.
+e.1 Para presiones inferiores a 10 (Kfa):
 e.2 Cuando los artefactos a gas estén ubicados
 a una altura superior a diez (10) metros
 respecto del punto de abastecimiento, se
@@ -238,7 +237,7 @@ Para este efecto se aceptará la aplicación
 de la siguiente fórmula:
 .
 Para el GLP se puede desestimar la pérdida
-de presión por altura (?ph), cuando ésta se
+de presión por altura (.ph), cuando ésta se
 compense aumentando la presión del
 regulador de gas; hasta un valor máximo de
 hasta 3,24 (kPa).
@@ -263,14 +262,12 @@ a) Se permite el uso de tuberías, tubos y accesorios plásticos fuera de los ed
 b) Los tubos de subida sin ánodo ("risers") deberán cumplir los siguientes requisitos:
 b.1 Los montados en fábrica deberán ser recomendados por el fabricante para el gas a utilizar, los que deberán ser certificados según se establece en el artículo 9º del presente reglamento, particularmente, en que no presentan fugas, según procedimiento escrito.
 .
-Tabla X. D(5) para tubos de acero.
+Tabla X. D5 para tubos de acero.
 b.2 Los ensamblados in situ, que incorporen adaptadores de cabezales de servicio, al igual que estos últimos, deberán ser empleados de acuerdo a las recomendaciones del fabricante según el gas a utilizar y su diseño deberá estar certificado de acuerdo a los requisitos dispuestos en las normas complementarias correspondientes.
-.
 Tabla XI. Dimensiones de Tubos Comerciales.
-c) El uso de tuberías y accesorios plásticos en sistemas de tuberías de GLP no diluido (mezcla propano-aire), deberá cumplir los requisitos establecidos en las normas complementarias correspondientes.
+c) El uso de tuberías y accesorios plásticos en sistemas de tuberías de GLP diluido (mezcla propano-aire), deberá cumplir los requisitos establecidos en las normas complementarias correspondientes.
 45.3.1 Uniones.
 Las tuberías y accesorios plásticos se deberán unir de acuerdo con las instrucciones del fabricante, uniones que deberán cumplir, al menos, los siguientes requisitos:
 a) Ser diseñadas e instaladas de forma tal que su resistencia a la tracción longitudinal sea, a lo menos, igual a la resistencia a la tracción del material de la tubería plástica.
-b) Las uniones por fusión mediante calor se deberán realizar según los métodos recomendados por el fabricante del tubo y por profesionales calificados por organismos competentes que para tal efecto establezca la Superintendencia, de acuerdo a procedimientos calificados establecidos, probados a través de ensayos para producir uniones herméticas al gas, al menos, tan fuertes como los tubos que se están uniendo.
-Los accesorios para la fusión por calor deberán estar marcados según la norma respectiva.
+b) Las uniones realizadas por fusión deberán ser, al menos, tan fuertes como los tubos que se están uniendo. Los accesorios para la fusión por calor deberán estar marcados según la norma respectiva.
 c) El material de las empaquetaduras de las uniones mecánicas tipo compresión deberán ser compatibles con la tubería plástica y con el gas distribuido por el sistema. El accesorio se deberá utilizar conjuntamente con un refuerzo interno tubular rígido, el que deberá estar al ras con el extremo del tubo; extendiéndose como mínimo hasta su extremo exterior y hasta el extremo externo del accesorio de compresión, cuando éste se haya instalado. El refuerzo deberá estar libre de bordes filosos o rugosos y sin ajuste forzado en el plástico. No se deberán usar refuerzos tubulares partidos.

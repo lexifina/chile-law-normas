@@ -1,7 +1,7 @@
 Artículo 66. Protecciones.
 El equipo de GLP deberá contar con protección contra las inclemencias climatológicas, la que al menos deberá contemplar los siguientes elementos:
 66.1 Gabinete.
-Todos los equipos de GLP con más de dos (2) cilindros y aquellos ubicados en lugares con tránsito de público, deberán contar con gabinete, cuya puerta deberá tapar la visibilidad de los cilindros de GLP.
+Todos los equipos de GLP con más de cuatro (4) cilindros y aquellos ubicados en lugares con tránsito de público, deberán contar con gabinete, cuya puerta deberá tapar la visibilidad de los cilindros de GLP.
 El gabinete deberá cumplir con los siguientes requisitos:
 66.1.1 Deberá ser de uso exclusivo del equipo de GLP.
 66.1.2 Deberá estar construido con material no combustible y resistente a los golpes.
