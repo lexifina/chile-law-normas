@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Mauricio Adrián Osorio Ulloa, RUN 9.088.942-7, en el cargo de Director del Servicio de Salud Metropolitano Norte, grado 2º EUS, 40% de asignación de responsabilidad superior, 75% de asignación de dirección superior, más la asignación profesional correspondiente, en calidad de suplente, a contar del 11 de abril de 2008.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Metropolitano Norte.
