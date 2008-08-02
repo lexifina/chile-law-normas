@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Rodrigo Alfonso Iraguen Fuenzalida, RUN 6.298.498-8, en el cargo de Director del Servicio de Salud del Maule, grado 2º EUS, 40% de asignación de responsabilidad superior, 85% de asignación de Alta Dirección Pública, más la asignación profesional correspondiente, conforme al Art. 19º de la ley Nº 19.185, en calidad de suplente, a contar del 16 de abril de 2008.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Dr. Iraguen Fuenzalida conserva el cargo de 28 horas semanales de Obstetricia y Ginecología del Servicio de Salud Maule, que sirve en calidad de titular.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud del Maule.
