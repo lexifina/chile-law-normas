@@ -10,7 +10,7 @@ Los conductos colectivos de evacuación de gases producto de la combustión debe
 84.1.7 Se prohíbe el empleo de cualquier medio auxiliar de aspiración o extracción situado frente a las entradas de los diferentes pisos, como de medios mecánicos de aspiración colocados en el vértice del conducto.
 84.1.8 Ser de uso exclusivo para la evacuación de gases producto de la combustión, de los artefactos a gas conectados a él.
 84.1.9 Se deberá conectar sólo un artefacto a gas por piso.
-84.1.10 Sólo se deberán conectar a los conductos secundarios, artefactos o equipos a gas con capacidades térmicas nominales que difieran en hasta un 30 (%) respecto de la capacidad térmica nominal original del artefacto.
+84.1.10 Sólo se deberán conectar a un mismo conducto colectivo artefactos de gas de iguales características. En el caso de reemplazo de artefactos ya conectados, podrán conectarse artefactos de consumos térmicos nominales que difieran en no más de un 30% respecto del consumo térmico nominal original.
 84.1.11 El número de pisos que utilizan un conducto de evacuación de gases producto de la combustión deberá estar en relación efectiva con la capacidad de evacuación del colector (primario) y de las entradas provenientes de los correspondientes conductos secundarios. En caso que el último conducto secundario del sistema corresponda también al último piso del edificio que lo utiliza, éste deberá descargar directamente al exterior a través de la chimenea sin introducirse en el colector (primario).
 84.1.12 Los conductos secundarios deberán contar, bajo la entrada de cada canal para gases producto de la combustión o humo, con un receptáculo para eventuales materiales sólidos, de dimensiones similares a la del conducto y con una altura de 20 a 30 (cm), el cual no es exigible para aquellos conductos colectivos de evacuación de gases producto de la combustión externos al edificio y que no tengan lado adyacente alguno a la estructura del muro perimetral. Sin embargo, se deberán considerar recursos técnicos destinados a impedir la penetración de cuerpos extraños al interior del conducto secundario.
 84.1.13 La base del colector del conducto colectivo de evacuación de gases producto de la combustión deberá contar con un receptáculo con una altura mínima de 50 (cm), cuyo acceso deberá estar asegurado mediante aberturas con ventanilla metálica hermética que impidan el paso de aire.
@@ -39,12 +39,12 @@ De tiro natural consistente en artefactos del tipo B, como los calefones y calde
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 52. Elementos del Conducto Colectivo de Evacuación de Gases.
 b) Conducto secundario.
-Ducto que permite descargar los gases producto de la combustión, hacia el conducto colectivo (primario), constituido por un tramo de unión (conducto de enlace) y un tramo recto de descarga (Hs).
+Aquel conectado con la salida del conducto de enlace y dispuesto al interior del conducto primario, según se muestra en la figura 52.
 c) Conducto primario.
-Ducto que evacua los gases producto de la combustión proveniente de los conductos secundarios hacia el exterior recibe, cuyo último tramo posee una altura (Hu).
+Aquel que permite transportar los gases producto de la combustión hacia el exterior del edificio, según se muestra en la figura 52.
 d) Sombrerete.
 Dispositivo que protege el conducto colectivo de la lluvia y otras inclemencias climáticas, a través del cual salen al exterior los gases producto de la combustión.
-e) Cenicero.
+e) Receptáculo.
 Dispositivo en la base del conducto colectivo dispuesto para la extracción de elementos desde el fondo del conducto.
 84.3.2 Determinación de la dimensión de Conductos Colectivos.
 a) Condiciones requeridas para el cálculo.
@@ -85,9 +85,12 @@ el edificio, se considera que los
 siguientes criterios representan las
 condiciones generales, tales como, humedad
 relativa del 70%, velocidad del viento de
-4 (m/s) y temperatura exterior de 0 ºC
-para las regiones I a la IX y de -5 ºC
-para las regiones XI y XII, según se
+4 (m/s) y temperatura exterior de -5 °C
+para las regiones XI, XII, o instalaciones
+ubicadas sobre 1.000 m de altura, y de
+0 °C para las restantes regiones cuyas
+instalaciones se encuentren ubicadas
+hasta 1.000 m de altura, según se
 ilustra en la Tabla XXXVI. Características
 Ambientales.
 .
@@ -96,8 +99,8 @@ b.3 Propiedades, geometría y materiales.
 Respecto de la exposición al exterior del
 conducto colectivo a dimensionar, se
 considera que lo está en un 50% y que la
-composición de sus materiales, utilizando
-las siguientes posibilidades:
+composición de sus materiales, se determi-
+nará utilizando las siguientes posibilidades:
 - Conducto técnico de concreto con un
 espesor de 10 (cm), seguido por un
 espacio de aire de 1 (cm) y por el
@@ -110,6 +113,7 @@ Según se ilustra en la Figura 53.
 Composición de materiales para el
 conducto.
 .
+NOTA. 1. Se debe entender que el conducto secundario se encuentra totalmente adherido al conducto primario. 2. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 53. Composición de materiales para el conducto.
 Cabe destacar que para lograr el
 efecto aislante del espacio de aire es
@@ -164,7 +168,7 @@ Nota: Temperatura exterior de cálculo de - 5ºC.
 (1) Debido a que las temperaturas de salida de los gases productos de la combustión son menores a las correspondientes al punto de rocío, se produce condensación, con los problemas inherentes a ello.
 Tabla XL. a) Sección mínima de conductos colectivos de instalaciones de GLP en alturas superiores a 1.000 (m).
 d) Aplicación.
-A fin de ilustrar el uso de las diferentes tablas entregadas en la presente sección, se determinará la sección de un conducto de un edificio ubicado en una región a nivel del mar de baja temperatura (0 ºC), equipado con artefactos a gas natural (GN) de una potencia nominal de 21 (kW) y con un conducto técnico construido en ladrillo para 7 pisos y que incluye un espacio de aire.
+A fin de ilustrar el uso de las diferentes tablas entregadas en la presente sección, se determinará la sección de un conducto de un edificio ubicado en una región a nivel del mar de baja temperatura (0 ºC), equipado con artefactos a gas natural (GN) de una potencia nominal de 21 (kW) y con un conducto técnico construido en hormigón para 7 pisos y que incluye un espacio de aire.
 .
 Nota: Temperatura exterior de cálculo de - 5ºC.
 (1) Debido a que las temperaturas de salida de los gases productos de la combustión son menores a las correspondientes al punto de rocío, se produce condensación, con los problemas inherentes a ello.

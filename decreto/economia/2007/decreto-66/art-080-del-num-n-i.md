@@ -52,36 +52,23 @@ imaginarios que se tracen a 45º desde el
 muro o elemento correspondiente.
 .
 Figura 31. Sombrerete aspirador estacionario.
-c) Para el caso de conductos individuales, instalados por el interior de un edificio colectivo, cuyo montaje se deberá hacer a través de un conducto técnico, el terminal de tales conductos deberá sobrepasar el extremo de este último, llegando hasta la altura de la base de la primera abertura de la celosía del sombrerete y evacuar directamente los gases producto de la combustión hacia un único sombrerete, según se muestra en la Figura 37.
-Alternativa en Extremo de la Salida de Conductos Individuales o Colectivos y Sombrerete en un Sistema de Circuito Abierto de Tiro Natural.
+c) Para el caso de conductos individuales, instalados por el interior de un edificio colectivo, cuyo montaje se deberá hacer a través de un conducto técnico, el terminal de tales conductos deberá sobrepasar el extremo de este último, llegando hasta la altura de la base de la primera abertura de la celosía del sombrerete y evacuar directamente los gases producto de la combustión hacia un único sombrerete, según se muestra en la Figura 37. Alternativa en Extremo de la Salida de Conductos Individuales o Colectivos y Sombrerete en un Sistema de Circuito Abierto de Tiro Natural.
 80.2 Conductos técnicos.
 La envolvente del conducto técnico deberá poseer las características de resistencia al fuego de al menos los siguientes valores:
 80.2.1 Clase F60, en edificios hasta 4 pisos;
 80.2.2 Clase F90, en edificios de 5 y 6 pisos;
-.
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 32. Techumbre- Ubicación del Terminal del Conducto y Sombrerete a tres (3) metros o menos del Caballete.
-.
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 33. Techumbre - Ubicación del Terminal del Conducto y Sombrerete a más de tres (3) metros del Caballete.
-.
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 34. Techumbre - Ubicación del Terminal del Conducto y Sombrerete a tres (3) metros o menos de un Muro o Antepecho.
-.
-NOTA. 1. No se requiere una altura sobre el antepecho
-cuando la distancia desde los muros o
-antepecho es mayor a tres (3) metros.
-2. Los dibujos tienen sólo un carácter
-ilustrativo.
+NOTA. 1.No se requiere una altura sobre el antepecho cuando la distancia desde los muros o antepecho es mayor a tres (3) metros.
+2.Los dibujos tienen sólo un carácter ilustrativo.
 Figura 35. Techumbre - Ubicación del Terminal del Conducto y Sombrerete a más de tres (3) metros de un Muro o Antepecho.
-.
-NOTA. 1. Cuando la cubierta se utiliza como terraza
-con acceso de público, esta distancia deberá
-ser de al menos 1,8 metros.
-2. Los dibujos tienen sólo un carácter
-ilustrativo.
+NOTA. 1.Cuando la cubierta se utiliza como terraza con acceso de público, esta distancia deberá ser de al menos 1,8 metros.
+2.Los dibujos tienen sólo un carácter ilustrativo.
 Figura 36. Techumbre Plana con Muros Circundantes - Ubicación del Terminal del Conducto y Sombrerete.
-.
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
 Figura 37. Alternativa en Extremo de la Salida de Conductos Individuales o Colectivos y Sombrerete en un Sistema de Circuito Abierto de Tiro Natural.
 80.2.3 Clase F120, en edificios de 7 y más pisos.
