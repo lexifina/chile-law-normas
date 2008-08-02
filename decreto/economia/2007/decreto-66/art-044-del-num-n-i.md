@@ -4,8 +4,8 @@ Toda Instalación Interior de Gas deberá considerar como parte de ésta una Te 
 Al efectuar trabajos de ejecución o construcción de las instalaciones interiores de gas como asimismo medidores de gas, equipos de GLP y accesorios necesarios para el suministro, se deberán tomar, al menos, las siguientes medidas de seguridad:
 44.1.1 No fumar durante la realización de los trabajos.
 44.1.2 No efectuar trabajos en presencia de fuegos abiertos o fuentes de ignición.
-44.1.3 Verificar, cuando corresponda, la ausencia gas previo a la realización los trabajos.
-44.1.4 Manipular las válvulas de corte de instalaciones que se tenga la certeza que no cuenten con abastecimiento de gas, encuentren con suministro suspendido antes de la realización de los trabajos.
+44.1.3 Verificar, cuando corresponda, la ausencia de gas previo a la realización de los trabajos.
+44.1.4 Manipular las válvulas de corte de instalaciones que se tenga la certeza que no cuenten con abastecimiento de gas, o que se encuentren con suministro suspendido antes de la realización de los trabajos.
 44.1.5 Cuando sea necesario purgar las instalaciones interiores de gas, se deberá proceder de manera que no quede posibilidad que exista mezcla gas-aire comprendida dentro de los límites de inflamabilidad del gas en cuestión.
 44.1.6 Verificar, cuando corresponda, que no existan fugas de gas después de los trabajos realizados.
 44.1.7 Cuando se suspendan o finalicen los trabajos, se deberán tomar las medidas que aseguren la ausencia de gas y prevenir la manipulación por parte de terceros, dejando la instalación bloqueada, fuera de servicio.

@@ -1,7 +1,7 @@
 Artículo 77. Instalación de Artefactos Específicos a Gas.
 Esta sección abarca la instalación de artefactos a gas, de uso común, entre otros, calefactores de aire, calentadores de agua, artefactos para cocinar, secadoras de ropa y refrigeradores, artefactos todos, que deberán ser instalados de acuerdo a las instrucciones establecidas, por el fabricante, en su Manual de Instalación, y en el presente capítulo.
 77.1 Sistemas de Calentamiento de Agua - Calentadores de Agua.
-Esta sección abarca la instalación de calentadores de agua, entre otros: Calderas de Agua Caliente, ya sean murales o de pie, calefones, termo-tanques y calentadores de agua para piscinas. Se excluyen las instalaciones de calderas a gas de potencia nominal superior a 70 (kW), diseñadas para producir agua caliente a temperaturas de hasta 110 (ºC) (383 (K)) o de vapor cuya presión no exceda de 50 (kPa), destinadas a calefacción y/o agua caliente sanitaria, materia que es tratada en el artículo 78 del presente reglamento.
+Esta sección abarca la instalación de calentadores de agua, entre otros: Calderas de Agua Caliente, ya sean murales o de pie, calefones, termo-tanques y calentadores de agua para piscinas. Se excluyen las instalaciones de calderas a gas de potencia nominal superior a 70 (kW).
 77.1.1 Generalidades.
 La instalación y montaje de los calentadores de agua identificados precedentemente, deberá cumplir con, al menos, los siguientes requisitos:
 a) Se deberán instalar, siempre, con un conducto de evacuación de gases producto de la combustión al exterior, diseñado para tal efecto, según se establece en el Capítulo X -
@@ -11,7 +11,7 @@ c) No se deberán emplazar directamente sobre otros artefactos a gas, ni tampoco
 d) Se deberá verificar que el suministro de agua del artefacto tenga la presión adecuada para el funcionamiento integral de éste.
 e) Los calentadores de agua para piscina deberán estar ubicados o protegidos de modo de evitar el contacto accidental con las superficies calientes por parte de las personas.
 77.1.2 Instalación en compartimentos.
-a) Los compartimentos en que se instalen calentadores de agua, entre otros, armario, closet o recintos que no sean grandes, es decir, cuyo volumen es menor a 16 veces el volumen total de una caldera o calentador de agua, de potencia nominal inferior a 70 (kW), deberán ser exclusivos a ese fin y contar con aberturas de ventilación en el nivel inferior y superior, compartimiento que en ningún caso deberá estar al interior de baños o dormitorios. Con el propósito de evitar que se almacenen objetos, el compartimiento bajo el artefacto, deberá tener un plano inclinado con una pendiente de al menos 45º.
+a) Los compartimentos en que se instalen calentadores de agua o caldera de potencia nominal inferior a 70 kW y cuyo volumen es menor a 12 veces el volumen total del artefacto, deberán ser exclusivos para ese fin y contar con aberturas de ventilación en el nivel inferior y superior. Estos compartimentos en ningún caso podrán ser usados para almacenar objetos.
 b) Cuando se instale un calentador de agua tipo B en un compartimiento, las aberturas de ventilación, inferior y superior, deberán ser dimensionadas de acuerdo con lo establecido en la Tabla XXIII. Areas libres de ventilación(1) para compartimentos con artefactos tipo B, para cuyo efecto se entiende como recinto exterior, el espacio exterior -intemperie- o toda galería, terraza, balcón o logia que dispone de una abertura permanente con una superficie libre de al menos 1,5 (m2) que comunique directamente al exterior, cuyo borde superior esté situado a una distancia de hasta 0,4 (m) del techo de dicho recinto.
 .
 (1) El área libre mínima de la abertura resulta de multiplicar el valor unitario "A" por la cantidad de (kW) de consumo térmico nominal del artefacto.
@@ -30,12 +30,12 @@ Figura 19. Instalación de Calentador de Agua Mural.
 c) Si la pared es de material combustible, deberá intercalarse entre ésta y el calentador una plancha lisa construida con material no combustible.
 d) La distancia entre la conexión y la pared deberá ser suficiente para emplear una herramienta de uso corriente.
 e) La válvula de paso deberá ser de fácil acceso y estar a la vista.
-f) El conducto de evacuación individual o secundario deberá ser de un diámetro con la holgura mínima que permita introducir el collarín, cuya unión se deberá sellar con silicona de alta temperatura o material de equivalentes características.
-g) Los calentadores de tiro natural deberán contar con un conducto de evacuación directo, o conducto secundario, con un tramo vertical recto desde su conexión, de al menos 30 (cm), antes de presentar algún quiebre o cambio de dirección.
+f) El conducto de evacuación individual o de enlace deberá ser de un diámetro con la holgura mínima que permita introducir el collarín, cuya unión se deberá sellar con silicona de alta temperatura o material de equivalentes características.
+g) Los calentadores de tiro natural deberán contar con un conducto de evacuación directo, o conducto de enlace, con un tramo vertical recto desde su conexión, de al menos 30 (cm), antes de presentar algún quiebre o cambio de dirección.
 77.1.4 Instalaciones sobre Pisos.
 Deberán ser instaladas sobre un piso soportante y no combustible. Si el piso es de material combustible, se deberá intercalar entre éste y el calentador una plancha lisa construida con material no combustible.
 77.1.5 Distancias de seguridad.
-La calderas de calefacción central de hasta 70 (kW), instaladas en recintos grandes, es decir, cuyo volumen es de al menos 16 veces el volumen total de la caldera correspondiente, deberán ser instaladas dejando los espacios libres mínimos establecidos en el Manual de Instalación del fabricante y a falta de éstos, lo establecido en la Tabla XXV. Distancias de seguridad mínimas respecto de Materiales Combustibles para Calderas de Calefacción Central instaladas en Recintos Grandes.
+La calderas de calefacción central de hasta 70 (kW), instaladas en recintos grandes, es decir, cuyo volumen es de al menos 12 veces el volumen total de la caldera correspondiente, deberán ser instaladas dejando los espacios libres mínimos establecidos en el Manual de Instalación del fabricante y a falta de éstos, lo establecido en la Tabla XXV. Distancias de seguridad mínimas respecto de Materiales Combustibles para Calderas de Calefacción Central instaladas en Recintos Grandes.
 .
 (1) En todos los casos, las distancias libres mínimas se deberán medir radialmente entre los dos puntos más cercanos del contorno del área útil.
 Tabla XXV. Distancias de seguridad mínimas respecto de Materiales Combustibles para Calderas de Calefacción Central instaladas en Recintos Grandes.
@@ -50,7 +50,7 @@ c) Venteo.
 Los calentadores de agua para piscina fabricados para ser utilizados en exteriores, deberán ser instalados con los medios de venteo provistos por su fabricante y según las instrucciones del mismo.
 77.2 Estufas tipo B con conducto del tipo B-W.
 La instalación de estufas de pared del Tipo B conectadas a un conducto de evacuación de gases del Tipo B-W, deberá cumplir con, al menos, los siguientes requisitos:
-77.2.1 Sólo en el último piso de un edificio o en casas de un piso.
+77.2.1 Se deberá tener en consideración si el artefacto está diseñado para ser instalado en el último piso de un edificio o en casas de un piso o en edificios colectivos (multipisos).
 77.2.2 Los conductos del Tipo B-W se deberán fijar directamente a una placa cabecera maciza que sirva como cortafuegos en ese punto, la que podrá ser parte integral de la estufa, según se muestra en la Figura 20. Instalación de un Conducto de Evacuación de Gases del Tipo B-W para Estufas de Pared.
 .
 Nota. Los dibujos tienen sólo un carácter ilustrativo.
@@ -199,7 +199,7 @@ c) Estos artefactos deberán ser instalados de manera tal que la parte superior 
 d) Los artefactos empotrados del subtipo 1.1, están diseñados de manera tal que pueden ser instalados en conjunto con un dispositivo de fijación, sin huelgos respecto al mueble de cocina.
 e) Los artefactos empotrados del subtipo 1.2 y tipo 2, están diseñados de manera tal que cuando se instalen deberán quedar inmovilizados y asegurados en su posición de trabajo.
 77.6 Secadoras de Ropa.
-Esta sección abarca la instalación de las secadoras de ropa domésticas y colectivas, señaladas en el numeral 10.113 precedente.
+Esta sección abarca la instalación de las secadoras de ropa domésticas y colectivas, señaladas en el numeral 10.114 precedente.
 77.6.1 Distancia de seguridad.
 La instalación de las secadoras de ropa deberá considerar el espacio libre especificado en las instrucciones del Manual de Instalación del fabricante o en su defecto, las establecidas en el presente reglamento.
 77.6.2 Descarga de los gases producto de la combustión.
@@ -266,7 +266,7 @@ sistema de evacuación de tales gases.
 77.6.4 Secadoras de Ropa de uso Público o para Múltiples consumidores.
 Cabe destacar, que las secadoras de ropa instaladas para ser utilizadas por múltiples consumidores, uso colectivo, o para uso público, al igual que todo artefacto a gas, deberán estar equipadas con dispositivos, fácilmente accesibles y a la vista, debida y destacadamente señalizados, que interrumpan el suministro de gas ante una situación de emergencia.
 77.7 Refrigeradores.
-Corresponden a los artefactos a gas señalados en el numeral 10.107 del presente reglamento.
+Corresponden a los artefactos a gas señalados en el numeral 10.108 del presente reglamento.
 77.7.1 Distancias de seguridad.
 Los refrigeradores deberán ser instalados dejando espacios libres, para ventilación, hacia la parte superior y trasera de acuerdo al Manual de Instalación del fabricante o en su defecto, de al menos 5 (cm) entre la parte trasera del refrigerador y la pared y mínimo 30 (cm) por sobre la parte superior de éste.
 77.7.2 Sistema de evacuación de gases.

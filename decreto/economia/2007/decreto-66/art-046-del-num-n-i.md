@@ -34,7 +34,7 @@ a) Fondo.
 El fondo de la zanja en que se deposite la tubería, deberá proporcionar un apoyo firme y uniforme, esencialmente continuo, debiendo estar nivelado, con una pendiente máxima de 5 (%), exento de piedras y elementos de cantos vivos, bordes cortantes o puntiagudos, acondicionado con una cama de arena de un espesor de al menos 5 (cm), según se muestra en la Figura 15. Esquema de Instalación de Tubería Enterrada.
 b) Relleno.
 El material de relleno de la zanja deberá estar exento de piedras y elementos de cantos vivos, bordes cortantes o puntiagudos, que puedan dañar la tubería, el cual deberá tener un espesor de al menos 15 (cm) medidos desde su parte superior al nivel del terreno o pavimento, según se muestra en la Figura 15, ya citada.
-El vaciado del relleno se deberá efectuar teniendo especial cuidado para evitar que la tubería flote, perdiendo con ello, el apoyo firme en el fondo de la zanja.
+El vaciado del relleno se deberá efectuar teniendo especial cuidado para evitar que la tubería flote, perdiendo con ello, el apoyo firme en el fondo de la zanja .
 .
 NOTA. 1. Dimensiones en milímetros (mm).
 2. Para tubería considerar el diámetro exterior.
@@ -102,10 +102,11 @@ c) Se deberá enterrar, conjuntamente con el tubo plástico, un alambre o cinta,
 Las tuberías instaladas en superficie deberán estar sujetas de forma segura y ubicadas en lugares en que se encuentren protegidas del daño físico o mecánico y, de ser necesario, contra el congelamiento. Además, cuando pasen a través de una pared externa, la tubería deberá estar protegida contra la corrosión, revistiéndola o envolviéndola en un material inerte apropiado para tales aplicaciones. Cuando la tubería se encuentre encerrada con una camisa de protección, el espacio anular ubicado entre la tubería de gas y la camisa deberá estar sellado en la pared, para impedir la entrada de agua, insectos o roedores.
 46.5 Tuberías en Edificios.
 46.5.1 Generalidades.
-La instalación de tuberías de gas al interior de edificios se deberá realizar a la vista o en conductos registrables, prohibiéndose las tuberías empotradas. Además se deberá considerar lo siguiente:
+La instalación de tuberías de gas al interior de edificios se deberá realizar a la vista o en conductos registrables, o empotradas en losa o radier. Además se deberá considerar lo siguiente:
 a) La instalación de tuberías de gas no deberá provocar tensiones estructurales en los componentes del edificio que excedan los límites de diseño permitidos.
 b) Las tuberías de gas a la vista deberán ser aseguradas al muro o pared.
 c) Todo corte, ranura u otra intervención en elementos estructurales del edificio para realizar un conducto, deberá ser previamente autorizado, en un informe escrito, por un Ingeniero Calculista.
+d) Las tuberías empotradas en losa o radier deberán contar con protección mediante un recubrimiento plástico, y su trazado se deberá efectuar en zonas exclusivas y con elementos aptos para permitir la identificación de su recorrido. Estas zonas se extenderán a no más de 200 (mm) de los muros paralelos a las respectivas tuberías. Para el caso en que el tendido de tuberías se realice en espacios comunes, esta zona podrá extenderse hasta 350 (mm). Sus uniones deberán ser protegidas con un aislante de poliestireno expandido u otro de características similares.
 46.5.2 Conexiones.
 a) Se permite utilizar, en tuberías rígidas, accesorios del mismo material del tubo, entre otros, codos, Tés de prueba y coplas. Para tuberías de cobre las uniones deberán ser soldadas y realizadas de acuerdo con lo dispuesto en el presente reglamento.
 b) En la instalación de tuberías de gas que no estén a la vista no se deberán utilizar uniones roscadas ni coplas por compresión realizadas por combinación de accesorios.
@@ -140,6 +141,14 @@ un extremo en tales condiciones y el
 otro sellado a la tubería, de manera
 tal que impida cualquiera eventual
 fuga de gas al exterior.
+v) Para el caso de tuberías que
+atraviesen perpendicularmente paredes,
+pisos, muros o divisiones macizas, se
+podrá utilizar vaina de acero o de
+material plástico no propagador de
+llama y con un diámetro interior
+superior a lo menos en 10 (mm) al
+diámetro exterior de la tubería de gas.
 b.2 Conductos.
 i. Deberán ser construidos en acero con
 un espesor de al menos 1,5 (mm) u otro
@@ -197,6 +206,4 @@ c) Si el gas combustible es más denso que el aire, el venteo deberá ventilar, 
 46.8.2 Construcción.
 Las aberturas horizontales y verticales del conducto deberán tener la resistencia y protección contra incendios establecida en la "Ordenanza General de Urbanismo y Construcciones" o disposición que la reemplace.
 46.8.3 Ventilación.
-Los conductos deberán ventilar sólo por su parte superior y hacia el exterior. La(s) abertura(s) de ventilación deberá(n) tener un área libre, no obstruida de la sección transversal de ésta, expresada en (cm2), de al menos, el doble del producto entre la presión máxima en la tubería -
-expresada en (bar)- y el mayor diámetro nominal de tal tubería -expresada en (mm)- o el área transversal del conducto, la que sea menor. Cuando se encuentre presente más de un sistema de gas, se deberá calcular el área libre para cada sistema y utilizar el área que resultare mayor.
-El alcance de esta disposición reconoce únicamente a los conductos verticales. Se considera que para una línea de gas horizontal serían preferibles uniones soldadas en vez de un conducto horizontal.
+Los conductos deberán ventilar sólo por su parte superior y hacia el exterior. La(s) abertura(s) de ventilación deberá(n) tener un área libre, no obstruida de la sección transversal de ésta, expresada en (cm2), de al menos, el doble del producto entre la presión máxima en la tubería expresada en (bar) y el mayor diámetro nominal de tal tubería expresada en (mm) o el área transversal del conducto, la que sea menor. Cuando se encuentre presente más de un sistema de gas, se deberá calcular el área libre para cada sistema y utilizar el área que resultare mayor.
