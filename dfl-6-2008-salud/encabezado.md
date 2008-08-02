@@ -1,0 +1,8 @@
+DISPONE TRANSFERENCIA DE BIENES DEL SERVICIO DE SALUD VALPARAÍSO-SAN ANTONIO UBICADOS EN LA COMUNA DE ISLA DE PASCUA AL SERVICIO DE SALUD METROPOLITANO ORIENTE
+D.F.L. Nº 6.- Santiago, 3 de abril de 2008.- Visto: Lo dispuesto en el Libro I del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979 y de las leyes Nº 18.469 y Nº 18.933; en la resolución exenta Nº518, de 13 de julio de 2007, de esta Secretaría de Estado; en el artículo 64 de la Constitución Política de la República y las facultades que me confiere el artículo 6º de la ley Nº 20.229, y
+Considerando:
+1. Que, mediante resolución exenta Nº 518, de 13 de julio de 2007, del Ministerio de Salud, el Hospital Hanga Roa de Isla de Pascua pasó a depender del Servicio de Salud Metropolitano Oriente.
+2. Que, la ley 20.229, facultó a S.E. la Presidenta de la República para que, dentro del plazo de un año contado desde la fecha de publicación de dicha ley, establezca mediante uno o más decretos con fuerza de ley expedidos por intermedio del Ministerio de Salud y también suscritos por el Ministerio de Hacienda, normas que concreten el efectivo traspaso del referido Hospital, desde el Servicio de Salud Valparaíso-San Antonio hacia el Servicio de Salud Metropolitano Oriente.
+3. Que, entre las materias que deben ser reguladas está lo relativo al dominio de los bienes inmuebles en donde funciona el referido establecimiento hospitalario y de los bienes muebles que lo guarnecen, actualmente de propiedad del Servicio de Salud Valparaíso-San Antonio.
+4. Que, conforme y en mérito de lo anterior, dicto el siguiente,
+Decreto con fuerza de ley:
