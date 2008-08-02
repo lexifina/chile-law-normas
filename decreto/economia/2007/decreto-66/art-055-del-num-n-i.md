@@ -119,7 +119,7 @@ para los venteos.
 55.1.6 Tubería de Derivación ("by pass").
 Donde sea imperativa la continuidad del flujo de gas, se permite el uso de derivaciones ("by-pass") con válvulas y reguladores de presión, ubicados alrededor de los reguladores de presión de la tubería de gas.
 55.1.7 Reguladores de Presión para sistemas de GLP.
-a) Los reguladores de presión de una sola etapa, destinados exclusivamente a instalaciones con abastecimiento de gas de cilindros tipo 15, deberán tener limitada su presión máxima de salida a 5,0 (kPa) y estar equipados con uno de los siguientes dispositivos, los cuales deberán ser parte integrante de éstos:
+a) Los reguladores de presión de una sola etapa, destinados exclusivamente a instalaciones con abastecimiento de gas de cilindros tipo 15, deberán tener limitada su presión máxima de salida a 5,0 (kPa) y estar equipados con uno de los siguientes dispositivos:
 a.1 Válvula de alivio de presión en el lado
 de la presión de salida, cuya presión
 inicial de descarga deberá estar regulada
@@ -132,7 +132,7 @@ los límites de sobrepresión especificados
 por su fabricante, corte el flujo de GLP
 hasta el momento en que sea repuesta su
 operación en forma manual.
-b) Los reguladores de presión de segunda etapa y aquellos integrales de doble etapa deberán tener limitada su presión máxima de salida a 5,0 (kPa) y estar equipados con uno de los siguientes dispositivos, los cuales deberán ser parte integrante de éstos:
+b) Los reguladores de presión de segunda etapa y aquellos integrales de doble etapa deberán tener limitada su presión máxima de salida a 5,0 (kPa) y estar equipados con uno de los siguientes dispositivos:
 b.1 Válvula de alivio de presión en el lado de
 la presión de salida, cuya presión inicial
 de descarga deberá estar regulada dentro de
@@ -168,11 +168,9 @@ establecido por su fabricante.
 c) Los reguladores de presión integrales, de dos etapas:
 c.1 Deberán estar equipados con medios que
 permitan determinar la presión a la salida
-del regulador de alta presión, el que pasa
-a ser parte integrante del regulador de
-dos etapas, con excepción de los
-reguladores de cambio automático, que están
-liberados de tenerlos.
+del regulador de alta presión, con excepción
+de los reguladores de cambio automático,
+que están liberados de tenerlos.
 c.2 No deberán incorporar una válvula de alivio
 integral, en su sección de regulación de
 alta presión.

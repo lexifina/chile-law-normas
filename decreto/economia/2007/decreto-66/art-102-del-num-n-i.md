@@ -1,5 +1,5 @@
 Artículo 102. Red Interior de Gas.
-En lo que respecta a las tuberías, válvulas, dispositivos, accesorios e instalación de éstos, desde la Estación de Regulación y Medición hasta los distintos puntos de consumo, deberán cumplir con lo descrito en el numeral 78.3 precedente, en lo que corresponda y adicionalmente, como mínimo, con los siguientes requisitos:
+Las tuberías, válvulas, dispositivos y accesorios, y su instalación, así como la respectiva prueba de hermeticidad, que deberá ser realizada por un Instalador de Gas, deberán cumplir con lo prescrito en el numeral 78.3 precedente, en lo que corresponda, y adicionalmente, como mínimo, con los siguientes requisitos:
 102.1 Tuberías, Uniones y Accesorios.
 Los requisitos a cumplir por las tuberías, uniones y accesorios utilizados en las instalaciones interiores de gas industriales, deberán cumplir con los siguientes requisitos:
 102.1.1 Tuberías de acero.
@@ -19,7 +19,7 @@ Estas tuberías, deberán cumplir, al menos, los siguientes requisitos:
 a) La instalación de tuberías y el uso de tubos y accesorios plásticos se deberá efectuar, sólo, fuera de las edificaciones o construcciones y siempre que estén enterradas.
 b) La presión máxima y el intervalo de temperatura de operación deberá estar comprendido en el intervalo declarado por el fabricante de la tubería.
 c) La instalación de piezas de transición PE-metal, se deberá efectuar sólo con elementos certificados y según las instrucciones del fabricante, debiendo quedar la unión siempre enterrada y fuera de las edificaciones o construcciones.
-d) Todas las uniones de las tuberías de PE deberán ser soldadas y realizadas por soldadores fusionistas calificados, por organismos competentes.
+d) Todas las uniones de las tuberías de PE deberán ser soldadas y realizadas de acuerdo a los procedimientos correspondientes y mediante métodos que cumplan las normas oficiales chilenas, y ante la falta de éstas, conforme a normas extranjeras reconocidas o aceptadas internacionalmente.
 102.1.4 Válvulas, uniones y conexiones de tuberías.
 Las válvulas, uniones, conexiones y accesorios, en general, deberán cumplir lo dispuesto en las normas oficiales chilenas sobre la materia, de aplicación obligatoria y ante la falta de éstas, en normas extranjeras reconocidas o aceptadas internacionalmente. Algunos de los requisitos a cumplir por estos accesorios, a modo de ejemplo, son los siguientes:
 a) Los accesorios de las tuberías de acero, entre otros, codos, te, reducciones, tapa-gorros, filtros y uniones americanas deberán ser de acero y como mínimo W.O.G. de clase 3000 USAS B 16.11, para diámetros de hasta 11/4" y ASME/ANSI B16.5 Pipe Flanges and Flanged Fittings: NPS 1/2 through NPS 24, clase 150, para diámetros superiores. Los niples roscados de acero deberán ser de clase 80 ("schedule 80").
