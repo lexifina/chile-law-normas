@@ -6,4 +6,4 @@ Las discrepancias de la letra h) del artículo 30 que se refieran a las bases de
 Tratándose de las discrepancias previstas en la letra i) del artículo 30, ellas podrán ser presentadas por las empresas y demás participantes en el respectivo proceso de fijación de precios.
 Las discrepancias de las letras j) y k) del artículo 30 deberán presentarse por la o las empresas concesionarias de distribución de energía eléctrica a las que se refiera la fijación de costos de explotación o valores nuevos de reemplazo que motiven la objeción.
 En el caso de la letra l) del artículo 30, las discrepancias podrán ser presentadas por cualquier interesado en la aplicación del régimen de acceso abierto y por los propietarios de los sistemas adicionales a quienes afecte dicho régimen.
-Las divergencias que se susciten al interior de un CDEC, señaladas en la letra m) del artículo 30, deberán presentarse por el respectivo Directorio.
+INCISO DEROGADO
