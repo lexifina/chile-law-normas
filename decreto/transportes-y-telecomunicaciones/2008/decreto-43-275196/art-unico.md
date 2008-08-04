@@ -1,0 +1,2 @@
+Artículo único: Apruébase el Plan Trienal de Desarrollo 2008-2010 de la Empresa de los Ferrocarriles del Estado, cuyo Anexo se adjunta al presente decreto, formando parte integral del mismo.
+La ejecución del Plan Trienal 2008-2010 se efectuará con sujeción a las obligaciones que contraen el Gobierno y la Empresa de los Ferrocarriles del Estado, en los términos indicados en el Anexo adjunto, que forma parte integral del presente decreto.
