@@ -1,0 +1,1 @@
+Artículo 76.- Sí dentro del plazo señalado en el Artículo 75 del presente reglamento, el Directorio no presentare un nuevo presupuesto anual o sí éste no recogiere las observaciones y modificaciones planteadas por la Comisión, se tendrá por aprobado el presupuesto anual observado por la Comisión de oficio a través de la resolución respectiva.

@@ -1,0 +1,1 @@
+Artículo 6º.- Los responsables de las Direcciones señaladas en el Artículo 5º precedente, serán nombrados por cuatro años por acuerdo del Directorio o, a falta de éste, por el voto favorable de dos tercios de los miembros del Directorio, y podrán ser removidos y reelegidos sólo por un período más, por el mismo quórum.

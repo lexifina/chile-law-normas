@@ -1,0 +1,2 @@
+Artículo 4º transitorio.- El Directorio que se constituya de acuerdo a lo dispuesto en los artículos precedentes deberá elegir al Director de la DAP, a más tardar 30 días corridos después de constituido el Directorio conforme al artículo precedente.
+Por su parte, el Director de la DAP dispondrá de un plazo máximo de 30 días corridos para proponer al Directorio la organización, recursos y presupuesto necesarios para la Dirección a su cargo, debiendo el Directorio pronunciarse sobre esa materia en un plazo no mayor a 15 días de recibida la propuesta.

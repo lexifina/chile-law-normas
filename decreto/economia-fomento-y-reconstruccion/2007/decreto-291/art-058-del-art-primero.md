@@ -1,0 +1,1 @@
+Artículo 58.- El porcentaje señalado en la literal b) del Artículo 56 del presente reglamento, será financiado a prorrata de la valorización anual de las instalaciones de transmisión troncal, subtransmisión y adicional, que se encuentren vigentes e informados a la DP respectiva.

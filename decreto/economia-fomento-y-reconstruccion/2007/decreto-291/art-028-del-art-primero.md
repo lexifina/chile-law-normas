@@ -1,0 +1,3 @@
+Artículo 28.- El Directorio sesionará ordinariamente una vez al mes, y extraordinariamente cada vez que lo solicite el presidente por sí o a solicitud de cualquiera de los miembros del Directorio. El Reglamento Interno establecerá el procedimiento de citación y las formalidades de las sesiones, resguardando que las solicitudes de sesión formuladas por cualquier miembro del Directorio se ejecuten en la oportunidad que sea necesaria para su eficacia.
+El quórum para sesionar será de dos tercios de los miembros del Directorio.
+Las actas y los acuerdos de Directorio serán públicos y deberán estar disponibles para cualquier interesado conforme a las disposiciones del presente reglamento.
