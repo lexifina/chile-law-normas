@@ -1,0 +1,1 @@
+Artículo 9º transitorio.- En tanto se encuentre vigente el artículo 27º transitorio de la Ley, la DP deberá calcular las diferencias positivas o negativas que se produzcan entre el costo marginal y el precio de nudo vigente, por los suministros sometidos a regulación de precios no cubiertos por contratos.

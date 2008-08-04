@@ -1,0 +1,3 @@
+Artículo 5º.- Cada CDEC contará con las siguientes Direcciones: Dirección de Operación, en adelante, la 'DO'; Dirección de Peajes, en adelante, la 'DP', y Dirección de Administración y Presupuesto, en adelante, la 'DAP'.
+Estos organismos necesarios para el cumplimiento de las funciones del CDEC, serán eminentemente técnicos y ejecutivos, desarrollarán su función conforme a la Ley y las disposiciones que se establecen en el Artículo 3º y en el Título V del presente reglamento.
+El Director y el personal de cada Dirección deberán reunir condiciones de idoneidad e independencia que garanticen su adecuado desempeño.

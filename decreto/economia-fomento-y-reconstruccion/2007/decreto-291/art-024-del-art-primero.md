@@ -1,0 +1,2 @@
+Artículo 24.- Los miembros titulares y suplentes del Directorio durarán 2 años en su cargo y podrán ser reelegidos en sus cargos por igual período, por acuerdo o, a falta de éste, en conformidad a lo señalado en el Artículo 23 del presente reglamento.
+Los miembros titulares y suplentes del Directorio podrán pertenecer o no a las empresas Integrantes del respectivo segmento. Sin perjuicio de lo anterior, deberán acreditar experiencia profesional en el sector eléctrico.

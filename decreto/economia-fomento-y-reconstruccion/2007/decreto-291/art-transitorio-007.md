@@ -1,0 +1,1 @@
+Artículo 7º transitorio.- El presupuesto y financiamiento del CDEC conforme a las disposiciones del presente reglamento, comenzará a aplicarse a partir del año calendario siguiente a la publicación en el Diario Oficial del Decreto Supremo que aprueba el presente reglamento.

@@ -1,0 +1,3 @@
+Artículo 27.- El Directorio designará entre sus miembros a un presidente y a su respectivo suplente para que ejerza las funciones de aquél en caso de ausencia o impedimento de cualquier naturaleza.
+La presidencia del Directorio será rotativa entre los miembros que componen el Directorio del CDEC según el Artículo 22 del presente reglamento.
+El presidente del Directorio, a través de la Secretaría del CDEC, citará a sesiones, confeccionará las actas y tablas de las reuniones, las pondrá en conocimiento de los miembros del Directorio y de los Integrantes con la debida anticipación y presidirá dichas sesiones.

@@ -1,0 +1,2 @@
+Artículo 55.- Los Integrantes deberán también concurrir al financiamiento de suplementos presupuestarios que sea necesario realizar a causa de eventos o requerimientos excepcionales que se produzcan durante el año presupuestario respectivo y que no puedan ser cubiertos por el presupuesto anual, conforme se disponga en el presente reglamento.
+El presupuesto anual y el informe favorable de la Comisión no exime a los Integrantes de concurrir a la obligación señalada en el inciso anterior, si se verifican los supuestos de hecho previstos en él.

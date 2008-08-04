@@ -1,0 +1,1 @@
+Artículo 72.- El Directorio podrá modificar fundadamente el presupuesto anual elaborado por la DAP. En dicho caso, el Directorio deberá presentar a la Comisión junto con el presupuesto anual, todos los antecedentes del proceso, tales como modificaciones introducidas y justificaciones de las mismas, entre otros.
