@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Círculo de Apoyo General ® Voluntario, Policía de Investigaciones de Chile", que podrá usar también el nombre de "O.N.G. Cirvopich", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 19.966/2006, con fecha 24 de noviembre de 2006 y la escritura pública de fecha 11 de diciembre de 2007, ambos ante el Notario Público de Santiago don Félix Jara Cadot.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
