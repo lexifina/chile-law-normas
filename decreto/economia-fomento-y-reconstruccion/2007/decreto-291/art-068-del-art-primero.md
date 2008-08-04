@@ -1,0 +1,1 @@
+Artículo 68.- El presupuesto anual del CDEC debe cumplir con los principios y normas de contabilidad generalmente aceptados en el país. A tal efecto, la Comisión establecerá el formato en que deberá presentarse tanto el presupuesto anual como los suplementos presupuestarios del CDEC.
