@@ -1,0 +1,7 @@
+Artículo 3º.- Para los efectos del cumplimiento de las funciones del CDEC, todo propietario, arrendatario, usufructuario o quien explote, a cualquier título, centrales generadoras, líneas de transporte, instalaciones de distribución y demás instalaciones señaladas en el Artículo 2º del presente reglamento, que se interconecten al sistema, estarán obligados a sujetarse a las instrucciones, procedimientos y mecanismos de coordinación del sistema que emanen, dentro de sus respectivas atribuciones, de los organismos técnicos necesarios de cada CDEC a que se refiere el Artículo 5º del presente reglamento, en la forma que establece su Título III, para efectos de:
+a) Preservar la seguridad global del sistema eléctrico;
+b) Garantizar la operación más económica para el conjunto de las instalaciones del sistema eléctrico;
+c) Garantizar el acceso abierto a los sistemas de transmisión troncal y de subtransmisión;
+d) Garantizar el acceso abierto a los sistemas de transmisión adicionales de acuerdo a lo establecido en el inciso final del artículo 77° de la Ley;
+e) Determinar las transferencias económicas entre los integrantes del CDEC, y
+f) Elaborar los estudios e informes requeridos por la Comisión Nacional de Energía, en adelante, la 'Comisión', la Superintendencia de Electricidad y Combustibles, en adelante, la 'Superintendencia' o el Ministerio de Economía, Fomento y Reconstrucción, en adelante, el 'Ministerio', dentro de la esfera de sus respectivas atribuciones, y las demás que establece la normativa vigente.

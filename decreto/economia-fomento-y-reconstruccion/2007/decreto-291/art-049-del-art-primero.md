@@ -1,0 +1,2 @@
+Artículo 49.- Sin perjuicio de lo señalado en el literal c) del Artículo 48 del presente reglamento y, según corresponda, durante el período de octubre a marzo de cada año hidrológico, se deberá proyectar caudales a partir de un pronóstico de deshielo realizado por la DO.
+Durante el período de abril a septiembre, según corresponda, la DO respectiva deberá realizar la previsión de caudales sobre la base de una metodología que considere la incertidumbre hidrológica.

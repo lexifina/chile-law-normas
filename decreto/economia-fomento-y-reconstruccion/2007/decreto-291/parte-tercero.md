@@ -1,0 +1,1 @@
+Artículo Tercero: Deróguese el inciso final del artículo 35 del Decreto Supremo Nº 181 del Ministerio de Economía, Fomento y Reconstrucción, de 2004, que Aprueba el Reglamento del Panel de Expertos establecido en el Título VI de la Ley General de Servicios Eléctricos.

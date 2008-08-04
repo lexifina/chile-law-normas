@@ -1,0 +1,1 @@
+Artículo 61.- Todo ingreso, cualquiera sea su naturaleza, que perciba el Directorio o sus Direcciones, será considerado como ingreso del CDEC y deberá destinarse al financiamiento del presupuesto anual del organismo.

@@ -1,0 +1,4 @@
+Artículo 39.- La DO de cada CDEC deberá contar con un Centro de Despacho y Control, para la supervisión y coordinación de la operación en tiempo real del sistema en su conjunto y de cada una de las unidades generadoras y líneas de transporte.
+Este Centro estará a cargo de un Jefe de Despacho y Control y contará con una dotación de profesionales y técnicos idónea para el cumplimiento de sus funciones, cuyo número lo fijará la DO del respectivo CDEC.
+El Jefe de Despacho y Control y el personal a su cargo deberán reunir condiciones de idoneidad e independencia que garanticen su adecuado desempeño, sujetándose a las incompatibilidades previstas en el Artículo 35 del presente reglamento. Dichos profesionales serán contratados por la DAP, con cargo al presupuesto del CDEC y se desempeñarán bajo subordinación y dependencia de la DO.
+El Centro de Despacho y Control dependerá única y exclusivamente de la DO y estará sujeto a las instrucciones que ésta le imparta.
