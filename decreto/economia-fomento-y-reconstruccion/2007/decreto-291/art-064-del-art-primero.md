@@ -1,0 +1,1 @@
+Artículo 64.- El presupuesto anual del CDEC, como mínimo deberá ser igual a los gastos ordinarios del presupuesto anual del año anterior, reajustado por el índice de precios al consumidor que se encuentre vigente para los últimos 12 meses, más el monto de los gastos extraordinarios que se aprueben.

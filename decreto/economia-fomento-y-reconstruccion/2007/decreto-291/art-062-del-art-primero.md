@@ -1,0 +1,1 @@
+Artículo 62.- Todo saldo a favor, que en su caso resultare de la ejecución del presupuesto anual, deberá ser destinado al financiamiento del presupuesto del año calendario siguiente, de manera que las empresas señaladas en el Artículo 56 del presente reglamento sólo deberán aportar la suma que falte para completar el nuevo presupuesto.

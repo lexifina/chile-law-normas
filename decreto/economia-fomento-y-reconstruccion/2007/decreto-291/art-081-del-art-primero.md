@@ -1,0 +1,1 @@
+Artículo 81.- La Comisión, en la resolución que dicte informando favorablemente el suplemento presupuestario respectivo, deberá establecer el plazo y el mecanismo en que los Integrantes deberán concurrir al financiamiento del mismo.
