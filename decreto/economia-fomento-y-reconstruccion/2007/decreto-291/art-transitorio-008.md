@@ -1,0 +1,1 @@
+Artículo 8º transitorio.- Para efectos de la aprobación del presupuesto anual correspondiente al año calendario 2008, el Directorio del CDEC deberá enviar a la Comisión una propuesta de su presupuesto anual a más tardar 30 días corridos después de su constitución conforme al presente reglamento.

@@ -1,0 +1,1 @@
+Artículo 26.- El CDEC tendrá su domicilio en la sede que defina el Directorio y en ella funcionará una Secretaría, que tendrá las tareas y responsabilidades de carácter administrativo e institucional que defina el Reglamento Interno, las que no podrán sustituir las del Directorio o las de las Direcciones del CDEC.

@@ -1,0 +1,2 @@
+Artículo 50.- Para cada etapa del horizonte señalado en el Artículo 45 del presente reglamento, la DO deberá elaborar una previsión de demandas de potencia y energía, para el mediano y largo plazo, así como su distribución geográfica y estacional. Esta previsión deberá efectuarse por separado para los distintos tipos de clientes y sus características de consumo.
+Asimismo, deberá realizar una previsión de demanda para el corto plazo, con detalle horario.

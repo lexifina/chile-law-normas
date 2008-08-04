@@ -1,0 +1,1 @@
+Artículo 40.- Corresponderá especialmente al Centro de Despacho y Control supervisar y coordinar en todo momento el cumplimiento de los programas de operación y coordinación emanados de la DO, a fin de preservar la seguridad instantánea de suministro y cumplir con las exigencias de seguridad y calidad de servicio que establezca la normativa vigente.
