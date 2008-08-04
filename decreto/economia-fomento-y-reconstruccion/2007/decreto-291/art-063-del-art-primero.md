@@ -1,0 +1,1 @@
+Artículo 63.- El no pago oportuno y/o íntegro de lo señalado en el Artículo 56 y siguientes del presente reglamento será sancionado en conformidad a lo señalado en el Artículo 83 del presente reglamento.

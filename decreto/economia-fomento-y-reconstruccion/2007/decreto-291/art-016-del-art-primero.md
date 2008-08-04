@@ -1,0 +1,1 @@
+Artículo 16.- Cada CDEC estará integrado por los propietarios de las instalaciones a que se refiere el Artículo 2º del presente reglamento, en adelante, los 'Integrantes', en tanto sus instalaciones se encuentren interconectadas entre sí en un sistema eléctrico.

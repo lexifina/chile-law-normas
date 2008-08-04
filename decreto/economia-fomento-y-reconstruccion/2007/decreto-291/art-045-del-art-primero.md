@@ -1,0 +1,3 @@
+Artículo 45.- La programación de mediano y largo plazo derivará de estudios de planificación de la operación del sistema eléctrico que, preservando la seguridad de servicio instantánea global del sistema, lleven a minimizar su costo total actualizado de operación y de falla para un horizonte de 5 años en el caso de sistemas con capacidad de embalse. Para sistemas sin capacidad de embalse el horizonte será de 2 años.
+La minimización de costos se efectuará para el conjunto de las instalaciones de generación y transporte del sistema, con independencia de la propiedad de dichas instalaciones.
+La programación de mediano y largo plazo deberá ser actualizada por la DO a lo menos cada siete días.

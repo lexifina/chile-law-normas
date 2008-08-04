@@ -1,0 +1,1 @@
+Artículo 11.- La coordinación del sistema eléctrico se realizará conforme a la Ley, sus reglamentos, el Reglamento Interno que elabore el Directorio, los Procedimientos que elaboren las Direcciones y las normas que expidan el Ministerio, la Comisión o la Superintendencia, dentro de la esfera de sus respectivas atribuciones.
