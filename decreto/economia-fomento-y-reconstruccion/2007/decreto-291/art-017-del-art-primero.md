@@ -1,0 +1,3 @@
+Artículo 17.- Podrán integrar el CDEC las empresas arrendatarias o usufructuarias y las que por cualquier otro título exploten instalaciones eléctricas de las señaladas en el Artículo 2º del presente reglamento, en reemplazo de la empresa propietaria.
+En caso que se ejerza la facultad descrita en el inciso anterior, el propietario y la empresa que verifique una de las calidades descritas, deberán comunicar por escrito al presidente del Directorio del CDEC respectivo y a la Comisión, su acuerdo de reemplazar a la empresa que corresponda o de dejar sin efecto dicho reemplazo.
+Adicionalmente, podrán integrar voluntariamente el CDEC que corresponda, los que hayan comunicado su interconexión al sistema conforme al Artículo 13 del presente reglamento.

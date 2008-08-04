@@ -1,0 +1,1 @@
+Artículo 43.- El Centro de Despacho y Control comunicará a la DO las desviaciones que se produzcan entre la operación real y la programada, con una justificación de aquellas que sean más relevantes de acuerdo a los criterios que establezca la DO. En estos casos, la DO adoptará las medidas correctivas que estime necesarias en la programación del período siguiente.

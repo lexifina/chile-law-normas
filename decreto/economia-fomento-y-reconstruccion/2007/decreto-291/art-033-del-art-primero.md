@@ -1,0 +1,2 @@
+Artículo 33.- Cada CDEC contará con una DO, una DP y una DAP. Estas Direcciones, de carácter eminentemente técnico y ejecutivo, desarrollarán sus funciones conforme a la Ley y a sus reglamentos, dentro de sus respectivas competencias y en forma independiente.
+Cada Dirección estará a cargo de un director y contará con una dotación suficiente de profesionales y técnicos, que les permita cumplir a cabalidad con las funciones establecidas en la Ley y en la reglamentación vigente.

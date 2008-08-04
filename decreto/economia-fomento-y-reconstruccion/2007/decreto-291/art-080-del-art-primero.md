@@ -1,0 +1,2 @@
+Artículo 80.- El suplemento presupuestario también podrá ser solicitado de oficio por la Comisión. A tal efecto, deberá presentar la justificación respectiva al Directorio que tendrá el plazo de 5 días para observarlo o aprobarlo con el quórum señalado en el Artículo 29 del presente reglamento.
+Si el Directorio aprueba el suplemento presupuestario respectivo, la Comisión deberá emitir la resolución a más tardar dentro de 5 días de recibido.
