@@ -1,0 +1,7 @@
+CREA DEPARTAMENTO GESTIÓN DE CALIDAD EN LA DIVISIÓN TÉCNICA DE ESTUDIO Y FOMENTO HABITACIONAL Y MODIFICA RESOLUCIONES EXENTAS Nº 3.733, DE 1992, Y Nº 4.393, DE 2004
+Santiago, 30 de julio de 2008.- Hoy se resolvió lo que sigue:
+Núm. 5.250 exenta.- Vistos: La ley Nº 16.391; el decreto ley Nº 1.305 (V. y U.), de 1976; la resolución exenta Nº 3.733 (V. y U.), de 1992, que aprobó la estructura orgánica del Ministerio de Vivienda y Urbanismo, de sus Secretarías Regionales Ministeriales y de los Servicios Regionales de Vivienda y Urbanización; la resolución exenta Nº 4.393 (V. y U.), de 2004, que modifica la citada resolución Nº 3.733 en los términos que indica y la resolución Nº 55 de 1992, de la Contraloría General de la República, cuyo texto refundido, coordinado y sistematizado, fue fijado por la resolución Nº 520, de 1996, de ese mismo organismo contralor, y
+Teniendo presente:
+a) La estructura orgánica del Ministerio de Vivienda y Urbanismo, de sus Secretarías Regionales Ministeriales y de los Servicios Regionales de Vivienda y Urbanización, aprobada por resolución exenta Nº 3.733 (V. y U.), de 1992.
+b) La necesidad de readecuar la estructura orgánica de la División Técnica de Estudio y Fomento Habitacional de esta Secretaría de Estado con el objeto de optimizar y potenciar la gestión de dicha División, en el marco de las políticas y programas ministeriales vigentes, dicto la siguiente
+Resolución:
