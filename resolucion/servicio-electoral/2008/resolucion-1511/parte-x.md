@@ -1,0 +1,1 @@
+Con fecha 25 de julio de 2008, se ha dictado la resolución O Nº 1.511, que deja sin efecto la resolución O Nº 2.066/2004, y aprueba nuevo texto del documento sobre Conocimiento, Tramitación y Resolución de los Procedimientos Administrativos Sancionatorios.
