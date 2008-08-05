@@ -1,0 +1,3 @@
+1.- Modifícase el Catálogo de Juegos aprobado por resolución exenta Nº157, de 10 de junio de 2006, de esta Superintendencia, en los términos consignados en el considerando 7 de la presente resolución. Estas modificaciones entrarán en vigencia a contar de la fecha de notificación de esta resolución a cada sociedad operadora.
+2.- Un texto refundido del referido Catálogo, conteniendo las modificaciones que por este acto se le introducen, se encontrará a disposición del público en las Oficinas de la Superintendencia y en su página Web: www.scj.cl a partir de la fecha de publicación de esta resolución en el Diario Oficial.
+3.- Publíquese la presente resolución en el Diario Oficial de conformidad a lo dispuesto en el artículo 14 D.S. Nº547 de 2005, del Ministerio de Hacienda.
