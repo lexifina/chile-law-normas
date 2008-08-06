@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.000, de 30 de julio de 2008, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 200043004, presentada por CULTIVOS MARINOS OSTIMAR S.A. para instalar y operar un centro de cultivo ubicado al oeste de Caleta Temblador, IV Región.
