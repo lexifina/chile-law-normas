@@ -3,8 +3,9 @@ Oficialízase la siguiente nónima de integrantes del Comité para la Clasificac
 2.- Expertos nominados por los organismos de la Administración del Estado que se mencionan:
 a) Por la Subscretaría de Pesca, el Sr. Francisco Ponce Martínez en calidad de titular; y el Sr. Alberto Fuentes Larenas, como suplente.
 b) Por el Servicio Nacional de Pesca, el Sr. Leonardo Núñez Montaner en calidad de titular; y el Sr. Antonio Palma Inostroza como suplente.
-c) Por el Servicio Agrícola y Ganadero, el Sr. Charif Tala González en calidad de titular; y el Sr. Miguel Angel Trivelli Jolli como suplente.
-d) Por la Corporación Nacional Forestal, el Sr. Iván Benoit Contesse en calidad de titular; y el Sr. José Luis Galaz Leigh como suplente.
+c) Por el Servicio Agrícola y Ganadero, el Sr. Miguel Ángel Trivelli Jolly en calidad de titular, y la Sra. Cecilia González Cid como suplente.
+d) Por la Corporación Nacional Forestal, el Sr.
+Iván Benoit Contesse en calidad de titular, y el Sr. Claudio Cunazza Paliuri.
 e) Por el Museo de Historia Natural, el Sr. Juan Carlos Torres Mura en calidad de titular; y la Sra. Gloria Rojas Villegas como suplente.
 3.- Expertos nominados por el Consejo de Rectores de Universidades Chilenas, por un período de 4 años:
 a) Como titulares, la Sra. Gloria Montenegro Rizzardini; el Dr. Cristián Estades Marfán; y el Dr. Marco Antonio Cisternas Vega.
