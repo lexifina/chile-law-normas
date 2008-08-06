@@ -1,0 +1,9 @@
+AUTORIZA CIRCULACIÓN EN DÍAS Y HORAS INHÁBILES DE VEHÍCULOS QUE INDICA DE LA SUBSECRETARÍA DE AGRICULTURA Y DEL SERVICIO AGRÍCOLA Y GANADERO
+Santiago, 1 de julio de 2008.- Hoy se decretó lo que sigue:
+Núm. 355 exento.- Visto: el memo Nº 148, de 2008, del Jefe de la División Administrativa de la Subsecretaría de Agricultura; el decreto ley Nº 799, de 1974, y sus modificaciones; el decreto Nº 19 de 2001, del Ministerio de Secretaría General de la Presidencia; el D.F.L. Nº 294, de 1960; el oficio circular Nº 26 de 2003, de los Ministros de Hacienda y de Interior, y la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+Que los vehículos de la Subsecretaría de Agricultura y del Servicio Agrícola y Ganadero que se individualizarán, han sido asignados como vehículos de respaldo o de reemplazo para la señora Ministra de Agricultura y del señor Subsecretario de esta Secretaría de Estado, para realizar diversas actividades en el cumplimiento de sus funciones, tales como asistir a reuniones, actos, ceremonias dentro y fuera de la ciudad de Santiago, concurrencia al Honorable Congreso Nacional de dichas autoridades Ministeriales, trasladar personal para participar en las actividades legislativas y para el desarrollo de las actividades operativas del Ministerio de Agricultura.
+Que de acuerdo al artículo 3º, inciso 3º del decreto ley Nº 799, de 1974, no estarán obligados a llevar el distintivo estatal los vehículos asignados a los Ministros de Estado y Subsecretarios.
+Que de acuerdo al artículo 4º, inciso 4º, tampoco regirá la exigencia del disco fiscal, respecto a vehículos expresamente exceptuados mediante decreto fundado del Ministerio de Agricultura.
+Que estos vehículos podrán circular en horario inhábil y en días sábado, domingo y festivos,
+Decreto:
