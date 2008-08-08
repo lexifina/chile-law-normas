@@ -1,0 +1,1 @@
+Artículo cuarto.- En el evento que transcurrido el plazo indicado en el artículo tercero precedente existieren saldos o remanentes de los contingentes que se indican en el artículo primero del presente decreto respecto de Costa Rica o El Salvador, dichos saldos o remanentes podrán ser importados desde cualquier origen.
