@@ -1,0 +1,1 @@
+Artículo tercero.- Los contingentes arancelarios mencionados en el artículo primero y en el artículo segundo del presente decreto deberán ser utilizados en la importación de las referidas mercancías antes del día 1 de octubre de cada año, en la forma y condiciones que establezca el Servicio Nacional de Aduanas en conformidad con lo dispuesto en el artículo 3º de la ley Nº 19.897.
