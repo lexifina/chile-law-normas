@@ -1,0 +1,3 @@
+FIJA ESTABLECIMIENTOS RURALES DE DESEMPEÑO DIFÍCIL DE ATENCIÓN PRIMARIA DE SALUD, PERÍODO 2008 A 2012
+Núm. 116.- Santiago, 30 de noviembre de 2007.- Visto: lo dispuesto en los artículos 28 y 30 de la ley Nº 19.378; en los artículos 77 a 81 del Reglamento de Carrera Funcionaria del Personal Regido por el Estatuto de Atención Primaria de Salud Municipal, contenido en el decreto Nº1.889 de 1995, del Ministerio de Salud; en los artículos 4º y 7º DFL Nº 1 de 2005, del Ministerio de Salud y teniendo presente las facultades que me confiere el artículo 32 Nº6 de la Constitución Política de la República,
+Decreto:
