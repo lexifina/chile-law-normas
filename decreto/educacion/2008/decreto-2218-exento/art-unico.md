@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico las Cabrías del Pique Arenas Blancas, correspondientes al Pique Nº 1 y Pique Nº 2, ubicadas en la Comuna de Coronel, Provincia de Concepción, VIII Región del Biobío.
+El área protegida comprende el polígono marcado con los literales A, B, C, D, E, F, G, H, I, J, K, L, M, N, Ñ, O, P, Q, R, S, A, en el plano adjunto, que forma parte del presente decreto.
