@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la Locomotora Diesel DT-4001, ubicada en la Estación de Ferrocarriles de Talca, Comuna y Provincia de Talca, VII Región del Maule, de propiedad de la Empresa Ferrocarril del Pacífico S.A.
