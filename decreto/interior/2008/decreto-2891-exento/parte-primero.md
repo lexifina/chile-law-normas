@@ -1,0 +1,1 @@
+Artículo primero: Declárase Duelo Nacional, por tres días, a contar de la fecha del presente Decreto, con motivo del fallecimiento de S.E. el Presidente de la Cámara de Diputados, H. Diputado don Juan Bustos Ramírez.
