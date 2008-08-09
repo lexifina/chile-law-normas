@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo Nº 716, del Ministerio de Educación, de 17 de octubre de 1990, que declaró Monumento Nacional en la categoría de Monumento Histórico las ruinas del Pueblo Pampa Unión, ubicado en la comuna de Sierra Gorda, provincia de Antofagasta, II Región de Antofagasta, en el sentido de reemplazar el inciso segundo del artículo único, por el siguiente:
+"Los límites del Monumento Histórico corresponden al polígono señalado con las letras A, B, C, D, A, del plano adjunto de fecha 23 de abril de 2008, que forma parte del presente decreto.".
