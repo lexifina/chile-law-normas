@@ -1,0 +1,1 @@
+Artículo séptimo: Sin perjuicio de lo indicado en los artículos anteriores, el desarrollo de la asignación presupuestaria comprenderá la ejecución de todos los actos jurídicos necesarios y la celebración de contratos, que sean precisos para implementar las líneas y actividades antes indicadas.
