@@ -1,0 +1,8 @@
+Artículo sexto: Para la implementación de las líneas de acción definidas en los artículos anteriores, el Ministerio de Educación podrá utilizar los recursos contemplados en la asignación presupuestaria en las siguientes acciones:
+a) Encomendar el diseño, elaboración e impresión de materiales para la información y difusión de la implementación del régimen de Subvención Escolar Preferencial.
+b) Adquirir, encargar el bodegaje y distribuir los recursos materiales necesarios para la implementación del Régimen de Subvención Escolar Preferencial.
+c) Contratar servicios para el desarrollo de jornadas, seminarios y talleres de capacitación con la participación de sostenedores, docentes, jefes o administradores de Departamentos de Educación Municipal o de las Corporaciones Municipales, directores de establecimientos educacionales, supervisores del Ministerio de Educación y especialistas sobre la materia.
+d) Contratar la difusión de la puesta en marcha y de las buenas prácticas asociadas al Régimen de Subvención Escolar Preferencial.
+e) Contratar la ejecución de estudios para la evaluación del proceso de desarrollo y resultados de la ejecución del Programa de Apoyo a la Implementación de la Subvención Escolar Preferencial.
+f) Celebrar convenios para la coordinación con instituciones y/u organismos, tanto públicos como privados, sobre el funcionamiento y desarrollo de la Subvención Educacional Preferencial.
+g) Contratar asesorías, asistencias técnicas y servicios necesarios para la ejecución de las líneas de acción de la asignación presupuestaria para el Apoyo a la Implementación de la Subvención Escolar Preferencial señaladas en este decreto.
