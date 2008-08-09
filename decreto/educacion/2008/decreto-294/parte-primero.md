@@ -1,0 +1,1 @@
+Artículo primero: Determínense por el presente acto administrativo las actividades a financiar en el marco de la asignación presupuestaria de Apoyo a la Implementación de la Subvención Escolar Preferencial.

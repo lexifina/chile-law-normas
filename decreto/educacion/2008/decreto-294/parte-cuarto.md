@@ -1,0 +1,9 @@
+Artículo cuarto: La línea de acción correspondiente a Difusión e Información para la Implementación de la Subvención Escolar Preferencial tiene por objeto que el Ministerio de Educación provea de una información completa, actualizada y óptima dirigida, especialmente, a los distintos actores del sistema educacional y a la comunidad en general, sobre el funcionamiento del régimen de la Subvención Escolar Preferencial, creado por la ley Nº 20.248. Serán objetivos específicos de esta línea de acción, los siguientes:
+a) Informar y difundir sobre la determinación de la clasificación de los establecimientos educacionales, conforme a la ley Nº 20.248.
+b) Informar y difundir sobre los criterios que deberán seguir los sostenedores de los establecimientos educacionales para la elaboración de los planes de mejoramiento educativo, su cumplimiento, evaluaciones y sus resultados.
+c) Informar y difundir a los sostenedores de los establecimientos educacionales sobre las normas e instrucciones que deberán seguir para un adecuado uso de los recursos que se transferirán en virtud de la aplicación de la ley Nº20.248.
+d) Informar y difundir a los sostenedores,
+establecimientos educacionales y comunidades educativas las nóminas de las Personas o Entidades Pedagógicas y Técnicas de Apoyo inscritas en el registro.
+e) Informar y difundir sobre los beneficios de la Subvención Escolar Preferencial, los requisitos para impetrarla y las buenas
+prácticas asociadas a la implementación de dicho régimen de Subvención Escolar Preferencial.
+Para el logro de los objetivos específicos señalados, se diseñará e implementará un plan permanente de información y difusión del régimen de Subvención Escolar Preferencial, que facilite la incorporación y mantención de los establecimientos educacionales al referido régimen y la adecuada información a todos los actores del sistema educativo.
