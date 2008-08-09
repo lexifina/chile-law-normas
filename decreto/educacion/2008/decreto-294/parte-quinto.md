@@ -1,0 +1,1 @@
+Artículo quinto: La línea de acción correspondiente a Desarrollo de Estudios y Seguimiento de la Implementación de la Subvención Escolar Preferencial tiene por objeto el diagnóstico, evaluación y seguimiento de la ejecución de la Subvención Escolar Preferencial. Para estos efectos, se requiere contar con estudios asociados a su implementación y resultados en el sistema escolar.
