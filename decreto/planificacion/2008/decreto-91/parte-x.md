@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 6 de junio de 2008, la renuncia voluntaria presentada por don Andrés Montupil Inaipil, RUT Nº 7.279.636-5, Profesional, Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación de la Araucanía (Temuco).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
