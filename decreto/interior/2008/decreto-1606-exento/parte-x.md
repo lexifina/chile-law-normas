@@ -1,0 +1,4 @@
+1.- Autorízase a la entidad denominada "Consejo Nacional de Protección a la Ancianidad", CONAPRAN, para efectuar una Colecta Pública Nacional el día viernes 10 de octubre de 2008.
+2.- Las utilidades, producto de esta colecta, serán destinadas a atender las necesidades de los adultos mayores de escasos recursos del país tales como: alimentos, medicamentos, insumos médicos, mantención de equipos, infraestructura de hogares y centros abiertos, vestuario de adultos mayores, ropa de cama, etc.
+4.- La referida institución deberá remitir al Ministerio del Interior, dentro del plazo de sesenta días, contados desde la fecha de realización de la colecta, un informe detallado y documentado de los ingresos obtenidos y de su inversión.
+5.- La autorización que se concede mediante el presente decreto exento a la entidad recurrente, la obliga a cumplir con las disposiciones que establece el decreto Nº 955, de fecha 03.06.74.
