@@ -1,0 +1,1 @@
+Artículo 8. Aprobado el crédito por las instancias correspondientes, su entrega se efectuará una vez que se encuentren totalmente formalizados los documentos respectivos y constituidas las garantías exigidas.
