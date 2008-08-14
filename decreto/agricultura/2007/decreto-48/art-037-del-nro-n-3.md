@@ -1,1 +1,0 @@
-Artículo 37.- Las instituciones financieras deberán proporcionar toda la información y antecedentes necesarios para efectuar una evaluación cuantitativa y cualitativa del uso de los recursos para la catástrofe y las bases de datos que INDAP requiera al efecto.

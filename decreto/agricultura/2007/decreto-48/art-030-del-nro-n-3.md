@@ -1,1 +1,0 @@
-Artículo 30.- El monto máximo de crédito que podrán otorgar las instituciones financieras a cada una de las personas naturales o jurídicas que acrediten ser damnificados no podrá superar las 1.000 UF.

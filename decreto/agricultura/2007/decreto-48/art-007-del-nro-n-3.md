@@ -1,1 +1,0 @@
-Artículo 7.- La administración delegada de los recursos para la catástrofe establecida mediante contratos tendrá un plazo de diez años a contar de la fecha de la entrega de los recursos, el que incluirá tanto el período de colocación como el de recuperación de los créditos otorgados.
