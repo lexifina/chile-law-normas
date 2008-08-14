@@ -1,1 +1,0 @@
-Artículo 15.- Al monto adjudicado sólo podrán imputarse las pérdidas que superen el porcentaje que haya sido estimado en la oferta por la respectiva institución financiera y hasta el doble de la misma.
