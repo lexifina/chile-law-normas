@@ -1,0 +1,2 @@
+1.- Desestímase el Reclamo de Ilegalidad interpuesto por don Alberto Nicolás Moller Opazo, en representación de la sociedad Agrícola Global Organics S.A., en contra del oficio Nº2.642 de 2 de mayo de 2008, de la Jefe del Departamento de Rentas Municipales, por las razones expuestas en el informe Nº400 de 30 de julio de 2008, del Director Jurídico.
+2.- Notifíquese a la reclamante personalmente o por cédula dejada en su domicilio por intermedio de la oficina de partes.
