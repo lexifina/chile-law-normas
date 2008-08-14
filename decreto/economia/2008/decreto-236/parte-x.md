@@ -1,0 +1,2 @@
+Aceptáse, la renuncia voluntaria, a contar del 1 de mayo de 2008, presentada por don Renato Agurto Vargas (RUT Nº 06.548.195-2), al cargo de Secretario Regional Ministerial de Economía de la Región de Antofagasta, grado 05° EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Agurto Vargas, no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
