@@ -1,0 +1,2 @@
+4° Para los efectos de lo dispuesto en el
+Artículo 19 de la Ley Nº 16.282 sobre Sismos y Catástrofes, se tomará como fecha de la catástrofe el día 16 de agosto de 2007, fecha de dictación de los decretos Nos 891 y 892, ambos de 2007, del Ministerio del Interior. Los medianos agricultores beneficiarios de este decreto sólo podrán optar a los recursos destinados para la catástrofe dentro del plazo establecido precedentemente.
