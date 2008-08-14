@@ -1,0 +1,1 @@
+5º Los gastos que se originen en el otorgamiento del crédito deberán ser cargados al Subtítulo 32, Ítem 04 Asignación 005 del Presupuesto de Indap. Para tales efectos, la Presidenta de la República podrá disponer el traspaso de los recursos necesarios, de conformidad con el artículo 9° de la Ley N° 16.282.
