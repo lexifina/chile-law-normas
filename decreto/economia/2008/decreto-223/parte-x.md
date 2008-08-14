@@ -1,0 +1,2 @@
+Aceptáse, la renuncia voluntaria, a contar del 1 de abril de 2008, presentada por doña Antonieta Rodríguez Subiabre (RUT Nº 10.380.645-3), al cargo de Secretaria Regional Ministerial de Economía de la Región de Tarapacá, grado 05° EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que la Sra. Rodríguez Subiabre, no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
