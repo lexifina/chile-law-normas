@@ -1,0 +1,1 @@
+1.- Déjase sin efecto, para todos los efectos legales, por las razones expuestas en el oficio Nº 1.438, de 04.08.08, singularizado en la letra c) de los Vistos, mi resolución exenta Nº 48, de 25.03.08, que constituyó el Primer Llamado a Postulación 2008 del Programa de Atención Especial a los Adultos Mayores, en las comunas de Punta Arenas y Natales.
