@@ -1,1 +1,0 @@
-Artículo 17.- Para los efectos del presente Reglamento, la pérdida de cartera corresponderá al resultado de la siguiente fórmula: Cambio de provisiones más castigos menos recuperaciones de castigo. Si la pérdida de cartera efectiva superare a la indicada en el Contrato de Administración, se utilizará esta última para efectos del cálculo del excedente del proyecto.
