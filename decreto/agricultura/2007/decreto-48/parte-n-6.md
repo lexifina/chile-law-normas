@@ -1,1 +1,0 @@
-6º Para los efectos de lo dispuesto en el artículo 19 de la ley Nº 16.282, sobre Sismos y Catástrofes, se tomará como fecha de la catástrofe el día 16 de agosto de 2007, fecha de dictación de los decretos Nºs. 891 y 892, ambos de 2007, del Ministerio del Interior.
