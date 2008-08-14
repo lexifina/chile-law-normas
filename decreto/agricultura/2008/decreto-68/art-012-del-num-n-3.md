@@ -1,0 +1,1 @@
+Artículo 12. El Jefe de Área y la Dirección Regional, en su caso, será responsable de gestionar la cobranza de los créditos otorgados en su jurisdicción, en conformidad a las instrucciones que imparta el Director Nacional.

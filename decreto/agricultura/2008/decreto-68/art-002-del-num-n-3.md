@@ -1,0 +1,2 @@
+Artículo 2. Serán beneficiarios de los recursos destinados para la catástrofe los medianos agricultores que sean personas naturales o jurídicas con giro agrícola, cuyas ventas anuales no superen las 50.000 Unidades de Fomento, que acrediten que desarrollan tal actividad en alguna de las regiones, provincias o comunas declaradas en zona de catástrofe. Se excluyen de la aplicación de esta reglamentación a los beneficiarios de Indap, quienes en esa calidad acceden en forma permanente a
+créditos, asistencia técnica y otros incentivos establecidos en su Ley Orgánica.
