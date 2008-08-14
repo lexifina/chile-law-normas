@@ -1,1 +1,0 @@
-Artículo 8.- La entrega de los fondos contratados en administración delegada se efectuará a las instituciones financieras mediante depósitos a plazo. El monto de dichos depósitos podrá ser expresado en pesos o unidades de fomento y devengarán intereses en favor de INDAP, de acuerdo a las condiciones establecidas en el Contrato de Administración.

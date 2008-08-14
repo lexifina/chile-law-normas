@@ -1,1 +1,0 @@
-Artículo 12.- Los medianos agricultores a que se refiere el párrafo 1, del numeral 2º de este decreto, sólo podrán optar a los recursos para la catástrofe dentro del plazo establecido en el artículo 19 de la ley Nº 16.282.
