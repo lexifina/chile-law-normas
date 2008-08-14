@@ -1,4 +1,0 @@
-Artículo 19.- Se entenderá por períodos para la administración de los recursos para la catástrofe, los siguientes:
-Período de Colocación: Corresponde al plazo determinado para la colocación de créditos con cargo a los recursos adjudicados. Una vez terminado el período de colocación, no podrán realizarse más operaciones con cargo a tales recursos. En todo caso, el plazo de estas operaciones no podrá exceder la fecha en que se extinga el plazo de la administración de los recursos para la catástrofe. Este período no podrá superar el 16 de agosto del año 2008.
-Período de Recuperación: Corresponde al tiempo de recuperación de las operaciones aún vigentes después de terminado el período de colocación.
-En ningún caso el período de colocación más el período de recuperación podrá exceder de diez años, contados desde la fecha de la total tramitación de la resolución que aprueba el contrato de administración.
