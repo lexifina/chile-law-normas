@@ -1,1 +1,0 @@
-Artículo 31.- El plazo mínimo y máximo de los créditos, la estructura de pago de las operaciones para el otorgamiento de los mismos, sus condiciones y plazos de gracia serán determinados por la institución financiera, teniendo en cuenta que el plazo de término de la administración delegada de los recursos para la catástrofe será de diez años.
