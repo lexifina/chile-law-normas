@@ -1,0 +1,4 @@
+AUTORIZA COLECTA REGIONAL A LA CORPORACIÓN AGRUPACIÓN DE PADRES Y AMIGOS POR LA INTEGRACIÓN DEL TRISÓMICO 21 (SÍNDROME DE DOWN)
+Núm. 565 exenta.- Concepción, 7 de agosto de 2008.- Considerando: La carta N° 6, de agosto 2008, de la Corporación Agrupación de Padres y Amigos por la Integración del Trisómico 21 (Síndrome de Down).
+Vistos: Lo dispuesto en la ley N° 10.262, de 1952; ley N°16.436, de 1966; decreto del Ministerio del Interior N° 955, publicado en el Diario Oficial del 24 de junio de 1974; modificado por el decreto supremo del Ministerio del Interior N° 1.309, publicado en el Diario Oficial de 21 de septiembre de 1974; la facultad que me otorga el decreto supremo del Ministerio del Interior N° 969, publicado en el Diario Oficial de 22 de agosto de 1975, y lo señalado en la resolución N° 520, de 1996, de la Contraloría General de la República,
+Resuelvo:
