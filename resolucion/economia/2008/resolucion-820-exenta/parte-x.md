@@ -1,1 +1,0 @@
-Por resolución exenta Nº 820, de 31 de marzo de 2008, otórgase un plazo de 30 días hábiles, contados desde la fecha de la presente resolución, para publicar en el Diario Oficial el extracto de la resolución Nº 4.030, de 2005, de esta Subsecretaría, que autorizó a GIOVANNI FRANCISCO ARANCIBIA FUENTES, para continuar desarrollando actividades pesqueras con la nave "Isla Tabon".
