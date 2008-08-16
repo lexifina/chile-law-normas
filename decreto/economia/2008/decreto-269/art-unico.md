@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria presentada por don Carlos Eduardo Mena Keymer, RUT 5.892.298-6, a contar del 1 de julio de 2008, al cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras.
