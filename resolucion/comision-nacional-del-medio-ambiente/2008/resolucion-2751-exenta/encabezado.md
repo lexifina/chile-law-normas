@@ -1,0 +1,2 @@
+ANTEPROYECTO MODIFICACIÓN DE NORMAS DE EMISIÓN DE MONÓXIDO DE CARBONO (CO), HIDROCARBUROS TOTALES (HCT), HIDROCARBUROS NO METÁNICOS (HCNM), METANO (CH4), ÓXIDOS DE NITROGENO (NOx) Y MATERIAL PARTICULADO (MP), PARA MOTORES DE BUSES DE LOCOMOCIÓN COLECTIVA DE LA CIUDAD DE SANTIAGO
+Por resolución exenta Nº 2.751 de fecha 11 de agosto de 2008, del Director Ejecutivo de la Comisión Nacional del Medio Ambiente, se aprobó el anteproyecto mencionado y se ordenó someterlo a consulta. La misma resolución ordena publicarlo en extracto que es del tenor siguiente:
