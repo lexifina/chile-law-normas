@@ -1,0 +1,2 @@
+1º. Declárase, para los efectos de lo dispuesto en el artículo 101 letra a) del Reglamento Sanitario de los Alimentos, que toda carne de cerdo y sus subproductos que contengan una concentración igual o mayor a 2 picogramos (pg) de dioxina por gramo de grasa, se presume nociva para la salud.
+2º. Comuníquese la presente resolución a todas las Secretarías Regionales Ministeriales de Salud del País, para los efectos de fiscalizar el cumplimiento de lo dispuesto en la presente resolución administrativa, de acuerdo con las normas previstas en el Libro X del Código Sanitario.
