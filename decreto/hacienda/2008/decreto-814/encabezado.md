@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO QUE ESTABLECE BONIFICACIÓN ANUAL A LOS VEHÍCULOS HÍBRIDOS
+Núm. 814.- Santiago, 6 de junio de 2008.- Vistos: Lo dispuesto en el artículo 4 de la ley Nº 20.259, publicada en el Diario Oficial el 25 de marzo de 2008, que .Establece Rebaja Transitoria del Impuesto a las Gasolinas Automotrices y Modifica Otros Cuerpos Legales., y lo establecido en el artículo 32, Nº 6 de la Constitución Política de la República de Chile.
+Considerando: Que con fecha 25 de marzo de 2008, se publicó en el Diario Oficial la ley Nº 20.259, que .Establece Rebaja Transitoria del Impuesto a las Gasolinas Automotrices y Modifica Otros Cuerpos Legales., cuyo artículo 4º número 4 autoriza a la Presidenta de la República a dictar el reglamento correspondiente, el que establecerá el procedimiento de bonificación y las condiciones y los requisitos que deberán acreditar los beneficiarios para solicitar el pago respectivo, el que deberá ser suscrito, además, por el Ministro de Hacienda,
+Decreto:
+Apruébase el siguiente Reglamento que regula la aplicación de la bonificación anual a los vehículos híbridos según el artículo 4º de la ley Nº 20.259:
+REGLAMENTO DE LA LEY QUE ESTABLECE UNA BONIFICACIÓN ANUAL A LOS VEHÍCULOS HÍBRIDOS
