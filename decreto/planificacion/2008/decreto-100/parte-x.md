@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº 20, de 2008, del Ministerio de Planificación, en el sentido de reemplazar el segundo apellido del Consejero, señor Rubén Anselmo Reyes Aymani, que es "Aymani" y no "Ayani", como aparece en el decreto que se corrige.
