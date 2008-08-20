@@ -1,0 +1,1 @@
+Quinto: En el plazo máximo de 10 días a contar de la fecha de publicación del presente decreto, la SEC dictará una resolución que establezca las normas necesarias y convenientes para la implementación del presente mecanismo.
