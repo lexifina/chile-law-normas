@@ -1,0 +1,7 @@
+ORDENA PUBLICACIÓN EN EL DIARIO OFICIAL DE ANEXO DE DECRETO Nº 2.508 EXENTO, DE 2007, QUE APRUEBA OBJETIVOS Y CONTENIDOS ADICIONALES DE FORMACIÓN ARTÍSTICA PARA LOS CURSOS DE 1º Y 2º AÑO DE ENSEÑANZA MEDIA DE LOS ESTABLECIMIENTOS EDUCACIONALES QUE IMPARTEN FORMACIÓN ARTÍSTICA
+Núm. 3.102 exenta.- Santiago, 23 de abril de 2008.- Considerando:
+Que, el decreto exento Nº 2.508, de 2007, del Ministerio de Educación, que aprueba Objetivos y Contenidos Adicionales de Formación Artística para los cursos de 1º y 2º año de Enseñanza Media de los establecimientos educacionales que imparten Formación Artística, fue publicado en el Diario Oficial con fecha 17 de marzo de 2008;
+Que, en dicha oportunidad se omitió la publicación del Anexo que se detalla en el artículo 1º del decreto exento Nº 2.508, de 2007, del Ministerio de Educación;
+Que, corresponde realizar la publicación pertinente del Anexo en el Diario Oficial; y
+Visto: Lo dispuesto en el decreto con fuerza de ley Nº 1, de Educación de 2005, que fija el texto refundido coordinado y sistematizado de la ley Nº 18.962, Orgánica Constitucional de Enseñanza, la ley Nº 18.956, que reestructura el Ministerio de Educación; decreto exento Nº 2.508, de 2007, del Ministerio de Educación, que aprueba Objetivos y Contenidos Adicionales de Formación Artística para los cursos de 1º y 2º año de Enseñanza Media de los establecimientos educacionales que imparten Formación Artística; y la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones,
+Resuelvo:
