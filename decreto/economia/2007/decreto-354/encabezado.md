@@ -1,0 +1,4 @@
+MODIFICA DECRETO QUE CREÓ LA COMISIÓN DEL PROGRAMA PAÍS DE EFICIENCIA ENERGÉTICA
+Núm. 354.- Santiago, 27 de diciembre de 2007.- Visto: Lo dispuesto en los artículos 24, 32 Nº 6 y 33 de la Constitución Política de la República de Chile; la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y el decreto supremo Nº 336, de 2005, del Ministerio de Economía, Fomento y Reconstrucción.
+Considerando: Que la práctica del funcionamiento de la Comisión del Programa País de Eficiencia Energética ha hecho necesario modificar el decreto supremo Nº 336, de 2005, del Ministerio de Economía, Fomento y Reconstrucción.
+Decreto:
