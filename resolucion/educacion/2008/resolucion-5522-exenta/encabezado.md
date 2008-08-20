@@ -1,0 +1,7 @@
+DESIGNA SECRETARIO ABOGADO SUBROGANTE EN EL CONSEJO DE CALIFICACIÓN CINEMATOGRÁFICA
+Núm. 5.522 exenta.- Santiago, 5 de agosto de 2008.- Considerando:
+Que, en virtud de la resolución exenta 09.022, del Ministerio de Educación, de 12 de diciembre de 2006, en cumplimiento del artículo 4 de la ley 19.846, fue proveído el cargo de Secretario Abogado del Consejo de Calificación Cinematográfica.
+Que, el artículo 81, letra b) del DFL Nº 29 de 2005, del Ministerio de Hacienda, que contiene el texto refundido, coordinado y sistematizado del Estatuto Administrativo, dispone que la autoridad podrá establecer un orden de Subrogación distinto, cuando en la unidad no exista otro funcionario que reúna los requisitos necesarios para desempeñar las labores correspondientes.
+Que, por razones impostergables de buen servicio, se hace necesario designar a un subrogante, para el caso de que el titular se encuentre impedido de desempeñar el cargo.
+Visto: Lo dispuesto en la ley Nº 18.956, que estructura el Ministerio de Educación; ley Nº19.846, sobre Calificación de la Producción Cinematográfica; DFL Nº 29 de 2005, de Hacienda, que contiene el texto refundido, coordinado y sistematizado del Estatuto Administrativo; resolución Nº 520 de 1996 de la Contraloría General de la República y resolución exenta Nº 1.096 del Ministerio de Educación, de fecha 26 de enero del 2007 que designa Secretario Abogado Subrogante en el Consejo de Calificación Cinematográfica, que por este acto queda sin efecto,
+Resuelvo:
