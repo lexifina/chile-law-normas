@@ -40,14 +40,8 @@ Corresponde a la identificación presupuestaria en forma separada, de ingresos y
 IV. CLASIFICACION POR INICIATIVAS DE INVERSION
 Corresponde al ordenamiento, mediante asignaciones especiales, de los estudios, proyectos y programas, a que se refieren las iniciativas de inversión, de acuerdo a lo establecido en el inciso 5° del artículo 19 bis del Decreto Ley N° 1.263, de 1975.
 Dichas asignaciones especiales corresponderán al código y nombre que se le asigne en el Banco Integrado de Proyectos (BIP).
-V. CLASIFICACION POR GRADO DE AFECTACION PRESUPUESTARIA
-Corresponde a las instancias previas al devengamiento en la ejecución del presupuesto, que las entidades públicas deberán utilizar e informar con el objeto de conocer el avance en la aplicación de los recursos presupuestarios.
-PREAFECTACION: Corresponde a las decisiones que dan cuenta de intenciones de gasto y sus montos y que no originan obligaciones con terceros, tales como la identificación de iniciativas de inversión, distribución regional de gastos, procesos de selección, solicitud de cotizaciones directas o a través de los sistemas de la Dirección de Compras y Contratación Pública, llamados a licitación y similares.
-AFECTACION: Corresponde a las decisiones que importan el establecimiento de obligaciones con terceros sujetos a los procedimientos de perfeccionamiento que, en cada caso, correspondan, tales como adjudicaciones de contratos o selección de proveedores de bienes y servicios comprendidos en convenios marco suscritos por la Dirección de Compras y Contrataciones Públicas.
-COMPROMISO CIERTO: Corresponde a las decisiones de gasto que, por el avance en su concreción, dan origen a obligaciones recíprocas con terceros contratantes, tales como la emisión de órdenes de compra por la contratación del suministro de bienes o servicios o la ejecución de obras, según corresponda. Se incluyen en esta etapa las obligaciones de carácter legal y contractual asociadas al personal de planta y a contrata.
-COMPROMISO IMPLICITO: Corresponde a aquellos gastos que por su naturaleza o convención, no pasan previamente por alguna de las etapas de afectación antes establecidas y se originan en forma simultánea al devengamiento, como es el caso de los servicios básicos, peajes, permisos de circulación de vehículos y similares.
 CLASIFICADOR DE INGRESOS Y GASTOS
-2. Apruébase el siguiente Clasificador de Ingresos y Gastos, que para los efectos de la ejecución presupuestaria e información mensual pertinente, deberán utilizar todos los organismos del sector público, a que se refiere el decreto ley N° 1.263, de 1975.
+2.Apruébase el siguiente Clasificador de Ingresos y Gastos, que para los efectos de la ejecución presupuestaria e información mensual pertinente, deberán utilizar todos los organismos del sector público, a que se refiere el decreto ley N° 1.263, de 1975.
 Subt. Item Asig.
 INGRESOS
 01 IMPUESTOS
@@ -72,7 +66,6 @@ Subt. Item Asig.
 001 Tabacos, Cigarros y Cigarrillos
 002 Derechos de Explotación ENAP
 003 Gasolinas, Petróleo Diesel y Otros
-01 03 004 Derechos de Extracción Ley de Pesca
 04 Impuestos a los Actos Jurídicos
 05 Impuestos al Comercio Exterior
 001 Derechos Específicos de
@@ -279,8 +272,6 @@ el Código del Trabajo
 002 Dieta Parlamentaria
 003 Dietas a Juntas, Consejos
 y Comisiones
-004 Prestaciones de Servicios
-en Programas Comunitarios.
 22 BIENES Y SERVICIOS DE CONSUMO
 01 Alimentos y Bebidas
 001 Para Personas
@@ -375,8 +366,6 @@ Infantiles
 009 Servicios de Pago y Cobranza
 010 Servicios de Suscripción y
 Similares.
-011 Servicios de Producción y
-Desarrollo de Eventos.
 999 Otros
 09 Arriendos
 001 Arriendo de Terrenos
@@ -442,15 +431,12 @@ Preventivos
 005 Subsidios de Reposo Maternal y
 Cuidado del Niño
 006 Subsidio de Cesantía
-012 Aporte Familiar Permanente de marzo
 03 Prestaciones Sociales del
 Empleador
 001 Indemnización de Cargo Fiscal
 002 Beneficios Médicos
 003 Fondo Retiro Funcionarios
 Públicos Ley Nº 19.882
-004 Otras indemnizaciones
-012 Aporte Familiar Permanente de marzo
 24 TRANSFERENCIAS CORRIENTES
 01 Al Sector Privado
 02 Al Gobierno Central
@@ -835,8 +821,7 @@ MUNICIPAL - ART. 38 DL. N° 3.063, de 1979
 Comprende el ingreso por concepto de la
 participación que se determine del "Fondo
 Común Municipal", en conformidad a lo
-dispuesto en el artículo 38 del DL.
-N° 3.063, de 1979.
+dispuesto en el artículo 38 del DL. N° 3.063, de 1979.
 Comprende las siguientes asignaciones:
 001 Participación Anual
 002 Compensaciones Fondo Común Municipal
@@ -1224,23 +1209,6 @@ fallos, audiencias, reuniones y
 sesiones, y la entrega de fondos para
 fines específicos, de acuerdo con las
 disposiciones legales vigentes
-004 Prestaciones de Servicios en
-Programas Comunitarios
-Comprende la contratación de
-personas naturales sobre la
-base de honorarios, para la
-prestación de servicios
-ocasionales y/o transitorios,
-ajenos a la gestión administrativa
-interna de las respectivas
-municipalidades, que estén
-directamente asociados al
-desarrollo de programas en
-beneficio de la comunidad, en
-materias de carácter social,
-cultural, deportivo, de
-rehabilitación o para enfrentar
-situaciones de emergencia
 22 BIENES Y SERVICIOS DE CONSUMO
 Comprende los gastos por adquisiciones de
 bienes de consumo y servicios no
@@ -1811,14 +1779,6 @@ servicios nacionales e internacionales
 de información por medios
 electrónicos de transmisión de datos,
 textos o similares.
-011 Servicios de Producción y Desarrollo
-de Eventos
-Son los gastos por concepto de
-contratación de personas jurídicas,
-para la producción y desarrollo integral
-de eventos sociales, culturales
-y deportivos, que realizan en beneficio
-de la comunidad las municipalidades.
 999 Otros
 Son los gastos por concepto de otros
 servicios generales no contemplados
@@ -2080,7 +2040,6 @@ Considera las siguientes asignaciones:
 002 Beneficios Médicos
 003 Fondo Retiro Funcionarios Públicos
 Ley Nº 19.882.
-004 Otras indemnizaciones
 24 TRANSFERENCIAS CORRIENTES
 Comprende los gastos correspondientes a
 donaciones u otras transferencias
@@ -2835,11 +2794,3 @@ el Código del Trabajo
 003 Dietas a Juntas, Consejos y Comisiones
 5. Las clasificaciones establecidas en el presente decreto regirán a contar del 1° de enero del año 2005.
 6. Declárese que no obstante las asignaciones generales fijadas expresamente en el clasificador de ingresos y gastos del presente decreto, las Municipalidades y servicios incorporados a la gestión municipal, por aplicación del D.F.L. (I) N° 1-3.063, de 1980 y Ley N° 18.096, continuarán utilizando, para los efectos de ejecución e información presupuestaria, las clasificaciones establecidas en el D. (H) N° 1.256, del 28 de diciembre de 1990 con sus modificaciones, hasta el 31 de diciembre de 2007.
-7.- Sin perjuicio de lo anterior, las municipalidades, para efectos de la formulación, ejecución e información del presupuesto, deberán, a contar del ejercicio 2010, desagregarlo distinguiendo las siguientes áreas de gestión: 01 Gestión Interna; 02 Servicios a la Comunidad; 03 Actividades Municipales; 04 Programas Sociales; 05 Programas Recreacionales y 06 Programas Culturales. Lo anterior, con estricta sujeción al presente clasificador y al presupuesto aprobado.
-Para realizar la referida desagregación, se considerarán las siguientes distinciones de gastos por área:
-01 Gestión Interna: comprende todo el gasto relativo a la operación y funcionamiento del municipio, incluidas las adquisiciones de activos no financieros y las iniciativas de inversión requeridas para su operación y funcionamiento. Además, se incluirán las transferencias al Fondo Común Municipal y otras a que esté obligada legalmente la entidad, como también los aportes destinados a cubrir la operación de los servicios incorporados a la gestión municipal.
-02 Servicios a la Comunidad: comprende todos los gastos relacionados con el funcionamiento y la mantención de los bienes y servicios directamente vinculados con la administración de los bienes nacionales de uso público, de cargo del municipio. Incluye también los gastos relativos a dichos bienes por concepto de iniciativas de inversión de beneficio municipal; los aportes a los servicios incorporados y las subvenciones que decidan otorgar a entidades públicas o privadas.
-03 Actividades Municipales: comprende los gastos en bienes y servicios que, incluidos dentro de la función municipal, se efectúan con motivo de la celebración y/o realización de festividades, aniversarios, inauguraciones y similares que el municipio defina como de interés común en el ámbito local.
-04 Programas Sociales: comprende todo gasto ocasionado por el desarrollo de acciones realizadas directamente por el municipio con el objeto de mejorar las condiciones materiales de vida y el bienestar social de los habitantes de la respectiva comuna. Incluye las subvenciones que, con igual finalidad, acuerde entregar a entidades públicas o privadas, como también las iniciativas que resuelva llevar a cabo en fomento productivo y desarrollo económico local.
-05 Programas Recreacionales: comprende todo gasto vinculado con las actividades y/o iniciativas ejecutadas directamente por el municipio, con la finalidad de fomentar las disciplinas deportivas, de recreación, turismo y entretenimiento de la comunidad local. Incluye las subvenciones a entidades públicas o privadas que otorgue con igual propósito.
-06 Programas Culturales: comprende todo gasto relacionado con el desarrollo de iniciativas que ejecute directamente el municipio, orientadas al fomento y difusión de la cultura y de las artes entre los habitantes de la comuna. Incluye las subvenciones a entidades públicas o privadas que conceda con la misma finalidad.
