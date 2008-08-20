@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, en calidad de subrogante del Secretario Abogado del Consejo de Calificación Cinematográfica a don Sebastián Habib Pío Lues Díaz, Cédula Nacional de Identidad Nº 13.922.855-3, abogado, a contrata de la Subsecretaría de Educación, asimilado a grado 4 de la EUS, quien podrá asumir sin que la presente resolución se encuentre totalmente tramitada.
