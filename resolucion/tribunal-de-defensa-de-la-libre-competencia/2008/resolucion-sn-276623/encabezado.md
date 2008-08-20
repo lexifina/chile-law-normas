@@ -1,0 +1,2 @@
+CONSULTA DE GLR CHILE LIMITADA Y OTROS SOBRE PARTICIPACIÓN EN LOS CONCURSOS PÚBLICOS PARA LA RENOVACIÓN DE CONCESIONES DE RADIODIFUSIÓN
+En los autos Rol NC Nº 295-08, caratulados "Consulta de GLR Chile Limitada y otros sobre participación en los concursos públicos para la renovación de concesiones de radiodifusión" el Tribunal de Defensa de la Libre Competencia, con fecha doce de agosto de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
