@@ -1,0 +1,1 @@
+Modifícase el número 1, de la resolución exenta N° 2.526 (V. y U.), de fecha 17 de abril de 2008, modificada por resolución Ex. N° 4.120, del 19 de junio de 2008, en el sentido de reemplazar el monto del subsidio allí señalado por 590 UF de subsidio para cada beneficiario.
