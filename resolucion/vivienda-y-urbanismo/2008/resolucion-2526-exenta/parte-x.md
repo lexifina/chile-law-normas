@@ -1,4 +1,4 @@
-1. Exímese de los requisitos indicados en los títulos III, IV y V del D.S. N° 174/2005, y asígnase directamente 369 Subsidios del Fondo Solidario de Vivienda en la modalidad de construcción por un monto de 520 UF cada uno, para financiar 4 proyectos calificados como casos de emergencia, destinados a familias de la comuna de Tocopilla cuyas viviendas resultaron destruidas a raíz del sismo a que se refiere el considerando anterior y que se singularizan en la siguiente nómina:
+1. Exímese de los requisitos indicados en los títulos III, IV y V del D.S. N° 174/2005, y asígnase directamente 369 Subsidios del Fondo Solidario de Vivienda en la modalidad de construcción por un monto de 590 UF cada uno, para financiar 4 proyectos calificados como casos de emergencia, destinados a familias de la comuna de Tocopilla cuyas viviendas resultaron destruidas a raíz del sismo a que se refiere el considerando anterior y que se singularizan en la siguiente nómina:
 PROYECTO POBLACION VILLA LOS ANDES
 N° CALLE O PASAJE Nº NOMBRE PROPIETARIO RUT
 1 CALLE SEPTIMO 2815 FERNANDO
