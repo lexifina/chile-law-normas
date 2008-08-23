@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Materia de Prevención del Robo, Excavación Clandestina e Importación y Exportación Ilícitas de Bienes Culturales, entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito en Beijing, el 14 de abril de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
