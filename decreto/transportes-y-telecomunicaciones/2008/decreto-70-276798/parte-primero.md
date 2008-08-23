@@ -1,0 +1,1 @@
+Artículo primero: Créase una Comisión Asesora del Ministro de Transportes y Telecomunicaciones, en materias marítimas y portuarias, en adelante la Comisión Asesora, cuyos objetivos, composición, organización y funciones se especifican en los artículos siguientes.
