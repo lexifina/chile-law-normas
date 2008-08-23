@@ -1,0 +1,1 @@
+Artículo cuarto: La Comisión sesionará cuando la convoque su presidente por propia iniciativa, cuando la convoque el Ministro de Transportes y Telecomunicaciones, o a petición de dos o más de sus miembros. En las reuniones de la Comisión, participarán, los miembros de la Comisión, el Secretario Ejecutivo, en carácter de invitado permanente y personas a las que invite la Comisión.

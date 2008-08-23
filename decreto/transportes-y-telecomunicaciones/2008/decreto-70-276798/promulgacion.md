@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- "Por orden de S.E. la Presidenta de la República".- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.- José Goñi Carrasco, Ministro de Defensa Nacional.- Hugo Lavados Montes, Ministro de Economía, Fomento y Reconstrucción.- Andrés Velasco Brañes, Ministro de Hacienda.- Sergio Bitar Chacra, Ministro de Obras Públicas.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Roberto Vásquez Díaz, Jefe Depto. Administrativo (S).
