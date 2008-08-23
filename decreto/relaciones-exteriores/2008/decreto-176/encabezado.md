@@ -1,0 +1,7 @@
+PROMULGA EL ACUERDO PARA EL OTORGAMIENTO RECÍPROCO DE PERMISOS DE TRABAJO A FAVOR DE LOS DEPENDIENTES DE AGENTES DIPLOMÁTICOS, FUNCIONARIOS CONSULARES Y PERSONAL TÉCNICO ADMINISTRATIVO DE MISIONES DIPLOMÁTICAS Y CONSULARES ACREDITADOS EN EL OTRO PAÍS Y SUS ANEXOS ENTRE EL GOBIERNO DE LA REPÚBLICA DE CHILE Y EL GOBIERNO DE LOS ESTADOS UNIDOS MEXICANOS Y EL ACUERDO QUE LO CORRIGE
+Núm. 176.- Santiago, 2 de julio de 2008.- Vistos : Los artículos 32, Nº 15, y 54, N° 1), inciso primero, de la Constitución Política de la República.
+Considerando:
+Que con fecha 15 de mayo de 2007, el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos suscribieron, en Santiago, el Acuerdo para el Otorgamiento Recíproco de Permisos de Trabajo a Favor de los Dependientes de Agentes Diplomáticos, Funcionarios Consulares y Personal Técnico Administrativo de Misiones Diplomáticas y Consulares Acreditados en el otro País y sus Anexos, y adoptaron por Cambio de Notas, fechadas en Santiago, el 24 de mayo y el 20 de septiembre de 2007, el Acuerdo que lo corrige.
+Que dicho Acuerdo y el que lo corrige fueron aprobados por el H. Congreso Nacional, según consta en el oficio N° 7.507, de 11 de junio de 2008, de la Honorable Cámara de Diputados.
+Que se dio cumplimiento a lo dispuesto en el artículo 7 del primero de los Acuerdos y, en consecuencia, ambos instrumentos internacionales entrarán en vigor internacional el 25 de julio de 2008.
+Decreto:
