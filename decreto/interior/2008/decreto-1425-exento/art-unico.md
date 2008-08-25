@@ -50,7 +50,7 @@ Modelo : Terrano D Cabina 4x4 2.5
 Color : Blanco
 Año : 2008
 Motor : YD25240197A
-Chasis : JN1CPUD22Z0090110
+Chasis : JN1CPUD22Z0089110
 I.N.R.V.M. : BHFP 99-2
 Placa Única : BH FP 99-2
 g) Vehículo : Camioneta
@@ -61,4 +61,4 @@ Año : 2008
 Motor : YD25242176A
 Chasis : JN1CPUD22Z0089583
 I.N.R.V.M. : BDLJ 56-7
-Placa Única : BH FP 98-4
+Placa Única : BH FP 98-4 D.O. 07.07.2008
