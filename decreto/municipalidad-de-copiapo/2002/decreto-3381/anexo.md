@@ -8,8 +8,7 @@ Artículo 2. Área Territorial. El área territorial de la presente Ordenanza es
 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19- 20-21-22-23-24-25-26-27-28-29-30-31-32-33-34-35-36-1.
 Conforme a lo dispuesto en el Artículo 2.1.10. de la Ordenanza General de Urbanismo y Construcciones, la descripción de los puntos y tramos del Límite Urbano se indican en el Artículo 6 de la presente Ordenanza y se grafican en el Plano PRC.Co-01.
 Artículo 3. Disposiciones Legales. Todas aquellas materias atingentes al desarrollo urbano, que no se encuentran reglamentadas por las disposiciones de la presente Ordenanza, se regirán por la Ley General de Urbanismo y Construcciones, por la Ordenanza General de Urbanismo y Construcciones y por las disposiciones legales y reglamentarias vigentes sobre la materia, Incluyendo las Áreas de Restricción y las normas referidas a infraestructura, aeropuertos, cursos de agua, medio ambiente natural u otros elementos significativos.
-Artículo 4. Responsabilidades Administrativas.
-De conformidad a la Ley General de Urbanismo y Construcciones, corresponderá al Director de Obras Municipales de Copiapó, la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo de Atacama, la supervigilancia de su cumplimiento y la interpretación técnica de sus normas.
+Artículo 4. Responsabilidades Administrativas. De conformidad a la Ley General de Urbanismo y Construcciones, corresponderá al Director de Obras Municipales de Copiapó, la responsabilidad en la aplicación de las normas de la presente Ordenanza y a la Secretaría Regional Ministerial de Vivienda y Urbanismo de Atacama, la supervigilancia de su cumplimiento y la interpretación técnica de sus normas.
 De acuerdo a lo estipulado en el Artículo 10 de la Ley General de Urbanismo y Construcciones, el Asesor Urbanista de la Municipalidad de Copiapó deberá mantener actualizado el Plan Regulador y elaborar los Planes Seccionales necesarios, debiendo revisar los planos de subdivisión, loteo y urbanización que se presenten a aprobación, para cautelar su concordancia con la presente Ordenanza y normas atinentes.
 Artículo 5. Sanciones. El incumplimiento de las normas de la presente Ordenanza, será sancionado de acuerdo a lo dispuesto en los Artículos 20 al 25 de la Ley General de Urbanismo y Construcciones.
 CAPITULO II
@@ -570,9 +569,7 @@ Camino a Cerro
 Imán, hasta el
 punto 1.
 CAPITULO III
-DEFINICIONES, NORMAS GENERALES SOBRE USOS,
-SUBDIVISION Y OCUPACION DEL SUELO Y SOBRE
-EDIFICACION
+DEFINICIONES, NORMAS GENERALES SOBRE USOS, SUBDIVISION Y OCUPACION DEL SUELO Y SOBRE EDIFICACION
 Párrafo 1. Normas Generales sobre Usos de Suelo.
 Artículo 7. Usos de Suelo. Los usos de suelo permitidos en la Comuna de Copiapó son los señalados en el Artículo 22 de la presente Ordenanza.
 Las edificaciones correspondientes a los distintos usos deberán respetar, además, las disposiciones de la Ley General de Urbanismo y Construcciones y de la Ordenanza General de Urbanismo y Construcciones.
@@ -618,9 +615,9 @@ Artículo 12. Áreas Libres en Edificios Colectivos de Vivienda. En los edificio
 Para efectos de cálculo se considerarán las siguientes áreas libres :
 La superficie no ocupada por construcciones, las terrazas a cualquier nivel y el 50% de la superficie destinada a estacionamientos cubiertos abiertos.
 Artículo 13. Antejardines. En general son opcionales, sin embargo con el objeto de mantener la imagen urbana de la calle, se exigirán en el caso que existan en el mismo costado de la cuadra y en una longitud superior al 50% del largo de ella.
-En estos casos los nuevos edificios deberán consultar un antejardín de 3,0 m. como mínimo, pudiendo aumentarse a voluntad del propietario.
-En la Zona E se exigirá antejardín mínimo de 15 m.
-Los usos de suelo, para cuales se exige agrupamiento de la edificación aislada sin adosamiento, deberán consultar antejardín mínimo de 6 m. a las calles que enfrente el predio.
+En estos casos los nuevos edificios deberán consultar un antejardín de 3.0 m. como mínimo, pudiendo aumentarse a voluntad del propietario.
+Los edificios nuevos, que se emplacen en terrenos que enfrentan Vías Expresas, deberán consultar un antejardín de 15mt como mínimo, pudiendo aumentarse a voluntad del propietario.
+Los usos de suelo, para cuales se exige agrupamiento de la edificación aislada sin adosamiento, deberán consultar antejardín mínimo de 6 m a las calles que enfrente el predio
 Artículo 14. Sistemas de Agrupamiento. La Ordenanza General de Urbanismo y Construcciones, en su Artículo 1.1.2. define tres sistemas de agrupamiento de la edificación:
 Edificación Aislada : Es la que se construye separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos, que se determinen en la Ordenanza General de Urbanismo y Construcciones.
 Edificación Pareada : Es la que corresponde a dos edificaciones emplazadas a partir de un deslinde común, manteniendo una misma línea de fachada, altura y longitud de pareo. Las fachadas no pareadas deberán cumplir con las normas previstas para la edificación aislada.
@@ -650,12 +647,13 @@ Tanto para la rehabilitación de estos edificios como para su cambio de destino,
 Equipamiento de Servicios Públicos
 Equipamiento de Servicios Profesionales
 Equipamiento de Educación : Universidad
-Equipamiento de Esparcimiento y Turismo : Hotel, Club, Restaurant. Equipamiento de Comercio Minorista : Local Comercial.
+Equipamiento de Esparcimiento y Turismo : Hotel,
+Club, Restaurant. Equipamiento de Comercio Minorista :
+Local Comercial.
 Se deberá habilitar la cuota de estacionamientos establecida en el Artículo 25 de la presente Ordenanza, en el interior del predio o en predios ubicados a la distancia señalada en el inciso segundo.
 Artículo 20. Monumentos Históricos y Zonas Típicas. Los Monumentos Históricos y las Zonas Típicas, graficadas en el Plano PRC.Co-01, son los declarados como tales en virtud de lo dispuesto en la Ley 17.288 de Monumentos Nacionales, debiendo aplicarse para ellos las normas de protección establecidas por dicha ley.
 CAPITULO IV
-MACRO AREAS, ZONIFICACION, USOS DE SUELO Y NORMAS
-ESPECIFICAS
+MACRO AREAS, ZONIFICACION, USOS DE SUELO Y NORMAS ESPECIFICAS
 Párrafo 1. Macro Áreas y Zonificación.
 Artículo 21. Macro Áreas. Para los efectos de la aplicación de la presente Ordenanza en el territorio comunal de Copiapó, se distinguen las siguientes Macro Áreas :
 1. Áreas Consolidadas.
@@ -666,17 +664,14 @@ Son las áreas periféricas planificadas, emplazadas a los bordes de las áreas 
 Las Áreas de Extensión Urbana están incorporadas en cuatro zonas : en la Zona B, mixta de Vivienda, Equipamiento, Talleres y Almacenamiento Inofensivo; en la Zona C de Vivienda y Equipamiento Complementario y Sectores Especiales C1 y C2; en la Zona D, con uso Exclusivo de Explotación Agrícola, en que todo otro uso de suelo está prohibido; y en Sectores Especiales E1 de la Zona E, Industrial Exclusiva.
 Se consultan las siguientes Áreas de Extensión Urbana :
 2.1. Horizonte a Corto Plazo.
-a) Sector Rosario. Población El Escorial y Vista
-al Valle
+a) Sector Rosario. Población El Escorial y Vista al Valle
 b) Sector Especial C1
 c) Sector Especial C2
-d) Meseta Cerro Capis
-Corresponden a Áreas Urbanizables de Primera Prioridad.
+d) Meseta Cerro Capis Corresponden a Áreas Urbanizables de Primera Prioridad.
 2.2 Horizonte a Diez Años.
 a) Acceso Norte a la ciudad
 b) Acceso Sur a la ciudad
-c) Sector al sur poniente del eje del río
-Copiapó.
+c) Sector al sur poniente del eje del río Copiapó.
 Previo a ejecutar cualquier proceso de urbanización, se deberá elaborar y aprobar un Plano Seccional para el estudio del área en forma específica.
 d) Sector al norte de Paipote Corresponden a Áreas Urbanizables de Primera Prioridad.
 2.3. Horizonte a Veinte Años.
@@ -895,20 +890,17 @@ Los usos para los cuales se exige agrupamiento de la edificación aislado sin ad
 h) Condiciones de Excepción para las Áreas Especiales.
 En las Áreas Especiales de la Zona A que se indican a continuación, graficadas en el Plano N° PRC.Co-01, se aplicarán todas las normas de la Zona A, teniendo presente además, con respecto a los cambios de destino, lo dispuesto en el Artículo 19 y las restricciones que se señalan a continuación :
 Sector Especial A 1. Crucero del Centro de Copiapó.
-1. Los límites del sector corresponden a las calles
-Maipú y Colipí, desde la Av. de Circunvalación
-hasta la calle Chañarcillo y por las calles
-Infante y Atacama, desde la Alameda Manuel Antonio
-Matta hasta la Av. Henríquez, ambos frentes de
+1. Los límites del sector corresponden a las calles Maipú y Colipí, desde la Av. de Circunvalación hasta la calle Chañarcillo y por las calles Infante y Atacama, desde la Alameda Manuel Antonio Matta hasta la Av. Henríquez, ambos frentes de
 calle incluidos.
 2. Usos de Suelo Prohibidos Taller y Almacenamiento
 Inofensivos.
 3. Sistema de Agrupamiento Continuo
-Dentro de este Sector rige la Ordenanza Especial
-del Plano Seccional Área Central.
+Dentro de este Sector rige la Ordenanza Especial del Plano Seccional Área Central.
 Sector de Conservación A 2. Alameda Manuel Antonio Matta, Estación de Ferrocarriles de Copiapó.
-1. Los límites del sector son : los ejes de calle Lautaro, Av. Juan Martínez y calle Rómulo J. Peña, los fondos de predio de ambos frentes de la Alameda Manuel Antonio Matta y los fondos de predio que enfrentan la acera sur poniente de calle Juan Godoy.
-Este sector contiene los Monumentos Históricos de la Estación de Ferrocarriles, declarada por D. S. N° 7817 de 29 Octubre 1981, Min. Educ. y la Casa de los Empleados del Ferrocarril, por D.S. N° 7817 de 29 Octubre 1981, además de la Zona Típica de la Estación de Ferrocarriles, aprobada por D. S. N° 268 de 31 Julio 1991, Min. Educ.
+1. Los límites del sector son : los ejes de calle Lautaro, Av. Juan Martínez y calle Rómulo J.
+Peña, los fondos de predio de ambos frentes de la Alameda Manuel Antonio Matta y los fondos de predio que enfrentan la acera sur poniente de calle Juan Godoy.
+Este sector contiene los Monumentos Históricos de la Estación de Ferrocarriles, declarada por D. S. N° 7817 de 29 Octubre 1981, Min. Educ. y la Casa de los Empleados del Ferrocarril, por D.S. N° 7817 de 29 Octubre 1981, además de la Zona Típica de la Estación de Ferrocarriles, aprobada por D. S. N° 268 de 31 Julio 1991, Min.
+Educ.
 2. Sistema de Agrupamiento Continuo
 3. Altura de Edificación Mínima 6,00 m., Máxima
 12,60 m.
@@ -920,13 +912,13 @@ Dentro del sector están la Catedral de Copiapó y las dos casas Parroquiales ub
 3. Altura de Edificación Única 12,60 m.
 Dentro de este Sector rige la Ordenanza Especial del Plano Seccional Área Central.
 Sector Especial A 4. De Enlace Peatonal.
-1. Los límites del sector son los fondos de predio que enfrentan Los Carrera, por el nor oriente; Atacama, por el sur poniente; Yerbas Buenas, por el nor poniente, y Colipí, por el sur oriente.
+1. Los límites del sector son los fondos de predio que enfrentan Los Carrera, por el nor oriente;
+Atacama, por el sur poniente; Yerbas Buenas, por el nor poniente, y Colipí, por el sur oriente.
 2. Sistema de agrupamiento Continuo.
 3. Altura de Edificación Mínima 6,00 m., Máxima
 12,60 m.
 Dentro de este Sector rige la Ordenanza Especial del Plano Seccional Área Central.
-ZONA B. Mixta de Vivienda, Equipamiento, Talleres y
-Almacenamiento Inofensivo.
+ZONA B. Mixta de Vivienda, Equipamiento, Talleres y Almacenamiento Inofensivo.
 a.1. Usos de Suelo Permitidos
 a.1.1. Vivienda
 a.1.2. Equipamiento Escala Escala Escala
@@ -1073,8 +1065,16 @@ Los usos para los cuales se exige agrupamiento de la edificación aislado sin ad
 h) Condiciones de Excepción para las Áreas Especiales.
 En el Área Especial de la Zona B que se indica a continuación, graficada en el Plano N° PRC.Co-01, se aplicarán todas las normas de la Zona B, teniendo presente además con respecto a los cambios de destino, lo dispuesto en el Artículo 19 y las restricciones que se señalan a continuación :
 Sector de Conservación B 1. La Candelaria.
-1. Los límites del sector son : el deslinde nor poniente del predio en que está emplazada la parroquia, los fondos de predio que enfrentan ambos costados de Av. Los Carrera, entre Carlos van Buren y Av. Diego de Almagro, y los fondos de predio que enfrentan ambos costados del Pasaje Candelaria
-Dentro del sector está la Parroquia de la Candelaria que se propone como Inmueble de Conservación Histórica.
+1. Los límites del sector son : el deslinde nor
+poniente del predio en que está emplazada la
+parroquia, los fondos de predio que enfrentan
+ambos costados de Av. Los Carrera, entre Carlos
+van Buren y Av. Diego de Almagro, y los fondos
+de predio que enfrentan ambos costados del
+Pasaje Candelaria
+Dentro del sector está la Parroquia de la
+Candelaria que se propone como Inmueble de
+Conservación Histórica.
 2. Sistema de Agrupamiento Continuo
 3. Altura de Edificación Única 7,00 m.
 ZONA C. Vivienda y Equipamiento Complementario.
@@ -1187,7 +1187,8 @@ Los usos para los cuales se exige agrupamiento de la edificación aislado sin ad
 h) Condiciones de Excepción para las Áreas Especiales.
 En las Áreas Especiales de la Zona C que se indican a continuación, graficadas en el Plano N° PRC.Co-01, se aplicarán todas las normas de la Zona C, teniendo presente además con respecto a los cambios de destino, lo dispuesto en el Artículo 19 y las restricciones que se señalan a continuación :
 Sector Especial C 1. Vivienda Exclusiva.
-1. Los límites del Sector son: la línea paralela en 150 m. al sur poniente del eje de calle Leonidas Pérez; la línea paralela en 130 m. al sur oriente del eje de calle Pedro León Gallo; la línea paralela en 100 m. al sur poniente del eje de Av. Los Carrera; la línea paralela en 70 m. al nor oriente del eje de Av. Copayapu, y la línea paralela en 120 m. al sur oriente del eje de calle Francisco de Aguirre.
+1. Los límites del Sector son: la línea paralela en 150 m. al sur poniente del eje de calle Leonidas Pérez; la línea paralela en 130 m. al sur oriente del eje de calle Pedro León Gallo; la línea paralela en 100 m. al sur poniente del eje de Av.
+Los Carrera; la línea paralela en 70 m. al nor oriente del eje de Av. Copayapu, y la línea paralela en 120 m. al sur oriente del eje de calle Francisco de Aguirre.
 En terrenos de superficie igual o mayor de 5.000 m2., de Suelos Clase 1, 2 o 3 de Capacidad de Uso, en que se desarrollen proyectos de construcción y urbanización, se deberá ejecutar un escarpe de la capa vegetal con una profundidad mínima de 0,20 m., para habilitación de suelos agrícolas.
 2. Uso de Suelo Permitido Vivienda Exclusiva
 3. Condiciones de Subdivisión
@@ -1224,8 +1225,7 @@ Constructibilidad 1,0
 3.5. Sistema de Agrupamiento Aislado sin
 Adosamiento
 3.6. Antejardín Mínimo 5 m.
-Dentro de este Sector rige la Ordenanza Especial
-del Plano Seccional Av. Copayapu.
+Dentro de este Sector rige la Ordenanza Especial del Plano Seccional Av. Copayapu.
 Sector de Conservación C 3. Parroquia de la Santísima
 Trinidad.
 1. La Parroquia de la Santísima Trinidad está ubicada en Av. Los Carrera esquina calle Celsa Vergara, se propone como Inmueble de Conservación Histórica, dentro de un Área de Conservación que corresponde a la manzana donde está emplazada el edificio.
@@ -1248,11 +1248,8 @@ el depósito de maquinarias,
 necesarias para la explotación
 agrícola.
 a.2. Usos de Suelo Prohibidos.
-Todos los usos de suelo no señalados como
-Permitidos.
-* El uso de cementerio se regirá por las
-disposiciones del Ministerio de Salud para este
-tipo de establecimientos.
+Todos los usos de suelo no señalados como Permitidos.
+* El uso de cementerio se regirá por las disposiciones del Ministerio de Salud para este tipo de establecimientos.
 b) Superficie Predial Mínima 5.000 m2.
 c) Frente Predial Mínimo 50 m.
 d) Porcentaje Máximo de Ocupación de
@@ -1347,14 +1344,9 @@ d) Porcentaje Máximo de Ocupación de
 Suelo. 40%
 e) Coeficiente Máximo de Constructibilidad 0,4
 f) Sistema de Agrupamiento. Aislado sin Adosamiento
-Antejardín Mínimo 15 m.
 g) Altura y Distanciamientos .
-La definición de la altura y distanciamientos de
-la edificación se regirán por las disposiciones
-del Artículo 2.6.3. de la Ordenanza General de
-Urbanismo y Construcciones.
-h) Condiciones de Excepción para las Áreas
-Especiales.
+La definición de la altura y distanciamientos de la edificación se regirán por las disposiciones del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+h) Condiciones de Excepción para las Áreas Especiales.
 En las Áreas Especiales de la Zona E que se indica a continuación, graficada en el Plano PRC.Co-01, se aplicarán todas las normas de la Zona E, teniendo presente además las siguientes condiciones :
 Sector Especial E1. Acceso Norte y Acceso Sur de la
 ciudad.
@@ -1383,7 +1375,8 @@ Bomba de Bencina
 Colectiva Urbana
 Terminal de Locomoción
 Colectiva No Urbana
-3. Usos de Suelo Prohibidos. Todos los no señalados como permitidos.
+3. Usos de Suelo Prohibidos. Todos los no señalados
+como permitidos.
 ZONA F. Areas Verdes.
 a.1. Usos de Suelo Permitidos
 a.1.2. Equipamiento Escala Escala Escala
@@ -1426,59 +1419,3 @@ Según el Decreto Supremo N° 36 de 13 de Febrero de 1986, MOP, su nombre oficia
 El estudio del Actualización del Plan Regulador Comunal de Copiapó, propone reemplazar el tramo urbano de la carretera, por la nueva variante del Ministerio de Obras Públicas que no cruza el centro poblado.
 Listado de Anchos de Vias.
 VER DIARIO OFICIAL DE 17.12.2002, PAGINA 13
-Párrafo 2. Estacionamientos.
-Artículo 25. Exigencias de Estacionamientos. Los proyectos de construcción, ampliación, regularización o cambio de destino de edificaciones en el territorio comunal, deberán cumplir con las normas y estándares mínimos de estacionamientos establecidos en la presente Ordenanza y en los artículos 2.4.1. al 2.4.5. de la Ordenanza General de Urbanismo y Construcciones.
-La dotación mínima de estacionamientos exigidos, como resultado de aplicación de la tabla de estándares del presente artículo, deberá cumplirse dentro del predio en que se emplaza el edificio, o en otro predio ubicado a una distancia máxima de 300 m. Los estacionamientos emplazados en un recinto distinto deberán atenerse a lo dispuesto en el Artículo 2.4.2. de la Ordenanza General de Urbanismo y Construcciones.
-Además deberán contemplarse, cuando corresponda, los espacios necesarios para el traslado de pasajeros, carga, descarga, evolución y detención de vehículos de mayor tamaño, como buses, camiones y otros similares, como también para el acceso y salida desde y hacia la vía pública, marcha adelante.
-Estos espacios deberán graficarse en un Plano de Planta General, que se acompañará a la respectiva solicitud de permiso de edificación.
-Las dimensiones mínimas de los estacionamientos, deberán cumplir con lo dispuesto en el Artículo 4.11.9. de la Ordenanza General de Urbanismo y Construcciones.
-Los estacionamientos deberán tener acceso directo desde las calles interiores de circulación, está prohibido estacionar más de un vehículo por estacionamiento.
-Las rampas de entrada y salida de los estacionamientos tendrán un ancho mínimo de 3,50 m. Deberán consultar dentro de la propiedad privada, a partir de la Línea Oficial, un tramo horizontal a nivel del acceso, de una longitud mínima de 5,00 m. cuando se trate de automóviles, o de 10,00 m. cuando se trate de buses, camiones o similares.
-Cuando el estándar señala " metros cuadrados de superficie útil ", se refiere al resultado de descontar de la superficie total edificada un 10%, por concepto de muros estructurales y periféricos.
-En los proyectos de edificios acogidos a la Ley 19.537, de Copropiedad Inmobiliaria, se descontará la superficie común destinada a circulaciones, salas de máquinas y la correspondiente a bodegas destinadas a las viviendas, cuando las hubiere.
-Los proyectos de equipamientos de uso público y actividades relacionadas con el transporte de pasajeros, que consulten más de 100 estacionamientos, deberán consultar como mínimo un 1% para discapacitados, claramente señalizados con el símbolo internacional y su pavimento no podrá ser de material suelto, como gravilla, ripio o similar.
-Con frente a la vialidad estructurante, con flujo vehicular igual o superior a 300 veh/hora por pista, el emplazamiento de proyectos que generen sobre 50 unidades de estacionamientos, sólo se autorizará si junto a la respectiva solicitud de aprobación se incluye un estudio técnico que justifique y resuelva los ingresos y salidas de vehículos propuestos, con sus respectivos flujos debidamente dimensionados y compatibilizados con los flujos de la red vial pública en que se insertan.
-Los estándares de estacionamiento que deberán adoptarse, según los usos de suelo y Zonas del Plan Regulador en que se emplazan son los siguientes
-VER DIARIO OFICIAL DE 17.12.2002, PAGINA 15
-Párrafo 3. Terminales de Locomoción Colectiva No
-Urbana y Urbana, Estableci mientos de
-Venta de Combustibles Líquidos y
-Estaciones de Servicio Automotor.
-Artículo 26. Terminales. Los Terminales de Locomoción Colectiva No Urbana y Urbana se regirán por las disposiciones de los artículos 4.13.1. al 4.13.10 de la Ordenanza General de Urbanismo y Construcciones, se permitirán en la Zona E del Artículo 21, debiendo respetar la normativa de dicha zona, además de las siguientes condiciones :
-a) Vías desde las cuales se permitirá acceder :
-Sólo vías comunales, con un ancho mínimo
-entre líneas oficiales de 20 m.
-b) Distanciamiento mínimo de las edificaciones :
-Deslindes laterales y de fondo 5 m
-Antejardín 10 m
-Estas fajas de aislación deberán ser arborizadas.
-Artículo 27. Establecimientos de Venta de Combustibles Líquidos y Estaciones de Servicio Automotor. Estos establecimientos se permitirán en las Zonas A, B, C y E, establecidas en el Artículo 21 de la presente Ordenanza, deberán respetar la normativa de dichas zonas, además de las siguientes condiciones :
-a) Distancia mínima entre dos bombas
-de bencina 300 m.
-b) Distancia mínima desde la entrada y salida
-hasta la esquina más próxima :
-En vías estructurantes :
-Desde la entrada 15 m.
-Desde la salida 30 m.
-En vías locales :
-Desde la entrada 10 m.
-Desde la salida 15 m.
-c) Anchos de los accesos y salidas
-Mínimo : 4 m.
-Máximo : 7,5 m.
-En caso que se consulten dos en una cuadra, la
-suma total no podrá exceder los 12 m.
-d) Angulo mínimo entre eje de acceso y
-eje de vía 45 grados.
-Angulo máximo entre eje de acceso y
-eje de vía 70 grados.
-e) Distanciamiento mínimo de las edificaciones :
-Deslindes laterales y de fondo 3 m.
-Antejardín 5 m.
-Estas fajas de aislación deberán ser arborizadas.
-TABLA DE USOS DE SUELO PERMITIDOS ZONAS PLAN
-REGULADOR 2002
-VER DIARIO OFICIAL DE 17.12.2002, PAGINA 16
-CONDICIONES DE SUBDIVISIÓN Y EDIFICACIÓN
-PROYECTO PLAN REGULADOR 2002
-VER DIARIO OFICIAL DE 17.12.2002, PAGINA 17
