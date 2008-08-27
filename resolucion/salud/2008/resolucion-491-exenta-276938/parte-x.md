@@ -1,0 +1,2 @@
+1º.- Modifícase la resolución exenta Nº 508 de 2007, del Ministerio de Salud, que autoriza obtención de aceites comestibles a partir de nueces, almendras y semillas de calabaza, agregando el siguiente Nº 2 nuevo, pasando el actual Nº 2 a ser Nº 3:
+"2.- Autorízase la obtención de aceites comestibles a partir de semillas de los siguientes cereales comestibles: avena (Avena sativa), cebada (Hordeum vulgare) y centeno (Secal cereale L.)".
