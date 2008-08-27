@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Cardenal Raúl Silva Henríquez (ex. Av. La Serena), entre Av. San José de La Estrella y Av. Santo Tomás, ambas de la comuna de La Granja, desde el 14 de agosto de 2008 y hasta el 30 de noviembre del presente año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
