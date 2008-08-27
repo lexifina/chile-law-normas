@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 3 de julio de 2008.- MICHELLE BACHELET JERIA, Presidenta de la República.- Marigen Hornkohl Venegas, Ministra de Agricultura.- Edmundo Pérez Yoma, Ministro del Interior.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Andrés Velasco Brañes, Ministro de Hacienda.- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Reinaldo Ruiz Valdés, Subsecretario de Agricultura.
