@@ -12,6 +12,5 @@ Considerando:
 - El imperativo de coordinar las acciones de los servicios responsables de la construcción, reparación y conservación de las calles o avenidas que unen caminos públicos.
 - Que es necesario definir calles y avenidas urbanas que serán administradas por la Dirección de Vialidad del Ministerio de Obras Públicas.
 - Que el decreto con fuerza de ley Nº 850, del Ministerio de Obras Públicas, de 1997, que fija el texto refundido, coordinado y sistematizado de la ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos, permite declarar caminos públicos a dichas calles o avenidas urbanas.
-- Que es menester
-Nº 4.050, de 30 de diciembre de 1999, publicado en el Diario Oficial con fecha 8 de mayo de 1999, al trazado del "Sistema Oriente-Poniente" definido por la Dirección General de Obras Públicas del Ministerio de Obras Públicas a través de la Coordinación General de Concesiones de su dependencia.
+- Que es menester adecuar los términos del DS MOP Nº 4.050, de 30 de diciembre de 1999, publicado en el Diario Oficial con fecha 8 de mayo de 1999, al trazado del "Sistema Oriente-Poniente" definido por la Dirección General de Obras Públicas del Ministerio de Obras Públicas a través de la Coordinación General de Concesiones de su dependencia.
 D e c r e t o:
