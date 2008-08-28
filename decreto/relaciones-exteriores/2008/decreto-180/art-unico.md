@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Bilateral al Tratado de Libre Comercio entre Chile y Centroamérica, suscrito entre los Gobiernos de la República de Chile y de Honduras, en Santiago, el 22 de noviembre de 2005; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
