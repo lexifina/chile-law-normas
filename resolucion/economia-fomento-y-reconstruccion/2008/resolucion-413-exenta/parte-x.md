@@ -12,10 +12,8 @@ Actividades Afines de la
 Octava Región, Asociación
 Gremial ARPESCA A.G.,
 Registro de Asociaciones
-Gremiales 429-8 3.783 4 3.787
-Asociación Gremial Armadores
-Artesanales Pelágico
-Coronel-Lota del Bío Bío,
+Gremiales 429-8 2.814 0 2.814
+Asociación Gremial Armadores Artesanales Pelágico Coronel-Lota del Bío Bío,
 ARPES BIO BIO A.G.,
 Registro de Asociaciones
 Gremiales 445-8 8.584 9 8.593
@@ -195,7 +193,7 @@ Independientes Pescadores
 y Armadores y Ramos Afines
 de la Pesca Artesanal,
 SIPARMA - LOTA, Registro
-Sindical Único 08.07.0306 3.383 4 3.387
+Sindical Único 08.07.0306 4.352 8 4.360
 Sindicato de Trabajadores
 Independientes Pescadores,
 Armadores y Ramos Afines
