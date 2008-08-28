@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden de la Presidenta de la República, Jean Jacques Duhart Saurel, Ministro (S) de Economía, Fomento y Reconstrucción.- José Goñi Carrasco, Ministro de Defensa.- Ana Lya Uriarte Rodríguez, Ministra Presidenta Comisión Nacional del Medio Ambiente.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Eduardo Escalona Vásquez, Subsecretario de Economía, Fomento y Reconstrucción (S).
