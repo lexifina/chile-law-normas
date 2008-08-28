@@ -1,0 +1,1 @@
+Artículo segundo: En cumplimiento de funciones propias de la Dirección Nacional del Servicio de Registro Civil e Identificación, el vehículo antes individualizado podrá circular sin la obligación de llevar pintado el disco distintivo a que se refiere el artículo 3º del decreto ley Nº 799, de 1974, del Ministerio del Interior.
