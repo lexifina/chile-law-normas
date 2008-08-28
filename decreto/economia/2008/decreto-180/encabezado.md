@@ -1,0 +1,8 @@
+CREA COMISIÓN ASESORA MINISTERIAL PARA LA SALMONICULTURA
+Núm. 180.- Santiago, 5 de junio de 2008.- Vistos: Lo dispuesto en el artículo 35º de la Constitución Política de la República de Chile; el decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; el DFL Nº 5, de 1983, del Ministerio de Economía, Fomento y Reconstrucción; el decreto Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 1º, I, Nº 21 del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus modificaciones, y
+Considerando:
+Que el Ministerio de Economía, Fomento y Reconstrucción, sin perjuicio de sus demás atribuciones legales, es la Secretaría de Estado a través de la cual se fijarán las políticas básicas que servirán para dirigir y coordinar las actividades que corresponde realizar al Estado en relación con el sector pesquero.
+Que su acción está encaminada a promover el desarrollo del sector pesquero nacional, la protección, conservación y aprovechamiento integral de los recursos hidrobiológicos y del ambiente acuático del país.
+Que, en el ámbito del sector acuícola, la industria del salmón es la mayor a nivel nacional y aporta al desarrollo y crecimiento de las regiones australes del país, representando, asimismo, un sector importante dentro de la economía nacional.
+Que en los últimos años la industria del salmón se ha visto enfrentada a problemas que afectan su actividad, por lo que resulta necesario analizar, acotar y resolver dichos problemas, de modo de asegurar las condiciones necesarias para su normal desarrollo,
+Decreto:
