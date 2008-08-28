@@ -1,7 +1,0 @@
-DECLARA CAMINOS PUBLICOS EN LA REGION METROPOLITANA DE SANTIAGO, A LAS VIAS QUE INDICA
-Núm. 68.- Santiago, 1° de Marzo de 1993.- Visto: Estos antecedentes, lo dispuesto en el D.S. N° 294 (MOP), de 27 de Septiembre de 1984, que fija el texto actualizado del D.F.L. N° 206, de 1960 y de la Ley N° 15.840; el Decreto Ley N° 1.305, de 1976; el D.F.L. N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el Oficio de Acuerdo N° 795, de 29 de Junio de 1984, del Ministerio de Vivienda y Urbanismo; el D.S. N° 233 (MOP), de 1984; el D.S. N° 2387 (MOP), de 1960; el D.S. N°420 (V. y U.), de 1979; el D.S. N° 255 (V. y U.), de 1978; el D.S. N° 77 (V. y U.), de 1988; el D.S. N° 271 (MOP), de 1946; el D.S. N° 1919 (INT.), de 1940; el D.S. N° 70 (V. y U.), de 1980; el D.S. N° 108 (V. y U.), de 1970; el D.S. N° 519 (V. y U.), de 1972; el D.S. N°548 (V. y U.), de 1967, y el D.S. N°766 (V. y U.), de 1968,
-Considerando:
-La necesidad de coordinar las acciones de los Servicios responsables de la construcción y conservación de las obras de pavimentación de las calles o avenidas que unen caminos públicos.
-Que es necesario definir las calles o avenidas urbanas que serán administradas por la Dirección de Vialidad del Ministerio de Obras Públicas.
-Que el decreto Supremo N° 294 (MOP), de 27 de Septiembre de 1984, que fija el Texto actualizado del D.F.L. N° 206, de 1960, y de la Ley N° 15.840, permite declarar caminos públicos a dichas calles o avenidas urbanas.
-Decreto:
