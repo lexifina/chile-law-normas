@@ -1,0 +1,1 @@
+1º Derógase el decreto supremo Nº 1.253, del 18/11/2005, que declaró camino público el sistema vial que interconecta la Ruta 62 con la Ruta F-50, a través de Camino Troncal, Av. Vicepresidente Bernardo Leighton Guzmán y Vía La Playa.
