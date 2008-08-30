@@ -1,0 +1,8 @@
+AUTORIZA A LA EMPRESA INGCER LTDA. COMO LABORATORIO DE ENSAYOS PARA LOS PRODUCTOS ELÉCTRICOS QUE INDICA
+Núm. 1.236 exenta.- Santiago, 14 de agosto de 2008.- Visto: Lo dispuesto en la ley Nº 18.410, Orgánica de esta Superintendencia; el decreto supremo Nº 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el reglamento para la certificación de productos eléctricos y de combustibles, y la resolución Nº 520, de 1996, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º Que mediante carta Nº 4.653, de fecha 19.03.2008, la empresa INGCER Ltda., RUT 78.815.840-8, ingresó a esta Superintendencia una solicitud para ser autorizada como laboratorio de ensayos de productos eléctricos y de combustibles.
+2º Que mediante documento LE 668, de fecha 24.12.2007, el Instituto Nacional de Normalización, INN, aprobó su acreditación de acuerdo a NCh-ISO 17025 Of2005 como laboratorio de ensayo en el área de productos eléctricos.
+3º Que de acuerdo a lo informado por el Departamento de Productos, mediante informe técnico Nº ACC:317125/DOC:154327, de fecha 18.07.2008, y complementada con visita de fecha 29.07.2008, se concluye que INGCER Ltda. cumple con los requisitos establecidos en la legislación vigente, tanto del personal y profesionales como de infraestructura requerida para ser autorizada como laboratorio de ensayos de productos eléctricos.
+4º Que los antecedentes presentados por INGCER Ltda. cumplen con lo indicado en el artículo 14º, Capítulo VI, del DS Nº 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción,
+Resuelvo:
