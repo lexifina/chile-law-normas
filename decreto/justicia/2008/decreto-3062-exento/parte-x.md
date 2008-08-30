@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación S.M.O. Veterinaria de Jaime Beltrán Miranda", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de octubre de 2007, 13 de febrero y 17 de abril de 2008, todas otorgadas en la Notaría Pública de Puente Alto, de don Eugenio Camus Mesa.
