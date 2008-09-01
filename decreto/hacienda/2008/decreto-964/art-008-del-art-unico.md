@@ -1,0 +1,1 @@
+Artículo 8.- El Reglamento de Calificaciones del Personal afecto al Estatuto Administrativo aprobado por decreto supremo Nº 1.825, del Ministerio del Interior, de 1998, será aplicable en todas aquellas normas no previstas en este reglamento.

@@ -1,0 +1,1 @@
+Artículo 7.- La jefatura directa del funcionario será responsable de efectuar en tiempo y forma el Informe de Desempeño y la Precalificación. La manera en que lleve a cabo este proceso incidirá directamente en su propia evaluación, debiendo reflejarse en el Factor Cumplimiento y Responsabilidad, subfactor Capacidad de Gestión.
