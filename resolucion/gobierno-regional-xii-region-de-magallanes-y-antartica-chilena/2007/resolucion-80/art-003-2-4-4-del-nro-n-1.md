@@ -1,0 +1,2 @@
+Artículo 3.2.4.4. Cierros.
+Se deberá respetar el criterio general del conjunto en orden a no construir cierros perimetrales entre cada una de las propiedades en las estancias licitadas. En el caso de requerir cierros parciales éstos serán de vegetación y excepcionalmente de madera, no sobrepasarán el 1,20 m. de altura y una Permeabilidad mínima del 70%, a excepción de las áreas de servicio que podrán tener una altura máxima de 2,0 m. y una permeabilidad libre.

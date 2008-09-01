@@ -1,0 +1,1 @@
+Artículo 2.3.3. Zonas de Preservación (ZRPre). Las Zonas de Preservación corresponden a zonas restringidas al desarrollo urbano y que presentan especies vegetales que requieren un plan de manejo para reconstituir sus atributos originales. La localización de estas zonas se encuentra graficada en el plano PSRS 1A.
