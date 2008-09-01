@@ -1,0 +1,1 @@
+Artículo 3.1.3.3.5. Teléfono y Televisión. Se debe mitigar el impacto visual de antenas satelitales ocultándolas de las vistas principales. Las antenas no deberán sobrepasar la altura de la cumbrera del punto más alto de las construcciones.

@@ -1,0 +1,2 @@
+Artículo 3.3.1. Zonas Inundables (ZRI).
+Zonas propensas a ser inundadas y muy susceptibles de ser erosionadas por el agua de no existir la capa vegetal actual. Casi sin excepción, tales fenómenos de inundación se presentan anualmente y se relacionan directamente con las estaciones más cálidas del año cuando se producen los deshielos en la zona. Estas zonas forman parte de los humedales de Río Serrano. En estas zonas no se deberá intervenir con obras de infraestructura, permitiéndose sólo la construcción de miradores.

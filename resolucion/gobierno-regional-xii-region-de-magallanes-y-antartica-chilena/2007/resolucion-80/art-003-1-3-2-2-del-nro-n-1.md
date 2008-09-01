@@ -1,0 +1,2 @@
+Artículo 3.1.3.2.2. Aguas Servidas.
+Se utilizarán plantas de tratamiento que deberán ser al menos del tipo Lodos activos o aireación extendida para asegurar que cada estancia cuente con un sistema de evacuación de las aguas servidas ajustado a las normas sanitarias, evitando así los riesgos de contaminación de los cursos de agua y de las napas subterráneas. Deberá solicitarse autorización ante el Servicio de Salud, conforme lo señala el artículo 71 letra b) del DFL 725/68 del Ministerio de Salud.

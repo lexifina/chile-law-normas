@@ -1,0 +1,1 @@
+Artículo 2.3.2. Zonas de Riesgo por Erosión (ZRE). Las Zonas de Riesgos por Erosión, corresponden a zonas restringidas al desarrollo urbano y que presentan riesgos de erosión por la acción del agua o del viento. La localización de estas zonas se encuentra graficada en el plano PSRS 1.

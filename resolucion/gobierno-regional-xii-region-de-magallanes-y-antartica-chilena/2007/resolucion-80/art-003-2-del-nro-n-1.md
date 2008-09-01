@@ -1,0 +1,1 @@
+Artículo 3.2. Intensidad de utilización del suelo. El presente Capítulo establece disposiciones con las que se busca asegurar unidad en la forma de ocupar el suelo y a la vez establecer condiciones generales que enmarquen, también con un criterio de unidad, la expresión de la arquitectura a desarrollar en el conjunto.
