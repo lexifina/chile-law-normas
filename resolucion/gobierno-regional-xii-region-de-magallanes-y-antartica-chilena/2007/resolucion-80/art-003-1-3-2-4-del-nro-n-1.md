@@ -1,0 +1,2 @@
+Artículo 3.1.3.2.4. Disposición de Residuos Sólidos. A fin de asegurar que cada estancia cuente y cumpla con el manejo y tratamiento de residuos sólidos se deberá separar la basura en la fuente de origen, para tratar en cada estancia aquellas que son biodegradables en el corto plazo y trasladar a vertederos autorizados aquellas que son reciclables y no degradables en el mediano y largo plazo.
+No se permitirá establecer fosas de depósito de residuos sólidos en las estancias.

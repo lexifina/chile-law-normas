@@ -1,0 +1,1 @@
+Artículo 2.3.4. Zonas de Protección (ZRPro). Las Zonas de Protección corresponden a zonas restringidas al desarrollo urbano y que presentan especies vegetales que se encuentran en muy buen estado y que requieren un plan de protección para mantener sus atributos originales. La localización de estas zonas se encuentra graficada en el plano PSRS 1A.
