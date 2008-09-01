@@ -1,0 +1,3 @@
+Artículo 3.3.3. Zonas de Preservación (ZRPre). Zonas a preservar o recuperar por conjugarse frecuentemente una serie de variables ambientales tales como suelos que presentan una alto nivel de la napa freática (suelos gleyzados), masas boscosas a no intervenir por tener un papel relevante por su estado o situación dentro del predio y zonas de pradera que debieran intervenirse para que recuperen su estrata arbórea original.
+En estas zonas se deberá establecer un plan de manejo particularizado de la vegetación que permite recuperar la calidad ésta.
+En esta zona se permite la reforestación con lenga, nirre y otras especies de la zona.

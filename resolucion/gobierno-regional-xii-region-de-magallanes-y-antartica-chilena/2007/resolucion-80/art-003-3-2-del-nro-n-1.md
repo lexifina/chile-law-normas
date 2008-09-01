@@ -1,0 +1,2 @@
+Artículo 3.3.2. Zonas de Riesgo por Erosión (ZRE). Zonas propensas o que sufren actualmente procesos de erosión. Los riesgos que esto conlleva son desmoronamientos y pérdida irreversible de bloques de suelos en las riberas del río Serrano o pérdidas de capas de suelos en varias cubetas de deflación en una de las praderas con matorral del predio.
+En estas zonas se deberá establecer un plan de manejo que evite que la erosión continúe aumentando. Se prohíbe cualquier tipo de construcción, incluyendo senderos y caminos en estas zonas.

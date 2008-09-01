@@ -1,0 +1,3 @@
+Artículo 3.3.4. Zonas de Protección (ZRPro). Zonas que se encuentran en un relativo buen estado de preservación que se emplazan sobre suelos en que la napa freática no asciende demasiado en el perfil (suelos de pradera) y no están sujetos a inundaciones por desbordes o crecimientos de cuerpos de agua o que presentan riesgos menores.
+En estas zonas se deberá establecer un plan de manejo particularizado de la vegetación que permite proteger la calidad de la vegetación. Se deberá tener especial cuidado en el establecimiento de senderos que pongan en riesgo la vegetación.
+En esta zona se permite la construcción de senderos.
