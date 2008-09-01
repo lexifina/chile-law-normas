@@ -1,0 +1,1 @@
+Artículo único: Reemplácese el Reglamento Especial de Calificaciones del personal de Servicio de Impuestos Internos, contenido en el decreto Nº 304, de 2004, del Ministerio de Hacienda, por el siguiente:
