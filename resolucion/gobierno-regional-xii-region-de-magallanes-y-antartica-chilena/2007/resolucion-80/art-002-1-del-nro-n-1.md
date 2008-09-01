@@ -1,0 +1,5 @@
+Artículo 2.1. Límites.
+Los límites del terreno y de la zona normada quedan graficados en el plano PSRS 1 A con los siguientes puntos:
+Estancia Turística Río Serrano. Polígono (ver plano adjunto) 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20.
+Superficie 325,73 hás.
+El punto 1 corresponde al vértice del cerco existente con el borde del río Serrano que limita la propiedad en su deslinde oriente. El punto 2 mantiene el trazado original del mismo deslinde. Posteriormente el límite del polígono en cuestión recorre paralelo al borde de cerro, en el punto de inflexión del pie de monte hasta rodear el sector de la pampa hacia el interior. El deslinde continúa de manera sinuosa buscando resguardar unidades de paisaje existente en el predio. Esta definición se da hasta la intersección con el deslinde poniente en el río Nutria. Posteriormente el deslinde corre paralelo al curso de agua del río Nutria hasta la intersección con el río Serrano. Una vez en el borde, el deslinde corre paralelo al curso del río Serrano hasta cerrar el polígono nuevamente en el punto 1.
