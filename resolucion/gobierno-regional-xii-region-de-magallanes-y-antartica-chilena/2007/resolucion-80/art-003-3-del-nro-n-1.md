@@ -1,0 +1,1 @@
+Artículo 3.3. Zonas Restringidas al Desarrollo Urbano. Las siguientes zonas están restringidas al desarrollo urbano y en el caso de estar incluidas en un terreno concesionado se deberán observar las siguientes medidas.

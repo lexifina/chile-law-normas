@@ -1,0 +1,2 @@
+Artículo 3.2.4.3. Manejo y mantención en Zonas Restringidas al Desarrollo Urbano.
+Cada uno de los macrolotes contempla zonas urbanizables y zonas restringidas al desarrollo urbano. Con el fin de garantizar la adecuada administración de los recursos naturales las personas que desarrollen actividades y construcciones en las zonas urbanizables desarrollarán y ejecutarán acciones de manejo y mantención del suelo y la vegetación de las zonas excluidas del desarrollo urbano.

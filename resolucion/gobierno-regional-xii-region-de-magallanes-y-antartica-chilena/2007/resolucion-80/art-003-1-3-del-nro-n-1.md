@@ -1,0 +1,2 @@
+Artículo 3.1.3. Infraestructura.
+El criterio general aplicado en este seccional para la provisión de infraestructura, es que cada una de los Macrolotes será 'autosuficiente' en cuanto a su dotación de agua potable, eliminación de aguas servidas, residuos sólidos y energía eléctrica, debiendo tomarse en consideración en cada uno de los proyectos específicos las disposiciones generales de esta ordenanza y en particular la obtención de los permisos correspondientes y el cumplimiento de las normas establecidas para cada uno de los servicios referidos.
