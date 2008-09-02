@@ -82,3 +82,4 @@ Técnica.
 1 de septiembre de 2008 a) Inicio definitivo
 Control en Plantas de
 Revisión Técnica.
+Los vehículos que se sometan a revisión técnica a contar del inicio del proceso a que se refiere el D.S. Nº 149/2006 citado, y que como resultado de la misma presenten un defecto susceptible de una reparación, tendrán por una única vez un plazo de 90 días corridos para efectuarla, quedando en dicho caso el vehículo aprobado condicionalmente. Lo anterior, sólo si éste fuere el único defecto que dicho vehículo presentare,
