@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo N° 60, de 05.mar.2008, que designó al contraalmirante (R) Sr. Francisco Sanz Soto como integrante del Consejo de la Caja de Previsión de la Defensa Nacional, en el sentido que su designación es hasta el 18 de marzo del año 2009.
