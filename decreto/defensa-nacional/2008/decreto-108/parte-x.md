@@ -1,0 +1,5 @@
+Prorrógase, hasta la fecha que se señala, la designación de las personas que más abajo se indican, como integrantes del Consejo de la Caja de Previsión de la Defensa Nacional, en calidad de libre designación de S.E. la Presidenta de la República.
+- General de Brigada Aérea (R)
+Francisco Herrera Latoja, hasta el 1 de agosto de 2009.
+- Suboficial de la Armada (R)
+Jorge Iván Santander González, hasta el 11 de julio de 2009.
