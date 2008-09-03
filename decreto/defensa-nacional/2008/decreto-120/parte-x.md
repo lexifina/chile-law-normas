@@ -1,0 +1,1 @@
+Déjase constancia del nombramiento como Ministro de Defensa Nacional Subrogante al Ministro Secretario General de Gobierno, don Francisco Vidal Salinas desde el 29 al 30 de mayo de 2008.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Goñi Carrasco, Ministro de Defensa Nacional.
