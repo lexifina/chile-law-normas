@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por doña Laura Carola Rodríguez Ferrada, RUT 8.569.023-K, a su cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la XI Región, grado 5º de la EUS, a contar del 1 de julio de 2008.
+2.- Se establece que la señora Rodríguez Ferrada no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna en esta Subsecretaría.
