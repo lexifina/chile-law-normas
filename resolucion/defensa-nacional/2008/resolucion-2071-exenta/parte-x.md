@@ -1,0 +1,1 @@
+Modifíquese la resolución Nº 1.530, del 2 de julio de 2008, de la Dirección General de Aeronáutica Civil, en el sentido de señalar que la altura a suprimir en el proyecto inmobiliario ubicado en Gran Avenida José Miguel Carrera Nº 13248, de la comuna de El Bosque, es de tres (3) metros.
