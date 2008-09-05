@@ -1,0 +1,1 @@
+Artículo único.- Deléguese en los Ministros del Interior y de Economía, Fomento y Reconstrucción la facultad de suscribir, bajo la fórmula "Por orden del Presidente de la República" los decretos supremos que resuelvan la reclamación a que se refiere el artículo 17 del DFL Nº 323, de 1931, del Ministerio del Interior.
