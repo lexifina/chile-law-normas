@@ -1,0 +1,2 @@
+1.- Suspéndase por el plazo de 5 años contados a partir de la fecha de publicación de la presente resolución en el Diario Oficial, de conformidad con lo dispuesto en el artículo 25 de la ley N° 19.880, la inscripción en el Registro Pesquero Artesanal de la VIII Región, en la sección pesquería del recurso Huepo Ensis macha, por haber alcanzado el estado de plena explotación en dicha área de pesca.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
