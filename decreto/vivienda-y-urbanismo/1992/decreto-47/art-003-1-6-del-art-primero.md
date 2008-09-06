@@ -1,10 +1,3 @@
-Artículo 3.1.6. Cuando se solicite autorización para la apertura de nuevas vías de tránsito público, el Director de Obras Municipales exigirá que se acompañen a la solicitud de permiso los siguientes documentos:
-1. Solicitud firmada por los propietarios de los terrenos afectados y los profesionales competentes.
-2. Declaración jurada de todos los propietarios de ser titulares del dominio del o de los predios.
-3. Certificado de informaciones previas.
-4. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, para la densidad propuesta, cuando corresponda.
-5. Memoria explicativa que señale los objetivos, los antecedentes esenciales y el impacto que la apertura de la vía significará para el entorno, cuando el Director de Obras Municipales lo exija por escrito.
-6. Plano de ubicación de la manzana afectada por la apertura de una vía, a escala no inferior a 1:2.000, pudiendo omitirse si se incorpora esta información en el plano general.
-7. Plano general a escala no menor de 1:1.000 con trazado de la nueva vía y sus dimensiones, con curvas de nivel cada 1 m; longitudes máximas con respecto a las vías públicas más próximas; perfiles geométricos debidamente acotados; cuadro con superficies afectadas de cada predio.
-8. Planos con los proyectos definitivos de urbanización, debidamente firmados por los profesionales competentes, correspondientes a las redes de agua potable y alcantarillado de aguas servidas y aguas lluvias cuando corresponda; redes de electrificación, alumbrado público y de gas; redes de telecomunicaciones, cuando corresponda; de pavimentación y sus obras complementarias; de las plantaciones y obras de ornato; y de obras de defensa del terreno, cuando corresponda.
-Deberán adjuntarse sus memorias explicativas y especificaciones técnicas.
+Artículo 3.1.6. Para solicitar al Director de Obras Municipales la aprobación correspondiente en los casos contemplados en los numerales 2 y 3 del artículo 2.2.4. de esta Ordenanza, se deberán presentar los siguientes antecedentes:
+1. En el caso señalado en el numeral 2 del artículo 2.2.4., para solicitar el permiso de ejecución de obras de urbanización de los terrenos afectos a utilidad pública, se deberán presentar los planos de los proyectos de las obras de urbanización definidas por el Director de Obras Municipales, de conformidad al inciso segundo del artículo 2.2.4. de esta Ordenanza, debidamente firmados por los profesionales competentes.
+2. En el caso señalado en el numeral 3 del artículo 2.2.4., para aprobar la división de un predio afecto a utilidad pública, se deberán presentar los documentos que se indican en los artículos 3.1.4. ó 3.1.5. de esta Ordenanza, según corresponda.
