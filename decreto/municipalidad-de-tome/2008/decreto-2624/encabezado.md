@@ -1,0 +1,4 @@
+APRUEBA PLAN REGULADOR COMUNAL DE TOMÉ
+Tomé, 20 de agosto de 2008.- Esta Ilustre Municipalidad decretó hoy lo siguiente:
+Núm. 2.624.- Vistos: Estos Antecedentes: La Memoria Explicativa, la Ordenanza Local, el Estudio de Factibilidad y los Planos PRCT-T y PRCT-R01, del estudio Actualización Plan Regulador Comunal de Tomé, el Acuerdo Nº 1466 de sesión Ordinaria Nº 112 del Concejo Municipal de 22/07/2008 donde se aprueba por unanimidad el Plan Regulador Comunal de Tomé y el Informe Favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío. Las facultades que me otorga la Ley Nº 18.695 Orgánica Constitucional de Municipalidades, cuyo Texto Refundido, Coordinado, Sistematizado y Actualizado fue fijado mediante el DFL Nº 1 de fecha 09 de Mayo del año 2006.
+Decreto:
