@@ -1,0 +1,2 @@
+1. Apruébese el Plan Regulador Comunal de Tomé, comuna de Tomé, de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza local y Planos PRCT-T escala 1:10.000 de Tomé y PRCT-R01 a escala 1:5.000 de Rafael, respectivamente, elaborados por la I. Municipalidad de Tomé, documentos que por el presente Decreto se aprueban.
+2. Publíquese el presente Decreto y el texto íntegro de la Ordenanza Local en el Diario Oficial de la República.
