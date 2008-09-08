@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Nacional Maxi-Vida Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de julio de 2007, 27 de marzo, 19 de mayo, 20 de mayo y 24 de julio de 2008, otorgadas ante los Notarios Públicos de Santiago, doña María Soledad Santos Muñoz, la primera, segunda, cuarta y quinta, y don Rubén Galecio Gómez, la tercera.
