@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Ricardo Saavedra Maffet, RUN 4.486.353-7, en el cargo de Director del Servicio de Salud Aysén del General Carlos Ibáñez del Campo, grado 2° EUS, 55% de asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años, a contar del 1º de julio de 2008.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Aysén del General Carlos Ibáñez del Campo.
