@@ -1,0 +1,2 @@
+Artículo 2. Defínase la ampliación del límite urbano en el Sector Punta Larga Oriente, enunciado en el Artículo 1 precitado, por la línea poligonal cerrada 1-2-3 4 5 6-7-8-9-10-11-12-13-14-15-16-17-18-
+19-20-21-22-23-24-25-26-27-28-1, que la delimita y que constituye el nuevo límite urbano, cuyos puntos y tramos se describen en el Artículo 3 de la presente modificación a la Ordenanza Local del Plan Regulador Comunal de Frutillar.

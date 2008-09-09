@@ -1,0 +1,1 @@
+2.- El texto del Decreto de la Modificación al Plan Regulador Comunal de Frutillar, Sector Punta Larga Oriente, que se aprueba en el punto anterior es el siguiente: MODIFICACIÓN AL PLAN REGULADOR COMUNAL DE FRUTILLAR SECTOR PUNTA LARGA ORIENTE ORDENANZA LOCAL COMPLEMENTARIA 2008

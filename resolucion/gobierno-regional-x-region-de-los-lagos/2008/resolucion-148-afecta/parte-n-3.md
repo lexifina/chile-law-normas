@@ -1,0 +1,1 @@
+3.- Previa publicación de la presente resolución en el Diario Oficial, la I. Municipalidad de Frutillar, publicará un extracto de la presente Resolución en algún periódico de los de mayor circulación en la comuna. Asimismo deberá archivar en el Conservador de Bienes Raíces de la comuna los planos que contienen la proposición aprobada.
