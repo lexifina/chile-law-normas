@@ -1,0 +1,3 @@
+ESTABLECE DISEÑO DEL AVISO PARA LA COMUNICACIÓN AL PÚBLICO DE LA VENTA DE PRODUCTOS HECHOS CON TABACO
+Núm. 147.- Santiago, 3 de diciembre de 2007.- Visto: Lo establecido en el artículo 3º de la ley Nº 19.419; lo dispuesto en el decreto Nº 128 de 2007, de este Ministerio, que Establece Advertencia para Envases de Productos Hechos con Tabaco; lo dispuesto en el decreto con fuerza de ley Nº 1, de 2005, de este Ministerio, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y las leyes Nº 18.933 y Nº 18.469; y el artículo 32 número 6 de la Constitución Política de la República,
+Decreto:
