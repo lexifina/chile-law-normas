@@ -1,0 +1,1 @@
+Artículo segundo.- Conforme a lo dispuesto en el artículo vigésimo transitorio de la ley Nº 20.255, el Instituto de Normalización Previsional ejercerá las funciones y atribuciones que correspondan al Instituto de Previsión Social hasta la fecha en que esta última Institución entre en funciones.
