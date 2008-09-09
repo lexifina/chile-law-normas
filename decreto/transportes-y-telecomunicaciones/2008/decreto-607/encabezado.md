@@ -1,0 +1,18 @@
+OTORGA CONCESIÓN DE RADIODIFUSIÓN SONORA EN FRECUENCIA MODULADA PARA LA LOCALIDAD DE PUERTO CISNES
+Santiago, 14 de julio de 2008.- Con esta fecha se ha decretado lo que sigue:
+Núm. 607.- Vistos:
+a) El decreto ley N° 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría;
+b) La ley N° 18.168, General de Telecomunicaciones, en adelante la ley;
+c) El N° 1 del artículo 3 del párrafo III de la resolución N° 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución N° 520, de 1996, ambas de la Contraloría General de la República;
+d) El decreto supremo N° 126, de 1997, del Ministerio de Transportes y Telecomunicaciones, que aprobó el Reglamento de Radiodifusión Sonora;
+e) La resolución exenta N° 36, de 1987, de la Subsecretaría, que fijó norma sobre requisitos básicos de las estaciones de radiodifusión sonora;
+f) La resolución exenta N° 479, de 1999, modificada por resolución exenta N° 1.117, de 2000, ambas de Subsecretaría, que fijó norma técnica para el servicio radiodifusión sonora;
+g) La resolución exenta N° 1.354, de 26.10.2007, de la Subsecretaría, que aprobó las bases del concurso público de radiodifusión sonora correspondiente al tercer cuatrimestre de 2007.
+Considerando:
+a) El llamado a concurso público para el
+otorgamiento de concesiones de radiodifusión sonora, efectuado por el Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial N° 38.865, de 15.09.2007;
+b) Lo solicitado por la interesada, mediante ingreso Subtel N° 59.346, de 29.11.2007;
+c) Lo informado por la Subsecretaría mediante memorándum N° 23/C, de 28.01.2008;
+d) La resolución exenta N° 399, de 29.04.2008, del Ministerio de Transportes y Telecomunicaciones, que asignó la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Puerto Cisnes, XI Región, a Sociedad de Comunicaciones El Shaddai Limitada;
+e) Que no se dedujo reclamación en contra de la resolución exenta que asignó la concesión, y en uso de mis atribuciones,
+Decreto:
