@@ -1,0 +1,4 @@
+Artículo 6. Normas especiales sobre estilo arquitectónico y materialidad:
+Agréguense las siguientes disposiciones al final del Artículo 16 de la Ordenanza Local del Plan Regulador Comunal de Frutillar:
+Para las nuevas zonas establecidas en el Artículo 7, que incorporó al Artículo 20 de la Ordenanza Local del Plan Regulador Comunal de Frutillar, la macro área del sector de Punta Larga Oriente, se tendrán presentes los siguientes fundamentos para aplicar las condicionantes que se detallan a continuación:
+Con el objeto de mantener y resguardar las características principales de los nuevos terrenos urbanos, para el caso que exista reglamento de copropiedad inmobiliaria en determinados sectores, se deberán cumplir las condiciones urbanísticas y constructivas especialmente establecidas en el reglamento de copropiedad.
