@@ -1,0 +1,2 @@
+1.- Apruébase la modificación estatutaria acordada por el Comité Olímpico de Chile, que se contiene en escritura pública de 8 de agosto de 2006, otorgada ante don Sergio Carmona Barrales, a la que se redujo el Acta de la Asamblea Extraordinaria, celebrada el día 15 de junio de 2006, escritura que contiene el texto refundido, sistematizado y concordado del Estatuto del Comité Olímpico de Chile.
+2.- Inscríbase a la Organización Deportiva denominada Comité Olímpico de Chile en el Registro Nacional de Organizaciones Deportivas.
