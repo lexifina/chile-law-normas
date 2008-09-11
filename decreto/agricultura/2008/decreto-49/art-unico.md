@@ -1,0 +1,4 @@
+Artículo único: Institúyese el 1º de agosto de cada año, como "Día del Ministerio de Agricultura".
+La Subsecretaría de Agricultura, las Secretarías Regionales Ministeriales, los Servicios dependientes y organismos relacionados con esta Secretaría de Estado deberán, en ese día, organizar actos dedicados a relevar políticas, programas y/o acciones sectoriales de importancia regional y nacional.
+Las celebraciones pertinentes, podrán realizarse en otra fecha por razones de buen servicio fundadas, calificadas por la Subsecretaría de Agricultura, o en el siguiente día hábil si la referida fecha recayere en día sábado, domingo o feriado.
+Los gastos que irroguen al Ministerio de Agricultura las actividades antes señaladas, se financiarán con gastos de representación de la Subsecretaría de Agricultura, en la medida que concurran los requisitos establecidos en el clasificador presupuestario del sector público para este tipo de gastos.
