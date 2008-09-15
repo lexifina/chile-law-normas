@@ -1,0 +1,1 @@
+Artículo 6°.- El requisito de formación especializada en materias de familia o infancia exigido por el artículo 112 de la ley N° 19.968 para inscribirse en el Registro de Mediadores, se hará exigible un año después de la entrada en vigencia de esta ley.
