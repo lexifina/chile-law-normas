@@ -1,0 +1,1 @@
+Artículo 1°.- Las dotaciones adicionales que se establecen en esta ley, serán nombradas y asumirán sus funciones en la calidad jurídica y en la fecha que determine la Corte Suprema, previo informe de la Corporación Administrativa del Poder Judicial. En todo caso, las dotaciones deberán encontrarse completamente nombradas a más tardar el 31 de diciembre de 2008.
