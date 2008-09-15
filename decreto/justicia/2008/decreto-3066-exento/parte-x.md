@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social y Cultural La Puerta", que podrá usar también el nombre "O.N.G. La Puerta", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1050, con fecha 12 de noviembre de 2007, en la Notaría Pública de Concepción, de don Héctor Jaime Sepúlveda Quintana.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
