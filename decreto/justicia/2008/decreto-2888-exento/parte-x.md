@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural San Marcos de Arica", con domicilio en la Provincia de Arica, XV Región de Arica y Parinacota.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de septiembre de 2007 y 8 de mayo de 2008, otorgadas ante el Notario Público de Arica, don Armando Sánchez Risi.
