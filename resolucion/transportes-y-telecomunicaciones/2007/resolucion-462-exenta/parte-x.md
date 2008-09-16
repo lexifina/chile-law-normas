@@ -1,6 +1,9 @@
 1.- Establécense pistas de uso exclusivo para buses de transporte público urbano de pasajeros, en el costado derecho de las vías y ejes viales que más adelante se indican, según sentido de tránsito.
 Los tramos y sentido de circulación de las vías y ejes viales en que se establecen estas pistas de uso exclusivo, son los siguientes:
-Vía o Eje Desde Hasta Sentido Pista Exclusiva Eje Av. José Pedro Alessandri Av. Av. Ambos
+Vía o Eje Desde Hasta Sentido Pista
+Exclusiva
+Eje Av. José
+Pedro Alessandri Av. Av. Ambos
 - Av. Macul Américo Irarrázaval sentidos
 Vespucio
 Eje Av. Av. Av.
@@ -35,7 +38,7 @@ Miguel Placer Balmaceda Ambos
 Carrera sentidos
 ELIMINADA
 Av. Las Condes Av. Manquehue Pastor
-Fernández Ambos D.O. 17.12.2007
+Fernández Ambos
 sentidos
 Av. Los
 Pajaritos Anunciación 5 de Abril Ambos
@@ -63,6 +66,18 @@ Av. Los Sucre Pío X Sentido
 Leones S-N
 Av. Francisco Av. Tomás Av. Vicuña Sentido
 Bilbao Moro Mackenna O-P
+Av. Exposición Av. Libertador Av. Pedro Sentido N-S
+Bernardo Aguirre
+O'Higgins Cerda
+(Alameda)
+Bascuñan Av. Ramón Av. Sentido S-N
+Guerrero Subercaseaux Libertador
+Bernardo
+O'Higgins
+(Alameda)
+Av. Ramón Av. Pedro Bascuñan Sentido P-O
+Subercaseaux Aguirre Guerrero
+Cerda
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
