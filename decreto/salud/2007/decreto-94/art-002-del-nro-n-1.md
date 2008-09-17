@@ -1,0 +1,1 @@
+Artículo 2º: Toda persona internada en un centro hospitalario tiene derecho a profesar la creencia religiosa que libremente ha elegido o no profesar ninguna y, asimismo, a manifestar dicha circunstancia libremente o abstenerse de hacerlo, sin que pueda ser coaccionado a actuar en un sentido contrario al que ha elegido a tal respecto.

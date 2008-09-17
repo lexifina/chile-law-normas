@@ -1,0 +1,2 @@
+Artículo 15º: Formarán parte de la Unidad de Acompañamiento Espiritual quienes presten asistencia religiosa de manera permanente. El encargado de dicha Unidad será un funcionario del establecimiento hospitalario designado para el efecto por el Director del Hospital.
+Para el cumplimiento de sus funciones, a cada Unidad de Acompañamiento Espiritual se le facilitará una oficina próxima al lugar de culto del establecimiento hospitalario, donde además podrá guardar sus archivos y desarrollar otras tareas que se le encomienden.
