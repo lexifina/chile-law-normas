@@ -1,0 +1,1 @@
+Artículo 12º: Salvo que se les relevare del deber de guardar secreto por aquel que lo hubiere confiado, todo el que preste asistencia religiosa tiene el deber de guardar el secreto que se les hubiere confiado, pero únicamente en lo que se refiriere a dicho secreto de acuerdo a lo preceptuado en el artículo 303 del Código Procesal Penal.
