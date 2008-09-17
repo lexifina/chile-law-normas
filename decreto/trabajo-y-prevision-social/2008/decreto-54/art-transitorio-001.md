@@ -1,0 +1,1 @@
+Artículo 1°. Las disposiciones del presente reglamento relativas al subsidio a la contratación comenzarán a regir el día 1° de octubre de 2008, mientras que aquellas que inciden sobre el subsidio a la cotización lo harán el día 1° de julio de 2011.
