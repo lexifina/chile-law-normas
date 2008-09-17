@@ -1,0 +1,2 @@
+Artículo 7°: La asistencia religiosa será prestada cuidando de respetar y no interferir con los procedimientos médicos asistenciales que deban efectuarse a los pacientes y a quienes compartan la habitación con aquellos. Para esto deberán programarse las visitas en horarios adecuados y suspenderlas si lo requieren las acciones terapéuticas.
+La entrega de estampas religiosas, libros, folletos u otros objetos de divulgación religiosa, sólo podrá realizarse a persona determinada y cuando ésta hubiera expresado su voluntad de recibirlos.
