@@ -1,0 +1,1 @@
+Artículo 17º: La coordinación a nivel nacional de dichas Unidades de Acompañamiento Espiritual estará a cargo del Subsecretario de Redes Asistenciales, quien se asesorará por la Unidad de Acompañamiento Espiritual del Ministerio de Salud.
