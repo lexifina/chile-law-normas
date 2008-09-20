@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por calle Carmen, entre Av. Libertador Bernardo O'Higgins (Alameda) y calle Curicó, de la comuna de Santiago, desde el 22 de septiembre al 22 de octubre del presente año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N° 18.290.
