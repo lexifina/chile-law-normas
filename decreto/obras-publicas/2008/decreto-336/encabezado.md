@@ -1,0 +1,24 @@
+MODIFICA POR RAZONES DE INTERÉS PÚBLICO LAS CARACTERÍSTICAS DE LAS OBRAS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA 'CONCESIÓN INTERNACIONAL RUTA 5, TRAMO TEMUCO - RÍO BUENO'
+Núm. 336.- Santiago, 26 de mayo de 2008.- Vistos:
+- El DFL MOP Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos.
+- El Decreto Supremo MOP N° 900, de 1996, que fijó el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas, en particular su artículo 19º.
+- El Decreto Supremo MOP Nº 956, de 1997, Reglamento de la Ley de Concesiones, en especial su artículo 69º.
+- El Decreto Supremo MOP Nº 758, de fecha 14 de agosto de 1997, que adjudica el contrato de concesión para la ejecución, conservación y explotación de la obra pública fiscal denominada 'Concesión Internacional Ruta 5, Tramo Temuco - Río Bueno'.
+- El Decreto Supremo MOP Nº 1.897, de fecha 16 de mayo de 2000, que modificó el régimen jurídico del contrato de concesión, para hacerle aplicables las normas establecidas en el Decreto Supremo MOP Nº 956 de 1997, Reglamento de la Ley de Concesiones.
+- El Decreto Supremo MOP Nº 4.938, de fecha 31 de octubre de 2000, que aprobó el 'Convenio Complementario Nº 1 de Modificación del Contrato de Concesión de la Obra Pública Fiscal denominada Concesión Internacional Ruta 5, Tramo Temuco- Río Bueno'.
+- La Resolución DGOP (Exenta) Nº 2.275, de fecha 27 de septiembre de 2001, que autorizó a la sociedad concesionaria a cambiar su nombre o razón social por 'Ruta de los Ríos Sociedad Concesionaria S.A.'.
+- El Decreto Supremo MOP Nº 786, de fecha 31 de julio de 2003, que aprobó el 'Convenio Complementario Nº 2 de Modificación del Contrato de Concesión de la Obra Pública Fiscal denominada Concesión Internacional Ruta 5, Tramo Temuco - Río Bueno'.
+- El Decreto Supremo MOP Nº 524, de fecha 30 de junio de 2005, que aprobó el 'Convenio Complementario Nº 3 de Modificación del Contrato de Concesión de la Obra Pública Fiscal denominada Concesión Internacional Ruta 5, Tramo Temuco - Río Bueno'.
+- El Oficio Ord. Nº 1.484, de fecha 16 de agosto de 2006, de la Directora de Concesiones de Obras Públicas.
+- El Oficio Ord. Nº 24/08, de fecha 28 de abril de 2008, del Inspector Fiscal.
+- La carta IF 07 - 2008, de fecha 29 de abril de 2008, de la Sociedad Concesionaria.
+- La Resolución N° 520, de 1996, de la Contraloría General de la República que fijó el texto refundido, coordinado y sistematizado de la Resolución N° 55, de 1992,
+Considerando:
+1. Que los artículos 19º de la Ley de Concesiones de Obras Públicas y 69º de su Reglamento, establecen que el Ministerio de Obras
+Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público, las características de las obras y servicios contratados.
+2. Que mediante Oficio Ord. Nº 1.484, de fecha 16 de agosto de 2006, la Directora de Concesiones de Obras Públicas informó a la Sociedad Concesionaria respecto del proceso de análisis de la condición actual del contrato de concesión, en el marco de un enfoque orientado al mejoramiento progresivo de los niveles de servicio y calidad, de tal forma de identificar líneas de acción que permitan determinar los mejoramientos que pudiesen ser incorporados.
+3. Que el Ministerio de Obras Públicas se encuentra desarrollando un programa de mejoramiento de las características de las obras del contrato concesión de la obra pública fiscal denominada 'Concesión Internacional Ruta 5, Tramo Temuco - Río Bueno', de modo de actualizar sus estándares de seguridad. Dicho programa considera, en una primera etapa, la contratación de los proyectos de ingeniería de las obras que el Ministerio de Obras Públicas ha identificado como prioritarias, de modo de considerar, en una etapa posterior, la contratación de las mismas.
+4. Que mediante Oficio Ord. Nº 24/08, de fecha 28 de abril de 2008, el Inspector Fiscal del contrato, solicitó a la Sociedad Concesionaria ratificar los acuerdos que han alcanzado las partes en el último tiempo y que, entre otras materias, dicen relación con el valor total y definitivo, a suma alzada, de la ejecución de los proyectos de ingeniería de Seguridad Normativa y elaboración de las especificaciones, los antecedentes y planimetrías.
+5. Que mediante carta IF 07 - 2008, de fecha 29 de abril de 2008, la Sociedad Concesionaria ratificó el monto total y definitivo, a suma alzada, de la ejecución de los proyectos de ingeniería de Seguridad Normativa y elaboración de las especificaciones, los antecedentes y planimetrías solicitado por el Inspector Fiscal.
+6. Que el Ministerio de Obras Públicas ha estimado de interés público la ejecución de los proyectos de ingeniería de las obras por la Sociedad Concesionaria, toda vez que estas obras mejoran las condiciones de seguridad vial de la Ruta,
+Decreto :
