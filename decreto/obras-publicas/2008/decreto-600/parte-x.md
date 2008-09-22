@@ -1,0 +1,5 @@
+1º Desígnase, a contar de esta fecha, al Sr. Miguel Ángel Carvacho Zapata, RUN Nº 5.329.569-K, ingeniero civil, en el cargo de Directivo, Secretario Regional Ministerial de Obras Públicas de la VIII Región, grado 3° E.U.S., de la Planta de la Subsecretaría de Obras Públicas, con residencia en Concepción.
+2º Cancélese al funcionario indicado la Asignación Profesional correspondiente al grado 3º E.U.S., y una Asignación de Responsabilidad Superior, equivalente a un 40% de su sueldo, conforme a lo dispuesto en la ley Nº 19.185 y en el D.L. Nº 1.170, de 1977.
+3º Establécese que por razones impostergables de buen servicio, el profesional designado debe asumir sus funciones en la fecha dispuesta en el presente decreto.
+4º Páguense las remuneraciones correspondientes, con cargo al Subtítulo 21, de la Subsecretaría de Obras Públicas, Ley de Presupuesto año 2008.
+5º Comuníquese el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, a la Secretaría Regional Ministerial de Obras Públicas de la VIII Región, al Departamento de Presupuesto y al Departamento de Personal de la Subsecretaría de Obras Públicas.
