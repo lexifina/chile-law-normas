@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA PRESENTADA POR DON OMAR HERNÁNDEZ ALCAYAGA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS DE LA VIII REGIÓN DEL BÍO BÍO
+Núm. 515.- Santiago, 29 de julio de 2008.- Vistos: La renuncia voluntaria adjunta; lo dispuesto en el Art. Nº147º, del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; en el DFL. Nº 291, de 1993, que fija el texto actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, y en uso de las facultades que me confiere el DFL. MOP Nº 850, de 1997,
+Decreto:
