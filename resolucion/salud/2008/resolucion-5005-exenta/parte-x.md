@@ -1,0 +1,1 @@
+Por resolución exenta Nº 5.005, de 25.08.08, se aprobó nuevo Arsenal Farmacológico Básico para los Consultorios de Atención Primaria (Centros de Salud y Centros de Salud Familiar) ubicados en el territorio de competencia del Servicio de Salud Ñuble, el que se encuentra publicado en www.serviciodesaludnuble.cl.
