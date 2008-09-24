@@ -1,0 +1,1 @@
+Trasládase provisionalmente la Notaría - Conservador y Archivero Judicial de Chaitén, a la comuna de Futaleufú, en tanto dure la declaración de zona afectada por catástrofe, de conformidad a lo establecido en el decreto supremo Nº 588, de 2008, del Ministerio del Interior.
