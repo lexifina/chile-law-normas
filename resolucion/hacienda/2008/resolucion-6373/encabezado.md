@@ -1,0 +1,6 @@
+MODIFICA MANUAL DE ZONA FRANCA
+Núm. 6.373.- Valparaíso, 22 de agosto de 2008.- Vistos y considerando: El Manual de Zona Franca puesto en vigencia por la resolución Nº 74/84, de esta Dirección Nacional de Aduanas.
+El oficio Ord. Nº 10078, de fecha 17.07.08, del Sr. Subdirector de Fiscalización, mediante el cual expone que en la Reunión de Directores Regionales y Administradores de Aduanas, celebrada en el mes de julio del año en curso, la Aduana de Punta Arenas planteó la necesidad de eliminar la exigencia de praticar reconocimiento físico al 100% de las S.R.F. que amparan vehículos, en virtud de la eliminación del Valor FOB máximo para la importación de vehículos a la Zona Franca de Extensión.
+La necesidad de compatibilizar los cambios experimentados en materias aduaneras, hace necesario modificar el Manual de Zona Franca aprobado por la resolución Nº 74 (D.O. 13.02.1984), respecto del documento "Declaración Registro Factura" (ex S.R.F.), en el sentido que el reconomiento físico se practique en aquellos casos seleccionados en virtud de riesgos involucrados.
+Teniendo presente: Lo dispuesto en los numerales 7 y 8 del artículo 4º del DFL Nº 329, de 1979, Ley Orgánica del Servicio Nacional de Aduanas y el artículo 1º del DL Nº 2.554, de 1979, dicto la siguiente,
+Resolución:
