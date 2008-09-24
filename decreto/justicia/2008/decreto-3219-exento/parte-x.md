@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Capacitación Bomberos de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de junio y 20 de agosto de 2008, otorgadas ante los Notarios Públicos de Santiago don Cristián Andrés del Fierro Ruedlinger, suplente del titular don Pedro Sadá Azar, la primera, y don Pedro Sadá Azar, la segunda.
