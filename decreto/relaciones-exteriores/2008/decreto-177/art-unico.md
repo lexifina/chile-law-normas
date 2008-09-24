@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Decisión Nº 2 sobre Procedimientos Operacionales mencionados en el Artículo 52 del Acuerdo de Asociación Económica Estratégica entre la República de Chile y Japón, adoptada el 3 de septiembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
