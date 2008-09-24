@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre el Trabajo Remunerado de Familiares Dependientes del Personal de las Misiones Diplomáticas y Consulares entre la República de Chile y la República de Polonia, adoptado por Cambio de Notas fechadas en Varsovia el 5 de julio de 1995: cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
