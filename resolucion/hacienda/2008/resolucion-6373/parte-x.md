@@ -1,0 +1,7 @@
+I. Modifícase el Manual de Zona Franca, en los siguientes términos:
+1. Reemplázase el numeral 1.1.1, Nº 6, punto (1), del CAP. I, por el siguiente:
+"(1) Este porcentaje no deberá considerar aquellas S.R.F. que amparen la importación de vehículos automotores, en cuyo caso el reconocimiento físico deberá corresponder a un % de las S.R.F. presentadas, de conformidad a la identificación de riesgos involucrados que se hayan establecido previamente. Al practicar esta operación, los funcionarios aduaneros deberán constar que los vehículos cumplan con los requisitos establecidos en el Anexo 8 de esta resolución".
+2. Reemplazáse el numeral 1.1.4.1, Nº 6, punto (1), del CAP. I, por el suguiente:
+"(1) Este porcentaje no deberá considerar aquellas S.R.F. que amparen la importación de vehículos automotores, en cuyo caso el reconocimiento físico deberá corresponder a un % de las S.R.F. presentadas, de conformidad a la identificación de riesgos involucrados que se hayan establecido previamente. Al practicar esta operación, los funcionarios aduaneros deberán constar que los vehículos cumplan con los requisitos establecidos en el Anexo 8 de esta resolución".
+II. Como consecuencia de lo anterior, reemplázanse las Hojas CAP. I-24 y CAP. I-33 del Manual de Zona Franca, por las que se adjuntan a la presente resolución.
+III. Las presentes instrucciones comenzarán a regir a contar de la fecha de la publicación en el Diario Oficial.
