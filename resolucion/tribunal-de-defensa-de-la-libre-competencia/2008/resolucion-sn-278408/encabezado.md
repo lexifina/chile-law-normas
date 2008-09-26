@@ -1,0 +1,2 @@
+SOLICITUD DE INFORME DE EMPRESA PORTUARIA COQUIMBO SOBRE LICITACIÓN DE LOS SITIOS 1 Y 2 DEL FRENTE DE ATRAQUE DEL PUERTO DE COQUIMBO
+En los autos Rol NC Nº 303-08, caratulados "Solicitud de informe de Empresa Portuaria Coquimbo sobre licitación de los Sitios 1 y 2 del frente de atraque del Puerto de Coquimbo" el Tribunal de Defensa de la Libre Competencia, con fecha dieciséis de septiembre de dos mil ocho, ha ordenado publicar en extracto la siguiente resolución, de igual fecha:
