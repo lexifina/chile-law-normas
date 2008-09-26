@@ -1,1 +1,0 @@
-Artículo segundo: Derógase el Reglamento de Seguridad para la Protección de la Aviación Civil contra Actos de Interferencia Ilícita "DAR 17", aprobado por decreto supremo (Av.) Nº 871 de 1996 y sus modificaciones.
