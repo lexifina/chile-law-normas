@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el Reglamento Transporte Sin Riesgos de Mercancías Peligrosas por Vía Aérea, aprobado por Decreto Supremo Nº 746 del 25 de octubre de 1989, del Ministerio de Defensa Nacional.
