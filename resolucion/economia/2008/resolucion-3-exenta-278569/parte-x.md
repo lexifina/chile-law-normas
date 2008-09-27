@@ -1,0 +1,8 @@
+1.- Autorízase la actividad de pesca recreativa de especies salmonídeas en el Lago Llanquihue, entre el segundo viernes del mes de septiembre y el segundo jueves del mes de noviembre, ambas fechas inclusive, correspondientes al año 2008, bajo las siguientes condiciones:
+a) Pesca embarcada: sólo podrá efectuarse a una distancia no menor a 1.000 metros desde la desembocadura o nacimiento de cualquier arroyo o río, mediante pesca con señuelo artificial y anzuelos sin rebarba, con devolución obligatoria de todas las especies capturadas.
+b) Pesca de orilla de lagos: sólo podrá efectuarse pesca con señuelo artificial y anzuelos simples sin rebarba, con devolución obligatoria de todas las especies capturadas, la que deberá realizarse a una distancia no menor a 1.000 metros desde la desembocadura o nacimiento de cualquier arroyo o río.
+Durante el período señalado en el inciso 1º del presente artículo, se prohíbe la pesca de orilla en ríos o arroyos.
+2.- Asimismo, en el período señalado en el numeral anterior y en el resto de la temporada de pesca, comprendida entre el segundo viernes del mes de noviembre de 2008 y el primer domingo del mes de mayo de 2009, ambas fechas inclusive, la actividad de pesca recreativa de salmónidos en el Lago Llanquihue se realizará bajo las siguientes condiciones:
+a) Con señuelo artificial y anzuelos sin rebarba.
+b) Sólo se permitirá la captura sin devolución de un ejemplar, en cada jornada de pesca, por pescador, de un peso mínimo de 750 gramos o de 35 centímetros de longitud.
+3.- La infracción a lo dispuesto en el presente decreto será sancionada con las penas y en conformidad al procedimiento contemplado en la ley Nº 20.256.
