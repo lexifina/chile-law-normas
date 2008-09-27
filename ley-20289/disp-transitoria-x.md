@@ -1,0 +1,1 @@
+Artículo transitorio.- La modificación contenida en el artículo 2° regirá respecto de los buses interurbanos y rurales de transporte público remunerado de pasajeros que se adquieran a contar del 1 de enero de 2009.
