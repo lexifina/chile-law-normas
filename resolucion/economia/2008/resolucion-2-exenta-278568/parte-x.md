@@ -1,0 +1,6 @@
+1.- Autorízase la actividad de pesca recreativa de especies salmonídeas en el Río Puelo, sector bajo, desde el sector El Salto hasta la desembocadura en el Seno de Reloncaví, incluyendo los ríos y arroyos, efluentes y afluentes, ubicado en la X Región, entre el segundo viernes del mes de septiembre y el segundo jueves del mes de noviembre, ambas fechas inclusive, correspondientes al año 2008.
+2.- Las actividades de pesca recreativa que se realicen en el Río Puelo, sector bajo, desde el sector El Salto hasta la desembocadura en el Seno de Reloncaví, incluyendo los ríos y arroyos, efluentes y afluentes, ubicado en la X Región, entre el segundo viernes del mes de septiembre de 2008 y el primer domingo de mayo de 2009, ambas fechas inclusive, deberá realizarse bajo las siguientes condiciones:
+a) Con señuelos con un máximo de tres anzuelos, sean éstos simple, doble o triple, todos sin rebarba.
+b) Se autoriza el uso de dropper o mosca remolcada.
+c) Sólo se permitirá la captura sin devolución de un ejemplar, en cada jornada de pesca, por pescador, de un peso mínimo de 750 gramos o de 35 centímetros de longitud.
+3.- La infracción a lo dispuesto en el presente decreto será sancionada con las penas y en conformidad al procedimiento contemplado en la ley Nº 20.256.
