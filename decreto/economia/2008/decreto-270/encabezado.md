@@ -1,0 +1,3 @@
+DESIGNA MIEMBRO EN EL CONSEJO DIRECTIVO DEL COMITÉ IMAGEN PAÍS-CORFO
+Núm. 270.- Santiago, 18 de julio de 2008.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; en el Acuerdo del Consejo de la Corporación de Fomento de la Producción Nº 2.496, de fecha 31 de marzo de 2008, modificado por el Acuerdo Nº 2.510, de 19 de mayo de 2008, que crea el Comité Imagen País y fija normas mínimas de funcionamiento; en la resolución (A) Nº 215 de 2008, del Vicepresidente Ejecutivo del Consejo de la Corporación de Fomento de la Producción, que aprueba el Reglamento por el cual debe regirse el Comité Imagen País - CORFO, y en la resolución Nº 520 de 1996, de la Contraloría General de la República y sus modificaciones.
+Decreto:
