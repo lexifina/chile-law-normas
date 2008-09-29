@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Hualqui, señal distintiva XQC-257, individualizada en la letra e) de los Vistos, cuyo titular era la Ilustre Municipalidad de Hualqui.
