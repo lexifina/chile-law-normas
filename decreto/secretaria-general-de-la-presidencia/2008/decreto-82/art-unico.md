@@ -1,0 +1,1 @@
+Artículo único.- Acéptase, a contar del 1 de agosto de 2008, la renuncia presentada como Presidenta de la Comisión Asesora Presidencial para la Protección de los Derechos de las Personas, a doña Danae Mlynarz Puig.
