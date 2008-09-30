@@ -1,0 +1,6 @@
+CERTIFICADO
+Certifico que el Concejo Municipal de Valdivia, en Sesión Ordinaria del martes 16 de septiembre de 2008, adoptó el siguiente acuerdo:
+Acuerdo Nº 259.-/ El Concejo Municipal de Valdivia, acuerda aprobar propuesta consensuada del Plano Seccional como Figura de Enmienda Nº 01-2008 - Modificación al Plano Regulador Vigente, en virtud de los artículos 2.1.13 y 2.1.14 de la Ordenanza General de Urbanismo y Construcciones y los artículos 45 y 46 de la Ley General de Urbanismo y Construcciones: "Prolongación de Avda. Simpson entre Avdas. Ramón Picarte y Avda. Lynch de acuerdo a su nuevo trazado que ha sido precisado y con un perfil de 32 mts. en su inicio con Picarte como Calle Troncal y de 20 mts. al final con Lynch como Calle Colectora de acuerdo al art. 2.3.2 Nº 3 de la Ordenanza General de Urbanismo y Construcciones", y según lo previsto en la Lámina Nº 1 correspondiente al Plano Seccional.
+Votan favorablemente el acuerdo los concejales señores Marcos Ilabaca Cerda, Omar Sabat Guzmán, Fernando Schultz Oettinger, Marcos Cortez Muñoz, Enrique Salinas Aguilar, Francisco Eguiluz Figueroa y Jaime Valdenegro Cortés, y Alcalde señor Bernardo Berger Fett.
+Vota rechazando el acuerdo el concejal señor Israel Huito López.
+Valdivia, septiembre 22 de 2008.- Patricia Estrada Iturra, Secretaria Municipal.
