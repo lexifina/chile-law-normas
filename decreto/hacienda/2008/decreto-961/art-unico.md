@@ -1,0 +1,1 @@
+Artículo único.- Establécese, de conformidad con lo dispuesto en el artículo 1° de la ley N° 20.259, modificado por el artículo 3° de la ley N° 20.291, el componente variable del Impuesto a las Gasolinas Automotrices en 2,5 (dos coma cinco) UTM/m3 (unidades tributarias mensuales por metro cúbico).
