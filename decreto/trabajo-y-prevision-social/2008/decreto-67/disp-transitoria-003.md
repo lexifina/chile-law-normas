@@ -1,0 +1,1 @@
+Artículo Tercero.- En tanto no entren en funciones el Instituto de Seguridad Laboral y el Instituto de Previsión Social, las menciones hechas a ese Instituto en este Reglamento, se entenderán aplicables al Instituto de Normalización Previsional.
