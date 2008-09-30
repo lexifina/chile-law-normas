@@ -1,0 +1,1 @@
+Exclúyase a don Juan Ignacio Ernesto León Lira (RUN Nº 12.778.694-1), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 453, de 26 de abril de 2005, tomado razón por la Contraloría General de la República el 26 de mayo del mismo año.
