@@ -1,0 +1,6 @@
+# Decreto 1207 de 2008, Ministerio de Hacienda: ESTABLECE COMISIONES Y TASAS MÁXIMAS A QUE SE REFIEREN LOS INCISOS OCTAVO Y DÉCIMO CUARTO DEL ARTÍCULO 61 BIS Y EL ARTÍCULO 179, TODOS DEL DECRETO LEY Nº 3.500, DE 1980
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=278542&idVersion=2008-09-30>
+- Date: 2008-09-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de septiembre de 2008 (2008-09-30); publicada en el Diario Oficial el 30 de septiembre de 2008, promulgada el 24 de septiembre de 2008)
+- Text layer: html
+- Units: 3
