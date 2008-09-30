@@ -1,0 +1,1 @@
+Artículo único: Agrégase en la parte final del párrafo segundo del artículo primero del Decreto N°157, de 19 de agosto de 2008, del Ministerio de Minería, la palabra 'semanas', inmediatamente después de la frase '39 semanas, 0 meses y 39', indicadas para los parámetros 'n' 'm' y 's' de Kerosene Doméstico, P. Diesel y Gas Licuado.
