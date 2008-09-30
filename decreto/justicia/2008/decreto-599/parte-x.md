@@ -1,0 +1,1 @@
+Exclúyase a doña Victoria Petronila Ahumada Avendaño (RUN Nº 7.287.109-K), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluida en virtud del decreto de Justicia Nº 968, de 23 de octubre de 2002, tomado razón por la Contraloría General de la República el 15 de noviembre del mismo año.
