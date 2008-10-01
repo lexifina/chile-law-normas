@@ -1,0 +1,1 @@
+Los aranceles para los procesos de acreditación y autorización conducidos por la Comisión Nacional de Acreditación para el año 2009, corresponderán a los fijados en la resolución Nº161 exenta del 7 de marzo de 2008, publicada en el Diario Oficial el jueves 13 de marzo de 2008, incrementados en un 9,5%.
