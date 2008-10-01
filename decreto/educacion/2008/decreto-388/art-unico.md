@@ -1,0 +1,1 @@
+Artículo único: Renúevase, a contar del 22 de julio de 2008, por el período legal de tres años, la designación de la arquitecta señora María Loreto Torres Alcoholado, como representante del Ministerio de Vivienda y Urbanismo ante el Consejo de Monumentos Nacionales.
