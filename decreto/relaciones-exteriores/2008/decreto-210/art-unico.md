@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre la República de Chile y Malasia para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación a los Impuestos a la Renta y su Protocolo, suscritos en Santiago el 3 de septiembre de 2004; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
