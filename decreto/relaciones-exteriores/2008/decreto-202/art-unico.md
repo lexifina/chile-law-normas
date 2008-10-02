@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre la Admisión de Chile al Sistema de la Integración Centroamericana en la Categoría de Observador Regional, suscrito en la ciudad de San Salvador, República de El Salvador, el 26 de junio de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
