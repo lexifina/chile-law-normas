@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo Nº 361 de 15 de mayo de 1989, del Ministerio de Defensa Nacional (Subsecretaría de Aviación) que aprobó el "Reglamento para Operaciones de Globos cautivos, Cometas, Cohetes no tripulados y Vehículos ultralivianos".
