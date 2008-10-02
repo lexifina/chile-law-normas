@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Seguridad Social entre la República de Chile y la República de Colombia, suscrito en Santiago el 9 de diciembre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
