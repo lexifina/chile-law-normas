@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Público Buscapersona Avanzado, otorgada por decreto supremo Nº 191 de 1999, del Ministerio de Transportes y Telecomunicaciones, a la empresa Airtime S.A. RUT Nº 96.835.090-0, con domicilio en Francisco Bilbao Nº 2835, comuna de Providencia, Región Metropolitana.
