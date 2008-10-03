@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Santa Rosa, entre las calles Los Paltos y Pedro Córdova, ambas de la comuna de Puente Alto, desde el 29 de septiembre de 2008 y hasta el 30 de enero del año 2009.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley N° 18.290.
