@@ -1,0 +1,2 @@
+1.- Apruébase el Plano Seccional de la Av. Ex Concejal Luis Aceitón en Las Cruces, comuna El Tabo que precisa el trazado de la proyectada Av. ExConcejal Luis Aceitón y los límites de zonificación del área Z6.
+2.- Publíquese en el Diario Oficial el presente decreto alcaldicio, conjuntamente con el Acuerdo Nº 03-22 adoptado en Sesión Ordinaria Nº 22 del Concejo Municipal celebrada el 2 de agosto del 2008.
