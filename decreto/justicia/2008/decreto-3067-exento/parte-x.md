@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Granito de Mostaza", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de febrero y 29 de abril de 2008, otorgadas ante los Notarios Públicos de Osorno, don Fernando Muñoz Bertin, la primera, y de Santiago, don Raúl Iván Perry Pefaur, la segunda.
