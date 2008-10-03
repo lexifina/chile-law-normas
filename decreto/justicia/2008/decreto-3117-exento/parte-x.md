@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Comercial Nuevo Milenio S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de agosto de 2007, 21 de enero, 19 de marzo y 29 de mayo de 2008, otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
