@@ -13,7 +13,9 @@ Octava Región, Asociación
 Gremial ARPESCA A.G.,
 Registro de Asociaciones
 Gremiales 429-8 2.814 0 2.814
-Asociación Gremial Armadores Artesanales Pelágico Coronel-Lota del Bío Bío,
+Asociación Gremial Armadores
+Artesanales Pelágico
+Coronel-Lota del Bío Bío,
 ARPES BIO BIO A.G.,
 Registro de Asociaciones
 Gremiales 445-8 8.584 9 8.593
