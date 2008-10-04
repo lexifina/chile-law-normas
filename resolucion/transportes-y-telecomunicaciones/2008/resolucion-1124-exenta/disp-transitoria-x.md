@@ -1,0 +1,2 @@
+Disposición Transitoria
+Las solicitudes de modificación de concesiones ingresadas con anterioridad a la fecha de publicación en el Diario Oficial de la presente resolución continuarán su trámite regular, sin perjuicio del derecho de desistirse de las mismas, total o parcialmente, por parte de las concesionarias. Con todo, este desistimiento podrá ser ejercido sólo si a la fecha de su ingreso a la Oficina de Partes de la Subsecretaría no ha sido entregada a la oficina de Correos el extracto de su solicitud de modificación para su respectiva publicación.
