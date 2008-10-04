@@ -1,0 +1,9 @@
+FIJA VÍAS DE ACCESO Y SALIDA A SERVICIOS DE TAXIS COLECTIVOS RURALES DE TRANSPORTE PÚBLICO DE PASAJEROS QUE INDICA, EN ZONA URBANA DE LA COMUNA DE COPIAPÓ
+Núm. 463 exenta.- Copiapó, 11 de agosto de 2008.- Visto: Lo dispuesto en el artículo 53 del decreto supremo Nº 212/92, del Ministerio de Transportes y Telecomunicaciones, de la Subsecretaría de Transportes; el Ordinario Nº 902, del 09.06.2008 SEREMITT; el Ord.
+(DDT) Nº 3050, de 12.06.2008, de la Dirección de Tránsito y Transporte Público de Copiapó; el Oficio Nº 167 del Jefe de la S.I.A.T. de Carabineros de Chile, Región de Atacama, y
+Considerando:
+1. Que, mediante Ord. (DDT) Nº 3050, de 12.06.2008, citado en Visto, de la Dirección de Tránsito y Transporte Público de Copiapó, en que solicita considerar alternativa para la fijación de vías para los servicios de locomoción colectiva rural, de acuerdo a lo indicado en el Resuelvo 1 de esta resolución.
+2. Que, mediante Ord. Nº 902, del 09.06.2008, citado en Visto, de la Seremi de Transportes y Telecomunicaciones de Atacama, se solicitó informe a Carabineros de Chile, III Zona de Atacama, S.I.A.T., sobre trazado propuesto al interior de la zona urbana de Copiapó, para servicios rurales de taxis colectivos con trazado Tierra Amarilla-Copiapó.
+3. Que, ambos informes, tanto la solicitud de la Dirección de Tránsito de Copiapó como el de Carabineros de Chile, concuerdan con el trazado propuesto para la fijación de vías para los servicios de locomoción colectiva.
+4. La necesidad de optimizar el sistema de transporte público de pasajeros al interior de la comuna de Copiapó, para mayor beneficio de los usuarios de Tierra Amarilla, para acercamiento al Hospital Regional, con un ordenamiento de él, a través de la fijación de vías para los servicios locomoción colectiva rural, prestados con taxis colectivos entre Copiapó y Tierra Amarilla.
+Resuelvo:
