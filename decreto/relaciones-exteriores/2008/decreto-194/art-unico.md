@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y el Reino de España sobre el Status Jurídico del Centro Cultural de España en Santiago, Chile, adoptado por Cambio de Notas, fechadas en Santiago el 9 de enero y el 12 de marzo de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
