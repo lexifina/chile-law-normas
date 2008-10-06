@@ -132,7 +132,8 @@ de Atacama todo tipo de opera-
 ciones aduaneras.
 8. Puerto de Permanente Paso de personas y
 Mejillones todo tipo de
-9.Aeropuerto Permanente Paso de personas y Internacional todo tipo de opera-
+9.Aeropuerto Permanente Paso de personas y
+Internacional todo tipo de opera-
 Cerro Moreno ciones aduaneras.
 10.Puerto de Permanente Paso de personas y
 Antofagasta todo tipo de opera-
@@ -473,7 +474,6 @@ Antonio Samoré y todo tipo de
 4. Paso Carirriñe Permanente Paso de personas y
 39°47' S todo tipo de
 71°40' W operaciones aduaneras
-D.O. 24.01.2005
 5. Paso Huahum Permanente Paso de personas y todo
 40°06' S tipo de operaciones
 71°41' W aduaneras
@@ -515,7 +515,8 @@ Puelo Fluvial y todo tipo de
 10.Paso Río Encuentro Permanente Paso de personas y todo
 43º35'S tipo de operaciones
 71º45'W aduaneras.
-11.Panguipulli Permanente Paso de personas y todo tipo
+11.Panguipulli Permanente Paso de personas y
+todo tipo
 de operaciones
 aduaneras.
 12.Muelle en Permanente Paso de personas y
@@ -537,59 +538,59 @@ Punto Habilitado Habilitación Operaciones aduaneras
 Lago Verde todo tipo de opera-
 44º15'S ciones aduaneras.
 71º48'W
-2.Puerto Cisnes Ocasional Paso de personas y
-todo tipo de opera-
-ciones aduaneras.
-3.Paso Río Frías- Permanente Paso de personas y
+2.Paso Río Frías- Permanente Paso de personas y
 Appeleg todo tipo de opera-
 44º33'S ciones aduaneras.
 71º06'W
-4.Paso Pampa Alta Permanente Paso de personas y
+3.Paso Pampa Alta Permanente Paso de personas y
 45º14'S todo tipo de opera-
 71º22'W ciones aduaneras.
-5.Paso Coihaique Permanente Paso de personas y
+4.Paso Coihaique Permanente Paso de personas y
 45º31'S todo tipo de opera-
 71º33'W ciones aduaneras.
-6.Aeródromo Ocasional Paso de personas y
+5.Aeródromo Ocasional Paso de personas y
 Balmaceda todo tipo de opera-
 (Balmaceda) ciones aduaneras.
-7.Paso Huemules Permanente Paso de personas y
+6.Paso Huemules Permanente Paso de personas y
 45º55'S todo tipo de opera-
 71º39'W ciones aduaneras.
-8.Paso Ingeniero Permanente Paso de personas y
+7.Paso Ingeniero Permanente Paso de personas y
 Ibáñez Pallavecini todo tipo de opera-
 46º16'S ciones aduaneras.
 71º43'W
-9.Paso Río Permanente Paso de personas y
+8.Paso Río Permanente Paso de personas y
 Jeinemeni todo tipo de opera-
 46º33'S ciones aduaneras.
 71º40'W
-10.Paso Roballos Permanente Paso de personas y
+9.Paso Roballos Permanente Paso de personas y
 47º09'S todo tipo de opera-
 71º51'W ciones aduaneras.
-11.Paso Río Mayer Permanente Paso de personas y
+10.Paso Río Mayer Permanente Paso de personas y
 Ribera Norte todo tipo de opera-
 48º13'S ciones aduaneras
 72º16'W
-12.Paso Río Mosco Permanente Paso de personas y
+11.Paso Río Mosco Permanente Paso de personas y
 48º29'S todo tipo de opera-
 72º33'W ciones aduaneras.
-13.Paso Lago Permanente Paso de personas y
+12.Paso Lago Permanente Paso de personas y
 O'Higgins- todo tipo de
 San Martín operaciones
 48º31'S aduaneras.
 72º36'W
-14. Hito IV-0-B Temporal Paso de personas
+13. Hito IV-0-B Temporal Paso de personas
 (Paso Dos Lagunas) (Expediciones y
 Turismo).
-48°57' S
+48°57' S D.O. 28.08.2003
 72°49' W
-15. Paso Marconi Permanente Paso de personas
+14. Paso Marconi Permanente Paso de personas
 49°10' S (Expediciones
 73°07' W y Turismo).
 O. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUERTO AYSEN:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto Chacabuco Permanente Paso de personas y
+todo tipo de opera-
+ciones aduaneras.
+2. Puerto Cisnes Ocasional Paso de personas y
 todo tipo de opera-
 ciones aduaneras.
 P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
@@ -681,10 +682,12 @@ y líquidos
 52º20' S y operaciones de
 68º34' W importación de
 graneles gaseosos
-y líquidos 25.Muelle Capitán Permanente Paso de personas y DTO 86 EXENTO,
-Juan Guillermos operaciones HACIENDA
-(Asmar-Magallanes) de ingreso de D.O.08.04.1999
-Mercancías amparadas por
+y líquidos
+25.Muelle Capitán Permanente Paso de personas y
+Juan Guillermos operaciones
+(Asmar-Magallanes) de ingreso de
+Mercancías
+amparadas por
 reexpedición,
 ingreso de mercancías
 nacionales o
@@ -707,7 +710,7 @@ de operaciones
 27. Paso Daniel Permanente Paso de personas
 Posesión y operaciones de
 52°13' S importación de
-68°57' W graneles gaseosos
+68°57' W graneles gaseosos D.O. 28.08.2003
 y líquidos.
 28. Paso Daniel Permanente Paso de personas
 Frontera y operaciones
