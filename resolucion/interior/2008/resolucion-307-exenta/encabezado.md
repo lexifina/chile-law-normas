@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACIÓN ORTODOXA SAN NECTARIO PARA EFECTUAR COLECTA PÚBLICA EN LA REGIÓN METROPOLITANA DE SANTIAGO
+Núm. 307 exenta.- Santiago, 3 de marzo de 2008.- Vistos: Lo solicitado por la entidad denominada Fundación Ortodoxa San Nectario, mediante presentación de 01.02.08; lo dispuesto en el D.S. Nº 955, de 1974, de Interior, y sus modificaciones; la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; Art. 2º de la ley Nº 19.175; DFL Nº 29, de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y resolución Nº 520/96, de la Contraloría General de la República, y sus posteriores modificaciones,
+Resuelvo:
