@@ -1,10 +1,7 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Clupea bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción, unidad de asignación por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2008, expresadas en toneladas, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta
 Organización Ene-Ago Sep-Dic TOTAL
-Agrupación de Armadores y
-Pescadores Pelágicos de
-Caleta Tubul, Registro de
-Organización Comunitaria
+Agrupación de Armadores y Pescadores Pelágicos de Caleta Tubul, Registro de Organización Comunitaria
 Funcional 478-2007 184 1 185
 Asociación de Armadores,
 Pescadores Artesanales y
@@ -29,10 +26,10 @@ Armadores Artesanales -
 ARMAR A.G., Registro de
 Asociaciones Gremiales 384-8 1.632 2 1.634
 Asociación Gremial de
-Armadores Artesanales de la
-Octava Región - ASPAS,
+Armadores Artesanales de
+la Octava Región - ASPAS,
 Registro de Asociaciones
-Gremiales 395-8 16.087 17 16.104
+Gremiales 395-8 16.287 17 16.304
 Asociación Gremial de
 Armadores Artesanales y
 Productores Pelágicos de
@@ -214,10 +211,10 @@ Sindicato de Trabajadores
 Pescadores y Armadores
 Artesanales Independientes,
 Buzos Mariscadores y
-Actividades Anexas de
+Actividades Conexas de
 Talcahuano, SIPARBUM,
 Registro Sindical
-Único 08.05.0400 2.328 3 2.331
+Único 08.05.0400 2.128 3 2.131 D.O. 08.10.2008
 Sindicatos de Pescadores
 Artesanales, Buzos,
 Mariscadores y Actividades
@@ -259,7 +256,7 @@ Asociación Gremial de
 Armadores Artesanales de
 La Octava Región - ASPAS,
 Registro de Asociaciones
-Gremiales 395-8 36.268 37 36.305
+Gremiales 395-8 36.388 37 36.425
 Asociación Gremial de
 Armadores Artesanales y
 Productores Pelágicos de
@@ -452,14 +449,13 @@ Sindicato de Trabajadores
 Pescadores y Armadores
 Artesanales Independientes,
 Buzos Mariscadores y
-Actividades Anexas de
+Actividades Conexas de
 Talcahuano, SIPARBUM,
 Registro Sindical
-Único 08.05.0400 5.249 6 5.255
+Único 08.05.0400 5.129 6 5.135 D.O. 08.10.2008
 Sindicatos de Pescadores
 Artesanales, Buzos,
-Mariscadores y Actividades
-Conexas " Marcelo Aravena
+Mariscadores y Actividades Conexas " Marcelo Aravena
 Thompson", Registro
 Sindical Único 08.05.0216 0,015 0,000 0,015
 Cuota Residual 3.719 4 3.723
