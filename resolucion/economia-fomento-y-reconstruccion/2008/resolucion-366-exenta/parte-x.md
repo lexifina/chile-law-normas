@@ -41,7 +41,8 @@ Cerqueros de Valdivia
 ACERVAL A.G., Registro de
 Asociaciones Gremiales
 207-10 13.881 1.633 816 16.330
-Sindicato de Trabajadores Independientes Pescadores
+Sindicato de Trabajadores
+Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical Único
@@ -79,7 +80,8 @@ y Armadores Artesanales
 Cerqueros de Valdivia,
 Registro Sindical
 Único 10.02.0381 0 0 0 0 0
-Sindicato de Trabajadores Independientes Pescadores
+Sindicato de Trabajadores
+Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical
@@ -112,3 +114,5 @@ d) Los excesos en la extracción de la fracción autorizada en el período respe
 e) Los remanentes no capturados de la fracción autorizada en el período respectivo acrecentarán a la fracción autorizada para el período siguiente a la misma organización.
 5.- Sin perjuicio de lo dispuesto en el numeral 1.-, las capturas de Jurel efectuadas entre el 1° de enero de 2008 y la fecha de publicación de la presente resolución en el Diario Oficial, deberán ser descontadas de las cuotas asignadas a las organizaciones de pescadores artesanales antes individualizados, en proporción a los desembarques informados por las embarcaciones artesanales cuyos armadores hayan sido incluidos en la nómina indicada en el numeral 2º de la presente resolución.
 6.- SUPRIMIDO
+7°-. Fíjase el día 30 de octubre de 2008, inclusive, como plazo fatal para que todas las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción establecido mediante decreto exento Nº240 de 2006, modificado mediante decreto exento Nº115 de 2008, ambos del Ministerio de Economía, Fomento y Reconstrucción, comuniquen por escrito a esta Subsecretaría el listado de oficial de los afiliados inscritos y de sus embarcaciones, en caso de los armadores, que participarán por la respectiva organización en el Régimen, o en su caso, las variaciones o modificaciones que en el número de pescadores o embarcaciones hayan experimentado las mismas.
+Para tales efectos, las organizaciones de pescadores artesanales antes indicadas deberán remitir una carta firmada por la directiva respectiva, acompañando los antecedentes indicados en el inciso 2° del artículo 7° del D.S. Nº296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento del Régimen Artesanal de Extracción establecido en el artículo 48 A de la Ley General de Pesca y Acuicultura.
