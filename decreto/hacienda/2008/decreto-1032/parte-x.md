@@ -1,0 +1,3 @@
+1.- Apruébase el Contrato de Aporte Financiero Componente de Medidas Complementarias del Proyecto Manejo Sustentable de Residuos Sólidos X Región, celebrado el 2 de enero de 2007 entre la República de Chile y el Kreditanstalt für Wiederaufbau (KfW), por la suma de hasta EUR$1.000.000.- (un millón de euros) o su equivalente en otras monedas, cuyo tenor es el siguiente:
+2. El financiamiento correspondiente a la contraparte nacional se efectuará con cargo a los recursos que se contemplen en la Ley de Presupuestos, para los años respectivos.
+3.- Autorízase la estipulación, en el presente contrato, de las cláusulas pertinentes sobre las materias indicadas en los artículos 2º y 4º del decreto ley Nº 2.349 de 1978.
