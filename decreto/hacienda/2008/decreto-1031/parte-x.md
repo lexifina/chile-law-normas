@@ -1,0 +1,3 @@
+1.- Apruébase el Contrato de Aporte Financiero y de Ejecución de Servicios de Expertos, celebrado el 25 de abril de 2008 entre la República de Chile, el Kreditanstalt für Wiederaufbau (KfW) y el Servicio Nacional de Geología y Minería (SERNAGEOMIN), por la suma de hasta EUR$400.000,00.- (cuatrocientos mil euros) o su equivalente en otras monedas, cuyo tenor es el siguiente:
+2.- El financiamiento correspondiente a la contraparte nacional se efectuará con cargo a los recursos que se contemplen en la Ley de Presupuestos, para los años respectivos.
+3.- Autorízase la estipulación, en el presente contrato, de las cláusulas pertinentes sobre las materias indicadas en los artículos 2º y 4º del decreto ley Nº 2.349 de 1978.
