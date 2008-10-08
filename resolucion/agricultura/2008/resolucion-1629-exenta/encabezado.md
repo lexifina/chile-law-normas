@@ -1,0 +1,6 @@
+ESTABLECE ÁREA REGULADA POR POLILLA DEL RACIMO DE LA VID (Lobesia botrana) EN LA REGIÓN DE VALPARAÍSO EN LAS COMUNAS QUE INDICA
+Núm. 1.629 exenta.- Quillota, 30 de septiembre de 2008.- Vistos: Lo dispuesto en la ley N°18.755 de 1989, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley N°19.283 y ley 20.161 de 2007, lo señalado en la resolución exenta Nº103 de fecha 9 de enero de 2007, lo dispuesto en el decreto ley Nº3.577 de 1980, sobre Protección Agrícola, la resolución exenta Nº3.080 de 2003, actualizada por resolución exenta Nº792 de 2007 de fecha 13 de febrero de 2007, la resolución exenta Nº2.109 del 24 de abril del 2008 'Que Declara Control Obligatorio de la Plaga Polilla del Racimo de la Vid' (Lobesia botrana) del Director Nacional del Servicio Agrícola y Ganadero, publicada en el Diario Oficial de fecha 28 de abril del 2008.
+Considerando:
+1.- Lo señalado en la resolución Nº2.109 citada en los Vistos, se estableció que se fijará como área regulada para la plaga, la zona definida por un radio de 5 km, determinado por cada lugar de detección.
+2.- Que a la fecha existe nueve detecciones positivas en el área de las comunas de San Esteban, Calle Larga y San Felipe, que permiten definir la zona afectada por la plaga, por medio de dos polígonos,
+Resuelvo:
