@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Los Pajaritos, entre Camino Melipilla y calle Jorge Contador Bravo, de la comuna de Maipú, desde el 7 de octubre de 2008 hasta el 30 de abril de 2009.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
