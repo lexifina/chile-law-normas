@@ -1,0 +1,6 @@
+# Resolución 6739 EXENTA de 2008, Ministerio de Vivienda y Urbanismo: DISPONE ASIGNACIÓN DE RECURSOS POR ALTERNATIVA DE POSTULACIÓN, TRAMOS Y/O TÍTULOS DENTRO DE LA REGIÓN QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO; Y APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, SUBSIDIO GENERAL; TÍTULO II, SUBSIDIO DE INTERÉS TERRITORIAL; TÍTULO III, SUBSIDIO DE REHABILITACIÓN PATRIMONIAL, CORRESPONDIENTES AL SEGUNDO LLAMADO NACIONAL 2008 DEL D.S. Nº 40, DE 2004; Y DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO, CORRESPONDIENTES AL MES DE AGOSTO DE 2008
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=279197&idVersion=2008-10-09>
+- Date: 2008-10-09 (LeyChile (BCN), versión «Única» vigente desde el 9 de octubre de 2008 (2008-10-09); publicada en el Diario Oficial el 9 de octubre de 2008, promulgada el 3 de octubre de 2008)
+- Text layer: html
+- Units: full text (no article headings found)
