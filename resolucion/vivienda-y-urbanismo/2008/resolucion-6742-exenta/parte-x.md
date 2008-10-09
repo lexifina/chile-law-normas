@@ -1,0 +1,1 @@
+Amplíase el plazo para levantar la condicionalidad y presentar a Serviu Región de Tarapacá los permisos de edificación de los proyectos de la Región Tarapacá identificados en considerando a) de esta resolución, hasta el 29 de octubre de 2008.
