@@ -1,0 +1,3 @@
+RECTIFICA RESOLUCIÓN Nº 291, DE 2008, QUE FIJA COSTOS DE FORESTACIÓN, RECUPERACIÓN DE SUELOS DEGRADADOS, ESTABILIZACIÓN DE DUNAS, PODA Y RALEO, POR HECTÁREA, Y ESTABLECIMIENTO DE CORTINAS CORTAVIENTOS POR KILÓMETRO, AL 31 DE JULIO DE 2008, PARA LOS EFECTOS DEL DECRETO LEY Nº 701, DE 1974, Y SUS MODIFICACIONES POSTERIORES
+Núm. 356.- Santiago, 2 de octubre de 2008.- Vistos: Las facultades que al Director Ejecutivo de la Corporación Nacional Forestal le otorgan los artículos décimo octavo de los Estatutos y decimonoveno de su Reglamento Orgánico; lo dispuesto en los artículos 12º y 15º del decreto ley Nº 701, cuyo texto fuera modificado por el artículo primero de la ley Nº 19.561, y la aprobación dada por los Ministerios de Agricultura y de Hacienda,
+Resuelvo:
