@@ -1,0 +1,3 @@
+FACULTA AL MINISTRO DE VIVIENDA Y URBANISMO PARA OTORGAR PRÓRROGA O NUEVO PLAZO PARA TRÁMITES QUE INDICA, EN SISTEMAS HABITACIONALES REGULADOS POR DECRETOS SUPREMOS N°174, DE 2005; N°145, DE 2007, Y Nº 40, DE 2004
+Núm. 164.- Santiago, 27 de agosto de 2008.- Visto: El D.S. N°174 (V. y U.), de 2005, que reglamenta el Programa Fondo Solidario de Vivienda; el D.S. N°145 (V. y U.), de 2007, que regula el Sistema de Subsidio Habitacional Rural y el D.S. N°40 (V. y U.), de 2004, que reglamenta el Sistema de Subsidio Habitacional; la Ley N°16.391, en especial lo dispuesto en su artículo 21 inciso cuarto; el D.L. Nº 1.305, de 1975; y las facultades que me confiere el número 6° del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
