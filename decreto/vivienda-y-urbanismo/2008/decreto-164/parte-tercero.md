@@ -1,0 +1,1 @@
+Artículo tercero.- Facúltase al Ministro de Vivienda y Urbanismo para que en casos calificados, mediante resoluciones fundadas, otorgue nuevo plazo de vigencia hasta por 180 días a Certificados de Subsidio Habitacional regulados por el D.S. N° 40 (V. y U.), de 2004, que no hubieren podido ser presentados a cobro en los plazos señalados en dicho decreto.
