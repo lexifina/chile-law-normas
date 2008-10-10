@@ -1,7 +1,9 @@
 1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Clupea bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción, unidad de asignación por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2008, expresadas en toneladas, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta
 Organización Ene-Ago Sep-Dic TOTAL
-Agrupación de Armadores y Pescadores Pelágicos de Caleta Tubul, Registro de Organización Comunitaria
+Agrupación de Armadores y Pescadores Pelágicos de
+Caleta Tubul, Registro de
+Organización Comunitaria
 Funcional 478-2007 184 1 185
 Asociación de Armadores,
 Pescadores Artesanales y
@@ -224,15 +226,9 @@ Sindical Único 08.05.0216 0,006 0,000 0,006
 Cuota Residual 1.650 2 1.652
 B) Pesquería artesanal de Sardina común
 Organización Ene-Ago Sep-Dic TOTAL
-Agrupación de Armadores
-y Pescadores Pelágicos de
-Caleta Tubul, Registro de
-Organización Comunitaria
+Agrupación de Armadores y Pescadores Pelágicos de Caleta Tubul, Registro de Organización Comunitaria
 Funcional 478-2007 417 1 418
-Asociación de Armadores,
-Pescadores Artesanales y
-Actividades Afines de la
-Octava Región, Asociación
+Asociación de Armadores, Pescadores Artesanales y Actividades Afines de la Octava Región, Asociación
 Gremial ARPESCA A.G.,
 Registro de Asociaciones
 Gremiales 429-8 8.529 9 8.538
