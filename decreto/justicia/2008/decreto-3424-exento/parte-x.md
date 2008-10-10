@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Centro Cultural Teatro Oriente", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de abril y 11 de junio de 2008, otorgadas ante el Notario Público de Santiago, don Pablo González Caamaño, la primera, y don José Araya Maggi, suplente del titular don Pablo Alberto González Caamaño, la última.
