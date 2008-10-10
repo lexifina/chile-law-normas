@@ -1,0 +1,7 @@
+PROMULGA MODIFICACIÓN VIALIDAD ESTRUCTURANTE PLAN REGULADOR COMUNAL DE VALLENAR
+Núm. 108.- Copiapó, 14 de julio de 2008.- Vistos: Lo dispuesto en el art. 36 letra c) Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, en el DFL Nº 458 de 1976, Ley General de Urbanismo y Construcción, en el D.S. Nº 47 de 1992, Ordenanza General de Urbanismo y Construcción y; en la resolución Nº 520 de 1996 y sus modificaciones, de la Contraloría General de la República;
+Considerando:
+1.- Se ha hecho necesario modificar el Plan Regulador Comunal de Vallenar (PRCV) a fin de incorporar y reconocer el trazado de la Ruta 5, a la vialidad urbana de Vallenar, establecido en el Capítulo V. Vialidad.
+2.- Que conforme consta del Acta de Acuerdos tomados en la Sesión Extraordinaria Nº 009 del 24.06.08 del Consejo Regional de Atacama, y en resolución exenta CORE Nº 26 del 27.06.08, el Consejo Regional de Atacama aprobó la propuesta de modificar el Plan Regulador de la comuna de Vallenar, debiendo introducirse dichas modificaciones en el Capítulo V. Vialidad de su Plan Regulador en la forma en que en el acuerdo se ha indicado.
+3.- Que, al no contar la comuna de Vallenar con un plan regulador metropolitano o intercomunal, y conforme lo previsto en los arts. 43 y 45 de la Ley General de Urbanismo y Construcción, procede que la modificación incorporada sea promulgada por la Intendenta Regional.
+Resuelvo:

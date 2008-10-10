@@ -1,0 +1,4 @@
+1.- Promúlgase la modificación aprobada por el Consejo Regional de Atacama, introducida al Capítulo 5 Vialidad - del Plano Regulador de Vallenar contenida en la Ordenanza Modificación Vialidad Estructurante Plan Regulador Comunal de Vallenar, que se adjunta y forma parte integrante de la presente resolución para todos los efectos legales.
+2.- Incorpórase la graficación del trazado Variante Vallenar, en el Plano PRVC-81, el cual modifica al Plano Regulador Vigente, entendiéndose el plano que se adjunta como parte integrante de la presente resolución.
+3.- Publíquese en el Diario Oficial, la presente resolución junto a la ordenanza respectiva.
+4.- Archívese en el Conservador de Bienes Raíces de Vallenar, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional del Ministerio de Vivienda y Urbanismo respectiva y en la Municipalidad de Vallenar el plano y la ordenanza que forman parte de esta resolución.
