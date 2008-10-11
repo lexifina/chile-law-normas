@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar del 1º de agosto de 2008, la renuncia presentada por el Sr. Ramón Rada Jamán al cargo de Secretario Ejecutivo de la Sección Chilena de la Comisión Administradora del Tratado sobre Integración y Complementación Minera suscrito entre las Repúblicas de Chile y Argentina.
