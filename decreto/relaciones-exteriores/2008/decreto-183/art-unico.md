@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Cooperación y Asistencia Mutua en Materias Aduaneras entre el Gobierno de la República de Chile y el Gobierno de la República de Polonia, suscrito, en Bruselas, el 28 de junio de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
