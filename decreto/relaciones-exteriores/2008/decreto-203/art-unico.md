@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Aplicación del Convenio de Seguridad Social entre las Repúblicas de Chile y del Ecuador, suscrito en la ciudad de Quito, Ecuador, el 18 de agosto de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
