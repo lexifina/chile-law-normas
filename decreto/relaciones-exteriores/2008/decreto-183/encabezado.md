@@ -1,0 +1,7 @@
+PROMULGA EL ACUERDO SOBRE COOPERACIÓN Y ASISTENCIA MUTUA EN MATERIAS ADUANERAS ENTRE EL GOBIERNO DE LA REPÚBLICA DE CHILE Y EL GOBIERNO DE LA REPÚBLICA DE POLONIA
+Núm. 183.- Santiago, 11 de julio de 2008.- Vistos: El artículo 32, Nº 15, y 54, Nº 1, inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fecha 28 de junio de 2007 se suscribió, en Bruselas, el Acuerdo sobre Cooperación y Asistencia Mutua en Materias Aduaneras entre el Gobierno de la República de Chile y el Gobierno de la República de Polonia.
+Que dicho Acuerdo fue adoptado en el marco del 'Acuerdo con la Comunidad Europea por el que se Añade un Protocolo sobre Asistencia Mutua Administrativa en Materia de Aduanas al Acuerdo Marco de Cooperación entre la Comunidad Europea y sus Estados Miembros, por una Parte, y la República de Chile, por otra', adoptado por Cambio de Notas de fecha 13 de junio de 2001 y Publicado en el Diario Oficial el 12 de enero de 2002; y el 'Acuerdo por el que se Establece una Asociación entre la República de Chile, por una Parte, y la Comunidad Europea y sus Estados Miembros, por la otra', suscrito en Bruselas, Bélgica, el 18 de noviembre de 2002 y publicado en el Diario Oficial el 1 de febrero de 2003.
+Que, de conformidad a lo dispuesto en el Artículo 18 del referido Acuerdo sobre Cooperación y Asistencia Mutua en Materias Aduaneras, éste entrará en vigor el 12 de julio de 2008,
+Decreto:
