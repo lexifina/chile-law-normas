@@ -1,0 +1,1 @@
+Artículo 29 bis.- En el Inventario Público de Glaciares se incluirá la información relativa a los glaciares del territorio nacional. La información que deberá contener será la que se determine por resolución del Director General de Aguas.
