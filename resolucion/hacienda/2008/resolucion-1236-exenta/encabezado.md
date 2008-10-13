@@ -1,0 +1,7 @@
+CREA COMISIÓN ASESORA "CONSEJO CONSULTIVO DEL MERCADO DE CAPITALES"
+Núm. 1.236 exenta.- Santiago, 3 de octubre de 2008.- Vistos: El artículo 23º del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y la resolución Nº 520, de 1996, de la Contraloría General de la República, y
+Considerando:
+1.- Que el mercado financiero es un mercado extremadamente complejo y dinámico, que demanda de la autoridad pública la adopción de un marco regulatorio idóneo que pondere, dentro de un ambiente competitivo, el desarrollo de nuevos productos y la regulación de nuevas prácticas financieras.
+2.- Que el mercado financiero requiere de un marco regulatorio flexible, en que el tiempo que las instituciones públicas toman en la adopción de sus normas no se convierta en un obstáculo para su adecuado desarrollo.
+3.- Que la experiencia comparada demuestra que la cooperación público-privada y la constitución de instancias formales de encuentro entre las autoridades y los agentes que participan en el mercado financiero asegura que la regulación legal y administrativa sea, por una parte, contemporánea al desarrollo de nuevas prácticas y productos y, por la otra, ajustada a las necesidades de un mercado transparente y competitivo, dicto la siguiente
+Resolución:
