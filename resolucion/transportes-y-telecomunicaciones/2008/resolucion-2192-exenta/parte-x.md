@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por calle República, entre Av. Libertador Bernardo O'Higgins (Alameda) y calle Toesca, de la comuna de Santiago, desde el 11 de octubre al 31 de octubre del presente año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
