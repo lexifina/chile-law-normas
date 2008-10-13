@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.604, de 3 de octubre de 2008, de esta Subsecretaría, autorízase a PESQUERA SUR AUSTRAL S.A., para continuar desarrollando las actividades pesqueras autorizadas a Friosur VIII S.A., con la nave "Friosur VIII", en virtud de la escritura pública, resoluciones y demás disposiciones legales citadas en la resolución extractada.
