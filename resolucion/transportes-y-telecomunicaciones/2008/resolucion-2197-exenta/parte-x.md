@@ -1,0 +1,2 @@
+1.- Modifícase la resolución exenta Nº 2.060, citada en el Visto, en el sentido de sustituir en el numeral 1.- del Resuelvo, la fecha 22 de octubre por 8 de octubre.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
