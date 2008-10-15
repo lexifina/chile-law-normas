@@ -1,0 +1,1 @@
+Pronunciada por los Ministros señores Eduardo Jara Miranda, Presidente, Sra. Andrea Butelmann Peisajoff, Sr. Radoslav Depolo Razmilic, Sr. Tomás Menchaca y Sr. Julio Peña Torres.- Javier Velozo Alcaide, Secretario Abogado.
