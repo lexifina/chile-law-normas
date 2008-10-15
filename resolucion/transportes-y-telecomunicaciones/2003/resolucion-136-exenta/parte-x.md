@@ -1,1 +1,0 @@
-Otórgase reconocimiento oficial a la Escuela de Conductores Profesionales denominada "Demócrito S.A.", representada legalmente por la Sra. Carolina Isabel Delgado Bruit, para impartir los cursos y clases de mecánica conducentes a la obtención de licencias profesionales clase A2, A3 y A4, en la sede ubicada en calle García Reyes Nº 440, comuna de Valdivia.
