@@ -1,0 +1,9 @@
+DETERMINA FORMA DE EJECUCIÓN DE LA ASIGNACIÓN FOMENTO DE LA CALIDAD DE LA FORMACIÓN INICIAL DOCENTE
+Núm. 323.- Santiago, 28 de mayo de 2008.- Considerando:
+Que, la ley Nº 20.232, de Presupuestos para el año 2008, contempla en el ítem 09.01.04.24.03.604, Glosa 16, recursos destinados a financiar la definición de estándares disciplinarios y pedagógicos que permitan orientar la formación inicial docente y que sirvan de base para el diseño de un instrumento de evaluación de conocimientos para el ejercicio de la docencia, conocido como Examen de Habilitación o Certificación.
+Que, la formación de profesores constituye un punto central en la transformación de los procesos de enseñanza y en la calidad del sistema educativo.
+Que, para este proceso, es necesario atraer a buenos estudiantes a las carreras de pedagogía, otorgarles una formación inicial de calidad y certificar sus conocimientos y competencias para la docencia.
+Que, esta asignación permitirá contribuir, en lo que respecta a la profesión docente, a la elaboración de una propuesta de Certificación y Habilitación como establece el Artículo 5 Transitorio de la ley Nº 20.129 Aseguramiento de la Calidad de la Educación Superior.
+Que, por lo anteriormente señalado, corresponde dictar el acto administrativo que determine la forma de la ejecución de la asignación Fomento a la Calidad de la Formación Inicial de Docentes,
+Visto: Lo dispuesto en los artículos 1º, 2º y 4º de la ley Nº 18.956, que reestructura el Ministerio de Educación; la ley Nº 20.232 de Presupuestos del Sector Público para el año 2008; el artículo 19 de la ya señalada ley Nº 20.232, en concordancia con el artículo 70 del decreto ley 1.263, de 1975, Orgánica de la Administración Financiera del Estado, y la resolución Nº 520, de 1996, de la Contraloría General de la República,
+Decreto:
