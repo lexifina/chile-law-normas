@@ -10,10 +10,10 @@ Sindicato de Trabajadores Independientes, Pescadores Artesanales, Lancheros, Acu
 RPA Embarcación Enero- Septiembre-
 Agosto Diciembre Total
 6466 Gavilán III 718,24 0 718,24
-922474 Don Alfonso III 841,76 3 844,76
+913375 Don Anselmo II 841,76 3 844,76
 B) Pesquería artesanal de Sardina común.
 Sindicato de Trabajadores Independientes, Pescadores Artesanales, Lancheros, Acuicultores y Actividades Conexas de Caleta Lota Bajo, Registro Sindical Único 08.07.0106
 RPA Embarcación Enero- Septiembre-
 Agosto Diciembre Total
 6466 Gavilán III 1.919,38 0 1.919,38
-922474 Don Alfonso III 1.597,62 5 1.602,62
+913375 Don Anselmo II 1.597,62 5 1.602,62
