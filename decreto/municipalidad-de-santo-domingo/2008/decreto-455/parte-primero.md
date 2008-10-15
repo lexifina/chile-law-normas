@@ -1,0 +1,1 @@
+Primero.- Confírmese lo resuelto en el decreto alcaldicio Nº 258, de fecha 29 de mayo de 2007, que fijó la nueva tasa de patentes comerciales para todo el territorio comunal en 2,5 por mil, conforme a lo dispuesto en el artículo 24 de la Ley de Rentas Municipales.
