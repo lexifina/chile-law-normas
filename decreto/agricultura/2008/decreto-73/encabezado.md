@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 239 DE 1993, EN LA FORMA QUE INDICA
+Santiago, 8 de agosto de 2008.- Hoy se decretó lo que sigue:
+Núm. 73.- Visto: El DFL Nº 294, de 1960, del Ministerio de Hacienda; la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; la ley Nº 19.162; el decreto supremo Nº 239, de 1993, del Ministerio de Agricultura, que contiene el Reglamento General del Sistema Obligatorio de Clasificación de Ganado, Tipificación, Marca y Comercialización de Carne Bovina, y sus modificaciones posteriores; lo solicitado por el Servicio Agrícola y Ganadero, mediante oficio Ord. Nº 08594, de 25 de julio de 2008; el artículo 32, Nº 6, y 35 de la Constitución Política de la República; la resolución Nº 520, de 1996, y sus posteriores modificaciones de la Contraloría General de la República, y el artículo 106 Nº 16 del decreto supremo Nº 977, de 1977, del Ministerio de Salud, que aprueba el Reglamento Sanitario de los Alimentos,
+Decreto:
