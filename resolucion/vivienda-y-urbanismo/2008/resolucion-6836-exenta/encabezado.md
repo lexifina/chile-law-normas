@@ -1,0 +1,12 @@
+OTORGA SUBSIDIOS HABITACIONALES DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA, CONFORME AL ARTÍCULO 3° INCISO SÉPTIMO DEL D.S. 174, DE 2005, A 71 FAMILIAS EN SITUACIÓN DE EMERGENCIA POR ERUPCIÓN DE VOLCÁN CHAITÉN, DE LA REGIÓN DE LOS LAGOS
+Santiago, 10 de octubre de 2008.- Hoy se resolvió lo que sigue:
+Núm. 6.836 exenta.- Visto:
+a) La facultad que me confiere el artículo 3°, inciso séptimo del D.S. Nº 174 (V. y U.), de 2005, que reglamenta el Programa Fondo Solidario de Vivienda, para asignar directamente por resoluciones hasta un 30% de la cantidad de recursos dispuestos, para la atención de personas que vivan en condiciones de extrema marginalidad habitacional y para eximir de uno o más de los requisitos establecidos en los títulos III, IV y V de dicho reglamento, así como para modificar alguna de las otras condiciones o requisitos establecidos en el citado reglamento o aumentar los montos de subsidios, en casos de emergencias derivadas de catástrofes naturales;
+b) La resolución exenta Nº 6.655, del Ministerio de Vivienda y Urbanismo, de fecha 7 de diciembre de 2007, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2008, para subsidios habitacionales en Sistemas y Programas que indica;
+c) El D.S. Nº 588 de fecha 2 de mayo de 2008 del Ministerio del Interior, que señala a toda la Provincia de Palena, Región de Los Lagos, como afectada por la catástrofe derivada de la erupción del Volcán Chaitén a partir de la madrugada del día 2 de mayo de 2008;
+d) La Minuta de la División de Política
+Habitacional, de fecha 27 de mayo de 2008, referida a la forma de abordar la situación ocurrida en la Provincia de Palena;
+e) El Ord. Nº 3.206 de fecha 25 de septiembre de 2008, del Director Serviu de la Región de Los Lagos, solicitando la asignación directa de subsidios Fondo Solidario de Vivienda para 72 familias desplazadas de Chaitén, debido a la erupción del Volcán Chaitén,
+f) El correo de fecha 3 de octubre de 2008, de Verónica del Valle, Encargada Sección Postulaciones del Departamento de Operaciones Habitacionales, rectificando cantidad de familias señaladas en la nómina, aclarando que serían 71.
+Considerando: Que las personas identificadas en el Visto e) resultaron gravemente afectadas por la erupción del Volcán Chaitén, Región de Los Lagos, encontrándose actualmente en una situación especial de urgente necesidad habitacional, dicto la siguiente
+Resolución:
