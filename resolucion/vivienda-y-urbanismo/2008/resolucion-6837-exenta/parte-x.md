@@ -1,0 +1,1 @@
+1°.- Rectifícase la resolución exenta Nº 6.107 de este Ministerio, de 2008, en el sentido de reemplazar en el cuadro inserto la cifra total de 325.339,5 Unidades de Fomento por 325.399,5 Unidades de Fomento.
