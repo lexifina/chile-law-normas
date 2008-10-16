@@ -1,0 +1,1 @@
+Nómbrase como integrante del Consejo de la Caja de Previsión de la Defensa Nacional, desde el 2 de marzo de 2008 hasta el 2 de marzo de 2009, al representante del Ejército SOM. (R) Sergio Enrique Maureira Leiva, RUN Nº 7.353.758-4, en calidad de libre designación de S.E. la Presidenta de la República.
