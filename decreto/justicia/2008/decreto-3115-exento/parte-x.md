@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación César "Tranca" Castillo Bozo", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de agosto de 2006 y 22 de febrero de 2008, otorgadas ante los Notarios Públicos de Rancagua, don Jaime Bernales Valenzuela, la primera, y don Jaime Bernales Larraín, suplente del titular don Jaime Bernales Valenzuela, la segunda.
