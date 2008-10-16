@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Unidos por la Protección Animal", que podrá usar el nombre de "Fundación UPROA", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de noviembre de 2007 y 16 de mayo de 2008, ambas otorgadas ante el Notario Público de Copiapó, don Eduardo Cabrera Cortés.
