@@ -1,0 +1,8 @@
+I.- Destínase al Ministerio de Bienes Nacionales, para la conservación del patrimonio de biodiversidad, el inmueble fiscal signado como Lote "b", ubicado en el sector Ventisquero Montt, comuna de Tortel, provincia de Capitán Prat, Región Aysén del General Carlos Ibáñez del Campo, cuya inscripción de dominio a nombre del Fisco de Chile rola, en mayor cabida, a fojas 2 vta. Nº 2, del Registro de Propiedad del Conservador de Bienes Raíces de Cochrane, del año 1980, singularizado en el Plano Nº XI-4-646-C.R. del Ministerio de Bienes Nacionales, con una superficie de diez mil sesenta coma ochenta y dos hectáreas (10.060,82 Hás.), y los deslindes que a continuación se indican:
+Norte: Arroyo sin nombre que lo separa de terrenos fiscales;
+Este: Línea imaginaria que lo separa de terrenos
+fiscales;
+Sur: Línea imaginaria que lo separa de Parque
+Nacional Bernardo O'Higgins (campos de hielo sur), y Oeste: Línea imaginaria que lo separa de Ventisquero Jorge Montt (Parque Nacional Bernardo O'Higgins).
+II.- El beneficiario deberá destinar el inmueble antes individualizado para sus fines propios, procurando su conservación ambiental y la protección y/o planificación del patrimonio, además de realizar una gestión y manejo sustentable de sus recursos, a fin de lograr un desarrollo sustentable de los proyectos de inversión que se ejecuten en el inmueble fiscal referido. Todo lo anterior, dentro de las facultades de administración, gestión y cuidado que le confiere la ley al Ministerio de Bienes Nacionales.
+III.- Particularmente, la presente destinación tendrá como objetivo específico proteger el Ventisquero y la Vegetación Periglaciar.
