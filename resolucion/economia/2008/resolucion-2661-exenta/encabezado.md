@@ -1,0 +1,3 @@
+FIJA NÓMINA DE ESPECIES HIDROBIOLÓGICAS VIVAS DE IMPORTACIÓN AUTORIZADA. DEJA SIN EFECTO RESOLUCIÓN QUE SEÑALA
+Núm. 2.661 exenta.- Valparaíso, 10 de octubre de 2008.- Visto: Lo informado por el Departamento de Acuicultura de esta Subsecretaría en Informe Técnico (D.AC.) Nº 3294 de fecha 08 de octubre de 2008; lo dispuesto en el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los D.S. Nº 730 de 1995 y Nº 96 de 1996, y el Decreto Exento Nº 626 de 2001, todos del Ministerio de Economía, Fomento y Reconstrucción; la Resolución Nº 2800 de 2007, de esta Subsecretaría.
+Resuelvo:
