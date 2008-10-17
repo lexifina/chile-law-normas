@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Histórico el Mural Historia de Concepción, de Gregorio de la Fuente, que es parte del edificio del Gobierno Regional, ubicado en Avenida Arturo Prat Nº 525, Concepción, provincia de Concepción, VIII Región del Bío-Bío.
