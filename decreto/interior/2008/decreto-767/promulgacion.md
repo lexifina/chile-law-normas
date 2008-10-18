@@ -1,0 +1,1 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Edmundo Pérez Yoma, Ministro del Interior.- Andrés Velasco Brañes, Ministro de Hacienda.- Carlos Maldonado Curti, Ministro de Justicia.- Osvaldo Andrade Lara, Ministro del Trabajo y Previsión Social.- María Soledad Barría Iroume, Ministra de Salud.
