@@ -1,5 +1,9 @@
-Artículo segundo.- El personal que cumpla con los requisitos señalados en el artículo anterior y desee postular al beneficio deberá presentar su solicitud de postulación acompañada de la renuncia voluntaria a su cargo, su certificado de nacimiento en original y los certificados que acrediten los períodos trabajados en establecimientos de salud que dan derecho a ser considerados para el cálculo del beneficio.
-El personal podrá postular en su respectiva entidad administradora en los siguientes períodos de postulación:
-1) Primer Período: Hasta los sesenta días siguientes a la fecha de publicación del presente reglamento.
-2) Segundo Período: Durante los meses de enero a marzo del año 2008, y
-3) Tercer Período: A partir de noviembre del año 2008 y hasta el 5 de enero de 2009.
+Artículo segundo.- El personal que cumpla con los requisitos señalados en el artículo primero transitorio y desee postular al beneficio deberá presentar su solicitud de postulación acompañada de la renuncia voluntaria a su cargo, su certificado de nacimiento en original y los certificados que acrediten los períodos trabajados en establecimientos de salud que dan derecho a ser considerados para el cálculo del beneficio.
+Los beneficios a que se refieren los artículos primero transitorio y primero transitorio A deberán solicitarse en forma conjunta por los funcionarios dentro de los plazos que establece este último artículo para impetrar el incremento de la bonificación especial de retiro.
+Los funcionarios que renuncien al referido incremento voluntariamente o por aplicación del artículo primero transitorio A, podrán impetrar la bonificación especial por retiro del artículo primero transitorio en los siguientes períodos de postulación:
+1) Primer Período: Entre los meses de noviembre del año 2008 y enero del año 2009.
+2) Segundo Período: Entre los meses de febrero y mayo del año 2009.
+3) Tercer Período: Entre los meses de junio y noviembre del año 2009.
+4) Cuarto Período: Entre los meses de enero y junio del año 2010; y
+5) Quinto Período: A partir del mes de julio y hasta el 31 de diciembre de 2010.
+Respecto de los funcionarios que, antes de la entrada en vigencia del incremento a que se refiere el artículo primero transitorio de la ley Nº 20.250, hubieren postulado a la bonificación especial por retiro del artículo primero transitorio de la ley Nº 20.157 en un período que les impida acceder al incremento referido, se entenderá que queda sin efecto dicha postulación, primando el plazo de noventa días hábiles que se establece para acceder al incremento conforme a lo prescrito en el inciso primero del artículo primero transitorio A del presente reglamento.
