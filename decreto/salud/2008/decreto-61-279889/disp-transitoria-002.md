@@ -1,0 +1,1 @@
+Artículo segundo.- Una vez completado el proceso de ingreso de los funcionarios a la dotación municipal, dichas entidades enviarán una nómina con el nivel y categoría en que han quedado ubicados en la carrera funcionaria.
