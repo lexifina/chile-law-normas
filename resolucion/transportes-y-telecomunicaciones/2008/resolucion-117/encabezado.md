@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 65, DE 2000
+Núm. 117.- Santiago, 12 de agosto de 2008.- Visto: Lo dispuesto en el artículo 56 de la ley Nº 18.290, de Tránsito, lo prescrito en la ley Nº 18.059, decreto ley Nº 557, de 1974; los decretos con fuerza de ley Nºs. 343 y 279, de 1953 y 1960 respectivamente, ambos del Ministerio de Hacienda; lo dispuesto en la ley Nº 18.502, lo dispuesto en el decreto supremo Nº 55, de 1998 y la resolución Nº 65, de 2000, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes;
+Considerando:
+Que por el aumento en la demanda internacional, la disponibilidad de cilindros utilizados en la adaptación de vehículos motorizados para la utilización de Gas Natural Comprimido (GNC) como combustible, se ha reducido drásticamente;
+Que la situación arriba descrita ha provocado que en la XII Región no se dispone de cilindros nuevos certificados bajo la norma ISO 11439 y no existe fecha estimativa para su normal distribución;
+Que la escasez de GNC en regiones distintas a la XII Región, ha significado que desde hace un año a la fecha no se disponga de este combustible para uso automotriz, debiendo los vehículos adaptados para el uso de dicho combustible portar el cilindro para su almacenamiento, ocupando espacio que puede destinarse a un uso distinto (maletero o carga) y cargando el vehículo con un peso de aproximadamente 100 Kg., restando capacidad de carga al vehículo y cuyo traslado permanente significa un mayor consumo de gasolina;
+Resuelvo:
