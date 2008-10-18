@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 3 de abril de 2008, la renuncia presentada por don Pedro Iván Buttazzoni Álvarez, CI. Nº 3.632.447-3, a su designación como Secretario Ejecutivo de la Comisión Asesora Presidencial para el Bicentenario de la República de Chile.
+2.- Nómbrase, a contar del 14 de abril de 2008, como Secretario Ejecutivo de la Comisión Asesora Presidencial para el Bicentenario de la República de Chile, creada por el decreto supremo Nº 176 de 2000, del Ministerio Secretaría General de la Presidencia, a don Javier Luis Egaña Baraona, Cédula de Identidad Nº 4.768.184-7.
