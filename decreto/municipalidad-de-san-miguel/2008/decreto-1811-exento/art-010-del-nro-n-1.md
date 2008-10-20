@@ -1,0 +1,2 @@
+Artículo 10º La infracción al horario de funcionamiento de los establecimientos de expendio de bebidas alcohólicas, será sancionada con multa de cuatro a doce unidades tributarias mensuales, la que será aplicada por el Juez de Policía Local, previa denuncia formulada por Carabineros de Chile o Inspectores Municipales.
+La reiteración de la infracción señalada precedentemente, será sancionada con clausura temporal y luego definitiva, conforme se señala en la Ley de Alcoholes para la reiteración de infracciones.

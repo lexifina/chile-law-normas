@@ -1,0 +1,2 @@
+Artículo 4º El Departamento de Rentas Municipales y la Dirección de Obras Municipales deberán proporcionar a los contribuyentes informativos municipales en los que se indique, por cada tipo de patente de alcoholes, los lugares de la comuna en que no podrán instalarse, de acuerdo a su tipo.
+La declaración escrita y debidamente firmada del contribuyente de haber recibido el informativo será un antecedente que formará parte de aquEllos que tendrá a la vista el Concejo Municipal para otorgar, renovar o trasladar una patente de alcoholes.
