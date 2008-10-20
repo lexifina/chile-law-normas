@@ -1,0 +1,1 @@
+Artículo único.- Suspéndase, entre el 15 de octubre de 2008 y el 1 de noviembre de 2008, ambas fechas inclusive, la veda biológica establecida en el DS Nº 291, de 1987, del Ministerio de Economía, Fomento y Reconstrucción, sobre el recurso Erizo, Loxechinus albus, en el área marítima de la III Región.
