@@ -1,0 +1,2 @@
+Artículo 2:
+Los sitios eriazos y las propiedades abandonadas con y sin edificación, ubicadas en la comuna de San Miguel, deberán tener cierros levantados en su frente hacia el espacio público, siendo responsabilidad de los propietarios mantenerlos en buen estado, y cumpliendo con las disposiciones que señala la Ordenanza General de Urbanismo y Construcciones en su Capítulo V, Título II, como las del Plan Regulador de San Miguel.
