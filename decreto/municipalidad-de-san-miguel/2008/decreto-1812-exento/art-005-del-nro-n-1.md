@@ -1,0 +1,2 @@
+Artículo 5:
+Una vez decretada la calidad de 'propiedad abandonada', y debidamente notificada, la municipalidad estará facultada para intervenir en ella, pero sólo con el propósito de su cierro, higiene o mantención general. El costo que las obras impliquen para el Municipio será de cargo del propietario, debiendo el Municipio repetir o demandar el reembolso de los gastos incurridos en contra de éste.
