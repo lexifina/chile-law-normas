@@ -1,0 +1,1 @@
+Artículo transitorio: Las modificaciones que el presente decreto supremo introduce al Reglamento de Trabajo a Bordo de Naves de Pesca, comenzarán a regir al día siguiente de su publicación en el Diario Oficial, con la excepción del numeral a) del artículo único, que entrará en vigor dentro de los sesenta días hábiles siguientes.
