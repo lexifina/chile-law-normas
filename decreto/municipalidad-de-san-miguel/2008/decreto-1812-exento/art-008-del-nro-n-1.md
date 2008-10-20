@@ -1,0 +1,2 @@
+Artículo 8:
+La Municipalidad, a través de la Dirección de Obras Municipales, informará al Servicio de Impuestos Internos la nómina de propiedades declaradas como abandonadas en la forma y plazo que determine dicho servicio, para efectos de lo establecido en el Art. 8 de la Ley N 17.235 sobre Impuesto Territorial (pago de una sobretasa del 100% respecto de la tasa vigente del impuesto territorial).
