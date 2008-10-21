@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social y Cultural Chiloé Puede Más", que también podrá usar el nombre de "Corporación Chiloé Puede Más", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de agosto de 2007, 8 de enero, 25 de marzo y 22 de mayo de 2008, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
