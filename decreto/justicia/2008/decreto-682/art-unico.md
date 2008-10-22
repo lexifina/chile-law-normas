@@ -1,0 +1,1 @@
+Artículo único: Prorrógase hasta el día 26 de octubre de 2008, inclusive, la fecha de vencimiento de las cédulas de identidad para chilenos, que se encuentren vencidas o que caduquen antes de la fecha indicada, para el solo efecto de ejercer el derecho a sufragio en el proceso eleccionario municipal a llevarse a cabo el día mencionado.
