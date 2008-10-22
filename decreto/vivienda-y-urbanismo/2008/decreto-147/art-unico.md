@@ -10,8 +10,8 @@ Cuando las ampliaciones de viviendas sociales, viviendas progresivas e infraestr
 2. Fotocopia del Certificado de Informaciones Previas.
 3. Informe del arquitecto que suscribe el proyecto, que certifique la forma en que la ampliación cumple con las normas señaladas en este numeral, según corresponda.
 4. Croquis de emplazamiento, a escala, en que se grafique la edificación existente y la ampliación.
-6. Plano a escala 1:50, en que se grafique planta general y elevaciones con las cotas mínimas indispensables, que permitan definir los aspectos formales, dimensionales y funcionales de la obra menor con individualización de los recintos y cuadro de superficies.
-7. Especificaciones técnicas resumidas, señalando las partidas más relevantes de la obra.
+5. Plano a escala 1:50, en que se grafique planta general y elevaciones con las cotas mínimas indispensables, que permitan definir los aspectos formales, dimensionales y funcionales de la obra menor con individualización de los recintos y cuadro de superficies.
+6. Especificaciones técnicas resumidas, señalando las partidas más relevantes de la obra.
 El Director de Obras Municipales deberá verificar el cumplimiento de las normas urbanísticas señaladas en este numeral.
 La recepción definitiva de los permisos de obra menor de vivienda social, se tramitará en conformidad a lo dispuesto en el inciso final del artículo 5.2.6. de esta Ordenanza, no pudiendo formularse otras exigencias que las señaladas en dicha disposición.
 B. Regularización de edificaciones construidas con anterioridad al 31 de julio de 1959.
