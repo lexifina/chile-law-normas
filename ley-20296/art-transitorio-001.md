@@ -1,0 +1,1 @@
+Artículo 1°.- Las modificaciones introducidas por esta ley, también se aplicarán para la mantención y certificación de instalaciones existentes a su entrada en vigencia y comenzarán a regir cuando entre en funcionamiento el Registro a que se refiere el artículo 3°, o en un plazo máximo de dos años.
