@@ -1,0 +1,8 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2506, DE 2008, QUE MODIFICA REGLAMENTO DEL COMITÉ NACIONAL DE PROGRAMAS INDUSTRIALES COMPLEMENTARIOS PROINDUSTRIA Y APRUEBA TEXTO REFUNDIDO DE SU REGLAMENTO
+Santiago, 22 de agosto de 2008.- Hoy se resolvió lo que sigue:
+Núm. 371.- Visto:
+1. Que, mediante Acuerdo de Consejo Nº 2.110 de fecha 27 de noviembre de 2000 se creó el denominado "Comité Nacional de Programas Industriales Complementarios", "Comité Proindustria" o simplemente "Proindustria", ejecutado por la resolución (E) Nº 926, de 2000, que además aprobó el texto de su Reglamento. Esta resolución fue modificada por la resolución (A) Nº 15, de 2002.
+2. Que el Acuerdo de Consejo Nº 2.434, de 30 de marzo de 2007, modificó el aludido Acuerdo N° 2.110, reformando, en consecuencia, el Reglamento del "Comité Proindustria", el que fue ejecutado por la resolución (A) N° 163, de 2007, fijando el nuevo texto refundido del Reglamento. Esta resolución fue modificada por la resolución (A) Nº 287, de 2007.
+3. Que el Acuerdo de Consejo Nº 2506, de 19 de mayo de 2008, introdujo una serie de modificaciones al Reglamento del "Comité Proindustria", y facultó al Vicepresidente Ejecutivo de Corfo, para fijar un nuevo texto refundido de su Regla-mento.
+4. Lo establecido en la ley Nº 6.640, de 1941, en el Reglamento General de la Corporación, el oficio Nº 28, de 27 de noviembre de 2000, del Presidente de la República, y lo señalado en la resolución Nº 55, de 1992, de la Contraloría General de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520, de 1996, y sus modificaciones,
+Resuelvo :
