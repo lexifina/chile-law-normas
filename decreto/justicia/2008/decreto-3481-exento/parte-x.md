@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cultural Santos y Eva Chávez", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de marzo y 8 de julio de 2008, otorgadas ante los Notarios Públicos de Valparaíso, don Luis Enrique Fischer Yávar, la primera, y doña Ana María Sordo Martínez, suplente del titular don Luis Enrique Fischer Yávar, la segunda.
