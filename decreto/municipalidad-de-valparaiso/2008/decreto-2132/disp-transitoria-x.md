@@ -1,0 +1,3 @@
+Artículo transitorio: Todas aquellas empresas de transporte de pasajeros que actualmente se encuentren operando en el Terminal Rodoviario de Valparaíso deberán, dentro del plazo de treinta días contados desde la notificación del decreto alcaldicio que las autorice a funcionar en el mismo, entregar a la Municipalidad la garantía a que se refiere el artículo 12 Nº 3 de la presente Ordenanza.
+La Ordenanza que se aprueba comenzará a regir desde su publicación en el Diario Oficial.
+Derógase la Ordenanza del Terminal Rodoviario aprobada por decreto alcaldicio 1.068, de fecha 31 de agosto de 1979, y sus modificaciones posteriores.
