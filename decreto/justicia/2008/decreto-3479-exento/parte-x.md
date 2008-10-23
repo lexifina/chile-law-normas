@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental Vertientes para la Atención de los Trastornos de Aprendizaje, Audición y Lenguaje", la cual podrá usar también el nombre de "O.N.G. Vertientes", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de diciembre de 2006, 30 de noviembre de 2007 y 9 de junio de 2008, otorgadas ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
