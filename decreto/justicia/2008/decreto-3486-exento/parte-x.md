@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Apoyo a la Familia Trawën", que podrá usar también el nombre "O.N.G. Trawën", con domicilio en la Provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 2, con fecha 7 de enero de 2008, y la escritura pública de fecha 14 de julio de 2008, ambos en la Notaría Pública de Melipilla, de don Jaime Arturo Contreras Miranda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
