@@ -1,3 +1,3 @@
 APRUEBA REFORMA DE ESTATUTOS A BOLSA DE CORREDORES - BOLSA DE VALORES
 Certifico: Que, por escritura pública de fecha 30 de junio de 2008, otorgada ante la Notario de Valparaíso, doña María Ester Astorga Lagos, domiciliada en calle Cochrane Nº 1838, Valparaíso, se redujo el acta de la junta extraordinaria de accionistas de la Bolsa de Corredores - Bolsa de Valores, celebrada el 29 de abril de 2008 y en presencia de la Notario antes nombrada.
-Que, por resolución exenta Nº 567 de fecha 11 de septiembre de 2008, de esta Superintendencia de Valores y Seguros, se aprobó la reforma de estatutos sociales, consistentes, entre otras, en:
+Que, por resolución exenta Nº 567 de fecha 11 SEP 2008, de esta Superintendencia de Valores y Seguros, se aprobó la reforma de estatutos sociales, consistentes, entre otras, en:
