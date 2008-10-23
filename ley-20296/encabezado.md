@@ -1,0 +1,4 @@
+LEY NÚM. 20.296
+ESTABLECE DISPOSICIONES PARA LA INSTALACIÓN, MANTENCIÓN E INSPECCIÓN PERIÓDICA DE LOS ASCENSORES Y OTRAS INSTALACIONES SIMILARES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
