@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Nacional por la Protección del Patrimonio", que podrá usar también el nombre "O.N.G. CONAPP", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº4, con fecha 3 de julio de 2008, y la escritura pública de fecha 30 de julio de 2008, ambos ante el Notario Público de Iquique, don Sergio José Yáber Simon.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
