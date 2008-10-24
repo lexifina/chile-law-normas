@@ -1,4 +1,4 @@
 Artículo 8º: La tarifa por el servicio de extracción de residuos sólidos domiciliarios será anual, sin embargo su cobro y la fecha de vencimiento de las respectivas cuotas será el siguiente:
 a) Respecto de las viviendas o unidades habitacionales y sitios eriazos afectos a contribución territorial, se cobrará la tarifa en cuatro cuotas, en forma trimestral, las que deberán enterarse conjuntamente con la contribución territorial respectiva.
 b) Respecto de los locales, oficinas y kioscos afectos a patentes municipales, se cobrará la tarifa en dos cuotas, en forma semestral, las que deberán enterarse conjuntamente con la respectiva patente municipal.
-c) Respecto de las viviendas o unidades habitacionales y sitios eriazos exentos del impuesto territorial, se cobrará la tarifa en cuatro cuotas, en forma trimestral, en forma directa por la Municipalidad de La Serena en las mismas fechas en que vence el pago del impuesto territorial.
+c) Respecto de las viviendas o unidades habitacionales y sitios eriazos exentos del impuesto territorial, se cobrar la tarifa en cuatro cuotas trimestrales, en forma directa por la Municipalidad de La Serena.
