@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese en el Diario Oficial junto a la ordenanza local respectiva, y a su archivo en el Conservador de Bienes Raíces, en el Departamento de Desarrollo Urbano e Infraestructura del Ministerio de Vivienda y Urbanismo, en la Dirección de Obras, Secretaría Municipal, y del expediente en Asesoría Urbana, y transcríbase el presente decreto a los departamentos municipales; hecho, archívese.-
+Christian Gore Escalante, Alcalde (S).- Carlos Tapia Sieglitz, abogado, Secretario Municipal.
