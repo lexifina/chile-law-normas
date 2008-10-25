@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 93, DE 2003, REGLAMENTO DEL REGISTRO DE PRESTADORES DE SERVICIOS REMUNERADOS O NO A ADULTOS MAYORES
+Núm. 58.- Santiago, 27 de mayo de 2008.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; en la ley Nº 19.828; en el D.S. Nº 93, de 2003, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus modificaciones posteriores.
+Considerando:
+1. Que, en cumplimiento de lo señalado en el artículo 3 letra g) de la ley Nº 19.828, que crea el Servicio Nacional del Adulto Mayor, se dictó el decreto Nº 93, de 2003, del Ministerio Secretaría General de la Presidencia, que Aprueba el Reglamento del Registro de Prestadores de Servicios Remunerados o No a Adultos Mayores.
+2. Que, en respuesta a los nuevos requerimientos que impone el acelerado envejecimiento poblacional, así como también la inclusión de una categoría especial de servicios prestados en el registro antes señalado, correspondiente a las Instituciones Beneficiarias de Financiamiento Directo del Fondo Nacional del Adulto Mayor, resulta necesario modificar el decreto precedentemente citado.
+3. Que, finalmente, y de acuerdo a lo señalado en el artículo 7 de la ley Nº 19.828, se requiere establecer una categoría especial de Instituciones Beneficiarias de Financiamiento Directo del Fondo Nacional del Adulto Mayor,
+Decreto:
