@@ -1,0 +1,1 @@
+Apruébase la modificación del Contrato de Concesión de Uso de Vías de la Ciudad de Santiago para la Prestación de Servicios Urbanos de Transporte Público Remunerado de Pasajeros Mediante Buses de 10 de octubre de 2008, suscrita entre el Ministerio de Transportes y Telecomunicaciones y la sociedad concesionaria de la Unidad de Negocio Troncal Nº 5, Buses Metropolitana S.A.
