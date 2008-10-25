@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la "Casa Ballivián", actual sede de la Corporación Club de Deportes Santiago Wanderers de Valparaíso, ubicada en calle Independencia Nº 2053, de la Comuna y Provincia de Valparaíso, V Región de Valparaíso.
+El área protegida tiene una superficie aproximada de 547,79 metros2 y se delimita por el polígono A-B-C-D-A, como se indica en el plano adjunto que forma parte del presente decreto.
