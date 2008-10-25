@@ -1,0 +1,1 @@
+Artículo 2° Los distintivos de llamada que emplean prefijo CB, autorizados al amparo de la Resolución Exenta N° 1705 de 2001, de la Subsecretaría de Telecomunicaciones, se podrán seguir utilizando hasta el término de la vigencia de la respectiva licencia asociada.
