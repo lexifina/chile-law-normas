@@ -1,0 +1,4 @@
+1°.- Nómbrase a contar del 7 de julio de 2008 a don Ricardo Foretich Oyarzún, RUT N° 10.112.820-2, Profesional, en el cargo de Secretario Regional Ministerial, grado 4° de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Magallanes y la Antártica Chilena (Punta Arenas).
+2°.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3°.- Déjase constancia que durante el presente nombramiento el señor Foretich Oyarzún, conservará la propiedad de su cargo grado 8º de la Escala Única de Sueldos, Planta de Profesionales, de este Ministerio.
+4°.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación (SERPLAC Región Punta Arenas).
