@@ -4,7 +4,7 @@ la V Región Centro RSU Ene-Jun Jul-Dic Total
 Sindicato de
 Trabajadores
 Independientes
-Pescadores 05.01.462 218,312 218,312 436,624
+Pescadores 05.01.462 8,312 8,312 16,624
 Muelle Sud Americana
 Cuota Residual 1729,058 1729,058 3458,117
 Total 1947,370 1947,370 3894,741
