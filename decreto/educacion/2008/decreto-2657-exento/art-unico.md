@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría Monumento Histórico la Parroquia Sagrado Corazón de Jesús de Gualleco, integrada por la Iglesia Parroquial y la Casa Parroquial, ubicada en la Comuna de Curepto, Provincia de Talca, VII Región del Maule.
+El área protegida tiene una superficie aproximada de 3.032,2 metros2 y se delimita por el polígono A-B-C-D-A, como se indica en el plano adjunto que forma parte del presente decreto.
