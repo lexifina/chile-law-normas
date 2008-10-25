@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Canela", con domicilio en la provincia de Choapa, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 328, con fecha 27 de diciembre de 2007, en la Notaría Pública de Illapel, de don José Ignacio Vallejos Basualto, Suplente del Titular don Jorge Antonio Baraqui Wasaff.
