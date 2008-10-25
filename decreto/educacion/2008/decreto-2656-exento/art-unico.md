@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el inmueble conocido como Casa Maldini Tornini, ubicado en calle O'Higgins Nº 140, de la Comuna de Copiapó, Provincia de Copiapó, III Región de Atacama.
+El área protegida tiene una superficie aproximada de 996 metros2 y se delimita por el polígono A-B-C-D-E-F-A, como se indica en el plano adjunto que forma parte del presente decreto.
