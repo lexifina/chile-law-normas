@@ -1,0 +1,2 @@
+Instruye sobre documentos que deben utilizarse para el traslado de mercancías importadas, realizado en vehículos destinados al transporte de carga en la Zona de Extensión de Apoyo Logístico del puerto de Valparaíso (ZEAL), para las labores de inspección que se desarrollan al interior de dicho recinto.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII en octubre, de 2008.

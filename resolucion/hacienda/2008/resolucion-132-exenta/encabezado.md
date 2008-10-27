@@ -1,0 +1,2 @@
+INSTRUYE SOBRE DOCUMENTOS QUE DEBEN UTILIZARSE EN EL TRASLADO DE MERCADERÍAS EN LA ZONA DE EXTENSIÓN DE APOYO LOGÍSTICO DEL PUERTO DE VALPARAÍSO (ZEAL)
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 132, del 22 de octubre de 2008, que establece:
