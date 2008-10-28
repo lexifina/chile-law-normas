@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre la República de Chile y la República Portuguesa para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y su Protocolo, suscritos en Santiago, el 7 de julio de 2005; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
