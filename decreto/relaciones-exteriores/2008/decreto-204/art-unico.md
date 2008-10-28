@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Financiación Específico entre la República de Chile y la Comunidad Europea "Programa de Innovación y Competitividad", suscrito en Bruselas, el 29 de julio de 2008; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
