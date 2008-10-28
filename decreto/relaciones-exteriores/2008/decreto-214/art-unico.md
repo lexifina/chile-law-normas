@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre la República de Chile e Irlanda para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y a las Ganancias de Capital y su Protocolo, suscritos en Dublín, Irlanda, el 2 de junio de 2005; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
