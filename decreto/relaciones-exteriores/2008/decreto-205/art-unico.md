@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Financiación Específico entre el Gobierno de Chile y la Comunidad Europea "Programa de Apoyo a la Cohesión Social en Chile: Crecimiento con Equidad", suscrito en Bruselas, el 29 de julio de 2008; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
