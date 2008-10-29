@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la Estación Ferroviaria El Manzanar, que incluye la Casa del Jefe de Estación, ubicada en la Comuna de Curacautín, Provincia de Malleco, IX Región de la Araucanía.
+El área protegida tiene una superficie aproximada de 7.095,99 metros2 y se delimita por el polígono A-B-C-D-E-F-G-H-I-J-A, como se indica en el plano adjunto que forma parte del presente decreto.
