@@ -1,0 +1,7 @@
+OTORGA CONCESIÓN GRATUITA DE INMUEBLE FISCAL EN LA REGIÓN DE ARICA Y PARINACOTA, A LA ASOCIACIÓN DE AUTOMOVILISMO DE ARICA
+Núm. 626 exento.- Santiago, 15 de octubre de 2008.- Considerando:
+Que la Asociación de Automovilismo de Arica es una entidad sin fines de lucro que ha solicitado el inmueble fiscal que más adelante se individualiza, a fin de destinarlo para el desarrollo de un proyecto consistente en la construcción y mantención de un autódromo, cuyas obras en su mayoría se encuentran construidas;
+Que la Secretaría Regional Ministerial de Bienes Nacionales de la Región de Arica y Parinacota puso en conocimiento del Sr. Intendente Regional el proyecto presentado por la Asociación de Automovilismo de Arica. El Comité Concesional de la región aludida, conoció y analizó el proyecto presentado por la Asociación interesada, acordando por unanimidad recomendar el otorgamiento de la concesión de uso gratuito del inmueble por el plazo de treinta (30) años;
+Que mediante la Sesión Ordinaria del Consejo Regional de Arica y Parinacota resolvió aprobar la solicitud de concesión gratuita por treinta (30) años a la Asociación peticionaria respecto del inmueble fiscal que más adelante se singulariza;
+Que el Ministerio de Bienes Nacionales ha estimado procedente otorgar la presente concesión gratuita por un plazo de treinta (30) años, atendida la naturaleza jurídica de la entidad peticionaria, así como el objetivo para el cual se encuentra destinado el inmueble solicitado.
+Decreto:
