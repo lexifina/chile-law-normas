@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la ciudad de Purranque, señal distintiva XQD-94, individualizada en la letra e) de los Vistos, cuyo titular era don Gilberto Peña Velásquez, RUT Nº 3.674.207-0.
