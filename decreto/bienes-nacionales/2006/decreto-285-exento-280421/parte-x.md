@@ -1,0 +1,9 @@
+1. Destínase al Ministerio de Bienes Nacionales, para la conservación del patrimonio de biodiversidad contenida en el predio fiscal denominado Cuenca del Río Mosco, ubicado en la comuna de O'Higgins, Provincia de Capitán Prat, XI Región Aysén del General Carlos Ibáñez del Campo, cuya inscripción de dominio a nombre del Fisco de Chile rola a mayor cabida a fojas 2 vta., Nº 2, del Conservador de Bienes Raíces de Cochrane, correspondiente al año 1980. El inmueble se individualiza en el Plano Nº XI-
+4-612-C.R., con una superficie total de diez mil trescientos dieciséis coma cincuenta y dos hectáreas (10.316,52 Hás.), que corresponden actualmente a un predio de libre administración de este Ministerio y que tiene los siguientes deslindes:
+Norte : Límite internacional que lo separa de la República Argentina y línea imaginaria que lo separa de terreno fiscal (franja fiscal). Este : Límite internacional de las más altas cumbres que lo separa de la República
+Argentina.
+Sur : Límite internacional de las más altas
+cumbres que lo separa de la República Argentina.
+Oeste : Límite internacional que lo separa de la República Argentina, arroyo sin nombre que lo separa de terreno particular y línea imaginaria que lo separa de terreno fiscal (franja fiscal).
+II.- El Ministerio beneficiario deberá destinar los inmuebles antes individualizados para sus fines propios, procurando su conservación ambiental y la protección del patrimonio y/o planificación, gestión y manejo sustentable de sus recursos, a fin de lograr un desarrollo sustentable de los inmuebles y de los proyectos de inversión que se ejecuten en ellos. Todo lo anterior, dentro de las facultades de administración y gestión que le confiere la ley al Ministerio de Bienes Nacionales.
+III.- Particularmente, la presente destinación tendrá como objetivo específico la conservación y protección del hábitat del Huemul.
