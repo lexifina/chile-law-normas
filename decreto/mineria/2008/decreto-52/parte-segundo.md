@@ -1,0 +1,1 @@
+Artículo segundo : Téngase como objetivo de la concesión, probar la existencia de un recurso geotérmico en profundidad mediante la ejecución de mediciones y estudios, que comprenden la recolección de datos geológicos, estudios de alteración hidrotermal, geoquímica de las fuentes termales, estudios hidrológicos y estudios geofísicos.
