@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIÓN DEL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL MINISTERIO DE RELACIONES EXTERIORES Y ORGANISMOS DEPENDIENTES
+Núm. 66.- Santiago, 28 de agosto de 2008.- Visto: lo dispuesto en la Ley Nº 11.764, artículo 134; Ley Nº 16.395, artículo 24; Ley Nº 17.538 artículo único; en los D.S. Nº28, de 1994 y Nº 51, de 1998, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; el decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; y la facultad que me confiere el artículo 32, Nº 6, de la Constitución Política de la República de Chile,
+Decreto:
