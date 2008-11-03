@@ -38,7 +38,7 @@ Miguel Placer Balmaceda Ambos
 Carrera sentidos
 ELIMINADA
 Av. Las Condes Av. Manquehue Pastor
-Fernández Ambos
+Fernández Ambos D.O. 17.12.2007
 sentidos
 Av. Los
 Pajaritos Anunciación 5 de Abril Ambos
@@ -81,6 +81,12 @@ Cerda
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
-c) Vehículos que deban aproximarse a un cruce con el fin de virar hacia la derecha, situación que se encontrará debidamente señalizada.
-Los vehículos no contemplados en las letras precedentes y que deban necesariamente utilizar en parte estas pistas exclusivas con el único objetivo de ingresar o egresar desde sus lugares de residencia o estacionamiento habitual, podrán hacerlo restringidamente siempre y cuando acrediten dicha circunstancia, y respetando siempre la demarcación correspondiente. Para tal efecto, deberán salir de la pista exclusiva en el primer tramo demarcado de aquella destinado al uso de otros vehículos, ya sea egresando de la vía o incorporándose a las pistas no exclusivas de la calzada.
+c) Vehículos que se aproximen a un cruce para
+virar a la derecha, podrán ingresar a la pista exclusiva
+por la demarcación correspondiente a dicho cruce, o
+bien, desde la demarcación del cruce inmediatamente
+anterior.
+Los vehículos no contemplados en las letras precedentes y que deban necesariamente utilizar en parte estas pistas exclusivas con el único objetivo de acceder o egresar desde su residencia o el lugar de estacionamiento habitual, podrán hacerlo restringidamente, siempre y cuando acrediten dicha circunstancia, y se respete siempre la demarcación correspondiente. Para tal efecto, las maniobras de ingreso o salida respecto de pistas exclusivas en relación a las que no lo son, se realizará de la siguiente forma:
+i) El ingreso a la pista exclusiva podrá efectuarse en cualquiera de las demarcaciones correspondientes a los dos cruces anteriores a la ubicación de la residencia o estacionamiento respectivo.
+ii) La salida desde la pista exclusiva podrá efectuarse en cualquiera de las demarcaciones correspondientes a los dos cruces posteriores a la ubicación de la residencia o estacionamiento respectivo.
 3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley N°18.290.
