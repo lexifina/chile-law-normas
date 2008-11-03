@@ -1,0 +1,4 @@
+DEROGA DECRETO Nº 529, DE 1994. ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULO QUE INDICA DEL SERVICIO NACIONAL DE TURISMO
+Núm. 1.224 exento.- Santiago, 12 de septiembre de 2008.- Vistos: Estos antecedentes; los artículos Nºs. 1, 2 y 3 del D.L. Nº 799, de 1974, y sus modificaciones; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el oficio circular Nº 26, de 2003, de los Ministros de Hacienda y del Interior, y la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando: Que en atención a la naturaleza de las funciones que debe cumplir el Director Nacional del Servicio Nacional de Turismo, se debe autorizar la circulación en días sábado, domingo y festivos, con exención del disco fiscal, del vehículo que se indicará, de dicho Servicio,
+Decreto:
