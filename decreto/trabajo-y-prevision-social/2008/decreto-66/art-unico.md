@@ -1,0 +1,2 @@
+Artículo único: Introdúzcase la siguiente modificación al decreto supremo Nº 51, de 1998, del Ministerio del Trabajo y Previsión Social, que aprobó el Reglamento del Servicio de Bienestar del Personal del Ministerio de Relaciones Exteriores y de sus organismos dependientes:
+1.- Sustitúyase en el inciso 1º del artículo 8º, la frase "... y a partir del primer día del sexto mes en caso de reafiliaciones," por la siguiente: ".... y a partir del primer día del décimo tercer mes en casos de reafiliaciones."
