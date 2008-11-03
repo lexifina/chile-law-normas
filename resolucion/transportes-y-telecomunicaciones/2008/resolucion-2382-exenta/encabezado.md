@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN Nº 462 EXENTA, DE 2007
+Núm. 2.382 exenta.- Santiago, 27 de octubre de 2008.-Visto: La Ley Nº 18.059; los artículos 2, 113 y 118 de la Ley N° 18.290, de Tránsito; la Ley Nº 19.300 de Bases del Medio Ambiente; el Decreto Supremo N° 58/2004, que Reformula y Actualiza el Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana (PPDA) del Ministerio Secretaría General de la Presidencia; el Decreto Supremo Nº 83/85 y las resoluciones Nº 59/85 y 39/92, todas del Ministerio de Transportes y Telecomunicaciones; la Resolución Exenta 462, de 23 de febrero de 2007, modificada por las resoluciones Exentas N° 618/2007, 2556/2007, y 2062/2008, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana; y, la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante análisis efectuados en los principales ejes que comprenden pistas sólo buses, se ha podido comprobar que es posible adoptar ciertas medidas que permitan facilitar la incorporación o salida de vehículos particulares desde dichas pistas.
+2.- Que, lo anterior permite evitar un aumento de la congestión y la ocurrencia de accidentes de tránsito, por lo que resulta conveniente modificar el rango de operación existente para que estos realicen sus maniobras en forma segura y programada.
+Resuelvo:
