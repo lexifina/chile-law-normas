@@ -1,0 +1,3 @@
+Iº Autorícese como Entidad de Certificación de Instalaciones de Gas a la Sociedad Control de Gas Limitada, RUT Nº 76.827.520-3, domiciliada en calle Maipú Nº 1801, Concepción, representada legalmente por el Sr. Hernán Arnaldo Carrasco Mendoza, RUT Nº 9.371.472-5 para que mediante la normativa vigente certifique instalaciones de gas hasta el 10 de octubre de 2011.
+IIº La entidad autorizada deberá dar cumplimiento a todas las disposiciones de la resolución exenta Nº 489, de 1999, y sus modificaciones, en especial a lo establecido por el punto 3.3.3 "Incompatibilidad de las Entidades de Certificación de Instalaciones Interiores de Gas".
+IIIº La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
