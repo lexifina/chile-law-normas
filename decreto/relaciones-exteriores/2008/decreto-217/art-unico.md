@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo relativo a una Enmienda al Artículo 56 del Convenio sobre Aviación Civil Internacional, adoptado en Montreal, Canadá, el 6 de octubre de 1989, por la Asamblea de la Organización de Aviación Civil Internacional; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
