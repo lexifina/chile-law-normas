@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 5 de agosto de 2008, a don Richard Quintana Valdebenito, RUT 15.651.725-9, trabajador social, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la IX Región, en el grado 5° de la E.U.S., en la ciudad de Temuco.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16º de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto a los Ítem 1501-01-21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo, para el año 2008.
