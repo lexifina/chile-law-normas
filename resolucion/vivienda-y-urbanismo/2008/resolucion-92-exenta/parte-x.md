@@ -71,3 +71,8 @@ San Ignacio San Ignacio
 Galvarino Galvarino
 Araucanía Lonquimay Lonquimay
 Teodoro Schmidt Teodoro Schmidt
+Valparaíso Panquehue Panquehue
+Calle Larga Calle Larga
+La Ligua Valle Hermoso
+Petorca Chincolco
+Petorca
