@@ -9,15 +9,8 @@ DOCUMENTOS DEL PLAN
 REGULADOR COMUNAL
 El Plan Regulador Comunal de La Serena, en adelante el "Plan Regulador Comunal", está formado por los siguientes documentos, todos los cuales constituyen un solo cuerpo legal:
 1 Memoria Explicativa.
-2 Estudio de Factibilidad de Agua Potable y
-Alcantarillado.
-3 Ordenanza Local del Plan Regulador Comunal.
-4 Plano ( dividido en 5 partes) identificado como:
-PRCLS 2004-01 al PRCLS 2004-05
-a escala 1:5.000, en los cuales se señala, entre otros,
-el límite urbano, zonificación,zonas de
-restricción,áreas verdes proyectadas y existentes y la
-vialidad Estructurante existente y proyectada .
+2 Estudio de Factibilidad de Agua Potable y Alcantarillado.
+3 Ordenanza Local del Plan Regulador Comunal. 4 Plano ( dividido en 5 partes) identificado como: PRCLS 2004-01 al PRCLS 2004-05 a escala 1:5.000, en los cuales se señala, entre otros, el límite urbano, zonificación,zonas de restricción,áreas verdes proyectadas y existentes y la vialidad Estructurante existente y proyectada .
 ARTICULO 3
 AREA TERRITORIAL NORMADA
 El área territorial en que se aplicará el Plan Regulador, corresponde al territorio de la Comuna de La Serena delimitado por la línea poligonal cerrada que une los puntos 1 al 21 graficados en el Plano, cuya descripción se indica en el Articulo 9 de la presente Ordenanza.
@@ -110,8 +103,7 @@ ARTICULO 9
 DESCRIPCIÓN DE LIMITES
 LIMITE URBANO: El área de aplicación de la presente Ordenanza corresponde al territorio Urbano de la Comuna de La Serena, cuyo Límite se expresa gráficamente en los Planos P.R.C.L.S. 2002-01 al P.R.C.L.S. 2002-05 y está definida por los siguientes puntos y tramos:
 NOTA: VER D.O. 05.08.2004, PAGINA 6
-TITULO II NORMAS ESPECIFICAS
-CAPITULO II NORMAS SOBRE URBANIZACION
+TITULO II NORMAS ESPECIFICAS CAPITULO II NORMAS SOBRE URBANIZACION
 ARTICULO 10 APROBACIÓN DE PROYECTOS
 DE URBANIZACION
 Las obras de urbanización que se ejecuten en las zonas del Plan se regirán por las normas y reglamentos de los servicios u organismos competentes y deberán contar con la autorización de la Dirección de Obras, de acuerdo a lo establecido en el Título 3,Capítulo I de la Ordenanza General de Urbanismo y Construcciones.
@@ -122,18 +114,21 @@ ARTICULO 12 BIENES DE USO PÚBLICO
 En las áreas consideradas como bienes de uso público, como son el sistema vial, áreas verdes, plazas y plazoletas públicas, lagunas, ríos, canales, y sus respectivas riberas, etc. existentes o que se formen en el futuro, no podrán realizarse edificaciones de ningún tipo, salvo aquellas complementarias a su uso específico, tales como, mobiliario urbano, kioscos, fuentes de agua, juegos infantiles, canchas deportivas, embarcaderos, equipamiento turístico, estacionamientos y otras similares, o las que se encuentren expresamente permitidas en determinadas zonas del Plan, según corresponda. La facultad de otorgar estas autorizaciones y condiciones de edificación para estas construcciones complementarias serán determinadas por la municipalidad, quien tendrá la facultad de otorgar o negar las autorizaciones atendiendo preferentemente a la naturaleza del bien y a razones de Bien Común. No obstante lo anterior, la Municipalidad podrá autorizar determinadas construcciones en las áreas verdes de uso público señaladas en el Plan Regulador, en conformidad a lo señalado en el Articulo 2.1.30 de la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 13 AREAS VERDES PUBLICAS,
 PRIVADAS Y ARBORIZACIÓN
-A) Las Areas Verdes públicas que resulten de la aplicación del Articulo 2.2.5 de la O.G. de U. y C.,con una superficie inferior a 1.200 m², deberán concentrarse en un solo paño de terreno con una proporción entre frente y fondo de un máximo de 1 : 1,5. Si superan aquella dimensión ( 1.200 m2), deberán distribuirse de modo que al menos un 70% de las áreas queden concentradas en paños de una superficie igual o superior a 1.200 m².
+A) Las Areas Verdes públicas que resulten de la
+aplicación del Articulo 2.2.5 de la O.G. de U. y C.,con una superficie inferior a 1.200 m², deberán concentrarse en un solo paño de terreno con una proporción entre frente y fondo de un máximo de 1 : 1,5. Si superan aquella dimensión ( 1.200 m2), deberán distribuirse de modo que al menos un 70% de las áreas queden concentradas en paños de una superficie igual o superior a 1.200 m².
 No se permiten polígonos triangulares de superficie inferior a 2.400 m², a menos que se trate de áreas verdes públicas del tipo AV 1, señaladas en el Art. 46 de esta Ordenanza, que podrán ser menores. Las Áreas Verdes publicas tipo AV 2 y AV 3,( Art. 46 ),deberán enfrentar al menos tres vías públicas en su contorno exceptuando loteos sociales (hasta 400 UF por vivienda ), que pueden ser diseñadas con dos vías públicas.
-Las áreas verdes de formas circulares ó semicirculares se considerarán abiertas por tres lados. La localización de Áreas Verdes de se entenderán como permitidas en general en toda el área del Plan Regulador Comunal de La Serena,
-B) Se exigirá al formador de nuevos loteos del tipo DFL Nº2, la plantación de especies arbóreas en las aceras y/o medianas de las vías públicas, según perfil oficial, con un desarrollo de al menos 1,5 m de altura y debidamente protegidas. Ellas deberán estar ubicadas en la vía pública y frente a cada vivienda edificada, sin interferir con la infraestructura de servicio ni con los accesos vehiculares a las propiedades. La especie de árbol a plantar, deberá contar con la aprobación de la Sección correspondiente de la Municipalidad.
-C) En loteos no DFL Nº2, condominios, zonas productivas y subdivisiones prediales con urbanización insuficiente, la plantación de especies arbóreas debe cumplir con lo anterior, pero su distribución será de 1 árbol cada 6 m de frente predial, pudiendo ser mayor para asegurar el optimo desarrollo de determinadas especies. Las áreas verdes de dominio privado, deberán cumplir en todo caso con la superficie mínima,concentración,proporción distribución y forma de las áreas verdes señalados en la letra "a)" de este artículo.
+Las áreas verdes de formas circulares ó semicirculares se considerarán abiertas por tres lados. La localización de Áreas Verdes de se entenderán como permitidas en general en toda el área del Plan Regulador Comunal
+de La Serena,
+B) Se exigirá al formador de nuevos loteos del
+tipo DFL Nº2, la plantación de especies arbóreas en las aceras y/o medianas de las vías públicas, según perfil oficial, con un desarrollo de al menos 1,5 m de altura y debidamente protegidas. Ellas deberán estar ubicadas en la vía pública y frente a cada vivienda edificada, sin interferir con la infraestructura de servicio ni con los accesos vehiculares a las propiedades. La especie de árbol a plantar, deberá contar con la aprobación de la Sección correspondiente de la Municipalidad.
+C) En loteos no DFL Nº2, condominios, zonas
+productivas y subdivisiones prediales con urbanización insuficiente, la plantación de especies arbóreas debe cumplir con lo anterior, pero su distribución será de 1 árbol cada 6 m de frente predial, pudiendo ser mayor para asegurar el optimo desarrollo de determinadas especies. Las áreas verdes de dominio privado, deberán cumplir en todo caso con la superficie
+mínima,concentración,proporción distribución y forma de las áreas verdes señalados en la letra "a)" de este artículo.
 ARTICULO 14 DISCAPACITADOS
 Con el objeto de facilitar el desplazamiento de personas con discapacidad en espacios de uso público, se aplicará lo establecido en el Artículo 2.2.8 de la Ordenanza General de Urbanismo y Construcciones.
-ARTICULO 15 MODIFICACION O INTERVENCION DE CAUCES DE
-AGUA
+ARTICULO 15 MODIFICACION O INTERVENCION DE CAUCES DE AGUA
 Cuando el proyecto de edificación, loteo, subdivisión o urbanización contemple la modificación de los cauces naturales o artificiales de agua, deberá contar con el informe previo favorable de la Dirección de Obras Hidráulicas y/o del Departamento de Obras Fluviales y/o de la Dirección general de Aguas, si procediere, de acuerdo a la ley nº 19.525 de 1997, que fija para la dirección de obras hidráulicas las siguientes funciones:
-- Planificación, estudio, proyección, construcción, reparación, mantención y mejoramiento de la red primaria de sistemas de evacuación y drenajes de aguas lluvias.
-- Desarrollo de los planes maestros, que permitirán definir lo que constituye la red primaria de sistemas de evacuación de aguas lluvias. Dichos planes serán firmados por los ministros de obras públicas y de vivienda y urbanismo.
+- Planificación, estudio, proyección, construcción, reparación, mantención y mejoramiento de la red primaria de sistemas de evacuación y drenajes de aguas lluvias. - Desarrollo de los planes maestros, que permitirán definir lo que constituye la red primaria de sistemas de evacuación de aguas lluvias. Dichos planes serán firmados por los ministros de obras públicas y de vivienda y urbanismo.
 - Las redes de evacuación y drenaje de aguas lluvias serán independientes de las redes de alcantarillado. Podrán conectarse cuando la autoridad competente así lo disponga.
 -Los planes deben considerar la situación de las cuencas hidrográficas; y contener las acciones para evitar la erosión y deforestación.
 -Los proyectos que contemplen el suministro de agua potable a través de la explotación de acuíferos, deberán contar con la aprobación por parte de la Dirección de Aguas y el Servicio de Salud.
@@ -148,19 +143,24 @@ ARTICULO 17 ZONAS CON POTENCIAL
 AFLORAMIENTO DE AGUAS
 SUBTERRANEAS Y SISTEMA DE
 DRENES
-A) En las zonas que más adelante se especifican, en que existe riesgo de afloramiento de napas freáticas, las edificaciones deberán cumplir con las siguientes condiciones:
+A) En las zonas que más adelante se especifican,
+en que existe riesgo de afloramiento de napas freáticas, las edificaciones deberán cumplir con las siguientes condiciones:
 Zonas Potenciales:
 Vegas Sur y Norte, zonas: E-1, E-9, E-12, E-
-13, EX -1, EX- 2, EX- 4-3, EX - 5, C-3, C-4-1,
-C4-2, C 12-1, EX-19,EX - 19 A-B y EX - 20 A- B
-y C, EX -22 , EX - 22 A y EX- 24 .
-La napa freática deberá estar al menos a 3m. bajo el sello de fundación de las edificaciones. Para verificar lo anterior, los interesados deberán ejecutar los estudios y/o ensayos respectivos con profesionales u organismos competentes.
+13, EX -1, EX- 2, EX- 4-3, EX - 5, C-3, C-4-1, C4-2, C 12-1, EX-19,EX - 19 A-B y EX - 20 A- B y C, EX -22 , EX - 22 A y EX- 24 .
+La napa freática deberá estar al menos a 3m.
+bajo el sello de fundación de las edificaciones. Para verificar lo anterior, los interesados deberán ejecutar los estudios y/o ensayos respectivos con profesionales u organismos competentes.
 Dichos estudios deberán contemplar entre otros, el realizar sondajes para medir la profundidad del acuífero, durante al menos tres días.
 En caso de que el terreno presente napa freática a menos de 3 m, deberán considerarse en la ejecución del proyecto, todas aquellas obras (de drenaje, rellenos u otras soluciones técnicas de mecánica de suelos) que permitan resolver los problemas estructurales en lo que a fundaciones se refiere.
 En los estudios mencionados, se deberán disponer, además, todas las medidas que sean necesarias, tanto para asegurar el normal escurrimiento superficial de las aguas,como las tendientes a asegurar el saneamiento definitivo de los terrenos desarrollados, en la época más desfavorable del año, sin afectar negativamente las condiciones originales de los terrenos o construcciones colindantes.
-La Dirección de Obras, previo al otorgamiento del permiso correspondiente, deberá requerir la presentación de éstos estudios y proyectos técnicos referidos. Al mismo tiempo, las obras que se desprendan de ellos formarán parte de las exigencias solicitadas, al momento de la recepción del proyecto.
-B) Dentro del área regulada, los siguientes drenes o canales de drenaje del sector de Vegas Sur y Norte, señalados en el Plano Base del Proyecto y conocidos comúnmente como drenes: Canto del Agua, Las Palmeras (Queb. de Peñuelas ), Los Arrayanes, Las Higueras, sector Planta Elevadora Essco, Los Navegantes y Jaramillo, tendrán el ancho establecidas en el Código de Aguas
-C) En las áreas conformadas, podrán desarrollarse, a través de instituciones educacionales y/o científicas, labores ligadas a al conocimiento de las ciencias naturales .Por ejemplo, laboratorios naturales que ayuden al conocimiento de los ecosistemas dulceacuícolas. Dichas labores deberán contar en todo caso con la previa autorización del Servicio de Salud y permiso Municipal.
+La Dirección de Obras, previo al otorgamiento del permiso correspondiente, deberá requerir la presentación de éstos estudios y proyectos técnicos referidos. Al mismo tiempo, las obras que se desprendan de ellos formarán parte de las exigencias solicitadas, al momento de la
+recepción del proyecto.
+B) Dentro del área regulada, los siguientes
+drenes o canales de drenaje del sector de Vegas Sur y Norte, señalados en el Plano Base del Proyecto y conocidos comúnmente como drenes: Canto del Agua, Las Palmeras (Queb. de Peñuelas ), Los Arrayanes, Las Higueras, sector Planta Elevadora Essco, Los Navegantes y Jaramillo, tendrán el ancho establecidas en
+el Código de Aguas
+C) En las áreas conformadas, podrán
+desarrollarse,
+a través de instituciones educacionales y/o científicas, labores ligadas a al conocimiento de las ciencias naturales .Por ejemplo, laboratorios naturales que ayuden al conocimiento de los ecosistemas dulceacuícolas. Dichas labores deberán contar en todo caso con la previa autorización del Servicio de Salud y permiso Municipal.
 CAPITULO II NORMAS GENERALES SOBRE USO DEL SUELO
 ARTICULO 18 OTORGAMIENTO DE PATENTES
 MUNICIPALES
@@ -170,19 +170,14 @@ Con este fin, el Director de Obras deberá guiarse por lo establecido en la Orde
 ARTICULO 19 DESTINOS PROHIBIDOS
 EXISTENTES
 Los terrenos cuyo uso no se conformare con el Plan Regulador se entenderán congelados, no pudiendo aumentar su volumen de construcción, rehacer sus instalaciones existentes, conforme al artículo 62 de la Ley General de Urbanismo y Construcciones.
-Cuando un uso se permita condicionado sólo a las instalaciones existentes, según Artículo 30, Condición C-5, de esta Ordenanza, éstas sólo podrán ampliar su volumen construido dentro del predio registrado con tal destino, respetando todas las normas de edificación de la presente Ordenanza, pudiendo renovar patente.
-Las industrias mal ubicadas, que causen molestias o daños al vecindario, deberán trasladarse dentro del plazo que les señale la Municipalidad, previo informe del Departamento de Higiene Ambiental del Servicio Nacional de Salud y de la Secretaria Regional correspondiente del Ministerio de Vivienda y Urbanismo.
-Este plazo no será inferior a un año.
+Cuando un uso se permita condicionado sólo a las instalaciones existentes, según Artículo 30, Condición C-5, de esta Ordenanza, éstas sólo podrán ampliar su volumen construido dentro del predio registrado con tal destino, respetando todas las normas de edificación de la presente Ordenanza, pudiendo renovar patente. Las industrias mal ubicadas, que causen molestias o daños al vecindario, deberán trasladarse dentro del plazo que les señale la Municipalidad, previo informe del Departamento de Higiene Ambiental del Servicio Nacional de Salud y de la Secretaria Regional correspondiente del Ministerio de Vivienda y Urbanismo. Este plazo no será inferior a un año.
 ARTICULO 20 actividades productivas y
 de infraestructura
 En el presente Plan Regulador se aplicará lo señalado en la Ordenanza General de Urbanismo y Construcciones y tendrá las siguientes limitaciones:
-1.- ALMACENAMIENTO O BODEGAS: Predios, recintos, construcciones y/o edificios en que se hace acopio, bodegaje o depósito de cualquier tipo de productos.
-Las actividades comerciales que tengan en sus locales un área mayor al 20 % de su superficie edificada o un 10 % del terreno destinada al bodegaje de productos, serán clasificados como uso de Almacenamiento. Exceptuándose los locales de venta y distribución de materiales de construcción en que el porcentaje máximo de bodegaje será de 50%. Se incluyen en esos porcentajes, los patios de acopio de materiales cubiertos o descubiertos.
+1.- ALMACENAMIENTO O BODEGAS: Predios, recintos, construcciones y/o edificios en que se hace acopio, bodegaje o depósito de cualquier tipo de productos. Las actividades comerciales que tengan en sus locales un área mayor al 20 % de su superficie edificada o un 10 % del terreno destinada al bodegaje de productos, serán clasificados como uso de Almacenamiento. Exceptuándose los locales de venta y distribución de materiales de construcción en que el porcentaje máximo de bodegaje será de 50%. Se incluyen en esos porcentajes, los patios de acopio de materiales cubiertos o descubiertos.
 2.- INDUSTRIAS: Predios, recintos, instalaciones, construcciones y/o edificios en que se realizan actividades de producción, extracción, procesamiento y/o transformación de productos finales, intermedios o insumos, para lo cual se emplean en el mismo lugar más de 10 personas.
-3.- ESTABLECIMIENTOS DE IMPACTO SIMILAR AL INDUSTRIAL:
-Predios, recintos, construcciones y/o edificios donde se realizan actividades de venta de maquinarias, de materiales de construcción con más de un 50% del predio o recinto destinado a bodegaje, de combustibles sólidos, depósitos de vehículos, terminales de distribución de todo tipo.
-4.- SERVICIOS ARTESANALES: estos servicios se permiten sólo donde esté claramente establecido, conforme al uso de suelo permitido. Establecimientos donde se desarrollan artesanías u oficios menores sin perjuicio del uso residencial, clasificadas como equipamiento de nivel o escala menor o básica . Estas actividades deberán realizarse mediante un proceso predominantemente manual, ya sea en forma individual o por un grupo no mayor a 6 personas. Su instalación puede ser complementaria con la vivienda, siempre que no supere un 30 % de la superficie edificada destinada a ese uso.
-Puede contemplar elaboración o procesamiento de productos y/o hacer prestación de servicios, como reparaciones.
+3.- ESTABLECIMIENTOS DE IMPACTO SIMILAR AL INDUSTRIAL: Predios, recintos, construcciones y/o edificios donde se realizan actividades de venta de maquinarias, de materiales de construcción con más de un 50% del predio o recinto destinado a bodegaje, de combustibles sólidos, depósitos de vehículos, terminales de distribución de todo tipo.
+4.- SERVICIOS ARTESANALES: estos servicios se permiten sólo donde esté claramente establecido, conforme al uso de suelo permitido. Establecimientos donde se desarrollan artesanías u oficios menores sin perjuicio del uso residencial, clasificadas como equipamiento de nivel o escala menor o básica . Estas actividades deberán realizarse mediante un proceso predominantemente manual, ya sea en forma individual o por un grupo no mayor a 6 personas. Su instalación puede ser complementaria con la vivienda, siempre que no supere un 30 % de la superficie edificada destinada a ese uso. Puede contemplar elaboración o procesamiento de productos y/o hacer prestación de servicios, como reparaciones.
 Dentro de estos servicios artesanales se consideran usos tales como, peluquería, gasfitería, lavandería, talleres de fotografía, imprentas, fotocopias, reparadora de calzado, ropa, sastrería, reparación de artículos electrónicos, electrodomésticos, bicicletas; joyería, grabados, relojerías, ópticas, costura y moda, talleres artesanales en general y pequeños jardines de plantas.
 5.- TALLERES ARTESANALES: Predios, recintos, instalaciones y/ó edificios en que se desarrollan las actividades antes señaladas para las industrias, o parte de ellas como montaje y/o reparaciones, etc. ocupando para ello no más de 6 personas, salvo panaderías y similares, las cuales en ningún caso podrán ocupar más de 12 personas para ser consideradas como talleres artesanales.
 En el caso que estas actividades incluyan proceso de elaboración, instalaciones o productos que puedan causar daños o molestias a personas o propiedades vecinas, serán clasificadas de igual forma que los usos industriales, talleres y/o almacenamiento a fin de someterlas a las mismas exigencias de emplazamiento y control de molestias o peligrosidad que se fijen para estos usos.
@@ -216,14 +211,18 @@ Los terrenos o edificación en que se desarrollen Actividades Complementarias a 
 ARTICULO 25 ZONAS DE RESTRICCION
 Conforman Áreas Especiales o de Restricción las Zonas que se grafican en el Plano como zonas E-7 y E-5, aquellas genéricas que se señalan en otros cuerpos legales aún cuando no se citen expresamente en este texto ni se grafiquen en el plano base y, las que se indican a continuación:
 a) Fajas no edificables bajo las líneas de Alta Tensión, así como terrenos donde se emplazan estaciones y subestaciones eléctricas, de acuerdo con: al Artículo 56º del D. F. L. Nº 1 de Minería, de 1982, los reglamentos sobre la materia aprobados por resoluciones de la Superintendencia de Electricidad y Combustibles, las normas contenidas en los manuales técnicos de ENDESA,la Ordenanza Generalde Urbanismo y Construcciones y otras normas legales sobre esta materia.
-b) Fajas o terrenos de protección de cursos naturales de agua, manantiales y quebradas naturales, de acuerdo a la Ley de Bosques, D. S. Nº 4.363 de 1931, de Ministerio de Tierras y Colonización (D. O. Del 21/7/31) y D. S. Nº 609, de 1978, del Ministerio de Tierras y Colonización (D. O. Del 24/1/79).
+b) Fajas o terrenos de protección de cursos naturales de agua, manantiales y quebradas naturales, de acuerdo a la Ley de Bosques, D.
+S. Nº 4.363 de 1931, de Ministerio de Tierras y Colonización (D. O. Del 21/7/31) y D. S. Nº 609, de 1978, del Ministerio de Tierras y Colonización (D. O. Del 24/1/79).
 c) Faja de 25 metros no edificable con viviendas, establecida por el Reglamento General de Cementerios, D. S. Nº 357 de 1970, del Ministerio de Salud (D. O. Del 18/06/70), y demás normas pertinentes.
 d) Los sitios de Disposición Final de Residuos Sólidos Urbanos (R.S.U) que puedan localizarse fuera del área urbana deberán situarse a más de 600 metros de distancia de toda población, grupos de viviendas, establecimientos de fabricación o comercio de alimentos y fuentes de suministro de aguas, según lo señala la Resolución Nº 02444, de 31/07/80, del Ministerio de Salud.
 e) Terrenos en los cuales se hayan localizado botaderos de basura, donde sólo se permitirán nuevas construcciones con una autorización extendida por el Servicio de Salud, que garantice que estos se encuentren en condiciones sanitarias óptimas para tal efecto.
-f) Terrenos en que se emplazan obras o instalaciones de infraestructura tales como husos de telecomunicaciones, ductos subterráneos, pozos de captación, plantas de filtros y estanques de agua potable, plantas de tratamiento de aguas servidas, plantas elevadoras de aguas servidas, etc. con el objeto de asegurar su buen funcionamiento y proteger la salud de los habitantes. Las normas aplicables a cada uno de estos serán las dictadas por los servicios competentes.
+f) Terrenos en que se emplazan obras o
+instalaciones de infraestructura tales como husos de telecomunicaciones, ductos subterráneos, pozos de captación, plantas de filtros y estanques de agua potable, plantas de tratamiento de aguas servidas, plantas elevadoras de aguas servidas, etc. con el objeto de asegurar su buen funcionamiento y proteger la salud de los habitantes. Las normas aplicables a cada uno de estos serán las dictadas por los servicios competentes.
 g) Territorios afectados por la proyección de las superficies limitadoras de obstáculos que determine en cada caso la Dirección General de Aeronáutica Civil en los terrenos aledaños a Aeropuertos, Aeródromos y helipuertos públicos, según lo previsto en la Ley Nº 18.916, del Ministerio de Justicia que aprueba el Código Aeronáutico.
-h) Fajas de terrenos adyacentes a trazados de ferrocarriles, según lo previsto en el Artículo 34 de la Ley General de Ferrocarriles, D. S. Nº 1.157, del Ministerio de Fomento, de 1931 (D. O. Del 16/9/31).
-i) Faja de resguardo de las vías Estructurantes,declaradas caminos públicos, libre de construcciones y edificaciones, de acuerdo a lo establecido en la Ley de Caminos y los decretos correspondientes.
+h) Fajas de terrenos adyacentes a trazados de ferrocarriles, según lo previsto en el Artículo 34 de la Ley General de Ferrocarriles, D. S. Nº 1.157, del Ministerio de Fomento, de 1931 (D.
+O. Del 16/9/31).
+i) Faja de resguardo de las vías
+Estructurantes,declaradas caminos públicos, libre de construcciones y edificaciones, de acuerdo a lo establecido en la Ley de Caminos y los decretos correspondientes.
 j) Faja de resguardo de los recursos hídricos tales como ríos y lagunas, de 10 metros mínimo desde el nivel máximo de las crecidas de las aguas.
 k) Terrenos en los cuales se han localizado canteras o similares que hayan significado la modificación de la topografía de terrenos, donde sólo se permitirán nuevas construcciones cuando se garantice que se han subsanado los Riesgos que estas zonas representan, demostrando que los terrenos han recuperado su calidad y estabilidad y que se encuentran en condiciones óptimas para tal efecto.
 l) Zona de Protección Costera : área de tierra firme de ancho variable, de una extensión mínima de 80 metros medidos desde la línea de la playa, en la que se establecen condiciones especiales para el uso del suelo, con el objeto de asegurar el ecosistema de la zona costera y de prevenir y controlar su deterioro.
@@ -243,36 +242,34 @@ e) En esta área no se permiten pasajes en fondo de saco que sean perpendiculare
 ARTICULO 27 DE LOS POTENCIALES SITIOS
 ARQUEOLOGICOS
 En las zonas detectadas en los estudios del Plan con potenciales presencias de sitios arqueológicos, los interesados deberán entregar a la D.O.M. previo al inicio de faenas de excavación o movimiento de tierra , un informe técnico confeccionado por un profesional competente y aprobado por Consejo Regional y/o Nacional de Monumentos Nacionales, que constate la presencia o ausencia de restos arqueológicos dentro del área a intervenir. De ser positivo el informe, el interesado deberá entregar los antecedentes al servicio con competencia en el tema y seguir el procedimiento que señala la Ley Nº 17.288 . Las áreas en que será obligatorio este informe son:
-Plan Regulador Comunal de La Serena - Ordenanza Local Además, se incorporan otros lugares (indicados por monumentos)
-Z E - 5 Punta de Teatinos,
-Zona Ex - 14 desde Avenida Campo de Golf al Norte,
-Zona EX 3-1 desde Av. Islón al Norte,
-Zona ZC 4-1 sector Av. Islón,
-Zona ZC-10 desde Calle Gabriela Mistral Al Sur,
-Zona ZC- 11 -1, desde Av. Estadio hacia el Poniente y
-desde Loteo Villa la Playa hacia el Sur,
-Zonas Z C- 11-1 y Z E-1, de las parcelas 19, 20, 21 22,
-23 y 24 Vegas Sur.
+Plan Regulador Comunal de La Serena - Ordenanza Local Además, se incorporan otros lugares (indicados por monumentos) Z E - 5 Punta de Teatinos, Zona Ex - 14 desde Avenida Campo de Golf al Norte, Zona EX 3-1 desde Av. Islón al Norte, Zona ZC 4-1 sector Av. Islón, Zona ZC-10 desde Calle Gabriela Mistral Al Sur, Zona ZC- 11 -1, desde Av. Estadio hacia el Poniente y desde Loteo Villa la Playa hacia el Sur, Zonas Z C- 11-1 y Z E-1, de las parcelas 19, 20, 21 22, 23 y 24 Vegas Sur.
 Para los proyectos ubicados en la Zona Típica, se entenderá que el informe técnico debe estar contenido en el Estudio o Declaración de Impacto Ambiental del proyecto específico.
 CAPITULO III NORMAS GENERALES SOBRE
 EQUIPAMIENTO
 ARTICULO 28 CLASIFICACION DEL
 EQUIPAMIENTO Y OTRAS
 ACTIVIDADES
-Para los efectos de ordenar el equipamiento en clases, escalas o niveles se estará a lo dispuesto en la Ordenanza General de Urbanismo y Construcciones.(Art. 2.1.32 al 2.1.34) Ante cualquier duda o discrepancia, resolverá la Secretaría Regional Ministerial de Vivienda y Urbanismo, en uso de la facultad establecida en el Art. 4º de la Ley General de Urbanismo y Construcciones.
+Para los efectos de ordenar el equipamiento en clases, escalas o niveles se estará a lo dispuesto en la Ordenanza General de Urbanismo y Construcciones.(Art.
+2.1.32 al 2.1.34) Ante cualquier duda o discrepancia, resolverá la Secretaría Regional Ministerial de Vivienda y Urbanismo, en uso de la facultad establecida en el Art. 4º de la Ley General de Urbanismo y Construcciones.
 Todo edificio destinado a equipamiento deberá emplazarse de acuerdo a las disposiciones sobre uso del suelo y las condiciones que establece la presente Ordenanza.
 ARTICULO 29 CLASES Y ESCALAS O
 NIVELES DEL EQUIPAMIENTO
 Las clases de equipamiento se refieren a los conjuntos de actividades que genéricamente se señalan en la Ordenanza General de Urbanismo y Construcciones y en este artículo, pudiendo una construcción tener aspectos de dos o más de ellas:
 a) Comercio, en establecimientos destinados principalmente a las actividades de compraventa de mercaderías diversas, tales como: centros y locales comerciales, grandes tiendas, supermercados, mercados, estaciones o centros de servicio automotor, restaurantes, fuentes de soda, bares, discotecas, y similares.
-b) Culto y Cultura, en establecimientos destinados principalmente a actividades de desarrollo espiritual, religioso o cultural, tales como: catedrales, templos, santuarios, sinagogas, mezquitas; centros culturales, museos, bibliotecas, salas de concierto o espectáculos, cines, teatros, galerías de arte, auditorios, centros de convenciones, exposiciones o difusión de toda especie; y medios de comunicación, entre otros, canales de televisión, radio y prensa escrita.
-c) Deporte, en establecimientos destinados principalmente a actividades de práctica o enseñanza de cultura física, tales como: estadios, centros y clubes deportivos, gimnasios, multicanchas; piscinas, saunas, baños turcos; recintos destinados al deporte o actividad física en general, cuente o no con áreas verdes.
+b) Culto y Cultura, en establecimientos destinados principalmente a actividades de desarrollo espiritual, religioso o cultural, tales como:
+catedrales, templos, santuarios, sinagogas, mezquitas; centros culturales, museos, bibliotecas, salas de concierto o espectáculos, cines, teatros, galerías de arte, auditorios, centros de convenciones, exposiciones o difusión de toda especie; y medios de comunicación, entre otros, canales de televisión, radio y prensa escrita.
+c) Deporte, en establecimientos destinados
+principalmente a actividades de práctica o enseñanza de cultura física, tales como:
+estadios, centros y clubes deportivos, gimnasios, multicanchas; piscinas, saunas, baños turcos; recintos destinados al deporte o actividad física en general, cuente o no con áreas verdes.
 d) Educación, en establecimientos destinados principalmente a la formación o capacitación en educación superior, técnica, media, básica, básica especial y prebásica, a centros de investigación científica o tecnológica, y a centros de capacitación, de orientación o de rehabilitación conductual.
 e) Esparcimiento, en establecimientos o recintos destinados principalmente a actividades recreativas, tales como: parques de entretenciones, parques zoológicos, casinos, juegos electrónicos o mecánicos, y similares.
-f) Salud, en establecimientos destinados principalmente a la prevención, tratamiento y recuperación de la salud, tales como: hospitales, clínicas, policlínicos, consultorios, postas, centros de rehabilitación, cementerios, y crematorios.
+f) Salud, en establecimientos destinados
+principalmente a la prevención, tratamiento y recuperación de la salud, tales como:
+hospitales, clínicas, policlínicos, consultorios, postas, centros de rehabilitación, cementerios, y crematorios.
 g) Seguridad, en establecimientos destinados principalmente a unidades o cuarteles de instituciones encargadas de la seguridad pública, tales como unidades policiales y cuarteles de bomberos, o destinados a cárceles y centros de detención, entre otros.
 h) Servicios, en establecimientos destinados principalmente a actividades que involucren la prestación de servicios profesionales, públicos o privados, tales como oficinas, centros médicos o dentales, notarías, instituciones de salud previsional, administradoras de fondos de pensiones, compañías de seguros, correos, telégrafos, centros de pago; y servicios artesanales, tales como reparación de objetos diversos.
-i) Social, en establecimientos destinados principalmente a actividades comunitarias, tales como: sedes de juntas de vecinos, centros de madres, clubes sociales y locales comunitarios.
+i) Social, en establecimientos destinados
+principalmente a actividades comunitarias, tales como: sedes de juntas de vecinos, centros de madres, clubes sociales y locales comunitarios.
 ESCALAS O NIVELES del EQUIPAMIENTO
 Las escalas o niveles de equipamiento se refieren a la magnitud o tamaño de las construcciones con tal destino, según la medida del efecto que produzcan en materia de ruidos, flujos vehiculares y eventualmente peatonales, de acuerdo al tipo de vía que enfrentan, sean éstas existentes, proyectadas o previstas en el plan Regulador, al número de personas contemplado según carga de ocupación, a los niveles de ruido, y a las condiciones sanitarias del proyecto.
 Para la clasificación de los equipamientos en escala o niveles, se aplicará lo señalado en la Ordenanza General de Urbanismo y Construcciones .( Art. 2.1.35 y 2.1.36) Este se clasifica en:
@@ -280,164 +277,57 @@ Equipamiento Mayor, Equipamiento Mediano, Equipamiento Menor y Básico.
 Se deja expresamente establecido que en aquellas zonas que permita la existencia de equipamiento de nivel menor, igualmente se permite la existencia de equipamiento de nivel básico.-
 ARTICULO 30 CONDICIONES PARA EL USO DEL SUELO
 Los requisitos que se indican a continuación corresponden a las condiciones que debe cumplir todo uso indicado como Condicionado (C), en las tablas de zonificación del Título V Capítulo I, de esta Ordenanza, para poder localizarse en determinados sectores de la ciudad. Las condiciones y sus respectivos códigos son los siguientes:
-C1 Sólo localizados en terrenos que enfrenten Vías
-Estructurantes (Art.78 de la presente Ordenanza),
-Policentros, o vías con un ancho al menos de 20 m.
-entre líneas oficiales, teniendo su(s) acceso(s)
-hacia ellos.
-C2 Sólo localizado - dentro de la zona respectiva - en
-los siguientes terrenos:
-1. Con frente y acceso sólo a Avenida Balmaceda,
-desde Amunátegui al sur.
-2. Con frente a Vía Estructurante, a Áreas Verdes
-de nivel Mediano y Mayor.
-2.1 Sólo se aplicará en terrenos de hasta 100m. de
-fondo que enfrenten y tengan su acceso por
-calle Cisternas.
-3. Sólo con frente y acceso por la Avenida
-Pacífico.
+C1 Sólo localizados en terrenos que enfrenten Vías Estructurantes (Art.78 de la presente Ordenanza), Policentros, o vías con un ancho al menos de 20 m.
+entre líneas oficiales, teniendo su(s) acceso(s) hacia ellos.
+C2 Sólo localizado - dentro de la zona respectiva - en los siguientes terrenos:
+1. Con frente y acceso sólo a Avenida Balmaceda, desde Amunátegui al sur.
+2. Con frente a Vía Estructurante, a Áreas Verdes de nivel Mediano y Mayor.
+2.1 Sólo se aplicará en terrenos de hasta 100m. de fondo que enfrenten y tengan su acceso por calle Cisternas.
+3. Sólo con frente y acceso por la Avenida Pacífico.
 4. Sólo con frente a Av. 4 Esquinas.
-5. Sólo con frente a Av. Amunátegui, Nicaragua ó
-Colo -Colo.
+5. Sólo con frente a Av. Amunátegui, Nicaragua ó Colo -Colo.
 C3 Sólo cumpliendo todas las siguientes condiciones :
-* Superficie predial igual 2.500 m².
-* Frente mínimo 50 m.
-* Enfrentando una vía de ancho igual o superior a
-20 m.,salvo los proyectos ubicados en la Zona
-Típica.
-* Con estudio de impacto vial, que, además de las
-medidas de mitigación, entregue una solución a
-los accesos y detención vehicular momentánea, si
-se cumple lo señalado en el Artículo 2.4.3 y
-4.5.4 de la O.G de U. Y C..
-C4 Sólo asociando su uso de suelo a una actividad
-compatible con el sector :
+. Superficie predial igual 2.500 m².
+. Frente mínimo 50 m.
+. Enfrentando una vía de ancho igual o superior a
+20 m.,salvo los proyectos ubicados en la Zona Típica.
+. Con estudio de impacto vial, que, además de las medidas de mitigación, entregue una solución a los accesos y detención vehicular momentánea, si se cumple lo señalado en el Artículo 2.4.3 y 4.5.4 de la O.G de U. Y C..
+C4 Sólo asociando su uso de suelo a una actividad compatible con el sector :
 C4.1 asociados a comercio.
-C4.2 asociados a vivienda
-C5 Sólo se permiten las edificaciones y usos
-existentes, a los cuales se les permite ampliación
-dentro del predio en los términos del actual
-articulo 62 de la Ley general debiendo además
-cumplir con las normas de edificación de esta
-Ordenanza.
-C6 Sólo ligados estrechamente al rol principal
-otorgado al sector, como uso complementario de este
-último, pudiendo estar al interior o formando parte
-de un edificio mayor.
-C7 Sólo presentando si corresponde,según lo señalado
-en los Artículos 2.4.3 y 4.5.4 de la O.G. de U. Y
-C., un estudio de impacto vial con un proyecto que
-resuelva la detención vehicular dentro del predio
-particular o bien, una solución que no afecte la
-fluidez del tráfico vehicular de la vía que se
-enfrenta, pudiendo ser también un estacionamiento
-que se ubique en un terreno distinto, pero a la
-distancia máxima que señala la Ordenanza General
-de U. y Construcciones.
-C8 Sólo localizado enfrentando Policentros.
-C9 Sólo distanciado de los deslindes,salvo el frente
-predial, mediante Amortiguadores o Pantallas
-Visuales, en base a árboles, arbustos y/o setos
-vivos de hoja perenne, de una altura mínima de 2.0
-m y con un ancho mínimo de 5m.. En caso que el
-distanciamiento exigido en la zona, sea menor a 5m.
+C4.2 asociados a vivienda C5 Sólo se permiten las edificaciones y usos existentes, a los cuales se les permite ampliación dentro del predio en los términos del actual articulo 62 de la Ley general debiendo además cumplir con las normas de edificación de esta Ordenanza.
+C6 Sólo ligados estrechamente al rol principal otorgado al sector, como uso complementario de este último, pudiendo estar al interior o formando parte de un edificio mayor.
+C7 Sólo presentando si corresponde,según lo señalado en los Artículos 2.4.3 y 4.5.4 de la O.G. de U. Y C., un estudio de impacto vial con un proyecto que resuelva la detención vehicular dentro del predio particular o bien, una solución que no afecte la fluidez del tráfico vehicular de la vía que se enfrenta, pudiendo ser también un estacionamiento que se ubique en un terreno distinto, pero a la distancia máxima que señala la Ordenanza General de U. y Construcciones.
+C8 Sólo localizado enfrentando Policentros. C9 Sólo distanciado de los deslindes,salvo el frente predial, mediante Amortiguadores o Pantallas Visuales, en base a árboles, arbustos y/o setos vivos de hoja perenne, de una altura mínima de 2.0 m y con un ancho mínimo de 5m.. En caso que el distanciamiento exigido en la zona, sea menor a 5m.
 primará la distancia que exige la pantalla visual.
-Estos elementos deberán ubicarse completamente al
-interior del predio que desarrolla el proyecto.
-C 9-A En proyectos de Infraestructura Sanitaria, se
-deberá adoptar un amortiguador ambiental de 20 m.
-de ancho, en todos los deslindes,con una altura
-mínima de 5m., en base a los mismos elementos
-señalados en la condición C9.
-C10 Sólo contando con certificación, previa a su
-entrada en funcionamiento, del nivel de ruido que
-genera la actividad según Normas correspondientes,
-el que deberá cumplir con los niveles admisibles
-para el sector determinado.
-C 11 En caso de no existir factibilidad técnica de
-alcantarillado o estar fuera del territorio
-operacional de la empresa que presta este servicio,
-la solución sanitaria deberá contar, previo al
-permiso de urbanización y/o edificación, con
-informe de riesgos de escurrimiento de aguas
-servidas a las napas subterráneas. Se deberán
-incluir las medidas de prevención o mitigación
-que sean necesarias, y será realizado por un
-profesional competente y aprobado por el Servicio
-competente.
-C12 Debe contar con Estudio de Riesgos de anegamiento
-y sus respectivas medidas de prevención y
-mitigación.
+Estos elementos deberán ubicarse completamente al interior del predio que desarrolla el proyecto.
+C 9-A En proyectos de Infraestructura Sanitaria, se deberá adoptar un amortiguador ambiental de 20 m.
+de ancho, en todos los deslindes,con una altura mínima de 5m., en base a los mismos elementos señalados en la condición C9.
+C10 Sólo contando con certificación, previa a su entrada en funcionamiento, del nivel de ruido que genera la actividad según Normas correspondientes, el que deberá cumplir con los niveles admisibles para el sector determinado.
+C 11 En caso de no existir factibilidad técnica de alcantarillado o estar fuera del territorio operacional de la empresa que presta este servicio, la solución sanitaria deberá contar, previo al permiso de urbanización y/o edificación, con informe de riesgos de escurrimiento de aguas servidas a las napas subterráneas. Se deberán incluir las medidas de prevención o mitigación que sean necesarias, y será realizado por un profesional competente y aprobado por el Servicio competente.
+C12 Debe contar con Estudio de Riesgos de anegamiento y sus respectivas medidas de prevención y mitigación.
 C13 Excepto con frente a Av. Del Mar.
-C14 Sólo con frente a Av. 4 Esquinas y/o Av. Pacífico,
-según corresponda.
-C15 Los edificios de estacionamiento en esta zona,
-deberán tener acceso(s) de vehículos a través de
-un Zaguán que forme parte de una edificación
-continua, con un una altura mínima de 5,45 m. y
-cada acceso deberá tener como mínimo una ancho de
-3,00 m..
-C16 Los accesos a los edificios de estacionamiento no
-se podrán disponer hacia las calles Prat y
-Cordovez,entre calles Cienfuegos y P.P. Muñoz .
-C17 Sólo con frente a calles P.P. Muñoz y F. de
-Aguirre.
-C18 Sólo cuando sean calificados por el Servicio de
-Salud como INOFENSIVOS, cuenten con informe
-sanitario favorable de la Autoridad Competente y/o
-que sean locales que no causen molestias en el
-sector,en especial en los barrios habitacionales.
-C19 Pueden acogerse proyectos de Loteo D.F.L. Nº 2 en
-una superficie predial inferior a 10.000 metros
-cuadrados, sólo si la Ordenanza General de
-Urbanismo y Construcciones admite rebajar la
-exigencia a esa superficie.
-C 20 Sólo en terrenos que enfrenten al menos 2 calles
-de 20 m. de ancho.
-C 21 Comercio Minorista de nivel mediano,sólo en
-terrenos con frente a avenida 4 Esquinas, hacia
-donde deberá tener su(s) acceso(s).
-C22 Debe contar con un coeficiente de Área libre de un
-0.8, al menos.
-C 23 Debe contar con un coeficiente de Área libre de un
-0.3, al menos.
-C 24 Sólo con frente a Avenida Costanera del Río.
-C 25 Sólo entre avenidas 4 Esquinas, Gabriela Mistral,
-Bartolomé Blanche y a 220 m. al norte de avenida 4
-Esquinas.
-C 26 Condicionado a la ejecución, por profesionales
-especialistas, de estudios de riesgo que evalúen
-posibles salidas de Mar, Inundación y Tsunami y la
-proposición de medidas de mitigación que de ellos
-se desprenda. Estas medidas y su diseño pasarán a
-ser parte del proyecto a ejecutar, por lo que
-deberán incluirse en el legajo de antecedentes para
-su aprobación.
-C 27 Sólo distanciado al menos 100 m. de locales
-generadores de ruidos molestos, medidos en línea
-recta entre los deslindes más cercanos . Para la
-definición de esos locales se estará a lo dispuesto
-en el Código Sanitario y al D.F.L. N°1, del
-Ministerio de Salud, de 1989.
-C 28 De existir factibilidad, debe conectarse a red
-pública de alcantarillado; en caso contrario, se
-sugiere que se utilice un sistema con planta de
-tratamiento secundario de aguas servidas, las que
-podrán ser recirculadas y/o utilizadas en regadío.
-C 29 No se permite vivienda en los Policentros de Ruta
-5.
+C14 Sólo con frente a Av. 4 Esquinas y/o Av. Pacífico, según corresponda.
+C15 Los edificios de estacionamiento en esta zona, deberán tener acceso(s) de vehículos a través de un Zaguán que forme parte de una edificación continua, con un una altura mínima de 5,45 m. y cada acceso deberá tener como mínimo una ancho de 3,00 m..
+C16 Los accesos a los edificios de estacionamiento no se podrán disponer hacia las calles Prat y Cordovez , entre calles Cienfuegos y Matta C17 Sólo con frente a calles P.P. Muñoz y F. de Aguirre.
+C18 Sólo cuando sean calificados por el Servicio de Salud como INOFENSIVOS, cuenten con informe sanitario favorable de la Autoridad Competente y/o que sean locales que no causen molestias en el sector,en especial en los barrios habitacionales.
+C19 Pueden acogerse proyectos de Loteo D.F.L. Nº 2 en una superficie predial inferior a 10.000 metros cuadrados, sólo si la Ordenanza General de Urbanismo y Construcciones admite rebajar la exigencia a esa superficie.
+C 20 Sólo en terrenos que enfrenten al menos 2 calles de 20 m. de ancho.
+C 21 Comercio Minorista de nivel mediano,sólo en terrenos con frente a avenida 4 Esquinas, hacia donde deberá tener su(s) acceso(s).
+C22 Debe contar con un coeficiente de Área libre de un 0.8, al menos.
+C 23 Debe contar con un coeficiente de Área libre de un 0.3, al menos.
+C 24 Sólo con frente a Avenida Costanera del Río. C 25 Sólo entre avenidas 4 Esquinas, Gabriela Mistral, Bartolomé Blanche y a 220 m. al norte de avenida 4 Esquinas.
+C 26 Condicionado a la ejecución, por profesionales especialistas, de estudios de riesgo que evalúen posibles salidas de Mar, Inundación y Tsunami y la proposición de medidas de mitigación que de ellos se desprenda. Estas medidas y su diseño pasarán a ser parte del proyecto a ejecutar, por lo que deberán incluirse en el legajo de antecedentes para su aprobación.
+C 27 Sólo distanciado al menos 100 m. de locales generadores de ruidos molestos, medidos en línea recta entre los deslindes más cercanos . Para la definición de esos locales se estará a lo dispuesto en el Código Sanitario y al D.F.L. N°1, del Ministerio de Salud, de 1989.
+C 28 De existir factibilidad, debe conectarse a red pública de alcantarillado; en caso contrario, se sugiere que se utilice un sistema con planta de tratamiento secundario de aguas servidas, las que podrán ser recirculadas y/o utilizadas en regadío. C 29 No se permite vivienda en los Policentros de Ruta 5.
 C 30 En predios que enfrenten la Av. Costanera del Río,
-se aplicará las condiciones urbanísticas
-establecidas para esta Zona .
+se aplicará las condiciones urbanísticas establecidas para esta Zona .
 C 31 Sólo en zona de Ruta 5 sector Peñuelas.
 CAPITULO IV NORMAS ESPECIFICAS PARA EQUIPAMIENTO
 ARTICULO 31 EDIFICIOS DE ESTACIONAMIENTO
 Los edificios de estacionamiento de nivel básico y menor podrán emplazarse en conformidad al uso del suelo permitido para cada zona en el Título V, Capítulo I, de la presente Ordenanza y deberán tener su acceso con frente a una vía de por lo menos 15 m. de ancho entre líneas oficiales, salvo en la Zona Típica en donde podrán enfrentar vías de un mínimo de 10 m de ancho entre líneas oficiales. El Director de Obras deberá requerir, si correspondiera según lo exige la Ordenanza General de Urbanismo y Construcción en su Art. 2.4.3, al momento de entregar las Informaciones Previas, un estudio de impacto al sistema urbano de tránsito, si corresponde, sobre el impacto que éste equipamiento provocará en la vialidad, con las mismas exigencias señaladas en el Artículo 65 de esta Ordenanza.
 ARTICULO 32 EDIFICIOS DE EDUCACION Y OTROS
-El Director de Obras Municipales deberá requerir, al momento de entregar las Informaciones Previas, de los equipamientos destinados a Educación, Culto, Servicios, Comercio, Esparcimiento y Deportes, de nivel Mediano y Mayor, si correpondiera, un estudio al sistema urbano de tránsito, del impacto que éste equipamiento provocará a la vialidad, incluyendo las correspondientes medidas de mitigación que serán ejecutadas por el interesado.
-Los establecimientos educacionales deberán considerar y resolver en el proyecto y dentro del predio, los espacios necesarios para la detención momentánea de vehículos para dejar ó tomar pasajeros en forma segura, sin obstaculizar los flujos de la(s) vía(s) que enfrentan. Se exigirán a lo menos 5 estacionamientos de detención momentánea dentro del predio en locales escolares de hasta 500 alumnos, aumentando proporcionalmente el número de ellos según aumente el alumnado.( 1 cada 100 alumnos).
-Los edificios de equipamiento destinados a la educación de Nivel o Escala Básica,salvo la prebásica, deberán distanciarse como mínimo 7 m de los deslindes del predio en todos los pisos, y 10 m. los de niveles o Escalas Menor, Mediano o Mayor. En las zonas que tienen agrupamiento continuo no se exigirá distanciamiento.
-Todos los equipamientos indicados en este artículo deberán tener amortiguador ambiental en todo el contorno de su terreno.
+El Director de Obras Municipales deberá requerir, al momento de entregar las Informaciones Previas, de los equipamientos destinados a Educación, Culto, Servicios, Comercio, Esparcimiento y Deportes, de nivel Mediano y Mayor, si correpondiera, un estudio al sistema urbano de tránsito, del impacto que éste equipamiento provocará a la vialidad, incluyendo las correspondientes medidas de mitigación que serán ejecutadas por el interesado. Los establecimientos educacionales deberán considerar y resolver en el proyecto y dentro del predio, los espacios necesarios para la detención momentánea de vehículos para dejar ó tomar pasajeros en forma segura, sin obstaculizar los flujos de la(s) vía(s) que enfrentan. Se exigirán a lo menos 5 estacionamientos de detención momentánea dentro del predio en locales escolares de hasta 500 alumnos, aumentando proporcionalmente el número de ellos según aumente el alumnado.( 1 cada 100 alumnos).
+Los edificios de equipamiento destinados a la educación de Nivel o Escala Básica,salvo la prebásica, deberán distanciarse como mínimo 7 m de los deslindes del predio en todos los pisos, y 10 m. los de niveles o Escalas Menor, Mediano o Mayor. En las zonas que tienen agrupamiento continuo no se exigirá distanciamiento. Todos los equipamientos indicados en este artículo deberán tener amortiguador ambiental en todo el contorno de su terreno.
 ARTICULO 33 EQUIPAMIENTO CON ALMACENAJE
 Los equipamientos que incluyan almacenaje inofensivo que complemente la actividad inicial, sólo podrán destinar a dicho uso hasta un 10% de la superficie total del predio ó hasta un 20% de la superficie total construida, debiendo la Dirección de Obras aplicar el estándar que arroje la menor superficie dedicada a bodegaje complementario.
 En caso de superar éstos estándares, la actividad deberá clasificarse además como almacenamiento y cumplir con los usos de suelo y normativa que se establecen en el Título V, Capítulo I, de la presente Ordenanza.
@@ -466,62 +356,42 @@ Para los cementerios existentes se aplicará la condición C-5 del Artículo 30,
 ARTICULO 41 ZONAS DE CAMPING, PICNIC, CIRCOS Y OTROS
 Las zonas de Camping o Picnic deberán cumplir con lo establecido en el Reglamento sobre condiciones sanitarias mínimas de los camping o campamentos de turismo, D. S. Nº 301, del Ministerio de Salud, de fecha 24/09/84 (D. O. del 14/12/84), sin perjuicio del cumplimiento de las normas de esta Ordenanza para la zona en que se emplacen.
 Se permitirá la instalación de carpas,casas rodantes o similares sólo en los lugares en que el Plan Regulador Comunal lo permita expresamente, a través de su zonificación .
-Los circos deberán cumplir con la normativa ambiental aplicable, indicada en la presente Ordenanza y lo establecido en la Ley Nº 18.755 de Pesca y Caza.
-Los circos de permanencia temporal, solo podrán instalarse previa autorización de la Dirección de Obras Municipales y el Servicio de Salud, en aquellos sectores que no generen molestias al vecindario (ruidos, malos olores, polvo, humo y otros) o interfieran con el normal flujo vehicular de las calles colindantes; debiendo además contar con 1 solución sanitaria ( WC + Lavamanos) aprobada por el Servicio de Salud, cada 100 espectadores.
+Los circos deberán cumplir con la normativa ambiental aplicable, indicada en la presente Ordenanza y lo establecido en la Ley Nº 18.755 de Pesca y Caza. Los circos de permanencia temporal, solo podrán instalarse previa autorización de la Dirección de Obras Municipales y el Servicio de Salud, en aquellos sectores que no generen molestias al vecindario (ruidos, malos olores, polvo, humo y otros) o interfieran con el normal flujo vehicular de las calles colindantes; debiendo además contar con 1 solución sanitaria ( WC + Lavamanos) aprobada por el Servicio de Salud, cada 100 espectadores.
 ARTICULO 42 LOCALIZACION DE EQUIPAMIENTO GENERADOR DE
 RUIDOS MOLESTOS
 Los proyectos referidos a edificaciones que para su funcionamiento requieran autorización sanitaria, conforme al Código Sanitario y al D.F.L. N°1, del Ministerio de Salud, de 1989, deberán contemplar los requisitos de diseño allí establecidos, además de estar localizados en zonas donde expresamente se permita su uso de suelo.
 ARTICULO 43 CONDICIONES ESPECIALES PARA EQUIPAMIENTO
 NIVEL O ESCALA MAYOR
 La localización de Equipamiento de nivel Mayor, salvo los indicados en el artículo 20 de esta Ordenanza, no obstante se encuentren permitidos en una determinada zona, deberán cumplir además con las siguientes condiciones, para ser autorizados:
-* Siempre y cuando se localice en un predio superior a 3.000 metros cuadrados.
-* Frente predial mínimo de 50 metros.
-* Presentando un Estudio de Impacto al Sistema de Transportes Urbano, conforme a lo establecido en la Ordenanza General de Urbanismo y Construcción, que permita resolver los accesos, detención vehicular y los impactos que se generan a la vialidad en su área de influencia.
-* Enfrentando una vía de ancho igual o superior a 24 m entre líneas oficiales.
-* Esta norma es válida para los usos de salud, culto y cultura,deportes, comercio, servicios, seguridad, educación, esparcimiento, proyectos ligados a la vialidad y transporte.
+. Siempre y cuando se localice en un predio superior a 3.000 metros cuadrados.
+. Frente predial mínimo de 50 metros.
+. Presentando un Estudio de Impacto al Sistema de Transportes Urbano, conforme a lo establecido en la Ordenanza General de Urbanismo y Construcción, que permita resolver los accesos, detención vehicular y los impactos que se generan a la vialidad en su área de influencia.
+. Enfrentando una vía de ancho igual o superior a 24 m entre líneas oficiales.
+. Esta norma es válida para los usos de salud, culto y cultura,deportes, comercio, servicios, seguridad, educación, esparcimiento, proyectos ligados a la vialidad y transporte.
 ARTICULO 44 VIVIENDA DEL CUIDADOR
 En las zonas de esta Ordenanza, en las cuales se prohíbe el uso habitacional, siempre se permitirá la vivienda del cuidador como uso complementario ó de apoyo a los destinos establecidos como permitidos. Ella tendrá las siguientes condiciones:
 1. Una vivienda máximo por lote .
 2. Altura máxima de dos pisos o 7 m.
-3 Coeficiente Ocupación máxima de suelo : 0.07 .
-4 Coeficiente máximo de constructibilidad : 0.1.
-5 En zonas donde se permite el uso del suelo vivienda del cuidador, se contabilizará para todos los efectos de cálculo de ocupación del suelo, constructibilidad, etc.
+3 Coeficiente Ocupación máxima de suelo : 0.07 . 4 Coeficiente máximo de constructibilidad : 0.1. 5 En zonas donde se permite el uso del suelo vivienda del cuidador, se contabilizará para todos los efectos de cálculo de ocupación del suelo, constructibilidad, etc.
 ARTICULO 45 POLICENTROS
 Ellos corresponden a zonas que albergan una mayor cantidad de usos de suelo permitidos, incluyendo los equipamientos de nivel o escalas Mayores, talleres etc., y se clasifican en PC 1 (reservas para el desarrollo de áreas verdes, deportes y usos complementarios), PC 2 (reservas para localización de equipamiento múltiple ), PC 3 (reservas para localización de equipamiento comercial,servicios, entre otros) y PC 4 (reserva para equipamiento de comercio, esparcimiento y actividades complementarias a la residencia).
 Los Policentros contemplados en cada categoría son los que se señalan a continuación :
-PC1 : ZC-12-2, Parque el Milagro, CENDYR , ZC 12-1,
-Parque Pedro de Valdivia; Parque Lambert.
-PC2 : ZEX-4-3, ZEX-4-4 El Milagro, ZEX-4 Las
-Compañías,
-PC3 : ZEX-4 Las Compañías, San Joaquín, Huanhualí,
-Av. Regimiento Arica, ZEX-22 (Puerta del Mar),
-ZEX -18 y ZEX-12 ( Serena Norte), ZC-4-1 Av.
-Cuatro Esquinas - Balmaceda, Las Compañías,
-Ruta 5- Amunátegui.
+PC1 : ZC-12-2, Parque el Milagro, CENDYR , ZC 12-1, Parque Pedro de Valdivia; Parque Lambert. PC2 : ZEX-4-3, ZEX-4-4 El Milagro, ZEX-4 Las Compañías, PC3 : ZEX-4 Las Compañías, San Joaquín, Huanhualí, Av. Regimiento Arica, ZEX-22 (Puerta del Mar), ZEX -18 y ZEX-12 ( Serena Norte), ZC-4-1 Av.
+Cuatro Esquinas - Balmaceda, Las Compañías, Ruta 5- Amunátegui.
 PC4 : ZC-4-2 Avenida Pacífico - Av. Cuatro Esquinas.
 ARTICULO 46 TIPO DE USO ESPACIO PUBLICO
-El tipo de uso Espacio Público se refiere al sistema vial, a las plazas y áreas verdes públicas, en su calidad de bienes nacionales de uso público.
-La Municipalidad, de acuerdo a lo señalado en el Artículo 2.1.30 de la Ordenanza General de Urbanismo y Construcciones, podrá autorizar determinadas construcciones en las áreas verdes de uso público señaladas en el plano base del presente Plan y en los planos de los loteos recepcionados, que pudieran no estar actualizados en dicho plano del Plan Regulador.
-Las zonas AV graficadas en el Plano Base, corresponden a Areas Verdes públicas existentes o proyectadas, las cuales se clasificarán en las siguientes categorías y cumplirán características de acuerdo a la Ordenanza Local de Construcción y Mantención de Areas Verdes de la Comuna:
+El tipo de uso Espacio Público se refiere al sistema vial, a las plazas y áreas verdes públicas, en su calidad de bienes nacionales de uso público. La Municipalidad, de acuerdo a lo señalado en el Artículo 2.1.30 de la Ordenanza General de Urbanismo y Construcciones, podrá autorizar determinadas construcciones en las áreas verdes de uso público señaladas en el plano base del presente Plan y en los planos de los loteos recepcionados, que pudieran no estar actualizados en dicho plano del Plan Regulador. Las zonas AV graficadas en el Plano Base, corresponden a Areas Verdes públicas existentes o proyectadas, las cuales se clasificarán en las siguientes categorías y cumplirán características de acuerdo a la Ordenanza Local de Construcción y Mantención de Areas Verdes de la Comuna:
 Zonas AV1: Areas Verdes de Apoyo a la Vialidad.
 a) Plazoletas, Bandejones y Jardines.
 b) Veredas Peatonales Estructurantes (categorías arborización, mobiliario urbano, jardines, pavimentos, ciclovías, etc.)
-Zonas AV2 : Areas Verdes de Recreación, con Uso
-Exclusivo de Areas Verdes (plazas y plazoletas).
-Zonas AV3 : Areas Verdes de Recreación, con Usos
-Complementarios (parques, paseos, deportes y otras
-actividades afines ).
-En caso de no estar señaladas en ninguna categoría,se
-entenderá que pertenecen a alguna de ellas, según sus
-características especiales,lo que definirá el Asesor
-Urbanista .
+Zonas AV2 : Areas Verdes de Recreación, con Uso Exclusivo de Areas Verdes (plazas y plazoletas). Zonas AV3 : Areas Verdes de Recreación, con Usos Complementarios (parques, paseos, deportes y otras actividades afines ).
+En caso de no estar señaladas en ninguna categoría,se entenderá que pertenecen a alguna de ellas, según sus características especiales,lo que definirá el Asesor Urbanista .
 ARTICULO 47 PROTECCION DE INFRAESTRUCTURA
 En las zonas ZE- 9 (Protección de la Infraestructura) se prohíbe todo tipo de edificación, permitiéndose sólo el desarrollo de áreas verdes y de las instalaciones propias de las obras de infraestructura. En el caso de infraestructura sanitaria, los proyectos de ampliación o de modificación, deberán contar al momento de la recepción de sus obras con los elementos constituyentes del amortiguador ambiental, de al menos 20 m. de espesor, que la aíslen de las propiedades vecinas y de la vía pública, sin perjuicio de las exigencias que se deduzcan del sometimiento obligatorio al Sistema de Evaluación de Impacto Ambiental de la Ley 19. 300 de Bases del Medio Ambiente y demás legislación atingente.
 TITULO III DE LA ARQUITECTURA
 CAPITULO I
 ARTICULO 48 EDIFICACION DE PREDIOS EXISTENTES
-Los proyectos de : Reconstrucción total o parcial, renovación, remodelación, ampliación de edificios que se emplacen en predios existentes que no cumplan con las superficies y/o frentes prediales mínimos establecidos en esta Ordenanza, se aprobarán dándose cumplimiento, en todo caso, a las demás normas que se establecen en ella.
-La regularización de edificios ejecutados sin permiso deberá atenerse a la normativa vigente.
+Los proyectos de : Reconstrucción total o parcial, renovación, remodelación, ampliación de edificios que se emplacen en predios existentes que no cumplan con las superficies y/o frentes prediales mínimos establecidos en esta Ordenanza, se aprobarán dándose cumplimiento, en todo caso, a las demás normas que se establecen en ella. La regularización de edificios ejecutados sin permiso deberá atenerse a la normativa vigente.
 ARTICULO 49 RASANTES Y DISTANCIAMIENTOS
 En materia de rasantes y distanciamientos, salvo los indicados mas adelante, se estará a lo dispuesto en el Artículo 2.6.3 la Ordenanza General de Urbanismo y Construcciones.
 En las zonas en que se permiten cuerpos continuos de edificación, una vez cumplida la profundidad mínima,las edificaciones podrán separarse de los deslindes, pero en este caso deberán cumplir con los distanciamientos y rasantes que se señalan en la Ordenanza General de Urbanismo y Construcciones.
@@ -545,7 +415,11 @@ F) En las zonas ZE - 1, ZE - 1-1, ZEX- 1, ZEX-5, ZC 11-8, ZEX- 23, ZC12- 2 y ZE-
 G) Los cierros divisorios que se construyan en el eje medianero, salvo en las áreas de antejardín, podrán tener una altura máxima de 2,50 m., excepto en las zonas industriales exclusivas en que éstos podrán tener hasta 4 m. de altura; según los requerimientos de cada proyecto; situación que calificará el Director de Obras.
 ARTICULO 53 ANTEJARDINES
 En materia de la dimensión de los antejardines se estará a lo dispuesto en el Título V, Capítulo I de la presente Ordenanza para cada zona. En los casos en que se establezca antejardín, será obligatorio mantener la profundidad mínima establecida, pudiéndolo ampliar el propietario, a su voluntad.
-Estas fajas de antejardines no son edificables con casetas de portería,pérgola u otros de similar naturaleza, salvo en las zonas industriales.
+Los sitios esquinas existentes, provenientes de loteos DFL2, con construcción simultánea, podrán no consultar antejardín hacia la vía de menor perfil oficial o hacia el frente secundario de la construcción, con máximo de adosamiento en la línea de cierro de un 60%.
+Excepcionalmente, para casos especiales, el Director de Obras podrá determinar la aplicación del párrafo anterior, a sitios no clasificados como DFL2 y que enfrenten más de dos vías públicas.
+Se permite en los sitios existentes provenientes de loteos DFL2 con construcción simultánea, que el antejardín predominante a aplicar para las ampliaciones, sea el que se consideró en la aprobación del loteo.
+Para aquellas zonas en que se exige antejardines de 10 o más metros, se excluirán de aplicar esta medida, los sitios con fondo menor o igual a 30 mts. Edificables y que enfrenten vías de menor o igual perfil oficial de 12mts., los que deberán contemplar antejardines de 3 y 5mts para uso residencial y equipamiento respectivamente.
+Estas fajas de antejardines no son edificables con casetas de portería, pérgola u otros de similar naturaleza, salvo en las zonas industriales.
 ARTICULO 54 CUERPOS SALIENTES Y MARQUESINAS
 Los cuerpos salientes deberán respetar las normas contenidas en el Capítulo 7 del Título 2, de la Ordenanza General de Urbanismo y Construcciones. La saliente no podrá ser superior a 1,00 metro desde el plano de fachada, salvo en la Zona Típica en que no podrá superar los 0,60 m. Su longitud no podrá ser superior a 1/3 del largo total de la fachada. Se desarrollarán a partir de 3,00 metros de altura, medidos desde el nivel de acera. Los cuerpos salientes deberán mantener un distanciamiento mínimo de 2,00 metros respecto al medianero.
 Cuando los cuerpos salientes se emplacen sobre un antejardín superior a 3,00 metros, estos deberán regirse por las condiciones antes señaladas, pudiendo superar su saliente en hasta 1/3 del antejardín.
@@ -575,10 +449,9 @@ Deberán cumplir, además, con las siguientes condiciones:
 2. En el caso de estacionamientos subterráneos, las rampas de acceso deberán tener una pendiente máxima de un 18 %, salvo en el caso de contener diez o menos estacionamientos, en que podrán tener hasta un 20 %.
 3. En los edificios y recintos al aire libre o construidos, que consulten dos o más destinos de uso de suelo, se sumarán las exigencias mínimas de estacionamientos para cada uno de los usos.
 4. Tratándose de construcciones destinadas a uso industrial, bodegas, usos de impacto similar al industrial y/o equipamiento deberán consultarse, dentro de los predios, los espacios necesarios para efectuar las labores propias de los usos antes mencionados, como asimismo los estacionamientos que deban ocupar los usuarios, prohibiéndose, expresamente, el uso del espacio público para la carga y descarga de mercaderías
-5. Los estándares serán determinados, conforme a disposiciones del Art. 67 de esta Ordenanza Local
-6. Cuando en un predio se contemple el emplazamiento de un número de estacionamientos superior a 150 unidades en uso no residencial y 250 en uso residencial, según se señala en el Artículo 2.4.3 de la O. G.de U.y Construcciones, requerirán de un Estudio de Impacto sobre el Sistema de Transporte Urbano, conforme a la metodología del Ministerio de Vivienda y Urbanismo .
+5. Los estándares serán determinados, conforme a disposiciones del Art. 67 de esta Ordenanza Local 6. Cuando en un predio se contemple el emplazamiento de un número de estacionamientos superior a 150 unidades en uso no residencial y 250 en uso residencial, según se señala en el Artículo 2.4.3 de la O. G.de U.y Construcciones, requerirán de un Estudio de Impacto sobre el Sistema de Transporte Urbano, conforme a la metodología del Ministerio de Vivienda y Urbanismo .
 7. Los estacionamientos requeridos podrán disponerse como estacionamientos dobles, esto es, uno detrás de otro dispuestos en forma perpendicular a la circulación vehicular, hasta un 10% del total de lo requerido según Ordenanza General de Urbanismo y Construcciones. Tampoco podrán ocuparse los espacios de estacionamientos para exhibición de vehículos o maquinarias, que obstruyan su uso.
-8. En los edificios de destino residencial, de instituciones de salud, previsión y consultas médicas, acogidos a la ley de Copropiedad Inmobiliaria, se exigirá un 20 % adicional de estacionamientos para clientes o visitas, sobre el total de estacionamientos exigidos por el determinado uso de suelo, estos estacionamientos adicionales, deberán mantenerse disponibles para el público y debidamente señalizados.
+8. En los edificios de destino residencial, de instituciones de salud, previsión y consultas médicas, acogidos a la ley de Copropiedad Inmobiliaria, se exigirá un 14 % adicional de estacionamientos para clientes o visitas, sobre el total de estacionamientos exigidos por el determinado uso de suelo, estos estacionamientos adicionales, deberán mantenerse disponibles para el público y debidamente señalizados.
 9. En los destinos residenciales, de los mínimos exigibles, no podrán asignarse más de dos estacionamientos por vivienda. El excedente del mínimo exigido podrá ser asignado libremente.
 ARTICULO 62 LOCALIZACION DE EDIFICIOS DE
 ESTACIONAMIENTO
@@ -840,10 +713,8 @@ ZONA TIPICA, DE CONSERVACION
 HISTORICA, INMUEBLES Y LOS
 MONUMENTOS HISTÓRICOS
 A) Para la "Zona Típica", declarada por D. Nº 499, del Ministerio de Educación Pública, del 12 de Febrero de 1981, y para los Monumentos Históricos, declarados como tales de acuerdo a la Ley Nº 17.288/70 de Monumentos Nacionales, se deberán aplicar las normas de protección establecidas en dicha Ley.
-B) Todo permiso de demolición ,obra nueva, reconstrucción ó mera conservación y excavaciones incluidas las de tipo arqueológico, en el área declarada "Zona Típica" deberá contar con la autorización previa del Consejo de Monumentos Nacionales en conformidad a lo establecido en el Título VI, Art. 30, Ley 17.288 / 70.
-Sin embargo antes del conocimiento del Consejo, será obligatoria la revisión previa de los anteproyectos por la Dirección de Obras Municipales, la que versará sobre el cumplimiento de las normas del presente Plan Regulador y demás normas atingentes.
-C) Listado de espacios públicos y edificios patrimoniales, declarados de conservación histórica para los efectos señalados en el Artículo 2.10.3.,número 3,letra d) de la Ordenanza General de Urbanismo y Construcciones y otras normas atingentes:
-LISTADO PATRIMONIO URBANO
+B) Todo permiso de demolición ,obra nueva, reconstrucción ó mera conservación y excavaciones incluidas las de tipo arqueológico, en el área declarada "Zona Típica" deberá contar con la autorización previa del Consejo de Monumentos Nacionales en conformidad a lo establecido en el Título VI, Art. 30, Ley 17.288 / 70. Sin embargo antes del conocimiento del Consejo, será obligatoria la revisión previa de los anteproyectos por la Dirección de Obras Municipales, la que versará sobre el cumplimiento de las normas del presente Plan Regulador y demás normas atingentes.
+C) Listado de espacios públicos y edificios patrimoniales, declarados de conservación histórica para los efectos señalados en el Artículo 2.10.3.,número 3,letra d) de la Ordenanza General de Urbanismo y Construcciones y otras normas atingentes: LISTADO PATRIMONIO URBANO
 UBICACIÓN IDENTIFICACION
 1 Alameda Francisco de
 Aguirre (Tramo entre Ruta 5
@@ -1097,8 +968,8 @@ entre Cienfuegos y
 Rengifo)
 70 Casa Giliberto
 (Cienfuegos esquina Colón)
-71 Prefectura de Carabineros
-)Primera Comisaría
+71 Prefectura de Carabineros)
+Primera Comisaría
 Cienfuegos esquina Colón)
 72 Conjunto Habitacional
 Rengifo (Colón entre
@@ -1213,7 +1084,7 @@ COMPLEMENTARIAS
 Regirán además para la Zona Típica las disposiciones complementarias que a continuación se señalan:
 1.- En el caso de nuevas construcciones que se emplacen colindantes a edificios existentes o entre dos edificios de distinta altura y morfología, se deberá propender a que la edificación proyectada sea armónica con la existente y su diseño incorpore el ritmo de vanos y llenos, las proporciones, coloridos o materialidad de los edificios existentes, alineación con los edificios contiguos, generando así una inserción armónica de la edificación en el sector.
 2.- Las nuevos proyectos arquitectónicos deberán respetar las características de las construcciones de valor patrimonial existentes en el entorno inmediato, tanto en el diseño arquitectónico- composición de la fachada -, elementos singulares como cornisas ,zócalo, enmarcamiento y proporción de los vanos, portales, materiales y colorido como terminaciones; empleando materiales opacos y quedando excluidas las pantallas totales de muro cortina vidriado y materiales brillantes (metales, plásticos etc.). Sólo se permitirán edificaciones clase A, B, C y D, definidas en la Ordenanza General de Urbanismo y Construcciones. Se permitirá el uso del tipo F, sólo en proyectos de reparación y restauración. Las instalaciones o construcciones temporales podrán ser autorizadas por motivos fundados por el Director de Obras con otros tipos de materiales de construcción.
-3.- La profundidad mínima del primer cuerpo continuo adyacente a la vía pública de las edificaciones será de 12 m. y su altura mínima será de 5,45 m.
+3.- La profundidad mínima del primer cuerpo continuo DTO 3922, adyacente a la vía pública de las edificaciones será M. DE LA SERENA de 12 m. y su altura mínima será de 5,45 y la máxima Nº 1.2 de 15,00 m. A partir de los 12 m. de profundidad del D.O. 03.11.2006 cuerpo continuo la edificación podrá tener una altura máxima de 16,8 m."
 4.- La altura mínima del primer piso, en caso de ser destinado a un uso de suelo distinto de la vivienda, será de 3,00 m.,medida de igual forma que la altura máxima.
 5.- Las cubiertas de los edificios deberán ser tratadas como complemento de las fachadas y de la edificación existente, en cuanto a su diseño, materialidad, color y terminaciones. No se aceptarán construcciones o techos ligeros sobre terrazas o cubiertas.
 6.- En la Zona Típica cuando corresponda efectuar modificaciones, reparaciones y/o nuevas instalaciones de redes eléctricas, telefónicas u otras similares, no se aceptarán cables y/o instalaciones de cualquier tipo sobrepuestos en los planos de fachada de la edificación.
@@ -1225,8 +1096,7 @@ EDIFICIOS DE LA ZONA
 TÍPICA
 Los elementos de publicidad y propaganda tales como: placas, insignias, carteles y anuncios de cualquier especie en las fachadas de los edificios, en antejardines o en los parques, jardines, etc. se sujetarán a la siguiente normativa básica, sin perjuicio de lo dispuesto en la Ordenanza General de Urbanismo y Construcciones y las Ordenanzas Locales especiales que se dicten al respecto. La aprobación de los elementos de publicidad será otorgada por la Dirección de Obras Municipales.
 1.- Se aceptarán sólo soportes y marcos de madera noble o materiales de similar característica que armonicen con la arquitectura del entorno y del edificio en el cual se encuentran insertos, y cumplan con las normas de seguridad correspondientes. Podrán ser iluminados desde el interior o el exterior ,pudiendo tener letras en base a tubos de gas neón, siempre y cuando se cumpla, en todos los casos ,con la norma lumínica vigente.
-2.- Deberán instalarse a una altura mínima de 2,50 m. medidos a partir del nivel terminado de la acera.
-3.- En los edificios no se permitirá ningún tipo de publicidad en forma perpendicular a las fachadas, ni en antejardines. Todos los elementos de publicidad deberán ser adosados en forma paralela a los muros de las fachadas y no podrán sobresalir mas de 0.20m. de dicho plano .No se podrán instalar elementos publicitarios en los elementos salientes como balcones, marquesinas, Bow Windows ,toldos, etc.. En el ancho de 0,20m. deberán quedar incorporados todos los sistemas necesarios para el funcionamiento de la publicidad, pudiendo sobresalir sólo los elementos puntuales para la iluminación.
+2.- Deberán instalarse a una altura mínima de 2,50 m. medidos a partir del nivel terminado de la acera. 3.- En los edificios no se permitirá ningún tipo de publicidad en forma perpendicular a las fachadas, ni en antejardines. Todos los elementos de publicidad deberán ser adosados en forma paralela a los muros de las fachadas y no podrán sobresalir mas de 0.20m. de dicho plano .No se podrán instalar elementos publicitarios en los elementos salientes como balcones, marquesinas, Bow Windows ,toldos, etc.. En el ancho de 0,20m. deberán quedar incorporados todos los sistemas necesarios para el funcionamiento de la publicidad, pudiendo sobresalir sólo los elementos puntuales para la iluminación.
 4.- La dimensión de la propaganda mantendrá las dimensiones de los elementos existentes en el edificio y el diseño de ésta, deberá quedar incorporada en el tratamiento general de la fachada.
 5.- Se prohíbe todo tipo de propaganda pintada en los muros de cierro, medianeros, sobre techumbres, sobre antetechos y pintada en el suelo y elementos de ornamentación y mobiliario urbano.
 6.- Los elementos de publicidad, postes, inmobiliario en general y otros, dispuestos en la vía pública, deberán cumplir con lo señalado en el Artículo 1.1 de la Ley 17.288 de Monumentos Nacionales, debiendo ser armónicos con su entorno urbano.
@@ -1249,8 +1119,7 @@ predial mínima : 4.000 m2.
 Densidad neta máxim: 20 hab./Há.
 Altura máxima: 7,5 m.
 Antejardín: 6,00 m.
-En esta zona se exigirán las condiciones del Artículo Nº 30 de esta Ordenanza que a continuación se señalan: C-11 y C-28 para todos los usos permitidos .
-Sin perjuicio de lo anterior, los propietarios de los predios ubicados dentro de esta zona, podrán seguir ejerciendo la actividad agrícola y forestal completadas con sus respectivas instalaciones.-
+En esta zona se exigirán las condiciones del Artículo Nº 30 de esta Ordenanza que a continuación se señalan: C-11 y C-28 para todos los usos permitidos . Sin perjuicio de lo anterior, los propietarios de los predios ubicados dentro de esta zona, podrán seguir ejerciendo la actividad agrícola y forestal completadas con sus respectivas instalaciones.-
 ZONA E 1-1.
 En esta zona se permitirá el uso residencial
 exlusivamente.
@@ -1266,9 +1135,7 @@ Densidad neta
 Máxima : 20 hab./Há.
 Altura máxima : 7,0 m.
 Antejardín: 10,00 m.
-En esta zona se exigirán las condiciones C-11 y C-28 del Artículo Nº 30 de esta Ordenanza.
-Sin perjuicio de lo anterior, los propietarios de los predios ubicados dentro de esta zona, podrán seguir ejerciendo la actividad agrícola y forestal completadas con sus respectivas instalaciones
-En relación a las condiciones de edificación y urbanización correspondiente a: arborización y cierros en éstas dos zonas, E-1 y E - 1-1, serán similares a la zona ZEX-1 sector las Vegas. (Art. 52 Letra F)
+En esta zona se exigirán las condiciones C-11 y C-28 del Artículo Nº 30 de esta Ordenanza. Sin perjuicio de lo anterior, los propietarios de los predios ubicados dentro de esta zona, podrán seguir ejerciendo la actividad agrícola y forestal completadas con sus respectivas instalaciones En relación a las condiciones de edificación y urbanización correspondiente a: arborización y cierros en éstas dos zonas, E-1 y E - 1-1, serán similares a la zona ZEX-1 sector las Vegas. (Art. 52 Letra F)
 ZONA E 2.
 Area Militar
 Corresponde a una Zona de carácter Militar y para ella regirá lo dispuesto en el DFL 458 del MINVU de 1975, la Ley General de Urbanismo y Construcciones y demás disposiciones Legales y reglamentarias pertinentes.
@@ -1280,21 +1147,15 @@ Colina El Pino
 Este Sector Constituye un patrimonio Ambiental y Paisajístico importante de la ciudad por lo que debe preservarse y sólo se admitirá las construcciones en un piso para albergar equipamiento de servicio de nivel básico, las actividades administrativas del Observatorio, no se podrá subdividir, y su índice de ocupación predial no podrá sobrepasar 0,015 y el coeficiente de Constructibilidad será también de 0,015 .La altura máxima permitida es de 5,00 m.
 ZONA E 5
 Area Preservación Ecológica
-Corresponde a una zona de preservación del medio ambiente natural y Cultural, de gran Valor Arqueológico, Ecológico y Patrimonial.
-Esta Zona esta Graficada en el Plano y se define como una zona restrictiva al desarrollo Urbano, solo se permitirán las instalaciones orientadas a proteger y controlar el acceso al área. (casetas, oficinas, senderos de observación, miradores , etc. ,según proyecto específico, aprobado por los organismos pertinentes).En esta zona no se permite la subdivisión predial y el espacio se mantendrá como unidad natural.
+Corresponde a una zona de preservación del medio ambiente natural y Cultural, de gran Valor Arqueológico, Ecológico y Patrimonial. Esta Zona esta Graficada en el Plano y se define como una zona restrictiva al desarrollo Urbano, solo se permitirán las instalaciones orientadas a proteger y controlar el acceso al área. (casetas, oficinas, senderos de observación, miradores , etc. ,según proyecto específico, aprobado por los organismos pertinentes).En esta zona no se permite la subdivisión predial y el espacio se mantendrá como unidad natural.
 ZONA E 6
 Area de Recuperación el Brillador
 Esta Zona quedará restringida al uso Urbano hasta no haber recuperado su formación geomorfológica natural, a través de la remoción de los residuos. Una vez alcanzado el objetivo, adoptará las mismas condiciones urbanísticas de la Zona ZEX- 3-5.
 ZONA E 7
-Area de Restricción o Riesgos.
-Esta zona corresponde a las quebradas naturales, sus laderas y franjas colindantes a sus bordes, cuya vegetación es necesario preservar e incrementar en orden a impedir la erosión y evitar riesgos o daños a la población adyacente, de conformidad al D.S. Nº 4.363 de 1931, D.O. del 31/7/31, del Ministerio de Tierras y Colonización, Ley de Bosques.
-Estas zonas no son edificables.
-El ancho de esta zona aparece graficado en el plano, el cual podrá ajustarse en base a un estudio de riesgos específico que los controle, ejecutado por profesionales competentes, pudiéndose destinar las áreas recuperadas a usos de suelo de áreas verdes y deportes de nivel menor y sus instalaciones complementarias como miradores,senderos, camarines,baños,etc.
+Area de Restricción o Riesgos. Esta zona corresponde a las quebradas naturales, sus laderas y franjas colindantes a sus bordes, cuya vegetación es necesario preservar e incrementar en orden a impedir la erosión y evitar riesgos o daños a la población adyacente, de conformidad al D.S. Nº 4.363 de 1931, D.O. del 31/7/31, del Ministerio de Tierras y Colonización, Ley de Bosques. Estas zonas no son edificables. El ancho de esta zona aparece graficado en el plano, el cual podrá ajustarse en base a un estudio de riesgos específico que los controle, ejecutado por profesionales competentes, pudiéndose destinar las áreas recuperadas a usos de suelo de áreas verdes y deportes de nivel menor y sus instalaciones complementarias como miradores,senderos, camarines,baños,etc.
 ZONA E 8
 Zona de Protección Costera ( Playas).
-Esta Zona está destinada preferentemente al paseo peatonal, reposo y soleamiento de las personas, permitiendo el desarrollo de actividades recreacionales, comerciales de nivel básico como restaurantes, actividades temporales de apoyo a la actividad turística y actividades deportivas que se desarrollen sobre suelo natural y que no produzcan alteraciones al Medio Natural como compactación, erosión u otras.
-Se permite el emplazamiento de las instalaciones complementarias al uso especifico tales como cabinas para bañistas y baños.
-Se permiten actividades relacionadas con la pesca artesanal de bajo impacto en toda el área de playa, la Infraestructura complementaria a la actividad de pesca artesanal, sólo restringida al sector de Caleta San Pedro.
+Esta Zona está destinada preferentemente al paseo peatonal, reposo y soleamiento de las personas, permitiendo el desarrollo de actividades recreacionales, comerciales de nivel básico como restaurantes, actividades temporales de apoyo a la actividad turística y actividades deportivas que se desarrollen sobre suelo natural y que no produzcan alteraciones al Medio Natural como compactación, erosión u otras. Se permite el emplazamiento de las instalaciones complementarias al uso especifico tales como cabinas para bañistas y baños. Se permiten actividades relacionadas con la pesca artesanal de bajo impacto en toda el área de playa, la Infraestructura complementaria a la actividad de pesca artesanal, sólo restringida al sector de Caleta San Pedro.
 En esta zona queda prohibido el flujo vehicular, salvo el necesario para las faenas de limpieza, mantención y salvamento y para el acceso de los equipos deportivos acuáticos.
 Las Construcciones que se autoricen, deberán emplazarse adyacente a la Avda. del Mar y distanciadas entre sí, en conformidad a los acuerdos que adoptará al efecto la Comisión regional del Uso del Borde Costero, en cuanto a distancia, superficie a edificar, altura máxima y demás condiciones que dicha comisión fijará en las autorizaciones o sugerencias que establece para el efecto.-
 El tipo de edificación, tanto su arquitectura, materialidad y diseño, deberá ser aprobado por la Dirección de Obras Municipales.
@@ -1315,17 +1176,14 @@ ZONA E10-1
 No se permite ninguna actividad en esta zona que no sea la de: Restauración, preservación de todos los elementos inherentes al sistema del cauce natural del Río, elementos bióticos y abióticos que son peculiares al curso natural del agua, tales como vegetación, suelo, diseño natural del cauce del agua, etc.. Asegurar la individualidad, diversidad y legibilidad del cauce natural del Río para con el espacio público con el fin de preservar e integrar la cualidad y la riqueza de sus componentes.
 ZONA E 10-2
 Corresponde a un área protegida en la que sólo se permitirá :
-Senderos peatonales, tipo muelles, construidos en madera rústica podrán entremezclarse con la vegetación, llevando al visitante a descubrir un recorrido lleno de valores propios del eje del río en su original vocación.
-Restauración, preservación de la vegetación característica de llano costero y desembocadura de río torrente conjuntamente con las comunidades vegetales autorenovables que conservan y preservan la característica del paisaje dentro de un sistema de múltiples variables siendo también soporte adecuado para la fauna del lugar.
+Senderos peatonales, tipo muelles, construidos en madera rústica podrán entremezclarse con la vegetación, llevando al visitante a descubrir un recorrido lleno de valores propios del eje del río en su original vocación. Restauración, preservación de la vegetación característica de llano costero y desembocadura de río torrente conjuntamente con las comunidades vegetales autorenovables que conservan y preservan la característica del paisaje dentro de un sistema de múltiples variables siendo también soporte adecuado para la fauna del lugar.
 En este tramo de las Avda. Costanera Sur y Norte se plantarán preferentemente palmeras del tipo Washingtonia Filifera, conformado una línea vegetal desde el puente Fiscal hasta la desembocadura del Río.
 ZONA E 10- 3
 Destinada a Parque Urbano y Zona de soporte de borde, consolidando un espacio público de múltiples usos y cualidades de espacios abiertos conectados a la geografía y al paisaje de la caja de Río, siendo requisito para la intervención , la existencia de un proyecto integral de puesta en valor y desarrollo del área .
-Los usos permitidos serán de Equipamiento complementario a su destino principal como Áreas Verdes, Deportes , Social, Esparcimiento, Cultura, entre otros afines ,áreas de estacionamientos con arborización, espacios de anfiteatros al aire libre, circo, juegos infantiles, pistas de patinaje, canchas de deportes múltiples, áreas de miradores, ciclovías y otras análogas.
-Las Ruinas de la Fundición Lambert, deberá preservarse, por constituir un patrimonio histórico con el propósito de rescatarla como núcleo de actividad cultural y espacios públicos al aire libre.
+Los usos permitidos serán de Equipamiento complementario a su destino principal como Áreas Verdes, Deportes , Social, Esparcimiento, Cultura, entre otros afines ,áreas de estacionamientos con arborización, espacios de anfiteatros al aire libre, circo, juegos infantiles, pistas de patinaje, canchas de deportes múltiples, áreas de miradores, ciclovías y otras análogas. Las Ruinas de la Fundición Lambert, deberá preservarse, por constituir un patrimonio histórico con el propósito de rescatarla como núcleo de actividad cultural y espacios públicos al aire libre.
 En el borde norte de la zona ZE 10-3 se plantarán dos hileras paralelas de árboles de la especie Jacarandá Mimosifolia, comenzando desde la Avda. Panorámica hasta la ruta 5 Norte por Avda. Islón a través de la Z 12-2. Los proyectos deberán ser aprobados por la Dirección de Obras Municipales.
 ZONA E 10-4
-Similar al anterior, salvo que se debe recuperar su ámbito natural, conservándose su característica de paisaje predominantemente abierto de la caja del río.
-Recuperando y preservando la característica de vegetación tipo matorral y arbustivo peculiar a esta zona de esta caja del río.
+Similar al anterior, salvo que se debe recuperar su ámbito natural, conservándose su característica de paisaje predominantemente abierto de la caja del río. Recuperando y preservando la característica de vegetación tipo matorral y arbustivo peculiar a esta zona de esta caja del río.
 ZONA E - 11 Cerro Grande
 Zona graficada en el plano base que corresponde a un área destinada a Parque Comunal ,con áreas verdes y actividades complementarias a su condición natural. Se permitirán los usos de mirador, restaurante, paseos, senderos peatonales y ciclovías , así como actividades comerciales complementarias y de apoyo a su rol principal .
 Superficie predial mínima : 100 Há Coeficiente de
@@ -1334,13 +1192,26 @@ Altura máxima : 7,0 m.
 ZONA E - 12
 Zona de Desarrollo Urbano Condicionado ( ZODUC ), Cerro Grande.
 CONDICIONES URBANISTICAS SIN PROYECTO
-Esta zona tendrá, mientras no se ejecute un proyecto de loteo y/o de edificación acogida a la Ley de Copropiedad Inmobiliaria, con los requisitos señalados en los números 1 al 5 del párrafo subsiguiente, las mismas condiciones urbanísticas que la Zona E 1-1 .
-En esta zona será posible aumentar la densidad, variar las condiciones urbanísticas y aumentar los usos de suelo, previa presentación y posterior aprobación por la Dirección de Obras Municipales, de un proyecto de loteo o de edificación acogida a la Ley de Copropiedad Inmobiliaria , que cumpla con los siguientes requisitos:
-1. Que se emplace en una superficie predial continua de propiedad del interesado, que cumpla con el tamaño mínimo de 30.000 m2 .
-2. Que al menos un 20 % de la superficie predial del proyecto se destine al emplazamiento de viviendas económicas..
-3. Que se destine un área equivalente al 2% de la superficie predial del proyecto al emplazamiento y ejecución de edificios de equipamiento privado de nivel básico, de comercio, educación, servicio, social, deportes u otro complementario al uso residencial, todos calificadas como inofensivas.
-La exigencia contemplada en este punto, es sin perjuicio de lo establecido al respecto por el artículo 2.2.5. de la Ordenanza General de Urbanismo y Construcciones.
-4. El proyecto deberá emplazarse dentro del territorio operacional de una empresa de servicios sanitarios.
+Esta zona tendrá, mientras no se ejecute un proyecto de loteo y/o de edificación acogida a la Ley de Copropiedad Inmobiliaria, con los requisitos señalados en los números 1 al 5 del párrafo subsiguiente, las mismas condiciones urbanísticas que la Zona E 1-1 . En esta zona será posible aumentar la densidad, variar las condiciones urbanísticas y aumentar los usos de suelo, previa presentación y posterior aprobación por la Dirección de Obras Municipales, de un proyecto de loteo o de edificación acogida a la Ley de Copropiedad Inmobiliaria , que cumpla con los siguientes requisitos:
+1. Que se emplace en una superficie predial continua
+de propiedad del interesado, que cumpla con el
+tamaño mínimo de 30.000 m2 .
+2. Que al menos un 20 % de la superficie predial
+del proyecto se destine al emplazamiento de
+viviendas económicas..
+3. Que se destine un área equivalente al 2% de la
+superficie predial del proyecto al emplazamiento
+y ejecución de edificios de equipamiento privado
+de nivel básico, de comercio, educación, servicio,
+social, deportes u otro complementario al uso
+residencial, todos calificadas como inofensivas.
+La exigencia contemplada en este punto, es sin
+perjuicio de lo establecido al respecto por el
+artículo 2.2.5. de la Ordenanza General de
+Urbanismo y Construcciones.
+4. El proyecto deberá emplazarse dentro del
+territorio operacional de una empresa de
+servicios sanitarios.
 USOS DE SUELO
 Los usos de suelo que se permitirán en esta zona, una vez cumplidos los 5 requisitos anteriores, serán idénticos a los de la zona EX 3-1 de este Plan, con todas las condiciones exigidas para cada uno de ellos (Art. 30 de esta Ordenanza) ,pero con las siguientes condiciones urbanísticas:
 CONDICIONES URBANISTICAS CON PROYECTO QUE CUMPLE LOS
@@ -1365,39 +1236,61 @@ Bitrán ,
 Cuatro
 Esquinas y
 El Bosque.
-Nota: la subdivisión mínima requerida para el equipamiento privado señalado en este párrafo, es voluntario e independiente de las exigencias contempladas para este efecto, en el punto 4, de las condiciones especiales mencionadas anteriormente. CONDICIONES URBANISTICAS CON PROYECTO QUE CUMPLE LOS REQUISITOS Nº1 AL Nº 5 y que dentro de los equipamientos a ejecutar se encuentre uno de nivel Menor según la definición de la
-Ordenanza General de Urbanismo y Construcciones:
-Subdivisión mínima para equipamiento: 1000 m2
-Frente predial mínimo para
-equipamiento : 25 m.
-Subdivisión mínima para uso
-residencial : 300 m2
-Frente predial mínimo para uso
-residencial : 10 m.
-Coef. máx. ocupación de suelo : 0,7
-Coeficiente máximo de
-constructibilidad : 2,1
+Nota: la subdivisión mínima requerida para el
+equipamiento privado señalado en este párrafo, es
+voluntario e independiente de las exigencias
+contempladas para este efecto, en el punto 4, de las
+condiciones especiales mencionadas anteriormente.
+CONDICIONES URBANISTICAS CON PROYECTO QUE CUMPLE LOS
+REQUISITOS Nº1 AL Nº 5 y que dentro de los equipamientos
+a ejecutar se encuentre uno de nivel Menor según la
+definición de la
+Ordenanza General de Urbanismo y Construcciones: Subdivisión mínima para equipamiento: 1000 m2 Frente predial mínimo para equipamiento : 25 m. Subdivisión mínima para uso residencial : 300 m2 Frente predial mínimo para uso residencial : 10 m. Coef. máx. ocupación de suelo : 0,7 Coeficiente máximo de constructibilidad : 2,1 Sistema de Agrupamiento : Aislado o pareado Densidad : 200 Hab. / Há. Altura máxima : 9,00 m. Antejardín : 3m. en general y 5m. frente a Avenidas G. Ulriksen , R Bitrán , Cuatro Esquinas y El Bosque. Nota: la subdivisión mínima requerida para el equipamiento privado señalado en este párrafo, es voluntario e independiente de las exigencias contempladas para este efecto, en el punto 4, de las condiciones especiales mencionadas anteriormente.- Equipamiento Educacional DTO 3932, M. DE LA SERENA Se permite el Equipamiento educacional Nº 1 independientemente de un proyecto de loteo o de D.O. 06.11.2008 edificación acogida a ley de Copropiedad Inmobiliaria, exceptuándose los centros de rehabilitación conductual, sólo cumpliendo con los siguientes requisitos: 1.- Que se emplace frente una vía troncal de perfil oficial mínimo de 30 mt. 2.- El proyecto deberá emplazarse dentro del territorio operacional de una empresa de servicios sanitarios. Condiciones Urbanísticas para Equipamientos
+Educacionales que cumplan con los requisitos anteriores
+1º y 2º.
+Subdivisión mínima
+para equipamiento : 1000 m2
+Frente predial mínimo
+para equipamiento : 25 m.
+Coef máx. ocupación
+de suelo : 0,7
+Coeficiente máximo
+de constructibilidad : 2,1
 Sistema de Agrupamiento : Aislado o pareado
-Densidad : 200 Hab. / Há.
 Altura máxima : 9,00 m.
-Antejardín : 3m. en general y
-5m. frente a
-Avenidas G.
-Ulriksen , R
-Bitrán , Cuatro
-Esquinas y El
-Bosque.
-Nota: la subdivisión mínima requerida para el equipamiento privado señalado en este párrafo, es voluntario e independiente de las exigencias contempladas para este efecto, en el punto 4, de las condiciones especiales mencionadas anteriormente.-
+Antejardín : 3m. en general y 5m. frente
+a Avenidas G. Ulriksen, R
+Bitrán, Cuatro Esquinas y
+El Bosque.
 ZONA E - 13
-Zona de Desarrollo Urbano Condicionado ( ZODUC ), Cerro Grande.
+Zona de Desarrollo Urbano Condicionado ( ZODUC ), Cerro
+Grande.
 CONDICIONES URBANISTICAS SIN PROYECTO
-Esta zona tendrá, mientras no se ejecute un proyecto de loteo y/o de edificación acogida a la Ley de Copropiedad Inmobiliaria, con los requisitos señalados en los números 1 al 5 del párrafo subsiguiente, las mismas condiciones urbanísticas que la Zona E 1-1 .
-En esta zona será posible aumentar la densidad y variar las condiciones urbanísticas definidas en ella, previa presentación y posterior aprobación por a la Dirección de Obras Municipales, de un proyecto de loteo o de edificación acogida a la Ley de Copropiedad Inmobiliaria, que cumpla con los siguientes requisitos :
-1.- Que se emplace en una superficie predial continua de propiedad del interesado, que cumpla con el tamaño mínimo de 30.000 m2 .
-2.- Que haya sido conocido por el Concejo Comunal de La Serena en una sesión que incluya este tema en la tabla.
-3.- Que al menos un 20 % de la superficie predial del proyecto se destine al emplazamiento de viviendas económicas..
-4.- Que se destine un área equivalente al 2% de la superficie predial del proyecto al emplazamiento y ejecución de edificios de equipamiento privado de nivel básico, de comercio, educación, servicio, social, deportes u otro complementario al uso residencial, todos calificadas como inofensivas. La exigencia contemplada en este punto, es sin perjuicio de lo establecido al respecto por el artículo 2.2.5. de la Ordenanza General de Urbanismo y Construcciones.-
-5.- Que el proyecto deberá emplazarse dentro del territorio operacional de una empresa de servicios sanitarios.
+Esta zona tendrá, mientras no se ejecute un proyecto de loteo y/o de edificación acogida a la Ley de Copropiedad Inmobiliaria, con los requisitos señalados en los números 1 al 5 del párrafo subsiguiente, las mismas condiciones urbanísticas que la Zona E 1-1 . En esta zona será posible aumentar la densidad y variar las condiciones urbanísticas definidas en ella, previa presentación y posterior aprobación por a la Dirección de Obras Municipales, de un proyecto de loteo o de edificación acogida a la Ley de Copropiedad Inmobiliaria, que cumpla con los siguientes requisitos :
+1.- Que se emplace en una superficie predial
+continua de propiedad del interesado, que
+cumpla con el tamaño mínimo de 30.000 m2 .
+2.- Que haya sido conocido por el Concejo Comunal
+de La Serena en una sesión que incluya este
+tema en la tabla.
+3.- Que al menos un 20 % de la superficie predial
+del proyecto se destine al emplazamiento de
+viviendas económicas..
+4.- Que se destine un área equivalente al 2% de la
+superficie predial del proyecto al
+emplazamiento y ejecución de edificios de
+equipamiento privado de nivel básico, de
+comercio, educación, servicio, social,
+deportes u otro complementario al uso
+residencial, todos calificadas como
+inofensivas. La exigencia contemplada en este
+punto, es sin perjuicio de lo establecido al
+respecto por el artículo 2.2.5. de la
+Ordenanza General de Urbanismo y
+Construcciones.-
+5.- Que el proyecto deberá emplazarse dentro del
+territorio operacional de una empresa de
+servicios sanitarios.
 USOS DE SUELO
 Los usos de suelo que se permitirán en esta zona ,una vez cumplidos los 5 requisitos anteriores, serán idénticos a los de la zona EX 3-1 de este Plan, con todas las condiciones exigidas para cada uno de ellos (Art. 30 de esta Ordenanza) ,pero con las siguientes condiciones urbanísticas:
 CONDICIONES URBANÍSTICAS CON PROYECTO QUE CUMPLE LOS
@@ -1418,7 +1311,11 @@ Antejardín : 3m. en general y
 Avenidas Nº 01,
 Los Perales y
 Cuatro Esquinas.
-Nota: la subdivisión mínima requerida para el equipamiento privado señalado en este párrafo, es voluntario e independiente de las exigencias contempladas para este efecto, en el punto 4, de las condiciones especiales mencionadas anteriormente.
+Nota: la subdivisión mínima requerida para el
+equipamiento privado señalado en este párrafo, es
+voluntario e independiente de las exigencias
+contempladas para este efecto, en el punto 4, de las
+condiciones especiales mencionadas anteriormente.
 CONDICIONES URBANISTICAS CON PROYECTO QUE CUMPLE LOS REQUISITOS Nº1 AL Nº 5 y que además , dentro de los equipamientos a ejecutar se encuentre uno de nivel menor según la definición de la Ordenanza General de Urbanismo y Construcciones:
 Subdivisión mínima para equipamiento: 1000 m2
 Frente predial mínimo para
@@ -1438,11 +1335,12 @@ Antejardín : 3m. en general y
 Avenidas Nº 01,
 Los Perales y
 Cuatro Esquinas.
-Nota: la subdivisión minima requerida para el equipamiento privado señalado en este parrafo, es voluntario e independiente de las exigencias contempladas para este efecto, en el punto 4, de las condiciones especiales mencionadas anteriormente.-
-ARTICULO 74 ZONAS CONSOLIDADAS, DE EXTENSION Y
-PRODUCTIVAS
-Los cuadros con las características de las Zonas Consolidadas (ZC) ,de Extensión ( Z EX ) y Productivas ( Z P) , se encuentran a continuación en las siguientes tablas:
-VER DIARIO OFICIAL DE 05.08.2004, PÁGINAS 19 a 47.
+Nota: la subdivisión minima requerida para el
+equipamiento privado señalado en este parrafo, es
+voluntario e independiente de las exigencias
+contempladas para este efecto, en el punto 4, de las
+condiciones especiales mencionadas anteriormente.-
+ARTICULO 74 ZONAS CONSOLIDADAS, DE EXTENSION Y PRODUCTIVAS Los cuadros con las características de las Zonas Consolidadas (ZC) ,de Extensión ( Z EX ) y Productivas ( Z P) , se encuentran a continuación en las siguientes tablas:
 TITULO VI VIALIDAD
 CAPITULO I NORMAS GENERALES SOBRE VIALIDAD
 ARTICULO 75 DECLARATORIA DE UTILIDAD PUBLICA
