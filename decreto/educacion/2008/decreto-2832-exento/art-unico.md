@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Histórico el Puente Ferroviario sobre el Río Cholchol, ubicado en la comuna de Nueva Imperial, provincia de Cautín, IX Región de la Araucanía, incluyendo las estructuras de apoyo y el área señalada en el polígono A-B-C-D-A definido en el plano cuyas cotas tienen un largo de 432,50 m. y un ancho de 5,42 m. y que forma parte del presente decreto.
+El área protegida tiene una superficie aproximada de 2.452,55 m2
