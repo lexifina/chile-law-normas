@@ -1,0 +1,7 @@
+AUTORIZA HACER USO DE VEHÍCULO FISCAL A JEFE DE DIVISIÓN DE RIEGO Y AUTORIZA SU CIRCULACIÓN EN DÍAS SÁBADO EN LA TARDE, DOMINGO Y FESTIVOS, EXIMIÉNDOLO DE OBLIGACIONES QUE SEÑALA
+Núm. 896 exento.- Santiago, 12 de septiembre de 2008.- Vistos: Las necesidades del Servicio; el Decreto MOP Nº 235 del 26/05/2006, el Art. 32º Nº 8 de la Constitución Política de la República de Chile; el Decreto Ley Nº 799/74, y sus modificaciones, la Resolución Nº 520 de 1996, de la Contraloría General de la República y lo dispuesto en el Decreto Supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; el D.F.L. M.O.P. Nº 850 de 1997, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 15.840 de 1964, y
+Considerando:
+Que, atendidas las características propias del cargo y para el cumplimiento de las funciones del Jefe de División de Riego (Ex-subdirector de Riego), resulta necesario autorizar el uso del vehículo que más adelante se individualiza,
+Que el Jefe de División de Riego (Ex-subdirector de Riego), le corresponde ejercer labores en días sábados en la tarde, domingos y festivos, principalmente supervisiones de obras, reuniones con agricultores, autoridades de gobiernos, atención de emergencias y trámites que han de realizarse en los días señalados.
+Que es necesario eximir al vehículo que más adelante se señala, de la prohibición de circular durante los días sábados en la tarde, domingos y festivos, como asimismo de la obligación de pintar el distintivo estatal.
+Decreto
