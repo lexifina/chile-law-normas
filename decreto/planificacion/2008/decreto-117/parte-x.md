@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 4 de agosto de 2008 a doña Teresa Aqueveque Inzunza, RUN. Nº 5.198.655-5, Profesional, en el cargo de Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de la Araucanía (Temuco).
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Déjase constancia que durante el presente nombramiento la señora Aqueveque Inzunza, conservará la propiedad de su cargo grado 7º de la Escala Única de Sueldos, Planta de Profesionales, de este Ministerio.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación (SERPLAC Región de la Araucanía).
