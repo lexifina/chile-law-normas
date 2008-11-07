@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 230, DE 2007, QUE ESTABLECE NORMAS QUE REGULAN EL PROGRAMA PROMOCIÓN DE TALENTOS EN ESCUELAS Y LICEOS Y FIJA TEXTO REFUNDIDO
+Núm. 341.- Santiago, 6 de junio de 2008.- Considerando:
+Que el Ministerio de Educación, por decreto supremo de Educación Nº 230, de 22 de junio de 2007, reglamentó el Programa Promoción de Talentos en Escuelas y Liceos.
+Que la ley Nº 20.232, de Presupuestos del Sector Público para el año 2008, en su Partida 09, Capítulo 01, Programa 04, Subtítulo 24, Ítem 03, Asignación 601, Glosa 13, consigna recursos financieros para la ejecución del mencionado Programa y señala que se ejecutará conforme lo dispuesto en el decreto Nº 230, del Ministerio de Educación, de 2007, y sus modificaciones.
+Que esta Secretaría de Estado ha estimado pertinente modificar el decreto antes mencionado con el objeto de facilitar la gestión del Programa, y Visto: Lo dispuesto en el artículo 32 Nº 6 y 35 de la Constitución Política de la República de Chile; Partida 09, Capítulo 01, Programa 04, Subtítulo 24, Ítem 03, Asignación 601, Glosa 13, de la ley Nº 20.232, de Presupuestos del Sector Público para el año 2008; decreto supremo de Educación Nº230, de 2007, y resolución Nº 520, de 1996 y sus modificaciones de la Contraloría General de la República,
+Decreto:
