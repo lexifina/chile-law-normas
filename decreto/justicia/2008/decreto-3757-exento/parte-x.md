@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Huerquehue", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de abril, 18 de junio, 24 de julio y 11 de agosto de 2008, otorgadas ante los Notarios Públicos de Santiago, don Fernando Celis Urrutia, la primera y cuarta y de Copiapó, don Hernán Cañas Valdés, la segunda y tercera.
