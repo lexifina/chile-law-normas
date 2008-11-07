@@ -1,0 +1,2 @@
+Artículo único: Fíjanse los límites del Monumento Histórico Templo Votivo Nacional y Muros de la Antigua Iglesia de Maipú, declarado por decreto supremo de Educación Nº 645, de 26 de octubre de 1984, al área comprendida en el polígono señalado con las letras A-B-C-D-E-F-G-H-I-J-K-L-A, como se indica en el plano adjunto, que forma parte del presente decreto.
+El área protegida tiene una superficie aproximada de 10,8 hectáreas.
