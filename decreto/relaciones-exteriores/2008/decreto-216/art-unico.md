@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento para la Creación de una Comisión Binacional de Colaboración Mutua entre el Gobierno de la República de Chile y el Gobierno de la República de Honduras, suscrito en Ciudad de Tegucigalpa, el 30 de julio de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
