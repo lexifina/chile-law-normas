@@ -1,0 +1,2 @@
+Artículo 2º: El Programa tiene como objetivo dar proyección nacional a la educación de niños y niñas con talento académico, provenientes de establecimientos subvencionados municipales, dando prioridad a los de más alta vulnerabilidad social y económica.
+Se entenderá por talentos académicos, para los efectos del presente decreto, aquellos estudiantes que destacan claramente por sobre su grupo de pares por su potencial y habilidades académicas generales o específicas en las áreas de ciencias sociales, ciencias naturales, humanidades y/o matemáticas.
