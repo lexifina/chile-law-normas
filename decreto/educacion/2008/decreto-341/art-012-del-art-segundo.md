@@ -1,0 +1,1 @@
+Artículo 12º: Para el año 2008, los gastos que demande la ejecución del programa que se reglamenta por el presente acto se imputarán al ítem 09.01.04.24.03.601 del Presupuesto de la Subsecretaría de Educación.
