@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Indonesia sobre el Establecimiento de una Comisión Mixta Relativa a la Cooperación Técnica y Económica, suscrito en Santiago el 1 de septiembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
