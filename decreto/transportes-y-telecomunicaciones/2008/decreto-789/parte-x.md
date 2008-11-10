@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en onda corta, para la localidad de Putre, señal distintiva CE-6, individualizada en la letra e) de los Vistos, cuyo titular era la Ilustre Municipalidad de Putre, RUT Nº 69.250.800-9.
