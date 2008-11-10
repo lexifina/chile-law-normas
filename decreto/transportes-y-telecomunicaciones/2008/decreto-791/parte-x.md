@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la ciudad de San Vicente de Tagua Tagua, señal distintiva XQC-36, individualizada en la letra e) de los Vistos, cuyo titular era la Sociedad de Radio Difusión y Televisión Bienvenida Limitada, RUT Nº 78.819.680-6.
