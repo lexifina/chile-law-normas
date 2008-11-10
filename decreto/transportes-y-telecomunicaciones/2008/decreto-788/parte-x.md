@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Peñaflor, señal distintiva XQJ-180, individualizada en la letra e) de los Vistos, cuyo titular era la Corporación Cultural Sin Fronteras, RUT Nº65.235.040-2.
