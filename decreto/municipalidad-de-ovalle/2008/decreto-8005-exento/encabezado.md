@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE CONDICIONES GENERALES PARA DETERMINAR TARIFAS DE ASEO, EXENCIONES PARCIAL Y TOTAL
+Núm. 8.005 exento.- Ovalle, 23 de octubre de 2008.- Vistos: El decreto exento Nº 1.136, de fecha 17 de junio de 1996, que dicta la Ordenanza Municipal sobre Condiciones Generales para determinar Tarifas de Aseo, Exenciones Parcial y Total; lo dispuesto en la Ley N° 20.033/2005; el acuerdo del H. Concejo Municipal de fecha 9 de octubre de 2008, que consta en Certificado Nº 229 de igual fecha, extendido por el Secretario Municipal Subrogante; y en uso de las facultades que me otorga la ley Nº 18.695, Orgánica Constitucional de Municipalidades:
+Decreto:
