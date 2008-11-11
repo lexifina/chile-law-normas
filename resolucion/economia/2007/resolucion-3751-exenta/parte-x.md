@@ -12,9 +12,13 @@ Cerqueros de Chiloé A.G.,
 Registro de Asociaciones
 Gremiales 3532 287 72 359
 Sindicato de Armadores y
-Tripulantes Cerqueros de la Isla de Chiloé, Registro
+Tripulantes Cerqueros de la
+Isla de Chiloé, Registro
 Sindical Único 10.04.214 236 59 295
-Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical
+Sindicato de Trabajadores
+Independientes Pescadores
+Artesanales Caleta San
+Rafael, Registro Sindical
 Único 10.01.0573 617 154 771
 Pescadores artesanales
 no afiliados a las
@@ -36,11 +40,20 @@ Cerqueros de Chiloé A.G.,
 Registro de Asociaciones
 Gremiales 3532 1.217 304 1.521
 Sindicato de Armadores y
-Tripulantes Cerqueros de la Isla de Chiloé, Registro
+Tripulantes Cerqueros de la
+Isla de Chiloé, Registro
 Sindical Único 10.04.214 548 137 685
-Sindicato de Trabajadores Independientes Pescadores Artesanales Caleta San Rafael, Registro Sindical
+Sindicato de Trabajadores
+Independientes Pescadores
+Artesanales Caleta San
+Rafael, Registro Sindical
 Único 10.01.0573 1.559 390 1.949
-Pescadores artesanales no afiliados a las organizaciones de pescadores artesanales antes individualizadas, sea que estén afiliados a otras organizaciones o no integren
+Pescadores artesanales no
+afiliados a las organizaciones
+de pescadores artesanales
+antes individualizadas, sea
+que estén afiliados a otras
+organizaciones o no integren
 ninguna organización 260 65 325
 C) Pesquería artesanal de Jurel
 Organización Ene-Mar Abr-Jun Jul-Sep Oct-Dic Total
@@ -91,5 +104,5 @@ Las capturas efectuadas conforme la excepción establecida en el inciso anterior
 c) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados;
 d) Los excesos en la extracción de la fracción autorizada en el período respectivo se descontarán de la fracción autorizada para el periodo siguiente a la misma organización, y
 e) Los remanentes no capturados de la fracción autorizada en el período respectivo acrecentarán a la fracción autorizada para el período siguiente a la misma organización.
-5°-. Fíjase el día 30 de octubre de 2008, inclusive, como plazo fatal para que todas las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción establecido mediante decreto exento Nº240 de 2006, modificado mediante decreto exento Nº115 de 2008, ambos del Ministerio de Economía, Fomento y Reconstrucción, comuniquen por escrito a esta Subsecretaría el listado de oficial de los afiliados inscritos y de sus embarcaciones, en caso de los armadores, que participarán por la respectiva organización en el Régimen, o en su caso, las variaciones o modificaciones que en el número de pescadores o embarcaciones hayan experimentado las mismas.
+5°-. Fíjase el día 14 de noviembre de 2008, inclusive, como plazo fatal para que todas las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción establecido mediante decreto exento Nº240 de 2006, modificado mediante decreto exento Nº115 de 2008, ambos del Ministerio de Economía, Fomento y Reconstrucción, comuniquen por escrito a esta Subsecretaría el listado de oficial de los afiliados inscritos y de sus embarcaciones, en caso de los armadores, que participarán por la respectiva organización en el Régimen, o en su caso, las variaciones o modificaciones que en el número de pescadores o embarcaciones hayan experimentado las mismas.
 Para tales efectos, las organizaciones de pescadores artesanales antes indicadas deberán remitir una carta firmada por la directiva respectiva, acompañando los antecedentes indicados en el inciso 2° del artículo 7° del D.S. Nº296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento del Régimen Artesanal de Extracción establecido en el artículo 48 A de la Ley General de Pesca y Acuicultura.
