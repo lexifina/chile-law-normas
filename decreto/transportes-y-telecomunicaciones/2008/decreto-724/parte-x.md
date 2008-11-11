@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Telefónica Larga Distancia S.A., RUT Nº 96.551.670-0, con domicilio en Avenida Providencia Nº 127, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar un sistema de transmisión digital, mediante cable de fibra óptica, según se indica a continuación:
+NOTA: VER DIARIO OFICIAL DE 11.11.2008, PAGINA 7
+La zona de servicio y los plazos de inicio y término de las obras, así como para el inicio del servicio, se mantienen inalterables respecto de los autorizados mediante Decreto Supremo Nº 119 de 2008, del Ministerio de Transportes y Telecomunicaciones
+2. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
