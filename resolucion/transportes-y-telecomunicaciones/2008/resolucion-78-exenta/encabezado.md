@@ -1,0 +1,3 @@
+COMPLEMENTA SISTEMA TARIFARIO Y FIJA VALORES QUE INDICA
+Núm. 78 exenta.- Santiago, 7 de noviembre de 2008.- Vistos: El DFL Nº 10, de 1981, y el artículo Nº 5 del decreto supremo Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la resolución exenta Nº 520, de 1996, de la Contraloría General de la República; el acuerdo Nº 88/2008, adoptado por el Directorio de la Empresa de Correos de Chile, en la Sesión Décima Séptima Ordinaria, de fecha 25 de septiembre de 2008, y en uso de las atribuciones que me confiere la resolución Nº 1, de 2002, y la resolución exenta Nº 15, de 2006, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
