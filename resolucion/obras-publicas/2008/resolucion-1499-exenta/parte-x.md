@@ -1,0 +1,2 @@
+1º Levántase la revocación temporal de la autorización como organismo de inspección que afectaba a "Dastec S.A.", RUT 96.730.220-1, representada legalmente por don Mario Vásquez Echegoyen, CI 3.265.397-9, ambos con domicilio en Leonardo Da Vinci Nº 7569, comuna de Las Condes.
+2º La presente resolución deberá ser publicada en el Diario Oficial, en un plazo máximo de 15 días hábiles contados desde la fecha de notificación del presente documento, dicha publicación se hará a costa de "Dastec S.A."
