@@ -1,0 +1,3 @@
+1°.- Acéptase, la renuncia voluntaria presentada a su cargo, por don Selim Carrasco Lobo, R.U.T. N° 8.952.499-7, Directivo, Secretario Regional Ministerial de Obras Públicas de la XI Región de Aysén, Grado 3° EUS., de la planta de la Subsecretaría de Obras Públicas, con residencia en Coyhaique, a contar del 23 de julio de 2008.
+2º.- Establécese, que el funcionario precedentemente indicado no se encuentra sometido a Sumario Administrativo.
+3°.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon XI Región de Aysén, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás Servicios que correspondan.

@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA PRESENTADA POR DON SELIM CARRASCO LOBO AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS DE LA XI REGIÓN DE AYSÉN
+Núm. 660.- Santiago, 29 de agosto de 2008.- Vistos: La renuncia voluntaria adjunta; lo dispuesto en el Art. Nº 147°, del DFL. N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; en el DFL. N° 291, de 1993, que fija el texto actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional y en uso de las facultades que me confiere el DFL. MOP. N° 850, de 1997,
+Decreto :
