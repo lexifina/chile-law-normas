@@ -1,0 +1,1 @@
+Desígnase, a contar de esta fecha, como Ministra de Salud Suplente, a doña Jeanette Vega Morales (6.441.949-8), actual Subsecretaria de Salud Pública, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
