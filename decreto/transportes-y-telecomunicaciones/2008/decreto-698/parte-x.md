@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Peñaflor, señal distintiva XQJ-004, individualizada en la letra e) de los Vistos, cuyo titular era la Sociedad de Desarrollo Creativo y Cultural Sin Fronteras Limitada.
