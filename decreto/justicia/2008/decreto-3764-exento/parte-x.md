@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Antonio Farré Azorín", con domicilio en la provincia del Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de octubre de 2007 y 17 de junio de 2008, ambas otorgadas en la Notaría Pública de Coquimbo, de don Mariano Torrealba Ziliani.
