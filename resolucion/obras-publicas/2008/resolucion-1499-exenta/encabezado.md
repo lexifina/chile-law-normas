@@ -1,0 +1,8 @@
+LEVANTA REVOCACIÓN TEMPORAL A "DASTEC S.A.", EN LOS TÉRMINOS QUE SE INDICA
+Núm. 1.499 exenta.- Santiago, 29 de septiembre de 2008.- Vistos: Lo dispuesto en la ley Nº 18.410 de 1985, Orgánica de la Superintendencia de Electricidad y Combustibles; las resoluciones exentas Nº 642, de 1988; Nº 709, de 1998 y Nº 1.684, de 2001, todas de la Superintendencia de Electricidad y Combustibles, y la resolución exenta Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+1º Que, mediante la resolución exenta Nº 32, de 1998 y Nº 1.485, de 1999, esta Superintendencia autorizó a Dastec S.A. como laboratorio o entidad de certificación en el marco de la resolución exenta SEC Nº 1.120, que "Establece requisitos para efectuar la certificación periódica de estanques enterrados de combustibles líquidos en servicio." y para ejecutar el protocolo PC-113 sobre "Hermeticidad de cañerías anexas a estanques enterrados de combustibles líquidos, en servicio".
+2º Que, mediante resolución exenta Nº 789, de 12 de junio de 2007, esta Superintendencia revocó temporalmente la autorización como Organismo de Inspección a la empresa Dastec S.A., por las razones allí señaladas.
+3º Que, en el resuelvo 2º de la resolución exenta señalada en el Considerando precedente, se estableció que dicha revocación regiría hasta que la empresa Dastec S.A. renovara su acreditación ante el Instituto Nacional de Normalización (INN) para los productos autorizados por esta Superintendencia.
+4º Que, a través de carta ingreso SEC Nº 11651, la empresa Dastec S.A. informó a SEC, que el INN levantó la suspensión de acreditación que regía sobre aquélla.
+Resuelvo:
