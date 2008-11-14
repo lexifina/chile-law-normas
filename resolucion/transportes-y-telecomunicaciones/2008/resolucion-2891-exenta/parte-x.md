@@ -1,0 +1,6 @@
+1. Establézcase, a contar del 1 de noviembre de 2008 restricciones a la circulación en el túnel T-1 de la vía denominada Camino La Pólvora para los vehículos motorizados que transporten carga y/o residuos peligrosos.
+2. El horario restringido para este tipo de carga será el comprendido entre las 05:00 horas y las 23:00 horas de cada día.
+3. La circulación de este tipo de transporte podrá ser unidireccional o en convoy espaciado, unidireccional o en ambos sentidos, segregados por clases según la Norma Chilena NCh 382/Of. 98, velando en todo momento por la compatibilidad entre las cargas transportadas de acuerdo a lo indicado en el artículo 9 y siguientes del D.S. 298/94 del Ministerio de Transportes y Telecomunicaciones.
+4. El tránsito por el túnel T-1 del Camino La Pólvora de los vehículos motorizados destinados al transporte del tipo de carga que se regula con la presente resolución, estará supervisado por la autoridad correspondiente conforme a la normativa vigente.
+5. La Secretaría Regional podrá previo informe técnico, autorizar fundadamente y en casos excepcionales, la circulación de camiones con algún tipo determinado de carga peligrosa en horario distinto al regulado por la presente resolución.
+6. Carabineros de Chile, inspectores fiscales y municipales serán los encargados de fiscalizar el cumplimiento de la presente resolución.
