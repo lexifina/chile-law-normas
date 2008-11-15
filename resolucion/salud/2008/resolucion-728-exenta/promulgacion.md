@@ -1,0 +1,2 @@
+Anótese y publíquese.- María Soledad Barría Iroumé, Ministra de Salud.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Pedro Crocco Abalos, Subsecretario de Salud Pública Subrogante.
