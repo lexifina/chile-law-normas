@@ -34,11 +34,14 @@ Selenio mcg 25 17,5
 5º.- Los siguientes productos no podrán fortificarse o enriquecerse con vitaminas y minerales:
 .- Fórmulas lácteas, postres de leche, bebidas lácteas y sustitutos lácteos en los que las proteínas de leche representen menos del 35% de las proteínas totales del extracto seco.
 .- Productos de confitería y similares, tales como chocolates, bombones, caramelos, chicles, galletas y helados.
-.- Confituras y similares tales como dulces, jaleas y frutas confitadas.
+.- Confituras y similares tales como dulces, jaleas
+y frutas confitadas.
 .- Azúcar, miel, jarabe.
 .- Bebidas analcohólicas carbonatadas.
-.- Té, café, hierba mate e infusiones de agrado en base a hierbas aromáticas.
-.- Especias, condimentos y salsas. .- Encurtidos.
+.- Té, café, hierba mate e infusiones de agrado en
+base a hierbas aromáticas.
+.- Especias, condimentos y salsas.
+.- Encurtidos.
 .- Farináceos para cóctel.
 .- Frutas procesadas.
 .- Carnes, productos cárnicos, pescados y mariscos.
@@ -58,7 +61,7 @@ vitamina B12
 9º.- El control de la fortificación de alimentos con vitaminas y minerales se hará mediante un plan de inspección que contempla una muestra compuesta constituida de cinco alícuotas del producto seleccionadas al azar, analizada por triplicado. A tal efecto se utilizarán los métodos de análisis del Instituto de Salud Pública de Chile, laboratorio nacional de referencia en estas materias.
 10º.- Como bases de referencia para la fortificación o enriquecimiento de productos alimenticios en Chile, se utilizará la siguiente tabla:
 Dosis diaria de referencia (DDR) para adultos y niños mayores de 4 años de edad, utilizados en el etiquetado nutricional de alimentos en Chile
-Energía kcal 2300
+Energía kcal 2000
 Proteínas g 50
 Vitamina A mcg ER1 800
 Vitamina D mcg 2 5
@@ -82,11 +85,7 @@ Zinc mg 15
 Cobre mg* 2
 Selenio mcg* 70
 Cromo+3 mcg** 35
-1 ER = Equivalente de retinol
-2 Expresado como mcg de tocoferol
-3 ET = Equivalente de alfa tocoferol
-4 EN = Equivalentes de niacina
-Ref. Directrices del Codex sobre etiquetado
+1 ER = Equivalente de retinol 2 Expresado como mcg de tocoferol 3 ET = Equivalente de alfa tocoferol 4 EN = Equivalentes de niacina Ref. Directrices del Codex sobre etiquetado
 nutricional. Rev 1 (1993), excepto en
 aquellos nutrientes que muestran
 asteriscos: *, **
