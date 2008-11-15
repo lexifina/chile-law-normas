@@ -1,0 +1,3 @@
+Anótese, comuníquese y transcríbase a Alcaldía, Administrador Municipal, Dirección de Control, Dirección Asesoría Jurídica, Secpla, Dirección de Obras Municipales, Dirección de Administración y Finanzas, Asesoría Urbana y pasen estos antecedentes al Concejo Municipal y a Secretaría Municipal, para conocimiento y fines correspondientes.
+Archívense los originales en el Municipio y envíense copias oficiales al Conservador de Bienes Raíces de Melipilla, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y a la Secretaría Regional Ministerial de ese mismo Ministerio.
+Fernando Pérez Villagrán, Alcalde.- Jorge Guaico Madrid, Secretario Municipal.
