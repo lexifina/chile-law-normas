@@ -1,0 +1,1 @@
+Artículo único.- Suspéndase, en el área marítima de la III Región, entre el 1 de noviembre de 2008 y el 30 de noviembre de 2008, ambas fechas inclusive, la veda biológica sobre el recurso Pulpo (Familia Octopodidae), establecida en el DS Nº 254 de 2000, del Ministerio de Economía, Fomento y Reconstrucción.
