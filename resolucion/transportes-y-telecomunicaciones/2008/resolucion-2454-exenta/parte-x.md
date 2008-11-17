@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 1.- del Resuelvo de la resolución exenta Nº 2.092, de 23 de septiembre de 2008, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de sustituir la expresión: "Av. Apóstol Santiago" por: "Bravo de Saravia".
+2.- La presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
