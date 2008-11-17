@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA MUNICIPAL SOBRE CONDICIONES GENERALES PARA DETERMINAR LAS TARIFAS DE ASEO, EXENCIONES TOTALES Y PARCIALES
+Sección 1ª Núm. 2.319.- Lo Barnechea, 12 de noviembre de 2008.- Vistos y teniendo presente:
+El Acuerdo Nº 2.700, adoptado por el Concejo Municipal en su Sesión Ordinaria Nº 617, de 2 de septiembre de 2008, que aprueba las modificaciones al Título Segundo de la Ordenanza Municipal sobre Condiciones Generales para Determinar las Tarifas de Aseo, Exenciones Totales y Parciales, contenidas en el decreto Sección 1ª. Nº 494, de 13 de mayo de 1996; su modificación promulgada mediante el decreto Sección 1ª. Nº 1.833, de 31 de octubre de 2006; lo dispuesto en los artículos 3º, letra f); 4º, letra c); 12, 63, letra i) y 65, letra k) de la Ley Nº18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
