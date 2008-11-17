@@ -1,0 +1,4 @@
+1.- Apruébase el acuerdo de disolución y cancélase la personalidad jurídica concedida a la entidad denominada "Coordinadora Nacional del Adulto Mayor", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, que cuenta con personalidad jurídica concedida por este Ministerio, mediante decreto supremo de Justicia Nº 1.186, de fecha 8 de octubre de 1993.
+2.- Destínanse los bienes y el patrimonio de la entidad disuelta a la entidad denominada
+"Fundación de Beneficencia Hogar de Cristo", entidad que cuenta con personalidad jurídica concedida mediante decreto supremo de Justicia Nº 1.688, de fecha 9 de abril de 1945.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana de Santiago y al Intendente de la Región Metropolitana, de conformidad a lo dispuesto en el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
