@@ -1,0 +1,8 @@
+MODIFICA DELEGACIÓN DE FACULTADES QUE INDICA
+Santiago, 3 de noviembre de 2008.- Hoy se decretó lo que sigue:
+Núm. 450 exento.- Visto: Lo dispuesto en el artículo 41 del D.F.L 1/19.653, de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 18.989, de 1990, Orgánica del Ministerio de Planificación; en el artículo 3º de la ley Nº 19.880; en el decreto exento Nº 0188, de 2006, del Ministerio de Planificación, y en la resolución Nº 520, de 1996, de la Contraloría General de la República.
+Considerando:
+Que a través del decreto exento Nº 188, de 2006, del Ministerio de Planificación, y en conformidad con el ordenamiento jurídico, se delegaron en los Secretarios Regionales Ministeriales de Planificación y Coordinación el ejercicio de facultades relacionadas con el Sistema de Protección Social denominado Chile Solidario, establecido por la ley Nº 19.949.
+Que sin perjuicio de la necesidad de hacer efectiva la desconcentración territorial y expedito el desempeño de las funciones previamente referidas, el Ministerio de Planificación requiere ejercer la facultad que le permite celebrar convenios con otras Carteras de Gobierno en forma exclusiva.
+Que el artículo 41 de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado establece en su letra e) que la delegación será esencialmente revocable, y en su párrafo segundo, que para que el delegante pueda ejercer las competencias que ha delegado requiere previamente revocar la delegación respectiva,
+Decreto:
