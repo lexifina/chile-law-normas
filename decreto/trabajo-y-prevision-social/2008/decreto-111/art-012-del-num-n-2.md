@@ -1,0 +1,1 @@
+Artículo 12º. Los funcionarios nominados para realizar los cursos de formación integral de Peritos Tasadores y de perfeccionamiento técnico a que se refiere el Artículo 4º se conscomisión de servicio para todos los efectos legales.

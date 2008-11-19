@@ -1,0 +1,1 @@
+1.- Derógase el decreto supremo Nº 90, de 11 de noviembre de 2004 del Ministerio del Trabajo y Previsión Social, sobre Reglamento de Funcionamiento de la Escuela de Tasadores de la Dirección General del Crédito Prendario;
