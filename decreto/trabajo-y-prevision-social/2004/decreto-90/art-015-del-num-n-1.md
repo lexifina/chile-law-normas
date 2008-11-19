@@ -1,1 +1,0 @@
-Artículo 15. Los gastos que demande el funcionamiento de la Escuela de Tasadores, en la formación integral y/o perfeccionamiento técnico de los funcionarios, se imputarán con cargo al presupuesto vigente de la institución.".
