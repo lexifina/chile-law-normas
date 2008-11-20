@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada 'Fundación La Providencia Alfonso Larraín Rozas', con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de diciembre de 2007 y 29 de mayo de 2008, otorgadas ante la Notario Público de Santiago, doña Antonieta Mendoza Escalas.
