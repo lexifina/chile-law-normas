@@ -1,0 +1,1 @@
+Artículo séptimo. El proceso de encasillamiento del personal a que se refieren los artículos precedentes, se efectuará por Resolución del Director del Servicio de Salud, dentro del plazo de 180 días contados desde la fecha de publicación del presente Decreto con Fuerza de Ley.
