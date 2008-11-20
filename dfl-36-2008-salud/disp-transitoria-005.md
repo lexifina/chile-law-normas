@@ -1,0 +1,1 @@
+Artículo quinto. El proceso de encasillamiento en las plantas de técnicos, administrativos y auxiliares se efectuará de conformidad a lo establecido en las letras a) y b) del inciso primero del artículo tercero transitorio de la Ley N° 20.209.
