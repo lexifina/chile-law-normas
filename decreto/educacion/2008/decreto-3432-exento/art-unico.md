@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto exento de Educación N° 2.440, de 28 de julio de 2008, por lo que se deja sin efecto la calidad de Monumento Histórico del edificio de la Ex Compañía de Tabacos de Chile, ubicado en la calle Colón N° 2572, de la Comuna y Provincia de Valparaíso, V Región de Valparaíso.
