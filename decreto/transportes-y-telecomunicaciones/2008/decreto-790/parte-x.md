@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para las localidades de María Elena y Pedro de Valdivia, señal distintiva XQA-56, individualizada en la letra e) de los Vistos, cuyo titular era la Sociedad Química y Minera de Chile S.A., R.U.T. Nº 93.007.000-9.
