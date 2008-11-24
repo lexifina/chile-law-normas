@@ -1,0 +1,3 @@
+Artículo tercero: La concesionaria deberá realizar las siguientes inversiones: Primera Etapa: Levantamiento Geológico Regional US$30.000.- (treinta mil dólares); Levantamiento Magneto Telúrico US$15.000.- (quince mil dólares); Levantamiento TEM US$20.000.- (veinte mil dólares); Estudios Ambientales Preliminares US$10.000.- (diez mil dólares); Ingeniería Conceptual Uso de Energía US$25.000.-
+(veinticinco mil dólares). Segunda Etapa: Dos pozos exploratorios de diamantina para mediciones de gradiente y calidad de fluidos US$250.000.-
+(doscientos cincuenta mil dólares). Total de inversiones comprometidas US$350.000.- (trescientos cincuenta mil dólares), en un plazo de dos años.
