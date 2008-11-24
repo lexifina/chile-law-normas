@@ -1,0 +1,2 @@
+Artículo único: Promúlgase el Protocolo entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos Mexicanos por el que se Adiciona el Capítulo de Compras del Sector Público al Tratado de Libre Comercio celebrado entre ambos Estados, suscrito en Ciudad de México el 28 de agosto de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
+El Anexo del Protocolo se publicará en la forma establecida en la ley 18.158.
