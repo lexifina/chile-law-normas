@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organizacion No Gubernamental de Desarrollo Ramal Talca-Constitución", que podrá usar también el nombre de "O.N.G. Ramal Talca-Constitución", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2807, con fecha 13 de junio de 2008, ante el Notario Público de Talca, don Héctor Bobadilla Toledo, Suplente del Titular don Ignacio Vidal Domínguez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
