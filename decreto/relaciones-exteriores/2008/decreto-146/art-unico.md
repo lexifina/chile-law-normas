@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia sobre Cooperación en la Exploración y Utilización del Espacio Ultraterrestre para Fines Pacíficos y su Anexo, suscrito en Santiago, el 19 de noviembre de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
