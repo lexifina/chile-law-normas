@@ -1,0 +1,1 @@
+Compleméntese la resolución Nº 2.147, de 2002, que Instituye el Reconocimiento de Aplicadores de Plaguicidas ante el Servicio Agrícola y Ganadero, en cuanto a lo indicado en el punto 3, en el sentido de prorrogar este reconocimiento hasta el 30 de septiembre de 2010, inclusive, para aquellos que se encontraren vencidos.
