@@ -1,0 +1,9 @@
+ESTABLECE PROCEDIMIENTO PARA LA AUTORIZACIÓN DE ORGANISMOS QUE EFECTÚEN VERIFICACIONES O CALIBRACIONES DE MEDIDORES DE ENERGÍA ELÉCTRICA
+Núm. 1.782 exenta.- Santiago, 17 de noviembre de 2008.- Visto: La ley N°18.410 de 1985, Orgánica de esta Superintendencia; el Decreto Supremo N° 327, de 1997, del Ministerio de Economía, Fomento y Reconstrucción, que fija reglamento de la ley general de servicios eléctricos; y la Resolución N° 520/96, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+lº Que mediante el Decreto Supremo N° 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, se derogó el Decreto Supremo N° 399, de 1985, del mismo Ministerio, a través del cual se autorizaba a Organismos para efectuar las verificaciones o calibraciones de medidores de energía eléctrica.
+2° Que mediante la Resolución Exenta N° 262, de fecha 21.02.2008, se otorgó un plazo de 6 meses para que todos los Organismos de Certificación y/o Laboratorios de Ensayos, autorizados en conformidad al Decreto Supremo N° 399, cuenten con una autorización otorgada por esta Superintendencia de acuerdo a los requisitos establecidos en el Decreto Supremo N° 298 de 2005, ya citado.
+3° Que a esta fecha no existen Organismos autorizados para efectuar las verificaciones o calibraciones de medidores de energía eléctrica, establecidas en los artículos 124° y 125° del Decreto Supremo N° 327, de 1997, del Ministerio de Minería.
+4° Que a la fecha no existen requisitos específicos en la normativa vigente para autorizar a organismos como los señalados en el Considerando precedente ni se han dictado los correspondientes protocolos de verificación o calibración de medidores de energía eléctrica.
+5° Las facultades que confiere el artículo 7 letra e) en relación con los numerales 14 y 16 del artículo 3° de la Ley N° 18.410,
+Resuelvo:
