@@ -6,8 +6,8 @@ Trabajadores
 Independientes
 Pescadores 05.01.462 8,312 8,312 16,624
 Muelle Sud Americana
-Cuota Residual 1729,058 1729,058 3458,117
-Total 1947,370 1947,370 3894,741
+Cuota Residual 1504,058 1504,058 3008,117
+Total 1512,370 1512,370 3024,741
 Organizaciones de
 la VIII Región
 Norte RSU/RGA Ene-Jun Jul-Dic Total
