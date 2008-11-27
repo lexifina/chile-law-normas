@@ -1,0 +1,1 @@
+Artículo tercero.- En el evento que transcurrido el plazo indicado en el artículo segundo precedente existieran saldos o remanentes de los contingentes que se indican en el artículo primero del presente decreto respecto de los países mencionados, dichos saldos o remanentes podrán ser libremente importados dentro del año calendario, desde cualquier origen.
