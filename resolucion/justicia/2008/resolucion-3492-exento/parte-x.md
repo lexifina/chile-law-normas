@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Juvenil Nuestro Espacio", que también podrá usar el nombre de "NE" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2.519, con fecha 28 de mayo de 2008, ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
