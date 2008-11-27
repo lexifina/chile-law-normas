@@ -1,0 +1,1 @@
+Artículo único.- Reemplázase en la letra d) del inciso primero, del artículo 7 bis del decreto supremo Nº 793, de 2004, del Ministerio de Hacienda, la expresión "$2.326.700.000 (dos mil trescientos veintiséis millones setecientos mil pesos)" por "$32.826.700.000 (treinta y dos mil ochocientos veintiséis millones setecientos mil pesos)".
