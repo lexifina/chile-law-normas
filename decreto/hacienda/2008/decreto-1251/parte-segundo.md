@@ -1,0 +1,1 @@
+Artículo segundo.- Los contingentes arancelarios señalados en el artículo primero deberán ser utilizados en la importación de las mercancías a que se refieren, antes del día 1 de octubre de cada año, en la forma y condiciones que señale el Servicio Nacional de Aduanas, de acuerdo con lo establecido en el artículo 3º de la ley Nº 19.897.
