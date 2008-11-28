@@ -1,0 +1,1 @@
+Artículo Séptimo.- Para el cumplimiento de lo dispuesto en el artículo 17 de la ley N° 18.091, el Decreto Supremo que fija el porcentaje de la asignación para el año 2009, producirá efectos a contar de la fecha de inicio de funciones del Instituto Nacional de Propiedad Industrial establecida en el artículo quinto transitorio del presente decreto con fuerza de ley.
