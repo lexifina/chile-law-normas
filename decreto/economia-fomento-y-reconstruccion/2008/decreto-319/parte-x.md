@@ -1,0 +1,1 @@
+Nómbrase, como miembro titular del Tribunal de Propiedad Industrial, a contar del 1 de noviembre de 2008 y por un periodo de tres años, a doña María Elizabeth Matas Sotomayor, RUT Nº 4.485.401-5, quien, por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
