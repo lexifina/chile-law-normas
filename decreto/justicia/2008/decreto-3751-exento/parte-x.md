@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Acondroplasia Chile", con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 12 de junio de 2008, otorgada ante el Notario Público de Temuco, don Juan Antonio Loyola Opazo.
