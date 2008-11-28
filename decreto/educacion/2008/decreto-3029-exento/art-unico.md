@@ -1,0 +1,2 @@
+Artículo único: Fíjanse los límites del Monumento Histórico Iglesia Catedral San Marcos de Arica, de la Región de Arica y Parinacota, declarado por decreto supremo de Educación Nº 602, de 04 de octubre de 1984, que corresponde a parte de la manzana que se ubica entre las calles Bolognesi por el Norte, fondo de predio por el Sur, calle San Marcos por el Este y calle 7 de Junio por el Oeste.
+El área protegida tiene una superficie aproximada de 4.610m2, como se grafica en el polígono con las letras A-B-C-D-A, del plano adjunto, que forma parte del presente decreto.
