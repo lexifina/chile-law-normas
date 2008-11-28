@@ -1,1 +1,0 @@
-Apruébase el formulario Declaración de Moneda, cuyo formato se adjunta a la presente resolución, que debe ser llenado por toda persona que salga del país, para informar a la Aduana sobre el porte o transporte de dinero o documentos negociables al portador, cuando su monto sea superior a los 10.000 dólares de los Estados Unidos de América o su equivalente en otras monedas.
