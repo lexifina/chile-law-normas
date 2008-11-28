@@ -1,0 +1,3 @@
+NOMBRA MIEMBRO TITULAR DEL TRIBUNAL DE PROPIEDAD INDUSTRIAL
+Núm. 319.- Santiago, 5 de septiembre de 2008.- Visto: Lo dispuesto en el artículo 32º Nº 10 de la Constitución Política de la República de Chile; en el Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda; la ley Nº 19.039, especialmente su artículo 17º bis C; la transcripción del acta Nº 169-2008 de la Exma. Corte Suprema, de 8 de agosto de 2008, y la resolución Nº 520, de 1996, de la Contraloría General de la República, y sus modificaciones, y los demás antecedentes que se han tenido a la vista,
+Decreto:
