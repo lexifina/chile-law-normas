@@ -1,0 +1,2 @@
+Artículo Primero.- Traspásanse, para ser encasillados sin solución de continuidad, como titulares en los cargos del Instituto Nacional de Propiedad Industrial creados en el ar-tículo 1 del presente decreto con fuerza de ley, a los funcionarios titulares de planta del Departamento de Propiedad Industrial de la Subsecretaría de Economía, Fomento y Reconstrucción. El traspaso del personal que a continuación se indica, se realizará, de acuerdo a la letra b) de la segunda disposición transitoria de la ley Nº 20.254.
+VER DIARIO OFICIAL DE 28.11.2008, PÁGINA 5

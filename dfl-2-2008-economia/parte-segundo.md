@@ -1,0 +1,2 @@
+Artículo Segundo.- Traspásanse, para que sean contratados sin solución de continuidad, por el Instituto Nacional de Propiedad Industrial, a los funcionarios a contrata del Departamento de Propiedad Industrial de la Subsecretaría de Economía, Fomento y Reconstrucción que se señalan a continuación, asimilados a la planta y grado que respecto a cada uno se indica, de acuerdo a la letra b) de la segunda disposición transitoria de la ley Nº 20.254.
+VER DIARIO OFICIAL DE 28.11.2008, PÁGINA 5
