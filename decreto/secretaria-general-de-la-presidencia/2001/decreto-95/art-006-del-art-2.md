@@ -33,3 +33,5 @@ fluctuaciones de niveles;
 ñ) las alteraciones que pueda generar sobre otros elementos naturales y/o artificiales del medio ambiente la introducción al territorio nacional de alguna especie de flora o de fauna; así como la introducción al territorio nacional, o uso, de organismos modificados genéticamente o mediante otras técnicas similares;
 o) la superficie de suelo susceptible de perderse o degradarse por erosión, compactación o contaminación;
 p) la diversidad biológica presente en el área de influencia del proyecto o actividad, y su capacidad de regeneración.
+q) La superficie o volumen de un glaciar susceptible
+de modificarse.
