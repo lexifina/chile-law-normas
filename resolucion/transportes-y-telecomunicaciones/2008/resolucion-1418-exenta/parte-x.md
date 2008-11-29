@@ -1,0 +1,3 @@
+1) Fíjase para el año 2009 en cinco mil minutos el nivel de consumo mensual promedio para los efectos de los planes de alto consumo definidos en el artículo 2º del decreto supremo Nº 742, de 24 de diciembre del año 2003, del Ministerio de Transportes y Telecomunicaciones.
+2) La presente resolución regirá el período comprendido entre el 1º de enero del año 2009 hasta el 31 de diciembre del año 2009.
+3) La resolución exenta Nº 1.443, de 21 de noviembre de 2007, de la Subsecretaría de Telecomunicaciones, que fija el nivel de consumo mensual promedio para la oferta de planes de alto consumo para el año 2008, regirá hasta el 31 de diciembre del año 2008.
