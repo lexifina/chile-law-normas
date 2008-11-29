@@ -1,0 +1,1 @@
+Artículo 2° Ter.- No obstante lo dispuesto en los artículos anteriores, en el caso de aquellos ejemplares cuyo comportamiento agresivo provoque grave e inminente riesgo para la vida, integridad física y salud humana, la Subsecretaría podrá, mediante Resolución, autorizar la caza del respectivo ejemplar; la que deberá efectuarse en los términos que la misma indique.
