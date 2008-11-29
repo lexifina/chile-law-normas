@@ -1,6 +1,6 @@
 Artículo 3.- Los proyectos o actividades susceptibles de causar impacto ambiental, en cualesquiera de sus fases, que deberán someterse al Sistema de Evaluación de Impacto Ambiental, son los siguientes:
 a) Acueductos, embalses o tranques y sifones que deban someterse a la autorización establecida en el artículo 294 del Código de Aguas.
-Presas, drenaje, desecación, dragado, defensa o alteración, significativos, de cuerpos o cursos naturales de aguas. Se entenderá que estos proyectos o actividades son significativos cuando se trate de:
+Presas, drenajes, desecación, dragado, defensa o alteración, significativos, de cuerpos o cursos naturales de aguas, incluyendo a los glaciares que se encuentren incorporados como tales en un Inventario Público a cargo de la Dirección General de Aguas. Se entenderá que estos proyectos o actividades son significativos cuando se trate de:
 a.1. Presas cuyo muro tenga una altura igual o
 superior a cinco metros o que generen un
 embalse con una capacidad igual o superior
@@ -53,6 +53,9 @@ o cursos, o actividades que impliquen
 un cambio de trazado de su cauce, o la
 modificación artificial de su sección
 transversal, todas de modo permanente.
+a.5. La ejecución de obras o actividades que
+impliquen alteración de las características
+del glaciar.
 b) Líneas de transmisión eléctrica de alto voltaje y sus subestaciones.
 Se entenderá por líneas de transmisión eléctrica de alto voltaje aquellas líneas que conducen energía eléctrica con una tensión mayor a veintitrés kilovoltios (23 kV).
 Asimismo, se entenderá por subestaciones de líneas de transmisión eléctrica de alto voltaje aquellas que se relacionan a una o más líneas de transporte de energía eléctrica, y que tienen por objeto mantener el voltaje a nivel de transporte.
@@ -439,8 +442,8 @@ lagunas de estabilización, o cuyos
 efluentes tratados se usen para el riego
 o se infiltren en el terreno, o que den
 servicio de tratamiento a residuos
-provenientes de terceros, o que traten
 efluentes con una carga contaminante media
+provenientes de terceros, o que traten
 diaria igual o superior al equivalente a
 las aguas servidas de una población de
 cien (100) personas, en uno o más de los
