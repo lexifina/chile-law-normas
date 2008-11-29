@@ -5,4 +5,5 @@ Considerando:
 2. Que la permanencia de poblaciones ganaderas en campos de pastoreo cordillerano de zonas fronterizas, limítrofes con territorios de países con diferente condición sanitaria que Chile, y la trashumancia de ganado hacia tales zonas, genera riesgo de introducción de enfermedades exóticas al territorio nacional.
 3. Que por tanto resulta necesario y procedente establecer los requisitos a que quedará sujeto el uso pecuario de estos campos de pastoreo de zonas fronterizas limítrofes.
 Resuelvo:
-REQUISITOS PARA EL USO DE CAMPOS DE PASTOREO DE PRE Y ALTA CORDILLERA
+REQUISITOS PARA EL USO DE CAMPOS DE PASTOREO
+DE PRE Y ALTA CORDILLERA
