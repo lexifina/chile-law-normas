@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Social y Cultural "Ser"", que podrá usar también el nombre de "O.N.G. "SER"", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 472-2008, con fecha 27 de junio de 2008, ante el Notario Público de Santiago, don Bernardo Hojman Pezoa.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
