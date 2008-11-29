@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Silaco Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de abril, 11 de junio y 27 de agosto de 2008, otorgadas ante los Notarios Públicos de Santiago, don Jaime Morandé Orrego, la primera y la segunda, y don Julio García Encina, suplente del titular don Jaime Morandé Orrego, la tercera.
