@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Centro Comunitario Provincial de Talca", la que también podrá usar el nombre de "Corporación de Desarrollo Cencoprota", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que den testimonio las escrituras públicas de fechas 22 de marzo y 20 de julio de 2006 y 26 de febrero de 2008, otorgadas ante el Notario Público de Talca, don Héctor Manuel Ferrada Escobar.
