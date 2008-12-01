@@ -1,0 +1,3 @@
+1.- Déjese sin efecto la resolución Nº 5.180, de fecha 11.10.2006, de la Dirección Nacional de Aduanas.
+2.- Apruébase el formulario "Declaración de Dinero art. 4º ley 19.913", con un formato "desde" y "hacia el país" adjunto a la presente resolución, el que deberá ser procesado para toda aquella persona que salga o ingrese al país y que informe al Servicio de Aduanas sobre el porte o transporte de dinero o documentos negociables al portador, cuando su monto sea superior a los 10.000 dólares de los Estados Unidos de América o su equivalente en otras monedas.
+3.- La presente resolución entrará en vigencia a contar del 01.12.2008.
