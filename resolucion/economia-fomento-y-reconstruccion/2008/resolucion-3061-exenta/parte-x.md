@@ -1,0 +1,3 @@
+1º.- Rectifíquese el numeral 1º de la resolución exenta Nº2.832 de 2008, de esta Subsecretaría, que modificó la distribución de la fracción artesanal de pesquería de Anchoveta Engraulis ringens y Sardina común Clupea bentincki en la VIII Región, sometidas al Régimen Artesanal de Extracción por unidad de asignación organizaciones de pescadores artesanales o unidad de asignación individual, en el sentido de indicar que la asignación para el recurso Anchoveta de la embarcación artesanal "Don Boris" (RPA 923213) es la que se indica a continuación, y no como allí se indica;
+A) Pesquería artesanal de Anchoveta
+VER DIARO OFICIAL DE 02.12.2008, PÁGINA 3
