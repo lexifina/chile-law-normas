@@ -1,0 +1,1 @@
+segundo del artículo 2º será aplicable a contar de la fecha de publicación del presente reglamento, respecto de aquellos funcionarios que ya hubiesen cumplido las edades a que se refiere el artículo 1º a esa misma fecha o que las cumplan dentro del semestre correspondiente a la referida publicación, sin perjuicio de lo dispuesto en el artículo 5º.
