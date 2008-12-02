@@ -1,0 +1,3 @@
+1.- Modifícase el numeral 1º.- de la resolución exenta Nº 3.790 de 2007, modificada mediante resoluciones exentas Nº 1.203, Nº 1.214, Nº 2.732 y Nº 3.037, todas de 2008, de esta Subsecretaría, que estableció la distribución de la fracción artesanal de la pesquería artesanal Merluza común Merluccius gayi de las áreas sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período enero-diciembre de 2008, en el sentido de reemplazar la cuota residual autorizada al Área Centro de la V Región, por la siguiente:
+VER DIARO OFICIAL DE 02.12.2008, PÁGINA
+2.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
