@@ -1,0 +1,6 @@
+1. Modifícanse las dos (2) concesiones de Radiodifusión Sonora en Frecuencia Modulada, que a continuación se señalan:
+VER DIARIO OFICIAL DE 02.12.2008, PÁGINA 11
+Cuyos titulares son las sociedades Comunicaciones Sofía Limitada, RUT N° 78.966.560-5, y Sociedad de Radiodifusión Cordillera FM Limitada, RUT N° 78.722.600-0, respectivamente, según consta en los decretos supremos indicados en la letra e) de los Vistos, en el sentido que el nuevo titular es la sociedad Alborada S.A., R.U.T. Nº 96.657.860-2, con domicilio en calle Carlos Ossandon N° 1895, comuna de La Reina, Región Metropolitana.
+2. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+3. El presente decreto de modificación debe publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde su notificación al nuevo titular. La no publicación de éste dentro del plazo indicado, producirá la extinción de dicho acto administrativo por el solo ministerio de la ley sin necesidad de declaración alguna, de conformidad a lo previsto en el inciso final del artículo 23° de la ley.
+4. Es obligación de la nueva concesionaria, el conocimiento y cumplimiento de las disposiciones de la Ley, Reglamentos, Normas Técnicas y modificaciones, en lo que le sean aplicables.
