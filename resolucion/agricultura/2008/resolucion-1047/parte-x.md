@@ -1,0 +1,2 @@
+1. Declárase libre de la Mosca del Mediterráneo, Ceratitis capitata (Wied.), el área reglamentada de la comuna de Arica, provincia de Arica, Región de Arica y Parinacota, establecida por la resolución exenta Nº 640, de 2008, y suspéndase la disposición de medidas fitosanitarias establecidas para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Derógase la resolución exenta SAG de la Región de Arica y Parinacota Nº 640, de 2008, a contar del 22 de noviembre de 2008 y aplíquese lo establecido en la resolución de este Servicio Nº 3.513, de 1995.
