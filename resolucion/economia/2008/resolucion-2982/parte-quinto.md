@@ -1,0 +1,1 @@
+Artículo quinto: Plazo para resolver. Las solicitudes de inscripción serán resueltas dentro del plazo de 30 días, desde que se reúnan todos los antecedentes y se hayan cumplido con las diligencias necesarias para que los antecedentes se encuentren en estado de resolución.
