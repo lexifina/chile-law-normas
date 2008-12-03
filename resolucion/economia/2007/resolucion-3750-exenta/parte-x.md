@@ -6,7 +6,7 @@ del Puerto de San
 Antonio Asociación
 Gremial, Registro de
 Asociaciones Gremiales
-Nº 2510 12.072 1.420 710 14.202
+Nº 2510 11.702 0 0 11.702
 Pescadores artesanales
 no afiliados a las
 organizaciones de
@@ -23,7 +23,7 @@ del Puerto de San
 Antonio Asociación
 Gremial, Registro de
 Asociaciones Gremiales
-Nº 2510 2.811 330 165 3.306
+Nº 2510 2.306 0 0 2.306
 Pescadores artesanales
 no afiliados a las
 organizaciones de
