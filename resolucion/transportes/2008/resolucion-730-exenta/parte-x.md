@@ -1,0 +1,3 @@
+1.- Determínase para efectos de lo dispuesto en el artículo 6° del decreto supremo N° 212/92 del Ministerio de Transportes y Telecomunicaciones, el límite del radio urbano formado por la conurbación Talca - Maule, el que regirá exclusivamente para la cobertura de los servicios urbanos de transporte público remunerado de pasajeros que se presten en la ciudad de Talca.
+Los límites del radio urbano quedarán determinados por la poligonal que resulta de la unión de los puntos A hasta la L definidos en el punto 4° del considerando de esta resolución.
+2.- Déjase sin efecto la resolución exenta N° 27 de fecha 21 de junio de 1994 del Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule.
