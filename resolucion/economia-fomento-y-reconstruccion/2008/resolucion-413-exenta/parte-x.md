@@ -135,7 +135,7 @@ Sindicato de Trabajadores
 Independientes Pescadores
 Artesanales de Caleta
 Tumbes - Talcahuano, Registro
-Sindical Único 08.05.0057 4.654 5 4.659
+Sindical Único 08.05.0057 3.330 5 3.335
 Sindicato de Trabajadores
 Independientes Pescadores
 Artesanales Históricos de
@@ -209,7 +209,7 @@ Buzos, Pescadores Artesanales
 y Algueras y Actividades
 Conexas de las Caletas Tomé
 y Quichiuto, Registro
-Sindical Único 08.06.0043 4.174 5 4.179
+Sindical Único 08.06.0043 3.425 0 3.425
 Sindicato de Trabajadores
 Pescadores y Armadores
 Artesanales Independientes,
@@ -447,7 +447,7 @@ Artesanales y Algueras y
 Actividades Conexas de
 las Caletas Tomé y
 Quichiuto, Registro
-Sindical Único 08.06.0043 9.411 10 9.421
+Sindical Único 08.06.0043 8.901 0 8.901
 Sindicato de Trabajadores
 Pescadores y Armadores
 Artesanales Independientes,
@@ -455,10 +455,11 @@ Buzos Mariscadores y
 Actividades Conexas de
 Talcahuano, SIPARBUM,
 Registro Sindical
-Único 08.05.0400 5.129 6 5.135 D.O. 08.10.2008
+Único 08.05.0400 5.129 6 5.135
 Sindicatos de Pescadores
 Artesanales, Buzos,
-Mariscadores y Actividades Conexas " Marcelo Aravena
+Mariscadores y Actividades
+Conexas " Marcelo Aravena
 Thompson", Registro
 Sindical Único 08.05.0216 0,015 0,000 0,015
 Cuota Residual 3.719 4 3.723
