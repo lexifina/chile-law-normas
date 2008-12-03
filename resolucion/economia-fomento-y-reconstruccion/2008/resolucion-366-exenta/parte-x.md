@@ -13,7 +13,7 @@ Pescadores Artesanales
 y Armadores Cerqueros
 de Valdivia, Registro
 Sindical Único
-10.02.0409 6.872 808 404 8.084
+10.02.0409 8.667 1.086 409 10.162
 Sindicato de Pescadores
 y Armadores Artesanales
 Cerqueros de Valdivia,
@@ -24,7 +24,7 @@ Armadores Cerqueros de
 la Región de Los Ríos
 - ACER A.G., Registro
 de Asociación
-Gremial 3793 3.849 453 226 4.528
+Gremial 3793 4.219 1.873 936 7.028
 Pescadores artesanales
 no afiliados a las
 organizaciones de
@@ -41,12 +41,11 @@ Cerqueros de Valdivia
 ACERVAL A.G., Registro de
 Asociaciones Gremiales
 207-10 13.881 1.633 816 16.330
-Sindicato de Trabajadores
-Independientes Pescadores
+Sindicato de Trabajadores Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical Único
-10.02.0409 24.073 2.832 1.416 28.321
+10.02.0409 25.419 2.996 1.426 29.841
 Sindicato de Pescadores
 y Armadores Artesanales
 Cerqueros de Valdivia,
@@ -57,7 +56,7 @@ Armadores Cerqueros de
 la Región de Los Ríos
 - ACER A.G., Registro de
 Asociación Gremial
-3793 12.354 1.453 727 14.534
+3793 12.859 1.783 892 15.534
 Pescadores artesanales
 no afiliados a las
 organizaciones de
