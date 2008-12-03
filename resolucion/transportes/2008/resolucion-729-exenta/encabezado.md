@@ -1,0 +1,7 @@
+FIJA NÚMERO DE VARIANTES Y PORCENTAJES DE COINCIDENCIA Y DIVERGENCIA A LOS SERVICIOS DE LOCOMOCIÓN COLECTIVA URBANA DE LA REGIÓN DEL MAULE
+Núm. 729 exenta.- Talca, 29 de octubre de 2008.- Visto: Las facultades que me confiere el decreto supremo N° 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta N° 428 de fecha 7 de julio de 1997, del Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule;
+Considerando:
+1.- Que, el sostenido crecimiento urbano por extensión alcanzado en las principales ciudades de la Región ha incidido en la calidad y cobertura de los servicios de locomoción colectiva urbana.
+2.- Que, los servicios de transporte público de pasajeros están condicionados al cumplimiento de disposiciones reglamentarias las cuales deben ser actualizadas e implementadas de forma que mejoren la accesibilidad de los usuarios al sistema.
+3.- Que, existen peticiones de operadores del sistema de transporte público en el sentido de modificar las actuales regulaciones consignadas en el artículo 9° del DS N° 212/92 del Ministerio de Transportes,
+Resuelvo:
