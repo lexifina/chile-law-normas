@@ -1,0 +1,1 @@
+Artículo décimo: Código Único de Registro. A cada sistema de pasaje se le identificará con un código único de registro (C.U.R.), el que deberá ser utilizado en el proceso de certificación de capturas.
