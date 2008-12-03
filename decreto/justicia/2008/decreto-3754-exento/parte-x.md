@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo LinuxChillán", que podrá usar también el nombre O.N.G. LinuxChillán", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 525, con fecha 7 de noviembre de 2007, en la Notaría Pública de Chillán de don Sergio Condeza Neuber.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
