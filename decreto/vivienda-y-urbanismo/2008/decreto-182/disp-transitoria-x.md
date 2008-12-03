@@ -1,0 +1,2 @@
+Artículo transitorio.- Las modificaciones al D.S.
+N° 40 (V. y U.), de 2004, dispuestas por el presente decreto regirán a partir de la fecha de su publicación en el Diario Oficial, pudiendo aplicarse a selecciones efectuadas con anterioridad a su vigencia, por ser más favorables para el beneficiario, en cuyo caso sólo se aplicarán a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
