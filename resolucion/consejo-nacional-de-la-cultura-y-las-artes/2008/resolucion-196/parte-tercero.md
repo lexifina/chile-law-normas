@@ -1,0 +1,1 @@
+Artículo tercero: Derógase la resolución Nº 90, de 6 de mayo de 2004, del Consejo Nacional de la Cultura y las Artes, dictándose en su reemplazo las siguientes disposiciones en materia de facultades delegadas a los funcionarios que se indican.
