@@ -1,0 +1,1 @@
+Artículo sexto: Los actos administrativos que se dicten en virtud de las delegaciones referidas en la presente resolución deberán ser suscritos bajo la fórmula "Por orden del (de la) Jefe(a) Superior del Servicio".
