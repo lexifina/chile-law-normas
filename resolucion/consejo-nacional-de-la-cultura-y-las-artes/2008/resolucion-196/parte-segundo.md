@@ -1,0 +1,4 @@
+Artículo segundo: Para dar cumplimiento a lo dispuesto en el artículo primero precedente, introdúcense las siguientes modificaciones al artículo segundo de la resolución Nº 137, de 20 de noviembre de 2006, de este Servicio:
+a) Agrégase en su artículo 1º, a continuación del numeral 5, el siguiente numeral: "6. Departamento de Recursos Humanos.".
+b) Reemplázase el numeral 4 de su artículo 2º por el siguiente: "4.- Departamento de Administración General: administrar los recursos financieros y materiales del Servicio y proponer los procedimientos e instrucciones tendientes a cumplir las normas legales sobre la materia y supervisar su cumplimiento.".
+c) Agrégase en su artículo 2º, a continuación del numeral 5, el siguiente numeral: "6.- Departamento de Recursos Humanos: administrar los recursos humanos del Servicio y proponer los procedimientos e instrucciones tendientes a cumplir las normas legales sobre la materia y supervisar su cumplimiento.".
