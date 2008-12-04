@@ -1,0 +1,1 @@
+Artículo Segundo Transitorio.- El personal de la Armada, que a la fecha de entrada en vigencia de la presente ley, tenga el grado de Marinero y Soldado, pasará a tener el grado de Marinero 1º y Soldado 1º, respectivamente.".
