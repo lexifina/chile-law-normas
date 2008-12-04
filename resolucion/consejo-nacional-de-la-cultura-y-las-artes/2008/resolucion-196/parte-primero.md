@@ -1,0 +1,1 @@
+Artículo primero: Créase, al interior del Consejo Nacional de la Cultura y las Artes, el Departamento de Recursos Humanos que tendrá por función administrar los Recursos Humanos del Servicio y proponer los procedimientos e instrucciones tendientes a cumplir las normas legales sobre la materia y supervisar su cumplimiento.
