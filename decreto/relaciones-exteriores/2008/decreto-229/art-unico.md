@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Primer Protocolo Adicional al Acuerdo de Complementación Económica Nº 42, suscrito entre la República de Chile y la República de Cuba, en Montevideo, el 25 de julio de 2000; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
