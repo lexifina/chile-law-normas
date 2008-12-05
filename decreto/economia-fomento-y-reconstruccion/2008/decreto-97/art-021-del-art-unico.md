@@ -1,0 +1,1 @@
+Artículo 21°.- Durante la vigencia de un Plan, las empresas propietarias u operadoras de centrales termoeléctricas, deberán adoptar todas las medidas para disponer de los stocks de combustibles o coordinar su oportuna reposición, de modo que el CDEC respectivo pueda cumplir, a cabalidad, el Plan requerido.

@@ -1,0 +1,2 @@
+Artículo 1°.- La DO y la DP deberán proponer a la Comisión los Procedimientos que este reglamento señala en un plazo máximo de 60 días corridos, contados desde la fecha de su publicación en el Diario Oficial.
+Sin perjuicio de lo anterior, y en tanto los señalados procedimientos no cuenten con informe favorable de la Comisión, ésta establecerá las condiciones transitorias de aplicación del eventual Plan que se requiera durante este período, las que, en todo caso, no tendrán una vigencia superior a 120 días corridos.
