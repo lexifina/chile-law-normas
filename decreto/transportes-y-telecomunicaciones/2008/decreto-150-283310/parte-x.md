@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 27 de agosto de 2008, la renuncia voluntaria presentada por don Gustavo Santa-Ana Godoy, RUN Nº 4.550.834-K, profesional, Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana (Santiago).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
