@@ -1,0 +1,2 @@
+Artículo 27°.- Las reliquidaciones por la implementación de un Plan, entre las empresas generadoras que correspondan, se efectuarán mediante el Procedimiento DP del respectivo CDEC.
+Para todos los efectos, el procedimiento señalado en el inciso anterior deberá considerar que los costos del Plan serán solventados por las empresas generadoras a prorrata de sus retiros, sin perjuicio de que estas empresas recuperen estos costos de las ventas a clientes, a través del cargo a que se refieren los artículos 25° y 26° del presente reglamento.
