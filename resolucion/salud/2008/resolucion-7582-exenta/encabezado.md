@@ -1,0 +1,9 @@
+ESTABLECE PROCEDIMIENTO DE TOMA DE MUESTRA Y LIBERACIÓN DE LOTES DE PRODUCTOS FARMACÉUTICOS SOMETIDOS A CONTROL DE SERIE
+Núm. 7.582 exenta.- Santiago, 27 de noviembre de 2008.- Visto: estos antecedentes, las instrucciones impartidas por esta Dirección, y
+Teniendo presente las disposiciones contenidas en el decreto supremo N° 1.876/95, del Ministerio de Salud, que aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos, Alimentos de Uso Médico, en el decreto con fuerza de ley N° 1, de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley N°2.763, de 1979, y de las leyes 18.933 y 18.469; en el decreto supremo N° 1.222, de 1996, del Ministerio de Salud, que aprueba el reglamento del Instituto de Salud Pública de Chile, y lo dispuesto en la resolución N° 520, de la Contraloría General de la República;
+Considerando:
+Que según el art. 117°, del DS 1.876/95 los productos farmacéuticos biológicos, u otros que por resolución fundada el Instituto determinare, deben someterse a Control de Serie, practicándosele, con una determinada frecuencia, todo o parte de los análisis incluidos en el control de calidad.
+La necesidad de aplicar las Buenas Prácticas de Laboratorio (Informe 36, Anexo 3, OMS) en el muestreo de tales productos, estableciendo, entre otros, parámetros de representatividad estadística para obtención de análisis con resultados confiables.
+Optimizar los procedimientos de Toma de Muestras y Liberaciones de los lotes de los productos sujetos a Control de Serie.
+Que de acuerdo al art. 7° de la ley 19.880, en el despacho de las solicitudes se guardará el orden estricto de ingreso en asuntos de similar importancia, salvo que el titular de la Unidad Administrativa dé orden motivada en contrario, de la cual debe quedar constancia escrita. Que lo anterior constituye fundamento suficiente para dictar la siguiente,
+Resolución:
