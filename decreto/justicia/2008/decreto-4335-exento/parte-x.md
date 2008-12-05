@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Vida y Sol", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de marzo, 19 de agosto y 29 de octubre de 2008, todas otorgadas ante el Notario Público de Santiago don Félix Jara Cadot.
