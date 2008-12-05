@@ -1,0 +1,1 @@
+Artículo 5°.- El Plan requerido por la Comisión deberá estar disponible, sin costo alguno, para cualquier usuario, en el sitio de dominio electrónico del CDEC a más tardar 48 horas después de recibida la comunicación a que se refiere el artículo 16° del presente reglamento.
