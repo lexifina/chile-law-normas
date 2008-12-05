@@ -1,0 +1,3 @@
+Artículo 26°.- El cargo señalado en el artículo anterior no estará afecto a ninguna ponderación debido a factores de modulación geográfica y se adicionará a los precios de nudo calculados por la Comisión con posterioridad a su comparación con la banda de precios de mercado.
+En el caso de los precios de nudo de largo plazo a que se refiere el artículo 156° de la Ley, dicho recargo deberá adicionarse a los precios establecidos en el respectivo contrato con el suministrador que corresponda.
+El precio medio cobrado por las ventas efectuadas a precio libre, que se informa a la Comisión, conforme a lo establecido en el artículo 166° de la Ley, deberá excluir el cargo mencionado.

@@ -1,0 +1,10 @@
+Artículo 1°.- El presente reglamento se aplicará a los Planes de Seguridad de Abastecimiento que la Comisión Nacional de Energía, en adelante la "Comisión", previo acuerdo de su Consejo Directivo, en adelante, el "Consejo", requiera excepcionalmente al Centro de Despacho Económico de Carga, en adelante "CDEC", del respectivo sistema eléctrico, conforme a lo dispuesto en el artículo 170° del decreto con fuerza de ley N° 4, del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que establece la Ley General de Servicios Eléctricos, en adelante, la "Ley".
+Para tal efecto, este reglamento establece:
+i) Los procedimientos para monitorear las
+condiciones de abastecimiento de los sistemas eléctricos;
+ii) Las condiciones para que se dé el carácter excepcional;
+iii) Los mecanismos para el requerimiento del plan de seguridad respectivo;
+iv) El mecanismo para establecer los mayores costos en que incurra el sistema eléctrico y el porcentaje a traspasar a los usuarios, y v) La forma de calcular las reliquidaciones necesarias para asegurar la recaudación por parte de las empresas generadoras que incurrieron en costos adicionales por planes de seguridad y para asegurar que no existan dobles pagos por parte de los usuarios.
+Para dar cumplimiento a lo señalado, cada Dirección de Operación del CDEC respectivo, en adelante la "DO", elaborará un procedimiento, en adelante "Procedimiento DO", con las medidas específicas que empleará para cumplir con las exigencias de los Planes de Seguridad de Abastecimiento, que requiera la Comisión.
+Asimismo, la Dirección de Peajes del CDEC respectivo, en adelante la "DP", elaborará un procedimiento, en adelante "Procedimiento DP", para efectuar las reliquidaciones por la implementación de un Plan de Seguridad de Abastecimiento, entre las empresas generadoras que correspondan.
+Los procedimientos DO y DP antes señalados, así como las eventuales modificaciones que se consideren necesarias efectuar o que se requieran por algún cambio en la normativa vigente, requerirán del informe favorable de la Comisión.
