@@ -1,0 +1,1 @@
+Artículo 19°.- A partir de la comunicación a que se refiere el artículo 16° y artículo 18° del presente reglamento, el CDEC, a través de su DO respectiva, deberá tomar las acciones necesarias para aplicar las medidas del Plan en el más breve plazo. El CDEC deberá dar inicio a la implementación del Plan a más tardar 48 horas después de comunicado el requerimiento.
