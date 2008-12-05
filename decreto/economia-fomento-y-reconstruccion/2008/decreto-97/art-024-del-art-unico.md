@@ -1,0 +1,1 @@
+Artículo 24°.- El CDEC, a través de su DO respectiva, deberá enviar un informe mensual a la Comisión con el cálculo de los costos incurridos a consecuencia de las medidas incorporadas en el Plan, el cual deberá ser aprobado por la Comisión. El Informe deberá detallar, a lo menos, los elementos señalados en el artículo anterior.
