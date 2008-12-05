@@ -1,0 +1,2 @@
+Artículo 28°.- El Procedimiento DP, señalado en el artículo anterior, deberá incorporar los mecanismos necesarios que permitan a cada generador cubrir su participación en los mayores costos en que haya incurrido como resultado de la aplicación de un Plan, de acuerdo a lo establecido en el presente reglamento.
+Para tal efecto, la DP considerará la información y resultados que emanen de la aplicación del Procedimiento DO a que se refiere el Artículo 23° del presente reglamento.

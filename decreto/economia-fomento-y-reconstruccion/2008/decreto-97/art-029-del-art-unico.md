@@ -1,0 +1,2 @@
+Artículo 29°.- Para efectos de la aplicación del presente reglamento, los plazos se entenderán de días corridos. En caso que alguno de los plazos venza un día sábado, domingo o festivo, se prorrogará al día hábil siguiente.
+En todo caso, los plazos establecidos en horas se deberán cumplir aun cuando su vencimiento se verifique en un día inhábil, prorrogándose para el día siguiente hábil sólo la comunicación de haberse cumplido el plazo reglamentario pertinente.
