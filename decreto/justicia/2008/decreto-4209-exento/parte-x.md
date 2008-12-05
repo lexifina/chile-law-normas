@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Asistencia para Enfermedades Catastróficas Eskleros", que podrá usar también el nombre de "Corporación Eskleros", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de septiembre de 2007, 29 de abril, Repertorios Nº 7189 y Nº 7190 y 19 de agosto de 2008, todas otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
