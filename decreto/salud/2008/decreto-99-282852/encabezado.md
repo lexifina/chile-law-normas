@@ -1,0 +1,3 @@
+DECLARA VACANTE EL CARGO DE DIRECTOR DEL SERVICIO DE SALUD IQUIQUE
+Núm. 99.- Santiago, 4 de noviembre de 2008.- Visto: La petición de renuncia solicitada por la Ministra de Salud, Dra. María Soledad Barría a la Directora del Servicio de Salud Iquique, doña Maritza López Valencia, RUT 10.731.993-K, lo dispuesto en el artículo 148, del decreto con fuerza de ley Nº 29, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
