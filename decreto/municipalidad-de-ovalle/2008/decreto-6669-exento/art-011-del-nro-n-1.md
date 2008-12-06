@@ -1,0 +1,1 @@
+Artículo 11: En todo lo demás sigue vigente el anterior texto de la ordenanza que regula el funcionamiento del paseo peatonal Vicuña Mackenna, autorícese a la Alcaldesa a publicar las presentes modificaciones en un texto coordinado y sistematizado con las modificaciones aprobadas en esta modificación.
