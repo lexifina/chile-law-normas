@@ -3,7 +3,7 @@
 Primer Orden de Subrogancia
 D. Juana del Carmen Pérez Moraga Subdirector Médico Servicio de Salud Antofagasta.
 Segundo Orden de Subrogancia
-D. José Miguel Arellano Albónico Subdirector Administrativo Servicio de Salud Antofagasta.
+D. Max Pizarro Pavez Subdirector Administrativo Servicio de Salud Antofagasta.
 Tercer Orden de Subrogancia
 D. Edgardo Ramiro Vergara Montt Subdirector Administrativo del Hospital de Antofagasta
 3º Declárase que el Director Subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
