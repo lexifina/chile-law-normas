@@ -1,0 +1,1 @@
+Artículo 4: Insértese al final del artículo 8° el siguiente texto :"Este decreto alcaldicio entrará en vigencia, y será obligatorio, desde la publicación en el Diario Oficial. Conjuntamente deberá ser publicado en un diario de circulación regional y local".
