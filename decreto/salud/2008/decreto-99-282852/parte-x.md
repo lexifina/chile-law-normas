@@ -1,0 +1,2 @@
+1.- Declárase vacante el cargo de Director del Servicio de Salud Iquique, grado 2º EUS, a contar del 31 de octubre de 2008, por la no presentación de la renuncia solicitada en los plazos establecidos a doña Maritza López Valencia, RUT Nº10.731.993-K. quien desempeñaba ese cargo en calidad de titular.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo.
