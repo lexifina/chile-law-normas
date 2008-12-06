@@ -1,0 +1,3 @@
+Tercero. La Dirección de Vialidad, previa y periódicamente, supervisará e inspeccionará los puntos de control pudiendo, además revisar la calibración de las balanzas, las instalaciones, los equipos y los procedimientos de trabajo.
+En el caso de un informe desfavorable se indicará, expresamente, los aspectos objetados y el plazo máximo en que deberán subsanarse, el que se contará desde la fecha de notificación.
+La Municipalidad, por su parte, remitirá mensualmente un CD con un resumen de la información recopilada en las respectivas Plazas la que formalmente deberá cumplir con el código y lenguaje a que se refiere el Nº 4 del segundo punto.
