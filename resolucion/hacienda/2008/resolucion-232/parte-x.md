@@ -1,0 +1,2 @@
+Modifícase, a contar del 2 de diciembre de 2008, la tasa de interés corriente para operaciones reajustables en moneda nacional menores de un año determinadas en el Certificado Nº11/2008, de esta Superintendencia, publicado en el Diario Oficial de 11 de noviembre de 2008, en cuanto dicha tasa queda reemplazada por la de 12,03% anual.
+En consecuencia, a contar del 2 de diciembre de 2008 y hasta el día anterior a la próxima publicación, la tasa de interés máximo convencional para la operación indicada, es de 18,05% anual.
