@@ -1,0 +1,4 @@
+DICTA TEXTO REFUNDIDO DE LA ORDENANZA MUNICIPAL PASEO COMERCIAL VICUÑA MACKENNA
+Núm. 6.670 exento.- Ovalle, 15 de septiembre de 2008.-Vistos: El Certificado Nº 277 de fecha 30 de octubre de 2007, extendido por el Secretario Municipal, en el cual consta el Acuerdo del H. Concejo Municipal, para dictar la Ordenanza Paseo Comercial Vicuña Mackenna; el decreto exento Nº 5.061, de fecha 12 de noviembre de 2007, que dicta dicha Ordenanza; el Certificado Nº 210 de fecha 8 de septiembre de 2008, otorgado por el Secretario Municipal Subrogante, que aprueba modificaciones a dicho texto; el decreto exento Nº6.669 de fecha 15 de septiembre de 2008, que contiene modificaciones; y en uso de las facultades que me otorga la ley Nº 18.695, Orgánica Constitucional de Municipalidades:
+Decreto:
+Díctese el siguiente texto refundido de la Ordenanza Municipal Paseo Comercial Vicuña Mackenna:
