@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Sustentabilidad del Gaviotín", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de enero, 1 de julio y 10 de octubre de 2008, otorgadas ante los Notarios Públicos de Santiago, doña Antonieta Mendoza Escalas, la primera y segunda y don Fernando Alzate Claro, suplente de la titular doña Antonieta Mendoza Escalas, la tercera.
