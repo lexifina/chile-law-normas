@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, Direcciones y Departamentos Municipales, publíquese en el Diario Oficial y en un diario de circulación regional y local, archívese.- Marta Lobos Inzunza, Alcaldesa.- Daniel Rapiman Asserella, Secretario Municipal (S).
