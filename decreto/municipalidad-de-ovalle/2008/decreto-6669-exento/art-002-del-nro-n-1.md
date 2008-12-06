@@ -1,0 +1,2 @@
+Artículo 2: Sustitúyase el artículo tres por el siguiente texto: "Inmuebles Ubicados Frente al Paseo Peatonal".
+Los propietarios, arrendatarios o usuarios de inmuebles ubicados frente al sector definido como paseo peatonal según artículo precedente estarán sujetos a las obligaciones y gozarán de los derechos previstos en la ley, y las normas de orden público que rijan en el sector, teniendo especial consideración, al momento de interpretar las normas, en la regulación específica de esta ordenanza municipal.
