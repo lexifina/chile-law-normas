@@ -1,0 +1,1 @@
+Cuarto. La Municipalidad dispondrá las medidas necesarias para evitar congestiones o entrabamientos en el tránsito vehicular durante el pesaje que pudieren ser causa de accidentes u otro tipo de anormalidades.

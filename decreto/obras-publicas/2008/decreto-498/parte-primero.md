@@ -1,0 +1,1 @@
+Primero. Autorízase a la Ilustre Municipalidad de Llay-Llay para instalar Plazas de Pesaje, en caminos públicos ubicados en el territorio de su jurisdicción, a que se refiere el artículo 53, del DFL Nº 850, de 1997, en los puntos de control que se determinen mediante resolución de la Dirección de Vialidad.
