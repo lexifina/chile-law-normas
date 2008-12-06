@@ -1,0 +1,7 @@
+Artículo 3: Insértese en el artículo cuatro los siguientes textos:
+1. Al final del numeral tres: "En los horarios que fija esta ordenanza y, la normativa que regula la carga y descarga para el comercio y servicios".
+2. Insértese el numeral seis: "Los vehículos de tracción humana necesarios para el transporte de personas discapacitadas o que lo requieran por su estado de salud o edad".
+3. Insértese el siguiente inciso tercero:
+"Prohíbase el tránsito de vehículos monopatines, patinetas, bicicletas, o cualquier otro de tracción humana, durante las veinte y cuatro horas del día. Sin perjuicio de lo anterior, se podrá autorizar el tránsito de estos vehículos, u otros, en períodos o festividades especiales, y por sólo cuarenta y ocho horas, mediante decreto alcaldicio especialmente dictado para estos efectos."
+4. Suprímase del antiguo inciso tercero, próximo inciso cuarto el número "6°".
+5. Insértese los siguientes incisos al final del artículo: "Podrá la Dirección de Tránsito dar autorizaciones especiales, por motivos fundados y en casos no comprendidos en este artículo, la que sólo tendrá una vigencia de veinte y cuatro horas. La Dirección de Tránsito deberá mantener un registro público de los vehículos autorizados para transitar en el Paseo Peatonal Vicuña Mackenna, este registro será remitido de forma mensual a Carabineros de Chile para su registro y control, y diaria para autorizaciones especiales".
