@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Desarrollo Social Nuevo Horizonte", que podrá usar tambián el nombre de "O.N.G. CEDESNHO", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 870, con fecha 14 de marzo de 2008, y la escritura pública de fecha 18 de junio de 2008, ente los Notarios Públicos de Concepción don Francisco Santibánez Yáñez, suplente del titular don Ramón García Carrasco, el primero, y don Ramón García Carrasco, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
