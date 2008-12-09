@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Red Ambiental de Atacama", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de abril y 6 de agosto de 2008, otorgadas ante los notarios públicos de Copiapó, don Hernán Cañas Valdés, la primera, y de Santiago, don Humberto Santelices Narducci, la segunda.
