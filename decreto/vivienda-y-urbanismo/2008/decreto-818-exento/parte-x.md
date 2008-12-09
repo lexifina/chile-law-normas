@@ -1,0 +1,3 @@
+1.- Derógase el decreto (V. y U.) N° 762, de 2008.
+2.- Establécese que a contar de esta fecha, en caso de ausencia o impedimento del Secretario Regional Ministerial de la Región de Los Ríos grado 4 EUR, don Alejandro Alberto Larsen Hoetz, RUN 10.068.167-6, dicho cargo será subrogado por don Mario Marcelo Méndez Henríquez, RUN 10.607.012-1, Suplente Profesional 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Servicio.
+Anótese, notifíquese y publíquese.- Por orden de la Presidenta de la República, Patricia Poblete Bennett, Ministra de Vivienda y Urbanismo.
