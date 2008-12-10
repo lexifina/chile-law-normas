@@ -1,0 +1,4 @@
+1°. Autorízase como Entidad de Certificación de Instalaciones de Gas a la Sociedad Burgos y Ruiz Compañía Limitada (Simetec), RUT N° 76.001.876-7, domiciliada en calle Avenida Marina N° 1320, Viña del Mar, representada legalmente por los Sres. Juan Hernán Burgos Romero, RUT N° 5.179.132-0 y Danilo Esteban Ruiz Johns, RUT N°13.432.595-K para que mediante la normativa vigente certifique instalaciones de gas hasta el 23 de junio de 2011.
+2º. La entidad autorizada deberá dar cumplimiento a todas las disposiciones de la resolución exenta N° 489 de 1999, y sus modificaciones, en especial a lo establecido por el punto 3.3.3 "Incompatibilidad de las Entidades de Certificación de Instalaciones Interiores de Gas".
+3º. La presente resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial.
+Anótese, comuníquese y publíquese.- Patricia Chotzen Gutiérrez, Superintendenta de Electricidad y Combustibles.
