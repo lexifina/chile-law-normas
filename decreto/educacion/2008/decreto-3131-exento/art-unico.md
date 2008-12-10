@@ -1,0 +1,1 @@
+Artículo único: Derógase el numeral 7. del artículo 2° del decreto supremo de Educación N° 290, de 04 de junio de 1992, por lo que se desafecta de la categoría de Monumento Histórico el inmueble denominado .Casa Opitz., ubicado en la calle Terraplén N° 861, Comuna de Puerto Varas, Provincia de Llanquihue, Región de Los Lagos.
