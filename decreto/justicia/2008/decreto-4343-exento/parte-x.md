@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad de Investigadores en Turismo de Chile", con domicilio en la provincia de Valdivia, XIV Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de octubre de 2007, 8 de abril y 14 de octubre de 2008, otorgadas ante la Notario Público de Valdivia, doña María Inés Morales Guarda.
