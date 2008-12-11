@@ -1,0 +1,1 @@
+Artículo 3° transitorio.- El mayor gasto fiscal que represente en el año 2008 la aplicación del artículo 16 de esta ley se financiará con cargo al ítem 50-01-03-24-03.104 de la Partida Tesoro Público de la Ley de Presupuestos vigente.

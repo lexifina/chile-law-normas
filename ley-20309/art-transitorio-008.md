@@ -1,0 +1,1 @@
+Artículo 8º transitorio.- Todos los trabajadores y funcionarios que sean traspasados a la nueva empresa que crea esta ley, podrán optar al bono al retiro que contempla la ley Nº 20.212 siempre que cumplan con los plazos, requisitos y condiciones establecidas en el mencionado cuerpo legal.
