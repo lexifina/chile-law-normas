@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Derógase a contar de la fecha de constitución de la sociedad Casa de Moneda de Chile S.A., el decreto con fuerza de ley N° 228, de 1960, del Ministerio de Hacienda y las normas complementarias del mismo.
