@@ -11,7 +11,8 @@ g) La resolución exenta Nº1.257, de 20.10.2003, de la Subsecretaría, que apro
 Considerando:
 a) El llamado a concurso público para optar a concesiones de Radiodifusión Sonora en Mínima Cobertura, efectuado por el Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial Nº37.661 de 15.09.2003.
 b) Lo solicitado por la interesada, mediante ingreso Subtel Nº47.672, de 03.12.2003.
-c) Lo informado por la Subsecretaría de Telecomunicaciones mediante memorándum Nº31/C de 23.01.2004.
+c) Lo informado por la Subsecretaría de
+Telecomunicaciones mediante memorándum Nº31/C de 23.01.2004.
 d) La resolución exenta Nº541, de 22.04.2004, del Ministerio de Transportes y Telecomunicaciones, que asignó la concesión de radiodifusión sonora en mínima cobertura, a la Ilustre Municipalidad de Requínoa, para la comuna de Requínoa, VI Región.
 e) Que la resolución exenta que asignó la concesión no fue reclamada.
 D e c r e t o:
