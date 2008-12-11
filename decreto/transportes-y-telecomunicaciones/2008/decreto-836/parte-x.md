@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Requínoa, señal distintiva XQK-086, individualizada en la letra e) de los Vistos, cuyo titular era la Ilustre Municipalidad de Requínoa, RUT Nº 69.081.300-9.
