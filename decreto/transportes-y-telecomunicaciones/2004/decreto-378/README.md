@@ -1,6 +1,6 @@
 # Decreto 378 de 2004, Ministerio de Transportes y Telecomunicaciones: OTORGA CONCESION DE RADIODIFUSION SONORA EN MINIMA COBERTURA QUE INDICA, PARA LA COMUNA DE REQUINOA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=229474&idVersion=2004-08-24>
-- Date: 2004-08-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de agosto de 2004 (2004-08-24); publicada en el Diario Oficial el 24 de agosto de 2004, promulgada el 21 de julio de 2004)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=229474&idVersion=2008-12-11>
+- Date: 2008-12-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de diciembre de 2008 (2008-12-11))
 - Text layer: html
 - Units: full text (no article headings found)
