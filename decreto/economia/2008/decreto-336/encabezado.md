@@ -1,0 +1,3 @@
+OTORGA A LA EMPRESA NACIONAL DE ELECTRICIDAD S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LA LÍNEA DE TRANSPORTE DE 1X220 KV ALIMENTACIÓN A INFORSA EN LA REGIÓN DEL BÍO BÍO, PROVINCIA DE BÍO BÍO, COMUNA DE NACIMIENTO
+Núm. 336.- Santiago, 23 de septiembre de 2008.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 4816, de 2008, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
