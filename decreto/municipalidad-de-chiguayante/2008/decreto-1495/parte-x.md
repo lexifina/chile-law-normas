@@ -1,0 +1,2 @@
+1.- Apruébese la enmienda al Plan Regulador Comunal Vigente de Chiguayante, en el sentido de agregar el siguiente párrafo final al artículo 17. Estacionamientos; Vivienda, del Plan Regulador Comunal de Chiguayante:
+"Para los proyectos de conjuntos de vivienda, impulsados por el Ministerio de Vivienda y Urbanismo, en particular, los correspondientes al Fondo Solidario de Vivienda y de Vivienda Social, según artículo 6.1.2 de la Ordenanza General de Urbanismo y Construcciones, la exigencia de estacionamientos se reducirá en un 30%, con respecto al estándar normado."
