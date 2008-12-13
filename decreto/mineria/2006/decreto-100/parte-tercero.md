@@ -8,7 +8,6 @@ Sotomayor Ministra de Salud
 Juan Music Tomicic Consejo Rectores
 (RUT Nº 6.309.420-K) Universidades Chilenas
 Javier Anabalón Quiroz Comandante en Jefe
-(RUT Nº 6.415.872-4 Fuerza Aérea
+(RUT Nº 6.232.329-9) Fuerza Aérea DTO 194, MINERIA
 Julio Baeza Von Bohlen Comandante en Jefe
-(RUT Nº 6.504.538-9) Ejército
-Cuarto: Desígnase a contar del 1 de junio de 2006, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación del Comandante en Jefe de la Armada, por el período de dos años, al Sr. Julio Vergara Aimone (RUT Nº 7.848.769-0).
+(RUT Nº 6.504.538-9)
