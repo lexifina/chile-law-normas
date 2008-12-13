@@ -1,0 +1,1 @@
+Artículo único: Integra, por el lapso de cuatro años, a contar del 7 de enero de 2009, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Colegio de Periodistas de Chile, la Sra. Ana Rosa Romo Ramírez, cédula nacional de identidad Nº 6.083.287-0.
