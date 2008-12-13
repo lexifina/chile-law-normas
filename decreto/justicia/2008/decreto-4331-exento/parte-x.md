@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de Comerciantes de Ferias Libres de Peñalolén", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 5.896-2008, con fecha 9 de abril de 2008 y las escrituras públicas de fechas 21 de julio y 17 de octubre de 2008, otorgados ante el Notario Público de Santiago, don Félix Jara Cadot.
