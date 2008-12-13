@@ -1,0 +1,2 @@
+Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Fundación Santo Simón", con domicilio en la provincia de Concepción, Octava Región del Bío Bío, y personalidad jurídica concedida por decreto supremo de Justicia Nº 2.775, de fecha 29 de agosto de 2005, en los términos que da testimonio la escritura pública de fecha 17 de junio de 2008, otorgada en la Notaría Pública de Lota, de doña Mariana Cristina Abuter Game.
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Carlos Maldonado Curti, Ministro de Justicia.
