@@ -1,0 +1,3 @@
+1°.- Rectifique el numeral 1° letra c) de la resolución exenta N° 3.093 de 2008, de esta Subsecretaría de Pesca que modificó la distribución de la fracción artesanal de pesquería de Anchoveta Engraulis ringens y Sardina común Clupea bentincki en la VIII Región, sometidas al Régimen Artesanal de Extracción por unidad de asignación organizaciones de pescadores artesanales o unidad de asignación individual, en el sentido de indicar que la asignación para el recurso Sardina común de la embarcación artesanal "Riveira" (RPA 39480) es la que se indica a continuación, y no como allí se señala:
+RPA Embarcación Ene-Ago Sep-Dic Total
+39480 Riveira 3.125 4 3.129.
