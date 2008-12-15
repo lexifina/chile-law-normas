@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Intercambio de Jóvenes Distrito Rotario Cuatro Mil Trescientos Sesenta", que podrá usar también el nombre de "Corporación de Intercambio de Jóvenes Los Ángeles" con domicilio en la provincia del Bío Bío, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 21 de octubre de 2008, otorgada ante el Notario Público de Los Ángeles, don Selim Parra Fuentealba.
