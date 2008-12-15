@@ -7,4 +7,4 @@ Pesquería artesanal de Sardina común.
 VER DIARIO OFICIAL DE 03.12.2008, PÁGINA 4
 c) En su numeral 2 letra B), en el sentido de indicar que las asignaciones para el recurso Sardina común de las embarcaciones artesanales "Riveira" (RPA 39480) y "Víctor Guillermo" (RPA 902378), ambas de la Asociación Gremial Mar Octava - Mar Octava A.G., Registro de Asociaciones Gremiales 423-8, son las siguientes:
 Pesquería artesanal de Sardina común
-VER DIARIO OFICIAL DE 03.12.2008, PÁGINA
+VER DIARIO OFICIAL DE 03.12.2008, PÁGINA 4
