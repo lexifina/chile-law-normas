@@ -1,0 +1,1 @@
+2.- Anótese, publíquese en el Diario Oficial, transcríbase a todas las Unidades Municipales y Juzgado de Policía Local y archívese.- Jaime Catalán Saldías, Alcalde.- Mauricio Rojas Román, Secretario Municipal (S).
