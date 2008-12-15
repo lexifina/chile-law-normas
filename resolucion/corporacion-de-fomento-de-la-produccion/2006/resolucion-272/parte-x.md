@@ -45,7 +45,7 @@ III.6 Modalidades de Pago y Garantía.
 El subsidio podrá ser pagado de acuerdo a las siguientes modalidades:
 a) Mediante reembolso: una vez finalizado el estudio o asesoría especializada y cuyos resultados hayan sido aprobados a satisfacción de CORFO, tanto respecto de sus aspectos técnicos, como de la rendición de gastos correspondiente.
 b) En calidad de anticipo: de hasta el 100% del monto de subsidio aprobado, contra entrega de una boleta bancaria de garantía o una póliza de seguro de ejecución inmediata, a nombre de la Corporación, equivalente al 100% del monto anticipado que CORFO otorgare, con vencimiento no inferior a treinta días contados desde la fecha de término del estudio o de la asesoría.
-La garantía podrá ser constituida por el beneficiario o por un tercero y se alzará al momento de la firma del contrato que da cuenta del subsidio otorgado. Dicha garantía será devuelta una vez que los resultados del proyecto hayan sido aprobados a satisfacción de CORFO, tanto respecto de sus aspectos técnicos como de la rendición de gastos correspondiente.
+La garantía podrá ser constituida por el beneficiario o por un tercero, y se deberá entregar al momento de la firma del contrato que da cuenta subsidio otorgado. Dicha garantía será devuelta una vez que los resultados del estudio o asesoría especializada hayan sido aprobados a satisfacción de CORFO, tanto respecto de sus aspectos técnicos, como de la rendición de gastos correspondiente.
 III.7 criterios de Evaluación de los Proyectos.
 Para la selección de los proyectos y el otorgamiento de los subsidios, se considerarán, a lo menos, los siguientes criterios:
 a) Fortaleza del postulante: perfil del postulante, experiencia, situación financiera, estrategia comercial y dominio de competencias claves.
@@ -62,15 +62,15 @@ a) Antecedentes legales y financieros del postulante.
 b) Perfil o estudio de prefactibilidad del proyecto, según corresponda.
 c) Antecedentes curriculares del consultor que realizará el estudio o asesoría o del equipo de profesionales que realizará el estudio o asesoría en caso que sea la propia empresa.
 d) Términos de referencia del estudio de preinversión o asesoría especializada en la etapa de preinversión.
-Los ejecutores de los estudios de preinversión o asesoría podrán ser consultores externos propuestos por la empresa beneficiaria o personal interno de la misma. En el caso de que el ejecutor sea un consultor externo, éste deberá a su vez firmar los términos de referencia.
-En caso de que el ejecutor del estudio sea la propia empresa beneficiaria, al momento de la rendición ésta deberá entregar a CORFO una factura exenta de IVA.
-La Gerencia de Inversión y Desarrollo establecerá los procedimientos para determinar el costo de la asesoría y la rendición de los gastos asociados a la misma.
+Los ejecutores de los estudios de preinversión o asesorías especializadas en la etapa de preinversión podrán ser consultores externos propuestos por la empresa beneficiaria o personal interno de la misma.
+En caso que el estudio o asesoría sea ejecutado por un consultor externo, éste deberá firmar los términos de referencia de dicho estudio o asesoría. Por su parte, la empresa beneficiaria deberá requerir la correspondiente boleta o factura extendida por el consultor externo, para los fines de las rendiciones de gastos que deba efectuar a la Corporación.
+En caso que el ejecutor del estudio o asesoría especializada sea la propia empresa beneficiaria, al momento de la rendición, ésta deberá entregar a CORFO comprobantes o declaraciones juradas que den cuenta de las horas que el personal de la misma, o sus socios o representantes, hayan invertido en el estudio o asesoría.
 III.9 Aprobación.
 Corresponderá a los Comités de Asignación Zonal de Fondos - CAZ, el conocimiento y la aprobación, por unanimidad, de los proyectos que postulen al presente Programa, así como la asignación de recursos para su realización y al Comité de Asignación de Fondos - CAF, la facultad de resolver la aprobación y asignación de recursos para la realización de los proyectos que postulen al presente Programa, aprobados por mayoría en los Comités de Asignación Zonal de Fondos - CAZ.
 Tratándose de solicitudes de modificaciones a proyectos que hayan sido aprobados originalmente por el CAF, no se requerirá el conocimiento y recomendación previa del CAZ respectivo.
 Para los efectos de la procedencia del subsidio, se considerarán las actividades realizadas con cargo a los estudios de preinversión o asesorías especializadas que hayan sido efectuadas con posterioridad a la fecha del Acuerdo del CAZ o CAF, respectivo. Sin perjuicio de lo anterior, podrán considerarse las actividades efectuadas entre la fecha de postulación y el respectivo Acuerdo del Comité correspondiente, siempre y cuando tales actividades hayan sido previstas en la postulación
 III.10 Ejecución.
-Delégase en los Directores Regionales de las Regiones I a la XII, las facultades de dictar las Resoluciones correspondientes y suscribir y llevar a efecto los contratos que permitan formalizar los proyectos aprobados por los Comités de Asignación Zonal de Fondos - CAZ y por el Comité de Asignación de Fondos - CAF.
+Delégase en los Directores Regionales las facultades de dictar las resoluciones correspondientes y suscribir y llevar a efecto los contratos que permitan formalizar los proyectos aprobados por los Comités de Asignación Zonal de Fondos CAZ o el Comité de Asignación de Fondos CAF, según corresponda.
 III.11 Condiciones Generales del Contrato.
 Para formalizar el subsidio deberá suscribirse un contrato entre CORFO, la empresa beneficiaria y el ejecutor del estudio de preinversión o asesoría especializada, una vez aprobado el Proyecto.
 El contrato deberá contemplar o contener, a lo menos, los siguientes aspectos:
@@ -118,7 +118,8 @@ d) Aprobación:
 Corresponderá al Comité de Asignación de Fondos -CAF- de resolver la aprobación de los programas de Inversión regionales en las fases de pertinencia y asignación de fondos, previo conocimiento y recomendación del CAZ respectivo.
 Tratándose de solicitudes de modificaciones a Programas que hayan sido aprobados originalmente por el CAF, no se requerir el conocimiento y recomendación previa del CAZ respectivo.
 e) Ejecución:
-Corresponderá a los Directores regionales de las regiones I a la XII, dictar las resoluciones y suscribir los contratos que permitan su ejecución.
+Corresponderá a los Directores Regionales dictar las resoluciones y suscribir los contratos que
+permitan su ejecución.
 B) PROGRAMA DE INVERSION TRANSVERSAL
 a) Definición:
 Bajo este concepto se enmarcan actividades destinadas a la promoción, atracción y materialización de inversiones en un sector o área priorizada a nivel nacional. La administración de estos programas estará a cargo de la gerencia de Inversión y Desarrollo.
@@ -144,7 +145,7 @@ c) Para ejecutar las actividades del Programa se podrá también suscribir un co
 V. SUPERVISION DEL PROGRAMA
 La supervisión, coordinación y orientación del Programa TODOCHILE será efectuada por la Gerencia de Inversión y Desarrollo.
 VI. AMBITO TERRITORIAL Y VIGENCIA
-El Programa TODOCHILE será aplicable a las regiones I a la XII y operará hasta el 31 de diciembre de 2011.
-En el caso del instrumento Programas de Inversión Transversal, la aplicabilidad del Programa se hará extensiva a la Región Metropolitana.
+El Programa TODOCHILE será aplicable a todas las regiones del país, con exclusión de la Región Metropolitana, y operará hasta el 31 de diciembre de 2011.
+Para el caso del Instrumento Programas de Inversión Transversal, la aplicabilidad del Programa se hará extensiva a la Región Metropolitana.
 ARTICULO TRANSITORIO
 Las normas del presente reglamento se aplicarán a los proyectos que sean recepcionados en CORFO con posterioridad a la fecha de su publicación.
