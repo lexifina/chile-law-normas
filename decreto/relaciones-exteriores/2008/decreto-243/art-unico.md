@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina sobre la Restauración de los Ecosistemas Australes Afectados por el Castor Americano (Castor Canadensis), suscrito en Santiago, Chile, el 26 de septiembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
