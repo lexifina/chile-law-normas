@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo Esgrum Promoción 1975", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 2007, 5 de marzo y 1 de agosto de 2008, otorgadas ante el Notario Público de Viña del Mar, don Raúl Farren Paredes.
