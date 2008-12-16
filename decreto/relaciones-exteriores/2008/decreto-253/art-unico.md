@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Actividades Remuneradas para los Familiares de Funcionarios de una Misión Diplomática o Representación Consular, entre el Gobierno de la República de Chile y el Gobierno del Estado de Israel, suscrito en Israel, el 1 de noviembre de 2007: cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
