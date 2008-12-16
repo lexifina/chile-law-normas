@@ -1,0 +1,6 @@
+CREA OFICINA DE REGISTRO CIVIL E IDENTIFICACIÓN DE EL QUISCO, DENTRO DE LA CIRCUNSCRIPCIÓN DEL MISMO NOMBRE, PROVINCIA DE SAN ANTONIO, REGIÓN DE VALPARAÍSO
+Santiago, 25 de noviembre de 2008.- Hoy se resolvió lo que sigue:
+Núm. 3.501 exenta.- Vistos: Lo dispuesto en los artículos 7° letra t), 21, 22, 35 y 40 de la Ley Nº 19.477, Orgánica del Servicio de Registro Civil e Identificación; lo informado por la Directora Regional (S) de la Región de Valparaíso en su memorándum Nº 494 de fecha 20 de octubre de 2008; por la Directora Nacional de Estadísticas en sus oficios ordinarios Nº2004 de fecha 21 de noviembre de 2008 y Nº 2.016 de fecha 25 de noviembre de 2008; lo dispuesto en la resolución Nº 40 de fecha 10 de enero de 1997, de esta Dirección Nacional; la resolución Nº 1600/2008 de la Contraloría General de la República; y Considerando:
+1.- La necesidad de proporcionar a todos los habitantes del país las facilidades para acceder a las actuaciones del Servicio de Registro Civil e Identificación, y
+2.- La creciente demanda de atención que presentan los habitantes de la comuna de El Quisco, se hace necesario contar con una oficina del Servicio para atender las materias propias de sus funciones que requiere la comunidad, dicto la siguiente,
+Resolución:
