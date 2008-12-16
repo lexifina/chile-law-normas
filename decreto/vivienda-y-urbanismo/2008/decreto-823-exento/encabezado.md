@@ -1,0 +1,4 @@
+DECLARA NORMAS OFICIALES DE LA REPÚBLICA DE CHILE LAS NORMAS TÉCNICAS QUE INDICA
+Santiago, 5 de diciembre de 2008.- Hoy se decretó lo que sigue:
+Núm. 823 exento.- Visto: Lo solicitado por el Instituto Nacional de Normalización por Carta Nº 3000 - 0219 - 08 de 16 de mayo de 2008; el Oficio Ord. Nº 4.953 de 15 de octubre de 2008, de la Jefe del Departamento de Comercio Exterior del Ministerio de Economía, Fomento y Reconstrucción; el Ord. Nº 1.024 de 3 de noviembre de 2008, del Jefe de la División Técnica de Estudio y Fomento Habitacional del MINVU; el Oficio Nº 012691, de 20 de marzo de 2008, de la Contraloría, General de la República, por el cual señaló que estos decretos no están afectos al trámite de toma de razón; el artículo 13º, letra c), del D.L. Nº 1.305, de 1975; y el artículo 3º, incisos quinto y sexto del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+Decreto:
