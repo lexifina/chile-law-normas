@@ -13,9 +13,7 @@ Octava Región, Asociación
 Gremial ARPESCA A.G.,
 Registro de Asociaciones
 Gremiales 429-8 2.814 0 2.814
-Asociación Gremial Armadores
-Artesanales Pelágico
-Coronel-Lota del Bío Bío,
+Asociación Gremial Armadores Artesanales Pelágico Coronel-Lota del Bío Bío,
 ARPES BIO BIO A.G.,
 Registro de Asociaciones
 Gremiales 445-8 8.584 9 8.593
@@ -112,7 +110,7 @@ Artesanal, Buzos Mariscadores,
 Algueros, Acuicultores
 y Actividades Conexas de la
 Caleta Isla Rocuant, Registro
-Sindical Único 08.05.0090 298 1 299
+Sindical Único 08.05.0090 38 1 39
 Sindicato de Trabajadores
 Independientes de Pescadores
 Artesanales Caleta el
@@ -217,7 +215,7 @@ Buzos Mariscadores y
 Actividades Conexas de
 Talcahuano, SIPARBUM,
 Registro Sindical
-Único 08.05.0400 2.128 3 2.131 D.O. 08.10.2008
+Único 08.05.0400 1.675 0 1.675
 Sindicatos de Pescadores
 Artesanales, Buzos,
 Mariscadores y Actividades
@@ -344,7 +342,7 @@ Mariscadores, Algueros,
 Acuicultores y Actividades
 Conexas de la Caleta Isla
 Rocuant, Registro Sindical
-Único 08.05.0090 672 1 673
+Único 08.05.0090 482 1 483
 Sindicato de Trabajadores
 Independientes de Pescadores
 Artesanales Caleta El
@@ -455,7 +453,7 @@ Buzos Mariscadores y
 Actividades Conexas de
 Talcahuano, SIPARBUM,
 Registro Sindical
-Único 08.05.0400 5.129 6 5.135
+Único 08.05.0400 5.010 0 5.010
 Sindicatos de Pescadores
 Artesanales, Buzos,
 Mariscadores y Actividades
