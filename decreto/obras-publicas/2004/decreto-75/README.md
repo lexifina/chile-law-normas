@@ -1,6 +1,6 @@
 # Decreto 75 de 2004, Ministerio de Obras Públicas: DEROGA DECRETO Nº15, DE 1992, Y SUS MODIFICACIONES POSTERIORES Y APRUEBA REGLAMENTO PARA CONTRATOS DE OBRAS PUBLICAS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=233103&idVersion=2008-07-19>
-- Date: 2008-07-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de julio de 2008 (2008-07-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=233103&idVersion=2008-12-17>
+- Date: 2008-12-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de diciembre de 2008 (2008-12-17))
 - Text layer: html
 - Units: 192
