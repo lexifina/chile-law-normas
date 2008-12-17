@@ -1,0 +1,5 @@
+1°.- Modifíquese la resolución exenta N° 413 y sus modificaciones posteriores, todas de 2008 y de esta Subsecretaría, que estableció la distribución de la fracción artesanal de pesquería de Anchoveta Engraulis ringens y Sardina común Clupea benfincki en la VIII Región, sometidas al Régimen Artesanal de Extracción por unidad de asignación organizaciones de pescadores artesanales o unidad de asignación individual, en los siguientes términos:
+a) En su numeral 2 letra A), en el sentido de indicar que la asignación para el recurso Anchoveta de la embarcación artesanal "Canopus III" (RPA 300780) del Sindicato de Pescadores y Armadores Artesanales del Mar, SIPARMAR, Registro Sindical Único 08.05.0399, es la siguiente:
+VER DIARIO OFICIAL DE 17.12.2008, PÁGINA 7.
+b) En su numeral 2 letra B), en el sentido de indicar que la asignación para el recurso Sardina común de la embarcación artesanal "Canopus III" (RPA 300780) del Sindicato de Pescadores y Armadores Artesanales del Mar, SIPARMAR, Registro Sindical Único 08.05.0399, es la siguiente:
+VER DIARIO OFICIAL DE 17.12.2008, PÁGINA 7.
