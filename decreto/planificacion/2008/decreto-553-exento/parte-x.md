@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Ejecutores y Consultores del FOSIS a la Sociedad "Vilches Céspedes Consultores Ltda.", RUT Nº 77.822.980-3, por incumplimiento contractual con el FOSIS, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del FOSIS.
