@@ -1,0 +1,1 @@
+Artículo único.- Acéptase la renuncia, en su calidad de miembro del Consejo Directivo del Comité Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, del señor Alejandro Ferreiro Yazigi, RUT 6.362.223-0, a contar del 22 de octubre de 2008.
