@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON ARMANDO LÓPEZ HERRERA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES
+Núm. 74.- Santiago, 30 de septiembre de 2008.- Visto: La renuncia voluntaria que se acompaña; lo señalado en los artículos 146, letra a), 147 y 148 del DFL N° 29, de 2004, del Ministerio de Hacienda; el artículo 62 de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional; y lo dispuesto en la ley N° 19.548, que fija la planta del personal del Ministerio de Bienes Nacionales; la resolución N° 38, de1998, de Encasillamiento; y el artículo 12° de la resolución N° 520, de 1996, y sus modificaciones, de la Contraloría General de la República,
+Decreto:
