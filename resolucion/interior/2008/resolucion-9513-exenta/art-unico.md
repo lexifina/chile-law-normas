@@ -1,0 +1,1 @@
+Artículo único: Rectifícase el decreto supremo Nº 1.473, de Interior, de 16 de diciembre de 2008, en el sentido de corregir el error manifiesto en que se ha incurrido en sus artículos primero y tercero, sustituyéndose en ambos casos la expresión "2008" por "2009".
