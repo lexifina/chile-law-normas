@@ -238,14 +238,22 @@ cinerea, Juglans
 hindsii,
 Juglans major,
 Juglans nigra.
-Prunus cerasus X
-Prunus Cherry leaf roll virus (CLRV)
-canescens Plum pox virus (PPV)
-Peach X disease phytoplasma
+Prunus cerasus X Cherry leaf roll virus (CLRV)
+Prunus Plum pox virus (PPV)
+canescens Peach X disease phytoplasma
 Prunus persica
 X Prunus Peach X disease phytoplasma
 davidiana Plum pox virus (PPV)
 (Nemaguard) Peach yellows phytoplasma
+Xylella fastidiosa
+Lonicera caerulea
+(Madreselva azul) Sin declaración adicional
+Prunus davidiana
+(Chinese wild peach) Peach rosette phytoplasma
+Peach X disease
+phytoplasma
+Peach yellows phytoplasma
+Plum pox virus (PPV)
 Xylella fastidiosa
 CULTIVOS Y HORTALIZAS:
 Especie Fitopatógenos a Certificar
@@ -429,6 +437,8 @@ Cortederia spp. Pimpinela spp.
 Digitalis spp. Podophyllum spp.
 Dracaena spp. Stokesia spp.
 Haemanthus spp. Thuja spp.
+Antirrhinum spp.
+Hippophae rhamnoides (Espino falso)
 5. En caso de envíos que procedan de países que se encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
 6. El ingreso de aquellas especies no incluidas en la presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
 7. Los híbridos interespecíficos no señalados expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
@@ -461,13 +471,8 @@ corresponder a un profesional del agro o del
 semestres de duración; fono; fax y correo
 electrónico.
 11. El envío deberá ser remitido al Depósito Particular debidamente sellado y bajo responsabilidad del importador, debiendo ser abierto solamente en presencia de un inspector del Servicio.
-12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del
-envío al país.
-13. Al momento de la recepción en el depósito
-particular, los profesionales de la Oficina
-del Servicio procederán a captar muestras por
-especie y variedad/clon, para ser analizadas
-en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
+12. La Oficina del Servicio correspondiente, deberá proceder a la recepción del material, para lo cual el importador deberá comunicar el ingreso del material con 24 horas de antelación al arribo del envío al país.
+13. Al momento de la recepción en el depósito particular, los profesionales de la Oficina del Servicio procederán a captar muestras por especie y variedad/clon, para ser analizadas en el Laboratorio del Servicio, con el propósito de comprobar la ausencia de plagas cuarentenarias.
 14. De no ser posible el muestreo al momento de la recepción del envío en el Depósito Particular, por razones de índole operativo, la captación de la muestra podrá aplazarse hasta que se logre las condiciones adecuadas.
 Del mismo modo y a solicitud del importador, podrá aplazarse el muestreo cuando la cantidad de material ingresado sea inferior a 100 plántulas por variedad/clon. En este caso se procederá de la siguiente forma, de acuerdo al tipo de Depósito en que se mantenga el envío:
 14.1 Si se trata de un laboratorio, el muestreo
