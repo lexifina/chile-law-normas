@@ -1,0 +1,1 @@
+Rectifíquese la resolución exenta Nº 3.022, de fecha 21 de octubre de 2008, que organiza la Tesorería Provincial de Villa Alemana dependiente de la Tesorería Regional de Valparaíso, en su primer párrafo, en el sentido que donde dice "Avenida Valparaíso Nº 554" debe decir "Avenida Valparaíso Nº 556".
