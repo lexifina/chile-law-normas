@@ -1,0 +1,1 @@
+Rectifícase la resolución exenta N° 3.020 de fecha 21 de octubre de 2008 que organiza la Oficina de Porvenir, dependiente de la Tesorería Regional de Magallanes y la Antártica Chilena, en su tercer párrafo, en el sentido que donde dice "Esta Tesorería cumplirá" debe decir "Esta Oficina cum-plirá".
