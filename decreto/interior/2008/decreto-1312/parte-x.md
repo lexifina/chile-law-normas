@@ -1,0 +1,2 @@
+1. Nómbrase, a contar de esta fecha, como Ministro de Estado en la Cartera de Salud, a don Álvaro Erazo Latorre (7.046.842-5) quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Los antecedentes personales del señor Erazo Latorre, se encuentran registrados en la Contraloría General de la República.
