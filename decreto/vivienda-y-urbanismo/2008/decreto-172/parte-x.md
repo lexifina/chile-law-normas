@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y difundido ampliamente, con fecha 13 de abril de 2008, por el Consejo de Alta Dirección Pública, para proveer el cargo de Director del Servicio de Vivienda y Urbanización Metropolitano, que corresponde al Primer Nivel Jerárquico.
