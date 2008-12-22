@@ -1,0 +1,6 @@
+FIJA VALORES DE LA SUBVENCIÓN ANUAL EDUCACIONAL PRO- RETENCIÓN DE ALUMNOS PARA EL AÑO 2008
+Núm. 118.- Santiago, 11 de enero de 2008.- Considerando:
+Que la Ley Nº19.873 creó una subvención educacional pro-retención de alumnos, modificando el decreto con fuerza de ley de Educación Nº2, de 1998, sobre Subvención del Estado a Establecimientos Educacionales.
+Que la citada ley prescribe que, a contar del año 2005, los valores en pesos relativos a los montos de la subvención pro-retención de alumnos serán reajustados en el mes de enero de cada año en el mismo porcentaje en que se haya reajustado la Unidad de Subvención Educacional (USE) en el año inmediatamente anterior y se fijarán por decreto supremo que dictará el Ministerio de Educación y que será suscrito, además, por el Ministro de Hacienda.
+Visto: Lo dispuesto en la Ley Nº18.956, que Reestructura el Ministerio de Educación; el DFL de Educación Nº2, de 1998, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº2, de 1996, sobre Subvención del Estado a Establecimientos Educacionales; la Ley Nº19.873, que crea la subvención educacional pro-retención de alumnos; la Ley Nº20.232, de Presupuestos para el año 2008; el decreto supremo de Educación Nº216, de 2003; la resolución Nº520, de 1996, y sus modificaciones, de la Contraloría General de la República.
+Decreto:
