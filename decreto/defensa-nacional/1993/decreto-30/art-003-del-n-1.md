@@ -1,1 +1,0 @@
-Artículo 3.- Cuando el presente Reglamento se menciona genéricamente el término "Unidad" se entenderá "Unidad", "Escuela" o "Repartición". Cuando se menciona "Comisión", se entenderá "Comisión de Selección de Contingente". Cuando se menciona "Dirección General", se entenderá Dirección General de Movilización Nacional".

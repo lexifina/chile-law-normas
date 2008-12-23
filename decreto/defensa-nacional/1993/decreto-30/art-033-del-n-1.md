@@ -1,1 +1,0 @@
-Artículo 33.- Cuando un médico clasifique a un ciudadano en Tercera o Segunda Categoría anotará en la Ficha Médica el nombre de la enfermedad o afección y el código que le corresponde, según Anexo N° 5.
