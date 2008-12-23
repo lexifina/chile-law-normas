@@ -1,1 +1,0 @@
-Artículo 19.- Los Comandantes de Guarnición y Unidades donde funcionen Comisiones Seleccionadoras de Contingente de otras Guarniciones, tendrán la obligación de proporcionar los medios y elementos necesarios para su funcionamiento y atención del contingente.
