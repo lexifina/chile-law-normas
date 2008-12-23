@@ -1,1 +1,0 @@
-Artículo 54.- A los ciudadanos que en el examen médico resulten clasificados en 3a Categoría "Excluidos", se les notificará que, transcurrido un plazo de 6 meses, deberán concurrir a la Oficina de Reclutamiento correspondiente a su domicilio a certificar tal situación militar.
