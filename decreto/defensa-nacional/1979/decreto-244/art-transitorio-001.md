@@ -1,1 +1,0 @@
-ARTICULO 1° Derógase el DN.L-335 Reglamento Complementario de la ley 11.170, aprobado por decreto Subguerra 4.200, de 30 de diciembre de 1955, y toda otra disposición reglamentaria contraria al presente reglamento.
