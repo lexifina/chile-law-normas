@@ -59,7 +59,9 @@ La supervigilancia y control inmediato de la aplicación de las normas contenida
 13° Las disposiciones del presente decreto sobre jornada continua de trabajo, no alterarán:
 a) El funcionamiento de fábricas, industrias, empresas y servicios que desempeñen habitualmente sus labores con sistema de turnos;
 b) El desempeño de empleados y obreros en horas extraordinarias de trabajo;
-c) Los derechos que las leyes, reglamentos y convenios vigentes, otorguen a los trabajadores; y d) Las jornadas discontinuas fijadas por leyes especiales para determinadas actividades.
+c) Los derechos que las leyes, reglamentos y convenios vigentes, otorguen a los trabajadores; y
+d) Las jornadas discontinuas fijadas por leyes
+especiales para determinadas actividades.
 e) Asimismo, las empresas que a la fecha de la publicación del presente decreto reglamentario tuvieren implantado el sistema de jornada continua de trabajo, continuarán aplicando las modalidades establecidas en la empresa en cuanto a la imputación, duración y pago del descanso y al número de horas efectivamente trabajadas.
 14° Las disposiciones del presente decreto no se aplicarán al personal de Carabineros de Chile, Dirección General de Investigaciones y de la Planta de Vigilancia y Tratamiento Penitenciario del Servicio de Prisiones.
 Las Fuerzas Armadas se regirán por las disposiciones que sobre esta materia dicte el Ministerio de Defensa Nacional.
