@@ -1,0 +1,1 @@
+Publicación ordenada en virtud de lo establecido en el Auto Acordado del Tribunal Calificador de Elecciones, de fecha 27 de junio de 1988, por resolución O N° 2.705 de fecha 23 de diciembre de 2008.- Juan Ignacio García Rodríguez, Director.
