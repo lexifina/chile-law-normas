@@ -5,7 +5,7 @@ Asociación de Armadores
 Cerqueros de Valdivia
 ACERVAL A.G., Registro
 de Asociaciones
-Gremiales 207-10 4.571 533 234 5.338
+Gremiales 207-10 4.789 557 234 5.580
 Sindicato de
 Trabajadores
 Independientes
@@ -13,12 +13,12 @@ Pescadores Artesanales
 y Armadores Cerqueros
 de Valdivia, Registro
 Sindical Único
-10.02.0409 9.114 1.139 409 10.662
+10.02.0409 9.651,25 1.199 409 11.259,25
 Sindicato de Pescadores
 y Armadores Artesanales
 Cerqueros de Valdivia,
-Registro Sindical Único
-10.02.0381 0 0 0 0
+Registro Sindical
+Único 10.02.0381 0 0 0 0
 Asociación Gremial de
 Armadores Cerqueros de
 la Región de Los Ríos
@@ -38,15 +38,15 @@ B) Pesquería artesanal de Sardina común:
 Organización Ene-Abr May-Ago Sep-Dic Total
 Asociación de Armadores
 Cerqueros de Valdivia
-ACERVAL A.G., Registro de
-Asociaciones Gremiales
-207-10 14.160 1.663 822 16.645
+ACERVAL A.G., Registro
+de Asociaciones
+Gremiales 207-10 14.334 1.683 822 16.849
 Sindicato de Trabajadores
 Independientes Pescadores
 Artesanales y Armadores
 Cerqueros de Valdivia,
 Registro Sindical Único
-10.02.0409 25.467 3.002 1.426 29.895
+10.02.0409 25.583,95 3.015 1.426 30.024,95
 Sindicato de Pescadores
 y Armadores Artesanales
 Cerqueros de Valdivia,
