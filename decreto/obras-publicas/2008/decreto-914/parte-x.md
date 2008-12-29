@@ -1,0 +1,7 @@
+1.- Desígnase, a contar del 11 de noviembre de 2008, a doña Ximena Loreto Ordenes Neira, RUT.
+N°9.932.057-5, Profesional (Socióloga), en el cargo de Directivo, Secretario Regional Ministerial de Obras Públicas de la XI Región de Aysén, grado 3° EUS., de la planta de la Subsecretaría de Obras Públicas, con residencia en Coyhaique.
+2.- Cancélese, a la funcionaria indicada, la asignación profesional correspondiente al grado 3° EUS., y una asignación de responsabilidad superior, equivalente a un 40% de su sueldo, conforme a lo dispuesto en la ley N°19.185 y en el D.L. N°1.170, de 1977.
+3.- Establécese, que por razones impostergables de buen servicio, la profesional mencionada deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+4.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, dependiente de la Dirección General de Obras Públicas, con cargo a los subtítulos 21-01-
+001, personal de planta, y 21.02.002, asignación profesional, de la Ley de Presupuestos año 2008.
+5.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Secretaría Regional Ministerial de Obras Públicas y Dirección Regional de Contabilidad y Finanzas de la XI Región de Aysén, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesada y demás servicios que correspondan.
