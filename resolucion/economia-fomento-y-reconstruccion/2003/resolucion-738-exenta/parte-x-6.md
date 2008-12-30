@@ -1,3 +1,0 @@
-Quinto bis.- Si se ha activado el servicio de certificación y el desembarque de la nave no se inicia dentro de los 60 minutos posteriores a la hora de inicio del desembarque, el armador deberá desactivar el servicio, solicitando a la Entidad Auditora selle sus bodegas. Dicho servicio será cobrado por la Entidad Auditora como una "Falsa Activación".
-De igual forma, el armador deberá solicitar el sellado de bodegas en los casos que la nave recale y su desembarque se inicie con posterioridad a los 60 minutos desde su hora de recalada. Este servicio tendrá el mismo valor señalado en el punto anterior.
-En ambos casos, el armador deberá activar nuevamente el servicio de certificación para ejecutar el desembarque.
