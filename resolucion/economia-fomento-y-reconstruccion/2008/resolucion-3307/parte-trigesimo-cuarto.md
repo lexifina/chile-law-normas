@@ -1,0 +1,2 @@
+Trigésimo cuarto. Todo desembarque de naves de pabellón extranjero en puertos nacionales, para efectos de transbordo, debe dar cumplimiento a los procedimientos establecidos en el instructivo Nº 02-96 "Transbordo de Productos Pesqueros Provenientes de Buques Pesqueros Factoría de Bandera Extranjera" elaborado por este Servicio.
+Lo dispuesto en el inciso anterior, también se aplicará a los barcos de pabellón extranjero no factorías.
