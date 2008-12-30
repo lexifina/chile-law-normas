@@ -9,5 +9,6 @@ e) Los Directores de los Servicios de Salud podrán rebajar los aranceles o exim
 f) El presente arancel se reajustará anualmente y en forma automática, a contar del 10 de enero de cada año, conforme a la variación que haya experimentado el Indice de Precios al Consumidor, determinado por el Instituto Nacional de Estadísticas o por el organismo que lo reemplace, entre los meses de enero y diciembre de cada año.
 g) Cuando un establecimiento deba ser objeto de más de una autorización sanitaria específica simultánea procederá el cobro de un arancel único, correspondiente a la prestación que tenga asignado el mayor valor más el 50% de los aranceles de las otras autorizaciones.
 II. Aranceles de Prestaciones
-VER DIARIO OFICIAL DE 21.02.1996, PAGINAS 4 - 6 III. VIGENCIA Y DEROGACION
+VER DIARIO OFICIAL DE 21.02.1996, PAGINAS 4 - 6
+III. VIGENCIA Y DEROGACION
 El presente arancel entrará en vigencia a contar del 1º de marzo de 1996, fecha en que quedará derogada la resolución exenta N° 982, de 31 de julio de 1986, del Ministerio de Salud.
