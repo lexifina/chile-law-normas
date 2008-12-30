@@ -1,0 +1,4 @@
+Vigésimo tercero. La Entidad Certificadora deberá completar diariamente el formulario electrónico de Registro de Movimientos FORM-RMC-02, para lo cual utilizará el formato que para estos efectos entregará el Servicio, y que deberá ser remitido semanalmente, vía correo electrónico, a la oficina del Servicio de su jurisdicción.
+Dentro de los primeros cinco días hábiles de cada
+mes, el representante regional de la Entidad Certificadora deberá enviar a la oficina del Servicio de su jurisdicción la impresión en original y firmada del Registro mensual de las certificaciones efectuadas por la entidad Certificadora y que fueron ingresadas en el formulario electrónico.
+Si durante un mes la Entidad Certificadora no ha prestado servicios de certificación, de igual forma deberá entregar la planilla antes señalada, con la frase "sin movimiento".

@@ -1,0 +1,20 @@
+Segundo. Para efectos de la presente resolución se entenderá por:
+a) Ley de Pesca: DS Nº 430 de 1991 del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892, Ley General de Pesca y Acuicultura.
+b) Sernapesca o Servicio: Servicio Nacional de Pesca.
+c) Registro: Registro Nacional de Entidades Auditoras de Desembarque (R.E.N.E.D.), creado por resolución Nº879/2005, de Sernapesca.
+d) Programa C.D.I.: Programa Certificación de Desembarques Industriales, a través del cual se establecen los requisitos, condiciones y procedimientos para la Certificación de los Desembarques de los recursos hidrobiológicos de origen Industrial.
+e) Entidad Auditora: Persona Jurídica acreditada ante Sernapesca en el Registro Nacional de Entidades Auditoras de Desembarque (R.E.N.E.D.)
+f) Entidad Certificadora: Entidad Auditora adjudicataria de una o más macrozonas para la ejecución del programa C.D.I.
+g) Certificación: Proceso documental desarrollado después que se ha constatado, por medio del uso de un sistema de pesaje habilitado, el peso del desembarque y, cuando corresponda, la composición física del mismo, el cual culmina con la firma del documento estadístico oficial correspondiente.
+h) Certificador: Persona designada por la Entidad Certificadora acreditado por Sernapesca para verificar la información de captura, por viaje de pesca, a que se refiere la Ley General de Pesca y Acuicultura, encargado de firmar el formulario estadístico, cuando éste se haga en papel.
+i) Usuarios: Armadores de naves pesqueras industriales nacionales y extranjeras que deben entregar la información de captura, por viaje de pesca, a que se refiere el artículo 63 de la Ley General de Pesca y Acuicultura, debidamente certificadas.
+j) Formulario estadístico de desembarque: Documento oficial conocido bajo las denominaciones de FORM -DI-01 o BF-01/02, a través del cual los Usuarios deben informar cada desembarque y en el cual la Entidad Auditora debe certificar la captura por viaje de pesca. Este documento puede ser en formato papel o electrónico.
+k) FORM-RMC-02: Reporte mensual a través del cual la Entidad Certificadora debe informar a Sernapesca los desembarques certificados con las indicaciones u observaciones más relevantes respecto de su cometido.
+l) T.I.C.: Tarjeta de Identificación que acredita a los certificadores como representantes de una Entidad Certificadora.
+m) Bases de Licitación: Documentos aprobados por el Director Nacional del Servicio Nacional de Pesca que contiene el conjunto de requisitos y condiciones y especificaciones para la licitación del programa C.D.I. y describen los términos o condiciones de los servicios de certificación y el contrato definitivo. Incluyen las bases administrativas y técnicas.
+n) Agenda: Cuaderno foliado proporcionado por la Entidad Certificadora y timbrado por el Servicio, en el cual el certificador registrará antecedentes operacionales de cada certificación.
+o) Supervisor: Personal de la Entidad certificadora encargado de firmar el formulario estadístico, cuando éste se envíe electrónicamente.
+p) Certificación electrónica: Procedimiento de información y certificación del desembarque, a través de Internet.
+q) Comprobante de Verificación del desembarque: Constancia escrita de la verificación efectuada en terreno por los certificadores, donde se consignarán los principales datos del servicio otorgado durante el proceso de certificación electrónica del desembarque.
+r) Sistema de pesaje habilitado: Sistema de pesaje inscrito en el Registro de Sistemas de Pesajes Electrónicos Habilitados para la Certificación de Desembarque Industrial, creado por la resolución Nº 2.982, de 20 de noviembre de 2008, del Servicio Nacional de Pesca, y el cual se identifica mediante un Código único de Registro.
+s) Número C.U.R.: Código Único de Registro que sirve para identificar a cada sistema de pesaje habilitado, de acuerdo con lo establecido en la resolución Nº 2.982, de 20 de noviembre de 2008, del Servicio.
