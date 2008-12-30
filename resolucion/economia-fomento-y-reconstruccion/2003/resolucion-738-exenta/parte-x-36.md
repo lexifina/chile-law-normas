@@ -1,1 +1,0 @@
-Trigésimo quinto.- SUPRIMIDO
