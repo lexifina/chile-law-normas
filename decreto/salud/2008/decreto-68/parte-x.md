@@ -1,0 +1,9 @@
+1º.- Modifícase el decreto Nº 118 de 2007, del Ministerio de Salud, que Determina Aporte Estatal a Municipalidades que Indica para sus Entidades Administradoras de Salud Municipal por período que señala, en la forma que a continuación se indica:
+1º.- Sustitúyese en su artículo 1º la expresión "$281.804.960.000 (Doscientos ochenta y un mil ochocientos cuatro millones novecientos sesenta mil pesos)" por la siguiente: "$281.737.743.652 (doscientos ochenta y un mil setecientos treinta y siete millones setecientos cuarenta y tres mil seiscientos cincuenta y dos pesos)"
+2º.- Sustitúyese en la letra c) del artículo 2º el listado de comunas con diferente grado de dificultad para prestar atenciones de salud, por la siguiente:
+VER DIARIO OFICIAL DE 30.12.2008, PÁGINAS 8 Y 9
+3º.- Sustitúyese en el artículo 2º letra e), Indice de Actividad de la Atención Primaria de Salud, punto I:
+- en el numeral 2, en sus columnas segunda y tercera la expresión "de 20 a 45 años" por "de 20 a 44 años"
+- en el numeral 3, en sus columnas segunda y tercera la expresión "de 40 a 64 años" por "de 45 a 64 años"
+- en el numeral 8 su tercera columna por la siguiente: "(Niños y niñas de 12 a 23 meses recuperados del riesgo o retraso desarrollo Sicomotor en el trimestre / niños y niñas de 12 a 23 meses diagnosticados con riesgo o retraso Desarrollo Sicomotor en el trimestre anterior) *100".
+2º.- El Ministerio de Salud efectuará, en la primera remisión de recursos a las Municipalidades siguiente a la entrada en vigencia del presente decreto, las compensaciones correspondientes a las diferencias a favor o en contra de estas entidades que se produzcan por las modificaciones que él ha establecido en los montos que les corresponden por concepto de asignación de desempeño difícil respecto de los dispuestos en el decreto Nº 118 de 2007, del Ministerio de Salud.
