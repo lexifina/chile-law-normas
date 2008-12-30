@@ -1,1 +1,0 @@
-Séptimo.- Se prohíbe la asignación de certificadores que al momento de activar el servicio se encuentren atendiendo a otra empresa. Sin embargo, podrá autorizarse si la nave que solicite el nuevo servicio pertenece al mismo armador y su descarga se iniciará en el mismo lugar y una vez terminada la certificación en proceso.
