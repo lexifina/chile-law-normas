@@ -1,0 +1,3 @@
+Cuarto. Los usuarios deberán activar la certificación con al menos dos horas de anticipación, informando los siguientes antecedentes: Nombre de la o las naves que requieren certificación, hora exacta de recalada de cada una de sus naves, cantidad y tipo de recurso en cada una de las bodegas de las naves y la hora precisa en que se dará inicio al desembarque.
+Sin perjuicio de lo anterior, el usuario podrá activar en un tiempo menor a los dos horas antes señaladas, quedando supeditada su atención a la disponibilidad de certificadores.
+La activación, así como las etapas posteriores, podrá ser efectuada electrónicamente en la aplicación que para estos efectos dispone el Servicio. Para este fin, los Usuarios deberán inscribirse previamente en el Servicio.
