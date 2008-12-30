@@ -1,0 +1,2 @@
+Décimo sexto. El certificador deberá verificar que la información consignada en el formulario estadístico de desembarque, en cuanto a especies capturadas y su correspondiente peso es correcta.
+Tratándose de desembarque de productos, el certificador deberá verificar que la información de captura o materia prima informada por el usuario es la correcta, para tal efecto deberá transformar la cantidad de producto desembarcado para cada especie mediante el uso de los factores de rendimiento establecidos por el Servicio.
