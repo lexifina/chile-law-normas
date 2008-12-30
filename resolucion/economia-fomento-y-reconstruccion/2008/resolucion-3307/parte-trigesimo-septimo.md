@@ -1,0 +1,1 @@
+Trigésimo séptimo. Sin perjuicio de la aplicación de las sanciones establecidas en las Bases de Licitación del Programa C.D.I., el incumplimiento de lo establecido en la presente resolución será sancionado de acuerdo a lo dispuesto en la Ley de Pesca y en la ley Nº 19.713.
