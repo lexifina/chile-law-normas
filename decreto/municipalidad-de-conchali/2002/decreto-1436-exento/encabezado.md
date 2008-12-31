@@ -1,4 +1,0 @@
-MODIFICA ORDENANZA LOCAL SOBRE FIJACION DE TARIFAS DEL SERVICIO DOMICILIARIO POR EXTRACCION DE BASURAS Y EXENCION TOTAL Y PARCIAL
-Conchalí, 19 de diciembre de 2002.- La Alcaldía decretó hoy:
-Núm. 1.436 exento.- Vistos: El decreto exento Nº 513, de 27.12.95, que aprobó ordenanza local sobre Fijación de Tarifas del Servicio Domiciliario por Extracción de Basuras y Exención Total y Parcial; decreto exento Nº 471, del 25.07.96, que modificó la anterior; decreto exento Nº 552, del 28.08.96, que rectificó y complementó decreto exento Nº 471/96; decreto exento Nº 934, del 24.12.97, que modificó la ordenanza; decreto exento Nº 117, del 11.02.98, que rectificó decreto exento Nº 934/97; decreto exento Nº 1.020, del 14.12.99, que modificó dicha ordenanza; el Acuerdo del Concejo Municipal adoptado en sesión extraordinaria del 18.12.02; y teniendo presente las facultades y atribuciones que me confiere la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
-D e c r e t o:
