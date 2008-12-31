@@ -1,1 +1,0 @@
-Anótese, comuníquese y transcríbase a las Direcciones Municipales, Tesorería Municipal, Juzgado de Policía Local y publíquese en el Diario Oficial, hecho archívese.- Fernando Ossandón Correa, Alcalde (S).- Virginia Corral Olea, Secretaria Municipal (S).
