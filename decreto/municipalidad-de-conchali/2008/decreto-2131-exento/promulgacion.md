@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese, el presente decreto en el Diario Oficial y en la página web de la Ilustre Municipalidad de Conchalí; y trascríbase a los Departamentos Municipales, hecho archívese.- Rubén Malvoa Hernández, Alcalde.- Adela Fuentealba Labbé, Secretaria Municipal.
