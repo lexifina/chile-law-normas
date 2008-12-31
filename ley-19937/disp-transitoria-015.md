@@ -1,5 +1,4 @@
-Artículo decimoquinto.- Sin perjuicio de lo establecido en el artículo 25 A del decreto ley N° 2.763, de 1979, los siguientes Establecimientos tendrán la calidad de "Establecimiento de Autogestión en Red", con las atribuciones y condiciones que señala el Título IV del decreto ley N° 2.763, de 1979, cuando cumplan los requisitos que establezca el reglamento señalado en el
-mencionado artículo:
+Artículo decimoquinto.- Sin perjuicio de lo establecido en el artículo 25 A del decreto ley N° 2.763, de 1979, los siguientes Establecimientos tendrán la calidad de "Establecimiento de Autogestión en Red", con las atribuciones y condiciones que señala el Título IV del decreto ley N° 2.763, de 1979, cuando cumplan los requisitos que establezca el reglamento señalado en el mencionado artículo:
 N° COMUNA ESTABLECIMIENTO
 1 ANGOL HOSPITAL ANGOL
 2 ANTOFAGASTA HOSPITAL REGIONAL DE
@@ -89,4 +88,4 @@ BUREN
 54 VALPARAISO HOSPITAL VALPARAISO
 55 VICTORIA HOSPITAL VICTORIA
 56 VIÑA DEL MAR HOSPITAL GUSTAVO FRICKE
-Los Establecimientos señalados en este artículo que no hayan sido calificados como "Establecimiento de Autogestión en Red" al 1 de enero del año 2009, pasarán a tener dicha calidad a contar de esa fecha, por el solo ministerio de la ley, y se encontrarán regidos por las normas establecidas en el mencionado Título. El personal directivo de estos establecimientos tendrá derecho a los beneficios remuneracionales establecidos en el artículo 68 del decreto ley Nº 2.763, de 1979, asociados al cumplimiento de los estándares establecidos en el artículo 25 G, cuando el establecimiento cumpla dichos estándares.
+Los Establecimientos señalados en este artículo que no hayan sido calificados como "Establecimiento de Autogestión en Red" al 31 de enero del año 2010, pasarán a tener dicha calidad a contar de esa fecha, por el solo ministerio de la ley, y se encontrarán regidos por las normas establecidas en el mencionado Título. El personal directivo de estos establecimientos tendrá derecho a los beneficios remuneracionales establecidos en el artículo 68 del decreto ley Nº 2.763, de 1979, asociados al cumplimiento de los estándares establecidos en el artículo 25 G, cuando el establecimiento cumpla dichos estándares.
