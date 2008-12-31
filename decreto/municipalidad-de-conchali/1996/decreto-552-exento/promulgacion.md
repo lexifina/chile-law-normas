@@ -1,1 +1,0 @@
-Anótese, comuníquese, publíquese en el Diario Oficial, y transcríbase a las Direcciones Municipales, Tesorería Municipal y Juzgado de Policía Local, hecho archívese.- Carlos Sottolichio Urquiza, Alcalde.- Adela Fuentealba Labbé, Secretaria Municipal.
