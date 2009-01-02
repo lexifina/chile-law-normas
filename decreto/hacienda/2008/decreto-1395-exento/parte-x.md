@@ -1,0 +1,1 @@
+Rectifícase el decreto exento de Hacienda Nº 1.279, de fecha 9 de diciembre de 2008, publicado en el Diario Oficial con fecha 20 de diciembre de 2008, en el siguiente sentido: donde dice "1º de enero de 2008" debe decir "1º de enero de 2009".
