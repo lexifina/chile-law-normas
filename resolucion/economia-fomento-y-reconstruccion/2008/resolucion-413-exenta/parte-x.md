@@ -39,7 +39,7 @@ Productores Pelágicos de
 la Caleta El Morro de
 Talcahuano -AGEMAPAR,
 Registro de Asociaciones
-Gremiales 376-8 4.726 5 4.731
+Gremiales 376-8 3.989 0 3.989
 Asociación Gremial de
 Armadores Pescadores
 Artesanales de Lebu,
@@ -119,8 +119,7 @@ Artesanales Caleta el
 Soldado de Talcahuano,
 Registro Sindical
 Único 08.05.0048 0,019 0,000 0,019
-Sindicato de Trabajadores
-Independientes de Pescadores
+Sindicato de Trabajadores Independientes de Pescadores
 Artesanales Merluceros y
 Afines de Caleta Lo Rojas,
 Registro Sindical
@@ -455,7 +454,7 @@ Buzos Mariscadores y
 Actividades Conexas de
 Talcahuano, SIPARBUM,
 Registro Sindical
-Único 08.05.0400 5.010 0 5.010 D.O. 17.12.2008
+Único 08.05.0400 5.010 0 5.010
 Sindicatos de Pescadores
 Artesanales, Buzos,
 Mariscadores y Actividades
@@ -463,4 +462,39 @@ Conexas " Marcelo Aravena
 Thompson", Registro
 Sindical Único 08.05.0216 0,015 0,000 0,015
 Cuota Residual 3.719 4 3.723
-2.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Clupea bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción, unidad de asignación individual, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2008, expresadas en toneladas, se efectuará de la siguiente manera:
+2.- La distribución de la fracción artesanal de la
+cuota global anual de captura de Anchoveta Engraulis ringens y Sardina común Clupea bentincki correspondiente a la VIII Región, sometida al Régimen Artesanal de Extracción, unidad de asignación individual, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2008, expresadas en toneladas, se efectuará de la siguiente manera:
+NOTA: VER DIARIO OFICIAL DE 15.02.2008, PRIMER
+CUERPO, PAGINAS 11-14
+3.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta y Sardina común, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción.
+4.- La cuota asignada a cada organización, conforme al numeral 1.- de la presente Resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
+5.- La distribución de las fracciones artesanales asignadas de conformidad con los numerales 1.- y 2.- de la presente Resolución se regirán por las siguientes reglas:
+a) Una vez agotada la fracción autorizada de
+Anchoveta conforme los numerales 1.- y 2.- de
+la presente resolución, se permitirá su
+captura en calidad de fauna acompañante en la
+pesca dirigida a Sardina común hasta un 20%
+medido en peso por viaje de pesca, conforme lo
+indicado en el Decreto Exento Nº 1.787 de
+2007, citado en Visto. Las capturas efectuadas
+en esta calidad se imputarán a prorrata a las
+fracciones autorizadas para los períodos
+siguientes conforme a la presente resolución.
+La misma regla se aplicará respecto de las
+fracciones autorizadas de Sardina común;
+b) En el evento que las fracciones señaladas en los
+numerales 1.- y 2.- de la presente resolución,
+sean extraídas antes del término del
+respectivo período autorizado, se deberán
+suspender las actividades extractivas sobre el
+recurso respectivo;
+c) Las fechas de suspensión de las faenas de
+captura serán determinadas por el Servicio
+Nacional de Pesca e informadas oportunamente a
+los interesados;
+d) Los excesos en la extracción de la fracción
+autorizada en el período respectivo se
+descontarán de la fracción autorizada para el
+periodo siguiente a la misma organización o
+embarcación respectiva.
+6.- Establécese los días lunes a viernes de cada semana, entre la fecha de la presente resolución y el 30 de abril de 2008, y, los días lunes a sábado de cada semana, entre el 1° mayo al 31 de diciembre de 2008, como días de captura para las organizaciones de pescadores artesanales y embarcaciones individualizadas en el numeral 1.- y 2.- de la presente Resolución.
