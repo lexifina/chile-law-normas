@@ -1,1 +1,0 @@
-Director (S) Serviu Metropolitano.
