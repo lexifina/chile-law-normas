@@ -1,0 +1,1 @@
+Acéptase, a contar del 10 de diciembre de 2008, la renuncia voluntaria presentada a su cargo de Subsecretario del Interior grado .C. de la EUR, del Escalafón de la Secretaría y Administración General del Ministerio del Interior, por don Felipe Harboe Bascuñán (8.826.664-1).
