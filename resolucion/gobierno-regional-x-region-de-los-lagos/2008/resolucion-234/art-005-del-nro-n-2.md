@@ -1,0 +1,1 @@
+Artículo 5: Remítanse todos los antecedentes de la presente Modificación al Plan regulador Comunal de Castro al Secretario Regional Ministerial de Vivienda y Urbanismo X Región para solicitar su informe y posterior tramitación.
