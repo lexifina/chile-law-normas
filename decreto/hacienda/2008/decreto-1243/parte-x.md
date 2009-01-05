@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 1º de septiembre de 2008, la renuncia presentada por don Jorge Antonio Marshall Rivera, RUT Nº 6.610.662-4, al cargo de Director del Consejo Directivo del Banco del Estado de Chile y Vicepresidente de esa entidad bancaria.
+2.- Nómbrase, a contar del 1º de septiembre de 2008, a doña Jessica López Saffie, RUT Nº 7.060.733-0, en el cargo de Directora del Consejo Directivo del Banco del Estado de Chile y Vicepresidenta de esa entidad bancaria.
+La señora Jessica López Saffie, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación de este decreto.
