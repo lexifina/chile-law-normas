@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Juan Pablo Egaña Baraona, RUT Nº 7.330.288-9, como representante de la Corporación de Fomento de la Producción, Corfo, ante el Consejo del Arte y la Industria Audiovisual, de conformidad a lo dispuesto en el artículo 5º letra d) de la ley Nº 19.981, sobre Fomento Audiovisual.
