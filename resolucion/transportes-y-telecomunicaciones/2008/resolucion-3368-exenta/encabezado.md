@@ -1,0 +1,10 @@
+PROHÍBE CIRCULACIÓN A VEHÍCULOS MOTORIZADOS DE TRANSPORTE DE CARGA PELIGROSA POR VÍAS QUE INDICA Y EN HORARIOS QUE SEÑALA, EN LA COMUNA DE VIÑA DEL MAR
+Núm. 3.368 exenta.- Valparaíso, 15 de diciembre de 2008.- Visto: Lo dispuesto en los artículos 113, 117 y 118 de la ley Nº 12.890 de Tránsito; el artículo 17 del D.S. Nº 298/94 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el DS Nº 148/03 de Minsal, la resolución Nº 59/85 del Ministerio de Transportes y Telecomunicaciones, y el informe técnico remitido a través del Oficio Nº 293 de 8 de mayo de 2008 y complementado por el Oficio Nº 653 de fecha 1 de septiembre de 2008, ambos del Director de Tránsito y Transporte Público de la I.
+Municipalidad de Viña del Mar.
+Considerando:
+1. El Oficio Ord. Nº 293 de fecha 8 de mayo de 2008, del Director de Tránsito y Transporte Público de la I. Municipalidad de Viña del Mar, donde solicita se disponga la prohibición de circulación de vehículos motorizados destinados al transporte de carga peligrosa, por vías de la comuna de Viña del Mar, adjuntando para ello el Informe Técnico que demuestra los problemas que causa la falta de regulación de esos vehículos en la comuna de Viña del Mar.
+2. Los impactos negativos en los aspectos de seguridad vial, deterioro de pavimentos, congestión y contaminación producidos por la circulación del transporte de carga en las vías urbanas de la comuna de Viña del Mar.
+3. El aumento del flujo vehicular por vías de la ciudad de Viña del Mar de vehículos de carga que transportan sustancias peligrosas y/o residuos peligrosos, en zonas densamente pobladas.
+4. La necesidad de evitar accidentes con sustancias peligrosas, salvaguardar la salud de la población y asegurar un transporte seguro en las zonas urbanas.
+5. Se entenderá como vehículo de carga destinado al transporte de sustancias y/o residuos peligrosos, a aquellos vehículos definidos en el D.S. Nº 298, de 1994, del Ministerio de Transportes y Telecomunicaciones y en el D.S. Nº 148/03 del Ministerio de Salud.
+Resuelvo:
