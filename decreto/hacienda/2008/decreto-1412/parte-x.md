@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 15 de noviembre de 2008, la renuncia presentada por don Tomás Campero Fernández, RUT Nº 8.539.819-9, al cargo de Director Nacional, grado 1°, de la Escala de Fiscalizadores de la Dirección de Compras y Contratación Pública.
