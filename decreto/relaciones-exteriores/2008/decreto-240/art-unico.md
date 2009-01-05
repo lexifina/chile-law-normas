@@ -1,0 +1,1 @@
+Artículo único: Promúlganse la Convención para la Protección de los Bienes Culturales en Caso de Conflicto Armado, el Reglamento para la Aplicación de la Convención, y su Protocolo, adoptados, en La Haya, el 14 de mayo de 1954, y el Segundo Protocolo de dicha Convención, adoptado el 26 de marzo de 1999; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
