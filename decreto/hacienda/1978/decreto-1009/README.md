@@ -1,6 +1,6 @@
 # Decreto 1009 de 1978, Ministerio de Hacienda: OTORGA A LOS ORGANISMOS, INSTITUCIONES Y EMPRESAS DEL ESTADO, LAS AUTORIZACIONES QUE INDICA, EN RELACION CON LAS NORMAS SOBRE CONTRATOS INTERNACIONALES PARA EL SECTOR PUBLICO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=16545&idVersion=2008-02-29>
-- Date: 2008-02-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de febrero de 2008 (2008-02-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=16545&idVersion=2009-01-05>
+- Date: 2009-01-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de enero de 2009 (2009-01-05))
 - Text layer: html
 - Units: full text (no article headings found)
