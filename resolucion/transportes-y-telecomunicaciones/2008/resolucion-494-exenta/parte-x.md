@@ -1,0 +1,1 @@
+Modifícase, el numeral primero del resuelvo de la resolución exenta Nº 171, de 5 de julio de 1996, ya citada, en el sentido de reemplazar el tramo que comprende en la categoría vial de Servicio la calle Vicuña Mackenna, por el siguiente: Desde calle Santiago hasta calle Victoria.
