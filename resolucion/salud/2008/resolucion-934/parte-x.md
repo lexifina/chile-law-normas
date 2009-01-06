@@ -1,0 +1,39 @@
+1°.- Modifícase la resolución N° 726, de 14 de noviembre de 2005, del Ministerio de Salud, que determina la Lista de Principios Activos contenidos en Productos Farmacéuticos que deben establecer equivalencia terapéutica mediante estudios "in vivo" o "in vitro", publicada en el Diario Oficial del día 29 de noviembre de 2005, agregándose a la nómina de principios activos contenidos en productos farmacéuticos que deben realizar estudios comparativos de biodisponibilidad "in vivo" para demostrar equivalencia terapéutica, los siguientes:
+28 Abacavir
+29 Acenocumarol
+30 Alprazolam
+31 Atazanavir
+32 Atenolol
+33 Atorvastatina
+34 Cefadroxilo
+35 Ciprofloxacino
+36 Clonazepam
+37 Darunavir
+38 Diclofenaco
+39 Didanosina
+40 Efavirenz
+41 Enalapril
+42 Estavudina
+43 Fluoxetina
+44 Fosamprenavir
+45 Furosemida
+46 Hidroclorotiazida
+47 Ibuprofeno
+48 Imatinib
+49 Indinavir
+50 Ketoprofeno
+51 Lamivudina
+52 Losartán
+53 Metformina
+54 Micofenolato
+55 Nelfinavir
+56 Nevirapina
+57 Omeprazol
+58 Prednisona
+59 Ritonavir
+60 Saquinavir
+61 Tacrolimus
+62 Tenofovir
+63 Zidovudina
+2°.- Los titulares de productos farmacéuticos afectos a la exigencia antes señalada, podrán optar por la bioexención, para lo cual deberán presentar una solicitud ante el Instituto de Salud Pública, acompañando los antecedentes que lo fundamenten, misma opción que corresponderá a los titulares de registros sanitarios de productos farmacéuticos que contienen los principios activos inicialmente incorporados en la nómina.
+3°.- Corresponderá al Instituto de Salud Pública determinar el nombre de los productos de referencia o comparadores que deberán considerarse por cada principio activo que deba realizar los estudios correspondientes y el cronograma de trabajo para ello.
