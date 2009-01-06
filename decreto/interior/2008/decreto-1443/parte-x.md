@@ -1,0 +1,1 @@
+Desde las 12:25 del 15 de diciembre hasta las 20:55 horas del 17 de diciembre de 2008 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior don Edmundo Pérez Yoma.
