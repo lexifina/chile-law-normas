@@ -18,8 +18,7 @@ Nº Principio Activo
 15 Dinitrato de Isosorbide
 16 Etinilestradiol
 2º.- Apruébase la siguiente lista de principios activos contenidos en productos farmacéuticos que podrán optar a bioexención de estudios "in vivo", pudiendo demostrar su equivalencia terapéutica a través de estudios cinéticos de disolución "in vitro":
-LISTA DE PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACEUTICOS QUE PODRAN OPTAR A BIOEXENCION DE ESTUDIOS "IN VIVO" PARA
-DEMOSTRAR EQUIVALENCIA TERAPEUTICA
+LISTA DE PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACEUTICOS QUE PODRAN OPTAR A BIOEXENCION DE ESTUDIOS "IN VIVO" PARA DEMOSTRAR EQUIVALENCIA TERAPEUTICA
 Nº Principio Activo
 1 Amilorida
 2 Amoxicilina
@@ -48,4 +47,40 @@ Nº Principio Activo
 25 Salbutamol
 26 Benznidazol
 27 Clorfenamina
+28 Abacavir
+29 Acenocumarol
+30 Alprazolam
+31 Atazanavir
+32 Atenolol
+33 Atorvastatina
+34 Cefadroxilo
+35 Ciprofloxacino
+36 Clonazepam
+37 Darunavir
+38 Diclofenaco
+39 Didanosina
+40 Efavirenz
+41 Enalapril
+42 Estavudina
+43 Fluoxetina
+44 Fosamprenavir
+45 Furosemida
+46 Hidroclorotiazida
+47 Ibuprofeno
+48 Imatinib
+49 Indinavir
+50 Ketoprofeno
+51 Lamivudina
+52 Losartn
+53 Metformina
+54 Micofenolato
+55 Nelfinavir
+56 Nevirapina
+57 Omeprazol
+58 Prednisona
+59 Ritonavir
+60 Saquinavir
+61 Tacrolimus
+62 Tenofovir
+63 Zidovudina
 3º.- Las nóminas que anteceden podrán ser readecuadas conforme a las recomendaciones que emanen de los organismos nacionales o internacionales expertos y de las publicaciones oficialmente reconocidas en la materia.
