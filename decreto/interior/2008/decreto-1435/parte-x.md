@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de diciembre de 2008, como Subsecretario del Interior a don Patricio Alfredo Rosende Lynch (Rut: 8.524.504-K) quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
