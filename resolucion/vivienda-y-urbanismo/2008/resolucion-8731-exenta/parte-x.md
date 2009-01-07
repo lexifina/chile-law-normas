@@ -1,0 +1,2 @@
+1º.- Modifícase la resolución exenta Nº 100 (V. y U.), de 2008, en el sentido de reemplazar en el cuadro inserto en su número 1º, modificado por las resoluciones exentas Nº 5.214 y Nº 6.105, ambas V. y U., de 2008, las filas correspondientes a la II Región (Antofagasta) y al total de los recursos por región, título, alternativa de postulación y pago de servicios de asistencia técnica, por las siguientes:
+VER DIARIO OFICIAL DE 07.01.2009, PÁGINA 4
