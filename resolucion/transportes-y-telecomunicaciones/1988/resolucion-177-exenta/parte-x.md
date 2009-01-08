@@ -1,4 +1,0 @@
-Por resolución exenta No. 177 de 13 de Abril de 1988, la Subsecretaría de Telecomunicaciones ha dictado la Norma que Establece el Código de Numeración para Servicios Especiales, que se aplicará a nivel nacional en las redes públicas de servicio telefónico.
-Esta norma tiene por objeto permitir el uso de un código de 3 dígitos para el caso de algunas prestaciones que tienen características especiales como: servicio de operadoras, acceso a servicio de emergencias, de Carabineros, Investigaciones u otros servicios que en esta resolución se identifican.
-Igualmente, se establece el procedimiento administrativo que se aplicará para que los concesionarios puedan tener acceso al uso de estos códigos.
-La Subsecretaría de Telecomunicaciones proporcionará copia de esta Norma a los concesionarios de servicios telefónicos, instituciones u organismos que hagan uso de estos servicios.-
