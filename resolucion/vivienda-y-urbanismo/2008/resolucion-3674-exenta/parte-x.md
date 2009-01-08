@@ -6,22 +6,22 @@ Región Título Título Título Total
 I II III
 De Arica y
 Parinacota 24.200 400 0 24.600
-De Tarapacá 21.850 1.400 0 23.250
+De Tarapacá 21.450 1.800 0 23.250
 De Antofagasta 41.400 2.400 0 43.800
-De Atacama 37.350 1.600 0 27.295
-De Coquimbo 84.550 2.000 0 86.550
+De Atacama 51.150 800 0 51.950
+De Coquimbo 84.750 1.800 0 86.550
 De Valparaíso 218.760 70.000 10.500 299.260
 Del L. B.
 O'Higgins 91.200 1.400 0 92.600
 Del Maule 122.824 7.000 0 129.824
-Del Bío Bío 179.575 25.800 0 205.375
+Del Bío Bío 176.575 28.800 0 205.375
 De la Araucanía 47.350 18.800 0 66.150
 De Los Ríos 25.930 3.000 250 29.180
 De Los Lagos 244.043 2.800 250 247.093
 De Aysén 35.170 200 0 35.370
-De Magallanes 47.000 0 0 47.000
-Metropolitana 652.355 350.000 1.750 1.015.760
-Total 1.873.557 486.800 12.750 2.373.107
+De Magallanes 56.250 0 0 56.250
+Metropolitana 652.355 350.000 1.750 1.004.105
+Total 1.893.407 489.200 12.750 2.395.357
 3º.- El proceso de selección, se iniciará con los postulantes ingresados hasta el último día hábil de cada mes.
 La primera selección, se iniciará con los postulantes ingresados al último día hábil del mes de julio de 2008.
 4º.- En cada selección mensual, el número de postulantes seleccionados en cada Región, para cada Título y tramo de precio de vivienda cuando corresponda, alcanzará hasta el número de subsidios susceptibles de financiar con los recursos destinados en el número 2º de la presente Resolución. En caso que los recursos sean suficientes para atender la totalidad de las postulaciones, no se aplicarán los factores de puntaje que señala el párrafo 8º, ni el proceso de selección indicado en el párrafo 9º del D.S. Nº 40 (V. y U.), de 2004, por resultar innecesario.
