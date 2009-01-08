@@ -1,6 +1,7 @@
 Establécense para el año 2008 las siguientes normas sobre modificaciones presupuestarias, sin perjuicio de las limitaciones establecidas en el artículo 4º de la ley Nº 20.232.
 I. PARTIDA 50 - TESORO PÚBLICO
-1. Sólo por decreto del Ministerio de Hacienda, se efectuarán:
+1. Sólo por decreto del Ministerio de Hacienda, se
+efectuarán:
 1.1 Traspasos entre subtítulos e ítem de los
 programas 02, 03 y 04, del capítulo 01, y
 del 04 al 05 cuando su aplicación en ambos
@@ -36,9 +37,17 @@ reducciones de ítem de los programas
 03, 04 y 05.
 1.9 Desagregación de ítem de ingresos y/o
 gastos.
-En los decretos que se dicten por aplicación de las normas 1.4 y 1.6 al 1.9 precedentes, podrán efectuarse los incrementos y modificaciones pertinentes a los presupuestos de los organismos del sector público, como asimismo las que se deriven de cargos directos a los programas 02 y 03 del capítulo 01.
-II. ORGANISMOS DEL SECTOR PÚBLICO, excluidas las Municipalidades.
-1. Sólo por decreto del Ministerio de Hacienda, se efectuarán:
+En los decretos que se dicten por aplicación de
+las normas 1.4 y 1.6 al 1.9 precedentes, podrán
+efectuarse los incrementos y modificaciones
+pertinentes a los presupuestos de los
+organismos del sector público, como asimismo
+las que se deriven de cargos directos a los
+programas 02 y 03 del capítulo 01.
+II. ORGANISMOS DEL SECTOR PÚBLICO, excluidas las
+Municipalidades.
+1. Sólo por decreto del Ministerio de Hacienda,
+se efectuarán:
 1.1 Aplicación del artículo 21 del decreto ley
 Nº 1.263, de 1975, por incrementos o
 reducciones en los presupuestos de los
@@ -91,7 +100,7 @@ de Presupuestos, con las modificaciones
 de ingresos y de gastos, que procedan,
 tanto en la entidad otorgante como en el
 organismo receptor.
-2. Por decretos del Ministerio de Hacienda, que deberá también suscribir el Ministro del ramo correspondiente, se efectuarán:
+2. Sólo por decreto del Ministerio de Hacienda, se efectuarán:
 a) TRASPASOS, en Gastos:
 2.1 De subtítulos a subtítulos, o a sus ítem,
 cuando corresponda.
@@ -135,10 +144,16 @@ corresponda.
 2.11 Modificaciones de la distribución del
 aporte fiscal libre entre los diferentes
 programas del mismo capítulo.
-No obstante, por aplicación de las normas señaladas en las letras a) y b) precedentes, el subtítulo 21 no podrá ser incrementado ni disminuido, debiendo éste regirse en materia de traspasos por la norma 1.7 de este Título.
-Asimismo, las disposiciones a que se refieren las letras a) y b) tampoco se aplicarán al subtítulo 35, el cual se regirá por las normas 1.2 y 1.3 señaladas en el presente Título, ni a los demás casos que tienen normas específicas en los Títulos I y II del presente decreto.
-III. PROGRAMAS DE INVERSIÓN REGIONAL DE LOS GOBIERNOS REGIONALES
-1. Por resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán :
+No obstante lo dispuesto precedentemente, los decretos que contengan creaciones de asignaciones identificatorias de estudios básicos, proyectos y programas de inversión, a que se refiere la norma 2.9, deberán ser suscritos, además, por el Ministro del ramo correspondiente.
+III. PROGRAMAS DE INVERSIÓN REGIONAL DE LOS GOBIERNOS
+REGIONALES
+1. Por resolución del Subsecretario de Desarrollo
+Regional y Administrativo del Ministerio del
+Interior, la que deberá ser visada por la
+Dirección de Presupuestos, y previa la
+aprobación que proceda por parte de la
+administración regional respectiva, se
+efectuarán :
 1.1 Creaciones, supresiones, incrementos o
 reducciones de asignaciones
 identificatorias especiales de estudios
@@ -149,7 +164,12 @@ iniciativas de inversión, de los Programas
 respectivos.
 1.2 Traspasos entre ítem del subtítulo 31,
 iniciativas de inversión.
-2. Por resolución del Intendente, con comunicación a la Dirección de Presupuestos, dentro del plazo de 10 días de la dictación de la Resolución y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
+2. Por resolución del Intendente, con comunicación
+a la Dirección de Presupuestos, dentro del
+plazo de 10 días de la dictación de la
+Resolución y previa la aprobación que proceda
+por parte de la administración regional
+respectiva, se efectuarán:
 A. Normativa general:
 2.1 Traspasos entre asignaciones
 identificatorias especiales de un mismo
@@ -175,11 +195,16 @@ Las resoluciones deberán contar con la
 visación que se disponga en el respectivo
 documento delegatorio.
 IV. TRIBUNALES REGIDOS POR LAS LEYES Nº 18.460 y 18.593
-1. Por resolución de la Dirección de Presupuestos se efectuarán:
+1. Por resolución de la Dirección de Presupuestos
+se efectuarán:
 1.1 Creaciones, incrementos, reducciones y
 ajustes, de ingresos y gastos.
 V. MUNICIPALIDADES
-1. Por decreto del Alcalde respectivo, con acuerdo del Concejo, según corresponda, y con envío de copia a la Subsecretaría de Desarrollo Regional y Administrativo y a la Dirección de Presupuestos, se efectuarán:
+1. Por decreto del Alcalde respectivo, con acuerdo
+del Concejo, según corresponda, y con envío de
+copia a la Subsecretaría de Desarrollo Regional
+y Administrativo y a la Dirección de
+Presupuestos, se efectuarán:
 a) TRASPASOS, en Gastos:
 1.1 De subtítulos a subtítulos, o sus ítem,
 cuando corresponda.
@@ -219,7 +244,10 @@ reducciones de asignaciones
 identificatorias especiales del subtítulo
 31 iniciativas de inversión.
 VI. SERVICIOS INCORPORADOS A LA GESTIÓN MUNICIPAL
-1. Por decreto del Alcalde respectivo, con acuerdo del Concejo, según corresponda, y con envío de copia a la Dirección de Presupuestos, se efectuarán:
+1. Por decreto del Alcalde respectivo, con acuerdo
+del Concejo, según corresponda, y con envío de
+copia a la Dirección de Presupuestos, se
+efectuarán:
 1.1 Incrementos, reducciones y ajustes, de
 ingresos y gastos.
 VII. DETERMÍNASE que:
