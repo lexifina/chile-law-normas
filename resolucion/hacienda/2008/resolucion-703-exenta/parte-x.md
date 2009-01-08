@@ -24,7 +24,7 @@ todo tipo de reaseguros sobre los riesgos
 señalados. Asimismo, se entenderá dentro de
 su objeto todas las actividades que sean
 afines o complementarias al giro asegurador
-y reasegurados, conforme al artículo cuarto
+y reasegurador, conforme al artículo cuarto
 del decreto con fuerza de ley Nº 251, de
 1931, entendiéndose dentro del objeto desde
 el momento en que la ley o la
