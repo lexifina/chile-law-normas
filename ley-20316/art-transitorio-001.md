@@ -1,0 +1,1 @@
+Artículo 1° transitorio.- Dentro de los noventa días siguientes a la publicación de la presente ley, el reglamento a que se refiere el artículo 6° de la ley N° 19.885 deberá ser modificado, adecuándolo a lo establecido en esta ley.
