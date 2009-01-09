@@ -1,1 +1,1 @@
-Artículo decimotercero. La inversión total comprometida por Electrogas S.A. para desarrollar el proyecto completo de transporte de gas de red en la zona definida en el artículo segundo del presente decreto, es de US$19.340.000, con una vida útil de 20 años.
+Artículo decimotercero. La inversión total comprometida por Electrogas S.A. para desarrollar el proyecto completo de transporte de gas de red en la zona definida en el artículo segundo del presente decreto, es de US$25.000.000, con una vida útil de 20 años.
