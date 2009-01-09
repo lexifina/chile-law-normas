@@ -1,0 +1,1 @@
+Artículo Tercero: Las disposiciones del decreto de precios de nudo que se encuentre vigente a la fecha de entrada en vigencia del presente decreto, serán sustituidas por las disposiciones contenidas en éste en todas aquellas materias en que existe duplicidad de interpretación o tratamiento.
