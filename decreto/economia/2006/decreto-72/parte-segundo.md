@@ -7,10 +7,10 @@ Norte Este
 Origen Estación de
 recepción
 Quintero Puchuncaví
-203-46 6.369.762 267.491
+263-22 6.369.790 267.153
 Destino Estación de Quillota
 entrega Plan
-Gate 325-33 6.353.433 283.348
+Gate 325-33 6.353.433 283.370
 Quillota
 Nota: (1) Basadas en el Datum Geodésico WGS 84.
 Las coordenadas que permiten ubicar el trazado del gasoducto mediante las diversas singularidades que este atraviesa, según el Plano General de Obras QQ-PG-01-0, se indican a continuación en la Tabla 2.
