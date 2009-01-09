@@ -1,0 +1,4 @@
+1.- Compleméntase la resolución exenta Nº 9.421, de fecha 18 de diciembre de 2008, que estableció para el año 2009 el valor por concepto de inscripción de cursos en el Registro Nacional correspondiente, en el sentido que a contar del día 2 de enero de 2009, los cursos que cumplan su plazo legal de vigencia, y que hayan sido efectivamente liquidados, a lo menos, una vez dentro de los 12 meses anteriores, serán reinscritos automáticamente en el Registro Nacional de Cursos sin costo para el Organismo Técnico de Capacitación (OTEC).
+2.- La actualización de los cursos indicada en el Nº 1 de esta resolución, se encontrarán exenta de pago.
+3.- Déjase expresa constancia que la presente modificación forma parte integrante de la resolución exenta Nº 9.421, de fecha 18 de diciembre de 2008.
+4.- Publíquese copia íntegra de la presente resolución en el Diario Oficial.
