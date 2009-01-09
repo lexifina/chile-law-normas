@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 1° de diciembre de 2008, la renuncia presentada por don Nicolás Eyzaguirre Guzmán, C. N. de Id. N° 5.894.609-5, al cargo de Director del Consejo Directivo del Banco del Estado de Chile.
