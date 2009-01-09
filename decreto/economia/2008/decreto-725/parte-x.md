@@ -1,0 +1,1 @@
+Exclúyase a don David Francisco Orellana Daube (RUN Nº 6.015.565-8), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 455, de 23 de mayo de 1997, publicado en el Diario Oficial de
