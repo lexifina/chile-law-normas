@@ -1,0 +1,1 @@
+Artículo Quinto: Una vez vencido el período de vigencia del presente decreto, los valores establecidos en él y sus fórmulas de indexación seguirán rigiendo conforme a lo señalado en el Artículo 112° de la Ley.
