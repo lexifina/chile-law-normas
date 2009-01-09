@@ -1,0 +1,4 @@
+Artículo 3º: Recomiéndase al Centro de Formación Técnico CENCO, atender las siguientes acciones para potenciar su desarrollo institucional futuro, de acuerdo la propia política de fortalecimiento de las carreras técnicas.
+a) Implementar un plan de marketing, actualizar y ampliar la oferta de carreras con el propósito de aumentar la matrícula para el corto, mediano y largo plazo, de acuerdo al plan diseñado por la institución.
+b) Poner en funcionamiento, en el corto plazo, el sistema de información administrativo académico, que permita contar con indicadores necesarios para la toma de decisiones y que contribuya al mejoramiento de los procesos de organización, control y evaluación de las actividades y del desarrollo general de la institución.
+c) Aplicar la política de recursos humanos diseñada, a contar del año 2009.
