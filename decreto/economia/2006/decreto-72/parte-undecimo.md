@@ -7,4 +7,4 @@ Ancho de servidumbre*)
 Temporal m Permanente m
 Propiedades fiscales,
 municipales o particulares 25 15
-*) Según detalle indicado en planos de servidumbre QQ-PS-01-2 y QQ-PS-02-2.
+*) Según detalle indicado en planos de servidumbre QQ-PS-01-5 y QQ-PS-02-3.
