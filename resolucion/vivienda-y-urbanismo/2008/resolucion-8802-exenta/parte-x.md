@@ -1,0 +1,3 @@
+Modifícase la Resolución Ex. N° 5.345,en su texto modificado por la Resolución Exenta N°5.656, ambas (V. y U.), de 2007, en la siguiente forma:
+1° Reemplázase en el resuelvo 3°, en el cuadro relativo a proyectos preseleccionados con Calificación Condicional, en la fila correspondiente al proyecto 'Los Robles', de la comuna de Angol, Región de la Araucanía, en la columna Subsidio Localización el guarismo '11.710 ' por '9.622,76'.
+2° Reemplázase en el cuadro final resumen del resuelvo 3°, en la línea total de la Región de la Araucanía el guarismo '11.710' por '9.622,76' en la cifra total el guarismo '341.093' por '339.005,76'.
