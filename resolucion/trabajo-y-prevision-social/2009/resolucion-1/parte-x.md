@@ -1,0 +1,1 @@
+- El tope imponible reajustado según lo expuesto en los considerandos anteriores, a aplicar durante el año 2009, será de 60 Unidades de Fomento.
