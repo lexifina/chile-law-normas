@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto "Creación de un Sistema Nacional Integral de Áreas Protegidas para Chile: Una Estructura Financiera y Operativa", suscrito en Santiago, el 28 de agosto de 2008; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
