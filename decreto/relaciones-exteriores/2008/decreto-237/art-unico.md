@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Código de Formación, Titulación y Guardia para la Gente de Mar (Código de Formación), adoptadas por el Comité de Seguridad Marítima mediante la resolución MSC.78 (70), de 9 de diciembre de 1998; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
