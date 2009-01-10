@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Protocolo de 1988 relativo al Convenio Internacional sobre Líneas de Carga, 1966, adoptadas por el Comité de Seguridad Marítima mediante las resoluciones MSC.143 (77), de 5 de junio de 2003, y MSC.172 (79), de 9 de diciembre de 2004; cúmplanse y publíquense en el Diario Oficial en la forma establecida en la ley Nº 18.158.
