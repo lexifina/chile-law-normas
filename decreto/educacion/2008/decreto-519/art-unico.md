@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por el período legal de tres años, la designación del arquitecto don Luis Gómez Lerou, como representante del Colegio de Arquitectos de Chile ante el Consejo de Monumentos Nacionales.
