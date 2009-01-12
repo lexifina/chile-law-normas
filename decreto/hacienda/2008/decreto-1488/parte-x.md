@@ -1,0 +1,4 @@
+1.- Renuévase, a contar del 1º de diciembre de 2008 y por un período de tres años, la designación de don Carlos Eugenio Mackenney Urzúa, RUT Nº 6.373.670-
+8, como Presidente del Consejo de Defensa del Estado, Grado 1° B, de la Escala Única de Sueldos, de la Planta de Directivos de dicho Servicio.
+Por razones de buen servicio, la renovación de dicha designación producirá sus efectos en la fecha señalada, sin esperar la total tramitación del presente decreto.
+2.- El señor Mackenney Urzúa percibirá la remuneración correspondiente al cargo de Presidente del Consejo de Defensa del Estado, según su opción ejercida conforme al derecho que le asigna la ley y conservará la propiedad de su cargo de consejero, grado 1C de la Escala Única de Sueldos, de la Planta Directivos del Consejo de Defensa del Estado.
