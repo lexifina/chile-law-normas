@@ -1,0 +1,4 @@
+APRUEBA REFORMAS DE ESTATUTOS A "SOCIEDAD SPORTIVA ITALIANA", DE VALPARAÍSO
+Santiago, 17 de octubre de 2007.- Hoy se decretó la que sigue:
+Núm. 3.134 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo de Justicia N°110, de 1979, publicado en el Diario Oficial de 20 de marzo de 1979, y sus modificaciones, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, en el decreto supremo N°782, de 2003, modificado por el decreto supremo N°800, de 2003, ambos de Justicia; en la resolución N°520, de 1996, modificada por resolución N°661, de 2002, publicada en el Diario Oficial de 31 de octubre de 2002, ambas de la Contraloría General de la República; en la ley N°19.712 y su reglamento, contenido en el decreto supremo N°59, de 2001, del Ministerio Secretaría General de Gobierno,
+Decreto:
