@@ -1,1 +1,0 @@
-Mediante resolución exenta Nº 8.211, de 3 de noviembre de 2008, el Servicio Nacional de Capacitación y Empleo dispone el cese de su inscripción en el Registro Nacional de Organismos Técnicos de Capacitación a la entidad "Servicios de Capacitación Limitada" (Corprix Limitada), RUT 77.357.970-9, contenida en la resolución exenta Nº 3.163, de 12 de octubre de 2006.
