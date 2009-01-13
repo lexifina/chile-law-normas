@@ -1,0 +1,1 @@
+Artículo único: Para los efectos de lo previsto en el artículo 9° de la resolución citada en la letra g) de los Vistos, defínanse las Horas Cargadas para el año 2009 como aquellos períodos de 60 minutos comprendidos entre las 18:00 hrs. y las 18:59 hrs. de los días lunes, martes, miércoles, jueves y viernes.
