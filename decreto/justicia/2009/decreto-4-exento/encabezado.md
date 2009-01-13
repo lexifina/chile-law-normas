@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURÍDICA Y APRUEBA ESTATUTOS A "CORPORACIÓN DEL ADULTO MAYOR CULTURAL Y SOCIAL PEDRO AGUIRRE CERDA", DE SANTIAGO
+Santiago, 6 de enero de 2009.- Hoy se decretó lo que sigue:
+Núm. 4 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo de Justicia N° 110, de 1979, publicado en el Diario Oficial de 20 de marzo de 1979, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, modificado por el decreto supremo de Justicia N° 679, de 2003, publicado en el Diario Oficial de fecha 13 de febrero de 2004; en el decreto supremo de Justicia N° 3.787, de 2004, publicado en el Diario Oficial de 7 de diciembre de 2004, y en la resolución N° 1.600, de 2008, publicada en el Diario Oficial de 6 de noviembre de 2008, de la Contraloría General de la República,
+Decreto:

@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación del Adulto Mayor Cultural y Social Pedro Aguirre Cerda", que podrá usar también el nombre de "Corporación Deportiva Cultural y Social Adulto Mayor Pedro Aguirre Cerda", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N° 518, con fecha 9 de octubre de 2008, ante la Notario Público de San Miguel, doña Alicia Espinosa Cid.
