@@ -1,0 +1,2 @@
+1.- Desígnase en representación de la Presidenta de la República, a contar del 22 de octubre de 2008, a don Andrés Sanfuentes Vergara, R.U.T. 4.135.157-8, en calidad de miembro del Consejo Directivo del Comité Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, en reemplazo de don Alejandro Ferreiro Yazigi.
+2.- Déjase constancia que don Andrés Sanfuentes Vergara, por razones de buen servicio, asumirá sus funciones en la fecha señalada, sin esperar la completa tramitación del presente decreto.
