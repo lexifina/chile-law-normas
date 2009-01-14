@@ -1,0 +1,1 @@
+Acéptase, a contar del 15 de diciembre de 2008, la renuncia voluntaria presentada a su cargo de Subsecretaria de Desarrollo Regional y Administrativo grado "C" de la EUR, por doña Claudia Inés Serrano Madrid (8.122.096-4).
