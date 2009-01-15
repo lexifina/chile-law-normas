@@ -1,0 +1,1 @@
+Artículo único: Amplíase el decreto exento Nº 3.635, de 6 de noviembre de 2008, en el sentido que autoriza que los vehículos que individualiza pueden circular además sin el disco fiscal distintivo a que se refiere el artículo 3º del D.L. 799, de 1974 del Ministerio del Interior.
