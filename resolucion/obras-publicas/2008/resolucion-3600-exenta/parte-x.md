@@ -1,0 +1,4 @@
+1. Fíjase el listado de derechos de aprovechamiento afectos al pago de patente a beneficio fiscal, por no utilización de las aguas, cuyos propietarios(as) ordenados(as) por Región y Provincia son los que se señalan a continuación:
+VER DIARIO OFICIAL DE 15.01.2009, PÁGINAS 7 A 29
+2. Comuníquese la presente resolución a la Tesorería General de la República, a la División Legal de la DGA, al Centro de Información de Recursos Hídricos, a las Direcciones Regionales y Oficinas Provinciales, a la Unidad de Fiscalización y demás oficinas de la Dirección General de Aguas que corresponda.
+3. Publíquese la presente resolución el 15 de enero de 2009 por una vez en el Diario Oficial y en un diario o periódico de cada provincia y si no lo hubiere, en uno de la capital de la región correspondiente. La publicación será complementada mediante mensaje radial de un extracto de ésta, en una emisora con cobertura territorial del área correspondiente.
