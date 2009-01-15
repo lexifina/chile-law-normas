@@ -1,0 +1,2 @@
+1º Determínase, para el Plebiscito Comunal de Vitacura que se celebrará el domingo 15 de marzo de 2009, el funcionamiento de dos (2) Colegios Escrutadores que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en nómina anexa, ordenada por región, y que forma parte integrante de la presente Resolución.
+2º Corresponderá a la Junta Electoral señalar los locales en que deberán funcionar los Colegios Escrutadores de su territorio jurisdiccional.
