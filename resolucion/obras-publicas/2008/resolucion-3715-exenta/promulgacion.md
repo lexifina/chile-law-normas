@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Rodrigo Weisner Lazo, Director General de Aguas, Ministerio de Obras Públicas.- Fernando Muñoz Sepúlveda, Jefe Depto. Adm. y Secretaría General Dirección General de Aguas, Ministerio de Obras Públicas.
