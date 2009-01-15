@@ -1,0 +1,5 @@
+1.- Rectifíquese el correlativo N° 3844 de la Resolución DGA (Exenta) N° 3600, de 23 de diciembre de 2008, en el sentido de reemplazar la palabra
+"Antofagasta" por la expresión "El Loa", y en el párrafo denominado Región de Coquimbo-Aguas Subterráneas, sustitúyase la frase "Provincia de Coquimbo" por la oración "Provincia de Elqui".
+2.- La presente Resolución se entenderá formar parte integrante para todos los efectos legales, de aquella que rectifica, la que subsistirá íntegramente en todo lo no enmendado por ésta.
+3.- Comuníquese la presente Resolución a la División de Cobranzas y Quiebras de la Tesorería General de la República, a la División Legal, a la Unidad de Fiscalización, al Centro de Información de Recursos Hídricos, Direcciones Regionales y Oficinas Provinciales y demás dependencias de la Dirección General de Aguas que correspondan.
+4.- Publíquese la presente Resolución el día 15 de enero de 2009 en el Diario Oficial de la República y en un diario o periódico de las provincias de El Loa y Elqui y si no lo hubiere, en uno de las capitales de las regiones correspondientes.
