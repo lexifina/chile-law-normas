@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Entendimiento entre el Gobierno de la República de Chile y el Gobierno de Nueva Zelandia en Materia de Becas para la Formación de Capital Humano, suscrito en Wellington, Nueva Zelandia, el 31 de julio de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
