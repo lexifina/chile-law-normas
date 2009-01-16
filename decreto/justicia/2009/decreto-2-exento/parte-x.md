@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Luterana La Reforma", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de enero y 22 de mayo de 2008, otorgadas ante los Notarios Públicos de Santiago, don Clovis Toro Campos, la primera, y don Tomás Hurtado Cárdenas, suplente del titular, don Clovis Toro Campos, la segunda.
