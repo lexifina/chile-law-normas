@@ -1,0 +1,2 @@
+Apruébase la nómina de postulantes seleccionados para el otorgamiento de Subsidio Habitacional Rural, correspondiente al llamado para proyectos emplazados en Áreas de Desarrollo Indígena definidas en la Ley N° 19.253, de acuerdo a lo establecido por la resolución exenta Nº 6.838 (V. y U.), de 2008, nómina que se adjunta y se entenderá formar parte integrante de la presente Resolución. Los recursos dispuestos para la asignación de subsidio a los postulantes, se detallan en el siguiente cuadro, por región del país:
+VER DIARIO OFICAL DE 17.01.2009, PÁGINA 5
