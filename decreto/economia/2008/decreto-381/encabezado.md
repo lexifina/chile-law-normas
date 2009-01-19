@@ -1,0 +1,3 @@
+FIJA PRECIOS DE NUDO PARA SUMINISTROS DE ELECTRICIDAD
+Núm. 381.- Santiago, 30 de octubre de 2008.- Visto: Lo dispuesto en los Artículos Transitorios 16º y 27°, en los Artículos 102°, 131º, 134º, 135º, 147º, 155º, 162º, 168º y 171º, todos del Decreto con Fuerza de Ley Nº 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fijó el texto refundido, coordinado y sistematizado del DFL N° 1, de 1982, del Ministerio de Minería, en adelante Ley General de Servicios Eléctricos o .LGSE.; lo informado por la Comisión Nacional de Energía, en Oficio Ord. CNE Nº 1845, de 15 de octubre de 2008; y lo establecido en la Resolución Nº 520 de 1996, de la Contraloría General de la República.
+Decreto :
