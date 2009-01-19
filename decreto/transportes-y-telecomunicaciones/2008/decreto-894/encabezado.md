@@ -1,4 +1,4 @@
-MODIFICA CONCESIÓN DE RADIODIFUSIÓN SONORA EN MÍNIMA COBERTURA PARA LA COMUNA DE PICA
+OTORGA CONCESIÓN DE RADIODIFUSIÓN SONORA EN MÍNIMA COBERTURA PARA LA COMUNA DE PICA
 Santiago, 3 de noviembre de 2008.- Con esta fecha se ha decretado lo que sigue:
 Núm. 894.- Vistos:
 a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
