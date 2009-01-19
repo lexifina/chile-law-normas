@@ -1,0 +1,3 @@
+Artículo primero: Desígnese, por el lapso de cuatro años, a contar del 26 de enero de 2009, como Consejeros de Consejo de Calificación Cinematográfica, en calidad de representantes del Ministerio de Educación, a las siguientes personas.
+1.- Sra. María Josefina Bilbao Mendezona, Cédula Nacional de Identidad Nº 3.380.010-K, orientadora familiar y juvenil. Nombramiento renovado por una sola vez, conforme lo dispone el artículo 4 de la ley 19.846.
+2.- Sr. Jaime Silva Baeza, Cédula Nacional de Identidad Nº 11.842.595-2, periodista, asesor de la Subsecretaría de Educación, profesional a contrata, grado 2 de la EUS.
