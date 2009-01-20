@@ -1,0 +1,6 @@
+APRUEBA PROTOCOLOS DE ENSAYOS PARA LA CERTIFICACIÓN DEL PRODUCTO ELÉCTRICO QUE INDICA
+Núm. 2.041 exenta.- Santiago, 31 de diciembre de 2008.- Visto: Lo dispuesto en la ley N° 18.410, orgánica de esta Superintendencia, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1° Que, mediante la resolución exenta N° 32, de 12.06.2008, del Ministerio de Economía, Fomento y Reconstrucción, se estableció que los Motores Trifásicos de Inducción Jaula de Ardilla deben contar con sus respectivos Certificados de Aprobación en Seguridad y Eficiencia Energética, otorgados por Organismos de Certificación autorizados por esta Superintendencia, para su comercialización en el país.
+2° Que, de acuerdo a lo dispuesto en el artículo 3°, N° 14, de la ley N° 18.410, corresponde a esta Superintendencia establecer las pruebas y ensayos, señaladas en los protocolos, que deben realizar los laboratorios o entidades de control de seguridad y calidad, para otorgar los Certificados de Aprobación a los productos eléctricos, de gas y de combustibles líquidos que cumplan con las especificaciones normales y no constituyan peligro para las personas o cosas.
+Resuelvo:
