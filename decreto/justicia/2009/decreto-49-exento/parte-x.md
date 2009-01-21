@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Sagrado Corazón de Jesús de Tegualda", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por las cuales se ha de regir la citada entidad, en las términos que dan testimonio las escrituras públicas de fechas 24 de enero y 26 de junio de 2008, otorgadas ante los Notarios Públicos de Santiago, don Raúl Undurraga Laso, la primera, y don Enrique Mira Gazmuri, suplente del titular don Raúl Undurraga Laso, la última.
