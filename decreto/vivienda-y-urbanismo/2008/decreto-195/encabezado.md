@@ -1,0 +1,4 @@
+CREA COMISIÓN ASESORA DE ESTUDIOS HABITACIONALES Y URBANOS
+Santiago, 30 de diciembre de 2008.- Hoy se decretó lo que sigue:
+Núm. 195.- Visto: La ley Nº 16.391; el decreto ley Nº 1.305, de 1975; el artículo 32 Nº 6 del D.S. Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República, que fija el texto refundido y sistematizado de la Constitución Política de la República de Chile; el número 21 del punto I del artículo 1º del D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón, y Considerando: La necesidad de que exista en el Ministerio de Vivienda y Urbanismo una comisión asesora encargada de proponer medidas para optimizar y potenciar la gestión de estudios en materias de vivienda y urbanismo, en el marco de las políticas y programas ministeriales vigentes,
+Decreto:
