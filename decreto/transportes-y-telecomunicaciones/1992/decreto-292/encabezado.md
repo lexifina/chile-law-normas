@@ -1,4 +1,5 @@
-OTORGA CONCESION DE RADIODIFUSION SONORA Santiago, 19 de Octubre de 1992.- Con esta fecha se ha decretado lo que sigue:
+OTORGA CONCESION DE RADIODIFUSION SONORA
+Santiago, 19 de Octubre de 1992.- Con esta fecha se ha decretado lo que sigue:
 Núm. 292.- Vistos:
 a) La Ley N° 18.168, de 1982 y sus posteriores modificaciones, Ley General de Telecomunicaciones.
 b) El Decreto Ley N° 1.762, de 1977.
