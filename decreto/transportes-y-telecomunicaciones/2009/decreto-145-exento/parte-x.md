@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de Quilicura, señal distintiva XQJ-033, individualizada en la letra e) de los Vistos, cuyo titular era la entidad Juventud en Acción, RUT Nº 65.092.270-0.
