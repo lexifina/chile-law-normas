@@ -1,0 +1,3 @@
+FIJA PORCENTAJE EN QUE DEBERÁN REAJUSTARSE A CONTAR DEL 1° DE DICIEMBRE DEL AÑO 2008, LAS PENSIONES DE REGÍMENES PREVISIONALES
+Núm. 1.690.- Santiago, 22 de diciembre de 2008.- Vistos: Lo dispuesto en el artículo 32, Nº6, de la Constitución Política de la República de Chile; en los artículos 14º del decreto ley Nº2.448 y 2º del decreto ley Nº2.547, ambos de 1979, y en la ley Nº18.694, y Teniendo presente: Que el Índice de Precios al Consumidor determinado por el Instituto Nacional de Estadísticas alcanzó, al 30 de noviembre del año 2007, a 133,34, y al 30 de noviembre del año 2008, llegó a la cantidad de 145,19, lo que representa una variación de 8,89 entre las fechas señaladas,
+Decreto:
