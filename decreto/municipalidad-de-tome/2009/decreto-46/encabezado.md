@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE TOMÉ MEDIANTE APROBACIÓN DEL PLAN SECCIONAL SECTOR COSTERO DE TOMÉ
+Tomé, 9 de enero de 2009.- Esta Ilustre Municipalidad decretó hoy lo siguiente:
+Núm. 46.- Vistos: Estos antecedentes: La Memoria Explicativa, la Ordenanza Local y los Planos Psec-01 y Psec-02 del estudio Plan Seccional Sector Costero de Tomé, el Acuerdo N°1465 de sesión Ordinaria N° 112 del Concejo Municipal de 22/07/2008 donde se aprueba el Plan Seccional Sector Costero de Tomé y el Informe Favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío. Las facultades que me otorga la Ley N° 18.695 Orgánica Constitucional de Municipalidades, cuyo Texto Refundido, Coordinado, Sistematizado y Actualizado fue fijado mediante el DFL N° 1 de facha 9 de Mayo del año 2006,
+Decreto :
