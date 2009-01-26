@@ -1,0 +1,2 @@
+1. Denomínase, a contar de esta fecha, el puente "Las Huellas" de la ciudad de Los Lagos, Provincia de Valdivia, Región de Los Ríos, de la siguiente manera: Puente "Quilquilco"
+2. Establézcase que todos los antecedentes existentes en decretos, resoluciones, contratos y demás documentos oficiales que digan relación con la individualización del citado puente se entenderán referidos a la denominación señalada en el punto anterior.
