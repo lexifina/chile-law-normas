@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Agaci Magallanes", con domicilio en la provincia de Magallanes, Región de Magallanes y Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de septiembre de 2005, 25 de mayo de 2006 y 4 de junio de 2007, otorgadas ante el Notario Público de Punta Arenas, don Horacio Silva Reyes.
