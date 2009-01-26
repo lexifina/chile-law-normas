@@ -149,7 +149,8 @@ ARTICULO 3.2.3.- Los destinos permitidos en la ZI son los siguientes:
 . Industrial: calificado como inofensivo o molesto por la autoridad competente.
 . Infraestructura de Transporte de apoyo a la actividad industrial.
 . Equipamiento asociado a la actividad industrial.
-. Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la actividad industrial. Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+. Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la actividad industrial.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.2.4.- En la zona ZI-8 San Vicente, ZI-12 Escuadrón y ZI-16 Colcura, se permitirá, además, la industria y almacenamiento peligroso, previo cumplimiento de las exigencias establecidas en la Ley 19.300 sobre Bases Generales del Medio Ambiente, de la normativa que precise el plan regulador comunal o seccional respectivo, y siempre que cuente con el informe favorable del Servicio de Salud correspondiente, es decir, con sus impactos mitigados o riesgos controlados.
 ARTICULO 3.2.5.- En los sectores de la ZI que no disponen de planes reguladores o seccionales, y mientras éstos no se confeccionen o amplíen sus limites urbanos vigentes, las condiciones de subdivisión predial y de edificación serán las siguientes:
 Para Industria, Almacenamiento, Bodegaje y Transporte:
@@ -176,10 +177,10 @@ ARTICULO 3.3.3 .- Los destinos permitidos en la ZAB son los siguientes:
 . Equipamiento: Asociado a la actividad referida
 . Infraestructura de Transporte.
 . Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la actividad.
-Excepcionalmente en las zonas ZAB-2 Isla Rocuant, ZAB-3 Carriel Norte y ZAB-6 Patagual, se permitirá el uso de industria molesta, informada favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados.
+Excepcionalmente en las zonas ZAB-2 Isla Rocuant, ZAB-3 Carriel Norte, ZAB-5 El Manco y ZAB-6 Patagual, se permitirá el uso de industria molesta, informada favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados debiendo cumplir, según corresponda, lo establecido en el artículo 8.2.4 de la presente Ordenanza.
 En la parte de la zona ZAB-2 Isla Rocuant que se encuentra afectada por la restricción del cono de aproximación del aeródromo Carriel Sur, se aplicará lo dispuesto en el artículo 7.2.8 de la presente Ordenanza.
 En las zonas ZAB-2 Isla Rocuant y ZAB-3 Carriel Norte se deberá considerar una faja de separación y amortiguación de 50 m. de ancho, localizada en el borde de contacto con la zona ZVN-6. Esta faja podrá ser destinada a áreas verdes, recreación, esparcimiento, vialidad, casetas de vigilancia y espacios de exhibición.
-Excepcionalmente en la parte de la zona ZAB-5 El Manco emplazada al norte del estero del mismo nombre, se prohíbe el destino de almacenamiento, acopio y bodegaje molesto y se permite el destino habitacional de loteos y conjuntos habitacionales y su equipamiento, debiendo cumplir, según corresponda, lo señalado en el artículo 8.2.4 de la presente Ordenanza.
+Las instalaciones de Infraestructura en cualquiera de sus tipos emplazadas en la Zona ZAB-5, clasificadas como inofensivas o molestas, podrán ser autorizadas siempre y cuando sean informadas favorablemente por la autoridad sanitaria respectiva, es decir, con sus impactos y riesgos controlados.
 Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.3.4.- Los predios destinados a industria, almacenamiento, acopio y bodegaje, que se emplacen en estas zonas, calificados como molestos y que colinden con zonas de destino habitacional, deberán cumplir con lo establecido en el artículo 8.2.4 de la presente Ordenanza.
 Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
@@ -361,7 +362,8 @@ ARTICULO 3.4.25.- Los destinos permitidos en la ZEMS son los siguientes:
 . Industrial: Sólo almacenamiento, acopio y talleres, inofensivos y molestos con impactos mitigados.
 . Habitacional: vivienda unifamiliar necesaria para el funcionamiento de las actividades descritas y eventualmente conjuntos habitacionales
 En la ZEMS-1 Andalién y ZEMS-2 Palomares se permitirá, además, la industria inofensiva y molesta con impactos mitigados.
-En la parte de las ZEMS que se encuentran afectadas por la restricción del cono de aproximación del aeródromo Carriel Sur, sólo se aplicará lo dispuesto en el artículo 7.2.9 de la presente Ordenanza. Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+En la parte de las ZEMS que se encuentran afectadas por la restricción del cono de aproximación del aeródromo Carriel Sur, sólo se aplicará lo dispuesto en el artículo 7.2.9 de la presente Ordenanza.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.4.26.- Las condiciones de ocupación de suelo, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 500 m2
 . Coeficiente máximo de ocupación de suelo = 0,7
@@ -438,11 +440,7 @@ ZTBC - 7 VEGAS DE COLIUMO TOME
 ZTBC - 8 COCHOLGUE TOME
 ZTBC - 9 PLAYA BLANCA CORONEL- LOTA
 ZTBC - 10 CHIVILINGO LOTA
-ZTBC - 11 Lenga Hualpén
-ZTBC - 12 Ramuntcho Hualpén
-ZTBC - 13 Chome Hualpén
-ZTBC - 14 Rocoto Hualpén
-ARTICULO 3.6.3.- Los destinos permitidos en la ZTBC son los siguientes:
+ZTBC - 11 Lenga Hualpén ZTBC - 12 Ramuntcho Hualpén ZTBC - 13 Chome Hualpén ZTBC - 14 Rocoto Hualpén ARTICULO 3.6.3.- Los destinos permitidos en la ZTBC son los siguientes:
 . Habitacional.
 . Equipamiento complementario a la habitación y al turismo.
 . Infraestructura de Transporte terrestre y marítimo de pasajeros.
@@ -528,7 +526,8 @@ ZTT - 13 PUERTO DE LOTA LOTA
 ARTICULO 3.9.3.- Los destinos permitidos en esta zona son los siguientes:
 . Infraestructura de Transporte.
 . Equipamiento asociado a las actividades de transferencia y almacenaje.
-. Industrial: Sólo almacenamiento inofensivo, molesto y eventualmente peligroso . Habitacional: Vivienda necesaria para el funcionamiento de la actividad.
+. Industrial: Sólo almacenamiento inofensivo, molesto y eventualmente peligroso
+. Habitacional: Vivienda necesaria para el funcionamiento de la actividad.
 En la Zona ZTT-4 Puerto Naval de Talcahuano se permitirá además, los usos de suelo permitidos para la Zona de Interés Institucional señalados en el artículo 3.7.3 de la presente Ordenanza.
 Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
 ARTICULO 3.9.4.- Las condiciones de ocupación de suelo, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
@@ -541,7 +540,8 @@ T I T U L O IV
 ZONIFICACION GENERAL DEL AREA DE EXTENSION URBANA
 ARTICULO 4.0.1.- El Area de Extensión Urbana definida en el artículo 2.0.5. del Título II de la presente Ordenanza, forma parte del Area Urbana Metropolitana y se divide en las siguientes zonas de nivel metropolitano:
 . ZEHM: Zona de Extensión Habitacional Mixta
-. ZEHP: Zona de Extensión Habitacional Preferente
+. ZEHP: Zona de Extensión Habitacional
+Preferente
 . ZEP : Zona de Extensión en Pendiente
 . ZDC : Zona de Desarrollo Condicionado
 . ZEI : Zona de Extensión Industrial
@@ -741,7 +741,9 @@ En las zonas ZDC-1 Peñuelas y ZDC-2 Los Budes se prohíbe el destino habitacion
 Se exceptúa de lo anterior la parte de esta zona ZDC-2 que se encuentra afecta por la restricción del cono de aproximación del aeródromo Carriel Sur, donde sólo se aplicará lo dispuesto en el artículo 7.2.8 de la presente Ordenanza.
 En la zona ZDC -3 Las Salinas se permite, además, almacenamiento, acopio y bodegaje, inofensivo y molesto, informado favorablemente por el Servicio de Salud respectivo, es decir, con sus impactos mitigados o riesgos controlados.
 En la ZDC- 8 Nahuelbuta se prohíbe el destino de infraestructura de transporte, excepto vialidad, de acuerdo a lo señalado en el artículo 2.0.9 de la presente Ordenanza.
-Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona. En la zona ZDC-15 Ramuntcho se prohíbe el destino habitacional, excepto vivienda unifamiliar necesaria para el funcionamiento de las actividades permitidas para el sector. Cualquier proyecto que se desarrolle en esta zona deberá cumplir con lo establecido en el Plan de Manejo Península de Hualpén.
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+En la zona ZDC-15 Ramuntcho se prohíbe el destino habitacional, excepto vivienda unifamiliar necesaria para el funcionamiento de las actividades permitidas para el sector. Cualquier proyecto que se desarrolle
+en esta zona deberá cumplir con lo establecido en el Plan de Manejo Península de Hualpén.
 ARTICULO 4.4.5.- Las condiciones de ocupación de suelo para la ZDC, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, serán las establecidas para la Zona de Extensión Habitacional Mixta en el artículo 4.1.5. de la presente Ordenanza, y se deberá cumplir con lo dispuesto en los artículos 4.0.3 y 4.0.4 de este instrumento.
 ARTICULO 4.4.6..- Los proyectos de loteos y/o urbanización, de todo tipo, que se emplacen en las ZDC que a continuación se indican, deberán cumplir con las siguientes condiciones especiales de ocupación de suelo:
 En las zonas ZDC colindantes con Zonas de Valor Natural:
@@ -796,7 +798,8 @@ ARTICULO 4.5.2 .- Los destinos permitidos en esta zona, serán los siguientes:
 . Infraestructura de Transporte de apoyo a la actividad industrial
 . Equipamiento asociado a la actividad industrial
 . Habitacional: Sólo vivienda unifamiliar necesaria para el funcionamiento de la industria.
-Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona. T I T U L O V
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+T I T U L O V
 ZONIFICACION GENERAL DE LAS AREAS DE PROTECCION Y DE RIESGO
 ARTICULO 5.0.1.- Las Areas de Protección y de Riesgo definidas en el Artículo 2.0.7 del Título II de la presente Ordenanza, se dividen en las siguientes zonas de nivel metropolitano:
 . ZVN: Zona de Valor Natural
@@ -860,7 +863,8 @@ ARTICULO 5.1.3- Los destinos permitidos en esta zona son los siguientes:
 . Habitacional: complementario al funcionamiento y mantención del recurso.
 . Silvícola: Sólo de protección.
 Se exceptúa de lo anterior la ZVN correspondiente a marismas y humedales, donde sólo se permitirán actividades de recuperación y protección de los ecosistemas.
-Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona. ARTICULO 5.1.4.- En el caso de los acuíferos o fuentes de agua (cursos y cuerpos de agua) que forman parte de esta zona y que estén destinados al abastecimiento de agua potable, se permitirán sólo instalaciones complementarias a dicho recurso, debiendo cumplir con las siguientes restricciones a su ocupación, aguas arriba de sus captaciones:
+Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
+ARTICULO 5.1.4.- En el caso de los acuíferos o fuentes de agua (cursos y cuerpos de agua) que forman parte de esta zona y que estén destinados al abastecimiento de agua potable, se permitirán sólo instalaciones complementarias a dicho recurso, debiendo cumplir con las siguientes restricciones a su ocupación, aguas arriba de sus captaciones:
 . Sus riberas no podrán ser intervenidas, ocupadas o explotadas sin previa autorización del Servicio de Salud respectivo, considerándose para estos efectos dos franjas de terreno ubicadas a cada lado del curso de agua, de 100 m. lineales de ancho constante cada una y perpendicular al eje principal de éste, medidas a partir de la altura máxima alcanzada por el nivel del agua en un año normal.
 . Se prohíbe verter residuos sólidos y/o líquidos de cualquier naturaleza a dichos cursos de agua.
 . No se podrá realizar faenas o actividades que puedan causar un impacto negativo en la escorrentía superficial de las franjas, que puedan afectar negativamente la calidad del agua para el consumo humano.
@@ -879,8 +883,7 @@ ARTICULO 5.2.2.- Las ZAM se grafican en el plano PRMC- 01 y sus destinos permiti
 . Habitacional.
 . Silvícola: Sólo de protección.
 Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
-ARTICULO 5.2.3.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
-. Subdivisión predial mínima = 5.000 m2
+ARTICULO 5.2.3.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes: . Subdivisión predial mínima = 5.000 m2
 . Coeficiente máximo de ocupación de suelo = 0,1
 En las ZAM correspondientes a la península de Hualpén se prohíbe el destino habitacional.
 ARTICULO 5.2.4.- Los proyectos que se emplacen en la ZAM, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con lo dispuesto en los artículos del 4.0.3 al 4.0.6 y 8.1.2, de la presente Ordenanza. Asimismo, los proyectos con destino habitacional que se localicen en esta zona, deberán cumplir también con las exigencias señaladas en el inciso primero del artículo 3.4.7 de la presente Ordenanza.
@@ -965,7 +968,8 @@ Además, en esta zona se podrán autorizar, con informes favorables de los organ
 . Industrial: calificado como inofensivo, molesto y/o peligroso por la autoridad competente
 . Infraestructura de Transporte.
 . Depósitos y/o plantas de tratamiento de residuos sólidos
-En la zona ZIS de la península de Hualpén, se prohíbe el destino industrial, minero, de infraestructura de transporte, depósitos y/o plantas de tratamiento de residuos sólidos y habitacional, exceptuado el complementario al desarrollo de la actividad. En esta zona se deberá mantener en forma permanente una franja arborizada de 20 m. contiguo a las vías estructurantes. ARTICULO 6.1.3.- Las condiciones de ocupación de suelo para esta zona son las siguientes:
+En la zona ZIS de la península de Hualpén, se prohíbe el destino industrial, minero, de infraestructura de transporte, depósitos y/o plantas de tratamiento de residuos sólidos y habitacional, exceptuado el complementario al desarrollo de la actividad. En esta zona se deberá mantener en forma permanente una franja arborizada de 20 m. contiguo a las vías estructurantes.
+ARTICULO 6.1.3.- Las condiciones de ocupación de suelo para esta zona son las siguientes:
 . Subdivisión predial mínima
 = para el uso habitacional
 complementario al desarrollo
@@ -979,12 +983,13 @@ complementario al desarrollo
 de la actividad 0,1
 = para conjuntos de viviendas con
 subsidio estatal 0,7
-= para otros usos
+= para otros usos 0,2
 = para depósitos y/o plantas de
 tratamientos de residuos sólidos
 (relleno sanitario) 30.000 m2.
 Sin perjuicio de lo anterior, para aquellos proyectos habitacionales y de equipamiento que se emplacen en sectores poblados o caseríos al interior de esta zona, les serán aplicables las condiciones de ocupación de suelo de la Zona de Asentamiento Agrícola establecidas en el artículo 6.2.4.
-Los proyectos de relleno sanitario que se emplacen en la zona ZIS correspondiente al territorio insular metropolitano podrán disminuir la superficie predial mínima definida en el presente artículo. CAPITULO VI. 2 ZONA DE ASENTAMIENTO AGRICOLA
+Los proyectos de relleno sanitario que se emplacen en la zona ZIS correspondiente al territorio insular metropolitano podrán disminuir la superficie predial mínima definida en el presente artículo.
+CAPITULO VI. 2 ZONA DE ASENTAMIENTO AGRICOLA
 ARTICULO 6.2.1.- La Zona de Asentamiento Agrícola, ZAA, corresponde a las áreas con asentamientos humanos de baja densidad, que se caracterizan por el desarrollo predominante de actividades agropecuarias.
 ARTICULO 6.2.2.- Las ZAA establecidas y graficadas en el plano PRMC-01, son las siguientes:
 ZONA DE ASENTAMIENTO AGRICOLA
@@ -1027,8 +1032,7 @@ ARTICULO 6,2.3.- Los destinos permitidos en esta zona son los siguientes:
 . Agropecuario
 Además, en esta zona se podrán autorizar, con informes favorables de los organismos competentes, los siguientes destinos:
 . Industrial calificado como inofensivo y molesto, informado favorablemente por la autoridad competente, es decir, con sus impactos mitigados o riesgos controlados.
-. Depósitos y/o plantas de tratamiento de residuos sólidos
-. Silvícola.
+. Depósitos y/o plantas de tratamiento de residuos sólidos . Silvícola.
 ARTICULO 6.2.4.- Las condiciones de ocupación de suelo para esta zona son las siguientes:
 . Subdivisión predial mínima
 = para uso habitacional 1.000 m2
@@ -1053,7 +1057,8 @@ ARTICULO 7.1.2.- Sin perjuicio de lo indicado en el artículo anterior, los tram
 VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 26 - 27
 ARTICULO 7.1.3.- Las características definitivas, tramos, ubicación, anchos mínimos entre líneas oficiales, de las vías estructurantes metropolitanas colectoras, que se indican en el cuadro siguiente, deberán ser definidas y precisadas en los planes reguladores comunales o seccionales. Se incluyen en esta categoría a los caminos públicos estructurantes del Area Rural Metropolitana, sólo para efectos de fijar sus anchos mínimos.
 Los anchos entre líneas oficiales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local señalados, serán los establecidos en la Ordenanza General de Urbanismo y Construcciones. Asimismo, los trazados de las vías colectoras propuestas serán los definidos en el presente PRMC, sólo en aquellos territorios donde no existe plan regulador comunal o seccional.
-VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 27 - 28 NOTA: El artículo segundo de la RES 112, Gobierno Regional Región del Bio Bio, publicada el 31.03.2006, modificó la presente norma, en la forma que en la citada norma se indica. Dicha actualización no se ha incorporado por razones técnicas temporales. ARTICULO 7.1.4.- Los perfiles geométricos de las vías metropolitanas, sus anchos de calzadas, empalmes, etc., así como las áreas y diseño geométrico necesario para el desarrollo de intersecciones y enlaces de la red vial definitiva del plan, serán definidos en los respectivos proyectos o estudios de vialidad, atendiendo a lo indicado en el Manual de Vialidad Urbana Volumen III REDEVU y en el Volumen III del Manual de Carreteras del MOP, y deberán contar con un informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío.
+VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 27 - 28 NOTA 1
+ARTICULO 7.1.4.- Los perfiles geométricos de las vías metropolitanas, sus anchos de calzadas, empalmes, etc., así como las áreas y diseño geométrico necesario para el desarrollo de intersecciones y enlaces de la red vial definitiva del plan, serán definidos en los respectivos proyectos o estudios de vialidad, atendiendo a lo indicado en el Manual de Vialidad Urbana Volumen III REDEVU y en el Volumen III del Manual de Carreteras del MOP, y deberán contar con un informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío.
 ARTICULO 7.1.5.- Sin perjuicio de lo dispuesto en los artículos anteriores, en los perfiles de las vías que se indican en el cuadro siguiente y que corresponden a vías corredores verdes del área metropolitana, se deberá considerar franjas destinadas a áreas verdes y ciclovías, debiendo, sus diseños y anchos, ser definidos en los planes reguladores comunales y seccionales, previendo la mantención de la continuidad funcional en sus trazados.
 VER DIARIO OFICIAL DE 28.01.2003, PAGINA 29
 CAPITULO VII. 2 REDES DE INFRAESTRUCTURA
@@ -1132,9 +1137,7 @@ ARTICULO 8.4.2.- Corresponde a los planes reguladores comunales y seccionales re
 ARTICULO 8.4.3.- Las normas generales sobre riesgos naturales aplicables en las áreas de riesgo definidas en el artículo 8.4.1. precedente, son las siguientes:
 . En aquellas áreas de riesgo natural señaladas en las letras a, b, y c del artículo 8.4.1 precedente, cuya mitigación no garantice la seguridad de las personas, se permitirá sólo instalaciones mínimas, prohibiéndose expresamente todo tipo de edificaciones y construcciones que impliquen la presencia permanente de personas, o la concentración de ellas sin posibilidad de evacuación expedita.
 . En los proyectos de urbanización colindantes a las áreas de riesgo natural definidas en las letras a y c del artículo 8.4.1, se deberá presentar un informe de riesgo, elaborado por profesionales especialistas, en el cual, se determine en detalle los límites del área de riesgo que afecta a su predio, como asimismo, las obras que deben realizarse para protegerlo y mitigar los efectos ocasionados por el riesgo. Dichos proyectos deberán contar con informe favorable previo de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
-. Los proyectos de urbanización que se emplacen en áreas que presenten riesgo de inundación y/o anegamiento a que se refiere la letra a del artículo 8.4.1, deberán disponer las medidas de mitigación que permitan asegurar el control de sus posibles efectos, fundadas y establecidas en el respectivo informe de riesgo, elaborado por profesionales especialistas.
-. Los proyectos de urbanización y edificación emplazados en terrenos de pendientes superiores a 35%, correspondientes a las áreas de riesgo señaladas en la letra c del artículo 8.4.1, deberán disponer las medidas de mitigación tendientes a evitar la erosión, derrumbes y deslizamientos en laderas y taludes naturales y artificiales, fundadas y establecidas en los respectivos informes de riesgo, elaborados por profesionales especialistas.
-. En las áreas expuestas a riesgos de tsunami referidas en la letra d del artículo 8.4.1, la municipalidad respectiva deberá contemplar planes de emergencia y exigencias de obras en los proyectos que se presenten, destinados a facilitar la evacuación de las personas, y mitigar los efectos de estos eventos.
+. Los proyectos de urbanización que se emplacen en áreas que presenten riesgo de inundación y/o anegamiento a que se refiere la letra a del artículo 8.4.1, deberán disponer las medidas de mitigación que permitan asegurar el control de sus posibles efectos, fundadas y establecidas en el respectivo informe de riesgo, elaborado por profesionales especialistas. . Los proyectos de urbanización y edificación emplazados en terrenos de pendientes superiores a 35%, correspondientes a las áreas de riesgo señaladas en la letra c del artículo 8.4.1, deberán disponer las medidas de mitigación tendientes a evitar la erosión, derrumbes y deslizamientos en laderas y taludes naturales y artificiales, fundadas y establecidas en los respectivos informes de riesgo, elaborados por profesionales especialistas. . En las áreas expuestas a riesgos de tsunami referidas en la letra d del artículo 8.4.1, la municipalidad respectiva deberá contemplar planes de emergencia y exigencias de obras en los proyectos que se presenten, destinados a facilitar la evacuación de las personas, y mitigar los efectos de estos eventos.
 CAPITULO VIII.5 NORMAS SOBRE PROYECTOS QUE GENERAN
 IMPACTO SOBRE EL SISTEMA DE
 TRANSPORTE URBANO
@@ -1181,8 +1184,7 @@ ARTICULO 8.10.3.- Las normas de seguridad establecidas por la Superintendencia d
 CAPITULO VIII. 11 NORMAS SOBRE VERTEDEROS
 ARTICULO 8.11.1 .- Los predios o recintos de vertederos, depósitos de residuos sólidos domiciliarios o rellenos sanitarios, serán destinados exclusivamente a este uso, y en ellos sólo se autorizará la construcción de edificios e instalaciones que lo complementen.
 ARTICULO 8.11.2.- Las medidas de mitigación y otras acciones de tipo ambiental, destinadas a disminuir los efectos de contaminación y molestias que originen dichas instalaciones, deberán cumplirse y ser resueltas dentro del propio predio, no pudiendo afectar a propiedades vecinas. Dichas medidas deberán contemplar, entre otras, fajas de amortiguación de los impactos.
-ARTICULO 8.11.3.- Estas instalaciones no se podrán emplazar en el Area Urbana Metropolitana, ni en las Areas de Protección y de Riesgo, y sólo se podrán emplazar en sectores de la Zona de Interés Silvoagropecuario y Zonas de Asentamiento Agrícolas del Area Rural Metropolitana, que cumplan las siguientes condiciones:
-. alejados de cursos de agua y napas subterráneas
+ARTICULO 8.11.3.- Estas instalaciones no se podrán emplazar en el Area Urbana Metropolitana, ni en las Areas de Protección y de Riesgo, y sólo se podrán emplazar en sectores de la Zona de Interés Silvoagropecuario y Zonas de Asentamiento Agrícolas del Area Rural Metropolitana, que cumplan las siguientes condiciones: . alejados de cursos de agua y napas subterráneas
 . que no presenten riesgo de remoción en masa
 . dotados de infraestructura vial y acceso adecuado
 No obstante lo anterior, estos proyectos se podrán instalar en aquellos sectores del Area Rural Metropolitana que presenten alguna de estas condiciones, siempre y cuando las medidas de mitigación que determine la evaluación de impacto ambiental, garanticen que no se producirán efectos o impactos ambientales negativos.
