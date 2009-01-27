@@ -1,0 +1,1 @@
+Artículo único: Desígnase, por el período legal de tres años, a contar de la fecha del presente decreto, en el Consejo Superior de Desarrollo Tecnológico, de la Comisión Nacional de Investigación Científica y Tecnológica (CONICYT), a don Carlos Ovalle Molina, RUT Nº 5.614.054-9, en la vacante dejada por expiración del plazo de nombramiento de doña María de la Luz Mora Gil.
