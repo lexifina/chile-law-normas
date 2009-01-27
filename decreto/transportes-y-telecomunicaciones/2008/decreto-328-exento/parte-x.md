@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, la extinción de la concesión de Servicio Público Buscapersonas Digital 900, otorgada por decreto supremo Nº 420 de 2002, del Ministerio de Transportes y Telecomunicaciones, a la empresa Angerstein y Compañía Limitada, RUT Nº 87.765.700-0, con domicilio en calle Los Hornitos Nº 8954, comuna de Vitacura, Región Metropolitana.
