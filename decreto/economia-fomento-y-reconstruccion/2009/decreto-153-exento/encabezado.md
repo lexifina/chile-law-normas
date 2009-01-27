@@ -1,0 +1,8 @@
+ESTABLECE VEDA BIOLÓGICA PARA EL RECURSO ORANGE ROUGHY EN ÁREA Y PERIODO QUE INDICA
+Núm. 153 exento.- Santiago, 22 de enero de 2009.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca en memorándum técnico (R. Pesq.) Nº 110-2008, de fecha 22 de diciembre de 2008; lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el D.F.L.
+Nº 5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 20.174 y Nº 20.175; el D.S. Nº 538 de 1998, del Ministerio de Economía, Fomento y Reconstrucción; el D.S. Nº 19 del 2001, del Ministerio Secretaría General de la Presidencia; la Resolución Nº 1.600 de 2008, de la Contraloría General de la República; las comunicaciones previas a los Consejos Zonales de Pesca de la XV, I y II Regiones; III y IV Regiones; V a IX Regiones e Islas Oceánicas, XIV, X y XI Regiones, y XII Región y Antártica Chilena.
+Considerando:
+Que el artículo 3º de la Ley General de Pesca y Acuicultura establece la facultad y el procedimiento para establecer vedas biológicas por especie en un área determinada.
+Que la Subsecretaría de Pesca ha recomendado establecer una veda biológica para el recurso Orange roughy Hoplostethus atlanticus con el objeto de reforzar la protección de sus procesos de reproducción y reclutamiento de modo de asegurar la conservación del citado recurso.
+Que se ha comunicado esta medida de conservación a los Consejos Zonales de Pesca,
+Decreto:
