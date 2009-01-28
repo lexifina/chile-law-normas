@@ -1,0 +1,1 @@
+Artículo Tercero Transitorio.- El porcentaje establecido en el número 6) del artículo 1° de esta ley, comenzará a regir a partir del primer día del mes siguiente de la fecha de publicación de la presente ley.
