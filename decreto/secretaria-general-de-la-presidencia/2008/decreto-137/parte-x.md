@@ -1,0 +1,1 @@
+Declárase vacante el cargo de consejero, ocupado por don Raúl O'Ryan Gallardo, RUT Nº 8.047.056-8, como representante de los científicos, propuesto por el Consejo de Rectores de las Universidades Chilenas, al Consejo Consultivo de la CONAMA.
