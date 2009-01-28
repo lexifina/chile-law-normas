@@ -1,0 +1,1 @@
+Artículo Quinto Transitorio.- La gratificación y el porcentaje establecido en la letra i) incorporada por el número 4) del artículo 1º de esta ley, comenzará a regir a partir del primer día del mes siguiente de la fecha de publicación de la presente ley.

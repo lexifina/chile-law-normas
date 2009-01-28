@@ -1,0 +1,1 @@
+Artículo Cuarto Transitorio.- La gratificación y el porcentaje establecido en la letra h) incorporada por el número 4) del artículo 1° de esta ley, comenzará a regir a partir del primer día del mes siguiente de la fecha de publicación de la presente ley.
