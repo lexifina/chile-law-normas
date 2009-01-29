@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Gustos Reunidos", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de diciembre de 2007 y 20 de mayo de 2008, otorgadas ante el Notario Público de Valparaíso, don Marcos Andrés Díaz León.
