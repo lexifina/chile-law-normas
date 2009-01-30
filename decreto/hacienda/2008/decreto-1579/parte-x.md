@@ -1,0 +1,4 @@
+1º.- Déjense sin efecto, en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie, con Jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Talca, las designaciones de don Enrique Reillán González, RUT Nº 1.777.053-9, como Representante del Presidente de la República, en calidad de titular, y de don Germán Rodríguez Guaita, RUT Nº 4.103.034-8, como empresario agrícola, en calidad de titular, efectuadas por decreto supremo de Hacienda Nº 346, de 8 de mayo de 1980, publicado en el Diario Oficial de 4 de junio de igual año.
+2º.- Nómbrase en su reemplazo, en el Tribunal Especial de Alzada de los Bienes Raíces de Primera Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Talca:
+Representante del Presidente de la República, en calidad de titular a don Ernesto Emilio Rahal Valderrama, RUT Nº6.335.964-5.
+Empresario Agrícola, en calidad de titular: Jorge Miguel Brito Obreque, RUT Nº 6.315.367-2.
