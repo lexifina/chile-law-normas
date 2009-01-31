@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto de Arqueología Náutica y Subacuática", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de junio y 6 de noviembre de 2008, ambas otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
