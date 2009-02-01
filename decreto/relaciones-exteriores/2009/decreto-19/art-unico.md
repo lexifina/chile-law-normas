@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la Unión Europea sobre la Participación de la República de Chile en la Operación Militar de Gestión de Crisis de la Unión Europea en Bosnia y Herzegovina (Operación Althea), suscrito en Bruselas el 25 de julio de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
