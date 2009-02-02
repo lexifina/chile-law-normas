@@ -1,0 +1,8 @@
+1°- Establécese un registro en el que deberán inscribirse, previo a la iniciación de sus actividades, todas las personas naturales o jurídicas que realicen actividades de producción, importación, transporte, almacenamiento, distribución, mezcla y comercialización de biocombustibles y sus instalaciones, de acuerdo con los formularios anexos que se acompañan en esta resolución y que forman parte integrante de la misma.
+2° Las personas jurídicas que se inscriban en el registro aludido en el resuelvo precedente, deberán acompañar la siguiente documentación:
+2.1 Copia autorizada de los estatutos sociales o escritura pública de constitución de la sociedad y de sus modificaciones.
+2.2 Copia autorizada de la publicación en el Diario Oficial del extracto de la escritura de constitución de la sociedad y de sus modificaciones.
+2.3 Copia autorizada del extracto de la escritura social, inscrito en el Registro de Comercio del Conservador de Bienes Raíces que corresponda, emitida con no más de 60 días de antelación.
+2.4 Copia autorizada de la escritura pública, en donde conste la designación del representante legal de la sociedad, cuando corresponda.
+3° Las personas naturales o jurídicas que inscriban las actividades de comercialización y/o importación, mezcla, producción, distribución y almacenamiento de biocombustibles, deberán mantener un registro permanente y actualizado, en el que conste el origen y procedencia de dicho producto. Las personas naturales o jurídicas que declaren hacer uso de instalaciones de terceros, deberán mantener un registro permanente y actualizado semestralmente, en el que se identifiquen las instalaciones contratadas.
+4° La presente resolución entrará en vigencia una vez publicada en el Diario Oficial.
