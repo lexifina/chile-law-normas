@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación, a contar del 1º de enero de 2009, de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular, Comercializadora Magallanes Limitada, RUT Nº 77.913.730-9, no ejerce la actividad en el local de Avda. Cristóbal Colón Nº 6592, para la cual le fue otorgada la patente:
+Rol Nº 401126-0 Supermercado.
+2. El Departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del Rol respectivo la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, ley de bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado.
