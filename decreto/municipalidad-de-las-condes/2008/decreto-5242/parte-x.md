@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación, a contar del 1º de enero de 2009, de las Patentes de Alcoholes que a continuación se individualizan, toda vez que su titular, Soup Salad & Bowl S.A., RUT Nº 99.535.390-3, no ejerce la actividad en el local de Avda. Isidora Goyenechea Nº 3185 - local A, para la cual le fueron otorgadas las patentes:
+Rol Nº 401188-0 Restaurante Diurno Rol Nº 401189-9 Restaurante Nocturno
+2. El Departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del Rol respectivo la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, ley de bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado.
