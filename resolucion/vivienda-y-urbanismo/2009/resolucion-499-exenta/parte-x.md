@@ -1,0 +1,5 @@
+1. Asígnanse directamente 64 Subsidios del Fondo Solidario de Vivienda en la modalidad de construcción, por un monto de 670 UF, a cada uno de los integrantes del proyecto "Futaleufú Unido", de la comuna de Futaleufú, calificado como caso de extrema relevancia y que se individualizan en la siguiente nómina:
+VER DIARIO OFICIAL DE 03.02.2009 PAGINA 6
+2. Exímese de los requisitos indicados en los títulos III, IV y V del DS Nº 174 (V. y U.) de 2005, a las 6 personas originarias de la comuna de Chaitén individualizadas en tabla del resuelvo 1 de la presente resolución, que a consecuencia de la erupción del Volcán Chaitén se encuentran calificadas como casos de emergencia.
+3. De acuerdo a lo señalado en la resolución exenta Nº 533 (V. y U.), de 1997, que Fija Procedimiento para la Prestación de Servicios de Asistencia Técnica, asígnase el monto de 1.436 UF correspondiente a honorarios de Asistencia Técnica, para estas operaciones.
+4. Los subsidios otorgados mediante la presente resolución, que ascienden a un monto total de 44.316 UF, se imputarán a los recursos autorizados a la Región de Los Lagos para el Programa Fondo Solidario de Vivienda del año 2009.
