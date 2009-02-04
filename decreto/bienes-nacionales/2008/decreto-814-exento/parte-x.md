@@ -1,0 +1,7 @@
+I.- Destínase al Ministerio de Bienes Nacionales, para la protección del sector Caserones y la conservación del patrimonio arqueológico, el inmueble fiscal ubicado en el sector Caserones, Quebrada de Tarapacá, comuna de Huara, provincia del Tamarugal, de la Región de Tarapacá, cuya inscripción de dominio a nombre del Fisco de Chile se encuentra, en mayor cabida, a fojas 1.380 Nº 1.364, del Registro de Propiedad del Conservador de Bienes Raíces de Pozo Almonte, del año 1983, singularizado en el plano Nº 01404-13-C.R., con una superficie de sesenta hectáreas (60,00 Hás.); y con los siguientes deslindes particulares según plano:
+- Noreste: Terreno Fiscal, en línea AB;
+- Sureste: Terreno Fiscal, en línea BC;
+- Suroeste: Terreno Fiscal, en línea CD, y
+- Noroeste: Terreno Fiscal, en línea DA.
+II.- El beneficiario deberá destinar el inmueble antes individualizado para sus fines propios, procurando su conservación ambiental y la protección y/o planificación del patrimonio, además de realizar una gestión y manejo sustentable de sus recursos, a fin de lograr un desarrollo sustentable de los proyectos de inversión que se ejecuten en el inmueble fiscal referido. Todo lo anterior, dentro de las facultades de administración, gestión y cuidado que le confiere la ley al Ministerio de Bienes Nacionales.
+III.- Particularmente, la presente destinación tendrá como objetivo específico la protección del sector Caserones y la conservación del patrominio arqueológico existente en el lugar.
