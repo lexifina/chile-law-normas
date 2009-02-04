@@ -1,0 +1,9 @@
+DESTINA AL MINISTERIO DE BIENES NACIONALES TERRENOS FISCALES UBICADOS EN LA COMUNA DE SAN CLEMENTE, PROVINCIA DE TALCA, REGIÓN DEL MAULE
+Núm. 776 exento.- Santiago, 15 de diciembre de 2008.- Considerando:
+Que la Constitución Política de la República garantiza a todas las personas el derecho a vivir en un medio ambiente libre de contaminación, siendo deber del Estado velar para que este derecho no se vea afectado y tutelar la preservación de la naturaleza;
+Que las áreas o terrenos fiscales que por sus características ecológicas, formaciones geológicas, flora y/o fauna, riquezas naturales o escénicas, valor científico o patrimonial o que por cualquier otra cualidad tengan una influencia significativa sobre el medio ambiente, requieren una especial atención del Estado y sus organismos;
+Que el Ministerio de Bienes Nacionales, en el ejercicio de sus funciones propias, requiere reforzar y realizar una gestión especial en la administración de terrenos fiscales, cuya vocación principal y finalidad es la conservación ambiental, protección y/o planificación del patrimonio y la gestión y manejo sustentable de sus recursos;
+Que, la destinación propuesta fue evaluada y recomendada favorablemente por la Comisión Regional del Medio Ambiente de la Región del Maule;
+Que el objetivo específico de la autodestinación de Potrero Lo Aguirre es la protección del hábitat y de las especies que representan la biodiversidad de la zona alta andina de la Región;
+Que el Ministerio de Bienes Nacionales debe cumplir con lo preceptuado en el decreto supremo N° 1.963, de 1994, del Ministerio de Relaciones Exteriores, publicado en el Diario Oficial de fecha 6 de mayo de 1995, que promulga el "Convenio sobre Diversidad Biológica" suscrito y ratificado por Chile en el año 1994, y con lo dispuesto en la "Estrategia Nacional de la Biodiversidad", aprobada por el Consejo de Ministros de la Comisión Nacional del Medio Ambiente en el año 2003,
+Decreto:
