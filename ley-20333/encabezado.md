@@ -1,0 +1,4 @@
+LEY NÚM. 20.333
+PRORROGA EL RÉGIMEN DE ZONA FRANCA INDUSTRIAL DE INSUMOS, PARTES Y PIEZAS PARA LA MINERÍA EN LA COMUNA DE TOCOPILLA EN LA REGIÓN DE ANTOFAGASTA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
