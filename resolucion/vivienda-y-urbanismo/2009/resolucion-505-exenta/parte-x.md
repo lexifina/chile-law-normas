@@ -1,0 +1,2 @@
+1º.- Dispone 703.653 UF para la selección de los subsidios a otorgar para la adquisición de viviendas construidas en función de lo establecido en el Titulo XV del D.S Nº 174 (V. y U.), de 2005, destinado a familias del Capítulo Segundo del mencionado decreto.
+El número de seleccionados en el país alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos anteriormente.
