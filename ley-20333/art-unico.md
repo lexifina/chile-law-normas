@@ -1,0 +1,1 @@
+"Artículo único.- Sustitúyese en el inciso segundo del artículo 1° de la ley N° 19.709, que establece un régimen de zona franca industrial de insumos, partes y piezas para la minería en la comuna de Tocopilla en la II Región, la palabra "ocho" por "doce".".
