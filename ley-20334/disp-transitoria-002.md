@@ -1,0 +1,2 @@
+Artículo Segundo.- Realizada la nueva elección de concejales en la comuna de Sierra Gorda, y una vez instalado el respectivo concejo municipal, se llevará a cabo, dentro de los quince días siguientes, la elección de los consejeros regionales que correspondan a la Provincia de Antofagasta.
+El mandato de los consejeros electos de conformidad al inciso precedente, se extenderá hasta completar el período que reste para cumplir el plazo de cuatro años establecido en el artículo 30 de la ley N° 19.175.".
