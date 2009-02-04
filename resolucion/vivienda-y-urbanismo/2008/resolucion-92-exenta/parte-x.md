@@ -2,22 +2,22 @@
 En tal sentido, se efectuarán procesos de selección en forma mensual con los proyectos previamente calificados con anterioridad al último día de postulación de cada mes, hasta agotar la totalidad de los recursos dispuestos para cada región.
 2º.- Los recursos involucrados para la selección de los proyectos postulantes en los concursos establecidos en el número 1º de esta resolución, para cada Región del país, es la siguiente:
 Región UF
-Arica y Parinacota 2.285
-Tarapacá 8.444
+Arica y Parinacota 0
+Tarapacá 3.448, 00
 Antofagasta 0
-Atacama 57.840
-Coquimbo 36.852
-Valparaíso 98.007
-L. B. O'Higgins 101.445
-Maule 151.050
-Bío Bío 181.381
-Araucanía 345.330
-Los Ríos 96.432
-Los Lagos 193.030
-Aysén 25.652
-Magallanes 11.780
-Metropolitana 48.472
-Total 1.358.000
+Atacama 65.238,18
+Coquimbo 6.653,19
+Valparaíso 118.704,16
+L. B. O'Higgins 49.091,21
+Maule 150.773,01
+Bío Bío 217.827,19
+Araucanía 437.004,21
+Los Ríos 84.625
+Los Lagos 153.202,58
+Aysén 26.656
+Magallanes 7.790
+Metropolitana 50.182
+Total 1.371.194,73
 3º.- Los puntajes de corte, su cálculo y procedimiento serán determinados conforme a lo establecido en la resolución exenta Nº 4.545 (V. y U.), de 2007.
 4º.- En cada concurso establecido en el número 1º de esta resolución, el número de proyectos seleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar, incluido el subsidio de saneamiento y los respectivos servicios de asistencia técnica, con los recursos previstos en la tabla anterior.
 5º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los seleccionados. La difusión de dichas nóminas podrá realizarse en un periódico de circulación regional o nacional u otro medio de comunicación pública.
