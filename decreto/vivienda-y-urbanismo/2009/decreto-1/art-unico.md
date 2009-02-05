@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el DS N°40 (V. y U.), de 2004, en el sentido de suprimir el número 5 de la letra a) del inciso tercero del artículo 37.
+Artículo transitorio.- La modificación al DS N° 40 (V. y U.), de 2004, dispuesta por el presente decreto, regirá para los llamados que se efectúen a partir desde la fecha de su publicación en el Diario Oficial, pudiéndose aplicar a beneficiarios de llamados efectuados con anterioridad a su vigencia, por ser más beneficiosa para ellos, en cuyo caso sólo se aplicará a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
