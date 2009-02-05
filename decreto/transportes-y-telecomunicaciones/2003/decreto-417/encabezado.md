@@ -1,5 +1,4 @@
-OTORGA CONCESION DE RADIODIFUSION SONORA EN MINIMA COBERTURA
-QUE INDICA PARA LA COMUNA DE LAGO VERDE
+OTORGA CONCESION DE RADIODIFUSION SONORA EN MINIMA COBERTURA QUE INDICA PARA LA COMUNA DE LAGO VERDE
 Santiago, 30 de junio de 2003.- Con esta fecha se ha decretado lo que sigue:
 Núm. 417.- Vistos:
 a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría;
