@@ -1,0 +1,4 @@
+LEY NÚM. 20.321
+SOBRE CONTRATO ESPECIAL DE LOS TRIPULANTES DE VUELO Y TRIPULANTES AUXILIARES DE AERONAVES COMERCIALES DE PASAJEROS Y CARGA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
