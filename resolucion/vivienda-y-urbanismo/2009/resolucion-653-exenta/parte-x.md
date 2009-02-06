@@ -1,0 +1,5 @@
+1. Exímese de los requisitos indicados en los títulos III, IV y V del DS Nº 174 (V. y U.), de 2005, y asígnanse directamente 6 Subsidios del Fondo Solidario de Vivienda en la modalidad de adquisición de viviendas, por un monto de 670 UF cada uno, equivalentes a 4.020 UF, a los desplazados de la comuna de Chaitén, que a consecuencia de la erupción del Volcán Chaitén se encuentran calificados como casos de emergencia y que se individualizan en la siguiente nómina:
+VER DIARIO OFICIAL DE 06.02.2009 PAGINA 11
+2. Los subsidios habitacionales que se otorguen a estos beneficiarios, se imputarán a los recursos autorizados a la Región de Los Ríos, para el Programa Fondo Solidario de Vivienda del año 2009.
+3. De acuerdo a lo señalado en la resolución Nº 533 (V. y U.), de 1997, que Fija Procedimientos para la Prestación de Servicios de Asistencia Técnica, asígnase el monto total de 90 UF correspondiente a honorarios de Asistencia Técnica para estas operaciones.
+4. Autorízase la adquisición de viviendas cuya tasación exceda de 650 UF, de acuerdo a la metodología de cálculo que señala la letra d) del inciso primero del artículo 32 del DS Nº 174 (V. y U.), de 2005.
