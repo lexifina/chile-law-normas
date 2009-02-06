@@ -1,1 +1,1 @@
-Artículo 2º.- El tránsito podrá efectuarse por las Aduanas o lugares que señale el Director Nacional de Aduanas, con aprobación del Presidente de la República.
+Artículo 2º.- El tránsito de mercancías podrá efectuarse entre las aduanas y/o cualquier punto habilitado en forma permanente en que se haya autorizado realizar todo tipo de operaciones aduaneras.
