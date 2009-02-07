@@ -1,0 +1,1 @@
+Artículo transitorio: Lo dispuesto en el inciso tercero y cuarto del artículo 9º de este decreto, se aplicará al proceso de entrega de cupones dispuesto en Decreto Supremo Nº 193 del Ministerio de Economía, Fomento y Reconstrucción de 2008.
