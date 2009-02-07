@@ -1,4 +1,4 @@
-Se asignó en el concurso público correspondiente al Primer Cuatrimestre de 2008, a la sociedad Redes y Comunicación Limitada, RUT. N° 77.739.040-K, con domicilio en Luis Tayer Ojeda N° 1145, comuna de Providencia, Región Metropolitana, una concesión de Radiodifusión Sonora en Frecuencia Modulada, para la localidad de Pichilemu, VI Región, con las características técnicas siguientes:
+Se asignó en el concurso público correspondiente al Primer Cuatrimestre de 2008, a la sociedad Redes y Comunicación Limitada, RUT. N° 77.379.040-K, con domicilio en Luis Tayer Ojeda N° 1145, comuna de Providencia, Región Metropolitana, una concesión de Radiodifusión Sonora en Frecuencia Modulada, para la localidad de Pichilemu, VI Región, con las características técnicas siguientes:
 - Potencia Máxima : 250 Watts.
 - Frecuencia : 92,3 MHz.
 - Sistema Radiante : Direccional con
@@ -23,8 +23,8 @@ Transmisora y Sistema
 Radiante : Cerro Potrero Animas s/n,
 comuna de Pichilemu, VI
 Región.
-- Coordenadas Geográficas: 34° 21' 17' Latitud Sur.
-71° 53' 04' Longitud
+- Coordenadas Geográficas: 34° 21. 17. Latitud Sur.
+71° 53. 04. Longitud
 Oeste.
 Datum: Provisorio
 Sudamericano 1956.
