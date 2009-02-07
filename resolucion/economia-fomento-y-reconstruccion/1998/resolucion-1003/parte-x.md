@@ -1,2 +1,0 @@
-Por Resolución Nº1.003, de 16 de julio de 1998 de esta Subsecretaría, autorízase a PESQUERA PACIFICO SUR S.A., para continuar desarrollando actividades pesqueras con la nave ''Viña del Mar'', con la cual podrá capturar con arrastre, en el área de pesca correspondiente al litoral de la IV a la VIII Regiones, por fuera del área de reserva artesanal el recurso hidrobiológico Merluza común.
-Déjase sin efecto la resolución Nº57 de 1998, de esta Subsecretaría, en cuanto autorizó a Pesquera San Sebastián S.A., para operar la nave ''Viña del Mar''.
