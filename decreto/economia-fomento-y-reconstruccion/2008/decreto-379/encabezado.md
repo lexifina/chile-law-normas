@@ -1,0 +1,17 @@
+ESTABLECE SUBSIDIO TRANSITORIO AL PAGO DEL CONSUMO DE ENERGÍA ELÉCTRICA Y FIJA MONTO MENSUAL, DURACIÓN, BENEFICIARIOS, PROCEDIMIENTO DE CONCESIÓN, PAGO Y DEMÁS NORMAS NECESARIAS PARA SU IMPLEMENTACIÓN
+Núm. 379.- Santiago, 28 de octubre de 2008.- Visto:
+1) Lo dispuesto en el artículo 35º de la
+Constitución Política de la República;
+2) Lo establecido en el artículo 151° del decreto con fuerza de ley Nº 4, del Ministerio de Economía, Fomento y Reconstrucción de 2006, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, en adelante indistintamente 'LGSE';
+3) El decreto supremo Nº 130, del Ministerio de Economía, Fomento y Reconstrucción, de 30 de abril de 2008, en adelante indistintamente 'D.S. 130', y las resoluciones exentas Nº 537 y 538, ambas de 18 de agosto de 2008, y las resoluciones exentas Nº 618 y 619, ambas de 16 de septiembre de 2008, todas de la Comisión Nacional de Energía, en adelante indistintamente la 'Comisión';
+4) El decreto supremo Nº 150 del Ministerio de Economía, Fomento y Reconstrucción, de 16 de mayo de 2008;
+5) Los oficios Nº 1488 y Nº 1689 de la Comisión, de 18 de agosto de 2008 y 17 de septiembre de 2008, respectivamente, de los cuales se desprende que las tarifas eléctricas para usuarios residenciales, urbanos y rurales, han registrado un incremento real acumulado superior al 5%, dentro del plazo señalado en la LGSE;
+6) El decreto Nº 291 del Ministerio de
+Planificación, en adelante indistintamente 'Mideplan', de 28 de noviembre de 2006, que Reglamenta el Diseño, uso y aplicación de la Ficha de Protección Social;
+7) El decreto Nº 160 de Mideplan, de 22 de octubre de 2007, que Aprueba el Reglamento del Registro de Información Social del Ministerio de Planificación, en adelante indistintamente el 'D.S. Nº 160';
+8) El oficio circular Nº 3200, complementado por el oficio circular Nº 4183, ambos del año 2006, de la Superintendencia de Electricidad y Combustibles, en adelante el 'OC Nº3200';
+9) El decreto supremo Nº 193, del Ministerio de Economía, Fomento y Reconstrucción, de 11 de junio de 2008; y
+Considerando:
+1) El incremento que han experimentado los valores de las tarifas eléctricas del Sistema Interconectado del Norte Grande, en adelante 'SING', del Sistema Interconectado Central, en adelante 'SIC', de los sistemas medianos de Aysén, Palena y General Carrera, en adelante conjuntamente denominados 'SSMM Aysén', de los sistemas medianos de Punta Arenas, Puerto Natales y Porvenir, en adelante conjuntamente denominados 'SSMM Magallanes', del sistema mediano de Cochamó, en adelante 'SSMM Cochamó' y del sistema mediano de Hornopirén, en adelante 'SSMM Hornopirén' luego que por medio de las Resoluciones Exentas de la Comisión Nº 537 y 538, ambas de 18 de agosto de 2008 y Nº 618 y 619, ambas de 16 de septiembre de 2008, dictadas de conformidad a lo dispuesto en el Artículo 172º de la LGSE, se reajustaran las tarifas contenidas en el D.S. 130, que fija precios de nudo para suministros de electricidad; y
+2) Que de conformidad con el Artículo 151° la LGSE, mediante un Decreto Supremo fundado expedido a través del Ministerio de Economía, Fomento y Reconstrucción, suscrito además por el Ministro de Hacienda; el Presidente de la República puede establecer un subsidio transitorio al pago de consumo de energía eléctrica, su monto mensual, beneficiarios, duración, procedimiento de concesión y pago, y demás normas necesarias para su implementación,
+Decreto:
