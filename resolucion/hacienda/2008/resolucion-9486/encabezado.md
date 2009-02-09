@@ -1,0 +1,8 @@
+AUTORIZA TRAMITACIÓN ELECTRÓNICA DE DECLARACIONES DE INGRESO QUE AMPARAN VEHÍCULOS AUTOMOTRICES ACOGIDOS A FRANQUICIA ADUANERA QUE INDICA
+Núm. 9.486.- Valparaíso, 31 de diciembre de 2008.- Vistos: La resolución Nº 1300 de 14.03.06, que sustituyó el cuerpo del Compendio de Normas Aduaneras, aprobado por resolución Nº 2.400/85.
+Considerando:
+Que, en el marco de la Agenda Normativa 2008 en la medida Nº 4 se ha solicitado ante esta Dirección Nacional que se autorice a los Agentes de Aduana tramitar por vía electrónica las declaraciones de importación acogidas a las franquicias aduaneras contempladas en la Sección 0 del Arancel Aduanero.
+Que, mediante resolución Nº 4.799 de 12.06.08 se creó en el Compendio de Normas Aduaneras el Apéndice XI al Capítulo III denominado "Franquicias Aduaneras", a fin de ir incorporando gradualmente las instrucciones de llenado y validaciones computacionales de las otras mercancías clasificadas en la Sección 0 del Arancel Aduanero.
+Que, se hace necesario incorporar en el citado Apéndice XI un Anexo con el número 3 que incluye las validaciones e instrucciones de llenado de las DIPS, para las importaciones de mercancías clasificadas en las partidas 0005 (Efectos para Embajadores, Jefe de Misión, etc) y 0007 (Efectos para las Embajadas). Asimismo, agregar al Anexo Nº 51-19 un nuevo tipo de régimen de importación.
+Que, se hace necesario que la Subdirección de Informática efectúe las respectivas validaciones computacionales en el SICOWEB, que permita aceptar a trámite por vía electrónica estas operaciones. Teniendo presente: Lo dispuesto en el artículo 76 de la Ordenanza de Aduanas, lo dispuesto en los números 7 y 8 del artículo 4º del DFL Nº 329 de 1979 y en el DL Nº 2.554 de 1979, dicto la siguiente,
+Resolución:
