@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURÍDICA Y APRUEBA ESTATUTOS A "ORGANIZACIÓN NO GUBERNAMENTAL DE DESARROLLO "CAPITAL CULTURA", DE CAUTÍN
+Santiago, 23 de enero 2009.- Hoy se decretó lo que sigue:
+Núm. 287 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo de Justicia N° 110, de 1979, publicado en el Diario Oficial de 20 de marzo de 1979, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, modificado por el decreto supremo de Justicia N° 679, de 2003, publicado en el Diario Oficial de fecha 13 de febrero de 2004; en el decreto supremo de Justicia N° 292, de 1993, publicado en el Diario Oficial de 28 de mayo de 1993, modificado por Decreto Supremo de Justicia N° 3.314, de 2004, en la Resolución N° 1600, de 2008, publicada en el Diario Oficial de 6 de noviembre de 2008, de la Contraloría General de la República,
+Decreto:
