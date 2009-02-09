@@ -1,0 +1,2 @@
+Artículo 45 transitorio: "Las vías locales y de servicio, a diferencia de las de mayor jerarquía, están afectas a declaratoria de utilidad pública en los términos señalados en el artículo Nº 33 de la ley Nº 18.695 "Orgánica Constitucional de Municipalidades".
+Prorrógase por cinco años la afectación a utilidad pública de la vialidad de jerarquía colectora, la que regirá en pleno derecho a partir de la fecha prevista para su caducidad en el artículo 59 de la Ley General de Urbanismo y Construcciones.
