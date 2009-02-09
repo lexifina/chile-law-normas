@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Capital Cultura", que podrá usar también el nombre "O.N.G. "Capital Cultura", con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N° 334, con fecha 19 de marzo de 2008, ante el Notario Público de Temuco, don Carlos Ramdohr Janssen, y la escritura pública de fecha 27 de octubre de 2008, otorgada ante la Notario Público Interino de Temuco, doña María Viviana Figueroa Jiménez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
