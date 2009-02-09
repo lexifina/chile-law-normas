@@ -1,1 +1,0 @@
-Por resolución Nº 670, de 18 de marzo de 2003, de esta Subsecretaría, autorízase a ARICA SEAFOODS PRODUCER S.A. para ampliar actividades pesqueras extractivas con la nave "Blue", entre la I y II Regiones, por fuera del área de reserva artesanal, donde podrá capturar, con poteras, los recursos Jibia y Calamar.
