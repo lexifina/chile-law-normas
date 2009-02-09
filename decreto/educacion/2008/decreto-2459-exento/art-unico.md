@@ -1,0 +1,2 @@
+Artículo único: Amplíase la declaración de Zona Típica o Pintoresca del Área Histórica de Valparaíso, declarada por los decretos exentos de Educación Nºs. 605 de 2001 y 453 de 2008, al sector delimitado por el polígono 109-110-111-112-113-103-104-109, indicado en el plano adjunto, que forma parte del presente decreto.
+El área de protección que se amplía incluye los tres inmuebles denominados Almacenes Fiscales y posee una superficie de 12.240 m².
