@@ -1,0 +1,1 @@
+Anótese, comuníquese, notifíquese, manténgase una copia íntegra de este texto en la Oficina de Partes y Archivo, Sugerencias y Reclamos, y hecho, archívese.- Jorge Gajardo García, Alcalde.- Dina Castillo González, Secretaria Municipal.
