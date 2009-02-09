@@ -1,6 +1,6 @@
 # Resolución 1303 de 2002, Ministerio de Economía, publicado el 26 de junio de 2002
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=199734&idVersion=2002-06-26>
-- Date: 2002-06-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de junio de 2002 (2002-06-26); publicada en el Diario Oficial el 26 de junio de 2002, promulgada el 24 de junio de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=199734&idVersion=2009-02-09>
+- Date: 2009-02-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de febrero de 2009 (2009-02-09))
 - Text layer: html
 - Units: full text (no article headings found)
