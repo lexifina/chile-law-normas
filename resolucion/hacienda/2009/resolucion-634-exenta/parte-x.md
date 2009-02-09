@@ -1,0 +1,3 @@
+- Modifícase la resolución 3.282, de 16 de abril de 2008, del Director Nacional de Aduanas, que establece el texto del Manual de Pagos, en los siguientes términos:
+1. Elimínase en el párrafo primero del numeral 2.6 del capítulo IV, la frase "incluyendo los casos que se disponga la aplicación de los regímenes de importación ALADI y MERCOSUR,".
+2. Reemplázase en el párrafo primero del numeral 2.7 del capítulo IV la frase "(con excepción de ALADI, MERCOSUR, India y demás Acuerdos de Complementación Económica)" por la frase "en los casos en que según éstos y el artículo 131 bis de la Ordenanza de Aduanas corresponda".
