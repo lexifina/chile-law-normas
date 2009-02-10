@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Susana Torrealba Bisquertt", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de mayo y 27 de agosto de 2008, ambas otorgadas en la Notaría Pública de Curicó, de don Rodrigo Domínguez Jara.
