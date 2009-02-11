@@ -1,0 +1,1 @@
+Por decreto exento Nº 3.398, de fecha 10 de noviembre de 2008, del Ministerio de Educación, se reemplazan a contar del año 2008, las normas de evaluación, promoción y titulación del Centro de Formación Técnica La Araucana, que fueran aprobadas por decreto exento de Educación Nº 858, del 23 de octubre de 2000.
