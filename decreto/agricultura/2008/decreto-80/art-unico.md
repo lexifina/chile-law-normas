@@ -1,0 +1,1 @@
+Artículo único.- En la designación del primer Consejo no será exigible a las organizaciones a las que se refieren las letras h), i), j) y k) del artículo 1 de este Reglamento, la acreditación de dos años de trayectoria organizacional y temática señalada en el inciso segundo del artículo 3 de este instrumento.
