@@ -1,6 +1,6 @@
 # Resolución 45 EXENTA de 2007, Ministerio de Transportes y Telecomunicaciones: ESTABLECE TARIFAS INICIALES DEL SISTEMA DE PASAJEROS DE SANTIAGO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257867&idVersion=2007-01-26>
-- Date: 2007-01-26 (LeyChile (BCN), versión «Texto Original» vigente desde el 26 de enero de 2007 (2007-01-26); publicada en el Diario Oficial el 26 de enero de 2007, promulgada el 10 de enero de 2007)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257867&idVersion=2009-02-11>
+- Date: 2009-02-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de febrero de 2009 (2009-02-11))
 - Text layer: html
 - Units: full text (no article headings found)
