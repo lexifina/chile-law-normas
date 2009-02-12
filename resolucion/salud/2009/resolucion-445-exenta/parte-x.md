@@ -1,0 +1,3 @@
+1. Dispóngase que para los productos farmacéuticos importados, cuyo control de calidad es realizado en un laboratorio externo de control de calidad, el muestreo deberá ser efectuado por dicho laboratorio externo, en conformidad con procedimientos operativos estándar y a una norma estadística apropiada, que garantice una muestra representativa del lote o partida importada a analizar.
+2. Esta Resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial.
+3. Déjase constancia que corresponderá a este Instituto, en conformidad al Art. 3° del D.S. 1876/95 del Ministerio de Salud, verificar en terreno lo establecido en la presente resolución.
