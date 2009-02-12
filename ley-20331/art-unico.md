@@ -1,0 +1,2 @@
+"Artículo único.- Renuévanse las vigencias de las declaratorias de utilidad pública a que se refiere el inciso primero del artículo transitorio de la ley N° 19.939, por el plazo de un año, contado desde la fecha de publicación de esta ley.
+Las declaratorias de utilidad pública que renueven su vigencia conforme a las disposiciones del inciso primero de este artículo podrán prorrogarse, conforme a las disposiciones establecidas en el inciso cuarto del artículo 59 del decreto con fuerza de ley N° 458, de 1975, Ley General de Urbanismo y Construcciones.".
