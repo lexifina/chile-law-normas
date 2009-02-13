@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chileno Norteamericano de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de marzo y 5 de noviembre de 2008, otorgadas ante los Notarios Públicos de Valparaíso, don Manuel Jordán López, la primera, y don Marcos Andrés Díaz León, la segunda.
