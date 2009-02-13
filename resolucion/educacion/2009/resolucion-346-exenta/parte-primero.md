@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de 4 años, a contar de la total tramitación del acto administrativo que la designa, en Calidad de Consejero del Consejo de Calificación Cinematográfica, en representación del Colegio Médico de Chile A.G., doña Moira María Nakousi Salas, Cédula Nacional de Identidad Nº10.200.953-3.
