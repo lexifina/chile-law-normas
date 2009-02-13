@@ -1,0 +1,1 @@
+Artículo tercero: Derógase expresamente la resolución exenta Nº4.520, de 23 de junio de 2008, que delegó la función de calificar, en calidad de representante del Sr. Subsecretario de Educación, en el Sr. Jaime Silva Baeza.
