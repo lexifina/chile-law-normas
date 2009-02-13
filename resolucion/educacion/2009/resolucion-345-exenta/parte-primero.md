@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, mientras mantenga la confianza, en Calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Sr. Subsecretario de Educación, a doña Paulina del Carmen María León Manfredini, orientadora vocacional, Cédula Nacional de Identidad Nº2.635.488-9, quien por razones de buen servicio asumirá sus funciones a contar de esta fecha.
