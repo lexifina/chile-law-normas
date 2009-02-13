@@ -1,0 +1,2 @@
+1.- Exceptúase el vehículo marca Hyundai, modelo Azera GLS 3.3 Aut., año 2008, Nºde motor G6DB8A135213, Nº chasis KMHFC41DP9A347901, inscripción en el Registro de Vehículos Motorizados BTHL.93-2, de propiedad de la Dirección del Trabajo y de uso exclusivo de la Directora de dicho Servicio, de la obligación contenida en el artículo 3 del decreto ley N° 799, de 1974, sobre uso de disco distintivo;
+2.- Autorízase la circulación del vehículo individualizado anteriormente en días sábado en la tarde, domingo y festivos.
