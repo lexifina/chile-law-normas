@@ -1,0 +1,3 @@
+1º Compleméntese el DS Nº729, de 18 de agosto del 2008, y declárase Camino Público, en la Región Metropolitana de Santiago, todos los tramos urbanos ubicados en los centros poblados, pueblos y ciudades, de la siguiente ruta:
+"Ruta 66, Cruce Longitudinal (Pelequén) - San Antonio, sector: Límite VI Región - Límite V Región".
+2º La ruta declarada camino público en el presente decreto sólo se considerará como tal para los efectos de la legislación sobre caminos públicos, sin que por ello pierda sus características de vía urbana, sujeta a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, Plan Regulador Metropolitano de Santiago y Planes Reguladores Comunales o Seccionales, según corresponda.
