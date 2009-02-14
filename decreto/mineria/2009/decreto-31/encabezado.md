@@ -1,0 +1,3 @@
+MODIFICA PRECIOS DE REFERENCIA Y PARIDAD PARA COMBUSTIBLES DERIVADOS DELPETRÓLEO
+Núm. 31.- Santiago, 12 de febrero de 2009.- Visto: Lo dispuesto en la ley Nº19.030, y su modificación posterior; en el decreto supremo Nº211, del Ministerio de Minería, de 19 de julio de 2000, sobre Reglamento del Fondo de Estabilización de Precios del Petróleo; el Of. Ord. Nº0157/2009, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en los Arts. 6º y 7º del referido Reglamento; en la resolución Nº1.600, de 2008, de la Contraloría General de la República; en uso de las facultades que me confiere la ley,
+Decreto:
