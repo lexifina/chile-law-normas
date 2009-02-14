@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto "Programa de Políticas Públicas de Empleo", suscrito en Santiago, el 4 de noviembre de 2008; cúmplase y publíquese en la forma establecida en la ley Nº18.158.
