@@ -1,6 +1,6 @@
 # Resolución 2881 EXENTA de 2007, Ministerio de Economía, publicado el 17 de octubre de 2007
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=265691&idVersion=2007-10-17>
-- Date: 2007-10-17 (LeyChile (BCN), versión «Texto Original» vigente desde el 17 de octubre de 2007 (2007-10-17); publicada en el Diario Oficial el 17 de octubre de 2007, promulgada el 3 de octubre de 2007)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=265691&idVersion=2009-02-14>
+- Date: 2009-02-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de febrero de 2009 (2009-02-14))
 - Text layer: html
 - Units: full text (no article headings found)
