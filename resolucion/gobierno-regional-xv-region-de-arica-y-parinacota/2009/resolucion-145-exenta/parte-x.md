@@ -1,0 +1,2 @@
+1. Declárese nulo lo obrado en el concurso público de ingreso ordenado por resolución N° 626, del 22 de julio de 2008, rectificada mediante resolución exenta N° 721, del 14 de agosto de 2008, señalada en el N° 1 de los Vistos, a partir de dichos actos administrativos.
+2. Como consecuencia de ello, se retrotrae todo al estado de dictarse una nueva resolución exenta que disponga el llamado a un nuevo concurso de ingreso a la planta de ingreso y apruebe las bases respectivas.
