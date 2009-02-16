@@ -11,4 +11,4 @@ ARTICULO Nº 208.- La regulación de la navegación del uso del lago, lagunas y 
 10. Todos los balnearios públicos y condominios, deberán demarcar adecuadamente sus zonas de baño y desembarque, las que deberán estar separadas por una franja de a lo menos 2 metros de distancia.
 Deberán señalizar adecuadamente estas zonas y la reglamentación a la cual fueran objeto.
 11. Todos los balnearios públicos y condominios deberán contar con salvavidas debidamente acreditados por la Gobernación Marítima.
-12.- Prohíbase en todo horario el tránsito de embarcaciones del tipo motos de agua y jet ski en la Laguna Avendaño de Quillón. Las demás embarcaciones a motor deberán circular en horario de las 17:00 a 21:00 hrs.
+12.- ELIMINADO
