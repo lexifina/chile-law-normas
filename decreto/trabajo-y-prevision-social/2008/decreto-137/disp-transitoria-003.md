@@ -1,0 +1,1 @@
+Artículo tercero transitorio: Primera designación de Secretario Ejecutivo. En la primera sesión de la Comisión o sesión constitutiva, sus miembros deberán abocarse a la designación del Secretario Ejecutivo, que será propuesto por el Ministro del Trabajo y Previsión Social en la primera sesión de la Comisión.
