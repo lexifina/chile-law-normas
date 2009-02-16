@@ -1,0 +1,1 @@
+- Mauricio Rojas Román, Alcalde (S).- Jorge Aguilera Fierro, Secretario Municipal (S).
