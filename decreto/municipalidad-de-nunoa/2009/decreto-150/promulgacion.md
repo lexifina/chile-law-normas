@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase el presente decreto a las direcciones municipales que corresponda. Cúmplase y hecho, archívese.- Jorge Escárate Molina, Alcalde (S); Sara Julia Barra López, Secretaria Municipal (S).
