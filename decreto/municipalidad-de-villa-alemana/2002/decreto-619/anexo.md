@@ -16,10 +16,13 @@ DESCRIPCION DEL LIMITE DEL AREA URBANA DE VILLA ALEMANA.
 ARTICULO 6. El límite del área urbana de Villa Alemana, se define por las líneas poligonales entre los puntos señalados en el Artículo 2 de la presente Ordenanza, cuyos puntos de vértice y tramos se describen a continuación. Dichos puntos se encuentran definidos por las respectivas coordenadas UTM, definición que prevalece sobre su descripción literal.
 AREA URBANA COMUNAL
 A. CIUDAD DE VILLA ALEMANA
-VER DIARIO OFICIAL DE 24.07.2002, PÁGINAS 3-5. B. NUCLEOS URBANOS: QUEBRADA ESCOBAR, EL PATAGUAL Y LO HIDALGO
+VER DIARIO OFICIAL DE 24.07.2002, PÁGINAS 3-5.
+B. NUCLEOS URBANOS: QUEBRADA ESCOBAR, EL PATAGUAL Y LO HIDALGO
 B.1. NUCLEO URBANO QUEBRADA ESCOBAR - EL PATAGUAL
-VER DIARIO OFICIAL DE 24.07.2002, PAGINAS 4-5 B.2. NUCLEO URBANO LO HIDALGO
-VER DIARIO OFICIAL DE 24.07.2002, PAGINA 5 CAPITULO III
+VER DIARIO OFICIAL DE 24.07.2002, PAGINAS 4-5
+B.2. NUCLEO URBANO LO HIDALGO
+VER DIARIO OFICIAL DE 24.07.2002, PAGINA 5
+CAPITULO III
 DEFINICIONES Y NORMAS GENERALES SOBRE USOS, SUBDIVISION Y OCUPACION DEL SUELO Y SOBRE EDIFICACION
 ARTICULO 7. USOS DEL SUELO. Los usos del suelo permitidos y prohibidos en el área urbana de Villa Alemana son los indicados en el Artículo 18 de la presente Ordenanza.
 Las edificaciones destinadas a los distintos usos permitidos deberán respetar además, la normativa de la Ley General de Urbanismo y Construcciones, de la Ordenanza General de Urbanismo y Construcciones y del Plan Intercomunal de Valparaíso, como también las normas específicas a distintos usos del suelo contenidas en la legislación vigente.
@@ -320,56 +323,26 @@ Equipamiento: 600 m2
 mínimo: Vivienda: 14 m.
 Equipamiento: 14 m.
 2.3. Coeficiente máximo de ocupación del suelo: 1,0
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 1 contenida en el
-Artículo 9 de la presente Ordenanza.
-2.5. Tipo de agrupamiento: Aislado, Pareado y
-Continuo sobre 7 m. de altura.
-2.6. Altura mínima y máxima: Altura mínima en toda la
-zona 7 m. Salvo Paseo Los Héroes.
-Altura mínima Paseo Los Héroes 4 m. en
-coincidencia con la arquería exigida.
-Altura máxima: de acuerdo a las aplicaciones de
-rasante, según el Artículo 2.6.3. de la
-Ordenanza General de Urbanismo y Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
-2.8. Antejardín mínimo y columnatas: Hasta 7 m. no se
-exige.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 1 contenida en el Artículo 9 de la presente Ordenanza.
+Para los usos de equipamiento de cualquier clase, se aplicará la Tabla 1 contenida en el artículo Nº 9, de la presente Odenanza, incrementada en un 30%.
+2.5. Tipo de agrupamiento: Aislado, Pareado y Continuo sobre 7 m. de altura.
+2.6. Altura mínima y máxima: Altura mínima en toda la zona 7 m. Salvo Paseo Los Héroes.
+Altura mínima Paseo Los Héroes 4 m. en coincidencia con la arquería exigida.
+Altura máxima: de acuerdo a las aplicaciones de rasante, según el Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.8. Antejardín mínimo y columnatas: Hasta 7 m. no se exige.
 Sobre 7 m. Para toda la zona 3 m.
 Para Paseo los Héroes 3,50 m.
-En Paseo los Héroes: Se exige galería abierta a
-la vía pública de 3,50 m. de ancho formada por
-una arquería, con una altura mínima de piso a
-cielo de 3,50 m. Cada columna de hormigón o
-albañilería que conforma la galería, tendrá una
-sección mínima en su base hasta 1 m. de altura
-de 80x80 cm. y deberán mantener una distancia
-homogénea entre columnas no inferior a 5 m.
+En Paseo los Héroes: Se exige galería abierta a la vía pública de 3,50 m. de ancho formada por una arquería, con una altura mínima de piso a cielo de 3,50 m. Cada columna de hormigón o albañilería que conforma la galería, tendrá una sección mínima en su base hasta 1 m. de altura de 80x80 cm. y deberán mantener una distancia homogénea entre columnas no inferior a 5 m.
 medidos a los ejes.
-Se permite la construcción de pisos superiores
-sobre la arquería hasta completar los 7 m. de
-altura.
-La actividad comercial en la galería se
-desarrollará obligatoriamente detrás de mamparas
-y/o vidrierías.
-2.9. Densidad neta máxima: Según aplicación de la
-Tabla 1 contenida en el Artículo 9 de la
-presente Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 1 de la
-tabla de estándares de estacionamiento vehicular
-del Art. 28 de la presente ordenanza.
+Se permite la construcción de pisos superiores sobre la arquería hasta completar los 7 m. de altura.
+La actividad comercial en la galería se desarrollará obligatoriamente detrás de mamparas y/o vidrierías.
+2.9. Densidad neta máxima: Según aplicación de la Tabla 1 contenida en el Artículo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 1 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente ordenanza.
 2.11. Elementos salientes: En Edificaciones según O.G.
 de U. y C.
-Letreros y toldos sobre la vía pública: saliente
-hasta 1 m. sobre la acera, medida desde la línea
-de cierros, a no menos de 3 m. de altura y sin
-sobrepasar los 4 m. de altura, medida desde el
-borde superior de las soleras, incluye a los
-letreros adosados a las fachadas.
-No se admiten letreros sobre techumbres ni sobre
-coronación de muros.
+Letreros y toldos sobre la vía pública: saliente hasta 1 m. sobre la acera, medida desde la línea de cierros, a no menos de 3 m. de altura y sin sobrepasar los 4 m. de altura, medida desde el borde superior de las soleras, incluye a los letreros adosados a las fachadas.
+No se admiten letreros sobre techumbres ni sobre coronación de muros.
 ZONA E1-b
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -456,41 +429,20 @@ Equipamiento: 600 m2
 predial mínimo: Vivienda: 14 m.
 Equipamiento: 16 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,6
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 1 contenida en el
-Artículo 9 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 1 contenida en el Artículo 9 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: Aislado.
-2.6. Altura máxima: Hasta 11,50 m. y de acuerdo a la
-aplicación de rasante, según el Artículo 2.6.3.
-de la Ordenanza General de Urbanismo y
-Construcciones.
-2.7. Distanciamientos y rasantes: de acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: Hasta 11,50 m. y de acuerdo a la aplicación de rasante, según el Artículo 2.6.3.
+de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: de acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: 3 m.
-Se prohíbe la construcción subterránea bajo área
-de antejardínes mínimos, en predios que
-enfrentan vías de la vialidad estructurante.
-2.9. Densidad neta máxima: Según aplicación de la
-Tabla 1 contenida en el Artículo 9 de la
-presente Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 1 de la
-tabla de estándares de estacionamiento vehicular
-del Art. 28 de la presente ordenanza.
-2.11. Cierros: Los cierros se construirán transparentes
-sobre la línea oficial, u opacos sobre la línea
-de edificación.
+Se prohíbe la construcción subterránea bajo área de antejardínes mínimos, en predios que enfrentan vías de la vialidad estructurante.
+2.9. Densidad neta máxima: Según aplicación de la Tabla 1 contenida en el Artículo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 1 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente ordenanza.
+2.11. Cierros: Los cierros se construirán transparentes sobre la línea oficial, u opacos sobre la línea de edificación.
 Ochavos: Transparentes u opacos.
-2.12. Elementos salientes: En Edificaciones según
-O.G. de U. y C.
-Letreros y toldos sobre la vía pública: saliente
-hasta 1 m. sobre la acera, medida desde la línea
-de cierros, a no menos de 2,5 m. de altura y sin
-sobrepasar los 3,5 m. de altura, medida desde el
-borde superior de las soleras, incluye a los
-letreros adosados a las fachadas.
-No se admiten letreros sobre techumbres ni sobre
-coronación de muros.
+2.12. Elementos salientes: En Edificaciones según O.G. de U. y C.
+Letreros y toldos sobre la vía pública: saliente hasta 1 m. sobre la acera, medida desde la línea de cierros, a no menos de 2,5 m. de altura y sin sobrepasar los 3,5 m. de altura, medida desde el borde superior de las soleras, incluye a los letreros adosados a las fachadas.
+No se admiten letreros sobre techumbres ni sobre coronación de muros.
 ZONA E2
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -587,23 +539,33 @@ permitidos.
 predial mínima: Vivienda 400 m2
 Equipamiento 600 m2
 Transporte 3.000 m2
+2.1.1 Para los usos de Transporte de escala
+mediana de la clase Centros y Estaciones de
+Servicio Automotor que se emplacen en
+predios esquina o que tengan frente a dos
+calles, se establece una superficie mínima
+predial de 2.100 m2.
+La Dirección de Obras Municipales
+establecerá las demás condiciones de
+edificación a los proyectos específicos,
+características de pavimentos de aceras y
+calzadas que enfrenten, fotometría del
+alumbrado y letreros, los que no se
+admitirán ni en los techos ni sobre
+coronación de muros, sin perjuicio de las
+demás condiciones que les sean aplicables de
+acuerdo a la normativa de la Ordenanza
+General de Urbanismo y Construcciones.
 2.2. Frente predial
 mínimo: Vivienda 14 m.
 Equipamiento 16 m.
 Transporte 40 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,6
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación del Artículo 9 y su Tabla 2 de la
-presente Ordenanza, y hasta 25 m. de altura en
-lotes de 1.000 m2 o más.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación del Artículo 9 y su Tabla 2 de la presente Ordenanza, y hasta 25 m. de altura en lotes de 1.000 m2 o más.
 Construcciones subterráneas.
 2.5. Tipo de agrupamiento: Aislado y Pareado.
-2.6. Altura máxima: De acuerdo a la aplicación de
-rasante, según Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: De acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: General: 3 m.
 Frente a vías
 estructurantes: 6 m.
@@ -614,34 +576,17 @@ Aviador Figueroa,
 Veteranos del '79,
 Pizarro, Barcelona,
 Araya: 6 m.
-Se prohíbe la construcción subterránea bajo área
-de antejardines establecidos, frente a vías
-estructurantes y calles individualizadas.
-2.9. Densidad neta máxima: Según aplicación de la
-Tabla 2 contenida en el Articulo 9 de la presente
-Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 1 de la
-tabla de estándares de estacionamiento vehicular
-del Art. 28 de la presente ordenanza.
-2.11. Acceso a estacionamiento: No podrán construirse
-acceso a estacionamientos, ni salidas desde
-ellos, a calles Progreso entre calles Berlín y
-París, y calle Ignacio Carrera Pinto entre calles
-Berlín y Madrid.
-2.12. Cierros: Los cierros se construirán transparentes
-sobre la línea oficial, u opacos sobre la línea
-de edificación.
+Se prohíbe la construcción subterránea bajo área de antejardines establecidos, frente a vías estructurantes y calles individualizadas.
+2.9. Densidad neta máxima: Según aplicación de la Tabla 2 contenida en el Articulo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 1 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente ordenanza.
+2.11. Acceso a estacionamiento: No podrán construirse acceso a estacionamientos, ni salidas desde ellos, a calles Progreso entre calles Berlín y París, y calle Ignacio Carrera Pinto entre calles Berlín y Madrid.
+2.12. Cierros: Los cierros se construirán transparentes sobre la línea oficial, u opacos sobre la línea de edificación.
 Ochavos: Transparentes u opacos.
 2.13. Elementos salientes: En Edificaciones según O.G.
 de U. y C.
-Letreros: solamente en la línea oficial de
-edificación. No se admiten letreros sobre
-techumbre ni sobre coronación de muros.
+Letreros: solamente en la línea oficial de edificación. No se admiten letreros sobre techumbre ni sobre coronación de muros.
 Toldos: Hasta 1 m. de voladizo sobre la acera.
-Medida desde la línea de cierros y con una altura
-a no menos de 3 m. de altura y sin sobrepasar los
-4 m. de altura, medidos desde el nivel superior
-de la solera.
+Medida desde la línea de cierros y con una altura a no menos de 3 m. de altura y sin sobrepasar los 4 m. de altura, medidos desde el nivel superior de la solera.
 ZONA E3-a
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -732,8 +677,7 @@ con calificación
 inofensiva sobre
 emanaciones, ruidos e
 impacto vial.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda,
@@ -750,19 +694,11 @@ artesanales: 12 m.
 Equipamiento restante: 14 m.
 Industria y Transporte: 40 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,6
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el Artículo
-9 de la presente Ordenanza.
-2.5. Tipo de agrupamiento: Aislado: Vivienda,
-Equipamiento, Transporte, Industria.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
+2.5. Tipo de agrupamiento: Aislado: Vivienda, Equipamiento, Transporte, Industria.
 Pareado: Vivienda y Equipamiento.
-2.6. Altura máxima: Hasta 14 m. y de acuerdo a la
-aplicación de rasante, según Artículo 2.6.3. de
-la Ordenanza General de Urbanismo y
-Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: Hasta 14 m. y de acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: General: 3 m.
 Frente a vías
 estructurantes: 4,5 m.
@@ -770,20 +706,13 @@ Establecimientos
 Industriales: 6 m.
 Transporte: 6 m.
 Se prohíbe la construcción subterránea bajo área
-de antejardines establecidos frente a vías
-estructurantes.
-2.9. Densidad neta máxima: Según aplicación de la
-Tabla 2 contenida en el Artículo 9 de la presente
-Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 1 de la
-tabla de estándares de estacionamiento vehicular
-del Art. 28 de la presente ordenanza.
-2.11. Elementos salientes: En edificaciones según
-O.G. de U. y C.
+de antejardines establecidos frente a vías estructurantes.
+2.9. Densidad neta máxima: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 1 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente ordenanza.
+2.11. Elementos salientes: En edificaciones según O.G. de U. y C.
 Letreros: de ningún tipo sobre la vía pública.
 2.12. Cierros: Los cierros se construirán
-transparentes sobre la línea oficial, u opacos
-sobre la línea de edificación.
+transparentes sobre la línea oficial, u opacos sobre la línea de edificación.
 Ochavos: Transparentes u opacos.
 ZONA E3-b
 1. USOS DEL SUELO
@@ -887,8 +816,7 @@ calificación inofensiva:
 Bodegaje, Terminales de
 distribución, Venta
 mayorista.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda,
@@ -905,21 +833,14 @@ servicios artesanales: 12 m.
 Equipamiento restante: 16 m.
 Industria y Transporte:25 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,6
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el Artículo
-9 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: Aislado: Vivienda,
 Equipamiento,
 Transporte, Industria.
 Pareado: Vivienda y
 Equipamiento.
-2.6. Altura máxima: Hasta 14 mts. y de acuerdo a la
-aplicación de rasante, según Artículo 2.6.3. de
-la Ordenanza General de Urbanismo y
-Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: Hasta 14 mts. y de acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: General: 3m.
 Frente a vías
 estructurantes: 6 m.
@@ -927,19 +848,13 @@ Establecimientos
 Industriales: 6 m.
 Transporte: 6 m.
 Se prohíbe la construcción subterránea bajo área
-de antejardines establecidos frente a vías
-estructurantes.
-2.9. Densidad neta máxima: Según aplicación de la
-Tabla 2 contenida en el Artículo 9 de la presente
-Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 1 de la
-tabla de estándares de estacionamiento vehicular
-del Artículo 28 de la presente ordenanza.
+de antejardines establecidos frente a vías estructurantes.
+2.9. Densidad neta máxima: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 1 de la tabla de estándares de estacionamiento vehicular del Artículo 28 de la presente ordenanza.
 2.11. Elementos salientes: En Edificaciones según O.G.
 de U. y C.
 Letreros: de ningún tipo sobre la vía pública.
-2.12. Cierros: Los cierros se construirán transparentes
-sobre la línea oficial.
+2.12. Cierros: Los cierros se construirán transparentes sobre la línea oficial.
 Ochavos : Transparentes u opacos.
 ZONA V1
 1. USOS DEL SUELO
@@ -999,9 +914,7 @@ Equipamiento
 restante: 600 m2
 2.2. Frente predial mínimo: 15 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,4
-2.4. Coeficiente máximo de constructibilidad: De
-acuerdo a la aplicación de la Tabla 2, contenida
-en el Artículo 9 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: De acuerdo a la aplicación de la Tabla 2, contenida en el Artículo 9 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: a) Frente predial en
 terrenos existentes
 menor a 15m: Aislado
@@ -1009,13 +922,8 @@ y Pareado.
 b) Frente predial igual o
 mayor a 15 m: Aislado,
 sin adosamiento.
-2.6. Altura máxima: Hasta 11,5 mts. y de acuerdo
-a la aplicación de rasante, según Artículo
-2.6.3. de la Ordenanza General de Urbanismo
-y Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: Hasta 11,5 mts. y de acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: En General: 3 m.
 Frente a vías
 estructurantes: 4,5 m.
@@ -1026,17 +934,17 @@ Aviador Figueroa: 4,5 m.
 Se prohíbe la construcción subterránea bajo
 área de antejardines mínimos, frente a vías
 estructurantes y calles individualizadas.
-2.9. Densidad neta máxima: Según la aplicación de la
-Tabla 2 contenida en el Artículo 9 de la presente
-Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 1 de la
-tabla de estándares de estacionamiento vehicular
-del Artículo 28 de la presente Ordenanza.
+Para los usos de equipamiento de la clase
+social, que se emplacen en predios que
+enfrenten vías estructurantes, se podrá
+disminuir hasta un 50%, es decir a 2,25
+metros, el antejardín mínimo de 4,5 metros.
+2.9. Densidad neta máxima: Según la aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 1 de la tabla de estándares de estacionamiento vehicular del Artículo 28 de la presente Ordenanza.
 2.11. Cierros: Los cierros se construirán
 transparentes sobre la línea oficial.
 Ochavos: Transparentes u opacos.
-2.12. Elementos salientes: Conforme a lo dispuesto en
-el Artículo 2.7.1. de la O.G. de U. y C.
+2.12. Elementos salientes: Conforme a lo dispuesto en el Artículo 2.7.1. de la O.G. de U. y C.
 ZONA V2
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -1120,8 +1028,7 @@ b) Estacionamiento: Edificio
 de estacionamiento,
 Estacionamiento
 subterráneo.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda,
@@ -1142,17 +1049,10 @@ comunitaria: 12 m.
 Equipamiento restante
 y transporte: 16 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,5
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el Artículo
-9 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: Aislado y Pareado.
-2.6. Altura máxima: Hasta 14 mts. y de acuerdo a la
-aplicación de rasante, según Artículo 2.6.3. de
-la Ordenanza General de Urbanismo y
-Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: Hasta 14 mts. y de acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: General: 3 m.
 Frente a vías
 estructurantes: 4,5 m.
@@ -1165,17 +1065,10 @@ El Mirador, Las
 Araucarias, Pizarro,
 Cumming, Araya,
 Carrera y Yungay: 4,5 m.
-Se prohíbe la construcción subterránea bajo
-área de antejardines establecidos, frente a vías
-estructurantes y calles individualizadas
-anteriormente.
-2.9. Densidad neta máxima: Artículo 9, Tabla 2 de la
-presente Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 2 de la
-Tabla de estándares de estacionamiento vehicular
-del Artículo 28 de la presente Ordenanza.
-2.11. Cierros: Los cierros se construirán 50%
-transparentes sobre la línea oficial.
+Se prohíbe la construcción subterránea bajo área de antejardines establecidos, frente a vías estructurantes y calles individualizadas anteriormente.
+2.9. Densidad neta máxima: Artículo 9, Tabla 2 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 2 de la Tabla de estándares de estacionamiento vehicular del Artículo 28 de la presente Ordenanza.
+2.11. Cierros: Los cierros se construirán 50% transparentes sobre la línea oficial.
 Ochavos: Transparentes u opacos.
 ZONA V3
 1. USOS DEL SUELO
@@ -1267,8 +1160,7 @@ b) Estacionamiento: Edificio
 de estacionamiento,
 Estacionamiento
 subterráneo.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda,
@@ -1283,17 +1175,10 @@ Transporte: 750 m2
 mínimo: Vivienda: 11 m.
 Equipamiento: 16 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,7
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el Artículo
-9 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: Aislado y Pareado.
-2.6. Altura máxima: Hasta 14 m. y de acuerdo a la
-aplicación de rasante, según Artículo 2.6.3. de
-la Ordenanza General de Urbanismo y
-Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.6. Altura máxima: Hasta 14 m. y de acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo: General: 3 m.
 Frente a vías
 estructurantes: 4,5 m.
@@ -1301,18 +1186,10 @@ Frente a calles:
 Araya, Carrera,
 Aviador Figueroa: 4,5 m.
 Se prohíbe la construcción subterránea bajo área
-de antejardines establecidos, frente a vías
-estructurantes y calles individualizadas
-anteriormente.
-2.9. Densidad neta máxima: Según la aplicación de la
-Tabla 2 contenida en el Artículo 9 de la presente
-Ordenanza.
-2.10. Estacionamientos: De acuerdo al estándar 2 de
-la Tabla de estándares de estacionamiento
-vehicular del Artículo 28 de la presente
-Ordenanza.
-2.11. Cierros: Los cierros se construirán 50%
-transparentes sobre la línea oficial.
+de antejardines establecidos, frente a vías estructurantes y calles individualizadas anteriormente.
+2.9. Densidad neta máxima: Según la aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
+2.10. Estacionamientos: De acuerdo al estándar 2 de la Tabla de estándares de estacionamiento vehicular del Artículo 28 de la presente Ordenanza.
+2.11. Cierros: Los cierros se construirán 50% transparentes sobre la línea oficial.
 Ochavos: Transparentes u opacos.
 ZONAS DE EXTENSION URBANA
 ZONA EX-H1
@@ -1400,8 +1277,7 @@ Edificios de
 estacionamiento,
 Estacionamientos
 subterráneos.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda
@@ -1422,36 +1298,21 @@ comunitaria: 11 m.
 Equipamiento restante: 16 m.
 Transporte: 20 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,7
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el Artículo
-9 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: Aislado y Pareado.
-2.6. Altura máxima: Hasta 14 m. de acuerdo a la
-aplicación de rasante, según Artículo 2.6.3. de
-la Ordenanza General de Urbanismo y
-Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
-2.8 Densidad neta máxima: De acuerdo a la aplicación
-de la Tabla 2 contenida en el Artículo 9 de la
-presente Ordenanza.
+2.6. Altura máxima: Hasta 14 m. de acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.8 Densidad neta máxima: De acuerdo a la aplicación de la Tabla 2 contenida en el Artículo 9 de la presente Ordenanza.
 2.9. Antejardín mínimo: En General 3,0 m.
 Frente vías
 estructurantes 4,5 m.
 Se prohíbe la construcción subterránea bajo área
-de antejardines establecidos frente a vías
-estructurantes.
-2.10. Estacionamientos: De acuerdo al estándar 2 de la
-tabla de estándares de estacionamiento vehicular
-del Art. 28 de la presente Ordenanza.
-2.11. Cierros: Los cierros se construirán 50%
-transparentes sobre la línea oficial.
+de antejardines establecidos frente a vías estructurantes.
+2.10. Estacionamientos: De acuerdo al estándar 2 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente Ordenanza.
+2.11. Cierros: Los cierros se construirán 50% transparentes sobre la línea oficial.
 Altura máxima: 2 m.
 Ochavos: Transparentes u opacos.
-2.12. Elementos salientes: En Edificios: Conforme a lo
-dispuesto en el Art. 2.7.1. de la O.G. de U. y
-C.
+2.12. Elementos salientes: En Edificios: Conforme a lo dispuesto en el Art. 2.7.1. de la O.G. de U. y C.
 ZONA EX-H2
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -1541,8 +1402,7 @@ Edificios de
 estacionamiento,
 Estacionamientos
 Subterráneos.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda
@@ -1553,35 +1413,20 @@ mínimo: Vivienda
 Equipamiento: 16 m
 Transporte: 20 m
 2.3. Coeficiente máximo de ocupación del suelo: 0,4
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el
-Artículo 11 de la presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 11 de la presente Ordenanza.
 2.5. Tipo de agrupamiento: Aislado, sin adosamiento.
-2.6. Altura máxima: De acuerdo a la aplicación de
-rasante, según Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
-2.7. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
-2.8. Densidad neta máxima: De acuerdo a la aplicación
-de la Tabla 2 contenida en el artículo 11 de la
-presente Ordenanza.
+2.6. Altura máxima: De acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.7. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.8. Densidad neta máxima: De acuerdo a la aplicación de la Tabla 2 contenida en el artículo 11 de la presente Ordenanza.
 2.9. Antejardín mínimo: General 4,5 m
 Transporte 6,0 m
 Frente vías
 estructurantes 6,0 m
-Se prohíbe la construcción subterránea bajo
-área de antejardines establecidos frente a vías
-estructurantes.
-2.10. Estacionamientos: De acuerdo al estándar 2 de
-la tabla de estándares de estacionamiento
-vehicular del Art. 28 de la presente Ordenanza.
-2.11. Cierros: Los cierros se construirán 50%
-transparentes sobre la línea oficial.
+Se prohíbe la construcción subterránea bajo área de antejardines establecidos frente a vías estructurantes.
+2.10. Estacionamientos: De acuerdo al estándar 2 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente Ordenanza.
+2.11. Cierros: Los cierros se construirán 50% transparentes sobre la línea oficial.
 Ochavos: Transparentes u opacos.
-2.12. Elementos salientes: En Edificios: Conforme a
-lo dispuesto en el Art. 2.7.1. de la O.G. de
-U. y C.
+2.12. Elementos salientes: En Edificios: Conforme a lo dispuesto en el Art. 2.7.1. de la O.G. de U. y C.
 ZONA EX-H3
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -1667,8 +1512,7 @@ Edificios de
 estacionamiento,
 Estacionamientos
 Subterráneos.
-1.2. Usos prohibidos: Todos los no señalados como
-permitidos.
+1.2. Usos prohibidos: Todos los no señalados como permitidos.
 2. CONDICIONES DE SUBDIVISION Y EDIFICACION
 2.1. Superficie
 predial mínima: Vivienda
@@ -1679,33 +1523,19 @@ mínimo: Vivienda
 Equipamiento: 15 m.
 Transporte: 20 m.
 2.3. Coeficiente máximo de ocupación del suelo: 0,4
-2.4. Coeficiente máximo de constructibilidad: Según
-aplicación de la Tabla 2 contenida en el Artículo
-11 de la presente Ordenanza.
-2.5 Densidad neta máxima: Según la aplicación de la
-Tabla 2 contenida en el Artículo 11 de la
-presente Ordenanza.
+2.4. Coeficiente máximo de constructibilidad: Según aplicación de la Tabla 2 contenida en el Artículo 11 de la presente Ordenanza.
+2.5 Densidad neta máxima: Según la aplicación de la Tabla 2 contenida en el Artículo 11 de la presente Ordenanza.
 2.6. Tipo de agrupamiento: Aislado, sin adosamiento.
-2.7. Altura máxima: De acuerdo a la aplicación de
-rasante, según Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
-2.8. Distanciamientos y rasantes: De acuerdo a la
-aplicación del Artículo 2.6.3. de la Ordenanza
-General de Urbanismo y Construcciones.
+2.7. Altura máxima: De acuerdo a la aplicación de rasante, según Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
+2.8. Distanciamientos y rasantes: De acuerdo a la aplicación del Artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 2.9. Antejardín mínimo: General 4,5 m.
 Transporte 6,0 m.
 Se prohíbe la construcción subterránea bajo área
-de antejardines establecidos frente a vías
-estructurantes.
-2.10. Estacionamientos: De acuerdo al estándar 2 de la
-tabla de estándares de estacionamiento vehicular
-del Art. 28 de la presente ordenanza.
-2.11. Cierros: Los cierros se construirán 50%
-transparentes sobre la línea oficial.
+de antejardines establecidos frente a vías estructurantes.
+2.10. Estacionamientos: De acuerdo al estándar 2 de la tabla de estándares de estacionamiento vehicular del Art. 28 de la presente ordenanza.
+2.11. Cierros: Los cierros se construirán 50% transparentes sobre la línea oficial.
 Ochavos : Transparentes u opacos.
-2.12. Elementos salientes: En Edificios: Conforme a lo
-dispuesto en el Art. 2.7.1. de la O.G. de U. y
-C.
+2.12. Elementos salientes: En Edificios: Conforme a lo dispuesto en el Art. 2.7.1. de la O.G. de U. y C.
 ZONA EX-I1
 1. USOS DEL SUELO
 1.1. Usos permitidos.
@@ -1737,6 +1567,11 @@ Construcciones.
 Se prohíbe la construcción subterránea bajo
 área de antejardines establecidos frente a
 vías estructurantes.
+Para los lotes que enfrenten vías locales
+interiores de loteos industriales se podrá
+disminuir hasta un 80%, es decir a 3,00
+metros, el antejardín mínimo señalado
+precedentemente.
 2.9. Estacionamientos: De acuerdo al estándar 1
 de la tabla de estándares de estacionamiento
 vehicular del art. 28 de la presente
@@ -2436,10 +2271,7 @@ ARTICULO 19. Las avenidas, calles, pasajes y, en general, todas las vías públi
 ARTICULO 20. Los perfiles geométricos de la vialidad, así como el ancho definitivo de sus calzadas, la forma de sus empalmes, cruces a distinto nivel y demás elementos de diseño, serán definidos específicamente en los respectivos proyectos de loteo, en planos seccionales o en proyectos de vialidad, según corresponda.
 ARTICULO 21. La Vialidad Estructurante del área urbana de Villa Alemana es la conformada por las vías que se identifican en el cuadro que se incluye a continuación y que se encuentran graficadas en el Plano PR-VA-01.
 La clasificación de las vías que integran la vialidad estructurante reconoce las siguientes categorías:
-1 Vía Troncal
-2 Vía colectora
-3 Vía de servicio
-4 Vía Local
+1 Vía Troncal 2 Vía colectora 3 Vía de servicio 4 Vía Local
 Las características que definen las distintas categorías son las establecidas en Artículo 2.3.1. de la Ordenanza General de Urbanismo y Construcciones.
 a) la distancia entre líneas oficiales no debe ser inferior a 15 m;
 b) el ancho mínimo de su calzada no debe ser inferior a 7 m., tanto si se trata de un solo sentido de tránsito como de doble sentido de tránsito;
