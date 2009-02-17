@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Corinto", que podrá usar también el nombre de "Organización No Gubernamental de Desarrollo Corporación Cultural Corinto", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de agosto de 2007 y 13 de agosto de 2008, otorgadas ante el Notario Público de Talca don Héctor Manuel Ferrada Escobar.
