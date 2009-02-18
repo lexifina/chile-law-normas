@@ -1,0 +1,1 @@
+Acéptase, a contar del día 10 de diciembre de 2008, la renuncia voluntaria presentada por don Christian Román Dulansky Araya, RUN Nº 11.686.898-9, al cargo de Secretario Regional Ministerial de Justicia de la Región de la Araucanía, IX Región, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
