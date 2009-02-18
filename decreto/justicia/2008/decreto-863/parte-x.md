@@ -1,0 +1,1 @@
+Acéptase, a contar del día 10 de diciembre de 2008, la renuncia voluntaria presentada por don Alfredo Javier Nebreda Le Roy, RUN Nº 12.864.122-K, al cargo de Secretario Regional Ministerial de Justicia de la Región de Valparaíso, V Región, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
