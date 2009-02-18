@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- Edmundo Pérez Yoma, Vicepresidente de la República.- Paula Quintana Meléndez, Ministra de Defensa Nacional Subrogante.- Patricio Rosende Lynch, Ministro del Interior Subrogante.
+Lo que se transcribe para su conocimiento.- Gonzalo García Pino, Subsecretario de Guerra.
