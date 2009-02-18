@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por calle Roma, entre Costa Rica y Av. Vivaceta, de la comuna de Conchalí, desde el 16 de febrero de 2009 y hasta el 29 de marzo del mismo año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
