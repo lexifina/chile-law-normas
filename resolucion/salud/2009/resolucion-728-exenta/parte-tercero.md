@@ -1,0 +1,1 @@
+Tercero: A contar de la fecha mencionada, esto es, el 2 de abril de 2009, todos los productos farmacéuticos que contengan los principios activos listados, deberán presentar los protocolos de los estudios de bioequivalencia, como etapa previa a la solicitud del registro sanitario.
