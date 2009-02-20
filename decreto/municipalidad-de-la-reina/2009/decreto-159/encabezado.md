@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA DE LA COMUNA DE LA REINA SOBRE DERECHOS, CONCESIONES,PERMISOS Y SERVICIOS
+Núm. 159.- La Reina, 28 de enero de 2009.- Vistos: El acuerdo Nº 1.584, de fecha 13 de enero de 2009, del Concejo Municipal; el Ord. Nº 62.088, de fecha 30 de diciembre de 2008, de la Contraloría General de la República; el decreto alcaldicio Nº 1.997, de fecha 12 de diciembre de 2008, que aprueba Texto Refundido de la Ordenanza de la Comuna de La Reina sobre Derechos, Concesiones, Permisos y Servicios; el decreto alcaldicio Nº 52, de fecha 9 de enero de 2009, sobre subrogancias; y en uso de las atribuciones que me confieren los artículos 20 y 63, de la ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades,
+Decreto:
