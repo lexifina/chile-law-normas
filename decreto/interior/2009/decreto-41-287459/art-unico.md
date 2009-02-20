@@ -1,0 +1,3 @@
+Artículo único. Delégase en el Ministro del Interior la facultad de suscribir, bajo la fórmula "Por orden del Presidente de la República", los decretos supremos relativos a las materias que a continuación se indican:
+1. Aprobación de los contratos de prestación de servicios, contratos a honorarios y convenios de colaboración interinstitucional y sus modificaciones, que corresponda suscribir a los Subsecretarios del Interior y de Desarrollo Regional y Administrativo.
+2. Determinación de aportes o transferencias, con o sin convenio, de los recursos que considere anualmente la Ley de Presupuestos, con excepción de aquellos que de conformidad a la ley citada deban distribuirse directamente por las Subsecretarías antes mencionadas.
