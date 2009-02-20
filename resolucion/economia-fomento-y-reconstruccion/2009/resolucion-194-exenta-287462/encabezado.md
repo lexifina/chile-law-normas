@@ -1,0 +1,4 @@
+COMPLEMENTA RESOLUCIÓN ADMINISTRATIVA EXENTA Nº 1.895 DEL AÑO 2008 EN CUANTO ANULA Y REEMPLAZA NORMAS OFICIALES DE LA REPÚBLICA DE CHILE QUE SE INDICAN, POR INDICACIÓN DEL INSTITUTO NACIONAL DE NORMALIZACIÓN
+Núm. 194 exenta.- Santiago, 16 de febrero de 2009.- Vistos: Lo informado por el Instituto Nacional de Normalización por medio de su oficio Nº 3000-0625- 08 de 09 de diciembre de 2008; lo dispuesto en el artículo 32º Nº 6 de la Constitución Política de la República de Chile, el artículo 4º Nº 16 del D.F.L.
+Nº 88 de 1953 del Ministerio de Hacienda, lo previsto en el Párrafo VI, Nº 3 de la ley Nº 16.436 respecto de las funciones del Subsecretario de Economía, Fomento y Reconstrucción; y la resolución Nº 1.600, de 2008 de la Contraloría General de la República, para efectos de complementar la resolución administrativa exenta Nº 1.895 de fecha 15 de diciembre de 2008,
+Resuelvo:
