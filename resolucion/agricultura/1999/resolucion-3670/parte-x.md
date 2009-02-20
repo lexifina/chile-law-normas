@@ -12,6 +12,7 @@ La solicitud deberá contener la información requerida en el punto 28 de esta r
 6. Cualquier interesado podrá presentar ante el Servicio observaciones fundadas a la solicitud, las que deberán presentarse por escrito, dentro del plazo de sesenta días corridos contados desde la fecha de la publicación del extracto de la solicitud. Estas observaciones, serán analizadas por el Servicio en el proceso de evaluación de la solicitud.
 7. El Servicio fiscalizará que la substancia activa que contiene un plaguicida autorizado, corresponda en todo a lo que señale la autorización de ese plaguicida, pudiendo exigir se compruebe que el plaguicida respectivo contiene la substancia activa indicada en esa autorización.
 8. Si el Servicio requiere aplicar con urgencia un plaguicida que no esté autorizado, podrá aprobar mediante resolución fundada, su fabricación, importación, distribución, venta o aplicación, bajo las condiciones que indique.
+En el caso de las sustancias activas de los productos permitidos en agricultura Orgánica para el control de plagas, el Servicio podrá aprobar, por resolución fundada, la fabricación, importación, distribución, venta o aplicación de dichas sustancias, bajo las condiciones que indique.
 9. La autorización de un plaguicida, será definitiva o experimental.
 10. La autorización, será definitiva para los plaguicidas cuyos usos hayan sido comprobados en el país y tendrá una duración de cinco años renovable por períodos iguales, si ello se solicita dentro de los 90 días corridos antes de su vencimiento.
 Si esta renovación no se solicita, la autorización se considerará caducada y se interrumpirá la fabricación e importación del plaguicida. Sin embargo, se permitirá la distribución, venta o aplicación del plaguicida por un período de dos años o hasta agotar sus existencias, según lo que ocurra primero.
@@ -24,8 +25,7 @@ Mientras cuenten con autorización experimental, el plaguicida no podrá comerci
 15. El Servicio podrá negar la autorización de un plaguicida, o restringir o cancelar una ya otorgada, si motivos de calidad, eficacia, toxicidad aguda o crónica, ecotoxicidad o medioambientales, debidamente fundamentados y oportunamente notificados, lo hace necesario. También podrá someter a revisión, por iniciativa propia o a petición de las autoridades de Salud o Medioambiente, cualquier autorización ya otorgada, si considera que avances tecnológicos o científicos la hacen necesaria y podrá, además, suspender una autorización para evaluar información adicional que se haya recibido referida al producto autorizado o si razones de carácter técnico lo hacen necesario.
 16. El Servicio podrá negar, suspender o cancelar la autorización de un plaguicida, en caso que la documentación acompañada no sea veraz o no cuente con el respaldo técnico que esta resolución le exige.
 17. El afectado por alguna de dichas medidas podrá pedir en forma fundada su revocación al Servicio, dentro del plazo de 30 días corridos contados desde la fecha de notificación de la resolución respectiva, la que se mantendrá vigente mientras dure la evaluación de los antecedentes que presente el interesado.
-18. Una vez autorizado un plaguicida, el titular podrá solicitar al Servicio, por escrito, la inclusión de modificaciones, ya sea en las dosis, formas de empleo u otras, adjuntando la documentación que lo justifique.
-Sin embargo, cambios en la composición química, en la proporción de sus ingredientes activos, en la formulación, o en el origen de la substancia activa o del plaguicida, obligarán a una nueva autorización, a menos que en el último caso mencionado, se demuestre mediante certificados de análisis que las substancias activas o plaguicidas son idénticos; estos certificados de análisis deben ser emitidos por sus fabricantes o formuladores y otorgados en el país de fabricación o formulación, debidamente legalizados ante el Cónsul de Chile en el país que corresponda y con el atestado del funcionario competente del Ministerio de Relaciones Exteriores de Chile. La inclusión de nuevos usos, deberá solicitarse adjuntando la documentación correspondiente de Estaciones Experimentales autorizadas para este efecto por el Servicio o la certificación de la eficacia por profesionales debidamente acreditados por éste. El Servicio podrá disponer, si resulta procedente, la introducción de las modificaciones que correspondan en la etiqueta del plaguicida.
+18. Una vez autorizado un plaguicida, el titular podrá solicitar al Servicio, por escrito, la inclusión de modificaciones, ya sea en las dosis, formas de empleo u otras, adjuntando la documentación que lo justifique. Sin embargo, cambios en la composición química, en la proporción de sus ingredientes activos, en la formulación, o en el origen de la substancia activa o del plaguicida, obligarán a una nueva autorización, a menos que en el último caso mencionado, se demuestre mediante certificados de análisis que las substancias activas o plaguicidas son idénticos; estos certificados de análisis deben ser emitidos por sus fabricantes o formuladores y otorgados en el país de fabricación o formulación, debidamente legalizados ante el Cónsul de Chile en el país que corresponda y con el atestado del funcionario competente del Ministerio de Relaciones Exteriores de Chile. La inclusión de nuevos usos, deberá solicitarse adjuntando la documentación correspondiente de Estaciones Experimentales autorizadas para este efecto por el Servicio o la certificación de la eficacia por profesionales debidamente acreditados por éste. El Servicio podrá disponer, si resulta procedente, la introducción de las modificaciones que correspondan en la etiqueta del plaguicida.
 19. El titular de una autorización estará obligado a informar al Servicio, por escrito, las novedades, debidamente fundamentadas, que se originen o conozcan, que afecten la eficacia del plaguicida autorizado o su seguridad en el uso, tanto desde el punto de vista toxicológico como ecotoxicológico y ambiental. El Servicio dispondrá las medidas restrictivas o las modificaciones que correspondan, incluyendo cambios en la etiqueta del plaguicida. De todo ello, se informará al Ministerio de Salud y a la Autoridad Medioambiental.
 20. El titular de una autorización, podrá solicitar al Servicio una nueva autorización respecto de un plaguicida de idéntica formulación o un plaguicida que contiene idéntica substancia activa, al plaguicida objeto de su autorización. Para ello, deberá declarar ante Notario que la nueva solicitud recae en un plaguicida idéntico o en una substancia activa idéntica, al del plaguicida del cual él cuenta con autorización.
 El titular de una autorización, podrá facultar a un tercero para solicitar al Servicio una nueva autorización respecto de un plaguicida de igual formulación o un plaguicida que contiene idéntica substancia activa, al plaguicida objeto de su autorización. Para ello, deberá declarar ante Notario su voluntad de facultar al tercero y que la nueva solicitud recae en un plaguicida idéntico o en una substancia activa idéntica, al del plaguicida del cual él cuenta con autorización.
@@ -357,8 +357,7 @@ de su composición y a las propiedades
 físicas relacionadas con el uso).
 28.3.3.3 Densidad relativa
 28.3.3.4 Inflamabilidad
-28.3.3.4.1 Para líquidos, punto de inflamación
-28.3.3.4.2 Para sólidos, debe aclararse si el producto
+28.3.3.4.1 Para líquidos, punto de inflamación 28.3.3.4.2 Para sólidos, debe aclararse si el producto
 es o no inflamable.
 28.3.3.5 Acidez/Alcalinidad y pH.
 28.3.3.6 Explosividad.
@@ -509,16 +508,8 @@ accidentales y deliberados.
 28.8.10.3 Toxicidad a aves
 28.8.10.4 Toxicidad a abejas
 29. Documentos
-Aquella documentación de respaldo y exigida en
-original por esta resolución y que ha sido emitida
-en un país extranjero, deberá presentarse legalizada
-ante el Cónsul de Chile en el país que corresponda y
-con el atestado del funcionario competente del
-Ministerio de Relaciones Exteriores de Chile.
-Deberán adjuntarse en original y dos copias, los
-documentos que corroboren o complementen los
-antecedentes y requisitos mencionados en los
-numerales 28; entre otros, los siguientes:
+Aquella documentación de respaldo y exigida en original por esta resolución y que ha sido emitida en un país extranjero, deberá presentarse legalizada ante el Cónsul de Chile en el país que corresponda y con el atestado del funcionario competente del Ministerio de Relaciones Exteriores de Chile.
+Deberán adjuntarse en original y dos copias, los documentos que corroboren o complementen los antecedentes y requisitos mencionados en los numerales 28; entre otros, los siguientes:
 29.1 Literatura con antecedentes técnicos de la
 substancia activa y del plaguicida, cuya
 autorización se solicita, incluyendo su Hoja de
