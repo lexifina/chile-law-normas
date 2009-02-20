@@ -1,0 +1,2 @@
+Modifícase el numeral 8 de la resolución 3.670 de 1999 que establece normas para la evaluación y autorización de plaguicidas de este origen, en el sentido de agregar el siguiente inciso segundo nuevo:
+"En el caso de las sustancias activas de los productos permitidos en agricultura Orgánica para el control de plagas, el Servicio podrá aprobar, por resolución fundada, la fabricación, importación, distribución, venta o aplicación de dichas sustancias, bajo las condiciones que indique."
