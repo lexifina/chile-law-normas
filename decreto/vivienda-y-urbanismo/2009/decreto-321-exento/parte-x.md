@@ -1,0 +1,1 @@
+Establécese que a contar del 9 de febrero de 2009, en caso de ausencia o impedimento del Secretario Regional Ministerial de la X Región de Los Lagos, éste será subrogado por don Guillermo Miguel Villegas Barrios, RUN 08.061.991-K, Jefe de Departamento grado 5 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo.
