@@ -1,0 +1,1 @@
+1º.- Rectifícase la resolución Nº 934, de 26 de diciembre de 2008, de este Ministerio de Salud, publicada en el Diario Oficial de 6 de enero de 2009, para reemplazar la numeración de principios activos establecida del 28 al 63 por 17 al 52.
