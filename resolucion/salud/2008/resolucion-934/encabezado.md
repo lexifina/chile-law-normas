@@ -1,5 +1,4 @@
-MODIFICA RESOLUCIÓN Nº 726/05, QUE DETERMINA LAS LISTAS DE PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACÉUTICOS QUE DEBEN ESTABLECER EQUIVALENCIA TERAPÉUTICA MEDIANTE ESTUDIOS "IN VIVO" O
-"IN VITRO"
+MODIFICA RESOLUCIÓN Nº 726/05, QUE DETERMINA LAS LISTAS DE PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACÉUTICOS QUE DEBEN ESTABLECER EQUIVALENCIA TERAPÉUTICA MEDIANTE ESTUDIOS "IN VIVO" O "IN VITRO"
 Núm. 934.- Santiago, 26 de diciembre de 2008.- Vistos: lo dispuesto en el artículo 41 del decreto supremo N° 1.876 de 1995, de este Ministerio de Salud, que aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos;
 Considerando:
 1°.- La necesidad de avanzar en el proceso de exigencia de estudios de equivalencia terapéutica para productos farmacéuticos presentes en el mercado nacional.
