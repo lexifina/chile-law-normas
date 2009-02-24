@@ -1,0 +1,4 @@
+ESTABLECE OBJETIVOS, LÍNEAS DE ACCIÓN Y PROCEDIMIENTO PARA LA IMPLEMENTACIÓN DEL PROGRAMA DE DIÁLOGO SOCIAL
+Núm. 18.- Santiago 14 de enero de 2009.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; en la glosa 04 asociada a la partida 15-01-01-24-01-432, de la Ley Nº 20.314 de Presupuestos del Sector Público para el año 2009, y la resolución Nº 1.600, del año 2008, de la Contraloría General de la República;
+Considerando: Que es de vital importancia mantener una política clara que promueva la generación de instancias para el desarrollo del diálogo social en el país, principalmente para la interacción constante entre trabajadores/as, empleadores/as, gobierno y participantes activos de las relaciones socio - laborales, a nivel nacional, regional y/o sectorial, para impulsar la institucionalización de los mecanismos de diálogo y cooperación entre todos y cada uno de los actores del mundo del trabajo.
+Decreto:
