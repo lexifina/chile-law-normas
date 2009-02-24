@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el proyecto "Monitoreo y Evaluación del Programa País (2007-2010)", suscrito en Santiago, el 4 de noviembre de 2008; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
