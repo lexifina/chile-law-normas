@@ -1,0 +1,1 @@
+Artículo 7º: Cuando se trate de arterias de un solo sentido de tránsito, los estacionamientos reservados deberán emplazarse en su lado derecho, salvo que la Dirección de Tránsito en uso de sus facultades legales haya autorizado estacionamientos en el lado izquierdo.
