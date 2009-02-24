@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL HOSPITAL PADRE ALBERTO HURTADO
+Núm. 8 exento.- Santiago, 6 de febrero de 2009.- Visto: Ord. Nº 59, de 8 de febrero de 2008, del Director del Hospital Padre Alberto Hurtado; DFL Nº 29, de 2000, del Ministerio de Salud; lo dispuesto en el artículo 81º del DFL Nº 29, de 2004, Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1º del DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confiere el artículo 32º Nº 10, de la Constitución Política de la República de Chile,
+Decreto:
