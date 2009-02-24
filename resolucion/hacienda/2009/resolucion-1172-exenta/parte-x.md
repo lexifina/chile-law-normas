@@ -1,0 +1,2 @@
+1. Certifícase que, entre el 1 de enero de 2008 y el 31 de diciembre de 2008, el arancel aduanero medio ha resultado ser de 1,33% y que la disminución porcentual experimentada por el arancel aduanero medio durante el período ya indicado, ha resultado ser de 14,97%.
+2. Declárase que, a contar del 1 de abril de 2009, la tasa del impuesto establecido en el inciso primero del artículo 11 de la ley N° 18.211 será de un 0,8%.
