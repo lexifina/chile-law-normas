@@ -1,0 +1,3 @@
+DESIGNA SECRETARIO REGIONAL MINISTERIAL DE MINERÍA DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA A DON MIGUEL IGNACIO SIERPE AÑASCO
+Núm. 244.- Santiago, 31 de diciembre de 2008.- Visto: El oficio reservado Nº 28 del Intendente de la Región de Magallanes y Antártica Chilena; el D.F.L. Nº 29, de 16 de junio de 2004, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el D.F.L. Nº 6 de 1990, del Ministerio de Minería; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República y en uso de las facultades que me confiere el artículo 32 de la Constitución Política de la República,
+Decreto:
