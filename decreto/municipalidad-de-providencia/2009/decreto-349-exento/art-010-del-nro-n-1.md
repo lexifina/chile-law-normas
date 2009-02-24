@@ -1,0 +1,1 @@
+Artículo 10º: El valor de los indicadores de estacionamientos reservados y su instalación será de cargo de la persona beneficiada con éste, la que cuando corresponda deberá pagar, además, los derechos que establece la ordenanza respectiva.

@@ -1,0 +1,1 @@
+Artículo 5º: Los estacionamientos reservados se concederán en espacios vinculados al acceso de los inmuebles donde funcionan las instituciones que los requieran y tratándose de misiones diplomáticas no podrán, en caso algún, ocupar mas allá del frente del respectivo inmueble, y si éste está en un edificio departamento sólo habrá lugar a un estacionamiento.
