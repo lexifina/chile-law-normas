@@ -1,6 +1,6 @@
 # Decreto 94 de 1991, Ministerio de Transportes y Telecomunicaciones: ESTABLECE CONDICIONES PARA EL TRANSPORTE DE PRODUCTOS FORESTALES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=9104&idVersion=1991-06-08>
-- Date: 1991-06-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de junio de 1991 (1991-06-08); publicada en el Diario Oficial el 8 de junio de 1991, promulgada el 30 de abril de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=9104&idVersion=2009-02-24>
+- Date: 2009-02-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de febrero de 2009 (2009-02-24))
 - Text layer: html
 - Units: 12
