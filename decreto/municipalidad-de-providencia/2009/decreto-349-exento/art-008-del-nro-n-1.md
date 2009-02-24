@@ -1,0 +1,1 @@
+Artículo 8º: Salvo en caso de estacionamientos reservados, requeridos por misiones diplomáticas de países extranjeros, este tipo de estacionamientos no se concederán si los requirentes dentro de los inmuebles tienen acceso y espacios adecuados para aparcar sus vehículos para los fines señalados en el número tercero.
