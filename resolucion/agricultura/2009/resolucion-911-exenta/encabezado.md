@@ -1,0 +1,6 @@
+ESTABLECE REQUISITOS FITOSANITARIOS PARA LA INTERNACIÓN DE CARAMBOLAS (AVERRHOA CARAMBOLA) DESDE TAIWÁN
+Núm. 911 exenta.- Santiago, 17 de febrero de 2009.- Vistos: Lo dispuesto en la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola, el decreto del Ministerio de Agricultura Nº 156 de 1998 que habilita puertos para la importación de vegetales, animales; productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional, las resoluciones del Servicio Agrícola y Ganadero Nºs 3.801 de 1998; 3.080 de 2003; 3.815 de 2003; 133 de 2005; y sus modificaciones, el Protocolo de requisitos Fitosanitarios para la Exportación de Carambolas de Taiwán a Chile, entre el Servicio Agrícola y Ganadero de la República de Chile y el Bureau of Animal and Plant Health Inspection and Quarantine (BAPHIQ) de Taiwán.
+Considerando:
+1. Que se ha desarrollado el Análisis de Riesgo de Plagas para Plagas Cuarentenarias, lo que ha permitido establecer los requisitos de importación para los frutos frescos de carambolas, destinados a consumo, procedentes de Taiwán.
+2. Que las disposiciones legales vigentes facultan al Servicio para establecer los requisitos fitosanitarios, que necesitan cumplir las mercaderías para su ingreso al país.
+Resuelvo:
