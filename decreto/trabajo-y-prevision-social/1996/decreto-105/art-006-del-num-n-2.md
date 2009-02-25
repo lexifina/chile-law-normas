@@ -1,8 +1,16 @@
-Artículo 6°.- El Departamento podrá otorgar préstamos no reajustables a sus afiliados, cuando sus recursos lo permitan, por las siguientes causales:
-a) Préstamos Médicos: Se otorgarán con la finalidad de complementar el pago, por parte de los afiliados y sus cargas familiares, de las prestaciones de salud a que alude el artículo 3° del presente reglamento;
-b) Préstamos de Auxilio: Se otorgarán con la finalidad de cubrir necesidades socioeconómicas apremiantes, calificadas por el Consejo Administrativo, que enfrente el afiliado o sus cargas familiares, y c) Préstamos Personales: Se otorgarán una vez al año con el objeto de propender al mejoramiento de las condiciones familiares y, o de trabajo de los afiliados.
-Para solicitar un nuevo préstamo de auxilio o personal, será necesario haber reintegrado la totalidad del préstamo vigente por los mismos conceptos.
-Se exigirá una antigüedad de un año como afiliado del Departamento, para impetrar estos préstamos.
-Los montos máximos que se otorgarán por cada tipo de préstamo y los plazos de amortización de los mismos serán fijados anualmente por el Consejo Administrativo del Departamento de acuerdo con sus disponibilidades presupuestarias.
-Los préstamos serán amortizados a partir del mes siguiente al de su otorgamiento y el interés que devengarán será anualmente determinado por el Consejo Administrativo del Departamento, de conformidad a las disposiciones contenidas en la ley N° 18.010.
-Para conceder un préstamo, el Departamento deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además será requisito indispensable la constitución de la garantía de dos codeudores solidarios que sean afiliados al Departamento.
+Artículo 6°.- El Departamento de Bienestar del Poder Judicial podrá proporcionar a sus afiliados, cuando las disponibilidades financieras lo permitan, los préstamos que a continuación se señalan:
+A.- Préstamos Personales: El Departamento de Bienestar podrá conceder a sus afiliados préstamos Personales para atender cualquier tipo de necesidad económica.
+B.- Préstamos Médicos: Se otorgarán como complemento para las prestaciones no cubiertas por el sistema de salud. Se comprenderán en estos préstamos aquellos para fines ópticos y/o dentales.
+C.- Préstamos de Vacaciones: El Departamento, con el propósito de fomentar al acceso, a la recreación, podrá conceder anualmente un préstamo para financiar las vacaciones del socio y sus cargas familiares, en cuyo caso se deberá acreditar la reserva en algún establecimiento del sector turismo y/o recreación y se pagará directamente al establecimiento.
+Los montos máximos a otorgar para cada tipo de préstamo, los plazos de amortización de los mismos y la tasa de interés aplicable serán determinados anualmente por el Consejo Administrativo, de conformidad a las disposiciones contenidas en la Ley Nº18.010.
+El afiliado que solicite un préstamo deberá cumplir con los siguientes requisitos:
+1º) Tener 6 meses de afiliación al Departamento.
+2º) Estar al día en el pago del aporte mensual reglamentario.
+3º) Presentar la respectiva solicitud de préstamo en las oficinas del Departamento, completada por el solicitante y firmada por éste y el o los codeudores solidarios, según corresponda.
+4º) Poseer capacidad de pago, la que será determinada por los análisis del Departamento; sin perjuicio de las exigencias o restricciones referidas al límite de descuentos por planilla.
+5º) Tratándose de préstamos médicos para fines dentales u ópticos, deberá además acompañarse a la solicitud el presupuesto correspondiente.
+Para conceder un préstamo se deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados, en virtud de la capacidad de descuento de las remuneraciones de los afiliados.
+La entrega de los dineros por préstamos se efectuará en forma nominativa.
+Para el otorgamiento de un préstamo, cualquiera sea su naturaleza, será requisito previo la constitución de la garantía de un codeudor solidario de grado no inferior al solicitante. Sin embargo, tratándose de préstamos de monto igual o superior a 50 Unidades de Fomento se requerirá la constitución de 2 codeudores solidarios.
+Los codeudores solidarios deberán ser socios del Departamento de Bienestar. Y cumplir con los requisitos establecidos en los números 1º), 2º) y 4º) del inciso tercero precedente.
+Si alguno de los codeudores solidarios constituidos deja de reunir cualquiera de los requisitos mencionados en el párrafo anterior, deberá constituirse nueva caución suficiente.
