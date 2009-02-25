@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO PARTICULAR DEL DEPARTAMENTO DE BIENESTAR DEL PODER JUDICIAL APROBADO POR D.S. Nº105, DEL 17 DE JUNIO DE 1996, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 72.- Santiago, 3 de noviembre de 2008.- Vistos: Lo dispuesto en las leyes Nºs. 11.764, artículo 134; 16.395, artículo 24; 17.538, artículo único; 17.590, artículo 13; en el D. S. Nº28 de 1994;
+D. S. Nº105, de 1996; D.S. Nº60, de 2002; D.S. Nº43, de 2003; D.S. Nº93, de 2004, y D.S. Nº30, de 2007, todos del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; lo informado por la Superintendencia de Seguridad Social; el decreto supremo Nº19 de 2001, del Ministerio Secretaría General de la Presidencia y la facultad que me confiere el artículo 32 Nº6 de la Constitución Política de la República de Chile,
+Decreto:
