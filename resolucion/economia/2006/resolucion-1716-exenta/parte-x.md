@@ -1,1 +1,0 @@
-Por resolución exenta Nº 1.716, de 21 de junio de 2006, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 205103099 presentada por Claudio GastOn Barrientos Almonacid, para instalar y operar un centro de cultivo ubicado en Canal Caucahue, al noroeste de Punta Guardiano, X Región.
