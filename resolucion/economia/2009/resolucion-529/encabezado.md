@@ -1,0 +1,8 @@
+APRUEBA PROGRAMA DE VIGILANCIA, DETECCIÓN Y CONTROL DE PLAGA QUE INDICA
+Núm. 529.- Valparaíso, 5 de febrero de 2009.- Visto: Lo informado por los integrantes del Comité Consultivo; lo dispuesto en el DFL Nº 5, de 1983, y sus modificaciones; el D.S. Nº 430, de 1991, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; y el D.S. Nº 345, de 2005, que aprueba el Reglamento sobre Plagas Hidrobiológicas, todos del Ministerio de Economía, Fomento y Reconstrucción; la resolución exenta Nº 177, de 15 de enero de 2009, de la Subsecretaría de Pesca, publicada en el Diario Oficial de 23 de enero de 2009, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República;
+Considerando:
+Que mediante resolución exenta Nº 177, de 2009, de la Subsecretaría de Pesca, citada en Vistos, se declaró como Área Florecimiento Algal Nocivo (en adelante Área FAN) de Alexandrium catenella la macrozona que se extiende desde el sur de la isla Grande de Chiloé hasta el extremo sur de la Región de Magallanes.
+Que, el artículo 9 del Reglamento sobre Plagas Hidrobiológicas, citado en Vistos, encargó al Servicio Nacional de Pesca el establecimiento de programas de vigilancia, detección, control y/o erradicación de plagas.
+Que la especie de microalga Alexandrium catenella constituye una plaga del tipo de Floración Algal Nociva (FAN), la cual debe ser vigilada y controlada para evitar su dispersión a otras zonas no declaradas o libres de esta plaga.
+Que se ha consultado a los integrantes del Comité Consultivo a que se refiere el Título VI del Reglamento sobre Plagas Hidrobiológicas respecto de este programa.
+Resuelvo:
