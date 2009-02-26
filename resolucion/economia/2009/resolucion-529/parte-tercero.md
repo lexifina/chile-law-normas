@@ -1,0 +1,1 @@
+Artículo Tercero: El cumplimiento de las medidas, obligaciones y prohibiciones establecidas en el Programa que se aprueba por esta resolución se sujetará a lo dispuesto en el inciso 3º del artículo 11 del Reglamento sobre Plagas Hidrobiológicas citado en Vistos.

@@ -1,0 +1,1 @@
+Artículo Cuarto: La infracción de las prohibiciones e incumplimiento de las obligaciones y medidas establecidas en el Programa que aprueba la presente resolución se sancionará conforme a las disposiciones de los títulos IX y X de la Ley General de Pesca y Acuicultura, en relación al artículo 35 del aludido Reglamento.
