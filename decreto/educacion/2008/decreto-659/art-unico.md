@@ -1,0 +1,2 @@
+Artículo único: Modifícanse los límites del Monumento Histórico fijados en el plano adjunto al decreto exento de Educación Nº 357, de 1996, que incorpora las tres chimeneas, los campos de escoria y las ruinas del poblado de Labrar de la comuna de Freirina, Provincia de Huasco, III Región de Atacama, por los que se indican en el polígono señalado con las letras A-B-C-D-E-F-G-H-I-J-K-L-A del plano que se adjunta y que forma parte del presente decreto.
+El área protegida posee una superficie aproximada de 12,46 há.
