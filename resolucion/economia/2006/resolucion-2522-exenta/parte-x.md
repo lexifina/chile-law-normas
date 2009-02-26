@@ -1,1 +1,0 @@
-Por resolución exenta Nº 2.522, de 28 de agosto de 2006, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 205103098 presentada por CLAUDIO GASTON BARRIENTOS ALMONACID, para instalar y operar un centro de cultivo ubicado en Canal Caucahué, al sureste de Punta Quechuco, Isla Caucahué, X Región.
