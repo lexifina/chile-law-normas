@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA PRESENTADA A SU CARGO POR DON ALFREDO IVÁN GUTIÉRREZ VERA
+Núm. 78.- Santiago, 20 de enero de 2009.- Vistos: La renuncia voluntaria adjunta; lo dispuesto en el Art. Nº147º, del DFL Nº29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; en el DFL Nº291, de 1993, que fija el texto actualizado de la ley Nº19.175, del Ministerio del Interior, Orgánica Constitucional sobre Gobierno y Administración Regional, en la ley Nº19.880, y en uso de las facultades que me confiere el DFL MOP Nº850, de 1997,
+Decreto:
