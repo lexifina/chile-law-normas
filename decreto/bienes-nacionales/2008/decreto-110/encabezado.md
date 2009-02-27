@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON CLAUDIO VILLANUEVA URIBE A CARGO QUE INDICA
+Núm. 110.- Santiago, 31 de diciembre de 2008.- Vistos: La renuncia voluntaria presentada por don Claudio Villanueva Uribe, en virtud de lo dispuesto en el artículo Nº147 del DFL Nº29, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº18.834, de 1989, Estatuto Administrativo, y en la Ley Nº19.175, de 1993, Orgánica Constitucional sobre Gobierno y Administración Regional.
+Considerando: El decreto supremo Nº45, de fecha 5 de abril de 2006, que nombra como Secretario Regional Ministerial de Bienes Nacionales de la Región de Los Lagos a don Claudio Villanueva Uribe, a contar de la misma fecha,
+Decreto:
