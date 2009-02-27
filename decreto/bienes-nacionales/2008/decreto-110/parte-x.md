@@ -1,0 +1,2 @@
+Acéptase, a contar del 9 de diciembre de 2008, la renuncia voluntaria presentada por don Claudio Villanueva Uribe (RUN Nº12.592.487-5), al cargo de Secretario Regional Ministerial, Grado 4º EUR, de la Planta de Directivos de este Ministerio de Bienes Nacionales, con residencia en Puerto Montt.
+Se deja constancia que el Sr. Claudio Villanueva Uribe no está sujeto a Investigación Sumaria ni Sumario Administrativo.
