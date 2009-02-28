@@ -34,19 +34,15 @@ Postulación a través de Internet:
 . La postulación por Internet no estará completa mientras la totalidad de los antecedentes y documentos requeridos para dicho trámite hayan sido debidamente presentados y validados por la respectiva Dirección Regional del SENCE en un plazo máximo de 10 días corridos contados desde la postulación a través de la web; de lo contrario, el preingreso se tendrá por no efectuado.
 . Para completar la postulación ante el SENCE, es necesario que la empresa adjunte el
 "comprobante de preingreso" junto con los demás antecedentes requeridos. Estos pre-ingresos sólo podrán ser efectuados hasta los 5 días corridos anteriores al término del programa.
-3.2 Número de Contratos de Aprendizaje por Empresa
-El número de aprendices que se contraten con cargo al Programa, no podrá exceder del 10% del promedio de trabajadores ocupados en forma permanente en la empresa durante los doce meses anteriores a la fecha de celebración del contrato, excluidos los aprendices que pudiere tener contratados durante dicho período.
+3.2 Número de Contratos de Aprendizaje por Empresa. El número de aprendices que se contraten con cargo al Programa, no podrá exceder del 10% del promedio de trabajadores ocupados en forma permanente en la empresa durante los doce meses anteriores a la fecha de celebración del contrato, excluidos los aprendices que pudiere tener contratados durante dicho período.
 Con todo, durante su primer año de funcionamiento las empresas podrán contratar hasta el equivalente al 10% del total de trabajadores ocupados en forma permanente.
-Si por aplicación de este porcentaje resultare una cifra inferior a dos, se podrán contratar hasta 2 aprendices. Asimismo, las fracciones iguales o superiores a 0,5 se elevarán al entero siguiente:
-NÚMERO DE TRABAJADORES 10% APRENDICES A
-ASIGNAR
-De 5 a 19 trabajadores
-contratados 0.5 a 1.9 2 aprendices
+Si por aplicación de este porcentaje resultare una cifra inferior a dos, se podrán contratar hasta 2 aprendices. Asimismo, las fracciones iguales o superiores a 0,5 se elevarán al entero siguiente.
+Número de Trabajadores 10% Aprendices a Asignar
+Hasta 20 trabajadores Hasta 2 2 aprendices
 De 20 trabajadores
 en adelante 2 y más Según porcentaje
 asignado por ley
-No podrán acceder a este beneficio empresas que tengan 4 o menos trabajadores.
-No podrán ser asignados más cupos de los establecidos por la ley.
+No podrán ser asignados más cupos de los establecidos por la ley.".
 3.3 Requisitos de los Aprendices Postulantes
 Las empresas sólo podrán contratar con cargo a este Programa, a jóvenes hombres y mujeres mayores de 15 y menores de 25 años de edad.
 Los postulantes que tengan entre 15 y 18 años de edad deberán acreditar haber culminado su educación básica y media o encontrarse cursando cualquiera de éstas durante la vigencia del contrato.
@@ -75,7 +71,7 @@ Estos contratos podrán tener como fecha de inicio de la relación laboral diez 
 . Adicionalmente al contrato, se deberá adjuntar un anexo firmado por cada aprendiz en el que autoriza a AFC Chile S.A. para registrar sus antecedentes en la Base de Datos del Seguro de Cesantía
 3.5 Requisitos de la Enseñanza Relacionada
 . La enseñanza relacionada deberá tener una duración mínima de 132 horas cronológicas, y su realización sólo podrá llevarse a cabo durante la jornada laboral del aprendiz, en modalidad presencial en alternancia con la formación en oficio y sus contenidos deberán ser atinentes al oficio y/o actividad principal en que se desempeñará el aprendiz, como asimismo, tener estrecha relación con el rubro o giro de la empresa.
-. El/la aprendiz deberá cumplir con, a lo menos, el 85% de asistencia a las horas totales de esta etapa, para darla por aprobada y proceder al pago de este beneficio.
+El/la aprendiz deberá cumplir con, a lo menos, el 80% de asistencia a las horas totales de esta etapa, para darla por aprobada y proceder al pago de este beneficio. D.O.
 . Los cambios en cualquiera de las condiciones para la realización de los cursos (fecha de inicio curso, cambio del relator, lugar de ejecución, etc.) deberán comunicarse mediante carta dirigida a la Dirección Regional del SENCE respectiva con, a lo menos, 5 días hábiles de anticipación al inicio del curso. Sólo se autorizará una solicitud de cambio.
 . Si la enseñanza relacionada no se efectúa en los términos aprobados, la empresa perderá no sólo dicho beneficio, sino también la bonificación por contratación, debiendo devolver cualquier suma que haya percibido por estos conceptos.
 . La bonificación por la enseñanza relacionada se pagará directamente a las empresas beneficiarias de este subsidio.
@@ -95,10 +91,8 @@ Inclúyanse además los requisitos e instrucciones especificados en el instructi
 Al momento de postular al Programa, las empresas interesadas deberán presentar, en un solo acto, los antecedentes y documentos de respaldo que se detallan a continuación. No se aceptará la entrega parcial de documentación
 4.1 Antecedentes requeridos para todas las Empresas:
 1) Formulario de Postulación al Programa:
-(Original) Este instrumento acredita la voluntad y compromiso de acceder a la bonificación, aceptando con ello la regulación y fiscalización que tiene el Programa (Anexo 7).
-2) Formulario 22 del S.I.I., de Declaración de Impuestos Anuales a la Renta correspondiente dependiendo de la fecha de postulación al Programa: La empresa podrá presentar el formulario en original papel, original electrónico o fotocopia legalizada. En el caso de las empresas con menos de un año de funcionamiento se requerirá la presentación de a lo menos de la Iniciación de Actividades, 1 comprobante de pago de IVA y 1 comprobante de pago de cotizaciones previsionales.
-3) Plan de Aprendizaje que incorpora la formación y ejercicio de una labor en la empresa y la capacitación en el oficio. (Anexo 2)
-4) Copia del Formulario Único de Comunicación Actividad de Enseñanza Relacionada y Autorización Curso Interno: Mediante la presentación de este documento, el Servicio Nacional verifica que la enseñanza relacionada que se lleve a efecto, cuente con código SENCE, cuando corresponda, como asimismo, el compromiso de la empresa postulante de cumplir con la obligación de proporcionar la aludida actividad, de acuerdo a las condiciones informadas al momento de la postulación.
+(Original) Este instrumento acredita la voluntad y compromiso de acceder a la bonificación, aceptando con ello la regulación y fiscalización que tiene el Programa (Anexo 2). 2) Formulario 22 del S.I.I., de Declaración de Impuestos Anuales a la Renta correspondiente dependiendo de la fecha de postulación al Programa: La empresa podrá presentar el formulario en original papel, original electrónico o fotocopia legalizada. En el caso de las empresas con menos de un año de funcionamiento se requerirá la presentación de a lo menos de la Iniciación de Actividades, 1 comprobante de pago de IVA y 1 comprobante de pago de cotizaciones previsionales.
+3) Plan de Aprendizaje que incorpora la formación y ejercicio de una labor en la empresa y la capacitación en el oficio. (Anexo 5) 4) Copia del Formulario Único de Comunicación Actividad de Enseñanza Relacionada y Autorización Curso Interno: Mediante la presentación de este documento, el Servicio Nacional verifica que la enseñanza relacionada que se lleve a efecto, cuente con código SENCE, cuando corresponda, como asimismo, el compromiso de la empresa postulante de cumplir con la obligación de proporcionar la aludida actividad, de acuerdo a las condiciones informadas al momento de la postulación.
 5) Contrato de Trabajo de los aprendices postulados: (1 copia) Este documento acredita el vínculo laboral entre la empresa postulante y el aprendiz, debiendo contener las siguientes estipulaciones contenidas en los artículos 10 y 80 del Código del Trabajo, a saber:
 . Lugar y fecha del contrato de aprendizaje;
 . Individualización de las partes, indicando nacionalidad y fechas de nacimiento e ingreso del trabajador;
@@ -111,13 +105,12 @@ remuneración acordada;
 . Demás pactos que acordaren las partes;
 . Firmas empleador y aprendiz.
 El empleador podrá incluir una cláusula condicional en el contrato, en el sentido que el contrato de trabajo sólo surtirá sus efectos a condición que su empresa se adjudique la bonificación contemplada en el Programa Bonificación a la Contratación de Aprendices 2009.
-6) Anexo de Contrato con Autorización para transmitir los datos del aprendiz contenidos en la Base de Datos del Seguro de Cesantía al SENCE: Autorización a AFC Chile S.A. por parte del aprendiz.
-(Anexo 1)
+6) Anexo de Contrato con Autorización para transmitir los datos del aprendiz contenidos en la Base de Datos del Seguro de Cesantía al SENCE: Autorización a AFC Chile S.A. por parte del aprendiz. (Anexo 6)
 7) Fotocopia de Cédula de Identidad del aprendiz, por ambos lados.
 8) Comprobante de Cotizaciones pagadas no sólo declaradas que acredite el número promedio de trabajadores ocupados en forma permanente en la empresa en los últimos 12 meses anteriores a la fecha de celebración del contrato.
 En caso de que la empresa postulante se encuentre en su primer año de funcionamiento, deberá acreditar sólo los meses correspondientes al tiempo de funcionamiento efectivo de ésta.
 9) Curriculum Vitae y Contrato de Trabajo del Maestro Guía. Para el detalle de funciones del/la Maestro/a Guía y del aprendiz.
-10) Declaración Jurada del representante legal, empleador y/o dueño de la empresa postulante, en la cual declare que los trabajadores presentados no tienen la calidad de padres, hijos, hermanos o cónyuge respecto de los primeros. Esta declaración permite acreditar la no existencia de vínculos de parentesco con el empleador (Anexo 9).
+10) Declaración Jurada del representante legal, empleador y/o dueño de la empresa postulante, en la cual declare que los trabajadores presentados no tienen la calidad de padres, hijos, hermanos o cónyuge respecto de los primeros. Esta declaración permite acreditar la no existencia de vínculos de parentesco con el empleador (Anexo 3).
 5. Adjudicación y Notificación
 La asignación de las bonificaciones que contempla el Programa Planes de Aprendizaje se efectuará mediante resolución exenta dictada por la Dirección Regional del SENCE, donde fue presentada la postulación, en conformidad a la respectiva delegación de facultades.
 El SENCE notificará a las empresas postulantes, los resultados del proceso de postulación personalmente o mediante carta certificada, dentro de los 10 días hábiles siguientes a la completa presentación de los antecedentes en las Direcciones Regionales del SENCE.
@@ -130,8 +123,9 @@ Esta bonificación no podrá exceder valor máximo de 10 UTM por aprendiz (consi
 Para el cobro de la enseñanza relacionada, la empresa deberá acreditar ante el SENCE el pago de las remuneraciones correspondientes al aprendiz, a través de la planilla de pago de cotizaciones previsionales o certificados de la institución previsional correspondiente. No existe impedimento para que la empresa cobre dentro del mismo mes el correspondiente subsidio por la formación en la empresa.
 6.2 Documentación a presentar, según ejecutor de la Enseñanza Relacionada
 Enseñanza relacionada efectuada por Organismos Técnicos de Capacitación (OTEC):
-- Factura en que conste el pago efectuado por la empresa al OTEC que realizó la Enseñanza Relacionada (ésta debe emitirse a nombre de la respectiva empresa, especificando el número de aprendices capacitados, código del curso, fecha de inicio y término del mismo).
-- Certificado de Asistencia al Curso de Enseñanza Relacionada que acredite que el aprendiz cumplió, a lo menos, con el 80% de asistencia a las horas totales del curso. (Anexo 3)
+- Factura en que conste el pago efectuado por la empresa al OTEC que realizó la Enseñanza Relacionada (ésta debe emitirse a nombre de la respectiva empresa, especificando el número de aprendices capacitados, código del curso, fecha de inicio y
+término del mismo).
+- Certificado de Asistencia al Curso de RES 1003 EXENTA, Enseñanza Relacionada que acredite que el aprendiz cumplió, a lo menos, con el 80% de asistencia a las horas totales del curso. (Anexo 11)
 - Informe de Estado de Avance de la Enseñanza Relacionada, según formato adjunto.
 Enseñanza Relacionada efectuada por la misma empresa, a través de relatores internos o externos
 A) Relator interno:
@@ -167,7 +161,7 @@ Este Servicio Nacional adoptará las medidas sancionadoras y de fiscalización p
 Asimismo, será aplicable a este Programa, el Título III, sobre Infracciones y Sanciones, de la ley Nº 19.518, puesto que éste es un programa de capacitación regulado por dicho cuerpo legal, de manera que los Organismos Técnicos de Capacitación en su condición de tales participan en el mismo. De igual modo, el SENCE estará facultado para negar los beneficios del Programa o solicitar el reembolso de las sumas pagadas, según proceda, cuando el curso de enseñanza relacionada no se realice o se cumpla en forma parcial, o bien, cuando el aprendiz por el que se postula no cumple la calidad de tal y, en general, cuando advierta irregularidades en la ejecución o desarrollo del Programa. Sin perjuicio de lo anterior, en el evento que los hechos irregulares revistan la calidad de delitos, iniciará ante los Tribunales de Justicia las acciones que procedan.
 El SENCE estará facultado para interrumpir el pago del beneficio en el momento en que se detecten irregularidades, tales como la suspensión o término de la relación laboral que le dio origen, el no pago de las cotizaciones previsionales, el no pago de las cotizaciones del seguro obligatorio de cesantía, o que no se realice el proceso de capacitación en los términos en que fue comunicado, lo anterior hasta que se compruebe lo contrario.
 8. El/la Maestro/a Guía
-El/la Maestro/a Guía es la persona designada por la empresa para guiar la formación del aprendiz en el oficio que consigna el Contrato de Aprendizaje. Dicha formación debe ser desarrollada en concordancia con el Plan de Aprendizaje consignado en el respectivo contrato, que corresponde a un plan de aprendizaje construido sobre la base de las competencias laborales que conforman el oficio (Ver cuaderno del Maestro Guía Anexo 5).
+El/la Maestro/a Guía es la persona designada por la empresa para guiar la formación del aprendiz en el oficio que consigna el Contrato de Aprendizaje. Dicha formación debe ser desarrollada en concordancia con el Plan de Aprendizaje consignado en el respectivo contrato, que corresponde a un plan de aprendizaje construido sobre la base de las competencias laborales que conforman el oficio (Ver Manual del Maestro Guía Anexo 8); (Ver cuaderno del Aprendiz Anexo Nº 7).
 El/la Maestro/a Guía debe tener, a lo menos, dos (2) años de experiencia laboral en el oficio a impartir y una antigüedad mínima de seis (6) meses en la empresa contratante del aprendiz. En el caso de empresas que tengan menos de un año de funcionamiento, el maestro guía deberá tener una experiencia comprobable para guiar al aprendiz en el proceso de aprendizaje, sin importar su antigüedad en la empresa.
 La edad mínima solicitada para el maestro guía será de 20 años a la fecha de la presentación de la postulación.
 El/la Maestro/a Guía podrá capacitarse en nociones básicas de pedagogía con cargo a la Franquicia Tributaria contenida en los artículos 36 y siguientes de la Ley Nº 19.518, sobre Estatuto de Capacitación y Empleo.
