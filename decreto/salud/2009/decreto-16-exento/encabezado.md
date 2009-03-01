@@ -1,0 +1,3 @@
+MODIFICA DECRETO N° 146 DE 2002 QUE ESTABLECE EL ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL HOSPITAL PADRE ALBERTO HURTADO
+Núm. 16 exento.- Santiago, 10 de marzo de 2009.- Vistos: El ordinario N° 63, de 2 de febrero de 2009, del Hospital Padre Alberto Hurtado; el DFL N° 29 de 2000 del Ministerio de Salud; lo dispuesto en el artículo 81° de la ley N° 18.834, lo señalado en el N° 22 del artículo 1° del D.S. N° 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24° y 32° N° 10 de la Constitución Política de la República de Chile
+D e c r e t o:
