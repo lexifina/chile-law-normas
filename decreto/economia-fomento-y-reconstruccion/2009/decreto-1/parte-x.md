@@ -1,0 +1,1 @@
+Nómbrase como miembro titular del Tribunal de Propiedad Industrial por un período de tres años a don Víctor Hugo Rojas Aguirre, RUT N° 6.391.292-1. Impútese el gasto al subtítulo 21, item 03 asignación 001, del presupuesto 2009.
