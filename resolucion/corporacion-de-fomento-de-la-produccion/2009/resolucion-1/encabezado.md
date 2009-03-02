@@ -1,0 +1,7 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2534, DE 2008, y APRUEBA TEXTO DE REGLAMENTO DE COBERTURA A PRÉSTAMOS DE LARGO PLAZO DESTINADOS A REPROGRAMACIÓN DE CRÉDITOS
+Santiago, 9 de enero de 2009.- Hoy se resolvió lo que sigue:
+Núm. 1.- Visto:
+1.- Por Acuerdo de Consejo de CORFO Nº 2534, de 2008, se autorizó la creación de un instrumento de cobertura o subsidio contingente consistente en el otorgamiento de una cobertura complementaria de riesgo para las operaciones de crédito de dinero que los bancos otorguen a empresas privadas (personas jurídicas y personas naturales con giro), destinadas a reprogramar sus créditos vigentes que se encuentren al día o en mora temprana (y en ningún caso vencidos), al momento de efectuada la reprogramación.
+2.- Lo dispuesto en el artículo 3º de la Ley Nº 19.880 que "Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado", en el sentido de que los acuerdos de los órganos administrativos pluripersonales se llevan a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+3.- Lo dispuesto en la Ley Nº 6640; en el decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 360, de 1945 y sus modificaciones, que fija el Reglamento General de la Corporación; en el decreto supremo Nº 793, de 2004, del Ministerio de Hacienda, y sus modificaciones posteriores; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
