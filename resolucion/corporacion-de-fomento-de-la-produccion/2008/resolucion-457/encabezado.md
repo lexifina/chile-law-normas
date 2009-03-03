@@ -1,0 +1,6 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2.514, DE 2008 Y APRUEBA TEXTO DEL REGLAMENTO DEL FONDO DE RECUPERACIÓN DE LA ACTIVIDAD EMPRESARIAL EN LAS COMUNAS DE CHAITÉN Y FUTALEUFÚ DE LA PROVINCIA DE PALENA, REGIÓN DE LOS LAGOS
+Núm. 457.- Santiago, 18 de noviembre de 2008.- Hoy se resolvió lo que sigue.- Visto:
+1. El Acuerdo de Consejo Nº 2.514, de 20 de junio de 2008, que creó el Fondo de Recuperación de la Actividad Empresarial en las Comunas de Chaitén y Futaleufú de la Provincia de Palena, Región de Los Lagos.
+2. Lo dispuesto en el artículo 3º de la ley Nº 19.880, que establece que las decisiones de los órganos administrativos pluripersonales se llevan a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+3. Las facultades que me otorga el Acuerdo de Consejo Nº 2.514, de 2008, ya citado; lo dispuesto en la ley Nº6.640; en el Reglamento General de la Corporación, aprobado por el decreto supremo Nº 360, de 1945, del Ministerio de Economía, Fomento y Reconstrucción, y lo dispuesto en la resolución Nº55, de 1992, de la Contraloría General de la República, cuyo texto refundido, coordinado y sistematizado fue fijado por resolución Nº 520, de 1996, y sus modificaciones posteriores, todas del mismo organismo,
+Resuelvo:
