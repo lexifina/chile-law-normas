@@ -1,0 +1,1 @@
+Por resolución exenta Nº 711, de 24 de febrero de 2009, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 207111160 presentada por SOCIEDAD PESQUERA Y COMERCIAL SALMONES EXTREMO SUR LIMITADA, para instalar y operar un centro de cultivo ubicado en Canal Utarupa, entre Isla Sin Nombre e Isla Humos, XI Región.
