@@ -1,0 +1,2 @@
+Artículo segundo: La referida ayuda provino del stock de elementos de socorro que mantiene la Oficina Nacional de Emergencia del Ministerio del Interior, entidad a la que se faculta para hacer la donación antes indicada.
+El costo de reposición y traslado de la ayuda señalada se hará, por partes iguales, por el Ministerio del Interior, Ministerio de Relaciones Exteriores y Ministerio de Defensa. Éste asciende, aproximadamente, a la suma de $22.603.265 (veintidós millones seiscientos tres mil doscientos sesenta y cinco pesos).
