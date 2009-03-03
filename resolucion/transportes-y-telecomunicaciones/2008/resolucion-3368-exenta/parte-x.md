@@ -1,5 +1,5 @@
 1.- Prohíbese la circulación de todo vehículo que transporte carga peligrosa, dentro del perímetro conformado por las siguientes vías de la comuna de Viña del Mar:
-Norte : Límite comunal urbano Viña del Mar -
+Norte : Límite comunal urbano Viña del Mar .
 Con Con
 Sur : Av. Variante Agua Santa, Límite Comunal
 Urbano Valparaíso
@@ -17,18 +17,15 @@ Avda. San Martín
 1 Norte
 Avda. La Marina
 Avda. Escuadra Libertadora
-Avda. España, tramo Límite comunal - Avda. La
-Marina
-Camino Internacional, entre Límite Comunal y
-Conexión Vía Las Palmas
+Avda. España, tramo Límite comunal - Avda. La Marina
+Camino Internacional, entre Límite Comunal y Conexión Vía Las Palmas
 Vía Las Palmas (tramo interior área urbana)
 Camino Troncal Urbano
-Avda. Variante Agua Santa, entre Límite Comunal y
-Avda. Matta.
+Avda. Variante Agua Santa, entre Límite Comunal y Avda. Matta.
 Troncal Sur (tramo área urbana)
-Limache (Entre límite Oriente y Rotonda Troncal
-Sur)
-5.- Se excluyen de la aplicación de la presente resolución, los vehículos destinados a la distribución de gas licuado domiciliario; la circulación de estos vehículos deberá ajustarse a los procedimientos que para tal efecto determine la Dirección de Tránsito de la I. Municipalidad de Viña del Mar en coordinación con esta Secretaría Regional.
-6.- La instalación de la señalización informativa pertinente necesaria para la orientación de los conductores con respecto a estas restricciones, se realizará conforme a la normativa vigente.
-7.- Carabineros de Chile, inspectores fiscales y municipales fiscalizarán el cumplimiento de la presente resolución.
-8.- La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial.
+Limache (Entre límite Oriente y Rotonda Troncal Sur)
+5.- Cuando se requiera ingresar al perímetro indicado en el horario restringido, utilizando en su trayecto vías distintas a las señaladas en el Resuelvo 4 precedente, deberán hacerlo por los caminos y horarios que la autoridad pertinente indique.
+6.- Se excluyen de la aplicación de la presente resolución, los vehículos destinados a la distribución de gas licuado domiciliario; la circulación de estos vehículos deberá ajustarse a los procedimientos que para tal efecto determine la Dirección de Tránsito de la I. Municipalidad de Viña del Mar en coordinación con esta Secretaría Regional.
+7.- La instalación de la señalización informativa pertinente necesaria para la orientación de los conductores con respecto a estas restricciones, se realizará conforme a la normativa vigente.
+8.- Carabineros de Chile, inspectores fiscales y municipales fiscalizarán el cumplimiento de la presente resolución.
+9.- La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial.
