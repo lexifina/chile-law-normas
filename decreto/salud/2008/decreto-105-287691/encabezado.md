@@ -1,0 +1,3 @@
+DESIGNA COMO SUBSECRETARIO DE REDES ASISTENCIALES A JULIO MONTT VIDAL
+Núm. 105.- Santiago, 7 de noviembre de 2008.- Visto: el artículo 32 Nº 7 de la Constitución Política de la República de Chile; la ley Nº 19.937, publicada en el Diario Oficial del 24 de febrero de 2005; y los artículos 42 de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; DFL Nº 04/2004 que fija la Planta de Personal para la Subsecretaría de Redes Asistenciales; artículo 16º del DFL 29/2004 que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo,
+Decreto:
