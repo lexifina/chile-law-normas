@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mata Ki Te Rangi", con domicilio en la provincia de Isla de Pascua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 14 de julio de 2008, otorgada ante el Notario Público de Santiago, don Ulises Aburto Spitzer, suplente del titular don Raúl Iván Perry Pefaur.
