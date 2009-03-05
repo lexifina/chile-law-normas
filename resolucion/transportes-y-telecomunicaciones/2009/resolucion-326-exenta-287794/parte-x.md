@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada sur de Av. Departamental, entre Av. 6 y calle Rautén, de las comunas de Cerrillos y Pedro Aguirre Cerda, respectivamente, desde el 2 de febrero de 2009 y hasta el 3 de mayo del presente año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N° 18.290.
