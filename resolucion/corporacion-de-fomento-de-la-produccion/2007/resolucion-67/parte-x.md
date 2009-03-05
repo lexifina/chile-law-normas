@@ -24,6 +24,8 @@ TODOCHILE en las fases de pertinencia y asignación de fondos, previo conocimien
 18.- Nombrar sus representantes ante los Comités Zonales.
 19.- Resolver la aprobación y asignación de recursos para la realización de las actividades y subvenciones que contemple el Fondo para el Financiamiento de Programas de Formación para la Competitividad - FOPAC.
 20.- Resolver la aprobación de los Clusters que postulen al Instrumento para el Fortalecimiento de Clusters y asignar los recursos necesarios para la ejecución del respectivo Plan de Acción.
+21.- Resolver la aprobación y asignación de recursos para la realización de los proyectos que postulen al "Fondo para el Financiamiento de Estudios de Preinversión en Fases Avanzadas para Proyectos de Generación de Energía Eléctrica sobre la Base de Fuentes Renovables", aprobados por mayoría en los Comités de Asignación Zonal de Fondos -CAZ-.
+22.- Resolver la aprobación y asignación de recursos para la realización de los proyectos que postulen al "Fondo de Recuperación de la Actividad Empresarial en las Comunas de Chaitén y Futaleufú, de la Provincia de Palena, Región de Los Lagos", aprobados por mayoría en el Comité de Asignación Zonal de Fondos - Zona Austral (CAZ - Austral).
 El Comité sesionará con asistencia de a lo menos cuatro de sus miembros; será presidido por el Vicepresidente Ejecutivo, y en caso de ausencia de éste por quien lo subroga legalmente; adoptará acuerdos por mayoría y se reunirá cada vez que sea convocado por su Presidente a través de la Secretaría Ejecutiva, la que estará radicada en la Gerencia Corporativa.
 2º. COMITES DE ASIGNACION ZONAL DE FONDOS-CAZ.
 1.- Existirán cinco Comités de Asignación Zonal de Fondos: Norte, Metropolitano, Centro, Sur y Austral, los que estarán integrados por el o los Directores Regionales de CORFO de las regiones que para cada uno de ellos se indica, más uno o más miembros designados por el Comité de Asignación de Fondos - CAF:
@@ -34,11 +36,9 @@ CAZ - Norte:
 . Región de Antofagasta
 . Región de Atacama
 . Región de Coquimbo
-Comité de Asignación Zonal de Fondos
-Metropolitano, CAZ - Metropolitano:
+Comité de Asignación Zonal de Fondos Metropolitano, CAZ - Metropolitano:
 . Región Metropolitana de Santiago
-Comité de Asignación Zonal de Fondos Centro,
-CAZ - Centro:
+Comité de Asignación Zonal de Fondos Centro, CAZ - Centro:
 . Región de Valparaíso
 . Región del Libertador General Bernardo O'Higgins
 . Región del Maule
@@ -49,13 +49,14 @@ Sur:
 . Región de Los Ríos
 Comité de Asignación Zonal de Fondos Austral, CAZ - Austral:
 . Región de Los Lagos
-. Región de Aysén del General Carlos Ibáñez
-del Campo
+. Región de Aysén del General Carlos Ibáñez del Campo
 . Región de Magallanes y Antártica Chilena.
 2.- Se delega en estos Comités las siguientes facultades:
 a) La aprobación y asignación de recursos, por unanimidad, para los Programas y Proyectos de Fomento de cada Dirección Regional que lo integran, con excepción de aquellos Programas y Proyectos de Fomento cuya aprobación y asignación de recursos corresponde a los Comités Agencias Regionales de Desarrollo Productivo. Se exceptúan también los Programas Territoriales Integrados y los Programas del Fondo de Desarrollo y Modernización de Microempresas, respecto de los cuales los CAZ deben formular al CAF su recomendación.
 b) El conocimiento y la aprobación, por unanimidad, de los Subsidios a Estudios de Preinversión o de Asesorías especializadas en la Etapa de Preinversión del Programa de Promoción y Atracción de Inversiones a Regiones - TODOCHILE de cada Dirección Regional que lo integran, así como la asignación de recursos para su realización. Se delega también en los CAZ la facultad de tomar conocimiento de los Programas de Inversión Regionales que postulen al Programa de Promoción y Atracción de Inversiones a Regiones - TODOCHILE de cada Dirección Regional que lo integran, y formular al CAF su recomendación.
 c) Incorporar por unanimidad, o eliminar, por simple mayoría, Empresas Consultoras, Consultores Independientes o Jefes de Proyecto.
+d) El conocimiento y la aprobación, por unanimidad, de los proyectos que postulen al "Fondo para el Financiamiento de Estudios de Preinversión en Fases Avanzadas para Proyectos de Generación de Energía Eléctrica sobre la Base de Fuentes Renovables", así como la asignación de recursos para su realización.
+2.bis.- Corresponderá al Comité de Asignación Zonal de Fondos Austral (CAZ - Austral) el conocimiento y la aprobación, por unanimidad, de los proyectos que postulen al "Fondo de Recuperación de la Actividad Empresarial en las Comunas de Chaitén y Futaleufú, de la Provincia de Palena, Región de Los Lagos", así como la asignación de recursos para su realización.
 3.- Existirá, además, un Comité de Asignación Zonal de Fondos Especiales-CAZ ESPECIALES, integrado, además del representante del CAF, por los Directores Regionales de CORFO en las regiones beneficiarias del Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo, y del Fondo de Asistencia a la Reconversión Productiva de la Zona del Carbón (FARCAR).
 Se delega en este Comité el conocimiento y la aprobación, por unanimidad, de los proyectos que postulen al Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo, y de los proyectos que postulen al Fondo de Asistencia a la Reconversión Productiva de la Zona del Carbón (FARCAR), así como la asignación de recursos para su realización.
 4.- Los Proyectos o Programas aprobados por mayoría o recomendados por los Comités Zonales para su análisis y aprobación por el CAF, deberán ser remitidos por el Secretario, quien deberá velar para que el mismo se corresponda con el analizado por el Comité.
@@ -67,6 +68,9 @@ En caso que por ausencia o impedimento alguno de los miembros del Comité no pue
 Los Secretarios de los Comités deberán realizar las citaciones y redactar las actas de las sesiones con los respectivos acuerdos, para que, por quien corresponda, se dicten las resoluciones y ejecuten los acuerdos que procedan.
 Se entenderá que participan en las sesiones de sus órganos colegiados aquellos miembros que, a pesar de no encontrarse presentes, estén comunicados simultánea y permanentemente a través de conferencia telefónica o de video conferencia, debiendo dejarse constancia de dicha forma de participación en el acta correspondiente, bajo certificación de quien presidió la sesión y de quien haga las veces de secretario.
 4º. EJECUCION DE SUS ACUERDOS.
-1.- Serán ejecutados por el Gerente Corporativo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 1, 15, 16, 17, 18 y 20, y en el artículo 2º numeral 6. 2.- Serán ejecutados por el Gerente de Fomento los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 2, 3, 4, 5 y 7.
-3.- Serán ejecutados por el Director Regional que presentó el Programa o Proyecto, los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 6, 8, 9, 10, 11, 12, 13 y 14, y en el artículo 2º numerales 2 y 3.
-4.- Serán ejecutados por el Gerente de Inversión y Desarrollo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numeral 19.
+1.- Serán ejecutados por el Gerente Corporativo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 1, 15, 16, 17, 18 y 20, y en el artículo 2º numeral 6.
+2.- Serán ejecutados por el Gerente de Fomento los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numerales 2, 3, 4, 5 y
+7.
+3.- Serán ejecutados por el Director Regional que presentó el programa o proyecto los acuerdos que se adopten en uso de las facultades delegadas en el número 1º numerales 6, 8, 9, 10, 11, 12, 13, 14 y 21, y en el número 2º numerales 2 y 3.
+4.- Serán ejecutados por el Director Regional de la X Región de Los Lagos los acuerdos que se adopten en uso de las facultades delegadas en el número 1º numeral 22 y en el número 2º numeral 2.bis.
+5.- Serán ejecutados por el Gerente de Inversión y Desarrollo los Acuerdos que se adopten en uso de las facultades delegadas en el artículo 1º numeral 19.
