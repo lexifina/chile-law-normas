@@ -1,0 +1,5 @@
+1º.- Modificase la resolución exenta N° 542, modificada por resolución exenta N° 579, ambas de 2009, de esta Subsecretaría, que estableció la distribución de la fracción artesanal de las pesquerías de Anchoveta Engraulis ringens y Sardina común Clupea bentincki en la VIII Región, sometidas al régimen artesanal de extracción de conformidad con lo dispuesto en el decreto exento N° 332 de 2009, del Ministerio de Economía, Fomento y Reconstrucción, en los siguientes términos:
+1) En su numeral 1-., en el sentido de reemplazar los coeficientes de la organización de pescadores artesanales que se indica y de la cuota residual por los siguientes:
+VER DIARIO OFICIAL DE 05.03.2009 PAGINA 9
+2) En su numeral 2-., en el sentido de reemplazar la distribución de las fracciones artesanales de las pesquerías antes indicadas establecidas para el año 2009 para la organización de pescadores artesanales Sindicato de Pescadores Artesanales Lo Rojas y Caletas Anexas del Golfo de Arauco, Registro Sindical Único 08.07.0307 y para la cuota residual por las siguientes:
+VER DIARIO OFICIAL DE 05.03.2009 PAGINA 9
