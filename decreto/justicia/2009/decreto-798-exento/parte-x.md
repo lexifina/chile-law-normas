@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Rehabilitación Club de Leones de Ancud", con domicilio en la Provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de noviembre de 2007, 22 de agosto y 17 de diciembre de 2008, todas otorgadas en la Notaría Pública de Ancud de doña Martita Wörner Tapia.
