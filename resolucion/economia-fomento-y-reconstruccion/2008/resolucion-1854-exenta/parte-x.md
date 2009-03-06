@@ -1,5 +1,5 @@
 1º Autorízase a la empresa Under Fire S.A., RUT:
-96.595.810-K, con domicilio en Álvarez de Toledo N° 844, comuna de San Miguel, representada por el Sr. Andrés Dougnac Labatut, como Laboratorio de Ensayos, para efectuar ensayos en el domicilio precitado, para los productos eléctricos que se indican a continuación:
+96.595.810-K, con domicilio en Río Refugio Nº 9638, comuna de Pudahuel, representada por el Sr. Andrés Dougnac Labatut, como Laboratorio de Ensayos, para efectuar ensayos en el domicilio precitado, para los productos eléctricos que se indican a continuación:
 1.1 Productos Eléctricos:
 Instrumentos de medida
 Producto Protocolo Ensayos
