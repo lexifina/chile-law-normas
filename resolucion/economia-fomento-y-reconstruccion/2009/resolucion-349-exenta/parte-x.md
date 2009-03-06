@@ -1,0 +1,1 @@
+1º Modifícase el punto 1 de la resolución exenta Nº 1.854, de 27.11.2008, de la Superintendencia de Electricidad y Combustibles, en el sentido de reemplazar las expresiones "con domicilio en Álvarez de Toledo Nº 844, comuna de San Miguel" por "con domicilio en Río Refugio Nº 9638, comuna de Pudahuel".
