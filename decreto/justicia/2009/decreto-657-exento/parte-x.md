@@ -1,0 +1,3 @@
+1. - Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Esperanza y Futuro", que podrá usar también el nombre "O.N.G. Esperanza y Futuro", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1.264, con fecha 14 de noviembre de 2007, y la escritura pública de fecha 24 de septiembre de 2008, ante los notarios público de San Javier de Loncomilla, don Gerardo Navarro Escala, el primero, y doña Elizabeth Beas Bustos, suplente del titular don Gerardo Navarro Escala.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
