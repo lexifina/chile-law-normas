@@ -1,0 +1,3 @@
+Artículo único: Promúlgase el Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de Australia suscrito en Canberra, el 30 de julio de 2008, sus Anexos y Cartas Complementarias;
+cúmplase y publíquese en el Diario Oficial copia autorizada del Tratado de Libre Comercio y sus Cartas Complementarias.
+Las Listas Arancelarias de Chile (Anexo 3 - B) y de Australia (Anexo 3 - B) y la Lista de Reglas de Origen (Anexo 4-C) y de las Medidas Disconformes: Anexos I, (Lista de Australia y Lista de Chile), II (Lista de Australia y Lista de Chile) y III (Lista de Australia y Lista de Chile) del Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de Australia se publicarán en la forma establecida en la Ley 18.158.
