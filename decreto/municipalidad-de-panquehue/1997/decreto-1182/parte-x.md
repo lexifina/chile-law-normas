@@ -19,8 +19,11 @@ Derechos municipales relacionados con las patentes enroladas por el ejercicio de
 - Cambio de dueño 50% UTM
 - Cambio de actividad 50% UTM
 - Certificado por término de giro solicitado por el contribuyente 5% UTM.
-Ocupación del Estadio Municipal, uso por hora, más el costo de la iluminación en horario nocturno el que se deberá cancelar el 100% de la energía eléctrica: - Particulares 10% UTM. por hora - Clubes e instituciones con personalidad jurídica de la comuna 3% UTM. por hora
-Guías de libre tránsito 0,001 UTM estampillas $50. por cabeza de animal.
+Ocupación del Estadio Municipal, uso por hora, más el costo de la iluminación en horario nocturno el que se deberá cancelar el 100% de la energía eléctrica:
+- Particulares 10% UTM. por hora
+- Clubes e instituciones con personalidad jurídica de la comuna 3% UTM. por hora
+Guías de libre tránsito 0,001 UTM
+estampillas $50. por cabeza de animal.
 TITULO II
 Derechos por permisos para el ejercicio del comercio ambulante
 El permiso para el ejercicio del comercio ambulante pagará los siguientes derechos:
@@ -46,9 +49,9 @@ La clase o categoría del circo la determinará inspectores municipales sobre la
 3.- Puestos de expendio de frutas y verduras de temporada, venta directa del productor 20% UTM mensual, no productor 35% UTM mensual.
 4.- Ferias artesanales de juguetes, de libros, de vestuario, diario 2,5%, semanal 10% UTM, mensual 50% UTM.
 5.- Autorización especial transitoria para expendio de bebidas alcohólicas en fuentes de soda, clubes sociales o deportivos, juntas de vecinos y otras particulares, según el artículo 159 de la ley 17.105 por día de funcionamiento 25% UTM.
-6.- Fondas y ramadas por día de funcionamiento a instituciones sin fines de lucro 15% UTM, a
-particulares un 30% UTM.
-7.- Puestos de venta de flores, árboles de pascua, naturales o artificiales diario 5% UTM, semanal 8% UTM, mensual 12% UTM. 8.- Ventas de volantines, banderas, figuras plásticas, diario 5% UTM, semanal 7% UTM, mensual 12% UTM.
+6.- Fondas y ramadas por día de funcionamiento a instituciones sin fines de lucro 15% UTM, a particulares un 30% UTM.
+7.- Puestos de venta de flores, árboles de pascua, naturales o artificiales diario 5% UTM, semanal 8% UTM, mensual 12% UTM.
+8.- Ventas de volantines, banderas, figuras plásticas, diario 5% UTM, semanal 7% UTM, mensual 12% UTM.
 9.- Certificados relacionados con el Dpto. de Tránsito o Rentas Municipales solicitados por particulares 5% de la UTM.
 TITULO IV
 Derechos relativos a instalaciones en bienes nacionales de uso público
@@ -67,8 +70,7 @@ Particulares 3% UTM.
 Instituciones sin fines de lucro 1% UTM.
 6.- Puesto de venta de flores, árboles de pascua, naturales o artificiales, diario 2% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
 7.- Venta de volantines, banderas, emblemas, figuras plásticas, diario 1% UTM, semanal 2,5% UTM, mensual 3,5% UTM.
-8.- Ambulante a pie estacionado para venta de seguro automotriz, 2,5% UTM por mt2, 10% UTM semanal por mt2 y 20% UTM mensual por mt2.
-9.- Por permisos de ocupación en Bienes Nacionales de Uso Público, para el funcionamiento de actividades gravadas con Patente Municipal, el 1% de la UTM mensual por mt2.
+8.- Ambulante a pie estacionado para venta de seguro automotriz, 2,5% UTM por mt2, 10% UTM semanal por mt2 y 20% UTM mensual por mt2. 9.- Por permisos de ocupación en Bienes Nacionales de Uso Público, para el funcionamiento de actividades gravadas con Patente Municipal, el 1% de la UTM mensual por mt2.
 TITULO VI
 Derechos relativos a propaganda
 Toda propaganda que se realice en la vía pública, o que sea vista u oída desde la misma, pagará los siguientes derechos municipales:
@@ -97,8 +99,7 @@ Derechos departamento de Dirección del Tránsito
 3.- Placa provisoria REMUCAR incluyendo duplicado de placa 16% UTM.
 4.- Permisos provisorios para conducir otorgados por el Juzgado de Policía Local $2.500.
 5.- Placa de prueba 16% UTM.
-6.- Permiso provisorio por traslado de vehículos art.
-14º Ley 3.063 letra c), diario 5% UTM.
+6.- Permiso provisorio por traslado de vehículos art. 14º Ley 3.063 letra c), diario 5% UTM.
 7.- Permiso especial señalado en el art. 14 letra b) Ley Nº 3.063 diario 2% UTM.
 8.- Padrones (duplicado y por transferencias) 8% UTM.
 9.- Certificado Verificación motor y especificaciones técnicas 10% UTM.
@@ -119,17 +120,20 @@ Estarán exentos totalmente de pago de derechos municipales por construcción de
 Estarán exentas hasta en un 50% del pago de derechos municipales aquellas construcciones destinadas a equipamiento turístico, previa calificación del Servicio Nacional de Turismo y de la Dirección de Obras Municipales.
 Los otros derechos que se deban cobrar por la Dirección de Obras Municipales relativas a urbanización y construcción, se regirán por la Ley General de Urbanismo y Construcción, su Ordenanza local y Ordenanza Municipal, sin perjuicio de lo dispuesto en las disposiciones siguientes:
 Los montos que se indican a continuación serán los que se cobren por los servicios y derechos que se señalan por la Dirección de Obras Municipales.
-1. Mantención de escombros o materiales de construcción en la vía pública diario por metro
-cuadrado
+1. Mantención de escombros o materiales de construcción en la vía pública diario por metro cuadrado
 0.05 UTM
-2. Extracción de arena, ripio y otros materiales de pozos lastreros de bienes nacionales de uso público, por metro cúbico 0,05 UTM x M3
-3.- Derechos de inspección de locales. Kioscos y similares. Por metro cuadrado 0,015 UTM
+2. Extracción de arena, ripio y otros materiales de pozos lastreros de bienes nacionales de uso público, por metro cúbico
+0,021 UTM x M3
+3.- Derechos de inspección de locales. Kioscos y similares. Por metro cuadrado
+0,015 UTM
 4.- Rotura de pavimentos por metro cuadrado
 0,025 UTM.
 5.- Rebaje de soleras por metro lineal
 0,1 UTM
-6.- Derechos de inspección y verificación a terreno por otros conceptos y solicitadas por particulares 0,3 UTM
-7.- Informes técnicos solicitados por particulares 0,1 UTM
+6.- Derechos de inspección y verificación a terreno por otros conceptos y solicitadas por particulares
+0,3 UTM
+7.- Informes técnicos solicitados por particulares
+0,1 UTM
 8.- Cambio de destino de propiedades ya clasificadas
 0,5 UTM
 9.- Inscripción registro de contratista anual
@@ -156,7 +160,8 @@ OBRAS MAYORES:
 8º Certificado de número, línea, recepción, venta de piso
 0,05 UTM
 Alteraciones, reparaciones, obras menores y provisorias:
-- Pandereta cierro exterior y medianero (180 mts. al.) Por Metro Lineal
+- Pandereta cierro exterior y medianero (180 mts. al.)
+Por Metro Lineal
 0.005 UTM
 - Reja Cierre Calle
 0.005 UTM
