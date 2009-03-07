@@ -1,6 +1,6 @@
 # Decreto 267 de 2008, Municipalidad de Panquehue: MODIFICA DECRETO ALCALDICIO Nº 957, DE 2004
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=269363&idVersion=2008-02-21>
-- Date: 2008-02-21 (LeyChile (BCN), versión «Texto Original» vigente desde el 21 de febrero de 2008 (2008-02-21); publicada en el Diario Oficial el 21 de febrero de 2008, promulgada el 13 de febrero de 2008)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=269363&idVersion=2009-03-07>
+- Date: 2009-03-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de marzo de 2009 (2009-03-07))
 - Text layer: html
 - Units: full text (no article headings found)
