@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Odontólogos Sin Fronteras - Chile", la que podrá usar también el nombre "O.N.G. Odontólogos Sin Fronteras - Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 88, con fecha 14 de abril de 2008, y la escritura pública de fecha 24 de diciembre de 2008, ambos ante el Notario Público de Santiago, don Juan Luis Sáiz del Campo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
