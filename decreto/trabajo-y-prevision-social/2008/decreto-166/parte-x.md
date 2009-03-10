@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 30 de diciembre de 2008, a doña Maritza Oyarzo Quilahuilque, RUT 14.005.960-9, Asistente Social, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social, en la XII Región, en el grado 5º de la E.U.S., en la ciudad de Punta Arenas.
+2. Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16° de la ley N° 18.834, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto que demande el presente decreto, a los ítem 15-01-01-21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo, para el año 2008.
