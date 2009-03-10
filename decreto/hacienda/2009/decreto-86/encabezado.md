@@ -1,0 +1,4 @@
+NOMBRA MINISTRO DE HACIENDA SUBROGANTE A DON HUGO LAVADOS MONTES
+Núm. 86.- Santiago, 29 de enero de 2009.- Vistos: Lo dispuesto en el artículo 32 Nº 7 de la Constitución Política de la República; el artículo 25 del decreto con fuerza de ley Nº 1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 4, 16 inciso segundo, 79, 81 letra a), 82 y 87 del D.F.L. Nº 29, de Hacienda, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, y
+Considerando: Que el titular de la Cartera de Hacienda hará uso de feriado legal coincidiendo algunos de sus días con el feriado legal de la Subsecretaria de Hacienda titular, estimándose conveniente para dicha ocasión fijar un orden especial de subrogación,
+Decreto:
