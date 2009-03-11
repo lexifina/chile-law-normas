@@ -1,0 +1,1 @@
+Artículo tercero: El gasto que irrogue al Ministerio de Educación el cumplimiento del presente decreto se imputará al ítem 09.01.20.24.01.256 del Presupuesto de la Subsecretaría de Educación para el año 2009.
