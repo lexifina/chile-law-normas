@@ -1,0 +1,1 @@
+Modifíquense la resolución exenta Nº 91, de 26 de diciembre de 2008, y la resolución exenta Nº 96, de 31 de diciembre de 2008, ambas de la Empresa de Correos de Chile, que fijan las tarifas para el mercado de personas y empresas, respectivamente, del servicio postal denominado "Servicio Courier de CorreosChile", eliminando la Isla de Pascua como punto de admisión.
