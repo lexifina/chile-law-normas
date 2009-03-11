@@ -1,1 +1,0 @@
-Artículo segundo: La cantidad de nuevos cupos de alumnos internos que podrá incrementarse a través de los proyectos de construcción y reposición de internados que se ejecuten durante el año 2006, que actualmente asciende a 60.533 alumnos, no podrá superar los 1.500 a nivel nacional.
