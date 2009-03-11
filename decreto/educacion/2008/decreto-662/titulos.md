@@ -1,0 +1,1 @@
+Artículo segundo: Fija texto refundido del Decreto Supremo de Educación Nº 1.316, de 1996, que Establece durante 1997 Requisitos Técnico-Pedagógicos para la Creación y Ampliación de Internados Subvencionados y Fija Procedimiento para Postulación y Aprobación, cuyo texto es el siguiente:
