@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento para la Conservación del Cauquén de Cabeza Colorada entre la República Argentina y la República de Chile, suscrito en Buenos Aires el 21 de noviembre de 2006; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
