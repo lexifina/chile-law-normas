@@ -1,0 +1,1 @@
+Artículo 1º: Los internados escolares tendrán como propósito otorgar atención integral a niños y jóvenes de enseñanza básica y media, para permitirles la continuidad de sus estudios, en el nivel y modalidad escolar requeridos cuando en el lugar de su residencia no existan los establecimientos educacionales correspondientes.
