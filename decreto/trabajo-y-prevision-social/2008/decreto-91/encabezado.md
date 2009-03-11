@@ -1,0 +1,4 @@
+ESTABLECE TRASPASOS, APORTES Y USO DE FONDOS DE LOS ORGANISMOS ADMINISTRADORES DEL SEGURO SOCIAL CONTRA RIESGOS DE ACCIDENTES DEL TRABAJO Y ENFERMEDADES PROFESIONALES PARA EL AÑO 2009
+Núm. 91.- Santiago, 17 de diciembre de 2008.- Vistos: Lo dispuesto en la ley N° 16.744, sobre seguro social contra riesgos de accidentes del trabajo y enfermedades profesionales, especialmente en sus artículos 14, 19, 20, 21, 23, 72 y 1° transitorio; en el artículo 30 de la ley N° 16.395; en las leyes N°s 20.255, 18.689 y 19.937, y en el D.S. N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, y
+Teniendo presente: Las disposiciones del Reglamento General de la ley N° 16.744, aprobado por D.S. N° 101, de 1968, del Ministerio del Trabajo y Previsión Social, particularmente las consignadas en los artículos 25, 36, 37, 38, 39, 41 y 43 y el artículo 5° del D.S. N° 313, de 1972, del Ministerio del Trabajo y Previsión Social.
+Decreto :
