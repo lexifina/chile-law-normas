@@ -1,0 +1,1 @@
+Artículo Segundo: Autorízase al Secretario Ministerial de Educación indicado para guardar el vehículo señalado en el artículo anterior en su domicilio particular, y cuando sea necesario, para guardarlo en el domicilio particular del respectivo chofer.
