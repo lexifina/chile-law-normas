@@ -1,0 +1,1 @@
+Artículo Tercero: La División de Administración General del Ministerio de Educación, a través de la Sección de Administración Interna, deberá mantener una nómina actualizada del chofer designado para la conducción del vehículo indicado precedentemente, y de su domicilio particular.
