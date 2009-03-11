@@ -1,0 +1,1 @@
+Artículo cuarto: Deróganse los siguientes Decretos Supremos de Educación Nºs 759, de 1997; 715, de 1998; 550, de 1999; 726, de 2000; 327, de 2001; 305, de 2002; 461 de 2003; Decreto Exento de Educación Nº 1.153, de 2004; Decretos Supremos de Educación Nºs 335, de 2005; 412 de 2006 y 414 de 2007.
