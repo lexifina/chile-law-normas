@@ -1,5 +1,4 @@
-1.- Desígnanse Jefes de Plaza, Titulares y
-Reemplazantes, a partir del 24 de octubre de 2008, en las Regiones, Provincias y Comunas del país que se indican, a los siguientes Oficiales de las Fuerzas Armadas, con las facultades establecidas en las disposiciones legales, señaladas en la letra b) del Visto:
+1.- Desígnanse Jefes de Plaza, Titulares y Reemplazantes, a partir del 24 de octubre de 2008, en las Regiones, Provincias y Comunas del país que se indican, a los siguientes Oficiales de las Fuerzas Armadas, con las facultades establecidas en las disposiciones legales, señaladas en la letra b) del Visto:
 XV REGIÓN
 TITULAR
 Institución EJÉRCITO
@@ -38,7 +37,7 @@ Institución FUERZA AÉREA
 Grado GENERAL DE BRIGADA AÉREA (A)
 Apellidos GUTIÉRREZ RECABARREN
 Nombres RICARDO ENRIQUE
-RUT 7.075.623-3
+RUT 7.075.632-3
 III REGIÓN
 TITULAR
 Institución EJÉRCITO
@@ -90,7 +89,7 @@ RUT 6.967.958-7
 REEMPLAZANTE
 Institución ARMADA
 Grado CONTRAALMIRANTE
-Apellidos O'REILLY MERINO
+Apellidos O.REILLY MERINO
 Nombres ENRIQUE EDUARDO
 RUT 06.170.342-K
 REGIÓN METROPOLITANA.
@@ -185,9 +184,9 @@ RUT 6.642.645-9
 REEMPLAZANTE
 Institución EJÉRCITO
 Grado CORONEL
-Apellidos JARA ENDRESS
-Nombres RICARDO FERNANDO
-RUT 7.209.873-0
+Apellidos GUTIÉRREZ BARRALES
+Nombres ERNESTO ULISES
+RUT 8.052.786-1
 X REGIÓN (MENOS PROVINCIAS DE OSORNO Y PALENA)
 PROVINCIAS LLANQUIHUE Y CHILOÉ
 TITULAR
