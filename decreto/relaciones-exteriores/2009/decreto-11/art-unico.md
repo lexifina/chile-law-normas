@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención para la Salvaguardia del Patrimonio Cultural Inmaterial de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, Unesco, adoptada en París el 17 de octubre de 2003; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
