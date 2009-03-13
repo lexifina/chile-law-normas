@@ -1,0 +1,4 @@
+Artículo único: Modifíquese el artículo único de la resolución administrativa exenta N° 1.926, de 2008, en la siguiente forma:
+1) En el inciso primero, donde dice "grado 4° EUS", debe decir "grado 2° EUS".
+2) Agréguese el siguiente inciso segundo al artículo único, pasando el inciso segundo a ser inciso tercero:
+"Deléguese en doña Danielle Zaror Miralles, RUT 10.925.303-0, abogada de la División Jurídica de esta Cartera de Estado, contratada asimilada al grado 6° EUS de la planta de profesionales de la Subsecretaría, para que, en ausencia o impedimento por cualquier causa del Jefe de la División Jurídica de esta Cartera de Estado o de la Sra. Aldunate Bravo, desempeñe la función de visar los actos administrativos y documentos oficiales que deban ser firmados por el Ministro de Economía, Fomento y Reconstrucción, el Subsecretario de Economía, Fomento y Reconstrucción o por las jefaturas en los cuales hayan estas autoridades delegado su firma.".
