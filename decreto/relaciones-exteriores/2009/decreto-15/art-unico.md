@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Relativo al Programa de Formación Integrada en Ingeniería Civil CHILFITEC (Chile Francia Ingenieros Tecnología), entre el Gobierno de la República de Chile y el Gobierno de la República Francesa, suscrito en Santiago el 23 de junio de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
