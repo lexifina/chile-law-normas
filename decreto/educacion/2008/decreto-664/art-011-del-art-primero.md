@@ -1,0 +1,4 @@
+Artículo 11º.- Evaluación de las postulaciones.-
+Las postulaciones que cumplan con los requisitos establecidos serán evaluadas por Comités de Evaluación, a través de un proceso que deberá cumplir de manera rigurosa y transparente con los criterios señalados en el artículo siguiente.
+Dichos Comités serán designados por la respectiva entidad ejecutora y estarán conformados por expertos, académicos, investigadores y profesionales pertenecientes al sector público y/o privado, chilenos o extranjeros, especialistas en las disciplinas pertinentes, de destacada trayectoria y reconocido prestigio. Su número de miembros estará determinado conforme a las necesidades de evaluación y al número de postulaciones recibidas.
+Los Comités evaluarán los antecedentes de los postulantes que los hayan presentado correctamente de acuerdo a los criterios señalados en el artículo siguiente.
