@@ -1,0 +1,5 @@
+Artículo 8°.- Forma de postulación al sistema de becas.-
+La convocatoria pública de las distintas becas de estudios se realizará a través de avisos publicados en un diario de circulación nacional y de la página web www.becaschile.cl. Los interesados en postular a BECAS CHILE, deberán hacerlo a través de una plataforma única de postulación en línea en el mismo sitio web señalado.
+El período para realizar las postulaciones a las distintas becas que contempla BECAS CHILE no podrá ser inferior a 4 semanas.
+Con el fin de apoyar el proceso de postulación a que se hace referencia en el inciso precedente, la Secretaría Ejecutiva habilitará un sistema de consultas telefónicas cuyo horario de funcionamiento quedará establecido en el sitio web www.becaschile.cl.
+Sin perjuicio de lo señalado en los incisos anteriores, y con el solo propósito de difundir y comunicar a la ciudadanía el programa BECAS CHILE, la Secretaría Ejecutiva deberá realizar al menos una actividad de promoción y difusión al año, en cada región del país, con el fin de comunicar las oportunidades disponibles a lo largo de todo el territorio nacional.
