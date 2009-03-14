@@ -1,0 +1,3 @@
+Artículo 27º.- Sanciones en caso de incumplimiento de las obligaciones por parte de becario.
+Las entidades ejecutoras se reservan el derecho de exigir a los becarios la restitución de la totalidad de los beneficios económicos pagados respecto de quienes sean eliminados, suspendan o abandonen sus labores de estudios e investigación, sin causa justificada, así como a quienes no cumplan con las obligaciones inherentes a su condición de becario establecidas en el presente reglamento o hayan alterado sus antecedentes o informes.
+Además, éstos no podrán postular o participar nuevamente a cualquiera de los concursos establecidos en el presente reglamento.
