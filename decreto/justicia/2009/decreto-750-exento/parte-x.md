@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres y Apoderados Amador Neghme Rodríguez, Ex Liceo A-70", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4.079, con fecha 28 de julio de 2008, ante la Notario Público de Santiago, doña Linda Scarlett Bosch Jiménez.
