@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que demanda el siguiente decreto para el año 2009, a las asignaciones: 09.01.32.24.02.001; 09.01.32.24.02.002; 09.01.32.24.02.005; 09.01.04.24.03.133; 09.01.04.24.03.517; 09.08.01.24.01.230; 09.01.30.24.03.204.

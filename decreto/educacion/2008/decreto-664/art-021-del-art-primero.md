@@ -1,0 +1,2 @@
+Artículo 21º.- Verificación de antecedentes previo a la firma del convenio.-
+Antes de la firma del convenio, sin perjuicio de su realización en la etapa de evaluación, la entidad ejecutora procederá a verificar la exactitud de los antecedentes presentados en la postulación, así como el respaldo de los certificados o documentos correspondientes. En el caso que los antecedentes sean inexactos, así como ante la falta de dichos certificados o documentos se dejará sin efecto la adjudicación de la beca.

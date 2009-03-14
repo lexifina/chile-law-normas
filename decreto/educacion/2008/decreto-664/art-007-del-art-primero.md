@@ -1,0 +1,5 @@
+Artículo 7°.- Incompatibilidad.-
+No podrán ser beneficiarios de BECAS CHILE:
+1. Aquellos que a la fecha de postulación a BECAS CHILE tengan la calidad de beneficiario de otras becas con financiamiento del sector público para el mismo programa de estudios, grado académico e institución, en el extranjero.
+2. Los que mantengan deudas o compromisos con instituciones públicas derivadas de su situación de becario. Sin perjuicio de lo anterior, podrán ser beneficiarios quienes mantengan compromisos pendientes derivados de su condición de becario de BECAS CHILE correspondientes a periodos de retorno y/o retribución previa autorización de la entidad ejecutora.
+Podrán ser beneficiarios, de conformidad con los requisitos de cada beca, aquellas personas de nacionalidad chilena que residan en el extranjero y/o personas que al momento de la postulación se encuentren estudiando con una beca otorgada para un programa o grado distinto al que se está postulando y/o aquellas personas que hayan iniciado sus programas de estudios y desean financiar, con una beca, el periodo restante.
