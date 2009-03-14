@@ -1,0 +1,2 @@
+1.- Modifícase el decreto alcaldicio Nº 2.954, de 29 de septiembre del 2006, mediante el cual se aprueba la Ordenanza Municipal sobre Patentes de Alcoholes, en el sentido de suprimir del Título V "Del horario de funcionamiento de locales de expendio de bebidas alcohólicas" artículo 25º inciso 2º, la letra d) Restaurantes de turismo: De 10 hrs. (AM) a 3 hrs. (AM), la hora de cierre se ampliará en una hora más la madrugada de los días sábados y feriados.
+2.- Procédase por el Departamento de Comunicaciones a tramitar la publicación del presente decreto alcaldicio.
