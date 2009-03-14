@@ -1,0 +1,6 @@
+Artículo 9°.- Forma de postulación a las instituciones educacionales extranjeras de destino.-
+Existirán dos formas de postulación a las instituciones educacionales extranjeras de destino:
+a) Postulación autogestionada: corresponde a aquellos casos en que el becario es responsable de realizar, directamente y sin intermediarios, la postulación a las instituciones educacionales extranjeras.
+b) Postulación delegada: corresponde a aquellos casos en los casos que el becario postula a alguna institución educacional extranjera (IEE) con que el Gobierno de Chile tenga convenios vigentes, a través de las agencias representantes de dichas instituciones.
+Los beneficios asociados a los convenios internacionales suscritos por el Gobierno de Chile sólo serán aplicables a los becarios de nacionalidad chilena que hayan sido seleccionados, los que deberán cumplir con las exigencias, plazos y documentación correspondiente exigida para ello.
+La postulación delegada no asegura la aceptación del becario en la IEE de destino, la cual estará sujeta a los criterios de selección de cada IEE. La implementación de los convenios internacionales será responsabilidad de las entidades ejecutoras correspondientes.

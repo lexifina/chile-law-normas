@@ -1,0 +1,3 @@
+Artículo 16º.- Acreditación del Nivel de idioma del postulante.-
+Los postulantes de Doctorado, Magíster, Magíster en Educación, Subespecialidades Médicas, Cotutelas de Doctorado y Pasantías para Técnicos de Nivel Superior que declaren que sus programas de preferencia se desarrollarán en alemán, francés o inglés deberán acreditar al momento de postular a la beca su nivel de idioma, a través de los exámenes o diplomas requeridos por las entidades ejecutoras.
+Si los estudios que desea desarrollar se efectuaran en idiomas distintos a los mencionados, el postulante deberá acreditar un nivel de manejo del idioma y una carta de aceptación en el programa de estudios escogido, de acuerdo a lo señalado para tales efectos en las bases de postulación.
