@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Nacional de la Cultura Tradicional de Chile", que podrá usar también el nombre de "O.N.G. Conacutch", con domicilio en la provincia de Limarí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 3230, con fecha 5 de abril de 2007, y la escritura pública de fecha 10 de julio de 2008, ambos ante el Notario Público de Santiago don Raúl Mella Santibáñez, suplente del titular don Gastón Iván Santibáñez Soto.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
