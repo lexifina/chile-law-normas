@@ -1,0 +1,3 @@
+1. Delégase, a contar de esta fecha, por razones de buen servicio necesarias para el cumplimiento de los fines propios del INACH, en el Director Nacional del lnstituto Antártico Chileno, la facultad de establecer un orden de subrogación para el cargo de Director Nacional de dicho Servicio, distinto orden general establecido por la ley estatutaria.
+2. Déjase constancia que los actos administrativos celebrados en virtud de la presente delegación, deberán ser suscritos bajo la fórmula "Por orden del Ministerio de Relaciones Exteriores", por el funcionario delegado.
+3. Las delegaciones a que se refiere este decreto regirán a contar de la fecha de publicación en el Diario Oficial.
