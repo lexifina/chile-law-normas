@@ -1,0 +1,4 @@
+1.- Acéptase la renuncia del señor Rodrigo Azócar Hidalgo, RUT 6.444.699-1, como Consejero y Presidente del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 1 de enero de 2009.
+2.- Desígnase en representación de la Presidenta de la República, a contar del 15 de enero de 2009, a doña Mónica Singer González, RUT 7.700.329-0, en calidad de miembro del Consejo Directivo del Comité Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+3.- Doña Mónica Singer González reemplazará a don Rodrigo Azócar Hidalgo y será la Presidenta de dicho Comité, de acuerdo a lo dispuesto en el 2A, letra a) de la citada resolución Nº 86, de 2002, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
+4.- Déjase constancia que doña Mónica Singer González, por razones de buen servicio, asumirá sus funciones en la fecha señalada, sin esperar la completa tramitación del presente decreto.
