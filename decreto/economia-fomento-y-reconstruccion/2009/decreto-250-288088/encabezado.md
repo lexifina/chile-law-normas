@@ -1,0 +1,3 @@
+DESIGNA AL BANCO CENTRAL DE CHILE COMO AGENTE FISCAL PARA LA VENTA DE DIVISAS Y ESTABLECE LOS TÉRMINOS Y CONDICIONES APLICABLES A SU DESEMPEÑO
+Núm. 250.- Santiago, 26 de febrero de 2009.- Vistos: El artículo 32 número 6 de la Constitución Política de la República de Chile; el artículo 2° numeral 10 del Decreto con Fuerza de Ley N° 1, de 1994, del Ministerio de Hacienda (en adelante, "Estatuto Orgánico del Servicio de Tesorerías"); los artículos 3°, 27 y 37 del articulo primero de la ley N° 18.840 (en adelante, la "Ley Orgánica Constitucional del Banco Central de Chile"), el Decreto con Fuerza de Ley N° 1, de 2006, del Ministerio de Hacienda y las demás normas aplicables dicto el siguiente
+Decreto :
