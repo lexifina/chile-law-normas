@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Octavo Protocolo Adicional al Acuerdo de Alcance Parcial de Complementación Económica Nº 24, concertado entre la República de Colombia y la República de Chile, suscrito en ciudad de Montevideo el 8 de marzo de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
