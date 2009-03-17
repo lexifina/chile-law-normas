@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio Marie Poussepin", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de noviembre de 2005, 20 de noviembre de 2007 y 23 de julio de 2008, otorgadas ante los Notarios Públicos de Putaendo, doña Cristina Evelyn Lolas Chabán, la primera y segunda, y de Valparaíso, don Marcos Andrés Díaz León, la tercera.
