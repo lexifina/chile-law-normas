@@ -1,0 +1,4 @@
+OTORGA CONCESIÓN DE USO GRATUITO DE INMUEBLE FISCAL EN LA REGIÓN DE ARICA Y PARINACOTA A LA CORPORACIÓN DE FORMACIÓN LABORAL AL ADOLESCENTE "CORFAL"
+Núm. 221 exento.- Santiago, 27 de febrero de 2009.- Considerando:
+Que, la Corporación de Formación Laboral al Adolescente "CORFAL", es una entidad sin fines de lucro y su interés principal es conciliar la acción educativa con un sector de la cultura juvenil de la ciudad de Arica, para incluir en el desarrollo a jóvenes que no se sienten interpretados en la interacción con el sistema de educación formal;
+Que, el Ministerio de Bienes Nacionales, ha estimado otorgar la presente concesión gratuita por un plazo de 15 años, atendida la presentación del proyecto denominado: "Proyecto de Reescolarización para cursos de Enseñanza Básica de Alta Vulnerabilidad Social";
