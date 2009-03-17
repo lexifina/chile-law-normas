@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre la República de Chile y la República de Mozambique en el Ámbito de los Recursos Minerales, suscrito en Santiago el 8 de mayo de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
