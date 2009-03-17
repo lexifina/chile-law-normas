@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Exención de Visas para Titulares de Pasaportes Diplomáticos y Oficiales entre el Gobierno de la República de Chile y el Gobierno de Barbados, suscrito en Santiago el 7 de noviembre de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
