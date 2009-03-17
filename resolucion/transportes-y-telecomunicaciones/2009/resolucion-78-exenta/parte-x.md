@@ -1,0 +1,2 @@
+1. Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada de Av. Arturo Prat entre Of. Buena Ventura y Of. Sta. Rosa Huara, de la comuna de Iquique, desde el 10 al 31 de marzo 2009 del presente año.
+2. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
