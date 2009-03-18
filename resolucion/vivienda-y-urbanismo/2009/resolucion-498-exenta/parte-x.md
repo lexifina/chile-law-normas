@@ -1,7 +1,7 @@
 1°.- Llámase a postulación nacional para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, destinados al desarrollo de los proyectos de Mejoramiento del Entorno y Equipamiento Comunitario y de Mejoramiento o de Ampliación de Viviendas, de conformidad con las disposiciones del D.S. Nº255 (V. y U.), de 2006, y sus modificaciones.
 Para estos efectos, se deja establecido que el proceso de selección se inicia el día 28 de febrero de 2009, y en ellos participarán los Proyectos Calificados antes del inicio del proceso de selección.
 2º.- Los recursos involucrados para la selección de los subsidios, del concurso establecido en el resuelvo anterior, se distribuirán regionalmente según el siguiente cuadro:
-VER DIARIO OFICIAL DE 03.02.2009 PAGINA 5
+VER DIARIO OFICIAL DE 03.02.2009 PAGINA 5.
 El número de proyectos seleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos disponibles destinados a este llamado, según la tabla precedente, incluidos los servicios de asistencia técnica que correspondan.
 3°.- En la selección de este llamado se aplicarán los factores de puntaje establecidos en el artículo 28 del D.S. Nº255 (V. y U.), de 2006.
 4°.- Para participar en un proceso de selección las personas interesadas deberán acreditar haber enterado el ahorro mínimo exigido según el Título al cual postulan y haber sido encuestados con Ficha de Protección Social.
