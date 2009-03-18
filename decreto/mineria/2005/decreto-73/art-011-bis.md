@@ -1,0 +1,1 @@
+Artículo 11º bis. Los importadores de combustibles señalados en el articulo 4º del presente reglamento, podrán efectuar ante el Servicio Nacional de Aduanas declaraciones de trámite anticipado, debiendo regirse por las disposiciones que establezca el señalado Servicio para estos efectos Servicio para estos efectos.
