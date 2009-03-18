@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 73, DE 2005, QUE APRUEBA REGLAMENTO PARA LA APLICACIÓN DE LA LEY Nº 20.063, QUE CREA EL FONDO DE ESTABILIZACIÓN DE PRECIOS DE COMBUSTIBLES DERIVADOS DEL PETRÓLEO
+Núm. 186.- Santiago, 1 de octubre de 2008.- Vistos: Lo dispuesto en la ley Nº 20.278; la resolución Nº 520, de 1996, de la Contraloría General de la República; y lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, y
+Considerando: Que para la aplicación de la ley Nº 20.278, que adiciona recursos al Fondo de Estabilización de Precios de Combustibles Derivados del Petróleo, autoriza una capitalización de ENAP por el monto que indica e introduce otras modificaciones que señala, se hace indispensable la modificación del Reglamento para la aplicación de la ley Nº 20.063, que crea tal Fondo,
+Decreto:
