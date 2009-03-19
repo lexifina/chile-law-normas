@@ -1,0 +1,1 @@
+Artículo 14º: Respecto de aquellos inmuebles que como consecuencia de esta Ordenanza deban cambiar numeración, la Dirección de Obras Municipales extenderá sin costo un certificado de número con el nuevo número y donde consten las numeraciones que el inmueble haya tenido a través del tiempo y otorgará un plazo de 30 días a fin que la numeración sea efectuada en terreno.
