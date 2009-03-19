@@ -1,0 +1,1 @@
+Artículo 13º: La Dirección de Obras podrá rechazar el otorgamiento o certificación de un número domiciliario existente en terreno si no existiesen los antecedentes oficiales municipales que lo justifiquen o que a juicio de la Dirección de Obras no se ajusta a la normativa de la presente Ordenanza.
