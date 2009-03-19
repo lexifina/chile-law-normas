@@ -1,0 +1,1 @@
+Artículo 11º: La Dirección de Obras ante antecedentes justificados presentados por el propietario, provenientes de su archivo o desde los archivos oficiales de las zonas traspasadas por las Municipalidades de Santiago, Las Condes y Ñuñoa, podrá adecuar los números en una manzana si éstos no corresponden a lo expresado en los artículos 5º, 6º y 7º.

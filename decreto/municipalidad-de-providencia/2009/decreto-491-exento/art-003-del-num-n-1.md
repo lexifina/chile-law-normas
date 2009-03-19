@@ -1,0 +1,2 @@
+Artículo 3º: La numeración de lugares, quioscos u otros elementos ubicados en el bien nacional de uso público tendrán el carácter de número público y precario y deberán ser justificados con los antecedentes que la Dirección de Obras estime pertinentes.
+Los accesos a las actividades ubicadas en el subsuelo del bien nacional de uso público también se numerarán en forma definitiva o provisoria mientras dure la concesión correspondiente, si la hubiera.

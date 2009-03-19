@@ -1,0 +1,1 @@
+Artículo 10º: Las propiedades, predios o inmuebles que se fusionen y que mantengan sus construcciones existentes deberán definir una numeración única, de acuerdo al acceso principal que definan, quedando el resto de los números como numeración antigua, no pudiéndose hacer uso de esta numeración antigua para los efectos oficiales.
