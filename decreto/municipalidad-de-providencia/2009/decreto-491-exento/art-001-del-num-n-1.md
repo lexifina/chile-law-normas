@@ -1,0 +1,2 @@
+Artículo 1º: La numeración de los lugares que lo requieren e inmuebles de la comuna se dará en forma metódica y ordenada por la Dirección de Obras Municipales, en conformidad a las normas contenidas en la presente Ordenanza y las que sobre el particular contemplan las leyes.
+Se entenderá por inmuebles para los efectos de esta Ordenanza las viviendas unifamiliares, las viviendas colectivas, locales comerciales y edificios con destino residencial, comercio, oficinas y predios eriazos.
