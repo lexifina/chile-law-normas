@@ -2,7 +2,7 @@
 2. Los recursos asignados para la selección de los proyectos postulantes en los concursos establecidos en el resuelvo número 1 de esta Resolución se distribuyen regionalmente, según el siguiente cuadro:
 VER DIARIO OFICIAL DE 26.02.2009, PÁGINA 6.
 El número de proyectos seleccionados en cada Región cada mes alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles destinados a cada selección mensual, según la tabla precedente, incluidos los servicios de asistencia técnica que correspondan, hasta completar el total de sus recursos.
-3. La primera selección se iniciará el día 31 de marzo de 2008.
+3. La primera selección se iniciará el día 31 de marzo de 2009.
 4. Para participar en un proceso de selección, las personas interesadas deberán acreditar haber enterado el ahorro mínimo exigido según el Título al cual postulan y haber sido encuestados con Ficha de Protección Social.
 5. Los puntajes de corte para el Título II y Título III y el procedimiento de su cálculo serán determinados conforme a lo establecido en la Resolución Exenta N° 7.080 (V. y U.), de 2008.
 6. Los proyectos deberán ingresarse en las Oficinas de Partes del SERVIU correspondiente a la región en la que se postula o de sus Delegaciones Provinciales, según proceda.
