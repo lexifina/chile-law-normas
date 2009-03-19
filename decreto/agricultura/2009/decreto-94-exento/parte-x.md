@@ -1,0 +1,2 @@
+1.- Declárase Oficial la LXXIX Exposición Agrícola, Ganadera, Industrial y Comercial de Temuco, EXPOSOFO 2009, y la Feria Internacional Agroalimentaria de La Araucanía, ambas organizadas por la Sociedad de Fomento Agrícola de Temuco, Asociación Gremial, que tendrán lugar en la ciudad de Temuco desde el 11 al 15 de noviembre de 2009, ambas fechas inclusive.
+2.- Se deja constancia de que la exposición y feria a que se refiere este decreto gozarán de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
