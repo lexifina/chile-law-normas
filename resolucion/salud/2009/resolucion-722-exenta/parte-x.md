@@ -1,0 +1,3 @@
+1º.- Apruébase el Arsenal Farmacológico y Terapéutico Básico para los Establecimientos de Atención Primaria de Salud, ubicados en el territorio de competencia del Servicio de Salud Iquique; documento que consta de seis (6) páginas y que forma parte de la presente resolución, para todos los efectos que deriven de su aplicación.
+2º.- Déjase constancia que el Arsenal que se aprueba por la presente resolución, reemplazará íntegramente desde la fecha de su publicación en el Diario Oficial, a aquel que fuera aprobado por resolución exenta Nº 768 de fecha 16 de mayo de 1996 del Ministerio de Salud.
+3º.- Efectúese por el Servicio solicitante, a su costa, la publicación en el Diario Oficial del texto íntegro del Arsenal Farmacológico que se aprueba por la presente resolución.
