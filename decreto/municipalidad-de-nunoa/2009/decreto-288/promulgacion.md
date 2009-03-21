@@ -1,0 +1,1 @@
+Anótese, publíquese y transcríbase el presente decreto a las Direcciones Municipales, Juzgados de Policía Local y 18ª y 33ª Comisarías de Carabineros de Ñuñoa.- Cúmplase y hecho, archívese.- Por orden del alcalde, Jorge Escárate Molina, Administrador Municipal.- Miguel Ángel Ponce de León González, Secretario Municipal.
