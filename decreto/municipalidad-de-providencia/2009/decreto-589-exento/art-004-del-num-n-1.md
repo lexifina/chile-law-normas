@@ -1,0 +1,2 @@
+Artículo 4º: Los permisos para la ocupación de veredas, calzadas u otros bienes nacionales de uso público que se soliciten como accesorios de una de las obras señaladas en el artículo 1º, deberán pedirse en la Dirección de Obras Municipales con una anticipación de no menos de 5 días hábiles al de su inicio, señalando el número y fecha del permiso principal al cual se refieren.
+La Dirección de Obras solicitará internamente los informes y aprobaciones que correspondan a las demás unidades municipales que proceda, tales como Dirección de Aseo y Ornato y Dirección de Tránsito.
