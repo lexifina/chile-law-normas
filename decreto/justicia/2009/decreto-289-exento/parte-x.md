@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada Organización No Gubernamental de Desarrollo "Centro de Desarrollo y Acción Social", que podrá usar también el nombre "O.N.G. Cendas", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 400-2008, con fecha 14 de mayo de 2008, y las escrituras públicas de fechas 11 de septiembre y 8 de noviembre de 2008, todas ante el Notario Público de Talcahuano, don Juan Roberto Arias Garrido.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
