@@ -1,0 +1,2 @@
+Artículo 12º: En general, queda prohibido todo ruido o sonido que por su duración e intensidad casione molestias al vecindario sea de día o de noche, que se produzcan en el aire, en la vía pública o locales destinados a la habitación, al comercio, a la industria o a diversiones o pasatiempos.
+En caso de dudas, la Municipalidad podrá solicitar el estudio y calificaciones de ruido al Departamento correspondiente del Servicio de Salud u otro organismo técnicamente capacitado y autorizado por dicho Servicio.

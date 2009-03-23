@@ -1,0 +1,2 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- Cristian Labbé Galilea, Alcalde.- Josefina García Trías, Secretario Abogado Municipal.
+Lo que comunico a Ud., para su conocimiento.- Saluda atte. a Ud., Josefina García Trías, Secretario Abogado Municipal.
