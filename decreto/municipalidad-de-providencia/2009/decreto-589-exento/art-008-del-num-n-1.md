@@ -1,0 +1,2 @@
+Artículo 8º: Los permisos de ocupación de veredas y calzadas están afectos al pago de los derechos municipales que para tal efecto disponga la Ordenanza correspondiente.
+Asimismo, cuando se comprometa bienes del mobiliario urbano municipal tales como árboles, semáforos, áreas verdes, bancos u otros, se deberá garantizar su conservación mediante un vale vista o boleta bancaria de garantía cuyo monto y plazo será fijado cada vez por la Dirección de Obras, según los valores comprometidos.
