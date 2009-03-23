@@ -1,0 +1,2 @@
+Artículo 16º: Las faenas de carga y de descarga se efectuarán dentro del predio en que se emplaza la demolición o construcción, o en el área de la calzada comprendida entre los límites del predio donde aquellos trabajos se efectúan.
+Se prohíbe el estacionamiento de camiones en la calzada, fuera de los límites del predio objeto de los trabajos de demolición o construcción, o en calles vecinas, mientras esperan realizar faenas de carga y descarga.
