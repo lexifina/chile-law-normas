@@ -1,0 +1,1 @@
+Acéptase a contar del 9 de diciembre de 2008, la renuncia voluntaria formulada por doña Ángela Patricia Villarroel Mansilla, RUN 09.903.878-0, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Los Lagos.
