@@ -1,0 +1,1 @@
+Artículo segundo: De acuerdo a lo establecido en el artículo 24 de la ley Nº 19.657, el nuevo concesionario, esto es, la empresa Energía Andina S.A., se subrogará, por el solo ministerio de la ley en los derechos y deberes establecidos para la concesión en virtud del primitivo decreto que por este acto se modifica.
