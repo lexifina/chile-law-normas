@@ -1,6 +1,4 @@
-1º.- De conformidad con los porcentajes de
-participación de las organizaciones de pescadores
-artesanales sometidas al Régimen Artesanal de Extracción para los recursos Anchoveta Engraufis ringens y Sardina común Strangomera bentincki en la VIII Región, individualizadas en el decreto exento Nº332 de 2009, del Ministerio de Economía, Fomento y Reconstrucción, la distribución de la fracción artesanal de la cuota global anual de captura de dichos recursos efectuada en el marco del citado Régimen para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2011, se efectuará conforme a los siguientes coeficientes:
+1º.- De conformidad con los porcentajes de participación de las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción para los recursos Anchoveta Engraufis ringens y Sardina común Strangomera bentincki en la VIII Región, individualizadas en el decreto exento Nº332 de 2009, del Ministerio de Economía, Fomento y Reconstrucción, la distribución de la fracción artesanal de la cuota global anual de captura de dichos recursos efectuada en el marco del citado Régimen para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2011, se efectuará conforme a los siguientes coeficientes:
 A) Pesquería artesanal de Anchoveta
 VER DIARIO OFICIAL DE 13.02.2009 PAGINAS 9 Y 10.
 B) Pesquería artesanal de Sardina común
