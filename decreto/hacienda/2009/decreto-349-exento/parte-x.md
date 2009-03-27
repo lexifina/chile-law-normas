@@ -1,0 +1,23 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para la Región Metropolitana de Santiago, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio, aprobada por decreto exento de Hacienda Nº 540, de 1978, publicado en el Diario Oficial de fecha 7 de diciembre de 1978:
+ARQUITECTOS:
+Nombre Dirección Teléfono
+Catalina María
+Cristina Venegas Emilia Téllez
+Aguilar Nº 8449, Depto. 36 (02) 885 2383
+Comuna de Ñuñoa, 08- 1595102
+Santiago
+María Isabel Mateo de Toro y (02) 474 5977
+Sepúlveda Puyol Zambrano Nº 1579, 09- 6798927
+Depto. 202,
+Comuna de La
+Reina, Santiago.
+Claudia Alejandra Av. Lo Leones 09- 126 9381
+Gálvez González Nº 1615, Depto.
+1101,Comuna de
+Providencia,
+Santiago
+Michelangelo Príncipe de Gales (02) 227 3033
+Giovanni Viceconte Nº 7437 A, Depto. 941 392 66
+Marín 41, comuna
+de La reina,
+Santiago.
