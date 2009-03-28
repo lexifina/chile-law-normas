@@ -1,0 +1,1 @@
+Artículo 27º: El cobro del derecho por excedente de basura se realizará una vez que se practiquen o validen las mediciones de volumen de basura por parte del Departamento de Aseo y se curse la notificación del cobro respectiva.
