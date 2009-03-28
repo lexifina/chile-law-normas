@@ -1,0 +1,2 @@
+Artículo 25º: Para las unidades sobreproductoras que posean patente municipal, el cobro de este derecho será en forma semestral anticipada agregando el ítem "Excedentes de Basura" al boletín de la patente municipal correspondiente.
+Para aquellas instituciones que no cuentan con patente comercial o cuentan con patente provisoria, el Departamento de Aseo realizará un cobro directo a través de un boletín de pago, el que deberá ser pagado en la Tesorería Municipal o instituciones bancarias autorizadas, rigiendo los mismos procedimientos, condiciones y fechas del caso anterior.
