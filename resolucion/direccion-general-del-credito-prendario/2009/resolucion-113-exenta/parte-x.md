@@ -1,0 +1,3 @@
+Delégase la representación judicial y extrajudicial, radicada legalmente en el Director General del Crédito Prendario, en el Jefe del Departamento Jurídico de la Institución y, en subsidio, en su subrogante legal, en los casos que a continuación se determinan:
+a) Gestiones judiciales, prejudiciales o extrajudiciales que requieran la intervención del Servicio ante cualquier tribunal de justicia del país, ya sea en calidad de demandante, demandado, tercero, denunciante, denunciado, querellante, querellado o solicitante.
+b) Gestiones que requieran la intervención del Servicio ante notarios públicos, conservadores de bienes raíces y autoridades de la Administración del Estado, en las cuales se requieran los conocimientos o experiencia de la profesión jurídica.
