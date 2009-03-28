@@ -1,0 +1,1 @@
+Artículo 10º: La forma de determinar el costo de uso de capital de un determinado año y de proyectar para los siguientes tres años de operación los costos fijos y totales anuales para efectos de calcular la tarifa, será la establecida en el decreto supremo 69 de 14 de febrero de 2006, del Ministerio de Economía, Fomento y Reconstrucción.

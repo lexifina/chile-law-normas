@@ -1,0 +1,1 @@
+1.- Fíjase el siguiente texto refundido y sistematizado de la Ordenanza sobre "Condiciones Necesarias para la Fijación de Tarifas del Servicio Domiciliario por Extracción de Basuras y Exenciones Total y Parcial".
