@@ -1,0 +1,10 @@
+Por resolución exenta Nº 1.049, de 19 de marzo de 2009, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para sustituir las naves "Hilmir" y "María Bernardita", autorizadas mediante resoluciones citadas en Visto, por dos naves, la primera de las cuales es la nave "Pelícano", cuyas características náuticas son las siguientes:
+Matrícula 3209
+Eslora de arqueo 53,17 m.
+T.R.G. (Nacional) 1475,00
+Capacidad de bodega 1500,38 m3
+Manga 12,00 m.
+Potencia principal 3000,00 hp.
+Potencia auxiliar 1226,00 hp.
+Arte de pesca Cerco y Arrastre de media agua
+Fíjase como zona de operación de la nave reemplazante, individualizada precedentemente, el área marítima que a continuación se indica, donde podrá capturar, con los artes de pesca que en cada caso se indica, los siguientes recursos hidrobiológicos: a) En el área marítima de la V a VII Regiones, y en la IX Región, por fuera del área de reserva artesanal, con cerco: Jurel; b) en el área marítima comprendida entre el límite norte de la XIV Región y el paralelo 43º L.S., por fuera del área de reserva artesanal, con cerco: Jurel; c) En el área marítima de la V a VII Regiones, y de la IX a X Regiones, por fuera del área de reserva artesanal, con cerco: Anchoveta y Sardina común; d) En el área marítima de la V a VII Regiones, y entre el límite norte de la IX Región y el paralelo 43º L.S., por fuera del área de reserva artesanal, con cerco: Merluza de cola; e) En el área marítima de la V a VII Regiones, y en la IX Región, por fuera de las 60 millas marinas, con arrastre de media agua: Jurel; f) En el área marítima comprendida entre el límite norte de la XIV Región y el paralelo 43º L.S., por fuera de las 60 millas marinas, con arrastre de media agua: Jurel; h) en el área marítima de la V a VII Regiones, y de la IX a X Regiones, por fuera de las 60 millas marinas, con arrastre de media agua: Anchoveta y Sardina común; h) En el área marítima de la V a VII Regiones, y entre el límite norte de la IX Región y el paralelo 43º L.S., por fuera de las 60 millas marinas, con arrastre de media agua: Merluza de cola.
