@@ -1,0 +1,2 @@
+Artículo 31º: Los derechos a que se refieren los artículos anteriores corresponden a las extracciones usuales y ordinarias de desperdicios provenientes de los servicios domésticos y de los barridos de casas, veredones y antejardín exteriores, fábricas o negocios y comercio en general.
+Se entiende por extracción usual y ordinaria la que no sobrepasa un volumen de 60 litros (sesenta decímetros cúbicos) de desperdicios de promedio diario.

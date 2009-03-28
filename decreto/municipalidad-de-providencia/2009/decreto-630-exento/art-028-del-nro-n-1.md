@@ -1,0 +1,2 @@
+Artículo 28º: El contribuyente deberá pagar este derecho hasta el mes en que se autorice la anulación o eliminación de la patente correspondiente por el Departamento de Rentas Municipales. De no coincidir con el término del semestre tributario municipal, el interesado podrá solicitar la devolución proporcional respectiva.
+En caso de cambio de dueño en un rol de cobro de excedente de basura, el Departamento de Rentas Municipales deberá proceder conforme a lo señalado en el artículo anterior.
