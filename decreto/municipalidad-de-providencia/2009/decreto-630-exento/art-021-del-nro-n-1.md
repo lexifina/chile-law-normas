@@ -1,0 +1,1 @@
+Artículo 21º: Las mediciones podrán ser revisadas por la Inspección del Departamento de Aseo o a petición del interesado, en cuyas circunstancias se procederá a efectuar una nueva serie de mediciones de basura.
