@@ -1,0 +1,1 @@
+Artículo 8º: La imputación de los costos de las Unidades Municipales relacionadas con el servicio será proporcional a la cantidad de insumos, horas máquinas u horas del personal destinadas a la provisión de éste. Estas proporciones se estimarán sobre la base de criterios debidamente fundados.
