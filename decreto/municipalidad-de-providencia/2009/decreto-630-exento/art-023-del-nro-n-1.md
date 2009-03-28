@@ -1,0 +1,1 @@
+Artículo 23º: En caso de generación de residuos por mandato, la obligación pecuniaria de cancelar los derechos municipales por concepto de excedentes de basura, recaerá en la empresa o institución que genera los residuos y no en la empresa mandante.
