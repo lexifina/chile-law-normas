@@ -1,1 +1,0 @@
-Artículo 2.° Los empleados de la Polla Chilena de Beneficencia que fueron imponentes del Fondo de Seguro Social hasta la fecha de entrar en vigencia el decreto con fuerza de ley 271, de 1953, conservan el derecho a que el desahucio por los años en que hicieron imposiciones les sea cacelado con cargo a dicho fondo al término de sus servicios.
