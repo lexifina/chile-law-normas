@@ -1,0 +1,5 @@
+1º.- Modifíquese el numeral 2° letras A) y B) de la resolución exenta N° 542 y sus modificaciones posteriores, todas de 2009 y de esta Subsecretaría, que distribuye la fracción artesanal de pesquería de Anchoveta Engraulis ringens y Sardina común Clupea bentincki en la VIII Región, sometidas al Régimen Artesanal de Extracción de conformidad con lo dispuesto en el decreto exento N° 332, modificado por el decreto exento N° 452, ambos de 2009 y del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de modificar las asignaciones para los recursos Anchoveta y Sardina común correspondientes a la Asociación Gremial de Productores Pelágicos Artesanales de las Caletas de Talcahuano y San Vicente de la VIII Región, Gemar A.G., Registro de Asociaciones Gremiales 464-8 y del Sindicato de Trabajadores Independientes Pescadores de la Caleta Cocholhue, Registro Único Sindical 08.06.0023, de acuerdo a lo que se indica a continuación:
+A) Pesquería artesanal de Anchoveta
+VER DIARIO OFICIAL DE 30.03.2009, PÁGINA 7.
+B) Pesquería artesanal de Sardina común
+VER DIARIO OFICIAL DE 30.03.2009, PÁGINA 7.
