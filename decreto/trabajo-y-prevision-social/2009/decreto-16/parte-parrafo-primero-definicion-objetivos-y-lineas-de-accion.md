@@ -1,0 +1,8 @@
+PÁRRAFO PRIMERO
+Definición, objetivos y líneas de acción
+1.- El Programa Escuela de Formación Sindical es un sistema que tiene como finalidad ofrecer una formación de excelencia para dirigentes/as y trabajadores/as, impulsando el fortalecimiento y la generación de nuevos liderazgos en el ámbito sectorial y nacional, promoviendo una nueva lógica en las relaciones laborales, así como también mejorando las capacidades de negociación y generación de consenso entre los diferentes actores del mundo laboral.
+2.- Son objetivos del Programa apoyar el mejoramiento continuo, permanente y sistemático de la formación y capacitación de los trabajadores/as y dirigentes/as sindicales en el ejercicio de sus roles como actores económicos, especialmente en su relación con los empresarios/as, asegurando la calidad y pertinencia de la formación que reciben sus actuales y futuros dirigentes/as a través del fortalecimiento del liderazgo laboral y la organización sindical.
+3.- Los componentes o líneas de acción a implementar mediante el Programa son los siguientes:
+a) Fomento a la creación de instancias de formación laboral y sindical, que considere una trayectoria formativa y contenidos matriciales que sean consistentes con el perfil del dirigente sindical.
+b) Realización de estudios que faciliten el desarrollo de nuevas iniciativas de formación.
+c) Realización de actividades de difusión de contenidos en el ámbito de las relaciones laborales, considerándose dentro de estas actividades la materialización de campañas publicitarias, seminarios informativos o la realización de encuentros nacionales para el tratamiento de temáticas de relevancia para empleadores/as y trabajadores/as.
