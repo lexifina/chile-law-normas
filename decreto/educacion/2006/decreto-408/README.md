@@ -1,6 +1,6 @@
 # Decreto 408 de 2006, Ministerio de Educación: REGLAMENTA LA EJECUCION DE LA BONIFICACION PRACTICAS PROFESIONALES, EDUCACION MEDIA TECNICO PROFESIONAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=259396&idVersion=2007-03-24>
-- Date: 2007-03-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de marzo de 2007 (2007-03-24); publicada en el Diario Oficial el 24 de marzo de 2007, promulgada el 26 de diciembre de 2006)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=259396&idVersion=2009-03-31>
+- Date: 2009-03-31 (LeyChile (BCN), versión «Intermedio» vigente desde el 31 de marzo de 2009 (2009-03-31))
 - Text layer: html
-- Units: 6
+- Units: 8
