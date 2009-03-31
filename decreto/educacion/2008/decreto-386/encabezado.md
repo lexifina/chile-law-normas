@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 408, DE 2006, QUE REGLAMENTA LA EJECUCIÓN DE LA BONIFICACIÓN DE PRÁCTICAS PROFESIONALES, EDUCACIÓN MEDIA TÉCNICO PROFESIONAL
+Núm. 386.- Santiago, 30 de junio de 2008.- Considerando:
+Que, por decreto supremo Nº 408, de 2006, del Ministerio de Educación, se reglamentó la Bonificación de Prácticas Profesionales de Educación Media Técnico Profesional para estudiantes que se matriculen en el plan de práctica supervisada de los establecimientos educacionales regidos por el decreto con fuerza de ley Nº 2, de 1998, del Ministerio de Educación y el decreto ley Nº 3.166, de 1980, entregando su ejecución al mismo Ministerio de Educación;
+Que la ley Nº 20.232, de Presupuestos del Sector Público para el año 2008, a través de la Partida 09, Capítulo 09, Programa 03, subtítulo 24, ítem 01, asignación 259, glosa 10, consultó los fondos destinados a financiar la bonificación antes señalada, en el presupuesto de la Junta Nacional de Auxilio Escolar y Becas, trasladando de esta forma la administración de dicho beneficio a esa institución;
+Que, en razón de lo anterior, se hace necesario modificar el citado decreto supremo Nº 408, de 2006, y
+Visto: Lo dispuesto en los artículos 1º, 2º y 4º de la ley Nº18.956, que reestructura el Ministerio de Educación; la ley Nº20.232, de Presupuesto del Sector Público para el año 2008; el decreto supremo Nº 408, de 2006, del Ministerio de Educación y la resolución Nº 520, de 1996, de la Contraloría General de la República y sus modificaciones,
+Decreto:
