@@ -1,0 +1,3 @@
+AUTORIZA A LIGA CHILENA CONTRA EL MAL DE PARKINSON PARA EFECTUAR COLECTA PÚBLICA
+Núm. 287 exenta.- Santiago, 3 de marzo de 2008.- Vistos: Lo solicitado por la entidad denominada Liga Chilena Contra el Mal de Parkinson, mediante presentación de 16.02.09; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones; la ley Nº 19.880, Sobre Nuevo Procedimiento Administrativo; Art. 2º de la ley Nº 19.175; DFL Nº 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, Sobre Estatuto Administrativo, y resolución Nº1.600/08 de la Contraloría General de la República.
+Resuelvo:
