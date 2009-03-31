@@ -1,0 +1,2 @@
+Artículo 3° Transitorio.- En las postulaciones para proyectos de Construcción o de Adquisición de Viviendas Construidas emplazadas en la provincia de Palena, Región de Los Lagos, que ingresen al Banco de Proyectos a partir desde la fecha de publicación del presente decreto en el Diario Oficial y hasta el 31 de diciembre del año 2009, el subsidio podrá alcanzar hasta un monto máximo de 670 UF.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
