@@ -17,7 +17,7 @@ Gálvez González Nº 1615, Depto.
 Providencia,
 Santiago
 Michelangelo Príncipe de Gales (02) 227 3033
-Giovanni Viceconte Nº 7437 A, Depto. 941 392 66
+Giovani Viceconte Nº 7437 A, Depto. 941 392 66
 Marín 41, comuna
-de La reina,
+de La Reina,
 Santiago.
