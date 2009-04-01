@@ -1,0 +1,1 @@
+Cuarto. Déjase constancia que los honorarios pereciales se pagarán a los peritos de acuerdo a lo estipulado en las resoluciones Nºs 12 y 17, de 22 de julio y 5 septiembre 2008, respectivamente, ambas del Departamento de Propiedad Industrial.
