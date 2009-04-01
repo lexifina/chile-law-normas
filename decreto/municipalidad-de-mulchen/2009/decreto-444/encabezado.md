@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE PROTECCIÓN Y CONSERVACIÓN DEL MEDIO AMBIENTE
+Núm. 444 Administrativo.- Mulchén, 24 de febrero de 2009.- Vistos: El decreto administrativo Nº 00417, de fecha 2 de abril de 2002, que aprueba Ordenanza sobre Protección y Conservación del Medio Ambiente en la comuna de Mulchén, modificado por decreto administrativo Nº 00612, de fecha 22 de abril de 2003; las facultades que me confiere la ley Nº18.695, de 1988, Orgánica Constitucional de Municipalidades, cuyo texto refundido fuera aprobado por decreto con fuerza de ley Nº1, de 2006, ambos del Ministerio del Interior; el acuerdo adoptado por el Honorable Concejo Municipal, en sesión ordinaria celebrada con fecha 24 de febrero de 2009, que interesa sancionar administrativamente,
+Decreto:
