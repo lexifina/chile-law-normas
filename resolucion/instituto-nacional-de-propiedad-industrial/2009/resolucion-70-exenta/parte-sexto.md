@@ -1,0 +1,1 @@
+Sexto. Manténganse plenamente vigentes en todo aquello no contrario a la presente resolución, lo dispuesto en las resoluciones Nºs 12 y 17, de 22 de julio y 5 septiembre 2008, respectivamente, ambas del Departamento de Propiedad Industrial.
