@@ -1,0 +1,1 @@
+Artículo 5º transitorio. Los afiliados que se encuentren percibiendo pensiones de invalidez conforme a un primer dictamen, continuarán rigiéndose para los efectos de su reevaluación por la normativa vigente a la fecha de declaración de su invalidez.

@@ -1,0 +1,1 @@
+Artículo 7º transitorio. A las situaciones a que se refieren los artículos sexto, séptimo, duodécimo y décimo quinto transitorios de la ley Nº 20.255 les serán aplicables las disposiciones del Título X de este Reglamento, vigentes antes del 1 de octubre de 2008.".
