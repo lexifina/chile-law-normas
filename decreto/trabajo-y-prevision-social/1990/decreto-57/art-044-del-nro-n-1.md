@@ -1,4 +1,5 @@
-Artículo 44.- Para el solo efecto de que la Administradora o el Instituto de Previsión Social, puedan determinar el grupo al que pertenece el interesado se entenderá por ingreso mensual:
-a. El promedio mensual de las remuneraciones imponibles percibidas en los tres meses anteriores a la fecha de la solicitud de pensión de invalidez, para los trabajadores dependientes que se encuentren prestando servicios, y
+Artículo 44.- Para el solo efecto de que la Administradora puedan determinar el grupo al que pertenece el interesado se entenderá por ingreso mensual:
+a. El promedio mensual de las remuneraciones imponibles percibidas en los tres meses anteriores a la fecha de la solicitud de pensión de invalidez, para los trabajadores dependientes que se encuentren prestando servicios.
 b. El promedio mensual de las rentas declaradas cuyas cotizaciones se encuentran registradas en la cuenta de capitalización individual en los últimos seis meses anteriores a la fecha de la solicitud de pensión de invalidez, para los trabajadores independientes.
-Las personas carentes de recursos acreditarán esa calidad en la misma forma que para los efectos de la letra e) del artículo 136 del decreto con Fuerza de ley N° 1, del año 2005, del Ministerio de Salud a que alude el artículo 42°, o con un informe social de la Municipalidad correspondiente a su domicilio.
+c. El promedio mensual del ingreso imponible a que se refiere el artículo 92 K de la ley en los últimos seis meses anteriores a la fecha de la solicitud de pensión de invalidez, para los afiliados voluntarios.
+Las personas carentes de recursos acreditarán esa calidad en la misma forma dispuesta en el artículo 163 del decreto con fuerza de ley Nº 1, del año 2005, del Ministerio de Salud, a que alude el artículo 42º.

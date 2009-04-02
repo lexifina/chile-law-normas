@@ -1,7 +1,7 @@
 1° Apruébase el siguiente Reglamento para la aplicación del Decreto Ley N° 3.500, de 1980:
 TITULO PRELIMINAR
 TITULO I De la Afiliación
-TITULO II De las Cotizaciones de los Depósitos de Ahorro Previsional Voluntario y de la Cuenta de Ahorro Voluntario
+TITULO II De las Cotizaciones de los Depósitos de Ahorro Previsional Voluntario, del Ahorro Previsional Voluntario Colectivo y de la Cuenta de Ahorro Voluntario
 1. De las Cotizaciones
 2. De los Depósitos en Cuenta de Ahorro Voluntario
 TITULO III De las Comisiones Médicas Regionales
@@ -14,7 +14,7 @@ TITULO VIII De los Fondos de Pensiones
 1. De las Pensiones en General
 2. De la Invalidez Previa a la Afiliación.
 3. Traspasos que pueden efectuar los Pensionados
-TITULO X De la Garantía Estatal
+TITULO X (Derogado) De la Garantía Estatal (DEROGADO)
 TITULO XI Del Bono de Reconocimiento
 Título XII Del Consejo Técnico de Inversiones
 Párrafo 1º De las funciones y atribuciones
