@@ -1,0 +1,1 @@
+Acéptase a contar del 16 de marzo de 2009 la renuncia no voluntaria presentada por don Rafael del Campo Mullins, RUT Nº 6.510.862-3, al cargo de Director Nacional del Instituto de Previsión Social, Jefe Superior de Servicio, grado 1B.
