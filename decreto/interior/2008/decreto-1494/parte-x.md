@@ -1,0 +1,1 @@
+Nómbrase, a contar del 22 de diciembre de 2008, como Subsecretario de Desarrollo Regional y Administrativo, a don Mahmud Segundo Aleuy Peña y Lillo (RUT Nº 8.773.305-K), quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
