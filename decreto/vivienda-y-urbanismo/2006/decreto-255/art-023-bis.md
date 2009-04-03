@@ -1,0 +1,1 @@
+Artículo 23 bis. El Plan de Habilitación Social tiene como objetivo lograr un mejor proyecto, dando a conocer a las familias los derechos y deberes que tienen al participar en este Programa, fortaleciendo su participación durante el desarrollo del mismo.
