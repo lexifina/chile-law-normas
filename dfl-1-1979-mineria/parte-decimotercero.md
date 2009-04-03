@@ -1,2 +1,1 @@
-Artículo decimotercero: Las infracciones referidas en los artículos precedentes se denunciarán al Juzgado de Policía Local respectivo por los funcionarios que las hubieren constatado, los que tendrán el carácter de ministros de fe para estos efectos, y el procedimiento se sujetará, en todo, lo mismo que las denuncias de los particulares, al fijado por el Título III de la ley N° 15.231, sobre Juzgados de Policía Local. En el caso del inciso 3° del artículo 24° de dicha ley, el Juez deberá aplicar, precisamente, la sanción allí prevista. En todo caso, el proceso seguirá su curso aun sin la comparecencia del denunciante.
-Todas la multas que se impongan serán a beneficio fiscal y municipal, por iguales partes.
+ARTICULO DECIMOTERCERO Derogado
