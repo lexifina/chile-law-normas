@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Círculo de la Amistad Escuela de Artes y Oficios", que podrá usar también el nombre de "O. N. G. Círculo de la Amistad Escuela de Artes y Oficios", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº391, con fecha 14 de mayo de 2008 y la escritura pública de fecha 11 de noviembre de 2008, ante los Notarios Públicos de Santiago, don Roberto Mosquera Gallegos, el primero, y don Cosme Fernando Gomila Gatica, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
