@@ -1,1 +1,1 @@
-Artículo decimosegundo: Cualquiera otra infracción al presente decreto con fuerza de ley y a los deberes y obligaciones que determine el Presidente de la República de conformidad con los artículos 5° y 6°, será sancionada con multa de hasta 100 unidades tributarias.
+ARTICULO DECIMOSEGUNDO Derogado
