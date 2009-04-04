@@ -1,0 +1,1 @@
+Artículo único: Deniégase la solicitud de prórroga presentada por la Sociedad Contractual Minera Copiapó respecto de la concesión de exploración de energía geotérmica denominada "Guanacota", otorgada mediante decreto supremo Nº148, fecha 10 de agosto de 2006, del Ministerio de Minería.
