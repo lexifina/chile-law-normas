@@ -1,0 +1,2 @@
+l.- Concédase personalidad jurídica a la entidad denominada "Servicio de Bienestar de Trabajadores del Grupo P.S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 378, de fecha 6 de mayo de 2008, ante el Notario Público de Santiago don Raúl Iván Perry Pefaur.
