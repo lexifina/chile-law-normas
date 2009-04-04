@@ -2,13 +2,13 @@
 REGLAMENTO DEL FONDO PARA EL FINANCIAMIENTO DE PROGRAMAS DE FORMACIÓN PARA LA COMPETITIVIDAD
 I. ANTECEDENTES GENERALES
 I.1. Objeto
-Créase el Fondo para el Financiamiento de Programas de Formación para la Competitividad (FOPAC) en clusters exportadores, apoyados por Corfo a través de la implementación de estrategias de atracción de inversiones que fortalezcan las ventajas competitivas del país.
+Créase el Fondo para el Financiamiento de Programas de Formación para la Competitividad (FOPAC) en clusters y sectores productivos priorizados por CORFO.
 El objeto del Fondo es financiar Programas de Formación, a través de subvenciones a Organismos de Capacitación (OCAP) para que lleven a efecto dichos Programas y por otro, a través de subvenciones a Organismos Certificadores de Competencias (OCEC) para que establezcan las competencias iniciales y finales de la fuerza laboral participante, a fin de facilitar la instalación y materialización de proyectos de inversión. Estos Programas inicialmente se limitarán a actualizar conocimientos y habilidades de la fuerza laboral en el manejo del idioma inglés, corno plan piloto. No obstante, previa ratificación del Consejo, estos Programas podrán extenderse o ampliarse a otras áreas de formación.
 1.2. Vigencia del Fondo
 El Fondo tendrá una vigencia indefinida a contar de la total tramitación de la resolución que apruebe el presente Reglamento.
 II. PROGRAMA DE FORMACIÓN PARA LA COMPETITIVIDAD
 II.1. Definición
-El Programa de Formación para la Competitividad financiará la ejecución de Programas Específicos de Formación (PEE), destinados a beneficiar a la fuerza laboral de clusters exportadores apoyados por Corfo. En cada Programa Específico de Formación se deberá certificar las competencias iniciales y finales de la fuerza laboral participante.
+El Programa de Formación para la Competitividad financiará la ejecución de Programas Específicos de Formación (PEF), destinados a beneficiar a la fuerza laboral de clusters y sectores productivos priorizados por CORFO. En cada Programa Específico de Formación se deberá certificar las competencias iniciales y finales de la fuerza laboral participante.
 II.2. Ejecución
 Corresponderá al Gerente de Inversión y Desarrollo de Corfo la facultad de dictar las resoluciones y suscribir los contratos que permitan la ejecución de las actividades realizadas en el marco de Programas de Formación para la Competitividad.
 II.3. Etapas
@@ -17,7 +17,7 @@ Etapa de Certificación de Competencias Iniciales: Consiste en un conjunto de ac
 Etapa de Ejecución de Programas de Formación: Consiste en un conjunto de actividades a realizar por los Organismos de Capacitación (OCAP) tendientes a actualizar conocimientos y habilidades de los participantes de los Programas Específicos de Formación (PEF). Su duración dependerá de la propuesta metodológica aceptada por Corfo en el proceso de adjudicación de los Organismos de Capacitación.
 Etapa de Certificación de Competencias Finales: Consiste en un conjunto de actividades a realizar por los Organismos de Certificación de Competencias (OCEC) para la determinación y emisión de la certificación de las competencias que el participante evidencia inmediatamente finalizada la ejecución de los Programas Específicos de Formación (PEF).
 II.4. Beneficiarios
-Personas naturales que conforman la fuerza laboral de los clusters exportadores definidos por Corfo, que cumplan con los requisitos definidos para cada Programa Específico de Formación (PEF).
+Personas naturales que conforman la fuerza laboral de los clusters y sectores productivos priorizados por CORFO, que cumplan con los requisitos definidos para cada Programa Específico de Formación (PEF).
 Cada beneficiario podrá acceder a los beneficios de cada uno de los Programas Específicos de Formación (PEF) por una sola vez.
 II.5. Postulación
 La Gerencia de Inversión y Desarrollo definirá los periodos durante los cuales los interesados podrán realizar las postulaciones para participar en cada uno de los Programas Específicos de Formación (PEF), los cuales serán publicados con al menos 20 días de anticipación, en el sitio web corporativo www.corfo.cl.
