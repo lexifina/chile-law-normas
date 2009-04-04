@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 129 de este cuerpo constitucional.
+Santiago, 27 de marzo de 2009.- MICHELLE BACHELET JERIA, Presidenta de la República.- Patricio Rosende Lynch, Ministro del Interior (S).- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.-Andrés Velasco Brañes, Ministro de Hacienda.- Carlos Maldonado Curti, Ministro de Justicia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Jorge Claissac Schnake, Subsecretario del Interior Subrogante.
