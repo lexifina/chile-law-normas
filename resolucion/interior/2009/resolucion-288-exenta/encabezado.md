@@ -1,0 +1,3 @@
+AUTORIZA A LIGA CHILENA DE LA LACTANCIA MATERNA PARA EFECTUAR COLECTA PÚBLICA
+Núm. 288 exenta.- Santiago, 4 de marzo de 2009.- Vistos: Lo solicitado por la entidad denominada Liga Chilena de la Lactancia Materna, mediante presentación de 05.01.09; lo dispuesto en el D.S. N° 955 de 1974 de Interior, y sus modificaciones, la Ley N° 19.880, Sobre Nuevo Procedimiento Administrativo; Art. 2° de la Ley N° 19.175; DFL. N° 29 de 2005, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, Sobre Estatuto Administrativo, y Resolución N° 1.600/08 de la Contraloría General de la República,
+Resuelvo:
