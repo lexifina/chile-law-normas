@@ -1,2 +1,0 @@
-Por resolución exenta Nº 472, de 15 de febrero de 2008 de esta Subsecretaría, autorízase a SOCIEDAD COMERCIAL EXPROMAR LIMITADA, para iniciar actividades pesqueras de transformación, para operar una planta ubicada en Elena Vera Muñoz Nº 644, Ancud, Chiloé, para elaborar en líneas de proceso fresco refrigerado y congelado, los recursos hidrobiológicos indicados en la resolución extractada.
-Déjase sin efecto la resolución Nº 1544 de 2006, de esta Subsecretaría, en virtud del contenido de la presente resolución.
