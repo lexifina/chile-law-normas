@@ -1,0 +1,1 @@
+Artículo único: Deniégase la solicitud de Concesión de Explotación de energía geotérmica presentada por la Empresa Nacional de Geotermia S.A., en ejercicio del derecho exclusivo contemplado en el artículo 14 de la Ley Nº19.657, respecto del área denominada "Calabozo", singularizada en el considerando 4 del presente decreto supremo.
