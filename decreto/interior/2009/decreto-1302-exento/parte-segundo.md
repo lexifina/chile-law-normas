@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 1.413, de 27 de agosto de 2004, del Ministerio del Interior, que autorizó el uso y circulación en días sábado en la tarde, domingo y festivos y excepcionó del uso de disco fiscal a los vehículos asignados a los Fiscales Regionales de la Región Metropolitana Occidente, Sur y Oriente del Ministerio Público.
