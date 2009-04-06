@@ -1,0 +1,10 @@
+Artículo único: Incorpórase a la nómina de vehículos destinados para uso del Ministerio del Interior, Nivel Central, individualizados en el artículo primero del decreto exento Nº 2.239, de 2007, del Ministerio del Interior, el vehículo que a continuación se indica, el que quedará afecto a las demás disposiciones del citado decreto exento al que se incorpora y a la resolución exenta Nº5.688, de 31 de julio de 2008, del Ministerio del Interior, que dispone lugares de estacionamiento de los vehículos de la dotación de esta Cartera.
+Vehículo : Automóvil
+Marca : Hyundai
+Modelo : Sonata FL GL 2.0 Mec 4X2
+Año : 2009
+Color : Gris
+Nº Chassis : KMHET41AP9A584566
+Nº Motor : G4KD8A907822
+I.R.V.M. : BYZW.56-3
+Placa Fiscal: BYZW.56-3
