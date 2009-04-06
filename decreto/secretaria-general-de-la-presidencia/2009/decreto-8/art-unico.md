@@ -1,0 +1,2 @@
+Artículo único.- Declárase zona saturada por material particulado respirable MP10, como concentración de 24 horas y concentración anual, la zona geográfica que comprende la localidad de Andacollo y sectores aledaños, todos definidos por el polígono cuyos límites serán los siguientes, de acuerdo a las Coordenadas en la Proyección Universal Transversal de Mercartor (UTM), Datum WGS 84, Huso 19:
+VER DIARIO OFICIAL 04.04.2009, PÁGINA 7.
