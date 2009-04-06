@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la circulación sin disco fiscal a los vehículos individualizados en los decretos exentos Nº 2.424, de 2008, y Nº 236, de 2009, ambos del Ministerio del Interior, asignados al Consejo Nacional para el Control de Estupefacientes, de conformidad con lo dispuesto en el artículo 3º del DL Nº 799, de 1974, del Ministerio del Interior.

@@ -1,0 +1,1 @@
+Artículo segundo: Como consecuencia de lo dispuesto en el artículo anterior, acompáñese copia del presente acto administrativo entre los antecedentes de los decretos exentos del Ministerio del Interior, antes citados.
