@@ -1,0 +1,1 @@
+Nómbrase Ministro de Defensa Nacional Subrogante desde el 09 al 15 de febrero de 2009, a la Ministra de Planificación Sra. Paula Quintana Meléndez y desde el 16 al 22 de febrero del 2009, al Ministro Secretario General de Gobierno, don Francisco Vidal Salinas.
