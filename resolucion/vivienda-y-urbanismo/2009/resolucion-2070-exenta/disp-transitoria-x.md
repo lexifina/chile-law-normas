@@ -1,0 +1,1 @@
+Artículo Transitorio: No obstante lo establecido en el artículo 3° de la presente resolución, el Itemizado Técnico de Construcción aprobado por la resolución exenta N° 2.763 (V. y U.), de 2005, se mantendrá vigente para los efectos del D.S. N° 4 (V. y U.), de 2009, atendido lo dispuesto en el artículo 4° de dicho decreto.
