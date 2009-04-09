@@ -1,0 +1,3 @@
+Modifícase la resolución exenta N° 8.621 (V. y U.), de 2008, en el siguiente sentido:
+1. Reemplázase en la tabla inserta en el resuelvo 2, en la fila correspondiente al Proyecto Santa Rosa de la Región de Valparaíso, el guarismo "4800" por "7200" en la columna Total Sub Localización Adquisición y en la columna Total Sub. Localización Habilitación el guarismo "4800" por "2400".
+2. Reemplázase en la tabla señalada en el punto anterior, en la fila correspondiente a Totales, el guarismo "82.933" por "85.333" en la columna Total Sub Localización Adquisición y en la columna Total Sub. Localización Habilitación el guarismo "83.612" por "81.212".
