@@ -1,0 +1,3 @@
+Artículo 2 bis.- Se dará el nombre del Pisco Sour al cóctel producido y envasado en las Regiones III y IV, preparado con pisco, zumo de limón o saborizante natural del mismo. Además, podrá contener aditivos autorizados, tales como estabilizantes, espesantes, emulsionantes, enturbiantes y colorantes.
+Su graduación alcohólica mínima será de 12 grados Gay-Lussac y su contenido mínimo de impurezas será de 2,0 gramos por litro.
+Se acepta que esta bebida se prepare con zumo de otras frutas cítricas o saborizantes naturales de las mismas, pero en tal caso al producto deberá nominarse Pisco Sour, seguido del nombre de la fruta que corresponda.
