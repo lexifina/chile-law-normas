@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Rodrigo Valenzuela González, RUN 5.648.131-1, en el cargo de Director del Servicio de Salud Antofagasta, grado 2º EUS, en calidad de suplente, a contar del 7 de julio de 2008 y con 65% de asignación de Alta Dirección Pública.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Dr. Valenzuela González conserva los cargos de médico cirujano 22 horas Nivel III Etapa Planta Superior titular y de 28 horas semanales, liberado de guardias titular en extinción en el Servicio de Salud Antofagasta.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Antofagasta.
