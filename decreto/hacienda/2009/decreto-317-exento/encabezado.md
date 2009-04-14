@@ -1,0 +1,3 @@
+HABILITA COMO RECINTO FERIAL EN TEMUCO, PARA EL DESARROLLO DE LA LXXIX EXPOSICIÓN AGRÍCOLA, GANADERA, INDUSTRIAL Y COMERCIAL DE TEMUCO, EXPOSOFO 2009, Y LA FERIA INTERNACIONAL AGROALIMENTARIA DE LA ARAUCANÍA, DECLARADAS OFICIAL E INTERNACIONAL
+Núm. 317 exento.- Santiago, 25 de febrero de 2009.- Vistos: La solicitud de la Sociedad de Fomento Agrícola de Temuco A.G. de fecha 30 de enero de 2009 y sus antecedentes y lo dispuesto en el decreto exento Nº94, de 16 de febrero de 2009, del Ministerio de Agricultura, y lo dispuesto en el decreto de Hacienda Nº159, de 1979; en el decreto Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y en la resolución Nº1.600, de 2008, de la Contraloría General de la República.
+Decreto:
