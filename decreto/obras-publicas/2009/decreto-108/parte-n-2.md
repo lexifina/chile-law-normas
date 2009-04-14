@@ -1,0 +1,2 @@
+2.- Apruébanse las presentes Bases Administrativas Generales para Contratos de Obras Públicas que celebren las Direcciones Generales, sus respectivos Servicios, y las Instituciones dependientes del Ministerio de Obras Públicas y Empresas que se relacionen con el Estado por su intermedio, mediante el Sistema de Pago Contra Recepción.
+BASES ADMINISTRATIVAS GENERALES PARA CONTRATO DE OBRAS PÚBLICAS POR EL SISTEMA "PAGO CONTRA RECEPCIÓN"

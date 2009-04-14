@@ -1,0 +1,2 @@
+ART.30 MODIFICACIONES NO AUTORIZADAS AL PROYECTO
+En caso que el contratista introdujese, sin previa autorización escrita de la autoridad correspondiente de la Dirección, modificaciones de cualquier naturaleza al proyecto adjudicado durante la ejecución del contrato, deberá rehacer a su cargo los trabajos rectificatorios que procedan. Si no las efectúa, se descontará del valor de la etapa el costo de la obra que deberá ejecutarse, procediéndose a liquidar anticipadamente el contrato.
