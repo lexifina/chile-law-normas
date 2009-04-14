@@ -1,0 +1,3 @@
+ART. 24 REAJUSTE
+Estos contratos estarán afectos al sistema de reajuste establecido en el Art. 108º del Reglamento para Contratos de Obras Públicas, al menos que en las Bases Administrativas Especiales se indique lo contrario o se determine un sistema de reajuste diferente.
+El reajuste quedará congelado al vencimiento del plazo total de la obra, o de los plazos parciales que dan derecho a pago. Para estos efectos, los plazos que se considerarán serán los ofrecidos en la propuesta del contratista a quien se le adjudique el contrato, o aquellos estipulados según lo expresado en los Arts. 20.1 y 20.2.
