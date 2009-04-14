@@ -6,9 +6,32 @@ al área marítima de la XIV Región, antes denominada
 Área Norte de la X Región, sometida al Régimen
 Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2009, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta:
-VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7
+VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7.
 B) Pesquería artesanal de Sardina común:
-VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7
+Organización Ene-Abr May-Ago Sep-Dic Total
+Asociación de Armadores
+Cerqueros de Valdivia 15.390 1.811 905 18.106
+ACERVAL A.G. Registro de
+Asociaciones
+Gremiales 207-10
+Sindicato de Trabajadores
+Independientes
+Pescadores 36.385 4.281 2.141 42.807
+Artesanales y Armadores
+Cerqueros de Valdivia,
+Registro Sindical Único
+10.02.0409
+Asociación Gremial de
+Armadores Cerqueros de
+la Región de Los Rios 6.810 801 401 8.012
+- ACER A.G., Registro de
+Asociación Gremial 3793
+Sindicato de Pescadores y
+Armadores Artesanales
+Cerqueros de Valdivia 0 0 0 0
+Registro Sindical
+Único 10.02.0381
+Cuota Residual 1.416 166 83 1.665
 C) Pesquería artesanal de Jurel:
 VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7
 2º.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
