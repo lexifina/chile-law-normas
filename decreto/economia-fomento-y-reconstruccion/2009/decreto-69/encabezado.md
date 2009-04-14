@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE JEANNETTE DEL CARMEN CURAQUEO QUEUPIL AL CARGO QUE INDICA
+Núm. 69.- Santiago, 26 de febrero de 2009.- Visto: Ley Nº20.314; artículo Nº146º, letra a) 147º del DFL. Nº29/2004, de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; DFL Nº1/18.834, de 1990, de Economía; lo dispuesto en el artículo Nº62 del DFL-1/19.175, 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; resolución Nº1.600, de 2008, de la Contraloría General de la República, y renuncia que se acompaña.
+Decreto:
