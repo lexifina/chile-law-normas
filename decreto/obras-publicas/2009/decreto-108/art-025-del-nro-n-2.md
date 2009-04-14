@@ -1,0 +1,3 @@
+ART.25 ANTICIPO
+En las Bases Administrativas Especiales se podrá incluir una cláusula para otorgar anticipo por una sola vez, por un monto que no exceda el 20% del valor del contrato en las condiciones estipuladas en el Art. 157º del Reglamento para Contratos de Obras Públicas. Sólo en casos especiales, previo Visto Bueno de la D.G.O.P. o de la Institución Mandante, se podrá en dichas Bases Administrativas, aumentar este porcentaje hasta el 50% del valor del contrato.
+El Contratista deberá presentar una Boleta de Garantía Bancaria por el monto total del anticipo que se otorga, fijándose dicho valor, se expresará en unidades de fomento y tendrá un plazo igual al del contrato más 6 meses se devolverá una vez recibida la última etapa.
