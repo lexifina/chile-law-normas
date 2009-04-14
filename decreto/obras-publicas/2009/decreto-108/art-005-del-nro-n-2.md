@@ -1,0 +1,5 @@
+ART.5 ACLARACIONES A LOS ANTECEDENTES
+Los contratistas, en caso de dudas, deberán solicitar por escrito aclaraciones a los antecedentes entregados para la licitación, las cuales deberán ser presentadas en la Oficina de Partes de la Dirección, de acuerdo a lo establecido en las Bases Administrativas Especiales, hasta 20 días corridos antes de la fecha de apertura de la propuesta.
+La Dirección contestará por escrito las aclaraciones solicitadas y otras que estime conveniente, a más tardar, 10 días corridos antes de la fecha de apertura técnica de las propuestas. De ser preciso, esta última fecha deberá postergarse en los días necesarios para poder cumplir el plazo de los 10 días corridos expresados.
+Las aclaraciones elaboradas por la Dirección, deberán ser retiradas, por los contratistas participantes, previo aviso a éstos, en la Oficina de Partes que corresponda, quienes dejarán constancia de su retiro.
+Las Bases Administrativas Especiales podrán modificar los plazos señalados en los incisos anteriores.

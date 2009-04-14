@@ -1,0 +1,2 @@
+ART.6 ANTECEDENTES DEL PROYECTO
+Las Bases Administrativas Especiales indicarán cuáles de los antecedentes del proyecto serán suministrados por el Ministerio, los que tendrán el carácter de informativo, sin ulterior responsabilidad para éste. El oferente que se adjudique la licitación será el responsable de estos antecedentes, siendo de su cuenta y riesgo cualquier error u omisión que presenten. Por lo tanto, el proponente favorecido no podrá reclamar cobro, indemnización, ni efectuar cargo alguno al Ministerio por los errores que pudieran contener.

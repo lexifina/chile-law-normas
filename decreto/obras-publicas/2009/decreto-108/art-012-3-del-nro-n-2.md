@@ -1,0 +1,3 @@
+ART. 12.3 PROPUESTA ECONÓMICA.
+En el sobre "Propuesta Económica" el proponente incluirá su presupuesto para la obra, con la designación, cantidad, precio unitario, precio total de todas las partidas y valor total de la propuesta. Asimismo, deberá indicar el valor de cada una de las Etapas de la obra y porcentajes de éstas respecto del valor total, conforme a lo estipulado en las Bases Administrativas Especiales.
+En caso de licitación por "Grupo de Obras", se presentará un segundo sobre denominado "Oferta por Grupo de Obras", que incluirá el presupuesto conforme a lo señalado en las Bases Administrativas Especiales.
