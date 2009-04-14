@@ -1,0 +1,3 @@
+FIJA TARIFA DE SEÑALIZACIÓN MARÍTIMA
+Núm. 12.600/268 VRS. exenta.- Valparaíso, 6 de abril de 2009.- Visto: los artículos 4º y 7º del D.F.L. 292, de 1953, sobre Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante; los artículos 169º y 170º del decreto ley 2.222, de 1978, sobre Ley de Navegación, y las atribuciones que me confiere el Art. 809º del D.S. (M) Nº427, de fecha 25 de junio de 1979, que aprobó el Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante, y considerando que es necesario precisar una tarifa de Señalización Marítima a las naves que soliciten efectuar "Para Comercial" adecuándolas a las normas y tarifas internacionales,
+Resuelvo:
