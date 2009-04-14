@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 1 de marzo de 2009, presentada por doña Jeannette del Carmen Curaqueo Queupil (RUT Nº12.507.049-3), al cargo de Secretaria Regional Ministerial de Economía de la Región de la Araucanía, grado 05º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que la Sra. Curaqueo Queupil no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
