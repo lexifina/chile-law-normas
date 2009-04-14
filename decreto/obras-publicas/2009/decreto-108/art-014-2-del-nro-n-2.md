@@ -1,0 +1,3 @@
+ART.14.2 ASIGNACIÓN DE NOTAS
+Cada miembro de la Comisión de Evaluación de propuesta asignará a los aspectos estipulados en el Art. 14.3, una nota de uno a siete sin fraccionar y en caso de ser inferior a cuatro deberá justificarla. Las calificaciones de los miembros de la Comisión se anotarán en un formulario especial, el que deberá ser firmado por éstos. Sólo se exceptúa el caso de la "Calificación de Obras" que corresponde a la nota obtenida por obra ejecutada.
+Los cálculos que se efectúen en el proceso de calificación de antecedentes generales hasta la determinación del descuento porcentual total considerarán sólo un decimal.
