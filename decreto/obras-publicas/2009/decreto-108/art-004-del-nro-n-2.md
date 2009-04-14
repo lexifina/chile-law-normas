@@ -1,0 +1,2 @@
+ART.4 ENTREGA Y VENTA DE ANTECEDENTES
+Las Bases Administrativas Generales, Especificaciones Técnicas y demás Antecedentes de las propuestas, se venderán y entregarán a los interesados hasta 25 días corridos antes que se verifique el acto de apertura técnica correspondiente. Este plazo podrá modificarse si se varía el plazo de las aclaraciones, conforme a lo señalado en el inciso final del Art. 5º. En todo caso al fijarse el nuevo plazo deberá considerarse siempre que quede un mínimo de 7 días para solicitar las aclaraciones a que se refiere el Art. 5º.

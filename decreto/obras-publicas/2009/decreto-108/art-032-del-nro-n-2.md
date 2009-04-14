@@ -1,0 +1,2 @@
+ART.32. DERECHOS, PERMISOS Y SERVIDUMBRES.
+Serán de cargo del contratista el pago de Derechos, aprobaciones en Servicios y Organismos que se requiera, Revisores Independientes, Servidumbres y Permisos por ocupación de veredas, rotura de pavimentos, las adquisiciones o concesiones destinadas a provisión de materiales de construcción, licencias y otros que sean necesarios para ejecutar la obra. Las Bases Administrativas Especiales podrán fijar un procedimiento diferente.
