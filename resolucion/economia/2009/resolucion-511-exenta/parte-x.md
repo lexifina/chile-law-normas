@@ -6,11 +6,30 @@ al área marítima de la X Región, antes denominada
 Área Sur de la X Región, sometida al Régimen
 Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2009, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta:
-VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7
+VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7.
 B) Pesquería artesanal de Sardina común:
-VER DIARIO OFICIAL DE 12.02.2009 PAGINA 8
+Organización Ene-Jun Jul-Dic Total
+Asociación de Armadores
+Cerqueros de Chiloé A.G.,
+Registro de 6.677 1.669 8.346
+Asociaciones Gremiales 3532
+Asociaciones de Armadores
+Artesanales de la Décima
+Región 18.800 4.700 23.500
+A.G., Registro de Asociación
+Gremial 156-10
+Sindicato de Armadores y
+Tripulantes Cerqueros de la
+Isla de Chiloé, Registro 293 73 366
+Sindical Único 10.04.0214
+Sindicato de Trabajadores
+Independientes Pescadores 585 146 731
+Artesanales Caleta San Rafael,
+Registro Sindical Único
+10.01.0573
+Cuota Residual 290 73 363
 C) Pesquería artesanal de Jurel:
-VER DIARIO OFICIAL DE 12.02.2009 PAGINA 8
+VER DIARIO OFICIAL DE 12.02.2009 PAGINA 8.
 2.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 3.- La cuota asignada a cada organización, conforme al numeral 1.- de la presente resolución será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 4.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 1.- de la presente resolución se regirán por las siguientes reglas:
