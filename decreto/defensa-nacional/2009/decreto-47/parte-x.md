@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1 de abril de 2009, Ministro integrante de la Ilustrísima Corte Marcial del Ejército, Fuerza Aérea y Carabineros, en representación del Ejército de Chile, al coronel (OSJM.) Waldo Carlos Martínez Cáceres, RUN Nº7.865.266-7, en reemplazo del coronel (OSJM.) Hernán Luis Novoa Carvajal, RUN Nº5.543.470-0.
