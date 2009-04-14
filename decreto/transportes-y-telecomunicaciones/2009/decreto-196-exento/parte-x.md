@@ -1,0 +1,2 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Vallenar, señal distintiva XQA-486, cuyo titular es sociedad Radio Corporación S.A., RUT Nº 96.677.320-0, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de la concesión a la 101,3 MHz.
+2. Es obligación de la concesionaria, el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
