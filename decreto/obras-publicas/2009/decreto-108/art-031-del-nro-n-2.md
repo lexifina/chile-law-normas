@@ -1,0 +1,4 @@
+ART. 31 ENSAYOS Y CALIDAD DE LOS MATERIALES
+El costo de los análisis y ensayos que corresponda realizar durante la ejecución de la obra serán de cargo exclusivamente del contratista tanto si los efectúa directamente éste, un tercero o la Dirección. El contratista deberá dar todas las facilidades del caso a la Inspección Fiscal, para la obtención de muestras y testigos.
+En caso de discrepancia entre los resultados de ensayos efectuados por el contratista y la Dirección, los realizados por esta última en sus propios laboratorios, o los que ella encargue a terceros, serán considerados como definitivos, sin que ello signifique eliminar la responsabilidad del contratista por defectos constructivos.
+El contratista deberá efectuar el Autocontrol de Calidad en la ejecución de las obras, conforme al Manual de Procedimientos de Autocontrol que el contratista deberá elaborar y someter a la aprobación del Inspector Fiscal , dentro del plazo de 30 días de iniciado el contrato.

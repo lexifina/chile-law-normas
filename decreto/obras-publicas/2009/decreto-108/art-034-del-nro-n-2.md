@@ -1,0 +1,2 @@
+ART.34 PLANOS DE CONSTRUCCIÓN
+En caso que las obras no se hayan ejecutado en conformidad con el proyecto contratado, con ocasión de modificaciones debidamente autorizadas, será obligación del contratista entregar nuevos planos de construcción de acuerdo a las obras ejecutadas, debiendo presentar un original en papel transparente y tres copias, además del respectivo respaldo magnético de los archivos, como también de los demás antecedentes técnicos que haya tenido la obra, con la nota en que se solicita la Recepción Provisional de ellas.
