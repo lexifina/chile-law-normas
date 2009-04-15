@@ -13,11 +13,11 @@ Artículo 2º. Para los efectos del presente Reglamento se dará a los siguiente
 12) Especie silvestre: organismo que no proviene de cultivo.
 13) Incidencia: número de brotes de enfermedad registrados en una población de especies hidrobiológicas determinada durante un período de tiempo determinado.
 14) Infección: presencia de un organismo infeccioso en una especie hidrobiológica asociado o no con manifestaciones clínicas de una enfermedad.
-15) Laboratorio de Diagnóstico: laboratorio que realiza el diagnóstico de enfermedades de especies hidrobiológicas, acreditado por el Servicio conforme a las normas del presente reglamento.
+15) Laboratorio de Diagnóstico: laboratorio que realiza el diagnóstico de enfermedades de especies hidrobiológicas, reconocido por el Servicio conforme a las normas del presente reglamento.
 16) Ley: Ley General de Pesca y Acuicultura y sus modificaciones.
 17) Material de alto riesgo sanitario: especies hidrobiológicas vivas que presentan signos clínicos de una enfermedad de alto riesgo sujeta a un programa sanitario específico, incluidos sus subproductos, mortalidades, desechos y la sangre procedente de los individuos enfermos o infectados.
 18) Material patológico: tejidos, órganos o líquidos extraídos de especies hidrobiológicas o las cepas de microorganismos patógenos.
-19) O.I.E.: Oficina Internacional de Epizootias.
+19) O.I.E.: Organización Mundial de Sanidad Animal, que será citada por sus siglas en inglés, OIE.
 20) Prevalencia: número total de individuos infectados expresado en porcentaje del número total de individuos presentes en una población y momento determinados.
 21) Reproductores: individuos que han alcanzado su madurez sexual.
 22) Riesgo: probabilidad de ocurrencia de un evento indeseable en materia de sanidad para las especies hidrobiológicas.
@@ -29,3 +29,5 @@ Artículo 2º. Para los efectos del presente Reglamento se dará a los siguiente
 28) Zona de vigilancia: zona geográfica delimitada por el Servicio que se sujeta a medidas de vigilancia o control rigurosas por encontrarse en el área aledaña a una zona infectada.
 29) Zonificación: delimitación de zonas geográficas o hidrográficas en función de la presencia o ausencia de enfermedades de alto riesgo y/o de su agente causal.
 30) Vivero o centro de acopio: Establecimiento que tiene por objeto la mantención temporal de recursos hidrobiológicos provenientes de centros de cultivo o actividades extractivas autorizados, para su posterior comercialización o transformación. 31) Centro de matanza: Establecimiento que tiene por objeto el sacrificio, desangrado y eventual eviscerado de recursos hidrobiológicos, para su posterior transformación. Se entenderá también por centro de matanza, los pontones destinados a los objetos antes indicados, sólo respecto de recursos hidrobiológicos provenientes de cultivo, quedando los demás sometidos a lo dispuesto en el artículo 162 de la ley.
+32) Emergencia sanitaria: brote inesperado dentro del territorio nacional de enfermedades de Lista 1, o aumento sobre los niveles considerados normales en la prevalencia o incidencia de enfermedades de Lista 2, o de patologías no incorporadas en el listado de enfermedades de alto riesgo, susceptibles de provocar un alto impacto económico y sanitario en las especies hidrobiológicas, con arreglo a los términos de los artículos 4 y 5. La declaración de emergencia sanitaria dará lugar a la adopción de medidas de control por parte del Servicio previstas en los artículos 6, 7 y 7 bis.
+33) Desechos: material orgánico o inorgánico que queda inservible con ocasión de la actividad de acuicultura que no incluye a las mortalidades.".
