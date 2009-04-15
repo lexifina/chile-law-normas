@@ -1,0 +1,1 @@
+Artículo 24 ter. Cada doce meses, los centros de cultivo de peces ubicados en lagos deberán retirar todos los ejemplares por el plazo mínimo de 30 días o el que se haya dispuesto en el programa sanitario específico que corresponda.
