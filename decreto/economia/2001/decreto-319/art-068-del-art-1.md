@@ -7,5 +7,6 @@ d) confirmar y comparar los resultados obtenidos por los laboratorios de diagnó
 e) desarrollar, optimizar y validar las técnicas de diagnóstico;
 f) realizar investigaciones científicas para el desarrollo y evaluación de marcadores epidemiológicos, respuesta inmune y vacunas;
 g) organizar e implementar la capacitación de profesionales que se desempeñen en laboratorios de diagnóstico y coordinar pruebas comparativas,
-h) elaborar informes técnicos, a solicitud del Servicio, para la acreditación de los laboratorios de diagnóstico y,
+h) elaborar informes técnicos, a solicitud del Servicio, para el reconocimiento de los laboratorios de diagnóstico y,
 i) realizar la caracterización de agentes patógenos.
+j) organizar periódicamente rondas interlaboratorios, una vez definidas las técnicas de diagnóstico para las enfermedades de alto riesgo, a fin de asegurar la calidad técnica de los laboratorios de diagnóstico, debiendo informar de sus resultados al Servicio.

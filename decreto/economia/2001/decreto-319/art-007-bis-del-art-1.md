@@ -1,0 +1,1 @@
+Artículo 7 bis. En el caso de emergencia sanitaria de enfermedades de Lista 2, el Servicio podrá disponer una o más de las medidas señaladas en el artículo 7. Dichas medidas se aplicarán por el plazo de seis meses, prorrogable por una vez por igual término.

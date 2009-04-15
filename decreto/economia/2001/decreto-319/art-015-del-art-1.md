@@ -16,3 +16,5 @@ m) sistema cuarentenario;
 n) medidas sanitarias para el transporte;
 o) sistema de registro de datos y,
 p) referencias bibliográficas
+q) aplicación de medidas profilácticas y terapéuticas, disponiendo las condiciones, zonas y fechas en que deberán efectuarse en los distintos centros afectados.
+r) procedimientos de siembra, cosecha y descanso, para los ejemplares, coordinado entre los centros de cultivo que comparten una misma área de manejo sanitario o zona, según corresponda.
