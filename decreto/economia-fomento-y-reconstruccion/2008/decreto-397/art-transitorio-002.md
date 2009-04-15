@@ -1,0 +1,1 @@
+Artículo 2° Transitorio. Los centros de cultivo extensivos deberán dar cumplimiento a la medida establecida en el artículo 4 letra a) inciso 2°, en el plazo de dos años contados desde la fecha de publicación del presente Decreto.
