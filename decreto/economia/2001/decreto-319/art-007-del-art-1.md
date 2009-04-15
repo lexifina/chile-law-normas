@@ -1,5 +1,5 @@
-Artículo 7º. En caso de comprobarse la presencia de una enfermedad de la Lista 1 el Servicio deberá, dentro de las 48 horas posteriores a la confirmación, establecer las acciones tendientes a su control. Las medidas adoptadas deberán ser comunicadas a los titulares del centro afectado y de aquellos ubicados en la zona de vigilancia en el plazo de 48 horas desde su adopción. En este caso, el Servicio dispondrá por resolución una o más de las siguientes medidas, según corresponda, de acuerdo al programa sanitario específico:
-a) determinar procedimientos de manejo y cosecha que eviten la propagación de la enfermedad;
+Artículo 7º. En caso de comprobarse la presencia de una enfermedad de la Lista 1 el Servicio deberá, dentro de las 48 horas posteriores a la confirmación, establecer las acciones tendientes a su control. Las medidas adoptadas deberán ser comunicadas a los titulares del centro afectado y de aquellos ubicados en la zona de vigilancia en el plazo de 48 horas desde su adopción. En este caso, el Servicio dispondrá por resolución una o más de las siguientes medidas, según corresponda:
+a) determinar procedimientos de manejo, mantención en viveros, centros de matanza, cosecha y procesamiento, que eviten la propagación de la enfermedad;
 b) requerir la desinfección de las instalaciones y equipos;
 c) restringir o prohibir el traslado de ejemplares desde el centro infectado;
 d) delimitar la zona infectada y zonas de vigilancia con respecto a esa enfermedad;
@@ -7,3 +7,5 @@ e) autorizar el procesamiento o la mantención de los organismos clínicamente s
 f) requerir la destrucción de todos los ejemplares infectados o enfermos;
 g) disponer la destrucción de todas las especies hidrobiológicas cultivadas en los centros infectados;
 h) determinar un período de descanso durante el cual se prohíba el ingreso y mantención de especies hidrobiológicas susceptibles.
+i) ordenar la aplicación de medidas profilácticas o terapéuticas, disponiendo las condiciones, zonas y fechas en que deberán efectuarse en los distintos centros afectados.
+Las medidas indicadas precedentemente se aplicarán por el plazo de seis meses, prorrogable por una sola vez por igual término. Vencido este plazo o su prórroga deberá dictarse el programa sanitario específico de control de la enfermedad.
