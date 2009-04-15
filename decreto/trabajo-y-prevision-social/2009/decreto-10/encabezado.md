@@ -1,0 +1,6 @@
+ESTABLECE OBJETIVOS, LÍNEAS DE ACCIÓN Y PROCEDIMIENTOS DEL PROGRAMA CAPACITACIÓN ESPECIAL DE JÓVENES
+Núm. 10.- Santiago, 13 de enero de 2009.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República y la glosa 10 asociada a la partida 15-05-01-24-01-445 de la Ley Nº 20.314 de Presupuestos del Sector Público para el año 2009, y la resolución Nº 1.600, del año 1996, de la Contraloría General de la República.
+Considerando:
+1.- La Ley Nº 20.314 de Presupuestos del Sector Público para el año 2009 ha contemplado la asignación 15-05-01-24-01-445, que tiene por objetivo financiar un Programa de Capacitación Especial de Jóvenes, cuya gestión encomienda al Servicio Nacional de Capacitación y Empleo.
+2.- Que la glosa Nº 10 de la asignación indicada establece que las líneas de acción comprendidas en este Programa y los demás procedimientos, modalidades y mecanismos de control a que estará afecto serán regulados en uno o más decretos del Ministerio del Trabajo, suscritos además por el Ministerio del Interior y visados por la Dirección de Presupuestos, los que podrán ser dictados bajo la fórmula "por orden del Presidente de la República" a contar de la publicación de la ley,
+Decreto:
