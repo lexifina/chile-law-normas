@@ -3,7 +3,7 @@ Recibida la notificación a que alude el inciso anterior o si con ocasión del t
 a) determinar la especie, estado de desarrollo y número de ejemplares muertos, enfermos o presuntamente infectados en base a la información recopilada en los registros sanitarios del centro;
 b) delimitar la zona infectada y zonas de vigilancia con respecto a esa enfermedad;
 c) prohibir o autorizar el traslado de ejemplares vivos y de sus huevos y gametos desde el centro directamente afectado y de aquellos ubicados en la zona de vigilancia;
-d) disponer la adopción y fiscalizar las medidas de desinfección adecuadas para las personas, utensilios, alimentos, desechos y vehículos;
+d) disponer la adopción y fiscalizar las medidas de desinfección adecuadas para las personas, utensilios, alimentos, desechos y vehículos de conformidad con la normativa vigente;
 e) establecer un sistema intensivo de vigilancia e inspección oficial en el centro de cultivo afectado y en los centros que se encuentren en la zona de vigilancia;
-f) determinar procedimientos de manejo y cosecha que eviten la propagación de la enfermedad.
+f) determinar procedimientos de manejo, mantención en viveros o centros de matanza, cosecha y procesamiento que eviten la propagación de la enfermedad.
 Las medidas indicadas precedentemente se aplicarán hasta que se descarte oficialmente, por resolución, la sospecha de la enfermedad, la que no podrá exceder del plazo determinado en el programa específico que corresponda.
