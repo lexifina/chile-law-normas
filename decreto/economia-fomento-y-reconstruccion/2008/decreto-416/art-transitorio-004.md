@@ -1,0 +1,1 @@
+Artículo 4° transitorio. El monitoreo a que se refiere el artículo 21 bis incorporado al reglamento por el presente decreto, será exigible a los centros de cultivo extensivos o intensivos de especies que se alimenten exclusivamente de algas, en el plazo de dos años contados desde la publicación del presente decreto.
