@@ -5,7 +5,7 @@ c) manejo sanitario de la reproducción;
 d) procedimiento de cosecha;
 e) manejo de desechos;
 f) manejo de enfermedades;
-g) manejo de mortalidades;
+g) manejo de mortalidades y su sistema de clasificación estandarizado conforme a categorías preestablecidas;
 h) procedimiento de desinfección de ovas;
 i) procedimiento de transporte,
 j) sistema de registro de datos y,
