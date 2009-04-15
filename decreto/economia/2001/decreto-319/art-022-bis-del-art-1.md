@@ -1,0 +1,16 @@
+Artículo 22 bis. Deberá realizarse el retiro diario de las mortalidades de peces de cada jaula. Semanalmente deberá informarse al Servicio el número de mortalidades clasificada según su causa.
+Todo centro deberá contar con sistemas de extracción, manejo de mortalidades y procedimientos de desinfección asociados, descritos en un manual que, además, deberá establecer los métodos, los equipos y materiales a utilizar, los procedimientos de necropsia y el personal responsable y capacitado para ejecutar cada una de las operaciones.
+Todos los procedimientos que se apliquen en el centro, deberán ser higiénicos que eviten posibles contaminaciones cruzadas y utilicen materiales específicamente destinados a cada propósito.
+El sistema de extracción de mortalidad debe ser eficiente y seguro, procurando no alterar las especies en cultivo. Si la extracción de mortalidad se realiza mediante buceo, deberá darse cumplimiento a las siguientes condiciones:
+a) El equipo de buceo deberá ser de uso exclusivo de cada centro, deberá lavarse y desinfectarse, previo a su utilización y con posterioridad a ella y además, cada vez que haya traslado desde un tren de jaulas a otro. Además, los equipos deberán ser almacenados adecuadamente, en un lugar único para este fin y debidamente delimitado. Igualmente, debe contarse con una embarcación de uso exclusivo durante la faena de buceo.
+b) Los buzos deberán disponer las mortalidades en el menor tiempo posible en los contenedores destinados para este propósito.
+c) Se deberá limpiar y desinfectar las superficies de los botes utilizados y los pasillos del centro de cultivo.
+d) Antes y después del uso del equipo empleado para la recolección de mortalidades, deberá desinfectarse, debiendo existir un sistema de registros de dicha actividad.
+La mortalidad diaria de los centros de cultivo de peces en mar será sometida a ensilaje dentro de las 24 horas. El depósito temporal de mortalidades debe efectuarse en envases especialmente destinados para este fin, debidamente identificados y con tapa, paredes y fondo herméticos que impidan posibles derrames.
+Se entenderá por ensilaje el procedimiento de transformación de la mortalidad mediante una molienda y adición de ácido fórmico hasta alcanzar y mantener un pH 4, en una mezcla homogénea, de lo cual deberá llevarse un registro diario.
+La maquinaria y materiales de ensilaje deberán ubicarse en forma independiente de las demás instalaciones del centro.
+El ensilaje se realizará en contenedores herméticos y de material resistente al ácido.
+Todos los equipos usados en el ensilaje deben ser lavados con posterioridad al procedimiento.
+Todos los trasvasijes del producto del ensilaje deberán realizarse mediante sistemas de bombeo y acople, que sean herméticos y resistentes al producto transportado y con una estructura que impida absolutamente el vertimiento y escurrimiento de la mezcla.
+El producto del ensilaje sólo podrá destinarse a una planta reductora que cuente con sistemas de tratamiento de residuos sólidos y líquidos.
+Sin perjuicio de lo anterior, el producto del ensilaje podrá tener un destino diverso en los casos autorizados por la autoridad competente, previa aprobación de la metodología de tratamiento y proceso.
