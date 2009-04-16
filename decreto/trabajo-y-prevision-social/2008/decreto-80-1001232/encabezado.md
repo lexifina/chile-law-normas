@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIÓN AL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN
+Núm. 80.- Santiago, 17 de noviembre de 2008.- Visto: lo dispuesto en el artículo 32 Nº6 de la Constitución Política de la República; lo prescrito en el artículo 134 de la ley Nº11.764; artículo 24 de la ley Nº16.395, y artículo único de la ley Nº17.538; lo señalado en el decreto supremo Nº28, de 1994, y decreto supremo Nº186, de 1996, ambos del Ministerio del Trabajo y Previsión Social; en el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y en el artículo 6º, de la ley Nº19.477, orgánica del Servicio de Registro Civil e Identificación.
+Decreto:
