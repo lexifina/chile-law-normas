@@ -1,0 +1,7 @@
+1.- Modifícase la resolución Nº01 de 2009, modificada mediante resolución exenta Nº1.207 de 2009, de esta Subsecretaría de Pesca, en el sentido que a continuación se indica:
+a) Incorporar a la Flota Norte 1- Ecomar Austral E.I.R.L., al Sindicato de Trabajadores Independientes de la Pesca Artesanal Río Aysén, Registro Sindical Único 11.02.0110, con la siguiente asignación de capturas:
+VER DIARIO OFICIAL DE 16.04.2009, PÁGINA 11.
+b) Reemplazar la asignación efectuada al Sindicato de Trabajadores Independientes Estuario de Aysén, Registro Sindical Único 11.02.0099, perteneciente a la Flota Sur 1-Aycon Consultores S.A., por la siguiente:
+VER DIARIO OFICIAL DE 16.04.2009, PÁGINA 11.
+c) Las cuotas señaladas en la letras a) y b) precedentes se imputarán a la cuota de captura de Merluza del sur establecida para el área de aguas interiores, mediante decreto exento Nº1.675 de 2008, del Ministerio de Economía, Fomento y Reconstrucción, asignada a la XI Región.
+2.- La presente resolución podrá ser impugnada mediante la interposición del recurso de reposición contemplado en el artículo 59 de la ley 19.880, ante esta misma Subsecretaría y dentro del plazo de 5 días hábiles contados desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que correspondan de acuerdo con la normativa vigente.
