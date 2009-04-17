@@ -1,0 +1,2 @@
+Por decreto exento Nº3.833, de fecha 22 de diciembre de 2008, del Ministerio de Educación, se aprueban las adecuaciones introducidas al plan y programas de estudio de la carrera de Técnico en Veterinaria del Centro de Formación Técnica MAGNOS, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, el decreto exento de Educación Nº332, de fecha 17 de enero de 2007, en el sentido de incorporar dichas adecuaciones.
+Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar del año 2009.
