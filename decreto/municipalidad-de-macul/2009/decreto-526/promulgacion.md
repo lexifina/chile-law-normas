@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a la Secretaría Ministerial de Vivienda y Urbanismo y a los Departamentos Municipales que corresponda. Cúmplase y hecho, archívese.- Sergio Puyol Carreño, Alcalde.- Sonia Perez Sepúlveda, Secretario Municipal.
