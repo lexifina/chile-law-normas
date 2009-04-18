@@ -1,0 +1,15 @@
+RATIFICA EL ACUERDO Nº 44, DE 2009, DEL CONCEJO MUNICIPAL
+Macul, 1 de abril de 2009.- La Alcaldía de Macul decretó hoy lo siguiente:
+Núm. 526 Sección 1ª.- Vistos:
+1) La necesidad de elaborar los instrumentos de planificación denominados "Planos Seccionales", con el objeto de resolver la exacta aplicación de los Trazados Viales, Líneas Oficiales y Usos del Suelo, dispuestos en el Plan Regulador de Macul, en que para ello se requiere efectuar estos estudios más detallados.
+2) Lo dispuesto en la Ley General de Urbanismo y Construcciones en su Art. 46º y en la Ordenanza General de Urbanismo y Construcciones en su Art. 2.1.14., donde se fijan los procedimientos para la elaboración y aprobación de los Planos Seccionales.
+3) Lo dispuesto en el Plan Regulador Metropolitano de Santiago, aprobado por resolución Nº20 de fecha 06.10.94, en que se establecen los anchos mínimos entre líneas oficiales de calles Los Espinos y Santa Julia.
+4) El Ord. As. Urbana Nº034 de fecha 22.04.2008, mediante el cual la Dirección de Obras Municipales y la Unidad de Asesoría Urbana informan la necesidad de definir con exactitud las líneas oficiales, los perfiles de calles y pasajes y los usos de suelo en el terreno donde se construirá el CESFAM.
+5) El Decreto Alcaldicio Nº644 de fecha 23.04.2008, mediante el cual se aprueba la realización de los estudios de detalle para el área de la manzana comprendida entre pasaje Aucopujo por el Norte, calle Los Espinos por el Sur, calle Santa Julia por el Oriente y pasaje Lago Parinacota por el Poniente, para elaborar un Plano Seccional, en el cual se fijen los anchos de calles, las Líneas Oficiales y los Usos de Suelo exactos del terreno donde se emplaza el Área Verde y la Zona Residencial Densidad Baja (ZR-6) existentes.
+6) El oficio Ord. D.O.M. Nº1096 de fecha 05.12.2008, mediante el cual se remite a US. proposición de decreto que dispone la exposición al público de los estudios para el "Plano Seccional Manzana Los Espinos/Santa Julia/Aucopujo/Lago Parinacota".
+7) El decreto Nº1.853 de fecha 09.12.2008, que dispone la publicación de los avisos de prensa para informar la exposición al público por un período de 30 días del Plano Seccional a aprobar e informa del período de 15 días posteriores a dicha exposición para la formulación de observaciones.
+8) El Certificado de fecha 09.02.2009, de la Secretaría Municipal de Macul.
+9) El Ord. D.O.M. Nº0203 de fecha 20.02.2009, mediante el cual la Dirección de Obras Municipales solicita Acuerdo Municipal para la aprobación de los antecedentes del proyecto denominado "Plano Seccional Manzana Los Espinos/Santa Julia/Aucopujo/Lago Parinacota".
+10) El Acuerdo Nº44 tomado en Sesión Nº12, Ordinaria, del Concejo Municipal de fecha 10 de marzo de 2009, que aprueba en forma definitiva los Antecedentes del proyecto denominado "Plano Seccional Manzana Los Espinos/Santa Julia/Aucopujo/Lago Parinacota".
+Considerando: Las facultades que me confiere la ley Nº18.695, Orgánica Constitucional de Municipalidades del año 1988 y sus modificaciones,
+Decreto:
