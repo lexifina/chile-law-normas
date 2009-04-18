@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Hispanoamericana de Solidaridad", la cual podrá también utilizar la sigla "FHiS", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 4 de agosto de 2008, otorgada ante la Notario Público de Santiago, doña Antonieta Mendoza Escalas.
