@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Asociación Estratégica entre la República de Chile y la República Oriental del Uruguay, suscrito en Montevideo, Uruguay, el 7 de julio de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
