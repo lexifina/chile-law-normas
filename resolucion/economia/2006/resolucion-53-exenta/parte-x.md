@@ -40,4 +40,4 @@ Zona rural tipo 2:
 - FMIK : 8 veces al año;
 - TTIT : 42 horas al año;
 - TTIK : 27 horas al año.
-Artículo transitorio Los valores máximos de los índices de calidad de suministro de instalaciones que cumplan con las características de Zona Rural tipo 2 serán aplicados a todas aquellas instalaciones que han sido puestas en servicio con posterioridad a la fecha de publicación de la presente norma.
+Artículo transitorio. SUPRIMIDO.
