@@ -1,0 +1,1 @@
+Artículo único: Suprímase el Artículo Transitorio de la resolución ministerial exenta Nº53 del Ministerio de Economía, Fomento y Reconstrucción, de 23 de octubre de 2006, que establece la Norma Técnica sobre Definición de Ruralidad y Exigencias de Calidad de Servicio.
