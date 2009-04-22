@@ -1,0 +1,3 @@
+MODIFICA EL "SERVICIO OPCIONAL DE EMBALAJE " Y FIJA TARIFAS
+Núm. 40 exenta.- Santiago, 16 de abril de 2009.- Vistos: El DFL Nº10, de 1981 y el artículo Nº5 del decreto Nº642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el acuerdo Nº24/2009, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Séptima Ordinaria, del 7 de abril de 2009; la resolución Nº1.600/2008 de la Contraloría General de la República, y en uso de las facultades que me confieren la resolución Nº1 de 2002, y la resolución exenta Nº15 de 2006, ambas de la Empresa de Correos de Chile, dicto lo siguiente:
+Resolución:
