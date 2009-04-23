@@ -1,0 +1,8 @@
+FIJA DESLINDES DEL CAUCE DEL ESTERO CATRICO, REGIÓN DE LOS RÍOS
+Núm. 296 exento.- Santiago, 17 de abril de 2009.- Vistos: Estos antecedentes, lo solicitado por la Secretaría Regional Ministerial de Bienes Nacionales de la Región de Los Ríos, mediante oficio Nº3065, de 17 de diciembre de 2008; lo informado por la División de Bienes Nacionales, en oficio Nº127, de 16 de febrero de 2009; por la Dirección de Obras Hidráulicas, en oficio Nº2797, de 17 de junio de 2008, y la autorización otorgada por el Ministro de Bienes Nacionales (S), mediante oficio GABM Nº75, de 26 de febrero de 2009, de su Jefe de Gabinete (S); en virtud de lo dispuesto en el D.S. Nº609, de 1978, del Ministerio de Tierras y Colonización; el D.L. Nº1.939, de 1977, y sus modificaciones; el D.S. Nº19, de 2001, del Ministerio Secretaría General de la Presidencia y sus modificaciones; la ley Nº19.525, y la resolución Nº1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que el Estero Catrico constituye el drenaje natural de las aguas permanentes y de las que siguen a las precipitaciones que se producen en el área que comprende los barrios bajos de Valdivia;
+Que el cauce natural del estero antes singularizado ha sido sustituido en algunos tramos por tuberías de hormigón y en otros invadido con rellenos y construcciones;
+Que existen los fundamentos técnicos para delimitar la faja mínima necesaria para que el estero escurra y se le pueda mantener de manera eficiente;
+Que es función de la Dirección de Obras Hidráulicas, del Ministerio de Obras Públicas, diseñar las obras necesarias para evacuar las aguas de sectores urbanos, evitando riesgos y pérdidas a la población, y habiendo sido oída previamente la señalada Dirección,
+Decreto:
