@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Exposición del Sector Lácteo, Chilelacteo 2009, organizada por la Federación Nacional de Productores de Leche, Fedeleche, F.G., que tendrá lugar en la ciudad de Valdivia, X Región, entre los días 18 y 19 de junio de 2009, ambas fechas inclusive.
+2.- Se deja constancia que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº11.534.
