@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha y por el plazo legal de tres años, al Coronel de Ejército, don Ian Mackinnon Dalhlgren, como representante del Ministerio de Defensa Nacional ante el Consejo de Monumentos Nacionales.
