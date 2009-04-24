@@ -1,0 +1,11 @@
+PROMULGA "PLAN REGULADOR COMUNAL DE LEBU"
+Núm. 139.- Concepción, 17 de noviembre de 2008.
+Considerando:
+1) El proyecto de Plan Regulador Comunal de Lebu que consta de la Memoria Explicativa, el Estudio de Factibilidad Sanitaria, la Ordenanza Local y el Plano PRCLB-01, confeccionado a escala 1:5.000 por la Municipalidad de Lebu.
+2) Resolución Exenta Nº 106 del 18 de Abril de 2007 de la Comisión Regional del Medio Ambiente que califica ambientalmente favorable el proyecto del Plan Regulador Comunal de Lebu.
+3) Acta de Sesión del Concejo Municipal Nº 15 de fecha 23 de Abril de 2008 en la cual se aprueba el proyecto de Plan Regulador Comunal de Lebu.
+4) El Ord. Nº 543 del 01 Julio del 2008 de Alcalde de Lebu a Secretario Regional Ministerial de Vivienda y Urbanismo, que envía para Informe favorable el expediente de Plan Regulador Comunal.
+5) El Ord. Nº 1.713 de 07 de Agosto de 2008 del Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, a Intendenta Regional, que acompaña el Informe Técnico favorable y el expediente Técnico y Administrativo del Plan Regulador Comunal de Lebu.
+6) Certificado Nº 2496/e4 de fecha 26 de Septiembre del 2008 extendido por la Secretaria Ejecutiva y Ministro de Fe del Consejo de Gobierno Regional, mediante el cual se acredita que en Sesión Extraordinaria Nº 04 de fecha 16/09/2008 el Consejo de Gobierno de la Región del Bío Bío aprobó por la unanimidad de la sala el proyecto "Plan Regulador Comunal de Lebu".
+Vistos: Lo dispuesto en la Ley Nº 18.695 de 1988 Orgánica Constitucional de Municipalidades y sus modificaciones posteriores; lo dispuesto en el artículo 43 del DFL Nº 458 (V y U) de 1976 Ley General de Urbanismo y Construcciones; en los artículos 2.1.10 al 2.1.11 del D.S. Nº 47 (V y U) de 1992 Ordenanza General de Urbanismo y Construcciones, modificado por el D.S. Nº 75 (V y U) de 2001, por el D.S. Nº 217 (V y U) de 2001 y por el D.S. Nº 33 (V y U) de 2002; en los artículos 1º y 2º de la Ley Nº 19.778 de 2001 que modificó la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional, en materia de planes reguladores; y lo dispuesto en la Resolución Nº 520 de 1996 de la Contraloría General de la República.
+Resuelvo:
