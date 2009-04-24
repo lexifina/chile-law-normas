@@ -1,0 +1,2 @@
+1.- Encomiéndase al Gobierno Regional de la Región del Bío Bío pagar las publicaciones en el Diario Oficial de la Ordenanza de los Planes Reguladores Comunales de Lebu y Ñiquén con su Resolución de Promulgación. Lo anterior a fin de difundir la promulgación de los Planes Reguladores Comunales y cumplir con la legislación vigente de manera de lograr que los instrumentos de planificación entren en vigencia.
+2.- Impútese el gasto que demande la presente Resolución a las Identificaciones Presupuestarias: 05-68-02-31-03-001, Código BIP 30087308-0 y 30087310-0.
