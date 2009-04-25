@@ -1,0 +1,1 @@
+Artículo 2°. Un 50% de los derechos del Contrato del Bloque Dorado-Riquelme corresponderán a ENAP, el otro 50% corresponderá a la empresa Methanex. ENAP y Methanex constituirán el Contratista del Bloque Dorado-Riquelme.

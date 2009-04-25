@@ -1,0 +1,1 @@
+Artículo 1º. Las partes del Contrato serán el Estado de Chile, representado por el Ministro de Minería, por una parte, y por la otra el Contratista, integrado por la Empresa Nacional del Petróleo (ENAP) y la empresa Methanex Chile S.A., en adelante Methanex.
