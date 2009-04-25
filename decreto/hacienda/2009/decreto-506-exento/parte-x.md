@@ -1,0 +1,1 @@
+Amplíase, con los siguientes profesionales, la lista de peritos para la XV Región Arica y Parinacota, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio.
