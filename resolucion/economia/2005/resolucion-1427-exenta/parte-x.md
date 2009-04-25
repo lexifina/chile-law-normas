@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.427, de 12 de mayo de 2005, de esta Subsecretaría, apruébase el proyecto de manejo y explotación de recursos bentónicos del área de manejo correspondiente al sector denominado Camarones, I Región, individualizada en el artículo 1º Nº 5 del D. S.
-Nº 210 de 1998, modificado mediante D. S. Nº 69 de 2001, ambos del Ministerio de Economía, Fomento y Reconstrucción, presentado por el SINDICATO DE TRABAJADORES INDEPENDIENTES DE BUZOS MARISCADORES Y ASISTENTES DE BUZOS Y RAMOS SIMILARES DE CALETA CAMARONES.
