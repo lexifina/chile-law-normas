@@ -1,0 +1,1 @@
+Artículo 5° transitorio.- El mayor gasto que se derive de la aplicación de esta ley durante el año 2009 se financiará con cargo a los ingresos propios que genere el Servicio de Registro Civil e Identificación.".
