@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, a la empresa Vector S.A., R.U.T. N°76.845.970-32, con domicilio en calle Miraflores Nº178, piso 10, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio del servicio, autorizados en virtud del Decreto Supremo N°894 de 2008, del Ministerio de Transportes y Telecomunicaciones, como a continuación se indica.
+VER DIARIO OFICIAL DE 27.04.2009, PÁGINA 12.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+3. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones
