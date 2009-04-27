@@ -1,0 +1,3 @@
+FIJA FACTORES A LOS TRAMOS DE PILOTAJES DE SENOS Y ESTEROS QUE INDICA
+Núm. 12.100/24 Vrs. exenta.- Valparaíso, 20 de abril de 2009.- Visto: Lo dispuesto en los artículos 308 letra f) y 809, del Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante, aprobado por D.S. (M) Nº 427, del 25 de junio de 1979; la resolución D.G.T.M. y M.M. ordinario Nº 12.600/212 Vrs., del 16 de marzo de 2009, y considerando que existe la cartografía adecuada, la cual satisface los requerimientos de las agencias marítimas y armadores, para que sus naves de turismo puedan acceder a lugares de interés, adicionales a los ya indicados en la resolución precitada,
+Resuelvo:
