@@ -1,0 +1,1 @@
+Desde el 30 de marzo al 4 de abril de 2009, y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación, con el título de Vicepresidente de la República, el señor Ministro de Hacienda, don Andrés Velasco Brañes.
