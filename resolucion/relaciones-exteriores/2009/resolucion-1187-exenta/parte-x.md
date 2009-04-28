@@ -1,0 +1,6 @@
+I.- Modifícase el numeral II, de la resolución afecta Nº 105, del 29 de mayo de 2007 , tomada de razón por la Contraloría General de la República el 12 de julio de 2007, en el sentido de fijar el siguiente nuevo orden de subrogación del cargo de Director grado 3º EUR, de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales, desempeñado por don Rodrigo Contreras Álvarez (RUT 8.186.161-7), quien ejerce la Jefatura de la Dirección de Asuntos Económicos Multilaterales:
+(a) Ana Novik Assael (RUT 9.383.629-4), funcionaria a contrata asimilada a grado 4º E.U.R. de la Planta de Profesionales del Servicio.
+(b) Álvaro Espinoza Soto (RUT 7.047.947-K), funcionario a contrata asimilado a grado 4º E.U.R. de a Planta de Profesionales del Servicio.
+(c) Carolina Belmar Gamboa (RUT 12.265.671-3), funcionaria a contrata asimilada a grado 4º E.U.R. de la Planta de Profesionales del Servicio.
+II.- Elimínese el numeral IV de la resolución ya referida, que señala el orden de subrogación del cargo de Director Suplente grado 3 EUR, de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales.
+III.- Por razones impostergables de buen servicio, esta resolución comenzará a regir a contar del 28 de abril de 2009.
