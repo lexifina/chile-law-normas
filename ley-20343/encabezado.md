@@ -1,0 +1,4 @@
+LEY NÚM. 20.343
+MODIFICA DISTINTOS CUERPOS LEGALES CON EL OBJETO DE MEJORAR LAS CONDICIONES DE FINANCIAMIENTO PARA PERSONAS Y EMPRESAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
