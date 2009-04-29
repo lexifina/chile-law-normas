@@ -1,0 +1,6 @@
+ADJUDICA CONCESIÓN ONEROSA DIRECTA, DE INMUEBLES FISCALES EN LA REGIÓN DE ANTOFAGASTA, A LA SOCIEDAD "NEWCOAL GENERACIÓN S.A."
+Núm. 282 exento.- Santiago, 8 de abril de 2009.- Considerando:
+Que la sociedad "Newcoal Generación S.A." ha solicitado la concesión onerosa, por un plazo de cincuenta años, del inmueble que más adelante se singulariza, para la ejecución de un proyecto industrial denominado Central Kelar, consistente en la instalación de una Central Termoeléctrica a Carbón, destinada a proveer de energía eléctrica a las actuales y futuras operaciones de la gran minería y contribuir a dar estabilidad y seguridad al abastecimiento de energía eléctrica del Sistema Interconectado del Norte Grande, SING, la que será emplazada en terrenos aledaños que adquirirá al Fisco, así como en el terreno objeto de la presente concesión, en el que se instalarán las obras de apoyo al muelle contemplado en el proyecto energético;
+Que el Ministerio de Bienes Nacionales ha estimado otorgar la presente concesión onerosa en forma directa y por un plazo de 40 (cuarenta) años, atendido el objetivo del proyecto que ejecutará la adjudicataria en los terrenos fiscales;
+Que el Consejo Regional de Antofagasta determinó recomendar favorablemente la concesión de uso oneroso solicitada,
+Decreto:
