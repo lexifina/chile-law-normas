@@ -1,0 +1,1 @@
+Resolución (M) 1.793, de 31/12/2008, modificó Res. (M) 1.047/2006, de la siguiente forma: Superficie 2,73 hás.; coordenadas geográficas Plano DPC-309, 1ª Edición 2006 (Datum WGS-84) Vértice A Lat. 43°01'36,32" S. Long. 72°47'07,37" W. Vértice B Lat. 43°01'43,88" S. Long. 72°47'00,00" W. Vértice C Lat. 43°01'44,63" S. Long. 72°47'09,63" W.
