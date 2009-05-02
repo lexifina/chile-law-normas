@@ -5,17 +5,29 @@ Los excesos en que haya incurrido cada una de las organizaciones de pescadores a
 2.- Para efectos de computar adecuadamente las capturas autorizadas, el Servicio Nacional de Pesca deberá dividir por el factor 0,9 las toneladas desembarcadas de merluza del sur que se encuentren enteras evisceradas.
 Asimismo, para fines de determinar la materia prima de merluza del sur en relación a sus productos derivados, se utilizarán los factores de conversión que establezca el Servicio Nacional de Pesca para estos efectos.
 3.- Las actividades extractivas de las organizaciones sometidas al Régimen Artesanal de Extracción, antes individualizadas, durante el año 2009, se efectuarán en las siguientes fechas:
-VER DIARIO OFICIAL DE 09.01.2009, PÁGINA 23
+VER DIARIO OFICIAL DE 09.01.2009, PÁGINA 23.
 4.- Las fracciones asignadas a cada organización de pescadores artesanales se regirán por las siguientes reglas:
 a) En el caso que la fracción mensual sea extraída antes del período autorizado, se deberán suspender las actividades extractivas sobre Merluza del sur, respecto de la organización.
 b) Las fechas de suspensión de las faenas de captura serán determinadas por el Servicio Nacional de Pesca e informadas oportunamente a los interesados.
 c) Los excesos en la extracción de la fracción autorizada, se descontarán de la fracción autorizada para el período siguiente. Los remanentes no capturados acrecerán a la fracción autorizada para el período siguiente. La organización a través de sus representantes legales podrá solicitar al Director Regional de Pesca la factibilidad de operar con cargo a la cuota autorizada al período siguiente, quedando inhabilitado de operar en dicho período.
 El Servicio Nacional de Pesca, previo al inicio de las actividades extractivas de cada mes, comunicará oportunamente a los interesados, la nómina de organizaciones habilitadas para efectuar operaciones de pesca en el respectivo mes y las toneladas autorizadas conforme la aplicación de las reglas de descuento y acrecimiento antes señaladas y las contenidas en el inciso final del numeral 1º de la presente resolución.
 Las reglas antes señaladas se aplicarán, en la flota respectiva, a la cuota residual asignada a los pescadores artesanales que no se encuentren afiliados a las organizaciones de pescadores artesanales individualizadas en la presente resolución.
+5.- Las organizaciones de pescadores artesanales interesadas en efectuar modificaciones en la distribución anual de la fracción artesanal de la cuota de conformidad con lo dispuesto en el artículo 17 del D.S. Nº296 de 2004, del Ministerio de Economía, Fomento y Reconstrucción, deberán adjuntar los siguientes documentos:
+a) Carta suscrita por la directiva de la organización que solicita la modificación (el traspaso) de su asignación. En caso que algún miembro de la directiva no pudiere o no quisiere firmar dicha solicitud, se dejará constancia de dicha circunstancia por el secretario de la misma organización.
+b) La solicitud podrá fundarse en un cambio de disponibilidad del recurso o en eventos oceanográficos, climáticos, biológicos o ambientales que afecten a la pesquería u otros motivos debidamente justificados. En ningún caso la modificación podrá implicar un aumento de la fracción de la cuota artesanal de la pesquería.
+c) Certificado de vigencia de la organización y de su directiva.
+d) Acta de la asamblea, con presencia de Ministro de Fe, en que conste la aprobación de la petición por la mayoría absoluta de los asociados inscritos en la respectiva pesquería.
+e) La carta solicitud como el acta de asamblea deberán señalar expresamente la organización que recibe la asignación.
+Las organizaciones beneficiarias de la asignación deberán, asimismo, cumplir con las exigencias establecidas de las letras a), b) c) y d) anteriores.
+Las solicitudes deberán presentarse ante la Dirección Regional de Pesca de la XI Región, quien las remitirá a la Subsecretaría de Pesca con la documentación respectiva. La Subsecretaría se pronunciará mediante resolución, previo informe técnico.
+En caso de aprobarse la solicitud, se le restará a la organización solicitante la cuota respectiva, la cual se asignará a la organización beneficiaria para el respectivo año calendario. La asignación de la organización beneficiaria se someterá a las reglas de descuento y acrecimiento establecidas en el numeral 4º.
+El descuento al interior de la organización que efectúa el traspaso como la reasignación al interior de la organización beneficiaria se realizarán conforme los coeficientes de asignación individual de cada pescador artesanal.
+Las modificaciones a las asignaciones se harán con independencia de las consultoras a cargo de los mecanismos de control del Régimen Artesanal de Extracción.
+Las organizaciones que se sometan al procedimiento establecido en el presente numeral no podrán efectuar cambios en la composición de las organizaciones artesanales a que se refiere el numeral 6º.
 6.- Los cambios en la composición de las organizaciones de pescadores artesanales sometidas al Régimen Artesanal de Extracción deberán comunicarse a la Dirección Regional de Pesca de la XI Región, adjuntando la documentación respectiva, y se someterán a las siguientes reglas:
 a) El coeficiente individual del pescador artesanal y su captura acumulada en el período enero de 2009 y la fecha en que se autorice el cambio, serán traspasados íntegramente a la organización de destino a que se incorpora el pescador artesanal.
 b) El Servicio Nacional de Pesca, a través de la Dirección Regional de Pesca de la XI Región, determinará las cuotas efectivas de las organizaciones de pescadores artesanales involucradas en el traspaso, conforme la regla anterior.
-VER DIARIO OFICIAL DE 09.01.2009, PÁGINA 23
+VER DIARIO OFICIAL DE 09.01.2009, PÁGINA 23.
 c) Las reglas antes señaladas se aplicarán también a aquellos pescadores artesanales que provengan o ingresen a la cuota residual, en virtud de los traspasos antes señalados.
 Los cambios a que se refiere el presente numeral deberán presentarse con la respectiva documentación hasta el 13 de marzo de 2009 y se harán efectivos a contar del 01 de abril de 2009.
 A la solicitud deberá acompañarse certificado de vigencia de la respectiva organización, con indicación de su directiva.
