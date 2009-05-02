@@ -1,0 +1,5 @@
+1.- Modificase la resolución Nº 01 de 2009, modificada mediante resoluciones exentas Nº 1207 y Nº 1274, ambas de 2009, de esta Subsecretaría de Pesca, en el sentido que a continuación se indica:
+a) Incrementar la cuota autorizada para el período septiembre a diciembre en 319,765 toneladas de Merluza del sur, las que se subdividirán en fracciones mensuales expresadas en kilos, de la siguiente manera:
+VER DIARIO OFICIAl de 02.05.2009, PÁGINA 13.
+b) Las cuotas señaladas se imputarán a la cuota de captura de Merluza del sur establecida para el área de aguas interiores, mediante decreto exento Nº 1675 de 2008, del Ministerio de Economia, Fomento y Reconstrucción, asignada a la XI Región.
+2.- La presente resolución podrá ser impugnada mediante la interposición del recurso de reposición contemplado en el artículo 59 de la ley 19.880, ante esta misma Subsecretaría y dentro del plazo de 5 días hábiles contados desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que correspondan de acuerdo con la normativa vigente.
