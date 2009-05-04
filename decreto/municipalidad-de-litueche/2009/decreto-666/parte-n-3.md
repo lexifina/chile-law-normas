@@ -1,0 +1,1 @@
+3.- Una vez publicada la presente ordenanza, el Director de Obras Municipales, dentro del plazo de treinta días, deberá dictar un reglamento para la aplicación de lo dispuesto en la letra b. del punto 1.2 y lo dispuesto en el punto 1.3, del artículo 1° de la ordenanza.
