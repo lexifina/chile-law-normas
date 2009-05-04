@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chilena contra el Hanta", pudiendo usar también el nombre de fantasía "FundHanta", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de julio y 30 de octubre de 2008, ambas otorgadas ante la Notaría Pública de Santiago, de don Juan Ricardo San Martín Urrejola.
