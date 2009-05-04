@@ -1,0 +1,3 @@
+1.- Derógase el decreto (V. y U.) Nº321, de 2009.
+2.- Establécese que a contar del 18 de marzo de 2009, en caso de ausencia o impedimento del Secretario Regional Ministerial de la X Región de Los Lagos, éste será subrogado en primer lugar por don Patricio Froilán Jiménez Ovalle, RUN 5.921.955-3, y en segundo lugar por don Guillermo Miguel Villegas Barrios, RUN 8.061.991-K, ambos Jefe de Departamento grado 5 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
