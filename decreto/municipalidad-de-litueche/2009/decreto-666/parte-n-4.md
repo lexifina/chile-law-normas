@@ -1,0 +1,1 @@
+4.- Las juntas de vecinos y demás organizaciones comunitarias estarán exentas del pago de todos los derechos municipales establecidos en la presente ordenanza, según lo dispuesto en el inciso primero del art. 29°, de la ley Nº19.418, sobre Juntas de Vecinos y demás Organizaciones Comunitarias.
