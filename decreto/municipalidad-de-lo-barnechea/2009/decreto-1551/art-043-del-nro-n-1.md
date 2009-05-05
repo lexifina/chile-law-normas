@@ -1,0 +1,1 @@
+Artículo 43. Se caducará definitivamente el permiso otorgado al comerciante que sea sorprendido en fraudes y/o negocios ilícitos y que denunciado por esto, sea condenado por sentencia ejecutoriada como autor, cómplice o encubridor.
