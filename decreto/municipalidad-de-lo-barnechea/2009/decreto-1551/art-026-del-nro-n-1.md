@@ -1,0 +1,1 @@
+Artículo 26. El ejercicio del comercio en ferias libres y ferias persa, podrá contar con ayudantes, no obstante el titular será responsable de que el personal a su cargo cumpla con las disposiciones establecidas en esta Ordenanza.
