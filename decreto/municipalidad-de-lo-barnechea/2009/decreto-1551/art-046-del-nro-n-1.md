@@ -1,0 +1,1 @@
+Artículo 46. Los comerciantes que se encuentren en mora en el pago de su patente y/o permiso, por dos semestres, serán sancionados con la caducidad del permiso. Igual sanción se aplicará en el evento de encontrarse impagos del convenio efectuado en su caso, para los derechos morosos, lo que será debidamente tramitado por el Deprartamento de Rentas.

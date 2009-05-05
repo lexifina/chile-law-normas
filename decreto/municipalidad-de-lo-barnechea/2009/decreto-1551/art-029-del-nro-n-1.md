@@ -1,0 +1,1 @@
+Artículo 29. Los rubros comprendidos en los números 1, 2, 3, 4 y 11, del artículo anterior, se expenderán única y exclusivamente en carros rodantes que cumplan con los requisitos establecidos en el artículo 10 de la presente Ordenanza y las disposiciones establecidas por la Seremi de Salud de la Región Metropolitana.

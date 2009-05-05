@@ -1,0 +1,8 @@
+Artículo 2. Para los efectos de la presente Ordenanza se entenderá por:
+a) "Zona de Feria": sector de la comuna cuya extensión y límites son definidos por el municipio mediante decreto alcaldicio, y en el cual se considera la instalación de baños químicos.
+b) "Ferias Libres" y/o "Ferias Persa": lugar en que se ejerza el comercio en la vía pública, en las condiciones señaladas en la presente Ordenanza, entre comerciantes de ferias libres y/o persas y consumidores.
+c) "Área complementaria de feria": fracción de la feria que será de uso común de los comerciantes, y que contará con baños químicos financiados por todos ellos, de acuerdo a las disposiciones legales vigentes.
+d) "Feriante" o "Comerciante de Ferias Libres" o "Comerciante de Feria Persa": la persona natural y/o jurídica que, amparada por la correspondiente patente municipal, ejerce su actividad en un local de una feria libre o feria persa.
+e) "Local de feria libre": fracción territorial de una feria que se asigna en virtud de un permiso precario.
+f) "Agrupación de Comerciantes de Feria Libre o Feria Persa": persona jurídica que conforman todos o parte de los comerciantes de una feria libre o feria persa, que puede adoptar la forma de una asociación gremial o un sindicato de trabajadores independientes. En ningún caso podrá constituirse como organización comunitaria funcional.
+Dichas agrupaciones podrán celebrar contratos y convenios con entidades públicas y privadas, que digan relación con acciones de capacitación, promoción del empleo, de fomento productivo y de información de interés común en el ámbito local que pueden realizar las entidades edilicias, ya sea directamente, o con otros órganos de la Administración del Estado.
