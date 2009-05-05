@@ -1,0 +1,1 @@
+Artículo 47. La Dirección de Administración y Finanzas de la Municipalidad, comunicará a las municipalidades de la Región Metropolitana las suspensiones o cancelaciones de patentes y permisos que se decreten, con arreglo a las disposiciones del presente título, para los fines que corresponda.

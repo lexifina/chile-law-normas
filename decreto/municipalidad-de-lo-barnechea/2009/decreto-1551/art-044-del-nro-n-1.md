@@ -1,0 +1,2 @@
+Artículo 44. No se otorgará renovación de patente ni permiso al comerciante que agrediere física o verbalmente a inspectores municipales, dirigentes y/o Carabineros habiendo sido sancionado por esta infracción por el Juzgado de Policía Local, Tribunal Oral o de Garantía, o por la Justicia Militar.
+Lo anterior, sin perjuicio de las acciones legales pertinentes que el funcionario realice a título personal.
