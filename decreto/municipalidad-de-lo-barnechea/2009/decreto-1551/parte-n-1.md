@@ -1,0 +1,2 @@
+1) Apruébase la siguiente "Ordenanza para la regulación de ferias libres y de ferias persa de la comuna de Lo Barnechea", la cual entrará en vigencia a partir de la publicación del presente decreto en el Diario Oficial y/o en cualquier otro medio impreso de circulación regional y será aplicable en todo el territorio comunal.
+ORDENANZA LOCAL SOBRE FERIAS LIBRES Y FERIAS PERSA DE LA COMUNA DE LO BARNECHEA

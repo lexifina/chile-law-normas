@@ -1,0 +1,1 @@
+Artículo 33. Cada feria deberá contar con 2 baños químicos (hombres/mujeres) cada 10 puestos instalados. El costo de estos baños será prorrateado entre todos los comerciantes de la feria y su pago será obligatorio. Su incumplimiento importará una causal de caducidad de la patente comercial.

@@ -1,0 +1,1 @@
+Artículo 5. Los lugares destinados a feria deberán estar alejados de cualquier foco de insalubridad ambiental, preferentemente pavimentados, debidamente aislados, y cumplir con todos los requisitos sanitarios establecidos en la presente Ordenanza y la normativa vigente, especialmente el Código Sanitario libro X, y el Reglamento Sanitario de Alimentos.

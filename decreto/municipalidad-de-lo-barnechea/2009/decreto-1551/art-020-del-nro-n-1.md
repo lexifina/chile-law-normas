@@ -1,0 +1,1 @@
+Artículo 20. El otorgamiento de nuevas autorizaciones para el ejercicio de este comercio, estará condicionado al cumplimiento de los procedimientos establecidos en la presente Ordenanza, teniendo como elementos esenciales de prioridad: la disponibilidad de puestos existentes y el orden de ingreso de la postulación.
