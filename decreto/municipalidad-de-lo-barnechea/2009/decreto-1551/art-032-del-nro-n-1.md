@@ -1,0 +1,2 @@
+Artículo 32. El color de los uniformes deberá corresponder a un mismo color por feria y será obligatorio para todas las personas que trabajen en ella. El color a usar en el uniforme establecido, será acordado por la organización o Agrupación de Comerciantes de Feria Libre o Feria Persa, y deberá ser acatada por la totalidad de los feriantes.
+Para los comerciantes contemplados en los números 1, 2, 3, 4 y 11 del artículo 28 de la presente ordenanza, los uniformes deberán ser de color blanco.

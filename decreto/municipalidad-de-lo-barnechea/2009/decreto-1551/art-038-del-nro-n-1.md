@@ -1,0 +1,1 @@
+Artículo 38. El Departamento de Rentas, individualizará a todos los feriantes y mantendrá el rol respectivo. Asimismo, anotará las modificaciones que fueren procedentes y las observaciones y sanciones que se hubieren aplicado en cada inspección efectuada por el municipio y que conste en el Libro de Inspección de la feria.
