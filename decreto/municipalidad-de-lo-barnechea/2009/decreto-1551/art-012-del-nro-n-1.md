@@ -1,0 +1,1 @@
+Artículo 12. En el evento de presentarse alguna vacante, el Departamento de Rentas Municipales dispondrá de dicho puesto para que sea ocupado por un nuevo comerciante. La vacante podrá ser cubierta mediante los mecanismos de postulación establecidos en la presente Ordenanza.

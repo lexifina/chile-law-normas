@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA PARA REGULACIÓN DE FERIAS LIBRES Y DE FERIAS PERSA
+Núm. 1.551.- Lo Barnechea, 27 de abril de 2009.- Vistos y teniendo presente: La necesidad de regular el funcionamiento de las ferias libres y ferias persas que se ubican y ejercen comercio en la comuna de Lo Barnechea; el acuerdo Nº2.883, adoptado en sesión ordinaria Nº643 del Concejo Municipal, de fecha 16 de abril de 2009; lo dispuesto en los artículos 5º, 65 letra j), y 82 de la ley 18.695, Orgánica Constitucional de Municipalidades; y en uso de las facultades que me confieren los artículos 56 y 63 letra i) de la citada ley,
+Decreto:

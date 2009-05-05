@@ -1,0 +1,1 @@
+Artículo 40. Los inspectores municipales cursarán citaciones o partes ante el Juzgado de Policía Local competente, por el incumplimiento a las disposiciones de la presente Ordenanza, levantando acta circunstanciada. Copia de esta acta quedará en poder del infractor.
