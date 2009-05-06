@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Interdisciplinario de Neurociencia de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de agosto y 12 de diciembre de 2008, otorgadas ante los Notarios Públicos de Valparaíso don Luis Enrique Fischer Yávar, la primera, y de Santiago don Humberto Santelices Narducci, la segunda.
