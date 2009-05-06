@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Comunidad Terapéutica Plenitud", que podrá usar también el nombre de "O.N.G. Plenitud", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº124, con fecha 28 de marzo de 2008 y las escrituras públicas de fechas 26 de noviembre y 11 de diciembre de 2008, ante los Notarios Públicos de Santiago, don Clovis Toro Campos, el primero y la segunda y de San Miguel, don Gonzalo Hurtado Peralta, la tercera.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
