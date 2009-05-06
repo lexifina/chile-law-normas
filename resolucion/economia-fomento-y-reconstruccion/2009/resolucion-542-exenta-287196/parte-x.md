@@ -6,9 +6,9 @@ VER DIARIO OFICIAL DE 13.02.2009 PAGINAS 10 Y 11.
 Los porcentajes antes indicados sólo serán modificados por efecto de las variaciones que experimenten las organizaciones de pescadores artesanales en su composición, las que serán consideradas en la distribución del año calendario siguiente, de conformidad con lo dispuesto en el artículo 13 del D.S. Nº296 de 2004, citado en Visto.
 2.- De conformidad con lo dispuesto en el numeral anterior, la distribución para el año 2009 será la siguiente:
 A) Pesquería artesanal de Anchoveta
-VER DIARIO OFICIAL DE 13.02.2009 PAGINA 11.
+VER DIARIO OFICIAL DE 13.02.2009, PAGINA 11
 B) Pesquería artesanal de Sardina común
-VER DIARIO OFICIAL DE 13.02.2009 PAGINA 12.
+VER DIARIO OFICIAL DE 13.02.2009, PAGINA 11
 3.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta y Sardina común, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 4.- La cuota asignada a cada organización, conforme al numeral 1.- de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 5.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 2º de la presente resolución se regirán por las siguientes reglas:
