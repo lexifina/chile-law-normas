@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Río Hurtado", con domicilio en la provincia de Limarí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº838, con fecha 8 de junio de 2007, ante el Notario Público de Ovalle, don Eugenio Jiménez Larraín, y la escritura pública fecha de 3 de febrero de 2009, otorgada ante la Notaría Pública de Ovalle, de don Rodrigo Cabrera Albarrán.
