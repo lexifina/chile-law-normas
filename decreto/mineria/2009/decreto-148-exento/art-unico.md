@@ -1,0 +1,1 @@
+Artículo único: Deniégase la concesión de exploración de energía geotérmica denominada "Puchuldiza 24" presentada por doña Teresa Elena Rivera Noemí, singularizada en el considerando 1º del presente Decreto Supremo.
