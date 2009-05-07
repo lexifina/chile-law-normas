@@ -1,0 +1,4 @@
+ORDENA MEDIDAS A TOMAR PARA PREVENIR RIESGOS DE INUNDACIONES DURANTE EL PERÍODO DE LLUVIAS
+Núm. 520 exenta.- Santiago, 30 de abril de 2009.- Vistos: La resolución D.G.A. R.M. Nº 204, de 26 de junio de 1984; lo establecido en la resolución Nº 55, de 24 de enero de 1992, de la Contraloría General de la República; lo dispuesto en los artículos 38, 304, 305 y 306 del Código de Aguas; las atribuciones que me confiere la resolución D.G.A. Nº 2.079, de 21 de agosto de 2008, y
+Considerando: Que de acuerdo con lo dispuesto en el artículo 304 del Código de Aguas es necesario establecer las medidas de seguridad que deben adoptar los respectivos usuarios de canales que puedan verse afectados por grandes avenidas y condiciones en que dichos canales podrán funcionar durante los periodos en que existe el peligro de que se produzcan en dichas avenidas, para garantizar la seguridad de las personas y los bienes de terceros que puedan ser afectados,
+Resuelvo:
