@@ -1,0 +1,2 @@
+Artículo único: Promúlgase el Acuerdo de Libre Comercio entre Chile y Colombia, el cual constituye un Protocolo Adicional al ACE 24, suscrito, en Santiago, el 27 de noviembre de 2006; cúmplase y publíquese en el Diario Oficial copia autorizada del Acuerdo de Libre Comercio.
+La Nota Explicativa al Anexo I; el Anexo I Chile; el Anexo I Colombia; la Nota Explicativa al Anexo II; el Anexo II Chile y el Anexo II Colombia del Acuerdo de Libre Comercio entre Chile y Colombia, se publicarán en la forma establecida en la Ley 18.158.
