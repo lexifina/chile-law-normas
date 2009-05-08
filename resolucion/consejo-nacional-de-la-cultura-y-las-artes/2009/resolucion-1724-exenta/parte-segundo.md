@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la consejera designada en el párrafo precedente durará en el cargo el tiempo que faltare para completar el periodo para el cual fue designado su antecesor, don Sebastián Barros Cerda.
