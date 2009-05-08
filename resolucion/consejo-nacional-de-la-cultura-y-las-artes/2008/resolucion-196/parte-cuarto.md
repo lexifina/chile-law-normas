@@ -5,7 +5,8 @@ a) En la Subdirección Nacional:
 3) Prórroga de las Contratas;
 4) Promoción y ascenso;
 5) Autorizar, suscribir y aprobar todos los actos administrativos y contratos para el suministro de bienes muebles y provisión de servicios necesarios para el desarrollo de las funciones del Consejo Nacional de la Cultura y las Artes efectuadas a través de cualesquiera de los mecanismos de contratación contemplados en la ley Nº 19.886 y su Reglamento, respecto de contrataciones cuya cuantía sea superior a 200 UTM y no exceda de 1.000 UTM.
-6) Autorizar y aprobar convenios de ejecución de proyectos de los Fondos Concursables administrados por el Consejo Nacional de la Cultura y las Artes;
+6) Autorizar y aprobar convenios de ejecución de
+proyectos de los Fondos Concursables administrados por el Consejo Nacional de la Cultura y las Artes;
 7) Designación en comisión de servicio;
 8) Autorización para programación y pago de trabajos extraordinarios, y
 9) Deducciones de remuneraciones de acuerdo al inciso 2º del artículo 91 de la ley 18.834, sobre Estatuto Administrativo.
@@ -30,6 +31,5 @@ c) En la jefatura del Departamento de Recursos Humanos creado por la presente re
 profesionales;
 16) Reconocimiento de asignación profesional;
 17) Reconocimiento de asignación por antigüedad;
-18) Reconocimiento de asignación por cambio de resi-
-dencia, y
+18) Reconocimiento de asignación por cambio de residencia, y
 19) Reconocimiento de asignación de vivienda fiscal.
