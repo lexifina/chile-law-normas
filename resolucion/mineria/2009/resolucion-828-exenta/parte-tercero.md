@@ -1,0 +1,1 @@
+Artículo Tercero: La reserva declarada en el artículo anterior durará hasta la publicación en el Diario Oficial del acto administrativo que se pronuncie acerca del resultado final de la Licitación Pública para el otorgamiento de las Concesiones de Exploración de Energía Geotérmica denominadas "Puchuldiza Sur 1" y "Puchuldiza Sur 2".
