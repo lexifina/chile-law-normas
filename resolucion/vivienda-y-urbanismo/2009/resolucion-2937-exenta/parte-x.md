@@ -1,0 +1,21 @@
+1.- Llámase a postulación a proyectos de las regiones señaladas en el punto resolutivo 2 de la presente resolución, para el otorgamiento de subsidios habitacionales destinados al acondicionamiento térmico de la vivienda conforme al Título II del Programa de Protección del Patrimonio Familiar, Mejoramiento de la Vivienda, regulado por el D.S. Nº 255 (V. y U.), de 2006, y sus modificaciones, para seleccionar mensualmente proyectos que cuenten con Certificado de Calificación hasta el último día hábil de cada mes del año 2009, a partir del mes de mayo y hasta el mes de noviembre.
+2.- Los recursos asignados para la selección de los proyectos postulantes en los concursos establecidos en el resuelvo número 1 de esta resolución se distribuyen regionalmente, según el siguiente cuadro:
+VER DIARIO OFICIAL DE 09.05.2009, PÁGINA 10.
+3.- Para participar en un proceso de selección las personas interesadas deberán acreditar haber enterado el ahorro mínimo exigido para el Título II y haber sido encuestados con Ficha de Protección Social.
+4.- Los proyectos deberán ingresarse en las Oficinas de Partes del SERVIU correspondiente a la región en la que se postula o de sus Delegaciones Provinciales, según proceda.
+5.- En cada selección mensual el número de proyectos seleccionados alcanzará hasta el número de subsidios susceptibles de financiar con los recursos disponibles de cada región según lo indicado en el punto 2 de la presente resolución, incluidos los servicios de asistencia técnica que correspondan.
+6.- Los puntajes de corte para el Título II y el procedimiento de su cálculo, serán determinados conforme a lo establecido en la resolución exenta N° 7.080 (V. y U.), de 2008.
+7.- Se definen los siguientes puntajes adicionales que se sumarán a los puntajes definidos para el Título II, y que serán aplicados a los proyectos presentados a cada una de las selecciones de este llamado:
+a) Porcentaje de recursos del subsidio utilizados en partidas asociados al acondicionamiento térmico de la vivienda, tales como aislación térmica, barreras de vapor y humedad, revestimientos interiores y exteriores, marcos de ventanas, superficie vidriada, entre otras:
+50% = 0 puntos
+60% = 12 puntos
+70% = 24 puntos
+80% = 36 puntos
+90% = 48 puntos
+100% = 60 puntos
+b) Porcentaje de disminución del valor de transmitancia térmica (U) para cada elemento vertical de la envolvente (muros), según zona térmica:
+Disminución del 10% respecto del valor máximo U indicado para la zona térmica: 15 puntos
+Disminución del 20% respecto del valor máximo U indicado para la zona térmica: 30 puntos
+VER DIARIO OFICIAL DE 09.05.2009, PÁGINA 10.
+c) Proyectos que para cumplir con el artículo 4.1.10. o como parte del mejoramiento de la vivienda, incorporen Doble Vidriado Hermético en más de un 50% de su superficie vidriada: 30 puntos.
+8.- Mediante resoluciones del Ministro de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los postulantes seleccionados y los respectivos proyectos. La difusión de dichas nóminas se realizará por los SERVIU en los términos previstos en el D.S. N° 255 (V. y U.), de 2006.
