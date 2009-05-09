@@ -1,0 +1,1 @@
+Artículo Primero: Rechácese la solicitud de acceso a la información pública Folio AS001W0000001, formulada por doña Andrea Petermann Reifschneider, individualizada en el considerando 1º de la presente resolución.
