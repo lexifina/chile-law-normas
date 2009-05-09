@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural de Campeones y Cuequeros de Chile", que podrá usar también el nombre de "Círculo de Campeones y Cuequeros de Chile", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de abril de 2008 y 26 de enero de 2009, otorgadas ante el Notario Público de Iquique, don Carlos Ernesto Vila Molina.
