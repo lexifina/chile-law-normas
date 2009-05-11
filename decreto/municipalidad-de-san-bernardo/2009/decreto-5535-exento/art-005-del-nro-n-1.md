@@ -1,0 +1,1 @@
+Artículo 5º: Los permisos de ocupación de Bien Nacional de Uso Público que no sean pagados en su oportunidad, serán dejados sin efecto por resolución del Alcalde, de conformidad con el artículo Nº63 de la Ley Orgánica Constitucional de Municipalidades.

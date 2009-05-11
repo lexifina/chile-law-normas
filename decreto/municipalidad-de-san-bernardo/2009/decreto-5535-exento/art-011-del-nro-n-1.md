@@ -1,0 +1,1 @@
+Artículo 11º: La Dirección de Administración y Finanzas, a través del departamento de Rentas, sobre la base del Decreto Alcaldicio que otorgue el permiso de ocupación de Bien Nacional de Uso Público, concederá la patente comercial, cuando corresponda, procediendo a su enrolamiento.
