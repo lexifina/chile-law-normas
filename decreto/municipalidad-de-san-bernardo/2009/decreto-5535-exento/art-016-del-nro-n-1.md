@@ -1,0 +1,1 @@
+Artículo 16º: Prohíbase al comerciante estacionado autorizado, el cambio de giro y ubicación geográfica. En casos calificados, el Alcalde podrá autorizar dicho cambio, previo informe fundamentado de la Dirección de Administración y Finanzas y la Dirección de Obras Municipales.
