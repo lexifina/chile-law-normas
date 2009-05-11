@@ -1,0 +1,4 @@
+ESTABLECE PLAZO DE VIGENCIA DEL CERTIFICADO DE INSCRIPCIÓN EN EL REGISTRO NACIONAL DE TRANSPORTE PÚBLICO DE PASAJEROS
+Núm. 148 exenta.- Valdivia, 8 de abril de 2009.- Visto: La ley Nº19.040, el artículo 3º del decreto supremo Nº212, de 1992, modificada por el DS Nº56, de 2003, el DS Nº212/92, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes y las demás normativas que resulten aplicables,
+Considerando: Que, resulta conveniente ejercer la potestad contemplada en el artículo 3º del DS Nº212/92, citado en Visto, reemplazando los actuales Certificados de Inscripción en el Registro Nacional de los Servicios de Transporte de Pasajeros emitidos por la Región de Los Lagos, actualizando los antecedentes contenidos en el mismo, para esta Región de Los Ríos.
+Resuelvo:
