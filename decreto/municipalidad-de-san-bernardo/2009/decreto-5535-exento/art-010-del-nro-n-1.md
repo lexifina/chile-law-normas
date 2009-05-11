@@ -1,0 +1,1 @@
+Artículo 10º: Autorizado el permiso de ocupación de Bien Nacional de Uso Público por el Alcalde, la Dirección de Administración y Finanzas, a través del Departamento de Rentas, determinará los valores que deberá pagar el interesado, en conformidad a las leyes y ordenanzas vigentes.

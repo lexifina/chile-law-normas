@@ -1,0 +1,1 @@
+Artículo 14º: El permiso de ocupación del Bien Nacional de Uso Público, como asimismo la patente cuando corresponda que ampara este comercio en la vía pública, es personal, intransferible, intransmisible y esencialmente precario.

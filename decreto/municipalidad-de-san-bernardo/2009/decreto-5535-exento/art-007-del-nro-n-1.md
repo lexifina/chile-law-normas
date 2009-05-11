@@ -1,0 +1,1 @@
+Artículo 7º: No se otorgará permiso de ocupación de Bien Nacional de Uso Público para el funcionamiento de kioscos, stand, carro u otros, en que se requiera la autorización de la Autoridad Sanitaria, sin que se acredite, previamente, haber dado cumplimiento a tal requisito.
