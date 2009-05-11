@@ -1,0 +1,1 @@
+Artículo 20º: En relación con lo señalado en la letra b), del artículo 19º anterior, la Dirección de Administración y Finanzas, en conjunto con la Dirección de Obras Municipales, podrán exigir una mayor distancia cuando la importancia de la institución así lo requiera.

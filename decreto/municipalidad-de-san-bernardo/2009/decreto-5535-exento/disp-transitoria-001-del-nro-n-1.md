@@ -1,0 +1,1 @@
+Artículo Primero Transitorio: Los actuales comerciantes tendrán como plazo hasta un año, para cumplir con el diseño, proporcionado por la Dirección de Obras Municipales, respecto de los kioscos, stand, carros u otros puestos.

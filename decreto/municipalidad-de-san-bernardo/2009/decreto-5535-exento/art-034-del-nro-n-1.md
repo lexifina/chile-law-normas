@@ -1,0 +1,1 @@
+Artículo 34º: La Dirección de Operaciones del Municipio, a requerimiento de la Dirección de Administración y Finanzas, y según los informes técnicos que procedan, deberá retirar toda instalación móvil, kioscos, stand, carros u otros elementos de la vía pública que se encuentre en situación irregular a juicio de esta última.

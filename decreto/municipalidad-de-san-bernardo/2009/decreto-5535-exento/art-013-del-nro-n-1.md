@@ -1,0 +1,3 @@
+Artículo 13º: El comercio en la vía pública, deberá ser ejercido personalmente por el titular del permiso y excepcionalmente por una persona que lo reemplace mientras dure la incapacidad sobreviniente. Esta circunstancia deberá ser acreditada en el Departamento de Rentas quien deberá autorizar esta situación esencialmente temporal.
+Para efectos de salud pública las personas que se encuentren en la situación descrita en el artículo 15 letra b, c, g, j, k, m, podrán tener un ayudante que facilite la manipulación del dinero y el producto.
+Excepcionalmente por razones de incapacidad física (situación que deberá ser acreditada) el titular podrá tener un ayudante autorizado por el Departamento de Rentas para estos efectos.
