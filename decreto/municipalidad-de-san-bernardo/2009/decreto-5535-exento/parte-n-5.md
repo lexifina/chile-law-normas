@@ -1,0 +1,1 @@
+5º.- La determinación del monto del servicio de publicación será informada por la prestadora luego de efectuada, y se dictará un Decreto Alcaldicio ordenando su pago y el correspondiente informe en el Sistema de Información del Portal de Compras Públicas creado por la ley Nº19.886.

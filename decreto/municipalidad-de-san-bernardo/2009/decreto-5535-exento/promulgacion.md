@@ -1,0 +1,2 @@
+Anótese, publíquese y transcríbase a las Unidades Municipales, 14ª Comisaría de Carabineros de Chile, Subcomisaría Centro San Bernardo, Intendencia Región Metropolitana, Servicio de Salud del Ambiente, y pase a la Dirección de Operaciones y Dirección de Administración y Finanzas para su conocimiento, cumplimiento y fines consiguientes.- Nora Cuevas Contreras, Alcaldesa.- Rodolfo Muñoz Castillo, Secretario Municipal.
+Lo que comunico a Ud., para su conocimiento y demás fines pertinentes.- Rodolfo Muñoz Castillo, Secretario Municipal.

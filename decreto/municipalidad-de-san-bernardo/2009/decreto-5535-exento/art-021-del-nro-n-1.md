@@ -1,0 +1,1 @@
+Artículo 21º: El modelo de los kioscos, stand, carros u otros puestos, deberá ceñirse a los diseños y especificaciones técnicas, especialmente establecidos por la Dirección de Obras Municipales, quien además propondrá módulo o unidad para discapacitados. El diseño y normas técnicas que correspondan deberán contenerse en un Decreto Alcaldicio.

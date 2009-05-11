@@ -1,0 +1,4 @@
+Artículo Segundo Transitorio: Los comerciantes actualmente autorizados en la zona centro, en las calles y espacios públicos permitidos, y que forman parte de la nómina adjunta, que se entenderá formar parte de esta Ordenanza, y que no cumplan a cabalidad con las disposiciones de la misma, contenidas en el artículo 6º letras b), f), g) y h), deberán cumplir y acreditar tales requisitos hasta el día 31 de julio de 2009. Vencido este término, la municipalidad procederá a caducar el permiso.
+Cuando se trate de comerciantes de la nómina ubicados en espacios no permitidos según el plano adjunto, deberán ser reubicados en el mismo plazo señalado en el inciso anterior.
+Anexo
+Plano: "Vías Públicas de la Zona Centro que permiten la Localización de Comercio Ambulante Establecido", confeccionado por el Departamento de Asesoría Urbana de la Secretaría Comunal de Planificación.
