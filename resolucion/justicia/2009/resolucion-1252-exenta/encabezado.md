@@ -1,0 +1,10 @@
+APRUEBA FORMULARIO SOBRE DECLARACIÓN DE INTERESES Y CONFIDENCIALIDAD, EN LOS PROCESOS LICITATORIOS QUE SE LLEVEN A EFECTO EN EL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN
+Santiago, 27 de abril de 2009.- Hoy se resolvió lo que sigue:
+Núm. 1.252 exenta.- Vistos: Lo dispuesto en la Constitución Política de la República, en el DFL Nº1/19.653, que aprueba el texto refundido, coordinado y sistematizado de la ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº19.880 que Establece las Bases de los Procedimientos Administrativos que rigen los actos de la Administración del Estado; en el DFL Nº29 que Fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; lo señalado en el artículo 7º letras a), b), c) y u) de la ley Nº19.477, Orgánica del Servicio de Registro Civil e Identificación; lo establecido en la resolución Nº1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1.- Que corresponde al Director Nacional del Servicio de Registro Civil e Identificación formular las políticas generales y aprobar los planes y programas para el cumplimiento cabal de las funciones administrativas del Servicio.
+2.- Que, asimismo, es deber del Director Nacional dirigir, organizar, coordinar y administrar el Servicio, tomando las decisiones que estime necesarias para la buena marcha del mismo.
+3.- Que, la función pública se ejercerá con transparencia, observando el principio de probidad administrativa y, en particular, las normas legales generales y especiales que lo regulan.
+4.- Que, las personas que participen en procesos licitatorios, cualquiera sea su calidad jurídica estatutaria, deben guardar confidencialidad en determinadas etapas de estos procesos.
+5.- Que, atendidas las consideraciones anteriores, se requiere de un instrumento que formalice el compromiso de resguardo y manejo confidencial de la información a la que accederán los miembros del equipo de trabajo y los miembros del equipo evaluador de los procesos licitatorios que se lleven a efecto en el Servicio.
+Resuelvo:
