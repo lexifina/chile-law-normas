@@ -1,0 +1,1 @@
+Artículo 27º: Las infracciones a la presente Ordenanza serán denunciadas al Juzgado de Policía Local y sancionadas con multas de 0.1 a 5 unidades tributarias mensuales, en conformidad al articulo anterior.
