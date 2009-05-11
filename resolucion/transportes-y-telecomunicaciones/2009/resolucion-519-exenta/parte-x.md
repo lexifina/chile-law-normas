@@ -1,0 +1,11 @@
+1) Prohíbese la circulación de todo vehículo motorizado en Avenida Argentina, calzada oriente, entre calles Homero Ávila y pasaje Luis Undurraga, subida a la Coviefi, de la ciudad de Antofagasta, desde el 1 de mayo al 1 de septiembre de 2009.
+Los desvíos para la locomoción colectiva serán:
+- Desvío norte - sur Línea de Buses Nº111: Galleguillos Lorca - H. Ávila - Carlos Pezoa Véliz - Avenida Argentina - recorrido normal. Desvío sur - norte: Avenida Argentina calzada poniente - Homero Ávila - Eduardo Orchard - recorrido normal.
+- Desvío norte - sur Líneas de Buses Nºs 109 - 110 y 112: Avda. Argentina - Homero Ávila - Carlos Pezoa Véliz - Avenida Argentina- recorrido normal.
+- Desvío sur - norte Línea de Buses Nº114: Avenida Argentina calzada poniente - H. Ávila - Carlos Pezoa Véliz - A. Dhalmar - Angamos - recorrido normal.
+- Desvío sur - norte Línea de taxis colectivos Nº114, alternativa 1: Avenida Argentina calzada poniente - H. Ávila - Carlos Pezoa Véliz - A. Dhalmar - Angamos - recorrido normal. Alternativa 2: Avenida Argentina calzada poniente - H. Ávila - Angamos - recorrido normal.
+La suspensión de tránsito vehicular, NO afecta recorrido troncal de la Línea de Taxis Colectivos Nº111.
+2) La I. Municipalidad de Antofagasta, Dirección de Tránsito y Transporte Público, dispondrá las desviaciones de tránsito y las señalizaciones adecuadas y necesarias al efecto, y las fiscalizaciones para el estricto cumplimiento de las normas de tránsito y de los plazos concedidos para el desarrollo de los trabajos programados; debiendo dar cumplimiento de lo indicado en memorándum Nº014/2009 y plano visado, ambos del Director de Tránsito y Transporte Público de la Ilustre Municipalidad de Antofagasta, documentos que forman parte integrante de la presente resolución.
+3) El no cumplimiento de las medidas de mitigación, dejará sin efecto esta resolución exenta.
+4) El peticionario deberá dar cumplimiento a lo dispuesto en el artículo Nº102, de la ley Nº18.290, de Tránsito.
+5) Las calles mencionadas en el punto 1) deberán ser entregadas para el tránsito público en la fecha indicada o antes, si el desarrollo de los trabajos programados así lo permitiera. Carabineros de Chile y la Dirección de Tránsito y Transporte Público Municipal, dispondrán las medidas necesarias al efecto.
