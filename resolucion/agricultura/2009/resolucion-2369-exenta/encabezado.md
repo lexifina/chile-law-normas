@@ -1,0 +1,6 @@
+ESTABLECE REQUISITOS FITOSANITARIOS PARA LA IMPORTACIÓN DE RIZOMAS ENRAIZADOS DE MISCANTHUS X GIGANTEUS, PROCEDENTES DE LOS ESTADOS MIEMBROS DE LA COMUNIDAD EUROPEA
+Núm. 2.369 exenta.- Santiago, 4 de mayo de 2009.- Vistos: Lo dispuesto en la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley 3.557 de 1980, sobre Protección Agrícola; el decreto del Ministerio de Agricultura Nº 156, de 1998, que habilita puertos para la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios al territorio nacional; las resoluciones del Servicio Agrícola y Ganadero Nºs 3.801 de 1998, 558 de 1999, 3.080 de 2003, 3.815 de 2003, 133 de 2005, y sus modificaciones, y el decreto Nº 28, de 2003, del Ministerio de Relaciones Exteriores que aprueba el Acuerdo de Asociación entre Chile, la Comunidad Europea y sus Estados Miembros.
+Considerando:
+Que se ha recibido una solicitud de autorización de ingreso para rizomas enraizados de Miscanthus x giganteus, procedentes de los estados miembros de la Comunidad Europea.
+Que se ha desarrollado el Análisis de Riesgo de Plagas para Plagas Cuarentenarias de rizomas enraizados de Miscanthus x giganteus, procedentes de los estados miembros de la Comunidad Europea, lo que ha permitido establecer los requisitos fitosanitarios de importación,
+Resuelvo:
