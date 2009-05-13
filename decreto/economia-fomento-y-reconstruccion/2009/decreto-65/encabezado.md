@@ -1,0 +1,3 @@
+OTORGA A COMPAÑÍA NACIONAL DE FUERZA ELÉCTRICA S.A. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE COQUIMBO, PROVINCIA DE LIMARÍ, COMUNA DE OVALLE Y DEJA SIN EFECTO DECRETO Nº 66, DE 2008
+Núm. 65.- Santiago, 18 de febrero de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 483, de 26 de enero de 2009, y lo dispuesto en los artículos 11º y 29º del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del DFL Nº 1, de 1982, del Ministerio de Minería, en adelante, Ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
