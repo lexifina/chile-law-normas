@@ -1,0 +1,1 @@
+Artículo segundo: Derógase la letra a) del artículo 7º del decreto supremo de Educación Nº 556, de 1976, que declaró como Santuario de la Naturaleza el Parque Quinta Normal, ubicado en la comuna y provincia de Santiago, Región Metropolitana.
