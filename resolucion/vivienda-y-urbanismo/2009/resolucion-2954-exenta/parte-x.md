@@ -1,0 +1,3 @@
+1. Exclúyese de la nómina de beneficiarios contenida en la resolución exenta N° 8.808 (V. y U.), de 2008, al Sr. Juan Peranchiguay Paillacar, RUT 12.540.495-2.
+2. Con la eliminación de este subsidio habitacional, libéranse 670 UF de los recursos imputados por concepto de estas asignaciones directas del monto autorizado a la Región de Aysén, para el Programa Fondo Solidario de Vivienda del año 2008.
+3. Libéranse 15 UF de los recursos imputados por concepto de honorarios de asistencia técnica para estas operaciones según lo señalado en la resolución N° 533 (V. y U.), de 1997, a los recursos autorizados para ese efecto a la Región de Aysén.
