@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Internacional Bandera de los Niños", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de junio y 30 de octubre de 2008 y 17 de febrero de 2009, otorgadas ante los Notarios Públicos de Santiago, don Manuel Almarza Varas, la primera y tercera, y don Alejandro Vásquez Calvo, Suplente del Titular don Manuel Almarza Varas, la segunda.
