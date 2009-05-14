@@ -1,0 +1,7 @@
+ESTABLECE RUTEOS DE LLEGADAS Y SALIDAS PARA LAS EMPRESAS DE BUSES RURALES E INTERURBANOS QUE OPEREN O CIRCULEN POR LA COMUNA DE LANCO
+Núm. 124 exenta.- Valdivia, 25 de marzo de 2009.- Visto: Lo dispuesto en la ley Nº 18.290, de Tránsito; y ley Nº 18.059; decreto supremo Nº 255/81 y los artículos 53º y 57º del decreto supremo 212/92, ambos del Ministerio de Transportes y Telecomunicaciones; el informe Nº 205 de 16/03/2009 de la Prefectura de Valdivia de Carabineros de Chile y el informe 38 de 16/03/2009 de la I. Municipalidad de Lanco; y la demás normativa aplicable.
+Considerando:
+1. Que, en la actualidad algunas calles de la comuna de Lanco, no tienen las condiciones óptimas para la circulación de buses de locomoción colectiva, generándose por tanto problemas de seguridad para peatones y pasajeros, por lo que se hace imperioso para la autoridad de transportes implementar de manera preventiva, medidas que vayan en protección de la comunidad.
+2. Que, resulta necesario efectuar un adecuado ordenamiento de los flujos de buses que operan en el terminal de buses de Lanco, como asimismo es necesario regular el tránsito de buses que utilizan esta comuna para dirigirse a Panguipulli.
+3. Que, el establecimiento de ruteos de llegada y salida para las empresas que operan o circulen por la comuna de Lanco, permitirá optimizar la operatividad vial y las condiciones de tránsito en la mencionada comuna,
+Resuelvo:
