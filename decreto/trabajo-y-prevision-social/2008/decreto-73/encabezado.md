@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD CONCEPCIÓN
+Núm. 73.- Santiago, 7 de noviembre de 2008.- Vistos: Lo dispuesto en las leyes Nº 11.764 artículo 134, 16.395 artículo 24 y ley 17.538 artículo único; en el decreto ley Nº2.763 de 1979; en el decreto supremo Nº 28 de 1994 del Ministerio del Trabajo y Previsión Social; decreto supremo Nº155 de 3 de octubre de 1996 con sus modificaciones contenidas en los decretos supremos Nº 74/1997, Nº 54/1998 y Nº 45/2002 todos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
