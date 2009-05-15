@@ -1,2 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda a Víctimas de Delitos Sexuales y Violencia Intrafamiliar", que también puede usar el nombre "Corporación La Pastora", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 30 de octubre de 2002 y 18 de julio de 2003, otorgadas en la Notaría Pública de Santiago, de don Clovis Toro Campos.
