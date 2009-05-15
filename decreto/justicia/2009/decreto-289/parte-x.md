@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación Educacional Darío Salas D. de Arica", concedida por decreto supremo Nº 727, de fecha 25 de julio de 1983, del Ministerio de Justicia.
+2.- Destínese los bienes de la "Corporación Educacional Darío Salas D. de Arica" a la "Liga Protectora de Estudiantes de Arica" o a la Institución que la suceda, en virtud de lo dispuesto en el artículo trigésimo noveno de los estatutos de aquélla.
+3.- Remítase copia del presente decreto a la Secretaría Regional Ministerial de la Décimo Quinta Región y a la Gobernación Provincial de Arica, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
