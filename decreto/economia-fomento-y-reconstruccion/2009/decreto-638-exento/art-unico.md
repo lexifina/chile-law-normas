@@ -1,0 +1,2 @@
+Artículo único.- Compleméntese el decreto exento N° 345, de fecha 11.02.09, de este Ministerio, solamente en el sentido de agregar al artículo primero el siguiente inciso:
+"El vehículo antes individualizado podrá ser estacionado en el domicilio particular del Vicepresidente Ejecutivo de CORFO, ubicado en García Moreno N° 1244, comuna de Ñuñoa y en el domicilio del conductor, ubicado en Raquel N° 59, comuna de San Joaquín".
