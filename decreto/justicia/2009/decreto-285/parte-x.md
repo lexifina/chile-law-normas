@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación de Información para la Prevención del Alcoholismo y Dependencia de las Drogas", concedida por decreto supremo Nº 459, de fecha 12 de mayo de 1998, del Ministerio de Justicia.
+2.- Destínense los bienes de la "Corporación de Información para la Prevención del Alcoholismo y Dependencia de las Drogas" a la Fundación Hogar de Cristo o a la institución que la suceda, en virtud de lo dispuesto en el artículo septuagésimo quinto de los estatutos de la entidad.
+3.- Practíquese por la Intendencia de la Región Metropolitana la entrega de los bienes de la entidad disuelta bajo inventario valorizado, debiendo remitirse copia del inventario y del acta que se levante al efecto al Ministerio de Justicia.
