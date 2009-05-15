@@ -1,0 +1,2 @@
+Artículo transitorio: La modificación al D.S. Nº 40 (V. y U.), de 2004, dispuesta por el presente decreto, regirá desde la fecha de su publicación en el Diario Oficial, pudiendo aplicarse a beneficiarios de llamados efectuados con anterioridad a su vigencia, por serles más favorable, en cuyo caso sólo se aplicará a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
