@@ -1,0 +1,1 @@
+Artículo segundo: En la nueva elección participarán los mismos candidatos inscritos para la elección del 26 de octubre de 2008, los que conservarán en la cédula respectiva el orden y número que tuvieron en dicha elección.
