@@ -1,0 +1,1 @@
+Exclúyase a don Daniel Darrigrande Osorio (RUN Nº11.348.112-9), de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº 445, de 25 de mayo de 2004, tomado razón por la Contraloría General de la República el 23 de junio del mismo año.
