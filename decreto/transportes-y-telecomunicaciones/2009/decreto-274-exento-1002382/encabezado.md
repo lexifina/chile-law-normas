@@ -1,0 +1,12 @@
+MODIFICA CONCESIÓN DE SERVICIO PÚBLICO DE TELEFONÍA MÓVIL A LA EMPRESA ENTEL PCS TELECOMUNICACIONES S.A.
+Santiago, 27 de marzo de 2009.- Con esta fecha se ha decretado lo que sigue:
+Núm. 274 exento.- Vistos:
+a) El decreto ley Nº 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+b) La Ley Nº 18.168, General de Telecomunicaciones, en adelante la ley.
+c) La resolución Nº 1.600 de 2008, de la Contraloría General de República, que fija Normas sobre exención del Trámite de Toma de Razón.
+d) La resolución exenta Nº 1.117, de 1995, de la Subsecretaría de Telecomunicaciones, que fijó la Norma Técnica para el Servicio Público de Telefonía Móvil Digital 1900.
+e) El decreto supremo Nº 145 de 1997 del Ministerio de Transportes y Telecomunicaciones, que otorgó la concesión, y sus modificaciones posteriores.
+Considerando:
+a) Lo solicitado por la interesada mediante ingreso Subtel Nº 47.436 de 09.10.2008.
+b) Que no se presentaron oposiciones a la publicación en extracto de la solicitud de modificación de concesión.
+Decreto:
