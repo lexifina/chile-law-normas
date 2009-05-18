@@ -1,0 +1,3 @@
+APRUEBA NORMAS TÉCNICAS BÁSICAS PARA LA OBTENCIÓN DE AUTORIZACIÓN SANITARIA DE LOS ESTABLECIMIENTOS ASISTENCIALES
+Núm. 58.- Santiago, 30 de mayo de 2008.- Visto: estos antecedentes; lo establecido en los artículos 4°, 7° y 12, N° 3, del decreto con fuerza de ley N° 1, de 2005; lo establecido en el inciso segundo del artículo 4° del decreto N° 161, de 1982, Reglamento de Hospitales y Clínicas; lo establecido en el artículo 4°, inciso final, del decreto supremo N° 283, de 1997, Reglamento sobre Salas de Procedimientos y Pabellones de Cirugía Menor; lo establecido en el N° 2 del decreto N° 152, de 2005, todos del Ministerio de Salud, y las facultades que me conceden los artículos 32 N°6 y 35, de la Constitución Política de la República,
+Decreto:
