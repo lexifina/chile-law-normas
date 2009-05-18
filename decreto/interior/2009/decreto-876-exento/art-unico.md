@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el decreto exento Nº280, de fecha 19 de enero de 2009, en el sentido de señalar la fecha correcta para realizar una Colecta Pública en todo el territorio nacional a la entidad denominada "Corporación de Beneficencia María Ayuda" para el día viernes 29 de mayo de 2009.
