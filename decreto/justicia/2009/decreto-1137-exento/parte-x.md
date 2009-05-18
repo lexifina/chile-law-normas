@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Jofré", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de julio de 2008 y 5 de enero de 2009, otorgadas ante la Notaria Pública de Santiago, doña Nancy de la Fuente Hernández la primera, y doña Verónica Salazar Hernández, suplente de doña Nancy de la Fuente Hernández la segunda.
