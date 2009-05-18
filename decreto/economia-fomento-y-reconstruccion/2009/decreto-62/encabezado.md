@@ -1,0 +1,3 @@
+OTORGA A TRANSELEC S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER EN LA REGIÓN DEL BÍO-BÍO, PROVINCIA DE ÑUBLE, UNA LÍNEA DE TRANSPORTE DE ENERGÍA ELÉCTRICA DENOMINADA "EXTENSIÓN LÍNEA DE TRANSMISIÓN ELÉCTRICA 1X220 KV CHARRÚA - CHILLÁN, TRAMO ARRANQUE A CHILLÁN - S/E MONTERRICO"
+Núm. 62.- Santiago, 17 de febrero de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº617, de fecha 29 de enero de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº18.410.
+Decreto:
