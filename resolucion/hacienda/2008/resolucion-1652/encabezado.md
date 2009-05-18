@@ -1,0 +1,3 @@
+ASIGNA A MÓNICA AMARILIS TIZNADO CARRASCO FUNCIÓN QUE INDICA
+Núm. 1.652.- Santiago, 27 de abril de 2009.- Vistos: El Art. 5º del DFL Nº1 de 1994, del Ministerio de Hacienda, sobre Estatuto Orgánico del Servicio de Tesorerías, el D.H. Nº1.257 de 2002, el artículo 21º Nº1 de la ley Nº19.738, y la resolución Nº1.600 de 2008, de la Contraloría General de la República, dicto la siguiente
+Resolución:
