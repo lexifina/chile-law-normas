@@ -1,0 +1,4 @@
+Artículo segundo: Desígnase, a contar de la fecha de la presente resolución, a los siguientes integrantes del Consejo del Arte y la Industria Audiovisual, propuestos en conformidad a lo dispuesto en el artículo 5º letras m) y n) de la ley N°19.981, sobre Fomento Audiovisual:
+1) Jorge Ramírez Ávila, cédula nacional de identidad y rol único tributario N° 6.066.328-9, en representación de los guionistas.
+2) Mariano Andrade González, cédula nacional de identidad y rol único tributario N° 6.427.328-9, académico de reconocido prestigio profesional en materias audiovisuales, propuesto por la Universidad Viña del Mar, académico de dicha universidad y
+3) Luis Candia López, cédula nacional de identidad y rol único tributario N° 6.585.966-1, académico de reconocido prestigio profesional en materias audiovisuales, propuesto por la Institución Profesional Arcos, docente de dicho instituto.

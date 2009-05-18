@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que en conformidad a lo previsto en el artículo 5°, inciso segundo de la ley N° 19.981 sobre Fomento Audiovisual, los consejeros designados en los artículos precedentes durarán dos años en sus funciones y no percibirán remuneración en el ejercicio de sus funciones.
