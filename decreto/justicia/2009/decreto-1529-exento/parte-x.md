@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Medicina Paliativa o Pro Bono Vitae", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 30 de diciembre de 2008, otorgada ante la Notaría Pública de Santiago de don Juan Ricardo San Martín Urrejola.
