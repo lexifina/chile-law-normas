@@ -1,0 +1,1 @@
+Artículo único.- Promúlganse el Convenio para la Unificación de Ciertas Reglas para el Transporte Aéreo Internacional, adoptado en Montreal, Canadá, el 28 de mayo de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
