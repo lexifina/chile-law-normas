@@ -1,6 +1,4 @@
 Artículo séptimo. Lo dispuesto en el artículo 15 del presente reglamento, regirá a partir del día 1º de julio de 2010. Hasta dicha fecha, los solicitantes de beneficios del Sistema de Pensiones Solidarias, acreditarán el cumplimiento de los requisitos de residencia establecidos en las letras c) de los artículos 3º y 16 de la ley Nº 20.255, según corresponda, a través de una declaración que formará parte integrante de la solicitud del beneficio correspondiente.
-Con todo, a partir del 1º de julio de 2009, deberá acreditarse de conformidad a lo dispuesto en el inciso primero del referido artículo 15, el cumplimiento de los siguientes requisitos de residencia en el territorio de la República de Chile:
-a) Por un lapso no inferior a cuatro años en los últimos cinco años inmediatamente anteriores a la fecha de presentación de la solicitud, en virtud de lo dispuesto en la letra c) del artículo 3º de la ley Nº 20.255, y
-b) Por un lapso no inferior a cinco años en los últimos seis años inmediatamente anteriores a la fecha de presentación de la solicitud, conforme a lo señalado en la letra c) del artículo 16 de la misma ley.
-Asimismo, se aplicará a contar de la fecha señalada en el inciso precedente lo dispuesto en el inciso segundo y en la letra b) del inciso tercero del citado artículo 15.
+INCISO SEGUNDO SUPRIMIDO.
+INCISO TERCERO SUPRIMIDO.
 Sin perjuicio de lo dispuesto en el presente artículo, el Instituto de Previsión Social podrá requerir a la Policía de Investigaciones de Chile información respecto de las personas que hayan solicitado un beneficio del Sistema de Pensiones Solidarias, para efectos de comprobar la veracidad de sus declaraciones.
