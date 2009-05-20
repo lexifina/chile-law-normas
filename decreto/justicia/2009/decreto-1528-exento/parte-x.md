@@ -1,0 +1,3 @@
+1.- Concédeme personalidad juridíca a la entidad denominada "Organización No Gubernamental Asociación de Abogados Judíos de Chile", pudiendo también usar el nombre de "O.N.G. Asociación de Abogados Judíos de Chile" o de "O.N.G. AAJC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la cítada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de julio y 22 de diciembre de 2008, otorgadas ante los Notarios Públicos de Santiago, don Raúl Iván Perry Pefaur, la primera y don Raúl Undurraga Laso, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
