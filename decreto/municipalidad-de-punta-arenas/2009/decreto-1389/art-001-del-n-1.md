@@ -1,0 +1,3 @@
+Artículo 1.- Objetivo.
+La Municipalidad de Punta Arenas fomentará la educación hacia la comunidad, tendiente al cuidado y tenencia responsable de perros, para que sea compatible con la higiene, salud pública y la seguridad de las personas y bienes, así también para garantizar la debida protección de dichas mascotas, potenciando una tenencia responsable y una conducta cívica, a través de campañas privadas a nivel local, y en conjunto con las distintas organizaciones, tanto públicas como privadas, dedicadas a este fin.
+Se propenderá a la erradicación de los perros de los bienes nacionales de uso público, para lo cual la Municipalidad incentivará las medidas que fueren conducentes a este objetivo.
