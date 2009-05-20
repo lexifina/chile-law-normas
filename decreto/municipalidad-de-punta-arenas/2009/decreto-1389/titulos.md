@@ -1,0 +1,1 @@
+1. Apruébase la "Ordenanza Municipal Sobre Tenencia Responsable de Perros en la Comuna de Punta Arenas", en los siguientes términos: ORDENANZA MUNICIPAL SOBRE TENENCIA RESPONSABLE DE PERROS EN LA COMUNA DE PUNTA ARENAS
