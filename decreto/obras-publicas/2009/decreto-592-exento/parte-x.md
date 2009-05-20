@@ -1,0 +1,1 @@
+1.- Apruébase la reforma de estatutos de la "Asociación del Canal de Cachapoal", domiciliada en la ciudad de Rancagua, provincia de Cachapoal, Sexta Región del Libertador Bdo. O'Higgins, en la forma que dan cuenta las escrituras públicas otorgadas ante el Notario Público de Santiago, don Sergio Henríquez Silva, de fechas 11 de noviembre de 2008 y 13 de enero de 2009.
