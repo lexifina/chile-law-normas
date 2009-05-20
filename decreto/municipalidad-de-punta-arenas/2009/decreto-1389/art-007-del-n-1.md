@@ -1,0 +1,2 @@
+Artículo 7.- Establecimiento de ventas de perros-cria-deros.
+Cualquier criador o establecimiento de ventas de perros deberá, conjuntamente con lo establecido en el artículo 11 de la presente ordenanza, poseer una patente comercial otorgada por la Municipalidad, según corresponda, debiendo registrar cada uno de los animales que se encuentren a la venta, y comunicará mensualmente el nombre y domicilio de cada uno de los compradores. En caso de no realizar la inscripción de los animales y/o no enviar el informe señalado, se multará al establecimiento.
