@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Aysén por Aysén", con domicilio en la provincia de Coyhaique, Décimo Primera Región de Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de agosto de 2006, 27 de febrero y 14 de agosto de 2007, 28 de marzo y 8 de agosto de 2008, todas otorgadas en la Notaría Pública de Coyhaique, de don Teodoro Patricio Durán Palma.
