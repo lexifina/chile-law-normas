@@ -6,9 +6,41 @@ VER DIARIO OFICIAL DE 13.02.2009 PAGINAS 10 Y 11.
 Los porcentajes antes indicados sólo serán modificados por efecto de las variaciones que experimenten las organizaciones de pescadores artesanales en su composición, las que serán consideradas en la distribución del año calendario siguiente, de conformidad con lo dispuesto en el artículo 13 del D.S. Nº296 de 2004, citado en Visto.
 2.- De conformidad con lo dispuesto en el numeral anterior, la distribución para el año 2009 será la siguiente:
 A) Pesquería artesanal de Anchoveta
-VER DIARIO OFICIAL DE 13.02.2009, PAGINA 11
+Organización Ene-Ago Sep-Dic Total
+Sindicato de Pescadores y
+Trabajadores Independientes
+"Brisas del Mar", Registro
+Sindical Único 08.04.0115 0 1 1
+Sindicato de Trabajadores
+Independientes Pescadores y
+Armadores y Ramos Afines de
+la Pesca Artesanal,
+SIPARMA - LOTA, Registro
+Sindical Único 08.07.0306 2.608 25 2.633
 B) Pesquería artesanal de Sardina común
-VER DIARIO OFICIAL DE 13.02.2009, PAGINA 11
+Organización Ene-Ago Sep-Dic Total
+Asociación Gremial de
+Productores Pelágicos
+Artesanalesde las Caletas
+de Talcahuano y San Vicente
+de la VIII Región GEMAR A.G.,
+Registro de Asociaciones
+Gremiales 464-8 11.545,7 101,0 11.646,7
+Sindicato de Pescadores y
+Trabajadores Independientes
+"Brisas del Mar", Registro
+Sindical Único 08.04.0115 0 5 5
+Sindicato de Trabajadores
+Independientes Pescadores de
+la Caleta Cocholgüe,
+Registro Sindical Único
+08.06.0023 573,3 22,0 595,3
+Sindicato de Trabajadores
+Independientes Pescadores y
+Armadores y Ramos Afines de
+la Pesca Artesanal,SIPARMA
+- LOTA, Registro Sindical
+Único 08.07.0306 10.833 104 10.937
 3.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta y Sardina común, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 4.- La cuota asignada a cada organización, conforme al numeral 1.- de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 5.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 2º de la presente resolución se regirán por las siguientes reglas:
