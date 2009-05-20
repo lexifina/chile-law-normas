@@ -1,0 +1,2 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de 320 piezas que se detallan a continuación, de propiedad del Museo Chileno de Arte Precolombino, para ser exhibidas en la Exposición "Mapuche: Semillas de Chile", que tendrá lugar en Bogotá, Colombia, entre el 21 de mayo y el 30 de agosto de 2009, sin perjuicio que la autorización se otorga desde el mes de abril a septiembre del mismo año:
+VER DIARIO OFICIAL DE 20.05.2009, PÁGINAS 6-9.
