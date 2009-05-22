@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la donación para las Repúblicas de Haití y Costa Rica de 1.152 litros de leche y de 12.000 bolsas de leche en polvo de 900 gramos cada una, lo que equivale a 42 m³. El valor de este envío es de $52.289.933 (cincuenta y dos millones doscientos ochenta y nueve mil novecientos treinta y tres pesos), aproximadamente.
