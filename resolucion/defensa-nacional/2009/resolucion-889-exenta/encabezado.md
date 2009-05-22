@@ -1,0 +1,10 @@
+ESTABLECE LIMITACIONES DE TIEMPO DE VUELO, PERÍODOS DE SERVICIO DE VUELO Y DESCANSO PARA MIEMBROS DE TRIPULACIONES DE VUELO Y AUXILIARES DE AERONAVES DE PASAJEROS Y/O CARGA, CUYO PESO MÁXIMO SEA SUPERIOR A 5.700 KGS
+Santiago, 7 de mayo de 2009.- Con esta fecha se ha dictado la siguiente:
+Núm. 889 exenta.- Vistos:
+a) La resolución de la Dirección General de Aeronáutica Civil Nº 0593-E del 14 de junio de 1991 que establece limitaciones de Tiempo de Vuelo, Períodos de Servicio de Vuelo y Descanso para Miembros de las Tripulaciones de Vuelo de Aeronaves Comerciales de pasajeros y/o carga, cuyo peso máximo de despegue sea igual o superior a 5.700 kgs.
+b) La resolución de la Dirección General de Aeronáutica Civil Nº 1132-E del 15 de julio de 1997, que establece Periodos de Servicio de Vuelo y Periodos de Descanso para los miembros de la Tripulación Auxiliar,
+c) La ley Nº 16.752, artículo 3º, q, que autoriza al Director General de Aeronáutica Civil a dictar normas para que las operaciones de las aeronaves se realicen dentro de los límites de seguridad de la navegación aérea.
+d) La ley Nº 20.321, que agregó Capítulo VII, en el Título II del Libro I del Código del Trabajo, denominado "Del Contrato de Tripulantes de Vuelo y de Tripulantes de Cabina de Aeronaves Comerciales de Pasajeros y Carga", materia regulada en los artículos 152 ter a 152 ter M, del referido Código.
+e) Código Aeronáutico, artículo 60 que otorga facultades a la Dirección General de Aeronáutica para regular esta materia, no obstante lo dispuesto en la Legislación Laboral común en materia de Jornada de Trabajo.
+Considerando: La necesidad de fijar y establecer los criterios de orden técnico y de seguridad con arreglo a las facultades que la nueva normativa laboral referida en el literal d de los vistos le reconoce a la DGAC, y conforme a los cuales es posible modificar los Tiempos de Vuelo, Períodos de Servicio de Vuelo y Períodos de Descanso de los Tripulantes de Vuelo y de los Tripulantes de Auxiliares de Vuelo de Aeronaves Comerciales de Pasajeros y/o Carga, cuyo peso máximo de despegue sea superior a 5.700 kgs,
+Resuelvo:
