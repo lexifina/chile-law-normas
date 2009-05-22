@@ -1,0 +1,1 @@
+Artículo cuarto: El costo del transporte aéreo es de $88.000.000 (ochenta y ocho millones de pesos) aproximadamente, los que serán cancelados por partes iguales por los Ministerios de Interior, Defensa y Relaciones Exteriores.
