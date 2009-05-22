@@ -1,0 +1,1 @@
+1. Déjase sin efecto la resolución exenta Nº 696 (V. y U.), de fecha 3 de febrero de 2009, que otorga subsidio habitacional del Programa Fondo Solidario de Vivienda para el Sr. Hugo Castillo Padilla, RUT 7.520.523-6, individualizado en el Visto d) de esta resolución.
