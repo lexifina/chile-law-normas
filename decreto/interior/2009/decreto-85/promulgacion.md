@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Edmundo Pérez Yoma, Ministro del Interior.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- Paula Quintana Meléndez, Ministro de Defensa Nacional Subrogante.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Patricio Rosende Lynch, Subsecretario del Interior.
