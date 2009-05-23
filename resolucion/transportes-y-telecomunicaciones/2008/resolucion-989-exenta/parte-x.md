@@ -3,7 +3,11 @@ DESDE HASTA SENTIDO DE PISTAS
 USO EXCLUSIVO
 BUSES
 Diego Portales San Hugo Norte - Sur
-San Carlos Diego Portales Sur-Norte
+250 mts. al Diego Portales Sur-Norte
+norte de
+intersección con
+calle San Carlos
+(altura del 1567)
 Podrán también excepcionalmente circular en las referidas pistas los vehículos de emergencia, de Gendarmería de Chile, los adscritos al Programa de Fiscalización de la Subsecretaría de Transportes que se encuentren desempeñando labores de control; y aquellos vehículos municipales destinados a cumplir funciones de apoyo a la función policial, que se encuentren debidamente identificados.
 2.- Las señaladas pistas se encontrarán debidamente segregadas del resto de la vía y señalizadas de conformidad con el Manual de Señalización de Tránsito.
 3.- Deróganse las Resoluciones Exentas Nºs 98, de 30 de marzo de 2001; 109, de 6 de abril de 2001; 228, de 27 de febrero de 2002; 113, de 2 de abril de 2003 y 124, de 10 de marzo de 2004; todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana.
