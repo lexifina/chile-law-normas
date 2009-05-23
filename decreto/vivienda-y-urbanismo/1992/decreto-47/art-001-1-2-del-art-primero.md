@@ -52,11 +52,12 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
 "Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
-"Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
+"Ducto" (Shaft): conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
 "Edificación continua": la emplazada a partir de los deslindes laterales opuestos o concurrente de un mismo predio y ocupando todo el frente de éste, manteniendo un mismo plano de fachada con la edificación colindante y con la altura que establece el instrumento de planificación territorial
 "Edificación pareada": la que corresponde a dos edificaciones emplazadas a partir de un deslinde común, manteniendo una misma línea de fachada, altura y longitud de pareo. Las fachadas no pareadas deberán cumplir con las normas previstas para la edificación aislada.
+"Edificaciones con destinos complementarios al área verde": construcciones complementarias a la recreación que no generan metros cuadrados construidos, tales como pérgolas, miradores, juegos infantiles y obras de paisajismo, así como otro tipo de construcciones de carácter transitorio, tales como quioscos.
 "Edificio": toda edificación compuesta por uno o más recintos, cualquiera sea su destino.
 "Edificio colectivo de habitaciones": DEROGADO.
 "Edificio con protección activa": aquel que cuenta con un sistema automático de extinción de incendio diseñado y recepcionado por un profesional competente.
@@ -103,7 +104,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Mediana": isla continua, realzada altimétricamente mediante soleras, que separa flujos vehiculares.
 "Modificación de proyecto": variantes, alteraciones o cambios que se solicite introducir a un proyecto o a una obra de construcción entre la fecha del permiso y la recepción definitiva de las obras, signifiquen o no un aumento de superficie, o cambios en la clasificación o destino de las construcciones.
 "Monumento Nacional": edificio, conjunto o área declarada como tal conforme a la ley Nº 17.288 sobre Monumentos Nacionales, mediante decreto del Ministerio de Educación.
-"Muro cortafuego": ": el que cumple con la resistencia al fuego requerida según el caso, de acuerdo con el artículo 4.3.3. de esta Ordenanza.
+"Muro cortafuego": el que cumple con la resistencia al fuego requerida según el caso, de acuerdo con el artículo 4.3.3. de esta Ordenanza.
 "Muro de separación": el que divide un predio o un edificio de un mismo dueño.
 "Muro divisorio": el que separa dos propiedades distintas.
 "Muro exterior": el que limita exteriormente un edificio.
@@ -125,7 +126,7 @@ Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terc
 "Patio": superficie desprovista de toda construcción situada dentro de una propiedad y destinada al uso de sus ocupantes.
 "Patio de comidas": área de comedores al interior de un centro comercial cerrado, conectada directamente a dos o más locales destinados a la venta de productos alimenticios.
 "Patrón Nacional de Información Territorial": ELIMINADO.
-"Patrón Nacional para la Elaboración de Instrumentos de Planificación Territorial": conjunto de parámetros de organización y representación de la información contenida en los Instrumentos de Planificación Territorial, tanto en su versión gráfica como digital.
+"Patrón nacional para la representación de Instrumentos de Planificación Territorial": conjunto de parámetros para la representación de la información contenida en los planos que conforman los Instrumentos de Planificación Territorial, tanto en su versión impresa como digital.
 "Pendiente promedio de un terreno": porcentaje que señala la o las inclinaciones de un terreno con respecto al plano horizontal, calculado de acuerdo a un método geográfico o geométrico generalmente aceptado.
 "Persona con discapacidad": toda aquella persona que vea obstaculizada su movilidad o autonomía, su capacidad educativa, laboral o de integración social, como consecuencia de una o más deficiencias o limitaciones físicas, síquicas o sensoriales, congénitas o adquiridas, de carácter permanente o transitorio con independencia de la causa que las hubiera originado.
 "Piso mecánico": el destinado a contener exclusivamente las instalaciones de un edificio, tales como ventilaciones, equipos de aire acondicionado, extractores, estanques y maquinaria de ascensores.
