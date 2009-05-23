@@ -4,7 +4,7 @@ Asimismo, la aprobación del loteo estará sujeta a las cesiones gratuitas de te
 Cuando se trate de "loteos con construcción simultánea", se seguirán las mismas reglas de este artículo. No obstante, para la recepción de las edificaciones deberá haberse recibido o garantizado previamente las obras de urbanización, salvo que se solicite una recepción conjunta, de conformidad a lo establecido en los artículos 3.3.1., 3.4.3. y 5.2.5. de esta Ordenanza.
 2. Cuando se trate de proyectos acogidos a la ley Nº 19.537, sobre copropiedad inmobiliaria, cuyo predio esté afecto a utilidad pública por el Instrumento de Planificación Territorial.
 En estos casos, el propietario estará obligado a urbanizar y ceder, únicamente, la superficie del predio afecta a utilidad pública indicada en el citado instrumento.
-3. Cuando se trate de la división de un predio que está afecto a utilidad pública por el Instrumento de Planificación Territorial.
+3. Cuando se trate de la división de un predio que está afecto a utilidad pública por el Instrumento de Planificación Territorial y que no contemple aperturas de nuevas vías públicas por iniciativa del propietario; en caso contrario corresponderá a loteo.
 En tal caso, con anterioridad a que el Director de Obras Municipales autorice la enajenación de los sitios resultantes, el propietario deberá urbanizar y ceder, únicamente, la superficie del predio afecta a utilidad pública indicada en el citado instrumento, con un máximo del 30% de la superficie de éste.
 En los casos contemplados en los números 2. y 3. anteriores, para los efectos de exigir la ejecución de obras de urbanización, se deberá observar el siguiente procedimiento:
 a) La Dirección de Obras Municipales deberá
