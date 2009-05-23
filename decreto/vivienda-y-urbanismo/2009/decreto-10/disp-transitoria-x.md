@@ -1,0 +1,1 @@
+Artículo transitorio. Las modificaciones introducidas al artículo 2.3.3. de la Ordenanza General de Urbanismo y Construcciones, por el numeral 14 del artículo único del presente decreto, comenzarán a regir una vez transcurridos 180 días contados desde la fecha de publicación de este decreto en el Diario Oficial.
