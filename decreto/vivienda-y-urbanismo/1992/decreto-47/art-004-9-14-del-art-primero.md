@@ -1,1 +1,2 @@
 Artículo 4.9.14. Todo edificio destinado a hotel con capacidad para más de 50 camas deberá consultar al menos una habitación con acceso a un baño privado habilitado para el uso de personas con discapacidad en sillas de ruedas.
+Los hoteles que tengan piscinas, deberán contar con dispositivos adecuados para que las personas con discapacidad accedan a ellas. Los camarines y baños existentes en los recintos donde se ubiquen las piscinas deberán tener la superficie suficiente que permita maniobrar una silla de ruedas.

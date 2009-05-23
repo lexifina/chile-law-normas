@@ -7,3 +7,5 @@ Artículo 3.1.9. Si después de concedido el permiso de urbanización, o con con
 6. Presupuesto de las modificaciones, cuando proceda.
 7. Fotocopia de los permisos que se solicita modificar.
 Una vez aprobados, y para todos los efectos legales, los nuevos antecedentes reemplazarán a los documentos originales.
+En caso de modificaciones de proyectos de loteo que involucren aumento o disminución de los sitios generados, deberá acompañarse un nuevo cálculo de cesiones.
+En caso de loteos que cuenten con recepciones parciales de las obras de urbanización, sólo podrán modificarse las partes que no hubieren sido recepcionadas.
