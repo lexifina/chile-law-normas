@@ -1,0 +1,6 @@
+Compleméntase el decreto supremo exento Nº 349, de Hacienda, de 10 de marzo de 2009, publicado en el Diario Oficial de 27 de marzo de 2009, en el sentido de incluir al siguiente profesional en la ampliación de la lista de peritos para la Región Metropolitana de Santiago, de entre los cuales la entidad expropiante designará a los miembros de la comisión encargada de determinar el monto provisional de la indemnización en un procedimiento expropiatorio.
+Arquitecto:
+Nombre Dirección Teléfono
+María Fernanda Mercurio 01630, 06-8460084
+Álvarez Chávez Villa Teniente, 09-0310535
+Rancagua.
