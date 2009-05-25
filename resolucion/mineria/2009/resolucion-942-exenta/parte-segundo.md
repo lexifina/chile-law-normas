@@ -1,0 +1,1 @@
+Artículo segundo: Declárense reservados en su totalidad los Informes de Auditoría Interna, elaborados por la Unidad del mismo nombre, dependiente de la Subsecretaria de Minería, evacuados durante el año 2008 y primer trimestre de 2009, en virtud del artículo 21, número 1 de la ley Nº 20.285, sobre Acceso a la Información Pública.
