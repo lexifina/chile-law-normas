@@ -1,0 +1,1 @@
+Artículo primero: Rechácese la solicitud de acceso a la información pública Folio AS001W0000002, formulada por don Alejandro Rodrigo Faine Maturana, individualizada en el considerando 1º de la presente resolución.
