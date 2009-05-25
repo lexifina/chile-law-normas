@@ -21,3 +21,10 @@ Giovani Viceconte Nº 7437 A, Depto. 941 392 66
 Marín 41, comuna
 de La Reina,
 Santiago.
+Ingrid Ximena Manquehue Sur (72) 753763
+Chávez Peralta Nº 1445,
+Depto., 206, Las 09-3232345
+Condes, Santiago
+María Fernanda Mercurio 01630, 06-8460084
+Álvarez Chávez Villa Teniente, 09-0310535
+Rancagua.
