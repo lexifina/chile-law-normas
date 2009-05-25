@@ -1,0 +1,5 @@
+1.- Sustitúyese la letra a) del Nº 1 del decreto exento Nº568, de 2006, del Ministerio de Agricultura, por la siguiente:
+a) Vehículo Station Wagon, Subaru, Nº Chasis G031481, Nº Motor D549781, Patente BYGB.78, año 2009, color rojo camelia perlado, indicado en la letra c) del Nº 1 del decreto exento Nº 106, de 2009, del Ministerio de Agricultura.
+2.- Autorízase la circulación en horario inhábil y en días sábados en la tarde, domingos y festivos del vehículo antes individualizado, como vehículo de respaldo a la Secretaría Ejecutiva y para efectuar labores de terreno. Este vehículo, según Nº 2 del decreto exento Nº 568, de 2006, del Ministerio de Agricultura, quedará exceptuado de llevar el disco distintivo estatal que dispone el decreto ley Nº 799, de 1974.
+3.- Déjase sin efecto la autorización para estos vehículos los automóviles indicados en las letras a) y b) del decreto exento Nº 568, de 2006, del Ministerio de Agricultura.
+4.- Modifícanse el decreto exento Nº 568, de 2006, y el decreto exento Nº 106, de 2009, ambos del Ministerio de Agricultura, en lo indicado, manteniéndose vigente en el resto.
