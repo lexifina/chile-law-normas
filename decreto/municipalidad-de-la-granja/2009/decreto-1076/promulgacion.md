@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese en extracto en el Diario Oficial el presente Decreto, en la Página Web de La Granja.- Claudio Arriagada Macaya, Alcalde.- Galo Ojeda Gutiérrez, Abogado, Secretario Municipal.
