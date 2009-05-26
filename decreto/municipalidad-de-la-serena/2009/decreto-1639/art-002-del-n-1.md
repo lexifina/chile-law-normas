@@ -1,0 +1,4 @@
+Artículo 2º: Para los efectos de esta ordenanza se entenderá por:
+a) Subvención Municipal: La transferencia gratuita de dinero, no sujeta a contraprestación, destinada a solventar un proyecto con fines específicos o actividades comprendidas entre las funciones propias de la Municipalidad. Tales son, por ejemplo, el arte y la cultura, educación, capacitación, salud, asistencia social, el deporte y recreación, turismo, labores específicas en situaciones de emergencia de carácter social o de beneficencia y otras semejantes;
+b) Aporte Municipal: La transferencia de dinero o servicios que se otorguen de una sola vez para fines específicos relacionados con el cumplimiento de las funciones municipales, sin que exista contraprestación por parte del beneficiario.
+En adelante, cuando la ordenanza se refiera a subvenciones, se entenderá que se refiere indistintamente a subvenciones o aportes.

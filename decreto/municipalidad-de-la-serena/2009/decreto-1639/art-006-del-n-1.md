@@ -1,0 +1,6 @@
+Artículo 6º: Las instituciones que deseen recibir una subvención o aporte deberán presentar su solicitud en la ficha que para estos efectos proporcionará la Secretaría Comunal de Planificación, indicando los siguientes datos:
+a.- Antecedentes de la Institución: Nombre, domicilio, RUT, teléfono, fax, decreto que otorgó personalidad jurídica (Nº, fecha, Ministerio o inscripción en el Registro de Organizaciones Comunitarias, según corresponda), objetivos generales según sus estatutos y fuentes de financiamiento.
+b.- Antecedentes del representante legal de la Institución: Nombre, RUT, domicilio, teléfono y fax.
+c.- Área a la cual se destinaría la subvención: Asistencia social, educación, cultura, salud, protección del medio ambiente, deporte y recreación, capacitación, turismo u otra.
+d.- Programas o proyectos específicos a desarrollar con la subvención: Indicando el nombre, objetivo específico, descripción breve, costo y antecedentes sobre los beneficiarios como características socio-económicas, número total de ellos y el número aproximado de beneficiarios de La Serena.
+e.- Monto de la subvención solicitada: Señalando el o los meses en que se desea recibir, no pudiendo ser en más de tres cuotas en el año calendario.

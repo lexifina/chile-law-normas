@@ -1,0 +1,1 @@
+Artículo 7º: Las solicitudes de subvención podrán presentarse en cualquier época del año, sin embargo la evaluación de las mismas se sujetará a los tiempos establecidos en el artículo siguiente. Las solicitudes deberán ser firmadas por el representante legal de la institución y presentadas en la Oficina de Partes de la Municipalidad.
