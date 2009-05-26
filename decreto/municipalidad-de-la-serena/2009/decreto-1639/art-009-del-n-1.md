@@ -1,0 +1,1 @@
+Artículo 9º: Las solicitudes de subvención que hayan sido evaluadas favorablemente por parte de la Comisión, serán remitidas junto a sus antecedentes al Alcalde, con el fin de someter el tema al acuerdo del Concejo Comunal, dentro del proyecto de ejecución presupuestaria que corresponda.
