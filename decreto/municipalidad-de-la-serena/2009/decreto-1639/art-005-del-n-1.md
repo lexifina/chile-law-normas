@@ -1,0 +1,2 @@
+Artículo 5º: Las subvenciones y aportes no podrán exceder, en conjunto, al siete por ciento del presupuesto municipal.
+Este límite no incluye a las subvenciones y aportes que la Corporación Edilicia destine a las actividades de educación, salud o atención de menores que les hayan sido traspasadas en virtud de lo establecido en el D.F.L. 1-3.063, del Ministerio del Interior del año 1980, cualesquiera sea su forma de administración, ni las destinadas a los Cuerpos de Bomberos.
