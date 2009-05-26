@@ -1,0 +1,2 @@
+Artículo 14º: Las rendiciones de cuentas deberán detallarse en un formulario especial otorgado por el Municipio, al cual se le deberá adjuntar la documentación original que respalde los gastos efectuados, debidamente ordenada. Estas rendiciones deben ser revisadas por la Dirección de Control Interno de la Municipalidad.
+La falta del formulario no excusa al beneficiario de rendir cuenta oportunamente.
