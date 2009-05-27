@@ -1,0 +1,5 @@
+1.- Prohíbese la circulación de todo tipo de vehículo motorizado y no motorizado por la Ruta 115-CH, comuna de San Clemente, provincia de Talca, en el tramo comprendido desde el Km 98 al Km 132.
+2.- Se exceptúa la aplicación de la medida dispuesta a los vehículos de emergencia, vehículos fiscales, de Carabineros de Chile, de la Policía de Investigaciones y de la empresa Besalco a cargo de ejecutar el contrato de Mejoramiento y Construcción de la Ruta 115-CH.
+3.- La presente resolución entrará en vigencia desde la fecha de publicación en el Diario Oficial hasta el día 31 de diciembre de 2009.
+4.- Carabineros de Chile dispondrá de las indicaciones necesarias que aseguren el cumplimiento de lo dispuesto en la presente resolución, pudiendo adoptar la aplicación de medidas de excepción en el caso que sea necesario. La Dirección de Vialidad deberá instalar y mantener la señalización de tránsito reglamentaria en las vías señaladas.
+5.- Carabineros de Chile, inspectores fiscales e inspectores municipales fiscalizarán el fiel cumplimiento de la presente resolución.
