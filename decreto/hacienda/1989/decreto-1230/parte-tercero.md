@@ -307,6 +307,7 @@ G. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALPARAISO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Quintero Permanente Paso de personas
 y todo tipo de
+operaciones aduaneras.
 2.Puerto de Permanente Paso de personas y
 Valparaíso todo tipo de opera-
 ciones aduaneras.
@@ -322,6 +323,15 @@ ciones aduaneras.
 6.Aeródromo de la Permanente Paso de personas y
 Base Aeronaval todo tipo de opera-
 Viña del Mar ciones aduaneras.
+8.Terminal marítimo Permanente Paso de
+GNL Quintero tripulantes,
+importación y
+exportación de
+graneles
+líquidos y
+gaseosos
+32º, 46'S 71º, 30'W y rancho de
+naves.
 H. SUJETOS A LA JURISDICCION DE LA ADUANA DE LOS ANDES:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Llaretas Temporal Paso de personas y
@@ -385,6 +395,7 @@ todo tipo de
 operaciones aduaneras.
 6.Puerto de Penco Permanente Paso de personas y
 todo tipo de
+operaciones aduaneras.
 7.Molo 500 Base Naval Ocasional Paso de personas y
 todo tipo de
 operaciones aduaneras.
@@ -399,6 +410,7 @@ todo tipo de
 operaciones aduaneras.
 11.Aeropuerto Carriel Permanente Paso de personas y
 Sur (Concepción) todo tipo de
+operaciones aduaneras.
 12.Puerto de Coronel Permanente Paso de personas
 y todo tipo de
 operaciones
