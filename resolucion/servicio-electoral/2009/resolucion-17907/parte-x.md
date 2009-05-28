@@ -1,0 +1,1 @@
+Modifícase la resolución O Nº 17.580 publicada en el Diario Oficial de fecha 15 de abril de 2009, en el sentido que, en la elección de SENADORES, Circunscripción Senatorial Primera, donde dice I, debe decir, XV y I y donde dice 489, debe decir 903.
