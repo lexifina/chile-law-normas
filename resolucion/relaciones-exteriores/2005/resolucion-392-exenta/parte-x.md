@@ -8,7 +8,7 @@ e) Autorización para disponer la distribución de minutas de mensajes reservado
 f) Autorizaciones en el formulario de viáticos y pasajes para realizar comisiones de servicios y cometidos funcionales (otorgamiento de conformidad para ellos). Se exceptúan las que solicite para sí el Director General de Política Exterior, las que deberán ser autorizadas por el Subsecretario.
 g) Cometidos funcionales en general, cancelados en pesos o en dólares, dentro o fuera del país y sin limitación en cuanto al monto de los gastos que irrogue la medida por cada funcionario.
 h) Comisiones de servicio que se cumplen dentro de los Servicios dependientes del Ministerio de Relaciones Exteriores y las tres prórrogas de ellas, conforme a los art. 69 y 70 de la ley 18.834.
-i) Convenios de prestación de servicios con entidades privadas o con personas naturales, cuando su monto no exceda de 2.000, o 1.000 Unidades Tributarias Mensuales, respectivamente, conforme al número 4 del art. 3º de la resolución Nº 520 de 1996 de la Contraloría General de la República.
+i) DEROGADA
 j) Declaración de accidentes en actos de servicio y gastos derivados de ello, dictaminados por la Comisión de Medicina Preventiva e Invalidez del Servicio de Salud.
 k) Resoluciones relacionadas con destinaciones, traslados y adscripciones de la Planta de Servicio Exterior y Secretaría y Administración General, conforme al plan aprobado por orden de servicio del señor Subsecretario.
 l) Facturas de pago por compras o servicios (Vº Bº) por montos superiores a 100 Unidades Tributarias Mensuales y hasta 200 Unidades Tributarias Mensuales.
