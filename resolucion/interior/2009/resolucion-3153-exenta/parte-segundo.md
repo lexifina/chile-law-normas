@@ -1,0 +1,1 @@
+Artículo segundo: Institúyese como premio al que se harán acreedores los respectivos autores de los diseños que postulen al referido concurso y obtengan el primer y segundo lugares, respectivamente, 2 Notebooks con un valor referencial ascendente a $ 1.500.000.- cada uno de ellos y un MP4, cuyo valor referencial asciende a la suma de $ 120.000.-
