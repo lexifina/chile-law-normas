@@ -1,0 +1,1 @@
+Artículo único: Increméntase en 18 cargos de Médicos Cirujanos, la planta de cargos afectos a la ley Nº 15.076 del Servicio de Salud Coquimbo, fijada en el decreto con fuerza de ley Nº 6, de 1995, modificado por el decreto con fuerza de ley Nº 5, de 2000, todos del Ministerio de Salud.
