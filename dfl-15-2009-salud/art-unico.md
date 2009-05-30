@@ -1,0 +1,1 @@
+Artículo único: Increméntase en 9 cargos de Médicos Cirujanos, la planta de cargos afectos a la ley Nº 15.076 del Servicio de Salud Aysén, fijada en el decreto con fuerza de ley Nº 20, de 1995, modificado por el decreto con fuerza de ley Nº 21, de 2000, todos del Ministerio de Salud.
