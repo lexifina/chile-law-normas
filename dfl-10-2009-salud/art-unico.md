@@ -1,0 +1,1 @@
+Artículo único: Increméntase en 12 cargos de Médicos Cirujanos, la planta de cargos afectos a la ley Nº 15.076 del Servicio de Salud Araucanía Norte, fijada en el decreto con fuerza de ley Nº 3, de 1996, modificado por el decreto con fuerza de ley Nº 16, de 2000, todos del Ministerio de Salud.
