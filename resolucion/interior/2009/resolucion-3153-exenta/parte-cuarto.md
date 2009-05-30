@@ -1,0 +1,1 @@
+Artículo cuarto: La convocatoria al concurso que se dispone, será anunciada a través de la prensa, en un periódico de circulación nacional, en tanto que las Bases que anteceden estarán disponibles en el sitio Web del Ministerio del Interior, www.@interior.gov.cl.
