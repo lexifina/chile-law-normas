@@ -1,0 +1,1 @@
+Artículo cuarto: Los postulantes a la Beca de Estudios Superiores I. Municipalidad de Colbún que resulten seleccionados, durante el mes de mayo de 2009 tendrán un aporte mensual de $15.000 (quince mil pesos) mensuales, por alumno, retroactivamente a contar de marzo de 2009.
