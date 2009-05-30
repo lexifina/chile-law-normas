@@ -1,0 +1,1 @@
+Artículo único: Increméntase en 10 cargos de Médicos Cirujanos, la planta de cargos afectos a la ley Nº 15.076 del Servicio de Salud Metropolitano Sur, fijada en el decreto con fuerza de ley Nº 24, de 1995, modificado por el decreto con fuerza de ley Nº 25, de 2000, todos del Ministerio de Salud.
