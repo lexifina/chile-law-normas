@@ -1,0 +1,4 @@
+REGLAMENTO QUE ESTABLECE LOS CRITERIOS GENERALES Y DISPOSICIONES SOBRE EXIGENCIA, APLICACIÓN, EVALUACIÓN Y PUNTUACIÓN MÍNIMA PARA EL DISEÑO Y APLICACIÓN DEL EXAMEN ÚNICO NACIONAL DE CONOCIMIENTOS DE MEDICINA
+Núm. 8.- Santiago, 10 de febrero de 2009.- Visto: Lo dispuesto en el artículo 32 N°6 de la Constitución Política de la República; en el artículo 1° de la ley 20.261; lo informado por la Comisión Nacional Docente Asistencial de Salud, creada por el decreto supremo N°110 de 1963, del Ministerio de Salud, en el Acta de su Primera Sesión Año 2009, celebrada con fecha 23 de enero de 2009, y lo dispuesto por la resolución N°1.600 de 2008 de la Contraloría General de la República,
+Decreto:
+Apruébase el siguiente reglamento que establece los criterios generales y disposiciones sobre exigencia, aplicación, evaluación y puntuación mínima para el diseño y aplicación del Examen Único Nacional de Conocimientos de Medicina.
