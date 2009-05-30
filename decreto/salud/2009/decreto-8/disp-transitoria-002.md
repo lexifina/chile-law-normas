@@ -1,0 +1,1 @@
+Artículo segundo. Para el primer proceso de designación de la asociación administradora que tenga lugar, a que se refiere el artículo 3° de este reglamento, el Ministerio de Salud tendrá un plazo de diez días hábiles contados desde la fecha de publicación de este Reglamento.
