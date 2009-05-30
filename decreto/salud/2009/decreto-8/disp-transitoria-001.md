@@ -1,0 +1,2 @@
+Disposiciones Transitorias
+Artículo primero. De conformidad con lo dispuesto en el artículo primero transitorio de la ley 20.261, el Examen no será exigible a los médicos cirujanos titulados en Chile antes de la entrada en vigencia de dicho cuerpo legal, la que tendrá lugar a contar del 19 de abril de 2009. Tampoco les será exigible el Examen a los médicos cirujanos que con anterioridad a dicha fecha hayan obtenido en Chile el reconocimiento, revalidación o convalidación de su título profesional de médico cirujano, de acuerdo con las normas aplicables en la materia.
