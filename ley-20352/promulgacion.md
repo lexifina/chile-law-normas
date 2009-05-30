@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 129 de este cuerpo constitucional.
+Santiago, 26 de mayo de 2009.- EDMUNDO PÉREZ YOMA, Vicepresidente de la República.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia y de Relaciones Exteriores (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Edgardo Riveros Marín, Subsecretario General de la Presidencia.
