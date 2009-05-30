@@ -1,6 +1,6 @@
 # DFL 3: FIJA PLANTA DE PERSONAL PARA EL SERVICIO DE SALUD ARAUCANIA NORTE
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=50369&idVersion=1997-01-10>
-- Date: 1997-01-10 (LeyChile (BCN), versión «Texto Original» vigente desde el 10 de enero de 1997 (1997-01-10); publicada en el Diario Oficial el 10 de enero de 1997, promulgada el 30 de septiembre de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=50369&idVersion=2009-05-30>
+- Date: 2009-05-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de mayo de 2009 (2009-05-30))
 - Text layer: html
 - Units: 4
