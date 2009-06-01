@@ -1,0 +1,5 @@
+I.- Modifícase el numeral I, de la resolución afecta Nº 105 del 29 de mayo de 2007 , tomada de razón por la Contraloría General de la República el 12 de julio de 2007, en el sentido de fijar el siguiente nuevo orden de subrogación del cargo de Director Grado 3º EUR, de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales, desempeñado por don Andrés Rebolledo Smitmans (RUT 8.127.608-0), quien ejerce la Jefatura de la Dirección de Asuntos Económicos Bilaterales:
+(a) Paulina Nazal Aranda (RUT 7.363.897-6), funcionaria a contrata asimilada a grado 4º E.U.R. de la Planta de Profesionales del Servicio.
+(b) Constanza Alegría Pacull (RUT 8.920.487-9), funcionaria a contrata asimilada a grado 4º E.U.R. de la Planta de Profesionales del Servicio.
+(c) Sandra Ramos Riquelme (RUT 10.605.453-3), funcionaria a contrata asimilada a grado 4º E.U.R. de la Planta de Profesionales del Servicio.
+III.- Por razones impostergables de buen servicio, esta resolución comenzará a regir a contar del 1 de junio de 2009.
