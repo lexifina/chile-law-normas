@@ -1,0 +1,1 @@
+Artículo 14º: En el evento que un postulante rechace hacer uso del beneficio asignado a él, se beneficiará a aquel que inmediatamente le siga, conforme el listado previsto en el artículo 11°, sin más trámite.
