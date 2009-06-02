@@ -1,5 +1,0 @@
-APRUEBA MODIFICACION DEL REGLAMENTO DE SERVICIO ENCOMIENDA EXPRESA NACIONAL ULTRACOM
-(Resolución)
-Núm. 1.035 exenta.- Santiago, 9 de julio de 1998.- Vistos y Considerando: Los artículos 9 en especial su letra F y 26 del D.F.L. Nº10 de 1981, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones, la necesidad de modificar el Reglamento del Servicio de Encomienda Expresa Nacional, denominada Ultracom, aprobado por resolución exenta Nº782/1997, de esta Empresa de Correos de Chile, actualmente vigente, para adecuar su normativa a la realidad del mercado postal; el acuerdo Nº68/98 del Directorio de la Empresa de Correos de Chile, adoptado en la sesión catorce extraordinaria de 22 de junio de 1998; la resolución Nº520 de 1996, de la Contraloría General de la República; y, las facultades que me confiere la resolución Nº233/1994, de la Empresa, dicto la siguiente:
-R e s o l u c i ó n:
-Apruébase la siguiente modificación del Reglamento del Servicio de Encomienda Expresa Nacional denominado Ultracom, aprobado por resolución exenta Nº782/1997, de la Empresa de Correos de Chile:
