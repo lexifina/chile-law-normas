@@ -1,0 +1,1 @@
+1. Prorróguese por un año el plazo estipulado en el artículo transitorio Nº 1, del decreto promulgatorio de la Modificación al Plan Regulador Comunal de Santiago, en lo atinente a los requisitos con que se debe cumplir respecto de los equipos de ventilación y similares.
