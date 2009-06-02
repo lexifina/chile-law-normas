@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Dirección de Control, Dirección de Asesoría Jurídica, Secretaría Comunal de Planificación, Departamento Asuntos Concejo, Dirección Área Urbana, Dirección de Obras Municipales, y pase a la Asesoría Urbana, para el cumplimiento de lo ordenado en el presente decreto.- Pablo Zalaquett Said, Alcalde.- Alfredo Egaña Respaldiza, Secretario Municipal.
