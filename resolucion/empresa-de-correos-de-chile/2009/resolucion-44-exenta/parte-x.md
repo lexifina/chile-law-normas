@@ -1,0 +1,2 @@
+1.- Déjense sin efecto la resolución exenta Nº 782 de 1997 y la resolución exenta Nº 1.035 de 1998, que crean y modifican, respectivamente, el producto de Encomienda expresa denominada Ultracom a contar del 5 de mayo de 2009.
+2.- Respecto de aquellos clientes que hayan contratado exclusivamente el servicio de Ultracom, cuyos contratos se encuentren vigentes y que conforme a las condiciones pactadas no sea posible su término inmediato, manténgase la prestación del servicio y notifíquese su término en la oportunidad que conforme a dichos instrumentos corresponda.
