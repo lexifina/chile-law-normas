@@ -1,0 +1,3 @@
+PONE TÉRMINO A SERVICIO QUE INDICA
+Núm. 44 exenta.- Santiago, 5 de mayo de 2009.- Vistos: El DFL Nº 10, de 1981, y el artículo Nº 5 del decreto Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 29/2009, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Octava Ordinaria de fecha 20 de abril de 2009; la resolución Nº 1.600/2008 de la Contraloría General de la República; y en uso de las facultades que me confieren la resolución Nº 1 de 2002, y la resolución exenta Nº 15 de 2006, ambas de la Empresa de Correos de Chile, dicto la siguiente,
+Resolución:
