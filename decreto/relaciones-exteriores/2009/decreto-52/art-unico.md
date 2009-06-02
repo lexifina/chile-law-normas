@@ -1,0 +1,2 @@
+Artículo único: Promúlganse el Tratado de Cooperación en Materia de Patentes (PCT), de 19 de junio de 1970, enmendado el 28 de septiembre de 1979, modificado el 3 de febrero de 1984 y el 3 de octubre de 2001, y su Reglamento; cúmplase y publíquese en el Diario Oficial copia autorizada del Tratado.
+El Reglamento del Tratado de Cooperación en Materia de Patentes (PCT) se publicará en la forma establecida en la ley 18.158.
