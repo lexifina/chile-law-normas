@@ -1,0 +1,2 @@
+Por resolución exenta de Educación Nº 3.306, de 6 de abril de 2009, se ha aprobado plan y programas especiales de estudio de 1º y 2º año de Enseñanza Media, al Liceo Experimental Artístico de Santiago administrado por la Corporación Educacional de Desarrollo Artístico.
+Además, se aprueban programas de estudio de los Subsectores del Plan de Formación Complementaria para los cursos de 1º y 2º año de Enseñanza Media que se indican en la presente resolución.
