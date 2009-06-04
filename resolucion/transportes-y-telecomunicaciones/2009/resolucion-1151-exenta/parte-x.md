@@ -1,0 +1,3 @@
+1.- Modifícase el inciso primero del numeral 1. del Resuelvo de la resolución exenta Nº396, de 16 de febrero de 2009, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de reemplazar la oración final, a continuación de la coma (,): "de la comuna de La Granja, entre Av. Lo Ovalle y Yungay", por la siguiente: "entre Yungay y Av. Departamental, correspondiente a las comunas de La Granja y San Joaquín".
+2.- La indicada modificación deberá ser informada de conformidad con el Manual de Señalización de Tránsito.
+3.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
