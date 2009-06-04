@@ -1,0 +1,2 @@
+Artículo segundo: Declárase Monumento Nacional en la categoría de Monumento Histórico el Mural "Presencia de América Latina", ubicado en el hall de la Universidad de Concepción, comuna y provincia de Concepción, VIII Región del Biobío.
+El área protegida tiene una superficie de 132,26 m2 definida por el polígono AB-C-D-E-F-G-H-I-J-K-L-A como se indica en el plano de límites que se adjunta y que forma parte del presente decreto.
