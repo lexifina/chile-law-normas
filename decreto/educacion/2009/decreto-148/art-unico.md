@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la "ex Casa Vásquez", actual Edificio Consistorial de la Municipalidad de Macul, ubicado en calle Los Plátanos Nº 3130, de la Comuna de Macul, Provincia de Santiago, Región Metropolitana.
+El área protegida tiene una superficie de 4.672,9 m2, según se señala en el polígono A-B-C-D-E-F-G-H-I-J-K-A del plano que se adjunta y que forma parte del presente decreto.
