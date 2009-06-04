@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que demanda el presente decreto a la ley Nº 20.314 de Presupuestos del Sector Público para el año 2009; asignación 09.01.20.24.01.265 "Subvención Educacional Pro-Retención, ley 19.873".
