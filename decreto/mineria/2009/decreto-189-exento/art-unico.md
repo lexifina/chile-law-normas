@@ -1,0 +1,1 @@
+Artículo único: Deniéganse las solicitudes de concesión de exploración de energía geotérmica, denominadas "Cerro Blanco Sur" y "Cadin", ambas presentadas por la empresa Geotermia del Pacífico Servicios de Ingeniería Limitada, singularizadas en los Considerandos 1° y 12 del presente decreto supremo.
