@@ -1,0 +1,7 @@
+Artículo primero: Adjudíquese y otórguese la concesión de exploración de energía geotérmica denominada "Pampa Lirima 2" a la empresa "Antofagasta Minerals S.A.", de conformidad al artículo 19 de la Ley Nº19.657, la cual se encuentra ubicada en la comuna de Pica, Provincia del Tamarugal, Primera Región de Tarapacá, y cuya extensión y coordenadas UTM referidas al Datum Provisional Sudamericano La Canoa 1956, Elipsoide de Referencia Internacional de 1924, Huso 19 Sur en metros, son las siguientes:
+Pampa Lirima 2: 16.000 hectáreas.
+Vértice Norte Este
+V1 7.806.000 504.000
+V2 7.806.000 514.000
+V3 7.790.000 514.000
+V4 7.790.000 504.000
