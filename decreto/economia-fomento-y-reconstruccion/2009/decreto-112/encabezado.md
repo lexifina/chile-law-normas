@@ -1,0 +1,3 @@
+OTORGA A LA SOCIEDAD AUSTRAL DE ELECTRICIDAD S.A. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LAS REGIONES DE LOS LAGOS Y DE LOS RÍOS Y DEJA SIN EFECTO EL DECRETO Nº 351, DE 2005
+Núm. 112.- Santiago, 9 de abril de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº1.746, de fecha 31 de marzo de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410,
+Decreto:
