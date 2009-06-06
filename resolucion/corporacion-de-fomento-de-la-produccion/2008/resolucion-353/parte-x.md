@@ -108,13 +108,13 @@ concesión marítima para proyectos off-shore o
 ubicados en terrenos de playa, se solicitará
 la concesión marítima mayor, otorgada por la
 autoridad competente.
-Biomasa o biogás: deberá acreditarse la
-propiedad de la biomasa respectiva (forestal,
-agrícola, ganadera, relleno sanitario u otra
-forma de biomasa) o contrato, otorgado por
-escritura pública, de suministro de biomasa
-entre el dueño del recurso y el desarrollador
-del proyecto.
+Biomasa o biogás: deberá acreditarse la propiedad
+de la biomasa respectiva (forestal, agrícola,
+ganadera, relleno sanitario u otra forma de
+biomasa) o el suministro de la misma mediante
+un contrato otorgado por escritura pública
+entre el desarrollador del proyecto y un
+proveedor del recurso.
 Geotermia: deberá acreditarse mediante la
 concesión de explotación geotérmica otorgada
 por el Ministerio de Minería.
@@ -227,11 +227,12 @@ c) Evaluar la pertinencia del (de los) estudio(s) de ingeniería en etapa avanza
 d) Recomendar a los Comités de Asignación Zonal de Fondos la aprobación o rechazo de las solicitudes y los montos a cofinanciar, de acuerdo a los antecedentes aportados por los titulares de los proyectos.
 V.2 CRITERIOS DE EVALUACIÓN
 Para la selección de los proyectos y el otorgamiento de los subsidios, se considerarán los siguientes criterios, los cuales serán calificados con la escala de puntajes indicada para cada uno:
-a) Fortaleza del postulante: capacidad financiera para apoyar el proyecto de inversión; perfil del postulante; experiencia; estrategia comercial y dominio de competencias claves. (0 a 20 puntos)
-b) Evaluación del Proyecto de Inversión (Plan de Negocios y Plan de Inversión): el proyecto propiamente tal, su viabilidad e impacto económico, rentabilidad, fortaleza del modelo de negocio, riesgo y estructura de financiamiento de la inversión. (0 a 40 puntos)
-c) Grado de avance en los estudios realizados y calidad de los mismos, que justifiquen la realización de estudios de ingeniería en etapas avanzadas. (0 a 10 puntos)
-d) Capacidades del equipo ejecutor del proyecto y de los consultores. (0 a 20 puntos)
-e) Motivación y compromiso de la empresa ejecutora para llevar a cabo el proyecto (0 a 10 puntos)
+a. Fortaleza del postulante: capacidad financiera para apoyar el proyecto de inversión; perfil del postulante; experiencia; estrategia comercial y dominio de competencias claves. (0 a 15 puntos).
+b. Evaluación del Proyecto de Inversión (Plan de Negocios y Plan de Inversión): el proyecto propiamente tal, su viabilidad e impacto económico, rentabilidad, fortaleza del modelo de negocio, riesgo y estructura de financiamiento de la inversión. (0 a 30 puntos).
+c. Grado de avance en los estudios realizados y calidad de los mismos, que justifiquen la realización de estudios de ingeniería en etapas avanzadas. (0 a 10 puntos).
+d. Capacidades del equipo ejecutor del proyecto y de los consultores (0 a 15 puntos).
+e. Motivación y compromiso de la empresa ejecutora para llevar a cabo el proyecto (0 a 10 puntos).
+f. Incidencia que tiene la entrega del financiamiento asociado a este fondo en la decisión de inversión de la empresa (entendida como adicionalidad) (0 a 20 puntos).
 El Comité Técnico de Evaluación señalado en el punto anterior establecerá los puntajes que correspondan a las categorías señaladas en los literales anteriores y calificará los proyectos con nota entre 0 y 100. Los proyectos cuya calificación sea inferior a 50 puntos no podrán someterse a consideración del órgano respectivo para el otorgamiento del Subsidio.
 V.3 APROBACIÓN
 Corresponderá a los Comités de Asignación Zonal de Fondos - CAZ el conocimiento de los proyectos que postulen al presente Fondo y, en el evento que resultaren aprobados por unanimidad, la asignación de recursos para su realización.
