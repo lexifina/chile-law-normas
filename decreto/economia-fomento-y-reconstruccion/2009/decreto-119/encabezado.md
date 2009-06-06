@@ -1,0 +1,3 @@
+OTORGA A LA COMPAÑÍA NACIONAL DE FUERZA ELÉCTRICA S.A. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE COQUIMBO Y DEJA SIN EFECTO EL DECRETO Nº 116, DE 2005
+Núm. 119.- Santiago, 13 de abril de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en sus oficios Nº1.692 y 4.396, ambos de 2005, y Nº1.872, de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410,
+Decreto:
