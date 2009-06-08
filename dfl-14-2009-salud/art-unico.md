@@ -1,0 +1,1 @@
+Artículo único: Increméntase en 13 cargos de Médicos Cirujanos la planta de cargos afectos a la ley Nº15.076 del Servicio de Salud Chiloé, fijada en el decreto con fuerza de ley Nº7, de 2008, del Ministerio de Salud.
