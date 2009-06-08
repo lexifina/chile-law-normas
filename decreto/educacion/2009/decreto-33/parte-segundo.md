@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado por este acto administrativo, continúa plenamente vigente el decreto Nº4, de Educación, que Reglamenta la Ejecución del Programa de Educación Prebásica, de 5 de enero del año 2007.
