@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA Y LOS EXIME DE USO DE DISCO DISTINTIVO FISCAL
+Santiago, 30 de abril de 2009.- Hoy se decretó lo que sigue:
+Núm. 2.070 exento.- Visto: Lo dispuesto en los artículos 1º y 3º del decreto ley N° 799 de 1974, y sus modificaciones posteriores; en el decreto supremo N° 19 de 2001, del Ministerio Secretaría General de la Presidencia; en resolución exenta N° 1.692, de 14 de abril de 2009, de la Subsecretaría de Desarrollo Regional y Administrativo; y en la resolución N° 1.600 de 2008, de Contraloría General de la República.
+Considerando: Que, por la naturaleza de las funciones que deben desempeñarse en el Ministerio del Interior y para la consecución de los objetivos propios de la Subsecretaría de Desarrollo Regional y Administrativo, es imprescindible disponer en forma permanente, incluyendo los días sábados en la tarde, domingos y festivos, de los vehículos que más adelante se individualizan, y, del mismo modo, es necesario que dichos vehículos circulen sin disco distintivo fiscal.
+Decreto:
