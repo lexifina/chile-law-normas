@@ -12,11 +12,11 @@ Maule 72.148
 Bío-Bío 839.467,6
 Araucanía 17.576
 Los Ríos 142.103,4
-Los Lagos 106.759
-Aysén 475.290,0
+Los Lagos 111.759
+Aysén 475.436,5
 Magallanes 124.830,0
 Metropolitana 1.779.612,1
-Total País 6.202.147,3
+Total País 6.206.824,8
 En cada concurso, el número de proyectos seleccionados y preseleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior, incluidos sus respectivos servicios de asistencia técnica, inspección técnica de obras y el subsidio diferenciado a la localización si corresponde.
 3. El puntaje de corte de las familias postulantes, su cálculo y procedimiento será determinado conforme a lo establecido en la resolución exenta N° 7.080 (V. y U.), de 2008.
 4. Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los proyectos seleccionados y preseleccionados. La difusión de dichas nóminas podrá realizarse en un periódico de circulación regional o nacional u otro medio de comunicación pública.
