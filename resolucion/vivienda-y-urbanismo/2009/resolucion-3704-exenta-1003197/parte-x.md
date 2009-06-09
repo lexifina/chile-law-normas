@@ -1,0 +1,4 @@
+1º.- Modifícase la resolución ex. Nº 1.482 (V. y U.), de 2009, en la siguiente forma:
+a) Reemplázase en el resuelvo 2º, en el cuadro relativo a proyectos seleccionados con Calificación Definitiva, la fila correspondiente al proyecto Don Sebastián I de Sagrada Familia y la última fila del mismo cuadro correspondiente a la suma total de familias y recursos, por las siguientes, según corresponde:
+VER DIARIO OFICIAL DE 09.06.2009, PÁGINA 6.
+b) Sustitúyese en el cuadro Inserto en el resuelvo 4º, en la fila correspondiente a la Región del Maule, en la columna "Subsidio Construcción Equipamiento y Fondo Iniciativa" el guarismo "620.064,0" por "620.224,0" y en la columna "Total" el guarismo "661.892,0" por "662.052,0"; y en la fila correspondiente al "Total", en la columna "Subsidio Construcción Equipamiento y Fondo Iniciativa" el guarismo "3.718.089,0" por "3.718.249,0" y en la columna "Total" el guarismo "4.952.059,4" por "4.952.219,4".
