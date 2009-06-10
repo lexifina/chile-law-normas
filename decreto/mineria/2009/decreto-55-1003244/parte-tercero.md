@@ -1,0 +1,1 @@
+Artículo tercero: El presente decreto supremo deberá ser publicado en el Diario Oficial, dentro de los 20 días siguientes a la notificación de su total tramitación, la que se efectuará por carta certificada a la nueva concesionaria, a saber, GGE Chile SPA, quien asumirá el costo de la mencionada publicación.
