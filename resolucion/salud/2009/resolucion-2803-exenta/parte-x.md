@@ -1,0 +1,6 @@
+1.- Reconócese como productos bioequivalentes aquellos incluidos en el listado de medicamentos precalificados por la OMS correspondientes, en una primera etapa, a productos monodrogas para el tratamiento del VIH/SIDA, Tuberculosis y Malaria.
+Este listado está sujeto a actualizaciones periódicas por parte de la Organización Mundial de la Salud, se encuentra disponible en la página web del Instituto de Salud Pública de Chile y de la OMS, cuyo sitio en Internet es http://healthtech.who.int/pq. Esta condición se empleará como criterio para el reconocimiento o denegación de la condición de bioequivalencia de los productos incluidos en el listado respectivo.
+2.- Los titulares de registro sanitario que posean productos precalificados por la OMS, que no hayan sido eliminados de la lista y requieran obtener el certificado de producto "Equivalente Terapéutico" emitido por la Autoridad Sanitaria de Chile, deberán:
+- Presentar documento oficializado por la OMS donde se incluya al menos la fórmula cuali y cuantitativa y lugar de fabricación del producto precalificado.
+- Acompañar copia de resolución actualizada del registro sanitario en Chile, incluyendo fórmula aprobada y régimen.
+- Cancelar el arancel correspondiente a "Certificado de producto equivalente terapéutico con el producto de referencia".
