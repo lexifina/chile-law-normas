@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- EDMUNDO PÉREZ YOMA, Vicepresidente de la República.- Sergio Bitar Chacra, Ministro de Defensa Nacional Subrogante.- Patricio Rosende Lynch, Ministro del Interior Subrogante.
+Lo que transcribo para su conocimiento.- Gonzalo García Pino, Subsecretario de Guerra.
