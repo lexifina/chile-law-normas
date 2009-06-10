@@ -1,0 +1,5 @@
+1º Nómbrese a contar del 1 de enero de 2009, a don Juan Carlos Cabezas Beroíza, Contador, RUT. Nº 8.101.565-1, en el cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas, grado 4º EUS, de la Planta de Directivos de dicho Servicio.
+Por razones impostergables de buen servicio, el funcionario ya individualizado, deberá asumir sus funciones en la fecha antes citada sin esperar la total tramitación del presente decreto.
+2° En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley N° 19.882, el presente nombramiento se extenderá por un plazo de tres años contados desde la fecha señalada en el número anterior, sin perjuicio de la facultad de renovarlo en los términos previstos en el precepto citado.
+3° El Sr. Cabezas tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Tendrá derecho asimismo a una asignación de Alta Dirección Pública.
+4° El gasto que demande este nombramiento deberá imputarse al Ítem : 09 09 01 21 01 001 gastos en personal de Planta de JUNAEB.
