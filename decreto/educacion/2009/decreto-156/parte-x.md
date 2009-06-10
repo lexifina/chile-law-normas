@@ -1,0 +1,2 @@
+Artículo único: Declarárase Monumento Nacional en la categoría de Monumento Histórico la "Casa Santa Teresa de Llay-Llay (antigua Casa de Jenaro Prieto)", ubicada en la Comuna de Llay Llay, Provincia de San Felipe de Aconcagua, V Región de Valparaíso.
+El área protegida tiene una superficie de 41.360,35 m2, que incluye la casa y el parque, según se delimita por el polígono A-B-C-D-E-F-G-H-I-J-K-L-A, como se indica en el plano adjunto que forma parte del presente decreto.
