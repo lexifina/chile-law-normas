@@ -1,3 +1,0 @@
-1.- Autorízase a la Vicepresidenta Ejecutiva de la Junta Nacional de Jardines Infantiles para el uso privativo en el desempeño de sus funciones del vehículo perteneciente a esta Institución, Automóvil Automático, marca Hyundai, Modelo Sonata GL 2.0 Aut. 4x2, color gris, año 2004, número de motor G4JP3931059, patente XR-9537-K.
-2.- Autorízase para que el vehículo individualizado precedentemente, pueda circular, en las funciones indicadas, los días sábados en la tarde, domingos y festivos, sin restricción de horario.
-3.- Exceptúase del uso de distintivo estatal al vehículo singularizado en el número precedente.
