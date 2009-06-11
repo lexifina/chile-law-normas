@@ -33,7 +33,7 @@ Registro Sindical
 Único 10.02.0381
 Cuota Residual 1.416 166 83 1.665
 C) Pesquería artesanal de Jurel:
-VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7
+VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7.
 2º.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel, y hayan sido declarados como socios por las respectivas organizaciones, conforme la información proporcionada por cada una de ellas para efectos de la aplicación del régimen artesanal de extracción por organización.
 3º.- La cuota asignada a cada organización, conforme al numeral 1º de la presente resolución, será distribuida al interior de cada una de ellas de acuerdo a las reglas que ésta establezca.
 4º.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 1º de la presente resolución se regirán por las siguientes reglas:
