@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Turístico de la Patagonia", con domicilio en la provincia de Magallanes, Décima Segunda Región de Magallanes y de la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de mayo de 2007, 22 de julio de 2008 y 22 de abril de 2009, otorgadas ante el Notario Público de Punta Arenas, don Horacio Silva Reyes.
