@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Carpediem", que podrá usar también el nombre "O.N.G. Corporación Carpediem", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.633, con fecha 2 de septiembre de 2008, y la escritura pública de fecha 19 de noviembre de 2008, ambos ante el Notario Público de Rancagua, don Jaime Bernales Valenzuela.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
