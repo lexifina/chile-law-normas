@@ -1,2 +1,1 @@
-Artículo 19º: Los afiliados podrán percibir beneficios de orden médico y dental que otorgue el Servicio a contar de la fecha de su ingreso; como asimismo, la posibilidad de efectuar compras por intermedio de Bienestar, mediante créditos y descuentos.
-Los demás beneficios podrán percibirse sólo después de seis meses de su afiliación, salvo tratándose de los préstamos que se rigen por el artículo 7º para estos efectos.
+Artículo 19°: Aquellos afiliados que se incorporen al Servicio a partir del 1 de agosto de 2009, tendrán derecho a percibir la totalidad de los beneficios que otorgue el Servicio, a contar del sexto mes de su incorporación, salvo tratándose de los préstamos, que se rigen por el artículo 7° para estos efectos.
