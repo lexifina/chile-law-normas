@@ -1,6 +1,6 @@
 # Resolución 742 EXENTA de 2009, Corporación de Fomento de la Producción: PONE EN EJECUCIÓN ACUERDO DEL CAF DICTANDO NUEVA NORMATIVA PARA LA TIPOLOGÍA DE INTERVENCIÓN "SISTEMA DE GESTIÓN DE CALIDAD BAJO NORMA ISO 9001", "SISTEMA DE GESTIÓN AMBIENTAL BAJO NORMA ISO 14001", "SISTEMAS DE GESTIÓN INTEGRAL DE PYME BAJO NORMA CHILENA NCH2909", "SISTEMA ESCALONADO DE MEJORA CONTINUA (SEMC), NIVEL AVANZADO DE GESTIÓN" Y "NORMAS CHILENAS SOBRE ALOJAMIENTO TURÍSTICO Y SOBRE AGENCIA DE VIAJE Y TOUR OPERADORES", EN EL MARCO DEL INSTRUMENTO FOMENTO A LA CALIDAD Y DEJA SIN EFECTO RESOLUCIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1001990&idVersion=2009-05-09>
-- Date: 2009-05-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de mayo de 2009 (2009-05-09); publicada en el Diario Oficial el 9 de mayo de 2009, promulgada el 4 de mayo de 2009)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1001990&idVersion=2009-06-12>
+- Date: 2009-06-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de junio de 2009 (2009-06-12))
 - Text layer: html
 - Units: full text (no article headings found)
