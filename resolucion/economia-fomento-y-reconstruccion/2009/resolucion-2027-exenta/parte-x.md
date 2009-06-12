@@ -1,0 +1,2 @@
+1.- Modifícase el numeral 1º de la resolución exenta Nº 7 de 2009, de esta Subsecretaría de Pesca, en el sentido de señalar que la distribución de la fracción artesanal de la pesquería artesanal Merluza común Merluccius gayi de la IV, V, VI, VII y VIII Regiones, correspondiente al periodo enero-diciembre de 2009, expresadas en toneladas, se efectuará conforme las áreas establecidas en el Régimen Artesanal de Extracción, de la siguiente manera:
+VER DIARIO OFICIAL DE 12.06.2009 PÁGINA 5.
