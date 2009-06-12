@@ -1,0 +1,6 @@
+EJECUTA ACUERDO QUE DEJA SIN EFECTO RESOLUCIÓN QUE INDICA Y DICTA EN SU REEMPLAZO NORMA QUE REGULA TIPOLOGÍA DE INTERVENCIÓN "ACUERDOS DE PRODUCCIÓN LIMPIA BAJO LA NORMA NCH2807-2003", EN EL MARCO DEL INSTRUMENTO FOMENTO A LA CALIDAD
+Núm. 1.015 exenta.- Santiago, 3 de junio de 2009.- Visto:
+1. La resolución (E) Nº 1.083, de 2007, que regula la Tipología de Intervención "Acuerdos de Producción Limpia (APL), bajo la Norma NCh2807-2003", en el marco del instrumento Fomento a la Calidad.
+2. El acuerdo adoptado en la sesión Nº 20/2009 del Comité de Asignación de Fondos - CAF, celebrada el 2 de junio de 2009 que, entre otras, dejó sin efecto y reemplazó el Acuerdo Nº 38/16/2007 adoptado en la sesión 16/2007, celebrada el 25 de junio de 2007 que regulaba la Tipología de Intervención "Acuerdo de Producción Limpia (APL), bajo la Norma NCh2807-2003", en el marco del Instrumento Fomento a la Calidad.
+3. Lo dispuesto en el artículo 3º de la ley 19.880 que establece las Bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
+Resuelvo:
