@@ -238,9 +238,10 @@ cinerea, Juglans
 hindsii,
 Juglans major,
 Juglans nigra.
-Prunus cerasus X Cherry leaf roll virus (CLRV)
-Prunus Plum pox virus (PPV)
-canescens Peach X disease phytoplasma
+Prunus cerasus X
+Prunus Cherry leaf roll virus (CLRV)
+canescens Plum pox virus (PPV)
+Peach X disease phytoplasma
 Prunus persica
 X Prunus Peach X disease phytoplasma
 davidiana Plum pox virus (PPV)
@@ -439,6 +440,12 @@ Dracaena spp. Stokesia spp.
 Haemanthus spp. Thuja spp.
 Antirrhinum spp.
 Hippophae rhamnoides (Espino falso)
+Punica granatum Sin declaración adicional
+(Granado)
+Prunus besseyi Peach mosaic virus
+(Cerezo de Peach X disease
+la arena) phytoplasma
+Plumpox virus (PPV).
 5. En caso de envíos que procedan de países que se encuentren libres de alguna de las plagas establecida para la especie, no será necesario cumplir con el número 4.3 para esa plaga y bastará como Declaración Adicional, que la autoridad fitosanitaria competente del país de origen indique en el Certificado Fitosanitario, que dicha plaga no tiene reporte en el país.
 6. El ingreso de aquellas especies no incluidas en la presente resolución requerirá, a solicitud del interesado, de la emisión de un permiso de importación, el que se otorgará mediante una resolución exenta específica para el envío. Este ingreso quedará sujeto en lo general, a todo lo establecido en la presente resolución y, en lo específico, a lo que determine el Análisis de Riesgo de Plagas.
 7. Los híbridos interespecíficos no señalados expresamente en la presente resolución, y que deriven de especies reguladas en ésta, deberán cumplir con la suma de todas las Declaraciones Adicionales establecidas para cada una de las especies involucradas en el híbrido.
