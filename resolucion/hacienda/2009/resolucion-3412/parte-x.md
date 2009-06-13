@@ -1,0 +1,10 @@
+I. Modifíquese el Manual de Zonas Francas como se indica:
+1. Agrégase el siguiente párrafo 3º del punto 2.3 del Capítulo X:
+"No obstante lo anterior, aquellas mercancías cuyo destino sea Puerto Aysén, conforme el domicilio del beneficiario, el Administrador de dicha Aduana ponderará los antecedentes y autorizará, si procede, el ingreso documental, para aquellas operaciones cuyo valor CIF sea hasta por el monto precedentemente señalado."
+2. Modifícase el párrafo 4º del punto 2.3 del Capítulo X en el siguiente sentido:
+"Si el valor de las mercancías de que se trate es superior a US$ 50.000 CIF, e inferior a US$ 200.000 CIF, el Director Regional de la Aduana de Coyhaique, de la Aduana de Puerto Montt o el Administrador de la Aduana de Puerto Aysén, según corresponda, elevará la petición respectiva al Subdirector Técnico de la Dirección Nacional de Aduanas así como los antecedentes que estime necesarios para resolver sobre la petición."
+3. Reemplácese el numeral 2.5 del Capítulo X en el siguiente sentido:
+"2.5. Tratándose de mercancías reexpedidas desde la Zona Franca de Iquique a la Zona Franca de Punta Arenas, cuyo destino final sea la Zona Franca de Extensión de la Región de Aysén o Provincia de Palena, podrá solicitarse al Director Regional de la Aduana de Coyhaique, al Director Regional de Puerto Montt o al Administrador de la Aduana de Puerto Aysén, según corresponda, que autorice el control documental de ingreso a la zona franca y que las mercancías se trasladen directamente a la Zona Franca de Extensión de la Región de Aysén o Provincia de Palena."
+II. Notifíquese de esta resolución a la Dirección Regional de Aduana de Coyhaique, a la Dirección Regional de Aduana de Puerto Montt, a la Administración de Aduana de Puerto Aysén y a la Sociedad Administradora de la Zona Franca de Punta Arenas "Rentas Inmobiliarias Ltda."
+III. La presente resolución comenzará a regir a partir de la fecha de su publicación en el Diario Oficial.
+IV. Como consecuencia de lo anterior, modifícanse las Hojas CAP. X-2 y CAP. X-2A, por las que se adjuntan a la presente resolución.
