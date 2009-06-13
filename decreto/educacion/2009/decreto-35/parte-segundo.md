@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado por este acto administrativo, continúa plenamente vigente el decreto Nº222, de Educación, que Reglamenta la Ejecución de la Asignación, Fomento y Desarrollo de Prácticas Profesionales, de 2008.
