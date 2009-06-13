@@ -1,6 +1,6 @@
 # Resolución 633 EXENTA de 2003, Ministerio de Agricultura: ESTABLECE REQUISITOS PARA LA IMPORTACION DE MATERIAL VEGETAL COMO CULTIVO DE TEJIDO IN VITRO Y DEROGA RESOLUCION QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=208221&idVersion=2008-12-19>
-- Date: 2008-12-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de diciembre de 2008 (2008-12-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=208221&idVersion=2009-06-13>
+- Date: 2009-06-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de junio de 2009 (2009-06-13))
 - Text layer: html
 - Units: full text (no article headings found)
