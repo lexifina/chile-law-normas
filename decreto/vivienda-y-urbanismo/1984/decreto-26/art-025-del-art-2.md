@@ -97,13 +97,13 @@ Continuidad: 80% Aislado a nivel de suelo: 50%.
 No se acepta edificación aislada sobre la continuidad.
 b.4. Distanciamientos: Las edificaciones que enfrenten Avenida España, deberán emplazarse perpendiculares a la Avenida, con un distanciamiento mínimo entre ellas de 15 m.
 Las edificaciones que enfrenten a la Bodega Simón Bolívar deberán distanciarse de ella en la siguiente forma:
-* paralelamente a la Bodega: 10 m (salvo en los sectores donde se proyecten atraviesos que la comuniquen con las edificaciones cercanas y que requieran adosamientos, los que deberán ser justificados por la memoria de intervención);
+* paralelamente a la Bodega: 10 m (salvo en los sectores donde se proyecten atraviesos que la comuniquen con las edificaciones cercanas y que requieran adosamientos y, en la medida que ésta se constituya en un eje peatonal estructurante del proyecto de que se trate, se rescate su continuidad interior, dada por la sucesión de sus arcos, y su perspectiva en profundidad, realzando de esta manera su valor patrimonial desde el interior), los que deberán ser justificados por la Memoria de Intervención.
 * transversalmente entre ellas y en sentido perpendicular al mar. 15 m.
-Las edificaciones que enfrenten el Paseo Costanera deberán distanciarse 25 m mínimo a los ejes de las calles entre Edwards y Freire.
+Las edificaciones que enfrenten el Paseo Costanera, entre las calles Edwards y Rodríguez, deberán generar transparencias o aperturas visuales a nivel de primer piso en los ejes de dichas calles, permitiendo la vista al mar desde Avenida Errázuriz.
 b.5. Estacionamientos: Serán obligatoriamente subterráneos tanto bajo los espacios de uso privado como de uso público y cumplirán los estándares del Art. 8 de la Ordenanza local del Plan Regulador Comunal.
 c) Edificaciones sobre espacios públicos: Podrán permitirse edificaciones sobre el Paseo Costanera y hasta el mar y en terrenos ganados al mar siempre que estas edificaciones tengan por objeto:
 habilitar equipamientos relacionados con el uso del mar o con las actividades culturales que conformen el Parque urbano Marítimo;
-- tengan una altura de 6 m sobre el Paseo;
+- tengan una altura de 4.5 m sobre el Paseo;
 - mantengan la altura permitida, y
 - permitan el acceso público a dichos
 equipamientos.
@@ -334,10 +334,8 @@ España y de 5 m. en calles Pellé, Victorino Lastarria y
 Numancia.
 b.3 Sistema de Agrupamiento, alturas y distanciamiento:
 El sistema de agrupamiento será aislado. En lo que respecta a las normas de adosamiento,
-distanciamiento y superficie de rasantes, se estará a lo
-dispuesto en art. 479° de la O.C.C. y U.
-b.4 Estacionamientos: Regirá lo dispuesto en los
-artículos 8° y 9° de la presente Ordenanza.
+distanciamiento y superficie de rasantes, se estará a lo dispuesto en art. 479° de la O.C.C. y U.
+b.4 Estacionamientos: Regirá lo dispuesto en los artículos 8° y 9° de la presente Ordenanza.
 Zona D. 1
 a. Condiciones de Uso de Suelo
 a.1 Usos Permitidos: Vivienda, Comercio, Oficinas,
