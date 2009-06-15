@@ -1,5 +1,7 @@
 Artículo 18º Las edificaciones y sus salientes ubicadas delante de los paseos miradores graficados en el Plano PRV-02, emplazadas fuera del área graficada en el Plano ESPV-01, no podrán sobrepasar en ningún punto la superficie de una rasante de 20° medidos hacia abajo desde un plano horizontal trazado a nivel de la calle al borde del paseo, hasta una distancia de 100 metros. Los límites laterales de la faja de restricción así determinada se trazarán perpendiculares al borde del mirador y desde los puntos límites identificados en el plano PRN-02.
 Sin embargo, para la totalidad de los paseos miradores graficados en los planos PRV-02 y ESPV-01, el Director de Obras Municipales, previo informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo, podrá autorizar un menor ángulo de rasante siempre que el edificio no obstaculice la visión panorámica del paseo mirador.
+Para las edificaciones emplazadas en el área del plan comprendida entre la Plaza Wheelwright y la Plaza Victoria, cuyos límites se encuentran graficados en el Plano ESPV-01 se establecen las siguientes áreas, con restricciones de altura que a continuación se señalan: ARTICULO 18 (DEL ART. 2) -02 y ESPV-01, el Director de Obras Municipales, previo informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo, podrá autorizar un menor ángulo de rasante siempre que el edificio no obstaculice la visión panorámica del paseo mirador.
+Para las edificaciones emplazadas en el área del plan comprendida entre la Plaza Wheelwright y la Plaza Victoria, cuyos límites se encuentran graficados en el Plano ESPV-01 se establecen las siguientes áreas, con restricciones de altura que a continuación se señalan: ARTICULO 18 (DEL ART. 2) -02 y ESPV-01, el Director de Obras Municipales, previo informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo, podrá autorizar un menor ángulo de rasante siempre que el edificio no obstaculice la visión panorámica del paseo mirador.
 Para las edificaciones emplazadas en el área del plan comprendida entre la Plaza Wheelwright y la Plaza Victoria, cuyos límites se encuentran graficados en el Plano ESPV-01 se establecen las siguientes áreas, con restricciones de altura que a continuación se señalan:
 Area V-1 : Area de restricción de alturas en entorno
 de la Plaza Echaurren.
@@ -17,7 +19,8 @@ edificación.
 Area V-8 : Areas con condiciones generales de alturas,
 correspondientes a la totalidad del sector
 graficado en el plano ESPV-01.
-Area V-9 : Paseo Costanera y Bodega Simón Bolívar La altura máxima para la edificación será de 9 m.
+Area V-9 : Paseo Costanera y Bodega Simón Bolívar
+La altura máxima para la edificación será de 10,8 m.
 Area V-10 : Protección de Vistas desde Rambla Bicentenario y Ventana Francia
 La altura máxima será de 15 m.
 Area V-11 : Protección de Vistas desde Miradores oriente y sur.
