@@ -50,6 +50,10 @@ origen Sin declaraciones
 adicionales
 (Coffea arabica) Libre de todo resto de
 pulpa.
+Café sin tostar Ecuador, México, Sin declaraciones
+Coffea robusta Vietnam. adicionales
+(=Coffea
+Canephora)
 Cardamomo Cualquier
 origen Sin declaraciones
 adicionales
@@ -103,15 +107,17 @@ Linaza Cualquier origen Sin declaraciones
 adicionales
 (Linum
 usitatissimum)
-Maíz Argentina, Canadá Sin declaraciones
-adicionales
-(Zea mays)
-Brasil, Estados Fumigación contra
-Prostephanus trun-
-Unidos, México catus con producto, dosis
-y tiempo de exposición
-establecidos en punto 6
-de esta resolución.
+Maíz Argentina, Brasil, Canadá Sin declaraciones
+(Zea adicionales
+mays) Estados Unidos, México Fumigación contra
+Prostephanus
+truncatus con
+producto, dosis y
+tiempo de
+exposición
+establecidos en el
+punto 6 de esta
+resolución.
 Maíz Paraguay La partida se encuentra libre de
 (Zea mays) la plaga Cathartus quadricollis
 (Coleóptera: Silvanidae)
