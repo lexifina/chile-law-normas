@@ -296,5 +296,5 @@ Samoré 15 m.
 d. Martínez Cruz Ruta 68 - Límite Urbano
 en sur
 tramo M - N 15 m.
-Decláranse de utilidad pública los espacios destinados a las Ventanas Urbanas (plazas) de Av. Argentina y Av. Francia, Paseo Costanera, y la vialidad interior, conformada por la prolongación de la calle Simón Bolívar hasta el Paseo Costanera y la Avenida Bicentenario, graficados en el plano PRV-BC-01, y sus perfiles.
+Decláranse de utilidad pública los espacios destinados a las Ventanas Urbanas (plazas) de Av. Argentina y Av. Francia, Paseo Costanera, y la vialidad interior, conformada por la prolongación de la calle Simón Bolívar hasta Avenida Bicentenario y la Avenida Bicentenario, graficados en el plano PRV-BC-01, y sus perfiles.
 Sólo para los efectos de determinar la escala de los equipamientos que se enfrenten a las vías, y en conformidad a lo dispuesto por el Art. 2.1.36 O. G. U. y C., se considerará que ellas tienen la calidad de vía troncal.
