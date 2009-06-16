@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Terranova", y que podrá usar también para efecto de las actividades que lleve a cabo el nombre de fantasía "Centro de Estudios Terranova", con domicilio en la provincia de Melipilla, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de octubre de 2008 y 13 de febrero de 2009, otorgadas ante el Notario Público de Santiago don Félíx Jara Cadot.
