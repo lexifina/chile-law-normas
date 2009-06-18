@@ -1,0 +1,3 @@
+FIJA ARANCELES POR LOS SERVICIOS QUE SE INDICAN DURANTE EL AÑO 2009
+Núm. 635 exento.- Santiago, 7 de abril de 2009.- Visto: Lo dispuesto en el artículo 10º de la ley Nº 18.267; en el artículo 19 de la ley Nº 18.956; ley Nº 20.129; decreto con fuerza de ley Nº 1, de 2005, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.962, Orgánica Constitucional de Enseñanza; decretos leyes Nºs. 401, de 1974 y 2.136, de 1978; decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; resolución Nº 1600, de 2008 de la Contraloría General de la República; y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile,
+Decreto:
