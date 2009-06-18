@@ -1,0 +1,1 @@
+Quinto: El registro de los productos farmacéuticos singularizados precedentemente, no podrá ser renovado si no se hubiere cumplido con las exigencias señaladas más arriba, previa consulta al Ministerio de Salud.
