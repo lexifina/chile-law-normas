@@ -1,0 +1,2 @@
+1º.- Apruébase el siguiente programa de expropiaciones para los años 2009 y siguientes en la Región de Valparaíso, para la ejecución del proyecto Reposición y Traslado Vía Férrea Calle Condell, Quillota, para el Mejoramiento del Camino Troncal Quillota - La Cruz - La Calera, de una superficie aproximada a expropiar de 471,9 m2.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso.
