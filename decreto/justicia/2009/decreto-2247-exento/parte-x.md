@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Best Buddies Chile", que podrá usar también el nombre de "Best Buddies Chile", como asimismo "Mejores Amigos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de marzo y 11 de mayo de 2009, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo de la Cuadra Fabres, la primera y don Eduardo Avello Concha, la segunda.
