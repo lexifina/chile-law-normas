@@ -1,0 +1,2 @@
+1º.- Apruébase el siguiente programa de expropiaciones para los años 2009 y siguientes, para la ejecución de las obras de pavimentación de la Circunvalación Avenida Enrique de la Fuente, de la comuna de Los Andes, según Planos DRS-P NºEXP - 1 a 4, del Serviu V Región de Valparaíso, Proyecto "Actualización y Diagnóstico Expropiaciones para la construcción de la vía Enrique de la Fuente de Los Andes", de una superficie aproximada a expropiar: 22.660,19 m2.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso.
