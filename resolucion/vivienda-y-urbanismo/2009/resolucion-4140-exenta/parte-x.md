@@ -1,0 +1,1 @@
+1. Exímese a la persona identificada en el considerando a) de esta resolución del cumplimiento del requisito de no haber recibido del Serviu, o de sus antecesores legales, una vivienda, establecido en el número 3 del artículo 6º del Título V del DS Nº174 (V. y U.), de 2005, para los efectos de postular al Programa Fondo Solidario de Vivienda.
