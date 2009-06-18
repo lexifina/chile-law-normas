@@ -1,0 +1,4 @@
+1. Modifícase la condición de venta de todos los productos farmacéuticos que contienen Oseltamivir y Zanamivir como principios activos, la cual se debe cambiar a "Bajo Receta Médica Retenida en Establecimientos Tipo A", a partir de la fecha de publicación de la presente resolución.
+2. Los titulares de los registros sanitarios de productos farmacéuticos que contienen Oseltamivir y Zanamivir deberán modificar la condición de venta a "Receta Médica Retenida en Establecimientos Tipo A" en el rotulado gráfico de sus productos, para lo cual tendrán un plazo de 30 días, a partir de la fecha de publicación de esta resolución.
+3. Todo registro sanitario vigente que contenga como principio activo Oseltamivir y Zanamivir, o que se conceda con posterioridad a la publicación de esta resolución, deberá cumplir con las disposiciones aquí establecidas.
+4. Esta resolución comenzará a regir a contar de esta fecha, sin perjuicio de su publicación en el Diario Oficial.
