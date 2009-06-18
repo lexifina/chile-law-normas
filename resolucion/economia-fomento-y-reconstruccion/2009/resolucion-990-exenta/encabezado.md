@@ -1,0 +1,4 @@
+ESTABLECE PROCEDIMIENTO PARA LA AUTORIZACIÓN DE ORGANISMOS QUE EFECTÚEN MEDIDAS DE CONSUMO EN HORAS DE PUNTA
+Núm. 990 exenta.- Santiago, 3 de junio de 2009.- Visto: La ley Nº 18.410 de 1985, Orgánica de esta Superintendencia; el decreto Nº 385, de 2008, del Ministerio de Economía, Fomento y Reconstrucción, que fija fórmulas tarifarias aplicables a los suministros sujetos a precios regulados efectuados por empresas concesionarias de distribución; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando: La necesidad de establecer el procedimiento para la autorización de Organismos que efectúen medidas de consumo en horas de punta, contemplados en el segundo inciso del punto 5.4 del artículo Primero del decreto Nº 385, de 2008, del Ministerio de Economía, Fomento y Reconstrucción.
+Resuelvo:
