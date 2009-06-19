@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase el error de escrituración en que se ha incurrido en el decreto exento N° 1.785, de 2009, del Ministerio del Interior, en el sentido que en su texto, donde dice Tarapacá, debe decir Atacama.
