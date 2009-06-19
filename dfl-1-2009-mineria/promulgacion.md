@@ -1,0 +1,2 @@
+Anótese, tómese razón por la Contraloría General de la República, registrese, publíquese y archívese.- michelle bachelet jeria, Presidenta de la República.- Verónica Baraona del Pedregal, Ministra de Minería (S).- Andrés Velasco Brañes, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Por orden de la Subsecretaría de Minería, saluda atentamente a usted, Jorge Gómez Oyarzo, Jefe División Jurídica.
