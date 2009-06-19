@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada oriente de Av. Teniente Cruz, entre calle Ricardo Vial y calle Quebec, de la comuna de Lo Prado, desde el 11 de junio de 2009 y hasta el 1 de julio del presente año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N°18.290.
