@@ -1,0 +1,1 @@
+Artículo segundo: Inclúyase copia de la presente resolución exenta en el decreto exento Nº1.785, de 2009, del Ministerio del Interior, publíquese en el Diario Oficial la rectificación dispuesta y como consecuencia de ello, efectúese la modificación que corresponda en la respectiva facturación.
