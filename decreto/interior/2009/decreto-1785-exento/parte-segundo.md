@@ -1,4 +1,4 @@
-Artículo segundo: Asimismo, autorízase la circulación en horario inhábil y sábado en la tarde, domingo y festivos, a los vehículos que se individualizan a continuación, de la dotación del Gobierno Regional de Tarapacá, con la obligación de circular con disco distintivo a que se refiere el artículo Nº3 del DL 799.
+Artículo segundo: Asimismo, autorízase la circulación en horario inhábil y sábado en la tarde, domingo y festivos, a los vehículos que se individualizan a continuación, de la dotación del Gobierno Regional de Atacama, con la obligación de circular con disco distintivo a que se refiere el artículo Nº3 del DL 799.
 Vehículo : Station Wagon
 Marca : Hyundai
 Modelo : Tucson GL 4x4 2.0
