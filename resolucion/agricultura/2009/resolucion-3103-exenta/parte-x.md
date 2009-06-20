@@ -1,0 +1,7 @@
+1. Reemplácese el punto 2.2 por
+"2.2 En el caso que los medios de transporte cuenten con dispositivos para exhibir videos, deberán comunicar la información a que alude el número 2.1 de la presente resolución a los pasajeros y tripulantes por medio de un video proporcionado por el SAG o de elaboración propia y autorizada por este Servicio. Excepcionalmente, el SAG podrá eximir de esta obligación cuando se le acredite que por motivos justificados y en un determinado viaje, el medio de transporte estuvo impedido de efectuar dicha exhibición, debiendo informar para ese caso por los medios de divulgación alternativos que por esta resolución se establece.
+En el caso de los medios de transporte que no cuenten con dispositivos para exhibición de videos, deberán comunicar la obligación a que alude el número 2.1 de la presente resolución a través de sistemas de altavoz, según un texto que les será proporcionado por el Servicio.
+Aquellos que no cuenten con ninguno de los dispositivos anteriores, deberán comunicar la información a que alude el número 2.1 de la presente resolución por cualquier otro medio de divulgación, como volantes, trípticos, dípticos, tarjetas termolaminadas proporcionados por el SAG o de elaboración propia y autorizada por este Servicio.
+2. Elimínese el numeral 2.4, sustituyéndose el actual 2.5 por 2.4 y el actual 2.6 por el 2.5.
+3. Reemplácese el numeral 4 por el siguiente:
+"La presente resolución comenzará a regir el 1 de septiembre de 2009."
