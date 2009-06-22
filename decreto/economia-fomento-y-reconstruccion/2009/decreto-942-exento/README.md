@@ -1,0 +1,6 @@
+# Decreto 942 EXENTO de 2009, Ministerio de Economía, Fomento y Reconstrucción: DEJA SIN EFECTO DECRETO QUE INDICA Y FIJA VALORES DE INVERSIÓN REFERENCIAL PARA NUEVO PROCESO DE LICITACIÓN DE LOS PROYECTOS "S/E SECCIONADORA PUNTA DE CORTÉS 220 KV ENERGIZADA EN 154 KV", "LÍNEA TINGUIRIRICA - PUNTA DE CORTÉS 154 KV: CAMBIO DE CONDUCTOR" Y "LÍNEA PUNTA DE CORTÉS - TUNICHE 2X220 KV", OBRAS CALIFICADAS COMO AMPLIACIONES DEL SISTEMA DE TRANSMISIÓN TRONCAL EN EL PLAN DE EXPANSIÓN DEL SISTEMA DE TRANSMISIÓN TRONCAL DEL SISTEMA INTERCONECTADO CENTRAL PARA EL PERÍODO 2007 - 2008, Y FIJA CONDICIONES TÉCNICAS Y ADMINISTRATIVAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1003663&idVersion=2009-06-22>
+- Date: 2009-06-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de junio de 2009 (2009-06-22); publicada en el Diario Oficial el 22 de junio de 2009, promulgada el 12 de junio de 2009)
+- Text layer: html
+- Units: full text (no article headings found)
