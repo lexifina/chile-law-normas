@@ -1,0 +1,5 @@
+I.- Modifícase el numeral V de la resolución afecta N° 105, de 2007, de esta Dirección General, en su texto actual fijado por el numeral II, letra c) de la resolución afecta N° 61, del 11 de febrero de 2008, tomada de razón por la Contraloría General de la República el 28 de marzo de 2008, en el sentido de fijar el siguiente nuevo orden de subrogación del Cargo de Director Suplente grado 3° EUR, de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales, desempeñado por don Alejandro Moya Araya (RUT 7.251.690-7), quien ejerce la Jefatura del Departamento Administrativo:
+(a) Andrés Alliendes Rocco (RUT 7.185.786-7), funcionario a contrata asimilado a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
+(b) Rolando Vicencio Garín (RUT 10.897.965-0), funcionario a contrata asimilado a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
+(c) Gioma Morales Cruz (RUT 13.466.102-K), funcionaria a contrata asimilada a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
+II.- Por razones impostergables de buen servicio, esta resolución comenzará a regir a contar del 27 de abril de 2009.
