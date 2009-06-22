@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Enermar", que podrá usar también el nombre de "O.N.G. Enermar", con domicilio en la provincia de Magallanes, Décima Segunda Región de Magallanes y de la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de febrero, 7 de julio, 27 de agosto y 17 de noviembre de 2008, otorgadas ante los Notarios Públicos de Santiago doña Marcela Fuentealba Roldán, suplente del titular don Humberto Quezada Moreno, la primera y tercera, y don Humberto Quezada Moreno, la segunda y cuarta.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
