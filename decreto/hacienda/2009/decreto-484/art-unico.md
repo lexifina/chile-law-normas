@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo Nº 5.977, de 1931, del Ministerio de Hacienda, publicado en el Diario Oficial de 24 de octubre de 1931, que establece el Reglamento sobre Asimilaciones y Dictámenes.
