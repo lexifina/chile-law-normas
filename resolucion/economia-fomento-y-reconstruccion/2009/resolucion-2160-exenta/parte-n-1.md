@@ -1,0 +1,1 @@
+1.- Apruébase el programa de fomento a la pesca artesanal, consistente en aportes para gastos de educación de hijos(as) de pescadores artesanales de la Provincia de Arauco, el que incluye como beneficiarios a los hijos de convivientes de pescadores artesanales que compartan el hogar común.
