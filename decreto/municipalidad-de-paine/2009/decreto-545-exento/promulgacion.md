@@ -1,0 +1,1 @@
+Anótese, cúmplase, comuníquese y remítase el presente instrumento a las Direcciones Municipales que corresponda; hecho, archívese.- Rodrigo Manzur Zúñiga, Administrador Municipal.- Herma Verdugo Pizarro, Secretaria Municipal.
