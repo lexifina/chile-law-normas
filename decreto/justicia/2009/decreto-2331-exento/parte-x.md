@@ -1,0 +1,2 @@
+1.- Concédese personalidad juridíca a la entidad denominada "Fundación del Dr. Simi", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de enero, 31 de mayo y 25 de septiembre de 2007; 8 de enero de 2008, y 24 de marzo de 2009, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
