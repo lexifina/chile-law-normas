@@ -1,0 +1,2 @@
+Artículo 5: Es política permanente de esta municipalidad que todas las calles, veredas, plazas y demás espacios públicos estén siempre limpios.
+Conforme a la política anterior, los papeles y demás objetos de desechos o basuras deberán depositarse en los receptáculos de basura instalados para estos fines en las veredas y demás espacios públicos. Esta norma también es válida para los ocupantes de vehículos, ya sea que estén detenidos o en marcha.
