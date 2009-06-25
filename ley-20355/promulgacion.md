@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 12 de junio de 2009.- MICHELLE BACHELET JERIA, Presidenta de la República.- Edmundo Pérez Yoma, Ministro del Interior.- Andrés Velasco Brañes, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Mahmud Aleuy Peña y Lillo, Subsecretario de Desarrollo Regional y Administrativo.
