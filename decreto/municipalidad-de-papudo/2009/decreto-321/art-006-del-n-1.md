@@ -1,0 +1,4 @@
+Artículo 6: Queda prohibido botar papeles y demás objetos de desechos o basuras en las calles, veredas, plazas o demás espacios públicos, como también en los cauces y orillas de ríos, canales, tranques y otros lugares de almacenamiento de aguas.
+Queda prohibido sacudir alfombras, ropas y toda clase de objetos en las vías o espacios públicos, o bien arrojar cualquier objeto o agua, aunque ello se efectúe desde las puertas o balcones de las casas; como asimismo regar plantas en los altos de cualquier departamento o edificio que permita el escurrimiento de aguas hacia la superficie que cause daños a terceros.
+Asimismo, queda prohibido el vaciamiento o escurrimiento de aguas servidas a las calles, veredas, plazas y demás espacios públicos.
+También queda prohibido el lavar vehículos en las calles, veredas u otros espacios públicos, como también el escurrimiento de aguas por estos servicios.
