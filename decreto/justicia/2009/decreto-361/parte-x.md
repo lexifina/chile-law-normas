@@ -1,0 +1,1 @@
+Exclúyase a don Felipe Alberto Cisternas Sobarzo (RUN Nº10.055.373-2) de la Tercera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº1.071, de 10 de noviembre de 1983, y en la cual fue incluido en virtud del decreto de Justicia Nº239, de 8 de marzo de 2004, tomado razón por la Contraloría General de la República el 20 de abril del mismo año.
