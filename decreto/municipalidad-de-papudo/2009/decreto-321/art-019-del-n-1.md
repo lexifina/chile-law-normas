@@ -1,0 +1,3 @@
+Artículo 19: Los vecinos deben hacer entrega de los residuos domiciliarios el día y en los horarios dispuestos para el paso del camión recolector, en receptáculos o bolsas que permitan su correcta evacuación.
+Los receptáculos y/o bolsas deben ser dispuestos en las veredas frente a cada domicilio, en el mínimo de tiempo previo al normal del paso del camión recolector. Idealmente, deberían sacarse al momento preciso del paso del camión recolector.
+Los residuos no deben desbordar los receptáculos, para evitar su caída a la superficie. Del mismo modo y con la misma finalidad anterior, las bolsas deben entregarse totalmente cerradas.

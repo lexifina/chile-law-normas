@@ -1,0 +1,2 @@
+Artículo 23: La municipalidad, ya sea directamente o través de un concesionario o contratista, se encargará de la administración, mantención y cuidado de las áreas verdes y el mobiliario urbano de sus espacios públicos.
+El personal destinado a las funciones de mantención y cuidado de las áreas verdes y mobiliario urbano, tendrá plenas facultades para controlar su adecuado uso, pudiendo denunciar a las personas que causen daños o hurtos a estos bienes.

@@ -1,0 +1,2 @@
+Artículo 1: El aseo y ornato de la comuna de Papudo, por tratarse de una función privativa de las municipalidades, de conformidad a lo dispuesto en el artículo 3º, letra f) de la Ley 18.695, Orgánica Constitucional de Municipalidades, se regirá por las normas de la presente Ordenanza Local.
+Las normas regulatorias del aseo y ornato de la comuna que contempla la presente Ordenanza, son sin perjuicio de las facultades legales y reglamentarias de las autoridades sanitarias y medioambientales sobre estas mismas materias.
