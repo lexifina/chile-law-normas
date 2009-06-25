@@ -1,0 +1,2 @@
+Artículo 8: Las personas que ordenen cargar o descargar cualquiera clase de materiales o mercaderías, luego de terminadas estas faenas, tendrán la obligación de hacer barrer y retirar los residuos que hayan caído al piso en los espacios públicos.
+Si se desconociera la persona que dio la orden de carga o descarga, será responsable el chofer del vehículo; y a falta de éste, se proseguirá con el propietario o administrador del inmueble o local donde se efectuaron estos servicios.
