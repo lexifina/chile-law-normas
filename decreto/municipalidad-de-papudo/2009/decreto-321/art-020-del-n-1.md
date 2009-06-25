@@ -1,0 +1,2 @@
+Artículo 20: Queda prohibido depositar la basura domiciliaria en los receptáculos instalados en los espacios públicos. Igualmente, queda prohibida la entrega de basura domiciliaria a los funcionarios encargados del barrido de calles.
+Respecto a los residuos que se depositen en sitios eriazos, en los cuales el propietario lo mantiene sin cierre y control, será de su responsabilidad y costo el retiro de estas al lugar de disposición final, sin perjuicio de notificar esta infracción al Juzgado de Policía Local.
