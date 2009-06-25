@@ -1,0 +1,1 @@
+Artículo segundo.- Impútese el gasto que demande la realización de los referidos convenios al Ítem 09.05.01.33.03.004, Glosa 10 "Bibliotecas Municipales", de la ley Nº20.314, de Presupuestos del Sector Público, año 2009.
