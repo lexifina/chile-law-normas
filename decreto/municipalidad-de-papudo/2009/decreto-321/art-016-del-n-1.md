@@ -1,0 +1,3 @@
+Artículo 16: Para los efectos de esta Ordenanza, se entiende por residuos domiciliarios, los que resulten de la permanencia de las personas en inmuebles habitados, como los residuos de la vida casera y los que se generan por el aseo de los establecimientos comerciales, kioscos, stand u otros locales.
+Igualmente, retirará los residuos provenientes de los establecimientos comerciales e industriales que no excedan de 200 litros, salvo los casos señalados en el artículo siguiente.
+Aun cuando superen los 200 litros, la municipalidad podrá retirar los residuos, previa solicitud de los interesados y el pago de una cuota adicional, según los montos fijados en la ordenanza respectiva.
