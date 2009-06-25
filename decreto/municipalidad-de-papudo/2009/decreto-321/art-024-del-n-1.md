@@ -1,0 +1,4 @@
+TÍTULO V: FISCALIZACIÓN, SANCIONES Y VIGENCIA
+Artículo 24: La fiscalización a la presente Ordenanza será efectuada por Carabineros de Chile e Inspectores Municipales, quienes denunciarán sus infracciones al Juzgado de Policía Local.
+Las denuncias por estas infracciones la podrá hacer, además de Carabineros e Inspectores Municipales, cualquier vecino que tome conocimiento del hecho, ya sea a la propia municipalidad, a Carabineros o directamente al Juzgado de Policía Local.
+Para los efectos de la fiscalización a esta Ordenanza, podrán actuar como Inspectores Municipales, cualquier funcionario municipal de planta o contrata que tome conocimiento de las infracciones, con excepción del personal designado en el Juzgado de Policía Local. En todo caso, los denuncios se canalizarán al Juzgado de Policía Local a través de la unidad de Inspección Municipal.
