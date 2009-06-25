@@ -1,0 +1,4 @@
+1.- Modifícase la resolución Nº3.614, de 2007, de esta Subsecretaría, que formuló una propuesta de modificación de las áreas apropiadas para el ejercicio de la acuicultura en la XI Región de Aysén del General Carlos Ibáñez del Campo, fijadas por el D.S. Nº359 de 1994 y Nº350 de 1996, modificados mediante los D.S. Nº100 de 1995 y Nº27 de 2004, todos del Ministerio de Defensa Nacional, en el sentido de señalar en el "Sector Islas Téllez y Bolados", individualizado en el literal a), de la letra B.-, de la sección II.- del numeral 1.- que las coordenadas geográficas de los puntos 5 y 6 correspondientes a la latitud (S) son los siguientes:
+5 44º 18'24,00"
+6 44° 18'41,00"
+2.- Transcríbase copia de la presente resolución a la Subsecretaría de Marina del Ministerio de Defensa Nacional, al Gobierno Regional de la XI Región de Aysén del General Carlos Ibáñez del Campo, al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
