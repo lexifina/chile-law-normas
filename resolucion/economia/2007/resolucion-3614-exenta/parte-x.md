@@ -258,8 +258,8 @@ PUNTO Latitud (S) Longitud (W)
 2 44º 19' 21,00" 74º 11' 28,00"
 3 44º 19' 36,00" 74º 11' 56,00"
 4 44º 15' 41,00" 74º 12' 26,00"
-5 42º 18' 24,00" 74º 09' 32,00"
-6 42º 18' 41,00" 74º 09' 19,00"
+5 44º 18' 24,00" 74º 09' 32,00"
+6 44° 18' 41,00" 74º 09' 19,00"
 b) Sector Isla Kent: se propone desafectar íntegramente este sector.
 C.- Área Islas Guaitecas.
 - Carta SHOA vigente N° 8300, escala 1:100.000, 2ª edición 1952 c/c 1988, Dátum Local.
