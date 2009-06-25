@@ -1,0 +1,1 @@
+Artículo primero.- Determínese que las municipalidades de Timaukel, San Pedro de la Paz y Macul cumplen con los requisitos para celebrar los convenios que establece el decreto supremo de Educación Nº103, de 2007, para la construcción, infraestructura y habilitación de bibliotecas públicas.
