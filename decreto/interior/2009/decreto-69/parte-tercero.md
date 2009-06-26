@@ -1,0 +1,1 @@
+Artículo tercero: Asimismo, y en conformidad con la reserva manifestada por el Estado Mayor de la Defensa Nacional indicada en el Oficio Reservado individualizado en los Vistos, toda vez que se necesite efectuar un sobrevuelo por la zona a que se refiere el presente decreto, se deberá solicitar la autorización respectiva a la Fuerza Aérea de Chile.
