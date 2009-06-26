@@ -1,0 +1,1 @@
+Acéptase, a contar del 1º de marzo de 2009, la renuncia voluntaria formulada por don César Antonio Barra Rozas, R.U.N. 11.477.066-3, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 3 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la Seremi Región de Valparaíso.
