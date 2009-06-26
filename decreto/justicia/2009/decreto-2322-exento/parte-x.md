@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Social y Cultural Ciudad Inclusiva", que podrá usar también el nombre de "O.N.G. Ciudad Inclusiva", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº2.525, con fecha 11 de diciembre de 2008 y la escritura pública de fecha 30 de marzo de 2009, ante el Notario Público de Rancagua don Ernesto Montoya Peredo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
