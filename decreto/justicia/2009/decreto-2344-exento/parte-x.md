@@ -1,0 +1,1 @@
+Rectifíquese decreto exento de Justicia Nº1.366, de 9 de abril de 2009, que aprobó la reforma estatutaria de la entidad denominada "Fondo de Salud Nacional de los Trabajadores de la Asociación Chilena de Seguridad", en el sentido que la escritura pública otorgada ante el Notario Público de Santiago don Jaime Morandé Orrego, de fecha 15 de marzo, lo fue en el año 2006.
