@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Cultural, de la comuna de Lo Espejo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de enero y 23 de abril de 2007, 8 de abril y 6 de agosto de 2008, otorgadas ante la Notario Público de Santiago doña Claudia Marcela Gómez Lucares.
