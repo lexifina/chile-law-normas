@@ -1,0 +1,1 @@
+Artículo cuarto: Los titulares de cada centro de cultivo integrante de un área deberán dar estricto cumplimiento a las disposiciones de manejo sanitario conjunto que se establecen en la presente resolución, así como aquellas que se dispongan mediante los Programas Sanitarios Específicos de Vigilancia y/o Control, vigentes y que se dicten.
