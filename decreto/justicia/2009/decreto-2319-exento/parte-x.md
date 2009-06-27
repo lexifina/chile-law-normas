@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Enfermería en Salud Escolar", pudiendo ésta usar indistintamente la sigla "Sochiese", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 2008 y 31 de marzo de 2009, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
