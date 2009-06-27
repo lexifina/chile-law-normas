@@ -1,0 +1,3 @@
+1.- Modificase la Ordenanza Nº102, de fecha 17 de octubre de 2005, sobre "Establecimientos de Espectáculos Públicos de Entretenimiento y Gastronómico", en el sentido de sustituir el Inciso Primero de la letra f) del Artículo Nº75, por el siguiente:
+"Artículo 75º.
+f) Sólo se autorizará la explotación de máquinas de juegos cuyos resultados dependan exclusivamente de la habilidad o destreza del jugador. Estas circunstancias deberá acreditarlas el peticionario de la autorización con un informe pericial emanado de un laboratorio de la especialidad, que cuente con la Certificación ISO 9001, emitido específicamente, por o para cada tipo de máquina a instalar en local del solicitante.".
