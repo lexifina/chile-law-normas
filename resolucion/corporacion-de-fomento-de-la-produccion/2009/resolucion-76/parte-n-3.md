@@ -1,0 +1,1 @@
+3º. Déjase sin efecto la resolución (A) Nº169 de 2004, de la Vicepresidencia Ejecutiva de la Corporación, que fija el Reglamento del COMITÉ INNOVA CHILE y las resoluciones (A) Nº113 de 2005, (A) Nº10 de 2006, y (A) Nº144 de 2006, que lo modifican.
