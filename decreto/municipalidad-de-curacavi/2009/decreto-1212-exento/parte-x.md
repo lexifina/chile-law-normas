@@ -1,0 +1,1 @@
+Modifíquese y fíjese la tasa única para todo el territorio comunal, de las Patentes Municipales, por doce meses, en un monto equivalente al dos y medio por mil del capital propio de cada contribuyente, a contar del primero de julio del año 2010; valor que no podrá ser inferior a una unidad tributaria mensual ni superior a ocho mil unidades tributarias mensuales.
