@@ -1,3 +1,0 @@
-1. Ejecútase el Acuerdo Nº 2.358, adoptado por el Consejo de Corfo de 24 de junio de 2005, y rectifíquese la referencia al numeral "II" del Acuerdo Nº 2.330, de 2004, por el numeral "I" del mismo acuerdo.
-2.- Modifíquese la resolución (A) Nº 169, de 2004, en el sentido de incorporar el siguiente párrafo final al numeral 7º del punto II:
-"Sin perjuicio de lo anterior, el Director Ejecutivo, en caso de ausencia del Subdirector, y el Subdirector en su caso, serán reemplazados por los funcionarios del Comité, en el orden que indique el Vicepresidente Ejecutivo de la Corporación, mediante resolución".
