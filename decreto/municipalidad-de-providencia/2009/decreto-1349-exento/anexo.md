@@ -1,0 +1,1 @@
+*(Anexo 1 y Anexo 2 , se encuentran digitalmente por Transparencia Municipal en carpeta Normativa Aplicable/Ordenanzas/Bienes Nacionales de Uso Público/Instalación de mesas en el bien nacional de uso público/Decreto EXNº1.349 de 2009)
