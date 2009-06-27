@@ -1,0 +1,4 @@
+OFICIALIZA NOMINACIÓN DE LOS MIEMBROS TITULARES Y SUPLENTES DEL CONSEJO NACIONAL DE PESCA QUE INDICA. DEJA SIN EFECTO DECRETOS SUPREMOS QUE SEÑALA
+Núm. 154.- Santiago, 20 de mayo de 2009.- Visto: Lo dispuesto en el artículo 32 Nº6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº18.892 y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; los DS Nº85 y Nº217, ambos de 2003, Nº147 de 2004, Nº56, Nº160 y Nº161, todos de 2005, todos del Ministerio de Economía, Fomento y Reconstrucción; el Informe Complementario de Cómputos de fecha 30 de abril de 2009.
+Considerando: Que el artículo 146 de la Ley General de Pesca y Acuicultura, dispone que la Presidenta de la República deberá oficializar la nominación definitiva de los miembros titulares y suplentes del Consejo Nacional de Pesca.
+Decreto:
