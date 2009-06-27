@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Promoción Comunitaria Galerna", que podrá usar también el nombre de "O.N.G. Galerna", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº2297-2008, con fecha 26 de noviembre de 2008 y la escritura pública de fecha 20 de mayo de 2009, otorgados ante el Notario Público de Valparaíso, don Rafael Guillermo Tejeda Naranjo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
