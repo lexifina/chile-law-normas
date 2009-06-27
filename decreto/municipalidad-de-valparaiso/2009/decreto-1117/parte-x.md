@@ -1,0 +1,1 @@
+Publíquese en el Diario Oficial el decreto alcaldicio Nº1.023, de 5 de junio de 2009, por el que se aprueba el Plano Seccional Borde Costero Sector Barón, Planos PSPB-01 y PSPB-02, sector muelle Barón, su memoria y texto resolutivo, conjuntamente con los respectivos acuerdos del Concejo Municipal.
