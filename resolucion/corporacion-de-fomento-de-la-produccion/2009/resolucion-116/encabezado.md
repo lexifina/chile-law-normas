@@ -1,0 +1,17 @@
+MODIFICA REGLAMENTO DE LOS COMITÉS "AGENCIAS REGIONALES DE DESARROLLO PRODUCTIVO", APROBADO POR RESOLUCIÓN (A) Nº194, DE 2006, MODIFICADA POR RESOLUCIÓN (A) Nº309, DE 2007
+Santiago, 30 de abril de 2009.- Hoy se resolvió lo que sigue:
+Núm. 116.- Visto:
+1. Que, mediante resolución (A) Nº194, de 23 de mayo de 2006, se aprobó el Reglamento de los Comités "Agencias Regionales de Desarrollo Productivo" de las regiones que indica. Dicha resolución puso en ejecución el Acuerdo Nº2.392, de 2006, del Consejo de la Corporación.
+2. Que, mediante la resolución (A) Nº309, de 12 de noviembre de 2007, se modificó la resolución (A) Nº194, de 2006. Esta resolución puso en ejecución el Acuerdo Nº2.419, de 2006, y los Acuerdos números 2.427, 2.437, 2.445 y 2.453, todos ellos de 2007, del Consejo de la Corporación.
+3. Que, a través del Acuerdo 2.503, de 2008, el Consejo de la Corporación aprobó una enmienda relativa a la composición del Consejo Estratégico de los Comités "Agencia Regional de Desarrollo Productivo de la Región de Los Ríos" y "Agencia Regional de Desarrollo Productivo de la Región de Arica y Parinacota".
+4. A su vez, a través del Acuerdo Nº2.521, de 2008, el Consejo de la Corporación acordó diversas modificaciones relativas, entre ellas, a las siguientes materias:
+a) Especificar que, entre las actividades que podrán realizar las Agencias Regionales de Desarrollo Productivo, se contempla el cofinanciamiento de las actividades de gobernanza, gestión y administración de los Programas de Mejoramiento de la Competitividad de los clusters y de los bienes club de alcance local, sectorial o regional;
+b) Reconocer en forma explícita en la normativa que rige a estos Comités de la CORFO, la existencia de otras fuentes de financiamiento para la realización del objeto de las Agencias Regionales de Desarrollo Productivo y, específicamente las provenientes de la suscripción de convenios de transferencias con los gobiernos regionales;
+c) Flexibilizar la composición de los Consejos Estratégicos, del Subcomité Regional de Innovación y del Subcomité Regional de Red de Acciones de Fomento Productivo, dentro de los márgenes precisos y acotados que el Consejo de la Corporación estatuye, a los efectos de que tal composición se ajuste a las realidades de cada una de las regiones y atienda sus necesidades específicas;
+d) Destacar la relevancia de velar por el fiel cumplimiento de las tareas asignadas a las Agencias Regionales de Desarrollo Productivo en el Contrato de Préstamo Nº1829/OC-CH suscrito con el Banco Interamericano de Desarrollo;
+e) Estatuir la existencia de un Plan Operativo Anual y un sistema de evaluación de desempeño, y
+f) Reforzar el régimen de responsabilidad que le atañe al personal de las Agencias Regionales de Desarrollo Productivo.
+5. La necesidad de poner en ejecución los Acuerdos del Consejo de la Corporación individualizados en los numerales 3 y 4 precedentes.
+6. Adicionalmente, ejecutando una atribución exclusiva del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción se estima necesario modificar las normas relativas a la apertura y cierres y administración de cuentas corrientes bancarias y de depósito para facilitar el funcionamiento del Comité.
+7. Las facultades que me confieren la ley Nº6.640 y el D.F.L. Nº211, de 1960, lo dispuesto en la ley Nº19.880, de Bases de Procedimientos Administrativos y lo establecido en la resolución Nº1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
+Resuelvo:
