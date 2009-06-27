@@ -118,9 +118,7 @@ aportada por el solicitante.
 acoger a algún acuerdo comercial
 suscrito por Chile, cuando
 corresponda.
-5.1.12 Adjuntar comprobante del pago por la
-emisión de la resolución anticipada,
-de acuerdo con las normas vigentes.
+5.1.12 DEROGADO
 5.2. REQUISITOS ESPECIALES EN CASO DE CLASIFICACIÓN ARANCELARIA
 5.2.1 Referirse sólo a una mercancía o
 producto. En caso que se trate de más
