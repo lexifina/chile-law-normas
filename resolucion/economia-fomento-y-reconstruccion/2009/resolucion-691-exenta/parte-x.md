@@ -1,0 +1,4 @@
+1º Autorízase a ABS Consulting Inc., RUT 85.623.600-5, representada legalmente por el Sr. Sergio Edgardo Ostornol Varela, RUT 4.032.637-5, ubicada en Torre Marina Arauco, Avenida Libertad 1348, oficina 701 A, Piso 7, Viña del Mar, como Organismo de Certificación de Plantas de Gas Natural Licuado, según lo indicado en la Tabla I, del Considerando 1º, de la presente resolución, pudiendo con ello otorga los correspondientes certificados de aprobación.
+2º El profesional habilitado para firmar los certificados de aprobación correspondientes a dicho Organismo de Certificación, y que cumple con los requisitos establecidos en la normativa legal vigente, será el siguiente:
+Sergio Edgardo Ostornol Varela, RUT 4.032.637-5.
+3º La presente resolución entrará en vigencia a partir de la fecha de publicación en el Diario Oficial.
