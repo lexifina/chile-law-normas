@@ -1,0 +1,1 @@
+Artículo Tercero.- Lo dispuesto en el artículo 3° de la presente ley regirá respecto del impuesto específico al petróleo diesel recargado en facturas emitidas por las empresas distribuidoras o expendedoras del combustible a contar del 1 de julio del 2009.
