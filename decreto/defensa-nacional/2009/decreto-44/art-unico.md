@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo primero numeral 1, del decreto supremo Nº 162 de 16.Sep.2005 de Aviación, que fijó la Planta de Personal de la Dirección General de Aeronáutica Civil, aumentando a 12 el número de cargos de Directores grado 2, de la Planta de Directivos, quedando en 44 el número de la Planta de Directivos y en 2.327, el total general.
