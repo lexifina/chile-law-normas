@@ -1,0 +1,1 @@
+Artículo Transitorio: A contar del 01/01/2010, los artículos 9° N° 3.5.7 y 10° N° 4, serán eliminados de la presente ordenanza los N°s 1 y 2 de éstos, quedando vigentes los N°s 3, 4 y 5, para toda la comuna.
