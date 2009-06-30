@@ -1,4 +1,4 @@
-Mediante resolución 1.511, de 21 de noviembre de 2009, Ministerio de Defensa Nacional, Subsecretaría de Marina, se resolvió:
+Mediante resolución 1.511, de 21 de noviembre de 2008, Ministerio de Defensa Nacional, Subsecretaría de Marina, se resolvió:
 1. Modifícase el D.S. 1.264, de fecha 16 de noviembre de 1988, del Ministerio de Defensa Nacional, Subsecretaría de Marina, que otorgó al Sr. Fernando Vial Claro, Concesión sobre Porciones de Agua, en el siguiente sentido:
 A. Ubicación de la Concesión: Canal Calbuco, comuna de Calbuco, provincia de Llanquihue, X Región de Los Lagos (Sectores 1 y 2).
 B. Tipo de Concesión: Porción de Agua y Fondo de Mar.
