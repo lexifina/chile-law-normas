@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 25 de junio de 2009.- EDMUNDO PÉREZ YOMA, Vicepresidente de la República.- María Olivia Recart Herrera, Ministra de Hacienda (S).- Claudia Serrano Madrid, Ministra del Trabajo y Previsión Social.- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Juan Luis Monsalve Egaña, Jefe de Gabinete Ministro de Hacienda.
