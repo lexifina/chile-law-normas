@@ -1,13 +1,13 @@
 Artículo uno.- Fíjase la nómina oficial de los siguientes lagos navagables por buques de más de 100 toneladas de registro grueso, en las regiones que se indican:
 VI Región del Libertador General Bernardo O'Higgins
 Lago artificial o embalse Rapel
+Lago Cahuil
 VII Región del Maule
 Lago artificial o Embalse Colbún
 Lago Maule
 Lago Teno
 Lago Invernada
 Lago Vichuquén
-Lago o Laguna Cahuil
 VIII Región del Bío-Bío
 Lago Lanalhue
 Lago o Laguna Chica de San Pedro
