@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Deportivo Chimbarongo", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins, y personalidad jurídica concedida por decreto supremo de Justicia N° 5.303, de 15 de noviembre de 1956, en los términos que da testimonio el instrumento protocolizado bajo el N° 782, de fecha 4 de enero de 2008, ante el Notario Público de Chimbarongo, don Guillermo Pérez Díaz.
+2.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
