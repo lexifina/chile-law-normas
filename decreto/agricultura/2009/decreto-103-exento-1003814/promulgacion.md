@@ -1,0 +1,1 @@
+Anótese, comuníquese, y publíquese por cuenta de la entidad interesada.- Por orden de la Presidenta de la República, Reinaldo Ruiz Valdés, Ministro de Agricultura (S).- Hugo Lavados Montes, Ministro de Hacienda (S).
