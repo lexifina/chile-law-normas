@@ -1,0 +1,2 @@
+REVOCA CALIDAD DE AGENTE RETENEDOR DEL IVA A CONTRIBUYENTE QUE INDICA
+La IV Dirección Regional La Serena revoca la calidad de agente retenedor del Impuesto al Valor Agregado en las ventas que se indican, del contribuyente que se señala:
