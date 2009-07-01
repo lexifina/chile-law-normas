@@ -1,0 +1,1 @@
+Artículo 4°.- Durante los dos primeros años calendario de la entrada en vigencia de la presente ley, para los efectos de la aplicación de la letra b) del artículo 1° de esta ley, se utilizará como instrumento técnico de focalización la Ficha de Protección Social.
