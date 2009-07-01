@@ -15,7 +15,7 @@ Registro de 6.677 1.669 8.346
 Asociaciones Gremiales 3532
 Asociaciones de Armadores
 Artesanales de la Décima
-Región 18.800 4.700 23.500
+Región 10.681 4.700 15.381
 A.G., Registro de Asociación
 Gremial 156-10
 Sindicato de Armadores y
