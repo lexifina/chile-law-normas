@@ -1,0 +1,5 @@
+01) Promúlgase el Plan Regulador Comunal de Collipulli, correspondiente a los Centros Urbanos de Collipulli, Villa Esperanza, Mininco y Límites Urbanos de las localidades menores de Curaco y Villa Amargo.
+02) Deróganse las resoluciones señaladas en los Vistos 12) y 13) que aprobaron el Plan Regulador Comunal de Collipulli y los Límites Urbanos de los Centros Poblados Mininco y Villa Esperanza.
+03) Déjase sin efecto la resolución Nº 29, del 27.3.2007, del Gobierno Regional de la Araucanía que promulgó el Plan Regulador Comunal de Collipulli.
+04) El Gobierno Regional de la Araucanía deberá publicar en el Diario Oficial el texto íntegro de esta resolución y de la Ordenanza Urbana del Plan Regulador Comunal.
+05) Archívese un ejemplar de los planos y de la ordenanza correspondiente en el Conservador de Bienes Raíces de Collipulli, en la División de Desarrollo Urbano del Ministerio de la Vivienda y Urbanismo, en la Secretaría Regional Ministerial del Ministerio de la Vivienda y Urbanismo, IX Región, y en la Municipalidad de Collipulli.
