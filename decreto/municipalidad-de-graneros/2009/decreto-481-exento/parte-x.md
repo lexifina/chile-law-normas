@@ -1,0 +1,1 @@
+1º Apruébase Ordenanza Municipal de Ferias Libres de la Comuna de Graneros, el cual contiene 8 Títulos y 45 Artículos y que tiene como finalidad regular el funcionamiento que ejerza la comercialización de productos en la vía pública, los días, horas y lugares debidamente autorizados por la Municipalidad.
