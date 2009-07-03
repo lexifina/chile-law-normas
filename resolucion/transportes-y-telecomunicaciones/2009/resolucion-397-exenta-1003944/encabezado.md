@@ -1,0 +1,7 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS EN VÍAS Y TRAMOS QUE INDICA DE LA CIUDAD DE PUERTO MONTT
+Núm. 397 exenta.- Puerto Montt, 1 de junio de 2009.- Visto: La ley Nº18.059; los artículos 113º y 118º de la ley Nº18.290; el decreto supremo Nº83, de 1985, y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, relativo a las redes viales básicas; las resoluciones Nºs 59, de 1985, y 39, de 1992, ambas de la misma Secretaría de Estado mencionada; la resolución exenta Nº133, de 1999, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos; los oficios ordinarios NºT-692, de 14.05.2009, y NºT-738, de 29.05.2009, ambos del Sr. Alcalde de la I. Municipalidad de Puerto Montt, y la demás normativa que resulte aplicable.
+Considerando:
+1. La obra contratada por el Servicio de Vivienda y Urbanismo de la Región de Los Lagos, según resolución Nº58, de 20.04.2009, denominada como "Mejoramiento Eje Guillermo Gallardo-Santa Teresa-Sargento Silva de Puerto Montt, Tramos II y III", que significará durante el período de construcción, desvíos vehiculares, cambios de sentidos de tránsito y cierres permanentes y temporales de vías.
+2. El programa de cierres y desvíos, autorizado por la I. Municipalidad de Puerto Montt, de la propuesta presentada por la Sociedad Constructora Hurtado Ltda., la que ejecutará los trabajos en la vía, descritos en el punto 1 del presente Considerando.
+3. Que existen causas justificadas en los términos del artículo 118 de la ley Nº18.290,
+Resuelvo:
