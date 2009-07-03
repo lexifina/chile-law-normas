@@ -1,0 +1,6 @@
+DELEGA FACULTADES Y FUNCIONES EN FUNCIONARIOS QUE INDICA
+Núm. 1.091 exenta.- Santiago, 19 de junio de 2009.- Vistos: El DFL Nº1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; la ley Nº18.410, Orgánica de esta Superintendencia, y la resolución Nº1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º.- La conveniencia de agilizar los procedimientos que actualmente se tramitan en las distintas áreas técnicas de esta Superintendencia, a fin de dar mayor eficacia a la gestión que allí se desarrolla y de optimizar la labor fiscalizadora de la Superintendencia de Electricidad y Combustibles.
+2º.- La necesidad de este organismo de contar con funcionarios que desempeñen la función de Ministro de Fe de la institución, a efecto de dar valor legal a las copias de documentos o antecedentes emitidos o actuaciones verificadas por la Superintendencia.
+Resuelvo:
