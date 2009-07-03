@@ -1,9 +1,0 @@
-AUTORIZA DESVIO A LOS SERVICIOS DE LOCOMOCION COLECTIVA URBANA EN LAS COMUNAS DE MAULE Y TALCA
-Núm. 320 exenta.- Talca, 20 de julio de 2005.- Visto: Lo dispuesto en el decreto supremo Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, solicitudes del Sindicato de Trabajadores Independientes de Taxis Colectivos "Piduco" Línea 8 de Talca, de fecha 21 de junio de 2005 y de la Asociación Gremial de Taxis Colectivos Líneas 2 y 3 de Talca, de 16 de agosto de 2005.
-Considerando:
-Que, con fecha 21 de junio de 2005, el Sindicato de Trabajadores Independientes de Taxis Colectivos "Piduco", Línea 8 y posteriormente el día 16 de agosto de 2005, la Asociación Gremial de Taxis Colectivos Líneas 2 y 3 de Talca, han solicitado a este Secretario Regional Ministerial ejercer la facultad conferida por el artículo 49 del D.S. Nº 212/92, a fin de autorizar un área para prestar el servicio y alterar el trazado inscrito; esto es, establecer vías de extensión en el extremo Sur Oriente de su recorrido y así poder atender a los pobladores de Villa Francia, mientras se incorporan dichas calles a la red del Transporte Público.
-Que, el artículo 49 del D.S. Nº 212/92, dispone en su inciso primero que "Los servicios de taxis colectivos no podrán variar sus trazados, a menos que el Secretario Regional competente lo autorice por resolución en los siguientes casos:
-. para eludir vías congestionadas cuando el vehículo haya completado su capacidad, en cuyo caso, en la misma resolución podrá establecerse las vías alternativas que deberán utilizarse, y
-. en los extremos del trazado, para lo cual también se le faculta, para establecer, en la misma forma antes señalada un área dentro de la cual podrá prestarse el servicio y alterarse el trazado inscrito".
-Que, las solicitudes citadas en el Visto, se encuentra contemplada en el último caso señalado en el inciso primero del artículo 49 del D.S. Nº 212/92,
-Resuelvo:
