@@ -1,0 +1,35 @@
+TÍTULO I NORMAS GENERALES
+TÍTULO II DE LA ACTIVIDAD COMERCIAL, PROFESIONAL, INDUSTRIAL Y DE SERVICIOS
+CAPÍTULO 1 DE LAS SOLICITUDES Y PERMISOS
+CAPÍTULO 2 DEL OTORGAMIENTO DE LAS PATENTES Y PERMISOS
+CAPÍTULO 3 DE LOS CAMBIOS DE ACTIVIDADES, TRASLADOS, TRANSFERENCIAS Y ANULACIONES DE PATENTES
+CAPÍTULO 4 DEL ROL
+TÍTULO III DE CIERTAS ACTIVIDADES ESPECIALES
+CAPÍTULO 1 LOCALES DESTINADOS A LA EXHIBICIÓN, VENTA Y ARRENDAMIENTO DE VEHÍCULOS
+PÁRRAFO 1 De los sectores de ubicación
+PÁRRAFO 2 De las características de los locales y su funcionamiento
+CAPÍTULO 2 DE LOS ESTABLECIMIENTOS DE ENTRETENCIONES ELECTRÓNICAS
+CAPÍTULO 3 DE LAS FERIAS LIBRES Y DE CHACAREROS
+PÁRRAFO 1 De los lugares o locales de funcionamiento. .
+PÁRRAFO 2 Del comercio permitido
+PÁRRAFO 3 De los permisos para los puestos individuales.
+PÁRRAFO 4 De los requisitos de los puestos y locales.
+PÁRRAFO 5 Normas especiales respecto a algunos productos
+PÁRRAFO 6 De los feriantes
+PÁRRAFO 7 De la inspección
+CAPÍTULO 4 DEL COMERCIO EN LA VÍA PÚBLICA
+PÁRRAFO 1 Generalidades
+PÁRRAFO 2 De los kioscos a.- KIOSCOS DE DIARIOS, REVISTAS Y CONFITES
+PÁRRAFO 3 De los carros repartidores motorizados
+PÁRRAFO 4 Comercio ambulante
+PÁRRAFO 5 Del comercio excepcional de Navidad
+CAPÍTULO 5 DE LOS CAFÉ, CAFETERÍAS U OTROS ESTABLECIMIENTO SIMILARES
+PÁRRAFO 1 De los café-espectáculos
+PÁRRAFO 2 De las cafeterías u otros establecimientos similares
+CAPÍTULO 6 FUNCIONAMIENTO DE SALAS DE BILLAR Y POOL
+CAPÍTULO 7 NORMAS PARA EL OTORGAMIENTO DE PATENTES DE ALCOHOLES
+PÁRRAFO 1 Del otorgamiento de patentes de alcoholes
+PÁRRAFO 2 Renovación, caducidad, traslado y horario
+PÁRRAFO 3 De las patentes limitadas de alcoholes
+CAPÍTULO 8 DE LAS ACTIVIDADES OCASIONALES
+TÍTULO IV DE LAS SANCIONES
