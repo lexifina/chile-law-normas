@@ -1,0 +1,1 @@
+1º Prorrógase la fecha de cumplimiento del artículo 45º del decreto supremo Nº212/92 MTT, fijada por resolución exenta Nº3.583/2007, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, hasta el 1 de marzo de 2010.
