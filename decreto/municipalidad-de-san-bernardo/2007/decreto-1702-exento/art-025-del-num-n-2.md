@@ -4,5 +4,5 @@ b) Contarán con ventilación natural o mecanizada, cumpliendo con las normas de
 c) Contar con iluminación natural y/o artificial suficiente.
 d) Todo local deberá estar provisto de extintores de incendio con capacidad y características adecuadas al mismo.
 e) La numeración del local deberá indicarse claramente en la puerta de acceso del mismo, la que deberá ser totalmente independiente de la casa-habitación en que se ubicare.
-f) Deberán enfrentar una calle con un perfil de un ancho mínimo de 12 (doce) metros entre líneas oficiales. En el evento de que el local enfrente dos o más calles deberá cumplir, en ambos casos, con el requisito antes referido.
+f) Deberán enfrentar una calle con un perfil con un ancho mínimo según lo que indique el instrumento de planificación vigente.
 Todo lo anterior es sin perjuicio de las disposiciones contenidas en la Ley General de Urbanismo y Construcciones, Ordenanza General de Urbanismo y Construcciones, Código Sanitario y Ley N° 19.925 sobre esta materia.
