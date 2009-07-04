@@ -7,7 +7,7 @@ a) Locales de Distribución de vinos y licores
 5. En este tipo de establecimiento comercial quedan estrictamente prohibidas las ventas al por menor, vale decir, menos de 48 botellas envasadas o menos de 200 litros, cuando es a granel.
 b) Depósito de Bebidas Alcohólicas
 1. Contar con un local de superficie mínima de 25 m2 construidos.
-2. En este tipo de establecimiento comercial queda estrictamente prohibido expender otro tipo de productos, distintos del rubro de alcohol y de bebidas alcohólicas.
+2. En este tipo de establecimiento se podrá expender cigarrillos, confites, productos salados u otros artículos envasados de consumo rápido.
 3. Deberán contar con un programa mínimo de espacios, que contemple servicios higiénicos para el personal, una bodega y una sala de ventas.
 c) Minimercados
 Podrá funcionar un área destinada al expendio de bebidas alcohólicas envasadas, para ser consumidas fuera del local de venta, sus dependencias y estacionamientos.
@@ -32,11 +32,11 @@ Los locales en que funcionen las discotecas deberán reunir las siguientes condi
 9. Mantener luces de emergencia independientes a la iluminación general.
 10. Deberán contar con el número de estacionamientos que determina la normativa vigente para este tipo de local.
 11. Cuando el local se encuentre a desnivel con la vereda, se deberá contemplar una rampla antideslizante para los discapacitados.
-f) Pub y/o similares
+f) Pub
 Son locales donde se reúne público con funcionamiento nocturno, en que conjuntamente con el expendio de bebidas alcohólicas, se vende comida rápida.
 Los locales en que funcionan los pubs deberán reunir las siguientes condiciones:
 1. Capacidad máxima 60 personas.
-2. Superficie máxima local 150 M2, provisto de servicios higiénicos independientes para hombres y mujeres y personal de servicio.
+2. Superficie máxima local según coeficiente máximo de constructibilidad relacionado con el coeficiente máximo de ocupación de suelo, definidos según zonas del instrumento de planificación vigente, provisto de servicios higiénicos independientes para hombres y mujeres y personal de servicio.
 3. Cumplir con la resistencia al fuego de acuerdo a lo dispuesto en el artículo 4.3.3. de la Ordenanza General de Urbanismo y Construcciones.
 4. Las cortinas, telones, alfombras, lámparas o cualquier objeto especial que sirva de adorno al establecimiento deben ser de material incombustible.
 5. La iluminación de estas dependencias deberá cumplir medidas especiales de seguridad indicadas en la Ordenanza General de Urbanismo y Construcciones.
