@@ -1,2 +1,0 @@
-1.- Apruébase como documento de seguridad para las Estaciones de Barco, Estaciones Costeras y Estaciones Base en posesión de la respectiva licencia otorgada por esta Dirección General, el adjunto "Manual para uso en el Servicio Móvil Marítimo".
-2.- La Oficina de Reglamentos y Publicaciones Marítimas, incorporará el citado Manual al Listado de Publicaciones Territorio Marítimo y dispondrá lo conveniente para su edición, publicación y distribución.
