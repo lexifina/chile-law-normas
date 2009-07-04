@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Naciones", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de abril de 2007, 22 de julio de 2008 y 12 de marzo de 2009, otorgadas ante los Notarios Públicos de Santiago don Clovis Toro Campos, la primera, y don Alberto Mozó Aguilar, la segunda y tercera.
