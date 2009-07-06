@@ -1,0 +1,1 @@
+Delégase en el Subsecretario de Hacienda la representación del Fisco para la ejecución de los actos y celebración de los contratos de suministro de bienes y prestación de servicios necesarios para el cumplimiento de los fines propios de la Secretaría y Administración General del Ministerio de Hacienda, cuyos montos asociados no excedan de 5.000 UTM.
