@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de San Fernando, señal distintiva XQK-079, individualizada en la letra e) de los Vistos, cuyo titular era Sociedad de Comunicaciones Álvarez y Muñoz Limitada, RUT Nº 77.280.450-4.
