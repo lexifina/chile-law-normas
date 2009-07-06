@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "CEC Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de junio y 6 de octubre de 2008 y 15 de abril de 2009, otorgadas ante los Notarios Públicos de Santiago, don R. Alfredo Martin Illanes, la primera y tercera y don Francisco Rubén Rojas Arriagada, suplente del titular don R. Alfredo Martin Illanes, la segunda.
