@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 6 de abril de 2009, presentada por doña Alejandrina Aquea Berríos (RUT N° 13.017.307-1), al cargo de Secretaria Regional Ministerial de Economía de la Región de Atacama, grado 5° EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que la Sra. Aquea Berríos no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
