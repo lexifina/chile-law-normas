@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA LEONORA EMPERATRIZ GALAZ ORTIZ AL CARGO DE SECRETARIA REGIONAL MINISTERIAL DE LA REGIÓN DE AYSÉN
+Núm. 134.- Santiago, 6 de mayo de 2009.- Visto: Ley N° 20.314; artículo N° 146, letra a) 147 del DFL N° 29/2004, de Hacienda, que fija el Texto Refundido, Coordinado y Sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; DFL N° 1/18.834, de 1990, de Economía; lo dispuesto en el artículo N° 62 del DFL 1/19.175, 2005, del Ministerio del Interior que Fija el Texto Refundido, Coordinado, Sistematizado y Actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; resolución N° 1.600, de 2008, de la Contraloría General de la República y renuncia que se acompaña.
+Decreto:
