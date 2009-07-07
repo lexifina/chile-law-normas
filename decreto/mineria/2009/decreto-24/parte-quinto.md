@@ -1,0 +1,1 @@
+Artículo quinto: Solicítese a la adjudicataria proceder al pago del precio ofrecido por esta concesión, equivalente al uno por ciento (1%) de la inversión total comprometida en el proyecto de exploración de energía geotérmica presentado en la Licitación Pública "Polloquere 1", conforme el número 9.3 de las Bases Administrativas y Técnicas Particulares de la licitación mencionada.
