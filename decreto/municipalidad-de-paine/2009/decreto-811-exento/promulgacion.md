@@ -1,0 +1,1 @@
+Anótese, cúmplase, comuníquese y remítase el presente decreto a las Direcciones Municipales que corresponda. Hecho, archívese.- Diego Vergara Rodríguez, Alcalde.- Herma Verdugo Pizarro, Secretaria Municipal.
