@@ -1,0 +1,1 @@
+Anótese, publíquese, cúmplase y archívese.- Raúl Saldívar Auger, Alcalde.- María Mercedes Ábalos Córdova, Secretaria Municipal.
