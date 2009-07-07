@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACIÓN S.M.O. VETERINARIA DE JAIME BELTRÁN MIRANDA PARA EFECTUAR UNA COLECTA PÚBLICA
+Núm. 950 exenta.- Santiago, 1 de julio de 2009.- Vistos: Lo solicitado por la entidad denominada Fundación S.M.O. Veterinaria de Jaime Beltrán Miranda, mediante presentación de 11.11.08 y junio de 2009; lo dispuesto en el D.S. Nº955 de 1974 de Interior, y sus modificaciones; la ley Nº19.880, sobre Nuevo Procedimiento Administrativo; ley Nº20.285, sobre Acceso a la Información Pública y su Reglamento; art. 2º de la ley Nº19.175, y resolución Nº1600/08 de la Contraloría General de la República.
+Resuelvo:
