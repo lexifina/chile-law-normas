@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 1 de febrero de 2009, presentada por doña Leonora Emperatriz Galaz Ortiz (RUT N° 10.271.357-5), al cargo de Secretaria Regional Ministerial de Economía de la Región de Aysén, grado 5° EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que la Sra. Galaz Ortiz no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
