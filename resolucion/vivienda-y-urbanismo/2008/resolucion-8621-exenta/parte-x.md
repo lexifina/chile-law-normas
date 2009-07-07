@@ -1,7 +1,7 @@
 1º Apruébase la nómina de proyectos seleccionados y los recursos respectivos con Calificación Definitiva para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda correspondiente al undécimo concurso efectuado el último día hábil del mes de noviembre de 2008, establecido por resolución exenta Nº 7.024 (V. y U.), de 2007, para la Región de Arica y Parinacota, Valparaíso, Bío Bío, Araucanía, Los Lagos y Metropolitana:
 VER DIARIO OFICIAL DE 02.01.2009, PÁGINA 16.
 2º Apruébase la nómina de proyectos pre-seleccionados y los recursos respectivos con Calificación Condicional para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda correspondiente al undécimo concurso efectuado el último día hábil del mes de noviembre de 2008, establecido por resolución exenta Nº 7.024 (V. y U.), de 2007, para las Regiones de Tarapacá, Coquimbo, Valparaíso, Bío Bío, Araucanía, Los Ríos, Aysén y Metropolitana, que se incluyen en la siguiente tabla:
-VER DIARIO OFICIAL DE 02.01.2009, PÁGINA 16.
+VER DIARIO OFICIAL DE 07.07.2009, PAGINA 29.
 A los proyectos pre-seleccionados señalados en la tabla anterior, no se les otorgará Certificado de Subsidio hasta que mediante resolución del SEREMI respectivo se declare su calidad de proyecto seleccionado una vez obtenida la Calificación Definitiva, conforme lo establece el artículo 41 del D.S. Nº 174 (V. y U.), de 2005.
 3º En relación a los números 1º y 2º de la presente resolución, los recursos comprometidos para los proyectos seleccionados y pre-seleccionados en el concurso correspondiente al mes de noviembre del 2008, se detallan en el siguiente cuadro por región del país:
-VER DIARIO OFICIAL DE 02.01.2009, PÁGINA 16.
+VER DIARIO OFICIAL DE 07.07.2009, PAGINA 29.
