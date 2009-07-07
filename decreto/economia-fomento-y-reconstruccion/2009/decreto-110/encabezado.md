@@ -1,0 +1,4 @@
+NOMBRA A DOÑA CARMEN GLORIA OLAVE LAVÍN MIEMBRO TITULAR DEL TRIBUNAL DE PROPIEDAD INDUSTRIAL
+Núm. 110.- Santiago, 9 de abril de 2009.- Visto: Lo dispuesto en el artículo 32 Nº10 de la Constitución Política de la República de Chile; en el Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº29, de 2004, del Ministerio de Hacienda; en la ley Nº19.039, especialmente en su artículo 17º bis C; en el oficio Nº1460, del 12 de marzo de 2009, de la Excma. Corte Suprema; en la resolución Nº1.600, de 2008, de la Contraloría General de la República; y en los demás antecedentes que se han tenido a la vista.
+Considerando: Que mediante el oficio referido en los Vistos, la Excma. Corte Suprema ha comunicado la formación de la terna para proveer el cargo de miembro titular del Tribunal de Propiedad Industrial,
+Decreto:
