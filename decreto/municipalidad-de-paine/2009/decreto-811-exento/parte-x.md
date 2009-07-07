@@ -1,0 +1,1 @@
+Apruébase cambio de Tasa a una Tasa Diferenciada para cobro de Patente Comercial en zona de Laguna de Aculeo a 2,5 por mil anual, en atención al acuerdo tomado en Sesión Ordinaria Nº20 de fecha 25 de junio de 2009.
