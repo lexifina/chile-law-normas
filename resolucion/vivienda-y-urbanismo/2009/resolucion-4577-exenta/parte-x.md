@@ -1,0 +1,11 @@
+1.- Modifícase la Resolución Exenta Nº 876 (V. y U.), de 2009, que llama a concurso para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda para el año 2009, en el siguiente sentido:
+a) Reemplázase en el primer inciso del número 1 la expresión "a partir del mes de marzo hasta el mes de noviembre" por la locución "a partir del mes de marzo hasta el mes de octubre".
+b) Reemplázase la tabla inserta en su número 2°, donde se establecen los recursos dispuestos para la selección para cada región, por la siguiente:
+VER DIARIO OFICIAL DE 08.07.2009, PAGINA 5.
+2.- Apruébase la nómina de proyectos seleccionados y los recursos respectivos con Calificación Definitiva para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda correspondiente al concurso efectuado el día 29 de mayo de 2009, establecido por Resolución Exenta Nº 876 (V. y U.), de 2009, para las Regiones de Tarapacá, Valparaíso, O'Higgins, Bío Bío, Los Lagos y Metropolitana:
+VER DIARIO OFICIAL DE 08.07.2009, PAGINA 5.
+3.- Apruébase la nómina de proyectos pre-seleccionados y los recursos respectivos con Calificación Condicional para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda correspondiente al concurso efectuado el día 29 de mayo de 2009, establecido por Resolución Exenta Nº 876 (V. y U.), de 2009, para las Regiones de Coquimbo, Valparaíso, Los Ríos y Metropolitana, que se incluyen en la siguiente tabla:
+VER DIARIO OFICIAL DE 08.07.2009, PAGINA 5.
+A los proyectos pre-seleccionados señalados en la tabla anterior no se les otorgará Certificado de Subsidio hasta que mediante Resolución del SEREMI respectivo se declare su calidad de proyecto seleccionado una vez obtenida la Calificación Definitiva, conforme lo establece el artículo 41 del D.S. Nº 174 (V. y U.), de 2005.
+4.- Los recursos comprometidos conforme a los números 2 y 3 de la presente Resolución, para los proyectos seleccionados y pre-seleccionados en el concurso correspondiente al mes de mayo del 2009, se detallan en el siguiente cuadro por cada región:
+VER DIARIO OFICIAL DE 08.07.2009, PAGINA 6.
