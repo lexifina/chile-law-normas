@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 23 de abril de 2009, la renuncia voluntaria presentada por don Pedro Miric Parra, RUN 8.798.029-4, Profesional, Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación de Antofagasta (Antofagasta).
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
