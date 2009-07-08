@@ -1,0 +1,2 @@
+1.- Nómbrase a don Tomás Andrews Hamilton (RUN Nº9.099.099-3), como Síndico Privado de Quiebras, para que ejerza sus funciones en las Regiones Metropolitana, Primera, Segunda, Tercera, Cuarta, Quinta, Sexta, Séptima, Octava, Novena, Décima, Décima Cuarta, y Décima Quinta.
+2.- Inclúyase en la Tercera Nómina Nacional de Síndicos, fijada por decreto Nº1.071, de 10 de noviembre de 1983, a don Tomás Andrews Hamilton.
