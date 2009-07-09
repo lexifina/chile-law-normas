@@ -1,0 +1,1 @@
+Anótese, comuníquese a las entidades públicas, entidades privadas, unidades municipales, y medios de comunicación local, publíquese y archívese.- René Aravena Riffo, Alcalde.- Juan A. Eugenin Eugenin, Secretario Municipal.
