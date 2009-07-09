@@ -1,0 +1,28 @@
+FIJA LA ESTRUCTURA, NIVEL Y MECANISMO DE INDEXACIÓN DE LAS TARIFAS DE LOS SERVICIOS AFECTOS A FIJACIÓN TARIFARIA SUMINISTRADOS POR COMUNICACIÓN Y TELEFONÍA RURAL S.A.
+Santiago, 23 de febrero de 2009.-Con esta fecha se ha decretado lo que sigue:
+Núm. 16.- Vistos:
+a) Lo dispuesto en el artículo 32º Nº6, de la Constitución Política de la República;
+b) La ley Nº18.168, General de Telecomunicaciones, en adelante e indistintamente la Ley, y, en particular, lo previsto en su Título V y artículos 24° bis y 25º;
+c) El Decreto Supremo N°4, de 2003, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que aprueba el Reglamento que regula el procedimiento, publicidad y participación del proceso de fijación tarifaria establecido en el Título V de la Ley N°18.168, General de Telecomunicaciones;
+d) El Decreto Supremo N°381, de 1998, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que aprueba el Reglamento para las Comisiones de Peritos constituidas de conformidad al Título V de la Ley N°18.168, General de Telecomunicaciones;
+e) El Decreto Supremo N°50, de 1988, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Señalización Telefónica, y sus modificaciones;
+f) El Decreto Supremo N°746, de 1999, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Encaminamiento Telefónico;
+g) El Decreto Supremo N°747, de 1999, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Numeración Telefónica, y sus modificaciones;
+h) El Decreto Supremo N°45, de 1988, del Ministerio de Transportes y Telecomunicaciones, que aprueba Plan Técnico Fundamental de Transmisión Telefónica, y sus modificaciones;
+i) El Decreto Supremo Nº189, de 1994, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que aprueba el Reglamento para el Sistema de Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia Nacional e Internacional, y sus modificaciones;
+j) El Decreto Supremo Nº425, de 1996, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Reglamento del Servicio Público Telefónico, y sus modificaciones;
+k) El Decreto Supremo Nº556, de 1997, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones, y sus modificaciones;
+l) Decreto Supremo Nº510, de 2004, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que Fija Formato y Contenido Mínimo de la Cuenta Única Telefónica;
+m) Decreto Supremo Nº142, de 2005, de los Ministerios de Transportes y Telecomunicaciones, Interior y Justicia, que aprueba el Reglamento sobre Interceptación y Grabación de Comunicaciones Telefónicas y de Otras Formas de Telecomunicación;
+n) Lo dispuesto en las Resoluciones Exentas Nº1007, de 1995, Nº188, de 1999, Nº316, de 2000, N°817, de 2000, Nº 953, de 2000, Nº1319, de 2004, Nº29, de 2005, Nº159, de 2006, Nº1667, de 2006, Nº1686, de 2006, Nº114, de 2007, Nº1368, de 2007, Nº1454, de 2007, Nº306, de 2008, Nº403, de 2008, todas de la Subsecretaría de Telecomunicaciones y demás normas e instructivos que sean aplicables de acuerdo a la naturaleza del servicio regulado;
+o) Lo dispuesto en las resoluciones Nº389, de 1993, Nº515, de 1998, Nº686, de 2003, todas de la Honorable Comisión Resolutiva, hoy Tribunal de Defensa de la Libre Competencia y, el Informe Nº2, de 30 de enero de 2009, de dicho Tribunal;
+p) El Decreto Supremo Nº 353, de 2001, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Reglamento del Fondo de Desarrollo de las Telecomunicaciones;
+q) Los Decretos Supremos N°149, 150, 151, 152, 153, 154, 155 y 156, todos de 1996; Nº72, 73, 74, 75, 76, 77, 78, 79, 80, 81, 82, 83, 84, 411, 412, 413, 414, 415 y 416, todos de 1997; Nº138, 140, 141, 143, 144, 146, 147, 538 y 539, todos de 1998; Nº583, 584, 585, 586, 587, 588 y 589, todos de 1999; Nº380, 578, 580, 581, 582, 583, 584 y 585, todos de 2000; y Nº22, 23 y 24, todos de 2001, todos del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones posteriores, que otorgaron concesiones de servicio público telefónico a Comunicación y Telefonía Rural S.A., en adelante la Concesionaria;
+r) La Resolución N°1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón.
+Considerando:
+1) Que corresponde a los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción fijar, de conformidad a lo dispuesto en los artículos 30º a 30º J de la Ley, la estructura, nivel y mecanismo de indexación tarifaria de los servicios señalados en los artículos 24° bis y 25°, inciso final, de la Ley;
+2) Que las Bases Técnico Económicas Definitivas fueron establecidas, a propuesta de la Concesionaria, por la Subsecretaría de Telecomunicaciones, mediante resolución exenta N°289, de 28 de marzo de 2008;
+3) Que, la proposición tarifaria y el estudio que la fundamenta, fue remitido por la Concesionaria mediante correo electrónico de 28 de agosto de 2008;
+4) Que, el Informe de Objeciones y Contraproposiciones evacuado por los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, fue remitido a la Concesionaria mediante correo electrónico de 26 de diciembre de 2008;
+5) Que, el Informe de Modificaciones e Insistencias, respecto de las tarifas propuestas, fue presentado por la Concesionaria, con fecha 24 de enero de 2009.
+Decreto:
