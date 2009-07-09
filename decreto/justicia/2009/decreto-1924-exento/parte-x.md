@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Instituto Nacional de Seguridad Social Chileno", la que también podrá llamarse "INAS Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de marzo de 2008 y 13 de enero de 2009, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
