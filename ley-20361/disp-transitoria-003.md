@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Las modificaciones introducidas por el número 3) del artículo 1°, serán aplicables a los integrantes titulares del Tribunal de Defensa de la Libre Competencia a contar del 12 de mayo de 2010.

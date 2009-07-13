@@ -1,0 +1,4 @@
+LEY Núm. 20.361
+MODIFICA EL DECRETO CON FUERZA DE LEY Nº1 DEL MINISTERIO DE ECONOMÍA, FOMENTO Y RECONSTRUCCIÓN, DE 2005, SOBRE TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
