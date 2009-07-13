@@ -1,0 +1,5 @@
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de los Nºs. 2º, letra c), 7º, 16 y 17, letra f), en relación con la letra n) que se incorpora al artículo 39, inciso segundo, del cuerpo legal antes indicado, todos del artículo primero del mismo, y que por sentencia de 23 de junio de 2009 en los autos Rol Nº 1.377-09-CPR.
+D e c l a r ó:
+1.- Que las normas comprendidas en el artículo 1º, Nºs 2º, letra c), 7º, 16 y 17, letra f) en relación con la letra n) que se incorpora al artículo 39, inciso segundo, del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, del proyecto remitido son constitucionales.
+2.- Que las normas comprendidas en el artículo 1º, Nºs 2º, letras a), b), d) y e), 3º, 4º, 6º, 8º, 9º y 14 del proyecto remitido son igualmente constitucionales.
+Santiago, 26 de junio de 2009.- Rafael Larraín Cruz, Secretario.
