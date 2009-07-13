@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- Las nuevas modalidades de nombramiento y remoción del Fiscal Nacional Económico que establece esta ley, se aplicarán a partir de la fecha en que quede vacante el referido empleo.
