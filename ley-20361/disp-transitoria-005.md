@@ -1,0 +1,1 @@
+Artículo quinto transitorio.- El gasto que represente la aplicación de esta ley durante el año 2009, se financiará con cargo al ítem 50-01-03-24-03.104 de la Partida del Tesoro Público de la Ley de Presupuestos para dicho año.".
