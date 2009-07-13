@@ -2,7 +2,7 @@ Primero: Decláranse Normas Oficiales de la República de Chile, las siguientes:
 NCh 1011/1.Of80 Leche y productos lácteos - Muestreo - Parte 1: Leche cruda.
 NCh 1011/2.Of80 Leche y productos lácteos - Muestreo - Parte 2: Productos elaborados.
 NCh 1012.Of80 Leche para consumo - Requisitos.
-NCh 1013.Of80 Leche en polvo y leche en polvo instantánea - Requisitos.
+NCh 1013.Of80 ANULADA Y REEMPLAZADA.
 NCh 1014.Of80 Leche condensada - Requisitos.
 NCh 1015.Of80 Lecha evaporada - Requisitos.
 NCh 1665.Of80 Leche y productos lácteos - Determinación de la actividad de fosfatasa - Método de referencia.
