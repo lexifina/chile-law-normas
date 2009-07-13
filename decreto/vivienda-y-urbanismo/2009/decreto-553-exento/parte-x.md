@@ -1,0 +1,5 @@
+1º.- Decláranse Normas Oficiales de la República de Chile, las normas técnicas que se indican a continuación:
+NCh 1534/1. Of 2008 Mecánica de suelos - Relaciones humedad/densidad - Parte 1: Métodos de compactación con pisón de 2,5 kg y 305 mm de caída.
+NCh 1534/2. Of 2008 Mecánica de suelos - Relaciones humedad/densidad - Parte 2: Métodos de compactación con pisón de 4,5 kg y 457 mm de caída.
+2º.- El presente decreto se publicará en el Diario Oficial. Las normas en él identificadas tendrán vigencia a partir de la fecha de publicación. El texto íntegro de las normas será publicado en documento oficial del Instituto Nacional de Normalización.
+3º.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dichas normas, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo, que la declara norma oficial de la República y a la Biblioteca Nacional.
