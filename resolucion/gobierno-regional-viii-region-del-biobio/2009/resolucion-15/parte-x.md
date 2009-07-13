@@ -1,0 +1,3 @@
+1.- Promúlgase el Plan Regulador Comunal de Nacimiento de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano PRCN-01 (1 de 2 y 2 de 2) confeccionado a escala 1:5.000 por la Municipalidad de Nacimiento, documentos que por la presente Resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Nacimiento.
+2.- Publíquese la presente Resolución y el texto completo de la Ordenanza Local en el Diario Oficial de la República de Chile y archívese los planos y la Ordenanza correspondiente en el Conservador de Bienes Raíces respectivo.
