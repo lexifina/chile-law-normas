@@ -1,0 +1,2 @@
+1° Créase a contar del martes 4 de agosto de 2009 una Junta Inscriptora Temporal, que funcionará en la Circunscripción Electoral denominada "Laguna Verde", en la comuna de Valparaíso, provincia de Valparaíso, V Región, la que tendrá competencia en la comuna señalada.
+2° La Junta Inscriptora que se crea funcionará durante el año 2009 desde el 4 de agosto y hasta el cierre del período de inscripciones electorales de este año.
