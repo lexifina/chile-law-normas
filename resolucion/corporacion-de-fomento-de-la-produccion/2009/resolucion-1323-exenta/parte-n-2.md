@@ -1,0 +1,1 @@
+2º Publíquense las "Normas de Procedimiento para la Fiscalización de Centros de Investigación y Contratos de Investigación y Desarrollo certificados por CORFO de la Ley Nº20.241" en el sitio web www.corfo.cl/incentivotributario.
