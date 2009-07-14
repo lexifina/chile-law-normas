@@ -1,0 +1,3 @@
+APRUEBA CAMBIO DE TASA DE PATENTES MUNICIPALES
+Núm. 362/2009.- Papudo, 26 de junio de 2009.- Vistos: La Ley de Rentas Municipales D.L. 3063/79, la resolución Nº1600/2008, de la Contraloría General de la República; el acuerdo del Concejo Municipal adoptado en sesión ordinaria del 26 de junio de 2009; la sentencia ejecutoriada del Tribunal Electoral Regional Valparaíso, de fecha 24 de noviembre 2008 y registrada con el Rol 1063-2008, que me proclama alcaldesa de la Ilustre Municipalidad de Papudo; y, las facultades que me confiere la Ley Nº18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
