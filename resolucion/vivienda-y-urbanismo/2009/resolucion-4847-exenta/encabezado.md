@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN EXENTA Nº 2937, DE FECHA 6 DE MAYO DE 2009, QUE LLAMA A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS DE LAS REGIONES DEL LIBERTADOR BERNARDO O'HIGGINS, MAULE, BÍO - BÍO, ARAUCANÍA, LOS RÍOS Y LOS LAGOS; Y FIJA EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 10 de julio de 2009.- Hoy se resolvió lo que sigue:
+Núm. 4.847 exenta.- Visto:
+1) El D.S. Nº 255 (V. y U.), de 2006, que regula el Programa de Protección del Patrimonio Familiar, y sus modificaciones;
+2) La Resolución Exenta Nº 8433 y sus modificaciones, del Ministerio de Vivienda y Urbanismo, de fecha 19 Diciembre de 2008, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2009, para subsidios habitacionales en sistemas y programas que indica.
+3) La Resolución Exenta Nº 2937, del Ministerio de Vivienda y Urbanismo, de fecha 06 de mayo de 2009, publicada en el Diario Oficial el 09 de Mayo de 2009, que llama a postulación para el desarrollo de proyectos del Título II, Mejoramiento de la Vivienda del Programa de Protección del Patrimonio Familiar para el Acondicionamiento Térmico de Viviendas de las regiones del Libertador Bernado O'Higgins, Maule, Bío-Bío, la Araucanía, Los Ríos y Los Lagos; fija el monto de recursos disponibles y su forma de distribución, dicto la siguiente
+Resolución :
