@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS MILTON FERNÁNDEZ HERNÁNDEZ COMO SECRETARIO REGIONAL MINISTERIAL REGIÓN DE AYSÉN
+Núm. 50.- Santiago, 2 de febrero de 2009.- Visto: Ley Nº20.314; Arts. Nºs. 3º, 7º y 14º DFL Nº29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, Estatuto Administrativo; Art. Nº19º de la ley Nº19.185; DFL Nº1/18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el DFL 1-19.175, de 2005, del Ministerio del Interior; en el DFL Nº9, de 2007, del Ministerio de Hacienda; resolución Nº1.600, de 2008, de la Contraloría General de la República, y antecedentes que se acompañan,
+Decreto:
