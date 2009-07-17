@@ -1,0 +1,2 @@
+1. Suprímese a contar del día 1º de julio de 2009, la Suboficina Presidente Ríos del Servicio de Registro Civil e Identificación que funciona en el Hospital Las Higueras, en la comuna de Presidente Ríos, Región del Bío Bío.
+2. Efectúese el traslado de los registros, documentos y demás antecedentes, de la Suboficina de Presidente Ríos a la Oficina de Registro Civil e Identificación de Presidente Ríos, debidamente inventariados, los que permanecerán bajo su custodia.
