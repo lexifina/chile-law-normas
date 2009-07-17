@@ -1,0 +1,1 @@
+Artículo primero: Amplíase el decreto exento Nº1.758, de 2009, del Ministerio del Interior, en el sentido que autoriza que el vehículo asignado a la Gobernación Provincial de Última Esperanza, placa patente BYZW.46-6, circule, además, sin el Disco Fiscal al que se refiere el artículo 3º del decreto ley Nº799, de 1974.
