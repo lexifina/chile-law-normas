@@ -1,0 +1,3 @@
+1º.- Autorízase conforme a lo dispuesto en el artículo 1º del decreto ley Nº799, de 1974, la circulación en horario inhábil y los días sábados en la tarde, domingos y festivos, de los vehículos de propiedad de la Subsecretaría de Salud Pública y asignados a las Secretarías Regionales Ministeriales de Salud que se individualizan a continuación:
+VER DIARIO OFICIAL DE 17,07.2009, PÁGINA 11.
+2º.- Déjanse sin efecto los siguientes decretos exentos del Ministerio de Salud, Nº449, de 10 de marzo de 2000, Nº497, de 3 de septiembre de 2004, Nº930, de 10 de julio de 2007 y Nº480, de 4 de mayo de 2009, no habiendo completado totalmente su tramitación los tres últimos actos administrativos señalados.
