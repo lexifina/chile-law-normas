@@ -1,0 +1,4 @@
+1º.- Nómbrase a contar del 1 de abril del 2009, a don Enrique Francisco Astudillo Pinto, RUN 11.402.250-0, Profesional, en el cargo de Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos, del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Valparaíso.
+2º.- La persona nombrada asumirá de inmediato sus funciones por razones impostergables de buen servicio.
+3º.- Déjase constancia que durante el presente nombramiento el señor Astudillo Pinto conservará la propiedad de su cargo de Jefe de Departamento, grado 5º de la Escala Única de Sueldos, Planta de Directivos, de este Ministerio.
+4º.- Impútese el gasto que demande este decreto a la Partida 21-01-01, Subtítulo 21-01-001, "Sueldos y Sobresueldos del Personal de Planta", del presupuesto del Ministerio de Planificación (Serplac Región Valparaíso).
