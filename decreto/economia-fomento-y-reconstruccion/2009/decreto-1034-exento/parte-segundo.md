@@ -1,0 +1,1 @@
+Artículo segundo.- Modifíquese el decreto exento Nº1.156, de 28.08.08 del Ministerio de Economía, Fomento y Reconstrucción, respecto del aparcamiento transitorio Cerro La Campana Nº916 identificado en la comuna de Las Condes, siendo ésta, la comuna de Pudahuel.
