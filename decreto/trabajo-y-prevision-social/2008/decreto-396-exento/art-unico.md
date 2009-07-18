@@ -1,0 +1,1 @@
+Artículo único: Modifícase el reglamento particular del Servicio de Bienestar del Personal de la Universidad de Valparaíso aprobado por decreto supremo Nº36, de 2001, sustituyendo en las letras c, d y e, de su artículo 7, la expresión "hasta el 1% de sus", por "hasta el 3% de sus".
