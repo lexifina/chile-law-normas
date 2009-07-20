@@ -1,0 +1,3 @@
+RECTIFICA RESOLUCIÓN N° 2.920 EXENTA, DE 2009, QUE ESTABLECE FECHA DE VIGENCIA PARA LA EXIGENCIA DE ESTUDIOS DE BIOEQUIVALENCIA
+Núm. 3.343 exenta.- Santiago, 6 de julio de 2009.- Vistos: La resolución exenta Nº2.920, de 8 de junio de 2009, que establece fecha de vigencia para la exigencia de estudios de bioequivalencia de productos farmacéuticos monodroga que contienen imatinib mesilato, fenitoína sódica, biperideno clorhidrato, levotiroxina sódica, doxiciclina hiclato - monohidrato - clorhidrato, abacavir sulfato, efavirenz, didanosina, fosamprenavir cálcico y prednisona, y teniendo presente lo dispuesto en el artículo 62 de la ley 19.880, dicto la siguiente
+Resolución:
