@@ -1,1 +1,1 @@
-Tercero: A contar de la fecha mencionada, esto es, el 1 de junio de 2009, todos los productos farmacéuticos que soliciten registro y que contengan el principio activo antes mencionado, deberán presentar los protocolos de los estudios de bioequivalencia respectivos.
+Tercero: A contar de la fecha mencionada, esto es, el 1 de julio de 2009, todos los productos farmacéuticos que soliciten registro y que contengan el principio activo antes mencionado, deberán presentar los protocolos de los estudios de bioequivalencia respectivos.
