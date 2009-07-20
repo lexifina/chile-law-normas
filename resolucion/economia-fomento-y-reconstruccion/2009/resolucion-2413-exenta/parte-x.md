@@ -1,0 +1,3 @@
+1º.- Rectifícase el numeral 1º de la resolución exenta Nº2.403 de 2009, que modificó el numeral 1º letra A) de la resolución exenta Nº510 de 2009, ambas de esta Subsecretaría, en el sentido de indicar que las asignaciones del recurso Anchoveta Engraulis ringens, correspondientes a las organizaciones de pescadores artesanales Sindicato de Trabajadores Independientes Pescadores Artesanales y Armadores Cerqueros de Valdivia, Registro Sindical Único 10.02.0409, y Asociación Gremial de Armadores Cerqueros de la Región de los Ríos - ACER A.G., Registro de Asociaciones Gremiales 3.793 de 2007, son las siguientes, y no las que allí se indican:
+A) Pesquería artesanal de Anchoveta
+VER DIARIO OFICIAL DE 20.07.2009, PÁGINA 9.
