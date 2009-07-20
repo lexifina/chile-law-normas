@@ -1,0 +1,3 @@
+1º.- Modifíquese el numeral 1º letra A) de la resolución exenta Nº511, de 2009, de esta Subsecretaría, que distribuye la fracción artesanal de pesquería de Anchoveta, Sardina común y Jurel en la X Región, sometida al Régimen Artesanal de Extracción por unidad de asignación organizaciones de pescadores artesanales, para el período comprendido entre la fecha de entrada en vigencia de la resolución antes indicada y el 31 de diciembre de 2009, en el sentido de reemplazar las asignaciones del recurso Anchoveta Engraulis ringens para las organizaciones de pescadores artesanales por las siguientes:
+A) Pesquería artesanal de Anchoveta
+VER DIARIO OFICIAL DE 20.07.2009, PÁGINA 7.
