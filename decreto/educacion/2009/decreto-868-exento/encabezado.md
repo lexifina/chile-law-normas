@@ -1,0 +1,9 @@
+AMPLÍA DECRETO N° 757 EXENTO, DE 2007, DEL CENTRO DE FORMACIÓN TÉCNICA MANPOWER
+Núm. 868 exento.- Santiago, 15 de mayo de 2009.- Considerando:
+Que el Centro Formación Técnica Manpower ha sido reconocido oficialmente en virtud de las normas contenidas en la Ley N° 18.962, Orgánica Constitucional de Enseñanza, mediante decreto exento de Educación N° 757, del 16 de abril de 2007, e inscrito en el Libro de Registro correspondiente con el N° 355;
+Que, mediante decreto exento de Educación N° 3.405, del 12 de noviembre de 2008, fueron aprobadas las modificaciones introducidas a la carrera Asistente Ejecutivo Bilingüe, diseñada en módulos de formación técnica, con enfoque de competencias laborales, del Centro de Formación Técnica Manpower, según lo establecido en el artículo 8° del decreto N°186, de 2002, que aprueba Reglamento Especial de la Ley N°19.518, de 2002, del Estatuto de Capacitación y Empleo;
+Que el representante legal del Centro de Formación Técnica Manpower ha presentado, con fechas 2 de octubre de 2008 y 20 de febrero de 2009, proyecto de desarrollo para la creación de una sede en la ciudad de Concepción;
+Que, revisados los antecedentes, éstos han sido aprobados en tiempo y forma;
+Que, según lo estipulado en el artículo 14° del decreto N°186, de 2002, se hace necesario dictar el acto administrativo correspondiente;
+Vistos: Lo dispuesto en el artículo 73° del DFL N° 1, de 2005, publicado en el Diario Oficial de fecha 21 de febrero de 2006, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.962, Orgánica Constitucional de Enseñanza; el decreto exento de Educación N° 757, de 2007; la ley N° 19.880; los artículos 9°, 22° y 23° del D.S. N° 1.080, de 1983; la ley N°19.518, de 2002, y el decreto N° 186, de 2002, ambos del Ministerio del Trabajo y Previsión Social, y la resolución N°1.600, de 2008, de la Contraloría General de la República,
+Decreto:
