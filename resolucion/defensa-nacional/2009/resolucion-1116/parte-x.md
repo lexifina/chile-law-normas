@@ -1,0 +1,6 @@
+Resolución 1.116, de 25 de mayo de 2009, Subsecretaría de Marina, Ministerio de Defensa Nacional, autorizó a la Sra. Liliana del Carmen Martínez Escudero, chilena, RUT 6.712.565-7, con domicilio en Pasaje Gálvez 84, Cerro de Concepción, Valparaíso, para transferir a Patagonia Salmon Farming, sociedad chilena, RUT 96.527.440-5, con domicilio en Diego Portales 860, Puerto Montt, la Concesión de Acuicultura de Porción de Agua y Fondo de Mar, otorgada por resolución 1.018, de fecha 31 de mayo de 2005, modificada por la resolución 1.227, de fecha 10 de octubre de 2008, ambas del Ministerio de Defensa Nacional, Subsecretaría de Marina, ubicada en Seno Reloncaví, Sector Sur de Punta Quillaipe, comuna de Puerto Montt, provincia de Llanquihue, X Región de Los Lagos, individualizada en los planos 0077/2008-A y 0078/2008-A, visados por la Autoridad Marítima de Puerto Montt, con el objeto de amparar la instalación y operación de un cultivo del grupo de especies Salmónidos, el que se debe desarrollar dentro del área asignada.
+2. Superficie 11,39 hectáreas delimitada por:
+Vértice A Lat. 41°35'16,59" S. Long.72°44'59,17" W.
+Vértice A Lat. 41°35'19,72" S. Long.72°44'37,07" W.
+Vértice A Lat. 41°35'31,22" S. Long.72°44'39,69" W.
+Vértice A Lat. 41°35'18,51" S. Long.72°45'00,47" W.
