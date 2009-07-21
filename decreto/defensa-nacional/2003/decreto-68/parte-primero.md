@@ -64,28 +64,12 @@ similar grado de permanencia;
 (4) Ser legibles; y
 (5) Estar constituidas por líneas llenas.
 (d) (Reservado) (d)
-& 45.22 Definiciones:
-Aerodino. Toda aeronave que, principalmente, se sostiene en el aire en virtud de fuerzas aerodinámicas.
-Aerostato. Toda aeronave que, principalmente, se sostiene en el aire en virtud de su fuerza ascensional.
-Autoridad de registro de marca común. La autoridad que mantiene el registro no nacional o, cuando sea apropiado, la parte del mismo en la que se inscriben las aeronaves de un organismo internacional de explotación.
-Avión o aeroplano. Aerodino propulsado por motor, que debe su sustentación en vuelo principalmente a reacciones aerodinámicas ejercidas sobre superficies que permanecen fijas en determinadas condiciones de vuelo.
-Dirigible. Aerostato propulsado por motor.
-Estado de matrícula. El Estado en cuyo registro está inscrita la aeronave.
-Giroavión. Aeronave propulsada mecánicamente, que se mantiene en vuelo en virtud de la reacción del aire sobre uno o más rotores.
-Giroplano. Aerodino que se mantiene en vuelo en virtud de la reacción del aire sobre uno o más rotores, que giran libremente alrededor de ejes verticales o casi verticales.
-Globo. Aeróstato no propulsado por motor.
-Helicóptero. Aerodino que se mantiene en vuelo principalmente en virtud de la reacción del aire sobre uno o más rotores propulsados por motor, que giran alrededor de ejes verticales o casi verticales.
-Marca común. Marca asignada por la Organización de Aviación Civil Internacional a la Autoridad de registro de marca común, cuando ésta matricula aeronaves de un organismo internacional de explotación sobre una base que no sea nacional.
-Material incombustible. Material capaz de resistir el calor tan bien como el acero o mejor que éste, cuando las dimensiones en ambos casos son apropiadas para un fin determinado.
-Organismo internacional de explotación. Organismo del tipo previsto en el artículo 77 del Convenio de Aviación Civil Internacional.
-Ornitóptero. Aerodino que, principalmente, se mantiene en vuelo en virtud de las reacciones que ejerce el aire sobre planos a los cuales se imparte un movimiento de batimiento.
-Planeador. Aerodino no propulsado por motor que, principalmente, obtiene su sustentación en vuelo de reacciones aerodinámicas sobre superficies que permanecen fijas en determinadas condiciones de vuelo.
+§45.22 Reservado (d)
 §45.23 Colocación de marcas
 (a) Las marcas de nacionalidad y las de matrícula constarán de un grupo de a lo menos cinco caracteres alfabéticos tipo romano, en mayúsculas.
 La marca de nacionalidad estará formada por un grupo compuesto de dos letras C, que precederá a la matrícula y entre ambos deberá colocarse un guión.
 La marca de matrícula estará compuesta de a lo menos tres letras.
-b) La marca común se seleccionará de la serie de símbolos incluidos en los distintivos de llamada por radio atribuidos a la Organización de Aviación Civil Internacional por la Unión Internacional de Telecomunicaciones.
-c) En las marcas de matrícula no deberán usarse combinaciones que puedan confundirse con los grupos de cinco letras usados en la segunda parte del Código Internacional de Señales, con las combinaciones de tres letras que, comenzado con Q, se usan en el Código Q, ni con la señal de auxilio SOS, u otras señales de urgencia similares, como XXX, PAN y TTT.
+(b) (Reservado) (d)
 §45.25 Ubicación de marcas en aeronaves de ala fija
 (a) Las aeronaves de ala fija llevarán las marcas en las alas y en el fuselaje o superficie vertical del empenaje, de acuerdo con las instrucciones que se detallan en los párrafos siguientes.
 (b) Las marcas requeridas por el párrafo a) de esta sección deberán ser colocadas como sigue:
@@ -160,9 +144,6 @@ Para este efecto, el guión se considerará como una letra.
 (h) (Reservado) (d).
 §45.30 Placa de identificación
 Toda aeronave llevará en un lugar visible cerca de la entrada principal, una placa de identificación de material incombustible, en la que aparecerán inscritas sus marcas de nacionalidad y de matrícula.
-& 45.31 Certificado de Matrícula
-a) Se incluirá en los certificados de matrícula una traducción al idioma inglés.
-b) El certificado de matrícula deberá ser, tanto en la redacción como en la forma, un duplicado del modelo del certificado según se muestra en la siguiente figura:
-..
+§45.31 Reservado (d)
 §45.33 Cancelación de matrícula; remoción de las marcas
 Cuando la matrícula chilena sea cancelada deberán borrarse todas las marcas de nacionalidad y matrícula que ostenta la aeronave.
