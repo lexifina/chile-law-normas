@@ -1,0 +1,2 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 5º EUR, para el Departamento Atención Sectores Medios, dependiente de la División de Política Habitacional del Ministerio de Vivienda y Urbanismo, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de 3 de noviembre de 2008.
+2.- Procédase a llamar a concurso público de conformidad con lo establecido en el artículo 50º del Reglamento sobre Concursos del Estatuto Administrativo.
