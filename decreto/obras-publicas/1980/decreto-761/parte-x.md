@@ -1,5 +1,5 @@
 1º.- Decláranse Normas Oficiales de la República de Chile las siguientes:
-NCh1618.Of80 Tubos de polipropileno, PP, para conducción de fluidos a presión-Requisitos.
+NCh1618.Of80 ANULADA Y REEMPLAZADA.
 NCh1635.Of80 Tubos de policloruro de vinilo (PVC), rígido para instalaciones sanitarias de alcantarillado domiciliario-Requisitos.
 NCh1752.Of80 Accesorios moldeados de material plástico para uso a presión - Ensayo de resistencia a la presión hidrostática interior.
 Nch1753.Of80 Accesorios moldeados de material plástico para uso a presión - Ensayo de alivio de tensiones.
