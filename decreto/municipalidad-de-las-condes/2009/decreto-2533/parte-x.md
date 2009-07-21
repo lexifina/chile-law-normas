@@ -1,0 +1,3 @@
+1.- Pónese término a contar de esta fecha al permiso precario otorgado por decreto alcaldicio sección 1ª Nº 843 de 11 de febrero de 2004 a doña Celia Morales Gallardo para explotar un kiosco de diarios y revistas de propiedad municipal de tres metros cuadrados ubicado en Cristóbal Colón esquina La Capitanía, Patente Comercial Nº 720081-1, de conformidad con lo señalado por el Departamento de Patentes Municipales Nº 191 de 29 de abril de 2009.
+2.- Corresponderá al Departamento de Construcción y Aguas la supervisión del cumplimiento del presente decreto.
+3. - Notifíquese a la interesada personalmente o por cédula, por el Secretario Municipal.
