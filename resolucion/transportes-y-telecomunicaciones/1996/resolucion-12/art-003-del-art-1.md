@@ -1,1 +1,0 @@
-Artículo 3°: Los procedimientos de adquisiciones descritos precedentemente podrán ser utilizados indistintamente, sólo con la limitante de los topes establecidos para cada uno de ellos, razón por la cual la definición del procedimiento que se deba emplear será determinado por la autoridad competente de acuerdo a las facultades delegadas.
