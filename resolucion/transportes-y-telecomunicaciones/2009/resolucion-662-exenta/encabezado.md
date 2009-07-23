@@ -1,0 +1,6 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR VÍAS QUE SEÑALA Y EN DÍAS QUE INDICA
+Núm. 662 exenta.- Antofagasta, 30 de junio de 2009.- Visto: La ley Nº 18.059, los artículos 102, 113, 117 y 118 de la ley Nº 18.290, de Tránsito; el decreto supremo Nº 83 de 1985 y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, sobre Redes Viales Básicas y las resoluciones Nºs. 59 de 1985 y 39 de 1992, todas del Ministerio de Transportes y Telecomunicaciones, Ord. 259 del 12 de junio de 2009, del Director de Tránsito y Transporte Público de la Ilustre Municipalidad de Calama que adjunta Plano con sus desvíos; y demás normativa aplicable,
+Considerando:
+1) Ord. 259 del 12 de junio de 2009, del Sr. Francisco Piña González, Director de Tránsito y Transporte Público de la Ilustre Municipalidad de Calama, que solicita suspensión de tránsito vehicular en calles Tarapacá entre Aldunate y Rupanco, desde el 1 de julio al 30 de septiembre de 2009, por proyecto de pavimentación por parte de la empresa Volcán Nevado Limitada, cuyo mandante es Serviu Región de Antofagasta.
+2) Que, en consecuencia, existe una causa justificada en los términos del artículo 118 de la ley Nº 18.290, para disponer la medida que se establece en el resuelvo del presente acto administrativo,
+Resuelvo:
