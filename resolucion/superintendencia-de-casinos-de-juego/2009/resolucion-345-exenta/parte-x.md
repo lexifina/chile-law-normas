@@ -1,0 +1,1 @@
+Por resolución exenta Nº345, de 15 de julio de 2009, la Superintendencia de Casinos de Juego otorgó nuevas licencias de juego a la sociedad operadora Casino Gran Los Ángeles S.A., titular de un permiso de operación para un casino de juego en la comuna de Los Ángeles. Demás antecedentes constan en el expediente y en la resolución extractada.
