@@ -1,0 +1,3 @@
+1º.- La Red Vial Básica de la ciudad de Coyhaique estará constituida por las vías que se detallan a continuación, las que se agrupan de acuerdo a las siguientes categorías viales:
+VER DIARIO OFICIAL DE 23.07.2009, PÁGINA 5.
+2º.- Cualquier modificación a las características físicas u operacionales de las vías antes individualizadas, que alteren el desplazamiento de vehículos y/o personas, así como los proyectos de construcción de nuevas vías que incidan en la red vial básica, deberán ser aprobados por esta Secretaría Regional Ministerial. Lo anterior es sin perjuicio de las facultades que tengan otros organismos sobre la materia.
