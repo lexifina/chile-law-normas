@@ -1,0 +1,2 @@
+1.- Déjase sin efecto el decreto supremo Nº 892, de 2008, del Ministerio de Obras Públicas, sin tramitar.
+2.- Apruébase la reforma de estatutos de la "Asociación de Canalistas Canal Paico", domiciliada en la comuna de El Monte, provincia de Talagante, Región Metropolitana, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Santiago don Gastón Santibáñez Soto, de fecha 4 de agosto de 2008.
