@@ -1,0 +1,13 @@
+MODIFICA LAS RESOLUCIONES N° 248, N° 508 Y N° 1.959 EXENTAS, DE 2009, Y APRUEBA SELECCIÓN DE POSTULACIÓN A SUBSIDIO HABITACIONAL RURAL CORRESPONDIENTE AL MES DE MAYO DE 2009
+Santiago, 20 de julio de 2009.- Hoy se resolvió lo que sigue:
+Núm. 5.023 exenta.- Visto:
+a) El D.S. Nº 145 (V. y U.), de 2007, que regula el Sistema de Subsidio Habitacional Rural, y sus modificaciones;
+b) La resolución exenta Nº 8.433, de fecha 19 de diciembre de 2008 (V. y U.), que autoriza llamados a postulación para subsidios habitacionales en sistemas y programas habitacionales que indica durante el año 2009 y señala el monto de los recursos destinados, entre otros, a la atención a través del sistema regulado por el D.S Nº 145 (V. y U.), de 2007;
+c) La resolución exenta N° 248 (V. y U.), de fecha 14 de enero de 2009, y sus modificaciones, publicada en el Diario Oficial del 17 de enero de 2009, que llama a postulación al Sistema de Subsidio Habitacional Rural para proyectos que cuenten con certificado de calificación hasta el día 27 de febrero de 2009;
+d) La resolución exenta N° 508 (V. y U.), de fecha 23 de enero de 2009, y sus modificaciones, publicada en el Diario Oficial del 4 de febrero de 2009, que llama a postulación al Sistema de Subsidio Habitacional Rural para el año 2009;
+e) La resolución exenta N° 1.959 (V. y U.), de fecha 31 de marzo de 2009, que modifica la resolución exenta N° 248 (V. y U.), de 2009, y aprueba selección de postulación a Subsidio Habitacional Rural correspondiente al mes de febrero de 2009, y
+Considerando:
+a) La necesidad de eliminar de la nómina de postulantes seleccionados mediante la resolución exenta N° 1.959 (V. y U.), de 2009, a la beneficiaria Paola Mercedes Aguilar González, cédula de identidad N° 13.175.507-4, de la comuna de Alto del Carmen, quien ha presentado renuncia y ha ingresado una nueva postulación al Sistema de Subsidio Habitacional Rural, en la Región de Atacama;
+b) La necesidad de ajustar los recursos dispuestos para los llamados a postulación del Sistema de Subsidio Habitacional Rural del año 2009, efectuados mediante las Resoluciones Exentas N° 248 y N° 508, ambas (V. y U.) de 2009, de acuerdo a la renuncia señalada en el considerando anterior;
+c) La necesidad de ajustar los recursos dispuestos para el llamado a postulación del Sistema de Subsidio Habitacional Rural del año 2009, efectuado mediante la resolución exenta N°508 (V. y U.), de 2009, con el objeto de destinar recursos a la formulación de un llamado a postulación para familias que integren el catastro de la Línea de Atención de Campamentos, dicto la siguiente
+Resolución:
