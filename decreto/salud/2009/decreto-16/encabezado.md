@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 788 DE 2000, QUE APRUEBA EL REGLAMENTO SOBRE ÁMBITO DE APLICACIÓN, DOTACIÓN Y PLANTAS PROFESIONALES, E INGRESO A LA ETAPA DE DESTINACIÓN Y FORMACIÓN DE LA CARRERA FUNCIONARIA DE LOS PROFESIONALES FUNCIONARIOS AFECTOS A LA LEY Nº19.664
+Núm. 16.- Santiago, 27 de marzo de 2009.- Visto: Lo dispuesto en el artículo 5º de la ley Nº 20.261; en los artículos 32 Nº6 y 35 de la Constitución Política de la República, y en lo dispuesto en la resolución Nº 1.600 de 2008, de la Contraloría General de la República,
+Decreto:
+Modifícase el reglamento sobre Ámbito de Aplicación, Dotaciones y Plantas Profesionales, e Ingreso a la Etapa de Destinación y Formación de la Carrera Funcionaria de los Profesionales Funcionarios afectos a la ley Nº 19.664, aprobado por el decreto supremo Nº 788 de 2000, del Ministerio de Salud, en la forma que se indica a continuación:
