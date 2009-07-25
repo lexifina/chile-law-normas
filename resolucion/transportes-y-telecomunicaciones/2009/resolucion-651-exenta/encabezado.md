@@ -1,0 +1,6 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR VÍAS QUE SEÑALA Y DÍAS QUE INDICA
+Núm. 651 exenta.- Antofagasta, 24 de junio de 2009.- Visto: La ley Nº 18.059; los artículos 102, 113, 117 y 118 de la ley Nº 18.290, de Tránsito; el decreto supremo Nº 83, de 1985, y sus modificaciones, del Ministerio de Transportes y Telecomunicaciones, sobre Redes Viales Básicas, y las resoluciones Nºs. 59, de 1985, y 39, de 1992, todas del Ministerio de Transportes y Telecomunicaciones; Ord. 264, del 12 de junio de 2009, del Director de Tránsito y Transporte Público de la Ilustre Municipalidad de Calama, que adjunta plano con sus desvíos, y demás normativa aplicable.
+Considerando:
+1) Ord. 264, del 12 de junio de 2009, del Sr. Francisco Piña González, Director de Tránsito y Transporte Público de la Ilustre Municipalidad de Calama, que solicita suspensión de tránsito vehicular en Avenida Turi, entre calles O'Higgins y Las Vegas, ciudad de Calama, desde el 26 de junio al 30 de agosto de 2009, por obra denominada proyecto de pavimentación "LP-25/09 Conservación Vial Urbana Comuna de Calama", ejecutada por la Empresa Constructora CRONOR Limitada, por mandato de Serviu.
+2) Que, en consecuencia, existe una causa justificada en los términos del artículo 118 de la ley Nº 18.290, para disponer la medida que se establece en el resuelvo del presente acto administrativo,
+Resuelvo:
