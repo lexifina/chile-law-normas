@@ -1,9 +1,0 @@
-AUTORIZA LA COMERCIALIZACION DE LOS PRODUCTOS DE TABACO QUE INDICA
-Núm. 821 exenta.- Santiago, 24 de noviembre de 2006.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº1 de 2005 que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979 y de las leyes Nºs 18.469 y 18.933; en el decreto supremo Nº 136 de 2004 del Ministerio de Salud, Reglamento Orgánico de esta Secretaría de Estado; en el artículo 17 del decreto ley Nº 828 de 1974; en la ley 19.419 modificada por la ley Nº 20.105; en el artículo 90 del Código Sanitario aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en el decreto supremo Nº 95 de 2006 del Ministerio de Salud y lo establecido en la resolución Nº 520 de 1996, de la Contraloría General de la República, dicto la siguiente
-Considerando:
-1º Que, mediante la resolución exenta Nº 407 de 2005, del Ministerio de Salud, se procedió a autorizar la comercialización de los productos de tabaco indicados, de acuerdo a lo establecido en la letra d) del artículo 17 del decreto ley Nº 828 de 1974.
-2º Que, mediante presentación de 4 de mayo de 2006 M.H.M Importaciones y Exportaciones E.I.R.L. solicitó la autorización para comercializar la marca de cigarrillos "Palermo Premium Blue".
-3º Que, el Director del Servicio de Impuestos Internos, mediante oficio reservado Nº 147/679 ha informado a este Ministerio que no existen inconvenientes para que el Ministerio de Salud incluya en la lista de cigarrillos que pueden ser comercializados en el país la marca " Palermo".
-4º Que, en virtud de la entrada en vigencia de las modificaciones introducidas a la ley Nº 19.419 por la ley Nº 20.105, se hace necesario adecuar la resolución que autoriza la comercialización de los productos de tabaco.
-5º Que, por lo anterior, vengo a dictar la siguiente,
-Resolución :
