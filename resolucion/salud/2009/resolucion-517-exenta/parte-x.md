@@ -1,0 +1,50 @@
+1º Autorizar la comercialización en el país de cigarrillos y tabaco picado o elaborado y de los siguientes cigarrillos:
+Marca:
+Apolo
+Barclay
+Belmont
+Bond
+Camel
+Derby
+Dunhill
+Indy
+JL
+Kent
+L & M
+Latino
+Lucky Stricke
+Málaga
+Malboro
+Muriel
+News
+Pacific
+Palermo
+Pall Mall
+Phillip
+Morris
+Salem
+Viceroy
+Winston
+Yves Saint Laurent
+2º Ordenar a los fabricantes o importadores de los productos señalados en el punto anterior que deberán dar cumplimiento a la advertencia sanitaria y la información respecto a los componentes del producto, todo ello en conformidad con el decreto supremo Nº 69 de 2008 del Ministerio de Salud o los sucesivos decretos supremos dictados en virtud del artículo 6º de la ley 19.419.
+3º Requerir de los fabricantes o importadores de los productos señalados en el punto Nº 1 de la presente resolución que deberán hacer llegar al Ministerio de Salud a más tardar el día 30 de diciembre de cada año la siguiente información:
+• Listado de sustancias utilizadas o agregadas durante el proceso de elaboración de cada producto.
+• Copia gráfica del etiquetado del producto.
+• Documentación que contenga las mediciones de la información no autorizada por el Ministerio de Salud, la cual haya sido incorporada en el envoltorio o etiqueta. Este certificado deberá incluir el método de medición utilizado, referencias de mediciones por volumen o peso, de las mediciones, etc.
+• Una muestra de cada formato de venta de cada una de las marcas que solicitan ser autorizadas para su comercialización.
+4º Las marcas que soliciten ser incorporadas en la resolución de comercialización deberán presentar antes del 30 de marzo de cada año a lo menos la siguiente información:
+- Nombre del Producto
+- Identificación del Importador: Nombre, RUT, domicilio.
+- Identificación del representante legal, en su caso.
+- Dirección de la bodega donde se almacenará la mercadería.
+- Identificación del proveedor: Nombre, país, domicilio, identificación tributaria del país de origen.
+- Listado de aditivos y sustancias incorporadas o utilizadas en el proceso de elaboración del producto.
+- Copia electrónica o en papel de la gráfica del etiquetado del producto que solicita autorización para comercializarse en el país.
+- En caso de incorporar en el etiquetado algún tipo de información respecto al producto o al humo generado por su combustión se debe adjuntar certificado emitido por la entidad que realizó medición que incluya:
+o Método de medición utilizado
+o Referir mediciones por volumen o peso
+o Fecha de la medición
+5º La presente resolución que autoriza la comercialización no puede ser utilizada con fines publicitarios ni puede significar que el Ministerio de Salud califique dichos productos como menos dañinos que otros de su especie.
+6º En caso de no dar cumplimiento en tiempo y forma con la solicitud señalada en los puntos Nº 3 y 4, la marca será eliminada de la resolución de comercialización vigente o no incluida en ella, según corresponda.
+7º Remitir copia de la presente resolución a los fabricantes o importadores de las marcas individualizadas en el punto Nº 1 de la misma.
+8º Dejar sin efecto la resolución exenta Nº 821 de 2006 publicada en el Diario Oficial el 12 de diciembre de 2006.
