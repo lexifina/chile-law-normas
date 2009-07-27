@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Decisión Nº1 de 2008 de la Comisión de Libre Comercio del Tratado de Libre Comercio entre Chile y los Estados Unidos de América, que Enmienda al Anexo 9.1, sobre Contratación Pública, adoptada en Santiago, el 12 de diciembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
