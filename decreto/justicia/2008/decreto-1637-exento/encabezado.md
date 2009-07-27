@@ -1,0 +1,4 @@
+DESIGNA SUBROGANTES DEL SECRETARIO REGIONAL MINISTERIAL DE JUSTICIA DE LA VI REGION
+Santiago, 29 de abril de 2008.- Hoy se decretó lo que sigue:
+Núm 1.637 exento.- Visto: Lo dispuesto en el D.F.L. Nº1/19.175, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 26, del D.F.L. N° 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el D.F.L. N° 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; y el oficio Ord. N° 336, de 14 de abril de 2008, del Sr. Intendente Regional de la VI Región de Rancagua,
+Decreto:
