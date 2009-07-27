@@ -1,0 +1,4 @@
+DESIGNA SUBROGANTES DEL SECRETARIO REGIONAL MINISTERIAL DE JUSTICIA DE LA III REGIÓN DE ATACAMA
+Santiago, 17 de marzo de 2008.- Hoy se decretó lo que sigue:
+Núm. 1.023 exento.- Visto: Lo dispuesto en el D.F.L. N° 1/19.175, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 26, del D.F.L. N° 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el D.F.L. N° 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834, sobre Estatuto Administrativo; y el oficio Ord. Nº44, de 6 de febrero 2008, del Sr. Intendente Regional de la III Región de Atacama.
+Decreto:
