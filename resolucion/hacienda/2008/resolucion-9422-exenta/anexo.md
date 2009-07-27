@@ -220,63 +220,59 @@ Vencido el plazo, se procederá a notificar al solicitante del hecho de haber si
 6.4 Si la solicitud no reúne los requisitos necesarios para la emisión de la resolución anticipada, se otorgará un plazo de hasta 30 días para que el solicitante subsane las deficiencias u omisiones detectadas.
 6.5 Si el solicitante no subsanare las deficiencias u omisiones dentro del plazo otorgado, se tendrá por no presentada la solicitud y desistido de su petición, notificándose al solicitante.
 6.6 Presentada la solicitud completa, con todos los antecedentes necesarios para la emisión de la resolución anticipada y, en su caso, subsanados los defectos u omisiones detectados, se procederá a registrarla, entregando copia al solicitante. A partir de esta fecha se contabilizará el plazo a que se refiere el número 8.6 siguiente.
-7. DEVOLUCIÓN DEL PAGO EFECTUADO POR LA EMISIÓN DE LA RESOLUCIÓN ANTICIPADA
-7.1 Sólo podrá devolverse la suma pagada conforme al numeral 5.1.12 anterior en caso que se retire la solicitud conforme al punto 10.2 o se declare su inadmisibilidad conforme al número 6.3.
-7.2 La solicitud de devolución deberá presentarse por escrito, acompañando el comprobante del respectivo pago.
-7.3 El Subdirector Técnico emitirá la resolución ordenando la devolución de las sumas pagadas, la que será remitida a la Tesorería General de la República para la respectiva restitución.
-8. TRAMITACIÓN DE LA SOLICITUD DE RESOLUCIÓN
-8.1 Todo el procedimiento constará en un expediente en el que se incorporarán los documentos presentados por el solicitante, así como los demás informes que se agreguen, con expresión de la fecha de su incorporación. Se incluirán también las actuaciones y los documentos que se remitan al solicitante, a terceros o a alguna unidad del Servicio y las notificaciones y comunicaciones a que éstas den lugar, con expresión de la fecha de su envío.
-8.2 Las notificaciones que se establecen en el procedimiento se harán por escrito, mediante carta certificada dirigida al domicilio que el solicitante hubiere designado en su solicitud o por comunicación electrónica, conforme al numeral 5.1.3. Lo anterior sin perjuicio que durante la tramitación del procedimiento el solicitante manifieste su voluntad de que en adelante se le notifique por vía electrónica; dicha manifestación de voluntad deberá efectuarse en los términos señalados en el número 5.1.3.
-8.3 Las notificaciones por carta certificada se entenderán practicadas a contar del tercer día siguiente a su recepción en la oficina de correos que corresponda. Las notificaciones por comunicación electrónica se entenderán practicadas desde la fecha de su despacho.
-8.4 Durante el procedimiento, la Aduana podrá requerir al solicitante cualquier otro antecedente que estime necesario. Si no fuere suministrado en el plazo otorgado para ello se le tendrá por desistido de su solicitud, notificándose de esta circunstancia al solicitante.
-8.5 Si la emisión de la resolución anticipada requiriera estudios o informes de terceros, los mismos serán de cargo del solicitante. La negativa del solicitante a requerir dichos estudios o informes dará lugar a que se le tenga por desistido de su solicitud, debiendo notificársele. El requerimiento de estudios o informes de terceros suspenderá el plazo para la emisión de la resolución anticipada.
-8.6 La resolución anticipada se emitirá dentro del plazo máximo de 90 días, contado desde la fecha de registro, según lo indicado en el número 6.6 anterior.
-9. EMISIÓN DE LA RESOLUCIÓN ANTICIPADA
-9.1 Previo a la emisión de la resolución anticipada y dentro del plazo de 60 días, contados desde el registro de la solicitud, el Subdirector Técnico remitirá, simultáneamente, a los Subdirectores Jurídico y de Fiscalización, copia del proyecto de resolución y de los antecedentes, a fin que informen al tenor del anterior, disponiendo de un plazo de 15 días para pronunciarse.
+7. TRAMITACIÓN DE LA SOLICITUD DE RESOLUCIÓN
+7.1 Todo el procedimiento constará en un expediente en el que se incorporarán los documentos presentados por el solicitante, así como los demás informes que se agreguen, con expresión de la fecha de su incorporación. Se incluirán también las actuaciones y los documentos que se remitan al solicitante, a terceros o a alguna unidad del Servicio y las notificaciones y comunicaciones a que éstas den lugar, con expresión de la fecha de su envío.
+7.2 Las notificaciones que se establecen en el procedimiento se harán por escrito, mediante carta certificada dirigida al domicilio que el solicitante hubiere designado en su solicitud o por comunicación electrónica, conforme al numeral 5.1.3. Lo anterior sin perjuicio que durante la tramitación del procedimiento el solicitante manifieste su voluntad de que en adelante se le notifique por vía electrónica; dicha manifestación de voluntad deberá efectuarse en los términos señalados en el número 5.1.3.
+7.3 Las notificaciones por carta certificada se entenderán practicadas a contar del tercer día siguiente a su recepción en la oficina de correos que corresponda. Las notificaciones por comunicación electrónica se entenderán practicadas desde la fecha de su despacho.
+7.4 Durante el procedimiento, la Aduana podrá requerir al solicitante cualquier otro antecedente que estime necesario. Si no fuere suministrado en el plazo otorgado para ello se le tendrá por desistido de su solicitud, notificándose de esta circunstancia al solicitante.
+7.5 Si la emisión de la resolución anticipada requiriera estudios o informes de terceros, los mismos serán de cargo del solicitante. La negativa del solicitante a requerir dichos estudios o informes dará lugar a que se le tenga por desistido de su solicitud, debiendo notificársele. El requerimiento de estudios o informes de terceros suspenderá el plazo para la emisión de la resolución anticipada.
+7.6 La resolución anticipada se emitirá dentro del plazo máximo de 90 días, contado desde la fecha de registro, según lo indicado en el número 6.6 anterior.
+8. EMISIÓN DE LA RESOLUCIÓN ANTICIPADA
+8.1 Previo a la emisión de la resolución anticipada y dentro del plazo de 60 días, contados desde el registro de la solicitud, el Subdirector Técnico remitirá, simultáneamente, a los Subdirectores Jurídico y de Fiscalización, copia del proyecto de resolución y de los antecedentes, a fin que informen al tenor del anterior, disponiendo de un plazo de 15 días para pronunciarse.
 Vencido dicho plazo se proseguirá con la tramitación de la solicitud, háyanse o no emitido los referidos informes.
-9.2 El Director Nacional de Aduanas dictará la resolución anticipada de manera fundada. La resolución considerará el informe de los Subdirectores Jurídico y de Fiscalización, las declaraciones, documentos y antecedentes presentados por el solicitante, las disposiciones de los acuerdos comerciales que correspondan, según proceda, y las normas legales y administrativas pertinentes. Lo anterior, sin perjuicio de los antecedentes e información de que disponga el Servicio o que recopile con motivo de la solicitud.
-10. ALTERACIONES DE LAS CONDICIONES DE UNA
+8.2 El Director Nacional de Aduanas dictará la resolución anticipada de manera fundada. La resolución considerará el informe de los Subdirectores Jurídico y de Fiscalización, las declaraciones, documentos y antecedentes presentados por el solicitante, las disposiciones de los acuerdos comerciales que correspondan, según proceda, y las normas legales y administrativas pertinentes. Lo anterior, sin perjuicio de los antecedentes e información de que disponga el Servicio o que recopile con motivo de la solicitud.
+9. ALTERACIONES DE LAS CONDICIONES DE UNA
 OPERACIÓN, EL RETIRO Y DESISTIMIENTO DE UNA SOLICITUD DE RESOLUCIÓN ANTICIPADA EN TRÁMITE
-10.1 El solicitante de una resolución anticipada en trámite deberá informar de inmediato al Subdirector Técnico, de todo cambio de las condiciones que afecten la operación de que se trate, entre ellas, la alteración de los supuestos materiales de la misma. En estos casos, deberá adjuntar los antecedentes y documentación respectiva, entendiéndose suspendido el plazo para emitir la resolución anticipada. Si los hechos y antecedentes son esencialmente diferentes a los primitivamente presentados, se entenderá que se trata de una nueva solicitud, siempre y cuando la declaración de importación no haya sido legalizada.
-10.2 La solicitud de resolución anticipada podrá ser retirada hasta antes de su registro, entendiéndose desistida.
-10.3 El solicitante podrá desistirse de la solicitud en cualquier momento después de su registro y antes de su emisión, mediante comunicación al Subdirector Técnico, sin perjuicio que pueda renovar su solicitud en otro momento.
-10.4 En el caso que se legalice la declaración de importación antes de emitida la resolución anticipada, el solicitante deberá comunicar este hecho al Subdirector Técnico, entendiéndose desistida la solicitud. Si la importación fuere detectada por la Aduana, se declarará de oficio el desistimiento de la solicitud, notificándose al solicitante.
-11. VIGENCIA Y EFECTOS. VINCULACIÓN
-11.1 La resolución anticipada tendrá una vigencia de tres años, contados desde la fecha de su emisión o desde una posterior que se establezca en la misma resolución, siempre y cuando no hubieran cambiado los hechos, circunstancias o la legislación que le sirvió de fundamento y no haya sido modificada o revocada por el Director Nacional dentro de dicho plazo. En este último caso, deberá notificarse debidamente al solicitante de la resolución, sobre la medida adoptada.
-11.2 La resolución anticipada será obligatoria para la Aduana y para el solicitante mientras se mantengan los hechos, circunstancias y legislación referida en el párrafo anterior o no sea modificada o revocada.
-11.3 Cuando se tramite una declaración de importación amparada en una resolución anticipada, deberá individualizársela en la declaración, consignando su número y fecha de emisión.
+9.1 El solicitante de una resolución anticipada en trámite deberá informar de inmediato al Subdirector Técnico, de todo cambio de las condiciones que afecten la operación de que se trate, entre ellas, la alteración de los supuestos materiales de la misma. En estos casos, deberá adjuntar los antecedentes y documentación respectiva, entendiéndose suspendido el plazo para emitir la resolución anticipada. Si los hechos y antecedentes son esencialmente diferentes a los primitivamente presentados, se entenderá que se trata de una nueva solicitud, siempre y cuando la declaración de importación no haya sido legalizada.
+9.2 La solicitud de resolución anticipada podrá ser retirada hasta antes de su registro, entendiéndose desistida.
+9.3 El solicitante podrá desistirse de la solicitud en cualquier momento después de su registro y antes de su emisión, mediante comunicación al Subdirector Técnico, sin perjuicio que pueda renovar su solicitud en otro momento.
+9.4 En el caso que se legalice la declaración de importación antes de emitida la resolución anticipada, el solicitante deberá comunicar este hecho al Subdirector Técnico, entendiéndose desistida la solicitud. Si la importación fuere detectada por la Aduana, se declarará de oficio el desistimiento de la solicitud, notificándose al solicitante.
+10. VIGENCIA Y EFECTOS. VINCULACIÓN
+10.1 La resolución anticipada tendrá una vigencia de tres años, contados desde la fecha de su emisión o desde una posterior que se establezca en la misma resolución, siempre y cuando no hubieran cambiado los hechos, circunstancias o la legislación que le sirvió de fundamento y no haya sido modificada o revocada por el Director Nacional dentro de dicho plazo. En este último caso, deberá notificarse debidamente al solicitante de la resolución, sobre la medida adoptada.
+10.2 La resolución anticipada será obligatoria para la Aduana y para el solicitante mientras se mantengan los hechos, circunstancias y legislación referida en el párrafo anterior o no sea modificada o revocada.
+10.3 Cuando se tramite una declaración de importación amparada en una resolución anticipada, deberá individualizársela en la declaración, consignando su número y fecha de emisión.
 11.4 En la importación en que se impetre la resolución anticipada, la Aduana fiscalizará que los hechos, antecedentes, legislación o circunstancias de la referida destinación sean consistentes con los hechos o circunstancias que sirvieron de base a la resolución anticipada.
-12. USO DE LA RESOLUCIÓN ANTICIPADA POR UNA PERSONA DISTINTA DEL SOLICITANTE
-12.1 Cuando se tramite una declaración de importación en base a una resolución anticipada ya emitida, deberá señalarse expresamente en dicha declaración.
-12.2 En la importación en que se impetre la resolución anticipada, la Aduana fiscalizará que los hechos, antecedentes, legislación o circunstancias de la referida destinación sean consistentes con los hechos o circunstancias que sirvieron de base a la resolución anticipada, teniendo en especial consideración que esta última se emitió con ocasión de otra destinación de importación.
-13. MODIFICACIÓN O REVOCACIÓN DE UNA RESOLUCIÓN ANTICIPADA
-13.1 La resolución anticipada podrá ser
+11. USO DE LA RESOLUCIÓN ANTICIPADA POR UNA PERSONA DISTINTA DEL SOLICITANTE
+11.1 Cuando se tramite una declaración de importación en base a una resolución anticipada ya emitida, deberá señalarse expresamente en dicha declaración.
+11.2 En la importación en que se impetre la resolución anticipada, la Aduana fiscalizará que los hechos, antecedentes, legislación o circunstancias de la referida destinación sean consistentes con los hechos o circunstancias que sirvieron de base a la resolución anticipada, teniendo en especial consideración que esta última se emitió con ocasión de otra destinación de importación.
+12. MODIFICACIÓN O REVOCACIÓN DE UNA RESOLUCIÓN ANTICIPADA
+12.1 La resolución anticipada podrá ser
 modificada o revocada por el
 Director Nacional en los siguientes casos:
-13.1.1 Fue emitida sobre la base de un
+12.1.1 Fue emitida sobre la base de un
 error.
-13.1.2 Se emitió sobre la base de
+12.1.2 Se emitió sobre la base de
 información proporcionada en forma
 incorrecta o habiéndose omitido
 antecedentes importantes y
 pertinentes.
-13.1.3 Ha surgido una alteración en los
+12.1.3 Ha surgido una alteración en los
 hechos o circunstancias materiales
 sobre los cuales se emitió la
 resolución anticipada.
-13.1.4 Resulta incompatible con el
+12.1.4 Resulta incompatible con el
 cumplimiento de una decisión o
 resolución judicial o con un cambio
 legislativo.
-13.1.5 Resulte incompatible con la ley, un
+12.1.5 Resulte incompatible con la ley, un
 acuerdo comercial o con una
 interpretación que las Partes hayan
 acordado a una o varias normas del
 mismo.
-13.1.6 Otras situaciones, debidamente
+12.1.6 Otras situaciones, debidamente
 fundamentadas, a criterio del
 Director Nacional.
-13.2 La resolución que se emita modificando o
+12.2 La resolución que se emita modificando o
 revocando la resolución anticipada
 será fundada y deberá, según la
 causal que se invoque, considerar
@@ -287,60 +283,60 @@ resolución modificatoria o
 revocatoria, requerirse informe a
 las Subdirecciones Jurídica y de
 Fiscalización.
-13.3 No se aplicará la modificación o revocación
+12.3 No se aplicará la modificación o revocación
 de una resolución anticipada a una
 importación legalizada con anterioridad a
 dicha modificación o revocación.
-13.4 En caso que una resolución anticipada
+12.4 En caso que una resolución anticipada
 modifique o revoque, en todo o en parte,
 otra que se encuentra vigente deberá
 consignarlo expresamente.
-13.5 En caso de haber dos resoluciones
+12.5 En caso de haber dos resoluciones
 anticipadas contradictorias sobre una misma
 materia, tendrá validez la última emitida.
-14. SANCIONES
+13. SANCIONES
 En caso que el solicitante proporcionare información falsa u omitiere incluir hechos o circunstancias relevantes o pertinentes en una solicitud de resolución anticipada, o no se actuare de acuerdo con los términos y condiciones de dicha resolución, el Servicio de Aduanas podrá ejercer las acciones civiles, penales y administrativas que correspondan, conforme a la legislación vigente.
-15. REVISIÓN ADMINISTRATIVA Y JUDICIAL
-15.1 En contra de la resolución anticipada que
+14. REVISIÓN ADMINISTRATIVA Y JUDICIAL
+14.1 En contra de la resolución anticipada que
 se emita, de aquella que ponga fin al
 procedimiento y de la resolución que
 modifique o revoque una resolución
 anticipada, se podrá interponer el recurso
 de reposición administrativa.
-15.2 Contra la última resolución que se
+14.2 Contra la última resolución que se
 pronuncie en sede administrativa, se podrán
 ejercer las acciones judiciales que estime
 procedentes. Si así ocurriese, la Aduana se
 inhibirá de conocer cualquiera reclamación
 del interesado sobre la misma materia.
-15.3 La declaración importación efectuada al
+14.3 La declaración importación efectuada al
 amparo de una resolución anticipada podrá
 reclamarse conforme con lo dispuesto en el
 Título VI del Libro II de la Ordenanza de
 Aduanas.
-16. PUBLICACIÓN
+15. PUBLICACIÓN
 La Aduana publicará las resoluciones anticipadas, las modificaciones o revocaciones en su sitio web, respetando las condiciones de confidencialidad consideradas en la legislación nacional, a fin de promover su aplicación coherente en otras importaciones.
-17 PROCEDIMIENTO PARA LA EMISIÓN DE RESOLUCIONES
+16 PROCEDIMIENTO PARA LA EMISIÓN DE RESOLUCIONES
 ANTICIPADAS CON ANTERIORIDAD A LA EXPORTACIÓN
-17.1 La emisión de resoluciones anticipadas con
+16.1 La emisión de resoluciones anticipadas con
 anterioridad a la exportación se regirá por
 el procedimiento establecido en los números
 anteriores, en lo que sea aplicable
 respecto de la destinación de exportación.
-17.2 Sin perjuicio de lo anterior, sólo los
+16.2 Sin perjuicio de lo anterior, sólo los
 exportadores o productores nacionales,
 respecto de operaciones propias, podrán
 solicitar resoluciones anticipadas con
 anterioridad al primer mensaje o aceptación
 a trámite del Documento Único de Salida,
 sobre las siguientes materias:
-17.2.1 clasificación arancelaria;
-17.2.2 aplicación de los criterios de
+16.2.1 clasificación arancelaria;
+16.2.2 aplicación de los criterios de
 valoración, conforme a las normas del
 Acuerdo del Valoración Aduanera de la
 Organización Mundial de Comercio (OMC);
-17.2.3 origen de las mercancías, conforme a
+16.2.3 origen de las mercancías, conforme a
 las reglas del acuerdo comercial de que se
 trate;
-17.2.4 otras materias que determine el
+16.2.4 otras materias que determine el
 Director Nacional de Aduanas.
