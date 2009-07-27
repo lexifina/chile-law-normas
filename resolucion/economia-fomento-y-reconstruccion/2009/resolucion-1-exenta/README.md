@@ -1,6 +1,6 @@
 # Resolución 1 EXENTA de 2009, Ministerio de Economía, Fomento y Reconstrucción: DISTRIBUCIÓN DE LA FRACCIÓN ARTESANAL DE PESQUERÍA DE MERLUZA DEL SUR POR ORGANIZACIONES EN REGIÓN QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=284747&idVersion=2009-07-22>
-- Date: 2009-07-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de julio de 2009 (2009-07-22))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=284747&idVersion=2009-07-27>
+- Date: 2009-07-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de julio de 2009 (2009-07-27))
 - Text layer: html
 - Units: full text (no article headings found)
