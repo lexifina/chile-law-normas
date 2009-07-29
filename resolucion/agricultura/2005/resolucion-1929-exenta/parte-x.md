@@ -4,6 +4,8 @@
 1.3 Cada partida de tubérculo de papa para consumo deberá venir lavada y tratada con un producto antibrotante autorizado.
 1.4 Las partidas de tubérculo de papa para consumo deberán estar amparadas por un Certificado Fitosanitario en original, en el cual se incluya como declaración adicional lo siguiente:
 * "La partida se encuentra libre de Premnotrypes lathitorax, Meloidogyne chitwoodi, Rhigopsidius tucumanus y Rhigopsidius piercei"
+• La partida se encuentra libre de Phyrdenus muriceus (Coleoptera. Curculionidae).
+Para otorgar esta declaración adicional la inspección correspondiente debe ser realizada por los inspectores de SENASA, sobre la base de 600 tubérculos (60 papas de 10 sacos) con un 95% de confianza, para detectar un nivel de infección de un 0,5%, y en el caso de detectar tubérculos sospechosos esta inspección deberá contemplar el corte y picado de ellos.
 En el mismo certificado se indicará el número y código RENSPA del productor, código del exportador y centro de empaque e inspección utilizado.
 Además, deberá constar en la sección correspondiente del Certificado Fitosanitario el tratamiento con el producto antibrotante autorizado.
 1.5 Las instalaciones de selección y empaque, en los cuales, además, se realiza la inspección fitosanitaria, deberán ser autorizadas por la autoridad competente de Argentina y deberán corresponder a instalaciones sólidas, con infraestructura que asegure el resguardo fitosanitario.
