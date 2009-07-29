@@ -1,2 +1,0 @@
-1. Suspéndase en carácter emergencial y provisorio, el ingreso a Chile de tubérculos de papa (Solanum tuberosum) para consumo producidos y provenientes de Argentina, mientras concluye el Análisis de Riesgo de Plagas cuarentenarias para la plaga (Phyrdenus muriceus) y que permitan establecer los requisitos fitosanitarios definitivos.
-2. Esta resolución entra en vigencia desde la fecha de su dictación.
