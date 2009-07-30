@@ -1,0 +1,4 @@
+DESIGNA SUBROGANTES DEL SECRETARIO REGIONAL MINISTERIAL DE JUSTICIA DE LA XI REGIÓN DE AYSÉN
+Santiago, 3 de febrero de 2009.- Hoy se decretó lo que sigue:
+Núm. 650 exento.- Visto: Lo dispuesto en el DFL Nº1/19.175, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 26, del DFL Nº 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y el oficio ord. N° 1.711, de 14 de noviembre de 2008, del Sr. Intendente Regional de la XI Región de Aysén,
+Decreto:
