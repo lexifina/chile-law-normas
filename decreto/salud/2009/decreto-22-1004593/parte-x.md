@@ -1,0 +1,3 @@
+1.- Desígnase en calidad de suplente a la Dra. María Paula Vera Zamora, RUN 10.696.299-5, en el cargo de Directora del Servicio de Salud Iquique, grado 2° EUS, con 55% de asignación de Alta Dirección Pública, en forma transitoria y provisional mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 5 de mayo de 2009.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Iquique.
