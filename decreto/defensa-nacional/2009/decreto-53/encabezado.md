@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO SOBRE CENTROS DE MANTENIMIENTO AERONÁUTICO, DAR 145
+Núm. 53.- Santiago, 25 de mayo de 2009.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política del Estado; el artículo 53 del Código Aeronáutico; el Reglamento sobre Centros de Mantenimiento Aeronáutico, DAR Parte 145, aprobado por decreto supremo (Av.) Nº 103 del 14 de junio de 2004, del Ministerio de Defensa Nacional y el Reglamento de Aeronavegabilidad, aprobado por decreto supremo (Av.) Nº 270 del 12 de abril de 1996, del Ministerio de Defensa Nacional.
+Considerando: La necesidad de simplificar procedimientos y requisitos para el funcionamiento de los Centros de Mantenimiento Aeronáutico; lo propuesto por la Dirección General de Aeronáutica Civil mediante oficio Nº 05/0/1626/7125 de 29.Dic.2008 y lo informado por la Auditoría Jurídica de la Subsecretaría de Aviación mediante oficio Nº 967 de 14.May.2009,
+Decreto:
