@@ -1,0 +1,3 @@
+1° Acógese, parcialmente, la solicitud de acceso a la información pública Folio AS002W-0000002, formulada por doña Teresita Espinoza Casanova, individualizada en el Considerando 1º de la presente resolución.
+2° Entréguese el listado de las auditorías efectuadas a Codelco-Chile y a Enami durante el año 2008, y de las que se están efectuando a dichas empresas en el año en curso, que han sido notificadas a las empresas, que no afecta sus derechos de carácter comercial o económico.
+3° Decláranse reservadas o secretas, por mandato legal, todas las auditorías realizadas a Codelco-Chile y a Enami, evacuadas durante el año 2008 y aquellas que se emitan durante el año en curso, en virtud del artículo 21, número 5 de la Ley Nº 20.285, sobre Acceso a la Información Pública.
