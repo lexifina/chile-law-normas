@@ -1,0 +1,2 @@
+Por resolución exenta Nº2.517, de 23 de julio de 2009, de esta Subsecretaría, rectifíquese el numeral 1.- de la resolución exenta Nº2.139, de 2009, de esta Subsecretaría de Pesca, que autorizó a PESQUERA EL GOLFO S.A., para operar por sustitución una nave en construcción, en el sentido de señalar que su capacidad de bodega de conformidad con lo informado por la División de Administración Pesquera de esta Subsecretaría mediante Memorándum Técnicos citados en Visto de la resolución extractada, es la siguiente:
+Capacidad de bodega: 400,30 m3
