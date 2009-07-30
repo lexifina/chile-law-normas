@@ -1,0 +1,4 @@
+DESIGNA SUBROGANTES EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE JUSTICIA DE LA REGIÓN DE ANTOFAGASTA
+Santiago, 10 de junio de 2008.- Hoy se decretó lo que sigue:
+Núm. 2.135 exento.- Visto: Lo dispuesto en el DFL Nº1/19.175, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 26 del DFL Nº 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; y el oficio ord. Nº 10, de 25 de abril de 2008, del Sr. Intendente Regional de la Región de Antofagasta.
+Decreto:
