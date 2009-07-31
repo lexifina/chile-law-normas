@@ -1,0 +1,4 @@
+1.- Ratifícase el acuerdo modificatorio de las Metas de Eficiencia Institucional del Poder Judicial, de la Academia Judicial y de la Corporación Administrativa del Poder Judicial para el año 2008, adoptado por la Comisión Resolutiva Interinstitucional, en la sesión 11ª, celebrada el día 4 de marzo de 2008, y que a continuación se reproduce:
+VER DIARIO OFICIAL DE 31.07.2009, PÁGINAS 5-6.
+2.- Ratifícase el acuerdo modificatorio de las Metas de Desempeño Colectivo de las unidades organizacionales del Poder Judicial, de la Academia Judicial y de la Corporación Administrativa del Poder Judicial para el año 2008 adoptado por la Comisión Resolutiva Interinstitucional, en la sesión 11ª, celebrada el día 4 de marzo de 2008, y que a continuación se reproduce:
+VER DIARIO OFICIAL DE 31.07.2009, PÁGINAS 6-9.
