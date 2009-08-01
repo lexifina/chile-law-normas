@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República de Chile.- Albert Van Klaweren Stork, Ministro de Relaciones Exteriores Subrogante.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.- Carlos Maldonado Curti, Ministro de Justicia.
+Lo que transcribo a Us. para su conocimiento.- Gonzalo Arenas Valverde, Embajador Director General Administrativo.
