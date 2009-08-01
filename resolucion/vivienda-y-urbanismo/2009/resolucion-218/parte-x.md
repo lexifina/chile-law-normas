@@ -1,0 +1,7 @@
+a) Instrúyase procedimiento administrativo, de acuerdo con lo preceptuado por la ley 19.880, para determinar la responsabilidad que pudiera caberle al contratista del Ministerio de Vivienda y Urbanismo, don Osvaldo Desiderio Vásquez Rubilar, Rol 12-61, de acuerdo con lo expuesto en la documentación señalada en los Considerandos de la presente resolución;
+b) Fórmese el expediente del presente procedimiento administrativo;
+c) Nómbrase instructor del presente procedimiento al funcionario, don Atircio Aguilera Burgos;
+d) Póngase en conocimiento del Contratista que los hechos que constan en los documentos señalados en el Considerando segundo, de la presente resolución, pueden ser constitutivos de las infracciones que se mencionan en el Considerando tercero.
+e) Que, por lo señalado en la letra d) precedente, el contratista puede verse expuesto a las sanciones que establece el D.S. N° 127 (V y U), de 1977, que reglamenta el Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo;
+f) Concédese el plazo de 30 días hábiles al Contratista Osvaldo Desiderio Vásquez Rubilar para formular descargos.
+g) Notifíquese la presente resolución al Contratista Osvaldo Desiderio Vásquez Rubilar, por carta certificada, de acuerdo con lo dispuesto por el artículo 46 de la ley 19.880, cuyo domicilio registrado en el Registro de Contratistas del Minvu es calle Maipú Nº 1260, de la ciudad de Punta Arenas.
