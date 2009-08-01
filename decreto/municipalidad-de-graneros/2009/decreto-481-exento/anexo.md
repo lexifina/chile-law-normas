@@ -14,15 +14,18 @@ Artículo 4º Los recintos (calles) destinados al funcionamiento de Ferias Libre
 Estos lugares serán determinados por la Municipalidad, previo informe de las Unidades Técnicas Municipales.
 Artículo 5º Corresponderá al Departamento de Tránsito y Transporte Público dictar las normas necesarias destinadas al estacionamiento de vehículos en general, medidas de protección en las bocacalles y las normas para el expedito tránsito en las calles adyacentes a los recintos feriales.
 Las medidas que se dicten en tal sentido serán hechas cumplir por Carabineros e Inspectores Municipales.
-Artículo 6º Las Ferias Libres de la Comuna de Graneros funcionarán en los siguientes lugares:
-• Días Miércoles: calle Salvador Gutiérrez, desde la intersección de la calle Valparaíso hasta calle Concepción.
+Artículo 6°: Las Ferias Libres de la Comuna de Graneros funcionarán en los siguientes lugares:
+• Días Miércoles: Calle Salvador Gutiérrez, desde la intersección de la calle Valparaíso hasta Calle Santiago.
 • Días Viernes: calle J.M. Cousiño, frente Complejo Deportivo Nestlé.
 • Días Sábados: Villa La Compañía, Callejón de Las Águilas.
 • Días Domingos: Guillermo Berríos, desde la intersección de la calle Ovalle hasta Chorrillos, Pasaje 20.
+En caso de emergencia, los lugares establecidos para el traslado de la Feria serán:
+Días Miércoles: Calle Valparaíso, desde Salvador Gutiérrez hasta Camino Real.
+Días Domingo: Avda. Luis Barros Borgoño, desde Avda. La Compañía hasta calle Santa Elena.
 Artículo 7º Los lugares de funcionamiento podrán ser modificados, trasladados o eliminados por resolución del Alcalde, si el interés de la Comunidad así lo exige y previo informe de las unidades técnicas municipales.
 Asimismo, la Municipalidad podrá autorizar nuevos lugares de funcionamiento, previa aprobación de las Unidades Vecinales del sector y acuerdo de los comerciantes.
 Artículo 8º Las Ferias sólo podrán instalarse dentro de los límites definidos para cada una de ellas y bajo ningún pretexto podrán ampliarse más allá del espacio autorizado; para tales efectos, el Departamento de Rentas y Feriantes limitará el número de patentes al espacio autorizado de cada Feria.
-Artículo 9º Los días de funcionamiento de las ferias serán los días miércoles, viernes, sábados y domingos de cada semana, el horario de funcionamiento de estos recintos será exclusivamente el siguiente:
+Artículo 9°: Los días de funcionamiento de la Ferias serán los días miércoles, viernes, sábados y domingos de cada semana, el horario de funcionamiento de estos recintos, entendiéndose hora de llegada e ida de los feriantes, será exclusivamente el siguiente:
 • Miércoles y Viernes: Inicio 07:00 horas; término 15:00 horas.
 • Sábado: Inicio 15:00 horas; término 21:30 horas.
 • Domingo: Inicio 07:00 horas; término 15:00 horas.
@@ -30,7 +33,7 @@ Bajo ningún pretexto podrá ampliarse este horario y por lo tanto, los feriante
 Artículo 10º El número de puestos en cada una de las ferias autorizadas será determinado por la Municipalidad y el Sindicato de Feriantes, de acuerdo a los límites y superficies existentes, los que deberán estar permanentemente demarcados en el piso o suelo.
 TÍTULO III
 De los Puestos
-Artículo 11º La superficie máxima a ocupar por cada puesto en las ferias será de 4 metros de frente y 2,5 metros de fondo y bajo ningún pretexto o circunstancia, los feriantes podrán ocupar una superficie mayor.
+Artículo 11º La superficie máxima a ocupar por cada puesto en las ferias será de 4 metros de frente y 3 metros de fondo y bajo ningún pretexto o circunstancia, los feriantes podrán ocupar una superficie mayor.
 Artículo 12º Los puestos de las Ferias Libres deberán ser de armazón metálica, cubierta con una lona o mallas Rachel, fáciles de armar y desarmar, de igual altura y con dimensiones exactas a la superficie de cada puesto.
 Artículo 13º Los puestos deberán quedar instalados en el horario de inicio señalado en el Artículo 9º de esta ordenanza y quedar levantados a más tardar a las 15:00 horas, de manera de permitir el aseo y limpieza de las calles en forma oportuna.
 Para tales efectos, no se podrá dejar ocupado el puesto con mercaderías ni objeto alguno después de finalizado el horario de funcionamiento, como asimismo, no se podrá levantar el puesto antes de las horas de término sin autorización del Inspector Municipal y en este caso podrán hacerlo tomando las medidas necesarias tendientes a no producir problemas a los demás comerciantes y personas que concurren a estos centros de abastecimiento.
