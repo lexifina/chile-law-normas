@@ -1,0 +1,1 @@
+Artículo segundo: La persona designada, a cuyas funciones se le pone término, tendrá derecho a que se le paguen las remuneraciones correspondientes y se le otorguen los viáticos en los términos que dispone la legalidad vigente, hasta el 5 de mayo de 2009, inclusive.
