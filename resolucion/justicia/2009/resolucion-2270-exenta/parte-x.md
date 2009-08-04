@@ -1,0 +1,1 @@
+Revocar a contar de la fecha de la presente resolución el N° 2 de la resolución exenta N° 1.613, de 3 de junio de 2009 de esta Dirección Nacional, publicada en el Diario Oficial con fecha 8 de junio del mismo mes y año.
