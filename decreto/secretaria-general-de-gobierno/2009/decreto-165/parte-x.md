@@ -1,0 +1,1 @@
+Declárase Vacante, el cargo de Secretario Regional Ministerial, grado 6 EUS, de la Planta Directivos del Ministerio Secretaría General de Gobierno, con desempeño en la Región de Magallanes y la Antártica Chilena, que servía el Sr. Eduardo Ulises Barros González, RUT: 10.670.797-9, a contar del 1 de noviembre de 2008.
