@@ -1,0 +1,3 @@
+OTORGA A LA EMPRESA ELÉCTRICA DE LA FRONTERA S.A. (FRONTEL) CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LAS REGIONES DEL BÍO BÍO Y LA ARAUCANÍA, Y DEJA SIN EFECTO EL DECRETO Nº 243, DE 2006
+Núm. 173.- Santiago, 19 de junio de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Nº 3.198, de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410 y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
