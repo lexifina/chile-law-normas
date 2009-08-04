@@ -1,0 +1,3 @@
+NOMBRA A DON LUIS LEONIDAS PINTO FAVERIO COMO RECTOR DE LA UNIVERSIDAD TECNOLÓGICA METROPOLITANA
+Núm. 260.- Santiago, 8 de julio de 2009.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 del decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; ley Nº 19.239; DFL Nº 2, de 1994, de Educación; decretos supremos de Educación Nos 282, de 2007 y 314, de 2008; oficio Nº 35, de 10 de junio de 2009 de Rectora (S) de la Universidad Tecnológica Metropolitana; certificados de 3 de abril y 10 de junio de 2009 del Secretario del Consejo Superior de la misma Universidad,
+Decreto:
