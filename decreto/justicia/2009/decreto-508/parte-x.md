@@ -1,0 +1,1 @@
+Exclúyase a don Nicolás Antonio Suárez Blanco (RUN 03.634.272-2) de la Tercera Nómina Nacional de Síndicos fijada mediante decreto de Justicia N° 335, de 8 de mayo de 2003, tomado razón por la Contraloría General de la República el 12 de junio del mismo año.
