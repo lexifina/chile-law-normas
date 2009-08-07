@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por la calzada norte de Av. 5 de Abril, entre calle Los Estandartes y Primera Transversal, de la comuna de Maipú, desde el 13 de julio y hasta el 31 de agosto del presente año.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº18.290.
