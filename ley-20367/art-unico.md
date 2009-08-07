@@ -1,0 +1,1 @@
+"Artículo único.- Agrégase en el inciso segundo del artículo 195 del Código del Trabajo , entre el sustantivo "padre" y la conjunción "que" la siguiente expresión "o la madre, sin perjuicio de lo dispuesto en el inciso primero del artículo 200,"."
