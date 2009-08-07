@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación para la Educación y el Emprendimiento, Supérate", que podrá usar también el nombre de "Fundación Supérate", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 19 de diciembre de 2008, otorgada ante el Notario Público de Santiago don Guillermo Le-Fort Campos, suplente de don Enrique Morgan Torres.
