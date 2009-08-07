@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación y Asistencia Jurisdiccional en Materia Civil, Comercial, Laboral y Administrativa entre los Estados Partes del MERCOSUR y la República de Bolivia y la República de Chile, suscrito en la ciudad de Buenos Aires, República Argentina, el 5 de julio de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
