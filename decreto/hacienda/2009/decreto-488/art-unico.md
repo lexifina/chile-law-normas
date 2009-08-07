@@ -1,0 +1,3 @@
+Artículo único: Efectúanse las siguientes modificaciones al artículo 35 del decreto supremo de Hacienda Nº 135, de 1982:
+a) Suprímese, en el inciso primero, el vocablo "sólo"; y
+b) Agrégase el siguiente inciso segundo: "En caso de ausencia o impedimento de los giradores mencionados en el inciso anterior, serán reemplazados de la siguiente manera: En caso de ausencia o impedimento del presidente de la Directiva, lo reemplazará el Jefe Administrativo y, en caso de ausencia o impedimento del Jefe de Bienestar, el funcionario de la Subsecretaría de Hacienda afiliado al Servicio de Bienestar que designe el Subsecretario de Hacienda.".
