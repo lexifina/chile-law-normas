@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE CHILE Y EL GOBIERNO DE LA REPÚBLICA FRANCESA QUE MODIFICA EL ARTÍCULO 6 DEL ACUERDO RELATIVO AL PROGRAMA DE FORMACIÓN INTEGRADA EN CIENCIAS AGRÍCOLAS Y DISCIPLINAS RELACIONADAS CHILFAGRI (CHILE FRANCIA AGRICULTURA) Y EL ARTÍCULO 6 DEL ACUERDO RELATIVO AL PROGRAMA DE FORMACIÓN INTEGRADA EN INGENIERÍA CIVIL CHILFITEC (CHILE FRANCIA INGENIEROS TECNOLOGÍA)
+Núm. 86.- Santiago, 1 de junio de 2009.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que por Intercambio de Notas entre el Gobierno de la República de Chile y el Gobierno de la República Francesa, fechadas en Santiago, el 10 de marzo y el 4 de mayo de 2009, respectivamente, se adoptó el Acuerdo que modifica el Artículo 6 del Acuerdo Relativo al Programa de Formación Integrada en Ciencias Agrícolas y Disciplinas Relacionadas CHILFAGRI (Chile Francia Agricultura) y el Artículo 6 del Acuerdo Relativo al Programa de Formación Integrada en Ingeniería Civil CHILFITEC , ambos suscritos en Santiago, el 23 de junio de 2008, y publicados en el Diario Oficial de 13 de marzo de 2009.
+Que, el referido Acuerdo Modificatorio entró en vigor el 4 de mayo de 2009, de acuerdo a lo dispuesto en el párrafo cuarto de su texto.
+Decreto:
