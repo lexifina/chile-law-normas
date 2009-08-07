@@ -1,0 +1,1 @@
+Certifícase, por renuncia de su titular, Universidad de Concepción, RUT Nº 81.494.400-K, la extinción de la concesión de Radiodifusión Sonora en Amplitud Modulada, para la ciudad de Concepción, de la VIII Región, señal distintiva CE-606, de conformidad a lo dispuesto en el artículo 23º de la ley.
