@@ -1,7 +1,7 @@
 1.- Delégase en las personas que se indican, la facultad de suscribir bajo la fórmula "Por orden del Secretario Regional Ministerial de Salud de la X Región Los Lagos", los documentos relativos a las materias que se señalan:
 a) En don J. H. Timoschenko Giliberto Yagnam, profesional, ingeniero agrónomo, grado 5 EUS, contratado RUT Nº 4.502.909-3, respecto de las materias que se originen en el territorio de la Provincia de Osorno.
 b) En don Raúl Hernán Bastidas Solís, profesional, médico veterinario, grado 8 EUS titular, RUT Nº 6.664.612-2, respecto de las materias que se originen en el territorio de las Provincias Llanquihue y Palena.
-c) En don Oscar Alberto Neumann Alvarado, profesional, médico veterinario, grado 13 EUS titular, RUT Nº 6.463.853-K, respecto de las materias que se originen en el territorio de la Provincia de Chiloé.
+c) En don Cristian Andrés Araneda González, profesional, médico veterinario, grado 7 EUS., contratado, RUT Nº 13.057.395-9 respecto de las materias que se originen en el territorio jurisdiccional de la Provincia de Chiloé.
 En el Orden Sanitario y Medio Ambiental:
 1.- Estudiar las solicitudes que se presenten al
 Secretario Regional Ministerial, para obtener la autorización sanitaria requerida, emitiendo el informe correspondiente, para la aprobación de local, instalación, y funcionamiento de establecimientos asistenciales de salud dictando las resoluciones respectivas, tales como Hospitales, Clínicas, Maternidades, Policlínicos, Consultorios, Centros de Diálisis, Centros de Salud Familiar o Cesfam, Institutos.
