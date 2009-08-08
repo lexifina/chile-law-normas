@@ -1,0 +1,2 @@
+1. Promúlgase la "Actualización y Modificación del Plan Regulador comunal de Illapel" en los mismos términos en que fue aprobada en el acuerdo Nº 4.002 adoptado por el Consejo Regional del Gobierno Regional de Coquimbo, en la Sesión Ordinaria Nº 440, celebrada el día 24 de septiembre de 2008.
+2. Publíquese en el Diario Oficial el texto íntegro de esta Resolución y de la Ordenanza del Plan pertinente.
