@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 656 DE 2000, QUE PROHÍBE EL USO DEL ASBESTO EN PRODUCTOS QUE INDICA
+Núm. 17.- Santiago, 6 de abril de 2009.- Visto: lo dispuesto en los artículos 2º, 3º, 82, 90, y en el Libro X del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725 de 1967, del Ministerio de Salud; en el decreto Nº 1.907 de 1998, del Ministerio de Relaciones Exteriores, que promulga el convenio Nº 162, de la Organización Internacional del Trabajo, sobre utilización del asbesto en condiciones de seguridad; en los artículos 1º, 4º y 7º del decreto con fuerza de ley Nº 1 de 2005 del Ministerio de Salud y teniendo presente las facultades que me confieren los artículos 24 y 32 Nº 6 de la Constitución Política de la República,
+Decreto:
