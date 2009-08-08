@@ -1,0 +1,1 @@
+Artículo único.- Déjese totalmente sin efecto el decreto exento Nº 468 de 2009, Ministerio de Economía, Fomento y Reconstrucción , que incorporó al armador Marcelino González Rivera en el límite máximo de captura correspondiente a la unidad de pesquería de Merluza de cola Macruronus magellanicus en el área marítima de la V a X Regiones.
