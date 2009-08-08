@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Fundación Mi Primer Emprendimiento", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo y 26 de septiembre de 2008 y 11 de marzo de 2009, otorgadas ante los Notarios Públicos de Concepción, don Carlos Roberto Álvarez Núñez, la primera y segunda, y don Carlos Alberto Miranda Jiménez, la tercera.
