@@ -1,3 +1,11 @@
 1º.- Llámase a partir del mes de febrero hasta el mes de diciembre de 2008, a postulación nacional para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, para el desarrollo de proyectos de Mejoramiento del Entorno y Equipamiento Comunitario y de Mejoramiento o de Ampliación de la Vivienda, de conformidad con las disposiciones del DS Nº 255 (V. y U.), de 2006, y sus modificaciones.
 Para estos efectos, se deja establecido que los procesos de selección se efectuarán en forma mensual y en ellos participarán los Proyectos Calificados antes del inicio del proceso de selección, hasta agotar la totalidad de los recursos dispuestos para cada región.
 2º.- Los subsidios habitacionales se otorgarán hasta enterar el monto de unidades de fomento (UF) que en cada caso se indica, los que se distribuirán regionalmente, según el siguiente cuadro:
+VER DIARIO OFICIAL DE 14.01.2008, PÁGINA 8.
+3º.- El proceso de selección se iniciará el último día hábil de cada mes. La primera selección se iniciará el día viernes 29 de febrero de 2008.
+No obstante lo anterior, en el caso de la selección del mes de diciembre, ésta se iniciará el día 29 de ese mes.
+4º.- Para participar en un proceso de selección las personas interesadas, deberán acreditar haber enterado el ahorro mínimo exigido según el Título al cual postulan y haber sido encuestados con Ficha de Protección Social.
+5º.- Los proyectos deberán ingresarse en las oficinas de partes del Serviu correspondiente a la región en la que se postula o de sus Delegaciones Provinciales, según proceda.
+6º.- En cada selección mensual el número de proyectos seleccionados alcanzará hasta el número de subsidios susceptibles de financiar con los recursos disponibles de los destinados en el número 2º de la presente resolución, incluidos los servicios de asistencia técnica que correspondan.
+7º.- En cada selección mensual se aplicarán los factores de puntaje establecidos en el artículo 28 del DS Nº 255 (V. y U.), de 2006.
+8º.- Mediante resoluciones del Ministro de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los postulantes seleccionados y los respectivos proyectos. La difusión de dichas nóminas se realizará por los Serviu en los términos previstos en el DS Nº 255 (V. y U.), de 2006.
