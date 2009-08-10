@@ -1,0 +1,5 @@
+MODIFICA RESOLUCION Nº 2.331 EXENTA, DE 2005, QUE APROBÓ NUEVO LISTADO OFICIAL DE COMPORTAMIENTO AL FUEGO DE ELEMENTOS Y COMPONENTES DE LA CONSTRUCCIÓN
+Santiago, 5 de agosto de 2009.- Hoy se resolvió lo que sigue:
+Núm. 5.514 exenta.- Visto: Lo dispuesto en el artículo 4.3.2. del D.S. Nº47 (V. y U.), de 1992, Ordenanza General de Urbanismo y Construcciones; la resolución exenta N°2.331, de 2005, modificada por las resoluciones exentas Nº 3.271 de 2005, Nº 8.018, de 2008, todas del Ministerio de Vivienda y Urbanismo; las facultades que me otorga el D.L. Nº 1.305, de 1975, y
+Considerando: Que por resolución exenta N°2.331 (V. y U.) de 2005, se aprobó el "Nuevo Listado Oficial de Comportamiento al Fuego de Elementos y Componentes de la Construcción", la cual fue modificada por resoluciones exentas N°3.271, de 2005 y N°8018, de 2008, ambas del Ministerio de Vivienda y Urbanismo, en el sentido de agregar el Primer y Segundo Complemento al Nuevo Listado Oficial de Comportamiento al Fuego de Elementos y Componentes de la Construcción, respectivamente, dicto la siguiente
+Resolución:
