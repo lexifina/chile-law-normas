@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Puertos del Cono Sur", que podrá usar también el nombre de fantasía "Patagonia Cruises", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de junio de 2007 y 13 de marzo de 2009, otorgadas ante los Notarios Públicos de Santiago don Jaime Morandé Orrego, la primera, y don Raúl Iván Perry Pefaur, la segunda.
