@@ -1,0 +1,1 @@
+Modifícase la tabla inserta en el número 1 de la resolución exenta Nº 100 (V. y U.), de 2008 , en el sentido de reemplazar las filas correspondientes a la Región VI y al Total de los recursos comprometidos, para los proyectos seleccionados del mes de noviembre de 2008, por las siguientes:
