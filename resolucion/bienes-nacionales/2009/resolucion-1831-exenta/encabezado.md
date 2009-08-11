@@ -1,0 +1,7 @@
+DELEGA FACULTADES DEL SUBSECRETARIO CONTENIDAS EN EL D.L. 1.939 DE 1977, EN LOS SECRETARIOS REGIONALES MINISTERIALES Y JEFES PROVINCIALES DE BIENES NACIONALES Y DEROGA RESOLUCIONES ANTERIORES SOBRE LA MATERIA
+Núm. 1.831 exenta.- Santiago, 5 de agosto de 2009.- Visto: El D.L. Nº3.274 de 1980, Ley Orgánica del Ministerio de Bienes Nacionales; el D.S. Nº386 de 1981, y sus modificaciones, Reglamento Orgánico del Ministerio de Bienes Nacionales; el D.F.L. Nº1/19.653, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la Ley Nº19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el D.L. Nº1.939, que establece Normas sobre Adquisición, Administración y Disposición de Bienes del Estado, y la resolución Nº1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+Que la Subsecretaría de Bienes Nacionales ha delegado en los Secretarios Regionales Ministeriales y en los Jefes Provinciales de Bienes Nacionales diversas facultades que le otorga el D.L. 1.939 de 1977.
+Que dichas delegaciones constan en múltiples actos administrativos que, a su vez, han sufrido sucesivas modificaciones.
+Que se hace necesario ordenar y precisar las facultades que hasta ahora se han delegado en los funcionarios indicados y delegar nuevas facultades, a fin de hacer más eficiente y expedita la gestión del Ministerio de Bienes Nacionales en cada una de las regiones.
+Resuelvo:
