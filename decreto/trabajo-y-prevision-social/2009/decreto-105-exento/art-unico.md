@@ -1,0 +1,3 @@
+Artículo único.- Incorpórense al reglamento particular del Servicio de Bienestar del Servicio de Salud Iquique, aprobado por el decreto supremo N° 152, del año 1996, del Ministerio del Trabajo y Previsión Social , las siguientes modificaciones:
+1.- Sustitúyase el inciso 2° del artículo 9 del Título IV, del reglamento particular, por el siguiente: "El interés anual de los préstamos y la reajustabilidad de éstos serán fijados anualmente por el Consejo Administrativo antes del inicio de cada ejercicio financiero, de acuerdo a lo dispuesto en la ley N° 18.010".
+2.- Sustitúyase en el artículo 16 letra b) del Título V, del reglamento particular, el guarismo "0,75%" por "2%".
