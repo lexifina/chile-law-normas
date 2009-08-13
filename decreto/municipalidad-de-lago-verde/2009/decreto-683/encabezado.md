@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA DE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 683.- Lago Verde, 20 de julio de 2009.- Vistos: El decreto alcaldicio Nº10, del 28 de mayo de 1990; el Acuerdo Nº94/1 del 15/04/2003, del H. Concejo Municipal de Lago Verde; el D.A. Nº289/2003; el Acuerdo Nº24/1; Lo dispuesto en el Art. 43 del DL Nº3.063, de 1979, sobre Rentas Municipales; la resolución Nº1.050, de 1980, de la Contraloría General de la República; la necesidad de actualizar regularmente los Derechos Municipales por Concesiones, Permisos y/o Servicios y teniendo presente las atribuciones que me confiere la ley Nº18.695 y sus posteriores modificaciones; el Acta Constitutiva del 6 de diciembre de 2008, del Honorable Concejo Municipal de Lago Verde.
+Decreto:
