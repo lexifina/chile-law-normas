@@ -1,0 +1,1 @@
+1. Establécese, la gratuidad por los costos directos de reproducción de antecedentes, registros e informaciones que se soliciten a la Agencia Nacional de Inteligencia, en el marco de la ley Nº20.285 sobre Acceso a la Información Pública .
