@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Amicat - Temuco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de mayo, 29 de agosto y 13 de noviembre de 2008 y 9 de abril de 2009, otorgadas ante el Notario Público de Temuco, don Jorge Elías Tadres Hales.
