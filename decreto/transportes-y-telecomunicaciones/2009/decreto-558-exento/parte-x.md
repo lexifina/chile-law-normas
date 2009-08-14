@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada para las localidades de Cabrero - Monte Águila - Yumbel, señal distintiva XQC-485, individualizada en la letra e) de los Vistos, cuyo titular era Corporación Misión Evangélica La Iglesia de Dios - Chile, R.U.T. Nº 74.147.900-1.
