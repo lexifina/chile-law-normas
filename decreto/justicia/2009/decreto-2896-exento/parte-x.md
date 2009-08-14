@@ -1,0 +1,3 @@
+1. Concédese personalidad jurídica a la entidad denominada Organización No Gubernamental de Desarrollo "Herencia Futura", que podrá usar también el nombre de O.N.G. "Herencia Futura", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 5.826-2008, con fecha 26 de noviembre de 2008, ante el Notario Público de Santiago don Guillermo Le-Fort Campos, suplente del titular don Enrique Morgan Torres.
+3. Remítase copia del presente decreto al Ministerio de Planificación.
