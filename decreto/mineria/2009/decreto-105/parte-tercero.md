@@ -1,0 +1,1 @@
+Tercero: Las personas designadas en los artículos primero y segundo del presente decreto supremo, por razones de buen servicio asumirán sus funciones en las fechas antes indicadas, sin esperar la total tramitación del presente acto administrativo.
