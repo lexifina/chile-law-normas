@@ -1,0 +1,1 @@
+Artículo tercero: Las resoluciones exentas o con Toma de Razón emitidas en atención a la presente delegación deberán ser suscritas bajo la fórmula "Por orden de la Secretaría Ministerial de Educación".
