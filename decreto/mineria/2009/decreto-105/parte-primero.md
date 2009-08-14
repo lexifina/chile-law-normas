@@ -1,0 +1,1 @@
+Primero: Desígnase a contar del 1º de junio de 2009 como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, en representación de S.E. la Presidenta de la República, al Sr. Gonzalo Gutiérrez Gallardo, Cédula Nacional de Identidad Nº 8.805.305-2, por un período de tres años.
