@@ -1,0 +1,1 @@
+Artículo segundo: Manténganse las facultades delegadas por este Secretario Regional Ministerial de Educación de Arica y Parinacota, en el Jefe de la Unidad Regional de Subvenciones, por resolución exenta Nº 114/2009, de fecha 2 de marzo de 2009.
