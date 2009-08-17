@@ -1,0 +1,1 @@
+Segundo: Establécense como productos en estudio a Tensiomax(r) comprimidos recubiertos 10 mg, Nº registro ISP F-9711/09 de propiedad de Laboratorios Bagó de Chile S.A. y como producto de referencia a Flexeril(r) comprimidos 10 mg fabricado por Merck & Co. Inc., EE.UU. y distribuido por McNeil Ped, el cual no se comercializa en Chile.

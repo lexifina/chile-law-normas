@@ -1,0 +1,1 @@
+Tercero: Establécese como lugar único de fabricación para el producto en estudio precedentemente identificado al Laboratorio Bagó de Chile S.A., ubicado en Avenida Vicuña Mackenna Nº1835, ciudad de Santiago.
