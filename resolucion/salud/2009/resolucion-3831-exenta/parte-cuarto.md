@@ -1,0 +1,1 @@
+Cuarto: El estudio de bioexención se realizará en el Centro de Estudios Biofarmacéuticos dependiente del Laboratorio Externo de Control de Calidad de Laboratorio Bagó de Chile S.A., aprobado por resolución ISP Nº 7.449/08 y ubicado en calle Tiltil 2300 A, comuna de Macul.
