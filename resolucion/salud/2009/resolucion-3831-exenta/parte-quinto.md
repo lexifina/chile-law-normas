@@ -1,0 +1,1 @@
+Quinto: La presentación de los informes finales de resultados, deberá ser acompañada de la validación del proceso productivo del producto en estudio, siendo condición necesaria para obtener la calidad de producto bioequivalente.
