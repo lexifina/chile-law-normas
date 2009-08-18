@@ -232,7 +232,7 @@ de Bomberos. 1 por cada 70 m2
 EQUIPAMIENTO SOCIAL - Sedes de Juntas Vecinales,
 Centros de Madres, Clubes
 Sociales y Locales
-Comunitarios. No se exigen.
+Comunitarios. NOTANo se exigen.
 Artículo 14° Edificaciones y cambios de destino en predios existentes.
 Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación que se emplacen en predios existentes que no cumplan con las superficies mínimas establecidas en esta Ordenanza, se aprobarán dándose cumplimiento a las demás normas que se establecen en ella y en conformidad al artículo 5.1.4 de la Ordenanza General de Urbanismo y Construcciones. Los cambios de destino de la edificación existente sólo podrán autorizarse previo cumplimiento de lo dispuesto en los artículos 57º y demás pertinentes de la Ley General de Urbanismo y Construcciones, y del artículo 13º de la presente Ordenanza.
 Las actividades mal emplazadas en zonas donde su uso se encuentra prohibido se atendrán a las disposiciones del Art. 62º de la Ley General de Urbanismo y Construcciones.
@@ -837,6 +837,7 @@ almacenamiento.
 Cuadro de normas urbanísticas:
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINAS
 9 a 10.
+Los predios, cuyos usos de suelo sean "Equipamiento" destinados sólo a Jardín Infantil, Parvulario y/o Sede Social, cuyas superficies no sean superiores a 1.500 m², deberán aplicar las siguientes normas urbanísticas:
 Disposiciones complementarias:
 * Densidad bruta mínima: 200 hab/há.
 * Densidad bruta máxima: 400 hab/há.
