@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Orquesta Sinfónica Infantil de Los Andes", que podrá usar el nombre de "Orquesta Sinfónica Infantil Los Andes", con domicilio en la provincia de Los Andes, Quinta Región Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de octubre de 2008 y 30 de marzo de 2009, otorgadas ante la Notario Público de Los Andes doña Marta Rivas Schulz.
