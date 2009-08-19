@@ -1,0 +1,3 @@
+OTORGA A LA COMPAÑÍA NACIONAL DE FUERZA ELÉCTRICA S.A. (CONAFE) CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE COQUIMBO Y DEJA SIN EFECTO DECRETO SUPREMO Nº 207, DE FECHA 19 DE JULIO DE 2002, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y RECONSTRUCCIÓN
+Núm. 177.- Santiago, 23 de junio de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord Nº 3461, de fecha 16 de junio de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
