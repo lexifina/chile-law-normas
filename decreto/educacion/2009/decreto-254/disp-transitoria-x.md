@@ -1,0 +1,1 @@
+Artículo transitorio: Los establecimientos educacionales que deseen elaborar planes y programas de estudio propios para el año 2010, tendrán plazo hasta el 30 de octubre del 2009 para presentarlos ante las Secretarías Regionales Ministeriales de Educación.
