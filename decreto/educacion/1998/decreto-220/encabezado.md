@@ -1,5 +1,5 @@
 ESTABLECE OBJETIVOS FUNDAMENTALES Y CONTENIDOS MINIMOS OBLIGATORIOS PARA ENSEÑANZA MEDIA Y FIJA NORMAS GENERALES PARA SU APLICACION
-Decreto.Supremo Núm. 220.- Santiago, 18 de mayo de 1998.
+Núm. 220.- Santiago, 18 de mayo de 1998.
 Considerando:
 Que, la ley Nº 18.962 Orgánica Constitucional de Enseñanza, fijó los objetivos generales y los requisitos mínimos de egreso tanto de la enseñanza básica como de la enseñanza media;
 Que, el artículo 18º de dicha ley señala que por decreto supremo emanado del Ministerio de Educación deben establecerse los objetivos Fundamentales de cada uno de los años de estudio de la enseñanza básica y de la enseñanza media, así como los Contenidos Mínimos Obligatorios que faciliten el logro de los citados Objetivos Fundamentales;
