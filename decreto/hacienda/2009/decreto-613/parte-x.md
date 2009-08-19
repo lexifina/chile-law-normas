@@ -1,0 +1,2 @@
+Nómbrase a don Sergio Mujica Montes, RUT Nº8.827.624-8, a contar del 1º de mayo de 2009, en el cargo de Director Nacional del Servicio Nacional de Aduanas, grado 1, de la Escala de Servicios Fiscalizadores, transitoria y provisoriamente, en tanto se efectúa el proceso de selección correspondiente destinado a proveer dicho cargo, y por el plazo máximo de un año.
+El señor Mujica Montes, por razones impostergables de buen servicio, asumirá las funciones del cargo en que se le nombra a contar desde la fecha que se señala, sin esperar la total tramitación de este decreto.
