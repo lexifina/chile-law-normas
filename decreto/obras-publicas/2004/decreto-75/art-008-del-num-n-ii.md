@@ -6,12 +6,12 @@ d) Nacionalidad de los integrantes de la
 organización superior;
 e) RUT de la sociedad y de los integrantes de la organización superior;
 f) Personal profesional distinto del referido en la letra c), con indicación de la misma información requerida en el artículo 7º, letra j);
-g) Estudios universitarios, o técnicos, según corresponda, año de egreso; y título obtenido de las personas referidas en las letras c) y f); Sólo se aceptará certificado de título en original, extendido por instituciones acreditadas por el Ministerio de Educación;
+g) Estudios universitarios, o técnicos, según corresponda, año de egreso; y título obtenido de las personas referidas en las letras c) y f); Sólo se aceptará certificado de título en original, extendido por instituciones acreditadas por el Ministerio de Educación o copia autorizada ante Notario. En casos fundados el Jefe del Departamento de Registros exigirá certificados originales.
 h) Totalidad de obras ejecutadas e informadas por el contratista para acreditar experiencia, más obras realizadas para el MOP o para terceros, debidamente acreditadas, con posterioridad a su inscripción.
 i) Registros y categorías en los que se encuentre inscrita;
 j) Calificación alcanzada en cada uno de los contratos ejecutados para el Ministerio;
 k) Registros en que se encuentre inscrita en otras instituciones señalando especialidades y categorías;
 l) Capacidad económica;
 m) Copia o fotocopia legalizada de la declaración de impuesto anual a la Renta, correspondiente al año tributario respectivo;
-n) Autorización del contratista para que el MOP pueda solicitar al SII una certificación de su declaración de renta, y
+n) Autorización del contratista para que el Jefe del Departamento de Registros pueda solicitar al SII una certificación de su declaración de renta, y
 ñ) Cualquiera otra información que pueda exigir el Ministerio para precisar, aclarar o verificar la idoneidad del contratista en relación a lo establecido en las letras anteriores.
