@@ -1,0 +1,2 @@
+1. Acógese la solicitud de constitución legal del partido Movimiento Amplio Social, en la VIII Región del Biobío, XI Región de Aisén del General Carlos Ibáñez del Campo y Región Metropolitana de Santiago.
+2. Anótese en el Registro de Partidos Políticos la constitución legal del partido Movimiento Amplio Social en las Regiones aludidas, una vez vencido el plazo contemplado en el artículo 14 de la ley Nº 18.603.
