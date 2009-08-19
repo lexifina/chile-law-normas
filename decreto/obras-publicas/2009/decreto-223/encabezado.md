@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 75, DE 2004, REGLAMENTO PARA CONTRATOS DE OBRAS PÚBLICAS, DECRETO Nº 48, DE 1994, REGLAMENTO PARA CONTRATACIÓN DE TRABAJOS DE CONSULTORÍA Y DECRETO Nº 1.093, DE 2003, REGLAMENTO DE MONTOS DE CONTRATOS DE OBRAS PÚBLICAS
+Núm. 223.- Santiago, 31 de julio de 2009.- Vistos: Las facultades que me confiere el artículo 32 Nº 6, de la Constitución Política de la República; el DS MOP Nº 75, de 2004, Reglamento para Contratos de Obras Públicas; el DS MOP Nº48, de 1994, que aprueba Reglamento para Contratación de Trabajos de Consultoría; el DS MOP Nº 1.093, de 2003, que aprueba Reglamento de Montos de Contratos de Obras Públicas; las facultades que me confiere el DFL MOP Nº 850, de 1997, que fijó el texto refundido y sistematizado de la ley Nº15.840, y del DFL Nº 206, de 1960, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+- Que en determinadas regiones del país el número de contratistas inscritos en los Registros de Obras Menores del Ministerio de Obras Públicas es insuficiente para satisfacer la demanda.
+- Que es necesario otorgar mayor eficacia y eficiencia a los trámites administrativos en contratos de obras y consultorías,
+Decreto:
