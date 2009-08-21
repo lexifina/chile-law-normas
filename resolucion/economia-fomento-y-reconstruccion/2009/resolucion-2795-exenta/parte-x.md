@@ -1,0 +1,4 @@
+1.- Fíjase la siguiente nómina de beneficiarios, y autorízase el pago del beneficio por la suma que en cada caso se indica, que en su totalidad asciende a la suma de $16.400.000.- (dieciséis millones cuatrocientos mil pesos):
+2.- Autorízase al Departamento Administrativo para efectuar el giro de los correspondientes cheques.
+3.- Déjase constancia que el Programa de Fomento a la Pesca Artesanal, consistente en Aportes para gastos de Educación de Hijos(as) de pescadores artesanales de la provincia de Aysén, implica un monto total de hasta $300.000.000.- (trescientos millones de pesos).
+4. Impútese el gasto que demande la presente Resolución a la Partida 07, Capítulo 03, Programa 02, Subtítulo 24, Ítem 03, Asignación 002, del presupuesto vigente para el año 2009, del Fondo de Administración Pesquero.
