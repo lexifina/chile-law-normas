@@ -1,0 +1,2 @@
+1. Suprímese, a contar del día 1 de agosto de 2009, la Oficina de Registro Civil e Identificación de Las Hortensias y la Circunscripción de Registro Civil del mismo nombre, ambas situadas en la comuna de Cunco, Provincia de Cunco, Región de la Araucanía.
+2.- Efectúese el traslado de los registros, documentos y demás antecedentes de la Oficina que se suprime, a la Oficina de Registro Civil e Identificación de Cunco, debidamente inventariados, los que permanecerán bajo su custodia.
