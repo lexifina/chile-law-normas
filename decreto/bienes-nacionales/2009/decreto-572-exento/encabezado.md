@@ -1,0 +1,2 @@
+FIJA VALORES DE LOS COSTOS DIRECTOS DE REPRODUCCIÓN CONFORME LEY Nº 20.285
+Extracto de decreto exento Nº 572, de 7 de agosto 2009
