@@ -1,0 +1,5 @@
+Artículo Transitorio
+Establézcase un mecanismo de equivalencia, en los casos que corresponda, entre la escala de notas o puntajes que estableció el decreto supremo Nº 151 de 2001, del Ministerio de Minería, que reemplazó el decreto Nº 250, de 1998, que estableció el Reglamento Especial de Calificaciones del personal de la Comisión Nacional de Energía y el presente decreto, representando aritméticamente en este último lo que la antigua cifra significaba dentro de la escala que ha perdido su vigencia. Aplíquese el siguiente procedimiento matemático de conversión: El pa (puntaje asimilado que corresponderá al funcionario como resultado de la conversión) es igual al pminen (puntaje mínimo de la nueva escala) más el tpen (tramo del puntaje de la nueva), previamente multiplicado por la diferencia que resulte de restar al pfea (puntaje de servidor en la escala antigua) el pminea (puntaje mínimo de la escala antigua), dividida también por la diferencia entre el pmaxea (puntaje máximo de la escala antigua), menos el pminea (puntaje mínimo de la escala antigua).
+PA = PMINen+TPen*(PFea-PMINea)
+---------------
+(Pmaxea-Pminea)
