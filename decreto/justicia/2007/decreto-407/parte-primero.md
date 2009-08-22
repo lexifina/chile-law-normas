@@ -38,7 +38,7 @@ b) CENTRO PARA LA INTERNACION EN REGIMEN SEMICERRADO: en el inmueble ubicado en 
 c) CENTRO DE INTERNACION PROVISORIA: en el inmueble ubicado en Ruta Concepción-Coronel sin número, Sector By-Pass, comuna de Coronel.
 IX.- NOVENA REGION:
 a) CENTRO PARA LA INTERNACION EN REGIMEN CERRADO: en el inmueble ubicado en Ruta Temuco-Chol Chol sin número, kilómetro 27 y medio, comuna de Chol Chol.
-b) CENTRO PARA LA INTERNACION EN REGIMEN SEMICERRADO: en el inmueble ubicado en Avenida Balmaceda Nº 751, comuna de Temuco.
+b) CENTRO PARA LA INTERNACION EN REGIMEN SEMICERRADO: en los inmuebles ubicados en Avenida Balmaceda Nº 751 y en calle Arturo Prat Nº 030, comuna de Temuco
 c) CENTRO DE INTERNACION PROVISORIA: en el inmueble ubicado en Ruta Temuco-Chol Chol sin número, kilómetro 27 y medio, comuna de Chol Chol.
 X.- DECIMA REGION:
 a) CENTROS PARA LA INTERNACION EN REGIMEN CERRADO: los que se ubicarán en los siguientes domicilios: VALDIVIA: Loteo Sector Las Gaviotas, Kilómetro 3.2, comuna de Valdivia.
