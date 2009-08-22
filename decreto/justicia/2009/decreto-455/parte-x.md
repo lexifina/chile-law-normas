@@ -1,0 +1,1 @@
+1º Modifíquese el artículo primero del decreto supremo Nº 407, de fecha 30 de mayo de 2007, del Ministerio de Justicia , en el sentido de reemplazar la letra b), del párrafo denominado "IX Novena Región", por la siguiente: "b) Centro para la Internación en Régimen Semicerrado: en los inmuebles ubicados en Avenida Balmaceda Nº 751 y en calle Arturo Prat Nº 030, comuna de Temuco".
