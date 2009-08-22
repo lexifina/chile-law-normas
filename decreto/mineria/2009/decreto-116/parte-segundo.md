@@ -1,0 +1,1 @@
+Segundo: Derógase a contar de la fecha de publicación del presente decreto en el Diario Oficial, el decreto supremo Nº 151, de 2001, del Ministerio de Minería , que reemplazó el decreto Nº 250, de 1998, que estableció el Reglamento Especial de Calificaciones del personal de la Comisión Nacional de Energía.

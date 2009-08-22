@@ -1,0 +1,2 @@
+Anótese, tómese razón por la Contraloría General de la República y publíquese.- EDUARDO PÉREZ YOMA, Vicepresidente de la República.- Santiago González Larraín, Ministro de Minería.- Paricio Resende Lynch, Ministro del Interior (S).- María Olivia Recart Herrera, Ministra de Hacienda (S).
+Lo que transcribo a usted para su conocimiento, por orden de la Subsecretaria de Minería.- Saluda atentamente a usted, Jorge Gómez Oyarzo, Jefe División Jurídica.
