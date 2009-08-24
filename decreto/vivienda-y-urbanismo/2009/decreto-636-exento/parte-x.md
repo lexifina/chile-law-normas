@@ -1,0 +1,1 @@
+Derógase a contar de la fecha del presente decreto, el orden especial de subrogancia del cargo de Director SERVIU I Región, establecido en el decreto (V. y U.) Nº 264, de 2006, materia que se regulará por lo dispuesto en el artículo 16 del DS Nº 355, de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización.
