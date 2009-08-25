@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto exento de Educación Nº 480, de 31 de marzo de 1998 , en el sentido que los límites del Monumento Histórico, ex Oficinas Salitreras Santiago Humberstone y Santa Laura y sus respectivas tortas de ripios, son los que se señalan en el polígono A-B-C-I-J-K-G-H-A del plano que se adjunta y que forma parte del correspondiente decreto.
+El área protegida tiene una superficie de 567,8 hás. aproximadamente.
