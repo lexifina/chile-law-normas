@@ -1,0 +1,1 @@
+Artículo cuarto: De conformidad con lo dispuesto en el inciso segundo del artículo 18 de la ley 20.285, la Subsecretaría del Interior podrá suspender la entrega de la información solicitada en tanto el interesado no cancele los costos y valores que regula esta resolución.
