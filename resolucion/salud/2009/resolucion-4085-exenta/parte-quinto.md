@@ -1,0 +1,1 @@
+Quinto: Establécese que la presentación del informe final de resultado deberá ser acompañada de la validación del proceso de fabricación industrial del producto en estudio, siendo condición necesaria para optar a la condición de producto bioequivalente.
