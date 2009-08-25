@@ -1,0 +1,1 @@
+Artículo Cuarto.- El mayor gasto fiscal que requiera la aplicación de esta ley durante el año de su publicación en el Diario Oficial, se financiará con reasignaciones internas en los presupuestos de los ministerios, servicios y organismos respectivos.".
