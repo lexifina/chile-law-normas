@@ -1,0 +1,4 @@
+LEY NÚM. 20.371
+INTRODUCE MODIFICACIONES AL CÓDIGO ORGÁNICO DE TRIBUNALES Y A LA LEY Nº 19.913, EN LA REGULACIÓN DE CIERTOS DELITOS CONTRA LA ADMINISTRACIÓN PÚBLICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
