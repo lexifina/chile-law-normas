@@ -1,0 +1,1 @@
+Primero: Apruébase el protocolo de estudio in vitro para optar a bioexención de los estudios de bioequivalencia in vivo para demostrar equivalencia terapéutica del producto que se indica a continuación.
