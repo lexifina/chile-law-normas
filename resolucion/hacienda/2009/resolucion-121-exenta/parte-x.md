@@ -1,0 +1,1 @@
+• Derógase la resolución ex. Nº 7.190, de 27 de octubre de 1999, que delegó en funcionarios de la Dirección Nacional del Servicio de Impuestos Internos la facultad de otorgar certificados de avalúo de bienes raíces cuyos datos sean extraídos e impresos total o parcialmente por medios computacionales, pudiendo completar la información por medios manuales o magnéticos.
