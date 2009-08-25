@@ -1,0 +1,1 @@
+Artículo Tercero.- Se entenderá que los consejeros regionales electos en representación de las provincias de Valparaíso y Quillota representan también, hasta la próxima elección del Consejo Regional, a la provincia de Marga Marga.
