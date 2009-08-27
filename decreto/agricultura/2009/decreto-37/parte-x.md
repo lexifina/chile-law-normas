@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de mayo de 2009, la renuncia voluntaria presentada por don Cristian Sáez Cáriz al cargo de Secretario Regional Ministerial de la IV Región, Directivo de grado 4º de la escala única de remuneraciones, para el cual fue nombrado por decreto Nº 25, de 2006, del Ministerio de Agricultura.
