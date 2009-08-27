@@ -1,0 +1,3 @@
+1.- Modifícase la resolución exenta N° 4.577 (V. y U.), de 2009 , en el siguiente sentido:
+a) Reemplázase en el cuadro inserto en el resuelvo número 2, en que se aprueba la nómina de proyectos seleccionados y los recursos respectivos, las filas correspondientes a los proyectos "Comité de Vivienda Villa Mirasol" y "Hermano Fernando de la Fuente IV", de la Región del L. B. O'Higgins, por las siguientes:
+b) Reemplázase en el cuadro inserto en el resuelvo número 4, en que se resumen los recursos comprometidos para los proyectos seleccionados y preseleccionados, las filas correspondientes a la Región de O'Higgins y al Total, por las siguientes:
