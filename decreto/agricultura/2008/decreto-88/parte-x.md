@@ -3,12 +3,11 @@ Tabla de valores que determina monto máximo de las bonificaciones para las acti
 a. Actividades que favorezcan la regeneración, recuperación o protección de formaciones xerofíticas de alto valor ecológico o de bosques nativos de preservación:
 TABLA DE VALORES ACTIVIDADES LEY BOSQUE NATIVO BOSQUE PRESERVACIÓN Y FORMACIONES XEROFITICAS DE ALTO VALOR ECOLÓGICO (UTM/Ha)
 VER DIARIO OFICIAL 25.11.2008, PÁGINA 9
+El monto a bonificar por las actividades realizadas en las formaciones xerofíticas de alto valor ecológico, se asimilarán a los montos definidos para las actividades del tipo forestal esclerófilo
 b. Actividades silviculturales dirigidas a la obtención de productos no madereros:
 TABLA DE VALORES ACTIVIDADES LEY BOSQUE NATIVO - PRODUCCIÓN NO MADERERA (UTM/Ha)
-VER DIARIO OFICIAL 25.11.2008, PÁGINA 9
 c. Actividades silviculturales destinadas a manejar y recuperar bosques nativos para fines de producción maderera:
 TABLA DE VALORES ACTIVIDADES LEY BOSQUE NATIVO - PRODUCCIÓN MADERERA (UTM/Ha)
-VER DIARIO OFICIAL 25.11.2008, PÁGINA
 2. Para la aplicación de la tabla de valores, deberán considerarse las siguientes especificaciones técnicas:
 Clareo tardío Es una intervención silvícola que se realiza en un rodal, en etapa de monte bravo alto (altura sobre 3,0 metros y diámetro medio cuadrático menor a 10 cm.), consistente en la corta de individuos con el propósito de disminuir la densidad, eliminando la competencia horizontal entre los ejemplares arbóreos seleccionados, a fin de acelerar el crecimiento de los individuos remanentes de interés.
 Clareo temprano Es una intervención silvícola que se realiza en un rodal, en etapa de monte bravo bajo (altura entre 1 a 3 metros), consistente en la corta de un gran número de árboles, con el propósito de disminuir la densidad eliminando la competencia horizontal entre los ejemplares arbóreos, a fin de acelerar el crecimiento de los individuos remanentes de interés.
