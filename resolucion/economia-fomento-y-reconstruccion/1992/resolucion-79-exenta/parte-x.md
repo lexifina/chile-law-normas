@@ -1,2 +1,0 @@
-Modifícase la resolución No. 26, de 27 de marzo de 1990, de esta Secretaría de Estado, en el sentido de designar como representante subrogante del Ministro de Economía, Fomento y Reconstrucción en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, creada por el artículo 11 de la Ley 18.525, a doña Lucía Cangas León (R.U.N. 6.680.162-4) en lugar de a doña Ana María Vallina Hernández (R.U.N.
-6.848.912-1).
