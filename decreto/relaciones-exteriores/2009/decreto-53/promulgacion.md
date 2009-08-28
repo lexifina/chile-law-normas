@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores.- Andrés Velasco Brañes, Ministro de Hacienda.
