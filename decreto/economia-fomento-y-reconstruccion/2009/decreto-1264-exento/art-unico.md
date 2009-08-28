@@ -1,0 +1,1 @@
+Artículo único.- Modifíquese el numeral 1°.- del decreto exento N° 1.138 de 2009, del Ministerio de Economía, Fomento y Reconstrucción , en el sentido de señalar que la veda biológica reproductiva establecida para el recurso Anchoveta Engraulis ringens, regirá hasta el día 25 de agosto de 2009, inclusive.
