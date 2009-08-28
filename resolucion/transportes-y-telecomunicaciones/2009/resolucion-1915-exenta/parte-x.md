@@ -1,0 +1,5 @@
+1.- Modifícase el numeral 1.- del Resuelvo de la resolución exenta Nº 2.061, de fecha 10 de septiembre de 2008, de esta Secretaría Regional Ministerial , en el sentido de reemplazar el primer párrafo por el siguiente:
+"1.- Establécense pistas de uso exclusivo para buses de transporte público urbano de pasajeros en calzada central del eje comprendido por Av. Pedro Aguirre Cerda, Camino a Melipilla y Av. Esquina Blanca, de las comunas de Cerrillos y Maipú, en los tramos del mismo, que según sus sentidos de tránsito, se indican en el siguiente cuadro:
+2.- Las señaladas pistas se encontrarán debidamente segregadas del resto de la vía y señalizadas de conformidad con el Manual de Señalización de Tránsito.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley N°18.290.
+4.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
