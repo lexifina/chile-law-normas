@@ -1,0 +1,2 @@
+INFORMA NUEVA COMPOSICIÓN DE LA DIRECTIVA CENTRAL DEL PARTIDO MOVIMIENTO AMPLIO SOCIAL
+Fernando Zamorano Fernández y Felipe Hazbún Marín, Presidente y Secretario General de la Directiva Central del partido Movimiento Amplio Social, y Rodrigo Garay Rojas y Manuel Zamorano Neira, Presidente y Secretario, respectivamente, del Tribunal Supremo de la colectividad, han informado la nueva composición de la Directiva Central de dicho partido:
