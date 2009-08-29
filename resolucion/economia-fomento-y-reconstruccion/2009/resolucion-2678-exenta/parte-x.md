@@ -45,7 +45,7 @@ Corpesca S.A. Corpesca I
 Corpesca S.A. Don Antonio
 Corpesca S.A. Don Edmundo
 Corpesca S.A. Don Ernesto Ayala Máfil
-Corpesca S.A. Don Lino
+Corpesca S.A. Don Gino
 Corpesca S.A. Don Peter
 Corpesca S.A. Eperva 44
 Corpesca S.A. Eperva 46
