@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURÍDICA Y APRUEBA ESTATUTOS A "CUERPO DE BOMBEROS DE PAIHUANO"
+Santiago, 29 de julio de 2009.- Hoy se decretó lo que sigue:
+Núm. 2.878 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo Nº110, de Justicia de 1979, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, publicado en el Diario Oficial de 20 de marzo de 1979, modificado por decreto supremo de Justicia Nº679, de 2003, publicado en el Diario Oficial de 13 de febrero de 2004; en el decreto supremo de Justicia Nº663, de 1998, publicado en el Diario Oficial con fecha 25 de septiembre de 1998, rectificado por decreto supremo de Justicia Nº991, de 1998, publicado en el Diario Oficial con fecha 23 de octubre de 1998; en la resolución Nº1.600, de 2008, publicada en el Diario Oficial de 6 de noviembre de 2008, de la Contraloría General de la República, y lo informado por la Junta Nacional de Cuerpos de Bomberos de Chile,
+Decreto:
