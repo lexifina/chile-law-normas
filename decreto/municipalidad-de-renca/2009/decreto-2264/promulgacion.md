@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, archívese.- Por orden de la Alcaldesa, Mauricio Tiara Abarca, Administrador Municipal.- Andrés Arenas Vendrell, Jefe de Gabinete.- Alejandro Niño de Zepeda M., Secretario Municipal.
