@@ -4,8 +4,8 @@ Amancay Ltda. Pesq. Amancay I
 Antartic Seafood S.A. Gringo
 Antartic Seafood S.A. Isla Picton
 Aquafish S.A. BEC386605
-Baycic Baycic Marta Don Mario
-Baycic Baycic Marta Ulyses 2
+Baycic Baycic María Don Mario
+Baycic Baycic María Ulyses 2
 Bracpesca S.A. BEC222205
 Bracpesca S.A. BEC301203
 Bracpesca S.A. BEC301303
@@ -24,9 +24,9 @@ Intermark Ltda. BEC385305
 Isladamas S.A. Pesq. Cocha
 Isladamas S.A. Pesq. Foche
 Isladamas S.A. Pesq. Lonquimay
-Morozin Baycic Marta Ana Samoa
+Morozin Baycic María Ana Samoa
 Morozin Yurecic Mario Cucaña
-Morozin Yurecic Mario Maroi
+Morozin Yurecic Mario Maori
 Quintero Ltda. Soc. Pesq. Elbe
 Quintero S.A. Pesq. Crusoe I
 Quintero S.A. Pesq. Don Stefan
