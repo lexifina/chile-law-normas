@@ -1,0 +1,4 @@
+1º.- Desígnase a la Dra. Eugenia Patricia Schnake Valladares, RUN 9.082.396-5 en el cargo de Directora del Servicio de Salud del Reloncaví, en Gr. 2 EUS y con 75% de Asignación de Alta Dirección Pública, en calidad de titular, y por un período de tres años a contar del 1 de septiembre de 2009.
+2º.- Déjase constancia que esta designación corresponde a la primera renovación del nombramiento original que contiene el decreto supremo Nº117, del 24 de agosto de 2006, del Ministerio de Salud .
+3º.- El desempeño de estas funciones está afecto a rendición de fianza y por razones de buen servicio, la persona en referencia asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
+4º.- Impútese el gasto correspondiente al Subtítulo 21, Gastos en Personal, del Presupuesto del Servicio de Salud del Reloncaví.
