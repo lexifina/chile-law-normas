@@ -1,0 +1,1 @@
+Primero: Apruébese el informe final de resultados de estudios biofarmacéuticos in vitro con fines de bioexención a los estudios de bioequivalencia in vivo del producto Neopresol(r) presentado por Laboratorios Bagó de Chile S.A.
