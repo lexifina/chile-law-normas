@@ -1,0 +1,1 @@
+Cuarto: Otórguese la condición de producto bioequivalente, respecto del producto de referencia, a Neopresol(r) comprimidos recubiertos 10 mg (Nº de Registro: 15.836/06), de propiedad de Laboratorios Bagó de Chile S.A., para la fórmula aprobada por el ISP, según resolución N° 1.409/06.
