@@ -1,0 +1,1 @@
+Exclúyase a don Jorge Claro Mimica, (RUN 4.558.919-6), de la Primera Nómina Nacional de Síndicos, fijada mediante decreto de Justicia Nº 138, de febrero de 1983 , y en la cual fue incluido en virtud del mismo decreto de Justicia.
