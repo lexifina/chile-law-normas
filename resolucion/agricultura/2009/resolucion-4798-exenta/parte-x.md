@@ -1,0 +1,16 @@
+1.- Declárese el Control Obligatorio de la plaga, chinche de los eucaliptos, Thaumastocoris peregrinus, a todas las especies y variedades del género Eucalyptus.
+2.- Fíjese como área afectada por la plaga la zona definida por un radio de 10 Km, determinado desde cada lugar de detección.
+3.- Facúltase a los Directores Regionales del Servicio Agrícola y Ganadero, en adelante el Servicio, para fijar el área reglamentada y notificar a los propietarios, arrendatarios o tenedores de predios afectados, las medidas fitosanitarias que regula la presente resolución, su forma de implementación, los plazos para darles cumplimiento y el medio de notificación. El costo de las medidas fitosanitarias será de cargo de los afectados.
+4.- Dispóngase, según corresponda, la ejecución de las siguientes medidas fitosanitarias en el área reglamentada, tendientes a la supresión y contención de la plaga:
+4.1 Inmovilización de material vegetal del género Eucalyptus infestado o sospechoso de estarlo.
+4.2 Aplicación de insecticidas al follaje del material vegetal infestado o sospechoso de estarlo.
+4.3 Destrucción de material vegetal infestado o sospechoso de estarlo.
+4.4 Instalación, operación y evaluación de Sistemas de Vigilancia Fitosanitaria para determinar la presencia o ausencia de la plaga y de sus enemigos naturales, tanto dentro de las áreas reglamentadas como en el área en peligro.
+4.5. Liberación de agentes de control biológico contra Thaumastocoris peregrinus.
+5.- Las medidas fitosanitarias deben ser ejecutadas en la forma que el Servicio establezca, quedando expresamente prohibida la ejecución de un modo distinto a lo establecido.
+6.- Los propietarios, arrendatarios o tenedores de los predios involucrados deberán permitir el ingreso a los inspectores del Servicio para realizar, supervisar y fiscalizar las actividades de vigilancia fitosanitaria, control cuarentenario, control biológico u otro que el Servicio establezca orientado a la detección o control de la plaga.
+7.- Toda persona que sospeche o compruebe la existencia de Thaumastocoris peregrinus deberá dar aviso inmediato al Servicio, en forma verbal o por escrito.
+8.- El Servicio podrá determinar acciones de inspección, verificación de origen y corroboración de la condición sanitaria, en viveros o bosques. Los propietarios, arrendatarios o tenedores de estas instalaciones deberán dar las facilidades a los inspectores del Servicio para la realización de las mismas.
+9.- El propietario, arrendatario o tenedor de vivero de plantas del género Eucalyptus, que esté localizado dentro del área reglamentada y que desee movilizar plantas con destino hacia el área en peligro, deberá contar con la aprobación previa del Servicio para la movilización de ellas.
+10.- Los medios de transporte que se utilicen en el traslado de plantas de especies del género Eucalyptus provenientes del área reglamentada deberán cumplir con las medidas de resguardo establecidas por el Servicio, lo cual deberá ser verificado por el propietario, arrendatario o tenedor del predio o vivero.
+11.- Las transgresiones o incumplimientos de las medidas que se disponen serán sancionadas de acuerdo a lo dispuesto en el decreto ley Nº 3.557 de 1980 sobre Protección Agrícola y por la ley Nº 18.755 , Orgánica del Servicio Agrícola y Ganadero.
