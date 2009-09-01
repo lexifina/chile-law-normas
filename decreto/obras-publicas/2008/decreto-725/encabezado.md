@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO DE CALIFICACIONES DEL PERSONAL AFECTO AL ESTATUTO ADMINISTRATIVO DE LA SUPERINTENDENCIA DE SERVICIOS SANITARIOS
+Núm. 725.- Santiago, 30 de septiembre de 2008.- Vistos: Lo dispuesto en el artículo 32º Nº 6, de la Constitución Política de la República; el artículo 47º del DFL 1-19.653 de 2000 MINSEGPRES; el párrafo 4 del Título II del DFL Nº 29, de 2004, del Ministerio de Hacienda; el decreto supremo Nº 1.825, que aprueba el Reglamento de Calificaciones del personal afecto al Estatuto Administrativo; el decreto supremo del Ministerio de Obras Públicas Nº 1.283, que aprueba el Reglamento de Calificaciones del personal afecto al Estatuto Administrativo de la Superintendencia de Servicios Sanitarios, el art. 6º inciso 2º, de la ley Nº 18.902,
+Considerando:
+a) Que el personal de la Superintendencia de Servicios Sanitarios, de acuerdo al artículo 6º de la ley Nº 18.902.
+b) Que la citada norma permite que a dichos funcionarios se les aplique estatutos especiales en materia de personal, mediante reglamentos.
+c) Que es necesario modificar el estatuto especial de calificaciones del personal de la Superintendencia de Servicios Sanitarios, contenido en el decreto Nº 1.283 de 28 de agosto de 1998, reemplazando su texto, que incorpora innovaciones en los tramos de las listas de calificación; sobre capacitación para el proceso, y la documentación que conforma la hoja de vida funcionaria que sirve de base para el proceso calificatorio,
+Decreto:
