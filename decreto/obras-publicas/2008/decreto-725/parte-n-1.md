@@ -1,0 +1,1 @@
+1. Déjase sin efecto el decreto supremo del Ministerio de Obras Públicas Nº1.283 de 28 de agosto del año 1998, que aprobó el Reglamento de Calificaciones del personal afecto al Estatuto Administrativo de la Superintendencia de Servicios Sanitarios.
