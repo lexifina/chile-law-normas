@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre el proyecto "Energías Renovables y Eficiencia Energética IV", celebrado por Intercambio de Notas fechadas en Santiago el 24 de abril y 18 de mayo de 2009, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
