@@ -1,6 +1,6 @@
 # Decreto 65 de 1992, Ministerio de Economía, Fomento y Reconstrucción: DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8548&idVersion=1992-03-18>
-- Date: 1992-03-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de marzo de 1992 (1992-03-18); publicada en el Diario Oficial el 18 de marzo de 1992, promulgada el 29 de enero de 1992)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8548&idVersion=2009-09-02>
+- Date: 2009-09-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de septiembre de 2009 (2009-09-02))
 - Text layer: html
 - Units: 4
