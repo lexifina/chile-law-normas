@@ -1,0 +1,1 @@
+Artículo segundo: Las modificaciones al decreto supremo Nº 67, de 1999, del Ministerio del Trabajo y Previsión Social , incluidas en el artículo anterior regirán desde la fecha de publicación de este decreto en el Diario Oficial.
