@@ -1,0 +1,1 @@
+Artículo primero: Créase una comisión interinstitucional denominada "Comisión de Trabajo Interministerial conducente a la adhesión de Chile a la Convención sobre Ciber Delitos del Consejo de Europa", cuyo objetivo será coordinar los requerimientos y las acciones conducentes a la adhesión de Chile a la Convención sobre Ciber Delitos del Consejo de Europa.
