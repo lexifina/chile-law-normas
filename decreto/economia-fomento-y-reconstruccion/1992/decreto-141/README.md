@@ -1,6 +1,0 @@
-# Decreto 141 de 1992, Ministerio de Economía, Fomento y Reconstrucción: DECLARA NORMA OFICIAL DE LA REPUBLICA LA QUE INDICA, APROBADA POR EL INSTITUTO NACIONAL DE NORMALIZACION
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=20379&idVersion=2009-09-02>
-- Date: 2009-09-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de septiembre de 2009 (2009-09-02))
-- Text layer: html
-- Units: 4
