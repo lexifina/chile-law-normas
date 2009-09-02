@@ -1,0 +1,3 @@
+INTRODUCE MODIFICACIONES EN EL REGLAMENTO PARA LA APLICACIÓN DE LOS ARTÍCULOS 15 Y 16 DE LA LEY Nº 16.744, SOBRE EXENCIONES, REBAJAS Y RECARGOS DE LA COTIZACIÓN ADICIONAL DIFERENCIADA, CONTENIDO EN EL DECRETO Nº 67, DE 1999, DEL MINISTERIO DEL TRABAJO Y PREVISIÓN SOCIAL
+Núm. 27.- Santiago, 14 de mayo de 2009.- Vistos: Lo dispuesto en los artículos 15 y 16 de la Ley Nº 16.744, sobre Accidentes del Trabajo y Enfermedades Profesionales; en el decreto supremo Nº 61, de 1999, del Ministerio del Trabajo y Previsión Social, y la facultad que me confiere el Nº 8 del artículo 32 de la Constitución Política de la República,
+Decreto :
