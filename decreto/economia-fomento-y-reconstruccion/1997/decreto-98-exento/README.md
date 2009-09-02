@@ -1,6 +1,6 @@
 # Decreto 98 EXENTO de 1997, Ministerio de Economía, Fomento y Reconstrucción: DECLARA NORMAS OFICIALES LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=71531&idVersion=1997-05-24>
-- Date: 1997-05-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de mayo de 1997 (1997-05-24); publicada en el Diario Oficial el 24 de mayo de 1997, promulgada el 3 de marzo de 1997)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=71531&idVersion=2009-09-02>
+- Date: 2009-09-02 (LeyChile (BCN), versión «Última Versión» vigente desde el 2 de septiembre de 2009 (2009-09-02))
 - Text layer: html
 - Units: 4
