@@ -1,0 +1,1 @@
+Artículo tercero: Además del representante señalado en la cláusula precedente, cada Institución deberá nombrar a uno o más representantes alternos, quienes actuarán en ausencia del titular con sus mismos derechos.

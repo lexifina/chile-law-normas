@@ -1,0 +1,1 @@
+Artículo sexto: Los órganos de la Administración del Estado y sus funcionarios deberán prestar, dentro del ámbito de sus funciones y atribuciones, la colaboración que resulte pertinente para el logro de los objetivos planificados por la Comisión.
