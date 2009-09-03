@@ -1,0 +1,6 @@
+APRUEBA PLAN Y PROGRAMAS DE ESTUDIO DE FORMACIÓN EN OFICIOS PARA LA EDUCACIÓN BÁSICA DE ADULTOS
+Núm. 999 exento.- Santiago, 29 de mayo de 2009.- Considerando:
+Que, los cambios curriculares de la enseñanza de adultos aprobados por el Decreto Supremo Nº 239, de 2004, del Ministerio de Educación, hacen necesario modificar las actuales normas que regulan los planes y programas de estudio para la educación básica de adultos;
+Que, el Decreto Exento Nº 584, de 2007, del Ministerio de Educación, que aprobó plan y programas de estudio para la enseñanza básica de adultos, no consideró la formación en oficios para esta modalidad, y
+Visto: Lo dispuesto en el D.F.L. Nº 1, de 2005, del Ministerio de Educación, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.962, Orgánica Constitucional de Enseñanza; en los Decretos Supremos Nºs. 182, de 1992 y 239, de 2004, ambos del Ministerio de Educación; en el Acuerdo Nº 040, de 2008, del Consejo Superior de Educación; en los artículos 32 Nº 6 y 35 del Decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; y en la Resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
