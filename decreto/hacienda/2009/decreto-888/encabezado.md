@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA Y DESIGNA MIEMBRO DEL COMITÉ FINANCIERO SEÑALADO EN LA LEY Nº 20.128
+Núm. 888.- Santiago, 30 de julio de 2009.- Vistos: El artículo 32 número 6 de la Constitución Política de la República; el artículo 13 de la ley Nº 20.128, sobre Responsabilidad Fiscal; los decretos Nº 621, de 2007, y Nº 1.028, de 2008, ambos del Ministerio de Hacienda; la carta de renuncia adjunta del Sr. Óscar Landerretche Moreno, y la demás normativa aplicable, y
+Considerando: Que, en virtud del inciso final del artículo 3º del decreto Nº 621, de 2007, del Ministerio de Hacienda -que prevé que la renovación de los consejeros será parcial, a razón de tres consejeros cada año-, la designación contenida en el presente decreto se efectúa por el tiempo que le restaba al consejero que reemplaza para cumplir el plazo de su designación, dicto el siguiente
+Decreto:
