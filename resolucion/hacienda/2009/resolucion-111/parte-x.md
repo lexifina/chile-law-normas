@@ -1,0 +1,3 @@
+1°. Nómbrase, a contar desde el 1° de agosto de 2009, a doña Constanza María Bulacio Colomar, RUT N°12.129.843-0, Jefe de la Unidad, de la Planta Directivos de Exclusiva Confianza, grado 3 de la Escala Única de Sueldos, de la Unidad Administradora de los Tribunales Tributarios y Aduaneros, de la Subsecretaría de Hacienda.
+2°. La señora Bulacio, por razones impostergables de buen servicio, deberá asumir en la fecha que se señala las funciones del cargo en que se le nombra, sin esperar la total tramitación de este decreto.
+3°. El gasto que demande el presente decreto se imputará a la Partida 08-01-06, Subtítulo 21 "Gastos de Personal" del Presupuesto vigente de la Unidad Administradora de los Tribunales Tributarios y Aduaneros.
