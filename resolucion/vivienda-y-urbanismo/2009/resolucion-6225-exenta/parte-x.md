@@ -1,0 +1,1 @@
+Modifícase la resolución ex. N° 5.515 (V. y U.), de 2009, en el sentido de reemplazar en su único resuelvo, en el cuadro donde se identifican los 23 proyectos a los que se otorgó nuevo plazo de vigencia, la fila correspondiente al proyecto Ilusión del Mañana II, por la siguiente:
