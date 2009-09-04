@@ -1,0 +1,1 @@
+Artículo 266º bis.- Los Oficiales y Gente de Mar que ejerzan funciones de policía marítima, usarán como distintivo una placa, que los identificará como tales, según modelo que determinará por resolución el Director General del Territorio Marítimo y de Marina Mercante.
