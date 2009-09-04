@@ -1,1 +1,0 @@
-ARTICULO 9.- Adosamientos. Los adosamientos se ajustarán a las disposiciones contenidas en el artículo 478 de la Ordenanza General de Construcciones y Urbanización. El cuerpo adosado podrá ubicarse en la línea de edificación.
