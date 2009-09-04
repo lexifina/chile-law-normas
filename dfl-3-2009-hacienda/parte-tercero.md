@@ -1,0 +1,1 @@
+Artículo tercero.- La evaluación del grado de cumplimiento de metas, las reclamaciones y los mecanismos de control y apoyo del primer Convenio del que trata el artículo anterior, se sujetarán a las disposiciones contenidas en los párrafos pertinentes del Título II de este decreto con fuerza de ley.
