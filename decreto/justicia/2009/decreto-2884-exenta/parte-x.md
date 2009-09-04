@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Madrigal", con domicilio en la provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de abril y 5 de noviembre de 2008 y 5 de marzo de 2009, otorgadas ante los Notarios Públicos de Collipulli, don Hugo Alberto Marín Díaz, la primera y tercera y doña María Corina Toledo Vidal, suplente del titular don Hugo Alberto Marín Díaz, la segunda.
