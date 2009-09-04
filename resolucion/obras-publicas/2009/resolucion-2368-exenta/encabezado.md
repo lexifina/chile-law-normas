@@ -1,0 +1,7 @@
+ESTABLECE MECANISMO DE COBRO Y REGISTRO DE COSTOS DIRECTOS DE REPRODUCCIÓN PARA EFECTOS DE LAS SOLICITUDES DE ACCESO A LA INFORMACIÓN, CONFORME CON LO SEÑALADO EN EL ARTÍCULO 18 DE LA LEY Nº 20.285
+Núm. 2.368 exenta.- Santiago, 7 de agosto de 2009.- Vistos: Las facultades que me confiere el DFL Nº 850, de 1997, MOP, que fija texto actualizado de la ley Nº 15.840; la ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; decreto supremo Nº 13, de 2009, Ministerio Secretaría General de la Presidencia y la resolución Nº 1.600, de 2008, de Contraloría General de la República.
+Considerando:
+Que, la ley Nº 20.285 sobre Acceso a la Información Pública, establece que para la entrega de la información solicitada, sólo se podrá exigir el pago de los costos directos de reproducción y de los demás valores que una ley expresamente autorice a cobrar.
+Que, en razón de lo anterior, es necesario establecer un mecanismo de cobro y registro de los costos directos de reproducción, para efectos de las solicitudes de acceso a la información que sean presentadas, y que regirán en este Ministerio.
+Que, el artículo 20 del decreto supremo Nº 13/2009, Reglamento de la ley Nº 20.285, sobre Acceso a la Información Pública, señala que se entenderá por costos directos de reproducción todos aquellos que sean necesarios para obtener la información en el soporte que el requirente haya solicitado, excluyendo el valor del tiempo que ocupe el o los funcionarios para realizar la reproducción.
+R e s o l u c i ón:
