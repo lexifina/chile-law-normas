@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 163, DE 1981, QUE APROBÓ EL REGLAMENTO DEL REGISTRO DE NAVES Y ARTEFACTOS NAVALES
+Santiago, 17 de julio de 2009.- Hoy se decretó lo que sigue:
+Núm. 192.- Visto: lo manifestado por la Comandancia en Jefe de la Armada en oficio ordinario Nº 12600/2584, de fecha 1 de junio de 2009; con antecedente adjunto; lo establecido por los artículos 10º y 21º del decreto ley Nº 2.222, de 1978, sobre Ley de Navegación; lo prescrito por el Reglamento del Registro de Naves y Artefactos Navales, aprobado por decreto supremo Nº 163, del 2 de febrero de 1981, del Ministerio de Defensa Nacional, Subsecretaría de Marina; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y las facultades que me confiere el artículo 32, Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
