@@ -1,1 +1,0 @@
-Artículo 12º: Bajo circunstancias fundadas, el plazo a que se hace referencia en el Artículo 10º precedente, podrá ser extendido a juicio del Departamento de Higiene Ambiental o a petición del dueño, caso en el cual el reclamante deberá pagar los días que correspondan a la estadía en el canil municipal.
