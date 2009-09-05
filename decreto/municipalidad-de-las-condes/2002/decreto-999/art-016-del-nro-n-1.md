@@ -1,1 +1,0 @@
-Artículo 16º: La Municipalidad, a través de la Dirección de Aseo y Ornato, dispondrá sanitariamente de los animales domésticos muertos en la vía pública, como asimismo, de las especies domésticas eutanasiadas o sacrificadas humanitariamente por personal del Departamento de Higiene Ambiental.

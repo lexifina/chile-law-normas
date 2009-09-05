@@ -1,1 +1,0 @@
-Artículo 22º: La fiscalización de las disposiciones contenidas en esta Ordenanza, corresponderá a los Inspectores Municipales y Carabineros de Chile, quienes denunciarán su infracción al Juzgado de Policía Local. Los Inspectores Municipales actuarán de oficio o ante cualquier reclamo de vecinos de la comuna.

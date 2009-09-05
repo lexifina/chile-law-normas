@@ -1,1 +1,0 @@
-Artículo 10º: El animal que fuese retirado desde la vía pública por funcionarios del Departamento de Higiene Ambiental y llevado a caniles municipales y no fuese reclamado por su dueño o tenedor dentro de los 5 días hábiles siguientes al día de su captura, podrá ser donado, eutanasiado o sacrificado humanitariamente.
