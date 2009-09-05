@@ -1,1 +1,0 @@
-Artículo 18º: Todo perro vago que haya mordido a personas en la vía publica y no tenga domicilio conocido, será capturado y transportado por personal municipal al Instituto de Salud Pública de Chile para la observación y exámenes correspondientes en los plazos y condiciones que dicho organismo determine.

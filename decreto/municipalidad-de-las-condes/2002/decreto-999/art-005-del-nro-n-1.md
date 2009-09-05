@@ -1,1 +1,0 @@
-Artículo 5º: Se prohíbe a los propietarios o responsables de especies caninas mantener dichos animales sueltos en la vía pública, como asimismo proceder a la alimentación y cobijar a animales domésticos en los espacios de uso público y sitios eriazos o baldíos.
