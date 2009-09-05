@@ -1,0 +1,3 @@
+1.- Apruébase el proyecto "Actualización Plan Regulador, comuna de Puchuncaví" desarrollado y gestionado por la Municipalidad de Puchuncaví a través de la Dirección de Obras Municipales y la Consultora Estudio Urbano Consultores Limitada, comprendiendo las localidades urbanas de Ventanas, Horcón, Puchuncaví y Maitencillo, y en general, de todo el borde costero entre las localidades urbanas de la comuna de Puchuncaví.
+2.- Publíquese en el Diario Oficial de la República de Chile el presente decreto alcaldicio y la ordenanza local de Proyecto "Actualización Plan Regulador, comuna de Puchuncaví".
+3.- Archívense los planos y la ordenanza local correspondientes en el Conservador de Bienes Raíces de Quintero, gestión que deberá realizar la Dirección de Obras Municipales.-
