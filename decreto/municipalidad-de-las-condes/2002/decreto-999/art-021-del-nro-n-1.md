@@ -1,1 +1,0 @@
-Artículo 21º: Se prohíbe la construcción y/o instalación en las vías o espacios públicos de casetas o refugios para animales domésticos, aun cuando no alteren ni dificulten el tráfico peatonal o vehicular.

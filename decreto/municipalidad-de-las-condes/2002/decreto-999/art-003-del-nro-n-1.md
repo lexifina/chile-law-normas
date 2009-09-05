@@ -1,1 +1,0 @@
-Artículo 3º: Las especies caninas deberán permanecer obligatoriamente en el interior del domicilio de sus propietarios o tenedores. El perro que transite por la vía pública, deberá estar dotado de un collar o arnés, y estar refrenado por una correa u otro medio de sujeción, el que será sostenido en todo momento por su dueño o por el responsable de éste, a fin de impedir su fuga.

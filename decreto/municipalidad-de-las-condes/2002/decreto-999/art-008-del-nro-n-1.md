@@ -1,1 +1,0 @@
-Artículo 8º: Todo animal mordedor o sospechoso de rabia, no podrá ser retirado, eutanasiado o trasladado por su dueño o terceras personas sin la autorización del Servicio de Salud Metropolitano del Ambiente, debiendo dar cumplimiento a las instrucciones que emanen de la autoridad sanitaria.
