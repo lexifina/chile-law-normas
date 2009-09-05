@@ -1,1 +1,0 @@
-Artículo 23º: La recolección, traslado, eutanasia o sacrificio humanitario de especies domésticas que se retiren de la vía pública o por entrega voluntaria, en conformidad a las disposiciones de la presente ordenanza, será ejecutado por funcionarios del Departamento de Higiene Ambiental de la Municipalidad de Las Condes.

@@ -1,1 +1,0 @@
-Artículo 7º: Los propietarios de perros o los responsables de su cuidado, tendrán la obligación de someterlos a la vacunación antirrábica, en los plazos y forma que determine la autoridad sanitaria, acreditándolo cuando corresponda mediante el certificado oficial pertinente.

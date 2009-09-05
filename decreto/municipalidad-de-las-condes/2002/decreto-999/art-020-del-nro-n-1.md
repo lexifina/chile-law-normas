@@ -1,1 +1,0 @@
-Artículo 20º: Prohíbase la ejecución del adiestramiento canino en todos los espacios de uso público de la comuna, salvo autorización expresa de la municipalidad en la cual se determinarán las condiciones en que se llevará a efecto.
