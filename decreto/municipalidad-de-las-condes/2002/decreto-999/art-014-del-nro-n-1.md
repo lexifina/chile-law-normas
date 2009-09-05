@@ -1,1 +1,0 @@
-Artículo 14º: Las acciones derivadas de la aplicación de los artículos 10º, 11º y 13º de la presente Ordenanza, ejecutadas por la Municipalidad a través de su Departamento de Higiene Ambiental, no darán lugar a recurso ni indemnización de ninguna especie al propietario o tenedor del animal o a reclamante alguno.

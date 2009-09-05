@@ -1,1 +1,0 @@
-Artículo 9º: Todo perro, sin distinción de raza y tamaño, que se encuentre suelto en la vía pública, sin estar refrenado por algún medio de sujeción a su amo, será considerado vago, para los efectos legales, aun contando con algún tipo de identificación, pudiendo ser recogido por funcionarios del Departamento de Higiene Ambiental y conducido a caniles municipales.
