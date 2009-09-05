@@ -1,0 +1,1 @@
+Artículo transitorio: Se otorgará a los dueños, tenedores o responsables de especies caninas, un plazo de 90 días, a contar de la entrada en vigencia de la presente Ordenanza, para dar pleno cumplimiento a las obligaciones contenidas en el articulado del Capítulo III de la presente Ordenanza.
