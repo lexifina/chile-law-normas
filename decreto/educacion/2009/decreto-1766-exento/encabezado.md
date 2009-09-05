@@ -1,0 +1,9 @@
+APRUEBA PROCEDIMIENTO PARA LA VALIDACIÓN DE ESTUDIOS DE LOS TRABAJADORES QUE SE CAPACITEN DE CONFORMIDAD A LA LEY Nº 20.351
+Núm. 1.766 exento.- Santiago, 28 de agosto de 2009.- Considerando:
+Que, la Constitución Política de la República asegura a todas las personas el derecho a la educación;
+Que, la Ley Nº 20.351, de Protección al Empleo y Fomento a la Capacitación Laboral, faculta a los trabajadores afiliados al Seguro Obligatorio de Cesantía de la Ley Nº 19.728, a pactar un permiso para capacitación sin goce de remuneraciones;
+Que, completar los niveles de escolaridad y la capacitación es un factor importante tanto para favorecer el desarrollo personal como la inserción en el mundo laboral;
+Que el Ministerio de Educación dispone de un procedimiento que permite la validación de estudios de Enseñanza Básica y Media para las personas que por diversas razones necesiten el reconocimiento de estudios realizados al margen del sistema formal o que requieran regularizar situaciones escolares pendientes;
+Que para dar respuesta a los requerimientos educacionales de las personas beneficiarias de la Ley Nº 20.351, es necesario diseñar un procedimiento específico para ellos, capaz de responder a sus necesidades, y
+Visto: Lo dispuesto en el D.F.L. Nº 1, de 2005, del Ministerio de Educación, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.962, Orgánica Constitucional de Enseñanza; los Decretos Supremos Nº 182, de 1992, y Nº 12, de 1987, ambos del Ministerio de Educación, en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en los artículos 32 Nº 6 y 35 del Decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile,
+Decreto :
