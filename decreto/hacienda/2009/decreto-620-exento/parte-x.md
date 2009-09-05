@@ -22,6 +22,9 @@ Inostroza Villa Los Copihues,
 Valenzuela pasaje Los 09-7724417
 Copihues Nº
 252, Chillán
+Francisco José Alcalá de Henares (09) 0999850
+Lama Vergara Nº 1187, Villa (042) 655080
+Barcelona, Chillán.
 CONSTRUCTORES CIVILES
 Nombre Dirección Teléfono
 Manuel Alejandro Tapia Villa Las Crisálidas,
@@ -36,3 +39,6 @@ Toro Loma Blanca Nº 89,
 Villa Doña 09-76071542
 Francisca,
 Chillán
+Marcela Lorena Alcalá de Henares (08) 8286928
+Zúñiga Henríquez Nº 1187, Villa (042) 272480
+Barcelona, Chillán.
