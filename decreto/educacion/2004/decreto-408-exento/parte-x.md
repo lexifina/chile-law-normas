@@ -1,1 +1,0 @@
-Por decreto exento Nº 408 de fecha 15 de junio de 2004 del Ministerio de Educación, se reemplazan a contar del año 2004, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Colchagua, que fueran aprobadas por decreto exento Nº 707 del 10 de septiembre de 2003.
