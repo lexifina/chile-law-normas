@@ -14,8 +14,8 @@ IV.- Fíjese un nuevo orden de subrogación del cargo de Director Suplente grado
 (a) Alvaro Espinoza Soto (RUT Nº 7.047.947-K), funcionario a contrata asimilado a grado 4 EUR de la Planta de Profesionales del Servicio.
 (b) María Adriana Vargas Mesa (RUT Nº 6.159.308-K), funcionaria a contrata asimilada a grado 4 EUR de la Planta de Profesionales del Servicio.
 V.- Fíjese un nuevo orden de subrogación del cargo de Director Suplente grado 3 EUR de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales, desempeñado por don Alejandro Moya Araya (RUT Nº 7.251.690-7), quien ejerce la jefatura del Departamento Administrativo:
-(a) Andrés Alliendes Rocco (RUT Nº 7.185.786-7), funcionario a contrata asimilado a grado 4 EUR de la Planta de Profesionales del Servicio.
-(b) Rolando Vicencio Garín (RUT Nº 10.897.065-0), funcionario a contrata asimilado a grado 4 EUR de la Planta de Profesionales del Servicio.
-(c) Rubén Vivanco Mejías (RUT Nº 7.983.879-9), funcionario a contrata asimilado a grado 4 EUR de la Planta de Profesionales del Servicio.
+(a) Andrés Alliendes Rocco (RUT N° 7.185.786-7), funcionario a contrata asimilado a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
+(b) Rosa Cristina Cayupi Alca (RUT Nº 6.078.934-7), funcionaria suplente Jefe Departamento grado 4° E.U.R. de la Planta de Directivos del Servicio.
+(c) Giorna Morales Cruz (RUT Nº 13.466.102-K), funcionaria a contrata asimilada a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
 VI.- Derógase todo acto administrativo que establezca un orden de subrogación distinto del establecido en esta resolución.
 VII.- Por razones impostergables de buen servicio, esta resolución entrará a regir a contar del 29 de mayo de 2007, aun antes de la total tramitación.
