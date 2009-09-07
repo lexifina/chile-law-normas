@@ -1,0 +1,1 @@
+Artículo segundo.- El mayor gasto fiscal que represente la aplicación de los artículos 4° y 12 de la presente ley durante su primer año de vigencia se financiará con cargo a la Partida Tesoro Público de la Ley de Presupuestos del año respectivo.
