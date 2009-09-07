@@ -1,0 +1,5 @@
+I. Modifícase el numeral V de la resolución afecta N°105, de 2007 , de esta Dirección General, en su texto actual fijado por el numeral I de la resolución exenta N°1.161, de 2009, en el sentido de fijar el siguiente orden de subrogación del cargo de Director Grado 3° EUR de la Planta de Directivos de la Dirección General de Relaciones Económicas Internacionales, desempeñado por don Cristián Maturana Sanhueza (RUT Nº10.477.893-3), quien ejerce la jefatura del Departamento Administrativo:
+(a) Andrés Alliendes Rocco (RUT N° 7.185.786-7), funcionario a contrata asimilado a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
+(b) Rosa Cristina Cayupi Alca (RUT Nº 6.078.934-7), funcionaria suplente Jefe Departamento grado 4° E.U.R. de la Planta de Directivos del Servicio.
+(c) Giorna Morales Cruz (RUT Nº 13.466.102-K), funcionaria a contrata asimilada a grado 4° E.U.R. de la Planta de Profesionales del Servicio.
+II. Por razones impostergables de buen servicio, esta resolución comenzará a regir a contar del 18 de julio de 2009.
