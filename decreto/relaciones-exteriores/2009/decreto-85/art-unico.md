@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Aplicación del Convenio de Seguridad Social entre las Repúblicas de Chile y de Colombia, suscrito entre ambos países en la ciudad de Bogotá, Colombia, el 18 de mayo de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
