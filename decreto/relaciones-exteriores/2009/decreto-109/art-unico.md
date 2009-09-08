@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Checa en Materia de Cooperación Antártica, suscrito en Praga, el 14 de mayo de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
