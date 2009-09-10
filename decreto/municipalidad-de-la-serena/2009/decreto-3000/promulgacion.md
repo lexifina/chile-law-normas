@@ -1,0 +1,1 @@
+Anótese y comuníquese a la Secretaria Municipal, a todas las reparticiones municipales y a los Juzgados de Policía Local.- Raúl Saldívar Auger, Alcalde.- Luciano Maluenda Villegas, Secretario Municipal (S).
