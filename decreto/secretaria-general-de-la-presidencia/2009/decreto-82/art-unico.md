@@ -1,0 +1,1 @@
+Artículo único.- Rectifíquese el D.S. N° 7, de 2009, del Ministerio Secretaría General de la Presidencia , en su artículo único, Límite Norte, en el sentido de reemplazar las expresiones: "Coordenada UTM Datum WGS 84 Huso 19 309451,9 E- 6.116.042,9 N" por las siguientes: "Coordenada UTM Datum WGS 84 Huso 19 309451,9 E- 6.216.042,9 N".
