@@ -1,3 +1,0 @@
-1º.- Dispónese la vacunación obligatoria contra la rubéola de todos los hombres de 19 a 29 años de edad del país.
-2º.- La vacunación será aplicada en forma gratuita a las personas mencionadas precedentemente en todos los establecimientos de salud de atención primaria de la Red Pública de Salud y en los vacunatorios de la red privada de salud.
-Además, se concurrirá con equipos de vacunación de la Red Pública de Salud, a vacunar a las referidas personas en sus lugares de trabajo o estudio, de acuerdo a la información proporcionada en esta materia a la autoridad sanitaria regional correspondiente, por las empresas y establecimientos de educación respectivos.
