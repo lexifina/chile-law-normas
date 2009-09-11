@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase el decreto exento Nº 2.683, de 2009, del Ministerio del Interior , en el sentido que el vehículo individualizado en el artículo primero, placa patente CCKB.81-3 será utilizado en la Dirección Nacional del Servicio de Registro Electoral y no en la Dirección Regional de La Serena.
