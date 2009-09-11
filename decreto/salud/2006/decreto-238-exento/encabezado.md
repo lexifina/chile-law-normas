@@ -1,4 +1,0 @@
-MODIFICA DECRETO Nº 233, DE 2005
-Núm. 238 exento.- Santiago, 27 de enero de 2006.- Visto: Estos antecedentes; lo solicitado por la División de Prevención y Control de Enfermedades por memorándum NºB21 Nº 59 y Nº 61, de 25 y 27 de enero de 2006, respectivamente; lo dispuesto en los artículos 1º, 2º y 32 del Código Sanitario; en los artículos 4º y 6º del decreto ley Nº 2.763, de 1979; en el Nº 2 del decreto Nº 72 de 2004, del Ministerio de Salud; en la resolución Nº 520, de 1996, de la Contraloría General de la República, y
-Considerando: El aumento de las notificaciones de eventos adversos a la vacuna DPT (Difteria, Pertussis, y Tétano), en uso como dosis de refuerzo en niños a los 18 meses y 4 años de edad, y a la posibilidad de disponer en forma inmediata de vacuna Tetrahib (DPT+Hib) como reemplazo,
-Decreto:
