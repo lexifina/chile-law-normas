@@ -1,6 +1,6 @@
 # Decreto 238 EXENTO de 2006, Ministerio de Salud: MODIFICA DECRETO Nº 233, DE 2005
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=247045&idVersion=2006-07-12>
-- Date: 2006-07-12 (LeyChile (BCN), versión «Intermedio» vigente desde el 12 de julio de 2006 (2006-07-12))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=247045&idVersion=2009-09-11>
+- Date: 2009-09-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de septiembre de 2009 (2009-09-11))
 - Text layer: html
 - Units: full text (no article headings found)
