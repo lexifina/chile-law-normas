@@ -1,1 +1,1 @@
-Artículo 8º.- Sin perjuicio de lo dispuesto en el artículo 40 de esta ley, durante el año 1990 el Ministerio de Educación concurrirá al financiamiento del Consejo Superior de Educación mediante transferencias de recursos desde la Secretaría y Administración General de dicho Ministerio.
+Articulo 8°.- (DEROGADO)
