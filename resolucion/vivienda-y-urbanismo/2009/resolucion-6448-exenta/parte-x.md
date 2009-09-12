@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta Nº 3.100 (V. y U.), de 2009 , que llama a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda para el año 2009, en el sentido de reemplazar la fila correspondiente a la Región de Bío Bío, indicada en la tabla de recursos disponibles para la selección de proyectos, por la siguiente:
+Región Recursos (UF)
+Bío-Bío 137.531,3
+2.- Apruébase la nómina de proyectos seleccionados y los recursos respectivos con Calificación Definitiva para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda correspondiente al concurso efectuado el día 31 de julio de 2009, establecido por resolución exenta Nº 3.100 (V. y U.), de 2009, para la Región de Bío Bío.
+3° Los recursos comprometidos conforme al número 2° de la presente resolución, para los proyectos seleccionados en el concurso en condiciones especiales correspondiente al mes de julio de 2009, se detallan en el siguiente cuadro por cada región:
