@@ -1,2 +1,1 @@
-Artículo 3º.- Las entidades de Educación Superior que se creen dentro del plazo de dos años a contar de la fecha de publicación de esta ley, podrán optar por el sistema de examinación establecido en el decreto con fuerza de ley Nº 1, de 1980 y Nº 5 de 1981, del Ministerio de Educación Pública, en las mismas condiciones señaladas en el artículo precedente, o por el sistema de acreditación previsto en este cuerpo legal.
-Transcurrido dicho plazo, sólo regirá el sistema de acreditación de que trata el párrafo 2º del Título III de esta ley.
+Articulo 3° TRANSITORIO.- (DEROGADO)
