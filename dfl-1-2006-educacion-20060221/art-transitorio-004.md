@@ -1,1 +1,1 @@
-Artículo 4º.- Los centros de formación técnica creados de acuerdo al decreto con fuerza de ley Nº 24, de 1981, que a la fecha de dictación de esta ley tengan más de seis años de actividades docentes, tendrán derecho a solicitar al Ministerio de Educación que se declare su autonomía de conformidad con el artículo 73 de esta ley. En estos casos, el Ministerio de Educación contará con un plazo de 12 meses para pronunciarse acerca de la solicitud.
+Articulo 4°.- (DEROGADO)
