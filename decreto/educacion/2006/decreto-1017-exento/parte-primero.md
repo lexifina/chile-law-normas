@@ -1,9 +1,10 @@
 Artículo primero: Asígnase a la Secretaría Ministerial de Educación de la Región Metropolitana, el vehículo que se indica a continuación:
 Vehículo : Automóvil
-Marca : Nissan
-Modelo : Sentra 1.8 Aut.
-Año fabricación : 2.005
-Nº motor : QG18543116S
+Marca : Chevrolet
+Modelo : Optra II, LS NB 1.8. AT
+Año Fabricación : 2009
+Nº Motor : F18D31336031
+Nº Chasis : KL1JJ52BX9K117610
 Reg. Nacional Vehículos
-Motorizados : YC.6968-3
-Placa única : YC.6968-3
+Motorizados : BYHL.21-3
+Placa Única : BYHL.21-3
