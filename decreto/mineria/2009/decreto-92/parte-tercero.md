@@ -1,0 +1,1 @@
+Artículo Tercero: En todo lo no expresamente modificado por el presente decreto, mantiene y permanecen plenamente vigentes las demás disposiciones que regulan la organización y el funcionamiento de la Comisión.
