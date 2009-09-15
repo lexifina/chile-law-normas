@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Las calles o pasajes que a la fecha de la entrada en vigencia de esta ordenanza se encontrasen cerrados sin autorización municipal tendrán un plazo de 60 días contados desde su notificación para que los interesados soliciten el permiso correspondiente de acuerdo a las disposiciones de esta ordenanza.
