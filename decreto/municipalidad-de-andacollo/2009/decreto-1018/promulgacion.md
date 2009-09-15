@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- Juan Carlos Alfaro Aravena, Alcalde I. Municipalidad de Andacollo.- Sandra Suárez Cifuentes, Secretaria Municipal I. Municipalidad de Andacollo.
