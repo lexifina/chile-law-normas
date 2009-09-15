@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Nº 169 sobre Pueblos Indígenas y Tribales en Países Independientes, adoptado el 27 de junio de 1989 por la Conferencia General de la Organización Internacional del Trabajo, en su Septuagésima Sexta Reunión; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
