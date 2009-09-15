@@ -1,0 +1,1 @@
+1. Apruébase el programa de apoyo social consistente en aporte para gastos de educación de hijos/as de tripulantes desplazados del sector pesquero industrial bajo la vigencia de la ley 19.713, año 2009 .
