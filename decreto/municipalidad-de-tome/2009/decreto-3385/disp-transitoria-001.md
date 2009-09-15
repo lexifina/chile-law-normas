@@ -1,0 +1,1 @@
+Artículo primero transitorio. Quedarán afectos a la presente Ordenanza, en lo que fuere pertinente, todos aquellos cierres de pasajes o calles autorizados con anterioridad a la vigencia de esta ordenanza, las que tendrán un plazo de 180 días contados desde su notificación para dar cumplimiento a sus disposiciones.
