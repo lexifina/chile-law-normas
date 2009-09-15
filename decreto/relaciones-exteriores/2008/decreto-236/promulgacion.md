@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República de Chile.- Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores.- José Antonio Viera-Gallo, Ministro Secretario General de la Presidencia.- Paula Quintana-Meléndez, Ministra de Planificación.- Osvaldo Andrade Lara, Ministro del Trabajo y Previsión Social.
+Lo que transcribo a US para su conocimiento.- Gonzalo Arenas Valverde, Embajador, Director General Administrativo.
