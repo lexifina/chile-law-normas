@@ -81,6 +81,8 @@ Freire:
 Galvarino:
 . El tramo urbano de la Ruta R-76-S, desde el límite urbano Norte hasta Camino a Lautaro; a través de Camino a Traiguén y Freire.
 . El tramo urbano de la Ruta S-10, desde Freire hasta el límite urbano Oriente; a través de Camino a Lautaro.
+General López:
+• El tramo urbano de la Ruta S-273, desde el límite urbano Sur hasta Ruta S-31, a través de Luis Cruz Martínez e Ignacio Carrera Pinto.
 Gualpin:
 . El tramo urbano de la Ruta S-60, desde el límite urbano Norte hasta el límite urbano Sur; a través de: Av. Esperanza, Manuel Plaza, O'Higgins, Prat y Camino a Toltén.
 Labranza:
@@ -116,6 +118,7 @@ Victoria:
 . El tramo urbano de la Ruta 181 CH, desde el límite urbano poniente hasta el límite urbano oriente, a través de: Saavedra, nuevo trazado según proyecto, Maturana, Arturo Prat, Carrera y Villa Alegre.
 Vilcún:
 . El tramo urbano de la Ruta S-31, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: López, Arturo Prat, Schmidt y Camino a Cherquenco.
+• El tramo urbano de la Ruta S-185, desde el límite urbano Norte hasta Schmidtm a través de Quintrilpe.
 Villa García:
 . El tramo urbano de la Ruta S-61, desde el límite urbano Surponiente hasta el límite urbano Nororiente; a través de Camino Internacional.
 6º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
