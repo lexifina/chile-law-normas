@@ -1,13 +1,13 @@
 1.- Autorízase la circulación para actividades propias del cargo, en los días sábado en la tarde, domingo y festivos y exceptúase de la obligación de llevar pintado el disco distintivo estatal a que se refiere el artículo 3º del DL Nº 799, de 1974, al vehículo destinado al Sr. Director General de Aeronáutica Civil:
 Vehículo : Automóvil
-Marca : Honda
-Modelo : Accord 2.3
-Año : 1999
-Color : Beige
-Número motor : 2132512
-Número de chasis : 1HGCG5650XA502610
-Placa única : TH.5762-K
-Inscripción en el R.V.M. : TH.5762-K
+Marca : Samsung
+Modelo : SM5
+Año : 2007
+Color : Verde agua
+Número motor : SR20414613
+Número de chasis : KNMA4C2BM8P603994
+Placa única : VK-5234
+Inscripción en el R.V.M. : VK-5234-7
 2.- Autorízase la circulación para actividades propias del cargo, en los días sábado en la tarde, domingo y festivos a los siguientes vehículos de dotación de la Dirección General de Aeronáutica Civil:
 - Aeropuerto Chacalluta - Arica
 Vehículo : Furgón
