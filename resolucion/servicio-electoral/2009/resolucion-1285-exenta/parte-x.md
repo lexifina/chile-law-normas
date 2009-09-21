@@ -1,0 +1,3 @@
+1. Deniégase el acceso a la información realizado en la solicitud Nº 2764 (AB006W0000044), de fecha 24 de agosto de 2009, de acuerdo con el artículo 21 Nº 5 de la ley Nº 20.285 , sobre Acceso a la Información Pública.
+2. Declárase reservada la información contenida en el Duplicado del Registro General de Afiliados a los partidos políticos que conserva este Servicio, en conformidad con lo prescrito en el artículo 19 Nº 15 de la Constitución Política de la República.
+3. Incorpórase en el Índice de Actos y Documentos calificados como secretos o reservados del Servicio Electoral la información señalada en el numeral anterior de este acto, como asimismo la presente resolución denegatoria, una vez que se encuentre firme.
