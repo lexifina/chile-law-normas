@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 61, DE 2008, REGLAMENTO DE ESTACIONES DE MEDICIÓN DE CONTAMINANTES ATMOSFÉRICOS
+Núm. 30.- Santiago, 6 de mayo de 2009.- Visto: lo dispuesto en los artículos 1º, 2º, 3º, 89, y en el Libro Décimo del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en la ley Nº 19.300, sobre Bases Generales del Medio Ambiente; en el decreto Nº 93, de 1995, de la Secretaría General de la Presidencia; en los artículos 4º y 7º del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud, y las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República; y
+Considerando: la necesidad de efectuar unas aclaraciones sobre el alcance del Reglamento sobre Estaciones de Medición de Contaminantes Atmosféricos,
+Decreto:
