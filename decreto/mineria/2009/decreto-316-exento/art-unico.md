@@ -1,0 +1,1 @@
+Artículo único.- Deniéganse las solicitudes de concesión de exploración de energía geotérmica, denominadas "Cosapilla", "Peñascos" y "Retumbaderos", todas presentadas por Sociedad Contractual Minera Virginia, y "Apacheta Sur", presentada por Empresa Nacional de Geotermia, singularizadas en los considerandos 2º a 5º del presente decreto supremo.
