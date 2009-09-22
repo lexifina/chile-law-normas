@@ -9,14 +9,15 @@ Nº motor : D222830
 Nº chasis : G039241
 Patente : BG VH 99-1
 Vehículo de reemplazo o respaldo de la Sra. Ministra de Agricultura
-Tipo vehículo : Station Wagon
-Marca : Ssangyong
+Tipo : Station Wagon.
+Marca : Ssangyong.
 Modelo : Rexton 2.7
-Color : Plateado
-Año : 2005
-Nº motor : 66592510505998
-Nº chasis : KPTG0B1FS5P186807
-Patente : ZB 6645-4
+Color : Gris oscuro
+Año : 2009
+Nº Motor : 66592510521786
+Nº Chassis : KPTG0B1FS9P271711
+Patente : BSXD.35-8
+Usuario : Vehículo de respaldo señora Ministra.
 Vehículo de reemplazo o respaldo del Sr. Subsecretario de Agricultura
 Tipo vehículo : Station Wagon
 Marca : Hyundai
