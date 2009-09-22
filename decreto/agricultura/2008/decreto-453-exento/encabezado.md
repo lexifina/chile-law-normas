@@ -1,8 +1,0 @@
-MODIFICA DECRETO N° 200 EXENTO, DE 2006, QUE AUTORIZA CIRCULACIÓN EN DÍAS Y HORAS INHÁBILES DE VEHÍCULOS QUE INDICA DE PROPIEDAD DEL INSTITUTO DE DESARROLLO AGROPECUARIO
-Santiago, 1 de septiembre de 2008.- Hoy se decretó lo que sigue:
-Núm. 453 exento.- Visto: los oficios Nos 365 y 457, de 2008, del Instituto de Desarrollo Agropecuario; el decreto N°19, de 2001, del Ministerio Secretaría General de la Presidencia; el DFL N° 294, de 1960; el decreto ley N° 799 de 1974 y sus modificaciones; y la resolución N° 520, de 1996, de la Contraloría General de la República, los documentos adjuntos,
-Considerando:
-Que las Direcciones Regionales del Instituto de Desarrollo Agropecuario, requieren que sus Directores Regionales se desplacen a distintos lugares de su jurisdicción para participar regularmente en reuniones, jornadas de capacitación o giras, para realizar actividades con campesinos, autoridades ministeriales, regionales o municipales. Estos eventos se efectúan frecuentemente en lugares apartados en días sábados en la tarde, domingos y festivos, en horarios fuera de la jornada de trabajo.
-Que para el eficiente cumplimiento de dichas labores es imprescindible que los vehículos del Instituto de Desarrollo Agropecuario de las Direcciones Regionales puedan circular sin restricción en los días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo.
-Que se ha hecho necesario sustituir los vehículos de los referidos Directores Regionales del INDAP, autorizados por el decreto exento N°200, de 2006, del Ministerio de Agricultura, por otros móviles y establecer nuevas autorizaciones para las Regiones XIV y XV,
-Decreto:
