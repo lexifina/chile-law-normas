@@ -1,0 +1,1 @@
+Primera: La Subsecretaría, en caso de existir probabilidad de interferencia con un enlace autorizado a un servicio de Gobierno con anterioridad a la fecha de publicación en el Diario Oficial de la presente resolución, podrá restringir el uso de la banda 951,66 - 952,00 MHz, en una zona de la comuna de Antofagasta.
