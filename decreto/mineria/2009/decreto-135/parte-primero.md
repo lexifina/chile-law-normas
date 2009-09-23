@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del día 1º de agosto de 2009, la renuncia voluntaria presentada por don Ulises Carabantes Ahumada, cédula nacional de identidad Nº 10.299.846-4, al cargo de Secretario Regional Ministerial de Minería de la III Región de Copiapó.
