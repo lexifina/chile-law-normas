@@ -1,0 +1,7 @@
+NOMBRA A DOÑA TAMARA NEDJELKA AGNIC MARTÍNEZ EN EL CARGO DE DIRECTORA DE LA UNIDAD DE ANÁLISIS FINANCIERO
+Núm. 775.- Santiago, 8 de julio de 2009.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; el artículo 31 del decreto con fuerza de ley Nº 1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley Nº 19.913; los artículos 7, 12, 13, 14 y 16 inciso segundo del D.F.L. Nº 29, de Hacienda, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; los artículos cuadragésimo octavo y siguientes de la ley Nº 19.882; el D.F.L. Nº 39, de Hacienda, de 2003; los decretos supremos de Hacienda Nºs 308 y 358, ambos de 2004; 1.676, de 2008, y 322, de 2009; la resolución Nº 1.600, de la Contraloría General de la República, de 2008, y
+Considerando:
+1.- Que la Dirección Nacional del Servicio Civil ha convocado el concurso público para proveer el cargo de Director de la Unidad de Análisis Financiero.
+2.- Que el referido concurso fue aprobado por dicha Dirección Nacional.
+3.- Que en uso de las facultades constitucionales y legales que me confiere el ordenamiento jurídico, he resuelto nombrar en el cargo señalado a la persona que más adelante se indica,
+Decreto:
