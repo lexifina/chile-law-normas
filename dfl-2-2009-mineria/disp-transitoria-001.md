@@ -1,0 +1,1 @@
+Artículo único: Los requisitos establecidos en el artículo anterior de este decreto con fuerza de ley no serán exigibles respecto de quienes, a la fecha de su entrada en vigencia, se encuentren desempeñando como funcionarios de planta o a contrata los cargos respectivos, los que serán exigibles sólo respecto de nuevas designaciones.
