@@ -46,67 +46,22 @@ Total 21
 -------------------------------------------------------
 Establécense los siguientes requisitos para el ingreso y promoción en las plantas y cargos que se señalan:
 a) PLANTA DE PROFESIONALES:
-Profesional I Título Ingeniero Civil o Comercial, o
-Egresado de Ingeniería acogido a la
-Ley 12.851 de 06/02/58, y 10 años de
-experiencia laboral, 2 de los cuales
-serán en el área relativa a la
-energía o gestión ambiental. Los
-años de experiencia requeridos serán
-de 6 años en el caso de poseer un
-título de Post-Grado a nivel de
-Magister Sc.
-Profesional II Título Ingeniero Civil o Comercial y
-4 años de experiencia laboral. Los
-años de experiencia requeridos serán
-de 2 años, en caso de poseer título
-de Post-Grado a nivel de Magister Sc.
-Profesional III Título Ingeniero Civil o Comercial y
-3 años de experiencia laboral. Los
-años de experiencia requeridos será
-de 1 año, en caso de poseer título
-Post-Grado a nivel de Magister Sc.
-Profesional IV a) Título Ingeniero Civil o Comercial y
-2 años de experiencia laboral, o
-b) Título Contador Auditor cuando
-desempeñe el cargo de Jefe
-Administrativo y de Presupuesto,
-y 5 años de experiencia laboral,
-de los cuales al menos 1 será en la
-Administración Pública, o
-c) Título Licenciado en Matemáticas y 3
-años de experiencia laboral.
-Profesional V a) Título Ingeniero Civil o Comercial, o
-b) Título Contador Auditor cuando
-desempeñe el cargo de Jefe
-Administrador y de Presupuesto, y 3
-años de experiencia laboral, de los
-cuales al menos 1 será en la
-Administración Pública, o
-c) Título Bibliotecario y 1 año de
-experiencia laboral, o
-d) Título Licenciado en Matemáticas y 1
-año de experiencia laboral.
-Profesional VI a) Título Bibliotecario y 1 año de
-experiencia laboral, o
-b) Título Licenciado en Matemáticas y
-1 año de experiencia laboral.
-b) PLANTA DE TECNICOS:
-Técnico Título Contador y 5 años de
-experiencia laboral en el área de
-contabilidad, 1 de los cuales
-ejercido en la Administración
-Pública.
-Técnico I Título Secretaria Bilingüe,
-experiencia laboral 5 años, de los
-cuales 1 ejercido en la
-Administración Pública.
-Técnico II Licencia de Educación Media o
-equivalente y experiencia laboral
-de 5 años.
+Nivel I: Título profesional de una carrera de a lo menos 10 semestres de duración, otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cinco años. Los años de experiencia requeridos serán de tres años en el caso de poseer un grado académico de Magíster o Doctor.
+Nivel II: Título profesional de una carrera de a lo menos 10 semestres de duración, otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cuatro años. Los años de experiencia requeridos serán de dos años en el caso de poseer un grado académico de Magíster o Doctor.
+Nivel III: Alternativamente:
+a) Título profesional de una carrera de a lo menos 10 semestres de duración, otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a tres años. Los años de experiencia requeridos serán de un año en el caso de poseer un grado académico de Magíster o Doctor.
+b) Título profesional de una carrera de a lo menos 8 semestres de duración, otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a cinco años. Los años de experiencia requeridos serán de tres años en el caso de poseer un grado académico de Magíster o Doctor.
+Nivel IV: Título profesional de una carrera de a lo menos 8 semestres de duración, otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente y acreditar una experiencia profesional no inferior a un año.
+Niveles V y VI: Título profesional de una carrera de a lo menos 8 semestres de duración, otorgado por una universidad o instituto profesional del Estado o reconocido por éste o aquellos validados en Chile de acuerdo a la legislación vigente.
+b) PLANTA DE TÉCNICOS:
+Nivel 0: Título de técnico de nivel superior o su equivalente otorgado por un establecimiento de educación superior del Estado o reconocido por éste y acreditar una experiencia como técnico de nivel superior no inferior a tres años.
+Nivel I: Alternativamente:
+a) Título de técnico de nivel superior o su equivalente otorgado por un establecimiento de educación superior del Estado o reconocido por éste y acreditar una experiencia como técnico de nivel superior no inferior a un año, o
+b) Título de técnico de nivel medio o su equivalente y acreditar una experiencia como técnico de nivel medio no inferior a dos años.
+Nivel II: Alternativamente:
+a) Título de técnico de nivel superior o su equivalente otorgado por un establecimiento de educación superior del Estado o reconocido por éste, o
+b) Título de técnico de nivel medio o su equivalente y acreditar una experiencia como técnico de nivel medio no inferior a un año.
 c) PLANTA DE AUXILIARES:
-Auxiliar I Educación Básica, Licencia para
-conducir Clase "A" y experiencia 5
-años.
-Auxiliar II Educación Básica.
-Auxiliar III Educación Básica.
+Nivel I: Licencia de enseñanza media o equivalente y acreditar una experiencia laboral no inferior a tres años.
+Nivel II: Licencia de enseñanza media o equivalente y acreditar una experiencia laboral no inferior a un año.
+Nivel III: Licencia de enseñanza media o equivalente.
