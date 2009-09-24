@@ -1,0 +1,3 @@
+Promulgase el Plan Regulador Comunal de Ñiquén de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Planos PRCSG-01, PRCÑ-02 y PRCCH-03, confeccionados a escala 1:5.000 por la Municipalidad de Ñiquén, documentos que por la presente Resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Ñiquén.
+Publíquese la presente Resolución y el texto completo de la Ordenanza Local en el Diario Oficial de la República de Chile y archívese el plano en el Conservador de Bienes Raíces respectivo.
