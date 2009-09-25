@@ -83,6 +83,8 @@ Sierra Av. Isabel General Sentido S-N
 Bella Riquelme Jofré
 Carmen Curicó Av. Isabel
 Riquelme Sentido N-S
+Av. Américo Paso bajo Av. Presidente
+Vespucio Nivel Apoquindo Riesco Sentido S-N
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
