@@ -1,0 +1,1 @@
+Deróganse la resolución (exenta) Nº 66, de 26 de enero de 1988 y todas las resoluciones dictadas con posterioridad que determinaron los valores o tarifas que el Ministerio podía cobrar a los particulares por sus documentos y copias.
