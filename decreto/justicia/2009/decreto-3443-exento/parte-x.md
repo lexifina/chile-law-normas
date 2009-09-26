@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Entrenamiento Cristiano Chile", que podrá usar también el nombre de "O.N.G. ELCEC Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.669-2008, con fecha 16 de diciembre de 2008, y la escritura pública de fecha 2 de julio de 2009, ambos ante la Notario Público de Santiago doña María Angélica Zagal Cisternas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
