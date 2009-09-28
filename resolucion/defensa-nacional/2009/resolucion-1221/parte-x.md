@@ -1,0 +1,2 @@
+I.- Modifícase la resolución 1.528, de 19 de agosto de 2003, del Ministerio de Defensa Nacional, Subsecretaría de Marina , en el sentido de reemplazar el párrafo 4 por el siguiente:
+"4.- El concesionario deberá dar cabal cumplimiento al Proyecto Técnico y Cronograma de Actividades, aprobado por resolución exenta 1.219, de 10 de junio de 2003, modificada por resolución exenta 2.788, de 23 de octubre de 2008, ambas del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Pesca."
