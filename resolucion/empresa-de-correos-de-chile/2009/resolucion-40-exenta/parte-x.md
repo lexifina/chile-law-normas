@@ -7,7 +7,7 @@ Caja CJ 02 45 cms x 32 cms x 7 cms
 Caja CJ 03 35 cms x 29 cms x 5 cms
 Caja CJ 04 60 cms x 40 cms x 30 cms
 Caja CJ 05 30 cms x 20 cms x 10 cms
-c. Fíjense las siguientes tarifas para cada uno de los tipos de embalajes ya especificados:
+c. Fíjense las siguientes tarifas para el Mercado Personas para cada uno de los tipos de embalajes ya especificados:
 Tipo de Embalaje Tarifa
 Caja CJ 01 $750
 Caja CJ 02 $600
