@@ -2986,22 +2986,22 @@ Si la Parte consultada no contesta la solicitud de consultas dentro del plazo de
 Artículo 16.6: Intervención de la Comisión
 1. Cualquier Parte consultante podrá solicitar por escrito que se reúna la Comisión, siempre que un asunto no sea resuelto en cualquiera de los siguientes casos:
 (a) en el supuesto establecido en el Artículo 16.5;
-(a) dentro de los treinta (30) días siguientes de la entrega de la solicitud de consultas;
-(b) dentro de quince (15) días siguientes de la entrega de una solicitud de consultas en asuntos relativos a mercancías perecederas; u
-(d) otro plazo que acuerden las Partes,
+(b) dentro de los treinta (30) días siguientes de la entrega de la solicitud de consultas;
+(c) dentro de quince (15) días siguientes de la entrega de una solicitud de consultas en asuntos relativos a mercancías perecederas; u
+(d) otro plazo que acuerden las Partes.
 2. La Parte que solicita la Intervención de la Comisión explicará las razones para la solicitud, incluyendo la identificación de la medida u otro asunto en cuestión, y una indicación de los fundamentos jurídicos de la controversia.
 3. Salvo que decida otra cosa, la Comisión se reunirá en los diez (10) días siguientes a la entrega de la solicitud, y se avocará sin demora a la solución de la controversia.
 4. Con el fin de ayudar a las Partes a alcanzar una solución mutuamente satisfactoria de la controversia, la Comisión podrá:
 (a) convocar asesores técnicos o crear los grupos de trabajo o de expertos que considere necesarios;
 (b) recurrir a los buenos oficios, la conciliación o la mediación; o
 (c) formular recomendaciones.
-4. Salvo que decida otra cosa, la Comisión acumulará dos o más procedimientos que conozca según este Artículo relativos a una misma medida o asunto. La Comisión podrá acumular dos o más procedimientos referentes a otros asuntos de los que conozca conforme a este Artículo, cuando considere conveniente examinarlos conjuntamente.
-5. Una Parte también podrá solicitar por escrito una reunión de la Comisión cuando se hubieran realizado consultas de conformidad el Capítulo 6 (Medidas Sanitarias y Fitosanitarias) y Capítulo 7 (Obstáculos Técnicos al Comercio), las que sustituirán las consultas establecidas en el Artículo 16.4.
-6. La Comisión se podrá reunir de manera presencial o a través de cualquier medio tecnológico que se encuentre a disposición de las Partes que les permita cumplir con esta etapa del procedimiento.
+5. Salvo que decida otra cosa, la Comisión acumulará dos o más procedimientos que conozca según este Artículo relativos a una misma medida o asunto. La Comisión podrá acumular dos o más procedimientos referentes a otros asuntos de los que conozca conforme a este Artículo, cuando considere conveniente examinarlos conjuntamente.
+6. Una Parte también podrá solicitar por escrito una reunión de la Comisión cuando se hubieran realizado consultas de conformidad el Capítulo 6 (Medidas Sanitarias y Fitosanitarias) y Capítulo 7 (Obstáculos Técnicos al Comercio), las que sustituirán las consultas establecidas en el Artículo 16.4.
+7. La Comisión se podrá reunir de manera presencial o a través de cualquier medio tecnológico que se encuentre a disposición de las Partes que les permita cumplir con esta etapa del procedimiento.
 Artículo 16.7: Establecimiento de un Tribunal Arbitral
 1. La Parte reclamante podrá solicitar por medio de una notificación escrita dirigida a la otra Parte, el establecimiento de un tribunal arbitral, si las Partes involucradas en las consultas no lograsen resolver el asunto dentro de:
 (a) los quince (15) días siguientes de la reunión de la Comisión conforme al Artículo 16.6;
-(b) los quince (15) días siguientes de la reunión de la Comisión para tratar el asunto más reciente que le haya sido sometido, cuando se hayan acumulado varios procedimientos conforme al Artículo 16.6.4;
+(b) los quince (15) días siguientes de la reunión de la Comisión para tratar el asunto más reciente que le haya sido sometido, cuando se hayan acumulado varios procedimientos conforme al Artículo 16.6.5;
 (c) los treinta (30) días siguientes a que una Parte haya entregado una solicitud de consultas conforme al Artículo 16.6 en un asunto relativo a mercancías perecederas, si la Comisión no se hubiere reunido de acuerdo con el Artículo 16.6;
 (d) los cincuenta y cinco (55) días siguientes a que una Parte haya entregado una solicitud de consultas conforme al Artículo 16.4, si la Comisión no se ha reunido de conformidad con el Artículo 16.6.3; o
 (e) cualquier otro plazo que las Partes consultantes acuerden.
@@ -3070,7 +3070,7 @@ Artículo 16.15: Compensación y Suspensión de Beneficios
 (a) la Parte reclamante deberá en primer lugar tratar de suspender los beneficios en el mismo sector o sectores afectados por la medida que el tribunal arbitral determinó incompatible con el presente Acuerdo o que causa anulación o menoscabo en conformidad con el Anexo 16.2.1; y
 (b) si la Parte reclamante considera que no es factible o efectivo suspender los beneficios en el mismo sector o sectores podrá suspender beneficios en otros sectores. La comunicación en virtud de la cual se anuncia dicha decisión deberá indicar las razones en que dicha decisión se basa.
 7. A solicitud escrita de la Parte afectada, el tribunal arbitral original determinará si el nivel de beneficios que la Parte reclamante ha suspendido es excesivo, en conformidad con el párrafo 3. Si el tribunal arbitral no puede constituirse con sus integrantes originales, se aplicará el procedimiento establecido en el Artículo 16.8.
-8. El tribunal arbitral proferirá su resolución dentro de los sesenta (60) días siguientes a la solicitud efectuada en conformidad con el párrafo 6, o si el tribunal arbitral no puede constituirse con sus integrantes originales, a la fecha en que se haya designado al último árbitro. La resolución del tribunal arbitral será definitiva y obligatoria. La resolución será comunicada a las Partes en la controversia y puesta a disposición pública.
+8. El tribunal arbitral proferirá su resolución dentro de los sesenta (60) días siguientes a la solicitud efectuada en conformidad con el párrafo 7, o si el tribunal arbitral no puede constituirse con sus integrantes originales, a la fecha en que se haya designado al último árbitro. La resolución del tribunal arbitral será definitiva y obligatoria. La resolución será comunicada a las Partes en la controversia y puesta a disposición pública.
 Artículo 16.16: Revisión de Cumplimiento
 1. Sin perjuicio de los procedimientos establecidos en el Artículo 16.15, si la Parte demandada considera que ha eliminado la disconformidad o la anulación o menoscabo constatada por el tribunal arbitral, podrá someter el asunto al tribunal arbitral mediante notificación escrita a la otra Parte. El tribunal arbitral emitirá su informe sobre el asunto dentro de un plazo de 90 días a contar de dicha notificación.
 2. Si el tribunal arbitral decide que la Parte demandada ha eliminado la disconformidad o la anulación o menoscabo, la Parte reclamante restablecerá, sin demora, los beneficios que hubiere suspendido de conformidad con el Artículo 16.15.
