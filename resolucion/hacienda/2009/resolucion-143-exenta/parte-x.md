@@ -1,0 +1,2 @@
+Autorízase a Accor Services Chile S.A. para operar un sistema de operación de venta de colaciones en calidad de intermediario, para lo cual afiliará a diversos restaurantes con el objeto de que sirvan colaciones a los portadores de tarjetas de banda magnética, y venda tickets electrónicos asociados a las empresas que la contraten.
+El texto íntegro de esta resolución está publicado en la oficina virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de septiembre de 2009.
