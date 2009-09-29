@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Promoción de Logística y Servicios Antárticos", que podrá usar también el nombre o sigla de "CHAIN", con domicilio en la provincia de Magallanes, Duodécima Región de Magallanes y de la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de enero y 3 de junio de 2009, ambas otorgadas ante el Notario Público de Punta Arenas, don Edmundo Correa Paredes.
