@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre las Repúblicas de Chile y de Colombia, que corrige errores en el texto del Acuerdo de Libre Comercio celebrado entre ambos países, adoptado por Cambio de Notas, suscritas el 31 de marzo y 8 de mayo de 2009, en Santiago y Bogotá, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
