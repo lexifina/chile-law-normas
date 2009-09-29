@@ -12,6 +12,9 @@ Alpiste Cualquier
 origen Sin declaraciones
 adicionales
 (Phalaris canariensis)
+Amaranto México Sin declaraciones
+(Amaranthus adicionales
+hypochondriacus)
 Anís Cualquier
 origen Sin declaraciones
 adicionales
