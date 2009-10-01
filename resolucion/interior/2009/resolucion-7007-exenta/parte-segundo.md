@@ -1,0 +1,1 @@
+Artículo segundo: El referido documento será distribuido individual y gratuitamente, sin estar afecto a cargo alguno, a los pasajeros visitantes de dicha Isla por la Empresa de Transporte aérea o marítima que los transporte, para su entrega en la forma y a las autoridades señaladas por el artículo anterior.
