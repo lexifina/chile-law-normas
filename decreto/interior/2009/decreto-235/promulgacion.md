@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- Por orden de la Presidenta de la República, Patricio Rosende Lynch, Ministro del Interior (S).- Andrés Velasco Brañes, Ministro de Hacienda.- Hugo Lavados Montes, Ministro de Economía.- José Antonio Viera-Gallo, Ministro Secretario General de la Presidencia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Mahmud Aleuy Peña y Lillo, Subsecretario de Desarrollo Regional y Administrativo.
