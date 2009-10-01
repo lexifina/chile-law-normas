@@ -1,0 +1,1 @@
+Exclúyase a don Mario Nolasco Ugarte González (RUN 04.980.550-0) de la Tercera Nómina Nacional de Síndicos fijada mediante decreto de Justicia Nº 1.071, de noviembre de 1983 , y en la cual fue incluido en virtud del decreto de Justicia Nº 310, tomado razón por la Contraloría General de la República el 30 de marzo del mismo año.
