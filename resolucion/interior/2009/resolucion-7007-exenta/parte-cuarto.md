@@ -1,0 +1,1 @@
+Artículo cuarto: Para la aplicación de la medida dispuesta, las autoridades competentes vinculadas al ingreso al territorio de Isla de Pascua, sea por vía aérea o marítima, deberán actuar coordinadamente.
