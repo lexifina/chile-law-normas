@@ -1,0 +1,1 @@
+Artículo primero: Amplíase el decreto exento Nº 1.758, de 2009, del Ministerio del Interior , en el sentido que autoriza que el vehículo asignado a la Gobernación Provincial de Curicó, placa patente BYZW.48-2, circule además sin el Disco Fiscal al que se refiere el artículo 3º del decreto ley Nº 799, de 1974.
