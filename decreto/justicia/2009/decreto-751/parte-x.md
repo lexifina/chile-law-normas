@@ -1,0 +1,1 @@
+Exclúyase a don Javier Andrés Lechuga Fernández (RUN 09.401.709-2) de la Tercera Nómina Nacional de Síndicos fijada mediante decreto de Justicia Nº 447, de 25 de mayo de 2004 , tomado razón por la Contraloría General de la República el 8 de julio del mismo año.
