@@ -18,7 +18,7 @@ Para ubicar los esquemas de control, protecciones, supervisión y medida, la con
 1.1.5 Edificio de mando
 En una primera etapa debe construirse una casa de servicios, en la cual se instalarán: los tableros de servicios auxiliares, banco de baterías (para control y telecomunicaciones), cargadores de baterías, sala para grupo de emergencia con sistema de transferencia automática y tablero para operación.
 1.1.6 Entrada en Operación
-El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 18 meses siguientes a la fecha de adjudicación de la licitación.
+El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 24 meses siguientes a la fecha de adjudicación de la licitación.
 1.1.7 Valor de Inversión y Costo de Operación, Mantenimiento y Administración referenciales
 El Valor de Inversión, en adelante e indistintamente el "V.I.", referencial del proyecto, es de 6,176 millones de dólares, moneda de los Estados Unidos de América.
 El Costo de Operación, Mantenimiento y Administración, en adelante e indistintamente "COMA", referencial del proyecto, se establece en 112,40 miles de dólares (1,82% del V.I. referencial), moneda de los Estados Unidos de América.
@@ -36,7 +36,7 @@ Aislación: cadena de aisladores de disco o aislamiento polimérico, goma silico
 1.2.3 Recuperación de Materiales
 Como resultado de esta faena, debe recuperarse el conductor de cobre y la mayor cantidad posible de elementos de la línea en su anterior nivel de tensión.
 1.2.4 Entrada en Operación
-El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 18 meses siguientes a la fecha de adjudicación de la licitación.
+El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 36 meses siguientes a la fecha de adjudicación de la licitación.
 1.2.5 Valor de Inversión y COMA
 El V.I. referencial del proyecto es de 11,746 millones de dólares, moneda de los Estados Unidos de América.
 El COMA referencial se establece en 212,6 miles de dólares (1,81% del V.I. referencial), moneda de los Estados Unidos de América.
@@ -46,7 +46,7 @@ Con el objetivo de unir las SS/EE Punta de Cortés y Alto Jahuel en 220 kV y ali
 1.3.2 Características del proyecto
 El proyecto contempla modificar la conexión actual, tipo Tap Off, por una conexión sólida utilizando para ello una estructura de anclaje en el punto de arranque y retirando las instalaciones realizadas anteriormente. Se revisará y, eventualmente, se modificará la estructura del Tap Off (Torre autosoportante metálica reticulada).
 1.3.3 Entrada en Operación
-El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 18 meses siguientes a la fecha de adjudicación de la licitación.
+El proyecto deberá ser construido y entrar en operación, a más tardar, dentro de los 40 meses siguientes a la fecha de adjudicación de la licitación.
 1.3.4 Valor de Inversión y COMA
 El V.I. referencial del proyecto es de 4,098 millones de dólares, moneda de los Estados Unidos de América.
 El COMA referencial se establece en 73,76 miles de dólares (1,80% del V.I. referencial), moneda de los Estados Unidos de América.
@@ -69,7 +69,7 @@ VER DIARIO OFICIAL DE 22.06.2009, PAGINA 4.
 3.1 Del Proceso de Licitación
 3.1.1 Condiciones Generales del Proceso de Licitación
 Transelec S. A. deberá realizar la licitación de la construcción de cada obra de ampliación especificada en el Artículo Segundo del presente decreto, a través de un proceso de licitación público, abierto y transparente, auditable por la Superintendencia de Electricidad y Combustibles, en adelante e indistintamente la "Superintendencia", de acuerdo a las condiciones establecidas en el artículo 94º del DFL Nº 4.
-El proceso de licitación y adjudicación deberá estar finalizado dentro de los 4 meses, contados desde la fecha de publicación del presente decreto en el Diario Oficial.
+El proceso de licitación y adjudicación deberá estar finalizado dentro de los 5 meses, contados desde la fecha de publicación del presente decreto en el Diario Oficial
 3.1.2 Bases de Licitación
 Las bases del proceso de licitación, en adelante e indistintamente las "Bases", deberán considerar los plazos de licitación, de construcción y entrada en operación establecidos en el Artículo Segundo del presente decreto, y garantizar que el proceso sea público, transparente y auditable por la Superintendencia.
 La Empresa deberá remitir las Bases a la Superintendencia y entregar todos los informes técnicos o auditorías que ésta solicite en la forma y oportunidad que determine, a fin de que esa Superintendencia cumpla con lo establecido en el artículo 94º del DFL Nº 4.
