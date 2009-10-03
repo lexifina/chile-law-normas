@@ -1,0 +1,1 @@
+Publíquese en el Diario Oficial, tómese razón, anótese, comuníquese y cúmplase.- Víctor Contreras Orquías, Secretario Regional Ministerial de Vivienda y Urbanismo Región de Magallanes y Antártica Chilena.
