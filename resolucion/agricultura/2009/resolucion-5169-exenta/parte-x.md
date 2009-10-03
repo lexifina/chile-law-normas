@@ -1,0 +1,2 @@
+Modifíquese la resolución Nº 2.104 de 2003 del Servicio Agrícola y Ganadero en lo siguiente:
+1. Sustitúyase el Artículo 2º por el siguiente "Se declara Área Libre de Globodera rostochiensis, Globodera pallida, Thecaphora solani y Ralstonia solanacearum (raza 3, biovar 2), al territorio continental de la Provincia de Arauco - Región VIII del Bío-Bío, Región IX de la Araucanía, Región XIV de Los Ríos, Región X de Los Lagos, Región XI de Aysén del Gral. Carlos Ibáñez del Campo y Región XII de Magallanes y de la Antártica Chilena".
