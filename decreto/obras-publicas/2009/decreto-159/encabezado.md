@@ -1,0 +1,14 @@
+APRUEBA CONVENIO AD - REFERÉNDUM Nº 1, QUE MODIFICA EL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "CENTRO DE JUSTICIA DE SANTIAGO"
+Núm. 159.- Santiago, 20 de abril de 2009.- Vistos:
+- El DFL MOP Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas, y del DFL Nº 206, de 1960, Ley de Caminos.
+- El decreto supremo MOP N° 900, de 1996, que fijó el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas, en particular su artículo 19º.
+- El decreto supremo MOP Nº 956, de 1997, Reglamento de la Ley de Concesiones, en especial su artículo 69º.
+- El decreto supremo MOP Nº 234, de fecha 26 de marzo de 2004 , que adjudicó el contrato de concesión para la ejecución, conservación y explotación de la obra pública fiscal denominada "Centro de Justicia de Santiago".
+- La resolución DGOP (exenta) N° 3.139, de fecha 20 de agosto de 2008.
+- El decreto supremo MOP N° 809, de fecha 24 de octubre de 2008.
+- La resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+- Que los artículos 19º de la Ley de Concesiones de Obras Públicas y 69º de su Reglamento establecen que el Ministerio de Obras Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público, las características de las obras y servicios contratados, debiendo compensar al concesionario con las indemnizaciones necesarias en caso de perjuicio, acordando con aquél indemnizaciones que podrán expresarse en el plazo de la concesión, en las tarifas, en los aportes o subsidios o en otros factores del régimen económico de la concesión pactados, pudiendo utilizar uno o varios factores a la vez.
+- Que mediante resolución DGOP (exenta) Nº 3.139, de fecha 20 de agosto de 2008, y decreto supremo MOP N° 809, de fecha 24 de octubre de 2008, se modificaron las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada "Centro de Justicia de Santiago", a fin de disponer la ejecución e implementación, por parte de "Sociedad Concesionaria Centro de Justicia de Santiago S.A.", del proyecto denominado "Modificación y Complementación al Sistema de Climatización de los edificios del Centro de Justicia de Santiago" y sus obras asociadas.
+- Que, a objeto de dar cumplimiento a lo indicado en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69º de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que aprueba el Convenio Ad-Referéndum N° 1, de fecha 1 de abril de 2009, que establece las indemnizaciones necesarias para compensar a la Sociedad Concesionaria por los perjuicios causados por los mayores costos e inversiones que implica la modificación a las características de las obras y servicios referida.
+Decreto:
