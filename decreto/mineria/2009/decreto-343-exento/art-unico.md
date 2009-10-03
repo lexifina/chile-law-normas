@@ -1,0 +1,1 @@
+Artículo Único: Deniéganse las concesiones de exploración de energía geotérmica denominadas: "Colorado", presentada por Geotermia del Pacífico Servicios de Ingeniería Limitada y "Ranquil", presentada por la Sociedad Contractual Minera Virginia, singularizadas en los considerandos 1º y 2º del presente decreto supremo, respectivamente.
