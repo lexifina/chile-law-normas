@@ -1,0 +1,1 @@
+Artículo 60 bis.- El subsidio a que se refiere el artículo anterior no podrá aplicarse al pago del precio de una vivienda que se pretenda adquirir entre parientes por consanguinidad o afinidad, en línea recta hasta el segundo grado inclusive y en línea colateral hasta el cuarto grado inclusive.
