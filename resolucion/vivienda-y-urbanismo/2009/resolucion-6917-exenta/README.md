@@ -1,0 +1,6 @@
+# Resolución 6917 EXENTA de 2009, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 502 EXENTA, DE 2009, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR ALTERNATIVA DE POSTULACIÓN, TRAMOS Y/O TÍTULOS DENTRO DE LA REGIÓN QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO; Y APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, SUBSIDIO GENERAL; TÍTULO II, SUBSIDIO DE INTERES TERRITORIAL, CORRESPONDIENTES AL SEGUNDO LLAMADO NACIONAL 2009; Y DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO, CORRESPONDIENTES AL MES DE AGOSTO DE 2009
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1006919&idVersion=2009-10-05>
+- Date: 2009-10-05 (LeyChile (BCN), versión «Única» vigente desde el 5 de octubre de 2009 (2009-10-05); publicada en el Diario Oficial el 5 de octubre de 2009, promulgada el 30 de septiembre de 2009)
+- Text layer: html
+- Units: full text (no article headings found)
