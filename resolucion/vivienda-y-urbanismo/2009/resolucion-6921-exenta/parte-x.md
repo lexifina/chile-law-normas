@@ -1,0 +1,1 @@
+1. Modifícase el número 1 de la resolución exenta Nº 295 (V. y U.), de 2008 , en el sentido de reemplazar la fila correspondiente a la Región de Los Lagos, de los recursos comprometidos para los Proyectos referidos al programa de Protección del Patrimonio Familiar, regulado por el DS Nº 255 (V. y U.), de 2008, seleccionados del mes de noviembre de 2007, por la siguiente:
