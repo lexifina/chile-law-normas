@@ -1,0 +1,2 @@
+Artículo 3°. En el llamado a concurso a efectuarse con cargo a la Ley de Presupuestos vigente para el año 2009, no se aplicarán los plazos establecidos en el artículo 9° de este reglamento .
+La Corporación podrá llamar a concurso público, durante el segundo semestre del año 2009, cuya convocatoria se publicará con una anticipación de 60 días corridos a la fecha de cierre de recepción de proyectos.
