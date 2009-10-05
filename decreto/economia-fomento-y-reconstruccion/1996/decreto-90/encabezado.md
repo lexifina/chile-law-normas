@@ -1,3 +1,0 @@
-APRUEBA REGLAMENTO DE SEGURIDAD PARA EL ALMACENAMIENTO, REFINACION, TRANSPORTE Y EXPENDIO AL PUBLICO DE COMBUSTIBLES LIQUIDOS DERIVADOS DEL PETROLEO
-Núm. 90.- Santiago, 20 de febrero de 1996.- Visto: Los oficios N°s. 5.025, de 1993, y 4.476, de 1995, ambos de la Superintendencia de Electricidad y Combustibles; el oficio N° 804 de 1993 del señor Secretario Ejecutivo de la Comisión Nacional de Energía; lo dispuesto en el artículo 5° del decreto con fuerza de ley N° 1, de 1978, del Ministerio de Minería, en el artículo 20 del decreto ley N° 3.001, de 1979, en la ley N° 18.410 y en el artículo 32 N° 8 de la Constitución Política de la República de Chile.
-D e c r e t o
