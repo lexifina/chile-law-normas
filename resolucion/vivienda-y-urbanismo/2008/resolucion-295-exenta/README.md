@@ -1,6 +1,6 @@
 # Resolución 295 EXENTA de 2008, Ministerio de Vivienda y Urbanismo: DISPONE ASIGNACIÓN DE RECURSOS POR TÍTULOS EN CADA REGIÓN; Y APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, TÍTULO II Y TÍTULO III, CORRESPONDIENTES AL SEGUNDO LLAMADO NACIONAL 2007 DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR- SELECCIÓN DEL MES NOVIEMBRE DE 2007
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=268859&idVersion=2009-08-24>
-- Date: 2009-08-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de agosto de 2009 (2009-08-24))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=268859&idVersion=2009-10-05>
+- Date: 2009-10-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de octubre de 2009 (2009-10-05))
 - Text layer: html
 - Units: full text (no article headings found)
