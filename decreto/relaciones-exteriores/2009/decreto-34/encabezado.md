@@ -1,0 +1,3 @@
+RECURSOS PARA ACTIVIDADES ANTÁRTICAS AÑO 2009
+Núm. 34.- Santiago, 16 de febrero de 2009.- Vistos: La ley Nº 20.314 sobre "Presupuesto del Sector Público para el año 2009"; el D.S. Nº 495, de RR.EE., de 1998, que aprueba el Reglamento del Consejo de Política Antártica; el oficio ordinario Nº 1.940, de 18.2.2009, del Ministro de Relaciones Exteriores, Presidente del Consejo de Política Antártica al Ministro de Defensa, que informa la distribución de los fondos destinados a las actividades antárticas, del Ejército, Armada, Fuerza Aérea de Chile y del Instituto Antártico Chileno para el año 2009, de acuerdo a la glosa presupuestaria 4 del presupuesto asignado al Instituto Antártico Chileno,
+Decreto:
