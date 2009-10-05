@@ -1,0 +1,2 @@
+Artículo Transitorio. Aquellos deudores que no cuenten con Ficha de Protección Social vigente al 30 de abril de 2009, podrán acceder a los beneficios que regula el presente decreto durante el plazo de seis meses, contados desde la fecha de su publicación, una vez que obtengan la Ficha de Protección Social y siempre que el puntaje de ésta no exceda de 8.500 puntos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
