@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el DS N° 111 (V y U), de 2007 , en el sentido de agregar el siguiente número a su artículo 2°:
+"6.- Que se trate de una vivienda de alguno de los conjuntos habitacionales de viviendas SERVIU o SERVIU-Banca, incluidos en el Anexo N°2 del Informe de la Comisión Especial Investigadora de la Cámara de Diputados encargada de analizar la grave contaminación por plomo que afecta a miles de personas en la ciudad de Arica, de fecha 4 de agosto de 2004, aprobado por dicha Cámara en sesión N° 53 de fecha 17 de marzo de 2005, copia del cual se acompaña y se entenderá formar parte integrante del presente decreto.".
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de cinco días.
