@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia presentada por don Alejandro Ferreiro Yazigi, RUT Nº6.362.223-0, a su designación como representante de la Presidenta de la República ante la Junta Directiva de la Universidad de Santiago de Chile.
