@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº250, DE 2004, QUE APRUEBA REGLAMENTO DE LA LEY Nº19.886, DE BASES SOBRE CONTRATOS ADMINISTRATIVOS DE SUMINISTRO Y PRESTACIÓN DE SERVICIOS
+Núm. 1.763.- Santiago, 26 de diciembre de 2008.- Vistos: Las facultades que me confieren los artículos 24 y 32 Nº6 de la Constitución Política; la ley Nº19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios; la ley Nº20.238, que modifica la ley Nº19.886, asegurando la protección de los trabajadores y la libre competencia en la provisión de bienes y servicios a la Administración del Estado; el decreto Nº250, de Hacienda, de 2004, que aprueba el Reglamento de la ley Nº19.886, y
+Considerando: Que es necesario efectuar ajustes y adecuaciones al Reglamento de la ley Nº19.886, de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios,
+Decreto:
