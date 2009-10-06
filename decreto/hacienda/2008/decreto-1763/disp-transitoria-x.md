@@ -1,0 +1,1 @@
+Artículo Transitorio: Las modificaciones aprobada a través del presente decreto comenzarán a regir desde la fecha de publicación, a excepción de las modificaciones indicadas en los números 1, 2, 4, 5, 7, 8, 20, 31 y 33 del artículo único de este decreto, que comenzarán a regir a los 120 días de su publicación.
