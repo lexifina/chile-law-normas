@@ -1,0 +1,26 @@
+MODIFICA, POR RAZONES DE INTERÉS PÚBLICO, LAS CARACTERÍSTICAS DE LAS OBRAS Y SERVICIOS QUE INDICA DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "PUERTO TERRESTRE LOS ANDES"
+Núm. 182.- Santiago, 15 de mayo de 2009.- Vistos:
+- El DFL MOP Nº850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº206, de 1960, Ley de Caminos.
+- El decreto supremo MOP Nº900, de 1996, que fijó el texto refundido, coordinado y sistematizado del DFL MOP Nº164, de 1991, Ley de Concesiones de Obras Públicas, en particular su artículo 19.
+- El decreto supremo MOP Nº956, de 1997, Reglamento de la Ley de Concesiones, en particular su artículo 69º.
+- El decreto supremo MOP Nº1.163, de fecha 30 de noviembre de 2004 , que adjudicó el contrato de concesión para la ejecución, conservación y explotación de la obra pública fiscal denominada "Puerto Terrestre Los Andes".
+- El oficio ord. Nº17.022, de fecha 11 de noviembre de 2008, del Director Nacional de Aduanas.
+- Los oficios Nº219/08, Nº224/08 y Nº236/09, de fechas 3 de diciembre de 2008, 12 de diciembre de 2008 y 21 de enero de 2009, respectivamente, del Inspector Fiscal del Contrato.
+- Las cartas G.G.: 05/09 y G.G.: 013/09, de fechas 9 de enero de 2009 y 27 de enero de 2009, respectivamente, de "Puerto Terrestre Los Andes Sociedad Concesionaria S.A.".
+- El oficio Nº240/09, de fecha 29 de enero de 2009, del Inspector Fiscal del Contrato.
+- El oficio ord. Nº28, de fecha 3 de febrero de 2009 del Jefe de la División de Explotación de Obras Concesionadas.
+- El oficio ord. Nº274, de fecha 3 de febrero de 2009 del Coordinador de Concesiones de Obras Públicas.
+- La resolución DGOP (exenta) Nº1.030, de fecha 10 de marzo de 2009.
+- El oficio ord. Nº264/09, de fecha 23 de abril de 2009, del Inspector Fiscal del Contrato.
+- El oficio ord. Nº6.064, de fecha 28 de abril de 2009, del Director Nacional de Aduanas.
+- La resolución Nº1.600 de 2008, de la Contraloría General de la República, que fijó normas sobre la exención del trámite de toma de razón.
+Considerando:
+- Que los artículos 19 de la Ley de Concesiones de Obras Públicas y 69 de su Reglamento, establecen que el Ministerio de Obras Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público, las características de las obras y servicios contratados.
+- Que el artículo 69 Nº4 del Reglamento agrega que el Director General de Obras Públicas, con el visto bueno del Ministro de Obras Públicas y del Ministro de Hacienda, por razones de urgencia, podrá exigir la modificación de las obras y servicios desde el momento que lo estime conveniente, aunque esté pendiente la determinación sobre la indemnización.
+- Que mediante oficio Nº17.022, de fecha 11 de noviembre de 2008, el Director Nacional de Aduanas solicitó al Ministerio de Obras Públicas el inicio de las gestiones necesarias, de conformidad a la Ley de Concesiones de Obras Públicas y su Reglamento, para la materialización del proyecto denominado "Habilitación de la zona de operación del escáner y construcción del galpón" y su incorporación al contrato de concesión.
+- Que se ha estimado de interés público y urgencia disponer la construcción del proyecto denominado "Habilitación de la zona de operación del escáner y construcción del galpón", con el objeto de brindar la infraestructura necesaria para operar en óptimas condiciones el equipo de rayos X móvil consistente en un camión que lleva consigo el equipo de revisión y la sala de análisis, adquirido por el Servicio Nacional de Aduanas, para la revisión no intrusiva de carga, contenedores y vehículos, el cual mejora el sistema de fiscalización que debe realizar dicho servicio, con el consiguiente beneficio que dicho mejoramiento conlleva.
+- Que por las razones de interés público y urgencia expresadas precedentemente, mediante resolución DGOP (exenta) Nº1.030, de fecha 10 de marzo de 2009, se modificaron las características de las obras y servicios del contrato de concesión, en el sentido que "Puerto Terrestre Los Andes Sociedad Concesionaria S.A." deberá construir, instalar, poner en marcha, conservar y mantener las obras del proyecto denominado "Habilitación de zona de operación del escáner y construcción del galpón", conforme a las especificaciones desarrolladas por dicha Concesionaria.
+- Que mediante oficio ord. Nº264/09, de fecha 23 de abril de 2009, el Inspector Fiscal del Contrato solicitó al Director Nacional de Aduanas ratificar cada una de las condiciones establecidas para la ejecución de las obras del proyecto denominado "Habilitación de Zona de Operación del Escáner y Construcción del Galpón".
+- Que mediante oficio ord. Nº6.064, de fecha 28 de abril de 2009, el Director Nacional de Aduanas ratificó las condiciones para la ejecución del proyecto denominado "Habilitación de Zona de Operación del Escáner y Construcción del Galpón", a objeto de continuar con la tramitación administrativa correspondiente.
+- Que, a objeto de dar cumplimiento a lo indicado en los artículos 19º de la Ley de Concesiones de Obras Públicas y 69º de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que modifica las características de las obras y servicios contratados, por razones de interés público,
+Decreto:
