@@ -2869,3 +2869,171 @@ VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 44.
 Para la categoría de los Inmuebles Urbanos de Conservación Histórica, será aplicable la norma establecida para el sector donde se emplazan, permitiéndose intervenciones, siempre y cuando no afecten su condición y contribuyan a destacar su valor histórico.
 Para la categoría de los Inmuebles Culturales de Conservación Histórica, será aplicable la norma establecida para el sector donde se emplazan, debiendo proteger y poner en valor el elemento que da origen a su declaración.
 Para la categoría de los Inmuebles Paleontológicos de Conservación Histórica, será aplicable la norma establecida para el sector donde se emplazan, no obstante lo anterior, se deberá dar cumplimiento a la Ley de Monumentos Nacionales, que establece que, al descubrir o encontrar un resto paleontológico se deberá detener las obras y notificar al Consejo de Monumentos Nacionales, para que disponga las medidas pertinentes en función de potenciar este tipo de áreas como una atracción especial en el ámbito turístico, recreacional, cultural y educacional.
+Las Zonas declaradas de Conservación Histórica en la presente Ordenanza son las que se indican a continuación:
+ZONAS DE CONSERVACION HISTORICA
+CODIGO IDENTIFICACION DE LA ZONA LOCALIZACION
+Z1 Eje Arco de Medicina - Torre
+Campanil - Campus
+Universidad
+de Concepción
+Foro Abierto - Biblioteca
+Z2 Eje Edificios Portal Plaza
+Perú - Diagonal Diagonal Pedro
+Aguirre Cerda
+- Plaza Perú
+P. A. Cerda
+Las condiciones de edificación para las Zonas de Conservación Histórica, para aquellos inmuebles no identificados en el Art. 49 de esta Ordenanza, serán las establecidas para el sector correspondiente, sin perjuicio de lo que se establece a continuación:
+Para la Zona de Conservación Histórica Z1, no se permite la construcción de nuevos edificios que incrementen la ocupación de suelo, debiéndose conservar la superficie de área libre existente.
+Para la Zona de Conservación Histórica Z2, se aplicará lo establecido para la zona C1. No obstante, para el plano de fachada de Av. P. A. Cerda se aplicarán las siguientes normas de conservación: se deberá conservar el sistema de agrupamiento y el antejardín existente; se permite edificar 3 pisos en la línea de edificación existente, más un cuarto piso retirado en 2,00m del plano de fachada principal; sobre este se aplicará una rasante de 30° que definirá la altura máxima de edificación. Se contemplan aleros de hasta 1,00m de saliente en el 3° piso, debiendo mantener las condiciones y características arquitectónicas del sector.
+CAPITULO VI
+VIALIDAD, ESTACIONAMIENTOS Y ACTIVIDADES COMPLEMENTARIAS
+TITULO 1
+NORMAS GENERALES DE VIALIDAD
+ARTICULO 51.- DEFINICION
+Las avenidas, calles y pasajes y, en general todas las vías públicas del Plan Regulador, son las actualmente existentes manteniendo sus anchos entre líneas oficiales salvo en aquellos casos que expresamente se dispone el ensanche o apertura de nuevas vías. Para fijar la línea oficial en aquellas vías que no conformen la vialidad estructurante, ésta adoptará la línea predominante en la cuadra en un 50% + 1 de su longitud.
+ARTICULO 52.- RED VIAL ESTRUCTURANTE
+La Red Vial Estructurante está conformada por las vías consignadas en el Plano PRC-2 de Vialidad, y que se detallan en el Art. 57 de la presente Ordenanza, clasificadas en vías expresas, troncales, colectoras, servicio y locales, ateniéndose a lo dispuesto en el Art.2.3.1 de la O.G.U.C., así como las definiciones señaladas en el Art. 7 y 53 de la presente Ordenanza.
+Los perfiles geométricos de cada vía estructurante consignada en el Plan Regulador, así como el ancho de sus calzadas, el diseño de sus empalmes, los cruces a desnivel y otras características de cada vía, serán definidos en los respectivos proyectos de loteo, en seccionales, o en estudios y proyectos de vialidad, según corresponda.
+ARTICULO 53.- RED PEATONAL ESTRUCTURANTE
+La Red Peatonal Estructurante está formada por las Vías Peatonales, las que corresponden a las vías estructurantes para la circulación peatonal y/o de bicicletas, que se encuentran consignadas en el Plano PRC-2 de Vialidad y se detallan en el Art. 57 de la presente Ordenanza, y que se clasifican en:
+Paseo Peatonal: Vía de uso peatonal, que acoge además actividades complementarias a la circulación peatonal, con mobiliario urbano, arborización y tránsito vehicular eventual o restringido.
+Boulevard: Vía de uso mixto con preferencia peatonal, con aceras amplias desarrolladas a uno o a ambos costados de la vía, o en bandejón central, permitiendo todo tipo de mobiliario urbano, arborización y el desarrollo de actividades complementarias.
+Circuito Peatonal: Vía de uso mixto vehicular y peatonal, con ciclovía desarrollada a uno o a ambos costados de la vía, en bandejón central o incorporadas en parques urbanos contiguos, con mobiliario urbano y arborización.
+ARTICULO 54.- RUTAS CONCESIONADAS
+Todo nuevo loteo que se desarrolle frente a una ruta concesionada deberá desarrollar un estudio de accesibilidad que no afecte la operación de la misma, estudio que deberá contar con informe favorable de la Dirección Regional de Vialidad.
+ARTICULO 55.- ENSANCHE DE VIA
+Todas aquellas nuevas edificaciones que enfrenten una vía que contemple ensanche, y donde la expropiación no se haya materializado, tomará la línea oficial establecida prohibiéndose todo tipo de cierre en la faja de expropiación, permitiéndose solo hitos y elementos demarcatorios, con usos de antejardín y estacionamientos autorizados por la Dirección de Obras Municipales.
+ARTICULO 56.- ARBORIZACION Y CICLOVIAS
+Todas las calles y avenidas del área regida por el Plan Regulador deberán contar con arborización. Deberá contemplarse la especie arbórea adecuada de acuerdo a la jerarquía de la vía y a sus características particulares, asegurando con ello siempre la mitigación de los ruidos molestos y contribuyendo a mejorar la imagen urbana.
+Sin perjuicio de lo establecido en el Art. 57, toda nueva vía que contemple un ancho entre líneas oficiales igual o superior a 20,00m, deberá incluir ciclovía.
+TITULO 2
+NORMAS ESPECIFICAS DE VIALIDAD
+definidas en el PRCC como Estructurantes, con la indicación de sus tramos correspondientes, su jerarquía, su faja existente (esto es, ancho mínimo existente entre líneas oficiales) y faja proyectada (esto es, ancho mínimo proyectado entre líneas oficiales), y sus condiciones especiales si corresponde.
+VIAS EXPRESAS
+VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 45.
+VIAS TRONCALES
+VER DIARIO OFICIAL DE 22.04.200 4, PÁGINA 45.
+VIAS COLECTORAS
+VIAS DE SERVICIO
+VIAS LOCALES ESTRUCTURANTES
+*SRN Regulado según Seccional Ribera Norte
+TITULO 3
+ESTACIONAMIENTOS
+Los estacionamientos se regirán en general de acuerdo a las disposiciones que establece la O. G. U. C. y a las condiciones que se indican en el presente Artículo:
+VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 48.
+(*) Esta exigencia no será aplicable en los casos localizados en los sectores C1, C2, C3 y los Corredores Urbanos, cuando el número de estacionamientos que se genere sea igual o inferior a 4 unidades.
+Para los casos en que la exigencia mínima de estacionamiento establezca un rango, deberá justificarse fundadamente el factor a utilizar para el cálculo. Cuando en una edificación se contemplen actividades distintas establecidas en la tabla del presente Artículo, se sumará la exigencia de estacionamientos que genere cada actividad en forma copulativa. ***Para el polígono emplazado entre calles A. Prat, V. Lamas, Paicaví y Los Carrera, ambos frentes incluidos, las exigencias de estacionamientos no serán obligatorias para el destino vivienda.
+ARTICULO 59.- NORMAS DE EXCEPCION
+No se establece exigencia mínima de estacionamientos para los siguientes casos:
+1. En los terrenos que enfrenten Paseos Peatonales o Bulevares.
+2. Para las zonas C1 y C2, en locales comerciales emplazados en galerías comerciales.
+3. Cuando el cambio de destino de todo o parte de un edificio haga exigible un número de estacionamientos inferior a 10.
+En las zonas C1, C2 y C3, para equipamiento de culto, cultura, esparcimiento, hotelería, hospedaje, educación superior y deporte, sólo deberá aplicarse la exigencia de estacionamientos al área administrativa, la que será considerada como oficina.
+ARTICULO 60.- LOCALIZACION DE EDIFICIOS DE ESTACIONAMIENTO
+La localización de edificios en altura destinados mayoritariamente a estacionamientos deberá cumplir con las siguientes exigencias:
+1. Para zonas C1, C2 y C3 se prohíbe el destino de estacionamientos en primer piso a una distancia inferior a 10,00m, medidos desde la línea oficial hacia el interior del predio.
+2. Se prohíbe la localización de edificios en altura destinados mayoritariamente a estacionamientos en los sectores que a continuación se indican:
+. Enfrentando las siguientes Áreas Verdes: Parque Ecuador; Plazas: Independencia, Los Tribunales de Justicia, Perú, España, Condell, Cruz y Acevedo.
+. En zona C1, enfrentando las Vías Peatonales:
+específicamente los tramos de calles Barros Arana, Diagonal Pedro Aguirre Cerda, Aníbal Pinto y Caupolicán.
+ARTICULO 61.- CONCESION DEL SUBSUELO
+Todo el subsuelo de los Bienes Nacionales de Uso Público del área urbana administrado por la Municipalidad de Concepción, podrá ser concesionados para la construcción de estacionamientos subterráneos y equipamiento complementario. Se exceptúan de éstos los Bienes Nacionales de Uso Público ubicados en zonas de restricción que se señalan en el Plano PRC-3, mientras persistan las condiciones de riesgo establecidas en dicho instrumento.
+ARTICULO 62.- CONDICIONES PARA ESTACIONAMIENTOS
+Para el diseño de los estacionamientos, además de lo exigido en la O. G. U. C., se establece lo siguiente:
+1. Para todo proyecto que contemple una playa de estacionamientos desarrollada al aire libre y a nivel de terreno, que tenga una capacidad superior a 20 unidades de estacionamiento, se deberá presentar un proyecto de paisajismo y arborización que permita mitigar los efectos negativos de éstos.
+2. Las dimensiones mínimas de cada estacionamiento serán de 2,50m de ancho, 5,00m de largo y 2,00m de altura mínima libre bajo las vigas o elementos horizontales.
+3. El ancho mínimo de un acceso será de 3,00m.
+4. Para los accesos a estacionamientos en desnivel respecto de la calzada, se exigirá un plano mínimo de 4,00m de largo, medidos desde la línea oficial hacia el interior del predio, con una pendiente máxima de un 6%. En caso de existir portal, dicho plano se medirá desde la fachada interior del portal hacia el interior del predio.
+5. Los anchos mínimos establecidos para los pasillos de circulación de los vehículos serán los que se indican:
+VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 48.
+6. Según la capacidad de un estacionamiento y la jerarquía de la vía que enfrenta, se determinará el número mínimo de accesos, la pendiente máxima admisible de las rampas y la direccionalidad de ellas:
+VER DIARIO OFICIAL DE 22.04.2004, PÁGINA 48.
+7. Los equipamientos educacionales deberán adoptar las soluciones de acceso necesarias para la detención de vehículos en la carga y descarga de pasajeros, en forma segura y sin obstaculizar los flujos de la vía, cumpliendo además la exigencia de estacionamientos que establece esta Ordenanza.
+8. El Director de Obras Municipales podrá, en atención a antecedentes técnicos fundados, autorizar excepcionalmente condiciones distintas a las señaladas en los puntos anteriores, con el fin de asegurar una mejor funcionalidad de los estacionamientos.
+9. Para aquellos casos en que, para dar cabida a la exigencia de estacionamientos, no se pueda cumplir a nivel de terreno con el coeficiente de área libre establecido para el sector, esta superficie se podrá restituir mediante una losa que cumpla con las exigencias de área libre según Art. 7, respetando siempre las normas de adosamiento. En estos casos, esta superficie no será considerada como ocupación de suelo.
+TITULO 4
+INFRAESTRUCTURA DE TRANSPORTE
+ARTICULO 63.- DEFINICION
+Para efectos de esta Ordenanza, se entenderá por Infraestructura de Transporte, todas aquellas instalaciones tales como Terminales de Locomoción Colectiva, urbana e interurbana, Rodoviarios, Ferroviarios, Agropecuarios, Patios de Estacionamiento de Vehículos de Transporte, cuyas características de funcionamiento generan un impacto directo sobre la vialidad urbana.
+ARTICULO 64.- CONDICIONES DE LOCALIZACION
+Los terrenos o edificios en que se desarrollen actividades de Infraestructura de Transporte, sólo podrán localizarse de acuerdo al Art. 45 en las Zonas en que se permiten dichos usos de suelo, sin perjuicio de las demás disposiciones de la presente Ordenanza, de lo establecido en la O.G.U.C., y debiendo cumplir además con las siguientes normas:
+. Frente predial mínimo: 12 metros
+. La superficie de maniobra deberá contar con pavimentación.
+. Deberán contemplar Amortiguador Ambiental.
+. Enfrentar una vía de ancho igual o superior a 14 metros
+. Superficie predial mínima: según O.G.U.C.
+ARTICULO 65.- TERMINALES DE LOCOMOCION COLECTIVA
+Los Terminales de Locomoción Colectiva sólo podrán localizarse en los polígonos indicados en el Plano PRC-2 de Vialidad. Sus accesos serán desde vías que cuenten con 14,00m de ancho mínimo entre líneas oficiales. Para el caso de los Patios de Estacionamiento de Vehículos de Transporte, su localización está regulada por el Art.
+45.
+CAPITULO VII
+AREAS SENSIBLES A RIESGOS NATURALES Y ANTROPICOS
+TITULO 1
+DEFINICIONES
+ARTICULO 66.- AREAS SENSIBLES A RIESGOS NATURALES Y ANTROPICOS
+Se entenderá por "Áreas Sensibles a Riesgos Naturales y Antrópicos", a aquellas en las cuales es posible la ocurrencia de procesos naturales o antrópicos que podrían constituir riesgo para instalaciones urbanas y/o espacios públicos. Estas áreas se detallan en la presente Ordenanza y se identifican en el Plano PRC-3, individualizadas a la escala del presente Plan, pudiendo variar su extensión y sus límites en función de las condiciones que se presenten en cada caso particular.
+El área normada por el PRCC registra las siguientes Áreas Sensibles a Riesgos Naturales y Antrópicos, las que se clasifican de acuerdo a cuatro procesos naturales según a continuación se señala:
+a) Áreas Sensibles a Inundaciones:
+Corresponden a aquellos sectores en los cuales podría ocurrir la invasión de aguas en un territorio, debido al escurrimiento descontrolado de aguas superficiales, debido a desbordamiento de cauces y/o ingreso de tsunamis por ríos. Para la delimitación de las riberas de los cauces de los ríos, lagos, esteros o quebradas, se estará a lo dispuesto en el D.S. Nº 609 (Tierras y Colonización) del 31.08.78, publicado en el D.O.
+del 24.01.79, al Código de Aguas y a lo dispuesto en los Art. 71 y 72 de la presente Ordenanza.
+b) Áreas Sensibles a Anegamientos:
+Corresponde a aquellos sectores donde se produce acumulación y permanencia temporal por periodos variables de un volumen suficiente de agua que tenga como consecuencia el recubrimiento de la superficie del suelo destinada a obras urbanas o de uso público. Lo anterior, causando anegamiento por falta de drenaje natural y consecuente acumulación de aguas lluvias o por afloramiento de aguas subterráneas.
+c) Áreas Sensibles a Remociones en Masa:
+Corresponde a aquellas áreas en las cuales podrían producirse movimientos gravitativos de sedimentos residuales, suelos y/o rocas. Las características de las remociones en masa dependerán de las propiedades geomecánicas individuales y/o en conjunto, de los materiales, de sus estructuras (estratificación, fallamiento), de la pendiente topográfica y de la capacidad de infiltración de agua. Las remociones en masa pueden presentarse como deslizamientos (el más frecuente es el rotacional en sedimentos sueltos y traslacional en rocas), flujos de barro, avalanchas, aluviones, aludes, derrumbes, rodados de piedra, entre otras formas. Inciden en la ocurrencia de estos procesos los sismos, precipitaciones o aumento del escurrimiento a través de quebradas, produciendo erosión, transporte y depositación de materiales, y las intervenciones en relieves, especialmente los cortes de taludes o laderas en suelos y/o rocas, para las cuales no se hayan efectuado estudios de estabilidad.
+d) Áreas Sensibles a Incendio Forestal:
+Corresponden a áreas forestadas expuestas al riesgo de incendio forestal, y que coinciden con las zonas de cerros, en este caso, con las zonas indicadas en punto c) como zonas sensibles a remociones en masa, exceptuando de estas últimas los cerros isla (Chepe, La Pólvora, Lo Galindo y Chacabuco).
+e) Fallamiento:
+Todo el área del plan es sensible a riesgo sísmico. Algunas áreas pueden estar atravesadas por fallas, cuya magnitud representa un riesgo para las obras que se emplacen sobre la traza de la falla.
+TITULO 2
+ANTECEDENTES GENERALES
+ARTICULO 67.- EXIGENCIAS EN AREAS SENSIBLES A RIESGOS NATURALES Y ANTROPICOS
+Para evitar restricciones al desarrollo urbano en Áreas Sensibles a Riesgos Naturales y Antrópicos, se exigirá que los proyectos que se desarrollen en ellas presenten un Estudio de Riesgos, para así optar a los usos de suelo y condiciones de edificación establecidas en la Ordenanza Local del PRCC.
+Para todos los casos, será la D.O.M. quien determine el tipo de Estudio de Riesgos, de acuerdo a la complejidad de cada proyecto y basándose en las siguientes condiciones según sea el caso:
+Para el caso de: edificios colectivos de 3 o más pisos, edificios de equipamiento de superficie superior a 300m2, edificios de actividades productivas de sobre 500m2, loteos de sobre 30 lotes y movimientos de tierra de volúmenes superiores a 10.000m3, se exigirán los contenidos de los Estudios de Riesgos señalados en el Art. 70 según corresponda.
+Para el caso de viviendas unifamiliares de hasta 2 pisos, edificios de equipamiento de hasta 300m2 de superficie, edificios de actividades productivas de hasta 500m2, loteos de hasta 30 lotes y movimientos de tierra de un volumen de hasta 10.000m3, los contenidos precisos del Estudio de Riesgos serán determinados por la D.O.M., entre aquellos estudios identificados en el Art. 70, de acuerdo al tipo de Área Sensibles al Riesgo Natural y según las necesidades de cada caso en particular.
+ARTICULO 68.- ATRIBUCIONES DE LA D.O.M.
+Los estudios de riesgo serán de entera responsabilidad del propietario o titular del proyecto, y deberán ser exigidos por la D.O.M. al momento de solicitar permiso de loteo, obras de urbanización o edificación.
+Si la D.O.M. estima que el Estudio de Riesgos no identifica situaciones de peligrosidad o riesgo, o bien, que tales estudios entregan las soluciones para evitar o minimizar los riesgos, el sector podrá ser considerado apto para el desarrollo de proyectos de obras, de acuerdo a las condiciones descritas en la presente Ordenanza. Si la D.O.M. estima que el Estudio de Riesgos debe ser complementado y/o perfeccionado, los permisos de edificación se postergarán hasta que se proporcione el Estudio de Riesgos correspondiente.
+ARTICULO 69.- RESPONSABILIDADES
+El responsable único de las eventuales omisiones, errores, o distorsiones del estudio que pudieran implicar daños a la propiedad pública o privada, será el profesional competente, liberando de toda responsabilidad a la D.O.M..
+TITULO 3
+EXIGENCIAS Y CONTENIDOS GENERALES
+ARTICULO 70.- CONTENIDOS DEL ESTUDIO DE RIESGOS
+Los contenidos del Estudio de Riesgos serán, de acuerdo al tipo de Area Sensible a Riesgos Naturales y Antrópicos, los que se especifican a continuación en el presente Artículo. Sin perjuicio de lo allí señalado, será la D.O.M. quien determine los contenidos precisos para cada caso particular, pudiendo eliminar o agregar la exigencia de otros estudios que se consideren indispensables.
+a) Para Areas Sensibles a Riesgo de Anegamiento:
+El Estudio de Riesgos de áreas sensibles al Riesgo de Anegamientos, podrá considerar lo siguiente:
+TIPO DE ESTUDIO REQUERIDOS EN AREAS SENSIBLES A
+ANEGAMIENTO 1 Topografía y Geomorfología 2 Fluctuaciones de la napa (el período de observación se determinará de acuerdo a la envergadura de la obra) 3 Mecánica de Suelos (Clasificación, Carga Unitaria Admisible, etc.) 4 Sondajes (profundidad de la napa durante tres días al menos).
+Los antecedentes anteriores permitirán proyectar las obras civiles necesarias para el saneamiento del terreno. Las obras que se realicen para estos efectos deberán ser coherentes con el Plan Maestro de Aguas Lluvia. El estudio deberá informar la profundidad esperada de la napa y el comportamiento del suelo, luego de la ejecución de las obras de contención y evacuación de aguas.
+Los proyectos de loteo o edificación ubicados en Áreas Sensibles al Riesgo de Anegamiento, deberán disponer además, si la D.O.M. lo estima necesario, de capas aislantes a prueba de capilaridad y diseñar sellos de fundación, que impidan que la humedad ascienda por los muros de los edificios o que las aguas subterráneas socaven las fundaciones.
+b) Para Áreas Sensibles a Inundaciones:
+El Estudio de Riesgos de las áreas ribereñas sensibles al Riesgo de Inundaciones, podrá considerar lo siguiente:
+TIPOS DE ESTUDIOS REQUERIDOS EN ÁREAS SENSIBLES A INUNDACION 1 Límites naturales del cauce 2 Cota máxima del área de inundación 3 Superficie susceptible a ser inundada 4 Probabilidad de ocurrencia 5 Caudales máximos y mínimos anuales esperados
+Con estos antecedentes se deberán proyectar las obras de contención y evacuación de aguas que permitan un adecuado saneamiento. Se deberá considerar además los efectos que producirá este saneamiento sobre el resto del sistema de evacuación de aguas de la ciudad, los que deberán ser coherentes con el Plan Maestro de Aguas Lluvia. Los estudios anteriores se deberán realizar con un período de retorno de al menos 100 años.
+c) Para Áreas Sensibles a Remociones en Masa:
+El Estudio de Riesgos de las áreas de cerros sensibles al Riesgo de Remociones en Masa podrá considerar lo siguiente:
+ESTUDIOS REQUERIDOS EN ÁREAS SENSIBLES A REMOCIÓN EN MASA 1 Plano Topográfico a escala exigida por la D.O.M.
+2 Estudio de Geomorfología.
+3 Estudio de Geología Aplicada y Estructural (sólo en caso de ser necesario).
+4 Condiciones Hidrogeológicas.
+5 Caudales máximos y mínimos anuales esperados.
+6 Estudio de Mecánica de Suelos y Rocas.
+7 Estudio de Estabilidad y Protección de taludes.
+Con estos antecedentes se deberán proyectar las obras de canalización de drenes, contención y defensa de laderas, y en general las obras necesarias para una adecuada solución. Se deberá considerar además los efectos que producirá este tratamiento sobre el resto del sistema de evacuación de aguas de la ciudad.
+d) Para Áreas Sensibles a Incendio Forestal:
+Sin perjuicio de lo establecido en el PRMC, cuando los proyectos de loteo o edificación, estén ubicados en Áreas Sensibles a Incendio Forestal o contiguos a éstas, se deberá incluir un informe de riesgos forestales que señale las medidas de mitigación a adoptar contra los efectos de siniestros de esta naturaleza, debiendo considerar red seca externa y materiales de construcción de baja combustibilidad. En estas áreas será obligatoria la reforestación con especies preferentemente nativas, no autorizándose plantación de bosques de especies de alta combustibilidad, tales como el pino o el eucalipto.
+En estas áreas, las urbanizaciones deberán DTO 78, distanciarse en a lo menos 25,00m del área boscosa, M. DE CONCEPCION faja que sólo podrá contemplar vegetación baja, y Nº 12 especies arbustivas y arbóreas aisladas de baja D.O. 09.02.2009 combustibilidad, debiendo presentar una adecuada accesibilidad y suministro de agua, la cual deberá además ser apta para el tránsito vehicular y contemplar una red hídrica con grifos cada 100,00m. Las edificaciones que se realicen en estas áreas, deberán cumplir con una resistencia al fuego mínima de F-60 en todos sus paramentos exteriores, techumbre y material de cubierta.
+La vialidad estructurante emplazada en estas áreas, sin considerar los paseos peatonales, deberá considerar 3 fajas de seguridad a ambos costados de la vía, según corresponda: bermas de 3,00m ancho mínimo, fajas cortafuego de al menos 6,00m y fajas de mínimo 5,00m de ancho de bosque podado y libre de residuos. Las vías que desemboquen en zonas boscosas deberán contemplar una solución de retorno expedita para el tránsito vehicular.
+Para las áreas urbanas apegadas inmediatamente a la zona boscosa hasta 100,00m al interior, se deberán contemplar medidas de prevención de incendios forestales que tiendan a la reducción de combustible seco en áreas exteriores y a la eliminación de fuentes generadoras de incendios forestales. Para las áreas boscosas apegadas a la zona urbana hasta 4.000,00m al interior del bosque, se contemplan medidas de prevención que tiendan a la prohibición del uso del fuego para la eliminación de desechos, implementación y mantención de cortafuegos perimetrales de al menos 10,00m de ancho y poda de vegetación circundante en una faja de 5,00m en todos los caminos.
+e) Para Fallamiento:
+Sobre la base de antecedentes geológicos, el Director de Obras Municipales podrá exigir un estudio de geología y sísmica de refracción, conducente a confirmar la existencia de fallas y su disposición espacial, que permita acondicionar el diseño de las estructuras de la edificación según sea el caso.
+TITULO 4
+EXIGENCIAS ESPECIALES
+ARTICULO 71.- MODIFICACION DE CAUCES DE AGUA Cuando el proyecto de loteo, subdivisión o urbanización contemple la modificación de los cauces naturales o artificiales de agua, deberá contar con el informe previo favorable de la Dirección General de Aguas y del Departamento de Obras Fluviales, de acuerdo a las disposiciones del Código de Aguas y del D.S. N°294 (M.O.P.), de 1984, que fija el texto refundido, coordinado y sistematizado de la Ley N°15.840 y del D.F.L. N°206 (M.O.P.) 1960.
+En el caso que los proyectos individuales de loteo ubicados en Áreas Sensibles a Riesgos Naturales y Antrópicos, contemplen la modificación de cauces naturales o artificiales, deberán consultar fajas de protección del cauce de al menos 10 metros a cada costado. La recepción municipal sólo se efectuará previa conformidad de las obras derivadas de los proyectos antes señalados y la definición de las áreas de protección.
+ARTICULO 72.- FAJAS DE PROTECCION DE CAUCES NATURALES Y QUEBRADAS
+Para efectos de aplicación de la presente Ordenanza, se entenderá por quebrada, el fondo mismo del cauce natural y faldeos adyacentes que queden incluidos en fajas no inferiores de 30 metros horizontales medidos a cada lado de sus respectivos bordes, cuando el escurrimiento de aguas sea permanente. Para determinar los citados bordes se atenderá a lo dispuesto sobre esta materia en la legislación vigente.
+En los casos que el escurrimiento de las aguas sea intermitente u ocasional, la quebrada estará constituida por un fondo y faldeos laterales, que queden incluidos en fajas no inferiores de 30 metros horizontales medidos a cada lado de su eje. Estas fajas podrán disminuirse a 15 metros horizontales cada una, en el caso que los faldeos correspondientes tengan una pendiente inferior a 40°. Lo anteriormente señalado corresponde a un mínimo exigido, prevaleciendo lo establecido en las Zonas PE (Zonas de Protección Ecológica) del Plano. En las fajas de protección de las quebradas no se permitirán construcciones de ningún tipo.
+ARTICULO 73.- ALTERACION DE LA TOPOGRAFIA
+Los proyectos de loteo o edificación ubicados en Áreas Sensibles al Riesgo de Remoción en Masa, podrán ejecutar los desmontes que sean necesarios para producir escalonamientos, los que no podrán superar los 5,00m de altura medidos respecto al terreno natural, con descansos de ancho no inferior a 1,00m en el plano horizontal, antes de producir un nuevo escalonamiento. Esta exigencia podrá variar si las condiciones topográficas del lugar lo requieren. Sin perjuicio de lo anterior, para los casos de rellenos de terrenos, se deberá garantizar la estabilidad de los mismos en los deslindes.
+ARTICULO 74.- OBRAS DE PAISAJISMO
+Para todos los casos en que se proponga la alteración de la topografía, taludes, intervención de quebradas, cursos de agua u otros similares, se exigirá un proyecto de paisajismo que permita la recuperación del área intervenida por la obra, en el cual se deberá considerar a lo menos la recuperación de las superficies afectadas mediante tratamientos de cubiertas vegetales u otras que eviten el deterioro o erosión del suelo. La D.O.M. podrá exigir previo a la recepción de las obras, una boleta de garantía cuyo plazo de validez asegure el tiempo necesario de prendimiento de las obras de paisajismo realizadas. El monto de la boleta de garantía no podrá ser inferior al 20 % del monto total de las obras de paisajismo a realizar.
