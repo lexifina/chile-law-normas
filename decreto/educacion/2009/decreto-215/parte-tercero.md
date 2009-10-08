@@ -1,0 +1,2 @@
+Artículo tercero: En el caso que el uso del uniforme sea obligatorio de acuerdo con lo establecido en los artículos anteriores, los directores y directoras de los establecimientos educacionales por razones de excepción y debidamente justificadas por los padres o apoderados, podrán eximir a los alumnos y alumnas por un determinado tiempo, del uso de total o parcial del uniforme escolar señalado en el artículo del presente decreto.
+En ningún caso, el incumplimiento del uso del uniforme escolar podrá ser sancionado con la prohibición de ingresar al establecimiento educacional.

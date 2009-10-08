@@ -1,0 +1,2 @@
+Artículo quinto: Cuando se acuerde el uso del material retrorreflectante en el uniforme escolar o en las vestimentas alternativas de los alumnos y alumnas de la educación parvularia, básica y media de los establecimientos educacionales del país, deberá cumplir con las especificaciones técnicas que se expresarán en el artículo siguiente.
+En ningún caso, el incumplimiento en el uso del material de seguridad mencionado, podrá ser sancionado con la prohibición de ingresar al establecimiento educacional.

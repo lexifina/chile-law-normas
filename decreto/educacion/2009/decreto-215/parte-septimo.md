@@ -1,0 +1,1 @@
+Artículo séptimo: Las Secretarías Regionales Ministeriales de Educación serán responsables de cautelar el cumplimiento del presente decreto, sólo en lo que dice relación con el uso del uniforme escolar, a través de los Departamentos Provinciales de Educación correspondientes.
