@@ -1,0 +1,1 @@
+Artículo cuarto: En todo caso, el establecimiento educacional deberá incorporar las normas sobre uniforme escolar establecidas en virtud de lo dispuesto en el artículo primero de este decreto, en su respectivo reglamento interno.
