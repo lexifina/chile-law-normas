@@ -1,0 +1,1 @@
+Artículo tercero: La reserva declarada en el artículo anterior durará hasta la publicación en el Diario Oficial del acto administrativo que se pronuncie acerca del resultado final de solicitud de concesión de explotación de energía geotérmica, denominada "Potrerillos", presentada por la Empresa Nacional de Geotermia (ENG).
