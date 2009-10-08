@@ -1,0 +1,1 @@
+Artículo 2º. La primera comunicación del presupuesto de costos a que se refiere el artículo 20º-20, deberá ser enviada a la Comisión, antes de seis semanas contadas a partir de la publicación de la presente resolución en el Diario Oficial.
