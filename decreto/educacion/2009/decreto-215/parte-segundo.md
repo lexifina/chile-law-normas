@@ -1,0 +1,3 @@
+Artículo segundo: Los acuerdos a que se refiere el artículo anterior deberán adoptarse y comunicarse a todos los padres y apoderados, a más tardar en el mes de marzo de cada año y en dicha comunicación se indicará la fecha en que se harán exigibles.
+Esta fecha no podrá ser anterior a los 120 días de comunicado el acuerdo. Durante dicho plazo los alumnos y alumnas podrán asistir a clases sin el uniforme fijado, pero con vestimenta sobria y propia de las actividades escolares.
+El Director o Directora del establecimiento, previo acuerdo y consulta a los estamentos ya señalados, podrá dejar sin efecto la obligación de usar uniforme impuesta de conformidad con las normas del presente artículo.
