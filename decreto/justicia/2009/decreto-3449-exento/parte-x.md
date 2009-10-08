@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Creemos y Esperamos", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de agosto de 2008, 7 de abril y 5 de junio de 2009, otorgadas ante los Notarios Públicos de Talca, don Héctor Manuel Ferrada Escobar la primera y la segunda, y doña Andrea Soledad Moya Díaz, suplente del titular don Héctor Manuel Ferrada Escobar, la tercera.
