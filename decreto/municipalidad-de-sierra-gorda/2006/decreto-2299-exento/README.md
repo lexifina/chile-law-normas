@@ -1,6 +1,6 @@
 # Decreto 2299 EXENTO de 2006, Municipalidad de Sierra Gorda: DICTA REGLAMENTO SOBRE BECAS DE ESTUDIO MUNICIPALES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257563&idVersion=2007-01-17>
-- Date: 2007-01-17 (LeyChile (BCN), versión «Texto Original» vigente desde el 17 de enero de 2007 (2007-01-17); publicada en el Diario Oficial el 17 de enero de 2007, promulgada el 29 de diciembre de 2006)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=257563&idVersion=2009-10-09>
+- Date: 2009-10-09 (LeyChile (BCN), versión «Última Versión» vigente desde el 9 de octubre de 2009 (2009-10-09))
 - Text layer: html
 - Units: 22
