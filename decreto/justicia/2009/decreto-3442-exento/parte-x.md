@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Interés Público", que podrá usar también el nombre de "Corporación Interés Público", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de octubre de 2008, 13 de abril y 20 de mayo de 2009, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
