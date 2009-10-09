@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 3.500, de 22 de octubre de 2008 del Ministerio del Interior , en lo que se refiere a la autorización concedida al vehículo placa patente BTYC-97.
