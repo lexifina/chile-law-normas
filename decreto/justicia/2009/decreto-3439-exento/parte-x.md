@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Católicas por el Derecho a Decidir", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de junio de 2007, 12 de noviembre de 2008 y 27 de mayo de 2009, otorgadas ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo.
