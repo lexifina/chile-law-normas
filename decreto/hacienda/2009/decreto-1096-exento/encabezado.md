@@ -1,0 +1,4 @@
+ESTABLECE MEDIDA DE SALVAGUARDIA QUE SEÑALA
+Núm. 1.096 exento.- Santiago, 8 de octubre de 2009.- Vistos el oficio reservado N° CD 196, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de 07 de octubre de 2009, el acta de la sesión N° 310 de la misma Comisión celebrada con fecha 2 de octubre de 2009, y sus antecedentes; y
+Teniendo presente: lo dispuesto en el artículo 9 del decreto con fuerza de ley, DFL N° 31 de 2005, que aprueba el texto refundido, coordinado y sistematizado de la ley Nº 18.525; el decreto supremo N° 909, del Ministerio de Hacienda, de 1999; el N° 1 de la Parte VI del artículo primero del decreto supremo N° 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001; y la resolución N° 1.600 de 2008, de la Contraloría General de la República, dicto el siguiente,
+Decreto:
