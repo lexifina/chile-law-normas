@@ -1,0 +1,3 @@
+1.- Declárese libre de la Mosca del Mediterráneo (Ceratitis Capitata W.), el Area Regulada de la comuna de Antofagasta, provincia de Antofagasta, Región de Antofagasta, establecida por la resolución exenta Nº 237, de 2009, de esta Dirección Regional.
+2.- Suspéndase la disposición de medidas fitosanitarias establecidas para la erradicación del brote de Mosca del Mediterráneo, señaladas en la resolución citada previamente, y
+3.- Derógase la resolución exenta Nº 237, de 2009, de esta Dirección Regional, a contar del 22 de septiembre de 2009 y aplíquese lo establecido en la resolución de este Servicio Nº 3.513 de 1995.
