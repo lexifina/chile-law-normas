@@ -7,7 +7,8 @@ X 1 Enero-Marzo 2011
 X 2 Octubre-Diciembre 2010
 X 3A Abril-Junio 2009
 X 3B Enero-Marzo 2010
-X 6 Junio-Agosto 2010
+X 6 Diciembre 2009
+Febrero 2010
 X 7 Enero-Marzo 2011
 X 8 Mayo-Julio 2009
 X 9A Enero-Marzo 2011
@@ -27,7 +28,7 @@ XI 18D Octubre-Diciembre 2009
 XI 19A Junio-Agosto 2010
 XI 19B Marzo-Mayo 2009
 XI 19C Julio-Septiembre 2009
-XI 20 Enero-Marzo 2010
+XI 20 Julio-Septiembre 2009
 XI 21A Junio-Agosto 2010
 XI 21B Julio-Septiembre 2010
 XI 21C Diciembre 2009-Febrero 2010
@@ -41,7 +42,7 @@ XI 23C Enero-Marzo 2011
 XI 24 Octubre-Diciembre 2009
 XI 25 Julio-Septiembre 2012
 XI 27 Febrero-Abril 2009
-XI 28A Enero-Marzo 2011
+XI 28A Enero-Marzo 2012
 XI 28B Enero-Marzo 2011
 XI 29 Diciembre-Febrero 2010
 XI 30A Abril-Junio 2011
@@ -50,5 +51,13 @@ XI 31A Mayo-Julio 2009
 XI 31B Septiembre-Noviembre 2010
 XI 32 Febrero-Abril 2010
 XI 33 Agosto-Octubre 2010
-XI 34 Marzo-Mayo 2011
-XI 35 Abril-Junio 2009
+XI 34 Junio-Agosto 2011
+XI 35 Julio-Septiembre 2009
+X 10A Agosto-Octubre 2012
+X 12A Mayo-Julio 2011
+X 12B Mayo-Julio 2012
+X 12C Mayo-Julio 2012
+X 17B Agosto-Octubre 2010
+XI 26A Diciembre 2011-
+Febrero 2012
+XI 26B Enero-Marzo 2013
