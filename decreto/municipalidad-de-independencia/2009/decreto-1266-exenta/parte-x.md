@@ -1,0 +1,2 @@
+Modifícase la Ordenanza de Ferias Libres incorporando un nuevo artículo del siguiente tenor:
+Art. Nº 24.1: Será obligatorio que todo excedente y/o basura que genere un comerciante, por la venta de productos en la vía pública, al término de su actividad comercial, sea guardado y sellado por éste en bolsas de material impermeable, para el posterior retiro que efectúa el camión recolector, una vez culminada la feria.
