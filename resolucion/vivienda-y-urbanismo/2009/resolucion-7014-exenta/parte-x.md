@@ -1,0 +1,2 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 7º EUR, para la Delegación Provincial Puerto Natales, dependiente del Servicio de Vivienda y Urbanización Región de Magallanes y Antártica Chilena, con desempeño en la ciudad de Puerto Natales, cuya convocatoria se publicó en el Diario Oficial de 1º de julio de 2009.
+2.- Procédase a llamar a concurso público de conformidad con lo establecido en el artículo 50º del Reglamento sobre Concursos del Estatuto Administrativo.
