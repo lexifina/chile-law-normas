@@ -1,0 +1,1 @@
+Artículo único: Deniéganse las solicitudes de concesión de exploración de energía geotérmica, denominadas "Azufre Norte 2" y "San Pablo de Cupo", ambas presentadas por la Sociedad Contractual Minera El Abra, singularizadas en los considerandos 1º y 7º del presente decreto supremo.
