@@ -703,8 +703,8 @@ ARTICULO 33º Se autorizarán marquesinas que sobrepasen la línea de edificaci�
 En el primer piso se autorizarán cuerpos salientes en volado de un máximo de 1.00 mt., que no cubran más de un tercio del largo de la fachada respectiva y que se sitúen a una altura mínima de 3.00 mts. sobre el nivel del suelo definitivo del antejardín.
 ARTICULO 34º La presente Ordenanza fija para cada zona una altura máxima establecida en metros y en forma complementaria, fija la altura en cantidad de pisos, debiendo darse cumplimiento a ambas normas conjuntamente.
 La cantidad de pisos permitidos para cada zona corresponde a los pisos no subterráneos que podrán construirse como máximo dentro de la altura permitida sea en uso exclusivo o mixto. Para el caso de edificaciones de uso mixto, la altura máxima y número de pisos máximos serán los del uso más permisivo no pudiendo agregarse o sumarse las alturas de usos diferentes.
-Los subterráneos, entendiéndose por tales aquellos definidos en el artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones, no podrán destinarse a locales habitables definidos en el artículo 4.1.1 del mismo cuerpo legal.
-ARTICULO 35º El adosamiento permitido deberá plantearse retirado de la línea de edificación, en al menos 2.00 mts.
+INCISO DEROGADO.
+ARTICULO 35º DEROGADO.
 ARTICULO 36º Los predios que se emplacen en terrenos con pendiente superior al 10%, deberán cumplir además de las disposiciones del P.R.M.S. (Artículo 3.3.2. al 3.3.2.5.), con las siguientes condiciones:
 a) El empalme de la vía pública con el acceso a un predio, o a un conjunto de predios, deberá contemplar un tramo con una pendiente máxima de un 5%, situado al interior de éste; con un mínimo de 5 mts. de longitud cumpliendo, en su ancho y gradiente, con lo establecido en el artículo 3.3.2.3 del P.R.M.S.
 b) En lo que se refiere al cálculo del porcentaje máximo de ocupación de suelo, se deberá cumplir con el artículo 3.3.2.2 del P.R.M.S.
