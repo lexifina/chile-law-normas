@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial, en diario de circulación nacional y la página web del Municipio, comuníquese y transcríbase a las direcciones y departamentos que correspondan y, hecho, archívese.- Antonio Garrido Mardones, Alcalde.- María Núñez Sepúlveda, Secretario Municipal.
