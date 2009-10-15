@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Sustento", con domicilio en la provincia de Magallanes, Décima Segunda Región de Magallanes y de la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de septiembre de 2006, 24 de abril y 2 de septiembre de 2008 y 19 de febrero de 2009, otorgadas ante el Notario Público de Punta Arenas, don José Leopoldo Vergara Villarroel.
