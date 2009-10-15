@@ -1,0 +1,2 @@
+DETERMINA CARACTERÍSTICAS DE IMPRESIÓN DE LAS CÉDULAS OFICIALES DE VOTACIÓN QUE SE UTILIZARÁN EN ELECCIONES DE PRESIDENTE DE LA REPÚBLICA, SENADORES Y DIPUTADOS EL DOMINGO 13 DE DICIEMBRE DE 2009
+Determínase que las cédulas oficiales de votación que se utilizarán en las elecciones de Presidente de la República, Senadores y Diputados del domingo 13 de diciembre de 2009, tendrán las siguientes características de impresión:
