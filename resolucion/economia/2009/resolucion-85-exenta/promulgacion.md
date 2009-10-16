@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial y notifíquese al Presidente del Directorio del CDEC-SIC, al Presidente del Directorio del CDEC-SING, a la Comisión Nacional de Energía y a la Superintendencia de Electricidad y Combustibles.- Hugo Lavados Montes, Ministro de Economía, Fomento y Reconstrucción.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, José Tomás Morel Lara, Subsecretario de Economía, Fomento y Reconstrucción (S).
