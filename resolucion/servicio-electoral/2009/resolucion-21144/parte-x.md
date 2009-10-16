@@ -1,0 +1,1 @@
+Incorpórase a la Resolución O Nº20.642 de fecha 23 de septiembre de 2009 , los símbolos que identificarán en las cédulas oficiales de votación de las candidaturas independientes a Senadores y Diputados para las Elecciones Parlamentarias a efectuarse el domingo 13 de diciembre de 2009, los que se señalan en anexo que se entiende parte integrante de la presente resolución.
