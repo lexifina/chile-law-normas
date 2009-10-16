@@ -1,0 +1,1 @@
+Artículo único.- Derógase, a contar de la entrada en vigencia de la presente Resolución, toda otra instrucción administrativa que diga relación con la materia objeto de esta regulación, en especial las Resoluciones Exentas Nºs 204, de 15.07.1998 y 611, de 08.06.1999 .
