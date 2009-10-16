@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación El Saber del Niño Dios de Malloco", con domicilio en la provincia de Talagante, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de noviembre de 2008 y 26 de junio de 2009, otorgadas ante los Notarios Públicos de Santiago, don Raúl Undurraga Laso, la primera y don Enrique Mira Gazmuri, Suplente del Titular don Raúl Undurraga Laso, la segunda.
