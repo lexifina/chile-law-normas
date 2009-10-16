@@ -1,0 +1,2 @@
+La resolución individualizada delega la facultad de citar a los contribuyentes de conformidad a lo previsto por el artículo 63, inciso segundo, del Código Tributario y conceder las prórrogas que se les soliciten, hasta por un mes del plazo referido en el inciso citado, en los funcionarios que se señalan.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl).-
