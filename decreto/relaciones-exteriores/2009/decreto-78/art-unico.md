@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Asistencia Jurídica Mutua en Asuntos Penales, entre los Estados Partes del MERCOSUR y la República de Bolivia y la República de Chile, suscrito en la ciudad de Buenos Aires, República Argentina, el 18 de febrero de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
