@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Educarte Chile", denominada también por su sigla "COEDUCARTE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de enero y 17 de agosto de 2009, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
