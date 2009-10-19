@@ -1,0 +1,1 @@
+Segundo: Manténganse las facultades delegadas por este Secretario Regional Ministerial de Educación, Región de Aysén, en el Jefe de la Unidad Regional de Subvenciones por resolución exenta Nº 115, de fecha 03.03.2009.
