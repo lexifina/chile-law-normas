@@ -1,0 +1,2 @@
+Postérgase, hasta el día 30 de octubre de 2009, la fecha de inicio del proceso de selección correspondiente al mes de septiembre de 2009 definida en el punto resolutivo 1 de la resolución exenta N° 1.019 (V. y U.), de 2009 .
+En este proceso de selección sólo podrán postular proyectos que hayan sido ingresados al sistema Rukan hasta el día 30 de septiembre inclusive y que cuenten con Certificado de Calificación anterior a la fecha de inicio del proceso de selección.
