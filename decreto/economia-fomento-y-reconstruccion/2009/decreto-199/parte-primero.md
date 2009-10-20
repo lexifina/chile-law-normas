@@ -1,0 +1,1 @@
+Artículo primero: Fíjanse los siguientes Valores de Inversión Definitivos de las obras de ampliación establecidas en los decretos supremos Nº 232 de 2004 y Nº 282 de 2007, sus modificaciones, decretos supremos Nº 198 y Nº 290, ambos de 2005, y decreto supremo Nº 259 de 2008, todos de Economía, para las obras que a continuación se indican:
