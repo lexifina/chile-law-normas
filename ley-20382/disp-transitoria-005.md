@@ -1,0 +1,1 @@
+Artículo quinto.- La exigencia de inscripción en el Registro de Inspectores de Cuenta y Auditores Externos de la Superintendencia a que se refiere el artículo 53 de la ley N° 18.046 , regirá a contar del 1 de enero de 2011.".
