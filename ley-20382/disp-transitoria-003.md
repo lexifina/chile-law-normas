@@ -1,0 +1,1 @@
+Artículo tercero.- Los que hayan incurrido en alguna de las conductas tipificadas en el artículo 61 de la ley N° 18.045 con anterioridad a la entrada en vigencia de la presente ley, permanecerán sujetos al texto legal del artículo vigente a esta fecha, sin perjuicio de lo establecido en el artículo 18 del Código Penal .
