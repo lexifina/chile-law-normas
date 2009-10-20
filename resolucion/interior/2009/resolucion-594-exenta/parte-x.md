@@ -1,0 +1,2 @@
+Rectifíquese en lo pertinente el numeral primero de la parte resolutiva de la resolución exenta Nº 565, de fecha 1 de octubre de 2009 , emanada de esta Gobernación Provincial, señalándose lo siguiente:
+"En caso de no cumplir con lo ordenado dentro de tercero día desde la publicación de la presente resolución, se actuará debida y seguidamente al vencimiento del plazo otorgado con el auxilio de la fuerza pública si fuere necesario y/o si hubiere oposición de los actuales ocupantes, a fin de obtener la desocupación total del inmueble".
