@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Unidad de Responsabilidad Social Estudiantil", que podrá usar también el nombre de "O.N.G. Unirse", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº44, con fecha 20 de mayo de 2008, y la escritura pública de fecha 6 de julio de 2009, ambos otorgados ante el Notario Público de La Serena don Óscar Fernández Mora.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
