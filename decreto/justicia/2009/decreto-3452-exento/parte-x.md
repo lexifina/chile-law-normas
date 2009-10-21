@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Integración Laboral para Discapacitados", que podrá usar también el nombre de "Corporación Creamos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de mayo de 2006, 12 de enero y 15 de mayo de 2009, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
