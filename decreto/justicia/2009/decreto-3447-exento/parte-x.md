@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Humano Integral Colonia Diumen", que podrá usar también el nombre de "ONG Colonia Diumen", con domicilio en la provincia del Ranco, Décima Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 269, con fecha 7 de abril de 2009 y la escritura pública de fecha 27 de mayo de 2009, otorgados ante los Notarios Públicos de Río Bueno, doña María Lidia Díaz Díaz, el primero, y de San José de la Mariquina, don Víctor Hugo Quiñones Sobarzo, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
