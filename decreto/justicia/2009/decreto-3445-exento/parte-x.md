@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Educación Beato Ceferino", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de septiembre de 2008 y 25 de mayo de 2009, otorgadas ante el Notario Público de Temuco, don Humberto Toro Martínez-Conde.
