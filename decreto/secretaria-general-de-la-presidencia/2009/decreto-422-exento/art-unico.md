@@ -1,0 +1,2 @@
+"Artículo único.- Agrégase al artículo 3° un nuevo inciso segundo, pasando el actual inciso segundo a ser inciso tercero, cuyo texto es el siguiente:
+"Sin perjuicio de lo anterior, los valores por los costos directos de reproducción que deban pagar los solicitantes de acceso a la información domiciliados fuera de la Región Metropolitana, podrán ser pagados mediante depósito bancario en la cuenta corriente que al efecto señalará el Ministerio Secretaría General de la Presidencia en el respectivo oficio de respuesta".".
