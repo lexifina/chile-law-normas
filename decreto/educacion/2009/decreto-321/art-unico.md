@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 9 de julio de 2009, la renuncia presentada por don Mario Francisco Letelier Sotomayor, RUT Nº4.180.336-3, a su designación como representante de la Presidenta de la República ante el Consejo Superior de la Universidad de Los Lagos.
