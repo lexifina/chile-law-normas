@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Cristiana ELIM", que podrá usar tambien el nombre de "Colegios Cristianos ELIM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de octubre de 2008 y 3 de junio de 2009, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
