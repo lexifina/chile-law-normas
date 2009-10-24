@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 7 de octubre de 2009.- MICHELLE BACHELET JERIA, Presidenta de la República.- Romy Schmidt Crnosija, Ministra de Bienes Nacionales.- Patricio Rosende Lynch, Ministro del Interior (S).- Andrés Velasco Brañes, Ministro de Hacienda.- Sergio Bitar Chacra, Ministro de Obras Públicas.- Marigen Hornkohl Venegas, Ministra de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Augusto Prado Sánchez, Subsecretario de Bienes Nacionales.
