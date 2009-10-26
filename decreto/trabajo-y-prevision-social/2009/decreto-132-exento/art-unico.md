@@ -1,0 +1,3 @@
+Artículo único.- Incorpórese al reglamento particular del Servicio de Bienestar del Servicio de Salud Metropolitano Central aprobado por el decreto supremo Nº 180 del año 1996 del Ministerio del Trabajo y Previsión Social , las siguientes modificaciones:
+1.- Sustitúyase la letra d) del artículo 6º del reglamento particular por la siguiente:
+"d) Con el aporte mensual de los afiliados jubilados de hasta el 1% de sus pensiones, porcentaje que fijará anualmente el Consejo, más la cantidad correspondiente al aporte institucional que podrá ser entre el 20% y el 100%, de acuerdo a lo que anualmente fije el Consejo".
