@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual y Social de Exonerados Políticos Atacama", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 83, con fecha 4 de junio de 2009, y la escritura pública de fecha 14 de agosto de 2009, otorgados ante el Notano Público de Copiapó don Luis Alberto Contreras Fuentes.
