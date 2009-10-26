@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica la entidad denominada "Organización No Gubernamental de Desarrollo por un Valparaíso Unido", que podrá usar también el nombre de "O.N.G. Corporación por un Valparaíso Unido", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de junio de 2008 y 11 de mayo de 2009, otorgadas ante los Notarios Públicos de Valparaíso, doña Ana María Sordo Martínez, suplente del titular don Luis Enrique Fischer Yávar, la primera y don Luis Enrique Fischer Yávar, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
