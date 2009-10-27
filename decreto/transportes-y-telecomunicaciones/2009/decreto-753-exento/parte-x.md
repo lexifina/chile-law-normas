@@ -22,7 +22,7 @@ de obras : 30 días.
 - Plazo inicio de
 transmisiones : 40 días.
 - Potencia máxima : 1 watt.
-- Frecuencia : 2,5 MHz.
+- Frecuencia : 92,5 MHz.
 UBICACIÓN DE LA RADIOEMISORA
 - Dirección del estudio, planta
 transmisora y
