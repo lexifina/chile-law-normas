@@ -1,0 +1,1 @@
+Artículo único.- Denomínase "Centro Cultural Gabriela Mistral" al actual Edificio Diego Portales, ubicado en la comuna de Santiago de la Región Metropolitana, con la finalidad de perpetuar su memoria y honrar su nombre y su contribución a la conformación del patrimonio cultural de Chile y de las letras hispanoamericanas.
