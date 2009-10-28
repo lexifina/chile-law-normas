@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 129 de este cuerpo constitucional.
+Santiago, 16 de octubre de 2009.- MICHELLE BACHELET JERIA, Presidenta de la República.- Edmundo Pérez Yoma, Ministro del Interior.- Andrés Velasco Brañes, Ministro de Hacienda.- Carlos Maldonado Curti, Ministro de Justicia.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Mahmud Aleuy Peña y Lillo, Subsecretario de Desarrollo Regional y Administrativo.
