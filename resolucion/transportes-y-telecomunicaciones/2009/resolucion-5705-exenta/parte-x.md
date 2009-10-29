@@ -1,0 +1,1 @@
+Rectifíquese la resolución exenta citada en la letra g) de los Vistos, en el sentido de incluir la comuna señalada en la letra b) de los Considerandos en el Concurso Público para el otorgamiento de concesiones del servicio de radiodifusión sonora de mínima cobertura correspondiente al Tercer Cuatrimestre de 2009.
