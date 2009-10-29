@@ -1,1 +1,0 @@
-Por resolución Nº1.869, de 10 de septiembre de 2001, de esta Subsecretaría, apruébase el proyecto de manejo y explotación de recursos bentónicos del área de manejo correspondiente al sector denominado Sur Río Paicaví, VIII Región, presentado por el SINDICATO DE TRABAJADORES INDEPENDIENTES DE LA PESCA ARTESANAL, BUZOS MARISCADORES Y ACTIVIDADES CONEXAS DE LA CALETA QUIDICO.
