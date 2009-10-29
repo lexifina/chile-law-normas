@@ -1,0 +1,1 @@
+Artículo único: Integra, por el lapso de cuatro años, a contar del 6 de octubre de 2009, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del H. Consejo Nacional de la Cultura y de las Artes, la Sra. María Soledad Rivas Charme, cédula nacional de identidad Nº7.930.533-2.
