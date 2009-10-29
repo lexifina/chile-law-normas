@@ -1,0 +1,1 @@
+Artículo Transitorio: La presente ordenanza comenzará a regir a partir del 1 de enero del año 2010, salvo en lo dispuesto en el capítulo IV, el que sólo se aplicará a los loteos cuyos proyectos se tramiten con posterioridad a la entrada en vigencia de la presente normativa.
