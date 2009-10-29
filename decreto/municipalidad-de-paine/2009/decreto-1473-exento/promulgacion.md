@@ -1,0 +1,1 @@
+Anótese, cúmplase, comuníquese y remítase el presente decreto a las direcciones municipales que corresponda; hecho, archívese.- Rodrigo Manzur Zúñiga, Administrador Municipal.- Herma Verdugo Pizarro, Secretaria Municipal.
