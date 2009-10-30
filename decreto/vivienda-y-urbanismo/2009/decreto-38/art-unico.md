@@ -1,0 +1,2 @@
+Artículo único.- Modifícase el D.S. Nº 4 (V. y U.), de 2009, en el sentido de reemplazar en la tabla inserta en el artículo 3º, en la columna "monto de subsidio" de las filas correspondientes a las comunas de Constitución y Curicó, ambas de la Región del Maule, los guarismos "420" por "460" y "480" por "380", respectivamente.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente Decreto en el plazo de 5 días.
