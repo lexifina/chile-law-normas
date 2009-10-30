@@ -1,0 +1,4 @@
+1º Prorróguese la vigencia de la resolución exenta Nº 124 de 2006, modificada por resoluciones exentas Nº 2 y Nº 54 y 73, todas del 2007, resolución exenta N°86 de 2008 y resolución exenta N°84 de 2009 todas de esta Secretaría Regional Ministerial, a partir del 31 de octubre de 2009 y hasta el 4 de septiembre de 2010, ambas inclusive.
+2º Modifíquese el calendario de restricción vehicular establecido en el numeral 1º de la resolución exenta Nº 124 de 2006, por el siguiente:
+3º Exceptúese de la prohibición a los vehículos que circulen en la condición de fuera de servicio o servicio especial en viajes que no signifiquen transporte público de pasajeros, debiendo portar letrero que así lo indique.
+4º La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial. En todo lo demás se mantiene vigente la resolución exenta Nº 124 de 2006, de esta Secretaría Regional Ministerial.
