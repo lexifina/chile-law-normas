@@ -1,0 +1,1 @@
+Modifícase la resolución exenta N° 4.862, de fecha 13 de julio de 2009 (V. y U.), modificada por la resolución exenta N° 6.241, de fecha 31 de agosto de 2009, en el sentido de reemplazar en el resuelvo 1, el nombre de "Yolanda del Carmen Peranchiguay Nahuelcar", por el de "Violanda del Carmen Peranchiguay Nahuelcar".
