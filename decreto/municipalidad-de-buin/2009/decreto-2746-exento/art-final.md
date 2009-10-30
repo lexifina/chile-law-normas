@@ -1,0 +1,1 @@
+Art. Final: Las presentes modificaciones a la Ordenanza Local sobre Derechos Municipales, por Concesiones, Permisos y Servicios de la Ilustre Municipalidad de Buin, contenida en el Decreto Alcaldicio Nª 2.295 del 30 de Octubre de 2007 y en todas sus modificaciones posteriores, comenzará a regir a partir del 01 de Enero de 2010.
