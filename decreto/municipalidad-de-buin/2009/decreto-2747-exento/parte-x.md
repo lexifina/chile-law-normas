@@ -1,0 +1,3 @@
+1.- Fíjase el valor de la tarifa por el Servicio de Extracción de Residuos Domiciliarios para el año 2010, en $23.426.-, dividida en 4 cuotas de $ 5.857.- (valor expresado a Junio de 2009).
+El monto de la cuota de $ 5.857.-, está expresado en moneda de junio de 2009, por lo tanto para determinar el valor actualizado de la 1ª cuota y 2ª cuota del año 2010, este monto debe reajustarse por la variación del IPC del segundo semestre del año 2009.
+Cancelan todos los predios urbanos y suburbanos de la comuna (Art. 6º de la Ley de Rentas Municipales), establecimientos comerciales o negocios gravados con Patente Municipal, y que deberá enterarse conjuntamente con la respectiva patente (Art. 9º Inciso 4º de la Ley de Rentas Municipales y Art. 7º de la Ordenanza Municipal).
