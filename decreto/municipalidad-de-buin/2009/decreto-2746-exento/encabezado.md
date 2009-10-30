@@ -1,0 +1,11 @@
+MODIFICA ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 2.746 exento.- Buin, 27 de octubre de 2009.- Vistos: El Art. 41 Nº 3, 42 y demás pertinentes del Decreto Ley Nº 3.063 de 1979 sobre Rentas Municipales, y cuyo texto refundido y sistematizado fue fijado por Decreto Supremo Nº 2.385 del Ministerio del Interior, publicado en el Diario Oficial con fecha 20 de Noviembre de 1996; lo dispuesto en los artículos 5 letra d), 12 y 63 letra i), 58 letra c), y 69 letra b) de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones.
+Considerando:
+1.- La Ordenanza Local sobre Derechos Municipales por Concesiones, Permisos y Servicios de la I. Municipalidad de Buin, contenida en el Decreto Alcaldicio Nº 401 del 31 de Diciembre de 1980, y sus modificaciones posteriores.
+2.- Que con fecha 27 de Octubre de 2009, doña Evangelina Alegria Olave, Secretaria Municipal, presenta Licencia Médica, por 07 días, del 27 de Octubre al 02 de Noviembre de 2009, por lo que se nombra como Secretario Municipal (S) a don Miguel Emilio Arancibia Arancibia, Director de Desarrollo Comunitario, con todas las atribuciones inherentes al cargo y sin perjuicio de sus actuales funciones.
+3.- Que es necesario modificar y actualizar la Ordenanza Local sobre Derechos Municipales.
+4.- El Decreto Alcaldicio Ex. Nº 2.744 de fecha 26 de Octubre de 2009, que aprueba el Acuerdo Nº 213 de Sesión Extraordinaria Nº 59, el cual señala la modificación de la Ordenanza sobre Derechos Municipales.
+Decreto:
+1.- Díctase la siguiente modificación a la Ordenanza Local sobre Derechos Municipales.
+ORDENANZA LOCAL SOBRE DERECHOS MUNICIPALES POR CONCESIONES, PERMISOS Y SERVICIOS DE LA I. MUNICIPALIDAD DE BUIN
+Modificación a la Ordenanza sobre Derechos Municipales por Concesiones, Permisos y Servicios de la I. Municipalidad de Buin, contenidas en el Decreto Alcaldicio Nº 2.294 de fecha 30 de Octubre de 2007 y sus modificaciones posteriores, con el objeto de regular el monto, la forma de girar y el pago de los Derechos Municipales aplicables a que están obligadas las personas naturales o jurídicas, sean de Derecho Público o Privado y que obtengan de la Municipalidad de Buin una Concesión, un Permiso o reciban un servicio, cuyo texto modificado es el siguiente:
