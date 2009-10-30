@@ -1,0 +1,4 @@
+AUTORIZA REALIZAR COLECTA PÚBLICA A LA CORPORACIÓN "NUESTRO HOGAR", DE CONCEPCIÓN
+Núm. 775 exenta.- Concepción, 10 de agosto de 2009.- Considerando: La carta Nº131, del 3 de agosto de 2009 de la Corporación "Nuestro Hogar".
+Vistos: Lo dispuesto en la ley Nº10.262 de 1952; en la ley Nº16.436 de 1966; en el decreto del Ministerio del Interior Nº955 publicado en el Diario Oficial del 24 de junio de 1974; modificado por el decreto supremo del Ministerio del Interior Nº1.309, publicado en el Diario Oficial de 21 de septiembre de 1974, la facultad que me otorga el decreto supremo del Ministerio del Interior Nº969, publicado en el Diario Oficial de 22 de agosto de 1975; lo señalado en la resolución Nº1.600 de 2008, de la Contraloría General de la República y lo establecido en el decreto supremo Nº1.377, de 2008 del Ministerio del Interior.
+Resuelvo:
