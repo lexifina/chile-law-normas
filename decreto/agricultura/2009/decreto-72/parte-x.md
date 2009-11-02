@@ -1,0 +1,5 @@
+1.- Nómbrase a don Víctor David Venegas Venegas, RUT Nº9.009.153-0, en el cargo de Director Nacional del Servicio Agrícola y Ganadero, grado 3° de la escala única de remuneraciones, a contar del 1º de septiembre de 2009.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a recibir los beneficios del Estatuto Administrativo, cuando correspondan y la asignación de alta dirección pública, contemplada en la ley Nº19.882 y autorizada por decreto con fuerza de ley Nº10, de 2003, del Ministerio de Hacienda, que por decreto Nº747, de 2009, de esa misma institución, que asciende a un 83% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Venegas.
+4.- Declárase que el señor Venegas deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Servicio Agrícola y Ganadero.
