@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº80 DE 2006, QUE CREA EL CONSEJO DEL FONDO DE EXPORTACIONES SILVOAGROPECUARIAS, REGULA SU FUNCIONAMIENTO Y FIJA NORMAS PARA APROBAR LOS PROYECTOS QUE POSTULEN PARA SER FINANCIADOS CON CARGO A DICHO FONDO
+Núm. 48.- Santiago, 3 de junio de 2009.- Visto: Lo dispuesto en los artículos 24 y 32 Nº6 de la Constitución Política de la República; Ley de Presupuestos de la Nación Nº20.314; DS Nº80 de 2006 y Nº82 de 2008, ambos del Ministerio de Agricultura; el decreto Nº25 de 2009, del Ministerio de Agricultura, y la resolución Nº1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+Que mediante decreto Nº80 de 2006, del Ministerio de Agricultura, se creó el Consejo del Fondo de Exportaciones Silvoagropecuarias, se reguló su funcionamiento y se fijaron normas para aprobar los proyectos que postulen para ser financiados con cargo a dicho Fondo.
+Que, a través del decreto Nº82 de 2008, del Ministerio de Agricultura, se modificó el antes señalado decreto Nº80, en el sentido de incorporar en dicho Consejo la participación de otros actores del sector público e introducirle modificaciones en su composición y funcionamiento.
+Que luego de la antedicha modificación, de todos modos se ha estimado conveniente y necesario que sea partícipe de él también una parte del sector público especializado en las materias propias del referido Consejo, ello siempre con miras a mejorar su actuación y funcionamiento.
+Decreto:
