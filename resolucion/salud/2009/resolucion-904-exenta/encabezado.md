@@ -1,0 +1,8 @@
+AUTORIZA LA COMERCIALIZACIÓN DE LOS PRODUCTOS DE TABACO QUE INDICA
+Núm. 904 exenta.- Santiago, 22 de octubre de 2009.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº1 de 2005 que fija el texto refundido, coordinado y sistematizado del decreto ley Nº2.763 de 1979 y de las leyes Nos 18.469 y 18.933; en el decreto supremo Nº136 de 2004 del Ministerio de Salud, Reglamento Orgánico de esta Secretaría de Estado; en el artículo 17 del decreto ley Nº828 de 1974; en la ley 19.419, modificada por la ley Nº20.105; en el artículo 90 del Código Sanitario aprobado por decreto con fuerza de ley Nº725 de 1967, del Ministerio de Salud; en el decreto supremo Nº69 de 2008 del Ministerio de Salud y lo establecido en la resolución Nº1.600 de 2008, de la Contraloría General de la República, dicto la siguiente
+Considerando:
+1º Que, mediante la resolución exenta Nº517 de 2009, del Ministerio de Salud, se procedió a autorizar la comercialización de los productos de tabaco indicados, de acuerdo a lo establecido en la letra d) del artículo 17 del decreto ley Nº828 de 1974.
+2º Que, mediante las presentaciones de fecha 20 de abril y 7 de mayo de 2009 de la Compañía Fulgoni Limitada, solicitó la autorización para comercializar las marcas de cigarrillos "Rabi Professional", "Rabi Ho", "Gold Carlo" y "Ruta 69".
+3º Que, el Director del Servicio de Impuestos Internos, mediante los oficios Nº2.233 de fecha 6 de julio y 3 de septiembre respectivamente, ambos de 2009, ha informado a este Ministerio que no existen inconvenientes para que el Ministerio de Salud incluya en la lista de cigarrillos que pueden ser comercializados en el país las marcas "Rabi Professional", "Rabi Ho", "Gold Carlo" y "Ruta 69".
+4º Que, por lo anterior:
+Resuelvo:
