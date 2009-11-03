@@ -1,0 +1,9 @@
+REGLAMENTA LOS CONTENIDOS Y FORMA DE EJECUCIÓN DEL PROGRAMA DE FOMENTO A LA CALIDAD DE LA FORMACIÓN INICIAL DE DOCENTES PARA EL AÑO 2009
+Núm. 96.- Santiago, 27 de marzo de 2009.- Considerando:
+Que, es un deber del Estado velar porque todos los habitantes del país tengan acceso a una educación de calidad y fomentar el desarrollo de ésta en todos los niveles.
+Que, el fortalecimiento de la formación inicial docente que imparten las instituciones de educación superior y la inserción profesional de los docentes que ingresan a su vida profesional, constituyen medidas trascendentes para alcanzar los logros de una educación de calidad.
+Que, en la ley Nº 20.314 de Presupuestos del sector público para el año 2009, asignación 09.01.04.24.03.604- Glosa 15, contempla el financiamiento para el Programa de Fomento a la Calidad de la Formación Inicial de Docentes para el año 2009, cuyo objetivo es desarrollar actividades destinadas al fortalecimiento de la formación inicial de los docentes y a apoyar su inserción profesional en los establecimientos educacionales subvencionados y aquellos regidos por el decreto ley Nº 3.166, de 1980.
+Que, por disponerlo la ley de presupuestos referida, es necesario regular el contenido y forma de ejecución del Programa de Fomento a la Calidad de la Formación Inicial de Docentes para el año 2009, para alcanzar sus objetivos, su financiamiento y los procedimientos necesarios para su desarrollo; y
+Visto: Lo dispuesto en la ley Nº 18.956, que reestructura el Ministerio de Educación; Ley Nº 20.314 de Presupuesto del Sector Público para el año 2009; lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, y resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
+Reglaméntanse los contenidos y forma de ejecución del Programa Fomento a la Calidad de la Formación Inicial de Docentes para el año 2009, de conformidad a las disposiciones del presente decreto.
