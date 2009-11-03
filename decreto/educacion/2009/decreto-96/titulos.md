@@ -1,0 +1,6 @@
+TÍTULO I "Aspectos generales"
+TÍTULO II "De la línea orientaciones curriculares y estándares para la formación inicial docente"
+TÍTULO III "De la línea evaluación diagnóstica para estudiantes de pedagogía"
+TÍTULO IV "De la línea apoyo al fortalecimiento y renovación de la formación de las carreras de Pedagogía que imparten las instituciones de educación superior"
+TÍTULO V "De la línea de apoyo a la inserción profesional de los docentes principiantes"
+TÍTULO VI "Disposiciones comunes"
