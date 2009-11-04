@@ -1,0 +1,3 @@
+OTORGA A LA EMPRESA ELÉCTRICA PILMAIQUÉN S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LA CENTRAL HIDROELÉCTRICA RUCATAYO EN LA REGIÓN DE LOS LAGOS, PROVINCIAS DE OSORNO Y RANCO, COMUNAS DE PUYEHUE Y RÍO BUENO
+Núm. 192.- Santiago, 13 de julio de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Nº3.814, de fecha 7 de julio de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº18.410.
+Decreto:
