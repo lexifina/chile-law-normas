@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- MICHELLE BACHELET JERIA, Presidenta de la República.- Francisco Vidal Salinas, Ministro de Defensa Nacional.- Edmundo Perez Yoma, Ministro del Interior.
+Lo que transcribo para su conocimiento.- Gonzalo Garcia Pino, Subsecretario de Guerra.
