@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Derecho Parlamentario y Teoría de la Legislación", la que podrá usar también el nombre de "Corporación de Derecho Parlamentario", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de abril y 24 de junio de 2009, otorgadas ante el Notario Público de Valparaíso, don Marcos Andrés Díaz León.
