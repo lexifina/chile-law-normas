@@ -1,0 +1,1 @@
+Artículo 5º Transitorio. Durante el año 2009 el proceso de selección de proyectos efectuado por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo tendrá como fecha de cierre el día 30 de noviembre de 2009.
