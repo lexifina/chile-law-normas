@@ -1,0 +1,4 @@
+AUTORIZA A LA CORPORACIÓN "EQUILIBRIO" CASA DE TRÁNSITO "HADEWIJCH" PARA REALIZAR COLECTA PÚBLICA REGIONAL
+Núm. 1.074 exenta.- Concepción, 21 de octubre de 2009.- Considerando: La carta fechada en octubre de 2009, de la Corporación "Equilibrio" Casa de Tránsito "Hadewijch" de Hualpén.
+Vistos: Lo dispuesto en la ley Nº10.262 de 1952; ley Nº16.436 de 1966, decreto del Ministerio del Interior Nº955 publicado en el Diario Oficial del 24 de junio de 1974; modificado por el decreto supremo del Ministerio del Interior Nº1.309, publicado en el Diario Oficial de 21 de septiembre de 1974; la facultad que me otorga el decreto supremo del Ministerio del Interior Nº969; publicado en el Diario Oficial de 22 de agosto de 1975; y lo señalado en la resolución Nº1.600/2008 de la Contraloría General de la República y lo establecido en el D.S. Nº1.377 de fecha noviembre de 2008 del Ministerio del Interior.
+Rsuelvo:
