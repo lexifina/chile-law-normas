@@ -1,0 +1,1 @@
+Por resolución exenta N° 3.593, de esta Subsecretaría, autorízase a MARCELINO GONZÁLEZ RIVERA para ampliar actividades pesqueras extractivas con la nave "Surmar I", en el área marítima comprendida entre la IV a IX Regiones, por fuera del área de reserva artesanal, con red de arrastre de fondo, sobre los siguientes recursos hidrobiológicos: Besugo y Alfonsino.
