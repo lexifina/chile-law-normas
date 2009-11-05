@@ -1,0 +1,2 @@
+1. Denomínase a contar de la fecha del presente decreto la obra pública fiscal "Puerto Terrestre Los Andes", de la siguiente manera: "Puerto Terrestre Los Andes General Director de Carabineros José Alejandro Bernales".
+2. Establécese, que todos los antecedentes existentes en decretos, resoluciones, contratos y demás documentos oficiales que digan relación con la singularización de la citada obra pública fiscal se entenderán referidos a la nueva denominación señalada en el número 1 anterior.
