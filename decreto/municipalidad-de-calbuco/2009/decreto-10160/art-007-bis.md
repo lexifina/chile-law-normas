@@ -1,0 +1,1 @@
+Artículo 7 bis: Para el caso de los kioscos, la Dirección de Obras Municipales construirá en los lugares que estime adecuados, y previa autorización del Concejo, kioscos aislados o agrupados, los cuales serán concesionados según el mismo procedimiento de los artículos 5, 6 y 7 anteriores, y se regirán, en todo aspecto, por esta misma ordenanza.
