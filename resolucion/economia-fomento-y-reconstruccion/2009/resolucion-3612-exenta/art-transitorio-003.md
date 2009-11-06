@@ -1,0 +1,1 @@
+Transitorio 3.- Los muestreos para la elaboración de CPS e INFA que hayan sido efectuados en una fecha anterior a la publicación de la presente resolución, se someterán a las exigencias establecidas en la resolución Nº 3.411, de 2006, de esta Subsecretaría, siempre que la respectiva INFA o CPS se presente hasta el 31 de diciembre de 2009.

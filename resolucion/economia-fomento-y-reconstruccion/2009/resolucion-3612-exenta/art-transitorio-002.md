@@ -1,0 +1,1 @@
+Transitorio 2.- La entrega de Sulfuro establecida para los centros de cultivo categoría 3, en los numerales 7.-, letra D, xi) y 14.-, letra D, ix), será exigible una vez que esta Subsecretaría establezca la metodología de análisis y sus límites de aceptabilidad, y la incorpore mediante modificación de la presente resolución.
