@@ -1,0 +1,1 @@
+Aclárese decreto exento de Justicia Nº 2.344, de 17 de junio de 2009 , en el sentido que donde se hace referencia a la aprobación de reforma estatutaria, se refiere al acto de concesión de personalidad jurídica de la entidad denominada "Fondo de Salud Nacional de los Trabajadores de la Asociación Chilena de Seguridad".
