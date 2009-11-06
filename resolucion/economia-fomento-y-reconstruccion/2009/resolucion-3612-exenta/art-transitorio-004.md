@@ -1,0 +1,1 @@
+Transitorio 4.- Para los efectos de lo señalado en el numeral 19.- de la presente resolución, los laboratorios que al momento de la publicación de la presente resolución se encuentran en proceso de acreditación ante el INN, se someterán a las exigencias establecidas en la resolución Nº 3.411, de 2006, de esta Subsecretaría.
