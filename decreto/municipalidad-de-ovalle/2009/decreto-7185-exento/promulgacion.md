@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, direcciones y departamentos municipales. H. Concejo Municipal.- Publíquese, archívase.- Marta Lobos Inzunza, Alcaldesa.- Claudio Rentería Larrondo, Secretario Municipal.
