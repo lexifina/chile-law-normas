@@ -1,1 +1,0 @@
-Artículo segundo: Déjanse sin efecto las autorizaciones para circular en días sábado en la tarde, domingo y festivos, respecto de los vehículos arrendados anteriormente y asignados a las mismas Fiscalías antes señaladas, dispuestas en los decretos exentos Nº 1.032 y Nº 1.630, ambos de 2003 y Nº 1.835, de 2006, todos del Ministerio del Interior.
