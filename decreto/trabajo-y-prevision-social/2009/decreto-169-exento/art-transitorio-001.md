@@ -1,0 +1,1 @@
+Artículo 1º. Mientras no se contemple en la planta de la Dirección General de Movilización Nacional el cargo de Jefe del Servicio de Bienestar, las referencias que este Reglamento hace a aquél se deberán entender efectuadas por el Encargado de la Sección de Bienestar Social del Depto. Recursos Humanos.
