@@ -1,0 +1,6 @@
+MODIFICA REGLAMENTO PARTICULAR DEL DEPARTAMENTO DE BIENESTAR DEL PODER JUDICIAL APROBADO POR D.S. Nº 105, DE 1996
+Núm. 172 exento.- Santiago, 11 de agosto de 2009.- Vistos: Lo dispuesto en el artículo 134 de la ley Nº 11.764; artículo 24 de la ley Nº 16.395; artículo único de la ley Nº17.538; artículo 13 de la ley Nº 17.590; D.L. Nº 1.438, de 1976; D.S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Considerando:
+La solicitud contenida en of.: 1 DB Nº37/2009, de fecha 24 de junio de 2009, del señor Hugo Dolmestch Urra, Ministro Excma. Corte Suprema, Presidente del Departamento de Bienestar del Poder Judicial, en el cual se solicita aprobar el proyecto de modificación del Reglamento Particular, aprobado por D.S. Nº 105, de 1996.
+El Ord Nº035886, de fecha 31 de julio de 2009, de la Superintendencia de Seguridad Social, en el cual se informa que no tiene observaciones que formular al proyecto de reglamento, toda vez que se ajusta a la normativa legal y reglamentaria vigente, y a las instrucciones impartidas sobre la materia,
+Decreto:
