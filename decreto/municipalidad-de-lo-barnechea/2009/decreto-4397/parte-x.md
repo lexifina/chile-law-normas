@@ -1,0 +1,3 @@
+1.- Rectifícase el decreto Nº 3.985 de fecha 2 de octubre de 2009 , que promulga la Modificación al Plan Regulador Comunal de Lo Barnechea signada como "MPRC-LB-11, artículos 34 y 35 del PRC de Lo Barnechea", en el sentido de reemplazar en los vistos, donde dice "artículo 2.1.13", debe decir "artículo 2.1.11".
+2.- El presente decreto rectificatorio se publicará de conformidad a lo dispuesto en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
+3.- En todo aquello que no ha sido modificado por el presente decreto, continuará vigente el decreto Nº 3.985 de fecha 2 de octubre de 2009.
