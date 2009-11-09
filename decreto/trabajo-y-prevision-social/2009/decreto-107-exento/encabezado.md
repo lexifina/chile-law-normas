@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIÓN AL DECRETO Nº 98, DE 1996, QUE CONTIENE EL REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD LLANQUIHUE CHILOÉ PALENA
+Núm. 107 exento.- Santiago, 15 de mayo de 2009.- Vistos: Lo dispuesto en las leyes Nºs 11.764 artículo 134; 16.395 artículo 24; 17.538 artículo único; en el D.S. Nº 28 de 1994, y el D.S. Nº 98 del año 1996, ambos del Ministerio del Trabajo y Previsión Social; lo acordado en la reunión del Consejo Administrativo de Bienestar, de fecha 24 de noviembre de 2008; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
