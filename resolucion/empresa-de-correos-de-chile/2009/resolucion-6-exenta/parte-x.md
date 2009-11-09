@@ -24,10 +24,8 @@ TARIFAS EXENTAS DE IVA NO INCLUYE DISTRIBUCIÓN A DOMICILIO SERVICIO DISTRIBUCI�
 b. ENVÍOS DESDE 10,50 KILOS HASTA 30 KILOS PRECIO: Precio Base + (Precio por kilo * Peso del Envío)
 VER DIARIO OFICIAL DE 19.12.2009, PÁGINA 14
 TARIFAS EXENTAS DE IVA NO INCLUYE DISTRIBUCIÓN A DOMICILIO SERVICIO DISTRIBUCIÓN A DOMICILIO $600
-2.- Para la XIV Región de Los Ríos y XV Región de Arica y Parinacota, se aplicarán las tarifas señaladas para la X Región de Los Lagos y I Región de Tarapacá, respectivamente, en los productos Ultracom Mercado Personas, Encomienda Estándar Terrestre y Encomienda Estándar Aérea cuando corresponda.
-3.- Servicios Adicionales:
-VER DIARIO OFICIAL DE 19.12.2009, PÁGINA 14
-Valores Exentos de IVA
+2.- NUMERAL DEROGADO
+3.- NUMERAL DEROGADO
 4.- Aplíquese, a contar del día 19 de enero de 2009, las tarifas fijadas en dólares de los Estados Unidos de Norteamérica, para el producto Encomienda Internacional, conforme se indica a continuación:
 VER DIARIO OFICIAL DE 19.12.2009, PÁGINA 14
 La conversión de las Tarifas fijadas en dólares de los Estados Unidos de Norteamérica a moneda nacional, se realizará sobre el valor del dólar del último día hábil del mes anterior al mes en que se realiza la imposición del envío.
