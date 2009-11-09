@@ -1,0 +1,1 @@
+Artículo 4º. Una vez publicado el decreto que aprueba el Servicio de Bienestar Social, habrá un plazo de 90 días en que no otorgarán beneficios, con el objeto de permitir la formación del fondo solidario.
