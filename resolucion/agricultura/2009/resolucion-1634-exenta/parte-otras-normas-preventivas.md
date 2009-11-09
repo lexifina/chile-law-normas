@@ -1,0 +1,4 @@
+OTRAS NORMAS PREVENTIVAS
+13. Los propietarios de las poblaciones ganaderas estacionadas permanentemente en zonas de pre y alta cordillera, deberán declarar sus dotaciones al Servicio, previo al inicio de la temporada de veranadas y solicitar la autorización de subida y bajada de animales durante la temporada de veranadas en la barrera de control.
+14. Los propietarios o encargados del ganado deberán denunciar cualquier sospecha de enfermedad o muerte en los animales a su cargo, en la oficina o puesto de control SAG más cercano o, en su defecto, en Carabineros de Chile.
+15. Los animales deberán ser trasladados al destino indicado en la autorización de bajada o FMA. El SAG podrá determinar restricción de movimiento para los animales que bajen de los campos de pastoreo cordillerano en el predio de destino, por el tiempo que determine, si así lo considera necesario.
