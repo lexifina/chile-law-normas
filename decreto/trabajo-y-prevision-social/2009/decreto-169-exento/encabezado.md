@@ -1,0 +1,4 @@
+CREA EL SERVICIO DE BIENESTAR DE LA DIRECCIÓN GENERAL DE MOVILIZACIÓN NACIONAL Y APRUEBA EL REGLAMENTO PARA EL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DE LA DIRECCIÓN GENERAL DE MOVILIZACIÓN NACIONAL
+Núm. 169 exento.- Santiago, 11 de agosto de 2009.- Vistos: Lo dispuesto en las leyes Nºs. 11.764 artículo 134; 16.395 artículo 24; 17.538 artículo único; DS Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social; DFL (Hda.) Nº29 artículo 117, de 2004; decreto (SEGPRES) Nº 19, de 2001; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
+Créase el Servicio de Bienestar de la Dirección General de Movilización Nacional y apruébase el siguiente Reglamento para el Servicio de Bienestar de los Funcionarios de la Dirección General de Movilización Nacional.
