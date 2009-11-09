@@ -1,0 +1,7 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL SERVICIO DE SALUD DE CHILOÉ
+Núm. 126 exento.- Santiago, 15 de junio de 2009.- Vistos: Lo dispuesto en las leyes Nºs. 11.764, artículo 134; 16.395, artículo 24, y 17.538, artículo único; en el decreto con fuerza de ley Nº 1 de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes Nº 18.469 y Nº 18.933, del Ministerio de Salud; en el decreto supremo Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social; la resolución exenta Nº 1.600 de 2008 de la Contraloría General de la República sobre Exención de Toma de Razón, y la facultad que me confiere el artículo 32, Nº 6, de la Constitución Política de la República de Chile,
+Considerando:
+La solicitud contenida en Ord. Nº 1056, de fecha 24 de abril de 2009, del Médico Director (S) del Servicio de Salud de Chiloé, en el cual se solicita aprobar el proyecto de Reglamento del Servicio de Bienestar del Personal del Servicio de Salud de Chiloé.
+El Ord. Nº 024676, de fecha 1º de junio de 2009, de la Superintendencia de Seguridad Social, en el cual se informa que no tiene observaciones que formular al nuevo proyecto de reglamento, toda vez que se ajusta a la normativa legal y reglamentaria vigente, y a las instrucciones impartidas por ese Servicio,
+Decreto:
+Apruébase el siguiente Reglamento del Servicio de Bienestar del Personal del Servicio de Salud de Chiloé, cuyo tenor es el siguiente:
