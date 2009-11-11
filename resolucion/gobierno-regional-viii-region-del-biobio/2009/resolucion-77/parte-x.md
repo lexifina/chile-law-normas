@@ -1,0 +1,3 @@
+1.- Promúlgase el Plan Regulador Comunal de Yumbel de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Planos PRCY - 01 - de Yumbel - Estación Yumbel, PRCRC - 02 - de Río Claro, PRCT - 03 de Tomeco y Plano PRCLA - 04 La Aguada, confeccionados a escala 1:5.000 por la Municipalidad de Yumbel, documentos que por la presente Resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Yumbel.
+2.- Publíquese la presente Resolución y el texto completo de la Ordenanza Local en el Diario Oficial de la República de Chile y archívense los planos en el Conservador de Bienes Raíces respectivo.
