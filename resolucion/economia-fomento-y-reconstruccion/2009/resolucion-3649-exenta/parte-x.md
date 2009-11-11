@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.649, de 2 de noviembre de 2009, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 207101079 presentada por MARIELA FABIOLA SANTANA GALLARDO y EDUARDO FREDY GUERRERO MANCILLA para instalar y operar un centro de cultivo ubicado en Estero Reloncaví, al oeste de Punta Barquillo, X Región.
