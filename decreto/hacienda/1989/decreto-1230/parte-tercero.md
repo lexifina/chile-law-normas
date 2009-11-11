@@ -158,14 +158,15 @@ energía eléctrica.
 15.Caleta Coloso Permanente Paso de personas y
 todo tipo de opera-
 ciones aduaneras.
-16.Sector Norte Permanente Paso de personas y
-Paso Jama Norte Operaciones
-23º13'S de importeción
-67º03'w de graneles gaseosos
-17.Sector Sur Permanente Paso de personas
-Paso Jama Sur y operaciones de
-23º13'S importación de
-67º03'W graneles gaseosos
+16.Sector Norte Permanente Paso de personas e
+importación, exportación
+Paso Jama Norte y tránsito de graneles
+23º13'S líquidos y gaseosos
+67º03'w
+17.Sector Sur Permanente Paso de personas e
+Paso Jama Sur importación, exportación
+23º13'S y tránsito de graneles
+67º03'W líquidos y gaseosos
 E. SUJETOS A LA JURISDICCION DE LA ADUANA DE CHAÑARAL:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Barquito Permanente Paso de personas y
@@ -370,10 +371,10 @@ Independencia y todo tipo de
 Piuquenes operaciones de admisión
 33º36'S y salida temporal de
 69º52'W mercancías por turistas.
-5.Paso Cajón del Maipo Permanente Paso de personas y
-34º14'S operaciones de
-69º48'W importación de graneles
-gaseosos.
+5.Paso Cajón del Maipo Permanente Paso de personas e
+34º14'S importación, exportación
+69º48'W y tránsito de graneles
+líquidos y gaseosos
 K. SUJETOS A LA JURISDICCION DE LA ADUANA DE TALCAHUANO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Aeródromo General Ocasional Paso de personas
