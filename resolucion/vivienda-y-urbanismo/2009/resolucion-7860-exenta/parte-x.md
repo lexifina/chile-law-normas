@@ -1,0 +1,1 @@
+1. Déjase sin efecto la resolución exenta N° 6.927 (V. y U.), de fecha 30 de septiembre de 2009, que otorga subsidio habitacional del Programa Fondo Solidario de Vivienda para la Sra. Nelly Figueroa Angulo, RUT N° 1.866.858-0.
