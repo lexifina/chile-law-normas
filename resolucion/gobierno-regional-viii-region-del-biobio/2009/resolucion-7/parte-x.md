@@ -1,0 +1,2 @@
+Promúlgase el Plan Regulador Comunal de Cañete de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano PRCCÑ-01 confeccionado a escala 1:5.000 por la Municipalidad de Cañete, documentos que por la presente resolución se aprueban.
+Los interesados podrán consultar y/o adquirir los antecedentes que conforman el presente Plan Regulador Comunal en la Municipalidad de Cañete.
