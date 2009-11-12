@@ -1,0 +1,2 @@
+ARTÍCULO 29 Accesos vehiculares
+Las rampas de acceso y salida de estacionamientos situados a distinto nivel de la calzada, deberán considerar dentro del terreno a partir de la línea oficial, un tramo horizontal, a nivel de acera, de una longitud no inferior a 2,5m, eximiéndose de tal exigencia cuando las rampas de acceso tengan una proporción igual o inferior a 1:5. En el evento de utilizar montacargas deberá contemplar de igual forma la longitud señalada, a fin de no entorpecer el flujo peatonal de la acera.

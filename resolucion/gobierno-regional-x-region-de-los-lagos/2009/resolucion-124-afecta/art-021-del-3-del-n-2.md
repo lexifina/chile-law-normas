@@ -1,0 +1,2 @@
+ARTÍCULO 21 Incentivo a la creación de áreas verdes
+Cuando el desarrollo de un proyecto proponga constituir un Área Verde Pública, cuya superficie exceda el cumplimiento de las cesiones establecidas en el Art. 2.2.5. de la O.G.U.C., se podrá compensar la parte edificable del terreno a través del aumento de la densidad bruta máxima por zona, en 4 unidades (hab/há) por cada 500m2 de excedente de áreas verdes.

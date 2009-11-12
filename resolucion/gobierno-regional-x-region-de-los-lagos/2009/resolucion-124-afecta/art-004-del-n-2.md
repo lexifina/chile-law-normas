@@ -1,0 +1,1 @@
+Artículo 4º.- Deróguese la Resolución Nº 06, del 08 de Marzo de 1990, que aprobó el Plan Regulador Comunal de Puerto Montt y todas sus modificaciones posteriores, aprobado por Resolución Nº 08, del 09.10.1989, de la SEREMI MINVU X Región de Los Lagos.

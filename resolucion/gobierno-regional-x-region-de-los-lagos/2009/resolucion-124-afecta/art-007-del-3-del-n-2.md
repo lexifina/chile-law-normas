@@ -1,0 +1,3 @@
+ARTÍCULO 7 Uso de Suelo Residencial
+El Uso de Suelo Residencial, define dentro de la vivienda el tipo unifamiliar y el tipo colectivo.
+Las actividades complementarias a la vivienda, como pequeños comercios, industrias artesanales o el ejercicio de una actividad profesional, definidas en la O.G.U.C., no podrán superar el 25% de la superficie edificada total, a excepción de Viviendas Económicas y las Zonas Residenciales Existentes (RE), donde este porcentaje llegará al 50%. Cuando estas actividades sobrepasen dicho porcentaje, deberán ser concordantes con los Usos de Suelo establecidos para cada zona del PRC-PMO.

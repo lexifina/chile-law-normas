@@ -1,0 +1,4 @@
+ARTÍCULO 2 Generalidades
+El presente Plan Regulador Comunal de Puerto Montt, en adelante PRC-PMO, viene a derogar y reemplazar el Plan Regulador Comunal aprobado el 08 de marzo de 1990, mediante Resolución Nº06 de la Secretaría Regional Ministerial de X Región de Los Lagos y publicado en el Diario Oficial del 23 de mayo de 1990, así como sus posteriores enmiendas y modificaciones.
+La presente Ordenanza Local, en adelante O.L., tiene por objeto establecer normas referentes al límite urbano, zonificación, usos del suelo, subdivisión predial, edificación, urbanización y vialidad que deberán observarse dentro del área territorial del PRC-PMO, graficada en los planos PRC-PMO-C-01, PRC-PMO-C-02, PRC-PMO-C-03 y PRC-PMO-G-01, PRC-PMO-G-02 y PRC-PMO-G-03.
+Todos los documentos del expediente conforman una sola unidad y deben interpretarse conjuntamente para su correcta aplicación, dentro de los límites del PRC-PMO.
