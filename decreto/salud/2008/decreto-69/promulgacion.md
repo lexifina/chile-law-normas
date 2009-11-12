@@ -1,1 +1,0 @@
-Anótese, tómese razón y publíquese.- Michelle Bachelet Jeria, Presidenta de la República.- María Soledad Barría Iroume, Ministra de Salud.- Hugo Lavados Montes, Ministro de Economía, Fomento y Reconstrucción.
