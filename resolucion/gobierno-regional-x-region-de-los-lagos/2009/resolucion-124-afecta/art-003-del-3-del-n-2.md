@@ -1,0 +1,2 @@
+ARTÍCULO 3 Precisión del Instrumento: Planos Seccionales
+Sin perjuicio de las normas y características contenidas en el PRC-PMO, las urbanizaciones, loteos, subdivisiones, fusiones, edificaciones, proyectos y obras en general deberán atenerse a lo que establezcan los Planos Seccionales, según corresponda, que apruebe la Municipalidad de Puerto Montt, a fin de precisar la aplicación del PRC-PMO, en aquellas áreas que fuere necesario, conforme a lo establecido en los Art. 2.1.14. de la Ordenanza General de Urbanismo y Construcciones (O.G.U.C.).

@@ -1,0 +1,2 @@
+ARTÍCULO 4 Usos de Suelo y entrega de patentes
+El Director de Obras verificará que las actividades desarrolladas en cada propiedad y su edificación sean efectivamente concordantes con los Usos de Suelo correspondientes en cuanto a sus características funcionales e impactos ambientales y urbanos, y no sólo a la denominación bajo la cual sean presentadas. Para este fin, la D.O.M. deberá guiarse por lo establecido en la O.G.U.C. y en la presente O.L., especialmente en lo indicado en las normas generales y específicas sobre Usos de Suelo.
