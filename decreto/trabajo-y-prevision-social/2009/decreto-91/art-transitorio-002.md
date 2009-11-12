@@ -1,0 +1,1 @@
+Artículo 2° transitorio: Durante los seis primeros meses se entenderá que tienen un bajo índice de empleabilidad aquellos trabajadores que hayan recibido beneficios inferiores al valor superior del primer mes de acuerdo al artículo 25 de la ley 19.728.
