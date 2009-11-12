@@ -1,0 +1,2 @@
+ARTÍCULO 6 Usos de Suelo sólo existentes
+Cuando un Uso de Suelo se permita con el requisito de ser sólo existente, las edificaciones sólo podrán considerar obras de demolición, mantención, alteración, reparación, reconstrucción y/o ampliación de su volumen construido, dentro del predio registrado con tal destino, respetando todas las normas específicas de acuerdo a la zona del PRC-PMO que corresponda.

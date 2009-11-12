@@ -1,0 +1,2 @@
+ARTÍCULO 15 Adosamientos
+En los proyectos destinados a uso Actividades Productivas ubicados en zonas donde se permitan sólo del tipo calificadas como inofensivas, se autorizará el adosamiento de aquellos recintos destinados a oficinas, servicios higiénicos y otros similares que no causen molestias a las propiedades colindantes. En el caso de los proyectos destinados a uso Actividades Productivas ubicados en zonas donde se permitan del tipo molestas, no se permitirá el adosamiento.
