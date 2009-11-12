@@ -1,0 +1,4 @@
+1.- Apruébese el Plan Regulador Comunal de San Pablo, Comuna de San Pablo, Provincia de Osorno, documento elaborado por la I. Municipalidad de San Pablo;
+2.- El texto del decreto que promulga el Plan Regulador Comunal de la Comuna de San Pablo, que se aprueba en el punto anterior, es el siguiente:
+Apruébese: En forma unánime el "Plan Regulador Comunal de San Pablo", de acuerdo a lo acordado en la Sesión Ordinaria Nº 25, del 13 de agosto de 2009, del Concejo Municipal de San Pablo.
+3.- Posterior a la publicación de la presente resolución en el Diario Oficial, la I. Municipalidad de San Pablo publicará un extracto de la presente resolución en algún periódico de los de mayor circulación en la comuna. Asimismo, deberá archivar en el Conservador de Bienes Raíces de la comuna los planos que contienen la proposición aprobada.
