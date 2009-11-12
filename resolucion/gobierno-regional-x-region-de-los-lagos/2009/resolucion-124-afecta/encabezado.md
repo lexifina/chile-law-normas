@@ -1,0 +1,8 @@
+APRUEBA ACTUALIZACIÓN PLAN REGULADOR DE PUERTO MONTT
+Núm. 124 afecta.- Puerto Montt, 20 de octubre de 2009.- Vistos:
+a) El oficio Nº 006916, de fecha 01/09/2009, de la Contraloría Regional de Los Lagos, que devuelve sin tramitar la Res. Afecta Nº 95/2009, de este Gobierno Regional, que aprueba la Actualización del Plano Regulador de Puerto Montt, por las razones que allí se indican;
+b) El Decreto Exento Nº 9361, de fecha 02/10/2009, de la I. Municipalidad de Puerto Montt, por el cual se promulga la Actualización del Plan Regulador Comunal de Puerto Montt;
+c) La Resolución Exenta Nº 1198, de fecha 18/08/2009, de la Seremi de Vivienda y Urbanismo, por la cual aprueba Informe Técnico complementario, de fecha 14/08/2009, que informa que la proposición de Actualización del Plano Regulador Comunal de Puerto Montt, se ajusta a lo señalado en la Ordenanza General de Urbanismo y Construcción;
+d) El Certificado Nº 137, de 08/10/09 del Secretario Ejecutivo del CORE, que informa que en la sesión ordinaria Nº 19, celebrada con fecha 07/10/09, el Consejo Regional de Los Lagos, aprobó la versión final del expediente completo de la Actualización al Plan Regulador Comunal de Puerto Montt;
+e) Lo dispuesto en los arts. 43, 44, 45 y 46 del DFL Nº 458 (V y U) de 1976, Ley General de Urbanismo y Construcciones; lo señalado en los arts. 2.1.7 y 2.1.13 de la Ordenanza General de Urbanismo y Construcciones aprobada por D.S. Nº 47 (V y U) de 1992; lo establecido en los arts. 24 letra "o" y 36 letra "c" de la Ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y en la Res. Nº 1600/2008, de la Contraloría General de la República y el D.S. 070 del 04 de enero de 2008 de Interior, que me designa como Intendente Regional.
+Resuelvo:

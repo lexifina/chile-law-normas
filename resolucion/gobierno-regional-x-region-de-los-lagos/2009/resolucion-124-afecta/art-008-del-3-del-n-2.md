@@ -1,0 +1,4 @@
+ARTÍCULO 8 Uso de Suelo Actividades Productivas
+La calificación que contempla la O.G.U.C. para los "Establecimientos Industriales y Bodegaje" en función a los riesgos que pudieran causar, serán otorgadas por la Secretaría Regional Ministerial de Salud de la Región de Los Lagos. Dicha calificación deberá ser obtenida por el interesado, antes de solicitar el respectivo permiso de edificación o patente, y de acuerdo a esta calificación, podrán o no ubicarse dentro del Límite Urbano, atendiendo a las normas específicas de cada zona.
+Las Actividades Productivas calificadas como molestas, podrán localizarse en las zonas exclusivas para la industria de este tipo determinadas en las normas específicas por zona del PRC-PMO.
+Las Actividades Productivas calificadas como peligrosas, insalubres o contaminantes, no podrán localizarse dentro del Límite Urbano.
