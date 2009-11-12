@@ -1,0 +1,1 @@
+Artículo 1° transitorio: Mientras entra en operación la Bolsa Nacional de Empleo, la información recibida con motivo del artículo 6° de este Reglamento, será administrada de manera transitoria por el Servicio Nacional de Capacitación y Empleo.
