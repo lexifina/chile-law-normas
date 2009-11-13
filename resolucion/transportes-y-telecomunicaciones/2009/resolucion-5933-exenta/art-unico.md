@@ -1,0 +1,3 @@
+Artículo único: Modifícase la resolución N° 4.249, de 2009, de la Subsecretaría de Telecomunicaciones, en el sentido que se indica a continuación:
+En el artículo 9°, reemplácese donde dice: "...hasta 10 días corridos contados desde la publicación de esta resolución...", por la frase "...hasta el 20 de noviembre de 2009...".
+En el artículo 13°, reemplácese la frase "Los acuerdos que alcance el Comité deberán ser adoptados por unanimidad y formalizados por la Subsecretaría. En caso de no alcanzar unanimidad en las decisiones,...", por la siguiente "Las determinaciones que alcance el Comité deberán ser adoptadas por acuerdo y formalizadas por la Subsecretaría. En caso de no alcanzar acuerdo en las decisiones,...".
