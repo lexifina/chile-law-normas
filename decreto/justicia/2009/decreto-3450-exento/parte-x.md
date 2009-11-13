@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo y Difusión Turística de la Patagonia Chilena", que podrá usar también el nombre de "O.N.G. Corporación Anfitrión", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de septiembre de 2008 y 8 de abril de 2009, otorgadas ante los Notarios Públicos de Puerto Montt, doña Carmen Raquel Ojeda Cáceres, la primera, y doña Viviana Nicole Segura Donoso, suplente de la titular doña Carmen Raquel Ojeda Cáceres, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
