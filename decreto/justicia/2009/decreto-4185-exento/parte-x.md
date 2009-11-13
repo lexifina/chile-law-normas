@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Deportistas por un Sueño", que también podrá usar el nombre de "Deportistas por un Sueño" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de junio y 12 de agosto de 2009, ambas otorgadas ante el Notario Público de San Miguel, don Martín Vásquez Cordero.
