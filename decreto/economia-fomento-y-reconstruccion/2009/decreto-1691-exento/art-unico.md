@@ -1,0 +1,1 @@
+Artículo único: Se modifica el decreto exento Nº 1.392, de fecha 14 de septiembre de 2009, del Ministerio de Economía, Fomento y Reconstrucción , en el sentido de reemplazar al tercer subrogante de la Secretaría Regional Ministerial de Economía, Fomento y Reconstrucción de la Región de Atacama, por don Néstor Leonel Lloyd Márquez, Director Regional del Servicio Nacional de Pesca.
