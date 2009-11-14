@@ -1,0 +1,9 @@
+Tribunal Constitucional
+Proyecto de ley, que Modifica el Estatuto Orgánico de la Corporación Nacional del Cobre de Chile (CODELCO) y las normas sobre disposición de sus pertenencias mineras
+(Boletín Nº 4901-08)
+El Secretario del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal, ejerciera el control de constitucionalidad respecto del artículo único y de los artículos primero a noveno transitorios del mismo; y que por sentencia de 27 de octubre de 2009 en los autos Rol Nº 1.509-09-CPR.
+Declaró:
+1. Que la primera parte del inciso segundo del artículo 8º C, que se incorpora en el número 5) del Artículo 1º del proyecto remitido, desde "La remoción de los directores designados" hasta "funciones que le correspondan en virtud de su cargo.", es constitucional, en el entendido que el hecho de que la Corte de Apelaciones de Santiago resuelva la remoción en única instancia lo es sin perjuicio de la procedencia de las demás acciones y vías de impugnación que tienen su fuente en la Carta Fundamental.
+2. Que la segunda parte del inciso segundo del artículo 8º C, que se incorpora en el número 5) del Artículo 1º del proyecto en análisis, desde "Una vez ejecutoriado el fallo" hasta "responsabilidad civil o penal que fuere procedente.", es constitucional, en el entendido que, en materia penal, la remisión de los antecedentes debe hacerse al Ministerio Público, para que éste proceda de conformidad a sus atribuciones constitucionales.
+3. Que este Tribunal no emite pronunciamiento sobre los incisos primero, tercero y cuarto del artículo 8º C, que se incorpora en el número 5) del Artículo 1º del proyecto en estudio, toda vez que dichas disposiciones no versan sobre materias propias de ley orgánica constitucional.
+Santiago, 27 de octubre de 2009.- Marta de la Fuente Olguín, Secretario Suplente.
