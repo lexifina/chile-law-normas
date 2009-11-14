@@ -1,0 +1,3 @@
+AMPLÍA LISTA DE PERITOS PARA LA VIII REGIÓN DEL BÍO BÍO
+Núm. 1.221 exento.- Santiago, 4 de noviembre de 2009.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del decreto ley Nº 2.186, de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo de Hacienda Nº 692, de 1978; el Nº 20 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; el oficio Ord. Jur. Nº 2.031, de 20 de octubre de 2009, del señor Intendente de la VIII Región del Bío Bío.
+Decreto:
