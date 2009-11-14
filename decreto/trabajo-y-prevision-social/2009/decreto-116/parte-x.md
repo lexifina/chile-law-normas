@@ -1,0 +1,1 @@
+Declárase vacante el cargo de Secretario Regional Ministerial, grado 5° de la EUS, de la Planta Directivos de la Subsecretaría del Trabajo, con desempeño en la Región de Magallanes y la Antártica Chilena, que servía la Sra. Maritza Oyarzo Quilahuilque, RUT 14.005.960-9, a contar del 12 de septiembre de 2009.
