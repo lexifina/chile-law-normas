@@ -1,0 +1,4 @@
+MODIFICA MEDIDA DE SALVAGUARDIA PROVISIONAL QUE SEÑALA
+Núm. 1.267 exento.- Santiago, 12 de noviembre de 2009.- Vistos: el oficio reservado N° CD 198, del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, de 3 de noviembre de 2009, el acta de la sesión N° 313 de la misma Comisión celebrada con fecha 27 de octubre de 2009, y sus antecedentes; y
+Teniendo presente: lo dispuesto en el artículo 9 del Decreto con Fuerza de Ley, DFL N° 31 de 2005, que aprueba el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.525; el Decreto Supremo N° 909, del Ministerio de Hacienda, de 1999; el N° 1 de la Parte VI del artículo primero del Decreto Supremo N° 19, del Ministerio Secretaría General de la Presidencia de la República, de 2001; y la resolución N° 1.600, de 2008, de la Contraloría General de la República, dicto el siguiente
+Decreto:
