@@ -1,0 +1,1 @@
+Modifícase el decreto exento de Hacienda Nº 1.111, de 13 de octubre de 2009, en el sentido de establecer que las fechas de funcionamiento de la Feria Internacional 24ª Conferencia Cartográfica Internacional "ICC 2009", a que se refiere dicho decreto, serán desde los días 15 al 21 de noviembre de 2009, y no aquellas fechas que indica el aludido decreto.
