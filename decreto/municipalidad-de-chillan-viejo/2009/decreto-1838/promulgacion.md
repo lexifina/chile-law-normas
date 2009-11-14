@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese, remítase copia al Juzgado de Policía Local, y transcríbase a todas las unidades municipales, archívese.- Felipe Aylwin Lagos, Alcalde.- Francisco Fuenzalida Valdés, Secretario Municipal.
