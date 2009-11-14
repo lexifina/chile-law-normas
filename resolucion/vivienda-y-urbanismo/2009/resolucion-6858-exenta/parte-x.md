@@ -1,4 +1,4 @@
-1°.- Déjase sin efecto la resolución exenta N° 5.699, de fecha 12 de agosto de 2009 , que llama a concurso en condiciones especiales para operaciones de adquisición de viviendas nuevas del Fondo Solidario de Vivienda Capítulo Segundo.
+1°.- Déjase sin efecto la resolución exenta N° 5.699, de fecha 12 de agosto de 2009, que llama a concurso en condiciones especiales para operaciones de adquisición de viviendas nuevas del Fondo Solidario de Vivienda Capítulo Segundo.
 2°.- Llámase a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales correspondientes al Capítulo Segundo del Programa Fondo Solidario de Vivienda, para operaciones de adquisición de viviendas nuevas, en las Regiones de Arica y Parinacota, Coquimbo, Valparaíso, L. Bernardo O'Higgins, Maule, Bío Bío, Araucanía, de Los Ríos, de Los Lagos, Magallanes y la Antártica Chilena y Metropolitana.
 3°. - Las operaciones de adquisición de vivienda que participen del presente concurso deberán ser ingresadas, por cada Entidad de Gestión Inmobiliaria Social (EGIS), mediante el sistema computacional RUKAN, el que generará una acreditación de la fecha y hora de la incorporación de la operación, reservando los recursos correspondientes. El sistema podrá permitir el ingreso de operaciones por sobre un 10% del monto asignado a cada región para el presente llamado a concurso, las que sólo serán atendidas en la medida que queden cupos disponibles por la exclusión de operaciones que ocupen un lugar preferente y no cumplan con los requisitos exigidos.
 4°.- Las operaciones correspondientes a las Regiones de Arica y Parinacota, Coquimbo, Valparaíso, L. B. O'Higgins y Metropolitana, podrán ingresar al sistema computacional RUKAN a partir del día 5 de octubre hasta el 30 de octubre del año 2009.
@@ -10,18 +10,17 @@ En ambos casos, el horario de ingreso para las operaciones en el sistema computa
 El horario de funcionamiento para conocer y probar este módulo en el sistema computacional RUKAN será de 9:00 hrs. a 18:00 hrs.
 8°.- Los recursos dispuestos para cada Región, para la selección de subsidios a otorgar para la adquisición de viviendas, según lo establecido en la presente resolución, serán los siguientes:
 Región Total UF
-Arica Parinacota 3.684
-Coquimbo 65.200
-Valparaíso 179.000
-L.B. O'Higgins 187.050
-Maule 173.650
-Bío Bío 296.800
-Araucanía 101.580
-De Los Ríos 10.758
-De Los Lagos 210.730
-Magallanes 20.432
-Metropolitana 684.531
-TOTAL 1.933.415
+Coquimbo 34.280
+Valparaíso 196.808
+L.B. O'Higgins 152.348
+Maule 190.960
+Bío Bío 269.636
+Araucanía 74.226
+De Los Ríos 11.505
+De Los Lagos 96.912
+Magallanes 9.496
+Metropolitana 739.516
+TOTAL 1.775.687
 El número de seleccionados en el país alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos anteriormente, incluidos sus respectivos servicios de asistencia técnica y subsidio diferenciado a la localización, si corresponde.
 9°.- Podrán participar operaciones de adquisición de vivienda cuya recepción definitiva otorgada por la Dirección de Obras Municipales correspondiente se haya efectuado con menos de dos años de anterioridad a la fecha de su ingreso al Banco de Proyectos.
 Las viviendas no podrán tener transferencias anteriores, lo cual deberá acreditarse con copia de la inscripción de dominio vigente de la vivienda.
