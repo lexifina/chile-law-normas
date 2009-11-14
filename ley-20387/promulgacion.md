@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 22 de octubre de 2009.- MICHELLE BACHELET JERIA, Presidenta de la República.- Edmundo Pérez Yoma, Ministro del Interior.- Andrés Velasco Brañes, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Mahmud Aleuy Peña y Lillo, Subsecretario de Desarrollo Regional y Administrativo.
