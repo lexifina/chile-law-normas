@@ -20,7 +20,7 @@ Cargo : Profesional
 Grado : 12 E.U.
 Fecha inicio : 20/10/2009
 Función : Tesorero Regional Subrogante
-Nombre : Roberto Carlos Viveros
+Nombre : Roberto Carlos Riveros
 Sotomayor
 Rut : 12.969.893-4
 Ubicación : Octava Región - Regional de
