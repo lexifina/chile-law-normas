@@ -1,0 +1,1 @@
+Artículo 1°.- Las modificaciones introducidas por la presente ley comenzarán a regir el primer día del mes siguiente a aquél en el cual se cumplan noventa días desde su publicación en el Diario Oficial.
