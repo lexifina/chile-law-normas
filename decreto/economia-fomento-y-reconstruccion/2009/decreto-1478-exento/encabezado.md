@@ -1,0 +1,7 @@
+DEROGA DECRETO Nº 594 EXENTO, DE 2006, Y ASIGNA Y AUTORIZA CIRCULACIÓN DEL VEHÍCULO QUE INDICA DEL SERVICIO DE COOPERACIÓN TÉCNICA
+Núm. 1.478 exento.- Santiago, 7 de octubre de 2009.- Vistos: El D.L. Nº 799 de 1974 y sus modificaciones; decreto Nº 19 de 2001, de la Secretaría General de la Presidencia; resolución Nº 1.600 de 2008, de la Contraloría General de la República; la circular Nº 26/2003 de los Ministerios de Hacienda e Interior, y antecedentes que se acompañan,
+Considerando:
+Que, con fecha 4 de febrero de 2008 el Directorio del Servicio de Cooperación Técnica, por acuerdo 1.326, designó como nuevo Gerente General a doña Cristina Paz Orellana Quezada, en reemplazo de don Mario Ossandón Cañas.
+Que, por decreto exento Nº 594/2006 de Economía, se asignó para uso privativo del Gerente General de la fecha, don Mario Ossandón Cañas, el vehículo Automóvil Marca Subaru, Placa Única VR.9000-8, el cual se hace necesario derogar.
+Que, el Servicio de Cooperación Técnica (SERCOTEC), ha solicitado asignar un vehículo para uso privativo de doña Cristina Paz Orellana Quezada, Gerente General, autorizándola para circular en días sábado en la tarde, domingo y festivos, exento del uso del disco fiscal, sin restricciones de horarios y, además, para ser estacionado en el domicilio particular de la autoridad citada y en el domicilio particular del conductor titular de éste, en las labores que le son propias de acuerdo al cargo que representa,
+Decreto:
