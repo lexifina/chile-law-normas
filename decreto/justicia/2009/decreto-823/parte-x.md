@@ -1,0 +1,2 @@
+1.- Nómbrase a don Eduardo Enrique Salazar Castillo (RUN Nº 11.647.091-8), como Síndico Privado de Quiebras, para que ejerza sus funciones en la Región Metropolitana; IV Región de Coquimbo; V Región de Valparaíso; VI Región del Libertador General Bernardo O'Higgins; VII Región del Maule y VIII Región del Bío Bío.
+2.- Inclúyase en la Tercera Nómina Nacional de Síndicos, fijada por decreto Nº 1.071, de 10 de noviembre de 1983 , a don Eduardo Enrique Salazar Castillo.
