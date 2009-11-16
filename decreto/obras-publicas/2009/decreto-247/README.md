@@ -1,0 +1,6 @@
+# Decreto 247 de 2009, Ministerio de Obras Públicas: AMPLIACIÓN DE CONCESIÓN DE SERVICIOS SANITARIOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1008043&idVersion=2009-11-16>
+- Date: 2009-11-16 (LeyChile (BCN), versión «Única» vigente desde el 16 de noviembre de 2009 (2009-11-16); publicada en el Diario Oficial el 16 de noviembre de 2009, promulgada el 9 de septiembre de 2009)
+- Text layer: html
+- Units: full text (no article headings found)
