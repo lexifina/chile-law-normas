@@ -1,0 +1,3 @@
+I. Rectifíquese decreto exento Nº2.454, de la Ilustre Municipalidad de Rancagua, de fecha 7 de octubre del año 2009 , tanto en su Considerando 5º, como en el Punto I de su parte resolutiva, señalándose, de manera correcta, que el deslinde Poniente de la franja de terreno que se expropia para los efectos allí indicados, es el siguiente: Poniente: en 125,89 metros, aproximadamente, con lote Nº62.
+II. Publíquese en extracto el presente decreto, de acuerdo a lo previsto en el artículo 7º del decreto ley Nº2.186 de 1978.
+III. Téngase presente para los efectos de la anotación al margen de la inscripción de dominio respectiva del inmueble que se expropia, ordenada en el resuelvo VII del decreto exento Nº2.454 de este Municipio.
