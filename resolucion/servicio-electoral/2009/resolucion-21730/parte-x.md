@@ -1,0 +1,2 @@
+1. Modifícase el Anexo 10 de la resolución Nº O-21.454 de 19/10/2009 , en el sentido de establecer las Mesas Receptoras de Sufragios que deberán escrutar los Colegios Escrutadores 1023 y 1024 de Puerto Montt, 1013 de Castro y 1019 de Chaitén, para las Elecciones Presidencial y Parlamentarias que se realizarán el domingo 13 de diciembre de 2009.
+2. Las Mesas Receptoras de Sufragios que escrutará cada uno de los Colegios señalados, se acompaña en anexo que es parte integrante de esta resolución.
