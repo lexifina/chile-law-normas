@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al inmueble Casa del Escritor, ubicado en la calle Almirante Simpson Nº 07 de la comuna de Providencia, Región Metropolitana de Santiago.
+El área protegida tiene una superficie aproximada de 320,10 m², como se grafica en el polígono con las letras A-B-C-D-A, del plano adjunto, que forma parte del presente decreto.
