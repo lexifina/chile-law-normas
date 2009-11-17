@@ -1,0 +1,2 @@
+Artículo transitorio: La modificación al artículo 80 del Capítulo Segundo del D.S. Nº 174 (V. y U.), de 2005, dispuesta por el presente decreto, regirá desde la fecha de su publicación en el Diario Oficial, pudiendo aplicarse a beneficiarios de llamados efectuados con anterioridad a su vigencia, por ser más favorable para ellos, en cuyo caso sólo se aplicará a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
+Por razones de urgencia, la Contraloría General de la República se servirá tomar razón del presente decreto en el plazo de 5 días.
