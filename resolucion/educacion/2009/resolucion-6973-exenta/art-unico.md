@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de GRAN OFICIAL a los folcloristas don ELEODORO CAMPOS SEPÚLVEDA y don MARCIAL CAMPOS SEPÚLVEDA, integrantes del Dúo "Los Hermanos Campos", en reconocimiento a la importante labor de incremento y difusión de nuestro folclor, en sus diversas expresiones.
