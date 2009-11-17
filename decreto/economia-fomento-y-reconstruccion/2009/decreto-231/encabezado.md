@@ -1,0 +1,4 @@
+NOMBRA MIEMBRO TITULAR DEL TRIBUNAL DE PROPIEDAD INDUSTRIAL
+Núm. 231.- Santiago, 2 de septiembre de 2009.- Visto: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en el Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 29 de 2004, del Ministerio de Hacienda; en la ley Nº 19.039, especialmente en su artículo 17º bis C; en el Oficio Nº 4083, de 17 de junio de 2009, de la Excma. Corte Suprema; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en los demás antecedentes que se han tenido a la vista.
+Considerando: Que, mediante el oficio referido en los Visto, la Excma. Corte Suprema ha comunicado la formación de la terna para proveer el cargo de miembro titular del Tribunal de Propiedad Industrial.
+Decreto:
