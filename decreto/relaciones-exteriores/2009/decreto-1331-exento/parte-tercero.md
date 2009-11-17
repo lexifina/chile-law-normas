@@ -1,1 +1,0 @@
-Tercero: Déjese sin efecto a contar de la fecha de la total tramitación de este decreto, el orden de subrogación del Director General de Relaciones Económicas Internacionales, establecido por el decreto exento N° 439 de 2009, del Ministerio de Relaciones Exteriores .
