@@ -1,0 +1,3 @@
+Artículo único. Desígnase a los siguientes funcionarios de la Subsecretaría como Presidente y Secretario del Comité y sus suplentes:
+- Como Presidente del Comité se desempeñará el Jefe del Departamento de Regulación y Estudios de la División Política Regulatoria y Estudios. Su Suplente será el Jefe del Departamento de Análisis Jurídico de la Política Regulatoria, de la División Jurídica.
+- Como Secretario del Comité se desempeñará un profesional del Departamento de Regulación y Estudios de la División Política Regulatoria y Estudios. Su Suplente será un profesional del Departamento de Análisis Jurídico de la Política Regulatoria, de la División Jurídica.
