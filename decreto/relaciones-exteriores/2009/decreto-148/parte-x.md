@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 1 día, el 15 de septiembre del año 2009, para que reemplace al señor Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores, a don Edmundo Pérez Yoma, Ministro del Interior.
