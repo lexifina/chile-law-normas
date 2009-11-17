@@ -1,0 +1,3 @@
+Artículo único: Autorízase a la persona jurídica de derecho privado sin fines de lucro denominada Corporación de Capacitación y Educación Industrial y Minería para que administre conjuntamente los aportes que recibe por los establecimientos educacionales que se indican a continuación, regidos en virtud del decreto ley N° 3.166, de 1980 y redistribuir los recursos entre ellos:
+a) Liceo Industrial y de Minas "Ignacio Domeyko" (ex A - 21), comuna de Recoleta, provincia de Santiago.
+b) Liceo Instituto Politécnico Superior Egidio Rozzi Sachetti (ex B - 22), comuna de Constitución, provincia de Cauquenes.
