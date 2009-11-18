@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Transporte Aéreo entre el Gobierno de la República de Chile y el Gobierno de la República Oriental del Uruguay, suscrito en Santiago, Chile, el 27 de abril de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
