@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo General de Cooperación entre el Gobierno de la República de Chile y el Gobierno de la República de Mozambique, suscrito en Santiago, Chile, el 15 de septiembre de 1993; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
