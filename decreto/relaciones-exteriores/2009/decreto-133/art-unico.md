@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario al Convenio Básico de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de la República de El Salvador, suscrito en Santiago, el 25 de agosto de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
