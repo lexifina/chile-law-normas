@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Profundización del Apoyo para el Logro de los ODM en la Región de Tarapacá, 2009", suscrito en Santiago con fechas 3 y 7 de julio de 2009; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
