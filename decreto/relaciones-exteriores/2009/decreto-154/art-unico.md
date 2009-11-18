@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Revisión Presupuestaria del Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Monitoreo y Evaluación del Programa País 2007-2010", suscrita en Santiago, el 5 de agosto y 7 de septiembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
