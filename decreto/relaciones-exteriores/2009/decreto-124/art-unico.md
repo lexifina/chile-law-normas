@@ -1,0 +1,1 @@
+Artículo único. Promúlganse el Convenio de Seguridad Social y el Acuerdo Administrativo para la aplicación del mismo, suscritos entre la República de Chile y la República Federativa del Brasil, en Santiago y Sao Paulo, Brasil, el 26 de abril de 2007 y el 30 de julio de 2009, respectivamente; cúmplanse y publíquense copia autorizada de sus textos en el Diario Oficial.
