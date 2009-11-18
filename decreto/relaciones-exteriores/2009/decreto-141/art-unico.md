@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo para Eliminar la Doble Imposición con Respecto a las Empresas que Operan Aviones en Tráfico Internacional entre la República de Chile y la Confederación Suiza, suscrito en Berna, el 1 de junio de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
