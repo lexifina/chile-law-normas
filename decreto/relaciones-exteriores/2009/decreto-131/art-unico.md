@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo que Modifica el Convenio de Seguridad Social entre el Gobierno de la República de Chile y el Gobierno de Australia , suscrito por Intercambio de Notas, fechadas en Santiago y Canberra, el 2 de octubre y 8 de diciembre de 2008, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
