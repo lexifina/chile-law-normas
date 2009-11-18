@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por la Dra. Carolina Asela Araya, RUN 10.419.176-2, al cargo de Directora del Servicio de Salud Arica, grado 2° E U.S., titular a contar del 1 de octubre de 2009.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley N°29 de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Arica.
