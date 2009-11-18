@@ -16,7 +16,7 @@ ACTIVIDADES PRODUCTIVAS: De carácter inofensivo o molesto con impactos mitigado
 inofensivos de más de
 50 m2 construidos : 2, con un
 incremento de 1 cada
-30 m2.
+50 m2.
 EQUIPAMIENTO:
 Comercio:
 Supermercado, grandes tiendas, Centros comerciales
@@ -49,8 +49,8 @@ Talleres mecánicos : 2 por cada unidad
 de atención.
 Culto y Cultura:
 Cines, teatro, auditorios y
-salas de espectáculos : 1 cada 15 m²
-construidos.
+salas de espectáculos, : 1 cada 15 m²
+salas multiuso y eventos construidos.
 Recintos religiosos y de
 desarrollo espiritual : 1 cada 20 m²
 construidos.
@@ -61,9 +61,8 @@ arte : 1 cada 60 m²
 construidos.
 Deportivo:
 Clubes, centros deportivos, gimnasios y establecimientos destinados a la actividad
-física en general : 4 cada 20 m²
-construidos, con
-un mínimo de 4.
+física en general : 2 cada 20 m²,
+con un mínimo de 8
 Piscinas techadas : 1 cada 50 m² de
 superficie de
 recinto.
@@ -123,3 +122,4 @@ Clubes Sociales, juntas de vecinos, centros de madres y
 locales comunitarios : 1 cada 50 m²
 construidos.
 Cuando se establezcan destinos mixtos, se atenderá la condición más restrictiva y los requerimientos mínimos para aquellos equipamientos no considerados en la tabla anterior, deberán asimilarse a los allí señalados.
+Todo edificio público y todo edificio sobre los 50 m² sin importar su carga de ocupación, que preste un servicio a la comunidad, deberá contemplar un área destinada al aparcamiento de bicicletas a razón de uno por cada 50 m² construidos, con un mínimo de 2 y un máximo de 50
