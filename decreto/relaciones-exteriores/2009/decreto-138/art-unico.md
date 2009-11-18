@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre la República de Chile y Australia en Materia de Cooperación Agropecuaria, suscrito en Santiago, el 27 de agosto de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
