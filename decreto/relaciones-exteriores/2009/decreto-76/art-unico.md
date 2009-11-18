@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación entre la República de Chile y la República Portuguesa en las Áreas de Educación, Ciencia y Enseñanza Superior, Cultura, Juventud, Deporte y Comunicación Social, suscrito en Lisboa, el 2 de marzo de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
