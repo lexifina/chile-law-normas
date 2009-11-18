@@ -8,8 +8,8 @@ Zona Residencial ZU1-A.
 Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones, considerándose para los efectos de lo establecido en el Art. 2.1.26 de la Ordenanza General de Urbanismo y Construcciones, un máximo de 50% de la superficie total edificada.
 - Equipamiento: De todas las clases, excepto estaciones de servicio automotor con y sin venta de combustibles líquidos, grandes tiendas, cárceles y centros de detención; centros de orientación o rehabilitación conductual;
-cementerios y crematorios; discotecas, pubs, fuentes de soda, bares, cafeterías, restaurantes y similares.
-Supermercados y mercados sólo se aceptan cuando enfrenten una vialidad estructurante y presenten cargas de ocupación igual o menor a 120 (área público) y 60 personas (puestos de venta) respectivamente, según el artículo 4.2.4. de la Ordenanza General de Urbanismo y Construcciones.
+cementerios y crematorios; discotecas, pubs, cantinas, salas de espectáculos y eventos bares, restaurantes y similares.
+Supermercados y mercados, sólo se aceptan cuando se enfrenten una vialidad estructurante y presenten cargas de ocupación igual o menor a 120 (área público) y 60 personas (puestos de venta) respectivamente, según el artículo 4.2.4. de la Ordenanza General de Urbanismo y Construcciones.
 - Actividades Productivas: Sólo talleres e instalaciones de carácter similar calificadas como inofensivas, asociadas a equipamiento de comercio y/o servicios.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
 Usos Prohibidos:
@@ -39,32 +39,57 @@ en Altura VECA : 280 hab/há
 de Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
 Constructibilidad : 2,0
-5. Sistema de Agrupamiento
-VU, VEU, VCE, VECE y
-EQUIPAMIENTO : Aislado, pareado.
-VCA y VECA : Aislado, sin
-adosamiento para
-predios sobre 500
-m2.
-Distanciamiento
-mínimo hacia
-deslindes de 6,00
-metros.
+5. VU, VEU, VCE Y VECE : Aislado, con adosamiento, pareado.+
+VCA, VECA y Equipamiento : Aislado, sin adosamiento,
+para predios sobre 500 m²
+y frente predial superio a
+20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6 metros,
+para lotes con frente predial
+superior a 20 metros y 8 metros,
+para lotes con frente predial
+superior a 25 metros. Excepcionalmente,
+los volúmenes de hasta 7 metros
+quedan liberados de estas
+restricciones.
 6. Altura Máxima de Edificación : Según artículo
 2.6.3 de la
 Ordenanza General
 de Urbanismo y
 Construcciones,
-máximo 16,00
-metros,
-equivalente a 5
-pisos más
-mansarda, para la
-VCA y VECA.
-Para otros usos,
-no
-habitacionales,
-15 metros.
+Para VCA, VECA, 16 metros,
+equivalente a 5 pisos
+más mansarda. Para
+otros usos no
+habitacionales, 16 metros.
+La edificación residencial en
+altura, que se emplace
+distanciada de sus
+deslindes con otros
+predios en un mínimo
+de 16 metros, podrá
+aumentar en un 100% los
+indicadores de coeficiente
+de constructibilidad y
+densidad. Igualmente,
+podrán aumentar el número
+de pisos edificados en
+la medida que el distanciamiento
+mínimo a deslindes desde el
+primer piso, aumente en
+0,50 metros por cada metro
+de incremento respecto de la
+altura máxima de edificación permitida.
+Deberá, en cualquier caso,
+considerar un antejardín mínimo
+de 6 metros y sobre los
+deslindes con otros predios,
+habilitar una franja de un
+ancho no menor a 4 metros
+de área verde arborizada a
+razón de un árbol de hoja
+perenne por cada 20 m².
 7. Antejardín Mínimo : 2,00 m.;
 2,00 m, 3,00 m. y
 4,00 m., frente a
@@ -78,22 +103,22 @@ Los usos prohibidos son los mismos que se definen para la zona ZU1-A, exceptuán
 Zona RESIDENCIAL ZU2-A.
 Usos Permitidos:
 - Residencial : Vivienda unifamiliar y vivienda colectiva en extensión.
-La vivienda colectiva en altura (VCA y VECA), se permitirá sólo en predios que enfrenten la ruta 0-60 de Chiguayante.
+La vivienda colectiva en altura (VCA y VECA), se permitirá sólo en predios que enfrenten la ruta 0-60, calle Sanders o Avda. Bernardo O'Higgins de Chiguayante.
 Para los efectos de lo establecido en el artículo 2.1.26 de la Ordenanza General de Urbanismo y Construcciones, el ejercicio de una actividad profesional, queda condicionada a un máximo de 20% de la superficie total edificada y los pequeños comercios e industrias artesanales 5%.
-Las edificaciones destinadas al hospedaje, incluyan o no servicios comerciales, sólo podrán emplazarse en predios que enfrenten la ruta 0-60 de Chiguayante.
+Las edificaciones destinadas al hospedaje, incluyan o no servicios comerciales, sólo podrán emplazarse en predios que enfrenten la ruta 0-60, calle Sanders o Avda. Bernardo O'Higgins de Chiguayante.
 - Equipamiento: De las siguientes clases:
-- Comercio: Sólo locales comerciales, no asociados a la venta de alcoholes.
+- Comercio: Sólo los existentes a la fecha de entrada en vigencia del presente texto de Ordenanza del plan Regulador Comunal y los locales o conjunto de locales comerciales y cafeterías que se emplacen en predios que enfrentan la ruta O-60, calle Abraham Romero, Avda. Bernardo O'Higgins o calle Sanders. En esta última, además, se permitirán salas de eventos y espectáculos, restaurantes, pubs y similares
 - Culto y cultura: Sólo los que imparten el desarrollo espiritual y religioso.
 - Seguridad: Sólo establecimientos destinados a la seguridad pública, como unidades policiales y cuerpo de bomberos.
 - Educación: Sólo establecimientos de prebásica.
 Educación básica, media y superior, sólo lo existente a la fecha de entrada en vigencia del presente Plan Regulador Comunal.
 - Social: Sólo sedes de juntas de vecinos.
-- Deporte: Gimnasios destinados a la cultura física integral, los cuales, sólo se podrán emplazar en predios que enfrenten la ruta 0-60 de Chiguayante.
-- Servicios: Sólo los que se emplacen en predios que enfrentan a calle Abraham Romero y/o Ruta 0-60 de Chiguayante.
+- Deporte: Gimnasios destinados a la cultura física integral, los cuales, sólo se podrán emplazar en predios que enfrenten la ruta 0-60, calle Sanders, calle Abraham Romero o Avda. Bernardo O'Higgins de Chiguayante.
+- Servicios: Sólo los que se emplacen en predios que enfrentan a calle Sanders, calle Abraham Romero, Ruta O-60 o Avda. Bernardo O'Higgins de Chiguayante.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
 Usos Prohibidos:
 - Actividades productivas
-- Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local.
+- Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local, excepto aquellas de carácter inofensivo asociadas directamente al equipamiento de comercio permitido.
 - Moteles, comercio e industria artesanal asociada a la vivienda y conjuntos de vivienda social y progresiva, según artículos 2.1.25 y 6.1.2 de la Ordenanza General de Urbanismo y Construcciones.
 Condiciones de Subdivisión, Urbanización y Edificación:
 1. Superficie Predial Mínima : 300 m2
@@ -117,23 +142,34 @@ en Altura VECA : 384 hab/há
 Ocupación de Suelo : 0,4
 4. Coeficiente Máximo de
 Constructibilidad : 2,4
-5. Sistema de Agrupamiento
-VU, VCA, VEU, VECA y
-EQUIPAMIENTO : Aislado sin
-adosamiento para
-predios sobre 500
-m2.
-Distanciamiento
-mínimo hacia
-deslindes de 5,00
-metros, para los
-equipamientos y
-de 8,00 metros
-para VCA y VECA.
-VCE y VECE : Aislado, sin
-adosamiento para
-predios sobre
-500,00 m2.
+5. VU, VEU, VCE y VECE : Aislado, sin adosamiento
+para predios sobre los 500 m²
+y frente predial superior
+a 20 metros, excepto para el
+caso de estacionamientos
+abiertos cubiertos, que
+estarán siempre permitidos.
+VCA, VECA y Equipamiento : Aislado, sin adosamiento para
+predios sobre 500 m² y frente
+predial superior a 20 metros.
+Para la VCA y VECA, el
+distanciamiento mínimo hacia
+deslindes será de 8 metros.
+Para lotes con frente predial
+igual o superior a 40 metros,
+éste aumentará a 12 metros.
+Las edificaciones complementarias
+a la vivienda, como quinchos, salas
+de eventos u otras de similar
+naturaleza de hasta 3 metros de
+altura, quedan liberadas de estas
+restricciones.
+Para los equipamientos, el
+distanciamiento mínimo hacia deslindes
+será de 5 metros, para edificaciones
+de hasta 7 metros de altura y de
+8 metros, para edificaciones sobre
+esta altura.
 6. Altura Máxima de Edificación : Según art. 2.6.3.
 de la Ordenanza
 General de
@@ -155,26 +191,32 @@ frente a vialidad
 estructurante y/o
 secundaria
 propuesta.
-Para los predios que enfrentan calle Sanders, se permitirá la edificación en altura, la cual podrá aumentar hasta en un 60% los indicadores de coeficiente de constructibilidad y densidad y proyectar altura libre según rasante.
+4 metros, para lotes donde +
+se emplace VCA, VECA y
+Equipamientos
+Para los predios que enfrentan calle Sanders, la edificación colectiva en altura podrá aumentar hasta en un 60% los indicadores de coeficiente de constructibilidad y densidad, además de proyectar altura libre según rasante.
+Para el caso de los equipamientos permitidos en esta vía, éstos podrán, en lo que corresponda, adoptar las mismas condicionantes descritas precedentemente
+Para el territorio que comprende la III Etapa de loteo Lonco Parque de Chiguayante, se estará a lo establecido como normativa en el proyecto debidamente aprobado.
 ZONA RESIDENCIAL ZU2-B.
 Usos Permitidos:
-- Residencial: Según lo indicado en el Art. 2.1.25 de la Ordenanza General de Urbanismo y Construcciones, excepto vivienda colectiva en altura (VCA y VECA), la cual sólo se permitirá bajo la curva de nivel 50 metros siempre que se emplace dentro de una franja adyacente de 60 metros de ancho, medidos en proyección horizontal, a partir de dicha curva de nivel. Las condiciones de urbanización y edificación serán aplicables sobre la superficie predial resultante, para cada caso en particular. Con todo, no se permitirá edificar sobre pendiente superiores a 45º.
-Las edificaciones destinadas al hospedaje, excepto moteles, incluyan o no servicios comerciales, sólo se aceptan emplazadas en la franja de Pie de Monte descrita precedentemente.
+- Residencial: Según lo indicado en el Art. 2.1.25 de la Ordenanza General de Urbanismo y Construcciones, excepto vivienda colectiva en altura (VCA y VECA), la cual sólo se permitirá al norte de la línea de proyección del eje de la calle Leinenweber al cerro y bajo la curva de nivel 50 metros siempre que se emplace dentro de una franja adyacente de 60 metros de ancho, medidos en proyección horizontal, a partir de dicha curva de nivel. Las condiciones de urbanización y edificación serán aplicables sobre la superficie predial resultante, para cada caso en particular. Con todo, no se permitirá edificar sobre pendiente superiores a 45º.
+Las edificaciones destinadas al hospedaje, incluyan o no servicios comerciales, sólo se aceptan emplazadas en la franja de Pie de Monte descrita precedentemente.
 Para los efectos de lo establecido en el artículo 2.1.26 de la Ordenanza General de Urbanismo y Construcciones, el ejercicio de una actividad profesional queda condicionada a un máximo de 20% de la superficie edificada y los pequeños comercios e industrias artesanales 5%.
 - Equipamiento: De las siguientes clases:
-- Comercio: Sólo locales comerciales no asociados a la venta de alcoholes.
+- Comercio: Sólo locales o conjunto de locales comerciales y cafeterías.
 - Seguridad: Sólo establecimientos destinados a la seguridad pública, como unidades policiales y cuerpo de bomberos.
 - Educación: Sólo lo existente a la fecha de entrada en vigencia de la presente ordenanza y los de enseñanza básica especial y prebásica.
 - Culto y Cultura: Sólo los que permiten el desarrollo espiritual y religioso y centros culturales.
 - Social: Sólo sedes de juntas de vecinos
+- Servicios: Los siempre incluidos en cualquier uso de suelo destinado a equipamiento, según se establece en el Artículo 2.1.33. de la Ordenanza General de Urbanismo y Construcciones
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
 Usos Prohibidos:
 - Actividades productivas.
-- Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local.
+- Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local, excepto aquellas de carácter inofensivo asociadas directamente al equipamiento de comercio permitido
 - Moteles y conjuntos de vivienda social y progresiva, según artículos 2.1.25 y 6.1.2. de la Ordenanza General de Urbanismo y Construcciones.
 - Comercio, industria artesanal y servicios, todos asociados a la vivienda, cuando éstos superan el 20% del total de la superficie edificada.
 Condiciones de Subdivisión, Urbanización y Edificación:
-1. Superficie Predial Mínima : 250 m2
+1. Superficie Predial Mínima : 200 m2
 Para equipamiento educacional,
 culto y cultura : 1200 m2 (excepto
 prebásica).
@@ -183,7 +225,7 @@ Para VCA y VECA : 2000 m2
 Máxima Vivienda
 Unifamiliar VU : 160 hab/há
 Vivienda Colectiva en
-Extensión VCE : 185 hab/há
+Extensión VCE : 230 hab/há
 Viv. Colectiva en Altura
 y Viv. Económica
 Colectiva en Altura, sobre
@@ -192,11 +234,11 @@ Vivienda Económica
 Unifamiliar VEU : 148 hab/há
 Vivienda Económica
 Colectiva en
-Extensión VECE : 148 hab/há
+Extensión VECE : 184 hab/há
 Vivienda Económica
-Colectiva en Altura VECA : 700 hab/há
+Colectiva en Altura VECA : 720 hab/há
 3. Coeficiente Máximo de
-Ocupación de Suelo : 0,4
+Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
 Constructibilidad : 3,8
 5. Sistema de Agrupamiento
@@ -206,12 +248,39 @@ pareado.
 VCA, VECA y EQUIPAMIENTO : Aislado, sin
 adosamiento para
 predios sobre
-500 m2.
-Distanciamiento
-mínimo hacia
-deslindes de 3,00
-metros para los
-equipamientos.
+500 m2, y frente predial
+superior a 20 metros, excepto
+para el caso de estacionamientos
+abiertos cubiertos, que estarán
+siempre permitidos.
+Para VCA y VECA, incluidas
+las edificaciones destinadas
+al hospedaje, el distanciamiento
+mínimo hacia deslindes será
+de 10 metros. Para edificaciones
+de más de 16 metros de altura de
+edificación, el distanciamiento
+mínimo a deslindes desde el primer
+piso deberá aumentar en 0,50 metros,
+por cada metro de incremento sobre
+esa altura. Las edificaciones
+complementarias a la vivienda, como
+quinchos, salas de eventos u otras
+de similar naturaleza de hasta 7
+metros de altura, quedan liberadas
+de estas restricciones.
+Para los equipamientos, el
+distanciamiento mínimo hacia
+deslindes será de 6 metros, para
+lotes con frente predial superior
+a 20 metros y de 8 metros, para
+lotes con frente predial superior
+a 25 metros. Excepcionalmente y
+sin importar la condición de frente
+predial, para el caso de volúmenes
+de hasta 7 metros de altura, el
+distanciamiento mínimo hacia los
+deslindes será de 3 metros
 6. Altura Máxima de Edificación: : Según artículo
 2.6.3 de la
 Ordenanza General
@@ -232,7 +301,7 @@ edificaciones.
 Para otros
 usos, no
 habitacionales,
-15,00 metros.
+12,5 metros.
 7. Antejardín Mínimo : 2,00 m;
 3,00 m. y 4,00
 m., frente a
@@ -242,10 +311,12 @@ secundaria
 propuesta.
 ZONA RESIDENCIAL ZU3-A.
 Usos Permitidos:
-- Residencial : Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones, excepto vivienda colectiva en altura (VCA y VECA) con altura superior a los 16 metros, equivalente a 5 pisos más mansarda, la cual sólo se permitirá en el área delimitada por la proyección del eje de la calle Cochrane hacia el cerro Manquimávida, por el Norte; la proyección del eje de la calle Los Castaños hacia el cerro Manquimávida, por el Sur y con las siguientes condiciones: Bajo la curva de nivel 50 metros, siempre que se emplace dentro de una franja adyacente de 60 metros de ancho, medidos en proyección horizontal, a partir de dicha curva de nivel. Las condiciones de urbanización y edificación, serán aplicables sobre la superficie predial resultante para cada caso en particular.
+- Residencial : Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones, excepto vivienda colectiva en altura (VCA y VECA) con altura superior a los 16 metros, equivalente a 5 pisos más mansarda, la cual sólo se permitirá en las siguientes condiciones:
+1.- en el área delimitada por la proyección del eje de la calle Cochrane hacia el cerro Manquimávida, por el Norte; la proyección del eje de la calle Los Castaños hacia el cerro Manquimávida, por el Sur y con las siguientes condiciones: Bajo la curva de nivel 50 metros, siempre que se emplace dentro de una franja adyacente de 60 metros de ancho, medidos en proyección horizontal, a partir de dicha curva de nivel. Las condiciones de urbanización y edificación, serán aplicables sobre la superficie predial resultante para cada caso en particular.
 Con todo, no se permitirá edificar sobre pendientes superiores a 45º.
-- Equipamiento: De toda clase, excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios y crematorios; discotecas, pubs, fuentes de soda, bares y similares.
-Los centros y estaciones de servicio automotor con y sin venta de combustibles líquidos, mercados, supermercados grandes tiendas y restaurantes, se permitirán sólo en predios que enfrenten una vialidad estructurante y presenten una carga de ocupación igual o menor a 150 personas para el caso de grandes tiendas, 120 personas (área público) para el caso de supermercados y 60 personas (puestos de venta) para el caso de mercados, todo según el artículo 4.2.4 de la Ordenanza General de Urbanismo y Construcciones.
+2.- En predios que enfrenten a la Avda. Bernardo O'Higgins Oriente, hasta la proyección del eje de la calle Los Castaños hacia el cerro.
+- Equipamiento: De toda clase, excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios y crematorios; discotecas, pubs, cantinas, bares y similares.
+Los centros y estaciones de servicio automotor con y sin venta de combustibles líquidos, mercados, supermercados, salas de eventos y espectáculos grandes tiendas y restaurantes, se permitirán sólo en predios que enfrenten a las calles O'Higgins Oriente o San Martín.
 - Actividades Productivas : Sólo talleres e instalaciones de carácter similar calificadas como inofensivas, asociadas a equipamiento de comercio y/o servicios. Talleres mecánicos, sólo cuando enfrenten vialidad estructurante.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la OGUC.
 Usos Prohibidos:
@@ -273,40 +344,52 @@ Colectiva en Altura VECA : 720 hab/há
 Ocupación de Suelo : 0,8
 4. Coeficiente Máximo de
 Constructibilidad : 3,8
-5. Sistema de Agrupamiento
-VU, VEU, VCE, VECE y
-EQUIPAMIENTO : Aislado con
-adosamiento,
+5. VU, VEU, VCE y VECE : Aislado, con adosamiento,
 pareado.
-VCA y VECA : Aislado, sin
-adosamiento
-para predios
-sobre 500 m2.
+VCA, VECA y Equipamiento : Aislado, con adosamiento.
+Distanciamiento mínimo
+hacia deslindes de 6 metros
+para lotes con frente predial
+superior a 20 metros y 8
+metros, para lotes con frente
+predial superior a 25 metros.
+Excepcionalmente, las edificaciones
+de hasta 7 metros de altura,
+quedan liberadas de estas restricciones.
+En particular, para la VCA y
+VECA emplazada según lo definido
+en el punto 1, de los Usos Permitidos,
+el distanciamiento mínimo hacia
+deslindes será de 10 metros.
+Para edificaciones de más de 16
+metros de altura de edificación,
+el distanciamiento mínimo a deslindes
+desde el primer piso deberá aumentar
+en 0,50 metros, por cada metro
+de incremento sobre esa altura.
+Las edificaciones complementarias
+a la vivienda, como quinchos,
+salas de eventos u otras de similar
+naturaleza de hasta 7 metros de altura,
+quedan liberadas de estas restricciones.
 6. Altura Máxima de Edificación : Según art. 2.6.3.
 de Ordenanza
 General de
 Urbanismo y
 Construcciones.
-Para la VCA y
-VECA, 36,00
-metros, medidos
-desde el punto
-medio de la cota
-de terreno
-natural de la
-franja a
-proyectar, para
-el emplazamiento
-de este tipo de
-edificaciones,
-resto 16 metros,
-equivalente a 5
-pisos más
-mansarda.
-Para otros
-usos, no
-habitacionales,
-15,00 metros.
+Para la VCA y VECA
+emplazada según lo
+definido en el prono 1,
+de los Usos Permitidos,
+36 metros. Para predios
+que enfrentan a la calle
+Bernardo O'Higgins Oriente,
+24 metros, equivalente a 8
+pisos más mansarda, resto,
+16 metros, equivalente a 5
+pisos más mansarda. Para
+otros usos no habitacionales,
+12,5 metros.
 7. Antejardín Mínimo : 2,00 m.
 4,00 m. en
 predios que
@@ -320,7 +403,7 @@ Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones.
 Para los efectos de lo establecido en el Art.
 2.1.26 de la Ordenanza General de Urbanismo y Construcciones, el ejercicio de una actividad profesional, queda condicionada a un máximo de 20% de la superficie edificada total y los pequeños comercios e industrias artesanales 5%.
-- Equipamiento: De toda clase, excepto, estaciones de servicio automotor sin venta de combustibles líquidos, cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios y crematorios; discotecas, pubs, fuentes de sodas, bares y similares, cafeterías y restaurantes, estos últimos, con o sin salones de baile o espectáculos, sólo estarán permitidos cuando se emplacen en predios que enfrenten una vialidad estructurante.
+- Equipamiento: De toda clase, excepto, estaciones de servicio automotor sin venta de combustibles líquidos, cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios y crematorios; discotecas, pubs, cantinas, bares y similares. Los restaurantes, cafeterías, salas de eventos y espectáculos, sólo estarán permitidos cuando se emplacen en predios que enfrentan una vialidad estructurante.
 Las grandes tiendas, supermercados y mercados sólo se admitirán en predios que enfrenten la calle 8 Oriente o la futura Avenida Troncal.
 - Actividades Productivas: Sólo talleres e instalaciones de carácter similar calificadas como inofensivas, asociadas a equipamiento de comercio y/o servicios.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
@@ -328,10 +411,10 @@ Usos Prohibidos:
 - Todos los usos de equipamiento, residencia, actividades productivas e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local.
 - Moteles y conjuntos de vivienda social y progresiva, según artículos 2.1.25 y 6.1.2. de la Ordenanza General de Urbanismo y Construcciones.
 Condiciones de Subdivisión, Urbanización y Edificación:
-1. Superficie Predial Mínima : 300 m2
+1. Superficie Predial Mínima : 200 m2
 2. Densidad Habitacional Bruta
 Máxima
-Vivienda Unifamiliar VU : 136 hab/há
+Vivienda Unifamiliar VU : 230 hab/há
 Vivienda Colectiva en
 Extensión VCE : 155 hab/há
 Viv. Colectiva en Altura
@@ -339,7 +422,7 @@ y Viv. Económica
 Colectiva en Altura,
 sobre 4 pisos. VCA/VECA : 700 hab/há
 Vivienda Económica
-Unifamiliar VEU : 136 hab/há
+Unifamiliar VEU : 184 hab/há
 Vivienda Económica
 Colectiva en
 Extensión VECE : 124 hab/há
@@ -349,22 +432,37 @@ Colectiva en Altura VECA : 560 hab/há
 Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
 Constructibilidad : 3,2
-5. Sistema de Agrupamiento : Aislado, con
-adosamiento,
+5. SU, VEU, VCE y VECE : Aislado, con adosamiento,
 pareado.
-Distanciamiento
-mínimo hacia
-deslindes de
-8,00 metros para
-usos no
-habitacionales y
-de 10,00 metros
-para la VCA y
-VECA.
-6. Altura Máxima de Edificación : 24,00 metros,
-equivalente a 8
-pisos, más
-mansarda.
+VCA, VECA y Equipamiento : Aislado, sin adosamiento
+para predios sobre 500 m²
+y frente predial superior
+a 20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6 metros
+para lotes con frente predial
+superior a 20 metros y de 8
+metros, para lotes con frente
+predial superior a 25 metros.
+Para este último caso, cuando
+se proyecten edificaciones de
+más de 16 metros de altura de
+edificación, el distanciamiento
+mínimo a deslindes desde el
+primer piso deberá aumentar en
+0,50 metros, por cada metro de
+incremento sobre esa altura.
+Excepcionalmente, para el caso
+de volúmenes edificaciones de
+hasta 7 metros de altura, el
+distanciamiento mínimo hacia los
+deslindes será de 3 metros.
+6. Altura Máxima de Edificación : Según artículo 2.6.3 de la Ordenanza
+General de Urbanismo y Construcciones.
+Para VCA y VECA, 24 metros,
+equivalente a 8 pisos más mansarda.
+Para otros usos no habitacionales,
+24 metros.
 7. Antejardín Mínimo : 2,00 m.
 4,00 m., en
 predios que
@@ -374,7 +472,7 @@ y Av. Troncal.
 ZONA RESIDENCIAL MIXTA ZU4.
 Usos Permitidos:
 - Residencial : Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones.
-- Equipamiento : De toda clase excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios y crematorios; discotecas, pubs y similares.
+- Equipamiento : De toda clase excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios y crematorios; discotecas, pubs, cantinas y similares.
 - Actividades Productivas : Sólo talleres inofensivos
 - Infraestructura : Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones y Terminales de servicio de locomoción colectiva urbana frente a vialidad estructurante.
 Usos Prohibidos:
@@ -403,20 +501,64 @@ Colectiva en Altura VECA : 720 hab/há
 de Ocupación de Suelo : 0,8
 4. Coeficiente Máximo de
 Constructibilidad : 3,8
-5. Sistema de Agrupamiento : Aislado, pareado
-y continuo, este
-último, con una
-longitud máxima
+5. Sistema de Agrupamiento :
+7,50 metros,
+equivalente a 2
+pisos, con libre
+disponibilidad de
+fachada a partir
+de los 3,00
+metros, medidos
+desde sus
+deslindes
+laterales opuesto
+o concurrentes
+del predio. Sobre los
+7,50 metros,
+aislado según
+art. 2.6.3 de la
+Ordenanza General
+de Urbanismo y
+Construcciones,
+sin adosamiento
+para predios de
+más de 500 m2 y frente
+predial superior a
+20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6
+metros para lotes con frente
+predial superior a 20 metros,
+de 8 metros para lotes con
+frente predial superior a
+25 metros y de 12 metros
+para lotes con frente predial
+igual o superior a 40 metros.
+Esto último, sólo para el
+caso de edificaciones que
+superen los 16 metros de
+altura a partir de la altura
+máxima para la edificación continua.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación continua, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
+Longitud máxima
 de 60% del largo
 total de sus
 deslindes
 laterales
-comunes.
+comunes y a partir
+de la Línea Oficial.
 En predios
 lateralmente
-enfrentados a una
-edificación
-aislada, la
+enfrentados a
+una edificación
+aislada, sin adosamiento
+y con recepción municipal la
 altura máxima
 para la
 continuidad será
@@ -426,21 +568,68 @@ el resto de las
 condicionantes
 aplicables para
 el caso.
-6. Altura Máxima de Edificación:
-Edificación Continua y Pareada : 7 metros,
+Edificación Pareada : 7,50 metros,
 equivalente a 2
-pisos, sobre esta
-altura aislado,
-según art. 2.6.3
+pisos. Sobre esa
+altura, aislado
+según art. 2.6.3.
 de la Ordenanza
 General de
 Urbanismo y
 Construcciones,
-máximo 21,00
-metros,
-equivalente a 7
-pisos, más
-mansarda.
+sin adosamiento
+para predios de
+más de 500 m2 y
+frente predial superior
+a 20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6 metros
+para lotes con frente predial
+superior a 20 metros, de 8
+metros para lotes con frente
+predial superior a 25 metros y
+de 12 metros para lotes con
+frente predial igual o superior
+a 40 metros. Esto último,
+sólo para el caso de edificaciones
+que superen los 16 metros de altura
+a partir de la altura máxima para
+la edificación pareada.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación pareada, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
+Edificación Aislada : Según art. 2.6.3
+de la Ordenanza
+General de
+Urbanismo y
+Construcciones,
+con adosamiento.
+Para VCA, VECA y Equipamientos,
+el distanciamiento mínimo hacia
+deslindes será de 6 metros para
+lotes con frente predial superior
+a 20 metros, de 8 metros para
+lotes con frente predial superior
+a 25 metros y 12 metros para predios
+con frente predial igual o superior
+a 40 metros. Esto último, sólo para
+el caso de edificaciones que superen
+los 24 metros de altura.
+Excepcionalmente, los volúmenes
+de hasta 7 metros de altura, quedan
+liberadas de estas restricciones.
+6. Altura Máxima de Edificación:
+Edificación Continua y Pareada : Según Artículo 2.3.6 de
+la Ordenanza General de
+Urbanismo y Construcciones.
+Para VCA y VECA, 25 metros,
+equivalente a 8 pisos.
+Para otros usos no
+habitacionales, 25 metros.
 Edificación Aislada : Según art. 2.6.3
 de la Ordenanza
 General de
@@ -474,23 +663,23 @@ Extensión VCE : 120 hab/há
 Viv. Colectiva en Altura
 y Viv. Económica
 Colectiva en Altura,
-sobre 4 pisos. VCA/VECA : 900 hab/há
+sobre 4 pisos. VCA/VECA : No se exige
 Vivienda Económica
 Unifamiliar VEU : 96 hab/há
 Vivienda Económica
 Colectiva en
 Extensión VECE : 96 hab/há
 Vivienda Económica
-Colectiva en Altura VECA : 720 hab/há
+Colectiva en Altura VECA : No se exige
 3. Coeficiente Máximo
 de Ocupación de Suelo : 0,7
 4. Coeficiente Máximo
-de Constructibilidad : 3,8
+de Constructibilidad : 6,0
 5. Sistema de Agrupamiento
-Edificación Continua : 7,00 metros,
+Edificación Continua : 7,50 metros,
 equivalente a 2
 pisos, con libre
-posibilidad de
+disponibilidad de
 fachada a partir
 de los 3,00
 metros, medidos
@@ -498,8 +687,8 @@ desde sus
 deslindes
 laterales opuesto
 o concurrentes
-del predio. Sobre
-esa altura,
+del predio. Sobre los
+7,50 metros,
 aislado según
 art. 2.6.3 de la
 Ordenanza General
@@ -507,18 +696,43 @@ de Urbanismo y
 Construcciones,
 sin adosamiento
 para predios de
-más de 500 m2.
+más de 500 m2 y frente
+predial superior a
+20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6
+metros para lotes con frente
+predial superior a 20 metros,
+de 8 metros para lotes con
+frente predial superior a
+25 metros y de 12 metros
+para lotes con frente predial
+igual o superior a 40 metros.
+Esto último, sólo para el
+caso de edificaciones que
+superen los 16 metros de
+altura a partir de la altura
+máxima para la edificación continua.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación continua, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
 Longitud máxima
 de 60% del largo
 total de sus
 deslindes
 laterales
-comunes.
+comunes y a partir
+de la Línea Oficial.
 En predios
 lateralmente
 enfrentados a
 una edificación
-aislada, la
+aislada, sin adosamiento
+y con recepción municipal la
 altura máxima
 para la
 continuidad será
@@ -528,7 +742,7 @@ el resto de las
 condicionantes
 aplicables para
 el caso.
-Edificación Pareada : 7,00 metros,
+Edificación Pareada : 7,50 metros,
 equivalente a 2
 pisos. Sobre esa
 altura, aislado
@@ -539,33 +753,70 @@ Urbanismo y
 Construcciones,
 sin adosamiento
 para predios de
-más de 500 m2.
+más de 500 m2 y
+frente predial superior
+a 20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6 metros
+para lotes con frente predial
+superior a 20 metros, de 8
+metros para lotes con frente
+predial superior a 25 metros y
+de 12 metros para lotes con
+frente predial igual o superior
+a 40 metros. Esto último,
+sólo para el caso de edificaciones
+que superen los 16 metros de altura
+a partir de la altura máxima para
+la edificación pareada.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación pareada, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
 Edificación Aislada : Según art. 2.6.3
 de la Ordenanza
 General de
 Urbanismo y
 Construcciones,
-sin adosamiento
-para predios de
-más de 500 m2.
-El
-distanciamiento
-mínimo a
-deslindes será de
-3 mts
-6. Altura Máxima de Edificación : 36,00 metros,
-equivalente a 12
-pisos más
-mansarda
-opcional.
+con adosamiento.
+Para VCA, VECA y Equipamientos,
+el distanciamiento mínimo hacia
+deslindes será de 6 metros para
+lotes con frente predial superior
+a 20 metros, de 8 metros para
+lotes con frente predial superior
+a 25 metros y 12 metros para predios
+con frente predial igual o superior
+a 40 metros. Esto último, sólo para
+el caso de edificaciones que superen
+los 24 metros de altura.
+Excepcionalmente, los volúmenes
+de hasta 7 metros de altura, quedan
+liberadas de estas restricciones.
+6. Altura Máxima de Edificación : Según Artículo 2.6.3. de la Ordenanza
+General de Urbanismo y Construcciones.
 7. Antejardín Mínimo : 2,00 m.;
 4,00 m., frente
 a vialidad
 estructurante.
+En los antejardines que enfrentan la
+Avda. Manuel Rodríguez, correspondientes
+a edificaciones colectivas en altura
+(VCA y VECA) o equipamientos, no se
+admitirá la habilitación de estacionamientos.
+Sin embargo, el Director de Obras podrá,
+si la profundidad del antejardín citado
+aumenta en 2,50 metros, permitir la
+habilitación de estacionamientos descubiertos
+para vehículos livianos hasta en un 60% del frente
+predial correspondiente.
 ZONA RESIDENCIAL MIXTA ZU6.
 Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones.
-- Equipamiento: De toda clase excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios, crematorios, discotecas, pubs, fuentes de soda, bares y similares, centros y estaciones de servicio automotor con venta de combustibles líquido. Restaurantes con o sin salón de baile, mercados y supermercados sólo estarán permitidos cuando presenten una carga de ocupación igual o menor a 100 personas para el caso de restaurantes, 60 personas (puestos de venta) para el caso de mercados y 120 personas (área público) para el caso de supermercados, según artículo 4.2.4. de la Ordenanza General de Urbanismo y Construcciones.
+- Equipamiento: De toda clase excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios, crematorios, discotecas, pubs, cantina, salas de eventos y espectáculos, bares y similares.
 - Actividades Productivas : Sólo talleres e instalaciones de carácter similar calificadas como inofensivas, asociadas a equipamiento de comercio y/o servicios.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones y Terminales de servicio de locomoción colectiva urbana, sólo en
 predios que enfrenten calle Porvenir.
@@ -582,40 +833,75 @@ Extensión VCE : 230 hab/há
 Viv. Colectiva en
 Altura y Viv. Económica
 Colectiva en Altura,
-sobre 4 pisos. VCA/VECA : 600 hab/há
+sobre 4 pisos. VCA/VECA : 700 hab/há
 Vivienda Económica
 Unifamiliar VEU : 184 hab/há
 Vivienda Económica
 Colectiva en
 Extensión VECE : 184 hab/há
 Vivienda Económica
-Colectiva en Altura VECA : 480 hab/há
+Colectiva en Altura VECA : 560 hab/há
 3. Coeficiente Máximo de
 Ocupación de Suelo : 0,8
 4. Coeficiente Máximo de
-Constructibilidad : 3,0
-5. Sistema de Agrupamiento : Aislado, pareado
-o continuo
-6. Altura Máxima de Edificación
-Edificación Continua : 7 metros,
+Constructibilidad : 3,2
+5. Sistema de Agrupamiento : 7,50 metros,
 equivalente a 2
-pisos, sobre esa
-altura, aislado
-según art. 2.6.3
-de la Ordenanza
-General de
-Urbanismo y
+pisos, con libre
+disponibilidad de
+fachada a partir
+de los 3,00
+metros, medidos
+desde sus
+deslindes
+laterales opuesto
+o concurrentes
+del predio. Sobre los
+7,50 metros,
+aislado según
+art. 2.6.3 de la
+Ordenanza General
+de Urbanismo y
 Construcciones,
-máximo 21,00
-metros,
-equivalente a 6
-pisos, más
-mansarda.
+sin adosamiento
+para predios de
+más de 500 m2 y frente
+predial superior a
+20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6
+metros para lotes con frente
+predial superior a 20 metros,
+de 8 metros para lotes con
+frente predial superior a
+25 metros y de 12 metros
+para lotes con frente predial
+igual o superior a 40 metros.
+Esto último, sólo para el
+caso de edificaciones que
+superen los 16 metros de
+altura a partir de la altura
+máxima para la edificación continua.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación continua, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
+Longitud máxima
+de 60% del largo
+total de sus
+deslindes
+laterales
+comunes y a partir
+de la Línea Oficial.
 En predios
 lateralmente
-enfrentados a una
-edificación
-aislada, la
+enfrentados a
+una edificación
+aislada, sin adosamiento
+y con recepción municipal la
 altura máxima
 para la
 continuidad será
@@ -625,50 +911,88 @@ el resto de las
 condicionantes
 aplicables para
 el caso.
-Longitud máxima
-de 60% del largo
-total de sus
-deslindes
-laterales
-comunes.
-Edificación Pareada : 7 metros,
+Edificación Pareada : 7,50 metros,
 equivalente a 2
-pisos, sobre es
+pisos. Sobre esa
 altura, aislado
-según art. 2.6.3
+según art. 2.6.3.
 de la Ordenanza
 General de
 Urbanismo y
 Construcciones,
-máximo 21,00
-metros,
-equivalente a 6
-pisos, más
-mansarda.
+sin adosamiento
+para predios de
+más de 500 m2 y
+frente predial superior
+a 20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6 metros
+para lotes con frente predial
+superior a 20 metros, de 8
+metros para lotes con frente
+predial superior a 25 metros y
+de 12 metros para lotes con
+frente predial igual o superior
+a 40 metros. Esto último,
+sólo para el caso de edificaciones
+que superen los 16 metros de altura
+a partir de la altura máxima para
+la edificación pareada.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación pareada, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
 Edificación Aislada : Según art. 2.6.3
 de la Ordenanza
 General de
 Urbanismo y
-Construcciones
-máximo 21,00
-metros,
-equivalente a 6
-pisos, más
-mansarda, máximo
-21,00 metros,
-equivalente a 6
-pisos, más
-mansarda.
+Construcciones,
+con adosamiento.
+Para VCA, VECA y Equipamientos,
+el distanciamiento mínimo hacia
+deslindes será de 6 metros para
+lotes con frente predial superior
+a 20 metros, de 8 metros para
+lotes con frente predial superior
+a 25 metros y 12 metros para predios
+con frente predial igual o superior
+a 40 metros. Esto último, sólo para
+el caso de edificaciones que superen
+los 24 metros de altura.
+Excepcionalmente, los volúmenes
+de hasta 7 metros de altura, quedan
+liberadas de estas restricciones.
+6. Altura Máxima de Edificación
+Edificación Continua : Según Artículo 2.6.3. de la
+Ordenanza General de Urbanismo
+y Construcciones.
+Para VCA y VECA, 25 metros,
+equivalente a 8 pisos.
+Para otros usos no habitacionales, 25 metros.
 7. Antejardín Mínimo : 2,00 m.;
 : 4,00 m., frente a
 vialidad
-estructurante.
+estructurante. Para los casos de
+edificaciones colectivas en altura
+(VCA y VECA) o equipamientos donde la
+exigencia de antejardín mínimo sea
+de 4 metros, no se admitirá sobre
+ellos la habilitación de estacionamientos.
+Sin embargo, el Director de Obras podrá,
+si la profundidad del antejardín citado
+aumenta en 2,50 metros, permitir la habilitación
+de estacionamientos descubiertos para vehículos
+livianos hasta en un 60% del frente
+predial correspondiente.
 Las condiciones de subdivisión, urbanización y edificación para Terminales de servicio de locomoción colectiva urbana serán las establecidas en el Artículo 19 de esta Ordenanza.
 ZONA RESIDENCIAL MIXTA ZU7
 Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones
-- Equipamiento : De toda clase excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios, crematorios, discotecas, fuentes de soda, bares y similares, estaciones de servicio automotor sin venta de combustibles líquidos, playas de estacionamiento.
-Los supermercados y mercados, sólo estarán permitidos en predios que enfrenten vialidad estructurante y presenten una carga de ocupación igual o menor a 250, para el caso de supermercados (área público) y de 100 personas (puestos de venta), para el caso de mercados, según artículo 4.2.4 de la Ordenanza General de Urbanismo y Construcciones.
+- Equipamiento : De toda clase excepto cárceles y centros de detención; centros de orientación o rehabilitación conductual, cementerios, crematorios, discotecas, pubs, cantinas, bares y similares, estaciones de servicio automotor sin venta de combustibles líquidos, playas de estacionamiento.
+Salas de eventos y espectáculos, cines, auditorios y similares supermercados y mercados, sólo se aceptan cuando enfrenten a la Avenida Bernardo O'Higgins.
 - Actividades Productivas: Sólo talleres inofensivos e instalaciones de carácter similar calificadas como inofensivas, asociadas a equipamiento de comercio y/o servicios.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Ferroviaria, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
 Usos Prohibidos:
@@ -684,50 +1008,44 @@ Extensión VCE : 160 hab/ há
 Viv. Colectiva en
 Altura y Viv. Económica
 Colectiva en Altura, sobre
-4 pisos. VCA/VECA : 600 hab/há
+4 pisos. VCA/VECA : 700 hab/há
 Vivienda Económica
 Unifamiliar VEU : 128 hab/há
 Vivienda Económica
 Colectiva en
 Extensión VECE : 128 hab/há
 Vivienda Económica
-Colectiva en Altura VECA : 480 hab/há
+Colectiva en Altura VECA : 560 hab/há
 3. Coeficiente Máximo
 de Ocupación de Suelo : 0,6
 4. Coeficiente Máximo
-de Constructibilidad : 3,0
+de Constructibilidad : 3,2
 5. Sistema de Agrupamiento
-VU, VCA, VEU, VECA y
-EQUIPAMIENTO : Aislado sin
-adosamiento para
-predios sobre 500
-m2.
-Distanciamiento
-mínimo hacia
-deslindes de 5,00
-metros, para los
-equipamientos y
-de 8,00 metros
-para VCA y VECA.
-VCE y VECE : Aislado, sin
-adosamiento para
-predios sobre 500
-m2.
-6. Altura Máxima de Edificación : Según art. 2.6.3
-de la Ordenanza
-General de
-Urbanismo y
-Construcciones.
-Para la VCA y
-VECA, máximo
-21,00 metros,
-equivalente a 6
-pisos más
-mansarda.
-Para otros usos,
-no
-habitacionales,
-21,00 metros.
+VU, VEU, VCE y VECE : Aislado, con adosamiento,
+continuo, este último, desde Sta.
+Sofía hasta la intersección con
+el eje del pasaje 2 de Población Valdés.
+VCA, VECA y Equipamiento : Aislado, sin adosamiento.
+Distanciamiento mínimo hacia
+deslindes de 6 metros para lotes
+con frente predial superior a 20 metros
+y de 8 metros para lotes con frente
+predial superior a 25 metros. Para
+este último caso, cuando se proyecten
+edificaciones de más de 16 metros de
+altura de edificación, el distanciamiento
+mínimo a deslindes desde el primer
+piso deberá aumentar en 0,50 metros,
+por cada metro de incremento sobre
+esa altura.
+Excepcionalmente, para el caso de edificaciones
+de hasta 7 metros de altura, el distanciamiento
+mínimo hacia los deslindes será de 3 metros.
+6. Altura Máxima de Edificación : Según Artículo 2.6.3. de la Ordenanza
+General de Urbanismo y Construcciones.
+Continuidad, 7.50 metros.
+Para VCA y VECA, 25 metros, equivalente a 8 pisos.
+Para otros usos no habitacionales, 25 metros.
 7. Antejardín Mínimo : 2,00 m.
 3,00 m. y 4,00
 m., frente a
@@ -741,7 +1059,7 @@ ZONA CENTRO CIVICO ZU8-1.
 Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones
 - Equipamiento: De las siguientes clases:
-- Comercio: Excepto estaciones o centros de servicio automotor, discotecas, bares, fuentes de soda y playas de estacionamiento. Los mercados y supermercados sólo podrán emplazarse en cuanto no superen una carga de ocupación equivalente a 45 personas (puestos de venta) y de 120 personas (área público) respectivamente.
+- Comercio: Excepto estaciones o centros de servicio automotor, discotecas, bares, pubs, cantinas y playas de estacionamiento. Las salas de eventos y espectáculos, cines, auditorios y, similares, supermercados y mercados, sólo se aceptan cuando enfrenten a la Avenida 8 Oriente o Calle Orozimbo Barbosa.
 - Culto y cultura
 - Seguridad: Excepto cárceles, centros de detención y similares.
 - Servicios.
@@ -751,7 +1069,7 @@ Usos Permitidos:
 - Deporte: Gimnasios destinados a la cultura física integral los cuales sólo podrán emplazarse frente a una vialidad estructurante.
 - Infraestructura: Vial, Redes de distribución y Servicio domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
 Usos Prohibidos:
-- Actividades productivas
+- Actividades productivas, excepto aquellas de carácter inofensivo asociadas directamente al equipamiento de comercio permitido.
 - Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse, según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local.
 - Moteles y conjuntos de vivienda social y progresiva, según artículos 2.1.25 y 6.1.2. de la Ordenanza General de Urbanismo y Construcciones.
 Condiciones de Subdivisión, Urbanización y Edificación:
@@ -776,26 +1094,31 @@ Colectiva en Altura VECA : 480 hab/há
 Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
 Constructibilidad : 3,0
-5. Sistema de Agrupamiento : Aislado, sin
-adosamiento para
-predios sobre
-500 m2.
-Distanciamiento
-mínimo hacia
-deslinde de 8,00
-metros.
-Para otros usos
-no habitacionales
-y de 12,00 metros
-para la VCA y
-VECA.
-6. Altura Máxima de Edificación : 21,00 metros,
-equivalente a 6
-pisos más
-mansarda.
-Para otros usos,
-no habitacionales,
-21,00 metros.
+5. Sistema de Agrupamiento :
+VU, VEU, VCE y VECE : Aislado, con adosamiento.
+VCA, VECA y Equipamiento : Aislado, sin adosamiento para
+predios sobre 500 m² y frente
+predial superior a 20 metros.
+Distanciamiento mínimo hacia
+deslindes de 12 metros. Para edificaciones
+de más de 16 metros de altura de
+edificación, el distanciamiento mínimo
+a deslindes desde el primer piso
+deberá aumentar en 0,50 metros, por
+cada metro de incremento sobre esa altura.
+Excepcionalmente, para el caso de
+edificaciones de hasta 10,5 metros de
+altura, el distanciamiento mínimo hacia
+deslindes será según lo establecido en el
+Artículo 2.6.3 de la Ordenanza General
+de Urbanismo y Construcciones, con
+un mínimo de 3 metros.
+6. Altura Máxima de Edificación : Según Artículo 2.6.3. de la Ordenanza
+General de Urbanismo y Construcciones.
+Para VCA y VECA, 24 metros, equivalente
+a 8 pisos más mansarda.
+Para otros usos no habitacionales,
+24 metros.
 7. Antejardín Mínimo : 2,00 metros
 3,00 m. y 4,00 m.
 frente a vialidad
@@ -840,26 +1163,32 @@ Constructibilidad : Libre
 5. Sistema de Agrupamiento : Aislado, sin
 adosamiento para
 predios sobre
-500 m2.
-Distanciamiento
-mínimo hacia
-deslindes de 5,00
-metros, para los
-equipamientos y
-de 8,00 metros
-para VCA y VECA
+500 m2 y frente predial
+superior a 20 metros, excepto
+para el caso de estacionamientos
+abiertos cubiertos, que estarán
+siempre permitidos.
+Distanciamiento mínimo
+hacia deslindes de 6 metros para
+lotes con frente predial superior
+a 20 metros, de 8 metros para lotes
+con frente predial superior a 25
+metros y 12 metros para predios
+con frente predial igual o
+superior a 40 metros.
+Excepcionalmente, para el caso
+de edificaciones de hasta 7 metros
+de altura, el distanciamiento mínimo
+hacia los deslindes será según lo
+establecido en el Artículo 2.6.3
+de la Ordenanza General de Urbanismo
+y Construcciones, con un mínimo de 3 metros.
 6. Altura Máxima de Edificación : Según artículo
 2.6.3 de la
 Ordenanza
 General de
 Urbanismo y
 Construcciones.
-Para la VCA y
-VECA, 19,00
-metros,
-equivalente a 6
-pisos más
-mansarda.
 7. Antejardín Mínimo : 4,00 m.
 ZONA DE EXTENSION ZEU2.
 Usos Permitidos:
@@ -871,10 +1200,10 @@ Usos Prohibidos:
 - Todos los usos de equipamiento, residencia e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular, las contenidas en la presente Ordenanza Local.
 - Moteles y conjuntos de vivienda social y progresiva, según artículos 2.1.25 y 6.1.2. de la Ordenanza General de Urbanismo y Construcciones.
 Condiciones de Subdivisión, Urbanización y Edificación
-1. Superficie Predial Mínima : 300 m2
+1. Superficie Predial Mínima : 200 m2
 2. Densidad Habitacional
 Bruta Máxima
-Vivienda Unifamiliar VU : 136 hab/há
+Vivienda Unifamiliar VU : 230 hab/há
 Vivienda Colectiva en
 Extensión VCE : 155 hab/há
 Viv. Colectiva en
@@ -882,38 +1211,43 @@ Altura y Viv. Económica
 Colectiva en Altura,
 sobre 4 pisos. VCA/VECA : 700 hab/há
 Vivienda Económica
-Unifamiliar VEU : 136 hab/há
+Unifamiliar VEU : 184 hab/há
 Vivienda Económica
 Colectiva en
 Extensión VECE : 124 hab/há
 Vivienda Económica
 Colectiva en Altura VECA : 560 hab/há
 3. Coeficiente Máximo de
-Ocupación de Suelo : 0,8
+Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
 Constructibilidad : Libre
-5. Sistema de Agrupamiento : Aislado, sin
-adosamiento para
-predios sobre 500
-m2.
-Distanciamiento
-mínimo hacia
-deslindes de 5,00
-metros, para los
-equipamientos y
-de 6,00 metros
-para VCA y VECA.
+5. Sistema de Agrupamiento : Aislado, sin adosamiento para predios
+sobre los 500 m² y frente predial
+superior a 20 metros, excepto para
+el caso de estacionamientos abiertos
+cubiertos, que estarán siempre permitidos.
+VCA, VECA y Equipamiento : Aislado, sin adosamiento para predios
+sobre 500 m² y frente predial
+superior a 20 metros.
+Distanciamiento mínimo hacia deslindes
+de 6 metros para lotes con frente predial
+superior a 20 metros y de 8 metros
+para lotes con frente predial superior
+a 25 metros. Para este último caso,
+cuando se proyecten edificaciones de
+más de 16 metros de altura de edificación,
+el distanciamiento mínimo a deslindes
+desde el primer piso deberá aumentar en 0,50
+metros, por cada metro de incremento sobre
+esa altura.
+Excepcionalmente, para el caso de
+edificaciones de hasta 7 metros de altura,
+el distanciamiento mínimo hacia los deslindes será de 3 metros.
 6. Altura Máxima de Edificación : Según Art. 2.6.3.
 de la Ordenanza
 General de
 Urbanismo y
 Construcciones.
-Para la VCA y
-VECA, 24,00
-metros,
-equivalente a 8
-pisos más
-mansarda.
 7. Antejardín Mínimo : 4,00 m.
 ZONA DE EXTENSION ZEU3.
 Usos Permitidos:
@@ -943,14 +1277,14 @@ Extensión VECE : 96 hab/há
 Vivienda Económica
 Colectiva en Altura VECA : 720 hab/há
 3. Coeficiente Máximo de
-Ocupación de Suelo : 0,7
+Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
-Constructibilidad : 3,8
+Constructibilidad : libre
 5. Sistema de Agrupamiento
-Edificación Continua : 7,00 metros
+Edificación Continua : 7,50 metros,
 equivalente a 2
 pisos, con libre
-posibilidad de
+disponibilidad de
 fachada a partir
 de los 3,00
 metros, medidos
@@ -958,64 +1292,117 @@ desde sus
 deslindes
 laterales opuesto
 o concurrentes
-del predio. Sobre
-esta altura,
+del predio. Sobre los
+7,50 metros,
 aislado según
-Art. 2.6.3. de la
+art. 2.6.3 de la
 Ordenanza General
-de urbanismo y
+de Urbanismo y
 Construcciones,
 sin adosamiento
 para predios de
-más de 500 m2.
-En predios
-lateralmente
-enfrentados a
-una edificación
-aislada, la
-altura máxima
-para la
-continuidad será
-de 3,50 mts.,
-esto sin alterar
-el resto de las
-condicionantes
-aplicables para
-el caso.
+más de 500 m2 y frente
+predial superior a
+20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6
+metros para lotes con frente
+predial superior a 20 metros,
+de 8 metros para lotes con
+frente predial superior a
+25 metros y de 12 metros
+para lotes con frente predial
+igual o superior a 40 metros.
+Esto último, sólo para el
+caso de edificaciones que
+superen los 16 metros de
+altura a partir de la altura
+máxima para la edificación continua.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación continua, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
 Longitud máxima
 de 60% del largo
 total de sus
 deslindes
 laterales
-comunes.
-Edificación Pareada : 7,00 metros,
+comunes y a partir
+de la Línea Oficial.
+En predios
+lateralmente
+enfrentados a
+una edificación
+aislada, sin adosamiento
+y con recepción municipal la
+altura máxima
+para la
+continuidad será
+de 3,50 mts.,
+esto, sin alterar
+el resto de las
+condicionantes
+aplicables para
+el caso.
+Edificación Pareada : 7,50 metros,
 equivalente a 2
-pisos. Sobre esta
+pisos. Sobre esa
 altura, aislado
-según Art. 2.6.3.
-de la Ordenanza
-General de
-Urbanismo y
-Construcciones.
-Sin adosamiento
-para predios de
-más de 500 m2.
-Edificación Aislada : Según art. 2.6.3.
+según art. 2.6.3.
 de la Ordenanza
 General de
 Urbanismo y
 Construcciones,
 sin adosamiento
 para predios de
-más de 500 m2.
-El distanciamiento
-mínimo a deslindes
-será de 3 mts.
-6. Altura Máxima de Edificación : 36,00 metros,
-equivalente a 12
-pisos más
-mansarda
-opcional.
+más de 500 m2 y
+frente predial superior
+a 20 metros.
+Distanciamiento mínimo
+hacia deslindes de 6 metros
+para lotes con frente predial
+superior a 20 metros, de 8
+metros para lotes con frente
+predial superior a 25 metros y
+de 12 metros para lotes con
+frente predial igual o superior
+a 40 metros. Esto último,
+sólo para el caso de edificaciones
+que superen los 16 metros de altura
+a partir de la altura máxima para
+la edificación pareada.
+Excepcionalmente, para el
+caso de volúmenes de hasta
+7 metros de altura, a partir
+de la altura máxima para la
+edificación pareada, el
+distanciamiento mínimo hacia
+los deslindes será de 3 metros.
+Edificación Aislada : Según art. 2.6.3
+de la Ordenanza
+General de
+Urbanismo y
+Construcciones,
+con adosamiento.
+Para VCA, VECA y Equipamientos,
+el distanciamiento mínimo hacia
+deslindes será de 6 metros para
+lotes con frente predial superior
+a 20 metros, de 8 metros para
+lotes con frente predial superior
+a 25 metros y 12 metros para predios
+con frente predial igual o superior
+a 40 metros. Esto último, sólo para
+el caso de edificaciones que superen
+los 24 metros de altura.
+Excepcionalmente, los volúmenes
+de hasta 7 metros de altura, quedan
+liberadas de estas restricciones.
+6. Altura Máxima de Edificación : Según Artículo 2.6.3. de la Ordenanza
+General de Urbanismo y Construcciones.
 7. Antejardín Mínimo : No se exige
 ZONA DE EXTENSION ZEU4
 Usos Permitidos:
@@ -1030,21 +1417,20 @@ Usos Prohibidos:
 Condiciones de Subdivisión, Urbanización y Edificación:
 1. Superficie Predial Mínima : 200 m2
 Para VCA y VECA : 2000 m2
-Otros Usos No Residenciales : 1000 m2
 2. Densidad Habitacional
 Bruta Máxima
-Vivienda Unifamiliar VU : 200 hab/há
+Vivienda Unifamiliar VU : 250 hab/há
 Vivienda Colectiva
-en Extensión VCE : 230 hab/há
+en Extensión VCE : 250 hab/há
 Viv. Colectiva en
 Altura y Viv. Económica
 Colectiva en Altura,
 sobre 4 pisos. VCA/VECA : 700 hab/há
 Vivienda Económica
-Unifamiliar VEU : 184 hab/há
+Unifamiliar VEU : 200 hab/há
 Vivienda Económica
 Colectiva en
-Extensión VECE : 184 hab/há
+Extensión VECE : 200 hab/há
 Vivienda Económica
 Colectiva en Altura VECA : 560 hab/há
 3. Coeficiente Máximo de
@@ -1052,18 +1438,24 @@ Ocupación de Suelo : 0,6
 4. Coeficiente Máximo de
 Constructibilidad : 3,2
 5. Sistema de Agrupamiento
-VU, VEU, VCE, VECE y
-EQUIPAMIENTO : Aislado con
-adosamiento,
-pareado.
-VCA y VECA : Aislado, sin
-adosamiento para
-predios sobre
-500 m2.
-Distanciamiento
-mínimo hacia
-deslindes de
-6,00 metros.
+VU, VEU, VCE y VECE : Aislado, con adosamiento, pareado.
+VCA, VECA y Equipamiento : Aislado, sin adosamiento para predios
+sobre 500 m² y frente predial
+superior a 20 metros.
+Distanciamiento mínimo hacia deslindes
+de 6 metros para lotes con frente
+predial superior a 20 metros y de
+8 metros para lotes con frente predial
+superior a 25 metros. Para este último
+caso, cuando se proyecten edificaciones
+de más de 16 metros de altura de edificación,
+el distanciamiento mínimo a deslindes
+desde el primer piso deberá aumentar
+en 0,50 metros, por cada metro de incremento
+sobre esa altura. Excepcionalmente, para el
+caso de edificaciones de hasta 7 metros de
+altura, el distanciamiento mínimo hacia los
+deslindes será de 3 metros.
 6. Altura Máxima de Edificación : 24,00 metros,
 equivalente a 8
 pisos más
@@ -1217,7 +1609,7 @@ Las condiciones de Urbanización y Edificación para esta zona serán las establ
 ZONA ESPECIAL DE RESTRICCION POR LADERAS ZR1
 Usos Permitidos:
 - Residencial: Según lo indicado en el Articulo 2.1.25 de la Ordenanza General de Urbanismo y Construcciones.
-- Equipamiento: De Educación, sólo lo existente a la fecha de entrada en vigencia de la presente norma, Cultura, Esparcimiento y Turismo.
+- Equipamiento: De Educación, sólo lo existente a la fecha de entrada en vigencia de la presente norma y los que se emplacen en la zona ZR1 ubicada entre el valle de Lonco y el límite comunal con Concepción, donde se permitirán previo estudio técnico y/o de riesgos según corresponda, de acuerdo con lo establecido en el capítulo VI de la presente Ordenanza Local, Cultura, Esparcimiento y Turismo.
 - Infraestructura : Vial, Redes de distribución y Servicios domiciliario, Aguas lluvia, Agua potable y Aguas servidas, Redes de distribución de energía, Gas, Gasoductos y Telecomunicaciones, según lo indicado en el artículo 2.1.29 de la Ordenanza General de Urbanismo y Construcciones.
 Usos Prohibidos:
 - Actividades productivas
@@ -1249,10 +1641,15 @@ B Coeficiente máximo de ocupación de suelo
 C Coeficiente máximo de constructibilidad
 D Sistema de agrupamiento
 1 No se permiten construcciones
-Densidad Bruta Máxima : la resultante de aplicar el
-cuadro.
+Densidad Bruta Máxima : 320 hab/há
 Altura Máxima de
-Edificación : según art. 2.6.3 de la
+Edificación : Hasta la cota de nivel 75, 14 metros,
+equivalente a 5 pisos. Lo anterior,
+para aquellos territorios que no
+contemplan franjas de amortiguación
+del tipo área verde de borde, entre
+las zonas ZU2-A y ZR1, resto
+según art. 2.6.3 de la
 Ordenanza General de
 Urbanismo y Construcciones
 Antejardín Mínimo : 2 m.
@@ -1264,11 +1661,12 @@ Los proyectos que se presenten en toda la zona ZR1 deberán considerar los estud
 . En los terrenos que presenten alteración en su capa superficial por efectos de la erosión, se deberán considerar obras de protección y de drenaje
 de aguas lluvia como una manera de mitigar este impacto.
 ZONA ESPECIAL DE RESTRICCION POR INFRAESTRUCTURA SANITARIA ZR2
-Esta zona corresponde a la instalación de infraestructura de Planta de Tratamiento de Aguas Servidas, la que deberá cumplir los requisitos que señala el DFL Nº 382/88 Ley General de Servicios Sanitarios, y su construcción y operación se ajustará a lo señalado en el artículo 88º del DS Nº 30 (SECPRES), de 27 de Marzo de 1997, D.O. del 3 de Abril de 1997, Reglamento del Sistema de Evaluación de Impacto Ambiental y sus modificaciones.
+Esta zona corresponde a la instalación de infraestructura sanitaria, la que deberá cumplir los requisitos que señala el DFL Nº 382/88 Ley General de Servicios Sanitarios, y su construcción y operación se ajustará a lo señalado en el artículo 88º del DS Nº 30 (SECPRES), de 27 de Marzo de 1997, D.O. del 3 de Abril de 1997, Reglamento del Sistema de Evaluación de Impacto Ambiental y sus modificaciones.
+Se deberá respetar las condiciones de Subdivisión, Urbanización y Edificación de la zona mayor en que se inscribe el polígono con este tipo de destino.
 Usos Permitidos:
 - Infraestructura Sanitaria: Excepto rellenos sanitarios, vertederos y plantas de transferencia de basura.
 Usos Prohibidos:
-- Todos los usos de equipamiento, residencia, actividades productivas e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular las contenidas en la presente Ordenanza Local.
+- Todos los usos de equipamiento, actividades productivas e infraestructura exceptuados y/o no mencionados como permitidos, según corresponda, con las excepciones que puedan aplicarse según lo establecido en la Ordenanza General de Urbanismo y Construcciones y en particular las contenidas en la presente Ordenanza Local.
 ZONA ESPECIAL DE RESTRICCION POR INSTALACIONES DE FERROCARRIL ZR3.
 Esta zona está constituida por las fajas de 10 metros de ancho a ambos costados de las vías férreas, y las condiciones para su utilización estarán sujetas a las normas establecidas en la Ley General de Ferrocarriles cuyo texto refundido fue fijado por D.S. 1157 (Fomento) de 1931, del Diario Oficial del 16.09.31 y sus modificaciones.
 ZONA ESPECIAL DE RESTRICCION POR QUEBRADAS ZR4.
@@ -1353,10 +1751,12 @@ Condiciones de Subdivisión, Urbanización y Edificación:
 2. Coeficiente Máximo de
 Ocupación de Suelo : 0,4
 3. Sistema de Agrupamiento : Aislado, sin
-adosamiento
-4. Altura Máxima de Edificación : Según rasante de
-45º aplicada en
-los deslindes
+adosamiento. Distanciamiento
+mínimo a deslindes de 3 metros
+con habilitación de áreas verdes
+sobre las franjas resultantes de
+la aplicación de esta condicionante.
+4. Altura Máxima de Edificación : 12,5 metros.
 ZONA ESPECIAL DE VALOR NATURAL, ZVN.
 Corresponde a las zonas que en razón de sus especiales características físicas, de paisaje, vegetación y valor ambiental, deben ser protegidas en forma especial. Para los efectos normativos esta zona se rige por lo establecido en el capítulo V.1 de la Ordenanza del Plan Regulador Metropolitano de Concepción.
 Usos Permitidos:
