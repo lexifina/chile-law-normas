@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Sr. Mario Jerez Espina, RUN. 10.273.354-1, al cargo de Director de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, grado 2º E.U.S., titular, a contar del 1º de octubre de 2009.
+2.- Déjase establecido que el profesional en referencia se encuentra sujeto a sumario administrativo, que no está acogido a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud.
