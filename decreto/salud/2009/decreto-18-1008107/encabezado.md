@@ -1,0 +1,3 @@
+DESIGNA COMO SECRETARIA REGIONAL MINISTERIAL DE SALUD SUPLENTE DE LA ARAUCANÍA A D. GLORIA CUEVAS DÍAZ
+Núm. 18.- Santiago, 6 de abril de 2009.- Vistos: Renuncia Voluntaria del Seremi de Salud de la Región de la Araucanía, lo dispuesto en los artículos 4° inciso primero, 7° letra b), y 14 del decreto con fuerza de ley N° 29 de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; artículo 62° del decreto con fuerza de ley N° 1-19.175 del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley 19.175 y teniendo presente las facultades que me confiere el artículo 32° N° 12 de la Constitución Política de la República de Chile.
+Decreto:
