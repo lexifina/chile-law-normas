@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República Federativa del Brasil para el Establecimiento de la Comisión Bilateral Brasil - Chile, suscrito en Sao Paulo, el 30 de julio de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
