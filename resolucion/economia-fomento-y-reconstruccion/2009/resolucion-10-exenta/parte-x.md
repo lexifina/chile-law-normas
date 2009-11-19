@@ -1,0 +1,3 @@
+1.- Modifícase la resolución Nº 5, de 2009, del Director Zonal de Pesca XIV, X y XI Regiones , que estableció medidas de administración para las especies salmónidas en Lago que indica, en el sentido de reemplazar la letra a) del numeral 2.- por el siguiente:
+a) Pesca con devolución de todas las especies de truchas. Sólo se permitirá la captura de 1 ejemplar de las especies de salmón salar, salmón coho o salmón chinook, en cada jornada de pesca y por pescador. Cumplida dicha cantidad, el resto de los ejemplares deberán ser devueltos de la mejor manera posible a su medio.
+2.- La infracción a lo dispuesto en la presente resolución será sancionada con las penas y en conformidad al procedimiento contemplado en la ley Nº 20.256.
