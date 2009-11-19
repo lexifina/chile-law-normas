@@ -1,7 +1,0 @@
-MODIFICA RESOLUCIÓN Nº 694 EXENTA, DE 2008, QUE FACULTA A FUNCIONARIOS DEL DEPARTAMENTO ARCHIVO GENERAL PARA FIRMAR ÓRDENES DE SERVICIO Y OTROS DOCUMENTOS, EN LA FORMA QUE INDICA
-Santiago, 8 de junio de 2009.- Hoy se resolvió lo que sigue:
-Núm. 1.659 exenta.- Vistos: Lo dispuesto en el DFL Nº1/19.653, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; ley Nº 19.477, Orgánica del Servicio, en su artículo 7º letras k) y o); ley Nº4.808 sobre Registro Civil; ley Nº 19.880 que Establece las Bases de los Procedimientos Administrativos que Rigen los Actos de los órganos de la Administración del Estado, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que establece normas sobre exención del trámite de toma de razón.
-Considerando:
-1.- Que, por resolución exenta Nº 694, de fecha 29 de febrero de 2008, se delegó en la Jefa del Departamento Archivo General y en las personas que se indican, la facultad de firmar las órdenes del Servicio que se dicten con respecto de las materias que allí se describen.
-2.- Que, para el buen funcionamiento del Servicio, se hace necesario modificar la resolución exenta Nº 694, de 2008, en la forma que se indica a continuación, a fin de facultar a funcionarios del Departamento Archivo General, que más adelante se individualizan, para firmar órdenes del Servicio que en cada caso se señalan,
-Resolución:
