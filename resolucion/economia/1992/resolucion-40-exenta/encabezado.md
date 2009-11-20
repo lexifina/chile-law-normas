@@ -1,2 +1,0 @@
-NOMBRA INTEGRANTES DE COMISION TECNICA QUE INDICA Núm. 40 exenta.- Santiago, 13 de Abril de 1992.- Visto: Lo dispuesto en el artículo 6° de la Ley 18.480, el cual fue modificado por el número 7 del artículo 1° de la Ley 18.653, y en la resolución N° 55, de 1992, de la Contraloría General de la República, y las proposiciones formuladas por el señor Presidente del Banco Central de Chile y el señor Director Nacional de Aduanas, en los oficios N°s. 16.165, de 1991, y 00302, de 1992, respectivamente.
-Resuelvo
