@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de la fecha del presente decreto y por el plazo de dos años, a don Patricio Zapata Larraín, RUT Nº 7.939.556-0, como representante del Gobierno ante el Consejo de la Editorial Jurídica de Chile o Editorial "Andrés Bello".
