@@ -1,0 +1,1 @@
+Artículo octavo.- Publicada la presente ley, por medio de un decreto del Ministerio de Hacienda expedido bajo la fórmula "Por orden del Presidente de la República" podrá modificarse la glosa 02, letra e) del Programa 01 del presupuesto vigente del Servicio Electoral.
