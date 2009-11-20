@@ -1,1 +1,0 @@
-Modifícase la resolución ministerial exenta Nº 40, de 13 de abril de 1992, de esta Secretaría de Estado, en el sentido de designar a la Sra. Ana María Vallina Hernández, en reemplazo del Sr. Sebastián Sáez Contreras, como representante titular del Ministerio de Economía, Fomento y Reconstrucción en la Comisión Técnica a que se refiere el artículo 6º de la ley 18.480.
