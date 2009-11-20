@@ -1,0 +1,1 @@
+Artículo cuarto.- La planta de personal del Servicio Electoral fijada por el artículo único, número 1), de esta ley, y el encasillamiento a que se refieren las disposiciones transitorias precedentes, regirán a contar de la total tramitación de la resolución indicada en el artículo primero transitorio de la presente ley.
