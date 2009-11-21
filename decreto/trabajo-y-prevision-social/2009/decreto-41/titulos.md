@@ -1,0 +1,1 @@
+1.- Apruébanse las Bases elaboradas al efecto para la realización de la licitación pública del servicio de administración de cuentas de capitalización individual establecido por el Título XV del decreto ley N° 3.500, de 1980 , cuyo texto se inserta a continuación:
