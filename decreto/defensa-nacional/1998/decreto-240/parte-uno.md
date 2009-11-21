@@ -1,8 +1,6 @@
 Artículo uno. Fíjase la siguiente nómina oficial de caletas de pescadores artesanales, de carácter permanente, situadas en el Borde Costero del litoral de la República.
 I Región de Tarapacá
 Provincia Caleta
-Arica Arica
-Camarones
 Iquique Pisagua
 Riquelme
 Cavancha
@@ -73,6 +71,8 @@ Guanaqueros
 Tongoy
 Puerto Aldea (Hornilla)
 Totoral
+El Apolillado
+Playa Chica de La Herradura
 Limarí Talcaruca
 Limarí
 Talquilla
@@ -107,6 +107,8 @@ Papagallo
 San Pedro de Concón
 Higuerilla
 Montemar
+Provincia Caleta (uso temporal)
+Valparaíso Alejandro Selkirk
 San Antonio Cartagena
 Las Cruces
 Algarrobo
@@ -240,38 +242,6 @@ SUPRIMIDO
 Nehuentué
 X Región de Los Lagos
 Provincia Caleta
-Valdivia Amargos
-Huape
-Mancera
-Chaihuín
-Huiro
-San Carlos
-Bahía San Juan
-La Aguada
-Corral Bajo
-Corral
-Lamehuapi
-Hueicolla
-Mississipi
-Maiquillahue
-Mehuín
-Los Molinos
-El Piojo
-Niebla
-La Misión
-Bonifacio
-San Ignacio
-Isla del Rey
-Valdivia
-Chan-chan
-Osorno Manquemapu
-San Pedro
-Milagro
-Pucatrihue
-Cóndor
-Manzano
-Muicolpue
-Bahía Mansa
 Llanquihue Calbuco - La Vega
 Isla Tabón
 Chayahue
@@ -356,6 +326,11 @@ Puerto Bonito
 Puerto Hualaihué
 Rolecha
 Huequi
+Trentelhué
+Quetén
+Chauchil
+Lleguimán
+Quiaca
 Redelhue
 Chiloé Ancud
 Caipulli
@@ -487,3 +462,41 @@ SUPRIMIDO
 Barranco Amarillo
 Antártica Chilena Puerto Williams
 Puerto Toro
+XIV REGIÓN DE LOS RÍOS
+Provincia Caleta
+Valdivia Amargos
+Huape
+Mancera
+Chaihuín
+Huiro
+San Carlos
+Bahía San Juan
+La Aguada
+Corral Bajo
+Corral
+Lamehuapi
+Hueicolla
+Mississipi
+Maiquillahue
+Mehuín
+Los Molinos
+El Piojo
+Niebla
+La Misión
+Bonifacio
+San Ignacio
+Isla del Rey
+Valdivia
+Chan-chan
+Osorno Manquemapu
+San Pedro
+Milagro
+Pucatrihue
+Cóndor
+Manzano
+Muicolpue
+Bahía Mansa
+XV REGIÓN DE ARICA Y PARINACOTA
+Provincia Caleta
+Arica Arica
+Camarones
