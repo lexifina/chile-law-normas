@@ -1,0 +1,1 @@
+Acéptase a contar del 27 de julio de 2009, la renuncia voluntaria formulada por doña Patricia del Carmen Jiménez Gallardo, RUN 9.159.007-7, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Magallanes y Antártica Chilena.
