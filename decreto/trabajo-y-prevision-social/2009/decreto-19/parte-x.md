@@ -1,0 +1,1 @@
+Acéptase a contar del 27 de abril de 2009, la renuncia no voluntaria que don Carlos Mario Orlando Ossandón Cañas, RUT. N° 06.138.484-7, Grado "C" E.U.S., formula a su cargo de Subsecretario de Previsión Social.
