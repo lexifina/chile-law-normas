@@ -1,1 +1,0 @@
-Tercero: Reconócese plena validez a todos los actos administrativos realizados en virtud de la subrogación a la que se hace referencia en el Considerando N° 1 del presente decreto, por el período comprendido entre el 7 de noviembre de 2008 y hasta la total tramitación del presente decreto.
