@@ -1,0 +1,1 @@
+Desígnase, desde el 22 al 24 de julio de 2009, como Ministro del Interior Subrogante, a don José Antonio Viera-Gallo Quesney, actual Ministro de la Secretaría General de la Presidencia, quien por razones de buen servicio, debió asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
