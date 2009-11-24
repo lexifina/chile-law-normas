@@ -94,6 +94,7 @@ En la acera oriente de la calle Latorre y Vivar entre Félix Hoyos y Vicuña Mac
 Artículo 10° Excavaciones para subterráneos:
 En la zona preferentemente comercial ( ZU-2 ) se podrá excavar la totalidad del terreno para la habilitación de subterráneos.
 En las zonas preferentemente residenciales las excavaciones para subterráneos no podrán exceder del 70% de la superficie predial.
+Igualmente, en la Zona ZU-9, se podrá excavar la totalidad del terreno para la habilitación de subterráneos
 Artículo 11° Equipamiento:
 Todos los terrenos o edificios destinados a equipamiento deberán cumplir con las condiciones de habitabilidad que señala la legislación vigente y deberán respetar las disposiciones sobre uso del suelo que se establecen en este Plan Regulador.
 Los edificios de equipamiento con afluencia masiva de público deberán presentar un estudio de impacto ambiental y de impacto vial, conforme al la Ley de Base del medio Ambiente y al Reglamento vigente.
@@ -340,6 +341,20 @@ VER DIARIO OFICIAL DE 04.10.2004, PÁGINA 8.
 Disposiciones complementarias:
 - Las canchas deportivas y graderías de público no se contabilizan para el cálculo de la ocupación del suelo.
 - El equipamiento complementario sobre las áreas verdes requiere de aprobación del Concejo Municipal por tratarse de bien nacional de uso público, sujetos a la administración municipal.
+Zona ZU-9
+Esta Zona se encuentra delimitada por las calles El Abra, por el norte; Avenida Grau, por el oriente y por el sur, y por Avenida Balmaceda por el poniente, tal como queda graficado en el Plano Modificación PRC-06.
+El área territorial de la Zona ZU-9 está comprendida en la línea poligonal cerrada, definida por los puntos 1-2-3-4, descrita a continuación:
+Cuadro Nº 1
+• Usos de suelo permitidos:
+- Equipamiento de Salud
+- Equipamiento de Servicio
+- Residencial
+- Área Verde
+• Uso de suelo prohibido:
+- Todos los no indicados como permitidos
+Condiciones de Subdivisión predial y Edificación.
+Cuadro Nº 2 Uso de Suelo: Equipamiento Salud
+Cuadro Nº 3 Usos de Suelo: Residencial y Equipamiento de Servicios
 ZONA ZE - 1 : Expansión Comercial.
 Usos permitidos:
 - Vivienda
