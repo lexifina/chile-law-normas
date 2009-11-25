@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Sirve a Chile", que podrá usar también el nombre de "O.N.G. Sirve a Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 2008 y 2 de septiembre 2009, ambas otorgadas ante el Notario Público de Puente Alto don Eugenio Camus Mesa.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
