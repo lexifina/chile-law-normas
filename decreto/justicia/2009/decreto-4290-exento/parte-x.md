@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio Santa Isabel", pudiendo utilizar el nombre de fantasía para todos los efectos legales, de "Colegio Santa Isabel" con domicilio en la provincia de Quillota, Región de Valparaíso.
+2. - Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de abril de 2005, 9 de febrero y 27 de julio de 2009, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
