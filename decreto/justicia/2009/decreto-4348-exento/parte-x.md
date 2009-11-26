@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Sociedad Chilena de Políticas Públicas", que podrá usar el nombre de fantasía de "Sociedad de Políticas Públicas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de abril, 14 de septiembre y 23 de octubre de 2009, otorgadas ante el Notario Público de Santiago, don Sergio Rodríguez Garcés.
