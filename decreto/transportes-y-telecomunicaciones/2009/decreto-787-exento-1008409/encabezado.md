@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA
+Núm. 787 exento.- Santiago, 30 de septiembre de 2009.- Vistos: Lo dispuesto en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL Nº1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; el decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones; el decreto ley Nº 799, de 1974, del Ministerio del Interior; el oficio circular Nº 26, de 15 de abril de 2003, de los Ministerios de Hacienda y del Interior; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia.
+Considerando:
+1. Que la Subsecretaría de Telecomunicaciones, entre otras funciones, debe fiscalizar el correcto funcionamiento de los servicios de telecomunicaciones en todo el territorio nacional.
+2. Que esta labor, por su naturaleza, puede ser realizada en un horario que exceda la jornada de trabajo habitual, resultando necesario para ello mantener en circulación los vehículos destinados al efecto, sin restricción de horario, pudiendo así utilizarlos los días sábados en la tarde, domingos y festivos,
+Decreto:
