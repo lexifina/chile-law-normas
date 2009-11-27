@@ -1,0 +1,5 @@
+MODIFICA PLAN REGULADOR COMUNAL
+Santa Juana, 13 de noviembre de 2009.- Esta Alcaldía ha decretado en el día de hoy lo siguiente:
+Núm. 3.235.- Vistos: Las facultades que me otorga la ley 18.695 Orgánica Constitucional de Municipalidades, especialmente en los artículos 3, 5 y 6; los antecedentes que conforman el Plan Regulador Comunal; acuerdo Nº 223 del Concejo Municipal, adoptado en Sesión Ordinaria Nº 81 de fecha 14 noviembre 2006; decreto alcaldicio Nº 2.905 de fecha 15.noviembre.2006, que aprueba el Plan Regulador Comunal; Of. Ord. Nº 2.174 del 27 noviembre 2006 de Secretaría Regional Ministerial de la Vivienda y Urbanismo, que adjunta el Informe Técnico favorable del Departamento de Desarrollo Urbano e Infraestructura; acuerdo Nº 94 del Concejo Municipal, adoptado en Sesión Ordinaria de fecha 01.09.2009, mediante el cual se aprobó modificación al Plan Regulador Comunal,
+Considerando: La necesidad de crecimiento poblacional, se definió una modificación al Plan Regulador Comunal de Santa Juana, ajustando los límites de las Zonas ZEXT-1 y ZEXT-2,
+Decreto:
