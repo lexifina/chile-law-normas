@@ -1,0 +1,4 @@
+1.- Apruébese la modificación al Plan Regulador Comunal, promulgado por decreto alcaldicio Nº 3.087 de fecha 5 de noviembre de 2006 de la Ilustre Municipalidad de Santa Juana , publicado en el Diario Oficial de fecha 15 de diciembre de 2006, en el sentido de ajustar los límites de las Zonas ZEXT-1 y ZEXT-2.
+Lo anterior, de acuerdo a lo graficado en el Plano MPRSJ-01 denominado "Modificación Plan Regulador Comunal de Santa Juana Zonas ZEXT-1 y ZEXT-2", confeccionado a escala 1:5.000 por la Dirección de Obras Municipales de Santa Juana.
+2.- Publíquese el presente decreto en el Diario Oficial de la República y un extracto del mismo en algún diario de mayor circulación en la comuna.
+3.- Archívese el plano MPRCSJ-01 denominado "Modificación Plan Regulador Comunal de Santa Juana Zonas ZEXT-1 y ZEXT-2", en el Conservador de Bienes Raíces respectivo.
