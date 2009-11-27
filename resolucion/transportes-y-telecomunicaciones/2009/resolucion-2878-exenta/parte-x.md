@@ -1,0 +1,2 @@
+1.- Prohíbese, desde el 24.11.2009 hasta 28.02.2010, la circulación de todo tipo de vehículos motorizados por Av. Walker Martínez, entre Av. Colombia y Av. México, de la comuna de La Florida.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
