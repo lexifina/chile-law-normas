@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Jean-Jacques Duhart Saurel, Ministro de Economía, Fomento y Reconstrucción (S).
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Jorge Chocair Santibáñez, Subsecretario de Pesca.
