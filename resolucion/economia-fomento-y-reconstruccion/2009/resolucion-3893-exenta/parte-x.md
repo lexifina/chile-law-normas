@@ -1,0 +1,4 @@
+1.- Fíjase la siguiente nómina de beneficiarios, y autorízase el pago del beneficio por la suma que en cada caso se indica, que en su totalidad asciende a la suma de $15.400.000 (quince millones cuatrocientos mil pesos):
+2.- Autorízase al Departamento Administrativo para efectuar el giro de los correspondientes cheques.
+3.- Déjase constancia que la presente nómina de beneficiarios para el Programa de Apoyo Social, consistente en Aportes para Gastos de Educación de Hijos(as) de trabajadores desplazados del sector pesquero industrial, bajo la vigencia de la ley Nº 19.713, implica un monto de $15.400.000 (quince millones cuatrocientos mil pesos), de un total aprobado de hasta $170.000.000 (ciento setenta millones de pesos).
+4.- Impútese el gasto que demande la presente resolución a la Partida 07, Capítulo 03, Programa 02, Subtítulo 24, Ítem 03, Asignación 002, del presupuesto vigente para el año 2009 del Fondo de Administración Pesquero.
