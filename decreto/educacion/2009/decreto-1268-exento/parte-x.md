@@ -1,0 +1,1 @@
+Por decreto exento Nº 1.268 de fecha 30 de junio de 2009, del Ministerio de Educación, se remplazan a contar del año 2009, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Crownliet, que fueran aprobadas por decreto exento de Educación Nº 179, del 8 de marzo de 2002 .
