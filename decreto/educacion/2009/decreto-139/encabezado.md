@@ -1,0 +1,9 @@
+MODIFICA DECRETO Nº 65, DE 2004, QUE APROBÓ EL REGLAMENTO DEL FONDO NACIONAL DE DESARROLLO CULTURAL Y LAS ARTES
+Núm. 139.- Santiago, 27 de abril de 2009.- Considerando:
+Que, la ley Nº 19.891 crea el Consejo Nacional de la Cultura y las Artes y el Fondo Nacional de Desarrollo Cultural y las Artes, tiene por misión promover un desarrollo cultural y armónico, pluralista y equitativo entre los habitantes del país, a través del fomento y difusión de la creación artística nacional, así como de la preservación, promoción y difusión del patrimonio cultural chileno, adoptando iniciativas públicas que promuevan una participación activa de la ciudadanía en el logro de tales fines.
+Que, para cumplir con los objetivos antes señalados la citada ley ha creado el Fondo Nacional de Desarrollo Cultural y las Artes.
+Que, el decreto supremo N° 65, de 2004, del Ministerio de Educación aprobó el Reglamento del Fondo Nacional de Desarrollo Cultural y las Artes.
+Que, a fin de modernizar ciertos aspectos reglamentarios con el objeto de cumplir de manera más eficiente, eficaz y oportuna con las finalidades del Fondo, se hace necesario modificar dicho Reglamento, para la adecuada ejecución de los recursos, conforme a lo acordado por el Directorio Nacional del Consejo de la Cultura y las Artes en sesión ordinaria N° 55, de fecha 24 de octubre de 2008.
+Visto: Lo dispuesto en la ley N° 18.956, que reestructura el Ministerio de Educación; en la ley N° 19.891, que crea el Consejo Nacional de la Cultura y las Artes y el Fondo Nacional de Desarrollo Cultural y las Artes; en el decreto supremo N° 65, de 2004, del Ministerio de Educación y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República y en los demás antecedentes tenidos a la vista,
+Decreto:
+Modifícase el decreto supremo de Educación Nº 65, de 2004 , que aprueba el Reglamento del Fondo Nacional de Desarrollo Cultural y las Artes, en el sentido que a continuación se indica:
