@@ -1,0 +1,9 @@
+1º.- Delégase en el Ministro de Salud la facultad de suscribir bajo la fórmula "Por orden de la Presidenta de la República", los decretos relativos a las materias que a continuación se indican:
+1. Autorización para la eliminación de documentos.
+2. Aprobación de Normas Técnicas.
+2º.- Delégase en la Subsecretaria de Salud Pública la facultad de representar al Fisco en los actos y contratos, y en los actos administrativos aprobatorios de ellos, relativos a las materias que a continuación se indican:
+1. Contratos para el arriendo de bienes inmuebles y para la adquisición o suministro de bienes muebles, financiados por recursos asignados a su Presupuesto o encomendados en virtud de un convenio de colaboración ya sea con personas naturales o jurídicas, nacionales o extranjeras.
+2. Convenios para la ejecución de acciones relacionadas con los fines de la Subsecretaría, de acciones de apoyo y otros de prestación de servicios, financiados por recursos asignados a su Presupuesto o encomendados en virtud de un convenio de colaboración ya sea con personas naturales o jurídicas, nacionales o extranjeras.
+3º.- Delégase en el Subsecretario de Redes Asistenciales la facultad de representar al Fisco en los actos y contratos, y en los actos administrativos aprobatorios de ellos, relativos a las materias que a continuación se indican:
+1. Contratos para el arriendo de bienes inmuebles y para la adquisición o suministro de bienes muebles, financiados por recursos asignados a su Presupuesto o encomendados en virtud de un convenio de colaboración ya sea con personas naturales o jurídicas, nacionales o extranjeras.
+2. Convenios para la ejecución de acciones relacionadas con los fines de la Subsecretaría, de acciones de apoyo y otros de prestación de servicios, financiados por recursos asignados a su Presupuesto o encomendados en virtud de un convenio de colaboración ya sea con personas naturales o jurídicas, nacionales o extranjeras.
