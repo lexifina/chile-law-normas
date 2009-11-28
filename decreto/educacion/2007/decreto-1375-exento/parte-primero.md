@@ -52,7 +52,7 @@ Nº Placa Unica : WK 9961-3
 6.- Vehículo : Automóvil
 Marca : Hyundai
 Modelo : Elantra 2.0 GLS AT AC 2AB
-Año fabricación : 2008 D.O. 14.07.2008
+Año fabricación : 2008
 Nº motor : G4GC7112400
 Nº chasis : KMHDU41DP8U393483
 Reg. Nacional
@@ -72,7 +72,7 @@ Nº Placa Unica : SW. 2312-6
 8.- Vehículo : Camioneta
 Marca : Chevrolet
 Modelo : Luv D-Max 3.5 4WD DAB
-Año fabricación : 2008 D.O. 14.07.2008
+Año fabricación : 2008
 Nº motor : G277759
 Nº chasis : 8GGTFSJ768A169079
 Reg. Nacional
@@ -110,12 +110,12 @@ Vehículos
 Motorizados : NW.4485-0
 Nº Placa Unica : NW.4485-0
 12.- Vehículo : Automóvil
-Marca : Chevrolet
-Modelo : Optra II LS NB 4P 1.8
-Año : 2007
-Nº Motor : F18D3043875K
-Nº Chassis : KL1JJ52B07K621807
+Marca : Nissan
+Modelo : Sentra 1.8 Aut.
+Año Fabricación : 2004
+Nº Motor : QG18794825R
+Nº Chasis : 3N1CB51S2ZL025361
 Reg. Nacional
 Vehículos
-Motorizados : MZ.9481-9
-Nº Placa Unica : MZ.9481-9
+Motorizados : XV.2896-4
+Placa Única : XV.2896-4
