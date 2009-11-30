@@ -1,4 +1,4 @@
-1.- Modifícase la Resolución Exenta Nº 876 (V. y U.), de 2009 , que llama a concurso para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda para el año 2009, reemplazando la tabla inserta en su número 2°, donde se establecen los recursos dispuestos para la selección para cada región, por la siguiente:
+1.- Modifícase la Resolución Exenta Nº 876 (V. y U.), de 2009, que llama a concurso para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda para el año 2009, reemplazando la tabla inserta en su número 2°, donde se establecen los recursos dispuestos para la selección para cada región, por la siguiente:
 Región Recursos (UF)
 Arica y Parinacota 92.532,0
 Tarapacá 21.460,0
