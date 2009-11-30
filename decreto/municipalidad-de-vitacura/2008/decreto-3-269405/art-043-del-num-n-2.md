@@ -14,6 +14,7 @@ Cada una de estas zonas están delimitadas en el plano PRCV-93 lámina 2 sobre U
 La actividad a la que se destine cualquier propiedad en la comuna deberá estarse a lo dispuesto en el Art. 2.1.36. de la Ordenanza General y ajustarse a las normas de Usos de Suelo correspondientes a la Zona donde se encuentre emplazada, de acuerdo a las Zonas de Usos de Suelo que establece la presente Ordenanza.
 a) Sin perjuicio de lo cual, en el Subsector 3 de la Modificación Sector Colegio Saint George, se permite expresamente Equipamiento Mayor (1).
 b) En el predio con Uso de Suelo Equipamiento especial N° 1 Comunal, de Educación, que enfrenta calle Las Hualtatas entre Av. Tabancura y calle Barbastro, se permite expresamente Equipamiento Mediano. (2)
+c) En el predio con Uso de Suelo Equipamiento especial Nº 1 Comunal, de Educación, ubicado en Lo Beltrán 8751, Las Tranqueras 1851, se permite expresamente Equipamiento Menor.
 Para efecto de las actividades complementarias a la vivienda, a las que se refiere el Artículo 2.1.26. de la Ordenanza General de Urbanismo y Construcciones, el porcentaje máximo de superficie destinable a ellas en las Zonas U-V, U-PVEV y U-PVO será, para actividades de servicios profesionales, del 20 %, con un máximo de 70 m2., y para pequeños comercios e industrias artesanales, del 10 %, con un máximo de 35 m2. Si ambos tipos de actividades se implantan simultáneamente en una misma vivienda la superficie total ocupada no deberá exceder en ningún caso el 20 %. En el caso de viviendas económicas acogidas al D.F.L. 2 de 1959, las actividades complementarias a la vivienda se atendrán a lo dispuesto en el inciso 5º del Art. 162 de la Ley General de Urbanismo y Construcciones, con usos que deben tener carácter inofensivo, no provocar ruidos ni olores molestos, ni implicar actividades con atención masiva de público.
 _______________________________
 (1) Modificado por Decreto Alcaldicio sección 1ª Nº
@@ -245,21 +246,27 @@ Cuadro 54: Zona U-Ee1, Uso Equipamiento Especial Nº 1, Culto y Cultura
 Exposición o Difusión
 2. Av. Presidente Kennedy
 9350 Centro Cultural
-3. Av. Manquehue 1320 Actividades de
+3 Lo Beltrán 8751,
+Las Tranqueras 1851 Centro Cultural
+4. Av. Manquehue 1320 Actividades de
 desarrollo espiritual o
 religioso
-4. Av. Vitacura 3729 Actividades de desarrollo
+5 Av. Padre Hurtado
+848, Mar Jónico 8860 Actividades de
+desarrollo espiritual
+o religioso
+6. Av. Vitacura 3729 Actividades de desarrollo
 espiritual o religioso
-5. Av. Vitacura 7401 Actividades de desarrollo
+7. Av. Vitacura 7401 Actividades de desarrollo
 espiritual o religioso
-6. Cleveland 8040 Actividades de desarrollo
+8. Cleveland 8040 Actividades de desarrollo
 espiritual o religioso
-7. Costanera Norte Av.
+9. Costanera Norte Av.
 Santa María 5600 Actividades de desarrollo
 espiritual o religioso
-8. Jaques Cazotte 5600 Actividades de desarrollo
+10. Jaques Cazotte 5600 Actividades de desarrollo
 espiritual o religioso
-9. Puerto Rico 7950 Actividades de desarrollo
+11. Puerto Rico 7950 Actividades de desarrollo
 espiritual o religioso
 _______________________________
 (1) Modificado por Decreto Alcaldicio sección 1ª Nº
@@ -307,8 +314,9 @@ educacional
 educacional
 17. Lo Arcaya 1970 Establecimiento
 educacional
-18. Lo Beltrán 875(1) Establecimiento
-educacional
+18 Lo Beltrán 8751,
+Las Tranqueras 1851 Establecimiento
+Educacional
 19. Padre Damián de
 Veuster 2215 Establecimiento
 educacional
