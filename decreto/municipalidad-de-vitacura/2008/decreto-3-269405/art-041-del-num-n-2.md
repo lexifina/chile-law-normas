@@ -474,10 +474,9 @@ b) Los accesos vehiculares de los terrenos esquina no deberán hacerse por la ca
 _______________________________
 (1) Modificado por Decreto Alcaldicio sección 1ª Nº
 3/931, D.O. 23.04.03. (Modificación Nº 2)
-r. Área E-Ae2: Edificación Aislada especial N° 2, Sector Av. Luis Carrera (1)
-Esta área comprende los terrenos situados dentro del polígono 1-2-3-4-5-6-7-8-9-1 graficado en el Plano MR-04-01. Abarca las propiedades ubicadas al costado sur de Av. Luis Carrera entre Candelaria Goyenechea y San Josemaria Escrivá de Balaguer, más su retorno por ambas esquinas.
+r. Área E-Ae2: Edificación Aislada especial N° 2,
 Dentro de esta área, los proyectos que no sean de densificación se regirán por las normas del área E- Ab3 (Edificación Aislada baja Nº 3). En lo que respecta a proyectos de densificación, se aplicarán las siguientes condiciones especiales:
-Cuadro 35: Área E-Ae2: Edificación Aislada especial Nº 2, Sector Av. Luis Carrera
+Cuadro 35: Área E-Ae2: Edificación Aislada especial Nº 2
 NOTA: VER DIARIO OFICIAL DE 21.02.2008, PAGINA 19
 NOTAS:
 a) El área libre deberá ubicarse a nivel del
