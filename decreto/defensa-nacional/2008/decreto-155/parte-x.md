@@ -1,0 +1,6 @@
+1.- Modifícase el artículo único del decreto supremo Nº 50, de 7 de octubre de 2004, del Ministerio de Defensa Nacional-Subsecretaría de Guerra , en el sentido de que se excluye de la transferencia a favor del Instituto Nacional de Deportes de Chile los inmuebles que a continuación se indican:
+V REGIÓN VALPARAÍSO
+a) Parte del Sitio Nº 2 de la Manzana Nº 14, Comuna de Isla de Pascua, inscrito a fojas 1, Nº 1 del Registro de Propiedad del año 1966 del Conservador de Bienes Raíces de Isla de Pascua, individualizado en Plano Nº V-2-248, en donde se encuentra el Estadio Hanga Roa ocupado por la I. Municipalidad de Isla de Pascua.
+b) Sitio Nº 1 de la manzana 14, Hanga Roa, Isla de Pascua, en donde se encuentran emplazadas instalaciones por el Servicio Nacional de Turismo como el Gimnasio Koro Paina Kori, dos multicanchas de asfalto, cancha de fútbol y camarines. Dicho Sitio figura en el Plano Nº 95.871, inscrito a fojas 1, Nº 1 del Registro de Propiedad del año 1966 del Conservador de Bienes Raíces de Isla de Pascua.
+Lo anterior, a fin de que el Ministerio de Bienes Nacionales entregue la administración de estos bienes a favor de la Ilustre Municipalidad de Isla de Pascua y del Servicio Nacional de Turismo.
+2.- El presente decreto formará parte integrante del que se modifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
