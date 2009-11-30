@@ -1,0 +1,1 @@
+Segundo: Apruébase la modificación señalada en el punto anterior, de conformidad a lo indicado en los documentos Memoria Explicativa y en la presente resolución, confeccionada por el Departamento de Desarrollo Urbano e Infraestructura de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
