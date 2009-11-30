@@ -1,0 +1,3 @@
+Modifícase la Resolución Exenta Nº 6.226, (V. y U.), de 2009 , en el siguiente sentido:
+a) Reemplázanse en la tabla inserta en el resuelvo número 1, las filas correspondientes a la Región de la Araucanía y al Total por las siguientes:
+b) Sustitúyese en la nómina de postulantes seleccionados para el otorgamiento de Subsidio Habitacional Rural, respecto del proceso de selección del mes de julio de 2009 adjunto a dicha resolución, en el lugar que procede, las líneas correspondientes a los postulantes de las comuna de Puerto Saavedra y Traiguén que a continuación se indican, en razón de habérseles otorgado un monto de subsidio inferior al que procedía:
