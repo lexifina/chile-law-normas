@@ -1,0 +1,3 @@
+Modifícase la Resolución Exenta N° 5.426 (V. y U.), de 2009 , en la siguiente forma:
+1. Reemplázase en el cuadro inserto en el resuelvo 2°, en la fila 9 de la columna Total Sub. Localización Habilitación el guarismo "0,00" por "5.793,63".
+2. Sustitúyese en el cuadro inserto en el resuelvo 4°, en la línea de la Región del Bío Bío correspondiente a Subsidio Localización el guarismo "19.058" por "24.851,63" y en la correspondiente a Total UF, el guarismo "137.136,0" por "142.929,63". Reemplázase además, en la línea del Total correspondiente a Subsidio Localización el guarismo "148.842,2" por "154.635,83"; y en la correspondiente a Total UF, el guarismo "791.797,2" por "797.590,83".
