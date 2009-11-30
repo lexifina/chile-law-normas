@@ -369,8 +369,8 @@ ARTICULO 3.4.26.- Las condiciones de ocupación de suelo, mientras no se confecc
 . Subdivisión predial mínima = 500 m2
 . Coeficiente máximo de ocupación de suelo = 0,7
 En la parte de esta zona que se encuentra afectada por la restricción del cono de aproximación del Aeródromo Carriel Sur y, mientras no se confeccionen o amplíen los límites urbanos vigentes de los instrumentos de planificación de nivel local, las condiciones de ocupación de suelo son las siguientes:
-• Subdivisión predial mínima = 2.000 m².
-• Coeficiente máximo de ocupación de suelo = 0,4.
+- Subdivisión predial mínima = 2.000 m².
+- Coeficiente máximo de ocupación de suelo = 0,4.
 ARTICULO 3.4.27.- Las Zonas de Equipamiento de Parques Metropolitanos, ZEPM, forman parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas, y corresponden a las grandes áreas verdes, públicas o privadas, del Area de Planificación Metropolitana, que por su jerarquía, localización y uso de esparcimiento y recreación, prestan un servicio que trasciende el nivel local.
 ARTICULO 3.4.28.- Las ZEPM establecidas y graficadas en el plano PRMC-01 son las siguientes:
 ZONA DE EQUIPAMIENTO DE PARQUE METROPOLITANO
@@ -1202,4 +1202,3 @@ DE RESIDUOS LIQUIDOS DE TIPO
 INDUSTRIAL Y DOMESTICO.
 ARTICULO 8.12.1.- Las instalaciones de sistemas de tratamiento de residuos líquidos de tipo doméstico se podrán localizar en el Area de Planificación Metropolitana, siempre y cuando las medidas de mitigación que determine la evaluación de impacto ambiental, garanticen que no se producirán efectos o impactos ambientales negativos.
 ARTICULO 8.12.2.- Los sistemas de tratamiento de residuos líquidos de tipo industrial, sólo se podrán localizar al interior de las zonas industriales y en el Area Rural Metropolitana, y deberán contemplar medidas de mitigación de sus efectos, las que serán establecidas y dimensionadas por los organismos competentes, en concordancia con los estudios técnicos de riesgo e impacto ambiental, que les sean exigibles.
-El artículo segundo de la RES 112, Gobierno Regional Región del Bio Bio, publicada el 31.03.2006, modificó la presente norma, en la forma que en la citada norma se indica. Dicha actualización no se ha incorporado por razones técnicas temporales.
