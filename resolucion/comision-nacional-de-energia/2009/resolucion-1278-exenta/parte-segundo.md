@@ -1,0 +1,1 @@
+Artículo segundo: Los plazos de días señalados en la presente resolución corresponden a días corridos. Cuando el último día del plazo sea inhábil, éste se entenderá prorrogado al primer día hábil siguiente.
