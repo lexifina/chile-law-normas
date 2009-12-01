@@ -1,0 +1,1 @@
+Artículo transitorio.- Declárese ajustada a derecho la aplicación de la ley N° 16.744 , que la Empresa Nacional de Aeronáutica de Chile-ENAER ha efectuado a su personal civil, hasta la fecha de entrada en vigencia de la presente ley.".
