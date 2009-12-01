@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la resolución A.1004(25), adoptada el 29 de noviembre de 2007, en el 25º Período de Sesiones de la Asamblea de la Organización Marítima Internacional (OMI), celebrado en Londres; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
