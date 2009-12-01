@@ -1,0 +1,8 @@
+ESTABLECE NORMAS PARA LA ADECUADA IMPLEMENTACIÓN DE LA LEY Nº 20.257, QUE INTRODUJO MODIFICACIONES A LA LEY GENERAL DE SERVICIOS ELÉCTRICOS RESPECTO DE LA GENERACIÓN DE ENERGÍA ELÉCTRICA CON FUENTES DE ENERGÍAS RENOVABLES NO CONVENCIONALES
+Núm. 1.278 exenta.- Santiago, 27 de noviembre de 2009.- Vistos:
+a) Lo dispuesto en los artículos 2º y 4º letra d) del DL 2.224, de 1978, que crea la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión", y
+b) Lo señalado en la ley Nº 20.257, que introduce modificaciones al DFL Nº 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, Ley General de Servicios Eléctricos, respecto de la Generación de Energía Eléctrica con Fuentes de Energía Renovables no Convencionales, en adelante "ley Nº 20.257".
+Considerando:
+a) Que el artículo 150º bis de la Ley General de Servicios Eléctricos DFL Nº 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "artículo 150º bis", establece para las empresas eléctricas que efectúen retiros desde los sistemas eléctricos con capacidad instalada superior a 200 megawatts la obligación de acreditar que un porcentaje de la energía retirada fue inyectada a los sistemas eléctricos por medios de generación renovables no convencionales, obligación que recae sobre todos los contratos de suministro suscritos a partir del 31 de agosto de 2007, y
+b) Que el artículo 2º transitorio de la ley Nº 20.257 dispone que la Comisión debe establecer, mediante resolución exenta, las disposiciones de carácter técnico que sean necesarias para la adecuada implementación de su artículo 1º transitorio y de las normas que introduce la ley Nº 20.257 a la Ley General de Servicios Eléctricos,
+Resuelvo:
