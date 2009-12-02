@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar de esta fecha la renuncia presentada por la Srta. Sofía Moreno Caprile al cargo de Secretaria Ejecutiva de la Sección Chilena de la Comisión Administradora del Tratado sobre Integración y Complementación Minera suscrito entre las Repúblicas de Chile y Argentina.
