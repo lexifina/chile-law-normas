@@ -1,0 +1,1 @@
+CUARTO: El presente Convenio Ad - Referéndum tendrá plena validez desde la publicación en el Diario Oficial del decreto supremo que lo apruebe, de conformidad con lo dispuesto por el artículo 19° del D.S. MOP N° 900 de 1996 y 69° del DS MOP N°956, de 1997.
