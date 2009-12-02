@@ -1,0 +1,2 @@
+Anótese, refréndese, tómese razón, comuníquese y publíquese.- EDMUNDO PÉREZ YOMA, Vicepresidente de la República.- Patricio Rosende Lynch, Ministro del Interior Subrogante.- Alberto Van Klaveren Stork, Ministro de Relaciones Exteriores Subrogante.- Francisco Vidal Salinas, Ministro de Defensa Nacional.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Pamela Figueroa Rubio, Subsecretaria del Interior Subrogante.
