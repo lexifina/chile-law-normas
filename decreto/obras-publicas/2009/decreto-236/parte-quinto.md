@@ -1,0 +1,1 @@
+QUINTO: El presente Convenio se firma en cinco ejemplares, quedando dos de ellos en poder de la Sociedad Concesionaria, dos en el Ministerio de Obras Públicas y el quinto deberá ser protocolizado ante Notario por la Sociedad Concesionaria conjuntamente con la transcripción del decreto supremo que apruebe el presente Convenio, conforme al artículo 9° del D.S. MOP N° 900 de 1996.
