@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 20 de octubre de 2009, como Ministra Directora del Servicio Nacional de la Mujer, a doña Carmen Ximena Andrade Lara (6.070.253-5), quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
