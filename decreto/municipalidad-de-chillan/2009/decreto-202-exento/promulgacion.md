@@ -1,0 +1,1 @@
+Publíquese el presente decreto en el Diario Oficial de la República, y un extracto del mismo en el diario local.- Sergio Zarzar Andonie, Alcalde I. Municipalidad de Chillán.- Vasco Sepúlveda Landeros, Secretario Municipal.
