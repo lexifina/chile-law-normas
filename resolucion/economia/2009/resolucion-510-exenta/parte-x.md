@@ -1,10 +1,5 @@
-1º.- La distribución de la fracción artesanal de
-la cuota global anual de captura de Anchoveta
-Engraulis ringens, Sardina común Strangomera
-bentincki y Jurel Trachurus murphyi, correspondiente
-al área marítima de la XIV Región, antes denominada
-Área Norte de la X Región, sometida al Régimen
-Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2009, se efectuará de la siguiente manera:
+1º.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta
+Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi, correspondiente al área marítima de la XIV Región, antes denominada Área Norte de la X Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2009, se efectuará de la siguiente manera:
 A) Pesquería artesanal de Anchoveta:
 VER DIARIO OFICIAL DE 12.02.2009 PAGINA 7.
 B) Pesquería artesanal de Sardina común:
