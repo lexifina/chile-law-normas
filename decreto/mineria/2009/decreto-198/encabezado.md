@@ -1,0 +1,3 @@
+MODIFICA PRECIOS DE REFERENCIA PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO
+Núm. 198.- Santiago, 1 de diciembre de 2009.- Vistos: Lo dispuesto en la ley N° 20.063, de 2005, y sus modificaciones posteriores; el decreto supremo N° 73, de 29 de septiembre de 2005, sobre Reglamento del Fondo de Estabilización de Precios de Combustibles Derivados del Petróleo, modificado por decretos supremos Nos 186 de 2006, 186 de 2008, 96 de 2009, todos del Ministerio de Minería; el Of. Ord. N°1276/2009, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en el Art. 5° del referido Reglamento; en la resolución N°1.600, de 2008, de la Contraloría General de la República, en uso de las facultades que me confiere la ley,
+Decreto:
