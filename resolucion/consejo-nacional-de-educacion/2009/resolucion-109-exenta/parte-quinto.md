@@ -1,0 +1,1 @@
+Artículo quinto: Los costos a que se refiere el artículo primero de la presente resolución deberán estar a disposición del público en las oficinas del Consejo Nacional de Educación y en su página web institucional.
