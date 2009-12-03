@@ -1,0 +1,1 @@
+Artículo tercero: Respecto de los documentos que deban ser reproducidos en forma externa, como planos, fotografías u otros, los solicitantes deberán reembolsar al Consejo el mismo precio que la empresa externa cobre a este último por los servicios de reproducción.
