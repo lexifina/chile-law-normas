@@ -1,0 +1,6 @@
+ESTABLECE NUEVOS PLAZOS DE VIGENCIA DE LOS CERTIFICADOS DE INSCRIPCIÓN EN EL REGISTRO NACIONAL DE SERVICIOS DE TRANSPORTE PÚBLICO DE PASAJEROS Y DEJA SIN EFECTO RESOLUCIÓN QUE INDICA
+Núm. 1.165 exenta.- Temuco, 2 de noviembre de 2009.- Visto: La ley Nº 19.040, ley Nº 18.059, lo dispuesto en el artículo 3º del decreto supremo Nº 212/92, modificado por el decreto supremo Nº 56/2003, ambos del Ministerio de Transportes y Telecomunicaciones, la resolución exenta Nº 525/2005, modificada por la resolución exenta Nº 158/2006 ambas de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones, y las demás normas que resulten aplicables.
+Considerando:
+1. Que, resulta necesario realizar ajustes a los plazos de vigencia de los Certificados de Inscripción, de todas las modalidades de transporte público de pasajeros, para así efectuar un eficiente proceso de renovación.
+2. Que, mediante resolución exenta Nº 525/2005 modificada por la resolución exenta Nº 158/2006, citadas en Visto, se estableció el plazo de vigencia de todos los Certificados de Inscripción en el Registro Nacional de Servicio Público de Pasajeros, en adelante Certificados de Inscripción, en 18 meses, no realizando un tratamiento especial de vigencias por tipo de servicios, en consecuencia,
+Resuelvo:
