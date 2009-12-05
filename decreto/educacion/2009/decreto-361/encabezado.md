@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE PERIODISMO 2009 A DOÑA MARÍA OLIVIA MONCKEBERG PARDO
+Núm. 361.- Santiago, 29 de septiembre de 2009.- Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 del decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; Ley Nº 19.169 sobre Premios Nacionales; Ley Nº 20.314 de Presupuestos del Sector Público para el año 2009; resolución Nº 1.600, de 2008, de la Contraloría General de la República; y Acta de Sesión del Jurado de 24 de agosto de 2009,
+Decreto:
