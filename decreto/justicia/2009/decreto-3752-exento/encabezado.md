@@ -1,0 +1,4 @@
+APRUEBA REFORMAS DE ESTATUTOS A " CLUB DEPORTIVO SACACHISPAS" , DE TALCA
+Santiago, 6 de octubre de 2009.- Hoy se decretó lo que sigue:
+Núm. 3.752 exento.- Vistos: estos antecedentes, lo dispuesto en el decreto supremo de Justicia Nº 110, de 1979, publicado en el Diario Oficial de 20 de marzo de 1979, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones; modificado por decreto supremo de Justicia Nº 679, de 2003, publicado en el Diario Oficial de 13 de febrero de 2004; en la resolución de la Contraloría General de la República Nº 1.600, de 2008, publicada en el Diario Oficial de 6 de noviembre de 2008, y en la ley Nº 19.712 y su Reglamento, contenida en el decreto supremo Nº 59, de 2001, del Ministerio Secretaría General de Gobierno; y lo informado por el Instituto Nacional de Deportes de Chile,
+Decreto:
