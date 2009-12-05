@@ -1,0 +1,2 @@
+Artículo único: Fíjanse los límites del Monumento Histórico Iglesia de La Viñita, ubicada en comuna de Recoleta, Provincia de Santiago, Región Metropolitana, declarada por decreto supremo de Educación Nº 751, de 19 de noviembre de 1990 , en el eje de la calle Recoleta y en el eje de calle Santos Dumont.
+El área protegida tiene una superficie aproximada de 1.983,94 m² como se señala en el polígono con las letras A-B-C-D-A del plano adjunto, que forma parte del presente decreto.
