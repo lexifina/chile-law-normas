@@ -1,0 +1,3 @@
+1.- Renuévase la designación de doña Magaly del Carmen Espinosa Sarria, RUN 7.013.044-0, ingeniero comercial, en el cargo de Superintendenta de Servicios Sanitarios, Grado 1º de la Planta de la Superintendencia de Servicios Sanitarios con residencia en Santiago, por un período de tres años a contar del 20 de octubre de 2009.
+2.- Establécese, que por razones de imprescindible necesidad del Servicio, la señora Magaly Espinosa Sarria, deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- El gasto respectivo se imputará al subtítulo 21 del presupuesto vigente de la Superintendencia de Servicios.
