@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada " Organización No Gubernamental de Desarrollo para la Promoción de la Educación, Emprendimiento y Cultura de la Comunidad Chileno-Eslovena" , que podrá usar también el nombre de " O.N.G. Comunidad Chileno-Eslovena" , con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 783, con fecha 20 de marzo de 2009, y las escrituras públicas de fecha 10 de julio y 9 de septiembre de 2009, otorgadas ante la notario público de Santiago doña Linda Scarlett Bosch Jiménez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
