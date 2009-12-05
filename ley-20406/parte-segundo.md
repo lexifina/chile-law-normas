@@ -1,0 +1,1 @@
+Artículo segundo.- Lo dispuesto en los incisos segundo y siguientes del artículo 62 del Código Tributario regirá a contar del 1 de enero de 2010 y respecto de las operaciones bancarias que se realicen a contar de esa fecha.
