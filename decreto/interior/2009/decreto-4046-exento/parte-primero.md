@@ -1,0 +1,1 @@
+Artículo primero: Otórgase el patrocinio del Ministerio del Interior al "Proyecto Hombres y Violencia hacia las Mujeres. Seminario Internacional y Entrenamiento en Modelo Duluth", organizado por la Fundación Domos, con la cooperación del Fondo de Desarrollo de las Naciones Unidas para la Mujer, UNIFEM, a realizarse en Santiago los días 4, 5 y 6 de noviembre de 2009.
