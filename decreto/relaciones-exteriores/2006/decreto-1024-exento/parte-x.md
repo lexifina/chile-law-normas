@@ -1,4 +1,4 @@
-1º Autorízase a circular en días sábado en la tarde, domingo y festivos, al automóvil de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores, que a continuación se singulariza, asignado al uso del señor Director General de Relaciones Económicas Internacionales don Carlos Furche G. o en su defecto al funcionario que lo subrogue;
+1º Autorízase a circular en días sábado en la tarde, domingo y festivos, al automóvil de la Dirección General de Relaciones Económicas Internacionales del Ministerio de Relaciones Exteriores, que a continuación se singulariza, asignado al uso de la Directora de Promoción de Exportaciones, señora Alicia Frohmann Steinberg o en su defecto al funcionario que lo subrogue;
 Automóvil : Sedan
 Marca : Hyundai
 Modelo : Sonata NF GLS 2.4 cc. Automático
