@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.677, de 5 de noviembre de 2009, de esta Subsecretaría, autorízase a PESQUERA ENFEMAR LIMITADA para ampliar actividades pesqueras extractivas con la nave "María Emperatriz" , en el área marítima de la V Región, por fuera del área de reserva artesanal, con red de arrastre, sobre el recurso hidrobiológico Raya volantín.
