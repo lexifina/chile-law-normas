@@ -1,0 +1,2 @@
+1º Elimínase del Registro Público de Ejecutores y Consultores del FOSIS a la entidad denominada "Sociedad de Capacitación Equipo Cuatro S.A.", RUT Nº 76.578.690-8.
+2º Remítase copia del presente decreto a Ministro de Planificación; División Jurídica de Mideplan; Director Ejecutivo de FOSIS; Fiscalía de FOSIS; Director Regional de FOSIS Región Metropolitana; oficina de partes Mideplan; oficina de partes FOSIS, y; Sociedad de Capacitación Equipo Cuatro S.A.
