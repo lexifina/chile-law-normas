@@ -1,0 +1,2 @@
+1º Elimínase del Registro Público de Ejecutores y Consultores del Fosis a la entidad denominada " GAG Consultores E.I.R.L." , RUT Nº 76.013.866-5.
+2º Remítase copia del presente decreto a Ministro de Planificación; División Jurídica de Mideplan; Director Ejecutivo de Fosis; Fiscalía de Fosis; Director Regional de Fosis; Región Metropolitana; Oficina de Partes Mideplan; Oficina de Partes Fosis, y; GAG Consultores E.I.R.L..
