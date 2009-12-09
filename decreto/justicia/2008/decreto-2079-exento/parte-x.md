@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Asturiano San Fernando", con domicilio en la provincia de Colchagua, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 2006 y 21 de diciembre de 2007, otorgadas ante los Notarios Públicos de San Fernando, don Pablo Berwart Tudela, la primera y don Mauricio Astudillo Pizarro, la segunda.
