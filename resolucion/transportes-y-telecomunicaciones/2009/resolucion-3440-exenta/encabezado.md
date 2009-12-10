@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 1 EXENTA, DE 1996
+Núm. 3.440 exenta.- Valparaíso, 5 de noviembre de 2009.- Visto: El D.S. Nº 212/92 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº 1/96, modificada por las resoluciones exentas Nº 71/97 y Nº 2.077/2006, todas ellas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, y los Oficios Nos 839 y 861 de fechas 20 de octubre y 2 de noviembre, respectivamente de la I. Municipalidad de Viña del Mar y Nº 1.274 de 27 de octubre de 2009 de Carabineros de Chile:
+Resuelvo:
