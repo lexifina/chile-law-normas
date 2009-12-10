@@ -1,0 +1,6 @@
+AUTORIZA USO EXCLUSIVO PEATONAL CALLE LOS MELÍES, EN TODA SU EXTENSIÓN, EN COMUNA DE PUERTO MONTT
+Núm. 888 exenta.- Puerto Montt, 4 de noviembre de 2009.- Visto: Lo establecido en los artículos 118º y 166º de la Ley de Tránsito Nº 18.290; la resolución Nº 59 de 1985, del Ministerio de Transportes y Telecomunicaciones; los oficios Nº T-978 de 17.07.2009 y Nº T-1321 de 01.10.2009, ambos del Sr. Alcalde de la I. Municipalidad de Puerto Montt y documentación anexa; y,
+Considerando:
+1. Que, fue realizado por el Municipio de Puerto Montt el denominado "Estudio Vial de Tránsito en el Área Adyacente al Liceo Salesiano "Padre José Fernández Pérez" de Puerto Montt", que solicita el cierre al tránsito vehicular de la calle Los Melíes, considerado: su escaso tránsito, que ambos frentes de esta vía es de propiedad del Liceo Salesiano; y, que el desplazamiento de personas por esta vía consiste preferentemente en estudiantes de este establecimiento educacional que la utilizan para acceder a sus dependencias localizadas a lo largo de su única cuadra.
+2. Que, la prohibición de circular vehículos por calle Los Melíes no afecta el sistema de transporte público de pasajeros, al no figurar dentro de la red de vías autorizadas para la locomoción colectiva, como tampoco el tránsito vehicular privado y además concede mayor seguridad al movimiento peatonal en esta vía.
+Resuelvo:
