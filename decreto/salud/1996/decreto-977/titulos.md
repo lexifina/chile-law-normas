@@ -27,6 +27,7 @@ TITULO V De los criterios microbiológicos
 Párrafo I Definiciones
 Párrafo II Disposiciones generales
 Párrafo III Especificaciones microbiológicas por grupo de alimentos
+Párrafo IV De otros criterios microbiológicos
 TITULO VI De la irradiación de alimentos
 Párrafo I Disposiciones generales
 Párrafo II Definiciones
