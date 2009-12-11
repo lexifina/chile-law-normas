@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 14 de septiembre de 2009, a doña Ximena María Rivillo Oróstica, RUT 10.499.893-3, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región Metropolitana, en el grado 4º de la E.U.S., en la ciudad de Santiago.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto en el artículo 16º de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto a los Ítem 15.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2009.
