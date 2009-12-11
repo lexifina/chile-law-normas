@@ -1,0 +1,9 @@
+CONSTITUYE COMISIÓN ASESORA PERMANENTE DE ACTUALIZACIÓN DEL FORMULARIO NACIONAL DE MEDICAMENTOS
+Núm. 42.- Santiago, 19 de junio de 2009.- Visto: Lo dispuesto en los artículos 4º y 7º del decreto con fuerza de ley Nº 1 de 2005, que fijó el texto refundido, entre otros, del decreto ley Nº 2.763 de 1979; en el decreto supremo Nº 264, de 2003, del Ministerio de Salud, que aprueba el Reglamento del Formulario Nacional de Medicamentos; en el Nº 21 del párrafo 1 del artículo 1º del decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 1.600 de 2008, de la Contraloría General de la República;
+Considerando:
+- Que en la atención de la salud, ya sea diagnóstica, preventiva o curativa, los medicamentos juegan un papel insustituible.
+- Que para una eficaz terapéutica se requiere un listado determinado de principios activos científicamente escogidos, identificados por su nombre genérico, y las formas farmacéuticas que correspondan para ser utilizados con fines preventivos, de diagnóstico y terapéuticos.
+- Que este listado históricamente se ha denominado Formulario Nacional de Medicamentos y su elaboración es una tarea esencialmente técnica en la que deben intervenir expertos, los cuales sobre la base de conocimientos, investigaciones, experiencia clínica, científica y docente propondrán la incorporación o eliminación de los medicamentos al Formulario, en la medida que sea compatible con el sistema antes enunciado y con los avances de la ciencia.
+- Que el Reglamento del Formulario Nacional de Medicamentos ordena que la responsabilidad del seguimiento y actualización del Formulario corresponderá al Ministerio, el que, mediante decreto supremo, constituirá una comisión técnico-científica, de carácter asesor, de funcionamiento permanente, y
+Teniendo presente, las facultades que me confiere el artículo 35 de la Constitución Política de la República.
+Decreto:
