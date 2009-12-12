@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Apoyo al Desarrollo de la Política Indígena en Chile 2009 - 2010", suscrito en Santiago, con fechas 20 y 28 de julio de 2009; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
