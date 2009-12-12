@@ -1,1 +1,0 @@
-Por resolución exenta Nº4.429, de 22 de diciembre de 2005, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº204081015 presentada por JOSE MIGUEL ARAYA GARAY, para instalar y operar un centro de cultivo ubicado en Bahía Coliumo, al sur de Morro Necoche, VIII Región.
