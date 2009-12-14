@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Emejota y Jotace", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto y 16 de octubre de 2009, ambas otorgadas ante los Notarios Públicos de Santiago, don Eduardo Javier Diez Morello, la primera, y don Rodrigo Marín Larraín, suplente del Titular don Eduardo Javier Diez Morello, la segunda.
