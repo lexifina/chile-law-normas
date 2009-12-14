@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Farmacopea Chilena", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de noviembre de 2008 y 24 de junio de 2009, otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
