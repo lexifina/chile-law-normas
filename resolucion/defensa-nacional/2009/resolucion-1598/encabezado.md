@@ -1,0 +1,2 @@
+RECONOCE A MARINE HARVEST CHILE S.A. COMO CONTINUADORA LEGAL DE PESQUERA EICOSAL S.A. Y PESQUERA EICOSAL LIMITADA Y MODIFICA RESOLUCIONES QUE INDICA
+Mediante resolución Nº 1.598, de 31 de julio de 2009, Ministerio de Defensa Nacional, Subsecretaría de Marina, se resolvió:
