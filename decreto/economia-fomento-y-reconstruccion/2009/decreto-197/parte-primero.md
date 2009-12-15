@@ -126,15 +126,15 @@ b) Cargo variable por unidad de hora de inspección [$/inspección/HH].
 O.- INSTALACIÓN O RETIRO DE MEDIDOR
 Este servicio consiste en la instalación o retiro (desinstalación) físico del medidor a solicitud del cliente o por decisión debidamente fundada de la distribuidora y comprobada técnicamente.
 Este servicio incluye la conexión o desconexión del medidor, según corresponda. En el caso de la instalación y dependiendo de la modalidad en que se preste, el servicio incluye:
-• Modalidad 1: Las actividades de adosamiento
+- Modalidad 1: Las actividades de adosamiento
 del medidor a un medio de
 sujeción, la conexión del
 medidor al empalme y la puesta
 en funcionamiento.
-• Modalidad 2: La conexión del medidor al
+- Modalidad 2: La conexión del medidor al
 empalme y la puesta en
 funcionamiento.
-• Modalidad 3: La puesta en funcionamiento.
+- Modalidad 3: La puesta en funcionamiento.
 Para efectos de la instalación, el servicio no incluye la provisión del medidor, el cual puede ser aportado por el cliente o por la empresa a expresa solicitud del cliente.
 En este servicio no se incluye la instalación o retiro de la caja del medidor u otros elementos asociados a la medida, como protecciones o transformadores de corriente o tensión ni de cualquier otro tipo de equipamiento fuera del propio medidor a instalar o retirar.
 En el caso del retiro del medidor y siendo éste de propiedad del cliente, el equipo deberá ser entregado al usuario quedando esta situación formalizada en un acta.
@@ -243,7 +243,25 @@ En el caso de aquellos servicios con un plazo máximo de tiempo para su prestaci
 A continuación se presentan las fórmulas de precios unitarios de los distintos servicios sujetos a fijación de precios. Básicamente corresponden a la suma de los siguientes cargos aplicables al servicio según subtipo y rango respectivo:
 4.2 Ponderadores fijos (Fi) y variables (Vi)
 Para cada área típica de distribución, los ponderadores F1, F2, F3, V1, V2 y V3 a emplear en las fórmulas de indexación de los distintos servicios, se presentan a continuación:
-VER DIARIO OFICIAL DE 04.12.2009, PÁGINA 11.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
 4.3 Parámetros bases (CF0i y CV0i)
 Los valores de los parámetros bases CF0 y CV0, a emplear en las fórmulas de indexación de los distintos servicios, se presentan en la siguiente tabla:
 VER DIARIO OFICIAL DE 04.12.2009, PÁGINA 12.
