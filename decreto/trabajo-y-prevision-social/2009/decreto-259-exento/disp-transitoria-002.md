@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- Tendrán derecho a votar y ser candidatos o candidatas a representantes de los(as) afiliados(as), para efectos de la primera elección, todos los funcionarios y funcionarias de planta y a contrata.
