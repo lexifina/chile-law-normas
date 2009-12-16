@@ -1,0 +1,4 @@
+Apruébese la enmienda para aumentar el porcentaje de ocupación de suelo para la Zona Z-1 del Plan Regulador vigente en un 20%, pasando del actual 80% a un 100%, tanto para Vivienda como para Equipamiento, por cuanto se sustituye el algoritmo del artículo 19 de la Ordenanza Local del Plan Regulador vigente de 80% por el de 100%.
+Publíquese el presente decreto en el Diario Oficial de conformidad a lo dispuesto en el Artículo 2.1.13 de la Ordenanza General de Urbanismo y Construcciones.
+Archívense los antecedentes en el Municipio y en el Conservador de Bienes Raíces de Constitución.
+Remítase copia de este decreto y demás antecedentes a la Secretaría Regional Ministerial de Vivienda y Urbanismo, Séptima Región del Maule, y a la División de Desarrollo Urbano del mismo Ministerio, de acuerdo a lo previsto en el artículo 2.1.13 de la Ordenanza General de Urbanismo y Construcciones.
