@@ -1,0 +1,1 @@
+Establécese que podrá aplicarse el subsidio regulado por el D.S. Nº 145 (V. y U.), de 2007, a viviendas rurales emplazadas en áreas urbanas de localidades de más de 2.500 habitantes, de la Región de Valparaíso, que a continuación se indican:
