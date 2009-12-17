@@ -1,0 +1,3 @@
+1. Téngase por aprobada la Refomulación del Plan Regulador Comunal de Lolol.
+2. Promúlgase y llévese a efecto la Reformulación del Plan Regulador Comunal de Lolol.
+3. Remítase la Ordenanza Local de la Reformulación del Plan Regulador Comunal de Lolol y la resolución aprobatoria del Gobierno Regional para su publicación en el Diario Oficial. Una copia oficial de dichos documentos y Plano Regulador Comuna de Lolol LOL-01 serán archivados en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; en la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de O'Higgins, en el Conservador de Bienes Raíces correspondiente y en la Ilustre Municipalidad de Lolol.
