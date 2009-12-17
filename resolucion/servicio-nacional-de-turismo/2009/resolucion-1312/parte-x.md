@@ -1,0 +1,3 @@
+1. DECLÁRASE ZONA DE INTERÉS TURÍSTICO NACIONAL (ZOIT) EL ÁREA DENOMINADA LAGO RANCO-FUTRONO EN LA REGIÓN DE LOS RÍOS, cuyos límites están determinados por los siguientes puntos y vértices que delimitan el polígono de la ZOIT:
+VER DIARIO OFICIAL DE 17.12.2009, PÁGINA 14.
+2. A contar de la publicación en el Diario Oficial y hasta la aprobación del respectivo Plan de Ordenamiento, el Servicio Nacional de Turismo deberá pronunciarse sobre los proyectos específicos de inversión en el área señalada en el N° 1 precedente, en un plazo no superior a los 45 días, contado desde la petición del interesado.
