@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Beneficencia Esperanza de Vida", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de mayo de 2008 y 1 de julio de 2009, otorgadas ante los Notarios Públicos de Valparaíso, doña Ana María Sordo Martínez, Suplente del Titular don Luis Enrique Fischer Yávar, la primera, y don Luis Enrique Fischer Yávar, la segunda.
