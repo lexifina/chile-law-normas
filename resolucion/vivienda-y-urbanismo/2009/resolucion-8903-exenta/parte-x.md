@@ -1,0 +1,2 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 5º EUR, para el Departamento Técnico, dependiente del Servicio de Vivienda y Urbanización Región de Tarapacá, con desempeño en la ciudad de Iquique, cuya convocatoria se publicó en el Diario Oficial de 15 de octubre de 2009.
+2.- Procédase a llamar a concurso público de conformidad con lo establecido en el artículo 50º del Reglamento sobre Concursos del Estatuto Administrativo.
