@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Funcionarios en Retiro de Gendarmería de Chile - Región Valparaíso", y su sigla será "CIFURGENCHI", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de enero y 26 de noviembre de 2008, ambas otorgadas ante la Notario Público de Valparaíso, doña Sonia Ravanal Toro.
