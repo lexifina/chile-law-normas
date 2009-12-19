@@ -1,0 +1,8 @@
+CREA OFICINA DE ASUNTOS INTERNACIONALES EN EL MINISTERIO DE VIVIENDA Y URBANISMO
+Santiago, 15 de diciembre de 2009.- Hoy se resolvió lo que sigue:
+Núm. 8.962 exenta.- Visto: La Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, especialmente lo dispuesto en sus artículos 27 y 41; el DL Nº 1.305 (V. y U.), de 1975; la resolución exenta Nº 3.733 (V. y U.), de 1992, que aprobó la estructura orgánica del Ministerio de Vivienda y Urbanismo, de las Secretarías Regionales Ministeriales y de los Servicios Regionales de Vivienda y Urbanización; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y
+Teniendo presente:
+a) Que la letra b) del artículo 8º del DL Nº 1.305, de 1975 , establece que al Ministro de Vivienda y Urbanismo le corresponde: "Vincular la acción del Ministerio con la de otras Secretarías de Estado y con la actividad de los organismos, entidades o instituciones públicas o privadas nacionales o extranjeras, a través de una adecuada coordinación interministerial e internacional".
+b) Que la letra j) del artículo 11º del DL Nº 1.305, de 1975 , establece que la Subsecretaría tendrá entre otras funciones la de "conocer y estudiar todos los asuntos, materias y problemas atinentes al Ministerio de Vivienda y Urbanismo, proponer las políticas y supervigilar su cumplimiento, y ejercer las atribuciones o ejecutar las tareas que el Ministro le delegue".
+c) La necesidad de esta Secretaría de Estado de establecer una Unidad que se haga cargo de proponer y supervigilar proyectos de cooperación con organizaciones internacionales, en concordancia con la Política Exterior del Gobierno, dicto la siguiente,
+Resolución:
