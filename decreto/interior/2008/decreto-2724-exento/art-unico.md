@@ -67,15 +67,7 @@ Nº motor : 1NZ5068789
 Nº chasis : JTDBT933694032144
 I.R.N.V.M. : BRVG.78-9
 Placa única : BRVG.78-9
-2. Vehículo : Automóvil
-Marca : Toyota
-Modelo : Yaris XLI 1.5
-Color : Plateado mica metálico
-Año : 2008
-Nº motor : 1NZD044052
-Nº chasis : JTDBT933081259376
-I.R.N.V.M. : BRVG.77-0
-Placa única : BRVG.77-0
+2. DEROGADO.
 3. Vehículo : Station Wagon
 Marca : Hyundai
 Modelo : New H-1 Station Wagon GLS 2.5
