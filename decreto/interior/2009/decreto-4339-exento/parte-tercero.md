@@ -1,0 +1,1 @@
+Artículo tercero: Asimismo, déjase sin efecto el decreto exento Nº 2.724 de 23 de julio de 2008 , en lo que dice relación al vehículo placa patente BRVG.77-0, toda vez que el citado móvil con fecha 14 de noviembre fue sustraído por terceros sin que a la fecha se tenga conocimiento de su paradero, ni de los responsables de este hecho.
