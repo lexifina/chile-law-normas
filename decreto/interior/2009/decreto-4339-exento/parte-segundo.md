@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 1.839 de 3 de octubre de 2007, del Ministerio del Interior , en lo que se refiere a la autorización de circulación en días sábados en la tarde, domingos y festivos, de los vehículos arrendados para las fiscalías señaladas anteriormente, por cuanto el contrato de arrendamiento respectivo ha sido finiquitado.
