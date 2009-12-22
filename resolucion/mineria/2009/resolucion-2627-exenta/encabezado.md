@@ -1,0 +1,2 @@
+SOLICITUD DE DESISTIMIENTO DE CONCESIÓN DE EXPLORAR ENERGÍA GEOTÉRMICA DE EMPRESA SERVILAND MINERGY S.A.
+Mediante resolución (E) N° 2.627, de fecha 9 de diciembre de 2009, el Ministerio de Minería resolvió acoger la solicitud de desistimiento presentada por la empresa Serviland Minergy S.A., con fecha 24 de noviembre de 2009, en relación a las solicitudes de concesión de exploración de energía geotérmica presentadas todas con fecha 30 de octubre de 2008, que se individualizan a continuación:
