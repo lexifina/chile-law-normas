@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que irrogue la aplicación de esta ley durante el año 2010, se financiará con los recursos contemplados en la Partida 03, Poder Judicial, del Presupuesto del Sector Público vigente.
