@@ -1,0 +1,1 @@
+Fíjase en $1.000.- (un mil pesos) el valor en moneda corriente que se cobrará por los salvoconductos para la zona fronteriza Arica-Tacna, que expide la oficina de Arica de este servicio, por el período comprendido entre los días 1º de enero y 30 de junio del año 2010.
