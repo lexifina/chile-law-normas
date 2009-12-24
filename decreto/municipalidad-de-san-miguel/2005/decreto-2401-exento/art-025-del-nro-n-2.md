@@ -552,7 +552,7 @@ aeródromo, indicada en el Art. 26° de esta
 Ordenanza.
 ÁREA EC-3
 ÁREAS VERDES COMUNALES PROYECTADAS
-Las áreas verdes proyectadas corresponden a las graficadas en el Plano PRSM-1.
+Las áreas verdes proyectadas corresponden a las graficadas en el Plano PRSM-1 y en el plano M1-ZU5-PRSM, ZONIFICACIÓN, de Marzo del 2009.
 USOS PERMITIDOS:
 Equipamientos de cultura, de deporte, de esparcimiento, de comercio complementario al área verde correspondiente a kioskos y ferias temáticas, caseta de vigilancia, juegos infantiles, graderías, mobiliario de áreas verdes.
 USOS PROHIBIDOS:
