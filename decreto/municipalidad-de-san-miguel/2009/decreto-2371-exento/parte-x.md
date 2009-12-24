@@ -1,0 +1,14 @@
+Promúlgase la siguiente Modificación al Plan Regulador Comunal de San Miguel:
+Modifícase el Plan Regulador Comunal de San Miguel, aprobado por decreto exento N° 2.041, de 16 de noviembre de 2005 , publicado en el Diario Oficial del 28 de noviembre de 2005, y modificaciones posteriores, en el sentido de reemplazar parte de la zonificación ZU-1 (Comercial Preferente y Residencial) y ZU-2 (Residencial de Renovación) contenidas en el polígono A-B-C-D-E-F-A de la modificación, pasando a ser zona ZU-5 (Equipamiento Regional de Salud),eliminar la prolongación de calle Arturo Prat hasta su empalme con calle Chiloé, establecer la prolongación de calle San Francisco hasta su empalme con calle Actor Baguena y considerando además, la reubicación de la zona EC-3 (Áreas Verdes Proyectadas Comunales) manteniendo su dimensión actual, todo esto de acuerdo a lo graficado en los planos M1-ZU5-PRSM, ZONIFICACIÓN y M1-ZU5-PRSM, VIALIDAD ESTRUCTURANTE, confeccionados por la Asesoría Urbana de la Municipalidad de San Miguel y que por este acto se aprueban. El detalle de la modificación es el siguiente:
+1° Modifícase la Ordenanza Local del Plan Regulador Comunal de San Miguel, del siguiente modo:
+1.1 En el Artículo 25, Equipamiento y Áreas Verdes, Nivel Comunal; en Área EC-3 (Áreas Verdes Proyectadas Comunales), en la frase "Las áreas verdes proyectadas corresponden a las graficadas en el plano PRSM-1", intercálase antes del punto final de la frase "y en el plano M1-ZU5-PRSM, ZONIFICACIÓN, de Marzo del 2009".
+1.2 En el Artículo 39, Vialidad Estructurante; en el cuadro de vías: "en sentido de norte a sur ", modifícase lo siguiente:
+a) En la calle Chiloé, elimínase la línea correspondiente al tramo Dr. Roberto Koch a Alcalde Pedro Alarcón.
+b) Intercálase, después de calle Actor Baguena, la siguiente tabla:
+San Dr. Roberto Koch a 20 Vía de
+Francisco Alcalde Pedro Alarcón servicio. * Apertura
+2° Modifícanse los siguientes planos del Plan Regulador Comunal de San Miguel: PRSM-1, ZONIFICACIÓN y PRSM-2, VIALIDAD ESTRUCTURANTE, en lo relativo al polígono de la modificación, conforme a lo graficado en los siguientes planos: M1-ZU5-PRSM, ZONIFICACIÓN, escala 1:2500 y M1-ZU5-PRSM, VIALIDAD ESTRUCTURANTE, escala 1:2500.
+3º La modificación al Plan Regulador Comunal de San Miguel, promulgada por el presente decreto, entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
+4° La comunidad puede obtener la documentación del expediente de la presente modificación del Plan Regulador Comunal de San Miguel en la Asesoría Urbana, ubicada en el Edificio Consistorial, Gran Avenida 3418, segundo piso.
+5º Publíquese y archívese la presente modificación al Plan Regulador Comunal de conformidad a lo dispuesto en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
+6° Publíquese en la página web de la Municipalidad.
