@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto la autorización concedida al vehículo de la dotación del Gobierno Regional de Valparaíso, placa patente BDBV.94-3 otorgada por decreto exento Nº 4.124, de 17 de diciembre de 2008, del Ministerio del Interior , asignado a la gestión de dicho Gobierno Regional.
