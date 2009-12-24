@@ -1,0 +1,1 @@
+Apruébase el acuerdo de solicitud de cancelación de autorización para desarrollar actividades en Chile y cancélase dicha autorización a la entidad denominada "Lloyd's Register of Shipping", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, concedida mediante decreto supremo de Justicia Nº 99, de fecha 26 de enero de 1977 .
