@@ -1,0 +1,1 @@
+Artículo único: Renuévase la designación, a contar de esta fecha, por un período legal de tres años, a don Eugenio Cienfuegos Brunet (RUT Nº 1.821.490-3), en representación del Instituto de Conmemoración Histórica de Chile, como miembro del Consejo de Monumentos Nacionales.
