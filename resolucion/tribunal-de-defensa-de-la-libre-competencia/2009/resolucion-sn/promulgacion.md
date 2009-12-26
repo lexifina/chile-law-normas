@@ -1,0 +1,1 @@
+Pronunciada por los Ministros señores Julio Peña Torres, Presidente subrogante, Sr. Radoslav Depolo Razmilic, Sra. Andrea Butelmann Peisajoff y Sr. Tomás Menchaca Olivares.- Javier Veloso Alcaide, Secretario Abogado.
