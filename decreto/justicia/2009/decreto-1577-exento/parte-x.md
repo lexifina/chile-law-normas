@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fraternidad Universitaria San Benito", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de mayo de 2007, 16 de abril, 4 de junio y 3 de septiembre de 2008, otorgadas ante el Notario Público de Concepción don Jorge Condeza Vaccaro.
