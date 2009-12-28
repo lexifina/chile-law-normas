@@ -1,0 +1,2 @@
+MODIFICA RESOLUCIONES EXENTAS Nº 64 Y Nº 65 DE 1993, Y SUS MODIFICACIONES POSTERIORES, E INCORPORA CAMBIOS EN LAS DECLARACIONES JURADAS 1884 Y 1885
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 195 del 22 de diciembre de 2009, que establece:
