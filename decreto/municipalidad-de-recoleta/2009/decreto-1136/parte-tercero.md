@@ -1,0 +1,1 @@
+Tercero: Se deja establecido que el valor por doce meses de la patente comercial respectiva no podrá ser inferior a 1 (una) Unidad Tributaria Mensual ni superior a 8.000 (ocho mil) Unidades Tributarias Mensuales
