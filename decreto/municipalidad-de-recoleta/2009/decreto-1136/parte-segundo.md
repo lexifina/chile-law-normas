@@ -1,0 +1,1 @@
+Segundo: Fíjase a contar del 1 de julio de 2010 una tasa de patente comercial de un 2,5 por mil respecto al capital propio o aquel registrado en la iniciación de actividades presentada ante el Servicio de Impuestos Internos.
