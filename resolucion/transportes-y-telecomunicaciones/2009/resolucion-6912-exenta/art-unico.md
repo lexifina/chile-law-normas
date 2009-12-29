@@ -1,0 +1,3 @@
+Artículo único: Para los efectos de lo previsto en el artículo 9º de la resolución citada en la letra g) de los Vistos, defínanse las Horas Cargadas para el año 2010 como sigue:
+- Para el período comprendido entre el 1º de enero de 2010 hasta el viernes 2 de julio de 2010, corresponderán a aquellos períodos de 60 minutos comprendidos entre las 18:00 hrs. y las 18:59 hrs. de los días lunes, martes, miércoles, jueves y viernes.
+- Para el período comprendido entre el 5 de julio de 2010 y hasta el 31 de diciembre de 2010, corresponderán a aquellos períodos de 60 minutos comprendidos entre las 21:00 hrs. y las 21:59 hrs. de los días lunes, martes, miércoles, jueves y viernes.
