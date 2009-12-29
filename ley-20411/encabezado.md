@@ -1,0 +1,4 @@
+LEY NÚM. 20.411
+IMPIDE LA CONSTITUCIÓN DE DERECHOS DE APROVECHAMIENTO DE AGUAS EN VIRTUD DEL ARTÍCULO 4° TRANSITORIO DE LA LEY 20.017 DE 2005, EN DETERMINADAS ZONAS O ÁREAS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de Ley:
