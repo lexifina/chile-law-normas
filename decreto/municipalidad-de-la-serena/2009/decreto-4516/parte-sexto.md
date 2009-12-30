@@ -1,0 +1,2 @@
+Artículo Sexto.- Corresponderá la fiscalización y denuncia ante los tribunales de los actos a que se refiere esta ordenanza, a los inspectores municipales y a Carabineros de Chile, quienes deberán proceder tan pronto sorprendan la infracción o ésta les sea comunicada por cualquier persona que la haya presenciado, previa identificación a satisfacción de aquellos.
+La presente ordenanza comenzará a regir desde la fecha de su publicación en el Diario Oficial.
