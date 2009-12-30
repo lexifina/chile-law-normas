@@ -1,0 +1,1 @@
+Artículo Segundo.- Se considerará autor de la infracción el que fuere sorprendido cometiéndola, el que acaba de cometerla, y el que fuere sorprendido huyendo del lugar y sea identificado como autor porque porta elementos utilizados para la comisión de estas infracciones.
