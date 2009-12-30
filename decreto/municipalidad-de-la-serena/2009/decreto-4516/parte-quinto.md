@@ -1,0 +1,2 @@
+Artículo Quinto.- Para acreditar las infracciones contempladas en esta ordenanza se podrá recurrir a todos los medios de prueba establecidos en la ley y, además, a las filmaciones, fotografías y grabaciones de las cámaras de vigilancia instaladas en esta comuna que den cuenta del día, hora y lugar en que se cometió la infracción y que contengan datos para identificar a los responsables.
+El monto de los daños ocasionados será el que determinen los directores del Servicio a la Comunidad y/o del Departamento de Administración de la Municipalidad.
