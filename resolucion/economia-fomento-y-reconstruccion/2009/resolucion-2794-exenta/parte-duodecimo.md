@@ -1,0 +1,1 @@
+Artículo Duodécimo. Verificación e Inspección. El Servicio podrá llevar a cabo todas las verificaciones o inspecciones que estime necesarias para garantizar el cumplimiento de la presente resolución, en cuanto a que los productos de la pesca con destino a la Unión Europea cumplen con la normativa nacional e internacional que le sea aplicable.
