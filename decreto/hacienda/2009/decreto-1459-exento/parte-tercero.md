@@ -1,0 +1,1 @@
+Artículo Tercero: El marco de referencia general del proceso de evaluación comprehensiva del gasto está orientado en base a los principios de eficiencia, independencia, transparencia, orientación técnica y oportunidad.
