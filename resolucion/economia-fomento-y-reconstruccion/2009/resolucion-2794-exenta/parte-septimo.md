@@ -1,0 +1,1 @@
+Artículo Séptimo: Condición Sanitaria para obtener Certificado de Captura. La Certificación de Captura sólo se otorgará cuando las naves industriales, embarcaciones artesanales y la flota artesanal, se encuentren habilitadas sanitariamente de acuerdo con los requerimientos de la Unión Europea.
