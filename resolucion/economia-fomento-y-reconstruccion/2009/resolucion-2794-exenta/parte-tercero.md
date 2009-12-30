@@ -1,0 +1,5 @@
+Artículo Tercero. Tipos de certificación. El Servicio acreditará el origen legal de los productos de la pesca, cuyo destino sea la Unión Europea, mediante los siguientes certificados y doumentos, según sea el caso:
+a. Certificado de Captura: Será emitido para la acreditación del origen legal de los recursos hidrobiológicos y productos derivados de estos, provenientes de naves industriales y las embarcaciones artesanales cuando corresponda.
+b. Certificado de Captura simplificado: Será emitido para la acreditación del origen legal de recursos hidrobiológicos provenientes de la flota artesanal.
+c. Declaración de producto para reexportación sin procesar: Será emitido para la acreditación del origen legal de los productos de la pesca que una vez importados, no hayan sufrido ningún tipo de modificación y sólo han sido sometidos a los procesos de descarga, mantención y carga.
+d. Declaración de transformación: Será emitido para la acreditación del origen legal de los productos de la pesca que una vez importados son reprocesados en plantas habilitadas y los productos resultantes sean reexportados a la Unión Europea.
