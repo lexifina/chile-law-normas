@@ -1,2 +1,0 @@
-Establece modelo de Informe sobre Estado de los Ingresos y uso de las donaciones establecidos en la Ley Nº 19.712, sobre donaciones efectuadas con fines deportivos y en la Ley Nº 19.855, sobre donaciones efectuadas con fines sociales.
-El texto íntegro de esa resolución está publicado en el sitio Web del Sevicio de Impuestos Internos en Internet www.sii.cl y, además, aparecerá en el Boletín del SII en octubre de 2008.
