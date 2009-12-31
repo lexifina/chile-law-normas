@@ -1,0 +1,2 @@
+INSTRUYE SOBRE PROCEDIMIENTO ACTUALIZADO PARA PRESENTACIÓN DE SOLICITUD DE DEVOLUCIÓN DE IVA POR PARTE DE EXPORTADORES
+Extracto de Resolución Exenta del Servicio de Impuestos Internos N°208, del 29 de Diciembre de 2009, que establece:
