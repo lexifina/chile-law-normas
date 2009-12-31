@@ -1,0 +1,3 @@
+Apruébense los siguientes factores de evaluación y sus ponderaciones que empleará el Jurado Regional en el proceso de calificación de los proyectos de construcción presentados a concurso público del programa habitacional "Fondo Solidario de Vivienda", que se aplicarán en la Región Metropolitana durante el año 2010:
+* El puntaje máximo por concepto de déficit habitacional comunal se otorgará a los proyectos localizados en las comunas con mayor déficit que se presenten en cada sesión del jurado regional.
+Los factores especiales de los postulantes se regirán por lo que indica el siguiente cuadro:
