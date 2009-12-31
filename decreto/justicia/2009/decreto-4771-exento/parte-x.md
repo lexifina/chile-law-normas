@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo "Nosotros El Barrio"", que podrá usar también el nombre de "O.N.G. "Nosotros El Barrio"", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº400, con fecha 17 de agosto de 2009, otorgado ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
