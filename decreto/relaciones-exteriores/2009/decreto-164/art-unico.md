@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio de Seguridad Social y el Acuerdo Modificatorio del mismo, suscritos entre la República de Chile y la República Argentina, en Buenos Aires, el 26 de abril de 1996 y el 25 de septiembre de 2008, respectivamente; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
