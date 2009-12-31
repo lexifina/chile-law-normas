@@ -7,9 +7,9 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Antena": conjunto de elementos utilizados para emitir o recibir señales de comunicaciones, sean éstas de radio, televisión, telefonía celular o personal o cualquier otra onda o señal débil.
 "Anteproyecto": presentación previa de un proyecto de loteo, de edificación o de urbanización, en el cual se contemplan los aspectos esenciales relacionados con la aplicación de las normas urbanísticas y que una vez aprobado mantiene vigentes todas las condiciones urbanísticas del Instrumento de Planificación respectivo y de la Ordenanza General de Urbanismo y Construcciones consideradas en aquél y con las que éste se hubiera aprobado, para los efectos de la obtención del permiso correspondiente, durante el plazo que señala esta Ordenanza.
 "Arcada, Arquería": conjunto o serie de arcos de una construcción.
-"Area de extensión urbana": área territorial establecida en los Instrumentos de Planificación Territorial destinada a la extensión del área urbana.
-"Area rural": área territorial establecida en los Instrumentos de Planificación Territorial que está fuera de los límites urbanos o de extensión urbana en su caso.
-"Area urbana": área territorial destinada a acoger usos urbanos, comprendida dentro de los límites urbanos establecidos por los Instrumentos de Planificación Territorial.
+"Area de extensión urbana": superficie del territorio ubicada al interior del límite urbano, destinada al crecimiento urbano proyectado por el plan regulador intercomunal.
+"Area rural": territorio ubicado fuera del límite urbano.
+"Area urbana": superficie del territorio ubicada al interior del límite urbano, destinada al desarrollo armónico de los centros poblados y sus actividades existentes y proyectadas por el instrumento de planificación territorial.
 "Area verde": superficie de terreno destinada preferentemente al esparcimiento o circulación peatonal, conformada generalmente por especies vegetales y otros elementos complementarios.
 "Area verde pública": bien nacional de uso público que reúne las características de área verde.
 "Asentamiento humano": lugar donde habita en forma permanente un grupo de personas, generalmente conformado por viviendas y otras construcciones complementarias.
@@ -52,7 +52,7 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Depósito de vehículos": inmueble destinado a guardar los vehículos de locomoción colectiva urbana una vez que han concluido sus servicios.
 "Desmonte":rebaje de terrenos no rocosos en la ladera de un cerro, que no requiere refuerzo estructural.
 "Distanciamiento": distancia horizontal mínima entre un deslinde y el punto más cercano de una edificación.
-"Ducto" (Shaft): conducto técnico generalmente destinado a contener las instalaciones de un edificio.
+"Ducto" (Shaft) : conducto técnico generalmente destinado a contener las instalaciones de un edificio.
 "Edificación aislada": la separada de los deslindes, emplazada por lo menos a las distancias resultantes de la aplicación de las normas sobre rasantes y distanciamientos que se determinen en el instrumento de planificación territorial o, en su defecto, las que establece la presente Ordenanza.
 "Edificación colectiva": la constituida por unidades funcionales independientes, tales como departamentos, oficinas y locales comerciales, esté o no acogida a la ley de copropiedad inmobiliaria o a otras leyes especiales.
 "Edificación continua": la emplazada a partir de los deslindes laterales opuestos o concurrente de un mismo predio y ocupando todo el frente de éste, manteniendo un mismo plano de fachada con la edificación colindante y con la altura que establece el instrumento de planificación territorial
@@ -64,7 +64,8 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Edificio comercial": el destinado principalmente al comercio de mercaderías.
 "Edificio de estacionamiento": el destinado a guardar uno o más automóviles u otros vehículos motorizados.
 "Edificio de oficinas": el conformado por recintos destinados a la prestación de servicios profesionales, administrativos, financieros, de seguros, intermediación de intangibles y otros análogos.
-"Edificio de uso público": aquel en donde se reúne o atiende habitualmente un gran número de personas, tales como: oficinas públicas, bancos, estadios, cines, centros comerciales, supermercados y otros análogos.
+"Edificio de uso público": aquel con destino de equipamiento cuya carga de ocupación total, es superior
+a 100 personas.
 "Edificio industrial": aquel en donde se fabrican o elaboran productos industriales.
 "Edificio nuevo": DEROGADO.
 "Elemento constructivo": conjunto de materiales que debidamente dimensionados cumplen una función definida, tales como muros, tabiques, ventanas, puertas, techumbres, etc.
@@ -87,11 +88,12 @@ Artículo 1.1.2. Definiciones. Los siguientes vocablos tienen en esta Ordenanza 
 "Galería": espacio generalmente cubierto, horizontal o en rampa, destinado a la circulación de público, con locales comerciales a uno o ambos lados.
 "Informe de riesgos": DEROGADO.
 "Inmueble de conservación histórica": el individualizado como tal en un Instrumento de Planificación Territorial dadas sus características arquitectónicas, históricas o de valor cultural, que no cuenta con declaratoria de Monumento Nacional.
-"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente.
-Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
+"Inspector técnico": profesional competente, independiente del constructor, que fiscaliza que las obras se ejecuten conforme a las normas de construcción que le sean aplicables y al permiso de construcción aprobado. Se entenderá también como tal, la persona jurídica en cuyo objeto social esté comprendido el servicio de fiscalización de obras y que para estos efectos actúe a través de un profesional competente. Tratándose de construcciones que ejecuta el Estado, por cuenta propia o de terceros, podrá el inspector fiscal desempeñarse como inspector técnico.
 "Instalación de publicidad": todo elemento publicitario ubicado en la vía pública o que pueda ser visto u oído desde la misma.
 "Instrumento de Planificación Territorial": vocablo referido genérica e indistintamente al Plan Regional de Desarrollo Urbano, al Plan Regulador Intercomunal o Metropolitano, al Plan Regulador Comunal, al Plan Seccional y al Límite Urbano.
 "Libro de Obras": documento con páginas numeradas que forma parte del expediente oficial de la obra y que se mantiene en ésta durante su desarrollo, en el cual se consignan las instrucciones y observaciones a la obra formuladas por los profesionales competentes, los instaladores autorizados, el inspector técnico, el revisor independiente cuando corresponda, y los inspectores de la Dirección de Obras Municipales o de los Organismos que autorizan las instalaciones.
+"Límite urbano": línea imaginaria que delimita las áreas urbanas y de extensión urbana establecidas en los instrumentos de planificación territorial, diferenciándolos del resto del área comunal.
+"Límite de extensión urbana": línea imaginaria que determina la superficie máxima destinada al crecimiento urbano proyectado por el plan regulador intercomunal.
 "Línea de edificación": la señalada en el instrumento de planificación territorial, a partir de la cual se podrá levantar la edificación en un predio.
 "Línea de la playa": aquella que señala el deslinde superior de la playa hasta donde llegan las olas en las más altas mareas y, que, por lo tanto, sobrepasa tierra adentro a la línea de la pleamar máxima o línea de las más altas mareas.
 "Línea oficial": la indicada en el plano del instrumento de planificación territorial, como deslinde entre propiedades particulares y bienes de uso público o entre bienes de uso público.
