@@ -48,9 +48,7 @@ de uso que contemplen un proceso de transformación
 deberán ser calificadas por la Secretaría Regional
 Ministerial de Salud respectiva, de conformidad a
 lo preceptuado en el artículo 4.14.2. de esta
-Ordenanza, y aquellas que sean calificadas como
-contaminantes y/o peligrosas deberán localizarse
-fuera de los límites urbanos.
+Ordenanza.
 Las instalaciones o edificaciones de
 infraestructura en el área rural, requerirán las
 autorizaciones exigidas para las construcciones de
