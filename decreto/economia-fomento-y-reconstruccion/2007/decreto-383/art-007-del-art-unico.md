@@ -1,0 +1,3 @@
+Artículo 7º.- Operación que puede hacer valer el titular.
+La operación que un titular podrá utilizar para ejercer los derechos contemplados por la ley, comprenderá sólo aquella que éste haya informado, no pudiendo invocar los años de operación que la concesión o autorización de acuicultura registraba a nombre de titulares anteriores.
+Sin perjuicio de lo anterior, cuando se invoque por primera vez la calidad de acuicultor habitual de conformidad con el artículo 80 bis de la ley, el titular de la concesión o autorización de acuicultura respectiva, podrá invocar los años de operación con que ésta cuente, independiente de que fuera operada por él.

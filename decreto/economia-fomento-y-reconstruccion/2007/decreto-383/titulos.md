@@ -1,0 +1,1 @@
+Artículo único.- Apruébase el siguiente Reglamento que fija los niveles mínimos de operación por especie y área de las concesiones y autorizaciones de acuicultura: REGLAMENTO QUE FIJA LOS NIVELES MÍNIMOS DE OPERACIÓN POR ESPECIE Y ÁREA.
