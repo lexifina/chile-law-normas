@@ -1,0 +1,2 @@
+1º Establécese los siguientes procedimientos para la certificación e inspección periódica de las instalaciones interiores de gas y verificación de las instalaciones sometidas a conversión y para la autorización y control de las Entidades de Certificación de Instalaciones Interiores de Gas.
+PROCEDIMIENTOS DE CERTIFICACIÓN, INSPECCIÓN PERIÓDICA Y VERIFICACIÓN DE LA CONVERSIÓN DE INSTALACIONES INTERIORES DE GAS Y DE AUTORIZACIÓN Y CONTROL DE ENTIDADES DE CERTIFICACIÓN DE INSTALACIONES INTERIORES DE GAS
