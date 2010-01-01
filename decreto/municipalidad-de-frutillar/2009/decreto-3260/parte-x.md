@@ -1,0 +1,2 @@
+1. Apruébase la modificación y rebaja de la tasa comunal de patentes establecida en el Art. 24 del D.L. 3.063 , estableciéndose una rebaja de tasa diferenciada de un 5 por mil a un 2,5 por mil, sólo para las patentes asociadas o los rubros o giros de las actividades de turismo, hoteles, hospedajes, cabañas, centro de recreación, centros turísticos e inmobiliarias y de aquellos clasificados en las actividades indicados.
+2. La vigencia de la presente rebaja de tasa regirá a contar del 1 de enero del 2010.
