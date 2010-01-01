@@ -1,0 +1,12 @@
+TÍTULO I Disposiciones Generales ASEO Y PROTECCIÓN DE BIENES DE USO PÚBLICO Y FUENTES DE AGUA
+TÍTULO II
+Capítulo I Limpieza de las Vías Públicas
+Capítulo II Evacuación de Basura
+Capítulo III Depósito para basuras
+Capítulo IV De las prohibiciones
+TÍTULO III
+Capítulo V PREVENCIÓN Y CONTROL DE LA CONTAMINACIÓN ACÚSTICA
+TÍTULO IV
+Capítulo VI DE LA ADMINISTRACIÓN DE LOS SISTEMAS DE ALCANTARILLADO PARTICULAR
+TÍTULO V .
+Capítulo VII DE LAS SANCIONES Y COMPETENCIA
