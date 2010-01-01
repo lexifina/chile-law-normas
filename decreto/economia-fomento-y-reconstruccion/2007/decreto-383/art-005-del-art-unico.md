@@ -1,0 +1,2 @@
+Artículo 5º.- Tiempo que se considera mediar entre una cosecha y la próxima siembra.
+Fíjase como tiempo que media entre una cosecha y la próxima siembra, para los efectos señalados en el inciso 3º del artículo 69 bis de la ley, el plazo de seis meses. Por tanto, para determinar si una concesión o autorización de acuicultura ha operado durante un año determinado, ésta deberá haber operado de conformidad con lo señalado en el artículo 3º del presente reglamento, al menos 6 meses durante el plazo de 12 meses determinado de conformidad con lo establecido en el artículo anterior.
