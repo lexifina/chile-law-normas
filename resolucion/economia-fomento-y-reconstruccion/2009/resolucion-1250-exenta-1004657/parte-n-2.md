@@ -1,0 +1,1 @@
+2º Derógase la resolución exenta Nº 489, de fecha 30 de marzo de 1999, de esta Superintendencia, y todas sus modificaciones y resoluciones que la complementan, como asimismo toda otra disposición que se contraponga a lo establecido en la presente resolución.
