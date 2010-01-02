@@ -1,0 +1,5 @@
+1º Autorízase a DICTUS S.A., RUT 96.691.330-4, representada legalmente por el Sr. Jaime Retamal Pinto, RUT 11.657.136-6, ubicada en Avenida Vicuña Mackenna 4860, comuna de Macul, Santiago, como Organismo de Certificación para las actividades indicadas en la Tabla I y Tabla II, indicadas en el Considerando 1º de la presente resolución, pudiendo con ello otorgar los correspondientes certificados de conformidad.
+2º El profesional habilitado para firmar los certificados de comformidad correspondientes a dicho Organismo de Certificación, y que cumple con los requisitos establecidos en la normativa legal vigente, será el siguiente.
+* Jaime Retamal Pinto, RUT 11.657.136-6.
+3º La presente utilización sólo será válida para ejercer con la infraestructura física y humana evaluada por esta Superintendencia, y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente resolución exenta.
+4º La presente resolución entrará en vigencia a partir de la fecha de publicación en el Diario Oficial.
