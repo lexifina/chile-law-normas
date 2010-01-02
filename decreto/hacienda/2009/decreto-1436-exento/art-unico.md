@@ -1,0 +1,1 @@
+Artículo único.- Sustitúyense, en el artículo 1º del decreto exento de Hacienda Nº 1.420, de 2009 , publicado en el Diario Oficial con fecha 15 de diciembre de 2009, las rebajas que se expresan en dicho artículo, del siguiente modo "87,77" por "89,89" y "136,92" por "140,23".
