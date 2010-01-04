@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Estudios e Investigación en Género y Subjetividades: Alteritas", que podrá usar también el nombre de "O.N.G. Alteritas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 7815-09, con fecha 13 de julio de 2009, y la escritura pública de fecha 8 de septiembre de 2009, ambos otorgados ante el Notario público de Santiago don César Ricardo Sánchez García, suplente del titular don Sergio Leñero González.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
