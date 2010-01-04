@@ -1,0 +1,4 @@
+DELEGA FACULTADES EN FUNCIONARIOS QUE INDICA
+Núm. 2.245 exenta.- Santiago, 25 de noviembre de 2009.- Vistos: El DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; la ley Nº 20.285, sobre Acceso a la Información Pública; la ley Nº 18.410, orgánica de esta Superintendencia, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón,
+Considerando: La conveniencia de agilizar los procedimientos que actualmente se tramitan en las distintas áreas técnicas de esta Superintendencia, a fin de dar mayor eficacia a la gestión que allí se desarrolla;
+Resuelvo:
