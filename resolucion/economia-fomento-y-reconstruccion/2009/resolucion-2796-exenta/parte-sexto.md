@@ -1,0 +1,1 @@
+Artículo Sexto. Verificación e inspección. El Servicio podrá llevar a cabo todas las verificaciones o inspecciones que estime necesarias para garantizar el cumplimiento de la presente resolución, en cuanto a que los recursos hidrobiológicos o sus productos derivados ingresados cumplan con la normativa pesquera nacional e internacional que le sea aplicable.
