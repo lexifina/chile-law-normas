@@ -1,0 +1,2 @@
+Artículo Séptimo. Antecedentes adicionales. El Servicio, previo a la validación de formularios o documentos, se reserva la facultad de requerir antecedentes adicionales, con el objeto de recabar información que le permita establecer el origen legal de la mercancía objeto de ingreso, así como para salvar errores de escrituración, referencia o contradicción en los documentos proporcionados.
+La oportunidad en la entrega de la documentación y la veracidad de la información es de absoluta responsabilidad del importador o interesado.
