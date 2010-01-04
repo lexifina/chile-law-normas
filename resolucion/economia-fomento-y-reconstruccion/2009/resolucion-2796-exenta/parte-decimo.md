@@ -1,0 +1,1 @@
+Artículo Décimo: Obligaciones con otras Instituciones. No obstante lo exigido en esta resolución, los interesados están obligados a dar cumplimiento a las condiciones, requisitos y procedimientos que establezcan otras instituciones del país relacionadas con la materia de ingreso de recursos hidrobiológicos o sus productos derivados.
