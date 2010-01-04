@@ -1,0 +1,3 @@
+Y por cuanto el Congreso Nacional ha aprobado las observaciones formuladas por el Ejecutivo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 129 de este cuerpo constitucional.
+Santiago, 28 de diciembre de 2009.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.- Edmundo Pérez Yoma, Ministro del Interior.- Andrés Velasco Brañes, Ministro de Hacienda.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Edgardo Riveros Marín, Subsecretario General de la Presidencia.
