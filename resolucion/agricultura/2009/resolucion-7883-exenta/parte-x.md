@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 5.534, de 7 de noviembre de 2007 , que fija exigencias sanitarias para la internación de equinos que salen temporalmente del país, en el sentido de reemplazar en el primer párrafo del artículo 1º, la expresión numérica "21" por "60".
