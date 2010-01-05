@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN Nº 3.435 DE 2004, QUE ESTABLECE REGULACIONES PARA LA IMPORTACIÓN DE PLANTAS, ESTACAS Y RAMILLAS DE LAS SIGUIENTES ESPECIES DE CAROZO: PRUNUS DULCIS, P. MAHALEB, P. CERASUS, P. AVIUM, P. DOMESTICA, P. SALICINA, P. CERASIFERA, P. ARMENIACA, P. PERSICA Y P. PERSICA VAR. NUCIPERSICA, PROCEDENTES DE ESTADOS UNIDOS DE NORTEAMÉRICA
+Núm. 8.220 exenta.- Santiago, 28 de diciembre de 2009.- Vistos: Lo dispuesto en la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola; el decreto del Ministerio de Agricultura Nº 156 de 1998 que habilita puertos para la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional; las resoluciones del Servicio Agrícola y Ganadero Nºs 3.280 de 1999; 2.863 de 2001; 3.080 de 2003; 3.435 de 2004; y sus modificaciones.
+Considerando
+1. Que el Servicio Agrícola y Ganadero está facultado para establecer los requisitos fitosanitarios para la importación al país de artículos reglamentados, a fin de prevenir la introducción y dispersión de plagas reglamentadas.
+2. Que debido a que ha sido detectado en el país la presencia de la plaga Peach Latent Mosaic viroid (PLMVd), se ha reevaluado los requisitos de importación de materiales de propagación de las especies del género Prunus,
+Resuelvo:
