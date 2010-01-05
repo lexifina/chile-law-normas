@@ -1,0 +1,1 @@
+Acéptase, a contar del día 15 de septiembre de 2009, la renuncia voluntaria presentada por don Rodrigo Hernán Henríquez Narváez, RUN Nº 10.796.686-2, al cargo de Secretario Regional Ministerial de Justicia de la Región de Magallanes y Antártica Chilena, XII Región, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
