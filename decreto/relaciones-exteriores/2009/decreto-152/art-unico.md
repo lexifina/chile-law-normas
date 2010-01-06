@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Adicional a los Convenios de Ginebra del 12 de agosto de 1949 relativo a la Aprobación de un Signo Distintivo Adicional (Protocolo III), adoptado en Ginebra, Suiza, el 8 de diciembre de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
