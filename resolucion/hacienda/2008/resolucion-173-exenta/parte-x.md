@@ -1,2 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos N°173, del 31 de diciembre de 2008. Actualiza, sistematiza y refunde Nómina de "Grandes Contribuyentes" para los efectos señalados en dispositivo 3° de Res. Ex. N° 34, de 24.08.01, sobre la base de los Criterios de Selección que se indican.
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl), y además, aparecerá en el Boletín del SII en diciembre, de 2008.
