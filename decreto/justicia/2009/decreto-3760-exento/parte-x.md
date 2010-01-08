@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación para el Desarrollo Previsional", que podrá usar también el nombre de "O.N.G. Coprevisión", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 262-09, con fecha 19 de enero de 2009, otorgado ante el Notario Público de Valparaíso, don Manuel Jordán López.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
