@@ -1,0 +1,1 @@
+Certifícase, de conformidad con lo dispuesto en el artículo 23º, de la ley, la extinción de las concesiones de radiodifusión sonora abajo individualizadas, por la no publicación en el Diario Oficial de los decretos de otorgamiento, dentro de los 30 días siguientes a la fecha de su notificación a las interesadas.
