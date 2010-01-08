@@ -6,5 +6,17 @@ En estos casos, a los proyectos se les otorgará Certificado de Calificación De
 La Comisión Técnica Evaluadora deberá velar porque los proyectos postulantes cumplan las demás condiciones establecidas en el D.S. Nº 174 (V. y U.), de 2005, para obtener la Calificación Definitiva; de lo contrario se les asignará la calificación que corresponda a la evaluación realizada por dicha Comisión.
 3º.- Cada proyecto postulante, con Calificación Definitiva o Condicional, deberá tener un porcentaje mínimo de 10% de familias incluidas en el catastro para la Línea de Atención de Campamentos. Excepcionalmente, podrán existir proyectos con un porcentaje menor al antes señalado, autorizado por la Subsecretaria de Vivienda y Urbanismo, previa solicitud fundada del Director SERVIU de la Región correspondiente.
 4º.- Los recursos involucrados para la selección de los proyectos postulantes al llamado a concurso dispuesto en el número 1º de esta resolución serán los siguientes:
+Región Recursos (UF)
+Antofagasta 130.249
+Atacama 59.790
+Coquimbo 42.527
+Valparaíso 875.014
+L. B. O'Higgins 219.594
+Maule 129.664
+Bío-Bío 105.112
+Araucanía 123.396
+Los Ríos 98.146
+Metropolitana 365.117
+Total País 2.148.609
 5º.- El número de proyectos seleccionados y preseleccionados en cada región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior, incluidos sus respectivos servicios de asistencia técnica, subsidio diferenciado de localización, si corresponde, e inspección técnica de obras.
 6º.- Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los proyectos seleccionados y preseleccionados. La difusión de dichas nóminas podrá realizarse en un diario de circulación regional o nacional u otro medio de comunicación pública.
