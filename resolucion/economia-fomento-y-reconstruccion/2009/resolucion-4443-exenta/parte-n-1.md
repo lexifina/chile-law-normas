@@ -1,0 +1,1 @@
+1. Apruébase el Programa de Apoyo Social consistente en Aportes para Gastos de Educación de Hijos/as de Trabajadores Desplazados del Sector Pesquero Industrial bajo la vigencia de la ley 19.713, segundo llamado año 2009.
