@@ -1,4 +1,4 @@
-FIJA NORMA TECNICA PARA EL USO DE LAS BANDAS DE FRECUENCIAS 2.496 - 2.572 MHz; 2.572 - 2.614 MHz y 2.614 - 2.690 MHz
+FIJA NORMA TECNICA PARA EL USO DE LAS BANDAS DE FRECUENCIAS 2.500 - 2.572 MHz; 2.572 - 2.620 MHz y 2.620 - 2.690 MHz
 Santiago, 3 de mayo de 2005.- Con esta fecha se ha resuelto lo que sigue:
 Núm. 479 exenta. Vistos:
 a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones;
@@ -8,5 +8,5 @@ d) La resolución exenta Nº 479, de 1988, de la Subsecretaría de Telecomunicac
 e) La resolución Nº 55, de 1992, cuyo texto refundido, coordinado y sistematizado fue fijado por la resolución Nº 520, de 1996, ambas de la Contraloría General de la República; y
 Considerando: La necesidad de administrar eficientemente la utilización del espectro radioeléctrico; y, en uso de mis atribuciones legales,
 Resuelvo:
-Fíjase la siguiente norma técnica para el uso de las bandas de frecuencias 2.496 - 2.572 MHz; 2.572 -
-2.614 MHz y 2.614 - 2.690 MHz.
+Fíjase la siguiente norma técnica para el uso de las bandas de frecuencias 2.500 - 2.572 MHz; 2.572 -
+2.620 MHz y 2.620 - 2.690 MHz.
