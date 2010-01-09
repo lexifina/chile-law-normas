@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Juan Paulo Munizaga Figari", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de septiembre de 2008 y 13 de julio de 2009, ambas otorgadas ante el Notario Público de La Serena, don Óscar Fernández Mora.
