@@ -6,7 +6,7 @@ I. ANTECEDENTES GENERALES
 I.1 OBJETO:
 El objeto del Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo es promover las inversiones productivas y de servicios y fomentar la creación de nuevas fuentes laborales en dichas Zonas a través de los subsidios que contempla este Reglamento.
 Denomínase Zonas Extremas las provincias de Arica y Parinacota de la XV Región, la Provincia de Palena de la X Región y las Regiones XI y XII.
-Denomínanse Zonas en Rezago Productivo la Provincia de Arauco y a las comunas de Lota y Coronel, de la Provincia de Concepción, de la VIII Región, y a las Áreas Industriales y Turísticas de la Provincia de Valparaíso, de la V Región.
+Denomínanse Zonas en Rezago Productivo, la Provincia de Arauco y las Comunas de Tomé, Lota y Coronel de la Provincia de Concepción de la VIII Región, y las Áreas Industriales y Turísticas de la Provincia de Valparaíso de la V Región.
 I.2 Créase un Comité denominado Comité Evaluador de Zonas Extremas o en Rezago Productivo (CEZ), el cual estará integrado por los siguientes miembros:
 a) El Ministro de Economía, Fomento y
 Reconstrucción.
@@ -41,13 +41,24 @@ dicha calificación.
 c) Resolver respecto de nuevas zonas que
 pudiesen calificar como Zonas Extremas o en
 Rezago Productivo.
+d) Establecer los montos mínimos de inversión que
+se exigirán para la presentación de proyectos en
+las zonas declaradas por este Comité como Zonas
+Extremas o en Rezago Productivo, en un rango que
+va desde el monto de US$50.000 hasta un máximo
+de US$100.000.
+e) Establecer en las zonas declaradas por este Comité como
+Zonas Extremas o en Rezago Productivo, los topes máximos
+de financiamiento a la línea de Subsidio a la Inversión en
+Activos Fijos, en un rango que va desde el monto de US$70.000
+hasta un máximo de US$210.000.
+Las facultades establecidas en los dos literales anteriores d) y e), procederán igualmente cuando el Comité Evaluador de Zonas Extremas o en Rezago Productivo ejerza la atribución de revisar parcialmente la calificación de Zona Extrema o en Rezago Productivo, de conformidad con la letra b) precedente
 El Gerente de Inversión y Desarrollo dictará las resoluciones que ejecuten los acuerdos adoptados por el Comité.
 I.3 VIGENCIA DEL FONDO.
 El presente programa operará hasta el 31 de diciembre de 2011.
 II. BENEFICIARIOS
-Podrán postular a los incentivos del presente Fondo, las empresas privadas, sean personas naturales o jurídicas, nacionales o extranjeras, que desarrollen nuevos proyectos de inversión o ampliación sustancial de los existentes, localizados o que se localicen en las Zonas Extremas o de Rezago Productivo y que contemplen una inversión de al menos US$100.000.
+Podrán postular a los incentivos del presente Fondo, las empresas privadas, sean personas naturales o jurídicas, nacionales o extranjeras, que desarrollen nuevos proyectos de inversión o ampliación sustancial de los existentes, localizados o que se localicen en las Zonas Extremas o de Rezago Productivo y que contemplen una inversión de al menos US$50.000, sin perjuicio de la facultad del Comité Evaluador de Zonas Extremas o en Rezago Productivo establecida en el literal d) del numeral I.2.
 Se entenderá por empresa privada a aquella constituida exclusivamente por personas naturales o jurídicas del sector privado, y también a aquellas en las cuales exista una participación de empresas o entidades públicas que en total no superen el 40% de su capital. La calidad de empresa para las personas naturales se acreditará por medio de la declaración de Inicio de Actividades ante el Servicio de Impuestos Internos y la calidad de contribuyentes de primera categoría de la Ley de Impuesto a la Renta.
-Por excepción, las empresas que desarrollen nuevos proyectos de inversión o ampliación sustancial de los existentes, localizados o que se localicen en la comuna de Lota de la provincia de Concepción de la VIII Región; en las comunas de la provincia de Arauco, de la VIII Región, excluida únicamente la comuna de Arauco; y en las comunas de las provincias de Palena, de la X Región, y de Parinacota de la I Región, podrán contemplar una inversión de al menos US$50.000.
 Sin perjuicio de lo anterior, los proyectos presentados por unidades productivas indígenas (incluidas comunidades y asociaciones, conforme a la Ley Indígena Nº19.253) y los proyectos turísticos que puedan dar origen a la subvención a la inversión en activo fijo en la Provincia de Arauco, deberán contemplar una inversión de, al menos, US$25.000.
 La calidad de indígena se acreditará de acuerdo con las normas que establece al efecto la ley Nº 19.253.
 III. INCENTIVOS
@@ -113,8 +124,7 @@ Se podrá subsidiar la materialización de inversiones en activos fijos originad
 . Urbanización de terrenos.
 . Construcción de infraestructura industrial.
 . Equipamiento tecnológico.
-Para las Zonas Extremas el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos inmovilizados con un tope máximo de US$70.000.- por proyecto.
-Para las Zonas en Rezago Productivo el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos y con un tope máximo de US$210.000 para la provincia de Arauco y las comunas de Lota y Coronel de la provincia de Concepción de la VIII Región y de US$70.000 para las áreas Industriales y Turísticas de la provincia de Valparaíso de la V Región.
+Para las Zonas Extremas y para las Zonas en Rezago Productivo, el monto del subsidio no podrá ser superior al 50% de la inversión en activos fijos y con un tope máximo de US$210.000 por proyecto, sin perjuicio de la facultad del Comité Evaluador de Zonas Extremas o en Rezago Productivo establecida en el literal e) del numeral I.2
 Se considerarán las inversiones efectuadas con posterioridad a la fecha del Acuerdo del Comité. Así mismo, podrán considerarse las inversiones efectuadas con posterioridad a la fecha de postulación y anteriores a la del respectivo Acuerdo del Comité, siempre y cuando tales inversiones hayan sido previstas en la postulación.
 A) POSTULACION
 Al momento de postular a este subsidio, la empresa deberá presentar la solicitud a través del formulario de postulación diseñado por CORFO para estos efectos, firmado por el representante legal de la empresa y adjuntar los siguientes antecedentes, en los términos establecidos en dicho formulario.
