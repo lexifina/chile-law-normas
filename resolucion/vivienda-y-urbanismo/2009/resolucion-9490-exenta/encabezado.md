@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIONES NÚMEROS 8.806 Y 2.446 EXENTAS, DE 2008 Y 2009, RESPECTIVAMENTE, QUE OTORGÓ SUBSIDIOS DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA, CONFORME AL ARTÍCULO 3º INCISO SÉPTIMO DEL DS 174, DE 2005, A FAMILIAS EN SITUACIÓN DE EMERGENCIA POR ERUPCIÓN DE VOLCÁN CHAITÉN, DE LA REGIÓN DE LOS LAGOS
+Santiago, 31 de diciembre de 2009.- Hoy se resolvió lo que sigue:
+Núm. 9.490 exenta.- Visto:
+a) El oficio Nº 776, del 2 de septiembre de 2008, de la Sra. Subsecretaria de Vivienda y Urbanismo, donde se indica la operatoria de entrega y aplicación de subsidios en otras regiones para familias desplazadas de Chaitén;
+b) La resolución exenta Nº 8.806 (V. y U.), del 31 de diciembre de 2009, que asigna Subsidios Habitacionales del Programa Fondo Solidario de Vivienda, conforme al artículo 3º inciso séptimo del DS 174 (V. y U.), de 2005, a familias en situación de emergencia por erupción del volcán Chaitén, de la Región de Los Lagos;
+c) La resolución exenta Nº 2.446 (V. y U.), del 20 de abril de 2009, que asigna Subsidios Habitacionales del Programa Fondo Solidario de Vivienda, conforme al artículo 3º inciso séptimo del DS 174 (V. y U.), de 2005, a familias en situación de emergencia por erupción del volcán Chaitén, de la Región de Los Lagos;
+d) El oficio Nº 2.708, del 20 de octubre de 2009, de Director SERVIU de la Región de Aysén, mediante el cual solicita otorgar asignación directa de subsidios del Fondo Solidario de Vivienda, para los Proyectos "Los Patagones", ubicado en la localidad de La Junta, de la Región de Aysén, el cual está conformado por familias de la localidad de La Junta y familias desplazadas de Chaitén, dicto la siguiente
+Resolución:
