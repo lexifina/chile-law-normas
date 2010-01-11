@@ -1,0 +1,18 @@
+1. Modifícase el numeral segundo de la resolución afecta Nº 2.593, de fecha 28 de diciembre de 1995, de esta Dirección de Servicio que se refiere a la delegación de facultades en asuntos "Relativos a Materias Financieras, Contables y Presupuestarias", en los puntos que a continuación se individualizan:
+A) Reemplázase el texto de la actual letra e) por el siguiente:
+"Adquisición de bienes muebles correspondientes a los subtítulos 22 y 29 del Clasificador Presupuestario, podrá ser efectuada sin limitación, de acuerdo a las disponibilidades presupuestarias para tales efectos".
+B) Reemplázase el texto de la actual letra f) por el siguiente:
+"Celebrar convenios para la contratación de servicios varios hasta la concurrencia de 2.000 Unidades de Fomento por año. Con todo, las contrataciones que superen la cantidad antes indicada deberán ser efectuadas previa autorización formal de la Dirección de Servicio, para lo cual se le deberán remitir las respectivas bases de licitación a fin de que sean aprobadas por dicha Dirección."
+2. Modifícase el numeral segundo de la resolución afecta Nº 2.594, de fecha 28 de diciembre de 1995, de esta Dirección de Servicio que se refiere a la delegación de facultades en asuntos "Relativos a Materias Financieras, Contables y Presupuestarias", en los puntos que a continuación se individualizan:
+A) Reemplázase el texto de la actual letra e) por el siguiente:
+"Adquisición de bienes muebles correspondientes a los subtítulos 22 y 29 del Clasificador Presupuestario, podrá ser efectuada sin limitación, de acuerdo a las disponibilidades presupuestarias para tales efectos".
+B) Reemplázase el texto de la actual letra f) por el siguiente:
+"Celebrar convenios para la contratación de servicios varios hasta la concurrencia de 1.000 Unidades de Fomento por año. Con todo, las contrataciones que superen la cantidad antes indicada deberán ser efectuadas, previa autorización formal de la Dirección de Servicio, para lo cual se le deberán remitir las respectivas bases de licitación a fin de que sean aprobadas por dicha Dirección."
+3. Modifícase el apartado II del numeral primero de la resolución afecta Nº 0335, de fecha 2 de julio de 1996, de esta Dirección de Servicio, que se refiere a la delegación de facultades en asuntos "Relativos a Materias Financieras, Contables y Presupuestarias", en el punto que a continuación se individualiza:
+A) Reemplázase el texto de la actual letra e) por el siguiente:
+"Adquisición de bienes muebles correspondientes a los subtítulos 22 y 29 del Clasificador Presupuestario, podrá ser efectuada sin limitación, de acuerdo a las disponibilidades presupuestarias para tales efectos".
+B) Incorpórase al apartado II del numeral Primero la siguiente letra g) nueva:
+"Celebrar convenios para la contratación de servicios varios hasta la concurrencia anual de 1.000 Unidades de Fomento. Con todo, las contrataciones que superen la cifra antes indicada deberán ser efectuadas previa autorización formal de la Dirección de Servicio, para lo cual se le deberán remitir las respectivas Bases de Licitación a fin de que sean aprobadas por parte de ésta."
+4. El ejercicio de las facultades delegadas por este acto, deberán atenerse a la normativa actualmente vigente y dentro del marco presupuestario asignado a cada establecimiento dependiente.
+5. Las resoluciones que se dicten para la aprobación de los convenios que al efecto deban suscribirse, deberán dar estricto cumplimiento a las normas de la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+6. La presente resolución surtirá plenos efectos una vez que se encuentre totalmente concluida su tramitación.
