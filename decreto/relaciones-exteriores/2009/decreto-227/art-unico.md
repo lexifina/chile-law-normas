@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Integral de Asociación entre la República de Chile y la República de Costa Rica, suscrito en la ciudad de San José, Costa Rica; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
