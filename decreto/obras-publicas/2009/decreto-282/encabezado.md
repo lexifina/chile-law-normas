@@ -1,0 +1,25 @@
+ADJUDICA CONTRATO DE CONCESIÓN PARA LA EJECUCIÓN, CONSERVACIÓN Y EXPLOTACIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "AEROPUERTO PRESIDENTE CARLOS IBÁÑEZ DEL CAMPO DE PUNTA ARENAS"
+Núm. 282.- Santiago, 10 de noviembre de 2009.- Vistos:
+- El artículo 87 del DFL MOP Nº 850 de 1997, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos.
+- El D.S. MOP N° 900 de 1996, que fija el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas.
+- El D.S. MOP N° 956 de 1997, Reglamento de la Ley de Concesiones de Obras Públicas.
+- El oficio Gab. Pres. Nº 1755 de fecha 26 de diciembre de 2008, de su Excelencia la Presidenta de la República, que aprueba la ejecución de la obra pública fiscal denominada "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", a través del Sistema de Concesiones;
+- El oficio Ord. D.P. Nº 04/A/2/4060/6981 de fecha 17 de diciembre de 2008, del señor Director General de Aeronáutica Civil, que aprueba las Bases de Licitación para la ejecución de la obra pública fiscal denominada "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas".
+- El oficio Ord. Nº 1361 de fecha 26 de diciembre de 2008, del señor Ministro de Hacienda, que aprueba las Bases de Licitación y el Prospecto de Inversión del proyecto denominado "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", a ejecutar por el Sistema de Concesiones.
+- El Convenio de Mandato suscrito por el señor Director General de Aeronáutica Civil y el señor Ministro de Obras Públicas, con fecha 30 de septiembre de 2008, aprobado por resolución Nº 659 de fecha 17 de diciembre de 2008, de la Dirección General de Aeronáutica Civil.
+- La publicación del Llamado a Precalificación para el Registro Especial Internacional para el "Programa de Relicitaciones de Concesiones de Infraestructura Aeroportuaria", del cual forma parte el proyecto "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", efectuada en el Diario El Mercurio, con fecha 7 de enero de 2007.
+- La publicación del Llamado a Precalificación para el Registro Especial Internacional para el "Programa de Relicitaciones de Concesiones de Infraestructura Aeroportuaria", del cual forma parte el proyecto "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", efectuada en el Diario Oficial, con fecha 9 de enero de 2007.
+- La publicación del Llamado a Licitación Pública Internacional del proyecto de Concesión "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", efectuada en el Diario El Mercurio, con fecha 4 de enero de 2009.
+- La publicación del Llamado a Licitación Pública Internacional del proyecto de Concesión "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", efectuada en el Diario Oficial, con fecha 5 de enero de 2009.
+- La resolución DGOP N° 78 de fecha 2 de abril de 2009, que aprueba las Bases de Licitación de la obra pública fiscal denominada "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", a ejecutar por el Sistema de Concesiones, y su Circular Aclaratoria N° 1.
+- La resolución DGOP Nº 79 de fecha 8 de abril de 2009, que aprueba la circular aclaratoria Nº 2 de las Bases de Licitación de la obra pública fiscal denominada "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", a ejecutar por el Sistema de Concesiones.
+- La resolución DGOP exenta Nº 2.675 de fecha 11 de junio de 2009, que aprueba la circular aclaratoria Nº4 de las Bases de Licitación de la obra pública fiscal denominada "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", a ejecutar por el Sistema de Concesiones.
+- La resolución DGOP Nº 155 de fecha 30 de junio de 2009, que aprueba las circulares aclaratorias Nº 3 y N° 5 de las Bases de Licitación de la obra pública fiscal denominada "Aeropuerto Presidente Carlos Ibáñez del Campo de Punta Arenas", a ejecutar por el Sistema de Concesiones.
+- El Acta de Recepción de Ofertas y Apertura de las Ofertas Técnicas de la Licitación de fecha 23 de julio de 2009.
+- El oficio DGOP Nº 843 de fecha 5 de agosto de 2009, mediante el cual la Directora General de Obras Públicas solicitó a los Licitantes y Grupos Licitantes, las aclaraciones y rectificaciones que se indicaron, y la Carta de respuesta del Licitante "Agencias Universales S.A." ingresada en la Oficina de Partes ubicada en calle Merced Nº753, Entrepiso, con fecha 7 de agosto de 2009.
+- El Acta de Evaluación de las Ofertas Técnicas de fecha 11 de agosto de 2009.
+- El Acta de Apertura de las Ofertas Económicas de fecha 14 de agosto de 2009.
+- El Acta de Calificación de las Ofertas Económicas de fecha 4 de septiembre de 2009.
+- El informe de la Dirección General de Aeronáutica Civil de fecha 9 de septiembre de 2009, contenido en el Ord. DGAC OF. "O" Nº 04/A/2/2864/4929.
+- El Acta de Adjudicación de la Directora General de Obras Públicas de fecha 15 de octubre de 2009,
+Decreto:
