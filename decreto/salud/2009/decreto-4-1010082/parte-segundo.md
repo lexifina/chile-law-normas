@@ -1,0 +1,1 @@
+Artículo segundo.- Quienes obtuvieron autorización del Servicio de Salud correspondiente para desempeñarse como técnicos en rehabilitación de conformidad con lo dispuesto en el artículo 13 del Reglamento que por este acto se deroga, podrán continuar desempeñándose como tales.
