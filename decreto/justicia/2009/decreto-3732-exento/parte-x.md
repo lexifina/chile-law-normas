@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Cultural Colegio Seminario Padre Alberto Huartado", que podrá usar también el nombre de "O.N.G. Corporación Cultural Colegio Padre Hurtado", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4.308, con fecha 27 de noviembre de 2008, otorgado ante el Notario Público de Chillán, don José Joaquín Tejos Henríquez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
