@@ -1,0 +1,6 @@
+INFORMA FACTORES DETERMINADOS POR JURADO REGIONAL PARA LLAMADOS A CONCURSO DEL FONDO SOLIDARIO DE VIVIENDA, REGIÓN DEL BÍO BÍO, AÑO 2010
+Núm. 1.286 exenta.- Concepción, 24 de diciembre de 2009.- Vistos:
+a. Lo señalado en el Art. 37 del D. S. Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el otorgamiento de Subsidios Habitacionales Modalidad Fondo Solidario de Vivienda;
+b. El Acta de Reunión del Jurado Regional, de fecha 15 de diciembre de 2009, en la cual se determinan y señalan los factores y puntaje que éste aplicará a aquellos proyectos que se presenten a concurso durante el año 2010.
+c. Lo previsto en la resolución Nº 1.600, de 2008, de Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; el artículo 50 inciso tercero del D.S. Nº 174, de 2005, que reglamenta el Programa del Fondo Solidario de Vivienda, en concordancia con lo previsto en el artículo 62 del mismo cuerpo legal; lo dispuesto en el D. S. Nº 397 de V. y U. de 1976, que establece el Reglamento Orgánico de las Secretarías Regionales Ministeriales, y el D. S. Nº 59 de V. y U. de fecha 17.09.09, que nombra Secretario Regional Ministerial de V. y U. en la Región del Bío Bío, dicto la siguiente
+Resolución:
