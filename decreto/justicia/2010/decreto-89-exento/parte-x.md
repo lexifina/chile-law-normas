@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Creando Océanos Azules y Despejando la Cordillera", que podrá usar el nombre de fantasía "Océanos Azules", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de abril, 30 de julio y 19 de octubre de 2009, otorgadas ante el Notario Público de Santiago, don Iván Torrealba Acevedo,
