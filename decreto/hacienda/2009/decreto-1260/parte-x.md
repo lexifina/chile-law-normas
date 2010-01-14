@@ -1,0 +1,2 @@
+Desígnase, a contar desde esta fecha, por el período de tres años, a doña Andrea Pinto-Agüero Corominas, RUT 11.476.783-2, en el cargo de Consejero de la H. Junta General de Aduanas, de libre elección de la Presidenta de la República.
+Por razones impostergables de buen servicio, la persona que se designa deberá asumir sus funciones en la fecha que se señala, sin esperar la total tramitación del presente decreto.
