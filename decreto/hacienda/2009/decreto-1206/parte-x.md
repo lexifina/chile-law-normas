@@ -1,0 +1,1 @@
+Autorízase al Banco Central de Chile, en los términos expuestos, a suscribir acuerdos bilaterales voluntarios para la compra y venta de Derechos Especiales de Giro en el marco de la sección 2 b) del artículo XIX del Convenio Constitutivo del Fondo Monetario Internacional como respuesta multilateral a la crisis financiera global.
