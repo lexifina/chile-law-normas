@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN Nº 723 EXENTA, DE 2009, QUE APRUEBA METAS SANITARIAS Y DE MEJORAMIENTO DE LA ATENCIÓN PRIMARIA DE SALUD PARA EL AÑO 2010
+Núm. 5 exenta.- Santiago, 8 de enero de 2010.- Vistos: lo solicitado por el Departamento de Atención Primaria de Salud y Redes Ambulatorias en su memorándum C621 Nº 42, de 2009; en lo establecido en las leyes Nº 19.378, Nº 19.813 y Nº 20.157; en el artículo 6º del decreto Nº 324, de 2002 y en el decreto Nº 47, de 2007, ambos del Ministerio de Salud; en los artículos 4º y 7º del D.F.L. Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del D.L Nº 2.763, de 1979, y de las leyes Nº 18.933 y Nº 18.469; la resolución exenta Nº 723, de 6 de noviembre de 2009, del Ministro de Salud; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República y sus modificaciones, y
+Considerando:
+1. Que, mediante resolución exenta Nº 723, de 6 de noviembre de 2009, del Ministro de Salud, se aprobaron las Metas Sanitarias y de Mejoramiento de la Atención Primaria de Salud para el año 2010.
+2. Que se requiere efectuar una modificación a la meta Nº 4 de dicha resolución, en mérito de lo cual, dicto la siguiente,
+Resolución:
