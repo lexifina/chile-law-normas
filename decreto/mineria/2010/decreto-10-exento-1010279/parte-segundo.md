@@ -1,0 +1,1 @@
+Artículo segundo: Habida consideración de lo resuelto en el artículo anterior, ha desaparecido el hecho que motivó las reclamaciones y observaciones referidas en los considerandos 7º y 8º del presente decreto supremo, por lo cual esta autoridad omitirá pronunciarse respecto de ellas.
