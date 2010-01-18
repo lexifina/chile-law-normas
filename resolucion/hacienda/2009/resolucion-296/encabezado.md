@@ -1,0 +1,2 @@
+EXTRACTO DE LA REFORMA DE ESTATUTOS DEL BANCO MONEX
+Certifico que por resolución Nº 296 de 30 de diciembre de 2009, se aprobaron las reformas introducidas a los estatutos del Banco Monex, en la Junta Extraordinaria de Accionistas celebrada en Santiago el 26 de noviembre de 2009, cuya acta fue reducida a escritura pública el 27 de noviembre de 2009, en la Notaría de Santiago de don Humberto Santelices Narducci.
