@@ -1,0 +1,2 @@
+Fíjase, por el plazo de un año, contado desde el día 9 de diciembre de 2009, en la cantidad de $8.250.000.-, la remuneración mensual de los consejeros del Banco Central de Chile.
+Establécese, además, una asignación mensual, adicional a la remuneración referida precedentemente, por concepto de responsabilidad y dedicación exclusiva, ascendente al siguiente porcentaje de aquella: De un 80 por ciento para el Presidente; de un 60 por ciento para el Vicepresidente, y de un 50 por ciento para los demás consejeros.
