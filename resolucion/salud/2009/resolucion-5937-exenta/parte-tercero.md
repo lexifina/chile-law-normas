@@ -1,0 +1,1 @@
+Tercero: Los productos de referencia precedentemente identificados, deberán conformar los requisitos establecidos por la autoridad sanitaria, al momento de establecer los cronogramas de exigencias, oficializados mediante resolución en el Diario Oficial.
