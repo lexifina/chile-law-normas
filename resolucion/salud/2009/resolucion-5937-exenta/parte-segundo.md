@@ -1,0 +1,1 @@
+Segundo: Los productos similares que contengan principios activos incluidos en este listado se irán incorporando paulatinamente al régimen de exigencia de estudios de bioequivalencia, al establecer los cronogramas de los mismos, mediante la publicación en el Diario Oficial de las resoluciones respectivas.
