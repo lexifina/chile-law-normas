@@ -1,0 +1,17 @@
+MODIFICA PROGRAMA FORTALECIMIENTO DE LAS CAPACIDADES DE GESTIÓN DE SALUD EN LA ATENCIÓN PRIMARIA MUNICIPAL
+VI. MONITOREO Y EVALUACIÓN
+La instancia de evaluación es el respectivo Servicio de Salud, el que acompañará y supervisará la gestión técnica y de los resultados del programa.
+La evaluación se efectuará de acuerdo a los indicadores específicos establecidos en el Anexo Nº 1 de este documento, el cual se entiende formar parte integrante del Programa para todos los efecto legales.
+Los cortes de evaluación considerarán informes de cumplimiento enviados por los municipios participantes del programa a los Servicios de Salud respectivos, hasta los días 15 y 31 del mes de diciembre de 2009; dichos informes deberán contemplar la consolidación de los indicadores y su grado de cumplimiento a las fechas respectivas, considerando todos los componentes del Programa.
+El día 15 de diciembre constituye la entrega de un informe preliminar, el que será revisado por la contraparte y entregadas las observaciones para ser incorporadas en un informe final, el que deberá ser presentado al 31 de diciembre.
+VIII. FINANCIAMIENTO
+El Programa se financiará con los recursos contemplados en la Ley de Presupuesto del Sector Público, Partida 16, correspondiente al Fondo Nacional de Salud, Capítulo 02, Programa 02, asociada al Subtítulo 24 03 298 "Transferencias Corrientes" ley Nº 19.378, glosa 02 y tiene como propósito garantizar la disponibilidad de los recursos para solventar los gastos asociados a este Programa entre los meses de enero a diciembre de cada año.
+Los recursos asociados a este Programa financiarán exclusivamente las actividades relacionadas al mismo, teniendo presente la definición de objetivos, metas a lograr e indicadores, estrategias, beneficiarios legales y localización (Servicio de Salud, comuna y establecimientos).
+Los recursos serán transferidos por el Servicio de Salud en cuotas, en representación del Ministerio de Salud.
+El Ministerio de Salud, a través de los respectivos Servicios de Salud, asignará a los Municipios mediante un convenio, los recursos correspondientes destinados a financiar las actividades específicas de este Programa.
+El gasto que irrogue el Programa deberá ser imputado al ítem 24 03 298 01.
+Los recursos serán transferidos por los Servicios de Salud respectivos, en 4 cuotas de acuerdo al siguiente esquema de cumplimiento:
+a) La primera cuota, correspondiente al 20% del total de los recursos del convenio a la fecha de total tramitación de los convenios celebrados, entre el respectivo Servicio de Salud y los municipios, para la debida implementación de las actividades destinadas al cumplimiento de los objetivos señalados en el convenio.
+b) La segunda cuota, correspondiente a un 30% del total de los recursos estará sujeta a la evaluación de cumplimiento de metas, según lo estipulado en las metas, indicadores y porcentajes señalados en el Anexo Nº 1.
+c) La tercera cuota, correspondiente a 30% del total de los recursos estará sujeta a la evaluación de cumplimiento de metas, según lo estipulado en las metas, indicadores y porcentajes señalados en el Anexo Nº1.
+d) La cuarta cuota, podrá corresponder a un máximo de un 20% restante del total de recursos y estará sujeta a la evaluación de cumplimiento de metas, según lo estipulado en las metas, indicadores y porcentajes señalados en el Anexo Nº1 y a la aprobación del Informe Final por parte de los respectivos Servicios de Salud.
