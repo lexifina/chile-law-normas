@@ -1,0 +1,5 @@
+1º Apruébase a contar de la fecha de la presente resolución, la modificación al texto del "Programa de Fortalecimiento de las Capacidades de Gestión de Salud en la Atención Primaria Municipal", aprobado por resolución exenta Nº 403, de 20 de abril de 2009, del Ministro de Salud, introducidas a los puntos VI. Monitoreo y Evaluación y VIII. Financiamiento.
+2º Las modificaciones introducidas al Programa, aprobadas por la presente resolución, se encuentran contenidas en un documento de 2 páginas, cuyo original, visado por el Subsecretario de Redes Asistenciales, se mantendrá en poder de la Jefatura del Departamento de Administración y Desarrollo Institucional.
+Todas las copias de dicho Programa y de sus modificaciones, deberán guardar estricta concordancia con sus textos originales.
+3º El Programa, en todo lo no modificado por el texto aprobado por la presente resolución, permanece inalterado, así como los convenios suscritos en virtud de éste.
+4º Remítase un ejemplar de la referida modificación a los Servicios de Salud que participan en el Programa y a las correspondientes Secretarías Regionales Ministeriales de Salud.
