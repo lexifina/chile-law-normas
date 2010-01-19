@@ -1,0 +1,2 @@
+APRUEBA REFORMA DE ESTATUTOS A ASSET S.A. ADMINISTRADORA DE FONDOS DE INVERSIÓN
+Certifico: Que, por resolución exenta Nº 789, de fecha 26 de noviembre de 2009 de esta Superintendencia de Valores y Seguros, se aprobó reforma de estatutos de "Asset S.A. Administradora de Fondos de Inversión", cuya acta de junta extraordinaria de accionistas, celebrada el 21 de agosto de 2009, se redujo a escritura pública con fecha 16 de septiembre de 2009, otorgada ante don Iván Torrealba Acevedo, Titular de la 33ª Notaría de Santiago, en la que se acordó:
