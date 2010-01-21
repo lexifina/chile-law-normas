@@ -1,0 +1,1 @@
+Artículo Primero: Nómbrase a contar de esta fecha a don Gonzalo Ignacio Astorquiza Lumsden, abogado, Cédula Nacional de Identidad Nº 9.007.104-1, en el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre.
