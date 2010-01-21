@@ -1,0 +1,1 @@
+2.- Derógase, a contar de la fecha de vigencia del presente Reglamento, el decreto supremo (G) Nº 69, de fecha 16 de septiembre de 1998 , y en general todas las disposiciones anteriores relativas a Préstamos Hipotecarios y Préstamos de Auxilio.
