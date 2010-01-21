@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 9 días, a contar del 11 al 19 de octubre del año 2009, para que reemplace al señor Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores, a don José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.
