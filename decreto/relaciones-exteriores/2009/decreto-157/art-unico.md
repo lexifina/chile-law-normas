@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de la República Dominicana, suscrito en Santo Domingo de Guzmán, el 4 de marzo de 1998; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
