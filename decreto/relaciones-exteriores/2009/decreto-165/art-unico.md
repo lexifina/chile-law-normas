@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Materia de Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de Jamaica, suscrito en Kingston, el 17 de agosto de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
