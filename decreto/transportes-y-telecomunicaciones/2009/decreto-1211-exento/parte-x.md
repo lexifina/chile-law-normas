@@ -1,0 +1,1 @@
+DECLÁRASE la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la localidad de Pumanque, señal distintiva XQC-454, individualizada en la letra e) de los Vistos, cuyo titular era SOCIEDAD COMUNICACIONES RAPEL LIMITADA, R.U.T. N° 78.760.700-4.
