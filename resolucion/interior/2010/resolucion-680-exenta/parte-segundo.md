@@ -1,0 +1,1 @@
+Segundo: En virtud de lo dispuesto en el inciso final del artículo 45 de la ley 19.880, y dado que se ignora el paradero del solicitante, toda vez que no señaló domicilio en su petición, notifíquese la presente resolución mediante publicación en el Diario Oficial.
