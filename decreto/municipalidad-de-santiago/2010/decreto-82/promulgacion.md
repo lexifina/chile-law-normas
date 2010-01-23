@@ -1,0 +1,2 @@
+El Alcalde.
+Lo que comunico a Ud. para los fines consiguientes.- Saluda atentamente a Ud., Alfredo Egaña Respaldiza, Secretario Municipal.
