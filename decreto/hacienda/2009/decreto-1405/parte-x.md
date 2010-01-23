@@ -1,0 +1,1 @@
+Suprímese en el considerando del decreto supremo Nº 1.047, del Ministerio de Hacienda, de fecha 14 de septiembre de 2009 , publicado en el Diario Oficial de 14 de octubre de 2009, la expresión "Primera y" escrita con antelación a la frase "Segunda Serie".
