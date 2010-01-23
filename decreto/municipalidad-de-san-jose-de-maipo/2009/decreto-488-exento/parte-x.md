@@ -1,0 +1,2 @@
+1.- Rebájese la tasa de patentes comerciales de un 5 por mil a un 3,5 por mil del capital propio del contribuyente de la Comuna de San José de Maipo.
+2.- Publíquese por parte de la Dirección de Administración y Finanzas, Sección Patentes Comerciales, el presente decreto en el Diario Oficial, con una anticipación de a lo menos seis meses al del inicio del año calendario en que debe entrar en vigencia la nueva tasa.
