@@ -1,0 +1,2 @@
+Tercero: De acuerdo a lo dispuesto en el artículo 41 de la ley 19.880, se deja constancia al solicitante que en contra de esta resolución procede recurso de reposición el que debe interponerse dentro de los cinco días de notificada aquella para ante el mismo órgano que la dictó.
+Con todo, y considerando lo dispuesto en el artículo 6 del decreto supremo Nº 859, del Ministerio del Interior, de fecha 10 de diciembre de 2009, el solicitante tiene derecho a presentar una nueva solicitud acompañando nuevos antecedentes.
