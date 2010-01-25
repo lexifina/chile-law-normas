@@ -1,0 +1,1 @@
+Acéptase, a contar del 17 de noviembre de 2009, la renuncia voluntaria de don Jaime Augusto Pizarro Herrera, RUT: 8.869.393-0, al cargo de Director del Instituto Nacional de Deportes de Chile, Grado 1-C.
