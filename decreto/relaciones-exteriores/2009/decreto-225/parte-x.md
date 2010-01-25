@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Complementación Económica, suscrito entre la República de Chile y la República del Ecuador, en Santiago, el 10 de marzo de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
