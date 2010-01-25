@@ -1,0 +1,5 @@
+Dispónese fijar al predio ubicado en Avda. Manuel Rodríguez Nº 0795 (ex Nº 0570), Rol Nº 3945-005 de la Zona Industrial Manuel Rodríguez, de una superficie aproximada de 19.200 metros cuadrados, los usos de suelo permitidos para la Zona D: Mixta de Alta Densidad, los que según la Ordenanza del Plan Regulador Comunal vigente de La Granja, son los siguientes:
+- Vivienda
+- Equipamiento de Escala Comunal y Vecinal
+- Talleres, Almacenamientos y Establecimientos de Impacto similar al Industrial calificados de inofensivos.
+Téngase el presente Decreto como suficiente iniciación del procedimiento que señala el artículo 2.1.14, inciso 3º de la Ordenanza General de Urbanismo y Construcciones para aprobar el respectivo Plano Seccional relativo al Cambio de Uso de Suelo del lote ubicado en Av. Manuel Rodríguez Nº 0795, emplazado en la zona H, Industrial exclusiva del Plan Regulador Vigente, de acuerdo a la alternativa Zona D, Mixta de Alta Densidad de la Ordenanza del Plan Regulador Comunal Vigente.
