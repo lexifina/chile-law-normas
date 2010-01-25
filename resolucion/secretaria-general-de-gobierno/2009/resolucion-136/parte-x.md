@@ -1,0 +1,1 @@
+Nómbrase, a contar del 20 de noviembre de 2009, como Directora Nacional, Grado 1-C del Instituto Nacional de Deportes a doña Marcela Jesús del Carmen González Herrera, RUT: 11.645.805-5, quien, por razones de buen servicio, deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
