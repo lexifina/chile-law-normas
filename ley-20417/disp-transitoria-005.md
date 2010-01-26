@@ -1,0 +1,1 @@
+Artículo quinto.- El Presidente de la República nombrará, transitoria y provisionalmente, conforme al artículo quincuagésimo noveno de la ley Nº 19.882, al Superintendente de Medio Ambiente, quién asumirá de inmediato y en tanto se efectúa el proceso de selección pertinente que establece la señalada ley para los cargos del Sistema de Alta Dirección Pública.
