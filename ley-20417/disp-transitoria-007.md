@@ -1,0 +1,1 @@
+Artículo séptimo.- Los procedimientos de fiscalización y los sancionatorios iniciados con anterioridad a la vigencia de la presente ley, seguirán tramitándose conforme a sus normas hasta su total terminación.
