@@ -1,0 +1,1 @@
+Artículo décimo.- Mientras no entre en funcionamiento el Tribunal Ambiental, las materias contenciosas a las cuales hace referencia la ley Nº 19.300 seguirán siendo de competencia del juez de letras en lo civil que corresponda.".
