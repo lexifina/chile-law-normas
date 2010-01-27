@@ -1,0 +1,4 @@
+TRANSCRIBE EXTRACTO DE RESOLUCIÓN DE COMISIÓN CREADA POR LEY 18.525 Y DEJA SIN EFECTO SOBRETASA ARANCELARIA
+Núm. 136 exento.- Santiago, 25 de enero de 2010.- Vistos: El oficio reservado Nº CD 199 del Presidente de la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas de 21 de enero de 2010; el acta de la sesión Nº 316 de la misma Comisión, celebrada con fecha 13 de enero de 2010, y sus antecedentes, y
+Teniendo presente lo dispuesto en el artículo 9º del decreto con fuerza de ley Nº 31, de 2005, que aprueba el texto refundido, coordinado y sistematizado de la ley 18.525; el decreto supremo Nº 909, del Ministerio de Hacienda de 1999; lo dispuesto en el Nº 1 del Acápite VI "Ministerio de Hacienda" del artículo 1º del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
