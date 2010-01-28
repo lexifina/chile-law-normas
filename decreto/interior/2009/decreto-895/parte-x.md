@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 18 de diciembre de 2009, como Ministra Secretaria General de Gobierno, a doña María Pilar Armanet Armanet (5.809.729-2) quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
