@@ -1,0 +1,1 @@
+Artículo primero: Autorízase la circulación del vehículo asignado a esa Gobernación que individualiza el decreto exento Nº 1.758, de 2 de abril de 2009, exento de usar el disco fiscal a que se refiere el artículo 3º del D. L. Nº 799, de 1974, del Ministerio del Interior.
