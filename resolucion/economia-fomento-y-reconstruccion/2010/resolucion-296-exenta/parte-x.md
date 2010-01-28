@@ -1,0 +1,1 @@
+Por resolución exenta Nº 296, de 13 de enero de 2010, de esta Subsecretaría, recházase la solicitud de modificación de concesión de acuicultura Nº 205111632, presentada por EMPRESAS AQUACHILE S.A. para el centro de cultivo ubicado en Rada Palena, sector sur de Península Coca-2, XI Región.
