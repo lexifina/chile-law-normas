@@ -1,0 +1,4 @@
+Primero: Establécese que en caso de ausencia transitoria o permanente para ejercer las labores del cargo de Jefe Regional de la Unidad de Subvenciones de su respectiva región, por el funcionario designado o nombrado originalmente al efecto, y mientras dure tal ausencia para ejercer dichas funciones y con el propósito de atender las necesidades de forma continua y regular, los funcionarios de la Unidad Regional de Subvenciones, que se indican a continuación, asumirán de inmediato en su reemplazo en todas las funciones asignadas o delegadas a estas jefaturas, en las mismas condiciones y con las mismas atribuciones, para todos los efectos legales y administrativos que correspondan, en el siguiente orden de precedencia:
+1. Jefe Sección Jurídica Regional
+2. Jefe Regional Sección Pago
+3. Jefe Sección Inspección Provincial de la provincia sede de capital regional.
