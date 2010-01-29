@@ -1,0 +1,8 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2.589, DE 2009, Y APRUEBA TEXTO DE REGLAMENTO DEL PROGRAMA DE SUBSIDIO PARA EMISIÓN Y COLOCACIÓN DE BONOS CORPORATIVOS Y/O SECURITIZADOS, DENOMINADOS "HIGH YIELD"
+Santiago, 21 de enero de 2010.- Hoy se resolvió lo que sigue:
+Núm. 143 exenta.- Visto:
+1. Por Acuerdo de Consejo de CORFO Nº 2.589, de 2009, se aprobó un Programa de Subsidio a las sociedades anónimas y a las cooperativas con el único objeto de que dicho subsidio sea utilizado para financiar parcialmente los costos fijos (netos de impuestos) de intermediación, estructuración, emisión y colocación de bonos o títulos de deuda corporativos y/o securitizados, denominados "High Yield".
+2. Lo dispuesto en el artículo 3º, de la ley Nº 19.880, que "Establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado", en el sentido de que los acuerdos de los órganos administrativos pluripersonales se llevan a efecto por medio de resoluciones de la autoridad ejecutiva correspondiente.
+3. Que conforme al numeral 8 del Acuerdo de Consejo Nº 2.589, de 2009, corresponde al Vicepresidente Ejecutivo determinar los requisitos, procedimientos y demás condiciones por los que se regirá el Programa y dictar las normas reglamentarias que considere apropiadas para su eficaz funcionamiento, quien podrá modificarlas cuando considere necesario.
+4. Lo dispuesto en la ley Nº 6.640; en el decreto supremo del Ministerio de Economía, Fomento y Reconstrucción Nº 360, de 1945, y sus modificaciones, que fija el Reglamento General de la Corporación, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón,
+Resuelvo:
