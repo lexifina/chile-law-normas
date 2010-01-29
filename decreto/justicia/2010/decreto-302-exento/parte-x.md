@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Make a Wish Foundation de Chile", que podrá usar también los nombres de "Fundación Make a Wish", "Make a Wish", "Make a Wish, Fundación Pide un Deseo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de abril de 2008, 25 de junio y 20 de agosto de 2009, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
