@@ -1,0 +1,3 @@
+DESIGNA A DON RODRIGO VERGARA MONTES, COMO CONSEJERO DEL BANCO CENTRAL DE CHILE
+Núm. 1.619.- Santiago, 28 de diciembre de 2009.- Vistos: Lo dispuesto en los artículos 7 y 8 de la Ley Orgánica Constitucional del Banco Central de Chile, contenida en el artículo primero de la ley Nº 18.840; el decreto supremo de Hacienda Nº 1.726, de 1999; la aprobación previa del H. Senado que ha comunicado por oficio Nº 1.059/SEC/09, de 22 de diciembre de 2009; el artículo 32 Nº 10 de la Constitución Política de la República de Chile, y la resolución Nº 1.600, de la Contraloría General de la República, de 2008, dicto el siguiente
+Decreto:
