@@ -1,0 +1,2 @@
+1.- Declárase Internacional la "Feria Internacional de Productos Indígenas Chile-México", organizada por la Corporación Nacional de Desarrollo Indígena (CONADI), la que se llevará a efecto en Pucón, desde el día 7 al 21 de febrero de 2010.
+2.- Habilítase como Recinto Ferial, en Pucón, para el desarrollo de la Feria que se menciona en el presente decreto, la esquina norponiente de la Avenida Holzappel con Avenida Lincoyán, con una superficie a ocupar de 3.000 metros cuadrados.
