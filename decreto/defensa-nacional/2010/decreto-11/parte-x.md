@@ -1,0 +1,17 @@
+I. Fíjanse como Áreas Apropiadas para el Ejercicio de la Acuicultura, en la Laguna Cahuil, de la VI Región del Libertador Bernardo O'Higgins, la porción de agua y fondo comprendidas por las líneas imaginarias que unen las coordenadas geográficas de los vértices que especifican su perímetro, de conformidad con la carta (F-10) del IGM 3345 - 7200 escala 1:50.000 1ª Ed. 1995, datum PSAD 56.
+II. Establécense como Áreas Apropiadas para el Ejercicio de la Acuicultura en un sector de esta Laguna, de ribera a ribera, desde los puntos A y B, correspondiente a la ubicación del puente, hasta la línea imaginaria de ribera a ribera formada por la letra C, en longitud 72º00'14,10" Weste, de conformidad a la carta (F-10) IGM 3415 - 7200 escala 1:50.000, 1ª Ed. 1995, Datum PSAD-56, aprobadas por el SHOA, que a continuación se señalan:
+Áreas Estuarinas
+1.- Área Laguna Cahuil: En un sector de esta Laguna, de ribera a ribera, desde los puntos A y B, correspondiente a la ubicación del puente, hasta la línea imaginaria de ribera a ribera formada por la letra C, en longitud 72º00'14,10" Weste, de conformidad a la carta (F-10) IGM 3415 - 7200 escala 1:50.000, 1ª Ed. 1995, Datum PSAD-56, complementada por carta referencial de la Subsecretaría de Marina.
+Se excluye de esta delimitación, un canalizo de 20 metros de ancho, por la ribera norte del río, en toda la extensión del área por dicha ribera.
+COORDENADAS VIGENTES PSAD - 56
+Punto Latitud Sur Longitud Weste
+A 34º28'37,20" 72º00'59,30"
+B 34º28'32,00" 72º00'56,20"
+C --------------- 72º00'14,10"
+2.- Las actividades de acuicultura a desarrollarse en la Laguna Cahuil deberán incorporar acciones específicas que permitan conciliar tal actividad con la conservación de los componentes ambientales y culturales presentes en el área. Para no afectar el Humedal de Cahuil en conformidad con la Estrategia Regional de Biodiversidad de CONAMA Región de O'Higgins, deberán incorporar los siguientes elementos:
+Escala de Producción y de Manejo. Se deberá mantener una escala o nivel de trabajo adecuado (baja intensidad, volumen limitado y de tipo artesanal), que no se constituya en una matriz productiva de progresión industrial, la cual potencialmente podría generar efectos, características o circunstancias sobre los componentes ambientales del lugar.
+Especies y Tipo de Cultivo. Deberá darse prioridad al cultivo de moluscos "bivalvos" nativos del Humedal de Cahuil. No obstante, se deberá considerar el manejo de residuos generados por todo centro de cultivo, con énfasis en la época de cosecha y raleo, cuando se generan potenciales externalidades.
+Especies Introducidas. De realizarse cultivos de Especies Exóticas en el área Laguna Cahuil, dicha actividad deberá incorporar en sus planes de trabajo medidas y compromisos ambientales complementarios, compatibles con la preservación de la biodiversidad en el Humedal de Cahuil, que permitan garantizar la integridad del sistema natural y del ecosistema asociado.
+Habitación y Construcción de Equipamiento. El equipamiento asociado a la producción acuícola deberá ajustarse a los planos reguladores, y planes de manejo, en su caso, definidos y vigentes para el territorio en torno a la Laguna Cahuil.
+Delimitación Espacial. La actividad acuícola deberá desarrollarse sólo en el área establecida para ello, para no afectar otros sectores o componentes ambientales del área, tales como la flora, fauna, vegetación y paisaje.
+Implementos de Transporte. No están autorizadas las embarcaciones a motor en el Humedal.
