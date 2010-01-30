@@ -1,0 +1,3 @@
+1º.- Nómbrase a doña María Luisa Lobo Guíñez, RUT Nº 12.585.140-1, a contar del 1º de diciembre de 2009, en carácter de titular, en el cargo de Juez Tributario y Aduanero, de la Planta de Personal del Tribunal Tributario y Aduanero de la III Región de Atacama, con asiento en la comuna de Copiapó, grado V de la Escala de Sueldos del Escalafón del Personal Superior del Poder Judicial.
+2º.- La persona nombrada, por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de este decreto, debiendo previamente prestar juramento o promesa de guardar la Constitución y las leyes de la República ante el Presidente de la Corte de Apelaciones de Copiapó.
+3º.- Impútese el gasto que origina este decreto al Ítem 08 01 06 21 01.
