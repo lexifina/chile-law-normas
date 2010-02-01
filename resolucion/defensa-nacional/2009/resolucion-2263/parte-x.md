@@ -1,0 +1,1 @@
+Amplíase por cuatro años, a contar del 26 de julio de 2009, día siguiente de cumplido el primer año desde la fecha de entrega material de la concesión de acuicultura, el plazo para iniciar actividades de acuicultura autorizadas mediante resolución Nº 168, de fecha 11 de febrero de 2008, del Ministerio de Defensa Nacional, Subsecretaría de Marina .
