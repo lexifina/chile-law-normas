@@ -1,0 +1,1 @@
+Acéptase, a contar del día 17 de noviembre de 2009, la renuncia voluntaria presentada por doña Lebby Carolin Barría Gutiérrez, RUN Nº 11.703.738-K, al cargo de Secretaria Regional Ministerial de Justicia de la Región de Los Lagos, X Región, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
