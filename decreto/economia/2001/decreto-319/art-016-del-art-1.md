@@ -1,1 +1,2 @@
 Artículo 16º. El Servicio deberá emitir informes semestrales en base al análisis de los datos y resultados obtenidos a través de la aplicación de los programas sanitarios específicos que se hubieren dictado, los que serán remitidos a la Subsecretaría.
+Asimismo el Servicio deberá anualmente emitir un informe que dé cuenta del uso de antimicrobianos en la acuicultura. Dicho informe será público y estará a disposición de los interesados en el sitio electrónico del Servicio.
