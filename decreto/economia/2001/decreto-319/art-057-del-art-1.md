@@ -1,1 +1,3 @@
 Artículo 57º. Los tratamientos terapéuticos y profilácticos aplicados a poblaciones de especies hidrobiológicas deberán estar avalados por la prescripción escrita de un médico veterinario.
+En el caso de los tratamientos terapéuticos, su aplicación requerirá un diagnóstico clínico previo realizado por el profesional respectivo. Asimismo, previo a la aplicación de antimicrobianos, deberán obtenerse muestras para la posterior confirmación del diagnóstico mediante análisis de laboratorios. La aplicación de antimicrobianos podrá realizarse encontrándose pendientes los resultados de los análisis.
+Prohíbese la aplicación de antimicrobianos con fines profilácticos.
