@@ -1,0 +1,2 @@
+Artículo 29. Modificación de cauces de agua.
+Cuando el proyecto de loteo, subdivisión o urbanización contemple la modificación de los cauces naturales o artificiales de agua (ríos, esteros, quebradas, manantiales), deberá contar con el informe previo favorable de la Dirección General de Aguas y del Departamento de Obras Fluviales, de acuerdo a las disposiciones del Código de Aguas y del DS Nº 294 (MOP), de 1984, que fija el texto refundido, coordinado y sistematizado de la ley Nº 15.840 y del DFL Nº 206 (MOP) 1960.
