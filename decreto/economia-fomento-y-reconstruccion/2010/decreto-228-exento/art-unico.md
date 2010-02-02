@@ -1,0 +1,1 @@
+Artículo único.- Rectifícase el artículo 4° del decreto exento N° 1.892, de 2009 , de este Ministerio, que estableció una veda extractiva para el recurso Lobo marino común Otaria flavescens, en todo el litoral de la República, por el término de 3 años, en el sentido de eliminar su inciso final.
