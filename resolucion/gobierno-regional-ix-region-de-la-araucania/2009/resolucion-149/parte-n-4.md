@@ -1,0 +1,1 @@
+04) Déjase sin efecto la Resolución Nº9, del 13.2.2009, citada en el Vistos 06), del Gobierno Regional de la Araucanía que promulgó el Plan Regulador Comunal de Temuco - Labranza y que fue devuelta sin tramitar por el oficio de la Contraloría Regional de la Araucanía, citado en el mismo Visto 06).
