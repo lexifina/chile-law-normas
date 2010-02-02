@@ -1,0 +1,5 @@
+Artículo 9. Continuidad y retiro.
+Sin perjuicio de la continuidad permitida u obligada, para los casos de un predio colindante a un Inmueble de Conservación Histórica, cuando éste sea aislado, la nueva edificación deberá mantener un distanciamiento mínimo de 4,00 m respecto del deslinde común.
+Para los sectores donde se exija construcción continua y en la línea oficial, ésta siempre podrá ser interrumpida hasta en 1/3 del largo total de la fachada, siempre y cuando esta interrupción no se produzca en el deslinde del predio. Los cuerpos entrantes de hasta 1,50 m de profundidad, no se considerarán como interrupción.
+Sobre la altura máxima de continuidad sólo se autorizará un piso mecánico, pudiendo este adosarse máximo 30% del deslinde común, siempre y cuando no supere los 3,0 m de altura y su emplazamiento se retire mínimo 5 m de la línea de edificación.
+Todo edificio situado en la esquina de vías de circulación vehicular o peatonal deberá consultar ochavos de acuerdo a lo establecido en la O.G.U. y C., salvo en predios que se acojan a la densificación predial, donde se definen ochavos de 2,8 metros.

@@ -1,0 +1,3 @@
+Artículo 27. Exigencias en zonas de riesgo.
+Para evitar restricciones al desarrollo urbano se exigirá que los proyectos que se plantean en Zonas de Riesgo restantes presenten un Estudio de Riesgos, para así optar a los usos de suelo y condiciones de edificación establecidas en la Ordenanza Local del Plan Regulador Comunal de Temuco, sin perjuicio de restricciones establecidas en leyes especiales.
+Para todos los casos, será la D.O.M. quien determine las exigencias y contenidos del Estudio de Riesgos, en el Certificado de Informaciones Previas, de acuerdo a la complejidad de cada proyecto y basándose en las condiciones de cada caso.
