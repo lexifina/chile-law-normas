@@ -1,0 +1,1 @@
+Acéptase, a contar del día 29 de octubre de 2009, la renuncia voluntaria presentada por doña Sandra Paola Espinoza Tordecilla, RUN Nº 10.967.809-0, al cargo de Secretaria Regional Ministerial de Justicia de la Región de Aysén, XI Región, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
