@@ -1,0 +1,1 @@
+06) Archívese un ejemplar de los planos y de la ordenanza correspondiente en el Conservador de Bienes Raíces de Temuco, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial del Ministerio de Vivienda y Urbanismo la Araucanía, y en la Municipalidad de Temuco.

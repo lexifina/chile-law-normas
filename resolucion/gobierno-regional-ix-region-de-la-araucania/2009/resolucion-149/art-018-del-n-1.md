@@ -1,0 +1,2 @@
+Artículo 18. Destinos permitidos.
+Sólo se autorizará el cambio de destino para uso de equipamiento de servicios públicos, Servicios Profesionales, Educacional, Comercio Minorista, Cultura, Esparcimiento y Turismo, de acuerdo con las normas de uso de suelo señalados para la zona en que se emplacen, no autorizándose el cambio de destino para usos de actividades productivas tales como industrias, talleres, almacenamiento, establecimientos de impacto similar y servicios artesanales.
