@@ -1,0 +1,2 @@
+1.- Concédase personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes y Recreación de Vichuquén", que también se podrá denominar "Corporación de Deportes y Recreación de Vichuquén", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de agosto de 2005 y 30 de mayo de 2007, otorgadas ante el Notario Público de Santiago, don Humberto Quezada Moreno.
