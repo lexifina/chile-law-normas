@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Contigo Igual", que podrá usar también el nombre de "O.N.G. Contigo Igual", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2. - Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 118, con fecha 27 de agosto de 2009, otorgado ante la Notario Público de Lota, doña Marcela Inés Avello Mella, suplente de la tilular, doña Mariana Cristina Abuter Game.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
