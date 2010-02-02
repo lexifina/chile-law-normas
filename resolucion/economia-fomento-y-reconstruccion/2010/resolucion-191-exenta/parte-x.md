@@ -1,0 +1,2 @@
+1° Delégase en el profesional don Ronnie Hernández Osorio, en caso de ausencia o impedimento del delegado don Jaime González Fuenzalida, la facultad de suscribir bajo la fórmula "Por orden de la Superintendenta", oficios de formulación de cargos por infracciones a la normativa vigente, en materia de productos eléctricos y/o de combustibles.
+2° La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
