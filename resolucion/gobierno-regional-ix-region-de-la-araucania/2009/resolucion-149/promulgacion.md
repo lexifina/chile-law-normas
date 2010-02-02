@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Nora Barrientos Cárdenas, Intendente y Ejecutiva Gobierno Regional de la Araucanía.- Jared San Martín Escobar, Secretario (S) Ejecutivo del Consejo Regional del Gobierno Regional de la Araucanía.

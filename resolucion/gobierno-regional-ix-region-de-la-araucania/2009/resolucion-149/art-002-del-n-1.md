@@ -1,0 +1,2 @@
+Artículo 2. Alcances de la Ordenanza.
+La promulgación del presente PRCT deroga el Plan Regulador Comunal de Temuco aprobado por decreto supremo Nº 100 de 14 de julio de 1983 del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial Nº 31.665 del 8 de septiembre de 1983 y sus correspondientes modificaciones y seccionales y el Plan Regulador de Labranza aprobado por decreto supremo Nº 540 de 21 de septiembre de 1966 del Ministerio de Vivienda y Urbanismo, publicado en el Diario Oficial Nº 26.568 del 18 de octubre de 1966.
