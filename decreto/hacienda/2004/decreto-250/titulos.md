@@ -21,5 +21,5 @@ Párrafo 6: Ficha de proveedores
 Párrafo 7: Eliminación y suspensión del Registro de Proveedores
 CAPITULO X: Plan Anual de Compras
 CAPITULO XI: Dirección de Compras y Contratación Pública
-CAPITULO XII: Convenios con Personas Jurídicas Referidos en el Artículo 16 del Decreto Ley Nº 1.608, de 1976
+CAPÍTULO XII: Clasificación de las prestaciones de Servicios Personales y su contratación
 ARTICULOS TRANSITORIOS
