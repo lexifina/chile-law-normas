@@ -1,0 +1,14 @@
+MODIFICA CONCESIÓN DE SERVICIO PÚBLICO DE TELEFONÍA MÓVIL DIGITAL 1900 A ENTEL TELEFONÍA MÓVIL S.A.
+DECRETO EXENTO N° 1183
+SANTIAGO, 11 DIC. 2009
+Con esta fecha se ha decretado lo que sigue:
+VISTOS:
+a) El Decreto Ley N° 1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+b) La Ley N° 18.168, General de Telecomunicaciones, en adelante la Ley.
+c) La Resolución N° 1.600 de 2008, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón.
+d) La Resolución Exenta N° 1.117 de 25.10.1995, de la Subsecretaría de Telecomunicaciones, que fija la Norma Técnica para el Servicio Público de Telefonía Móvil Digital 1900.
+e) El Decreto Supremo N° 146 de 1997, del Ministerio de Transportes y Telecomunicaciones , que otorgó la concesión y sus modificaciones posteriores.
+CONSIDERANDO;
+a) Lo solicitado por la interesada mediante Ingreso SUBTEL N° 57.495 de 29.12.2008.
+b) Que no se presentaron oposiciones a la publicación en extracto de la solicitud de modificación de concesión.
+DECRETO:
