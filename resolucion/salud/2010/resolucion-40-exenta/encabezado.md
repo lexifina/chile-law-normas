@@ -1,0 +1,3 @@
+MODIFICA RESOLUCION EXENTA Nº 49 DE 2009, DEL MINISTERIO DE SALUD, QUE APROBO LAS NORMAS TECNICO ADMINISTRATIVAS PARA LA APLICACION DEL ARANCEL DEL REGIMEN DE PRESTACIONES DE SALUD LIBRO II DFL Nº 1 DEL 2005, DEL MINISTERIO DE SALUD EN LA MODALIDAD DE LIBRE ELECCION
+Núm. 40 exenta.- Santiago, 25 de enero de 2010.- Visto: Lo establecido en el articulo 4º y 7º del Libro I, y en los artículos 142 y 143 del Libro II, todos del DFL Nº 01 de 2005, del Ministerio de Salud, DS Nº 369/85 del Ministerio de Salud, y sus modificaciones, y lo dispuesto en la Resolución Exenta Nº 176/99 y sus modificaciones posteriores, de los Ministerios de Salud y de Hacienda, que aprobó el Arancel del Régimen de Prestaciones de Salud, dicto la siguiente:
+Resolución:
