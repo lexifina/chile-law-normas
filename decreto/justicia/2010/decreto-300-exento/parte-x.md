@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Nacional del Teatro Musical Chileno", que podrá usar tambien el nombre de "O.N.G. CONATEMUCH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº7.866, con fecha 14 de septiembre de 2009, otorgado ante la Notario Público de Santiago, doña Marcela Fuentealba Roldán, suplente del titular, don Humberto Quezada Moreno.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
