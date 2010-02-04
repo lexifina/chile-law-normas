@@ -1,6 +1,6 @@
 # Decreto 4 de 2010, Ministerio de Energía: MODIFICA PRECIOS DE PARIDAD PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1010674&idVersion=2010-02-03>
-- Date: 2010-02-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de febrero de 2010 (2010-02-03); publicada en el Diario Oficial el 3 de febrero de 2010, promulgada el 2 de febrero de 2010)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1010674&idVersion=2010-02-04>
+- Date: 2010-02-04 (LeyChile (BCN), versión «Última Versión» vigente desde el 4 de febrero de 2010 (2010-02-04))
 - Text layer: html
 - Units: full text (no article headings found)
