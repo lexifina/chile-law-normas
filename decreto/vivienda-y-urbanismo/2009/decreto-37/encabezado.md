@@ -1,0 +1,4 @@
+MODIFICA PLAN REGULADOR COMUNAL DE IQUIQUE, SECTOR ALTO HOSPICIO-ALTO MOLLE, COMUNA DE ALTO HOSPICIO, SECTOR LAS PARCELAS - EX PARQUE ORIENTE, EN EL SENTIDO QUE INDICA
+Santiago, 3 de junio de 2009.- Hoy se decretó lo que sigue:
+Núm. 37.- Visto: Lo dispuesto en los artículos 2º y 9º y, en especial, en el artículo 21 inciso cuarto, de la ley Nº16.391; el artículo 12 letra i) del D.L. Nº1.305 (V. y U.), de 1975; el artículo 50 del D.F.L. Nº458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; la resolución exenta Nº17, de 25 de febrero de 2009, de la Comisión Regional del Medio Ambiente de la Región de Tarapacá; los oficios Ord. Nº298 y Nº349, de 5 y 20 de mayo de 2009, respectivamente, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; el artículo 32 Nº6 y el artículo 35 de la Constitución Política de la República de Chile,
+Decreto:
