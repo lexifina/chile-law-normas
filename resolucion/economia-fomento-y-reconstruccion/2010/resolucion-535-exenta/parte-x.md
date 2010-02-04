@@ -1,0 +1,1 @@
+Por resolución exenta Nº535, de 28 de enero de 2010, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº208122001 presentada por SOCIEDAD ACUÍCOLA Y COMERCIAL LAS CHAUQUES LIMITADA, para instalar y operar un centro de cultivo ubicado al este de Isla Owen, XII Región.
