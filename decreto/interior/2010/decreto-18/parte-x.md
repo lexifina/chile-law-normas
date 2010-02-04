@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 6 de enero de 2010, como Ministra de Bienes Nacionales, a doña Jacqueline Marta Weinstein Levy (4.661.721-5), quien por razones impostergables de buen servicio, debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
