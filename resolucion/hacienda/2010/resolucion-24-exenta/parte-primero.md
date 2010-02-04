@@ -1,0 +1,1 @@
+Primero: Modifícase el territorio jurisdiccional de la Oficina de Lanco, fijado por resolución exenta Nº 63, de 1993 . El territorio jurisdiccional de la citada unidad, perteneciente a la Dirección Regional de la XIV Región de Los Ríos, corresponderá a la comuna de Lanco.
