@@ -1,0 +1,2 @@
+1. Adjudícase la Licitación Pública para el Servicio de Administración de Cuentas de Capitalización Individual a la Administradora de Fondos de Pensiones Modelo S.A., y comuníquesele mediante carta certificada, acompañando una copia de esta resolución, dentro de un plazo máximo de tres días, contado desde esta fecha.
+2. Publíquese la presente resolución en el Diario Oficial, dentro de un plazo máximo de diez días hábiles, contado desde el 1 de febrero de 2010, fecha de apertura de la Oferta Económica.
