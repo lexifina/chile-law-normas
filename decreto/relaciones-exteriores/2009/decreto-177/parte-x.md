@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 3 días, a contar del 02 al 04 de diciembre del año 2009, para que reemplace al señor Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores, a la señora Carolina Tohá Morales, Ministra Secretaria General de Gobierno.
