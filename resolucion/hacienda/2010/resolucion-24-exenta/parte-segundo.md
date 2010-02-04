@@ -1,0 +1,1 @@
+Segundo: Establécese una Oficina del Servicio de Impuestos Internos en la localidad de Panguipulli, XIV Región. El territorio jurisdiccional de la citada unidad dependiente de la Dirección Regional de Los Ríos, corresponderá a la comuna de Panguipulli.
