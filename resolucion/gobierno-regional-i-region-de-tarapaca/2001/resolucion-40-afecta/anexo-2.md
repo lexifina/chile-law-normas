@@ -417,6 +417,7 @@ Z1-1 Zona Equipamiento - Alto Hospicio
 Z1-2 Zona Equipamiento - Alto Molle
 Z2 Zona Residencia Mixta
 Z3 Zona Residencial, en Densidad Alta
+Z3-1 Zona Residencial, en Densidad Alta
 Z4 Zona Residencial, en Densidad Media
 Z5 Zona Area Verde - Deporte
 Z6 Zona Equipamiento y Parque
@@ -872,6 +873,15 @@ C.3.2 Almacenamiento inofensivo
 VER DIARIO OFICIAL DE 31.01.2002, PAGINA 12.
 C.3.3 Talleres de carácter inofensivo
 VER DIARIO OFICIAL DE 31.01.2002, PAGINA 12.
+Artículo Nº60.1.
+Z3-1 Zona Residencial, en Densidad Alta
+Densidad Bruta Máxima:
+- 320 Hab/há.
+A.- Usos de Suelo Permitidos:
+- Residencial
+- Equipamiento de las siguientes clases: comercio, culto y cultura, deporte, educación, salud, seguridad, servicios, social.
+B.- Usos de Suelo Prohibidos: Todos aquellos no señalados como permitidos.
+C.- Normas Urbanísticas:
 ARTICULO N° 61
 Z4 ZONA RESIDENCIAL EN DENSIDAD MEDIA
 DENSIDADES HABITACIONALES
