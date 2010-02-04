@@ -9,3 +9,4 @@ c) Vías Colectoras:
 VER DIARIO OFICIAL DE 04.02.2004, PÁGINA 14.
 d) Vías de Servicios:
 VER DIARIO OFICIAL DE 04.02.2004, PÁGINA 14.
+De acuerdo a lo dispuesto en el artículo 33, de la Ley Orgánica General Constitucional de Municipalidades, sólo se podrán afectar otras vías locales, de servicio y plazas que hayan sido definidos como tales por el Concejo Municipal a propuesta del Alcalde, cuando se haya efectuado la provisión de fondos necesarios para proceder a su inmediata expropiación.
