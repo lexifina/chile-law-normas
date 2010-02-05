@@ -1,0 +1,3 @@
+OTORGA A LA EMPRESA "HIDROELÉCTRICA RÍO LIRCAY S.A." CONCESIÓN DEFINITIVA PARA ESTABLECER LA CENTRAL HIDROELÉCTRICA MARIPOSAS EN LA REGIÓN DEL MAULE
+Núm. 288.- Santiago, 13 de noviembre de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Nº 6096, de fecha 2 de noviembre de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
