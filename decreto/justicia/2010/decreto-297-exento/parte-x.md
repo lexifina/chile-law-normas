@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Vínculos", que podrá usar también el nombre de "O.N.G. Vínculos", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº460, con fecha 19 de agosto de 2009, otorgado ante el Notario Público de Puerto Montt, don Hernán Tike Carrasco, y la escritura pública, de fecha 23 de octubre de 2009, otorgada ante el Notario Público de Santiago, don Félix Jara Cadot.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
