@@ -1674,5 +1674,6 @@ Los proyectos que se ejecuten a lo largo de las vías metropolitanas (M), interc
 Las vías que integran la vialidad estructurante de la comuna de Macul se encuentran graficadas en el Plano PRMAC-2 y se describen en el cuadro siguiente. En éste, se individualizan las vías destacando el Código, el Nombre de la vía, el tipo y el ancho que tienen a lo largo de los diferentes tramos, tanto para las existentes como para las proyectadas, el resto de la vialidad no estructurante, será la definida en los planos de loteos respectivos.
 SENTIDO DE NORTE A SUR
 VER CUADRO EN DIARIO OFICIAL DE 08.05.2004, PÁGINAS 15 - 17.
+De acuerdo a lo dispuesto en el artículo 33º de la ley Nº 18.695, Orgánica Constitucional de Municipalidades, sólo se podrán afectar vías locales, de servicio y plazas que hayan sido definidas como tales por el Concejo Municipal a propuesta del Alcalde, cuando se haya efectuado la provisión de fondos necesarios para proceder a su inmediata expropiación.
 I. MUNICIPALIDAD DE MACUL
 ASESORIA URBANA
