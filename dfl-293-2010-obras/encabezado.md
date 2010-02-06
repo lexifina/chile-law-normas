@@ -1,0 +1,3 @@
+MODIFICA REQUISITOS ESPECÍFICOS DE INGRESO Y PROMOCIÓN DE LA PLANTA DE PERSONAL DE LA SUPERINTENDENCIA DE SERVICIOS SANITARIOS
+D.F.L. Nº 293.- Santiago, 30 de noviembre de 2009.- Vistos: Lo dispuesto en el artículo 64 de la Constitución Política de la República, la facultad que me confiere el artículo 34 de la ley Nº 20.313, lo establecido en el decreto con fuerza de ley Nº 141, de 1991, el decreto con fuerza de ley Nº 706, de 1998, el artículo 2º del decreto con fuerza de ley Nº 39, de 2004, del Ministerio de Hacienda y lo señalado en el artículo décimo de la ley Nº 19.549, dicto el siguiente:
+Decreto con fuerza de ley:
