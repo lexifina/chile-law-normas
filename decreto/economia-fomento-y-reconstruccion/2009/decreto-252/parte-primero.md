@@ -1,0 +1,4 @@
+Artículo primero: Modifíquese el artículo 76 del Título V del decreto supremo Nº 4, de 2008 , intercalando entre el inciso primero y segundo los siguientes incisos, pasando a ser los incisos segundo y tercero actuales, incisos quinto y sexto, respectivamente:
+"Las concesionarias que dispongan de excedentes de suministro contratado, podrán convenir con otras concesionarias el traspaso de dichos montos. Dichas transferencias deberán mantener las características esenciales del suministro contratado originalmente, con acuerdo del respectivo suministrador.
+Asimismo, las concesionarias que dispongan de excedentes de suministro contratado en algunos de sus puntos de suministro o compra, podrán traspasar dichos montos a algunos de sus puntos de suministro o compra que sean deficitarios, en el marco del mismo contrato de suministro.
+Cada transferencia deberá ser informada fundadamente en forma previa a la Comisión, para que ésta emita informe favorable.".
