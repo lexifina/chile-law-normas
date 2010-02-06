@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a la Secretaría Ministerial de Vivienda y Urbanismo y a los Departamentos Municipales respectivos. Cúmplase y hecho, archívese.- Luis Gómez Muñoz, Alcalde (S).- Sonia Pérez Sepúlveda, Secretaria Municipal.
