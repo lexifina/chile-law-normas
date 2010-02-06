@@ -83,4 +83,4 @@ i. Certificado del Registro de Carga
 i. Informes de domicilio
 i.i. Informes de Estado de Vigencia y Bloqueo de Documentos
 i.i.i Certificados Primera Filiación
-VIII.- Dejáse sin efecto, a contar de la fecha de la presente resolución, la resolución exenta Nº 1.962 de fecha 1 de julio de 2009 .
+VIII.- Dejáse sin efecto, a contar de la fecha de la presente resolución, la resolución exenta Nº 1.962 de fecha 1 de julio de 2009.
