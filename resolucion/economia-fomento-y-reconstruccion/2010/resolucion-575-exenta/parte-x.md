@@ -1,0 +1,1 @@
+Por resolución exenta Nº 575, de 29 de enero de 2010, de esta Subsecretaría, recházase la solicitud de concesión de acuicultura Nº 207121352 presentada por SALMONES MULTIEXPORT S.A., para instalar y operar un centro de cultivo ubicado en Seno Galvarino, Isla Riesco, XII Región.
