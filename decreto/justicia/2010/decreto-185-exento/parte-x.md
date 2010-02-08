@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Comunitario Participación Ciudadana y Trabajo con Población en Vulnerabilidad, Drogodependencia, Infracción de Ley, Asesorías y Otros", que podrá usar también el nombre de "O.N.G. Avanza", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 85, con fecha 22 de diciembre de 2009, otorgado ante el Notario Público de Rengo, don Jorge Zapata Medina.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
