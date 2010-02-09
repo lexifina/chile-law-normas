@@ -1,0 +1,2 @@
+1.- Acéptase a contar del 18 de noviembre del año 2009, la renuncia voluntaria presentada por el señor Albert Van Klaveren Stork, (RUN Nº 5.816.982-K), Embajador 1ª Categoría Exterior, de la Planta de Servicio Exterior, al cargo de Subsecretario de Relaciones Exteriores, de la Planta de Secretaría y Administración General, del Ministerio de Relaciones Exteriores.
+2.- Déjase establecido que el señor Van Klaveren Stork, reasumirá su cargo de Embajador 1ª Categoría Exterior, conforme a lo dispuesto en el decreto supremo Nº 43 del año 2006.
