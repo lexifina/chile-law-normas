@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Ministerio Espíritu y Palabra", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins.
+2.- Apruénbase los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de febrero de 2007, 16 de diciembre de 2008 y 24 de agosto de 2009, todas otorgadas ante el Notario Público de Rancagua, don Eduardo de Rodt Espinosa.
