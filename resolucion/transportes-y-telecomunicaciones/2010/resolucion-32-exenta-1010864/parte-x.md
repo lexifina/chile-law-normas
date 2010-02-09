@@ -1,0 +1,2 @@
+1º Modifícase la letra c) del artículo 2º de la resolución exenta Nº 125, de fecha 10 de julio de 2007 , de esta Secretaría Regional Ministerial, citada en los vistos, en el sentido de reemplazar "30 meses" por "36 meses".
+2º En todo lo no modificado por esta resolución exenta, se mantiene íntegra y vigente la resolución exenta Nº 125, de 10 de julio de 2007, de esta Secretaría Regional Ministerial.
