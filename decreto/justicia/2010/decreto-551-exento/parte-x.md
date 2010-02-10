@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cajón del Puangue", con domicilio en la provincia de Valparaíso, V Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de agosto de 2008 y 8 de octubre de 2009, ambas otorgadas ante la Notario Público de Santiago, doña María Gloria Acharán Toledo.
