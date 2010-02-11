@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Igor Garafulic Olivares, Presidente Consejo Regional Metropolitano de Santiago.- Patricio Salinas Herrera, Secretario Ejecutivo Consejo Regional Metropolitano de Santiago.
