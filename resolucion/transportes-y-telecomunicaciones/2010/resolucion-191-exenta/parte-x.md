@@ -1,0 +1,2 @@
+1.- Prohíbese, desde las 20:00 horas del día 28.01.2010 hasta las 6:00 horas del día 01.02.2010, la circulación de todo tipo de vehículos motorizados por calle Zenteno, entre la calle Alonso de Ovalle, y la Av. Libertador Bernardo O'Higgins (Alameda), de la comuna de Santiago.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley N°18.290.
