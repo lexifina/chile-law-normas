@@ -1,4 +1,4 @@
-1. Exímese de los requisitos indicados en los títulos III, IV y V del D.S. N° 174 (V. y U.) de 2005, y asígnase directamente 242 Subsidios del Fondo Solidario de Vivienda en la modalidad de adquisición de viviendas del capítulo I, por un monto de 670 UF cada uno, equivalentes a 161.470 UF, a los desplazados de la comuna de Chaitén, que a consecuencia de la erupción del Volcán Chaitén se encuentran calificados como casos de emergencia y que se individualizan en la siguiente nómina:
+1. Exímese de los requisitos indicados en los títulos III, IV y V del D.S. N° 174 (V. y U.) de 2005, y asígnase directamente 237 Subsidios del Fondo Solidario de Vivienda en la modalidad de adquisición de viviendas del capítulo I, por un monto de 670 UF cada uno, equivalentes a 158.790 UF, a los desplazados de la comuna de Chaitén, que a consecuencia de la erupción del Volcán Chaitén se encuentran calificados como casos de emergencia y que se individualizan en la siguiente nómina:
 Nº RUT Nombre Apellido Apellido
 Paterno Materno
 1 2203410-3 CARLOS MANSILLA VILLEGAS
@@ -21,7 +21,7 @@ Paterno Materno
 18 4593786-0 REOCINDO VILLEGAS VILLEGAS
 19 4673846-2 MARÍA ISABEL OYARZÚN AMPUERO
 20 4769956-8 JOSÉ TADEO TUREUNA VILLEGAS
-21 4773013-9 LUZMIRA RAQUEL ROSAS CÁRCAMO
+21 ELIMINADO.
 22 4773333-2 ROSAMELIA VÁSQUEZ MANCILLA
 23 4847499-3 ALONSO CÁRDENAS ELIGIO
 24 4879482-3 ALADIN SEGUNDO FERNÁNDEZ MANSILLA
@@ -160,9 +160,8 @@ ALBERTO GUICHAQUELEN PERANCHIGUAY
 153 10984528-0 BERNARDO ARIAS CORONADO
 154 11252661-7 CARMEN AMALIA BARRIENTOS BARRIENTOS
 155 11252662-5 NELSON BELARMIN TUREUNA TUREUNA
-156 11335257-4 SANDRA
-MIGUELINA VALLADARES SOTOMAYOR
-157 11358307-K MICAELA CONCHA MELINAO
+156 11335257-4 SANDRA MIGUELINA VALLADARES SOTOMAYOR
+157 ELIMINADO.
 158 11433004-3 JOSÉ ASENCIO MAYORGA
 159 11544016-0 MARCELINO ZAMORANO NARVÁEZ
 160 11545685-7 JUAN CORNELIO HERRERA MARQUEZ
@@ -180,10 +179,9 @@ ALMERINDA CHIGUAY MILLAQUIEN
 171 12346776-0 RAÚL EUGENIO MAYORGA MANSILLA
 172 12391100-8 MARITZA TUREUNA TUREUNA
 173 12540540-1 JAIME ZAPATA PINTO
-174 12761622-1 ISIDORA
-MARCELA MILLACAR PERANCHIGUAY
+174 12761622-1 ISIDORA MARCELA MILLACAR PERANCHIGUAY
 175 12934071-1 ROSA DINA MAYORGA BARRIENTOS
-176 12935438-0 HORTENCIA MARINA CHIGUAY CHIGUAY
+176 ELIMINADO.
 177 13002364-9 SERGIO MAURICIO CAILEO VEGA
 178 13002648-6 JAIME ALDERETE RIVERA
 179 13123428-7 JOSÉ ARIAS CORONADO
@@ -196,7 +194,7 @@ MARCELA MILLACAR PERANCHIGUAY
 186 13409863-5 JUAN MARCELO PEREZ QUILOGRÁN
 187 13409865-1 VERÓNICA AINOL ELGUETA
 188 13410100-8 GLADYS PAMELA GALLARDO BARRIENTOS
-189 13508167-1 RAFAEL ALEJANDRO OBANDO ESPINOZA
+189 ELIMINADO.
 190 13594614-1 MARCELO IVÁN MANCILLA BÓRQUEZ
 191 13594620-6 MIREYA
 FABIANA GUICHAQUELEN PERANCHIGUAY
@@ -231,7 +229,7 @@ ROSARIO PERANCHIGUAY MANSILLA
 217 15712869-8 PEDRO SANDOVAL AGÜERO
 218 15788986-9 ROMINA SEPÚLVEDA MUÑOZ
 219 15795084-3 LUIS SALVADOR ZAPATA PINTO
-220 15855645-6 LEONARDO ALEXIS OBANDO ESPINOZA
+220 ELIMINADO.
 221 15865702-3 JULIO CÉSAR NILIAN TECAS
 222 15865727-9 YOHANA PATRICIA MÉNDEZ MOREAU
 223 15926653-2 SEBASTIÁN LEONARDO QUICEL QUICEL
@@ -255,5 +253,5 @@ ROSARIO PERANCHIGUAY MANSILLA
 241 17594250-5 JONATHAN VILLEGAS GONZÁLEZ
 242 19204288-7 JONATHAN VELÁSQUEZ VELÁSQUEZ
 Los subsidios habitacionales que se otorguen a estos beneficiarios, se imputarán a los recursos autorizados a la Región de Los Lagos, para el Programa Fondo Solidario de Vivienda del año 2008.
-2.- De acuerdo a lo señalado en la resolución N° 533 (V. y U.), de 1997, que fija procedimientos para la Prestación de Servicios de Asistencia Técnica, asígnase el monto de 3.615 UF correspondiente a honorarios de Asistencia Técnica para estas operaciones.
+2.- De acuerdo a lo señalado en la resolución N° 533 (V. y U.), de 1997, que fija procedimientos para la Prestación de Servicios de Asistencia Técnica, asígnase el monto de 3.594 UF correspondiente a honorarios de Asistencia Técnica para estas operaciones.
 3.- Autorízase la adquisición de viviendas cuya tasación exceda de 650 UF, de acuerdo a la metodología de cálculo que señala la letra d) del inciso primero del artículo 32 del D.S. N° 174 (V. y U.) de 2005.
