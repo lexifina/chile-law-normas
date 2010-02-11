@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y la República de Colombia para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y al Patrimonio y su Protocolo, suscritos en Bogotá, el 19 de abril de 2007; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.

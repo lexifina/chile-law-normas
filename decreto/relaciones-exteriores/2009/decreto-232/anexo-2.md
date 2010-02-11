@@ -1,0 +1,32 @@
+PROTOCOLO DEL CONVENIO ENTRE LA REPÚBLICA DE CHILE Y LA REPÚBLICA DE COLOMBIA PARA EVITAR LA DOBLE TRIBUTACIÓN Y PARA PREVENIR LA EVASIÓN FISCAL EN RELACIÓN AL IMPUESTO A LA RENTA Y AL PATRIMONIO
+Al momento de la firma del Convenio entre la República de Chile y la República de Colombia para evitar la doble tributación y para prevenir la evasión fiscal en relación a los impuestos a la renta y al patrimonio, los signatarios han convenido las siguientes disposiciones que forman parte integrante del presente Convenio:
+En general
+Asistencia en la recaudación
+Los Estados Contratantes se comprometen a que en el futuro se buscarán y acordarán mecanismos para lograr una cooperación efectiva en materia de asistencia en recaudación de impuestos.
+Ad. Artículo 5
+Se entiende que los términos entregar o entregarlas en las letras a) y b) del párrafo 4 del artículo 5 no se aplican a los casos en que los bienes se encuentren ubicados en el territorio del país donde se efectúa la entrega, con anterioridad a su enajenación.
+Ad. Artículo 7
+Se entiende que una remesa efectuada por un establecimiento permanente en Colombia tiene un tratamiento tributario equivalente al que el párrafo 2, letra a) del artículo 10 contempla para los dividendos, respecto del impuesto complementario de remesas.
+Ad. Artículo 7
+Se entiende que las disposiciones del párrafo 3 del artículo 7 se aplican sólo si los gastos pueden ser atribuidos o aceptados al establecimiento permanente de acuerdo con las disposiciones de la legislación fiscal del Estado Contratante en el cual el establecimiento permanente esté situado.
+Ad. Artículo 10
+En el caso de Colombia, la mención al "impuesto así exigido" del párrafo 2 de artículo 10, se refiere a la tarifa especial para los dividendos o participaciones a que hace referencia el inciso 1.o del artículo 245 del Estatuto Tributario, o sus modificaciones posteriores, a la que se aplicarán los párrafos 2.a) o 2.b) del artículo 10 en función del porcentaje de participación.
+No obstante lo anterior, cuando a los dividendos obtenidos por una empresa residente en Chile procedentes de Colombia se les aplique el párrafo 1 del artículo 245 del Estatuto Tributario, o sus modificaciones posteriores, el artículo 10 se aplicará de la siguiente forma:
+a) la parte correspondiente al 35 por ciento mencionado en el citado artículo se verá reducida según el párrafo 2.b) del artículo 10 cuando los dividendos y utilidades repartidos a no residentes en Colombia procedan de utilidades exentas del impuesto sobre la renta en cabeza de la sociedad y siempre que dicha parte se invierta en la misma actividad productora en Colombia durante un término no inferior a tres años.
+Cuando las utilidades máximas susceptibles de ser distribuidas a título de ingreso no constitutivo de renta ni ganancia ocasional sean superiores al 65 por ciento de las utilidades comerciales antes de impuestos, se aplicará la misma regla prevista en el párrafo anterior de esta letra a) sobre la diferencia entre dicha cantidad y las utilidades después de impuestos.
+b) la tarifa especial prevista para los dividendos o participaciones a que hace referencia el inciso 1.o del artículo 245 del Estatuto Tributario, o sus modificaciones posteriores, se verá reducida según los párrafos 2.a) o 2.b) del artículo 10 en función del porcentaje de participación.
+Ad. Artículo 10
+Si después de la firma del presente Convenio, Chile realiza una reforma tributaria por la cual se ve afectado el sistema integrado de tributación, incluyendo la aplicación del impuesto adicional, los Estados Contratantes se consultarán a objeto de modificar el presente Convenio con la finalidad de restablecer el equilibrio de los beneficios del mismo.
+Ad. Artículos 11 y 12
+En el caso de Colombia, la expresión "el impuesto así exigido" del párrafo 2 del artículo 11 y del párrafo 2 del artículo 12, se refiere a la suma de los impuestos sobre la renta (35 por ciento) y sobre las remesas, en aquellos casos en los que la legislación interna de Colombia prevea la aplicación de estos dos conceptos para los intereses o regalías cobrados por un no residente en Colombia.
+Ad. Artículo 12
+Si Colombia concluye un Convenio con un tercer Estado en el que se modifique la imposición en el país fuente de los pagos por asistencia técnica, servicios técnicos o servicios de consultoría que se contemplan en el artículo 12 de este Convenio, tales modificaciones se aplicarán al presente Convenio como se indica a continuación:
+En el caso que se acuerde una exención o una alícuota menor en dicho Convenio tal exención o alícuota menor se aplicará automáticamente a este Convenio. La exención o la reducción de la alícuota se aplicará a este Convenio a partir de la fecha de entrada en vigor del Convenio con el otro Estado, bajo las mismas condiciones como si esa exención o alícuota menor hubiera sido especificada en este Convenio. La autoridad competente de Colombia informará, sin demora, a la autoridad competente de Chile, que se han cumplido las condiciones para la aplicación de este párrafo.
+Ad. Artículo 13
+En el caso de Colombia, la tributación de las ganancias de capital mencionadas en este artículo se refiere a la suma de los impuestos sobre la renta (35 por ciento) y sobre las remesas (7 por ciento), en aquellos casos en los que la legislación interna de Colombia prevea la aplicación de estos dos conceptos para este tipo de rentas cobradas por un no residente en Colombia.
+Ad. Artículos 4, 10, 11, 12 y 23
+i) Se acuerda que los formularios chilenos contenidos en la Circular 17 de 2004 cumplen con el requisito de acreditar la residencia y situación tributaria y, por lo tanto, permiten acceder a los beneficios del Convenio.
+ii) Para efectos de la acreditación de residencia y de situación tributaria, Colombia adoptará un procedimiento similar al señalado en el párrafo anterior.
+iii) Cualquier modificación o cambio de lo previamente señalado se efectuará por las autoridades Competentes mediante mutuo acuerdo.
+En fe de lo cual, los signatarios, debidamente autorizados al efecto, han firmado este Protocolo.
+Hecho en Bogotá D.C., Colombia, a los 19 días del mes de abril de 2007, en duplicado, siendo ambos textos igualmente auténticos.- Por la República de Chile, Alejandro Foxley Rioseco, Ministro de Relaciones Exteriores de Chile.- Por la República de Colombia, Fernando Araujo Perdomo, Ministro de Relaciones Exteriores de Colombia.
