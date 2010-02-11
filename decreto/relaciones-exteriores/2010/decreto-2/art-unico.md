@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Administrativo para la Aplicación del Convenio de Seguridad Social entre la República de Chile y la República Argentina, suscrito entre ambos países, en Mendoza, Argentina, el 7 de diciembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
