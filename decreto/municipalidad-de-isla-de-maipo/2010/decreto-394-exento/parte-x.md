@@ -1,0 +1,11 @@
+1. La promulgación y aprobación del Proyecto "Modificación Plan Regulador Comunal de Isla de Maipo MPRCIM "Prórroga de Declaratoria de Utilidad Pública de los Terrenos Destinados a Vías Colectoras".
+2. Texto Aprobatorio:
+Proyecto de "Modificación Plan Regulador Comunal de Isla de Maipo, "MPRCIM, Prórroga Declaratoria de Utilidad Pública de los Terrenos Destinados a Vías Colectoras"".
+ARTICULO UNICO.- Modificase el Plan Regulador Comunal de Isla de Maipo, aprobado por la Ilustre Municipalidad de Isla de Maipo mediante Decreto Nº207, de fecha 11 de Mayo de 1992 y por resolución nº24 de la SEREMI MINVU de fecha 22 de Abril de 1993 y publicada en el Diario Oficial el 16 de Abril de 1994, en el sentido de clasificar la vialidad estructurante comunal y de prorrogar por cinco años la Declaratoria de Utilidad Pública de los terrenos destinados a Vialidad Estructurante Comunal, referidos a las vías de Categoría Colectoras.
+Modifíquese el texto de la Ordenanza Local de la siguiente forma:
+1) Clasificase la vialidad estructurante del Artículo 21 de la Ordenanza Local de la siguiente forma:
+2) Prorróguese por cinco años la declaratoria de utilidad pública de las siguientes vías colectoras y sus tramos:
+3) Agrégase al Artículo 21 a continuación del cuadro de vías estructurantes, el siguiente nuevo inciso:
+Las vías de Servicio y Locales, informadas en el presente artículo único, tendrán declaratoria de utilidad pública en los términos establecidos en el Art. 33 de la Ley 18.695 Ley Orgánica Constitucional de Municipalidades.
+3. Publíquese el presente decreto Alcaldicio en el Diario Oficial, junto con el texto aprobatorio del Proyecto "Modificación Plan Regulador Comunal de Isla de Maipo, "MPRCIM, Prórroga Declaratoria de Utilidad Pública de los Terrenos Destinados a Vías Colectoras"", aprobado por el Decreto Alcaldicio Nº 354 de fecha 04 de Febrero de 2010, en conformidad con lo dispuesto en el Artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
+4. Posterior a la publicación, los interesados podrán obtener la documentación del expediente, la que se encontrará archivada en el Conservador de Bienes Raíces de Talagante, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en Secretaría de Planificación Comunal de la Municipalidad de Isla de Maipo.
