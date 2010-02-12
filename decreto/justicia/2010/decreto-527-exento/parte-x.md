@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena de Acupuntura Médica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de marzo de 2008, 27 de julio y 21 de octubre de 2009, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo Hurtado Morales, la primera, y doña Lilia Sierra Mejía, Suplente del Titular don Gonzalo Hurtado Morales, la segunda y la tercera.
