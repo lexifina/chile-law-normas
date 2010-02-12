@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro Mutualista Ambos Sexos Micaela Cáceres de Gamboa", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 107-08, con fecha 11 de enero de 2008, y la escritura pública de fecha 23 de noviembre de 2009, ambos otorgados ante el Notario Público de Valparaíso, don Manuel Jordán López.
