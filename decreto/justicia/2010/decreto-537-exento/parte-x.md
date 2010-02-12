@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Safari Club Internacional - Central Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 2008 y 22 de julio 2009, otorgadas ante los Notarios Públicos de Santiago, doña Antonieta Mendoza Escalas, la primera y don Gonzalo Sergio Mendoza Guiñez, suplente de la titular, doña Antonieta Mendoza Escalas, la segunda.
