@@ -1,0 +1,1 @@
+Artículo único: Reconócese al Instituto Nacional de Normalización como organismo coordinador y supervisor de los laboratorios designados por este Ministerio, e integrantes de la Red Nacional de Metrología (RNM).
