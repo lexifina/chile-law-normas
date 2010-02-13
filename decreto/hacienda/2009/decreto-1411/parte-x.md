@@ -1,0 +1,3 @@
+1º.- Nómbrase a doña Lucy Gabriela Olivares Vicentelo, R.U.T. Nº 12.836.727-6, a contar del 1º de diciembre de 2009, en carácter de titular, en el cargo de Secretario Abogado Tributario, de la Planta de Personal del Tribunal Tributario y Aduanero de la I Región de Tarapacá, con asiento en la comuna de Iquique, grado VII de la Escala de Sueldos del Escalafón del Personal Superior del Poder Judicial.
+2º.- La persona nombrada, por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de este decreto.
+3º.- Impútese el gasto que origina este decreto al ítem 08 01 06 21 01.
