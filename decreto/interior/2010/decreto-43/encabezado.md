@@ -1,0 +1,7 @@
+ESTABLECE COMISIÓN ASESORA PARA LA CALIFICACIÓN DE DETENIDOS DESAPARECIDOS, EJECUTADOS POLÍTICOS Y VÍCTIMAS DE PRISIÓN POLÍTICA Y TORTURA ENTRE EL 11 DE SEPTIEMBRE DE 1973 Y EL 10 DE MARZO DE 1990
+Santiago, 27 de enero de 2010.- Hoy se decretó lo que sigue:
+Núm. 43.- Vistos:Lo dispuesto en los artículos 6, 7, 32 N° 6 de la Constitución Política de la República; el DFL N°1, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley N° 20.405, del Instituto Nacional de Derechos Humanos; y el decreto supremo N° 1.040 del Ministerio del Interior, de fecha 26 de septiembre de 2003;
+Considerando:
+Que, la Ley Nº 20.405, del Instituto Nacional de Derechos Humanos , establece en su artículo 3° transitorio que el Presidente de la República establecerá una Comisión Asesora para la calificación de Detenidos Desaparecidos, Ejecutados Políticos y Víctimas de Prisión Política y Tortura, en adelante "la Comisión".
+Que, el artículo 3° transitorio de la ley 20.405, establece, en su inciso tercero, letra d) que la Comisión, en lo no regulado por la ley 20.405, se regirá por un reglamento interno, que deberá ser aprobado mediante decreto supremo expedido a través del Ministerio del Interior, que deberá contar, además, con la firma del Ministro de Hacienda.
+Decreto:
