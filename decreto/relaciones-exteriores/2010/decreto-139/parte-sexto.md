@@ -1,0 +1,1 @@
+Artículo sexto: La Secretaría Técnica tendrá como misión asesorar aquellas iniciativas tendientes a otorgar un mejor desarrollo de los programas y políticas que las entidades del sector público implementan teniendo en consideración a la comunidad chilena residente fuera del territorio nacional.

@@ -1,0 +1,1 @@
+Artículo séptimo: La Secretaría Técnica estará conformada por los representantes oficiales y profesionales temáticos que cada Ministerio designe, sirviendo como instancia de coordinación y apoyo técnico.
