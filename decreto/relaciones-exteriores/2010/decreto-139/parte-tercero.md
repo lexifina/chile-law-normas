@@ -1,0 +1,4 @@
+Artículo tercero: El Comité Interministerial será presidido por el Subsecretario de Relaciones Exteriores y estará integrado además por un representante del Ministerio de Relaciones Exteriores designado por el Director General de Asuntos Consulares y de Inmigración de la mencionada Secretaría de Estado.
+El Comité Interministerial tendrá una Secretaría Técnica y celebrará dos sesiones plenarias al año. Las reuniones de dicha Secretaría serán en la oportunidad y fecha que ella determine y se abocarán a los temas de la agenda que previamente se hará llegar a sus integrantes.
+El Comité Interministerial publicará un informe anual de los resultados de las reuniones, a través de la página web www.chilesomostodos.gov.cl a cargo de la Secretaría Técnica.
+Los acuerdos en el Comité Interministerial se adoptarán por consenso y quedarán estipulados en un acta que redactará la Secretaría Técnica.
