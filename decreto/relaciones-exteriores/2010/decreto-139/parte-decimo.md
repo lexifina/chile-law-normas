@@ -1,0 +1,1 @@
+Artículo décimo: Los órganos de la Administración del Estado y sus funcionarios deberán prestar, dentro del ámbito de sus funciones y atribuciones, la colaboración requerida que resulte pertinente para el logro de los objetivos planteados por el Comité Interministerial.
