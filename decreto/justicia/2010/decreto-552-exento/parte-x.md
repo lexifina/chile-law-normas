@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Club Deportivo Cultural y Social de Karate Naha - Te y Otras Disciplinas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de abril y 14 de octubre 2009, ambas otorgadas ante el Notario Público de Santiago don Humberto Santelices Narducci.
