@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Fuerza Ciudadana", pudiendo usar el nombre de fantasía "Fuerza Ciudadana", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 20 de enero de 2010, otorgada ante el Notario Público de Santiago, don Néstor Riquelme Contreras, suplente del titular don Pedro Ricardo Reveco Hormazábal.
