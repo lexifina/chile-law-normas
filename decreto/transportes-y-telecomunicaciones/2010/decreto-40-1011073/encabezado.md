@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DE FUNCIONAMIENTO DEL PANEL DE EXPERTOS A QUE SE REFIERE EL ARTÍCULO 19 DE LA LEY Nº 20.378
+Núm. 40.- Santiago, 28 de enero de 2010.- Vistos: Lo dispuesto en la ley Nº 20.378, particularmente, los artículos 14 al 19; lo prescrito en el artículo 32° N° 6 de la Constitución Política de la República; el D.F.L. Nº 343, de 1953, del Ministerio de Hacienda; el D.F.L. Nº 279, de 1960, del Ministerio de Hacienda; el D.L. N° 557 de 1974; la ley N° 18.059; la ley N° 18.696; el Oficio N° 346, 2010 del Ministro de Transportes y Telecomunicaciones; las Respuestas al Oficio N° 346, 2010 del Panel de Expertos; la Resolución Nº 1600 de 2008 de Contraloría General de la República,
+Considerando:
+Que el artículo 14 de la ley Nº 20. 378 contempla la creación de un Panel de Expertos el cual tiene las funciones que se indican en dicho artículo.
+Que el artículo 19 de la ley Nº 20. 378 , establece que el funcionamiento y el procedimiento para la toma de decisiones del panel deberá ser regulado por un reglamento dictado por el Ministro de Transportes y Telecomunicaciones, expedido bajo la fórmula Por orden del Presidente de la República y que debe también ser suscrito por el Ministro de Hacienda;
+Decreto:
