@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Ministerio Evangelístico Moradora de Sión", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de agosto de 2008, 26 de enero y 7 de agosto de 2009, otorgadas ante los Notarios Públicos de Puerto Montt, doña Carmen Raquel Ojeda Cáceres, la primera y don Edward Langlois Danks, la segunda y la tercera.
