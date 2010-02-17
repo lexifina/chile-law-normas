@@ -100,6 +100,7 @@ En cualquier caso la información sobre la salida o admisión temporal será adm
 1.11 Con relación a las operaciones de transbordo "directo" (cuando las mercancías se trasladan de un vehículo a otro de la misma naturaleza), conforme al numeral 13.1.3, del Compendio de Normas Aduaneras podrán ser transbordadas las mercancías nacionales o nacionalizadas y las extranjeras, con el fin de continuar a su destino final.
 Dado lo anterior, el traslado de las mercancías de un vehículo a otro, en este caso de camión a camión, se formalizará mediante declaración de transbordo, suscrita por un agente de aduanas premunido de mandato para despachar, por un apoderado especial o por el representante de la compañía responsable del flete debidamente autorizado. En todo caso las mercancías deberán encontrarse consignadas expresamente como transbordo en el MIC/DTA, y no bastará con la sola indicación del domicilio del consignatario en el MIC/DTA, correspondiendo éste a un puerto diverso del de ingreso de las mercancías.
 Dicho transbordo sólo podrá efectuarse en las Zonas Primarias de jurisdicción de las Aduanas.
+1.12.- El traslado de vehículos chilenos provenientes desde la Zona Franca de Iquique con destino a la Zona Franca de Punta Arenas, amparados por "Solicitudes de Reexpedición" emitidas en la Aduana de Iquique, en tránsito por territorio Argentino, debe estar amparado por el respectivo MIC/DTA
 2. Salida
 2.1.- Presentación
 La carga de exportación, debe presentarse ante el Control Zona Primaria de la Aduana de la cual depende el control fronterizo de salida.
@@ -127,8 +128,8 @@ En los casos de presentación de los MIC/DTA directamente en frontera, como por 
 2.3.1 MIC/DTA con carga.
 Al presentarse el vehículo en frontera, si corresponde a un vehículo con carga de exportación el funcionario debe verificar que el MIC/DTA esté timbrado y firmado por el funcionario en la Aduana de origen del MIC/DTA. Si no se cumple con estos requisitos el MIC debe ser rechazado. Si corresponde a un vehículo de carga extranjero que abandona el país, además deberá presentar el ejemplar de retorno del MIC/DTA con el cual ingresó al país, el que debe encontrarse dentro del plazo de vigencia para la admisión temporal del o los vehículos que ampara. En caso contrario el funcionario deberá realizar las acciones para cursar las infracciones reglamentarias correspondientes.
 Si todo se encuentra conforme, tanto para el caso de los vehículos chilenos como extranjeros, se debe proceder a:
-• Dejar copia del MIC (Archivo).
-• cumplir este documento, y reflejar este cumplido ingresándolo en la opción Cierre MIC del sistema SIROTE.
+. Dejar copia del MIC (Archivo).
+. cumplir este documento, y reflejar este cumplido ingresándolo en la opción Cierre MIC del sistema SIROTE.
 2.3.2 MIC/DTA en lastre o remonta.
 En los casos de camiones en lastre o remonta, la actividad de cierre se realiza automáticamente al momento de realizarse el registro detallado en el numeral 2.2 anterior. Si corresponde a un vehículo de carga extranjero que abandona el país, además deberá presentar el ejemplar de retorno del MIC/DTA con el cual ingresó al país, el que debe encontrarse dentro del plazo de vigencia para la admisión temporal del o los vehículos que ampara. En caso contrario el funcionario deberá realizar las acciones para cursar las infracciones reglamentarias correspondientes.
 En caso que Aduana de destino o tránsito corresponda a una que cuente con sistema interoperado con Aduana Chilena, se enviará automáticamente un mensaje electrónico a dicha Aduana señalando el evento que refleje este cierre (salida efectiva del país) del MIC/DTA.
@@ -159,13 +160,13 @@ En caso de encontrarse diferencias entre lo manifestado y lo presentado a Aduana
 3.3.1 MIC/DTA con carga.
 a) Los camiones con carga general de ingreso se deberán presentar ante el Control Zona Primaria de la Aduana de la cual depende el paso fronterizo por el que ingresó. El funcionario deberá verificar que el MIC/DTA esté intervenido por el funcionario de la Aduana en frontera.
 Si todo se encuentra conforme, tanto para el caso de los vehículos chilenos como extranjeros, se debe proceder a:
-• Dejar copia del MIC (Archivo).
-• cumplir este documento, y reflejar este cumplido ingresándolo en la opción Cierre MIC del sistema SIROTE.
+. Dejar copia del MIC (Archivo).
+. cumplir este documento, y reflejar este cumplido ingresándolo en la opción Cierre MIC del sistema SIROTE.
 b) En el caso de carga peligrosa, y dependiendo de las condiciones operativas de la zona primaria de la Aduana de la cual depende el paso fronterizo de ingreso, se podrá realizar el cierre de la operación directamente en frontera o se deberán presentar en el Control de Zona Primaria respectiva, dependiendo de lo que disponga cada Aduana.
 c) En los casos de carga en tránsito, se deberán presentar ante la Aduana de salida de las mercancías del país. El funcionario de dicha Aduana deberá verificar que el MIC/DTA esté intervenido por el funcionario de la Aduana en frontera, y registrado en sistema SIROTE.
 Si todo se encuentra conforme, tanto para el caso de los vehículos chilenos como extranjeros, se debe proceder a:
-• Dejar copia del MIC (Archivo).
-• Cumplir este documento, y reflejar este cumplido ingresándolo en la opción Cierre MIC del sistema SIROTE.
+. Dejar copia del MIC (Archivo).
+. Cumplir este documento, y reflejar este cumplido ingresándolo en la opción Cierre MIC del sistema SIROTE.
 En caso de encontrarse errores o diferencias entre lo manifestado y lo presentado ante Aduana se devolverá la documentación al usuario para que realice la tramitación de una aclaración, y el cierre del MIC/DTA en SIROTE se dejará pendiente.
 3.3.2 MIC/DTA en lastre o remonta.
 En los casos de camiones en lastre o remonta, la actividad de cierre se realiza automáticamente al momento de realizarse el registro detallado en el numeral 3.2 anterior. Pese a lo anterior en caso de lastres o remontas que realizan tránsitos Chile-Chile, el cierre no será automático al momento del registro, y se procederá a su cierre al momento de completar el ciclo de viaje siguiendo las instrucciones del punto 3.3.1 anterior.
