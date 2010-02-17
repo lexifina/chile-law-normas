@@ -1,0 +1,2 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Carlos Valdovinos, en las comunas de Pedro Aguirre Cerda y San Miguel, en los tramos, períodos y calzadas que se indican a continuación:
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el D.F.L N°1, de 2009, del Ministerio de Transportes y Telecomunicaciones, Ley de Tránsito.
