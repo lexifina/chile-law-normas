@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 1 de febrero de 2010, como Ministro de Energía, a don Marcelo Tokman Ramos (16.654.431-9), quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
