@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Muestra de Cine en la Patagonia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de octubre de 2008, 04 de septiembre y 24 de diciembre de 2009, otorgadas ante los Notarios Públicos de Santiago, don Raúl Undurraga Laso, la primera, don Armando Ulloa Contreras, la segunda, y doña María Soledad Santos Muñoz, la tercera.
