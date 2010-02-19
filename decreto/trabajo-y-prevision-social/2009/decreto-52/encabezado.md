@@ -1,0 +1,3 @@
+PROGRAMA DEL FONDO ÚNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTÍA, PARA EL EJERCICIO DEL AÑO 2010
+Núm. 52.- Santiago, 16 de diciembre del 2009.- Vistos: Lo dispuesto en los artículos 21 y 23 del D.F.L. Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social; el artículo 1º de la Ley Nº 18.418; el artículo 16 de la Ley Nº 19.429; el artículo 2 de la Ley Nº 20.359; la Ley Nº 20.407, de Presupuestos del Sector Público para el año 2010, el D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, la Resolución Nº 1.600, de 30 de octubre de 2008, y el oficio Nº 34.834, de 2 de julio de 2009, ambos de la Contraloría General de la República, y lo informado por la Superintendencia de Seguridad Social.
+Decreto:
