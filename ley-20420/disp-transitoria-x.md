@@ -1,0 +1,1 @@
+Artículo transitorio.- Si a la fecha en que entre en vigencia esta ley no se encontrare instalado el competente Tribunal Tributario y Aduanero, conocerá de los reclamos interpuestos en conformidad al inciso segundo del artículo 8° bis del Código Tributario el juez civil que ejerza jurisdicción en el domicilio del contribuyente.".".
