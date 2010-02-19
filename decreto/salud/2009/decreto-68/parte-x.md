@@ -1,0 +1,5 @@
+1.- Desígnase al Dr. Jorge Martínez Jiménez, RUN 6.025.433-8, en el cargo de Director del Servicio de Salud Arica, grado 2º EUS y con 55% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 1º de diciembre de 2009.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Jorge Martínez Jiménez conserva el cargo de Director Primer Nivel de la Planta Directiva del Personal de Exclusiva Confianza del Centro de Referencia de Salud de Maipú, que sirve en calidad de titular.
+4.- Déjase establecido, además, que el Dr. Jorge Martínez Jiménez tiene derecho a percibir asignación por cambio de residencia.
+5.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Arica.
