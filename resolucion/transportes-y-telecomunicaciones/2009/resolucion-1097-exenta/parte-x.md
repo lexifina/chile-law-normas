@@ -1,0 +1,6 @@
+1º.- Prohíbase la circulación de todo tipo de vehículos motorizados por el transcurso de treinta días, en los siguientes tramos de vías:
+a) Avenida La Cruz, entre el Pasaje 2 y calle Camilo Henríquez.
+b) Calle Camilo Henríquez entre calle B y calle C.
+2º.- La presente autorización estará condicionada a la instalación provisoria por parte de la empresa responsable de los trabajos, de las señales preventivas e informativas y demás dispositivos que indiquen a los usuarios de las vías públicas los trabajos ejecutados y los correspondientes desvíos de tránsito vehicular y peatonal, los cuales deberán cumplir con el proyecto de señalización autorizado por la I. Municipalidad de Puerto Montt, el que deberá ceñirse a las normas contenidas en el Capítulo V del Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones, establecido por D.S. Nº 90/2002.
+3º.- Carabineros de Chile, Inspectores Municipales e Inspectores del Ministerio de Transportes y Telecomunicaciones, serán los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
+4º.- Por razones impostergables de buen servicio, la presente resolución entrará en vigencia desde su dictación.
