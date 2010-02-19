@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Amigos del Futaleufú", con domicilio en la provincia de Palena, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas, 30 de junio y 25 de noviembre de 2009, ambas otorgadas ante el Notario Público de Santiago, don Jaime Morandé Orrego.
