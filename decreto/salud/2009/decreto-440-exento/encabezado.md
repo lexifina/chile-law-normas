@@ -1,0 +1,3 @@
+PONE TÉRMINO AL ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ATACAMA ESTABLECIDO EN EL DECRETO Nº 294 DE 2009 Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA
+Núm. 440 exento.- Santiago, 31 de diciembre de 2009.- Vistos: El ordinario Nº 5.043 del 22 de diciembre de 2009 del Servicio de Salud Atacama, el DFL Nº 12, de 2008 del Ministerio de Salud; lo dispuesto en el artículo 81º de la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1º del DS Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
