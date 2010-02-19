@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Gendarmería en Retiro de Castro", que podrá usar la sigla de "Cirgercas", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de septiembre de 2008 y 26 de mayo de 2009, ambas otorgadas ante el Notario Público de Castro, don Arcadio Pérez Bórquez.
