@@ -1,0 +1,3 @@
+1°.- Modifícase la Resolución Ex. N° 9.382 (V. y U.), de 2008, en la siguiente forma:
+a) Reemplázase en el resuelvo 3°, en el cuadro relativo a proyectos preseleccionados con Calificación Condicional, la fila correspondiente al proyecto La Ilusión de Los Aromos de Colina, por la siguiente, según corresponda:
+b) Sustitúyese en el cuadro inserto en el resuelvo 4°, en la fila correspondiente a la Región Metropolitana, en la columna "Subsidio Localización" el guarismo "44.620" por "50.640" y en la columna "Total" el guarismo "154.207" por "160.227" y en la fila correspondiente al "Total", en la columna "Subsidio Localización" el guarismo "274.889" por "280.909" y en la columna "Total" el guarismo "1.128.387" por "1.134.407".
