@@ -1,0 +1,5 @@
+APRUEBA ORDENANZA Nº 1, DE 2009, "SOBRE ESTACIONAMIENTO DE VEHÍCULOS DE CARGA Y LOCOMOCIÓN COLECTIVA Y HORARIO DE CARGA Y DESCARGA"
+Núm. 2.106.- Combarbalá, 19 de noviembre de 2009.- Vistos: Lo establecido en el DFL N° 1 del Ministerio del Interior, publicado con fecha 26 de julio de 2006 que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.695, "Ley Orgánica Constitucional de Municipalidades"; las atribuciones del Municipio establecidas en el artículo 163 de la Ley Nº 18.290, Ley de Tránsito, y el acuerdo Nº 200 adoptado en la Sesión Ordinaria Nº 32 de fecha 7 de octubre de 2009 del Honorable Concejo Comunal.
+Considerando: La necesidad de reglamentar el estacionamiento de vehículos carga y locomoción colectiva en la ciudad de Combarbalá, el problema de visibilidad y obstrucción que producen al estacionarse en las calles, el daño al pavimento y contaminación ambiental por ruidos y gases, y en uso de las atribuciones de mi cargo:
+Decreto:
+1.- Apruébase Ordenanza Nº 1 de fecha 7 de octubre de 2009 "Sobre Estacionamiento de Vehículos de Carga y Locomoción Colectiva y Horario de Carga y Descarga" que a continuación se indica:
