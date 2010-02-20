@@ -1,3 +1,0 @@
-AUTORIZA EXISTENCIA Y APRUEBA ESTATUTOS DE "ASESORIAS PREVISIONALES PLANVITAL INTERNACIONAL S.A." FILIAL DE "AFP PLANVITAL S.A."
-Núm. E-178-2003.- Santiago, 3 de enero de 2003.- Vistos: La presentación contenida en la carta Nº GG- 1861/2002, de fecha 4 de diciembre de 2002, efectuada por don Juan Carlos Vargas Donoso, Gerente General Subrogante de A.F.P. Planvital S.A., en representación de la sociedad filial "Asesorías Previsionales Planvital Internacional S.A."; las facultades que me confiere el D.L. Nº 3.500 de 1980, el D.F.L. Nº 101 (Trabajo y Previsión Social), de 1980, y lo dispuesto en la ley Nº 18.046,
-R e s u e l v o:
