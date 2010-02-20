@@ -1,4 +1,4 @@
-1.- Modifícase la resolución exenta Nº 7.970 (V. y U.), de 2009 , en la siguiente forma:
+1.- Modifícase la resolución exenta Nº 7.970 (V. y U.), de 2009, en la siguiente forma:
 Reemplázase la tabla inserta en su número 4°, donde se establecen los recursos dispuestos para la selección para cada región, por la siguiente:
 Región Recursos (UF)
 Antofagasta 130.249
