@@ -8,4 +8,5 @@ Artículo Segundo: Definiciones. Para los efectos de la presente resolución los
 7) Acreditación de Origen Legal: Procedimiento documental a través del cual se acredita que los recursos hidrobiológicos o sus productos derivados han sido obtenidos capturados, cosechados o elaborados, dando cumplimiento a la normativa pesquera y de acuicultura nacional e internacional aplicable en el país de origen.
 8) Validación o Visación: Procedimiento a través del cual los documentos que acreditan el origen legal son autorizados por un funcionario del Servicio a través del sello y firma de éstos.
 9) Página Web del Servicio: Dominio Internet www.sernapesca.cl, en el cual los importadores podrán obtener los documentos necesarios para acreditar el origen legal de los recursos hidrobiológicos o sus productos derivados, ante el Servicio.
-http://www.sernapesca.cl/index.php?option=com content&task=view&id=944&Itemid=415
+http://www.sernapesca.cl/index.php?option=com content&task=view&id=944&;Itemid=415
+10) Productos hidrobiológicos para la Acuicultura: son todos aquellos recursos hidrobiológicos vivos, en cualquier estado de desarrollo, obtenidos a partir de crías o larvas, incluidos las ovas, gametos o espermas de especies hidrobiológicas, y cuyo destino sea el desarrollo de actividades de acuicultura.
