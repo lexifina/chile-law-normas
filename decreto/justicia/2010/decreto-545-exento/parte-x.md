@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Amigos de la Primera Compañía de Bomberos de Santiago", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de diciembre de 2008, 7 de agosto y 1 de noviembre de 2009, todas otorgadas ante la Notario Público de Santiago, doña María Gloria Acharán Toledo.
