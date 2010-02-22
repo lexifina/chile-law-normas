@@ -1,0 +1,3 @@
+Artículo único: Modifícase el decreto supremo Nº 319, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, en el sentido de establecer una excepción a la calidad del combustible Petróleo Diesel Tipo B para la XII Región de Magallanes y de la Antártica Chilena, agregando en la tabla correspondiente al Petróleo Diesel grado B, inserta en su artículo 1º, lo siguiente:
+a) en la fila de la propiedad "Azufre, % m/m" y en la columna de título "2010", a continuación del guarismo 0,005 el siguiente numeral cardinal "(vii)"; y
+b) a continuación de la nota (vi) la siguiente nota "(vii) En la Región XII la entrada en vigencia de este valor es en enero de 2011".
