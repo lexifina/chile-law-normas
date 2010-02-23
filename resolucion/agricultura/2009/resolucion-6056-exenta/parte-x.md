@@ -1,8 +1,7 @@
 1. Fíjanse las siguientes exigencias sanitarias para internar a Chile, perros, gatos y hurones mascotas.
 I. REQUISITOS DE PREEMBARQUE
-El animal deberá haber sido sometido a un examen clínico por un médico veterinario, dentro de los 10 días previos al embarque, en el cual no se evidenciaron signos clínicos de enfermedades infecciosas transmisibles ni parasitarias.
-El animal deberá haber sido vacunado contra la rabia, con una vacuna aprobada por la Autoridad Sanitaria Oficial, con un mínimo de 30 días y un máximo de 12 meses previo al embarque.
-El animal deberá haber sido sometido a un análisis de valoración de anticuerpos neutralizantes contra el virus rábico, con resultado mínimo de 0,5 U.l/ml, no menos de 3 meses y no más de 24 meses antes del embarque.
+a) El animal deberá haber sido sometido a un examen clínico por un médico veterinario, dentro de los 10 días previos al embarque, en el cual no se evidenciaron signos clínicos de enfermedades infecciosas transmisibles ni parasitarias.
+b) El animal deberá haber sido vacunado contra la rabia, con una vacuna aprobada por la Autoridad Sanitaria Oficial, con un mínimo de 30 días y un máximo de 12 meses previo al embarque o haber sido sometido a un análisis de valoración de anticuerpos neutralizantes contra el virus rábico, con resultado mínimo de 0,5 U.l/ml, no menos de 3 meses y no más de 24 meses antes del embarque, en el caso de animales adultos.
 II. TRATAMIENTOS ANTIPARASITARIOS
 a) Los ejemplares han sido desparasitados en forma interna y externa con productos de amplio espectro aprobados por la Autoridad Sanitaria Oficial del país de origen.
 b) Los tratamientos antiparasitarios deben tener una vigencia no superior a los 30 días previos al embarque.
@@ -63,3 +62,4 @@ El Veterinario Oficial abajo firmante declara haber leído y comprendido las reg
 (2) : Indicar lugar y fecha do expedición.
 (3) : La firma y el sello deben ser en un color distinto al del texto.
 (4) : Nombre y Apellidos del Veterinario Oficial en letras mayúsculas, con cargo.
+3. Sin perjuicio de las exigenciassanitarias establecidas en la presente resolución, deberá cumplirse en el caso de hurones mascotas, con las regulaciones para la introducción en el territorio nacional de ejemplares vivos de especies exóticas de la fauna silvestre, que puedan perturbar el equilibrio ecológico y la conservación del patrimonio ambiental.
