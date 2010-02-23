@@ -1,0 +1,1 @@
+Artículo sexto: De acuerdo a lo prescrito en el Artículo 21 de la Ley N°19.657, e inciso 2° del artículo 43 de su Reglamento, será de cargo de la empresa concesionaria realizar la publicación del presente Decreto, para lo cual contará con un plazo máximo de 90 días contados desde la fecha que éste se encuentre totalmente tramitado.
