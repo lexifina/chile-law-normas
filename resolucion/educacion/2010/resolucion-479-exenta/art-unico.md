@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial a don Sergio Campos Ulloa, en reconocimiento a la importante labor realizada como periodista, profesor y académico.
