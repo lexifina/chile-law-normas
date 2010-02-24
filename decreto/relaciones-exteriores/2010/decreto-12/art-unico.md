@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Interamericana sobre Desaparición Forzada de Personas, adoptada en Belem do Pará, Brasil, el 9 de junio de 1994; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
