@@ -1,0 +1,3 @@
+MODIFICA CONCESIÓN DE LA LÍNEA DE TRANSPORTE 110 KV CERRO NAVIA - RENCA DE CHILECTRA S.A., UBICADA EN LA REGIÓN METROPOLITANA, OTORGADA MEDIANTE EL DECRETO SUPREMO Nº 823, DE 1984, DEL MINISTERIO DEL INTERIOR
+Núm. 339.- Santiago, 31 de diciembre de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Nº 8.140, de fecha 16 de diciembre de 2009, y lo dispuesto en los artículos 11 y 29 del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
