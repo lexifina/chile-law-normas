@@ -1,0 +1,1 @@
+1. Aclárase lo establecido en el inciso primero del artículo 68 del DS Nº 174 (V. y U.), de 2005, en el sentido que el total del subsidio a la localización por adquisición que obtendrá el grupo no podrá ser superior al precio de venta del terreno.
