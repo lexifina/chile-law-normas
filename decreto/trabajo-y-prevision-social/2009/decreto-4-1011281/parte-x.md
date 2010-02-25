@@ -1,0 +1,2 @@
+1) Desígnese como integrante y presidente de la Comisión de Usuarios del Sistema de Seguro de Desempleo, establecida en los artículos 55 a 58 de la ley Nº 19.728, a doña Andrea Repetto Lisboa, RUT 8.795.355-6.
+2) Valídanse los actos ejecutados por la señora Andrea Repetto Lisboa entre los días 5 de diciembre de 2008 y la fecha del presente decreto en su calidad de presidenta de la Comisión de Usuarios creada por la ley Nº 19.728, que establece un Seguro de Desempleo.
