@@ -1,0 +1,2 @@
+1° Deniégase la solicitud de acceso a la información pública Folio AS002W-0000007, formulada por don Raúl Olea Padilla e individualizada en el Considerando 1º de la presente Resolución.
+2° Declárase reservada o secreta, por mandato legal, toda la información que obra en poder de la Comisión Chilena del Cobre, contenida en la suscripción "CORPORATE EXPLORATION STRATEGIES", contratada con el METALS ECONOMICS GROUP en virtud del artículo 21, número 2 de la Ley Nº 20.285, sobre Acceso a la Información Pública.
