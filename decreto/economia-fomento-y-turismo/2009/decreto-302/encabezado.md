@@ -1,0 +1,3 @@
+OTORGA A CGE TRANSMISIÓN S.A. CONCESIÓN DEFINITIVA PARA ESTABLECER LÍNEA DE TRANSMISIÓN 66 Kv CACHAPOAL-MACHALÍ, EN LA REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS, PROVINCIA DE CACHAPOAL, COMUNAS DE RANCAGUA Y MACHALÍ
+Núm. 302.- Santiago, 25 de noviembre de 2009.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Nº 6530, de fecha 20 de noviembre de 2009, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410.
+Decreto:
