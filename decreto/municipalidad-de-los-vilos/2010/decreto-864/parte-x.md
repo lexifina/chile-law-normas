@@ -1,0 +1,1 @@
+1.- Apruébase incorporar un nuevo derecho en la Ordenanza Local de Derechos Municipales, en el Título "Derechos Municipales por Aseo y Ornato", Artículo 5º, se agrega una letra f) Disposición de Escombros en el Botadero Municipal UTM 0,15 (sin manejo) y UTM 0,005 (con manejo)".
