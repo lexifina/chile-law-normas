@@ -1,0 +1,1 @@
+Establécense por región, los montos que correspondan por aplicación del mecanismo de subsidio dispuesto en la Ley N°20.378, y la distribución que procede, por aplicación del decretos N° 5, de 2010, del Ministerio de Transportes y Telecomunicaciones, para cada una de las regiones, de acuerdo al siguiente cuadro:
