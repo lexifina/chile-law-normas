@@ -1,0 +1,1 @@
+Artículo transitorio.- Para el año 2010, la determinación de la distribución de recursos a que se refiere el artículo 2 letra ii) de la ley N° 20.378 y el artículo 12 de este reglamento, podrá ser posterior al 31 de diciembre del año 2009.
