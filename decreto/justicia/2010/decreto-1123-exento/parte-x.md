@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Dialoga", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 y 19 de enero de 2010, otorgadas ante los Notarios Públicos de Santiago, don Armando Arancibia Calderón, la primera y don Alberto Mozó Aguilar, la segunda.
