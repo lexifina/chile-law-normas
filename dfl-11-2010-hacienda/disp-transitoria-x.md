@@ -1,0 +1,1 @@
+Artículo transitorio.- La persona que por este acto se nombra, no requerirá cumplir con los requisitos establecidos para el ingreso y promoción a las plantas y cargos señalados en este decreto con fuerza de ley.
