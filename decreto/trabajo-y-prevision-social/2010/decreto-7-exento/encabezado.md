@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DE LA EMPRESA NACIONAL DE MINERIA, APROBADO POR D.S. N° 163, DE 1995
+Núm. 7 exento.- Santiago, 1 de febrero de 2010.- Vistos: Lo dispuesto en las Leyes Nos 11.764, artículo 134, 16.395, artículo 24; 17.538, artículo único, en el D.S. Nº 28, de 1994 y D.S. N° 163, de 1995, ambos del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión social; lo informado por la Superintendencia de Seguridad Social; el Decreto Supremo N° 19 del 2001, del Ministerio Secretaria General de la Presidencia, y la Facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile.
+Decreto:
