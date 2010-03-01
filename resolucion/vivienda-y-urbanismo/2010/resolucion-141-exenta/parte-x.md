@@ -1,0 +1,3 @@
+1.- Llámese a postulación al Primer Llamado Extraordinario del 2010, para el otorgamiento de subsidio del Sistema de Subsidio Habitacional Rural en la Región de la Araucanía, para proyectos que se encuentren ingresados al Serviu hasta el 8 de marzo de 2010.
+2.- Los recursos involucrados para la selección de los proyectos postulantes en el concurso establecidos en el resuelvo 1 de esta resolución son los siguientes:
+3.- Mediante resolución de la Seremi de Vivienda y Urbanismo, que se publicará, se aprobará la nomina de postulantes seleccionados. La difusión de dichas nóminas podrá realizarse en un periódico de circulación regional u otro medio que se estime conveniente.
