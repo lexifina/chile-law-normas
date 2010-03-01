@@ -1,0 +1,1 @@
+Nómbrase a contar del 11 de febrero de 2010 a don Sergio Granados Aguilar, RUN Nº 6.221.645-k, como Director de Presupuestos Gr. 1ºB E.U.R, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
