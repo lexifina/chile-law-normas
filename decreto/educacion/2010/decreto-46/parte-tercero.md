@@ -1,0 +1,1 @@
+Artículo tercero: Declárase Monumento Histórico la Placa de Bronce elaborada en la Maestranza de San Bernardo, actualmente en dependencias de la Dirección General de Ferrocarriles (Morandé 115, Santiago).
