@@ -1,0 +1,1 @@
+Artículo segundo: El proyecto de exploración tiene como objetivo principal ejecutar un conjunto de actividades destinadas a determinar las posibilidades y potencialidades de utilización del recurso de energía geotérmica existente dentro del área solicitada principalmente para la generación eléctrica.
