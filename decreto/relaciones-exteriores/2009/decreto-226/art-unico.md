@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y el Reino de Bélgica sobre el Ejercicio de Actividades Remuneradas para Ciertos Miembros de la Familia del Personal de las Misiones Diplomáticas y de las Oficinas Consulares, suscrito en Bruselas, Bélgica, el 6 de diciembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
