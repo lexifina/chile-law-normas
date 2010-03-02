@@ -1,0 +1,2 @@
+1.- Declárase Oficial la XXXII Exposición Ganadera, Agrícola y Artesanal de San Carlos, Agroexpo 2010, organizada por la Asociación Gremial de Agricultores de San Carlos, que tendrá lugar en la ciudad de San Carlos, Provincia de Ñuble, Región del Biobío, entre los días 18 al 21 de marzo de 2010, ambas fechas inclusive.
+2.- Se deja constancia que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
