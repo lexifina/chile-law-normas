@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federativa del Brasil sobre Cooperación en Materia de Defensa, suscrito en Santiago, el 3 de diciembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
