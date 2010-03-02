@@ -1,0 +1,1 @@
+Artículo quinto: De acuerdo a lo establecido en el artículo 35 de la ley Nº 19.657, el concesionario deberá informar al Ministerio de Minería, en el curso del mes de marzo de cada año, y durante toda la vigencia de la concesión, el avance verificado durante el año calendario precedente en la ejecución del proyecto y la realización de las actividades e inversiones comprometidas.
