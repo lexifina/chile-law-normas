@@ -1,0 +1,1 @@
+Artículo primero: Señálase a las Regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule, del Bío Bío, de la Araucanía y Metropolitana, como afectadas por la catástrofe derivada del sismo con características de terremoto ocurrido en dichas Regiones en el día de hoy.
