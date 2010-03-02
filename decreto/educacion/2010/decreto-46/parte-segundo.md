@@ -1,0 +1,1 @@
+Artículo segundo: Declárase Monumento Histórico la Portería de Entrada a la Maestranza San Bernardo, que enfrenta el Pasaje Eduardo Osorio Pardo, de la comuna de San Bernardo, provincia de Maipo, Región Metropolitana.
