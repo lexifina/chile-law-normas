@@ -1,0 +1,1 @@
+Artículo primero: Declárase Monumento Histórico el Taller de Armaduría o Taller Central, el Taller de Herrería, el Taller de Calderería y la Tornamesa de Máquinas de Ferrocarril, de la Maestranza de San Bernardo, ubicada en la comuna de San Bernardo, provincia de Maipo, Región Metropolitana, área que se define en plano de límites con las letras A-B-C-D-A.
