@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada Organización No Gubernamental de Desarrollo "Corporación de Estudios, Metodología y Desarrollo de Arauco", que podrá usar también el nombre de O.N.G. "CEMDAR", con domicilio en la provincia de Arauco, Octava Región del Bío-Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 19, con fecha 20 de marzo de 2007 y la escritura pública de fecha 20 de noviembre de 2007, ante los Notarios Públicos de Curanilahue doña Myriam Amigo Arancibia, el primero, y de Concepción don Mario Patricio Aburto Contardo, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
