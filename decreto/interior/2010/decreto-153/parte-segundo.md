@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase como Jefe de Defensa Nacional para la Región del Bío Bio, al Jefe del Comando de Operaciones Terrestres del Ejército, General de División, Guillermo Ramírez Chovar, R.U.T.: 6.956.384-8.
