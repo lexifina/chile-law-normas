@@ -1,0 +1,2 @@
+1. Rectifíquese el Llamado a concurso citado en la letra f) de los Vistos, en el sentido de excluir del presente concurso la comuna de San Bernardo, señalada en la letra a) de los Considerando.
+2. Rectifíquese la resolución exenta citada en la letra g) de los Vistos, en el sentido de excluir de la misma la localidad de San Ignacio y la frecuencia 100,1 MHz de la comuna de Coinco, señaladas en la letra b) de los Considerando, las que, en consecuencia, estarán disponibles en el concurso correspondiente al 1º Cuatrimestre de 2010.
