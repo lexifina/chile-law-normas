@@ -1,0 +1,1 @@
+Artículo primero: Amplíense los plazos asociados a procedimientos administrativos llevados adelante ante este Servicio, en términos que todos aquellos plazos que venzan a partir de la fecha de vigencia de la presente resolución y hasta el día 15 de marzo del 2010, se amplían hasta el día 16 de marzo del mismo año, conforme autoriza el artículo 26º de la ley Nº 19.880.
