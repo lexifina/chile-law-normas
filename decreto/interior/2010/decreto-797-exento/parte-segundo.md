@@ -1,0 +1,1 @@
+Artículo segundo: Facúltese para que en todo el territorio nacional, las personas y entidades particulares puedan izar voluntariamente el Pabellón Nacional en todos los edificios, residencias o establecimientos de carácter privado.
