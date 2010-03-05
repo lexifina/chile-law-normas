@@ -1,0 +1,13 @@
+1. Promúlgase la Modificación Nº 24 al Plan Regulador Comunal de Vitacura denominada "Santa María Manquehue", que comprende la modificación del artículo 41 de la Ordenanza Local y el Plano de Edificación (Lámina 1) del Plan Regulador Comunal de Vitacura.
+2. El texto que se transcribe es el siguiente:
+MODIFICACIÓN Nº 24 AL PRCV SANTA MARÍA MANQUEHUE TEXTO APROBATORIO
+ARTÍCULO ÚNICO
+Modifícase el Plan Regulador Comunal de Vitacura aprobado por resolución Nº 59 del 7 de diciembre de 1999 del Consejo Regional Metropolitano y publicado en el Diario Oficial del 30 de diciembre de 1999 y sus modificaciones posteriores, en el sentido de modificar el artículo 41, letra "b." de la Ordenanza Local, lo anterior de acuerdo a lo graficado en el plano MR-24-02 de Edificación, escala 1:5.000, que por este acto se aprueba y que reemplaza la lámina Nº 1 del Plan Regulador Comunal de Vitacura, en las áreas de la presente Modificación definida por los polígonos A-B-C-D-E-A, F-G-H-I-J-K-F y L-M-N-O-P-Q-R-S-T-U-V-W-L.
+El detalle de la Modificación a la Ordenanza Local es el siguiente:
+1. Modifíquese el artículo 41, en su letra "b. Área E-Ab2: Edificación Aislada baja Nº2", agregando, bajo el Cuadro 10, a continuación de la nota b) existente, lo siguiente:
+1.1. una nueva nota c) con el siguiente contenido:
+"c) Los predios en Área E-Ab2 ubicados al norte de Vía Blanca, singularizados en el polígono A-B-C-D-E-A del plano MR-24-02, no podrán generar nuevos adosamientos hacia los predios vecinos que se emplazan en el Área E-Ab1 contigua."
+1.2. una nueva nota d) con el siguiente contenido:
+"d) Sobre la altura máxima establecida en el cuadro que antecede, se disminuirá en un 50% el incremento de altura señalado en el artículo 2.6.9 de la Ordenanza General de Urbanismo y Construcciones, en todos los predios que enfrentan la Av. Luis Pasteur, entre Av. Parque Antonio Rabat y Río Mapocho; Av. La Vendimia, entre Av. Parque Antonio Rabat y Av. Agua del Palo; Av. Parque Antonio Rabat, entre Av. Luis Pasteur y Av. Agua del Palo, y la vereda oriente de Av. Agua del Palo, entre Costanera Norte Av. Santa María y Av. La Vendimia."
+3. Publíquese el presente decreto en el Diario Oficial, junto al texto aprobatorio de la Modificación Nº 24, aprobada por el decreto del punto 13 de los Vistos, en conformidad a lo dispuesto en el artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones.
+4. Posterior a la publicación, los interesados podrán obtener la documentación del expediente, la que se encontrará archivada en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial Metropolitana de Vivienda y Urbanismo y en la Asesoría Urbana de este Municipio.
