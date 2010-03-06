@@ -1,0 +1,1 @@
+Artículo primero: Declárase Duelo Nacional, en todo el territorio de la República, durante tres días a contar del 7 de marzo de 2010, con motivo del fallecimiento de las personas ocurrido en el trágico acontecimiento del terremoto y tsunami que azotó gran parte del territorio nacional en la madrugada del 27 de febrero pasado.
