@@ -1,0 +1,10 @@
+1) Prohíbese la circulación de todo vehículo motorizado en calles Alonso de Ercilla entre Colonia y Arauco, desde el 15 de marzo al 15 de septiembre de 2010, segundo tramo de la obra L.P. 0609, de la ciudad de Calama.
+Los desvíos para la locomoción colectiva serán:
+De Oriente a Poniente: calles Alonso de Ercilla, Frei Bonn, Maipú, Pucón, Alonso de Ercilla, recorrido normal.
+De Poniente a Oriente: calles Alonso de Ercilla, Pucón, Maipú, Frei Bonn, Alonso de Ercilla, recorrido normal.
+Por razones impostergables de buen servicio, la presente resolución se aplica desde su dictación.
+2) La I. Municipalidad de Calama, Dirección de Tránsito y Transporte Público, dispondrá las desviaciones de tránsito y las señalizaciones adecuadas y necesarias al efecto, y las fiscalizaciones para el estricto cumplimiento de las normas de tránsito y de los plazos concedidos para el desarrollo de los trabajos programados; previamente al cumplimiento de lo indicado en el Ord. 0693, del 29 de diciembre de 2009, y Plano de la Dirección de Tránsito y Transporte Público de la Ilustre Municipalidad de Calama, documento que forma parte integrante de la presente resolución.
+3) El no cumplimiento de las medidas de mitigación, dejará sin efecto esta resolución exenta.
+4) El peticionario deberá dar cumplimiento a lo dispuesto en el artículo Nº 96 de DFL Nº 1 de 2007, publicado en el Diario Oficial el 29 de octubre de 2009, del Ministerio de Transportes y Telecomunicaciones, que "Fija texto refundido, coordinado y sistematizado de la Ley de Tránsito", citado en Visto.
+5) Carabineros de Chile queda autorizado para adoptar, en forma transitoria, medidas que alteren el tránsito de vehículos o su estacionamiento en las vías que se señala en el punto 1, cuando circunstancias especiales lo hagan necesario.
+6) Las calles mencionadas en el punto 1) deberán ser entregadas para el tránsito público en la fecha indicada o antes, si el desarrollo de los trabajos programados así lo permitiera. Carabineros de Chile y la Dirección de Tránsito y Transporte Público Municipal dispondrán las medidas necesarias al efecto.
