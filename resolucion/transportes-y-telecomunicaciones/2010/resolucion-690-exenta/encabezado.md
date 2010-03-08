@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN EXENTA Nº 811/06 DE LA SECRETARÍA REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE VALPARAÍSO Y DEJA SIN EFECTO RESOLUCIÓN EXENTA QUE INDICA
+Núm. 690 exenta.- Valparaíso, 19 de febrero de 2010.- Visto: El DS Nº 83 de 1985 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº 811 de 13/04/2006 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso; el oficio Nº 107 de 19/02/2010 y el informe técnico de la I. Municipalidad de Viña del Mar.
+Considerando: Que la actualización de las vías que componen la Red Vial Básica de la ciudad de Viña del Mar que señala el DS 83/85 citado en Visto se hace necesaria para ajustar la red a las condiciones y dinámica del tránsito imperante.
+Resuelvo:
