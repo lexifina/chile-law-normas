@@ -1,0 +1,1 @@
+Segundo: Establézcase que, sin perjuicio de lo dispuesto anteriormente, para utilizar cualquier plaguicida de uso agrícola en Chile, se requiere autorización por parte del Servicio Agrícola y Ganadero.
