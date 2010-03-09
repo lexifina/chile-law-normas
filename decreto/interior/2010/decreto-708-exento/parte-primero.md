@@ -1,0 +1,1 @@
+Artículo primero: Amplíase el decreto exento Nº 1.758, de 2009, del Ministerio del Interior , en el sentido que autoriza que el vehículo asignado a la Intendencia Regional del Bío Bío, Placa Patente BTZL.50-5, circule además sin el Disco Fiscal al que se refiere el artículo 3º del decreto ley Nº 799, de 1974.
