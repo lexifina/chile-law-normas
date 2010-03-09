@@ -1,0 +1,1 @@
+Acéptase, a contar del 16 de diciembre de 2009, la renuncia voluntaria presentada a su cargo de Subsecretario de Desarrollo Regional y Administrativo, Grado C de la E.U.R, por don Mahmud Segundo Aleuy Peña y Lillo (RUT Nº 8.773.305-K).
