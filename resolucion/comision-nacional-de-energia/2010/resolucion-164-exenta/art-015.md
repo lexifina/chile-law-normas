@@ -1,0 +1,2 @@
+Artículo 15º
+En caso de especificarse una cantidad máxima a remunerar por aumentos o reducciones, se entenderá que la oferta no remunera reducciones o aumentos practicados por sobre dicha cantidad, cuestión que deberá quedar claramente explicitada en la publicación o comunicación de la oferta respectiva. En caso de no especificarse una cantidad máxima, se entenderá que todo aumento o reducción practicado por el cliente durante el Período de Oferta será remunerado al Precio de Oferta especificado.
