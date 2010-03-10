@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 16 de diciembre de 2009, como Subsecretario de Desarrollo Regional y Administrativo, a don Víctor Maldonado Roldán (RUT Nº 7.434.378-K) quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Sus antecedentes se encuentran registrados en la Contraloría General de la República.
