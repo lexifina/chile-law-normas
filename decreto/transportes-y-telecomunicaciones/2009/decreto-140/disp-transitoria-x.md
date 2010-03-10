@@ -1,0 +1,1 @@
+Artículo Transitorio. Para el primer mes de aplicación del presente reglamento, mes i = 1, el valor de las tarifas de cálculo del mes anterior para aplicar el ajuste a que se refiere el artículo 5 del presente reglamento, TC0,j , corresponden a las tarifas a público vigentes el mes inmediatamente anterior al primer mes de aplicación del presente reglamento.
