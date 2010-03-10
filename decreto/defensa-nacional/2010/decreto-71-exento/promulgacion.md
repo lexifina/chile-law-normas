@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- Por orden de la Presidenta de la República, Francisco Javier Vidal Salinas, Ministro de Defensa Nacional.- Andrés Velasco Brañes, Ministro de Hacienda.- Raúl Vergara Meneses, Subsecretario de Guerra Subrogante.
