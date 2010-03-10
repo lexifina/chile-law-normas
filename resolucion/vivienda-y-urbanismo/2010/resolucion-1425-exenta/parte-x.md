@@ -1,0 +1,1 @@
+Modifícase la tabla inserta en el número 1º de la resolución exenta Nº 295 (V. y U.), de 2008 , en el sentido de reemplazar las filas correspondientes a la Región VI y al Total de los recursos comprometidos, para los proyectos seleccionados del mes de noviembre de 2007, por las siguientes:
