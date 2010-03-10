@@ -1,0 +1,4 @@
+Artículo 2º
+Conforme a lo señalado en el artículo anterior, los generadores podrán ejercer la facultad de ofrecer y/o convenir reducciones o aumentos de consumo de energía con consumidores sujetos a regulación de precios, sólo en los siguientes casos:
+1. Cuando se trate de usuarios finales ubicados en zonas de concesión de servicio público de distribución de la empresa distribuidora con la cual el generador mantiene un contrato de suministro, o que se conecten mediante líneas de su propiedad o de terceros a las instalaciones de distribución de la respectiva concesionaria.
+2. Cuando se trate de usuarios finales abastecidos desde instalaciones de generación o transporte de propiedad del generador, en sistemas eléctricos de tamaño superior a 1.500 kilowatts en capacidad instalada de generación.
