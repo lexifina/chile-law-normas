@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2010, la renuncia no voluntaria, presentada por doña Verónica Baraona del Pedregal, cédula nacional de identidad Nº 4.779.472-2, al cargo de Subsecretaria de Minería, en que fue designada mediante decreto supremo Nº 11, de fecha 23 de enero de 2008, del Ministerio de Minería.
