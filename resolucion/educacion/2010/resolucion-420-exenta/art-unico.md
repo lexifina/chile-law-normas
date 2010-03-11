@@ -1,0 +1,1 @@
+Artículo único: Reconózcase la calidad de Formador de Educadores Tradicionales Indígenas o Sabios Formadores Indígenas en cada uno de los Pueblos Indígenas reconocidos por la ley N° 19.253, reconocimiento de carácter social y honorífico, a las personas que se indican:
