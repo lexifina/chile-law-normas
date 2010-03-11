@@ -19,10 +19,12 @@ Párrafo III De los envases y utensilios
 TITULO III De los aditivos alimentarios
 Párrafo I Disposiciones generales
 Párrafo II Del uso de los Aditivos
-TITULO IV De los contaminantes
+TITULO IV De los Contaminantes y Residuos
 Párrafo I De los metales pesados
-Párrafo II De los radionucleidos
-Párrafo III De las micotoxinas
+Párrafo II De los residuos de plaguicidas
+Párrafo III De los radionucleidos
+Párrafo IV De las micotoxinas
+Párrafo V De otros contaminantes y residuos
 TITULO V De los criterios microbiológicos
 Párrafo I Definiciones
 Párrafo II Disposiciones generales
