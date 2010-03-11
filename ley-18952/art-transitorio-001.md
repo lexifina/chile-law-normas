@@ -1,1 +1,0 @@
-Artículo 1°.- Los recursos presupuestarios existentes al 11 de marzo de 1990 en la Junta de Gobierno, Secretaría de Legislación y Comisiones Legislativas, pasarán a incrementar el presupuesto Dirección Administrativa del Ministerio de Defensa Nacional.
