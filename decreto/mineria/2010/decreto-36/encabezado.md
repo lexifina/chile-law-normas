@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA AL CARGO DE SUBSECRETARIA DE MINERÍA DE DOÑA VERÓNICA BARAONA DEL PEDREGAL
+Núm. 36.- Santiago, 17 de febrero de 2010.- Visto: La carta de renuncia no voluntaria de fecha 15 de febrero de 2010 que se acompaña; lo establecido en los artículos Nº 32 Nº 7 y 35 de la Constitución Política de la República; en el DFL Nº29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el artículo 12 del Decreto Ley Nº 2.448, de 1978, y en la resolución Nº 1.600 de 2008, de la Contraloría General de la República,
+Decreto:
