@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo para el Liceo de Hombres Manuel Montt de Puerto Montt", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la cítada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de marzo y 27 de agosto de 2009, ambas otorgadas ante el Notario Público de Puerto Montt, don Hernán Tike Carrasco.
