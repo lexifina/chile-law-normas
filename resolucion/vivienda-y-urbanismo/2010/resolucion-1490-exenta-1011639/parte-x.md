@@ -1,0 +1,1 @@
+Modifícase la resolución exenta N° 250 (V. y U.), de 2009 , en el sentido de reemplazar en el cuadro inserto en el resuelvo 3°, las filas de los proyectos Santa María y Santa Clara II de la Región de Valparaíso, por las siguientes:
