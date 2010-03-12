@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Observatorio Latinoamericano de Violencia Escolar", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébense los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de septiembre de 2009 y 29 de enero de 2010, otorgadas ante los Notarios Públicos de Santiago, don Roberto Fernando Puga Pino, suplente del titular don Rubén Galecio Gómez, la primera, y don Rubén Galecio Gómez, la segunda.
