@@ -1,0 +1,2 @@
+Artículo único.- Delégase en el Jefe de la Defensa Nacional designado para la Región del Libertador General Bernardo O'Higgins, General de Brigada, don Antonio Yackcich Furche, Comandante de la Brigada de Aviación del Ejército, RUT N° 7.396.427-K, las siguientes facultades en la zona de su jurisdicción:
+1.- Restringir las libertades de locomoción y reunión; y .2.- Disponer la requisición de bienes y establecer limitaciones al ejercicio del derecho de propiedad.
