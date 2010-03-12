@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase como Jefe de la Defensa Nacional para la Región del Libertador Bernardo O'Higgins, al General de Brigada, don Antonio Yackcich Furche, Comandante de la Brigada de Aviación del Ejército, RUT N° 7.396.427-K.
