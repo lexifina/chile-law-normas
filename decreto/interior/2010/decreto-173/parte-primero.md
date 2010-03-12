@@ -1,0 +1,1 @@
+Artículo primero: Declárese el estado de excepción constitucional de catástrofe por calamidad pública en la Región del Libertador Bernardo O'Higgins, por el período de veinte días, el cual de conformidad a lo dispuesto en el artículo 8 de la Ley N° 18.415 podrá ser prorrogado si subsisten las circunstancias que motivaron su declaración.
