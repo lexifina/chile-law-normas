@@ -1,0 +1,1 @@
+Artículo 35º.- Las organizaciones comunitarias son entes de participación de los habitantes de la comuna, a través de los cuales los vecinos pueden presentar a las autoridades ideas, proyectos, priorizaciones de intereses comunales, gestionar y/o ejecutar obras y/o proyectos de incidencia en la respectiva unidad vecinal o en la comuna.
