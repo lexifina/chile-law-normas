@@ -1,0 +1,1 @@
+Artículo 48º.- Para cumplir dicha finalidad, las citadas organizaciones podrán presentar programas y proyectos específicos relativos a las funciones municipales vinculadas con necesidades propias de la comunidad, sea en el área asistencia o en el área de desarrollo.
