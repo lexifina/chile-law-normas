@@ -1,0 +1,1 @@
+Artículo 52º.- La Municipalidad estudiará la factibilidad técnica del proyecto y lo evaluará en el marco del Plan Regulador y el Plan de Desarrollo Comunal, celebrando el convenio con el o los beneficiarios cuando corresponda.
