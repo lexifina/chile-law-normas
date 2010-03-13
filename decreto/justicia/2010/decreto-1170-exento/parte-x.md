@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Gonzalo Olave Alcaide", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de septiembre de 2009 y 19 de enero 2010, ambas otorgadas ante los Notarios Públicos de Santiago, doña Leonor Gutiérrez Gatica, suplente del titular don Cosme Fernando Gomila Gatica, la primera, y don Cosme Fernando Gomila Gatica la segunda.
