@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Carretera Austral", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 550, con fecha 19 de diciembre de 2008, ante la Notario Público de Puerto Montt, doña Claudia Brahm Bahamonde, suplente del titular don Hernán Tike Carrasco.
