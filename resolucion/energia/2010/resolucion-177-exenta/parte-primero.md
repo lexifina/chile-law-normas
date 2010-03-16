@@ -1,0 +1,1 @@
+Artículo primero: Suspéndanse, durante los días 1 y 2 de marzo de 2010, los plazos asociados a la totalidad de los procedimientos administrativos actualmente en tramitación substanciados ante la Comisión Nacional de Energía, así como el plazo para el cumplimiento de obligaciones contractuales vigentes.
