@@ -1,0 +1,1 @@
+Deniégase el acceso a la información realizado en la solicitud Nº 10877 (AB-006C0000012), de fecha 10 de febrero de 2010, en lo que respecta a "la afiliación política de la lista de todos los SEREMIS entre 1990 y 2009 (a la fecha) de todas las regiones", de acuerdo con el artículo 21 Nº 5 de la ley Nº 20.285, sobre Acceso a la Información Pública.
