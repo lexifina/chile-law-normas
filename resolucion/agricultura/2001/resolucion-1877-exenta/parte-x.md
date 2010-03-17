@@ -1171,20 +1171,20 @@ Cerambicidae), Exobasidium
 vaccinii, Pucciniastrum
 vaccinii y Aphelenchoides
 fragariae.
-. Rosa spp. · El lugar de producción ha sido
+. Rosa spp. - El lugar de producción ha sido
 oficialmente inspeccionado
 durante el último período
 vegetativo y encontrado libre
 de Anoplophora glabripennis
 (Col. Cerambycidae).
-· La partida ha sido tratada
+- La partida ha sido tratada
 contra Bemisia argentifolii
 (Hem. Aleyrodidae) y Parlatoria
 oleae (Hem. Diaspididae) y
 encontradas libres de cualquier
 estado de desarrollo de las
 plagas.
-· La partida se encuentra libre
+- La partida se encuentra libre
 de Peronospora sparsa,
 Epichorestodes acerbella (Lep.
 Tortricidae), Theba pisana
@@ -1330,3 +1330,4 @@ de Pratylenchus penetrans.
 12.- Los requisitos establecidos en la presente Resolución entrarán en vigencia 120 días despues de su publicación en el Diario Oficial.
 13.- Derógase las Resoluciones N° 13 de 1982 y N° 145 de 2001.
 14.- Modifícase el Numeral 1, de la Resolución N° 3280 de 1999, en el sentido de agregar en cuarentena de post entrada el género Acer y eliminar los géneros Chrysantemun, Dracaena, Strelitzia y Yucca.
+.
