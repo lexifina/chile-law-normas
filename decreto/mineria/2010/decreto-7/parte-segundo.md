@@ -1,0 +1,1 @@
+Artículo segundo: El objetivo general de la concesión consiste en la ejecución de un conjunto de actividades de perforación, construcción, puesta en marcha y operación de un sistema de extracción, producción y transformación de fluidos geotérmicos en energía eléctrica.
