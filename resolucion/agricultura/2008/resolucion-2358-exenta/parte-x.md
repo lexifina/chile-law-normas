@@ -1,3 +1,0 @@
-1. En carácter emergencial y provisorio mientras concluye el Análisis de Riesgo de Plagas y se establecen los requisitos fitosanitarios definitivos, las frutas, hortalizas frescas, plantas y partes de plantas de especies hospederas de Epiphyas postvittana y originarias del Estado de California, deben proceder de áreas no sometidas a regulación para esta plaga por USDA/APHIS.
-2. En el Certificado Fitosanitario Oficial del país de origen, en original, que ampara el envío, deberá constar como declaración adicional, que el envío proviene de un área no cuarentenada para Epiphyas postvittana.
-3. Esta resolución entrará en vigencia inmediatamente de publicada en el Diario Oficial.
