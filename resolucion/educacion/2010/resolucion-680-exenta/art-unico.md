@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Gran Oficial al poeta y académico Gonzalo Rojas Pizarro en reconocimiento a su brillante trayectoria literaria y académica, conocida nacional e internacionalmente y por su contribución al prestigio que tienen los poetas de nuestro país en el mundo.
