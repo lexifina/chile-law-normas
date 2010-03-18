@@ -1,0 +1,2 @@
+AMPLÍA PLAZO DE PRESENTACIÓN DE DECLARACIÓN JURADA FORM. 1835, ESTABLECIDA POR RESOLUCIÓN EX. SII Nº 19, DE FECHA 11.02.2005, A CONTRIBUYENTES QUE INDICA
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 49 de 10 de marzo de 2010, que:
