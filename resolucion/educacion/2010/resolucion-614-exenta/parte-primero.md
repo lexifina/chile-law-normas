@@ -1,0 +1,1 @@
+Artículo primero: Integra el Consejo de Calificación Cinematográfica, a contar de esta fecha, en calidad de representante del H. Consejo de Rectores de las Universidades Chilenas, la académica Sra. Ana Gavilanes Bravo, RUT Nº 7.014.807-2, en reemplazo de la académica Sra. Gladys Pinto Celedón, por el período que le restaba a ésta, es decir, hasta el 10 de enero de 2011.
