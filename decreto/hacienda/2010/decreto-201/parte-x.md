@@ -1,0 +1,4 @@
+1. Téngase por aceptada la renuncia voluntaria, a contar del 1º de junio de 2009, al cargo de Abogado Consejero del Consejo de Defensa del Estado, de don Luis Winter Igualt, RUT Nº 4.420.855-5.
+2. Desígnase, a contar del 1º de marzo de 2010, a don Daniel Gonzalo Martorell Correa, RUT Nº 4.854.058-9, como Abogado Consejero del Consejo de Defensa del Estado, Grado 1º C, en la vacante producida por renuncia voluntaria de don Luis Winter Igualt.
+3. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha previamente señalada, sin esperar la total tramitación del presente decreto.
+4. Cárguese el gasto que origina la designación que se efectúa por el presente decreto al ítem 08.30.01.21.01 del Presupuesto vigente del Consejo de Defensa del Estado.
