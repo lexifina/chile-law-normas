@@ -1,0 +1,1 @@
+Artículo primero: Los extranjeros podrán ingresar a Chile en la categoría de Habitantes de Zonas Fronterizas, sin perjuicio de las demás categorías de ingreso establecidas en las normas sobre extranjeros en Chile.
