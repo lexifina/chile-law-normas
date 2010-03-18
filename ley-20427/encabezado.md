@@ -1,0 +1,4 @@
+LEY NÚM. 20.427
+MODIFICA LA LEY Nº 20.066, DE VIOLENCIA INTRAFAMILIAR, Y OTROS CUERPOS LEGALES PARA INCLUIR EL MALTRATO DEL ADULTO MAYOR EN LA LEGISLACIÓN NACIONAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley originado en una moción de las Diputadas señoras Carolina Goic Boroevic; Amelia Herrera Silva; Marta Isasi Barbieri; Karla Rubilar Barahona; Alejandra Sepúlveda Órbenes, y de los Diputados señores Pedro Araya Guerrero; Gabriel Ascencio Mansilla; Germán Becker Alvear; Mario Bertolino Rendic; Roberto Delmastro Naso; Eduardo Díaz Del Río; Marcos Espinosa Monardes; René Manuel García García; Pablo Galilea Carrillo; Carlos Abel Jarpa Wevar; Jaime Mulet Martínez; Sergio Ojeda Uribe; Carlos Olivares Zepeda; Osvaldo Palma Flores; Jorge Sabag Villalobos; Alejandro Sule Fernández; Alfonso Vargas Lyng, y Mario Venegas Cárdenas.
+Proyecto de ley:
