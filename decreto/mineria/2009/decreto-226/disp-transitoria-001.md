@@ -1,0 +1,1 @@
+Artículo primero transitorio: El monto a comprometer para el fondo de sustentación referido en el artículo único de este decreto podrá ser de hasta un máximo de US$27.000.000.-, en el período total de operación, esto es, desde el día 1º de febrero del año 2009 hasta el 28 de febrero del año 2010.
