@@ -1,0 +1,1 @@
+No ha lugar a la solicitud de concesión de personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de Padre Las Casas", que indicó su domicilio en la Provincia de Cautín, Región de la Araucanía.
