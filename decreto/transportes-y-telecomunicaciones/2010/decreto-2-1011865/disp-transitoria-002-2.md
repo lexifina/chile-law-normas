@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Para efectuar la entrega del bono se aplicará lo dispuesto en el artículo 9° del presente reglamento. Tratándose del personal a que se refiere el artículo séptimo transitorio de la ley N° 20.378, el pago se realizará conjuntamente con la remuneración correspondiente.
