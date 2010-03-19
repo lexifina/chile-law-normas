@@ -1,0 +1,1 @@
+Determínase que la etapa de participación ciudadana de los procedimientos de evaluación de impacto ambiental de los respectivos Estudios de Impacto Ambiental a que se refiere el presente acto administrativo, concluye en la fecha que enseguida se indica:
