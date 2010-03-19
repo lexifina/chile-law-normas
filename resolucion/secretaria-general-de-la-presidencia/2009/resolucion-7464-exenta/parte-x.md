@@ -1,0 +1,4 @@
+1º Iníciese el proceso de revisión de la Norma de emisión para incineración y coincineración, D.S. N° 45 de 5 de marzo de 2007, del Ministerio Secretaría General de la República.
+2° Fórmese un expediente para la tramitación del proceso de revisión de la referida norma.
+3° Fíjase como fecha límite para la recepción de antecedentes sobre los contenidos a revisar respecto de la norma, el día número 70, contado desde la fecha de publicación de la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia.
+4° Publíquese la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional.
