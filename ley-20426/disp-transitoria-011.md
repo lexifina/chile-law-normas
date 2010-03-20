@@ -1,0 +1,1 @@
+Artículo undécimo.- Corresponderá a los Ministerios de Justicia y de Hacienda, en el ejercicio de sus funciones y dentro del ámbito de sus competencias, formular y presentar al Presidente de la República una propuesta de rediseño de la institucionalidad en materia de reinserción social y rehabilitación de las personas sujetas a control penal."
