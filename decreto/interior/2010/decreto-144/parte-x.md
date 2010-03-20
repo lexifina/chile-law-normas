@@ -1,0 +1,1 @@
+Desde el 26 de febrero y hasta el 27 de febrero de 2010 a la 01:40 hora y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República, el señor Ministro del Interior don Edmundo Pérez Yoma.
