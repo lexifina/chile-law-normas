@@ -1,0 +1,1 @@
+Artículo sexto.- Las normas que sean reemplazadas o modificadas producto de la dictación de el o los decretos con fuerza de ley a que se refieren los artículos precedentes, se entenderán derogadas desde la fecha que determinen los respectivos decretos con fuerza de ley.
