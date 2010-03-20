@@ -8,6 +8,6 @@ Capítulo III De las Reincorporaciones del Personal
 TITULO IV De los ascensos
 TITULO V De las Calificaciones y Lista Anual de Retiros y Eliminaciones
 TITULO VI Del sueldo, asignaciones y otros beneficios
-TITULO VII Del retiro y montepío
+TITULO VII Del retiro y montepío (DEROGADO)
 TITULO VIII Disposiciones generales
 Artículos transitorios
