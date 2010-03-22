@@ -1,0 +1,3 @@
+1º Prohíbese la circulación de todo tipo de vehículos motorizados por la calle de servicio poniente de avenida Capitán Ávalos, entre calles Las Canteras y El Tofo, por el plazo de seis meses contados desde la fecha de dictación de la presente resolución, permitiéndose el acceso selectivo sólo a los vehículos de los vecinos residentes en dicha vía.
+2º Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
+3º Por razones impostergables el cierre de calle autorizado se aplicará inmediatamente sin esperar la total tramitación de la presente resolución.
