@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo No a Conductores Ebrios", que podrá usar también el nombre de "O.N.G. Nace"; con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 7076-2009, con fecha 26 de octubre de 2009, otorgado ante el Notario Público de Valparaíso, don Marcos Andrés Díaz León.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
