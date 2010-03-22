@@ -1,0 +1,1 @@
+Artículo cuarto.- El Comité se reunirá con la periodicidad que determine el Presidente de la República. En caso de ausencia o impedimento de algún ministro, será subrogado por un representante especialmente designado al efecto.
