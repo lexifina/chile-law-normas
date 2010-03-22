@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Jezreel", que podrá usar también el nombre de "ONG Jezreel", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de marzo y 19 de noviembre de 2009, ambas otorgadas ante los Notarios Públicos de Viña del Mar, doña Eliana Gabriela Gervasio Zamudio, la primera y doña María Soledad Parra Aspee, suplente de la titular, doña Eliana Gabriela Gervasio Zamudio, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
