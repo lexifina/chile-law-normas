@@ -1,0 +1,1 @@
+Artículo tercero.- El Presidente de la República o el Ministro que presida, en su caso, podrá disponer la asistencia a las sesiones del Comité de otros ministros, jefes de servicios o funcionarios cuya asistencia sea necesaria para cumplir con los fines del Comité.

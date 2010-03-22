@@ -1,0 +1,2 @@
+Artículo segundo.- El Comité será presidido por el Presidente de la República, y en su ausencia, por el Ministro del Interior. En ausencia del Ministro del Interior, presidirá el Comité el Ministro que corresponda conforme al orden de precedencia señalado en el artículo anterior.
+El Comité contará con una Secretaría Ejecutiva, radicada en la Presidencia de la República. El Secretario Ejecutivo será designado por el Presidente de la República, de quien dependerá directamente.
