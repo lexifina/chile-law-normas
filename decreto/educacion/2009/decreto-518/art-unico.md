@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar del 19 de octubre de 2009 la renuncia presentada por doña Vivian Heyl Chiappini al cargo de Presidenta de la Comisión Nacional de Investigación Científica y Tecnológica (CONICYT).
