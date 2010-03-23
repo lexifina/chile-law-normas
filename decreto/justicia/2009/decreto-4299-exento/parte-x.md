@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Católico de Montaña de Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por decreto supremo de Justicia Nº 3.851, de 22 de junio de 1958, en los términos que da testimonio el instrumento protocolizado bajo el Nº 2.720, de fecha 23 de junio de 2009, otorgado ante el Notario Público de Valparaíso, don Manuel Jordán López.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, en lo sucesivo se denominará "Club Deportivo Católico de Montaña de Valparaíso".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
