@@ -1,0 +1,2 @@
+INFORMA NUEVA COMPOSICIÓN DEL PARTIDO REGIONALISTA DE LOS INDEPENDIENTES
+Adolfo Zaldívar Larraín y Eduardo Salas Cerda, Presidente y Secretario General de la Directiva Central del Partido Regionalista de los Independientes, y Cristian Brito Gajardo, Secretario del Tribunal Supremo de la colectividad; han comunicado la nueva composición de la Directiva Central del Partido Regionalista de los Independientes.
