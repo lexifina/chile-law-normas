@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 24 de marzo de 2010.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Camila Merino Catalán, Ministra del Trabajo y Previsión Social.- Felipe Kast Sommerhoff, Ministro de Planificación.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Rodrigo Álvarez Zenteno, Subsecretario de Hacienda.
