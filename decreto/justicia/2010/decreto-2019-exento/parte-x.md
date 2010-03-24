@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cooperadores de la Obra Don Guanella", con domicilio en la provincia de Coyhaique, Undécima Región de Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de noviembre de 2008 y 8 de enero de 2010, otorgadas ante los Notarios Públicos de Coyhaique don Carlos Alberto Miranda Jiménez, la primera y doña Camila Jorquera Monárdez, la segunda.
