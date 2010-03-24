@@ -1,0 +1,3 @@
+OTORGA A LA SOCIEDAD AUSTRAL DE ELECTRICIDAD S.A. (SAESA) CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LAS REGIONES DE LA ARAUCANÍA Y DE LOS LAGOS
+Núm. 51.- Santiago, 20 de enero de 2010.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Nº 100, de fecha 7 de enero de 2010, y lo dispuesto en los artículos 11 y 29 del decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado de la Ley General de Servicios Eléctricos, y en la ley Nº 18.410,
+Decreto:
