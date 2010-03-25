@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cervera", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de enero de 2008 y 26 de agosto de 2009, ambas otorgadas ante la Notario Público de Copiapó, doña Carolina Moreno Jashes, suplente del titular, don Eduardo Cabrera Cortés.
