@@ -1,0 +1,1 @@
+Por resolución SII Nº 27, de 11 de diciembre de 2009, se designó a don Oscar Hormazábal Rodríguez, RUT Nº 12.361.508-5, como Secretario Suplente en el Tribunal Especial de Alzada de los Bienes Raíces de la Primera Serie con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Chillán.
