@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto Nº 1.439, del año 2000, del Ministerio del Interior , en el sentido de incorporar a la provincia que se indica al sistema que estableció el mencionado decreto, y de adecuar el código de las comunas que se señalan, en la forma siguiente:
