@@ -1,3 +1,0 @@
-DECLARA NORMAS OFICIALES DE LA REPUBLICA LAS QUE INDICA APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACION
-Núm. 128 exenta.- Santiago, 27 de Noviembre de 1995.- Vistos: Los antecedentes que se acompañan; el oficio N° 11.461-400 de 6 de Septiembre de 1995, del Instituto Nacional de Normalización; lo informado por el Señor Superintendente de Electricidad y Combustibles mediante Ord. N° 3620; lo dispuesto en el número 16 del artículo 4° del D.F.L. N° 88 de 1953 del Ministerio de Hacienda; lo previsto en el artículo 1° de la Ley N° 16.436 de 1966 y en la Resolución N° 55 de 1992, de la Contraloría General de la República y Oficio 898/95 de la Comisión Nacional de Energía.
-R e s u e l v o :
