@@ -95,6 +95,10 @@ de Aconcagua 05702 Catemu
 05704 Panquehue
 05705 Putaendo
 05706 Santa María
+058 Marga Marga 05801 Quilpué
+05802 Limache
+05803 Olmué
+05804 Villa Alemana
 06 Región del 061 Cachapoal 06101 Rancagua
 Libertador 06102 Codegua
 Gral. 06103 Coinco
