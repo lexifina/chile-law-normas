@@ -1,0 +1,6 @@
+1º Autorízase a la empresa Certificadora Calán Ltda., RUT 76.486.240-6, con domicilio en calle Cronista Góngora Nº 1495, comuna de Independencia, representada por el Sr. Joaquín Nash Álvarez, RUT 8.825.795-2, como Organismo de Certificación e Inspección para los productos detallados en el Considerando 1º, que se encuentran dentro del alcance de acreditación otorgada por el Instituto Nacional de Normalización INN, señalada en el Considerando 2º precedente.
+2º La presente resolución será válida mientras el Organismo de Certificación e Inspección cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes y con los antecedentes tenidos a la vista por esta Superintendencia, y que se señalan en el cuerpo de ésta. Cualquier modificación sobre el particular, deberá ser informada oportunamente a esta Superintendencia, por el interesado, para su evaluación.
+3º Los profesionales habilitados para firmar los certificados de aprobación correspondientes a dicho Organismo de Certificación e Inspección, y que cumplen con los requisitos establecidos en la reglamentación vigente, serán los siguientes:
+. Sr. Joaquín Nash Álvarez, RUT 8.825.795-2, y
+. Sr. Rolando Arredondo Moreno, RUT 4.204.575-6.
+4º Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial.
