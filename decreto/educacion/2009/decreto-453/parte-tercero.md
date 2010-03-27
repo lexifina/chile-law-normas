@@ -1,0 +1,1 @@
+TERCERO: El "Ministerio" transferirá la diferencia de aporte a favor de la "Corporación", ascendente a $80.747.254.- (ochenta millones setecientos cuarenta y siete mil doscientos cincuenta y cuatro pesos), dentro de los cinco días siguientes a la fecha de total tramitación del decreto que apruebe la presente modificación de convenio.
