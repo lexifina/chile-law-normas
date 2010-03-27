@@ -1,0 +1,1 @@
+CUARTO: El "Ministerio" y la "Corporación" declaran expresamente que en todo lo no comprendido en la presente modificación, siguen plenamente vigentes las disposiciones del convenio de fecha 25 de noviembre de 1996, aprobado por decreto supremo de Educación N° 29 de 1997.
