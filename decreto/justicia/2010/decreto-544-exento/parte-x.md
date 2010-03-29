@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Desarrollo Científico Regional", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 03 de julio de 2008, 04 de junio de 2009, repertorios Nº 3.448/2009 y Nº 3.449/2009, y 13 de octubre de 2009, todas otorgadas ante el Notario Público de Valparaíso, don Marco Andrés Díaz León.
