@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 1 de marzo de 2010, la renuncia presentada por el Sr. Juan Pablo Espinoza Jara, al cargo de Secretario Ejecutivo de la Secretaría Ejecutiva de la Sección Chilena de la Comisión Administradora del Tratado sobre Integración y Complementación Minera entre las Repúblicas de Chile y Argentina.
