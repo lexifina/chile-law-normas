@@ -1,0 +1,1 @@
+1.- Promúlgase la modificación al Plan Regulador Comunal de Padre Hurtado, denominada "Primera Modificación al Plan Regulador Comunal de Padre Hurtado, Cambio de Uso de Suelo Parcelas 9 y 10 El Progreso".

@@ -1,0 +1,1 @@
+4.- Posterior a la publicación, los interesados podrán obtener la documentación del expediente, la que se encontrará archivada en el Conservador de Bienes Raíces de Peñaflor, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial de Vivienda y Urbanismo R.M. y en Asesoría Urbana de la Municipalidad de Padre Hurtado.
