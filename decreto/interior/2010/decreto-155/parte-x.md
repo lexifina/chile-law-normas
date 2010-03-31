@@ -1,2 +1,2 @@
 1.- Excepciónase al Ministerio de Obras Públicas del trámite de propuesta o subasta pública o privada, para la contratación de estudios y obras que se relacionen con la finalidad señalada en los Considerandos del presente decreto.
-2.- Las medidas que se dispone por el presente decreto regirán en las regiones señaladas como afectadas por la catástrofe declaradas por el decreto supremo N° 150 del Ministerio del Interior, de 28 de febrero de 2010 .
+2.- Las medidas que se dispone por el presente decreto regirán en las regiones señaladas como afectadas por la catástrofe declaradas por el decreto supremo N° 150 del Ministerio del Interior, de 28 de febrero de 2010.
