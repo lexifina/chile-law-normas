@@ -1,0 +1,2 @@
+Anótese, comuníquese, notifíquese, publíquese en el Diario Oficial y en la página Web del Municipio, transcríbase a las Unidades Municipales, a la Corporación de Educación, Salud, Cultura y Recreación (COMUDEF), manténgase una copia íntegra de este texto en la oficina de Partes y Archivos, Sugerencias y Reclamos y hecho, archívese.
+Jorge Gajardo García, Alcalde.- Dina Castillo González, Abogada Secretaria Municipal.
