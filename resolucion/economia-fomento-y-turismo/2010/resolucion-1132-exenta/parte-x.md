@@ -1,0 +1,4 @@
+1º.- Modifícase el numeral 7º de la resolución exenta Nº 831, de 2010 , de esta Subsecretaría, que distribuye la fracción artesanal de las pesquerías de Anchoveta y Sardina común en la VIII Región, sometida al Régimen Artesanal de Extracción por unidad de asignación organizaciones de pescadores artesanales para el periodo comprendido entre la fecha de entrada en vigencia de la resolución antes indicada y el 31 de diciembre de 2010, en el sentido de establecer los siguientes días de captura para las organizaciones de pescadores artesanales sometidas a dicha medida de administración:
+a) Entre la fecha de la presente resolución y el 31 de mayo de 2010: días lunes a domingo, y
+b) Entre el 1 de junio al 31 de diciembre de 2010: días lunes a sábado.
+2º.- Transcríbase copia de esta resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
