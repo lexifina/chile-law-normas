@@ -1,0 +1,1 @@
+Artículo transitorio.- Las personas que por este acto se nombran o encasillan no requerirán cumplir con los requisitos establecidos para el ingreso y promoción a las plantas y cargos señalados en este decreto con fuerza de ley.
