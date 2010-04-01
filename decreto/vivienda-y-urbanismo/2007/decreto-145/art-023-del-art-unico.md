@@ -1,1 +1,0 @@
-Artículo 23.- Para pagar las viviendas que se adquieran con el subsidio que regula el presente reglamento, los postulantes podrán solicitar créditos complementarios, aplicándose para estos efectos las normas del Párrafo 2° del Capítulo II del D.S. N°40 (V. y U.), de 2004, en lo que sea procedente.

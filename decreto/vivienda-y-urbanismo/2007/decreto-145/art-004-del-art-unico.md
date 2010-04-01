@@ -1,3 +1,0 @@
-Artículo 4°.- Podrá postular más de un núcleo familiar perteneciente a un mismo hogar, con la misma Ficha CAS o Ficha de Protección Social. Por cada núcleo familiar sólo se aceptará la postulación de uno de sus integrantes, el que deberá identificarse como jefe de familia, su cónyuge o conviviente.
-Cada familia del grupo deberá tener Ficha CAS o Ficha de Protección Social, vigente a la fecha en que ingrese sus antecedentes al Banco de Proyectos.
-El puntaje CAS o de la Ficha de Protección Social del postulante deberá ser igual o inferior al puntaje de corte establecido mediante resoluciones del Ministro de Vivienda y Urbanismo.
