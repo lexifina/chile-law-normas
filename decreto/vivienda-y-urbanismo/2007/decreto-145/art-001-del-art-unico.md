@@ -1,3 +1,0 @@
-Artículo 1°.- El presente reglamento regula un Programa destinado a dar una solución habitacional definitiva, preferentemente a las familias del segundo quintil de mayor vulnerabilidad, que vivan en zonas rurales del país.
-El Ministerio de Vivienda y Urbanismo,directamente o a través de los Servicios de Vivienda y Urbanización, otorgará mediante este sistema de atención, un subsidio destinado a financiar la construcción de una vivienda cuya tasación no sea superior a las 650 Unidades de Fomento.
-Mediante resoluciones del Ministro de Vivienda y Urbanismo, se podrán fijar todas aquellas operaciones o actos que incidan en la aplicación práctica de este reglamento.
