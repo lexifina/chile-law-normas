@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 107, de 2008, del Ministerio de Salud , que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de enero a diciembre de 2009, en la siguiente forma:
+1º Sustitúyese en su artículo 1º la cifra "de $331.743.234.062 (trescientos treinta y un mil setecientos cuarenta y tres millones doscientos treinta y cuatro mil sesenta y dos pesos)" por la siguiente: "$332.744.611.770 (trescientos treinta y dos mil setecientos cuarenta y cuatro millones seiscientos once mil setecientos setenta pesos)".
+2º Reemplázase en la letra a) de su artículo 2º la cifra "$2.130 (dos mil ciento treinta pesos)" por la siguiente "$2.207 (dos mil doscientos siete pesos)".
