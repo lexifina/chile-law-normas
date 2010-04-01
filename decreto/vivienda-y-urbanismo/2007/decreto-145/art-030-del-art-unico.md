@@ -1,3 +1,0 @@
-Artículo 30.- El presente reglamento regirá a partir de la fecha de su publicación en el Diario Oficial.
-Derógase a partir de la fecha de publicación del presente reglamento el D.S. N°117 (V. y U.), de 2002. Con todo, sus normas se mantendrán vigentes para los llamados y actuaciones efectuados conforme a sus disposiciones, las que continuarán aplicándose hasta su total extinción.
-Las menciones al D.S. N°117 (V. y U.), de 2002, que se contengan en decretos, resoluciones, oficios, circulares, instrucciones o cualquier otro instrumento, se entenderán referidas al reglamento que se aprueba por el presente decreto a partir de la fecha que señala el inciso primero de este artículo.
