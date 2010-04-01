@@ -1,7 +1,0 @@
-Artículo 28.- Para solicitar el subsidio de que trata este Título, será requisito obligatorio que el PSAT presente, al momento de ingresar los antecedentes al Banco de Proyectos, lo siguiente:
-1. Anteproyecto de solución particular de agua potable y/o aguas servidas, conforme a lo dispuesto por el Código Sanitario y sus reglamentos, suscrito por el PSAT, el profesional proyectista y el propietario.
-2. Presupuesto detallado de las obras de solución particular de agua potable y/o aguas servidas suscrito por el PSAT, el profesional proyectista y el propietario.
-3. Especificaciones técnicas de los proyectos, suscritas por el PSAT, el profesional proyectista y el propietario.
-4. Certificado de factibilidad de dación de servicios de agua potable y alcantarillado, emitido por la empresa de servicios sanitarios, cooperativa o comité de agua potable rural o la Secretaría Regional Ministerial de Salud, según corresponda.
-5. Anteproyecto de la vivienda conforme a lo dispuesto en la L.G.U.C. y en la O.G.U.C. y en el presente reglamento, suscrito por el PSAT, el profesional proyectista y el propietario.
-Los SERVIU verificarán que los proyectos cumplan con la norma vigente y que los presupuestos se ajusten a las obras definidas en los proyectos correspondientes. No obstante lo anterior, los SERVIU no harán observaciones técnicas a los proyectos de sistemas particulares individuales agua potable y/o aguas servidas que se presenten con aprobación vigente de la autoridad sanitaria.
