@@ -39,6 +39,16 @@ TÍTULO XIII: DEL PAGO DEL SUBSIDIO Y DE LOS ANTICIPOS
 Párrafo 1°. Anticipos a cuenta del subsidio para compra del terreno
 Párrafo 2°. Anticipos a cuenta del subsidio para financiar la ejecución física de las obras
 TÍTULO XIV: DE LAS ENTIDADES DE GESTIÓN INMOBILIARIA SOCIAL (EGIS)
-TÍTULO XV: DE LA ADQUISICION DE VIVIENDAS CONSTRUIDAS
+TITULO XV: ADQUISICIÓN DE VIVIENDAS CONSTRUIDAS
+Párrafo 1°. De la postulación
+Párrafo 2°. Del llamado a concurso y selección
+Párrafo 3°. Del Certificado de Subsidio
 TITULO XVI: DEL SUBSIDIO DIFERENCIADO A LA LOCALIZACION
 CAPITULO SEGUNDO: DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA II
+CAPÍTULO TERCERO: DEL PROGRAMA HABITACIONAL PARA FAMILIAS DE ZONAS RURALES.
+TÍTULO I: DEL SUBSIDIO HABITACIONAL RURAL
+Párrafo 1°.- Del Proceso de Postulación y Selección
+Párrafo 2°.- Del Pago del Subsidio
+Párrafo 3°.- De Los Anticipos a Cuenta del Subsidio
+Párrafo 4°.- De los Créditos Complementarios
+TÍTULO II : DEL SUBSIDIO PARA SANEAMIENTO
