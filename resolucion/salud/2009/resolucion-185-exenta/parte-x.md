@@ -1,7 +1,0 @@
-1. Suprímanse los puntos 3. y 4. de la resolución Nº 0034, del 9 de marzo de 2005, de esta Secretaría Regional Ministerial de Salud y, en consecuencia, se mantiene como área afectada por marea roja la totalidad del área geográfica ubicada al sur del paralelo 43º02'00" Latitud Sur al sur hasta el límite regional de Aysén.
-2. Prohíbase la recolección y captura de todos los mariscos bivalvos (tales como cholga, chorito, choro, almejas, ostras, huepo o navaja de mar, navajuela, ostión, etc.), como así también picoroco y loco, proveniente de la totalidad del área geográfica ubicada al sur del paralelo 43º02'00" Latitud Sur al sur, referencia geográfica Isla Tranqui Punta Centinela.
-3. Rija en todo lo demás la resolución 0034-2005, de esta Secretaría Regional Ministerial de Salud, a contar de esta fecha, sin perjuicio de las medidas que esta Autoridad Sanitaria adoptare en lo sucesivo y de su publicación en el Diario Oficial.
-4. Manténganse los numerales 1, 2, 3, 4, 5, 8, 9, 10, 11, 12 y 13 de la resolución Sanitaria Nº 105, del 5 de marzo de 2008, de esta Secretaría Regional Ministerial de Salud.
-5. El horario de control de desembarque y transporte de productos del mar entre el 2 y 12 de abril del 2009 será las 24 horas, sin perjuicio de las adecuaciones que en terreno pueda realizar la Autoridad Sanitaria.
-6. La infracción a la presente resolución será sancionada conforme a las disposiciones del Libro X del Código Sanitario.
-7. Publíquese la presente resolución en extracto y dese la más amplia difusión a través de los medios de comunicación.
