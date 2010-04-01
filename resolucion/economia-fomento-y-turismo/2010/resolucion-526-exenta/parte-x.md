@@ -1,0 +1,4 @@
+1º Apruébanse las Normas Técnicas Nº 2 y Nº 3, correspondientes a "Pruebas diagnósticas para enfermedades de los peces" y "Procedimientos para la validación y control de calidad de los métodos de reacción en cadena de la polimerasa (pcr) utilizados para el diagnóstico de enfermedades infecciosas en animales acuáticos", respectivamente, en el marco del programa de laboratorios de diagnóstico de enfermedades de animales acuáticos.
+2º Las Normas Técnicas aprobadas en virtud del presente acto administrativo, se contienen en documentos anexos a la presente resolución, los cuales forman parte integrante de ésta.
+3º Los laboratorios autorizados por el Servicio deberán observar estrictamente las normas técnicas aprobadas por esta resolución.
+4º Las Normas Técnicas antes citadas serán publicadas en la página web del Servicio Nacional de Pesca, www.sernapesca.cl.
