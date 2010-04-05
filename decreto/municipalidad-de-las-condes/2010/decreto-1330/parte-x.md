@@ -1,0 +1,4 @@
+1.- Modifícase la "Ordenanza sobre Estacionamientos en Superficie en la Comuna de Las Condes", aprobada mediante Decreto Alc. Secc. 1ª Nº 4.301, de fecha 23 de octubre de 2007 , en el sentido de incorporar el siguiente artículo 4º, nuevo, pasando los actuales artículos 4º y 5º a ser artículos 5º y 6º, respectivamente:
+Artículo 4º: No estarán afectos al cobro de la tarifa establecida en el artículo 2º, los vehículos particulares de contaminación ambiental 0%, los que serán autorizados para estos efectos por la Dirección de Tránsito y Transporte Público.
+2.- En todo lo no modificado expresamente, permanece vigente lo establecido en la Ordenanza sobre Estacionamientos en Superficie en la Comuna de Las Condes.
+3.- Publíquese el presente decreto en el Diario Oficial y en la página web de la Municipalidad.
