@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, comuníquese, y publíquese en el Diario Oficial.- EDMUNDO PÉREZ YOMA, Vicepresidente de la República.- René Cortázar Sanz, Ministro de Transportes y Telecomunicaciones.- Jean-Jacques Duhart Saurel, Ministro de Economía, Fomento y Reconstrucción Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Jorge Atton Palma, Subsecretario de Telecomunicaciones.
