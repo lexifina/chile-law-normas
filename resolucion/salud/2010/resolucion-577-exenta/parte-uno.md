@@ -1,0 +1,1 @@
+Uno. Determínanse a contar de la fecha de vigencia de la presente resolución los siguientes valores por los costos directos de reproducción de la información solicitada al amparo de la Ley de Transparencia de la Función Pública y de Acceso a la Información de la Administración del Estado:
