@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Cantagallo", que podrá usar también el nombre de "O.N.G. Cantagallo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de julio de 2008 y 13 de agosto de 2009, otorgadas ante los Notarios Públicos de Santiago, don Gastón Iván Santibáñez Soto, la primera, y don Pedro Sadá Azar, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
