@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 2010, la renuncia presentada a su cargo de Subsecretaria de Carabineros del Ministerio de Defensa Nacional, por doña Mónica Javiera Blanco Suárez (RUN Nº 7.776.050-4).
