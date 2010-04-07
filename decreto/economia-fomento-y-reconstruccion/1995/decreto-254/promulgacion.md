@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Eduardo Aninat Ureta, Ministro de Hacienda.- Benjamín Teplizky Lijavetzky, Ministro de Minería.- Alejandro Jadresic Marinovic, Ministro Presidente Comisión Nacional de Energía.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Angel Custodio Maulén Ríos, Subsecretario de Economía, Fomento y Reconstrucción.
