@@ -1,0 +1,1 @@
+Artículo 2º. Las obligaciones establecidas en el Artículo 15, para redes de gas que operen a presiones iguales o inferiores a 1 MPa (10 bar), sólo serán exigibles una vez que la Superintendencia haya establecido los protocolos correspondientes.
