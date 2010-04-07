@@ -11,6 +11,6 @@
 4.- ASIGNASE EL ROL 5 E INTEGRASE AL CAMINO LONGITUDINAL LOS CAMINOS IDENTIFICADOS EN EL PUNTO 1.1. Y 1.2.
 5.- ASIGNASE LOS SIGUIENTES ROLES:
 5.1.- Rol S-92 al Camino Gorbea - Cuesta Lastarria Loncoche, definiendo su inicio y término en la intersección con el Camino Longitudinal.
-5.2.- Rol No. 205 al Camino Mariquina - Valdivia, definido su inicio en la intersección con el Camino Longitudinal (Mariquina) y su término en la Ciudad de Valdivia (Acceso Norte a Valdivia).
-5.3.- Rol No. 207 al Camino Paillaco - Valdivia, definido su inicio en la intersección con el Camino Longitudinal (Paillaco) y su término en la Ciudad de Valdivia (Acceso Sur a Valdivia).
-6.- DECLARASE CAMINOS NACIONALES A LOS ACCESOS NORTE Y SUR A LA CIUDAD DE VALDIVIA MENCIONADOS EN EL PUNTO 5.2 Y 5.3, CON LOS ROLES 205 Y 207 RESPECTIVAMENTE.
+5.2.- DEROGADO.
+5.3.- DEROGADO.
+6.- DEROGADO.
