@@ -1,1 +1,0 @@
-Artículo Transitorio.- El Ministerio de Economía, Fomento y Reconstrucción proporcionará a la Superintendencia de Electricidad y Combustibles las versiones debidamente certificadas de las normas referidas en el artículo 3° inciso final, en el plazo de noventa días.
