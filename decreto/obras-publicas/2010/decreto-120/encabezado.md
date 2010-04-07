@@ -1,0 +1,5 @@
+MODIFICA Y DECLARA CAMINOS NACIONALES, XIV REGIÓN DE LOS RÍOS
+Núm. 120.- Santiago, 2 de febrero de 2010.- Vistos: Lo dispuesto en el DFL MOP Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la Ley 15.840, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, Ley de Caminos; el decreto MOP Nº 556 de 1969, que establece normas sobre numeración de caminos; el decreto MOP Nº 40 de 1986, que declara Caminos Nacionales, anula y asigna Roles; el decreto MOP Nº 1.055 de 1997, que declara Caminos Nacionales con carácter de Internacional; el decreto MOP Nº 121 de 2009, que declara Caminos Nacionales; el resuelvo D.V. Nº 2.136 de 2000, que ratifica roles de caminos públicos; los decretos MOP Nº 748 de 2005; Nº 679 de 2004, Nº 1.756 de 2002, Nº 110 de 1988, que declaran Caminos Públicos en Áreas Urbanas, y la resolución Nº 1.600 de 2008, de la Contraloría General de la República,
+Considerando:
+La necesidad del Servicio referente a mantener actualizada la red vial de carácter nacional, su información y denominación,
+Decreto:
