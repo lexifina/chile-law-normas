@@ -1,18 +1,24 @@
 1º Ejecútase el Acuerdo de Consejo Nº2.481, de 2008, que modificó el Acuerdo de Consejo Nº2.084, de 2000, que creó el Comité de Seguro Agrícola de CORFO, al cual le corresponde la administración del Programa de Seguro Agrícola.
 2º Atendidas las modificaciones introducidas al programa, reemplázase el texto del "Reglamento para el Otorgamiento del Subsidio a las Primas de Seguro Agrícola" aprobado por resolución (A) Nº347, de 2006, con el objeto de facilitar su compresión, por el siguiente, y apruébase el nuevo texto del "Reglamento para el Otorgamiento del Subsidio a las Primas de Seguro Agrícola":
-REGLAMENTO PARA EL OTORGAMIENTO DEL SUBSIDIO A LAS PRIMAS DE SEGURO AGRÍCOLA
+REGLAMENTO PARA LA ADMINISTRACION DEL COMITE DE SEGURO AGRICOLA Y EL OTORGAMIENTO DEL SUBSIDIO A LAS PRIMAS DE SEGURO AGRICOLA
 TÍTULO I: De la administración
 1. ADMINISTRACIÓN DEL SUBSIDIO
-1.1 Créase un comité con el nombre de "Comité de Seguro Agrícola", que podrá identificarse con la sigla "COMSA", que tendrá por finalidad promover y administrar un programa de subsidios para el copago de las primas de seguros agrícolas por cobertura de pérdidas derivadas de los daños causados por fenómenos climáticos adversos, tales como, sequía agrícola, lluvia excesiva o extemporánea, granizo, helada, nieve y viento perjudicial, contratados por agricultores con compañías de seguros.
-1.2 Este Comité será de aquellos a que se refiere el inciso tercero del artículo 7º del decreto con fuerza de ley Nº211, de 1960.
-Para cumplir con los fines señalados en el número 1.1 anterior, el Comité tendrá las siguientes facultades:
-a. Encargarse de la Promoción del Seguro Agrícola y del programa de Subsidio para el copago de las primas del mismo, sea que dicha actividad la ejecute directamente el COMSA, en coordinación con otras entidades, o mediante la contratación remunerada de terceros.
-b. Establecer las políticas para el otorgamiento del subsidio, tales como, la determinación de tipos de cultivos, plantaciones o zonas beneficiarias del subsidio y cobertura del programa.
+1.1 Créase un comité con el nombre de "Comité de Seguro Agrícola", que podrá identificarse con la sigla "COMSA", que tendrá por objeto:
+a) promover y administrar un programa de subsidios para el copago de las primas de seguros agrícolas por cobertura de pérdidas derivadas de los daños causados por fenómenos climáticos adversos, tales como, sequía agrícola, lluvia excesiva o extemporánea, granizo, helada, nieve y viento perjudicial, contratados por agricultores con compañías de seguros, y
+b) propiciar el desarrollo de nuevos seguros para el sector productivo de los ámbitos agrícola, pecuario y forestal.
+1.2 Este Comité será de aquellos a que se refiere el inciso tercero del artículo 7º del decreto con fuerza de ley Nº 211, de 1960. Para cumplir con los fines señalados en el número uno anterior, el Comité tendrá las siguientes facultades:
+a. Encargarse de la Promoción del Seguro Agrícola y del programa de Subsidio para el copago de las primas del mismo, sea que
+dicha actividad la ejecute directamente el COMSA, en coordinación con otras entidades, o mediante la contratación remunerada
+de terceros.
+b. Establecer las políticas para el otorgamiento del subsidio, tales como la determinación de tipos de cultivos, plantaciones o
+zonas beneficiarias del subsidio y cobertura del programa.
 c. Determinar los procedimientos y controles internos para la operación del seguro y otorgamiento del subsidio.
 d. Aprobar las pólizas y compañías de seguros con las que podrá operar el subsidio.
-e. Proponer eventuales modificaciones al presente Reglamento.
-f. Fiscalizar y evaluar la ejecución del programa, y
-g. En general, ejecutar y celebrar todos los actos y contratos necesarios para la consecución de sus fines.
+e. Proponer eventuales modificaciones al Reglamento para el otorgamiento del subsidio.
+f. Fiscalizar y evaluar la ejecución del programa.
+g. Realizar, sea por sí solo y/o en colaboración con entidades públicas y privadas, estudios y actividades destinadas a
+extender la cobertura de seguros para el sector productivo de los ámbitos agrícola, pecuario y forestal; y
+h. En general, ejecutar y celebrar todos los actos y contratos necesarios para la consecución de sus fines.
 1.3 El Comité estará dirigido por un Consejo Directivo de cinco integrantes entre los cuales habrá un presidente. Los integrantes deberán ser personas de reconocida calificación y experiencia en el sector agrícola, de seguros o financiero. El Consejo estará constituido por:
 a. Dos miembros designados por el Vicepresidente Ejecutivo de la Corporación.
 b. Dos miembros designados por el Ministro de Agricultura, uno de los cuales será el Presidente del Consejo según indicación del mismo Ministro, y al otro le corresponderá reemplazarlo en caso de ausencia de aquél, con las mismas atribuciones del titular.
@@ -100,22 +106,20 @@ Dentro de los 5 días hábiles siguientes a la resolución del Director Ejecutiv
 También estará facultada para efectuar el seguimiento y evaluación periódica de avance y resultado del Programa de Seguro Agrícola y/o de pólizas individuales.
 La utilización del subsidio en operaciones no elegibles dará lugar a la aplicación, por parte de COMSA, de una multa a la Compañía Aseguradora infractora de hasta 10 veces el valor del subsidio incorrectamente pagado.
 8. NORMA TRANSITORIA
-8.1 Hasta el día 21 de julio de 2008 y sólo para el
-caso de los cultivos de maíz grano, tomate
-consumo y tomate industrial, las condiciones del cofinanciamiento serán las siguientes:
-a. El subsidio cubrirá el 65% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en unidades de fomento.
-b. El subsidio especial de la letra anterior, incluirá, además, un subsidio de un monto fijo de UF 1,00 por cada póliza de seguro.
-c. El monto total del subsidio que cada
-beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier tipo, no podrá ser superior a UF 80 por cada temporada agrícola.
-8.2 Hasta el 30 de junio de 2010, y sólo para el caso de los cultivos de trigo y arroz, las condiciones del cofinanciamiento serán las siguientes:
-a. El subsidio cubrirá el 75% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en unidades de fomento.
-b. El subsidio especial de la letra anterior, incluirá, además, un subsidio de un monto fijo de UF 0,60 por cada póliza de seguro.
-c. El monto total del subsidio que cada
-beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier tipo, no podrá ser superior a UF 80 por cada temporada agrícola.
-8.3 En caso que las pólizas de seguro agrícola, a que se refieren los numerales 8.1 y 8.2 anteriores, deban ser modificadas por endosos con ajuste de prima, esto implicará derechos y obligaciones de los beneficiarios y de las compañías respecto del subsidio especial indicado en las letras "a." de los numerales 8.1 y 8.2, en lo siguiente:
-a. Para endosos con aumento de prima, el
-beneficiario del cofinanciamiento indicado en el numeral 8.1 o en el numeral 8.2, tendrá derecho a cobrar el complemento de subsidio aplicando a la prima de dichos endosos, las condiciones indicadas en los numerales 8.1 u 8.2, respectivamente, y conforme a las disposiciones de las letras "a." y "c.", según corresponda.
-b. Para endosos con disminución de prima, la Compañía, en repesentación del beneficiario del cofinanciamiento indicado en el numeral 8.1 o en el numeral 8.2, estará obligada a devolver el subsidio aplicando a la prima de dichos endosos, las condiciones indicadas en los numerales 8.1 u 8.2, respectivamente, y conforme a las disposiciones de las letras "a." y "c.", según corresponda.
-8.4 En todo lo demás, respecto de los subsidios especiales a que se refieren los numerales 8.1 y 8.2 anteriores, serán aplicables todas las demás disposiciones del presente Reglamento, y especialmente lo dispuesto en los numerales 3 y 4 en lo no expresamente modificado en este numeral 8.
+8.1 Hasta el 30 de junio de 2010, y sólo para el caso de los cultivos de trigo y arroz, las condiciones del cofinanciamiento serán las siguientes:
+a. El subsidio cubrirá el 75% de la prima neta cobrada en la respectiva póliza de seguro y se expresará en Unidades de
+Fomento.
+b. El subsidio especial de la letra anterior, incluirá, además, un subsidio de un monto fijo de UF 0,60 por cada póliza de
+seguro.
+c. El monto total del subsidio que cada beneficiario reciba por la contratación de pólizas de seguro agrícola, de cualquier
+tipo, no podrá ser superior a UF 80 por cada temporada agrícola.
+8.2 En caso que las pólizas de seguro agrícola, a que se refieren el numeral 8.1 anterior, deban ser modificadas por endosos con ajuste de prima, esto implicará derechos y obligaciones de los beneficiarios y de las Compañías respecto del subsidio especial indicado en la letra "a." del numeral 8.1 anterior, en lo siguiente:
+a. Para endosos con aumento de prima, el beneficiario del cofinanciamiento indicado en el numeral 8.1 anterior, tendrá
+derecho a cobrar el complemento de subsidio aplicando a la prima de dichos endosos, las condiciones indicadas en el
+numeral 8.1 y conforme a las disposiciones de sus literales "a." y "c.".
+b. Para endosos con disminución de prima, la Compañía, en representación del beneficiario del cofinanciamiento indicado en
+el numeral 8.1 anterior, estará obligada a devolver el subsidio aplicando a la prima de dichos endosos, las condiciones
+indicadas en dicho numeral 8.1, y conforme a las disposiciones de sus literales "a." y "c.".
+8.3 En todo lo demás, respecto de los subsidios especiales a que se refiere el numeral 8.1 anterior, serán aplicables todas las demás disposiciones del presente Reglamento, y especialmente lo dispuesto en los numerales 3 y 4 en lo no expresamente modificado en este numeral 8.
 3º Este Reglamento comenzará a regir a partir de la total tramitación de la presente resolución y de su publicación en el Diario Oficial.
 4º Déjense sin efecto la resolución (A) Nº347, de 2006, y la resolución (A) Nº364, de 2007, esta última, sin tramitar.
