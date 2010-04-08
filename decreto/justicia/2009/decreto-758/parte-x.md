@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Fundación Educacional Schweiss", concedida por decreto supremo Nº 175, de fecha 26 de febrero de 1997, del Ministerio de Justicia .
+2.- Destínense los bienes de la "Fundación Educacional Schweiss" al "Colegio Suizo de Santiago", en virtud de lo dispuesto en el artículo vigésimo primero de los estatutos de aquella.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana y al Gobernador Provincial respectivo, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
