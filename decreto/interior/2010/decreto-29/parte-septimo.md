@@ -1,0 +1,1 @@
+Artículo séptimo: El costo del transporte aéreo es de 200.000 dólares, equivalentes a $100.000.000.- (cien millones de pesos) aproximadamente, los que serán cancelados por partes iguales por los Ministerios de Interior, Defensa y Relaciones Exteriores.
