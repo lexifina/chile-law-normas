@@ -12,19 +12,24 @@ La cobertura tiene un carácter estrictamente contingente. La finalidad del prog
 Sólo los bancos podrán optar a la Cobertura.
 2. Beneficiarios Finales
 Los beneficiarios finales serán las pequeñas y medianas empresas privadas exportadoras (personas jurídicas y personas naturales con giro), en adelante también 'los beneficiarios'.
-La Cobertura podrá ser solicitada por el banco sólo para los beneficiarios finales anteriormente señalados que estén clasificados individualmente en categorías de riesgo A (A1, A2, A3), B ó C1, o clasificados grupalmente en categorías de riesgo de niveles de provisiones equivalentes o similares al menos a C1, y en todos los casos, de acuerdo a criterios de la Superintendencia de Bancos e Instituciones Financieras (SBIF), que presenten capacidad de pago suficiente para el cumplimiento de sus obligaciones y viabilidad en los negocios para los cuales requieren financiamiento; incluyendo:
-a) Pequeñas y medianas empresas con ventas anuales no superiores al equivalente de US$
-30.000.000, excluido el IVA, medidas según las últimas 12 declaraciones mensuales, según formulario N°29 del Servicio de Impuestos Internos.
-b) Empresas que no habiendo exportado
-anteriormente, puedan demostrar, con documentación satisfactoria para los bancos, que han recibido pedidos a firme de compradores extranjeros.
+La Cobertura podrá ser solicitada por el Banco, en adelante también el "Intermediario", sólo para los beneficiarios anteriormente señalados que estén clasificados individual o grupalmente en categorías de riesgo que representen niveles de provisiones equivalentes de hasta un 2% del monto de la operación, y en todos los casos, de acuerdo a criterios de la Superintendencia de Bancos e Instituciones Financieras (SBIF), que presenten capacidad de pago suficiente para el cumplimiento de sus obligaciones y viabilidad en los negocios para los cuales requiere financiamiento, incluyendo:
+a) Pequeñas y medianas empresas con ventas anuales
+no superiores al equivalente de US$ 30.000.000,
+excluido el IVA, medidas según las últimas 12
+declaraciones mensuales, según formulario Nº 29
+del Servicio de Impuestos Internos.
+b) Empresas que no habiendo exportado anteriormente,
+puedan demostrar, con documentación satisfactoria
+para los bancos, que han recibido pedidos a firme
+de compradores extranjeros.
 3. Bancos Elegibles
 Son elegibles para participar en el programa de Cobertura, las instituciones financieras bancarias nacionales que tengan clasificación de riesgo BBB (incluída Subcategoría BBB-) o superior.
 Dichos bancos deberán tener registrados en la Corporación los poderes de sus representantes autorizados para actuar frente a Corfo. No será necesario cumplir con esta exigencia si ella ha sido cumplida en otros programas de Corfo de coberturas o subsidios contingentes, instrumentos o líneas de refinanciamiento o intermediación financiera, y las representaciones señaladas se mantienen vigentes.
 Los bancos autorizados deberán verificar que los beneficiarios finales cumplan con las disposiciones establecidas en este Reglamento.
 4. Condiciones de los PAE elegibles
 Las Coberturas se otorgarán para operaciones de crédito de dinero (préstamos) a exportadores a que se refiere el N° 11, del Artículo 24, del Decreto Ley N° 3.475 de 1980, destinados a financiar los requerimientos derivados de las actividades productivas y comerciales necesarias para exportar, en adelante también 'PAE' o 'las operaciones'.
-No podrán otorgarse nuevas Coberturas para PAE cursados para beneficiarios finales respecto de los cuales algún banco hubiere hecho efectivo el pago a su favor, de parte de Corfo, de alguna Cobertura estipulada en el presente Reglamento.
-El plazo mínimo de los PAE que se acojan al programa deberá ser de 30 días, y su plazo máximo deberá ser de hasta 1 año, pero podrán ser prorrogados con anticipación a su vencimiento hasta por el plazo de 1 año, manteniendo el beneficio del programa COBEX.
+No podrán otorgarse nuevas Coberturas para PAE cursados para beneficiarios finales respecto de los cuales algún Banco hubiere solicitado el pago de alguna cobertura o subsidio contingente otorgado por CORFO, a menos que hayan pasado 5 años contados desde la fecha de la solicitud de cobro respectivo."
+El plazo mínimo de los PAE que se acojan al programa deberá ser de 30 días, y su plazo máximo deberá ser de hasta 1 año, pero podrán ser prorrogados con anticipación a su vencimiento por un plazo mínimo de 30 días y hasta por el plazo máximo de 1 año, manteniendo el beneficio del programa COBEX. Los bancos deberán informar a CORFO de dichos PAE o de sus prórrogas, dentro del plazo de 60 días contado desde la fecha de aprobación o prórroga, según corresponda.
 Corresponderá a cada banco velar porque los PAE sean destinados a los fines para los cuales fueron aprobados, debiendo establecer al efecto los controles adecuados, dejando constancia del uso de los recursos en las respectivas carpetas comerciales.
 5. Administración de los recursos destinados a la Cobertura
 Con arreglo a lo dispuesto en el Decreto Supremo Nº 793, de 2004, del Ministerio de Hacienda, y sus modificaciones posteriores, en adelante también 'el Decreto', que creó el denominado 'Fondo de Cobertura de Riesgos', y con cargo a los recursos presupuestarios asignados para el financiamiento de la Cobertura, Corfo financiará los siniestros respaldados por este programa.
@@ -35,36 +40,35 @@ Por otro lado, de la base de cálculo de los montos comprometidos por Coberturas
 La Corporación limitará los pagos por siniestralidad hasta el monto de los recursos que se consideren en la contabilidad de la Cuenta de este programa. Este límite de responsabilidad quedará expresamente reflejado en los Contratos de Participación que se otorguen.
 Se deja expresamente establecido que conforme a lo dispuesto por el artículo 1° del Decreto, la Corporación se encuentra autorizada para otorgar las presentes Coberturas contingentes hasta por el equivalente a 10 veces el monto de la Cuenta.
 6. PAE acogidos a la Cobertura
-El monto máximo de la Cobertura a las operaciones o PAE, será de hasta el 50% del saldo de capital insoluto del crédito con un tope máximo referido a la Línea otorgada a cada exportador por hasta US$ 5.000.000.- Por lo tanto, podrá otorgarse cobertura a más de una operación por el mismo RUT de beneficiario mientras exista margen disponible en los recursos en la Cuenta, calculado conforme a las normas que establece este numeral, y mientras cada una de las Coberturas otorgadas no superen el límite porcentual señalado o, en el conjunto de las Coberturas de un mismo RUT de beneficiario, no se exceda el tope máximo de US$ 5.000.000.- antes indicado.
+El monto máximo de la cobertura a las operaciones o PAE, será de hasta el 50% del saldo de capital insoluto del crédito, siendo el monto máximo de las coberturas que CORFO entregará a los intermediarios para respaldar las operaciones por cada exportador por hasta US$2.500.000 (dos millones quinientos mil dólares). Por lo tanto, podrá otorgarse cobertura a más de una operación por el mismo RUT de beneficiario mientras exista margen disponible en los recursos en la Cuenta, calculado conforme a las normas que establece este numeral, y mientras cada una de las Coberturas otorgadas no superen el límite porcentual señalado o, en el conjunto de las Coberturas de un mismo RUT de beneficiario, no se exceda el tope máximo de US$2.500.000 (dos millones quinientos mil dólares) antes indicado.
 Dicha Cobertura no incluirá intereses, comisiones, gastos de cobranza, o costas procesales o personales.
 Los bancos participantes que otorguen financiamientos acogidos a la Cobertura, deberán establecer los procedimientos internos que sean necesarios para verificar que estos recursos han sido destinados a los fines para los que fueron otorgados, conforme a lo establecido en el numeral 1 anterior.
 En consecuencia, en las respectivas carpetas de crédito de los beneficiarios los bancos deberán archivar los antecedentes que permitan comprobar el adecuado uso de los recursos, debiendo incluir al menos copia de la documentación que justifique el nivel de ventas, clasificación de riesgo y condición de exportador del beneficiario final.
 Los bancos podrán novar al deudor del crédito siempre que la calificación del mismo y de la operación esté conforme con las restricciones de elegibilidad establecidas para el programa. Dicha novación deberá ser expresamente autorizada por Resolución del Gerente de Intermediación Financiera, en adelante también 'el Gerente'.
-La Cobertura podrá ser expresada en Pesos moneda corriente de curso legal en Chile, Unidades de Fomento, en Dólares de los Estados Unidos de América o en Euros, moneda común de los países integrantes de la Unión Europea. El pago del Subsidio se efectuará en Pesos, de acuerdo al valor de la Unidad de Fomento o a la paridad del Dólar o los Euros para el tipo de cambio observado, vigentes a la fecha del pago.
+La Cobertura podrá ser expresada en Pesos moneda corriente de curso legal en Chile, Unidades de Fomento, en Dólares de los Estados Unidos de América o en Euros, moneda común de los países integrantes de la Unión Europea. El pago del subsidio lo efectuará CORFO en Pesos, moneda corriente de curso legal en Chile, de acuerdo al valor de la Unidad de Fomento o a la paridad del Dólar o los Euros para el tipo de cambio observado, vigentes a la fecha de solicitud del pago.
 El monto por concepto de Cobertura se pagará al banco acreedor del PAE.
 Será responsabilidad de los bancos mantener y entregar mensualmente la información necesaria para determinar los saldos de deuda vigentes de los PAE.
 Para efectos del cálculo del margen de Cobertura disponible para un beneficiario y de la Cobertura porcentual que aplicará a una operación de financiamiento específica, los bancos deberán atenerse, secuencialmente, a las siguientes reglas:
-a) El margen de Cobertura disponible para un mismo RUT de beneficiario corresponderá a la diferencia entre el monto máximo de las Coberturas que puede recibir, equivalente al 50% de US$ 5.000.000.- como ya se dijo, y el saldo del monto de Coberturas efectivas que éste tenga vigentes con la Cuenta; y,
+a) El margen de Cobertura disponible para un mismo RUT de beneficiario corresponderá a la diferencia entre el monto máximo de las Coberturas que puede recibir, equivalente al 50% de US$2.500.000.- como ya se dijo, y el saldo del monto de Coberturas efectivas que éste tenga vigentes con la Cuenta; y,
 b) El equivalente porcentual de Cobertura asignada a una operación corresponderá al margen de Cobertura calculado según lo señalado en la letra a) anterior dividido por el monto de la operación de crédito en cuestión, expresado como porcentaje, con dos decimales. En el caso de que dicha relación supere el límite del 50%, aplicará la restricción de los topes porcentuales señalados.
 El saldo del monto de las Coberturas para un beneficiario final se ampliará en la medida que se produzcan amortizaciones, prepagos o pagos totales o parciales del capital inicial de los PAE ya acogidos a la Cobertura.
 Con todo, un banco podrá solicitar para una operación una Cobertura porcentual menor a la que resulte de aplicar las reglas señaladas.
 7. Incorporación de PAE a la Cobertura
 Los bancos solicitarán a Corfo acoger una operación o PAE al programa, correspondiéndole al Gerente aprobar el otorgamiento de las Coberturas mediante Resolución, de acuerdo al siguiente procedimiento general que establece un sistema de concurso permanente o de ventanilla abierta de acceso a la Cobertura.
-Los bancos informarán en su solicitud a la Gerencia de Intermediación Financiera, en adelante también 'la Gerencia', al menos los siguientes antecedentes, por cada PAE:
-* Monto y moneda del PAE solicitado.
-* Identificación del beneficiario final (RUT
+Los bancos informarán en su solicitud a la Gerencia de Intermediación Financiera, en adelante también "la Gerencia", al menos los siguientes antecedentes, por cada PAE:
+. Monto y moneda del PAE solicitado.
+. Identificación del beneficiario final (RUT
 Empresa; Nombre Empresa; Sector Económico;
-Localización), y declaración del cumplimiento
-de las condiciones de elegibilidad
-establecidas en los números 2 y 4 anteriores.
-* Período de vigencia del PAE.
-* Porcentaje de cobertura solicitada
-* Descripción de garantías adicionales (Hipoteca o
+Localización), y declaración del cumplimiento de
+las condiciones de elegibilidad establecidas en
+los números 2 y 4 anteriores.
+. Período de vigencia del PAE.
+. Tasa de Interés.
+. Descripción de garantías adicionales (Hipoteca o
 Prenda General; Hipoteca o Prenda Específica,
-Fianza General; Fianza Específica; Aval,
-Otras, Sin Garantía Adicional) que se
-constituirán o constituyeron a favor del
-Banco.
+Fianza General; Fianza Específica; Aval, Otras,
+Sin Garantía Adicional) que se constituirán o
+constituyeron a favor del Banco.
 Corfo podrá solicitar cualquier antecedente adicional que conforme a disposiciones legales, reglamentarias o administrativas, se pueda ver obligada a requerir para resolver la formalización de una Cobertura.
 La aprobación del Gerente quedará sin efecto si el banco no concretare la operación con su cliente dentro de los 90 días corridos, contados desde la aprobación de la Cobertura. En casos especiales, debidamente justificadas, el Gerente podrá definir un plazo distinto al señalado u otorgar una prórroga a ese plazo por hasta 90 días adicionalmente. Asimismo, la aprobación y vigencia de la Cobertura está condicionada al pago de la comisión a que se refiere el número 8 de este Reglamento.
 El banco podrá ampliar el plazo de la operación original acogida a la Cobertura para lo cual sólo deberá informar al Gerente de dicha reprogramación, junto con el saldo vigente de la operación, dentro de los 30 días siguientes a su formalización para efectos de mantener vigente la Cobertura. El Gerente, mediante Resolución, aprobará dicha ampliación siempre que la Cobertura se mantenga por la tasa porcentual respectiva aplicada sobre el mismo capital inicial de la operación y que se cumplan las demás condiciones del presente Reglamento, especialmente sobre montos y plazos permitidos.
@@ -72,7 +76,7 @@ El banco podrá ampliar el plazo de la operación original acogida a la Cobertur
 El banco interesado en solicitar las Coberturas establecidas por el presente Reglamento deberá enviar la solicitud a que hace alusión el número 7 anterior, la que una vez resuelta, se entenderá cubierto el riesgo de aquellos PAE que reúnan los requisitos para acceder a la Cobertura, desde la fecha de ingreso en la Oficina de Partes de Corfo de la solicitud respectiva, ya sea en formato papel o electrónico, sujeto a la condición resolutoria del pago oportuno de la comisión a que se hace alusión en este numeral.
 La Corporación comunicará al banco tanto la aprobación de las coberturas para PAE que hubieran cumplido con las condiciones establecidas en el presente Reglamento, como el rechazo o devolución de aquellos PAE que no hubiesen cumplido con dichas condiciones.
 Durante los 15 días corridos contados desde el despacho de la notificación respectiva, el banco deberá enterar el monto correspondiente al pago de la comisión por el derecho de recibir la Cobertura. El no pago de dicha comisión en el plazo señalado significará la resolución definitiva de la misma. Efectuado el pago de la comisión, se entenderá que el PAE se encuentra aprobado por todo el plazo de duración de la operación.
-La comisión aplicable a los PAE será determinada por el Comité Ejecutivo de Créditos de Corfo, en adelante también 'el CEC', y corresponderá a un porcentaje diario por el monto total del PAE informado, aplicado sobre el número de días de vigencia de dicho PAE. Dicha comisión permanecerá vigente por todo el periodo de la operación y no será reembolsada en caso de prepago o siniestro del crédito, por renuncia a la Cobertura o por la aplicación de las causales de no pago señaladas en el numeral 11 siguiente.
+La comisión aplicable a los PAE será determinada por el Comité Ejecutivo de Créditos de CORFO, en adelante también "el CEC", y corresponderá a un porcentaje diario por el monto total del PAE informado, aplicado sobre el monto de cobertura aprobado. Dicha comisión permanecerá vigente por todo el periodo de la operación y no será reembolsada en caso de prepago o siniestro del crédito, por renuncia a la Cobertura o por la aplicación de las causales de no pago señaladas en el numeral 11 siguiente. Sin embargo, en los casos de reverso o resciliación de la operación, se reembolsará la comisión en la parte no utilizada al Banco, para efectos de que éste la devuelva al beneficiario final.
 El cobro de la comisión a que se refiere este numeral, deberá ser informado expresamente por el banco a los beneficiarios de la Cobertura.
 9. Procedimiento de pago de la Cobertura
 En caso de mora del beneficiario final, para hacer efectivo el desembolso de la Cobertura, el banco deberá presentar a Corfo, dentro del plazo de 1 año contado desde la fecha de vencimiento de la respectiva operación o PAE, y una vez que haya efectuado la notificación de la demanda judicial, ejerciendo las correspondientes acciones judiciales de cobro, un requerimiento fundamentado y escrito, acompañando una 'Declaración Jurada Simple' del Gerente General o de quien esté autorizado para actuar frente a Corfo para este efecto, con los siguientes antecedentes:
