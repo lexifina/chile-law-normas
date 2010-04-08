@@ -1,0 +1,1 @@
+Artículo quinto: Durante la permanencia en el extranjero los funcionarios antes individualizados conservarán la propiedad de sus cargos, percibiendo sus rentas en moneda nacional. El pago de los viáticos que proceda será de cargo de la Oficina Nacional de Emergencia del Ministerio del Interior y se imputará al Item 21-01-004 y 21-02-004 del presupuesto de ese Servicio.
