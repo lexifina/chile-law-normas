@@ -1,0 +1,1 @@
+Ejecútase el acuerdo Nº 2 adoptado en sesión Nº 1 del Comité Evaluador de Zonas Extremas o en Regazo Productivo (CEZ), de fecha 2 de abril de 2008 y declárase la Comuna de Tomé como Zona en Rezago Productivo.
