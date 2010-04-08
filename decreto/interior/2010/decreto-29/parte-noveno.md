@@ -1,0 +1,1 @@
+Artículo noveno: Déjase constancia que el monto global de esta operación asciende a la suma de $163.093.551 (ciento sesenta y tres millones noventa y tres mil quinientos cincuenta y un pesos) aproximadamente.
