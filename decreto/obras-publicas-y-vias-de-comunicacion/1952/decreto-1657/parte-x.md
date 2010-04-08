@@ -1,5 +1,0 @@
-1.o Decláranse "Normas Oficiales de la República de Chile" las siguientes normas técnicas aprobadas por el Consejo del Instituto Nacional de Investigaciones Tecnológicas y Normalización:
-Indictenor 2.30-40, determinación colorimétrica de la presencia de impurezas orgánicas en las arenas para hormigones;
-Indictenor 2.30-62, hormigones de cemento.
-2.o Corresponderá al expresado Instituto certificar la conformidad del testo de toda norma oficial de la República de Chile, que se reproduzca por cualquier medio, con el texto aprobado por decreto supremo, y publicar una minuta del presente decreto en el "Diario Oficial".
-3.o El mismo Instituto se encargará de la impresión completa de las normas Indictenor declaradas oficiales para la República de Chile, insertará su texto en la Revista Chilena de Racionalización, órgano oficial del Instituto, y las distribuirá gratuitamente entre los organismos fiscales y semifiscales que tengan relación con la materia de que tratan. Además enviará tres ejemplares de las referidas normas impresas a la Contraloría General de la República, con la certificación de conformidad con el texto aprobado por el presente decreto.
