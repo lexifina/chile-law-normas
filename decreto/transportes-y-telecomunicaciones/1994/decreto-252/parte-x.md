@@ -228,6 +228,10 @@ Traiguén/Púa
 Guadaba Ramal Los Sauces/Lebu
 2,821 Panamericana Ramal Temuco/Carahue
 27,280 Collico Ramal Antilhue/Valdivia
+13,360 Intersección Ramal Alameda-San
+Calle Tres Antonio
+Poniente con
+Camino Melipilla
 2º.- Modifícase el Nº 2 del Decreto Supremo Nº 500 en el sentido que en los cruces públicos a nivel ubicados en la red ferroviaria y ramales que se indican, la Empresa de los Ferrocarriles del Estado sólo estará obligada a mantener en funciones un servicio práctico de señales, que permita a los que transitan por ellos percibir a la distancia la proximidad de un cruzamiento:
 Km. Nombre Lugar
 51,650 Aguila Sur Sector Alameda/Pto.
