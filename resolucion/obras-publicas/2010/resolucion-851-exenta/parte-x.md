@@ -1,0 +1,3 @@
+1º Amplíase el período de gracia respecto de las obras del Canal Matriz Proyecto "Canal Pencahue", para los efectos del reembolso de la parte no subsidiada de la obra, hasta el día 31 de diciembre de 2010.
+2º Fíjase como fecha de término del período de gracia pactado e inicio de reembolso de los costos no subsidiados, respecto de la totalidad de las obras del Proyecto "Canal Pencahue", el 31 de diciembre de 2010. En consecuencia, a partir del 1 de enero del 2011 se iniciará el cómputo para los efectos de reeembolso por los beneficiados, conforme a lo dispuesto en el artículo 17 del DFL 1.123/1981.
+3º Comuníquese a la Tesorería General de la República y a la Asociación de Canalistas del Canal Pencahue la presente resolución.
