@@ -1,0 +1,1 @@
+Artículo cuarto: Infórmese en el banner "Gobierno Transparente" de la página web del Ministerio de Minería, que para el caso de solicitudes de planos, éstos serán entregados en formato estándar de DWG en un medio óptico (CD Rom).
