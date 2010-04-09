@@ -1,0 +1,1 @@
+Artículo 16 bis.- Durante la ejecución del plan de manejo y explotación, la o las organizaciones titulares podrán solicitar directamente a la Subsecretaría modificaciones al mismo, las que deberán ser aprobadas o rechazadas mediante resolución.
