@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2010, como Subsecretario para las Fuerzas Armadas al Sr. Alfonso Guillermo José Vargas Lyng (RUN Nº 4.388.244-9), quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
