@@ -1,1 +1,0 @@
-Mediante resolución exenta Nº 2.556 de 9 de marzo de 2010, el Servicio Nacional de Capacitación y Empleo dispone el cese de su inscripción en el Registro Nacional de Organismos Técnicos de Capacitación a la entidad "Vidal y Blanco Limitada" (Insofem Ltda.) RUT 88.611.300-5, contenida en la resolución exenta Nº 4.428, de 19 de julio de 2007.-
