@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 767, DE 2002
+Núm. 1.300.- Santiago, 17 de noviembre de 2009.- Vistos: Lo dispuesto en el artículo 90 de la ley Nº 18.768; el decreto con fuerza de ley Nº 120, del Ministerio de Hacienda, de 1960; el decreto ley Nº 1.298, de 1975; la ley Nº 18.851; los decretos supremos Nºs 767, 717 y 937, del Ministerio de Hacienda, de 2002, 2003 y 2005, respectivamente; los oficios de Polla Chilena de Beneficencia Nºs. 163, 8.680 y 9.977, de fechas 7 de mayo, 11 de septiembre y 26 de octubre de 2009, y las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile, dicto el siguiente:
+Decreto:
