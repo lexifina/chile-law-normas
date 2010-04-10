@@ -1,0 +1,3 @@
+1. Apruébese el "Reglamento específico de acreditación de terceros para la ejecución de análisis de plaguicidas y fertilizantes", el cual se entenderá parte integrante de la presente resolución.
+2. Deróguese la resolución exenta de la Dirección Nacional Nº 6672 de 04 de diciembre de 2008 , que aprobó versión anterior del Reglamento citado en el Resuelvo Nº 1 de la presente resolución.
+3. El texto completo de la presente resolución, así como el "Reglamento específico de acreditación de terceros para la ejecución de análisis de plaguicidas y fertilizantes", estarán a disposición de los usuarios en el sitio Web del Servicio Agrícola y Ganadero (www.sag.gob.cl).
