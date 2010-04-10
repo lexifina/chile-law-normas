@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 473 EXENTA, DE 2008, QUE APRUEBA ARANCEL DE PRESTACIONES DE SALUD AMBIENTAL EN LA FORMA QUE INDICA
+Núm. 180 exenta.- Santiago, 10 de marzo de 2010.- Vistos: Lo dispuesto en el artículo 9º letra f) del decreto con fuerza de ley Nº 725, de 1967 que aprobó el Código Sanitario; en el decreto con fuerza de ley Nº 1, de 1989; en los artículos 4º Nº 2 y 7º del decreto con fuerza de ley Nº 1, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469; en el decreto supremo Nº 136, de 2004, de Salud, Reglamento Orgánico del Ministerio de Salud; en la resolución exenta Nº 473, de 2008, del Ministerio de Salud y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República y sus modificaciones, y
+Considerando:
+1º Que es necesario modificar la resolución exenta Nº 473, de 2008, del Ministerio de Salud, que aprueba los Aranceles de Prestaciones de Salud Ambiental con el objeto de establecer un arancel diferenciado para el desarrollo de pequeñas actividades económicas que cuenten con el apoyo o financiamiento de Programas Sociales impulsados por el Gobierno.
+2º Que además resulta del todo indispensable actualizar determinados valores teniendo en consideración que ha transcurrido más de un año de la entrada en vigencia del Sistema Trámite en línea.
+3º Que por lo expuesto y en uso de mis facultades vengo en dictar la siguiente
+Resolución:
