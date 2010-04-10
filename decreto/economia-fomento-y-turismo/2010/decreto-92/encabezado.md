@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON OSCAR SANTELICES ALTAMIRANO AL CARGO DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DE TURISMO
+Núm. 92.- Santiago, 10 de marzo de 2010.- Visto: La renuncia voluntaria de don Oscar Santelices Altamirano al cargo de Director Nacional del Servicio Nacional de Turismo; el decreto ley Nº 1.224, de 1975, del Ministerio de Economía; lo establecido en los artículos 146 a) y 147 del Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 29 de 2004, del Ministerio de Hacienda; y en la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+Decreto:
