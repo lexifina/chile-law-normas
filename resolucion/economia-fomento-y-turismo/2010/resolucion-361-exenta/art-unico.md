@@ -1,0 +1,1 @@
+Artículo único: Delégase en doña Pamela Andrea Dinamarca Palma, Rol Único Tributario Nº 12.677.304-8, la atribución de suscribir los certificados de refrendación presupuestaria correspondientes a todos los subtítulos, con excepción del 21.
