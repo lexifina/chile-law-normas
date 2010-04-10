@@ -1,0 +1,1 @@
+Nómbrase como Consejero del Instituto Nacional de Deportes de Chile, a contar de esta fecha, al general de Brigada Aérea (A) Leonardo Espinoza Didier, RUT Nº 6.609.454-5, quien por razones de servicio asumirá de inmediato sus funciones.
