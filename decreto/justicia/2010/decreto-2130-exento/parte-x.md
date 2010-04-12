@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club de Deportes New Crusaders", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso, y personalidad jurídica concedida por decreto supremo de Justicia Nº5.031, de 12 de diciembre de 1938, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº1795-2009, de fecha 24 de junio de 2009, ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Deportivo New Crusaders".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
