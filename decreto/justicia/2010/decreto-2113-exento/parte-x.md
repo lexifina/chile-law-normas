@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Prohumanitas, Corporación para la Promoción Social", que podrá usar también el nombre de "O.N.G. Prohumanitas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.601, con fecha 11 de agosto de 2009, y la escritura pública, de fecha 30 de noviembre de 2009, ambos otorgados ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
