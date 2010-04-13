@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo del año 2010, la renuncia voluntaria presentada por el señor Ángel Flisfisch Fernández (RUN Nº 4.491.995-8), al cargo de Subsecretario de Relaciones Exteriores, de la Planta de Secretaría y Administración General, del Ministerio de Relaciones Exteriores.
