@@ -1,0 +1,1 @@
+Artículo Primero: Fíjase a Elecnor S.A., en adelante la "Empresa Adjudicataria", los derechos de explotación y ejecución de la obra nueva Línea Ancoa - Alto Jahuel 2x500 kV: Primer Circuito, del plan de expansión del Sistema de Transmisión Troncal del SIC, establecido mediante el Decreto Exento Nº 642, y fíjense las condiciones y términos para su ejecución y explotación.
