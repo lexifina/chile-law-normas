@@ -1,0 +1,4 @@
+MODIFÍCASE la concesión de Servicio Público Telefónico, cuya actual titular es TELEFÓNICA CHILE S.A., R.U.T. N°90.635.000-9, con domicilio en Av. Providencia N°lll, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Elimínese el radioenlace punto a punto RBS Padre Hurtado-Lafarge Malloco, autorizado por Decreto Supremo N°570 de 2008, del Ministerio de Transportes y Telecomunicaciones .
+2. Apruébase la solicitud presentado por la concesionaria, en lo relacionado, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
