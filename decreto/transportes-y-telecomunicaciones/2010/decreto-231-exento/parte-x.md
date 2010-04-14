@@ -1,0 +1,4 @@
+MODIFÍCASE la concesión de Servicio Intermedio de Telecomunicaciones, a la empresa TELEFÓNICA MÓVILES CHILE LARGA DISTANCIA S.A., R.U.T. N°96.672.160-K, con domicilio en Av. El Bosque Sur N°90, piso 13, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Elimínese los radioenlaces autorizados en virtud del Decreto Supremo N°20 de 1994 y sus posteriores modificaciones.
+2. Apruébase la solicitud presentado por la concesionaria, en lo relacionado, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
