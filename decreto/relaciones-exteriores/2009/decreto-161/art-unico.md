@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortalecimiento de la Gestión Pública Participativa y Cohesión Social", suscrito en Santiago, con fechas 2 y 15 de octubre de 2009, respectivamente; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
