@@ -1,0 +1,1 @@
+Desígnase, a contar del día 11 de marzo de 2010, al señor Pablo Wagner San Martín, cedula nacional de identidad Nº 10.853.258-0, en el cargo de Subsecretario del Ministerio de Mineria, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
