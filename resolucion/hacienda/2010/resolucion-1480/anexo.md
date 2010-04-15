@@ -1,0 +1,6 @@
+ANEXO N° 91
+CERTIFICADO INGRESO Y CUSTODIA DE MERCANCÍAS EN TRÁNSITO
+El Certificado Ingreso y Custodia de Mercancías en Tránsito, será utilizado para acreditar que las mercancías en tránsito por nuestro territorio nacional (país No Parte) no han sido objeto de operaciones distintas de la de descarga, recarga, división o cualquier operación destinada a mantenerlas en buen estado, siempre que éstas hayan permanecido bajo la vigilancia de la autoridad aduanera y su tramitación deberá efectuarse de acuerdo al siguiente procedimiento:
+1.- El llenado del formulario Certificado Ingreso y Custodia de Mercancías en Tránsito, deberá ser efectuado por la empresa transportista o su agencia representante en Chile, a petición del interesado o consignatario de las mercancías.
+2.- La Aduana donde se encuentren depositadas las mercancías, una vez recibido el documento indicado conteniendo la información requerida, deberá asignarle a éste un número correlativo anual de identificación, la fecha de emisión y firma del funcionario interviniente.
+3.- El Director o Administrador de Aduana podrá delegar la facultad de otorgar esta certificación en otro funcionario especialmente habilitado para cumplir dicha función.

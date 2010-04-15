@@ -1,0 +1,7 @@
+I.- Modifícase el Compendio de Normas Aduaneras de la forma siguiente:
+1.- Establécese el Anexo N° 91 denominado "Certificado Ingreso y Custodia de Mercancías en Tránsito", que será utilizado para acreditar que las mercancías en tránsito por nuestro territorio nacional (país No Parte) no han sido objeto de operaciones distintas de la de descarga, recarga, división o cualquier operación destinada a mantenerlas en buen estado, siempre que éstas hayan permanecido bajo la vigilancia de la autoridad aduanera, cuyo formato se encuentra señalado en hoja adjunta, el cual debe sujetarse al procedimiento de tramitación que se indica.
+1.1.- El llenado del formulario Certificado Ingreso y Custodia de Mercancías en Tránsito, deberá ser efectuado por la empresa transportista o su agencia representante en Chile, a petición del interesado o consignatario de las mercancías.
+1.2.- La Aduana donde se encuentren depositadas las mercancías, una vez recibido el documento de certificación conteniendo la información requerida, deberá asignarle a éste un número correlativo anual de identificación, la fecha de emisión y firma del funcionario interviniente.
+1.3.- El Director o Administrador de Aduana podrá delegar la facultad de otorgar esta certificación en otro funcionario especialmente habilitado para cumplir dicha función.
+II.- Como consecuencia de lo anterior, agréganse las hojas que se adjuntan a la presente resolución al Anexo N° 91 del Compendio de Normas Aduaneras.
+III.- Estas instrucciones comenzarán a regir a contar del 15 de abril de 2010.
