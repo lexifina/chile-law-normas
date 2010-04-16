@@ -1,6 +1,6 @@
 # Resolución 4557 de 2005, Ministerio de Economía, publicado el 13 de enero de 2006
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=246230&idVersion=2006-01-13>
-- Date: 2006-01-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de enero de 2006 (2006-01-13); publicada en el Diario Oficial el 13 de enero de 2006, promulgada el 30 de diciembre de 2005)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=246230&idVersion=2010-04-16>
+- Date: 2010-04-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de abril de 2010 (2010-04-16))
 - Text layer: html
 - Units: full text (no article headings found)
