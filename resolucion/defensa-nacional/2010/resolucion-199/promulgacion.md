@@ -1,0 +1,1 @@
+Santiago, 31 de marzo de 2010.- Por el Sr. Subsecretario, Felipe García-Huidobro Correa, Subjefe Subsecrtaría para las FF.AA. (M).
