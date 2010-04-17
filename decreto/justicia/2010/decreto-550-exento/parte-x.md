@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo de Curacautín", la que podrá también usar el nombre de fantasía de "Cordecur", con domicilio en la provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de noviembre de 2008 y 17 de agosto de 2009, ambas otorgadas ante la Notario Público de Curacautín, doña María Elena Pezoa Contreras.
