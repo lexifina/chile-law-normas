@@ -1,0 +1,1 @@
+Acéptase con fecha 11 de marzo de 2010, la renuncia no voluntaria presentada por don Gonzalo García Pino al cargo de Subsecretario de Guerra, dispuesto por decreto supremo indicado en letra d) de Visto.
