@@ -1,0 +1,11 @@
+Téngase por aceptada, a contar desde la fecha que se señala, la Renuncia Voluntaria presentada por el funcionario que se indica.
+1.- Nombre : Martínez Fernández Rodrigo,
+Secretario Regional Ministerial de
+Educación Región del Bío Bío.
+RUT : 11.492.888-7
+Desde : 01.02.2009
+2.- Documento por el cual fue nombrado:
+Tipo de documento : Decreto supremo
+Nº y año : 134/2006
+Procedencia : Ministerio de Educación
+3.- Declárase que dicho funcionario no está sometido a Investigación Sumaria ni a Sumario Administrativo.
