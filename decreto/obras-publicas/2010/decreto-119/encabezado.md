@@ -1,0 +1,31 @@
+ADJUDICA CONTRATO DE CONCESIÓN PARA LA HABILITACIÓN, CONSERVACIÓN Y EXPLOTACIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "PROGRAMA DE CONCESIONES DE INFRAESTRUCTURA PENITENCIARIA GRUPO 2"
+Núm. 119.- Santiago, 2 de febrero de 2010.- Vistos:
+- El artículo 87 del DFL MOP Nº 850, de 1997, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos.
+- El D.S. MOP N° 900, de 1996, que fija el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas.
+- El D.S. MOP N° 956, de 1997, Reglamento de la Ley de Concesiones de Obras Públicas.
+- El Oficio Gab. Pres. Nº 342 de fecha 25 de Marzo de 2009, de su Excelencia la Presidenta de la República, mediante el cual se aprueba la ejecución de la obra pública fiscal denominada "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", por el sistema de concesiones.
+- El Oficio Ord. Nº 267 de fecha 23 de Marzo de 2009, del señor Ministro de Hacienda, mediante el cual se aprueban las Bases de Licitación y el Prospecto de Inversión del proyecto denominado "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", a ejecutar por el sistema de concesiones.
+- El Oficio Ord. Nº 533 de fecha 22 de Enero de 2009, del señor Ministro de Justicia, mediante el cual se aprueban las Bases de Licitación de la obra pública fiscal denominada "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2" a ejecutar por el sistema de concesiones.
+- El Convenio de Mandato para el "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", celebrado entre el Ministerio de Justicia y el Ministerio de Obras Públicas, de fecha 22 de Noviembre de 2007, aprobado por Decreto Exento MINJU N° 4727 de fecha 31 de diciembre de 2007.
+- Las Resoluciones DGOP N° 35 de 12 de febrero de 2008, N° 128 de 28 de abril de 2008, N° 211 de 4 de julio de 2008, N° 252 de 6 de agosto de 2008, N° 325 de 5 de septiembre de 2008, que aprueban respectivamente las Bases de Precalificación y las Circulares Aclaratorias N°s 1, 2, 3 y 4 del Registro Especial Internacional para el "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La publicación del llamado a Licitación Pública Internacional del proyecto denominado "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", efectuada en el Diario "El Mercurio" con fecha 29 de Marzo de 2009.
+- La publicación del llamado a Licitación Pública Internacional del proyecto denominado "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", efectuada en el Diario "El Mercurio de Antofagasta" con fecha 29 de Marzo de 2009.
+- La publicación del llamado a Licitación Pública Internacional del proyecto denominado "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", efectuada en el Diario "El Diario de Concepción" con fecha 29 de Marzo de 2009.
+- La publicación del llamado a Licitación Pública Internacional del proyecto denominado "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", efectuada en el Diario Oficial con fecha 6 de Abril de 2009.
+- La Resolución DGOP N° 136 de fecha 11 de junio de 2009, que aprueba las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2" y su Circular Aclaratoria N° 1.
+- La Resolución DGOP Nº 183 de fecha 22 de julio de 2009, que aprueba la Circular Aclaratoria Nº 2 de las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La Resolución DGOP Nº 236 de fecha 07 de septiembre de 2009, que aprueba las Circulares Aclaratorias Nº 3 y N° 4 de las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La Resolución DGOP N° 259 de fecha 13 de octubre de 2009, que aprueba la Circular Aclaratoria N° 5 de las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La Resolución DGOP N° 5003 (Exenta) de fecha 28 de octubre de 2009, que aprueba las Circulares Aclaratorias N° 6 y N° 7 de las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La Resolución DGOP N° 297 de fecha 18 de noviembre de 2009, que aprueba la Circular Aclaratoria N°8 de las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La Resolución DGOP N° 324 de fecha 2 de diciembre de 2009, que aprueba la Circular Aclaratoria N° 9 de las Bases de Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- La Resolución DGOP (Exenta) N° 4694, de fecha 21 de Noviembre de 2008, que acepta la solicitud de inscripción y precalifica en el Registro Especial Internacional para la Licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2", a la empresa "SODEXHO CHILE S.A.".
+- El Acta de Recepción de Ofertas y Apertura de Ofertas Técnicas de fecha 23 de diciembre de 2009 en la licitación del "Programa de Concesiones de Infraestructura Penitenciaria Grupo 2".
+- El Oficio Ord. DGOP Nº 33 de fecha 11 de enero de 2010, mediante el cual la Sra. Directora General de Obras Públicas solicitó al Licitante "SODEXHO CHILE S.A.", las aclaraciones y rectificaciones que se indicaron; y la carta de respuesta del Licitante, ingresada en la Oficina de Partes, con fecha 12 de enero de 2010.
+- El Acta de Evaluación de las Ofertas Técnicas de fecha 13 de enero de 2010.
+- El Acta de Apertura de las Ofertas Económicas de fecha 14 de enero de 2010.
+- El Acta de Calificación de las Ofertas Económicas de fecha 15 de enero de 2010.
+- El Ord. 552 de fecha 21 de enero de 2010, mediante el cual el Sr. Ministro de Justicia informa la conformidad con el Acta de Calificación de la Oferta Económica.
+- El Acta de Adjudicación de la Sra. Directora General de Obras Públicas de fecha 22 de enero de 2009.
+- La Resolución Nº 1600 de 2008 de la Contraloría General de la República que Fija Normas Sobre Exención del Trámite de Toma de Razón.
+Decreto:
