@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia presentada por don Sergio Granados Aguilar, R.U.T. Nº 6.221.645-K, al cargo de Director de Presupuestos, grado 1Bº de la Escala Única de Sueldos de la Secretaría y Administración General del Ministerio de Hacienda.
