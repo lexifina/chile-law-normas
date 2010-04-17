@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por don Jorge Andrés Frei Toledo, RUN Nº 11.833.778-6, al cargo de Subsecretario de Justicia, Grado Cº de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
