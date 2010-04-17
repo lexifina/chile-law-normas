@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Marcio Villouta Alvarado, RUT Nº 13.002.801-2, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la XI Región , en el Grado 5° de la E.U.S, en la ciudad de Coyhaique, a contar del 1 de marzo de 2010.
+2.- Se establece que el señor Villouta Alvarado no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
