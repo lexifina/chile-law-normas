@@ -1,0 +1,4 @@
+NOMBRA SUBSECRETARIA DE JUSTICIA A DOÑA PATRICIA CAROLINA ROSARIO PÉREZ GOLDBERG
+Santiago, 11 de marzo de 2010.- Hoy se decretó lo que sigue:
+Núm. 291.- Vistos: Lo dispuesto en el artículo 32 Nº 7, decreto Nº 100, de 2005, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; en los artículos 7, 12, 13, 16 y 87, letra e), del D.F.L. Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el decreto ley Nº 3.346, de 1980, que fija el texto de la Ley Orgánica del Ministerio de Justicia; en el decreto Nº 1.597, de 1980, Reglamento Orgánico del Ministerio de Justicia y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
