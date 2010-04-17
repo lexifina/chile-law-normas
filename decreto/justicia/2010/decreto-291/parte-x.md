@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del día 11 de marzo de 2010, a doña Patricia Carolina Rosario Pérez Goldberg, RUN Nº 12.102.886-7, en el cargo de Subsecretaria de Justicia, Grado Cº de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
+2.- La Sra. Patricia Carolina Rosario Pérez Goldberg conservará la propiedad de su cargo de Planta, Profesional, Grado 7º de la escala de sueldos de la Defensoría Penal Pública y optará por las remuneraciones asignadas al cargo de Subsecretaria de Justicia, Grado Cº de la E.U.S., de esta Secretaría de Estado.
+3.- Por razones de buen servicio doña Patricia Carolina Pérez Goldberg, asumirá sus funciones el día 11 de marzo de 2010.
