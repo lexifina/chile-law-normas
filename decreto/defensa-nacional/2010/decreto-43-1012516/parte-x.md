@@ -1,0 +1,1 @@
+Acéptase la renuncia a contar desde el 31 de marzo del 2010, a su cargo de Director de Previsión (Grado 3), de la E.U.S., de la Dirección de Previsión de Carabineros de Chile, presentada por el señor General Inspector (R) de Carabineros don Juan Ronaldo Donati Pino (RUN Nº 5.570.473-2).
