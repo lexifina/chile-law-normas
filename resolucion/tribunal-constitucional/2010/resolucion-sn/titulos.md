@@ -1,0 +1,2 @@
+Transparencia activa
+Transparencia pasiva
