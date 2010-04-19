@@ -1,0 +1,7 @@
+MODIFICA DECRETOS Nºs 115 Y 116, DE 2007, QUE RESPECTIVAMENTE FIJAN LOS ESTABLECIMIENTOS URBANOS Y RURALES DE DESEMPEÑO DIFÍCIL DE ATENCIÓN PRIMARIA DE SALUD
+Núm. 3.- Santiago, 19 de febrero de 2010.- Visto: Lo dispuesto en los artículos 28, 29 y 30 de la ley Nº 19.378; en los artículos 77, 79, 80 y 81 del Reglamento de Carrera Funcionaria del Personal Regido por el Estatuto de Atención Primaria de Salud Municipal, contenido en el decreto Nº 1.889, de 1995, del Ministerio de Salud; en los artículos 4º y 7º del DFL Nº 1, de 2005, del Ministerio de Salud, y teniendo presente las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República, y
+Considerando:
+- La necesidad de reconocer el derecho a recibir asignación de desempeño difícil de los nuevos establecimientos de atención primaria de salud rural que han entrado en funciones durante el año 2009.
+- Que la ley 19.378 reconoce a todos los Servicios de Atención Primaria de Urgencia, SAPU, el derecho a recibir asignación de desempeño difícil en la medida que sus dotaciones no sobrepasen el 5% del total nacional de las dotaciones de los establecimientos de atención primaria del país; por lo que corresponde reconocer este derecho a los nuevos SAPU establecidos durante 2009.
+- Que el total nacional de horas de atención primaria durante el año 2010 asciende a 1.751.662; el total nacional de horas urbanas es de 1.208.111; el de horas de SAPU urbanas es de 59.435; el total nacional de horas rurales es de 479.322 y el de horas de SAPU rurales es de 4.794,
+Decreto:
