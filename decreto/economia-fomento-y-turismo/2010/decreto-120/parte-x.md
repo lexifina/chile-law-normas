@@ -1,0 +1,1 @@
+Nómbrase en el carácter de titular y a contar del 11 de marzo de 2010, a don Hernán Cheyre Valenzuela (Cédula de Identidad Nº 6.375.408-0), en el cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción, quien por razones de buen servicio, deberá asumir sus funciones sin esperar la total tramitación de este decreto.
