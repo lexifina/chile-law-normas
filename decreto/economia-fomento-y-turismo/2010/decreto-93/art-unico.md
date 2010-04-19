@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 11 de marzo del año 2010, la renuncia voluntaria de don Carlos Álvarez Voullieme al cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
