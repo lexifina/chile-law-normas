@@ -1,0 +1,1 @@
+1.- Acéptase a contar del 11 de marzo de 2010, la renuncia voluntaria presentada por el señor Eduardo Gonzalo Arenas Valverde, (RUN Nº 6.409.413-0), al cargo de Director General Administrativo, con rango de Embajador grado 03 de la E.U.S. de la Planta de Secretaría y Administración General, del Ministerio de Relaciones Exteriores.
