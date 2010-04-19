@@ -1,6 +1,6 @@
 1.- Promúlgase la Segunda Modificación al Plan Regulador Comunal de Padre Hurtado, denominada "2ª Modificación del Plan Regulador de Padre Hurtado, Prórroga de Utilidad Pública a Vialidad Estructurante MPRCPH-2".
 2.- El texto que se transcribe es el siguiente:
-Artículo único: Modifíquese el Plan Regulador Comunal de Padre Hurtado, aprobado por resolución Nº 92/04, de la SEREMI de Vivienda y Urbanismo, fecha 13.09.2004 , GORE, publicada en el Diario Oficial el 04.02.2005, en el sentido de prorrogar las afectaciones a utilidad pública de tramos de vías colectoras, aprobar la memoria explicativa y el plano anexo a la memoria explicativa PRCPH-02-A en este acto.
+Artículo único: Modifíquese el Plan Regulador Comunal de Padre Hurtado, aprobado por resolución Nº 92/04, de la SEREMI de Vivienda y Urbanismo, fecha 13.09.2004, GORE, publicada en el Diario Oficial el 04.02.2005, en el sentido de prorrogar las afectaciones a utilidad pública de tramos de vías colectoras, aprobar la memoria explicativa y el plano anexo a la memoria explicativa PRCPH-02-A en este acto.
 1.- Prorróguese por 5 años, la afectación a utilidad pública de los siguientes tramos de las vías colectoras de la comuna, que se señalan en el artículo 5.1.6 letra c) de la Ordenanza Local:
 Los tramos de vías colectoras, antes señaladas, se encuentran graficados en el plano indicativo anexo a la memoria explicativa.
 2. Agregáse al artículo 5.1.6 de la Ordenanza Local, a continuación del cuadro Vialidad Estructurante Comunal, lo que sigue:
