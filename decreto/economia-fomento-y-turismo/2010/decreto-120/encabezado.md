@@ -1,0 +1,3 @@
+NOMBRA A DON HERNÁN CHEYRE VALENZUELA VICEPRESIDENTE EJECUTIVO DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN
+Núm. 120.- Santiago, 11 de marzo de 2010.- Vistos: Lo dispuesto en el artículo 32 Nº 10, de la Constitución Política de la República de Chile, en los artículos 4º, 7º, 14º y 16º del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda; en el decreto con fuerza de ley Nº 211, de 1960 del Ministerio de Hacienda; en el decreto Nº 93, de 2010, del Ministerio de Economía, Fomento y Turismo y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
