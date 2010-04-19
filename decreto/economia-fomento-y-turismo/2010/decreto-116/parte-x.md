@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 11 de marzo de 2010, presentada por don Jean-Jacques Duhart Saurel, Cédula Nacional de Identidad número 8.464.851-5, al cargo de Subsecretario de Economía y Empresas de Menor Tamaño.
+Déjase constancia que don Jean-Jacques Duhart Saurel, al momento de presentar su renuncia, no se encuentra sometido a investigación sumaria, ni a sumario administrativo alguno.
