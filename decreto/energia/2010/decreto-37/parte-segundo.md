@@ -1,0 +1,1 @@
+Artículo segundo: Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria presentada por don Rodrigo Iglesias Acuña, RUT Nº 8.510.167-6, ingeniero civil de industrias, al cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, cargo en el que fue designado por decreto Nº 235 de 12 de diciembre de 2006, del Ministerio de Minería.
