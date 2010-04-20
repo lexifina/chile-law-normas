@@ -1,0 +1,9 @@
+Por resolución exenta Nº 1.333, de 15 de abril de 2010, de esta Subsecretaría, autorízase a PESCA CHILE S.A. para sustituir las naves fábrica "Pedrosa" y "Magalanes III" por la nave fábrica "Saint Pierre", cuyas características náuticas son las siguientes:
+Matrícula 3059.
+Eslora de arqueo 45,55 m.
+T.R.G. (Nacional) 1416,00.
+Manga 13,00 m.
+Arte de pesca Palangre.
+Fíjase como zona de operación de la nave reemplazante, individualizada precedentemente, las áreas marítimas que a continuación se indica, donde podrá capturar, con palangre, los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre los paralelos 47° y 57° L.S., en aguas exteriores, hasta el límite correspondiente a la línea imaginaria trazada a una distancia de 80 millas marinas medidas desde las líneas de base rectas: Merluza del sur; b) En el área marítima comprendida entre los paralelos 47° y 57° L.S., en aguas exteriores, hasta el límite correspondiente a la línea imaginaria trazada a una distancia de 80 millas marinas medidas desde las líneas de base rectas: Congrio dorado.
+Autorízase a Pesca Chile S.A. para ampliar actividades pesqueras extractivas con la nave "Saint Pierre" en el área marítima comprendida entre los paralelos 47° y 57° L.S., en aguas exteriores, hasta el límite correspondiente a la línea imaginaria trazada a una distancia de 80 millas marinas medidas desde las líneas de base rectas, donde podrá capturar con palangre, en calidad de fauna acompañante de Merluza del sur y Congrio dorado, los siguientes recursos hidrobiológicos: Brótula, Cojinoba del sur, Cojinoba moteada, Cabrilla, Chancharro, Pulpo, Calamar, Reineta, Raya, Raya volantín, Jibia.
+Déjase sin efecto las resoluciones exentas Nº 64 de 1996 , Nº 1.236 de 1992 , Nº 1.874 , Nº 2.553 y Nº 3.587 todas de 2004, Nº 396 , Nº 1.993 y Nº 1.994 todas de 2005, Nº 1.940 y 1.945 ambas de 2007, de esta Subsecretaría de Pesca.
