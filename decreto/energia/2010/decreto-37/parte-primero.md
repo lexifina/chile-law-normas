@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria presentada por doña Mariana Paz Soto Espinosa, RUT Nº 12.240.551-6, abogado, al cargo de Subsecretaria de Energía, cargo en el que fue designada por decreto Nº 1 del 1º de febrero de 2010, del Ministerio de Energía.
