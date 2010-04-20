@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.874, de 8 de julio de 2004 de esta Subsecretaría, modifícase el numeral 2º de la resolución Nº 64 de 1986, modificada mediante resolución Nº 1.236 de 1992, ambas de esta Subsecretaría, que autorizó a PESCA CHILE S.A., para desarrollar las actividades pesqueras con la nave "Pedrosa", en el sentido de actualizar la siguiente característica náutica de la nave:
-Eslora de arqueo 40.80 m.
