@@ -1,0 +1,1 @@
+Desígnase a contar del 11 de marzo de 2010 a doña Jimena Eliana Bronfman Crenovich, RUT Nº4.709.492-5, en el cargo de Subsecretaria de Energía, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
