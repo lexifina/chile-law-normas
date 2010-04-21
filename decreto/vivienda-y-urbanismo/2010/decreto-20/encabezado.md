@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DE DON OSVALDO HUGO ARENAS MEDINA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE VIVIENDA Y URBANISMO REGIÓN DEL BÍO BÍO
+Santiago, 10 de marzo de 2010.- Hoy se decretó lo que sigue:
+Núm. 20.- Visto: Lo dispuesto en el artículo 148º del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; la ley Nº 19.179; el DFL Nº 1-19.175 que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; el DS Nº 59, (V. y U.) de 2009; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y la renuncia no voluntaria que se adjunta,
+Decreto:
