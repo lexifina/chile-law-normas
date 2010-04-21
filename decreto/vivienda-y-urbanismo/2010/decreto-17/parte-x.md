@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 2010, la renuncia no voluntaria presentada por don Miguel Fernando Toledo Alegría, RUN 9.966.916-0, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 3 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Valparaíso.
