@@ -1,0 +1,1 @@
+Acéptase a contar del 11 de marzo de 2010, la renuncia no voluntaria presentada por doña Morin Edith Contreras Concha, RUN 8.952.335-4, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región del Libertador Bernardo O'Higgins.
