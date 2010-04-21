@@ -1,0 +1,2 @@
+1. Autorízase al vehículo del Instituto de Previsión Social, singularizado en el Considerado Nº 2, del presente decreto, para eximirse de la obligación de portar el distintivo fiscal a que se refiere el artículo 3º, del D.L. Nº 799, de 1974, y circular los días sábado, domingo y festivos, sin restricción de horario.
+2. Dispónese que el Instituto de Previsión Social deberá dar estricto cumplimiento a las obligaciones que sobre la materia establecen las obligaciones legales y reglamentarias que se citan en los Vistos, del presente decreto.
