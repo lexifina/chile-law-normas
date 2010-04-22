@@ -1,0 +1,4 @@
+1º.- Modifícase resolución exenta Nº 4.581 (V. y U.), del 1 de julio de 2009 que aprueba el nuevo "Listado Oficial de Soluciones Constructivas para Aislamiento Acústico" en el sentido de modificar actualización de Listado, de acuerdo a las siguientes fechas:
+"Publicación edición Nº 010: hasta el 30 de junio de 2010"
+"Fecha límite de recepción de soluciones: 15 de mayo de 2010"
+2º.- Publíquese el Listado con la modificación que se aprueba en el número 1 de esta resolución en la página Web del Ministerio de Vivienda y Urbanismo (www.minvu.cl), y manténganse ejemplares de éste a disposición de los interesados en el Departamento de Tecnologías de la Construcción, en el Centro de Documentación o Biblioteca del Sistema Integrado de Atención al Ciudadano y en la Oficina de Partes del Ministerio de Vivienda y Urbanismo.
