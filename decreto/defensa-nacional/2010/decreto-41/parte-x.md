@@ -1,0 +1,1 @@
+Nómbrase, a contar desde el 11 de marzo de 2010, a doña Carol Cecilia Bown Sepúlveda (RUN Nº 9.906.326-2), en el cargo de Subsecretaria de Carabineros del Ministerio de Defensa Nacional, quien asumirá sus funciones de inmediato en la fecha indicada, por razones de buen servicio.
