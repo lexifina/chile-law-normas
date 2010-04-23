@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese por cuenta de la entidad interesada.- Por orden de la Presidenta de la República, Marigen Hornkohl Venegas, Ministra de Agricultura.- Andrés Velasco Brañes, Ministro de Hacienda.- Mariano Fernández Amunátegui, Ministro de Relaciones Exteriores.- Santiago González Larraín, Ministro de Minería.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Álvaro Cruzat O., Subsecretario de Agricultura.
