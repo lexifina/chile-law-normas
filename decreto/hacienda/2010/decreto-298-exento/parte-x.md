@@ -1,0 +1,1 @@
+Modifícase el decreto exento de Hacienda Nº 227, de 25 de febrero de 2010, en el sentido de establecer que el funcionamiento de la Feria Internacional "FILAN 2010" a que se refiere dicho decreto, será desde el 23 de abril al 2 de mayo de 2010, ambas fechas inclusive, y no aquellas fechas que se indican en el aludido decreto.
