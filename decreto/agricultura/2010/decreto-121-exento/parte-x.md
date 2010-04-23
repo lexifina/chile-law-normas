@@ -1,0 +1,2 @@
+1.- Declárase oficial la XXXV Feria Internacional Agrícola, Industrial, Minera y Artesanal de Los Andes, FILAN 2010, de la Región de Valparaíso, organizada por la Asociación Gremial de Comerciantes e Industriales de Los Andes, que tendrá lugar en la ciudad de Los Andes desde el 23 de abril al 2 de mayo de 2010, ambas fechas inclusive.
+2.- Se deja constancia que la exposición a que se refiere este decreto gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
