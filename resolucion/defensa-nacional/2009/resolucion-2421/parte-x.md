@@ -1,0 +1,2 @@
+Modifícase el D.S. Nº 395, de fecha 12 de junio de 1991, que otorgó Concesión de Acuicultura y autoriza transferir a su actual titular Marine Harvest Chile S.A. por resolución Nº 1.439 de fecha 27 de octubre de 1992, ambos del Ministerio de Defensa Nacional, Subsecretaria de Marina, en el siguiente sentido:
+"El concesionario deberá dar cabal cumplimiento al Proyecto Técnico y Cronograma de Actividades, aprobado por resoluciones exentas Nºs 679 y 680, ambas de fecha 27 de febrero de 2004, ambas del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Pesca."
