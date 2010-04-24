@@ -1,0 +1,8 @@
+TRANSFIERE INMUEBLE QUE INDICA AL INSTITUTO NACIONAL DE DEPORTES DE CHILE
+Núm. 88.- Santiago, 25 de febrero de 2010.- Visto:
+a) Lo dispuesto en el artículo 26, letra a) de la Ley Nº 19.712, "Ley del Deporte".
+b) El D.L. Nº 1.939, de 1977.
+c) La resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+d) El Informe Favorable de la Sra. Ministra de Bienes Nacionales en Oficio ORD.GABM.Nº 1021, de 18.Nov.2009.
+Considerando: Que el Instituto Nacional de Deportes de Chile, es un Servicio público funcionalmente descentralizado, dotado de personalidad jurídica y patrimonio propio, y que es el sucesor legal de la Dirección General de Deportes y Recreación (DIGEDER), en sus activos y pasivos,
+Decreto:
