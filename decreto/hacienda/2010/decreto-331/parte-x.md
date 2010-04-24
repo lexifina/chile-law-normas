@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 15 de marzo de 2010, la renuncia presentada por don Gustavo Eduardo Arriagada Morales, R.U.T. Nº 6.976.508-4, al cargo de Superintendente de Bancos e Instituciones Financieras.
