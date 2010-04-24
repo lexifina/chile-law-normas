@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de marzo de 2010, la renuncia presentada por doña Sandra Ibáñez Hinojosa, R.U.T. Nº 10.992.216-1, al cargo de Directivo de la Planta de Directivos grado 4º de la Escala Única de la Secretaría y Administración General del Ministerio de Hacienda, destinada en la VIII Región del Bío-Bío como Secretario Regional Ministerial de Hacienda.
