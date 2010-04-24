@@ -1,0 +1,2 @@
+1.- Invalídase el Concurso Interno convocado a través de la resolución exenta Nº 272/38, de 12 de enero de 2010, de este Ministerio, publicada en el Diario Oficial el 1 de febrero del presente año, para proveer cargos de Jefes de Departamentos Grados 5º y 6º de la Planta Directiva del Ministerio Secretaría General de Gobierno, de acuerdo a lo señalado en la parte considerativa de la presente resolución exenta.
+2.- Publíquese esta resolución exenta en el Diario Oficial y en la página web del Ministerio, para dar cumplimiento a lo dispuesto, en derecho.
