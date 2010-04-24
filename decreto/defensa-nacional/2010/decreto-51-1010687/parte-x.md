@@ -8,4 +8,5 @@
 8. Suprímase las Autoridades Fiscalizadoras Nros. 03 Putre, 08 La Granja, 30 Estación Central, 024 La Reina, 031 La Cisterna, 074 Nueva Imperial, 075 Pitrufquén y 082 Maullín; asimismo cesa la Oficina adelantada Retén Robinson Crusoe.
 Créase la Oficina adelantada Conchalí correspondiéndole las Comunas de Conchalí, Recoleta, Huechuraba, Renca, Independencia y Quilicura, la que dependerá de la Autoridad Fiscalizadora Nº028.
 Los cambios antes indicados, deberán efectuarse con fecha 03 de marzo del año 2010.
-9. Déjase sin efecto el decreto exento MDN.SSG.Depto.III Nº855, de 16.Oct.2007 y sus modificaciones posteriores señaladas en la letra d) de Visto.
+9. Las misiones, responsabilidades y facultades del Regimiento Logístico del Ejército Nº 2 "Arsenales de Guerra", en lo que a la Ley Nº 17.798 se refiere, serán transferidas al "Depósito General de Armas", dependiente de Carabineros de Chile, en la Región Metropolitana, el primer semestre del año 2010.
+10. Déjase sin efecto el decreto exento MDN.SSG.Depto.III Nº855, de 16.Oct.2007 y sus modificaciones posteriores señaladas en la letra d) de Visto.
