@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. Verónica Wall Ziegler, RUN 7.597.293-8, en el cargo de Directora del Servicio de Salud Osorno, grado 2º EUS y con 55% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un perÍodo improrrogable de un año, a contar del 1º de diciembre de 2009.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que la Dra. Wall Ziegler conserva los cargos de Subdirector Médico Gr. 3 EUS y de Directora de Atención Primaria Gr. 5 EUS del Servicio de Salud Osorno, que sirve en calidad de titular.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Osorno.
