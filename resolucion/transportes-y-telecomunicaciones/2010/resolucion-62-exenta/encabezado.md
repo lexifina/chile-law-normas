@@ -1,0 +1,8 @@
+INCORPORA VÍAS PARA LA CIRCULACIÓN DE VEHÍCULOS DE LOCOMOCIÓN COLECTIVA EN LA CIUDAD DE PENCO Y DEJA SIN EFECTO RESOLUCIÓN EXENTA QUE INDICA
+Núm. 62 exenta.- Concepción, 7 de abril de 2010.- Visto: El artículo 3º de la Ley Nº 18.696; la resolución Nº 36/91, complementada por la resolución Nº 10/92, ambas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; los Ords. Nº 2711/09, Nº 3317/09 y Nº 188/10 de esta Secretaría Regional; Ords. Nº 01036/09, Nº 01163/09 y Nº 156/10 de la I. Municipalidad de Penco; el Ord. Nº 1372/09 de la Prefectura de Carabineros Concepción; cartas de empresa Vía Costasabín S.A. de fechas 7 de septiembre de 2009 y 16 de septiembre de 2009, las que solicitan de creación de nuevo servicio-línea de taxis colectivos para la comuna de Penco-Lirquén, y demás normativa aplicable.
+Considerando:
+1. Que existen servicios de transportes públicos interesados en hacer uso de las vías singularizadas en la parte resolutiva de este instrumento.
+2. Que el artículo 11º del D.S. 212 de 1992 de este Ministerio establece que "Los trazados de los servicios de locomoción colectiva deberán considerar sólo vías autorizadas por el Ministerio de Transportes y Telecomunicaciones."
+3. Que esta Secretaría Regional ha considerado conveniente, conforme a los antecedentes, autorizar para el transporte público las vías que a continuación se singularizan.
+4. Que, por razones administrativas no se tramitó la resolución exenta Nº 353 de fecha 16 de diciembre de 2009, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Bío Bío, por lo que procede dejarla sin efecto.
+Resuelvo:
