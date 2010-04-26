@@ -1,0 +1,1 @@
+Artículo Primero.- Los generadores de lodos de instalaciones que se encuentren en operación al momento de entrada en vigencia del presente decreto, tendrán un plazo de seis meses para presentar ante la Autoridad Sanitaria competente un Proyecto de Ingeniería, conforme lo dispuesto en el artículo 9°.

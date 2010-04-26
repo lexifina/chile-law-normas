@@ -1,0 +1,1 @@
+Artículo Segundo.- Salvo casos especiales calificados por la Autoridad Sanitaria, mediante resolución fundada, los generadores de lodos de instalaciones que se encuentren en operación al momento de entrada en vigencia del presente decreto, tendrán el plazo de un año para dar cumplimiento a todas las obligaciones que emanan del reglamento.
