@@ -1,0 +1,2 @@
+I.- Modifícase la resolución 888, de fecha 16 de marzo de 2004, del Ministerio de Defensa Nacional, Subsecretaría de Marina , en el sentido de reemplazar el párrafo 4.- por el siguiente:
+"4.- El concesionario deberá dar cabal cumplimiento al Proyecto Técnico y Cronograma de Actividades, aprobado por resolución exenta 176, de fecha 20 de enero de 2004 y modificada por la resolución exenta 2552, de fecha 30 de septiembre de 2008, ambas del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Pesca."
