@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 11 de marzo de 2010, como Ministro del Interior, a don Rodrigo Javier Hinzpeter Kirberg (7.016.591-0), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
