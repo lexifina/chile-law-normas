@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Kom Keyuhallin", que podrá usar también el nombre de "O.N.G. Kom Keyuhallin", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de diciembre de 2006 y 30 de marzo de 2009, otorgadas ante los Notarios Públicos, de Villarrica, don Daniel V. Mondaca Pedrero, la primera, y de Temuco, don Juan Antonio Loyola Opazo, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
