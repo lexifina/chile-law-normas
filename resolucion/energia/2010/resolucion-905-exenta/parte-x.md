@@ -1,0 +1,5 @@
+1° Apruébase el procedimiento de Excepción, indicado en el Anexo N°1 de la presente Resolución, para la ejecución y energización de las instalaciones interiores eléctricas de viviendas de uso habitacional nuevas de emergencia y viviendas de uso habitacional existentes dañadas por el terremoto que afectó a las regiones de Valparaíso, del Libertador General Bernardo O'Higgins, del Maule, del Bío-Bío, de la Araucanía y de la Región Metropolitana.
+La aplicación de dicho procedimiento deberá entenderse, sin perjuicio de que exista el respectivo contrato de suministro, debidamente firmado entre las partes, así como también las autorizaciones correspondientes para el uso de los terrenos de que se trate.
+2º La Superintendencia fiscalizará y supervisará el correcto y oportuno cumplimiento y aplicación del presente procedimiento.
+3º Las disposiciones de la presente Resolución entrarán en vigencia a partir de su fecha de emisión y terminarán su vigencia el 30 de Septiembre del 2010.
+4° La presente Resolución dejará sin efecto la Resolución Exenta Nº 649, de fecha 26.03.2010, de esta Superintendencia.
