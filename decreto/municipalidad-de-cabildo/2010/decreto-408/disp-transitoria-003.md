@@ -1,0 +1,1 @@
+Tercero: Información y participación ciudadana: Durante el primer semestre del año 2010, la municipalidad procederá a dictar una campaña de difusión y educación respecto de la aplicación de la presente Ordenanza.
