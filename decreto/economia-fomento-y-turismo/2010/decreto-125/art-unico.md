@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 1 de abril del año 2010, la renuncia voluntaria presentada por don Enrique Vergara Vial al cargo de Fiscal Nacional Económico en la Fiscalía Nacional Económica.
