@@ -1,0 +1,2 @@
+Artículo único: A contar de la fecha de publicación de la presente resolución en el Diario Oficial, modifíquese la resolución indicada en el literal c) de los Vistos, en el sentido de dejar sin efecto en lo sucesivo todo lo relativo al establecimiento, existencia y funcionamiento del Comité Técnico de Portabilidad y a las atribuciones que se le hayan asignado a partir de su creación.
+Asimismo, déjese sin efecto la resolución individualizada en el literal d) de los Vistos.
