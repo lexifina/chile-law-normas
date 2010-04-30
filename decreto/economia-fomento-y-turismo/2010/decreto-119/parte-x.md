@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo del presente año, a don Pablo Alberto Galilea Carrillo, Cédula Nacional de Identidad Número 07.726.389-6, como Subsecretario de Pesca, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
