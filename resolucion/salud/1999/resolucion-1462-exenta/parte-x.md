@@ -507,6 +507,9 @@ Producto Riñón pollo
 LMR 400µg/kg
 Producto Grasa pollo
 LMR 400µg/kg
+Producto Músculo Peces
+LMR con piel
+200 ug/kg
 31. Espectinomicina
 Producto Músculo bovino
 LMR 500µg/kg
@@ -699,6 +702,9 @@ Producto Grasa pollo
 LMR 1.000µg/kg
 Producto Músculo trucha
 LMR 500µg/kg
+Producto Músculo Peces
+LMR con piel
+600 ug/kg
 37. Furazolidona
 Producto Músculo porcino
 LMR no detectable
@@ -966,6 +972,9 @@ Producto Músculo Salmones, truchas
 LMR 100µg/kg
 Producto Huevo Gallina
 LMR 200µg/kg
+Producto Músculo Peces
+LMR con piel
+100 ug/kg
 50. Sarafloxacin
 Producto Músculo pollo
 LMR 10µg/kg
@@ -995,6 +1004,7 @@ LMR 100µg/kg
 Producto Leche toda especie
 LMR 25µg/kg
 (1) Suma de todas las sulfonamidas
+Nota.- En el caso de los peces se considerará músculo con piel.
 52. Tiabendazol
 Producto Músculo bovino
 LMR 100µg/kg
@@ -1203,12 +1213,25 @@ Producto Hígado ovino
 LMR 20µg/kg
 Producto Riñón ovino
 LMR 20µg/kg
+60.- Acido Oxolínico:
+Producto Músculo con piel Peces
+LMR 100 ug/kg
+61.- Florfenicol:
+Producto Músculo con piel Peces
+LMR 1.000 ug/kg
+62.- Benzoato de Emamectina:
+Producto Músculo con piel Peces
+LMR 100 ug/kg
 63.- Verde de Malaquita
 Producto Carne y demás Salmón y demás
 tejidos peces cultivados
 comestibles
 LMR Cero
-64.- Verde Leuco Malaquita
-Producto Carne y demás tejidos Salmón y demás
-comestibles peces cultivados
-LMR Cero
+65.- Diflubenzurón
+Producto Músculo con Salmón y demás
+piel peces cultivados
+LMR 1000µg/kg
+66.- Teflubenzurón
+Producto Músculo con Salmón y demás
+piel peces cultivados
+LMR 500µg/kg
