@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar desde el 15 de marzo de 2010, a don Carlos Budnevich Le-fort, RUT Nº 8.465.068-4, en el cargo de Superintendente de Bancos e Instituciones Financieras.
+El señor Carlos Budnevich Le-Fort, por razones impostergables de buen servicio, deberá asumir en la fecha que se señala las funciones del cargo en que se le nombra, sin esperar la total tramitación de este decreto.
+2.- Impútese el gasto que origina el presente decreto al presupuesto vigente de la Superintendencia de Bancos e Instituciones Financieras: Partida 08, Capítulo 11, Programa 01, Subtítulo 21, Ítem 01, Asignación 001.
