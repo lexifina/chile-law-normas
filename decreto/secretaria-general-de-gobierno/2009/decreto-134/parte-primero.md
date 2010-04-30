@@ -1,0 +1,1 @@
+Primero: Modifíquese el decreto 98 del 26 de mayo del 2009 en su parte decreto agregándose dos nuevos nombramientos para el Consejo Nacional de Deportes de acuerdo a lo establecido en la Ley del Deporte en su artículo 15 letra b).
