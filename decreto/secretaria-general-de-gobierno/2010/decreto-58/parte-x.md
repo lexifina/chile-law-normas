@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria de doña Marcela Jesús del Carmen González Herrera, RUT: 11.645.805-5, al cargo de Directora Nacional del Instituto Nacional de Deportes de Chile, Grado 1-C.
