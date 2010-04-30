@@ -1,0 +1,2 @@
+1º.- Modifícase la resolución Nº1.462 de 1999, del Ministerio de Salud , publicada en el Diario Oficial del 4 de octubre de 1999, que fija límites máximos de residuos en medicamentos veterinarios, en alimentos destinados al consumo humano, agregándose a continuación de la nómina incluida en su Nº6, los siguientes:
+2º.- La presente resolución comenzará a regir a contar de los seis meses siguientes a su publicación en el Diario Oficial.
