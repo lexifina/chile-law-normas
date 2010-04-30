@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia presentada por doña María Olivia Recart Herrera, RUT Nº 9.568.435-1, al cargo de Subsecretaria de Hacienda, del Escalafón Autoridades de Gobierno, grado Cº de la Escala Única de Sueldos de la Secretaría y Administración General del Ministerio de Hacienda.
