@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase a contar del 1º de abril de 2010 a don William Alejandro Díaz Román, cédula nacional de identidad Nº 9.403.893-6, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería - ENAMI, quien por razones de buen servicio asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
