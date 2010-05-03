@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el decreto exento N° 799, de 2008, del Ministerio del Interior, en el sentido que se deja sin efecto la autorización para que el vehículo asignado al Gobernador Provincial del Tamarugal, placa patente BGTY.43-3, circule sin el disco fiscal al que se refiere el artículo 3° del decreto ley N° 799, de 1974.
