@@ -1,0 +1,1 @@
+Artículo segundo: Dispónese que el vehículo indicado podrá ser conducido indistintamente por cualquier conductor autorizado por el Ministerio del Interior, debiendo éste ser guardado al término de la jornada diaria en aquellos estacionamientos dispuestos en la resolución exenta Nº 5.688, de 2008, del Ministerio del Interior.
