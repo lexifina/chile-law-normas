@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO QUE INDICA Y DESIGNA VICEPRESIDENTE EJECUTIVO DE LA EMPRESA NACIONAL DE MINERÍA A DON WILLIAM ALEJANDRO DÍAZ ROMÁN
+Núm. 46.- Santiago, 30 de marzo de 2010.- Visto: La carta de renuncia voluntaria de fecha 30 de marzo de 2010 presentada por don Jaime Pérez de Arce Araya al cargo de Vicepresidente Ejecutivo de ENAMI; lo dispuesto en los artículos 18 y 19 del decreto con fuerza de ley Nº 153, de 1960, del Ministerio de Hacienda, y sus modificaciones posteriores, el artículo 32 número 10 de la Constitución Política de la República; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en uso de las facultades que me confiere la ley,
+Decreto:

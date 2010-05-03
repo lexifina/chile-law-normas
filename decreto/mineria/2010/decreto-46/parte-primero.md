@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar del 1º de abril de 2010 la renuncia voluntaria presentada por don Jaime Rubén Pérez de Arce Araya, cédula nacional de identidad Nº 7.547.546-2, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería - ENAMI, en el que fue designado por decreto supremo Nº 55, de 20 de marzo de 2007, del Ministerio de Minería.
