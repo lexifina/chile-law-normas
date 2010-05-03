@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO EN LOS TÉRMINOS QUE SEÑALA
+Santiago, 25 de marzo de 2010.- Hoy se decretó lo que sigue:
+Núm. 967 exento.- Visto: Los memorandum Nºs. 059 y 086, de 12 de marzo y 1º de abril de 2010, de la señora Jefe de Servicios Generales y Jefe de la División de Administración y Finanzas, ambos del Ministerio del Interior; lo dispuesto en el decreto ley Nº 799, de 1974 y sus modificaciones; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución exenta Nº 1.940, de 12 de marzo de 2010 de Ministerio del Interior; el oficio circular Nº 26 de 2003, de Hacienda e Interior y en la resolución Nº 1.600 de 2008 de la Contraloría General de la República, y
+Considerando: Que, atendidas las exigencias propias de las labores que desarrolla el Servicio de Gobierno Interior, Nivel Central, del Ministerio del Interior, las que normalmente se extienden a días y horarios inhábiles y, considerando además, razones de seguridad y libre desplazamiento en el ejercicio de éstas,
+Decreto:
