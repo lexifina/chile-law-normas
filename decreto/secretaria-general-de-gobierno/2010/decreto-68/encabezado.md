@@ -1,0 +1,3 @@
+DESIGNA REPRESENTANTE DEL FISCO EN LA EMPRESA PUERTO MADERO IMPRESORES S.A. PARA LOS EFECTOS QUE INDICA
+Núm. 68.- Santiago, 16 de marzo de 2010.- Visto: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; en el artículo 6º del D.F.L. Nº 1-19.653, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; decreto Nº 29, del Ministerio Secretaría General de Gobierno, de 24 de febrero de 2010, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
