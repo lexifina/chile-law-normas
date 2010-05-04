@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de septiembre de 2009, la renuncia voluntaria presentada por don Rolando Orellana Ávila, RUT Nº 7.764.574-8, al cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la I Región de Tarapacá.
