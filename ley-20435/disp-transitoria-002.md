@@ -1,0 +1,1 @@
+Artículo segundo.- Facúltase al Presidente de la República para que mediante un decreto con fuerza de ley dictado en el plazo de un año, contado desde la publicación de esta ley, fije un nuevo texto refundido, coordinado y sistematizado de la ley N° 17.336.".
