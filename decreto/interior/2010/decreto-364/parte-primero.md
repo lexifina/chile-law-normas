@@ -1,0 +1,1 @@
+Artículo Primero: Se mantiene la declaración de zonas afectadas por la catástrofe derivada del sismo con características de terremoto en las Regiones de Valparaíso, Libertador Bernardo O'Higgins, del Maule, del Bío-Bío, Araucanía y Región Metropolitana, efectuada por medio del D.S. Interior Nº 150, de 27 de febrero de 2010 .
