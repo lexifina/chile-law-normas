@@ -1,0 +1,1 @@
+Artículo único.- Reemplácese, en el inciso primero del artículo 12º del decreto supremo Nº 40, de 2010, del Ministerio de Transportes y Telecomunicaciones , la letra "a)", situada entre la palabra "literal" y la preposición "de", por la letra "c)".
