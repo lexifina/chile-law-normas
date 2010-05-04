@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Reduce Tu Huella" o "Reduce Your Footprint Foundation", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de septiembre de 2009 y 18 de enero 2010, ambas otorgadas ante el Notario Público de Puerto Varas, don Bernardo Patricio Espinosa Bancalari.
