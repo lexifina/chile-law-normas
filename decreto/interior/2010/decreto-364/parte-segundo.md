@@ -1,0 +1,1 @@
+Artículo Segundo: Ratifícase como autoridad responsable de la coordinación y ejecución de los programas de recuperación que el Supremo Gobierno ha determinado para las regiones afectadas, a los Señores Intendentes de las regiones mencionadas precedentemente, manteniéndose las facultades y atribuciones conferidas por el DS Interior Nº 150, de 27 de febrero de 2010 .

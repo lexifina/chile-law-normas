@@ -1,0 +1,1 @@
+Artículo Tercero: Las autoridades, jefaturas y personal de todas las instituciones, organismos, entidades o empresas de la Administración del Estado, deberán prestar a las autoridades designadas la colaboración que les sea requerida.
