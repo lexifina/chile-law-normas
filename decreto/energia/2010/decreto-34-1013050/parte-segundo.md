@@ -1,0 +1,1 @@
+Artículo segundo: El objetivo general de la concesión de explotación de energía geotérmica Laguna del Maule, consiste en la realización de un conjunto de actividades de perforación, construcción, puesta en marcha y operación de un sistema de extracción, producción y transformación de fluidos geotérmicos en energía eléctrica.
