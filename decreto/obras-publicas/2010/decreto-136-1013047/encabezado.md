@@ -1,0 +1,50 @@
+ADJUDICA CONTRATO DE CONCESIÓN PARA LA EJECUCIÓN, CONSERVACIÓN Y EXPLOTACIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "CENTRO METROPOLITANO DE VEHÍCULOS RETIRADOS DE CIRCULACIÓN"
+Núm. 136.- Santiago, 15 de febrero de 2010.- Vistos:
+- El artículo 87 del DFL MOP Nº 850 de 1997, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas, y del DFL Nº 206, de 1960, Ley de Caminos.
+- El D.S. MOP N° 900 de 1996, que fija el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas.
+- El D.S. MOP N° 956 de 1997, Reglamento de la Ley de Concesiones de Obras Públicas.
+- El Oficio Gab. Pres. Nº 1998 de fecha 26 de Diciembre de 2007, de Su Excelencia la Presidenta de la República, mediante el cual aprueba la ejecución de la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a través del Sistema de Concesiones.
+- El Oficio Ord. Nº 1251 de fecha 26 de Diciembre de 2007, del señor Ministro de Hacienda, mediante el cual aprueba las Bases de Licitación y el Prospecto de Inversión del proyecto denominado "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Cerrillos y el Ministerio de Obras Públicas, con fecha 26 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Cerro Navia y el Ministerio de Obras Públicas, con fecha 29 de Agosto de 2006.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Conchalí y el Ministerio de Obras Públicas, con fecha 26 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Estación Central y el Ministerio de Obras Públicas, con fecha 29 de Agosto de 2006.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Independencia y el Ministerio de Obras Públicas, con fecha 26 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de La Cisterna y el Ministerio de Obras Públicas, con fecha 26 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de La Florida y el Ministerio de Obras Públicas, con fecha 30 de Mayo de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de La Pintana y el Ministerio de Obras Públicas, con fecha 11 de Julio de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de La Reina y el Ministerio de Obras Públicas, con fecha 30 de Agosto de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Lo Barnechea y el Ministerio de Obras Públicas, con fecha 29 de Junio de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Lo Prado y el Ministerio de Obras Públicas, con fecha 22 de Agosto de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Ñuñoa y el Ministerio de Obras Públicas, con fecha 13 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Peñalolén y el Ministerio de Obras Públicas, con fecha 25 de Mayo de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Puente Alto y el Ministerio de Obras Públicas, con fecha 19 de Diciembre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Recoleta y el Ministerio de Obras Públicas, con fecha 26 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Renca y el Ministerio de Obras Públicas, con fecha 22 de Junio de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Santiago y el Ministerio de Obras Públicas, con fecha 26 de Octubre de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de San Bernardo y el Ministerio de Obras Públicas, con fecha 29 de Agosto de 2006.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de San Miguel y el Ministerio de Obras Públicas, con fecha 31 de Agosto de 2005.
+- El Convenio de Mandato suscrito entre la I. Municipalidad de Vitacura y el Ministerio de Obras Públicas, con fecha 06 de Julio de 2005.
+- La publicación del Llamado a Licitación Pública Internacional del proyecto de Concesión "Centro Metropolitano de Vehículos Retirados de Circulación", efectuada en el diario El Mercurio, con fecha 30 de Diciembre de 2007.
+- La publicación del Llamado a Licitación Pública Internacional del proyecto de Concesión "Centro Metropolitano de Vehículos Retirados de Circulación", efectuada en el Diario Oficial, con fecha 04 de Enero de 2008.
+- La Resolución DGOP N° 385 del 27 de Diciembre de 2007, que aprueba las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 108 del 07 de Abril de 2008, que aprueba la Circular Aclaratoria N° 1, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 213 del 08 de Julio de 2008, que aprueba la Circular Aclaratoria N° 2, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 296 del 27 de Agosto de 2008, que aprueba la Circular Aclaratoria N° 3, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 396 del 10 de Noviembre de 2008, que aprueba la Circular Aclaratoria N° 4, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 446 del 18 de Diciembre de 2008, que aprueba la Circular Aclaratoria N° 5, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 21 del 22 de Enero de 2009, que aprueba la Circular Aclaratoria N° 6, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 116 del 20 de Mayo de 2009, que aprueba la Circular Aclaratoria N° 7, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 188 del 27 de Julio de 2009, que aprueba la Circular Aclaratoria N° 8, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 240 del 11 de Septiembre de 2009, que aprueba la Circular Aclaratoria N° 9, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP N° 260 del 14 de Octubre de 2009, que aprueba la Circular Aclaratoria N° 10, de las Bases de Licitación para la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP (Exenta) N° 4784 del 15 de Octubre de 2009, que establece la conformación de la Comisión de Recepción de Ofertas y de Apertura de Ofertas Técnicas y la Comisión de Apertura de Ofertas Económicas, de la Licitación de la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- La Resolución DGOP (Exenta) N° 4789 del 15 de Octubre de 2009, que establece la conformación de la Comisión de Evaluación de Ofertas Técnicas y de la Comisión de Evaluación de Ofertas Económicas, correspondientes a la Licitación de la obra pública fiscal denominada "Centro Metropolitano de Vehículos Retirados de Circulación", a ejecutar por el Sistema de Concesiones.
+- El Acta de Recepción de Ofertas y Apertura de Ofertas Técnicas de fecha 04 de Noviembre de 2009.
+- El Oficio DGOP Nº 1355 de fecha 25 de Noviembre de 2009, mediante el cual la Sra. Directora General de Obras Públicas solicitó a los Licitantes y Grupos Licitantes, las aclaraciones que se indican, y la Carta respuesta del Licitante "IAB INMOBILIARIA S.A." ingresada en la Oficina de Partes ubicada en calle Merced Nº753, Entrepiso, con fecha 30 de Noviembre de 2009.
+- El Acta de Evaluación de Ofertas Técnicas de fecha 01 de Diciembre de 2009.
+- El Acta de Apertura de Ofertas Económicas de fecha 02 de Diciembre de 2009.
+- El Acta de Calificación de Ofertas Económicas de fecha 09 de Diciembre de 2009.
+- El Acta de Adjudicación de la Directora General de Obras Públicas de fecha 13 de Enero de 2010.
+- La Resolución N° 1.600 de 2008 de la Contraloría General de la República que Fija Normas sobre Exención del Trámite de Toma de Razón
+Decreto:
