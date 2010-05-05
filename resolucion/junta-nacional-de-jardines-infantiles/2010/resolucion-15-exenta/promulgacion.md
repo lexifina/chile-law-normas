@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial extracto de la presente resolución elaborado por el Departamento de Fiscalía, y archívese.- Nuri Gárate Acosta, Vicepresidenta Ejecutiva (S), Junta Nacional de Jardines Infantiles.
