@@ -1,0 +1,3 @@
+MODIFICA PRECIOS DE REFERENCIA PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO
+Núm. 90.- Santiago, 4 de mayo de 2010.- Vistos: Lo dispuesto en la ley Nº 20.063 y sus modificaciones; el decreto supremo Nº 73, de 2005, que aprueba Reglamento para la aplicación de la ley Nº 20.063, que crea Fondo de Estabilización de Precios de Combustibles derivados del Petróleo, modificado por los decretos supremos Nos 186, de 2006, 186 de 2008 y 96 de 2009, todos del Ministerio de Minería; el Of. Ord. Nº 0294/2010, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en el art.5° del referido Reglamento; y en la Resolución Nº 1600, de 2008, de la Contraloría General de la República, y en uso de las facultades que me confiere la ley,
+Decreto:
