@@ -1,0 +1,4 @@
+1º. Establécese que, a contar desde la fecha del presente decreto, doña Rosanna María Assunta Costa Costa, RUT Nº7.234.724-2, Directora de Presupuestos, subrogará al Subsecretario de Hacienda en caso de que la ausencia o impedimento del titular coincida con las oportunidades que también el Ministro de Hacienda titular esté ausente o impedido efectivamente de desempeñar su cargo.
+Por razones impostergables de buen servicio, la subrogación que se fija por el presente decreto producirá sus efectos a contar de la fecha señalada, sin esperar la total tramitación del presente decreto.
+2º. En los demás casos operará el orden de subrogación establecido en el decreto exento de Hacienda Nº 333, de 2010.
+3º. Déjase sin efecto, a contar desde la fecha del presente decreto, el D. S. de Hacienda Nº 373, de 2006 .
