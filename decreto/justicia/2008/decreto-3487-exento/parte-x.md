@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo de Educación Artístico-Cultural Copihual", que podrá usar también el nombre "O.N.G. EDARCO", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 169, con fecha 24 de mayo de 2006, y la escritura pública de fecha 30 de junio de 2008, ante los Notarios Públicos de Santiago, don Jaime Romero Órdenes, el primero, y don Pablo Alberto González Caamaño, la última.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
