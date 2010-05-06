@@ -1,3 +1,0 @@
-1º. Desígnase, a contar desde la fecha del presente decreto, a don Alberto Arenas de Mesa, R.U.T. Nº 8.718.414-5, Director de Presupuestos, como Subsecretario de Hacienda Subrogante en caso de que la ausencia o impedimento del titular coincida con las oportunidades que también el Ministro de Hacienda titular esté impedido efectivamente para desempeñar su cargo.
-Por razones impostergables de buen servicio, el presente nombramiento de subrogación producirá sus efectos a contar de la fecha señalada, sin esperar la total tramitación del presente decreto.
-2º. Déjase sin efecto, a contar desde la fecha del presente decreto, el decreto supremo de Hacienda Nº 311, de 2000.
