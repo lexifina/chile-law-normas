@@ -1,0 +1,3 @@
+1º.- Desígnase, a contar del 11 de marzo de 2010, a doña María Loreto Silva Rojas, RUN Nº 8.649.929-0, abogada, en el cargo de Subsecretaria de Obras Públicas, Autoridad de Gobierno, Grado "C" de la Escala Única de Sueldos, de la Planta de la Secretaría y Administración General de Obras Públicas, con residencia en Santiago.
+2º.- Establécese, que por razones impostergables de buen servicio, la Sra. Silva Rojas deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º.- Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargo al Subtítulo 21, Ley de Presupuesto año 2010.
