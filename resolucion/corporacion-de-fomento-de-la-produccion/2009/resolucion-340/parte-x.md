@@ -22,11 +22,13 @@ i) Consejo Directivo.
 4. El Comité estará dirigido por un Consejo Directivo integrado por:
 a) El Ministro de Economía, Fomento y Reconstrucción.
 b) El Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
-c) Un representante del Consejo de la Corporación de Fomento de la Producción.
-d) Dos representantes designados por la Central Unitaria de Trabajadores de Chile; y,
-e) Dos representantes designados por la Confederación de la Producción y el Comercio.
+c) Un funcionario de la Corporación de Fomento de la Producción designado por el Vicepresidente Ejecutivo.
+d) Un representante del Consejo de la Corporación de Fomento de la Producción.
+e) Dos representantes designados por la Central Unitaria de Trabajadores de Chile.
+f) Dos representantes designados por la Confederación de la Producción y del Comercio.
+g) Un representante del Consejo Nacional de la Micro, Pequeña y Mediana Empresa de Chile - Asociación Gremial - (CONAPYME).
 En caso de ausencia o impedimento de las personas a que se refieren las letras a) y b) precedentes, éstas serán reemplazadas por las personas designadas por los titulares en calidad de suplentes.
-En caso de ausencia o impedimento de las personas a que se refieren las letras c), d) y e) precedentes, éstas serán reemplazadas por las personas designadas en calidad de suplentes por las respectivas autoridades unipersonales o colegiadas, en el orden que éstas determinen en su resolución o acuerdo.
+En caso de ausencia o impedimento de las personas a que se refieren las letras c), d), e), f) y g) precedentes, éstas serán reemplazadas por las personas designadas en calidad de suplentes por las respectivas autoridades unipersonales o colegiadas, en el orden que éstas determinen en su resolución o acuerdo.
 ii) Presidente y Vicepresidente del Consejo Directivo. Atribuciones
 5. El Consejo Directivo del Comité tendrá un Presidente y un Vicepresidente. El Presidente será el Ministro de Economía Fomento y Reconstrucción o quien él determine. La calidad de Vicepresidente del Consejo Directivo la revestirá el Vicepresidente Ejecutivo de la Corporación o quien éste determine. A falta de éstos, presidirá el representante designado por éstos en el mismo orden.
 Serán atribuciones del Presidente o de quien lo reemplace, en su caso:
