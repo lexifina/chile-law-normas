@@ -1,0 +1,1 @@
+Artículo segundo: El permiso concedido en el artículo precedente está sujeto a la condición resolutoria de que en el futuro se revoque o invalide la calificación ambiental favorable emitida por la COREMA de Antofagasta, obrante en su resolución exenta Nº 244/2004, de 3 de diciembre de 2004.
