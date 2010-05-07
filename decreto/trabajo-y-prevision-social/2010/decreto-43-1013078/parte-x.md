@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 11 de marzo de 2010 a don Marcelo Andrés Soto Ulloa, RUT 10.197.919-9, abogado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
