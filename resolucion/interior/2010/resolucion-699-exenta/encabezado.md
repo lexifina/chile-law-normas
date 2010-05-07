@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACIÓN BÍBLICA CHILENA PARA REALIZAR COLECTA PÚBLICA REGIONAL
+Núm. 699 exenta.- Santiago, 21 de abril de 2010.- Vistos: Lo solicitado por la entidad denominada Fundación Bíblica Chilena, mediante presentaciones de 16.11.09 y 20.04.10; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones; la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; art. 2º de la ley Nº 19.175; DFL y resolución Nº 1.600/08 de la Contraloría General de la República; decreto Nº 253 de 11.03.10, que designa al Intendente de la Región Metropolitana de Santiago,
+Resuelvo:
