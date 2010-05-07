@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación para el Desarrollo Humano y Social", que podrá usar también el nombre "O.N.G. Big Bang", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 3.685, con fecha 30 de septiembre de 2008, en la Notaría Pública de Chillán, de don José Joaquín Tejos Henríquez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
