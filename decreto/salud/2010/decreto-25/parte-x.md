@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Manuel Inostroza Palma, RUN 9.231.042-6, al cargo de Superintendente de Salud, grado 1 Escala de Instituciones Fiscalizadoras, titular, a contar del 1º de abril de 2010.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto de la Superintendencia de Salud.
