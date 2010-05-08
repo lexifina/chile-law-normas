@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto fiscal que representa la aplicación de esta ley, durante el año 2010, se financiará con cargo al presupuesto vigente del Ministerio de Salud y en lo que faltare con cargo a los recursos provenientes de la partida presupuestaria Tesoro Público.".
