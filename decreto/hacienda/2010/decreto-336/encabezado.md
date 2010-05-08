@@ -1,0 +1,3 @@
+DESIGNACIONES ANTE EL BANCO INTERAMERICANO DE DESARROLLO, CORPORACIÓN INTERAMERICANA DE INVERSIONES Y BANCO INTERNACIONAL DE RECONSTRUCCIÓN Y FOMENTO
+Núm. 336.- Santiago, 17 de marzo de 2010.- Vistos: Lo dispuesto en el artículo 32 Nº 8, de la Constitución Política de la República,
+Decreto:
