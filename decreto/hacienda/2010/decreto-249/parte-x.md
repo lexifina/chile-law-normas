@@ -1,0 +1,4 @@
+1.- Apruébase el Convenio de Cooperación Financiera No Reembolsable Nº TF095785, cuyos recursos serán destinados al Proyecto de Fortalecimiento del Consejo para la Transparencia de Chile para el Mejoramiento de la Transparencia y Rendición de Cuentas, celebrado entre la República de Chile y el Banco Mundial (BIRF), en su calidad de Administrador del Fondo de Desarrollo Institucional, por la suma de hasta US$415.000.- (Cuatrocientos quince mil dólares de los Estados Unidos de América) o su equivalente en otras monedas, cuyo tenor es el siguiente:
+VER DIARIO OFICIAL DE 08.05.2010, PÁGINAS 6-8.
+2.- El financiamiento correspondiente a la contraparte nacional se efectuará con cargo a los recursos que se contemplen en las leyes de presupuestos para los años respectivos.
+3.- Autorízase la estipulación, en el presente contrato, de las cláusulas pertinentes sobre las materias indicadas en los artículos 1º, 2º y 4º del decreto ley Nº2.349 de 1978.
