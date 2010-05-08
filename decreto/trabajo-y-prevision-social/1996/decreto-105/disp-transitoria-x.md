@@ -1,0 +1,1 @@
+Artículo transitorio: Excepcionalmente, con motivo del terremoto que afectó a Chile en la madrugada del 27 de Febrero de 2010, y sólo en esta ocasión, para solicitar este subsidio se requerirá únicamente tener la calidad de afiliado al departamento a la fecha en que acaeció dicho fenómeno natural.
