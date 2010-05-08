@@ -1,0 +1,2 @@
+Acéptase, a contar del 20 de enero de 2010, la renuncia voluntaria presentada por doña María Luisa Ojeda Almonacid, (RUN Nº 10.133.457-0), al cargo de Secretaria Regional Ministerial, Grado 4º EUR., de la Planta de Directivos de este Ministerio de Bienes Nacionales, con residencia en la Región de Magallanes y Antártica Chilena.
+Se deja constancia que la Sra. María Luisa Ojeda Almonacid no está sujeta a investigación sumaria ni sumario administrativo.
