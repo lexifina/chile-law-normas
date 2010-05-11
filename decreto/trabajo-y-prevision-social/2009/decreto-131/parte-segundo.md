@@ -1,0 +1,1 @@
+Artículo segundo: Las modificaciones que en el artículo primero se introducen al Reglamento del Curso Básico de Seguridad de Faenas Portuarias, entrarán en vigencia 60 días después de la publicación del presente decreto en el Diario Oficial.
