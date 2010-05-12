@@ -1,0 +1,1 @@
+Acéptase, a contar del día 12 de abril de 2010, la renuncia voluntaria presentada por don Patricio Miguel Reyes Zambrano, RUN Nº 11.695.425-7, al cargo de Secretario Regional Ministerial de Justicia de la Región Metropolitana, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
