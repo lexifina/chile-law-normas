@@ -1,0 +1,1 @@
+1. Apruébase el Programa de Apoyo Social consistente en aporte Extraordinario para gastos de hijos/as de Trabajadores Desplazados del Sector Pesquero Industrial bajo la vigencia de la ley 19.713, Regiones de Valparaíso y Biobío, año 2010.
