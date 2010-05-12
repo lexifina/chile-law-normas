@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de abril de 2010, la renuncia voluntaria presentada por doña Carolina Paz Fernández Alvear, RUN Nº 10.184.358-0, al cargo de Secretaria Regional Ministerial de Justicia de la I Región de Tarapacá, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
