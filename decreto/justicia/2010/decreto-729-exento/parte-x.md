@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Izunome", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de noviembre de 2007 y 24 de agosto de 2009, otorgadas ante los notarios públicos de Santiago don Guillermo Valenzuela León, suplente del titular don Iván Tamargo Barros, la primera, y don Iván Tamargo Barros la segunda.
