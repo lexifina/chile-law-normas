@@ -1,0 +1,3 @@
+1. Desígnase en forma transitoria y provisional, en conformidad a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882, a contar del 25 de marzo de 2010, a doña Magdalena Krebs Kaulen, RUT 7.012.095-K, en el cargo de Directora de Bibliotecas, Archivos y Museos, Directivo, grado 2º E.U.R.
+2. Señálese que la señora Krebs Kaulen, por razones impostergables de buen servicio, asumirá de inmediato sus funciones, sin esperar el total trámite del presente decreto.
+3. Impútense las remuneraciones correspondientes con cargo al Subtítulo 21, Gastos en Personal de la Dirección de Bibliotecas, Archivos y Museos.
