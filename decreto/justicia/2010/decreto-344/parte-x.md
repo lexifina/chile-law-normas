@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por don Isidro Vásquez Mazuelos, RUN Nº 5.765.785-5, al cargo de Secretario Regional Ministerial de Justicia de la XV Región de Arica y Parinacota, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
