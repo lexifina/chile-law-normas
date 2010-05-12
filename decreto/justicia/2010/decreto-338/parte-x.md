@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por doña Janina Yovanka Gordillo Guerra, RUN Nº 12.443.386-K, al cargo de Secretaria Regional Ministerial de Justicia de la II Región de Antofagasta, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
