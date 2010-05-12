@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA CARMEN GODOY CONTRERAS AL CARGO QUE INDICA
+Núm. 147.- Santiago, 14 de abril de 2010.- Visto: Artículos Nºs 146 letra a) y 147 del D.F.L. Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; D.F.L. Nº 1/18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el artículo Nº 62 del D.F.L. Nº 1/19.175, 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; resolución Nº 1.600, de 2008, de la Contraloría General de la República y renuncia que se acompaña,
+Decreto:
