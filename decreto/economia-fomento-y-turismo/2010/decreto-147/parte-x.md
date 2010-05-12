@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 1 de abril de 2010, presentada por doña Carmen Godoy Contreras al cargo de Secretaria Regional Ministerial de Economía, Fomento y Turismo de la Región de Valparaíso, grado 5º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que doña Carmen Godoy Contreras no se encuentra sometida a investigación sumaria ni a sumario administrativo en trámite.
