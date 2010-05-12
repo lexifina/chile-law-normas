@@ -1,0 +1,1 @@
+1. Apruébase el Programa de Apoyo Social consistente en aporte para gastos de educación de hijos/as de Trabajadores desplazados del Sector Pesquero Industrial bajo la vigencia de la ley 19.713, para todo el país, exceptuando las regiones de Valparaíso y Biobío, año 2010.
