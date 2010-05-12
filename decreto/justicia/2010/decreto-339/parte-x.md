@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por doña Marcela Ximena Muñoz Castillo RUN Nº 9.174.733-2, al cargo de Secretaria Regional Ministerial de Justicia de la IV Región de Coquimbo, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
