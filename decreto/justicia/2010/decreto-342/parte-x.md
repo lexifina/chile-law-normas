@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por don Francisco Javier Muñoz Flores, RUN Nº 09.817.587-3, al cargo de Secretario Regional Ministerial de Justicia de la IX Región de la Araucanía, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
