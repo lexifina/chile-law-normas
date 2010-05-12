@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por don Javier Eduardo Solís Uribe, RUN Nº 8.688.665-0, al cargo de Secretario Regional Ministerial de Justicia de la XII Región de Magallanes y Antártica Chilena, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
