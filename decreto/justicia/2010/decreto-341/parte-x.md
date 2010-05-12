@@ -1,0 +1,1 @@
+Acéptase, a contar del día 10 de abril de 2010, la renuncia voluntaria presentada por doña Perla Verónica Uribe Rivas, RUN Nº 11.888.672-0, al cargo de Secretaria Regional Ministerial de Justicia de la VI Región del Libertador Bernardo O'Higgins, Directivo, Grado 4° de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
