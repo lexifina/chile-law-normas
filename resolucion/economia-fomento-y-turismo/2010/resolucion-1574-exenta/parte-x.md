@@ -1,0 +1,2 @@
+1º.- Suspéndase transitoriamente entre el 28 de mayo y el 1º de agosto de 2010, ambas fechas inclusive, la inscripción en el Registro Artesanal de la XV a la IV Regiones, en todas sus categorías, en la sección pesquería de la especie Langostino colorado Pleuroncodes monodon.
+2º-. Asimismo, suspéndase por el mismo período, las inscripciones en el Registro Artesanal de la XV a la IV Regiones, de todas las especies que constituyan fauna acompañante del recurso Langostino colorado.
