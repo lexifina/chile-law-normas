@@ -1,0 +1,3 @@
+AMPLÍA LISTA DE PERITOS PARA LA V REGIÓN DE VALPARAÍSO
+Núm. 348 exento.- Santiago, 12 de abril de 2010.- Vistos: estos antecedentes, lo dispuesto en el inciso segundo del artículo 4º del decreto ley Nº 2.186 de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo exento de Hacienda Nº 692, de 1978; el Nº 20 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19 de 2001; la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y el oficio ord. Nº 4-310, de 23 de marzo de 2010, del señor Intendente de la Región de Valparaíso.
+Decreto:
