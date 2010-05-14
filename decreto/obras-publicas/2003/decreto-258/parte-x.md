@@ -96,8 +96,8 @@ Lican Ray:
 Los Laureles:
 . El tramo urbano de la Ruta S-61, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Freire.
 Los Sauces:
-. El tramo urbano de la Ruta R-86, desde el límite urbano Norte hasta el límite urbano Sur; a través de Juan Trintre.
-. El tramo urbano de la Ruta R-60-P, desde el límite urbano Poniente hasta Juan Trintre; a través de Chacabuco.
+. El tramo urbano de la Ruta R-86, desde el límite urbano Norte hasta el límite urbano Sur, a través del par vial Barros Arana y Juan Trintre.
+. El tramo urbano de la Ruta R-60-P, desde el límite urbano Poniente hasta Juan Trintre, a través de Chacabuco.
 Lumaco:
 . El tramo urbano de la Ruta R-90-P, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de: Condell, Balmaceda y Arturo Prat.
 Melipeuco:
