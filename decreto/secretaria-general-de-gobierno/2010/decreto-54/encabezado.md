@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE GOBIERNO DE PERSONAS QUE INDICA
+Núm. 54.- Santiago, 11 de marzo de 2010.- Visto: Las cartas renuncias adjuntas, lo establecido en los artículos 7º y 146 letra a) del D.F.L. Nº 29, publicado el 16 de marzo de 2005, en que se Fija Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; lo establecido en artículos 61º, 62º y 63º de la ley 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; la ley Nº 19.032 de 1991 y el D.F.L. Nº 1 de 1992, del Ministerio Secretaría General de Gobierno.
+Decreto:
