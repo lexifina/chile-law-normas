@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 1 de abril de 2010, presentada por don Guillermo Acuña Muga, al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Libertador General Bernardo O'Higgins, grado 05º EUS, de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que don Guillermo Acuña Muga no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
