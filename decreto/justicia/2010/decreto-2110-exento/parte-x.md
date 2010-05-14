@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Científica Chile Natural", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de julio y 9 de noviembre de 2009, y 28 de enero de 2010, otorgadas ante los Notarios Públicos de Santiago, don Iván Torrealba Acevedo, la primera, y don Alberto Eduardo Rojas López, la segunda y la tercera.
