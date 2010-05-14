@@ -1,0 +1,3 @@
+1º.- Acéptese la renuncia voluntaria presentada a su cargo por doña Aurora Elvira Williams Baussa, RUT Nº 8.023.134-2, Directivo, Secretaria Regional Ministerial de Obras Públicas de la II Región de Antofagasta, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Antofagasta, a contar del 11 de marzo de 2010.
+2º.- Establécese que la funcionaria precedentemente indicada no se encuentra sometida a sumario administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon II Región de Antofagasta, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesada y demás servicios que correspondan.
