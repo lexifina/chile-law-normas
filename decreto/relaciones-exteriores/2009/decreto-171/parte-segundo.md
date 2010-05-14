@@ -1,0 +1,1 @@
+Artículo segundo: Facúltase al Ministro de Relaciones Exteriores para aprobar, bajo la fórmula "Por orden de la Presidenta de la República", los actos administrativos que se dicten en virtud de la delegación de que da cuenta el artículo anterior.
