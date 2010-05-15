@@ -1,0 +1,1 @@
+Por resolución Nº 2 de fecha 14/04/2010, notifico al Sr. Francisco Mandiola Lara, de Cargos por infracciones a los artículos 6 letra c) y 8 letra d) de la ley 20.071. El infractor dispone de un plazo de 30 días para que efectúe descargos, contados desde la fecha de la presente notificación.-
