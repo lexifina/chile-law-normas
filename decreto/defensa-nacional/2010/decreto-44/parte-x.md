@@ -1,0 +1,1 @@
+Nómbrase a contar del 25 de marzo de 2010, como Subsecretario de Defensa al Sr. Óscar Izurieta Ferrer, RUN. Nº 5.714.654-0, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
