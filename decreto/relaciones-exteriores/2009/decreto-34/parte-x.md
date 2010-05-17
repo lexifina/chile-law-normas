@@ -1,12 +1,6 @@
 1. Autorízase al Instituto Antártico Chileno para que transfiera los fondos del Consejo de Política Antártica a los operadores antárticos para el año 2009, mediante los respectivos convenios de transferencias.
 2. Los objetivos del Programa Antártico Nacional son resguardar y promover los derechos e intereses de Chile como país reclamante de soberanía antártica, financiando las operaciones y actividades de los operadores antárticos contempladas en el Programa Antártico Nacional y fortalecer la participación activa de los representantes chilenos y especialistas en los foros internacionales del Sistema del Tratado Antártico.
 3. Asígnanse los recursos referidos anteriormente de acuerdo al siguiente criterio porcentual histórico: Ejército 12%, Armada 26%, Fuerza Aérea 32% e Instituto Antártico Chileno 30%.
-Instituciones M$
-Ejército 119.030.-
-Armada 257.897.-
-Fuerza Aérea 317.412.-
-Instituto Antártico Chileno 297.574.-
-TOTAL 991.913.-
 4. Los recursos asignados son para financiar parte de las actividades de cada componente del Programa Antártico Nacional, de acuerdo al siguiente detalle.
 5. Los organismos responsables de las diversas etapas de esta asignación de fondos son los siguientes:
 - Institución responsable: Ministerio de Relaciones Exteriores.
