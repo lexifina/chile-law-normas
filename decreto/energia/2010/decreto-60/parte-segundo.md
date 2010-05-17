@@ -1,0 +1,1 @@
+Artículo segundo: Para las reliquidaciones que correspondan, el cálculo y las nuevas tarifas regirán a contar del 1 de marzo de 2010 en adelante, conforme a lo dispuesto en el artículo 158º de la ley.
