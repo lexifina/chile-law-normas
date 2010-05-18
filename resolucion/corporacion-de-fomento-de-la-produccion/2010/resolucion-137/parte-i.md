@@ -1,0 +1,1 @@
+I. Ejecútase el Acuerdo de Consejo Nº 2.599, de 2010, que modifica el Acuerdo de Consejo Nº 2.550, de 2009, el que a su vez modifica el Acuerdo de Consejo Nº 2.118, de 2000, y sus modificaciones posteriores, y crea un Comité Autónomo con el nombre de "Fondo de Innovación Tecnológica de la Región del Bío-Bío" o "Comité Innova Bío-Bío".
