@@ -1,0 +1,3 @@
+DESIGNA COMO SUBSECRETARIA DE SALUD PÚBLICA A D. LILIANA SORAYA JADUE HUND
+Núm. 29.- Santiago, 11 de marzo de 2010.- Visto: el artículo 32 Nº 7 de la Constitución Política de la República de Chile; la ley Nº 19.937, publicada en el Diario Oficial del 24 de febrero de 2005; y los artículos 42 de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; DFL Nº 5/2004 que fija la Planta de Personal para la Subsecretaría de Salud Pública; artículo 16º del DFL 29/2004 que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo:
+Decreto:
