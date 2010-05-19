@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 2º del decreto exento Nº 1.925 de 2009, del Ministerio de Economía, Fomento y Reconstrucción , en el sentido de señalar que la reserva de investigación de la cuota global anual de captura de las unidades de pesquería del recurso Jurel de la XV a la X Región, año 2010, ascenderá a 65.000 toneladas.
