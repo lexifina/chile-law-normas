@@ -1,0 +1,2 @@
+Prorrógase por un plazo máximo de cuatro meses la postergación selectiva de Permisos de Subdivisión y Construcciones en Zonas e Inmuebles del Plan Regulador Comunal de La Reina, contenida en el decreto alcaldicio Nº 266, de fecha 9 de febrero de 2010 , publicado en el Diario Oficial Nº 39.591, de fecha 19 de febrero de 2010, en los términos de la resolución exenta Nº 861, de fecha 14 de mayo de 2010.
+Publíquese el presente decreto alcaldicio el 19 de mayo de 2010 en el Diario Oficial y en el diario La Tercera.
