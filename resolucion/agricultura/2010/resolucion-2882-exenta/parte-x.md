@@ -1,0 +1,14 @@
+Establécense los siguientes requisitos fitosanitarios de importación al país para frutos frescos destinados a consumo de Limón Tahiti (Citrus latifolia) y Limón Sutil (Citrus aurantifolia) para consumo, procedentes de Colombia:
+1. El envío deberá estar amparado por un Certificado Fitosanitario Oficial emitido por la autoridad competente del país de origen, en original.
+2. El ICA proporcionará al SAG, por lo menos siete días antes de la fecha de inicio de exportación, el listado de los sitios de producción y empacadoras registradas y autorizadas por ICA para enviar frutos frescos de Limón Tahiti y Limón Sutil a Chile.
+3. Adicionalmente el envío de frutos frescos de Limón Tahiti y Limón Sutil deberán cumplir con las siguientes medidas fitosanitarias que deberán ser verificadas por el inspector ICA antes de emitir el Certificado Fitosanitario:
+3.1. El envío debe proceder de los sitios de producción y empacadoras registradas por ICA, y debidamente comunicados al Servicio Agrícola y Ganadero.
+3.2 Los frutos que componen el envío deberán ser de color verde, esta coloración deberá presentarse por lo menos en las 3/4 partes de la superficie de cada fruto.
+3.3. El envío debe encontrarse libre de suelo y restos de vegetales.
+3.4 Los envases deberán ser nuevos y de primer uso, no permitiéndose el reenvase. En los envases se deberá indicar la siguiente información: nombre de la especie (Limón Tahiti (Citrus latifolia) o Limón Sutil (Citrus aurantifolia), empacadora (nombre/código establecido en registro de ICA), sitio de producción (nombre/código establecido en registro de ICA), temporada y departamento de origen / Colombia.
+4. El material de embalaje debe permitir acciones de tratamientos cuarentenarios de fumigación.
+5. La madera de los embalajes y pallets, como también la madera utilizada como material de acomodación, deberán cumplir con las regulaciones cuarentenarias para el ingreso al país.
+6. Los envíos deberán venir en medios de transporte que aseguren las condiciones fitosanitarias y la no contaminación de la partida, los cuales deberán venir sellados por ICA y el número del precinto deberá constar en el Certificado Fitosanitario:
+6.1. En caso de transporte marítimo, los contenedores deberán venir con sello oficial. Cada contenedor deberá estar en buenas condiciones, operando, con puertas de cierre hermético.
+6.2. En caso de transporte aéreo, el envío deberá venir cubierto por malla tipo mosquitera y debidamente empacado, con sello o precinto en cada pallet; o en contenedores debidamente sellados.
+7. Los envíos serán inspeccionados a su arribo al país por los profesionales del Servicio Agrícola y Ganadero destacados en el puerto de ingreso, de acuerdo a los procedimientos establecidos para estos productos, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias, y con la documentación adjunta, resolverán su internación.
