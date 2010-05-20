@@ -1,0 +1,1 @@
+2.- De acuerdo a lo anterior y las publicaciones, ésta corresponde a la actual Ordenanza Municipal antes mencionada con las modificaciones realizadas a la fecha para el uso de las Direcciones y Departamentos Municipales, Carabineros de Chile de la Comuna de Cisnes e Inspectores Municipales.
