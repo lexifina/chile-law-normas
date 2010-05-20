@@ -1,0 +1,6 @@
+# Resolución 2980 EXENTA de 2010, Ministerio de Vivienda y Urbanismo: SEÑALA MONTOS DE RECURSOS ASIGNADOS EN LA SELECCIÓN DEL MES DE ABRIL DE 2010 Y REMANENTE DE LOS MISMOS, CORRESPONDIENTE A POSTULACIÓN EXTRAORDINARIA DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL DESARROLLO DE PROYECTOS EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA REGULADO POR EL D.S. N° 255 (V. Y U.). DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LAS REGIONES DE VALPARAÍSO, METROPOLITANA, DEL L. GENERAL BERNARDO O'HIGGINS, DEL MAULE, DEL BÍO-BÍO Y DE LA ARAUCANÍA Y APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1013461&idVersion=2010-05-20>
+- Date: 2010-05-20 (LeyChile (BCN), versión «Única» vigente desde el 20 de mayo de 2010 (2010-05-20); publicada en el Diario Oficial el 20 de mayo de 2010, promulgada el 18 de mayo de 2010)
+- Text layer: html
+- Units: full text (no article headings found)
