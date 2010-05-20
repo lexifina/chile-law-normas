@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de doña Alejandra Teresa Massis Valencia (RUN Nº 08.719.499-K), Síndico Privado de Quiebras, quien además de las Regiones V y Metropolitana, ejercerá sus funciones en las Regiones I, II, III, IV, VI, VII, VIII, IX, X, XII, y XIV; a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
