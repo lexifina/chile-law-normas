@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2010, la renuncia voluntaria presentada por doña Carmen Ximena Barra Jofré, RUN Nº 10.266.612-7, al cargo de Secretaria Regional Ministerial de Justicia de la VIII Región del Bío Bío, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
