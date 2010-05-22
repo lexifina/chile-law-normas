@@ -1,3 +1,6 @@
-Artículo 22 ter. Todos los equipos usados en las jaulas deben ser limpiados y desinfectados antes de ser usados en otras jaulas. Asimismo, en cada centro deberán emplearse equipos de su uso exclusivo.
-En caso de traslado, las redes deberán ser transportadas en contenedores herméticos, sin vías de evacuación, rígidos o flexibles, sellados y etiquetados. Asimismo, las redes deberán ser clasificadas a su llegada a la estación de lavado.
-En caso de disposición final, las redes deben ser destruidas por incineración o enterradas en un área debidamente autorizada, conforme a la normativa vigente.
+Artículo 22 ter. Todo centro deberá contar con equipos de uso exclusivo. Antes de la utilización de un equipo en una jaula éste deberá ser limpiado y desinfectado.
+El traslado y transporte de artes de cultivo deberá efectuarse en contenedores herméticos, sin vías de evacuación, rígidos o flexibles, sellados y etiquetados. Asimismo, los artes de cultivo deberán ser clasificadas a su llegada al taller de lavado dependiendo de su procedencia.
+En caso de disposición final, los artes de cultivo deberán ser dispuestos por incineración o ingreso en un vertedero industrial, debidamente autorizado, conforme a la normativa vigente.
+Con todo, en el evento que la disposición final contemple la reutilización de los artes de cultivo para otros fines, éstos deberán ser previamente desinfectados de conformidad con el programa sanitario general o específico vigente.
+En los casos señalados en el inciso 3º del presente artículo, la disposición final de los artes de cultivo se efectuará en lugares debidamente autorizados.
+El lavado y limpieza de artes de cultivo efectuado en cualquiera de las formas que contemple el Decreto Supremo a que se refiere el artículo 87 de la ley, deberá considerar la desinfección del efluente líquido cuando los artes de cultivo se encuentren o provengan desde centros ubicados en zonas de vigilancia o zona infectada.
