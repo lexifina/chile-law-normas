@@ -1,0 +1,91 @@
+1. Llámase a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Vivienda en su Capítulo Primero, para la adquisición de viviendas construidas, en las Regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule, del Bío Bío, de la Araucanía y Metropolitana.
+2. Las personas postulantes deberán completar satisfactoriamente el formulario de ingreso en el sistema computacional del SERVIU, adjuntando en los casos que corresponda los antecedentes respectivos. El período de postulación se realizará durante los 15 días anteriores al proceso de selección, que se realizará el último día hábil de cada mes, a partir del mes de mayo y hasta al mes de julio del año 2010.
+3. La selección de beneficiarios se realizará conforme al orden de prelación que determine el puntaje obtenido por cada postulante de acuerdo a lo establecido en el artículo 61 del D.S. N° 174 (V. y U.), de 2005, hasta enterar el total de los recursos disponibles para este llamado especial para cada región participante, según se establece en el punto 5 de la presente resolución.
+4. Los postulantes deberán cumplir con los requisitos establecidos en el D.S. N° 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda, salvo las siguientes condiciones especiales:
+a. Podrán participar en el presente llamado los
+damnificados como consecuencia de la catástrofe
+señalada en el considerando a) de esta
+resolución. La calidad de damnificado se
+acreditará mediante la Ficha de Registro de
+Damnificados extendida por la respectiva
+Municipalidad, la que será ingresada en el
+sistema computacional que el Ministerio de
+Vivienda y Urbanismo ha implementado para estos
+efectos y con documento expedido por la Dirección
+de Obras respectiva en que conste la
+inhabitabilidad de la vivienda, con la
+descripción del daño, señalando, a lo menos, la
+individualización del jefe de hogar afectado con
+indicación del número de su cédula nacional de
+identidad (RUN o RUT), dirección del inmueble
+afectado, rol de avalúo fiscal del inmueble y a
+qué título ocupaba la vivienda.
+b. Los postulantes al presente llamado especial
+estarán exentos del cumplimiento del requisito de
+acreditar ahorro señalado en el Título IV del
+D.S. N°174 (V. y U.), de 2005.
+c. No podrán postular a este llamado las personas
+que aun cuando tengan la calidad de damnificados,
+sean propietarios de otro inmueble de carácter
+habitacional o cuando lo fuere su cónyuge; ni las
+personas o sus cónyuges cuyo certificado de
+subsidio esté vigente.
+d. No podrán postular a este llamado las personas
+que aun cuando tengan la calidad de damnificados,
+sean propietarios de un terreno donde se pueda
+construir una vivienda o cuando lo fuere su
+cónyuge, a excepción de las personas cuyo terreno
+o el de su cónyuge haya quedado inhabilitado para
+la construcción de una vivienda a consecuencia de
+los efectos de la catástrofe señalada en el
+considerando a) de esta resolución, condición que
+será acreditada por el SERVIU respectivo.
+e. Los postulantes participantes de este llamado
+especial, deberán presentar Ficha de Protección
+Social. Sin embargo, el Puntaje de Carencia
+Habitacional del postulante podrá superar el
+puntaje de ingreso establecido mediante
+Resolución Exenta N° 7.080 (V. y U.), de 2008.
+f. Los postulantes al presente llamado especial no
+estarán afectos al impedimento señalado en el
+artículo 6°, número 3, del D.S. N° 174 (V. y U.),
+de 2005, relativo a haber obtenido algún
+beneficio anterior del SERVIU, o de sus
+antecesores legales, o de las Municipalidades, o
+del Ministerio de Bienes Nacionales, o a través
+de los mecanismos del Impuesto Habitacional.
+g. Los montos de subsidio a que podrá optar cada
+postulante serán los señalados en el articulo 3°
+del D.S. N° 174 (V. y U.), de 2005, para
+Adquisición de Vivienda del Capítulo Primero, los
+que se incrementarán con 10 Unidades de Fomento.
+Podrá optarse, además, a los montos adicionales
+de subsidios complementarios que establece ese
+reglamento, según corresponda.
+h. Para acceder al Subsidio Diferenciado a la
+Localización las operaciones de adquisición de
+vivienda que se realicen a través de la
+postulación a este llamado especial, deberán
+obtener los máximos de puntaje contemplados en el
+" N°1. Localización" de la Pauta "Localización y
+Espacio Público", contenida en el artículo 35 del
+D.S. N° 174 (V. y U.), de 2005, solamente en la
+categoría de "Ubicación Según Instrumento de
+Planificación Territorial", no siendo necesario
+obtener puntaje máximo en la categoría de "Acceso
+a Servicios y Transporte Público". Para el
+presente llamado, se otorgará puntaje máximo en
+la categoría de "Ubicación Según Instrumento de
+Planificación Territorial" a las viviendas
+emplazadas en áreas urbanas o áreas de extensión
+urbana.
+5. Los recursos involucrados para la selección de las personas que postulen al llamado dispuesto por esta Resolución, serán los siguientes:
+Región Recursos (UF)
+Valparaíso 215.903
+L.B. O'Higgins 581.502
+Maule 1.083.529
+Bío Bío 1.048.841
+Araucanía 63.209
+Metropolitana 331.859
+El número de postulantes seleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior.
+6. Mediante Resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de postulantes seleccionados. La difusión de dichas nóminas podrá realizarse en un diario de circulación regional o nacional u otro medio de comunicación pública.
