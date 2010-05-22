@@ -1,0 +1,252 @@
+1. Llámase a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Vivienda en sus Capítulos Primero y Segundo, para proyectos de Construcción en Sitio Propio con proyecto de vivienda tipo en las Regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule, del Bío Bío, de la Araucanía y Metropolitana.
+Las personas postulantes deberán completar satisfactoriamente el formulario de ingreso en el sistema computacional en el SERVIU correspondiente, hasta el 30 de noviembre del año 2010, o hasta agotar los recursos dispuestos para cada región
+2. Se seleccionará a las personas que cumplan con las siguientes condiciones:
+a. Podrán participar en el presente llamado los
+damnificados como consecuencia de la catástrofe
+señalada en el considerando a) de esta
+resolución. La calidad de damnificado se
+acreditará mediante la Ficha de Registro de
+Damnificados extendida por la respectiva
+Municipalidad, la que será ingresada en el
+sistema computacional que el Ministerio de
+Vivienda y Urbanismo ha implementado para estos
+efectos y con documento en que conste la
+inhabitabilidad de la vivienda, expedido por la
+Dirección de Obras respectiva, con la descripción
+del daño, señalando, a lo menos,
+individualización del jefe de hogar afectado con
+indicación del número de su cédula nacional de
+identidad (RUN o RUT), dirección del inmueble
+afectado y rol de avalúo fiscal del inmueble.
+b. No podrán postular a este llamado las personas
+que aun cuando tengan la calidad de damnificados,
+sean propietarios de otro inmueble de carácter
+habitacional o cuando lo fuere su cónyuge; ni las
+personas o sus cónyuges cuyo certificado de
+subsidio esté vigente.
+c. Los postulantes al presente llamado especial que
+tengan la calidad de damnificados, estarán
+exentos del cumplimiento del requisito de
+acreditar ahorro, exigido en el D.S Nº 174 (V. y
+U.), de 2005.
+d. Los postulantes participantes de este llamado
+especial, deberán presentar Ficha de Protección
+Social. Sin embargo el Puntaje de Carencia
+Habitacional del postulante podrá superar el
+puntaje de ingreso establecido mediante
+Resolución Exenta N° 7.080 (V. y U.), de 2008.
+e. Los postulantes al presente llamado especial no
+estarán afectos al impedimento señalado en el
+artículo 6°, número 3, del D.S Nº 174 (V. y U.),
+de 2005, relativo a haber obtenido algún
+beneficio anterior del SERVIU, o de sus
+antecesores legales, o de las Municipalidades, o
+del Ministerio de Bienes Nacionales, o a través
+de los mecanismos del Impuesto Habitacional.
+f. El monto de subsidio a que podrá optar cada
+postulante será de 380 Unidades de Fomento para
+postulaciones del Capitulo Primero y de 330
+Unidades de Fomento para postulaciones del
+Capitulo Segundo, no pudiendo optar, en ambos
+casos, a los montos adicionales de subsidios
+complementarios que establece el D.S Nº 174 (V. y
+U.), de 2005, excepto al subsidio diferenciado a
+la localización para habilitación de terreno.
+Cuando se utilice el Subsidio Diferenciado a la
+Localización para la Habilitación del terreno, no
+será exigible el cumplimiento de los requisitos
+establecidos en los artículos 65 y 68 bis del
+citado reglamento y sólo podrá destinarse para el
+financiamiento de las obras que se señalan a
+continuación y por los montos máximos que se
+establecen para cada ítem:
+Área Urbana
+Ítem Monto máximo a
+postular (UF)
+Demolición y remoción de escombros. 25
+Conexiones a servicios básicos de agua 20
+potable, alcantarillado y electricidad.
+Habilitación de terreno de acuerdo al tipo 30
+de obras señaladas en el artículo 68 bis
+del D.S. N° 174 (V. y U.), de 2005.
+Área Rural o área urbana con menos de 2000 habitantes
+Ítem Monto máximo a
+postular (UF)
+Demolición y remoción de escombros. 25
+Saneamiento sanitario, de acuerdo a lo 40
+señalado en el Título II del Capitulo
+tercero del D.S. N° 174 (V. y U.), de 2005.
+Habilitación de terreno de acuerdo al tipo 30
+de obras señaladas en el artículo 68 bis
+del D.S. N° 174 (V. y U.), de 2005.
+g) Los proyectos tipo que participen en el presente
+llamado podrán, si lo requieren y previa
+autorización de las familias, conformar sólo 4
+recintos: baño, cocina, estar-comedor y
+dormitorio principal. Este último recinto deberá
+contener una cama de dos plazas, cumpliendo las
+dimensiones establecidas para el dormitorio 1 del
+Cuadro Normativo del Artículo 19 del D.S. N° 174
+(V. y U.), de 2005. Los restantes recintos podrán
+no cumplir las dimensiones establecidas en dicho
+cuadro normativo, siempre que la superficie útil
+total de los recintos interiores de la vivienda
+alcance al menos 50 m2.
+h) Los proyectos de vivienda tipo que se emplacen en
+áreas declaradas como Zonas de Conservación
+Histórica o Zonas Típicas o Pintorescas, o se
+trate de Inmuebles de Conservación Histórica o
+Monumento Histórico, podrán obtener hasta 200
+Unidades de Fomento adicionales siempre que
+contribuyan a la recuperación del patrimonio
+arquitectónico y urbano del entorno, dando
+cumplimiento a lo establecido en las respectivas
+normas, ordenanzas y/o instructivos de
+intervención vigentes, de acuerdo a la Ley N°
+17.288 Sobre Monumentos Nacionales y la Ley
+General de Urbanismo y Construcciones y su
+Ordenanza.
+i) Los postulantes al Capitulo Primero del D.S. N°
+174 (V. y U.), de 2005, de este llamado en
+condiciones especiales, no podrán solicitar
+crédito hipotecario para el financiamiento de la
+construcción de la vivienda.
+j) Las postulaciones que accedan al Capitulo Segundo
+del D.S. N° 174 (V. y U.), de 2005, del presente
+llamado especial podrán optar a la construcción
+de una vivienda cuyo precio de venta final no
+podrá exceder de 1.000 unidades de fomento.
+3. Los recursos involucrados para la selección de los proyectos que se postulen al llamado dispuesto por esta Resolución, serán los siguientes:
+Región Recursos (UF)
+Valparaíso 431.805,0
+L.B. O'Higgins 1.163.003,0
+Maule 2.167.057,0
+Bío Bío 2.097.681,0
+Araucanía 126.418,0
+Metropolitana 663.717,0
+El número de familias preseleccionadas en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior, incluidos sus respectivos servicios de asistencia técnica e inspección técnica de obras.
+4. El procedimiento de postulación y selección de este llamado especial será el que se señala a continuación:
+a) Las familias postularán en forma individual en el
+SERVIU respectivo, completando el formulario
+correspondiente y adjuntando la documentación
+necesaria para acreditar su calidad de
+damnificado. Junto con ello, deberán señalar las
+opciones priorizadas de proyecto de vivienda tipo
+de su preferencia, en función de la información
+que presentó el SERVIU por cada empresa
+disponible para esta modalidad en la región.
+El SERVIU deberá proceder a registrar a las
+empresas disponibles para la participación de
+este llamado especial, en función del
+procedimiento y condiciones que se señale para
+tal efecto en circular del Subsecretario de
+Vivienda y Urbanismo.
+b) Una vez evaluados satisfactoriamente los
+antecedentes del postulante, el SERVIU entregará
+un certificado de preselección, el cual se
+mantendrá en esa condición hasta que se obtenga
+la aprobación por parte del SERVIU del informe
+realizado por la Asesoría Técnica y Jurídica, en
+la cual se acredite la propiedad del terreno a
+nombre del postulante y la factibilidad técnica
+para la construcción en el mismo.
+c) El SERVIU dispondrá para cada familia
+preseleccionada una Asesoría Técnica y Jurídica,
+la cual en un plazo no mayor a 30 días deberá
+presentar al SERVIU copia de la inscripción de
+dominio del terreno, con certificado de vigencia,
+a nombre del postulante o de su cónyuge, y la
+factibilidad técnica de desarrollar en dicho
+terreno la construcción de la vivienda del
+proyecto tipo priorizado por el postulante.
+Además se debe indicar las obras de habilitación
+de terreno, según lo señalado en la letra f) del
+número 2 de la presente resolución, las que se
+deberán desarrollar previamente a la construcción
+de la vivienda, si corresponde.
+En el caso en que la Asesoría Técnica y Jurídica
+no pudiera en el plazo de 30 días presentar la
+inscripción de dominio del terreno, con
+certificado de vigencia, a nombre del postulante
+o de su cónyuge, deberá informar a SERVIU y
+acreditar el estado en que se encuentra este
+proceso, para con ello esta asignación de
+subsidio quedar pendiente en estado condicional
+hasta que el postulante presente la inscripción
+de dominio al SERVIU.
+d) Una vez ingresados los antecedentes señalados en
+la letra anterior, el SERVIU dispondrá de hasta 7
+días hábiles, para aprobar o rechazar los montos
+propuestos por la asesoría técnica para la
+habilitación de terreno. Si dichos montos
+contaren con su aprobación, dentro del mismo
+plazo emitirá el certificado de subsidio.
+e) Una vez que se otorgue el certificado de Subsidio
+correspondiente, la Asesoría Técnica y el
+postulante respectivo deberán firmar el contrato
+de construcción con la empresa seleccionada.
+Junto con ello, la empresa escogida deberá
+entregar una boleta bancaria de garantía
+extendida a favor del SERVIU en los términos en
+que establece los incisos cuarto y siguientes del
+artículo 25 del D.S. N° 174 (V. y U.), de 2005.
+f) Sólo se podrá otorgar un anticipo a cuenta del
+pago de la construcción de la vivienda, hasta por
+un 20% del monto de subsidio, contra boleta
+bancaria de garantía por el mismo valor,
+extendida en los mismos términos establecidos en
+el artículo 54 del D.S. N° 174 (V. y U.), de
+2005.
+Para el caso del pago de obras de habilitación,
+según lo establecido en la letra f) del número 2
+de la presente resolución, sólo se podrá
+anticipar lo correspondiente al ítem "Demolición
+y remoción de escombros" y "Habilitación de
+terreno", previo informe de la Asesoría Técnica y
+Jurídica en que se acredite que las obras fueron
+realizadas satisfactoriamente según el proyecto
+presentado.
+En ambos casos de anticipos, se deberá acompañar
+el Certificado de Subsidio correspondiente y el
+contrato de construcción vigente.
+El pago del subsidio se realizará al contratista
+cuando la vivienda se encuentra totalmente
+terminada y una vez recepcionada por la Dirección
+de Obras Municipales respectiva, adjuntando el
+informe de la Asesoría Técnica y Jurídica en que
+conste además la conformidad de las obras de
+habilitación de terreno, si se consideraron para
+el proyecto.
+5. Los servicios que deberá realizar la Asesoría Técnica y Jurídica antes señalada, serán los siguientes:
+5.1. Asesorar y apoyar la acreditación de propiedad
+de terreno conforme a la letra c) del número 4
+de la presente resolución.
+5.2. Realizar estudios de factibilidad técnica del
+terreno acreditado para la postulación, para
+la construcción en él de una vivienda.
+5.3. Gestión Legal y Administrativa del Proyecto,
+que comprende el desarrollo y/o ejecución de
+todas las actividades de índole jurídica y/o
+administrativa que considera la ejecución de
+las obras. En este caso, se consideran
+actividades tales como la contratación de las
+obras y redacción y obtención de los
+documentos relacionados para el fin de este
+proceso, la tramitación de los permisos de
+edificación y aprobaciones y/o factibilidades
+necesarias para la ejecución de las obras y
+recepción de las mismas, la gestión para la
+aprobación de los cambios del proyecto, cuando
+corresponda, la tramitación de la recepción
+final de las obras, las inscripciones en el
+Conservador de Bienes Raíces, cuando
+corresponda y, en general, el desarrollo de
+todos los trámites y acciones necesarias para
+la correcta ejecución de las obras y recepción
+de las mismas.
+5.4. Inspección técnica de las obras de
+construcción de la vivienda, y si existiese de
+las obras de habilitación del terreno según lo
+establecido en la letra f) del número 2 de la
+presente resolución.
+6. Para el caso de familias preseleccionadas, y en cuyo terreno acreditado para la postulación no sea factible la construcción de una vivienda, en ninguna de las opciones propuestas por el SERVIU, se podrá otorgar, si el postulante así lo requiere, un nuevo Certificado de Subsidio para la Adquisición de Vivienda Construida.
