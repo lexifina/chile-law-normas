@@ -1,0 +1,1 @@
+Acéptase, a contar desde el 11 de marzo de 2010, la renuncia presentada por doña Rossana Cecilia Pérez Fuentes, RUT Nº 10.024.136-6, al cargo de Directora Nacional de la Dirección Nacional del Servicio Civil, grado 1º C, de la Escala Única de Sueldos.
