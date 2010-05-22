@@ -1,0 +1,1 @@
+Desígnase, a contar del 11 de marzo de 2010, a don Andrés Iacobelli del Río, RUN 10.446.839-K, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
