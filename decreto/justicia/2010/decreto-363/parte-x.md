@@ -1,0 +1,1 @@
+Acéptase, a contar del día 01 de abril de 2010, la renuncia voluntaria presentada por don Freddy Arancibia Figueroa, RUN Nº 10.341.792-9, al cargo de Secretario Regional Ministerial de Justicia de la III Región de Atacama, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
