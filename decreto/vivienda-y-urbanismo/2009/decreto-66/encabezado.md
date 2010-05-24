@@ -1,0 +1,8 @@
+NOMBRA EN LA PLANTA NACIONAL DE CARGOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, SUS SECRETARÍAS MINISTERIALES Y LOS SERVICIOS REGIONALES DE VIVIENDA Y URBANIZACIÓN, A LA PERSONA QUE SEÑALA
+Santiago, 18 de noviembre de 2009.- Hoy se decretó lo que sigue:
+Núm. 66.- Visto: Lo dispuesto en los artículos 4º y 7º del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; los artículos 2º letra k) y 62º del DFL Nº 1, de 2005, del Ministerio del Interior, que refunde, coordina, sistematiza y actualiza la ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 32 Nº 10 del DS Nº 100, de 2005, del Ministerio SEGPRES, que refunde, coordina y sistematiza la Constitución Política de la República de Chile; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y
+Teniendo presente:
+a) Que don Alejandro Alberto Larsen Hoetz, RUN 10.068.167-6, cesó funciones por el solo ministerio de la ley en el cargo de Secretario Regional Ministerial grado 4º EUR, de la Planta Nacional de Cargos de esta Secretaría de Estado, a contar del 25 de octubre de 2009, al habérsele nombrado Intendente Titular en la Región de Los Ríos, por decreto Nº 796, de 27 de octubre de 2009, del Ministerio del Interior.
+b) Lo propuesto por el señor Intendente de la Región de Los Ríos y habiéndose oído a la señora Ministra de Vivienda y Urbanismo.
+c) Que este nombramiento no excede la dotación de cargos que fijó el presupuesto de la Nación para el año 2009.
+Decreto:
