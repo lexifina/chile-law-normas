@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a todas las Direcciones Municipales, publíquese en el Diario Oficial y hecho, archívese.- Alberto Undurraga Vicuña, Alcalde.- José Gustavo Ojeda Espinoza, Secretario Municipal.
