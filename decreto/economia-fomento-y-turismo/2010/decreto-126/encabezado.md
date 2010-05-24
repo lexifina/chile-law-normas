@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA A CARGO DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DEL CONSUMIDOR
+Núm. 126.- Santiago, 23 de marzo de 2010.- Visto: La renuncia voluntaria de don José Roa Ramírez al cargo de Director Nacional del Sernac; en la ley Nº 19.882, en la ley Nº 19.496; lo establecido en los artículos 146 y 147 del Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda; en el decreto con fuerza de ley Nº 47, de 2003, del Ministerio de Hacienda; en el decreto supremo Nº 62, de 2005, del Ministerio de Economía, Fomento y Reconstrucción , y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
