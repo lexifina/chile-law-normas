@@ -1,0 +1,1 @@
+Artículo primero: Todos aquellos alumnos de educación básica, media y superior que soliciten la renovación de sus becas otorgadas en conformidad a la ordenanza anterior, mantendrán el requisito de nota establecido en la misma, hasta el término de sus respectivos estudios. En todos los demás aspectos, quedarán regidos íntegramente por la presente ordenanza.
