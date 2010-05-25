@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Jorge González Gahona, RUT Nº 9.872.540-7, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la Región de Arica y Parinacota, en el Grado 4º de la E.U.S., en la ciudad de Arica, a contar del 5 de abril de 2010.
+2.- Se establece que el señor González Gahona, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
