@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Jorge Alejandro Oyarzún Castañeda, RUT Nº 9.254.987-9, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la VIII Región, en el Grado 4º de la E.U.S., en la ciudad de Concepción, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Oyarzún Castañeda, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
