@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo del presente año, a don Tomás Osvaldo Flores Jaña, Cédula Nacional de Identidad número 10.010.774-0, como Subsecretario de Economía y Empresas de Menor, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
