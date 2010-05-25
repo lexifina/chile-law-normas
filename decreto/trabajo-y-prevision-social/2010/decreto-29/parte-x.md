@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Richard Quintana Valdebenito, RUT Nº 15.651.725-9, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la IX Región, en el Grado 5º de la E.U.S., en la ciudad de Temuco, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Quintana Valdebenito, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
