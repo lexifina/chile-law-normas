@@ -1,0 +1,4 @@
+1º.- Acéptese la renuncia voluntaria presentada a su cargo, por doña Mirtha Ivonne Meléndez Rojas, RUT Nº 6.679.198-K, Directivo, Secretaria Regional Ministerial de Obras Públicas de la III Región de Atacama, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Copiapó, a contar del 11 de marzo de 2010.
+2º.- Establécese que la funcionaria precedentemente indicada no se encuentra sometida a Sumario Administrativo.
+3º.- Declárase que con la tramitación de la presente renuncia de la señora Mirtha Ivonne Meléndez Rojas, vuelve al cargo de Profesional, Grado 6º EUS., que conserva en la planta de la Dirección de Obras Hidráulicas.
+4º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, SEREMI y DIRCON III Región de Atacama, Dirección de Obras Hidráulicas, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesada y demás servicios que correspondan.
