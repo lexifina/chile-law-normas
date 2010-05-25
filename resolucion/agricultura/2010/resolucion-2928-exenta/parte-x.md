@@ -1,0 +1,5 @@
+Modifícase la resolución Nº 6.590, de 2009 , que oficializa sistema para la certificación fitosanitaria de exportación y fija requisitos para la inspección, tratamiento, verificación y certificación fitosanitaria de productos vegetales de exportación del programa origen, en lo siguiente:
+1. Reemplázase el punto 2. por el siguiente:
+"2. Las Plantas, Centros de Transferencia y Exportadores que participen del Sistema de Certificación deben suscribir un Acuerdo Operacional con el Servicio Agrícola y Ganadero, cumplir con los requisitos establecidos por éste y pagar las tarifas por los servicios prestados. Además, las plantas y centros de trasferencia deberán disponer de los equipos, instrumentos e instalaciones necesarias para llevar a cabo eficientemente los procesos de inspección, tratamientos y verificación del envío".
+2. Agrégase un punto 3.6 con el siguiente texto:
+"3.6 Presentar al Servicio la información digital necesaria para realizar la verificación de los productos aprobados y despachados".
