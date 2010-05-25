@@ -1,0 +1,1 @@
+Modifica las concesiones de servicio público de telefonía móvil celular a la empresa Claro Chile S.A.
