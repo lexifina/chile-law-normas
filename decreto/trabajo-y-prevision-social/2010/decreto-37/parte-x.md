@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Mario Guerén Alvarado, RUT Nº 8.874.882-4, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la VI Región, en el Grado 4º de la E.U.S., en la ciudad de Rancagua, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Guerén Alvarado, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
