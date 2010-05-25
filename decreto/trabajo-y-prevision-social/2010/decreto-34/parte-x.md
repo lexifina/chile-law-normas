@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Gerardo Humberto Villagra Morales, RUT Nº 13.790.812-3, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la VII Región, en el Grado 5º de la E.U.S., en la ciudad de Talca, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Villagra Morales, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
