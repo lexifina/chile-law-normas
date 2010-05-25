@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA AL CARGO DE DIRECTORA EJECUTIVA DE LA CORPORACIÓN NACIONAL FORESTAL Y NOMBRA EN EL CARGO DE DIRECTOR EJECUTIVO A DON CARLOS EDUARDO VIAL RUIZ-TAGLE
+Núm. 41.- Santiago, 31 de marzo de 2010.- Visto: Carta de renuncia de la Directora Ejecutiva de la Corporación Nacional Forestal; el DFL Nº 294, de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura; el artículo 3º del DL Nº 1.608 de 1976; el Nº 10 del artículo 32º de la Constitución Política de la República; la resolución Nº 1.600 de 2008 de la Contraloría General de la República, y lo dispuesto en el artículo 17 de los Estatutos de la Corporación Nacional Forestal,
+Decreto:

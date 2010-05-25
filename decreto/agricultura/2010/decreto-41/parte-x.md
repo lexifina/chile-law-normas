@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 31 de marzo de 2010, la renuncia de doña María Catalina Bau Aedo al cargo de Directora Ejecutiva de la Corporación Nacional Forestal, para el cual fue designada por decreto Nº 11, de 16 de marzo de 2006, del Ministerio de Agricultura.
+2. Desígnase, a contar del 1º de abril de 2010, Director Ejecutivo de la Corporación Nacional Forestal, grado 3º de la escala única de remuneraciones, a don Carlos Eduardo Vial Ruiz-Tagle, RUT 6.376.287-3, quien asumirá sus funciones a partir de esa misma fecha, sin esperar la total tramitación de este decreto.
+3. Declárese que el señor Vial deberá rendir la fianza que corresponda.
