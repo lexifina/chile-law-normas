@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Luis Fernando España España, RUT Nº 7.489.799-1, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la X Región, en el Grado 5º de la E.U.S., en la ciudad de Puerto Montt, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor España España, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
