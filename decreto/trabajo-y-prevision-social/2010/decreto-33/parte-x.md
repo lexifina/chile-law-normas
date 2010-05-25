@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Francisco Javier Ruiz Cárdenas, RUT Nº 8.644.143-8, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la XII Región, en el Grado 5º de la E.U.S., en la ciudad de Punta Arenas, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Ruiz Cárdenas, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
