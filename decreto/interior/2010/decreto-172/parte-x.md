@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria presentada a su cargo de Subsecretario de Desarrollo Regional y Administrativo, Grado C de la E.U.R., por don Víctor Maldonado Roldán (RUT Nº 7.434.378-3).
