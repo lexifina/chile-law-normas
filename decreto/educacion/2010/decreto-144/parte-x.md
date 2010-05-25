@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia voluntaria presentada por don Carlos Alberto Gómez Loo, RUT 6.805.553-9, al cargo Directivo, Titular, grado 4º EUS., Secretario Regional Ministerial de Educación de la Región de Atacama, a contar del 11 de marzo de 2010.
+2.- Déjase establecido que el citado funcionario no estuvo sometido a sumario administrativo ni investigación sumaria.
+3.- Déjase establecido que el funcionario antes mencionado reasumirá a contar de la misma fecha la propiedad de su cargo Directivo, titular, grado 8º EUS., y conservará su cargo Titular, Profesional, grado 9º EUS., de acuerdo a lo dispuesto en el artículo 87º del DFL Nº 29 de 2005.
