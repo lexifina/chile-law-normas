@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Luis Mauricio Gibert Galassi, RUT Nº 12.239.216-3, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la I Región, en el Grado 4º de la E.U.S., en la ciudad de Iquique, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Gibert Galassi, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
