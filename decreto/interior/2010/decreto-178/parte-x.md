@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2010, como Subsecretario de Desarrollo Regional y Administrativo, a don Miguel Flores Vargas (RUT Nº 8.929.175-5) quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
