@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Julio Manques Maldonado, RUT Nº 6.583.933-1, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la II Región, en el Grado 4º de la E.U.S., en la ciudad de Antofagasta, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Manques Maldonado, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
