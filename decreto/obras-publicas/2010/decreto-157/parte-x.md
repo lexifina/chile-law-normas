@@ -1,0 +1,3 @@
+1º.- Acéptese la renuncia voluntaria presentada a su cargo, por don Christian Rodrigo Suárez Parrao, RUT Nº 12.369.110-5, Directivo, Secretario Regional Ministerial de Obras Públicas de la I Región de Tarapacá, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Iquique, a contar del 11 de marzo de 2010.
+2º.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a Sumario Administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, SEREMI y DIRCON I Región de Tarapacá, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesados y demás servicios que correspondan.
