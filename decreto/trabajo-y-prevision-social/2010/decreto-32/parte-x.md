@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Cristian Luciano Martínez González, RUT Nº 12.620.494-9, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la IV Región, en el Grado 5º de la E.U.S., en la ciudad de La Serena, a contar del 11 de marzo de 2010.
+2.- Se establece que el señor Martínez González, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
