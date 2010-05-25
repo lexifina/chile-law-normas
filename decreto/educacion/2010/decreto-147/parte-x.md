@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Mario Francisco Avilés Vargas, RUT 7.762.653-0, al cargo Directivo, Titular, grado 4º EUS., Secretario Regional Ministerial de Educación de la Región del Libertador General Bernardo O'Higgins, a contar del 11 de marzo de 2010.
+2.- Déjase establecido que el citado funcionario no estuvo sometido a sumario administrativo ni investigación sumaria.
