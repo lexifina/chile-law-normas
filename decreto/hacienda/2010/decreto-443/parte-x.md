@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de abril de 2010, la renuncia voluntaria presentada por don Marco Antonio Vásquez Ulloa, RUT Nº 11.500.760-2, al cargo de Secretario Regional Ministerial, de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la IX Región.
