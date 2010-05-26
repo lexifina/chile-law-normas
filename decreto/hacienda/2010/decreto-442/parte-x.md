@@ -1,0 +1,1 @@
+Acéptase, a contar del 10 de abril de 2010, la renuncia voluntaria presentada por don Rodrigo Aicon González, RUT Nº 8.339.623-4, al cargo de Secretario Regional Ministerial de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la Región de Magallanes y Antártica Chilena.
