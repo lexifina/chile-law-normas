@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de abril de 2010, la renuncia voluntaria presentada por don Roberto Alejandro Ravest Calderón, RUN Nº 5.598.869-2, al cargo de Secretario Regional Ministerial de Justicia de la V Región de Valparaíso, Directivo, grado 4° de la EUS, de la Secretaría y Administración General del Ministerio de Justicia.
