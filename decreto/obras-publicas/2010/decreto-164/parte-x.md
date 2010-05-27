@@ -1,0 +1,3 @@
+1º.- Acéptese, la renuncia voluntaria presentada a su cargo, por don Juan Francisco Miranda Soto, RUT Nº 12.659.704-5, Directivo, Secretario Regional Ministerial de Obras Públicas de la XII Región, de Magallanes y Antártica Chilena, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Punta Arenas, a contar del 11 de marzo de 2010.
+2º.- Establécese, que el funcionario precedentemente indicado no se encuentra sometido a Sumario Administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, SEREMI y DIRCON XII Región de Magallanes y Antártica Chilena, Depto. de Presupuesto y Depto. de Personal de la Subsecretaria de Obras Públicas, interesado y demás servicios que correspondan.
