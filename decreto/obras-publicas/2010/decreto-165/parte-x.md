@@ -1,0 +1,3 @@
+1º.- Acéptese la renuncia voluntaria presentada a su cargo, por don Gregorio Reinaldo Paz Segura, RUT Nº 7.766.552-8, Directivo, Secretario Regional Ministerial de Obras Públicas de la XV Región de Arica y Parinacota, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Arica, a contar del 11 de marzo de 2010.
+2º.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a sumario administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, SEREMI y DIRCON XV Región de Arica y Parinacota, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
