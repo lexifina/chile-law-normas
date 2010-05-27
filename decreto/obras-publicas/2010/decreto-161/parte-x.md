@@ -1,0 +1,3 @@
+1º.- Acéptese, la renuncia voluntaria presentada a su cargo, por don Miguel Ángel Carvacho Zapata, RUT Nº 5.329.569-K, Directivo, Secretario Regional Ministerial de Obras Públicas de la VIII Región, del Bío Bío, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Concepción, a contar del 11 de marzo de 2010.
+2º.- Establecese, que el funcionario precedentemente indicado no se encuentra sometido a Sumario Administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, SEREMI y DIRCON VIII Región del Bío Bío, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
