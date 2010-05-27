@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria presentada a su cargo, por don Boris Yamil Olguín Morales, RUT Nº 12.448.003-5, Directivo, Secretario Regional Ministerial de Obras Públicas de la XIV Región de Los Ríos, Grado 3º EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Valdivia, a contar del 1 de abril de 2010.
+2º.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a sumario administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, SEREMI y DIRCON XIV Región de Los Ríos, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
