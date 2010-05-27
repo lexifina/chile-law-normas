@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educación Uno", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de noviembre de 2008, 24 de abril y 27 de octubre de 2009, otorgadas ante los Notarios Públicos de Santiago, don Juan Francisco Álamos Ovejero, suplente del titular, don René Benavente Cash, la primera y la tercera, y don René Benavente Cash, la segunda.
