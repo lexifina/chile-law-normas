@@ -1,0 +1,1 @@
+I.- Apruébase la siguiente: Ordenanza para la Construcción, Instalación, Operación y Explotación de Antenas, Soportes, Torres y Parábolas para el Servicio de Telecomunicaciones y Otras Señales en la Comuna de Olmué.
