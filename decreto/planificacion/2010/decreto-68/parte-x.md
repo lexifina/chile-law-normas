@@ -1,0 +1,2 @@
+1º Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria presentada por don Livio Belair Santi, RUN Nº 7.040.098-7, Profesional, al cargo de Secretario Regional Ministerial, grado 4º Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Arica y Parinacota.
+2º Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
