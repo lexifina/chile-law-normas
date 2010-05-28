@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 12 de abril de 2010, la renuncia voluntaria presentada por doña Margarita González Santana, RUN Nº 7.875.948-8, Profesional, al cargo de Secretaria Regional Ministerial, grado 4º Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Aysén del General Carlos Ibáñez del Campo.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
