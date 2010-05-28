@@ -1,0 +1,2 @@
+1°. Acéptase, a contar del 11 de marzo de 2010, la renuncia no voluntaria presentada por doña Erika Rojas Tello, RUN Nº 9.712.927-4, Profesional, al cargo de Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Coquimbo.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
