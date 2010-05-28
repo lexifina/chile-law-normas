@@ -1,0 +1,2 @@
+Se autoriza como emisor de boleta electrónica a contribuyente RUT 96.981.250-9 a contar del mes de mayo de 2010. En la Oficina Virtual del SII en Internet se podrán consultar los documentos que los contribuyentes están autorizados a emitir en forma electrónica.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de mayo de 2010.
