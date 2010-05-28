@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 23 de marzo de 2010, la renuncia no voluntaria presentada por doña Rosa del Carmen Zacconi Quiroz, RUN Nº 7.191.185-3, Profesional, al cargo de Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región del Libertador General Bernardo O'Higgins.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
