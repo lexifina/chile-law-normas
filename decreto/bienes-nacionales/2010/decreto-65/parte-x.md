@@ -1,0 +1,2 @@
+Acéptase a contar del 01 de abril de 2010 la renuncia voluntaria de don Antonio Saavedra Veas (RUN 10.322.836-0), a su cargo de Secretario Regional Ministerial de la Región Metropolitana, Grado 4º EUR., de la Planta de Directivos de este Ministerio, con residencia en Santiago.
+Se deja constancia que don Antonio Saavedra Veas no se encuentra sujeto a investigación sumaria ni sumario administrativo.
