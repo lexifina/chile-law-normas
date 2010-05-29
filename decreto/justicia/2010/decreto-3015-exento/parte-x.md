@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo América Emprendedora", que podrá usar también el nombre de "O.N.G. AMÉRICA EMPRENDEDORA", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 269, con fecha 15 de diciembre de 2009, otorgado ante el Notario Público de Santiago don Eduardo Avello Concha.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
