@@ -1,0 +1,1 @@
+Artículo tercero.- Exímese, desde el año 2010 al año 2012, ambos inclusive, a las organizaciones de pescadores artesanales que sean titulares de áreas de manejo ubicadas entre las Regiones Quinta de Valparaíso y Novena de la araucanía, ambas inclusive, del pago de las patentes a que se refiere el artículo 55 F.".
