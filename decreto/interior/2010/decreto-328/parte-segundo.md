@@ -1,0 +1,1 @@
+Artículo segundo: Los comerciantes, establecimientos, entidades o personas que provean bienes o servicios a los órganos antes indicados, a un precio manifiestamente mayor al habitual en el mercado, con engaño en su calidad o peso, adulterado o en condiciones nocivas para la salud, serán denunciados al Ministerio Público.
