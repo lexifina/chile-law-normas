@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto el decreto exento Nº 2.420, de 4 de julio de 2008, del Ministerio del Interior , en lo que se refiere a la autorización respectiva para el vehículo Placa Patente BR.TH-67-4, que había sido tomado en arriendo por el Ministerio Público y que ha sido reemplazado por el indicado en el artículo anterior del presente decreto exento.
