@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Pedro Humberto Allende", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de diciembre de 2009 y 17 de marzo de 2010, otorgadas ante los Notarios Públicos de Santiago don José Gabriel Araya Maggi, reemplazante del Titular don Pablo Alberto González Caamaño, la primera, y don Pablo Alberto González Caamaño, la segunda.
