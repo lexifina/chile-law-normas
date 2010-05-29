@@ -1,0 +1,1 @@
+Modifícase el decreto exento de Hacienda Nº 993, de 8 de septiembre de 2009 , en el sentido de establecer que el funcionamiento de la Feria Internacional "Aqua Sur 2010" a que se refiere dicho decreto, será desde el 20 al 23 de octubre de 2010, ambas fechas inclusive, y no aquellas fechas que se indican en el aludido decreto.
