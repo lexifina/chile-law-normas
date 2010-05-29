@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Tecnológica para la Minería", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de octubre de 2009 y 27 de enero de 2010, otorgadas ante los notarios públicos de Santiago, don Humberto Santelices Narducci, la primera, y don Germán Rousseau del Río, reemplazante del titular, don Humberto Santelices Narducci, la segunda.
