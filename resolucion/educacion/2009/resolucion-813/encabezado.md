@@ -1,0 +1,7 @@
+REGLAMENTA LA EJECUCIÓN DE LAS ASIGNACIONES PRESUPUESTARIAS DESTINADAS A IMPLEMENTAR UN SISTEMA DE INFORMACIÓN PARA PROCESAR, GENERAR Y ENTREGAR INFORMACIÓN RELATIVA A LA ADMINISTRACIÓN Y FISCALIZACIÓN DE LAS SUBVENCIONES A LOS ESTABLECIMIENTOS EDUCACIONALES
+Núm. 813.- Santiago, 30 de diciembre de 2009.- Considerando:
+Que la Ley Nº 20.407 de Presupuestos del Sector Público para el año 2010, Partida 09, Capítulo 01, Programa 21, Subtítulo 24, Item 03, Asignación 532, Glosa 04 y Subtítulo 33, Item 03 Asignación 010, Glosa 04, contempla las Asignaciones Presupuestarias denominadas "Sistema de Información y Gestión Escolar", las cuales consignan recursos destinados a implementar un sistema de información para procesar, generar y entregar información relativa a la administración y fiscalización de las subvenciones a los establecimientos educacionales.
+Que para dichos fines se considera la adquisición de equipamiento computacional y de programas, además de la contratación de servicios que permitan desarrollar y procesar información.
+Que, la citada glosa presupuestaria señala que, mediante resolución del Ministerio de Educación, visado por la Dirección de Presupuestos, se reglamentará la forma cómo se ejecutarán estos recursos y las acciones y actividades que se financiarán, y
+Visto: Lo dispuesto en ley Nº 18.956, que reestructura el Ministerio de Educación; ley Nº 20.407, de Presupuestos del Sector Público para el año 2010; D.F.L. Nº 2, de Educación, de 1998, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Resuelvo:
