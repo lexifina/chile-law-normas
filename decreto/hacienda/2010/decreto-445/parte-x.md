@@ -1,0 +1,2 @@
+Nómbrase, a contar del 1 de abril de 2010, a don Erwin Gudenschwager Jiménez, RUT Nº 8.742.947-4 en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la IX Región de la Araucanía.
+El señor Gudenschwager Jiménez, por razones impostergables de buen servicio, asumió sus funcionas en la fecha que señala, sin esperar la total tramitación de este decreto.
