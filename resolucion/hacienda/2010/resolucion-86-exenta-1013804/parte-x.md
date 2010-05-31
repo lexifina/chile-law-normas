@@ -1,0 +1,2 @@
+Delega en el Director de Grandes Contribuyentes la facultad de resolver las solicitudes de devolución de remanente de crédito fiscal IVA originado en la adquisición de petróleo diesel, presentadas por los contribuyentes en conformidad a lo dispuesto por la ley Nº 20.258.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII en mayo, de 2010.
