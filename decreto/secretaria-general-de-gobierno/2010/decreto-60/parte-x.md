@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2010, como Director Nacional, Grado 1-C del Instituto Nacional de Deportes, a don Gabriel Ruiz-Tagle Correa, RUT 6.370.783-K, quien, por razones de buen servicio, deberá asumir funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
