@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por la Dra. Angélica Paz Verdugo Sobral, RUN 7.814.856-K, al cargo de Directora del Servicio de Salud Metropolitano Sur, grado 2º E.U.S., titular, a contar del 23 de abril de 2010.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Metropolitano Sur.
