@@ -1,0 +1,2 @@
+Nómbrase, a contar del 16 de abril de 2010, a don Arturo Lillo Díaz, RUT Nº 5.334.072-5 en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la XII Región de Magallanes y Antártica Chilena.
+El señor Lillo Díaz, por razones impostergables de buen servicio, asumió sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
