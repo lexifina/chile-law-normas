@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DE DON JORGE LASTRA TORRES AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO CENTRAL
+Núm. 22.- Santiago, 15 de marzo de 2010.- Visto: La renuncia no voluntaria presentada por el Dr. Jorge Lastra Torres; lo dispuesto en el artículo quincuagésimo octavo de la ley Nº 19.882; los artículos 148 y 154 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
