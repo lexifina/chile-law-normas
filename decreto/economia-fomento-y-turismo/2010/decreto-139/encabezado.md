@@ -1,0 +1,3 @@
+NOMBRA A DON NÉSTOR ARTURO JOFRÉ NÚÑEZ COMO SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO, REGIÓN DE TARAPACÁ
+Núm. 139.- Santiago, 31 de marzo de 2010.- Visto: Ley Nº 20.407; Arts. Nos 3º, 7º y 14º D.F.L. Nº 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, Estatuto Administrativo; Art. Nº 19º de la ley Nº 19.185; D.F.L. Nº 1/18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el D.F.L. 1-19.175, de 2005, del Ministerio del Interior; en el D.F.L. Nº 9, de 2007, del Ministerio de Hacienda; resolución Nº 1.600, de 2008, de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
