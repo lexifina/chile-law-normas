@@ -1,0 +1,1 @@
+Artículo transitorio: Las declaraciones de zonas saturadas o latentes, realizadas en virtud de la norma secundaria de SO2 contenida en el DS. Nº 185/91, se mantendrán vigentes en tanto no se cuente con mediciones efectuadas según lo establecido en esta norma.
