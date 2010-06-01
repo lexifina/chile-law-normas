@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por doña Ivis Doris Dinamarca Jara, RUT: 6.139.033-2, al cargo Directivo, Titular, grado 4º EUS., Secretaria Regional Ministerial de Educación, de la Región de Aysén del General Carlos Ibáñez del Campo, a contar del 11 de marzo de 2010.
+2.- Déjase establecido que la citada funcionaria no estuvo sometida a Sumario Administrativo ni Investigación Sumaria.
