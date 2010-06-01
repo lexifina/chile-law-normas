@@ -1,0 +1,3 @@
+1º. Acéptase, a contar del 1 de abril de 2010, la renuncia no voluntaria presentada por don Enrique Astudillo Pinto, RUN Nº 11.402.250-0, Profesional, al cargo de Secretario Regional Ministerial, grado 4º Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación Región de Valparaíso.
+2º. Declárase que el Sr. Astudillo Pinto reasumirá su grado 5º de la Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Valparaíso, a contar del 1 de abril del presente año.
+3º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
