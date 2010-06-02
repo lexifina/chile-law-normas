@@ -1,0 +1,2 @@
+Acéptase a contar del 1 de abril de 2010, la renuncia voluntaria de don Iván Francisco Petrovich Altamirano (RUN 4.611.285-7), a su cargo de Secretario Regional Ministerial de Los Lagos, Grado 4º EUR., de la Planta de Directivos de este Ministerio, con residencia en Puerto Montt.
+Se deja constancia que don Iván Francisco Petrovich Altamirano, no se encuentra sujeto a investigación sumaria ni sumario administrativo.
