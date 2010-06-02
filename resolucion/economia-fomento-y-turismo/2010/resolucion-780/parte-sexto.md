@@ -1,0 +1,2 @@
+Artículo sexto. Condiciones para autorizar el ingreso y uso de servicios portuarios: El Servicio verificará el cumplimiento, por parte de las naves pesqueras de pabellón extranjera a las cuales se preste apoyo logístico respecto de lo señalado en la resolución Nº 1.659, de 2004.
+El Servicio comunicará a la Directemar la decisión, respecto del cumplimiento de la resolución Nº 1.659, de 2004, para los fines de autorizar o rechazar el ingreso de la nave de apoyo a puerto nacional.
