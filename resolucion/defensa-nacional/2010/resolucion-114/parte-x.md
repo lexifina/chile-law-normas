@@ -1,0 +1,6 @@
+1. Resolución 114, de 4 de enero de 2010, Subsecretaría de Marina, Ministero de Defensa Nacional, autorizó a Salmones Chiloé S.A., sociedad chilena, RUT 96.535.920-6, con domicilio en Avenida El Bosque Norte Nº 0177, oficina 1002, Las Condes, Santiago, para transferir a Salmones Itata S.A, sociedad chilena, RUT 76.653.690-5, con domicilio en Avenida Presidente Riesco 5711, oficina 1201, Las Condes, Santiago, la concesión de acuicultura de porción de agua y fondo de mar, otorgada por resolución 1.616, de fecha 21 de octubre de 2002, del Ministerio de Defensa Nacional, Subsecretaría de Marina , ubicada en Caleta Norte, Estero Largo, Isla Melchor, comuna y provincia de Aysén, XI Región de Aysén del General Carlos Ibáñez del Campo, individualizada en los planos 338/2002-A y 339/2002-A, visados por la Autoridad Marítima de Puerto Aguirre, con el objeto de amparar la instalación y operación de un cultivo del grupo de especies Salmónidos, los que se deben desarrollar dentro del área asignada.
+2. Superficie 10,12 hectáreas delimitada por:
+Vértice A Lat. 45°04'50" S. Long. 74°09'10" W.
+Vértice B Lat. 45°04'50" S. Long. 74°09'00" W.
+Vértice C Lat. 45°05'05" S. Long. 74°09'00" W.
+Vértice D Lat. 45°05'05" S. Long. 74°09'10" W.
