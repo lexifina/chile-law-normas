@@ -1,0 +1,1 @@
+Artículo primero. Ámbito de aplicación y objeto: Las naves que presten servicio de apoyo logístico a las naves pesqueras de bandera extranjera que operan en alta mar deberán acogerse al procedimiento y exigencias establecidas en los artículos siguientes para la tramitación de la respectiva autorización de acceso y uso de los servicios en puertos nacionales.

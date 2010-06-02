@@ -1,0 +1,1 @@
+Artículo quinto. El idioma de los documentos fundantes: La documentación deberá ser presentada en el idioma de origen y en español. La documentación traducida al español debe estar validada por el Consulado, Embajada u otra autoridad pertinente del país del Pabellón de la nave pesquera.
