@@ -1,0 +1,6 @@
+1. Resolución 112, de 4 de enero de 2010, Subsecretaría de Marina, Ministerio de Defensa Nacional, autorizó a Salmones Chiloé S.A., sociedad chilena, RUT 96.535.920-6, con domicilio en Avenida El Bosque Norte 0177, oficina 1002, Las Condes, Santiago, para transferir a la Salmones Itata S.A., sociedad chilena, RUT 76.653.690-5, con domicilio en Avenida Presidente Riesco 5711, oficina 1201, Las Condes, Santiago, la Concesión de Acuicultura de Porción de Agua y Fondo de Mar, otorgada por resolución 1.633, de fecha 28 de octubre de 2002, del Ministerio de Defensa Nacional, Subsecretaría de Marina , ubicada en Canal Ninualac, Isla Melchor, Caleta Norte-Centro, comuna y provincia de Aysén, XI Región de Aysén del General Carlos Ibáñez del Campo, individualizada en los planos 332/2002-A y 333/2002-A, visados por la Autoridad Marítima de Puerto Aguirre, con el objeto de amparar la instalación y operación de un cultivo del grupo de especies Salmónidos, los que se deben desarrollar dentro del área asignada.
+2. Superficie 10,13 hectáreas delimitada por:
+Vértice A Lat. 45°02'00,00" S. Long. 74°02'30,00" W.
+Vértice B Lat. 45°02'00,00" S. Long. 74°02'20,00" W.
+Vértice C Lat. 45°02'15,00" S. Long. 74°02'20,00" W.
+Vértice D Lat. 45°02'15,00" S. Long. 74°02'30,00" W.
