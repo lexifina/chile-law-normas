@@ -1,0 +1,1 @@
+Artículo séptimo. Solicitud de recepción de la nave: Para solicitar la recepción de la nave, una vez aceptada la solicitud por parte del Servicio, se deberá presentar el formulario, con la aceptación debidamente firmada y timbrada a la Autoridad Marítima correspondiente al puerto de recalada.
