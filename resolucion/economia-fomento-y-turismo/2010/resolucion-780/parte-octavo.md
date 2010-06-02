@@ -1,0 +1,1 @@
+Artículo octavo. De la Inspección en Puerto: Las naves de apoyo autorizadas a ingresar a puerto serán inspeccionadas a su recalada, en cuanto a la verificación de la información proporcionada en el formulario de solicitud de acceso. Para este efecto, se deberán dar las facilidades para que los funcionarios realicen dicha inspección.
