@@ -1,0 +1,3 @@
+1.- Modifícase la resolución exenta Nº 1.447, de 2010 , de esta Subsecretaría, que fijó tamaños mínimos de extracción para los recursos Lenguado (Paralichthys microps, Paralichthys adspersus, Hippoglossina macrops) y Corvina (Cilus gilberti), en el sentido de incorporar el siguiente numeral 5.-, nuevo:
+"5.- La medida relativa al tamaño mínimo de extracción para el recurso Corvina comenzará a regir en el plazo de 2 años contados desde la publicación de la presente resolución en el Diario Oficial, esto es, a partir del día 30 de abril del año 2012.".
+2.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante y al Servicio Nacional de Pesca.
