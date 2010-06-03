@@ -1,0 +1,2 @@
+Acéptase, a contar del 22 de marzo de 2010, la renuncia voluntaria de don Cristián Rodrigo Pavez Herrera (RUN 10.065.927-1), a su cargo de Secretario Regional Ministerial del Libertador Bernardo O'Higgins, Grado 5º EUR., de la Planta de Directivos de este Ministerio, con residencia en Rancagua.
+Se deja constancia que don Cristián Rodrigo Pavez Herrera no se encuentra sujeto a investigación sumaria ni sumario administrativo.
