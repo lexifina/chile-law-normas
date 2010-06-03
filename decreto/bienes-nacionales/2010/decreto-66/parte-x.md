@@ -1,0 +1,2 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria de don Osvaldo Abdala Valenzuela (RUN. 12.347.272-1), a su cargo de Secretario Regional Ministerial de Arica y Parinacota, Grado 4º EUR., de la Planta de Directivos de este Ministerio, con residencia en Arica.
+Se deja constancia que don Osvaldo Abdala Valenzuela no se encuentra sujeto a investigación sumaria ni sumario administrativo.
