@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del 31 de marzo de 2010, como Gobernador Provincial Titular de Bío Bío grado 3° EUR, en el Escalafón del Servicio de Gobierno Interior, a don Renato Felipe Paredes Larenas (7.948.515-2) quien, por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- Además percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Los antecedentes personales del señor Paredes Larenas, se encuentran registrados en la Contraloría General de la República.
+4.- Impútese el gasto correspondiente al ítem 21.01.001, del Presupuesto del Servicio de Gobierno Interior.
