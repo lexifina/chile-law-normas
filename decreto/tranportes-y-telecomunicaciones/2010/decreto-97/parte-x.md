@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a don Gustavo Fernando Faraldo Iriarte, RUT: 6.428.180-1, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Magallanes y Antártica Chilena, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
