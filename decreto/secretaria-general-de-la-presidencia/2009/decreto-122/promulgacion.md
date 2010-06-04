@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.- Francisco Vidal Salinas, Ministro de Defensa Nacional.- Sergio Bitar Chacra, Ministro de Obras Públicas.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Claudio Alvarado Andrade, Subsecretario General de la Presidencia.
