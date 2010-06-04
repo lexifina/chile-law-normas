@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON GUSTAVO FERNANDO FARALDO IRIARTE AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA
+Núm. 97.- Santiago, 29 de marzo de 2010.- Vistos: Lo establecido en el artículo 32º Nº 7 de la Constitución Política de la República de Chile; los artículos 4°, 7°, 146°, letra a), y 147° del DFL N° 29 de 2004, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley N° 18.834; decreto N° 91 de 2009 de la Subsecretaría de Transportes y demás normativa aplicable.
+Considerando: La carta de renuncia presentada por don Gustavo Fernando Faraldo Iriarte, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Magallanes y Antártica Chilena, grado 4° de la EUS, de la Planta de la Subsecretaría de Transportes.
+Decreto:
