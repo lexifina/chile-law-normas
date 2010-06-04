@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria presentada por don Álvaro Antonio Elizalde Soto, RUT 8.403.523-8, a su cargo de Superintendente de Seguridad Social, en el carácter de Titular, grado 1º, E.F.
