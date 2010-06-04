@@ -1,0 +1,1 @@
+Salvador Delgadillo Bascuñán, Alcalde.
