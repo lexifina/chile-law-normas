@@ -1,0 +1,1 @@
+Artículo 8º: La Administración Municipal informará al Juez de Policía Local respectivo el cumplimiento de los trabajos en los días ordenados por el Juez. El informe señalado deberá efectuarse dentro de los quince días hábiles siguientes a la ejecución de la última jornada de trabajo realizada por la persona beneficiada.
