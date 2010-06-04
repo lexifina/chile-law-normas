@@ -1,0 +1,5 @@
+1º Modifícase el territorio jurisdiccional de la Junta Electoral Tercera de la Provincia de Valparaíso, con sede en Villa Alemana, el que estará formado por las Circunscripciones electorales de Villa Alemana y Limache.
+2º Modifícase el territorio jurisdiccional de la Junta Electoral de la Provincia de Valparaíso, con sede en Quilpué, el que estará formado por las Circunscripciones electorales de Quilpué, El Belloto y Olmué.
+3º Modifíquese el territorio jurisdiccional de la Junta Electoral de la Provincia de Quillota, con sede en Quillota, el que estará formado por las Circunscripciones electorales de Quillota, San Pedro de Quillota y La Cruz.
+4º Déjese constancia que la Junta Electoral de la Provincia de Quilpué, con sede en Quilpué, se denominará Junta Electoral Primera de la Provincia de Marga Marga, manteniendo la misma sede e integración actuales.
+5º Déjese constancia que la Junta Electoral Tercera de la Provincia de Valparaíso, con sede en Villa Alemana, se denominará Junta Electoral Segunda de la Provincia de Marga Marga, manteniendo la misma sede e integración actuales.
