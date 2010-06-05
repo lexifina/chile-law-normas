@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DE DON RICARDO SAAVEDRA MAFFET AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD AYSÉN DEL GENERAL CARLOS IBÁÑEZ DEL CAMPO
+Núm. 32.- Santiago, 30 de marzo de 2010.- Visto: La renuncia no voluntaria presentada por el Dr. Ricardo Saavedra Maffet; lo dispuesto en el artículo quincuagésimo octavo de la ley Nº 19.882; los artículos 98 letra d), 148 y 154 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
