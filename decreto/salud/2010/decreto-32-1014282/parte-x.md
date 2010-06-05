@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Ricardo Saavedra Maffet, RUN 4.486.353-7, al cargo de Director del Servicio de Salud Aysén del General Carlos Ibáñez del Campo, grado 2° E.U.S., titular, a contar del 16 de abril de 2010.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo y que tendrá derecho a los beneficios por cambio de residencia, y a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demanden la asignación e indemnización señaladas en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Aysén del General Carlos Ibáñez del Campo.
