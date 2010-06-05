@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social y de Promoción de la Salud Integral para Personas Afectadas por Violaciones a los Derechos Humanos", que podrá usar también el nombre de "O.N.G. Exil Chile", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº172, con fecha 18 de enero de 2010, otorgado ante el Notario Público de Viña del Mar, don Raúl Farren Paredes.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
