@@ -1,0 +1,2 @@
+1.- Autorízase a don Felipe Cristián Fernández Contreras, para suscribir mediante firma electrónica avanzada y automática, los comprobantes de atención ciudadana que emite la "Oficina de Atención al Ciudadano - Sistema Integrado de Atención al Ciudadano (SIAC)".
+2.- La firma electrónica avanzada y automática, podrá ser emitida tanto en día hábil, como en día inhábil, entendiéndose que son inhábiles los días sábados, los domingos y los festivos, según lo dispuesto en el artículo 25 de la ley Nº 19.880.
