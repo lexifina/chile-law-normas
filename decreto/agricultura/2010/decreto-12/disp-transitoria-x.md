@@ -1,0 +1,1 @@
+Artículo transitorio: Fíjase el plazo de un año, contado desde la fecha de publicación de esta modificación reglamentaria, para que los productores ajusten sus procesos y el etiquetado de sus productos a las exigencias consignadas en la presente normativa.
