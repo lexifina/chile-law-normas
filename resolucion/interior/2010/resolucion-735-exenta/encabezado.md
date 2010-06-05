@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A CORPORACIÓN NUESTRA CASA
+Núm. 735 exenta.- Santiago, 28 de abril de 2010.- Vistos: Lo solicitado por la entidad denominada Corporación Nuestra Casa, mediante presentaciones de 15.11.09, y 22.04.10; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones, la Ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; Ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; Art. 2º de la ley Nº 19.175; DFL, decreto Nº 253 de 11.03.10, que designa al Intendente de la Región Metropolitana de Santiago; y resolución Nº 1.600/08 de la Contraloría General de la República,
+Resuelvo:
