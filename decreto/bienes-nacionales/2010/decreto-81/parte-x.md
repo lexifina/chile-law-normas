@@ -1,0 +1,2 @@
+1. Modifícase el decreto supremo Nº 54 de fecha 12 de abril de 2010 , que nombra en el cargo de Secretaria Regional Ministerial a doña Paola La Rocca Mattar (RUT 10.993.250-7), en el cargo de Secretaria Regional Ministerial de Valparaíso, Grado 5° EUR., de la Planta de Directivos de esta Secretaría de Estado, con residencia en Valparaíso en el sentido que su fecha de nombramiento es el día 15 de abril y no como lo indica el decreto a modificar.
+2. El presente decreto pasará a formar parte integrante del que modifica para todos los fines legales.
