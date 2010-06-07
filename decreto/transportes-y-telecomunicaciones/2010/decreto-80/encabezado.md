@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA YANIRA ELIZABETH ARDILES NEIRA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE ATACAMA
+Núm. 80.- Santiago, 18 de marzo de 2010.- Vistos: Lo establecido en el artículo 32º Nº 7 de la Constitución Política de la República de Chile; los artículos 4º, 7º, 146º, letra a), y 147º del DFL Nº 29 de 2004, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834; decreto Nº 82 de 2009 de la Subsecretaría de Transportes y demás normativa aplicable.
+Considerando: La carta de renuncia presentada por doña Yanira Elizabeth Ardiles Neira, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes,
+Decreto:
