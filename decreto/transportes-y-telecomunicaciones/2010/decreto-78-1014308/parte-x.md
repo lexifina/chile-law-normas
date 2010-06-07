@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a doña Alejandra Eliana Aguilar Gallardo, RUT 8.890.735-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
