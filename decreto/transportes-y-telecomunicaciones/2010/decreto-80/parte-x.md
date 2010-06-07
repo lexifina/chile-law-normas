@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a doña Yanira Elizabeth Ardiles Neira, RUT 14.099.177-5, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
