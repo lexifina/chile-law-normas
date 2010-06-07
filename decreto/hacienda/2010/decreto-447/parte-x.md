@@ -1,0 +1,2 @@
+Nómbrase a contar del 12 de abril de 2010, a don Miguel Quezada Torres, RUT. Nº 10.706.023-5, en el cargo de Secretario Regional Ministerial de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la I Región de Tarapacá.
+El señor Quezada Torres, por razones impostergables de buen servicio, asumió sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
