@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a don Humberto Alex Araya Pizarro, RUT 8.974.819-4, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Antofagasta, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
