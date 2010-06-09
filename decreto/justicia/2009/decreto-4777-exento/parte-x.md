@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación para el Desarrollo Sustentable Tralcao", que, podrá usar también el nombre de "O.N.G. Tralcao Sustentable", con domicilio en la provincia de Valdivia, Décimo Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 3.941, con fecha 26 de agosto de 2008, otorgado ante la Notario Público de Valdivia, doña Carmen Podlech Michaud.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
