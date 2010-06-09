@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Cultural y Artístico", que podrá usar también el nombre de "O.N.G. Centro Cultural Registro Civil e Identificación", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 27, con fecha 15 de enero de 2010, y la escritura pública, de fecha 26 de marzo de 2010, otorgados ante la Notario Público de Santiago, doña Linda Scarlett Bosch Jiménez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
