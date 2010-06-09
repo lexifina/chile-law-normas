@@ -1,0 +1,1 @@
+Artículo transitorio 2°.- Si transcurridos los seis primeros años de vigencia del Registro, no se ha dado cumplimiento al requisito de Gestión señalado en los artículos 12, 13 y 14 del presente reglamento, se procederá a dejar sin efecto la respectiva inscripción.
