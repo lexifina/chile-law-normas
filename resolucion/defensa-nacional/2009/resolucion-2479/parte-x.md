@@ -1,0 +1,1 @@
+1.- Declárase ampliado, entre el 22 de noviembre de 2006 y el 22 de noviembre de 2007, ambas fechas inclusive, el plazo para iniciar actividades de acuicultura autorizadas mediante resolución Nº 840, de fecha 5 de abril de 2005, del Ministerio de Defensa Nacional , Subsecretaría de Marina.
