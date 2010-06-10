@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 11 de marzo de 2010, la renuncia no voluntaria presentada por don Jaime Toro Standen, RUN Nº 9.667.371-K, profesional, al cargo de Secretario Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Atacama.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
