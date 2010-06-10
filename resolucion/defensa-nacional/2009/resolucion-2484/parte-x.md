@@ -1,0 +1,1 @@
+Declárase ampliado, entre el 22 de noviembre de 2006 y el 22 de noviembre de 2007, ambas fechas inclusive, el plazo para iniciar actividades de acuicultura por fuerza mayor, autorizada mediante resolución Nº 862, de fecha 8 de abril de 2005, del Ministerio de Defensa Nacional, Subsecretaria de Marina .
