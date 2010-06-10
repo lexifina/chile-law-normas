@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 11 de marzo de 2010, la renuncia no voluntaria presentada por doña María Inés Verdugo Escobar, RUN Nº 8.095.362-3, Profesional, al cargo de Secretaria Regional Ministerial, grado 4º de la Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Antofagasta.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
