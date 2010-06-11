@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Edgardo Pique González, RUT Nº 9.260.724-0, a su cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la V Región, en el Grado 4º de la E.U.S, en la ciudad de Valparaíso, a contar del 1º de abril de 2010.
+2.- Se establece que el señor Pique González no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
