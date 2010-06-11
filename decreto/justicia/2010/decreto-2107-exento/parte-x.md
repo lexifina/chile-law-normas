@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación María Jesús", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de septiembre de 2007 y 21 de enero 2010, otorgadas ante los Notarios Públicos de Concepción, don Carlos Roberto Álvarez Núñez, la primera, y don Luis Armando Carrillo Caro, suplente del titular, don Carlos Alberto Miranda Jiménez la segunda.
