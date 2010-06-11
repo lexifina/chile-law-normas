@@ -1,0 +1,3 @@
+1. Desígnase a D. Mónica Patricia Winckler Rietzsch, RUT 7.031.353-7, en el cargo de Secretaria Regional Ministerial de Salud de la Región de Los Lagos, grado 2° EUS., 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19º de la Ley Nº 19.185, a contar del 1 de abril de 2010.
+2. El desempeño de estas funciones está afecto a rendición de fianza, y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Ítem 21-01-001, del presupuesto del Ministerio de Salud.
