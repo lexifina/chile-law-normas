@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporacion de Defensa de los Derechos de los Empresarios del Transporte Terrestre" que podrá usar también el nombre de "CORDETT", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio de 2009 y 01 de diciembre de 2009, ambas otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
