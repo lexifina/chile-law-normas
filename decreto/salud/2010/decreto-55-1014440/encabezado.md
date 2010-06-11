@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DEL DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO ORIENTE DR. HÉCTOR OLGUÍN ÁLVAREZ
+Núm. 55.- Santiago, 6 de mayo de 2010.- Visto: La renuncia no voluntaria presentada por el Dr. Héctor Olguín Álvarez; lo dispuesto en el artículo quincuagésimo octavo de la Ley Nº 19.882; los artículos 148 y 154 del Decreto con Fuerza de Ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:

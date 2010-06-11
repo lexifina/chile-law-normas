@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Héctor Olguín Álvarez, RUN 6.953.245-4, al cargo de Director del Servicio de Salud Metropolitano Oriente, grado 2º E.U.S., Titular, a contar del 10 de junio de 2010.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido Decreto con Fuerza de Ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Metropolitano Oriente.
