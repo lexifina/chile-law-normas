@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL DE LA REPÚBLICA DE CHILE LA NORMA TÉCNICA QUE INDICA
+Santiago, 8 de junio de 2010.- Hoy se decretó lo que sigue:
+Núm. 406 exento.- Visto: Lo solicitado por el Instituto Nacional de Normalización por Carta Nº 3000 - 0609 - 09 de 29 de diciembre de 2009; el Oficio Nº 1.683, de 12 de mayo de 2010, del Jefe del Departamento Acceso a Mercados (S) DIRECON del Ministerio de Relaciones Exteriores; el Ord Nº 150, de 19 de mayo de 2010, de la Jefa de la División Técnica de Estudio y Fomento Habitacional (S) del MINVU; el Oficio Nº 012691, de 20 de marzo de 2008, de la Contraloría General de la República, por el cual señaló que estos decretos no están afectos al trámite de toma de razón; el artículo 13º, letra c), del D.L. Nº 1.305, de 1975; y el artículo 3º, incisos quinto y sexto del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+Decreto:
