@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Ascender sin Fronteras", que podrá usar también el nombre de "O.N.G. ASIF", con domicilio en la Provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 157, con fecha 26 de junio de 2009, y las escrituras públicas, de fecha 10 de noviembre de 2009, y 28 de enero de 2010, otorgados ante la Notario Público de Iquique, doña María Antonieta Niño de Zepeda Parra.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
