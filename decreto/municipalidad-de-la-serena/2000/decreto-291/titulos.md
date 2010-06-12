@@ -11,3 +11,4 @@ TITULO VI Del Consejo Comunal de la Cultura
 TITULO VII Del Consejo Comunal de Turismo
 TITULO VIII Del Fondo de Desarrollo Vecinal y Fondos Concursables
 TITULO IX Del Consejo Comunal de la Infancia
+TÍTULO X DE LOS PRESUPUESTOS PARTICIPATIVOS
