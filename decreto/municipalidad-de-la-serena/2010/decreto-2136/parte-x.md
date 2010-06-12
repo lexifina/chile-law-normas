@@ -1,0 +1,7 @@
+1.- Modifíquese la Ordenanza de Participación Ciudadana de la Municipalidad de La Serena, aprobada mediante decreto alcaldicio Nº 291/00 de 28 de enero de 2000 , incluyendo un nuevo título, denominado: "Título X, de Los Presupuestos Participativos", el cual contemplará tres artículos numerados bajo el 91, 92 y 93, del siguiente tenor:
+TÍTULO X
+DE LOS PRESUPUESTOS PARTICIPATIVOS
+Artículo 91º: La Municipalidad de La Serena, incorpora en su gestión el Programa denominado "Presupuesto Participativo" reconociéndolo como una nueva modalidad de participación ciudadana y de consenso.
+Artículo 92º: El Presupuesto Participativo se define como un instrumento de planificación anual que tiene por objeto determinar la priorización de las demandas de la comuna, constituyendo una herramienta de participación ciudadana que permite a la comunidad decidir, en conjunto con autoridades locales como el Alcalde y Concejales, en qué se invertirán los recursos que el municipio destina para el desarrollo de su comuna. Esto implica que los vecinos diagnostiquen, prioricen, deliberen (votaciones libres) y ejecuten un conjunto de proyectos públicos locales destinados a satisfacer las necesidades de la comuna.
+Artículo 93º: El Programa de Presupuesto Participativo se regirá por un Reglamento Interno, que establecerá el procedimiento, organización del proceso y demás normativa pertinente.
+2.- Publíquese el presente decreto en el Diario Oficial, en el sitio web de la Municipalidad de La Serena y en la página www.laserena.cl/transparencia.
