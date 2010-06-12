@@ -1,0 +1,1 @@
+Artículo Transitorio: Fíjase el plazo de un año, contado desde la fecha de publicación en el Diario Oficial de esta modificación reglamentaria, para que los productores ajusten sus procesos a las exigencias consignadas en la presente normativa.
