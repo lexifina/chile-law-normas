@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Otro Puerto", con domicilio en la Provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de julio de 2009 y 14 de enero 2010, otorgadas ante el Notario Público de La Serena, don Óscar Fernández Mora.
