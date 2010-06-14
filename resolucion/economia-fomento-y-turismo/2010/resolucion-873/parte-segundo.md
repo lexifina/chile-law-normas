@@ -1,0 +1,1 @@
+Artículo segundo: La presente resolución regirá a contar de su publicación en el Diario Oficial, salvo para aquellas personas que a la fecha de su publicación se encuentren autorizadas por resolución de la Subsecretaría de Pesca para importar ovas de especies salmónidas, en cuyo caso comenzará a regir transcurrido 1 mes desde su publicación en el Diario Oficial.
