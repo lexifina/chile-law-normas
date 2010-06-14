@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes de La Calera", con domicilio en la comuna de La Calera, provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio y 17 de noviembre de 2009, ambas otorgadas ante la Notario Público de La Calera, doña Lidia María Chahuán Issa.
