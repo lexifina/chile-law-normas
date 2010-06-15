@@ -1,0 +1,3 @@
+1.- Derógase el decreto (V. y U.) Nº 2, de 2007.
+2.- Establécese que durante la ausencia o impedimento de doña María Francisca Cruz Urra, RUN. 13.658.290-9, Directora SERVIU Región de Valparaíso grado 3 EUR., dicho cargo será subrogado en primer lugar por doña Ivonne Toledo Ojeda, RUN 14.487.054-9, Jefa de Departamento Programación y Control y en segundo lugar por doña Carmen Zepeda Cañete, RUN 7.718.265-9, Jefa de Departamento de Finanzas, ambas grado 5 EUR., de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho SERVIU.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
