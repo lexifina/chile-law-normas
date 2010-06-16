@@ -1,0 +1,1 @@
+Artículo 7: "En caso que la contratación de estudios, proyectos o asesorías se realice bajo modalidad de propuesta privada o trato directo en conformidad con los decretos supremos singularizados en el artículo precedente, no se exigirá la autorización establecida en el inciso segundo del artículo segundo del D.S. MOP Nº 48".
