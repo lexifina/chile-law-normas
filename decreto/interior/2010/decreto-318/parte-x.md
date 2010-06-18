@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2010, como Director Administrativo, grado 2º EUR., en la Planta de la Presidencia de la República, a don Aldo Andrés Sabat Pietracaprina (7.192.169-7), quien por razones impostergables de buen servicio debió asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
