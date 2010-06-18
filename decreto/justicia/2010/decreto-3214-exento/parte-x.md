@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Fundación Ciudadano Responsable", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 24 de noviembre de 2009, otorgada ante la Notario Público de Santiago, doña María Loreto Zaldívar Grass, suplente del titular, don Patricio Zaldívar Mackenna.
