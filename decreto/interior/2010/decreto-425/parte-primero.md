@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a Carabineros de Chile la condecoración "Servicios Meritorios a la República", en grado de Caballero, Estrella de Plata, en servicios al 27.02.2010, la que será puesta simbólicamente en el Estandarte Institucional.
