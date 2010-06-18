@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Fundación Educacional San Francisco de la Araucanía", pudiendo usar como nombre de fantasía el nombre de "Fundación San Francisco", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de abril de 2009 y 12 de marzo de 2010, otorgadas ante el Notario Público de Temuco, don Humberto Toro Martínez-Conde.
