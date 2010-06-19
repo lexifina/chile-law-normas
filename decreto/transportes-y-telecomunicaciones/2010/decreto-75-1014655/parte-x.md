@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a doña Claudia Marcela Bravo Vallejos, RUT 10.621.458-1, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Coquimbo, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
