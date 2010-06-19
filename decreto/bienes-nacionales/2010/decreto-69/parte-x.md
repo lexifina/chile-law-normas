@@ -1,0 +1,2 @@
+Acéptase a contar del 11 de marzo de 2010, la renuncia voluntaria de doña Mónica Bazán Garmendia, (RUN. 9.043.584-1), a su cargo de Secretaria Regional Ministerial de Coquimbo, Grado 5º EUR., de la Planta de Directivos de este Ministerio, con residencia en La Serena.
+Se deja constancia que doña Mónica Bazán Garmendia, se encuentra sometida a Sumario Administrativo efectuado por Contraloría Regional de Coquimbo iniciado de acuerdo a resolución exenta Nº 110 de 23 de abril de 2008.
