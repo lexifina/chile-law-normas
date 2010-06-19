@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a doña Vivianne Macarena Fernández Mora, RUT 10.044.620-0, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de la Araucanía, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
