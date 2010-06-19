@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a don Mauricio Humberto Valderrama Álvarez, RUT 12.692.372-4, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Libertador Bernardo O'Higgins, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
