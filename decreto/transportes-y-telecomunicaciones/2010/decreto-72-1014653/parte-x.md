@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a don Mauricio Alejandro Barría Mena, RUT: 12.994.030-1, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
