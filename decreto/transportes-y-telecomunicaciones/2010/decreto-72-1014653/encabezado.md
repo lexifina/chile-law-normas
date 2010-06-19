@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON MAURICIO ALEJANDRO BARRÍA MENA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE LOS LAGOS
+Núm. 72.- Santiago, 18 de marzo de 2010.- Vistos: Lo establecido en el artículo 32º Nº 7 de la Constitución Política de la República de Chile; los artículos 4º, 7º, 146º, letra a), y 147º del D.F.L. Nº 29 de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; decreto Nº 57 de 2009 de la Subsecretaría de Transportes y demás normativa aplicable.
+Considerando: La carta de renuncia presentada por don Mauricio Alejandro Barría Mena, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes,
+Decreto:
