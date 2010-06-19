@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia voluntaria a don Baldemar Humberto Higueras Vivar, RUT: 5.215.226-7 al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
