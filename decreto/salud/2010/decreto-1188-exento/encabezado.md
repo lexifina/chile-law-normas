@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 361 EXENTO, DE 2003, QUE DECLARA FUENTE CURATIVA EL AGUA MINERAL DE LOS POZOS Nº 1 Y Nº 2 DE LAS TERMAS DE MALALCAHUELLO, COMUNA DE CURACAUTÍN, IX REGIÓN
+Núm. 1.188 exento.- Santiago, 8 de junio de 2010.- Visto: los antecedentes adjuntos; la solicitud del interesado; lo informado por la Secretaría Regional Ministerial de Salud de la Araucanía por Ord. Nº 339 de 2010, y por la División de Políticas Públicas Saludables del Ministerio de Salud por memorando Nº 335 de 2010; lo establecido en los artículos 1º, 2º y 4º del DFL Nº 237 de 1931; en el Título I del decreto Nº 106, de 1997, del Ministerio de Salud, que aprueba el Reglamento de Aguas Minerales y en los artículos 4º y 7º del DFL Nº 1 de 2005, del Ministerio de Salud, y
+Considerando: Que se ha determinado que la exacta ubicación de los pozos Nº 1 y Nº 2, de las Termas de Malalcahuello, no corresponde con lo establecido en el decreto que las declaró fuente curativa,
+Decreto:
