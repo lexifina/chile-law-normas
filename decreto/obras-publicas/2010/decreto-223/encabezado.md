@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON MANUEL ANTONIO ÁLVAREZ CHRISTIANSEN COMO SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS DE LA V REGIÓN
+Núm. 223.- Santiago, 28 de abril de 2010.- Vistos: La renuncia voluntaria adjunta; lo dispuesto en el Art. N° 147° del DFL N° 29, de 2004, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el DFL N° 291, de 1993, que fija el texto actualizado de la ley N° 19.175, del Ministerio del Interior, Orgánica Constitucional sobre Gobierno y Administración Regional; la ley N° 19.880 y en uso de las facultades que me confiere el DFL MOP N° 850, de 1997.
+Decreto:
