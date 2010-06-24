@@ -1,0 +1,7 @@
+1. Postérgase por tres meses conforme lo señalado en el ordinario Nº 1.044, de fecha 03 de junio de 2010, del Secretario Ministerial de Vivienda y Urbanismo Región del Bío Bío, lo dispuesto en el artículo 117 de la Ley General de Urbanismo y Construcciones, y el artículo 1.4.18 de la Ordenanza General de Urbanismo y Construcciones, los permisos de construcciones para los siguientes Usos de Suelo y Destinos:
+a) Uso de Suelo Infraestructura: para las edificaciones o instalaciones destinadas a Infraestructura Energética, del tipo Centrales de Generación de Energía, según Art. 2.1.29 (O.G.U.C), en todo el Límite Urbano del Plan Regulador Comunal Vigente y Seccional Puerto de Coronel, tal como se grafica en Plano CU-01.
+b) Uso de Suelo Actividad Productiva: en las Zonas S-1, S-2 y S-5 del Plan Regulador Vigente, tal como se grafica en Plano CU-02, con la siguiente excepción:
+* Talleres calificados como inofensivos por la
+Secretaría Ministerial de Salud.
+2. El objetivo de la postergación de permisos es evitar la instalación de nuevas centrales generadoras de energía eléctrica dentro del área urbana y restringir el uso industrial en aquellas zonas donde se permite junto con el destino residencial, y que de acuerdo al nuevo instrumento en trámite estarían prohibidas.
+3. Infórmese a la comunidad con la exhibición en el Hall del Edificio Municipal del presente decreto y los planos que forman parte integrante de él, en Los Notros Nº 1489, comuna de Coronel.
