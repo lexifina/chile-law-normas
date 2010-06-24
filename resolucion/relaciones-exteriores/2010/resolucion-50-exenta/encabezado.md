@@ -1,4 +1,0 @@
-DEJA SIN EFECTO RESOLUCIÓN Nº2.642 EXENTA, DE 2008, Y DESIGNA, EN EL SIGUIENTE ORDEN DE SUBROGANCIA, A FUNCIONARIOS QUE ACTUARÁN COMO DIRECTOR GENERAL DE POLÍTICA EXTERIOR
-Núm. 50 exenta.- Santiago, 8 de enero de 2010.- Vistos: Los artículos 4º y 81 de la ley Nº18.834, cuyo texto refundido fue fijado por el DFL Nº29, del Ministerio de Hacienda; el DFL Nº161, de 1978, del Ministerio de Relaciones Exteriores; la resolución exenta Nº2.642, de 2008, de esta Secretaría de Estado; la resolución Nº1.600, de 2008, y el oficio 21.282, de 2008, ambos de la Contraloría General de la República.
-Considerando: Que para un mejor ordenamiento, se hace necesario establecer un orden de subrogación del Director General de Política Exterior, en los períodos que, por cualquier causa, su titular se encuentre impedido de desempeñar el cargo.
-Resolución:
