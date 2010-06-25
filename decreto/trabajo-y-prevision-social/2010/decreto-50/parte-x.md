@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 26 de marzo de 2010, a don Patricio Urquieta García, RUT 14.548.968-7, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la III Región, en el grado 5º de la E.U.S., en la ciudad de Copiapó.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16° de la ley N° 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al Item 15.01.01.21.01.001 "Personal de Planta'', del presupuesto vigente de la Subsecretaría del Trabajo para el año 2010.
