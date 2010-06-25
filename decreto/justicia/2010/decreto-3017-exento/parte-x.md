@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarro11o Promoción y Fomento del Conocimiento y Tecnología Libre", que podrá usar también el nombre de "O.N.G. EDUCALIBRE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el N° 16.065, con fecha 22 de septiembre de 2008, y la escritura pública, de fecha 30 de diciembre de 2009, ambos otorgados ante el Notario Público de Santiago, don Osvaldo Pereira González.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
