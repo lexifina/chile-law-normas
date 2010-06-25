@@ -1,0 +1,8 @@
+1.- Acéptase, a contar del día 29 de marzo de 2010, la renuncia voluntaria presentada por don Alejandro Rodrigo de Lourdes Jiménez Mardones, RUN Nº 6.761.688-K, al cargo de Director Nacional de Gendarmería de Chile, Directivo Superior, Grado 1C, de la Escala Única de Sueldos de ese Servicio.
+2.- Nómbrase a contar del día 29 de marzo de 2010, a don Iván Esteban Andrusco Aspé, RUN Nº 7.716.648-3, como Director Nacional de Gendamería de Chile, Directivo Superior, Grado 1C, de la Escala Única de Sueldos, de ese Servicio.
+3.- Acéptase, a contar del día 17 de abril de 2010, la renuncia voluntaria presentada por don Iván Esteban Andrusco Aspé, RUN Nº 7.716.648-3, al cargo de Director Nacional de Gendarmería de Chile, Directivo Superior, Grado 1C, de la Escala Única de Sueldos de ese Servicio.
+4.- Nómbrase a contar del día 20 de mayo de 2010, a don Luis Antonio Masferrer Farías, RUN Nº 12.159.301-7, como Director Nacional de Gendarmería de Chile, Directivo Superior, Grado 1C, de la Escala Única de Sueldos, de ese Servicio.
+5.- Por razones de buen servicio don Luis Antonio Masferrer Farías, asumió sus funciones a contar de la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto.
+6.- Déjase constancia que don Luis Antonio Masferrer Farías, tiene registrados sus antecedentes en la Contraloría General de la República, por haber sido contratado como Jefe de Estudios Regional, en la Defensoría Penal Pública de la X Región de Los Lagos.
+7.- Los gastos que irrogue el presente acto administrativo se imputarán a la siguiente asignación presupuestaria:
+10-04-01-21-01-001
