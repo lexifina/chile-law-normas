@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Tú Árbol", que podrá usar también el nombre de "O.N.G. Tú Árbol", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 148, con fecha 09 de febrero de 2010, otorgado ante la Notario Público de Santiago, doña Margarita Moreno Zamorano, suplente del titular, don Eduardo Avello Concha.
+3.- Remítase copia presente decreto al Ministerio de Planificación y Cooperación.
