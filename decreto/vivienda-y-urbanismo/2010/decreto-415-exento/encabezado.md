@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL DE LA REPÚBLICA DE CHILE LA NORMA TÉCNICA QUE INDICA
+Santiago, 21 de junio de 2010.- Hoy se decretó lo que sigue:
+Núm. 415 exento.- Visto: Lo solicitado por el Instituto Nacional de Normalización por Carta Nº 3010 - 0086 - 10, de 10 marzo de 2010; el oficio Ord. Nº 3.178 de 29 de abril de 2010, del Jefe del Departamento de Comercio Exterior (S) del Ministerio de Economía, Fomento y Turismo; el Ord. Nº 134 de 10 de mayo de 2010, de la Jefa de la División Técnica de Estudio y Fomento Habitacional del MINVU; el oficio Nº012691 de 20 de marzo de 2008, de la Contraloría General de la República, por el cual señaló que estos decretos no están afectos al trámite de toma de razón; el artículo 13º, letra c), del D.L. Nº 1.305, de 1975; y el artículo 3º, incisos quinto y sexto del D.F.L. Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+Decreto:
