@@ -1,0 +1,1 @@
+Rectifícase el inciso 3 del artículo 4 del decreto alcaldicio exento Nº 0871, de 14 de mayo de 2010 , en el sentido que, a continuación del actual punto final, se incorpora la siguiente frase: "Sin perjuicio de lo anterior, esa superficie no podrá tener otro uso."
