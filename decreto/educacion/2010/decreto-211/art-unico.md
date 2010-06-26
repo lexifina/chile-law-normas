@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 30 de abril de 2010, la renuncia voluntaria presentada por don Emilio René Rodríguez Ponce, RUT Nº 9.070.708-6, como Presidente de la Comisión Nacional de Acreditación.
