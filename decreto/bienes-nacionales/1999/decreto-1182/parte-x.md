@@ -1,2 +1,0 @@
-1º.- Delégase en el Ministro de Bienes Nacionales la facultad de suscribir, bajo la fórmula "Por Orden del Presidente de la República", los decretos supremos que autorizan el otorgamiento de Títulos Gratuitos de Dominio, relativos a terrenos fiscales, urbanos o rurales, de la Isla de Pascua.
-2º.- Se deja constancia que, por razones de buen servicio, la presente delegación regirá a contar de la fecha del presente decreto.
