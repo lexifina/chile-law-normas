@@ -1,0 +1,1 @@
+Artículo 1.- Una vez que la Asamblea Nacional de la Cruz Roja Chilena apruebe los Estatutos y Reglamento Interno, éstos entrarán en vigencia automáticamente, correspondiéndole a todos los organismos que componen la Cruz Roja Chilena regirse por esta normativa.
