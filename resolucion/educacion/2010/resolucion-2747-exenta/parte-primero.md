@@ -1,0 +1,1 @@
+Artículo primero: Fíjese, a contar de la fecha de publicación de la presente resolución, que el mecanismo de cobro y registro de los costos directos de reproducción de documentos solicitados en virtud de la ley Nº 20.285, ante el Ministerio de Educación, estará dado por el acto administrativo que fije el monto total a pagar por la solicitud respectiva y su comprobante de pago.
