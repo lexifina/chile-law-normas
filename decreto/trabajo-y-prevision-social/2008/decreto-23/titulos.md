@@ -6,4 +6,5 @@ Párrafo 3º Del Sistema de Información de Datos Previsionales y de la Forma en
 Párrafo 4º Del pago de los beneficios
 TÍTULO TERCERO De la Mantención, Suspensión y Extinción de los Beneficios del Sistema de Pensiones Solidarias
 TÍTULO CUARTO Otras Normas
+TÍTULO QUINTO Del Instrumento Técnico de Focalización
 Disposiciones Transitorias
