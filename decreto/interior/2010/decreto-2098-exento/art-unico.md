@@ -1,0 +1,1 @@
+Artículo único: Autorízase la circulación del vehículo placa patente CKCY.96-0, asignado al señor Director Ejecutivo Nacional del Ministerio Público a circular exento de llevar pintado el Disco Fiscal señalado en el artículo 3º del decreto ley Nº 799, de 1974.
