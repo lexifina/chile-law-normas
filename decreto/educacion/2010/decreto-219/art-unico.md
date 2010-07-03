@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico los letreros publicitarios de "Monarch" y "Valdivieso", ubicados en las azoteas de los edificios de calle Rancagua Nº 051 y calle General Bustamante Nº 96, respectivamente, de la comuna de Providencia, Provincia de Santiago, Región Metropolitana.
