@@ -1,0 +1,1 @@
+Acéptase a contar del día 1 de junio de 2010, la renuncia presentada por doña Paula Lorena Forttes Valdivia, RUT Nº 10.235.268-8, al cargo de Directora Nacional del Servicio Nacional del Adulto Mayor.
