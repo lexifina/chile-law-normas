@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Luis Felipe Puelma Calvo, RUN 7.621.688-6, en el cargo de Director del Servicio de Salud Maule, grado 2° EUS y con 85% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 18 de marzo de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Luis Felipe Puelma Calvo conserva el cargo ley Nº 15.076, de 28 horas semanales, que sirve en calidad de titular en el Hospital de Talca del Servicio de Salud Maule.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Maule.
