@@ -1,0 +1,3 @@
+DESIGNA A DON VITO GASTÓN SCIARAFFIA MERINO COMO SUPERINTENDENTE DE SALUD SUPLENTE
+Núm. 27.- Santiago, 30 de marzo de 2010.- Visto: Lo dispuesto en el artículo quincuagésimo noveno de la ley N° 19.882; los artículos 7° letra c) y 14° del decreto con fuerza de ley Nº 29 de 2004 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; el Libro I del decreto con fuerza de ley N°1 del 2005 del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley N° 2.763 de 1979; y teniendo presente las facultades que me confiere el artículo 32 N° 10 de la Constitución Política de la República de Chile,
+Decreto:
