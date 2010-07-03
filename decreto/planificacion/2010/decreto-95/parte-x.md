@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 6 de abril de 2010, la renuncia no voluntaria presentada por don Julio Tito Pizarro Saavedra, RUN Nº 7.205.035-5, Profesional, al cargo de Secretario Regional Ministerial, grado 4° Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
