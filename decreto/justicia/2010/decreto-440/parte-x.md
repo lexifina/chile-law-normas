@@ -1,0 +1,1 @@
+Acéptase, a contar del día 18 de marzo de 2010, la renuncia voluntaria presentada por don Eugenio Alberto San Martín Truffy, RUN Nº 9.920.086-3, al cargo de Director Nacional del Servicio Nacional de Menores, Directivo Superior, Grado 2º, de la Escala Única de Sueldos de ese Servicio.
