@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de mayo de 2010, la renuncia voluntaria presentada por don Daniel Octavio Vergara Galaz, RUN Nº 12.911.679-K, al cargo de Secretario Regional Ministerial de Justicia de la VII Región del Maule, Directivo, Grado 4º de la E.U.S., de la Secretaría y Administración General del Ministerio de Justicia.
