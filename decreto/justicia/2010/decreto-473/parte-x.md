@@ -1,0 +1,1 @@
+Exclúyase a don Óscar Andrés Torres Zagal (RUN 07.980.762-1) de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 1.049, de 7 de noviembre de 2001 , publicado en el Diario Oficial con fecha 2 de enero de 2002.
