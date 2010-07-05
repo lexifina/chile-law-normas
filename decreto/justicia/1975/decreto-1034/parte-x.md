@@ -1,2 +1,0 @@
-1.- Concédese personalidad jurídica a la corporación denominada "Corporación Voz Metodista Pentecostal", con domicilio en el departamento de Rancagua.
-2.- Apruébanse los estatutos por los cuales se ha de regir la mencionada corporación en los términos de que da testimonio La escritura pública de veintiuno de Julio de mil novecientos setenta y cinco, otorgada ante el notario de Rancagua, don Hugo Figueroa Figueroa.
