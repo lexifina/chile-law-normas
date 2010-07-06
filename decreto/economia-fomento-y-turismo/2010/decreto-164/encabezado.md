@@ -1,0 +1,3 @@
+NOMBRA A DON MAURICIO ALEJANDRO SILVA MALIG COMO SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DE VALPARAÍSO
+Núm. 164.- Santiago, 11 de mayo de 2010.- Visto: Ley Nº 20.407; Arts. Nºs 3º, 7º y 14º D.F.L. Nº 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, Estatuto Administrativo; Art. Nº 19º de la Ley Nº 19.185; D.F.L. Nº 1/18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el D.F.L. 1-19.175, de 2005, del Ministerio del Interior; en el D.F.L. Nº 9, de 2007, del Ministerio de Hacienda; Resolución Nº 1.600, de 2008, de la Contraloría General de la República, y antecedentes que se acompañan,
+Decreto:
