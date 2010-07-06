@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Subsecretario de Minería, la facultad de firmar "por orden del Ministro de Minería", los actos administrativos a través de los cuales se presenten iniciativas de inversión al Sistema Nacional de Inversiones, para el proceso presupuestario 2011.
