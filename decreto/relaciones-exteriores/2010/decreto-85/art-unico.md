@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Trinidad y Tobago sobre Cooperación en el Área del Desarrollo de los Intereses del Sector Energético, suscrito en Puerto España, el 23 de febrero de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
