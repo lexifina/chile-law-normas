@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 22 de marzo de 2010, a don Pablo García Gajardo, RUT 13.014.478-0, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la II Región, en el grado 4° de la E.U.S., en la ciudad de Antofagasta.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16º de la Ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al Ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2010.
