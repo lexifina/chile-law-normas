@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Implementación de la Nueva Política Nacional de Desarrollo Urbano Sustentable", suscrito en Santiago el 8 y 9 de marzo de 2010; cúmplanse y publíquese en la forma establecida en la ley Nº 18.158.
