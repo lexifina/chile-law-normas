@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre la República de Chile y Australia sobre el Reconocimiento del Esquema Australiano de Tipificación de Carne de Vacuno, suscrito en Santiago, el 15 de abril de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
