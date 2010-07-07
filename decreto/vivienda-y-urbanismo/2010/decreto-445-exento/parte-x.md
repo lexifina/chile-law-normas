@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para los años 2010 y siguientes en la Región del Libertador Bernardo O'Higgins para la adquisición de terrenos destinados a la reconstrucción de diversos Conjuntos Habitacionales construidos por el SERVIU Región del Libertador Bernardo O'Higgins en diversas comunas de esa región, que resultaron gravemente dañados con ocasión del terremoto del 27 de febrero pasado:
+Superficie inmuebles a expropiar: 96.183,403 m2.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de cada provincia de la Región del Libertador Bernardo O'Higgins en que lo hubiere.
