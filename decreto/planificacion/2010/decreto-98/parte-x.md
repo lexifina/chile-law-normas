@@ -1,0 +1,3 @@
+1º. Acéptase, a contar del 21 de abril de 2010, la renuncia voluntaria presentada por doña María Teresa Aqueveque Inzunza, RUN Nº 5.198.655-5, Profesional, al cargo de Secretario Regional Ministerial, grado 4° Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de la Araucanía.
+2º. Declárese que la señora Aqueveque Inzunza reasumirá su cargo de Jefe de Departamento, grado 5° de la Escala Única de Sueldos, Planta de Directivos de este Ministerio, a contar del 21 de abril del presente año.
+3º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
