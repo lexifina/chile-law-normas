@@ -1,0 +1,2 @@
+1º.- Apruébase el programa de expropiaciones para los años 2010 y siguientes en la Región del Libertador Bernardo O'Higgins para la adquisición de la totalidad de los terrenos en que está emplazado el Conjunto Habitacional "Villa Cordillera", de la comuna y ciudad de Rancagua, construído por el Serviu Región del Libertador Bernardo O'Higgins, que resultó gravemente dañado con ocasión del terremoto del 27 de febrero pasado.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Cachapoal de la Región del Libertador Bernardo O'Higgins.
