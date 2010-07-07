@@ -1,0 +1,1 @@
+Acéptase, a contar del día 10 de mayo de 2010, la renuncia presentada por don Rodrigo Andrés Albornoz Pollmann, RUT Nº 10.410.236-0, al cargo de Superintendente de Quiebras de la Superintendencia de Quiebras, organismo relacionado con el Ejecutivo a través del Ministerio de Justicia.
