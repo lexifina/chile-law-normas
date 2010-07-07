@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACIÓN EN DÍAS QUE INDICA Y EXCEPTÚA DE USO DISTINTIVO ESTATAL A VEHÍCULO QUE SEÑALA DEL CONSEJO DE DEFENSA DEL ESTADO
+Núm. 503 exento.- Santiago, 1 de junio de 2010.- Vistos: El decreto ley Nº 799, de 1974, y sus modificaciones; el oficio circular Nº 35.593, de 1995, de la Contraloría General de la República; el decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; la resolución exenta Nº 230 de 30 de abril de 2010, y el oficio Ord. 2.313, de 14 de mayo de 2010, ambos del Consejo de Defensa del Estado, y
+Considerando: Que, atendida la naturaleza de las funciones propias del Consejo de Defensa del Estado, se hace necesario que algunos de sus vehículos puedan mantenerse en circulación los días sábados, domingos y festivos, como asimismo puedan circular sin el disco distintivo a que se refiere el artículo 3º del DL 799, de 1974,
+Decreto:
