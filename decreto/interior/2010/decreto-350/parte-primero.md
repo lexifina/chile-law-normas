@@ -1,0 +1,1 @@
+Artículo primero: Créase el "Comité de Emergencia", con la finalidad de asesorar al Supremo Gobierno en la planificación y coordinación de las actividades que se deberán ejecutar urgente o transitoriamente, en beneficio de los sectores afectados por la mencionada catástrofe.
