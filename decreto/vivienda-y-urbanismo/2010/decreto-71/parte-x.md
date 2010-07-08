@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de mayo de 2010, la renuncia no voluntaria presentada al cargo de Directora grado 3 EUR., de la Planta del Parque Metropolitano de Santiago, formulada por doña Teresa Rey Carrasco, RUN. 8.134.500-7.
