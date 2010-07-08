@@ -1,0 +1,2 @@
+Acéptase la renuncia voluntaria, a contar del 1 de diciembre de 2009, presentada por don Pablo Palza Mazuelos (RUT Nº 12.832.175-6), al cargo de Secretario Regional Ministerial de Economía de la Región de Arica y Parinacota, grado 05º E.U.S., de la Planta de Directivos de esta Subsecretaría.
+Déjase constancia que el Sr. Palza Mazuelos no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
