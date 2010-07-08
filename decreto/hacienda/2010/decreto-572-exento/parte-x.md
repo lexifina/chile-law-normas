@@ -1,0 +1,3 @@
+1.- Establécese un derecho antidumping definitivo de 17% a las importaciones de harina de trigo originarias de Argentina, clasificadas en la Partida Arancelaria 1101.0000 del Arancel Aduanero.
+2.- El derecho antidumping definitivo que se establece mediante el presente decreto, en conformidad con lo dispuesto en el artículo 8 del DFL Nº 31 de 2005, del Ministerio de Hacienda , regirá por el plazo de un año, desde su publicación en el Diario Oficial.
+3.- Corresponderá al Servicio Nacional de Aduanas adoptar las medidas necesarias para la correcta aplicación del derecho antidumping establecido en el presente decreto.
