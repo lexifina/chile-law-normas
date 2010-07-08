@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo, Educación, Capacitación e Investigación Piedra Negra", que podrá usar también el nombre de "O.N.G. Corporación Piedra Negra", con domicilio en la Provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 9, con fecha 15 de enero de 2009, y la escritura pública, de fecha 08 de febrero de 2010, ambos otorgados ante la Notario Público de Lota, doña Mariana Cristina Abuter Game.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
