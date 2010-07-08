@@ -1,0 +1,1 @@
+Acéptase, a contar del 27 de abril de 2010, la renuncia no voluntaria presentada por don José Francisco Ojeda Cárdenas, RUN 11.708.685-2, al cargo de Secretario Regional Ministerial de Vivienda y Urbanismo, grado 4 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de la SEREMI Región de Los Ríos.
