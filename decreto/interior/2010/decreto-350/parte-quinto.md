@@ -1,0 +1,2 @@
+Artículo quinto: En cumplimiento del principio de coordinación que rige a la Administración del Estado, las autoridades y funcionarios prestarán al Comité de Emergencia y a su Secretaría Ejecutiva la colaboración que éstos les demanden, dentro del ámbito de sus respectivas competencias.
+El Comité de Emergencia interactuará con el Comité Interministerial para la Reconstrucción creado por decreto supremo Nº 317, de 11 de marzo de 2010, del Ministerio del Interior, evitando la duplicación o interferencia de funciones.
