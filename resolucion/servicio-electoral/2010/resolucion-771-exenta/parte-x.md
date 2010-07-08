@@ -1,0 +1,1 @@
+Deniégase el acceso a la información realizado en la solicitud Nº 11635 (AB006W0000028), de fecha 3 de junio de 2010, de acuerdo con el artículo 21 Nº 1 letra c), Nº 2 y Nº 5 de la Ley Nº 20.285, sobre Acceso a la Información Pública.
