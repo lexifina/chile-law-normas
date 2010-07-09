@@ -1,0 +1,1 @@
+Artículo primero. Las patentes comerciales, los permisos o derechos municipales que no se paguen en los plazos establecidos se entenderán que están en mora y su pago se regirá por las normas de esta Ordenanza.
