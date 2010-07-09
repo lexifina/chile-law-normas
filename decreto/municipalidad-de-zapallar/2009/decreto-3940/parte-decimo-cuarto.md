@@ -1,0 +1,1 @@
+Artículo décimo cuarto. Los contribuyentes que no dieren satisfacción legal a su deuda, en el plazo señalado en el artículo 11, serán denunciados al Juzgado de Policia Local de Zapallar, por infracción a la Ley de Rentas Municipales y a la presente Ordenanza.
