@@ -1,0 +1,1 @@
+Artículo Décimo: No pagará derecho de publicidad aquella de carácter religioso, la que realiza la autoridad pública, los rotulados de los establecimientos de salud, educación, instituciones sin fines de lucro, y los avisos interiores de los establecimientos comerciales, siempre que estos últimos no sean vistos desde la vía pública.
