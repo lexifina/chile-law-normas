@@ -1,0 +1,2 @@
+Artículo noveno. La Tesorería Municipal preparará los roles de cobros que consistirán en las listas o nóminas de los deudores, que contendrán la individualización completa del deudor y su domicilio, con especificaciones del período y cantidad adeudada por concepto de patente comercial, permiso o derecho municipal.
+Podrán excluirse de dicho listado aquellas obligaciones de montos inferiores a una unidad tributaria mensual.
