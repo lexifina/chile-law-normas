@@ -1,0 +1,4 @@
+Artículo Undécimo: Estarán exentos totalmente del pago de derechos municipales por construcción las siguientes obras:
+a) Las construcciones correspondientes a Ampliaciones, Obras Nuevas y Regularizaciones cuyos propietarios acrediten un ingreso familiar mensual inferior a 6,0 (UTM), previo informe del Departamento Social Municipal.
+b) Las edificaciones y Obras de Urbanización ejecutadas por la Municipalidad de Zapallar, o por cuenta de éste en todo el Territorio Comunal.
+El alcalde, previo informe de la Dirección de Obras Municipales y del Departamento Social Municipal, podrá rebajar los derechos establecidos en los puntos 1 al 17, del Artículo Décimo Tercero de la presente Ordenanza, hasta un porcentaje equivalente al 99% de los mismos, cuando se trate de proyectos relativos y viviendas sociales, viviendas progresivas o infraestructura sanitaria.
