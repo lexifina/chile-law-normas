@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social del Adulto Mayor Siglo XXI", que podrá usar también el nombre de "Corporación Siglo XXI", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de septiembre de 2009, 19 de enero y 15 de marzo, ambas de 2010, otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
