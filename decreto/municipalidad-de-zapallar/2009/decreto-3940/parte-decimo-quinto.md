@@ -1,0 +1,1 @@
+Artículo décimo quinto. El Alcalde podrá decretar la clausura del negocio o establecimiento comercial que estuviera en mora en el pago de las patentes comerciales, permisos y derechos municipales, previa solicitud de la Tesorería Municipal, y sin perjuicio de las acciones judiciales que correspondiere ejercitar para obtener el pago de lo adeudado.

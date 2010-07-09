@@ -1,0 +1,1 @@
+Artículo décimo tercero. El Tesorero Municipal en cualquier momento, de oficio o a petición de parte, podrá corregir los errores o vicios de que adolezca el Rol de Cobro, tales como duplicidad, modificación, órdenes de ingreso u otros pertinentes.
