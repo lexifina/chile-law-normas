@@ -1,0 +1,1 @@
+Artículo Décimo Séptimo: Los infractores a la presente Ordenanza serán denunciados al Juzgado de Policía Local, el que podrá sancionarlo con la multa máxima correspondiente, de acuerdo a lo establecido en nuestro ordenamiento jurídico vigente. Lo anterior, sin perjuicio que el Municipio pueda ejercer las acciones civiles para el cobro de los derechos municipales pertinentes.
