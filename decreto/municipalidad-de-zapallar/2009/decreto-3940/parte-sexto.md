@@ -1,0 +1,2 @@
+Artículo sexto. Los contribuyentes podrán efectuar pagos parciales de las patentes, permisos o derechos municipales, para abonar a órdenes de ingreso municipal, siempre que dichos pagos sean superiores a un 50% de una unidad tributaria mensual.
+Los ingresos municipales correspondientes serán fraccionados de acuerdo a las sumas que el contribuyente desea cancelar y se liquidarán los intereses, sanciones y reajustes sobre la parte cancelada, procediendo a su ingreso a las arcas municipales a través de la Tesorería Municipal.
