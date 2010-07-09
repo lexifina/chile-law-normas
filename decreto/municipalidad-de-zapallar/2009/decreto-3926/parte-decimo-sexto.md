@@ -1,0 +1,1 @@
+Artículo Décimo Sexto: Cuando por cualquier motivo corresponda devolver todo o parte de algún Derecho Municipal, ello deberá ordenarse por decreto de Alcaldía, previo informe del correspondiente Departamento. Copia del decreto de devolución indicado se transcribirá al Departamento respectivo, para su anotación en los libros o registros correspondientes.
