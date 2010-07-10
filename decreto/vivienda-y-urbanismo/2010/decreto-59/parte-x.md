@@ -1,0 +1,1 @@
+Acéptase a contar del 20 de abril de 2010, la renuncia no voluntaria presentada al cargo de Director Serviu grado 3 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, sus Secretarías Ministeriales y los Servicios Regionales de Vivienda y Urbanización, formulada por don Jaime Arévalo Núñez, RUN. 6.877.983-9, de dotación del Serviu Región del Bío Bío.
