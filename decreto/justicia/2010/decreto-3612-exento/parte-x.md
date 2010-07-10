@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Divina Providencia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de septiembre de 2008, 4 de febrero y 21 de abril, ambas de 2010, y todas otorgadas ante la Notario Público de Santiago, doña Linda Scarlett Bosch Jiménez.
