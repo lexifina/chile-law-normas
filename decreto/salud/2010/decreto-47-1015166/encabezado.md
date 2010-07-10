@@ -1,0 +1,3 @@
+DESIGNA A DON JAIME EDUARDO JAMETT ROJAS EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE VALPARAÍSO
+Núm. 47.- Santiago, 24 de marzo de 2010.- Vistos: lo dispuesto en los artículos 4° inciso primero, 7° letra b) y 14 del Decreto con Fuerza de Ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; artículo 62° del Decreto con Fuerza de Ley N° 1-19.175, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley 19.175, y teniendo presente las facultades que me confiere el artículo 32° N° 10 de la Constitución Política de la República de Chile,
+Decreto:
