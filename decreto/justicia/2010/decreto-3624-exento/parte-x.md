@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Corporación para el desarrollo audiovisual Valparaíso Films", que podrá usar también el nombre de "Corporación Valparaíso Films" con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de mayo de 2008, 15 de junio y 24 de diciembre, ambas de 2009, otorgadas ante el Notario Público de Valparaíso don Marcos Andrés Díaz León.
