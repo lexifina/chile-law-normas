@@ -1,0 +1,3 @@
+DESIGNA AL DR. ENRIQUE ALBERTO RUSSELL URZÚA EN EL CARGO DE DIRECTOR SUPLENTE EN EL SERVICIO DE SALUD ARAUCANÍA NORTE
+Núm. 51.- Santiago, 5 de mayo de 2010.- Visto: Lo dispuesto en el artículo quincuagésimo noveno de la Ley Nº19.882; los artículos 7º letra c), 14º, 87º letra e) y 88º del Decreto con Fuerza de Ley Nº29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834, sobre Estatuto Administrativo; el Libro I del Decreto con Fuerza de Ley Nº1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del Decreto Ley Nº2.763, de 1979, y teniendo presente las facultades que me confiere el artículo 32 Nº10 de la Constitución Política de la República de Chile,
+Decreto:
