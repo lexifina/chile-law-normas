@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Memorial del Holocausto", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de enero y 25 de febrero, ambas de 2010, otorgadas ante los Notarios Públicos de Santiago, don Enrique Mira Gazmuri, reemplazante del titular, don Raúl Undurraga Laso, la primera y don Raúl Undurraga Laso, la segunda.
