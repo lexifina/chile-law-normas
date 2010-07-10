@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural del Almendral", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de mayo de 2009 y 1 de febrero de 2010, otorgadas ante los Notarios Públicos de Valparaíso, don Luis Enrique Fischer Yávar, la primera, y de Viña del Mar, don Luis Enrique Tavolari Oliveros, la segunda.
