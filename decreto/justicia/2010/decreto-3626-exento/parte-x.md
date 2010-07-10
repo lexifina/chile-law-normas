@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena para el Desarrollo de la Psiquiatría", pudiendo actuar también con la sigla "SODEPSI" con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de septiembre de 2009, y 6 de abril de 2010, ambas otorgadas ante la Notario Público de Santiago, doña Ana Luisa Birkner Moreira, suplente del titular, don Samuel Klecky Rapaport.
