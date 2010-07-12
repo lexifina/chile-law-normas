@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del día 10 de mayo de 2010, a don Cristián Andrés Palacios Vergara, RUT Nº 10.599.983-6, en el cargo de Superintendente de Quiebras de la Superintendencia de Quiebras, en la forma establecida en el artículo quincuagésimo noveno de la Ley Nº 19.882, esto es, transitoria y provisionalmente, en tanto finaliza el concurso público, abierto, y de amplia difusión, destinado a proveer dicho empleo.
+2.- Por razones impostergables de buen servicio, el Sr. Palacios Vergara deberá asumir sus funciones en la fecha señalada precedentemente.
+3.- El presente nombramiento tiene el carácter de transitorio y provisional, mientras se resuelve el concurso que deberá convocar el Consejo de Alta Dirección a través del Servicio Civil.
+4.- Impútese el gasto que demande este nombramiento a la siguiente asignación: 10-05-01-21-01-001
