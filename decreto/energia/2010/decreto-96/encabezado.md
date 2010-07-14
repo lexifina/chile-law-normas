@@ -1,0 +1,3 @@
+OTORGA A COOPERATIVA ELÉCTRICA LOS ÁNGELES LTDA. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DEL BÍO BÍO
+Núm. 96.- Santiago, 5 de mayo de 2010.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su Oficio Ord. Nº1215/ACC457634/DOC256070/, de 15 de febrero de 2010; lo dispuesto en los artículos 11º y 29º del D.F.L. Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del D.F.L. Nº 1, de 1982, del Ministerio de Minería, en adelante Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en la Ley Nº 20.402; en la Resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
