@@ -1,0 +1,1 @@
+1.- Derógase el decreto supremo Nº 70, de fecha 9 de mayo de 2008, del Ministerio de Planificación , que crea el Consejo Ministerial para Asuntos Indígenas, y los decretos supremos Nº 28 de fecha 26 de enero de 2009 y Nº 103 de fecha 2 de diciembre de 2009 , que modificaron al decreto supremo Nº 70, todos del Ministerio de Planificación.
