@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Kast Sommerhoff, Ministro de Planificación.- Rodrigo Hinzpeter Kirberg, Ministro del Interior.- Cristián Larroulet Vignau, Ministro Secretario General de la Presi-dencia.
+Lo que transcribe a usted para su conocimiento.- Saluda a Ud., M. Soledad Arellano Schmidt, Subsecretaria de Planificación.
