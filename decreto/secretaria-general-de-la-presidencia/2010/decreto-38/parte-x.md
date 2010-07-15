@@ -1,0 +1,2 @@
+1) Nómbrese a contar del 22 de marzo de 2010, a D. Alberto Atanasio Precht Rorris, Cédula de Identidad Nº 14.120 363-0, como Presidente de la Comisión Asesora Presidencial para la Protección de los Derechos de las Personas.
+2) Por razones impostergables de buen servicio, la persona nombrada en este decreto deberá asumir sus funciones a contar de la fecha señalada en el número anterior, sin esperar la total tramitación del presente decreto.
