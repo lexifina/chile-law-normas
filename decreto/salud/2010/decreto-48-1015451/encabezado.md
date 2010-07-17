@@ -1,0 +1,3 @@
+DESIGNA A LA SRA. PILAR DEL CARMEN LÓPEZ ALARCÓN EN EL CARGO DE DIRECTORA SUPLENTE DEL SERVICIO DE SALUD BÍO BÍO
+Núm. 48.- Santiago, 30 de abril de 2010.- Vistos: Lo dispuesto en el artículo quincuagésimo noveno de la Ley Nº 19.882; los artículos 7 letra c) y 14 del DFL 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el Libro I del DFL Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del DL Nº 2.763, de 1979, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
