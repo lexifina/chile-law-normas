@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Dagoberto Duarte Quapper, RUN 6.490.681-K, al cargo de Director del Servicio de Salud Valparaíso San Antonio, grado 2º E.U.S. titular, a contar del 4 de junio de 2010.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo, y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido Decreto con Fuerza de Ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Valparaíso San Antonio.
