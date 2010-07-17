@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA PRESENTADA POR LA SRA. PILAR DEL CARMEN LÓPEZ ALARCÓN AL CARGO DE DIRECTORA SUPLENTE DEL SERVICIO DE SALUD BÍO BÍO
+Núm. 68.- Santiago, 27 de mayo de 2010.- Visto: La renuncia voluntaria presentada por la Sra. Pilar del Carmen López Alarcón al cargo de Directora del Servicio de Salud Bío Bío que sirve en calidad de suplente; lo dispuesto en el artículo 146 letra a) del Decreto con Fuerza de Ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
