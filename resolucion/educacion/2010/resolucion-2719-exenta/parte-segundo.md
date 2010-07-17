@@ -1,0 +1,1 @@
+Artículo segundo: Integra el Consejo de Calificación Cinematográfica, a contar de esta fecha, en calidad de representante del H. Consejo de Rectores de las Universidades Chilenas, el académico Sr. Miguel Ángel Aliaga Ibarra, RUT Nº 6.263.097-3, en reemplazo del académico David Vera Meigs, por el período que le restaba a éste, es decir, hasta el 10 de enero de 2011.
