@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 9 de abril de 2010, a doña Marcela Lorca Peña (RUT. 12.441.775-9), Abogado, en el cargo de Secretaria Regional Ministerial de Antofagasta, Grado 4º EUR., de la Planta de Directivos de esta Secretaría de Estado, con residencia en Antofagasta.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada tendrá derecho a percibir el monto establecido en el artículo 19º de la Ley N°19.185, de 1992.
+4. El gasto que demande este nombramiento deberá imputarse a la Partida 14, Capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21 "Gastos de Personal", Ítem 01 "Personal de Planta", del presupuesto vigente para el año 2010.
