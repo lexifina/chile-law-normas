@@ -1,0 +1,4 @@
+1º. Desígnase a la Sra. Pilar del Carmen López Alarcón, RUN 7.634.472-8, en el cargo de Directora del Servicio de Salud Bío Bío, grado 2 EUS, y con 65% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 1 de mayo de 2010.
+2º. El desempeño de estas funciones está efecto a rendición de fianza, y por razones impostergables de buen servicio la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3º. Déjase establecido que la Sra. López Alarcón conserva el cargo titular de Subdirectora Administrativa del Servicio de Salud, grado 3 EUS.
+4º. Impútase el gasto correspondiente al Subtítulo 21, Gasto en Personal, del presupuesto del Servicio de Salud Bío Bío.
