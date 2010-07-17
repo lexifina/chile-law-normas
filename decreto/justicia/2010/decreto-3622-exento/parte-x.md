@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Punto Zero Foundation", que podrá usar también la denominación "Punto Zero" con domicilio en la Provincia de San Felipe, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de noviembre de 2009, y 5 de marzo de 2010, otorgadas ante los Notarios Públicos de Putaendo, doña Cristina Evelyn Lolas Chabán, la primera, y de Rancagua, don Eduardo de Rodt Espinosa, la segunda.
