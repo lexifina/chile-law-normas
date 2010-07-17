@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Camila Merino Catalán, Ministra de Trabajo y Previsión Social.- Carolina Schmidt Zaldívar, Ministra Directora Servicio Nacional de la Mujer.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Claudio Alvarado Andrade, Subsecretario General de la Presidencia.
