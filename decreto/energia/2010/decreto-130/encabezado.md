@@ -1,0 +1,3 @@
+OTORGA A EMPRESA ELÉCTRICA DE LA FRONTERA S.A., FRONTEL, CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DEL BíO BíO
+Núm. 130.- Santiago, 14 de junio de 2010.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su Oficio Ord. Nº5633/ACC483350/DOC273943/, de 28 de mayo de 2010; lo dispuesto en los artículos 11° y 29° del D.F.L. Nº4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del D.F.L. Nº1, de 1982, del Ministerio de Minería, en adelante, Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en la ley Nº20.402; en la resolución Nº1.600, de 2008, de la Contraloría General de la República,
+Decreto:
