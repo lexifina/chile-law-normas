@@ -1,0 +1,3 @@
+OTORGA A EMPRESA ELÉCTRICA DE MELIPILLA, COLCHAGUA Y MAULE S.A., EMELECTRIC S.A., CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE VALPARAÍSO
+Núm. 142.- Santiago, 15 de junio de 2010.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº5749/ACC476646/DOC269471/, de 31 de mayo de 2010; lo dispuesto en los artículos 11º y 29º del D.F.L. Nº4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el Texto Refundido, Coordinado y Sistematizado del D.F.L. Nº1, de 1982, del Ministerio de Minería, en adelante Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en la ley Nº20.402; en la resolución Nº1.600, de 2008, de la Contraloría General de la República,
+Decreto:
