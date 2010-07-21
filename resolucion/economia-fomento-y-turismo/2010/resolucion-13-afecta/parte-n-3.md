@@ -1,0 +1,1 @@
+3.- Déjase constancia que el monto total asignado para el otorgamiento del beneficio de que da cuenta el presente Programa asciende a la suma de $635.000.000.- (seiscientos treinta y cinco millones de pesos).
