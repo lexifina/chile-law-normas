@@ -1,0 +1,1 @@
+1. Apruébase el Programa de Apoyo Social consistente en aporte extraordinario destinado a enfrentar la situación de emergencia producida por la catástrofe, para trabajadores desplazados del sector pesquero industrial bajo la Vigencia de la ley 19.713, regiones de Valparaíso y Biobío, año 2010.

@@ -1,0 +1,1 @@
+6.- Déjase constancia que en virtud de lo establecido en resolución exenta N° 817 de Contraloría General de la República, de fecha 8 de Marzo de 2010, y en atención a los fundamentos del presente acto administrativo, la ejecución del programa que por este acto se aprueba se iniciará antes de efectuado el trámite de su toma de razón.
