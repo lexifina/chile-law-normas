@@ -15,7 +15,7 @@ Los Ríos 8.664,0
 Los Lagos 15.643,0
 Aysén 7.733,0
 Magallanes 7.768,0
-Metropolitana 132.955,0
-Total País 385.301,0
+Metropolitana 142.377,0
+Total País 394.723,0
 El número de proyectos seleccionados y preseleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior, incluidos sus respectivos servicios de asistencia técnica, inspección técnica de obra y el subsidio diferenciado a la localización si corresponde.
 3. Mediante resolución de la Ministra de Vivienda y Urbanismo, que se publicará en el Diario Oficial, se aprobará la nómina de los proyectos seleccionados y preseleccionados. La difusión de dicha nómina podrá realizarse en un periódico de circulación regional o nacional u otro medio de comunicación pública.
