@@ -1,0 +1,2 @@
+Anótese, tómese razón por la Contraloría General de la República, comuníquese y publíquese.- RODRIGO HINZPETER KIRBERG, Vicepresidente de la República.- Laurence Golborne Riveros, Ministro de Minería.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.
+Lo que transcribo a usted para su conocimiento, por orden del Subsecretario de Minería.- Saluda atentamente a usted, Franco Devillaine Gómez, Jefe División Jurídica.
