@@ -1,0 +1,5 @@
+1º Reemplazar el Resuelvo 2º de la Resolución exenta Nº 1.970 , de fecha 28/10/2009, por lo siguiente:
+Los citados protocolos entrarán en vigencia el 31.03.2011, reemplazando a los que se indican a continuación, los que quedarán sin efecto a partir de la misma fecha:
+2° Reemplazar el Resuelvo 1º de la Resolución exenta Nº 1.426 , de fecha 31/07/2009, por lo siguiente:
+Modifícanse las fechas de aplicación para los nuevos protocolos para la certificación de seguridad y eficiencia energética correspondiente a los productos eléctricos "Lámpara fluorescente de doble casquillo" y "Lámpara fluorescente de casquillo único", aprobados mediante la resolución exenta Nº 1.046, de 2008, de acuerdo a lo que se señala a continuación.
+Para poder comercializar en el país los productos eléctricos citados, los fabricantes, importadores y comercializadores de los mismos deberán certificarlos y verificar, previamente, que éstos cuenten con los respectivos Certificados de Aprobación de Seguridad y Eficiencia Energética, de acuerdo a los protocolos aprobados mediante la Resolución exenta Nº 1.046, del 2008, a partir de la siguiente fecha:
