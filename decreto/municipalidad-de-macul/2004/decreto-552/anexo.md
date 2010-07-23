@@ -1525,8 +1525,8 @@ permiso de la Dirección de Obras Municipales, la
 autorización previa del Consejo de Monumentos
 Nacionales, en el marco de lo establecido en el
 Artículo 19º de esta Ordenanza.
-ZE-dc ZONA DE Equipamiento ReCREACIONAL y dePORTIVO
-COMUNAL
+ZE-dc ZONA DE EQUIPAMIENTO RECREACIONAL Y
+DEPORTIVO OMUNAL
 Usos permitidos:
 v ACTIVIDADES RECREACIONALES, DEPORTIVAS,
 CULTURALES, DE CULTO, DE ESPARCIMIENTO Y
@@ -1542,11 +1542,12 @@ Disposiciones complementarias:
 * Las canchas y multicanchas deportivas, piscinas
 y graderías al aire libre no se contabilizan para
 el cálculo de ocupación del terreno.
-* En el caso de las zonas de equipamiento
-recreacional y deportivo existentes, las
-edificaciones complementarias techadas sólo podrán
-ocupar un 5 % de la superficie y tendrán un
-coeficiente máximo de constructibilidad de 0,05.
+* En las Zonas ZE-dc no se permitirá en el área
+específica existente o proyectada para canchas
+y/o multicanchas, la construcción de recintos
+cerrados o sólo cubiertos que no consideren
+para esta área el uso específico de canchas
+o multicanchas
 AV-c AREAS VERDES COMUNALES
 Usos permitidos:
 v ACTIVIDADES RECREACIONALES, CULTURALES, DE
