@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Rapa Nui", con domicilio en la provincia de Isla de Pascua, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de julio 2009 y 16 de marzo de 2010, otorgadas ante los Notarios Públicos de Isla de Pascua, doña María Eugenia Hucke Atam, Suplente del Titular don Jacobo Hey Paoa, la primera, y de Santiago, don Humberto Quezada Moreno, la segunda.
