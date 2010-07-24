@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar de esta fecha de entre los directores de la Corporación Nacional del Cobre de Chile en calidad de Presidente del Directorio de la misma, al director señor Gerardo Jofré Miranda, RUT Nº 5.672.444-3.
