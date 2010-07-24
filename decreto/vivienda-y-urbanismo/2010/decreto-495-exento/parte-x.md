@@ -1,0 +1,3 @@
+1°.- Apruébase el programa de expropiaciones para los años 2010 y siguientes en la Región del Maule para la adquisición de terrenos destinados a la reconstrucción de los Conjuntos Habitacionales "Cerro O'Higgins", "Villa El Aromo" y "Manuel Francisco Mesa Seco IV Etapa", de la comuna y ciudad de Constitución, construidos por el Serviu Región del Maule, que resultaron gravemente dañados con ocasión del terremoto del 27 de febrero pasado:
+Superficie inmuebles a expropiar: 13.500 m2 aproximadamente.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Talca.
