@@ -1,0 +1,3 @@
+1º.- Ejecútase el Acuerdo de Consejo Nº 2.615, de 2010.
+2º.- Pónese término al "Programa de Atracción de Inversiones para Proyectos Emblemáticos de Inversión", cuyo Reglamento fue aprobado por la resolución (A) Nº 348, de 2007, a contar de la fecha de publicación en el Diario Oficial, de la presente resolución.
+3º.- Las solicitudes efectuadas con anterioridad a la fecha de la publicación de la presente resolución en el Diario Oficial, continuarán con su tramitación regular. Estas solicitudes, así como los contratos que se celebren, en su caso, se regirán por el Reglamento del Programa de Atracción de Inversiones para Proyectos Emblemáticos de Inversión, aprobado por resolución (A) Nº 348, de 2007 .
