@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2010, la renuncia no voluntaria a don Pablo Ignacio Rodríguez Olivares, RUN: 8.958.752-2, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
