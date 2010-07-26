@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 1 de marzo de 2010, por el período legal de tres años, a la escritora doña Virginia Vidal Vidal, RUT Nº2.639.921-1, como representante de la Sociedad de Escritores de Chile ante el Consejo de Monumentos Nacionales.
