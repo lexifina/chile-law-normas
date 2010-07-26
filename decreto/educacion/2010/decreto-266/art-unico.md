@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría Zona Típica o Pintoresca el Centro Histórico de San José de Maipo, ubicado en la comuna de San José de Maipo, provincia Cordillera de la Región Metropolitana.
+La superficie total protegida es de 157.577,48 m², según se indica en el plano adjunto, señalado con los numerales 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-18-19-20-1 y que forma parte del presente decreto.
