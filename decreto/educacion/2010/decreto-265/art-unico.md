@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, por el período legal de tres años, al arquitecto don Enrique Vial Briceño, como representante del Colegio de Arquitectos de Chile A.G., ante el Consejo de Monumentos Nacionales.
