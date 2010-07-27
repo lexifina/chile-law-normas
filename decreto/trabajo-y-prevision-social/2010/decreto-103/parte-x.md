@@ -1,0 +1,5 @@
+1.- Nómbrase a don José Miguel Berguño Cañas, RUN 10.903.992-6, en la Planta Directiva como Director Nacional Grado 2º E.U.S. en forma transitoria del Servicio Nacional de Capacitación y Empleo, a contar del 27 de mayo de 2010, o mientras no se nombre a un Titular de conformidad al art. 59º de la ley Nº 19.882.
+2.- Déjase establecido que el presente Titular Transitorio, no podrá exceder de 1 de junio de 2011.
+3.- Por razones de buen servicio, la persona individualizada asumirá sus funciones sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto en el art. 16 del DFL 29/2004 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834.
+4.- Da cumplimiento a los artículos 12º y 13º del DFL 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834.
+5.- Impútese el gasto que demande la presente resolución al ítem 21.01.001, de Presupuesto Vigente del Servicio Nacional de Capacitación y Empleo.
