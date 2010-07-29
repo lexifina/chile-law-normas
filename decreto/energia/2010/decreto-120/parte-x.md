@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 31 de mayo de 2010, al señor Carlos Arenas Coronil, R.U.T. N° 10.677.614-8, ingeniero civil en obras civiles, grado 4° E.U.S., Planta de Directivos de la Subsecretaría de Energía, como Secretario Regional Ministerial de Energía en la Región de Antofagasta, con residencia en la ciudad de Antofagasta.
+2. El señor Arenas, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
