@@ -1,0 +1,5 @@
+ACTUALIZA LOS FONDOS OBJETIVOS ESPECÍFICOS SEGÚN LO DISPUESTO EN LA LEY 19.681
+Núm. 84.- Santiago, 30 de abril de 2010.- Visto: Lo dispuesto en el artículo 35 de la Constitución Política de la República; en la ley Nº 19.681; en el decreto supremo Nº 211, de 2000, del Ministerio de Minería, que aprueba nuevo Reglamento ley Nº 19.030, que crea Fondo de Estabilización de Precios del Petróleo, y sus modificaciones; en la ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al D.L. Nº 2.224, de 1978 y a otros cuerpos legales; en el oficio Nº 253, de 7 de abril de 2010, de la Comisión Nacional de Energía, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que por el oficio Nº 253, de 7 de abril de 2010, la Comisión Nacional de Energía ha informado a este Ministerio sobre los nuevos Fondos Objetivos Específicos que deberán aplicarse en el cálculo de créditos e impuestos para los combustibles afectos a los Fondos de Estabilización de Precios del Petróleo, para el presente año,
+Decreto:
