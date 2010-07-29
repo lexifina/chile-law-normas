@@ -1,0 +1,7 @@
+NOMBRA A DON MARCOS ELISEO VELÁSQUEZ MACÍAS COMO SECRETARIO REGIONAL MINISTERIAL DE JUSTICIA DE LA X REGIÓN DE LOS LAGOS
+Santiago, 9 de abril de 2010.- Hoy se decretó lo que sigue:
+Núm. 352.- Visto: Lo dispuesto en el artículo 4° de la ley N° 18.834 cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL N° 29, de 2004; en el artículo 2º letra k) y 62 de la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional cuyo texto fue refundido, coordinado y sistematizado en el DFL Nº 1-19.175, de 2005; en el artículo 49°, de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, que fija el texto refundido, coordinado y sistematizado en el DFL Nº 1/19.653, de 2000, de la Secretaría General de la Presidencia; en el decreto Nº 1.002, de fecha 23 de noviembre de 2009, del Ministerio de Justicia; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en el Oficio Reservado Nº 11, de fecha 23 de marzo de 2010, de la Intendencia Regional de Los Lagos y habiéndose sometido a consideración del Sr. Ministro de Justicia, en lo relativo al nombramiento.
+Considerando:
+Que por decreto Nº 1.002, de fecha 23 de noviembre de 2009, se aceptó la renuncia voluntaria presentada por doña Lebby Carolin Barría Gutiérrez, al cargo de Secretaria Regional Ministerial de Justicia de la X Región de Los Lagos.
+Que se hace necesario mantener la continuidad de la función pública, nombrando al Secretario Regional Ministerial de Justicia de la X Región de Los Lagos.
+Decreto:
