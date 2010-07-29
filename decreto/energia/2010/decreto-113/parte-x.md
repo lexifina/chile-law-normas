@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 17 de mayo de 2010, a la señora Mónica Dafne Saldías de la Guarda, RUT Nº 8.395.377-2, ingeniero civil, grado 4º E.U.S., Planta de Directivos de la Subsecretaría de Energía, como Secretaria Regional Ministerial de Energía en la Región de Aysén, con residencia en la ciudad de Coyhaique.
+2. La señora Saldías, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
