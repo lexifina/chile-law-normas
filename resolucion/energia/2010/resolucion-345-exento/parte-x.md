@@ -1,0 +1,2 @@
+1º. Establécese que para la comercialización de los productos indicados en el Considerando Nº 3 de la presente resolución, éstos deban contar previamente con los respectivos certificados de aprobación de seguridad y de eficiencia energética, según se señala en la misma tabla, otorgados por entidades de certificación autorizadas por la Superintendencia de Electricidad y Combustibles.
+2º. La obligación precedente será exigible a contar de la entrada en vigor del protocolo respectivo, aprobado mediante resolución de la Superintendencia de Electricidad y Combustibles.
