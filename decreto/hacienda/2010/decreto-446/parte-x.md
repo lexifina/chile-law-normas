@@ -1,0 +1,2 @@
+Nómbrase, a contar del 1 de abril de 2010, a don Patricio Ojeda Pérez de Arce, R.U.T. Nº6.412.004-2, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la VIII Región del Bío-Bío.
+El señor Ojeda Pérez de Arce, por razones impostergables de buen servicio, asumió sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
