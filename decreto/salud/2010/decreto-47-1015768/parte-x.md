@@ -1,0 +1,2 @@
+1º. Pónese término a la designación en calidad de suplente del Dr. Lorenzo Humberto Bustamante Lalanne, RUN 5.807.934-0, en el cargo de Director del Servicio de Salud Bío Bío, grado 2 EUS, a contar del 1 de mayo de 2010.
+2º. Con el término de esta designación, el Dr. Bustamante Lalanne reasume el cargo de Director del Hospital Víctor Ríos Ruiz de los Ángeles que sirve en calidad de titular, a contar de esta misma fecha, sin esperar la total tramitación de este decreto, por razones de buen servicio.
