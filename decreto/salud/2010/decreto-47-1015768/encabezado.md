@@ -1,0 +1,3 @@
+PONE TÉRMINO A DESIGNACIÓN COMO DIRECTOR SUPLENTE EN EL SERVICIO DE SALUD BÍO BÍO DEL DR. LORENZO HUMBERTO BUSTAMANTE LALANNE
+Núm. 47.- Santiago, 30 de abril de 2010.- Vistos: Lo dispuesto en el artículo quincuagésimo noveno de la ley Nº19.882; los artículos 7 letra c), 14 y 98 letra d) del DFL 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; el Libro I del DFL Nº1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del DL Nº2.763 de 1979, y teniendo presente las facultades que me confieren el artículo 32 Nº10 de la Constitución Política de la República de Chile,
+Decreto:
