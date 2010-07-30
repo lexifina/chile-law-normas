@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. Helga Jalum Jacque Azabe, RUN 9.132.915-8, en el cargo de Directora del Servicio de Salud Valdivia, grado 2º EUS y con 65% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 26 de abril de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que la Dra. Jacque Azabe conserva el cargo de Subdirector Médico Gr. 3 EUS, que sirve en calidad de titular en el Servicio de Salud Valdivia.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Valdivia.
