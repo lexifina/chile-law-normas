@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Ave Fénix", con domicilio en la Provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.-. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de marzo y 18 de noviembre, ambas de 2009 y 23 de marzo de 2010, todas otorgadas ante el Notario Público de Rancagua, don Eduardo de Rodt Espinosa.
