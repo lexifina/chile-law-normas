@@ -1,0 +1,4 @@
+APRUEBA Y REEMPLAZA PROTOCOLOS DE ENSAYOS PARA LOS PRODUCTOS ELÉCTRICOS Y DE COMBUSTIBLES QUE SE INDICAN
+Núm. 1.634 exenta.- Santiago, 30 de junio de 2010.- Visto: Lo dispuesto en la ley Nº18.410; el Decreto Supremo Nº298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el reglamento para la certificación de productos eléctricos y de combustibles; y la resolución Nº1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando: Que de acuerdo a lo dispuesto en el artículo 3º Nº14 de la ley Nº18.410, corresponde a esta Superintendencia establecer las pruebas y ensayos que deben realizar los Laboratorios de Ensayos, para otorgar los certificados de aprobación a los productos eléctricos, de gas y de combustibles líquidos que cumplan con las especificaciones normales y no constituyan peligro para las personas o cosas,
+Resuelvo:
