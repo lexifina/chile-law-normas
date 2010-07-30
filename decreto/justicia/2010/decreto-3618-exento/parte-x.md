@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo y Promoción Integral del Ser Humano Mundo Violeta", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de enero, 6 de julio y 18 de diciembre, todas de 2009, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
