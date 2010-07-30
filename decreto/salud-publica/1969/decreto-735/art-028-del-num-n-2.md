@@ -1,1 +1,1 @@
-Artículo 28º.- De acuerdo con su importancia, las diferentes secciones de un servicio de agua potable deberán estar constantemente vigiladas, para lo cual estarán obligados a construir casas para cuidadores en los sitios que a juicio de la autoridad sanitaria sea necesario.
+Artículo 28.- De acuerdo con su importancia las diferentes secciones de un servicio de agua potable deberán estar constantemente vigiladas, para lo cual deberán disponer de las facilidades necesarias para la permanencia del personal que, a juicio de la autoridad sanitaria, sea necesario para ello.
