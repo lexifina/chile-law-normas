@@ -1,0 +1,6 @@
+# Decreto 572 de 2010, Ministerio de Hacienda: NOMBRA A DON CARLOS WILLIAMSON BENAPRÉS EN EL CARGO DE DIRECTOR NACIONAL DE LA DIRECCIÓN NACIONAL DEL SERVICIO CIVIL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1015760&idVersion=2010-07-30>
+- Date: 2010-07-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de julio de 2010 (2010-07-30); publicada en el Diario Oficial el 30 de julio de 2010, promulgada el 26 de mayo de 2010)
+- Text layer: html
+- Units: full text (no article headings found)
