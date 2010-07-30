@@ -1,0 +1,2 @@
+Anótese y transcríbase a la Dirección de Control, Secretaría Municipal, Dirección de Asesoría Jurídica, Secretaria Comunal de Planificación, Dirección Coordinación del Área Urbana, Dirección de Obras Municipales, Dirección de Contabilidad y Finanzas, Dirección de Rentas y pase al señor Secretario Municipal para su Notificación al Adjudicatario.
+Firman: Pablo Zalaquett Said, Alcalde de Santiago.- Alfredo Egaña Respaldiza, Secretario Municipal.
