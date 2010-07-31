@@ -1,0 +1,1 @@
+Artículo noveno.- Los contribuyentes podrán acogerse al nuevo régimen establecido en el artículo 14 quáter de la Ley sobre Impuesto a la Renta , por las rentas que se perciban o devenguen a partir del 1 de enero de 2011.
