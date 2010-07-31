@@ -1,14 +1,14 @@
-1. Llámase a partir del 12 de abril y hasta el 30 de junio de 2010, ambas fechas inclusive, a postulación extraordinaria para el Programa de Protección del Patrimonio Familiar, conforme a las disposiciones del D.S. Nº 255 (V. y U.), de 2006, y sus modificaciones, y del D.S. N°332 (V. y U.) de 2000, y sus modificaciones, en las Regiones de Valparaíso, Libertador General Bernardo O'Higgins, del Maule, del Bíobío, La Araucanía y Metropolitana, para efectuar selecciones mensuales de proyectos que cuenten con Certificado de Calificación hasta el último día hábil de cada mes del año 2010, a partir del mes de abril y hasta el mes de junio, o hasta que se agoten los recursos destinados para cada región.
+1.- Llámase a partir del 12 de abril y hasta que se agoten los recursos disponibles en cada región, a postulación extraordinaria para el Programa de Protección del Patrimonio Familiar, conforme a las disposiciones del D.S. Nº 255 (V. y U.), de 2006, y sus modificaciones, y del D.S. N° 332 (V. y U.) de 2000, y sus modificaciones, en las Regiones de Valparaíso, Libertador General Bernardo O'Higgins, del Maule, del Bío Bío, la Araucanía y Metropolitana, para efectuar selecciones mensuales de proyectos que cuenten con Certificado de Calificación. Respecto de los proyectos presentados hasta la selección del mes de junio, éstos deben estar calificados hasta el último día hábil de cada mes, y en las selecciones posteriores, deben estar calificados hasta el día 13 del mes siguiente.
 2. Para esta postulación, sólo se podrán presentar proyectos del Título II en sus modalidades de Habitabilidad de la Vivienda, de Seguridad de la Vivienda o de Mantención de la Vivienda, estos últimos sólo en lo referido a reparación o reposición de cierros perimetrales.
 Además, en aquellos casos de reparación en Bienes Comunes Edificados de los Condominios de Viviendas Sociales, el subsidio correspondiente a la comuna respectiva se aumentará en un 20%, debiendo destinarse a lo menos un 70% para obras de mejoramiento en Bienes Comunes Edificados y pudiendo destinar el saldo a obras en la Unidad.
 3. El monto de recursos que se destinarán para la selección de los proyectos postulantes en los concursos establecidos en el resuelvo número 1 de esta resolución, se distribuirán regionalmente, según el siguiente cuadro, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución del Ministro de Vivienda y Urbanismo:
 Región Unidades de Fomento Título II
-Metropolitana 576.873
-Valparaíso 245.328
-L. Bernardo O'Higgins 508.804
-Maule 1.138.570
-Bío Bío 1.186.076
-Araucanía 61.709
+Metropolitana 1.387.538
+Valparaíso 575.053
+L. Bernardo O'Higgins 174.023
+Maule 502.222
+Bío Bío 988.625
+Araucanía 89.899
 Total 3.717.360
 El número de proyectos seleccionados en cada Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles, según la tabla precedente, incluidos los servicios de asistencia técnica que correspondan.
 4. En caso que en alguna de las selecciones los recursos definidos no alcanzaren para atender la totalidad de las postulaciones ingresadas, la selección se efectuará considerando el orden de prelación que determine el puntaje de los postulantes, hasta enterar el total de los recursos disponibles.
