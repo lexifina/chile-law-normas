@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar de la total tramitación del presente decreto y hasta el 12 de mayo de 2012, a don Teodoro Wigodski Sirebrenik, Ingeniero Civil Industrial, cédula nacional de identidad N°7.946.741-3, en el cargo de Ministro Suplente Economista del Tribunal de Defensa de la Libre Competencia.
