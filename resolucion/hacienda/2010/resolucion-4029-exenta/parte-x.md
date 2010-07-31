@@ -1,0 +1,1 @@
+Resolución Nº Ex. 4.029, de 15 de julio de 2010, de la XVI Dirección Regional Metropolitana Santiago Sur del Servicio de Impuestos Internos, delega en funcionarios que indica, la facultad de otorgar certificados relacionados con el Impuesto a las Herencias, contenido en la Ley sobre Impuesto a las Herencias y Donaciones, a petición de los solicitantes.-
