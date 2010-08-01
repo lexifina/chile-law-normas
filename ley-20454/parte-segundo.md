@@ -1,0 +1,1 @@
+Artículo segundo.- Sin perjuicio de lo dispuesto en la letra a) del inciso segundo del artículo 1° de esta ley, durante el año 2011 los contratos de capacitación de los eventuales trabajadores señalados en dicha norma no podrán exceder en total de tres meses, incluidas sus prórrogas.".
