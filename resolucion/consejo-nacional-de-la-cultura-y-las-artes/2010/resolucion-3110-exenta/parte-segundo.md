@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase a los siguientes integrantes del Consejo de Fomento de la Música Nacional propuesto en conformidad a lo dispuesto en el artículo 4º numerales 7, 9 y 10 de la ley Nº 19.928, sobre Fomento de la Música Chilena, por el período legal que corresponda:

@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase al siguiente integrante del Consejo de Fomento de la Música Nacional, por el período legal que corresponda, designado en conformidad a lo dispuesto en el artículo 4º numeral 4 de la ley Nº 19.928, sobre Fomento de la Música Chilena:
