@@ -1,0 +1,6 @@
+Autorízase a las Juntas de Vecinos de la Comuna de Puente Alto, que tengan directivas vigentes para que otorguen Certificados de Residencia, a los vecinos que tengan su residencia en la Unidad Vecinal en que ellas ejercen su jurisdicción.
+El Certificado de Residencia deberá ser foliado, suscrito por el Presidente y el Secretario de la respectiva Junta de Vecinos, y tendrá vigencia hasta el término de treinta días de su otorgamiento.
+Los respectivos talonarios de Certificados de Residencia deberán mantenerse disponibles para su consulta por cualquier vecino o integrantes de la Comisión Fiscalizadora de Finanzas respectiva.
+Los referidos Certificados de Residencia sólo podrán otorgarse durante el período de vigencia de la directiva de la Junta de Vecinos, no pudiendo en caso alguno entregar dichos documentos una vez cumplido el término de su mandato.
+Los vecinos en cuyo sector territorial no exista Junta de Vecinos constituida, o si la existente no estuviere vigente, podrán solicitar Certificado de Residencia en la Junta de Vecinos de la Unidad Vecinal más cercana a su domicilio, lo que deberá verificar en el Departamento de Organizaciones Comunitarias del Municipio.
+Se reconoce como Formato Oficial de los Certificados de Residencia que podrán otorgar las Juntas de Vecinos autorizadas por este decreto, el siguiente:
