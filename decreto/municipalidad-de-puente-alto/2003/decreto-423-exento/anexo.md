@@ -1132,7 +1132,7 @@ ARTICULO 51º:
 . Vialidad Estructurante:
 A continuación se presentan los cuadros de la vialidad estructurante comunal, indicándose código P.R.M.S., cuando corresponda, jerarquía vial, ancho entre líneas oficiales existentes y propuesto, tramo normado, características de urbanización, etc.
 CUADRO DE VIALIDAD ESTRUCTURANTE COMUNAL
-VER DIARIO OFICIAL DE 25.04.2003, PAGINA 17
+VER DIARIO OFICIAL DE 25.04.2003, PAGINA 17.
 CUADRO DE VIALIDAD ESTRUCTURANTE COMUNAL (continuación)
 VER DIARIO OFICIAL DE 25.04.2003, PAGINA 17
 CUADRO DE VIALIDAD ESTRUCTURANTE COMUNAL (continuación)
