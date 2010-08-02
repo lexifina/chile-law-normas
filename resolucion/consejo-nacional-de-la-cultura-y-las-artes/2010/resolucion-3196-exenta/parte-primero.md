@@ -1,0 +1,1 @@
+Artículo primero: Desígnese a don Isaac Frenkel Rosemberg, cédula nacional de identidad Nº 2.979,329-8, como integrante del Consejo de Fomento de la Música Nacional, en conformidad a lo dispuesto en el artículo 4º numeral 12 de la ley Nº 19.928, sobre Fomento de la Música Chilena, por el período legal que corresponda.
