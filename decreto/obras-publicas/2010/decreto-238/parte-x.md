@@ -1,0 +1,3 @@
+1º Acéptase la renuncia voluntaria, a contar del 13 de mayo de 2010, a don Patricio Sleman Lahsen Maiza, RUN Nº 6.971.044-1, Ingeniero Civil, al cargo de Director General de Obras Públicas, Jefe Superior de Servicio, grado 1B de la Escala Única de Sueldos, con residencia en Santiago.
+2º Declárase que no se encuentra comprometida la responsabilidad administrativa del funcionario precedentemente indicado.
+3º Comuníquese el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, al Departamento de Personal de la Subsecretaría de Obras Públicas, al interesado y demás Servicios que correspondan.
