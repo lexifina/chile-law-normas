@@ -1,0 +1,8 @@
+1.- Acéptase la renuncia de doña Mónica Singer González, RUT 7.700.329-0, como Consejera y Presidente del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 7 de abril de 2010.
+2.- Acéptase la renuncia de don Andrés Sanfuentes Vergara, como Consejero del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 8 de abril de 2010.
+3.- Acéptase la renuncia de don Eduardo Bitrán Colodro, como Consejero del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 8 de abril de 2010.
+4.- Desígnase, a contar del 8 de abril de 2010, a don Sergio Guzmán Lagos, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+5.- Desígnase, a contar del 8 de abril de 2010, a don Rafael Aldunate Valdés, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+6.- Desígnase, a contar del 8 de abril de 2010, a don Juan Ignacio Eyzaguirre Matte, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+7.- Don Sergio Guzmán Lagos reemplazará a doña Mónica Singer González y será el Presidente de dicho Comité, de acuerdo a lo dispuesto en el 2A, letra a) de la citada resolución Nº 86, de 2002, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
+8.- Déjase constancia que los señores, don Sergio Guzmán Lagos, don Rafael Aldunate Valdés y don Juan Ignacio Eyzaguirre Matte, por razones de buen servicio, asumirán sus funciones en la fecha señalada, sin esperar la completa tramitación del presente decreto.
