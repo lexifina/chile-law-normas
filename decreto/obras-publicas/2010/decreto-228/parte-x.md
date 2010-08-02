@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada a su cargo por don Daniel Mauricio Ulloa Iluffi, RUT Nº 12.973.335-7, Director Nacional de Obras Portuarias, Jefe Superior de Servicio, Grado 2º EUS., de la Planta de la Dirección Nacional de Obras Portuarias, con residencia en Santiago, a contar del 2 de junio de 2010.
+2.- Declárase que no se encuentra comprometida la responsabilidad administrativa del funcionario precedentemente indicado.
+3.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas; interesado; División de Recursos Humanos de la Dirección de Obras Portuarias y demás Servicios que correspondan.
