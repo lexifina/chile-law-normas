@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto la resolución exenta Nº 776, de 1 de abril de 2008, del Servico Nacional de Pesca , publicada en el Diario Oficial con fecha 11 de abril de 2008, que dispuso medidas de control de la Anemia Infecciosa del Salmón (ISA).
