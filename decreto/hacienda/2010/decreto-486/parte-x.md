@@ -1,0 +1,3 @@
+1. Nómbrase, a contar desde la fecha del presente decreto, a don Gonzalo Sepúlveda Campos, RUT Nº 5.890.749-9, en el cargo de Director Nacional, grado 1 de la Escala de Servicios Fiscalizadores, de la Planta Directiva Exclusiva Confianza, del Servicio Nacional de Aduanas, transitoria y provisoriamente, en tanto no se resuelva el proceso de selección correspondiente destinado a proveer dicho cargo con un titular.
+Por necesidades del servicio, el señor Sepúlveda Campos asumirá las funciones del cargo en que se le nombra, a contar desde la fecha antes indicada, sin esperar la total tramitación del presente decreto.
+2. Impútese el gasto que irroga el presente decreto al Presupuesto vigente del Servicio Nacional de Aduanas: 08 04 01 21 01.
