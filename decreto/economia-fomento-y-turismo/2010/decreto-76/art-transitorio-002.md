@@ -1,0 +1,2 @@
+Artículo 2° Transitorio. Desde la publicación del presente reglamento se constituirá un Consejo provisorio, el que durará hasta que se integre el definitivo, circunstancia que no podrá exceder al 31 de diciembre de 2010.
+El Consejo Provisional ejercerá todas las funciones previstas en la Ley y en el presente reglamento, y deberá resguardar que la designación de los representantes en el Consejo Nacional Consultivo de la Empresa de Menor Tamaño que asuma a partir del 1 de enero de 2011, sea realizada a través de un proceso informado y transparente.
