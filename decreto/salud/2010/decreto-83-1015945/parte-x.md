@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por la Dra. Ingrid Heitmann Ghiglioto, RUN 6.056.513-9, al cargo de Directora del Instituto de Salud Pública de Chile, grado 2º E.U.S., titular, a contar del 1º de agosto de 2010.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo, ni está acogida a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Instituto de Salud Pública de Chile.
