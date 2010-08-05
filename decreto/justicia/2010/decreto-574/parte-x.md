@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Héctor Gregorio Romero Silva (R.U.N. Nº 6.025.603-9), Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio nacional, a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
