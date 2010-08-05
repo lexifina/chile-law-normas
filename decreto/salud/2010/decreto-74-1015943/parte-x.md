@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Marcelo Eduardo Yévenes Soto, RUN 8.329.754-9, al cargo de Director del Servicio de Salud Libertador General Bernardo O'Higgins, grado 2º E.U.S., titular, a contar del 8 de julio de 2010.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni está acogido a reposo preventivo y que tendrá derecho a gozar de la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº29, de 2004.
+3.- El gasto que demande la indemnización señalada en el párrafo precedente se cargará al Presupuesto del Servicio de Salud Libertador General Bernardo O'Higgins.
