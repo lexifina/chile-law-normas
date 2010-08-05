@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2010, la renuncia presentada por don Cristián Quinzio Santelices a su cargo de Director de la Empresa Nacional de Minería, en representación de S.E. la Presidenta de la República, en el que fuera designado por decreto supremo Nº 63, de 27 de marzo de 2009, del Ministerio de Minería .
