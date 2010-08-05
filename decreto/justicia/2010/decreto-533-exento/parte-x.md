@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Camino Sin Fronteras", que podrá usar también el nombre de "O.N.G. "Camino Sin Fronteras", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de noviembre de 2006, 30 de mayo y 6 de septiembre de 2007, y 5 de junio de 2009, todas otorgadas ante el Notario Público de San Miguel, don Armando Arancibia Calderón.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
