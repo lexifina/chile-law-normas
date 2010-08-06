@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Crear", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de septiembre de 2008 y 20 de marzo de 2009, ambas otorgadas ante la Notario Público de Iquique, doña María Antonieta Niño de Zepeda Parra.
