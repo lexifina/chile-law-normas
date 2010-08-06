@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en el Ámbito de la Mujer entre el Gobierno de la República de Chile y el Gobierno de la República de Guatemala, suscrito en Ciudad de Guatemala, el 12 de febrero de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
