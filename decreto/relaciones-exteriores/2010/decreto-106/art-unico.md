@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Organización Panamericana de la Salud para la Participación en el Fondo Rotatorio para la Compra de Vacunas, Jeringas e Insumos, suscrito en Santiago, el 4 de febrero de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
