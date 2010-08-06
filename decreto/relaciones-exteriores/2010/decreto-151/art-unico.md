@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre la República de Chile y la Confederación Suiza para Evitar la Doble Imposición con Relación a los Impuestos a la Renta y al Patrimonio y su Protocolo, suscritos en Santiago el 2 de abril de 2008; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
