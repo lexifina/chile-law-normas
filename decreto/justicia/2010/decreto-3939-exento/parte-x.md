@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Padre Hernán Alessandri", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo y 22 de diciembre, ambas de 2009, otorgadas ante los Notarios Públicos de Santiago don Patricio Zaldívar Mackenna, la primera, y doña María Loreto Zaldívar Grass, suplente del titular don Patricio Zaldívar Mackenna, la segunda.
