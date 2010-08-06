@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Interamericana para la Protección y Conservación de las Tortugas Marinas, adoptada en Caracas, Venezuela, el 1 de diciembre de 1996; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
