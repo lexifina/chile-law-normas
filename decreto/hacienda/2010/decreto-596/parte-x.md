@@ -1,0 +1,3 @@
+1. Acéptase, a contar desde el 31 de mayo de 2010, la renuncia presentada por doña Jessica López Saffie, RUT Nº 7.060.733-0, al cargo de Directora del Consejo Directivo del Banco del Estado de Chile y Vicepresidenta de esa Entidad Bancaria.
+2. Nómbrase, a contar desde el 31 de mayo de 2010, a don Roberto Enrique Palumbo Ossa, RUT Nº 5.892.154-8, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile y Vicepresidente de esa Entidad Bancaria.
+El señor Palumbo, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación de este decreto.
