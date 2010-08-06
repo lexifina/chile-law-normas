@@ -1,0 +1,3 @@
+1. Acéptase, a contar desde el 1º de mayo de 2010, la renuncia presentada por don José Luis Mardones Santander, RUT Nº 5.201.915-K, al cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa Entidad Bancaria.
+2. Nómbrase, a contar desde el 31 de mayo de 2010, a don Segismund William Schulin-Zeuthen Serrano, RUT Nº 4.689.635-1, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile y Presidente de esa Entidad Bancaria.
+El señor Schulin-Zeuthen, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación de este decreto.
