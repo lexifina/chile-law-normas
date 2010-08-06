@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República Federativa del Brasil sobre Cooperación Deportiva, suscrito en Brasilia, el 9 de abril de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
