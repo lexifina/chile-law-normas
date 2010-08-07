@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Deportiva de Taekwon-do ITF - Chile", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de octubre de 2009, 25 de marzo y 6 de mayo, ambas de 2010, todas otorgadas ante el Notario Público de Santiago don Alberto Eduardo Rojas López.
