@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 19 de mayo de 2010, lo renuncia voluntaria presentada por don Sergio Solís Mateluna, R.U.T. Nº 7.256.370-0, a su designación como representante del Presidente de la República ante el Consejo Superior de la Universidad Técnica Federico Santa María.
