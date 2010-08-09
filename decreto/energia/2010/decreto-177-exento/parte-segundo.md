@@ -1,0 +1,1 @@
+Artículo Segundo: El proceso de licitación y adjudicación de cada obra de ampliación individualizada en el decreto N° 243 exento, deberá estar finalizado dentro de los siguientes 150 días corridos, contados desde la fecha de publicación del presente decreto en el Diario Oficial.
