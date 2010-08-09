@@ -5,7 +5,7 @@ El plazo constructivo se entenderá contado desde la adjudicación de las respec
 Las descripciones de las obras de ampliación son las que a continuación se indican:
 1.1 AMPLIACIÓN S/E ALTO JAHUEL
 1.1.1 Descripción general y ubicación de la obra
-Esta obra resulta necesaria para la conexión de la nueva línea Ancoa-Alto Jahuel 2x500 kV: Primer circuito, actualmente adjudicada para su construcción y explotación, y consiste en la extensión de la barra y la malla de puesta a tierra de la S/E Alto Jahuel, para preparar la conexión de 2 nuevos paños de línea en 500 kV, incluyendo el espacio suficiente para la instalación de un interruptor seccionador de barra.
+Esta obra resulta necesaria para la conexión de la nueva línea Ancoa-Alto Jahuel 2x500 kV: Primer circuito, actualmente adjudicada para su construcción y explotación, y consiste en la extensión de la barra y la malla de puesta a tierra de la S/E Alto Jahuel, para preparar la conexión de 2 nuevos paños de línea en 500 kV, incluyendo el espacio suficiente para la instalación de dos paños seccionadores de barra.
 1.1.2 Equipos de alta tensión
 Los equipos serán especificados de acuerdo al nivel de aislamiento, nivel de cortocircuito, grado de contaminación, tipo de servicio y su instalación. Las características se establecerán en el nivel de ingeniería básica según sean las exigencias del sistema en este nudo.
 1.1.3 Entrada en operación
@@ -15,7 +15,7 @@ El V.I. referencial del Proyecto es de 5,8 millones de dólares, moneda de los E
 El COMA referencial se establece en 175,1 mil dólares (3% del V.I. referencial), moneda de los Estados Unidos de América.
 1.2 AMPLIACIÓN S/E ANCOA
 1.2.1 Descripción general y ubicación de la obra
-Esta obra resulta necesaria para la conexión de la nueva línea Ancoa-Alto Jahuel 2x500 kV: Primer circuito, actualmente adjudicada para su construcción y explotación, y consiste en la extensión de la barra y la malla de puesta a tierra de la S/E Ancoa, para preparar la conexión de 4 nuevos paños en 500 kV, e incluye espacio suficiente para la instalación de un interruptor seccionador de barra.
+Esta obra resulta necesaria para la conexión de la nueva línea Ancoa-Alto Jahuel 2x500 kV: Primer circuito, actualmente adjudicada para su construcción y explotación, y consiste en la extensión de la barra y la malla de puesta a tierra de la S/E Ancoa, para preparar la conexión de 4 nuevos paños en 500 kV, incluyendo espacio suficiente para la instalación de dos paños seccionadores de barra.
 1.2.2 Equipos de alta tensión
 Los equipos serán especificados de acuerdo al nivel de aislamiento, nivel de cortocircuito, grado de contaminación, tipo de servicio y su instalación. Las características se establecerán en el nivel de ingeniería básica según sean las exigencias del sistema en este nudo.
 1.2.3 Entrada en operación
@@ -33,7 +33,7 @@ El V.I. referencial del Proyecto es de 1,2 millones de dólares, moneda de los E
 El COMA referencial se establece en 36,0 mil dólares (3% del V.I. referencial), moneda de los Estados Unidos de América.
 1.4 CAMBIO INTERRUPTORES S/E CHARRÚA 220 KV
 1.4.1 Descripción general y ubicación de la obra
-Este proyecto consiste en el reemplazo de los interruptores de los Paños J9 y JCE1, en la subestación Charrúa, correspondientes a la línea Charrúa-Temuco 220 kV y al condensador estático de 65 MVAr, respectivamente, por equipos de una corriente de cortocircuito mínima de 50 kA.
+Este proyecto consiste en el reemplazo de los interruptores de los Paños J9 y JCE1, en la subestación Charrúa, correspondientes a la línea Charrúa-Temuco 220 kV y al condensador estático de 65 MVAr, respectivamente, por equipos de una corriente de cortocircuito mínima de 50 kA, incluyendo el cambio de desconectadores de la línea, de puesta a tierra y de conexión a la barra de transferencia.
 1.4.2 Equipos de alta tensión
 Los equipos serán especificados de acuerdo al nivel de aislamiento, nivel de cortocircuito, grado de contaminación, tipo de servicio y su instalación. Las características se establecerán en el nivel de ingeniería básica según sean las exigencias del sistema en este nudo.
 1.4.3 Entrada en operación
@@ -41,7 +41,7 @@ El proyecto deberá ser construido y entrar en operación, a más tardar, dentro
 1.4.4 Valor de inversión y costo de operación, mantenimiento y administración (COMA) referenciales
 El V.I. referencial del Proyecto es de 2,3 millones de dólares, moneda de los Estados Unidos de América.
 El COMA referencial se establece en 69,5 mil dólares (3% del V.I. referencial), moneda de los Estados Unidos de América.
-1.5 CAMBIO INTERRUPTOR S/E ANCOA 220 KV
+1.5 CAMBIO INTERRUPTOR S/E ANCOA 500 KV.
 1.5.1 Descripción general y ubicación de la obra
 Este proyecto consiste en el reemplazo del interruptor del Paño T2, en la subestación S/E Ancoa, para permitir la instalación del dispositivo de cierre sincronizado en lado de 500 kV. El equipo deberá permitir una corriente de cortocircuito mínima de 40 kA.
 1.5.2 Equipos de alta tensión
@@ -53,7 +53,7 @@ El V.I. referencial del Proyecto es de 1,7 millones de dólares, moneda de los E
 El COMA referencial se establece en 52,1 mil dólares (3% del V.I. referencial), moneda de los Estados Unidos de América.
 1.6 BANCO AUTOTRANSFORMADOR S/E CHARRÚA 500/220 KV, 750 MVA
 1.6.1 Descripción general y ubicación de la obra
-El proyecto consiste en instalar en la S/E Charrúa un nuevo banco de 4 autotransformadores monofásicos camuz 20100203002 kV de 750 MVA totales, junto con los respectivos paños de transformación en 500 kV y 220 kV.
+El proyecto consiste en instalar en la S/E Charrúa un nuevo banco de 4 autotransformadores monofásicos camuz 20100203002 kV de 750 MVA totales, junto con los respectivos paños de transformación en 500 kV y 220 kV. Se debe considerar el espacio necesario para dos paños seccionadores de barra en 500 kV.
 1.6.2 Equipos de alta tensión
 Los equipos serán especificados de acuerdo al nivel de aislamiento, nivel de cortocircuito, grado de contaminación, tipo de servicio y su instalación. Las características se establecerán en el nivel de ingeniería básica según sean las exigencias del sistema en este nudo.
 1.6.3 Entrada en operación
@@ -70,7 +70,7 @@ VIn,k : Valor del V.I. de la obra de ampliación n para el mes k.
 IPCk : Valor del Índice de Precios al Consumidor en el segundo mes anterior al mes k, publicado por el Instituto Nacional de Estadísticas (INE).
 DOLk : Promedio del Precio Dólar Observado, en el segundo mes anterior al mes k, publicado por el Banco Central de Chile.
 CPIk : Valor del índice Consumer Price Index (All Urban Consumers), en el segundo mes anterior al mes k, publicado por el Bureau of Labor Statistics (BLS) del Gobierno de los Estados Unidos de América (Código BLS: CUUR0000SA0).
-Tak : Tasa de Derechos Arancelarios, aplicables a la importación de bienes de capital, vigente en el último día del segundo mes anterior al mes k.
+Tak : ELIMINADO.
 Los valores base para los índices antes definidos, corresponden a los que a continuación se indican:
 Y donde los coeficientes camuz 20100203000a y camuz 20100203001 ß de la fórmula señalada, para las obras de ampliación son los siguientes:
 3 CONDICIONES Y TÉRMINOS PARA LA LICITACIÓN, EJECUCIÓN Y EXPLOTACIÓN DE LAS OBRAS DE AMPLIACIÓN
