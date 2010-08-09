@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno del Reino de Tailandia para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal con Relación a los Impuestos a la Renta y su Protocolo, suscritos en Hanoi el 8 de septiembre de 2006; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
