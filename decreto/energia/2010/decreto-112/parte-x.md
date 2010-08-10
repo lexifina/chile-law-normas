@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 17 de mayo de 2010, al señor Rodrigo Torres Hermosilla, RUT Nº 10.249.123-8, ingeniero comercial, grado 4º E.U.S., Planta de Directivos de la Subsecretaría de Energía, como Secretario Regional Ministerial de Energía en la Región del Bío Bío, con residencia en la ciudad de Concepción.
+2. El señor Torres, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al ítem 21-01001, del presupuesto vigente de la Subsecretaría de Energía.
