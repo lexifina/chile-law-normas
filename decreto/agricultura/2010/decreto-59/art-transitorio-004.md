@@ -1,0 +1,1 @@
+Artículo 4°: Para los efectos de lo señalado en el artículo 42, durante el año 2010 el Ministerio de Agricultura y la DIPRES consensuarán a través de un documento denominado "Modelo Conceptual" los objetivos, las variables y los resultados esperados que permitan verificar y medir la efectividad del Programa una vez ejecutado.
