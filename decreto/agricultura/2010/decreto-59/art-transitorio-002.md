@@ -1,0 +1,1 @@
+Artículo 2º.- Mientras no estén operativos los Registros de Operadores y de Laboratorios Acreditados a que se refiere el artículo anterior, se aceptará la participación de operadores y laboratorios acreditados bajo el sistema establecido por el Decreto con Fuerza de Ley N° 235, de 1999, del Ministerio de Agricultura.
