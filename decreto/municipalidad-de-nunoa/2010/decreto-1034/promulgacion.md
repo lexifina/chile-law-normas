@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las Direcciones Municipales. Cúmplase y hecho, archívese.- Jaime Belmar Labbé, Alcalde (S).- Miguel Ángel Ponce de León González, Secretario Municipal.
