@@ -1,0 +1,3 @@
+OTORGA A COMPAÑÍA NACIONAL DE FUERZA ELÉCTRICA S.A., CONAFE, CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE VALPARAíSO
+Núm. 151.- Santiago, 22 de junio de 2010.- Visto: Lo informado por la Superintendencia de Electricidad y Combustibles en su oficio Ord. Nº 6022/ACC481538/DOC272822/, de 11 de junio de 2010; lo dispuesto en los artículos 11º y 29º del D.F.L. Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el Texto Refundido, Coordinado y Sistematizado del D.F.L. Nº 1, de 1982, del Ministerio de Minería, en adelante, Ley General de Servicios Eléctricos, y sus modificaciones posteriores; en la ley Nº 20.402; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
