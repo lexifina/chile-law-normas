@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Eladio Sobrino", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de septiembre de 2009 y 15 de abril de 2010, ambas otorgadas ante la Notario Público de Santiago doña María Gloria Acharán Toledo.
