@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio El Golf", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébense los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 13 de mayo de 2010, otorgada ante el Notario Público de Santiago don Raúl Iván Perry Pefaur.
