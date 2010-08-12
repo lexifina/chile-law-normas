@@ -1,0 +1,5 @@
+1.- Desígnase transitoria y provisionalmente, a contar del 29 de abril de 2010, en el cargo de Director Nacional del Instituto de Desarrollo Agropecuario, grado 3º de la escala única de remuneraciones, a don José Ricardo Ariztía de Castro, RUT Nº 5.035.698-1.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a percibir los beneficios del Estatuto Administrativo, cuando correspondan y la asignación de alta dirección pública, contemplada en la ley Nº 19.882 y autorizada por decreto con fuerza de ley Nº 10, de 2003, del Ministerio de Hacienda, que asciende a un 83% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Ariztía.
+4.- Declárase que el señor Ariztía deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Instituto de Desarrollo Agropecuario.
