@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese lo que corresponda en la página web de la Municipalidad y en el Diario Oficial y hecho, archívese.- David Morales Nordetti, Alcalde.- María Inés Soto Bradley, Secretaria Municipal.
