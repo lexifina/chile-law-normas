@@ -1,0 +1,5 @@
+1. Asígnase nuevas normas urbanísticas a los terrenos cuyas declaratorias de utilidad pública caducaron, correspondientes a tramos de 43 vías colectoras y locales, contenidas en el Capítulo V, artículo 47 de la Ordenanza del Plan Regulador Comunal de Vitacura, asimilándolas a la zona predominante de las adyacentes al terreno, individualizadas en la tabla incluida a continuación.
+2. Tabla de asignación de nuevas normas urbanísticas a las declaratorias de utilidad pública caducadas:
+VER DIARIO OFICIAL DE 12.08.2010, PÁGINAS 13-16, CUERPO I.
+3. Publíquese el presente Decreto en el Diario Oficial, junto a la Tabla de declaratorias de utilidad pública caducadas, aprobada por el Informe Técnico del punto 13 de los Vistos, de conformidad a lo dispuesto en el Artículo 59° de la Ley General de Urbanismo y Construcciones.
+4. Archívese el presente Decreto y su publicación, en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de la Vivienda y Urbanismo, en la Secretaría Regional de ese mismo Ministerio y en la Municipalidad de Vitacura.
