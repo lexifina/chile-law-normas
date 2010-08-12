@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Por orden de la Alcaldesa, Mauricio Tiara Abarca, Director Jurídico.- Andrés Arenas Vendrell, Jefe de Gabinete.- Alejandro Niño de Zepeda M., Secretario Municipal.
