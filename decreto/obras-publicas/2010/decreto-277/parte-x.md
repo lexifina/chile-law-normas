@@ -1,0 +1,4 @@
+1º Desígnase, a contar del 17 de junio de 2010, a doña Patricia Teresa Contreras Alvarado, R.U.N. Nº 7.430.082-0 Ingeniero Comercial, en calidad transitoria y provisionalmente en el cargo de Directora Nacional de Contabilidad y Finanzas, grado 2º de la Escala Única de Sueldos, Jefe Superior de Servicio, con residencia en Santiago.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la señalada designación surtirá todos sus efectos a contar de la fecha indicada precedentemente.
+3º Declárase que no obstante esta designación, la Sra. Contreras Alvarado conservará la propiedad del cargo Directivo, Jefe División, grado 3º E.U.S. que sirve en calidad de titular en la Planta de la Dirección General de Obras Públicas.
+4º Páguese las remuneraciones correspondientes, con cargo a los fondos de la Dirección de Contabilidad y Finanzas.
