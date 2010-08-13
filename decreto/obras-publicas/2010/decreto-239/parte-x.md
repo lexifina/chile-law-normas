@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 13 de mayo de 2010, a don Jorge Alé Yarad, RUN Nº 8.360.211-2, Ingeniero Civil, en el cargo de Director General de Obras Públicas, Jefe Superior de Servicio, grado 1B de la Escala Única de Sueldos, con residencia en Santiago.
+2º Establécese, que por razones impostergables de buen servicio, el Sr. Alé Yarad debió asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas, con cargo al Subtítulo 21, Ley de Presupuesto año 2010.

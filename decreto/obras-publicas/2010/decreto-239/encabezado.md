@@ -1,0 +1,3 @@
+DESIGNA A DON JORGE ALÉ YARAD EN EL CARGO DE DIRECTOR GENERAL DE OBRAS PÚBLICAS
+Núm. 239.- Santiago, 13 mayo 2010.- Visto: Las facultades previstas en el art. 32º, Nº 10, de la Constitución Política de la República, lo establecido en los artículos 40º, inciso tercero y 49º, inciso final de la ley Nº 18.575, y en la ley Nº 18.834, artículos 4º, inciso segundo, 7º letra c), 14º y 16º, inciso segundo, según textos fijados por el DFL MINSEGPRES Nº 1-19.653, de 2000, y D.F.L. Nº 29, de 2004, del Ministerio de Hacienda, respectivamente; lo establecido en el D.F.L. MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas,
+Decreto:
