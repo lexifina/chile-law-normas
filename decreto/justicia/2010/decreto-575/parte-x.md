@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Iván Rodrigo Godoy Fuentes (R.U.N. Nº 9.830.414-2), Síndico Privado de Quiebras, quien además de las Regiones Metropolitana, Quinta y Sexta, ejercerá sus funciones en la Octava Región, a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
