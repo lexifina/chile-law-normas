@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Humano y de Superación de la Pobreza Emprender", que podrá usar también el nombre de "O.N.G. Emprender", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº666-2010, con fecha 15 de junio de 2010, en la Notaría de Santiago de don Jaime Morandé Orrego.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
