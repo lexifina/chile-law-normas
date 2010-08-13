@@ -1,0 +1,2 @@
+Artículo 1°.- Las modificaciones introducidas por la presente ley, con excepción de las introducidas en el artículo 1°, comenzarán a regir el primer día del mes subsiguiente al de su publicación.
+Las modificaciones introducidas por el artículo 1° al decreto ley N° 1.328, de 1976 , comenzarán a regir el primer día del mes subsiguiente al de dictación del decreto supremo de Hacienda que reemplace el actual decreto supremo N° 249, de Hacienda, de 1982 , el que deberá ser emitido a más tardar tres meses después de la publicación de esta ley.
