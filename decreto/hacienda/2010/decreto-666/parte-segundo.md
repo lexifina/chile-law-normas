@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar desde la fecha del presente decreto, conforme a lo establecido en el artículo cuadragésimo quinto de la ley Nº 19.882, como consejera del Consejo de Alta Dirección Pública, a doña María Loreto Lira Domínguez, RUT Nº9.095.096-7, en reemplazo de doña María Luisa Brahm Barril, RUT Nº 7.052.396-5, hasta el 19 de julio de 2013.
