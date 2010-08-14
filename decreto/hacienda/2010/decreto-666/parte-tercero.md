@@ -1,0 +1,1 @@
+Artículo tercero: Doña María Loreto Lira Domínguez, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se le designa sin esperar la total tramitación del presente acto administrativo.
