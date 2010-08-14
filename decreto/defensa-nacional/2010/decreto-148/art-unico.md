@@ -1,0 +1,1 @@
+Artículo único.- Transfiérase al patrimonio del Instituto Nacional de Deportes de Chile, un (1) inmueble fiscal que se indica, correspondiente a la ex Región de Los Lagos y actual Región de Los Ríos, que a la fecha de publicación de la Ley Nº 19.712, se encontraba destinado a la Ex-Dirección General de Deportes y Recreación.
