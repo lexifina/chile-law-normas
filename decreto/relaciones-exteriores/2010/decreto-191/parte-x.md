@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 2 días, a contar del 2 al 3 de julio del año 2010, para que reemplace al señor Alfredo Moreno Charme, Ministro de Relaciones Exteriores, a don Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.
