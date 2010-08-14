@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Joaquín Lavín Infante, Ministro de Educación.- José Antonio Galilea Vidaurre, Ministro de Agricultura.
+Lo que transcribo a US. para su conocimiento.- Roberto Araos Sánchez, Director General Administrativo (S).
