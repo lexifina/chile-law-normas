@@ -1,6 +1,6 @@
-Rectifíquense El Expediente Administrativo del Seccional 4 Oriente - Costanera y el decreto exento Nº 1.837, de fecha 29 de octubre del 2009 , que modifican el Plan Regulador Comunal de Puente Alto , en la siguiente forma:
+Rectifíquense El Expediente Administrativo del Seccional 4 Oriente - Costanera y el decreto exento Nº 1.837, de fecha 29 de octubre del 2009, que modifican el Plan Regulador Comunal de Puente Alto, en la siguiente forma:
 A. Reemplácense las expresiones "Plan Seccional; Planes Seccionales; Estudio Seccional; y Proyecto Seccional" por la expresión "Plano Seccional" en el contenido del expediente administrativo del Seccional 4 Oriente - Costanera, precedentemente individualizado, conformado por los siguientes instrumentos: decreto alcaldicio exento Nº 1.837 del 29 de octubre del 2009; Memoria Explicativa, Publicación en Diario Oficial de fecha 1º de diciembre del 2009, y Viñeta del Plano.
-B. Rectifícase el decreto alcaldicio exento Nº 1.837 de fecha 20 de octubre del 2009, en la forma que se indica a continuación:
+B. Rectifícase el decreto alcaldicio exento Nº 1.837 de fecha 29 de octubre del 2009, en la forma que se indica a continuación:
 . Reemplazar las expresiones "Plan Seccional; Planes
 Seccionales; Estudio Seccional; y Proyecto
 Seccional" por la expresión "Plano Seccional".
