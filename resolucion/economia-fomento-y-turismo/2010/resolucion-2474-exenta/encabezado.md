@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 2.353, DE 2010, QUE ESTABLECE LA METODOLOGÍA PARA LA DETERMINACIÓN DE BANCO NATURAL DE RECURSOS HIDROBIOLÓGICOS
+Núm. 2.474 exenta.- Valparaíso, 11 de agosto de 2010.- Visto: El informe técnico Nº 3360, de fecha 10 de noviembre de 2009, modificado por informe técnico Nº 1463, de 4 de agosto de 2010, ambos del Departamento de Acuicultura de esta Subsecretaría; lo dispuesto en el D.F.L. Nº 5, de 1983; la Ley General de Pesca y Acuicultura Nº 18.892, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.880 y Nº 20.434; la resolución Nº 2.353, de 2010, de esta Subsecretaría,
+Resuelvo:
