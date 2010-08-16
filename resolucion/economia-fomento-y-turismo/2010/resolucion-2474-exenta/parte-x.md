@@ -1,0 +1,3 @@
+1. Modifícase la resolución Nº 2.353, de 2010 , de esta Subsecretaría, en el sentido de reemplazar en su numeral 14 el guarismo "16" por "23".
+2. La presente resolución podrá ser impugnada por la interposición del recurso de reposición contemplado en el artículo 59 de la ley 19.880, ante esta misma Subsecretaría y dentro del plazo de 5 días hábiles contados desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que procedan de conformidad con la normativa vigente.
+3. Transcríbase copia de la presente resolución al Servicio Nacional de Pesca.
