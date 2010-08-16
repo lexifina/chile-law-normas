@@ -1,0 +1,1 @@
+SEGUNDO: Estas bases regirán en los llamados futuros que se efectúen a través de la publicación en el portal Internet de ChileCompra: www.mercadopublico.cl, de las correspondientes bases administrativas y técnicas, y el correspondiente Anexo del Llamado de licitación pública para la contratación del servicio de defensa penal pública.
