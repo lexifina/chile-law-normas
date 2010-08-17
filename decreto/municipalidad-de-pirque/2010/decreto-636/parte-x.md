@@ -1,0 +1,2 @@
+1º.- Incorpóranse a la ordenanza local de derechos municipales, aprobada mediante decreto alcaldicio Nº 1.105, de fecha 18 de diciembre de 2003 , bajo el epígrafe "Título Décimo Segundo", los siguientes derechos correspondientes a la unidad de higiene ambiental y zoonosis.
+2º.- Déjese establecido que los derechos y tarifas comenzarán a regir el primer día hábil del mes siguiente al de su publicación.
