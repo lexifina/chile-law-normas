@@ -1,0 +1,4 @@
+LEY NÚM. 20.460
+FACULTA AL SERVICIO DE TESORERÍAS PARA OTORGAR FACILIDADES DE PAGO A LOS CONTRIBUYENTES POR IMPUESTOS MOROSOS, POR UN PLAZO DE HASTA 36 MESES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente,
+Proyecto de ley:
