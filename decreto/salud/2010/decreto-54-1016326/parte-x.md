@@ -1,0 +1,5 @@
+1.- Desígnase a la Dra. María Alejandrina Rebeco Riquelme, RUN 6.618.247-9, en el cargo de Directora del Servicio de Salud Arauco, grado 2º EUS y con 55% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 14 de mayo de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- La Dra. Rebeco Riquelme conserva el cargo de Profesional Gr. 5 EUS, que sirve en calidad de titular en el Servicio de Salud Concepción.
+4.- Déjase establecido que la Dra. Rebeco Riquelme tiene derecho a percibir asignación por cambio de residencia.
+5.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Arauco.
