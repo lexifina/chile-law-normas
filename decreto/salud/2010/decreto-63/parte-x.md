@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Rafael Marco Antonio Merino Marín, RUN 10.341.859-3, en el cargo de Director del Servicio de Salud del Reloncaví, grado 2º EUS y con 75% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 13 de mayo de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Déjase establecido que el Dr. Merino Marín conserva el cargo de Médico 28 Hrs. titular ley 15.076 que sirve en el Servicio de Salud del Reloncaví.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud del Reloncaví.
