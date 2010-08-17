@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todos los departamentos municipales, al Juzgado de Policía Local; publíquese en el Diario Oficial y en la página web de Pirque, cúmplase y hecho, archívese.- Cristian Balmaceda Undurraga, Alcalde.- Karem Neubauer Rojas, Secretaria Municipal.
