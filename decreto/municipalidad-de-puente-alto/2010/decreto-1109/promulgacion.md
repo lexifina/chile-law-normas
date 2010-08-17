@@ -1,0 +1,2 @@
+Publíquese en el Diario Oficial, y remítanse copias del presente texto, para su archivo, al Conservador de Bienes Raíces de Puente Alto, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, a la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y a la Municipalidad de Puente Alto.
+Regístrese, comuníquese y archívese.- Manuel José Ossandón Irarrázabal, Alcalde.- Miguel Ángel Román Azar, Secretario Municipal.
