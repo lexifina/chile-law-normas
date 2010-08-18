@@ -1,2 +1,0 @@
-1. Suspéndase en forma transitoria y como medida preventiva, la internación al territorio nacional, de toda especie de équidos provenientes de la República Argentina.
-2. Esta medida tendrá vigencia hasta que se ofrezcan garantías de cumplimiento de las medidas de mitigación establecidas en las normas vigentes, y que éstas hayan sido evaluadas y aceptadas por la Autoridad Sanitaria Oficial de Chile.
