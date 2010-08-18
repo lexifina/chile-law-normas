@@ -1,0 +1,1 @@
+Acéptase a contar del día 30 de junio de 2010, la renuncia presentada por don Roberto Guerrero Valenzuela, RUT Nº 7.011.035-0, al cargo de Consejero del Consejo Directivo del Consejo para la Transparencia.
