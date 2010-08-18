@@ -1,0 +1,3 @@
+I. Establécense las Normas Urbanísticas aplicables a las áreas con frente a las vías identificadas en Listado Aplicación Normas Urbanísticas PRC que se adjuntan a folios 01 al 09, en la Memoria Explicativa que se adjunta a Folios 01 al 05, y graficadas en los Planos Aplicación Normas Urbanísticas PRC de lamina A y laminas A-1 a A-29 que constan en el Expediente de esta Resolución, todos los cuales forman parte del presente decreto y pasan a formar parte integrante del Plan Regulador de la comuna de Viña del Mar.
+II.- Remítase copia del Expediente del presente Decreto a la Secretaría Regional Ministerial de Vivienda Región de Valparaíso, para lo cual pasen los antecedente al Departamento de Asesoría Urbana.
+III.- Publíquese el presente Decreto en el Diario Oficial.
