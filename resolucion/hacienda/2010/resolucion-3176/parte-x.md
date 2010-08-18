@@ -1,0 +1,3 @@
+I. Prorrógase hasta el 31 de diciembre de 2010 el período de marcha blanca del Sistema de Validación Aduanera (S.V.A.) de la Zona Franca de Punta Arenas.
+Durante este período, todos los usuarios obligatoriamente deberán ingresar los inventarios de las mercancías que se encuentren pendientes de alguna destinación, para lo cual la Sociedad Administradora -Rentas Inmobiliarias S.A.- les deberá indicar la correcta forma de ingreso y su registro pertinente en el sistema.
+II. Las exigencias y formalidades a cumplir por parte de los usuarios para el ingreso de los documentos en el S.V.A. y su posterior tramitación ante la Aduana de Punta Arenas, permanecen inalterables, de conformidad a lo establecido en el Nº II de la resolución Nº 6426/24.09.09, de esta Dirección Nacional.
