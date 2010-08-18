@@ -1,0 +1,1 @@
+Artículo tercero: Remítase copia del presente decreto al Conservador de Bienes Raíces de Talagante, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, a la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y a la Oficina de Partes de la Municipalidad de Talagante.
