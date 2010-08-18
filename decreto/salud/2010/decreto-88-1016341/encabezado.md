@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DE DRA. MARÍA PAULA VERA ZAMORA AL CARGO DE DIRECTORA DEL SERVICIO DE SALUD IQUIQUE
+Núm. 88.- Santiago, 7 de julio de 2010.- Visto: La renuncia no voluntaria presentada por la Dra. María Paula Vera Zamora; lo dispuesto en el artículo quincuagésimo octavo de la Ley Nº19.882; los artículos 148 y 154 del Decreto con Fuerza de Ley Nº29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
