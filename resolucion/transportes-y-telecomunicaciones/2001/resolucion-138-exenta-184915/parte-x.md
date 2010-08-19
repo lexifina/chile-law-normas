@@ -1,2 +1,0 @@
-Sustitúyase el último párrafo contenido en el numeral 2 de la parte resolutiva de la resolución exenta Nº 84/2001 individualizada en el Visto, por el siguiente:
-"- Taxis colectivos que porten en su parabrisas delantero el dispositivo identificatorio otorgado al efecto por la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana. Fuera de estos casos, los taxis colectivos y básicos podrán circular por las pistas segregadas para el solo efecto de tomar y dejar pasajeros en los paraderos que se indican más adelante."
