@@ -1,0 +1,3 @@
+AUTORIZA A LA O.N.G. DE DESARROLLO CORPORACIÓN DE ADULTOS MAYORES DE CHILE PARA EFECTUAR COLECTA PÚBLICA REGIONAL
+Núm. 1.144 exenta.- Santiago, 2 de julio de 2010.- Vistos: Lo solicitado por la entidad denominada O.N.G. de Desarrollo Corporación de Adultos Mayores de Chile, mediante presentación de 23.06.2010; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones; la ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; art. 2º de la ley Nº 19.175; DFL, decreto Nº 253 de 11.03.10, que designa al Intendente de la Región Metropolitana de Santiago; y resolución Nº 1.600/08 de la Contraloría General de la República,
+Resuelvo:
