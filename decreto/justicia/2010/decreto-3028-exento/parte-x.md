@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Investigaciones Ciudadanas para Latinoamérica Sostenible", que podrá usar también el nombre de "O.N.G. C.I.C.L.A.S.", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº270, con fecha 8 de febrero de 2010, y la escritura pública de fecha 12 de marzo de 2010, otorgados ante el Notario Público de Temuco don Jorge Elías Tadres Hales.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
