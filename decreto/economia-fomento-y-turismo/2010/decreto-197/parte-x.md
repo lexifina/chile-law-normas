@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 12 de julio del año 2010, la renuncia voluntaria presentada por doña Liliana Macchiavello Martini al cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras.
