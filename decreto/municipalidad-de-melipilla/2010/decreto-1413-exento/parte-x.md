@@ -1,0 +1,40 @@
+1. Apruébase la asignación de nuevas normas urbanísticas a terrenos urbanos que habían sido destinados a vialidad y cuyas declaratorias de utilidad pública caducaron el 12 de febrero de 2010, asimilando sus usos de suelo a las de la zona predominante de las adyacentes al terreno.
+2. Las nuevas zonas aplicables a dichos terrenos son:
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+.
+Publíquese en forma íntegra el presente decreto en el Diario Oficial de la República de Chile, con cargo al presupuesto municipal.
