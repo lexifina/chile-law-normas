@@ -1,0 +1,3 @@
+1° Desígnase, a contar del 6 de julio de 2010, a don Alejandro Javier Sepúlveda Martin, R.U.N. N° 10.131.919-9, Arquitecto, en calidad transitoria y provisionalmente en el cargo de Director Nacional de Arquitectura, grado 1° C de la Escala Única de Sueldos, Jefe Superior de Servicio, con residencia en Santiago.
+2° Establécese, que por razones de imprescindible necesidad del Servicio, la señalada designación surtirá todos sus efectos a contar de la fecha indicada precedentemente.
+3º Páguense las remuneraciones correspondientes, con cargo a los fondos de la Dirección de Arquitectura, a través de la Dirección de Contabilidad y Finanzas.
