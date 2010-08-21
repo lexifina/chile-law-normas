@@ -1,6 +1,6 @@
 # Resolución 354 EXENTA de 1988, Ministerio de Transportes y Telecomunicaciones: EXTRACTO DE RESOLUCION EXENTA No. 354, DE 1988
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=129656&idVersion=1988-08-30>
-- Date: 1988-08-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de agosto de 1988 (1988-08-30); publicada en el Diario Oficial el 30 de agosto de 1988, promulgada el 10 de agosto de 1988)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=129656&idVersion=2010-08-21>
+- Date: 2010-08-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de agosto de 2010 (2010-08-21))
 - Text layer: html
 - Units: full text (no article headings found)
