@@ -1,0 +1,4 @@
+1° Desígnase, a contar del 21 de junio de 2010, a don Carlos Bruning Lalut, R.U.N. N° 5.138.409-1, Ingeniero Civil, en calidad transitoria y provisionalmente en el cargo de Director Nacional de Obras Portuarias, grado 2° de la Escala Única de Sueldos, con residencia en Santiago.
+2° Establécese, que por razones de imprescindible necesidad del Servicio, la señalada designación surtirá todos sus efectos a contar de la fecha indicada precedentemente.
+3° Declárase, que no obstante esta designación, el Sr. Bruning Lalut conservará la propiedad del cargo Profesional, grado 5° E.U.S., que sirve en calidad de titular en la Planta de la Dirección Nacional de Obras Portuarias.
+4° Páguese las remuneraciones correspondientes, con cargo a los Fondos de la Dirección de Obras Portuarias, a través de la Dirección de Contabilidad y Finanzas.
