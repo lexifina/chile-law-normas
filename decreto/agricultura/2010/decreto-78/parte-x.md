@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar del 21 de junio de 2010, el Decreto Nº 20, de 2007 , del Ministerio de Agricultura, que designó Director Nacional del Instituto de Investigaciones Agropecuarias a don Bolívar Leopoldo Sánchez Grunert.
