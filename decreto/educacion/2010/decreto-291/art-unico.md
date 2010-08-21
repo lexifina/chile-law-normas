@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 21 de abril de 2010, por el período legal de tres años, al arquitecto don Ricardo Enrique González Cornejo, RUT Nº 9.695.846-3, como representante del Servicio Nacional de Turismo ante el Consejo de Monumentos Nacionales.
