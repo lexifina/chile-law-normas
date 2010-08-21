@@ -1,0 +1,1 @@
+Artículo segundo: Desígnanse Consejeros del Consejo Nacional para el Control de Estupefacientes, a doña Catalina Beatriz Mertz Kaiser, RUT Nº8.967.075-6 y a doña María Claudia Alemparte Rodríguez, RUT Nº 8.764.699-8, quien además se desempeñará como Asesor Jurídico del citado Consejo.

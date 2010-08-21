@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, a contar del 8 de abril del presente año, como Secretaria Ejecutiva del Consejo Nacional para el Control de Estupefacientes, a doña María Francisca Florenzano Valdés, RUT Nº7.047.502-2.
