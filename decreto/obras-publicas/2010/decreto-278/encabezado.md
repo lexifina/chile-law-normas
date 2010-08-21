@@ -1,0 +1,7 @@
+DESIGNA TRANSITORIA Y PROVISIONALMENTE DIRECTOR NACIONAL DE OBRAS PORTUARIAS A DON CARLOS BRUNING LALUT
+Múm. 278.- Santiago, 17 de junio de 2010.- Visto: Las facultades previstas en el art. 32°, N° 10, de la Constitución Política del Estado, lo estatuido en los artículos 4°, 7°, 16° y 87° letra e) de la ley N° 18.834, según texto fijado por D.F.L. N° 29, de 2004, del Ministerio de Hacienda; lo previsto en los Arts. quincuagésimo noveno y sexagésimo de la ley N° 19.882; en el art. 40° del D.F.L. MINSEGPRES N° 1-19.653, de 2000, en el D.F.L. MOP. N° 146, de 1991; las atribuciones del D.F.L. MOP. N° 850, de 1997, que fijó el texto actualizado de la ley N° 15.840; la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que, don Daniel M. Ulloa Iluffi presentó la renuncia no voluntaria al cargo de Director Nacional de Obras Portuarias, a contar del 2 de junio de 2010, la que fue aceptada por decreto MOP N° 228, de 2010.
+Que, según certificado emitido por la Secretaría Técnica del Consejo de Alta Dirección Pública, de fecha 4 de junio de 2010, se aprobó el perfil de selección del cargo de Director/a Nacional de Obras Portuarias.
+Que, don Carlos Bruning Lalut cumple con los requisitos del perfil aprobado para optar al cargo de Director Nacional de Obras Portuarias, por lo que se estimó necesario que pase a desempeñarse, a contar del 21 de junio de 2010, en calidad transitoria y provisionalmente en dicha plaza y mientras se desarrolla el proceso de selección para proveer el referido cargo,
+Decreto:
