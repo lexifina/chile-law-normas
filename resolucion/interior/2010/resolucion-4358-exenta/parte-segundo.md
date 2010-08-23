@@ -1,0 +1,1 @@
+Artículo segundo: Los interesados en solicitar información de competencia de la Subsecretaría del Interior, y que deseen presentar su solicitud a distancia o por vía remota, deberán remitir sus solicitudes por escrito, mediante carta, a la Oficina de Partes y Archivo Central de la Subsecretaría del Interior, ubicada en el Palacio de La Moneda, Ala Sur, primer piso, Of. 103.
