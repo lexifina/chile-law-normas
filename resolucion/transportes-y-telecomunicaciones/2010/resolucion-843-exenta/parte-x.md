@@ -1,0 +1,1 @@
+Sustitúyanse las frases "15 de marzo de 2010", "5 de abril de 2010" y "30 de junio de 2010" por "30 de agosto de 2010" en el resuelvo 1 de la Resolución Exenta Nº 287, de 3 de marzo de 2010 , modificada por la Resolución Exenta Nº 683, de 31 de mayo de 2010, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Antofagasta.
