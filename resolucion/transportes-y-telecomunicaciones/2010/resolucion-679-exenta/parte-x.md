@@ -1,0 +1,1 @@
+Autorízase que la calle Manuel Rodríguez, en toda su extensión, de la comuna de Frutillar, sea destinada para el uso peatonal, salvo los vehículos de emergencia, de los que tienen como destino y origen los inmuebles colindantes y de los habilitados para personas con discapacidad para utilizar los estacionamientos considerados para ellos.
