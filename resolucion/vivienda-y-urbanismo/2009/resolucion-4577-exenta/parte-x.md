@@ -9,4 +9,3 @@ VER DIARIO OFICIAL DE 08.07.2009, PAGINA 5.
 A los proyectos pre-seleccionados señalados en la tabla anterior no se les otorgará Certificado de Subsidio hasta que mediante Resolución del SEREMI respectivo se declare su calidad de proyecto seleccionado una vez obtenida la Calificación Definitiva, conforme lo establece el artículo 41 del D.S. Nº 174 (V. y U.), de 2005.
 4.- Los recursos comprometidos conforme a los números 2 y 3 de la presente Resolución, para los proyectos seleccionados y pre-seleccionados en el concurso correspondiente al mes de mayo del 2009, se detallan en el siguiente cuadro por cada región:
 VER DIARIO OFICIAL DE 08.07.2009, PAGINA 6.
-La Resolución 1494 Exenta, Vivienda, publicada el 11.03.2010, modifica la presente norma, en el sentido de reemplazar en los cuadros de los resuelvos 3° y 4° los guarismos que en ella se indican.
