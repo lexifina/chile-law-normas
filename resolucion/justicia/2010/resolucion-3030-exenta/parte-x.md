@@ -1,0 +1,2 @@
+1.- Suprímese, a contar del día 2 de agosto de 2010, la Oficina de Registro Civil e Identificación de Mantilhue y la Circunscripción de Registro Civil del mismo nombre, ambas situadas en la comuna de Río Bueno, Provincia del Ranco, Región de Los Ríos.
+2.- Efectúese el traslado de los registros, documentos y demás antecedentes de la Oficina que se suprime, a la Oficina de Registro Civil e Identificación de Río Bueno.
