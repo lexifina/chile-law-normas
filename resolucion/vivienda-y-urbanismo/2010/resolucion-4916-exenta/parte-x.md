@@ -1,0 +1,6 @@
+1. Déjanse sin efecto las resoluciones exentas Nos 1.487 y 1.494 , ambas de este Ministerio, de 2010.
+2. Modifícase la resolución exenta Nº 4.577 (V. y U.), de 2009 , en la siguiente forma.
+a) Reemplázase en el cuadro inserto en el resuelvo 2, en que se aprueba la nómina de proyectos seleccionados y los recursos respectivos, la fila correspondiente al proyecto "Comité Rayen", de la Región de Valparaiso, por la siguiente:
+b) Reemplázase en el cuadro inserto en el resuelvo 3, en que se aprueba la nómina de proyectos pre-seleccionados y los recursos respectivos, la fila correspondiente al proyecto "Las Acacias II", de la Región de Valparaíso y las filas correspondientes a los proyectos "Construyendo Juntos 2" y "Construyendo Juntos 3", de la Región de Los Ríos por las siguientes:
+c) Reemplázase en el cuadro inserto en el resuelvo número 4, en que se resumen los recursos comprometidos para los proyectos seleccionados y pre-seleccionados, por el siguiente:
+3. Los montos totales de 4.800,00 y 6.458,20 Unidades de Fomento asignados en conformidad a las letras a) y d), respectivamente, del número 1 de esta resolución, se imputarán a los recursos dispuestos en la resolución citada en la letra b) de los Visto, para el Programa Fondo Solidario de Vivienda de la Región de Valparaíso.
