@@ -1,4 +1,4 @@
-1. Modifícase la resolución exenta Nº 2.612 (V. y U.), de 2010 , que llama a concurso para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda para su capítulo segundo, en el sentido de reemplazar en la tabla inserta en el número 2, las filas correspondientes a la Región Metropolitana y al Total País por las siguientes:
+1. Modifícase la resolución exenta Nº 2.612 (V. y U.), de 2010, que llama a concurso para el otorgamiento de subsidios habitacionales en la modalidad proyectos de construcción del Fondo Solidario de Vivienda para su capítulo segundo, en el sentido de reemplazar en la tabla inserta en el número 2, las filas correspondientes a la Región Metropolitana y al Total País por las siguientes:
 Región Recursos (UF)
 Metropolitana 142.377,0
 TOTAL PAIS 394.723,0
