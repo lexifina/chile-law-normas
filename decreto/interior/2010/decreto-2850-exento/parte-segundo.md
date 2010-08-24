@@ -1,0 +1,1 @@
+Artículo segundo: Autorícese para que en todo el territorio nacional, en el mismo período indicado en el artículo precedente, las personas y entidades particulares puedan izar voluntariamente la Bandera Nacional en todos los edificios, residencias o establecimientos de carácter privado.
