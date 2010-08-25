@@ -1,0 +1,1 @@
+Artículo único: Deroga el decreto supremo Nº 88, de 1 de abril de 1991 , del Ministerio de Educación, por lo que se desafecta de la calidad de Monumento Histórico el Puente Carretero sobre el Río Claro, ubicado en el kilómetro 218 de la Ruta 5 Sur, de la VII Región del Maule.
