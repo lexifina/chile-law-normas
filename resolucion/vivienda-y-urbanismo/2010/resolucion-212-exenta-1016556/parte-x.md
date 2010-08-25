@@ -1,0 +1,1 @@
+Por resolución exenta Nº 212, de 14 de julio de 2010, la Seremi Minvu de Los Ríos pone término administrativo a Convenio Marco con Egis "Habitasur S.A.", RUT Nº 96.725.570-K. Resolución íntegra disponible en Gobierno Transparente de web www.minvu.cl.-
