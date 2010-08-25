@@ -1,7 +1,0 @@
-DEROGA DECRETO EXENTO Nº 266, DE 2008
-Santiago, 24 de mayo de 2010.- Hoy se decretó lo que sigue:
-Núm. 398 exento.- Visto: Lo dispuesto en la ley N° 16.391, que crea el Ministerio de la Vivienda y Urbanismo; el decreto ley N° 1.305, de 1975, del Ministerio de la Vivienda y Urbanismo, que reestructura y regionaliza el Ministerio de la Vivienda y Urbanismo; la ley N° 19.179, que modifica planta nacional de cargos del Ministerio de Vivienda y Urbanismo y Servicios Dependientes; los artículos 79, 80 y 81, letra a), del DFL N° 29, de Hacienda, de 2004 que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; el artículo 16 del DS. (V. y U.) Nº 355, de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización; el DS. N° 19, de 2001, del Ministerio SEGPRES, decreto exento (V. y U.) N° 266, de 2008; la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y
-Teniendo presente:
-a) Que mediante decreto exento (V. y U.) N° 266 de 13 de febrero de 2008, se estableció por razones de servicio, orden especial de subrogación para el cargo de Director SERVIU Región de Coquimbo.
-b) Lo solicitado por el Director SERVIU Región de Coquimbo, a través de Ord. N° 2033 de 8 de abril de 2010, en el sentido de restablecer el orden de subrogación fijado para el cargo de Director SERVIU por el artículo 16 del DS. (V. y U.) Nº 355, de 1976, Reglamento Orgánico de los Servicios de Vivienda y Urbanización,
-Decreto:
