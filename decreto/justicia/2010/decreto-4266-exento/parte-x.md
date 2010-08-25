@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Hermandad de la Costa - Nao Ancud", con domicilio en la provincia de Chiloé, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de abril y 9 de octubre, ambas de 2009, y 18 de junio de 2010, todas otorgadas ante la Notario Público Titular y Conservador de Bienes Raíces, Comercio y Minas de las comunas de Ancud y Quemchi, doña Martita Wörner Tapia.
