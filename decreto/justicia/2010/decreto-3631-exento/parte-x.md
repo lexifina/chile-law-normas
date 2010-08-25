@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de Socorros Mutuos de Trabajadores Irradiados de Chile", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 192, con fecha 30 de diciembre de 2009, y la escritura pública de fecha 4 de mayo de 2010, ambos otorgados ante el Notario Público de Concepción, don Carlos Alberto Miranda Jíménez.
