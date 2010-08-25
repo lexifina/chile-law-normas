@@ -1,0 +1,1 @@
+Segundo: Exceptúanse de esta resolución, los permisos de demolición, alteración, reparación y reconstrucción, tramitados de conformidad a lo dispuesto en los puntos 3 y 5 del artículo 5.1.4 de la Ordenanza General de Urbanismo y Construcciones.
