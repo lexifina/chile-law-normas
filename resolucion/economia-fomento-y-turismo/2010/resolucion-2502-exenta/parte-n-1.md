@@ -1,0 +1,1 @@
+1. Apruébase el Programa de Empleabilidad, Reconversión Laboral, y Fortalecimiento para Trabajadores Desplazados del Sector Pesquero Industrial bajo la Vigencia de la Ley 19.713, destinado a las regiones no afectadas por el terremoto, año 2010.
