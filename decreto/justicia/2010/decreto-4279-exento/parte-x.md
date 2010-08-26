@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mutual de Exonerados Políticos de la Universidad de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 178, con fecha 21 de diciembre de 2009, y la escritura pública de fecha 11 de junio de 2010, ambos otorgados ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
