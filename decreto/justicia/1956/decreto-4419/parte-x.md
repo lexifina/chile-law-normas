@@ -1,2 +1,0 @@
-l.o Concédece personalidad jurídica a la "Federación de Pentathlon Moderno de Chile, con domicilio en la ciudad de Santiago.
-2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan constancia las escrituras públicas otorgadas en la notaría de don Rafaél Zaldívar, con fechas dieciséis de de Noviembre de mil novecientos cincuenta y tres y once de Agosto de mil novecientos cincuenta y cincuenta y seis, de esta ciudad.
