@@ -1,0 +1,1 @@
+4. Autorízase al Departamento Administrativo de esta Subsecretaría para girar recursos por la suma máxima de $182.500.000.- (ciento noventa y dos millones quinientos mil pesos), con el objeto que dichos fondos sean destinados al pago de los beneficios de que trata el Programa que por este acto se aprueba.
