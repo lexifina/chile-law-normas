@@ -1,0 +1,1 @@
+Artículo primero: Declárase Oficial la "I Feria del Transporte de Carga y Pasajeros de Temuco, Región de la Araucanía", organizada por la Sociedad de Fomento Agrícola de Temuco A.G., la cual se desarrollará entre los días 27 y 29 de agosto de 2010, en el Parque de Exposiciones "Charles Caminondo Echart".
