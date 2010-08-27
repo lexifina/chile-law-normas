@@ -1,0 +1,1 @@
+Artículo 6º: Se entiende por "beneficiario" al trabajador del sector pesquero industrial extractivo que tenga la calidad de tripulante, y que cumpliendo con los requisitos de postulación, sea seleccionado conforme el procedimiento determinado en el Título V del presente Manual.
