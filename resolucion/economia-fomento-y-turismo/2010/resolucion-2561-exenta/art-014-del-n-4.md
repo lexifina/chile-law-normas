@@ -1,0 +1,2 @@
+Artículo 14º: El plazo de postulación se extenderá por cinco días hábiles, contados desde el día hábil siguiente a la fecha de publicación del presente Manual, realizada en el diario "La Nación", debiendo presentarse la Ficha de Postulación junto a la documentación requerida en la Secretaría Regional Ministerial de Economía de la Región del Biobío.
+Si el último día del plazo fuere inhábil, éste se prorrogará hasta el día siguiente hábil. Con todo, no se recibirán antecedentes pasadas las 18:00 horas.
