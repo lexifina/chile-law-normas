@@ -1,0 +1,1 @@
+Artículo único: Declárase desierto el procedimiento de licitación de que fuera objeto el área de concesión de exploración de energía geotérmica denominada "Licancura 2", ubicada en las comunas de Camarones y Putre, provincias de Arica y de Parinacota, XV Región de Arica y Parinacota.
