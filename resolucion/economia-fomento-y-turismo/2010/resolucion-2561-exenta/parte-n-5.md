@@ -1,0 +1,1 @@
+5. Déjase constancia que el Consejo de Administración Pesquera acordó destinar hasta la suma de $100.000.000.- (cien millones de pesos) para la implementación de un programa de capacitación para tripulantes, el que se inserta dentro del Plan de Capacitación para Trabajadores de la Industria Pesquera.
