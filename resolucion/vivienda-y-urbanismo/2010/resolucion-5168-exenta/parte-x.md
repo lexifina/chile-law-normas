@@ -1,0 +1,1 @@
+1º.- Modifícase la resolución exenta Nº 6.883 (V. y U.), de 2009 , en el sentido de reemplazar en el cuadro inserto en su número 2, la fila correspondiente a la 14ª Región y al total de los recursos, por las siguientes:
