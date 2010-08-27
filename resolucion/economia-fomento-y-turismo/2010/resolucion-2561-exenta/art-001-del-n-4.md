@@ -1,0 +1,1 @@
+Artículo 1º: Las normas del presente Manual regularán el procedimiento para la asignación de beneficios del "Programa de Capacitación para Tripulantes del Sector Pesquero Extractivo, Región del Biobío, año 2010".

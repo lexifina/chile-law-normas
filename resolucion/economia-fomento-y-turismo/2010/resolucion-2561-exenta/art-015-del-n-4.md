@@ -1,0 +1,1 @@
+Artículo 15º: La publicación de seleccionados tendrá lugar dentro de los treinta días hábiles siguientes, contados desde el vencimiento del plazo fijado en el artículo anterior, en la página web del Fondo de Administración Pesquero (www.fap.cl).

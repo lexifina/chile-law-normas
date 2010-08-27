@@ -1,0 +1,5 @@
+Artículo 7º: Los postulantes al "Programa de Capacitación para Tripulantes del Sector Pesquero Extractivo, Región del Biobío, año 2010", deberán cumplir los siguientes requisitos:
+a) Ser actualmente trabajador activo del sector pesquero industrial extractivo con calidad de Tripulante; condición que será consultada a la Autoridad Marítima en forma interna por parte del Fondo de Administración Pesquero.
+b) Tener una antigüedad de a lo menos 5 años continuos o discontinuos de trabajo efectivo en el sector pesquero industrial extractivo, contados hacia atrás desde su fecha de postulación; condición que será consultada a la Autoridad Marítima en forma interna por parte del Fondo de Administración Pesquero.
+c) No haber sido establecido como beneficiado de programas de carácter similar o análogo, implementados con recursos del Fondo de Administración Pesquero, durante el presente año.
+d) Contar con Ficha de Protección Social vigente durante el mes en que se efectúa la postulación al Programa; sin embargo este requisito no será excluyente para aquellos postulantes que no cuenten con esta ficha.
