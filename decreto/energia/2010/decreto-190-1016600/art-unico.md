@@ -1,0 +1,1 @@
+Artículo único: Declárase desierto el procedimiento de licitación, de que fuera objeto el área de concesión de exploración de energía geotérmica denominada "Sollipulli", ubicada en las comunas de Melipeuco, Cunco, Curarrehue y Pucón, provincia de Cautín, Región de la Araucanía.
