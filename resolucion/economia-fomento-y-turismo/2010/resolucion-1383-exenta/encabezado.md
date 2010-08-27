@@ -1,0 +1,3 @@
+DECLARA NORMAS OFICIALES DE LA REPÚBLICA LAS QUE INDICA, APROBADAS POR EL INSTITUTO NACIONAL DE NORMALIZACIÓN, Y DEJA SIN EFECTO NORMA QUE SEÑALA
+Núm. 1.383 exenta.- Santiago, 24 de agosto de 2010.- Visto: Estos antecedentes; el oficio Nº 3010-0345-10, del Instituto Nacional de Normalización, de fecha 16 de agosto de 2010; lo dispuesto en el D.F.L. Nº 88, de 1953 del Ministerio de Hacienda; lo previsto en el Párrafo VI del artículo 1º de la ley Nº 16.436; lo previsto en la resolución administrativa exenta Nº 36, de 24 de enero de 1997, de la Subsecretaría de Economía, Fomento y Reconstrucción; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Resuelvo:
