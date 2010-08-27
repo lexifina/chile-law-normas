@@ -1,0 +1,1 @@
+Artículo 21º: Los beneficios otorgados en virtud del "Programa de Capacitación para Tripulantes del Sector Pesquero Extractivo, Región del Biobío, año 2010", son de carácter personal e intransferibles.

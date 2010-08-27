@@ -1,0 +1,2 @@
+Artículo 18º: A cada postulante se le asignará un puntaje, de acuerdo a los factores señalados en el artículo anterior, conformándose una nómina jerarquizada, de acuerdo al puntaje obtenido.
+La referida nómina estará encabezada por los postulantes que obtengan el mayor puntaje, en orden de prelación, y deberá ser validada por el funcionario encargado del Programa. En caso de existir postulaciones con igual puntaje de evaluación, se priorizará a aquellos postulantes que registren mayor antigüedad en el sector pesquero industrial extractivo.

@@ -1,0 +1,1 @@
+Artículo 19°: Accederán a la calidad de beneficiarios del "Programa de Capacitación para Tripulantes del Sector Pesquero Extractivo, Región del Biobío, año 2010", los postulantes que se encuentren dentro de los primeros 276 (doscientos setenta y seis) seleccionados, de acuerdo a la nómina establecida en el artículo anterior.

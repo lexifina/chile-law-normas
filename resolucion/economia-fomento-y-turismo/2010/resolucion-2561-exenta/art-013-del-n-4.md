@@ -1,0 +1,1 @@
+Artículo 13º: Sólo se recibirán postulaciones completas, entendiéndose como tales aquellas en que la Ficha de Postulación vaya acompañada de toda la documentación y antecedentes requeridos en el presente Manual, dentro del plazo establecido para ello.
