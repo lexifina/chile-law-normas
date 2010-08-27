@@ -1,0 +1,1 @@
+Artículo único: Declárase desierto el procedimiento de licitación de que fuera objeto el área de concesión de exploración de energía geotérmica denominada "Laguna Verde", ubicada en las comunas de Diego de Almagro y Copiapó, provincias de Chañaral y Copiapó, III Región de Atacama.
