@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO Y DECLARA INTERNACIONAL, LA EXPOSICIÓN "11° SALÓN INTERNACIONAL DEL AUTOMÓVIL DE SANTIAGO"
+Núm. 600 exento.- Santiago, 7 de julio de 2010.- Vistos: la solicitud de 29 de junio de 2010, de don Gustavo Castellanos Bissieres, Secretario General de la Asociación Nacional Automotriz de Chile A.G. (ANAC), RUT Nº 72.456.200-0, y lo dispuesto en la ley Nº 11.534, en el decreto Nº 159, de 1979, del Ministerio de Hacienda, en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
