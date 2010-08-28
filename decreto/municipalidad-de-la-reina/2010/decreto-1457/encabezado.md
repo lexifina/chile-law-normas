@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 1.457.- La Reina, 24 de agosto de 2010.- Vistos: El acuerdo Nº 1.863, de fecha 19 de agosto de 2010, del Concejo Municipal; el Decreto Alcaldicio Nº 1.900, de fecha 13 de noviembre de 2009, que fija texto refundido, coordinado y actualizado de la Ordenanza de la comuna de La Reina, sobre Derechos, Concesiones, Permisos y Servicios; el Decreto Alcaldicio Nº 1.068, de fecha 15 de junio de 2009, sobre delegación de firma; y en uso de las atribuciones que me confieren los artículos 20 y 63, de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades,
+Decreto:
