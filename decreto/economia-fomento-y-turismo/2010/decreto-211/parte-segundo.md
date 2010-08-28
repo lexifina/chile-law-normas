@@ -1,0 +1,1 @@
+Artículo segundo: En conformidad a lo dispuesto en el artículo 33 del decreto con fuerza de ley Nº 1, de 2004, del Ministerio de Economía, Fomento y Reconstrucción, el presente nombramiento se extenderá por un plazo de 4 años, contados desde la fecha señalada en el artículo anterior, pudiendo renovarse su nombramiento por una sola vez.
