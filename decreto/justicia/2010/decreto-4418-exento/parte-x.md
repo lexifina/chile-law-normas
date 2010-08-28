@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Futrono", con domicilio en la Provincia de Ranco, Décima Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de enero y 14 de junio, ambas de 2010, otorgadas ante los Notarios Públicos de Santiago, don Gonzalo Sergio Mendoza Guiñez, suplente de la titular, doña Antonieta Mendoza Escalas, la primera, y doña Antonieta Mendoza Escalas, la segunda.
