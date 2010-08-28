@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 4 de agosto de 2010, a don Felipe Irarrázabal Philippi, RUT 10.325.035-8, en el cargo de Fiscal Nacional Económico, Grado 1 de la Escala de Fiscalizadores de la Fiscalía Nacional Económica.
