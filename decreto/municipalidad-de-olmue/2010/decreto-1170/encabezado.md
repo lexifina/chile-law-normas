@@ -1,0 +1,3 @@
+EXTRACTO DE DECRETO Nº 1.170 EXENTO, DE 2010
+Olmué, 6 de julio de 2010.
+Decreto:
