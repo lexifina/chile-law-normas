@@ -1,0 +1,1 @@
+Artículo único: Declárase desierto el procedimiento de licitación de que fuera objeto el área de concesión de exploración de energía geotérmica denominada "Aucán II", ubicada en la comuna de Ollagüe, provincia de El Loa, II Región de Antofagasta.
