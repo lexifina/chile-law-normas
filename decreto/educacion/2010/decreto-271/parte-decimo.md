@@ -1,0 +1,1 @@
+Artículo Décimo: Los Beneficios de Asistencialidad Educación Superior Chaitén, no podrán ser asignados a aquellos estudiantes que hubiesen obtenido previamente un título profesional, otorgado por alguna Institución de educación superior reconocida por el Estado.
