@@ -1,0 +1,1 @@
+Artículo Octavo: Los Beneficios de Asistencialidad Educación Superior Chaitén, de que trata el presente Decreto, serán incompatibles con otros de similar naturaleza entregadas por el Estado, en especial por la Junta Nacional de Auxilio Escolar y Becas y el Programa de Becas de Educación Superior del Ministerio de Educación.

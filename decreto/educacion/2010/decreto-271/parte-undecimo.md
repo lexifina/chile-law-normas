@@ -1,0 +1,1 @@
+Artículo Undécimo: Los gastos que emanen respecto de las materias que por este acto se aprueban, serán imputadas a la Asignación Presupuestaria: 09.09.03.24.01.266, Glosa Nº 13, de la Junta Nacional de Auxilio Escolar y Becas, para el año 2010.
