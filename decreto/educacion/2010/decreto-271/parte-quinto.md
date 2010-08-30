@@ -1,0 +1,6 @@
+Artículo Quinto: Los (as) estudiantes beneficiarios (as), deberán cumplir con las siguientes obligaciones:
+a) Informar oportunamente a JUNAEB Regional y/o Nacional, respecto a los cambios que se produzcan en su situación educacional.
+b) Acreditar en cada semestre su calidad de alumno regular, ante la Dirección Regional de JUNAEB, correspondiente al domicilio de estudio del beneficiario. Excepcionalmente, sólo en aquellos casos en que en la región donde se encuentre el domicilio de estudio del beneficiario no cuente con Dirección Regional, podrá presentar el antecedente que acredite la calidad de alumno regular ante la Dirección o Departamento de Asuntos Estudiantiles, de la entidad educacional donde cursa sus estudios, los que serán enviados a la Dirección Regional de JUNAEB, de la Región de Los Lagos.
+c) Presentar los antecedentes requeridos para el respectivo proceso de renovación de los beneficios en los plazos indicados por JUNAEB, conforme a lo dispuesto en la cláusula siguiente.
+d) Informar oportunamente las situaciones de errores en los pagos relativos a los numerales 2) y 3) del artículo tercero, a fin de completar las cantidades que correspondan o descontarlo de la cuota siguiente, según sea el caso.
+e) Informar oportunamente a JUNAEB Regional los cambios de domicilio que ocurran durante el año académico.
