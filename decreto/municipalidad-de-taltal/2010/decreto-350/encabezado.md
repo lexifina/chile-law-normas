@@ -1,0 +1,6 @@
+APRUEBA ORDENANZA 01/2010 SOBRE REGULACIÓN DE LA EMISIÓN DE RUIDOS EN LA COMUNA DE TALTAL
+Taltal, 26 de julio de 2010.- Hoy se decretó lo que sigue:
+Núm. 350.- Vistos: Las facultades que me confiere el Art. 5º letra d); Art. 12 inc. 2 y 3; Art. 65º letra k) de la ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus modificaciones; las facultades conferidas por los artículos 40 y siguientes del decreto Nº 2.385 de 1996, del Ministerio del Interior que fija el texto refundido y sistematizado del decreto ley Nº 3.063, de 1979, sobre Rentas Municipales; y
+Considerando: La necesidad de contar con un marco normativo que regule la emisión de ruidos al interior de la comuna y así evitar la contaminación acústica y molestias en la comunidad; teniendo en cuenta, además, los deberes impuestos por mandato constitucional y legislativo en cuanto a resguardar los intereses de la población; y en atención al Acuerdo Nº 165, adoptado por el Concejo Municipal de Taltal en su Sesión Ordinaria Nº 21, del día 23 de julio de 2010, que aprueba la dictación de esta nueva Ordenanza,
+Apruébase la siguiente ordenanza Municipal:
+ORDENANZA Nº 1/2010, SOBRE REGULACIÓN DE LA EMISIÓN DE RUIDOS EN LA COMUNA DE TALTAL.
