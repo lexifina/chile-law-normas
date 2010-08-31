@@ -1,0 +1,6 @@
+# Resolución 146 de 2010, Ministerio de Hacienda: MODIFICA TASA DE INTERÉS CORRIENTE PARA OPERACIONES NO REAJUSTABLES EN MONEDA NACIONAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1016682&idVersion=2010-08-31>
+- Date: 2010-08-31 (LeyChile (BCN), versión «Única» vigente desde el 31 de agosto de 2010 (2010-08-31); publicada en el Diario Oficial el 31 de agosto de 2010, promulgada el 26 de agosto de 2010)
+- Text layer: html
+- Units: full text (no article headings found)

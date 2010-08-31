@@ -1,0 +1,2 @@
+Modifícase, a contar del 26 de agosto de 2010, la tasa de interés corriente para operaciones no reajustables en moneda nacional de menos de 90 días, superiores al equivalente de 5.000 unidades de fomento, determinadas en el Certificado Nº 8/2010 de esta Superintendencia, publicado en el Diario Oficial de 12 de agosto de 2010, en cuanto dicha tasa queda reemplazada por la de 4.0% anual.
+En consecuencia, a contar del 26 de agosto de 2010 y hasta el día anterior a la próxima publicación, la tasa de interés máxima convencional para las operaciones indicadas es de 6.0% anual.
