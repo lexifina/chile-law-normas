@@ -1,0 +1,1 @@
+Artículo Tercero: Manténganse vigentes en todo lo no modificado por el presente acto los decretos supremos Nº 204, de 13 de agosto de 1996; Nº 315, de 14 de noviembre de 1996, y Nº 184, de 30 de junio de 1998, todos del Ministerio de Minería.
