@@ -1,0 +1,1 @@
+Artículo primero: Modifícase la calendarización establecida para el otorgamiento de los premios "Alexander Sutulov", "Raúl Sáez" y "Benjamín Teplizky Lijavetzky", mediante los decretos supremos Nº 204, de 13 de agosto de 1996 ; Nº 315, de 14 de noviembre de 1996 , y Nº 184, de 30 de junio de 1998 , todos del Ministerio de Minería, en el siguiente sentido:
