@@ -1,3 +1,0 @@
-NOMBRA REPRESENTANTES TITULARES Y SUPLENTES EN EL CONSEJO DIRECTIVO DEL COMITÉ INNOVA CHILE, DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN
-Núm. 67.- Santiago, 31 de marzo de 2010.- Vistos: Lo dispuesto en el Acuerdo del Consejo de la Corporación de Fomento de la Producción Nº2 520, de 2008; la resolución de la Corporación de Fomento de la Producción Nº76, de 2009, el decreto con fuerza de ley Nº1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y, la resolución Nº1.600, de la Contraloría General de la República de 2008, dicto la siguiente,
-Resolución:
