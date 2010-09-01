@@ -1,1 +1,0 @@
-Vigésimo tercero: Déjese sin efecto las resoluciones exentas Nº 01 de 1999, Nº 618 de 2000, Nº 660 de 2002, Nº1.431 de 2005 y Nº 372 de 2006, Nº 43 y Nº 616 de 2007, todas de esta Subsecretaría, y cualquier otro acto de delegación de facultades que se contraponga al presente acto.
