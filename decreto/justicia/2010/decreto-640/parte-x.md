@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Federación Deportiva Nacional de Gimnasia", que puede usar también el nombre de "Federación Chilena de Gimnasia" concedida por decreto Nº 2.892, de 13 de diciembre de 1966 , del Ministerio de Justicia.
+2.- Pasen los bienes de la entidad al "Comité Olímpico de Chile" según lo dispuesto en el artículo 53 del estatuto de la Federación Deportiva Nacional de Gimnasia.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región Metropolitana y al Gobernador Provincial respectivo, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
