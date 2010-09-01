@@ -1,5 +1,0 @@
-Décimo noveno: Delégase en el Jefe del Departamento de Finanzas, la facultad de suscribir bajo la fórmula "Por Orden del Subsecretario de Telecomunicaciones", los documentos relativos a las materias que a continuación se señalan:
-1. Resoluciones de llamado a presentar ofertas y aprobación de Bases, Resoluciones de adjudicación en licitaciones públicas y/o cotizaciones, Órdenes de Compras y Resoluciones que autorizan el gasto en bienes muebles y/o prestaciones de servicio hasta por un valor de 40 Unidades Tributarias Mensuales (UTM), sin fraccionar las partidas que se adquieran en uso de esta delegación.
-2. Resoluciones fundadas que autorizan el pago por prestación de servicios hasta por un valor de 40 Unidades Tributarias Mensuales (UTM), sin fraccionar las partidas que se adquieran en uso de esta delegación.
-3. Oficios dirigidos al Banco del Estado
-relacionados con las cuentas corrientes de la Subsecretaría de Telecomunicaciones, para efectuar trámites que digan relación con la administración de dichas cuentas.

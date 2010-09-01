@@ -1,1 +1,0 @@
-Séptimo: Delégase, en el Jefe del Departamento de Radiodifusión, la facultad de suscribir bajo la fórmula "Por Orden del Subsecretario de Telecomunicaciones" los oficios conductores y extractos de resoluciones que asignan concesiones de radiodifusión sonora.
