@@ -1,2 +1,0 @@
-Artículo único. Agrégase al artículo décimo quinto de la resolución exenta Nº 306, de 2008, de esta Subsecretaría, el siguiente número:
-"7. Convenios, modificaciones y/o cartas de notificación de término anticipado de contratos a honorarios celebrados con personas naturales, que se paguen por mensualidades, cuando ninguna de éstas exceda de 75 unidades tributarias mensuales o bien, contratos a honorarios cuyo pago se efectúe en una sola cuota que no exceda de 150 unidades tributarias mensuales."
