@@ -1,0 +1,4 @@
+Décimo quinto: Delégase en el Jefe de la División Gerencia del Fondo de Desarrollo de las Telecomunicaciones, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los documentos relativos a las materias que a continuación se señalan:
+1. Oficios de respuesta a consultas atinentes a proyectos en estudio o en desarrollo asignados en el marco del Fondo de Desarrollo de las Telecomunicaciones.
+2. Oficios que den cuenta de los estados de avances de los proyectos asignados en el marco del Fondo de Desarrollo de las Telecomunicaciones.
+3. Oficios que aprueben la pertinencia técnica de las rendiciones por transferencias efectuadas en el marco del Fondo de Desarrollo de las Telecomunicaciones.
