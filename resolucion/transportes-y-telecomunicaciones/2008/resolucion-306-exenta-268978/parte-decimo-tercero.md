@@ -1,3 +1,0 @@
-Décimo tercero: Delégase en el Jefe del Departamento de Fiscalización de Redes y Servicios, la facultad de suscribir bajo la fórmula "Por Orden del Subsecretario de Telecomunicaciones", los documentos relativos a las materias que a continuación se señalan:
-1. Oficios de homologación y certificación de equipos de telecomunicaciones de baja potencia.
-2. Los oficios dirigidos a suscriptores de servicio público telefónico y limitado de televisión y a concesionarios y permisionarios de servicios de telecomunicaciones, con el objeto de informar el estado de sus reclamos o denuncias por interferencias, respectivamente.
