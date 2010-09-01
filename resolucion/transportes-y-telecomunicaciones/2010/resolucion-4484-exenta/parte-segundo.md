@@ -1,0 +1,2 @@
+Segundo: Delégase en los Jefes de División respectivos la facultad de transcribir los decretos y resoluciones ministeriales que preparen en el desempeño de sus funciones.
+Delégase, igualmente, en los Jefes de División respectivos, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los oficios conductores que notifiquen, por carta certificada o por el medio que corresponda, los decretos y resoluciones ministeriales señalados anteriormente y transcripción de resoluciones originales en la respectiva unidad.
