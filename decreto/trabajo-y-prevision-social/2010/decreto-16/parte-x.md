@@ -1,0 +1,1 @@
+1. Desígnese en calidad de Presidente del Consejo Consultivo Previsional, establecido en la ley 20.255, a don Carlos Antonio Díaz Vergara, RUT 7.033.701-0. 2. Don Carlos Antonio Díaz Vergara asumirá sus funciones a contar del 1 de junio de 2010, sin esperar la total tramitación de este decreto.
