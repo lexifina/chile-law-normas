@@ -1,0 +1,1 @@
+Acéptase a contar del 1 de agosto de 2010, la renuncia voluntaria que doña Labibe Yumha Varas, RUT 7.817.800-0, Grado 1B Jefe Superior de Servicio, formula a su cargo de Directora Nacional del Instituto de Previsión Social.
