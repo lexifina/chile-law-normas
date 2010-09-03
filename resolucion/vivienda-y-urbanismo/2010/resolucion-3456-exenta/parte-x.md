@@ -1,4 +1,4 @@
-Establécese que podrá aplicarse el subsidio regulado por el Capítulo III del D.S. Nº 174 (V. y U.), de 2005 , a viviendas rurales emplazadas en áreas urbanas de las localidades de más de 2.500 habitantes, de la Región del L. B. OHiggins, que a continuación se indican:
+Establécese que podrá aplicarse el subsidio regulado por el Capítulo III del D.S. Nº 174 (V. y U.), de 2005, a viviendas rurales emplazadas en áreas urbanas de las localidades de más de 2.500 habitantes, de la Región del L. B. OHiggins, que a continuación se indican:
 Provincia Comuna Localidad
 Mostazal Mostazal
 Graneros Graneros
