@@ -1,2 +1,0 @@
-Artículo único: Modifícase el decreto exento (G) Nº 51, de 25.Ene.2010 , intercalando en su página 8, el siguiente Nº 9 nuevo, pasando el actual Nº 9 a ser Nº 10:
-"9. Las misiones, responsabilidades y facultades del Regimiento Logístico del Ejército Nº 2 "Arsenales de Guerra", en lo que a la Ley Nº 17.798 se refiere, serán transferidas al "Depósito General de Armas", dependiente de Carabineros de Chile, en la Región Metropolitana, el primer semestre del año 2010.".
