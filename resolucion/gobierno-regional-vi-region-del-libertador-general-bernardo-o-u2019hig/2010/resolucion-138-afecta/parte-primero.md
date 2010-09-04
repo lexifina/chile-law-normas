@@ -1,0 +1,1 @@
+Primero: Déjese sin efecto la resolución exenta Nº 69, de fecha 5 de febrero de 2010 del Gobierno Regional del Libertador General Bernardo O'Higgins que aprobó el Plan Regulador Intercomunal Borde Costero.

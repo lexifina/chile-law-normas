@@ -1,0 +1,4 @@
+Artículo 1 Transitorio
+Hasta la entrada en vigencia de los Planes Reguladores Comunales, las Zonas de Extensión Urbana, que define el presente PRI del Borde Costero, establecerá usos de suelos y normas de urbanización y edificación en virtud del artículo 2.1.3 de la OGUC de aquellas materias no tratadas por el instrumento de planificación comunal, posteriormente una vez aprobados los instrumentos de planificación de nivel local, se reemplazará dicha normativa, por la que definan los instrumentos locales.
+Los Planes Reguladores Comunales podrán establecer condiciones de urbanización, edificación, usos de suelo y vialidad más específicos que los definidos en el presente PRI del Borde Costero.
+En virtud del artículo 2.1.3. de la OGUC, a las Zonas de Extensión Urbana les serán aplicables las disposiciones transitorias señaladas en los artículos siguientes.
