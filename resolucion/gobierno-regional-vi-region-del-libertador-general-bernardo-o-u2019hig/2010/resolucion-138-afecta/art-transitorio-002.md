@@ -1,0 +1,2 @@
+Artículo 2 Transitorio
+En el área comprendida para el Plan Regulador Intercomunal Lago Rapel aprobado por D.S. Nº 1.172 de 1977 y sus modificaciones aprobadas por D.S. Nº 158 de 1986, Res. Nº 1 GORE de 1995 y Res. Nº 51 GORE de 2001, regirán sus disposiciones particulares de acuerdo al propio instrumento de planificación y sus futuras modificaciones, las cuales se entenderán automáticamente incluidas en el presente plan.
