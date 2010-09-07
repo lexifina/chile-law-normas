@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 9 de julio de 2010, al señor Luis Eduardo Cantellano Ampuero, cédula de identidad Nº 12.847.460-9, abogado, grado 4° EUS, Planta de Directivos de la Subsecretaría de Energía, como Secretario Regional Ministerial de Energía en la Región de Coquimbo, con residencia en la ciudad de La Serena.
+2. El señor Cantellano, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
