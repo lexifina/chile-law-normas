@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Médica Santa Victoria", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de junio de 2009 y 20 de abril de 2010, otorgadas ante los notarios públicos de Santiago, don Sergio Jara Catalán, la primera, y doña Muriel Tapia Uribe, suplente del titular don Sergio Jara Catalán, la segunda.
