@@ -1,0 +1,3 @@
+Artículo único.- Modifícase la Norma Técnica con exigencias de Seguridad y Calidad de Servicio para el Sistema Interconectado del Norte Grande y Sistema Interconectado Central, cuyo texto refundido fue aprobado por la resolución exenta Nº 68, de 10 de marzo de 2010, dei Ministerio de Energía , en el siguiente sentido:
+Reemplázase el inciso final del artículo 5-5 del Capítulo 5 por el siguiente:
+"La aplicación del Criterio N-1 para efectos de la planificación a que se refiere el presente artículo, no deberá considerar la utilización de los recursos EDAC, EDAG y/o ERAG activados por señal específica."
