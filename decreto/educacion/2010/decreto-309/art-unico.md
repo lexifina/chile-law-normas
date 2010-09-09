@@ -1,0 +1,1 @@
+Artículo único: Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por don Francisco Guillermo Acevedo Toro, RUT Nº 4.013.788-2, y de don Juan Pablo Prieto Cox, RUT Nº 7.927.737-1, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Playa Ancha de Ciencias de la Educación.
