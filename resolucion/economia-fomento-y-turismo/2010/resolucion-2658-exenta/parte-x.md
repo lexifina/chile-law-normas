@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.658, de 31 de agosto de 2010, de esta Subsecretaría, autorízase a PESQUERA EL GOLFO S.A., para ampliar actividades pesqueras extractivas con la nave "Erika", en el área marítima de la V a VII y IX a X Regiones, con arrastre de media agua, por fuera de las 60 millas marinas, donde podrá extraer el recurso hidrobiológico Vinciguerria.
