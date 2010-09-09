@@ -1,0 +1,1 @@
+Artículo único: Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por don Sergio Abelardo Moffat López, RUT Nº4.868.581-1; de don Hugo Trivelli Oyarzún, RUT Nº4.524.248-K, y de doña Rosa Regina Clark Medina, RUT Nº 6.201.037-1, como representantes del Presidente de la República ante la Junta Directiva de la Universidad de Tarapacá.
