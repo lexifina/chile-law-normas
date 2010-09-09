@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por doña Clarisa Hardy Raskovan, RUT Nº14.491.436-8, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile.
