@@ -1,0 +1,1 @@
+Artículo único: Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por don David Verny Bravo Urrutia, RUT Nº9.798.861-7, y de don Andrés Jaime Palma Irarrázaval, RUT Nº 7.040.289-0, como representantes del Presidente de la República ante la Junta Directiva de la Universidad Arturo Prat.
