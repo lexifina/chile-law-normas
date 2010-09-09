@@ -1,0 +1,4 @@
+Artículo 24.6.-Zona F Parque Industrial
+Corresponde al área Nº 13 del art. 6.1.3.4 del PRMS, Zona Industrial Exclusiva Existente con Actividades Molestas, cuya área figura graficada en el Plano PRCLR-01/2010, y cuyos usos de suelo y condiciones se establecen en dicho artículo .
+Las demás normas urbanísticas aplicables para esta zona se presentan en la siguiente Tabla Nº 20:
+La superficie predial mínima se entiende solamente para nuevas subdivisiones, a partir de la publicación de la presente modificación en el Diario Oficial, por lo que los proyectos y los cambios de destino que se ubiquen en predios de superficie predial menor a la indicada en este artículo, serán aprobados siempre que cumplan con las demás normas urbanísticas, a excepción del sistema de agrupamiento. En estos casos se permitirán adosamientos de acuerdo al artículo 2.6.2.- de la OGUC.
