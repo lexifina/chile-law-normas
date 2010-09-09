@@ -1,0 +1,3 @@
+ARTICULO 8 BIS
+Los nuevos proyectos de edificación que se emplacen en predios existentes con recepción final de la Dirección de Obras Municipales, de menor superficie que la indicada para cada zona, serán aprobados, siempre que estos proyectos cumplan con las demás normas que establece la presente Ordenanza.
+Los cambios de destino en predios existentes de cualquier superficie, serán aprobados sin la exigencia de cumplir con la superficie predial mínima indicada para cada zona, siempre que éstos cumplan con las demás normas que establece la presente Ordenanza, a excepción del sistema de agrupamiento.
