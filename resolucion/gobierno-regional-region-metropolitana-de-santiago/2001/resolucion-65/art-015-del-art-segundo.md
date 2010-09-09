@@ -1,11 +1,2 @@
-ARTICULO 15 RASANTES EN ZONAS DE DIFERENTES ALTURAS DE EDIFICACION
-En aquellos predios en cuyos deslindes concurren zonas de distinta Altura Máxima de Edificación se aplicarán las siguientes rasantes:
-- zona de altura libre
-con altura baja 70º y 15 m de distancia
-al medianero.
-- zona de altura media
-con altura baja 70º y 7 m de distancia al
-medianero.
-- zona de altura libre
-con altura media 70º y 10 m de distancia
-al medianero.
+Artículo 15.- Incentivo normativo por soterrar instalaciones en la vía pública
+En aquellas urbanizaciones y/o proyectos ubicados en las zonas B, C, C-1, C-2, C-3, C-4 y C-5 del Plano PRCLR-01/2010, que consulten soterrar las instalaciones eléctricas, de telefonía y otras, se podrá optar a una beneficio del aumento de 0,1 del coeficiente de ocupación de suelo (manteniendo inalteradas las condiciones de antejardín) y a un aumento de 0,1 del coeficiente de constructibilidad, respecto de los definidos para cada zona.
