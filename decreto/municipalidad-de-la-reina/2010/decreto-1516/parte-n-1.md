@@ -1,0 +1,1 @@
+1.- Promúlgase la Modificación 2010 al Plan Regulador Comunal de La Reina, que comprende la modificación parcial de la Ordenanza Local y el reemplazo de los planos del Plan Regulador Comunal de La Reina.
