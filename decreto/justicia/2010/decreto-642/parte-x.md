@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación Educacional Colegio San Juan Evangelista de Santiago", concedida por decreto supremo Nº 435, de fecha 23 de marzo de 1972, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Corporación Educacional Colegio San Juan Evangelista de Santiago", al Arzobispado de Santiago, según lo dispuesto en el artículo trigésimo de los estatutos.
+3.- Remítase copia del presente decreto a la Secretaría Regional Ministerial de Justicia de la Región Metropolitana y al Gobernador Provincial respectivo, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones
