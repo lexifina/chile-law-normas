@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 11 de mayo de 2010, a don Bladimir Saldaña Araneda (RUT. 10.065.467-9), Abogado, en el cargo de Secretario Regional Ministerial de Arica y Parinacota, Grado 4° EUR., de la Planta de Directivos de esta Secretaría de Estado, con residencia en Arica.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada tendrá derecho a percibir el monto establecido en el artículo 19° de la ley N° 19.185, de 1992.
+4. El gasto que demande este nombramiento deberá imputarse a la Partida 14, Capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21, "Gastos de Personal", Item 01 "Personal de Planta", del presupuesto vigente para el año 2010.
