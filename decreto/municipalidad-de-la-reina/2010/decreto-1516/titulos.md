@@ -1,0 +1,1 @@
+2.- El texto que se transcribe es el siguiente: MODIFICACIÓN 2010 AL PLAN REGULADOR COMUNAL DE LA REINA TEXTO APROBATORIO
