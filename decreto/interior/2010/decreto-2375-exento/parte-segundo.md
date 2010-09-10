@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 37 de 12 de enero de 2007, del Ministerio del Interior, que autorizó la circulación en días sábados en la tarde, domingos y festivos de los vehículos anteriormente arrendados para la Fiscalía Regional y Fiscalías Locales de la VIII Región.
