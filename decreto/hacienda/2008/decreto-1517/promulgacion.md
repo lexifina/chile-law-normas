@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Andrés Velasco Brañes, Ministro de Hacienda.- Hugo Lavados Montes, Ministro de Economía, Fomento y Reconstrucción.- Mónica Jiménez de la Jara, Ministra de Educación.- Marigen Hornkohl Venegas, Ministra de Agricultura.
-Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, María Olivia Recart Herrera, Subsecretaria de Hacienda.
