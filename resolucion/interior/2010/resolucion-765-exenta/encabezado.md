@@ -1,0 +1,3 @@
+AUTORIZA REALIZACIÓN DE SORTEO (RIFA) A LA ESCUELA TÉCNICO PROFESIONAL DE COPIAPÓ
+Núm. 765 exenta.- Copiapó, 11 de agosto de 2010.- Vistos: Lo dispuesto en el decreto Nº 955 de 03.04.1974, del Ministerio del Interior y sus posteriores modificaciones, reglamentario del art. 1º de la ley Nº 10.262 y del artículo 1º, párrafo IV de la ley Nº16.436 para la realización de Rifas, Sorteos y Colectas; las facultades que me confiere el DS Nº 969 de 1975, del Ministerio del Interior; artículo 2º letra p) de la ley Nº 19.175; lo solicitado por la Escuela Técnico Profesional de Copiapó, mediante solicitud de fecha 3 de agosto de 2010; y resolución Nº 1.600, de 30.10.2008, de la Contraloría General de la República,
+Resuelvo:
