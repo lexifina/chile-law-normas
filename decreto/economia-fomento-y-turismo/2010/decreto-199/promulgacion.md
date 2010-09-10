@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Joaquín Lavín Infante, Ministro de Educación.- José Antonio Galilea Vidaurre, Ministro de Agricultura.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Tomás Flores Jaña, Subsecretario de Economía y Empresas de Menor Tamaño.
