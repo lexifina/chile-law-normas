@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Fernando Jorge Vergara Urrutia, RUN 5.309.465-1, en el cargo de Director del Servicio de Salud Bío Bío, grado 2º EUS., y con 65% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 1º de junio de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Dr. Fernando Jorge Vergara Urrutia conserva los cargos de Médico 22 hrs. ley 19.664 y 28 hrs. 15.076 Liberado de Guardia, que sirve en calidad de titular en el Servicio de Salud Bío Bío.
+4.- Impútese el gasto correspondiente al Subtítutlo 21 Gastos en Personal del Presupuesto del Servicio de Salud Bío Bío.
