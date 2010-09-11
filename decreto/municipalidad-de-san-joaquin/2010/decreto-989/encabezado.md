@@ -1,0 +1,7 @@
+ORDENA EFECTUAR MEJORAS O REPARACIONES A INMUEBLE QUE INDICA DE ACUERDO A LA ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES
+San Joaquín, 6 de julio de 2010.- La Alcaldía de San Joaquín hoy decretó lo siguiente:
+Núm. 989 Sección 1ª.- Vistos: 1º) Memorándum Nº 265 de la Dirección de Desarrollo Comunitario de fecha 27.04.10; 2º) Memorándum Nº 186 de la Dirección de Obras Municipales de fecha 11.06.10; 3º) Memorándum Nº 192 de la Dirección de Obras Municipales de fecha 16.06.10, y 4º) Memorándum Nº 92 de la Dirección de Higiene y Medio Ambiente de fecha 30.06.10.
+Teniendo presente: Las facultades que me confiere la ley 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido fue fijado por el DFL 1 del Ministerio del Interior del 26.07.06; artículo 8 de la ley 17.235, sobre Impuesto Territorial; el artículo 58 bis de la Ley de Rentas Municipales DL 3.063, y el artículo 2.5.1 del decreto 47, Ordenanza General de Urbanismo y Construcción,
+Y Considerando:
+a) Que la propiedad ubicada en Artemio Gutiérrez Nº 2576 se encuentra en estado de total abandono, generando riesgos a la seguridad y a la salubridad de la población al ser un foco de plagas y refugio de drogadictos y delincuentes, y b) Que de acuerdo a la Ordenanza General de Urbanismo y Construcciones es obligación de la Municipalidad notificar a los propietarios de propiedades abandonadas respecto a las mejoras o reparaciones que deban efectuarse en dichos inmuebles,
+Decreto:
