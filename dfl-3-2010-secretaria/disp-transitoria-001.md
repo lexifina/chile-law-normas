@@ -1,0 +1,1 @@
+Artículo Primero.- El decreto a que se refieren los numerales 3 del artículo 7 y 3 del artículo 8 del presente decreto con fuerza de ley, deberá dictarse dentro de los 30 días siguientes a la fecha de iniciación de actividades de la Superintendencia del Medio Ambiente, produciendo efectos desde la precitada fecha.
