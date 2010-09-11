@@ -1,0 +1,13 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+División de Infraestructura y Regulación Subdivisión Jurídica
+Cursa con alcances el decreto Nº 332, de 2010, del Ministerio de Obras Públicas
+Nº. 53.432.- Santiago, 9 de septiembre de 2010.- La Contraloría General de la República ha dado curso al instrumento del rubro, que prorroga el plazo de duración de la concesión de la obra pública fiscal denominada "Terminal de Pasajeros Aeropuerto Cerro Moreno de Antofagasta", pero cumple con hacer presente que ello obedece específicamente a lo manifestado en su tercer considerando -de acuerdo con el cual, el Ministerio de Obras Públicas "se encuentra desarrollando un proceso de licitación con el objeto de entregar nuevamente en concesión las obras correspondientes" al Terminal indicado, "proceso que se encontraría finalizado en un plazo que se estima excederá en un máximo de quince meses al plazo de término de la actual concesión"-, en relación con lo dispuesto en el artículo 25 de la Ley de Concesiones de Obras Públicas, cuyo texto refundido, coordinado y sistematizado se fijó por el decreto Nº 900 de 1996, de esa Secretaría de Estado.
+Dicho precepto, en su inciso tercero, previene que "Una vez concluido el plazo de las concesiones, las obras deberán ser nuevamente entregadas en concesión por el Ministerio de Obras Públicas para su conservación, reparación, ampliación o explotación, aisladas, divididas o integradas conjuntamente con otras obras. La correspondiente licitación deberá efectuarse con la anticipación necesaria para que no exista solución de continuidad entre ambas concesiones", de lo que se sigue que de acuerdo con la ley debe existir continuidad entre la concesión vigente y la que le suceda.
+Sin perjuicio de lo anterior, y tal como se manifestó en los dictámenes Nº 38.275 de 2009, y Nº31.541, de 2010, ese Ministerio y las demás reparticiones pertinentes deben adoptar las medidas conducentes a dar cabal cumplimiento a la exigencia de anticipación establecida en la disposición citada, lo que no se advierte que haya acontecido en la especie, por lo que ese Ministerio deberá determinar las eventuales responsabilidades administrativas comprometidas.
+Por otro lado, cabe hacer notar que la Contraloría General entiende que la comunicación a que se refiere el Nº 2 del documento que se examina, es sin perjuicio de la dictación del correspondiente decreto supremo.
+Con los alcances que preceden se ha tomado razón del instrumento del epígrafe.
+Transcríbase al Ministerio de Hacienda, a la Dirección General de Aeronáutica Civil y a la Subdivisión de Auditoría de la División de Infraestructura y Regulación.
+Saluda atentamente a US., Ramiro Mendoza Zúñiga, Contralor General de la República.
+Al señor
+Ministro de Obras Públicas
+Presente
