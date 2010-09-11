@@ -1,0 +1,1 @@
+Artículo Quinto: De conformidad a lo señalado en el artículo quinto transitorio de la ley N° 20.417, el Presidente de la República nombrará transitoria y provisionalmente al Superintendente, a contar de la vigencia de la planta del Servicio, quién asumirá de inmediato, en tanto se efectúe el proceso de selección pertinente, conforme al Título VI de la ley N° 19.882.
