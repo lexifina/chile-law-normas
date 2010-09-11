@@ -1,0 +1,4 @@
+ESTABLECE FORMATO DE SOLICITUD DE AUTORIZACIÓN DE COMERCIALIZACIÓN DE PRODUCTOS ELÉCTRICOS Y DE COMBUSTIBLES
+Núm. 2.118 exenta.- Santiago, 13 de agosto de 2010.- Vistos: Lo dispuesto en la Ley Nº 18.410, Orgánica de esta Superintendencia; el decreto Nº 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprobó el Reglamento para la Certificación de Productos Eléctricos y de Combustibles; y la resolución Nº1.600 de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando: La necesidad de establecer un formato para que los interesados en comercializar productos eléctricos y de combustibles presenten la respectiva solicitud de autorización a esta Superintendencia, con el objeto de dar cumplimiento a lo establecido en los artículos 9º y 10º del decreto Nº 298 de 2005, del Ministerio de Economía, Fomento y Reconstrucción,
+Resuelvo:
