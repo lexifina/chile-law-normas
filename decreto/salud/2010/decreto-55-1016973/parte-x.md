@@ -1,0 +1,3 @@
+1. Desígnase a D. Marcos Aurelio Madrigal Videla, RUT 6.480.002-7, en el cargo de Secretario Regional Ministerial de Salud de la Región de Antofagasta, grado 2º EUS., 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19º de la ley Nº19.185, a contar del 7 de abril de 2010.
+2. El desempeño de estas funciones está afecto a rendición de fianzas y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto correspondiente al Ítem 21-01-001, del presupuesto del Ministerio de Salud.
