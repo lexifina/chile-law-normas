@@ -1,0 +1,6 @@
+1º.- Ordénese al propietario del inmueble ubicado en Artemio Gutiérrez Nº 2576 de la comuna de San Joaquín, Charles Richard Riffo Lagos, ejecutar las siguientes obras en dicha propiedad:
+. Retiro de escombros y basura desde el interior de la propiedad.
+. Pintado y mantención de la fachada de la propiedad.
+2º.- Notifíquese personalmente por el Departamento de Rentas e Inspecciones a don Charles Richard Riffo Lagos, en su dirección de Artemio Gutiérrez Nº 2.576; en caso de no ser habido notifíquese en conformidad al inciso tercero del artículo 45º de la ley 19.880, remitiéndose copia del acta de notificación a la Dirección Jurídica a más tardar dentro de 48 horas.
+3º.- Fíjese el plazo para ejecutar las obras ordenadas por este decreto en 20 días corridos desde la notificación. Se hace presente que de no darse cumplimiento a lo ordenado en el punto Nº 1 dentro del plazo indicado, se procederá a la declaración de propiedad abandonada del inmueble.
+4º.- Encárguese a la Dirección de Higiene y Medio Ambiente la certificación de cumplimiento o incumplimiento del presente decreto dentro del plazo señalado en el Nº 3, remitiéndose copia del acta a la Dirección Jurídica a más tardar dentro de 48 horas.
