@@ -1,0 +1,2 @@
+1.- Por medio de este acto, y una vez tramitada la presente resolución exenta, déjese sin efecto la resolución interna Nº 3.070 de 5 de agosto de 2009 .
+2.- Establécese, a contar de la fecha del total trámite de la presente resolución exenta, que no se cobrará por los costos directos de reproducción, para efectos de las solicitudes de acceso a la información que se presenten en la Tesorería General de la República, en el marco de la ley Nº 20.285 y de la Instrucción Nº 6 sobre gratuidad y costos directos de reproducción del Consejo para la Transparencia.
