@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ÑUBLE
+Núm. 289 exento.- Santiago, 2 de agosto de 2010.- Vistos: El decreto supremo Nº 124, de 2007, lo dispuesto en el artículo 81º del DFL 29, de 2005, del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, lo establecido en el artículo 9º del DS Nº 140, de 2004, del Ministerio de Salud, lo señalado en el Nº 22 del artículo 1º del D.S. Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10, de la Constitución Política de la República de Chile,
+Decreto:
