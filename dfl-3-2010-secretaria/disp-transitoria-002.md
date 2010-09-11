@@ -1,0 +1,1 @@
+Artículo Segundo.- Durante el año 2011, la asignación que concede el Título III del presente decreto con fuerza de ley, será de 6,25%, sin que sean exigibles los requisitos para su concesión y se pagará en los meses que dispone el artículo 15 del presente decreto con fuerza de ley.
