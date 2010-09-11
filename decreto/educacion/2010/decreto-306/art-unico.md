@@ -1,0 +1,1 @@
+Artículo único: Acéptanse, a contar de la fecha del presente decreto, las renuncias voluntarias presentadas por don Giorgio Raúl Solimano Cantuarias, R.U.T. Nº 3.315.677-4, y de doña Paulina Eliana Veloso Valenzuela, R.U.T. Nº 7.304.033-7, como representantes del Presidente de la República ante el Consejo Universitario de la Universidad de Chile.
