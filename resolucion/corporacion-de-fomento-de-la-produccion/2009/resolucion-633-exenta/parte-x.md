@@ -12,7 +12,7 @@ a.- Pueden ser actividades de un Programa de Emprendimientos Locales las siguien
 2. La selección de los beneficiarios.
 3. La elaboración de un Plan de Negocio para los beneficiarios y la implementación de su Plan de Trabajo. Esta actividad es obligatoria en todo proyecto.
 4. La ejecución de un Proyecto de Inversión y/o, durante el período transitorio señalado en el numeral precedente, el cofinanciamiento del capital de trabajo.
-b.- Su duración no podrá ser superior a diez (10) meses.
+b.- Su duración no podrá ser superior a catorce (14) meses.
 III.- BENEFICIARIOS
 a.- Podrán postular a un Programa de Emprendimientos Locales:
 a.1 Los emprendedores que demuestren ventas netas anuales no superiores a 5.000 unidades de fomento.
@@ -25,7 +25,7 @@ a.- El diagnóstico, la selección y la elaboración del Plan de Negocio y Plan 
 b.- La implementación de los Planes de Trabajo y la ejecución del Proyecto de Inversión y/o Capital de Trabajo, serán efectuados por un Operador de Fomento Empresarial.
 c.- La selección del Operador de Fomento Empresarial, sea por el Agente Operador Intermediario o por la Unidad Coordinadora Empresarial deberá efectuarse mediante un proceso público y transparente, siendo criterios para la selección su experiencia y capacidad en el ámbito del Fomento Productivo, la de los profesionales que integran su propuesta, su organización e infraestructura, su metodología de trabajo y su propuesta técnica y económica.
 d.- Cuando circunstancias excepcionales así lo ameriten, el CAF podrá resolver que uno o más de estos proyectos sean ejecutados directamente por CORFO, determinando los procedimientos respectivos para ello.
-e.- La operación y seguimiento de las actividades del proyecto deberá ajustarse a las instrucciones que imparta por escrito la Gerencia de Fomento, en el marco de las políticas establecidas por el CAF, las que deberán ser puestas en conocimiento de las Direcciones Regionales de CORFO, de los Agentes Operadores Intermediarios, de las Unidades Coordinadoras Empresariales y/o de los Operadores de Fomento Empresariales, cuando corresponda.
+e.- La operación y seguimiento de las actividades del proyecto deberá ajustarse a las instrucciones que imparta por escrito la Gerencia de Desarrollo Empresarial, en el marco de las políticas establecidas por el CAF, las que deberán ser puestas en conocimiento de las Direcciones Regionales de CORFO, de los Agentes Operadores Intermediarios, de las Unidades Coordinadoras Empresariales y/o de los Operadores de Fomento Empresariales, cuando corresponda.
 f.- Los Directores Regionales deberán velar, en el marco de este Programa y dentro de su región, por el cumplimiento de las disposiciones que regulan este instrumento y por su correcta ejecución presupuestaria y técnica.
 g.- Los Directores Regionales estarán facultados, en el marco de este Programa y dentro de su región, para celebrar y ejecutar todos los actos y contratos que sean necesarios para su debido cumplimiento y para dictar las resoluciones que los aprueban.
 h.- El Agente Operador Intermediario y/o la Unidad Coordinadora Empresarial deberán preparar oportuna y periódicamente los correspondientes informes y rendiciones de cuentas, conforme las instrucciones establecidas por CORFO y sin perjuicio de aquellas que imparta la Contraloría General de la República.
