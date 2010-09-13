@@ -1,0 +1,1 @@
+Nómbrase como titular a contar del 12 de julio de 2010, en el cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras a don Matías Mori Arellano, cédula nacional de identidad Nº 10.371.184-3, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
