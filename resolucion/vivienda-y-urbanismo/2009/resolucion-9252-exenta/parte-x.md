@@ -34,5 +34,5 @@ e) Efectuar estudios y evaluaciones para contribuir a la implementación y ejecu
 f) Proponer políticas de desarrollo urbano que generen alianzas entre los niveles barrial, local, regional y nacional.
 g) Supervisar la ejecución de las labores de carácter operativo asociadas al Programa de Recuperación de Barrios, realizadas por la Secretaría Ejecutiva de dicho Programa.
 h) En general, realizar todas las gestiones que le encomiende la Jefatura de la División.
-3º Modifícase el artículo 1º de la resolución exenta Nº 3.501 (V. y U.), de 2008, en el sentido de que la dependencia de la Secretaría Ejecutiva del Programa de Recuperación de Barrios será de la Jefatura del Departamento de Barrios de la División de Desarrollo Urbano, o del Jefe de esa División, en caso de que no esté provisto el primer cargo.
+3º DEROGADO.
 4º Modifícase el artículo 2º de la resolución exenta Nº 3.501 (V. y U.), de 2008, en el sentido de suprimir las funciones d), g) y h) que hacen referencia a la Comisión Asesora Ministerial del Programa.
