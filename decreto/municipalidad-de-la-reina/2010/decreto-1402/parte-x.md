@@ -1,4 +1,4 @@
-1. Asígnase las nuevas normas urbanísticas aplicables a las áreas de los terrenos que, total o parcialmente, estaban afectos a declaratoria de utilidad pública para vías colectoras, vías locales y parques intercomunales, asimilándolas a las de la zona adyacente de acuerdo a lo señalado en los cuadros siguientes:
+1. Asígnase las nuevas normas urbanísticas aplicables a las áreas de los terrenos que, total o parcialmente, estaban afectos a declaratoria de utilidad pública para vías colectoras, vías locales y parques intercomunales, asimilándolas a las de la zona adyacente de acuerdo a lo señalado en los cuadros siguientes :
 .
 .
 .
