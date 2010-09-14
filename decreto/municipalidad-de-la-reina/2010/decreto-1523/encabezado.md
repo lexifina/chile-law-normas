@@ -1,0 +1,3 @@
+RECTIFICA DECRETO ALCALDICIO Nº 1.402, DE 2010, QUE ASIGNA NUEVAS NORMAS URBANÍSTICAS APLICABLES A ÁREAS DE TERRENO QUE INDICA
+Núm. 1.523.- La Reina, 6 de septiembre de 2010.- Vistos: El memorándum Nº 481, de fecha 3 de septiembre de 2010, de SECPLAN, que solicita modificación del decreto Alcaldicio Nº 1.402, de fecha 12 de agosto de 2010, por medio del cual se Asigna Nuevas Normas Urbanísticas Aplicables a Áreas de Terreno que indica; el Decreto Alcaldicio Nº 1.069, de fecha 15 de junio de 2009, sobre subrogancias; el Decreto Alcaldicio Nº 1.640, de fecha 15 de noviembre de 2007, sobre delegación de firma; y en uso de las atribuciones que me confieren los artículos 20 y 63, de la ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
