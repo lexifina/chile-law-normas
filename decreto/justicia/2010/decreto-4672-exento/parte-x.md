@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Corporación Promoción, Desarrollo e Intercambio Nuxam'', la que podrá usar también como nombre ''CORPORACIÓN NUXAM'' con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de septiembre de 2009, 8 de abril y 20 de julio, ambas de 2010, y todas otorgadas ante el Notario Público de Santiago, don R. Alfredo Martin Illanes.
