@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada ''Fundación Casa de Jesús'', con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de julio y 17 de diciembre, ambas de 2008, y 23 de marzo y 20 de julio, ambas de 2010, y todas otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
