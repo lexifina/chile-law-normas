@@ -1,0 +1,4 @@
+1º. Déjase sin efecto la designación de doña Persia del Tránsito Ilaja Calizaya, cédula de identidad Nº 6.986.040-0, en calidad de consejera del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena;
+2º. Desígnase, en su reemplazo, a don Fidel Marcos Challapa Moscoso, cédula de identidad Nº 7.751.725-1, en calidad de consejero del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena, en conformidad a lo dispuesto en la letra c) del articulo 41º de la ley Nº 19.253;
+3º. Por razones de buen servicio, el nuevo consejero del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena asumirá su cargo a contar de la fecha del presente decreto supremo, sin esperar su total tramitación;
+4º. En todo lo demás se mantiene plenamente vigente el decreto supremo Nº 86, de 2010, del Ministerio de Planificación .
