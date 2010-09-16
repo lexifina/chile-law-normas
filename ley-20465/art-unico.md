@@ -1,0 +1,1 @@
+"Artículo único.- Los días 19 y 20 de septiembre de 2010 serán feriados obligatorios e irrenunciables para todos los trabajadores dependientes del comercio, con la excepción de aquellos señalados en el artículo 2º de la ley Nº 19.973 .".
