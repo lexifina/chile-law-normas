@@ -1,0 +1,7 @@
+1º.- Apruébanse las nóminas de postulantes seleccionados para el goce del subsidio habitacional correspondientes al mes de agosto de 2010, para el segundo llamado extraordinario 2010, del Sistema de Subsidio Habitacional regulado por el D.S. Nº 40 (V. y U.), de 2004, en su Título I (nóminas con páginas 1 a la 34), llamado dispuesto por el número 1º de la Resolución Exenta N° 3.795, de este Ministerio, de 2010, nóminas que se entenderá forman parte integrante de esta Resolución; y fíjase el número de postulantes seleccionados, para el Título I, Región y alternativa de postulación, según se indica en la siguiente tabla:
+.
+2°- Fíjase el monto de Unidades de Fomento comprometidas para el financiamiento del subsidio directo para la atención de los postulantes seleccionados a que se refiere el número anterior, para el Título I, Región y alternativa de postulación, según se indica en la siguiente tabla:
+.
+3º.- Los recursos disponibles por Región para la selección mensual que se efectuará en el mes de septiembre de 2010, correspondientes al segundo llamado extraordinario 2010 del Sistema de Subsidio Habitacional, en su Título I, se indican en la siguiente tabla:
+.
+4º.- Publiquese en un periódico nacional un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes seleccionados conforme al número 1º de esta Resolución, así como el plazo de que dispondrán los interesados para poder presentar al SERVIU respectivo sus observaciones o reclamos, si correspondiere, y exhíbanse dichas nóminas en las Oficinas de los SERVIU.
