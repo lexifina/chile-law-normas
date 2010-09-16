@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Análisis e Investigación Política" que podrá usar también su abreviatura "CAIP", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de junio de 2008, y 23 de abril de 2010, ambas otorgadas ante la Notario Público de Santiago, doña María Gloria Acharán Toledo.
