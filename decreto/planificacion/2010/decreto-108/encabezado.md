@@ -1,0 +1,8 @@
+DESIGNA NUEVO CONSEJERO PARA INTEGRAR EL CONSEJO NACIONAL DE LA CORPORACIÓN NACIONAL DE DESARROLLO INDÍGENA (CONADI)
+Santiago, 2 de agosto de 2010.- Hoy se decretó lo que sigue:
+Núm. 108.- Visto: Lo dispuesto en el artículo 41º letra c) de la ley Nº 19.253 que Establece Normas de Protección, Fomento y Desarrollo de los Indígenas, y crea la Corporación Nacional de Desarrollo Indígena; en el decreto con fuerza de ley Nº 1, de 2001, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases General de la Administración del Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; en el decreto supremo Nº 86, de fecha 30 de abril de 2010, del Ministerio de Planificación que Designa Nuevos Consejeros Nacionales que indica; las facultades que me confiere el artículo 32º de la Constitución Política de la República, y demás antecedentes tenidos a la vista;
+Considerando:
+Que de conformidad a lo dispuesto en el artículo 41º de la ley Nº 19.253, la Dirección Superior de la Corporación Nacional de Desarrollo Indígena estará a cargo de un Consejo Nacional integrado por los miembros que en dicho artículo se indica;
+Que de acuerdo a lo dispuesto en el referido artículo 41º letra c) de la ley Nº 19.253, corresponde al Presidente de la República la designación de tres consejeros, para integrar el Consejo Nacional de la Corporación Nacional de Desarrollo Indígena;
+Que se ha determinado reemplazar a uno de los tres consejeros designados por decreto supremo Nº 86, de 2010, del Ministerio de Planificación;
+Decreto:
