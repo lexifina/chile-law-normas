@@ -1,0 +1,1 @@
+Sustitúyase en el numeral 1º, letra a) de la resolución exenta Nº 680/2005 , la fecha que en ella se establece para el cumplimiento del artículo 45 del decreto supremo Nº 212/92, en la comuna de Copiapó, por el 31 de diciembre de 2011; y déjese sin efecto la resolución exenta Nº 320/2007 .
