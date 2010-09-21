@@ -3,63 +3,67 @@ Resolución N° 6415/23.09.2009.-
 Subdepartamento de Comercialización
 Subdirección Técnica
 Dirección Nacional de Aduanas
+Servicio Nacional de Aduanas IND. -1
+Chile
 ÍNDICE
 GENERALIDADES Pág.
 CAPÍTULO I: Situaciones que determinan la
-presunción de abandono de las
-mercancías Cap. I
+presunción de abandono Cap. I - 1
+de las mercancías
 CAPÍTULO II Obligaciones de los almacenistas
-y de las unidades de la aduana,
-en relación a las mercancías en
-condiciones de ser subastadas. Cap. II
-CAPÍTULO III: Tareas previas a la subasta. Cap. III
-1. Loteo Cap. III
-2. Facturación de Lotes Cap. III
-3. Publicidad de la Subasta Cap. III
+y de las unidades Cap. II - 1
+de la aduana, en relación a las
+mercancías en condiciones de ser
+subastadas.
+CAPÍTULO III: Tareas previas a la subasta. Cap. III - 1
+1. Loteo Cap. III - 1
+2. Facturación de Lotes Cap. III - 7
+3. Publicidad de la Subasta Cap. III - 10
 4. Exhibición de las
-mercancías Cap. III
+mercancías Cap. III - 12
 5. Rescate de mercancías a
-subastarse Cap. III
-6. Otras tareas previas a
-la subasta Cap. III
-CAPÍTULO IV: Realización de la subasta Cap. IV
-CAPÍTULO V: Tareas posteriores a la
-subasta Cap. V
+subastarse Cap. III - 13
+6. Otras tareas previas a la
+subasta Cap. III - 14
+CAPÍTULO IV: Realización de la subasta Cap. IV - 1
+CAPÍTULO V: Tareas posteriores a la subasta Cap. V - 1
 1. Informe preliminar del
-resultado de la subasta. Cap. V
-2. Afinamiento de facturas Cap. V
-3. Pago de lotes adjudicados Cap. V
-4. Retiro de lotes
-adjudicados Cap. V
-5. Destrucción de mercancías Cap. V
-6. Liquidación de la subasta Cap. V
+resultado de la subasta. Cap. V - 1
+2. Afinamiento de facturas Cap. V - 1
+3. Pago de lotes adjudicados Cap. V - 1
+4. Retiro de lotes adjudicados Cap. V - 3
+5. Destrucción de mercancías Cap. V - 4
+6. Liquidación de la subasta Cap. V - 7
 7. Resultado final de la
-subasta (Fax Final) Cap. V
-8. Planilla de distribución de
-porcentajes Cap. V
-9. Remisión de antecedentes a
-la Aduana Cap. V
+subasta (Fax Final) Cap. V - 9
+8. Planilla de distribución
+de porcentajes Cap. V - 9
+9. Remisión de antecedentes
+a la Aduana Cap. V - 9
 10. Planilla de liquidación de
-subasta. Cap. V
+subasta. Cap. V - 9
 11. Pagos e ingresos a Arcas
-Fiscales Cap. V
-12. Informe Final de Subasta Cap. V
+Fiscales Cap. V - 12
+12. Informe Final de Subasta Cap. V - 13
 13. Devolución del remanente
 al dueño de las mercancías
-subastadas. Cap. V
+subastadas. Cap. V - 16
 CAPÍTULO VI: Procedimiento para gestionar las
 cuentas de ahorro a plazo,
-generadas en conformidad a lo
-dispuesto en el Art. Nº 165
-letra c), de la
-Ordenanza de Aduanas. Cap. VI
-1. Requerimientos previos Cap. VI
+generalidades en conformidad a
+lo dispuesto en el Art. Nº 165
+letra c), de la Ordenanza
+de Aduanas. Cap. VI - 1
+1. Requerimientos previos Cap. VI - 1
 2. Apertura de cuentas de
-ahorro Cap. VI
-3. Cierre de Cuentas de
-Ahorro Cap. VI
-4. Información semestral al
-Director Regional Cap. VI
+ahorro Cap. VI - 2
+3. Cierre de Cuentas de Ahorro Cap. VI - 5
+4. Información al Director
+Regional Cap. VI - 9
+5. Información al Jefe Depto.
+Finanzas D.N.A. Cap. VI - 10
+6. Información al Subdepto.
+Comercialización D.N.A Cap. VI - 10
 GENERALIDADES
 1. Son susceptibles de ser subastadas las mercancías expresamente abandonadas, las decomisadas, las incautadas y las que se presumen abandonadas.
 2. Las mercancías que hubieren incurrido en presunción de abandono quedarán en condiciones de ser subastadas por el solo ministerio de la Ley, al día hábil siguiente del vencimiento del plazo de depósito o admisión temporal autorizada, no siendo necesario practicar notificación o aviso de ninguna clase para su inclusión en subasta.
@@ -453,13 +457,63 @@ Adjunto al Oficio mencionado, se remitirá a la Aduana Gestora: 2 ejemplares de 
 A partir de los totales de las columnas de la Planilla de Distribución de Porcentajes y de la Planilla de Impuestos, el funcionario encargado deberá obtener la "Planilla de Liquidación de subasta", a que se refiere el Anexo 14, cuyos traspasos y ajustes se indican a continuación:
 10.1 Traspasos de datos de la Planilla de Distribución de Porcentajes a la Planilla de Liquidación de Subasta.
 Los datos de las columnas que se señalan de la Planilla de Distribución de Porcentajes, se traspasarán a las líneas que se indican de la Planilla de Liquidación.
-10.2 Aclaraciones de los traspasos de datos para la obtención de la Planilla de Liquidación de subastas
+Planilla de Distribución de Planilla de Liquidación de
+Porcentajes Subasta
+(Título del Ítem) (Número de la Línea)
+- TOTAL PRODUCTO DE LA SUBASTA 7. TOTAL PRODUCTO DE LA
+SUBASTA
+- TOTAL MONTO DE ADJ. MERC.
+INCAUT. 13.10 TOTAL MONTO DE
+ADJUD. MERC. INCAUT.
+- TOTAL PRODUCTO DE LA
+SUBASTA (-) 7.1 TOTAL PRODUCTO DE LA
+SUBASTA (-)
+MONTOS DE ADJ. MERC. INCAUTADAS. MONTOS DE ADJ. MERC.
+INCAUTADAS.
+- TOTAL GASTOS 12. GASTOS VARIOS
+SUBASTA.
+- TOTAL DICREP. 2%
+(ARTORD. 156 INC.2°) 11. 2% DICREP (ARTORD.
+156 INC. 2°)
+- TOTAL DERECHO DE MARTILLO 6% 13.9 RENTAS GENERALES 6%
+RENTAS GENERALES
+(ARTORD. 156 INC.2°) (ARTORD. 156 INC. 2°)
+- TOTAL SALDO A DISTRIBUIR
+(ARTORD.165) 13. DISTRIBUCIÓN LÍQUIDO
+(ARTORD. 165)
+- TOTAL DERECHOS DE ADUANA 13.1 DERECHOS DE ADUANA
+- TOTAL ALMACENAJE ADUANA 13.2 GASTOS ALMACENAJE
+ADUANA
+- TOTAL ALMACENAJE OTROS
+ALMACENIST. 13.3 GASTOS ALMAC. OTROS
+ALMACENISTAS
+- TOTAL RECARGO 5% (ARTORD.
+154) 13.4 RECARGO ARTORD. 154
+(5%)
+- TOTAL INCREMENTO DIARIO 13.5 INCREMENTO DIARIO
+ARTORD. 154
+- TOTAL REMAN. DUEÑO (ARTORD
+165 a)) 13.6 REMANENTE DUEÑO
+ARTORD. 165 a)
+- GASTOS PORTUARIOS DE
+ALMACENAJE 13.7 GASTOS ALMAC.
+PORTUARIO
+(20%, ARTORD. 165 b)) (20% ARTORD. 165 b))
+- TOTAL REMANENTE RENTAS
+GENERALES 13.8 REMANENTE RENTAS
+GENERALES
+(ARTORD. 164 INC. 2° Y 165 b)) (ARTORD. 164 INC. 2°
+Y 165 b))
+10.2 Aclaraciones de los traspasos de datos para la obtención de la Planilla de Liquidación de subastas.
 De acuerdo al actual programa computacional, al traspasar los datos antes señalados deben considerarse las siguientes aclaraciones:
-10.2.1 La planilla de distribución de porcentajes (computacional) rebaja al MONTO DE ADJUDICACIÓN sólo el 2% de la comisión de martillo (8%), vale decir un 25% del total, que corresponde al monto definitivo a entregar directamente a DICREP.
-10.2.2 EL TOTAL SALDO A DISTRIBUIR S/ARTORD. 165º de la planilla de distribución corresponde a la diferencia aritmética entre el TOTAL DE ADJUDICACIÓN menos el TOTAL COEFICIENTE DE GASTOS y menos el TOTAL COMISIÓN MARTILLO (8%). Luego, al traspasar el TOTAL SALDO A DISTRIBUIR S/ARTORD. 165º a la línea 13 de la planilla de liquidación, debe agregársele el 75% de la comisión de martillo antes referida, de acuerdo a lo dispuesto en el inciso segundo del ARTORD. 156º.
+10.2.1. El programa computacional calcula al TOTAL PRODUCTO DE LA SUBASTA, el 8% del derecho de martillo. Sobre este monto, dicha Planilla, rebaja a continuación, el 25%, correspondiente a Dicrep, comisión de martillo, y el 75% a Rentas Generales.
+Por lo tanto, el monto determinado a Dicrep es el 2% sobre el Total Producto de la Subasta y el monto determinado a Rentas Generales
+equivalente al 6% sobre el Total Producto de la Subasta.
+10.2.2. EL TOTAL SALDO A DISTRIBUIR S/ARTORD. 165º de la Planilla de Distribución corresponde a la diferencia aritmética entre el TOTAL PRODUCTO DE LA SUBASTA menos el TOTAL DE GASTOS y Derechos de MARTILLO (8%); cuando la subasta incluya mercancías incautadas, la diferencia aritmética será entre el TOTAL PRODUCTO DE LA SUBASTA menos el MONTO DE ADJUDICACIÓN DE LAS MERCANCÍAS INCAUTADAS y a este resultado se le resta el TOTAL DE GASTOS y el DERECHO DE MARTILLO (8%). Luego, al traspasar el TOTAL SALDO A DISTRIBUIR S/ARTORD. 165º a la línea 13 de la Planilla de Liquidación, debe agregársele el 75% a Rentas Generales consignado en línea 13.9, para efecto de
+conformar el Total General de la Planilla de Liquidación.
 10.3 Ajustes para completar la planilla de liquidación de subasta
 A partir del TOTAL ADJUDICACIÓN de la planilla de distribución, se deben completar los datos correspondientes a los "INGRESOS" de la planilla de liquidación, en la siguiente forma:
-Línea 1 = MONTO DE ADJUDICACIÓN (*)
+Línea 1 = TOTAL MONTO DE ADJUDICACIÓN (*)
 - Línea 2 = LOTES ANULADOS
 Línea 3 = SALDO
 - Línea 4 = LOTES ADJUDICADOS Y NO CANCELADOS
@@ -467,14 +521,15 @@ Línea 5 = SALDO
 +Línea 6 = GARANTÍA LOTES ADJUDICADOS Y NO
 CANCELADOS
 Línea 7 = TOTAL PRODUCTO DE LA SUBASTA
+Línea 7.1 = TOTAL PRODUCTO DE LA SUBASTA (-) MONTOS DE ADJUDICACIÓN DE MERCANCÍAS INCAUTADAS
 ---------------------------------------------------
 (*) Este dato deberá compararse con el correspondiente al TOTAL DE RECAUDACION (planilla de arrastre)
 10.4 AJUSTES A LA PLANILLA DE IMPUESTOS
 La planilla de impuestos, obtenida por medios computacionales, deberá ser verificada por el Encargado de Subasta, confrontándola con los antecedentes de las facturas de que dispone.
 Obtenida dicha conformidad, deberá efectuar las siguientes operaciones:
 a) Totalizar los montos consignados en dicha planilla.
-b) El resultado anterior deberá consignarlo en la línea 8 de la planilla de liquidación de subasta.
-c) El mismo procedimiento señalado en la letra b) anterior, deberá aplicarlo para cada tipo de impuesto, consignando su resultado en la línea del subítem correspondiente (líneas 8.1 a 8.2) de la planilla de liquidación de subasta.
+b) El resultado anterior deberá consignarlo en la línea 8ª y 14ª de la Planilla de Liquidación de Subasta.
+c) El mismo procedimiento señalado en la letra b) anterior, deberá aplicarlo para cada tipo de impuesto, consignando su resultado en la línea del subítem correspondiente (líneas 8.1 a 8.5) del ítem 8° "Impuestos Internos recaudados por Aduanas" y en el ítem 14° "Cancelación de Impuestos Internos" (líneas 14.1 a 14.5).
 10.5 Debe tenerse presente que por efectos de la aplicación del coeficiente de gastos (cifra de ocho decimales) en la planilla de distribución de porcentajes, los totales de cada una de las columnas deberán redondearse al entero más próximo, de acuerdo a lo dispuesto en la Ley 18.267 (D.O. 02.12.83).
 11. PAGOS E INGRESOS A ARCAS FISCALES
 11.1 Finalizada la liquidación de la subasta, se procederá a efectuar los pagos e ingresos que correspondan, a más tardar el día 20 siguiente al término de la subasta.
@@ -484,7 +539,7 @@ En la notificación deberá quedar claramente establecido el monto equivalente a
 En el caso de tarifas de almacenaje determinadas a beneficio de recintos de depósitos administrados por particulares, los correspondientes pagos se harán a través de una resolución del Director Regional o Administrador de la Aduana que efectuó la subasta, con copia al Almacenista, ordenando a la Tesorería cancelar a los interesados el monto que proceda.
 El Encargado de Subasta deberá obtener la factura cancelada por parte de los Almacenistas, dentro del plazo de 20 días a que se refiere el inciso primero de este número.
 11.2 Para el traspaso de los ingresos a arcas fiscales, se deberá utilizar un Giro Comprobante de Pago en Pesos (F-16), en el que se consignarán los códigos de cuentas que correspondan, de acuerdo a lo señalado en el Manual de Pagos, correspondientes a los ítems de las líneas 13.1 a 13.09 de la planilla de liquidación de subasta.
-11.3 La cancelación de los Impuestos Internos (Líneas 14.1 a 14.3 de la planilla de liquidación) también se enterarán mediante un Giro Comprobante de Pago en Pesos.
+11.3 La cancelación de los Impuestos Internos (líneas 14.1 a 14.5 de la Planilla de Liquidación) también se enterarán mediante un Giro Comprobante de Pago en Pesos.
 11.4 El Director Regional o Administrador que realizó la subasta, deberá remitir un oficio al Tesorero Regional, en el que se señalará:
 - Monto Global ingresado a Arcas Fiscales por concepto de REMANENTE DUEÑO.
 - Nº y Fecha del G.C.P. en pesos de ingreso.
@@ -496,6 +551,7 @@ La devolución a que se refiere el inciso anterior será tramitada de conformida
 12.2 Cumplido el plazo indicado, la Unidad Encargada de Subastas, remitirá inmediatamente mediante Oficio el Informe Final, al funcionario designado por el Director Regional para efectuar una revisión de dicho Informe, con el objeto de verificar el cumplimiento de la normativa y los aspectos contables.
 Efectuada esta revisión dentro del plazo de 10 días corridos contados desde la fecha de recepción del Informe, el funcionario designado lo enviará al Director Regional sino hubieren observaciones; en caso contrario, lo devolverá a la Unidad Encargada de Subastas a fin se resuelvan las observaciones formuladas dentro del plazo máximo de 7 días corridos, contados desde la fecha de recepción de las observaciones.
 Terminado este procedimiento, el Director Regional remitirá por oficio el Informe Final y las observaciones de revisión, al Subdepartamento de Comercialización de la Dirección Nacional.
+Las Aduanas Gestoras tendrán un plazo de 15 días hábiles, para contestar las observaciones al Informe Final formuladas por el Subdepartamento de Comercialización D.N.A.; este plazo se determinará a contar de la fecha de recepción del Oficio Ord. con las observaciones, en la Unidad de Subastas correspondiente de la Aduana Gestora.
 12.3 Al Informe Final de la Subasta, debidamente foliado, se deben adjuntar los siguientes antecedentes:
 - Oficio Ordinario del Director Regional de la Aduana Gestora que realizó la subasta.
 - Boletas y/o facturas de los gastos cancelados.
@@ -519,21 +575,21 @@ Terminado este procedimiento, el Director Regional remitirá por oficio el Infor
 - Detalle de los gastos incluidos en el ítem "VARIOS", adjuntando copias o fotocopias de facturas, boletas, guías, etc. que los justifiquen con la firma y timbre del Encargado de Subasta.
 - Saldo remanente dueño, por lote, con individualización del consignatario, si lo hubiere.
 - Estado de la cuenta corriente, con los siguientes antecedentes:
-• Nº de la cuenta corriente del Banco Estado y nombre de la sucursal con la cual se operó.
-• Nombre y cargo de los funcionarios de la Aduana autorizados para girar cheques en representación del Servicio.
-• Nómina de cheques girados, con indicación de la fecha, Nº del cheque, nombre del girado, cantidad y motivo del pago, señalando el número y fecha del último cheque informado en la anterior conciliación, es decir, en el último remate efectuado por esa Aduana.
-• Nómina de los depósitos, con indicación de fecha, cantidad, nombre del depositante y origen de los fondos.
-• Conciliación bancaria al penúltimo día hábil del plazo del Informe Final, señalando nómina de cheques girados y no cobrados. En esta materia deberá señalarse fecha de inicio y de término del período de conciliación del remate.
-• Fotocopia de la Cartola del Banco y de los depósitos efectuados.
-• Relación de cheques de devoluciones por concepto de exceso de garantías rendidas o garantías no utilizadas, indicando el número del comprobante de recepción de las mismas, nombre del garante y monto de la devolución.
-• Cualquier otro antecedente o documento no contemplado anteriormente, que sirva de base para justificar un cargo o regularizar algún procedimiento de la subasta.
+. Nº de la cuenta corriente del Banco Estado y nombre de la sucursal con la cual se operó.
+. Nombre y cargo de los funcionarios de la Aduana autorizados para girar cheques en representación del Servicio.
+. Nómina de cheques girados, con indicación de la fecha, Nº del cheque, nombre del girado, cantidad y motivo del pago, señalando el número y fecha del último cheque informado en la anterior conciliación, es decir, en el último remate efectuado por esa Aduana.
+. Nómina de los depósitos, con indicación de fecha, cantidad, nombre del depositante y origen de los fondos.
+. Conciliación bancaria al penúltimo día hábil del plazo del Informe Final, señalando nómina de cheques girados y no cobrados. En esta materia deberá señalarse fecha de inicio y de término del período de conciliación del remate.
+. Fotocopia de la Cartola del Banco y de los depósitos efectuados.
+. Relación de cheques de devoluciones por concepto de exceso de garantías rendidas o garantías no utilizadas, indicando el número del comprobante de recepción de las mismas, nombre del garante y monto de la devolución.
+. Cualquier otro antecedente o documento no contemplado anteriormente, que sirva de base para justificar un cargo o regularizar algún procedimiento de la subasta.
 12.4 Será obligación de la Unidad de Almacén de la Aduana Gestora, mantener debidamente ordenado el Informe Final, en original, incluyendo todos los originales de los antecedentes y los relativos a su revisión preliminar en dicha Aduana.
 13 DEVOLUCIÓN DEL REMANENTE AL DUEÑO DE LAS MERCANCÍAS SUBASTADAS
 13.1 El remanente determinado en la planilla de distribución de porcentajes quedará a disposición del dueño de las mercancías por un lapso de un año contado desde la fecha de su enajenación, de conformidad a lo dispuesto en la letra a) del artículo 165º de la Ordenanza de Aduanas.
 13.2 Para tales efectos, el dueño deberá presentar ante la Aduana que hubiere subastado las mercancías, una solicitud de devolución, en la cual se individualizará la mercancía, indicando cantidad, peso y marca de los bultos, número y año de la subasta y Nº del lote que contenía las mercancías. En dicha solicitud, deberá dejar constancia además, de su número de RUT y domicilio actual.
 A la solicitud deberá acompañar copia del Conocimiento de Embarque, Guía Aérea o documento que haga sus veces, copia del D.P.U., si procediere y fotocopia legalizada ante Notario de su Rol Único Tributario.
 13.3 Cotejados los antecedentes presentados por el dueño con los documentos en poder de la Aduana (R.S.F. y planilla de distribución de porcentajes) y, verificada la procedencia de la devolución, el Director Regional o Administrador, deberá emitir una resolución, de acuerdo al formato del Anexo 18, en la cual se ordenará la devolución del remanente, por parte de la Tesorería Regional, al dueño de la mercancía, debidamente individualizado.
-13.4 Las resoluciones que dispongan la devolución de una suma igual o superior a 100 UTM, deberán ser remitidas a la Contraloría Regional, para el trámite de toma de razón.
+13.4. Las resoluciones que dispongan la devolución de remanentes, están exentas del trámite de toma de razón por la Contraloría Regional o General, según corresponda, sin perjuicio de los controles de reemplazo establecidos en el Título VI de la Resolución N° 1.600/06.11.08 de la Contraloría General de la República.
 13.5 Tramitada totalmente la resolución, la Unidad Encargada de Subasta deberá remitir copia de la misma al Subdepartamento de Comercialización de la Dirección Nacional y, dejar constancia del Nº y fecha de ésta, en el recuadro "Remanente dueño" del respectivo lote, de la planilla de distribución de porcentajes.
 13.6 Transcurrido el plazo de un año a que se refiere el Nº 13.1 precedente, sin que el dueño retire el saldo, éste se ingresará a Rentas Generales de la Nación.
 Tal circunstancia deberá quedar registrada en la planilla aludida en el numeral anterior.
@@ -674,16 +730,24 @@ Adjuntando una fotocopia de la Libreta con la constancia del cierre y copia del 
 3.6.7.2. La Aduana Gestora correspondiente, en cada caso, deberá adjuntar al mencionado Tribunal un certificado o documento emitido por el Banco Estado que informe del referido cierre y de la razón que lo motiva.
 3.6.7.3. Asimismo, deberá remitirse copia de lo obrado a o los inculpados que correspondan.
 3.6.7.4. Finalmente, los mismos antecedentes indicados en el número anterior, deberán remitirse en cada caso, al Subdepartamento de Comercialización D.N.A.
-4. Información semestral al Director Regional.
-En el período indicado, el Jefe de la Unidad de Subastas (Almacén), deberá informar por Oficio al Director Regional la primera semana de Diciembre de cada año, lo siguiente:
+4. Información al Director Regional.
+El Jefe de la Unidad de Subastas (Almacén), deberá informar por Oficio al Director Regional la primera semana de Diciembre de cada año, lo siguiente:
 - N° de Libretas abiertas en el período.
 - Montos depositados en el período.
 - N° de Libretas cerradas en el período, señalando:
-- N° de causas falladas decretando: Comiso o sobreseimiento.
+- N° de causas falladas decretando: Comiso o
+sobreseimiento.
 - Monto total de las causas falladas.
-- N° total de Libretas existentes.
-- Monto total estimado actualizado.
-Lo anterior sin perjuicio de información adicional que los Directores Regionales requieran sobre la materia.
+- N° total de Libretas actualizadas existentes en la
+Dirección Regional, al 30 de Noviembre.
+- Monto total actualizado en el Banco Estado, al 30 de
+Noviembre.
+Lo anterior, sin perjuicio de la información adicional o revisiones de las Bases Computacionales, que los Directores Regionales requieran.
+5. Información al Jefe del Departamento de Finanzas de la Dirección Nacional de Aduanas.
+El Jefe de la Unidad de Subastas (Almacén) de la Aduana Gestora, deberá informar por Oficio o Correo electrónico al Jefe del Departamento de Finanzas de la Dirección Nacional, durante la primera semana de Diciembre, sobre el número de Libretas vigentes y
+el monto global actualizado al 30 de Noviembre de cada año, que totalizan dichas Libretas de Ahorro.
+6. Información al Subdepartamento de Comercialización de la Dirección Nacional de Aduanas.
+El Jefe de la Unidad de Subastas (Almacén) de la Aduana Gestora, deberá remitir durante la primera semana de Diciembre, los montos actualizados al 30 de Noviembre de cada año depositados en las Cuentas de Ahorro, utilizando las bases computacionales existentes en dicha Aduana; esta información deberá ser revisada por el funcionario del Subdepartamento de Comercialización encargado del Control de las Libretas, comparándola con los datos registrados en su Base Computacional.
 ÍNDICE DE ANEXOS
 NOTA: Los formularios de los Anexos incluidos en este índice deberán ser obtenidos por las Aduanas directamente desde INTRANET, con excepción de los R.S.F. (Facturas) y los Comprobantes de Garantía, los cuales deberán ser solicitados al Subdepartamento de Comercialización D.N.A. en la fecha señalada en las instrucciones.
 Anexo I Nómina de mercancías en condiciones de ser
@@ -1058,7 +1122,7 @@ Al día siguiente de efectuado el remate, el jefe de la Unidad Encargada de Suba
 - Total monto de adjudicación.
 En caso que el día de la subasta hubiere asistido un funcionario del Subdepartamento de Comercialización de la Dirección Nacional, se le deberá entregar una copia del Acta del Remate.
 III RESULTADO FINAL DE LA SUBASTA (Fax Final).
-El día 8° siguiente al término de la subasta, el funcionario Encargado de la Subasta deberá comunicar al Subdepartamento de Comercialización de la Dirección Nacional, vía Fax o correo electrónico, la siguiente información:
+El día 8° siguiente al término de la subasta, el funcionario Encargado de la Subasta deberá comunicar al Subdepartamento de Comercialización de la Dirección Nacional, vía Fax o correo electrónico, la siguiente inform ación:
 - Nº de cada lote adjudicado y no cancelado, con indicación de su monto de adjudicación.
 - Cantidad de lotes adjudicados y no cancelados y la suma total de los montos de adjudicación de dichos lotes.
 - Por cada lote afecto a impuesto adicional o especial: Nº del lote, monto del impuesto y su código, refrendado ya por S.I.I.
@@ -1285,7 +1349,7 @@ COLUMNAS
 Indica el número de orden correlativo que le corresponde a cada lote subastado.
 2. MONTO DE ADJUDICACIÓN
 Indica, en moneda nacional, la cantidad en que fueron adjudicados cada uno de los correspondientes lotes en la subasta.
-3. GASTO DE MARTILLO (DICREP 2%)
+3. COMISIÓN DE MARTILLO (DICREP 2%)
 Indica la cantidad, en moneda nacional, a entregar directamente a Dicrep, equivalente al 25% del total que representa el 8% del monto efectivamente percibido por la adjudicación de cada lote subastado, por concepto de comisión de martillo, en conformidad a los artículos 156º Inciso 2° y 165º, inciso 1º de la Ordenanza de Aduanas.
 4. COEFICIENTE DE GASTOS
 Indica, en moneda nacional, la cantidad resultante que corresponde a cada lote adjudicado el día de la subasta, por concepto de la aplicación del coeficiente de gastos, obtenido de la forma señalada en el numeral 10.2 del Anexo Nº 14 de este Manual, sobre el monto efectivamente percibido por la adjudicación de cada lote.
@@ -1348,7 +1412,7 @@ Indique la numeración que le corresponde a la subasta que se liquida según pro
 2. SUBASTA Nº FECHA
 Indique la numeración que le corresponde a la subasta que se liquida según programa, y la fecha en que ésta fue realizada.
 II. INGRESOS
-1. MONTO DE ADJUDICACIÓN
+1. TOTAL MONTO DE ADJUDICACIÓN
 En esta línea deberá consignarse el monto, en moneda nacional, correspondiente a las mercancías subastadas y adjudicadas.
 2. (-) LOTES ANULADOS
 Deberá consignarse el valor que corresponde a los lotes que fueron anulados por resolución fundada del Director Regional o Administrado de Aduana y que fueron incluidos en el monto total de adjudicación.
@@ -1362,6 +1426,8 @@ Se consignará la diferencia entre los montos consignados en las líneas 3 y 4 p
 Corresponderá indicar el valor total de las garantías depositadas por lotes adjudicados, equivalente al 50% del monto de adjudicación y, respecto de los cuales no se completó posteriormente el pago del saldo insoluto, dentro del plazo de 7 días posteriores a la subasta.
 7. TOTAL PRODUCTO DE LA SUBASTA
 Corresponde al producto neto recaudado por la subasta y es igual a la suma de los montos consignados en las líneas 5 y 6 precedentes.
+7.1 TOTAL PRODUCTO DE LA SUBASTA (-) MONTO DE ADJUDICACIÓN DE MERCANCÍAS INCAUTADAS.
+En caso de haber mercancías incautadas este Total corresponde a la cantidad resultante de restar al total Producto de la Subasta (línea 7 de la Planilla), los montos de Adjudicación de las Mercancías Incautadas (línea 13.10 de la Planilla).
 8. IMPUESTOS INTERNOS RECAUDADOS POR ADUANAS
 En estas líneas deberá indicarse la suma de todos aquellos impuestos que sean de carácter interno y que deban recaudarse por intermedio del Servicio Nacional de Aduanas.
 8.1 I.V.A.
@@ -1384,6 +1450,7 @@ Deberá consignarse la suma de los valores totales consignados en las líneas 10
 10.2 COEFICIENTE DE GASTOS
 Este coeficiente será el resultado de dividir la cantidad indicada en la línea Nº 12 por la indicada en la línea Nº 7. El coeficiente será expresado en tanto por 1 con un mínimo de 8 decimales, con aproximación matemática al último decimal según resto de los dígitos.
 Ej.: 0,04329781 (=4,329781%).
+En el caso que una Subasta incluya montos de adjudicación de mercancías incautadas, el Coeficiente de Gastos, se obtendrá dividiendo los Gastos Varios Subasta (línea 12 de la Planilla de Liquidación de Subasta) por el Total Producto de la Subasta menos Total de Montos de Adjudicación de Mercancías Incautadas (línea 7.1 de la Planilla de Liquidación de Subasta).
 III. EGRESOS
 11. 2% COMISIÓN MARTILLO (25% ARTORD. 156º Inciso 2)
 Corresponderá indicar en esta línea el valor total a cancelar directamente a la Dirección General del Crédito Prendario, por la prestación de sus servicios. Esta cantidad será la resultante de aplicar un 2% sobre el valor indicado en la línea Nº 7, equivalente al 25% sobre el total del 8% de comisión de martillo acorde al Artord. 156º inciso 2.
@@ -1408,7 +1475,7 @@ Los Subítems del 13.1 al 13.6 corresponden a distribuciones de remanentes, seg�
 Todos estos montos se obtienen de los totales correspondientes de las columnas de la planilla computacional del Anexo Nº 13 a excepción de las siguientes:
 a) La planilla computacional entrega en su columna Almacenaje Particulares, el total de este almacenaje que en esta Planilla de Liquidación debe ser desglosado por el liquidador en los subítems 13.3 y 13.7, según su información interna; no obstante, la cantidad a ingresar a las Arcas Fiscales será el total, vale decir, el monto que señala la Planilla Computacional.
 b) El monto total que señala la Planilla Computacional para el remanente Rentas Generales debe ser desglosado por el Liquidador en los subítems 13.8, que comprende Rentas Generales s/Artord. 165º letra b), más Rentas Generales por garantía de los lotes adjudicados y no cancelados que señala el Artord. 164º, inc. 2º y, subítem 13.9 que corresponde a Rentas Generales por un monto del 75% de comisión de Martillo que señala el Artord. 156°, inciso 2°.
-13.1 DERECHOS ARANCELARIOS
+13.1 DERECHOS DE ADUANA
 Corresponde al monto de la sumatoria total de la columna Derechos de Arancel de la Planilla de Distribución de Porcentajes Sistema Computacional.
 13.2 GASTOS ALMACENAJE (ADUANA)
 Corresponde al monto de la sumatoria total de la columna Almacenaje Aduana de la Planilla Distribución de Porcentaje Sistema Computacional.
@@ -1531,9 +1598,7 @@ Aduana.
 3º Copia Subdepartamento de Comercialización
 D.N.A.
 4º Copia Archivo Aduana
-5º Copia (#) Contraloría Regional.
-En caso que el remanente a favor del dueño de las mercancías sea igual o superior a 100 U.T.M., la resolución deberá ser enviada a la Contraloría Regional, para el trámite de TOMA DE RAZÓN; conforme a lo dispuesto en la Resolución Nº 1.050 (D.O. 18.08.80) de dicho organismo contralor.
-(#) Este ejemplar será considerado sólo en caso que la resolución deba ser tomada de razón por parte de la Contraloría Regional.
+5º ELIMINADO.
 DIRECCION REGIONAL
 ADUANA DE REG.
 UNIDAD ENCARGADA DE SUBASTA
