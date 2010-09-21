@@ -1,0 +1,3 @@
+FIJA ARANCELES POR LOS SERVICIOS QUE SE INDICAN DURANTE EL AÑO 2010
+Núm. 1.445 exento.- Santiago, 14 de septiembre de 2010.- Visto: Lo dispuesto en el artículo 10º de la ley Nº18.267; en el artículo 19 de la ley Nº 18.956; ley Nº20.129; decreto con fuerza de ley Nº 2, de 2009, que fija texto refundido, coordinado y sistematizado de la ley Nº20.370 con las normas no derogadas del decreto con fuerza de ley Nº 1, de 2005; decretos leyes Nºs. 401, de 1974 y 2.136, de 1978; decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
