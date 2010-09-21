@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA A DOÑA MARIANA PAZ SCHKOLNIK CHAMUDES AL CARGO DE DIRECTORA NACIONAL DEL INSTITUTO NACIONAL DE ESTADÍSTICAS
+Núm. 215.- Santiago, 9 de agosto de 2010.- Visto: La renuncia no voluntaria presentada por doña Mariana Paz Schkolnik Chamudes al cargo de Directora Nacional del Instituto Nacional de Estadísticas; lo dispuesto en la ley Nº 19.882, en la ley Nº 17.374; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el decreto Nº 312, de 2004, del Ministerio de Hacienda; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:

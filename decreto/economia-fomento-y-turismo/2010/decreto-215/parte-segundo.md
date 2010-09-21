@@ -1,0 +1,1 @@
+Artículo Segundo: Páguese a doña Mariana Schkolnik, una indemnización equivalente al total de las remuneraciones devengadas en el último mes, por cada año de servicio en la institución, con un máximo de seis. Dicha indemnización no será imponible ni constituirá renta para ningún efecto legal.
