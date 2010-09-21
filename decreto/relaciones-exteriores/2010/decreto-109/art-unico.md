@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Popular China sobre Cooperación y Asistencia Mutua Administrativa en Materias Aduaneras, suscrito en Singapur, el 13 de noviembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
