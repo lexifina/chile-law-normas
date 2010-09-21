@@ -1,0 +1,1 @@
+Artículo Primero: Acéptase, a contar del día 23 de agosto del año 2010, la renuncia no voluntaria presentada por doña Mariana Paz Schkolnik Chamudes, RUT Nº 7.209.164-7, al cargo de Directora Nacional del Instituto Nacional de Estadísticas.
