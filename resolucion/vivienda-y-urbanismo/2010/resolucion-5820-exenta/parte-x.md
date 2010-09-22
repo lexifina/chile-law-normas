@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 5° EUR, para el Departamento Desarrollo Urbano, dependiente de la Secretaría Regional Ministerial de V. y U. de la Región Metropolitana, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial de 1 de junio de 2010.
