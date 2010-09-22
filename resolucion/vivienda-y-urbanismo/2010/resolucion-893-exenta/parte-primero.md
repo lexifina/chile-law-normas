@@ -1,0 +1,1 @@
+Primero: Prorrógase por nueve meses, o hasta la fecha de entrada en vigencia de la Modificación al Plan Regulador Comunal en estudio, si fuere anterior a la de vencimiento de los nueve meses, la postergación de otorgamiento de permisos de construcción, respecto de los usos de suelo y destinos indicados en el decreto alcaldicio Nº 3.919 de Coronel, D.O. de 24.06.2010 .
