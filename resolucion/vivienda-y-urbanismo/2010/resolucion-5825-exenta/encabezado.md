@@ -1,0 +1,5 @@
+MODIFICA RESOLUCIÓN Nº 2.469 EXENTA , DE 1988, QUE ESTABLECE FORMA DE ACREDITAR CAPITAL POR SOCIEDADES QUE INDICA, ANTE EL REGISTRO NACIONAL DE CONTRATISTAS DEL MINISTERIO DE VIVIENDA Y URBANISMO
+Santiago, 16 de septiembre de 2010.- Hoy se resolvió lo que sigue:
+Núm. 5.825 exenta.- Visto: El DL Nº 1.305, de 1975; el DS Nº 127 (V. y U.), de 1977, que aprobó el Reglamento del Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo y sus modificaciones, en especial lo dispuesto en el inciso primero de su artículo 17; la resolución exenta Nº 2.469 (V. y U.), de 1988; lo dispuesto en el artículo 27 del DS Nº 75 (MOP), de 2004; la resolución Nº1.600, de 2008, de la Contraloría General de la República, y
+Considerando: La necesidad de incorporar una nueva alternativa para la forma de acreditar capital por los contratistas constituidos como sociedades anónimas o sociedades de responsabilidad limitada, ante el Registro Nacional de Contratistas del Ministerio de Vivienda y Urbanismo, dicto la siguiente
+Resolución:
