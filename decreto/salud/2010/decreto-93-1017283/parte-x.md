@@ -1,0 +1,3 @@
+1.- Desígnase a Dn. Luis Gerardo Romero Strooy, RUN 6.371.002-4, en el cargo de Superintendente de Salud, grado 1 Escala de Instituciones Fiscalizadoras y con 1% de asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años, a contar del 9 de julio de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtílulo 21 Gastos en Personal del Presupuesto de la Superintendencia de Salud.
