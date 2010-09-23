@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA PRESENTADA POR EL DR. IVÁN RENATO PAUL ESPINOZA AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ÑUBLE
+Núm. 96.- Santiago, 30 de julio de 2010.- Visto: La renuncia no voluntaria presentada por el Dr. Iván Renato Paul Espinoza; Lo dispuesto en el artículo quincuagésimo octavo de la ley Nº 19.882; los artículos 148 y 154 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
