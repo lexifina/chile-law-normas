@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 14 de julio de 2010, al señor René Francisco Ampuero Vera, RUT Nº 4.820.547-K, ingeniero ejecución en mecánica, grado 4° E.U.S., Planta de Directivos de la Subsecretaría de Energía, como Secretario Regional Ministerial de Energía en la Región de Magallanes y de la Antártica Chilena, con residencia en la ciudad de Punta Arenas.
+2. El señor Ampuero, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al ítem 21-01001, del presupuesto vigente de la Subsecretaría de Energía.
