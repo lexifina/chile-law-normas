@@ -1,0 +1,2 @@
+1º Modifíquese el literal d) del artículo 3º de la resolución exenta Nº 1.794, de 2004 , en el sentido de incorporar, a continuación del punto final que pasará a ser coma, la siguiente frase "salvo autorización expresa del Ministerio de Transportes y Telecomunicaciones."
+2º Comuníquese a los prestadores de servicios del Sistema de Transporte Público de la provincia de Santiago y comunas de San Bernardo y Puente Alto, la presente resolución.
