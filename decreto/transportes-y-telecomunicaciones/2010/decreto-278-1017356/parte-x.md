@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de agosto de 2010, la renuncia voluntaria de don Raimundo Cruzat Correa, RUN: 13.657.810-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, grado 4° de la E.U.S., de la Planta de la Subsecretaría de Transportes.
