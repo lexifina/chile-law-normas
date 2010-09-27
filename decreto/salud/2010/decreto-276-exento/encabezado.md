@@ -1,0 +1,3 @@
+ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ARAUCANÍA NORTE
+Núm. 276 exento.- Santiago, 6 de julio de 2010.- Vistos: El ordinario Nº 549, del 27 de mayo de 2010, del Servicio de Salud Araucanía Norte; el DFL Nº 24, de 2008, del Ministerio de Salud; lo dispuesto en el artículo 81º del DFL 29 de 2005 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; lo señalado en el Nº22 del artículo 1º del DS Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
