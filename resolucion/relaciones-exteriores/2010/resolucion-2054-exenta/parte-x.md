@@ -1,0 +1,1 @@
+Déjase sin efecto la R esolución Exenta Nº 2.010, del año 2010 , publicada en el Diario Oficial de fecha 21 de septiembre de 2010, que establece el orden de subrogación del cargo de Director General Administrativo de esta Cancillería, por cuanto dicho ordenamiento fue fijado por Resolución Exenta Nº 1.994, de 2010.
