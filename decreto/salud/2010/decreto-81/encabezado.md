@@ -1,0 +1,3 @@
+DESIGNA COMO SUBSECRETARIO DE REDES ASISTENCIALES A LUIS BENITO CASTILLO FUENZALIDA
+Núm. 81.- Santiago, 22 de junio de 2010.- Visto: renuncia voluntaria de D. Giovanna Gutiérrez Panchana; Artículo 32 Nº 7 de la Constitución Política de la República de Chile; la ley Nº 19.937, publicada en el Diario Oficial del 24 de febrero de 2005, y los artículos 42 de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; DFL Nº 04/2004 que fija la Planta de Personal para la Subsecretaría de Redes Asistenciales; artículo 16º del DFL 29/2004 que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo,
+Decreto:
