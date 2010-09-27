@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense por el Departamento de Creación Artística, a través de la Secretaría Ejecutiva del Fondo para el Fomento de la Música Nacional, las medidas administrativas necesarias con el objeto que la renuncia individualizada en el artículo precedente, produzca todos sus efectos desde el día de su presentación.
