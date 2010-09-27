@@ -1,0 +1,1 @@
+Artículo primero: Acéptese la renuncia del consejero don Rodrigo Osorio Bórquez, cédula de identidad N° 11.845.655-6, al Consejo de Fomento de la Música Nacional, designación propuesta por la Sociedad Chilena del Derecho de Autor, en su calidad de entidad representativa que agrupa a los autores o compositores en el género de la música popular.
