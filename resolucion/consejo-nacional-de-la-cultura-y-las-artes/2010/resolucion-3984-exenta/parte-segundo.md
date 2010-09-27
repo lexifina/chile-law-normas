@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente, que en conformidad a lo previsto en el artículo 4°, inciso final, de la Ley N° 19.928, sobre Fomento de la Música Chilena, el Consejero designado en el artículo precedente durará en su cargo el tiempo que le restaba a su antecesor para concluir su respectivo periodo.
