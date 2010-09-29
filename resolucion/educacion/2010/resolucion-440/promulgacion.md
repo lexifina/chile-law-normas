@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- Joaquín Lavín Infante, Ministro de Educación.
+Lo que transcribo a usted para su conocimiento.- Saluda a usted, Fernando Rojas Ochagavía, Subsecretario de Educación.
