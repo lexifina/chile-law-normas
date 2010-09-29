@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 4, DE 2009, QUE REGLAMENTA SUBSIDIO HABITACIONAL EXTRAORDINARIO PARA LA ADQUISICIÓN DE VIVIENDAS ECONÓMICAS Y PRÉSTAMOS DE ENLACE A CORTO PLAZO A LAS EMPRESAS CONSTRUCTORAS
+Núm. 91.- Santiago, 30 de julio de 2010.- Visto: El DS Nº 4, modificado por los decretos supremos Nº38 y Nº 39, todos de Vivienda y Urbanismo, de 2009, que Reglamenta Subsidio Habitacional Extraordinario para la Adquisición de Viviendas Económicas y Préstamos de Enlace a Corto Plazo a las Empresas Constructoras; la ley Nº 16.391 y en especial lo previsto en el artículo 21 inciso cuarto; DL Nº 1.305, de 1975 y las facultades que me confiere el número 6º del artículo 32 de la Constitución Política de la República de Chile,
+Decreto:
