@@ -1,1 +1,0 @@
-Artículo único: Desígnase a contar de esta fecha a doña Vivian Heyl Chiappini (Rut Nº 6.975.841-K), Presidenta de la Comisión Nacional de Investigación Científica y Tecnológica (CONICITY), como representante de la Ministra de Educación en el Consejo Directivo de Comité Centro de Energías Renovables de la Corporación de Fomento de la Producción.
