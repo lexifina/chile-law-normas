@@ -1,0 +1,4 @@
+Fíjense las normas urbanísticas para el sector de la ampliación de calle Andrés Bello proyectada en el Plan Regulador vigente, cuya Declaración de Utilidad Pública ha caducado por sola virtud del artículo 59º de la Ley General de Urbanismo y Construcciones, según el punto número 2 siguiente.
+Asimílese el sector liberado en cuestión a las Normas Urbanísticas existentes en la zona Z2 del Plano Regulador de La Calera vigente a la fecha de este decreto alcaldicio, conforme se especifica en dicho instrumento de Planificación Comunal, siendo ésta la zonificación predominante en los terrenos adyacentes al terreno en comento, conforme lo estipula el artículo mencionado de la Ley General de Urbanismo y Construcción.
+Inclúyase el presente decreto y sus antecedentes en el Plan Regulador vigente de La Calera.
+Publíquese el presente decreto alcaldicio en el Diario Oficial, en la forma establecida en el artículo 59º antes mencionado.
