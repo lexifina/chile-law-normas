@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo General de Cooperación Económica, Científica, Técnica y Cultural y el Acuerdo sobre la Creación de una Comisión Bilateral, ambos entre el Gobierno de la República de Chile y el Gobierno de la República de Angola, suscritos en Santiago, el 14 de julio de 2008; cúmplanse y publíquense copias autorizadas de sus textos en el Diario Oficial.
