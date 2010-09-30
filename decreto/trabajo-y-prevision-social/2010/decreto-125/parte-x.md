@@ -1,0 +1,1 @@
+1.- Desígnase a contar del 2 de agosto de 2010 a don Bruno Antonio Baranda Ferrán, RUT 7.563.445-5, abogado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio, deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
