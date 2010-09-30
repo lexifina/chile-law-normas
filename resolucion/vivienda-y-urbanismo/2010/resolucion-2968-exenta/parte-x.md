@@ -84,19 +84,24 @@ electricidad.
 Habilitación de terreno de acuerdo al tipo 30
 de obras señaladas en el artículo 68 bis
 del D.S. N° 174 (V. y U.), de 2005.
-g) Los proyectos tipo que participen en el presente
-llamado podrán, si lo requieren y previa
-autorización de las familias, conformar sólo 4
-recintos: baño, cocina, estar-comedor y
-dormitorio principal. Este último recinto deberá
-contener una cama de dos plazas, cumpliendo las
-dimensiones establecidas para el dormitorio 1 del
-Cuadro Normativo del Artículo 19 del D.S. N° 174
-(V. y U.), de 2005. Los restantes recintos podrán
-no cumplir las dimensiones establecidas en dicho
-cuadro normativo, siempre que la superficie útil
-total de los recintos interiores de la vivienda
-alcance al menos 50 m2.
+g) Los proyectos habitacionales que participen en
+el presente llamado podrán para el área de estar
+comedor, no cumplir con las exigencias de las
+dimensiones señaladas en el cuadro normativo del
+Artículo 19 del D.S. 174 (V. y U.), de 2005,
+siempre que la superficie útil total de los
+recintos interiores de la vivienda alcance a
+lo menos a 45 m2.
+Por otro lado, podrán sólo conformar tres
+recintos: baño, cocina-estar-comedor y
+dormitorio principal. Este último recinto
+deberá contener una cama de dos plazas,
+cumpliendo las dimensiones establecidas para
+el dormitorio 1 del Cuadro Normativo del
+Artículo 19 antes señalado, siempre que la
+superficie útil total de los recintos
+interiores de la vivienda, alcance
+al menos 50 m2.
 h) Los proyectos de vivienda tipo que se emplacen
 en áreas declaradas como Zonas de Conservación
 Histórica o Zonas Típicas o Pintorescas, o se
@@ -206,6 +211,8 @@ calidad de familia unipersonal, siempre
 que acrediten ser propietarios de la
 vivienda certificada como inhabitable
 que habitaban.
+o) Si el sitio estuviera gravado con hipoteca,
+no será impedimento para la postulación.
 3. Los recursos involucrados para la selección de los proyectos que se postulen al llamado dispuesto por esta Resolución, serán los siguientes:
 Región Recursos (UF)
 Valparaíso 431.805,0
@@ -220,7 +227,7 @@ a) Las familias postularán en forma individual en el
 SERVIU respectivo, completando el formulario
 correspondiente y adjuntando la documentación
 necesaria para acreditar su calidad de
-damnificado. Junto con ello, deberán señalar las
+damnificado. Junto con ello, podrán señalar las
 opciones priorizadas de proyecto de vivienda tipo
 de su preferencia, en función de la información
 que presentó el SERVIU por cada empresa
@@ -241,37 +248,30 @@ la cual se acredite la propiedad del terreno a
 nombre del postulante y la factibilidad técnica
 para la construcción en el mismo.
 c) El SERVIU dispondrá para cada familia
-preseleccionada una Asesoría Técnica y Jurídica,
-la cual en un plazo no mayor a 30 días deberá
-presentar al SERVIU copia de la inscripción de
-dominio del terreno, con certificado de vigencia,
-a nombre del postulante o de su cónyuge, y la
-factibilidad técnica de desarrollar en dicho
-terreno la construcción de la vivienda del
-proyecto tipo priorizado por el postulante.
-Además se debe indicar las obras de habilitación
-de terreno, según lo señalado en la letra f) del
-número 2 de la presente resolución, las que se
-deberán desarrollar previamente a la construcción
-de la vivienda, si corresponde.
-En el caso en que la Asesoría Técnica y Jurídica
-no pudiera en el plazo de 30 días presentar la
-inscripción de dominio del terreno, con
-certificado de vigencia, a nombre del postulante
-o de su cónyuge, deberá informar a SERVIU y
-acreditar el estado en que se encuentra este
-proceso, para con ello esta asignación de
-subsidio quedar pendiente en estado condicional
-hasta que el postulante presente la inscripción
-de dominio al SERVIU.
-d) Una vez ingresados los antecedentes señalados en
+preseleccionada una Asesoría Técnica Legal,
+la cual deberá ayudar a las familias a
+seleccionar su proyecto, dentro del listado
+de proyectos tipo disponibles. En
+especial, deberá informarles las
+características técnicas y económicas de la
+totalidad de proyectos disponibles en esa región
+para la construcción.
+d) La Asesoría Técnica tendrá un plazo de 30 días,
+una vez asignadas las familias a su cargo, para
+presentar al SERVIU una Carta Gantt previamente
+aprobada por ese Servicio, donde se establezcan
+las fechas de ejecución de cada una de las
+actividades encomendadas en los servicios
+contratados para cada una de las familias
+a su cargo.
+e) Una vez ingresados los antecedentes señalados en
 la letra anterior, el SERVIU dispondrá de hasta 7
 días hábiles, para aprobar o rechazar los montos
 propuestos por la asesoría técnica para la
 habilitación de terreno. Si dichos montos
 contaren con su aprobación, dentro del mismo
 plazo emitirá el certificado de subsidio.
-e) Una vez que se otorgue el certificado de Subsidio
+f) Una vez que se otorgue el certificado de Subsidio
 correspondiente, la Asesoría Técnica y el
 postulante respectivo deberán firmar el contrato
 de construcción con la empresa seleccionada.
@@ -280,7 +280,7 @@ entregar una boleta bancaria de garantía
 extendida a favor del SERVIU en los términos en
 que establece los incisos cuarto y siguientes del
 artículo 25 del D.S. N° 174 (V. y U.), de 2005.
-f) Sólo se podrá otorgar un anticipo a cuenta del
+g) Sólo se podrá otorgar un anticipo a cuenta del
 pago de la construcción de la vivienda, hasta por
 un 20% del monto de subsidio, contra boleta
 bancaria de garantía por el mismo valor,
@@ -340,3 +340,4 @@ las obras de habilitación del terreno según lo
 establecido en la letra f) del número 2 de la
 presente resolución.
 6. Para el caso de familias preseleccionadas, y en cuyo terreno acreditado para la postulación no sea factible la construcción de una vivienda, en ninguna de las opciones propuestas por el SERVIU, se podrá otorgar, si el postulante así lo requiere, un nuevo Certificado de Subsidio para la Adquisición de Vivienda Construida.
+7. Para estas postulaciones, no será exigible el Plan de Habilitación Social.
