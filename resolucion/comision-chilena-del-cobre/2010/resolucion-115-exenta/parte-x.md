@@ -1,0 +1,2 @@
+1º Deniéguese, la solicitud de acceso a la información pública Folio AS002W-0000010, formulada por doña Nancy Figueroa García, individualizada en el Considerando 1º de la presente resolución.
+2º Declárese reservada o secreta, por mandato legal, toda la información referida a datos personales que obra en poder de la Comisión Chilena del Cobre, recopilada a través del sitio electrónico "Sistema de Gestión de Solicitudes de Acceso", en virtud del artículo 21, número 2 de la ley Nº 20.285, sobre Acceso a la Información Pública.
