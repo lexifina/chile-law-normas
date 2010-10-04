@@ -1,0 +1,5 @@
+Modifícase la resolución exenta Nº5.115 (V. y U.), de 2010 , en la siguiente forma:
+1. Reemplázase en el primer párrafo del resuelvo 1, el guarismo "1.626" por "1.625", y en la tabla adyacente, en la fila correspondiente a la Región del L. B. O'Higgins, en la columna Nº de Postulantes Seleccionados, el guarismo "378" por "377" y para esa misma columna, en la fila Total País, el guarismo "1.626" por 1.625".
+2. Sustitúyese en la tabla inserta en el resuelvo 2 las filas correspondientes a la Región del L. B. O'Higgins y Total, por las siguientes:
+3. Sustitúyese en la tabla inserta en el resuelvo 3. las filas correspondientes a la Región del L.B. O'Higgins y Total, por las siguientes:
+4. Elimínase la fila 257 de la nómina de seleccionados correspondiente al mes de junio de 2010, del llamado a concurso en condiciones especiales para operaciones de adquisición de viviendas construídas, del programa Fondo Solidario de Vivienda en su Capítulo Primero, adjunta a la resolución exenta Nº 5.115 (V. y U.) de 2010.
