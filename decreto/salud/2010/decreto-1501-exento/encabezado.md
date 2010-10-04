@@ -1,0 +1,4 @@
+ESTABLECE ORDEN DE SUBROGACIÓN DEL CARGO DE DIRECTOR DEL FONDO NACIONAL DE SALUD
+Núm. 1.501 exento.- Santiago, 23 de septiembre de 2010.- Visto: Lo dispuesto en el artículo 81 del decreto con fuerza de ley Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado del Estatuto Administrativo, aprobado por la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; en el artículo 35 de la Constitución Política de la República de Chile; en la resolución Nº 1.600, de 2008, de Contraloría General de la República, y
+Considerando: Que, es menester establecer un nuevo orden de subrogación del cargo de Director del Fondo Nacional de Salud,
+Decreto:
