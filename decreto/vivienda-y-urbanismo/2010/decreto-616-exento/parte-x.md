@@ -1,0 +1,3 @@
+1°.- Apruébase el programa de expropiaciones para los años 2010 y siguientes, en la Región de Los Ríos para el desarrollo de los siguientes proyectos de vialidad urbana en la Comuna de Valdivia: "Mejoramiento Prolongación Avenida Costanera y Mejoramiento Avenida Argentina y Avenida Ecuador", código BIP N° 20182175-0, "Construcción Avenida Circunvalación Sector Guacamayo", código BIP N° 30036986-0, "Mejoramiento Pavimentación Pasaje Bombero Patricio Solís Córdova", código BIP 30086061-0, "Construcción Avenida Pedro Montt, Tramo II", código BIP 30087517-0.
+.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valdivia.
