@@ -1,0 +1,3 @@
+Rectifícase el decreto supremo Nº142, de fecha 23 de marzo de 2010 , en la parte que afecta el cargo titular de doña Alejandra Carrera Yentzen, RUT: 9.778.359-4.
+Dice: Que doña Alejandra Carrera Yentzen, reasumirá a contar de la misma fecha la propiedad de su cargo Profesional, grado 12º EUS., de acuerdo a lo dispuesto en el artículo 87º del DFL Nº29 del 2005.
+Debe Decir: Que doña Alejandra Carrera Yentzen, RUT: 9.778.359-4, no asumió su cargo conservado y presentó la renuncia voluntaria al cargo Titular, Profesional, grado 12º EUS., a contar del 11 de marzo de 2010, según resolución Nº3 de fecha 17 de marzo de 2010, del Secretario Ministerial de Educación Subrogante, de la Región de Tarapacá.
