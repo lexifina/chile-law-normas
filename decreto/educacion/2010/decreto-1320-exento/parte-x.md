@@ -1,0 +1,2 @@
+Por decreto exento que se indica del Ministerio de Educación, se aprueban las adecuaciones al plan y programas de estudio de la carrera Asistente Jurídico del Centro de Formación Técnica Osorno, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, el decreto exento de Educación Nº 242 del 25 de mayo de 1993 , en el sentido de incorporar dichas adecuaciones.
+Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar del año 2010.
