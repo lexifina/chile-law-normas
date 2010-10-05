@@ -1,0 +1,1 @@
+Artículo tercero: Copia del texto refundido de la "Norma Técnica" se publicará en el sitio web del Ministerio de Energía, sin perjuicio de la publicación de la presente resolución en el Diario Oficial.
