@@ -1,0 +1,1 @@
+Artículo tercero.- Las frecuencias de los permisos que se otorgaren o renovaren conforme con el artículo primero del presente decreto supremo a los concesionarios de radiodifusión televisiva de libre recepción, constituirán las frecuencias de reemplazo que en su caso correspondan.
