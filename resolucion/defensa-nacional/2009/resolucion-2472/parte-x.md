@@ -1,0 +1,2 @@
+Mediante resolución Nº 2.472, de fecha 28 de diciembre de 2009, Ministerio de Defensa Nacional, Subsecretaría de Marina, se resolvió:
+1.- Amplíase por cuatro años, a contar del 20 de abril de 2006, día siguiente de cumplido el primer año desde la fecha de entrega material de la concesión de acuicultura, el plazo para inicar actividades de acuicultura autorizadas mediante resolución Nº 1.666, de fecha 27 de octubre de 2006, del Ministerio de Defensa Nacional, Subsecretaría de Marina.
