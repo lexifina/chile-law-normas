@@ -1,0 +1,1 @@
+Aclárese decreto exento de Justicia Nº 1.912, de 25 de mayo de 2009 , en el sentido que el nombre de la entidad es "Servicio de Bienestar del Personal de COVEPA Ltda.", y no como se indicó en dicho decreto.
