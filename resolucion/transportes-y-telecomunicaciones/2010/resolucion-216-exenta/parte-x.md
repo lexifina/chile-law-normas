@@ -1,0 +1,4 @@
+1º Sustitúyese el resuelvo Nº 1 de la resolución exenta Nº 54/2010 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Bío Bío por el siguiente: "Prohíbese a contar de la fecha de publicación de esta resolución en el Diario Oficial, la circulación de vehículos con más de 20 toneladas por el puente Llacolén entre las 06:00 hrs. y 24:00 hrs.".
+2º Sustitúyese en el resuelvo Nº 3 de la resolución exenta Nº 54/2010 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Bío Bío la frase "15 toneladas" por la siguiente "5 toneladas".
+3º En todo lo no modificado y sustituido, manténgase íntegra y vigente la resolución exenta Nº 54/2010 de esta Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Bío Bío.
+4º El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, Inspectores Fiscales y Municipales.
