@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don José Samuel Jara León, R.U.T. Nº 12.017.631-5, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Valparaíso.
