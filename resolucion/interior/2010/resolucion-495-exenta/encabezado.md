@@ -1,0 +1,3 @@
+AUTORIZA A "CENTRO COOPERADOR CIEGOS-SORDOS MUDOS TALCA" PARA EFECTUAR COLECTA PÚBLICA REGIONAL
+Núm. J-0495 exenta.- Talca, 5 de agosto de 2010.- Vistos: Art. 111 Constitución Política de la República; DFL Nº 1-19.175/92, del Ministerio del Interior de 2005, texto refundido, coordinado y sistematizado de la Ley Orgánica Constitucional Nº 19.175 sobre Gobierno y Administración Regional; DFL Nº 1/19.653 de 2001, texto refundido, coordinado y sistematizado de Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, ley 18.575; decreto supremo 955 de 1974 modificado; el decreto supremo 969 de 1975; lo solicitado por Centro Cooperador Ciegos-Sordos Mudos Talca; resolución 1.600/08 de Contraloría General de la República.
+Resuelvo:
