@@ -1,0 +1,1 @@
+Artículo quinto: El gasto que demande este nombramiento deberá imputarse al Subtítulo 21, "gastos de personal", Ítem 01, "personal de planta", asignación 001 "sueldos y sobre sueldos", del presupuesto vigente del Servicio Nacional del Consumidor.
