@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 31 de agosto de 2010, a don Juan Antonio Peribonio Poduje, RUT 7.834.852-6, en el cargo de Director Nacional del Servicio Nacional del Consumidor, Grado 3 E.U.R., de la Planta de Directivos de dicho Servicio.
