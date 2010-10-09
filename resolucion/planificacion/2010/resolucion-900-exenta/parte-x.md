@@ -1,0 +1,2 @@
+1º.- Delégase, a contar del 21 de septiembre de 2010, en el (la) Jefe (a) de la División Administrativa, la facultad de firmar "Por orden de la Subsecretaria", las resoluciones exentas y documentos de mero trámite, referentes las comisiones de servicio para realizar estudios dentro del país.
+2º.- Incorpórase, a contar del 21 de septiembre de 2010, el Nº 2º de la resolución exenta Nº 0179 de 2010 , del Ministerio de Planificación, a continuación del número 4) del apartado I. y en un número 5) Comisiones de Servicio para realizar estudios dentro del país.
