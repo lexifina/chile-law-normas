@@ -1,0 +1,1 @@
+Artículo cuarto.- El Sr. Contreras Sepúlveda percibirá un porcentaje de asignación de alta dirección pública de un 33% fijado por el decreto supremo Nº 644, de 10 de junio de 2010, del Ministerio de Hacienda.
