@@ -1,0 +1,1 @@
+Artículo primero.- Nómbrase a contar de esta fecha a don Juan Manuel Contreras Sepúlveda, ingeniero civil electricista, Cédula Nacional de Identidad Nº 7.462.332-8, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía.
