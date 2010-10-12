@@ -1,3 +1,0 @@
-1. Deróngase las Resoluciones N° 969 de 1990 y N° 1.142 de 1992 del Servicio Agrícola y Ganadero citadas en los vistos.
-2. Cada partida de estacas o plantas de los géneros Populus y/o Salix que ingresen al país, deberá venir amparada por el Certificado Fitosanitario Oficial del país de origen, en el cual se deberá señalar el cumplimiento de las declaraciones adicionales y/o tratamientos cuarentenarios dispuestos caso a caso por el Servicio, mediante Resolución Exenta.
-3. Este material vegetal deberá someterse a cuarentena de post-entrada por un mínimo de un período vegetativo, establecida en invernadero y cumplir con las condiciones dispuestas en la Resolución N° 350 de 1981.
