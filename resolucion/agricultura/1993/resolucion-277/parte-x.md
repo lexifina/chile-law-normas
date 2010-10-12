@@ -1,3 +1,0 @@
-1.- Modifícase la Resolución N° 1.465 de 1981, en el sentido de autorizar la internación al territorio nacional de plantas de Sequoia sempervirens.
-2.- Cada partida de plantas de Sequoia sempervirens deberá venir amparada por el Certificado Fitosanitario Oficial del país de Origen, en el que se señale el cumplimiento de las declaraciones adicionales y tratamientos dispuestos para cada caso por el Servicio Agrícola y Ganadero mediante Resolución Exenta.
-3.- Este material deberá someterse a régimen de cuarentena vegetal de post-entrada, por un período mínimo de un año, establecido en invernadero y cumplir con las condiciones dispuestas en la Resolución N° 350 de 1981.
