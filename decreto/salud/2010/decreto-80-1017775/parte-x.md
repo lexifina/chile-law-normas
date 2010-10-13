@@ -1,0 +1,3 @@
+1.- Desígnase a la Dra. María Teresa Valenzuela Bravo, RUN 5.608.586-6, en el cargo de Directora del Instituto de Salud Pública de Chile, grado 2º EUS, con 60% de asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 1º de agosto de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Instituto de Salud Pública de Chile.
