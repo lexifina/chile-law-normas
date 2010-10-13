@@ -1,0 +1,6 @@
+ACEPTA RENUNCIA DE DON CARLOS LORCA AUGER AL CARGO DE SECRETARIO GENERAL DEL CONSEJO DE RECTORES DE LAS UNIVERSIDADES CHILENAS
+Núm. 368.- Santiago, 6 de septiembre de 2010.- Considerando:
+Que, por decreto supremo del Ministerio de Educación Nº 265, de 30 de julio de 1991 se designó a don Carlos Lorca Auger, en el cargo de Secretario General del Consejo de Rectores de las Universidades Chilenas.
+Que, por Oficio Nº 607/2010 del Vicepresidente Ejecutivo del Consejo de Rectores de las Universidades Chilenas, de 20 de agosto de 2010, se solicita al Ministro de Educación dar curso a la renuncia presentada por don Carlos Lorca Auger, en sesión de dicho Consejo celebrada el 29 de julio de 2010, al cargo de Secretario General del Consejo de Rectores de las Universidades Chilenas.
+Visto: Lo dispuesto en los artículos 32 Nº 12 y 35 de la Constitución Política de la República de Chile; Ley Nº 18.956; D.F.L. Nº 2, de 1985, del Ministerio de Educación; decreto supremo de Educación Nº 265, de 1991; oficio Nº 607/2010 del Vicepresidente Ejecutivo del Consejo de Rectores de las Universidades Chilenas, de 20 de agosto de 2010; carta renuncia de don Carlos Lorca Auger, de 29 de julio de 2010; resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
