@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Asociación Deportiva de Fútbol Amateur Villa San Agustín-Talca", con domicilio en la Provincia de Talca, Séptima Región del Maule, y personalidad jurídica concedida por decreto de Justicia Nº 55, de 18 de enero de 1993 , en los términos que da testimonio el instrumento protocolizado bajo el N° 50, con fecha 14 de enero de 2010, en la Notaría de Talca, de don Carlos Demetrio Hormazábal Troncoso.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Asociación Deportiva de Fútbol Amateur Villa San Agustín Talca".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
