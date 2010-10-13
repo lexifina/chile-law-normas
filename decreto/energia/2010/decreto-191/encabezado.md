@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA DE DON JORGE ZANELLI IGLESIAS A SU NOMBRAMIENTO COMO MIEMBRO INTEGRANTE DEL CONSEJO DIRECTIVO DE LA COMISIÓN CHILENA DE ENERGÍA NUCLEAR, EN REPRESENTACIÓN DEL MINISTRO DE ENERGÍA
+Núm. 191.- Santiago, 11 de agosto de 2010.- Visto: La carta de renuncia que se acompaña; lo dispuesto por el artículo 32 Nº 10 de la Constitución Política de la República; en la ley Nº 16.319 y sus modificaciones, en la ley Nº 20.40; y en la resolución Nº 1.600 de 2008, de la Contraloría General de la República, y
+Considerando: El decreto supremo Nº 105, de 4 de junio de 2009, del Ministerio de Minería, que designa a don Jorge Zanelli Iglesias como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, a contar del día 1 de junio de ese mismo año, en representación del señalado Ministerio.
+Decreto:
