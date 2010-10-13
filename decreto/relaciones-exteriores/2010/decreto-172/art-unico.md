@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Addendum Nº 1 al Convenio de Financiación Específico entre la Comunidad Europea y el Gobierno de Chile "Programa de Apoyo a la Cohesión Social en Chile: Crecimiento con Equidad", suscrito el 5 de febrero y 27 de mayo de 2010, en Bruselas y Santiago, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
