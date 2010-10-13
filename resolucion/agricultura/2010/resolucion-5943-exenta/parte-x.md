@@ -1,0 +1,1 @@
+Modifícase la resolución del Servicio Nº 2.147, de 2002 , en el sentido de ampliar hasta el 31 de diciembre de 2011 la vigencia de las credenciales de "Aplicadores de Plaguicidas Reconocidos" otorgadas por el SAG, que se encontraren vencidas, con el único propósito que estos aplicadores puedan renovar sus conocimientos y obtener una nueva credencial.
