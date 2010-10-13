@@ -1,0 +1,1 @@
+5. Impútese el gasto que irrogue la presente Resolución a la Partida 07, Capítulo 03, Programa 02, Subtítulo 24, ítem 03, Asignación 002, del presupuesto vigente para el año 2010, del Fondo de Administración Pesquero.
