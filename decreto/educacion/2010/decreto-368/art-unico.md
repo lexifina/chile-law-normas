@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 31 de agosto de 2010, la renuncia presentada por don Carlos Lorca Auger (RUT Nº 4.670.971-3), al cargo de Secretario General del Consejo de Rectores de las Universidades Chilenas.
