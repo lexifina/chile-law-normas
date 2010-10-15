@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A LA CORPORACIÓN AMOR Y ESPERANZA PARA EL NIÑO ONCOLÓGICO
+Núm. 563 exenta.- Santiago, 6 de abril de 2010.- Vistos: Lo solicitado por la entidad denominada Corporación Amor y Esperanza para el Niño Oncológico, mediante presentación de 16.04.10; lo dispuesto en el D.S. N° 955 de 1974 de Interior, y sus modificaciones; la ley N° 19.880, sobre Nuevo Procedimiento Administrativo; ley N° 20.285, sobre Acceso a la Información Pública y su Reglamento; art. 2° de la ley N° 19.175; D.F.L., y resolución N° 1.600/08 de la Contraloría General de la República; decreto N° 253 de 11.03.10, que designa al Intendente de la Región Metropolitana de Santiago;
+Resuelvo:
