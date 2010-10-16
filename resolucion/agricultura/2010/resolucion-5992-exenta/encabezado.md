@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN N° 5.338, DE 2005, QUE ESTABLECE MEDIDA SANITARIA DE DESTRUCCIÓN DE ÓRGANOS DE RUMIANTES QUE INDICA
+Núm. 5.992 exenta.- Santiago, 5 de octubre de 2010.- Vistos: La Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; el DFL RRA N° 16 de 1963, que Establece Normas sobre Sanidad y Protección Animal; el decreto N° 249 de 1996, del Ministerio de Agricultura, que declara enfermedades de denuncia obligatoria y objeto de medidas sanitarias; las resoluciones del Servicio Agrícola y Ganadero N° 5.037 y 5.338, ambas de 2005, y las recomendaciones del capítulo 11.6 sobre Encefalopatía Espongiforme Bovina del Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE), versión año 2009, y
+Considerando:
+1. Que, Chile posee un programa de vigilancia activa y pasiva como medidas preventivas para evitar el ingreso de encefalopatías espongiformes transmisibles al territorio nacional -entre las que se encuentra la Encefalopatía Espongiforme Bovina (EEB)- su diseminación, amplificación y mitigación del riesgo;
+2. Que en el año 2009, la Organización Mundial de Sanidad Animal (OIE), por unanimidad del Comité Internacional de dicho organismo, reconoció a Chile como un país de categoría de riesgo insignificante para Encefalopatía Espongiforme Bovina (EEB),
+Resuelvo:
