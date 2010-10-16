@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Jean Phi", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de abril y 20 de octubre, ambas de 2009, otorgadas ante los Notarios Públicos de Santiago, don Juan Ricardo San Martín Urrejola, la primera, y don Óscar Ernesto Navarrete Villalobos, suplente del titular, don Juan Ricardo San Martín Urrejola, la segunda.
