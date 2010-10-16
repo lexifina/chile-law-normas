@@ -1,0 +1,1 @@
+Octavo: Del costo asociado a la prestación de servicios personales: El monto destinado a cubrir este contrato asciende a $35.050.000 (treinta y cinco millones cincuenta mil pesos), incluidos impuestos, si los hubiere.
