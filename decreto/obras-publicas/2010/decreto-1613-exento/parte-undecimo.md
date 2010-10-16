@@ -1,0 +1,1 @@
+Undécimo: Del contenido de los informes: El contenido general de los informes es el indicado en los Términos de Referencia del presente contrato, y los contenidos definitivos son los presentados en la oferta técnica del prestador de servicios personales.
