@@ -1,0 +1,5 @@
+Tercero: Obligaciones del prestador de servicios personales: Serán obligaciones esenciales del prestador de servicios personales para el buen cometido del presente convenio los puntos que se indican a continuación y que se detallan en las correspondientes bases administrativas y términos de referencia:
+- Recopilación de los antecedentes necesarios para el desarrollo y actualización del presente trabajo, debiendo considerar antecedentes tales como información hidrológica, información de carácter geológico e hidrogeológico, información cartográfica, información sobre usos y derechos de aprovechamiento de aguas, información sobre caudales de reserva para áreas de interés nacional, información sobre infraestructura de obras de regadío existentes, revisión de expedientes de solicitudes de derechos de aprovechamiento de aguas subterráneas.
+- Representación territorial de los resultados del estudio (SIG).
+- Desarrollo del modelo conceptual del acuífero.
+- Proposición de una red de monitoreo para el acuífero.

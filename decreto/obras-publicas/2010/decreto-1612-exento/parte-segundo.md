@@ -1,0 +1,1 @@
+Segundo: Del objeto: Mediante el presente convenio el prestador de servicios personales se obliga a efectuar un trabajo de prestación de servicios personales consistente en realizar un levantamiento de la información hidrogeológica para el desarrollo del modelo conceptual del acuífero de la cuenca del río Maule.
