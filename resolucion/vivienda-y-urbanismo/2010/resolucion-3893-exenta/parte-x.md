@@ -3,20 +3,20 @@
 3. La selección de beneficiarios se realizará conforme al orden de prelación que determine el puntaje obtenido por cada postulante de acuerdo a lo establecido en el artículo 61 en relación con lo dispuesto en el artículo 76 del DS Nº 174 (V. y U.), de 2005, hasta enterar el total de los recursos disponibles para este llamado para cada región participante, según se establece en el punto 4 de la presente resolución.
 4. Los recursos involucrados para la selección de las personas que postulen al llamado dispuesto por esta resolución serán los siguientes:
 Región Recursos (UF)
-Arica y Parinacota 15.000,0
-Tarapacá 15.000,0
-Antofagasta 24.400,0
-Atacama 28.000,0
-Coquimbo 57.600,0
-Valparaíso 40.000,0
-L.B. O'Higgins 30.000,0
-Maule 44.600,0
-Bío-Bío 70.500,0
-Araucanía 47.800,0
-Los Ríos 20.200,0
-Los Lagos 30.000,0
-Aysén 18.000,0
-Magallanes 18.125,0
-Metropolitana 250.000,0
-Total País 709.225,0
+Arica y Parinacota 12.771
+Tarapacá 30.996
+Antofagasta 48.450
+Atacama 55.719
+Coquimbo 113.850
+Valparaíso 79.540
+L.B. O'Higgins 59.594
+Maule 72.376
+Bío-Bío 139.732
+Araucanía 62.244
+Los Ríos 39.480
+Los Lagos 59.400
+Aysén 18.962
+Magallanes 36.018
+Metropolitana 249.642
+Total País 1.078.774
 5. Mediante resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de postulantes seleccionados. La difusión de dichas nóminas podrá realizarse en un diario de circulación regional o nacional u otro medio de comunicación pública.
