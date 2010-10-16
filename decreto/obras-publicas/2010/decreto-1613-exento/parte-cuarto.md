@@ -1,0 +1,1 @@
+Cuarto: Del inspector(a) fiscal: La DGA designará mediante resolución un(a) inspector(a) fiscal encargado(a) del seguimiento del desarrollo de la presente prestación de servicios personales, su supervisión directa y aprobación de los informes presentados por el prestador de servicios personales.
