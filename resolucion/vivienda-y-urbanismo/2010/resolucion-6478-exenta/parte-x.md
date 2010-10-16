@@ -1,0 +1,4 @@
+1.- Reemplázase el cuadro inserto en el resuelvo 4. de la Resolución Exenta N° 3.893 (V. y U.), de 2010 , por el siguiente:
+2.- Apruébase la nómina de 2.892 postulantes seleccionados en concurso efectuado el día 9 de agosto de 2010 para el otorgamiento de subsidios habitacionales correspondientes al llamado dispuesto por la Resolución Exenta N° 3.893 (V. y U.), de 2010, nómina que se adjunta (páginas 1 a la 40) y se entiende que forma parte integrante de esta Resolución. Fíjase además el número de postulantes seleccionados para cada una de las regiones, según se indica en la siguiente tabla:
+3.- Fíjase el monto de Unidades de Fomento comprometidas por Región para el financiamiento de los subsidios establecidos en el Resuelvo precedente, correspondiente al llamado a concurso para operaciones de adquisición de viviendas construidas del Capítulo Segundo del Fondo Solidario de Vivienda, según se indica en la siguiente tabla:
+.
