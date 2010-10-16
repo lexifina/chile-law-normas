@@ -1,4 +1,0 @@
-DESIGNA SUBROGANTES EN EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE JUSTICIA DE LA VII REGIÓN DEL MAULE
-Santiago, 18 de noviembre de 2008.- Hoy se decretó lo que sigue:
-Núm. 4.135 exento.- Vistos: lo dispuesto en el DFL Nº1/19.175, de 2005, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; el artículo 26, del DFL N° 1/19.653, de 2000, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en la resolución Nº 520, de 1996, y sus modificaciones, todas de la Contraloría General de la República; y el oficio ord. Nº 1.316, de 23 de octubre de 2008, del Sr. Intendente Regional de la VII Región del Maule,
-Decreto:
