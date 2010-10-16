@@ -1,0 +1,1 @@
+Décimo Sexto: De las copias: El presente Convenio será firmado por las partes en cuadruplicado, debiéndose acompañar dos ejemplares al documento que lo sancione y las copias restantes quedarán en poder de cada una de las partes.
