@@ -1,0 +1,6 @@
+Tercero: Obligaciones del prestador de servicios personales: Serán obligaciones esenciales del prestador de servicios personales para el buen cometido del presente convenio los puntos que se indican a continuación y que se detallan en las correspondientes bases administrativas y términos de referencia:
+- Desarrollar un análisis crítico respecto de la información disponible, en relación con modelos conceptuales y metodologías propuestas con anterioridad para estimar recarga en el Norte de Chile o en zonas áridas.
+- Elaborar un modelo conceptual mejorado acerca del mecanismo de recarga de las aguas subterráneas en cuencas del altiplano y precordillera con vertiente pacífica.
+- Elaborar una propuesta metodológica para la determinación de recarga, que considere las simplificaciones físicas, temporales y espaciales deducidas a partir del modelo conceptual propuesto.
+- Enlistar y describir las principales particularidades hidrológicas e hidrogeológicas que discrepen con el modelo conceptual y que se traduzcan en una dispersión significativa de los resultados.
+- Seleccionar una serie de al menos 25 cuencas y/o subcuencas que permitan ajustar una propuesta metodología, sobre la base de criterios fundados en el modelo conceptual.
