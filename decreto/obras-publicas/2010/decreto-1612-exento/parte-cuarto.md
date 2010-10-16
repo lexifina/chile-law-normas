@@ -1,0 +1,1 @@
+Cuarto: Del inspector(a) fiscal: La DGA designará como Inspector Fiscal a un profesional funcionario de la División de Estudios y Planificación para que controle y evalúe cantidad y calidad de los trabajos encomendados. Además podrá, en caso de requerirse, nombrar un subrogante del mismo.
