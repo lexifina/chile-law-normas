@@ -1,0 +1,1 @@
+Sexto: De la vigencia del convenio: La vigencia del presente convenio será desde la fecha en que el acto administrativo que lo aprueba ingrese totalmente tramitado en la Oficina de Partes de la DGA hasta un plazo de 90 días corridos.
