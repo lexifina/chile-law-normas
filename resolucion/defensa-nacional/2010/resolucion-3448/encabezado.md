@@ -1,0 +1,3 @@
+FIJA COSTOS DIRECTOS DE REPRODUCCIÓN PARA ENTREGA DE INFORMACIÓN SOLICITADA A TRAVÉS DE LA LEY Nº 20.285
+Núm. 6.800/3.448 VRS.- Valparaíso, 9 de agosto de 2010.- Visto: Lo dispuesto en los artículos 11º, 17º y 18º de la Ley Nº 20.285, del 20 de agosto de 2008; la Ley Nº 16.256, del 15 de mayo de 1965; el artículo 20º del Reglamento de la Ley Nº 20.285; el Decreto Supremo Nº 13, del 13 de abril de 2009; el Oficio Ordinario Nº 877, del 8 de julio de 2009, del Ministro Secretario General de la Presidencia; la Instrucción General Nº 6 del Consejo para la Transparencia, de fecha 22 de marzo de 2010, y teniendo presente las facultades que me confiere el artículo 47º letra n) de la Ley Orgánica Constitucional de las Fuerzas Armadas Nº 18.948,
+Resuelvo:
