@@ -1,0 +1,2 @@
+Reemplázase el numeral 1º de la resolución exenta Nº 183, de fecha 12 de marzo de 2008, del Ministerio de Planificación , por el siguiente:
+"1º Créanse, para cada región del país, los Comités Técnicos Regionales del Ministerio de Planificación, cuya misión será velar por la adecuada coordinación en la ejecución de los Programas Sociales establecidos por el Sistema de Protección Social y de aquellos implementados por los servicios relacionados con el Ministerio de Planificación, así como la evaluación del funcionamiento y resultado de éstos en la Región correspondiente".
