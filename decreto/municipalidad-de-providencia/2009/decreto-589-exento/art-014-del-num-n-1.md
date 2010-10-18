@@ -1,1 +1,1 @@
-Artículo 14º: El criterio de calificación del ruido en relación con la reacción de la comunidad será el de la Norma Chilena Oficial N.Ch. 1619 declarada Oficial de la República de Chile, por decreto supremo Nº 253 del 10 de agosto de 1970 del Ministerio de Salud Pública.
+Artículo 14.- La norma de emisión de ruidos molestos generados por fuentes fijas será la establecida en el Decreto Supremo Nº146 de 1997 del Ministerio Secretaría General de la Presidencia o la que en el futuro la reemplace.
