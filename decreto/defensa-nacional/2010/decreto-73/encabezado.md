@@ -1,0 +1,4 @@
+MODIFICA DECRETO (M) Nº 487, DE 1988, QUE APROBÓ LA ORDENANZA DE LA ARMADA
+Santiago, 1 de abril de 2010.- Hoy se decretó lo que sigue:
+Núm. 73.- Visto: Lo manifestado por la Comandancia en Jefe de la Armada en Oficio Ordinario Nº6415/584, de fecha 8 de febrero de 2010, con antecedente adjunto; lo establecido en la Ley Orgánica Constitucional de las Fuerzas Armadas Nº 18.948, de 1990; el Decreto Supremo 487, del 21 de abril de 1988, del Ministerio de Defensa Nacional, Subsecretaría de Marina, que aprobó la Ordenanza de la Armada; la Ley sobre acceso a la información pública Nº20.285, art. 21, del 20 de agosto de 2008; la Resolución Nº 1.600, de 2008, de la Contraloría General de la República, y teniendo presente las facultades que me confiere el artículo 32, Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
