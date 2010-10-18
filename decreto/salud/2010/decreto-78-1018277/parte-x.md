@@ -1,0 +1,3 @@
+1. Desígnase a D. Raúl Henry Romero Lamas, RUT 9.321.067-0, en el cargo de Secretario Regional Ministerial de Salud de la Región de Tarapacá, grado 2° EUS., 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19º de la Ley Nº 19.185, a contar del 12 de julio de 2010.
+2. El desempeño de estas funciones está afecto a rendición de fianza, y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto correspondiente al Ítem 21-01-001, del Presupuesto del Ministerio de Salud.
