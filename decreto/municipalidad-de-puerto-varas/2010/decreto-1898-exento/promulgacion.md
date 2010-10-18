@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Portal de Transparencia y una vez hecho, archívese.- Por orden del Alcalde, Leonardo Aragón Bravo, Administrador Municipal (S).- Felipe Núñez Ibáñez, Secretario Municipal (S).
