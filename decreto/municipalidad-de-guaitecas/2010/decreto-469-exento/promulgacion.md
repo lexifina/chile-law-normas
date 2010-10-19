@@ -1,0 +1,1 @@
+Anótese, publíquese en un diario de circulación regional, infórmese al señor Intendente Regional de la XI Región, transcríbase a las unidades Municipales, y hecho, archívese.- Luis Miranda Chiguay, Alcalde.- Eugenio Ortega Ortega, Secretario Municipal.
