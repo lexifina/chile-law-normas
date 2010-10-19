@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Paracelsus", que podrá usar también el nombre de "Corporación Paracelsus", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de junio de 2008, 12 de enero y 27 de julio, ambas de 2010, y todas otorgadas ante el Notario Público de Santiago, don Alberto Eduardo Rojas López.
