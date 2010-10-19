@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de Pre Unic", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de febrero, 13 de abril y 22 de junio, todas de 2010, otorgadas ante los Notarios Públicos de Santiago don Enrique Mira Gazmuri, Suplente del Titular don Raúl Undurraga Laso, la primera, y don Raúl Undurraga Laso, la segunda y la tercera.
