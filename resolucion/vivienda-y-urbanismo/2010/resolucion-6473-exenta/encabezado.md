@@ -1,0 +1,7 @@
+DELEGA EL EJERCICIO DE LAS FACULTADES QUE INDICA, EN LOS SECRETARIOS REGIONALES MINISTERIALES DE VIVIENDA Y URBANISMO
+Santiago, 14 de octubre de 2010.- Hoy se resolvió lo que sigue:
+Núm. 6.473 exenta.- Visto: El DL Nº 1.305, de 1976; el artículo 41 de la ley Nº 18.575, en su texto refundido, coordinado y sistematizado fijado por el DFL Nº 1/19.653; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y
+Teniendo presente:
+a) La necesidad de facultar a los Secretarios Regionales Ministeriales para que dicten el acto administrativo que autorice el goce de los derechos establecidos en el respectivo convenio, para las personas contratadas a honorarios por el nivel central en base a una suma alzada y que prestan servicios en las SEREMI, con el objeto de disminuir los tiempos asociados, reducir la generación de documentos y aumentar la eficiencia de dichos procedimientos.
+b) Que por otra parte, la incorporación a las referidas contrataciones del beneficio de la compensación horaria, cuando por razones de servicio deban realizar las labores convenidas y/o actividades de capacitación a continuación de la jornada laboral y/o en días sábado, domingo o festivos, conlleva que las respectivas SEREMI deban realizar un estricto control de asistencia; como asimismo que, en el caso de ausencias no justificadas, éstas deban efectuar los descuentos que correspondan, dicto la siguiente
+Resolución:
