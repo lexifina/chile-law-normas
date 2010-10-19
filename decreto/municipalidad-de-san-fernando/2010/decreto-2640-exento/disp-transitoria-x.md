@@ -1,0 +1,1 @@
+Artículo transitorio: La presente Ordenanza Local de Derechos Municipales, comienza a regir desde su publicación en el Diario Oficial y desde esa fecha cualquier otra Ordenanza publicada queda sin efecto.
