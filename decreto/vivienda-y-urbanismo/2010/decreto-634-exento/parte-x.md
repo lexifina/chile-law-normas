@@ -1,0 +1,3 @@
+1.- Derógase el decreto (V. y U.) Nº 6, de 1999.
+2.- Establécese que durante la ausencia o impedimento de don Nicolás Terrazas Lagos, RUN 9.587.227-1, Secretario Regional Ministerial, de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4 EUR., dicho cargo será subrogado por don Pedro Pablo Sade Barría, RUN 6.294.093-K, Jefe de Departamento Desarrollo Urbano, grado 5 EUR., de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha SEREMI.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
