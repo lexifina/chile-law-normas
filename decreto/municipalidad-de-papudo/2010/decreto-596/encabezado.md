@@ -1,0 +1,4 @@
+APRUEBA ORDENANZA LOCAL PARA REGULAR LA INSTALACIÓN DE ANTENAS DE TELEFONÍA MÓVIL Y DE OTROS MEDIOS DE COMUNICACIÓN
+Núm.- 596.- Papudo, 12 de octubre de 2010.- Vistos: El D.F.L. 458/76 del MINVU, Ley General de Urbanismo y Construcciones; el D.S. 47/92 del MINVU, Ordenanza General de Urbanismo y Construcciones; la resolución Nº 1.600/2008, de la Contraloría General de la República; el acuerdo del Concejo Municipal, adoptado en sesión ordinaria del 8 de octubre de 2010; la Sentencia de Proclamación del Tribunal Electoral Regional de Valparaíso, de fecha 24 de noviembre de 2008, y las facultades que entrega la Ley 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:
+Apruébese la siguiente Ordenanza Local para Regular la Instalación de Antenas de Telefonía Móvil y de Otros Medios de Comunicación.
