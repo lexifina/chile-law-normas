@@ -1,0 +1,1 @@
+Anótese, comuníquese a Secretaría Municipal, Administración Municipal, Dirección de Administración y Finanzas, Unidad de Control, Dirección de Tránsito, Carabineros de Ovalle, Juzgado de Policía Local de Ovalle, Secretaría Comunal de Planificación, Dirección de Asesoría Jurídica.- Archívese.- Luis Pastén González, Alcalde (S).- Daniel Rapiman Asserella, Secretario Municipal (S).
