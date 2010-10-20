@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Las personas naturales o jurídicas que estén en proceso de instalación de antenas a que se refiere la presente Ordenanza, deberán ajustarse a las normas permanentes de éste, especialmente en lo referido al permiso previo que deben obtener de la Dirección de Obras Municipales.
