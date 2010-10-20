@@ -4,12 +4,12 @@ Además, en aquellos casos de reparación en Bienes Comunes Edificados de los Co
 3. El monto de recursos que se destinarán para la selección de los proyectos postulantes en los concursos establecidos en el resuelvo número 1 de esta resolución, se distribuirán regionalmente, según el siguiente cuadro, pudiendo practicarse redistribuciones que serán sancionadas mediante resolución del Ministro de Vivienda y Urbanismo:
 Región Unidades de Fomento Título II
 Metropolitana 1.387.538
-Valparaíso 575.053
+Valparaíso 575.572,5
 L. Bernardo O'Higgins 174.023
 Maule 502.222
 Bío Bío 988.625
 Araucanía 89.899
-Total 3.717.360
+Total 3.717.879,5
 El número de proyectos seleccionados en cada Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles, según la tabla precedente, incluidos los servicios de asistencia técnica que correspondan.
 4. En caso que en alguna de las selecciones los recursos definidos no alcanzaren para atender la totalidad de las postulaciones ingresadas, la selección se efectuará considerando el orden de prelación que determine el puntaje de los postulantes, hasta enterar el total de los recursos disponibles.
 5. Sólo podrán participar en este llamado extraordinario los damnificados por el terremoto de fecha 27 de febrero de 2010. La calidad de damnificado se acreditará mediante la Ficha de Registro de Damnificados extendida por la respectiva Municipalidad, la que será ingresada en el sistema computacional que el Ministerio de Vivienda y Urbanismo ha implementado para estos efectos. Para acreditar los daños de la vivienda a intervenir se deberá presentar un certificado expedido por la Dirección de Obras de la Municipalidad o del Serviu respectivo, en caso que el Municipio esté impedido de extender el certificado aludido. En este certificado se deberá señalar a lo menos, la individualización del propietario del inmueble afectado, indicando su cédula nacional de identidad (R.U.N.) o R.U.T.; dirección de la propiedad; Rol de Avalúo fiscal y una breve descripción de los daños. Este certificado podrá ser visado por la Secretaría Regional Ministerial de Vivienda y Urbanismo de la región.
