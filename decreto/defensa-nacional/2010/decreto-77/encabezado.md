@@ -1,0 +1,4 @@
+MODIFICA DECRETO (G) N° 204, DE 1969, QUE APROBÓ EL REGLAMENTO COMPLEMENTARIO DEL D.F.L. (G) N° 1, DE 1968
+Santiago, 14 de abril de 2010.- Hoy se decretó lo que sigue:
+Núm. 77 (M).- Visto: lo manifestado por la Comandancia en Jefe de la Armada en su oficio Ordinario Nº 1.440/581, de fecha 8 de febrero de 2010 con antecedente adjunto; lo establecido en el artículo 1º transitorio del D.F.L. (G) Nº 1, de 1997; lo dispuesto en el artículo 255º del Reglamento Complementario del D.F.L. (G) Nº 1, de 1968, aprobado por decreto supremo Nº 204, del 28 de mayo de 1969 del Ministerio de Defensa Nacional, Subsecretaría de Guerra; la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y teniendo presente las facultades que me confiere el artículo 32, Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
