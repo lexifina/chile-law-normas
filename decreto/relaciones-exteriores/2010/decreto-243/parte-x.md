@@ -1,0 +1,1 @@
+1. Desígnase en calidad de subrogante por el término de 2 días, a contar del 25 al 26 de septiembre del año 2010, para que reemplace al señor Alfredo Moreno Charme, Ministro de Relaciones Exteriores, a don Felipe Larraín Bascuñán, Ministro de Hacienda.
