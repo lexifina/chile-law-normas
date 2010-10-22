@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 25 al Plan Regulador Comunal de Vitacura, denominada "Sector Av. Carolina Rabat", que comprende la modificación del artículo 43 de la Ordenanza Local y el plano de Usos de Suelo (lámina 2) del Plan Regulador Comunal de Vitacura.
