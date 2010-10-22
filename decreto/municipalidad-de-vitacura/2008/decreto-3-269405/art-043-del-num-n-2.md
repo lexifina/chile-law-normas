@@ -300,32 +300,34 @@ El Aromo 7367 Establecimiento
 educacional
 11. Av. Vitacura 10.15(1) Establecimiento
 educacional
-12. Costanera Norte Av.
+12. Costanera Norte Establecimiento
+Av. Santa María 6.400 Educacional
+13. Costanera Norte Av.
 Santa María 6480 Establecimiento
 educacional
-13. El Litre 1410 Establecimiento
+14. El Litre 1410 Establecimiento
 educacional
-14. Las Hualtatas 7440 Establecimiento
+15. Las Hualtatas 7440 Establecimiento
 educacional
-15. Las Hualtatas
+16. Las Hualtatas
 10500 (*) Establecimiento
 educacional
-16. Las Tranqueras 1180 Establecimiento
+17. Las Tranqueras 1180 Establecimiento
 educacional
-17. Lo Arcaya 1970 Establecimiento
+18. Lo Arcaya 1970 Establecimiento
 educacional
-18 Lo Beltrán 8751,
+19 Lo Beltrán 8751,
 Las Tranqueras 1851 Establecimiento
 Educacional
-19. Padre Damián de
+20. Padre Damián de
 Veuster 2215 Establecimiento
 educacional
-20. Parque Antonio
+21. Parque Antonio
 Rabat 6150 Establecimiento
 educacional
-21. San Damián 0100 Establecimiento
+22. San Damián 0100 Establecimiento
 educacional
-22. Vía Morada 5.400 Establecimiento
+23. Vía Morada 5.400 Establecimiento
 educacional
 (*) Para todos los efectos se entenderá que este Equipamiento limita con Costanera Sur Av. San Josemaría Escrivá de Balaguer. (1)
 d) Equipamiento de Salud (2)
