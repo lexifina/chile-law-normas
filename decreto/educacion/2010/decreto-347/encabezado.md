@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 124, DE 2010, QUE DESIGNA INTEGRANTES EN CONSEJO DIRECTIVO DEL COMITÉ INNOVA CHILE
+Núm. 347.- Santiago, 3 de septiembre de 2010.- Considerando:
+Que, la Resolución Nº 76, de 24 de marzo de 2009, que aprueba el nuevo texto del Reglamento del Comité Innova Chile, en cuyo artículo 3º establece el Consejo Directivo de dicho Comité y señala sus integrantes, entre los cuales se consideran un representante del Ministerio de Educación y un representante de la Comisión Nacional de Investigación Científica y Tecnológica, y para el caso de ausencia o impedimentos de ellos, se deben designar a sus reemplazantes en calidad de suplentes;
+Que, el Presidente de la Comisión Nacional de Investigación Científica y Tecnológica ha propuesto el reemplazo del representante de dicha Comisión ante el Consejo Directivo del Comité Innova Chile; y,
+Visto: Lo dispuesto en la Ley Nº 18.956, resolución Nº 76, de 2004, de la Corporación de Fomento de la Producción; decreto Nº 124, de 2010, del Ministerio de Educación; Ord. Nº 611, de Presidente de la Comisión Nacional de Investigación Científica y Tecnológica, de 23 de julio de 2010; resolución Nº 1.600, de 2008, de la Contraloría General de la República y en los artículos 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
