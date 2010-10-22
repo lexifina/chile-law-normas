@@ -1,0 +1,1 @@
+3. Publíquese el presente decreto en el Diario Oficial, junto al Texto aprobatorio de la Modificación Nº 25, aprobada por el decreto del punto 17 de los Vistos; reformulada por el decreto del punto 22 de los Vistos y complementada por el decreto del punto 27 de los Vistos, en conformidad a lo dispuesto en el artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones.
