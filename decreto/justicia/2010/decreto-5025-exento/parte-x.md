@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Desarrollo Social y Educacional Leonardo Da Vinci", la que también podrá denominarse "Cordes Da Vinci", con domicilio en la Provincia de Arica, Décimo Quinta Región de Arica y Parinacota.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de octubre de 2008, 23 de marzo y 10 de junio, ambas de 2010, y todas otorgadas ante el Notario Público de Arica don Juan Antonio Retamal Concha.
