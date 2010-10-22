@@ -1,0 +1,3 @@
+1º Apruébanse los protocolos de análisis y/o ensayos que a continuación se indican, para la certificación de los productos eléctricos que se señalan:
+2º Los textos íntegros de los protocolos precedentemente individualizados se encuentran en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio Web www.sec.cl.
+3º Para poder comercializar en el país los productos Televisor y Decodificador para televisores, los importadores, fabricantes y comercializadores de los mismos, deberán certificar y verificar, previo a la comercialización de los productos, que éstos cuenten con los respectivos Certificados de Aprobación de Seguridad y Eficiencia Energética, a partir del 03.10.2011.
