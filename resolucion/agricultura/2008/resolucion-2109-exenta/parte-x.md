@@ -1,6 +1,6 @@
 1. Declárese el Control Obligatorio de la plaga Polilla del Racimo de la Vid (Lobesia botrana), el cual se aplicará a todas las variedades de la especie vid (Vitis vinifera).
 2. Toda persona que sospeche o compruebe la existencia de Lobesia botrana, deberá dar aviso de inmediato al SAG, en forma verbal o por escrito.
-3. Fíjase como área afectada por la plaga la zona definida por un radio de 5 km. determinado desde cada lugar de detección, la cual será determinada caso a caso por el Director Regional correspondiente
+3. Fíjase como área reglamentada la zona definida por un radio de 3 Km. determinado desde cada lugar de detección
 4. Facúltese a los Directores Regionales del SAG para notificar a los propietarios, arrendatarios o tenedores de los predios afectados las medidas fitosanitarias que regula la presente resolución, su forma de implementación, los plazos para su cumplimiento y el medio de notificación. El costo de la aplicación de las medidas fitosanitarias será de cargo de los afectados.
 5. Los propietarios, arrendatarios o tenedores de los predios involucrados deberán permitir el ingreso a los inspectores del Servicio para realizar, supervisar o fiscalizar las actividades de vigilancia fitosanitaria, control cuarentenario, control biológico u otro que el Servicio establezca orientado a la detección y control de la plaga.
 6. Dispóngase, según corresponda, la ejecución de las siguientes medidas fitosanitarias en el área reglamentada, tendientes a la erradicación y contención de la plaga, sin perjuicio de otras medidas que el SAG determine:
@@ -19,7 +19,9 @@ d) Aplicar insecticidas sobre el follaje y
 plantas descortezadas en las dosis, en
 las frecuencias informadas y aprobadas
 por el SAG.
-e) Utilizar difusores de confusión sexual.
+e) Utilizar difusores de confusión sexual
+en la especie Vitis vinifera o en otros
+lugares que el Servicio determine
 f) Utilizar trampas para detección y monitoreo
 de acuerdo a lo determinado por el SAG.
 g) Arranque de flores y frutos.
