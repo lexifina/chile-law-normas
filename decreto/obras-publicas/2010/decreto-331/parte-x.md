@@ -1,0 +1,3 @@
+1° Desígnase, a contar de esta fecha, a don Matías Desmadryl Lira, RUN Nº 12.883.417-6, abogado, en el cargo de Director General de Aguas, Jefe Superior de Servicio, grado 1º B de la Escala Única de Sueldos, con residencia en Santiago, dependiente del Ministerio de Obras Públicas.
+2° Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes con cargo a los fondos de la Dirección General de Aguas contemplados en la Ley de Presupuestos de 2010, a través de la Dirección de Contabilidad y Finanzas.
