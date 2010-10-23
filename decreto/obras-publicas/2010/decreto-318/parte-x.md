@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 12 de agosto de 2010, a don Guillermo Alfonso Ugarte Pérez de Arce, RUT Nº 7.085.746-4, abogado, en calidad transitoria y provisionalmente en el cargo de Fiscal Nacional, del Ministerio de Obras Públicas, Grado 1º C de la Escala Única de Sueldos, Jefe Superior de Servicio, con residencia en Santiago.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la señalada designación surtirá todos sus efectos a contar de la fecha indicada precedentemente.
+3º Páguese las remuneraciones correspondientes, con cargo a los fondos de la Fiscalía de Obras Públicas, a través de la Dirección de Contabilidad y Finanzas.
