@@ -1,0 +1,2 @@
+1.- Apruébase el proyecto con Calificación Definitiva del comité "Reconstrucción Angol I" de la comuna de Angol, y los recursos respectivos para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda, para el concurso convocado mediante resolución exenta Nº 2.186 (V. y U.), de 2010 .
+2.- Los recursos comprometidos conforme al número 1 de la presente resolución, para el proyecto seleccionado del comité "Reconstrucción Angol I", se detallan en el siguiente cuadro:
