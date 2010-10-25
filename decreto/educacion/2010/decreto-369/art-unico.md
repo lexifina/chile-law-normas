@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el Ascensor van Büren, ubicado dentro del Hospital Carlos van Büren, calle Colón Nº 2408-2498, de Valparaíso, comuna y provincia de Valparaíso, V Región de Valparaíso.
+La superficie total protegida es de 796,03 m², según se define en el polígono A-B-C-D-E-F-G-H-I-J-K-L-M-A del plano adjunto, y que forma parte del presente decreto.
