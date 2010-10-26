@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación ONG - Visión por Chile", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de octubre de 2009, 18 de mayo y 3 de agosto, ambas de 2010, y todas otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
