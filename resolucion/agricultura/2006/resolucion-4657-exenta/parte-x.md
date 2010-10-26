@@ -20,12 +20,8 @@ adicionales.
 Musa spp. Hojas frescas Sin declaraciones
 adicionales.
 Phaseolus
-vulgaris Vainas frescas
-de frejol El envío se
-encuentra libre
-de Maruca
-testulalis (Lep.
-Pyralidae).
+vulgaris Vainas frescas Sin declaraciones
+de frejol adicionales.
 Origanum
 vulgare y Hojas y tallos
 O. majorana frescos El envío se
@@ -36,9 +32,7 @@ argentifolii
 Aleyrodidae).
 Pisum sativum Vainas frescas
 de arvejas El envío se
-encuentra libre
-de Maruca testulalis
-(Lep. Pyralidae) y
+encuentra libre de
 Liriomyza trifolii
 (Dip. Agromyzidae)
 Thymus vulgaris Hojas y El envío se encuentra
