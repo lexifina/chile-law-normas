@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo, Corporación Plural", que también podrá llamarse "O.N.G. P1ural", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº5.388, con fecha 24 de julio de 2008, en la Notaría de Santiago, de doña María Gloria Acharán Toledo, bajo la suplencia de don Sergio Novoa Galán, y la escritura pública de fecha 25 de enero de 2010, otorgada ante la Notario Público titular de la citada Notaría.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
