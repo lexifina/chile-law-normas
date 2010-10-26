@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cristo para todas las Naciones - Mejor Vivir", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de octubre de 2009, 21 de abril y 5 de agosto, ambas de 2010, otorgadas ante los Notarios Públicos, de Valparaíso, don Rafael Guillermo Tejeda Naranjo, la primera, y de Santiago, don Félix Jara Cadot, la segunda y la tercera.
