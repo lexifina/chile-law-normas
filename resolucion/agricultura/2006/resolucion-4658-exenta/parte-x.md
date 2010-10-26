@@ -77,14 +77,10 @@ Petroselinum
 crispum Hojas Sin declaración
 adicional
 Phaseolus
-vulgaris Vaina frescas La partida debe venir
-libre de Maruca
-testulalis
-(Lep.Pyralidae).
-Pisum sativum Vaina frescas La partida debe venir
-libre de Maruca
-testulalis (Lep.
-Pyralidae).
+vulgaris Vaina frescas Sin declaración
+adicional.
+Pisum sativum Vaina frescas Sin declaración
+adicional.
 Raphanus
 sativus Raíz sin hojas Sin declaración
 adicional
