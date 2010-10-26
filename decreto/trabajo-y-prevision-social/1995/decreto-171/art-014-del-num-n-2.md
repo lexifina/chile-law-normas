@@ -1,1 +1,1 @@
-Artículo 14°.- El Bienestar podrá financiar la festividad de Navidad para sus afiliados y cargas familiares, siempre que los recursos presupuestarios lo permitan.
+Artículo 14: El Bienestar podrá financiar las festividades de Navidad para sus afiliados y cargas familiares; Año Nuevo, Fiestas Patrias y celebraciones institucionales, siempre que los recursos presupuestarios lo permitan
