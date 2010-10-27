@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada. "Organización No Gubernamental de Desarrollo Centro de Innovación para el Desarrollo Local", que podrá usar también el nombre de "O.N.G. CIPDEL", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse las estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 7.125-10, con fecha 11 de mayo de 2010, en la Notaría de Santiago de don Osvaldo Pereira González, y las escrituras públicas de fechas 14 de julio y 20 de agosto, ambas de 2010, otorgadas ante el mismo Notario.
+3.- Remítase capia del presente decreto al Ministerio de Planificación y Cooperación.
