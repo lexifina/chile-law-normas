@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A FUNDACIÓN PRO-AYUDA AL INSTITUTO ONCOLÓGICO DR. CAUPOLICÁN PARDO CORREA
+Núm. 1.121 exenta.- Santiago, 30 de junio de 2010.- Vistos: Lo solicitado por la entidad denominada Fundación Pro-Ayuda al Instituto Oncológico Doctor Caupolicán Pardo Correa, mediante presentaciones de 06.03.10 y 10.06.10; Lo dispuesto en el D.S. Nº 955 de 1974 de Interior, y sus modificaciones, la Ley Nº 19.880, Sobre Nuevo Procedimiento Administrativo, Ley Nº 20.285, Sobre Acceso a la Información Pública y su Reglamento; Art. 2º de la Ley Nº 19.175. DFL., y Resolución Nº 1.600/08 de la Contraloría General de la República,
+Resuelvo:
