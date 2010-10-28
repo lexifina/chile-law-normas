@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 11 de agosto de 2010, la renuncia no voluntaria al cargo de Director Ejecutivo de la Comisión Chilena de Energía Nuclear, presentada por don Fernando López Lizana, cédula nacional de identidad Nº 5.439.359-8, grado 2º EUS, de la planta de ese servicio.
+2º.- Déjase establecido que don Fernando López Lizana no se encuentra sometido a investigación sumaria o sumario administrativo, ni posee cargos pendientes y no concurre respecto a él ninguna causal de remoción derivada de su responsabilidad administrativa, civil o penal.
