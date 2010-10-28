@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar del 2 de noviembre de 2010 y por el plazo legal de tres años al arqueólogo don Luis Cornejo Bustamante, como representante de la Sociedad Chilena de Arqueología ante el Consejo de Monumentos Nacionales.
