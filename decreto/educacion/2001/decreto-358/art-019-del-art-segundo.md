@@ -13,7 +13,7 @@ Canadá Toronto 1.607
 Chipre 1.446
 Estados Unidos 1.496
 Estados Unidos Nueva York 1.700
-Filipinas 1.413
+Malasia 1.326
 Irlanda 1.556
 Nueva Zelanda 1.209
 Reino Unido 1.816
