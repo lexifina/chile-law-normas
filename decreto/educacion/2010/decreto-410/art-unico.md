@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el edificio Sede Nacional del Colegio de Arquitectos de Chile, A.G., ubicado en Avenida Libertador Bernardo O'Higgins Nº 115, comuna y provincia de Santiago, Región Metropolitana.
+La superficie protegida es de 961,61 m2 e incluye el tramo de vereda que enfrenta la propiedad hasta la línea de la calzada, según se define en el polígono A-B-C-D-E-F-A del plano adjunto, y que forma parte del presente decreto.
