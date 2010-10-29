@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 1 de octubre de 2010, y por el plazo de 3 años, en calidad de titular, a la Sra. Magdalena Krebs Kaulen, RUT: 7.012.095-K, en el cargo de Directora Nacional de Bibliotecas, Archivos y Museos - DIBAM- y Directora de la Biblioteca Nacional, en calidad de Directivo grado 2º E.U.R., del 1º nivel jerárquico de alta dirección pública.
