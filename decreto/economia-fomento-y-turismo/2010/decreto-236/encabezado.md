@@ -1,0 +1,8 @@
+CREA COMISIÓN NACIONAL Y COMISIONES REGIONALES DEL XVIII CENSO NACIONAL DE POBLACIÓN Y VII DE VIVIENDA Y DEJA SIN EFECTO DECRETO Nº158, DE 2010
+Núm. 236.- Santiago, 1 de octubre de 2010.- Visto: Estos antecedentes; lo dispuesto en el decreto supremo Nº 321, de 2009, del Ministerio de Economía, Fomento y Reconstrucción; en los artículos 2º letra c), 18º y 19º de la ley Nº 17.374 ; en la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República, y lo informado por la Directora Nacional de Estadísticas,
+Considerando:
+Que mediante el decreto supremo Nº 321, de 2009 , del Ministerio de Economía, Fomento y Reconstrucción, actualmente denominado Ministerio de Economía, Fomento y Turismo, se ordenó el levantamiento del XVIII Censo Nacional de Población y VII de Vivienda, para todo el país, durante el año 2012;
+Que el levantamiento de los censos referidos constituye el mayor esfuerzo colectivo que pueda hacer el país en el que deben participar, directa o indirectamente, todos sus habitantes;
+Que la Ley Orgánica del Instituto Nacional de Estadísticas encarga a este Servicio la realización de los Censos Oficiales de la República, en cuyo caso todos los organismos de la Administración del Estado y las Fuerzas Armadas y Carabineros están obligados a prestarle toda clase de ayudas y auxilios, trátese de personal, vehículos u otros elementos de que dispongan, y
+Que para un mejor aprovechamiento de los recursos humanos y materiales, se estima altamente conveniente coordinar la acción de las autoridades e instituciones que deban participar en el levantamiento precensal y censal,
+Decreto:
