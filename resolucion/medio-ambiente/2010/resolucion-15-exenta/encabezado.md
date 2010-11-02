@@ -1,0 +1,2 @@
+ANTEPROYECTO DE REVISIÓN NORMA DE EMISIÓN PARA LA INCINERACIÓN Y COINCINERACIÓN
+Por resolución exenta Nº 15, de 19 de octubre de 2010, del Ministerio del Medio Ambiente, se aprobó el Anteproyecto de Revisión de la Norma de Emisión para la Incineración y Coincineración, establecida por el DS Nº 45, de 2007, del Ministerio Secretaría General de la Presidencia, y se ordenó someterlo a consulta pública. La misma resolución ordena publicarlo en extracto que es del tenor siguiente:
