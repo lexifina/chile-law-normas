@@ -1,0 +1,3 @@
+1. Establécese que el régimen que corresponde aplicar a los productos denominados genéricamente "cigarrillos electrónicos", sus respectivos cartridges, componentes y cualquier otro dispositivo que sea formulado sobre la base del principio activo nicotina, es el propio de los productos farmacéuticos.
+2. Los productos mencionados deberán someterse a la regulación propia de los productos farmacéuticos, debiendo presentar los antecedentes que se requieren para obtener el correspondiente registro sanitario, de conformidad a lo señalado en el decreto supremo Nº 1876/1995 del Ministerio de Salud.
+3. La presente resolución entra en vigencia a partir de la fecha de su publicación en el Diario Oficial.
