@@ -1,0 +1,1 @@
+El Ministerio de Relaciones Exteriores no efectuará, a contar del 1º de enero de 2011, la traducción de documentos para actuaciones judiciales distintas a las referidas en el artículo 437 del Código Procesal Penal .
