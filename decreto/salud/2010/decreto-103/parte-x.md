@@ -1,0 +1,3 @@
+1.- Desígnase a Dn. Marcelo Larrondo Calderón, RUN 8.208.552-1, en el cargo de Director del Servicio de Salud Osorno, grado 2 EUS, 60% de Asignación de Alta Dirección Pública, en calidad de titular y por un periodo de tres años, a contar del 13 de septiembre de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 gastos en Personal del Presupuesto del Servicio de Salud Osorno.
