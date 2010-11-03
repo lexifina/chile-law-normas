@@ -1315,9 +1315,7 @@ LEVONORGESTREL Comprimido 0,03 mg
 LEVONORGESTREL Comprimido 0,75 mg
 Alternativa:
 Levonorgestrel Comprimido 1.5 mg
-LEVONORGESTREL +
-ETINILESTRADIOL Comprimido 0,03 mg +
-0,15 mg
+Levonorgestrel + Etinilestradiol comprimido 0,15 mg + 0,03 mg
 MEDROXIPROGESTERONA
 (Acetato) Solución inyectable
 150 mg
@@ -1553,7 +1551,7 @@ SERTRALINA Comprimido 50 mg
 LITIO Carbonato de Comprimido 300 mg
 20.02.02 Ansiolíticos y medicamentos usados en
 trastornos del sueño
-ALPRAZOLAM (b) Comprimido 25 mg
+Alprazolam (b) comprimido 0,25 mg
 Comprimido 0,50 mg
 Solución oral para gotas
 0,5 mg/mL
