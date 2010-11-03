@@ -1,0 +1,2 @@
+1º. Establécese el primer orden de subrogación del cargo de Director del Instituto de Salud Pública de Chile, en caso de ausencia o impedimento del titular, a don Patricio Huenchuñir Gómez, cédula de identidad Nº 9.950.330-0, químico farmacéutico, Jefe (S) de Departamento, grado 3 EUS, del Instituto de Salud Pública de Chile.
+2º. El Director Subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha del presente decreto.
