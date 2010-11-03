@@ -1,0 +1,3 @@
+1.- Desígnase a don Rodrigo Infante Cotroneo, RUN 9.459.711-0, en el cargo de Director del Servicio de Salud Aconcagua, grado 2º EUS y con 70% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de un año, a contar del 21 de agosto de 2010.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Aconcagua.
