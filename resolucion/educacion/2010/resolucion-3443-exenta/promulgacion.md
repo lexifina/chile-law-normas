@@ -1,0 +1,1 @@
+Anótese, notifíquese y comuníquese.- Por orden de la Secretaria Regional Ministerial de Educación, Jessica Molina Carrasco, Jefe Unidad Regional de Subvenciones Secretaría Regional Ministerial de Educación Región de Valparaíso.
