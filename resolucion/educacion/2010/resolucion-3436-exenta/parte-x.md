@@ -1,0 +1,5 @@
+1. Apruébase proceso al Sostenedor, el proceso administrativo por infracción a la Ley de Subvenciones ordenado instruir por resolución exenta Nº 1.779, del 17 de mayo de 2010, de la Unidad de Subvenciones de la Región de Valparaíso, en la Escuela de Lenguaje Cediatrin, RBD: 14817-2, ubicado en calle Manuel Baquedano González 215, Tejas Verdes, comuna de San Antonio, y cuyo Sostenedor es don Gonzalo Requena Donoso, RUT 10.358.877-4.
+2. Aplícase, al Sostenedor del citado establecimiento educacional, por el cargo Único, formulado y confirmado, la sanción de multa ascendente a un 30% (treinta por ciento) de una Unidad de Subvención Educacional (U.S.E) por alumno matriculado, correspondiente a la fecha en que se incurrió la infracción (noviembre de 2009).
+3. Notifíquese la presente resolución, en conformidad con lo prescrito en el artículo 33 del decreto supremo de Educación Nº 8.144, del año 1980.
+4. Señálese, que de acuerdo a lo establecido en el artículo 53 del decreto con fuerza de ley Nº 2 de 1998, del Ministerio de Educación, no procede la presentación de Recurso Apelación.
+5. Cúmplase.
