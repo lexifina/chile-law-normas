@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ATACAMA
+Núm. 415 exento.- Santiago, 26 de octubre de 2010.- Vistos: El ordinario Nº 3.354 del 01.10.2010 del Servicio de Salud Atacama, el decreto exento Nº440 de 2009, Ministerio de Salud, lo dispuesto en el artículo 81º del DFL 29 de 2005 del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, lo señalado en el Nº22 del artículo 1º del DS Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
