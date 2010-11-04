@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Agencia Regional de Desarrollo Productivo de la Araucanía", la que podrá usar también el nombre de "Agencia Regional" o "ARDP de la Araucanía", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de julio, 8 de octubre y 26 de noviembre, todas de 2009, y otorgadas ante el Notario Público de Temuco, don Jorge Elías Tadres Hales.
