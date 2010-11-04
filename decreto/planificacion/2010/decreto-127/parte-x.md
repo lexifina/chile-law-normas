@@ -1,0 +1,4 @@
+1º. Nómbrase, a contar del 16 de septiembre de 2010, a Claudio Storm Quinteros, RUN Nº 9.088.100-0, profesional, en el cargo de Director Ejecutivo del Fondo de Solidaridad e Inversión Social, grado 1Cº de la Escala Única de Sueldos, del Fondo de Solidaridad e Inversión Social.
+2º. Por razones impostergables de buen servicio, la persona nombrada asumirá de inmediato sus funciones, en la fecha antes señalada, sin esperar la total tramitación de este decreto supremo.
+3º. El señor Storm Quinteros tendrá derecho a percibir una asignación de alta dirección pública ascendente a un 90% en conformidad a lo señalado en el decreto supremo Nº 215 del 5 de febrero de 2007 del Ministerio de Hacienda.
+4º. Impútese el gasto que demande este decreto a la Partida 21-02-01, Subtítulo 21, "Gasto de Personal", Ítem 01, personal de planta del presupuesto vigente del Fondo de Solidaridad e Inversión Social.
