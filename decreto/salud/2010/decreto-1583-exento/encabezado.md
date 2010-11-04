@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE UN NUEVO ORDEN DE SUBROGANCIA AL CARGO DE SEREMI DE SALUD REGIÓN DE ARICA Y PARINACOTA
+Núm. 1.583 exento.- Santiago, 26 de octubre de 2010.- Visto: Ord. N° 1.537 de fecha 28 de septiembre de 2010, de la Secretaria Regional Ministerial de Salud Región Arica y Parinacota; lo dispuesto en el artículo 81° del DFL 29/04 que fija el texto refundido, coordinado y sistematizado de la ley 18.834 y lo señalado en el N° I, 22 del artículo 1° del decreto supremo N° 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confiere la Constitución Política de la República de Chile,
+Decreto:
