@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE UN NUEVO ORDEN DE SUBROGANCIA AL CARGO DE SEREMI DE SALUD REGIÓN DE AYSÉN
+Núm. 1.582 exento.- Santiago, 26 de octubre de 2010.- Visto: Ord. Nº 1.280, de fecha 7 de septiembre de 2010, de la SecretarIa Regional Ministerial de Salud de la Región de Aysén, dispuesto en el artículo 81º del DFL 29/05, que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, y lo señalado en el Nº I., 22 del artículo 1º del decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confiere la Constitución Política de la República de Chile,
+Decreto:
