@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Asociación para la Defensa, Protección y Desarrollo de los Derechos de las Víctimas de Delitos", que podrá usar también el nombre de "O.N.G. ADEPROD", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº276, con fecha 14 de junio de 2010, en la Notaría de Temuco de don Héctor Basualto Bustamante.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
