@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- José Antonio Galilea Vidaurre, Ministro de Agricultura.- Jaime Mañalich Muxi, Ministro de Salud.
+Lo que transcribo a usted para su conocimiento.- Saluda atte. a usted, Rodrigo Álvarez Zenteno, Subsecretario de Hacienda.
