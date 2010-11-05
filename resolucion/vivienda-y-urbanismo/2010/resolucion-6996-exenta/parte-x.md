@@ -1,0 +1,3 @@
+Modifícase la resolución exenta N° 7.301, de este Ministerio, de 2008 , en la siguiente forma:
+1. Sustitúyese en la tabla inserta en el Resuelvo 3, en la fila correspondiente a la Región 11, comuna Coyhaique, proyecto Comité Habitacional Tres Lagos, en la columna Total Sub. Localización Habilitación (UF), el guarismo "859" por "421,44" y en esa misma columna, en la última fila, el guarismo "119.714" por "119.276,44".
+2. Sustitúyese en el cuadro inserto en el resuelvo 4°, en la fila correspondiente a Aysén, en la columna Subsidio Localización el guarismo "3.200" por "2.762,44" y en esa misma columna, en la fila correspondiente a Total el guarismo "328.975" por "328.537,44".
