@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "La Casa de Cantabria en Chile", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de enero, 22 de julio y 15 de septiembre, todas de 2010, otorgadas ante los Notarios Públicos de Temuco, don Rodrigo Sanhueza Ríos, suplente del titular, don Juan Antonio Loyola Opazo, la primera, y don Juan Antonio Loyola Opazo, la segunda y la tercera.
