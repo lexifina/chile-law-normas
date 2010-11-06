@@ -1,0 +1,1 @@
+Modifícase el numeral 3º inciso 1º de la Resolución Exenta Nº 999, de 2007 , de esta Subsecretaría de Pesca, que creó el Comité Científico para la Pesquería de Jurel Trachurus murphyi, en el sentido de incorporar al Instituto de Investigación Pesquera del Norte S.A. como miembro del señalado Comité.
