@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 30 de septiembre de 2010, a doña Patricia Teresa Contreras Alvarado, RUN Nº 7.430.082-0, ingeniero comercial, en el cargo de Director Nacional de Contabilidad y Finanzas, Jefe Superior de Servicio, grado 2° de la Escala Única de Sueldos, con residencia en Santiago.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes con cargo a los fondos de la Dirección Nacional de Contabilidad y Finanzas contemplados en la Ley de Presupuesto de 2010.
