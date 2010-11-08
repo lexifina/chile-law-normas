@@ -1,0 +1,1 @@
+Artículo Primero: Delégase, a contar de esta fecha, en doña Magdalena Krebs Kaulen, RUT Nº 7.012.095-K, la participación del Ministro de Educación en el Directorio del Consejo Nacional de la Cultura y las Artes.
