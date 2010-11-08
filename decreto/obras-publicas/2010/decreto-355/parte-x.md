@@ -1,0 +1,4 @@
+1º Desígnase, desde esta fecha, a doña María Isabel Castillo Rojas, R.U.N. Nº 6.383.958-2, Arquitecto, en el cargo de Directora Nacional de Aeropuertos, Jefa Superior de Servicio, grado 2º de la Escala Única de Sueldos, con residencia en Santiago, dependiente del Ministerio de Obras Públicas.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Declárase, que a contar de la fecha de la presente designación, la Sra. Castillo Rojas cesará en la propiedad del cargo de la Planta Profesional, grado 4º E.U.S., que posee en calidad de titular en la Subsecretaría de Obras Públicas.
+4º Páguense las remuneraciones correspondientes con cargo a los fondos de la Dirección Nacional de Aeropuertos contemplados en la Ley de Presupuesto de 2010, a través de la Dirección de Contabilidad y Finanzas.
