@@ -1,0 +1,1 @@
+Déjase sin efecto, el decreto supremo de Justicia Nº 4.283, de fecha 16 de noviembre de 2009, sin tramitar, que concedió y aprobó los estatutos de la entidad denominada "Corporación Municipal de Deporte de Nueva Imperial", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
