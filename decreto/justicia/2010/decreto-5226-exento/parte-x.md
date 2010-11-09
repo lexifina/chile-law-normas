@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Ayuda Niño y Familia", que podrá usar también el nombre de "O.N.G. Coranyfa", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 7.276, con fecha 13 de julio de 2010, en la Notaría de Santiago, de doña María Gloria Acharán Toledo, y la escritura pública de fecha 30 de septiembre de 2010, otorgada ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
