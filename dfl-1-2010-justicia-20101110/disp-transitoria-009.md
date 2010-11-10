@@ -1,0 +1,2 @@
+Artículo noveno.- Auméntase en 100 cupos la dotación máxima de Personal del Programa 02, del Presupuesto de Gendarmería de Chile establecido en la ley N°20.407, de Presupuestos del Sector Público para el año 2010, quedando dicha dotación máxima con un total de 347 cupos.
+Este aumento permitirá el ingreso de hasta igual número de profesionales en calidad de funcionarios a contrata asimilados al grado 16° de la planta correspondiente.
