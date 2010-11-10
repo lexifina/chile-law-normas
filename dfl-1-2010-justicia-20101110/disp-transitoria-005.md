@@ -1,0 +1,1 @@
+Artículo quinto.- Los requisitos establecidos en el artículo 5° del presente decreto con fuerza de ley no serán exigibles a los funcionarios titulares de cargos de la Planta Directivos en servicio a la fecha de publicación de este decreto con fuerza de ley, mientras permanezcan en ellos.

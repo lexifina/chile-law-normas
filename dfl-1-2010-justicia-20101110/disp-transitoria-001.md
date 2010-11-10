@@ -1,0 +1,1 @@
+Artículo primero.- Determínase que la fecha de vigencia de las plantas de personal de oficiales Penitenciarios y de Suboficiales y Gendarmes fijadas en los artículos 1° y 2°, respectivamente, será a contar de la publicación del presente decreto con fuerza de ley.
