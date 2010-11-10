@@ -1,0 +1,1 @@
+Artículo único: Fíjase para el año 2011 el calendario nacional de examinación del programa especial de nivelación básica y media de adultos, para los niveles de Educación Básica y Educación Media, de acuerdo al siguiente cuadro:
