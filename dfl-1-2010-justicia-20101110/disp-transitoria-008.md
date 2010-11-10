@@ -1,0 +1,1 @@
+Artículo octavo.- Fíjase la siguiente dotación máxima de personal de las plantas de Oficiales Penitenciarios y de Suboficiales y Gendarmes para cada uno de los años de vigencia de la ley N°20.426 de conformidad a lo previsto en el artículo primero numeral 1) y en el artículo quinto, ambos transitorios del citado cuerpo legal:
