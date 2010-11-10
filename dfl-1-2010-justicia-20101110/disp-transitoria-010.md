@@ -1,0 +1,1 @@
+Artículo décimo.- Auméntase en 25 cupos, a contar del primer año de vigencia a que se refiere el inciso segundo del artículo quinto transitorio de la ley N°20.426, la dotación máxima de personal del programa 01, del Presupuesto de Gendarmería de Chile.
