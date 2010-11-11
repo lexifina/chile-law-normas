@@ -1,0 +1,4 @@
+DECLARA NORMAS OFICIALES DE LA REPÚBLICA DE CHILE LAS NORMAS TÉCNICAS QUE INDICA
+Santiago, 5 de noviembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 672 exento.- Visto: Lo solicitado por el Instituto Nacional de Normalización por Carta Nº 3010-0344-10, de 16 de agosto de 2010; el Ordinario Nº 7532 de 4 de octubre de 2010, del Jefe del Departamento Comercio Exterior (S) del Ministerio de Economía, Fomento y Turismo; el Ordinario Nº 347, de 18 de octubre de 2010, del Jefe de la División Técnica de Estudio y Fomento Habitacional del Minvu; el Oficio Nº 012691, de 20 de marzo de 2008, de la Contraloría General de la República, por el cual señaló que estos decretos no están afectos al trámite de toma de razón; el artículo 13º, letra c), del DL Nº 1.305 de 1975; y el artículo 3º, incisos quinto y sexto del DFL Nº 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+Decreto:
