@@ -1,4 +1,4 @@
-1.- Modifícase la resolución exenta N° 2.187 (V. y U.), de 2010 , en el siguiente sentido:
+1.- Modifícase la resolución exenta N° 2.187 (V. y U.), de 2010, en el siguiente sentido:
 a) Reemplázase el número 1, referido a las fechas de postulación del llamado, por el siguiente:
 "1.- Llámase a partir del 12 de abril y hasta que se agoten los recursos disponibles en cada región, a postulación extraordinaria para el Programa de Protección del Patrimonio Familiar, conforme a las disposiciones del D.S. Nº 255 (V. y U.), de 2006, y sus modificaciones, y del D.S. N° 332 (V. y U.) de 2000, y sus modificaciones, en las Regiones de Valparaíso, Libertador General Bernardo O'Higgins, del Maule, del Bío Bío, la Araucanía y Metropolitana, para efectuar selecciones mensuales de proyectos que cuenten con Certificado de Calificación. Respecto de los proyectos presentados hasta la selección del mes de junio, éstos deben estar calificados hasta el último día hábil de cada mes, y en las selecciones posteriores, deben estar calificados hasta el día 13 del mes siguiente.".
 b) Sustitúyese el cuadro inserto en el número 3, por el siguiente:
