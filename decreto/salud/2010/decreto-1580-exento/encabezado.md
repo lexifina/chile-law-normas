@@ -1,0 +1,4 @@
+APRUEBA MANUAL DE PROCEDIMIENTOS PARA LA DETECCIÓN Y DIAGNÓSTICO DE LA INFECCIÓN POR VIH
+Núm. 1.580 exento.- Santiago, 20 de octubre de 2010.- Vistos estos antecedentes: Lo dispuesto en el artículo 4º, 7º y 16º, del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud, que fija el texto refundido del decreto ley Nº 2.763 de 1979, y de las leyes Nº 18.933 y Nº 18.469; en el decreto supremo Nº 136 de 2004, del Ministerio de Salud; en el decreto Nº 28 de 2009, del Ministerio de Salud; la resolución Nº 1.600 de 2008, de la Contraloría General de la República, y
+Considerando: - La necesidad de actualizar las normas de procedimientos para la detección y diagnóstico de la infección por VIH, además de incorporar las correcciones efectuadas al texto vigente, vengo en dictar el siguiente
+Decreto:
