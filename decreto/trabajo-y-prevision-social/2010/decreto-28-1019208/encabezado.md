@@ -1,0 +1,8 @@
+CREA COMISIÓN NACIONAL PARA LA SEGURIDAD EN EL TRABAJO
+Núm. 28.- Santiago, 23 de agosto de 2010.- Vistos: Lo dispuesto en el artículo 24 y la facultad que me confiere el artículo 32 Nº 6, en relación con el inciso cuarto del artículo 1º, con el inciso segundo del artículo 5º y con el artículo 19 Nº 16 de la Constitución Política de la República de Chile, y lo establecido en la resolución exenta Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que es necesario hacer una profunda revisión de nuestra legislación laboral y de seguridad en el trabajo y, además, de los reglamentos vigentes, con la finalidad de contar con una visión completa y generar propuestas para crear una cultura del trabajo "digno, sano y seguro";
+Que es necesario contar con propuestas claras que permitan establecer una ética de la responsabilidad en las empresas, las cuales deben recoger las mejores prácticas que existen en otros países del mundo y que permitan mejorar los niveles de cumplimiento de las condiciones de higiene y de seguridad en el trabajo y con ello avanzar en calidad y protección a nuestros/as trabajadores/as;
+Que existen instituciones tanto públicas como privadas que realizan acciones relacionadas con seguridad en el trabajo, por lo que es necesario coordinar dichos esfuerzos, proponiendo reformas y acciones concretas para mejorar su eficacia y la funcionalidad del sistema;
+Que es necesario crear una instancia que haga propuestas para generar mejoras de la normativa y políticas públicas vigentes aplicables a las distintas áreas de la economía, que estén relacionadas con la seguridad en el trabajo,
+Decreto:
