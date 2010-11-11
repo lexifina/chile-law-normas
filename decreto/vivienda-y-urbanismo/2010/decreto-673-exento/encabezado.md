@@ -1,0 +1,4 @@
+DELEGA EN LOS SECRETARIOS REGIONALES MINISTERIALES DE VIVIENDA Y URBANISMO FACULTADES QUE INDICA, PARA FIRMAR POR ORDEN DEL MINISTRO DE VIVIENDA Y URBANISMO
+Santiago, 5 de noviembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 673 exento.- Visto: El inciso final del artículo 41 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, en su texto refundido, coordinado y sistematizado, fijado por el DFL Nº1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000; el DL 1.305, de 1975, que reestructura y regionaliza el Ministerio de la Vivienda y Urbanismo; el DS Nº 255 (V. y U.), de 2006, que reglamenta el Programa de Protección del Patrimonio Familiar; la Resolución Nº 1.600, de la Contraloría General de la República, de 2008, que fija normas sobre exención del trámite de toma de razón,
+Decreto:
