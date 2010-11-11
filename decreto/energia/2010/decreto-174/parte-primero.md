@@ -1,0 +1,2 @@
+Artículo primero: Adjudíquese y otórguese, de conformidad a la Ley N°19.657, la concesión de exploración de energía geotérmica del área denominada "Volcán Tacora", a la empresa Serviland Minergy S.A., R.U.T. 79.892.940-2, ubicada en la comuna de General Lagos, provincia de Parinacota, Región de Arica y Parinacota, cuya extensión y coordenadas UTM referidas al Datum Provisional Sudamericano 1956, Elipsoide de Referencia Internacional de 1924, Huso 19 Sur, son las siguientes:
+"Volcán Tacora": 7.000 hectáreas
