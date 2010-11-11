@@ -1,0 +1,7 @@
+1. Modífícase la resolución exenta N° 4.472 (V. y U.), de 2010 , en el siguiente sentido:
+a) Sustitúyese en el cuadro inserto en el resuelvo número 2, correspondiente al número de postulantes seleccionados por región, las filas correspondientes a la Región Metropolitana y al Total por las siguientes:
+b) Sustitúyese en el cuadro inserto en el resuelvo número 3, correspondiente al monto de Unidades de Fomento comprometidas para el financiamiento de subsidios del Programa de Protección del Patrimonio Familiar, Título II, para la atención de los postulantes damnificados, las filas correspondientes a la Región Metropolitana y al Total por las siguientes:
+c) Sustitúyese en el cuadro inserto en el resuelvo número 4, correspondiente a los recursos disponibles por región, para la selección del mes de junio de 2010, del llamado extraordinario para damnificados ya citado, las filas correspondientes a la Región Metropolitana y al Total por las siguientes:
+2. Modifícase la nómina de postulantes seleccionados correspondiente al mes de junio de 2010, para el otorgamiento de subsidios habitacionales correspondientes al llamado extraordinario del Programa de Protección del Patrimonio Familiar Título II, aprobada por el resuelvo número 2. y anexada a esa, en el siguiente sentido:
+a) Reemplázase los montos asignados en la columna Sub Ind de los siguientes beneficiarios de la Región Metropolitana, por los siguientes:
+b) Elimínase las filas correspondientes a los siguientes postulantes:
