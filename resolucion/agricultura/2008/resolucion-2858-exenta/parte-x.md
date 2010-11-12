@@ -1,5 +1,8 @@
 1. Las semillas de especies de cultivo industrial deberán venir amparadas por un Certificado Fitosanitario emitido por la Organización Nacional de Protección Fitosanitaria del país de origen, en el que consten los siguientes requisitos y declaraciones adicionales:
 Especie Origen Requisito Fitosanitario
+Amaranto
+(Amaranthus México Sin declaraciones
+Hypochondriacus) adicionales
 Camelina
 sativa Estados Unidos Sin declaración adicional
 (Camelina)
