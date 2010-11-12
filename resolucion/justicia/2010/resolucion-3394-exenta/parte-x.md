@@ -1,0 +1,9 @@
+1° Rectifícase la resolución exenta N° 1.997, de fecha 2 de julio de 2010 , en los siguientes puntos:
+a) En el número 1 de la letra B: Materias relativas a Recursos Humanos de dependencia de las Defensorías Regionales, se elimina la frase "o con personal externo", quedando la redacción de dicho numeral como sigue:
+1.- Designar suplentes con personal del mismo servicio, de acuerdo a la glosa presupuestaria respectiva, salvo que se refieran a funcionarios de exclusiva confianza, previa certificación de disponibilidad presupuestaria del Jefe de la Unidad de Recursos Humanos y Desarrollo Organizacional de la Defensoría Penal Pública.
+b) En el número 5 de la letra B: Materias relativas a Recursos Humanos de dependencia de las Defensorías Regionales, se elimina la palabra "Contratar", y para el mejor entendimiento de la norma, se modifica la redacción de dicho numeral de la siguiente manera:
+5.- Prorrogar las contrataciones de funcionarios y reemplazarlos, previa certificación de disponibilidad presupuestaria del Jefe de la Unidad de Recursos Humanos y Desarrollo Organizacional de la Defensoría Penal Pública.
+2° Rectifícase la resolución exenta N° 2.086, de fecha 15 de julio de 2010 , en el siguiente punto:
+En el número 1 de la letra C.2: Materias de competencia respecto de funcionarios que se desempeñan en la Defensoría Nacional, del acápite C: En el Jefe(a) de la Unidad de Recursos Humanos y Desarrollo Organizacional, se elimina la frase "o con personal externo", quedando la redacción de dicho numeral como sigue:
+1.- Designar suplentes con personal del mismo servicio, de acuerdo a la glosa presupuestaria respectiva, salvo que se refieran a funcionarios de exclusiva confianza.
+3° Por razones de buen servicio, la presente resolución producirá sus efectos desde la fecha de su dictación, no siendo necesario esperar su publicación en el Diario Oficial.
