@@ -31,7 +31,7 @@ C.1 Materias de Competencia en el Ámbito Nacional:
 1.- Certificar la disponibilidad de recursos para suplencias, contratación de reemplazos y honorarios.
 2.- Realizar todas las acciones de difusión de los concursos públicos, ya sea de las respectivas convocatorias como de sus bases, como asimismo efectuar las correspondientes publicaciones.
 C.2 Materias de competencia respecto de funcionarios que se desempeñan en la Defensoría Nacional:
-1.- Designar suplentes con personal del mismo servicio o con personal externo, de acuerdo a la glosa respectiva, salvo que se refieran a cargos de exclusiva confianza.
+1.- Designar suplentes con personal del mismo servicio, de acuerdo a la glosa presupuestaria respectiva, salvo que se refieran a funcionarios de exclusiva confianza.
 2.- Autorizar el uso de las licencias médicas, en cualquiera de sus tipos y refrendar los respectivos formularios.
 3.- Firmar y tramitar los formularios de Declaración Individual de Accidentes del Trabajo.
 4.- Firmar certificados de remuneraciones y los que guarden relación con las condiciones laborales del funcionario.
@@ -53,5 +53,5 @@ C.2 Materias de competencia respecto de funcionarios que se desempeñan en la De
 20.- Reconocer el incremento progresivo de días feriados, por años de servicio.
 21.- Autorizar el pago del subsidio que corresponda a las personas contratadas a honorarios, conforme a su contrato, por traslados fuera del lugar en que presta servicios.
 2° Las facultades que se delegan a través de la presente resolución, deberán ser ejercidas respetando rigurosamente el marco presupuestario autorizado y con estricta sujeción a la normativa vigente en materia de administración financiera y presupuestaria, y a las instrucciones que para este efecto se impartan.
-3° Déjese sin efecto, a contar de la dictación del presente acto administrativo, la resolución exenta N° 1.594, de 2 de julio de 2008 , de la Defensoría Nacional, que delega atribuciones en el Director Administrativo Nacional, en el Jefe del Departamento de Administración y Finanzas, en el Jefe del Departamento de Recursos Humanos y Desarrollo Organizacional y en los Defensores Regionales de la Defensoría Penal Pública, y la resolución exenta N°2.710 del 30 de diciembre de 2004 de la Defensoría Nacional y sus modificaciones posteriores, que aprueba el modelo de Gestión Integral de Administración (GIA) en su versión 2.0.
+3° Déjese sin efecto, a contar de la dictación del presente acto administrativo, la resolución exenta N° 1.594, de 2 de julio de 2008, de la Defensoría Nacional, que delega atribuciones en el Director Administrativo Nacional, en el Jefe del Departamento de Administración y Finanzas, en el Jefe del Departamento de Recursos Humanos y Desarrollo Organizacional y en los Defensores Regionales de la Defensoría Penal Pública, y la resolución exenta N°2.710 del 30 de diciembre de 2004 de la Defensoría Nacional y sus modificaciones posteriores, que aprueba el modelo de Gestión Integral de Administración (GIA) en su versión 2.0.
 4° La presente resolución producirá sus efectos desde la fecha de su dictación, no siendo necesario esperar su publicación en el Diario Oficial.
