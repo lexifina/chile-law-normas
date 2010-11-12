@@ -1,0 +1,2 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Deportivo de los Trabajadores del Banco del Desarrollo", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto de Justicia Nº 621, de 8 de mayo de 1992 , en los términos que da testimonio el instrumento protocolizado bajo el Nº 5.938, con fecha 2 de junio de 2010, en la Notaría de Santiago, de doña María Gloria Acharán Toledo.
+2- Remítase copia del presente decreto al Instituto Nacional del Deporte.
