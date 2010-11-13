@@ -1,0 +1,4 @@
+1º Prohíbese, a contar del 29 de octubre de 2010, la circulación de toda clase de vehículos con más de 10 toneladas de peso sobre el puente Juan Pablo II.
+2º Prohíbese a contar del 29 de octubre de 2010, la circulación de toda clase de camiones sobre el puente Juan Pablo II independientemente de su peso bruto vehicular y características.
+3º Prohíbese, a contar del 29 de octubre de 2010, la circulación sobre el puente Juan Pablo II de toda clase de buses medianos y pesados definidos en el artículo 2º del decreto supremo Nº 122 del año 1991 del Ministerio de Transportes y Telecomunicaciones, independiente del tipo de servicio de transporte de pasajeros que realicen.
+4º El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, Inspectores Fiscales y Municipales.
