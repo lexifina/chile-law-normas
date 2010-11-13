@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural y de Las Artes, Nuevo Horizonte, de Paine", con domicilio en la provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de septiembre de 2009, 22 de enero y 13 de septiembre, ambas de 2010, y todas otorgadas ante el Notario Público de Paine, don Luis Absalón Valencia Gumucio.
