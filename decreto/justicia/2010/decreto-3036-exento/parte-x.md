@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Padre Luis Querbes de Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de junio de 2009 y 8 de marzo de 2010, otorgadas ante la Notario Público de Santiago, doña Antonieta Mendoza Escalas.
