@@ -1,0 +1,2 @@
+Por resolución exenta Nº 3.288, de 29 de octubre de 2010, de esta Subsecretaría, autorízase a JAIME ROMÁN ÁLVAREZ ARMIJO para ampliar actividades pesqueras extractivas con la nave "Cazador", en el área marítima de la V Región, por fuera del área de reserva artesanal, con espinel, sobre el recurso hidrobiológico Raya volantín.
+Déjase sin efecto la resolución exenta Nº 446 de 2010, de esta Subsecretaría de Pesca en virtud del contenido de la presente resolución.
