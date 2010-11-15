@@ -1,0 +1,1 @@
+Artículo transitorio.- El Reglamento a que hace referencia el artículo único deberá ser expedido por intermedio del Ministerio de Transportes y Telecomunicaciones, en el plazo de 3 meses desde la publicación de esta ley.".
