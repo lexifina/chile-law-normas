@@ -1,0 +1,2 @@
+1. Califícase de extrema relevancia el proyecto "Los Almendros de Morza", de la comuna de Teno, y asígnase directamente un subsidio adicional por un monto de 40 UF para cada uno de los integrantes del proyecto que se individualizan en la siguiente nómina:
+2. Impútase el monto total de 3.440 UF asignado en el punto 1 de esta resolución, a los recursos dispuestos para el año 2010 para el Programa Fondo Solidario de Vivienda de la Región del Maule.
