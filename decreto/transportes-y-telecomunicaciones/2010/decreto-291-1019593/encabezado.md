@@ -1,0 +1,6 @@
+NOMBRA A DON CLAUDIO PATRICIO SILVA GONZÁLEZ, COMO SECRETARIO REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DEL BÍO BÍO
+Núm. 291.- Santiago, 14 de septiembre de 2010.- Visto: Lo establecido en el artículo 32º Nº 10 de la Constitución Política de la República de Chile; los artículos 4º, 7º, 12º, 13º y 16º del DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; ley Nº 20.407 de Presupuesto para el Sector Público; los artículos 2º, letra k), 61º y 62º del DFL Nº 1/19.175, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional; la resolución Nº 1.600 de 2008, de la Contraloría General de la República, y demás normativa aplicable.
+Considerando:
+1) Que a contar del día 16 de agosto de 2010, se aceptó la renuncia al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Bío Bío.
+2) Que la Intendenta de la Región del Bío Bío, Sra. Jacqueline Van Rysselberghe Herrera, ha propuesto la terna para proveer el referido cargo, a través de oficio reservado Nº 66, de 9 de agosto de 2010.
+Decreto:
