@@ -1,0 +1,1 @@
+Artículo único: Deróguese el artículo segundo del decreto exento Nº 1.348, de 2009, del Ministerio de Educación , pasando el actual artículo tercero a ser el nuevo artículo segundo del citado decreto.
