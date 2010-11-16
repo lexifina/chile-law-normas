@@ -1,1 +1,1 @@
-Artículo segundo: El vehículo señalado precedentemente deberá circular con el disco distintivo establecido en el artículo 3º del decreto ley Nº 799, de 1974.
+Artículo segundo: Reasígnase el vehículo utilizado por la Secretaría Ministerial de Educación de la Región Metropolitana, según se asignó por el artículo primero del decreto exento de Educación Nº 1.017, de 2006, a la Unidad de Currículum y Evaluación del Ministerio de Educación.
