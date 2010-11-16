@@ -1,0 +1,6 @@
+INCORPORACIÓN A LA ORDENANZA SOBRE DERECHOS MUNICIPALES DEL DECRETO ALCALDICIO Nº 1.181 DE FECHA 19 DE DICIEMBRE DE 1997 DE LA COMUNA DE PANQUEHUE
+Núm. 2.330.- Panquehue, 5 de noviembre de 2010.- Vistos: Estos antecedentes; el decreto alcaldicio Nº 1.185, de fecha 19 de diciembre de 1997, memorándum Nº 176 de fecha 27 de septiembre de 2010, de la Dirección de Obras Municipales al Presidente del Concejo Municipal, solicitando realice la presentación al Concejo Municipal de la incorporación a la Ordenanza Municipal el cobro por "Derechos de Participación en Licitaciones Públicas", Acuerdo del Concejo Municipal Nº 192, de acuerdo a Certificado Nº 176 de la Secretaria Municipal. En uso de las facultades y atribuciones que me confiere la ley Nº 18.695 Orgánica Constitucional de Municipalidades y sus modificaciones; lo dispuesto en el decreto alcaldicio Nº 2.458, de fecha 9 de diciembre del año 2008, que nombra Alcalde de la comuna de Panquehue.
+Considerando:
+- La necesidad de compensar, los costos que tiene para la Municipalidad la preparación, presentación y entrega de antecedentes de las licitaciones públicas.
+- Regular, el vacío existente en la ordenanza municipal, sobre el tema de venta de bases y derechos de participación.
+Decreto:
