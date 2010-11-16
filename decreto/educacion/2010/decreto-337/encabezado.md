@@ -1,0 +1,8 @@
+REGLAMENTA EL PROGRAMA DE BECAS DE EDUCACIÓN SUPERIOR, AÑO 2010
+Núm. 337.- Santiago, 26 de agosto de 2010.- Considerando:
+Que la Ley Nº 20.407, de Presupuestos del Sector Público para el año 2010, contempla recursos para becas de educación superior;
+Que el presente programa será regulado por Decreto Supremo del Ministerio de Educación suscrito, además, por el Ministerio de Hacienda;
+Que, a efectos de dar cumplimiento a lo dispuesto en la Ley Nº 20.407 , de Presupuestos del Sector Público para el año 2010, se emitió por parte de esta Secretaría de Estado el Decreto Supremo Nº 476, de 2009, de fecha 28 de diciembre de 2009, el cual no pudo tramitarse y nacer jurídicamente en los términos de la Ley Nº 19.880, dado que el mismo no alcanzó a suscribirse dentro del período de la ex Presidenta de la República, quien a la fecha de emisión del Decreto referido estaba dotada de la potestad pública para emitir reglamentos, conforme a lo prescrito en los artículos 32 N° 2 y 38 de la Constitución Política de la República;
+Que, resulta una obligación de esta Secretaría de Estado dictar el reglamento del epígrafe a efectos de ejecutar el Programa Becas de Educación Superior, Año 2010, por los beneficios que conlleva para el desarrollo de la educación superior, y
+Visto: Lo dispuesto en el artículo 32 Nº 6 y en el artículo 35 de la Constitución Política de la República de Chile; la Ley Nº 19.980; la Ley Nº 20.407, de Presupuestos del Sector Público para el año 2010, glosa 03 de la partida 09-01-30-24-03-200; Resolución Nº 1.600 de la Contraloría General de la República, del año 2008, dicto el siguiente,
+Decreto:
