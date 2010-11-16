@@ -1,1 +1,0 @@
-Artículo tercero: Reasígnase el vehículo utilizado por la Secretaría Ministerial de Educación de la Región Metropolitana, según se asignó por el artículo primero del decreto exento de Educación Nº 1.017, de 2006, a la Unidad de Currículum y Evaluación del Ministerio de Educación.
