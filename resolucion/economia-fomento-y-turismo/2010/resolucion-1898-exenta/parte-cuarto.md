@@ -1,0 +1,1 @@
+Artículo cuarto: Por disposición del artículo 86 de la Ley General de Pesca y Acuicultura, lo dispuesto en la presente resolución se sancionará conforme a las disposiciones del Título IX de esa ley, en relación al artículo 77 del Reglamento sobre Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas.
