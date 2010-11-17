@@ -1,4 +1,4 @@
-Artículo tercero: Los titulares de los centros de cultivo ubicados en las subzonas que se indican en el presente artículo, deberán cumplir con períodos de descanso coordinado durante un plazo de 3 meses.
+Artículo tercero: Los titulares de los centros de cultivo ubicados en las subzonas que se indican en el presente artículo, deberán cumplir con períodos de descanso coordinado durante un plazo de 3 meses. Por su parte los centros de acopio de peces deberán cumplir con periodos de descanso coordinado durante el último mes del trimestre mencionado. Los ejemplares que ingresen al centro de acopio deberán estar en buen estado de salud, lo cual debe ser acreditado en base a un certificado de salud para transporte de peces vivos emitido por un médico veterinario.
 Durante dicho período estará prohibido el ingreso y mantención de especies en los centros de cultivo integrantes del área.
 Los titulares de los centros de cultivos integrantes del área de manejo sanitario, deberán informar por escrito al Servicio todas las operaciones de desinfección y traslado de estructuras, embarcaciones, alimentos y cualquier otro elemento que haya estado presente en el centro de cultivo con ocasión de la engorda y cosecha de peces. Esta información debe ser enviada con al menos 48 horas de anticipación a la realización de la operación.
 Los períodos de descanso por área de manejo sanitario serán los siguientes:
@@ -25,7 +25,7 @@ XI 18A Mayo-Julio 2009
 XI 18B Enero-Marzo 2010
 XI 18C Agosto-Octubre 2010
 XI 18D Octubre-Diciembre 2009
-XI 19A Junio-Agosto 2010
+XI 19A Julio 2010 - Septiembre 2010
 XI 19B Marzo-Mayo 2009
 XI 19C Julio-Septiembre 2009
 XI 20 Julio-Septiembre 2009
@@ -34,14 +34,14 @@ XI 21B Julio-Septiembre 2010
 XI 21C Diciembre 2009-Febrero 2010
 XI 22A Abril-Junio 2010
 XI 22B Mayo-Julio 2009
-XI 22C Enero-Marzo 2011
+XI 22C Octubre 2011 - Diciembre 2011
 XI 22D Junio-Agosto 2010
-XI 23A Enero-Marzo 2011
+XI 23A Febrero 2011 - Abril 2011
 XI 23B Mayo-Julio 2010
 XI 23C Enero-Marzo 2011
-XI 24 Octubre-Diciembre 2009
-XI 25 Julio-Septiembre 2012
-XI 27 Febrero-Abril 2009
+XI 24 Julio 2011 - Septiembre 2011
+XI 25 Octubre 2013 - Diciembre 2013
+XI 27 Agosto 2011 - Octubre 2011
 XI 28A Enero-Marzo 2012
 XI 28B Enero-Marzo 2011
 XI 29 Diciembre-Febrero 2010
