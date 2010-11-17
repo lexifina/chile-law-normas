@@ -1,0 +1,4 @@
+1. Prohíbase la circulación por un período de 60 días de todo tipo de vehículo motorizado en la ruta K-22 entre ruta J-60 y cruce longitudinal (Villa Prat - Curepto) por trabajos de reparación del Puente Lautaro.
+2. La empresa a cargo de la ejecución de obras, será responsable de mantener en buen estado los caminos alternativos, garantizando el tránsito de todo tipo de vehículos por ellos, debiendo además, instalar y mantener la señalización de tránsito, de acuerdo a la propuesta presentada. Al mismo tiempo, deberá habilitar una pasarela peatonal, adoptando las medidas de seguridad apropiadas, a través de la cual se podrán implementar transbordos en los extremos del Puente.
+3. Carabineros de Chile e Inspectores Fiscales y Municipales fiscalizarán el cumplimiento de la presente resolución.
+4. Por razones impostergables de buen servicio, la presente resolución entrará en vigencia a contar del día martes 26 de octubre de 2010.
