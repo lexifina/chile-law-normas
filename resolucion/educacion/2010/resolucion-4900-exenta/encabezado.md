@@ -1,0 +1,6 @@
+DETERMINA EL USO DE LOS RECURSOS PARA EL FONDO ESPECIAL DE APOYO AL FORTALECIMIENTO INSTITUCIONAL DE LOS CENTROS DE FORMACIÓN TÉCNICA Y LOS INSTITUTOS PROFESIONALES PARA CONTRIBUIR A SU ACREDITACIÓN EL AÑO 2010
+Núm. 4.900 exenta.- Santiago, 2 de noviembre de 2010.- Considerando:
+1º. Que, la Ley Nº 20.407 de 2009, de Presupuestos del Sector Público para el año 2010, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 202 y Subtítulo 33, Ítem 03, Asignación 035, Glosa 04, consigna recursos para el Programa Fondo de Desarrollo Institucional y Fondo de Desarrollo Institucional - Infraestructura para la Educación Superior y señala los ítems que lo conforman los que, en su conjunto, ascienden a M$24.156.639.-;
+2º. Que la letra d) de tal glosa dispone "Incluye d) $507.500 miles para un fondo especial de apoyo al fortalecimiento institucional de los centros de formación técnica y los institutos profesionales, para contribuir a su acreditación. Mediante resolución del Ministerio de Educación, visada por la Dirección de Presupuestos, se determinará el uso de estos recursos."
+3º. Que a efectos de determinar el uso de los recursos señalados, se hace necesario dictar el presente acto administrativo.
+Resuelvo
