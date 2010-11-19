@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Processa Vida", que podrá usar también el nombre de "O.N.G. Processa Vida", con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 14, con fecha 7 de enero de 2010, en la Notaría de Villarrica, de don Daniel V. Mondaca Pedrero, y la escritura pública de fecha 23 de agosto de 2010, otorgada ante el Notario Público de Villarrica, don Francisco Javier Muñoz Flores.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
