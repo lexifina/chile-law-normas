@@ -1,0 +1,3 @@
+AMPLÍA LISTA DE PERITOS PARA LA II REGIÓN DE ANTOFAGASTA
+Núm. 925 exento.- Santiago, 29 de octubre de 2010.- Vistos: Estos antecedentes; el inciso segundo del artículo 4º del Decreto Ley Nº 2.186, de 1978, modificado por el artículo único de la Ley Nº 18.932; el Decreto supremo de Hacienda Nº 692, de 1978; el Nº 20 del numeral VI del artículo primero del Decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; la Resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, de esa Contraloría General; el Of. Ord. Nº 909, de 8 de octubre de 2010, del señor Intendente de la II Región de Antofagasta.
+Decreto:
