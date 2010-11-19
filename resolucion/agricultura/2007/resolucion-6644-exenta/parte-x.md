@@ -1,1 +1,0 @@
-Compleméntese la resolución de este Servicio Nº3.772 de 2005, en el sentido de establecer que se entienden incorporados al "Programa de Planteles Animales Bajo Certificación Oficial PABCO", todos aquellos planteles que a la fecha de publicación de esa última resolución se encontraban ingresados al "Programa de Planteles de Especies Animales bajo Control Sanitario Oficial".
