@@ -1,7 +1,0 @@
-1. Apruébese el Programa de Planteles de Animales Bajo Certificación Oficial, a cargo de la División de Protección Pecuaria del Servicio Agrícola y Ganadero, el que tendrá expresión nacional.
-2. El Servicio Agrícola y Ganadero definirá las especies a las cuales se les aplicará este programa y cuya ejecución estará normada en los documentos específicos para cada una de estas.
-3. En los documentos estará especificado el procedimiento y requisitos para el ingreso y mantención en el programa, las evaluaciones y sanciones, así como las exigencias que debe cumplir el plantel en relación a las instalaciones, los animales y sus registros.
-4. El Programa de Planteles de Animales Bajo Certificación Oficial, Pabco, es un programa voluntario de nivel nacional, sin embargo, en el caso de las exportaciones de animales, productos y subproductos, para poder certificar el cumplimiento de las exigencias del país de destino, este programa es obligatorio.
-5. El ingreso y la eliminación de los planteles del programa será mediante resolución regional del Servicio Agrícola y Ganadero.
-6. El Servicio Agrícola y Ganadero podrá eliminar del programa a los planteles que no cumplan las exigencias establecidas en los documentos, sin perjuicio de las acciones legales que correspondiera aplicar, en el caso de faltas a la legislación sanitaria existente.
-7. Derógase la resolución exenta Nº 2.231, de fecha 22 de julio de 1998.
