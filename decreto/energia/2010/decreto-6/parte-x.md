@@ -1,0 +1,3 @@
+1º Acéptase, a contar del 1 de septiembre de 2010, la renuncia al cargo de Superintendenta de Electricidad y Combustibles, presentada por doña Patricia Chotzen Gutiérrez, cédula nacional de identidad Nº 6.377.939-3, grado 1º E.F., de la planta de ese servicio.
+2º Déjase establecido que doña Patricia Chotzen Gutiérrez se encuentra sometida a sumario administrativo, por lo que de conformidad a lo establecido en el artículo 147 del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo, dicho procedimiento deberá continuarse hasta su normal término, anotándose en su hoja de vida la eventual sanción que el mérito del sumario
+determine.
