@@ -1,0 +1,1 @@
+Artículo único: Desígnase como subrogante para el cargo de Ministra Directora del Servicio Nacional de la Mujer, durante el período comprendido entre el 27 de septiembre de 2010 y el 1 de octubre de 2010, ambas fechas inclusive, a: D. Felipe Kast Sommerhoff, cédula nacional de identidad número 10.951.413-6.
