@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE UN NUEVO ORDEN DE SUBROGANCIA AL CARGO DE SEREMI DE SALUD REGIÓN DE TARAPACÁ
+Núm. 1.664 exento.- Santiago, 10 de noviembre de 2010.- Visto: Ord. Nº 1.601 de fecha 4 de octubre de 2010 de la Secretaria Regional Ministerial de Salud Región Tarapacá; lo dispuesto en el artículo 81º del DFL 29/04 que fija el texto refundido, coordinado y sistematizado de la Ley 18.834 y lo señalado en el Nº I, 22 del artículo 1º del decreto supremo Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confiere la Constitución Política de la República de Chile:
+Decreto:
