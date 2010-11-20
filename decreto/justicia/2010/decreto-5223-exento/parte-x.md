@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación la Casa de la Sabiduría", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de octubre de 2009, 29 de enero y 13 de julio, ambas de 2010, otorgadas ante los notarios públicos de Santiago don Félix Jara Cadot, la primera y la segunda, y don Eduardo Avello Concha, la tercera.
