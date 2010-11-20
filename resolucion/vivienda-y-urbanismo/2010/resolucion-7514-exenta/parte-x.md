@@ -1,0 +1,1 @@
+Establécese que podrá aplicarse el subsidio regulado por el Capítulo III del DS Nº 174 (V. y U.), de 2005, a viviendas rurales emplazadas en área urbana de la localidad de Puerto Cisnes, de más de 2.500 habitantes, de la Región de Aysén.
