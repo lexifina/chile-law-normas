@@ -1,0 +1,2 @@
+Disposiciones transitorias
+Artículo único. Los ingenieros o peritos que hubieren realizado operaciones de mensura, aplicando íntegramente equipos GPS, y que a la época de entrada en vigencia del presente decreto se encontraren en estado de revisión por parte del Servicio, para efectos del artículo 79 del Código de Minería, podrán acompañar las fotografías y la declaración a que hace referencia el inciso tercero del artículo 33 bis, con el objeto que el Servicio pueda dar fe de su correcta ejecución.
