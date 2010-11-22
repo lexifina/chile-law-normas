@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE LITERATURA 2010 A DOÑA ISABEL ANGÉLICA ALLENDE LLONA
+Núm. 396.- Santiago, 4 de octubre de 2010.- Visto: Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia; ley Nº 19.169 sobre Premios Nacionales; ley N° 20.407 de Presupuestos del Sector Público para el año 2010; resolución Nº 1.600, de 2008, de la Contraloría General de la República y acta de sesión del jurado de 2 de septiembre de 2010,
+Decreto:
