@@ -1,0 +1,12 @@
+LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA PROYECTOS DE CONSTRUCCIÓN DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA EN SU CAPÍTULO PRIMERO PARA LA REGIÓN DE ARICA Y PARINACOTA
+Santiago, 18 de noviembre de 2010.- Hoy se resolvió lo que sigue:
+Núm. 7.615 exenta.- Vistos:
+a) El DS Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda, y en especial lo señalado en su artículo 34;
+b) La resolución exenta Nº 8.820, de fecha 10 de diciembre de 2009, y sus modificaciones, del Ministerio de Vivienda y Urbanismo, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2010 y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 174 (V. y U.), de 2005;
+c) La resolución 4.634 (V. y U.), de 2010, que llama a concurso en condiciones especiales para proyectos de construcción del programa Fondo Solidario de Vivienda, en su Capítulo Primero, para la Región de Arica y Parinacota;
+d) La resolución Nº 533 (V. y U.), de 1997, y sus modificaciones, que fija procedimiento para la prestación de servicios de asistencia técnica a programas que indica, y
+Considerando:
+a) Que a causa de la contaminación por polimetales acontecida en la ciudad de Arica, se señaló un perímetro descrito en el Programa Maestro de intervención en Zonas con Presencia de Polimetales en Arica, elaborado en conjunto por el Ministerio de Salud, Ministerio de Vivienda y Urbanismo, Ministerio de Educación, Ministerio de Planificación, Ministerio de Hacienda, CONAMA y Gobierno Regional de Arica y Parinacota, en el mes de septiembre de 2009.
+b) Que en relación a los resultados obtenidos en diversos estudios, en especial Agriquem I, las zonas denominadas como Cerro Chuño, que comprende a las Villas Los Laureles, El Amanecer y El Solar; denominadas en sus permisos de construcción como Cerro Chuño I, II, III, III segunda etapa, IV, V y VII, se encuentran dentro de los márgenes de mayor contaminación por polimetales, siendo coincidente a su vez con un alto grado de vulnerabilidad en las familias de dichos sectores, por lo que se hace urgente entregar una nueva solución habitacional para ellas; y
+c) Que para operar en un plan de erradicación, necesariamente se fijará una estrategia territorial respecto a las familias y el orden en que abandonan la zona contaminada, dicto la siguiente,
+Resolución:
