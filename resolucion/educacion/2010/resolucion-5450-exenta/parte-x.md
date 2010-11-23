@@ -1,0 +1,1 @@
+Por la presente se han aprobado planes y programas especiales de estudio de 1º a 4º año de Educación Media, al Instituto Miguel León Prado, comuna de San Miguel, provincia de Santiago, Región Metropolitana.
