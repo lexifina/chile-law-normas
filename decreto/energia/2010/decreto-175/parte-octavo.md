@@ -1,0 +1,1 @@
+Artículo octavo: Atendido lo dispuesto en el artículo segundo transitorio de la Ley Nº 20.402, que crea el Ministerio de Energía, déjese sin efecto el decreto supremo Nº 20, de 29 de enero de 2010, del Ministerio de Minería, sin tramitar.
