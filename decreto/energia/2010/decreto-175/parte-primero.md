@@ -1,0 +1,2 @@
+Artículo primero: Adjudíquese y otórguese, de conformidad a la Ley Nº 19.657, la concesión de exploración de energía geotérmica denominada "Aucán I" a la empresa Polaris Energy Chile Ltda., RUT 76.043.854-5, ubicada en las comunas de Pica, Calama y Ollagüe, provincias del Tamarugal y de El Loa, Primera Región de Tarapacá y Segunda Región de Antofagasta, cuya extensión y coordenadas UTM referidas al Datum Provisional Sudamericano 1956, Elipsoide de Referencia Internacional de 1924, Huso 19 Sur, son las siguientes:
+"Aucán I": 30.800 hectáreas
