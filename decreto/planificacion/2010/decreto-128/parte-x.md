@@ -1,0 +1,4 @@
+1º. Nómbrase, a contar del 1 de septiembre de 2010, a doña María Ximena Rivas Asenjo, RUN Nº9.092.983-6, profesional, en el cargo de Director Nacional del Servicio Nacional de la Discapacidad, cargo de primer nivel jerárquico.
+2º. Por razones impostergables de buen servicio, la persona nombrada asumirá de inmediato sus funciones, en la fecha antes señalada, sin esperar la total tramitación de este decreto supremo.
+3º. La señora Rivas Asenjo tendrá derecho a percibir una asignación de alta dirección pública ascendente a un 55% en conformidad a lo señalado en el decreto supremo Nº 213, del 5 de febrero de 2007, del Ministerio de Hacienda.
+4º. Impútese el gasto que demande este decreto a la Partida 21-07-01, Subtítulo 21, "Gasto de Personal", del presupuesto vigente del Servicio Nacional de la Discapacidad, antes el Fondo Nacional de la Discapacidad.
