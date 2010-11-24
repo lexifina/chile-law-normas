@@ -1,0 +1,4 @@
+DEJA SIN EFECTO DECRETO Nº 445 EXENTO, DE 2010. ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA A CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN
+Núm. 1.032 exento.- Santiago, 24 de septiembre de 2010.- Visto: Los artículos Nºs. 1, 2, 3 y 6 del Decreto Ley Nº 799, de 1974, del Ministerio del Interior; el Decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la Resolución Nº 1.600, de 2008, de la Contraloría General de la República; el Oficio circular Nº 26, de 2003, de los Ministros de Hacienda e Interior, y el Oficio Nº 010043, de fecha 16 de septiembre de 2010, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
+Considerando: Que la Corporación de Fomento de la Producción ha procedido a dar de baja parte de la dotación de los vehículos contemplada en el Decreto exento Nº 445, de 2010, del Ministerio de Economía, Fomento y Turismo.
+Decreto:
