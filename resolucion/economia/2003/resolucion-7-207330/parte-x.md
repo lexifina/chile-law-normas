@@ -1,2 +1,0 @@
-Por resolución Nº 7, de 8 de enero de 2003, de esta Subsecretaría, autorízase a TOMAS HUGO QUEZADA BERNAL para ampliar las actividades pesqueras extractivas con la nave "Tío Tomás", en orden a realizar actividades pesqueras con la nave individualizada precedentemente, con las artes de pesca y en el área marítima que se indica, sobre los siguientes recursos hidrobiológicos:
-a) En el litoral de la I a III Regiones, por fuera del área de reserva artesanal con espinel. Reineta; b) Litoral de la V Región, por fuera del área de reserva artesanal con espinel: Reineta y Raya.
