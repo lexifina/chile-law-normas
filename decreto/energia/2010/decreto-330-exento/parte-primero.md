@@ -1,0 +1,2 @@
+Artículo primero: Aclárase que el tenor del artículo 9 del decreto supremo Nº192, de fecha 13 de julio de 2009 , tomado razón por la Contraloría General de la República con fecha 23 de octubre de 2009, es el siguiente:
+"Artículo 9º.- El plazo para la iniciación de los trabajos será dentro de los noventa días siguientes a la reducción a escritura pública del decreto de concesión. El plazo total de construcción, montaje y puesta en servicio se estima en 28 meses, y se realizará en una sola etapa".
