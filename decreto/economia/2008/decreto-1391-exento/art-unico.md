@@ -1,23 +1,22 @@
 Artículo único: Reemplácese el numeral 3º del decreto exento Nº 1.312 de fecha 30 de agosto de 2007 por el siguiente:
-3º Asígnase para uso privativo del Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras el vehículo más abajo indicado, de propiedad de la Vicepresidencia Ejecutiva del Comité de Inversiones Extranjeras:
-Tipo de vehículo : Automóvil
-Marca : Hyundai
-Modelo : Sonata NF GLS 2400 cc auto.
-4x2
-Nº de motor : 4KC7547978
-Nº de chassis : KMHEU41CP7A366307
-Color : Gris
-Año : 2007
-Placa única : MZ.8062-1
-Asignado : Liliana Marta Macchiavello
-Martini, RUT 9.252.170-8
-Vicepresidente Ejecutivo.
-Comité de Inversiones
-Extranjeras.
-Domicilio particular : La Brabanzón 2838,
-Departamento 902,
-Providencia.
+"3º Asígnase para uso privado del Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras el vehículo más abajo indicado, de propiedad de la Vicepresidencia Ejecutiva del Comité de Inversiones Extranjeras.
+Tipo de vehículo Automóvil
+Marca Hyundai
+Modelo Sonata NF GLS 2.400 cc auto 4x2
+Nº de motor G4KC7547978
+Nº de chasisº KMHEU4ICP7A366307
+Color Gris
+Año 2007
+Placa Única MZ.8062-1
+Asignado Matías Mori Arellano
+Rol Único Tributario 10.371.184-3
+Cargo Vicepresidente Ejecutivo del
+Comité de Inversiones Extranjeras
+Domicilio particular Gertrudis Echeñique Nº 349, Depto.
+E., Las Condes
 Estacionamiento
-Institucional : Agustinas 1476, Santiago
-Centro.
-Chofer Sr. Johnny Mauricio Bastías Barahona, RUT 12.048.535-0, domiciliado en calle Gabriela Mistral 9184, Lo Espejo.
+institucional Ahumada Nº 11, estacionamiento Nº 3
+Conductor Sr. Johnny Mauricio Bastías Barahona
+Rol Único Tributario 12.048.535-0
+Domiciliado Joaquín Edwards Bello Nº 9167, Lo
+Espejo
