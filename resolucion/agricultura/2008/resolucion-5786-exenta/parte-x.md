@@ -64,12 +64,14 @@ entrada que cumple con lo establecido
 por las autoridades sanitarias del
 país, durante la cual han sido
 sometidos con resultados negativos a
-las pruebas diagnósticas de rutina que
-se efectúan en el Centro. Para el caso
-de Diarrea Viral Bovina, han sido
+las pruebas diagnósticas de rutina
+que se efectúan en el Centro. Para el
+caso de Diarrea Viral Bovina, han sido
 sometidos a una prueba de ELISA de
-captura de antígeno para dicha
-enfermedad.
+captura de antígeno o prueba de
+Inmunoperoxidasa Indirecta o prueba
+combinada de RT-PCR/ELISA antígeno o
+prueba de Inmunohistoquímica.
 1.2.3 DE LOS ANIMALES RESIDENTES
 a) Cumple con los requisitos descritos en
 el punto 1.2.2 que dice relación con la
