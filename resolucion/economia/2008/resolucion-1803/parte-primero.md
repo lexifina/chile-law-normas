@@ -1,1 +1,0 @@
-Artículo primero: Establécense provisionalmente, las siguientes medidas alternativas y adicionales de protección y control para evitar la introducción de enfermedades de alto riesgo a través de las ovas de especies salmónidas.
