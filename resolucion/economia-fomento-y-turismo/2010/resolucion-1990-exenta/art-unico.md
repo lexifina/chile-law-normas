@@ -1,0 +1,1 @@
+Artículo único: Déjase sin efecto la resolución exenta Nº 1.803, de fecha 11 de julio de 2008 , del Servicio Nacional de Pesca, publicada en el Diario Oficial de 21 de julio de 2008, conforme lo expresado en el considerando de la presente resolución.
