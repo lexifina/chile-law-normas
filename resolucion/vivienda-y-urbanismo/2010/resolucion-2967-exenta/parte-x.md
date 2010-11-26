@@ -99,12 +99,13 @@ su subsidio, la que podrá ser distinta
 de la región donde resultaron
 damnificados o en la cual están postulando.
 5. Los recursos involucrados para la selección de las personas que postulen al llamado dispuesto por esta Resolución, serán los siguientes:
-Región Recursos (UF)
+Región Recursos
+(UF)
 Valparaíso 215.903
 L.B. O'Higgins 581.502
 Maule 1.083.529
 Bío Bío 1.048.841
-Araucanía 63.209
-Metropolitana 500.127
+Araucanía 69.363
+Metropolitana 542.767
 El número de postulantes seleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior.
 6. Mediante Resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de postulantes seleccionados. La difusión de dichas nóminas podrá realizarse en un diario de circulación regional o nacional u otro medio de comunicación pública.
