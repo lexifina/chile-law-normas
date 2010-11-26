@@ -1,0 +1,1 @@
+Reemplázase el cuadro inserto en el resuelvo 2 de la Resolución Exenta N°1.019 (V. y U.), de 2009 , que llama a postulación nacional del Programa de Protección del Patrimonio Familiar, para el año 2009, por el siguiente:
