@@ -1,0 +1,1 @@
+Artículo segundo.- Las modificaciones dispuestas en el artículo primero, así como el texto refundido que se fija en el artículo tercero, comenzarán a regir a contar de la publicación de la presente norma en el Diario Oficial.

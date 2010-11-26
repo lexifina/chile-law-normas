@@ -1,0 +1,1 @@
+Tercero La Subsecretaría publicará la modificación correspondiente al o a los anexos del STI que sean necesarios, a más tardar dentro de 60 días después de la entrada en vigencia de esta Resolución y 180 días después, las concesionarias iniciarán la entrega de la información solicitada según los procedimientos que se establezcan en el STI.
