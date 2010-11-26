@@ -1,0 +1,1 @@
+Segundo Para efectos de la entrega del protocolo al que se refiere el artículo 5°, actualizado en los términos previstos en la presente norma, las concesionarias tendrán un plazo de 120 días, contado desde la publicación de la presente norma en el Diario Oficial.

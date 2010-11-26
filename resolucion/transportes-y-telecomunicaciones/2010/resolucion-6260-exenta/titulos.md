@@ -1,0 +1,1 @@
+Artículo tercero.- Atendido lo dispuesto en los artículos anteriores, fíjese como texto refundido de la Resolución Exenta N° 1.490, de 2006 , de la Subsecretaría de Telecomunicaciones, que fija Norma de Calidad para el Servicio Público de Telefonía Móvil, el siguiente: Fíjase la siguiente Norma de Calidad para la operación del Servicio Público de Telefonía Móvil.
