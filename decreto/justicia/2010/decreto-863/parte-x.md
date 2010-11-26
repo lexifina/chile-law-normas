@@ -1,0 +1,1 @@
+Exclúyase a don Víctor Alejandro Rathgeb Tamm, RUT Nº 9.509.046-K, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante Decreto de Justicia Nº 545, del 6 de junio de 2002 , publicado en el Diario Oficial el 20 de julio de 2002.
