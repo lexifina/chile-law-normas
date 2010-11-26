@@ -1,0 +1,1 @@
+Primero Una vez publicada esta norma en el Diario Oficial, la Subsecretaría publicará en su sitio web, dentro del plazo de 90 días, los mapas georeferenciados a que se refiere el artículo 7°, los que serán actualizados semestralmente.
