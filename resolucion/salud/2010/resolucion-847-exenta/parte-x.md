@@ -1,0 +1,4 @@
+1º.- Modifícase el primer numeral de la resolución exenta Nº 207, de 21 de abril de 2009 , en el sentido de incorporar el siguiente producto farmacéutico a su listado:
+. Midazolam Solución Inyectable 5 mg / 1 Ml
+2º.- Déjese establecido que, de acuerdo al párrafo segundo del tercer numeral de la resolución exenta aludida precedentemente, para el expendio de este producto deberá cumplirse con la condición de venta autorizada para su entrega en farmacias, es decir, venta bajo receta médica retenida; cumpliendo además con todos los controles asociados a su distribución y dispensación, establecidos en el decreto supremo Nº 405/1983 y que en ningún caso le será aplicable su párrafo siguiente.
+3º.- Corresponderá al Instituto de Salud Pública y las Secretarías Regionales Ministeriales de Salud la difusión de esta resolución a las entidades que regulen del área farmacéutica.
