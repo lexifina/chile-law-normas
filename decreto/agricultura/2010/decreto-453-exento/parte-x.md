@@ -1,0 +1,4 @@
+1.- Autorízase la circulación del vehículo, propiedad del Instituto de Desarrollo Agropecuario, en la Dirección Regional de la XIII Región o Región Metropolitana de Santiago, en días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo, en las labores del Instituto de Desarrollo Agropecuario.
+2.- Sustitúyese la letra m) del decreto Nº 392 de 2009, del Ministerio de Agricultura , por la siguiente:
+"m) Camioneta Chevrolet modelo Luv D-Max 3.0, doble cabina, año 2009, Nº de motor 646479, color plateado, inscripción Registro Nacional de Vehículos Motorizados BYPS.16-6, Inventario 4-509-1, se destina a la Dirección de la XIII Región del Instituto de Desarrollo Agropecuario".
+3.- En lo no modificado del decreto Nº 392 de 2009, del Ministerio de Agricultura, se mantiene su vigencia.
