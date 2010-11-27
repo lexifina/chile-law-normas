@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Apegos", que podrá usar también el nombre de "O.N.G. Apegos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Repertorio Nº 3.050/2010, con fecha 5 de febrero de 2010, en la Notaría de Santiago de don Félix Jara Cadot, bajo la suplencia de doña Fabiola Andrea Salinas Peña, y la escritura pública de fecha 5 de julio de 2010, otorgada ante el Notario Público Titular de la citada Notaría.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
