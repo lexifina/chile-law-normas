@@ -1,4 +1,0 @@
-APRUEBA ARSENAL FARMACOLOGICO BASICO DE LAS POSTAS RURALES DE SALUD
-Núm. 1.168 exenta.- Santiago, 7 de octubre de 1994.- Visto: la necesidad de determinar la naturaleza de los productos farmacéuticos que deben estar disponibles para la atención de salud que se otorga en las Postas Rurales de Salud del Sistema Nacional de Servicios de Salud, que constituyen el nivel primario de atención; teniendo presente lo dispuesto en el N° 2, párrafo 2.1., de la Resolución N° 1.717, de 1985, del Ministerio de Salud, que determina, entre otros aspectos, que estos medicamentos serán gratuitos en la atención que se proporcione en las Postas Rurales de Salud; y en uso de las facultades normativas que me confieren los artículos 6°, en relación con el 4°, letra b), ambos del Decreto Ley N° 2.763, de 1979,
-dicto la siguiente:
-Resolución:
