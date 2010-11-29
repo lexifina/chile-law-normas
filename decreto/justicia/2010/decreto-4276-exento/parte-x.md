@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Chilena de Personas con VIH-Sida", que podrá usar también el nombre de "O.N.G. Red Chilena de Personas con VIH-Sida Viviendo en Positivo", con domicilio en la Provincia de Valdivia, Décima Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 717-2010, con fecha 26 de marzo de 2010, otorgado ante la Notario Público de Valdivia, doña María Inés Morales Guarda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
