@@ -1,0 +1,11 @@
+1 . Modifíquese la resolución exenta 564 de fecha 27 de abril de 2009 , de acuerdo a como se señala a continuación.
+2. Establécese como nueva área regulada por la detección en la Región de Valparaíso para la plaga Lobesia botrana en la Región de Valparaíso, esta área está definida por 8 polígonos.
+3.- El polígono N° 1 incorpora parcialmente las comunas de Puchuncaví y Quintero. El polígono N° 1 está determinado por 51 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+4.- El polígono N° 2 involucra parcialmente a las comunas de Nogales, La Calera, La Cruz e Hijuelas. El polígono N° 2 está determinado por 38 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+5. El polígono N° 3 involucra parcialmente a las comunas de Quillota, Limache y Olmué. El polígono N° 3 está determinado por 64 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+6. El polígono N° 4 involucra a la comuna de Casablanca. El polígono N°4 está determinado por 68 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+7. El polígono N° 5 involucra parcialmente a las comunas de Algarrobo, El Quisco, El Tabo, Cartagena, San Antonio y Santo Domingo. El polígono N° 5 está determinado por 51 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+8. El polígono N° 6 involucra a la comuna de Viña del Mar. El polígono N° 6 está determinado por 38 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+9. El polígono N° 7 involucra a la comuna de Catemu. El polígono N° 7 está determinado por 21 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+10. El polígono N° 8 involucra parcialmente a las comunas de Putaendo, San Felipe, Santa María, Panquehue, Rinconada, Calle Larga, Los Andes y San Esteban. El polígono N° 8 está determinado por 63 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
+11. Aplíquense las regulaciones cuarentenarias y medidas fitosanitarias establecidas en la resolución Nº 2.109, de 24 de abril de 2008, en forma inmediata, a las áreas definidas en la presente resolución.
