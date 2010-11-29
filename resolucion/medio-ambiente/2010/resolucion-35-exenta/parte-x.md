@@ -1,0 +1,14 @@
+1. Dar inicio al séptimo proceso de clasificación de especies, de acuerdo a lo dispuesto en el artículo 20 del Reglamento para la Clasificación de Especies Silvestres, contenido en el Decreto Supremo Nº 75, de 2004, del Ministerio Secretaría General de la Presidencia.
+2. Las especies a incluir en dicho proceso serán las priorizadas por el Consejo de Ministros para la Sustentabilidad, cuyo acuerdo se transcribe a continuación:
+"En sesión de fecha 8 de octubre de 2010, el Consejo de Ministros para la Sustentabilidad ha adoptado el siguiente
+ACUERDO Nº 3/2010
+VISTOS
+Lo dispuesto en los artículos 37, 70 letras a) e i) y 73 de la ley 19.300, sobre Bases Generales del Medio Ambiente, modificada por la Ley 20.417, que crea el Ministerio, el Servicio y la Superintendencia del Medio Ambiente; lo dispuesto en el artículo tercero transitorio de la Ley 20.417; y en el artículo 19 del Reglamento para la Clasificación de Especies Silvestres, contenido en el Decreto Supremo Nº 75, de 2004, del Ministerio Secretaría General de la Presidencia;
+CONSIDERANDO
+1. Que de acuerdo a lo dispuesto en el Reglamento para la Clasificación de Especies Silvestres, corresponde al Consejo Directivo de la Comisión Nacional del Medio Ambiente resolver, con el mérito de los antecedentes proporcionados por la Dirección Ejecutiva de CONAMA, el inicio del procedimiento de clasificación de especies. Si el Consejo Directivo de CONAMA resuelve dar inicio a este procedimiento, el acuerdo respectivo debe contener el listado de las especies a clasificar
+2. Que, el artículo tercero transitorio de la ley 20.417, que Crea el Ministerio, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente, dispone que el Ministerio del Medio Ambiente y el Servicio de Evaluación Ambiental se constituirán para todos los efectos en los sucesores legales de la Comisión Nacional del Medio Ambiente en las materias de su competencia, por lo que la mención hecha por el Reglamento para la Clasificación de Especies Silvestres al Consejo Directivo de la Comisión Nacional del Medio Ambiente y al Director Ejecutivo de la misma, deben entenderse hechas al Consejo de Ministros para la Sustentabilidad y al Ministro del Medio Ambiente, respectivamente.
+3. Que, según los antecedentes tenidos a la vista, corresponde dar inicio al proceso.
+SE ACUERDA:
+1. Dar inicio al proceso de clasificación de especies, de acuerdo a lo dispuesto en el artículo 19 del Reglamento para la Clasificación de Especies Silvestres, contenido en el Decreto Supremo Nº 75, de 2004, del Ministerio Secretaría General de la Presidencia.
+2. Aprobar el siguiente listado de especies a clasificar en este proceso:
+María Ignacia Benítez Pereira, Ministra del Medio Ambiente, Presidenta Consejo de Ministros para la Sustentabilidad; Rodrigo Benítez Ureta, Jefe División Jurídica Ministerio del Medio Ambiente, Secretario Consejo de Ministros para la Sustentabilidad."
