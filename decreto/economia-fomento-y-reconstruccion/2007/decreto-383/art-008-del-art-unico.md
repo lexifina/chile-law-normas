@@ -1,3 +1,0 @@
-Artículo 8º.- Forma de acreditar operación.
-La acreditación de operación sólo podrá realizarse mediante formularios entregados oportunamente de conformidad con lo establecido en el artículo 6º del D.S. Nº 464 de 1995, del Ministerio de Economía, Fomento y Reconstrucción , y sus modificaciones, a través de medios gráficos o electrónicos, debidamente timbrados o acompañando certificado electrónico, según corresponda.
-Sin perjuicio de lo anterior, aquellas actividades de cultivo autorizadas por la Subsecretaría de Pesca o de Marina, según corresponda, y que hayan iniciado operación antes del 23 de septiembre de 1995, se entenderá que han operado por el número de años que le anteceden, contados desde la fecha del acto que las autorizó.
