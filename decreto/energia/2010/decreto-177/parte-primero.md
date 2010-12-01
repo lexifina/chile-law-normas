@@ -1,0 +1,2 @@
+Artículo Primero: Adjudíquese y otórguese, de conformidad a la Ley N° 19.657, la concesión de exploración de energía geotérmica del área denominada "Calerías" a la empresa Hot Rock Chile S.A., R.U.T. 76.023.678-0, ubicada en las comunas de San José de Maipo y Machalí, provincias Cordillera y Cachapoal, Región Metropolitana y Sexta Región del Libertador General Bernardo O'Higgins, cuya extensión y coordenadas UTM referidas al Datum Provisional Sudamericano 1956, Elipsoide de Referencia Internacional de 1924, Huso 19 Sur, son las siguientes:
+"Calerías": 43.200 hectáreas
