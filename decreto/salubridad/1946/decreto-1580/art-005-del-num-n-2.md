@@ -1,1 +1,0 @@
-Artículo 5.o La desinsectización de estos locales deberá efectuarse a base de DDT o de otro insecticida superior. Los métodos de aplicación serán objeto de una resolución de la Dirección General de Sanidad.
