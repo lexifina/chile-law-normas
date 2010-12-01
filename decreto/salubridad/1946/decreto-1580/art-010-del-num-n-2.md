@@ -1,1 +1,0 @@
-Artículo 10. Los empresarios, administradores o concesionarios de los establecimientos que se indican en el artículo 1.o del presente Reglamento deberán inscribirse en un registro especial que llevará la jefatura sanitaria provincial.
