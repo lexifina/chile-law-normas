@@ -1,1 +1,0 @@
-Artículo 8.o Además, los locales deberán disponer dé una provisión de agua fresca en posición estratégica, acerca de la que se llamará la atención con un letrero "Agua para beber". Si el agua no es lanzada de manera que se pueda beber directamente, deberá colocarse vasos de papel con un dispositivo especial para su eliminación (canasto).
