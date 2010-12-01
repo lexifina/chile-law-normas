@@ -1,0 +1,2 @@
+Artículo Primero: Adjudíquese y Otórguese, de conformidad a la Ley N°19.657, la concesión de exploración de energía geotérmica del área denominada Tuyajto 4, a la empresa Hot Rock Chile S.A., R.U.T. 76.023.678-0, ubicada en la comuna de San Pedro de Atacama, provincia de El Loa, Segunda Región de Antofagasta, cuya extensión y coordenadas UTM referidas al Datum Provisional Sudamericano 1956, Elipsoide de Referencia Internacional de 1924, Huso 19 Sur, son las siguientes:
+"Tuyajto 4": 40.300 Hectáreas
