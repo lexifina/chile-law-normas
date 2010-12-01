@@ -1,4 +1,0 @@
-Artículo 6.o Los locales destinados a espectáculos deberán tener un control apropiado de la temperatura, humedad y movimiento de aire, junto a precauciones contra la acumulación de olores humanos, polvos o humos.
-La temperatura deberá fluctuar entre 16° y 22° C (durante el uso normal del local o al final del período de ocupación). Existirá un termómetro de tamaño grande con flecha roja en la temperatura óptima (18° C), colocado en un lugar visible donde no esté influenciado por alguna corriente de aire, murallas frías o alguna fuente de calor, cuyo depósito esté a ciento cincuenta centímetros sobré el piso.
-En los locales de espectáculos en que se utilicen calentadores a gas, éstos deberán someterse a un control frecuente y periódico por un especialista competente.
-Existirá prohibición absoluta de fumar dentro de la sala de espectáculo.
