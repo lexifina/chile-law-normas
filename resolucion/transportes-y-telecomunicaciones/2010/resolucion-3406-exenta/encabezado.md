@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN Nº 1, DE 2001
+Núm. 3.406 exenta.- Santiago, 12 de noviembre de 2010.- Visto: lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; en los artículos 62, 75 Nº 10, y 85 del D.F.L. Nº 1, de 2007, de Transportes y Justicia, que fija el texto refundido, coordinado y sistematizado de la ley 18.290, de Tránsito; en el artículo 29 del D.S. Nº 212 de 1992, y la resolución Nº 1 de 2001, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y la resolución Nº 1.600 de 2008 y el dictamen Nº 70.336 de 2009, ambos de la Contraloría General de la República,
+Considerando: que, en términos técnicos y de seguridad, es factible el uso de sistemas de información y/o publicidad en los vehículos de alquiler, mediante el uso de monitores de pantalla plana,
+Resuelvo:
