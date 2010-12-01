@@ -1,0 +1,1 @@
+Acéptase a contar del 16 de agosto de 2010, la renuncia voluntaria a don Santiago Francisco Cassinelli Zattera, RUN 8.849.584-5, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Bío Bío, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
