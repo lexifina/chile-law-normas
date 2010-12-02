@@ -1,3 +1,0 @@
-1. Apruébese nueva versión del Manual de Procedimientos para Planteles de Animales Bovinos Bajo Certificación Oficial, PABCO Bovino, el que es parte integrante de la presente resolución.
-2. Los establecimientos PABCO actualmente en funcionamiento y aprobados por el Servicio Agrícola y Ganadero, deberán adecuarse a los requerimientos que están establecidos en los manuales PABCO Bovino, desde la fecha de publicación de la presente resolución en el Diario Oficial.
-3. Déjese constancia que los nuevos documentos del Programa de Planteles de Animales Bovinos Bajo Certificación Oficial con las modificaciones, se encuentran disponibles en la página web del Servicio Agrícola y Ganadero, www.sag.cl.
