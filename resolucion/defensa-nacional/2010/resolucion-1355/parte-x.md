@@ -1,0 +1,1 @@
+Resolución 1.355, de 12/07/2010, modificó resolución 1.358/2004 , de la siguiente forma: Superficie 9,30 hectáreas; coordenadas geográficas: Carta SHOA 7340, 1ª Edición 1999 (Datum WGS-84), Vértice A Lat. 42°10'55,07" S. Long. 72°27'24,96" W. Vértice B Lat. 42°10'34,12" S. Long. 72°27'09,29" W. Vértice C Lat. 42°10'50,97" S. Long. 72°27'09,35" W.
