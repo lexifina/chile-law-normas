@@ -1,0 +1,5 @@
+1. Apruébase el Instructivo de Planteles de Animales Bovinos Bajo Certificación Oficial, I-PP-IT-016.
+2. Apruébase el Formulario de Planteles de Animales Bovinos Bajo Certificación Oficial, F-PP-IT-050.
+3. La obligatoriedad de la incorporación al Programa PABCO de los planteles bovinos para exportar sus carnes, productos y subproductos aptos para consumo humano, dependerá de las exigencias definidas por los Servicios Oficiales de los países de destino de las exportaciones, esta obligatoriedad será determinada por el SAG.
+4. Los establecimientos actualmente inscritos en el Programa PABCO, deberán cumplir con los requerimientos que estén establecidos el Manual de Procedimiento de Planteles de Animales Tradicionales Bajo Certificación Oficial P-PP-IT-007 e Instructivo de Planteles de Animales Bovinos Bajo Certificación Oficial I-PP-IT-016, para lo cual dispondrán de un plazo de ocho meses contados desde la publicación de la presente resolución en el Diario Oficial.
+5. Derógase la resolución Nº 359, de 2007 que aprueba nueva versión del Manual de Procedimientos de Planteles de Animales Bovinos bajo Certificación Oficial.
