@@ -1,0 +1,2 @@
+1.- Suprimir, a contar del día 29 de noviembre de 2010, la Suboficina de Registro Civil e Identificación de Huechuraba, ubicada dentro del territorio jurisdiccional de la Oficina del mismo nombre, de la cual aquella dependía.
+2.- Trasládense los Registros de la Suboficina que se suprime, previo inventario, a la Oficina de Registro Civil e Identificación de Huechuraba, ubicada en Avenida Américo Vespucio Norte Nº 1737, de aquella comuna, encontrándose esta última con competencia para realizar todas las actuaciones y requerimientos de los usuarios (as).
