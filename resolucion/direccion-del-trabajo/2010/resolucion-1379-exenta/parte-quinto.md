@@ -1,0 +1,1 @@
+Quinto.- Déjase sin efecto, a contar de la fecha de vigencia de este documento, toda Resolución, Orden de Servicio, Circular o cualquier otra norma interna que fuere contraria a lo dispuesto en el presente acto administrativo.
