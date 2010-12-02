@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento sobre Cooperación en Materia de Defensa entre el Gobierno de la República de Chile y el Gobierno de Malasia, suscrito en Kuala Lumpur, el 26 de noviembre de 1993; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
