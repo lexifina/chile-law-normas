@@ -1,0 +1,9 @@
+MODIFICA RESOLUCIONES N° 2.186, N° 2.965 EXENTAS, DE 2010, QUE LLAMAN A CONCURSO EN CONDICIONES ESPECIALES PARA PROYECTOS DE CONSTRUCCIÓN DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA EN SU CAPÍTULO PRIMERO Y SEGUNDO RESPECTIVAMENTE, PARA LAS REGIONES QUE INDICAN Y RESOLUCIÓN N° 3.795 exenta, DE 2010, QUE LLAMA A POSTULACIÓN AL SEGUNDO LLAMADO EXTRAORDINARIO DEL SISTEMA DE SUBSIDIO HABITACIONAL REGULADO POR EL DECRETO N° 40, DE 2004
+Santiago, 29 de noviembre de 2010.- Hoy se resolvió lo que sigue:
+Núm. 7.937 exenta.- Visto:
+a) El D.S N° 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+b) El D.S. N° 332 (V. y U.), de 2000, y sus modificaciones, que reglamenta Sistema de Atención Habitacional para Situaciones de Emergencia;
+c) La resolución exenta N° 2.186 (V. y U.), de 2010, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de construcción del programa Fondo Solidario de Vivienda en su Capítulo Primero, para las regiones que indica;
+d) La resolución exenta N° 2.965 (V. y U.), de 2010, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de construcción del programa Fondo Solidario de Vivienda en su Capítulo Segundo, para las regiones que indica;
+e) La resolución exenta N° 3.795 (V. y U.), de 2010, que llama a postulación al segundo llamado extraordinario 2010 del Sistema de Subsidio Habitacional regulado por el D.S. N° 40 (V. y U.), de 2004, en su clase regulada por el Título I, Subsidio General, destinado a la atención de damnificados de las regiones que indica, en las condiciones que señala; fija el monto de recursos que se destinarán para el subsidio directo y su forma de distribución regional y dispone aplicación de montos de subsidio a postulantes seleccionados por resolución exenta N° 2.185 (V. y U.), de 2010, dicto la siguiente
+Resolución:
