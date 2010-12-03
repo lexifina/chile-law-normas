@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA
+Núm. 1.675 exento.- Santiago, 18 de octubre de 2010.- Vistos: El memorándum ord. Nº 116, de 12 octubre de 2010, del Director de Límites; lo dispuesto en el decreto ley Nº 799, de 1974, del Ministerio del Interior, que regula uso y circulación de vehículos estatales; el oficio circular Nº 35.593, de 1995, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando: Que atendidas las exigencias propias de la naturaleza de las funciones que debe desarrollar en terreno la Dirección Nacional de Fronteras y Límites del Estado de conformidad con su Estatuto Orgánico, muchas de las cuales se extienden habitualmente a días y horas inhábiles, y motivos de seguridad y libre desplazamiento en el ejercicio de dichas funciones,
+Decreto:
