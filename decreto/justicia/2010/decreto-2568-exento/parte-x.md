@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Bosques de Zapallar", con domicilio en la provincia de Petorca, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de mayo y 26 de noviembre de 2009, y 19 de febrero de 2010, otorgadas ante los Notarios Públicos de Santiago, don José Musalem Saffie, la primera y la segunda, y don Gustavo Montero Martí, suplente del titular, don José Musalem Saffie, la tercera.
