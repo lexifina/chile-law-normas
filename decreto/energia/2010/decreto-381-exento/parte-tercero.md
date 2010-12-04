@@ -1,0 +1,1 @@
+Artículo tercero: Déjese sin efecto el decreto supremo Nº 401, del 2008 , del Ministerio de Minería, que establece orden especial de subrogancia en la Secretaría Ejecutiva de la Comisión Nacional de Energía, así como todos los actos administrativos anteriores que versen sobre la materia del presente decreto.
