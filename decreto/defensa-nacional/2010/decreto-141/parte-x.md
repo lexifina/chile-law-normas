@@ -1,0 +1,1 @@
+1º.- Declárase desierto el proceso de selección público abierto y de amplia difusión, convocado con fecha 16 de mayo de 2010, por el Consejo de Alta Dirección Pública para proveer el cargo de Director de Previsión de Carabineros de Chile, que corresponde al Primer Nivel Jerárquico.
