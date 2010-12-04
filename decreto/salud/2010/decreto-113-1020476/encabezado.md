@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA HELGA JALUM JACQUE AZABE AL CARGO DE DIRECTORA SUPLENTE DEL SERVICIO DE SALUD VALDIVIA
+Núm. 113.- Santiago, 14 de octubre de 2010.- Visto: La renuncia voluntaria presentada por la Dra. Helga Jalum Jacque Azabe al cargo de Directora del Servicio de Salud Valdivia que sirve en calidad de suplente; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
