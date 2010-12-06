@@ -1,0 +1,1 @@
+Artículo único: Suspéndase el procedimiento de concesión del subsidio forestal que correspondería aplicar conforme a lo dispuesto en el artículo 12 del decreto ley Nº 701, de 1974, y manténgase el aplicado durante el año 2005.
