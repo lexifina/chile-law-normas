@@ -1,3 +1,0 @@
-1. Declárase como camino público en el área urbana de la comuna de Valdivia, X Región de Los Lagos, la vía que a continuación se señala:
-El sistema vial urbano que interconecta las Rutas T-344, T-342 y T-338 con la Ruta T-350; desde el límite urbano Norte hasta Los Pelúes, a través del Camino Cabo Blanco, Av. España, Manuel Agüero y Los Lingues.
-2. Establézcase que las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
