@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 2 de noviembre de 2010, a don Ricardo Tejada Curti, RUN Nº 9.824.538-3, Ingeniero Naval Mecánico, en el cargo de Director Nacional de Obras Portuarias, Jefe Superior de Servicio, grado 2º de la Escala Única de Sueldos, con residencia en Santiago.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes con cargo a los fondos de la Dirección Nacional de Obras Portuarias contemplados en la Ley de Presupuesto de 2010.
