@@ -32,6 +32,10 @@ Coquimbo:
 * El tramo urbano de la Ruta D-35, desde Ruta 5 hasta Ruta 43; a través de Av. La Cantera.
 * Acceso al Puerto de Coquimbo, desde el Puerto hasta Ruta 5; a través de: Av. Costanera, Maipú y 25 de Mayo.
 * El sistema vial urbano que interconecta la Ruta 41 CH, en La Serena, con la Ruta 43, desde el límite urbano Oriente hasta Ruta 43; a través de Camino San Ramón.
+. El tramo urbano del by pass Pan de Azúcar, desde el límite urbano sur oriente a la Ruta D-35 (Avenida La Cantera).
+. La avenida Las Torres, desde la Ruta D-35 hasta la calle Mirador Norte.
+. La calle Mirador Norte, desde avenida Las Torres hasta la avenida Balmaceda.
+. La avenida Balmaceda, desde calle Mirador Norte hasta la Ruta D-403.
 4º.- Declárase Caminos Públicos en las áreas urbanas de las siguientes Capitales de Provincia, dando continuidad a las rutas antes indicadas, a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Ovalle:
 * El tramo urbano de la Ruta D-505, desde el límite urbano Poniente hasta Camino a Santiago a través de Camino a Limarí.
