@@ -1,0 +1,2 @@
+Mediante resolución 1.358, de fecha 12 de julio de 2010, Ministerio de Defensa Nacional, Subsecretaría para las Fuerzas Armadas, se resolvió:
+Declárase ampliado, entre el 2 de diciembre de 2006 y el 30 de junio de 2007, ambas fechas inclusive, el plazo para iniciar actividades de acuicultura por fuerza mayor, autorizada mediante resolución 1.068, de fecha 8 de junio de 2005, del Ministerio de Defensa Nacional, Subsecretaría de Marina .
