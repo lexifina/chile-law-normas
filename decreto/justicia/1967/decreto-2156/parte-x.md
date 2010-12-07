@@ -1,2 +1,0 @@
-1°- Concédese personalidad jurídica a la corporación denominada "IGLESIA EVANGELICA BAUTISTA INDEPENDIENTE", con domicilio en Santiago.
-2°- Apruébanse los estatutos por los cuales se ha de regir la citada corporación en los términos en que dan testimonio las escrituras públicas de fechas dieciocho de Julio de mil novecientos sesenta y siete, otorgada ante el Notario de Santiago don Pedro Avalos Ballivián, y seis de Noviembre en curso, otorgada ante el Notario de esta ciudad don Eduardo Fredes Aliaga, suplente del funcionario antes mencionado.
