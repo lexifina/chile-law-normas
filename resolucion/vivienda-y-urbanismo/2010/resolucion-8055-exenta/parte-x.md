@@ -1,0 +1,3 @@
+1. Apruébase el proyecto con Calificación Definitiva del comité "Angol se Levanta" de la comuna de Angol, y los recursos respectivos para el otorgamiento de subsidios habitacionales en la modalidad de Construcción en Nuevos Terrenos del Programa Fondo Solidario de Vivienda, para el concurso convocado mediante resolución exenta Nº 2.186 (V. y U.), de 2010 .
+2. Los recursos comprometidos conforme al número 1 de la presente resolución, para el proyecto seleccionado, se detallan en el siguiente cuadro:
+3. Los subsidios asignados mediante la presente resolución, ascendentes a un total de 64.857 UF, se imputarán a los recursos dispuestos para el Fondo Solidario de Vivienda del Programa de Reconstrucción de Viviendas, de la Región de la Araucanía, para el año 2010.
