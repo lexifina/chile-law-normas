@@ -1,0 +1,2 @@
+1.- Deróguese el decreto supremo Nº 2.437, de 1931 , del Ministerio del Interior, que aprueba el Reglamento para el Servicio Interior del País de Encomiendas Postales.
+2.- Sustitúyase el artículo 4º del decreto supremo Nº 203, de 1980 , del Ministerio de Transportes y Telecomunicaciones, por el siguiente: "Son encomiendas aquellos paquetes que contienen cualquier tipo de producto, mercaderías u objetos permitidos que se expiden cerrados, cuyo embalaje y cierre impide que se atente contra su contenido. El peso máximo de las encomiendas y similares es de 50 kilos".
