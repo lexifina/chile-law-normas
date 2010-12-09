@@ -1,0 +1,3 @@
+DESIGNA A DON CARLOS ZEPEDA HERNÁNDEZ COMO REPRESENTANTE DEL FISCO DE CHILE EN LAS JUNTAS GENERALES EXTRAORDINARIAS DE ACCIONISTAS DE LAS EMPRESAS PERIODÍSTICA LA NACIÓN S.A. Y PUERTO MADERO IMPRESORES S.A.
+Núm. 130.- Santiago, 8 de noviembre de 2010.- Visto: Lo establecido en el Artículo 32 Nº 10, de la Constitución Política de la República; en el artículo 6º del D.F.L. Nº 1-19.653, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y en la resolución Nº1.600, de 2008, de la Contraloría General de la República.
+Decreto:
