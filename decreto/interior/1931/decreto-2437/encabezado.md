@@ -1,5 +1,0 @@
-APRUEBA REGLAMENTO PARA EL SERVICIO INTERIOR DEL PAIS DE ENCOMIENDAS POSTALES
-Núm. 2.437.- Santiago, Julio de 1931.- Vistos estos antecedentes y lo informado por la Dirección General de Correos y Telégrafos en su oficio C.I. número 699, de 3 del corriente; considerando que la tasa fijada para el servicio interior de encomiendas postales es muy subida, lo cual se ha traducido en una disminución apreciable de envíos de esta naturaleza y de consiguiente ha habido una menor entrada; que hay necesidad de fijar nuevas tasas que sean más concordantes con las condiciones actuales y que permitan afrontar la competencia de otras empresas de transporte; que hay, además, conveniencia en reunir en un nuevo reglamento todas las disposiciones dictadas sobre esta materia consignando, además; en él, aquellas que son necesarias para la mayor vulgarización y uso del servicio de que se trata, con lo cual se obtendrá un mayor rendimiento; en uso de la facultad que confiere al Presidente de la República el artículo 12 del decreto con fuerza de ley número 55, de 23 de Marzo de 1931,
-Decreto:
-Apruébase el siguiente
-REGLAMENTO PARA EL SERVICIO INTERIOR DEL PAIS DE ENCOMIENDAS POSTALES
