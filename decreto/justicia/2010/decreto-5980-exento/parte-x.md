@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mejor País" o "Fundación Chile Mejor País", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales es ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de febrero y 28 de octubre, ambas de 2010, otorgadas ante los Notarios Públicos de Santiago, don Roberto Loayza Casanova, suplente del titular, don Alberto Mozó Aguilar, la primera, y don Alberto Mozó Aguilar, la segunda.
