@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A CONGREGACIÓN HERMANAS HOSPITALARIAS DEL SAGRADO CORAZÓN DE JESÚS
+Núm. 2.510.- Santiago, 7 de diciembre de 2010.- Vistos: Lo solicitado por la entidad denominada Congregación Hermanas Hospitalarias del Sagrado Corazón de Jesús, mediante presentación de 02.11.2010 y 30.11.2010; lo dispuesto en el D.S. Nº 955 de 1974 de Interior, y sus modificaciones, la Ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; Ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; Art. 2º de la Ley Nº 19.175; DFL, y resolución Nº1.600/08 de la Contraloría General de la República,
+Resuelvo:
