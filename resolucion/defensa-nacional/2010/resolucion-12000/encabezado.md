@@ -1,0 +1,4 @@
+FIJA ALCALDÍAS DE MAR EXISTENTES EN EL TERRITORIO NACIONAL
+Núm. 12.000/20.- Valparaíso, 2 de diciembre de 2010.
+Visto: el decreto supremo Nº 991, del 26 de octubre de 1987, que fija la jurisdicción de las Gobernaciones Marítimas de la República y establece las Capitanías de Puerto y sus respectivas jurisdicciones; la Ley de Navegación, aprobada por D.L. (M.) Nº 2.222, de 1978, y las facultades conferidas en el artículo 14 de la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante, aprobada por D.F.L. Nº 292, de 1953,
+Resuelvo:
