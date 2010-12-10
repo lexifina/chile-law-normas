@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº 88, de 30 de junio de 2010 , en el sentido de que se acepta la renuncia de don Roberto Guerrero Valenzuela al cargo de Consejero del Consejo Directivo del Consejo para la Transparencia a contar de la fecha de publicación del referido decreto.
