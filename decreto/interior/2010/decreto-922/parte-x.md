@@ -1,0 +1,1 @@
+Desde el 23 al 26 de noviembre de 2010 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior, don Rodrigo Hinzpeter Kirberg.
