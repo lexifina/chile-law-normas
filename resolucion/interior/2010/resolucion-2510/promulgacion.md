@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República, Fernando Echeverría Vial, Intendente Región Metropolitana de Santiago.- Valentina Guerra Monsalve, abogado, Ministro de fe.
