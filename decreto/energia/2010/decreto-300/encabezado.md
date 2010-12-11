@@ -1,0 +1,3 @@
+MODIFICA PRECIOS DE REFERENCIA Y PARIDAD PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO
+Núm. 300.- Santiago, 10 de diciembre de 2010.- Vistos: Lo dispuesto en la ley N° 19.030 y sus modificaciones; en el decreto supremo N° 211, de 2000, que aprueba nuevo Reglamento ley Nº 19.030, que crea Fondo de Estabilización de Precios del Petróleo, modificado por decreto supremo Nº 97, de 2009, ambos del Ministerio de Minería; el Of. Ord. N°0693/2010, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en los arts. 6° y 7º del referido Reglamento, y en la Resolución N°1600, de 2008, de la Contraloría General de la República, y en uso de las facultades que me confiere la ley,
+Decreto:
