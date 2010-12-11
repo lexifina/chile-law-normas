@@ -1,0 +1,2 @@
+1.- Exceptúase el vehículo marca Hyundai, modelo Sonata NF GLS 2.4 Aut, año 2008, N° motor G4KC7724381, N° chasis KMHEU41CP8A464400, inscripción en el Registro de Vehículos Motorizados BTHL.94-0, de propiedad de la Dirección del Trabajo, asignado al uso exclusivo de la Directora del Trabajo, de la obligación contenida en el artículo 3° del decreto ley N° 799, de 1974, sobre exigencia de portar disco distintivo.
+2.- Autorízase la circulación del vehículo individualizado anteriormente en días sábado por la tarde, domingo y festivos.
