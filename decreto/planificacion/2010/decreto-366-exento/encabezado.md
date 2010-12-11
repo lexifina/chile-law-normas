@@ -1,0 +1,7 @@
+MODIFICA ORDEN DE SUBROGANCIA PARA EL CARGO DE SUBSECRETARIO/A DE PLANIFICACIÓN
+Santiago, 6 de diciembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 366 exento.- Visto: Lo dispuesto en el decreto con fuerza de ley Nº 1-19.653, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 18.989, que crea el Ministerio de Planificación; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley Nº 7.912, de 1927, que organiza las Secretarías de Estado; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República", y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón;
+Considerando:
+Que mediante decreto exento Nº 60, de fecha 30 de marzo de 2009, del Ministerio de Planificación, se derogó el decreto exento Nº 299, de 2008, del Ministerio de Planificación, y se estableció el orden de subrogancia del cargo de Subsecretario de Planificación;
+Que por razones de buen servicio se hace necesario establecer un nuevo orden de subrogación para el cargo de Subsecretario/a de Planificación, para el caso de ausencia o impedimento del titular,
+Decreto:
