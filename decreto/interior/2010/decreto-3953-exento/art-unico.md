@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo único del decreto exento Nº 2.217, de 2009 del Ministerio del Interior, en el sentido de cambiar donde dice "la ciudad de Victoria" por "la ciudad de Traiguén". En lo no modificado, se mantiene lo dispuesto en el referido decreto exento Nº 2.217, de 2009, del Ministerio del Interior.
