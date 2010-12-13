@@ -1,0 +1,2 @@
+I. Compleméntese el decreto exento Nº 664, de 2010, del Ministerio de Transportes y Telecomunicaciones , estableciéndose la distribución que procede, por aplicación de los decretos supremos Nºs 1, 2 y 4, de 2010, todos del Ministerio de Transportes y Telecomunicaciones, para cada una de las regiones, en conformidad al siguiente cuadro:
+II. Suspéndase de manera definitiva la tramitación del decreto exento Nº 712, de 2010, conjunto de los Ministerios de Transportes y Telecomunicaciones y de Hacienda, y archívese.
