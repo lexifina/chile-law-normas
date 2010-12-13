@@ -1,0 +1,3 @@
+MODIFICA DECRETO (H) N° 793 DE 2004, QUE AUTORIZA A CORFO PARA CONTRAER OBLIGACIONES INDIRECTAS, COBERTURAS O SUBSIDIOS CONTINGENTES QUE INDICA
+Núm. 1.318.- Santiago, 17 de noviembre de 2010.- Vistos: La solicitud de la Corporación de Fomento de la Producción contenida en el oficio Ord. Nº11.023, de 18 de octubre de 2010, el artículo 25 de la ley N° 6.640, el artículo 10 letra l) del decreto supremo N°360, de 1945, del ex Ministerio de Economía y Comercio, el artículo 44 del DL N° 1.263, de 1975; el artículo 32 número 6º de la Constitución Política de la República de Chile; el artículo 3º del DL N° 1.056, de 1975; y el decreto supremo Nº 793, de 2004, del Ministerio de Hacienda, y sus modificaciones posteriores,
+Decreto:
