@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Paihuen-Trueque", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de noviembre de 2009, 18 de enero, 30 de marzo, y 8 de julio, todas de 2010, otorgadas ante los Notarios Públicos de Santiago, don Patricio Raby Benavente, la primera, don Raúl Undurraga Laso, la segunda, y don Alberto Eduardo Rojas López, la tercera y la cuarta.
