@@ -1,0 +1,4 @@
+APRUEBA REFORMAS DE ESTATUTOS A "CORPORACIÓN DE ACCIÓN SOCIAL DE ARTISTAS DE CHILE", DE SANTIAGO
+Santiago, 30 de noviembre de 2010.- Hoy se decretó lo que sigue:
+Núm.- 5.982 exento.- Vistos: Estos antecedentes, lo dispuesto en los artículos 545 y siguientes del Libro Primero, Título XXXIII, del Código Civil; en el decreto supremo de Justicia N° 110, de 1979, y sus modificaciones, Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones, publicado en el Diario Oficial de 20 de marzo de 1979; en el decreto supremo de Justicia N° 924, de 1981, publicado en el Diario Oficial de 5 de agosto de 1981, y sus modificaciones, sobre materias que serán suscritas por las autoridades que se indican con la fórmula "Por orden del Presidente de la República"; en resolución de la Contraloría General de la República N° 1.600, de 2008, publicada en el Diario Oficial de 6 de noviembre de 2008, y lo informado por el Consejo de Defensa del Estado,
+Decreto:
