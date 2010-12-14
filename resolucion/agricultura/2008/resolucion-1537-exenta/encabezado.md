@@ -1,6 +1,0 @@
-ESTABLECE ÁREA REGULADA POR POLILLA DEL RACIMO DE LA VID (LOBESIA BOTRANA) EN LA COMUNA DE CAUQUENES DE LA REGIÓN DEL MAULE
-Núm. 1.537 exenta- Talca, 10 de octubre de 2008.- Vistos: Lo dispuesto en la ley Nº 18.755 de 1989, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283 y ley 20.161 de 2007; lo señalado en la resolución exenta Nº 103 de fecha 9 de enero de 2007; lo dispuesto en el decreto ley Nº 3.577 de 1980, sobre Protección Agrícola, y resolución exenta Nº 3.080, de 2003, actualizada por resolución exenta Nº 792, de 2007, de fecha 13 de febrero de 2007; la resolución exenta Nº 2.870, de fecha 2 de junio de 2008, del Director Nacional del Servicio, y lo señalado en la resolución exenta Nº 2.109, del 24 de abril de 2008, "Que Declara Control Obligatorio de la Plaga Polilla del Racimo de la Vid", (Lobesia botrana) del Director Nacional del Servicio Agrícola y Ganadero, publicada en el Diario Oficial de fecha 28 de abril del 2008.
-Considerando:
-1.- Lo señalado en la resolución Nº 2.109 citada en los vistos, se estableció que se fijará como área regulada para la plaga, la zona definida por un radio de 5 km., determinado por cada lugar de detección.
-2.- Que a la fecha existe una detección positiva en el área de Cauquenes, que permiten definir la zona afectada por la plaga, por medio de un polígono,
-Resuelvo:
