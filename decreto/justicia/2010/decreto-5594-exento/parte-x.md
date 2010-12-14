@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Colectividad Madrileña Valparaíso - Viña del Mar", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 2009, 12 de mayo y 7 de septiembre, ambas de 2010, todas otorgadas ante el Notario Público de Viña del Mar don Raúl Farren Paredes.
