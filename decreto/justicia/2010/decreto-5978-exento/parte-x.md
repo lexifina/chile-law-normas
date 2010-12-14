@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Almahue", que podrá usar también el nombre de "Corporación Almahue", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de septiembre de 2009, y 3 de agosto de 2010, ambas, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
