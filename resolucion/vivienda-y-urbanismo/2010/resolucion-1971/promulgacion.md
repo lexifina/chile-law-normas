@@ -1,0 +1,1 @@
+Anótese, publíquese por una vez, en extracto, en el Diario Oficial el día 1 o 15 de cualquier mes, y cúmplase con las demás formalidades que señala el artículo 7º del decreto ley 2.186, de 1978.- Raúl Cárcamo Barrientos, Director Regional Subrogante Servicio de Vivienda y Urbanización, Región de Los Ríos.
