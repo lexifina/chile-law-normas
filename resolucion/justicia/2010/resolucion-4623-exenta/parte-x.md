@@ -1,0 +1,1 @@
+Fíjase en $1.000.- (un mil pesos) el valor en moneda corriente que se cobrará por los Salvoconductos para la zona fronteriza Arica-Tacna, que expide la Oficina de Arica de este Servicio, por el período comprendido entre los días 1º de enero y 30 de junio del año 2011.
