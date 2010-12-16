@@ -1,0 +1,4 @@
+Artículo único.- Modifícase el artículo 1º del decreto exento Nº 114 de 2005 , modificado mediante decretos exentos Nº 392 y Nº 1.306, de 2005, Nº 36, Nº 242, Nº 274, Nº 701, Nº 1.035, de 2006, Nº 943 y Nº 1.687, de 2007, Nº 1.205 y Nº 1.647, de 2008, Nº 574 y Nº 1.615, de 2009, todos del Ministerio de Economía, Fomento y Reconstrucción y decreto exento Nº 673 de 2010, del Ministerio de Economía, Fomento y Turismo, que sometió la pesquería artesanal de Merluza del sur Merluccius australis de la XI Región al Régimen Artesanal de Extracción, en el sentido de incorporar las siguientes organizaciones de pescadores artesanales:
+Flota Sur 2:
+a) Cooperativa de Pescadores Artesanales del Litoral Sur de Islas Huichas, Rol 4410.
+b) Cooperativa de Desarrollo Productivo, Turístico, Educacional y de Medio Ambiente, Rol 4313.
