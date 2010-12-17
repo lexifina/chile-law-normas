@@ -3,7 +3,7 @@ Durante dicho período estará prohibido el ingreso y mantención de especies en
 Los titulares de los centros de cultivos integrantes del área de manejo sanitario, deberán informar por escrito al Servicio todas las operaciones de desinfección y traslado de estructuras, embarcaciones, alimentos y cualquier otro elemento que haya estado presente en el centro de cultivo con ocasión de la engorda y cosecha de peces. Esta información debe ser enviada con al menos 48 horas de anticipación a la realización de la operación.
 Los períodos de descanso por área de manejo sanitario serán los siguientes:
 Región Zona Periodos de descanso
-X 1 Enero-Marzo 2011
+X 1 15 de enero 2011
 X 2 Octubre-Diciembre 2010
 X 3A Abril-Junio 2009
 X 3B Enero-Marzo 2010
