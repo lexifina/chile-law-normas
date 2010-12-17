@@ -112,13 +112,5 @@ y modalidad de aplicación, según vivienda que se
 adquiera o el proyecto de construcción a que se
 adscriba.
 5. Los recursos involucrados para la selección de las personas que postulen al llamado dispuesto por esta Resolución, serán los siguientes:
-Región Recursos
-(UF)
-Valparaíso 215.903
-L.B. O'Higgins 581.502
-Maule 1.083.529
-Bío Bío 1.048.841
-Araucanía 69.363
-Metropolitana 542.767
 El número de postulantes seleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior.
 6. Mediante Resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de postulantes seleccionados. La difusión de dichas nóminas podrá realizarse en un diario de circulación regional o nacional u otro medio de comunicación pública.
