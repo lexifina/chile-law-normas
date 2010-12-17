@@ -3,4 +3,3 @@
 2.- Fíjase el monto de Unidades de Fomento comprometidas por Región para el financiamiento de los subsidios establecidos en el Resuelvo precedente, correspondiente al llamado a concurso en condiciones especiales para operaciones de adquisición de viviendas construidas del Capítulo Segundo del Fondo Solidario de Vivienda, para el mes de octubre de 2010, según se indica en la siguiente tabla:
 .
 3.- Determínase el monto de Unidades de Fomento disponible para la selección que se efectuará en el mes de noviembre, de acuerdo a lo establecido mediante la Resolución Exenta N° 2.966 (V. y U.), de 2010, para las Regiones de Valparaíso, Libertador Bernardo O'Higgins, Maule, Bío Bío, Araucanía y Metropolitana correspondiente al llamado a concurso en condiciones especiales para operaciones de adquisición de viviendas construidas del Capítulo Segundo del citado reglamento, según se indica en las siguientes tablas:
-.
