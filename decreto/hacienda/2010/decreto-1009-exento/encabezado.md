@@ -1,0 +1,4 @@
+AMPLÍA LISTA DE PERITOS PROFESIONALES PARA LA IV REGIÓN DE COQUIMBO
+Núm. 1.009 exento.- Santiago, 30 de noviembre de 2010.
+Vistos: Estos antecedentes en el inciso segundo del artículo 4º del decreto ley Nº 2.186, de 1978, modificado por el artículo único de la ley Nº 18.932; el decreto supremo de Hacienda Nº 692, de 1978; el Nº 20 del numeral VI del artículo primero del decreto supremo del Ministerio Secretaría General de la Presidencia Nº 19, de 2001; la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, de esa Contraloría General; los oficios Ords. Nº 1301, de 21 de octubre, Nº 1245, de 8 de octubre de 2010, del señor Intendente de la Región de Coquimbo y el oficio Ord. Nº D-15826, de 17 de noviembre de 2010, de la señora Subsecretaria del Interior (S).
+Decreto:
