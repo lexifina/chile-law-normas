@@ -1,0 +1,2 @@
+Modifícase el decreto Nº 445, de 2007, del Ministerio de Salud, que crea el Departamento "Centro de Asistencia Remota en Salud" y fija sus objetivos y funciones, agregando al numeral 3. de su parte resolutiva lo siguiente:
+f) Mantener y administrar técnica y financieramente el servicio de consejería telefónica para consultas sobre VIH/Sida y ETS, proporcionado por el Ministerio de Salud, Fonosida.
