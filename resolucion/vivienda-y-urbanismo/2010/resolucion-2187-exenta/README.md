@@ -1,6 +1,6 @@
 # Resolución 2187 EXENTA de 2010, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACION EXTRAORDINARIA PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA; REGULADO POR EL D.S. N°255 (V. Y U.), DE 2006, DESTINADO A LA ATENCION DE LOS DAMNIFICADOS DE LAS REGIONES DE VALPARAÍSO, METROPOLITANA, DE O’HIGGINS, DEL MAULE, DEL BIO BIO, Y DE LA ARAUCANIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1012370&idVersion=2010-12-07>
-- Date: 2010-12-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de diciembre de 2010 (2010-12-07))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1012370&idVersion=2010-12-18>
+- Date: 2010-12-18 (LeyChile (BCN), versión «Última Versión» vigente desde el 18 de diciembre de 2010 (2010-12-18))
 - Text layer: html
 - Units: full text (no article headings found)
