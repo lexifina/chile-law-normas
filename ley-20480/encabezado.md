@@ -1,0 +1,4 @@
+LEY NÚM. 20.480
+MODIFICA EL CÓDIGO PENAL Y LA LEY Nº 20.066 SOBRE VIOLENCIA INTRAFAMILIAR, ESTABLECIENDO EL "FEMICIDIO", AUMENTANDO LAS PENAS APLICABLES A ESTE DELITO Y REFORMA LAS NORMAS SOBRE PARRICIDIO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, iniciado en Mociones refundidas, de las Diputadas señoras Adriana Muñoz D'Albora; María Antonieta Saa Díaz; Carolina Goic Boroevic; Clemira Pacheco Rivas; Alejandra Sepúlveda Orbenes; Ximena Vidal Lázaro, y de los Diputados señores Jorge Burgos Varela y Guillermo Ceroni Fuentes, y de las ex Diputadas señoras Laura Soto González; Carolina Tohá Morales; Ximena Valcarce Becerra, y ex Diputados señores Francisco Encina Moriamez; Antonio Leal Labrín; Álvaro Escobar Rufatt, y Raúl Súnico Galdames.
+Proyecto de ley:
