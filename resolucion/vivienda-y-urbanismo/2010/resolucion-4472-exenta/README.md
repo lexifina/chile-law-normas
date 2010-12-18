@@ -1,6 +1,6 @@
 # Resolución 4472 EXENTA de 2010, Ministerio de Vivienda y Urbanismo: MODIFICA LA RESOLUCIÓN N° 2.187 EXENTA, DE 2010, QUE DISTRIBUYE RECURSOS DESTINADOS A LA ATENCIÓN DEL LLAMADO EXTRAORDINARIO DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL DESARROLLO DE PROYECTOS DE SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LAS REGIONES DE VALPARAÍSO, METROPOLITANA, DEL L. GENERAL BERNARDO O'HIGGINS, DEL MAULE, DEL BÍO-BÍO Y DE LA ARAUCANÍA; APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL MES DE JUNIO DE 2010 Y DISPONE ASIGNACIÓN DE RECURSOS POR REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1015793&idVersion=2010-11-11>
-- Date: 2010-11-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de noviembre de 2010 (2010-11-11))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1015793&idVersion=2010-12-18>
+- Date: 2010-12-18 (LeyChile (BCN), versión «Intermedio» vigente desde el 18 de diciembre de 2010 (2010-12-18))
 - Text layer: html
 - Units: full text (no article headings found)
