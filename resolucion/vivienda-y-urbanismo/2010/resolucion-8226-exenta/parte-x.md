@@ -1,0 +1,1 @@
+Modifícanse las resoluciones exentas Nº 4.634 y Nº 7.615 , ambas de Vivienda y Urbanismo, de 2010, en el sentido de eliminar la letra e. del resuelvo 5 en ambas resoluciones, pasando las actuales letras f. y g. a ser e. y f.
