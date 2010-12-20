@@ -1,0 +1,8 @@
+APRUEBA NÓMINA DE LABORATORIOS QUE PRESTAN SERVICIOS PARA LA CARACTERIZACIÓN DE LODOS Y SUELOS, PARA APLICACIÓN DE LODOS PROVENIENTES DE PLANTAS DE TRATAMIENTO DE AGUAS SERVIDAS, EN SUELOS
+Núm. 5.856 exenta.- Santiago, 30 de septiembre de 2010. Vistos: Lo dispuesto en la ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; el D.S. N° 4 de 2009, del Ministerio Secretaría General de la Presidencia de la República, Reglamento para el manejo de lodos generados en plantas de tratamiento de aguas servidas; la resolución N° 3.792 de 2010 del Servicio Agrícola y Ganadero.
+Considerando:
+Que el Servicio Agrícola y Ganadero firmó un Convenio Marco de Colaboración con la Universidad de Concepción y como parte de los productos generados, se obtuvieron dos documentos para la implementación de la validación de métodos de análisis y mediciones de laboratorios en suelos y lodos, documentos que quedaron a disposición de los laboratorios que participaron en las rondas realizadas en los años 2008, 2009 y 2010.
+Que se realizaron tres rondas interlaboratorios; dos de ellas efectuadas por la Universidad de Concepción y una tercera ronda realizada por la Sociedad Chilena de Ciencias del Suelo, todas convocadas por licitación pública; ambas entidades efectuaron las invitaciones a los laboratorios para participar en cada ronda y contaron con las muestras tanto de suelos como de lodos proporcionadas en su mayor parte por el SAG.
+Que cada Ronda concluyó con un informe final, en donde se analizaron los resultados obtenidos por cada laboratorio participante.
+Que del análisis efectuado de las tres rondas interlaboratorios, se realizó la selección de los laboratorios a objeto de contar con datos analíticos fiables.
+Resuelvo
