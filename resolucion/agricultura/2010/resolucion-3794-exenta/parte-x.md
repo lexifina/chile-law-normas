@@ -1,0 +1,1 @@
+1. Apruébase el "Protocolo de toma de muestra de suelos" año 2010, a utilizar en los muestreos de suelos para efectuar los análisis requeridos en el artículo Nº 19º del Reglamento para el manejo de lodos generados en plantas de tratamiento de aguas servidas, en los términos del instrumento adjunto que integra la presente resolución.
