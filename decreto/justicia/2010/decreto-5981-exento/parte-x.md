@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Ludium Educación y Cultura", que podrá usar también el nombre de "O.N.G. Ludium Educación y Cultura", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el repertorio Nº 4.883/2010; con fecha 29 de julio de 2010, en la Notaría de Valparaíso, de don Marcos Andrés Díaz León.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
