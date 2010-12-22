@@ -1,0 +1,13 @@
+1. Delégase en los Secretarios Regionales Ministeriales I, II, III, IV, V, VI, VII, VIII, IX, X, XI, XII, XIV y XV, la facultad de conceder permisos internacionales de transporte terrestre de pasajeros y carga en el marco del Acuerdo sobre Transporte Internacional Terrestre, aprobado por decreto supremo N° 257/1991 (Ministerio de Relaciones Exteriores), a las empresas de transporte cuyo domicilio principal se encuentre dentro de la respectiva Región. Asimismo, podrán suspender o cancelar los permisos, sin perjuicio de aplicar amonestación, si procediere.
+En ausencia o impedimento del Secretario Regional Ministerial de Transportes y Telecomunicaciones respectivo y en la eventualidad de ausencia o impedimento del subrogante regional, la facultad será ejercida mientras dure la ausencia o impedimento de todos ellos, por don Pablo Ortiz Méndez, funcionario de la planta directiva, grado 4° de la EUS, Jefe del Departamento de Asuntos Internacionales y, en ausencia de este último, la facultad será ejercida por el funcionario a contrata, profesional grado 9º de la EUS, don Enrique Arce Klein, ambos de la Subsecretaría de Transportes.
+2. Los permisos internacionales sólo podrán concederse a través de los pasos fronterizos habilitados que se designan en la resolución exenta Nº 35 de la Dirección Nacional de Fronteras y Límites anteriormente citada. En todo caso, los permisos que se otorguen en el ejercicio de esta facultad podrán además de los pasos fronterizos de su Región, comprender el uso de pasos fronterizos habilitados fuera de ella. Asimismo, la concesión de permisos que contemplen el uso de otros pasos fronterizos requerirá en cada caso del informe de la Dirección Nacional de Fronteras y Límites.
+3. Los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones, enviarán por correo electrónico al Departamento de Asuntos Internacionales de la Subsecretaría de Transportes, antes del día 5 de cada mes, un listado de los permisos concedidos en el mes inmediatamente anterior, con la siguiente información:
+- Nombre y domicilio legal de la empresa en el país de origen,
+- Nombre del representante legal de la empresa en el país de origen,
+- Naturaleza del transporte,
+- Modalidad del tráfico a efectuar,
+- Origen y destino del viaje y,
+- Vigencia del permiso.
+4. En el ejercicio de esta facultad, dichos profesionales podrán suscribir "Por orden del Ministro de Transportes y Telecomunicaciones", las resoluciones correspondientes a la materia delegada.
+5. Déjese sin efecto la resolución exenta N° 1.427 de fecha 22 de diciembre de 2004 del Ministerio de Transportes y Telecomunicaciones.
+6. Por razones impostergables de buen servicio, la presente resolución entrará en vigencia desde la fecha de dictación.
