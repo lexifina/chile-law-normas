@@ -1,0 +1,5 @@
+1° Autorízase a la Compañía Nacional de Fuerza Eléctrica S.A., CONAFE, para transferir de Energía del Limarí S.A., ENELSA, las concesiones de servicio público de distribución de energía eléctrica que le fueran otorgadas a esta última según los decretos supremos que se detallan a continuación, incluidas las servidumbres, eléctricas y prediales, que se indican en los respectivos decretos:
+2° CONAFE, dentro del plazo de seis meses, contado desde la fecha de publicación en el Diario Oficial del presente decreto, deberá cumplir con todas las condiciones que el DFL N° 4/20.018, ya citado, establece para ser concesionario.
+3° Las concesiones indicadas continuarán sujetas al mismo régimen jurídico a que estaban sometidas con anterioridad al presente acto administrativo y su transferencia, salvo expresa autorización legal, no podrá significar alteración en las obligaciones de los usuarios.
+En particular, las concesiones de cuya transferencia se trata, seguirán rigiéndose por las tarifas aplicables a ENELSA.
+4° El presente decreto deberá ser reducido a escritura pública por el interesado, antes de 30 días contados desde su publicación en el Diario Oficial.
