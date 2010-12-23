@@ -1,0 +1,12 @@
+CONTRALORÍA GENERAL DE LA REPÚBLICA
+División Jurídica
+Cursa con alcance decreto Nº 54, de 2010, del Ministerio de Defensa Nacional, Subsecretaría para las Fuerzas Armadas
+Nº 74.089.- Santiago, 10 de diciembre de 2010.
+Esta Entidad de Control ha dado curso al decreto Nº 54, de 2010, del Ministerio de Defensa Nacional, Subsecretaría para las Fuerzas Armadas, mediante el cual se derogan los decretos Nºs. 158, de 1993, y 158, de 2001, ambos de la citada Secretaría de Estado, Subsecretaría de Aviación, que aprobaron los Reglamentos Orgánicos y de Funcionamiento de la Escuela Técnica Aeronáutica y del Departamento de Bienestar Social de la Dirección General de Aeronáutica Civil, respectivamente.
+No obstante, cumple con hacer presente que las disposiciones internas que regirán a contar de la publicación del presente decreto, a que se alude en el Nº 2 del documento en examen, destinadas a regular el funcionamiento y procedimientos de la Escuela Técnica Aeronáutica y del Departamento de Bienestar Social de la Dirección General de Aeronáutica Civil, de acuerdo con lo previsto en el artículo 7º, letra hh), del decreto Nº 222, de 2004, del Ministerio de Defensa Nacional, Subsecretaría de Aviación, Reglamento Orgánico y de Funcionamiento de la Dirección General de Aeronáutica Civil, deben abarcar sólo aspectos de organización y administración interna, acorde con lo previsto en el inciso segundo del artículo 31, de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado.
+Lo expresado, en consonancia con el artículo 53, inciso final, del decreto con fuerza de ley Nº 2, de 2009, del Ministerio de Educación -que fija el texto refundido, coordinado y sistematizado de la ley Nº 20.370 con las normas no derogadas del decreto con fuerza de ley Nº 1, de 2005, de dicho Ministerio, a su vez texto refundido de la ley Nº 18.962, Orgánica Constitucional de Enseñanza-, el artículo 28 de la ley Nº 16.752, que Fija Organización y Funciones y Establece Disposiciones Generales a la Dirección General de Aeronáutica Civil, y el artículo 5º de la ley Nº 18.712, que Aprueba Nuevo Estatuto de los Servicios de Bienestar Social de las Fuerzas Armadas.
+Con el alcance que antecede se ha tomado razón del acto administrativo del rubro.
+Saluda atentamente a Ud., Ramiro Mendoza Zúñiga, Contralor General de la República.
+Al señor
+Ministro de Defensa Nacional
+Presente
