@@ -1,1 +1,0 @@
-Publíquese el presente decreto en el Diario Oficial.- Anótese, comuníquese a todas las Direcciones y Unidades Municipales, al Juzgado de Policía Local de Peñalolén, publíquese, cúmplase, hecho, archívese.- Luz Marina Román Duk, Alcalde (S).- Oscar Dillems Cartes, Secretario Municipal (S).
