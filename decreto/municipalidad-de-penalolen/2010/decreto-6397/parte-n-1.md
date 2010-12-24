@@ -1,0 +1,1 @@
+1.- Deróguese a partir de la fecha de publicación en el Diario Oficial de la nueva Ordenanza para la Cobranza de Contribuciones de Patentes, Permisos y Derechos Municipales Morosos de la Comuna de Peñalolén, el Decreto N° 549 de 15.11.1985 que aprobó la Ordenanza para la Cobranza de Contribuciones, Patentes, Permisos y Derechos Municipales Morosos.

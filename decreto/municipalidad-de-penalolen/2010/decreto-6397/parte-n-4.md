@@ -1,0 +1,1 @@
+4.- Publíquese en el Diario Oficial y en la página web institucional la nueva Ordenanza para la Cobranza de Contribuciones de Patentes, Permisos y Derechos Municipales Morosos de la Comuna de Peñalolén, de acuerdo a lo dispuesto en el artículo 48 de la Ley N° 19.880.
