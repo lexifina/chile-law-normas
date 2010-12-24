@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL BÍO BÍO PARA LOS AÑOS 2010 Y SIGUIENTES, PARA LA EJECUCIÓN DEL PROYECTO "REPOSICIÓN COSTANERA DE DICHATO, COMUNA DE TOMÉ"
+Santiago, 21 de diciembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 849 exento.- Visto: El artículo 51 de la ley Nº 16.391, en su texto reemplazado por el artículo único del DL Nº 1.523, de 1976; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983, agregado por la letra d) del artículo único del DS Nº 91 (V. y U.), de 1994; el oficio Nº 26.533, de 9 de junio de 2008, de la Contraloría General de la República, en el cual establece que los decretos que aprueban programas de expropiaciones no están afectos al trámite de toma de razón; el ordinario Nº 2840/782, de 15 de diciembre de 2010 del Secretario Regional Ministerial de Vivienda y Urbanismo del Bío Bío; y los demás antecedentes que se acompañan,
+Decreto:
