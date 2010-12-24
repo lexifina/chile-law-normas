@@ -1,0 +1,1 @@
+4.- Publíquese en el Diario Oficial y en la página web institucional la nueva Ordenanza Municipal sobre Condiciones Generales para la Fijación de Tarifas de Aseo, Exenciones Totales y Parciales del Servicio Domiciliario por Extracción de Basuras de la Comuna de Peñalolén, de acuerdo a lo dispuesto en el artículo 48 de la Ley N° 19.880.
