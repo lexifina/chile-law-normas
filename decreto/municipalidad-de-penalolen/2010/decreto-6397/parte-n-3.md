@@ -1,0 +1,1 @@
+3.- La nueva Ordenanza para la Cobranza de Contribuciones de Patentes, Permisos y Derechos Municipales Morosos de la Comuna de Peñalolén comenzará a regir desde la fecha de su publicación en el Diario Oficial.
