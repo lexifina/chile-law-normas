@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todas las direcciones y unidades municipales, al Juzgado de Policía Local de Peñalolén, publíquese, cúmplase y hecho, archívese.- Claudio Orrego Larraín, Alcalde.- Leonardo Jaña López, Secretario Municipal (S).
