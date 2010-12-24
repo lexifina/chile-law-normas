@@ -1,0 +1,6 @@
+# Resolución 8442 EXENTA de 2010, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EXTRAORDINARIA Y SIMPLIFICADA PARA LA ASIGNACIÓN DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DECRETO N° 255, DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE TODAS LAS COMUNAS DE LAS REGIONES DE O'HIGGINS Y DEL MAULE Y DE LAS COMUNAS CON POBLACIÓN MENOR DE 30.000 HABITANTES DE LAS REGIONES DE VALPARAÍSO Y DE LA ARAUCANÍA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1021495&idVersion=2010-12-24>
+- Date: 2010-12-24 (LeyChile (BCN), versión «Texto Original» vigente desde el 24 de diciembre de 2010 (2010-12-24); publicada en el Diario Oficial el 24 de diciembre de 2010, promulgada el 21 de diciembre de 2010)
+- Text layer: html
+- Units: full text (no article headings found)
