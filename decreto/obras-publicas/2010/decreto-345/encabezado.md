@@ -1,0 +1,16 @@
+APRUEBA CONVENIO AD-REFERÉNDUM Nº2 DEL CONTRATO DE CONCESIÓN DE LA OBRA PÚBLICA FISCAL DENOMINADA "EMBALSE CONVENTO VIEJO II ETAPA, VI REGIÓN"
+Núm. 345.- Santiago, 6 de septiembre de 2010.- Vistos:
+- El DFL MOP Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 15.840, de 1964, Orgánica del Ministerio de Obras Públicas y del DFL Nº 206, de 1960, Ley de Caminos.
+- El decreto supremo MOP N° 900, de 1996, que fijó el texto refundido, coordinado y sistematizado del DFL MOP Nº 164, de 1991, Ley de Concesiones de Obras Públicas, en particular su artículo 19º.
+- El decreto supremo MOP Nº 956, de 1997, Reglamento de la Ley de Concesiones, en particular su artículo 69º.
+- El decreto supremo MOP N° 273, de fecha 27 de abril de 2005, que adjudicó el contrato de concesión para la ejecución, conservación y explotación de la obra pública fiscal denominada "Embalse Convento Viejo II Etapa, VI Región".
+- La resolución DGOP (exenta) N° 5721, de fecha 3 de diciembre de 2009.
+- El decreto supremo MOP N° 97, de fecha 18 de enero de 2010.
+- El Oficio Ord. N° IF-CV-EX 139/10, de fecha 4 de marzo de 2010, del Inspector Fiscal.
+- La resolución Nº 1600 de 2008, de la Contraloría General de la República, que fijó normas sobre exención del trámite de toma de razón.
+Considerando:
+- Que los artículos 19º de la Ley de Concesiones de Obras Públicas y 69º de su Reglamento, establecen que el Ministerio de Obras Públicas, desde que se perfeccione el contrato, podrá modificar, por razones de interés público y urgencia, las características de las obras y servicios contratados, debiendo compensar al concesionario con las indemnizaciones necesarias en caso de perjuicio, acordando con aquél indemnizaciones que podrán expresarse en el plazo de la concesión, en las tarifas, en los aportes o subsidios o en otros factores del régimen económico de la concesión pactados, pudiendo utilizar uno o varios factores a la vez.
+- Que mediante resolución DGOP (exenta) N° 5721, de fecha 3 de diciembre de 2009, y decreto supremo MOP N° 97, de fecha 18 de enero de 2010, se modificaron las características de las obras y servicios del contrato de concesión, en el sentido que la Sociedad Concesionaria debió disponer la entrega de un caudal de agua hasta un volumen máximo de 32.000.000 de metros cúbicos.
+- Que, la modificación de las características de las obras y servicios del contrato de concesión dispuesta mediante resolución DGOP (exenta) N° 5721 y decreto supremo MOP N° 97, involucra para la Sociedad Concesionaria perjuicios, lo que de conformidad con las disposiciones legales citadas, obliga al MOP a compensar a la Sociedad Concesionaria acordando con ella las indemnizaciones necesarias para restablecer el equilibrio económico y financiero del contrato, de manera de no comprometer su buen desarrollo y término. Para tal efecto, las partes han suscrito el Convenio Ad - Referéndum N° 2, de fecha 4 de agosto de 2010.
+- Que, a objeto de dar cumplimiento a lo indicado en los artículos 19° de la Ley de Concesiones de Obras Públicas y 69° de su Reglamento, se hace necesaria la dictación del presente decreto supremo fundado, que aprueba el Convenio Ad - Referéndum N° 2, de fecha 4 de agosto de 2010,
+Decreto:
