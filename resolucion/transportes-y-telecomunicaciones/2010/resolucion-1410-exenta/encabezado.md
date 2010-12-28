@@ -1,0 +1,7 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR VÍAS QUE SE SEÑALAN Y DÍAS QUE SE INDICAN
+Núm. 1.410 exenta.- Antofagasta, 17 de noviembre de 2010.- Visto: La ley Nº18.059; el DFL Nº1 de 2007, del Ministerio de Transportes y Telecomunicaciones que "Fija texto refundido, coordinado y sistematizado de la Ley de Tránsito"; el DS Nº83 de 1985 y sus modificaciones, y las resoluciones Nos 59 de 1985 y 39 de 1992, todos del Ministerio de Transportes y Telecomunicaciones; la resolución exenta Nº659, de 29 de julio de 2010, de la Dirección Regional de Vialidad; oficio de fecha 10 de septiembre y 8 de noviembre de 2010, ambos de Constructora Agua Santa S.A.; y la demás normativa vigente que resulte aplicable.
+Considerando:
+1) Que mediante la resolución exenta Nº659, de 2010, citada en el Visto, se aprueba el Convenio Ad-Referendum "Camino de Acceso Botadero de Cenizas".
+2) Que mediante los oficios citados en el Visto, la Constructora Agua Santa S.A. -ejecutora del proyecto señalado en el considerando anterior- solicita la suspensión de tránsito vehicular en la Ruta 1 entre los kms 57 y 59, desde el 19 de noviembre hasta el 30 de diciembre de 2010.
+4) Que, en consecuencia, existe una causa justificada en los términos del artículo 113 del DFL Nº1 de 2007, del Ministerio de Transportes y Telecomunicaciones, para disponer la medida que se establece en la parte resolutiva del presente acto administrativo,
+Resuelvo:
