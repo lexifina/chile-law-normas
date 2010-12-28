@@ -1,0 +1,1 @@
+Fíjase el valor de la Cuota de Ahorro para el Pago Ordinario de Dividendos en $518,73 (quinientos dieciocho pesos coma setenta y tres centavos), para el período comprendido entre el 1º de enero y el 31 de diciembre del 2011.
