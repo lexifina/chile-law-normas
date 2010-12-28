@@ -1,0 +1,2 @@
+1.- Suspéndase por el plazo de 3 años, contados desde el 1 de enero de 2011 inclusive, la inscripción en los Registros Pesqueros Artesanales de la XV Región de Arica y Parinacota, I Región de Tarapacá y II Región de Antofagasta, en todas sus categorías, en la sección pesquería del recurso Pulpo del norte Octopus mimus, por haber alcanzado el estado de plena explotación en dicha área de pesca.
+2.- Transcríbase copia de la presente resolución al Servicio Nacional de Pesca y a la Dirección General del Territorio Marítimo y Marina Mercante.
