@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN Nº1.750 EXENTA, DE 2003
+Núm. 3.674 exenta.- Valparaíso, 15 de noviembre de 2010.- Visto: Lo dispuesto en los artículos Nº53 y 57 del DS Nº212 de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº1.750, de 23 de septiembre de 2003, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso; el ordinario Nº664, de 26 de octubre de 2010, de la Dirección de Tránsito de la I. Municipalidad de Los Andes, el oficio Nº892, de 7 de octubre de 2010, de la Prefectura de Carabineros del Aconcagua, que adjunta informe favorable, y demás normativa aplicable.
+Considerando
+Que mediante resolución exenta Nº1.750, de 23 de septiembre de 2003, citada en el visto, se fijaron trazados a los servicios de locomoción colectiva interurbana y rural al interior de la zona urbana de la comuna de Los Andes.
+Que de acuerdo a lo informado por Carabineros de Chile, Prefectura del Aconcagua y por la Dirección de Tránsito de la I. Municipalidad de Los Andes, mediante oficios Nºs. 892 y 664, de 7 y 26 de octubre de 2010, respectivamente, es posible efectuar modificaciones a los trazados establecidos, con la finalidad de regular de mejor manera el tránsito al interior de la comuna,
+Resuelvo:
