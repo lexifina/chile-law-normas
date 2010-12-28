@@ -1,0 +1,4 @@
+1.- Fíjase para el recuso Navajuela Tigelus dombeii la talla mínima de extracción de 65 milímetros en el área marítima de la VIII Región.
+2.- Prohíbese la extracción, posesión, transporte, comercialización y almacenamiento del mencionado recurso bajo el tamaño mínimo establecido en el numeral precedente, de conformidad con lo dispuesto en el artículo 112 letra d) de la Ley General de Pesca y Acuicultura.
+3.- El Servicio Nacional de Pesca deberá adoptar las medidas y efectuar los controles necesarios para el cumplimiento de lo dispuesto en la presente resolución, de conformidad con las disposiciones de la Ley General de Pesca y Acuicultura.
+4.- La infracción a las disposiciones de la presente resolución será sancionada de conformidad con el procedimiento y penas contempladas en la Ley General de Pesca y Acuicultura.
