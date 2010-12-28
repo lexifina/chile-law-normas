@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Waldo Vivallo Sandoval, Director Nacional (S), Servicio Nacional de Geología y Minería.- Andrés Mac-Lean Vergara.- Vicepresidente Ejecutivo (P).- Comisión Chilena del Cobre.
