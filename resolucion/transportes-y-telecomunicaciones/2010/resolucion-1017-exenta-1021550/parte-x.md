@@ -1,0 +1,4 @@
+1. Prohíbase la circulación en la Ruta 115-CH, a contar del día 8 de noviembre de 2010 hasta el 30 de abril de 2011, ambas fechas inclusive, en el tramo comprendido desde el kilómetro 138,500 (sector Cortina - Pretil Laguna del Maule) al kilómetro 161,500 (sector Límite Internacional).
+2. La empresa a cargo de la ejecución de las obras será responsable de instalar y mantener la señalización de tránsito, que informe con antelación la suspensión del tránsito vehicular en el tramo indicado, además de difundir en la comunidad por los medios de comunicación disponibles, en la provincia de Talca, la aplicación de la medida.
+3. Carabineros de Chile e inspectores fiscales y municipales fiscalizarán el cumplimiento de la presente resolución.
+4. Por razones impostergables de buen servicio, la presente resolución entrará en vigencia a contar de la fecha de su dictación.
