@@ -1,0 +1,5 @@
+1. Apruébase el Instructivo de Planteles de Ani-males Ovinos Bajo Certificación Oficial, I-PP-IT-018.
+2. Apruébase el Formulario de Planteles de Ani-males Ovinos Bajo Certificación Oficial, F-PP-IT-052.
+3. La obligatoriedad de la incorporación al Programa PABCO de los planteles ovinos para exportar sus carnes, productos y subproductos aptos para consumo humano, dependerá de las exigencias definidas por los servicios oficiales de los países de destino de las exportaciones, esta obligatoriedad será determinada por el SAG.
+4. Los establecimientos actualmente inscritos en el Programa PABCO, deberán cumplir con los requerimientos que estén establecidos en el Manual de Procedimiento de Planteles de Animales Tradicionales Bajo Certificación Oficial P-PP-IT-007 e Instructivo de Planteles de Animales Ovinos Bajo Certificación Oficial I-PP-IT-018, para lo cual dispondrán de un plazo de ocho meses contados desde la publicación de la presente resolución en el Diario Oficial.
+5. Derógase la resolución Nº3.902 de 2004 que aprueba Manual de Procedimientos de Planteles Animales Bajo Certificación Oficial Especie Ovina.
