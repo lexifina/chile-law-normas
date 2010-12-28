@@ -1,0 +1,6 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR VÍAS QUE SE SEÑALAN EN DÍAS Y HORARIOS QUE SE INDICAN
+Núm. 466 exenta.- Arica, 2 de noviembre de 2010.- Visto: La ley Nº18.059, los artículos 96, 107, 112 y 113 del DFL Nº1, de 2007, del Ministerio de Transportes y Telecomunicaciones, que "Fija texto refundido, coordinado y sistematizado de la Ley de Tránsito"; el decreto supremo Nº83 de 1985 y sus modificaciones y las resoluciones Nºs. 59 de 1985 y 39 de 1992, todos del Ministerio de Transportes y Telecomunicaciones; oficio del Administrador Contrato - Arica de la empresa Dust Control S.A., Nºde Ingreso Interno 1523, de 28 de octubre de 2010; y demás normativa aplicable.
+Considerando:
+1. Que mediante oficio del Administrador de Contrato de la empresa Dust Control S.A., citado en el Visto, se solicita suspensión de tránsito vehicular en diferentes calles de la ciudad de Arica, por proyecto denominado "Mitigación y Mantención en Polígono con Presencia de Polimetales en Arica".
+2. Que en consecuencia, existe una causa justificada en los términos del artículo 113 del DFL Nº1 de 2007, del Ministerio de Transportes y Telecomunicaciones, citado en Visto, para disponer la medida que se establece en el presente acto administrativo,
+Resuelvo:
