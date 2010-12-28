@@ -70,20 +70,31 @@ b) Servicios desde y hacia San Felipe:
 Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Argentina, Rancagua, Esmeralda, Av. Santa Teresa, Av. Argentina Poniente, San Rafael, Ruta 60 Ch.
 c) Servicios desde el sector poniente hacia el sector sur-poniente de la comuna de Los Andes y viceversa:
 Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Santa Teresa, Ruta 57 Ch y viceversa.
-d) Servicios desde y hacia la comuna de Calle Larga:
-Ruta 57 Ch, Av. Santa Teresa de Los Andes, Av.
-Argentina, Rancagua, Esmeralda, Av. Santa Teresa de Los Andes, Ruta 57 Ch, o bien, Ruta 57 Ch, Av.
-Santa Teresa de Los Andes, Av. Argentina, Membrillar, Av. Chacabuco, Av. Santa Teresa de Los Andes, Ruta 57 Ch.
-e) Servicios desde y hacia el sector de San Vicente:
-Av. Pascual Baburizza, Av. Independencia, Av.
-Argentina, Membrillar, Av. Chacabuco, Av. Pascual Baburizza.
+d) Servicios desde y hacia la comuna de calle Larga: Ruta
+57 CH, Av. Santa Teresa de Los Andes, Av. Argentina,
+Membrillar, Esmeralda, Av. Santa Teresa de Los Andes,
+Ruta 57 CH, o bien, Ruta 57 CH, Av. Santa Teresa de
+Los Andes, Av. Argentina, Membrillar, Av. Chacabuco,
+Av. Santa Teresa de Los Andes, Ruta 57 CH, o bien,
+Ruta 57 CH, Av. Santa Teresa de Los Andes, Rodríguez,
+Membrillar, Esmeralda, Av. Santa Teresa de Los Andes,
+Ruta 57 CH, o bien, Ruta 57 CH, Av. Santa Teresa de
+Los Andes, Av. Chacabuco, Av. Independencia, Esmeralda,
+Av. Santa Teresa de Los Andes, Ruta 57 CH.
+e) Servicios desde y hacia el sector de San Vicente: Av.
+Pascual Baburizza, Av. Independencia, Av. Argentina,
+Membrillar, Av. Chacabuco, Av. Pascual Baburizza, o
+bien, Av. Pascual Baburizza, Av. Independencia,
+Esmeralda, Membrillar, Av. Chacabuco, Av. Pascual
+Baburizza.
 f) Servicios desde y hacia el sector Oriente de la comuna de Los Andes:
 Ruta 60 Ch, General del Canto, Av. Argentina Oriente, Av. Argentina, Membrillar, O'Higgins, Av.
 Independencia, General del Canto, Ruta 60 Ch.
 g) Servicios desde y hacia la comuna de San Esteban (continúen o no hacia San Felipe)
 Puente David García, Av. Hermanos Clark, Av.
 Argentina, Rancagua, Esmeralda, Papudo, Av.
-Argentina, Av. Hermanos Clark, Puente David García, o bien, Puente David García, Av. Hermanos Clark, Av. Argentina, Carlos Díaz, Av. Argentina, Rancagua, Esmeralda, Papudo, Av. Argentina, Av.
+Argentina, Av. Hermanos Clark, Puente David García, o bien, Puente David García, Av. Hermanos Clark, Av. Argentina,
+Carlos Díaz, Av. Argentina, Rancagua, Esmeralda, Papudo, Av. Argentina, Av.
 Hermanos Clark, Puente David García.
 h) Servicios desde y hacia la comuna de Rinconada (continúen o no hacia San Felipe):
 Camino Los Villares, Esmeralda Poniente, Balmaceda, Rodríguez, Av. Santa Teresa de Los Andes, Av.
