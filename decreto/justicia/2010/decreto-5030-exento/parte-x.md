@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Instituto de Estudios Regionales de Atacama", que podrá usar también el nombre de "O.N.G. Ical Atacama", con domicilio en la Provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº57, con fecha 25 de junio de 2010, en la Notaría de Copiapó, de don Hernán Cañas Valdés, bajo la suplencia de don Armando Campos Ortega.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
