@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA DE COBROS EN ESTABLECIMIENTOS DE SALUD
+Núm. 1.959 exento.- Colbún, diciembre 22 de 2010.- Vistos: Estos antecedentes, el decreto alcaldicio Nº 244/21.12.81, que crea el Depto. de Salud Municipal de Colbún; la resolución Nº 1.600 de 2008 de la Contraloría General de la República. La ley 19.378, que establece Estatuto de Atención Primaria de Salud Municipal, ord. Nº 113 de fecha 22.09.10., que comunica acuerdo del Honorable Concejo Municipal, que aprueba Ordenanza de Cobros de Establecimientos de Salud de la comuna de Colbún y las atribuciones establecidas en la ley Nº 18.695/88, Orgánica Constitucional de Municipalidades.
+Decreto:
