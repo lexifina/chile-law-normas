@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 3.642 EXENTA, DE 2004
+Núm. 3.838 exenta.- Valparaíso, 22 de diciembre de 2010.- Visto: Lo informado por el Consejo Zonal de Pesca de la I y II Regiones mediante oficio Ord./ZI/Nº 1304, de fecha 26 de octubre de 2010; lo dispuesto en el DFL Nº 5 de, 1983, del Ministerio de Economía, Fomento y Reconstrucción; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las resoluciones exentas Nº 3.642 de 2004, Nº 3.566 de 2006 y Nº 3.122 de 2008, todas de esta Subsecretaría.
+Resuelvo:
