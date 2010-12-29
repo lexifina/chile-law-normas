@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo La Esperanza 33", que podrá usar también el nombre de "O.N.G. LA ESPERANZA 33", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº369, con fecha 8 de septiembre de 2010, en la Notaría de Santiago, de don Francisco Javier Leiva Carvajal, y la escritura pública de fecha 3 de noviembre de 2010, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
