@@ -1,0 +1,6 @@
+1. Prohíbase la circulación de todo vehículo motorizado en calle Colo Colo entre calle de servicio de Av. Santa María y Av. Argentina, entre las 10:00 horas del día 26 de noviembre de 2010 y las 21:00 horas del día 27 de noviembre de 2010 y entre las 14:00 horas del día 29 de noviembre de 2010 y las 21:00 horas del día 30 de noviembre de 2010.
+2. El responsable de la faena deberá difundir por los medios de comunicación, oportunamente, a la ciudadanía de la suspensión de tránsito vehicular.
+3. El peticionarlo deberá dar cumplimiento a lo dispuesto en el artículo 96º del DFL Nº 1 de 2009, del Ministerio de Transportes y Telecomunicaciones, citado en Visto.
+4. La instalación de las señaléticas y medidas de seguridad vial se autorizarán 24 horas antes de la faena y deberá ser visado por la Dirección de Tránsito y Transporte Público de la Municipalidad de Arica.
+5. Las calles mencionadas en el primer resuelvo deberán ser entregadas para el tránsito público en la fecha indicada o antes, si el desarrollo de los trabajos programados así lo permitiera. Carabineros de Chile y la Dirección de Tránsito y Transporte Público Municipal dispondrán las medidas necesarias al efecto.
+6. Por razones impostergables de buen servicio, la presente resolución rige desde su dictación.
