@@ -1,0 +1,5 @@
+1) Regularícese el nombramiento de don René Muga Escobar como consejero representante de las organizaciones empresariales, propuesto por la Confederación de la Producción y del Comercio, quien asumió en sus funciones con fecha 3 de abril de 2007;
+2) Regularícese el nombramiento de don Pablo Bobic Concha como consejero representante de las organizaciones empresariales propuesto por la Confederación de la Producción y del Comercio, quien asumió en sus funciones con fecha 23 de septiembre de 2009, en reemplazo del señor René Muga Escobar quien presentó su renuncia con esa misma fecha, y;
+3) Nómbrase a contar del día 20 de mayo de 2010 a los siguientes integrantes de la Comisión Asesora Presidencial para la Protección de los Derechos de las Personas, en representación de las organizaciones que se indican:
+a) Federico José Joannon Errázuriz, cédula nacional de identidad número 7.051.178-9, en representación de las organizaciones de consumidores, en reemplazo de doña Olga Morris Barrios.
+b) Pablo Bobic Concha, cédula nacional de identidad número 7.012.912-4, en representación de las organizaciones del sector empresarial, en reemplazo de don René Muga Escobar.
