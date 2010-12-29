@@ -1,0 +1,6 @@
+1. Prohíbase excepcionalmente y en forma transitoria la circulación de todo vehículo motorizado en la pista derecha de la calzada poniente de Av. Cdte. San Martín entre el inicio y final del Balneario El Laucho, por un periodo de 40 días, esto es, entre el viernes 12 de noviembre hasta el 21 de diciembre de 2010.
+2. El peticionario deberá dar cumplimiento a lo dispuesto en el artículo 96 de DFL Nº 1 de 2009, de Transportes y Justicia, citado en Visto.
+3. El ejecutante de la obra deberá difundir por los medios de comunicación, oportunamente, a la ciudadanía de la suspensión de tránsito vehicular.
+4. La instalación de las señalizaciones de tránsito y medidas de seguridad vial se autorizarán 24 horas antes del evento y deberán ser visadas por la Dirección de Tránsito y Transporte Público de la Municipalidad de Arica.
+5. Las calles mencionadas en el numeral 1 deberán ser entregadas para el tránsito público en la fecha indicada o antes, si el desarrollo de los trabajos programados así lo permitiera. Carabineros de Chile y la Dirección de Tránsito y Transporte Público Municipal dispondrán las medidas necesarias al efecto.
+6. Por razones impostergables de buen servicio, la presente Resolución rige desde su dictación.
