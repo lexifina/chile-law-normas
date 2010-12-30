@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 10 de diciembre de 2010.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Rodrigo Hinzpeter Kirberg, Ministro del Interior.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Felipe Bulnes Serrano, Ministro de Justicia.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
