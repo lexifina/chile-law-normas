@@ -1,0 +1,1 @@
+Por la presente, se ha modificado la resolución exenta Nº 4.295, de 2002 , modificada por la resolución exenta Nº 1.626, de 2008, ambas del Ministerio de Educación, que aprobó planes y programas especiales de estudio de 3º y 4º año de Educación Media al Colegio Compañía de María - Seminario, comuna de Providencia, provincia de Santiago, Región Metropolitana.
