@@ -1,0 +1,1 @@
+Artículo primero: Créase una Comisión Asesora del Presidente de la República, en adelante, la Comisión, cuyo objetivo será proponer una estrategia nacional que contenga aquellas medidas destinadas a contrarrestar o detener el proceso de sequía, así como paliar los eventuales efectos negativos que se produzcan en dicho ámbito.

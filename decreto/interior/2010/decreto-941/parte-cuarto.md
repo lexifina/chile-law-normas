@@ -1,0 +1,1 @@
+Artículo cuarto: En cada Región del país corresponderá al respectivo Intendente Regional, en ejercicio de sus funciones y atribuciones, coordinar las acciones que sean necesarias para implementar las medidas propuestas por la Comisión al Presidente de la República, de conformidad a las instrucciones que imparta esta última autoridad.

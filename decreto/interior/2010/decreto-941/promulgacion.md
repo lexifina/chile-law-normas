@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Hinzpeter Kirberg, Ministro del Interior.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Hernán de Solminihac Tampier, Ministro de Obras Públicas.- José Antonio Galilea Vidaurre, Ministro de Agricultura.- Ricardo Raineri Bernain, Ministro de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Rodrigo Ubilla Mackenney, Subsecretario del Interior.
