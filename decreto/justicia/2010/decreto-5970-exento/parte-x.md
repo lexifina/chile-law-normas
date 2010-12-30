@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Juez Juan Guzmán", que también podrá usar indistintamente el nombre de "Fundación Concordia y Justicia", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de julio de 2009, y 29 de abril de 2010, ambas otorgadas ante la Notario Público de Santiago, doña Elena Torres Seguel.
