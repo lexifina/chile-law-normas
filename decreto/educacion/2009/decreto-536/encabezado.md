@@ -1,0 +1,9 @@
+MODIFICA DECRETO Nº 1.316, DE 1996
+Núm. 536.- Santiago, 30 de diciembre de 2009.
+Considerando:
+Que, la ley Nº 20.407, de Presupuestos del Sector Público para el año 2010, Partida 09, Capítulo 01, Programa 20, Subtítulo 24, Ítem 01, Asignación 256, Glosa Nº 06, incluye el financiamiento para el incremento de la subvención de internado, que establece el artículo Nº 11 del DFL Nº 2, de 1998, del Ministerio de Educación;
+Que, la misma ley señala que la creación y ampliación de internados se hará de acuerdo al decreto supremo Nº 1.316, de 1996, del Ministerio de Educación, y sus modificaciones;
+Que, además, ella indica que la cantidad de nuevos cupos de alumnos internos que podrá incrementarse a través de los proyectos de construcción o reposición de internados que se ejecuten durante el año 2010, se establecerá mediante la modificación del citado decreto, antes del 31 de diciembre de 2009;
+Que, el decreto supremo Nº 662, de 2008, del Ministerio de Educación, modificó el decreto supremo Nº 1.316, de 1996, y sus modificaciones, fijando además su texto refundido; y
+Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado se fijó por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia, en la ley Nº 20.407, de Presupuestos del Sector Público para el año 2010, Partida 09, Capítulo 01, Programa 20, Subtítulo 24, ítem 01, Asignación 256, Glosa Nº 06; en la ley Nº 18.956, de 1990, que reestructura el Ministerio de Educación Pública; en el decreto supremo Nº 662, de 2008, del Ministerio de Educación, que modifica decreto Nº 1.316, de 1996, y sus modificaciones, en la forma que señala y fija su texto refundido; y la resolución Nº 1.600 de 2008 de la Contraloría General de la República;
+Decreto:
