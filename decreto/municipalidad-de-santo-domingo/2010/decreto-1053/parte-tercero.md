@@ -1,0 +1,1 @@
+Tercero.- Comuníquese, archívese, publíquese.-
