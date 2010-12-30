@@ -1,0 +1,7 @@
+CREA COMISIÓN ASESORA DEL PRESIDENTE DE LA REPÚBLICA PARA LA SEQUÍA
+Santiago, 26 de noviembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 941.- Considerando: Que los eventos climáticos extremos, como ocurre con la sequía, pueden afectar el suministro de servicios básicos para la población y perjudicar gravemente la producción agropecuaria nacional.
+Que, el análisis de la actual situación hídrica de algunas zonas geográficas del territorio nacional y lo acaecido en años anteriores en diversas comunas del país que se han visto seriamente afectadas por la sequía, impone a la Administración el deber de actuar anticipadamente, previniendo y mitigando los efectos de estos eventos extremos, a fin de concurrir en ayuda de los afectados de manera oportuna y eficiente.
+Que, con tal objeto, es necesario disponer de una instancia a nivel central que asista al Presidente de la República en el diseño, promoción y coordinación de las estrategias necesarias para adoptar las medidas adecuadas en caso de sequía, permitiendo así la aplicación de las normas administrativas y económicas adecuadas para paliar sus efectos y consecuencias.
+Visto: Lo dispuesto en el artículo 32, Nº 6, de la Constitución Política de la República; en la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
