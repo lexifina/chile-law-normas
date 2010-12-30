@@ -1,6 +1,6 @@
 # Ley 18.953: DICTA NORMAS SOBRE MOVILIZACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30323&idVersion=1990-03-09>
-- Date: 1990-03-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de marzo de 1990 (1990-03-09); publicada en el Diario Oficial el 9 de marzo de 1990, promulgada el 22 de febrero de 1990)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30323&idVersion=2010-12-30>
+- Date: 2010-12-30 (LeyChile (BCN), versión «Última Versión» vigente desde el 30 de diciembre de 2010 (2010-12-30))
 - Text layer: html
 - Units: 27
