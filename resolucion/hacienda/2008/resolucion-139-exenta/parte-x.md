@@ -1,3 +1,0 @@
-Extracto de la resolución exenta SII Nº 139, de 29 de octubre de 2008, que delega en el Jefe del Departamento Subdirección Jurídica, la facultad de decidir la interposición de querella o denuncia criminal y de asumir la representación y defensa del Fisco en los delitos que se indica. Además, delega en los Directores Regionales la facultad de asumir la representación y defensa del Fisco en los delitos que señala.
-Deroga, además, las resoluciones Ex. SII Nº 56, de 1 de octubre de 2003, y Nº 72, de 12 de diciembre de 2003, de esta Dirección.
-El texto íntegro de la resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y además, aparecerá en el Boletín del SII del mes de octubre de 2008.
