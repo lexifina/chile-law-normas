@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Lomo", pudiendo usar como nombre de fantasía "Lomo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de junio y 26 de agosto, ambas de 2010, otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
