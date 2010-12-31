@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 5º EUR, para el Departamento de Operaciones Habitacionales, dependiente del Servicio de Vivienda y Urbanización de la Región de Coquimbo, con desempeño en la ciudad de Coquimbo, cuya convocatoria se publicó en el Diario Oficial de 16 de agosto de 2010.
