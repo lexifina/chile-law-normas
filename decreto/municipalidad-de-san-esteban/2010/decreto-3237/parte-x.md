@@ -1,0 +1,1 @@
+1. El H. Concejo Municipal acuerda fijar, en forma definitiva la tasa a que se refiere el artículo 24 del decreto ley Nº 3.063 (Ley de Rentas) en el 5/1.000 (cinco por mil) del capital propio de cada contribuyente.
