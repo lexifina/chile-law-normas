@@ -1,0 +1,2 @@
+1.- Asígnase un total de 30 puntos a los proyectos presentados al Programa Fondo Solidario de Vivienda de acuerdo al Visto a), específicamente el artículo 37 y según reunión de fecha 29.12.2008 del Jurado Regional que estableció los siguientes factores de evaluación y sus ponderaciones para el año 2009, los que regirán para el año 2010:
+2.- Los puntajes del Jurado Regional deben ser ingresados al Banco de Proyectos, a más tardar, dentro de siete días hábiles contados desde el último día del período de postulación que se establezca para cada llamado.
