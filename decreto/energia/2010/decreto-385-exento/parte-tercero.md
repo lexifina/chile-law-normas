@@ -1,0 +1,1 @@
+Artículo Tercero: Las actividades señaladas en el artículo precedente vienen a complementar las actividades comprometidas en el decreto supremo Nº 52, de fecha 29 de febrero de 2008, del Ministerio de Minería, que se encuentren pendientes de ejecución o conclusión, las que mantienen su vigencia.
