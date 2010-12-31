@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento grado 5° EUR, para el Departamento Desarrollo Urbano, dependiente de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región de Valparaíso, cuya convocatoria se publicó en el Diario Oficial de 16 de agosto de 2010.
