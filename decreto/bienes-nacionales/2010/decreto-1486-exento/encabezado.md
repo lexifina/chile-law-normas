@@ -1,0 +1,5 @@
+ESTABLECE ORDEN DE SUBROGANCIA PARA EL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE BIENES NACIONALES REGIÓN DE VALPARAÍSO
+Núm. 1.486 exento.- Santiago, 21 de diciembre de 2010.- Vistos: Las necesidades del Servicio y los antecedentes del ordinario Nº 5.170, de fecha 26 de noviembre de 2010, de doña Paola La Rocca Mattar, Seremi Región de Valparaíso; y documento conductor Nº 238437, emitido por la Jefa División Administrativa.
+Considerando: Que es imprescindible establecer normas para la subrogación del cargo, respecto del Secretario Regional Ministerial de Bienes Nacionales de la Región de Valparaíso, atendida la naturaleza de la función ejercida por esta autoridad.
+Teniendo presente: Lo dispuesto en el artículo 81º letra a) del DFL 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, Estatuto Administrativo, y en el artículo 1º, Nº 22 del DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la ley 19.175, y la resolución Nº 1.600, de 2008 de la Contraloría General de la República,
+Decreto:
