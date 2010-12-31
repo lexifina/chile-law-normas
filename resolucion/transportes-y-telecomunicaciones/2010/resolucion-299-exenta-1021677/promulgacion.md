@@ -1,0 +1,1 @@
+Anótese y publíquese.- Claudio Silva González, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región del Bío Bío.
