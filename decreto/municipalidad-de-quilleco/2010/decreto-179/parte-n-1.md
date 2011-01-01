@@ -1,0 +1,1 @@
+1. Modifícase el Decreto alcaldicio Nº 120, de fecha 26 de diciembre de 1986, que aprueba ordenanza local sobre Derechos Municipales por Servicios, Concesiones o Permisos de la Municipalidad de Quilleco.
