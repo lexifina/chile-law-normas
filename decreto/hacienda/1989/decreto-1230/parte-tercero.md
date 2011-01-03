@@ -560,6 +560,13 @@ Fluvial (Rafting)"
 42º54'43,79" S y todo tipo de
 72º42'03,35" W operaciones
 aduaneras.
+15 Terminal Portuario Ocasional Importación de
+Skretting graneles
+41º 47' 10" S y líquidos, paso
+73º 26' 43" W de personas, y
+todo tipo de
+operaciones
+aduaneras.
 Ñ. SUJETOS A LA JURISDICCION DE LA ADUANA DE COIHAIQUE:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Las Pampas- Permanente Paso de personas y
@@ -608,7 +615,7 @@ San Martín operaciones
 13. Hito IV-0-B Temporal Paso de personas
 (Paso Dos Lagunas) (Expediciones y
 Turismo).
-48°57' S D.O. 28.08.2003
+48°57' S
 72°49' W
 14. Paso Marconi Permanente Paso de personas
 49°10' S (Expediciones
