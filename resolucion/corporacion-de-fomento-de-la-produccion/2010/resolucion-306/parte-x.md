@@ -1,0 +1,2 @@
+Modifícase el Reglamento del Programa de Promoción y Atracción de Inversiones a Regiones - TODOCHILE, aprobado por resolución (A) Nº 272, de 2006 y sus modificaciones, en los siguientes términos:
+"Reemplázase la denominación "Gerencia de Inversión y Desarrollo" y "Gerente de Inversión y Desarrollo", por la denominación "Gerencia de Desarrollo Empresarial" y "Gerente de Desarrollo Empresarial", respectivamente, en las referencias que correspondan del citado Reglamento".
