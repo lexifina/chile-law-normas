@@ -1,0 +1,1 @@
+Artículo transitorio.- En tanto el Presidente de la República no dicte nuevas normas sobre la materia, los decretos supremos que fijan los reglamentos del decreto ley Nº 701, de 1974, que se modifica, mantendrán su vigencia en lo que no sean contrarios a esta ley.".
