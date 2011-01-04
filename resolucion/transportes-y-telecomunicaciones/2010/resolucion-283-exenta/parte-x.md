@@ -1,0 +1,3 @@
+1° Fíjase en uno (1) el número máximo de variantes para cada recorrido troncal para los taxis colectivos que prestan servicios urbanos en las vías de la ciudad de Penco.
+2° Agréguese a la resolución exenta Nº 1 de 1992 , modificada por las resoluciones exentas Nºs 53 de 1995, 61 de 2004, 123 de 2004 y 309 de 2009, todas citadas en el Visto, a continuación del punto aparte del resuelvo único, lo siguiente:
+"Salvo, respecto a los servicios de taxi colectivo que presten servicios en las vías de la ciudad de Penco, respecto a los cuales se FIJA en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal.".
