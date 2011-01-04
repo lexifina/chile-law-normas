@@ -1,0 +1,3 @@
+1.- Modifícase la resolución 1.235, de fecha 12 de julio de 2005, del Ministerio de Defensa Nacional, Subsecretaría de Marina , que otorgó al Sr. Vjekoslav Rafaeli Bakulic, croata, con permanencia definitiva, RUT Nº 8.770.117-4, con domicilio en Panamericana Sur km. 1030, casilla postal 10-D, Puerto Montt.
+2.- Reemplácese el número 4.- del resuelvo por el siguiente:
+"4.- El concesionario deberá dar cabal cumplimiento al proyecto técnico y cronograma de actividades, aprobado por resolución exenta 1.187, de fecha 26 de abril de 2005, modificada por resolución 223, de fecha 13 de enero de 2010, ambas del Ministerio de Economía, Fomento y Reconstrucción, Subsecretaría de Pesca".
