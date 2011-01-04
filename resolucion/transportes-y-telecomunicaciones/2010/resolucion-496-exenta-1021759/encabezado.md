@@ -1,0 +1,6 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR VÍAS QUE SE SEÑALAN EN DÍAS Y HORARIOS QUE INDICA
+Núm. 496 exenta.- Arica, 22 de noviembre de 2010.- Visto: La Ley Nº 18.059; los artículos 96,107, 112, 113 del D.F.L. N° 1 de 2009, que Fija texto refundido, coordinado y sistematizado de la Ley de Tránsito; el Decreto Supremo Nº 83 de 1985 y sus modificaciones, y las Resoluciones Nºs. 59 de 1985 y 39 de 1992, todos del Ministerio de Transportes y Telecomunicaciones; Oficio Ordinario N° 407 del Director Regional FOSIS Arica y Parinacota, N° de ingreso Interno Seremitt N° 1707, de fecha 22 de noviembre de 2010; y demás normativa aplicables.
+Considerando:
+1. Que mediante el oficio N° 407, citado en el Visto, el Director Regional FOSIS Arica y Parinacota, en adelante el Responsable del Evento, solicita ocupar la calle Pedro Montt intersección Paseo 21 de Mayo, para la realización de una Feria de Microempresarios, entre las 18:00 horas del día 22 de noviembre de 2010 y las 22:00 horas del día 24 de noviembre de 2010.
+2. Que, en consecuencia, existe una causa justificada en los términos del artículo 113 del DFL N° 1 de 2009, del Ministerio de Transportes y Telecomunicaciones, citado en Visto, para disponer la medida que se establece en el Resuelvo del presente acto administrativo,
+Resuelvo:
