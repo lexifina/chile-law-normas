@@ -1,0 +1,5 @@
+1. Prohíbase, en forma transitoria la circulación de todo vehículo motorizado, en calle Pedro Montt entre Av. Máximo Lira y calle Manuel Thompson, entre las 18:00 horas del día 22 de noviembre de 2010 y las 22:00 horas del día 24 de noviembre de 2010.
+2. El servicio de locomoción colectiva prestado por buses urbanos corrientes, tendrá que continuar con su recorrido por avenida Máximo Lira hasta 18 de Septiembre.
+3. El responsable del evento deberá difundir por los medios de comunicación, oportunamente a la ciudadanía, de la suspensión de tránsito vehicular y coordinar con Carabineros de Chile de la Primera Comisaría el desarrollo de la actividad programada.
+4. Las calles mencionadas en el primer resuelvo deberán ser entregadas para el tránsito público en la fecha indicada o antes, si el desarrollo de la actividad programada así lo permitiera. Carabineros de Chile y la Dirección de Tránsito y Transporte Público Municipal, dispondrán las medidas necesarias al efecto.
+5. Por razones impostergables de buen servicio, la presente Resolución rige desde su dictación.
