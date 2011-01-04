@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 30 de mayo de 2010, por el Consejo de Alta Dirección Pública, para proveer los cargos de Director(a) SERVIU Región del Libertador Bernardo O'Higgins y Región del Maule.
