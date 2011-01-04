@@ -1,0 +1,5 @@
+1.- Iníciase un procedimiento de invalidación de las inscripciones del recurso Albacora o Pez espada (Xiphias gladius) con arpón en el Registro Pesquero Artesanal de las Regiones que a continuación se indican, respecto de los pescadores artesanales que se individualizan a continuación, fundado en lo señalado en la parte considerativa de la presente resolución:
+.
+2.- Iníciase un procedimiento de invalidación de las inscripciones del recurso Albacora o Pez espada (Xiphias gladius) con arpón en el Registro Pesquero Artesanal de las Regiones que a continuación se indican, respecto de las embarcaciones artesanales que se individualizan a continuación, fundado en lo señalado en la parte considerativa de la presente resolución:
+.
+3.- Notifíquese la presente resolución a los pescadores y armadores individualizados en los numerales 1 y 2 precedentes, a fin de que en el plazo de cinco días hábiles expongan cuanto consideren procedente en defensa de sus intereses en relación con el presente procedimiento de invalidación de conformidad con lo establecido en los artículos 53 y 55 de la ley Nº 19.880, citada en Vistos.
