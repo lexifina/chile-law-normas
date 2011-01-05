@@ -12,7 +12,7 @@ d) Tierra, ya sea sola o acompañando plantas u otro material.
 e) Sacos usados de yute o cualquier otro material.
 f) Semillas, plantas y partes de plantas del género Castanea.
 g) Plantas o estacas enraizadas de Vitis vinifera.
-h) Cañas tropicales.
+h) ELIMINADA.
 i) Semillas, plantas o partes de plantas de todas las especies híbridos y variedades de los géneros Berberis, Mahonía y Mahoberberis.
 j) Plantas de todas las especies y variedades de los géneros Abies, Cedrus, Cupressus, Chamaecyparis, Cryptomería, Juniperus, Larix, Picea, Pinus, Pseudotsuga, Tsuga, Thuja, Sequoia, con excepción de sus semillas.
 k) Plantas de todas las especies y variedades de los géneros Hacer, Calodendron, Castanopsis, Eucaliptus, Fagus, Fraxinus, Lithocarpus, Quercus, Robinia, Ulmus, con excepción de sus semillas.
