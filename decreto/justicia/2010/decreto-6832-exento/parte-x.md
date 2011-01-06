@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Luces del Futuro", que podrá usar también el nombre de "O.N.G. Luces del Futuro", con domicilio en la provincia de Ñuble, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 153, con fecha 16 de junio de 2010, en la Notaría de Chillán, de don Manuel Bravo Bravo, y la escritura pública, de fecha 28 de julio de 2010, otorgada ante el mismo Notario Público.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
