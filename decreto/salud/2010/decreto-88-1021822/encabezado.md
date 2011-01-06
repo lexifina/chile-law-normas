@@ -1,0 +1,8 @@
+MODIFICA DECRETO N° 977 DE 1996, REGLAMENTO SANITARIO DE LOS ALIMENTOS
+Núm. 88.- Santiago, 16 de agosto de 2010.- Visto: estos antecedentes, lo dispuesto en los artículos 2° y 109 y en el Título III del Libro Cuarto del Código Sanitario, aprobado por decreto con fuerza de ley N° 725, de 1967, del Ministerio de Salud; en el artículo 4° N° 3, del Libro I del decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979 y de las leyes Nº18.933 y 18.469; y en la Resolución N° 1.600, de 2008, de la Contraloría General de la República; y
+Considerando:
+El notable incremento que han experimentado las alergias alimentarias, la gravedad de las consecuencias que pueden ocasionar muy bajas dosis de un alergeno, y que la única medida eficaz de tratamiento es la eliminación estricta del alergeno de la dieta, lo que pone de manifiesto la necesidad de tomar medidas preventivas para proteger la salud de la población susceptible, a través de dar la información respecto de los productos alimenticios y sus ingredientes en relación a la probable alergenicidad de los mismos.
+El derecho de los consumidores de recibir información respecto a la presencia de alergenos alimentarios en los productos disponibles y la necesidad de reglamentar tales alergenos en Chile.
+La necesidad de actualizar las normas contenidas en el Reglamento Sanitario de los Alimentos, en relación con los avances científicos y las recomendaciones del Codex Alimentarius; y
+Teniendo presente: Las facultades que me confiere el artículo 32 N° 6 de la Constitución Política de la República,
+Decreto:
