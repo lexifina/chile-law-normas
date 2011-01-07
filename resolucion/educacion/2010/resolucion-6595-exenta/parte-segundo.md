@@ -1,0 +1,1 @@
+Artículo Segundo: El gasto que irrogue al Ministerio de Educación el cumplimiento de lo ordenado por el presente acto administrativo, se imputará a la partida 09.01.30.24.03.204, del Presupuesto de la Subsecretaría de Educación, para el año 2010.
