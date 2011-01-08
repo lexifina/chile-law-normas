@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº47, DE 1992, ORDENANZA GENERAL DE URBANISMO Y CONSTRUCCIONES, ESTABLECE NORMAS ESPECIALES Y PROCEDIMIENTOS SIMPLIFICADOS PARA CONSTRUCCIONES EN ZONAS DECLARADAS AFECTADAS POR CATÁSTROFE
+Santiago, 28 de diciembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 141.- Visto: El D.F.L. Nº458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones, en especial el artículo 116 bis D); el Título I de la ley 16.282, en su texto refundido, coordinado y sistematizado fijado por el D.S. Nº104, del Ministerio del Interior, de 1977; el D.L. Nº1.305, de 1975; la ley Nº16.391, en especial lo dispuesto en su artículo 21 inciso cuarto, y las facultades que me confiere el artículo 32 número 6º de la Constitución Política de la República de Chile; la resolución 1.600, de 2008, y el Oficio 039679, del 15 de julio de 2010, ambos de la Contraloría General de la República,
+Decreto:
