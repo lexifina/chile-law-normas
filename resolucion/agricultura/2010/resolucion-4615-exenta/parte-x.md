@@ -1,3 +1,0 @@
-1. Aplíquense medidas de mitigación en forma transitoria y preventiva a la internación al territorio nacional, de toda especie de équidos provenientes de la República de Argentina.
-2. Estas medidas serán aplicadas de acuerdo al resultado de las evaluaciones realizadas caso a caso, en conformidad con el nivel adecuado de protección de Chile, en relación con el conocimiento científico existente sobre la enfermedad y que las medidas adoptadas en su control, den garantías de que los équidos que se exporten al país no constituirán una potencial fuente de infección.
-3. Derógase la resolución Nº 2.789, del 10 de mayo de 2010 , que suspende en forma transitoria la internación de équidos que indica al país.
