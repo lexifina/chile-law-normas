@@ -1,0 +1,1 @@
+Artículo primero.- Esta ley comenzará a regir 30 días después de su publicación. Los reglamentos serán dictados por el Ministerio de Transportes y Telecomunicaciones dentro de los 90 días siguientes a la entrada en vigencia de la misma.
