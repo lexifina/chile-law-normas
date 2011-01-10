@@ -1,1 +1,0 @@
-1º Ejecútase el Acuerdo de Consejo Nº 2.584, de 2009, que modifica el Acuerdo de Consejo Nº 2.496, de 2008, que creó el Comité Imagen País en el sentido de cambiar su nombre por el de "Comité Marcas Sectoriales" e introducir otras modificaciones que se indican en aquél.
