@@ -1,0 +1,8 @@
+EJECUTA ACUERDO DE CONSEJO N° 2.637, DE 2010, QUE DEJA SIN EFECTO ACUERDOS DE CONSEJO Nº 2.496, N° 2.510, AMBOS DE 2008, Y N° 2.584, DE 2009, Y PONE TÉRMINO AL COMITÉ MARCAS SECTORIALES
+Santiago, 31 de diciembre de 2010.- Hoy se resolvió lo que sigue:
+Núm. 3.028 exenta.- Visto:
+1º El Acuerdo de Consejo de esta Corporación N° 2.637, de fecha 13 de diciembre de 2010, que deja sin efecto los Acuerdos de Consejo N° 2.496, N° 2.510, ambos de 2008 y el Acuerdo de Consejo N° 2.584, de 2009 y pone término al Comité Marcas Sectoriales.
+2º La ley N°20.481 de Presupuestos para el sector público, correspondiente al año 2011, que en la Partida N° 7, Capítulo 06 del Programa 01, Glosa 10, establece que CORFO podrá transferir recursos con el objeto de financiar las obligaciones vigentes contraídas por el Comité Marcas Sectoriales de CORFO en la ejecución de los convenios del Concurso Campañas Sectoriales 2010, quien asumirá los derechos y obligaciones emanados de dichos convenios y también para financiar nuevas iniciativas.
+3º Lo dispuesto en el Art. 3º de la ley N° 19.880, en orden a que las decisiones de los órganos administrativos colegiados deben llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+4º Las facultades que me confiere la ley Nº 6.640, y el Reglamento General de la Corporación, aprobado por decreto supremo Nº 360, de 1945, del Ministerio de Economía, Fomento y Reconstrucción, así como lo previsto en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
