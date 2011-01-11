@@ -1,5 +1,5 @@
 1º) Declárase "Normas Oficiales de la República de Chile", las siguientes normas técnicas aprobadas por el Consejo del Instituto Nacional de Investigaciones Tecnológicas y Normalización:
-304 ch. 68 (ex 34 70ch), electrodos para soldar al arco manual. Terminología y clasificación.
+304 ch. 68 (ex 34 70ch) DEROGADA.
 305 ch. 68 (ex 34 71ch) ANULADA Y REEMPLAZADA.
 2º) El presente decreto deja sin efecto las normas INDITECNOR 34 -- 70ch) "Electrodos para soldar al arco. Terminología y Clasificación" y 34 -- 71ch "Electrodos revestidos para soldar al arco aceros al carbono y aceros de baja aleación: símbolos", declaradas Normas Oficiales de la República de Chile, por decreto 502, Ministerio de Economía de 19 de Julio de 1960.
 3º) Corresponderá al expresado Instituto Nacional de Investigaciones Tecnológicas y Normalización , publicar una minuta del presente decreto en el Diario Oficial y el texto íntegro de estas normas en el Revista Chilena de Racionalización, órgano oficial del mencionado Instituto.
