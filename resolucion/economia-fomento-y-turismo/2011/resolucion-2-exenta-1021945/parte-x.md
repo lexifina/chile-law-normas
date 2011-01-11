@@ -1,0 +1,1 @@
+Modifícase el numeral 3º inciso 1º de la resolución exenta Nº 1.682 de 2008 , de esta Subsecretaría, que creó el Comité Científico para las Pesquerías de Pequeños Pelágicos, en el sentido de incorporar al Instituto de Investigación Pesquera del Norte S.A. como miembro del señalado Comité.
