@@ -1,0 +1,2 @@
+Artículo único.- Para la primera designación de los miembros del Consejo Consultivo de Promoción Turística señalados en el artículo 5º, el plazo de noventa días establecido en el artículo 7º, ambos del presente reglamento, se contará desde la fecha de su publicación.
+Las funciones que este reglamento asigna al Subsecretario de Turismo serán ejercidas por el Director Nacional del Servicio Nacional de Turismo, en tanto el primero no haya sido designado, y las que el reglamento asigna a este último, serán desempeñadas por su subrogante legal.
