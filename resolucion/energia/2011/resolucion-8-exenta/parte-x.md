@@ -1,0 +1,2 @@
+1° Rectifíquese y compleméntese la Resolución Exenta Nº 793, de 31 de diciembre de 2010 , de la Subsecretaría de Energía, reemplazando la tabla que se establece en su resuelvo 2°, por la siguiente:
+2° Compleméntese el resuelvo 4° de la Resolución Exenta Nº 793, de 31 de diciembre de 2010, de la Subsecretaría de Energía, en el sentido de que el rol único tributario de la Subsecretaría de Energía es el N° 61.979.830-9.
