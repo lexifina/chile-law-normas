@@ -1,0 +1,1 @@
+Modifícase la resolución ex. N° 8.463 (V. y U.), de 2009, en el sentido de reemplazar en su resuelvo 1 la locución "Santa María Loncha" por "Santa María de Loncha" y en los Resuelvos 3 y 4 la locución comité "Santa María Loncha" por proyecto "Santa María de Loncha".
