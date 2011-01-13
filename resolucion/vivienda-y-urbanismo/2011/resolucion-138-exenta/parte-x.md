@@ -1,0 +1,3 @@
+Modifícase la resolución exenta N° 4.079 , de este Ministerio, de 2010, en la siguiente forma:
+1. Reemplázase en el cuadro inserto en el Resuelvo 3°, en la fila correspondiente al Proyecto Mi Sueño, en la columna Total Sub. Localización Adquisición (UF), el guarismo "7.886,00" por "7.764,37244".
+2. Sustitúyese en el cuadro inserto en el Resuelvo 4, en las columnas "Subsidio Localización", el guarismo "16.510,00" por "16.388,372" y el guarismo "1.137.167,91" por "1.137.046,28"; y en la columna "Total UF", el guarismo "62.768,00" por "62.646,372", y el guarismo "4.253.637,91" por "4.253.516,28".
