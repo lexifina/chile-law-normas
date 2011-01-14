@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase la presente ordenanza a todos los Departamentos Municipales; publíquese en el Diario Oficial e infórmese al señor Intendente Regional de la Séptima Región y archívese.- Viviana Díaz Meza, Alcaldesa.- Angélica Meza Parra, Secretaria Municipal.
