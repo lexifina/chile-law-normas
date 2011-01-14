@@ -1,0 +1,1 @@
+Anótese, comuníquese a las unidades municipales que corresponda, publíquese en el Diario Oficial o en la página web de la Municipalidad y archívese.- Maite Larrondo Laborde, Alcaldesa.- Manuel Araya Castillo, Secretario Municipal.
