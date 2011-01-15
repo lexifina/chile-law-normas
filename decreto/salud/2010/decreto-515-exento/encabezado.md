@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO SUR-ORIENTE
+Núm. 515 exento.- Santiago, 31 de diciembre de 2010.- Vistos: El oficio Ord. Nº 1187 de 23 de diciembre de 2010, del Director del Servicio de Salud Metropolitano Sur-Oriente, lo dispuesto en el artículo 81º del DFL 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1º del decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 19 de la Constitución Política de la República de Chile,
+Decreto:
