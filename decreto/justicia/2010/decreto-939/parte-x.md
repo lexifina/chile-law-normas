@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación Educacional Iquique", concedida por decreto Nº 929, de 14 de septiembre de 1982, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Corporación Educacional Iquique" a la Asociación Gremial Colegio de Profesores de Chile, Primera Región de Tarapacá, Iquique, según lo dispuesto en el artículo cuadragésimo séptimo de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
