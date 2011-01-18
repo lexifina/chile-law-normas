@@ -1,1 +1,0 @@
-Por resolución Nº 1.253, de 8 de julio de 1999, de esta Subsecretaría, autorízase a TRIPESCA S.A., para ampliar actividades pesqueras extractivas con la nave ''Tricahue'', en el litoral de la X Región, respecto del recurso Machuelo o Tritre.
