@@ -1,1 +1,0 @@
-Por resolución exenta N° 2.702, de 15 de octubre de 2008, de esta Subsecretaría, autorízase a PESQUERA EL GOLFO S.A., para ampliar actividades extractivas con la nave "Tricahue" en el área marítima correspondiente al Archipiélago de Juan Fernández, por fuera del área de reserva artesanal, con arte de cerco, sobre el recurso hidrobiológico Jurel de Juan Fernández.
