@@ -1,1 +1,0 @@
-Por resolución exenta Nº 3.297, de 10 de diciembre de 2003, de esta Subsecretaría, modifícase la letra e) del numeral 2º de la resolución Nº 2.041, de 2003, de esta Subsecretaría, que autorizó a PESQUERA EL GOLFO S.A. para ampliar actividades pesqueras extractivas con la nave "Hakon", en el sentido de cambiar la frase "con palangre" por "con arrastre de media agua"
