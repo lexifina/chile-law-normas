@@ -1,0 +1,1 @@
+Prorróguese hasta el 15 de enero de 2011 la vigencia de la prohibición de circulación de vehículos motorizados dispuesta mediante la resolución exenta Nº 1.410, de 2010 , de esta Secretaría Regional Ministerial.
