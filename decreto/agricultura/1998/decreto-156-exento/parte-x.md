@@ -51,6 +51,8 @@ X Región
 . Paso de Futaleufú
 . Aeropuerto Internacional El Tepual
 . Paso Huahum
+. Muelle en Isla Quihua (Puerto San José de Calbuco).
+. Terminal Portuario Skretting.
 XI Región
 . Paso Coyhaique
 . Paso Huemules
