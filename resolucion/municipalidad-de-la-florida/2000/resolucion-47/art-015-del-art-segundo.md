@@ -36,12 +36,15 @@ sobre 140 m² 1 por cada vivienda.
 2 por cada vivienda.
 2 1/2 por cada vivienda
 Además, los edificios colectivos y/o acogidos a la Ley Nº 19.537 de Copropiedad Inmobiliaria deben considerar un 20% de estacionamientos adicionales para visitas, cuando el resultado de la aplicación de los estándares genere 20 o menos estacionamientos; y, un 15% de estacionamientos adicionales para visitas con un mínimo de 4, cuando el resultado de la aplicación de los estándares genere sobre 20 estacionamientos.
-Viviendas individuales definidas como social y/o progresiva, según el artículo 6.1.2. de
+Viviendas individuales
+definidas como social
+y/o progresiva, según
+el artículo 6.1.2. de
 la O.G.U.C. 1 por cada vivienda.
 Edificios colectivos
 definidos como social
-según el artículo 7.1.2.
-de la O.G.U.C. 1 por cada 3 viviendas,
+según el artículo
+7.1.2. de la O.G.U.C. 1 por cada 3 viviendas,
 debiendo ubicarse en un área
 específica para este uso.
 Hogares de acogida,
@@ -63,9 +66,9 @@ mínimo de 10
 estacionamientos
 Depósito y venta de
 materiales de
-construcción 1 por cada 100 m2 de
-terreno, con un mínimo de 5
-estacionamientos.
+construcción, muebles 1 por cada 100 m2 de
+o artículos de gran terreno, con un mínimo de 5
+tamaño estacionamientos.
 Venta Minorista de
 Combustibles líquidos,
 sólidos y gaseosos. 1 por cada 150 m2 de
@@ -137,7 +140,8 @@ comunicación: canales
 de televisión, radio
 y prensa escrita 1 por cada 150 m2 de
 superficie útil
-Equip. Deporte
+Equip.
+Deporte
 Centros y Complejos
 Deportivos, Clubes
 Deportivos y
@@ -271,6 +275,6 @@ de locomoción colectiva
 urbana 3 por andén
 Telecomunicaciones 1 cada 150 m2 de superficie
 útil con un mínimo de 1
-7. Los predios que enfrenten Av. Vicuña Mackenna y Av. Américo Vespucio y los inscritos en una franja de M. DE LA 300 metros medida desde la Línea Oficial de dichas calles por ambos frentes, podrán disminuir en un 50% la exigencia de estacionamientos establecida para el uso vivienda, excepto en viviendas con una superficie superior a los 150 m2. Si como resultado de ello sobre un mismo predio recayeran dos o más exigencias de estacionamientos distintas, entonces se aplicará lo establecido en la OGUC para dichos casos.
-8. En las edificaciones sobre 3 pisos y hasta 8 pisos, los estacionamientos deberán ir bajo la proyección de los cuerpos edificados o en subterráneos. En las edificaciones mayores a 8 pisos, los estacionamientos deberán emplazarse en su totalidad en subterráneos, con excepción de los destinados a visitas los que podrán localizarse en el primer nivel bajo el cuerpo edificado y en el terreno libre de edificación, que no sea área libre, dispuestos al fondo y/o en uno de los costados del predio. En los sitios esquina esta definición de terreno de fondo, será el lado menor. Cuando éstos sean igual a 5 metros, el fondo será el lado que enfrente la vía de menor jerarquía.
-9. Cuando existan estacionamientos en el primer piso de un edificio no podrán ubicarse contiguo a las ventanas de los departamentos y deberán mantener una distancia mínima de 5 metros.
+7. Los predios que enfrenten Av. Vicuña Mackenna y Av. Américo Vespucio y los inscritos en una franja de 300 metros medida desde la Línea Oficial de dichas calles por ambos frentes, podrán disminuir en un 50% la exigencia de estacionamientos establecida para el uso vivienda, excepto en viviendas con una superficie superior a los 150 m2. Si como resultado de ello sobre un mismo predio recayeran dos o más exigencias de estacionamientos distintas, entonces se aplicará lo establecido en la OGUC para dichos casos.
+8. Tácitamente derogado por circular DDU Nº227 del 1º de diciembre de 2009.
+9. Tácitamente derogado por circular DDU Nº227 del 1º de diciembre de 2009.
