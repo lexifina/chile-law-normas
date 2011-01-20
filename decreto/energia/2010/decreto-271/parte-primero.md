@@ -1,0 +1,2 @@
+Artículo primero: Otórguese a la empresa Magma Energy Chile Limitada, RUT Nº 76.024.526-7, por el plazo de dos años contados desde la publicación del presente decreto en el Diario Oficial, la concesión de exploración de energía geotérmica sobre el área denominada "Tres Puntas", ubicada en la comuna de Diego de Almagro, provincia de Chañaral, Región de Atacama, sobre una superficie total de 90.000 hectáreas, cuyas coordenadas UTM referidas al Elipsoide Internacional de 1924, Datum La Canoa de 1956, Huso 19 Sur, de los vértices de su cara superior, son las siguientes:
+.
