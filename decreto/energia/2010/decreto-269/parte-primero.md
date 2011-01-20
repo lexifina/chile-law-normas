@@ -1,0 +1,2 @@
+Artículo primero: Otórguese a la empresa Magma Energy Chile Limitada, RUT Nº 76.024.526-7, por el plazo de dos años contados desde la publicación del presente decreto en el Diario Oficial, la concesión de exploración de energía geotérmica sobre el área denominada "Los Cristales", ubicada en la comuna de Colbún, provincia de Linares, Región del Maule, sobre una superficie total de 68.000 hectáreas, cuyas coordenadas UTM referidas al Elipsoide Internacional de 1924, Datum La Canoa de 1956, Huso 19 Sur, de los vértices de su cara superior, son las siguientes:
+.
