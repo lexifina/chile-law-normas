@@ -1,0 +1,1 @@
+Desígnase, a contar de esta fecha, como Ministro de Defensa Nacional Suplente, al señor Alfonso Guillermo José Vargas Lyng, RUN Nº 4.388.244-9, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
