@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Ramiro Fernando Díaz Tapia (R.U.N. Nº 7.897.750-7), Síndico Privado de Quiebras, quien ejercerá sus funciones en las regiones Quinta y Sexta, además de la Novena, Décima y Metropolitana, en las que ya ejercía, a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
