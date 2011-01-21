@@ -1,0 +1,2 @@
+1. Apruébase el "Instructivo Técnico para el Análisis de Alcoholes de Importación" el cual se entiende forma parte integrante de la presente resolución.
+2. El citado Instructivo entrará en vigencia a contar de la fecha de publicación de la presente resolución en el Diario Oficial. Asimismo, el texto de esta resolución como el del instructivo, estarán a disposición de los usuarios en el sitio Web del Servicio Agrícola y Ganadero. (www.sag.cl).
