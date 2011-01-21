@@ -1,0 +1,4 @@
+MODIFICA DECRETO ALCALDICIO Nº 6, DE 2011, QUE CONVOCA A PLEBISCITO COMUNAL
+Núm. 57.- San Pedro de La Paz, 12 de enero de 2011.- Vistos: Acta de acuerdo de Concejo Municipal Ordinario Nº 263-75-2010 de fecha 21 de diciembre de 2010, lo dispuesto en el artículo 118 de la Constitución Política de la República; lo previsto en la ley Nº 18.700 Orgánica Constitucional Sobre Votaciones Populares y Escrutinios, en especial sus artículos 26 y 169; y lo dispuesto en los artículos 63 letra n), 65 letra m), artículos 99, 101 y siguientes 12 y 56 de la ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Considerando: Que, sin perjuicio de que en el decreto que por este acto se modifica se señalaron las materias sometidas a plebiscito, se hace necesario fijar el texto específico de las mismas, conforme lo disponen los artículos 26 de la ley Nº 18.700, y 101 de la ley 18.695,
+Decreto:
