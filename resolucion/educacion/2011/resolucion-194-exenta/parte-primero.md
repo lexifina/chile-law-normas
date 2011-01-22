@@ -1,0 +1,1 @@
+Artículo Primero: Integra, por el lapso de cuatro años, a contar del 2 de febrero de 2011, en calidad de Consejero del Consejo de Calificación Cinematográfica, en representación de la Asociación de Directores y Guionistas de Chile, el Sr. Edgardo Viereck Salinas, Cédula Nacional de Identidad Nº 9.868.043-8.
