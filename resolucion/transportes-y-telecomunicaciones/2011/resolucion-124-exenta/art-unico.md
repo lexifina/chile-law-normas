@@ -1,0 +1,3 @@
+Artículo único: Para los efectos de lo previsto en el artículo 7° de la resolución citada en la letra g) de los Vistos, defínanse las Horas Cargadas para el año 2011 como sigue:
+- Para el periodo comprendido entre el 1° de enero de 2011 hasta el viernes 1° de julio 2011, corresponderán a aquellos periodos de 60 minutos comprendidos entre las 18:00 hrs. y las 18:59 hrs. de los días lunes, martes, miércoles, jueves y viernes.
+- Para el periodo comprendido entre el 2 de julio de 2011 y hasta el 30 de diciembre de 2011, corresponderán a aquellos periodos de 60 minutos comprendidos entre las 21:00 hrs. y las 21:59 hrs. de los días lunes, martes, miércoles, jueves y viernes.
