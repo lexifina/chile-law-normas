@@ -1,0 +1,2 @@
+1° Ejecútase el Acuerdo de Consejo N° 2636, de fecha 13 de diciembre de 2010.
+2° Delégase en el Fiscal de la Corporación, el conocimiento y resolución de los recursos jerárquicos interpuestos contra actos administrativos emanados de las autoridades unipersonales y órganos pluripersonales de los distintos Comités de la Corporación, creados en virtud de lo establecido en el inciso tercero, del artículo 7°, del DFL N° 211, de 1960; y aquellos provenientes de autoridades o funcionarios de la Corporación cuando ejerzan facultades delegadas propias de los Comités antes señalados.
