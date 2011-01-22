@@ -22,9 +22,9 @@ Los valores contenidos en la presente tabla serán los que sirvan de base para l
 La tarifa Metro baja comprende el período entre las 6:00:00 y 6:29:59 horas, y entre las 20:45:00 y las 23:00:00 horas, de lunes a viernes, excepto festivos. La tarifa Metro Período Punta comprende el período entre las 7:00:00 y 8:59:59 horas y entre las 18.00:00 y las 19:59:59 horas, de lunes a viernes, excepto festivos. El resto de los horarios y de los días corresponde a la tarifa Metro Valle.
 b) Tarifas Servicios Integrados:
 La tarifa de un servicio integrado corresponderá a la suma de la tarifa del servicio puro correspondiente a la primera etapa del viaje y los valores adicionales aplicables según las combinaciones de servicios utilizados.
-El valor de trasbordo corresponderá a $0 (cero pesos) siempre y cuando no se hayan realizado más de tres trasbordos y que el tiempo entre la primera y la última validación no supere los 120 minutos. Si no se cumplen estas condiciones, el trasbordo se considerará como un nuevo viaje.
+El valor de trasbordo corresponderá a $0 (cero pesos) siempre y cuando no se hayan realizado más de dos trasbordos y que el tiempo entre la primera y la última validación no supere los 120 minutos. Si no se cumplen estas condiciones, el trasbordo se considerará como un nuevo viaje.
 Si el usuario durante las etapas del viaje lo realiza a través de diferentes combinaciones de servicios, siempre deberá pagar la diferencia por el mayor valor de la tarifa del modo utilizado.
 c) Tarifa Metro Pensionado:
 La tarifa Metro Pensionado corresponderá a la Tarifa Escolar Superior y Media Metro Período Punta, Baja y Valle. Esta tarifa regirá para las mujeres mayores de 60 años y los hombres mayores de 65 años, que perciban una pensión previsional, asistencial o una jubilación y sólo se aplicará en Metro fuera del período punta o del período de mayor demanda que lo sustituya y con un máximo de dos viajes diarios.
 2º Déjanse sin efecto las Resoluciones Exentas Nº44 y N°45, ambas de 2007, del Ministerio de Transportes y Telecomunicaciones.
-3� La presente resolución entrará en vigencia el día 12 de febrero de 2009.
+3º La presente resolución entrará en vigencia el día 12 de febrero de 2009.
