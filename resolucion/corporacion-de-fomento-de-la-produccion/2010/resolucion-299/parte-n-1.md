@@ -1,0 +1,1 @@
+1° Ejecútase el Acuerdo de Consejo N° 2628, de 2010, que modificó el Acuerdo de Consejo Nº 2.084, de 2000, que creó el COMITÉ DE SEGURO AGRÍCOLA, al cual le corresponde la administración del Programa de Seguro Agrícola.
