@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cime", con domicilio en la Provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de noviembre de 2007, y 14 de septiembre de 2010, otorgadas ante los Notarios Públicos de Puerto Montt, don Hernán Tike Carrasco, la primera, y don Eduardo Montesinos Palacios, suplente del titular, don Hernán Tike Carrasco, la segunda.
