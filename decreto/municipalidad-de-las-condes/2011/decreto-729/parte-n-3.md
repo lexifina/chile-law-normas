@@ -1,0 +1,1 @@
+3. Desígnase al Departamento de Asesoría Urbana, para mantener archivo del expediente técnico y copia de la Memoria Explicativa, Planos que grafican la ordenanza y texto aprobatorio, con el objeto de que la comunidad pueda obtener esta documentación.
