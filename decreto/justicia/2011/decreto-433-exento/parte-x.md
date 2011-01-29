@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Faro", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de junio de 2009 y 25 de agosto de 2010, otorgadas ante los Notarios Públicos de Santiago, don Álvaro Bianchi Rosas, la primera, y don Sebastíán Aninat Salas, suplente del titular, don Álvaro Bianchi Rosas, la segunda.
