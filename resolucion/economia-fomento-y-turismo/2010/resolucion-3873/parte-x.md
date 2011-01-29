@@ -1,0 +1,1 @@
+Por resolución Nº 3.873, de 23 de diciembre de 2010 de esta Subsecretaría, autorízase a JUAN OMAR HERNÁNDEZ GÓMEZ, para realizar actividades de colecta de semillas, por seis meses, con superficie y coordenadas geográficas señaladas en la resolución extractada.
