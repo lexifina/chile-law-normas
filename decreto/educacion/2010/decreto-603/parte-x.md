@@ -1,0 +1,3 @@
+1º Desígnase en forma transitoria y provisional, en conformidad a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882, a contar del 29 de diciembre de 2010, a don Hernán Ortiz Gálvez, RUT 7.314.769-7, en el cargo de Vicepresidente Ejecutivo de la Junta Nacional de Jardines Infantiles.
+2º Señálese que el Sr. Ortiz Gálvez, por razones impostergables de buen servicio, asumió de inmediato sus funciones, sin esperar el total trámite del presente decreto.
+3º El gasto que demande este nombramiento, deberá imputarse al Ítem: 09 11 01 21 01 001, Gastos en Personal de Planta de la Junta Nacional de Jardines Infantiles.
