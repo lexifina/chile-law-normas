@@ -727,6 +727,13 @@ de fundición,
 hierro o acero,
 preparados para la
 construcción.
+7308.2000 Torres y Castilletes Solamente torres de
+acero completas
+presentadas en
+módulos que sirven
+de soporte para
+antenas de telefonía
+celular.
 7309.0090 Los demás Solamente recipientes,
 depósitos, depósitos o
 cisternas, cubas y estanques fijos,
