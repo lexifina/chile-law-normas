@@ -1,1 +1,2 @@
 Artículo 29º.- Los animales domésticos deberán permanecer en el domicilio del propietario, sin que causen molestias a los vecinos. Excepcionalmente podrán circular por las vías públicas, acompañados de su correspondiente correa, collar y bozal cuando corresponda.
+Deberá colocarse malla o rejilla protectora en rejas de antejardín con el fin de evitar que el animal saque su cabeza u hocico al exterior.
