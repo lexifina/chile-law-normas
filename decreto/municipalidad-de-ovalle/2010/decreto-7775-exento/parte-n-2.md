@@ -1,0 +1,1 @@
+2.- Derógase la Ordenanza Sobre Tenencia Responsable de Mascotas y Control Integral de la Población Canina, aprobada por decreto exento Nº 12, de noviembre de 2007, y publicada en el Diario Oficial Nº 38.974, de fecha 30 de enero de 2008 .
