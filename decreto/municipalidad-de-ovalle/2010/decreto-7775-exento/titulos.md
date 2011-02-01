@@ -1,0 +1,9 @@
+1.- Apruébese la siguiente "Ordenanza Sobre Control Integral de Población Canina y Tenencia Responsable de Animales Domésticos de Compañía".
+DISPOSICIONES GENERALES
+OBLIGACIONES ESPECIALES
+DIAGNÓSTICO
+EDUCACIÓN
+PLANES DE FOMENTO
+CONTROL DE FACTORES AMBIENTALES Y MEDIDAS DE PREVENCIÓN
+REGISTRO CANINO
+SANCIONES
