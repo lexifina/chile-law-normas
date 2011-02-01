@@ -1,0 +1,1 @@
+Anótese, comuníquese al Juzgado de Policía Local, a la Dirección de Obras Municipales y la Secretaria Municipal; publíquese en el Diario Oficial, en la página web de la Municipalidad, difúndase a la comunidad y archívese.- Maite Larrondo Laborde, Alcaldesa.- Manuel Araya Castillo, Secretario Municipal.
