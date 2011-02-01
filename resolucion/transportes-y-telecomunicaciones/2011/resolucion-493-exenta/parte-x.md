@@ -1,0 +1,3 @@
+1. Déjese sin efecto el llamado a Concurso Público para la asignación del servicio de transmisión de datos con acceso a Internet, del proyecto "Conectividad para la Educación" y su respectivo subsidio, y todo acto que se hubiere realizado con motivo del mismo, en virtud de los fundamentos de hecho y derecho expuestos en los considerandos precedentes.
+2. Publíquese en el Diario Oficial y en el sitio web de la Subsecretaría de Telecomunicaciones, www.subtel.cl, el presente acto administrativo.
+3. Notifíquese, vía correo electrónico, la presente resolución exenta a todo interesado que haya realizado consultas a las individualizadas bases a través del correo electrónico señalado en éstas, consultas escuelas@subtel.cl.
