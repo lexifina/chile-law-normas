@@ -1,0 +1,3 @@
+I.- Otórgase la aprobación definitiva a la Modificación al Plan Regulador Comunal "Fundo Naval Las Salinas" de Viña del Mar, cuyo texto fue fijado por decreto alcaldicio Nº 11.333, de fecha 26 de octubre de 2010, cuya copia se adjunta páginas 1 a 45, dándose por expresa e íntegramente reproducido y que forma parte integrante del presente decreto, para todos los efectos legales.
+II.- Publíquense el presente decreto alcaldicio y el adjunto, por una vez en el Diario Oficial.
+III.- Pasen los antecedentes al Departamento de Asesoría Urbana para la continuación del trámite legal previsto en la Ley y Ordenanza General de Urbanismo y Construcciones.
