@@ -1,0 +1,5 @@
+OTORGA APROBACIÓN DEFINITIVA A MODIFICACIÓN AL PLAN REGULADOR COMUNAL "FUNDO NAVAL LAS SALINAS", DE VIÑA DEL MAR
+Viña del Mar, 21 de enero de 2011.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 783.- Vistos: estos antecedentes; el decreto alcaldicio 10.949/02, el decreto alcaldicio Nº 11.333/2010 ; el Oficio Ordinario Nº 0539/10 de la Alcaldesa; el Ordinario Nº 0030/ 11 del señor Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso; el Ingreso Alcaldía Nº 294/11; la Providencia del Administrador Municipal de 17 de enero de 2011; el Ingreso Secretaria Abogado Nº 147/2011; lo dispuesto en el Art. 43º del D.F.L. 458-76, Ley General de Urbanismo y Construcciones y art. 2.1.11 de su Ordenanza General D.S. Nº 47/1992 y las facultades establecidas en los arts. 56 y 65 de la ley Nº 18.695;
+Considerando: La revisión y el informe técnico favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso, mediante Ordinario Nº 0030 de fecha 10 de enero de 2011,
+Decreto:
