@@ -1,0 +1,2 @@
+Artículo primero.- Los alumnos del Curso de Formación de Oficiales Policiales Profesionales ingresarán a contrata, asimilados al cargo de Inspector grado 11º de la escala de sueldos vigente y no tendrán derecho a trienios.
+El Director General podrá contratar anualmente hasta 200 alumnos del Curso de Formación de Oficiales Policiales Profesionales, a contar del año 2011 y hasta el 2014 inclusive; y en el año 2015 podrá contratar un número superior hasta completar las vacantes disponibles en el Escalafón de Oficiales Policiales Profesionales.
