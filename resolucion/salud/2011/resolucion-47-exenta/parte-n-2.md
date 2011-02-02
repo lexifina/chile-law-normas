@@ -1,0 +1,1 @@
+2.- Déjase establecido que los cambios en la dependencia de las unidades y en las denominaciones de las mismas, en ningún caso implican modificaciones en la escala de remuneraciones, ni en la remuneración que corresponda a los funcionarios afectados por aquellos.
