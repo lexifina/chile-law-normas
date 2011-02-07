@@ -1,0 +1,8 @@
+MODIFICA LA RESOLUCIÓN Nº 6 EXENTA, DE 4 DE ENERO DE 2010, QUE DELEGA A FUNCIONARIOS DEL DEPARTAMENTO DE ARCHIVO GENERAL LA FACULTAD PARA FIRMAR ÓRDENES DE SERVICIO Y OTROS DOCUMENTOS, EN EL SENTIDO QUE SEÑALA
+Santiago, 28 de enero de 2011.- Hoy se resolvió lo que sigue:
+Núm. 356 exenta.- Vistos: Lo dispuesto en el D.F.L. Nº 1/19.653 que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; ley Nº 19.477, Orgánica del Servicio de Registro Civil e Identificación, en su artículo 7º letras k) y o); la resolución exenta Nº 00006, de 4 de enero de 2010, de la Dirección Nacional de este Servicio; ley Nº 19.880 que Establece las Bases de los Procedimientos de la Administración que rigen los Actos de los Órganos de la Administración del Estado; y la resolución Nº 1.600 de 2008, de la Contraloría de la República, que establece normas sobre exención del trámite de toma de razón, dicto la siguiente
+Considerando:
+1.- Que, es necesario establecer una tramitación más expedita en la emisión de órdenes de servicio y resoluciones exentas, que digan relación con la aplicación del Artículo 14 de la ley Nº 20.190 que dicta normas sobre prenda sin desplazamiento y crea el Registro de Prendas sin Desplazamiento;
+2.- Que, la presente delegación de firma permitirá disminuir los tiempos de respuesta a los distintos usuarios del servicio, tanto internos como externos;
+3.- Que, para el buen funcionamiento del servicio, se hace necesario modificar el Acápite V, de la resolución exenta Nº 6, de fecha 4 de enero de 2010, de la Dirección Nacional de este Servicio:
+Resuelvo:
