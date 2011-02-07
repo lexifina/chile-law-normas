@@ -1,0 +1,1 @@
+Apruébase modificación al decreto exento Nº 99, de 27 de julio de 2010 , en el inciso primero de su artículo único, en el sentido que el DS Nº 171, de 1995, corresponde al Ministerio del Trabajo y Previsión Social.
