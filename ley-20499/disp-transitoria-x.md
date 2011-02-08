@@ -1,0 +1,1 @@
+Artículo transitorio.- Los permisos, autorizaciones o cualquier situación de hecho que conlleven el cierre o medidas de control de acceso de calles, pasajes, vías locales y conjuntos habitacionales urbanos o rurales al 30 de julio del año 2010, deberán adecuarse a las normas de esta ley en el plazo de un año contado desde la entrada en vigencia de esta ley.".
