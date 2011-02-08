@@ -1,0 +1,6 @@
+# Decreto 247 de 2010, Ministerio de Energía: OTORGA CONCESIÓN DE EXPLORACIÓN DE ENERGÍA GEOTÉRMICA SOBRE EL ÁREA DENOMINADA "PEUCOS", UBICADA EN LAS COMUNAS DE PINTO, YUNGAY, TUCAPEL Y ANTUCO, PROVINCIAS DE BIOBÍO Y ÑUBLE, REGIÓN DEL BIOBÍO, A LA EMPRESA SERVILAND MINERGY S.A., EN VIRTUD DE LA LEY Nº 19.657
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1022850&idVersion=2011-02-08>
+- Date: 2011-02-08 (LeyChile (BCN), versión «Única» vigente desde el 8 de febrero de 2011 (2011-02-08); publicada en el Diario Oficial el 8 de febrero de 2011, promulgada el 8 de octubre de 2010)
+- Text layer: html
+- Units: full text (no article headings found)
