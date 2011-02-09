@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 9 de diciembre de 2010, a don Guillermo Alfonso Ugarte Pérez de Arce, RUN Nº 7.085.746-4, abogado, en el cargo de Fiscal Nacional del Ministerio de Obras Públicas, grado 1º Cº de la Escala Única de Sueldos, Jefe Superior de Servicio, con residencia en Santiago.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes con cargo a los fondos de la Fiscalía de Obras Públicas contemplados en la Ley de Presupuesto de 2010, a través de la Dirección de Contabilidad y Finanzas.
