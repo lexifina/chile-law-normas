@@ -1,0 +1,1 @@
+Artículo Segundo: En caso que el Jefe de la División Jurídica no se encuentre desempeñando sus funciones por cualquier motivo, la facultad referida precedentemente se entenderá delegada en el Secretario(a) Regional Ministerial de Minería de la Región Metropolitana.
