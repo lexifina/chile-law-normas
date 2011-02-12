@@ -1,0 +1,1 @@
+Artículo Cuarto: En caso que el Secretario(a) Regional Ministerial de Minería de la Región Metropolitana no se encuentre desempeñando sus funciones por cualquier motivo, la facultad referida precedentemente se entenderá delegada en el Jefe de la División Jurídica.
