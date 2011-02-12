@@ -24,7 +24,7 @@ La autorización del control documental de ingreso a Zona Franca será concedida
 2.6.5. La Aduana bajo cuya jurisdicción se encuentre el punto habilitado, comunicará por la vía más rápida a la Aduana de Punta Arenas, el cumplido de la Solicitud de Reexpedición y de la Solicitud Registro Factura asociada a dicha reexpedición. Además deberá remitir vía oficial a la Aduana de Punta Arenas los ejemplares cumplidos de dichas Solicitudes. A su vez, la Aduana de Punta Arenas comunicará el cumplido a la Aduana de Iquique para los fines de cancelar los registros respectivos.
 2.7. Las Aduanas podrán efectuar en forma selectiva reconocimientos, aforos y verificaciones, incluso documentales, con el objeto de comprobar la veracidad de lo declarado por los interesados en relación con las gestiones, trámites y demás operaciones aduaneras que se realicen con motivo del ingreso o salida de las mercancías de la Zona Franca de Extensión de la Región de Aysén y provincia de Palena.
 3. CONTROL DE SALIDA EN LA AVANZADA O PUNTO DE CONTROL DEPENDIENTE DE LA ADUANA DE PUNTA ARENAS
-3.1 Las mercancías adquiridas en la Zona Franca de Punta Arenas, con destino a la Zona Franca de Extensión de la Región de Aysén y provincia de Palena, deberán ser presentadas en el control aduanero de salida de la XII Región, conjuntamente con el original de la SRF, y una fotocopia de la misma.
+3.1 Las mercancías adquiridas en la Zona Franca de Punta Arenas, con destino a la Zona Franca de Extensión de la Región de Aysén y Provincia de Palena, deberán ser presentadas en el control aduanero de salida de la XII Región, conjuntamente con el original de la SRF o Factura, según corresponda
 3.2 En caso que las mercancías deban pasar por territorio argentino y sean trasladadas por transportistas terrestres, deberá contarse además con el MIC/DTA. Si fueran transportadas por el adquirente, por sus propios medios, deberá contar con el Formulario Unico Chile - Argentina, en el cual deberá consignarse como ''Observación'' el Nº y fecha de la SRF que ampara las mercancías.
 3.3 Si se tratare de transporte de mercancías por territorio nacional, el transportista deberá contar con el original de la Solicitud Registro Factura, una relación de las mercancías transportadas y/o manifiesto.
 4. CONTROL DE INGRESO POR LAS ADUANAS DE PUERTO AYSEN, COYHAIQUE Y PUERTO MONTT (PROVINCIA DE PALENA)
@@ -57,8 +57,8 @@ B) Sujeto a la jurisdicción de la Aduana de Puerto Aysén, en la Región de Ays
 - Puerto Chacabuco, en la provincia de Puerto
 Aysén
 - Puerto Oxxean Chacabuco, en la provincia de Aysén.
-43°27'52" S
-72°49'30" W
+43°27'52'' S
+72°49'3'' W
 C) Sujetos a la jurisdicción de la Dirección Regional de la Aduana de Puerto Montt, en la Región de Los Lagos:
 - Paso de Futaleufú, en la provincia de Palena
 43°11'S
