@@ -1,1 +1,0 @@
-Artículo tercero: Establézcase como procedimiento previo de tramitación de los actos administrativos a través de los cuales se formalizarán las materias delegadas en el artículo primero precedente, la visación previa por parte del Jefe de Gabinete del Sr. Subsecretario de Minería.
