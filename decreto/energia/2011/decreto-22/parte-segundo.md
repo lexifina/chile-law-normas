@@ -1,0 +1,1 @@
+Artículo segundo: Estos precios se aplicarán desde la publicación del presente Decreto en el Diario Oficial, sin perjuicio de su entrada en vigencia a contar del 1° de noviembre de 2010, de acuerdo a lo dispuesto en el inciso final del artículo 158° de la Ley, y de las reliquidaciones necesarias, según el artículo 171° de la Ley.
