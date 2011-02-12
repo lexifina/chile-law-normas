@@ -1,0 +1,1 @@
+Primero: Nómbrase en calidad de Peritos Técnicos e inclúyase en el Registro de Peritos del Instituto Nacional de Propiedad Industrial para el examen de solicitudes de patentes de invención, modelos de utilidad, diseños industriales, dibujos industriales, y esquemas de trazado o topografías de circuitos integrados, a los señores(as):
