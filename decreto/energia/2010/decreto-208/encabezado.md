@@ -1,0 +1,21 @@
+FIJA PRECIOS DE NUDO PROMEDIO PARA SUMINISTROS DE ELECTRICIDAD EN EL SISTEMA INTERCONECTADO CENTRAL, CON MOTIVO DE LA INDEXACIÓN DE PRECIOS CONTENIDOS EN LOS CONTRATOS DE SUMINISTRO QUE INDICA
+Núm. 208.- Santiago, 9 de septiembre de 2010.- Visto:
+1. Lo dispuesto en el artículo 35 de la Constitución Política de la República;
+2. Lo dispuesto en la ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al D.L. Nº 2.224, de 1978 y a otros cuerpos legales;
+3. Lo dispuesto en el Decreto con Fuerza de Ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción , que fija texto refundido, coordinado y sistematizado del Decreto con Fuerza de Ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de Energía Eléctrica, en adelante e indistintamente la "Ley", especialmente lo establecido en sus artículos 157°, 158°, 161°, 171° y 172°;
+4. Lo establecido en el Decreto Supremo N° 320, de 2008, modificado mediante Decreto Supremo N° 160, de 2009, ambos del Ministerio de Economía, Fomento y Reconstrucción;
+5. Lo dispuesto en el Decreto Supremo N° 385, de 11 de noviembre de 2008, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "Decreto 385";
+6. Lo dispuesto en el Decreto Supremo N° 79, de 12 de marzo de 2009, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "Decreto 79";
+7. Lo dispuesto en el Decreto Supremo N° 82, de 30 de abril de 2010, del Ministerio de Energía, en adelante "Decreto 82";
+8. Lo dispuesto en el Decreto Supremo N° 83, de 30 de abril de 2010, del Ministerio de Energía, en adelante "Decreto 83";
+9. Lo dispuesto en la Resolución Exenta Nº 465, de 2 de agosto de 2010, de la Comisión Nacional de Energía, en adelante la "Comisión";
+10. Lo informado por la Comisión, en su Oficio ORD. CNE Nº 524 de fecha 26 de agosto de 2010, al Ministerio de Energía; y
+11. Lo establecido en la Resolución Nº 1600, de 2008, de la Contraloría General de la República; y
+Considerando:
+1. Que de conformidad a lo establecido en el artículo 158° de la Ley, corresponde fijar por decreto del Ministerio de Energía los precios promedio que las empresas concesionarias de servicio público de distribución, en adelante e indistintamente "concesionarias", deban traspasar a sus clientes regulados;
+2. Que dicho decreto debe ser dictado con motivo de las fijaciones de precios señaladas en el artículo 171° de la Ley, con ocasión de la entrada en vigencia de algún contrato de suministro licitado conforme al artículo 131° y siguientes, o cuando se indexe algún precio contenido en un contrato de suministro vigente, según lo dispuesto en los artículos 161º y 172º;
+3. Que, de la aplicación de lo dispuesto en el número 2.2 del artículo primero del Decreto 83, se constata que el día 1° de agosto de 2010, los Precios de Nudo de Energía de Largo Plazo obtenidos de los contratos de suministro correspondientes a los procesos licitatorios 2008/01, según se individualizan en el Informe Técnico de "Fijación de Precios de Nudo Promedio Sistema Interconectado Central, Agosto 2010," en adelante e indistintamente el "Informe Técnico", alcanzaron una variación acumulada al alza superior al 10% respecto de sus valores vigentes;
+4. Que, de acuerdo a lo establecido en el artículo 171º de la Ley, los Precios de Nudo de Corto Plazo fijados en el Decreto 82, han sido actualizados por la Resolución Exenta Nº 465 de la Comisión, de fecha 2 de agosto de 2010, en virtud de la fórmula de indexación dispuesta en el número 1.2 letra b), del artículo primero del señalado Decreto;
+5. Que, de conformidad a lo establecido en el inciso tercero del artículo 157° de la Ley, las reliquidaciones entre empresas concesionarias deberán ser calculadas por la Dirección de Peajes, en adelante e indistintamente "DP", del respectivo Centro de Despacho Económico de Carga, en adelante "CDEC"; y
+6. Que la Comisión, según lo dispuesto en el artículo 158° de la Ley, remitió al Ministerio de Energía, mediante Oficio ORD. CNE Nº 524, de fecha 26 de agosto de 2010, el Informe Técnico que contiene el cálculo de los nuevos precios de nudo promedio para cada empresa concesionaria de distribución según lo dispuesto en el artículo 157° de la Ley.
+Decreto:
