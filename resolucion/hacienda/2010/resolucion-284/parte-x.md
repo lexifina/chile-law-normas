@@ -1,0 +1,2 @@
+Apruébase el aumento de capital de la Agencia en Chile del Banco de la Nación Argentina de $16.652.398.414 a $17.545.398.414, que consta en la escritura pública de Declaración de Aumento de Capital, suscrita con fecha 29 de diciembre de 2010, ante Iván Torrealba Acevedo, Notario Público Titular de la Trigésima Tercera Notaría de Santiago.
+Inscríbase esta resolución en el Registro de Comercio de Santiago y publíquese en el Diario Oficial, todo ello dentro del plazo de sesenta días contado desde su fecha.
