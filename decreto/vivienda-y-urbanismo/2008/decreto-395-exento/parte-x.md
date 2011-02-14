@@ -1,6 +1,0 @@
-1º.- Declárase Norma Oficial de la República de Chile, la norma técnica que se indica a continuación:
-NCh 430.Of2008 Hormigón armado - Requisitos de
-diseño y cálculo.
-2º.- Esta norma reemplaza a las normas NCh430.EOf1961 Hormigón armado - II Parte y NCh429.EOf1957 Hormigón armado - Parte 1, declaradas Normas Oficiales de la República, por decreto Nº 2.785 de fecha 24 de noviembre de 1961 y por decreto Nº 1.238, de fecha 12 de diciembre de 1957, respectivamente, ambos del Ministerio de Obras Públicas, derogados por el decreto Nº 737, del Ministerio de Obras Públicas, de fecha 22 de octubre de 2007, publicado en el Diario Oficial con fecha 14 de diciembre de 2007.
-3º.- El presente decreto se publicará en el Diario Oficial. La norma en él identificada tendrá vigencia a partir de la fecha de publicación. El texto íntegro de la norma será publicado en documento oficial del Instituto Nacional de Normalización.
-4º.- El Instituto Nacional de Normalización deberá enviar tres ejemplares de dicha norma, debidamente certificada su conformidad con el texto oficial, a la Contraloría General de la República y, además, proporcionar gratuitamente el mismo número de ejemplares al Ministerio de Vivienda y Urbanismo, que la declara norma oficial de la República, y a la Biblioteca Nacional.
