@@ -1,0 +1,3 @@
+FIJA ARANCELES POR SERVICIOS QUE INDICA DURANTE EL AÑO 2011
+Núm. 530 exento.- Santiago, 8 de febrero de 2011.- Visto: Lo dispuesto en el artículo 10º de la ley Nº 18.267 ; en el artículo 19 de la ley Nº 18.956; ley Nº 20.129; decreto con fuerza de ley Nº 2, de 2009, que fija texto refundido, coordinado y sistematizado de la ley Nº 20.370 con las normas no derogadas del decreto con fuerza de ley Nº 1, de 2005; decretos leyes Nºs 401, de 1974 y 2.136, de 1978; decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
