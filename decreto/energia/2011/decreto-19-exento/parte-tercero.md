@@ -1,0 +1,1 @@
+Artículo tercero: Las actividades señaladas en el artículo prcedente vienen a complementar las actividades comprometidas en el decreto supremo Nº 165, de fecha 28 de agosto de 2008, del Ministerio de Minería, que se encuentren pendientes de ejecución o conclusión, las que mantienen su vigencia.
