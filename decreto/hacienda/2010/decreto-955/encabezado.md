@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 734, DE 1991, QUE APRUEBA REGLAMENTO SOBRE DEPÓSITO DE VALORES
+Núm. 955.- Santiago, 25 de agosto de 2010.- Vistos: El artículo 32 número 6 de la Constitución Política de la República de Chile; la ley Nº 18.876 y sus modificaciones posteriores; la ley Nº 20.345; la carta de fecha 9 de julio de 2010, de Comité de Vigilancia del Depósito Central de Valores; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y demás normativas aplicables, y
+Considerando: La necesidad, expresada en el oficio Nº 3.167, de 2010, de la Superintendencia de Valores y Seguros, de adecuar el decreto Nº 734, de 1991, que reglamenta la ley Nº 18.876 a las reformas introducidas a la ley referida por las leyes Nº 19.705, 20.190 y 20.345, además de introducir modificaciones que tienen por objeto mejorar ciertos procedimientos relacionados con las entidades de depósito y custodia, dicto el siguiente
+Decreto:
