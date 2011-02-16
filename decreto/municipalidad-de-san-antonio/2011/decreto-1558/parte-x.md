@@ -1,0 +1,5 @@
+1.- Iníciese un estudio para la expropiación de los siguientes inmuebles, todos de la calle Gregorio Mira, vereda sur, entre Avenida 21 de Mayo y calle Huallipén, en conformidad a lo dispuesto en el decreto ley Nº 2.186, de 1978, que aprueba Ley Orgánica de Procedimiento de Expropiaciones:
+.
+2.- El objetivo del estudio será determinar con precisión la descripción y superficie de la propiedad, uso, emplazamiento y entorno, características constructivas, condiciones de habitabilidad y urbanización, valorización comercial aproximada, antecedentes del dominio y sus limitaciones, subdivisiones, situación tributaria, superficie comprendida por el proyecto, valorización comercial y todo otro antecedente de relevancia para eventual expropiación que le pudiere afectar. El plazo para desarrollar el estudio será de noventa días contados desde la fecha de la total tramitación del presente decreto.
+3.- La unidad técnica responsable del estudio será la Secpla.
+4.- Publíquese un extracto de la presente resolución alcaldicia en el Diario Oficial.
