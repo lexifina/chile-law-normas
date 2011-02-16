@@ -1,0 +1,2 @@
+1º.- Apruébanse las señales especiales de identificación de paradas de locomoción colectiva urbana, a utilizar en la ejecución del proyecto "Construcción Sistema Paradas Diferidas en Sector Céntrico de Osorno", identificado con el código 30077187-0, del Sistema Nacional de Inversión Pública.
+2º.- Las señales especiales autorizadas, deberán cumplir con los niveles mínimos de retrorreflexión establecidos en la sección 2, punto 2.3.4, del Manual de Señalización de Tránsito, Capítulo 2, del Ministerio de Transportes y Telecomunicaciones.
