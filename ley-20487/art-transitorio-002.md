@@ -1,0 +1,1 @@
+Artículo 2º.- Las modificaciones introducidas en la ley Orgánica Constitucional de Carabineros de Chile comenzarán a regir a partir del primer día del mes siguiente a la publicación en el Diario Oficial de la presente ley.".
