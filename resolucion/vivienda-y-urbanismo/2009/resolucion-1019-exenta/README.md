@@ -1,6 +1,6 @@
 # Resolución 1019 EXENTA de 2009, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN NACIONAL CON SELECCIONES MENSUALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR EL TÍTULO I, MEJORAMIENTO DEL ENTORNO Y DEL EQUIPAMIENTO COMUNITARIO; TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA. Y FIJA DISTRIBUCIÓN REGIONAL DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=287595&idVersion=2010-11-26>
-- Date: 2010-11-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de noviembre de 2010 (2010-11-26))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=287595&idVersion=2011-02-17>
+- Date: 2011-02-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de febrero de 2011 (2011-02-17))
 - Text layer: html
 - Units: full text (no article headings found)
