@@ -1,0 +1,6 @@
+Tercero: Deja sin efecto las siguientes resoluciones que se indican más abajo, que nombraron receptor judicial y ministro de fe a los funcionarios que indica:
+1. Resolución exenta Nº 1.546, de 12 de diciembre de 2008 , de la Dirección Nacional, publicada en el Diario Oficial de 27 de diciembre de 2008, que designó receptor judicial a los funcionarios Julio Ramón Olivares Vargas y a Carmen Marcela Vicencio Contreras.
+2. Resolución exenta Nº 220, de 16 de mayo de 2002 , de la Dirección Nacional, publicada en el Diario Oficial de 12 de junio de 2002, que designó receptor judicial al funcionario Enrique Cuéllar Caballero.
+3. Resolución exenta Nº 144, de 12 de mayo de 1999 , de la Dirección Nacional, publicada en el Diario Oficial de 16 de junio de 1999, que designa receptor judicial a Marina Leonor Roa Rodríguez.
+4. Resolución exenta Nº 167, de 22 de octubre de 1990 , de la Dirección Nacional, publicada en el Diario Oficial de 15 de noviembre de 1990, que a nombró receptor judicial a Gustavo Bravo Castillo.
+5. Resolución exenta Nº 157, de 8 de septiembre de 1994 , de la Dirección Nacional, publicada en el Diario Oficial de 3 de octubre de 1994, en que se designó como ministro de fe a los funcionarios Mario Alejandro Concha Sanhueza, Ricardo Agustín Sossa Vásquez y Franklin Gabriel Leiva Celis.
