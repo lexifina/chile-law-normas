@@ -1,0 +1,2 @@
+Segundo: Desígnase como ministro de fe, quien se desempeñará en dicha función en las localidades donde no hayan notarios u oficiales del Servicio de Registro Civil e Identificación, en conformidad a las disposiciones del decreto ley Nº 2.974, de 1979, al funcionario:
+1. Mario Alejandro Concha Sanhueza, Cédula de Identidad Nº 7.399.626-0, Grado 10º EUR, con desempeño en la Región de Arica y Parinacota.
