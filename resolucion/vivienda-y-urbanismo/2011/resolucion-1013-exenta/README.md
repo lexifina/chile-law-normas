@@ -1,0 +1,6 @@
+# Resolución 1013 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 1.019, EXENTA, DE 2009, Y SUS MODIFICACIONES, QUE LLAMA A POSTULACIÓN NACIONAL DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL AÑO 2009, Y FIJA DISTRIBUCIÓN REGIONAL DE RECURSOS; EN LA FORMA DISPUESTA POR LA RESOLUCIÓN Nº 8.375, EXENTA, DE 2009, Y MODIFICA ASIMISMO ESTA ÚLTIMA RESOLUCIÓN, QUE DISPONE LA ASIGNACIÓN DE RECURSOS POR TÍTULOS EN CADA REGIÓN Y APRUEBA LAS NÓMINAS DE POSTULANTES SELECCIONADOS EN EL MES DE SEPTIEMBRE DE 2009 PARA LOS TÍTULOS I, II Y III DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1023177&idVersion=2011-02-17>
+- Date: 2011-02-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de febrero de 2011 (2011-02-17); publicada en el Diario Oficial el 17 de febrero de 2011, promulgada el 11 de febrero de 2011)
+- Text layer: html
+- Units: full text (no article headings found)
