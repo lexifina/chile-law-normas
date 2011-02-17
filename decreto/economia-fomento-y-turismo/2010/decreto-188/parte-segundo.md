@@ -1,0 +1,6 @@
+Artículo segundo: Reconócese al Laboratorio Custodio Patrón Nacional de Magnitudes Eléctricas, de la Facultad de Ingeniería de la Universidad de Concepción, como organismo capaz de custodiar y mantener los patrones nacionales de Magnitudes Eléctricas que se indican a continuación:
+1. Patrón Nacional de Voltaje Continuo y fuente de trazabilidad para esta magnitud al juego de patrones mantenido por el Laboratorio Custodio Patrón Nacional de Magnitudes Eléctricas (LCPN-ME);
+2. Patrón de Corriente Continua y fuente de trazabilidad para esta magnitud al juego de Patrones Derivadores de Corrientes Continua mantenido por el Laboratorio Custodio Patrón Nacional de Magnitudes Eléctricas (LCPN-ME);
+3. Patrón Nacional de Resistencia y fuente de trazabilidad al juego de Resistores Patrones mantenido por el Laboratorio Custodio Patrón Nacional de Magnitudes Eléctricas (LCPN-ME);
+4. Patrón Nacional de Voltaje y Corriente Alterna y fuente de trazabilidad para esta magnitud al Patrón de Transferencia Térmica AC/DC junto al juego de Patrones Derivadores de Corriente Alterna mantenidos por el Laboratorio Custodio Patrón Nacional de Magnitudes Eléctricas (LCPN-ME);
+5. Patrón Nacional de Energía y fuente de trazabilidad para esta magnitud al Comparador Patrón mantenido por el Laboratorio Custodio Patrón Nacional de Magnitudes Eléctricas (LCPN-ME).
