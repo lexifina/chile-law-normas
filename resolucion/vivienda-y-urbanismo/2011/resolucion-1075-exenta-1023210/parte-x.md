@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 8.800 (V y U.), de 2010 , en el sentido de reemplazar en el cuadro inserto en el Resuelvo 1, en la fila correspondiente a la Región Metropolitana en la columna Nº de Postulantes Seleccionados, el guarismo "39" por "30".
