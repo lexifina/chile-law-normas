@@ -1,0 +1,1 @@
+Artículo primero: Para los efectos de lo previsto en la resolución citada en la letra e) de los vistos, asígnense los códigos IDO/IDD para las concesionarias del servicio público telefónico móvil, según se establece en la siguiente tabla. Asimismo, la Subsecretaría podrá asignar nuevos códigos a las concesionarias que lo soliciten y no estén contempladas en la siguiente tabla.
