@@ -1,0 +1,2 @@
+Artículo primero: Para los efectos de lo previsto en la resolución citada en la letra f) de los vistos, los portadores en ambiente de portabilidad, deberán utilizar como código IDO/IDD, la secuencia XYZ, donde el par YZ corresponde al código que les ha sido asignado por la Subsecretaría para su uso como indicativo de portador.
+El dígito X, podrá utilizarse según los acuerdos actualmente vigentes en la industria, los cuales permiten identificar el tipo de tráfico que se transporta.
