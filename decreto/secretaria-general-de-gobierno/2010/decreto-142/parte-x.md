@@ -1,0 +1,2 @@
+1. Desígnase, a contar de esta fecha, a don Herman José Manuel Chadwick Piñera, RUT Nº 4.975.992-4, como Presidente del Consejo Nacional de Televisión, en virtud de lo dispuesto en la letra a) del artículo 2º de la Ley Nº 18.838, que crea el Consejo Nacional de Televisión.
+2. Por razones impostergables de buen servicio, la persona señalada asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
