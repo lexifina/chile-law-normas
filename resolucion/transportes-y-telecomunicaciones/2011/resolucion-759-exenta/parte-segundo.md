@@ -1,0 +1,1 @@
+Artículo segundo: En el evento que producto de la modificación de una concesión queden liberados de uso códigos IDO/IDD que hayan sido asignados en su oportunidad, dicha circunstancia deberá ser informada a la Subsecretaría, la que podrá, en lo sucesivo, reasignar los códigos liberados.
