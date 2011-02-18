@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Casa Acogida Misericordia Cristiana", que podrá usar también el nombre de "O.N.G. Acogida Cristiana", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el ínstrumento protocolizado bajo el Nº 98, con fecha 18 de junio de 2010, en la Notaría de Coronel, de doña Myriam Sánchez Sepúlveda, bajo la suplencia de doña Mariana Cabezas Figueroa, y la escritura pública de fecha 8 de octubre de 2010, otorgada ante la notario público titular de la citada Notaría.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
