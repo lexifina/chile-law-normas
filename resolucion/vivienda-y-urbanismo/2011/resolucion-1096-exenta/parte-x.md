@@ -1,0 +1,3 @@
+1. Reemplázase en el cuadro de Monto UF del Llamado inserto en el numeral 1° de la Resolución Ex.N° 5.345, (V. y U.), de 2007 y sus modificaciones, la siguiente fila correspondiente a la Región de Valparaíso:
+2. Reemplázase en el cuadro de proyectos preseleccionados con Calificación Definitiva inserto en el numeral 2° de la Resolución Ex. N° 5.345, (V. y U.), de 2007 y sus modificaciones, la siguiente fila correspondiente al proyecto "Renacer IV" de la Región de Valparaíso:
+3. Reemplázase en el cuadro de Monto UF Asignadas inserto en el numeral 2° de la Resolución Ex. N° 5.345, (V. y U.), de 2007 y sus modificaciones, las siguientes filas correspondientes a la Región de Valparaíso y al total:
