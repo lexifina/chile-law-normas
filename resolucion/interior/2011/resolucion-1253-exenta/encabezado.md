@@ -1,0 +1,5 @@
+APRUEBA INSTRUCCIONES 2011 DEL FONDO SOCIAL PRESIDENTE DE LA REPÚBLICA
+Santiago, 15 de febrero de 2011.- Hoy se resolvió lo que sigue:
+Núm. 1.253 exenta.- Vistos: Lo dispuesto en el artículo 35 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.F.L Nº 1/19.653 del 2000, del Ministerio Secretaría General de la Presidencia; la Ley Nº 20.481 de Presupuestos para el sector público para el año 2011; el D.S Nº 3.860 de 1996 del Ministerio del Interior que aprueba normas complementarias para la administración e inversión de recursos del Fondo Social y la resolución Nº 1.600 de 2008 de la C.G.R. que fija normas sobre exención del trámite de toma de razón,
+Considerando: Que en conformidad a lo previsto en el artículo 15º del decreto supremo Nº 3.860 de Interior de 1996, el Ministerio del Interior podrá elaborar instrucciones relacionadas con la aplicación de las normas atingentes al Fondo Social,
+Resuelvo:
