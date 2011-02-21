@@ -1,0 +1,3 @@
+Compleméntase el Capítulo II, Subcapítulo Primero de la resolución Nº 1.300/2006 , como se indica:
+Agrégase, a continuación de la Tabla de Tarifas US$ x KB, dispuesta en el Nº 2.7, Subnumeral a) Flete, apartado ii, el siguiente párrafo final:
+"La Tabla de Tarifas precedente, no se aplicará a las mercancías con o sin carácter comercial, sujetas o no al pago de derechos e impuestos, que excedan las franquicias establecidas en el concepto de equipaje, que transporten los viajeros provenientes del exterior, que arriben a aeropuertos internacionales, quedando afectos dichos bienes a un flete de diez por ciento (10%) sobre su valor FOB".
