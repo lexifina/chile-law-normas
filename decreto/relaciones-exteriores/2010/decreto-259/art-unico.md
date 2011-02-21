@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República de Bolivia para la Cooperación entre Carabineros de Chile y la Policía Nacional de Bolivia, suscrito en Santiago, República de Chile, el 21 de noviembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
