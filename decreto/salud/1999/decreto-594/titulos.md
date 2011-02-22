@@ -29,6 +29,7 @@ PARRAFO III De los Agentes Físicos
 7.2. Microondas
 7.3. Ultravioleta
 8.- DE LAS RADIACIONES IONIZANTES
+9.- De los Factores de Riesgo de Lesión Musculoesquelética de Extremidades Superiores
 TITULO V De los Límites de Tolerancia Biológica
 T I T U L O VI Del Laboratorio Nacional de Referencia
 TITULO VII NORMAS ESPECIALES PARA ACTIVIDADES PRIMARIAS AGRICOLAS, PECUARIAS Y FORESTALES A CAMPO ABIERTO
