@@ -1,0 +1,1 @@
+Artículo 2º Transitorio.- Las normas de carácter general de la Superintendencia de Quiebras señaladas en el presente reglamento, deberán dictarse en el plazo señalado en el artículo transitorio anterior.
