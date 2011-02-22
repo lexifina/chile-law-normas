@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Social y Comunitario La Unión", que podrá usar también el nombre de "O.N.G. La Unión Karmarut", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N° 178, con fecha 1 de octubre de 2010, en la Notaría de Concepción, de don Carlos Miranda Jiménez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
