@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO DE TARIFAS Y DERECHOS DE LA DIRECCIÓN GENERAL DEL TERRITORIO MARÍTIMO Y DE MARINA MERCANTE
+Santiago, 20 de diciembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 423.- Visto: Lo propuesto por la Comandancia en Jefe de la Armada en su oficio ordinario Nº 12.600/5559, de fecha 2 de diciembre de 2010; el artículo 169º de la Ley de Navegación, aprobada por decreto ley Nº 2.222, de 1978; el Reglamento de Tarifas y Derechos de la Dirección General del Territorio Marítimo y de Marina Mercante, aprobado por decreto supremo Nº 427, de 25 de junio de 1979, del Ministerio de Defensa Nacional, Subsecretaría de Marina; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y teniendo presente las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
