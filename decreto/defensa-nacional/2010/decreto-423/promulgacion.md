@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Felipe Morandé Lavín, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
