@@ -1,0 +1,3 @@
+FIJA PRECIOS DE REFERENCIA Y PARIDAD PARA KEROSENE DOMÉSTICO
+Núm. 46 exento.- Santiago, 22 de febrero de 2011.- Vistos: Lo dispuesto en la ley Nº 19.030 y sus modificaciones, en especial las introducidas por la ley Nº 20.493; en el decreto supremo Nº 211, de 2000, que aprueba nuevo Reglamento de la ley Nº 19.030, que crea Fondo de Estabilización de Precios del Petróleo, modificado por decreto supremo Nº 97, de 2009, ambos del Ministerio de Minería; el Of. Ord. Nº 72/2011, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en los arts. 6º y 7º del referido Reglamento, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
