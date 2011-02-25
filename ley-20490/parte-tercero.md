@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto fiscal que represente la aplicación de esta ley se financiará con los recursos que se contemplen en el presupuesto de Carabineros de Chile y, en lo que no alcanzaren, con cargo a aquellos que se consignen en la partida presupuestaria Tesoro Público del año correspondiente.".
