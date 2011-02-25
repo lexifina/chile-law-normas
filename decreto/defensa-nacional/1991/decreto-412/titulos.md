@@ -1,9 +1,10 @@
 TITULO I De la Planta y Grados y de la Clasificación del Personal
 Capítulo 1° Normas Generales
 Capítulo 2° De la clasificación del personal.
-TITULO II Del ingreso a Carabineros y de la selección y ascensos.
+TITULO II De la Selección, Ingreso, Ascensos y Llamado al Servicio.
 Capítulo 1°. De los nombramientos
 Capítulo 2°. De la selección y ascensos.
+Capítulo 3º Del Llamado al Servicio
 TITULO III De los sueldos y otros beneficios.
 Capítulo 1° De los sueldos.
 Capítulo 2° Sueldos superiores.
