@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Fundación Educacional y Cultural San Pablo", concedida por decreto supremo Nº 134, de 23 de enero de 1979, del Ministerio de Justicia.
+2.- Pasen los bienes de la "Fundación Educacional y Cultural San Pablo" a la Arquidiócesis Católica Apostólica Ortodoxa de Chile, según lo dispuesto en el vigésimo segundo de los estatutos sociales.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
