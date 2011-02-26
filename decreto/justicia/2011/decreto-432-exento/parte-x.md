@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Harald Edelstam", que podrá usar también el nombre de "O.N.G. Corporación Harald Edelstam", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 785-2009, con fecha 24 de noviembre de 2009, en la Notaría de San Miguel, de don Bernardo Hojman Pezoa, bajo la suplencia de don David Eduardo Vergara Balmaceda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
