@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 8 de febrero de 2011.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Fernando Rojas Ochagavía, Ministro de Educación (S).- Rodrigo Álvarez Zenteno, Ministro de Hacienda (S).- Claudio Alvarado Andrade, Ministro Secretario General de la Presidencia (S).
+Lo que transcribo a usted para su conocimiento.- Saludo atentamente a usted, Javier Ojeda Laso, Subsecretario de Educación (S).
