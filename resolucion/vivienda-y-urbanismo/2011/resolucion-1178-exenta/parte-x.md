@@ -1,0 +1,3 @@
+Modifícase la resolución exenta N° 9.382 (V. y U.), de 2009 , en la siguiente forma:
+1. Reemplázase en el cuadro inserto en el resuelvo 3°, en la fila correspondiente al Proyecto FSV Campamento de la comuna de Quilaco, en la columna Total UF (Sub. Viv + Equip + Fondo I + Ampliación + Discapacidad), el guarismo "9.425" por "9.550".
+2. Reemplázase en el cuadro inserto en el resuelvo 4, en la fila correspondiente a la región del Bío Bío, en las columnas "Subsidio Construcción Equipamiento y Fondo Iniciativas" y "Total UF", las cifras "43.759" y "55.002", por "43.884" y "55.127", respectivamente, y en la fila correspondiente al "Total" en las mismas columnas antes indicadas, las cifras "805.848" y "1.128.387,0" por "805.973" y "1.128.512,0", respectivamente.
