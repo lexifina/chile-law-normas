@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los boletines oficiales del Ejército, Armada, Fuerza Aérea, Carabineros e Investigaciones.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Allamand, Ministro de Defensa Nacional.
