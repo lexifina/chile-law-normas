@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional Simón Bolívar - Osorno", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de julio de 2008, y 29 de septiembre de 2009, ambas otorgadas ante el Notario Público de Osorno, don Harry Maximiliano Winter Aguilera.
