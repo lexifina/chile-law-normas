@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase a los departamentos municipales, SEREMI de Vivienda y publíquese en el Diario Oficial; hecho, archívese.- Marco Hurtado Zapata, Alcalde de Conchalí (S).- Ángela Asún Salazar, Secretaria Municipal (S).
