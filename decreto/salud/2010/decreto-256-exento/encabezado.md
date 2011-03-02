@@ -1,0 +1,3 @@
+PONE TÉRMINO AL ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD DEL RELONCAVÍ ESTABLECIDO EN EL DECRETO Nº 186, DE 2010
+Núm. 256 exento.- Santiago, 21 de junio de 2010.- Vistos: El ordinario Nº 1.992 del 3 de junio de 2010 del Servicio de Salud Del Reloncaví; el D.F.L. Nº 28, de 2008 del Ministerio de Salud; lo dispuesto en el artículo 9º del D.S. Nº 140 de 2004 del Ministerio de Salud; lo señalado en el Nº 22 del artículo 1º del D.S. Nº 19 de 2001 del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
