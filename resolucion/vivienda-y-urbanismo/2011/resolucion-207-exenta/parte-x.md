@@ -1,0 +1,2 @@
+1.- Autorízase la aplicación del subsidio adicional de hasta 200 UF respecto de los inmuebles individualizados en el considerando cuatro, siempre que contribuyan a la recuperación del patrimonio arquitectónico y urbano del entorno, lo que se determinará, en definitiva, al aprobarse los proyectos respectivos.
+2.- Sin perjuicio de lo anterior, la aplicación definitiva del subsidio quedará sujeta, en cada caso, al cumplimiento de los requisitos técnicos y legales, establecidos en el DS Nº 174 (V Y U), de 2005, y en el DS Nº 255 (V y U), de 2006.
