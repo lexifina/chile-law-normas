@@ -1,0 +1,4 @@
+Modifícase el decreto Nº 70, de 2009, del Ministerio de Salud , que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de enero a diciembre de 2010, en la siguiente forma:
+1º - Sustitúyese en su artículo 1º la cifra de "$370.721.238.492 (trescientos setenta mil setecientos veintiún millones doscientos treinta y ocho mil cuatrocientos noventa y dos pesos)" por la siguiente: "$371.713.480.630 (trescientos setenta y un mil setecientos trece millones cuatrocientos ochenta mil seiscientos treinta pesos)".
+2º - Modifícase en su artículo 2º letra c) el valor básico por asignación de desempeño difícil por mes, asignado a la comuna de San Felipe, sustituyendo el monto de "$5.398.138" por "$1.028.200".
+3º - Reemplázase en la letra a) de su artículo 2º la cifra "$2.324 (dos mil trescientos veinticuatro pesos)" por la siguiente "$2.402 (dos mil cuatrocientos dos pesos)."
