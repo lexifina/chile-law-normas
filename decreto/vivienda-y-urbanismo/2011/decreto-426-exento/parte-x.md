@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 6 de junio de 2010, por el Consejo de Alta Dirección Pública, para proveer los cargos de Director(a) SERVIU Región de Los Lagos.
