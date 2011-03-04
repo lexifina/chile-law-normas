@@ -1,0 +1,1 @@
+Deróguese el decreto supremo Nº 451, de 1988, mediante el cual se eximió al Fondo Nacional de Salud de la obligación de mantener sus recursos monetarios en el Banco del Estado de Chile, en la Cuenta Única Fiscal.
