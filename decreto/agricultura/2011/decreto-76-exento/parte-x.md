@@ -1,0 +1,6 @@
+1. Fíjanse las siguientes tarifas, expresadas en Unidades Tributarias Mensuales (UTM), o la unidad monetaria que la reemplace, para ser aplicadas en los servicios de cuarentena pecuaria, en la Estación Cuarentenaria Pecuaria de Lo Aguirre, comuna de Pudahuel, Región Metropolitana, a solicitud de terceros:
+2. Estas tarifas no incluyen los servicios de alimentación, cuidador y manejos especiales, los cuales deberán ser suministrados por el usuario. Asimismo, no incluyen los análisis de laboratorio establecidos según resoluciones específicas del SAG, los que serán cobrados separadamente.
+3. Las horas extraordinarias habilitadas que se originen a raíz del desarrollo de las actividades cuarentenarias, serán de cargo del usuario, en conformidad a la normativa vigente del Servicio Agrícola y Ganadero.
+4. Estas tarifas, por no corresponder a actividades comprometidas en los números 3 y 4 del artículo 20 de la Ley sobre Impuesto a la Renta (DL 824/1974), no están afectos al Impuesto al Valor Agregado (IVA).
+5. Déjese sin efecto el decreto Nº 24, de 21 de enero de 2000 , del Ministerio de Agricultura.
+6. El presente decreto regirá a contar del primer día del mes siguiente a su publicación en el Diario Oficial.
