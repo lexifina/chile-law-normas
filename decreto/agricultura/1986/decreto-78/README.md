@@ -1,6 +1,6 @@
 # Decreto 78 de 1986, Ministerio de Agricultura: REGLAMENTA LEY N° 18.455 QUE FIJA NORMAS SOBRE PRODUCCION, ELABORACION Y COMERCIALIZACION DE ALCOHOLES ETILICOS, BEBIDAS ALCOHOLICAS Y VINAGRES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8815&idVersion=2010-06-12>
-- Date: 2010-06-12 (LeyChile (BCN), versión «Intermedio» vigente desde el 12 de junio de 2010 (2010-06-12))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=8815&idVersion=2011-03-07>
+- Date: 2011-03-07 (LeyChile (BCN), versión «Intermedio» vigente desde el 7 de marzo de 2011 (2011-03-07))
 - Text layer: html
 - Units: 80
