@@ -1,0 +1,2 @@
+1. Levántense las restricciones cuarentenarias por Polilla del racimo de la vid (Lobesia botrana) en el área reglamentada que incorporó parcialmente la comuna de Copiapó, provincia de Copiapó, Región de Atacama, establecida mediante resolución exenta Nº 1.007, de fecha 31 de diciembre de 2008.
+2. Derógase, la resolución exenta Nº 1.007 de fecha 31 de diciembre de 2008, de la Dirección Regional del Servicio Agrícola y Ganadero de Atacama, que estableció las regulaciones cuarentenarias y el área reglamentada en la comuna de Copiapó.
