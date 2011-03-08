@@ -27,7 +27,8 @@ PARRAFO III De los Agentes Físicos
 7.- DE LAS RADIACIONES NO IONIZANTES
 7.1. Láser
 7.2. Microondas
-7.3. Ultravioleta
+7.3. Ultravioleta de fuentes artificiales
+7.4.- ULTRAVIOLETA DE ORIGEN SOLAR
 8.- DE LAS RADIACIONES IONIZANTES
 9.- De los Factores de Riesgo de Lesión Musculoesquelética de Extremidades Superiores
 TITULO V De los Límites de Tolerancia Biológica
