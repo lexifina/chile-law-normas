@@ -1,0 +1,3 @@
+1º.- Acéptase, la renuncia voluntaria presentada a su cargo, por don Carlos Rodolfo Guzmán Jara, RUT. Nº 7.157.585-3, Directivo, Secretario Regional Ministerial de Obras Públicas de la VIII Región del Bío Bío, Grado 3º EUS., de la planta de la Subsecretaría de Obras Públicas, con residencia en Concepción, a contar del 1 de enero de 2011.
+2º.- Establécese, que el funcionario precedentemente indicado no se encuentra sometido a Sumario Administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon VIII Región del Bío Bío, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás Servicios que correspondan.
