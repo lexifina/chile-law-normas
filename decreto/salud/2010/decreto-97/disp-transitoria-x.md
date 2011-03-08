@@ -1,0 +1,1 @@
+Artículo transitorio.- Las disposiciones establecidas en el presente decreto entrarán en vigencia a los 60 días desde su publicación en el Diario Oficial, fecha a contar de la cual quedará derogada toda norma o disposición contraria o incompatible con ellas.
