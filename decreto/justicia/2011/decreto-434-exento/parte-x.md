@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Maestranza", con domicilio en la Provincia de Maipo, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de junio de 2009, 22 de julio y 18 de noviembre, ambas de 2010, todas otorgadas ante el Notario Público de Santiago don Félix Jara Cadot.
