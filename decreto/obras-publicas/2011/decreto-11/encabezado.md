@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA A DON CARLOS GUZMÁN JARA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE OBRAS PÚBLICAS, REGIÓN DEL BÍO BÍO
+Núm. 11.- Santiago, 14 de enero de 2011.- Visto: La renuncia voluntaria adjunta; lo dispuesto en los arts. 146º y 147º, del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el DFL Nº 291, de 1993, que fija el texto actualizado de la ley Nº 19.175, del Ministerio del Interior, Orgánica Constitucional sobre Gobierno y Administración Regional; la ley Nº 19.880 y en uso de las facultades que me confiere el DFL MOP. Nº 850, de 1997, que fija el texto actualizado de ley Nº 15.840, de 1964,
+Decreto
