@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Santo Domingo OTEC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de abril y 5 de octubre, ambas de 2010, otorgadas ante los Notarios Públicos de Santiago, doña Nancy de la Fuente Hernández, la primera, y doña Verónica Salazar Hernández, suplente de la titular, doña Nancy de la Fuente Hernández, la segunda.
