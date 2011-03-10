@@ -1,0 +1,4 @@
+1.- Agrégase a continuación del último párrafo del Nº 1 de la resolución exenta Nº 262, de 2002 , de esta Secretaría Regional, en lo referente a las características de la Hoja de Control, lo siguiente:
+"Se podrán utilizar Hojas de Control que contengan información semanal, quincenal o mensual, en cuyo caso el modelo deberá contar con la autorización expresa de esta Secretaría Regional".
+"Asimismo, y para los casos de Hoja de Control Diario, ésta se podrá otorgar por períodos mayores a un día en fines de semana o festivos y feriados prolongados".
+"La Hoja de Control no requiere del timbre de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones; sin embargo, cada línea deberá informar por escrito cada vez que se utilice un nuevo talonario, de lo cual se registrará su folio en un sistema que se llevará para estos efectos".
