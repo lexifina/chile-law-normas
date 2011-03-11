@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Orgarización No Gubernamental de Desarrollo Germina, Conocimiento para la Acción", que podrá usar también el nombre de "O.N.G. Germina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 572-2010, con fecha 18 de mayo de 2010, en la Notaría Pública de Santiago de doña María Angélica Zagal Cisternas.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
