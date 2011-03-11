@@ -1,5 +1,4 @@
-1
-° Apruébanse los protocolos de análisis y/o ensayos que a continuación se indican, para la certificación del producto eléctrico que se señala:
+1° Apruébanse los protocolos de análisis y/o ensayos que a continuación se indican, para la certificación del producto eléctrico que se señala:
 PE N° Área Producto Normas
 PE Nº 7/01 Seguridad Motor Trifásico
 de Inducción IEC 60034-1
