@@ -1,0 +1,1 @@
+Exclúyase a doña Yazmín Ingeborg Ramírez Hellinger, RUN Nº 6.978.789-4, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto de Justicia Nº 536, de 23 de julio de 2003, publicado en el Diario Oficial con fecha 3 de octubre de 2003 .
