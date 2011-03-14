@@ -1,0 +1,1 @@
+Aclárese decreto exento de Justicia Nº 736, de 29 de enero de 2010, en el sentido que el domicilio de la entidad es "provincia de Valdivia, Décima Cuarta Región de Los Ríos", y no como se indicó en dicho decreto.
