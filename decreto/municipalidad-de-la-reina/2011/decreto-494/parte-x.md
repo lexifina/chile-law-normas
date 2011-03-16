@@ -1,4 +1,4 @@
-1. Modifícase la Ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios, cuya última modificación fue aprobada por decreto alcaldicio Nº 1.784, de fecha 26 de octubre de 2010 y se fija el texto refundido por decreto alcaldicio Nº 1.858, de fecha 8 de noviembre de 2010, en la forma que sigue:
+1.- Rectifícase la Ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios, cuya última modificación fue aprobada por decreto alcaldicio Nº 1.784, de fecha 26 de octubre de 2010 y se fija el texto refundido por decreto alcaldicio Nº 1.858, de fecha 8 de noviembre de 2010, en la forma que sigue:
 Título IV
 Derechos Municipales sobre Tránsito, Transporte y Vehículos
 Artículo Undécimo
