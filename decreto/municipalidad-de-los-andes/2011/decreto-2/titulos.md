@@ -1,0 +1,6 @@
+1. Apruébese Ordenanza sobre Extracción de Áridos en Bienes Nacionales de Uso Público en la comuna de Los Andes.
+CAPÍTULO I NORMAS GENERALES
+CAPÍTULO II CONCESIONES O PERMISOS
+CAPÍTULO III PAGO DE DERECHOS MUNICIPALES
+CAPÍTULO IV CONTROL
+CAPÍTULO V SANCIONES
