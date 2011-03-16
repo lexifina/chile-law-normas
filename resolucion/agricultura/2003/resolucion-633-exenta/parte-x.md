@@ -249,10 +249,10 @@ davidiana Plum pox virus (PPV)
 Xylella fastidiosa
 Lonicera caerulea
 (Madreselva azul) Sin declaración adicional
-Prunus davidiana
-(Chinese wild peach) Peach rosette phytoplasma
-Peach X disease
-phytoplasma
+Prunus davidiana Peach X disease phytoplasma
+(Chinese wild peach). Peach yellows phytoplasma
+Plum pox virus (PPV)
+Xylella fastidiosa
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
