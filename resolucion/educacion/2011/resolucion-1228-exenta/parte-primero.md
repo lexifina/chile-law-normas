@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 1 de febrero de 2011, en calidad de Consejero del Consejo de Calificación Cinematográfica, en representación del Colegio de Psicólogos de Chile A.G., el Sr. Eduardo Llanos Melussa, cédula nacional de identidad Nº 7.103.060-1.
