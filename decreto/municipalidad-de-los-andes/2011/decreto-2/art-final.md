@@ -1,0 +1,1 @@
+Artículo final.- La presente Ordenanza entrará en vigencia dentro de 6 meses contados desde su publicación en un medio de circulación local y en la página web de la Ilustre Municipalidad de Los Andes.
