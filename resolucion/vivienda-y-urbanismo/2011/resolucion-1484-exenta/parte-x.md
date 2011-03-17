@@ -1,0 +1,1 @@
+1.- Incorpórase en la resolución N° 313 (V. y U.), de 2011 , la nómina adjunta de los 79 seleccionados individuales de la Región Metropolitana pertenecientes a la selección extraordinaria de sismo correspondiente al mes de diciembre 2010.
