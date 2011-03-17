@@ -1,0 +1,2 @@
+Anótese, comuníquese, notifíquese por la Asesoría Urbana, transcríbase a Alcaldía, Administración Municipal, Concejo Municipal y a las Direcciones de Control, Administración y Finanzas, Tesorería Municipal, Dirección de Obras Municipales, Comunicaciones, Jurídica, Secretaria Municipal, Oficina de Partes y Reclamos, publíquese en la página web del Municipio, y hecho, archívese.- Jorge Gajardo García, Alcalde.- Dina Castillo González, Secretaria Municipal.
+Lo que comunico a Ud. para su conocimiento y fines que corresponda.- Dina Castillo González, Secretaria Municipal.
