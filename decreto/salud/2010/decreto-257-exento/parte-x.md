@@ -1,0 +1,3 @@
+1º. Pónese término, a contar de la fecha del presente decreto, al orden de subrogancia establecido en decreto supremo Nº 30, del Ministerio de Salud, del 2 de abril de 2007 .
+2º Establécese que a contar de la misma fecha, el orden de subrogancia del cargo de Director del Servicio de Salud Iquique, en caso de ausencia o impedimento del titular, será el establecido en el artículo 9º del D.S. Nº 140 de 2004 del Ministerio de Salud.
+3º Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
