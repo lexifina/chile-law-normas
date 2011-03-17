@@ -1,0 +1,8 @@
+NOMBRA EN LA PLANTA DE CARGOS DEL PARQUE METROPOLITANO DE SANTIAGO A DON BERNARDO FRANCISCO DOMINGO KUPFER MATTE COMO DIRECTOR
+Santiago, 23 de diciembre de 2010.- Hoy se decretó lo que sigue:
+Núm. 138.- Visto: Lo dispuesto en los artículos 4º y 7º del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; art. 32 Nº 10 del decreto Nº 100, de 2005, de la SEGPRES, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; art. 40 del DFL Nº 1, de 2000, de la SEGPRES, que fija el texto refundido, coordinado y sistematizado de la ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley Nº19.179, Título II, que fija la Planta de Cargos del Parque Metropolitano de Santiago; el artículo quincuagésimo séptimo de la ley Nº 19.882; el DS Nº 42, de 2007, del Ministerio de Hacienda; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Teniendo presente:
+a) Que con arreglo a las disposiciones de la ley Nº19.882 sobre Selección de los Altos Directivos Públicos, el Director Nacional del Servicio Civil ha remitido la información para proceder a la tramitación del nombramiento en el cargo de Director Parque Metropolitano de Santiago grado 3 EUR.
+b) Que mediante decreto Nº 904 de 16 de agosto de 2010, del Ministerio de Hacienda, se fijó el porcentaje de asignación de alta dirección pública para el Director del Parque Metropolitano de Santiago.
+c) Que el nombramiento que se dispone no excede la dotación de cargos que fijó el presupuesto de la Nación, para el año 2010,
+Decreto:
