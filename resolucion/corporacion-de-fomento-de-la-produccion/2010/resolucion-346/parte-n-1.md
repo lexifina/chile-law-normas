@@ -1,0 +1,1 @@
+1° Ejecútase el Acuerdo de Consejo N° 2.650, de 2010, que modificó el Acuerdo de Consejo N°2.606, de 2010, que aprobó un Instrumento de cobertura por créditos para reconstrucción otorgados por intermediarios financieros a empresas afectadas por las consecuencias del terremoto ocurrido el 27 de febrero de 2010, denominado "Cobertura CORFO para Créditos de Reconstrucción".
