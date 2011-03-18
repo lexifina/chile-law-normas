@@ -1,0 +1,8 @@
+MODIFICA DECRETO N° 156, DE 2002, Y DETERMINA CONSTITUCIÓN DE LOS COMITÉS DE OPERACIONES DE EMERGENCIA
+Santiago, 18 de enero de 2011.- Hoy se decretó lo que sigue:
+Núm. 38.- Visto: Lo dispuesto en el artículo 32, Nº6, de la Constitución Política de la República de Chile; en la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto ley Nº 369, de 1974, que crea la Oficina Nacional de Emergencia; en el decreto supremo Nº104, de 1977, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I de la ley Nº16.282, sobre disposiciones permanentes para casos de sismo o catástrofe, y sus modificaciones; decreto supremo Nº156, de 2002, del Ministerio del Interior, que establece el Plan Nacional de Protección Civil, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que establece normas sobre exención del trámite de toma de razón.
+Considerando:
+1. Que el desafío de enfrentar la emergencia ante desastres o catástrofes debe ser abordado por el Estado de manera coordinada.
+2. Que con la finalidad de articular las múltiples variables intervinientes en la especie, a través de un enfoque integral, de carácter territorial y sectorial, que involucre las distintas instancias y competencias directa e indirectamente responsables de esta área de gestión, es necesario optimizar las acciones de respuesta y rehabilitación frente a desastres y catástrofes.
+3. Que para tales efectos es necesario definir la constitución de los Comités de Operaciones de Emergencia, como órganos coordinadores y ejecutores de las acciones antes descritas, cuando se registren emergencias, desastres o catástrofes en su respectiva área jurisdiccional,
+Decreto:
