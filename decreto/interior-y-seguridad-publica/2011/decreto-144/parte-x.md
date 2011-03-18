@@ -1,0 +1,1 @@
+Nómbrase, a contar de esta fecha, como Subsecretario de Prevención del Delito a don Juan Cristóbal Lira Ibáñez (Rut 6.379.957-2), quien por razones impostergables de buen servicio deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
