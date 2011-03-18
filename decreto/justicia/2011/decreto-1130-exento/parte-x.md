@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional para el Desarrollo de Aulas Hospitalarias", que podrá usar la sigla "CEDAUH", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de abril de 2006 y 14 de junio de 2010, otorgadas ante los Notarios Públicos de Santiago, don Patricio Zaldívar Mackenna, la primera, y don Humberto Quezada Moreno, la segunda.
