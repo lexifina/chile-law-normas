@@ -1,0 +1,1 @@
+Apruébese la modificación introducida a los estatutos de la Caja de Compensación de Asignación Familiar de Los Andes, aprobada en Sesión Extraordinaria de Directorio Nº 916/01, de fecha 25 de enero de 2011 y reducida a escritura pública del 26 de enero de 2011 ante el Notario Público don Francisco Leiva Carvajal.
