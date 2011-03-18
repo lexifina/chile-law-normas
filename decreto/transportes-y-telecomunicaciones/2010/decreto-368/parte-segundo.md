@@ -1,0 +1,1 @@
+Artículo Segundo. Los ISP dispondrán de un plazo de hasta 60 días, contados desde la entrada en vigencia del presente Reglamento, para remitir a la Subsecretaría los protocolos de medición que contendrán los detalles de los equipos utilizados, así como la programación y las condiciones en que se efectúen las mediciones.
