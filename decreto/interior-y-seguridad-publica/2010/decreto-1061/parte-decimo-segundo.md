@@ -1,0 +1,1 @@
+Artículo décimo segundo: La ejecución de cada proyecto será objeto de supervisión y evaluación periódica, a cargo del Ministerio del Interior, teniendo, asimismo, la calidad de contraparte técnica para tales efectos.
