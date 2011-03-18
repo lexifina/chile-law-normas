@@ -1,0 +1,1 @@
+Artículo décimo cuarto: Todos los organismos o entidades del sector público o privado que reciban recursos del Ministerio del Interior provenientes del financiamiento que regula el presente Reglamento, deberán rendir cuenta documentada de la inversión y gasto de los mismos, de acuerdo con las normas que haya emitido o emita en el futuro la Contraloría General de la República.
