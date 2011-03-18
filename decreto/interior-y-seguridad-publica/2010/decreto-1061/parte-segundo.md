@@ -1,0 +1,1 @@
+Artículo segundo: Podrán postular tanto entidades públicas como privadas sin fines de lucro, con personalidad jurídica vigente, interesadas en realizar o ejecutar proyectos destinados a mejorar las condiciones de seguridad de la población, de acuerdo a los ejes del Plan Chile Seguro.

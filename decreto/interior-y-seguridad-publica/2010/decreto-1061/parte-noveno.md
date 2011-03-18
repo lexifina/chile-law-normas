@@ -1,0 +1,2 @@
+Artículo noveno: La aprobación y selección de proyectos concursables, como asimismo la asignación de recursos mediante trato directo debidamente fundado, será dispuesta por resoluciones que serán suscritas por el Subsecretario del Interior, bajo la fórmula "Por orden del Presidente de la República".
+Para efectos de proceder mediante la modalidad de contratación directa, la autoridad deberá tener en consideración todos o algunos de los criterios señalados en el Artículo Octavo del presente Reglamento, dejando constancia de ello en la resolución respectiva.
