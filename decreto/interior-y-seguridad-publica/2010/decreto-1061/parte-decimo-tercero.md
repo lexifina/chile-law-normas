@@ -1,0 +1,1 @@
+Artículo décimo tercero: Tratándose de entidades públicas, los recursos que se les entreguen no se incorporarán a sus respectivos presupuestos, debiendo ser administrados en una cuenta corriente exclusiva para tal fin.
