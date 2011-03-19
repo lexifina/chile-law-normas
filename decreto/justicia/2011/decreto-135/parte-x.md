@@ -1,0 +1,1 @@
+Exclúyase a don Justino Dantón Silva Quiroga, RUT 3.441.556-0, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº824, de 25 de septiembre de 2009, del Ministerio de Justicia , publicado en el Diario Oficial con fecha 14 de noviembre de 2009.
