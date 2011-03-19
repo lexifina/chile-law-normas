@@ -1,0 +1,1 @@
+Artículo único: Rectifícase la resolución ministerial exenta Nº 344, de 14 de julio de 2010, del Ministerio de Energía , en el sentido siguiente: donde dice "Guillermo Espinoza Inhen", debe decir "Guillermo Espinosa Ihnen".
