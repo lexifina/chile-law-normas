@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación La Santa Cruz", con domicilio en la Provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de septiembre y 30 de noviembre, ambas de 2010, otorgadas ante el Notario Público de Rancagua don Jaime Bernales Valenzuela.
