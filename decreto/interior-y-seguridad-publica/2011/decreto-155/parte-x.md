@@ -1,0 +1,1 @@
+Desde el 28 de febrero al 9 de marzo de 2011 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior y Seguridad Pública don Rodrigo Hinzpeter Kirberg.
