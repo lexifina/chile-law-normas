@@ -1,0 +1,2 @@
+1.- Derógase del punto III, mediante el cual el Sr. Subsecretario de Bienes Nacionales delega atribuciones en el Jefe del Sub-Departamento de Personal, la letra f), que dice "Reconocer el derecho de los funcionarios a percibir asignación profesional (D.L. Nº479, de 1974 y Nº2.197, de 1978)".
+2.- Déjese establecido, que en todo lo no modificado por el presente documento, rige íntegramente la resolución Nº18, de 1981 del Ministerio de Bienes Nacionales .
