@@ -1,0 +1,1 @@
+Acéptase con fecha 31 de diciembre de 2010, la renuncia presentada por don Héctor del Carmen Arenas Sotelo Coronel de Ejército (R), RUN. Nº 6.800.699-6, al cargo de Director General de la Defensa Civil de Chile.
