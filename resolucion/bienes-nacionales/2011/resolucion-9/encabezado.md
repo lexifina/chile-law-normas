@@ -1,0 +1,4 @@
+DEROGA LETRA QUE INDICA, DE RESOLUCIÓN Nº18, DE 1981
+Núm. 9.- Santiago, 21 de enero de 2011.- Vistos: Lo establecido en la Ley Nº18.575, Orgánica de Bases Generales del Estado; en virtud de lo dispuesto en el D.F.L. Nº29, de 2004 del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834 de 1989, Estatuto Administrativo; el artículo 13º del D.L. Nº3.274, de 1980; el D.L. Nº1.028, de 1975; la Resolución Nº18, de 1981, del Ministerio de Bienes Nacionales; y la Resolución Nº1.600 de 2008, de la Contraloría General de la República.
+Considerando: La necesidad del Servicio, en cuanto a la atribución que le corresponde al Sr. Subsecretario de reconocer el derecho de los funcionarios a percibir asignación profesional, facultad que se encuentra delegada en el Jefe del Sub-Departamento de Personal.
+Resuelvo:
