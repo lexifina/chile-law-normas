@@ -1,0 +1,2 @@
+1°.- Modifícase el decreto N° 116 de 2007 del Ministerio de Salud , que fija establecimientos rurales de atención primaria de salud, período 2008 a 2012, modificado por decretos Nº 2 de 2009, y Nº 3 de 2010, ambos del Ministerio de Salud, en la forma que a continuación se indica:
+Agréganse en su número 1°, en el Tercer Tramo: 10% de Asignación de Desempeño Difícil, a continuación del último establecimiento, posta de salud rural Nontuela de Futrono, los siguientes establecimientos nuevos:
