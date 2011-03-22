@@ -1,3 +1,0 @@
-1.- Derógase el decreto (V. y U.) Nº 119, de 1996.
-2.- Establécese que durante la ausencia o impedimento del Director SERVIU Región de Magallanes y Antártica Chilena dicho cargo será subrogado en primer lugar por don Juan Pablo Jainaga Mallagaray, RUN 8.071.453-K, Jefe Departamento Técnico, y en segundo lugar por don Jorge Claudio Negrón Castro, RUN 10.590.288-3, Jefe Departamento Administración y Finanzas, ambos grado 5 EUR., de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho SERVIU.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
