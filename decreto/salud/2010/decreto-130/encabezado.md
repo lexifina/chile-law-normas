@@ -1,0 +1,3 @@
+FIJA ESTABLECIMIENTOS URBANOS DE DESEMPEÑO DIFÍCIL DE ATENCIÓN PRIMARIA DE SALUD, PERÍODO 2011 A 2013
+Núm. 130.- Santiago, 21 de diciembre de 2010.- Visto: lo dispuesto en los artículos 28 y 29 de la ley N° 19.378; en los artículos 77 a 81 del Reglamento de Carrera Funcionaria del Personal Regido por el Estatuto de Atención Primaria de Salud Municipal, contenido en el decreto N° 1.889 de 1995, del Ministerio de Salud; en los artículos 4° y 7° DFL N° 1 de 2005, del Ministerio de Salud y teniendo presente las facultades que me confiere el artículo 32 N° 6 de la Constitución Política de la República,
+Decreto:
