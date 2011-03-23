@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Provincial de Arauco", que podrá usar también el nombre de "O.N.G. Cordepro Arauco", con domicilio en la provincia de Arauco, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº390, con fecha 22 de septiembre de 2010, en la Notaría de Cañete, de don Marcel M. Pommiez Ilufi, bajo la suplencia de doña Carla Bocaz Burgos.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
