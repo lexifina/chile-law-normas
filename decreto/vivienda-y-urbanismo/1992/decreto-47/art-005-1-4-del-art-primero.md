@@ -126,6 +126,7 @@ Cuando las solicitudes de permiso de edificación se refieran a inmuebles ubicad
 La recepción definitiva de las obras a que se refiere este punto, se tramitará en conformidad a lo dispuesto en el artículo 5.2.6. bis de esta Ordenanza, no pudiendo formularse otras exigencias que las señaladas en dicha disposición.
 6.2.2. De los permisos de edificación y/o de ampliación que contemplen otros destinos, distintos de vivienda.
 Los permisos de edificación y/o de ampliación que contemplen otros destinos, distintos de vivienda, deberán cumplir con las normas urbanísticas, del instrumento de Planificación Territorial respectivo.
+Tratándose de solicitudes de permisos de edificación y de ampliación de edificaciones destinadas a establecimientos de salud, educación y seguridad, que se soliciten en predios en que existían edificaciones del mismo destino y que resultaron dañadas por la catástrofe que dio lugar a la declaración respectiva, deberán cumplir con las normas urbanísticas del instrumento de planificación territorial respectivo, a excepción de las disposiciones sobre uso de suelo. En caso que en la zona en que se emplacen se establezca más de una norma urbanística se deberá aplicar la menos restrictiva.
 Adicionalmente, deberán cumplir con las siguientes disposiciones de esta Ordenanza:
 - Las del Título 4 "De la Arquitectura" relativas a
 normas de seguridad, habitabilidad, estabilidad y de
@@ -162,19 +163,22 @@ La Dirección de Obras Municipales deberá pronunciarse dentro del plazo de 15 d
 Los derechos municipales corresponden a los contemplados en el número 2 del artículo 130 de la Ley General de Urbanismo y Construcciones, con excepción de los que están exentos del pago de derechos municipales conforme a lo dispuesto en el inciso final del artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
 La recepción definitiva de las obras a que se refiere este punto, se tramitará en conformidad a lo dispuesto en el artículo 5.2.6. bis de esta Ordenanza, no pudiendo formularse otras exigencias que las señaladas en dicha disposición.
 7. Regularizaciones de construcciones existentes en zonas declaradas afectadas por catástrofe.
-Se podrán regularizar construcciones existentes en zonas declaradas afectadas por catástrofe con las normas especiales y procedimientos simplificados que se indican en este numeral, siempre que la edificación que se regulariza hubiera sido dañada por la catástrofe que dio lugar a la declaración respectiva.
-Para los efectos de lo dispuesto en este numeral, se entenderá que la edificación ha sido dañada cuando el daño afecta la estructura soportante del inmueble o si tratándose de elementos constructivos o instalaciones, éste fuere relevante.
-Las regularizaciones de construcciones existentes deberán:
-a) Tener destino de vivienda y tratarse de casas cuya superficie total edificada no supere los ciento cuarenta metros cuadrados.
-b) Cumplir con las normas de seguridad, habitabilidad, estabilidad y de las instalaciones interiores de electricidad, agua potable, alcantarillado y gas, cuando corresponda.
-c) Cumplir con las disposiciones sobre uso de suelo.
-d) No estar emplazadas en zonas no edificables, áreas de riesgo, áreas de protección de recursos de valor natural y de valor patrimonial cultural, además de las franjas declaradas de utilidad pública.
+Se podrán regularizar construcciones existentes en zonas declaradas afectadas por catástrofe con las normas especiales y procedimientos simplificados que se indican en este numeral, siempre que la edificación que se regulariza hubiera sido dañada por la catástrofe que dio lugar a la declaración respectiva y se efectúen las reparaciones que permitan cumplir con las normas de seguridad, habitabilidad, estabilidad y de las instalaciones a que se refiere este artículo. Para los efectos de lo dispuesto en este numeral, se entenderá que la edificación ha sido dañada cuando el daño afecta la estructura soportante del inmueble o si tratándose de elementos constructivos o instalaciones, éste fuere relevante, por afectar la seguridad o habitabilidad.
+Las regularizaciones a que se refiere este numeral, estarán exentas del cumplimiento de las normas urbanísticas del instrumento de planificación territorial respectivo, salvo las referidas a uso de suelo, zonas no edificables, áreas de riesgo, áreas de protección de recursos de valor natural y de valor patrimonial cultural, además de las franjas declaradas de utilidad pública. Tratándose de la regularización de edificios destinados a establecimientos de salud, educación y seguridad, estarán exentos, además, de las disposiciones sobre uso de suelo.
+Sin perjuicio de lo anterior, estos permisos deberán cumplir con las siguientes normas de esta Ordenanza:
+- Las del Título 4 "De la Arquitectura", relativas a
+normas de seguridad, habitabilidad, estabilidad y de
+las instalaciones interiores de electricidad, agua
+potable, alcantarillado y gas, cuando corresponda.
+- Las del artículo 5.1.7. referidas al proyecto de
+cálculo estructural, cuando corresponda.
 Para acogerse al procedimiento simplificado que regula el presente numeral, el propietario deberá presentar ante la Dirección de Obras Municipales respectiva, una solicitud de permiso acompañada de los siguientes documentos:
 a) Declaración simple del propietario de ser titular del dominio del inmueble utilizando para ello el Formulario Único Nacional respectivo.
 b) Formulario único de estadísticas de edificación.
-c) Informe que contenga la identificación de los elementos de la vivienda que resultaron con daño, emitido por el profesional competente.
+c) Informe que contenga la identificación de los elementos de la edificación que resultaron con daño, emitido por el profesional competente.
 d) Plano de ubicación, plantas de arquitectura y especificaciones técnicas resumidas, suscritos por un profesional competente.
 e) Informe técnico de un profesional competente, respecto del cumplimiento de las normas sobre seguridad, habitabilidad, estabilidad y de sus instalaciones interiores de electricidad, agua potable, alcantarillado y gas, cuando corresponda.
+f) Informe de un profesional competente que acredite que se realizaron, de manera previa a la solicitud de regularización, las obras necesarias para reparar los daños de la edificación.
 La Dirección de Obras Municipales deberá pronunciarse, dentro de los 30 días siguientes a la presentación de la solicitud, con el sólo mérito de la presentación de los documentos a que se refiere este artículo y acreditado el pago de derechos municipales, si correspondiere, procederá a otorgar el permiso y recepción definitiva simultáneamente.
 Los derechos municipales corresponden a los contemplados en el número 2 del artículo 130 de la Ley General de Urbanismo y Construcciones, con excepción de los que están exentos del pago de derechos municipales conforme al inciso final del artículo 116 bis D) de la Ley General de Urbanismo y Construcciones.
 El plazo para acogerse a los procedimientos simplificados a que se refieren los numerales 6 y 7 del inciso primero de este artículo, será de 6 años, contados desde la fecha del decreto que declaró la zona afectada por catástrofe, aún cuando éste no se encuentre vigente.
