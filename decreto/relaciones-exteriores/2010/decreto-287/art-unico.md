@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco de Cooperación Financiera entre la República de Chile y el Banco Europeo de Inversiones, suscrito en Luxemburgo el 9 de marzo de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
