@@ -251,33 +251,7 @@ al Consejo de la Corporación.
 INDICA:
 Sin perjuicio de la aplicación de las demás
 disposiciones contenidas en los numerales 1 al 8 del presente Reglamento en lo que fuera pertinente, las siguientes normas especiales de composición adicional de los Consejos Estratégicos y de los Subcomités serán aplicados a los señalados órganos colegiados de los Comités que indica:
-a) El Consejo Estratégico del Comité Agencia Regional de Desarrollo Productivo de la Región de Coquimbo, estará compuesto por los siguientes integrantes:
-a.1. El respectivo Intendente Regional.
-a.2. El Secretario Regional Ministerial de
-Economía.
-a.3. Un directivo de la Corporación designado por
-su Vicepresidente Ejecutivo.
-a.4. Nueve representantes del sector privado,
-designados por el Intendente de la Región,
-previa consulta con el Vicepresidente
-Ejecutivo de la Corporación.
-a.5 Dos representantes del sector público en la
-Región, designados por el Intendente de la
-Región respectiva.
-a.6. Un representante del Servicio de Cooperación
-Técnica, Sercotec, designado por su Gerente
-General.
-a.7. El Secretario Regional Ministerial de
-Agricultura.
-a.8. El Secretario Regional Ministerial de
-Minería.
-a.9. El Secretario Regional Ministerial de
-Planificación y Coordinación.
-a.10 El Director Regional del Instituto de
-Desarrollo Agropecuario (Indap).
-En caso de ausencia o impedimento de las autoridades a que se refieren la letra a.1, a.2, a.7, a.8, a.9 y a.10 precedentes, éstas serán reemplazadas por quienes los subroguen y tratándose de las autoridades o personas a que se refieren las letras a.3, a.4, a.5 y a.6 precedentes, serán reemplazadas por quienes sean designadas, en calidad de suplentes, por la misma autoridad y con arreglo al mismo procedimiento indicado en cada una de esas subletras.
-Corresponderá al Intendente de la Región seleccionar, entre los 9 representantes del sector privado que componen el Consejo Estratégico, a las 3 personas que integrarán el respectivo Subcomité Regional de Innovación.
-El quórum para sesionar del respectivo Consejo Estratégico será de a lo menos 10 miembros.
+a) ELIMINADO
 b) El Consejo Estratégico del Comité "Agencia Regional de Desarrollo Productivo de la Región de Los Ríos" estará compuesto por 5 representantes del sector privado, designados por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación. Por su parte, el Consejo Estratégico del Comité "Agencia Regional de Desarrollo Productivo de la Región de Arica y Parinacota" estará compuesto por 8 representantes del sector privado, designados por el Intendente, previa consulta con el Vicepresidente Ejecutivo de la Corporación.
 c) El Consejo Estratégico del Comité "Agencia Regional de Desarrollo Productivo de la Región de la Araucanía" estará compuesto, adicionalmente, por un académico de la Región, designado por el Intendente y por un gestor o emprendedor de la etnia mapuche de la Región, designado por el Intendente.
 Tratándose del Subcomité Coordinador de Acciones de Fomento Productivo estará compuesto, adicionalmente, por un representante de Conaf, un representante del Sernam y un representante del Programa Orígenes. Tratándose del Subcomité Regional de Innovación estará compuesto, adicionalmente, por dos representantes del sector público, designados por el Intendente.
