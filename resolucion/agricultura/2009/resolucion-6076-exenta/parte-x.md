@@ -1,4 +1,4 @@
-1. Establécense los siguientes requisitos fitosanitarios de importación al país para frutos frescos destinados a consumo de palta (Persea americana) variedad "Hass", provenientes de la provincia de Tucumán, Argentina:
+1. Establécense los siguientes requisitos fitosanitarios de importación al país para frutos frescos destinados a consumo de palta (Persea americana) variedad "Hass", provenientes de la provincia de Tucumán, el Departamento de Ledesma, Provincia de Jujuy Argentina:
 1.1. El envío deberá estar amparado por un Certificado Fitosanitario Oficial del país de origen, en original, el cual deberá incluir la siguiente declaración adicional:
 "El envío de fruta de palto (Persea americana) variedad "Hass" no presenta riesgo cuarentenario con respecto a Anastrepha fraterculus y Ceratitis capitata, como resultado de la aplicación oficialmente supervisada del sistema integrado de prácticas de mitigación de riesgo, acordado con Chile según el Plan de Trabajo aprobado"
 1.2. Los envíos se realizarán durante los meses de abril, mayo, junio, julio y agosto de cada año, de acuerdo a lo estipulado en el Plan de Trabajo.
@@ -6,7 +6,7 @@
 1.4. Adicionalmente, los envíos deberán cumplir con:
 1.4.1. Los envíos deben proceder de los lugares de producción y/o empacadoras registradas por SENASA. El listado de los sitios identificados por su "Número de Registro Sanitario Nacional" (RENSPA), debe ser remitido al Servicio Agrícola y Ganadero al menos 7 días antes de la fecha de inicio de exportación.
 1.4.2 La caja deberá tener un sello, indicando la siguiente leyenda "Palto Hass" de exportación a Chile" y deberá tener el número del sitio de producción.
-1.4.3. El pallet deberá ser identificado con una tarjeta de color naranja vivo en la cual se leerá: "SENASA PROGRAMA DE CERTIFICACIÓN DE PALTA HASS PROVENIENTES DEL SISTEMA DE MEDIDAS DE MITIGACIÓN DEL RIESGO PARA Anastrepha fraterculus y Ceratitis capitata" con la siguiente información:
+1.4.3. El pallet deberá ser identificado con una etiqueta en la cual se leerá: "SENASA PROGRAMA DE CERTIFICACIÓN DE PALTA HASS PROVENIENTES DEL SISTEMA DE MEDIDAS DE MITIGACIÓN DEL RIESGO PARA Anastrepha fraterculus y Ceratitis capitata" con la siguiente información:
 * Sitio Producción habilitado Nº .......
 * Perteneciente a ..................
 * Fecha de Empaque ....................
