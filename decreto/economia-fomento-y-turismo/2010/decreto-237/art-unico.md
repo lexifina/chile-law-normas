@@ -1,0 +1,1 @@
+Artículo único: Pone término, a contar del 1 de octubre de 2010, a la designación de don Carlos Arturo Gaete Manríquez, RUT Nº 5.387.858-K, en el cargo de Fiscal, grado 3º del Escalafón de Directivos Superiores de la Escala de Sueldos de la Empresa de Abastecimiento de Zonas Aisladas.
