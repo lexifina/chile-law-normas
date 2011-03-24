@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 1.858, DE 2010, QUE FIJA EL TEXTO REFUNDIDO, COORDINADO Y SISTEMATIZADO DE LA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 556.- La Reina, 18 de marzo de 2011.- Vistos: El Acuerdo Nº 1.978, de fecha 17 de marzo de 2011, del Concejo Municipal, que aprueba modificación a la Ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios; el Decreto Alcaldicio Nº 1.858, de fecha 8 de noviembre de 2010, que fija texto refundido de la ordenanza mencionada; y en uso de las atribuciones que me confieren los artículos 20 y 63 de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
