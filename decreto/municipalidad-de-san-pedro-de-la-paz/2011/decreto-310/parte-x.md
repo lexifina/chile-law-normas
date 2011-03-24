@@ -1,0 +1,2 @@
+1) Apruébase el Plan Regulador Comunal de San Pedro de la Paz, de conformidad a lo indicado en los documentos que lo conforman, esto es: Memoria Explicativa, Estudio de Factibilidad Sanitaria, Ordenanza Local y Plano PRCSP - 1 confeccionado a escala 1/10.000 por la Municipalidad de San Pedro de la Paz; documentos que por el presente decreto se aprueban.
+2) Publíquese el presente decreto y el texto íntegro de la Ordenanza Local del Plan Regulador Comunal en el Diario Oficial de la República.
