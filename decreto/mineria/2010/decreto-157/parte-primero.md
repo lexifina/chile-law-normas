@@ -1,0 +1,1 @@
+Artículo primero: Exceptúase al vehículo asignado a la Secretaría Regional Ministerial de Minería de la Región de Los Ríos, placa patente BHHR-98, del uso del disco distintivo obligatorio para los vehículos de propiedad fiscal.
