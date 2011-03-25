@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el artículo 5º decreto exento Nº 1.453 de 2010, del Ministerio de Economía, Fomento y Turismo , en sentido de señalar que la cuota global anual de captura de la unidad de pesquería de Sardina común Clupea bentincki de la V a la X Región, año 2011, ascenderá a 1.100.000 toneladas, fraccionadas de la siguiente manera:
