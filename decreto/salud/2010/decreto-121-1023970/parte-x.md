@@ -1,0 +1,3 @@
+1. Desígnase a D. Rosa Ester Oyarce Suazo, RUT 8.169.353-6, en el cargo de Secretaria Regional Ministerial de Salud de la Región Metropolitana, Titular, grado 2º EUS, 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185; a contar del 23 de diciembre de 2010.
+2. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Ítem 21-01-001, del presupuesto del Ministerio de Salud.
