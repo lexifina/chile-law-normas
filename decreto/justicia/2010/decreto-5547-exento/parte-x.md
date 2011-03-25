@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Club Internacional", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, y personalidad jurídica concedida por decreto de Justicia Nº 2.742, de 29 de septiembre de 1964, en los términos que dan testimonio las escrituras públicas de fechas 4 de abril de 2006, 23 de febrero de 2009, y 31 de mayo de 2010, todas otorgadas ante el Notario Público de Santiago, don Juan Luis Sáiz del Campo.
+2.- Declárase que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Club Ecuestre Internacional".
+3.- Remítase copia del presente decreto al Instituto Nacional del Deporte.
