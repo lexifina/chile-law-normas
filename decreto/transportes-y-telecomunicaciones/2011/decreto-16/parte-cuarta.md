@@ -1,0 +1,1 @@
+Cuarta.- El inicio de la puesta en servicio del Sistema de Portabilidad Numérica se deberá efectuar en un plazo máximo de 120 días corridos contados de la adjudicación del OAP. Con todo, mediante resolución técnicamente fundada y en casos calificados, la Subsecretaría podrá modificar dicho plazo.
