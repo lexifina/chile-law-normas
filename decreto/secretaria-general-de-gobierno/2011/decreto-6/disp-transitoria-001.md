@@ -1,0 +1,1 @@
+Artículo único transitorio: El primer período a que se refiere el artículo 18º de este Reglamento se iniciará a contar de la publicación del presente Reglamento, hasta el 30 de noviembre del año 2011.
