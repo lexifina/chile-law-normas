@@ -1,0 +1,1 @@
+Segunda.- Una vez que la Subsecretaría apruebe las respectivas Bases de Licitación, el Comité Representativo tendrá un plazo de 60 días corridos para realizar el llamado a licitación a que se refiere el artículo 40° de este Reglamento.
