@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Fomento para el Desarrollo Educacional y Profesional de la Peluquería en Chile", la que podrá usar también el nombre de "COFDEPPECH", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de enero, 13 de julio y 24 de diciembre, todas de 2010, otorgadas ante la Notario Público de Santiago, doña Elba Sanhueza Muñoz.
