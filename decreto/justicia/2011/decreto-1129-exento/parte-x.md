@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Dehoniana", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de julio y 16 de noviembre, ambas de 2010, otorgadas ante los Notarios Públicos de Santiago, doña Verónica Torrealba Costabal, suplente del titular don Iván Torrealba Acevedo, la primera, y don Iván Torrealba Acevedo, la segunda.
