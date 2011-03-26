@@ -148,7 +148,9 @@ Adicionalmente, se deberán considerar los resultados y recomendaciones del estu
 CAPITULO II OBRAS DE URBANIZACION VIAL
 ARTICULO 10º El presente artículo define el listado de las obras generales que constituyen la infraestructura vial necesaria a ejecutar, total o parcialmente, para posibilitar el desarrollo de proyectos que se emplacen en las zonas. La ejecución de estas obras será determinada por el estudio de Impacto Vial del proyecto a realizar, de conformidad a lo dispuesto en el artículo 2.4.3 de la Ordenanza General de Urbanismo y Construcciones.
 Constituyen, además, obras de urbanización vial, el diseño y ejecución de obras de arte tales como: colectores de aguas lluvias, protección de quebradas y esteros (canalización, entubamiento y encauzamiento) y otras en cuanto afecten a la vialidad.
-SUPRIMIDO M 6 O Avda. Costanera Norte Ejecución entre Puente San Enrique y Límite
+SUPRIMIDO
+M 6 O Avda. Costanera Norte
+Ejecución entre Puente San Enrique y Límite
 comuna Vitacura.
 Cruce con Camino Los Refugios.
 Cruce con Dos Oriente (Los Quincheros).
@@ -322,7 +324,7 @@ L 14 Camino del Cielo
 Ejecución nudo con Vía Intermedia (Valle del
 Monasterio).
 TITULO III VIALIDAD
-ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguien tes cuadros.
+ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros. .
 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
 Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el Plano Regulador, en los loteos y en las subdivisiones incorporadas a éstos.
 Igualmente, en el Plano de Vialidad del Plan Regulador Comunal quedan expresadas las vías nuevas, cuyas características se establecen en los cuadros de vialidad de la presente Ordenanza.
@@ -352,8 +354,7 @@ TITULO IV ESTACIONAMIENTOS
 ARTICULO 19º Los estacionamientos se regirán en general, por lo dispuesto en la Ordenanza General de Urbanismo y Construcciones, y en las normas establecidas en el PRMS. Los estándares fijados se encuentran definidos en el cuadro del artículo 20º de la presente Ordenanza.
 a) Los espacios de estacionamiento deberán desarrollarse en un plano horizontal, aceptándose una pendiente máxima del 10% (6º de inclinación).
 Cada estacionamiento deberá tener libre ingreso y salida.
-b) En aquellas densificaciones en las que de la aplicación del estándar, resulten asignadas dos o más unidades por unidad habitacional, ellas podrán ser emplazadas en línea, compartiendo el mismo
-ingreso y salida.
+b) En aquellas densificaciones en las que de la aplicación del estándar, resulten asignadas dos o más unidades por unidad habitacional, ellas podrán ser emplazadas en línea, compartiendo el mismo ingreso y salida.
 c) El ancho mínimo de pasillo (un solo sentido de tránsito) en función del ángulo del estacionamiento, es el siguiente:
 e (°) 0 35 50 70 90
 Ap (m) 3.5 4.0 4.5 6.0 7.5
@@ -682,8 +683,10 @@ Los cierros en esquina deberán formar ochavos de a lo menos 4.00 mts. de longit
 Se prohíbe en toda la comuna el uso de elementos cortantes ubicados en la parte superior de los cierros exteriores, tales como alambrados de púas, vidrio cortado o similares. Se podrán autorizar elementos de seguridad que sean parte integrante del diseño del cierro, como rejas con elementos punzantes, siempre que no superen la altura máxima permitida.
 ARTICULO 30º Los cierros de sitios eriazos, obligatorios conforme lo dispone el Artículo 2.5.1 de la Ordenanza General de Urbanismo y Construcciones, deberán tener las siguientes características:
 a) Altura 2,00 mts.
-b) Ser transparentes y consignarse en la puerta el número municipal y el teléfono del responsable de su mantención.
-ARTICULO 31º Los antejardines mínimos corresponderán a los DTO 1651, establecidos en los respectivos planos de loteo aprobados con anterioridad a la entrada en vigencia del PRC. Las disposiciones establecidas sobre esta materia para las diferentes Zonas en que se divide la comuna será aplicable a los futuros loteos.
+b) Ser transparentes y consignarse en la puerta el
+número municipal y el teléfono del
+responsable de su mantención.
+ARTICULO 31º Los antejardines mínimos corresponderán a los establecidos en los respectivos planos de loteo aprobados con anterioridad a la entrada en vigencia del PRC. Las disposiciones establecidas sobre esta materia para las diferentes Zonas en que se divide la comuna será aplicable a los futuros loteos.
 Los predios que colinden con áreas verdes públicas, deberán respetar un antejardín mínimo de 3.00 mts. en el frente que colinden con éstas.
 En los antejardines se permitirán únicamente construcciones de un piso destinadas a portería, pérgolas y piscinas; y exclusivamente, en el caso de viviendas unifamiliares se permitirán estacionamientos de vehículos, no pudiendo sobrepasar los márgenes establecidos en el artículo 2.5.8 de la Ordenanza General de Urbanismo y Construcciones.
 Las construcciones destinadas a pérgolas y estacionamiento, pueden contar con cubierta sobre un envigado y pilarización, pero deben carecer de paramentos opacos verticales. Las construcciones destinadas a portería no pueden exceder los 3,00 m².
@@ -702,8 +705,7 @@ ARTICULO 35º DEROGADO.
 ARTICULO 36º Los predios que se emplacen en terrenos con pendiente superior al 10%, deberán cumplir además de las disposiciones del P.R.M.S. (Artículo 3.3.2. al 3.3.2.5.), con las siguientes condiciones:
 a) El empalme de la vía pública con el acceso a un predio, o a un conjunto de predios, deberá contemplar un tramo con una pendiente máxima de un 5%, situado al interior de éste; con un mínimo de 5 mts. de longitud cumpliendo, en su ancho y gradiente, con lo establecido en el artículo 3.3.2.3 del P.R.M.S.
 b) En lo que se refiere al cálculo del porcentaje máximo de ocupación de suelo, se deberá cumplir con el artículo 3.3.2.2 del P.R.M.S.
-C) Los desmontes, definidos en el artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones, que sea necesario efectuar para producir escalonamientos, no podrán superar los
-3,50 mts. de altura, medidos respecto al terreno natural, en conformidad al artículo 3.3.2.3 del PRMS.
+c) Los desmontes, definidos en el artículo 1.1.2. de la Ordenanza General de Urbanismo y Construcciones, que sea necesario efectuar para producir escalonamientos, no podrán superar los 3,50 mts. de altura, medidos respecto al terreno natural, en conformidad al artículo 3.3.2.3 del PRMS.
 d) Los rellenos que produzcan abalconamientos, se deberán circunscribir a los distanciamientos y rasantes definidos en el artículo 2.6.3. de la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 37º Los proyectos de edificación nueva, ubicarán el acceso de vehículos respetando la posición de los árboles existentes y se deberá disponer la protección de los mismos durante el período de la construcción de la obra. Se podrán relocalizar los árboles, con autorización de Dirección de Obras Municipales previa consulta a la Dirección de Aseo y Ornato.
 TITULO VIII USOS DE SUELO
@@ -736,9 +738,7 @@ Para los efectos de la superficie a el programa a cumplir por ellos, se aplicar�
 CAPITULO III ACTIVIDADES PRODUCTIVAS
 ARTICULO 47º En el territorio de este plan, las actividades definidas bajo el uso de actividad productiva, deberán ser de carácter inofensivo según clasificación del Servicio de Salud del Ambiente, y comprenderán las siguientes tipologías: talleres menores, almacenamiento ligado exclusivamente a actividades comerciales o de oficinas, y actividades de impacto similar al industrial.
 ARTICULO 48º Para los efectos señalados en el artículo anterior, se establecen las siguientes definiciones:
-a) Talleres Menores: Predios, recintos,
-instalaciones, construcciones y/o edificios en que se realizan las actividades de producción, procesamiento y/o transformación de productos finales, intermedios o insumos, ocupando para ello
-no más de 10 operarios. El radio de acción es de al menos el barrio y como máximo el límite comunal. b) Almacenamiento: Recintos de acopio, y bodegaje complementarios y ligados a la actividad comercial y de oficinas. En ningún caso existirán como destino independiente, y no podrán exceder del 50% de la superficie de la actividad.
+a) Talleres Menores: Predios, recintos, instalaciones, construcciones y/o edificios en que se realizan las actividades de producción, procesamiento y/o transformación de productos finales, intermedios o insumos, ocupando para ello no más de 10 operarios. El radio de acción es de al menos el barrio y como máximo el límite comunal. b) Almacenamiento: Recintos de acopio, y bodegaje complementarios y ligados a la actividad comercial y de oficinas. En ningún caso existirán como destino independiente, y no podrán exceder del 50% de la superficie de la actividad.
 c) Actividades de impacto similar al industrial:
 Aquellas definidas en el Título 6º artículo 6.1.1.2 del P.R.M.S. Sólo se permitirán las correspondientes a acopio y/o venta de materiales de construcción y venta minorista de combustibles sólidos.
 ARTICULO 49º Al adosarse las edificaciones que se destinen a las actividades productivas, sólo podrán hacerlo con sus recintos destinados a oficinas, servicios higiénicos, y en general a todos aquellos no comprometidos con los procesos de producción, ni almacenamiento.
@@ -750,7 +750,11 @@ CODIGO PRODUCTO PRINCIPAL PROCESAMIENTO
 31171 Pan Fabricación
 31172 Galletas Fabricación
 31173 Pasteles Fabricación
-31171 ELIMINADO 31174 Fideos, tallarines y otras pastas Elaboración 31191 Cacao y chocolate Fabricación 31192 Confites Fabricación
+31171 ELIMINADO
+31174 Fideos, tallarines
+y otras pastas Elaboración
+31191 Cacao y chocolate Fabricación
+31192 Confites Fabricación
 31211 Condimentos Elaboración
 31215 Té Elaboración
 31216 Café Tostado y
@@ -767,7 +771,11 @@ plisado
 y acabado
 32141 Tapices y alfombras Fabricación
 32151 Sogas y cordeles Fabricación
-31219 Industria alimenticia Fabricación no clasificada. de empanadas y comida para llevar 32201 Prendas de vestir Confección
+31219 Industria alimenticia Fabricación
+no clasificada. de empanadas
+y comida para
+llevar
+32201 Prendas de vestir Confección
 32202 Sombreros, guantes y otros
 accesorios Confección
 32204 Prendas de vestir de cuero Confección
@@ -871,8 +879,7 @@ Todas aquellas no mencionadas en esta Ordenanza se entenderán expresamente proh
 TITULO IX ZONIFICACION, USOS DE SUELO Y NORMAS ESPECIFICAS
 PARRAFO 1º ZONIFICACION.
 ARTICULO 54º Para los efectos de aplicar la presente Ordenanza, el área urbana se divide en las Zonas que
-se definen a continuación, las cuales se encuentran
-graficadas en el Plano PRC-LB 1.
+se definen a continuación, las cuales se encuentran graficadas en el Plano PRC-LB 1.
 ZONA A "PUEBLO LO BARNECHEA"
 ZONA B "RAUL LABBE"
 ZONA C "PUEBLO SAN ENRIQUE"
@@ -1296,7 +1303,7 @@ Superficie predial mínima 2.000 m2 2.000 m2
 Frente Predial mínimo 35 mts 35 mts
 Antejardín mínimo 7 mts 7 mts
 Coeficiente de ocupación
-de suelo 0,35 0,35
+de suelo 0,35 0,6
 Coeficiente de
 Constructibilidad 2,0 2,0
 Sistema de Agrupamiento Aislado Aislado
@@ -1581,14 +1588,13 @@ Rasante y Distanciamiento O. Gral. de U. y C.
 Adosamiento No
 a.2.2) Equipamiento de Circunvalación
 Se podrá construir equipamiento en los sitios que enfrentan la Circunvalación Vial formada por las
-siguientes vías: - - Camino Los Trapenses: tramo José Alcalde Délano - Valle de la Unión (N7) y tramo Valle de la Unión - Av. Paseo Pie Andino, este último tramo según lo graficado en el plano MPRC-LB-04. D.O. 25.05.2006
+siguientes vías: - - Camino Los Trapenses: tramo José Alcalde Délano - Valle de la Unión (N7) y tramo Valle de la Unión - Av. Paseo Pie Andino, este último tramo según lo graficado en el plano MPRC-LB-04.
 - Av. Paseo Pie Andino, desde Camino Los Trapenses hasta calle El Rodeo.
 - El Rodeo, desde la Av. Paseo Pie Andino hasta José Alcalde Délano.
 - José Alcalde Délano, desde calle El Rodeo hasta Camino Los Trapenses.
 No podrán acogerse a los usos de suelo que más adelante se señalan los sitios que cumplan con las siguientes condiciones:
 - Se eximen de esta posibilidad aquellos sitios que, enfrentando la Circunvalación Vial indicada, se ubican en la vereda norte Avda. José Alcalde Délano entre el Estero Las Hualtatas y fondos de sitios de casas al poniente de la calle La Mañana y los sitios en la cuadra oriente de Camino Los Trapenses entre esquina Parque Las Pataguas a el límite norte del loteo Las Pataguas. El equipamiento permitido con frente a la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
-i) Camino Los Trapenses, tramo Valle de la Unión -
-Av. Paseo Pie Andino, según lo graficado en el plano MPRC-LB-04:
+i) Camino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino, según lo graficado en el plano MPRC-LB-04:
 Equipamiento
 Clase Actividad
 Educación Educación Media
@@ -1628,8 +1634,7 @@ Peluquerías
 Costurerías y modas
 Servicios artesanales (reparación de
 objetos diversos)
-ii) Circunvalación Vial: Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses, y Camino Los Trapenses, tramo José Alcalde Délano -
-Valle La Unión:
+ii) Circunvalación Vial: Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses, y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
 El equipamiento permitido con frente a la Circunvalación Vial será de los siguientes tipos:
 Tipo Equipamiento
 Salud (N4) Clínicas
@@ -1730,7 +1735,8 @@ ZONA K "LA DEHESA ALTA"
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos.
 a.1) Residencial
-a.2) Areas Verdes a.3) Espacio Público
+a.2) Areas Verdes
+a.3) Espacio Público
 b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
