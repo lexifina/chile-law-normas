@@ -1235,3 +1235,11 @@ LMR 1000µg/kg
 Producto Músculo con Salmón y demás
 piel peces cultivados
 LMR 500µg/kg
+67.- Deltametrina:
+Producto Músculo con Salmón y demás
+piel peces cultivados
+LMR 30 µg/kg.
+68.- Cipermetrina:
+Producto Músculo con Salmón y demás
+piel peces cultivados
+LMR 50 µg/kg.
