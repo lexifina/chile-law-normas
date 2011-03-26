@@ -1,0 +1,6 @@
+ESTABLECE COMPONENTES, LÍNEAS DE ACCIÓN Y PROCEDIMIENTOS DEL PROGRAMA BONO DE CAPACITACIÓN PARA MICRO Y PEQUEÑOS EMPRESARIOS
+Núm. 14.- Santiago, 28 de enero de 2011.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República y la glosa 5 asociada a la partida 15-05-01-24-01-004 de la ley Nº 20.481, de Presupuestos del Sector Público para el año 2011, y la resolución Nº 1.600, del año 2008 de la Contraloría General de la República,
+Considerando:
+1.- Que, la ley Nº 20.481 de Presupuestos del Sector Público del año 2011 ha contemplado la asignación 15-05-01-24-01-004, que tiene por objetivo financiar un Programa Bono de Capacitación para Micro y Pequeños Empresarios, cuya gestión encomienda al Servicio Nacional de Capacitación y Empleo.
+2.- Que la glosa Nº 5 de la asignación indicada en párrafo precedente establece que los componentes y líneas de acción comprendidas en este programa y los demás procedimientos, modalidades y mecanismos de control a que estará afecto su desarrollo, se establecerán mediante uno o más decretos del Ministerio del Trabajo y Previsión Social, visados por la Dirección de Presupuestos, los que podrán ser dictados bajo la fórmula "Por orden del Presidente de la República" a contar de la fecha de publicación de la ley.
+Decreto:
