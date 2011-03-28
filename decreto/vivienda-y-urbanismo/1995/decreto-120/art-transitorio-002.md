@@ -1,4 +1,4 @@
-Artículo 2° transitorio.- No obstante lo dispuesto en el artículo 23 del presente decreto, los postulantes al subsidio regulados por las letras A, B y C de dicho artículo, que hasta el 31 de diciembre de 2010 celebren contratos de arrendamiento con promesa de compraventa, podrán optar a los montos máximos de subsidio expresados todos en Unidades de Fomento, que se señalan en la siguiente tabla:
+Artículo 2° transitorio.- No obstante lo dispuesto en el artículo 23 del presente decreto, los postulantes al subsidio regulados por las letras A, B y C de dicho artículo, que hasta el 31 de diciembre de 2011 celebren contratos de arrendamiento con promesa de compraventa, podrán optar a los montos máximos de subsidio expresados todos en Unidades de Fomento, que se señalan en la siguiente tabla:
 Precio de la Vivienda Subsidio
 (en UF) (en UF)
 Hasta 1.000 200
