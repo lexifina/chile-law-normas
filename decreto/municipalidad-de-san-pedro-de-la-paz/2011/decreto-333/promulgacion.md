@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en uno de los de mayor circulación en la comuna, y en su oportunidad archívese.- Audito Retamal Lazo, Alcalde.- Jorge Abatto Segura, Secretario Municipal.
