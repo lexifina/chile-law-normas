@@ -1,0 +1,1 @@
+1.- Déjase sin efecto el decreto alcaldicio Nº 6, de fecha 04.01.11, modificado por decreto alcaldicio Nº 57, de fecha 12.01.11, que convocó a Plebiscito Comunal para el día domingo 8 de mayo de 2011.
