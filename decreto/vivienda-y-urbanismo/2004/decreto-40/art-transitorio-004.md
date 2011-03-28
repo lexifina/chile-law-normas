@@ -1,4 +1,5 @@
-Artículo 4° transitorio.- No obstante lo dispuesto en el artículo 26 del presente reglamento, hasta el 31 de diciembre de 2010, los postulantes al subsidio regulado por el Título I de este reglamento, podrán optar a los montos máximos de subsidio, acreditando el ahorro mínimo exigido según precio máximo de la vivienda, expresados todos en Unidades de Fomento, que se señalan en la siguiente tabla:
+Artículo 4° transitorio.- No obstante lo dispuesto en el artículo 26 del presente reglamento, hasta el 31
+de diciembre de 2011, los postulantes al subsidio regulado por el Título I de este reglamento, podrán optar a los montos máximos de subsidio, acreditando el ahorro mínimo exigido según precio máximo de la vivienda, expresados todos en Unidades de Fomento, que se señalan en la siguiente tabla:
 Precio de la Vivienda (UF) Subsidio (UF) Ahorro (UF)
 Hasta 1.000 200
 50
