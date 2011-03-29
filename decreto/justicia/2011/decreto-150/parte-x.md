@@ -1,0 +1,1 @@
+Exclúyase a don Humberto Gómez Abello, RUN Nº 9.905.706-8, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 1.264, del Ministerio de Justicia, de 6 de diciembre de 1996, publicado en el Diario Oficial con fecha 31 de enero de 1997 .
