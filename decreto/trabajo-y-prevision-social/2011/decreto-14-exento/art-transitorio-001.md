@@ -1,0 +1,1 @@
+Artículo 1º.- Los afiliados que estuvieran disfrutando de algún tipo de préstamo con saldos pendientes al entrar en vigencia el presente Reglamento, conservarán los plazos y condiciones que se les haya fijado inicialmente.

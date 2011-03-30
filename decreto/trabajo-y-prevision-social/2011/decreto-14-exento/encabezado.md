@@ -1,0 +1,3 @@
+APRUEBA NUEVO REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DEL PERSONAL DE LA JUNTA NACIONAL DE AUXILIO ESCOLAR Y BECAS Y DEROGA DECRETO SUPREMO Nº 197, DE 1995, Y SUS MODIFICACIONES
+Núm. 14 exento.- Santiago, 20 de enero de 2011.- Visto: Lo dispuesto en las leyes Nos 11.764 artículo 134, 16.395 artículo 24 y 17.538, artículo único, en el DS Nº 28 de 1994, del Ministerio del Trabajo y Previsión Social, ley 19.828 y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
