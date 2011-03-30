@@ -1,0 +1,1 @@
+Artículo 3° transitorio: Las personas que se afilien al Servicio durante el primer año de vigencia del presente reglamento y que hayan estado afiliadas al Servicio de Bienestar del Ministerio de Educación, estarán liberadas de pagar la cuota de incorporación.
