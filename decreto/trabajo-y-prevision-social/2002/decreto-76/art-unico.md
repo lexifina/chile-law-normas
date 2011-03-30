@@ -1,4 +1,0 @@
-Artículo único: Modifícase el Reglamento Particular del Servicio de Bienestar de la Junta Nacional de Auxilio Escolar y Becas, aprobado por D.S. Nº 197, del año 1995, y modificado mediante decreto Nº 49, del 2000, del Ministerio del Trabajo y Previsión Social, del siguiente modo:
-1. Suprímese el inciso 2º del artículo 15 bis;
-2. Incorpórese el siguiente inciso tercero al artículo 9º:
-"Con el objeto de mejorar el nivel de atención a sus afiliados, el Bienestar podrá financiar, con cargo a sus propios recursos, de acuerdo con sus disponibilidades presupuestarias, y contratar seguros de vida para sus afiliados, seguros de salud, para solventar los gastos de salud de sus afiliados y/o cargas familiares no cubiertos por los sistemas de salud previsional, sin perjuicio de que los propios beneficiarios puedan concurrir a sufragar dichos seguros".
