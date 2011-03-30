@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 10 de enero de 2011, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del H. Consejo de Rectores de las Universidades Chilenas, la Sra. Ana Cecilia Gavilanes Bravo, cédula nacional de identidad Nº 7.014.807-2.
