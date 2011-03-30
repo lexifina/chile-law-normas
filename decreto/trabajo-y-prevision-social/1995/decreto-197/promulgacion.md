@@ -1,2 +1,0 @@
-Tómese razón, comuníquese, publíquese e insértese en la recopilación que corresponda de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Guillermo Pérez Vega, Ministro del Trabajo y Previsión Social Subrogante.- Sergio Molina Silva, Ministro de Educación Pública.
-Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Patricio Tombolini Véliz, Subsecretario de Previsión Social.
