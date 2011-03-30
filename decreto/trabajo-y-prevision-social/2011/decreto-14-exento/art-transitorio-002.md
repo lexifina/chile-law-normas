@@ -1,0 +1,1 @@
+Artículo 2º.- El Presente Reglamento comenzará a regir desde la fecha de su publicación en el Diario Oficial, manteniéndose en sus cargos los representantes Titulares y Suplentes de los afiliados, los que se entenderán electos en los términos que establece el Reglamento hasta el término de su periodo, sin necesidad de ratificación de ninguna especie.
