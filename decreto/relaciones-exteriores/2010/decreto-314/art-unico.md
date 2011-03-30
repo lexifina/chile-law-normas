@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Elaboración de la Estrategia de Desarrollo Regional 2011-2015 Región Metropolitana de Santiago", suscrito en Santiago el 17 y 24 de noviembre de 2010; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
