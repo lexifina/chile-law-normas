@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 10 de enero de 2011, en calidad de Consejero del Consejo de Calificación Cinematográfica, en representación del H. Consejo de Rectores de las Universidades Chilenas, al académico Miguel Ángel Aliaga Ibarra, cédula nacional de identidad Nº 6.263.097-3.
