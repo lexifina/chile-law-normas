@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar del Personal de la Junta Nacional de Auxilio Escolar y Becas aprobado por el DS Nº 197, de 1995 ; DS Nº 139, de 1996 ; DS Nº 49 de 2000 ; DS Nº 76 de 2002 y Nº 6 de 2001 , todos del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
