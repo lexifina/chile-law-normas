@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Pin Pon", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de septiembre de 2009, 11 de febrero, 27 de julio y 9 de noviembre, todas de 2010, otorgadas ante los Notarios Públicos de Santiago, don Héctor Bown Ortega, la primera y la segunda, y don Félix Jara Cadot, la tercera y la cuarta.
