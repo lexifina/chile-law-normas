@@ -1,0 +1,2 @@
+1.- Modifíquese el numeral 1º letra b) de la resolución exenta Nº 301 de 2011 , de esta Subsecretaría, que distribuye para el año 2011 la fracción artesanal de pesquería de Anchoveta, Sardina común y Jurel en la X Región, sometida al Régimen Artesanal de Extracción por unidad de asignación organizaciones de pescadores artesanales, en el sentido de reemplazar durante el año 2011 las asignaciones del recurso Sardina común Clupea bentincki para las organizaciones de pescadores artesanales por las siguientes:
+b) Pesquería artesanal de Sardina común:
