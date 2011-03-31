@@ -8,4 +8,4 @@ c) Lo dispuesto en el Nº 6 del artículo 32, de la Constitución Política de l
 d) La opinión favorable del Ministerio de Defensa Nacional, informada mediante MDN. SSG. DEPTO. III. Nº157, M.INT., de fecha 14 de enero de 2010, y
 e) La resolución Nº 1.600, de fecha 30 de octubre de 2008, de la Contraloría General de la República.
 Decreto:
-Apruébese el siguiente Reglamento de la ley Nº 19.581 , que crea como categoría de ingreso al país la de Habitantes de Zonas Fronterizas:
+Apruébese el siguiente Reglamento de la ley Nº 19.581, que crea como categoría de ingreso al país la de Habitantes de Zonas Fronterizas:
