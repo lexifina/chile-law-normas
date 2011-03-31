@@ -1,6 +1,6 @@
 1.- La distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta Engraulis ringens, Sardina común Strangomera bentincki y Jurel Trachurus murphyi correspondiente a la V Región, sometida al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, para el periodo comprendido entre la fecha de la presente Resolución y el 31 de diciembre de 2011, se efectuará de la siguiente manera:
 .
-.
+b) Pesquería artesanal de Sardina común:
 2.- Para efectos de lograr una adecuada fiscalización de las fracciones autorizadas mediante la presente resolución, se remitirán al Servicio Nacional de Pesca las nóminas de las embarcaciones cuyos armadores se encuentren inscritos en las pesquerías artesanales de Anchoveta, Sardina común y Jurel, y hayan sido declarados como socios por la respectiva organización, conforme la información proporcionada por ella para efectos de la aplicación del régimen artesanal de extracción por organización.
 3.- La cuota asignada a la organización individualizada en el numeral 1.- de la presente Resolución, será distribuida a su interior de acuerdo a las reglas que ésta establezca.
 4.- La distribución de las fracciones artesanales asignadas de conformidad con el numeral 1.- de la presente Resolución se regirán por las siguientes reglas:
