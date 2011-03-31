@@ -1,0 +1,1 @@
+Artículo único: Invalídese el Decreto Exento Nº 444, de 9 de febrero de 2010, del Ministerio del Interior , que aprobó el Reglamento de la Ley Nº 19.581 que Establece la Categoría de Habitantes de Zonas Fronterizas.
