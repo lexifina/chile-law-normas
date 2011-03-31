@@ -1,1 +1,0 @@
-Artículo tercero: Para acreditar la categoría señalada en el artículo anterior, la persona deberá ser poseedora de una Tarjeta Vecinal Fronteriza (TVF), que será otorgada por resolución del Ministerio del Interior, a través de las Gobernaciones Provinciales, y entregada de acuerdo a lo establecido en el artículo noveno de este Reglamento.

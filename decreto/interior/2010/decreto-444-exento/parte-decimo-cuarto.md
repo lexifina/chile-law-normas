@@ -1,2 +1,0 @@
-Artículo décimo cuarto: Los titulares de la tarjeta para su ingreso a territorio nacional, sólo requerirán la exhibición de ésta, sin que les sea exigible presentar o completar otro tipo de documento migratorio. De la misma manera, gozarán de atención preferente para los efectos del control de ingreso y egreso.
-Sin perjuicio de lo anterior, el ingreso y egreso de menores de 18 años, se efectuará conforme a las normas generales que rigen la materia.
