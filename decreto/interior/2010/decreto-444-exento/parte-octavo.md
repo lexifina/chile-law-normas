@@ -1,1 +1,0 @@
-Artículo octavo: Dentro de los siguientes diez (10) días de recibida la solicitud, Policía Internacional la remitirá en original y una copia, junto a un informe con los antecedentes policiales del peticionario, al Gobernador Provincial correspondiente, para su resolución definitiva.
