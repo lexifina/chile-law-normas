@@ -1,1 +1,0 @@
-Artículo décimo séptimo: El Departamento de Extranjería y Migración del Ministerio del Interior, dictará las instrucciones que estime necesarias para la buena aplicación del presente Reglamento, de acuerdo a los informes y sugerencias que se canalicen a través de las respectivas Gobernaciones Provinciales.
