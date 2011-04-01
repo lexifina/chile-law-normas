@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación UPLA", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de abril y 24 de noviembre, ambas de 2010, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
