@@ -1,0 +1,1 @@
+Anótese, regístrese y notifíquese.- Por orden del Secretario Regional Ministerial de Educación, Brisa Iriarte Alfaro, Jefa Unidad Regional de Subvenciones (S) Secretaría Ministerial de Educación Región de Coquimbo.
