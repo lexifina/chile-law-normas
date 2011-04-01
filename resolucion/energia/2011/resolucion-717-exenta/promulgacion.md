@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese.- Jack Nahamías Suárez, Superintendente de Electricidad y Combustibles (S).- Christian Miño Contreras, Jefe Depto. Administración y Finanzas Superintendencia de Electricidad y Combustibles.
