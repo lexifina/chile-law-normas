@@ -1,1 +1,0 @@
-Artículo primero: Establécese que el adelanto de la hora oficial de Chile Continental dispuesto en el decreto supremo Nº1.489, de 1970, del Ministerio del Interior se extenderá, en lo que respecta al año 2011, hasta las 24 horas del sábado 2 de abril.
