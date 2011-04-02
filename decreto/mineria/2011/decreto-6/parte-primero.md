@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar de esta fecha, a don Andrés Felipe Mac-Lean Vergara, ingeniero civil de industrias, con mención en mecánica, Cédula Nacional de Identidad Nº 5.592.455-4, en el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre.
