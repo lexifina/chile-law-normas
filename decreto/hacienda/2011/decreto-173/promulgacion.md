@@ -1,0 +1,2 @@
+Anótese, tómese razón, publíquese, comuníquese.-SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Álvarez Zenteno, Ministro de Hacienda (S).- Rodrigo Hinzpeter Kirberg, Ministro del Interior.- Claudio Alvarado Andrade, Ministro Secretario General de la Presidencia (S).
+Lo que transcribo a usted para su conocimiento.- Saluda Atte. a usted, Ramón Delpiano Ruiz-Tagle, Subsecretario de Hacienda Subrogante.
