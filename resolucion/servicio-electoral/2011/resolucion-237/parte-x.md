@@ -1,2 +1,0 @@
-1. Determínase el funcionamiento de 2 Colegios Escrutadores para el Plebiscito Comunal de San Pedro de la Paz, que se realizará el 8 de mayo de 2011, los que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en anexo adjunto como parte integrante de esta resolución.
-2. Corresponderá a la Junta Electoral de Concepción señalar los locales en que deberán funcionar los Colegios Escrutadores determinados.
