@@ -14,7 +14,7 @@ e) Colaborar con instituciones nacionales, internacionales y regionales en relac
 - Un representante de la industria alimentaria y del comercio de alimentos,
 - Un representante de los consumidores y
 - Un representante del sector académico.
-La presidencia del mismo será ejercida en forma rotativa, por períodos de dos años, por los Ministros que lo integran, en el orden señalado.
+La presidencia del mismo le corresponderá al Ministro de Agricultura.
 5º.- Los sub-comités del Códex Alimentarius son grupos de trabajo integrados por personas preparadas en los temas particulares que ellos traten, con conocimiento de la realidad nacional, principalmente en las áreas de normalización, comercialización y tecnología de los alimentos. Estarán integrados por representantes de los Ministerios y organismos públicos relacionados con su campo de interés y por personas de la actividad privada relacionada con el mismo.
 Los sub-comités se establecerán por decreto supremo, funcionarán en las dependencias que le señale el respectivo Ministerio encargado del mismo, el cual le proporcionará el apoyo administrativo y técnico necesario para su buen desempeño. Contarán, asimismo, con un secretario técnico asignado por dicho Ministerio.
 6º.- Los sub-comités realizarán las siguientes funciones:
@@ -24,11 +24,11 @@ c) Distribuir publicaciones de la Comisión Mixta FAO/OMS del Códex Alimentariu
 d) Solicitar y revisar la información técnica existente sobre los aspectos sanitarios, tecnológicos, económicos y de control, que permitan recomendar la adopción o prescindencia de las normas del Códex.
 e) Proponer los sistemas y entidades científicas nacionales o internacionales capaces de colaborar en la realización de evaluaciones de riesgos en aquellos aspectos que el país lo requiera y
 f) Proponer al Comité Nacional la forma de aceptación de los patrones o normas internacionales.
-7º.- El Punto de Contacto del Códex Alimentarius es la entidad chilena encargada de realizar la comunicación y coordinación entre el país y la Comisión del Códex Alimentarius. Estará radicada en el Ministerio de Salud conjuntamente con la Secretaría del Comité Nacional del Códex Alimentarius.
+7º.- El Punto de Contacto del Codex Alimentarius es la entidad chilena encargada de realizar la comunicación y coordinación entre el país y la Comisión del Codex Alimentarius. Estará radicada en el Ministerio de Agricultura conjuntamente con la Secretaría del Comité Nacional del Codex Alimentarius.
 8º.- Corresponderá al Punto de Contacto:
 a) Recepcionar los documentos, publicaciones y otras comunicaciones de la Comisión del Códex Alimentarius y distribuirlos a los sub-comités y demás organismos interesados.
 b) Mantener un archivo de normas, directrices y códigos de prácticas del Códex Alimentarius y demás documentos relacionados con la materia.
 c) Desarrollar las actividades de coordinación entre la Secretaría de la Comisión Mixta FAO/OMS del Códex Alimentarius y los Ministerios, sub-comités y otros organismos nacionales.
 d) Canalizar el intercambio de información y la coordinación de las actividades con otros miembros del Códex de la Región.
 e) Enviar la respuesta oficial de Chile a las consultas emanadas de la Secretaría de la Comisión Mixta FAO/OMS del Códex Alimentarius.
-9º.- La Secretaría del Comité del Códex Alimentarius funcionará, asimismo, en el Ministerio de Salud.
+9º.- La Secretaría del Comité del Codex Alimentarius funcionará en la Agencia Chilena para la Calidad e Inocuidad Alimentaria.
