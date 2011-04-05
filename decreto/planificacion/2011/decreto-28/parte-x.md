@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 21 de enero de 2011, la renuncia no voluntaria presentada por don Fernando Bustos Benassi, RUN Nº 5.884.767-4, Profesional, al cargo de Secretario Regional Ministerial, grado 4º Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de la Araucanía.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
