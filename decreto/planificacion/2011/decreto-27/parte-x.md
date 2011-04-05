@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 21 de enero de 2011, la renuncia no voluntaria presentada por don Juan Antonio Antiquera Muñoz, RUN Nº 6.042.686-4, profesional, al cargo de Secretario Regional Ministerial, grado 4º Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Magallanes y Antártica Chilena.
+2º.- Declárese que el señor Antiquera Muñoz reasumirá su cargo grado 5º de la E.U.S., Planta de Profesionales de este Ministerio, a contar del 21 de enero del presente año.
+3º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
