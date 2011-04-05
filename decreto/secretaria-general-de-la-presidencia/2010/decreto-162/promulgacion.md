@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Jaime Mañalich Muxiu, Ministro de Salud.-José Antonio Galilea Vidaurre, Ministro de Agricultura.
+Lo que transcribo a Ud., para su conocimiento.- Saluda atte. a Ud., Claudio Alvarado Andrade, Subsecretario General de la Presidencia.
