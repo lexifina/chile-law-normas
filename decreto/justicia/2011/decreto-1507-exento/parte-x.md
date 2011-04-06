@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo de la Radiodifusión Regional Pronort", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébense los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de julio y 19 de noviembre, ambas de 2010, otorgadas ante el Notario Público de Santiago, don Humberto Santelices Narducci.
