@@ -1,0 +1,3 @@
+DESIGNA A DON JORGE DÍAZ ANAÍZ COMO SUBSECRETARIO DE SALUD PÚBLICA
+Núm. 6.- Santiago, 21 de febrero de 2011.- Visto: Decreto Nº 4, de fecha 24 de enero de 2011, a través del cual se Acepta Renuncia Voluntaria al cargo de Subsecretaria de Salud Pública a D. Liliana Jadue Hund; el artículo 32 Nº 7, de la Constitución Política de la República de Chile; la ley Nº 19.937, publicada en el Diario Oficial del 24 de febrero de 2004, y el artículo 42, de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; DFL Nº 05/2004, que fija la Planta de Personal para la Subsecretaría de Salud Pública; artículo 16º del DFL 29/2004, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo,
+Decreto:
