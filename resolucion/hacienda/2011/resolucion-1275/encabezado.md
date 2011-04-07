@@ -1,0 +1,7 @@
+AUTORIZA RÉGIMEN DE ADMISIÓN TEMPORAL POR PLAZO QUE INDICA PARA MERCANCÍAS QUE SEÑALA
+Núm. 1.275.- Valparaíso, 18 de marzo de 2011.- Vistos y Considerando:
+Que, entre los días 21 y 31 de julio de 2011, se llevará a cabo el Campeonato Mundial de Básquetbol Femenino Sub 19, en las ciudades de Puerto Montt y Puerto Varas, organizado por la Federación Internacional de Básquetbol, FIBA, la Federación de Básquetbol de Chile, FEBACHILE, y la Ilustre Municipalidad de Puerto Montt, y con el patrocinio del Gobierno de Chile, a través del Instituto Nacional del Deporte, del Gobierno Regional de Los Lagos y de la Ilustre Municipalidad de Puerto Varas.
+Que, para dicho evento, ingresarán al país en forma temporal: equipos técnicos, vestuarios e implementos publicitarios y demás artículos deportivos utilizados durante los días en que éste se desarrollará, los que, una vez finalizado el evento, retornarán a sus países de origen;
+Que, para tales fines y en coordinación con la Federación de Básquetbol de Chile, se propicia un sistema de recepción en forma anticipada de los listados de mercancías que ingresarán temporalmente al país por parte de las delegaciones participantes;
+Teniendo presente: Las facultades que me otorgan los números 7° y 8° del artículo 4° del DFL N° 329, de 1979, sobre Estatuto Orgánico del Servicio, y el artículo 107, letra l) de la Ordenanza de Aduanas, y la resolución N° 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón, dicto la siguiente,
+Resolución:
