@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 59, DE 2010, QUE FIJA EL REGLAMENTO DE LA LEY Nº 20.412, QUE ESTABLECE UN SISTEMA DE INCENTIVOS PARA LA SUSTENTABILIDAD AGROAMBIENTAL DE LOS SUELOS AGROPECUARIOS
+Núm. 12.- Santiago, 2 de marzo de 2011.- Visto: Lo dispuesto en el DFL Nº 294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura; la Ley Nº 20.412, que establece un Sistema de Incentivos para la Sustentabilidad Agroambiental de los Suelos Agropecuarios; el DS Nº 59, de 2010, del Ministerio de Agricultura, que fija el Reglamento de la ley Nº 20.412; el DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado y, el artículo 32 Nº 6 de la Constitución Política de la República.
+Considerando:
+Que el DS Nº 59, de 2010, del Ministerio de Agricultura, fijó el Reglamento de la Ley Nº 20.412, que establece un Sistema de Incentivos para la Sustentabilidad Agroambiental de los Suelos Agropecuarios.
+Que se ha resuelto incorporar algunas modificaciones al referido reglamento luego de un año de aplicación de dicho instrumento.
+Decreto:
