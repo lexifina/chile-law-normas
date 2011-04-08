@@ -1,0 +1,1 @@
+Artículo sexto.- Sustitúyese, en el artículo 4º, letra e), de la ley Nº 18.050 , que fija normas generales para conceder indultos particulares, la expresión "número 1 del artículo 367 bis" por "artículo 411 quáter".
