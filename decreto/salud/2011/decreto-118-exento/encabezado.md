@@ -1,0 +1,4 @@
+DETERMINA CLASIFICACIÓN DE LOS LABORATORIOS CLÍNICOS Y SERVICIOS DE IMAGENOLOGÍA PARA EFECTO DEL ARANCEL DE ACREDITACIÓN QUE LES CORRESPONDE
+Núm. 118 exento.- Santiago, 28 de marzo de 2011.- Visto: lo dispuesto en los artículos 4º Nº 11 y 12 y 7º del DFL Nº 1, de 2005, del Ministerio de Salud; en el decreto Nº 15, de 2007, del Ministerio de Salud, en especial en sus artículos 31, 33 y 35; en los decretos Nºs 36 y 37, ambos de 2010, del Ministerio de Salud; en la resolución Nº 1.600, de 2008, de la Contraloría General, y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República, y
+Considerando: La necesidad de determinar los distintos niveles de complejidad de los prestadores institucionales de laboratorios clínicos y de servicios de imagenología, con el objeto de definir los aranceles que les corresponde pagar en sus respectivos procesos de acreditación,
+Decreto:
