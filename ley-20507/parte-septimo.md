@@ -1,0 +1,1 @@
+Artículo séptimo.- Reemplázase en el inciso primero, letra a), del artículo 27 de la ley Nº 19.913 , la frase "artículos 141, 142, 366 quáter, 367 y 367 bis del Código Penal" por "artículos 141, 142, 366 quáter, 367, 411 bis, 411 ter, 411 quáter y 411 quinquies del Código Penal".".

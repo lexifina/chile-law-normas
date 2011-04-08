@@ -1,0 +1,5 @@
+Tribunal Constitucional
+Proyecto de ley que tipifica el delito de tráfico de niños y personas adultas y establece normas para su prevención y más efectiva persecución criminal. (Boletín Nº 3778-18).
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de las normas que regulan materias propias de ley orgánica constitucional que aquél contiene, y que por sentencia de 17 de marzo de 2011 en los autos Rol Nº 1.939-11-CPR.
+Se declara: Que el artículo 411 octies que se introduce al Código Penal, propuesto en el número 4 del artículo primero del proyecto de ley sometido a control, y el artículo 78 bis que agrega al Código Procesal Penal, propuesto en el número 1 de su artículo segundo, no son contrarios a la Constitución Política de la República.
+Santiago, 17 de marzo de 2011.- Marta de la Fuente Olguín, Secretaria.
