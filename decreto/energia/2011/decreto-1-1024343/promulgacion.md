@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Laurence Golborne Riveros, Ministro de Energía.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud. Sergio del Campo Fayet, Subsecretario de Energía.

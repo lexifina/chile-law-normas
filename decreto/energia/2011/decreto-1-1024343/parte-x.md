@@ -1,0 +1,1 @@
+Desígnase a contar del 4 de febrero de 2011 a don Sergio del Campo Fayet, RUT Nº 6.663.578-3, en el cargo de Subsecretario de Energía, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
