@@ -1,0 +1,1 @@
+Artículo quinto.- Reemplázase, en el inciso tercero del artículo 3º del decreto ley Nº 321, de 1925 , que establece la libertad condicional para los penados, los vocablos "número 1 del artículo 367 bis" por "artículo 411 quáter".
