@@ -1,1 +1,1 @@
-Artículo 1º.- Los Registros de Operadores, de Laboratorios Acreditados y de Productores establecidos en la Ley, deberán estar operativos dentro del plazo de 240 días corridos a contar de la entrada en vigencia del presente Reglamento.
+Artículo 1º.- Los Registros de Operadores, de Laboratorios Acreditados y de Productores establecidos en la Ley, deberán estar operativos dentro del plazo de 360 días corridos a contar de la entrada en vigencia del presente Reglamento.
