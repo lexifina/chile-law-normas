@@ -1,2 +1,0 @@
-1.o Concédese personalidad jurídica a la corporación denominada "Ejército Evangelista Pentecostal", con domicilio en la ciudad de Villa Alemana, del departamento de Valparaíso.
-2.o Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que da testimonio la escritura pública otorgada ante el notario de Valparaíso don Carlos Calderón Cousiño, con fecha diecisiete de Octubre de mil novecientos cincuenta y dos.
