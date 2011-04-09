@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 729, de 2008 , de esta Secretaría Regional Ministerial, agregando el siguiente texto a continuación de la tabla establecida en el resuelvo 1.-:
+Respecto a los servicios de locomoción colectiva urbana que se presten en las ciudades de Talca y Curicó, Fíjanse en la forma que se indica a continuación, el número máximo de variantes por línea y los porcentajes máximos de coincidencia y mínimos de divergencia del trazado de los servicios variantes.
