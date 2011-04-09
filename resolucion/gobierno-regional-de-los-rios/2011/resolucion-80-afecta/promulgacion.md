@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese en el Diario Oficial y archívese.- Juan Andrés Varas Braun, Intendente Gobierno Regional de Los Rios.- Julio César Lizana Díaz, Contralor Regional de Los Ríos Contraloría General de la República.
