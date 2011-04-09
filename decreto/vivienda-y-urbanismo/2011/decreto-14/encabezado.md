@@ -1,0 +1,8 @@
+NOMBRA A DOÑA BEATRIZ DE LOURDES NAHUEL TOLEDO EN LA PLANTA NACIONAL DE CARGOS DEL MINISTERIO DE VIVIENDA Y URBANISMO, SUS SECRETARÍAS MINISTERIALES Y LOS SERVICIOS REGIONALES DE VIVIENDA Y URBANIZACIÓN
+Santiago, 11 de marzo de 2011.- Hoy se decretó lo que sigue:
+Núm. 14.- Visto: El decreto Nº 310, de 31 de marzo de 2004, modificado por el decreto Nº 762, de 18 de agosto de 2004, ambos del Ministerio de Hacienda, el artículo quincuagésimo séptimo de la ley Nº 19.882 que regula la nueva política de personal a los funcionarios públicos que indica; lo dispuesto en los artículos 4º y 7º del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834 sobre Estatuto Administrativo; el DL Nº 1.305, de 1976; la ley Nº 19.179, modificada por los DFL Nº 16 y Nº 18, ambos de 2007, del Ministerio de Hacienda; el D.S. 153 (V. y U.) de 1983 y sus modificaciones, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y,
+Teniendo presente:
+a) Que con arreglo a las disposiciones de la Ley Nº 19.882 sobre selección de los Altos Directivos Públicos, el Director Nacional del Servicio Civil ha remitido la información para proceder a la tramitación del nombramiento en el cargo de Director SERVIU Región de Los Ríos grado 4 EUR.
+b) Que mediante decreto Nº 6, de 2 de enero de 2008, del Ministerio de Hacienda se fijó el porcentaje de asignación de alta dirección pública para el Director de SERVIU Región de Los Ríos.
+c) Que el nombramiento que se dispone no excede la dotación de cargos que fijó el presupuesto de la Nación, para el año 2011,
+Decreto:
