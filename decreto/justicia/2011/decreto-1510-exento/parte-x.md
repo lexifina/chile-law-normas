@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Teatromuseo del Títere y el Payaso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 22 de agosto de 2009, otorgada ante el Notario Público de Santiago, don Gonzalo de la Cuadra Fabres.
