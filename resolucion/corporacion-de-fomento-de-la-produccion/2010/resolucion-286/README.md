@@ -1,6 +1,0 @@
-# Resolución 286 de 2010, Corporación de Fomento de la Producción: EJECUTA ACUERDOS DE CONSEJO N° 2.631 Y N° 2.633, AMBOS DE 2010, QUE MODIFICAN ACUERDOS DE CONSEJO N°2.520, DE 2008; N°2.545, DE 2009, Y N° 2.620, DE 2010, QUE FIJAN NORMAS DE FUNCIONAMIENTO DEL COMITÉ INNOVA CHILE Y MODIFICA RESOLUCIÓN (A) N°76, DE 2009
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1021295&idVersion=2011-04-12>
-- Date: 2011-04-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de abril de 2011 (2011-04-12))
-- Text layer: html
-- Units: full text (no article headings found)
