@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA DE DON GASTÓN ALFONSO GÓMEZ BERNALES AL CARGO DE INTEGRANTE TITULAR DEL TRIBUNAL DE CUENTAS DE SEGUNDA INSTANCIA
+Núm. 274.- Santiago, 10 de marzo de 2011.- Vistos: El artículo 118 y 153, de la ley Nº 10.336, Ley de Organización y Atribuciones de la Contraloría General de la República, cuyo texto refundido fue fijado por el decreto supremo Nº 2.421, del Ministerio de Hacienda, de 1964; el decreto supremo Nº 1.142, del Ministerio de Hacienda, de 2007 ; el artículo 32 Nº 10, de la Constitución Política de la República de Chile; la resolución Nº 1.600, de la Contraloría General de la República, de 2008, y la renuncia adjunta, dicto el siguiente,
+Decreto:
