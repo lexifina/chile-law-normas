@@ -1,0 +1,1 @@
+Apruébese la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar La Araucana, acordada en Sesión Extraordinaria de su Directorio, celebrada con fecha 27 de enero de 2011 y reducida a escritura pública con fecha 4 de febrero de 2011, ante el Notario Público de Santiago, don Cosme Fernando Gomila Gatica.
