@@ -1,0 +1,4 @@
+ESTABLECE KILOMETRAJE DE COBRO DE PLAZA DE PEAJE CRISTO REDENTOR ESTABLECIDO EN EL DECRETO Nº 630, DE 1981
+Núm. 116.- Santiago, 28 de enero de 2011.- Vistos: Lo dispuesto en el Art. 3 de la ley Nº 14.999, lo establecido en los Arts. 29 Nº 5 y 75 del decreto MOP Nº 850/97, que fijó el texto refundido, coordinado y sistematizado de la ley 15.840, de 1964 y del DFL Nº 206, de 1960 y lo establecido en el decreto supremo Nº 19, de 2001 (Art. 1 sección IV Nº 2) del Ministerio Secretaría General de la Presidencia. Decreto supremo MOP Nº 630, de 1981 , decreto supremo MOP Nº 1.384/2002 y decreto supremo MOP Nº 424/2010.
+Considerando: Que la medida adoptada tiene por finalidad establecer el kilometraje de cobro de la plaza de peaje Cristo Redentor en un lugar diferente al que funciona actualmente,
+Decreto:
