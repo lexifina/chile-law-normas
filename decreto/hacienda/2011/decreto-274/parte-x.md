@@ -1,0 +1,1 @@
+Acéptase, a contar del 17 de enero de 2011, la renuncia presentada por don Gastón Alfonso Gómez Bernales, RUT Nº 7.777.441-6, al cargo de integrante titular del Tribunal de Cuentas de segunda instancia.
