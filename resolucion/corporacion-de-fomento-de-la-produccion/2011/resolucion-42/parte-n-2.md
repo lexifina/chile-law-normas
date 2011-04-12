@@ -1,0 +1,1 @@
+2º Déjase sin efecto la resolución (A) Nº 76, de 2009 , de la Vicepresidencia Ejecutiva de la Corporación, que fija el Reglamento del Comité Innova Chile y las resoluciones (A) Nos 222 y 286 , ambas de 2010, que lo modifican.
