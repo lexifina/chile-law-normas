@@ -1,0 +1,1 @@
+1º Ejecútanse los Acuerdos de Consejo Nº 2.653, de 2010 y Nº 2.660, de 2011, que fijan normas de funcionamiento del Comité Innova Chile, y modifican Acuerdos de Consejo Nº 2.520, de 2008; Nº 2.545, de 2009, y Nos 2.620, 2.631 y 2.633, de 2010.
