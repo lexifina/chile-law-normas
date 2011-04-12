@@ -223,14 +223,8 @@ Vaccinium macrocarpon Sin Declaración Adicional
 (Cranberry)
 Vaccinium vitis-idaea
 (Lingonberry)
-Vitis spp. Grapevine flavescence dorée
-(Vid) phytoplasma
-Grapevine vitivirus B (GVB)
-Grapevine rugose wood complex
-disease
-(Rupestris stem pitting;
-Kober stem grooving; LN33
-stem grooving y Corky bark)
+Vitis spp. Grapevine flavescence
+(Vid) dorée phytoplasma
 Xylella fastidiosa
 Juglans californica,
 Juglans Sin Declaración Adicional
