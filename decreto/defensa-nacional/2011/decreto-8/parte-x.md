@@ -1,0 +1,1 @@
+Nómbrase, a contar del 1 de diciembre de 2010, Ministro integrante de la Ilustrísima Corte Marcial del Ejército, Fuerza Aérea y Carabineros, en representación del Ejército de Chile, al Coronel (OSJM) Felipe Tomás Cunich Mas, RUN Nº 8.464.608-3, en reemplazo del General de Brigada Waldo Carlos Martínez Cáceres, RUN Nº 7.865.266-7.
