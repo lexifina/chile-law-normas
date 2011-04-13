@@ -1,0 +1,9 @@
+DECLARA PARCIALMENTE DESTRUIDOS LOS REGISTROS QUE INDICA DEL CONSERVADOR DE BIENES RAÍCES DE PENCO
+Santiago, 7 de febrero de 2011.- Hoy se decretó lo que sigue:
+Núm. 92.- Vistos: Estos antecedentes, lo dispuesto en los artículos 1º y 20º de la ley Nº 16.665; en el artículo 446 del Código Orgánico de Tribunales, y
+Considerando:
+1.- Que, producto del terremoto y posterior tsunami registrados en la zona centro sur del país el día 27 de febrero de 2010, el oficio del Conservador de Bienes Raíces de Penco resultó con parte de los libros, registros y documentos a su cargo parcialmente destruidos y/o inutilizados; hecho de público conocimiento y que consta además en informe remitido a la Excma. Corte Suprema por la Iltma. Corte de Apelaciones de Concepción, mediante oficios Nº 330, de 24 de noviembre de 2010 y Nº 365, de 22 de diciembre de 2010;
+2.- Que al tenor de los antecedentes remitidos por la Excma. Corte Suprema, mediante su oficio Nº 49 de 19 de enero de 2011, algunos registros fueron parcialmente destruidos, y considerando la urgente necesidad de dar continuidad al servicio en tiempos de reconstrucción, se ha estimado necesario adoptar las medidas conducentes a abordar la situación de la totalidad de las inscripciones afectadas en los Registros a cargo del Conservador de Bienes Raíces de Penco;
+3.- Que consultada en los términos señalados en el inciso 2º del artículo 1º de la ley 16.665, la Excma. Corte Suprema, mediante acuerdo de su Tribunal Pleno, de fecha 17 de enero de 2011, manifestó no ver inconveniente para la dictación del presente decreto supremo.
+4.- Que para la aplicación de la ley Nº 16.665 es necesario que el Presidente de la República, previo informe de la Corte Suprema, dé por establecido el hecho de la destrucción del Registro cuyas inscripciones se trata de reconstituir, mediante decreto supremo fundado cuya copia deberá agregarse al final del Registro respectivo.
+Decreto:
