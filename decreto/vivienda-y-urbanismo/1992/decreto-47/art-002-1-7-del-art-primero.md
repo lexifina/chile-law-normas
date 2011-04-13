@@ -8,7 +8,7 @@ b) La clasificación de la red vial pública, mediante la definición de las ví
 c) Los terrenos destinados a vías expresas, troncales y parques de nivel intercomunal, incluidos sus ensanches, afectos a declaratoria de utilidad pública en conformidad al artículo 59 de la Ley General de Urbanismo y Construcciones.
 d) Las normas urbanísticas para las edificaciones e instalaciones destinadas a infraestructuras de impacto intercomunal.
 e) Las normas urbanísticas que deberán cumplir las actividades productivas de impacto intercomunal.
-f) La fijación de las densidades promedio y las densidades máximas que podrán establecerse en los planes reguladores comunales para su elaboración o modificación, preferentemente diferenciadas por comunas o sectores de éstas.
+f) La fijación de las densidades promedio y/o las densidades máximas que podrán establecerse en los planes reguladores comunales para su elaboración o modificación, preferentemente diferenciadas por comunas o sectores de éstas.
 g) La definición del uso de suelo de área verde de nivel intercomunal.
 h) La definición de las áreas de riesgo o zonas no edificables de nivel intercomunal, de conformidad al artículo 2.1.17. de esta Ordenanza.
 Con todo, mediante estudios de mayor detalle, los planes reguladores comunales podrán precisar o disminuir dichas áreas de riesgo y zonas no edificables.
