@@ -1,0 +1,1 @@
+Artículo único: Sustitúyase en el artículo 6º del decreto exento Nº 2.272, de 2007, del Ministerio de Educación , la denominación "Unidad de Atención e Información Educacional" por la denominación "Unidad Ayuda Mineduc - Atención Ciudadana".
