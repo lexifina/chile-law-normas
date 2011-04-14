@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Fortalecimiento para el Mañana", que podrá usar también el nombre de "O.N.G. FOPAMA", con domicilio en la Provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 11.495/2009, con fecha 19 de noviembre de 2009, en la Notaría de Valparaíso, de don Luis Enrique Fischer Yávar, y la escritura pública de fecha 30 de agosto, de 2010, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
