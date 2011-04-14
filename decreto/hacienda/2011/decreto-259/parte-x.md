@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 4 de marzo del año 2011, a don Sergio Urrejola Monckeberg, cédula nacional de identidad Nº 5.077.041-9, como Abogado Consejero del Consejo de Defensa del Estado, grado 1ºC, de la EUS, de la Planta Directiva de dicho servicio, en la vacante producida por cese de funciones de don René Moreno Monroy dispuesto por decreto supremo Nº 125, de Hacienda, de 2 de febrero de 2011, por cumplir 75 años de edad.
+2º Por razones de buen servicio don Sergio Urrejola Monckeberg, asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+Cárguese el gasto al ítem 08 30 01 21 01 001, del presupuesto vigente del Consejo de Defensa del Estado.
