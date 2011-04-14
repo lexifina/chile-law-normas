@@ -1,0 +1,1 @@
+Acéptase, a contar del día 7 de marzo de 2011, la renuncia voluntaria presentada por don Julio César Moreira Durán, RUT Nº 6.759.877-6, Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, funcionario de planta, grado 5 de la E.U.S.
