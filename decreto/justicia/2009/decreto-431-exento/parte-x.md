@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Investigación de Polímeros Avanzados, CIPA", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de junio de 2007, 26 de febrero y 5 de agosto de 2008, otorgadas ante el Notario Público de Concepción, don Juan Espinosa Bancalari.
