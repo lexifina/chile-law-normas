@@ -1,0 +1,9 @@
+1. Modifícanse, por razones de interés público, las características de las obras y servicios del contrato de concesión de la obra pública fiscal denominada Conexión Vial Av. Suiza-Las Rejas, en el sentido que se desafectó de su Área de Concesión referida en el artículo 1.2.2 número 3 de las Bases de Licitación, el área del cruce Pedro Aguirre Cerda - Departamental-Av. Suiza-Calle Buzeta, de acuerdo al siguiente detalle:
+- Pedro Aguirre Cerda, por el Oriente del Dm 0,00 al Dm. 139,59
+- Pedro Aguirre Cerda, por el Poniente del Dm. 0,00 al Dm. 139,20
+- Departamental del Dm 0,00 al Dm. 129,23
+- Av. Suiza del Dm 0,00 al Dm. 5,00
+- Calle Buzeta del Dm. 1.000,00 al Dm 1.079,796.
+En consecuencia, la nueva Área de Concesión quedó comprendida desde el Dm 168,08, línea oficial de la Avenida Pedro Aguirre Cerda, al Dm. 3.160,00 por Avenida Las Rejas Sur (100 m. al sur de Avenida Libertador Bernardo O'Higgins, aproximadamente).
+2. Establécese que, dentro del plazo de seis meses contado desde la publicación en el Diario Oficial del presente decreto supremo, las partes analizarán los eventuales efectos económicos que pudieren derivarse de las modificaciones en él contenidas suscribiendo un Convenio o Acuerdo, en caso que proceda algún tipo de indemnización.
+3. Dentro del Plazo de 10 días hábiles contados desde la publicación en el Diario Oficial del presente decreto supremo, tres transcripciones de éste serán suscritas ante Notario por "Sociedad Concesionaria Conexión Las Rejas S.A." en señal de aceptación de su contenido, debiendo protocolizar ante el mismo uno de los ejemplares. Dentro de los cinco días hábiles siguientes, una de las transcripciones referidas precedentemente será entregada para su archivo a la Dirección General de Obras Públicas y la otra a la Fiscalía del Ministerio de Obras Públicas, ambas deberán acompañarse de una copia autorizada de la protocolización efectuada.
