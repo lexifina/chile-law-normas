@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.648, de 2010, que modifica el Acuerdo de Consejo Nº 2.626, de 2010, que aprobó un Programa de Cobertura a préstamos de largo plazo a bancos e intermediarios financieros con clasificación de riesgo, denominado "Fogain".
