@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 21 de marzo de 2011, a don Francisco Javier Labbé Opazo, RUT 4.592.678-8, en el cargo de Director Nacional del Instituto Nacional de Estadísticas, Grado 2 E.U.S., de la Planta de Directivos de dicho Servicio.
