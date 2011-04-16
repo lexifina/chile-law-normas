@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Enmienda al Convenio de Basilea sobre el Control de los Movimientos Transfronterizos de los Desechos Peligrosos y su Eliminación , adoptada en la Cuarta Reunión de la Conferencia de las Partes, celebrada en Kuching, Malasia, el 27 de febrero de 1998; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
