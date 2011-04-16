@@ -1,0 +1,1 @@
+Artículo quinto: El gasto que demande este nombramiento deberá imputarse al Subtítulo 21, "Gastos de Personal", ítem 01, "Personal de Planta", asignación 001 "Sueldos y Sobresueldos", del presupuesto del Instituto Nacional de Estadísticas.
