@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Consejo Federal Suizo relativo al Intercambio de Pasantes, suscrito en Santiago el 22 de diciembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
