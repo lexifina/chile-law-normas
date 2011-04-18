@@ -1,0 +1,1 @@
+Créase una Notaría en San Miguel, para el servicio de las comunas que constituyen el territorio jurisdiccional de los Juzgados de Letras de San Miguel, la que deberá establecer su oficio en la comuna de Lo Espejo.
