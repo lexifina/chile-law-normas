@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 4.079 , de este Ministerio, de 2010, en el sentido de reemplazar en el cuadro inserto en el resuelvo 2º, en la fila correspondiente al Proyecto Comité Nuestra Esperanza, en la columna Total Sub, Localización Adquisición (UF), el guarismo "4.200,00" por "2.360,82".
