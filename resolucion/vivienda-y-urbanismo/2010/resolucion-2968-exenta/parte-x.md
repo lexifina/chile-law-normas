@@ -199,10 +199,8 @@ siempre que se acredite la inscripción especial
 de herencia del inmueble a favor de la comunidad
 y la constitución, por todos los comuneros, de
 la prohibición de enajenar a favor del Serviu,
-durante 5 años o 15 años en el caso de haber
-obtenido subsidio a la localización, contados
-desde la fecha de su inscripción en el
-Conservador de Bienes Raíces.
+durante 5 años, contados desde la fecha de su
+inscripción en el Conservador de Bienes Raíces.
 m. Para postular al Capítulo Primero del
 D.S. N° 174 (V. y U.), de 2005, del
 presente llamado especial, sólo se
@@ -240,6 +238,12 @@ declaración jurada en la que se comprometa a no
 enajenar la vivienda en un plazo de 5 años,
 contados desde la fecha de la recepción final
 municipal.
+Los postulantes al presente llamado especial
+se encontrarán también eximidos del cumplimiento
+del requisito de constituir hipoteca de primer
+grado sobre el inmueble, a favor del SERVIU,
+señalado en el inciso décimo del artículo 1º
+del DS Nº 174 (V. y U.), de 2005
 p. Los proyectos de vivienda que se emplacen en
 áreas declaradas como zonas con riesgo de
 inundación, podrán obtener hasta 150 Unidades de
@@ -381,11 +385,11 @@ tarifas y aranceles Notariales y del
 Conservador de Bienes Raíces, debiendo rendir
 cuenta documentada de la utilización de estos
 recursos al SERVIU.
-En el caso que la empresa constructora preste
-la Asesoría Técnica y Jurídica, los montos de
-subsidio establecidos en la letra f) del número
-2 de la presente resolución serán los
-siguientes:
+En el caso que la empresa constructora o el
+SERVIU preste la Asesoría Técnica y Jurídica,
+los montos de subsidio establecidos en la
+letra f) del número 2 de la presente
+Resolución serán los siguientes:
 Para postulaciones del Capítulo Primero, el monto
 de subsidio base a que podrá optar cada
 postulante será de 380 UF para las obras que
@@ -424,8 +428,8 @@ los montos propuestos por la asesoría técnica
 para la habilitación de terreno. Si dichos
 montos contaren con su aprobación, dentro del
 mismo plazo emitirá el certificado de
-subsidio o la
-Resolución de Ratificación del Subsidio.
+subsidio o la Resolución de Ratificación del
+Subsidio.
 f) Una vez que se otorgue el certificado de Subsidio
 correspondiente, la Asesoría Técnica y el
 postulante respectivo deberán firmar el contrato
@@ -471,7 +475,17 @@ El monto total del subsidio no anticipado
 se pagará contra certificado del Departamento
 Técnico del SERVIU en que conste que las obras
 se encuentran completamente terminadas
-conforme al proyecto aprobado.
+conforme al proyecto aprobado. Para aquellos
+casos en que, con anterioridad al sismo y
+posterior tsunami del 27 de febrero del año
+2010, la vivienda o el sitio no hubiera contado
+con los servicios de agua potable y energía
+eléctrica, y que no exista una red colectiva
+aledaña a la vivienda para abastecer estos
+servicios básicos, el SERVIU podrá emitir
+este certificado siempre que dentro de las
+obras esté contemplada al menos la solución
+de alcantarillado particular.
 5. Los servicios que deberá realizar la Asesoría Técnica y Jurídica antes señalada, serán los siguientes:
 5.1. Asesorar y apoyar la acreditación de propiedad
 de terreno conforme a la letra b) del número 4
@@ -511,8 +525,7 @@ de inhabitabilidad del inmueble o en su defecto,
 que se encuentra en estado habitable y que es
 posible efectuar su reparación, incluyendo
 una descripción de los daños, los elementos
-afectados y su
-ubicación en la vivienda.
+afectados y su ubicación en la vivienda.
 5.6. Los honorarios que percibirá la Asesoría
 Técnico Legal por el desarrollo de los
 servicios descritos alcanzarán un monto de
@@ -542,6 +555,18 @@ o suscrita la declaración jurada
 señalada en el primer apartado del
 número 2. del mismo artículo,
 cuando corresponda.
+5.7 Si los servicios de Asistencia Técnica y
+Jurídica son prestados por la empresa
+constructora, deberá certificar que en el
+terreno acreditado para la postulación
+es factible técnicamente la construcción
+del proyecto tipo elegido por el postulante,
+en formato de certificado que proporcionará
+el SERVIU para estos efectos. Junto con lo
+anterior, deberá entregar un informe de
+diagnóstico de habitabilidad de la vivienda
+existente en el terreno, según formato
+entregado por el SERVIU.
 6. Para el caso de familias preseleccionadas, y en cuyo terreno acreditado para la postulación no sea factible la construcción de una vivienda, en ninguna de las opciones propuestas por el SERVIU, se podrá otorgar, si el postulante así lo requiere, un nuevo Certificado de Subsidio para la Adquisición de Vivienda Construida.
 7. Para estas postulaciones, no será exigible el Plan de Habilitación Social.
 8. En caso que la Asesoría Técnico Legal determine mediante el informe de diagnóstico señalado en el punto 5.5. del resuelvo número 5 de esta resolución, que la vivienda existente en el terreno se encuentra en estado habitable y que es posible efectuar su reparación, no se continuará con el proceso de postulación, pagándose a la asesoría la parcialidad de los honorarios señalada en el punto 5.6.1. del resuelvo número 5. Posteriormente la Asesoría Técnico Legal podrá postular al damnificado a los llamados especiales del Programa de Protección del Patrimonio Familiar que se dispongan para la atención de damnificados cumpliendo los requisitos que en ellos se establezcan.
