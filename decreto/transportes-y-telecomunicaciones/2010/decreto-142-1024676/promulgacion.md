@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Morandé Lavín, Ministro de Transportes y Telecomunicaciones.- Rodrigo Hinzpeter Kirberg, Ministro del Interior.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Jaime Mañalich Muxi, Ministro de Salud.- José Antonio Galilea Vidaurre, Ministro de Agricultura.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Alejandra Domínguez Effa, Jefa División Administración y Finanzas.
