@@ -1,0 +1,4 @@
+MODIFICA EL CONSIDERANDO DEL DECRETO EXENTO Nº 202/216/2011, QUE ASIGNÓ NORMAS URBANÍSTICAS, PARA LOS SECTORES DE LOS PARQUES INTERCOMUNALES
+Núm. 202/493/2011 exento.- Cerrillos, 6 de abril de 2011.- Vistos: La Providencia Alcaldicia Nº 100/1897/2011; el Memorándum Nº 604/035/2011 del Asesor Urbanista de la Secplan; fotocopias de la Providencia Alcaldicia Nº 100/1614/2011; del Ordinario Nº 1.125, de 2011, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el decreto exento Nº 202/216/2011, y las facultades que me confiere la ley 18.695, Orgánica Constitucional de Municipalidades.
+Considerando: Que, por decreto exento Nº 202/216/2011 se asignaron normas urbanísticas, para los sectores de los parques intercomunales, en que caducó la declaración de utilidad pública, el que contiene errores que deben ser subsanados.
+Decreto:
