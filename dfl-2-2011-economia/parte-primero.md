@@ -1,0 +1,1 @@
+Artículo primero: Créase, en el Servicio Nacional de Pesca, la Subdirección Nacional de Acuicultura, a cargo de un Subdirector, cuya función será planificar y coordinar, a nivel nacional, regional y local, la fiscalización y otras funciones en materia de acuicultura en el ámbito del Servicio.
