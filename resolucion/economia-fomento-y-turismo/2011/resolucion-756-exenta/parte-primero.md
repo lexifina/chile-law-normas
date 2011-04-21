@@ -1,0 +1,4 @@
+Artículo primero: Modifícase la resolución exenta Nº 450, de 2009 , modificada por la resolución exenta Nº 2.256, de 2010, ambas del Servicio Nacional de Pesca, en el sentido de excluir de las zonas infectadas las siguientes áreas, las que, en su lugar, pasan a incorporarse a las Zonas en Vigilancia, quedando sujetas a las condiciones previstas en el Programa Sanitario Específico de Vigilancia y Control de la Anemia Infecciosa del Salmón para ese tipo de zonas:
+A. Zona comprendida entre el Seno de Reloncaví por el Norte y la Isla James por el Sur, trazándose en ambos casos una línea horizontal, cuyos puntos geográficos son los siguientes:
+B. Zona comprendida en un radio de 25 km. en torno al siguiente punto geográfico:
+C. Zona comprendida en un radio de 5 km. en torno al siguiente punto geográfico:
