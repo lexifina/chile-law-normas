@@ -1,0 +1,1 @@
+Artículo segundo: En todo lo no modificado, rige en todas sus partes lo dispuesto en la resolución exenta Nº 450, de 2009, modificada por la resolución exenta Nº 2.256, de 2010, ambas del Servicio Nacional de Pesca.
