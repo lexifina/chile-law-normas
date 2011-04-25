@@ -1,0 +1,12 @@
+APRUEBA ORDENANZA MUNICIPAL SOBRE PREVENCIÓN Y CONTROL DE RUIDOS MOLESTOS
+Melipilla, 17 de febrero de 2011.- La Alcaldía decretó hoy lo siguiente:
+Núm. 382 exento.- Vistos:
+a) Lo informado por la Dirección Asesoría Jurídica y las facultades que me confiere la Ley 18.695 Orgánica Constitucional de Municipalidades;
+b) La necesidad que asiste a la Municipalidad de Melipilla de velar por el cumplimiento y aplicación de la normativa de protección del medio ambiente en la comuna, evitando de esta forma que cualquier contaminación altere la salud y sana convivencia de sus habitantes;
+c) Que en materia de Acústica Ambiental la SEREMI de Salud de la Región Metropolitana tiene a su cargo la fiscalización, según lo dispuesto en el DS Nº 146/97 del MINSEGPRES denominada "Norma de Emisión de Ruidos Molestos Generados por Fuentes Fijas".
+d) Que las actividades a las que les aplica la normativa señalada en la letra anterior, son todas aquellas que funcionan en un lugar fijo o determinado, tales como instalaciones industriales, comerciales, recreativas y de servicio, y pueden tener tanto componentes fijos como móviles. Así, por ejemplo, están sujetos al cumplimiento de la norma industrias, talleres, bodegas, locales nocturnos, restaurantes, recintos deportivos, centros y locales comerciales, edificios de oficinas, terminales de transporte, actividades constructivas, equipos y dispositivos en edificios residenciales tales como generadores, bombas de agua potable, calderas, entre otros;
+e) Que a nivel municipal y local no existen herramientas complementarias tendientes a sancionar la emisión de ruidos molestos en las hipótesis no contempladas en el DS Nº 146/97 del MINSEGPRES denominada "Norma de Emisión de Ruidos Molestos Generados por Fuentes Fijas"; resultando necesario regular y sancionar la emisión de ruidos en la comuna de Melipilla a través de funcionarios municipales de las unidades de inspección y medioambiente dotados de herramientas de control, medición, fiscalización y certificación en materia de emisión de ruidos molestos;
+f) El Acuerdo N° 0557, de fecha 4 de febrero de 2011, de Sesión Ordinaria del Honorable Concejo Municipal;
+g) Las facultades que me confiere la Ley Nº 18.695, Orgánica Constitucional de Municipalidades y sus posteriores modificaciones;
+Considerando: Que es necesario reglamentar la forma de prevención y control de los ruidos molestos en la comuna,
+Decreto:
