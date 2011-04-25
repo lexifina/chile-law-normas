@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Servicio de Bienestar del Personal de Hogar de Ancianos Amor de Dios", concedida por decreto Nº 32, de 9 de enero de 1992 , del Ministerio de Justicia.
+2.- Pasen los bienes del "Servicio de Bienestar del Personal de Hogar de Ancianos Amor de Dios" al "Hogar de Ancianos Amor de Dios", en virtud de lo dispuesto en el artículo 59 de los estatutos de aquélla.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
