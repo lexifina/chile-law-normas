@@ -1,0 +1,12 @@
+DISPONE LLAMADO A CONCURSO EN CONDICIONES ESPECIALES DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA, EN SU MODALIDAD DE CONSTRUCCIÓN Y ADQUISICIÓN DE VIVIENDAS, PARA LAS FAMILIAS RESIDENTES EN ALDEAS DE EMERGENCIA EN LA REGIÓN DEL BÍO BÍO
+Santiago, 15 de abril de 2011.- Hoy se resolvió lo que sigue:
+Núm. 2.312 exenta.- Visto:
+a) El D.S. Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda y en especial lo dispuesto en su artículo 34 inciso sexto.
+b) El D.S. Nº 150, del Ministerio del Interior, de fecha 27 de febrero de 2010, que señala como zona afectada por catástrofe derivada del sismo de gran magnitud a las Regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule, del Bío Bío, de la Araucanía y Metropolitana, cuya vigencia ha sido prorrogada por D.S. Nº 148, de Interior, de 2011.
+c) Las resoluciones exentas Nº 699, Nº 365 y Nº 791, todas de (V. y U.), de 2011 que llaman a Concurso en Condiciones Especiales para Proyectos de Construcción, para Operaciones de Adquisición de Viviendas Construidas y para Construcción de Viviendas en Sitio Propio con Proyecto Tipo respectivamente, del Programa regulado por el decreto a que se refiere el Visto a) precedente.
+d) El oficio ordinario Nº 2816 de fecha 25 de febrero de 2011, del Director Serviu de la Región del Bío Bío, que solicita autorización para desarrollar un llamado Regional en condiciones especiales, orientado a Familias de Aldeas.
+e) El oficio ordinario Nº 3034 de fecha 03 de marzo de 2011, del Director Serviu de la Región del Bío Bío, en el cual se rectifica el monto de los recursos señalados en el Oficio citado en el Visto anterior, destinado a la selección de los proyectos que postulen al llamado especial autorizado por esta resolución y
+Considerando:
+a) Que a causa del terremoto y posterior tsunami acaecidos con fecha 27 de febrero de 2010, en la Región del Bío Bío existe una gran cantidad de personas damnificadas cuyas viviendas han resultado destruidas o con grados de inhabitabilidad que hacen imposible la residencia en ellas de las familias afectadas, por lo que se encuentran habitando en Aldeas de Emergencia distribuidas en distintas comunas de la región;
+b) Que es de extrema relevancia y urgente necesidad para este Ministerio implementar medidas de solución definitiva para las familias damnificadas que residen en Aldeas de Emergencia en la región, dicto la siguiente
+Resolución:
