@@ -1,0 +1,2 @@
+Anótese y transcríbase a todas las Direcciones Municipales, Honorable Concejo Municipal de Melipilla, Secretaría Regional Ministerial de Salud R.M., Servicio de Salud Metropolitano Occidente, Juzgado de Policía Local de Melipilla, Intendencia Región Metropolitana, 24º Comisaría de Carabineros de Melipilla.
+Anótese, transcríbase, comuníquese, publíquese en un diario local y archívese.- Mario Gebauer Bringas, Alcalde.- Jorge Guaico Madrid, Secretario Municipal.
