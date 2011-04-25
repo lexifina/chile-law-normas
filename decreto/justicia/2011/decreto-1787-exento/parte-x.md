@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Alianzas", con domicilio en la provincia de San Antonio, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de marzo y 20 de octubre, ambas de 2010, otorgadas ante el Notario Público de Santiago, don Cosme Fernando Gomila Gatica.
