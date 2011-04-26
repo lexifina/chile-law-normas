@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Coincide Internacional", que podrá usar también el nombre de "O.N.G. COINCIDE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de septiembre de 2009, 3 de septiembre de 2010, y 19 de enero de 2011, todas otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
