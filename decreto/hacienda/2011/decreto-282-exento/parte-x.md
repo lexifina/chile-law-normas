@@ -1,4 +1,4 @@
-Amplíase en los siguientes profesionales, la lista de peritos para la Región Metropolitana, de conformidad al decreto supremo Nº 692 , antes mencionado, publicado en el Diario Oficial el 7 de diciembre de 1978.
+Amplíase en los siguientes profesionales, la lista de peritos para la III Región de Atacama, de conformidad al decreto supremo Nº 692, antes mencionado, publicado en el Diario Oficial el 7 de diciembre de 1978.
 Arquitectos:
 - Sonia Catalina Gallegos Blanch
 - Inés Elena Otárola Castillo
