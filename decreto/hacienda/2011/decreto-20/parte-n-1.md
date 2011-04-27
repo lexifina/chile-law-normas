@@ -1,0 +1,3 @@
+1. Modifícase el DS del Ministerio de Hacienda Nº1.084, de 2007 , en los siguientes términos:
+Artículo único: Agrégase en el numeral 2, el siguiente inciso a continuación del punto final:
+"Adicionalmente, podrá financiar proyectos del ámbito descrito, en las áreas urbanas no concesionadas de las comunas que conforman las Regiones de Valparaíso, del Libertador General Bernardo O'Higgins, del Maule, del Biobío, de la Araucanía y Metropolitana de Santiago, que resultaron afectadas por el terremoto y/o maremoto del 27 de febrero de 2010, en adelante, las "Zonas Afectadas por el Sismo", en los términos contemplados en el Contrato Modificatorio Nº1 del Préstamo Nº 1881/OC-CH.".
