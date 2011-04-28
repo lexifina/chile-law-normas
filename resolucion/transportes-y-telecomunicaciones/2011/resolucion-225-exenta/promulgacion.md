@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese con cargo al municipio solicitante.- Wladimir Román Miquel, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región del Libertador Bernardo O'Higgins.
