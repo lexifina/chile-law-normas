@@ -1,0 +1,2 @@
+"Artículo único.- Agrégase el siguiente inciso final en el artículo 4º del Código del Trabajo :
+"De igual forma, en el caso de los trabajadores mencionados en el inciso final del artículo 1º, no se alterarán los derechos y obligaciones emanados de sus contratos individuales o de los instrumentos colectivos de trabajo, en el caso de cambio de la titularidad en la respectiva notaría, archivo y conservador.".".
