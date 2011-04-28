@@ -1,0 +1,1 @@
+Primero.- Prorrógase por nueve meses o hasta la fecha de entrada en vigencia de la modificación al Plan Regulador Comunal en estudio, siempre que no exceda este plazo, la postergación de otorgamiento de permisos de edificación, subdivisión y/o loteo para los usos y destinos indicados y en el área señalada en el decreto alcaldicio Nº 186, de Arauco, D.O. de 28.01.2011 .
