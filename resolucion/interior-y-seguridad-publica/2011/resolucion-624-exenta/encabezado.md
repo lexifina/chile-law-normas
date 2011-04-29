@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A CORPORACIÓN CHILENA DE PADRES Y AMIGOS DE LOS SORDOS EFFETA
+Núm. 624 exenta.- Santiago, 14 de abril de 2011.- Vistos: Lo solicitado por la entidad denominada Corporación Chilena de Padres y Amigos de los Sordos Effeta, mediante presentaciones de 23.11.2010, 24.03.2011 y 06.04.2011; Lo dispuesto en el DS Nº 955, de 1974 de Interior, y sus modificaciones, la ley Nº 19.880, Sobre Nuevo Procedimiento Administrativo; ley Nº 20.285, Sobre Acceso a la Información Pública y su Reglamento; Art. 2º de la ley Nº 19.175; y resolución Nº 1.600/08, de la Contraloría General de la República,
+Resuelvo:
