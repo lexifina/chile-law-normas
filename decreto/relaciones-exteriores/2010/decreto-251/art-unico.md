@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de la República de India, suscrito en Santiago el 21 de abril de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
