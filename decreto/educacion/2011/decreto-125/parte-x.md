@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia voluntaria presentada por doña Ester Rojas Peña, RUT 6.011.567-2, al cargo Directivo, Titular, grado 4º EUS., Secretaria Ministerial de Educación, de la Región de Aysén del General Carlos Ibáñez del Campo, a contar del 1 de abril de 2011.
+2.- Déjase establecido que la citada funcionaria no estuvo sometida a Sumario Administrativo ni a Investigación Sumaria.
+3.- Déjase establecido que la funcionaria antes mencionada reasumirá a contar de la misma fecha la propiedad de su cargo, de acuerdo a lo establecido en el Art. 87º, letra D del DFL. 29/2005 que fija el Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo.
