@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Internacional para la Represión de los Actos de Terrorismo Nuclear, adoptado por la Asamblea General de las Naciones Unidas, en Nueva York, Estados Unidos de América, el 13 de abril de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
