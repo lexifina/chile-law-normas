@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo para la Realización de Iniciativas de Cooperación Sur - Sur Triangular entre la República de Chile y la República Argentina, suscrito en la ciudad de Buenos Aires, República Argentina, el 6 de agosto de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
