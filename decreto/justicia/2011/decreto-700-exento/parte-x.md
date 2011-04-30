@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Recuperemos el Cobre de Chile", que podrá usar también el nombre de "O.N.G. Chile Cobre", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº729, con fecha 25 de octubre de 2010, en la Notaría de Santiago de don Clovis Toro Campos, y la escritura pública de fecha 23 de noviembre de 2010, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
