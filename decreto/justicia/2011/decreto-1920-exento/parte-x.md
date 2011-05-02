@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Hogar Casa Santa Catalina", que podrá usar también el nombre de "ONG Santa Catalina", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº1.809, con fecha 22 de noviembre de 2010, en la Notaría de Santiago, de don Raúl Iván Perry Pefaur, y la escritura pública de fecha 14 de enero de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
