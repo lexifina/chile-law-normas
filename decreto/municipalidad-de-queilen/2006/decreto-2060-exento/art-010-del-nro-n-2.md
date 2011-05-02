@@ -6,10 +6,9 @@ pescados y mariscos, valor diario. 5% UTM
 3.- Carreras a la Chilena, Torneos, Campeonatos
 de Truco, Sorteo de Donaciones, sin venta
 de bebidas alcohólicas, diario. 15% UTM
-4.- Carreras a la Chilena, Torneos,
-Campeonatos de Truco, Sorteo de
-Donaciones, con venta de bebidas
-alcohólicas, diario 20% UTM
+4.- Carreras a la Chilena, Campeonatos de
+Truco, Sorteo de Donaciones, con venta
+de bebidas alcohólicas, diario 20% UTM
 5.- Ferias Artesanales, de juguetes, de
 libros, de vestuarios promocionales
 y similares, por semana o fracción
