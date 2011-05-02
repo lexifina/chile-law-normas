@@ -1,0 +1,2 @@
+1.- Modifícase el decreto Ex. Nº 122, de fecha 23 de febrero de 2011, del Ministerio de Agricultura, en el sentido de ajustar la fecha señalada en dicho documento para la realización de la feria, trasladándose desde su fecha original fijada para los días viernes 29 y sábado 30 de abril y domingo 1 de mayo de 2011, a los días viernes 6, sábado 7 y domingo 8 de mayo del año indicado.
+2.- En todo lo no modificado se mantiene vigente el decreto exento Nº 122, de 2011, del Ministerio de Agricultura.
