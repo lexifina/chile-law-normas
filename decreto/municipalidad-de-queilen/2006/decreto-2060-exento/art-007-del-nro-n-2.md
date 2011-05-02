@@ -6,6 +6,7 @@ indicados en el punto 1. 8% UTM
 3.- Vehículos de tracción humana o animal 2% UTM
 4.- Camiones, buses o microbuses. 20% UTM
 5.- Caballos, vacunos y ovinos, cada uno. 8% UTM
+Más gastos de alimentación, por día 10% UTM
 6.- Alimentos y enseres en general, por m3. 4% UTM
 7.- Licores, producto decomisos, por m3. 20% UTM
 8.- Otros no clasificados. 5% UTM
