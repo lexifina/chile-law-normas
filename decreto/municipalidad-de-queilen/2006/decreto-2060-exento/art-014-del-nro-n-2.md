@@ -1,11 +1,13 @@
-Derechos relativos con la Ley General de Urbanismo
-y Construcción
+Derechos relativos con la Ley General de Urbanismo y Construcción
 Artículo 14º: Los servicios, concesiones o permisos relativos a la urbanización y construcción que se señalan más adelante, pagarán los derechos municipales que para caso se indica, en conformidad a lo dispuesto en el artículo 130º de la Ley General de Urbanismo y Construcción, contenida en el DFL Nº 458 Minvu.
 1.- Subdivisiones y loteos
 a) Subdivisiones 1,0% avalúo fiscal
 del terreno.
-b) Loteos 1,5% avalúo fiscal del
-terreno.
+b) Loteos 1,5% avalúo fiscal
+del terreno.
+c) Fusiones 1% del ponderado del
+avalúo fiscal de
+ambos terrenos.
 2.- Obras nuevas y ampliaciones 1,5% del presupuesto.
 3.- Alteraciones, reparaciones,
 obras menores y provisorias 1,0% del presupuesto.
