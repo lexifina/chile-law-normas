@@ -1,0 +1,5 @@
+1. Rectifícase de oficio el resuelvo Nº 2 de la resolución D.G.A. VI Nº 457 (exenta), de 15 de abril de 2011 , de la siguiente forma:
+Donde dice: 15 de mayo de 2010
+Debe decir: 15 de mayo de 2011
+2. La presente resolución se entenderá parte integrante para todos los efectos legales de aquella que rectifica, la que subsistirá en todo lo no enmendado por ésta.
+3. Comuníquese la presente resolución al Sr. Director General de Aguas, a la Intendencia Regional de la Región del Libertador General Bernardo O'Higgins; a las Gobernaciones Provinciales de la Región del Libertador General Bernardo O'Higgins; a la Secretaría Regional Ministerial de Obras Públicas de la Región del Libertador General Bernardo O'Higgins; a las Iltmas. Municipalidades de la Región del Libertador General Bernardo O'Higgins; a la Secretaría Regional Ministerial de Agricultura; a la Oficina Regional de Emergencia; a la Dirección Regional de Obras Hidráulicas; Unidad de Fiscalización del Nivel Central y demás Oficinas de la Dirección General de Aguas que corresponda.
