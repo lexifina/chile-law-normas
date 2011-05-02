@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Programa de Mejoramiento de la Eficiencia Energética en el Alumbrado Público", suscrito en Santiago el 16 de septiembre y 17 de octubre de 2010; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
