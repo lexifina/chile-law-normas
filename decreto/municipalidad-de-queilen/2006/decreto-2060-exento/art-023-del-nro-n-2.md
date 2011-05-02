@@ -16,7 +16,8 @@ Municipal, por hoja 1% UTM
 8. Copia autorizada de Plano Regulador Comunal 30% UTM
 9. Copia autorizada de Planos Seccionales 20% UTM
 10. Inscripción en el Registro de Contratistas
-y/o proveedores municipales. 15% UTM
+y/o proveedores municipales. 30% UTM
+anual
 11. Bases Administrativas, Técnicas y sus
 antecedentes
 a) Desde 3% UTM
