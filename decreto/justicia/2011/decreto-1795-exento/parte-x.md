@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Independízate", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de julio y 22 de octubre, ambas de 2010, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot, la primera, y don Raúl Undurraga Laso, la segunda.
