@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chile Avanza", con domicilio en la Provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de agosto, 1 y 27 de diciembre, todas de 2010, otorgadas ante el Notario Público de Talca, don Ignacio Vidal Domínguez.
