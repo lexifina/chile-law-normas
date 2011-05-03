@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto la publicación efectuada en el Diario Oficial, de fecha 25 de febrero de 2011, del decreto supremo Nº 244, de fecha 8 de octubre de 2010, del Ministerio de Energía , por medio del que se otorgó a la empresa Hot Rock Chile S.A. la concesión de exploración de energía geotérmica denominada "Santa Macarena".
