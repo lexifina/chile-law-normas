@@ -1,0 +1,1 @@
+Apruébese la modificación introducida a los estatutos de la Caja de Compensación Gabriela Mistral, acordada por su H. Directorio en Sesión Extraordinaria de Directorio de fecha 2 de marzo de 2011, reducida a escritura pública con fecha 10 de marzo de 2011, ante el Notario Público de Santiago, don Sergio Carmona Barrales. Repertorio Nº 565-2011.
