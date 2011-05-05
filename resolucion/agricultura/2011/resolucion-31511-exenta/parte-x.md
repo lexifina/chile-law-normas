@@ -1,0 +1,1 @@
+Amplíese designación como receptor judicial para practicar permanentemente las actuaciones inherentes a ese cargo, en las causas que se tramiten ante los Juzgados de Policía Local de la Región del Bío Bío, al funcionario Humberto Alfredo Lafont Torres, C.I. 6.571.841-3, Grado 9º EUR, Planta Profesional, con desempeño en la Región del Bío Bío.
