@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Fundación Educacional "Colegio San Francisco de Asís de Angol", con domicilio en la Provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de septiembre de 2010, 24 de enero y 30 de marzo, ambas de 2011, todas otorgadas ante la Notario Público de Santiago, doña María Gloria Acharán Toledo.
