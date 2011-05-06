@@ -1,0 +1,3 @@
+1.- Asígnense nuevas normas urbanísticas aplicables a las áreas de los predios que estaban afectos a declaratoria de utilidad pública para ensanchar la calle El Olivar, asimilándolas a las de la zona adyacente de acuerdo a lo señalado en la tabla siguiente:
+2.- Publíquese en forma íntegra el presente decreto en el Diario Oficial de la República de Chile, con cargo al presupuesto municipal (impútese al ítem 22.07.001. Servicios de Publicidad).
+3.- Archívese el presente decreto y su publicación en el Conservador de Bienes Raíces de San Miguel, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en la Municipalidad de La Pintana.-
