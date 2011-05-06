@@ -1,0 +1,2 @@
+1.- Nómbrase a contar del día 7 de marzo de 2011, en el cargo de Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, de la Planta Directivos del Ministerio Secretaría General de Gobierno, grado 5 de la EUS, a doña Luisa Pamela Medina Schulz, RUT Nº 11.484.217-6.
+2.- Por razones de buen servicio, la persona antes indicada deberá asumir sus funciones antes de la total tramitación del presente decreto.
