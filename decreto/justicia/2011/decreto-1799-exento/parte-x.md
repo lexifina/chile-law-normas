@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Curumi", que podrá usar también el nombre de "O.N.G. Curumi", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº804, con fecha 30 de noviembre de 2010, en la Notaría de Santiago, de doña Valeria Ronchera Flores, y la escritura pública de fecha 1 de febrero de 2011, otorgada ante la misma Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
