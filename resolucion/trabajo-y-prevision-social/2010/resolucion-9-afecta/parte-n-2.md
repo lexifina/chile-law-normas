@@ -1,0 +1,1 @@
+2.- Llámase a Licitación Pública "LEVANTAMIENTO DE LA ENCUESTA PANEL- QUINTA ENCUESTA DE PROTECCION SOCIAL", de conformidad con las Bases Administrativas, Técnicas y Económicas y Anexos precedentemente aprobados.
