@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar de esta fecha a don Enrique Valdivieso Valdés, ingeniero civil mecánico, cédula nacional de identidad Nº 6.497.871-3, en el cargo de Director Nacional del Servicio Nacional de Geología y Minería.
