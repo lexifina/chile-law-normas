@@ -1,0 +1,5 @@
+Modifícanse las concesiones de Servicio Público Móvil de Radiocomunicaciones Especializado, otorgadas a la empresa Multikom S.A., RUT Nº 78.456.640-4, con domicilio en Manquehue Sur Nº 520, piso 1, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos de término de obras e inicio de servicios, para las estaciones base digital Ciudad Empresarial Huechuraba Alt. 2, Ciudad Empresarial Huechuraba Alt. 3, El Bosque Alt. 3, Independencia Alt. 3, Lampa, Mutual de Seguridad y El Bosque Alt. 4, autorizado por decreto supremo Nº 631 de 2008, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+VER DIARIO OFICIAL 10.05.2011, PAGINA 4, CUERPO II
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
