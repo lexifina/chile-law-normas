@@ -1,0 +1,1 @@
+Artículo transitorio.- La resolución a que se refiere el artículo 66 bis de la Ley Nº 18.892, General de Pesca y Acuicultura, incorporado por la presente ley, será dictada dentro de los seis meses siguientes a la publicación de ésta en el Diario Oficial.".
