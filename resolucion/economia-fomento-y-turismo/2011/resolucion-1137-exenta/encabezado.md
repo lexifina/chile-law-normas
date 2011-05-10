@@ -1,0 +1,6 @@
+DESIGNA OBSERVADORES CIENTÍFICOS DEL ARTÍCULO 19, DE LA LEY Nº 19.713
+Núm. 1.137 exenta.- Valparaíso, 5 de mayo de 2011.- Visto: Lo informado por la División de Administración Pesquera de la Subsecretaría de Pesca mediante Memorando Técnico (R.Pesq.) Nº 024-2011, de fecha 4 de mayo de 2011; lo dispuesto en la Ley General de Pesca y Acuicultura Nº 18.892, y sus modificaciones cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el artículo 19, de la ley Nº 19.713 ; el DS Nº 308, de 2004, modificado mediante DS Nº 139, de 2007, ambos del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento de Observadores Científicos; la resolución exenta Nº 1.518, de 2010, de esta Subsecretaría de Pesca.
+Considerando:
+Que mediante DS Nº 308, de 2004, modificado mediante DS Nº 139, de 2007, ambos del Ministerio de Economía, Fomento y Reconstrucción, se aprobó el Reglamento de Observadores Científicos designados de conformidad con la ley Nº 19.713.
+Que los artículos 3º y 9º del mencionado reglamento disponen que los observadores científicos serán designados mediante resolución de la Subsecretaría de Pesca, previa acreditación del cumplimiento de los requisitos reglamentarios respectivos.
+Resuelvo:
