@@ -1,0 +1,1 @@
+1.- Prohíbese la fabricación, importación, distribución, venta, tenencia y uso de Tireostáticos (Antitiroídeos), Estilbenos, derivados de estilbenos, sus sales y ésteres, en animales cuyos productos sean destinados al consumo humano.
