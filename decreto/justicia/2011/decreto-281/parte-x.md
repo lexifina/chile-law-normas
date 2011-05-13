@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes de Iquique", con domicilio en la comuna de Iquique, provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de octubre de 2010, 17 de enero y 29 de marzo, ambas de 2011, otorgadas ante los Notarios Públicos de Iquique, don Néstor Araya Blazina, la primera, y de Santiago, don Eduardo Avello Concha, la segunda y la tercera.
