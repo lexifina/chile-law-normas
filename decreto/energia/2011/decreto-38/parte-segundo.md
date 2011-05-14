@@ -1,0 +1,1 @@
+Artículo Segundo: Estos precios se aplicarán desde la publicación del presente decreto en el Diario Oficial, sin perjuicio de su entrada en vigencia a contar del 1º de abril de 2011, de acuerdo a lo dispuesto en el inciso final del artículo 158º de la Ley, y de las reliquidaciones necesarias, según el artículo 171º de la Ley.
