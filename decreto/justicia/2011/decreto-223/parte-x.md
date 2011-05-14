@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación Municipal de Cultura de Sierra Gorda", concedida por decreto exento Nº 3.503, de 10 de noviembre de 2005, del Ministerio de Justicia .
+2.- Pasen los bienes de la entidad denominada "Corporación Municipal de Cultura de Sierra Gorda", a la Municipalidad de Sierra Gorda, de acuerdo a lo dispuesto en el artículo vigésimo octavo de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
