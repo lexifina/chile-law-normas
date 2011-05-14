@@ -15,7 +15,7 @@ Disposiciones comunes
 Limitaciones y restricciones
 Párrafo 7º: Del derecho a efectuar peticiones.
 Párrafo 8º: Del derecho a la educación.
-Párrafo 9º: De la capacitación y el trabajo penitenciario.
+Párrafo 9º: De la capacitación y el trabajo penitenciario. DEROGADO.
 Párrafo 10º: De las especies de los internos y su custodia.
 Párrafo 11º: De la circulación de dinero y administración de remuneraciones.
 TITULO CUARTO Del régimen disciplinario
