@@ -1,0 +1,3 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.674, de 2011.
+2º Pónese término al "Fondo de Asistencia a la Promoción de Inversiones Privadas para Sectores Estratégicos de la Región del Bío Bío", cuyo Reglamento fue aprobado por la resolución (A) Nº 297, de 22 de julio de 2008 .
+3º Podrán continuar con su ejecución, cuando procediere, los proyectos que se encuentren en desarrollo al 15 de mayo de 2011. Asimismo, continuarán con su tramitación las iniciativas ingresadas con anterioridad a dicha fecha. Estas solicitudes, así como los proyectos en ejecución, en su caso, se regirán por el Reglamento del Fondo de Asistencia a la Promoción de Inversiones Privadas para Sectores Estratégicos de la Región del Bío Bío, aprobado por la resolución (A) Nº 297, de 22 de julio de 2008.
