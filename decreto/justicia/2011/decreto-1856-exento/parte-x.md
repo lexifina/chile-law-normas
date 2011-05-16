@@ -1,0 +1,3 @@
+l.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Foro Coeducación y Paz para el Mundo", que podrá usar también el nombre de "O.N.G. Foro Coeducación y Paz para el Mundo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº377, con fecha 30 de noviembre de 2010, en la Notaría de Casablanca, de don Hugo Monroy Foix.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
