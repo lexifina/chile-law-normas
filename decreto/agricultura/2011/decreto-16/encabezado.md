@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 464 DE 1994, QUE ESTABLECE ZONIFICACIÓN VITÍCOLA Y FIJA NORMAS PARA SU UTILIZACIÓN
+Núm. 16.- Santiago, 25 de marzo de 2011.- Visto: el oficio Nº 1986, de 2011, del Director Nacional del Servicio Agrícola y Ganadero; el DFL Nº 294, de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura; la Ley Nº 18.455, que fija normas sobre Producción, Elaboración y Comercialización de Alcoholes Etílicos, Bebidas Alcohólicas y Vinagres; el decreto Nº 78 de 1986, del Ministerio de Agricultura, que reglamenta ley Nº 18.455; el decreto Nº 464 de 1994, del Ministerio de Agricultura, que establece zonificación vitícola y fija normas para su utilización; el artículo 32º Nº 6 de la Constitución Política de la República.
+Considerando:
+Que es necesario perfeccionar la actual zonificación vitícola, incluyendo información adicional en la etiquetas de los vinos con denominación de origen, determinada por la influencia de la Cordillera de los Andes y el Océano Pacífico, considerando factores climáticos, edáficos y de altitud, que entregan un valor diferenciador, favoreciendo el desarrollo de zonas geográficas, aumentando la diversidad de productos e incrementando la competitividad de nuestros vinos en los mercados extranjeros.
+Que para lograr lo anterior, es necesario modificar el decreto Nº 464 de 1994, del Ministerio de Agricultura.
+Decreto:
