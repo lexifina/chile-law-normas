@@ -643,8 +643,7 @@ por el Servicio de Salud del
 Ambiente (SESMA).
 Equipamiento
 Actividades productivas
-inofensivas existentes de
-productos lácteos
+inofensivas
 Usos prohibidos Bares, botillerías, hoteles,
 moteles, apartoteles, juegos
 electrónicos, quintas de recreo,
