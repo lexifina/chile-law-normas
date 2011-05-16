@@ -1,0 +1,3 @@
+1.- Promúlguese la aprobación de la modificación al Plan Regulador Comunal de San Joaquín: "Modificación a Uso Permitido en Zona Z11", conforme a sus Antecedentes Técnicos, confeccionados por la Municipalidad de San Joaquín, que por el presente decreto se aprueban.
+2.- Remítase copia de este decreto, y copia del Texto Aprobatorio, que son parte de esta Modificación, al Conservador de Bienes Raíces, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y a la Secretaría Regional Ministerial de este mismo Ministerio.
+3.- Publíquese el presente decreto y el Texto Aprobatorio en el Diario Oficial.
