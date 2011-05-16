@@ -1,0 +1,4 @@
+I. Agréguese al Capítulo III, numeral 10.1 letra c) del Compendio de Normas Aduaneras ( resolución 1.300 del 14/03/2006 ), como nuevo párrafo ocho el siguiente:
+"También se podrá utilizar como documento de base, siempre y cuando correspondan a importaciones de mercancías sin carácter comercial de acuerdo a lo definido en el numeral 12.1 del presente capítulo, boletas de compraventa, facturas pro forma, comprobantes del sitio Web respectivo, comprobantes de tarjetas de crédito, los anteriores en original, fotocopia o impresos computacionales."
+II. Como consecuencia de lo anterior, reemplázase, la página Cap. III- 27 y agréguese la página Cap. III- 27A, por las que se adjuntan a la presente resolución.
+III. La presente resolución empezará a regir a partir de la fecha de publicación en el Diario Oficial.
