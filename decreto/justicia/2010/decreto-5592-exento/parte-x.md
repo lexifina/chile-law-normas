@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Síndrome de Sjögren Chile", que podrá usar también el nombre de "O.N.G. Síndrome de Sjögren Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 4.676, con fecha 8 de septiembre de 2010, en la Notaría de Santiago, de don Raúl Undurraga Laso, bajo la suplencia de don Enrique Mira Gazmuri.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
