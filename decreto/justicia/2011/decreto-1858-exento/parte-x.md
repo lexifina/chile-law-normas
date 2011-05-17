@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Social, Cultural, Educacional, Evangelístico y Misionero Bendición Chile", que podrá usar también el nombre de "O.N.G. Bendición Chile", con domicilio en la provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 334, con fecha 2 de noviembre de 2010, en la Notaría de Talcahuano, de don Juan Roberto Arias G., y la escritura pública de fecha 12 de enero de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
