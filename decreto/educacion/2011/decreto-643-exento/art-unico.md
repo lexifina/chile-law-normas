@@ -1,0 +1,2 @@
+Artículo único: Sustitúyase el artículo 6º del decreto exento Nº 2.272, de 2007, del Ministerio de Educación , por el siguiente:
+"La Unidad de Atención e Información Educacional procederá a practicar la convalidación de estudios, otorgando un certificado de estudios que señale los cursos convalidados. La convalidación se hará mediante el examen de legalidad de la documentación escolar presentada para acreditar el nivel de escolaridad que se solicita se reconozca. Lo anterior, de acuerdo con las orientaciones técnico-pedagógicas que entregue la División de Educación General".
