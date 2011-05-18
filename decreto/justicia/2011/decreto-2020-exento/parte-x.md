@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Educación, Cultura y Calidad de Vida Jorge Millas Jiménez", pudiendo usar el nombre abreviado "Fundación Jorge Millas Jiménez" o también "Fundación Millas", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas, de fechas 27 de agosto de 2010, y 27 de enero de 2011, otorgadas ante el Notario Público de Santiago, don Eduardo Javier Diez Morello.
