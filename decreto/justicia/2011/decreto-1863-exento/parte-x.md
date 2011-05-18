@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Fundación Educacional "Colegio San Juan Bautista de Ñuñoa", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de febrero, 25 de agosto y 7 de diciembre, todas de 2010, y 9 de febrero de 2011, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
