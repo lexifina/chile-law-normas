@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Las empresas que a la fecha de vigencia de este reglamento se encuentren actualmente realizando este tipo de servicios, contarán con el plazo de un año para dar cumplimiento a las disposiciones del presente reglamento y para presentar su solicitud de autorización sanitaria a la SEREMI de Salud competente.
