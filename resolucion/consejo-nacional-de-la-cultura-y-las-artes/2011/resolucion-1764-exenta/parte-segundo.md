@@ -1,0 +1,1 @@
+Artículo segundo: Formalízase la designación de don Carlos Bastías Pérez, cédula de identidad Nº 7.082.317-9, efectuada por el Colegio de Profesores de Chile AG, en su calidad de asociación profesional de educadores de carácter nacional más representativa, para integrar el Consejo Nacional del Libro y la Lectura, en reemplazo de don Jaime Gajardo Orellana.
