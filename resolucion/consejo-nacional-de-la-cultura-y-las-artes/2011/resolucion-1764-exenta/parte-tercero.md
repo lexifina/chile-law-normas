@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que el consejero designado en el artículo precedente durará en el cargo el tiempo que faltare para completar el período para el cual fue designado su antecesor, don Jaime Gajardo Orellana.
