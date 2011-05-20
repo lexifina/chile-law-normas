@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Apinick", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de enero, 10 de mayo, 23 de julio y 17 de noviembre, todas de 2010, otorgadas ante el Notario Público de Curicó, don Fernando Salazar Sallorenzo.
