@@ -5,10 +5,9 @@ Planta Transmisora:
 - Dirección : Sector Loma
 Tricahuera, Las
 Cabras, VI Región.
-- Coordenadas Geográficas : 34° 09' 59" Latitud
-Sur, 71° 27' 35"
-Longitud Oeste. Datum
-PSAD 56.
+- Coordenadas geográficas : 34° 09' 51" Latitud Sur,
+71° 27' 31" Longitud Oeste.
+Datum PSAD 56.
 Sistema Radiante:
 - Polarización : Vertical.
 - Tipo de antena : Yagi 2 elementos, con
