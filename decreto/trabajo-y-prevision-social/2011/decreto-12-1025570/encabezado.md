@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 2, DE 2010, QUE ESTABLECE OBJETIVOS, LÍNEAS DE ACCIÓN Y PROCEDIMIENTOS DEL PROGRAMA BONIFICACIÓN A LA CONTRATACIÓN DE MANO DE OBRA
+Núm. 12.- Santiago, 28 de enero de 2011.- Vistos: Lo dispuesto en el artículo 32 Nº 6, de la Constitución Política de la República; decreto con fuerza de ley Nº 1, de 1967, del Ministerio del Trabajo y Previsión Social, que establece la Reestructuración y Funciones de la Subsecretaría del Trabajo; las glosas 02, 03, 04 y 09 asociadas a la partida 15-01-03-24-03-260 de la Ley Nº 20.481, de Presupuestos del Sector Público para el año 2011; el decreto Nº 2, de 2010, del Ministerio del Trabajo y Previsión Social, y sus modificaciones, que establece objetivos, líneas de acción y procedimientos del Programa Bonificación a la Contratación de Mano de Obra, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+La necesidad de generar acciones para facilitar la inserción laboral de los trabajadores(as) desempleados(as), a través del desarrollo de iniciativas destinadas a incrementar sus oportunidades de acceder al mercado del trabajo.
+Para una mejor ejecución del Programa Bonificación a la Contratación de Mano de Obra, se hace necesario regular los requisitos de capacitación del mismo.
+Decreto:
