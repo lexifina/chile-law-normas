@@ -1,0 +1,8 @@
+1. Rectifícase el decreto mencionado en la letra h) de los Vistos, que modificó la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Lago Rapel, VI Región, señal distintiva XQC-347, otorgada mediante decreto supremo mencionado en la letra g) de los Vistos, cuyo titular es sociedad Iberoamericana Radio Chile S.A., RUT Nº 96.867.990-2, con domicilio en Eliodoro Yáñez Nº 1783, comuna de Providencia, Región Metropolitana, en los términos que a continuación se indican.
+2. Rectifíquese las coordenadas de ubicación de la planta transmisora señalada en el punto 3 del decreto indicado en la letra h) de los Vistos, en los términos que a continuación se señalan:
+- Coordenadas geográficas : 34° 09' 51" Latitud Sur,
+71° 27' 31" Longitud Oeste.
+Datum PSAD 56.
+3. El presente decreto de rectificación deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde su notificación a la concesionaria. La no publicación de éste dentro del plazo indicado producirá la extinción de dicho acto administrativo por el solo ministerio de la ley, sin necesidad de declaración alguna, de conformidad a lo previsto en el inciso final del artículo 23º de la ley.
+4. La concesionaria estará afecta al pago de derechos por la utilización del espectro radioeléctrico a contar de la fecha en que se le notifique por carta certificada que se encuentra totalmente tramitado por parte del Ministerio de Transportes y Telecomunicaciones República el presente decreto.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la ley, sus reglamentos, normas técnicas y sus respectivas modificaciones, en lo que le sean aplicables.
