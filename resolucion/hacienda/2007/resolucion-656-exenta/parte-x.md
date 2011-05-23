@@ -1,1 +1,0 @@
-Resolución Ex Nº 656, de 26 de enero de 2007, de la XVI Dirección Regional Metropolitana Santiago Sur del Servicio de Impuestos Internos, delega en funcionarios que indica la facultad de otorgar certificados relacionados con la Ley sobre Impuesto a las Herencias y Donaciones a petición de los solicitantes.
