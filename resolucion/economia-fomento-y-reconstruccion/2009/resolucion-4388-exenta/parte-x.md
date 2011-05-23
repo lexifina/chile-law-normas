@@ -1,1 +1,0 @@
-Por resolución exenta Nº 4.388, de 30 de diciembre de 2009, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para ampliar actividades pesqueras extractivas con la nave "Galletue", en el área marítima de la III y IV Regiones, por fuera del área de reserva artesanal, con red de cerco, sobre el recurso Merluza de cola.
