@@ -1,6 +1,6 @@
 # Resolución 1242 de 1996, Ministerio de Economía, Fomento y Reconstrucción, publicado el 18 de julio de 1996
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=36569&idVersion=1996-07-18>
-- Date: 1996-07-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de julio de 1996 (1996-07-18); publicada en el Diario Oficial el 18 de julio de 1996, promulgada el 2 de julio de 1996)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=36569&idVersion=2011-05-23>
+- Date: 2011-05-23 (LeyChile (BCN), versión «Última Versión» vigente desde el 23 de mayo de 2011 (2011-05-23))
 - Text layer: html
 - Units: 1
