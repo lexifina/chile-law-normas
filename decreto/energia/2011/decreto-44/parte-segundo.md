@@ -1,0 +1,1 @@
+Artículo Segundo.- Déjase sin efecto la ponderación de los precios histórico, de corto plazo y de largo plazo, dispuesta por el número 1.- del decreto supremo Nº217, de 2000, del Ministerio de Minería .
