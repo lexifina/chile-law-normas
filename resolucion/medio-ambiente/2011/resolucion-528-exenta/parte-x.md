@@ -1,0 +1,5 @@
+1.- Iníciese el proceso de revisión de la Norma de emisión para la regulación del contaminante arsénico emitido al aire.
+2.- Fórmese un expediente para la tramitación del proceso de revisión de la referida norma de emisión.
+3.- Acumúlese el expediente al proceso de elaboración de la norma de emisión de fundiciones.
+4.- Publíquese la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional.
+5.- Fíjase como fecha límite para la recepción de antecedentes respecto a la revisión de la norma de emisión, el día hábil treinta, contado desde la fecha de publicación de la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia. Dichos antecedentes deberán ser fundados y entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente o de la Secretaría Regional Ministerial del Medio Ambiente respectiva.
