@@ -1,0 +1,1 @@
+Artículo segundo: Requiérase a los organismos señalados en el artículo anterior la designación en conjunto de un nuevo crítico de cine que reemplace al Consejero que por este acto ha cesado en el cargo, por el lapso que le restaba al primero, es decir, hasta el 10 de febrero de 2013.
