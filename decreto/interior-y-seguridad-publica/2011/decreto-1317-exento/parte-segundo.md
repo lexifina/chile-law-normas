@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 1.148, de 2001, del Ministerio del Interior , en la parte que autoriza al vehículo placa patente UR 7661-5, por haber sido dado de baja por resolución de dicho Servicio.
