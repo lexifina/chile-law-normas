@@ -1,0 +1,2 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de Cerrillos, señal distintiva XQJ-023, individualizada en la letra e) de los Vistos, cuyo titular era Sociedad de Inversiones y Servicios Generales Limitada, RUT N° 77.660.270-1.
+Asimismo, declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de Los Andes, señal distintiva XQJ-203, individualizada en la letra f) de los Vistos, cuyo titular era sociedad High Bass Comunicaciones Culturales Limitada, RUT N° 76.392.110-7.
