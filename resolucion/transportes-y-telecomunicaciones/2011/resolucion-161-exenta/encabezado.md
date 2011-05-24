@@ -1,0 +1,7 @@
+DEJA SIN EFECTO RESOLUCIONES EXENTAS QUE INDICA Y PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS POR VÍAS QUE SE SEÑALAN EN DÍAS Y HORARIOS QUE SE INDICAN
+Núm. 161 exenta.- Arica, 29 de marzo de 2011.- Visto: La ley Nº 19.880; la ley Nº 18.059; el DFL Nº 1, de 2007, de Transportes y Justicia, que "Fija texto refundido, coordinado y sistematizado de la ley Nº 18.290, de Tránsito"; el decreto supremo Nº 83, de 1985; las resoluciones Nºs. 59, de 1985 y 39, de 1992, todos del Ministerio de Transportes y Telecomunicaciones, y demás normativa aplicable.
+Considerando:
+1. Que las resoluciones exentas Nºs 9, 33, 35, 36, 56, 76, 77, 78, 85, 89, 90, 95, 101 y 110, de esta Secretaría Regional Ministerial, dictadas durante los meses de enero y febrero de 2011, que Prohíben Circulación de Vehículos Motorizados por Vía que Señala en día y/u horario que indica, no fueron publicadas en el Diario Oficial antes de que se implementaran las prohibiciones que disponían.
+2. Que todas las resoluciones exentas indicadas en el considerando anterior presentan una causa justificada en los términos del artículo 113 del DFL Nº 1 de 2007, de Transportes y Justicia, citado en Visto, para disponer las prohibiciones de circulación.
+3. Que razones de eficiencia y gestión vinculadas a su publicación, han determinado la necesidad de reunir en una sola resolución las prohibiciones de circulación de vehículos, dispuestas en cada una de las resoluciones mencionadas.
+Resuelvo:
