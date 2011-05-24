@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República, Felipe Morandé Lavín, Ministro de Transportes y Telecomunicaciones.- Jaime Ravinet de la Fuente, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juán Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Hernán de Solminihac Tampier, Ministro de Obras Públicas.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Rodrigo Ramírez Acuña, Jefe División Administración y Finanzas (S).
