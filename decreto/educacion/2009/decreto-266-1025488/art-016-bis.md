@@ -1,2 +1,0 @@
-Artículo 16 bis.- La Comisión implementará, cada año, una instancia de apelación del proceso de asignación de los créditos con garantía del Estado, el que se desarrollará una vez concluido el proceso normal de asignación. Para estos efectos, la Comisión informará a los postulantes por escrito vía electrónica las fechas, forma y antecedentes requeridos para formular la respectiva apelación.
-La Comisión deberá conocer y resolver las apelaciones presentadas en un plazo máximo de 60 días, contado desde la fecha de vencimiento del término fijado para tal efecto.
