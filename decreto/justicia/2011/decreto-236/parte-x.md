@@ -1,0 +1,2 @@
+1.- Nómbrase a doña Ximena Vera Barrientos, RUN Nº 10.381.036-1, como Síndico Privado de Quiebras, para que ejerza sus funciones en todo el Territorio Nacional.
+2.- Inclúyase a doña Ximena Vera Barrientos en la Tercera Nómina Nacional de Síndicos, fijada por el decreto Nº 1.071, de 10 de noviembre de 1983, del Ministerio de Justicia , publicada en el Diario Oficial el 10 de diciembre del mismo año.
