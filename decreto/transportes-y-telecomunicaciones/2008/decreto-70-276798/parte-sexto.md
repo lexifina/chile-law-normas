@@ -1,1 +1,1 @@
-Artículo sexto: La comisión contará con un Secretario Ejecutivo que corresponderá al Jefe del Departamento Marítimo de la Subsecretaría de Transportes
+Artículo sexto: La comisión contará con una Secretaría Ejecutiva, que estará radicada administrativamente en el Ministerio de Transportes y Telecomunicaciones, a cargo de un Secretario Ejecutivo, quien será designado por resolución de dicho Ministerio.
