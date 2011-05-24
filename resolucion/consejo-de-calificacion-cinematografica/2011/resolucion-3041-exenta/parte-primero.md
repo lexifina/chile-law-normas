@@ -1,0 +1,1 @@
+Artículo primero: Declárase la cesación en el cargo, por incapacidad física, de don Mariano Samuel Silva Silva, Cédula de Identidad Nº 3.01.018-8, crítico de cine, designado por resolución exenta Nº 348, de 2009, del Ministerio de Educación , en representación de la Federación de Medios de Comunicación Social y el Colegio de Periodistas de Chile, respectivamente.
