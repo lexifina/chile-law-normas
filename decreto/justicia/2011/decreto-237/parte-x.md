@@ -1,0 +1,2 @@
+1.- Nómbrase a doña Juliana Córdova Cuevas, RUN Nº10.067.177-8, como Síndico Privado de Quiebras, para que ejerza sus funciones en las Regiones II, IV, V y Región Metropolitana.
+2.- Inclúyase a doña Juliana Córdova Cuevas en la Tercera Nómina Nacional de Síndicos, fijada por el decreto Nº 1.071, de 10 de noviembre de 1983, del Ministerio de Justicia , publicada en el Diario Oficial el 10 de diciembre del mismo año.
