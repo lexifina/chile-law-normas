@@ -1,0 +1,1 @@
+II.- Remítase copia de la presente ordenanza a la Dirección de Desarrollo Comunitario, Secretaría Municipal, Dirección de Administración y Finanzas, Tesorería Municipal, Administrador Municipal, Asesoría Jurídica, Control y Archivo.
