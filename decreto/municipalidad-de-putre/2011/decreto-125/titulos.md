@@ -1,0 +1,2 @@
+I.- Díctese la siguiente:
+"ORDENANZA DE ASIGNACIÓN DE APORTES DE CARÁCTER SOCIAL DE LA ILUSTRE MUNICIPALIDAD DE PUTRE" Debido a la necesidad de administrar eficientemente los recursos municipales destinados a la asistencia social, con perspectiva de promoción del desarrollo humano integral y de reglamentar los aportes entregados a personas en situación de vulnerabilidad económica de la comuna de Putre, se ha elaborado la presente ordenanza que se expone.
