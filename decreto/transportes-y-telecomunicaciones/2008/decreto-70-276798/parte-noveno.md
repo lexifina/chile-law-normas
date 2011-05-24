@@ -1,0 +1,1 @@
+Artículo noveno: Los miembros del Consejo escogerán un Delegado, quien estará a cargo de llevar la comunicación formal con la Comisión y su Secretaría Ejecutiva e informar dicha designación al Secretario Ejecutivo. La Secretaría Ejecutiva determinará el procedimiento interno de comunicación entre el Consejo y la Comisión.
