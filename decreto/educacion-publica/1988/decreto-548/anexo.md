@@ -1,37 +1,4 @@
-ANEXO: Esquema del Mobiliario aprobado por el Ministerio de Educación Pública.
-_______________________________________________________
-| |
-| Las medidas y los ángulos que se indican son |
-| normativos. |
-| El diseño de mueble metal-madera es referencial. |
-| |
-| PUPITRE UNIPERSONAL PUPITRE BIPERSONAL |
-| (Medidas en (Medidas en |
-| centímetros) centímetros) |
-| |
-| A B C A B C |
-| |
-| N° 1 60 45 68 N° 1 115 45 68 |
-| N° 2 55 42 62 N° 2 105 42 62 |
-| N° 3 50 42 56 N° 3 90 42 56 |
-| |
-| |
-| SILLA |
-| (Medidas en centímetros) |
-| |
-| A B C D E F G |
-| |
-| N° 1 40 44 41 74 15 18 35 |
-| N° 2 40 42.50 38 69 13 18 35 |
-| N° 3 32.50 39 32 60 10 18 28 |
-| |
-| Inclinación del respaldo: 98° en relación al |
-| plano horizontal. |
-| Inclinación del asiento: 5° en relación al |
-| plano horizontal. |
-| |
-|_____________________________________________________|
-___________________________________
+ANEXO: Esquema del Mobiliario aprobado por el Ministerio de Educación Pública. ELIMINADO.
 CONTRALORIA GENERAL DE LA REPUBLICA
 División de la Vivienda y Urbanismo
 y Obras Públicas y Transportes
