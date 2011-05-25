@@ -1,0 +1,9 @@
+MODIFICA LA RESOLUCIÓN EXENTA Nº 6.479 , DE 2010, QUE MODIFICA LA RESOLUCIÓN EXENTA Nº 3.892 , DE 2010 Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL LLAMADO A CONCURSO PARA OPERACIONES DE ADQUISICIÓN DE VIVIENDAS CONSTRUIDAS DEL FONDO SOLIDARIO DE VIVIENDA, CAPÍTULO PRIMERO
+Santiago, 17 de mayo de 2011.- Hoy se resolvió lo que sigue:
+Núm. 2.957 exenta.- Visto:
+a) El DS Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+b) La resolución exenta Nº 8.820, de fecha 10 de diciembre de 2009 (V. y U.), y sus modificaciones, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2010 y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 174 (V. y U.), de 2005;
+c) La resolución exenta Nº 3.892 (V. y U.), de 2010, que llama a concurso para operaciones de adquisición de viviendas construidas del Programa Fondo Solidario de Vivienda en su Capítulo Primero;
+d) La resolución exenta Nº 6.479 (V. y U.), de 2010, que modifica la resolución exenta Nº 3.892 (V. y U.), de 2010 y aprueba nómina de postulantes seleccionados del Llamado a concurso para operaciones de adquisición de viviendas construidas del Fondo Solidario de Vivienda, Capítulo Primero;
+e) El correo electrónico del Serviu de la Región de Antofagasta, de fecha 14 de octubre de 2010, mediante el cual se solicita la eliminación del beneficio de doña Evelyn Valdés Andrade, RUT 13.171.293-6, quien habría postulado al llamado convocado mediante la resolución citada en el visto c), resultando seleccionada en la resolución señalada en el visto d) de esta resolución, siendo incompatible la obtención de dicho beneficio, pues ella habría obtenido un beneficio de reparación como propietaria de un inmueble ubicado en la comuna de Tocopilla, Región de Antofagasta, dicto la siguiente
+Resolución:
