@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 6.194 (V. y U.), de 2010 , en su texto modificado por resolución exenta N° 6.904 (V. y U.), de 2010 en el sentido de reemplazar el cuadro inserto en el Resuelvo 2 por el siguiente:
