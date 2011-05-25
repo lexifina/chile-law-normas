@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 7º EUR, para la Delegación de Cauquenes, dependiente del Servicio de Vivienda y Urbanización de la Región del Maule, con desempeño en la ciudad de Cauquenes, cuya convocatoria se publicó en el Diario Oficial de 15 de febrero de 2011.
