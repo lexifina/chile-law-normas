@@ -1,0 +1,3 @@
+Modifícase la nómina de postulantes seleccionados correspondiente a la selección del llamado a concurso para operaciones de adquisición de viviendas construidas, del programa Fondo Solidario de Vivienda en su Capítulo Primero, aprobada por la resolución exenta Nº 6.479 (V. y U.), de 2010 , en la siguiente forma:
+a) Elimínase de la fila 257 a la Sra. Evelyn Yesabell Valdés Andrade, RUT 13.171.293-6, pasando la fila 258 a ser 257 y así sucesivamente hasta la fila 295.
+b) Incorpórase en la fila 296 a la Sra. Johana Carola Canto Lagos, RUT 12.215.966-3, con un puntaje de 721,2 puntos, que corresponde que sea seleccionada, en reemplazo de la persona eliminada en el punto a) precedente, por su ubicación en la lista de prelación del proceso de selección referido.
