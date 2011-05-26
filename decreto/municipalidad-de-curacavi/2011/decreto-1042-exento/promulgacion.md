@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las Direcciones Municipales.- Cúmplase, y hecho, archívese.- Guillermo Barros Echenique, Alcalde.- Alicia Juanico Kramm, Secretaria Municipal.
