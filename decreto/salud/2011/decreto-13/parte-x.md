@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Sr. Rodrigo Alberto Alarcón Quesem, RUN 9.064.078-K, al cargo de Director del Servicio de Salud Antofagasta, grado 2º EUS titular, a contar del 30 de marzo de 2011.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004, y a los beneficios correspondientes por cambio de residencia.
+3.- Los gastos que demande lo señalado en el párrafo precedente se cargarán al Presupuesto del Servicio de Salud Antofagasta.
