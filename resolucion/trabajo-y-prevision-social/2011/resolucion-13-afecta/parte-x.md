@@ -1,0 +1,2 @@
+1.- Deja sin efecto la resolución afecta Nº 9, de fecha 14 de marzo de 2011, que "Aprueba las Bases Administrativas, Técnicas y Económicas y sus anexos y llama a Licitación Pública para el "Levantamiento de la Encuesta Panel - Quinta Encuesta de Protección Social", de la Subsecretaría de Previsión Social".
+2.- Publíquese oportunamente en el sistema de compras y contratación pública portal www.chilecompra.cl el correspondiente acto administrativo, una vez que se encuentre totalmente tramitado.
