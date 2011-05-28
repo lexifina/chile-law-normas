@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 17 de febrero de 2011, la renuncia voluntaria al cargo de Director Ejecutivo de la Comisión Chilena de Energía Nuclear, presentada por don Luis Hormazábal Villagrán, cédula nacional de identidad Nº 7.441.313-7, grado 2º EUS, de la planta de ese servicio.
