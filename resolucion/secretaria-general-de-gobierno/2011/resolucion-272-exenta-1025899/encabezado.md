@@ -1,0 +1,7 @@
+APRUEBA BASES ADMINISTRATIVAS, ANEXO Y FORMATO TIPO DE CONVENIO DEL CONCURSO PÚBLICO DEL FONDO DE FORTALECIMIENTO DE ORGANIZACIONES Y ASOCIACIONES DE INTERÉS PÚBLICO, AÑO 2011, Y DELEGA FACULTADES QUE INDICA EN LOS SECRETARIOS REGIONALES MINISTERIALES DE GOBIERNO
+Núm. 272/685 exenta.- Santiago, 23 de mayo de 2011.- Vistos: La ley Nº 19.032; el decreto con fuerza de ley Nº 1 del Ministerio Secretaría General de Gobierno, de 1992; la ley Nº 20.481, que aprueba el presupuesto del sector público para el año 2011; DFL Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DS Nº 59, de 2010, del Ministerio Secretaría General de Gobierno, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, en especial, su punto 9.5.
+Considerando:
+a) Que, al Ministerio Secretaría General de Gobierno le corresponde constituir un canal de vinculación entre el Gobierno y las diversas organizaciones sociales, cualquiera sea su naturaleza.
+b) Que, en el marco de los programas referidos, es procedente financiar actividades que tengan por objeto el fortalecimiento, autonomía, sustentabilidad de las organizaciones sociales y sus redes, así como la difusión de las políticas públicas en la sociedad chilena.
+c) Que el presente concurso cuenta con el financiamiento pertinente.
+Resuelvo:
