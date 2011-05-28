@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Intenciones entre el Gobierno de la República de Chile y el Gobierno de la República Federativa del Brasil para la Creación del Grupo de Trabajo de Cooperación en Materia de Salud, suscrito en Brasilia el 17 de agosto de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
