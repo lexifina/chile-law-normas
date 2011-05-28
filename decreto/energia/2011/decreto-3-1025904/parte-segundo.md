@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que don Luis Hormazábal Villagrán no se encuentra sometido a investigación sumaria o sumario administrativo, ni posee cargos pendientes y no concurre respecto a él ninguna causal de remoción derivada de su responsabilidad administrativa, civil o penal.
