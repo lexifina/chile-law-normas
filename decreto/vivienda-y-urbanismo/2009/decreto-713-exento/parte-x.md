@@ -1,2 +1,0 @@
-1.- Derógase el decreto (V. y U.) Nº 45, de 2004.
-2.- Establécese que a contar de la fecha del presente decreto, en caso de ausencia o impedimento del Secretario Regional Ministerial de la Región Metropolitana, de ejercer su empleo, éste será subrogado en primer lugar por don Javier Ignacio Wood Larraín, RUN Nº 10.733.171-9, Jefe Departamento grado 5 EUR, y en segundo lugar por don Jorge Eduardo Vera Toledo, RUN Nº 12.846.942-7, Jefe Departamento suplente grado 5 EUR, ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo.
