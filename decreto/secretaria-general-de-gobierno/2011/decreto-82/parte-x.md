@@ -1,0 +1,1 @@
+Acéptase a contar del día 1 de abril de 2011, la renuncia voluntaria presentada por doña Ximena Urzúa Zirotti, Rut Nº 9.171.150-8, Secretaria Regional Ministerial de Gobierno de la Región de la Araucanía, funcionara de planta, grado 6 de la E.U.S.
