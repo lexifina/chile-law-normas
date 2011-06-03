@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- RODRIGO HINZPETER KIRBERG, Vicepresidente de la República.- Rodrigo Ubilla Mackenney, Ministro del Interior y Seguridad Pública (S).
+Lo que suscribo a Ud. para su conocimiento.- Saluda atte. a Ud., María Claudia Alemparte Rodríguez, Subsecretaria del Interior Subrogante.
