@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Nativa", que podrá llamarse también "Corpora Nativa", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de julio de 2010, y 14 de enero de 2011, otorgadas ante los Notarios Públicos de Santiago, doña María Gloria Acharán Toledo, la primera, y doña Olimpia Schneider Moenne-Loccoz, la segunda.
