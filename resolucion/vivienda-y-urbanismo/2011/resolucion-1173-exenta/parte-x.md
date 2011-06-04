@@ -1,6 +1,5 @@
 1. Llámase a postulación nacional para el otorgamiento de subsidios habitacionales del Programa de Protección del Patrimonio Familiar, para el desarrollo de proyectos de Mejoramiento del Entorno y Equipamiento Comunitario, de Mejoramiento de la Vivienda o de Ampliación de la Vivienda, de conformidad con las disposiciones del D.S. Nº 255 (V. y U.), de 2006, y sus modificaciones, para proyectos que cuenten con Certificado de Calificación hasta el 31 de marzo de 2011.
 2. Los recursos involucrados para la selección de los proyectos postulantes en el concurso establecido en el resuelvo número 1 de esta Resolución se distribuyen regionalmente según el siguiente cuadro:
-.
 El número de proyectos seleccionados en cada Región alcanzará hasta la cantidad de subsidios susceptibles de financiar con los recursos disponibles destinados a este llamado, según la tabla precedente, incluidos los servicios de asistencia técnica que correspondan.
 3. Para participar en un proceso de selección, las personas interesadas deberán acreditar haber enterado el ahorro mínimo exigido según el Título al cual postulan y haber sido encuestados con Ficha de Protección Social.
 4. Los puntajes de corte para el Título II y Título III y el procedimiento de su cálculo serán determinados conforme a lo establecido en la Resolución Exenta N° 7.080 (V. y U.), de 2008.
