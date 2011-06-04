@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y la Corporación Andina de Fomento (CAF) para el Desarrollo de las Actividades de la CAF en Chile, suscrito en Santiago, Chile, el 15 de julio de 2009; cúmplase y publíquese en el Diario Oficial copia autorizada.
