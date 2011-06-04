@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre la República de Chile y la República Argentina para la Conservación del Huemul del Sur, suscrito en Mar del Plata el 4 de diciembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
