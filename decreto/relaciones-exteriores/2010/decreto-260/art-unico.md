@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Cooperación en el Ámbito de la Minería y la Energía entre el Gobierno de la República de Chile y el Gobierno de la República Argelina Democrática y Popular, suscrito en Santiago, el 16 de mayo de 2005; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
