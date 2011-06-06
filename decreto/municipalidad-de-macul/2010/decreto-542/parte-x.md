@@ -1,0 +1,3 @@
+1.- Déjese sin efecto el Plano Seccional denominado "Plano Seccional Manzana Los Espinos/Santa Julia/Aucopujo/Lago Parinacota", promulgado mediante decreto alcaldicio Nº 526, del 01.04.2009 y publicado en el Diario Oficial con fecha 18.04.2009 .
+2.- Publíquese por la Dirección de Administración y Finanzas, en forma íntegra, el presente decreto en el Diario Oficial con cargo a la cuenta 22.07.001 del Presupuesto Municipal y en la Página Web del Municipio.
+3.- Anótese, comuníquese y transcríbase el presente decreto a la Secretaría Ministerial de Vivienda y Urbanismo y a los Departamentos Municipales respectivos. Cúmplase, y hecho, archívese.-
