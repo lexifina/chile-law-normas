@@ -1,0 +1,1 @@
+Promúlgase la Ordenanza sobre Otorgamiento-Renovación y Traslado de las Patentes de Alcoholes de la comuna de Puerto Varas, la cual regirá a contar de la fecha de publicación en extracto, en conformidad a lo establecido en el artículo 42º del DL Nº 3.063.
