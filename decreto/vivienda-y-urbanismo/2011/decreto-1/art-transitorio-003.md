@@ -1,0 +1,1 @@
+Artículo 3º transitorio. Los certificados de subsidios otorgados mediante el presente reglamento podrán aplicarse en Proyectos de Integración Social que hayan sido calificados como tal por el Serviu con anterioridad a la publicación de este decreto en el Diario Oficial.

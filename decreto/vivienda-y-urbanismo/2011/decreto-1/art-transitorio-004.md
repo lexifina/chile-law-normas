@@ -1,0 +1,1 @@
+Artículo 4º transitorio. No obstante lo dispuesto en el inciso segundo del artículo 13 de este reglamento, no regirá el plazo señalado en dicho inciso para la publicación en el Diario Oficial de la resolución que disponga el primer llamado a postulación nacional del año 2011.
