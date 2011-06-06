@@ -1,0 +1,3 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.676, de 9 de mayo de 2011.
+2º Pónese término al "Fondo de Recuperación y Protección de Inmuebles de Interés Patrimonial en que exista Actividad Empresarial, ubicados en el Barrio Puerto de la ciudad de Valparaíso", cuyo reglamento fue aprobado por la resolución (E) Nº 270, de 21 de febrero de 2007.
+3º Podrán continuar con su ejecución, cuando procediere, los proyectos que se encuentren en desarrollo al 31 de agosto de 2011. Asimismo, continuarán con su tramitación las iniciativas ingresadas con anterioridad a dicha fecha. Estas solicitudes, así como los proyectos en ejecución, en su caso, se regirán por el reglamento vigente al momento que se haya producido la respectiva postulación.
