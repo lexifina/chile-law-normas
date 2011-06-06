@@ -1,0 +1,3 @@
+Póngase en ejecución el Acuerdo del Comité de Asignación de Fondos - CAF adoptado en la Sesión Nº 08/2011, efectuada el 19 de abril de 2011, modificando la resolución (E) Nº 1.064, de 2007, emanada del Gerente de Fomento, que regula la Tipología de Intervención "Preinversión Eficiencia Energética", en el marco del instrumento Preinversión, reemplazando su numeral 6º por el siguiente:
+"6.- CONSIDERACIONES NORMATIVAS
+La ejecución de los proyectos de consultorías señalados será realizada por una Empresa Consultora inscrita en el Registro Nacional de Consultores en Eficiencia Energética, que será administrado por la Agencia Chilena de Eficiencia Energética".
