@@ -1,0 +1,3 @@
+1º.- Nómbrase, a contar del 20 de abril de 2011, y por el plazo de 3 años, en calidad de titular, al Sr. Alejandro Iturra Peña, Rut 6.479.189-3, en el cargo de Director General Dirección General del Crédito Prendario, en calidad de Directivo grado 3 EUR, nivel jerárquico de alta dirección pública, en calidad de titular.
+2º.- Señálese que el Sr. Iturra Peña, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha indicada en el artículo precedente, sin esperar el total trámite del presente decreto.
+3º.- Don Alejandro Iturra Peña tendrá derecho a un 60% de la asignación de alta dirección pública, de acuerdo a lo señalado en el decreto Nº 1.051, de 2007.
