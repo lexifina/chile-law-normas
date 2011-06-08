@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 1.773, DE 2009, QUE FIJA EXIGENCIAS SANITARIAS PARA LA INTERNACIÓN A CHILE DE TROFEOS, PIEZAS DE MUSEO, HUESOS DE ANIMALES, PEZUÑAS, CASCOS, CUERNOS Y ARTÍCULOS QUE LOS CONTENGAN
+Núm. 3.728 exenta.- Santiago, 30 de mayo de 2011.- Vistos: Lo dispuesto en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; Ley 18.164, que introduce modificaciones a la legislación aduanera; DFL RRA. Nº 16, de 1963, de Sanidad y Protección Animal; decreto Nº 16, de 1995, del Ministerio de Relaciones Exteriores, que promulga el "Acuerdo de Marrakech", por el que se establece la Organización Mundial del Comercio, y los Acuerdos Anexos, entre ellos el de aplicación de medidas sanitarias y fitosanitarias; resolución del Servicio Agrícola y Ganadero Nº 1.773, de 2009, y las recomendaciones del Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE).
+Considerando
+1. Que el Servicio Agrícola y Ganadero es el Organismo Público garante de la sanidad animal.
+2. Que es necesario adecuar las regulaciones nacionales, de acuerdo a la información técnica disponible.
+3. Que existen artículos confeccionados con piezas, partes o con animales, que han sido sometidos a tratamientos o procesos que por su naturaleza permiten mitigar el riesgo de portar agentes infecciosos causantes de enfermedades infectocontagiosas y parasitarias que afecten a los animales.
+Resuelvo:
