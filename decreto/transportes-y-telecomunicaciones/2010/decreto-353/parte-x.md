@@ -1,0 +1,3 @@
+Modifícanse las concesiones de Servicio Público de Transmisión de Datos, señaladas en la letra d) de los Vistos, otorgadas a Telefónica Larga Distancia S.A., RUT Nº 96.551.670-0, en el sentido que su nuevo titular es la empresa Telefónica Móviles Chile Larga Distancia S.A., RUT Nº 96.672.160-K, ambas con domicilio en Avda. El Bosque Sur Nº 90, comuna de Las Condes, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
