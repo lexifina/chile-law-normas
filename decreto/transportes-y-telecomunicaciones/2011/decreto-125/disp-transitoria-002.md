@@ -1,0 +1,1 @@
+Segunda: De conformidad con lo dispuesto en el Artículo 24, inciso final, de la Ley Nº 18.168, la Subsecretaría de Telecomunicaciones deberá impartir las instrucciones necesarias para la adecuación de los códigos de área para el servicio público de telefonía local, acordes con las disposiciones de la Ley N° 20.476 y la presente modificación reglamentaria.
