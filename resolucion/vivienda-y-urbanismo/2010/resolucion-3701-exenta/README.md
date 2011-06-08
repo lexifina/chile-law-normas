@@ -1,6 +1,6 @@
 # Resolución 3701 EXENTA de 2010, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL MES DE MAYO DE 2010 Y DISPONE ASIGNACIÓN DE RECURSOS POR REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL LLAMADO EXTRAORDINARIO DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL DESARROLLO DE PROYECTOS DE SU TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LAS REGIONES DE VALPARAÍSO, METROPOLITANA, DEL L. GENERAL BERNARDO O'HIGGINS, DEL MAULE, DEL BÍO-BÍO Y DE LA ARAUCANÍA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1014788&idVersion=2010-06-25>
-- Date: 2010-06-25 (LeyChile (BCN), versión «Texto Original» vigente desde el 25 de junio de 2010 (2010-06-25); publicada en el Diario Oficial el 25 de junio de 2010, promulgada el 18 de junio de 2010)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1014788&idVersion=2011-06-08>
+- Date: 2011-06-08 (LeyChile (BCN), versión «Última Versión» vigente desde el 8 de junio de 2011 (2011-06-08))
 - Text layer: html
 - Units: full text (no article headings found)
