@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Amigos de Jesús", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de agosto de 2010 y 24 de marzo de 2011, otorgadas ante los Notarios Públicos de Santiago don Enrique Mira Gazmuri, suplente del titular don Raúl Undurraga Laso, la primera, y don Raúl Undurraga Laso, la segunda.
