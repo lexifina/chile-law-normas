@@ -1,0 +1,2 @@
+Sexto.- Los beneficiarios, una vez otorgado el permiso, tendrán un plazo de ciento veinte días, contados desde la fecha del decreto que lo autoriza, para ejecutar e instalar el cierre o medidas de control de acceso a calles y pasajes o a conjuntos habitacionales urbanos o rurales de acuerdo al proyecto presentado.
+Los beneficiarios, una vez terminados los trabajos, deberán informar por escrito a la Dirección de Obras Municipales, a fin de que se proceda a la recepción de lo mismo.
