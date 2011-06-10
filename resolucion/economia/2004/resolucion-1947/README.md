@@ -1,6 +1,6 @@
 # Resolución 1947 de 2004, Ministerio de Economía, publicado el 7 de agosto de 2004
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=228752&idVersion=2004-08-07>
-- Date: 2004-08-07 (LeyChile (BCN), versión «Texto Original» vigente desde el 7 de agosto de 2004 (2004-08-07); publicada en el Diario Oficial el 7 de agosto de 2004, promulgada el 21 de julio de 2004)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=228752&idVersion=2011-06-10>
+- Date: 2011-06-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de junio de 2011 (2011-06-10))
 - Text layer: html
 - Units: full text (no article headings found)
