@@ -1,0 +1,1 @@
+Octavo.- No se dará lugar a la solicitud de cierre o medidas de control de acceso respecto de barrios, calles, pasajes o lugares que tengan el carácter de patrimonio arquitectónico o sirvan como acceso a ellos o a otros calificados como monumentos nacionales.
