@@ -1,0 +1,1 @@
+Duodécimo.- La mantención de las áreas verdes, limpieza y conservación de las calles o pasajes serán de cargo de los beneficiarios, sin perjuicio de las labores que le competen a la Dirección de Aseo y Ornato.
