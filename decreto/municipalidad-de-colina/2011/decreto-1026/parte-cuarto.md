@@ -1,0 +1,1 @@
+Cuarto.- Una vez evacuados los informes y reunidos, por parte de la Dirección de Obras Municipales, todos los antecedentes, remitirá el expediente respectivo al Alcalde, quien lo someterá a conocimiento del Honorable Concejo Municipal, a fin de que se pronuncie sobre la petición de la solicitud presentada.
