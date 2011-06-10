@@ -1,0 +1,1 @@
+Décimo quinto.- La fiscalización del cumplimiento de las disposiciones de esta Ordenanza estará a cargo de la Unidad de Inspección dependiente de la Dirección de Obras Municipales, quien coordinará su acción con las unidades que correspondan.
