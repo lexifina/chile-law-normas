@@ -1,0 +1,1 @@
+Noveno.- Para los efectos de la extracción de basura, esta debe ser depositada en bolsas adecuadas en el respectivo frente de las propiedades de la misma calle o pasajes o del control de acceso, en los días y horas de recolección, debiéndose otorgar las máximas facilidades a los camiones recolectores.

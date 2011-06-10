@@ -1,0 +1,1 @@
+Décimo sexto.- Las infracciones a la presente Ordenanza serán denunciadas al Juzgado de Policía Local de Colina, dejándose la facultad al (a la) Juez(a) para aplicar las multas de conformidad a la Ley Orgánica Constitucional de Municipalidades, las normas sobre procedimientos ante los Juzgados de Policía Local y demás pertinentes.
