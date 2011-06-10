@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Grandes Valores", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de septiembre de 2010, y 9 de marzo de 2011, otorgadas ante los Notarios Públicos de Santiago, doña Verónica Torrealba Costabal, suplente del titular, don Iván Torrealba Acevedo, la primera, y don Eduardo Avello Concha, la segunda.
