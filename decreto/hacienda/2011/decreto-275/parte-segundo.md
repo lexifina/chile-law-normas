@@ -1,0 +1,1 @@
+Artículo segundo: Rectifíquese el valor obra de la Obra Específica de naturaleza pública, identificada en el decreto supremo Nº 1.647, de 27 de diciembre de 2010, del Ministerio de Hacienda , denominada "Reposición Escuela Enrique Donn Müller", Beneficiario Ilustre Municipalidad de Constitución, RUT Nº 69.120.100-7, Número de Obra 083, de $964.999.199 a $1.148.349.047.
