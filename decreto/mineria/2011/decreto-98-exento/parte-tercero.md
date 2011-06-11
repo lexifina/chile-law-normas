@@ -1,0 +1,1 @@
+Artículo tercero: El permiso concedido en el artículo primero queda sujeto a la condición de que se dé estricto cumplimiento a las medidas de protección dispuestas en el artículo segundo del presente acto administrativo.
