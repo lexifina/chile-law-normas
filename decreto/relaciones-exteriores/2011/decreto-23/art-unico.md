@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Complementario al Acuerdo de Libre Comercio celebrado entre el Gobierno de la República de Chile y el Gobierno de la República de Colombia sobre Cooperación Técnica y Asistencia Mutua en Materia Aduanera, suscrito en Bogotá el 24 de noviembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
