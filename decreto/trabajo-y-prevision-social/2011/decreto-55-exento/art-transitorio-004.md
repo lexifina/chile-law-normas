@@ -1,0 +1,1 @@
+Artículo 4º.- Los afiliados que se traspasen desde el Servicio de Bienestar del Servicio de Evaluación Ambiental al Servicio de Bienestar del Ministerio del Medio Ambiente conservarán la antigüedad, derechos y obligaciones, y no se les hará exigible la cuota de incorporación individualizada en el literal b) del artículo 6º del presente Reglamento.
