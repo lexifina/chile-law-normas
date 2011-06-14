@@ -1,0 +1,2 @@
+Apruébase la Guía Técnica sobre Radiación Ultravioleta de Origen Solar, cuyo texto se adjunta a este decreto como parte integrante del mismo, la que será publicada y se mantendrá en la página web del Ministerio de Salud www.minsal.cl para su adecuado conocimiento y difusión.
+Una copia de este decreto y su guía técnica se mantendrá en la División de Políticas Públicas Saludables del Ministerio de Salud.
