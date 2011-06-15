@@ -98,12 +98,14 @@ Cyclamen spp. La partida se encuentra
 libre de Aphelenchoides
 fragariae y Erwinia
 chrysanthemi.
+(excepto pv. dianthicola)
 Dahlia spp. La partida se encuentra
 libre de Aphelenchoides
 fragariae, Pratylenchus
 coffeae, Ralstonia
 solanacearum raza 3 biovar
 2 y Erwinia chrysanthemi.
+(excepto pv. dianthicola)
 Disa spp. La partida se encuentra
 libre de Ditylenchus
 dipsaci.
