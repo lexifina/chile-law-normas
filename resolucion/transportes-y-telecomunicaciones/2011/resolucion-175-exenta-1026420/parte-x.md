@@ -1,0 +1,5 @@
+1.- Establécese la prohibición de circulación de los vehículos de carga de peso bruto vehicular superior a 10 toneladas por la calle Caupolicán de Punitaqui, debiendo utilizar en su desplazamiento la siguiente alternativa:
+Viniendo desde el sur por Ruta D-605, usar: Ruta D-673 (Camino a La Higuera de Punitaqui) - Av. Costanera - calle Riquelme - Los Carrera, para retomar a Ruta D-605 hacia Ovalle, y viniendo desde el norte por Ruta D-605, usar Los Carrera - calle Riquelme - Av. Costanera - Ruta D-673 (Camino a La Higuera), para retomar la Ruta D-605;
+2.- Exceptúase de la señalada restricción a los vehículos de carga que abastezcan el comercio del pueblo de Punitaqui, así como los destinados a la distribución de gas y camiones del servicio de recolección de basura;
+3.- Previo a la vigencia de la presente resolución el Municipio de Punitaqui deberá instalar la señalización de desvío e informativa que corresponda;
+4.- El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, inspectores fiscales y municipales.
