@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Haute Coiffure Française de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de julio de 2010, 2 de febrero y 12 de abril, ambas de 2011, otorgadas ante los Notarios Públicos de Santiago, don Félix Jara Cadot, la primera y la tercera, y doña Fabiola Andrea Salinas Peña, suplente del titular, don Félix Jara Cadot, la segunda.
