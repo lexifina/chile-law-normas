@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento sobre Cooperación para la Recuperación de Centros Históricos en Chile entre el Gobierno de la República de Chile y el Gobierno de la República de Colombia, suscrito en Bogotá el 24 de noviembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
