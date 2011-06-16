@@ -3,7 +3,7 @@ A) ARICA
 - El tramo urbano de la Ruta 5, Longitudinal Norte, comprendido entre los limites urbanos Norte y Sur de dicha ciudad, a través de la Av. Circunvalación Capitan Avalos y sus prolongaciones, Rotonda Portales, calle Las Gredas, Rotonda O'Higgins y los accesos a ambas rotondas desde los límites urbanos Oriente y Sur respectivamente, individualizados en el plano de Arica aprobado por Decretos Alcaldicios N°s. 139, de 10 de Marzo de 1982 y 371, de 26 de Julio ele 1982.
 B) IQUIQUE
 - El tramo urbano de la Ruta I, Iquique - Antofagasta, entre el límite urbano Sur de dicha ciudad y la rotonda formada por la intersección de la calle O'Higgins y la Ruta 16, Iquique - Humberstone, a través de la Av. Circunvalación, en proyecto.
-- Prolongación de la Av. Costanera 11 de Septiembre, entre la calle Caramucho (Cruce Primeras Piedras) y el límite urbano Sur (Bajo Molle), a través del Camino a Las Playas.
+- El tramo urbano de la vía que conecta la Ruta 1 y la Ruta A-500, desde el límite urbano Sur hasta el límite urbano Norte, a través de la Avenida Arturo Prat.
 2°. Establécese que en las ciudades capitales de provincia de la I Región, de Tarapaca, sólo son Caminos Públicos, las vías urbanas que se han declarado como tales, en el presente decreto.
 3°. Declaranse Caminos Públicos en la I Región, de Tarapaca, todos los tramos urbanos ubicados en centros poblados y ciudades no capitales de provincia, de los siguientes Caminos Nacionales y Regionales Principales:
 Ruta 5: Longitudinal Norte
