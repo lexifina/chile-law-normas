@@ -1,0 +1,1 @@
+Anótese, regístrese y comuníquese.- Por orden de la Secretaria Ministerial de Educación de la Región Metropolitana, Marisa Tima Pecchi, Jefa Unidad Regional de Subvenciones (S) Secretaría Ministerial de Educación Región Metropolitana.
