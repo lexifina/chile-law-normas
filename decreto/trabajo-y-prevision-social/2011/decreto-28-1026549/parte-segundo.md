@@ -1,0 +1,6 @@
+Artículo segundo: Requisitos de los(as) beneficiarios(as)
+La asignación de los recursos del Programa se orientará a fomentar en las empresas la contratación de los siguientes grupos objetivos de personas:
+a) Hombres desempleados, o que buscan trabajo por primera vez, desde los 50 años de edad hasta los 65 años de edad, dada la necesidad de reincorporar al mercado del trabajo a este grupo, cuyas competencias laborales han ido quedando obsoletas.
+b) Mujeres desempleadas, o que buscan trabajo por primera vez, desde los 25 años de edad hasta los 60 años de edad, atendida la baja tasa de participación de este grupo en el mercado laboral.
+Los beneficiarios mencionados podrán postular a este Programa siempre que su desempleo sea de tres o más meses, contados hacia atrás desde la postulación.
+La calidad de desempleado de los(as) beneficiarios(as), se verificará mediante la certificación de los últimos 12 (doce) meses de cotizaciones previsionales por la entidad previsional que corresponda, o por la Administradora de Fondos de Cesantía (AFC), en el caso de quienes buscan trabajo por primera vez, conforme a las instrucciones generales que dicte el Director Nacional del Servicio Nacional de Capacitación y Empleo, en adelante SENCE.
