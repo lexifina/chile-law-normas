@@ -1,0 +1,3 @@
+1º Modifíquese y reemplázase el numeral 1º, letra B) Iquique, inciso 2º del DS MOP Nº 34, del 13.02.86 , de la siguiente forma:
+. El tramo urbano de la vía que conecta la Ruta 1 y la Ruta A-500, desde el límite urbano Sur hasta el límite urbano Norte, a través de la Avenida Arturo Prat.
+2º.- Las calles o avenidas declaradas como camino público en el presente decreto sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierda su característica de vía urbana sujeta a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza General, y de los Planes Reguladores.
