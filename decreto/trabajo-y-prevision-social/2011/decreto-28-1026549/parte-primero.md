@@ -1,0 +1,2 @@
+Artículo primero: Objetivo del Programa:
+El Programa de Formación en el Puesto de Trabajo, en adelante el "Programa", tiene como objetivo generar acciones para facilitar la inserción laboral de las personas desempleadas, a través del desarrollo de iniciativas de capacitación destinadas a incrementar sus oportunidades para acceder al mercado del trabajo, mediante su contratación en las empresas que accedan al Programa, de acuerdo a la línea de acción que más adelante se detalla.
