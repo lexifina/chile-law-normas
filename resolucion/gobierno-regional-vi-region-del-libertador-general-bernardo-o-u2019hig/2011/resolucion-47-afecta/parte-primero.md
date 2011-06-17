@@ -1,0 +1,1 @@
+PRIMERO: DERÓGASE EL PLAN REGULADOR COMUNAL DE CHIMBARONGO aprobado por la Resolución N° 26 de fecha 03 de Noviembre de 1990 del Ministerio de Vivienda y Urbanismo de la Región del Libertador Bernardo O'Higgins , publicado en el Diario Oficial con fecha 08 de Octubre de 1991.
