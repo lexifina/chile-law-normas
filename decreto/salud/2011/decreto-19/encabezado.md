@@ -1,0 +1,3 @@
+REGULARIZA ACEPTACIÓN DE RENUNCIA VOLUNTARIA DE DON RAÚL HENRY ROMERO LAMAS AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA REGIÓN DE TARAPACÁ
+Núm. 19.- Santiago, 5 de mayo de 2011.- Visto: Renuncia voluntaria presentada por D. Raúl Henry Romero Lamas al cargo de Secretario Regional Ministerial de Salud de la Región de Tarapacá; lo dispuesto en el Art. 148º del DFL 29/2004, que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
