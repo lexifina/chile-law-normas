@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del día 1 de abril de 2011, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de la Araucanía, de la Planta Directivos del Ministerio Secretaría General de Gobierno, Grado 6 de la EUS, a don Juan Carlos Fernández Ibarra, RUT Nº 13.112.475-9.
+2. Por razones de buen servicio, la persona antes indicada deberá asumir sus funciones antes de la total tramitación del presente decreto.
