@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernmental de Desarrollo Corporación para la Producción Sustentable del Entorno Construido", que podrá usar también el nombre de "O.N.G. Reconstruye", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testitmonio el instrumento protocolizado bajo el Nº 1.615, con fecha 6 de septiembre de 2010, en la Notaría de Santiago, de don Alberto Mozó Aguilar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
