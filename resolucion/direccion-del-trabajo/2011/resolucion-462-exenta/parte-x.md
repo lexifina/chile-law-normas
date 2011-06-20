@@ -1,0 +1,3 @@
+1. Modifíquese la resolución exenta Nº 49, de 18 de enero de 2007 , de la Sra. Directora del Trabajo, de la época, en el único sentido de precisar que los Certificados de Cumplimiento Laboral y Previsional Ley de Subcontratación, solicitados mediante modalidad electrónica (vía internet), serán gratuitos, manteniendo la citada resolución exenta su vigencia en todo lo no modificado por este acto administrativo;
+2. Autorícese a contar de la fecha de la presente resolución exenta, la gratuidad de los certificados solicitados mediante modalidad electrónica (vía internet), señalados precedentemente;
+3. Publíquese la presente resolución exenta en el Diario Oficial, de conformidad a lo dispuesto en el Art. 48, de la ley Nº 19.880.
