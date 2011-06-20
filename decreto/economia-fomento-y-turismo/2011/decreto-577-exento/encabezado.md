@@ -1,0 +1,3 @@
+DESIGNA A DON FERNANDO CLARO VALDÉS REPRESENTANTE DEL MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO ANTE LA COMISIÓN DEL ARTÍCULO 4º DEL DECRETO LEY Nº 3.059, DE 1979
+Núm. 577 exento.- Santiago, 14 de junio de 2011.- Vistos: Lo dispuesto en el artículo 4º del decreto ley Nº 3.059, de 1979; en el número 21 del artículo primero del decreto Nº 19, de 2011, del Ministerio Secretaría General de la Presidencia; en el artículo 7.1.1.e) de la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en el oficio Nº 1.468, de 2011, del Ministerio de Transportes y Telecomunicaciones.
+Decreto:
