@@ -1,0 +1,4 @@
+LLAMA A POSTULACIÓN NACIONAL AL PRIMER LLAMADO 2011 DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL D.S. N° 1, DE 2011, EN SUS CLASES REGULADAS POR EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES; TÍTULO II, DEL SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO EN CADA TÍTULO Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 15 de junio de 2011.- Hoy se resolvió lo que sigue:
+Núm. 3.563.- Visto: El D.S. N° 1 (V. y U.), de 2011, que regula el Sistema Integrado de Subsidio Habitacional; la resolución exenta N° 8.816, de fecha 31 de diciembre de 2010 y sus modificaciones; la resolución exenta N° 843, de fecha 6 de abril de 1995, publicada en el Diario Oficial del 19 de abril de 1995, y sus modificaciones; la resolución exenta Nº 1.366, de fecha 12 de junio de 2001, publicada en el Diario Oficial del 28 de junio de 2001, y sus modificaciones, dicto la siguiente
+Resolución:
