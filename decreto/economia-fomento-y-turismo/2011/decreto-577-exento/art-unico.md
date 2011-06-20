@@ -1,0 +1,1 @@
+Artículo único: Desígnase como representante del Ministerio de Economía, Fomento y Turismo ante la Comisión creada por el artículo 4º del decreto ley Nº 3.059, de 1979 , a don Fernando Claro Valdés, RUT Nº 15.781.049-9, asesor de esta Secretaría de Estado.
