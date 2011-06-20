@@ -1,0 +1,3 @@
+Modifícase el decreto exento Nº 850 (V. y U.), de 2010, en el sentido de reemplazar el texto del punto 3.3. del considerando f) Nº 3º, por el siguiente:
+"3.3. Con una suma de dinero equivalente al valor de tasación del inmueble que efectúe Serviu la que será pagada directamente al propietario(a) y/ asignatario(a).
+Los propietarios de Villa Futuro, de la comuna de Chiguayante, que opten por esta alternativa podrán adquirir una vivienda mediante la aplicación del artículo 13, inciso 5º del DS Nº 1 (V. y U.), de 2011, con un monto máximo de subsidio de hasta 220 Unidades de Fomento, el que deberá ser aplicado dentro del plazo de 18 meses a contar de la fecha de suscripción de la respectiva escritura de transacción extrajudicial.".
