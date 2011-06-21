@@ -1,4 +1,4 @@
-Artículo único. Las concesiones otorgadas con plazo indefinido se mantendrán vigentes con ese carácter.
+Artículo 1º. Las concesiones otorgadas con plazo indefinido se mantendrán vigentes con ese carácter.
 Las concesiones de radiodifusión sonora otorgadas bajo el amparo del decreto con fuerza de ley Nº 4, de 29 de julio de 1959, cuyo plazo de duración se hubiere extinguido antes del 20 de enero de 1994, se entenderán automáticamente renovadas hasta el 20 de enero de 2004.
 Las concesiones de radiodifusión sonora vigentes al 20 de enero de 1994 se renovarán automáticamente, por el solo ministerio de la ley y sin necesidad de declaración alguna, a partir de su vencimiento, por el lapso que les falte para completar diez años contado desde el 20 de enero de 1994.
 Las personas naturales que sean titulares de concesiones y que decidan transferirlas a una persona jurídica existente de la cual forman parte o que constituyan especialmente para este efecto, no requerirán de autorización previa alguna para ello debiendo cumplir las demás exigencias previstas en el artículo 6º.
