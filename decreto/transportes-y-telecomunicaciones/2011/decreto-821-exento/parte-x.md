@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra e) de los Vistos, otorgada a la empresa VTR Globalcom S.A., RUT N° 78.452.650-K, con domicilio en Reyes Lavalle N°3340, piso 9, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para cambiar los plazos de inicio y término de obras, e inicio de servicio de un (1) radioenlace, autorizado mediante decreto exento Nº 111, de 2010, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+2. Los plazos máximos se indican a continuación:
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
