@@ -1,0 +1,4 @@
+1º Prohíbese a contar del 11 de junio de 2011, la circulación de vehículos de carga y sus combinaciones de más de tres ejes por el puente Itata, ubicado entre las comunas de Coelemu y Trehuaco, Provincia de Ñuble, Región del Biobío, hasta que culmine la reparación del mismo.
+La prohibición anterior no se aplicará a los señalados vehículos que se encontraren circulando vacíos.
+2º La Dirección Regional de Vialidad Región del Biobío determinará la instalación y mantención de la señalización de tránsito y demás dispositivos requeridos para indicar a los usuarios del puente Itata los trabajos en ejecución y los correspondientes desvíos de tránsito, los cuales deberán ajustarse a la normativa aplicable al efecto.
+3º El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, inspectores fiscales y municipales.
