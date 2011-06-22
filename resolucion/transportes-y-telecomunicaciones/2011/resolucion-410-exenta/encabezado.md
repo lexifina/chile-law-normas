@@ -1,0 +1,6 @@
+ESTABLECE RED VIAL BÁSICA PARA LA COMUNA DE VALDIVIA Y DEJA SIN EFECTO RESOLUCIÓN Nº 1.052 EXENTA, DE 1987, DE LA SECRETARÍA REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE LOS LAGOS
+Núm. 410 exenta.- Valdivia, 2 de junio de 2011.- Visto: El decreto supremo Nº 83, de 1985, del Ministerio de Transportes y Telecomunicaciones, la resolución exenta Nº 1.052, de 28 de diciembre de 1987, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos y el oficio ord. Nº 343, de 17 de febrero de 2011, de la I. Municipalidad de Valdivia.
+Considerando:
+1. Que mediante resolución exenta Nº 1.052, de 1987, mencionada en el Visto, se estableció la Red Vial Básica para la ciudad de Valdivia, de conformidad con lo dispuesto en el decreto supremo Nº 83, de 1985, del Ministerio de Transportes y Telecomunicaciones.
+2. Que la comuna de Valdivia ha experimentado un sostenido crecimiento territorial, poblacional y vehicular, lo que ha determinado que la Red Vial vigente sea insuficiente al no incorporar vías de importancia de la ciudad, por lo que se hace necesario establecer una nueva Red Vial Básica, que esté acorde con dicho crecimiento.
+Resuelvo:
