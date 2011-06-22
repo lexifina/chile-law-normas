@@ -1,0 +1,1 @@
+1.- Acéptase a contar del 9 de mayo del año 2011 la renuncia voluntaria presentada por doña María Isabel Coeymans Zabala, RUN Nº 13.549.637-5, al cargo de Secretaria Regional Ministerial de Justicia de la Región del Libertador General Bernardo O'Higgins, Directivo, Grado 4º de la EUS, de la Secretaría y Administración General del Ministerio de Justicia.
