@@ -1,4 +1,0 @@
-MODIFICA DECRETO Nº 227, DE 1987
-Núm. 148.- Santiago, 19 de agosto de 2003.- Visto: Lo dispuesto en el artículo 5º del D.L. Nº 1.224, de 1975; los decretos supremos Nº 515, de 1977, y Nº 227, de 1987, ambos del Ministerio de Economía, Fomento y Reconstrucción, y en el artículo 32 Nº 8 de la Constitución Política de la República de Chile.
-Considerando: Que es conveniente actualizar el Reglamento sobre Clasificación, Calificación y Registro de Establecimientos que Presten el Servicio de Alojamiento Turístico, mediante la incorporación de las clases, criterios y definiciones pertinentes contenidas en la NCh 2760 Of. 2003, de "Clasificación y Terminología de Establecimientos de Alojamiento Turístico", aprobada por el Instituto Nacional de Normalización y declarada Norma Oficial de la República de Chile, por resolución exenta Nº 92, de 2003, de la Subsecretaría de Economía, Fomento y Reconstrucción,
-Decreto:
