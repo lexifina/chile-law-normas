@@ -1,0 +1,1 @@
+Artículo segundo: A contar de la entrada en vigencia del presente Reglamento, deróganse los decretos supremos Nº 227, de 1987 , Nº 701, de 1992 , y Nº 148, de 2003 , y los numerales 16, 17 y 18 del artículo 3º del decreto supremo Nº 515, de 1977 , todos del Ministerio de Economía, Fomento y Reconstrucción.
