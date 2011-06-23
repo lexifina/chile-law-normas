@@ -1,0 +1,10 @@
+REGLAMENTO QUE REGULA EL PROGRAMA DE VIVIENDAS PROTEGIDAS PARA ADULTOS MAYORES
+Santiago, 5 de mayo de 2011.- Hoy se decretó lo que sigue:
+Núm. 49.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; la glosa Nº 9 asociada a la partida 21-08-01-24-03-716 de la ley Nº 20.481, de Presupuestos del Sector Público para el año 2011; del Ministerio de Planificación y Cooperación; ley Nº 19.828 ; decreto supremo Nº 62, de 2003 del Ministerio de Vivienda y Urbanismo y la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+Considerando:
+1. La necesidad de generar acciones que permitan otorgar servicios de atención al adulto mayor.
+2. Que la ley de presupuestos del sector público para el año 2011 ha contemplado la existencia del Fondo Servicios de Atención al Adulto Mayor, a través del Ministerio de Planificación, específicamente en la partida del Servicio Nacional del Adulto Mayor.
+3. Que el Fondo Servicios de Atención al Adulto Mayor, forma parte del convenio establecido entre el Ministerio de Vivienda y Urbanismo y el Servicio Nacional del Adulto Mayor, aprobado por resolución exenta del Servicio Nº 1.368 de 4 de julio de 2007 y resolución exenta del Ministerio de Vivienda y Urbanismo Nº 3.419 de 27 de junio de 2007.
+4. Que el Título IV del decreto Nº 62 de 1984, del Ministerio de la Vivienda y Urbanismo, establece disposiciones especiales respecto de los postulantes adultos mayores, disponiendo la posibilidad que los Servicios de Vivienda y Urbanismo, puedan entregar las viviendas señaladas en ese Título, al Servicio Nacional del Adulto Mayor, a través de contratos de comodato.
+5. Que la ley Nº 20.481, de Presupuestos del sector público para el año 2011, dispone recursos para un programa denominado "Fondo Servicios de Atención al Adulto Mayor", cuya glosa incluye recursos para el "Programa de Viviendas Protegidas para Adultos Mayores" a través de 3 líneas de acción, Stock de Viviendas, Condominios de Viviendas Tuteladas y Establecimientos de Larga Estadía para Adultos Mayores.
+Decreto:
