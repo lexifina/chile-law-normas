@@ -49,8 +49,7 @@ Metropolitana.
 transmisora : Cerro Orocoipo s/n,
 comuna de Requínoa, VI
 y sistema radiante. Región.
-- Coordenadas geográficas : 34°13'20" Latitud Sur.
-70°43'19" Longitud Oeste.
+- Coordenadas Geográficas: 34°13'07,3" Latitud Sur; 70°43'45,5" Longitud Oeste. Datum PSAD 56.
 4. Los plazos de inicio y término de obras, de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5. El presente decreto de otorgamiento deberá publicarse en el Diario Oficial, dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
 6. La concesionaria no podrá iniciar servicios sin que sus obras e instalaciones hayan sido previamente autorizadas por la Subsecretaría. Para tales efectos, la concesionaria deberá solicitar por escrito la recepción de sus obras e instalaciones, la que se otorgará al comprobarse que éstas se encuentran correctamente ejecutadas y que corresponden al respectivo proyecto técnico aprobado.
