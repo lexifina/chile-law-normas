@@ -1,2 +1,0 @@
-APRUEBA EL REGLAMENTO DE CLASIFICACION, CALIFICACION Y REGISTRO DE ESTABLECIMIENTOS QUE PRESTEN SERVICIOS DE ALOJAMIENTO TURISTICO; DEROGA EL DECRETO N° 103, DE 1986 Núm. 227.- Santiago, 7 de Agosto de 1987.- Visto: El artículo 32 N° 8 de la Constitución Política del Estado y el artículo 5° N° 14 del decreto ley 1.224, de 1975 Decreto:
-Apruébase el siguiente Reglamento de Clasificación, Calificación y Registro de Hoteles, Moteles y Apart-Hoteles turísticos.
