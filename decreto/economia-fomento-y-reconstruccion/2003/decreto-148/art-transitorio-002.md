@@ -1,1 +1,0 @@
-Artículo 2º: Los establecimientos correspondientes a clases, cuyos reglamentos de requisitos específicos de calificación no se encontraren dictados a la fecha de entrada en vigencia de este decreto, serán registrados y estarán obligados a usar y exhibir sólo su clase hasta la dictación del reglamento correspondiente.
