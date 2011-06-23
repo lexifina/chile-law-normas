@@ -1,0 +1,1 @@
+Primero: Prorrógase por nueve meses, o hasta la fecha de entrada en vigencia del nuevo Plan Regulador Comunal, si fuere anterior a la de vencimiento de los nueve meses, la postergación de otorgamiento de permisos de edificación para los usos y destinos indicados y en el área señalada en el decreto alcaldicio Nº 980 de Coronel, D.O. de 21.03.2011.
