@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de no renovación, a contar del 1 de julio de 2011, de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular Sra. Waleska Rodríguez Quiroz, RUT Nº 13.090.160-3, no ejerce la actividad en el local de Avda. Apoquindo Nº 7248, local 7, para la cual le fue otorgada la patente:
+Rol Nº 401336-0 Expendio de Cerveza
+2. El departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del Rol respectivo la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la Ley Nº 19.880, Ley de Bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado.
