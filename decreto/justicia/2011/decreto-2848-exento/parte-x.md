@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación CpueD", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de noviembre de 2010 y 30 de marzo de 2011, otorgadas ante los Notarios Públicos de Santiago, don Julio García Encina, suplente del titular don Jaime Morandé Orrego, la primera, y don Jaime Morandé Orrego, la segunda.
