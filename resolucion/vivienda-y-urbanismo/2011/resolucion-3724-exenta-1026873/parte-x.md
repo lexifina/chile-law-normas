@@ -1,0 +1,2 @@
+1. Modifícase en la página 30 de la nómina de seleccionados inserta en el resuelvo 2 de la resolución exenta N° 5.953 (V. y U.), de 2010 , en el sentido de reemplazar en la fila correspondiente a don Arturo Antonio Torres Obando, Cédula de Identidad N° 10.743.936-6, de la Región de Los Lagos, en la casilla correspondiente a la comuna, la expresión "Castro" por "Queilén".
+2. Establécese que la resolución exenta N° 5.953 (V. y U.), de fecha 23 de septiembre de 2010, se mantendrá vigente en todo aquello que no ha sido modificada por la presente resolución.
