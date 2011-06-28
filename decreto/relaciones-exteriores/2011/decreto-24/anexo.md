@@ -36,3 +36,10 @@ Artículo 5
 2. Los documentos resultantes de las actividades desarrolladas en el contexto del presente instrumento serán de propiedad conjunta de las Partes. En caso de publicación de los mencionados documentos, deberán las Partes ser previa y formalmente consultadas y mencionadas en el documento objeto de publicación.
 Conforme con su original.- Alfonso Silva Navarro, Subsecretario de Relaciones Exteriores Subrogante.
 Santiago, 4 de mayo de 2011.
+Artículo 6
+1. El presente Memorándum de Entendimiento entrará en vigor a partir de la fecha de su firma y tendrá una duración de tres (3) años, y se renovará automáticamente, hasta el cumplimiento de su objeto, a menos que las Partes acuerden por escrito lo contrario.
+2. Las Partes podrán acordar modificaciones o enmiendas al presente Memorándum de Entendimiento. Tales enmiendas se efectuarán por escrito de común acuerdo entre las Partes y entrarán en vigor en la forma indicada en el numeral 1 de este Artículo.
+Artículo 7
+Las Partes decidirán de común acuerdo sobre la continuidad o el cese de las actividades que se encuentren en ejecución.
+Hecho en Bogotá, el 24 de noviembre de 2010, en dos ejemplares originales, en español.
+Por el Gobierno de la República de Chile. Por el Gobierno de la República de Colombia.
