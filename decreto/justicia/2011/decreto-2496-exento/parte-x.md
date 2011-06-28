@@ -1,0 +1,2 @@
+1.- Autorízase a la Superintendenta de Quiebras, doña Josefina Montenegro Araneda, para que haga uso del automóvil que se indica, para el desempeño de las funciones inherentes a su cargo:
+2.- Autorízase la circulación en los días sábados, domingos y festivos del vehículo asignado a la Superintendenta de Quiebras, exento de usar del distintivo que señala el artículo 3º del citado decreto ley Nº 799, de 1974, del Ministerio del Interior.
