@@ -1,0 +1,1 @@
+Derógase el decreto Nº79, de 2008, del Ministerío de Agricultura , que aprobó el Reglamento del Registro de Proveedores de Servicios de Fomento del Instituto de Desarrollo Agropecuario, a contar de la publicación del presente decreto en el Diario Oficial.
