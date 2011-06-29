@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Club Deportivo MX Las Condes", concedida por decreto supremo Nº 677, de 25 de mayo de 1992, del Ministerio de Justicia .
+2.- Pasen los bienes del "Club Deportivo MX Las Condes" a la "Federación de Motociclismo de Chile", según lo dispuesto en el artículo cuadragésimo quinto de los estatutos sociales.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
