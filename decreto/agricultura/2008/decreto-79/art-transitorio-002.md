@@ -1,1 +1,0 @@
-Artículo 2.- A partir de la fecha de entrada en vigencia se entenderá derogada la resolución exenta Nº113, del 7 de marzo de 2003, de la Dirección Nacional de INDAP que crea el Directorio de Operadores y sus modificaciones.
