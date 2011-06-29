@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Tratándose de establecimientos educacionales que impartan exclusivamente educación parvularia, el Ministerio de Educación podrá encomendar a otros organismos públicos relacionados o dependientes del mismo, la certificación del cumplimiento de los requisitos señalados en este reglamento.
