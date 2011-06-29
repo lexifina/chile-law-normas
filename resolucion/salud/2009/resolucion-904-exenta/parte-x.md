@@ -17,10 +17,12 @@ Lucky Stricke
 Málaga
 Malboro
 Muriel
+Next
 News
 Pacific
 Palermo
 Pall Mall
+Parliament
 Phillip Morris
 Rabi Ho
 Rabi Professional
@@ -31,10 +33,10 @@ Winston
 Yves Saint Laurent.
 2º Ordenar a los fabricantes o importadores de los productos señalados en el punto anterior que deberán dar cumplimiento a la advertencia sanitaria y la información respecto a los componentes del producto, todo ello en conformidad con el decreto supremo Nº69 de 2008 del Ministerio de Salud o los sucesivos decretos supremos dictados en virtud del artículo 6º de la ley 19.419.
 3º Requerir de los fabricantes o importadores de los productos señalados en el punto Nº1 de la presente resolución que deberán hacer llegar al Ministerio de Salud, a más tardar el día 30 de diciembre de cada año, la siguiente información:
-• Listado de sustancias utilizadas o agregadas durante el proceso de elaboración de cada producto.
-• Copia gráfica del etiquetado del producto.
-• Documentación que contenga las mediciones de la información no autorizada por el Ministerio de Salud, la cual haya sido incorporada en el envoltorio o etiqueta. Este certificado deberá incluir el método de medición utilizado, referencias de mediciones por volumen o peso, de las mediciones, etc.
-• Una muestra de cada formato de venta de cada una de las marcas que solicitan ser autorizadas para su comercialización.
+. Listado de sustancias utilizadas o agregadas durante el proceso de elaboración de cada producto.
+. Copia gráfica del etiquetado del producto.
+. Documentación que contenga las mediciones de la información no autorizada por el Ministerio de Salud, la cual haya sido incorporada en el envoltorio o etiqueta. Este certificado deberá incluir el método de medición utilizado, referencias de mediciones por volumen o peso, de las mediciones, etc.
+. Una muestra de cada formato de venta de cada una de las marcas que solicitan ser autorizadas para su comercialización.
 4º Las marcas que soliciten ser incorporadas en la resolución de comercialización deberán presentar antes del 30 de marzo de cada año a lo menos la siguiente información:
 - Nombre del producto.
 - Identificación del Importador: Nombre, RUT, domicilio.
@@ -50,4 +52,4 @@ Yves Saint Laurent.
 5º La presente resolución que autoriza la comercialización no puede ser utilizada con fines publicitarios ni puede significar que el Ministerio de Salud califique dichos productos como menos dañinos que otros de su especie.
 6º En caso de no dar cumplimiento en tiempo y forma con la solicitud señalada en los puntos Nos 3 y 4, la marca será eliminada de la Resolución de Comercialización vigente o no incluida en ella, según corresponda.
 7º Remitir copia de la presente resolución a los fabricantes o importadores de las marcas individualizadas en el punto Nº1 de la misma.
-8º Dejar sin efecto l a resolución exenta Nº517 de 2009, publicada en el Diario Oficial el 25 de julio de 2009.
+8º Dejar sin efecto la resolución exenta Nº517 de 2009, publicada en el Diario Oficial el 25 de julio de 2009.
