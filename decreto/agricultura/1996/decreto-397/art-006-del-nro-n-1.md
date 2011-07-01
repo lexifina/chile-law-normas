@@ -1,2 +1,0 @@
-Artículo 6º.- Tratándose de proyectos que tengan por objeto completar, ampliar o rehabilitar obras ejecutadas con anterioridad al concurso al cual postulan, la información señalada en la letra h) del artículo 4º de este reglamento deberá referirse sólo a la parte o sección que falte por ejecutar.
-Se exceptúan de lo dispuesto en este artículo las obras ejecutadas de conformidad a los artículos 19 y 20 de este reglamento.
