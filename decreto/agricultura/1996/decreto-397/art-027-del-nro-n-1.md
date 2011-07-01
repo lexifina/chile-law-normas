@@ -1,1 +1,0 @@
-Artículo 27.- El profesional responsable de un proyecto que fuere sancionado administrativamente por la Comisión, de acuerdo con el inciso final del artículo 13 de la ley, podrá reclamar de esta medida ante la Contraloría General de la República, dentro del plazo que ella señale, contados desde la notificación de la sanción.

@@ -1,8 +1,0 @@
-Artículo 7º.- Los proyectos de rehabilitación de obras de riego o de drenaje deberán contener además de la información indicada en los artículos 4º y 5º de este reglamento, un informe técnico que describa en forma detallada las deficiencias que presenta la obra y la superficie equivalente de nuevo riego o de drenaje afectada.
-Este informe deberá considerar las siguientes situaciones para valorizar la variable superficie a que se refiere el artículo 5º de la ley:
-a) Si la obra se encuentra en operación se indicará el nivel deriesgo de colapso de ella o de una de sus partes y se modificará la superficie equivalente de nuevo riego o de drenaje afectada, multiplicándola por el factor correspondiente a su nivel de riesgo que se obtendrá del cuadro siguiente:
-Nivel de Riesgo Factor de Equivalencia
-Alto 0,8
-Medio 0,5
-Bajo 0,3
-b) Si la obra o una parte de ella se encuentra fuera de servicio como consecuencia de una falla ya producida, se considerará la totalidad de la superficie equivalente de nuevo riego o de drenaje afectada. c) Tratándose de rehabilitación de obras de captación de aguas subterráneas o del traslado de una captación existente a otra perforación, que modifiquen el caudal establecido en la resolución de la Dirección General de Aguas que autorizó el derecho de aprovechamiento, se aplicará, para el cálculo de la superficie equivalente de nuevo riego, lo establecido en inciso 3º de la letra a) del artículo 13 de este reglamento. En el caso que el proyecto no implique modificación de dicho caudal, se deberá adjuntar al proyecto, fotocopia autorizadade la resolución de la Dirección General de Aguas precedentemente mencionada.
