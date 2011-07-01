@@ -1,0 +1,1 @@
+Por la presente se ha modificado la resolución exenta Nº 4.079, de 1999, del Ministerio de Educación , que aprobó plan y programas especiales de estudio para 1er. año de Educación Media, al Colegio Verbo Divino, comuna de Las Condes, de Santiago, Región Metropolitana.
