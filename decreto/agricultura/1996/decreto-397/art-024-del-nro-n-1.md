@@ -1,3 +1,0 @@
-Artículo 24.- Si el proyecto consulta la adquisición e instalación de equipos y elementos de riego mecánico, la recepción definitiva del mismo requerirá, además de lo establecido en el artículo anterior, que el beneficiario presente la siguiente documentación:
-a) Facturas de compra a nombre del beneficiario, en las cuales se detalle con precisión los equipos y elementos adquiridos, cancelados por el vendedor, y
-b) Certificado de algunos de los Servicios a quienes la Comisión encomiende esta función, en conformidad con el artículo 8º de la ley, que acredite que se trata de un equipo nuevo, que existe correspondencia entre el detalle de la factura y la maquinaria adquirida y que se ha fijado en el equipo o elemento las señales de identificación que determine la Comisión.
