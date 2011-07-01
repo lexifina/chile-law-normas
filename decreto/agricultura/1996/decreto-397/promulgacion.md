@@ -1,2 +1,0 @@
-Anótese, tómese razón y publíquese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Carlos Mladinich Alonso, Ministro de Agricultura.- Eduardo Aninat Ureta, Ministro de Hacienda.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Ricardo Lagos Escobar, Ministro de Obras Públicas.- Roberto Pizarro Hofer, Ministro de Planificación y Cooperación.
-Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Jean Jacques Duhart Saurel, Subsecretario de Agricultura.
