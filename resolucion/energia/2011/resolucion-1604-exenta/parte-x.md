@@ -1,0 +1,8 @@
+1º Autorízase a Dictuc S.A., RUT 96.691.330-4, representada legalmente por el Sr. Felipe Bahamondes Cid, RUT: 10.284.889-6, ubicada en avenida Vicuña Mackenna Nº 4860, comuna de Macul, Región Metropolitana, como Laboratorio de Ensayos de aisladores sísmicos para estanques de almacenamiento de GNL, utilizados en Plantas de GNL, como se señala en el Considerando 1º de la presente resolución, pudiendo con ello otorgar los correspondientes Informes de Ensayos.
+2º El profesional habilitado para realizar los ensayos de los aisladores sísmicos para estanques de almacenamiento de GNL, es el siguiente:
+. Gerardo Hermosilla, RUT: 15.255.814-7.
+3º El profesional habilitado para firmar los Informes de Ensayos correspondientes, y que cumple con los requisitos establecidos en la normativa legal vigente, es el siguiente:
+. Carlos Arriagada Vallejos, RUT: 15.474.773-7.
+4º La presente autorización sólo será válida para ejercer con la infraestructura física y humana evaluada por esta Superintendencia, y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente resolución exenta.
+5º El procedimiento de los ensayos de aisladores sísmicos se deberá efectuar de acuerdo a lo indicado en el protocolo "Quality Control and Prototype Test", código ID: 10-049-PR-03-R3, según lo indicado en el ingreso OP Nº 11111, de fecha 09.05.2011 y de acuerdo a lo indicado en el ingreso OP Nº 14038, de fecha 30.05.2011.
+6º La presente resolución entrará en vigencia a partir de la fecha de publicación en el Diario Oficial.
