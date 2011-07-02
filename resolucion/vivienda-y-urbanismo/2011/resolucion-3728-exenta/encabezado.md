@@ -1,0 +1,14 @@
+MODIFICA RESOLUCIONES EXENTAS N° 8.783, 8.786, 8.798 Y 106, TODAS DE VIVIENDA Y URBANISMO, DEL AÑO 2010, QUE APRUEBAN SELECCIÓN DE PROYECTOS PARA LLAMADO EN CONDICIONES ESPECIALES DE PROYECTOS DE CONSTRUCCIÓN DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA EN SU CAPÍTULO PRIMERO DEL AÑO 2010
+Santiago, 22 de junio de 2011.- Hoy se resolvió lo que sigue:
+Núm. 3.728 exenta.- Visto:
+a) El D.S. N° 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+b) La resolución exenta N° 8.783, de fecha 30 de diciembre de 2010 (V. y U.), que aprueba selección de proyectos para llamado en condiciones especiales de proyectos de construcción del programa regulado por el D.S. N° 174 (V. y U.), de 2005;
+c) La resolución exenta N° 8.786, de fecha 30 de diciembre de 2010 (V. y U.), que aprueba selección de proyectos para llamado en condiciones especiales de proyectos de construcción del programa regulado por el D.S. N° 174 (V. y U.), de 2005;
+d) La resolución exenta N° 8.798, de fecha 31 de diciembre de 2010 (V. y U.), que aprueba selección de proyectos para llamado en condiciones especiales de proyectos de construcción del programa regulado por el D.S. N° 174 (V. y U.), de 2005;
+e) La resolución exenta N° 0106, de fecha 6 de enero de 2011 (V. y U.), que aprueba selección de proyectos para llamado en condiciones especiales de proyectos de construcción del programa regulado por el D.S. N° 174 (V. y U.), de 2005;
+f) El oficio N° 719, de fecha 30 de marzo de 2011, del Director del SERVIU de la Región de La Araucanía, mediante el cual solicita modificar las Resoluciones que seleccionaron 45 proyectos del llamado en condiciones especiales del programa Fondo Solidario de Vivienda, durante el año 2010, debido a que el subsidio Diferenciado a la Localización para Habilitación no da cuenta del presupuesto requerido para la ejecución de las obras respectivas;
+g) El correo electrónico, de fecha 18 de abril de 2011, del Coordinador de Evaluación de Proyectos Habitacionales del SERVIU de la Región de La Araucanía, mediante el cual informa del error cometido por la EGIS, al no ingresar en la plataforma computacional Sistema RUKAN el monto del subsidio de Localización para Habilitación correspondiente a 45 proyectos seleccionados mediante las resoluciones citadas en los Visto b), c), d) y e) de la presente resolución, y
+Considerando:
+Que existe un error que debe ser corregido en los montos correspondientes al subsidio Diferenciado a la Localización para la Habilitación, de los 45 proyectos que fueron seleccionados en las resoluciones citadas en los Visto b), c), d) y e) precedentes.
+Que la corrección del error presente en las resoluciones citadas en los Visto b), c), d) y e) de la presente resolución implica aumentar los montos de las imputaciones de dichas resoluciones, dicto la siguiente
+Resolución:
