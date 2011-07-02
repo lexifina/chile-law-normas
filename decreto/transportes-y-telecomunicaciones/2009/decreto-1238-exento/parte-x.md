@@ -7,8 +7,8 @@ Estudio Principal
 70° 44' 31" Longitud Oeste.
 Estudio Alternativo y Planta Transmisora.
 - Dirección : Cerro Orocoipo s/n, Requínoa, VI Región.
-- Coordenadas Geográficas: 34° 13' 20" Latitud Sur;
-70° 43' 19" Longitud Oeste.
+- Coordenadas geográficas: 34°13'07,3" Latitud Sur; 70°43'45,5"
+Longitud Oeste. Datum PSAD 56.
 Sistema Radiante:
 - Polarización : Vertical.
 - Tipo de antena : Yagi 2 elementos, con tilt eléctrico
