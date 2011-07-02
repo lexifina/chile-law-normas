@@ -1,0 +1,3 @@
+1.- Modifícase la resolución exenta N° 698 (V. y U.), de 2010 , en el sentido de reemplazar en la nómina adjunta la comuna de Valdivia por la comuna de Los Lagos, respecto de 38 seleccionados del grupo Nueva Ilusión Los Lagos II, código 38170.
+2.- Publíquese, en un periódico de circulación regional, un aviso que indique el lugar y fecha en que será publicada la nueva nómina correspondiente al grupo Nueva Ilusión Los Lagos II, código 38170, de la Región de Los Ríos.
+3.- Establécese que la resolución exenta N° 698 (V. y U.), de 2011, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
