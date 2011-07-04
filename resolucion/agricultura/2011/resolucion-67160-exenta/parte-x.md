@@ -1,0 +1,2 @@
+Desígnase como receptor judicial para practicar permanentemente las actuaciones inherentes a ese cargo, en las causas que se tramitan ante los Juzgados de Policía Local en la Región del Biobío, en conformidad a las disposiciones del decreto ley Nº 2.974, de 1979, al funcionario:
+1. Guillermo Ramón Ferrada Barriga, cédula de identidad Nº 10.330.098-3, Grado 15º EUR, con desempeño en la Región del Biobío.
