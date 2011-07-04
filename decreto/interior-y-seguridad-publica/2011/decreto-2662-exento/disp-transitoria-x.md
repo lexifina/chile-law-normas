@@ -1,0 +1,1 @@
+Artículo transitorio: Los registros a que se alude en el nuevo artículo 6 bis, del decreto exento 1.226, de 2000, del Ministerio del Interior, iniciarán su funcionamiento en el plazo de 30 días contados desde la publicación del presente acto administrativo.
