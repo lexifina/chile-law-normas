@@ -1,0 +1,1 @@
+Artículo único: Delégase en el Subsecretario de Turismo la facultad de suscribir un Memorándum de Entendimiento entre el Ministerio de Turismo de Argentina y el Ministerio de Economía, Fomento y Turismo de la República de Chile, que establezca el compromiso para trabajar en conjunto en lo que respecta a la promoción turística de ambos países en el exterior.
