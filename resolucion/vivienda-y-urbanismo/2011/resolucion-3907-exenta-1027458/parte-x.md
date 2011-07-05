@@ -1,0 +1,1 @@
+1. Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento de Administración y Finanzas, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización de la Región de Valparaíso, con desempeño en la ciudad de Valparaíso, cuya convocatoria se publicó en el Diario Oficial de 15 de marzo de 2011.
