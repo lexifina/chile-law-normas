@@ -1,0 +1,1 @@
+Artículo primero.- Nómbrase a don Jaime Gabriel Salas Kurte, ingeniero politécnico militar, cédula nacional de identidad Nº 8.336.189-1, en el cargo de Director Ejecutivo de la Comisión Chilena de Energía Nuclear.
