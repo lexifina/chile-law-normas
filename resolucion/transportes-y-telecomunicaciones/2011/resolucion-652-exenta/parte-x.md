@@ -1,0 +1,4 @@
+1. Autorízase la inscripción de minibuses en el Registro Nacional de Servicios de Transporte de Pasajeros de Región de Los Lagos, única y exclusivamente para prestar servicios rurales en localidades aisladas dentro del Programa "Subsidios al Transporte Regional en Zonas Aisladas", Región de Los Lagos.
+2. Los minibuses cuya inscripción se autoriza por la presente resolución, deberán cumplir con las exigencias contenidas en el D.S. Nº212 de 1992, citado en el visto y demás normativa aplicable, tanto para su inscripción como durante la prestación del servicio.
+3. Cualquier incumplimiento en la prestación de estos servicios dará origen a alguna de las sanciones que se contemplan en el D.S. Nº 212 de 1992, citado en el Visto, previo el procedimiento administrativo allí reglamentado.
+4. Por razones impostergables de buen servicio la presente Resolución se hará efectiva sin esperar su total tramitación.
