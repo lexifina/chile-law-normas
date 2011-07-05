@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento de Operaciones Habitacionales, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización de la Región de Coquimbo, con desempeño en la ciudad de La Serena, cuya convocatoria se publicó en el Diario Oficial de 1 de abril de 2011.
