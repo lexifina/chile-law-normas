@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO SOBRE LA REVISIÓN SUSTANTIVA DEL ACUERDO ENTRE EL GOBIERNO DE LA REPÚBLICA DE CHILE, EL PROGRAMA DE LAS NACIONES UNIDAS PARA EL DESARROLLO Y EL FONDO FIDUCIARIO ESPAÑA-PNUD SOBRE EL PROYECTO: "JUVENTUD, EQUIDAD E INCLUSIÓN SOCIAL EN CHILE: HACIA LA CONSECUCIÓN DE LOS ODM"
+Núm. 25.- Santiago, 3 de febrero de 2011.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1, inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 29, 30 y 31 de diciembre de 2010 se suscribió, en Santiago, el acuerdo entre el Gobierno de la República de Chile, el Programa de las Naciones Unidas para el Desarrollo y el Fondo Fiduciario España-PNUD sobre la Revisión Sustantiva del Acuerdo relativo al Proyecto: "Juventud, Equidad e Inclusión Social en Chile: Hacia la consecución de los ODM" , adoptado entre las mismas Partes, el que fuera publicado en el Diario Oficial el 18 de noviembre de 2009.
+Que dicho acuerdo de Revisión fue adoptado en el marco del Acuerdo Básico sobre Asistencia Técnica, suscrito con las Naciones Unidas y diversas Agencias Especializadas de esa Organización, y del Acuerdo suscrito con el Fondo Especial de las Naciones Unidas sobre Asistencia del Fondo Especial, ambos publicados en el Diario Oficial de 24 de octubre de 1960.
+Decreto:
