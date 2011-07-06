@@ -1,0 +1,1 @@
+Artículo tercero: El gasto que irrogue al Ministerio de Educación el cumplimiento de lo ordenado por el presente acto administrativo, se imputará en la forma siguiente: 09.01.20.24.03.393 del Presupuesto de la Subsecretaría de Educación.
