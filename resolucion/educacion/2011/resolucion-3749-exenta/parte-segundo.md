@@ -1,0 +1,1 @@
+Artículo segundo: Transfiéranse a los sostenedores municipales de los establecimientos educacionales que se señalan los montos por concepto de Asignación Variable de Desempeño individual de los docentes que a continuación se individualizan, correspondiente a los meses de enero a diciembre de 2011.
