@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Los actuales negocios a que se refiere esta Ordenanza, y que cuenten con patente y/o permisos vigentes, deberán adecuarse a las nuevas disposiciones que ésta contempla, dentro de un plazo de sesenta (60) días, contado desde la fecha de su publicación. Si no lo hicieren, se procederá a la clausura de ellos, de acuerdo a las normas del artículo 15.
