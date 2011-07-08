@@ -1,0 +1,4 @@
+1) Deroga la resolución exenta N° 1.772, de fecha 14 de diciembre de 2010.
+2) Ordénase la supresión de los siguientes obstáculos erigidos en la zona de protección del aeropuerto Arturo Merino Benítez, de la comuna de Pudahuel, Región Metropolitana:
+Siete árboles de una altura promedio de 18 m. ubicados al costado poniente del camino público que corre paralelo a la pista 17R-35L, a 200 m. del eje de ésta, en terrenos de propiedad de la Sociedad Río Cautín S.A., representada por don Gonzalo Andrade, ambos domiciliados en Monseñor Sótero Sanz N° 267, Providencia, en aquella parte en que sobrepase la rasante establecida en el Plano de Protección PP-03-0.
+3) Fíjase el plazo de veinte días para la supresión del obstáculo señalado precedentemente, contado desde la publicación en el Diario Oficial de la presente resolución, bajo apercibimiento de procederse judicialmente en contra de los infractores.
