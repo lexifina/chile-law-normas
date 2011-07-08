@@ -14,7 +14,7 @@ Las zonas Miradores deberán disponer de espacios destinados a estacionamiento p
 Todas las actividades productivas señaladas en los Artículos 34 y 36 de la presente Ordenanza, deben incorporar áreas de estacionamientos dentro de sus predios o dentro del diseño de loteos, exclusivos para los requerimientos de sus actividades; para estacionamiento y maniobras de camiones, buses u otros.
 No serán exigibles las normas establecidas en las tablas anteriores para los siguientes casos:
 . Cuando el cambio de destino de todo o parte de un edificio haga exigible un número de estacionamientos inferior a 10.
-. En proyectos relacionados con Monumentos Nacionales, zonas típicas, inmuebles o zonas de conservación histórica, o que se emplacen al costado de vías de más de 100 años de antigüedad o de paseos peatonales; el Director de Obras Municipales podrá, previa solicitud fundada por parte del interesado, autorizar excepciones a las disposiciones de este Capítulo.
+. En proyectos relacionados con Monumentos Nacionales, zonas típicas, inmuebles o zonas de conservación histórica, o de paseos peatonales; el Director de Obras Municipales podrá, previa solicitud fundada por parte del interesado, autorizar excepciones a las disposiciones de este Capítulo.
 Para el diseño de los estacionamientos para automóviles se regirá por lo exigido en la Ordenanza General de Urbanismo y Construcciones, en la cual se establece lo siguiente:
 . Las dimensiones mínimas del módulo de estacionamiento serán de 2,50 m de ancho; 5,00 m de largo y 2,00 m de altura bajo las vigas o elementos horizontales.
 . El ancho mínimo de un acceso será de 3,00 m.
