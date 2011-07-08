@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Salón Teniente Hernán Merino Correa", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de julio y 22 de noviembre, ambas de 2010 otorgadas ante los Notarios Públicos de Santiago, don Gonzalo de la Cuadra Fabres, la primera, y doña María Viviana Figueroa Jiménez, suplente del titular, don Gonzalo de la Cuadra Fabres, la segunda.
