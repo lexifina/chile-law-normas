@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Emprende Bío Bío", que podrá usar también el nombre de "O.N.G. Emprende Bío Bío", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 989, con fecha 11 de junio de 2010, en la Notaría de Concepción, de don Ramón García Carrasco, bajo la suplencia de don Francisco Santibáñez Yáñez, y la escritura pública de fecha 27 de octubre de 2010, otorgada ante el Notario Público titular de la citada Notaría.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
