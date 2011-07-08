@@ -10,7 +10,7 @@ ARTICULO 1.0.4.- Todas aquellas materias atingentes al desarrollo urbano y terri
 ARTICULO 1.0.5.- Las disposiciones de los planes reguladores comunales y seccionales se mantendrán plenamente vigentes, en tanto no contravengan las del presente PRMC. En caso de contravención, las normas de este último, se entenderán automáticamente incorporadas a las de dichos instrumentos de planificación, como modificaciones.
 Los territorios que no dispongan de instrumentos de planificación urbana comunal serán regulados por lo establecido en este PRMC, en forma transitoria, mientras no se confeccionen los instrumentos locales que definan normas específicas para dichas áreas. Estas últimas reemplazarán automáticamente a aquellas definidas en el presente PRMC.
 ARTICULO 1.0.6.- Atendida la escala de los planos del PRMC, aludida en el artículo 1.0.1. de esta Ordenanza, los límites de las áreas y zonas que en ellos se establecen son referenciales y no representan, necesariamente, la forma y superficie real que comprenden. En caso de dudas deberá aplicarse lo indicado en el artículo 1.0.9 de la presente Ordenanza.
-Los planes reguladores comunales y seccionales podrán precisar y/o complementar lo dispuesto en este PRMC, en el sentido de detallar su zonificación, los usos de suelo y sus normas generales, pudiendo establecer las exigencias de urbanización y construcción propias de su ámbito. Dichas precisiones o complementaciones no podrán contravenir las disposiciones señaladas en este PRMC.
+Los planes reguladores comunales y seccionales podrán precisar y/o complementar lo dispuesto en este PRMC, en el sentido de detallar su zonificación, los usos de suelo y sus normas generales, pudiendo establecer las exigencias de urbanización y edificación propias de su ámbito. Dichas precisiones o complementaciones no podrán contravenir las disposiciones señaladas en este PRMC.
 ARTICULO 1.0.7.- Las modificaciones que se efectúen al presente PRMC se regirán por lo dispuesto en la Ley General de Urbanismo y Construcciones y su respectiva Ordenanza.
 ARTICULO 1.0.8.- De conformidad a la Ley General de Urbanismo y Construcciones, corresponde a las Direcciones de Obras Municipales que integran el Area de Planificación Metropolitana, definida en el artículo 2.0.1 de esta Ordenanza, en sus respectivos territorios, aplicar las normas y disposiciones establecidas en el presente PRMC.
 ARTICULO 1.0.9.- Cualquier duda en la aplicación del presente PRMC y su incidencia en los planes reguladores comunales y seccionales, será interpretada por la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío. Lo anterior es sin perjuicio de las facultades que tiene la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y la Contraloría General de la República.
@@ -61,7 +61,7 @@ ARTICULO 3.0.1.- El Area Urbana Consolidada, definida en el artículo 2.0.4. del
 . ZIP: Zona de Interés Patrimonial
 . ZTT: Zona de Terminal de Transporte
 ARTICULO 3.0.2.- Sin perjuicio de las normas definidas para cada zona, señaladas en el presente Título, el Area Urbana Consolidada se complementa, además, con las disposiciones establecidas en el Título VIII Normas Especiales de Aplicación General, de la presente Ordenanza.
-ARTICULO 3.0.3.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y construcción de las zonas que integran el Area Urbana Consolidada, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC.
+ARTICULO 3.0.3.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y edificación de las zonas que integran el Area Urbana Consolidada, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC.
 CAPITULO III. 1 ZONA HABITACIONAL MIXTA
 ARTICULO 3.1.1.- La Zona Habitacional Mixta, ZHM, corresponde a aquellas zonas urbanas consolidadas y/o reconocidas por los planes reguladores comunales vigentes, cuyo destino preferente es el habitacional mixto, es decir, vivienda con presencia de variado equipamiento complementario de nivel regional, intercomunal, y local, además de otros usos de suelo como el industrial de carácter inofensivo, que coexisten con el uso habitacional predominante.
 ARTICULO 3.1.2.- Las ZHM establecidas y graficadas en el plano PRMC-01, son las siguientes:
@@ -77,7 +77,7 @@ ZHM - 7 COSMITO - LA GREDA PENCO
 ZHM - 8 LAS CANCHAS TALCAHUANO
 ZHM - 9 TUMBES TALCAHUANO
 ZHM - 10 TALCAHUANO TALCAHUANO
-ZHM - 11 HUALPENCILLO TALCAHUANO
+ZHM - 11 HUALPENCILLO HUALPÉN
 ZHM - 12 CONCEPCION CONCEPCION
 ZHM - 13 EL MANZANO CONCEPCION
 ZHM - 14 VALLE NONGUEN CONCEPCION
@@ -135,7 +135,7 @@ ZI - 4 LIRQUEN 2 PENCO
 ZI - 5 PENCO 1 PENCO
 ZI - 6 PENCO 2 PENCO
 ZI - 7 ISLA ROCUANT TALCAHUANO
-ZI - 8 SAN VICENTE TALCAHUANO
+ZI - 8 SAN VICENTE HUALPÉN
 ZI - 9 HUERTOS OBREROS TALCAHUANO
 ZI - 10 CAM. LAS INDUSTRIAS TALCAHUANO
 ZI - 11 LOMAS COLORADAS SAN PEDRO DE LA
@@ -169,7 +169,7 @@ SIGLA NOMBRE DE LA ZONA COMUNA
 ZAB - 1 LIRQUEN PENCO
 ZAB - 2 ISLA ROCUANT TALCAHUANO
 ZAB - 3 CARRIEL NORTE TALCAHUANO
-ZAB - 4 PETROX SUR TALCAHUANO
+ZAB - 4 PETROX SUR HUALPÉN
 ZAB - 5 EL MANCO CORONEL
 ZAB - 6 PATAGUAL CORONEL
 ARTICULO 3.3.3 .- Los destinos permitidos en la ZAB son los siguientes:
@@ -207,12 +207,12 @@ CCE - 6 CENTRO DE PENCO PENCO
 CCE - 7 CENTRO DE COSMITO PENCO
 CCE - 8 CENTRO DE TALCAHUANO TALCAHUANO
 CCE - 9 CENTRO LAS SALINAS TALCAHUANO
-CCE - 10 CENTRO DE TALCAHUANO
+CCE - 10 CENTRO DE HUALPÉN
 HUALPENCILLO
 CCE - 11 CENTRO DE CONCEPCION CONCEPCION
 CCE - 12 CENTRO LORENZO ARENAS CONCEPCION
 CCE - 13 TREBOL FERBIO CONCEP.
-TALCAHUANO
+HUALPÉN
 CCE - 14 CENTRO DE SAN PEDRO SAN PEDRO DE LA
 PAZ
 CCE - 15 CENTRO DE BOCA SUR SAN PEDRO DE LA
@@ -236,7 +236,7 @@ ARTICULO 3.4.4.- Los destinos permitidos en los CCE son los siguientes:
 . Habitacional.
 . Equipamiento asociado a las actividades señaladas en el Artículo 3.4.1 de la presente Ordenanza.
 . Industrial: Sólo talleres inofensivos y molestos con impactos mitigados, asociados a la actividad comercial.
-ARTICULO 3.4.5.- Las Zonas de Equipamiento Metropolitano, ZEM, están constituidas por territorios o predios donde se emplazan instalaciones, construcciones o edificios, cuyo uso exclusivo corresponde a equipamientos de nivel metropolitano, es decir, aquellos cuyo ámbito de acción o área de influencia involucra a dos o más comunas.
+ARTICULO 3.4.5.- Las Zonas de Equipamiento Metropolitano, ZEM, están constituidas por territorios o predios donde se emplazan instalaciones, edificaciones o edificios, cuyo uso exclusivo corresponde a equipamientos de nivel metropolitano, es decir, aquellos cuyo ámbito de acción o área de influencia involucra a dos o más comunas.
 En las ZEM sólo se autorizarán construcciones complementarias a su uso.
 ARTICULO 3.4.6..- Las categorías de ZEM definidas en el PRMC son las siguientes:
 . ZEMC: Zona de Equipamiento Metropolitano de
@@ -253,7 +253,7 @@ Recreación
 Comercio y Servicios
 . ZEPM: Zona de Equipamiento de Parques
 Metropolitanos
-ARTICULO 3.4.7.- Sin perjuicio de las zonas ZEM identificadas en el artículo anterior, los nuevos equipamientos de nivel metropolitano se podrán localizar en todas aquellas zonas del Area de Planificación Metropolitana, donde el destino se permita, para lo cual, el Director de Obras Municipales exigirá que las condiciones de urbanización sean definidas mediante un proyecto específico que contenga planos, memoria explicativa, estudios técnicos, de impacto urbano y/o de riesgos cuando corresponda, y deberá contar, además, con informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, previo a la obtención del permiso municipal correspondiente.
+ARTICULO 3.4.7.- Sin perjuicio de las zonas ZEM identificadas en el artículo anterior, los nuevos equipamientos de nivel metropolitano se podrán localizar en todas aquellas zonas del Area de Planificación Metropolitana, donde el destino se permita, para lo cual, el Director de Obras Municipales exigirá que las condiciones de urbanización sean definidas mediante un proyecto específico que contenga planos, memoria explicativa, estudios técnicos, de impacto urbano y/o de riesgos cuando corresponda.
 Corresponderá a las Direcciones de Obras Municipales calificar el nivel metropolitano de estos proyectos, conforme al criterio establecido en el artículo 3.4.5. de la presente Ordenanza.
 ARTICULO 3.4.8.- La Zona de Equipamiento Metropolitano de Cementerio, ZEMC, será destinada exclusivamente a ese uso, y en ella sólo se autorizará la construcción de edificios que lo complementen.
 ARTICULO 3.4.9.- Las ZEMC establecidas y graficadas en el plano PRMC-01 son las siguientes:
@@ -325,16 +325,16 @@ ZEMU - 3 C. UNIVERSIDAD DEL CONCEPCION
 BIO BIO
 ZEMU - 4 C. UNIVERSIDAD SAN CONCEPCION
 SEBASTIAN
-ZEMU - 5 C. UNIVERSIDAD SANTA TALCAHUANO
+ZEMU - 5 C. UNIVERSIDAD SANTA HUALPÉN
 MARIA
-ARTICULO 3.4.19 .- Las normas de ocupación de suelo y construcción de la ZEMU serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+ARTICULO 3.4.19 .- Las normas de ocupación de suelo y edificación de la ZEMU serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
 ARTICULO 3.4.20.- Las Zonas de Equipamiento Metropolitano Recreacional, ZEMR, forman parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas, y corresponden a las áreas donde se concentran aquellas actividades de recreación, descanso y esparcimiento de la población. En ellas sólo se permitirán las construcciones complementarias a su uso.
 ARTICULO 3.4.21.- Las ZEMR establecidas y graficadas en el plano PRMC-01 son las siguientes:
 ZONA DE EQUIPAMIENTO RECREACIONAL
 SIGLA NOMBRE DE LA ZONA COMUNA
 ZEMR - 1 CENTRO TURISTICO EL TOME
 MORRO
-ZEMR - 2 CLUB HIPICO TALCAHUANO
+ZEMR - 2 CLUB HIPICO HUALPÉN
 ZEMR - 3 C. RECREACIONAL CONCEPCION
 NONGUEN
 ZEMR - 4 CLUB CAMPO BELLAVISTA CONCEPCION
@@ -342,7 +342,7 @@ ZEMR - 5 BALNEARIOS LAGUNA SAN PEDRO DE LA
 CHICA PAZ
 ZEMR - 6 BALNEARIOS LAG. LA CORONEL
 POSADA
-ARTICULO 3.4.22.- Los equipamientos recreacionales y sus instalaciones se regirán por las disposiciones legales y reglamentarias vigentes, sobre la materia. Sus normas de ocupación de suelo y construcción serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+ARTICULO 3.4.22.- Los equipamientos recreacionales y sus instalaciones se regirán por las disposiciones legales y reglamentarias vigentes, sobre la materia. Sus normas de ocupación de suelo y edificación serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza, y mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
 Sin perjuicio de lo anterior, en los terrenos que forman parte de la zona ZEMR-2 Club Hípico que enfrentan la Avda. Las Golondrinas se permitirá el destino habitacional y de equipamiento, siendo sus condiciones de subdivisión predial y edificación las indicadas en el artículo 3.1.6 para la zona ZHM, mientras no se actualice el plan regulador comunal.
 ARTICULO 3.4.23.- Las Zonas de Equipamiento Metropolitano de Comercio y Servicios, ZEMS, corresponden a las áreas donde se concentran principalmente actividades comerciales y de servicios que, por su trascendencia e impacto urbano, requieren ser reconocidas como zonas específicas.
 ARTICULO 3.4.24.- Las ZEMS establecidas y graficadas en el plano PRMC-01 son las siguientes:
@@ -351,7 +351,7 @@ SIGLA NOMBRE DE LA ZONA COMUNA
 ZEMS - 1 SECTOR ANDALIEN PENCO
 ZEMS - 2 SECTOR PALOMARES CONCEPCION
 ZEMS - 3 SECTOR EL MANZANO CONCEPCION
-ZEMS - 4 SECTOR AUTOPISTA TALCAHUANO
+ZEMS - 4 SECTOR AUTOPISTA HUALPÉN
 ZEMS - 5 SECTOR CARRIEL SUR THNO. - CONCEPCION
 ZEMS - 6 SECTOR CARRIEL TALCAHUANO
 ORIENTE
@@ -388,7 +388,7 @@ ZEPM - 7 PARQUE J. ALESSANDRI CORONEL
 ZEPM - 8 PARQUE DE LOTA LOTA
 ARTICULO 3.4.29.- Los destinos permitidos en las ZEPM son Area Verde y su equipamiento complementario, tales como comercio, culto, cultura, deportes, esparcimiento y turismo y servicios afines con la función de parque metropolitano.
 Los destinos permitidos en esta zona podrán ser precisados en los planes reguladores comunales y seccionales, pudiendo detallar, distribuir o localizar estos destinos al interior de la zona.
-ARTICULO 3.4.30.- Las normas de ocupación de suelo y construcción de la ZEPM serán definidas en los respectivos planes reguladores comunales o seccionales, debiendo cumplir con las normas de la Ordenanza General de Urbanismo y Construcciones, como asimismo, incorporar lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
+ARTICULO 3.4.30.- Las normas de ocupación de suelo y edificación de la ZEPM serán definidas en los respectivos planes reguladores comunales o seccionales, debiendo cumplir con las normas de la Ordenanza General de Urbanismo y Construcciones, como asimismo, incorporar lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente.
 CAPITULO III. 5 ZONA DE ASENTAMIENTOS COSTEROS
 ARTICULO 3.5.1.- La Zona de Asentamientos Costeros, ZAC, corresponde a los territorios costeros ocupados por caletas de pescadores que, por el grado de consolidación y proyecciones que presentan, es necesario reconocerlas en forma específica.
 ARTICULO 3.5.2.- Las ZAC establecidas y graficadas en el plano PRMC-01, son las siguientes:
@@ -404,8 +404,8 @@ ZAC - 7 CALETA Cº VERDE BAJO PENCO
 ZAC - 8 CALETA PLAYA NEGRA PENCO
 ZAC - 9 CALETA TUMBES TALCAHUANO
 ZAC - 10 CALETA EL MORRO TALCAHUANO
-ZAC - 11 CALETA LENGA TALCAHUANO
-ZAC - 12 CALETA CHOME TALCAHUANO
+ZAC - 11 CALETA LENGA HUALPÉN
+ZAC - 12 CALETA CHOME HUALPÉN
 ZAC - 13 CALETA BOCA SUR SAN PEDRO
 ZAC - 14 CALETA MAULE CORONEL
 ZAC - 15 CALETA LO ROJAS CORONEL
@@ -425,7 +425,7 @@ Los destinos permitidos en esta zona podrán ser precisados en los planes regula
 ARTICULO 3.5.4.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 100 m2.
 . Coeficiente máximo de ocupación de suelo = 0,8
-. Altura máxima de construcciones = 7 m.
+. Altura máxima de edificaciones = 7 m.
 . Sistema de agrupamiento = aislado,
 pareado y
 continuo.
@@ -454,7 +454,7 @@ En las zonas ZTBC-11 Lenga, ZTBC-12 Ramuntcho, ZTBC-13 Chome y ZTBC-14 Rocoto, s
 ARTICULO 3.6.4.- Las condiciones de ocupación de suelo para esta zona, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local, son las siguientes:
 . Subdivisión predial mínima = 200 m2
 . Coeficiente máximo de ocupación de suelo = 0,6
-. Altura máxima de construcciones = 20 m
+. Altura máxima de edificaciones = 20 m
 . Sistema de agrupamiento = aislado y
 pareado.
 En las zonas ZTBC-11 Lenga, ZTBC-12 Ramuntcho, ZTBC-13 Chome y ZTBC-14 Rocoto, la subdivisión predial mínima será de con 600 m2, el coeficiente máximo de ocupación de suelo será de 0,3 y la densidad habitacional bruta será Baja de acuerdo a lo indicado en el artículo 4.1.3 de la presente ordenanza.
@@ -482,7 +482,7 @@ RAFAEL
 ZIP - 2 SECTOR CARLOS MAHNS TOME
 ZIP - 3 SECTOR BELLAVISTA TOME
 ZIP - 4 FUERTE LA PLANCHADA PENCO
-ZIP - 5 CASA PEDRO DEL RIO TALCAHUANO
+ZIP - 5 CASA PEDRO DEL RIO HUALPÉN
 ZAÑARTU (MUSEO
 HUALPEN)
 ZIP - 6 CERRO LA VIRGEN CONCEPCION
@@ -495,7 +495,7 @@ JUANA
 ZIP-12 Ballenera Trinidad
 Macaya Hualpén
 ZIP-13 El Faro de Ramuntcho Hualpén
-ARTICULO 3.8.3.- La delimitación, zonificación detallada, normas de ocupación de suelo y de construcción de la ZIP serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente y con la autorización del Consejo de Monumentos Nacionales, cuando corresponda de acuerdo con la Ley Nº 17.288 sobre Monumentos Nacionales.
+ARTICULO 3.8.3.- La delimitación, zonificación detallada, normas de ocupación de suelo y de edificación de la ZIP serán definidas en los respectivos planes reguladores comunales o seccionales, incorporando lo señalado en el artículo 8.1.2 de la presente Ordenanza. Mientras estos planes no se elaboren o amplíen sus limites urbanos vigentes, los proyectos deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 precedente y con la autorización del Consejo de Monumentos Nacionales, cuando corresponda de acuerdo con la Ley Nº 17.288 sobre Monumentos Nacionales.
 Los destinos permitidos en la ZIP serán aquellos acordes con el carácter de la zona, en el sentido que no alteren su estado de conservación y permitan su realce y valoración.
 ARTICULO 3.8.4.- Las ZIP que estén declaradas o reconocidas por la Ley Nº 17.288 sobre Monumentos Nacionales, deberán, además de cumplir con las disposiciones de la presente Ordenanza, atenerse a lo establecido en dicha Ley.
 ARTICULO 3.8.5.- Los siguientes Monumentos Nacionales deberán ser incorporados en los respectivos planes reguladores comunales y/o seccionales, con objeto de reconocer y realzar su valor patrimonial:
@@ -549,13 +549,13 @@ Preferente
 . ZEP : Zona de Extensión en Pendiente
 . ZDC : Zona de Desarrollo Condicionado
 . ZEI : Zona de Extensión Industrial
-ARTICULO 4.0.2 .- La consolidación del Area de Extensión Urbana se producirá en la medida que ésta se incorpore al Area Urbana Consolidada, a través de la confección o modificación de los instrumentos de planificación territorial de nivel local, que establezca la zonificación detallada de los usos de suelo, su normativa específica de urbanización y construcción y demás condiciones acordes con las características del terreno. Las disposiciones de estos instrumentos deben ser concordantes con las normas establecidas en la presente Ordenanza y en la Ordenanza General de Urbanismo y Construcciones.
-ARTICULO 4.0.3.- Sin perjuicio de lo señalado en el artículo anterior, y mientras no se hayan elaborado o modificado los referidos instrumentos de planificación, las Direcciones de Obras Municipales otorgarán los permisos y/o aprobaciones, dando cumplimiento a las normas establecidas en la Ordenanza General de Urbanismo y Construcciones y en la presente Ordenanza. Para las subdivisiones, loteos y/o urbanizaciones, de todo tipo, se requerirá en forma previa un informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío, en el cual se fijarán las condiciones de urbanización.
+ARTICULO 4.0.2 .- La consolidación del Area de Extensión Urbana se producirá en la medida que ésta se incorpore al Area Urbana Consolidada, a través de la confección o modificación de los instrumentos de planificación territorial de nivel local, que establezca la zonificación detallada de los usos de suelo, su normativa específica de urbanización y edificación y demás condiciones acordes con las características del terreno. Las disposiciones de estos instrumentos deben ser concordantes con las normas establecidas en la presente Ordenanza y en la Ordenanza General de Urbanismo y Construcciones.
+ARTICULO 4.0.3.- Sin perjuicio de lo señalado en el artículo anterior, y mientras no se hayan elaborado o modificado los referidos instrumentos de planificación, las Direcciones de Obras Municipales otorgarán los permisos y/o aprobaciones, dando cumplimiento a las normas establecidas en la Ordenanza General de Urbanismo y Construcciones y en la presente Ordenanza.
 ARTICULO 4.0.4.- Los anteproyectos y proyectos de loteos y/o urbanizaciones, de todo tipo, que se localicen en el Area de Extensión Urbana deberán contemplar las obras de infraestructura, de habilitación y servicio del terreno, necesarias para su adecuada integración y saneamiento, en relación con la zona donde se emplacen. Estos proyectos deberán presentarse acompañados de planos, memoria explicativa, estudios técnicos, de impacto urbano y/o de riesgo cuando corresponda, necesarios para definir dichas obras.
 ARTICULO 4.0.5.- En los anteproyectos y proyectos de loteos y/o urbanizaciones, de todo tipo, cuya superficie sea igual o superior a 10 ha, mientras no se hayan elaborado o modificado los referidos instrumentos de planificación de nivel local, se deberá presentar además de lo exigido en el artículo anterior, un estudio de prefactibilidad urbana, referido a su inserción en la zona de extensión urbana en que se emplacen, de acuerdo a lo definido en el artículo 2.0.11 de la presente Ordenanza.
 ARTICULO 4.0.6.- Los proyectos de equipamiento de nivel metropolitano que se emplacen en el Area de Extensión Urbana deberán cumplir con las exigencias señaladas en el inciso primero del artículo 3.4.7 de la presente Ordenanza. Lo anterior es sin perjuicio de las condiciones establecidas en la Ordenanza General de Urbanismo y Construcciones.
 ARTICULO 4.0.7.- Sin perjuicio de las normas definidas para cada zona, señaladas en el presente Título, el Area de Extensión Urbana se complementa, además, con las disposiciones establecidas en el Título VIII Normas Especiales de Aplicación General, de la presente Ordenanza.
-ARTICULO 4.0.8.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y construcción de las zonas que integran el Area de Extensión Urbana, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC, de acuerdo con lo indicado en el artículo 4.0.2 precedente.
+ARTICULO 4.0.8.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y edificación de las zonas que integran el Area de Extensión Urbana, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC, de acuerdo con lo indicado en el artículo 4.0.2 precedente.
 CAPITULO IV. 1 ZONA DE EXTENSION HABITACIONAL MIXTA
 ARTICULO 4.1.1.- La Zona de Extensión Habitacional Mixta, ZEHM, corresponde a las áreas destinadas a absorber el crecimiento urbano metropolitano, con uso habitacional predominante y presencia de variado equipamiento complementario.
 ARTICULO 4.1.2.- Las ZEHM establecidas y graficadas en el plano PRMC-01, son las siguientes:
@@ -710,13 +710,13 @@ a) Subdivisión predial mínima en m2
 b) Coeficiente máximo de ocupación de suelo
 c) Coeficiente máximo de constructibilidad
 d) Sistema de agrupamiento
-1) No se permiten construcciones
+1) No se permiten edificaciones
 CAPITULO IV. 4 ZONA DE DESARROLLO CONDICIONADO
 ARTICULO 4.4.1.- La Zona de Desarrollo Condicionado, ZDC, corresponde a los territorios que por sus particulares características geomorfológicas, hidrológicas, de riesgos naturales, además de tamaño, emplazamiento, distancia, accesibilidad y carencia de infraestructura, requieren de condiciones especiales para su integración al Area Urbana Consolidada.
 ARTICULO 4.4.2.- Las ZDC establecidas y graficadas en el plano PRMC-01, son las siguientes:
 ZONA DE DESARROLLO CONDICIONADO
 SIGLA NOMBRE COMUNA DENSIDAD
-ZDC - 1 PEÑUELAS TALCAHUANO -
+ZDC - 1 PEÑUELAS HUALPÉN -
 ZDC - 2 LOS BUDES TALCAHUANO -
 ZDC - 3 LAS SALINAS TALCAHUANO MEDIA
 ZDC - 4 ANDALIEN 1 PENCO - ALTA
@@ -812,7 +812,7 @@ ARTICULO 5.0.1.- Las Areas de Protección y de Riesgo definidas en el Artículo 
 . ZD : Zona de Drenajes
 ARTICULO 5.0.2.- La ocupación de las Areas de Protección y de Riesgo se hará de acuerdo con el valor ambiental y grado de riesgo de cada una de sus zonas, respectivamente, lo que se justificará mediante estudios técnicos específicos.
 ARTICULO 5.0.3.- Sin perjuicio de las normas definidas para cada zona, señaladas en el presente Título, las Areas de Protección y de Riesgo se complementan, además, con las disposiciones establecidas en el Título VIII Normas Especiales de Aplicación General de la presente Ordenanza.
-ARTICULO 5.0.4.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y construcción de las zonas que integran las Areas de Protección y de Riesgo, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC.
+ARTICULO 5.0.4.- La zonificación en detalle de los usos de suelo y la normativa específica de urbanización y edificación de las zonas que integran las Areas de Protección y de Riesgo, será establecida en los respectivos planes reguladores comunales y/o seccionales, no pudiendo contravenir las disposiciones señaladas en este PRMC.
 CAPITULO V.1 ZONA DE VALOR NATURAL
 ARTICULO 5.1.1.- La Zona de Valor Natural, ZVN, forma parte del Sistema Metropolitano de Areas Verdes y Zonas Protegidas y es aquella que en razón de sus especiales características físicas, de paisaje, vegetación y valor ambiental, debe ser protegida y normada en forma especial.
 ARTICULO 5.1.2.- Las ZVN establecidas y graficadas en el plano PRMC-01, son las siguientes:
@@ -826,8 +826,8 @@ ZVN - 4 CERRO COSMITO PENCO CERRO ISLA
 ZVN - 5 CERRO CENTINELA TALCAHUANO CERRO ISLA
 ZVN - 6 ANDALIEN - ROCUANT TALCAHUANO MARISMA
 ZVN - 7 CERROS SAN MIGUEL TALCAHUANO CERRO ISLA
-ZVN - 8 HUALPEN TALCAHUANO SANTUARIO
-ZVN - 9 LAGUNA PRICE TALCAHUANO LAGUNA
+ZVN - 8 HUALPEN HUALPÉN SANTUARIO
+ZVN - 9 LAGUNA PRICE HUALPÉN LAGUNA
 ZVN - 10 LAS ROCAS CONCEP- B. NATIVO
 PENCO
 ZVN - 11 LO GALINDO CONCEPCION LAGUNA
@@ -873,10 +873,10 @@ ARTICULO 5.1.4.- En el caso de los acuíferos o fuentes de agua (cursos y cuerpo
 . Se prohíbe verter residuos sólidos y/o líquidos de cualquier naturaleza a dichos cursos de agua.
 . No se podrá realizar faenas o actividades que puedan causar un impacto negativo en la escorrentía superficial de las franjas, que puedan afectar negativamente la calidad del agua para el consumo humano.
 . Cualquier faena o proyecto cuyos objetivos sean mejorar las características hidromorfológicas del curso de agua o del suelo de dichas franjas, como por ejemplo, la plantación de especies arbóreas para la estabilización de riberas, etc., deberá contar con la autorización previa de CONAF y del Servicio de Salud respectivo.
-. Se prohíbe dentro de las franjas de 100 m. señaladas anteriormente, las construcciones de cualquier tipo sin previa autorización de la Municipalidad y del servicio de Salud respectivo.
+. Se prohíbe dentro de las franjas de 100 m. señaladas anteriormente, las edificaciones de cualquier tipo sin previa autorización de la Municipalidad y del servicio de Salud respectivo.
 Los cuerpos de agua tributarios de los cursos principales de abastecimiento de agua potable, tendrán las mismas restricciones que éstos y dos franjas adyacentes a sus riberas, de un ancho mínimo de 50 m. La Dirección General de Aguas del Ministerio de Obras Públicas deberá definir los tributarios considerados según corresponda.
 ARTICULO 5.1.5.- Las ZVN que estén declaradas o reconocidas por la Ley Nº 17.288 de Monumentos Nacionales, deberán, además de cumplir con las disposiciones de la presente Ordenanza, atenerse a lo establecido en dicha Ley.
-ARTICULO 5.1.6.- Las normas de ocupación de suelo y construcción de la ZVN serán definidas en los respectivos planes reguladores comunales o seccionales, y mientras estos instrumentos no se elaboren o amplíen sus limites urbanos vigentes, los proyectos que en ella se emplacen, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con el informe favorable señalado en el artículo 4.0.3, con las exigencias del artículo 4.0.4 y con lo indicado en el artículo 8.1.2, de la presente Ordenanza.
+ARTICULO 5.1.6.- Las normas de ocupación de suelo y edificación de la ZVN serán definidas en los respectivos planes reguladores comunales o seccionales, y mientras estos instrumentos no se elaboren o amplíen sus limites urbanos vigentes, los proyectos que en ella se emplacen, se regirán por las disposiciones establecidas en la Ordenanza General de Urbanismo y Construcciones, y en toda otra legislación vigente sobre la materia, debiendo cumplir, además, con las exigencias del artículo 4.0.4 y con lo indicado en el artículo 8.1.2, de la presente Ordenanza.
 Las obras de infraestructura que se emplacen en estas zonas deberán considerar el diseño necesario para mantener y resguardar sus características naturales de paisaje, vegetación, hidrológicas y de valor ambiental, como por ejemplo, la morfología del terreno, la presencia de bosques nativos, el normal escurrimiento de las aguas lluvias de los sistemas hídricos y las riberas de cuerpos de agua.
 ARTICULO 5.1.7.- Las ZVN se podrán modificar, de acuerdo con lo señalado en el artículo 1.0.7 de la presente Ordenanza, sobre la base de planes de manejo, que proporcionen los antecedentes fundados para elaborar una propuesta de modificación al presente PRMC, tendiente a redefinir la ocupación y el uso del suelo de estas zonas. Lo anterior, es sin perjuicio de las exigencias establecidas en la Ley Nº 19.300 sobre Bases Generales del Medio Ambiente.
 Por otra parte, también se podrán modificar estas zonas, de acuerdo con lo indicado en el artículo 1.0.6 de esta Ordenanza y conforme a lo señalado en el artículo 2.1.7 de la Ordenanza General de Urbanismo y Construcciones, procediendo que en los planes reguladores comunales y seccionales se pueda precisar o disminuir estas zonas, mediante estudios de mayor detalle
@@ -917,10 +917,10 @@ ZP - 17 LIRQUEN PENCO
 ZP - 18 PLAYA PENCO - PENCO
 P. NEGRA
 ZP - 19 ROCUANT TALCAHUANO
-ZP - 20 RAMUNTCHO TALCAHUANO
-ZP - 21 LENGA TALCAHUANO
-ZP - 22 ROCOTO TALCAHUANO
-ZP - 23 DESEMBOCADURA TALCAHUANO
+ZP - 20 RAMUNTCHO HUALPÉN
+ZP - 21 LENGA HUALPÉN
+ZP - 22 ROCOTO HUALPÉN
+ZP - 23 DESEMBOCADURA HUALPÉN
 ZP - 24 ESCUADRON SAN PEDRO -
 CORONEL
 ZP - 25 MAULE CORONEL
@@ -935,7 +935,7 @@ ZP - 33 LOTA LOTA
 ZP - 34 COLCURA LOTA
 ZP - 35 CHIVILINGO LOTA
 ARTICULO 5.3.3.- En las áreas que constituyen bienes nacionales de uso público, que forman parte de esta zona, esto es, playas de mar delimitadas entre la línea de más baja y de más alta marea, no se permitirán construcciones de ningún tipo, salvo aquellas que sean complementarias a su uso específico, tales como: embarcaderos y otras similares.
-ARTICULO 5.3.4.- En las áreas que constituyen terrenos de playa fiscal, esto es, en una franja de 80 metros medidos a continuación de la playa de mar, los destinos permitidos, son los siguientes:
+ARTICULO 5.3.4.- En las áreas que constituyen terrenos de playa fiscal y en los terrenos particulares que deslindan con la línea de más alta marea, cuando forman parte del resto de la Zona de Playa ZP, los destinos permitidos son los siguientes:
 . Equipamiento de esparcimiento y turismo, cultura y comercio complementario.
 . Silvícola: Sólo de protección.
 Las condiciones de ocupación de suelo para estos terrenos, mientras no se confeccionen o modifiquen los instrumentos de planificación de nivel local, son los siguientes:
@@ -1056,13 +1056,13 @@ T I T U L O VII
 INFRAESTRUCTURA METROPOLITANA
 ARTICULO 7.0.1.- Para los efectos de aplicación del presente PRMC, se entenderá por Infraestructura Metropolitana la zonificación de terminales de transporte; la vialidad estructurante, y otras redes y husos de infraestructura de importancia metropolitana.
 CAPITULO VII. 1 VIALIDAD ESTRUCTURANTE METROPOLITANA
-ARTICULO 7.1.1.- La vialidad estructurante del presente plan regulador metropolitano corresponde a la red de vías metropolitanas expresas, troncales y colectoras que se consignan en el plano PRMC-02, y representa una estructura general, cuya ubicación y características definitivas deberá ser ratificada, detallada y precisada en los planes reguladores comunales o seccionales.
+ARTICULO 7.1.1.- La vialidad estructurante del presente plan regulador metropolitano corresponde a la red de vías metropolitanas expresas, troncales y colectoras que se consignan en el plano PRMC-02, y representa una estructura general, cuya ubicación y características definitivas deberá ser ratificada, detallada y precisada en los planes regula dores comunales o seccionales.
 ARTICULO 7.1.2.- Sin perjuicio de lo indicado en el artículo anterior, los tramos y anchos mínimos entre líneas oficiales de las vías estructurantes metropolitanas expresas y troncales, los que deberán ser ratificados en los planes reguladores comunales o seccionales, son los que se indican en el siguiente cuadro:
 VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 26 - 27
 ARTICULO 7.1.3.- Las características definitivas, tramos, ubicación, anchos mínimos entre líneas oficiales, de las vías estructurantes metropolitanas colectoras, que se indican en el cuadro siguiente, deberán ser definidas y precisadas en los planes reguladores comunales o seccionales. Se incluyen en esta categoría a los caminos públicos estructurantes del Area Rural Metropolitana, sólo para efectos de fijar sus anchos mínimos.
 Los anchos entre líneas oficiales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local señalados, serán los establecidos en la Ordenanza General de Urbanismo y Construcciones. Asimismo, los trazados de las vías colectoras propuestas serán los definidos en el presente PRMC, sólo en aquellos territorios donde no existe plan regulador comunal o seccional.
 VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 27 - 28 NOTA 1
-ARTICULO 7.1.4.- Los perfiles geométricos de las vías metropolitanas, sus anchos de calzadas, empalmes, etc., así como las áreas y diseño geométrico necesario para el desarrollo de intersecciones y enlaces de la red vial definitiva del plan, serán definidos en los respectivos proyectos o estudios de vialidad, atendiendo a lo indicado en el Manual de Vialidad Urbana Volumen III REDEVU y en el Volumen III del Manual de Carreteras del MOP, y deberán contar con un informe favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Bío Bío.
+ARTICULO 7.1.4.- Los perfiles geométricos de las vías metropolitanas, sus anchos de calzadas, empalmes, etc., así como las áreas y diseño geométrico necesario para el desarrollo de intersecciones y enlaces de la red vial definitiva del plan, serán definidos en los respectivos proyectos o estudios de vialidad, atendiendo a lo indicado en el Manual de Vialidad Urbana Volumen III REDEVU y en el Volumen III del Manual de Carreteras del MOP.
 ARTICULO 7.1.5.- Sin perjuicio de lo dispuesto en los artículos anteriores, en los perfiles de las vías que se indican en el cuadro siguiente y que corresponden a vías corredores verdes del área metropolitana, se deberá considerar franjas destinadas a áreas verdes y ciclovías, debiendo, sus diseños y anchos, ser definidos en los planes reguladores comunales y seccionales, previendo la mantención de la continuidad funcional en sus trazados.
 VER DIARIO OFICIAL DE 28.01.2003, PAGINA 29
 CAPITULO VII. 2 REDES DE INFRAESTRUCTURA
@@ -1074,15 +1074,15 @@ ARTICULO 7.2.3.- Las áreas de restricción de trazados de alta tensión son aqu
 Las franjas de protección de los tendidos eléctricos no podrán quedar incorporadas a los espacios de antejardín, como asimismo, las subestaciones eléctricas que se instalen en el Area de Planificación Metropolitana, deberán cumplir con las normas eléctricas y ambientales vigentes.
 ARTICULO 7.2.4.- Las áreas de restricción de husos de telecomunicaciones son aquellas que tienen por objeto evitar los obstáculos físicos que interfieren el normal funcionamiento de las telecomunicaciones. Su localización, trazado, delimitación, ancho y usos permitidos en ellas se regirán por las normas específicas emanadas del Ministerio de Transportes y Telecomunicaciones y demás organismos competentes en la materia.
 ARTICULO 7.2.5.- Las áreas de restricción de ductos subterráneos y aéreos son aquellas franjas de terreno destinadas a proteger los tendidos de oleoductos, gasoductos y poliductos, con el objeto de asegurar su normal funcionamiento, impedir obstáculos que los interfieran y evitar riesgo a la población. Su ubicación, trazado, delimitación, ancho y usos permitidos en ellas se regirán por las normas específicas de los servicios competentes en la materia.
-ARTICULO 7.2.6.- Las áreas de restricción de canales de drenaje son aquellas franjas de terreno correspondientes a cauces naturales y/o artificiales de escurrimiento superficial de las aguas lluvias y excedentes de áreas con insuficiente drenaje, destinadas a permitir el normal y libre escurrimiento e impedir obstáculos que los interfieran. En estas áreas no se permitirá ningún tipo de construcciones, salvo aquellas destinadas a facilitar su mantención y normal escurrimiento.
+ARTICULO 7.2.6.- Las áreas de restricción de canales de drenaje son aquellas franjas de terreno correspondientes a cauces naturales y/o artificiales de escurrimiento superficial de las aguas lluvias y excedentes de áreas con insuficiente drenaje, destinadas a permitir el normal y libre escurrimiento e impedir obstáculos que los interfieran. En estas áreas no se permitirá ningún tipo de edificaciones, salvo aquellas destinadas a facilitar su mantención y normal escurrimiento.
 Las obras de infraestructura que atraviesen estas áreas deberán considerar el diseño necesario para permitir el normal escurrimiento y evacuación de las aguas de sus sistemas hídricos.
 Las características de diseño, perfiles, anchos y demás especificaciones de los canales de drenaje, serán definidas en los planes maestros de evacuación y drenaje de aguas lluvias y/o en los proyectos de ingeniería y serán aprobados de acuerdo con la legislación vigente sobre la materia.
 ARTICULO 7.2.7.- Las normas y áreas de restricción del Aeródromo Carriel Sur son las establecidas en el D.S. Nº 924 de 20 de diciembre de 1995 de Subsecretaría de Aviación, publicadas en el D.O. de 13 de febrero de 1996, que fija zonas de protección y restricciones de altura y aprueba el Plano Nº PP-95-01 escala 1:10.000 confeccionado por la Dirección de Aeronáutica Civil.
-ARTICULO 7.2.8.- En los terrenos emplazados hacia el cabezal norte del Aeródromo Carriel Sur, que se encuentran afectados por el Area "a" de alto riesgo de restricción del cono de aproximación del mismo, no se permite ningún tipo de construcciones, y en el Area "b" de mediano riesgo, definidas en el D.S. Nº 924 de 1995 y en el Plano Nº PP-95-01, antes citados, sólo se permitirán usos de suelo transitorios, como son: Almacenamiento sin construcciones y acopio inofensivos, estacionamiento de vehículos y áreas verdes, cuya calificación corresponderá a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
-ARTICULO 7.2.9.- En los terrenos emplazados hacia el cabezal sur del Aeródromo Carriel Sur, que se encuentran afectados por el Área "a" de alto riesgo de restricción del cono de aproximación del mismo, no se permite ningún tipo de construcciones y bajo el Área "b" de mediano riesgo, sólo se permitirán edificaciones con destino de almacenamiento y acopio, inofensivos y molestos con impactos mitigados y equipamientos, excepto de salud y de educación, cuya calificación corresponderá a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío. En el caso de los equipamientos, éstos no podrán superar una carga de ocupación de 250 personas y no requerir más de 50 estacionamientos.
-ARTICULO 7.2.10.- Para las nuevas construcciones que se emplacen en los sectores adyacentes al Aeródromo Carriel Sur, es decir, hasta una distancia de 500 m. de ancho medidos a ambos costados del eje de la pista y 2.400 m de los cabezales norte y sur, se deberá exigir un estudio de ruidos que proponga las medidas de protección acústica que permitan mitigar adecuadamente dicho impacto, en función de la normativa vigente sobre ruidos. Las medidas de protección acústica indicadas se refieren tanto a las construcciones como al entorno de las mismas, como por ejemplo, doble vidrio en ventanas, barreras acústicas, entre otras.
+ARTICULO 7.2.8.- En los terrenos emplazados hacia el cabezal norte del Aeródromo Carriel Sur, que se encuentran afectados por el Area "a" de alto riesgo de restricción del cono de aproximación del mismo, no se permite ningún tipo de edificaciones, y en el Area "b" de mediano riesgo, definidas en el D.S. Nº 924 de 1995 y en el Plano Nº PP-95-01, antes citados, sólo se permitirán usos de suelo transitorios, como son: Almacenamiento sin edificaciones y acopio inofensivos, estacionamiento de vehículos y áreas verdes, cuya calificación corresponderá a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
+ARTICULO 7.2.9.- En los terrenos emplazados hacia el cabezal sur del Aeródromo Carriel Sur, que se encuentran afectados por el Área "a" de alto riesgo de restricción del cono de aproximación del mismo, no se permite ningún tipo de edificaciones y bajo el Área "b" de mediano riesgo, sólo se permitirán edificaciones con destino de almacenamiento y acopio, inofensivos y molestos con impactos mitigados y equipamientos, excepto de salud y de educación, cuya calificación corresponderá a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío. En el caso de los equipamientos, éstos no podrán superar una carga de ocupación de 250 personas y no requerir más de 50 estacionamientos.
+ARTICULO 7.2.10.- Para las nuevas edificaciones que se emplacen en los sectores adyacentes al Aeródromo Carriel Sur, es decir, hasta una distancia de 500 m. de ancho medidos a ambos costados del eje de la pista y 2.400 m de los cabezales norte y sur, se deberá exigir un estudio de ruidos que proponga las medidas de protección acústica que permitan mitigar adecuadamente dicho impacto, en función de la normativa vigente sobre ruidos. Las medidas de protección acústica indicadas se refieren tanto a las edificaciones como al entorno de las mismas, como por ejemplo, doble vidrio en ventanas, barreras acústicas, entre otras.
 ARTICULO 7.2.11.- En el área adyacente al Aeródromo Carriel Sur, definida en el artículo anterior, no se permitirá la localización de instalaciones que produzcan emisiones de humo, polvo, olores, señales de telecomunicaciones o cualquier otro elemento que pueda alterar el normal funcionamiento del Aeródromo Carriel Sur. La calificación de estas instalaciones corresponderá efectuarla a la Comisión Coordinadora de Aeródromos y Desarrollo Urbano, a requerimiento de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
-ARTICULO 7.2.12.- Los proyectos que se emplacen en zonas adyacentes a los costados oriente y poniente del Aeródromo Carriel Sur, sin perjuicio de lo establecido en los artículos anteriores, deberán respetar un distanciamiento libre de construcciones de 50m medidos desde el deslinde predial de éste, y su altura no podrá sobrepasar la rasante establecida por el "Area f" Superficie de Transición, definida en el D.S. Nº 924 de 1995 y en el Plano Nº PP-95-01, antes citados.
+ARTICULO 7.2.12.- Los proyectos que se emplacen en zonas adyacentes a los costados oriente y poniente del Aeródromo Carriel Sur, sin perjuicio de lo establecido en los artículos anteriores, deberán respetar un distanciamiento libre de edificaciones de 50m medidos desde el deslinde predial de éste, y su altura no podrá sobrepasar la rasante establecida por el "Area f" Superficie de Transición, definida en el D.S. Nº 924 de 1995 y en el Plano Nº PP-95-01, antes citados.
 T I T U L O VIII
 NORMAS ESPECIALES DE APLICACION GENERAL
 ARTICULO 8.0.1.- El presente Título se refiere a normas que contienen exigencias mínimas que permiten regular y mitigar impactos producidos por la localización, uso del suelo y funcionamiento de algunos proyectos y/o actividades que se desarrollen en el área de planificación metropolitana, susceptibles de causar impacto o molestias territoriales en su área de influencia directa. Asimismo, se establecen normas de aplicación general sobre riesgo de incendios forestales y riesgos naturales.
@@ -1105,7 +1105,7 @@ ARTICULO 8.1.2.- Las municipalidades deberán definir los límites precisos de l
 Mientras no se cumpla lo señalado en el inciso anterior, las zonas que forman parte del SMAVZP se regularán por las disposiciones que la presente Ordenanza define para cada una de ellas.
 CAPITULO VIII. 2 NORMAS SOBRE ACTIVIDADES
 INDUSTRIALES
-ARTICULO 8.2.1.- Toda actividad industrial existente, que no cumpla con el destino permitido en la zona donde se emplaza, deberá trasladarse a aquella zona que permita dicha actividad. Mientras no se trasladen, las actividades industriales se entenderán congeladas, es decir, no podrán aumentar su volumen de construcción, ampliar la superficie de sus predios, rehacer las instalaciones existentes, ni podrá otorgarse patente a un nuevo propietario o arrendatario.
+ARTICULO 8.2.1.- Toda actividad industrial existente, que no cumpla con el destino permitido en la zona donde se emplaza, deberá trasladarse a aquella zona que permita dicha actividad. Mientras no se trasladen, las actividades industriales se entenderán congeladas, es decir, no podrán aumentar su volumen de edificación, ampliar la superficie de sus predios, rehacer las instalaciones existentes, ni podrá otorgarse patente a un nuevo propietario o arrendatario.
 En los casos en que la actividad industrial no cumpla con la calificación permitida para la zona donde se emplaza, se podrá incorporar la tecnología apropiada, a objeto de obtener la recalificación que permita la compatibilidad con el uso establecido en dicha zona, de lo contrario se le aplicará lo dispuesto en el inciso anterior.
 Sin perjuicio de lo anterior, en aquellas zonas donde se permita la actividad industrial inofensiva, se podrán autorizar proyectos industriales calificados como molestos, condicionado a la mitigación de sus impactos.
 Se entenderá por impactos mitigados a las alteraciones del medio ambiente provocadas directa o indirectamente por un proyecto o actividad, que pudiendo causar daños a la salud y a la propiedad, sus niveles de contaminación cumplan con la normativa aplicable. Esto, previo informe de los organismos competentes, efectuado sobre una base de análisis de riesgo y al cumplimiento de prácticas, normas o estándares recomendados.
@@ -1119,9 +1119,8 @@ Las fajas referidas en este artículo también deberán contemplarse en los proy
 ARTICULO 8.2.5.- Las Municipalidades respectivas deberán establecer en los planes reguladores comunales y/o seccionales, zonas de transición o amortiguación entre zonas de uso industrial molesto y/o peligroso y uso habitacional, a objeto de mitigar posibles impactos ambientales negativos en sectores habitacionales. Asimismo, se podrán contemplar estas zonas de transición o amortiguación entre zonas de uso industrial molesto y/o peligroso y zonas de valor natural con objeto de mitigar posibles impactos ambientales que puedan afectar al recurso de valor natural.
 CAPITULO VIII.3 NORMAS SOBRE RIESGO DE INCENDIOS
 FORESTALES.
-ARTICULO 8.3.1.- Las normas sobre riesgo de incendios forestales se aplicarán a la parte del área de planificación metropolitana que, por su condición de contacto entre las áreas habitadas y el bosque, presenta un alto riesgo de incendios forestales. Para tal efecto se definen las siguientes normas mínimas de construcción, urbanización, vialidad metropolitana y prevención de incendios forestales.
-ARTICULO 8.3.2.- Las construcciones colindantes con áreas de bosques artificiales productivos deberán distanciarse de éste a lo menos en 25 metros.
-Las fajas resultantes del distanciamiento descrito anteriormente deberán presentar una adecuada accesibilidad, estar libres de obstáculos, residuos y/o elementos combustibles y contar con suministro de agua. Estas fajas podrán además, incorporar especies vegetales irrigadas.
+ARTICULO 8.3.1.- Las normas sobre riesgo de incendios forestales se aplicarán a la parte del área de planificación metropolitana que, por su condición de contacto entre las áreas habitadas y el bosque, presenta un alto riesgo de incendios forestales. Para tal efecto se definen las siguientes normas mínimas de edificación, urbanización, vialidad metropolitana y prevención de incendios forestales.
+ARTICULO 8.3.2.- Los planes reguladores comunales deberán identificar las áreas de riesgo de incendio forestal y establecer las normas urbanísticas aplicables a las edificaciones, que contribuyan a su prevención.
 ARTICULO 8.3.3.- Las urbanizaciones colindantes con áreas de bosques deberán distanciarse de éstos a lo menos 25 metros de ancho, conformando una faja de terreno, en la cual no se permitirán edificaciones. Dicha faja deberá considerar una accesibilidad adecuada y/o una vía de borde aptas para el tránsito vehicular, según lo permitan las condiciones topográficas, y una red hídrica que contemple grifos emplazados a no más de 100 m de esta faja.
 ARTICULO 8.3.4.- Los costados de las calzadas de las vías estructurantes de nivel metropolitano, colindantes con áreas de bosques, deberán contemplar tres fajas consecutivas de seguridad:
 . Berma o faja de a lo menos 3 metros de ancho, sin vegetación.,
@@ -1130,7 +1129,7 @@ ARTICULO 8.3.4.- Los costados de las calzadas de las vías estructurantes de niv
 ARTICULO 8.3.5.- Las Municipalidades, dentro del ámbito de sus atribuciones, establecerán normas de prevención de incendios forestales, a través de ordenanzas municipales. Mientras éstas no se dicten, se aplicarán las siguientes normas mínimas para el área urbana de contacto y para el área silvícola de interfase:
 . En las áreas urbanas de contacto se deberá considerar una faja de 100 m. de ancho que contemple la reducción del combustible seco en áreas exteriores, la eliminación de fuentes generadoras de incendios forestales, y la implementación de planes vecinales de emergencia.
 . En las áreas silvícolas de interfase, que corresponden a los primeros 4.000 metros de terreno medidos desde el límite con el área urbana, se deberán formular planes de protección predial contra incendios forestales, prohibir el uso de fuego para la eliminación de desechos agrícolas y forestales, implementar cortafuegos perimetrales y poda de vegetación circundante en todos los caminos y senderos comprendidos en esta área y formular planes especiales de protección de incendios forestales para aquellas áreas de mayor riesgo, definidas por CONAF.
-ARTICULO 8.3.6.- Sin perjuicio de las normas mínimas establecidas precedentemente, las municipalidades en conjunto con la CONAF, deberán establecer exigencias adicionales de construcción, urbanización y de cumplimiento de las disposiciones de manejo y resguardo de las áreas de mayor riesgo de incendio forestal. Estas normas deberán incluirse en las ordenanzas locales aludidas en el inciso primero del artículo anterior.
+ARTICULO 8.3.6.- Sin perjuicio de las normas mínimas establecidas precedentemente, las municipalidades en conjunto con la CONAF, deberán establecer exigencias adicionales de edificación, urbanización y de cumplimiento de las disposiciones de manejo y resguardo de las áreas de mayor riesgo de incendio forestal. Estas normas deberán incluirse en las ordenanzas locales aludidas en el inciso primero del artículo anterior.
 CAPITULO VIII.4 NORMAS SOBRE RIESGOS NATURALES
 ARTICULO 8.4.1.- Las áreas de riesgo natural corresponden a los territorios del Area de Planificación Metropolitana en los que se inhibe en forma parcial o total la instalación de asentamientos humanos, debido a diversas causas naturales. Estas áreas son las siguientes:
 a) Areas de riesgo por inundación y anegamiento.- Se consideran en esta categoría las áreas ribereñas de ríos, lagos, lagunas, esteros, y quebradas, que son ocupadas periódicamente por aguas, cuando ocurren fenómenos de aluvión, avenidas o crecidas fuertes. De igual modo, esta categoría incluye los terrenos afectados por el afloramiento de aguas subterráneas o napas freáticas.
@@ -1140,14 +1139,14 @@ d) Areas de riesgo por tsunamis.- Se consideran en esta categoría todos aquello
 ARTICULO 8.4.2.- Corresponde a los planes reguladores comunales y seccionales reconocer estas áreas e incorporar las normas que se indican en el artículo siguiente, fundándose en estudios de riesgo, estudios técnicos y proyectos específicos, que contemplen condiciones para mitigar los riesgos y para que la provisión de espacios urbanizables se genere con los debidos resguardos y seguridad para los asentamientos humanos.
 ARTICULO 8.4.3.- Las normas generales sobre riesgos naturales aplicables en las áreas de riesgo definidas en el artículo 8.4.1. precedente, son las siguientes:
 . En aquellas áreas de riesgo natural señaladas en las letras a, b, y c del artículo 8.4.1 precedente, cuya mitigación no garantice la seguridad de las personas, se permitirá sólo instalaciones mínimas, prohibiéndose expresamente todo tipo de edificaciones y construcciones que impliquen la presencia permanente de personas, o la concentración de ellas sin posibilidad de evacuación expedita.
-. En los proyectos de urbanización colindantes a las áreas de riesgo natural definidas en las letras a y c del artículo 8.4.1, se deberá presentar un informe de riesgo, elaborado por profesionales especialistas, en el cual, se determine en detalle los límites del área de riesgo que afecta a su predio, como asimismo, las obras que deben realizarse para protegerlo y mitigar los efectos ocasionados por el riesgo. Dichos proyectos deberán contar con informe favorable previo de la Secretaría Regional Ministerial de Vivienda y Urbanismo, Región del Bío Bío.
+. En los proyectos de urbanización colindantes a las áreas de riesgo natural definidas en las letras a y c del artículo 8.4.1, se deberá presentar un informe de riesgo, elaborado por profesionales especialistas, en el cual, se determine en detalle los límites del área de riesgo que afecta a su predio, como asimismo, las obras que deben realizarse para protegerlo y mitigar los efectos ocasionados por el riesgo.
 . Los proyectos de urbanización que se emplacen en áreas que presenten riesgo de inundación y/o anegamiento a que se refiere la letra a del artículo 8.4.1, deberán disponer las medidas de mitigación que permitan asegurar el control de sus posibles efectos, fundadas y establecidas en el respectivo informe de riesgo, elaborado por profesionales especialistas. . Los proyectos de urbanización y edificación emplazados en terrenos de pendientes superiores a 35%, correspondientes a las áreas de riesgo señaladas en la letra c del artículo 8.4.1, deberán disponer las medidas de mitigación tendientes a evitar la erosión, derrumbes y deslizamientos en laderas y taludes naturales y artificiales, fundadas y establecidas en los respectivos informes de riesgo, elaborados por profesionales especialistas. . En las áreas expuestas a riesgos de tsunami referidas en la letra d del artículo 8.4.1, la municipalidad respectiva deberá contemplar planes de emergencia y exigencias de obras en los proyectos que se presenten, destinados a facilitar la evacuación de las personas, y mitigar los efectos de estos eventos.
 CAPITULO VIII.5 NORMAS SOBRE PROYECTOS QUE GENERAN
 IMPACTO SOBRE EL SISTEMA DE
 TRANSPORTE URBANO
 ARTICULO 8.5.1.- Aquellos proyectos que se emplacen en el Area de Planificación Metropolitana y que generen impacto sobre el sistema vial urbano de acuerdo a la normativa vigente, deberán ser objeto de un estudio de impacto sobre el sistema de transporte urbano, elaborado por un profesional especialista.
 ARTICULO 8.5.2.- El estudio de impacto sobre el sistema de transporte urbano señalado en el artículo anterior, tiene por objeto determinar el impacto del proyecto sobre la capacidad de la red vial y sobre la circulación vehicular en general, y deberá estar constituido por la identificación de sus efectos, y en consecuencia, de las obras viales y medidas de mitigación a que hubiere lugar, incluyendo la factibilidad técnica y económica de materializar dichas obras y medidas.
-ARTICULO 8.5.3.- Cuando estos estudios de impacto sobre el sistema de transporte urbano, determinen un área de influencia que exceda el límite comunal, deberán ser informados previamente, por la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región del Bío Bío.
+ARTICULO 8.5.3.- ELIMINADO.
 CAPITULO VIII.6 NORMAS SOBRE ESTACIONAMIENTOS
 ARTICULO 8.6.1.- Los planes reguladores comunales y seccionales deberán establecer normas sobre estacionamientos de vehículos motorizados para los siguientes destinos: Vivienda; Equipamientos de Salud, Educación, Deporte, Esparcimiento y Turismo, Comercio, Servicios Públicos y Profesionales, Culto y Cultura; Industria y Almacenamiento; Terminales de Transporte; Areas Verdes; Playas y Miradores Naturales.
 ARTICULO 8.6.2.- A falta de la normativa indicada en el artículo anterior, los proyectos de nivel metropolitano correspondientes a los equipamientos señalados a continuación, deberán cumplir supletoriamente con los siguientes estándares mínimos de estacionamientos de vehículos motorizados:
@@ -1188,10 +1187,7 @@ ARTICULO 8.10.3.- Las normas de seguridad establecidas por la Superintendencia d
 CAPITULO VIII. 11 NORMAS SOBRE VERTEDEROS
 ARTICULO 8.11.1 .- Los predios o recintos de vertederos, depósitos de residuos sólidos domiciliarios o rellenos sanitarios, serán destinados exclusivamente a este uso, y en ellos sólo se autorizará la construcción de edificios e instalaciones que lo complementen.
 ARTICULO 8.11.2.- Las medidas de mitigación y otras acciones de tipo ambiental, destinadas a disminuir los efectos de contaminación y molestias que originen dichas instalaciones, deberán cumplirse y ser resueltas dentro del propio predio, no pudiendo afectar a propiedades vecinas. Dichas medidas deberán contemplar, entre otras, fajas de amortiguación de los impactos.
-ARTICULO 8.11.3.- EstasRES 8,
-G. REG. DEL BIO BIO
-Art. primero
-D.O. 08.04.2005 instalaciones no se podrán emplazar en el Area Urbana Metropolitana, ni en las Areas de Protección y de Riesgo, y sólo se podrán emplazar en sectores de la Zona de Interés Silvoagropecuario y Zonas de Asentamiento Agrícolas del Area Rural Metropolitana, que cumplan las siguientes condiciones: . alejados de cursos de agua y napas subterráneas
+ARTICULO 8.11.3.- Estas instalaciones no se podrán emplazar en el Area Urbana Metropolitana, ni en las Areas de Protección y de Riesgo, y sólo se podrán emplazar en sectores de la Zona de Interés Silvoagropecuario y Zonas de Asentamiento Agrícolas del Area Rural Metropolitana, que cumplan las siguientes condiciones: . alejados de cursos de agua y napas subterráneas
 . que no presenten riesgo de remoción en masa
 . dotados de infraestructura vial y acceso adecuado
 No obstante lo anterior, estos proyectos se podrán instalar en aquellos sectores del Area Rural Metropolitana que presenten alguna de estas condiciones, siempre y cuando las medidas de mitigación que determine la evaluación de impacto ambiental, garanticen que no se producirán efectos o impactos ambientales negativos.
@@ -1202,3 +1198,4 @@ DE RESIDUOS LIQUIDOS DE TIPO
 INDUSTRIAL Y DOMESTICO.
 ARTICULO 8.12.1.- Las instalaciones de sistemas de tratamiento de residuos líquidos de tipo doméstico se podrán localizar en el Area de Planificación Metropolitana, siempre y cuando las medidas de mitigación que determine la evaluación de impacto ambiental, garanticen que no se producirán efectos o impactos ambientales negativos.
 ARTICULO 8.12.2.- Los sistemas de tratamiento de residuos líquidos de tipo industrial, sólo se podrán localizar al interior de las zonas industriales y en el Area Rural Metropolitana, y deberán contemplar medidas de mitigación de sus efectos, las que serán establecidas y dimensionadas por los organismos competentes, en concordancia con los estudios técnicos de riesgo e impacto ambiental, que les sean exigibles.
+</NOTA>
