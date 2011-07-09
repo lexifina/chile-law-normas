@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 538 (V. y U.), de 2011 , en el sentido de reemplazar a la Sra. Ada Eliana Castillo Luque, RUT 14.574.605-1, ubicada en la fila 803, por la Sra. Johana Alejandra Vega Vega, RUT 12.924.381-3, que sigue en orden de prelación a las personas seleccionadas, con un puntaje de 725,57 puntos.
