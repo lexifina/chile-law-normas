@@ -1,4 +1,4 @@
-I.- Modifícase el D.S. (M) Nº 359, del 29 de septiembre de 1994 , modificado anteriormente por los D.S. (M) Nº 100, de 1995; Nº 27, de 2004, y Nº 252, del 2009, en la siguiente forma:
+I.- Modifícase el D.S. (M) Nº 359, del 29 de septiembre de 1994, modificado anteriormente por los D.S. (M) Nº 100, de 1995; Nº 27, de 2004, y Nº 252, del 2009, en la siguiente forma:
 A. En el numeral 1, introdúcense las siguientes
 modificaciones:
 1.- Reemplázase el encabezado del numeral 1.-
@@ -1386,7 +1386,7 @@ acuicultura respecto de todo grupo de
 especies hidrobiológicas, sin más
 restricciones que aquellas fijadas en
 legislación aplicable."
-II.- Modifícase el D.S. (M) Nº 350, del 19 de noviembre de 199 6, modificado anteriormente por el D.S. (M) Nº 252, del 2009, en la siguiente forma:
+II.- Modifícase el D.S. (M) Nº 350, del 19 de noviembre de 1996, modificado anteriormente por el D.S. (M) Nº 252, del 2009, en la siguiente forma:
 A. Reemplázase el párrafo inicial por el siguiente:
 "1.- Fíjanse como Áreas Apropiadas para el
 Ejercicio de la Acuicultura (A.A.A.), en la XI
@@ -2800,7 +2800,8 @@ Punto Latitud S Longitud W
 2 45º 56' 06,00" 74º 42' 57,00"
 3 45º 55' 00,00" 74º 42' 33,00"
 4 45º 55' 00,00" 74º 41' 24,00"
-"
+j) Sector: Ribera Este de Seno Cornish.
+Coordenadas nuevas (Local)
 13.- Reemplázase íntegramente el "ÁREA SUR DE
 PENÍNSULA DUENDE" por la siguiente:
 "ÁREA: SUR DE PENÍNSULA DUENDE
