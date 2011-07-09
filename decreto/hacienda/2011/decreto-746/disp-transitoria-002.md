@@ -1,0 +1,1 @@
+Artículo segundo.- Definidas las Regiones Mineras y los recursos que le correspondan a cada una de éstas, la determinación de los proyectos u obras a financiar se regirá por las normas establecidas en el Título III anterior.
