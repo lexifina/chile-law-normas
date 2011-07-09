@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A ORGANIZACIÓN NO GUBERNAMENTAL DE DESARROLLO CORPORACIÓN DE ADIESTRAMIENTO CANINO PARA DISCAPACITADOS DOS AMIGOS
+Núm. 1.173 exenta.- Santiago, 15 de junio de 2011.- Vistos: Lo solicitado por la entidad denominada Organización No Gubernamental de Desarrollo Corporación de Adiestramiento Canino para Discapacitados Dos Amigos, mediante presentaciones de 17.12.2010 y junio de 2011; lo dispuesto en el D.S. Nº 955 de 1974 de Interior, y sus modificaciones; la Ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; Ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; Art. 2º de la Ley Nº 19.175; y resolución Nº 1.600/08 de la Contraloría General de la República,
+Resuelvo:
