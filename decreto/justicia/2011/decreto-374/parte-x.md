@@ -1,0 +1,1 @@
+Acéptase renuncia voluntaria y exclúyase a don Rodolfo Luis Enrique De Bonnafos Gándara, RUN Nº 7.267.434-0, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº 895, de 2006, del Ministerio de Justicia, publicado en el Diario Oficial con fecha 10 de octubre de 2006 .
