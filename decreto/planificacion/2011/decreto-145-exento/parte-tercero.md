@@ -1,0 +1,1 @@
+Artículo tercero: Envíese copia del presente decreto a los interesados, a la Secretaría Regional Ministerial de Planificación y Coordinación de la Región de Coquimbo, al Gabinete del Ministro de Planificación, al Gabinete de la Subsecretaría de Planificación y al Departamento de Personal del Ministerio de Planificación.
