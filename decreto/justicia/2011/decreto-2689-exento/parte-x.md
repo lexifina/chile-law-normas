@@ -1,0 +1,2 @@
+1.- Autorízase al Director Nacional del Servicio Médico Legal, Dr. Edwin Patricio Bustos Streeter para que haga uso del automóvil que se indica, para el desempeño de las funciones inherentes a su cargo:
+2.- Autorízase la circulación en los días sábado, domingo y festivos del vehículo asignado al Sr. Director Nacional del Servicio Médico Legal, exento de usar el distintivo que señala el artículo 3º del citado decreto ley Nº 799, de 1974, del Ministerio del Interior.
