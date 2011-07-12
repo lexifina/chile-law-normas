@@ -1,0 +1,2 @@
+CERTIFICADO Nº 1876
+Eric Leyton Rivas, Secretario Municipal, certifica que en la sesión extraordinaria Nº 31/2011, celebrada el día jueves 30 de junio de 2011, el Honorable Concejo Municipal de San Joaquín acordó, por la unanimidad de los presentes en sala, Sra. Santander y Sres. Lazcano, Víctor Contreras, León, Mario Contreras, Ortiz y Echeverría, aprobar la modificación al Plan Regulador Comunal de San Joaquín: Plano Seccional "Rivas Nº 03/11", según detalle en documento adjunto.- San Joaquín, 30 de junio de 2011.
