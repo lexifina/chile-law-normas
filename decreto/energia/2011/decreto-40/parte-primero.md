@@ -211,7 +211,6 @@ La facturación por consumos efectuados en instalaciones, cuyo factor de potenci
 El cargo por energía reactiva que se aplique a la facturación de un mes cualquiera, será el más alto que resulte de comparar los cargos calculados de acuerdo con los numerales 5.1 y 5.2 precedentes.
 6 PRECIOS DE NUDO APLICABLES A CLIENTES REGULADOS EN ZONAS DE CONCESIÓN DE EMPRESAS DISTRIBUIDORAS DEL SISTEMA INTERCONECTADO DEL NORTE GRANDE
 Para efectos de la determinación de los precios de nudo a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución en el Sistema Interconectado del Norte Grande, según se establece en el decreto 385, se considerarán los precios que resultan de aplicar las siguientes fórmulas, para cada concesionario y sector de nudo en donde se ubica el cliente de la empresa concesionaria, considerando la siguiente clasificación:
-.
 Para cada concesionario y sector de nudo, los precios de nudo de energía y potencia se calcularán de la siguiente forma:
 .
 En que:
