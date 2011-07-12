@@ -1,0 +1,1 @@
+Artículo primero: Déjese sin efecto la resolución administrativa exenta Nº 950, de 2009, de la ex Subsecretaría de Economía, Fomento y Reconstrucción, actual Subsecretaría de Economía y Empresas de Menor Tamaño.
