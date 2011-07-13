@@ -1,4 +1,4 @@
-Artículo único: Apruébase las bases administrativas y técnicas para la presentación de programas de estudios consistente en la formación de competencias para ejercer el cargo de director de establecimientos educacionales según lo preceptuado en el Plan de formación de directores reglamentado por el decreto supremo Nº 44, de 2011, del Ministerio de Educación ; cuyo texto es el siguiente:
+Artículo único: Apruébase las bases administrativas y técnicas para la presentación de programas de estudios consistente en la formación de competencias para ejercer el cargo de director de establecimientos educacionales según lo preceptuado en el Plan de formación de directores reglamentado por el decreto supremo Nº 44, de 2011, del Ministerio de Educación; cuyo texto es el siguiente:
 I.- BASES ADMINISTRATIVAS PARA LA PRESENTACIÓN DE PROGRAMAS DE ESTUDIOS CONSISTENTE EN LA FORMACIÓN DE COMPETENCIAS PARA EJERCER EL CARGO DE DIRECTOR DE ESTABLECIMIENTOS EDUCACIONALES.
 1. Antecedentes
 Numerosos estudios nacionales e internacionales dejan de manifiesto el valor estratégico de la gestión del establecimiento educacional y el liderazgo educativo para el logro de aprendizajes de calidad de los estudiantes, en particular el rol del director de dichos establecimientos.
@@ -89,23 +89,19 @@ De los resultados de la evaluación, conforme a lo dispuesto en el inciso segund
 La propuesta de adjudicación contendrá la individualización de los programas de estudios seleccionados, la que debe constar en un acta suscrita por los miembros de la Comisión. Esta propuesta servirá de antecedente junto con el informe de evaluación para el acto administrativo de adjudicación.
 9.2 Criterios de evaluación
 Sólo se evaluarán las propuestas que se presenten dentro de plazo y hayan cumplido con los aspectos formales exigidos, de acuerdo a lo consignado en el punto 9.1.1 de estas bases. Para proceder a la selección de los programas de estudios, la comisión evaluadora utilizará los siguientes criterios:
-9.2.1 Criterios de Evaluación para Instituciones de Educación Superior .
+9.2.1 Criterios de Evaluación para Instituciones de Educación Superior.
 .
 A continuación se presentan los criterios mencionados anteriormente, con sus respectivos indicadores y ponderaciones.
-Criterio 1: Calidad de la Institució n
+Criterio 1: Calidad de la Institución
 .
-Criterio 2: Calidad del Program a
+Criterio 2: Calidad del Programa
 .
-Criterio 3: Calidad de los Profesore s
-.
-9.2.2 Criterios de Evaluación para otras Instituciones :
-.
+Criterio 3: Calidad de los Profesores
+9.2.2 Criterios de Evaluación para otras Instituciones:
 A continuación se presentan los criterios mencionados anteriormente, sus respectivos indicadores y ponderaciones.
-Criterio 1: Calidad de la Institució n
-.
-Criterio 2: Calidad del Program a
-.
-Criterio 3: Calidad de los Profesore s
+Criterio 1: Calidad de la Institución
+Criterio 2: Calidad del Programa
+Criterio 3: Calidad de los Profesores
 .
 Una vez que se hayan aplicado los criterios y las tablas de factorización precedentes, según se trate de una Institución de Educación Superior u otro tipo de Institución, respectivamente, la comisión evaluadora seleccionará las mejores propuestas, según orden decreciente de puntuación, hasta la cantidad de 56 propuestas, siempre y cuando cada una de éstas tenga una puntuación total que sea igual o superior 2,0 puntos.
 9.3. Adjudicación
@@ -192,34 +188,34 @@ Al término de las actividades académicas que ofrecerán las instituciones sele
 3. Aprender a rediseñar su organización escolar. Para ello debe conocer estrategias para generar una cultura de calidad, de trabajo bien hecho, de optimismo académico: un ethos escolar positivo. En el aspecto organizacional debe saber manejar el contexto donde trabajan sus docentes, como la importancia de la infraestructura. Dar oportunidades para que los profesores hagan lo que saben hacer y al mismo tiempo levantar desde la propia escuela las necesidades de formación continua específica para esas necesidades. Debe saber incorporar a las familias como recursos de apoyo y conocer sobre la importancia de los modelos parentales. Establecer redes en su comunidad y una estructura organizacional donde cada uno sabe su rol e importancia en la escuela. Sabe desarrollar estrategias de mejoramiento de recursos humanos, materiales y financieros.
 4. Aprender a gestionar el programa de enseñanza: Asignar recursos humanos y pedagógicos de acuerdo a las evaluaciones de los aprendizajes y de las fortalezas de su equipo docente; saber realizar un monitoreo permanente de los procesos educativos de su escuela, estimulando y apoyando la calidad de las clases de los profesores. Además, sabe observar clases de sus profesores y entregarles retroalimentación, incentivar en sus profesores el buen uso del tiempo pedagógico, velar por la cobertura de los contenidos y asegurar el aprendizaje efectivo en el aula. Tiene que adquirir los conocimientos y habilidades que le permitan planificar y tomar decisiones en su escuela basado en evidencias (resultados SIMCE, evaluaciones docentes, pruebas internacionales, etc.).
 Anexo 1: Matriz para presentar la Propuesta
-1. Antecedentes institucionale s
+1. Antecedentes institucionales
 .
-2. Antecedentes Facultad, Departamento o Unidad que organiza el Program a
+2. Antecedentes Facultad, Departamento o Unidad que organiza el Programa
 .
 3. Alianza con otras entidades
-(Completar de acuerdo a Nº de entidades involucradas )
+(Completar de acuerdo a Nº de entidades involucradas)
 .
 4. Identificación del o la Coordinador(a) del Programa
-(Completar de acuerdo a Nº de programas presentados )
+(Completar de acuerdo a Nº de programas presentados)
 .
 5. Antecedentes del Programa
-(Completar una propuesta para cada programa a postular )
+(Completar una propuesta para cada programa a postular)
 .
-6. Propuesta Académica del Program a
+6. Propuesta Académica del Programa
 .
-7. Recursos Pedagógicos, Tecnológicos e Infraestructur a
+7. Recursos Pedagógicos, Tecnológicos e Infraestructura
 .
 8. Recursos Humanos
 a) Equipo de profesores
-Identificar el personal del programa. Este cuadro, consolidado, permite identificar la calidad, dedicación y grado de compromiso de los equipos de trabajo que constituya cada institución para ejecutar el proyecto .
+Identificar el personal del programa. Este cuadro, consolidado, permite identificar la calidad, dedicación y grado de compromiso de los equipos de trabajo que constituya cada institución para ejecutar el proyecto.
 .
 b) Currículum Vitae
-Se deben enviar los CV de todos los profesionales (equipo encargado del programa y docentes) que participarán directamente en el desarrollo del programa, en el siguiente formato :
+Se deben enviar los CV de todos los profesionales (equipo encargado del programa y docentes) que participarán directamente en el desarrollo del programa, en el siguiente formato:
 .
-9. Otros antecedentes del Programa por becari o
+9. Otros antecedentes del Programa por becario
 .
 Anexo 2: Programa de los cursos
-(Desarrollo para incorporar en el anexo 1.6 Propuesta de contenidos )
+(Desarrollo para incorporar en el anexo 1.6 Propuesta de contenidos)
 .
 Anexo 3: Hitos y plazos
 .
