@@ -1,0 +1,3 @@
+AUTORIZA COLECTA PÚBLICA REGIONAL A O.N.G. DE DESARROLLO PROGRAMA DE ATENCIÓN PARA DROGADICTOS CALETA SUR
+Núm. 1.174 exenta.- Santiago, 15 de junio de 2011.- Vistos: Lo solicitado por la entidad denominada Organización No Gubernamental de Desarrollo Programa de Atención para Drogadictos Caleta Sur, mediante presentaciones de 11.11.2010 y junio de 2011; lo dispuesto en el D.S. Nº 955, de 1974, de Interior, y sus modificaciones, la ley Nº 19.880, sobre nuevo procedimiento administrativo; ley Nº 20.285, sobre acceso a la información pública y su reglamento; art. 2º de la ley Nº 19.175; y resolución Nº 1.600/08 de la Contraloría General de la República;
+Resuelvo:
