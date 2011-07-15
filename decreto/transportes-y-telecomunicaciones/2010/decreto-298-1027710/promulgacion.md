@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Felipe Morandé Lavín, Ministro de Transportes y Telecomunicaciones.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Hernán de Solminihac Tampier, Ministro de Obras Públicas.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Alejandra Domínguez Effa, Jefa División Administración y Finanzas.
