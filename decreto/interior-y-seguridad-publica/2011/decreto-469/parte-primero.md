@@ -1,0 +1,1 @@
+Artículo primero: Establécese que el adelanto de la hora oficial de Chile Continental dispuesto en el decreto supremo Nº 1.489, de 1970, del Ministerio del Interior , se efectuará, en lo que respecta al año 2011, a contar de las 24 horas del día sábado 20 de agosto.
