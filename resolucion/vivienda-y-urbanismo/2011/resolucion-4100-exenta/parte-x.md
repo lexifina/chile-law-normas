@@ -1,0 +1,1 @@
+Modifícase resolución exenta Nº 3.563 , de este Ministerio, de 2011, en el sentido de reemplazar en su número 1º y en la letra b. de su número 5º, la locución "15 de julio de 2011" por "22 de julio de 2011".
