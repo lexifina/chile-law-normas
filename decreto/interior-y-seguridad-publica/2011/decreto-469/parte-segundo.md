@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que el adelanto de la hora oficial de Chile Insular Occidental dispuesto en el decreto supremo Nº 1.142, de 1980, del Ministerio del Interior , se efectuará, en lo que respecta al año 2011, a contar de las 24 horas del día sábado 20 de agosto.
