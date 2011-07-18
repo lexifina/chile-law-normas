@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Trasplante y Oncología Integral", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de octubre de 2010 y 9 de marzo de 2011, otorgadas ante el Notario Público de Santiago, don Raúl Undurraga Laso.
