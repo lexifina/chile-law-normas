@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo de Deporte, Recreación y Cultura", que podrá usar también el nombre de "O.N.G. CEBRA", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.403, con fecha 31 de diciembre de 2010, en la Notaría de Concepción, de doña María Eugenia Rivera González, bajo la suplencia de don Jorge Eduardo Francisco Ogalde Verdugo, y la escritura pública de fecha 19 de abril de 2011, otorgada ante la Notario Público Titular de la citada Notaría.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
