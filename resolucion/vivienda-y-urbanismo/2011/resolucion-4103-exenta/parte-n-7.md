@@ -1,0 +1,1 @@
+7. Las modificaciones dispuestas por la presente resolución podrán ser aplicadas a selecciones efectuadas con anterioridad a su vigencia, sólo si éstas resultan más favorables para el beneficiario, en cuyo caso se aplicarán a las actuaciones aún no realizadas y/o a los efectos aún no producidos.
