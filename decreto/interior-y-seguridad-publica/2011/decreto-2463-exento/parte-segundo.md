@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 3.500, de 22 de octubre de 2008, del Ministerio del Interior , en lo que se refiere a la autorización para circular en días y horas inhábiles del vehículo placa patente BTYD.16, asignado a la Fiscalía indicada, por haber sido reemplazado por el vehículo ya singularizado.
