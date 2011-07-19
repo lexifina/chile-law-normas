@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Espacio Inter Chile", que podrá usar también el nombre de "O.N.G. Espacio Inter Chile", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 8.372-2010, con fecha 31 de mayo de 2010, en la Notaría de Santiago, de don Osvaldo Pereira González, y la escritura pública de fecha 15 de marzo de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
