@@ -1,6 +1,0 @@
-AUTORIZA CIRCULACIÓN DE VEHÍCULO DE LA DOTACIÓN DE LA SUBSECRETARÍA DE AGRICULTURA, ASIGNADO A LA SECRETARÍA REGIONAL MINISTERIAL DEL BIOBÍO, EN DÍAS Y HORAS INHÁBILES
-Núm. 272 exento.- Santiago, 15 de junio de 2010.- Visto: la providencia Nº 1206, de 2010, del Jefe del Gabinete del Subsecretario de Agricultura; el DFL Nº 294, de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura; el decreto ley Nº 799 de 1974; el decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; el oficio circular Nº 26 de 2003, de los Ministros de Hacienda y de Interior; la circular Nº 26 de 2010, Nº 6, de la Dirección de Presupuestos y la resolución exenta Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando:
-Que el vehículo asignado a la Secretaría Regional Ministerial de la dotación de la Subsecretaría de Agricultura de la Región del Biobío, debe desplazarse a zonas rurales para realizar diversas actividades en terreno, tales como reuniones, actos, ceremonias e inauguraciones dentro y fuera de la ciudad de Concepción, en horarios fuera de la jornada de trabajo, lo que hace necesario que este vehículo pueda circular sin restricción de horarios.
-Que debe autorizarse la circulación de dicho móvil en horario inhábil y en días sábados, domingos y festivos.
-Decreto:
