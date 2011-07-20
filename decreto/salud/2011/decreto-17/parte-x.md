@@ -1,0 +1,4 @@
+1.- Desígnase al Dr. Luis Francisco Uribe Uribe, RUN 5.168.867-8, en el cargo de Director del Servicio de Salud Maule, grado 2º EUS y con 100% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período de seis meses, a contar del 30 de abril de 2011.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El Dr. Luis Francisco Uribe Uribe conserva el cargo de Médico 33 Hrs. Ley 19.664 que sirve en calidad de titular en el Servicio de Salud Maule.
+4. Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Maule.
