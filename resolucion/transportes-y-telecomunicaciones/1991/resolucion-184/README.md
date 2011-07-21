@@ -1,6 +1,6 @@
 # Resolución 184 de 1991, Ministerio de Transportes y Telecomunicaciones: CREA REGISTRO DE PROFESIONALES EN TELECOMUNICACIONES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38509&idVersion=1991-05-08>
-- Date: 1991-05-08 (LeyChile (BCN), versión «Texto Original» vigente desde el 8 de mayo de 1991 (1991-05-08); publicada en el Diario Oficial el 8 de mayo de 1991, promulgada el 17 de abril de 1991)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=38509&idVersion=2011-07-21>
+- Date: 2011-07-21 (LeyChile (BCN), versión «Última Versión» vigente desde el 21 de julio de 2011 (2011-07-21))
 - Text layer: html
 - Units: 1
