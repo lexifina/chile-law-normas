@@ -1,0 +1,1 @@
+Déjase sin efecto la resolución exenta Nº 1.746, de 17 de mayo de 2010, publicada en el Diario Oficial con fecha 22 de mayo de 2010 , que designa integrantes de la Comisión Ley de Transparencia del Servicio de Registro Civil e Identificación, como, así mismo, la Instrucción de Trabajo que regulaba su funcionamiento.
