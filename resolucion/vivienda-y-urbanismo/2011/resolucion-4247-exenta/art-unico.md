@@ -1,0 +1,1 @@
+Artículo único: Rectifícase la resolución exenta Nº 3.816, de 24 de junio de 2011 , publicada en el Diario Oficial de 4 de julio de 2011, en el sentido de corregir el error manifiesto contenido en su parte resolutiva, reemplazando en ésta en el Nº 1 la referencia en su límites "Límite Poniente: Quebrada Los Coigües".
