@@ -1,8 +1,0 @@
-DESIGNA INTEGRANTES DE COMISIÓN LEY DE TRANSPARENCIA DEL SERVICIO DE REGISTRO CIVIL E IDENTIFICACIÓN
-Santiago, 17 de mayo de 2010.- Hoy se resolvió lo que sigue:
-Núm. 1.746 exenta.- Vistos: Lo dispuesto en el DFL Nº1/19.653 de 2000, que Fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el artículo 7º letra t), de la Ley Nº19.477, Orgánica del Servicio de Registro Civil e Identificación; lo dispuesto en la ley 20.285, y según lo establecido en la resolución Nº1.600, de fecha 30 de octubre de 2008, de la Contraloría General de la República, y
-Considerando:
-1.- La necesidad de contar con un órgano de carácter interdisciplinario radicado en el nivel central de carácter, consultivo, de asesoría y capacitación, con facultad de resolver conflictos que se susciten en cada una de las materias definidas y regladas por la Ley de Transparencia Activa y Pasiva,
-2.- Lo establecido en la instrucción de trabajo sobre funcionamiento de la Comisión Ley de Transparencia, que define como su misión la de asesorar a la Jefatura Superior del Servicio en la definición de las políticas, planes, mecanismos y metodologías de la implementación de la ley 20.285; participar en la elaboración de los principales productos de este proceso a través de los roles que les han sido asignados a sus integrantes en las instrucciones de trabajo y circulares; y realizar seguimiento y propuestas de mejora que impacten en el desempeño del proceso vinculado a la norma citada,
-3.- Que para llevar a cabo lo anterior, se requiere establecer formalmente una estructura adecuada a sus objetivos y misión, que facilite la consecución de los objetivos establecidos en la ley 20.285,
-Resuelvo:
