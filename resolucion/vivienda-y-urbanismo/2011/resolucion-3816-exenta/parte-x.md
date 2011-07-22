@@ -1,7 +1,7 @@
 1. Llámase a formulación de propuestas para la selección de nuevos barrios en la comuna de Coyhaique, ubicados dentro del polígono comprendido entre los límites que a continuación se señalan, para la atención a través del Programa de Recuperación de Barrios:
 Límite Norte: Quebrada La Cruz.
 Límite Oriente: Quebrada La Cruz.
-Límite Poniente: Quebrada Los Coques.
+Límite Poniente: Quebrada Los Coigües.
 Límite Sur: Divisadero Oriente - Circunvalación Oriente Poniente - Av. Almirante Simpson.
 2. Las propuestas deberán ser presentadas por la Municipalidad de Coyhaique dentro de treinta días corridos desde la fecha de la presente resolución, conforme al expediente que para estos efectos entregará la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Aysén, en adelante la SEREMI.
 Las propuestas de barrios deberán estar referidas a un máximo de 500 viviendas. No obstante lo anterior, en casos debidamente calificados por el SEREMI, podrán aceptarse propuestas de barrios de más de 500 viviendas, siempre que dicho número no exceda de un 10% de ellas.
