@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Solidaridad Hoy", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de noviembre de 2010 y 3 de marzo de 2011, otorgadas ante el Notario Público de Santiago, don Francisco Rosas Villarroel.
