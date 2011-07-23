@@ -1,0 +1,2 @@
+Artículo primero.- Objeto de "el Programa".
+"El Programa" tiene por objeto generar competencias laborales en personas desempleadas, con el propósito de fomentar su inserción laboral y aumentar sus condiciones de empleabilidad. Lo anterior, a través del desarrollo de actividades de capacitación en oficios determinadas previamente por el Director Nacional de "el SENCE", por medio de un acto administrativo fundado.
