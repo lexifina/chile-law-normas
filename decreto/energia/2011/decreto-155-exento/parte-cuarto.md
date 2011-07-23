@@ -1,0 +1,1 @@
+Artículo cuarto: El concesionario se obliga para el período de prórroga a dar estricto cumplimiento a las disposiciones de la ley Nº19.657; en particular, al deber de informar anualmente en el mes de marzo de cada año sobre las inversiones realizadas y el avance de los trabajos comprometidos en los respectivos decretos de concesión y en el presente decreto.
