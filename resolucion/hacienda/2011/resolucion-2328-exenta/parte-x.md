@@ -1,0 +1,1 @@
+Asígnase al funcionario a contrata don Ricardo Puentes Labra, RUT Nº 10.994.307-K, asimilado al cargo de Profesional Grado 8º E.U.S., con actual desempeño en la Tesorería Regional Santiago Oriente, la función de Director Regional Tesorero Metropolitano Santiago Poniente, desde el 1º de junio al 30 de septiembre de 2011 y mientras sean necesarios sus servicios en esta función.
