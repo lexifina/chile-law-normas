@@ -1,0 +1,1 @@
+ARTÍCULO CUARTO TRANSITORIO.- Mientras no se dicte el decreto supremo que apruebe las Normas Oficiales para la Elaboración de Preparados Farmacéuticos en Recetarios de Farmacia, deberán cumplirse las disposiciones generales de este reglamento.
