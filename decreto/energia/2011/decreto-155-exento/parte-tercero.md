@@ -1,0 +1,1 @@
+Artículo tercero: Las actividades señaladas en el artículo precedente vienen a complementar las actividades comprometidas en los respectivos decretos de concesión, que se encuentren pendientes de ejecución o conclusión, las que mantienen plenamente su vigencia.
