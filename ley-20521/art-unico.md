@@ -1,0 +1,2 @@
+"Artículo único.- Agrégase en el artículo 9º de la ley Nº 19.628 el siguiente inciso final:
+"Prohíbese la realización de todo tipo de predicciones o evaluaciones de riesgo comercial que no estén basadas únicamente en información objetiva relativa a las morosidades o protestos de las personas naturales o jurídicas de las cuales se informa. La infracción a esta prohibición obligará a la eliminación inmediata de dicha información por parte del responsable de la base de datos y dará lugar a la indemnización de perjuicios que corresponda.".".
