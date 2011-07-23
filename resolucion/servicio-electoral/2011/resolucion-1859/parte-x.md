@@ -1,0 +1,2 @@
+1. Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Partido Wallmapuwen".
+2. Requiérase a don Jorge Elías Tadres Hales, Notario Público de Temuco, para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución, de la entidad denominada "Partido Wallmapuwen", en formación, otorgada en esa Notaría con fecha 24 de noviembre de 2007 y modificada por escrituras públicas de fechas 25 de noviembre de 2008, 21 de octubre y 8 de noviembre de 2010, respectivamente.
