@@ -1,0 +1,1 @@
+1.- Rebájase el valor de doce meses, de las Patentes, de 5 a 3,5 por mil del capital propio de cada contribuyente, por las patentes municipales que se deban pagar, a contar del segundo semestre del año 2012,
