@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Portal de Transparencia, en el Diario Oficial y, una vez hecho, archívese.- Por orden del Sr. Alcalde, Luis Becerra Vargas, Administrador Municipal.- Felipe Núñez Ibáñez, Secretario General.
