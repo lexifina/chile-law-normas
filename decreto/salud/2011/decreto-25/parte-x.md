@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Roberto Eduardo Sepúlveda Hermosilla, RUN 7.353.232-9, en el cargo de Director del Servicio de Salud Aysén del General Carlos Ibáñez del Campo, grado 2 EUS, 70% de Asignación de Alta Dirección Pública, en calidad de titular y por un periodo de tres años, a contar del 1º de junio de 2011.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá, en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Aysén del General Carlos Ibáñez del Campo.
