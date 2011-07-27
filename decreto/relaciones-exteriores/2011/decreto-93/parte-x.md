@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante el 29 de junio del año 2011 para que reemplace al señor Alfredo Moreno Charme, Ministro de Relaciones Exteriores, a don Cristián Larroulet Vignau, Ministro Secretaría General de la Presidencia.
