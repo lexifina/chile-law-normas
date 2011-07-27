@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese y archívese.- Por orden del Presidente de la República, Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Álvaro Cruzat Ochagavía, Ministro de Agricultura (S).
