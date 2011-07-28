@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Stel Chile S.A., RUT Nº 96.966.130-6, con domicilio en Agustinas Nº 1490, piso 10, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para eliminar cinco (5) estaciones base, autorizadas por el decreto supremo Nº 12, de 2005, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+2. Autorízase a la concesionaria para eliminar nueve (9) radioenlaces punto a punto, autorizados por el decreto supremo Nº 410, de 2008, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación:
+3. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
