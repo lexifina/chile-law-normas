@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer cargo de Jefe de Departamento de Programación y Control, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización de la Región de Coquimbo, con desempeño en la ciudad de La Serena, cuya convocatoria se publicó en el Diario Oficial de 2 de mayo de 2011.
