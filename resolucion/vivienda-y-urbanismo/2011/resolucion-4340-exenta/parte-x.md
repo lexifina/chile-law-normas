@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer cargo de Jefe de Departamento de Planes y Programas, grado 5º EUR, dependiente de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Aysén del General Carlos Ibáñez del Campo, cuya convocatoria se publicó en el Diario Oficial de 2 de mayo de 2011.
