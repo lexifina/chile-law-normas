@@ -1,0 +1,1 @@
+Por resolución exenta Nº 1.859, de 8 de julio de 2011, de esta Subsecretaría, autorízase a PESCA CHILE S.A. para ampliar actividades pesqueras extractivas con la nave fábrica "Puerto Williams", en el área marítima comprendida entre los paralelos 47° L.S. y 57° L.S., con palangre, por fuera del área de reserva artesanal, sobre el recurso hidrobiológico Jibia o Calamar rojo.
