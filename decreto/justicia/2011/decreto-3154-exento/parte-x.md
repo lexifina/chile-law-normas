@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Corporación Chilena para el Desarrollo e Integración del Joven y Adulto con Síndrome de Down", que podrá usar también el nombre de "O.N.G. Down Chile Desarrollo Permanente", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº485, con fecha 3 de mayo de 2011, en la Notaría de Santiago, de don Iván Tamargo Barros.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
