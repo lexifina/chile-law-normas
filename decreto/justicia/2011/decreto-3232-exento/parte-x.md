@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Amigos de Chépica", que podrá usar la sigla "CACH", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de octubre de 2010, y 19 de mayo de 2011, otorgadas ante el Notario Público de Santiago, don Patricio Raby Benavente.
