@@ -1,0 +1,4 @@
+1º.- Complémentese el decreto supremo MOP Nº 201, de 7 de marzo de 2006 , y declárense caminos públicos, en las áreas urbanas, las calles y avenidas que se individualizan en el punto siguiente.
+2º.- Incorpórense como camino público en la Quinta Región de Valparaíso las siguientes calles o avenidas:
+. El tramo urbano de la Ruta E-765 (La Florida - Las Vizcachas) comprendido entre el cruce de esta vía con la Ruta E-85 (San Felipe - Los Andes) y el límite urbano Oriente de la ciudad de San Esteban.
+3º.- Las calles o avenidas declaradas como camino público en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierda su característica de vía urbana sujeta a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza General y de los Planes Reguladores.
