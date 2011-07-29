@@ -1,0 +1,3 @@
+NOMBRA ABOGADO INTEGRANTE DEL TRIBUNAL DE CONTRATACIÓN PÚBLICA, EN CALIDAD DE SUPLENTE
+Núm. 513.- Santiago, 20 de abril de 2011.- Vistos: Lo dispuesto en el artículo 22 de la ley 19.886; el oficio Nº 206, de la Corte Suprema, de 22 de marzo de 2011; los artículos 24 y 32 Nº 10, de la Constitución Política de la República de Chile; el auto acordado de la Corte Suprema, de 17 de julio de 2003, que se consigna en el acta Nº 81-2003, de 20 de octubre de 2003, publicado en el Diario Oficial de 30 de diciembre de 2003, modificado por el auto acordado de 1 de junio de 2007, que da cuenta acta Nº 87-2007, y auto acordado de 5 de septiembre de 2008, que da cuenta acta Nº 188-2008; y la resolución Nº 1.600, de la Contraloría General de la República, de 2008,
+Decreto:
