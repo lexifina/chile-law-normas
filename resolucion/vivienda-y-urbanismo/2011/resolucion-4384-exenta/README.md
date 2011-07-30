@@ -1,0 +1,6 @@
+# Resolución 4384 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN EXENTA Nº 1.019, DE 2009, Y SUS MODIFICACIONES, QUE LLAMA A POSTULACIÓN NACIONAL DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA EL AÑO 2009, Y EN ESPECIAL LA DISPUESTA POR LA RESOLUCIÓN EXENTA Nº 8.375, DE 2009. MODIFICA ASIMISMO LA RESOLUCIÓN EXENTA Nº 8.375, DE 2009, QUE DISPONE LA ASIGNACIÓN DE RECURSOS POR TÍTULOS EN CADA REGIÓN Y APRUEBA LAS NÓMINAS DE POSTULANTES SELECCIONADOS EN EL MES DE SEPTIEMBRE DE 2009 PARA LOS TÍTULOS I, II Y III DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1028158&idVersion=2011-07-30>
+- Date: 2011-07-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de julio de 2011 (2011-07-30); publicada en el Diario Oficial el 30 de julio de 2011, promulgada el 25 de julio de 2011)
+- Text layer: html
+- Units: full text (no article headings found)
