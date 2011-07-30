@@ -1,0 +1,2 @@
+1. Desde el 6 al 8 de julio de 2011, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior y Seguridad Pública, don Rodrigo Hinzpeter Kirberg.
+2. Los días 9 y 10 de julio de 2011, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro de Defensa Nacional, don Andrés Allamand Zavala.
