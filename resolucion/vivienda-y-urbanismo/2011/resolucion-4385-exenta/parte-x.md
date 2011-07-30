@@ -1,0 +1,3 @@
+Modifícase la resolución exenta Nº 8.432 (V. y U.), de 2008 , en la siguiente forma:
+1. Reemplázase en la tabla inserta en el Resuelvo único de esta Resolución, que indica los recursos dispuestos para la asignación de subsidios a los postulantes por región del país, las filas correspondientes a la Región Metropolitana y al "Total" por las siguientes:
+2. Reemplázase en la nómina de postulantes seleccionados para el otorgamiento de un Subsidio Habitacional Rural, correspondiente al proceso de selección del mes de octubre de 2008, los montos indicados en las columnas "Total Subsidios Solicitados (UF)" y "Total Subsidios + Asistencia Técnica (UF)" en las filas de los seleccionados de la comuna de Curacaví que se identifican a continuación:
