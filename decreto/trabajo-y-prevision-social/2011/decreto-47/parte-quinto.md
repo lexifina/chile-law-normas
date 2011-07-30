@@ -1,0 +1,2 @@
+Artículo quinto.- Forma de Participación de las APIL en el Programa:
+Podrán participar en la ejecución de este Programa personas y/o entidades privadas; su contratación se efectuará por licitación pública o privada o trato o contratación directa, de conformidad a lo dispuesto en la Ley Nº 19.886 de Bases sobre Contratos Administrativos de Suministro y Prestación de Servicios y su Reglamento contenido en el decreto supremo Nº 250, de 2004, del Ministerio de Hacienda.
