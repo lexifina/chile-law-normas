@@ -1,0 +1,1 @@
+Artículo sexto: La Dirección de Obras Municipales deberá pronunciarse respecto del proyecto acompañado dentro del plazo de 15 días, y si fuere procedente, informará favorablemente dichos antecedentes al Alcalde, solicitando la dictación del respectivo decreto de Permiso Precario.
