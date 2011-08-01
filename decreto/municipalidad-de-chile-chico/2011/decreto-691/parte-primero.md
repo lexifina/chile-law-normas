@@ -1,0 +1,1 @@
+Artículo primero: La presente ordenanza será aplicable con sujeción a lo establecido en la Ley Nº 19.300, sobre Bases Generales del Medio Ambiente y sus normas reglamentarias complementarias, como asimismo a la legislación nacional existente en materia de contaminación acústica.
