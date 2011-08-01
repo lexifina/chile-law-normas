@@ -1,0 +1,1 @@
+Primero: Déjase sin efecto decreto Nº 5.052 de fecha diciembre 12 de 2006, que aprueba Ordenanza Nº 45, de Ocupación de bienes nacionales de uso público que corresponden a calles, pasajes sin salida y pasajes peatonales que permite su cierro.
