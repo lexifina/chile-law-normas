@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Sobre Municiones en Racimo, adoptada en la Conferencia Diplomática de Dublín, el 30 de mayo de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
