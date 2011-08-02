@@ -1,0 +1,1 @@
+I.- Establécense las Normas Urbanísticas aplicables al área identificada en la Memoria Explicativa que se adjunta a folios 01 al 04 y graficadas en el Plano PRCQ-AUS Nº 1, que constan en el expediente de esta resolución, todos los cuales forman parte del presente decreto y pasan a formar parte integrante del Plan Regulador de la comuna de Quilpué.
