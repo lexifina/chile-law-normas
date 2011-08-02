@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y manténgase la presente resolución en un lugar visible para el público.- Juan Miguel Fuente-Alba Poblete, General de Ejército, Comandante en Jefe.
