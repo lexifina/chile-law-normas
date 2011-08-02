@@ -1,0 +1,2 @@
+Artículo 1° Transitorio
+Respecto al predio en el cual se encuentra emplazado el aeródromo "General Freire" de Curicó, en tanto no cambie su localización actual, regirán las zonas de protección establecidas por el decreto N° 817, de 1997, del Ministerio de Defensa Nacional. En el momento en que éste se desplace, regirán las disposiciones específicas señaladas para cada una de las zonas del presente Plan.

@@ -1,0 +1,1 @@
+1.- Atendidos los vicios de legalidad que la afectaron, representados en oficio Nº 003675 de fecha 29.06.2010 de la Contraloría General de la República, Región del Maule invalídase la resolución afecta Nº 21 de fecha 05 de febrero de 2010 del Gobierno Regional del Maule y reemplázase por la presente resolución que promulga el Plan Regulador Comunal de la comuna de Curicó;
