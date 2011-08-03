@@ -1,0 +1,1 @@
+Establécese, a contar de la fecha del presente decreto exento, como subrogante del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, en caso de ausencia o impedimento de su titular, al Sr. Secretario Regional Ministerial de Planificación de la Región de Valparaíso.
