@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.040, de 27 julio de 2011 de esta Subsecretaría, la distribución de la fracción artesanal de la pesquería artesanal de Merluza común correspondiente a las Áreas Norte 2 y Sur de la VII Región, sometidas al Régimen Artesanal de Extracción por organizaciones de pescadores artesanales, periodo julio-diciembre de 2011, expresada en toneladas, se efectuará de la siguiente manera:
+.
