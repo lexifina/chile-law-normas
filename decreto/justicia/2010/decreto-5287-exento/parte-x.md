@@ -1,6 +1,0 @@
-1.- Desígnanse a las personas que se indican, como subrogantes de la Secretaria Regional Ministerial de Justicia de la Región del Libertador Bernardo O'Higgins, en caso de ausencia o impedimento de la titular, a contar del 2 de agosto de 2010:
-1er. Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio de Registro Civil e Identificación, Región del Libertador Bernardo O'Higgins, correspondiente al grado 5º de la E.U.S.
-2do. Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio Nacional de Menores, Región del Libertador Bernardo O'Higgins, correspondiente al grado 7º de la E.U.S.
-3er. Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional de Gendarmería de Chile, Región del Libertador Bernardo O'Higgins, correspondiente al grado 4º de la E.U.S.
-4to. Subrogante: Quien sirva en calidad de titular, el cargo de Director/a Regional del Servicio Médico Legal, Región del Libertador Bernardo O'Higgins, correspondiente al grado 5º de la E.U.S.
-2.- Déjase sin efecto el decreto exento Nº 1.004, de 17 de febrero de 2010 , que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región del Libertador Bernardo O'Higgins.
