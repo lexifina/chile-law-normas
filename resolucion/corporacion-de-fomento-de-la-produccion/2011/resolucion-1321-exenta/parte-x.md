@@ -1,0 +1,4 @@
+I.- Ejecútase el Acuerdo del Comité de Asignación de Fondos - CAF adoptado en la sesión Nº 12/2011, efectuada el 12 de julio de 2011, modificando la resolución (E) Nº 1.379, de 2009 , emanada del Gerente de Fomento, que regula la Tipología de Intervención "Preinversión en Riego", en el marco del instrumento Preinversión, reemplazando el primer párrafo de su numeral 6º por el siguiente:
+"6.- Consideraciones Normativas
+La ejecución de los proyectos de consultorías señalados, será realizada por consultores inscritos en el "Área General" del Registro Nacional de Consultores de la Comisión Nacional de Riego.".
+II.- Los proyectos cuya pertinencia haya sido presentada para la aprobación de la Dirección Regional de CORFO con antelación a la entrada en vigencia de esta normativa, continuarán regidos por la resolución (E) Nº 1.379, de 2009, hasta su total ejecución.
