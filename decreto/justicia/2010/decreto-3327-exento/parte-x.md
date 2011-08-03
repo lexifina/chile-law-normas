@@ -1,0 +1,6 @@
+1.- Desígnase como subrogantes del Secretario Regional Ministerial de Justicia de la Región del Libertador General Bernardo O'Higgins, en caso de ausencia o impedimento del titular, a contar de la fecha del presente decreto exento:
+. 1º Subrogante: Quien sirva, en calidad de titular, el cargo de Director/a Regional del Servicio Nacional de Menores, de la Región del Libertador General Bernardo O'Higgins, correspondiente al grado 7º de la E.U.S.
+. 2º Subrogante: Quien sirva, en calidad de titular, el cargo de Director/a Regional del Servicio de Registro Civil e Identificación, de la Región del Libertador General Bernardo O'Higgins, correspondiente al grado 5º de la E.U.S.
+. 3º Subrogante: Quien sirva, en calidad de titular, el cargo de Director/a Regional de Gendarmería de Chile, de la Región del Libertador General Bernardo O'Higgins, correspondiente al grado 4º de la E.U.S.
+. 4º Subrogante: Quien sirva, en calidad de titular, el cargo de Director/a Regional del Servicio Médico Legal de la Región del Libertador General Bernardo O'Higgins, correspondiente al grado 5º de la E.U.S.
+2.- Déjase sin efecto el decreto exento Nº 5.287, de 2010, del Ministerio de Justicia , que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región del Libertador General Bernardo O'Higgins.
