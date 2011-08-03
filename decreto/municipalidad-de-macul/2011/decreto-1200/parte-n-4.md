@@ -1,0 +1,1 @@
+4. Archívense los originales de la Modificación Nº 3 al Plan Regulador Comunal de Macul con todos sus antecedentes, en el Municipio, una copia oficial en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Secretaría Regional de ese mismo Ministerio.
