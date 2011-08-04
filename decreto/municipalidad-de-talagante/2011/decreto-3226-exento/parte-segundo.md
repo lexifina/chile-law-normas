@@ -1,0 +1,1 @@
+Artículo segundo: Derógase el Plano Oficial de Urbanización de Talagante, aprobado por DS Nº 271, de fecha 23 de enero de 1946, del Ministerio de Obras Públicas, y sus modificaciones y seccionales posteriores.
