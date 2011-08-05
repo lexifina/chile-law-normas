@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Manos de Mujer" Tu Red de Oportunidades - Chile", que podrá usar también el nombre de "O.N.G. "Manos de Mujer"", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 14, con fecha 18 de enero de 2011, en la Notaría de Ñuñoa, de don Juan Eugenio del Real Armas, y la escritura pública de fecha 12 de julio de 2011, otorgada ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
