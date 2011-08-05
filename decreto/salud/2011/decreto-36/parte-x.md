@@ -1,0 +1,1 @@
+Prorrógase hasta el 15 de septiembre de 2011 la vigencia del decreto Nº 28, de 17 de junio de 2011, del Ministerio de Salud , que decreta alerta sanitaria y otorga facultades extraordinarias para combatir los efectos de la propagación del virus sincicial.
