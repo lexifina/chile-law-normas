@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- Andrés Allamand Zavala, Ministro de Defensa Nacional.- Joaquín Lavín Infante, Ministro de Educación.
+Transcribo para su conocimiento decreto afecto Nº 10 de 22-02-2011.- Saluda atentamente a Ud., Jorge Díaz Anaiz, Subsecretario de Salud Pública.
