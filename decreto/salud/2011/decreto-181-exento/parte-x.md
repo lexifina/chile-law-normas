@@ -5,7 +5,7 @@ Dra. Juana del Carmen Pérez Moraga, RUT 5.646.383-6, Subdirector Médico del Se
 Segundo Orden de Subrogancia
 Sr. Max Pizarro Pavez, RUT 10.475.557-7, Subdirector Administrativo del Servicio de Salud, Titular.
 Tercer Orden de Subrogancia
-Dr. Juan Pablo Mattatall Lankin, RUT 7.358.353-6, Director del Hospital de Antofagasta, Suplente.
+Dr. Juan Pablo Mattatall Lankin, RUT 7.358.353-6, Director del Hospital de Antofagasta Subrogante.
 Cuarto Orden de Subrogancia
 Sr. Enrique Bastías Nieto, RUT 12.838.828-1, Director del Hospital de Calama, Titular
 Quinto Orden de Subrogancia
