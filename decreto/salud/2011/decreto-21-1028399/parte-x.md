@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por la Dra. María Graciela Saldías Muñoz, RUN 6.803.266-0, al cargo de Directora del Servicio de Salud Concepción, grado 2º E.U.S. titular, a contar del 17 de mayo de 2011.
+2.- Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- Los gastos que demande lo señalado en el párrafo precedente se cargarán al Presupuesto del Servicio de Salud Concepción.
