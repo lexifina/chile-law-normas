@@ -1,0 +1,2 @@
+Exímese a la "Corporación Primera Infancia de la Cámara Chilena de la Construcción", RUT Nº 65.981.140-5, de la obligación de pagar el Impuesto de Primera Categoría de la Ley sobre Impuesto a la Renta, de acuerdo a lo establecido en el Nº 4 del artículo 40, de la mencionada ley.
+El Servicio de Impuestos internos deberá verificar periódicamente si se mantienen las circunstancias que justifican la exención concedida.
