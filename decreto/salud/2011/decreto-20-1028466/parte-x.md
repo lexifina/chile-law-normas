@@ -1,0 +1,4 @@
+1.- Prorróguese la designación de la Dra. Carolina Eugenia Torres Riobó, RUN 11.708.760-3, en el cargo de Directora del Servicio de Salud Coquimbo, grado 2º EUS y con 75% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional a contar del 16 de mayo de 2011 y mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder de un período de seis meses.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- La Dra. Carolina Eugenia Torres Riobó conserva el cargo de Subdirector Médico Gr. 3 EUS, que sirve en calidad de titular en el Servicio de Salud Coquimbo.
+4.- Impútese el gasto correspondiente al subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Salud Coquimbo.
