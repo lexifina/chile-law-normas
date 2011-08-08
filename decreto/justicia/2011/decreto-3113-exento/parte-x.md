@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Profesionales para la Región", que podrá usar también el nombre de "O.N.G. para la Región", con domicilio en la Provincia de Concepción, Octava Región del Bío Bío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº1.032, con fecha 14 de abril de 2011, en la Notaría de Santiago, de don Ramón García Carrasco, bajo la suplencia de don Francisco Santibáñez Yáñez.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
