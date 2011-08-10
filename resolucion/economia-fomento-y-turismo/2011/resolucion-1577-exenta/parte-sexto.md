@@ -1,0 +1,1 @@
+Artúculo sexto: Deróganse la resoluciones exentas Nº 2.638, de 2008 , y Nº 2.216, de 2010 , ambas del Servicio Nacional de Pesca, publicadas, respectivamente, en el Diario Oficial de fecha 15 de octubre de 2008 y 30 de diciembre de 2010.
