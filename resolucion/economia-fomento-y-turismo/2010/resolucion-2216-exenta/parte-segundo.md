@@ -1,1 +1,0 @@
-Artículo segundo: Lo dispuesto en la presente resolución regirá a contar de su publicación en el Diario Oficial, salvo lo dispuesto en el numeral primero del artículo precedente, que regirá transcurridos dos meses contados desde la publicación de la resolución que fije las condiciones de manejo sanitario antes aludidas.
