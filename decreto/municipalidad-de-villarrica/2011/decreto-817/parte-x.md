@@ -1,0 +1,1 @@
+Postérgase el otorgamiento de permisos de subdivisión, loteo o urbanización predial y de construcciones, para las zonas ZE-5 y ZE-5A y ZE-6 del actual Plan Regulador Comunal de Villarrica, por un plazo de dos meses, a contar de la fecha de publicación del presente decreto en el Diario Oficial.
