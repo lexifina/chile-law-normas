@@ -1,0 +1,3 @@
+1º Apruébase el procedimiento de toma de muestras sanguíneas para la realización de exámenes de alcoholemias en servicio móvil apto técnicamente para el procedimiento, Ambulancia placa patente CF GD 34, de dependencia del Servicio de Atención Primaria de Urgencia - SAPU, Alejandro del Río, ubicado en Gandarilla 105, comuna de Puente Alto, cuya Médico Responsable es su Directora, la Dra. Mildred Rojas Neira.
+Para la habilitación permanente, se realizarán fiscalizaciones periódicas y revisiones de cumplimiento técnico por personal del Departamento de Laboratorios - Unidad de Alcoholemias - del Servicio Médico Legal.
+2º Ordénase la publicación de la presente resolución en el Diario Oficial.
