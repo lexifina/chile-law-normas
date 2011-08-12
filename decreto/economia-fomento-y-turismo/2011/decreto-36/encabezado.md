@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DEL XVIII CENSO NACIONAL DE POBLACIÓN Y VII DE VIVIENDA
+Núm. 36.- Santiago, 9 de febrero de 2011.- Visto: Lo dispuesto en la ley Nº 17.374 ; en el decreto supremo Nº 321, de 2009, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo, publicado en el Diario Oficial el día 12 de febrero de 2010 , y en el decreto supremo Nº 236, de 2010, del Ministerio de Economía, Fomento y Turismo, publicado en el Diario Oficial de fecha 30 de octubre de 2010 ; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
+Apruébese el siguiente Reglamento del XVIII Censo Nacional de Población y VII de Vivienda.
