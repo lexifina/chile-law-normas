@@ -1,0 +1,2 @@
+Compleméntese el decreto exento Nº 3.046, de 17 de junio de 2011 , que aprueba la Ordenanza que Regula la Instalación y Funcionamiento de Juegos Electrónicos, Entretención, Máquinas de Habilidad, Destreza o Juegos Similares en el sentido de agregar el siguiente artículo.
+"Artículo Nº 3: Las disposiciones de la presente Ordenanza son complementarias a las normas legales que regula esta materia tales como: Ley General de Urbanismo y Construcciones, Ley de Rentas Municipales, Código Sanitario, ley Nº19.995 de Casinos y Juegos y cualquier otro texto legal sobre esta materia".
