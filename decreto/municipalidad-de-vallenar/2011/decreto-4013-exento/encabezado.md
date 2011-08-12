@@ -1,0 +1,3 @@
+COMPLEMENTA ORDENANZA QUE REGULA LA INSTALACIÓN Y FUNCIONAMIENTO DE JUEGOS ELECTRÓNICOS, ENTRETENCIÓN, MÁQUINAS DE HABILIDAD, DESTREZA O JUEGOS SIMILARES
+Núm. 4.013 exento.- Vallenar, 29 de julio de 2011.- Vistos: Decreto exento Nº3.046 de fecha 17 de junio de 2011, que aprueba Ordenanza que Regula la Instalación y Funcionamiento de Juegos Electrónicos, Entretención, Máquinas de Habilidad, Destreza o Juegos Similares, publicación Ordenanza en el Diario Oficial de fecha 7 de julio de 2007, la necesidad de complementar el decreto exento, y teniendo presente las atribuciones que me confiere la ley Nº 18.695 de 1988 Orgánica Constitucional de Municipalidades.
+Decreto:
