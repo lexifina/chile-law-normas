@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese y publíquese.- Fernando Echeverría Vial, Intendente y Presidente Consejo Regional Metropolitano de Santiago.- Alberto Lira Moller, Secretario Ejecutivo Consejo Regional Metropolitano de Santiago.
