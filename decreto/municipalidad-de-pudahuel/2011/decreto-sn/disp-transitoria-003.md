@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- A las comunidades y asociaciones indígenas reguladas en la ley Nº 19.253, se les aplicarán, para la constitución del primer Consejo y en tanto no exista registro de organizaciones de interés público, los artículos 22 y siguientes de este Reglamento.
