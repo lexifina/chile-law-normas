@@ -1,0 +1,7 @@
+REGLAMENTA LA EJECUCIÓN DE LAS ASIGNACIONES PRESUPUESTARIAS DESTINADAS A IMPLEMENTAR UN SISTEMA DE INFORMACIÓN PARA PROCESAR, GENERAR Y ENTREGAR INFORMACIÓN RELATIVA A LA ADMINISTRACIÓN Y FISCALIZACIÓN DE LAS SUBVENCIONES A LOS ESTABLECIMIENTOS EDUCACIONALES
+Núm. 216.- Santiago, 16 de mayo de 2011.- Considerando:
+Que, la ley Nº 20.481, de Presupuestos del Sector Público para el año 2011, partida 09, capítulo 01, programa 21, subtítulo 24, ítem 03, asignación 532, glosa 04 y subtítulo 33, ítem 03, asignación 010, glosa 04, contempla la Asignación Presupuestaria denominada "Sistema de Información y Gestión Escolar" la cual consigna recursos destinados a implementar un sistema de Información para procesar, generar y entregar información relativa a la administración y fiscalización de las subvenciones a los establecimientos educacionales.
+Que, para dichos fines se considera la adquisición y el desarrollo de sistemas de información, además de la contratación de servicios que permitan desarrollar y procesar información.
+Que, la citada glosa presupuestaria señala que, mediante resolución del Ministerio de Educación, visado por la Dirección de Presupuestos, se reglamentará la forma cómo se ejecutarán estos recursos y las acciones y actividades que se financiarán, y
+Visto: Lo dispuesto en ley Nº 18.956, que reestructura el Ministerio de Educación; en la ley Nº 20.481 , de Presupuestos del Sector Público para el año 2011; en el DFL Nº 2 de Educación, de 1998, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Resuelvo:
