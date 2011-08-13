@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento de Operaciones Habitacionales, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización de la Región del Maule, con desempeño en la ciudad de Talca, cuya convocatoria se publicó en el Diario Oficial el día 2 de mayo de 2011.
