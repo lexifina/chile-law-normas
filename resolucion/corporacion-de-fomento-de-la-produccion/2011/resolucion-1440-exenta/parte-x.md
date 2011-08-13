@@ -1,0 +1,3 @@
+Ejecútase el Acuerdo del Comité de Asignación de Fondos-CAF adoptado en la Sesión Nº 13/2011, efectuada el 2 de agosto de 2011, que aprobó como Caso Especial para el Programa Proyectos Asociativos de Fomento-PROFO, el denominado "PROFO AYSÉN", por el que se estableció lo siguiente:
+"1.- Atendido el número menor de empresas existentes en la Región de Aysén del General Carlos Ibáñez del Campo, los Proyectos Asociativos de Fomento-PROFOS que allí se constituyan deberán contar al menos con 3 empresas y cumplir con los restantes requisitos establecidos para el instrumento.
+2.- Facúltase para ejecutar el presente acuerdo de inmediato, sin perjuicio de la posterior tramitación y firma del Acta.".
