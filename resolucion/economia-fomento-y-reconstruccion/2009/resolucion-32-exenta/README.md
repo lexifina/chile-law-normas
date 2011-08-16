@@ -1,6 +1,6 @@
 # Resolución 32 EXENTA de 2009, Ministerio de Economía, Fomento y Reconstrucción: APRUEBA NORMA GENERAL DE PARTICIPACIÓN CIUDADANA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1003125&idVersion=2009-06-06>
-- Date: 2009-06-06 (LeyChile (BCN), versión «Texto Original» vigente desde el 6 de junio de 2009 (2009-06-06); publicada en el Diario Oficial el 6 de junio de 2009, promulgada el 31 de marzo de 2009)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1003125&idVersion=2011-08-16>
+- Date: 2011-08-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de agosto de 2011 (2011-08-16))
 - Text layer: html
 - Units: 17
