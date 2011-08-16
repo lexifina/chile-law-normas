@@ -1,0 +1,2 @@
+Anótese, comuníquese, transcríbase el presente decreto a todas las Unidades Municipales y al Juzgado de Policía Local de Peñalolén; publíquese de acuerdo a la ley Nº 20.285 en la web Municipal, cúmplase y hecho archívese.- Claudio Orrego Larraín, Alcalde.- Luz Marina Román Duk, Secretario Municipal.
+Lo que comunico a Ud., para su conocimiento y fines pertinentes.- Luz Marina Román Duk, Secretario Municipal.
