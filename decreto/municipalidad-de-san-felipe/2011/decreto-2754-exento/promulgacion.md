@@ -1,0 +1,1 @@
+Anótese, publíquese, comuníquese la presente Ordenanza a las Direcciones, Departamentos y Oficinas Municipales, quedando una copia de ésta en Secretaría Municipal (Oficina de Partes) a disposición del público, hecho archívese.- Jaime Amar Amar, Alcalde.- Ema García Iturrieta, Secretario Municipal.
