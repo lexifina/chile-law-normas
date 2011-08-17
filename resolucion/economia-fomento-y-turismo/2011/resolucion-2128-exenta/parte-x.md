@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.128, de 9 de agosto de 2011, de esta Subsecretaría, la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería Jurel, declarada en estado de plena explotación y sometida a dicho régimen de administración en el área marítima de la XV, I y II Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2011, es la siguiente:
+.
