@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Fundación Rarín", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de noviembre de 2010 y 20 de mayo de 201l, ambas otorgadas ante el Notario Público de Santiago, don Sebastián Aninat Salas, suplente del titular, don Álvaro Bianchi Rosas.
