@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.125, de 9 de agosto de 2011, de esta Subsecretaría, la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en la unidad de pesquería de Congrio dorado, declarada en estado de plena explotación y sometido a dicho régimen de administración en el área marítima comprendida entre el paralelo 41º28,6 L.S. y el paralelo 47º L.S., en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2011, es la siguiente:
+.
