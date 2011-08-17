@@ -1,0 +1,6 @@
+1. Autorízase al "Banco de Solidaridad Estudiantil de Valparaíso" para realizar una colecta pública, en las comunas de Valparaíso, Viña del Mar, Concón, Quilpué y Villa Alemana, el día 6 de septiembre de 2011.
+2. Las utilidades producto de esta colecta serán para ayudar a la educación de jóvenes que carezcan de recursos y que acrediten buena conducta, aplicación y aprovechamiento en sus estudios.
+3. Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por la Intendencia, Gobernación Provincial o por las personas que sean designadas para que representen a dichas autoridades.
+4. La institución objeto de la presente autorización deberá acreditar la publicación de la presente resolución en el Diario Oficial con anterioridad a la fecha de la colecta.
+5. Dentro de los sesenta días siguientes a la realización de la colecta, se deberá remitir a esta Intendencia, un informe detallado del monto recaudado y de su inversión.
+6. El incumplimiento a lo dispuesto en el Reglamento sobre realizaciones de colectas, DS 955 (I) de 1974, y de sus modificaciones, será causal suficiente para denegar, a la persona jurídica infractora, en el futuro, otra autorización similar, sin perjuicio de la responsabilidad civil y penal en que pudiera incurrir.
