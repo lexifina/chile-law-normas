@@ -1,0 +1,2 @@
+Por resolución exenta Nº 2.123, de 9 de agosto de 2011, de esta Subsecretaría, la nómina de armadores y embarcaciones que cumplen con los requisitos legales para operar en las unidades de pesquería de Anchoveta y Sardina común declarada en estado de plena explotación y sometida a dicho régimen de administración, en el área marítima comprendida entre la V a X Regiones, en el área señalada en sus respectivas autorizaciones, al 30 de junio de 2011, es la siguiente:
+.
