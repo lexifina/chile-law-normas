@@ -1,0 +1,1 @@
+IV. Publíquese el presente acto administrativo en el Diario Oficial y en el sitio de dominio electrónico de la Comisión Nacional de Energía, www.cne.cl, a efectos de dar cumplimiento a los requisitos de publicidad establecidos en la ley Nº 20.285.
