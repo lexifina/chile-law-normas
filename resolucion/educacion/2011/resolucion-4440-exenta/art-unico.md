@@ -1,0 +1,1 @@
+Artículo único: Reemplázase el calendario nacional de examinación del programa de nivelación básica y media de adultos, a que se refiere el artículo único de la resolución exenta Nº 5.187, de 2010, del Ministerio de Educación por el siguiente:
