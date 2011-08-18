@@ -1,0 +1,8 @@
+Modifícase las concesiones de Servicio Público de Transmisión de Datos, otorgada a la empresa Entel PCS Telecomunicaciones S.A., R.U.T. Nº 96.806.980-2, con domicilio en Av. Andrés Bello Nº 2711, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a modificar la ubicación de una (1) estación base, autorizada mediante decreto supremo N°15 de 2010, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+Las demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo N°15 de 2010, del Ministerio de Transportes y Telecomunicaciones.
+2. Los plazos máximos se indican a continuación.
+3. Autorízase a cambiar el nombre de una (1) estación base, autorizada mediante decreto supremo N°15 de 2010, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+4. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. La resolución exenta Nº 1.489 de 31.03.2011, que autorizó provisoriamente la modificación de la concesión, dictada por el Ministerio de Transportes y Telecomunicaciones, se extinguirá al momento de la publicación del presente decreto en el Diario Oficial.
+6. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
