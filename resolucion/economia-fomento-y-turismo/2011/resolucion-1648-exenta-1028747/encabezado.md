@@ -1,0 +1,7 @@
+ESTABLECE PROCEDIMIENTO PARA LA APLICACIÓN DEL ARTÍCULO 9° DEL DECRETO Nº320, DE 2001, DEL MINISTERIO DE ECONOMÍA, FOMENTO Y RECONSTRUCCIÓN, ACTUALMENTE MINISTERIO DE ECONOMÍA, FOMENTO Y TURISMO, QUE APRUEBA EL REGLAMENTO AMBIENTAL PARA LA ACUICULTURA
+Núm. 1.648 exenta.- Valparaíso, 9 de agosto de 2011.- Vistos: Lo dispuesto en el DFL N° 5, de 1983; el DS 430, de 1991, que fija el texto refundido, coordinado y sistematizado de la Ley General de Pesca y Acuicultura; el DS 320, de 2001, Reglamento Ambiental para la Acuicultura, todos del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo, y la resolución N°1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1° Que de conformidad con el artículo 28° letra a) del DFL N° 5, mencionado en Vistos, corresponde al Director Nacional del Servicio Nacional de Pesca, dictar las resoluciones para la aplicación y fiscalización de las leyes y reglamentos sobre pesca, caza marítima y demás formas de explotación de los recursos hidrobiológicos.
+2° Que, el artículo 9 del Reglamento Ambiental para la Acuicultura, citado en Vistos, establece las condiciones generales y específicas bajo las cuales debe realizarse la limpieza y lavado de las artes de cultivo.
+3° Que se ha estimado necesario establecer un procedimiento para efectos de aplicar y fiscalizar lo dispuesto en la disposición citada en el considerando precedente.
+Resuelvo:
