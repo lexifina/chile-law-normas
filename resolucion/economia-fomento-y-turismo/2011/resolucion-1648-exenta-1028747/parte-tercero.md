@@ -1,0 +1,1 @@
+Artículo tercero: El incumplimiento de lo dispuesto en la presente resolución será sancionado conforme a las disposiciones de la Ley General de Pesca y Acuicultura, cuyo texto refundido fue fijado por DS 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción, actualmente Ministerio de Economía, Fomento y Turismo.
