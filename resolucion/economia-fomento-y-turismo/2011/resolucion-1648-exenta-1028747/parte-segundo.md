@@ -1,0 +1,1 @@
+Artículo segundo: Lo dispuesto en la presente resolución se aplicará sin perjuicio de las demás disposiciones que corresponda establecer a otras autoridades competentes o que se encuentren contenidas en otras leyes y reglamentos.
