@@ -1,0 +1,8 @@
+MODIFICA REGLAMENTO DEL FONDO DE CONSERVACIÓN, RECUPERACIÓN Y MANEJO SUSTENTABLE DEL BOSQUE NATIVO
+Núm. 11.- Santiago, 14 de febrero de 2011.- Visto: El artículo 32 Nº 6 de la Constitución Política de la República; el DFL Nº 294, de 1960, Orgánico del Ministerio de Agricultura; el artículo 5 Transitorio de la ley Nº 20.283 sobre Recuperación del Bosque Nativo y Fomento Forestal; el decreto Nº 95, de 2008, del Ministerio de Agricultura, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que la Ley Nº 20.283, sobre Recuperación del Bosque Nativo y Fomento Forestal, crea un Fondo concursable destinado a la conservación, recuperación y manejo sustentable del bosque nativo a través del cual se otorgarán bonificaciones para contribuir a solventar los costos de actividades inherentes a los objetivos de la creación de ese Fondo.
+Que el artículo 26 de la ley Nº 20.283, establece que un reglamento deberá fijar las actividades que podrán obtener la bonificación; y que el mismo regulará y fijará, además, los criterios de priorización de los terrenos, de focalización y de asignación de las bonificaciones contenidas en esta ley.
+Que el decreto supremo Nº 95, de 26 de noviembre de 2008, fijó el Reglamento del Fondo de Conservación, Recuperación y Manejo Sustentable del Bosque Nativo.
+Que se ha estimado necesario incorporar algunas adecuaciones al texto del referido reglamento, las que han sido aprobadas por el Consejo Consultivo del Bosque Nativo en sus 3ª y 5ª sesiones ordinarias, llevadas a cabo los días miércoles 16 de junio y 26 de octubre, ambas de 2010, en conformidad a lo dispuesto en la letra b), del inciso quinto del artículo 33 de la ley 20.283.
+Decreto:
