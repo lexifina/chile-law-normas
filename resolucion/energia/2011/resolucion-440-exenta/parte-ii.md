@@ -1,0 +1,1 @@
+II. Díctese el acto administrativo, al que se refiere el artículo 6º de la Norma aprobada en el numeral I que precede, dentro de un plazo no superior a los 12 meses siguientes de la total tramitación del presente acto administrativo.
