@@ -1,0 +1,1 @@
+Artículo segundo: Remítase copia de la escritura pública de transferencia de la concesión de exploración denominada "Colpitas", ya identificada, conjuntamente con una copia del presente decreto supremo, al Servicio Nacional de Geología y Minería para el efecto previsto en el artículo 48 del reglamento de la ley Nº19.657.
