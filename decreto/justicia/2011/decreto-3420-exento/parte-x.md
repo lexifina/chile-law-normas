@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Alexander Selkirk", con domicilio en la povincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se hade regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de marzo y 6 de junio, ambas de 2011,y otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
