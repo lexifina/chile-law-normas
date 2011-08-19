@@ -1,4 +1,4 @@
-ORDENANZA
+> ORDENANZA
 PLAN REGULADOR METROPOLITANO DE CONCEPCION
 T I T U L O I
 DISPOSICIONES GENERALES
@@ -1056,12 +1056,12 @@ T I T U L O VII
 INFRAESTRUCTURA METROPOLITANA
 ARTICULO 7.0.1.- Para los efectos de aplicación del presente PRMC, se entenderá por Infraestructura Metropolitana la zonificación de terminales de transporte; la vialidad estructurante, y otras redes y husos de infraestructura de importancia metropolitana.
 CAPITULO VII. 1 VIALIDAD ESTRUCTURANTE METROPOLITANA
-ARTICULO 7.1.1.- La vialidad estructurante del presente plan regulador metropolitano corresponde a la red de vías metropolitanas expresas, troncales y colectoras que se consignan en el plano PRMC-02, y representa una estructura general, cuya ubicación y características definitivas deberá ser ratificada, detallada y precisada en los planes regula dores comunales o seccionales.
+ARTICULO 7.1.1.- La vialidad estructurante del presente plan regulador metropolitano corresponde a la red de vías metropolitanas expresas, troncales y colectoras que se consignan en el plano PRMC-02 , y representa una estructura general, cuya ubicación y características definitivas deberá ser ratificada, detallada y precisada en los planes regula dores comunales o seccionales.
 ARTICULO 7.1.2.- Sin perjuicio de lo indicado en el artículo anterior, los tramos y anchos mínimos entre líneas oficiales de las vías estructurantes metropolitanas expresas y troncales, los que deberán ser ratificados en los planes reguladores comunales o seccionales, son los que se indican en el siguiente cuadro:
 VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 26 - 27
 ARTICULO 7.1.3.- Las características definitivas, tramos, ubicación, anchos mínimos entre líneas oficiales, de las vías estructurantes metropolitanas colectoras, que se indican en el cuadro siguiente, deberán ser definidas y precisadas en los planes reguladores comunales o seccionales. Se incluyen en esta categoría a los caminos públicos estructurantes del Area Rural Metropolitana, sólo para efectos de fijar sus anchos mínimos.
 Los anchos entre líneas oficiales, mientras no se confeccionen o amplíen los limites urbanos vigentes de los instrumentos de planificación de nivel local señalados, serán los establecidos en la Ordenanza General de Urbanismo y Construcciones. Asimismo, los trazados de las vías colectoras propuestas serán los definidos en el presente PRMC, sólo en aquellos territorios donde no existe plan regulador comunal o seccional.
-VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 27 - 28 NOTA 1
+VER DIARIO OFICIAL DE 28.01.2003, PAGINAS 27-28
 ARTICULO 7.1.4.- Los perfiles geométricos de las vías metropolitanas, sus anchos de calzadas, empalmes, etc., así como las áreas y diseño geométrico necesario para el desarrollo de intersecciones y enlaces de la red vial definitiva del plan, serán definidos en los respectivos proyectos o estudios de vialidad, atendiendo a lo indicado en el Manual de Vialidad Urbana Volumen III REDEVU y en el Volumen III del Manual de Carreteras del MOP.
 ARTICULO 7.1.5.- Sin perjuicio de lo dispuesto en los artículos anteriores, en los perfiles de las vías que se indican en el cuadro siguiente y que corresponden a vías corredores verdes del área metropolitana, se deberá considerar franjas destinadas a áreas verdes y ciclovías, debiendo, sus diseños y anchos, ser definidos en los planes reguladores comunales y seccionales, previendo la mantención de la continuidad funcional en sus trazados.
 VER DIARIO OFICIAL DE 28.01.2003, PAGINA 29
@@ -1198,4 +1198,3 @@ DE RESIDUOS LIQUIDOS DE TIPO
 INDUSTRIAL Y DOMESTICO.
 ARTICULO 8.12.1.- Las instalaciones de sistemas de tratamiento de residuos líquidos de tipo doméstico se podrán localizar en el Area de Planificación Metropolitana, siempre y cuando las medidas de mitigación que determine la evaluación de impacto ambiental, garanticen que no se producirán efectos o impactos ambientales negativos.
 ARTICULO 8.12.2.- Los sistemas de tratamiento de residuos líquidos de tipo industrial, sólo se podrán localizar al interior de las zonas industriales y en el Area Rural Metropolitana, y deberán contemplar medidas de mitigación de sus efectos, las que serán establecidas y dimensionadas por los organismos competentes, en concordancia con los estudios técnicos de riesgo e impacto ambiental, que les sean exigibles.
-</NOTA>
