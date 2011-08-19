@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Nº 187 sobre el Marco Promocional para la Seguridad y Salud en el Trabajo, adoptado el 15 de junio de 2006 por la Conferencia General de la Organización Internacional del Trabajo; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
