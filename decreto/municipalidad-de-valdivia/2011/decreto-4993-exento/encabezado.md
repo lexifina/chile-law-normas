@@ -1,0 +1,3 @@
+FIJA NUEVAS NORMAS URBANÍSTICAS PARA TERRENOS QUE INDICA
+Núm. 4.993 exento.- Valdivia, 9 de agosto de 2011.- Vistos: El artículo 59º del DS Nº 458/76 Minvu; Ley General de Urbanismo y Construcciones; la circular ordinario Nº 0102 del 15 de abril de 2004 (DDU 134); el decreto Nº 179 del 4 de octubre de 1988 (DO del 3 de noviembre de 1988) y sus modificaciones posteriores; el informe favorable del Seremi de Vivienda y Urbanismo de la Región de Los Ríos otorgado mediante ordinario Nº 683 del 29.07.2011, y las facultades que me confiere la ley Nº18.695 de 1988, Orgánica Constitucional de Municipalidades;
+Decreto:
