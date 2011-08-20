@@ -1,0 +1,2 @@
+1.- Prohíbese la fabricación, importación, distribución, venta, tenencia y uso de sustancias Beta-agonistas con fines anabolizantes, para estimular el crecimiento y la productividad, en animales cuyos productos sean destinados al consumo humano.
+2.- Derógase la resolución Nº 3.108, de 1997, del Servicio Agrícola y Ganadero , que prohíbe el uso de las sustancias beta-adrenérgicas en la actividad pecuaria.
