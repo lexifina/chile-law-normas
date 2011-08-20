@@ -1,0 +1,4 @@
+REGLAMENTO PARA EL CONSEJO COMUNAL DE ORGANIZACIONES DE LA SOCIEDAD CIVIL
+Calama, 12 de agosto de 2011.- Con esta fecha, la Alcaldía ha dictado el siguiente reglamento:
+Núm. 3.- Vistos: El Acuerdo Nº 153/2011, de fecha 8 de agosto de 2011 del Concejo de esta Ilustre Municipalidad de Calama; teniendo presente la Ley 20.500 sobre Asociaciones y Participación Ciudadana en la Gestión Pública; La Providencia del Sr. Secretario Municipal, estampada en el Acuerdo Nº 153/2011, citado anteriormente, y en uso de las facultades legales que me confiere el DFL Nº 1 del Ministerio del Interior, de fecha 9 de mayo de 2006, publicado en el Diario Oficial el 26 de julio de 2006, que fija el Texto Refundido, Coordinado, Sistematizado y Actualizado de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades:
+Reglamento:

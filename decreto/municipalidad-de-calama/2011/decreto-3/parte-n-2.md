@@ -1,0 +1,1 @@
+2º.- Publíquese el presente Reglamento el día 15 de agosto de 2011, en el diario El Mercurio de Calama y Diario Oficial de Chile, trámite que se encomienda a la Dirección de Administración de este Municipio.
