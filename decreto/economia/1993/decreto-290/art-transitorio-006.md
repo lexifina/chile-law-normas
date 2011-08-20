@@ -1,0 +1,1 @@
+Artículo 6º transitorio. Las solicitudes de relocalización a que se refiere el artículo 5º de la ley Nº 20.434 deberán ser presentadas en la Dirección Regional del Servicio Nacional de Pesca correspondiente.
