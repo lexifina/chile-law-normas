@@ -1,0 +1,1 @@
+Artículo 3° transitorio. Las autorizaciones de acuicultura vigentes a la fecha de la publicación de la ley Nº 20.434, seguirán gozando de los derechos y estarán sometidas a las mismas obligaciones establecidas a dicha fecha.
