@@ -1,0 +1,1 @@
+Artículo 4° transitorio. En el caso del artículo 84 de la ley se entenderá que pertenecen a la categoría de "peces exóticos" a la fecha de publicación del presente decreto, las especies comprendidas en el grupo Salmónidos indicado en la letra a) del artículo 21 bis del reglamento.
