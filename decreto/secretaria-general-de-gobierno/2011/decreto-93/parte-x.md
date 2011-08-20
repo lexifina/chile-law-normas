@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de mayo de 2011, la renuncia voluntaria presentada por don Nelson Alonso Ebner Correa, RUT Nº 7.091.822-6, Secretario Regional Ministerial de Gobierno de la Región de Tarapacá, funcionario de planta, grado 6 de la E.U.S.
