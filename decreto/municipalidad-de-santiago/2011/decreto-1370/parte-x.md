@@ -1,0 +1,2 @@
+1. Promúlguese el Acuerdo Nº 235, de fecha 13 de junio de 2011, del H. Concejo de Santiago, que aprueba la Enmienda al Plan Regulador Comunal de Santiago, aprobado por resolución Nº 26 de 7 de diciembre de 1989 de la Secretaría Regional Ministerial de la Vivienda y Urbanismo y publicado en el Diario Oficial el día 27 de enero de 1990 y sus modificaciones posteriores, referida al sector Barrio Cívico - Eje Bulnes.
+2. La Asesoría Urbana, deberá efectuar los trámites de rigor ante las instancias que determinen las disposiciones legales vigentes.
