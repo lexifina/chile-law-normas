@@ -1,0 +1,3 @@
+PROMULGA ACUERDO Nº 235, DE 2011, QUE APRUEBA ENMIENDA A PLAN REGULADOR COMUNAL DE SANTIAGO
+Núm. 1.370 Secc. 2ª.- Santiago, 28 de julio de 2011.- Vistos: Antecedentes, N° ID-2235416; teniendo presente lo dispuesto en el artículo 52°, de la ley Nº 19.880, de 2003, que establece Bases de Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; Informe de Comisión de Desarrollo Urbano y Barrios Nº 19, de fecha 5 de julio de 2011; Acuerdo Nº 235, del 13 igual mes y año, del H. Concejo de Santiago, que aprueba la modificación; Memorándum Nº 103, de 20 de julio en curso, de la Asesoría Urbana y en el ejercicio de las atribuciones que me confiere la Ley Nº 18.695, de 1988, Orgánica Constitucional de Municipalidades, vigente,
+Decreto:
