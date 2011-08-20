@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 1 de mayo de 2011, en el cargo de Secretaria Regional Ministerial de Gobierno de la Región de Tarapacá, de la Planta Directivos del Ministerio Secretaría General de Gobierno, grado 6 de la EUS, a doña Ana María Tiemann Delgado, RUT Nº 7.256.112-0.
+2.- Por razones de buen servicio, la persona antes indicada deberá asumir sus funciones antes de la total tramitación del presente decreto.
