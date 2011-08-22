@@ -41,7 +41,7 @@ Eriophyiidae)
 debe indicar que han sido
 analizadas y encontradas libres
 de :
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanum "sensu
 stricto"
 CEREZO AGRIO . Las plantas, estacas y ramillas
@@ -77,7 +77,7 @@ Arghyresthidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Xiphinema diversicaudatum
@@ -118,7 +118,7 @@ Tortricidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Xiphinema diversicaudatum
@@ -138,7 +138,7 @@ Tortricidae).
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Xiphinema diversicaudatum
@@ -158,7 +158,7 @@ Eriophyiidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 CIRUELO EUROPEO . Las plantas, estacas y ramillas
@@ -200,7 +200,7 @@ Tortricidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Xiphinema diversicaudatum
@@ -227,7 +227,7 @@ Eriophyiidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Xiphinema diversicaudatum
@@ -257,7 +257,7 @@ Tetranychidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Xiphinema diversicaudatum
@@ -295,7 +295,7 @@ Tortricidae)
 . En envíos de plantas además, se
 debe indicar que han sido
 analizadas y encontradas libres de:
-. Pratylenchus penetrans
+. ELIMINADO.
 . Xiphinema americanun "sensu
 stricto"
 . Longidorus elongatus
