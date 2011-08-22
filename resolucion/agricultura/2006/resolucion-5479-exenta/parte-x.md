@@ -43,10 +43,7 @@ el resultado de análisis oficial, según la
 técnica de diagnóstico de disección de
 yemas bajo microscopio binocular de
 laboratorio.
-* Adicionalmente en envíos de plantas, se
-debe indicar que se encuentran libres
-dePratylenchus penetrans, de acuerdo a
-análisis oficial de laboratorio.
+* ELIMINADO.
 Avellano * Las plantas fueron inspeccionadas durante
 el último periodo crecimiento activo y
 (Corylus encontradas libres deAnisogramma
@@ -72,10 +69,7 @@ acuerdo con el resultado de análisis
 oficial, según la técnica de diagnóstico
 de disección de yemas bajo microscopio
 binocular de laboratorio.
-* Adicionalmente en envíos de material con
-raíces se debe indicar que se encuentran
-libres de Pratylenchus penetrans, de
-acuerdo a análisis oficial de laboratorio.
+* ELIMINADO.
 Frutilla * El material procede de plantas madres que
 han sido inspeccionadas
 (Fragaria x durante el último período de crecimiento
@@ -105,9 +99,9 @@ debe indicar que se encuentran libres de
 los nemátodos:Aphelenchoides
 besseyi,Aphelenchoides
 fragariae,Ditylenchus dipsaci raza
-frutilla,Longidorus elongatus,Pratylenchus
-penetrans, yXiphinema diversicaudatum, de
-acuerdo a análisis oficial de laboratorio.
+frutilla,Longidorus elongatus, yXiphinema
+diversicaudatum, de acuerdo a análisis
+oficial de laboratorio.
 Granado
 (Punica * El material procede de plantas madres que
 han sido inspeccionadas
