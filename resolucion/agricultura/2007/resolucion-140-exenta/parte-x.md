@@ -8,9 +8,7 @@ Organismo Fitosanitario Oficial (SENASA).
 1.2 El material se encuentra libre de las
 siguientes plagas: Pseudaulacaspis pentagona
 (Hem. Diaspididae) y Paralongidorus maximus.
-1.3 El material se encuentra libre de Pratylenchus
-penetrans, de acuerdo al análisis oficial de
-laboratorio.
+1.3 ELIMINADO.
 1.4 Adicionalmente, se debe indicar que el envío
 se encuentra libre de Phytoptus avellanae, de
 acuerdo con el resultado del análisis oficial
