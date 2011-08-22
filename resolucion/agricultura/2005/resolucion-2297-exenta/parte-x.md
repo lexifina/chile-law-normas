@@ -1,4 +1,4 @@
-Establécese las siguientes regulaciones de importación para plantas, estacas y ramillas de Junglans regia (nogal europeo), procedentes de Argentina.
+Establécese las siguientes regulaciones de importación para plantas, estacas y ramillas de Juglans regia (nogal europeo), procedentes de Argentina.
 1. El material deberá venir amparado por un Certificado Fitosanitario Oficial del Servicio Nacional de Sanidad y Calidad Agroalimentaria (Senasa) de Argentina, en el que consten los siguientes requisitos y declaraciones adicionales:
 1.1 El material procede de un programa de
 producción bajo certificación oficial o de
@@ -9,10 +9,7 @@ Organismo Fitosanitario Oficial (Senasa).
 siguientes artrópodos: Pseudaulacaspis
 pentagona y Parlatoria oleae (Hem.
 Diaspididae).
-1.3 Adicionalmente en envíos de plantas, se debe
-indicar que se encuentran libres del nematodo
-Pratylenchus penetrans, de acuerdo a análisis
-oficial de laboratorio.
+1.3 ELIMINADO.
 2. Además, el material deberá venir libre de suelo y haber sido sometido a un tratamiento de desinfectación contra insectos y ácaros, con productos efectivos para estas plagas, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizada.
 3. Cada partida será inspeccionada por el Servicio en el puerto de ingreso para la verificación física y documental de los requisitos fitosanitarias establecidos. Si durante la inspección se detectan plagas distintas a las mencionadas en esta resolución, se evaluará mediante un Análisis de Riesgo de Plagas (ARP), si las mismas cumplen con el criterio de Plaga Reglamentada, aplicándose las medidas fitosanitarias de manejo de riesgo, acordes con el riesgo identificado.
 4. La totalidad del material deberá cumplir con régimen de Cuarentena de Post-Entrada, instancia en que se realizarán los controles oficiales tendientes a la verificación de ausencia de Plagas Reglamentadas.
