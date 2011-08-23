@@ -1,0 +1,7 @@
+RECONOCE LIBRE DE FIEBRE AFTOSA CON VACUNACIÓN A LOS DEPARTAMENTOS DE NARIÑO Y PUTUMAYO DE LA REPÚBLICA DE COLOMBIA
+Núm. 5.538 exenta.- Santiago, 17 de agosto de 2011.- Vistos: Lo dispuesto en la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; DFL RRA. Nº 16, de 1963, de Sanidad y Protección Animal; decreto Nº 16, de 1995, del Ministerio de Relaciones Exteriores que promulga el "Acuerdo de Marrakech", por el que se establece la Organización Mundial del Comercio y los Acuerdos Anexos, entre ellos el de aplicación de medidas sanitarias y fitosanitarias; resolución del Servicio Agrícola y Ganadero Nº 1.150, de 2000, y las recomendaciones del capítulo 4.3.1 sobre Zonificación y Compartimentación del Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE).
+Considerando:
+1. Que, es función del Servicio Agrícola y Ganadero, adoptar las medidas tendientes a evitar la introducción de enfermedades que puedan afectar la Salud Animal.
+2. Que, los antecedentes aportados por las autoridades competentes del Instituto Colombiano Agropecuario (ICA) del Ministerio de Agricultura y Desarrollo Rural de la República de Colombia indican que la situación sanitaria de los departamentos Nariño y Putumayo de la República de Colombia corresponde categorizarlos como libre de Fiebre Aftosa con vacunación.
+3. Que, de acuerdo a los resultados de la visita realizada en terreno por funcionarios del Servicio, se corrobora la información entregada por la Autoridad Sanitaria de Colombia.
+Resuelvo:
