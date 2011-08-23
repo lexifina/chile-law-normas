@@ -1,0 +1,1 @@
+Cuarto: Archívese el original de la presente resolución conjuntamente con sus antecedentes, en forma separada, quedando a disposición de la Contraloría General de la República para su ulterior examen.
