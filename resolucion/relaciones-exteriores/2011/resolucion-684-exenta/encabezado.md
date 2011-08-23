@@ -1,0 +1,9 @@
+ESTABLECE NORMAS DE PARTICIPACIÓN CIUDADANA EN LA AGENCIA DE COOPERACIÓN INTERNACIONAL DE CHILE
+Núm. 684 exenta.- Santiago, 16 de agosto de 2011.- Vistos: Lo establecido en los artículos 1º, 5º, 7º,y 19 Nº 15 de la Constitución Política de la República; en el nuevo Título IV de la ley Nº 18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado; en la ley Nº 20.500, de 2011, sobre Asociaciones y Participación Ciudadana en la Gestión Pública; en la ley Nº 20.285, de acceso a la información pública; en la Ley Nº 18.989, Orgánica de la Agencia de Cooperación Internacional de Chile, y sus modificaciones; en la resolución Nº 10, de 1996, Reglamento de la Agencia de Cooperación Internacional de Chile; y, en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Considerando:
+1. Que, el incremento de la participación ciudadana en los asuntos públicos constituye un elemento clave del ejercicio eficiente y prudente del poder político;
+2. Que, la participación de las personas y organizaciones en la vida nacional, y el establecimiento de un marco que favorezca la participación ciudadana efectiva, posibilitan el fortalecimiento de la democracia;
+3. Que, los órganos de la Administración del Estado se benefician con la participación de personas jurídicas sin fines de lucro que tengan como propósito esencial la búsqueda del interés general, por cuanto ésta favorece la promoción del bien común;
+4. Que, con la aprobación de la ley Nº 20.500 sobre Asociaciones y Participación Ciudadana en la Gestión Pública, la participación ciudadana es un deber para cada órgano de la Administración del Estado;
+5. Que para impulsar de mejor forma la participación ciudadana en la gestión pública, y en el contexto de la promulgación de la citada ley Nº 20.500, se dieron lineamientos gubernamentales en la materia por instructivo presidencial Nº 002, de 2011.
+Resuelvo:
