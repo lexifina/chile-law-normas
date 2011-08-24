@@ -1,0 +1,6 @@
+1.- Modifícase la resolución exenta Nº 367 (V. y U.), de 2007 , en el sentido de reemplazar en el cuadro inserto en el resuelvo 1º, las filas correspondientes a las regiones de Valparaíso y Metropolitana y la fila correspondiente al Total País por las siguientes:
+2.- Modifícase la resolución exenta Nº 6.793 (V y U.), de 2007 , y sus modificaciones, en el siguiente sentido:
+a) Reemplázase en el cuadro inserto en el resuelvo 2º, la fila correspondiente al proyecto "Centro de Acción Social Villa Hermosa", de la comuna de La Pintana, por la siguiente:
+b) Reemplázanse en el cuadro correspondiente a los recursos dispuestos para la selección de los proyectos por región del país, inserto en el resuelvo 2º, las filas correspondientes a la Región Metropolitana y Total, por las siguientes:
+c) Reemplázanse en el cuadro correspondiente a los recursos dispuestos para la asignación a los proyectos pre-seleccionados por región del país, inserto en el resuelvo 3º, las filas correspondientes a las regiones de Valparaíso, Metropolitana y Araucanía y la fila correspondiente al Total, por las siguientes:
+d) Reemplázanse en el cuadro inserto en el resuelvo 4º, las filas correspondientes a las regiones de Valparaíso, Metropolitana y Araucanía y la fila correspondiente al Total, por las siguientes:
