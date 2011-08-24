@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria, a contar del 1 de junio de 2011, a don Juan Antonio Arrese Luco, RUT Nº 5.549.686-2, Ingeniero Civil, al cargo de Director Nacional de Obras Hidráulicas, Jefe Superior de Servicio, grado 1º C de la Escala Única de Remuneraciones, con residencia en Santiago.
+2º.- Declárase que no se encuentra comprometida la responsabilidad administrativa del Sr. Arrese Luco.
+3º.- Comuníquese el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, Dirección de Obras Hidráulicas, Departamento de Personal de la Subsecretaría de Obras Públicas, interesado y demás Servicio que correspondan.
