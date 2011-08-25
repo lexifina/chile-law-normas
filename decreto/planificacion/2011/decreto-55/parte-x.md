@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 19 de abril de 2011, la renuncia voluntaria presentada por don Patricio Alberto Rey Sommer, RUN Nº 10.101.399-5, Profesional, al cargo de Secretario Regional Ministerial, grado 4º Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región del Libertador Bernardo O'Higgins.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
