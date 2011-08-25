@@ -1,0 +1,6 @@
+ESTABLECE AGRUPACIONES DE CONCESIONES DE ACUICULTURA DE SALMÓNIDOS EN LA XII REGIÓN
+Núm. 2.238 exenta.- Valparaíso, 19 de agosto de 2011.- Visto: Lo informado por el Departamento de Acuicultura de esta Subsecretaría mediante informe técnico (DAC) Nº 1.322 de fecha 10 de agosto de 2011; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.880, Nº 20.091 y Nº 20.434.
+Considerando:
+Que de conformidad con el artículo 2º numeral 52) de la Ley General de Pesca y Acuicultura, esta Subsecretaría de Pesca deberá declarar las agrupaciones de concesiones mediante resolución, para aquel conjunto de concesiones de acuicultura que se encuentren dentro de un sector que presenta características epidemiológicas, oceanográficas, operativas y geográficas que justifican su manejo sanitario coordinado por grupos de especies hidrobiológicas.
+Que en virtud de lo anterior, mediante informe técnico citado en Visto, el Departamento de Acuicultura de esta Subsecretaría propone establecer agrupaciones de concesiones de acuicultura para las especies hidrobiológicas pertenecientes al grupo de especies salmónidos, para la XII Región de Magallanes y la Antártica Chilena.
+Resuelvo:
