@@ -1,0 +1,2 @@
+1. Apruébase el Reglamento del Consejo Comunal de Organizaciones de la Sociedad Civil de la comuna Torres del Payne.
+2. Déjase constancia que, en virtud de la ley 20.500 , los Cescos dejarán de funcionar para conformar una nueva institución denominada "Consejo Comunal de Organizaciones de la Sociedad Civil", la cual deberá estar instalada dentro de los 60 días siguientes a la publicación del presente reglamento.
