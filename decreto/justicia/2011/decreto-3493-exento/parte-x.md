@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de las Empresas Bustamante", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de agosto de 2010 y 8 de febrero de 2011, otorgadas ante el Notario Público de Santiago, don Alberto Mozó Aguilar.
