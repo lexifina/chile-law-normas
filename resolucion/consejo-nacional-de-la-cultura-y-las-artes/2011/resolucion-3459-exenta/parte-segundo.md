@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que en conformidad a lo previsto en el artículo 5º, inciso segundo de la ley Nº 19.981, sobre Fomento Audiovisual, la consejera nombrada en el artículo precedente durará dos años en sus funciones y no percibirá remuneración en el ejercicio de sus funciones.
