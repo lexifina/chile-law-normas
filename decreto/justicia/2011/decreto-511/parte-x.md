@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Centro de Padres y Apoderados de la Escuela Mixta Coeducacional Número Uno", concedida por decreto Nº 1.190, de 24 de junio de 1969, del Ministerio de Justicia .
+2.- Pasen los bienes del "Centro de Padres y Apoderados de la Escuela Mixta Coeducacional Número Uno" a la Escuela F-39 "Libertador Capitán General Bernardo O'Higgins Riquelme", según lo dispuesto en el artículo 41 de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
