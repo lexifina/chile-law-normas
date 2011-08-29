@@ -1,0 +1,3 @@
+PROMULGA ACUERDO Nº 236, QUE APRUEBA PLANO SECCIONAL BARRIO CÍVICO-EJE BULNES
+Secc. 2ª Núm. 1.371.- Santiago, 28 de julio de 2011.- Vistos: Antecedentes, NºID-2235416; teniendo presente lo dispuesto en el artículo 52º de la ley Nº 19.880, de 2003, que establece Bases de Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado; informe de Comisión de Desarrollo Urbano y Barrios Nº20, de fecha 5 de julio de 2011; acuerdo Nº 236 de fecha 13, igual mes y año, del H. Concejo de Santiago, que aprueba la modificación; memorándum Nº 103, de 20 de julio en curso, de la Asesoría Urbana, y en el ejercicio de las atribuciones que me confiere la ley Nº18.695, de 1988, Orgánica Constitucional de Municipalidades vigente,
+Decreto:
