@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Ascensión Nicol", con domicilio en la provincia de Santiago, Región Metropolitana.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de julio de 2008, 9 de febrero de 2009, y 15 de febrero de 2011, todas otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
