@@ -1,333 +1,387 @@
 I. Apruébense las siguientes Normas Técnico Administrativas para la aplicación del Arancel del Régimen de Prestaciones de Salud en la Modalidad de libre elección.
 1. DEFINICIONES
 Para efectos de la presente Resolución los términos que a continuación se indican tendrán el sentido que se señala, y los plazos de días en los que se hace mención en la presente norma se entenderán en días hábiles, salvo disposiciones expresas en contrario, sin perjuicio de las demás definiciones contenidas para materias específicas en las presentes Normas:
-a) "Libro II": Libro II del Decreto con Fuerza de Ley
-Nº 1 del 2005, del Ministerio de Salud, que fija
-texto refundido, coordinado y sistematizado de la
-Ley Nº 18.469, que crea el Régimen de Prestaciones
+a) "Libro II": Libro II del Decreto con Fuerza de
+Ley Nº 1 del 2005, del Ministerio de Salud,
+que fija texto refundido, coordinado y
+sistematizado de la Ley Nº 18.469, que crea
+el Régimen de Prestaciones de Salud.
+b) "Reglamento": El Decreto Supremo Nº 369 de
+1985, del Ministerio de Salud, que aprobó
+el Reglamento del Régimen de Prestaciones
 de Salud.
-b) "Reglamento": El Decreto Supremo Nº 369 de 1985,
-del Ministerio de Salud, que aprobó el Reglamento
-del Régimen de Prestaciones de Salud.
-c) "El Fondo" o "FONASA": el Fondo Nacional de Salud.
-d) "Modalidad Libre Elección" o M.L.E.: Una de las dos
-Modalidades de Atención que establece el Libro II,
-bajo la tuición y fiscalización del Fondo Nacional
-de Salud, en la cual el beneficiario elige
-libremente al profesional y/o entidad, del sector
-público o privado, que se encuentre inscrito en el
-Rol de FONASA, haya celebrado convenio con éste y
+c) "El Fondo" o "FONASA": el Fondo Nacional de
+Salud.
+d) "Modalidad Libre Elección" o M.L.E.: Una de las
+dos Modalidades de Atención que establece el
+Libro II, bajo la tuición y fiscalización del
+Fondo Nacional de Salud, en la cual el
+beneficiario elige libremente al profesional
+y/o entidad, del sector público o privado, que
+se encuentre inscrito en el Rol de FONASA,
+haya celebrado convenio con éste y
 otorgue las prestaciones que se requieran.
-e) "Rol": La nómina de Profesionales y entidades o
-establecimientos inscritos a que se refiere el
-artículo 143 del Libro II.
-f) "Profesional": Persona natural con título emitido
-por una universidad reconocida por el Estado o por
-una universidad extranjera, que de acuerdo a la
-normativa jurídica vigente la habilita legalmente
-para otorgar prestaciones de salud del arancel a
-que se refiere el artículo 159 del Libro II del DFL
+e) "Rol": La nómina de Profesionales y entidades
+o establecimientos inscritos a que se refiere
+el artículo 143 del Libro II.
+f) "Profesional": Persona natural con título
+emitido por una universidad reconocida por el
+Estado o por una universidad extranjera, que de
+acuerdo a la normativa jurídica vigente la
+habilita legalmente para otorgar prestaciones
+de salud del arancel a que se refiere el
+artículo 159 del Libro II del DFL
 Nº 1/2005, del Ministerio de Salud.
 g) "Entidad o Establecimiento": Institución
 asistencial de salud constituida por persona
 jurídica, privada o pública, que se encuentre
-inscrita en el Rol de FONASA, y que haya celebrado
-convenio con éste, para otorgar prestaciones de
-salud mediante la Modalidad de libre elección.
-Deberá contar con infraestructura, equipamiento y
-personal, cumpliendo con los requisitos
-establecidos en la resolución sobre procedimiento
-de celebración de convenios que para estos efectos
-dicta el Fondo Nacional de Salud.
-h) "Arancel": El conjunto formado por el catálogo de
-prestaciones y conjunto de prestaciones de salud,
-del Libro II del D.F.L. Nº 01 de 2005, su
-clasificación, codificación y valores establecidos
-en la resolución exenta N°176/99 de los Ministerios
-de Salud y de Hacienda y sus modificaciones
-posteriores.
-El Arancel se divide en títulos y en ellos cada
-prestación o conjunto de prestaciones, se
+inscrita en el Rol de FONASA, y que haya
+celebrado convenio con éste, para otorgar
+prestaciones de salud mediante la Modalidad de
+libre elección.
+Deberá contar con infraestructura, equipamiento
+y personal, cumpliendo con los requisitos
+establecidos en la resolución sobre
+procedimiento de celebración de convenios que
+para estos efectos dicta el Fondo Nacional de
+Salud.
+h) "Arancel": El conjunto formado por el catálogo
+de prestaciones y conjunto de prestaciones de
+salud, del Libro II del D.F.L. Nº 01 de 2005,
+su clasificación, codificación y valores
+establecidos en la resolución exenta N°176/99
+de los Ministerios de Salud y de Hacienda y
+sus modificaciones posteriores.
+El Arancel se divide en títulos y en ellos
+cada prestación o conjunto de prestaciones, se
 identifica con un código de siete dígitos que
 representa lo siguiente:
 - El primer y segundo dígito del código de la
 prestación identifican el grupo.
 - El tercer y cuarto dígito del código de la
 prestación identifican el subgrupo.
-- El quinto, sexto y séptimo dígito identifican
-dentro de cada subgrupo, el código específico
-de la prestación.
+- El quinto, sexto y séptimo dígito
+identifican dentro de cada subgrupo, el
+código específico de la prestación.
 En general, los grupos del Arancel se han
-estructurado en una forma que puedan identificar y
-agrupar las prestaciones y el conjunto de
-prestaciones de salud correspondientes a diferentes
-áreas, tales como, atención abierta, atención
-cerrada, laboratorio clínico, imagenología,
-profesiones, especialidades médicas, etc.
+estructurado en una forma que puedan identificar
+y agrupar las prestaciones y el conjunto de
+prestaciones de salud correspondientes a
+diferentes áreas, tales como, atención abierta,
+atención cerrada, laboratorio clínico,
+imagenología, profesiones, especialidades
+médicas, etc.
 i) "Atención Electiva o Programada": Es aquella
-atención de salud que se realiza en la fecha y hora
-que el profesional o entidad acuerde con el
-beneficiario, y que puede ser postergada, sin
-afectar la evolución o estado de un paciente. Las
-prestaciones electivas o programadas, no recibirán
-recargo, aunque se efectúen fuera de horario hábil.
-j) "Atenciones con recargo arancelario": Corresponden
-a aquellas atenciones realizadas en días festivos o
-fuera de horario hábil, y que por las condiciones
-clínicas del paciente, y que por expresa indicación
-y calificación médica, deben efectuarse de
-inmediato sin sufrir postergaciones y que no
-constituyan una emergencia-urgencia en los términos
-definidos a continuación, y en el punto 28 de estas
-normas.
-k) "Horario hábil": Es aquel período de tiempo que se
-extiende desde las 8:00 a las 20 horas en días no
-festivos y sábados de 8:00 a 13 horas, salvo las
-excepciones que contempla el Arancel.
-l) "Fiscalización de la M.L.E.": Atribución del Fondo
-Nacional de Salud establecida en el art. 143 del
-DFL1 /2005 en su Libro II, que fija texto
-refundido, coordinado y sistematizado del Decreto
-Ley N°2.763/79, de la Ley N°18.933 y de la Ley
-N°18.469.
-m) "Secreto Profesional": Es el deber que tienen los
-profesionales de mantener en absoluta reserva las
-informaciones, hechos y datos revelados por la
-persona que ha sido atendida, o que obtengan con
-ocasión de la atención prestada a un paciente.
-El secreto profesional es un derecho objetivo del
-paciente, que el profesional está obligado a
-respetar en forma absoluta, por ser un derecho
+atención de salud que se realiza en la fecha
+y hora que el profesional o entidad acuerde
+con el beneficiario, y que puede ser postergada,
+sin afectar la evolución o estado de un
+paciente. Las prestaciones electivas o
+programadas, no recibirán recargo, aunque se
+efectúen fuera de horario hábil.
+j) "Atenciones con recargo arancelario":
+Corresponden a aquellas atenciones realizadas
+en días festivos o fuera de horario hábil, y que
+por las condiciones clínicas del paciente, y que
+por expresa indicación y calificación médica,
+deben efectuarse de inmediato sin sufrir
+postergaciones y que no constituyan una
+emergencia-urgencia en los términos
+definidos a continuación, y en el punto 28
+de estas normas.
+k) "Horario hábil": Es aquel período de tiempo
+que se extiende desde las 8:00 a las 20 horas
+en días no festivos y sábados de 8:00 a 13
+horas, salvo las excepciones que contempla
+el Arancel.
+l) "Fiscalización de la M.L.E.": Atribución
+del Fondo Nacional de Salud establecida en
+el art. 143 del DFL1 /2005 en su Libro II,
+que fija texto refundido, coordinado y
+sistematizado del Decreto Ley N°2.763/79,
+de la Ley N°18.933 y de la Ley N°18.469.
+m) "Secreto Profesional": Es el deber que
+tienen los profesionales de mantener en
+absoluta reserva las informaciones, hechos
+y datos revelados por la persona que ha
+sido atendida, o que obtengan con
+ocasión de la atención prestada a un
+paciente.
+El secreto profesional es un derecho objetivo
+del paciente, que el profesional está obligado
+a respetar en forma absoluta, por ser un derecho
 natural, no prometido ni pactado.
-El profesional sólo podrá informar, cuando así lo
-establezcan las leyes, o sea imprescindible para
-salvar la vida del paciente, de sus familiares y
-contactos, o cuando los datos sean necesarios para
-la determinación u otorgamiento de beneficios de
-salud que correspondan a sus titulares conforme
+El profesional sólo podrá informar, cuando así
+lo establezcan las leyes, o sea imprescindible
+para salvar la vida del paciente, de sus
+familiares y contactos, o cuando los datos
+sean necesarios para la determinación u
+otorgamiento de beneficios de salud que
+correspondan a sus titulares conforme
 preceptúa el art. 10 de la Ley 19.628.
-También podrá tener acceso a información reservada
-o confidencial, el profesional que actúe en
-cumplimiento de funciones administrativas, legales
-o judiciales, quedando sujeto por ello al secreto
+También podrá tener acceso a información
+reservada o confidencial, el profesional
+que actúe en cumplimiento de funciones
+administrativas, legales o judiciales,
+quedando sujeto por ello al secreto
 profesional.
 n) "Recién Nacido, Lactante, Niño": Se considerará
 como recién nacido (R.N.) hasta los 28 días de
-vida, Lactante al menor de 2 años y Niño al menor
-de 15 años.
-ñ) "Orden de atención o Bono" (BAS): Las órdenes de
-atención o bonos, son documentos nominados con
-nombre y RUT del beneficiario y del prestador, que
-contiene código de prestaciones y valores, que
-constituyen el único medio de pago para las
-prestaciones que se otorguen a través de la
-modalidad de libre elección, son emitidas en
-sucursal de FONASA o por convenio con tercero
-(entidad delegada o prestador de libre elección),
-mediante soporte de papel o digitalmente, y también
-permiten al Fondo requerir al prestador la
-devolución del dinero pagado por ellas, en caso de
-prestaciones no realizadas.
+vida, Lactante al menor de 2 años y Niño al
+menor de 15 años.
+ñ) "Orden de atención o Bono" (BAS): Las órdenes
+de atención o bonos, son documentos nominados
+con nombre y RUT del beneficiario y del
+prestador, que contiene código de prestaciones
+y valores, que constituyen el único medio de
+pago para las prestaciones que se otorguen a
+través de la modalidad de libre elección, son
+emitidas en sucursal de FONASA o por convenio
+con tercero (entidad delegada o prestador de
+libre elección), mediante soporte de papel o
+digitalmente, y también permiten al Fondo
+requerir al prestador la devolución del dinero
+pagado por ellas, en caso de prestaciones no
+realizadas.
 o) "Programa de Atención de Salud": Es un documento
-emitido y valorizado por el Fondo Nacional de Salud
-o por un tercero en convenio (entidad delegada o
-prestador de libre elección), que registra el total
-de las prestaciones de salud del arancel de la
-modalidad de libre elección, otorgadas a un
-beneficiario, en un tiempo determinado.
+emitido y valorizado por el Fondo Nacional de
+Salud o por un tercero en convenio (entidad
+delegada o prestador de libre elección), que
+registra el total de las prestaciones de salud
+del arancel de la modalidad de libre elección,
+otorgadas a un beneficiario, en un tiempo
+determinado.
 2. INSCRIPCIÓN EN EL ROL DE LA M. L. E.
 2.1. Normas Generales.
 a) Para que los profesionales y entidades puedan
 atender en Modalidad Libre Elección, deberán
-suscribir previamente un convenio con el Fondo, el
-que estará sometido a las disposiciones contenidas
-en los artículos 142 y 143 del Libro II, al
-Reglamento del Régimen de Prestaciones y a las
-exigencias técnicas y administrativas presentes y
-futuras fijadas por el Fondo.
-b) El convenio es un acuerdo de voluntades destinado a
-crear derechos y obligaciones, acuerdo que debe ser
-de interés y beneficio para ambos contratantes y
-cuya suscripción no es obligatoria para el Fondo.
+suscribir previamente un convenio con el Fondo,
+el que estará sometido a las disposiciones
+contenidas en los artículos 142 y 143 del
+Libro II, al Reglamento del Régimen de
+Prestaciones de salud y a las exigencias técnicas
+y administrativas presentes y futuras
+fijadas por el Fondo.
+b) El convenio es un acuerdo de voluntades
+destinado a crear derechos y obligaciones,
+acuerdo que debe ser de interés y beneficio
+para ambos contratantes y cuya suscripción no
+es obligatoria para el Fondo.
 De acuerdo a ello, la ponderación de los
-antecedentes para la aceptación o rechazo de las
-solicitudes de inscripción, se efectuará conforme a
-los mecanismos establecidos por el Fondo, otorgando
-un trato igualitario a los solicitantes, tanto
-respecto de los aspectos legales como técnicos, y
-resguardando en todo caso, que no se burlen los
-mecanismos de fiscalización y sanciones que utiliza
+antecedentes para la aceptación o rechazo
+de las solicitudes de inscripción, se efectuará
+conforme a los mecanismos establecidos por el
+Fondo, otorgando un trato igualitario a los
+solicitantes, tanto respecto de los aspectos
+legales como técnicos, y resguardando en todo
+caso, que no se burlen los mecanismos de
+fiscalización y sanciones que utiliza
 el Fondo con sus prestadores como por ejemplo,
 cambiando razón social, pero manteniendo a
-similares socios, profesionales y/o responsables
-del convenio.
+similares socios, profesionales y/o
+responsables del convenio.
 c) Los profesionales, establecimientos y entidades
-asistenciales inscritos quedan obligados, por la
-sola inscripción, a aceptar como máxima retribución
-por sus servicios, los valores del arancel
-correspondiente al respectivo grupo, salvo que,
-para determinadas prestaciones, el Ministerio de
-Salud, mediante decreto supremo, autorice, respecto
-de ellas, una retribución mayor a la del arancel. A
-contar de la vigencia de las presentes Normas, toda
-solicitud de convenio de inscripción en la
-Modalidad Libre Elección, se aprobará bajo régimen
-de emisión electrónica de Bonos, de acuerdo a las
-instrucciones que imparta el Fondo.
+asistenciales inscritos quedan obligados, por
+la sola inscripción, a aceptar como máxima
+retribución por sus servicios, los valores
+del arancel correspondiente al respectivo
+grupo, salvo que, para determinadas
+prestaciones, el Ministerio de Salud,
+mediante decreto supremo, autorice, respecto
+de ellas, una retribución mayor a la del
+arancel. A contar de la vigencia de las
+presentes Normas, toda solicitud de convenio de
+inscripción en la Modalidad Libre Elección,
+se aprobará bajo régimen de emisión electrónica
+de Bonos, de acuerdo a las instrucciones que
+imparta el Fondo.
 d) Los prestadores (profesionales y entidades) que
-tengan convenio de inscripción en el rol del Fondo,
-deberán informar a los beneficiarios del Libro II,
-que se les ha confirmado el diagnóstico de alguno
-de los problemas de salud contenidos en las
-garantías explícitas de salud, el momento a partir
+tengan convenio de inscripción en el rol del
+Fondo, deberán informar a los beneficiarios del
+Libro II, que se les ha confirmado el
+diagnóstico de alguno de los problemas de
+salud contenidos en las garantías
+explícitas de salud, el momento a partir
 del cual tienen derecho a tales garantías y que
 para tener derecho a ellas, deberán ingresar a
 través de un consultorio de atención primaria y
-continuar la atención en la red asistencial pública
-de salud de prestadores que le corresponda. Deberán
-dejar constancia escrita de ello de acuerdo a las
-instrucciones que haya definido la Superintendencia
+continuar la atención en la red asistencial
+pública de salud de prestadores que le
+corresponda. Deberán dejar constancia escrita
+de ello de acuerdo a las instrucciones
+que haya definido la Superintendencia
 de Salud para tales efectos.
 e) Caducarán automáticamente los convenios de
-prestadores que no hayan presentado cobranza de
-órdenes o bonos de atención de salud en un plazo de
-doce meses, excepto en aquellos casos en que se
-haya justificado previamente esta situación o
-cuando se trate de socios de sociedades de
-profesionales con convenio vigente. El Fondo
-determinará los procedimientos de reactivación de
-inscripción cuando corresponda.
+prestadores que no hayan presentado cobranza
+de órdenes o bonos de atención de salud en
+un plazo de doce meses, excepto en aquellos
+casos en que se haya justificado previamente
+esta situación o cuando se trate de socios de
+sociedades de profesionales con convenio
+vigente.
+El Fondo determinará los procedimientos de
+reactivación de inscripción cuando corresponda.
 2.2 Inscripción de Profesionales y Convenios.
 a) Los profesionales al momento de solicitar la
-inscripción en el rol que lleva el Fondo, deberán
-indicar el o los grupos o niveles 1, 2 o 3, en que
-efectuarán las prestaciones de salud; completarán
-los formularios dispuestos para el efecto y
-adjuntarán la documentación que exija la resolución
-de convenios dictada por el Fondo. En los
-formularios, se indicará:
+inscripción en el rol que lleva el Fondo,
+deberán indicar el o los grupos o niveles
+1, 2 o 3, en que efectuarán las prestaciones de
+salud; completarán los formularios dispuestos
+para el efecto y adjuntarán la documentación
+que exija la resolución de convenios dictada
+por el Fondo. En los formularios, se indicará:
 . Nombre completo, RUT y nacionalidad.
 . Título profesional, fecha de título y
 universidad que lo otorgó. En el caso de los
-títulos profesionales de salud obtenidos en el
-extranjero, éstos deberán estar legalizados y
-cumplir con la normativa jurídica vigente en la
-materia.
+títulos profesionales de salud obtenidos en
+el extranjero, éstos deberán estar
+legalizados y cumplir con la normativa
+jurídica vigente en la materia.
 . Nº y fecha de Certificado de Examen Único
-Nacional de conocimientos de Medicina Aprobado.
+Nacional de conocimientos de Medicina
+Aprobado.
 . Lugar/es de atención tales como consulta,
 centro médico, clínicas, hospitales.
-. Nómina de todas las prestaciones de salud que
-otorgará de acuerdo a su competencia
+. Nómina de todas las prestaciones de salud
+que otorgará de acuerdo a su competencia
 profesional, adjuntando para tal efecto la
 correspondiente documentación.
 . Equipamiento, instalaciones, autorización
 sanitaria, según corresponda.
-Los formularios se presentarán debidamente firmados
-por el profesional.
+Los médicos cirujanos, para otorgar
+las prestaciones de salud a los
+beneficiarios del régimen que regula el
+Libro II del DFL Nº1/2005 del Ministerio de
+Salud, en la modalidad de libre elección,
+deberán haber obtenido, de conformidad a lo
+que establezca el reglamento, a lo menos,
+la puntuación mínima en el examen,
+de lo que deberá dejarse constancia en el
+respectivo convenio.
+En conformidad a lo establecido en el Art. 1º
+transitorio de la ley 20.261, que regula el
+examen único nacional de conocimientos de
+medicina, corresponde a los profesionales
+médicos titulados a partir de la fecha de
+vigencia de la ley, es decir, a contar del
+19.04.2009.
+Los formularios se presentarán debidamente
+firmados por el profesional.
 b) Cuando se trate de profesionales extranjeros, el
-Fondo cursará su solicitud de inscripción solamente
-si acredita visa de permanencia definitiva, además
-del cumplimiento de los requisitos que exige la
-legislación vigente para ejercer la profesión de
-que se trate, en el país.
+Fondo cursará su solicitud de inscripción
+solamente si acredita visa de permanencia
+definitiva, además del cumplimiento de los
+requisitos que exige la legislación vigente
+para ejercer la profesión de que se trate, en el
+país.
 c) Los profesionales que tengan la calidad de
-propietarios o socios, en forma directa o indirecta
-de entidades asistenciales o sociedades de
-profesionales, y que ejerzan su profesión en ellas
-otorgando prestaciones, deberán estar inscritos en
-el Rol de la Modalidad de libre elección.
+propietarios o socios, en forma directa o
+indirecta de entidades asistenciales o
+sociedades de profesionales, y que ejerzan su
+profesión en ellas otorgando prestaciones,
+deberán estar inscritos en el Rol de la
+Modalidad de libre elección.
 d) Los profesionales para atender a través de la
-modalidad libre elección en los Hospitales de los
-Servicios de Salud, con la solicitud de inscripción
-presentada ante FONASA, deberán adjuntar el
-convenio sobre uso de instalaciones, dependencias y
-equipamiento suscrito con la dirección del
-establecimiento respectivo, aprobado mediante
-resolución del Director del Servicio de Salud (Res.
-Exenta N° 550/92 del Ministerio de Salud) o del
-Director del respectivo establecimiento, cuando se
-trate de un Establecimiento Autogestionado en Red
-(D.S. Nº 38/2005 art. 23 letra m).
+modalidad libre elección en los Hospitales de
+los Servicios de Salud, con la solicitud de
+inscripción presentada ante FONASA, deberán
+adjuntar el convenio sobre uso de instalaciones,
+dependencias y equipamiento suscrito con la
+dirección del establecimiento respectivo,
+aprobado mediante resolución del Director del
+Servicio de Salud (Res. Exenta N° 550/92 del
+Ministerio de Salud) o del Director del
+respectivo establecimiento, cuando se
+trate de un Establecimiento Autogestionado
+en Red (D.S. Nº 38/2005 art. 23 letra m).
 2.3 Inscripción de prestaciones de salud de especialidad.
 Podrán inscribir prestaciones de salud de especialidad, los profesionales médicos que cumplan las condiciones y requisitos que considera en su artículo segundo transitorio el D.S. N°57/2007 del Ministerio de Salud, publicado el 06 de noviembre de 2008, que aprobó el "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales y de las entidades que la otorgan"
 2.4 Inscripción de Entidades y Convenios.
 a) Las entidades al momento de solicitar la
-inscripción en el Rol que lleva el Fondo, deberán
-indicar el o los grupos o niveles 1, 2 ó 3, en que
-efectuarán las prestaciones de salud; completarán
-los formularios dispuestos para el efecto y
-adjuntarán la documentación que exija la resolución
-de convenios dictada para por el Fondo. En los
-formularios, se indicará:
+inscripción en el Rol que lleva el Fondo,
+deberán indicar el o los grupos o niveles
+1, 2 ó 3, en que efectuarán las prestaciones
+de salud; completarán los formularios dispuestos
+para el efecto y adjuntarán la documentación que
+exija la resolución de convenios dictada para
+por el Fondo. En los formularios, se indicará:
 . Razón social, RUT, Nombre de Fantasía y
 dirección.
 . Nombre del o los representantes legales y el
 RUT de cada uno de ellos.
 . Nómina de socios, profesión y RUT.
-. Nombres de directivos técnicos y de gerencias
-administrativas u operacionales.
-. Nómina de prestaciones a inscribir y nómina de
-profesionales que otorgarán dichas
-prestaciones, incluyendo los nombres de médicos
-certificados como especialistas, quienes
-cumplirán las condiciones y requisitos
-señalados en el artículo segundo transitorio el
-D.S. N°57/2007 del Ministerio de Salud.
+. Nombres de directivos técnicos y de
+gerencias administrativas u operacionales.
+. Nómina de prestaciones a inscribir y nómina
+de profesionales que otorgarán dichas
+prestaciones, incluyendo los nombres de
+médicos certificados como especialistas,
+quienes cumplirán las condiciones y
+requisitos señalados en el artículo segundo
+transitorio el D.S. N°57/2007 del Ministerio
+de Salud.
 . Detalle de sucursales y lugares de atención,
 correo electrónico.
 . Equipamiento, instalaciones y servicios que
 dispone para la entrega de prestaciones.
-. Documentación sanitaria, tal como, autorización
-sanitaria de funcionamiento, protección de
-emisiones radiantes, procesamiento de aguas.
-Ello según corresponda a las prestaciones de
-salud que se solicita inscribir.
-Se deberán acompañar los siguientes documentos:
-. Copia de escritura pública de constitución y de
-sus modificaciones, más la inscripción en el
-Registro de Comercio y publicación en el Diario
-Oficial del o los respectivos extractos;
-. Copia de la escritura pública de constitución y
-del decreto que concede personería jurídica
-respecto de las personas jurídicas sin fines de
-lucro;
-. Una certificación notarial hecha por contador
-habilitado, que certifique el haberse enterado
-el capital social en su totalidad en caso que
-el capital social no hubiera sido enterado
-íntegramente en el acto de constitución, y
+. Documentación sanitaria, tal como,
+autorización sanitaria de funcionamiento,
+protección de emisiones radiantes,
+procesamiento de aguas.
+Ello según corresponda a las prestaciones
+de salud que se solicita inscribir.
+Se deberán acompañar los siguientes
+documentos:
+. Copia autorizada de la escritura pública
+de constitución de la misma y sus
+modificaciones, además de un certificado de
+vigencia sea del Registro de Comercio
+correspondiente o bien, de personalidad
+jurídica para corporaciones o
+fundaciones sin fines de lucro.;
+. Copia de la escritura pública de constitución
+y del decreto que concede personería
+jurídica respecto de las personas jurídicas
+sin fines de lucro;
+. Una certificación notarial hecha por
+contador habilitado, que certifique el
+haberse enterado el capital social en su
+totalidad en caso que el capital social
+no hubiera sido enterado íntegramente en
+el acto de constitución, y
 . Copia autenticada de mandato en caso que la
 persona jurídica designe a un representante
 legal que no sea socio.
 b) Las entidades y establecimientos, en ningún caso
-podrán incluir en las nóminas, citadas en la letra
-anterior, a personas naturales o jurídicas que
-hayan sido sancionadas con suspensión o cancelación
+podrán incluir en las nóminas, citadas en la
+letra anterior, a personas naturales
+o jurídicas que hayan sido sancionadas
+con suspensión o cancelación
 en la inscripción, mientras tales medidas se
-encuentren vigentes o estén relacionadas directa o
-indirectamente, de manera formal o informal, con
-profesionales y entidades que hayan sido objeto de
-dichas sanciones.
-c) Durante la vigencia del convenio suscrito con el
-Fondo, las entidades y establecimientos deben
-mantener actualizada dicha información, comunicando
-por escrito las modificaciones efectuadas y las
-nóminas a actualizar, teniendo presente las
-condiciones explicitadas en las letras a) y b)
-anteriores.
-d) Las entidades o personas naturales que en calidad
-de prestadores participen de la modalidad de libre
-elección, en las prestaciones del grupo 23 y 24 del
-arancel (prótesis y traslados respectivamente),
-deberán también estar inscritos en el registro
+encuentren vigentes o estén relacionadas
+directa o indirectamente, de manera formal o
+informal, con profesionales y entidades que
+hayan sido objeto de dichas sanciones.
+c) Durante la vigencia del convenio suscrito con
+el Fondo, las entidades y establecimientos deben
+mantener actualizada dicha información,
+comunicando por escrito las modificaciones
+efectuadas y las nóminas a actualizar,
+teniendo presente las condiciones explicitadas
+en las letras a) y b) anteriores.
+d) Las entidades o personas naturales que en
+calidad de prestadores participen de la
+modalidad de libre elección, en las prestaciones
+del grupo 23 y 24 del arancel (prótesis y
+traslados respectivamente), deberán también
+estar inscritos en el registro
 creado por el Fondo y cumplir los requisitos
 establecidos para ese efecto.
 2.5 Acreditación de Entidades.
 Atendida la entrada en vigencia del D.S. Nº15 de 2007, publicado en el D.O. del 03.07.07 que dictó el Ministerio de Salud "Reglamento del sistema de acreditación para los prestadores institucionales", respecto de la evaluación del cumplimiento de los estándares fijados para velar porque las prestaciones que otorgan revistan la calidad necesaria para resguardar la seguridad de sus usuarios, por parte de los prestadores de salud públicos y privados que se sometan a dicho proceso, el Fondo emitirá las instrucciones que correspondan, una vez que se dicten los estándares de calidad, las condiciones y los plazos a partir de los cuales será exigible la aplicación del sistema de acreditación para dichos estándares.
 3. EMISIÓN DE ÓRDENES DE ATENCIÓN O BONOS Y PROGRAMAS DE ATENCIÓN.
 Los beneficiarios de FONASA que eligen atenderse con profesionales o entidades asistenciales inscritas en el rol de la modalidad, deberán adquirir la correspondiente orden o bono para el pago de las atenciones, el que se emite nominativamente al beneficiario y al prestador, y codifica las prestaciones a otorgar.
-Los prestadores para solicitar y/o respaldar atenciones de salud, pueden utilizar medios digitales para agendar las atenciones, mantener fichas médicas, pedir exámenes y/o procedimientos y emitir sus resultados, prescribir tratamientos, detallar cuentas y listas de prestaciones adjuntas a programas, todos estos instrumentos, a los que agregará firma manuscrita o firma digital avanzada, que asegure autenticidad y responsabilidad del prestador.
+Los prestadores para solicitar y/o respaldar atenciones de salud, pueden utilizar medios digitales para agendar las atenciones, mantener fichas médicas, pedir exámenes y/o procedimientos y emitir sus resultados, prescribir tratamientos, detallar cuentas y listas de prestaciones adjuntas a programas, todos estos instrumentos, a los que agregará firma manuscrita o firma digital simple, que asegure autenticidad y responsabilidad del prestador.
 En adelante, las citas de esta normativa en cuanto a órdenes o bonos, programas de atención, prescripciones, fichas médicas, resultados, etc., se entenderán referidos a la forma tradicional o electrónica de respaldo.
 3.1 Normas generales de prescripción y llenado de formularios.
 a) El profesional o representante legal de una entidad, que firma un documento, es responsable de su contenido, ya sea para solicitar una prestación, valorizar un programa médico o presentar a cobro las órdenes de atención correspondiente a las prestaciones de salud otorgadas.
@@ -338,23 +392,24 @@ En la solicitud de exámenes y otros, ya sea en formularios con membrete o preco
 c) En el caso de que el profesional que prescribe exámenes de laboratorio, de imagenología, de anatomía patológica o procedimientos diagnósticos o terapéuticos, no efectúe la codificación correspondiente, las entidades que realicen dichos exámenes deberán atenerse estrictamente a lo prescrito por el profesional tratante, sin efectuar adiciones ni modificaciones.
 d) El Formulario de confección de programas de atención de salud, es el documento en que los profesionales deben consignar en forma clara los datos siguientes, si fueren pertinentes:
 . Nombre completo, edad y RUT del paciente.
-. Nombre de la entidad o establecimiento en que se
-otorgaron o se otorgarán las prestaciones de salud
-al paciente.
-. Fecha estimada del inicio, término y duración, de la
-hospitalización o del tratamiento.
-. Nombre o razón social y RUT del prestador de salud
-que hizo o efectuará las prestaciones de salud.
-. Registro del diagnóstico, pudiendo éste anotarse en
-el programa o adjuntarse en un sobre cerrado
+. Nombre de la entidad o establecimiento en que
+se otorgaron o se otorgarán las prestaciones
+de salud al paciente.
+. Fecha estimada del inicio, término y duración,
+de la hospitalización o del tratamiento.
+. Nombre o razón social y RUT del prestador de
+salud que hizo o efectuará las prestaciones
+de salud.
+. Registro del diagnóstico, pudiendo éste anotarse
+en el programa o adjuntarse en un sobre cerrado
 adherido al programa dirigido al Fondo.
-. Grupo del rol en que está inscrito el prestador o
-prestadores, que otorgaron u otorgarán las
+. Grupo del rol en que está inscrito el prestador
+o prestadores, que otorgaron u otorgarán las
 prestaciones. Incluye grupo de rol en que está
 inscrito el anestesiólogo cuando corresponda.
 . Nombre, código y cantidad, para cada una de las
-prestaciones que componen el programa de atención de
-salud.
+prestaciones que componen el programa de atención
+de salud.
 3.2 Emisión de órdenes de atención o bonos de atención de salud
 a) Las órdenes o bonos de atención, tienen una vigencia administrativa de 90 días desde su fecha de emisión, para solicitar el beneficiario la devolución cuando no la utilice. Las órdenes emitidas en sistema de venta de bono electrónico en prestadores, tendrán vigencia por un día.
 b) Para recibir las prestaciones de salud de la modalidad, el beneficiario financiará parcialmente el valor de la orden de atención o bono, efectuando el copago que le corresponde según el valor de la prestación en el respectivo Arancel. Bajo ningún respecto el copago de cargo del beneficiario podrá ser asumido o enterado por el prestador a quien se le emite la orden.
@@ -367,16 +422,17 @@ a.1) Cuando se trate de prestaciones de salud otorgadas a un beneficiario en ate
 . Grupo 04 subgrupo 05 (Resonancia Magnética).
 . Grupo 05 Medicina Nuclear y Radioterapia, excepto
 subrupo 01.
-. Psiquiatría - Grupo 09 excepto la prestación código
-09-01-009.
-. Psicología Clínica - códigos 09-02-002, 09-02-003, y
-Test Psicológicos 09-02-010 al 09-02-020.
+. Psiquiatría - Grupo 09 excepto la prestación
+código 09-01-009.
+. Psicología Clínica - códigos 09-02-002,
+09-02-003, y Test Psicológicos 09-02-010
+al 09-02-020.
 . Prestaciones de tratamiento Esclerosis Múltiple
-Remitente Recurrente, 11-01-140, 11-01-141 y 11-01-
-142.
+Remitente Recurrente, 11-01-140, 11-01-141
+y 11-01-142.
 . Fonoaudiología - códigos 13-03-003 al 13-03-005.
-. Hemodiálisis y Peritoneodiálisis - códigos 19-01-023
-al 19-01-029.
+. Hemodiálisis y Peritoneodiálisis - códigos
+19-01-023 al 19-01-029.
 . Grupo 23 Prótesis, excepto plantillas y Grupo 24
 Traslados.
 . Grupo 25 Pago Asociado a Diagnóstico.
@@ -401,11 +457,11 @@ días.
 . Cuando se requiere efectuar un número mayor de
 terapias o prestaciones que las autorizadas para
 cada caso en esta normativa.
-. En casos complejos con gran número de prestaciones y
-participación de diferentes tratantes, podrán
-confeccionarse programas complementarios que
-llevarán numeración correlativa e identificarán al
-original.
+. En casos complejos con gran número de
+prestaciones y participación de diferentes
+tratantes, podrán confeccionarse programas
+complementarios que llevarán numeración
+correlativa e identificarán al original.
 . Cuando la presente normativa para algunas
 prestaciones específicas del arancel, así lo
 determine.
@@ -444,16 +500,16 @@ d) En la Modalidad de libre elección, procederá el otorgamiento de préstamos,
 - Radioterapia.
 - Tratamientos psiquiátricos.
 - Adquisición de órtesis y prótesis.
-e) Pueden optar a préstamo médico los siguientes afiliados:
+e) Pueden optar a préstamo médico los siguientes
+afiliados:
 - Trabajador dependiente.
 - Trabajador independiente.
 - Imponente voluntario.
 - Pensionado Previsional.
 - Trabajador subsidiado por incapacidad laboral.
 - Persona subsidiada por cesantía.
-f) Préstamos en Tratamientos de Diálisis.
 Para pacientes sometidos a estos tratamientos, el afiliado cursará la respectiva solicitud en la forma general establecida para los préstamos médicos.
-g) Tratándose de las prestaciones otorgadas en situaciones de emergencia o urgencia, del Grupo 28 Pago Asociado Atención de Emergencia, debidamente certificadas por un médico cirujano, se entenderá que el Fondo ha otorgado un préstamo a sus afiliados por la parte del valor de las prestaciones que sea de cargo de éstos, si una vez transcurridos treinta días desde que el Fondo ha pagado al prestador el valor de las atenciones otorgadas durante una situación de urgencia o emergencia, el afiliado no ha enterado directamente al Fondo dicho monto.
+f) Tratándose de las prestaciones otorgadas en situaciones de emergencia o urgencia, del Grupo 28 Pago Asociado Atención de Emergencia, debidamente certificadas por un médico cirujano, se entenderá que el Fondo ha otorgado un préstamo a sus afiliados por la parte del valor de las prestaciones que sea de cargo de éstos, si una vez transcurridos treinta días desde que el Fondo ha pagado al prestador el valor de las atenciones otorgadas durante una situación de urgencia o emergencia, el afiliado no ha enterado directamente al Fondo dicho monto.
 6. COBRO DE PRESTACIONES DE SALUD.
 6.1 Generalidades.
 a) Los valores de las prestaciones consignados en el arancel, incluyen los honorarios profesionales y la totalidad de los insumos corrientes que se utilicen. Dichos valores no incluyen los medicamentos, los insumos y elementos expresamente señalados en contrario en el arancel y aquellos insumos específicamente necesarios para procedimientos o intervenciones, tales como arteriografías, angioplastías, procedimientos endoscópicos de especialidades, etc.
@@ -510,9 +566,10 @@ a) El valor, incluye lo siguiente:
 . Control de salud del niño, preventivo del adulto o
 del adulto mayor.
 . Consulta de especialidad, si se requiere.
-. Los exámenes de laboratorio e imagenología que sean
-solicitados para el diagnóstico y tratamiento del
-episodio mórbido y que a continuación se indican:
+. Los exámenes de laboratorio e imagenología que
+sean solicitados para el diagnóstico y
+tratamiento del episodio mórbido y que a
+continuación se indican:
 - Hemograma 03-01-045
 - Creatinina 03-02-023
 - Glicemia 03-02-047
@@ -530,48 +587,52 @@ episodio mórbido y que a continuación se indican:
 - Antibiograma corriente 03-06-026
 - Hemocultivos (2) 03-06-009
 - Radiografía de tórax frontal y lateral 04-01-070
-. Los exámenes de laboratorio que se efectúen para la
-detección de factores de riesgo o diagnóstico precoz
+. Los exámenes de laboratorio que se efectúen para
+la detección de factores de riesgo o diagnóstico
+precoz
 de patologías, según corresponda:
 - Colesterol total: personas mayores de 40 años
-- Glicemia: personas con obesidad, mayores de 40
-años y pacientes con antecedentes familiares de
-Diabetes Mellitus
+- Glicemia: personas con obesidad, mayores de
+40 años y pacientes con antecedentes
+familiares de Diabetes Mellitus
 - Papanicolau (PAP): mujeres entre 25 y 64 años
 (1 cada 3 años).
-. Las actividades preventivas que se efectúen para la
-detección de factores de riesgo o diagnóstico precoz
-de patologías, según corresponda:
+. Las actividades preventivas que se efectúen para
+la detección de factores de riesgo o diagnóstico
+precoz de patologías, según corresponda:
 En lactantes y niños menores de 15 años.
-- Anamnesis tendiente a identificar factores de
-riesgo tales como: riesgo desnutrición, drogas,
-alcohol, violencia intrafamiliar, accidentes.
+- Anamnesis tendiente a identificar factores
+de riesgo tales como: riesgo desnutrición,
+drogas, alcohol, violencia intrafamiliar,
+accidentes.
 - Evaluación antropométrica: peso, talla,
 circunferencia de cráneo, evaluación
 nutricional.
 - Detección precoz de problemas visuales,
-auditivos y ortopédicos (displasia caderas, pie
-plano, escoliosis)
+auditivos y ortopédicos (displasia caderas,
+pie plano, escoliosis)
 - Evaluación Desarrollo Sicomotor
-- Educación en prevención patología respiratoria,
-obesidad infantil, accidentes, patología
-dental.
+- Educación en prevención patología
+respiratoria, obesidad infantil, accidentes,
+patología dental.
 En adultos y adultos mayores.
-- Anamnesis tendiente a identificar factores de
-riesgo tales como: antecedentes familiares
-morbimortalidad cardiovascular, tabaquismo,
-sintomático respiratorio, PAP vigente, bebedor
-problema, depresión, riesgo laboral.
+- Anamnesis tendiente a identificar factores
+de riesgo tales como: antecedentes
+familiares morbimortalidad cardiovascular,
+tabaquismo, sintomático respiratorio,
+PAP vigente, bebedor problema, depresión,
+riesgo laboral.
 - Mediciones de peso-talla, circunferencia
 cintura, presión arterial.
-- Examen físico completo que incluya salud oral,
-mamas, vicios de refracción.
-- Consejería educativa en autocuidado, técnica de
-autoexamen de mamas, transmisión y prevención
-de enfermedades de transmisión sexual y el
-HIV/SIDA.
-- En los adultos mayores, evaluación de agudeza ç
-visual, estado dental y capacidad funcional.
+- Examen físico completo que incluya salud
+oral, mamas, vicios de refracción.
+- Consejería educativa en autocuidado, técnica
+de autoexamen de mamas, transmisión y
+prevención de enfermedades de transmisión
+sexual y el HIV/SIDA.
+- En los adultos mayores, evaluación de
+agudeza ç visual, estado dental y
+capacidad funcional.
 b) Los controles de morbilidad que se requieran para la resolución del cuadro agudo que sean realizados durante los 30 días siguientes a la fecha de la primera consulta, están incluidos en la prestación 01-01-020.
 c) La prestación código 01-01-020 no tendrá derecho a recargo horario, ni será afectado por el grupo de inscripción del prestador.
 d) Límite Financiero: Para la prestación 0101020, se establece un máximo de una prestación por año por beneficiario.
@@ -626,27 +687,27 @@ Lo anterior, sin perjuicio de la forma en que el Fondo, valorice o emita las Ór
 Para todos los Días Cama de Hospitalización, se entiende incluido en su valor lo señalado en la letra d), de este punto y las exigencias específicas por tipo de Día Cama, establecidas más adelante.
 d) Los valores, que se consignan en el Arancel para los respectivos Días Camas, incluyen:
 Atención Médica y de Enfermería.
-. La atención del médico residente, toda vez que sea
-necesaria en ausencia del médico tratante.
+. La atención del médico residente, toda vez que
+sea necesaria en ausencia del médico tratante.
 . Atención completa de enfermería y procedimientos
-mínimos habituales (saturación de O2 con oxímetro,
-aerosolterapia - nebulizaciones con aire comprimido
-y oxígeno, aerosolterapia con presión positiva
-intermitente, instalación vías venosas, inyectables,
-fleboclisis, curaciones, sondas, enemas, tomas de
-muestra, etc.)
+mínimos habituales (saturación de O2 con
+oxímetro, aerosolterapia - nebulizaciones con
+aire comprimido y oxígeno, aerosolterapia con
+presión positiva intermitente, instalación vías
+venosas, inyectables, fleboclisis, curaciones,
+sondas, enemas, tomas de muestra, etc.)
 Otras Atenciones.
-. La administración de transfusiones de sangre y/o
-hemocomponentes, cuando sea efectuada por personal
-diferente del médico o tecnólogo médico del Banco de
-Sangre o Servicio de Transfusión.
-. La alimentación oral diaria, prescrita por el médico
-tratante, con excepción de las fórmulas especiales
-tipo OSMOLITE o similares.
+. La administración de transfusiones de sangre
+y/o hemocomponentes, cuando sea efectuada por
+personal diferente del médico o tecnólogo médico
+del Banco de Sangre o Servicio de Transfusión.
+. La alimentación oral diaria, prescrita por el
+médico tratante, con excepción de las fórmulas
+especiales tipo OSMOLITE o similares.
 Elementos, materiales, insumos.
-. El uso de un catre clínico con la respectiva ropa de
-cama (sábanas, almohadas, frazadas de cualquier
-tipo).
+. El uso de un catre clínico con la respectiva
+ropa de cama (sábanas, almohadas, frazadas
+de cualquier tipo).
 . Insumos de uso general:
 . Gasa, algodón, tórulas, apósitos de cualquier
 tipo.
@@ -726,15 +787,58 @@ a) Los equipos que se utilicen para efectuar prestaciones de este Grupo, deberá
 b) Cuando se trate de prestaciones del Grupo 04 SubGrupo 04, la presentación de los resultados deberá realizarse en placa de celuloide o papel fotográfico de alta calidad, exigiéndose un mínimo de 6 imágenes diferentes por examen. Se exceptúa la prestación código 04-04-002.
 c) En los exámenes de imagenología en que se requiera anestesia general o regional, el uso de esta se deberá fundamentar en el Programa respectivo. En base a éste se emitirán las correspondientes Órdenes de Atención para el radiólogo y para los demás profesionales que participen, incluido el anestesista.
 d) Para efecto de prescripción, respaldo y cobro de exámenes de imagenología, el prestador debe ajustarse a lo establecido en los puntos 3 - 4 y 6 de estas Normas.
-e) Las prestaciones del Grupo 04 Subgrupo 05, Resonancia Magnética, además de lo establecido en las letras precedentes, se ajustarán a lo siguiente:
-- Requerirán de la prescripción efectuada por un médico especialista, acreditado como tal en el convenio de inscripción en el Rol del Fondo.
-- Para la emisión de Órdenes de Atención de Salud, se exigirá la presentación de un formulario para confección de Programa de Atención de Salud, al que se anexará la prescripción del médico tratante, punto 3 de estas Normas.
-- Las prestaciones de este Subgrupo, tendrán un valor único y no estarán afectas al nivel de inscripción del prestador que las otorgue.
-- El valor de las prestaciones incluye el medio de contraste que se requiera para la ejecución de los exámenes.
-- El límite financiero de este Sub Grupo, será de una prestación por año, por código, por beneficiario.
-- El Fondo podrá autorizar la valorización de prestaciones adicionales, para los casos especiales que se justifiquen técnicamente. Para este efecto, se confeccionará un Programa Complementario, el que se ajustará a la normativa específica de este tipo de programas punto 3.3 letra d).
+e) Las prestaciones del Grupo 04 Subgrupo 05, Resonancia Magnética,
+además de lo establecido en las letras
+precedentes, se ajustarán a lo siguiente:
+. Para la emisión de órdenes de Atención de
+Salud, se exigirá una prescripción de médico
+cirujano y la presentación de un formulario
+para confección de Programa de Atención de
+Salud, al que se anexará la prescripción del
+médico tratante, punto 3 de estas Normas.
+. Las prestaciones de este Subgrupo, tendrán un
+valor único y no estarán afectas al nivel de
+inscripción del prestador que las otorgue.
+. El valor de las prestaciones incluye el medio
+de contraste que se requiera para la ejecución
+de los exámenes.
+. El límite financiero de este Sub Grupo, será de
+una prestación por año, por código, por
+beneficiario, salvo cuando se trate de
+bilateralidad.
+. El Fondo podrá autorizar la valorización de
+prestaciones adicionales, para los casos
+especiales que se justifiquen técnicamente.
+Para este efecto, se confeccionará un Programa
+Complementario, el que se ajustará a la
+normativa específica de este tipo de programas
+punto 3.3 letra d).
+f) Normas específicas según prestación:
+. El valor de las prestaciones Estudio por RM de
+"Rodilla", "Extremidad Superior" y "Extremidad
+Inferior" incluye el estudio de toda la
+extremidad o el estudio de uno o mas segmentos
+y/o articulaciones de una misma extremidad o al
+estudio de segmentos y/o articulaciones de
+ambos lados del cuerpo, según se requiera o
+combinaciones de ellos."
+. El Fondo podrá autorizar la valorización en
+forma conjunta de las prestaciones códigos
+0405001 y 0405008, para los casos especiales
+que se justifiquen técnicamente. En esta
+situación se deberá confeccionar un Programa
+Médico Complementario que se ajustará a la
+normativa específica de este tipo de programas,
+punto 3.3 letra d) y se pagará la primera
+prestación al 100% y la segunda al 50%.
+. No corresponde el cobro de Angioresonancia
+venosa y arterial por separado. El código
+0405008, incluye ambas fases.
+g) La prestación código 0403007, TAC Orbitas
+Maxilofacial", incluye cavidades perinasales.
 11. MEDICINA NUCLEAR Y RADIOTERAPIA (GRUPO 05).
-a) Este grupo de prestaciones, se estructura en la forma siguiente:
+a) Este grupo de prestaciones, se estructura en
+la forma siguiente:
 A. PROCEDIMIENTOS DIAGNÓSTICOS
 Descripción Códigos
 1. Estudios Endocrinológicos 05-01-100 al 05-01-102
@@ -748,21 +852,50 @@ Central 05-01-124 al 05-01-125
 8. Estudios de Infecciones 05-01-126 al 05-01-127
 9. Estudios Oncológicos 05-01-128 al 05-01-133
 10. Densitometría Osea 05-01-134 al 05-01-134
+11. PET/TC 05-01-135 al 05-01-135
+a.1) Para efecto de prescripción, respaldo y
+cobro de exámenes, el prestador debe
+ajustarse a lo establecido en los puntos
+3, 4 y 6 de estas Normas
 A. PROCEDIMIENTOS TERAPÉUTICOS
 1. Radioisótopos 05-02-001 al 05-02-005
-b) En cuanto a normativa específica para algunas prestaciones de este grupo de arancel, se entenderá lo siguiente:
+b) En cuanto a normativa específica para algunas
+prestaciones de este grupo de arancel, se entenderá
+lo siguiente:
 . Cintigrama Óseo trifásico (incluye mediciones fase
 precoz y tardía) (cód. 05-01-104): Incluye las fases
 Arterial, Capilar y Ósea del estudio.
-. Pool Sanguíneo Spect (cód. 05-01-109): Incluye fase
-precoz y tardía.
+. Pool Sanguíneo Spect (cód. 05-01-109): Incluye
+fase precoz y tardía.
 . Spect hépato esplénico, evaluación hemangioma o
 hiperplasia (incluye mediciones fase precoz y
 tardía) (cód. 05-01-116).
 . Detección y/o marcación de ganglio centinela (no
 incluye procedimiento) (cód. 05-01-128).
-. Estudio de glándulas mamarias (Mamocintigrafía) (no
-incluye MIBI) (cód. 05-01-131).
+. Estudio de glándulas mamarias (Mamocintigrafía)
+(no incluye MIBI) (cód. 05-01-131).
+c) Las prestaciones del Grupo 05, PET/CT, además de
+lo establecido en la letra
+precedente, se ajustarán a lo siguiente:
+- Requerirán de la prescripción efectuada por un
+médico especialista en cardiología, oncología
+medica, neurología o psiquiatría, acreditado como
+tal en el convenio de inscripción en el Rol del
+Fondo.
+- Las prestaciones de este Subgrupo, tendrán un valor
+único y no estarán afectas al nivel de inscripción
+del prestador que las otorgue ni tendrán recargo de
+horario.
+- El valor de las prestaciones incluye el
+radiofármaco, la administración del mismo y otros
+medios de contraste que eventualmente se
+requieran.
+- El límite financiero de la prestación PET-CT
+(cód. 05-01-135), será de una prestación por año,
+por código, por beneficiario. El Fondo podrá
+autorizar prestaciones adicionales, para los
+casos especiales que sean técnicamente
+justificados por el profesional medico tratante.
 12. KINESIOLOGÍA Y FISIOTERAPIA (GRUPO 06)
 12.1 Generalidades
 a) El Fondo financiará exclusivamente prestaciones de este Grupo destinadas al tratamiento de patologías recuperables, con carácter curativo.
@@ -772,44 +905,47 @@ d) Para la emisión de Órdenes de Atención de Salud, el profesional que otorga
 . Datos de identificación del beneficiario.
 . Datos de identificación del Profesional que
 efectuará el tratamiento.
-. Información del Establecimiento o lugar de atención
-ambulatoria.
+. Información del Establecimiento o lugar de
+atención ambulatoria.
 . Diagnóstico y duración del tratamiento (desde,
 hasta).
-. Detalle de las prestaciones a otorgar (evaluaciones
-y procedimientos) y número de sesiones a realizar.
+. Detalle de las prestaciones a otorgar
+(evaluaciones y procedimientos) y número
+de sesiones a realizar.
 . Deberá el prestador mantener la orden de
-prescripción médica por un plazo no inferior a 180
-días desde la fecha de cobro de la prestación.
+prescripción médica por un plazo no inferior
+a 180 días desde la fecha de cobro de la prestación.
 e) En la eventualidad que un paciente necesite la prolongación de un tratamiento fisiokinésico, tanto en forma ambulatoria como hospitalizada, se deberá confeccionar un programa complementario, de acuerdo a lo establecido en el punto 3.3 letra d) acompañado de los antecedentes clínicos correspondientes, el que requerirá aprobación previa del Fondo.
 f) No corresponde el cobro de la prestación código 06-01-022 (Masoterapia) en pacientes con patología respiratoria.
 g) Sólo cuando se trate de prestaciones diferentes incluidas en un mismo código, se acepta el cobro de códigos repetidos en un mismo Programa o para la misma fecha de atención.
 h) No se aceptará la bilateralidad o aplicación simultánea de la misma prestación, excepto para casos justificados mediante la indicación médica escrita fundamentada en el diagnóstico.
 i) Para el cobro de las prestaciones del grupo 06, los profesionales deberán disponer de los registros que avalen la ejecución de las prestaciones otorgadas, ya que en su defecto el Fondo presumirá que éstas no han sido efectuadas. Para ello se tendrá presente lo que sigue:
 Registros en atención ambulatoria
-- Disponer de ficha general que como mínimo consigne
-nombre del enfermo, diagnóstico, nombre del médico
-que derivó e indicó el tratamiento, fecha inicio y
-término tratamiento, evaluación general y terapias a
-realizar.
+- Disponer de ficha general que como mínimo
+consigne nombre del enfermo, diagnóstico, nombre
+del médico que derivó e indicó el tratamiento,
+fecha inicio y término tratamiento, evaluación
+general y terapias a realizar.
 - Asimismo, para respaldo del cobro de sesiones y
-terapias, incluidas en los Programas de Atención, el
-Fondo aceptará como válidas las fechas consignadas
-en los registros calendarizados de asistencia,
-además de las siglas de terapia realizada.
+terapias, incluidas en los Programas de Atención,
+el Fondo aceptará como válidas las fechas
+consignadas en los registros calendarizados de
+asistencia, además de las siglas de terapia
+realizada.
 Registros en atención en domicilio
-- Sin perjuicio de que el grupo 06 de prestaciones no
-diferencie en general las atenciones efectuadas en
-domicilio, el profesional que realiza este tipo de
-atención, debe al menos disponer de un registro que
+- Sin perjuicio de que el grupo 06 de prestaciones
+no diferencie en general las atenciones
+efectuadas en domicilio, el profesional que
+realiza este tipo de atención, debe al menos
+disponer de un registro que
 individualice al paciente atendido, las fechas y
 lugar de la atención.
 Registros en atención hospitalizada
 - Tratándose de atenciones otorgadas en forma
-hospitalizada, los registros se efectuarán por el
-kinesiólogo en la ficha general del paciente, o en
-el sistema de registros que el centro asistencial
-disponga para estos efectos.
+hospitalizada, los registros se efectuarán por
+el kinesiólogo en la ficha general del paciente,
+o en el sistema de registros que el centro
+asistencial disponga para estos efectos.
 12.2 Atención Ambulatoria.
 a) En los pacientes ambulatorios el programa podrá contemplar hasta un máximo de 10 sesiones, permitiéndose una diaria, con un máximo de 3 prestaciones por sesión. Además, podrán incluir hasta 2 evaluaciones por tratamiento, sin requerir la indicación médica expresa, aún cuando esta atención deberá constar en los registros correspondientes. Los Programas de atención complementaria, no podrán incluir nuevas evaluaciones.
 b) Se establece un límite máximo de hasta 4 Programas de Atención de Salud anuales, por paciente ambulatorio con límite máximo de 90 prestaciones anuales.
@@ -848,28 +984,33 @@ clasificación ABO y Rho del donante, VDRL,
 anticuerpos anti VIH, antígeno de superficie
 hepatitis B, anticuerpos anti virus hepatitis C,
 anticuerpos anti HTLV - I y II, anticuerpos anti
-trepanozoma cruzi (Chagas), prueba de compatibilidad
-eritrocitaria.
+trepanozoma cruzi (Chagas), prueba de
+compatibilidad eritrocitaria.
 - El código 07-02-004 incluye en su valor:
-clasificación ABO y Rho, VDRL, anticuerpos anti VIH,
-antígeno de superficie hepatitis B, anticuerpos anti
-virus hepatitis C, anticuerpos anti HTLV - I y II,
-anticuerpos anti trepanozoma cruzi (Chagas).
-- Para el cobro de las prestaciones 07-02-003 y 07-02-
-004, y dado que en su valor se ha incorporado índice
-nacional de fraccionamiento, se aplicará regla de un
-código por cada unidad transfundida, diferenciándose
-la codificación según el tipo de hemocomponente del
-que se trate.
+clasificación ABO y Rho, VDRL, anticuerpos
+anti VIH, antígeno de superficie hepatitis B,
+anticuerpos anti virus hepatitis C, anticuerpos
+anti HTLV - I y II, anticuerpos anti trepanozoma
+cruzi (Chagas).
+- Para el cobro de las prestaciones 07-02-003 y
+07-02-004, y dado que en su valor se ha
+incorporado índice nacional de fraccionamiento,
+se aplicará regla de un código por cada unidad
+transfundida, diferenciándose la codificación
+según el tipo de hemocomponente del que se
+trate.
 h) Pago de Procedimientos Transfusionales:
-Corresponderá el pago de un procedimiento transfusional, por "Acto Transfusional", en la forma siguiente:
-- Corresponde el pago de un procedimiento 07-02-006,
-07-02-007 ó 07-02-008, por cada 4 unidades (o su
-fracción) de glóbulos rojos o plasma transfundido.
-- Corresponde el pago de un procedimiento 07-02-006,
-07-02-007 ó 07-02-008, por cada 6 unidades (o su
-fracción) de crioprecipitados o plaquetas
-transfundidas.
+Corresponderá el pago de un procedimiento
+transfusional, por "Acto Transfusional",
+en la forma siguiente:
+- Corresponde el pago de un procedimiento
+07-02-006, 07-02-007 ó 07-02-008, por cada
+4 unidades (o su fracción) de glóbulos rojos
+o plasma transfundido.
+- Corresponde el pago de un procedimiento
+07-02-006, 07-02-007 ó 07-02-008, por cada
+6 unidades (o su fracción) de crioprecipitados
+o plaquetas transfundidas.
 i) Las prestaciones de este Grupo, no tendrán recargo horario y no estarán afectas al nivel de inscripción del prestador que las otorgue.
 14. PSIQUIATRÍA (GRUPO 09 SUBGR. 01).
 a) Las atenciones psiquiátricas serán otorgadas por un profesional médico que haya inscrito prestaciones de la especialidad de acuerdo a lo señalado en el 2.3 de estas Normas, y deben ser cobradas a través de los códigos identificados en el Grupo 09 que requieren la confección del Programa de Atención de Salud respectivo, punto 3.3 letra a.1) de esta Normas.
@@ -879,23 +1020,24 @@ Exceptúa la exigencia de confección de Programa de Atención de Salud, la pres
 En cada Programa de Atención de Salud sólo se podrá incluir hasta un máximo de dos tipos de prestaciones diferentes y la suma total de estas no deberá ser superior al número de días de tratamiento.
 b) En la eventualidad de requerirse un mayor número de atenciones, éstas deberán ser presentadas y fundamentadas en un Programa Complementario, de acuerdo a lo establecido en el punto 3.3 letra d) de estas normas, adjuntando los antecedentes clínicos pertinentes. El Fondo autorizará o denegará el pago de estas prestaciones.
 c) Atención ambulatoria:
-- En pacientes agudos ambulatorios, el límite máximo
-de prestaciones 09-01-005 será de 2 por semana,
-hasta por 3 meses.
+- En pacientes agudos ambulatorios, el límite
+máximo de prestaciones 09-01-005 será de 2 por
+semana, hasta por 3 meses.
 - El tratamiento ambulatorio de pacientes agudos
 estabilizados, tendrá un límite máximo de 1
 restación 09-01-005 por semana.
 d) Atención hospitalizada:
-- En pacientes agudos hospitalizados, el límite máximo
-de prestaciones 09-01-005 será de 3 por semana,
-hasta por 2 meses.
-- El tratamiento de pacientes agudos estabilizados que
-permanecen hospitalizados, tendrá un límite máximo
-de 4 prestaciones 09-01-005 al mes.
+- En pacientes agudos hospitalizados, el límite
+máximo de prestaciones 09-01-005 será de 3 por
+semana, hasta por 2 meses.
+- El tratamiento de pacientes agudos estabilizados
+que permanecen hospitalizados, tendrá un límite
+máximo de 4 prestaciones 09-01-005 al mes.
 e) En pacientes crónicos, el cobro se efectuará a través del código 09-01-001, con máximo de 2 prestaciones por mes.
 f) Cuando se trate de pacientes hospitalizados, por causa médica no psiquiátrica y se requiera una interconsulta de este especialista, el médico psiquiatra podrá cobrar esta atención a través del código 01-01-009 "Visita por médico interconsultor (o en junta médica c/u) a enfermo hospitalizado". En estos casos, el límite máximo es de 1 prestación por día.
 g) Prueba Aversiva (código 09-01-004):
-Sólo se admitirá una prueba aversiva por paciente, al año.
+Sólo se admitirá una prueba aversiva por paciente,
+al año.
 h) Terapia Aversiva (código 09-01-006):
 Sólo podrá efectuarse como tratamiento de adicciones y con un máximo de 15 sesiones. No podrá repetirse antes de un año de finalizada la anterior.
 i) Tratándose de desintoxicaciones o deshabituaciones (código 09-01-002), se aplicará lo establecido en la letra h) precedente.
@@ -945,19 +1087,20 @@ Deberá el prestador mantener la orden de prescripción médica por un plazo mí
 b) Las prestaciones denominadas como Evaluación de la Voz (cód. 13-03-001), Evaluación del Habla (cód. 13-03-002) y Evaluación del Lenguaje (cód. 13-03-003), deberán incluir un informe escrito del profesional y el detalle de las funciones examinadas.
 c) Las prestaciones de Fonoaudiología, tendrán los máximos por beneficiario que a continuación se indican:
 . Evaluación de la Voz (cód. 13-03-001), máximo 1
-sesión anual y un mínimo de 30 minutos de duración.
+sesión anual y un mínimo de 30 minutos de
+duración.
 . Evaluación del Habla (cód. 13-03-002), máximo 2
 sesiones anuales y un mínimo de 30 minutos de
 duración.
-. Evaluación del Lenguaje (cód. 13-03-003), máximo 3
-sesiones anuales y un mínimo de 30 minutos de
+. Evaluación del Lenguaje (cód. 13-03-003), máximo
+3 sesiones anuales y un mínimo de 30 minutos de
 duración.
-. Rehabilitación de la Voz (cód. 13-03-004), máximo 15
-sesiones anuales y un mínimo de 30 minutos de
-duración.
-. Rehabilitación del Habla y/o del Lenguaje (cód. 13-
-03-005), máximo 30 sesiones anuales y un mínimo de
-30 minutos de duración.
+. Rehabilitación de la Voz (cód. 13-03-004),
+máximo 15 sesiones anuales y un mínimo de 30
+minutos de duración.
+. Rehabilitación del Habla y/o del Lenguaje
+(cód. 13-03-005), máximo 30 sesiones anuales y
+un mínimo de 30 minutos de duración.
 d) Las prestaciones de evaluación y rehabilitación de la voz, habla y lenguaje, códigos 13-03-001, 13-03-002 y 13-03-004, sólo se aplica, para población beneficiaria, con edad superior a los 2 años.
 e) Las prestaciones de evaluación y rehabilitación habla y lenguaje, códigos 13-03-003 y 13-03-005 sólo se aplican, para población beneficiaria, con edad superior a los 6 meses.
 17. PROCEDIMIENTOS DIAGNÓSTICO TERAPÉUTICOS
@@ -1024,12 +1167,12 @@ hepatitis C 03-06-081
 - Ferritina 03-01-026
 Respecto a marcadores para hepatitis B y C, deben controlarse además frente a cualquier elevación de Transaminasas. Respecto a la ferritina, debe controlarse trimestralmente para pacientes con indicación de fierro endovenoso.
 Exámenes Anuales
-- Aluminio en líquido de diálisis (en la medida que
-la tecnología de cuantificación sea accesible). 03-
-02-035
-La determinación de sustancias químicas en el agua
-tratada para hemodiálisis tendrá que cumplir la
-reglamentación vigente.
+- Aluminio en líquido de diálisis (en la medida
+que la tecnología de cuantificación sea
+accesible).03-02-035
+La determinación de sustancias químicas en el
+agua tratada para hemodiálisis tendrá que
+cumplir la reglamentación vigente.
 Marcadores de Infección Viral
 - Antígeno hepatitis B: código 03-06-077
 - Anticuerpo antihepatitis C: código 03-06-081
@@ -1081,10 +1224,12 @@ f) Las prestaciones del Grupo 05 Medicina Nuclear y Radioterapia, no estarán af
 g) En aquellos procedimientos diagnósticos y terapéuticos, que de acuerdo a criterios técnicos requieran sedación y ésta sea efectuada por el mismo médico, corresponderá la valorización del 10% de los honorarios del primer cirujano. Este valor incluye la administración, el control posterior al procedimiento y el tratamiento de las eventuales reacciones adversas.
 h) La prestación 11-01-140 Esclerosis Múltiple Remitente Recurrente, tratamiento médico-farmacológico- anual (incluye inmunomoduladores), podrá ser inscrita por prestadores jurídicos, que suscriban un convenio en el rol MLE para la atención de pacientes con E.M. en el estadío que se indica.
 La incorporación de beneficiarios FONASA al tratamiento y prestación indicada, se hará bajo cumplimiento administrativo técnico siguiente:
-. Indicación de terapia debe efectuarla el médico tratante de especialidad.
-. La emisión de la orden de atención se hará a partir
-del formulario de confección de programa médico que
-adjuntará la prescripción del médico tratante.
+. Indicación de terapia debe efectuarla el médico
+tratante de especialidad.
+. La emisión de la orden de atención se hará a
+partir del formulario de confección de programa
+médico que adjuntará la prescripción del médico
+tratante.
 . El código 11-01-140, no tiene recargos, por nivel
 del prestador ni horario de atención.
 . El máximo de prestaciones 11-01-140, será una por
@@ -1138,31 +1283,33 @@ Para la aprobación o rechazo de cirugías adicionales, el Fondo podrá solicita
 n) Cuando técnicamente sea necesario, efectuar una reintervención, por una causal médica diferente de una iatrogenia, el Fondo podrá aceptar dentro o fuera del plazo de 15 días a que se hace mención en la letra e) de este punto, la presentación de un Programa de Atención de Salud por la nueva cirugía.
 Para este efecto, se confeccionará un Programa Complementario por la reintervención, de acuerdo a lo señalado en la letra d) del punto 3.3 de estas Normas. En caso de ser aprobada la cirugía, corresponderá valorizar en un 100% los honorarios del equipo quirúrgico y en un 100% el derecho de pabellón.
 Para la aprobación o rechazo de la nueva cirugía, el Fondo podrá solicitar los antecedentes clínicos pertinentes, según se dispone en punto 4 letra e) de estas Normas.
+ñ) Ninguna de las prestaciones de cirugía, dermatología u otras del arancel, podrán ser utilizadas con fines cosméticos o estéticos.
 B) NORMAS ESPECÍFICAS
 a) TRASPLANTE RENAL
 En la cirugía urológica para los trasplantes renales se procederá de la siguiente manera:
-. Se confeccionará un Programa de Atención de Salud
-para el receptor, incluyendo el código 19-02-003 y
-los exámenes correspondientes.
-. Se extenderá otro Programa a nombre del donante, en
-que se codificará la ectomía renal por la prestación
-correspondiente al código 19-02-011 y los exámenes
-necesarios para determinar la compatibilidad. A este
-Programa, en el espacio destinado a fundamentación
-médica se anotará la frase "Programa Complementario
+. Se confeccionará un Programa de Atención de
+Salud para el receptor, incluyendo el código
+19-02-003 y los exámenes correspondientes.
+. Se extenderá otro Programa a nombre del donante,
+en que se codificará la ectomía renal por la
+prestación correspondiente al código 19-02-011 y
+los exámenes necesarios para determinar la
+compatibilidad. A este Programa, en el espacio
+destinado a fundamentación médica se anotará la
+frase "Programa Complementario
 al del Receptor....".
-. Ambos Programas serán presentados en conjunto para
-su valorización y serán de cargo del receptor
-debiendo éste ser beneficiario de la Modalidad de
-libre elección.
-. Los estudios de histocompatibilidad necesarios para
-efectuar el trasplante, deberán solicitarse mediante
-un Programa de Atención de Salud y se aceptarán por
-cada posible donante exámenes indispensables tales
-como:
+. Ambos Programas serán presentados en conjunto
+para su valorización y serán de cargo del
+receptor debiendo éste ser beneficiario de la
+Modalidad de libre elección.
+. Los estudios de histocompatibilidad necesarios
+para efectuar el trasplante, deberán solicitarse
+mediante un Programa de Atención de Salud y
+se aceptarán por cada posible donante exámenes
+indispensables tales como:
 - Anticuerpos linfocitotóxicos (PRA) por
 microlinfocitotoxidad. (0305052)
-- Alocrossmatch con linfocitos totales. (0305056)
+- Alocrossmatch con linfocitos totales.(0305056)
 - Alocrossmatch con linfocitos T y B. (0305057)
 - Tipificación HLA - A, B serológica (0305063)
 - Cultivo mixto de Linfocitos. (0305058)
@@ -1185,6 +1332,8 @@ Si alguna de las técnicas quirúrgicas mínimamente invasivas se transforma en 
 f) LITOTRIPSIA EXTRACORPÓREA
 El Fondo, podrá autorizar retratamientos en Litotripsia Extracorpórea, cuando se trate de casos excepcionales, en los que dentro de los tres meses posteriores a la primera aplicación de ondas de choque, las características del cálculo o su ubicación, hagan necesaria la realización de un segundo o tercer procedimiento al paciente.
 Para este efecto, se confeccionará un segundo y/o tercer Programa de Atención de Salud, Complementarios al programa inicial, en los que se debe indicar que corresponden a retratamientos. Se aplicará el código 19-02-090, el que será valorizado en un 50%, tanto para los honorarios profesionales como para el derecho de pabellón.
+g) En todos aquellos casos de "Ampliación de Márgenes Quirúrgicos de Tumor Maligno Extirpado previamente", códigos 16-02-213 y 16-02-214, el PAS con los antecedentes clínicos correspondientes, será remitido a FONASA para su aprobación o rechazo según procedencia técnica".
+h) El código 1703053 incluye la Implantación de cualquier tipo de Marcapaso.
 20. PRESTACIONES DE ANESTESIA
 a) En las prestaciones que no tengan contemplado valor de anestesia y en las cuales se requiera anestesia general o regional, el uso de ésta, se deberá fundamentar en el Programa respectivo.
 En base a este Programa, se emitirá la Orden de Atención para el anestesista, correspondiendo en estos casos el valor establecido para la anestesia general o regional (código 22-01-001).
@@ -1708,8 +1857,10 @@ La prestación 28-01-003, además de la hospitalización y atención profesional
 28.3 Coordinación con Servicio de Salud y Traslado.
 Se avisará inmediatamente, por el medio más expedito, al Servicio de Salud correspondiente, o a quien hubiese delegado la función, los casos de pacientes con certificación de urgencia y los enfermos con certificación de estabilización otorgados por el médico tratante, ya sea en la unidad de emergencia o en la de hospitalización a que hubiera sido ingresado, indicando la fecha y hora en que ello ha ocurrido, para coordinar el traslado dentro del establecimiento o a otro centro asistencial o a su domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
 Para efectos del traslado, se considerarán las siguientes alternativas:
-a) Traslado en Modalidad de Atención Institucional
-Para este efecto y cuando el paciente o quien asuma su representación, haya optado por atención en esta modalidad, y el prestador no es de aquellos que integran la red asistencial, el respectivo Servicio de Salud en el cual está inscrito el beneficiario, deberá realizar las gestiones tendientes a trasladarlo a la red pública. Si el traslado no es posible, necesariamente se producirá una compra entre el Servicio de Salud y el prestador.
+a) Traslado en Modalidad de Atención Institucional.
+Si el beneficiario o quién asuma su representación, optan por la Modalidad de Atención Institucional, y el prestador no es de aquellos que integran la red asistencial, el respectivo Servido de Salud en el cual está inscrito este beneficiario deberá realizar las gestiones tendientes a trasladarlo a la red pública, o a otro establecimiento privado con el cual exista convenio. Los gastos de traslado serán de cargo del Servicio de Salud.
+Si el traslado no es posible, y el beneficiario debe permanecer en el establecimiento privado, entre el Servido de Salud y el prestador se generará una compra de servidos, que debe ser asumida íntegramente por el Servicio de Salud comprador, sin perjuicio de que respecto del beneficiario, se trata de una atención en Modalidad de Atención Institucional. En este caso, el cobro y pago de la hospitalización, debe requerirse por el prestador privado, directamente al Servicio de Salud contratante.
+Los Servicios de salud, podrán otorgar mandato especial al Director del Fondo Nacional de Salud, para que en su representación y con cargo a los recursos que FONASA administra centralizadamente para estos casos, pague a los prestadores privados las atenciones de salud, otorgadas con posterioridad a la certificación de estabilización, de acuerdo al procedimiento que para dicho efecto dicte el Fondo Nacional de Salud.
 b) Traslado en Modalidad Libre Elección.
 Sin perjuicio de lo establecido en el punto precedente, el beneficiario o quien asuma su representación, podrá optar por recibir atención en la Modalidad de libre elección, en otro, o en el mismo establecimiento donde recibió la atención de emergencia o urgencia, respecto de las prestaciones que se otorguen con posterioridad a su estabilización. En estos casos los establecimientos asistenciales deberán disponer de la declaración firmada por el beneficiario o su representante, de la elección de este tipo de modalidad, junto con informar la situación al Servicio de Salud correspondiente, o a quien éste hubiese delegado la función.
 c) Para pacientes estabilizados que se trasladan, se dejará constancia en un documento, ficha clínica y/o dato de atención de urgencia, de la fecha y hora del traslado, centro asistencial que recibirá al enfermo, condiciones clínicas en las que se realiza el traslado, epicrisis con detalle de las atenciones efectuadas, nombre del médico cirujano que certifica la estabilización, nombre del médico cirujano que coordina el traslado al Servicio de Salud correspondiente, o a quien éste hubiese delegado la función.
@@ -1941,7 +2092,7 @@ b.7) Exámenes de imagenología realizados con un número menor de exposiciones 
 b.8) De honorarios adicionales por sobre el valor establecido para el grupo del rol correspondiente;
 b.9) De recargos improcedentes, por ejemplo, cobro de doble BAS por atención, salvo las excepciones contempladas por la normativa de acuerdo a la especialidad;
 b.10) Por suplantación de persona haciendo uso de beneficios en salud.
-b.11) Por cobro de BAS para sólo extender licencia médica.
+b.11 Por cobro de BAS, emitido con el sólo fin de extender una licencia médica.
 c) Prescripción para la emisión de órdenes de atención o emisión de programas médicos, con fines distintos a los señalados en la ley, es decir, que vulneren los principios de la modalidad de libre elección cuando no sean prestaciones que requieran los beneficiarios (inducción de demanda).
 d) Incumplimiento de las normas sobre emergencia o urgencia, en beneficiarios que teniendo condiciones de salud o cuadro clínico que implican riesgo vital y/o secuela funcional grave, se les atiende a través de la modalidad de libre elección, sin otorgarles la certificación médica de emergencia o urgencia, impidiendo su atención a través del Libro II y su reglamento contenido en el decreto N° 369, de 1985 del Ministerio de Salud y sus modificaciones.
 e) Atención de personas no beneficiarias del Libro II ("préstamo" de BAS);
@@ -1956,5 +2107,5 @@ m) Maltrato o discriminación a los beneficiarios de FONASA, por esta calidad, t
 n) No contar con autorización sanitaria, cuando la norma la exija, sin perjuicio de la cancelación administrativa inmediata en virtud de lo dispuesto por el artículo 52 del decreto supremo N° 369 de 1985, del Ministerio de Salud.
 o) Incumplimiento de la obligación de informar contenida en el Art.24 de la Ley 19.966/2004: El Prestador deberá informar a los beneficiarios del Libro II en todos los casos en que se efectúe el diagnóstico de un problema de salud garantizado. Deberá dejar constancia escrita en el Formulario de Constancia de Información Pacientes GES, dispuesto por la Superintendencia de Salud para tales efectos, acerca de los derechos de los beneficiarios a las garantías establecidas en la Ley 19.966, en los establecimientos de salud públicos de la red asistencial y privados en convenio para tales efectos, que dispone FONASA.
 p) No se aceptará la renuncia al rol de prestadores, cuando éste se encuentre en un proceso administrativo de fiscalización, el que continuará hasta su término. Durante el período que dure el procedimiento de fiscalización, y cuando el prestador haya manifestado su intención de renunciar al rol, se le considerará no vigente para estos efectos.
-II. La presente Resolución entrará en vigencia a contar del primer día hábil posterior a la fecha de su publicación en el Diario Oficial, fecha a partir de la cual se deja sin efecto l a resolución exenta Nº 49 del 30.01.2009 del Ministerio de Salu d.
+II. La presente Resolución entrará en vigencia a contar del primer día hábil posterior a la fecha de su publicación en el Diario Oficial, fecha a partir de la cual se deja sin efecto la resolución exenta Nº 49 del 30.01.2009 del Ministerio de Salud.
 Descargar 204-1.pdf (PDF, 683 K)
