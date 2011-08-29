@@ -1,0 +1,2 @@
+1. Promúlguese el acuerdo Nº236, de fecha 13 de junio de 2011, del H. Concejo de Santiago, que aprueba el Plano Seccional Barrio Cívico - Eje Bulnes que pasa a formar parte del Plan Regulador Comunal de Santiago, aprobado por resolución Nº26 de 7 de diciembre de 1989 de la Secretaría Regional Ministerial de Vivienda y Urbanismo, y publicado en el Diario Oficial el día 27 de enero de 1990 , y sus modificaciones posteriores.
+2. La Asesoría Urbana deberá efectuar los trámites de rigor ante las instancias que determinen las disposiciones legales vigentes.
