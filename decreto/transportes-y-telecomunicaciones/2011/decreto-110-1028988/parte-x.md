@@ -1,0 +1,10 @@
+Otórgase concesión de Servicio Intermedio de Telecomunicaciones, a la empresa Transam Comunicaciones S.A., RUT Nº 96.652.650-5, con domicilio en calle Santo Domingo Nº 1894, comuna de Santiago, Región Metropolitana, en la banda de frecuencias de 900 MHz, bloque B, con cobertura regional, para la IV Región, en el sentido que se indica en los numerandos siguientes.
+1. Que, de acuerdo al Acta de Licitaciones de la letra d) de los Considerandos, la postulante Transam Comunicaciones S.A. presentó una oferta válida para la asignación de la concesión de Servicio Intermedio de Telecomunicaciones, en el Bloque de frecuencias B, fijado por la Norma Técnica para el Servicio en cuestión, indicada en la letra f) de los Vistos.
+2. Las características técnicas de las estaciones base y sus respectivas ubicaciones, se indican a continuación.
+Las estaciones base se instalarán sobre infraestructura existente y debidamente autorizada a la proponente o a terceras concesionarias.
+Los medios de transmisión y/o conmutación podrán ser propios o de terceros debidamente autorizados.
+3. La zona de servicio está determinada por la zona de cobertura comprometida para cada una de las estaciones base señaladas anteriormente, de acuerdo al proyecto técnico presentado y a lo dispuesto en las bases del concurso.
+4. Los plazos máximos se indican a continuación.
+5. Apruébase el proyecto técnico presentado por la concesionaria que se adjudicó el concurso público, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+6. El período de vigencia de la presente concesión será de 30 años, contados desde la publicación del presente decreto en el Diario Oficial.
+7. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
