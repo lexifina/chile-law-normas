@@ -1,0 +1,1 @@
+Artículo primero transitorio: La Cuenta Pública correspondiente a la gestión 2011, será realizada en la fecha que determine la Ministra del Trabajo y Previsión Social y con la información disponible. En todo caso, dicha Cuenta Pública deberá realizarse a más tardar el día 31 de diciembre de 2011.
