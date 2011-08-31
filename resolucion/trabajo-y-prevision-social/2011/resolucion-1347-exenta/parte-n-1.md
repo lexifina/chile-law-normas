@@ -1,0 +1,1 @@
+1.- Deróguese la resolución exenta Nº 803, de fecha 1 de abril del año 2009, del Ministerio del Trabajo y Previsión Social, en la cual se aprueba la norma general de participación ciudadana de este Ministerio y sus servicios dependientes.
