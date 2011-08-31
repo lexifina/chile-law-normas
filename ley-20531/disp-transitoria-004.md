@@ -1,0 +1,1 @@
+Artículo cuarto transitorio.- El reglamento indicado en el artículo 2º de esta ley, deberá estar dictado antes de los seis meses posteriores a la entrada en vigencia de la exención establecida en el inciso primero del artículo 1º.".
