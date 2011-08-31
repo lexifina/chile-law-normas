@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Cada Subsecretaría determinará la fecha de entrada en funcionamiento de los Consejos de la Sociedad Civil, el cual no podrá exceder de un año desde la dictación de esta norma.
