@@ -1,0 +1,3 @@
+1.- Derógase el decreto exento (V. y U.), Nº 629, de 2011 .
+2.- Establécese que durante la ausencia o impedimento de don Juan Carlos Jobet Eluchans, RUN 12.722.417-K, Subsecretario de Vivienda y Urbanismo, grado C EUR, dicho cargo será subrogado en primer lugar por don Guillermo Ismael Rolando Vicente, RUN 10.691.187-8, en segundo lugar por doña Sandra Paula Ponce De León Salucci, RUN 10.044.176-4, y en tercer lugar por don Hernán Eduardo Contreras Darvas, RUN 10.473.162-7, todos jefes de división grado 3 EUR, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
