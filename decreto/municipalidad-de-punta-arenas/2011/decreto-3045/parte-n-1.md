@@ -1,0 +1,1 @@
+1. Déjese sin efecto, el decreto alcaldicio Nº 1970 de 20 de septiembre de 1999, mediante el cual se aprueba el "Reglamento de Funcionamiento del Consejo Económico y Social Comunal de la I. Municipalidad de Punta Arenas".
