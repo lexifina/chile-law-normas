@@ -1,0 +1,1 @@
+Tercero: La presente Ordenanza comenzará a regir desde la fecha de su publicación en el Diario Oficial, sin perjuicio que para su divulgación se practique la respectiva publicación en un diario comunal y en la página web de la Municipalidad.
