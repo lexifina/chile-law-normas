@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Instituto de Desarrollo y Equidad", que podrá usar también el nombre de "O.N.G. IDE", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 65, con fecha 2 de febrero de 2011, en la Notaría de Santiago, de don R. Alfredo Martin Illanes, y la escritura pública de fecha 6 de mayo de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
