@@ -1,0 +1,1 @@
+1º Extiéndase la fecha de autorización de los Organismos de Certificación y Laboratorios de Ensayos anteriormente autorizados por esta Superintendencia, para certificar y ensayar los productos indicados en los protocolos de ensayos PE Nº 3/01 y 3/04 de fecha 18.05.2010, por un plazo adicional de 5 meses, desde la fecha de la publicación de la presente de resolución exenta.
