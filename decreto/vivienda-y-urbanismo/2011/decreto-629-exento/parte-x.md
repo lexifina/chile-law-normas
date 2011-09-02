@@ -1,3 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) Nº 371, de 2010 .
-2.- Establécese que durante la ausencia o impedimento de don Andrés Iacobelli del Río, RUN 10.446.839-K, Subsecretario de Vivienda y Urbanismo, grado C EUR., dicho cargo será subrogado en primer lugar por don Guillermo Ismael Rolando Vicente, RUN 10.691.187-8, en segundo lugar por don Daniel Eduardo Johnson Rodríguez, RUN 12.865.033-4, y en tercer lugar por don Hernán Eduardo Contreras Darvas, RUN 10.473.162-7, todos Jefes de División Grado 3 EUR., de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
