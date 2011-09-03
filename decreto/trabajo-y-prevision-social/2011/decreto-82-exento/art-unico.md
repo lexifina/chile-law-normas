@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo Nº 83, de 1997, del Ministerio del Trabajo y Previsión Social , que aprobó reglamento particular del Servicio de Bienestar de la Universidad de Tarapacá, incorporando, en el título IV de los Beneficios, a continuación del artículo 14º.-, el siguiente artículo:
+"Artículo 14º Bis:- El Servicio podrá contribuir al financiamiento de la celebración de las Fiestas Patrias de sus afiliados, para lo cual el Consejo Administrativo del Servicio fijará anualmente el monto a destinar de acuerdo a las disponibilidades presupuestarias."
