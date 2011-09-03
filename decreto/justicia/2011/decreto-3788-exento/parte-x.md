@@ -1,0 +1,1 @@
+Rectifíquese el decreto supremo de Justicia Nº 182, de 22 de febrero de 2008 , en el sentido de señalar que la referencia efectuada en el respectivo considerando del citado decreto a la ley Nº 19.683, debe entenderse realizada a la ley Nº 19.638.
