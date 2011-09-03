@@ -1,0 +1,1 @@
+Artículo 14º Bis:- El Servicio podrá contribuir al financiamiento de la celebración de las Fiestas Patrias de sus afiliados, para lo cual el Consejo Administrativo del Servicio fijará anualmente el monto a destinar de acuerdo a las disponibilidades presupuestarias.
