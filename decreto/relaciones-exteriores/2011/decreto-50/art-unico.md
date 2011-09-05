@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Asistencia Judicial en Materia Penal entre la República de Chile la República Italiana, suscrito en Roma, el 27 de febrero de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
