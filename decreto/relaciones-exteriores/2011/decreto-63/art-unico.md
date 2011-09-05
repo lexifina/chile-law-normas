@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado Constitutivo de la Unión de Naciones Suramericanas, suscrito en Brasilia, República Federativa del Brasil, el 23 de mayo de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
