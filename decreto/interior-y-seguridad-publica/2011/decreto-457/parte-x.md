@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 21 de junio de 2011, como Gobernadora Provincial titular de San Felipe grado 3º EUR, en el Escalafón del Servicio de Gobierno Interior, a doña Patricia Ivonne Boffa Casas (9.315.870-9), quien, por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- Los antecedentes personales de la Sra. Boffa Casas, se encuentran registrados en la Contraloría General de la República.
+3.- Impútese el gasto correspondiente, al ítem 21.01.001, del Presupuesto del Servicio de Gobierno Interior.
