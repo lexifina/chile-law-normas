@@ -1,0 +1,1 @@
+Acéptase a contar del 18 de abril del año 2011, la renuncia voluntaria presentada por don Alejandro Manuel Soler Gutiérrez, RUN Nº 8.887.219-3, al cargo de Secretario Regional Ministerial de Justicia de la Región de Magallanes y la Antártica Chilena, Directivo, Grado 4° de la EUS, de la Secretaría y Administración General del Ministerio de Justicia.
