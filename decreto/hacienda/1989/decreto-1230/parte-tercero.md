@@ -558,11 +558,9 @@ Puelo Fluvial y todo tipo de
 todo tipo
 de operaciones
 aduaneras.
-12.Muelle en Permanente Paso de personas y
-Isla Quihua operaciones de
-Comuna de Calbuco exportación de
-astillas y rancho
-de naves.
+12.Muelle en Isla Permanente Paso de personas,
+Quihua y todo tipo de
+operaciones aduaneras.
 13. Paso Huahum Temporal Paso de Personas
 Fluvial (Rafting)"
 40°06' S
