@@ -1,0 +1,1 @@
+Artículo primero: Declárase duelo oficial los días 5 y 6 de septiembre de 2011, con motivo del fallecimiento de 21 personas en el accidente aéreo ocurrido en las cercanías de la Isla Robinson Crusoe, del Archipiélago de Juan Fernández.
