@@ -1,0 +1,1 @@
+Segunda.- Los proyectos técnicos adjuntos a las respectivas solicitudes de otorgamiento, renovación o modificación de concesión presentadas con anterioridad a la publicación en el Diario Oficial de la presente resolución, se regirán por la norma técnica vigente al momento de su presentación.
