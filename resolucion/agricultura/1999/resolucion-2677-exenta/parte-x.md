@@ -1,4 +1,5 @@
-1. Para los propósitos de la presente resolución se entenderá por grano toda semilla destinada exclusivamente al consumo o industrialización y no para la siembra, y que no ha sido sometida a ningún procesamiento industrial. 2. Para la importación de los granos y otros productos que se identifican en la presente resolución, se deberá dar cumplimiento a los siguientes requisitos generales:
+1. Para los propósitos de la presente resolución se entenderá por grano toda semilla destinada exclusivamente al consumo o industrialización y no para la siembra, y que no ha sido sometida a ningún procesamiento industrial.
+2. Para la importación de los granos y otros productos que se identifican en la presente resolución, se deberá dar cumplimiento a los siguientes requisitos generales:
 Que la partida venga amparada por un Certificado Fitosanitario Oficial original del país de origen, en el que conste el cumplimiento de los requisitos fitosanitarios que se establecen en esta resolución.
 Que vengan libres de suelo.
 Que, cuando se utilicen envases, éstos sean nuevos.
@@ -20,7 +21,7 @@ origen Sin declaraciones
 adicionales
 (Pimpinella anisum)
 Arroz (paddy) Argentina, Sin declaraciones
-adicionales
+Paraguay adicionales
 Oryza sativa Uruguay
 Arveja Argentina, Sin declaraciones
 adicionales
@@ -62,20 +63,6 @@ origen Sin declaraciones
 adicionales
 (Elettaria
 cardamomum)
-Cebada Argentina, Sin declaraciones
-adicionales
-(Hordeum vulgare) Canadá,
-Uruguay
-Francia,
-Australia Los granos deben provenir
-de áreas dondeno haya
-ocurrencia de los
-caracoles Cernuella
-virgata, Cernuella
-neglecta, Theba pisana y
-Cochlicella acuta,
-debiendo la partida venir
-libres de los mismos.
 Comino Cualquier origen Sin declaraciones
 adicionales
 (Cuminum cyminum)
