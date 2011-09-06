@@ -1,0 +1,2 @@
+Artículo transitorio.- Las asociaciones municipales actualmente constituidas en conformidad a la ley Nº 18.695, Orgánica Constitucional de Municipalidades, podrán gozar de personalidad jurídica por el simple depósito de sus estatutos en la Subsecretaría de Desarrollo Regional y Administrativo, los que previamente deberán ajustarse a lo dispuesto en los artículos 141 y 143 de este cuerpo legal.
+Tanto la decisión de obtener personalidad jurídica, como la adecuación de sus estatutos, deberán contar con el acuerdo de la mayoría de las municipalidades asociadas.".
