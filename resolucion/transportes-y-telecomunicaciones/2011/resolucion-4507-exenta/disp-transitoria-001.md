@@ -1,0 +1,1 @@
+Primera.- Las concesiones del Servicio de Radiodifusión Sonora de Mínima Cobertura que continúen operando hasta la fecha de expiración de su periodo de vigencia de conformidad a lo dispuesto en el artículo 3º transitorio de la ley Nº 20.433, se regirán por la norma técnica vigente al momento de su otorgamiento.
