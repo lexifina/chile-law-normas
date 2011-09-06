@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIÓN EN LA REGIÓN DEL BIOBÍO PARA LOS AÑOS 2011 Y SIGUIENTES PARA LA ADQUISICIÓN DE TERRENOS DESTINADOS AL PROYECTO CÓDIGO BIP 30107190-0, "CONSTRUCCIÓN PARQUE DE MITIGACIÓN DE DICHATO, TOMÉ", COMUNA DE TOMÉ, DE ESA REGIÓN
+Santiago, 30 de agosto de 2011.- Hoy se decretó lo que sigue:
+Núm. 983 exento.- Visto: El artículo 51 de la ley Nº 16.391, el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 2.132, de 21 de julio de 2011, del Secretario Regional Ministerial de Vivienda y Urbanismo VIII Región; el Of. Ord. Nº 562 de 8 de agosto de 2011 del Jefe de la División Técnica de Estudio y Fomento Habitacional del Ministerio de Vivienda y Urbanismo, por el cual adjunta Informe Técnico de 1 de agosto de 2011 y el Ord. Nº 567 de 19 de agosto de 2011 de la Jefa de la División de Desarrollo Urbano,
+Decreto:
