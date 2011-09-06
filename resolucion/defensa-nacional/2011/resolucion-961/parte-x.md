@@ -1,0 +1,3 @@
+1. Las empresas aéreas que operen en la Décima Región, entre la ciudad de Puerto Montt y las localidades de Chaitén y Ayacara, deberán presentar manifiestos de pasajero, en cada vuelo, en las dependencias aeronáuticas del Aeropuerto El Tepual, La Paloma o Santa Bárbara, según sea el caso.
+2. Las empresas aéreas que operen desde el aeródromo Ayacara y que aterricen en aeródromos en los cuales se proporcionen servicios aeronáuticos, deberán hacer entrega del manifiesto de pasajeros en dichas dependencias, una vez finalizado el vuelo.
+3. Remítase copia de los manifiestos de pasajeros de los vuelos que operen en las localidades individualizadas anteriormente a la Gobernación Provincial de Palena.
