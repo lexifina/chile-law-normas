@@ -1,0 +1,1 @@
+Anótese, tómese razón, comuníquese, publíquese y archívese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Fernando Schmidt Ariztía, Ministro de Relaciones Exteriores (S).- Felipe Larraín Bascuñán, Ministro de Hacienda.
