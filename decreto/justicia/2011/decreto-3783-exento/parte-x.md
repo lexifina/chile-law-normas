@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Beneficencia "Reina del Jardín", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de mayo de 2009 y 18 de enero de 2011, otorgadas ante los Notarios Públicos de Quillota, don Eduardo Uribe Mutis, la primera, y doña María Loreto Quitral Veloso, suplente del titular, don Eduardo Uribe Mutis, la segunda.
