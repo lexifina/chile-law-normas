@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Comunidad Terapéutica Esperanza", que también podrá usar el nombre de "Corporación Esperanza", con domicilio en la provincia de Huasco, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de noviembre de 2010 y 25 de abril de 2011, ambas otorgadas ante el Notario Público de Vallenar, don Ricardo Olivares Pizarro.
