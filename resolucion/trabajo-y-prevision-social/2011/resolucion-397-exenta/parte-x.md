@@ -1,0 +1,5 @@
+1) Auméntase transitoriamente desde el 5 y hasta el 16 de septiembre, del año en curso a $11.697 (once mil seiscientos noventa y siete pesos) el valor del avalúo por el gramo de oro cuya Ley de Fino corresponda a 18 kts., utilizado en las Unidades de Crédito para el cálculo de los préstamos con garantía prendaria del rubro Alhajas.
+2) Fíjese a contar del 19 de septiembre del presente año el valor del avalúo por gramo de oro cuya Ley de Fino corresponda a 18 kts. en $8.417 (ocho mil cuatrocientos diecisiete pesos).
+.
+3) Téngase presente que será responsabilidad de los administradores/as la difusión de lo resuelto en los numerales precedentes entre el personal a su cargo, como así también será responsabilidad del Subdepartamento Informática realizar los ajustes que correspondan al programa OCP, para la adecuada aplicación de las instrucciones aquí impartidas.
+4) Publíquese en el Diario Oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.880 sobre Procedimientos Administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
