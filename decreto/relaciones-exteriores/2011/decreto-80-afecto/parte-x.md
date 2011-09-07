@@ -1,0 +1,1 @@
+Suprímase la Oficina Comercial de la Dirección General de Relaciones Económicas Internacionales en la ciudad de Atlanta, Georgia, Estados Unidos de América, que fuera creada por decreto supremo Nº 53, de 2009, del Ministerio de Relaciones Exteriores .
