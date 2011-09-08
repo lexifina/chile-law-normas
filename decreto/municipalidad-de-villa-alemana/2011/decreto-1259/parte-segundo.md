@@ -1,0 +1,1 @@
+Segundo: A contar de la entrada en vigencia de la presente Ordenanza, quedará sin efecto la "Ordenanza de Participación Ciudadana de la I. Municipalidad de Villa Alemana", aprobada por decreto alcaldicio Nº 268, de fecha 20 de marzo del año 2000.
