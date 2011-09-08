@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Bautista Misionera Metropolitana" o "Iglesia Corbamim", pudiendo denominarse solamente con la sigla "Corbamim", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de enero, 2 y 26 de mayo, todas de 2011, otorgadas ante el Notario Público de Santiago, don Pedro Ricardo Reveco Hormazábal.
