@@ -1,0 +1,5 @@
+1º Autorízase a ITC Ltda., RUT: 78.204.620-9, representada legalmente por el Sr. Bartolomé Ferrer Núñez, RUT: 4.288.890-7, ubicada en Avda. Cristóbal Colón Nº1343-A, Of. 311 y 312, comuna de Talcahuano, Región del Biobío, como Organismo de Certificación para actuar bajo los protocolos SEC señalados en el Considerando 1º de la presente resolución, pudiendo con ello otorgar los correspondientes Certificados de Aprobación.
+2º El profesional habilitado para firmar los Certificados de Aprobación correspondientes, y que cumple con los requisitos establecidos en la normativa legal vigente, es el siguiente:
+. Cristian Ferrer Pinto, RUT: 9.488.425-K.
+3º La presente autorización sólo será válida para ejercer con la infraestructura física y humana evaluada por esta Superintendencia, y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente resolución exenta.
+4º La presente resolución entrará en vigencia a partir de la fecha de publicación en el Diario Oficial.
