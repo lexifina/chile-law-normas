@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 3.080, de 2003, del Servicio Agrícola y Ganadero , que "Establece criterios de regionalización, en relación a las plagas cuarentenarias para el territorio de Chile", en lo siguiente:
+1. Agrégase al artículo vigésimo primero, dentro de los Procariotas, y previo a la plaga Ralstonia solanacearum raza 3 Biovar 2, la plaga que a continuación se señala, con su hospedero/producto y distribución correspondiente:
