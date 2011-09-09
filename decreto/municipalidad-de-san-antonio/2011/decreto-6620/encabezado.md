@@ -1,0 +1,4 @@
+DEJA SIN EFECTO ORDENANZA Nº2/1999 DE PARTICIPACIÓN CIUDADANA Y APRUEBA NUEVA ORDENANZA DE PARTICIPACIÓN CIUDADANA DE SAN ANTONIO
+Santiago, 17 de agosto de 2011.- Esta Alcaldía decreta hoy lo que sigue:
+Núm. 6.620.- Vistos: 1) Acuerdo Nº 2 de Sesión Extraordinaria Nº4 del Concejo Municipal de fecha 16 de agosto de 2011; 2) Ordenanza Nº2 de Participación Ciudadana de San Antonio de 21 de septiembre de 1999; 3) Ley Nº20.500 de 2011, publicada en Diario Oficial 16-02-2011 sobre Asociaciones y Participación Ciudadana en la Gestión Pública; 4) Las atribuciones que me confiere la ley 18.695/88, Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado fue fijado por DFL Nº 1 Ministerio del Interior, de fecha 09.05.2006, publicado en el Diario 0ficial de fecha 26.07.2006; 5) D.A. Nº 7.148 de fecha 06.12.2008.
+Decreto:
