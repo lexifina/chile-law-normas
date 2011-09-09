@@ -1,0 +1,4 @@
+DEJA SIN EFECTO REGLAMENTO DEL CONSEJO ECONÓMICO SOCIAL COMUNAL (CESCO) Y APRUEBA NUEVO REGLAMENTO CONSEJOS COMUNALES DE ORGANIZACIONES DE LA SOCIEDAD CIVIL DE SAN ANTONIO
+San Antonio, 17 de agosto de 2011.- Esta Alcaldía decreta hoy lo que sigue:
+Núm. 6.621.- Vistos: 1) Acuerdo Nº 4 de sesión extraordinaria Nº 4 del Concejo Municipal de fecha 16 de agosto de 2011; 2) Reglamento Consejo Económico Social Comunal de San Antonio; 3) Ley Nº 20.500, de 2011, publicada en Diario Oficial 16-02-2011 sobre Asociaciones y Participación Ciudadana en la Gestión Pública; 4) Las atribuciones que me confiere la ley 18.695/88, Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado fue fijado por DFL Nº 1, Ministerio del Interior, de fecha 09.05.2006, publicado en el Diario Oficial de fecha 26.07.2006; 5) DA Nº 7.148, de fecha 06.12.2008.
+Decreto:
