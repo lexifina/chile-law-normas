@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de las resoluciones 1.803, de 3 de marzo de 2008 y 1.929, de 9 de junio de 2010, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
