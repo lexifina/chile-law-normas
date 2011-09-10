@@ -1,0 +1,3 @@
+Artículo 27 bis.- Para los efectos del Sistema Nacional de Certificación de Productos Orgánicos Agrícolas, serán considerados Agricultores Ecológicos las organizaciones con personalidad jurídica cuyas ventas anuales no superen el equivalente a 25.000 unidades de fomento.
+Las organizaciones mencionadas deberán inscribirse en el Registro a que se refiere el artículo 14, debiendo acompañar los antecedentes señalados en las letras a), b), c) y d) del artículo 16, junto con todos aquellos antecedentes necesarios que demuestren la implementación del sistema de control interno de sus procedimientos.
+Las organizaciones señaladas en este artículo estarán sujetas a la fiscalización y control del Servicio.
