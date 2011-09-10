@@ -12,10 +12,10 @@ TÍTULO X Normas específicas para el vino orgánico
 TÍTULO XI Registros
 TÍTULO XII Etiquetado o rotulado
 TÍTULO XIII Almacenamiento, envases y embalaje
-CAPTÍTULO II Normativa especial para el registro de normas, registro de las entidades certificadoras y pequeños agricultores ecológicos y para el uso del sello oficial
-TÍTULO I Registro de normas
-TÍTULO II Requisitos especiales de las entidades certificadoras para ingresar al Registro
-TÍTULO III Obligaciones especiales de las entidades certificadoras para permanecer en el Registro
-TÍTULO IV De los pequeños agricultores ecológicos
-TÍTULO V Exigencias especiales para el uso del sello oficial
+CAPITULO II (DEROGADO) Normativa especial para el registro de normas, registro de las entidades certificadoras y pequeños agricultores ecológicos y para el uso del sello oficial
+TÍTULO I Registro de normas (DEROGADO)
+TÍTULO II Requisitos especiales de las entidades certificadoras para ingresar al Registro (DEROGADO)
+TÍTULO III Obligaciones especiales de las entidades certificadoras para permanecer en el Registro (DEROGADO)
+TÍTULO IV De los pequeños agricultores ecológicos (DEROGADO)
+TÍTULO V Exigencias especiales para el uso del sello oficial (DEROGADO)
 ARTICULOS TRANSITORIOS
