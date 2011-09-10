@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina, que aprueba el Reglamento para el Funcionamiento de la Comisión Mixta Chileno-Argentina de Cooperación en Materia de Catástrofes, suscrito en Santiago, el 27 de enero de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
