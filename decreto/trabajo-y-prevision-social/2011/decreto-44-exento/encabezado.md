@@ -1,4 +1,0 @@
-DEROGA DECRETO Nº 12 EXENTO, DE 2011, Y ESTABLECE ORDEN DE SUBROGACIÓN EN EL CARGO DE SUBSECRETARIO DE PREVISIÓN SOCIAL
-Núm. 44 exento.- Santiago, 22 de marzo de 2011.- Vistos: Lo dispuesto en el D.F.L. Nº 29 de 2004, que fija el texto refundido, coordinado y sistematizado, de la ley Nº 18.834, sobre Estatuto Administrativo; lo señalado en el D.F.L. 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, el D.F.L. Nº1 de 2008, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; el D.S. Nº 19 del 2001 del Ministerio Secretaría General de la Presidencia; el decreto exento Nº12 de 2011 y el D.S. Nº 5, de 2010, ambos del Ministerio del Trabajo y Previsión Social.
-Teniendo presente: Que por razones de buen servicio es necesario establecer un nuevo orden de subrogación en el cargo de Subsecretario de Previsión Social.
-Decreto:
