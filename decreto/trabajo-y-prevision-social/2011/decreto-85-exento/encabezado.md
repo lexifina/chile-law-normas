@@ -1,0 +1,4 @@
+DEROGA DECRETO Nº44 EXENTO, DE 2011, Y ESTABLECE ORDEN DE SUBROGACIÓN EN EL CARGO DE SUBSECRETARIO DE PREVISIÓN SOCIAL
+Núm. 85 exento.- Santiago, 29 de julio de 2011.- Vistos: Lo dispuesto en el DFL Nº29 de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834, sobre Estatuto Administrativo; lo señalado en el DFL 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº1 de 2008, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; el DS Nº19 de 2001 del Ministerio Secretaría General de la Presidencia; el decreto Nº5 de 2010 y el decreto exento Nº44 de 2011, ambos del Ministerio del Trabajo y Previsión Social.
+Teniendo presente: Que, por razones de buen servicio es necesario establecer un nuevo orden de subrogación en el cargo de Subsecretario de Previsión Social.
+Decreto:
