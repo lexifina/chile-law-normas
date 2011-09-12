@@ -1,0 +1,1 @@
+2. La presente modificación al Plan Regulador Comunal de Santiago se publicará y archivará de conformidad a lo dispuesto en el artículo 43, de la Ley General de Urbanismo y Construcciones y artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
