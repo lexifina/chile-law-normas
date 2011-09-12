@@ -1,0 +1,2 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de San Vicente, VI Región, señal distintiva XQK-171, individualizada en la letra f) de los Vistos, cuyo titular era sociedad A "&" F Broadcast System Limitada, RUT Nº77.732.690-2.
+Asimismo, declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Pirque, Región Metropolitana, señal distintiva XQJ-243, individualizada en la letra g) de los Vistos, cuyo titular era sociedad Indestel Limitada, RUT Nº76.831.230-3.
