@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, señalada en la letra e) de los vistos otorgada a la empresa GTD Manquehue Larga Distancia S.A., RUT N°96.728.540-4, con domicilio en Av. Del Cóndor N°796, comuna de Huechuraba, Región Metropolitana, en el sentido que su nuevo titular es la empresa GTD Larga Distancia S.A., RUT N°96.894.200-K, con domicilio en Moneda N° 920, comuna de Santiago, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
