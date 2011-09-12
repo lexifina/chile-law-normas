@@ -1,0 +1,4 @@
+1. Nómbrase a contar del 21 de junio de 2011, como Gobernador titular de la provincia de Petorca grado 3º EUR, en el Escalafón del Servicio de Gobierno Interior, a don Andrés Antonio Leiva Valencia (13.186.935-5) quien, por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la Ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Los antecedentes personales del Sr. Leiva Valencia, se encuentran registrados en la Contraloría General de la República.
+4. Impútese el gasto correspondiente, al ítem 21.01.001, del Presupuesto del Servicio de Gobierno Interior.
