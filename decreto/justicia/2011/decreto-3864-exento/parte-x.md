@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex-Alumnas del Colegio Santa Úrsula - Vitacura", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de octubre de 2009, 18 de agosto de 2010, y 11 de abril de 2011, todas otorgadas ante el Notario Público de Santiago, don Eduardo Avello Concha.
