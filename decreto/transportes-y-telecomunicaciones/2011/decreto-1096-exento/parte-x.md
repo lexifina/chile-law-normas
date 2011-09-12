@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Pirque, Región Metropolitana, señal distintiva XQJ-155, individualizada en la letra f) de los Vistos, cuyo titular era Inversiones e Inmobiliaria Gibraltar Limitada, RUT N° 79.945.290-1.
