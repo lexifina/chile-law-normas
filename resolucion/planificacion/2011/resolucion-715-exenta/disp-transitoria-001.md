@@ -1,0 +1,1 @@
+Artículo único: El reglamento que regulará la organización, integración y funcionamiento del Consejo de Sociedad Civil, a que hace referencia el artículo 14º del presente Reglamento, deberá dictarse en el plazo de cuatro meses contados desde la publicación de la presente resolución, sin que la fecha de constitución del Consejo de Sociedad Civil pueda exceder dicho plazo.
