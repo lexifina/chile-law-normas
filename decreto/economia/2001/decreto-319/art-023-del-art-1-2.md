@@ -1,0 +1,3 @@
+Artículo 23 O. Los centros emplazados en estuarios, dedicados a alevinaje o smoltificación, se someterán a los descansos sanitarios coordinados establecidos por el Servicio para la agrupación de concesiones dentro de la cual se encuentre la concesión.
+Los centros emplazados en ríos, lagos y estuarios, dedicados a alevinaje o smoltificación, deberán realizar la selección o graduación, desdobles o el movimiento de balsas jaulas asegurando el buen estado sanitario de los peces, previo manejo. Se prohibe el manejo de peces enfermos.
+Los centros de smoltificación emplazados en ríos, lagos y estuarios, sólo podrá trasladar peces hacia centros de engorda, dando cumplimiento a las demás norma referidas a traslados establecidas en el presente reglamento.

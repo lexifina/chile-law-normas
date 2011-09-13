@@ -1,0 +1,7 @@
+Artículo 9º C. El Servicio realizará un muestreo oficial del centro afectado y, si se estima necesario, de las poblaciones de especies silvestres, de acuerdo a los procedimientos de muestreo descritos en el Manual de Diagnóstico para Enfermedades de Animales Acuáticos de la OIE que se encuentre vigente a esa fecha o aquellos que el Servicio establezca. Las muestras serán enviadas a un laboratorio de referencia o, en su defecto, a un laboratorio de diagnóstico contratado por el Servicio conforme a las disposiciones de la ley Nº 19.886 y su reglamento o la normativa que la reemplace.
+El Servicio deberá, además, identificar o realizar visitas a:
+a) Todos los centros de cultivo que hayan enviado especies hidrobiológicas vivas, ovas y gametos al centro afectado, durante los últimos 12 meses;
+b) Todos los centros de cultivo que hayan recibido especies hidrobiológicas, ovas y gametos del centro afectado, durante los últimos 12 meses;
+c) Todos los centros de cultivo que puedan resultar de interés para la investigación;
+d) Otros centros de cultivo que hayan recibido especies hidrobiológicas en sus diferentes etapas de desarrollo de los centros o del centro sospechoso.
+En todos estos casos, el Servicio revisará los registros productivos y sanitarios relacionados con el evento investigado, con el fin de verificar posibles morbilidades o mortalidades no explicadas que pudiesen relacionarse con la enfermedad investigada.

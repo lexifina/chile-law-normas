@@ -1,0 +1,1 @@
+Artículo 52 A. Se prohíbe el transporte de redes mediante arrastre. Las embarcaciones que retiren redes de los centros deberán desinfectar por aspersión las superficies y los pisos de cubierta antes y después del retiro de éstas.

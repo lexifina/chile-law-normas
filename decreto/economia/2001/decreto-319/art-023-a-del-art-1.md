@@ -1,0 +1,2 @@
+Artículo 23 A. Los centros de mar que mantengan reproductores deberán tener una distancia de al menos 7 millas náuticas con otros centros de mar, sean de cultivo o de acopio, sin que se entienda interrumpida por los accidentes geográficos. La distancia entre centros que mantengan reproductores no podrá ser menor a 2,5 millas náuticas, sin que se entienda interrumpida por accidentes geográficos.
+La densidad de cultivo para centros de reproducción en mar será establecida por la Subsecretaría mediante resolución.
