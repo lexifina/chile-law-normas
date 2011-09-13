@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Bahá'í Root", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de junio, Repertorio Nº 17128 - 2011 y 24 de agosto, ambas de 2011, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
