@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO EN TÉRMINOS QUE SEÑALA
+Santiago, 22 de junio de 2011.- Hoy se decretó lo que sigue:
+Núm. 2.698 exento.- Visto: El oficio ordinario Nº 1.013, de 16 de junio de 2011, del señor Gobernador Provincial de Valparaíso; los memorando Nº 171 y 67, de 12 de noviembre de 2010 y 28 de marzo de 2011, ambos del señor Jefe de la División de Gobierno Interior del Ministerio del Interior y Seguridad Pública; lo dispuesto en el decreto ley Nº 799, de 1974 y sus modificaciones, del Ministerio del Interior, el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el oficio circular Nº 26 de abril de 2003, de Hacienda e Interior, la resolución Nº 1.600 de 2008 de la Contraloría General de la República, y
+Considerando: Que, atendidas las exigencias propias de la gestión de la Gobernación Provincial de Valparaíso, y los requerimientos de movilización para la realización de las tareas propias de esa Gobernación, muchas de las cuales se desarrollan más allá del horario hábil y en días sábado en la tarde, domingo y festivos,
+Decreto:
