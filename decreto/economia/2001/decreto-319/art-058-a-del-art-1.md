@@ -1,0 +1,1 @@
+Artículo 58 A. El Servicio fiscalizará la incorporación de vacunas, inmunoestimulantes, inmunomodulares, probióticos o cualquier otro aditivos alimentarios en las plantas de alimento o en los centros de cultivo que adicionen estos productos en sus dependencias.
