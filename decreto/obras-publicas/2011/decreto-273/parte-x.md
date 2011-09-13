@@ -1,0 +1,3 @@
+1º Exímase del pago del peaje correspondiente a la Plaza de Peaje "Cristo Redentor" a todos los tipos de vehículos señalados en el artículo 2º del decreto supremo MOP Nº 2.055/2001 que circulando por la Ruta CH-60 no hicieren uso del túnel Cristo Redentor.
+2º Establécese que los demás vehículos, que hicieren uso del túnel Cristo Redentor, cruzando la frontera hacia la República Argentina en sentido poniente - oriente, continuarán afectos al pago de peaje en conformidad a las tarifas dispuestas en el decreto supremo MOP 2.055/2001.
+3º Establécese que el presente decreto empezará a regir a la 00:00 hrs. del día siguiente de su publicación en el Diario Oficial.
