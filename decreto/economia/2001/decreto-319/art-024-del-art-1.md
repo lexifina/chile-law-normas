@@ -1,1 +1,0 @@
-Artículo 24°. Los centros de cultivo ubicados en tierra, deberán disponer de un sistema de tratamiento de residuos sólidos y líquidos para la eliminación de patógenos, en los casos en que los programas sanitarios generales y específicos así lo requieran.

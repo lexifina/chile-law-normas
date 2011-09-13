@@ -1,2 +1,4 @@
 Artículo 44º. En casos calificados por el Servicio, se deberán desinfectar las especies hidrobiológicas importadas en su destino final.
+Los centros de cultivo que reciban ovas de especies hidrobiológicas importadas deberán dar aviso al Servicio, vía correo electrónico, con al menos 48 horas de anticipación a la llegada de las mismas. La superficie de las ovas deberá se desinfectada en el centro de destino, conforme al procedimiento de desinfección indicado en un programa sanitario general.
+Los contenedores en que hayan sido trasladadas las ovas deberán ser desinfectados antes de su disposición final. El agua deberá ser desinfectada antes de ser vertida al efluente de la piscicultura.
 En todo caso, las ovas de peces importadas deberán ser desinfectadas conforme al procedimiento que se establezca en el programa sanitario general correspondiente en el lugar de incubación de destino.

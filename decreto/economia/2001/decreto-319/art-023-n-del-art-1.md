@@ -1,0 +1,4 @@
+Artículo 23 N. Dentro de este párrafo se comprenden normas referidas a pisciculturas que funcionen con flujo abierto, cerrado o mixto, centros emplazados en ríos, lagos y estuarios, sea que se dediquen a alevinaje, smoltificación o engorda en piscicultura.
+Las pisciculturas que posean más de una especie, cepa o grupo productivo deberán tener identificada claramente la ubicación de los ejemplares y deberán controlar los registros de mortalidad por separado.
+Cada centro deberá llevar registro del número ingresado desde la etapa productiva o fisiológica en que los ejemplares ingresaron al sistema productivo manteniendo actualizado el número final restando los traslados, mortalidades o eliminaciones, debidamente documentadas.
+En el caso de existir mezcla de diferentes grupos o cepas productivas, se deberá dejar registro. Deberán existir registros de todos los movimientos de especies hidrobiológicas entre salas, estanques y entre jaulas según corresponda.
