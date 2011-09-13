@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto el decreto exento Nº 2.724, de 2008, del Ministerio del Interior , en lo que se refiere a la autorización respectiva para el vehículo placa patente BKLX-98, el que ha sido reemplazado por el individualizado en el artículo anterior.
