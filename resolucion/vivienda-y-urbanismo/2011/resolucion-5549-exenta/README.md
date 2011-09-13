@@ -1,0 +1,6 @@
+# Resolución 5549 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL PRIMER LLAMADO NACIONAL 2011, CORRESPONDIENTE AL DECRETO N° 1, DE 2011, Y DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO; Y MODIFICA RESOLUCIÓN Nº 3.563 EXENTA, DE 2011, EN EL SENTIDO QUE INDICA, DISPONE ASIGNACIÓN DE RECURSOS POR ALTERNATIVA DE POSTULACIÓN Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1029550&idVersion=2011-09-13>
+- Date: 2011-09-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de septiembre de 2011 (2011-09-13); publicada en el Diario Oficial el 13 de septiembre de 2011, promulgada el 9 de septiembre de 2011)
+- Text layer: html
+- Units: full text (no article headings found)
