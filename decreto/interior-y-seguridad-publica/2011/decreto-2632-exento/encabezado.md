@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO EN TÉRMINOS QUE SEÑALA
+Núm. 2.632 exento.- Santiago, 16 de junio de 2011.- Vistos: El oficio ordinario Nº 220, de 28 de abril de 2011, de la señora Gobernadora Provincial de Chacabuco; la resolución exenta Nº 1.982, de 25 de marzo de 2011, del Ministerio del Interior y Seguridad Pública; lo dispuesto en el decreto ley Nº 799, de 1974, y sus modificaciones; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el oficio circular Nº 26 de abril de 2003, de Hacienda e Interior; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando: Que, atendidas las exigencias propias de la gestión de la Gobernación Provincial de Chacabuco, y los requerimientos de movilización para la realización de las tareas que debe llevar a cabo esa Gobernación, muchas de las cuales se desarrollan más allá del horario hábil y en días sábado en la tarde, domingo y festivos,
+Decreto:
