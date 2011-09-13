@@ -1,0 +1,7 @@
+Artículo 32 B. El sacrificio de peces deberá asegurar la correcta sedación o insensibilización previa al corte de branquias, evitando en todo momento el sufrimiento innecesario.
+El sacrificio de peces, sólo podrá realizarse en instalaciones habilitadas y validadas por el Servicio. En todo caso esta actividad deberá realizarse garantizando la completa contención de la sangre, agua sangre o residuos, resultantes del proceso, impidiendo en todo momento la dispersión de materia orgánico al medio ambiente o fuera del área en la cual se realice el proceso. El sacrificio se deberá realizar en un compartimiento cerrado y las superficie utilizadas deberán permitir la correcta limpieza y desinfección.
+Se prohíbe cualquier tipo de vertimiento de material orgánico al medio ambiente.
+El sistema de recolección de los residuos deberá ser exclusivo para el procedimiento de faenamiento e independiente de otros sistemas presentes en las naves, cuando corresponda.
+La eliminación de la sangre, agua sangre o residuos, resultantes de la operación, deberán ser sometidos a un sistema de desinfección aprobado por el Servicio, previa disposición final de estos subproductos.
+Con posterioridad a cada faena, se deberá realizar la limpieza y desinfección de los materiales y el equipamiento de las personas que las hayan efectuado, de acuerdo al procedimiento que se describa en el correspondiente manual.
+El centro de faenamiento deberá asegurar la mantención en forma operativa y funcional de los filtros necesarios para impedir la diseminación de patógenos por tránsito de personal.

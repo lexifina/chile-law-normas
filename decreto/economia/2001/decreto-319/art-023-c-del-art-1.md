@@ -1,0 +1,1 @@
+Artículo 23 C. Podrán trasladarse ejemplares de las especies Oncorhynchus kisutch y Oncorhynchus tshawytscha desde centros de engorda a pisciculturas para ser destinados para reproducción, previa autorización del Servicio.

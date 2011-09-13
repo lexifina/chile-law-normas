@@ -1,4 +1,8 @@
-Artículo 75º. En todos los casos en que se requiera acreditar el estado sanitario de las especies hidrobiológicas, los análisis correspondientes deberán ser realizados en los laboratorios de diagnóstico reconocidos por el Servicio, a fin de que éste emita la certificación respectiva.
-La certificación del estado sanitario que sea emitida por el Servicio para los efectos del presente reglamento, considerará un plazo de vigencia, atendida la naturaleza de la enfermedad contado&gt; desde la fecha de su emisión.
+Artículo 75º. En todos los casos en que se requiera acreditar el estado sanitario de las especies hidrobiológicas, los análisis correspondientes deberán ser realizados en los laboratorios de diagnóstico.
+La toma de muestras, en cualquier centro de cultivo, deberá considerar la sedación y el noqueo de los peces cuando sea necesario tomar como muestras peces vivos, evitando en todo momento el sufrimiento innecesario. Se deberá tomar las precauciones para que el procedimiento no vierta material biológico al medio ambiente. Los instrumentos que se utilicen para la toma de muestras deberán ser desinfectados con posterioridad a su uso.
+Los resultados de análisis de laboratorio serán parte de la validación que emita el médico veterinario o el certificador sanitario, según corresponda.
+El programa sanitario respectivo establecerá el tiempo de validez de los informe de resultados de análisis emitidos por un laboratorio de diagnóstico, el que no podrá ser inferior a una semana ni superior a un mes, lo que se determinará en cada caso en atención a la patogenia y conocimiento científico de la enfermedad, agente patógeno en cuestión.
+El formato del certificado sanitario que deberán utilizar los certificadores sanitarios estará disponible en su correspondiente programa sanitario general.
+ELIMINADO
 El certificado del estado sanitario de los ejemplares acreditará la ausencia de enfermedades de alto riesgo y sus agentes causales, el cumplimiento del monitoreo sanitario y el uso de vacunas.
 Esta certificación será exigible en los casos contemplados en el artículo 24 bis y cada vez que sean requeridos en un programa sanitario.
