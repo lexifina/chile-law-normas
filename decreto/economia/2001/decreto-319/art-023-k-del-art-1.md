@@ -1,0 +1,1 @@
+Artículo 23 K. El embalaje utilizado durante el transporte de ovas de peces deberá ser de primer uso, en todo el trayecto desde su lugar de origen hasta su destino. Todo tipo de embalaje deberá ser desinfectado después de utilizado dejando el registro correspondiente y la disposición final del mismo.
