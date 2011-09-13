@@ -1,1 +1,1 @@
-Artículo 71 bis. Se dejará sin efecto el reconocimiento de los laboratorios de diagnóstico que pierdan la acreditación ante el Instituto Nacional de Normalización o no den cumplimiento a las disposiciones de los artículos 70 y 71 del presente reglamento. En los demás casos, se suspenderá el mencionado reconocimiento hasta que se restablezcan las condiciones de ejercicio de sus actividades o el plazo máximo de seis meses.
+Artículo 71 bis. Derogado

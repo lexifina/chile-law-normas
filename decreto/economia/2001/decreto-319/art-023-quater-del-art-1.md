@@ -1,1 +1,0 @@
-Artículo 23 quáter. Los centros de cultivo, cualquiera sea el sistema de producción, los viveros y centros de matanza deberán mantener una distancia de 3 millas náuticas respecto de los centros cuyo proyecto técnico aprobado consista exclusivamente en la mantención de reproductores.

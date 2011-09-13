@@ -1,1 +1,2 @@
 Artículo 43º. Los individuos importados desde su llegada al país, hasta su destino final, no se deberán desembalar, ni cambiar parcial o totalmente, el agua o hielo utilizados en su transporte, debiendo desinfectarse previo a su eliminación los embalajes, agua y hielo, y todos los elementos empleados en éste.
+La documentación sanitaria que certifique el ingreso al país de un lote de especies hidrobiológicas deberá estar disponible en el centro de destino.

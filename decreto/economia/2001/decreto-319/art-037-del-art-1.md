@@ -1,1 +1,1 @@
-Artículo 37º. El Servicio establecerá un programa sanitario que defina los procedimientos a seguir en el desove de peces, con el fin de evitar la transmisión y diseminación de enfermedades durante este proceso, sin perjuicio de los programas sanitarios específicos establecidos para las enfermedades de alto riesgo.
+Articulo 37° (DEL ART. 1).- (DEROGADO)
