@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a entidad denominada "Organización No Gubernamental de Desarrollo Corporación de la Cultura, las Ciencias y las Artes de Indoamérica", que podrá usar también el nombre de "O.N.G. Corporación Indoamérica", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 4.436, con fecha 15 de marzo de 2011, en la Notaría de Santiago, de don Félix Jara Cadot, y la escritura pública de fecha 14 de junio de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
