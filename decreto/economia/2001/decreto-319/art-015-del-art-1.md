@@ -17,5 +17,5 @@ n) medidas sanitarias para el transporte;
 o) sistema de registro de datos y,
 p) referencias bibliográficas
 q) aplicación de medidas profilácticas y terapéuticas, disponiendo las condiciones, zonas y fechas en que deberán efectuarse en los distintos centros afectados.
-r) procedimientos de siembra, cosecha y descanso, para los ejemplares, coordinado entre los centros de cultivo que comparten una misma área de manejo sanitario o zona, según corresponda.
-s) número máximo de ejemplares a sembrar por unidad de cultivo, considerando una tasa de mortalidad esperada, peso promedio a la cosecha y profundidad útil de las estructuras de cultivo.
+r) procedimientos de siembra, cosecha y descanso, para los ejemplares, coordinado entre los centros de cultivo que comparten una misma área o zona, según corresponda.
+s) número máximo de ejemplares a sembrar por unidad de cultivo o área de la concesión, considerando una tasa de mortalidad esperada, peso promedio a la cosecha y profundidad útil de las estructuras de cultivo.

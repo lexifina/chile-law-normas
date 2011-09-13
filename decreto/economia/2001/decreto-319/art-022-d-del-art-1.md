@@ -1,0 +1,1 @@
+Artículo 22 D. En los centros de cultivo ubicados en mar, estuario, lago o río, los lugares de ingreso y salida a las instalaciones productivas deberán ser puntos específicos que cuenten con barreras sanitarias, las cuales deberán estar debidamente señaladas.

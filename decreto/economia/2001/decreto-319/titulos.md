@@ -1,18 +1,28 @@
 Artículo 1º. Apruébase el siguiente "Reglamento sobre las medidas de protección, control y erradicación de las enfermedades de alto riesgo para las especies hidrobiológicas".
 TITULO I Disposiciones Generales
 TITULO II De las enfermedades de alto riesgo
-TITULO III De los programas sanitarios
-TITULO IV De la zonificacion y del establecimiento de medidas de manejo sanitario por área
-TITULO V De los centros de cultivo
-TITULO VI De los centros de experimentación
-TITULO VII DE LAS PLANTAS PROCESADORAS O REDUCTORAS Y DE LOS CENTROS DE MATANZA
-TITULO VIII De la producción de ovas de peces
+Título III De la investigación oficial
+TITULO IV De los programas sanitarios
+TITULO V De la zonificacion
+TITULO VI De los centros de cultivo
+Párrafo 1º De las medidas aplicables a todos los centros de cultivo.
+Párrafo 2º De la reproducción en centros emplazados en el mar
+Párrafo 3º De la reproducción en pisciculturas
+Párrafo 4º De la obtención de gametos
+Párrafo 5º De la incubación de ovas
+Párrafo 6º De los centros emplazados en agua dulce y de las pisciculturas
+Párrafo 7º De los centros de engorda
+TITULO VII De los centros de experimentación
+TITULO VIII DE LA COSECHA, DE LAS PLANTAS PROCESADORAS O REDUCTORAS Y DE LOS CENTROS DE FAENAMIENTO
+TITULO IX De la producción de ovas de peces (DEROGADO)
 TITULO IX De la introducción de enfermedades de alto riesgo
-Título X DE LOS VIVEROS O CENTROS DE ACOPIO
-TITULO XI Del transporte de especies hidrobiologicas y sus muestras
-TITULO XII De los tratamientos terapéuticos y profilácticos
-TÍTULO XIII DE LAS ÁREAS DE MANEJO SANITARIO CONJUNTO
-TITULO XIV Del Comité Técnico
-TITULO XV De los laboratorios de diagnóstico
-TITULO XVI Disposiciones Varias
+Título X DE CENTROS DE ACOPIO
+TITULO XI Del transporte
+TITULO XII De los tratamientos terapéuticos
+TÍTULO XIII DE LA PROFILAXIS
+TÍTULO XIV DE LAS AGRUPACIONES DE CONCESIONES Y DE LAS MACROZONAS
+TITULO XV Del Comité Técnico
+TITULO XVI De los laboratorios de diagnóstico
+TÍTULO XVII DE LA INFORMACIÓN
+TITULO XVIII Disposiciones Varias
 Disposiciones transitorias

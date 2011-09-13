@@ -1,1 +1,1 @@
-Artículo 40º. El embalaje utilizado durante el transporte de ovas de peces deberá ser de primer uso, en todo el trayecto desde su lugar de origen hasta su destino. Todo tipo de embalaje deberá ser desinfectado o incinerado después de utilizado.
+Articulo 40° (DEL ART. 1).- (DEROGADO)
