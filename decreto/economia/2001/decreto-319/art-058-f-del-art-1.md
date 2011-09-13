@@ -1,0 +1,3 @@
+Artículo 58 F. Los titulares de los centros de cultivo o quienes éstos designen, deberán informar al Servicio, dentro de los primeros 5 hábiles del mes siguiente, la cantidad de productos utilizados y el número de individuos inmunizados.
+Los titulares de los centros de cultivo que utilicen vacunas deberán entregar al Servicio información sobre la eficacia constatada en terreno, de acuerdo al procedimiento que el Servicio estipule en un programa sanitario general.
+Los titulares de los centros de cultivo deberán garantizar que los procedimientos a utilizar para la aplicación de vacunas sean adecuados y de acuerdo a lo establecido en el manual de vacunación, aun cuando el procedimiento sea realizado por un prestador de servicios.
