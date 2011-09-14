@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 1 de junio de 2011 y hasta el 22 de agosto de 2011, a don Juan Antonio Arrese Luco, RUT Nº 5.549.686-2, ingeniero civil, en calidad transitoria y provisionalmente en el cargo de Director Nacional de Obras Hidráulicas, Grado 1º C de la Escala Única de Remuneraciones, Jefe Superior de Servicio, con residencia en Santiago.
+2.- Establécese que por razones de imprescindible necesidad del Servicio, la señalada designación surtirá todos sus efectos a contar de la fecha indicada precedentemente.
+3.- Páguense las remuneraciones correspondientes, con cargo a los fondos de la Dirección de Obras Hidráulicas a través de la Dirección de Contabilidad y Finanzas.
