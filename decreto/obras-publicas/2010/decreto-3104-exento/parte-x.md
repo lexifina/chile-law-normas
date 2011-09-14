@@ -1,0 +1,1 @@
+Apruébase la reforma de estatutos de la Asociación de Canalistas del Canal Camarico, domiciliada en la ciudad de Ovalle, provincia de Limarí, Región de Coquimbo, en la forma que dan cuenta las escrituras públicas otorgadas ante el Notario Público de Ovalle, don Rodrigo Cabrera Albarrán, de fechas 21 de octubre de 2008 y 2 de junio de 2010.
