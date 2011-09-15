@@ -1,3 +1,3 @@
-TITULO I Del Consejo Nacional del Libro y la Lectura
-TITULO II De los Concursos de Proyectos, Programas y Acciones
-TITULO III Del Concurso de las Mejores Obras Literarias de Autores Nacionales
+TÍTULO I Del Consejo Nacional del Libro y la Lectura
+TÍTULO II De los concursos de proyectos, programas y acciones
+TÍTULO III Del concurso de las Mejores Obras Literarias de Autores(as) Nacionales
