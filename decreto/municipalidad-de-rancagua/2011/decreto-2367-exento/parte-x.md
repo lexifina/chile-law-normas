@@ -1,0 +1,4 @@
+I. Ordénase la demolición total de los edificios de departamentos correspondientes a las etapas 6, 13 y 19 de Villa Cordillera de esta comuna, en los cuales se ubican los departamentos singularizados en el Considerando Nº 2 letra g) del presente decreto, transcurridos diez días desde su publicación, a costa de sus propietarios.
+II. Publíquese el presente decreto por una vez en el Diario Oficial, atendido que pudiera afectar a personas cuyo paradero se ignora.
+III. Efectúense las coordinaciones entre la unidades municipales correspondientes y las que fueren menester con otros órganos y servicios de la Administración del Estado, para el más pronto cumplimiento del presente decreto de conformidad a la normativa vigente, transcurrido el plazo indicado en el punto I.
+IV. Recábese el auxilio de la fuerza pública si fuera necesario, para llevar a cabo la diligencia, en su caso.
