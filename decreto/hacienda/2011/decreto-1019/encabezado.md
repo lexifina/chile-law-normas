@@ -1,0 +1,7 @@
+NOMBRA A DON RODOLFO HÉCTOR ÁLVAREZ RAPAPORT EN CARGO DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DE ADUANAS
+Núm. 1.019.- Santiago, 19 de julio de 2011.- Vistos: Lo dispuesto en los artículos 24, 32 Nº 10 y 35 de la Constitución Política de la República; el artículo 31 del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 329, de Hacienda, de 1979, que aprueba Ley Orgánica del Servicio Nacional de Aduanas; los artículos 7, 12 y 13, del DFL Nº 29, de Hacienda, de 2004, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; los artículos cuadragésimo octavo y siguientes, de la ley Nº 19.882; los decretos supremos de Hacienda Nºs. 314 de 2006; 51 de 2007; 452, 613 y 887 de 2009; 486 de 2010 y 510 de 2011; la resolución Nº 1.600, de la Contraloría General de la República, de 2008, y
+Considerando:
+1) Que, la Dirección Nacional del Servicio Civil ha convocado el concurso público para proveer el cargo de Director Nacional del Servicio Nacional de Aduanas.
+2) Que, el referido concurso fue aprobado por dicha Dirección Nacional.
+3) Que, en uso de las facultades constitucionales y legales que me confiere el ordenamiento jurídico, he resuelto nombrar en el cargo señalado a la persona que más adelante se indica.
+Decreto:
