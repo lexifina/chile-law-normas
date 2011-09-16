@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Montepatria", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de enero y 1 de julio, ambas de 2011, otorgadas ante los Notarios Públicos de Santiago, don Ulises Aburto Spitzer, suplente del titular, don Raúl Iván Perry Pefaur, la primera, y don Raúl Iván Perry Pefaur, la segunda.
