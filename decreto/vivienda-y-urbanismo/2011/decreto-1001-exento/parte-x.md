@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiación en la Región del Biobío para la adquisición de un terreno ubicado en Camino a Dichato s/n, localidad de El Molino, comuna de Tomé, de aparente dominio de la empresa Forestal Celco S.A., para ser destinado a la reconstrucción de proyectos habitacionales u otras obras de inversión destinadas a damnificados por el terremoto y posterior tsunami de febrero de 2010, que afectó entre otras, a la localidad de Dichato, comuna de Tomé, conforme Plano de Expropiación Parcial, confeccionado por Serviu VIII Región.
+Superficie inmueble a expropiar: 120.000 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Concepción, si lo hubiere.
