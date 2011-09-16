@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Fraternidad Internacional de Jóvenes IYF", que podrá usar también el nombre de "O.N.G. IYF", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 221, con fecha 6 de abril de 2011, en la Notaría de Santiago, de don Sergio Jara Catalán, bajo la suplencia de doña Muriel Tapia Uribe, y la escritura pública de fecha 8 de junio de 2011, otorgada ante el Notario Público de Santiago don Alberto Mozó Aguilar.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
