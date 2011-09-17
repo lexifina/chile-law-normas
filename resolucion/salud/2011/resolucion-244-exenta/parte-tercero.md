@@ -1,1 +1,1 @@
-Tercero: Para los productos farmacéuticos similares con registro vigente, los titulares deberán presentar los estudios correspondientes en un plazo máximo de 12 meses a partir del 31 de enero de 2011.
+Tercero: Para los productos farmacéuticos similares con registro vigente, los titulares deberán presentar los estudios correspondientes en un plazo máximo de 12 meses a partir del 16 de febrero de 2011.
