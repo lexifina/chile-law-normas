@@ -1,0 +1,1 @@
+Artículo transitorio.- Los establecimientos educacionales que no estén legalmente obligados a constituir el Consejo Escolar deberán crear un Comité de Buena Convivencia Escolar u otra entidad de similares características en el plazo de seis meses a contar de la publicación de esta ley.".
