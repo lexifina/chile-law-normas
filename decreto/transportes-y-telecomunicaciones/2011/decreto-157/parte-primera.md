@@ -1,0 +1,1 @@
+Primera.- En lo no previsto en la disposición transitoria siguiente, el presente reglamento comenzará a regir luego de 60 días corridos a contar de su publicación en el Diario Oficial, fecha a contar de la cual quedará sin efecto la resolución exenta Nº 1.492, de 2006, de la Subsecretaría de Telecomunicaciones .
