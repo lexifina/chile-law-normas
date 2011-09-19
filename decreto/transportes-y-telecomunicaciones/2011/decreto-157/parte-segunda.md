@@ -1,0 +1,1 @@
+Segunda.- Las disposiciones contenidas en los artículos 6º, 7º, 8º del presente reglamento entrarán a regir junto con el inicio de la puesta en servicio del Sistema de Portabilidad Numérica, de conformidad a la disposición Transitoria Cuarta del decreto supremo Nº 16, de 2011, del Ministerio de Transportes y Telecomunicaciones.
