@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de 87 rocas con contenido fosilífero provenientes del Parque Nacional Torres del Paine, para su estudio científico en el Museo de Historia Natural de Karlruhe, Alemania, por el plazo de cinco años a contar de la total tramitación del presente acto administrativo.
