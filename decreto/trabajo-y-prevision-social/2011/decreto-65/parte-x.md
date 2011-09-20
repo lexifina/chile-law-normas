@@ -1,0 +1,2 @@
+1º.- Acéptase la renuncia voluntaria presentada por don José Miguel Berguño Cañas, cédula nacional de identidad Nº 10.903.992-6, al cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, Grado 2º de la EUS a contar del día 20 de agosto de 2011.
+2º.- Se establece que don José Miguel Berguño Cañas no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
