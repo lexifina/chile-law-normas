@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JOSÉ MIGUEL BERGUÑO CAÑAS, AL CARGO DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DE CAPACITACIÓN Y EMPLEO
+Núm. 65.- Santiago, 19 de agosto de 2011.- Vistos: Lo dispuesto en los artículos 146 y siguientes del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, aprobatoria del Estatuto Administrativo; la ley Nº 19.882, el decreto supremo Nº 139, de 16 de septiembre de 2010, del Ministerio del Trabajo y Previsión Social , que nombra al Director Nacional del Servicio Nacional de Capacitación y Empleo.
+Decreto:
