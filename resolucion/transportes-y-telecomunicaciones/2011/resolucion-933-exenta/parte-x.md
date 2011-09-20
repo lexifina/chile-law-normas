@@ -1,0 +1,3 @@
+1.- Revócase la aprobación de los Planes y Programas de la Escuela de Conductores "Etyca Profesionales Ltda.", representada por el Sr. Mario Enrique Rojas Vásquez, para impartir cursos de conducción para licencias Clase B, con sede en la comuna de Copiapó; otorgada a través de la resolución exenta Nº 492/2009, de esta Secretaría Regional Ministerial.
+2.- Notifíquese, por carta certificada, la presente resolución, al Representante Legal de la Escuela de Conductores "Etyca Profesionales Ltda", con domicilio comercial en calle Salitrera Independencia Nº 704, El Palomar, de la ciudad de Copiapó, Región de Atacama.
+3.- Ofíciese a los Directores de Departamento de Tránsito y Transporte Público de las Municipalidades de la Región de Atacama.
