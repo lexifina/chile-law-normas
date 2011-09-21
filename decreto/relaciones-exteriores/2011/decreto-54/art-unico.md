@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Marco de Cooperación entre el Ministerio de Medio Ambiente - PNUD", suscrito en Santiago, con fechas 10 y 21 de febrero de 2011; cúmplanse y publíquese en la forma establecida en la ley Nº 18.158.
