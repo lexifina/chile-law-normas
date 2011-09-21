@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Convenio sobre la Distribución de Señales Portadoras de Programas Transmitidas por Satélites, adoptado en Bruselas, el 21 de mayo de 1974; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
