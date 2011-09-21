@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Transporte Aéreo entre el Gobierno de la República de Chile y el Gobierno de la República Dominicana, suscrito en Santiago el 3 de abril de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
