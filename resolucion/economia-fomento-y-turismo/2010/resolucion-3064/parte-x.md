@@ -1,6 +1,10 @@
 1.- Declárese, por el plazo de dos años contados desde la publicación de la presente resolución, como área de plaga de la especie Didymosphenia geminata los siguientes sectores correspondientes a cuerpos de agua terrestres, limitados por las coordenadas que se indican (datum WGS-84):
 Río Espolón, desde su nacimiento ubicado en los 43°12'50,21" S - 71°56'48,21" O hasta su confluencia con río Futaleufú 43°12'10,33" S - 71°51'29.58" O. Largo 13,08 Km.
 Río Futaleufú, desde su inicio en el límite territorial Hito VII-6, 43°10'35,68" S - 71°45'16,25" O hasta su desembocadura ubicada en Lago Yelcho 43°24'41,22" S - 71°12'40,86" O (brazo desembocadura oeste) y 43°24'12,72" S - 72°11'51,56" O (brazo desembocadura noreste). Largo 58,5 Km.
+Asimismo, decláranse área de plaga, los siguientes cuerpos de aguas terrestres:
+a) La sub-cuenca del Río Futaleufú, con exclusión de la Sub sub-cuenca Río Blanco y Río Espolón, hasta desembocadura Lago Espolón, según la siguiente tabla:
+b) El Lago y Río Yelcho.
+c) Río Palena, desde su nacimiento a su desembocadura, incluye el tramo de la Sub sub-cuenca del Río Palena, entre frontera y Río Rosselot, con exclusión de Sub sub-cuenca Río Frío y la sub-cuenca Río Bajo Palena con exclusión de Sub sub-cuenca Río Risopatrón, según la siguiente tabla:
 2.- El Servicio Nacional de Pesca deberá, dentro del plazo de 15 días contados desde la publicación de la presente resolución, dictar los programas de vigilancia, detección control y/o erradicación de plagas de conformidad con el artículo 9 del DS Nº 345, de 2005, antes individualizado. Dichos programas deberán contener todas o algunas de las medidas indicadas en el artículo 11 de dicho cuerpo normativo.
 3.- Para los efectos del artículo 4 inciso 2° del DS Nº 345, de 2005, antes individualizado, se entenderá como parámetro indicativo de la presencia de la plaga la existencia en el cuerpo de agua terrestre de la expresión de Didymosphenia geminata en forma de mucílago.
 Una zona podrá ser declarada en riesgo de plaga en los casos en que en un cuerpo de agua se detecte la presencia de células aisladas de Didymosphenia geminata en muestras de plancton.
