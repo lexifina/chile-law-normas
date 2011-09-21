@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Odontológica para la Rehabilitación Maxilofacial", la que podrá usar la sigla "OREMA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de julio, 27 de diciembre, ambas de 2010, y 7 de abril de 2011, todas otorgadas ante el Notario Público de Santiago, don Eduardo Javier Diez Morello.
