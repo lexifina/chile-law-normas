@@ -1,0 +1,23 @@
+FIJA PRECIOS DE NUDO PROMEDIO EN EL SISTEMA INTERCONECTADO CENTRAL, CON MOTIVO DE LAS FIJACIONES DE PRECIOS SEÑALADAS EN EL ARTÍCULO 171º DE LA LEY GENERAL DE SERVICIOS ELÉCTRICOS Y MODIFICACIÓN QUE INDICA
+Núm. 52.- Santiago, 4 de agosto de 2011.- Visto:
+1. Lo dispuesto en el artículo 35º de la Constitución Política de la República;
+2. Lo dispuesto en la ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al DL Nº 2.224, de 1978 y a otros cuerpos legales;
+3. Lo dispuesto en el DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija texto refundido, coordinado y sistematizado del DFL Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de Energía Eléctrica, en adelante e indistintamente la "Ley", especialmente lo establecido en sus artículos 157º, 158º, 161º, 171º y 172º;
+4. Lo establecido en el DS Nº 320, de 2008, modificado mediante DS Nº 160, de 2009, ambos del Ministerio de Economía, Fomento y Reconstrucción;
+5. Lo dispuesto en el DS Nº 385, de 11 de noviembre de 2008, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "Decreto 385";
+6. Lo dispuesto en el DS Nº 79, de 12 de marzo de 2009, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "Decreto 79";
+7. Lo dispuesto en el decreto supremo Nº 40, de 29 de abril de 2011, del Ministerio de Energía, en adelante "Decreto 40", que fija Precios de Nudo para suministro de electricidad;
+8. Lo informado por la Comisión Nacional de Energía, en adelante, la "Comisión", en su CNE Of. Ord. Nº 225 y Nº 243 de 15 de junio y 1 de julio de 2011 respectivamente, al Ministerio de Energía;
+9. Lo dispuesto en los DS Nº 22 y DS Nº 23, de 2011, del Ministerio de Energía, en adelante "Decreto 22" y "Decreto 23", que fijan Precios de Nudo Promedio para suministro de electricidad en el Sistema Interconectado Central;
+10. Lo dispuesto en los DS Nº 297, de 2010, y el DS Nº 315, de 2011, del Ministerio de Energía, en adelante "Decreto 297" y "Decreto 315", que fijan precios a nivel de generación y transmisión en los sistemas medianos de Cochamó y Hornopirén, respectivamente, y
+11. Lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que de conformidad a lo establecido en el artículo 158º de la Ley, corresponde fijar por decreto del Ministerio de Energía los precios promedio que las empresas concesionarias de servicio público de distribución, en adelante e indistintamente "concesionarias", deban traspasar a sus clientes regulados;
+2. Que dicho decreto debe ser dictado con motivo de las fijaciones de precios señaladas en el artículo 171º de la Ley, con ocasión de la entrada en vigencia de algún contrato de suministro licitado conforme al artículo 131º y siguientes, o cuando se indexe algún precio contenido en un contrato de suministro vigente, según lo dispuesto en los artículos 161º y 172º;
+3. Que con fecha 29 de abril de 2011, el Ministerio de Energía dictó el decreto 40 que fija los Precios de Nudo de Corto Plazo de acuerdo a lo establecido en el artículo 171º de la Ley;
+4. Que la Comisión, según lo dispuesto en el artículo 158º de la Ley, remitió al Ministerio de Energía, mediante CNE Of. Ord. Nº 225, de 15 de junio de 2011, y CNE Of. Ord. Nº 243, de 1º de julio de 2011, el Informe Técnico, que contiene el cálculo de los nuevos Precios de Nudo Promedio para cada empresa concesionaria de distribución según lo dispuesto en el artículo 157º de la Ley.
+5. Que de conformidad a lo establecido en el inciso tercero del artículo 157º de la Ley, las reliquidaciones entre empresas concesionarias deberán ser calculadas por la Dirección de Peajes, en adelante e indistintamente "DP", del respectivo Centro de Despacho Económico de Carga, en adelante "CDEC";
+6. Que el decreto 22 y el decreto 23, que fijan precios de nudo promedio para suministros de electricidad en el Sistema Interconectado Central, entraron en vigencia en noviembre de 2010 y enero de 2011, respectivamente;
+7. Que el decreto 297 y el decreto 315 fijan los precios a nivel de generación y transmisión en los sistemas medianos de Cochamó y Hornpirén, respectivamente, los cuales se incorporan en la determinación del precio de nudo a nivel de distribución de la concesionaria Sociedad Austral de Electricidad S.A., en adelante "SAESA";
+8. Que el decreto 297 y el decreto 315 entraron en vigencia en noviembre de 2010, sin embargo no fueron considerados en las fijaciones de precios de nudo efectuadas en el decreto 22 y en el decreto 23 en atención a que se publicaron con posterioridad a la dictación de estos dos últimos;
+Decreto:
