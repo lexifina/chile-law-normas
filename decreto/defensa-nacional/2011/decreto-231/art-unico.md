@@ -1,0 +1,1 @@
+Artículo único: Reemplázase la frase contenida en el inciso segundo del artículo 4º del decreto supremo Nº 146 del Ministerio de Defensa Nacional del 18 de noviembre de 2009 , que expresa: Por el Jefe del Estado Mayor de la Defensa Nacional, por la siguiente: Por el Subsecretario de Defensa; por el Jefe del Estado Mayor Conjunto.
