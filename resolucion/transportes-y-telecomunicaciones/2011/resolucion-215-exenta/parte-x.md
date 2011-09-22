@@ -1,0 +1,4 @@
+1.- Apruébase el Gabinete Técnico de la Ilustre Municipalidad de Contulmo, conforme a las disposiciones del DFL Nº 1 del 2007 de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.290, de Tránsito, y sus reglamentos.
+2.- Autorízase a la Ilustre Municipalidad de Contulmo para otorgar licencias de conductor, conforme a las disposiciones del DFL Nº 1 del 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fijó el texto refundido y sistematizado de la ley Nº 18.290, de Tránsito y sus reglamentos.
+3.- La Municipalidad precedentemente individualizada deberá, de oficio, suspender el otorgamiento de licencias de conductor, en el evento de que pierda uno o más requisitos que hicieron posible esta autorización.
+4.- La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.
