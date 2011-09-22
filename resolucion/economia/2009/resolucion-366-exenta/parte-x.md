@@ -1,1 +1,0 @@
-Por resolución exenta Nº 366, de 27 de enero de 2009, de esta Subsecretaría, recházase la solicitud de modificación de concesión de acuicultura Nº 207103081, presentada por SALMONES PACIFIC STAR S.A., para el centro de cultivo ubicado al noreste de Punta Auchemó, X Región, transferido a la peticionaria mediante resolución Nº 895 de 2005, de la Subsecretaría de Marina.
