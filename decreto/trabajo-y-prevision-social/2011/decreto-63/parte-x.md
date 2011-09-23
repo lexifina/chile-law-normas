@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 1 de julio de 2011, la renuncia voluntaria presentada por doña Sandra Haydee Amar Mancilla, cédula de identidad Nº 7.164.804-4, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la XII Región de Magallanes y Antártica Chilena, grado 5° de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que doña Sandra Haydee Amar Mancilla no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
