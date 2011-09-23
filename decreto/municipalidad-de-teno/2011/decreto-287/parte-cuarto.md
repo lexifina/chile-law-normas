@@ -1,0 +1,1 @@
+Artículo cuarto.- El presente Reglamento deberá ser publicado en el Diario Oficial y comenzará a regir a contar del día corrido siguiente de dicha publicación; además, deberá ser publicado en el sitio web de la Municipalidad de Teno.
