@@ -1,0 +1,1 @@
+Segundo: A contar de la entrada en vigencia de la presente Ordenanza, quedará sin efecto la "Ordenanza de Participación Ciudadana de la I. Municipalidad de Teno", aprobada por el decreto alcaldicio Nº F-154 de 4 de diciembre de 2000 .
