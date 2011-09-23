@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 13 de mayo de 2011, la renuncia voluntaria presentada por don Álvaro Alexis Seguel Pérez, cédula de identidad Nº 12.589.604-9, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la IX Región de la Araucanía, Grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que don Álvaro Alexis Seguel Pérez no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
