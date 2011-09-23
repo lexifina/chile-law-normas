@@ -1,0 +1,4 @@
+1º.- Apruébase el siguiente programa de expropiaciones para los años 2011 y siguientes, para la ejecución del proyecto denominado "Construcción Avenida Circunvalación Sur y Diego de Almagro, Copiapó", Código BIP 20109682-0, en un área que considera el eje de Avenida Circunvalación Sur desde calle Capitán Trizzano hasta Avenida Los Carrera, y el eje Callejón Diego de Almagro desde Avenida Los Carrera hasta Avenida Los Loros, comuna de Copiapó:
+Superficie total de terrenos a expropiar 12.544 m2.
+2º.- El Serviu Región de Atacama deberá en su oportunidad adjuntar los antecedentes técnicos y planos respectivos del proyecto, en los cuales se identifiquen las propiedades afectas a esta expropiación.
+3º- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Atacama, si lo hubiere.
