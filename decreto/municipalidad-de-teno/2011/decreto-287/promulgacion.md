@@ -1,0 +1,1 @@
+Anótese, regístrese, comuníquese, transcríbase a todas las unidades de la Municipalidad y archívese en la Secretaría Municipal.- Sandra E. Valenzuela Pérez, Alcaldesa.- Manuel E. Villar Fuentes, Secretario Municipal.
