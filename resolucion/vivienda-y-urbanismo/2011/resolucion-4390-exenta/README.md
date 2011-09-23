@@ -1,6 +1,6 @@
 # Resolución 4390 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS SEGUNDA QUINCENA MES DE MAYO DE 2011, DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN PARA PROYECTOS DE REPARACIÓN DE VIVIENDAS SEGÚN LO DISPUESTO EN LA RESOLUCIÓN EXENTA Nº 700, DE 2011, CORRESPONDIENTE AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DS N° 255, DE 2006, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1028164&idVersion=2011-07-30>
-- Date: 2011-07-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de julio de 2011 (2011-07-30); publicada en el Diario Oficial el 30 de julio de 2011, promulgada el 25 de julio de 2011)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1028164&idVersion=2011-09-23>
+- Date: 2011-09-23 (LeyChile (BCN), versión «Última Versión» vigente desde el 23 de septiembre de 2011 (2011-09-23))
 - Text layer: html
 - Units: full text (no article headings found)
