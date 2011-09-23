@@ -1,0 +1,2 @@
+1. Determínase el funcionamiento de 3 Colegios Escrutadores para el Plebiscito Comunal de Peñalolén, que se realizará el 11 de diciembre de 2011, los que tendrán las sedes y escrutarán las mesas receptoras de sufragios que se señalan en anexo adjunto como parte integrante de esta resolución.
+2. Corresponderá a la Junta Electoral de La Reina señalar los locales en que deberán funcionar los Colegios Escrutadores determinados.
