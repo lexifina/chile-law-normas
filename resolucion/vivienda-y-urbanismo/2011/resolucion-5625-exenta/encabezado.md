@@ -1,0 +1,14 @@
+MODIFICA RESOLUCIONES EXENTAS Nº697 Y Nº699, AMBAS DE 2011, QUE LLAMAN A CONCURSO EN CONDICIONES ESPECIALES PARA PROYECTOS DE CONSTRUCCIÓN Y Nº 4.822, DE 2011, QUE LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA AUTOCONSTRUCCIÓN ASISTIDA DE VIVIENDAS EN SITIO PROPIO PARA LA ATENCIÓN DE DAMNIFICADOS, PARA EL PROGRAMA FONDO SOLIDARIO DE VIVIENDA, EN LAS REGIONES QUE INDICA
+Santiago, 13 de septiembre de 2011.- Hoy se resolvió lo que sigue:
+Núm. 5.625 exenta.- Visto:
+a) El DS Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+b) El DS Nº 332 (V. y U.), de 2000, y sus modificaciones, que reglamenta Sistema de Atención Habitacional para Situaciones de Emergencia;
+c) La resolución exenta Nº 2.968 (V. y U.), de fecha 17 de mayo de 2010, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de construcción de viviendas en sitio propio con proyecto tipo del Programa Fondo Solidario de Vivienda para las regiones que indica;
+d) La resolución exenta Nº 697 (V. y U.), de fecha 28 de enero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de Construcción del Programa Fondo Solidario de Vivienda en su Capítulo Segundo para las regiones que indica;
+e) La resolución exenta Nº 699 (V. y U.), de fecha 28 de enero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de Construcción del Programa Fondo Solidario de Vivienda en su Capítulo Primero para las regiones que indica;
+f) La resolución exenta Nº 791 (V. y U.), de fecha 4 de febrero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para construcción de viviendas en sitio propio con proyecto tipo, para el Programa Fondo Solidario de Vivienda, para las regiones que indica;
+g) La resolución exenta Nº 4.822 (V. y U.), de fecha 11 de agosto de 2011, que llama a concurso en condiciones especiales y simplificadas para la asignación de subsidios destinados a la autoconstrucción asistida de viviendas en sitio propio, para la atención de los damnificados de las regiones que indica, y
+Considerando:
+a) La necesidad de agilizar el procedimiento mediante el cual se autoriza a los Serviu a aceptar el ingreso de proyectos de construcción con menor porcentaje de damnificados que el establecido en los llamados efectuados mediante las resoluciones indicadas en los Visto d) y e) de esta resolución;
+b) La necesidad de permitir que los damnificados preseleccionados de llamados a postulación para Construcción en Sitio Propio con Proyecto Tipo efectuados mediante las resoluciones indicadas en los Visto c) y f) de esta resolución, puedan optar a construir sus viviendas mediante la modalidad de autoconstrucción asistida que regula la resolución indicada en el Visto g) de esta resolución, dicto la siguiente
+Resolución:
