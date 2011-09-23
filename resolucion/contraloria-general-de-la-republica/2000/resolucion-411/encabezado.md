@@ -1,5 +1,4 @@
 SOBRE ORGANIZACION Y ATRIBUCIONES DE LAS CONTRALORIAS REGIONALES
-(Resolución)
 Santiago, 23 de agosto de 2000.- Con esta fecha se ha resuelto lo siguiente:
 Núm. 411.- Considerando:
 Que la Constitución Política de la República, la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado Nº 18.575 y el decreto ley Nº 575, de 1974, sobre Regionalización del país, propenden a una desconcentración territorial y funcional de los Organismos Públicos;
