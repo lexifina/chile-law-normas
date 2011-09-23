@@ -1,0 +1,1 @@
+Primero: Los plazos de días establecidos en esta Ordenanza serán de días hábiles administrativos, esto es, correrán de lunes a viernes, excluidos los días feriados, salvo disposición expresa en contrario contenida en esta misma Ordenanza o en la ley.

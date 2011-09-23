@@ -1,0 +1,1 @@
+Tercero: La presente Ordenanza deberá ser publicada en el Diario Oficial y comenzará a regir a contar del día corrido siguiente de dicha publicación, además deberá ser publicada en el sitio web de la Municipalidad de Teno.
