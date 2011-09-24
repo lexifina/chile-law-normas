@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Mis Talentos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de julio de 2010, 28 de marzo y 7 de junio, ambas de 2011, todas otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
