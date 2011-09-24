@@ -1,0 +1,2 @@
+Compleméntase el decreto exento Nº 156, de 1998 , modificado por el decreto exento Nº 92, de 1992 y el decreto exento Nº 9, de 2011, ambos del Ministerio de Agricultura, en el sentido de habilitar temporalmente a contar de la fecha de este acto administrativo y hasta el 31 de diciembre de 2011, para la importación de productos vegetales, animales, productos, subproductos, insumos agrícolas y pecuarios al territorio nacional por el siguiente puerto de la comuna de Huasco, de la Región de Atacama:
+. Puerto Las Losas, Huasco, de la Región de Atacama.
