@@ -1,0 +1,1 @@
+Declárase desierta la licitación para el otorgamiento de tres concesiones, para operar cada una de ellas, una planta revisora de buses, Clase A1, en la Región Metropolitana, cuyo llamado se realizó a través de la resolución Nº 196, de 31 de diciembre de 2009, del Ministerio de Transportes y Telecomunicaciones.
