@@ -1,0 +1,1 @@
+Artículo segundo: Señálase que don Manuel Fernández Ledermann, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha del presente acto administrativo, sin esperar el total trámite de éste.
