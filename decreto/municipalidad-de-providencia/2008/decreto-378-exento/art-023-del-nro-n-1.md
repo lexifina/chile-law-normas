@@ -1,2 +1,2 @@
-ARTICULO 23° : Conforme al Plan Regulador Comunal vigente en las distintas zonas de usos de suelo se aceptarán los tipos de letreros que se indican en el siguiente cuadro:
-VER DIARIO OFICIAL DE 02.04.2008, PÁGINA 15.
+Art 23º: Conforme al Plan Regulador Comunal vigente, en las distintas zonas de uso de suelo se aceptarán los tipos de letreros que se indican en el siguiente cuadro:
+En cada una de las zonas definidas por el Plan Regulador Metropolitano de Santiago (PRMS), que se encuentren reconocidas por el Plan Regulador Comunal vigente, tales como las Zonas de Interés Metropolitano (ZIM) y las Zonas de Equipamiento Metropolitano o Intercomunal (ZEMol), se aceptarán las tipologías de publicidad correspondientes a la zona de uso de suelo que enfrenten por cada uno de sus lados. Por su parte, cada uno de los frentes de la Zona Especial ex CCU, se asimilará a la zona de uso de suelo UpEC, Uso preferentemente de Equipamiento Comercial.
