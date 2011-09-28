@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Neuromédica Santa María para el Desarrollo de la Neurocirugía y Neurología de Temuco", pudiendo usar el nombre abreviado de "Fundación Santa María", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de agosto de 2010 y 8 de abril de 2011, ambas otorgadas ante el Notario Público de Temuco, don Jorge Elías Tadres Hales.
