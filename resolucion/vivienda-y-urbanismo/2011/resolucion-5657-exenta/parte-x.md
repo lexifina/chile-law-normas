@@ -1,0 +1,2 @@
+1. Modifícase la nómina de seleccionados adjunta a la resolución exenta Nº 3.300 (V. y U.), de 2011 , en el sentido de reemplazar en la fila correspondiente a doña María Carmen Rosa Soto Cárdenas, Cédula de Identidad Nº 6.919.023-5, de la Región de Los Lagos, en la casilla correspondiente a la comuna, la expresión "Ancud" por "Quemchi".
+2. Establécese que la resolución exenta Nº 3.300 (V. y U.), de fecha 2 de junio de 2011, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
