@@ -1,0 +1,1 @@
+Artículo primero: Créase un Consejo Consultivo para la Seguridad y Salud en el Trabajo, en adelante "el Consejo", como órgano asesor permanente del Presidente de la República, en todas aquellas materias y actividades relacionadas con la seguridad y salud laboral.

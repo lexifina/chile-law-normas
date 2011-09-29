@@ -1,0 +1,1 @@
+Artículo transitorio: Facúltase al Subsecretario de Previsión Social para adoptar todas las medidas administrativas y de publicidad conducentes a la constitución y funcionamiento del Consejo. En cualquier caso, éste deberá iniciar sus funciones, a más tardar, 90 días después de la publicación del presente decreto en el Diario Oficial.
