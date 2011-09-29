@@ -1,0 +1,6 @@
+I.- Modifícase el Compendio de Normas Aduaneras , como se indica:
+1.- CAPÍTULO III
+Sustitúyase el numeral 10.1, letra c), párrafo final, por el siguiente:
+En el caso de importaciones de gas natural, gas butano, gas propano, mezcla de gas licuado propano y butano, gas natural licuado (GNL), el petróleo bunker (IFO 180), petróleo bunker (IFO 380), petróleo crudo, el petróleo diesel, además la gasolina para vehículos terrestres sin plomo de 93, 95 y 97 octanos, la gasolina para aviación, el kerosene, el kerosene de aviación, combustible medio Jet Fuel y Gasoil Chilean A-1, se podrá aceptar una factura con valores provisorios, debiéndose en un plazo no superior a noventa días contados a partir de la fecha de aceptación a trámite de la declaración, adjuntar la factura con valores definitivos". El afinamiento de las importaciones de petróleo se deberá efectuar mediante la presentación de una SMDA, dentro de los 5 días hábiles siguientes a la emisión de la factura definitiva. El afinamiento de las importaciones de gas natural, se deberá efectuar de acuerdo a lo dispuesto en el Apéndice VI del Capítulo III de la resolución Nº 1.300/06.
+II.- Como consecuencia de lo anterior, sustitúyase la página Cáp. III-27, por la que se adjunta.
+III.- La presente resolución empezará a regir a partir de su publicación en el Diario Oficial.
