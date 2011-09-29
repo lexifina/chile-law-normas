@@ -1,0 +1,1 @@
+Artículo cuarto: El Comité celebrará sesiones cuando lo convoque su Presidente. El quórum para sesionar será de cuatro integrantes y los acuerdos se adoptarán por la mayoría absoluta de los asistentes. En caso de empate, decidirá el voto de su Presidente o quien lo reemplace.
