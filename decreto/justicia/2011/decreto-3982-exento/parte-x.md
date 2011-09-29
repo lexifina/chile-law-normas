@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cultura Sin Fronteras", con domicilio en la provincia de Magallanes, Décimo Segunda Región de Magallanes y de la Antártica Chilena.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de octubre de 2010, y 11 de febrero de 2011, ambas otorgadas ante el Notario Público de Santiago, don Eduardo Javier Diez Morello.
