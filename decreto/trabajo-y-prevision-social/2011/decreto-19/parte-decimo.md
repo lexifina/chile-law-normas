@@ -1,0 +1,1 @@
+Artículo décimo: El Consejo, mediante informe escrito, dará cuenta pública de sus actividades anuales en el mes de abril de cada año. Copia de este informe será enviado a la Secretaría Ejecutiva para su difusión por parte de la Subsecretaría de Previsión Social.
