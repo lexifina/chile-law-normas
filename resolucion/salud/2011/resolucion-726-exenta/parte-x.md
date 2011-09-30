@@ -1,0 +1,2 @@
+1º.- Derógase la resolución exenta Nº 335, de 20 de mayo de 2011, publicada en el Diario Oficial de 03.06.11 , de esta Cartera de Estado, debido a que la alarma de accidente nuclear derivada por daños causados debidos al terremoto y posterior tsunami, acaecidos el 11 de marzo pasado, ha terminado, según diversos informes técnicos emanados de la Comisión Chilena de Energía Nuclear y del Agregado Agrícola de Chile en Japón.
+2º.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
