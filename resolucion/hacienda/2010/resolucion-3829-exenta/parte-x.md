@@ -58,7 +58,7 @@ II. Deléganse las facultades que a continuación se indican en las autoridades 
 6.6 Otorgar prórrogas a los plazos establecidos en el artículo 35 de la ley Nº 13.039.
 6.7 Conceder libre disposición de mercancías importadas con franquicias aduaneras, incluidas las internadas al amparo del artículo 35 de la ley Nº 13.039.
 7. Deléganse en el Director Regional de la Aduana de Iquique las siguientes facultades:
-7.1 Otorgar prórrogas a la admisión temporal de vehículos amparados por pasavantes.
+7.1 DEROGADO.
 8. Deléganse en el Director Regional de la Aduana Metropolitana las siguientes facultades:
 8.1 Autorizar el paso de personas y mercancías por el Aeródromo de El Bosque y por el Aeródromo de Tobalaba, cuando la autoridad competente así lo requiera.
 8.2 Habilitar mediante resolución depósitos francos aeronáuticos en el Aeropuerto Internacional Arturo Merino Benítez en Santiago, previo cumplimiento de los requisitos establecidos en la resolución Nº 6.479/81, publicada en el Diario Oficial de 20.12.1982, que fijó el texto actualizado de las instrucciones sobre Depósitos Francos a que se refieren el decreto Nº 5.469/60, del Ministerio de Hacienda, y decreto ley Nº 3.580/81.
@@ -73,6 +73,7 @@ II. Deléganse las facultades que a continuación se indican en las autoridades 
 11.2 Autorizar, cuando se decrete el cierre temporal del Paso Los Libertadores, la salida de las mercancías por otra Aduana, aun cuando hubieren ingresado al recinto de depósito aduanero, de mercancías amparadas por: Declaraciones de tránsito; Declaraciones de reexpedición; y DUS de reexportación.
 11.3 Autorizar, cuando se decrete el cierre temporal del Paso Los Libertadores, la salida de los vehículos por otra Aduana.
 11.4 Autorizar, cuando se decrete el cierre temporal del Paso Los Libertadores, que las mercancías cuyo ingreso se haya tramitado ante la Aduana de Los Andes, sean presentadas ante otra Aduana.
+12. Delégase la facultad de otorgar prórrogas de la admisión temporal de vehículos amparados por pasavantes en el Jefe del Departamento Técnico de la Dirección Regional de Aduanas de Iquique.
 III. Apruébase el siguiente procedimiento para tramitar resoluciones de delegación de facultades de este Director Nacional:
 1. La Unidad requirente deberá dirigirse a la Subdirección que corresponda. Ésta elaborará un informe al Director Nacional, sobre la conveniencia o no de su delegación.
 2. Dicho informe y sus antecedentes se remitirán a la Subdirección Jurídica para su visto bueno.
