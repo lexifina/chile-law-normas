@@ -1,0 +1,6 @@
+# Resolución 77311003515 EXENTA de 2011, Ministerio de Hacienda: OTORGA CALIDAD DE AGENTE RETENEDOR DEL IVA A GANADERA LOS LEONES DE TACAMO LTDA.
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1030128&idVersion=2011-10-01>
+- Date: 2011-10-01 (LeyChile (BCN), versión «Única» vigente desde el 1 de octubre de 2011 (2011-10-01); publicada en el Diario Oficial el 21 de septiembre de 2011, promulgada el 1 de septiembre de 2011)
+- Text layer: html
+- Units: full text (no article headings found)
