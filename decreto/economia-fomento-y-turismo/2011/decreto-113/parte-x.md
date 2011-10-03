@@ -1,0 +1,4 @@
+1.- Acéptase la renuncia de don Sergio Guzmán Lagos, al cargo de Consejero y Presidente del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 11 de agosto de 2011.
+2.- Desígnase, a contar del 18 de agosto de 2011, a don Domingo Cruzat Amunátegui, RUT Nº 6.989.304-K, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+3.- Don Domingo Cruzat Amunátegui reemplazará a don Sergio Guzmán Lagos y será el Presidente de dicho Comité, de acuerdo a lo dispuesto en el 2A, letra a) de la citada resolución Nº 86, de 2002, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
+4.- Déjase constancia que don Domingo Cruzat Amunátegui, por razones de buen servicio, asumió sus funciones a contar del día 18 de agosto de 2011, sin esperar la completa tramitación del presente decreto.
