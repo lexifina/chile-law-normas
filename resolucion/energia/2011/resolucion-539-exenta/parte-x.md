@@ -1,0 +1,5 @@
+1º Autorízase a Dictuc S.A., RUT 96.691.330-4, representada legalmente por el Sr. Felipe Bahamondes Cid, RUT 10.284.889-6, ubicada en Avenida Vicuña Mackenna 4860, comuna de Macul, Santiago, como Laboratorio de Ensayos, para las actividades indicadas en la Tabla I, Tabla II, Tabla III y Tabla IV, indicadas en el Considerando 1º de la presente resolución, pudiendo con ello otorgar los correspondientes informes y/o certificados de ensayos.
+2º El profesional habilitado para firmar los informes y/o certificados de ensayos correspondientes a dicho Laboratorio de Ensayos, y que cumple con los requisitos establecidos en la normativa legal vigente, será el siguiente:
+. Verónica Meza Gutiérrez, RUT 7.624.008-6.
+3º La presente autorización sólo será válida para ejercer con la infraestructura física y humana evaluada por esta Superintendencia, y sujeta al estricto cumplimiento de las disposiciones legales, reglamentarias y normativas vigentes, especialmente las citadas en los Vistos de la presente resolución exenta.
+4º La presente resolución entrará en vigencia a partir de la fecha de publicación en el Diario Oficial.
