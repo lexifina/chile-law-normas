@@ -1,0 +1,1 @@
+Regístrese en Secretaría Municipal, publíquese en el Diario Oficial, página web y en el Portal de Transparencia de la Municipalidad de Primavera, para conocimiento de la comunidad y su aplicación; una vez hecho, archívese.- Mauro Oyarzo Torres, Alcalde (S).- Cristina Vargas Vivar, Secretaria Municipal.
