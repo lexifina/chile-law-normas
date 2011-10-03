@@ -1,0 +1,1 @@
+Acéptase a contar del día 28 de julio de 2011, la renuncia voluntaria presentada por don Francisco José Ibieta Asenjo, RUT Nº 15.911.923-8, Secretario Regional Ministerial de Gobierno de la Región del Bío Bío, funcionario de planta, grado 4 de la E.U.S.
