@@ -1,0 +1,4 @@
+"Artículo único.- Incorpóranse, los siguientes incisos quinto, sexto y séptimo, en el artículo 199 bis del Código del Trabajo :
+"Iguales derechos y mecanismos de restitución serán aplicables a los padres, a la persona que tenga su cuidado personal o sea cuidador en los términos establecidos en la letra d) del artículo 6º, de la ley Nº 20.422, de un menor con discapacidad, debidamente inscrito en el Registro Nacional de la Discapacidad, o siendo menor de 6 años, con la determinación diagnóstica del médico tratante.
+Lo dispuesto en el inciso precedente se aplicará, en iguales términos, tratándose de personas mayores de 18 años con discapacidad mental, por causa psíquica o intelectual, multidéficit o bien presenten dependencia severa.
+En todo caso, de la ausencia al trabajo se deberá dar aviso al empleador dentro de las 24 horas siguientes al ejercicio del derecho.".".
