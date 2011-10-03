@@ -1,0 +1,1 @@
+Artículo transitorio: Los estudiantes que estén cursando en alguno de los niveles a que se refiere el presente decreto, y que hayan iniciado sus estudios cumpliendo sus edades en fechas distintas a las señaladas en los artículos precedentes, continuarán su trayectoria de acuerdo a la normativa vigente al momento de su ingreso.
