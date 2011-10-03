@@ -1,0 +1,26 @@
+FIJA LA ESTRUCTURA, NIVEL Y MECANISMO DE INDEXACIÓN DE LAS TARIFAS DE LOS SERVICIOS SUMINISTRADOS A TRAVÉS DE LAS INTERCONEXIONES POR CENTENNIAL CAYMAN CORP. CHILE S.A.
+Santiago, 8 de septiembre de 2010.- Con esta fecha se ha decretado lo que sigue:
+Núm. 256.- Vistos:
+a) Lo dispuesto en el artículo 32º Nº 6 de la Constitución Política de la República;
+b) la ley Nº 18.168, General de Telecomunicaciones, en adelante la Ley, y en particular, lo previsto en su Título V y artículos 24º bis y 25º;
+c) El decreto supremo Nº 4, de 2003, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo, que aprueba el Reglamento que Regula el Procedimiento, Publicidad y Participación del Proceso de Fijación Tarifaria establecido en el Título V de la ley Nº 18.168, General de Telecomunicaciones;
+d) El decreto supremo Nº 381, de 1998, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo, que aprueba el Reglamento para las Comisiones de Peritos constituidas de conformidad al Título V de la ley Nº 18.168, General de Telecomunicaciones;
+e) El decreto supremo Nº 50, de 1988, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Señalización Telefónica, y sus modificaciones;
+f) El decreto supremo Nº 746, de 1999, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Encaminamiento Telefónico;
+g) El decreto supremo Nº 747, de 1999, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Numeración Telefónica, y sus modificaciones;
+h) El decreto supremo Nº 45, de 1988, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Transmisión Telefónica;
+i) El decreto supremo Nº 189, de 1994, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo, que aprueba el Reglamento para el Sistema de Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia Nacional e Internacional, y sus modificaciones;
+j) El decreto supremo Nº 425, de 1996, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Reglamento del Servicio Público Telefónico, y sus modificaciones;
+k) La resolución exenta Nº 95, de 2001, de la Subsecretaría de Telecomunicaciones, que aprobó la norma para el Servicio Móvil de Radiocomunicaciones Especializado;
+l) El decreto supremo Nº 556, de 1997, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones, y sus modificaciones;
+m) El decreto supremo Nº 142, de 2005, de los Ministerios de Transportes y Telecomunicaciones, Interior y Justicia, que aprueba el Reglamento sobre Interceptación y Grabación de Comunicaciones Telefónicas y de Otras Formas de Telecomunicación;
+n) Lo dispuesto en las resoluciones exentas Nº 1.007, de 1995, modificada por la resolución Nº 42 de 2007; Nº 188, de 1999, modificada por la resolución Nº 1.641, de 2006; Nº 817, de 2000, modificada por resolución Nº 1.633, de 2006; Nº 159, de 2006, modificada por la resolución Nº 1.619, de 2006; Nº 1.686, de 2006; Nº 1.368, de 2007; Nº 403, de 2008, Nº 4.710, de 2009, todas de la Subsecretaría de Telecomunicaciones y demás normas e instructivos que sean aplicables de acuerdo a la naturaleza del servicio regulado;
+o) Los decretos supremos Nº 193, de 1989 ; Nº 4, de 1992 ; Nº 104 , 117 , 122 , todos de 1995; Nº 525 y 544 , de 1997; Nº 642, de 1998 y Nº 1049, de 2007 , todos del Ministerio de Transportes y Telecomunicaciones, y sus modificaciones posteriores; que otorgaron concesiones de Servicio Móvil de Radiocomunicaciones Especializado a Centennial Cayman Corp. S.A., autorizándosele la interconexión de su red digital a otros servicios públicos del mismo tipo;
+p) La resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre exención del Trámite de Toma de Razón.
+Considerando:
+1) Que corresponde a los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo fijar, de conformidad a lo dispuesto en los artículos 30º a 30º J de la ley, la estructura, nivel y mecanismo de indexación tarifaria de los servicios señalados en los artículos 24º bis y 25º, inciso final, de la ley;
+2) Que las Bases Técnico Económicas Definitivas fueron establecidas, a propuesta de Centennial Cayman Corp. Chile S.A., en adelante la concesionaria, por la Subsecretaría de Telecomunicaciones, mediante resolución exenta Nº 5.424, de 9 de octubre de 2009;
+3) Que, la proposición tarifaria y el estudio que la fundamenta, fueron remitidos por la concesionaria mediante correo electrónico de fecha 16 de marzo de 2010;
+4) Que, el Informe de Objeciones y contraproposiciones evacuado por los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo, fue remitido a la concesionaria mediante correo electrónico de fecha 14 de julio de 2010;
+5) Que, el Informe de Modificaciones e Insistencias presentado por la concesionaria respecto de las tarifas propuestas, fue remitido por dicha concesionaria, mediante correo electrónico de fecha 13 de agosto de 2010, y en uso de mis atribuciones.
+Decreto:
