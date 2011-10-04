@@ -1,0 +1,3 @@
+1. Reemplázase el cuadro de proyectos seleccionados con Calificación Definitiva, inserto en el Resuelvo 1 de la resolución exenta N° 6.195 (V. y U.), de 2010 , por el siguiente:
+2. Los subsidios asignados en el resuelvo 1 de la presente resolución, ascendentes a un total de 180 UF, se imputarán a los recursos dispuestos para el Fondo Solidario de Vivienda del Programa de Reconstrucción de Viviendas, de la Región del Biobío, para el año 2011.
+3. Establécese que la resolución exenta N° 6.195 (V. y U.), de 2010, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
