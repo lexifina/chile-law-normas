@@ -1,1 +1,1 @@
-Artículo 1°.- Aquellos establecimientos que se encuentren en funcionamiento a la vigencia del presente Reglamento, deberán ajustarse a sus disposiciones en el plazo de un año contado desde su publicación en el Diario Oficial.
+Artículo 1°.- Aquellos establecimientos que se encuentren en funcionamiento a la vigencia del presente Reglamento, deberán ajustarse a sus disposiciones en el plazo de tres años contados desde su publicación en el Diario Oficial.
