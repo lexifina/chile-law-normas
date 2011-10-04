@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico el inmueble Casa Ludwig, conformado por el edificio correspondiente a la casa, ampliación, estacionamiento y bodega, ubicado en Avenida Otto Uebel Nº 202, localidad de Puyuhuapi, comuna de Cisnes, Provincia de Aysén, Región de Aysén del General Carlos Ibáñez del Campo.
+La superficie total protegida es de 2.270,14 m², según se define en el polígono A-B-C-D-E-F-G-H-A del plano adjunto, y que forma parte del presente decreto.
