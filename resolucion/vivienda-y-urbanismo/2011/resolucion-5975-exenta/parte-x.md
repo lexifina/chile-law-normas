@@ -1,0 +1,3 @@
+1. Reemplázase en el cuadro de proyectos seleccionados con Calificación Definitiva, inserto en el Resuelvo 1 de la resolución exenta N° 3.073 (V. y U.), de fecha 20 de mayo de 2011 , en la fila correspondiente al proyecto Fuerza Ranquil I de la comuna de Ranquil el guarismo "600" por "516,48" y "3.920" por "3.836,48"; y en las filas correspondientes a los Totales, los guarismos "23.066" por "22.982,48" y "204.299" por "204.215,48".
+2. Reemplázase en el resuelvo 3 el guarismo "205.351,5" por "205.267,98".
+3. Establécese que la resolución exenta N° 3.073 (V. y U.), de 2011, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
