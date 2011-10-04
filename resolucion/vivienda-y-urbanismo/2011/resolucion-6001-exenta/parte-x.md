@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento de Planes y Programas, grado 5º EUR, dependiente de la Secretaría Regional Ministerial Región de la Araucanía, con desempeño en la ciudad de Temuco, cuya convocatoria se publicó en el Diario Oficial del 15 de julio de 2011.
