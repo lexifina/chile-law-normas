@@ -1,0 +1,1 @@
+Modifícase el artículo 1º transitorio del decreto Nº 14 de 2010, del Ministerio de Salud , Reglamento de Establecimientos de Larga Estadía de Adultos Mayores, sustituyendo la expresión "un año contado" por "tres años contados".
