@@ -1,0 +1,1 @@
+2º.- Copia del presente decreto alcaldicio exento deberá publicarse en el Diario Oficial de la República, el que, para dicho efecto, debe ser considerado como proveedor único, en los términos del artículo 10 Nº 4 de la ley 19.886, de bases sobre contratos administrativos de suministro y prestación de servicios.
