@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo Nº 69, de 14 de marzo de 2005, del Ministerio de Salud , que establece normas para el funcionamiento del Consejo Consultivo a que se refiere la ley Nº 19.966 en el sentido de suprimir el inciso tercero del artículo 2º.
