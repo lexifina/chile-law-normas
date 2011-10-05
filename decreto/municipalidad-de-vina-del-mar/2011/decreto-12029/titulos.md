@@ -1,0 +1,1 @@
+I. Compleméntase y rectifícase la Ordenanza sobre Roles de las Propiedades Gravadas y Alturas Máximas Permitidas en los Miradores, regulados por el Plan Regulador Comunal de Viña del Mar, aprobada mediante decreto alcaldicio Nº 11.447/11 , en los siguientes términos:
