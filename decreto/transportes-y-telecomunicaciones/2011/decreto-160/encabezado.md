@@ -1,0 +1,22 @@
+OTORGA CONCESIÓN DE RADIODIFUSIÓN SONORA EN FRECUENCIA MODULADA PARA LA LOCALIDAD DE PUCÓN
+Santiago, 1 de julio de 2011.- Con esta fecha se ha decretado lo que sigue:
+Núm. 160.- Vistos:
+a) El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría;
+b) La ley Nº 18.168, General de Telecomunicaciones, en adelante la Ley;
+c) La ley Nº 20.335, de 2009, que modifica el sistema de otorgamiento de concesiones de radiodifusión sonora;
+d) La resolución Nº 1.600, de 2008, de la Contraloría General de la República, que Fija Normas sobre Exención del Trámite de Toma de Razón;
+e) El decreto supremo Nº 126, de 1997, del Ministerio de Transportes y Telecomunicaciones, que aprobó el Reglamento de Radiodifusión Sonora;
+f) El decreto supremo Nº 103, de 2008, del Ministerio de Transportes y Telecomunicaciones;
+g) La resolución exenta Nº 36, de 1987, de la Subsecretaría, que fijó norma sobre requisitos básicos de las estaciones de radiodifusión sonora;
+h) La resolución exenta Nº 479, de 1999, modificada por la resolución exenta Nº 1.117, de 2000, ambas de la Subsecretaría, que fijó norma técnica para el servicio de radiodifusión sonora;
+i) La resolución exenta Nº 611, de 19.06.2008, de la Subsecretaría, que aprobó las bases del concurso público de radiodifusión sonora, correspondiente al Segundo Cuatrimestre de 2008.
+Considerando:
+a) El llamado a concurso público para el otorgamiento de concesiones de radiodifusión sonora, efectuado por el Ministerio de Transportes y Telecomunicaciones, publicado en el Diario Oficial edición Nº 39.062 de 15.05.2008;
+b) Lo solicitado por la interesada, mediante ingreso Subtel Nº 37.392, de 24.07.2008;
+c) Lo informado por la Subsecretaría mediante Memorándum Nº 15/C de 16.01.2009;
+d) La resolución exenta Nº 6.776, de 06.12.2010, del Ministerio de Transportes y Telecomunicaciones, que llamó a sorteo para la asignación de concesiones de radiodifusión sonora en frecuencia modulada, para las localidades respecto de las cuales se presentaron solicitudes con similares condiciones, correspondiente al concurso público del segundo cuatrimestre de 2008;
+e) El acta que da cuenta de lo obrado en el sorteo realizado el día 20.12.2010;
+f) Lo informado por la Subsecretaría mediante Memorándum Nº 248/C de 29.12.2010;
+g) La resolución exenta Nº 1.075, de 07.03.2011, del Ministerio de Transportes y Telecomunicaciones, que asignó la concesión de radiodifusión sonora en Frecuencia Modulada para la localidad de Pucón, IX Región, a Radio Corporación S.A.;
+h) Que no se dedujo reclamación en contra de la resolución exenta que asignó la concesión y en uso de mis atribuciones;
+Decreto:
