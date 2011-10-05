@@ -1,0 +1,8 @@
+COMPLEMENTA Y RECTIFICA ORDENANZA SOBRE ROLES DE PROPIEDADES GRAVADAS Y ALTURAS MÁXIMAS PERMITIDAS EN LOS MIRADORES
+Viña del Mar, 29 de septiembre de 2011.- Esta alcaldía decretó hoy lo que sigue:
+Núm. 12.029.- Vistos: Estos antecedentes; el memorando Nº 127/2011, del Asesor Urbanista; el acuerdo del Concejo Municipal, adoptado en sesión ordinaria de 29 de septiembre de 2011; el oficio Ord. Nº 334/2011, de la Presidenta del Concejo Municipal; la Ordenanza sobre Roles de las Propiedades Gravadas y Alturas Máximas Permitidas en los Miradores, aprobada por decreto alcaldicio Nº 11.447/11; el Ingreso Secretaría Abogado Nº 1.744/2011; lo dispuesto en el Plan Regulador Comunal, aprobado por decreto alcaldicio Nº 10.949/02; la Ley General de Urbanismo y Construcciones y su Ordenanza, y las facultades establecidas en los artículos 56 y 65 de la ley Nº 18.695;
+Considerando:
+1. Que el Plan Regulador Comunal de Viña del Mar estableció, en su artículo 14.3, normas de protección para los Miradores que identifica y que se detallan en el Anexo Nº 1, prohibiendo las construcciones que sobresalgan por sobre una superficie rasante construida desde el borde del mirador hacia abajo;
+2. Que mediante decreto alcaldicio Nº 11.447/11 se aprobó la Ordenanza Municipal que determina los roles de los predios gravados y las alturas máximas permitidas respecto de diecisiete miradores;
+3. Que el Departamento de Asesoría Urbana, mediante memorando Nº 127/11, ha informado los roles de los predios gravados y las alturas de los restantes cuatro miradores, además de rectificaciones menores, por lo que corresponde incorporarlos a la referida Ordenanza;
+Decreto:
