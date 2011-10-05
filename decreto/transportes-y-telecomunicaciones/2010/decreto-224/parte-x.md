@@ -7,54 +7,58 @@ Asimismo, establézcanse los siguientes tramos horarios:
 Corresponde a las comunicaciones
 originadas en la red local de la
 Concesionaria y destinadas a una
-concesionaria interconectada de servicio
-público telefónico móvil, rural¹, de
-servicios públicos del mismo tipo o de
-aquellos Otros Servicios Públicos de
-Telecomunicaciones, de acuerdo a la
-denominación contenida en el artículo 3º,
-numeral 3.1.1 del decreto supremo Nº 510,
-de 2004², modificado por el decreto
-supremo Nº 184, de 2007, ambos de los
+concesionaria interconectada de
+servicio público telefónico móvil,
+rural¹, de servicios públicos del mismo
+tipo o de aquellos Otros Servicios
+Públicos de Telecomunicaciones,
+de acuerdo a la denominación contenida
+en el artículo 3º, numeral 3.1.1 del
+decreto supremo Nº 510, de 2004²,
+modificado por el decreto supremo
+Nº 184, de 2007, ambos de los
 Ministerios, en adelante también Otros
-Servicios Públicos de Telecomunicaciones.
+Servicios Públicos de
+Telecomunicaciones.
 Incluye además las comunicaciones
 dirigidas a prestadores de servicios
-complementarios conectados a la red de la
-Concesionaria a nivel de PTR y las
+complementarios conectados a la red de
+la Concesionaria a nivel de PTR y las
 comunicaciones dirigidas a niveles
-especiales 10X y de emergencia 13X, 14X,
-14XX y 100, ambos niveles conectados a la
-red de la Concesionaria.
+especiales 10X y de emergencia 13X,
+14X, 14XX y 100, ambos niveles
+conectados a la red de la Concesionaria.
 ------------------------------------------------------------
 ¹ Concesionaria de Servicio Público Telefónico Local amparada en el FDT en la misma zona primaria.
 ² Reglamento que Establece el Contenido Mínimo y Otros Elementos de la Cuenta Única Telefónica, y Modifica el Reglamento del Servicio Público Telefónico, y reglamento para el Sistema Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia Nacional e Internacional.
 La estructura de cobro del Tramo Local
 será la siguiente:
-El nivel de la tarifa del Servicio Tramo
-Local de las comunicaciones señaladas en
-las letras a) y b), expresado en valores
-netos, es el siguiente:
+El nivel de la tarifa del Servicio
+Tramo Local de las comunicaciones
+señaladas en las letras a) y b),
+expresado en valores netos, es el
+siguiente:
 El nivel de la tarifa del Servicio Tramo
 Local de las comunicaciones señaladas en
 las letras c), d) y e), expresado en
 valores netos, es el siguiente:
-El nivel de la tarifa incluirá los costos
-de la portabilidad, para una determinada
-área tarifaria, una vez implementada y
-operativa la portabilidad local para la
-totalidad de la zona comprendida en dicha
-área según definición del presente
-decreto. Para ello, la Subsecretaría de
-Telecomunicaciones autorizará el cobro de
-este nivel tarifario para la
+El nivel de la tarifa incluirá los
+costos de la portabilidad, para una
+determinada área tarifaria, una vez
+implementada y operativa la portabilidad
+local para la totalidad de la zona
+comprendida en dicha área según
+definición del presente decreto. Para
+ello, la Subsecretaría de
+Telecomunicaciones autorizará el cobro
+de este nivel tarifario para la
 correspondiente área tarifaria mediante
 resolución.
 ------------------------------------------------------------
 ³ A la fecha, aquellos indicados en la resolución exenta Nº 29, de 2005, de la Subsecretaría de Telecomunicaciones.
 1.1.2. Asistencia de operadora en niveles
-especiales y servicio de acceso a niveles
-especiales.
+especiales y servicio de acceso a
+niveles especiales.
 1.1.2.1. Servicio de acceso de los
 usuarios a los niveles de
 información y a servicios de
@@ -62,116 +66,130 @@ emergencia.
 Corresponde al uso de la red
 local para acceder a la
 plataforma del proveedor del
-servicio. Los niveles asociados a
-este servicio son:
-- 103, servicio de información
+servicio. Los niveles
+asociados a este servicio son:
+- 103, servicio de
+información
 para suscriptores de la
 Concesionaria.
-- 104, servicio de reparaciones
+- 104, servicio de
+reparaciones
 por defectos técnicos de
 línea de suscriptores.
-- 107, servicio de información
+- 107, servicio de
+información
 de carácter comercial.
-- 105, servicio de atención de
-reclamos.
+- 105, servicio de atención
+de reclamos.
 - 13X, 14X, 14XX y 100,
-servicios de emergencia que
-operan conectados a la red de
-la Concesionaria. Se debe
-considerar la gratuidad en
-los casos que la normativa
-anteriormente citada y sus
-modificaciones lo indiquen.
+servicios de emergencia
+que operan conectados a
+la red de la Concesionaria.
+Se debe considerar la
+gratuidad en los casos que
+la normativa anteriormente
+citada y sus modificaciones
+lo indiquen.
 La tarifa aplicable al servicio
 de acceso de los usuarios de la
 Concesionaria a los niveles de
 información y a servicios de
 emergencia corresponde al Tramo
-Local en la categoría explicitada
-en las letras d) y e) de la
-estructura de cobro del numeral
-1.1.1., sin perjuicio de lo
-señalado en torno a la segunda de
-dichas categorías, respecto del
-acceso a aquellos niveles de
-emergencia exentos de pago de
-acuerdo a la normativa.
-En el caso del servicio de acceso
-a niveles especiales desde las
-redes de otras concesionarias de
-servicio público telefónico, éste
+Local en la categoría
+explicitada en las letras d) y
+e) de la estructura de cobro
+del numeral 1.1.1., sin
+perjuicio de lo señalado en
+torno a la segunda de
+dichas categorías, respecto
+del acceso a aquellos niveles
+de emergencia exentos de pago
+de acuerdo a la normativa.
+En el caso del servicio de
+acceso a niveles especiales
+desde las redes de otras
+concesionarias de servicio
+público telefónico, éste
 corresponde a la categoría
 respectiva de Cargo de Acceso
 actualmente vigente de la
 Concesionaria.
 1.1.2.2. Servicio de información
 Corresponde a la asistencia de
-operadoras en el nivel 103, para
-la entrega de información sobre
+operadoras en el nivel 103,
+para la entrega de
+información sobre
 suscriptores del servicio
-telefónico local a usuarios de la
-Concesionaria, y a la asistencia
-de operadoras en los demás
-niveles especiales, cuando
-corresponda.
-La estructura de cobro para ambos
-servicios definidos en los
-numerales 1.1.2.1 y 1.1.2.2 será
-la siguiente:
+telefónico local a usuarios de
+la Concesionaria, y a la
+asistencia de operadoras en
+los demás niveles especiales,
+cuando corresponda.
+La estructura de cobro para
+ambos servicios definidos en
+los numerales 1.1.2.1 y
+1.1.2.2 será la siguiente:
 El nivel de la tarifa del
-servicio asistencia de operadora
-de las comunicaciones señaladas
-en la letra a), expresado en
-valores netos, es el siguiente:
+servicio asistencia de
+operadora de las comunicaciones
+señaladas en la letra a),
+expresado en valores netos, es
+el siguiente:
 El nivel de la tarifa del
-servicio asistencia de operadora
-de las comunicaciones señaladas
+servicio asistencia de
+operadora de las
+comunicaciones señaladas
 en la letra b), expresado en
 valores netos, es el siguiente:
 1.1.3 Otras prestaciones asociadas al Servicio
 Público Telefónico
-El nivel de las tarifas de las prestaciones
-que se individualizan a continuación,
-expresados en valores netos, es el
-siguiente:
+El nivel de las tarifas de las
+prestaciones que se individualizan
+a continuación, expresados en
+valores netos, es el siguiente:
 1.2. Servicios prestados a otros usuarios
 (concesionarios o proveedores de servicios
 complementarios).
 2. Indexadores
-Los índices a utilizar en los indexadores corresponden a:
-IPMBSI : Índice de Precios al por Mayor para la canasta
-de Bienes Importados (IPMBSI), publicado por
-el Instituto Nacional de Estadísticas (INE),
-Valor base IPMBSI0 = 133,01 (Base: noviembre
-2007=100)
-IPMBSN : Índice de Precios al por Mayor para la canasta
-de Bienes Nacionales (IPMBSN), publicado por
-el Instituto Nacional de Estadísticas (INE),
-Valor base IPMBSN0 = 117,17 (Base: noviembre
-2007=100)
-IPC : Índice de Precios al Consumidor (IPC)
+Los índices a utilizar en los indexadores
+corresponden a:
+IPMBSI : Índice de precios al por mayor para la
+canasta de bienes importados (IPMBSI),
 publicado por el Instituto Nacional de
-Estadísticas, Valor Base IPC0 = 100,00 (Base:
-diciembre 2008 =100)
-t : Tasa de impuesto a las empresas, Valor base t0
-= 17%.
-La fórmula general para el cálculo de los indexadores es la siguiente:
+Estadísticas (INE), Valor
+base IPMBSI0 = 108,99 (Base: noviembre
+2007=100)
+IPMBSN : Índice de precios al por mayor para la
+canasta de bienes nacionales (IPMBSN),
+publicado por el Instituto Nacional de
+Estadísticas (INE), Valor
+base IPMBSN0 = 110,08 (Base: noviembre
+2007=100)
+IPC : Índice de precios al consumidor (IPC)
+publicado por el Instituto Nacional de
+Estadísticas, Valor base IPC0 = 99,20
+(Base: diciembre 2008=100)
+t : Tasa de impuesto a las empresas, Valor
+base t0 = 17%.
+La fórmula general para el cálculo de los indexadores
+es la siguiente:
 Donde:
 Ii : Indexador en el período i;
 i=0 : Mes base de referencia de los respectivos
-índices y tasas, correspondiente a junio de
-2009;
+índices y tasas, correspondiente a junio
+de 2009;
 IPMBSIi : Índice de Precios al por Mayor para Bienes
 Importados en el período i;
 IPMBSNi : Índice de Precios al por Mayor para Bienes
 Nacionales en el período i;
-IPCi : Índice de Precios al Consumidor en el período
-i;
-ti : Tasa de tributación de las utilidades en el
+IPCi : Índice de Precios al Consumidor en el
 período i;
-α,β,γ,δ : Elasticidades del índice general respecto a
-los índices parciales.
-Los indexadores de cada uno de los servicios son los siguientes:
+ti : Tasa de tributación de las utilidades en
+el período i;
+α,β,γ,δ : Elasticidades del índice general respecto
+a los índices parciales.
+Los indexadores de cada uno de los servicios son los
+siguientes:
 II. Las tarifas fijadas en el número I. anterior están expresadas en valores netos, en pesos ($) al 30 de junio de 2009, y tienen el carácter de máximas, no pudiendo discriminarse entre usuarios de una misma categoría en su aplicación, en conformidad a lo dispuesto en el artículo 30º H de la ley.
 III. Las tarifas, expresadas en pesos por segundo, sólo podrán ser aplicadas a comunicaciones completadas.
 IV. Las tarifas máximas señaladas en el presente decreto supremo están sujetas a reajustabilidad, de acuerdo a las fórmulas de indexación establecidas en el punto 2. precedente, previa comunicación escrita a la Subsecretaría de Telecomunicaciones.
