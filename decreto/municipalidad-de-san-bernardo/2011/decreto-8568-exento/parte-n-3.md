@@ -1,0 +1,1 @@
+3º.- La determinación del monto del servicio de publicación será informada por la prestadora luego de efectuada, y se dictará un decreto alcaldicio ordenando su pago y el correspondiente informe en el sistema de información del Portal de Compras Públicas creado por ley Nº 19.886.
