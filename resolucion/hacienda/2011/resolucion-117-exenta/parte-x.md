@@ -1,0 +1,3 @@
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº117 del 3 de octubre de 2011, que:
+Establece forma y plazos para declaraciones juradas; formulario Nº 3327, denominada Declaración Jurada de Compras y otras Operaciones afectas a los Impuestos a las Ventas y Servicios, formulario Nº 3328 denominada Declaración Jurada de Ventas y/o Prestaciones de Servicios afectos a los Impuestos a las Ventas y Servicios, ambas conforme a lo establecido en el artículo 68 de la Ley sobre Impuesto a las Ventas y Servicios, contenida en el DL Nº 825, de 1974.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de octubre de 2011.
