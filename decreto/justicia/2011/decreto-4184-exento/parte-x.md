@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Good Neighbors Chile", que podrá usar también el nombre de "O.N.G. Good Neighbors Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 374, con fecha 25 de marzo de 2011, en la Notaría de Santiago, de don Sergio Henríquez Silva, y las escrituras públicas de fechas 4 y 29, ambas de julio de 2011, otorgadas ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
