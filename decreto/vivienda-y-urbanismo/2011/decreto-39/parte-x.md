@@ -1,0 +1,1 @@
+Desígnase, a contar del 1 de agosto de 2011, a don Juan Carlos Jobet Eluchans, RUN 12.722.417-K, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
