@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar de la total tramitación de esta resolución, en representación de la Federación de Medios de Comunicación Social y el Colegio de Periodistas de Chile A.G., la crítica de cine y periodista, Sra. María Inés Sáez Jara, cédula nacional de identidad Nº 4.180.184-0.
