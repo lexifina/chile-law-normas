@@ -1,0 +1,11 @@
+EJECUTA ACUERDO DE CONSEJO N°2.675, DE 2011, DEJA SIN EFECTO LA RESOLUCIÓN (A) Nº 287, DE 2010, DE CORFO Y APRUEBA REGLAMENTO DEL PROGRAMA DE APOYO A LA INVERSIÓN EN ZONAS DE OPORTUNIDADES
+Santiago, 5 de octubre de 2011.- Hoy se resolvió lo que sigue:
+Núm. 1.932 exenta.- Visto:
+1.- El Acuerdo de Consejo Nº 2.421, de 2006, y sus modificaciones, que aprobó el "Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo", cuyo reglamento fue aprobado por la Resolución (A) Nº 87, de 2007 y sus modificaciones.
+2. El Acuerdo de Consejo N° 2.624, de 2010, que modificó el citado Acuerdo de Consejo Nº2.421, de 2006, puesto en ejecución mediante la Resolución (A) N° 287, de 2010, que dejó sin efecto la Resolución (A) N° 87, de 2007 y aprobó el nuevo texto refundido del Reglamento para el "Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo".
+3. El Acuerdo de Consejo N° 2.675, de 2011, que dejó sin efecto el Acuerdo de Consejo Nº 2.421, de 2006 y sus modificaciones, y creó un nuevo instrumento denominado "Programa de Apoyo a la Inversión en Zonas de Oportunidades".
+4. Que procede, en consecuencia, dejar sin efecto la Resolución (A) N° 287, de 2010, que aprobó el Reglamento para el "Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo" citado en el Visto N° 1 y dictar un nuevo Reglamento para el "Programa de Apoyo a la Inversión en Zonas de Oportunidades".
+5. El Acuerdo de Consejo N° 2.445, de 2007, que Reglamenta la Asistencia a Sesiones de Comités por Medios Electrónicos, puesto en ejecución mediante Resolución (A) N° 287, de 19 de octubre de 2007, del Vicepresidente Ejecutivo de CORFO.
+6. Lo dispuesto en el artículo 3º de la Ley Nº 19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+7. Las facultades que me otorga el Acuerdo de Consejo N° 2.675, de 2011, citado precedentemente y el Reglamento General de la Corporación de Fomento de la Producción, aprobado por Decreto N° 360, de 1945, del Ministerio de Economía, y lo dispuesto en la Resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
