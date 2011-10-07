@@ -1,3 +1,0 @@
-1.- Derógase el decreto (V. y U.) Nº 211, de 2002.
-2.- Establécese que durante la ausencia o impedimento de don Juan Carlos Veloso Zalazar, RUN 5.882.0547, Secretario Regional Ministerial, de la Región de Tarapacá, grado 4 EUR., dicho cargo será subrogado en primer lugar por don Manuel Andrés Pedreros Reyes, RUN 14.107.843-7, Jefe de Departamento Desarrollo Urbano, grado 5 EUR., y en segundo lugar por doña Verónica Isabel Guajardo Contreras, RUN 10.917.6782, Profesional suplente grado 6 EUR., ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha SEREMI.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
