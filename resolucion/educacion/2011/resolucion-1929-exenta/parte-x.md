@@ -1,0 +1,1 @@
+Por resolución exenta que se indica del Ministerio de Educación, se reemplazan a contar del año 2011, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Los Leones, que fueran aprobadas por resolución exenta de Educación Nº 550 de fecha 5 de marzo de 2007.
