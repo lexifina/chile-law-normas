@@ -1,2 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Corporación Anglo-Chilean Society", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de septiembre de 1995 y 5 de marzo de 1997, ambas otorgadas en la Notaría Pública de Santiago, de don Raúl Undurraga Laso.
