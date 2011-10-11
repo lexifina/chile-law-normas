@@ -1,0 +1,1 @@
+Acéptase, a contar del 31 de agosto de 2011, la renuncia voluntaria que don Juan Bennett Urrutia, RUT 5.611.976-0, grado 1B Jefe Superior de Servicio, formula a su cargo de Director Nacional del Instituto de Previsión Social.
