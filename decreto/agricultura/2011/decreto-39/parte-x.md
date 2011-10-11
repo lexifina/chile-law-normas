@@ -1,0 +1,5 @@
+1.- Nómbrase a don Aníbal Ariztía Reyes, RUT Nº 5.552.536-6, en el cargo de Director Nacional del Servicio Agrícola y Ganadero, grado 3º de la escala única de remuneraciones, a contar del 18 de julio de 2011.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a recibir los beneficios del Estatuto Administrativo, cuando correspondan y la asignación de alta dirección pública, contemplada en la ley Nº 19.882 y autorizada por decreto con fuerza de ley Nº 10, de 2003, del Ministerio de Hacienda, que por decreto Nº 747, de 2009, de esa misma institución, asciende a un 83% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Ariztía.
+4.- Declárase que el señor Ariztía deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Servicio Agrícola y Ganadero.
