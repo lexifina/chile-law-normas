@@ -1,0 +1,4 @@
+Artículo quinto: Los mensajes asociados a la oferta del servicio de recepción de mensajería deberán, a lo menos, incluir la siguiente información:
+1. La forma de terminar el contrato o dar de baja el servicio.
+2. El precio total del servicio, incluyendo el IVA, e indicándose el precio por cada mensaje a recibir por el usuario o, en su caso, las cuotas que se deberán pagar periódicamente. En el primer caso, deberá figurar, a continuación del cobro en pesos, la expresión "por sms recibido" o "por mms recibido", según el caso.
+Asimismo, la baja o término de contrato del usuario del servicio de recepción de mensajería, deberá llevarse a efecto, a más tardar, a contar del día siguiente hábil desde la recepción de la solicitud de baja o de término de contrato. Los mecanismos o acciones conducentes a poner término al contrato de recepción de mensajería o a la baja del mismo, no deberán ser más gravosos que aquellos que permitan su contratación.
