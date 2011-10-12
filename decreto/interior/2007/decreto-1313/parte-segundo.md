@@ -1,1 +1,0 @@
-Artículo segundo: La "Zona Seca" que se declara por el presente decreto en los días y horas que indica, se hará extensible a las mismas fechas, horas y días de los años venideros, con el mismo propósito, salvo que la Autoridad Regional solicite expresamente otra determinación respecto de la fiesta religiosa que se celebra.
