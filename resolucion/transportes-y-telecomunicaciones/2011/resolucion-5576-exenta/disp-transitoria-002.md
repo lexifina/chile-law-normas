@@ -1,0 +1,1 @@
+Disposición segunda transitoria: A contar de dicha publicación, las compañías telefónicas móviles deberán adoptar las medidas conducentes a regularizar la situación de los usuarios destinatarios de la mensajería contemplada en el artículo primero de la presente resolución, recabando la autorización de la especie para su incorporación al registro referido en la norma citada.
