@@ -1,0 +1,1 @@
+Artículo primero: Declara Zona Seca el sector de Limache Viejo de la comuna de Limache, Región de Valparaíso, el día 26 de febrero de 2012, desde la 00:00 hora de dicho día hasta las 24:00 horas del mismo día.
