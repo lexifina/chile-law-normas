@@ -1,0 +1,2 @@
+Artículo primero: Las compañías telefónicas móviles deberán habilitar un registro de números que permita a todos los usuarios en él incorporados, recibir mensajería con fines comerciales o publicitarios, independientemente del origen de la misma.
+Quedará prohibido el envío y facturación de la mensajería señalada a los números que no se encuentren incorporados en dicho registro, salvo las excepciones previstas en el artículo tercero.
