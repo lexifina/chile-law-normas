@@ -1,0 +1,1 @@
+Artículo sexto: El incumplimiento de lo dispuesto en la presente resolución se sujetará a lo previsto en el Título VII de la Ley, sin perjuicio de las responsabilidades que procedan en virtud de la normativa sobre protección de los derechos de los consumidores y/o sobre protección de datos personales, de ser el caso.
