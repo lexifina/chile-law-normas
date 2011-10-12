@@ -1,0 +1,1 @@
+Artículo primero: Declárese vacante, a contar del 10 de agosto de 2011, el cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Los Lagos, titular, grado 5º EUS, que sirve doña Beatriz Díaz Monsálvez.
