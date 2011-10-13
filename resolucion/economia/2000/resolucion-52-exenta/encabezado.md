@@ -1,8 +1,0 @@
-FIJA REQUISITOS PARA SOLICITAR BENEFICIO DEL ARTICULO 6º DEL DECRETO Nº 348, Y DEJA SIN EFECTO CIRCULAR Nº 8
-(Resolución)
-Núm. 52 exenta.- Santiago, 29 de agosto de 2000.- Visto: Lo dispuesto en el decreto supremo Nº 79, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el texto refundido del decreto supremo Nº 348, del año 1975, de la misma Secretaría de Estado; la circular Nº8, de 19 de febrero de 1985, del Ministerio de Economía, publicada en el Diario Oficial de 20 de febrero de 1985 y la resolución Nº 55 de la Contraloría General de la República,
-Considerando
-1.- Que de conformidad a lo dispuesto en el artículo 6º del decreto supremo de Economía Nº 348, de 1975, cuyo texto fue fijado por decreto Nº 36, de 1985, publicado en el Diario Oficial de fecha 15 de febrero de 1985, el Ministerio de Economía, Fomento y Reconstrucción mediante resolución fundada y dentro del plazo que en cada caso fije para acreditar el cumplimiento de la exportación, podrá autorizar a los exportadores para que se acojan al sistema de recuperación del Impuesto del Título II o del artículo 42º del Título III, según corresponda, del decreto ley Nº 825, de 1974, establecido en el artículo 36º de dicho cuerpo legal y en el mismo decreto Nº 348, citado, que se hubiese recargado al adquirir bienes o utilizar servicios destinados a la exportación o que se hubiese pagado al importar bienes para el mismo objeto.
-2.- Que el beneficio de la devolución anticipada del IVA constituye un importante instrumento de estímulo y fomento de las exportaciones.
-3.- La necesidad de simplificar y agilizar la tramitación de las solicitudes que inciden en esta materia,
-R e s u e l v o:
