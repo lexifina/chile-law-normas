@@ -1,1 +1,1 @@
-Artículo 13°: Queda prohibido cualquier tipo de actividad comercial o similar no autorizada por el municipio en el Bien Nacional de Uso Público.
+Artículo 13°: Para los efectos de la extracción de basura, la Dirección de Aseo, Ornato y Mantención determinará, de acuerdo a las características de la calle o pasaje, si es posible el ingreso del camión recolector o si los beneficiarios deben colocarla en bolsas plásticas cerradas en el exterior del cierre.
