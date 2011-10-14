@@ -1,0 +1,1 @@
+Modifíquese el decreto supremo Nº 592 de 2011, del Ministerio del Interior y Seguridad Pública , en el sentido que la renuncia presentada a su cargo de Ministro de Energía, por don Fernando José Echeverría Vial (6.065.433-6), regirá a contar del 22 de julio de 2011.
