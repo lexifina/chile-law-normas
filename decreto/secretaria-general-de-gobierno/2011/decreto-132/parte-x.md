@@ -1,0 +1,2 @@
+1.- Nómbrase a contar del día 8 de agosto de 2011, en el cargo de Secretario Regional Ministerial de Gobierno de la Región del Biobío, de la Planta Directivos del Ministerio Secretaría General de Gobierno, grado 4 de la EUS, a don Óscar Alejandro Aliaga Sáez, RUT Nº 12.622.823-6.
+2.- Por razones de buen servicio, la persona antes indicada deberá asumir sus funciones antes de la total tramitación del presente decreto.
