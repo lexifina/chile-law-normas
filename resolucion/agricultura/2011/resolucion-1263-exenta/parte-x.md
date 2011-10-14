@@ -1,0 +1,2 @@
+1. Levántense las restricciones cuarentenarias por polilla del racimo de la vid (Lobesia botrana) en el área reglamentada que incorporó parcialmente las comunas de Quillón, Ránquil y Bulnes, Provincia de Ñuble, Región del Biobío, establecida mediante la resolución exenta Nº 205, de fecha 27 de febrero 2009.
+2. Derógase, la resolución exenta Nº 205 de fecha 27 de febrero 2009, de la Dirección Regional del Servicio Agrícola y Ganadero de la Región del Biobío, que establecieron las regulaciones cuarentenarias y el área reglamentada en las comunas de Quillón, Ránquil y Bulnes.
