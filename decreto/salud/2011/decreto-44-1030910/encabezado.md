@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA A DON ÓSCAR ALEJANDRO ALIAGA SÁEZ AL CARGO DE SEREMI DE SALUD SUPLENTE DE LA REGIÓN DEL BIOBÍO
+Núm. 44.- Santiago, 24 de agosto de 2011.- Vistos: Renuncia voluntaria presentada por D. Óscar Alejandro Aliaga Sáez, al cargo de Secretario Regional Ministerial de Salud Suplente de la Región del Biobío; lo dispuesto en el Art. 147º del DFL 29/2004 que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
