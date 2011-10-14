@@ -1,0 +1,4 @@
+Artículo único: Modifícase el artículo segundo del Decreto N° 115, de 2011, del Ministerio de Energía , en el siguiente sentido:
+1. En el numeral 1. "Obras Nuevas", número 7 de la tabla, correspondiente al proyecto "Instalación de un CER en S/E Cardones", modifícase el plazo constructivo de 18 a 24 meses.
+2. En el numeral 1.7.3. "Entrada en operación", reemplázase el guarismo "18" por "24".
+3. En el numeral 3. "Condiciones y Términos para la Licitación, Ejecución y Explotación de las Obras Nuevas", modifícase el numeral 3.1.2., reemplazando en su letra b), la frase "a más tardar 240 días contados desde el inicio del Proceso de Licitación, para todas las obras, a excepción de la obra "Instalación de un CER en Subestación Cardones", para la que se dispondrá de 180 días", por la frase "a más tardar 360 días contados desde el inicio del Proceso de Licitación".
