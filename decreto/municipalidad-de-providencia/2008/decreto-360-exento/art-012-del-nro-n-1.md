@@ -1,1 +1,2 @@
-Artículo 12°: Para los efectos de la extracción de basura, la Dirección de Aseo, Ornato y Mantención determinará, de acuerdo a las características de la calle o pasaje, si es posible el ingreso del camión recolector o si los beneficiarios deben colocarla en bolsas plásticas cerradas en el exterior del cierre.
+Artículo 12°: La mantención de las áreas verdes interiores y la limpieza y conservación de la calle o pasaje objeto del cierre, serán de cargo de los beneficiarios.
+Todos los árboles que queden dentro del cierre seguirán siendo de propiedad municipal por lo que queda prohibido intervenir en ellos ya sea extrayéndolos o podándolos. Cualquier problema referente a dichos árboles deberá comunicarse con la Dirección de Aseo, Ornato y Mantención.
