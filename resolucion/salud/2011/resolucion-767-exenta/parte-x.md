@@ -3,18 +3,18 @@ Meta 1.- Recuperación del Desarrollo Psicomotor. (Porcentaje de niños y niñas
 Meta Nacional: 70% de Recuperación
 INDICADOR:
 Nº de niños y niñas de 12 a 23 meses diagnosticados con riesgo del DSM recuperados, período enero a diciembre 2012
--------------------------------------------------------------------------
-Nº de niños y niñas de 12 a 23 meses diagnosticados con riesgo de Desarrollo Psicomotor en su primera evaluación, período enero a diciembre 2012 X100.
+--------------------------------------------------------
+Nº de niños y niñas de 12 a 23 meses diagnosticados con riesgo de Desarrollo Psicomotor en su primera evaluación, período enero a diciembre 2012 X 100.
 La cobertura mínima esperada a nivel de país para el año 2012 es de 70%.
 Las comunas o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, que estén bajo esta cobertura, deberán estimular su logro.
 Quienes tengan coberturas superiores, deberán mantenerla o aumentarla de acuerdo a lo obtenido en el año 2011.
-Meta 2.- Reducción del número de mujeres de 15 a 64 años sin PAP vigente.
-Meta nacional: Reducir en un 20% la brecha de cobertura de mujeres de 25 a 64 años sin PAP vigente.
-INDICADOR:
-Nº de Mujeres de 25 a 64 años inscritas validadas, con PAP vigente Dic. 2012 x 100
-----------------------------------------------------------------------------
-Nº de mujeres de 25 a 64 años inscritas validadas con PAP vigente al 2011 más el Nº de mujeres de 25 a 64 años inscritas validadas con PAP vigente, comprometidas como disminución de cierre de brecha.
-Se espera que las comunas y/o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, logren reducir en un 20% la brecha de mujeres sin PAP. La brecha se determina a partir de la cobertura lograda a dic. del 2011 en relación a la cobertura de referencia país (80%). Ello permite determinar el Nº de mujeres sin PAP vigente que corresponden a la brecha que se debe disminuir.
+Meta 2: Reducción el Nº de mujeres de 25 a 64 años sin PAP vigente.
+Meta Nacional: Reducir en un 20% la brecha de cobertura de mujeres de 25 a 64 años sin PAP vigente.
+Indicador:
+(Nº de mujeres de 25 a 64 años inscritas, validadas con PAP vigente a diciembre 2012;
+-----------------------------------------------------
+Nº de mujeres de 25 a 64 años inscritas, validadas con PAP vigente a diciembre 2011, más el Nº de mujeres de 25 a 64 años inscritas validadas, comprometidas como disminución del cierre de brecha de vigencia de PAP a diciembre de 2012) * 100.
+Se espera que las comunas y/o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, logren reducir en un 20% la brecha de mujeres sin PAP. La brecha se determina a partir de la cobertura lograda a diciembre de 2011 en relación a la cobertura de referencia país (80%). Ello permite determinar el Nº de mujeres sin PAP vigente que corresponden a la brecha que se debe disminuir.
 Quienes no tengan brecha deberán mantener o aumentar el número de mujeres con PAP vigente logrado el año 2011.
 Meta 3.- Atención Odontológica
 Esta meta está constituida por tres Sub-metas: 3a, 3b y 3c.
@@ -22,7 +22,7 @@ Esta meta está constituida por tres Sub-metas: 3a, 3b y 3c.
 Meta Nacional = 70%
 INDICADOR:
 Nº adolescentes de 12 años con alta odontológica total de enero a diciembre 2012
----------------------------------------------------------------------------
+-----------------------------------------------------
 Total adolescentes de 12 años inscritos validados para el año 2012 x 100
 La cobertura mínima esperada a nivel de país para el año 2012 es de 70%.
 Se espera que las comunas o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, que estén bajo esta cobertura, estimulen su logro. Quienes tengan cobertura superior deberán mantenerla, de acuerdo a lo obtenido a diciembre 2011.
@@ -30,40 +30,38 @@ Se espera que las comunas o establecimientos, según sea la unidad de análisis 
 Meta Nacional = 62%
 INDICADOR:
 Nº de embarazadas con alta odontológica total de enero a diciembre 2012
------------------------------------------------------------------------
+---------------------------------------------------------
 Nº Total de embarazadas ingresadas de enero a diciembre del 2012 x 100.
 La cobertura mínima esperada a nivel de país para el año 2012 es de 62%. Se espera que las comunas o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, que estén bajo esta cobertura, se espera impulsen su logro. Quienes tengan cobertura superior, deberán aumentar o mantener la cobertura lograda el año 2011.
 3.c- Aumento de cobertura de Alta Odontológica Total en niños de 6 años.
 Meta Nacional: 70%
 INDICADOR:
 Nº niños de 6 años inscritos con alta odontológica total de enero a dic. 2012
------------------------------------------------------------------------
+-----------------------------------------------------
 Total niños/as de 6 años inscritos validados para el año 2012 x 100
 La cobertura mínima esperada a nivel de país para el año 2012 es de 70%. Para las comunas o establecimientos, según sea la unidad de análisis previamente definida por el Servicio de Salud, que estén bajo esa cobertura, su meta es impulsar su logro. Quienes tengan coberturas superiores, deberán, a lo menos, mantener la cobertura existente en el año 2011.
 Meta 4.- Aumento de la cobertura efectiva de personas de 15 y más años con diabetes Mellitus Tipo 2 controlada.
 Meta Nacional: Incrementar a lo menos en un 1%, la cobertura efectiva de personas de 15 y más años con diabetes mellitus Tipo 2 controlada (HbA1c <7%) respecto de lo logrado el año 2011
 INDICADOR:
 Nº Personas diabéticas de 15 y más años con HbA1c<7% según último control vigente de enero a dic. 2012 x 100
----------------------------------------------------------------------------------
-Total de personas diabéticas de 15 y más años estimadas según prevalencia de 20 años y más)
+--------------------------------------------------
+Total de personas diabéticas de 15 y más años estimadas según prevalencia)
 Se espera poder alcanzar sobre un 20% de cobertura efectiva de personas de 15 y más años con diabetes controlada.
 La meta seleccionada apunta a mejorar la cobertura efectiva de la población de 15 y más años con diabetes controlada (medida por el valor de hemoglobina glicosilada <7%), en relación al total de personas con diabetes tipo 2 esperada en la población conforme la prevalencia de la ENS 2009-2010. Dicha prevalencia de DM2 en los grupos de 15 a 64 años es de 10% y en los grupos de 65 y más años es un 25%.
 Meta 5.- Aumento de la cobertura efectiva de personas de 15 y más años con HTA controlada.
 Meta Nacional: Incrementar en a lo menos 2,5% la cobertura efectiva de personas de 15 años y más años con HTA controlada (<140/90) respecto de lo logrado el año 2011.
 INDICADOR:
-Nº personas hipertensas de 15 y más años con PA <140/90 mmHg, según último control vigente de enero a dic. 2012 x 100
---------------------------------------------------------------------------
+Nº ....personas hipertensas de 15 y más años con PA <140/90 mmHg, según último control vigente de enero a dic. 2012 x 100
+------------------------------------------------
 Total de personas hipertensas de 15 y más años estimadas según prevalencia
-Se espera poder alcanzar sobre un 20% de cobertura efectiva de personas de 15 y más años con HTA controlada.
 La meta apunta a incrementar a lo menos en un 2,5% respecto de lo logrado el año 2011, la proporción de personas con hipertensión controlada.
 La meta país es alcanzar sobre un 47% de cobertura efectiva de personas con hipertensión controlada.
 La meta seleccionada corresponde a mejorar la cobertura efectiva de la población de 15 y más años hipertensa controlada (medida por el control de PA <140/90), en relación al total de personas con hipertensión esperadas en la población conforme la prevalencia de la ENS 2011. Dicha prevalencia en los grupos de 15 a 64 años es de 15,7% y en los grupos de 65 y más años es un 64,3%.
 Meta 6. Mantener o reducir la obesidad en niños/as menores de 6 años bajo control.
 Meta Nacional: 9.4%
 INDICADOR:
-N° de niños/as menores de 6 años bajo control, obesos, a dic. del año 2011 x 100
---------------------------------------------------------------------------
-N° de niños menores de 6 años bajo control a diciembre del año 2011
+Nº de niños/as menores de 6 años bajo control, obesos, a diciembre del año 2012 x 100
+Nº de niños menores de 6 años bajo control a diciembre del año 2012.
 Se espera disminuir la prevalencia de obesidad en niños menores de 6 años. El porcentaje esperado para el país es 9.4% como máximo, para el año 2012.
 Las comunas o establecimientos, según sea la unidad de análisis definida por el Servicio de Salud, deberán disminuir, o a lo sumo, mantener su prevalencia de obesidad, en relación a la cifra lograda en 2011 por esa unidad de análisis.
 Meta 7. Consejos de Desarrollo de Salud funcionando regularmente.
