@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta N° 8.445 (V. y U.), de 2009 , en el sentido de reemplazar en el cuadro inserto en el Resuelvo 3, en la fila correspondiente al proyecto "Villa Latorre", de la comuna de Placilla, en la celda correspondiente a Total UF, el guarismo "11.286" por "11.946".
+2. Impútese el monto de 660 Unidades de Fomento a los recursos autorizados a la Región del L.B. O'Higgins para el Programa Fondo Solidario de Vivienda del año 2011.
