@@ -79,6 +79,12 @@ la categoría de "Ubicación Según Instrumento de
 Planificación Territorial" a las viviendas
 emplazadas en áreas urbanas o áreas de extensión
 urbana.
+En casos que se otorgue subsidio diferenciado
+a la localización, no será aplicable la exigencia
+contenida en el artículo 70 del D.S. Nº 174
+(V. y U.), de 2005, de aumentar a 15 años el
+plazo a que estará afecta la vivienda a
+prohibición de enajenar.
 i. No se encontrarán impedidos de postular
 al presente llamado especial, los
 postulantes damnificados que tengan la
@@ -93,19 +99,39 @@ posteriormente aplicarán su subsidio,
 la que podrá ser distinta de la región
 donde resultaron damnificados o en
 la cual están postulando.
-k) El subsidio que se otorgue a las familias
+k. El subsidio que se otorgue a las familias
 seleccionadas del presente llamado, será
 destinado a financiar la adquisición de una
-vivienda nueva, existente o aquella que forme
-parte de un proyecto calificado por el Serviu
+vivienda nueva, existente, o que forme parte
+de un proyecto calificado por el Serviu
 respectivo, y que cuente con viviendas
 disponibles para efectuar operaciones de
-compraventa, según la resolución exenta 2.965
-(V. y U.), del año 2010. Los montos de subsidio
-a otorgar serán los correspondientes a la comuna
-y modalidad de aplicación, según vivienda que se
-adquiera o el proyecto de construcción a que se
-adscriba.
+compraventa, según la Resolución Exenta 2.965
+(V. y U.), de 2010, o a aquella que forme
+parte de un proyecto de construcción
+correspondiente a los futuros llamados
+del Fondo Solidario de Vivienda, capítulo
+segundo, que este Ministerio disponga para
+atender a familias damnificadas de la
+catástrofe ocurrida el 27 de febrero del
+año 2010. En este último caso, el proyecto
+de construcción puede estar en preparación
+sin ser calificado aún, pudiendo el
+beneficiario inscribirse para integrar dicho
+proyecto sin necesidad que sea evaluada su
+factibilidad y condición, o puede tratarse
+de un proyecto de construcción calificado,
+según se establece en el número 5, de la
+mencionada resolución, pudiendo en ese caso
+el postulante inscribirse para integrar dicho
+proyecto, sólo si éste cuenta con viviendas
+disponibles.
+En los casos que el beneficiario se adscriba a
+un proyecto de construcción, los montos del
+subsidio se ajustarán a los montos establecidos
+para esta modalidad y corresponderán a los montos
+postulados por dicho proyecto para cada una de
+las familias postulantes.
 5. Los recursos involucrados para la selección de las personas que postulen al llamado dispuesto por esta resolución, serán los siguientes:
 El número de postulantes seleccionados en cada Región alcanzará hasta el número de subsidios susceptibles de financiar con los recursos previstos en la tabla anterior.
 6. Mediante Resoluciones de la Ministra de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de postulantes seleccionados. La difusión de dichas nóminas podrá realizarse en un diario de circulación regional o nacional u otro medio de comunicación pública.
