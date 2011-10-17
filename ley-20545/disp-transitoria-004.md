@@ -1,0 +1,1 @@
+Artículo cuarto.- El mayor gasto fiscal que represente esta ley durante el año 2011 se financiará con cargo a los recursos de la partida presupuestaria del Tesoro Público de la Ley de Presupuestos del Sector Público vigente.".

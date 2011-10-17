@@ -1,0 +1,2 @@
+Artículo tercero.- Quienes a la fecha de entrada en vigencia de la presente ley se encontraren haciendo uso de licencia por enfermedad grave del niño menor de un año, y éste tenga menos de veinticuatro semanas de edad, podrán seguir haciendo uso de dicha licencia hasta su término, gozando del subsidio a que ésta dio origen.
+Mientras se esté ejerciendo este derecho no se podrá hacer uso del permiso postnatal parental establecido en el artículo 197 bis del Código del Trabajo.
