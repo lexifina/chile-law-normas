@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Villa María Academy", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de agosto de 2010 y 21 de junio de 2011, otorgadas ante los Notarios Públicos de Santiago, doña María Loreto Zaldívar Grass, suplente del titular, don Patricio Zaldívar Mackenna, la primera, y don Patricio Zaldívar Mackenna, la segunda.
