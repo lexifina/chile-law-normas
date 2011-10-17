@@ -1,0 +1,1 @@
+Derógase la exigencia aplicable a los servicios de buses de Osorno y Puerto Montt, determinada en la resolución exenta Nº 258 de 17 de abril de 2008 , modificada por las resoluciones exentas Nº 1.050 de 14 de diciembre de 2009 y Nº 922 de 16 de septiembre de 2010, todas de esta Secretaría Regional Ministerial.
