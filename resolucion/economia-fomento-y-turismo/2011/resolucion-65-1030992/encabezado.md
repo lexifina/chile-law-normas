@@ -1,0 +1,3 @@
+DELEGA ATRIBUCIONES QUE INDICA
+Núm. 65.- Santiago, 9 de agosto de 2011.- Visto: Las facultades que me confieren los artículos 5º y 41 de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; el Estatuto Administrativo, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda; el decreto ley Nº 2.757, de 1979, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Resuelvo
