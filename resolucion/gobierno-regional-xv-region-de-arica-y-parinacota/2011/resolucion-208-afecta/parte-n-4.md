@@ -1,0 +1,1 @@
+4. La imputación presupuestaria será conforme lo establecido en la Glosa 02, numeral 2.1 de la Partida Ministerio del Interior - Gobiernos Regionales de la Ley Nº 20.481, sobre Presupuesto del Sector Público año 2011.
