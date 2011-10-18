@@ -1,4 +1,4 @@
-Amplíase, en los siguientes profesionales, la lista de peritos para la III Región de Atacama, XI Región de Aysén, VIII Región del Biobío, I Región de Tarapacá y de la IV Región de Coquimbo, de entre los cuales la entidad expropiante designará a los miembros de la Comisión encargada de determinar el monto provisional de la indemnización en un proceso expropiatorio, de conformidad a los decretos supremos Nos 692 y 540 , de Hacienda, ambos publicados en el Diario Oficial de 7 de diciembre de 1978:
+Amplíase, en los siguientes profesionales, la lista de peritos para la III Región de Atacama, XI Región de Aysén, VIII Región del Biobío, I Región de Tarapacá y de la IV Región de Coquimbo, de entre los cuales la entidad expropiante designará a los miembros de la Comisión encargada de determinar el monto provisional de la indemnización en un proceso expropiatorio, de conformidad a los decretos supremos Nos 692 y 540, de Hacienda, ambos publicados en el Diario Oficial de 7 de diciembre de 1978:
 REGIÓN DE ATACAMA
 Ingenieros Constructores:
 - Francisco Javier Arancibia Rodríguez
@@ -20,7 +20,7 @@ Ingenieros Agrónomos:
 - Ángel Mauricio Cáceres Barra.
 REGIÓN DEL BIOBÍO
 Ingenieros de Ejecución:
-- Marcela Paula Garrido Moreno
+- Marcela Paola Garrido Moreno
 - Karina Alejandra Lorca Pérez
 - Juan Marcos Espinoza Rojas
 - Rodrigo David Guzmán Reyes
