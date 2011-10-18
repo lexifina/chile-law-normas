@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 23 de agosto de 2011, a doña Mariana Concha Mathiesen, RUN Nº 10.835.135-7, Ingeniera Civil, en el cargo de Directora Nacional de Obras Hidráulicas, Jefe Superior de Servicio, grado 1º C de la Escala Única de Sueldos, con residencia en Santiago.
+2º Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes con cargo a los fondos de la Dirección de Obras Hidráulicas, contemplados en la Ley de Presupuesto de 2011, a través de la Dirección de Contabilidad y Finanzas.
