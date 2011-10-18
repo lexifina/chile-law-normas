@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Francisco Javier Cuadrado Sepúlveda, RUN Nº 9.473.544-0, Síndico Privado de Quiebras, quien ejercerá sus funciones en la IX Región de la Araucanía, a contar de la fecha de la publicación en el Diario Oficial del presente decreto, además de las regiones señaladas precedentemente.
