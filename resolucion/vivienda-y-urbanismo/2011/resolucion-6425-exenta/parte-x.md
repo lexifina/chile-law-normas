@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 3.102 (V. y U.), de 2011 , en el sentido de reemplazar en el cuadro inserto en el Resuelvo 1, la fila en que se identifica erróneamente a doña Diva de las Mercedes Jaramillo Saavedra, Cédula de Identidad Nº 5.886.053-0, por la siguiente:
