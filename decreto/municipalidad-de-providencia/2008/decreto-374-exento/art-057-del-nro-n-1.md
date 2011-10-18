@@ -1,4 +1,4 @@
-ARTICULO 57º: El Alcalde deberá dar cuenta pública al Concejo, a más tardar en el mes de abril de cada año, de su gestión anual y de la marcha general de la Municipalidad.
+ARTICULO 57º: El Alcalde deberá dar cuenta pública al Concejo Municipal, al Consejo Comunal de Organizaciones de la Sociedad Civil y a la ciudadanía, a más tardar en el mes de abril de cada año, de su gestión anual y de la marcha general de la Municipalidad.
 La Cuenta Pública se efectuará mediante informe escrito, el cual deberá hacer referencia a lo menos a los siguientes contenidos:
 a) El balance de la ejecución presupuestaria y el estado de situación financiera, indicando la forma en que la previsión de ingresos y gastos se ha cumplido;
 b) Las acciones realizadas para el cumplimiento del plan de desarrollo comunal, así como los estados de avance de los programas de mediano y largo plazo, las metas cumplidas y los objetivos alcanzados;

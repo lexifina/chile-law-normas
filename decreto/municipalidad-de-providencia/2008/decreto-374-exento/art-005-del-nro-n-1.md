@@ -1,6 +1,6 @@
 ARTICULO 5º: Conforme a lo dispuesto en el Artículo 94 de la Ley Orgánica Constitucional de Municipalidades, la participación ciudadana en el ámbito municipal, se expresará a través de los mecanismos que se señalan en este reglamento, entre los cuales se cuentan:
 - Plebiscitos Comunales
-- Consejo Económico y Social Comunal
+- Consejo Comunal de Organizaciones de la Sociedad Civil
 - Audiencias Públicas
 - Oficina de Reclamos
 - Organizaciones Comunitarias
