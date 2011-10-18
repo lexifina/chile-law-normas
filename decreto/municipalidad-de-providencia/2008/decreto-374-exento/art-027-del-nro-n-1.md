@@ -1,4 +1,4 @@
-ARTICULO 27º: El Consejo Económico y Social Comunal deberá pronunciarse respecto de las siguientes materias:
+ARTICULO 27º: El Consejo Comunal de Organizaciones de la Sociedad Civil deberá pronunciarse respecto de las siguientes materias:
 - La cuenta pública del Alcalde
 - La cobertura y eficiencia de los servicios municipales de la Comuna
 - La asignación y el cambio de nombre de los bienes municipales y nacionales de uso público.
