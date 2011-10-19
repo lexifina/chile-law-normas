@@ -1,0 +1,1 @@
+Artículo tercero: Téngase Presente que el Consejero designado el artículo precedente, durará en el cargo el tiempo que faltare para completar el período para el cual fue designado su antecesor, don Luis Merino Montero.
