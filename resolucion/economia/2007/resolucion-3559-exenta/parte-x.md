@@ -1,9 +1,0 @@
-Por resolución Nº 3.559 exenta, de esta Subsecretaría, autorízase a SOUTHPACIFIC KORP S.A. para sustituir las naves "Timor" y "Vinga", por la nave "Vesterveg", cuyas características náuticas son las siguientes:
-Matrícula 3175
-Eslora de arqueo 52,60 m
-TRG (Nacional) 1451,00
-Capacidad de bodega 1213,78 m³
-Arte de pesca Cerco.
-Fíjase como zona de operación de la nave reemplazante individualizada precedentemente, el área marítima que a continuación se indica, por fuera del área de reserva artesanal, donde podrá capturar, los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre la VI a IX Regiones, con cerco: Jurel; b) En el área marítima comprendida entre la XIV a X Regiones, con cerco: Jurel; c) En el área marítima comprendida entre la VI a X Regiones, con cerco: Anchoveta y Sardina común; d) En el área marítima comprendida entre la VI a X Regiones, con cerco: Merluza de cola.
-Autorízase a Southpacific Korp S.A. para ampliar actividades pesqueras con la nave "Vesterveg", en las áreas marítimas, con los artes de pesca y sobre los recursos que a continuación se indican: a) En el área marítima comprendida entre la VI y IX Regiones, por fuera del área de reserva artesanal, con cerco: Caballa y Jibia o Calamar rojo; b) En el área marítima comprendida entre la XIV y X Regiones, por fuera del área de reserva artesanal, con cerco: Caballa, Jibia o Calamar rojo.
-Déjanse sin efecto las resoluciones Nº 830 y Nº 831, ambas de 2001, Nº 1.296 y Nº 1.659, ambas de 2002, Nº 2.403, Nº 2.404, Nº 2.681, Nº 2.682 y Nº 3.349, todas de 2003, Nº 429, Nº 885, Nº 3.474 y Nº 3.475, todas de 2004, Nº 1.819 y Nº 1.831, ambas de 2007, todas de esta Subsecretaría, que autorizaron a Southpacific Korp S.A., para desarrollar actividades pesqueras extractivas con las naves "Timor" y "Vinga".
