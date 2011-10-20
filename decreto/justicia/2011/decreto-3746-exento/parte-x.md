@@ -1,0 +1,3 @@
+1.- Autorízase la circulación en los días sábado en la tarde, domingo y festivos del vehículo de la Defensoría Penal Pública, asignado a la Región del Biobío, que a continuación se indica:
+2.- Exceptúese de la utilización del distintivo que señala el artículo 3º del citado DL Nº 799, de 1974, del Ministerio del Interior, al vehículo asignado a la Defensoría Regional del Biobío, señalado precedentemente.
+3.- Modifícase el DS de Justicia Nº 902, de 2004 , en cuanto a dejar sin efecto dicha autorización de circulación y exención de usar distintivo fiscal, por haber dejado de pertenecer a la Defensoría Penal Pública, al siguiente vehículo:
