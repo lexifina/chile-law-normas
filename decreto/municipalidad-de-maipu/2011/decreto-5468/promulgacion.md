@@ -1,0 +1,1 @@
+Publíquese la presente Ordenanza en el Diario Oficial, conforme a lo dispuesto en el artículo 48º de la ley Nº 19.880, comuníquese, transcríbase a todas las Direcciones, Departamento de Organizaciones Comunitarias, Juzgados de Policía Local de Maipú y, hecho, archívese.- Alberto Undurraga Vicuña, Alcalde.- José Gustavo Ojeda Espinoza, Secretario Municipal.
