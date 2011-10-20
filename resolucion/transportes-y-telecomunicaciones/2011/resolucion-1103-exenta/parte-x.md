@@ -1,0 +1,3 @@
+1.- Revócase la aprobación de los Planes y Programas de la Escuela de Conductores "Valle del Huasco", representada por el Sr. Osvaldo Cortés Zamora, para impartir cursos de conducción para licencias Clase B, con sede en la comuna de Copiapó, otorgada a través de la resolución exenta Nº 61/2002, de esta Secretaría Regional Ministerial.
+2.- Notifíquese, por carta certificada, la presente resolución al Representante Legal de la Escuela de Conductores "Valle del Huasco", con domicilio comercial en calle Serrano Nº 1195, de la ciudad de Vallenar, Región de Atacama.
+3.- Ofíciese a los Directores del Departamento de Tránsito y Transporte Público de las Municipalidades de la Región de Atacama.
