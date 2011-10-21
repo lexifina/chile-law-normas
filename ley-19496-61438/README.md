@@ -1,6 +1,6 @@
 # Ley 19.496: ESTABLECE NORMAS SOBRE PROTECCION DE LOS DERECHOS DE LOS CONSUMIDORES
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=61438&idVersion=2010-02-03>
-- Date: 2010-02-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de febrero de 2010 (2010-02-03))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=61438&idVersion=2011-10-21>
+- Date: 2011-10-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de octubre de 2011 (2011-10-21))
 - Text layer: html
 - Units: 101
