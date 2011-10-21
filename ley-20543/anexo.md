@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley relativo al procedimiento aplicable para la protección del interés colectivo o difuso de los consumidores. (Boletín Nº 7256-03)
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que el Senado de la República envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de las normas que regulan materias propias de ley orgánica constitucional que aquel contiene, y que por sentencia de 22 de septiembre de 2011 en los autos Rol Nº 2.074-11-CPR.
+Se resuelve:
+1º. Que las disposiciones contenidas en los incisos tercero, quinto y sexto del nuevo artículo 52 de la Ley Nº 19.496, incorporado por el numeral 2.- del artículo único del proyecto remitido, en cuanto otorgan una atribución a las Cortes de Apelaciones, mediante el recurso de apelación, son constitucionales.
+2º. Que este Tribunal Constitucional no emitirá pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en los inscisos primero, segundo, cuarto y séptimo a décimosegundo del nuevo artículo 52 de la Ley Nº 19.496, incorporado por el numeral 2.- del artículo único del proyecto remitido, ni de las disposiciones contenidas en los numerales 1.- y 3.- del mismo artículo único del proyecto, en razón de que dichos preceptos no son propios de ley orgánica constitucional.
+Santiago, 22 de septiembre de 2011.- Marta de la Fuente Olguín, Secretaria.
