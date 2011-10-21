@@ -22,3 +22,4 @@ s) Traslado: La acción de transportar con cualquier finalidad un organismo hidr
 t) Vector: Cualquier agente biológico que facilita la propagación de organismos hidrobiológicos que constituyen o pueden constituir plagas.
 u) Artefacto de cultivo o artefacto: Elemento utilizado para el cultivo, retención, mantención o traslado de especies hidrobiológicas.
 v) Comité: El Comité Consultivo a que se refiere el Título VI del presente Reglamento.
+w) Reporte: la denuncia fundada acerca de la aparición de una plaga hidrobiológica en un sector o cuerpo de agua determinado nacional o extranjero.
