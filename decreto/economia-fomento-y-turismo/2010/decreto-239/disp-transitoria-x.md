@@ -1,0 +1,1 @@
+Artículo transitorio.- La designación de los integrantes del Comité Consultivo señalados en la letra e) del artículo 30, se deberá comunicar a la Subsecretaría dentro del plazo de 30 días contados desde la fecha de publicación del presente decreto, quienes durarán hasta la designación definitiva a la que se refiere el inciso 2º del citado artículo.
