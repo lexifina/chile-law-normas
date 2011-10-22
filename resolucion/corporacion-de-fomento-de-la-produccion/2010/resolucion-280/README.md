@@ -1,6 +1,6 @@
 # Resolución 280 de 2010, Corporación de Fomento de la Producción: EJECUTA ACUERDO DE CONSEJO N° 2625, DE 2010, QUE MODIFICA ACUERDO N° 2314, DE 2004; y APRUEBA NUEVO TEXTO DE REGLAMENTO DEL PROGRAMA DE COBERTURA AL FOMENTO DEL COMERCIO EXTERIOR - COBEX
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1020632&idVersion=2011-04-16>
-- Date: 2011-04-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de abril de 2011 (2011-04-16))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1020632&idVersion=2011-10-22>
+- Date: 2011-10-22 (LeyChile (BCN), versión «Última Versión» vigente desde el 22 de octubre de 2011 (2011-10-22))
 - Text layer: html
 - Units: full text (no article headings found)
