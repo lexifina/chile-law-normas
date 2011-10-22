@@ -19,3 +19,4 @@ Para Centros Urbanos de densidad media-baja:
 San Fernando, Santa Cruz, San Vicente de Tagua Tagua y Rengo
 .
 5º.- Se seleccionará en primer lugar el proyecto que obtenga el mayor puntaje en el punto 17, Item "Diseño Acorde a la Localidad", de la Pauta de Selección de Proyectos respectiva, y si los proyectos tienen igual puntaje en este factor el Ministro de Vivienda y Urbanismo decidirá acerca del proyecto ganador.
+6º.- Para las comunas de las Regiones del Biobío y del Libertador General Bernardo O'Higgins indicadas en la presente resolución, en el caso de existir zócalo en los proyectos presentados, no se permitirá que éste sea utilizado con fines habitacionales.
