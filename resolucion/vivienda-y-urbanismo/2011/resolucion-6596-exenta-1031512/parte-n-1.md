@@ -1,0 +1,2 @@
+1º.- Modifícase el Resuelvo 4º de la resolución exenta Nº 5.197 (V. y U.), de 2011 , en el sentido de reemplazar en el Cuadro "A: Aspectos mínimos del proyecto - Obligatorios", la descripción señalada en el Nº 4 "Altura Máxima del Conjunto", por el siguiente texto:
+"La altura máxima del conjunto debe ser equivalente a 5 pisos, más zócalo de 1.5 m. de altura, a excepción de la comuna de San Fernando, en la que se permitirá una altura máxima de 7 pisos, más zócalo de 1.5 m. de altura.".
