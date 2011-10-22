@@ -1,0 +1,8 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL MES DE AGOSTO DE 2011 DEL PROGRAMA PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, PARA EL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS EN LAS REGIONES DEL LIBERTADOR BERNARDO O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS LAGOS, LOS RÍOS, AYSÉN Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
+Santiago, 18 de octubre de 2011.- Hoy se resolvió lo que sigue:
+Núm. 6.594 exenta.- Visto:
+1) El DS Nº 255 (V. y U.), de 2006, que regula el Programa de Protección del Patrimonio Familiar, y sus modificaciones;
+2) La resolución exenta Nº 8.816 (V. y U.), de 2010, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2011 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+3) La resolución exenta Nº 3.239 (V. y U.), de fecha 31 de mayo de 2011, publicada en el Diario Oficial el 4 de junio de 2011, que llama a postulación a partir de mayo y hasta diciembre de 2011, para el desarrollo de proyectos del Título II, Mejoramiento de la Vivienda del Programa de Protección del Patrimonio Familiar para el Acondicionamiento Térmico de Viviendas de las regiones del Libertador Bernardo O'Higgins, Maule, Biobío, la Araucanía, Los Ríos, Los Lagos y Aysén, fija el monto de recursos disponibles y su forma de distribución, y
+Considerando: Que se ha cerrado el proceso de postulación correspondiente al mes de agosto y se ha realizado el proceso de selección conforme lo establece el DS N° 255/2006 de (V. y U.), dicto la siguiente,
+Resolución:
