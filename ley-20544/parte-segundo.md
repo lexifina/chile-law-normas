@@ -1,0 +1,1 @@
+Artículo segundo.- Las leyes actualmente en vigencia o que se dicten en el futuro que hagan referencia a la normativa tributaria en general, se entenderá que también hacen referencia a las disposiciones de la presente ley.".
