@@ -1,0 +1,10 @@
+LLAMA A POSTULACIÓN NACIONAL ESPECIAL PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA SISTEMAS SOLARES TÉRMICOS EN LAS VIVIENDAS SOCIALES; PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, COQUIMBO, VALPARAÍSO Y PARA EL RESTO DE LAS REGIONES, FIJA EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 18 de octubre de 2011.- Hoy se resolvió lo que sigue:
+Núm. 6.591 exenta.- Visto:
+1. El DS Nº 255, de 2006 (V. y U.), y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su artículo 5°, en su Título II, letra b.5, sobre Colectores Solares en las Viviendas, y su artículo 13, sobre los Llamados a Postulación;
+2. La resolución exenta Nº 8.816, del Ministerio de Vivienda y Urbanismo, de fecha 31 de diciembre de 2010, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2011, en sistemas y programas que indica;
+3. La resolución exenta Nº 3.412, del Ministerio de Vivienda y Urbanismo, de fecha 9 de junio de 2011, que modifica resolución exenta N° 8.816 (V. y U.), de 2010, en la cual se contemplan recursos para el desarrollo conjunto del Programa de Protección del Patrimonio Familiar con la Subsecretaría de Energía para el año 2011, y
+Considerando:
+. La necesidad de atender a las familias que requieren mejorar su calidad de vida, incorporando energías renovables, que les permitirá el calentamiento de agua sanitaria, mediante el uso de sistemas solares térmicos, financiados por un subsidio del Programa de Protección del Patrimonio Familiar.
+. Que se ha estimado necesario establecer, en casos excepcionales, condiciones especiales para el otorgamiento de dichos beneficios, las que serán calificadas por el Serviu respectivo, permitiéndoles cumplir sólo los principales requisitos de postulación del DS N° 255 (V. y U.), de 2006, dicto la siguiente,
+Resolución:
