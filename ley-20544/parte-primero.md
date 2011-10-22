@@ -1,0 +1,1 @@
+Artículo primero.- Lo dispuesto en esta ley regirá respecto de los derivados y opciones que se celebren, o sean objeto de modificaciones, a contar del primero de enero del año siguiente al de su publicación en el Diario Oficial.
