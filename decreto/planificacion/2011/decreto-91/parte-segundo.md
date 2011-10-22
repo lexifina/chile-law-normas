@@ -1,0 +1,1 @@
+Segundo: En todo lo no modificado por el presente decreto permanece vigente el decreto supremo Nº 29, de 2011, del Ministerio de Planificación, y sus modificaciones, que aprueba el reglamento que establece las normas para la implementación del Programa "Bonificación al Ingreso Ético Familiar".
