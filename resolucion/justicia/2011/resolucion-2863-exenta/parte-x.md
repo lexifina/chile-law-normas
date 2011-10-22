@@ -1,0 +1,10 @@
+1. Fíjase el estacionamiento de los vehículos de dotación de la Secretaría y Administración General del Ministerio de Justicia, que a continuación se indican, en el Estacionamiento Plaza de la Ciudadanía, ubicado en el Subsuelo de la plaza del mismo nombre, a cargo de la Empresa Sociedad Concesionaria Plaza de la Ciudadanía:
+2. Autorízase en forma excepcional a los conductores, funcionarios de Gendarmería de Chile, con desempeño en esta Subsecretaría de Justicia, para que una vez finalizada su jornada de trabajo, de lunes a viernes, procedan a estacionar los vehículos singularizados en sus domicilios particulares:
+A) Richad Alex Loyola Henríquez, RUN 10.207.126-3, Sub Oficial, Grado 10, Planta, Gendarmería de Chile. Destinado a Conductor del Ministro de Justicia.
+B) Jaime Jonathan Bustos Canales, RUN 13.791.882-K, Cabo 2º, Grado 18, Planta, Gendarmería de Chile. Destinado a Conductor de la Subsecretaria de Justicia.
+C) Héctor Mauricio Garcés Rivera, RUN 10.892.838-7, Sargento 2º, Grado 14, Planta, Gendarmería de Chile. Destinado a Escolta y 1º Conductor Subrogante del Ministro de Justicia.
+D) Mauricio Alejandro Ilufí Gallardo, RUN 15.961.620-7, Cabo, Grado 20, Planta, Gendarmería de Chile. Destinado a Escolta y Conductor Subrogante de la Subsecretaria de Justicia.
+E) Aldo Ariel Casanova Monti, RUN 15.380.055-3, Cabo 2º, Grado 18, Planta, Gendarmería de Chile. Destinado a Escolta y 2º Conductor Subrogante del Ministro de Justicia.
+F) Jorge Antonio Melillán Castillo, RUN 13.079.339-8, Cabo 1º, Grado 16, Planta Gendarmería de Chile. Destinado a Conductor Departamento Administrativo y Subrogante automóvil Escolta del Ministro de Justicia.
+3. Establécese que los funcionarios antes individualizados serán responsables de dejar constancia de las entradas y salidas, así como de toda otra circunstancia, en la respectiva bitácora.
+4. Déjanse sin efecto, a contar de esta fecha, la resolución exenta Nº 2.973, de 14 de diciembre de 2010, de la Subsecretaría de Justicia , que fija estacionamientos de vehículos del Ministerio de Justicia.
