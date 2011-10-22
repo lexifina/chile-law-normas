@@ -1,0 +1,2 @@
+Artículo 7º bis.- El componente base anual a que se refiere la letra b) del artículo 5º ascenderá, por cada integrante de la familia beneficiaria del artículo 4º, a la suma de $10.000.- (diez mil pesos) y se pagará, por una sola vez, en el período que media entre el 1º de noviembre de 2011 y el 31 de mayo de 2012.
+Las familias que durante el año 2011 hayan dejado de formar parte del Programa Bonificación al Ingreso Ético Familiar, tendrán también derecho a este componente.
