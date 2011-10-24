@@ -1,0 +1,8 @@
+REGLAMENTA LOS CRÉDITOS UNIVERSALES DEL ARTÍCULO 7º DE LA LEY Nº 20.448
+Núm. 1.512.- Santiago, 14 de diciembre de 2010.- Vistos: el artículo 32 Nº 6 de la Constitución Política de la República de Chile; el artículo 7º de la ley Nº 20.448; los oficios Nº 19.918, de la Superintendencia de Valores y Seguros; Nº 3.010, de la Superintendencia de Bancos e Instituciones Financieras, y Nº 61.857, de la Superintendencia de Seguridad Social; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la demás normativa aplicable.
+Considerando:
+1.- Que el artículo 7º de la ley Nº 20.448, publicada el 13 de agosto de 2010, dispone que un reglamento precisará las materias que indica en relación con los créditos universales;
+2.- Que de acuerdo con lo indicado en el artículo 7º de la ley Nº 20.448, el Ministerio de Hacienda consultó a la Superintendencia de Bancos e Instituciones Financieras, la Superintendencia de Valores y Seguros y la Superintendencia de Seguridad acerca del reglamento a dictar, quienes respondieron a través de los oficios indicados en los Vistos;
+3.- Que, finalmente, el ejercicio de la potestad reglamentaria de ejecución implica dictar las disposiciones que se consideren necesarias para la plena aplicación de las leyes, potestad que se ejerce complementando las materias que han sido expresamente remitidas a un reglamento por la ley, y colaborando para que todas sus disposiciones sean coherentes y razonables entre sí, en un mismo acto administrativo para facilitar su comprensión.
+Decreto:
+Apruébase el siguiente reglamento de los créditos universales establecidos en el artículo 7º de la ley Nº 20.448 :
