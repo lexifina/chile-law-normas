@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 2.102 (V. y U.), de 2011 , en el sentido de reemplazar en el cuadro de proyectos pre-seleccionados inserto en su Resuelvo 3, la fila correspondiente al proyecto de la Región Metropolitana "Condominio Jardines de Quinta Normal" por la siguiente:
