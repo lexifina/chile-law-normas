@@ -1,0 +1,1 @@
+Artículo único.- Modifícase el decreto supremo Nº 42, de 2011, del Ministerio de Energía , que Crea Comisión Asesora Ministerial para el Desarrollo Eléctrico, en el sentido de reemplazar en el artículo 3º la expresión "30 de septiembre de 2011", por "30 de octubre de 2011".
