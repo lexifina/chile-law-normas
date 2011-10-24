@@ -1,0 +1,3 @@
+1. Reemplázase en el cuadro de proyectos seleccionados con Calificación Definitiva, inserto en el Resuelvo 1 de la resolución exenta Nº 1.169 (V. y U.), de 2011 , en la fila del proyecto "Comité de Vivienda Los Claveles de Trehuaco" de la comuna de Trehuaco, Región del Biobío, los guarismos "0" por "680" y "7.020" por "7.700" y en la fila correspondiente a Totales los guarismos "16.179" por "16.859" y "199.389" por "200.069".
+2. Reemplázase en el Resuelvo 3 el guarismo "200.454" por "201.134".
+3. Establécese que la resolución exenta Nº 1.169 (V. y U.), de 2011, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
