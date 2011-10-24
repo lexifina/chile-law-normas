@@ -1,0 +1,3 @@
+AUTORIZA A CENTRO COOPERADOR DE CIEGOS Y SORDOS MUDOS TALCA PARA REALIZAR COLECTA PÚBLICA
+Núm. 674 exenta.- Talca, 8 de agosto de 2011.- Vistos: Art. 111 de la Constitución Política de la República; DFL Nº 1-19.175/92, Ministerio del Interior de 2005, texto refundido, coordinado y sistematizado de la Ley Orgánica Constitucional Nº 19.175 sobre Gobierno y Administración Regional; DFL Nº 1/19.653 de 2001, texto refundido, coordinado y sistematizado de Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, ley 18.575; decreto supremo 955, de 1974 modificado; decreto supremo 969 de 1975; lo solicitado por Centro Cooperador de Ciegos y Sordos Mudos Talca; resolución 1.600/08 Contraloría General de la República.
+Resuelvo:
