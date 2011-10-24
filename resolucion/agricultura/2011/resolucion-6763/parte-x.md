@@ -1,0 +1,1 @@
+1.- Prohíbese el registro, fabricación, importación, distribución, venta, tenencia y uso de anabólicos, con fines productivos, en aves de corral, ovinos, caprinos y porcinos destinados al consumo humano.
