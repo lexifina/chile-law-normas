@@ -1,0 +1,2 @@
+1. Reemplázase en el cuadro de proyectos seleccionados con calificación definitiva, inserto en el Resuelvo 1 de la resolución exenta Nº 1.721 (V. y U.), de 2011 , a don Juan Omar Sandoval Domínguez, RUT 6.165.372-4 por doña Nancy del Carmen Larenas Cisternas, RUT 6.606.736-K.
+2. En todo lo no modificado por el presente acto administrativo, rige plenamente la resolución exenta Nº 1.721 (V. y U.), de 2011.
