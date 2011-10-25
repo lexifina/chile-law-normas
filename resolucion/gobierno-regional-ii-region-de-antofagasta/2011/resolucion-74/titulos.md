@@ -1,0 +1,2 @@
+2.- Declárase que el documento que se aprueba por la presente resolución es del siguiente tenor:
+REGLAMENTO REGIONAL GOBIERNO REGIONAL DE ANTOFAGASTA SUBVENCIONES SEGURIDAD CIUDADANA FONDO NACIONAL DE DESARROLLO REGIONAL
