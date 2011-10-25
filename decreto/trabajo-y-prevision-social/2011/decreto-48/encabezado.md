@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON ALEJANDRO RODRIGO REYES SCHWARTZ AL CARGO DE SEREMI DEL TRABAJO Y PREVISIÓN SOCIAL DE LA VIII REGIÓN DEL BIOBÍO
+Núm. 48.- Santiago, 24 de mayo de 2011.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en los artículos 146 y siguientes del decreto con fuerza de ley número 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, aprobatoria del Estatuto Administrativo; el decreto supremo Nº 92, de 2010 , que nombra al Secretario Regional Ministerial del Trabajo y Previsión Social en la VIII Región del Biobío, y la renuncia voluntaria presentada por don Alejandro Rodrigo Reyes Schwartz,
+Decreto:
