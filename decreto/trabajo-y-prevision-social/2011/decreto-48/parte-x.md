@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 7 de mayo de 2011, la renuncia voluntaria presentada por don Alejandro Rodrigo Reyes Schwartz, cédula de identidad Nº 14.244.786-K, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la VIII Región del Biobío, Grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que don Alejandro Rodrigo Reyes Schwartz no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
