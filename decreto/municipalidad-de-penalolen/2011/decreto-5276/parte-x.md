@@ -1,0 +1,4 @@
+1.- Apruébese el requerimiento formulado por la ciudadanía de Peñalolén para realizar un plebiscito que someta a votación la modificación al Plan Regulador Comunal. Habiéndose aprobado por el H. Concejo Municipal, con fecha 1 de septiembre de 2011, la realización de un plebiscito comunal sobre la misma materia para el día 11 de diciembre de 2011, manténgase la convocatoria y el llamado a plebiscito en los términos aprobados por el referido Concejo, esto es, someter a votación de los ciudadanos la siguiente pregunta:
+"Aprueba la propuesta de modificación del Plan Regulador Comunal de Peñalolén".
+2.- Ratifíquese la convocatoria a plebiscito aprobada mediante decreto alcaldicio Nº 1.300/4.408, de 1 de septiembre de 2011, publicada en el Diario Oficial del 8 de septiembre de 2011 .
+3.- Publíquese el presente decreto en el Diario Oficial y en un periódico de los de mayor circulación comunal.
