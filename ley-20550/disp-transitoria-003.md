@@ -1,0 +1,1 @@
+Artículo tercero.- Los incrementos en la Subvención Escolar Preferencial y los aportes adicionales contemplados en esta ley regirán a contar del día primero del mes siguiente a la fecha de su publicación.
