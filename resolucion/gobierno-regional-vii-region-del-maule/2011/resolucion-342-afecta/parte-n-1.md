@@ -1,0 +1,1 @@
+1.- Invalídanse las resoluciones afectas N° 188, de fecha 4 de mayo de 2011, y N° 46, de fecha 9 de febrero de 2009, ambas de Intendente Regional del Maule y se reemplazan por la presente resolución afecta que promulga el Plan Regulador Comunal de Talca;
