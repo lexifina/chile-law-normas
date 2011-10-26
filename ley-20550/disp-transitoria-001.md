@@ -1,0 +1,1 @@
+Artículo primero.- En caso de contradicción entre las disposiciones de la ley N° 20.248 y sus modificaciones con lo establecido en los respectivos Convenios de Igualdad de Oportunidades y Excelencia Educativa, primarán las disposiciones de la mencionada ley. Con todo, dichos convenios deberán adecuarse a las disposiciones de esta ley antes del inicio del año escolar 2014.
