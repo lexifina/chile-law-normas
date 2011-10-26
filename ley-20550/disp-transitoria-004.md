@@ -1,0 +1,1 @@
+Artículo cuarto.- Facúltase al Presidente de la República para dictar un decreto con fuerza de ley que contenga el texto refundido, coordinado y sistematizado de las leyes N° 20.248 , N° 20.501 y N° 20.529 .".
