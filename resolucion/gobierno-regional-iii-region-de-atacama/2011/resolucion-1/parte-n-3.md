@@ -1,0 +1,1 @@
+3.- Archívense los planos y la ordenanza correspondiente en el Conservador de Bienes Raíces de Diego de Almagro, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional del Ministerio de Vivienda y Urbanismo de la Región de Atacama y en la Municipalidad de Diego de Almagro.

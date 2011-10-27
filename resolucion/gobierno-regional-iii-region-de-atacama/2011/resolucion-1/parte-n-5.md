@@ -1,0 +1,1 @@
+5.- Impútense los gastos derivados de la publicación y otros que se originen a consecuencia de lo mismo al Subtítulo 31, Ítem 03, Programa de Difusión de Instrumentos de Planificación Territorial, de la Ley de Presupuesto Vigente. Código BIP 30081594.
