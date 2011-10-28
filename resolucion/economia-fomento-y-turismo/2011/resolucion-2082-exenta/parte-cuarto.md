@@ -1,0 +1,1 @@
+Artículo cuarto: Los titulares de los centros de cultivo que no den cumplimiento a los períodos de descanso fijados en el artículo primero precedente serán sancionados de conformidad con lo dispuesto en el artículo 118 ter de la Ley General de Pesca y Acuicultura.
