@@ -1,0 +1,1 @@
+Artículo segundo: Los períodos de descanso de las demás agrupaciones de concesiones de la XII Región de Magallanes y la Antártica Chilena incluidas en la resolución exenta Nº 2.238, de 2011, de la Subsecretaría de Pesca, se establecerán cuando existan centros operativos en ellas.
