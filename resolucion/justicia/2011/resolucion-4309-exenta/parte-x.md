@@ -1,0 +1,2 @@
+1.- Delégase, a contar de esta fecha, en los Directores Regionales de la V, VI, VII y VIII regiones del Servicio de Registro Civil e Identificación, bajo la fórmula "Por orden del Director Nacional" la facultad de adquirir bienes inmuebles, conforme al presupuesto público vigente.
+2.- Notifíquese lo resuelto en el numerando anterior a los Directores Regionales del Servicio de Registro Civil e Identificación de las regiones V, VI, VII y VIII.
