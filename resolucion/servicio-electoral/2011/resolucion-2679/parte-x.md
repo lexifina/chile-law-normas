@@ -1,0 +1,2 @@
+1. Determínase el funcionamiento de 1 colegio escrutador para el Plebiscito Comunal de San Fabián, que se realizará el 18 de diciembre de 2011, el que tendrá la sede y escrutará las mesas receptoras de sufragios que se señalan en anexo adjunto como parte integrante de esta resolución.
+2. Corresponderá a la Junta Electoral de San Carlos señalar el local en que deberá funcionar el Colegio Escrutador determinado.
