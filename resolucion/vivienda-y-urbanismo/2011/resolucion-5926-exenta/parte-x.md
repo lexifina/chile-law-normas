@@ -1,0 +1,3 @@
+1º. Suscríbase la correspondiente escritura pública donde se pacte, de común acuerdo, el monto a pagar como indemnización, el indicado en la letra h) de la presente resolución. Lo anterior, en conformidad al DL 2.186 de 1978 y previa dictación del acto expropiatorio correspondiente.
+2º. Autorízase a la Empresa Orizon S.A. para el retiro, venta y remate de los bienes, materiales y equipos que existen en el terreno en un plazo de 75 días a contar de la fecha de la presente resolución.
+3º. Impútese el gasto que irrogue el cumplimiento de la presente resolución, al ítem 29.01 "Adquisición de Activos no financieros - Terrenos" del presupuesto vigente de la Institución.
