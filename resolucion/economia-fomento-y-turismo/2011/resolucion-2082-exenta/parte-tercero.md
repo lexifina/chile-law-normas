@@ -1,0 +1,1 @@
+Artículo tercero: De acuerdo a lo dispuesto en el artículo 47 bis letra m) del DS 319, citado en Vistos, los centros de acopio ubicados en las agrupaciones de concesiones deberán cumplir un período de descanso de 30 días corridos antes del término del período de descanso fijado para la respectiva agrupación.
