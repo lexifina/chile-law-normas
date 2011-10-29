@@ -1,4 +1,0 @@
-MODIFICA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DEL FONDO NACIONAL DE SALUD AFECTO A LA LEY 18.834, ESTATUTO ADMINISTRATIVO
-Núm. 122.- Santiago, 10 de mayo de 2005.- Vistos: lo dispuesto en el artículo 47 del decreto con fuerza de ley Nº1, de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo dispuesto en los artículos 32 y siguientes de la ley Nº18.834, Estatuto Administrativo; en el decreto supremo Nº192, de 2002, del Ministerio de Salud, y las facultades que me confiere el artículo 32 Nº8 de la Constitución Política de la República.
-Decreto:
-Apruébase la siguiente modificación al Reglamento Especial de Calificaciones del Personal del Fondo Nacional de Salud afecto a la ley Nº18.834, Estatuto Administrativo:

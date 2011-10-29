@@ -1,1 +1,0 @@
-Artículo transitorio. El primer período calificatorio que se evaluará de acuerdo a las normas que se modifican por el presente decreto incluirá los meses de septiembre y octubre que le precedan, debiendo incorporarse, además, en el informe de desempeño de que trata el artículo 6 del decreto supremo Nº192, de 2002, del Ministerio de Salud.
