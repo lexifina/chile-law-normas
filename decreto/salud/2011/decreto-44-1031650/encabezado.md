@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON GUILLERMO HARTWIG JACOB AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO CENTRAL
+Núm. 44.- Santiago, 14 de septiembre de 2011.- Visto: La renuncia voluntaria presentada por el Sr. Guillermo Hartwig Jacob al cargo de Director del Servicio de Salud Metropolitano Central que sirve en calidad de titular; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; y teniendo presente las facultades que me confiere el artículo 32 Nº 10, de la Constitución Política de la República de Chile,
+Decreto:
