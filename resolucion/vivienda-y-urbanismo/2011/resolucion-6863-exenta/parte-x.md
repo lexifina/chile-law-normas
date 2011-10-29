@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 2.746 (V. y U.), de 2011 , en el sentido de agregar el siguiente inciso al resuelvo 5º de la misma, en su actual redacción, resultante de las modificaciones introducidas por resoluciones exentas Nºs. 4.089 y 4.791, ambas de V. y U., de 2011:
+"Si luego de efectuada la selección quedaren subsidios disponibles en una o más comunas, el Director del Serviu respectivo, mediante resolución fundada, podrá disponer que éstos se asignen a otra comuna o comunas de la respectiva Región".
