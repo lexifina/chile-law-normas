@@ -1,0 +1,6 @@
+1. Nómbrase, a contar del día 29 de agosto de 2011, a don Georgy Louis Schubert Studer, RUN Nº 11.687.146-7, en el cargo de Defensor Nacional de la Defensoría Penal Pública, grado 1 de la EUS de ese Servicio.
+2. En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de tres años contados desde la fecha señalada en el numeral 1 anterior, sin perjuicio de la facultad de renovar o poner término al período de nombramiento, en conformidad a lo previsto en la citada norma.
+3. El señor Schubert Studer tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Asimismo, tendrá derecho a una asignación de Alta Dirección Pública, en conformidad a lo dispuesto en el artículo sexagésimo quinto de la ley Nº 19.882, cuyo porcentaje ha sido fijado en 1%, conforme así se indica en el decreto supremo Nº 541, de 17 de abril de 2008, del Ministerio de Hacienda, cuya toma de razón por la Contraloría General de la República tuvo lugar el día 24 de junio de 2008.
+4. Por razones impostergables de buen servicio, el señor Schubert Studer deberá asumir sus funciones en la fecha señalada en el numeral 1, sin esperar la total tramitación del presente decreto.
+5. Impútese el gasto que demande este nombramiento a la siguiente asignación:
+10-09-01-21-01-001.
