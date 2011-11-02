@@ -1,0 +1,10 @@
+1.- Fíjanse los Precios de Referencia de los siguientes Combustibles derivados del Petróleo:
+.
+De acuerdo a lo establecido en el artículo 2° de la Ley N° 20.493, el valor de los parámetros "n", "m" y "s" corresponderán para Gasolina Automotriz, Petróleo Diesel y Gas Licuado de Petróleo de Consumo Vehicular, a 30 semanas, 6 meses y 30 semanas.
+2.- Los precios establecidos en el numeral precedente entrarán en vigencia el día jueves 03 de noviembre de 2011.
+3.- En virtud de los artículos 2° y 3° de la ley N° 20.493, determínanse los siguientes Componentes Variables de los impuestos específicos establecidos en la Ley N° 18.502:
+.
+4.- Los componentes variables establecidos en el numeral precedente entrarán en vigencia el día jueves 03 de noviembre de 2011.
+5.- De conformidad con lo señalado en los numerales anteriores, determínanse las tasas de los Impuestos Específicos a los Combustibles establecidos en la ley N° 18.502, los cuales serán iguales a su componente base, considerando además el componente variable que puede ser sumado o restado según lo previsto en el artículo 3° de la ley N° 20.493.
+Para la semana que comienza el día jueves 03 de noviembre de 2011, determínanse las referidas tasas en los siguientes valores:
+.
