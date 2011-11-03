@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Por orden de la Sra. Secretaria Regional Ministerial de Salud de la Región de Los Lagos, Cristian Araneda González, Jefe Oficina Provincial Chiloé, Secretaría Regional Ministerial de Salud Región de Los Lagos.
