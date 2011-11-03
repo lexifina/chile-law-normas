@@ -1,0 +1,1 @@
+Anótese y comuníquese.- Por orden de la Sra. Secretaria Regional Ministerial de Salud de la Región de Los Lagos, Ana Marcela Cárdenas Bohle, Jefa Departamento de Salud Ambiental (S), Secretaría Regional Ministerial de Salud, Región de Los Lagos.
