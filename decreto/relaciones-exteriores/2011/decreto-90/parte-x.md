@@ -1,0 +1,5 @@
+1.- Renuévase la designación de don José Santos Retamales Espinoza, cédula nacional de identidad Nº 5.651.242-K, ingeniero civil químico, en el cargo de Director Nacional del Instituto Antártico Chileno, que corresponde al Primer Nivel Jerárquico, Planta Directiva, Grado 2º de la Escala Única de Sueldos y con un 61% de asignación de Alta Dirección Pública, por un período de tres años, a contar del 11 de agosto de 2011.
+2.- Déjase constancia que esta designación corresponde a la primera renovación del nombramiento que contiene el decreto supremo Nº 191, de 11 de agosto de 2008, del Ministerio de Relaciones Exteriores.
+3.- Establécese que por razones de imprescindible necesidad del Servicio, el señor Retamales Espinoza deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+4.- El señor Retamales Espinoza conservará la propiedad de su cargo de Profesor Asociado, a jornada completa, en la Universidad de Magallanes.
+5.- Impútese el gasto que demande este decreto a la Partida 06.04.001, Subtítulo 21.01 "Gastos en Personal", del Presupuesto del Instituto Antártico Chileno.
