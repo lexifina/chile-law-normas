@@ -1,0 +1,3 @@
+1.- Modífiquese el decreto Nº 82, de fecha 19 de abril de 2010, de la Subsecretaría del Trabajo , en el sentido de corregir el número de cédula de identidad de don Gustavo Alejandro Alfaro Jarpa, siendo el correcto el número 10.987.125-7.
+2.- Acéptase, a contar del día 8 de agosto de 2011, la renuncia voluntaria presentada por don Gustavo Alejandro Alfaro Jarpa, cédula de identidad Nº 10.987.125-7, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la XIII Región Metropolitana, Grado 4º de la EUS, de la Subsecretaría del Trabajo.
+3.- Déjase establecido que don Gustavo Alejandro Alfaro Jarpa no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
