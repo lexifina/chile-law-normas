@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 82, DE 2010, Y ACEPTA RENUNCIA VOLUNTARIA DE DON GUSTAVO ALEJANDRO ALFARO JARPA AL CARGO DE SEREMI DEL TRABAJO Y PREVISIÓN SOCIAL DE LA XIII REGIÓN METROPOLITANA
+Núm. 72.- Santiago, 22 de agosto de 2011.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en los artículos 146 y siguientes del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, aprobatoria del Estatuto Administrativo; el decreto supremo Nº 82, de 2010, que nombra al Secretario Regional Ministerial del Trabajo y Previsión Social en la XIII Región Metropolitana, y la renuncia voluntaria presentada por don Gustavo Alejandro Alfaro Jarpa,
+Decreto:
