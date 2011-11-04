@@ -1,0 +1,3 @@
+1.- Modifícase decreto exento (V. y U.) Nº906, de 2010 .
+2.- Establécese que durante la ausencia o impedimento del Director/a SERVIU Región de Valparaíso, dicho cargo será subrogado en primer lugar por el Jefe del Departamento Jurídico, en segundo lugar por el Jefe del Departamento Administración y Finanzas, y en tercer lugar por el Jefe Departamento Técnico, todos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho SERVIU.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
