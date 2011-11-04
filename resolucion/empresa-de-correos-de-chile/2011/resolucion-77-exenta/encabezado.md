@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 21 EXENTA, DE 2002
+Núm. 77 exenta.- Santiago, 24 de octubre de 2011.- Vistos y considerando: El decreto con fuerza de ley Nº 10, de 1981 del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; la necesidad de adecuar sus servicios a los requerimientos del mercado; la resolución Nº 1.600 de 2008 de la Contraloría General de la República; y en uso de las facultades que me confiere la resolución Nº 1 de 2002, la resolución exenta Nº 57 de 2011 y la resolución exenta Nº 67 de 2011, todas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución
