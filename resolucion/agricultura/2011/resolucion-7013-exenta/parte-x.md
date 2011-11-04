@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 4.832, de 2011 , que Prohíbe la Aplicación de Anabólicos con Fines Productivos en la Región de Aysén, con excepción que indica, en el sentido de eliminar el literal c) del resuelvo único.
