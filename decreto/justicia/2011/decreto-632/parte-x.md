@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Centro de Padres y Apoderados Liceo Comercial A Nº56 Insuco Diego Portales", cuya personalidad jurídica fue concedida por decreto Nº 1.379, de 29 de noviembre de 1989, del Ministerio de Justicia .
+2.- Pasen los bienes de la entidad denominada "Centro de Padres y Apoderados Liceo Comercial A Nº56 Insuco Diego Portales", al Ministerio de Educación Pública, de acuerdo a lo dispuesto en el artículo quincuagésimo segundo de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
