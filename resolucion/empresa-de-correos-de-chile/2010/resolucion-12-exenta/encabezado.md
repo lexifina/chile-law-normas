@@ -1,3 +1,0 @@
-FORMALIZA FIJACIÓN DE TARIFAS POSTALES QUE INDICA
-Núm. 12 exenta.- Santiago, 18 de enero de 2010.- Vistos: El DFL Nº10, de 1981 y el decreto supremo Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 115/2009, del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Vigésima Cuarta Ordinaria, del 28 de diciembre de 2009; la resolución; Nº 1.600/2008 de la Contraloría General de la República; y en uso de las facultades que me confieren la resolución Nº 1 del 2002, y la resolución exenta Nº 15 del 2006, ambas de la Empresa de Correos de Chile, dicto lo siguiente:
-Resolución:
