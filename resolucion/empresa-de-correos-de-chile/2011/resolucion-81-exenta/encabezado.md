@@ -1,0 +1,3 @@
+FIJA TARIFAS POSTALES PARA LOS SERVICIOS ADICIONALES QUE INDICA
+Núm. 81 exenta.- Santiago, 2 de noviembre de 2011.- Vistos y Considerando: El D.F.L. Nº 10 de 1981 y el artículo 5º del decreto Nº 642 de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el acuerdo Nº 90/2011 del Directorio de la Empresa de Correos de Chile, adoptado en la Sesión Décimo Novena Ordinaria de fecha 24 de octubre de 2011; la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y en uso de las facultades que me confiere la resolución Nº 1 de 2002 y la resolución exenta Nº 67 de 2011, ambas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
