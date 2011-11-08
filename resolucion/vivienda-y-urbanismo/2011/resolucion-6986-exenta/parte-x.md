@@ -1,0 +1,3 @@
+1. Sustitúyese el cuadro inserto en el Resuelvo 2º de la resolución exenta Nº 5.709 (V. y U.), de 2011 , por el siguiente:
+2. Sustitúyese el cuadro inserto en el Resuelvo 3º de la resolución exenta Nº 5.709 (V. y U.), de 2011, por el siguiente:
+3. Publíquese en un periódico de circulación regional en la Región de Los Lagos, un aviso que indique el lugar y fecha en que serán publicadas las nuevas nóminas de los postulantes seleccionados y los respectivos proyectos, conforme al número 3º de esta resolución, las que deberán contener, a lo menos, la comuna, el Título del cual se trate, el nombre de cada postulante, con su respectiva Cédula Nacional de Identidad, y el puntaje obtenido por el grupo o persona.
