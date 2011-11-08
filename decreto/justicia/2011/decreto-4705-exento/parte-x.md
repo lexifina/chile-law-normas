@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional San Alberto Hurtado de Huechuraba", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de enero y 27 de julio, ambas de 2011, otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
