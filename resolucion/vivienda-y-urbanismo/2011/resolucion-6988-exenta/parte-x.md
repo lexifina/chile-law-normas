@@ -1,0 +1,2 @@
+1. Reemplácense el cuadro "Valores Límites de Repavimentación" y la nota explicativa (1), insertos en la letra i) del inciso primero del número 3º, por lo siguiente:
+(1) El valor límite de los pavimentos y/o repavimentos en piedra canteada para la comuna Camarones es $35.000/m². Para las comunas de Putre y Gral. Lagos, los valores límites de los pavimentos y/o repavimentos en pasajes y en calle en adocretos es $36.000/m² y en adoquín de piedra canteada es $40.000/m². Para la comuna de Arica, el valor límite de aceras es $8.500/m².
