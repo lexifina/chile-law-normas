@@ -1,0 +1,1 @@
+Exclúyase a don Mauricio Andrés Valenzuela del Río, RUN Nº 10.509.798-0, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 1.070, de 2002, del Ministerio de Justicia .
