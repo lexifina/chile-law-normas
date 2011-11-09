@@ -1,0 +1,1 @@
+Artículo primero: Créase un Programa Especial de Becas de Capacitación y Perfeccionamiento, para el personal señalado en el artículo 5º de la ley Nº 19.378 -que aprueba el Estatuto de Atención Primaria de Salud Municipal- que se desempeñe en los establecimientos indicados en el artículo 2º de dicho cuerpo legal.
