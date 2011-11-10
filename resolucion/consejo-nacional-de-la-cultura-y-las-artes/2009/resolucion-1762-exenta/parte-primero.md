@@ -1,2 +1,0 @@
-Artículo primero: La presente norma general de participación ciudadana del Consejo Nacional de la Cultura y las Artes regula la forma en que las personas participarán en el desarrollo de las políticas públicas que son de su interés y competencia.
-Los mecanismos de participación ciudadana constituyen procesos de corresponsabilidad conformados por un número variable de etapas que obedecen a definiciones públicas respecto de sus objetivos, requisitos de participación, procedimientos de trabajo y periodicidad de funcionamiento.
