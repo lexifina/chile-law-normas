@@ -1,0 +1,1 @@
+Certifícase la extinción de las concesiones de radiodifusión sonora en frecuencia modulada, por renuncia de su titular, Corporación de Radio Valparaíso Limitada, RUT Nº 81.640.900-4, de conformidad con lo dispuesto en el artículo 23º de la ley, que se indican a continuación:
