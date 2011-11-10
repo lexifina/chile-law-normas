@@ -1,8 +1,0 @@
-CREA SISTEMA NACIONAL DE INSCRIPCION DE ESTABLECIMIENTOS EXPORTADORES DE PRODUCTOS PECUARIOS, ESTABLECE CONDICIONES PARA SER INSCRITOS COMO TAL Y DELEGA FACULTADES QUE INDICA
-Núm. 2.561 exenta.- Santiago, 11 de septiembre de 2003.- Vistos: Lo dispuesto en la ley Nº 18.755, modificada por la ley Nº 19.283, Orgánica del Servicio Agrícola y Ganadero, y, Art. 3), letras a), b), f), h), i), k), m), n), o); Art. 7. letras a), d), f), k), l), m), n), ñ), o), r); Art. 8); Art. 9), letras, a), c), h), i).
-Considerando:
-1. Que, el Gobierno de Chile ha suscrito acuerdos bilaterales y multilaterales con organismos internacionales y países con los cuales se mantiene activo intercambio comercial, adquiriendo compromisos en el ámbito de la calidad e inocuidad de los alimentos,
-2. Que, la certificación de exportación de productos pecuarios se hace cada vez más compleja debido al incremento de las exigencias de los mercados de destino,
-3. Que, el Acuerdo Sanitario y Fitosanitario de la Organización Mundial de Comercio (OMC), establece que en el intercambio de productos, los países signatarios deben considerar el concepto de equivalencia, referido tanto a los sistemas de inspección como de producción,
-4. Que, le corresponde a este Servicio contribuir al desarrollo agropecuario del país, realizar las acciones pertinentes para certificar la aptitud para el consumo humano de productos agropecuarios destinados a la exportación; como también determinar las condiciones sanitarias, en el ámbito de la salud animal, para los mataderos y demás establecimientos que la ley o reglamento determinan,
-R e s u e l v o:
