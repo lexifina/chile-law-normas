@@ -1,0 +1,3 @@
+INSERTA NUEVA ESTACIÓN DE TRANSFERENCIA DE PRÁCTICOS EN EL ANEXO "A" DEL APÉNDICE Nº 1 DE LA RESOLUCIÓN QUE FIJA LOS LÍMITES DE PUERTO, ZONA DE ESPERA DE PRÁCTICOS, ESTACIONES DE TRANSFERENCIA Y RUTAS DE ENTRADA Y SALIDA DE PUERTO
+Núm. 12.100/29 VRS exenta.- Valparaíso, 12 de julio de 2011.- Visto: Lo dispuesto en los artículos 5º, 29º, 30º, 34º, 35º y siguientes de la Ley de Navegación, aprobada por DL Nº 2.222, del 21 de mayo de 1978; la resolución DGTM y MM ordinaria exenta Nº 12.100/47, del 1 de septiembre de 2009, y en el ejercicio de las atribuciones que me confieren los artículos Nº 47º y 48º, del Reglamento de Practicaje y Pilotaje, aprobado por DS (M) Nº 397, del 8 de mayo de 1985,
+Resuelvo:
