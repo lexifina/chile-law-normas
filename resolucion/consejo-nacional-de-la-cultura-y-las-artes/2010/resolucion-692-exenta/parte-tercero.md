@@ -1,1 +1,0 @@
-Artículo tercero: Los actos administrativos que se dicten en virtud de la delegación de la presente resolución, deberán ser suscritos bajo la fórmula "Por orden del (la) Jefe(a) Superior del Servicio".
