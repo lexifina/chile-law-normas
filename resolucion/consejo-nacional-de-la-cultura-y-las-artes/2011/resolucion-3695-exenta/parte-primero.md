@@ -1,0 +1,1 @@
+Artículo primero: La presente Norma regula las modalidades y formas específicas de Participación Ciudadana en el Consejo Nacional de la Cultura y las Artes, dejando sin efecto la anterior normativa sobre la materia, resolución exenta Nº 1.762, de 2009 .
