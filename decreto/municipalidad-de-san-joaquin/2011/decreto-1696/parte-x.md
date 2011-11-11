@@ -1,0 +1,3 @@
+1 - Apruébese la Enmienda al Plan Regulador Comunal de San Joaquín "Eliminación de exigencia de antejardín y modificación de coeficiente de ocupación de suelo para uso de equipamiento en zona Z.3, Población Lautaro", según lo acordado por el Honorable Concejo Municipal en Sesión Ordinaria Nº 104, de fecha 20.10.2011.
+2.- Remítase copia del presente decreto, de la memoria y del texto resolutivo, que son parte de esta modificación, al Conservador de Bienes Raíces, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y a la Secretaría Regional del Ministerio de Vivienda y Urbanismo.
+3.- Publíquese el certificado del acuerdo del Concejo Comunal que sanciona la Enmienda al Plan Regulador Comunal, junto con este decreto, en el Diario Oficial.
