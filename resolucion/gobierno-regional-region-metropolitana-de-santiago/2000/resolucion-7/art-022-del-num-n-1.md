@@ -200,6 +200,7 @@ General de Urbanismo y
 Construcciones.
 Densidad bruta mínima : 150 hab/há
 Densidad bruta máxima : 800 hab/há
+Porcentaje de ocupación de suelo para equipamiento de clase social y deportivo en el área correspondiente a la Población Lautaro: 85%
 ZONA Z-3.A. RESIDENCIAL CON DENSIFICACION Y TALLERES
 Condiciones de edificación y uso del suelo similares a la Zona Z-3, más los siguientes incentivos a la densificación:
 Porcentaje de ocupación
