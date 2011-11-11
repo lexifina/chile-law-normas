@@ -1,0 +1,3 @@
+"Artículo único.- Sustitúyese el inciso segundo del artículo 13 C de la ley Nº18.168, General de Telecomunicaciones , por el siguiente:
+"El concurso se resolverá asignándose la concesión o permiso al postulante cuyo proyecto, ajustándose cabalmente a las bases del concurso, ofrezca las mejores condiciones técnicas que asegure una óptima transmisión o excelente servicio. Si hubiere dos o más postulantes en igualdad de condiciones, se resolverá la asignación entre éstos, mediante licitación.".".
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
