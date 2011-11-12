@@ -8,6 +8,7 @@ Camel
 Derby
 Dunhill
 Gold Carlo
+Hilton
 Indy
 JL
 Kent
