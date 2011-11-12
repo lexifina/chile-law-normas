@@ -1,0 +1,3 @@
+1. Prorróguese en forma transitoria y provisional, en conformidad a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882, a contar del 1 de octubre de 2011, a doña María Teresa Marshall Infante, RUT 5.710.150-4, en el cargo de Secretaria General del Consejo de Rectores de las Universidades Chilenas, grado 4º EUR, hasta la provisión definitiva del cargo, y/o por el plazo máximo para enterar el año contemplado en el artículo antes citado.
+2. Señálese que la señora María Teresa Marshall Infante, por razones de continuidad y eficiencia del servicio, continuará en el ejercicio de sus funciones, sin esperar el total trámite del presente decreto.
+3. Impútense las remuneraciones correspondientes con cargo al 09 13 01 21 01 001.
