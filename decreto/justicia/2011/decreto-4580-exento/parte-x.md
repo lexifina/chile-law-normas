@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Chile se la Juega por Ti", que podrá usar también el nombre de "O.N.G. Chile se la Juega por Ti", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1.530, con fecha 20 de julio de 2011, en la Notaría de Santiago, de don Cosme Fernando Gomila Gática.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
