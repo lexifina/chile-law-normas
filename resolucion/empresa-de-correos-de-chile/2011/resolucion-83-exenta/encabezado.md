@@ -1,0 +1,3 @@
+IMPLEMENTA PLAN PILOTO SERVICIO QUE INDICA Y FIJA TARIFA
+Núm. 83 exenta.- Santiago, 9 de noviembre de 2011.- Vistos y considerando: El decreto con fuerza de ley Nº 10, de 1981, y el artículo 5º del decreto Nº 642, de 2004, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Telecomunicaciones; el Acuerdo Nº 93 adoptado en la Sesión Vigésima Ordinaria de 7 de noviembre de 2011 del Directorio de la Empresa de Correos de Chile; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y en uso de las facultades que me confiere la resolución Nº 1, de 2002, la resolución exenta Nº 57, de 2011 y la resolución exenta Nº 67, de 2011, todas de la Empresa de Correos de Chile, dicto la siguiente:
+Resolución:
