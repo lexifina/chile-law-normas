@@ -1,0 +1,4 @@
+OTORGA A COMPAÑÍA ELÉCTRICA DEL LITORAL S.A. CONCESIÓN DEFINITIVA DE SERVICIO PÚBLICO DE DISTRIBUCIÓN EN LA REGIÓN DE VALPARAÍSO
+Núm. 56.- Santiago, 12 de agosto de 2011.- Visto: Lo dispuesto en los artículos 11º y 29º del DFL Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el Texto Refundido, Coordinado y Sistematizado del DFL Nº 1, de 1982, del Ministerio de Minería, en adelante, Ley General de Servicios Eléctricos; en la ley Nº 18.410; en la ley Nº 20.402; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando: Lo informado por la Superintendencia de Electricidad y Combustibles en sus oficios Ord. Nº 12.748 / ACC 537943 / DOC 315007, de 19 noviembre de 2010, y Ord. Nº 2090 / ACC 566150 / DOC 336294, de 17 de marzo de 2011, los cuales pasan a formar parte del presente acto administrativo, de acuerdo a lo dispuesto en el artículo 41 de la ley Nº 19.880.
+Decreto:
