@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Protocolo de 1988 relativo al Convenio Internacional sobre Líneas de Carga de 1966, enmendado, adoptadas mediante la resolución MSC.270 (85), de 4 de diciembre de 2008; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
