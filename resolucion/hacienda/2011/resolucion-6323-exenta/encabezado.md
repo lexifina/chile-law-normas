@@ -1,0 +1,5 @@
+DECLARA MERCANCÍAS DE DESPACHO ESPECIAL Y MODIFICA COMPENDIO DE NORMAS ADUANERAS
+Núm. 6.323 exenta.- Valparaíso, 7 de noviembre de 2011.- Vistos: La situación planteada por la Aduana Metropolitana en orden a fijar un procedimiento para el retiro de "córneas" y "células madres" procedentes del extranjero, las que serán trasplantadas en nuestro país a diferentes pacientes;
+Considerando: La necesidad de establecer un procedimiento ágil y expedito a utilizar en el retiro de "córneas" y "células madres" que llegan del exterior, declaradas como "listas de encargos", por parte de las diferentes líneas aéreas extranjeras, las que serán utilizadas en trasplantes para diversos pacientes en hospitales y clínicas autorizadas por la autoridad sanitaria correspondiente.
+Teniendo presente: Lo dispuesto en el artículo 191 Nº 1, letra c) de la Ordenanza de Aduanas; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de Toma de Razón; los numerales 7º y 8º del artículo 4º del DFL Nº 329, de 1979, dicto la siguiente
+Resolución:
