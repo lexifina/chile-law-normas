@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina para el Establecimiento de un Nuevo Reglamento para los Comités de Integración, suscrito en Santiago, el 27 de enero de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
