@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Tempestad", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de abril de 2010 y 4 de julio de 2011, otorgadas ante el Notario Público de Valparaíso, don Ricardo Maure Gallardo.
