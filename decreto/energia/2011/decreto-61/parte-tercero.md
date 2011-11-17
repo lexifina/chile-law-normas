@@ -1,0 +1,1 @@
+Artículo tercero.- El presente decreto entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial, sin perjuicio que, conforme lo dispuesto en el inciso final del artículo 93º de la ley, los valores establecidos en él se entenderán vigentes a contar del 1 de enero de 2011.
