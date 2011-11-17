@@ -1,0 +1,1 @@
+Artículo único: Promúlganse los Anexos de Brunei Darussalam al Acuerdo Estratégico Transpacífico de Asociación Económica de 2005 relativos a los Capítulos 11 (Contratación Pública) y 12 (Comercio de Servicios), ratificados por los Estados Partes, en dicho instrumento internacional el 7 de octubre de 2010; cúmplanse y publíquense en la forma establecida en la ley Nº 18.158.
