@@ -1,0 +1,18 @@
+FIJA INSTALACIONES DEL SISTEMA DE TRANSMISIÓN TRONCAL, EL ÁREA DE INFLUENCIA COMÚN, EL VALOR ANUAL DE TRANSMISIÓN POR TRAMO Y SUS COMPONENTES CON SUS FÓRMULAS DE INDEXACIÓN PARA EL CUADRIENIO 2011-2014
+Núm. 61.- Santiago, 5 de septiembre de 2011.- Vistos:
+1. Lo dispuesto en el artículo 35 de la Constitución Política de la República;
+2. Lo dispuesto en el decreto ley Nº 2.224, de 1978, que crea la Comisión Nacional de Energía, en adelante e indistintamente la "Comisión";
+3. Lo dispuesto en la ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al DL 2.224, de 1978, y a otros cuerpos legales;
+4. Lo señalado en el decreto con fuerza de ley Nº 4, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1 del Ministerio de Minería, de 1982, Ley General de Servicios Eléctricos, en adelante e indistintamente la "ley", especialmente lo establecido en su artículo 92°;
+5. Lo dispuesto en los artículos 50º y 51º del decreto supremo Nº 48, de 2009, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el "Reglamento que fija el Procedimiento para la Realización del Estudio de Transmisión Troncal";
+6. La resolución exenta Nº 1.312, de 1 de diciembre de 2009, de la Comisión Nacional de Energía, que "Aprueba Bases Técnicas y Administrativas Definitivas para la realización del Estudio de Transmisión Troncal";
+7. Lo establecido en la resolución exenta Nº 194, de 19 de abril de 2011, de la Comisión Nacional de Energía, que "Aprueba el Informe Técnico para la determinación del valor anual y expansión de los Sistemas de Transmisión Troncal Cuadrienio 2011-2014", modificada por la resolución exenta Nº 232, de 5 de mayo de 2011, de la misma Comisión;
+8. El dictamen Nº 2-2011 emitido por el Panel de Expertos de la Ley General de Servicios Eléctricos, de fecha 5 de julio de 2011;
+9. Lo informado por la Comisión Nacional de Energía, mediante Of. Ord. Nº 301, de 16 de agosto de 2011, mediante el cual se remitieron al Ministerio de Energía el Informe Técnico basado en el Estudio de Transmisión Troncal y todos sus antecedentes, y el Dictamen del Panel de Expertos referido en el Visto precedente; y
+10. Lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, de acuerdo a lo previsto en el artículo 92º de la ley, el Ministerio de Energía, mediante decreto y sobre la base de los documentos y antecedentes aportados por la Comisión, debe fijar las instalaciones del sistema troncal y las demás materias señaladas en el artículo 91º del mismo cuerpo legal;
+2. Que, mediante el oficio Nº 301, citado en el Visto 9., la Comisión ha remitido al Ministerio de Energía el Informe Técnico con aquellas materias que le conciernen conforme a sus competencias, aportando además el Dictamen del Panel de Expertos Nº 2-2011, que dirimió las controversias suscitadas respecto del referido Informe Técnico basado en los resultados del Estudio de Transmisión Troncal, considerando todas las observaciones realizadas oportunamente por participantes, usuarios e instituciones interesadas debidamente registradas;
+3. Que se debe dar curso progresivo al proceso de fijación de las instalaciones que integran los sistemas de transmisión troncal, el área de influencia común, el valor anual de transmisión por tramo, la anualidad del valor de inversión del tramo y el costo anual de operación, mantenimiento y administración de las respectivas instalaciones; y
+4. Que, de acuerdo a lo expuesto, se han cumplido todas las etapas y actuaciones previstas en la ley para que este Ministerio dicte el decreto respectivo.
+Decreto:
