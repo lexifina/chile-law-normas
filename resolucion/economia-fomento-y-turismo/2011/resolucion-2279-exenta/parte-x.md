@@ -9,7 +9,7 @@ I) Área Puerto Natales: 83 embarcaciones, de acuerdo al siguiente listado:
 II) Área Punta Arenas: 59 embarcaciones, de acuerdo al siguiente listado:
 .
 Las capturas efectuadas por cada embarcación artesanal se imputarán a la cuota autorizada a la respectiva área en que se encuentre considerada dicha embarcación.
-3.- Las cuotas señaladas en el numeral 1º se imputarán a la cuota captura de Merluza del sur establecida para el área de aguas interiores, mediante decreto exento Nº 1.453, de 2010, del Ministerio de Economía, Fomento y Reconstrucción , asignada a la XII Región.
+3.- Las cuotas señaladas en el numeral 1º se imputarán a la cuota captura de Merluza del sur establecida para el área de aguas interiores, mediante decreto exento Nº 1.453, de 2010, del Ministerio de Economía, Fomento y Reconstrucción, asignada a la XII Región.
 4.- Para efectos de computar adecuadamente las capturas autorizadas, el Servicio Nacional de Pesca deberá dividir por el factor 0,9 las toneladas desembarcadas de Merluza del sur que se encuentren enteras evisceradas.
 Asimismo, para fines de determinar la materia prima de Merluza del sur en relación a sus productos derivados, se utilizarán los factores de conversión que establezca el Servicio Nacional de Pesca para estos efectos.
 5.- Las fracciones asignadas a cada área se someterán a las siguientes reglas:
