@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Multilateral Iberoamericano de Seguridad Social, adoptado en Santiago, el 10 de noviembre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
