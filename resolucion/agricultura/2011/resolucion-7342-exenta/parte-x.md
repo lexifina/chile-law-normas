@@ -1,0 +1,4 @@
+1. Apruébase la nueva versión del "Reglamento específico para la acreditación de terceros para la realización de labores en áreas bajo control oficial de Sirex Noctilio", el cual se entiende parte integrante de la presente resolución.
+2. Derógase la resolución exenta Nº 3.455, de 2006 , de este Servicio, que aprobó el "Reglamento específico para la acreditación de terceros para la realización de labores en áreas bajo control oficial de Sirex Noctilio", en su tercera versión.
+3. Los terceros con acreditación vigente, deberán ajustar su accionar de acuerdo al texto del reglamento aprobado por la presente resolución, con todas sus modificaciones, dentro de un plazo máximo de treinta (30) días corridos, a contar de la fecha de su publicación en el Diario Oficial.
+4. El texto de esta resolución como el del Instructivo, estarán a disposición de los usuarios en el sitio web del Servicio Agrícola y Ganadero (www.sag.cl).
