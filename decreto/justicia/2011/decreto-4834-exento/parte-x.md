@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Grupo Down 21 de Chile", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de junio de 2010 y 9 de mayo de 2011, ambas otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
