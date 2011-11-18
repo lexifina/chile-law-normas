@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Addendum Nº 1 al Convenio de Financiación Específico entre el Gobierno de Chile y la Comunidad Europea relativo al Proyecto: "Apoyo a la Evaluación Ambiental Estratégica en Chile", suscrito el 16 de marzo y 13 de junio de 2011, en Bruselas y Santiago, respectivamente; cúmplase y publíquese en la forma establecida en la ley 18.158.
