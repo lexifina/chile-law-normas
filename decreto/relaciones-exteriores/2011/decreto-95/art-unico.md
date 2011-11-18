@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina para la Apertura del "Paso de Las Leñas", adoptado en Santiago por Cambio de Notas fechadas el 17 de mayo de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
