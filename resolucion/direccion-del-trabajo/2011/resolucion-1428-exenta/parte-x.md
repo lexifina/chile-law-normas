@@ -1,0 +1,1 @@
+Apruébase el Convenio de Colaboración entre la Dirección del Trabajo y la Superintendencia de Seguridad Social, suscrito con fecha 5 de septiembre de 2011, cuyo texto se adjunta a la presente resolución exenta y se entiende formar parte de la misma.
