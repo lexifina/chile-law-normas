@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Mujeres al Servicio de América", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de mayo de 2009, 28 de abril de 2010, Repertorios Nº 1240-2010 y Nº 1249-2010; 24 de enero y 22 de julio, ambas de 2011, todas otorgadas ante el Notario Público de Santiago, don Clovis Toro Campos.
