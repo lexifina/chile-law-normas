@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Enmienda al Convenio de Seguridad Social entre la República de Chile y la República Bolivariana de Venezuela, suscrito entre las mismas Partes, en Porlamar, República Bolivariana de Venezuela, el 26 de septiembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
