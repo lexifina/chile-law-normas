@@ -1,0 +1,1 @@
+Artículo único: Establécese el siguiente calendario para la implementación de la Portabilidad de Números Telefónicos, que incluye la ampliación de numeración a nueve (9) cifras en la red de telefonía fija a nivel nacional:
