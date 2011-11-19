@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de agosto de 2011, la renuncia voluntaria a don Luis Eduardo González Brito, RUT 10.831.967-4, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
