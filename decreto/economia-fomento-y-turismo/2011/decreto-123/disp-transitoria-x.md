@@ -1,0 +1,1 @@
+Artículo transitorio. La modificación al Reglamento para la instalación de colectores, que se efectúa por el presente decreto, comenzará a regir a partir del 30 de abril siguiente a la fecha de su publicación en el Diario Oficial.
