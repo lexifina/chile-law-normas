@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Adventista John Andrews", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de febrero y 30 de agosto, ambas de 2011, otorgadas ante los Notarios Públicos de Santiago, don Sergio Henríquez Silva, la primera, y don Raúl Iván Perry Pefaur, la segunda.
