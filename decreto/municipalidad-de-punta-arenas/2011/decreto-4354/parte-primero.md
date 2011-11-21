@@ -1,0 +1,1 @@
+Artículo primero: La presente Ordenanza tiene por objeto el regular los graffitis, rayados, pinturas y otros daños semejantes en muros, paredes, fachadas exteriores, postes de alumbrado público, calles, caminos, elementos mobiliarios ubicados en bienes nacionales de uso público, fiscales, municipales o de propiedad privada en la comuna de Punta Arenas.
