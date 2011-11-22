@@ -1,0 +1,4 @@
+Artículo décimo segundo: Los beneficios de Asistencialidad Educación Superior Chaitén, deberán extinguirse por situaciones debidamente calificadas, a saber:
+1. Eliminación académica del estudiante por parte de la institución de educación superior en la cual se encuentre matriculado, ya sea por inasistencia a clases o reprobación de toda la carga académica del año lectivo, u otra causal prevista en la reglamentación académica de la institución de educación superior respectiva.
+2. No renovación de la beca al semestre o año lectivo siguiente, por no haber sido solicitada, en los términos previstos en las letras b y c del artículo quinto de este reglamento.
+Corresponde a la Dirección Regional de Junaeb, de la Región de Los Lagos, mediante resolución fundada, pronunciarse acerca de la pérdida de estos beneficios, por verificarse alguna de las causales descritas precedentemente.
