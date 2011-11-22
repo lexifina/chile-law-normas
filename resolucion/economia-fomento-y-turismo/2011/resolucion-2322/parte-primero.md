@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase la parte resolutiva de la R.E. Nº 2.268 , citada en Vistos, en su artículo segundo, numeral 5º, mediante la eliminación del término juveniles, debiendo sólo considerar cargas parasitarias de caligus adultos, y en el numeral 3º tener por eliminado al Centro Traiguén 1, como microzona 6, Código R.N.A. 102146.
