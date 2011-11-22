@@ -1,0 +1,1 @@
+Artículo décimo tercero: Los gastos que emanen respecto de las materias que por este acto se aprueban, serán imputados a la Asignación Presupuestaria: 09.09.03.24.01.266, glosa Nº 13, de la Junta Nacional de Auxilio Escolar y Becas, para el año 2011.
