@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento para la Cooperación Académica y Técnica entre el Gobierno de la República de Chile y el Gobierno de la República de Guatemala, suscrito en Santiago, el 11 de diciembre de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
