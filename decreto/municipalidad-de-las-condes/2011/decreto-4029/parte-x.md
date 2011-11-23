@@ -1,0 +1,5 @@
+1.- Ordénase la demolición, dentro del plazo de 30 días, contados desde la fecha de notificación del presente decreto, de las ampliaciones ejecutadas sin el permiso municipal correspondiente en el inmueble ubicado en pasaje Martín de Zamora Nº 5441, de propiedad de doña Ana María Ortiz Millán, RUT 4.414.786-6, domiciliada en Santa Sofía de Lo Cañas parcela Nº 18, comuna de La Florida.
+2.- En caso de incumplimiento del presente decreto, la Municipalidad procederá a la demolición sin más trámite y por cuenta del propietario. Requiérase el auxilio de la Fuerza Pública, en caso de que sea necesario, la que deberá ser facilitada al funcionario municipal encargado de ejecutarla con la sola exhibición de una copia autorizada del presente decreto.
+3.- Notifíquese el presente decreto por el Secretario Municipal, de conformidad con lo dispuesto en el artículo 151 del DS Nº 458/76 del MINVU.
+4.- Incorpórese el presente decreto en la página web de la Municipalidad de Las Condes.
+5.- Anótese, comuníquese, notifíquese, publíquese y archívese.-
