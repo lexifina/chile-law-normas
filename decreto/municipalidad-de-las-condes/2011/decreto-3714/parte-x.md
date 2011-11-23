@@ -1,0 +1,4 @@
+1.- Ordénase el retiro, dentro del plazo de 5 días corridos contados desde la fecha de notificación del presente decreto, de la estructura metálica que exhibe publicidad, ejecutada sin el permiso municipal correspondiente, instalada en la fachada norte de la edificación ubicada en Av. Apoquindo Nº 2875 y Nº 2863, Av. El Bosque Central Nº 8, de propiedad de Inmobiliaria Vinova Ltda., RUT 76.644.490-3, representada legalmente por el Sr. Juan Carlos Sillano Caprioglio, RUT 3.680.197-2, domiciliado en calle Darío Urzúa Nº 1651, Of. 1201, comuna de Providencia.
+2.- En caso de incumplimiento del presente decreto, la Municipalidad procederá a la demolición sin más trámite y por cuenta del propietario.
+3. Notifíquese el presente decreto por el Secretario Municipal, de conformidad con lo dispuesto en el artículo 151, del DS Nº 458/75 del MINVU.
+4.- Incorpórese el presente decreto en la página web de la Municipalidad de Las Condes.
