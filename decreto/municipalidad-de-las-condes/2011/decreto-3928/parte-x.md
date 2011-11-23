@@ -1,0 +1,3 @@
+1.- Déjase sin efecto el decreto alcaldicio Secc. 1ª Nº 4.421, de fecha 19 de noviembre de 2010, que ordenó al Sr. Jorge Álamos Meléndez, RUT: 4.889.817-3, de domicilio desconocido, propietario del inmueble ubicado en calle Longopilla Nº 1579; la demolición de las ampliaciones ejecutadas en el patio interior de la citada propiedad, por haber dado cumplimiento a lo ordenado en el citado decreto.
+2.- Publíquese el presente decreto en el Diario Oficial, de conformidad con lo dispuesto en el artículo 45 inciso final en relación con el artículo 48 letra c) de la ley Nº 19.880.
+3.- Incorpórese el presente decreto en la página web de la Municipalidad de Las Condes.
