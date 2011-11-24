@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y Policía de Investigaciones de Chile.- RODRIGO HINZPETER KIRBERG, Vicepresidente de la República.- Andrés Allamand, Ministro de Defensa Nacional.- Rodrigo Ubilla Mackenney, Ministro del Interior (S).
+Lo que transcribo para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
