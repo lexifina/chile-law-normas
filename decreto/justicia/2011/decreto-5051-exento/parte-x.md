@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación Chilena de Estética Maxilofacial", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de diciembre de 2010 y 11 de agosto de 2011, otorgadas ante los Notarios Públicos de Santiago, don Manuel Ramírez Escobar, suplente del titular, don Eduardo Javier Diez Morello, la primera y don Eduardo Javier Diez Morello, la segunda.
