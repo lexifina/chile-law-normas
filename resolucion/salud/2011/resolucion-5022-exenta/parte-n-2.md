@@ -1,0 +1,1 @@
+2.- Déjase sin efecto la resolución exenta 2D/Nº832, del 16 de febrero de 2009, que aprobó la Norma de Participación Ciudadana del Fonasa, y la resolución exenta 2D/Nº 6.827, del 31 de diciembre de 2009, que instaura Mecanismos de Participación Ciudadana.
