@@ -1,0 +1,1 @@
+Acéptase, a contar del 3 de diciembre de 2010, la renuncia voluntaria al cargo de Consejero del Instituto Nacional de Deportes de Chile, presentada por el General de Brigada Aérea (A), Leonardo Espinoza Didier.
