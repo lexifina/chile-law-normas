@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 633, de 2003, del Servicio Agrícola y Ganadero , que "Establece requisitos para la importación de material vegetal como cultivo de tejido in vitro", en el sentido de agregar al número 4.3, Frutales, especie Actinidia spp. (Kiwi) el fitopatógeno a certificar Pseudomonas syringae pv. actinidiae, quedando de la manera que señala:
