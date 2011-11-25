@@ -1,0 +1,1 @@
+Desígnase, a contar de esta fecha, al funcionario Francisco Stockebrand Pérez, Jefe de la Sección de Participación Social del Área de Información y Participación Social, grado 6 de la EUS, como Director de la División de Organizaciones Sociales subrogante, en los casos en que dicho cargo no esté efectivamente desempeñado por el titular o suplente.
