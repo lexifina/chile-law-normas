@@ -36,8 +36,8 @@ Se aceptará el ingreso de material in vitro sin medio de cultivo cuando el mate
 4.3. En el Certificado Fitosanitario deberá consignarse además, como Declaración Adicional, que los materiales proceden de plantas madres que han sido analizadas mediante técnicas analíticas adecuadas y encontradas libres de las plagas que se detallan a continuación para cada especie, indicando la técnica utilizada para el diagnóstico de cada organismo:
 FRUTALES:
 Especie Fitopatógenos a Certificar
-Actinidia spp. Sin Declaración Adicional
-(Kiwi)
+Actinidia spp. Pseudomonas syringae pv.
+(Kiwi) actinidiae
 Ananas spp. Sin Declaración Adicional
 (Piña)
 Carica spp. Sin Declaración Adicional
