@@ -1,0 +1,3 @@
+Artículo primero.- Apruébase la siguiente Norma Técnica denominada "Protocolo sobre Normas Mínimas para el desarrollo de Programas de Vigilancia de la pérdida auditiva por exposición a ruidos en los lugares de trabajo", cuyo texto forma parte integrante de este decreto y deberá ser publicada en la página web del Ministerio de Salud, www.minsal.cl, para su adecuado conocimiento y difusión.
+Una copia debidamente visada de este decreto y su norma técnica se mantendrán en el Departamento de Asesoría Jurídica del Ministerio de Salud y en el Departamento de Salud Ocupacional de la División de Políticas Públicas Saludables y Promoción de la Subsecretaría de Salud Pública.
+La norma técnica que se aprueba por este acto administrativo, se expresa en un documento de 63 páginas.
