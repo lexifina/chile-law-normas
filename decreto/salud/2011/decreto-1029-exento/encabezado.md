@@ -1,0 +1,3 @@
+APRUEBA NORMA TÉCNICA Nº 125 DENOMINADA "PROTOCOLO SOBRE NORMAS MÍNIMAS PARA EL DESARROLLO DE PROGRAMAS DE VIGILANCIA DE LA PÉRDIDA AUDITIVA POR EXPOSICIÓN A RUIDO EN LOS LUGARES DE TRABAJO"
+Núm. 1.029 exento.- Santiago, 11 de noviembre de 2011.- Visto: Lo dispuesto en el artículo 4º Nº 2 y 7º del Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes 18.469 y 18.933; en la ley 16.744 sobre Accidentes del Trabajo y Enfermedades Profesionales, y teniendo presentes las facultades concedidas en el decreto supremo Nº 28, de 2009, del Ministerio de Salud, dicto el siguiente
+Decreto:
