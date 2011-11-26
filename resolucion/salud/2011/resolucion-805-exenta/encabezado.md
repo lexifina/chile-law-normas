@@ -1,0 +1,9 @@
+ESTABLECE MEDIDAS EN CUANTO A ALERTA DE SEGURIDAD RESPECTO DE PRODUCTOS FARMACÉUTICOS QUE CONTIENEN EL PRINCIPIO ACTIVO ROSIGLITAZONA
+Núm. 805 exenta.- Santiago, 11 de mayo de 2011.- Vistos estos antecedentes:
+. La alerta emanada de la Agencia de Medicamentos de Canadá, de fecha 8 de julio de 2010, mediante la cual impuso restricciones de uso en los productos farmacéuticos que contengan el principio activo Rosiglitazona, debido al riesgo mayor de eventos cardiovasculares;
+. La alerta emitida por la Food and Drug Administration de los Estados Unidos de Norteamérica, de fecha 23 de septiembre de 2010, por medio de la cual da a conocer un aumento del riesgo cardiovascular, tales como infarto al miocardio y accidente cerebro cardiovascular en pacientes tratados con Rosiglitazona;
+. La presentación por parte de la empresa farmacéutica GlaxoSmithKline Chile Farmacéutica Ltda., de fecha 14 de marzo de 2011, la que finalmente concluyó que los beneficios de la terapia con Rosiglitazona superan los riesgos asociados;
+. Las presentaciones de la Sociedad Chilena de Endocrinología y Diabetes y de la Sociedad Chilena de Cardiología, ambas de fecha 15 de marzo de 2011, de las que se concluye que hay pacientes que se beneficiarán con el fármaco, pero que deben ser cuidadosamente seleccionados a modo de asegurar el beneficio de la terapia;
+Considerando: Que es necesario que los profesionales de la salud y los pacientes estén en conocimiento acerca del riesgo cardiovascular asociado al uso de Rosiglitazona; que este Instituto debe tomar las medidas pertinentes, a fin de resguardar la salud pública, y
+Teniendo presente: lo dispuesto en el Art. 94º del Código Sanitario, 2º y 15º letra a) del DS Nº 1.876/95, del Ministerio de Salud, y los Arts. 59º letra b) y 61º letra b) del DFL Nº 1, de 2005, y las facultades delegadas por Res. Ex. Nº 334, del 25 de febrero de 2011, y Nº 597, del 30 de marzo de 2011, dicto la siguiente
+Resolución:
