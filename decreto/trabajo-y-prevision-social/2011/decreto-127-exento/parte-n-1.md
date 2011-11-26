@@ -1,0 +1,1 @@
+1. Derógase el decreto supremo Nº 13, de 1991, del Ministerio del Trabajo y Previsión Social , que aprobó el Reglamento para el Servicio de Bienestar del Personal de la Superintendencia de AFP, actual Superintendencia de Pensiones.
