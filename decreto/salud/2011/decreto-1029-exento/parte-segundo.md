@@ -1,0 +1,1 @@
+Artículo segundo.- Déjese sin efecto el Protocolo de Control y seguimiento de los Trabajadores Expuestos a ruido y/o con sordera profesional, aprobado por la resolución exenta Nº 124, de 16 de enero de 1997, del Ministerio de Salud.
