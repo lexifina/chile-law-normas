@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Nabor Osvaldo Urzúa Becerra, RUN Nº 5.754.168-7, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio nacional, a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
