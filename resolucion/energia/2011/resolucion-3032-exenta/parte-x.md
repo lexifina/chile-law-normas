@@ -1,0 +1,3 @@
+1º. Apruébanse los protocolos de análisis y/o ensayos que a continuación se indican, para la certificación de los productos eléctricos que se señalan:
+2º. Los textos íntegros de los protocolos precedentemente individualizados se encuentran en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio web www.sec.cl.
+3º. Para poder comercializar en el país los productos individualizados en el Resuelvo 1º de la presente resolución, los fabricantes nacionales, importadores y comercializadores de los mismos, deberán certificar y verificar, previo a la comercialización de los productos, que éstos cuenten con los respectivos Certificados de Aprobación de Seguridad y Eficiencia Energética, a partir del 01.11.2012.
