@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Quincuagésimo Tercer Protocolo Adicional al Acuerdo de Complementación Económica Nº 35, sobre el Comercio de Servicios, celebrado entre los Gobiernos de los Estados Partes del Mercosur y el Gobierno de la República de Chile, en Montevideo, Uruguay, el 27 de mayo de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
