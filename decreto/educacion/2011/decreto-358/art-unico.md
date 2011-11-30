@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Ignacio Gonzalo Irarrázabal Llona, RUT Nº6.989.582-4, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Tarapacá.
