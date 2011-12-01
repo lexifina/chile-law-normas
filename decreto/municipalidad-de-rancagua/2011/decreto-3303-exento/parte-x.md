@@ -1,0 +1,5 @@
+I. Ordénase la demolición total de los edificios de departamentos correspondientes al listado señalado en el Considerando 2 letra c) de este decreto, inmuebles de la Villa Cordillera de esta comuna, en los cuales se ubican los departamentos singularizados en el Considerando Nº 2 letra b) del presente decreto, transcurridos 10 días desde su publicación, a costa de sus propietarios.
+II. Publíquese el presente decreto por una vez en el Diario Oficial, en día 1º ó 15 del mes respectivo, atendido que afecta a personas cuyo paradero se ignora.
+III. Efectúense las coordinaciones entre la Unidades Municipales correspondientes y las que fueren menester con otros órganos y servicios de la Administración del Estado, para el más pronto cumplimiento del presente decreto de conformidad a la normativa vigente, transcurrido el plazo indicado en el punto I. de esta parte resolutiva.
+IV. Recábese el auxilio de la fuerza pública, si fuera necesario, para llevar a cabo la diligencia decretada, en su caso.
+V. Cúmplase por la Dirección de Relaciones Públicas y Comunicaciones lo relativo a la publicación señalada en el punto II de esta parte resolutiva.
