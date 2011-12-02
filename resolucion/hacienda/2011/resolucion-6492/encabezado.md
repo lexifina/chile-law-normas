@@ -1,0 +1,5 @@
+MODIFICA RESOLUCIÓN Nº 9.432, DE 2008
+Núm. 6.492.- Valparaíso, 11 de noviembre de 2011.- Vistos: La resolución Nº 9.432, del 29.12.2008, mediante la cual se aprobaron las "Normas sobre la Transmisión Electrónica del Manifiesto de Carga de Salida por Vía Marítima" y las especificaciones XML de los mensajes electrónicos que contienen la información de los documentos que se mencionan en dichas normas.
+Considerando: Que se han efectuado las modificaciones al sistema computacional que permiten que en distintos Manifiestos Marítimos se pueda utilizar el mismo número de un conocimiento de embarque, lo que hasta la publicación de esta resolución no era factible, y
+Teniendo presente: Lo dispuesto por el artículo 36 de la Ordenanza de Aduanas; el artículo 6 del decreto de Hacienda Nº 298/99, que aprueba el Reglamento de la Ordenanza de Aduanas; el número 8 del artículo 4 de la Ley Orgánica del Servicio Nacional de Aduanas, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención de trámite de toma de razón, dicto la siguiente
+Resolución:
