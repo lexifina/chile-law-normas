@@ -1,0 +1,6 @@
+DEROGA DECRETO Nº 944, DE 2002, Y AUTORIZA CIRCULACIÓN DE VEHÍCULO FISCAL ASIGNADO AL SR. SEREMI DE LA REGIÓN DEL LIBERTADOR BERNARDO O'HIGGINS, EN CONDICIONES QUE SEÑALA
+Núm. 1.031 exento.- Santiago, 9 de junio de 2011.- Vistos: Las necesidades del Servicio; el artículo 10º del decreto ley Nº 799, de 1974, modificado por la circular Nº 9277 de 1975; la resolución Nº 1.600 del 30-10-2008 de la Contraloría General de la República; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y
+Considerando:
+Que, la Secretaría Regional Ministerial de Obras Públicas de la Región del Libertador Bernardo O'Higgins ha determinado hacer un cambio respecto al vehículo que cuenta con autorización para circular los días sábados en la tarde, domingos y festivos, con la obligación de llevar impreso el logo estatal respectivo, a que se refiere el artículo 3º del DL Nº 799, de 1974;
+Que, por razones propias de las funciones del cargo del Sr. Secretario Regional Ministerial de la Región del Libertador Bernardo O'Higgins, como son las inspecciones, recepción de obras y otros, obligaciones que en ocasiones le exigen desplazarse en los días señalados en el punto anterior.
+Decreto:
