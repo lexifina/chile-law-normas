@@ -1,0 +1,4 @@
+TÍTULO XIX
+Domicilio, jurisdicción y legislación aplicable
+Cláusula Cuadragésima Quinta: Para todos los efectos del presente Contrato las partes fijan su domicilio en la comuna de Santiago y se someten a la jurisdicción de sus Tribunales Ordinarios de Justicia.
+Cláusula Cuadragésima Sexta: El presente Contrato se regirá por las leyes de la República de Chile. Por consiguiente, las partes, en lo que les corresponda, deberán cumplir con toda la normativa legal y reglamentaria chilena, que se relacione con este Contrato, el que se interpretará de acuerdo con la legislación chilena. Las obligaciones que asume la Sociedad Administradora en virtud de este Contrato no se interpretarán restrictivamente y, por lo tanto, incluirán todas las acciones necesarias para otorgar integralmente los servicios objeto de este Contrato.
