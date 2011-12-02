@@ -1,0 +1,5 @@
+1º Acéptase la renuncia voluntaria, a contar del 22 de septiembre de 2011, a don Jorge Alé Yarad, RUN Nº 8.360.211-2, ingeniero civil, al cargo de Director General de Obras Públicas, Jefe Superior de Servicio, grado 1 B de la Escala Única de Sueldos, con residencia en Santiago.
+2º Declárase que no se encuentra comprometida la responsabilidad administrativa del profesional precitado.
+3º Desígnase, a contar del 22 de septiembre de 2011, a don Fernando Guillermo Prat Ponce, RUN Nº 7.192.814-4, ingeniero comercial, en el cargo de Director General de Obras Públicas, Jefe Superior de Servicio, grado 1º B de la Escala Única de Sueldos, con residencia en Santiago.
+4º Establécese que por razones de imprescindible necesidad del Servicio, los actos sancionados en el presente decreto surtirán todos los efectos legales, a contar de las fechas señaladas precedentemente.
+5º Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del Subtítulo 21 de la Dirección General de Obras Públicas, contemplados en la Ley de Presupuesto año 2011.
