@@ -1,0 +1,4 @@
+1) Fíjanse transitoriamente, desde 5 al 9 de diciembre de 2011 el valor del avalúo por gramo de oro, utilizado en las Unidades de Crédito para el cálculo de los préstamos con garantía prendaria del rubro Alhajas, conforme al siguiente detalle:
+.
+2) Téngase presente, que será responsabilidad de los administradores/as la difusión de lo resuelto en los numerales precedentes entre el personal a su cargo, como así también será responsabilidad del Subdepartamento Informática realizar los ajustes que correspondan al programa OCP, para la adecuada aplicación de las instrucciones aquí impartidas.
+3) Publíquese en el Diario Oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.880 Sobre Procedimientos Administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
