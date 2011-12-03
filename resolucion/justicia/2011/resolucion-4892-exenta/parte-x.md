@@ -1,0 +1,3 @@
+1.- Déjese sin efecto la resolución exenta de la Dirección Nacional del Servicio Nº 3.459 , que dispuso suprimir la oficina de Registro Civil e Identificación de Nehuentué, ubicada en la comuna de Carahue, provincia de Cautín y que modificó los límites de la circunscripción de la oficina misma comuna, Región de la Araucanía, a contar del día 31 de agosto de 2011.
+2.- Reestablézcanse los límites de la circunscripción de Carahue, debiendo permanecer en el estado anterior a la dictación de la referida resolución.
+3.- Restitúyanse los registros de la Oficina de Nehuentué y que fueron remitidos a la Oficina de Registro Civil e Identificación de Carahue de la comuna que recibe el mismo nombre.
