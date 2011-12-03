@@ -288,6 +288,7 @@ Solanum commersonii Potato spindle tuber viroid
 Solanum maglia Potato spindle tuber viroid
 (PSTVd)
 Allium porrum (Puerro) Sin declaración adicional
+Allium sativum (Ajo) Sin declaración adicional
 FORESTALES :
 Especie Fitopatógenos a Certificar
 Acer spp. Sin Declaración Adicional
@@ -373,6 +374,7 @@ Lantana spp. Verbena spp.
 Nolana humifusa,
 N. paradoxa Viola spp. (excepto V. arvensis)
 Osteospermun spp. Zantedeschia aethiopica
+Zinnia elegans
 Agaphanthus spp. Brunnera spp.
 Ageratum houstonianum Cimicifuga spp.
 Aglaonema spp. Crocosmia spp.
@@ -421,6 +423,7 @@ Ullucus tuberosus
 Yucca spp.
 Aloe spp. Hakonechloa spp.
 Alstroemeria spp. Hyacinthus spp.
+Anigozanthus spp.
 Anthurium spp. Lisianthus spp
 Asarum spp. Monstera spp.
 Athyrium spp. Muscari spp.
