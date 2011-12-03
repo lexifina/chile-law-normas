@@ -1,0 +1,1 @@
+Desígnanse como integrantes del Consejo de la Sociedad Civil del Ministerio de Vivienda y Urbanismo, por un período de dos años a contar de la total tramitación del presente acto administrativo, a las organizaciones e instituciones de la sociedad civil que se indican a continuación, las que participarán a través de un representante designado por cada una de ellas:
