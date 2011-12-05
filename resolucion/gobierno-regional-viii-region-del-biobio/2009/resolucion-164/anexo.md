@@ -154,10 +154,6 @@ Las normas urbanísticas y condiciones específicas de cada zona son las siguien
 .
 .
 .
-*1 Sólo enfrentando Vías Estructurantes
-*5 Sólo incorporando franja de separación o mitigación
-*6 Con proyecto que resuelva la detención vehicular sin afectar el tránsito de la vía que enfrenta
-*9 Para la zona comprendida entre los esteros Lurín y Lilahue la densidad máxima será de 100 hab./ha
 NORMAS URBANÍSTICAS DE LA ZONA ZPD
 (ZONA DE PROTECCIÓN DE DRENAJE)
 En esta zona sólo se permite el uso de espacio público y se rige por lo señalado en los artículos 25 y 26 de la presente Ordenanza.
