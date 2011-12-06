@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Sociedad Israelita de Arica, Doctor Teodoro Herzl", concedida por decreto Nº 3.250, de 13 de noviembre de 1964, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Sociedad Israelita de Arica, Doctor Teodoro Herzl", al "Comité Central de Educación Judía para Chile Vaad Hajinuj", según lo dispuesto en el artículo 47 de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
