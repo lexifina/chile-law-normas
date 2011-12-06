@@ -1,0 +1,3 @@
+1º Apruébase el programa de expropiaciones para la adquisición de inmuebles destinados a la ejecución del proyecto habitacional "Construcción de 139 Viviendas Fondo Solidario de Vivienda Huella Tres Puntas", que forma parte del Proyecto "Habilitación de Terrenos del Sector Huella Tres Puntas, Tocopilla", Código BIP 30080647-0, en la comuna de Tocopilla, Región de Antofagasta, que se enmarca en el proceso de reconstrucción de la ciudad de Tocopilla, que resultó gravemente afectada por el terremoto de 14 de noviembre de 2007.
+Superficie de Inmuebles: 8.500 m² aproximadamente.
+2º Publíquese el presente decreto en el Diario Oficial y en un periódico de la provincia de Antofagasta, si lo hubiere.
