@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 5.953 (V. y U.) de 2010 , en el sentido de reemplazar de la nómina de postulantes seleccionados las filas correspondientes a la Sra. Yolanda Andrea Polma, Nahuelpi y Sr. Segundo Zacarías Colipí Palma, de la Región de la Araucanía, por las siguientes:
