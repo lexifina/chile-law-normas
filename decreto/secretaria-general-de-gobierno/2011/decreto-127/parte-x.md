@@ -1,0 +1,1 @@
+Nómbrase como Consejero del Instituto Nacional de Deportes de Chile, al General de Aviación César Mac-Namara Manríquez, cédula nacional de identidad Nº 6.869.269-5, a contar de la fecha del presente decreto.
