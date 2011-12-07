@@ -1,13 +1,5 @@
-1. Establécese como recinto portuario del Puerto de Talcahuano/San Vicente, dependiente de la Empresa Portuaria de Chile, las áreas marítimas y terrestres comprendidas dentro de los polígonos identificados por los siguientes deslindes, según se indica en planos Nº SVE - TC - 9816 y Nº TAL - TC - 9816 de la Empresa Portuaria de Chile, protocolizados con fecha 11 de marzo de 1998, bajo los números 921 y 922 respectivamente, en la Notaría de Valparaíso, de don Alfonso Díaz S.:
+1. Establécese como recinto portuario de la Empresa Portuaria Talcahuano San Vicente, las áreas marítimas y terrestres comprendidas dentro de los polígonos identificados por los siguientes deslindes, según se indica en planos Nº SVE-TC-9816, de la Empresa Portuaria de Chile, protocolizado con fecha 11 de marzo de 1998 bajo el Nº 921 en la notaría de Valparaíso de don Alfonso Díaz S., y Nº TAL-RP-01-2010, de la Empresa Portuaria Talcahuano San Vicente, protocolizado con fecha 9 de diciembre de 2010 bajo el Nº 424, repertorio 2409/10, en la Notaría de Talcahuano de don Gastón Ariel Santibáñez Torres.:
 PUERTO DE TALCAHUANO
-Norte: En línea quebrada continua, en tramos de doscientos noventa y cuatro metros con Zona Prohibida de Navegación, y quinientos cincuenta y cinco metros sobre el mar (Puntos C-D-E), según las siguientes orientaciones:
-Tramo C-D: N 49,95° E Tramo D-E: S 53,55° E
-Este: En línea quebrada continua, en tramos de ciento cincuenta y cinco metros, y doscientos cuarenta y tres metros sobre el mar (Puntos E-F-G), según las siguientes orientaciones:
-Tramo E-F: S 8,55° E Tramo F-G: S 7,5° O
-Sur: En línea quebrada continua, en tramos de quinientos metros sobre el mar, y ciento veinticinco metros en terrenos de la Empresa Portuaria Talcahuano/San Vicente (Puntos G-H-I). El tramo G-H sobre el mar tiene una orientación S 70° O.
-Oeste: En línea quebrada y curva continua, en tramos de doscientos veinte metros con calle pública y reserva para ampliación de Av. Blanco Encalada; sesenta metros con terrenos fiscales destinados a la Aduana; y cien y cuatrocientos ochenta y siete metros sobre el mar (Puntos I-J-A-B-C). Los tramos sobre el mar tienen las siguientes orientaciones:
-Tramo A-B: N 36,9° E
-Tramo B-C: N 2,7° O
 PUERTO DE SAN VICENTE
 NORTE : En línea quebrada y curva continua, en tramos
 de cien metros sobre el Oceáno Pacífico y mil
