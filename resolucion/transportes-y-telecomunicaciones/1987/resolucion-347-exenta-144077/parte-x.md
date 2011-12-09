@@ -183,7 +183,8 @@ COLECTORAS DISTRIBUIDORAS:
 - Alberto Llona
 - Arturo Prat (Renca)
 - Av. Luis Pasteur
-- José Manuel Balmaceda (Renca)
+- José Manuel Balmaceda entre la calle
+Condell y la calle Caupolicán (Renca)
 - Condell (Renca)
 - Eje Av. Diego Silva Henríquez-Alfredo Rosende
 - Domingo Tocornal
