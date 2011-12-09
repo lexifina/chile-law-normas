@@ -25,8 +25,8 @@ Los informes que emitan los profesionales competentes deberán contener toda la 
 De acuerdo a las características de la intervención que se realice en la vivienda patrimonial, podrá seguirse el procedimiento de obtención de permiso de edificación que corresponda, de acuerdo a lo señalado en el Título 5 De la Construcción, Capítulo 1 De los Permisos de Edificación y sus Trámites, de la Ordenanza General de Urbanismo y Construcciones.
 i) Los postulantes al Capítulo Primero del D.S. N° 174 (V. y U.), de 2005, de este llamado en condiciones especiales, no podrán solicitar crédito hipotecario para el financiamiento de la construcción de la vivienda.
 j) Las postulaciones que accedan al Capítulo Segundo del D.S. N° 174 (V. y U.), de 2005, del presente llamado especial podrán optar a la construcción de una vivienda cuyo precio de venta final no podrá exceder de 1.000 unidades de fomento.
-k) En caso que el inmueble poseído por el postulante damnificado o por su cónyuge se encuentre sometido al procedimiento de regularización establecido en el D.L. Nº 2.695, de 1979, se podrá postular acreditando disponibilidad de terreno mediante copia autorizada de la resolución señalada en el artículo 11° de esa ley y copia del plano respectivo que acompañe a ésta. Obtenido el certificado de subsidio, y para los efectos de suscribir contrato de construcción de la vivienda, se deberá contar con la resolución señalada en el artículo 12° del D.L. Nº 2.695, de 1979. El SERVIU podrá proceder al pago del certificado de subsidio, contra acreditación de que se ha inscrito esta última resolución en el Registro de Propiedad del Conservador de Bienes Raíces, en conformidad a lo dispuesto en el artículo 14° del D.L. Nº 2.695, de 1979, sin perjuicio del cumplimiento de los restantes requisitos exigidos para dicho pago en el artículo 55 del D.S N° 174 (V. y U.), de 2005.
-l) Tratándose de inmuebles pertenecientes a una sucesión hereditaria, el postulante podrá acreditar el dominio del inmueble a nombre de esa comunidad mediante copia de la inscripción especial de herencia o si ésta no se hubiere practicado aun, acompañando copia de la inscripción de dominio a favor del causante y acreditando su calidad de heredero con posesión efectiva en tramitación mediante copia del auto de posesión efectiva del Tribunal competente en caso de sucesiones testadas o de la resolución del Servicio de Registro Civil e Identificación tratándose de sucesiones intestadas.
+k) En caso que el inmueble poseído por el postulante damnificado o por su cónyuge se encuentre sometido al procedimiento de regularización establecido en el D.L. Nº 2.695, de 1979, se podrá postular y asignar el subsidio acreditando disponibilidad de terreno mediante copia autorizada de la resolución señalada en el artículo 11º de esa ley y declaración jurada de éste de estar en posesión material del inmueble, en forma continua y exclusiva, sin violencia ni clandestinidad durante 5 años a lo menos, que no exista juicio pendiente en su contra en que se discuta el dominio o posesión del inmueble, iniciado con anterioridad a la fecha de la presentación de la solicitud. Obtenido el certificado de subsidio, y para los efectos de suscribir contrato de construcción de la vivienda, se deberá contar con la resolución señalada en el artículo 12° del D.L. Nº 2.695, de 1979. El SERVIU podrá proceder al pago del certificado de subsidio, contra acreditación de que se ha inscrito esta última resolución en el Registro de Propiedad del Conservador de Bienes Raíces, en conformidad a lo dispuesto en el artículo 14° del D.L. Nº 2.695, de 1979, sin perjuicio del cumplimiento de los restantes requisitos exigidos para dicho pago en el artículo 55 del D.S N° 174 (V. y U.), de 2005.
+l) Tratándose de inmuebles pertenecientes a una sucesión hereditaria, el postulante podrá acreditar el dominio a nombre de ésta mediante declaración jurada, en formato provisto por el Serviu.
 m) Para postular al Capítulo Primero del D.S. N° 174 (V. y U.), de 2005, del presente llamado especial, sólo se aceptará una postulación por grupo familiar acreditado en la Ficha de Protección Social, a excepción que el número de integrantes sea igual o mayor a 7, en cuyo caso se podrá identificar un núcleo secundario dentro de los integrantes totales de dicha Ficha, el que podrá postular en forma independiente.
 n) No se encontrarán impedidos de postular al presente llamado especial, los postulantes damnificados que tengan la calidad de familia unipersonal, aunque no cumplan con las condiciones señaladas en las letras a) a la f) del número 2 del artículo 6° del D.S. N° 174 (V. y U.), de 2010, siempre que acrediten ser propietarios de la vivienda que habitaban, certificada como inhabitable.
 o) No será impedimento para la postulación a este llamado especial, que el sitio en que se emplace la vivienda se encuentre gravado con hipoteca. El postulante cuyo terreno se encuentre hipotecado deberá presentar previamente a la emisión de su certificado de subsidio, una declaración jurada en la que se comprometa a no enajenar la vivienda en un plazo de 5 años, contados desde la fecha de la recepción final municipal.
@@ -46,6 +46,7 @@ d) El SERVIU dispondrá para cada familia seleccionada condicionalmente una Ases
 Esta asesoría podrá ser desarrollada por los SERVIU directamente con cargo a los recursos dispuestos para ello, o a través de personas naturales o jurídicas que el SERVIU contrate para la prestación de estos servicios, los cuales podrán estar o no inscritos en el Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo, regulado por el D.S. N° 135 (V. y U.), de 1978.
 La Asesoría Técnica y Jurídica también podrá ser desarrollada por la empresa constructora si el postulante seleccionado condicionalmente hubiere elegido con anterioridad las opciones de viviendas a construir en su sitio y el SERVIU no le hubiere asignado una Asesoría Técnica y Jurídica, pudiendo la empresa percibir los honorarios correspondientes por estos servicios, por un monto de 10 UF, sin efectuar cobro alguno por dicho concepto al damnificado. Estos honorarios se pagarán en su totalidad de acuerdo a lo señalado en el numeral 5.7 de esta resolución. En estos casos las labores de Inspección Técnica de Obra serán realizadas por el SERVIU directamente o a través de terceros, con cargo a los honorarios correspondientes, por un monto equivalente a 5 UF.
 La Asesoría Técnica y Jurídica que preste la empresa constructora deberá contemplar la realización de los servicios señalados en el resuelvo 5 de esta resolución, de acuerdo a las condiciones que allí se señalan, considerando para la aprobación y pago de los servicios, la entrega de los informes, documentos y permisos que se indiquen en las Bases de Licitación para la contratación de Servicios de Asesoría Técnica y Jurídica establecidas por cada SERVIU. En caso de que el SERVIU respectivo no tenga bases de licitación vigentes para la contratación de esta asesoria, deberá fijar las condiciones para estos servicios mediante resolución.
+Los Serviu en las bases o resoluciones respectivas podrán establecer que, la empresa que desarrolle los servicios de Asesoría Técnica y Jurídica, garantice mediante la entrega de una sola boleta de garantía todas las operaciones contratadas o un universo determinado de operaciones contratadas o por contratar.
 e) Una vez ingresados los antecedentes señalados en la letra anterior, el SERVIU dispondrá de hasta 7 días hábiles, para su aprobación o rechazo, debiendo dentro del mismo plazo emitir la Resolución de Ratificación del Subsidio, si corresponde.
 Para aquellos casos en que, con anterioridad al sismo y posterior tsunami del 27 de febrero del año 2010, la vivienda inhabitable no hubiera contado con los servicios de agua potable y electricidad, y que no exista una red colectiva frente al terreno para abastecer de estos servicios, el SERVIU podrá emitir esta resolución para construir en dicho terreno aun cuando el proyecto de la nueva vivienda no contemple la conexión a dichos servicios, debiendo al menos contemplarse la construcción del sistema de alcantarillado de aguas servidas particular, o la conexión a una red colectiva pública o particular de aguas servidas.
 f) Una vez dictada la Resolución de Ratificación de Subsidio, la Asesoría Técnica y Jurídica y el postulante respectivo deberán firmar el contrato de construcción con la empresa seleccionada. Junto con ello, la empresa escogida deberá entregar una boleta bancaria de garantía extendida a favor del SERVIU en los términos en que establece los incisos cuarto y siguientes del artículo 25 del D.S. N° 174 (V. y U.), de 2005.
@@ -58,9 +59,10 @@ Además, se podrá pagar hasta tres anticipos más cuando se cumpla con el 30%, 
 Para el pago de los anticipos, se deberá acompañar la Resolución de Ratificación de Subsidio correspondiente y el contrato de construcción vigente, no siendo necesario que esté inscrita en el Conservador de Bienes Raíces respectivo la prohibición de enajenar a favor de SERVIU señalada en el artículo 53 del D.S. N° 174 (V. y U.), de 2005.
 El monto total del subsidio no anticipado se pagará contra certificado del Departamento Técnico del SERVIU en que conste que las obras se encuentran completamente terminadas conforme al proyecto aprobado.
 Una vez recibidas las obras por SERVIU, la boleta de fiel cumplimiento del contrato deberá ser reemplazada por la de buena ejecución y buen comportamiento de las obras señalada en el artículo 25 del DS Nº 174 (V. y U.), de 2005. La boleta de buena ejecución y buen comportamiento deberá tener vigencia a partir de dicha recepción, y deberá caucionar, además, la obtención de la recepción definitiva de obras por parte de la Dirección de Obras Municipales, del sello verde de las instalaciones de gas contemplado en la normativa de la Superintendencia de Electricidad y Combustibles, cuando corresponda y de la recepción de la solución sanitaria especial por parte del Servicio de Salud respectivo, cuando corresponda.
+En estos proyectos de construcción el constructor podrá entregar una Boleta de Garantía única para garantizar el fiel, oportuno y total cumplimiento del contrato y la buena ejecución de las obras y su buen comportamiento en la forma establecida en los incisos 4, 5, 6 y 7 del artículo 25 del DS Nº 174 (V. y U.), de 2005.
 5. Los servicios que deberá realizar la Asesoría Técnica y Jurídica antes señalada, serán los siguientes:
 5.1 Presentar al SERVIU, en un plazo de 30 días, contados desde que le son asignadas las familias a su cargo, una Carta Gantt previamente aprobada por ese Servicio, donde se establezcan las fechas de ejecución de cada una de las actividades encomendadas en los servicios contratados para cada una de las familias a su cargo. En el caso que la empresa constructora realice la asesoría técnica y jurídica, deberá entregar la Carta Gantt en el mismo plazo, contado desde que inicia el trabajo con la familia seleccionada condicionalmente.
-5.2 Elaborar en un plazo máximo de 15 días, contados desde que le son asignadas las familias a su cargo, un informe de diagnóstico de habitabilidad de la vivienda existente en el terreno, según formato entregado por el SERVIU, que determine la efectividad del estado de inhabitabilidad del inmueble o en su defecto, que se encuentra en estado habitable y que es posible efectuar su reparación, incluyendo una descripción de los daños, los elementos afectados y su ubicación en la vivienda. En el caso que la empresa constructora realice la asesoría técnica y jurídica, deberá entregar este informe en el mismo plazo, contado desde que inicia el trabajo con la familia seleccionada condicional.
+5.2 ELIMINADO.
 5.3 Asesorar y apoyar la acreditación de propiedad de terreno conforme a la letra b) del Resuelvo 4 de la presente resolución.
 5.4 Certificar que en el terreno acreditado para la postulación es factible técnicamente la construcción del proyecto tipo elegido por el postulante, en formato de certificado que dispondrá el SERVIU para estos efectos.
 5.5 Gestión Legal y Administrativa del Proyecto, que comprende el desarrollo y/o ejecución de todas las actividades de índole jurídica y/o administrativa que considera la ejecución de las obras. En este caso, se consideran actividades tales como la contratación de las obras y redacción y obtención de los documentos relacionados para el fin de este proceso, la tramitación de los permisos de edificación y aprobaciones y/o factibilidades necesarias para la ejecución de las obras y recepción de las mismas, la gestión para la aprobación de los cambios del proyecto, cuando corresponda, la tramitación de la recepción final de las obras, las inscripciones en el Conservador de Bienes Raíces, cuando corresponda y, en general, el desarrollo de todos los trámites y acciones necesarias para la correcta ejecución de las obras y recepción de las mismas.
@@ -68,30 +70,31 @@ Adicionalmente el SERVIU reembolsará a la empresa hasta un máximo de 7 UF por 
 5.6 Inspección técnica de las obras de construcción de la vivienda, y si existiese de las obras de habilitación del terreno.
 La inspección técnica de obras podrá realizarse cumpliendo con lo establecido en la Guía de inspección técnica de obras para vivienda tipo a que se refiere el punto 1.7. del oficio Nº 316, de fecha 5 de abril de 2011, del Subsecretario de Vivienda y Urbanismo.
 5.7 Los honorarios que percibirá la Asesoría Técnica y Jurídica por el desarrollo de los servicios descritos alcanzarán un monto de hasta 15 Unidades de Fomento, y serán pagados de la siguiente manera:
-5.7.1 Hasta 2 Unidades de Fomento contra la
-presentación al SERVIU del informe de
-diagnóstico de habitabilidad de la vivienda
-existente.
-5.7.2 Hasta 5 Unidades de Fomento una vez
-seleccionado el postulante por el SERVIU y
+5.7.1 Hasta 7 Unidades de Fomento una vez
+seleccionado el postulante por el Serviu y
 otorgado el certificado de subsidio
 correspondiente.
-5.7.3 Hasta 8 Unidades de Fomento una vez
-obtenida la recepción final de la
-vivienda construida por la Dirección
-de Obras Municipales respectiva y
-pagado el subsidio a la empresa
-constructora de la vivienda.
-5.7.4 Los honorarios que recibirá la
-empresa constructora por realizar
-los servicios de Asesoría Técnica
-y Jurídica descritos, alcanzarán
-un monto de hasta 10 Unidades de
-Fomento y serán pagados en su
-totalidad una vez obtenida la
-recepción final de la vivienda
-construida por la Dirección de
-Obras Municipales respectiva.
+5.7.2 Hasta 5 Unidades de Fomento una vez
+terminada la vivienda y recibida por el
+Serviu.
+5.7.3 Hasta 3 Unidades de Fomento una vez
+obtenida la recepción final de la vivienda
+construida por la Dirección de Obras
+Municipales respectiva y pagado el
+subsidio a la empresa constructora de la
+vivienda.
+5.7.4 Los honorarios que percibirá la empresa
+constructora por realizar los servicios de
+Asesoría Técnica y Jurídica descritos,
+alcanzarán un monto de hasta 10 Unidades
+de Fomento, de los que se pagarán hasta 7
+Unidades de Fomento una vez seleccionado
+el postulante por el Serviu y otorgado el
+subsidio correspondiente y hasta 3
+Unidades de Fomento una vez obtenida la
+recepción final de la vivienda construida
+por la Dirección de Obras Municipales
+respectiva.
 6. Para el caso de familias seleccionadas condicionalmente, y en cuyo terreno acreditado para la postulación no sea factible la construcción de un proyecto tipo, en ninguna de las opciones propuestas por el SERVIU, se podrá otorgar, si el postulante así lo requiere, un nuevo Certificado de Subsidio para la Adquisición de Vivienda Construida.
 7. Para estas postulaciones, no será exigible el Plan de Habilitación Social.
 8. En caso que la Asesoría Técnica y Jurídica determine mediante el informe de diagnóstico señalado en el punto 5.2. del resuelvo número 5 de esta resolución, que la vivienda existente en el terreno se encuentra en estado habitable y que es posible efectuar su reparación, no se continuará con el proceso de postulación, pagándose a la asesoría la parcialidad de los honorarios señalada en el punto 5.7.1. del Resuelvo 5. Posteriormente la Asesoría Técnica y Jurídica podrá postular al damnificado a los llamados especiales del Programa de Protección del Patrimonio Familiar que se dispongan para la atención de damnificados cumpliendo los requisitos que en ellos se establezcan.
