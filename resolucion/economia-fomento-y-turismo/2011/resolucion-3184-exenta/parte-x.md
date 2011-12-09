@@ -1,0 +1,4 @@
+Por resolución exenta Nº 3.184, de 2 de diciembre de 2011, de esta Subsecretaría, la distribución de la fracción artesanal de la pesquería artesanal de Merluza del sur de la X Región de Los Lagos, correspondiente al mes de diciembre de 2011, expresadas en toneladas, de las áreas que se indican, establecidas en el Régimen Artesanal de Extracción, se efectuará de la siguiente manera:
+Las actividades extractivas autorizadas para el mes de diciembre de 2011 se realizarán, cuando corresponda, en las siguientes fechas:
+Déjanse sin efecto las resoluciones exentas Nº 3, Nº 163, Nº 164, Nº 187, Nº 192, Nº 196, Nº 238 y Nº 239, todas de 2011, y sus modificaciones, todas de esta Subsecretaría de Pesca.
+El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y del Servicio Nacional de Pesca.
