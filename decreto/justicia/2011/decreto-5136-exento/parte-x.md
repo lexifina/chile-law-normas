@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Puyumen", con domicilio en la provincia de Valdivia, XIV Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de diciembre de 2010 y 29 de agosto de 2011, otorgadas ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
