@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia de don Juan Ignacio Eyzaguirre Matte, como miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 30 de septiembre de 2011.
+2.- Desígnase, a contar del 12 de octubre de 2011, a don José Ramón Valente Vias, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+3.- Déjase constancia que don José Ramón Valente Vias, por razones de buen servicio, asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
