@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 132 de 2010, del Ministerio de Salud , que determina el aporte estatal para las entidades administradoras de salud municipal por el periodo comprendido entre los meses de enero a diciembre de 2011, en la siguiente forma:
+1°- Sustitúyese, en su artículo 1º la cifra "$451.818.905.192 (cuatrocientos cincuenta y un mil ochocientos dieciocho millones novecientos cinco mil ciento noventa y dos pesos)" por la siguiente: $451.970.690.040 (cuatrocientos cincuenta y un mil novecientos setenta millones seiscientos noventa mil y cuarenta pesos).
+2º- En todo lo demás se mantiene sin modificar el referido decreto Nº 132, del Ministerio de Salud.
