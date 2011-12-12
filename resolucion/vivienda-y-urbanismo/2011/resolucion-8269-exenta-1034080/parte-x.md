@@ -1,0 +1,6 @@
+1. Apruébase la nómina de 15 postulantes seleccionados en concurso efectuado el día 28 de octubre de 2011 para el otorgamiento de subsidios habitacionales correspondientes al llamado dispuesto por la resolución exenta Nº366 (V. y U.), de 2011, nómina que se adjunta y se entiende que forma parte integrante de esta resolución. Fíjase el número de postulantes seleccionados para las regiones de Valparaíso, Libertador General Bernardo O'Higgins, Maule y Biobío, según se indica en la siguiente tabla:
+.
+2. Fíjase el monto de Unidades de Fomento comprometidas por Región para el financiamiento de los subsidios establecidos en el Resuelvo precedente, correspondiente al llamado a concurso en condiciones especiales para operaciones de adquisición de viviendas construidas del Capítulo Segundo del Fondo Solidario de Vivienda, para el mes de octubre de 2011, según se indica en la siguiente tabla:
+.
+3. Fíjase el monto de Unidades de Fomento comprometidas, de acuerdo a lo establecido mediante la resolución exenta Nº 366 (V. y U.), de 2011, para las Regiones de Valparaíso, Libertador Bernardo O'Higgins, Maule, Biobío, Araucanía y Metropolitana correspondiente al llamado a concurso en condiciones especiales para operaciones de adquisición de viviendas construidas del Capítulo Segundo del citado reglamento, según se indica en las tablas siguientes:
+.
