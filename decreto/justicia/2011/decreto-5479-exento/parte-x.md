@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Fundación Escuela Ecuestre Lipizzana", pudiendo usar el nombre "Escuela Ecuestre Lipizzana", con domicilio en la provincia de Valdivia, Décimo Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 5 de mayo y 27 de septiembre, ambas de 2011, otorgadas ante el Notario Público de Santiago, don Iván Torrealba Acevedo.
