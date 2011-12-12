@@ -1,0 +1,3 @@
+DESIGNA INTEGRANTE QUE INDICA EN EL "CONSEJO CONSULTIVO DEL MERCADO DE CAPITALES"
+Núm. 1.549 exenta.- Santiago, 2 de noviembre de 2011.- Vistos: Lo dispuesto en las resoluciones exentas del Ministerio de Hacienda, Nos. 1.236, de 2008, y 376 y 1.215, de 2010; el artículo 23 del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; y, la resolución Nº 1.600, de la Contraloría General de la República, de 2008, dicto la siguiente
+Resolución:
