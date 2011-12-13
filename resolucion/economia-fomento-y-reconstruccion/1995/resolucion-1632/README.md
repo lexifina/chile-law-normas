@@ -1,6 +1,6 @@
 # Resolución 1632 de 1995, Ministerio de Economía, Fomento y Reconstrucción, publicado el 28 de noviembre de 1995
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=37274&idVersion=1995-11-28>
-- Date: 1995-11-28 (LeyChile (BCN), versión «Texto Original» vigente desde el 28 de noviembre de 1995 (1995-11-28); publicada en el Diario Oficial el 28 de noviembre de 1995, promulgada el 15 de noviembre de 1995)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=37274&idVersion=2011-12-13>
+- Date: 2011-12-13 (LeyChile (BCN), versión «Última Versión» vigente desde el 13 de diciembre de 2011 (2011-12-13))
 - Text layer: html
 - Units: 1
