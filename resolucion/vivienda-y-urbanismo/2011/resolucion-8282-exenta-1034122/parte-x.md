@@ -1,0 +1,3 @@
+1. Apruébase el proyecto que se identifica a continuación, el cual cuenta con Calificación Condicional, y los recursos respectivos para el otorgamiento de subsidios habitacionales en la modalidad Proyectos de Construcción del Programa Fondo Solidario de Vivienda en su Capitulo Primero, para el concurso convocado mediante resolución exenta Nº 699 (V. y U.), de 2011 :
+.
+2. Los subsidios asignados mediante la presente resolución, ascendentes a un total de 41.497 Unidades de Fomento, se imputarán a los recursos dispuestos para el Fondo Solidario de Vivienda del Programa de Reconstrucción de Viviendas, de la Región de la Araucanía, para el año 2011.
