@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Acción Laboral", que podrá usar también el nombre de "O.N.G. Acción Laboral", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 186, con fecha 26 de julio de 2011, en la Notaría de Concepción, de don Manuel Córdova Navarrete, suplente del titular don Carlos Miranda Jiménez, y la escritura pública de fecha 11 de noviembre de 2011, otorgada ante don Carlos Alberto Miranda Jiménez.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
