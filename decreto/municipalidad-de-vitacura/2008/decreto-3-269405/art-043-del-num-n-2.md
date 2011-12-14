@@ -251,6 +251,9 @@ Las Tranqueras 1851 Centro Cultural
 4. Av. Manquehue 1320 Actividades de
 desarrollo espiritual o
 religioso
+3. Av. Manquehue 1320, Actividades de
+Las Hualtatas 6060 desarrollo espiritual o
+religioso
 5 Av. Padre Hurtado
 848, Mar Jónico 8860 Actividades de
 desarrollo espiritual
@@ -273,6 +276,11 @@ _______________________________
 3/2991, D.O. 06.12.05. (Enmienda Nº 5)
 (2) Modificado por Decreto Alcaldicio sección 1ª Nº
 3/473, D.O. 04.03.02. (Enmienda Nº 2)
+NOTA:
+En los predios en que se desarrollan Actividades de desarrollo espiritual o religioso, identificados en el cuadro precedente, se permitirá:
+a) Un coeficiente de ocupación de suelo de 0,65.
+b) Una altura de máxima de edificación, sólo para
+los edificios destinados a templos.
 c) Equipamiento de Educación
 Cuadro 55: Zona U-Ee1, Uso Equipamiento Especial Nº 1, Educación
 1. Av. Luis Pasteur 5418 Establecimiento
@@ -283,55 +291,51 @@ educacional
 educacional
 4. Av. Luis Pasteur 6335 Establecimiento
 educacional
-5. Av. Luis Pasteur 6600 Establecimiento
+5. Av. Luis Pasteur 6700 Establecimiento
 educacional
-6. Av. Luis Pasteur 6700 Establecimiento
-educacional
-7. Av. Nueva Costanera
+6. Av. Nueva Costanera
 4190 Establecimiento
 educacional
-8. Av. Padre Hurtado 1150 Establecimiento
+7. Av. Padre Hurtado 1150 Establecimiento
 educacional
-9. Av. Presidente Kennedy
+8. Av. Presidente Kennedy
 5850 Establecimiento
 educacional
-10. Av. Vitacura 7404,
-El Aromo 7367 Establecimiento
+9. Av. Vitacura 10.15(1) Establecimiento
 educacional
-11. Av. Vitacura 10.15(1) Establecimiento
-educacional
-12. Costanera Norte Establecimiento
+10. Costanera Norte Establecimiento
 Av. Santa María 6.400 Educacional
-13. Costanera Norte Av.
+11. Costanera Norte Av.
 Santa María 6480 Establecimiento
 educacional
-14. El Litre 1410 Establecimiento
+12. El Litre 1410 Establecimiento
 educacional
-15. Las Hualtatas 7440 Establecimiento
+13. Las Hualtatas 7440 Establecimiento
 educacional
-16. Las Hualtatas
+14. Las Hualtatas
 10500 (*) Establecimiento
 educacional
-17. Las Tranqueras 1180 Establecimiento
+15. Las Tranqueras 1180 Establecimiento
 educacional
-18. Lo Arcaya 1970 Establecimiento
+16. Lo Arcaya 1970 Establecimiento
 educacional
-19 Lo Beltrán 8751,
+17. Lo Beltrán 8751,
 Las Tranqueras 1851 Establecimiento
 Educacional
-20. Padre Damián de
+18. Padre Damián de
 Veuster 2215 Establecimiento
 educacional
-21. Parque Antonio
+19. Parque Antonio
 Rabat 6150 Establecimiento
 educacional
-22. San Damián 0100 Establecimiento
+20. San Damián 0100 Establecimiento
 educacional
-23. Vía Morada 5.400 Establecimiento
+21. Vía Morada 5.400 Establecimiento
 educacional
 (*) Para todos los efectos se entenderá que este Equipamiento limita con Costanera Sur Av. San Josemaría Escrivá de Balaguer. (1)
 d) Equipamiento de Salud (2)
 Cuadro 56: Zona U-Ee1, Uso Equipamiento Especial Nº 1, Salud
+1. Av. Luis Pasteur 5292 Atenciones de salud
 1. Av. Presidente Kennedy 3210 Atenciones de salud
 2. Av. Tabancura 1141 y 1185 Atenciones de salud
 3. Av. Vitacura 5951 Atenciones de salud
