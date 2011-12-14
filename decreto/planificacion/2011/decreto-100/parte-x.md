@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 13 de septiembre de 2011, la renuncia voluntaria presentada por doña Loreto Alejandra Seguel King, RUN Nº 9.306.706-1, Profesional, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación en la Secretaría Regional Ministerial de Planificación y Coordinación, Región Metropolitana.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
