@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 26 al Plan Regulador Comunal de Vitacura denominada "Equipamiento Especial Nº 1 Comunal", que comprende la modificación de los artículos Nº 8, 35 y 43 de la ordenanza local y del plano de Usos de Suelo (Lámina 2) del Plan Regulador Comunal de Vitacura.
