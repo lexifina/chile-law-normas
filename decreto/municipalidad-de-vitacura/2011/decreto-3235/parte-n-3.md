@@ -1,0 +1,1 @@
+3. Publíquese el presente decreto en el Diario Oficial, junto al Texto aprobatorio de la Modificación Nº 26, aprobada por el decreto del punto 14 de los Vistos, en conformidad a lo dispuesto en el artículo 2.1.11. De la Ordenanza General de Urbanismo y Construcciones.
