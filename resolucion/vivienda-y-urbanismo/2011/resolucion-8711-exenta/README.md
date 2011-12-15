@@ -1,0 +1,6 @@
+# Resolución 8711 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINAS DE POSTULANTES SELECCIONADOS PARA EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES, Y TÍTULO II, SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS, DEL SEGUNDO LLAMADO NACIONAL 2011, CORRESPONDIENTE AL DECRETO Nº 1, DE 2011, Y DEJA SIN EFECTO SOLICITUDES DE POSTULACIÓN AL LLAMADO REFERIDO; Y MODIFICA RESOLUCIÓN Nº 5.629 EXENTA, DE 2011, QUE DISPONE ASIGNACIÓN DE RECURSOS POR ALTERNATIVA DE POSTULACIÓN Y/O TÍTULOS DENTRO DE LA REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DEL SUBSIDIO DIRECTO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1034168&idVersion=2011-12-15>
+- Date: 2011-12-15 (LeyChile (BCN), versión «Única» vigente desde el 15 de diciembre de 2011 (2011-12-15); publicada en el Diario Oficial el 15 de diciembre de 2011, promulgada el 12 de diciembre de 2011)
+- Text layer: html
+- Units: full text (no article headings found)
