@@ -1,0 +1,4 @@
+Modifícase la resolución exenta N° 4.079 (V. y U.), de 2010 , en el siguiente sentido:
+1. Reemplázase en el cuadro inserto en el Resuelvo 1, en la fila correspondiente a la Región de Los Lagos, en la columna de Recursos (UF) el guarismo "355.335,00" por "353.173,80", de manera que en la fila del Total País se reemplaza el guarismo "4.253.637,91" por "4.251.476,71".
+2. Reemplázase en el cuadro inserto en el resuelvo 2, en la fila correspondiente al Proyecto Vivir Mejor, en la columna Total Sub. Localización Adquisición (UF), el guarismo "7.100" por "4.938,8".
+3. Reemplázase en el cuadro inserto en el Resuelvo 4, en la fila correspondiente a la Región de Los Lagos, en las columnas "Subsidio Localización" y "Total UF" los guarismos "103.551,00" por "101.189,80" y "355.335,00" por "353.173,80" respectivamente, de manera que en la fila "Total País" se reemplazan los guarismos "1.137.167,91" por "1.135.006,71" y "4.253.637,91" por "4.251.476,71".
