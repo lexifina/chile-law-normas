@@ -1,0 +1,1 @@
+El Consejo de la Sociedad Civil de la Dirección de Bibliotecas, Archivos y Museos, en adelante "el Consejo", será autónomo en sus decisiones y tendrá sólo carácter consultivo, no obligando por ello con sus acuerdos a la Dirección de Bibliotecas, Archivos y Museos, en adelante "la Dibam".
