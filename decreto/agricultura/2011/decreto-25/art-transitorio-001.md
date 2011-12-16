@@ -1,0 +1,1 @@
+Artículo 1º.- La Corporación Nacional Forestal deberá publicar el Registro de Operadores Forestales en su página web institucional en un plazo de 60 días hábiles, a contar de la publicación del presente decreto en el Diario Oficial.
