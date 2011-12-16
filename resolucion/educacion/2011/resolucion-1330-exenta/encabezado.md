@@ -1,0 +1,5 @@
+CREA Y APRUEBA REGLAMENTO DEL CONSEJO DE LA SOCIEDAD CIVIL
+Núm. 1.330 exenta.- Santiago, 6 de diciembre de 2011.- Vistos: El DFL Nº 5.200, de 1929, y el DFL Nº 281, de 1931, ambos del Ministerio de Educación; la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; las resoluciones exentas Nos413 y 608 de 2009, ambas de la Dirección de Bibliotecas, Archivos y Museos y la ley 20.500 de 2011, sobre Asociaciones y Participación Ciudadana en la Gestión Pública.
+Considerando: Que en virtud de la resolución exenta Nº 608 de fecha 26 de junio de 2009, de la Dirección de Bibliotecas, Archivos y Museos, se determinó la elaboración de un Reglamento que establezca la composición, funcionamiento, capacidad de acción y principales modalidades de participación del Consejo de la Sociedad Civil de la Dirección de Bibliotecas, Archivos y Museos.
+Resuelvo:
+Créase y apruébese el siguiente Reglamento del Consejo de la Sociedad Civil de la Dirección de Bibliotecas, Archivos y Museos.
