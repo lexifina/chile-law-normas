@@ -1,0 +1,1 @@
+Artículo 2º.- La Corporación efectuará la primera evaluación de desempeño durante el año 2013, respecto de aquellos operadores forestales que se hubieran inscrito desde la entrada en vigencia de este reglamento.
