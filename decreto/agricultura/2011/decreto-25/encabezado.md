@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DE OPERADORES FORESTALES DEL DECRETO LEY N° 701, DE 1974, SOBRE FOMENTO FORESTAL, MODIFICADO POR LEY Nº 20.488
+Núm. 25.- Santiago, 25 de mayo de 2011.- Visto: Lo dispuesto en el decreto ley Nº 701, de 1974, sobre Fomento Forestal cuyo texto fue reemplazado por el decreto ley Nº 2.565, de 1979, y sus modificaciones; el DFL Nº 294, de 1960, del Ministerio de Hacienda, orgánico del Ministerio de Agricultura y el artículo 32, Nº 6, de la Constitución Política de la República.
+Decreto:
+Apruébase el siguiente reglamento que establece los requisitos y obligaciones aplicables a personas naturales y jurídicas que se incorporen al Registro de Operadores Forestales de la Corporación Nacional Forestal, de conformidad a lo establecido en el artículo 36 del decreto ley Nº 701, de 1974 , cuyo texto fue reemplazado por el decreto ley Nº 2.565, de 1979 , y sus modificaciones.
