@@ -1,0 +1,1 @@
+Artículo 11 K.- Se mantendrá la obligación del pago de las cotizaciones obligatorias por parte de los trabajadores independientes, cuando existan retenciones que no hayan sido enteradas en arcas fiscales por los agentes retenedores.
