@@ -1,0 +1,1 @@
+Artículo séptimo.- Las obligaciones para la Superintendencia y las aseguradoras a que se refiere el número 2) del artículo 1°, serán exigibles en el plazo de 12 meses desde la publicación de la presente ley en el Diario Oficial.".
