@@ -1,0 +1,1 @@
+Desígnase a don Rodrigo González Holmes, Subdirector Jurídico del Servicio Nacional de Aduanas, como subrogante de este Director Nacional, en calidad de miembro de la "Comisión Nacional Encargada de Investigar la Existencia de Distorsiones en el Precio de las Mercaderías Importadas", creada por el artículo 9 de la ley 18.525.
