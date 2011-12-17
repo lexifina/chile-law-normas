@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 409, DE 2011
+Núm. 1.055 exento.- Santiago, 14 de noviembre de 2011.- Vistos: Lo dispuesto en el decreto ley Nº 799, de 1974, y sus modificaciones; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en el oficio circular Nº 26, de 2003, de los Ministerios de Hacienda e Interior; en el decreto Nº 409, de 2011, del Ministerio de Economía, Fomento y Turismo y en el memorándum Nº 470131111, de 2011, de Servicios Generales.
+Considerando:
+Que, mediante el decreto Nº 409, de 25 de abril de 2011, se asignó y autorizó la circulación de los vehículos que indica de la Subsecretaria de Economía y Empresas de Menor Tamaño.
+Que, mediante el memorándum Nº 470131111, de 30 de septiembre de 2011, de Servicios Generales, se ha solicitado modificar el aludido decreto en el sentido de autorizar la circulación de un vehículo fiscal asignado a la Secretaría Regional Ministerial de Economía de la Región de Los Ríos y de cambiar el color establecido al vehículo fiscal asignado a la Secretaría Regional Ministerial de Economía de la Región del Libertador General Bernardo O'Higgins.
+Decreto:
