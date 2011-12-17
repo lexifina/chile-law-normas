@@ -1,0 +1,1 @@
+Artículo 11 H.- El Servicio de Impuestos Internos informará los beneficios del Sistema Único de Prestaciones Familiares para su compensación, con el monto de las cotizaciones previsionales que les corresponda realizar a los trabajadores independientes a que se refiere el inciso primero del artículo 89 de la ley y su respectivo reglamento.
