@@ -2,8 +2,11 @@
 TITULO PRELIMINAR
 TITULO I De la Afiliación
 TITULO II De las Cotizaciones de los Depósitos de Ahorro Previsional Voluntario, del Ahorro Previsional Voluntario Colectivo y de la Cuenta de Ahorro Voluntario
-1. De las Cotizaciones
-2. De los Depósitos en Cuenta de Ahorro Voluntario
+1. De las Cotizaciones de Afiliados Dependientes
+2. De las Cotizaciones de Afiliados Independientes No Obligados a Cotizar
+3. De las cotizaciones de afiliados independientes obligados a cotizar
+4. De las Cotizaciones de Afiliados Voluntarios
+5. De los Depósitos en Cuenta de Ahorro Voluntario
 TITULO III De las Comisiones Médicas Regionales
 TITULO IV De la Comisión Médica Central
 TITULO V Del financiamiento de los exámenes para la calificación de invalidez
