@@ -1,0 +1,1 @@
+Artículo tercero.- Las modificaciones contenidas en los artículos 2° y 3°, y en los números 1), 3) y 4) del artículo 4°, comenzarán a regir a partir del primer día del séptimo mes siguiente al de su publicación en el Diario Oficial.
