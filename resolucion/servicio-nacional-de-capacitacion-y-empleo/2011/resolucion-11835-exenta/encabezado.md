@@ -1,0 +1,7 @@
+APRUEBA NORMA TÉCNICA PARA LA INCORPORACIÓN DE ORGANISMOS TÉCNICOS DE CAPACITACIÓN AL REGISTRO ESPECIAL CONTEMPLADO EN EL PÁRRAFO TERCERO DE LA LETRA E) DEL ARTÍCULO 46 DE LA LEY Nº 19.518
+Núm. 11.835 exenta.- Santiago, 6 de diciembre de 2011.- Teniendo presente:
+1.- Lo dispuesto en el artículo 20 letra b) y artículo 46 letra e), párrafo tercero, de la ley Nº 19.518 que crea una categoría especial de entidades sin fines de lucro dentro del Registro Nacional de Organismos Técnicos de Capacitación, consignado en el artículo 19 del mencionado cuerpo legal.
+2.- La resolución exenta Nº 13 de 6 de enero de 1998, publicado en el Diario Oficial de 6 de febrero de 1998, que abre el Registro de la Categoría Especial de organismos técnicos de capacitación, contemplada en las normas señaladas en el punto anterior.
+3.- Lo preceptuado en la letra c) del numeral segundo de la parte resolutiva de la resolución exenta Nº 13, ya singularizada, que señala que las entidades deben disponer de infraestructura y personal adecuado, por lo que es necesario actualizar mediante una norma técnica dicho requerimiento, a fin de que sea conocido por las entidades que postulan a a ingresar a este Registro.
+Vistos: Lo expuesto y lo dispuesto en el artículo 85 Nº 5 de la ley Nº 19.518 sobre Estatuto de Capacitación y Empleo y lo señalado en la resolución Nº 1.600 de 2008, de la Contraloría General de la República, que establece normas sobre exención del trámite de toma de razón.
+Resuelvo:
