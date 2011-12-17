@@ -1,0 +1,1 @@
+Artículo quinto.- La modificación contenida en el N° 2) del artículo 4° regirá respecto de los seguros de vida a que se refiere dicha disposición, que se contraten a partir de la fecha de publicación de esta ley en el Diario Oficial, y para todos los nuevos aportes enterados, desde esa fecha, en las pólizas ya contratadas.
