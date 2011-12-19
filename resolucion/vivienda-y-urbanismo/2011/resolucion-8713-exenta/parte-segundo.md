@@ -1,0 +1,2 @@
+SEGUNDO:
+Por el presente instrumento se suscribe el contrato definitivo, el cual se regirá íntegramente por las Bases Administrativas y Técnicas de la Licitación Pública Nº 587-11-LP11, como asimismo, sus Anexos y propuestas técnica y económica, documentación que se entiende formar parte integrante del presente contrato; asimismo, se regirá por las normas legales y reglamentarias pertinentes. El contrato que en este acto se suscribe deja constancia del acuerdo de voluntades y especifica los términos de los instrumentos ya señalados, reproduciendo los aspectos más relevantes.

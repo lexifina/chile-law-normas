@@ -1,0 +1,1 @@
+3. Déjase establecido que el plazo de vigencia del contrato que se aprueba, empezará a regir el día hábil siguiente a la notificación que se haga a la empresa adjudicataria de la total tramitación de la presente resolución y el plazo del contrato será de 24 meses (veinticuatro meses) conforme se indica en el instrumento señalado.
