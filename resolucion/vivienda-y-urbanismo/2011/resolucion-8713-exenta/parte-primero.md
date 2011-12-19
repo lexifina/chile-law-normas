@@ -1,0 +1,2 @@
+PRIMERO:
+Mediante resolución exenta Nº 5.462, de fecha 7 de septiembre de 2011, del Ministerio de Vivienda y Urbanismo, se adjudicó a la empresa Latin Telecomunicaciones S.A. la licitación pública Nº 587-11-LP11, destinada a contratar el Servicio de Mantenimiento Preventivo y Correctivo para la Red de Videoconferencia del MINVU, aprobando en el mismo acto las respuestas a las consultas formuladas.
