@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Provincial de la Discapacidad", que podrá usar también el nombre de "COPRODI", con domicilio en la provincia de Biobío, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de marzo de 2009 y 5 de mayo de 2011, ambas otorgadas ante el Notario Público de Los Ángeles, don Selim Parra Fuentealba.
