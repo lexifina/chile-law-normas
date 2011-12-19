@@ -1,0 +1,1 @@
+Certifícase, por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Público de Telefonía Móvil, otorgada por decreto supremo Nº894, de 2007, del Ministerio de Transportes y Telecomunicaciones , a la empresa Vector S.A., RUT Nº76.845.970-3, con domicilio en Vitacura N°2939, piso 15, comuna de Las Condes, Región Metropolitana.
