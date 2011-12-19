@@ -1,0 +1,6 @@
+DÉCIMO:
+Toda información, datos, documentos, registros, estadísticas y archivos de todo tipo que la Empresa o los integrantes de su equipo de trabajo, sus dependientes, contratistas u otras personas vinculadas a ella, conozcan o llegaren a conocer con ocasión o a propósito del contrato y sus actividades complementarias, se tratarán como información confidencial y propiedad intelectual del MINVU. La Empresa no podrá hacer uso de la información, excepto que esté expresamente autorizado por el MINVU, y ajustándose en todo caso a las disposiciones de la ley Nº 19.628, sobre protección de la vida privada o protección de datos de carácter personal.
+El incumplimiento de esta obligación autorizará al MINVU para poner término anticipado al contrato y cobrar la boleta de garantía, y dará lugar a la interposición de las acciones judiciales que correspondan.
+Las disposiciones de la presente cláusula no se aplicarán en los siguientes casos:
+- Cuando la información a la fecha en que se revela sea de dominio público por motivos que no resulten del incumplimiento de esta cláusula por parte de la Empresa, los integrantes de su equipo de trabajo, sus dependientes, contratistas u otras personas relacionadas con ella.
+- Cuando por virtud de la ley, o por resolución judicial, la Empresa sea obligada a revelar la referida información.
