@@ -1,0 +1,6 @@
+ACTUALIZA ASIGNACIÓN DE VEHÍCULOS FISCALES A FUNCIONARIOS QUE INDICA DE LA SUBSECRETARÍA DEL TRABAJO
+Núm. 294.- Santiago, 9 de diciembre de 2011.- Vistos: Lo dispuesto en el decreto con fuerza de ley Nº 1, de 1967, que establece Reestructuración y Fija Funciones de la Subsecretaría del Trabajo; las normas del decreto ley Nº 799, de 1974, modificado por el decreto con fuerza de ley Nº 12-2.345, de 1979, del Ministerio del Interior; decreto Nº 19, de fecha 22 de enero del año 2001, del Ministerio de Hacienda; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y el decreto exento Nº 231, de fecha 6 de agosto del año 2009, del Ministerio del Trabajo y Previsión Social.
+Considerando:
+1.- Que para el adecuado desempeño de las actividades propias de los cargos del Ministro del Trabajo y Previsión Social, del Subsecretario del Trabajo, de los Secretarios Regionales Ministeriales y Jefe de la División de Administración y Finanzas de esta Cartera de Estado, se requiere actualizar la nómina de vehículos motorizados para su desplazamiento por distintos lugares en el ejercicio de sus funciones.
+2.- Que, en consecuencia, resulta de estricta necesidad actualizar la nómina de los funcionarios antes indicados y de los conductores de los vehículos motorizados requeridos para el normal cumplimiento de sus labores institucionales.
+Decreto:
