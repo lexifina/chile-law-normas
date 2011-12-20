@@ -1,0 +1,8 @@
+APRUEBA REGLAMENTO ORGÁNICO DEL SERVICIO MÉDICO LEGAL
+Santiago, 29 de agosto de 2011.- Hoy se decretó lo que sigue:
+Núm. 580.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República, cuyo texto refundido, coordinado y sistematizado fue aprobado a través del decreto Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue aprobado por el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; decreto ley Nº 3.346, de 1980, que fija el texto de la Ley Orgánica del Ministerio de Justicia; decreto Nº 1.597, de 1980, del Ministerio de Justicia, que establece el Reglamento Orgánico del Ministerio de Justicia; ley Nº 20.065, de 2005, sobre Modernización, Regulación Orgánica y Planta del Personal del Servicio Médico Legal; y lo indicado en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Considerando:
+1.- Que, con fecha 21 de octubre de 2005, se publicó en el Diario Oficial la ley Nº 20.065 , sobre Modernización, Regulación Orgánica y Planta del Personal del Servicio Médico Legal, cuyo articulado dispone la expedición de normas reglamentarias necesarias para su ejecución.
+2.- Que, atendido el proceso de modernización del Servicio Médico Legal, y en cumplimiento de las disposiciones de la mencionada ley, corresponde dictar un reglamento orgánico acorde con la realidad actual de dicho servicio, así como los avances en materias técnicas y administrativas del órgano.
+Decreto:
+Apruébase el siguiente Reglamento Orgánico del Servicio Médico Legal:
