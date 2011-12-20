@@ -1,0 +1,3 @@
+1.- Desígnase a don Vinko Andrés Fodich Andrade (12.584.513-8), actual Jefe de División, grado 3º de la EUS, como Subsecretario de Prevención del Delito Subrogante, en caso de ausencia o impedimento del titular, a contar de esta fecha.
+2.- La subrogancia que se establece en el párrafo anterior, operará automáticamente, cualquiera sea el período de ausencia del Subsecretario de Prevención del Delito, y se ejercerá con todas las atribuciones y potestades del subrogado.
+3.- Por razones impostergables de buen servicio, en caso de ausencia o impedimento del titular, la presente subrogancia operará de inmediato, sin esperar la total tramitación del presente decreto.
