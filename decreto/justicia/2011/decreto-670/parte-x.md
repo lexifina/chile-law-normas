@@ -1,0 +1,2 @@
+1.- Nómbrase a don Antonio Schenone Hernández, RUN Nº 6.554.972-7, como Síndico Privado de Quiebras, para que ejerza sus funciones en las Regiones Metropolitana, de Valparaíso y del Libertador Bernardo O'Higgins.
+2.- Inclúyase a don Antonio Schenone Hernández en la Tercera Nómina Nacional de Síndicos, fijada por el decreto Nº 1.071, de 10 de noviembre de 1983, del Ministerio de Justicia , publicada en el Diario Oficial el 10 de diciembre del mismo año.
