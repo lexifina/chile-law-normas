@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Superación de la Pobreza y Vida Apícola", que podrá usar también el nombre de "O.N.G. Plan Bee", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 1294-2011, con fecha 7 de octubre de 2011, en la Notaría de Santiago, de doña María Angélica Zagal Cisternas.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
