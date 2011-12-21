@@ -1,0 +1,4 @@
+1º Autorízase a la empresa Servicios de Ingeniería y Laboratorio S.A., representada legalmente por Giacomo Biancardi Pastene, domiciliado legalmente en Vasco de Gama Nº 6266, comuna de Peñalolén, como Organismo de Inspección de Sistemas Solares Térmicos Instalados.
+2º La presente resolución será válida mientras el Laboratorio de Ensayos cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+3º Esta autorización tendrá una vigencia de 1 año, contado desde la fecha de emisión de este documento o hasta que el proceso de acreditación iniciado por Servicios de Ingeniería y Laboratorio S.A. ante el Instituto Nacional de Normalización para la realización de inspecciones a sistemas solares térmicos instalados, haya finalizado con un rechazo.
+4º Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
