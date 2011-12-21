@@ -1,0 +1,12 @@
+MODIFICA RESOLUCIONES Nos 365, 366, 697 Y 699 EXENTAS, DE 2011, QUE LLAMAN A CONCURSO EN CONDICIONES ESPECIALES PARA PROYECTOS DE ADQUISICIÓN Y CONSTRUCCIÓN DE VIVIENDAS PARA EL PROGRAMA FONDO SOLIDARIO DE VIVIENDA EN REGIONES QUE INDICA
+Santiago, 13 de diciembre de 2011.- Hoy se resolvió lo que sigue:
+a) El DS Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+b) El DS Nº 332 (V. y U.), de 2000, y sus modificaciones, que reglamenta Sistema de Atención Habitacional para Situaciones de Emergencia;
+c) La resolución exenta Nº 365 (V. y U.), publicada en el Diario Oficial con fecha 22 de enero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para operaciones de adquisición de viviendas construidas del Programa Fondo Solidario de Vivienda en su Capítulo Primero para las regiones que indica;
+d) La resolución exenta Nº 366 (V. y U.), publicada en el Diario Oficial con fecha 22 de enero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para operaciones de adquisición de viviendas construidas del Programa Fondo Solidario de Vivienda en su Capítulo Segundo para las regiones que indica;
+e) La resolución exenta Nº 697 (V. y U.), publicada en el Diario Oficial con fecha 4 de febrero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de Construcción del Programa Fondo Solidario de Vivienda en su Capítulo Segundo para las regiones que indica;
+f) La resolución exenta Nº 699 (V. y U.), publicada en el Diario Oficial con fecha 4 de febrero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de Construcción del Programa Fondo Solidario de Vivienda en su Capitulo Primero para las regiones que indica, y
+Considerando:
+a. La necesidad de posibilitar la adscripción de beneficiarios de los llamados especiales de la modalidad de adquisición de vivienda construida, a proyectos de construcción en nuevos terrenos que se encuentren seleccionados, a fin de que los proyectos puedan ejecutarse, no obstante la renuncia de beneficiarios a dichos proyectos.
+b. La necesidad de definir los plazos de calificación de los proyectos de construcción de viviendas en sitio propio y, en el caso de no ser calificados, posibilitar su ejecución a través de los proyectos de construcción con proyecto tipo, dicto la siguiente
+Resolución:
