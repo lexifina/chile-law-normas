@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a todas las direcciones y unidades municipales, al Juzgado de Policía Local de Curacautín; cúmplase y, hecho, archívese.- Jorge R. Saquel Albarrán, Alcalde.- Daniel Iván Olate Arriagada, Secretario Municipal.
