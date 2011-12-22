@@ -1,0 +1,8 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL LLAMADO NACIONAL 2011 Y DISPONE ASIGNACIÓN DE RECURSOS POR REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES EN SUS TÍTULO I MEJORAMIENTO DEL ENTORNO, TÍTULO II MEJORAMIENTO DE LA VIVIENDA Y TÍTULO III AMPLIACIÓN DE LA VIVIENDA
+Santiago, 13 de diciembre de 2011.- Hoy se resolvió lo que sigue:
+Núm. 8.939 exenta.- Visto:
+1) El DS Nº 255 (V. y U.), de 2006, que regula el Programa de Protección del Patrimonio Familiar, y sus modificaciones;
+2) La resolución exenta Nº 8.816 (V. y U.), de 2010, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2011 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+3) La resolución exenta Nº 5.626 del Ministerio de Vivienda y Urbanismo , de fecha 13 de septiembre de 2011, que realiza el llamado a postulación Nacional para el desarrollo de proyectos del Programa de Protección del Patrimonio Familiar en su modalidad regulada por el Capítulo II de la atención de Condominios de Viviendas Sociales, y distribuye regionalmente los recursos de dicho programa.
+Considerando: Que cerrado el proceso de postulación del mes de octubre año 2011, del llamado del programa regular del Programa de Protección del Patrimonio Familiar, se procedió a seleccionar a los beneficiarios de acuerdo a lo señalado en el DS N° 255/2006 (V. y U.), dicto la siguiente
+Resolución:
