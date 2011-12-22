@@ -1,0 +1,6 @@
+# Resolución 311 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: PONE TERMINO ADMINISTRATIVO A CONVENIO MARCO UNICO REGIONAL SUSCRITO POR EGIS ANTAMARO LIMITADA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1035320&idVersion=2011-12-22>
+- Date: 2011-12-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de diciembre de 2011 (2011-12-22); publicada en el Diario Oficial el 22 de diciembre de 2011, promulgada el 14 de marzo de 2011)
+- Text layer: html
+- Units: full text (no article headings found)
