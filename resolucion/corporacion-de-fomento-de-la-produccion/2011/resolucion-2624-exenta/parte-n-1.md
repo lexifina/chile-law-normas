@@ -1,0 +1,2 @@
+1°. Déjase sin efecto la resolución (E) N° 1.801, de 2010 , del Vicepresidente Ejecutivo de CORFO, que aprobó el Reglamento del Programa de Desarrollo de Proveedores - PDP.
+Sin perjuicio de lo anterior, los proyectos que se encuentren en ejecución o cuya iniciativa haya sido enviada por el Agente Operador Intermediario a Formulación previo a la publicación del presente Reglamento en el Diario Oficial, seguirán rigiéndose por el Reglamento vigente en dicho momento.
