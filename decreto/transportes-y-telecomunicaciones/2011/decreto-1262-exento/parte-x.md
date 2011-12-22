@@ -1,0 +1,1 @@
+Certifícase, de conformidad con lo dispuesto en el artículo 23º, de la ley, la extinción de las concesiones de radiodifusión sonora en frecuencia modulada, abajo individualizadas, por vencimiento de plazo:
