@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON ARTURO VALENTIÉ FERNÁNDEZ AL CARGO DE SECRETARIO MINISTERIAL DE EDUCACIÓN DE LA REGIÓN DE ARICA Y PARINACOTA
+Núm. 341.- Santiago, 7 de octubre de 2011.- Vistos: Las atribuciones que me confiere la Constitución Política en su artículo 32 Nº 10; el DFL Nº 29, de 16 de marzo de 2005, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834; el decreto supremo Nº 163/2010, del Ministerio de Educación ; ley Nº 19.175 Orgánica Constitucional sobre Gobierno y Administración Regional; y la resolución 1.600 de la Contraloría General de la República.
+Decreto:
