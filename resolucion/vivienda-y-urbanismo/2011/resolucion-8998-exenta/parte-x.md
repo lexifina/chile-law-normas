@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta N° 276 (V. y U.), de 2011 , en el sentido de reemplazar en el cuadro inserto en el Resuelvo 1. la fila correspondiente a la beneficiaria doña Zoila Rosa Orellana Yáñez, cédula de identidad N° 6.257.213-2, por la siguiente:
+2. El mayor monto de subsidio asignado mediante el Resuelvo 1. de la presente resolución, ascendente a un total de 25 unidades de fomento, se imputará a los recursos dispuestos para el Fondo Solidario de Vivienda del Programa de Reconstrucción de Viviendas, de la Región del L.B. O'Higgins, para el año 2011.
