@@ -1,0 +1,1 @@
+Cuatro: Adicionalmente y, de manera facultativa, los titulares de registros sanitarios podrán presentar la información requerida en los numerales uno y dos de la presente resolución, acompañada de una minuta firmada por el representante legal y por un abogado habilitado para el ejercicio de la profesión.
