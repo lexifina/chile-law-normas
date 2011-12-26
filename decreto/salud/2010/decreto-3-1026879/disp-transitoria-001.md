@@ -1,0 +1,5 @@
+PRIMER Artículo TRANSITORIO:
+DE LOS REGISTROS SANITARIOS.
+Los registros sanitarios concedidos al amparo del Decreto Supremo N° 1.876, de 1995 del Ministerio de Salud, que por este acto se deroga, mantendrán su validez y vigencia. Con todo, el Instituto de Salud Pública, mediante resolución fundada, podrá requerir los antecedentes que estime pertinentes para la actualización de los registros sanitarios, con el fin de dar cumplimiento a las disposiciones de este reglamento, concediendo un plazo para ello, el que no podrá ser inferior a un año.
+Las disposiciones que este reglamento dispone en materia de rotulado serán exigibles al año siguiente contado desde su vigencia.
+Las solicitudes de registro sanitario que se encuentren en tramitación a la fecha de entrada en vigencia de este Reglamento deberán ser retiradas dentro de los 30 días siguientes, pudiendo ser reingresadas dentro de los 5 meses siguientes, sin cobro arancelario, cumpliendo con los requisitos y formalidades que esta reglamentación establece. Aquellas solicitudes que no sean retiradas dentro del plazo establecido, serán denegadas de plano.
