@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Ñiquén, VIII Región, señal distintiva XQK-164, individualizada en la letra f) de los Vistos, cuyo titular era Urra y Rojas Limitada, RUT Nº 76.227.780-8.
