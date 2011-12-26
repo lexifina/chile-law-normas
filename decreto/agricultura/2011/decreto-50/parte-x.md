@@ -1,0 +1,1 @@
+Acéptase, a contar del 18 de abril de 2011, la renuncia voluntaria de don Guillermo Víctor Donoso Harris, RUT 8.667.432-7, a su cargo de Director Nacional del Instituto de Investigaciones Agropecuarias.
