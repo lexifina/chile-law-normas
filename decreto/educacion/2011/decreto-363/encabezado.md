@@ -1,0 +1,3 @@
+OTORGA A DON SERGIO ALFREDO CAMPOS ULLOA PREMIO NACIONAL DE PERIODISMO 2011
+Núm. 363.- Santiago, 4 de noviembre de 2011.- Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; Ley Nº 19.169 sobre Premios Nacionales; Ley Nº 20.481 de Presupuestos del Sector Público para el año 2011; resolución Nº 1.600, de 2008, de la Contraloría General de la República y Acta de Sesión del Jurado de 1º de septiembre de 2011.
+Decreto:
