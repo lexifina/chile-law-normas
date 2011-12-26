@@ -1,1 +1,0 @@
-Artículo 72 c. El Instituto establecerá un procedimiento especial para la evaluación de los medicamentos complementarios, que sea adecuado a su naturaleza y al avance de la investigación científica en la materia.

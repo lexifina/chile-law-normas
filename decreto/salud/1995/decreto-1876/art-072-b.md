@@ -1,1 +1,0 @@
-Artículo 72 b. El régimen de comercialización de los medicamentos complementarios será, preferentemente, el de venta directa en establecimientos A y B, salvo que el Instituto, por resolución fundada, determine otra condición de venta.
