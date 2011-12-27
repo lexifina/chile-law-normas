@@ -1,0 +1,12 @@
+Artículo preliminar: Para los efectos de la presente resolución, respecto del Reglamento del Sistema Integrado de Subsidio Habitacional, se estará a los siguientes vocablos y sus definiciones:
+Asesoría Social: Actividades de apoyo que deben ser prestadas por parte de la Entidad Patrocinante o por un Prestador de Servicios de Asistencia Técnica a las personas beneficiarias de un subsidio habitacional del Título I del DS Nº 1 (V. y U.), de 2011 , en caso que hayan optado por aplicarlo a la adquisición de una vivienda de un proyecto incluido en la Nómina de Oferta de Proyectos Habitacionales o que hayan postulado colectivamente con o sin proyecto y tienen por objeto informar a las familias respecto del avance de las obras y aportar a su adecuada integración al proyecto habitacional, promoviendo el involucramiento de las familias en el proceso y favoreciendo la integración en el barrio y en la red social. El detalle de esta asesoría se explicita en el artículo 3º de esta resolución.
+DITEC: División Técnica de Estudio y Fomento Habitacional del Ministerio de Vivienda y Urbanismo.
+DOM: Dirección de Obras Municipales.
+Entidad Patrocinante: Persona natural o jurídica, pública o privada, con o sin fines de lucro, tales como cooperativas abiertas de vivienda, corporaciones, fundaciones, inmobiliarias, empresas constructoras e instituciones afines, cuya función sea la de desarrollar proyectos habitacionales y patrocinar grupos de postulantes al subsidio habitacional, si procede.
+MINVU: Ministerio de Vivienda y Urbanismo.
+Prestador de Servicios de Asistencia Técnica o PSAT: Personas naturales o jurídicas, inscritas en el rubro Prestaciones de Asistencia Técnica del Registro Nacional de Consultores del Ministerio de Vivienda y Urbanismo, regido por el DS Nº 135 (V. y U.), de 1978 .
+SEC: Superintendencia de Electricidad y Combustibles.
+Servicios de Asistencia Técnica: Servicios que prestan las Entidades Patrocinantes o los PSAT, según corresponda, a los beneficiarios del Título I, del DS Nº 1 (V. y U.), de 2011, que opten por la alternativa de postulación colectiva modalidad sin proyecto o en la alternativa de postulación individual de una vivienda en sitio propio o en densificación predial, establecidos en el artículo 53 del referido reglamento.
+SEREMI: Secretarías Regionales Ministeriales de Vivienda y Urbanismo.
+SERVIU: Servicios de Vivienda y Urbanización.
+U.F.: Unidad de Fomento.
