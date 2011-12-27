@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Centro de Ex Alumnos del Liceo Católico Atacama", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de noviembre de 2008, 1 de septiembre de 2009, 3 de enero y 1 de julio, ambas de 2011, todas otorgadas ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
