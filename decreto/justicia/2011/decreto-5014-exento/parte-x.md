@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Chilena de la Vía del Entendimiento", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de febrero y 25 de noviembre, ambas de 2010, 27 de mayo y 6 de julio, ambas de 2011, todas otorgadas ante el Notario Público de Santiago, don Iván Tamargo Barros.
