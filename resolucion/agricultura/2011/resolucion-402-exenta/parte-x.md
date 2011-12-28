@@ -1,0 +1,2 @@
+1.- Establézcase como nueva área reglamentada para Lobesia botrana en la Región de Tarapacá, el polígono Nº 1 que involucra parcialmente a la comuna de Alto Hospicio, de 22 vértices, determinado por las siguientes coordenadas UTM, señaladas a continuación:
+2.- Aplíquense las medidas fitosanitarias establecidas en la resolución 2.109, de 2008 y sus modificaciones, de la Dirección Nacional del Servicio Agrícola y Ganadero, según corresponda, en forma inmediata en el área definida en la presente resolución.
