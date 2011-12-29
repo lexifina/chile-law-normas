@@ -1,0 +1,1 @@
+Artículo segundo: En virtud de la modificación precedente, el cuadro de períodos de descanso sanitario contenido en el inciso final del artículo tercero de la resolución exenta 1.449, de 2009, se sustituye por el siguiente:
