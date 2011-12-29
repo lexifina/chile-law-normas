@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y Boletín Oficial de la Armada.- RODRIGO HINZPETER KIRBERG, Vicepresidente de la República.- Alfonso Vargas Lyng, Ministro de Defensa Nacional (S).- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.
+Lo que se transcribe para conocimiento.- Ricardo Maldonado Torres, Subsecretario para las Fuerzas Armadas Subrogante.
