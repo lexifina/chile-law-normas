@@ -1,0 +1,4 @@
+Artículo primero: Modifícase el cuadro de períodos de descanso contenido en el inciso final del artículo tercero de la resolución exenta Nº 1.449, de 2009 , modificada por las resoluciones exentas Nº 2.273, de 2009, Nº 1.897, de 2010, y Nº 1.381, de 2011, todas de este Servicio, que estableció medidas de manejo sanitario por área, hoy agrupaciones de concesiones, en el sentido siguiente:
+a) Incorporar los siguientes segundo y tercer períodos de descanso de la agrupación de concesiones 18 D correspondiente a la XI Región: "Noviembre 2011 - Enero 2012" y "Octubre - Diciembre 2013", respectivamente.
+b) Incorporar los siguientes segundo y tercer períodos de descanso de la agrupación de concesiones 28 A correspondiente a la XI Región: "Enero - Marzo 2014" y "Enero - Marzo 2016", respectivamente.
+c) Incorporar los siguientes primer y segundo períodos de descanso para las agrupaciones de concesiones de la XI Región 18 E, 25 A, 25 B y 28 C:
