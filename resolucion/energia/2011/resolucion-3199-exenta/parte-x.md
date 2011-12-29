@@ -1,0 +1,5 @@
+1°. Modifícase el diseño de la Etiqueta de Eficiencia Energética de modo en espera (standby), respecto de la norma NCh3107.Of2008, en los siguientes aspectos:
+1.1. Marca y modelo: Se permitirá que se agregue de forma alternativa la marca y modelo de acuerdo al formato indicado en anexo A. Podrán coexistir la etiqueta actual y su modificación hasta el 01.11.2012, fecha a partir de la cual será obligatorio, para la certificación y comercialización por parte de los importadores, la utilización de la etiqueta con marca y modelo.
+Para aquellos televisores con bordes de dimensiones menores que la etiqueta:
+1.2. Área de pegado etiqueta standby para televisores: Se permitirá un área de pegado de la etiqueta menor a su dimensión total. Para estos casos no será necesario realizar el ensayo de adherencia.
+1.3. Ensayo de borrado de la etiqueta para televisores: El ensayo de borrado de la etiqueta podrá ser realizado en una superficie diferente al televisor. El ensayo de adherencia no será aplicable para este caso.
