@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Red Sinergia Regional", que podrá usar la sigla "Sinergia Regional", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 21 de septiembre de 2010 y 7 de julio de 2011, otorgadas ante los Notarios Públicos de Concepción, don Juan Pablo Espinosa Schiappacasse, la primera, y don Juan Espinosa Bancalari, la segunda.
