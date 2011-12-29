@@ -1,0 +1,1 @@
+2.- Publíquese en medios de comunicación de alcance nacional, la apertura del Registro establecido en el presente Reglamento y en el Diario Oficial la presente resolución para conocimiento de la ciudadanía.
