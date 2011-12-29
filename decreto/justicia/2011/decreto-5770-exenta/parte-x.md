@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Ayuda a la Rehabilitación Bucofacial", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 2006, 19 de enero de 2009 y 12 de mayo de 2011, otorgadas ante los Notarios Públicos de Concepción, don Juan Espinosa Bancalari, la primera y segunda y don Juan Pablo Espinosa Schiappacasse, la tercera.
