@@ -1,0 +1,3 @@
+DESIGNA A DON RODRIGO VERGARA MONTES COMO PRESIDENTE DEL CONSEJO DEL BANCO CENTRAL DE CHILE
+Núm. 1.716.- Santiago, 6 de diciembre de 2011.- Vistos: Lo dispuesto en el artículo Nº 8 de la Ley Orgánica Constitucional del Banco Central de Chile, contenida en el artículo primero de la ley Nº 18.840; los decretos supremos de Hacienda Nº 1.550, de 2007, Nº 1.111, de 2001, y Nº 1.619, de 2009, todos del Ministerio de Hacienda; el artículo 32 Nº 10 de la Constitución Política de la República de Chile; el artículo 52 de la ley Nº 19.880, de Bases de los Procedimientos Administrativos; el artículo 48 del Código Civil, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, dicto el siguiente
+Decreto:
