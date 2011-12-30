@@ -705,3 +705,4 @@ Para dichos efectos se incorporará al articulo 7º de esta Ordenanza Local la m
 VER DIARIO OFICIAL DE 29.09.2004, PÁGINA 20.
 Transcurrido el plazo de un año antes señalado, y de no ejecutoriarse la modificación del Límite Comunal, se entenderá que regirán en forma permanente los límites urbanos y comunales vigentes a esa fecha.
 - María Carolina Plaza Guzmán, Alcaldesa Municipalidad de Huechuraba.
+.
