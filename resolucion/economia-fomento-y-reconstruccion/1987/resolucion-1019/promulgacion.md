@@ -1,1 +1,0 @@
-Valparaíso, 01 de Septiembre de 1987.- Roberto Cabezas Bello, Subsecretario
