@@ -1,0 +1,15 @@
+DECLARA ZONA DE ESCASEZ A LAS CUENCAS DE LOS RÍOS LIGUA Y PETORCA, A LAS CUENCAS COSTERAS QUILIMARÍ-PETORCA Y LIGUA-ACONCAGUA, Y A LA COMUNA DE QUILPUÉ, REGIÓN DE VALPARAÍSO
+Núm. 416.- Santiago, 7 de diciembre de 2011.- Vistos:
+1) El oficio Ord. Nº 801, de 7 de diciembre de 2011, del señor Director General de Aguas;
+2) Los informes técnicos, denominados "Informe Condiciones Hidrológicas cuencas Ligua-Petorca"; "Informe Condiciones Hidrológicas Cuencas Costeras de Quilimarí-Petorca y Ligua-Petorca" e "Informe Condiciones Hidrológicas comuna de Quilpué", todos de fecha 6 de diciembre de 2011, de la Dirección General de Aguas;
+3) La resolución Nº 39, de 9 de febrero de 1984, de la Dirección General de Aguas que establece los criterios para calificar épocas de extraordinaria sequía;
+4) El decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República";
+5) Los oficios Ord. Nº 9/1400, de 5 de diciembre de 2011 y Nº 9/1414, de 7 de diciembre de 2011, del señor Intendente de la Región de Valparaíso;
+6) Las facultades que me concede el artículo 314 inciso 1º del Código de Aguas; y
+Considerando:
+Que, las cuencas de los ríos Ligua y Petorca, las cuencas costeras Quilimarí-Petorca y Ligua-Aconcagua y la comuna de Quilpué, ubicadas en la Región de Valparaíso, se encuentran afectadas por una sequía de carácter extraordinaria, según la calificación previa realizada en los Informes Técnicos denominados "Informe Condiciones Hidrológicas cuencas Ligua-Petorca", "Informe Condiciones Hidrológicas Cuencas Costeras de Qulimarí-Petorca y Ligua-Aconcagua" e "Informe Condiciones Hidrológicas comuna de Quilpué", todos de fecha 6 de diciembre de 2011, de la Dirección General de Aguas.
+2.- Que, por medio de los oficios Ord. Nº 9/1400, de 5 de diciembre de 2011 y Nº 9/1414, de 7 de diciembre de 2011, el señor Intendente de la Región de Valparaíso solicita al señor Ministro de Obras Públicas declarar zona de escasez las cuencas de los ríos Ligua y Petorca, las cuencas costeras Quilimarí-Petorca y Ligua-Aconcagua y la comuna de Quilpué, Región de Valparaíso.
+3.- Que, el señor Director General de Aguas mediante el oficio Ord. DGA Nº 801, de 7 de diciembre de 2011, solicita se declare zona de escasez hídrica a las cuencas de los ríos Ligua y Petorca, las cuencas costeras Quilimarí-Petorca y Ligua-Aconcagua y la comuna de Quilpué, Región de Valparaíso.
+4.- Que, el artículo 314 inciso 4° del Código de Aguas, dispone que el Presidente de la República, a petición o con informe de la Dirección General de Aguas, podrá, en épocas de extraordinaria sequía, declarar zonas de escasez por períodos máximos de seis meses, no prorrogables.
+5.- Que, teniendo presente los antecedentes previamente indicados, procede declarar zona de escasez a las cuencas de los ríos Ligua y Petorca, las cuencas costeras Quilimarí-Petorca y Ligua-Aconcagua y la comuna de Quilpué, Región de Valparaíso, en los términos que se señalan en la parte resolutiva de este acto administrativo.
+Decreto:
