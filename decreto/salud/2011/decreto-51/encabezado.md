@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON MARCOS AURELIO MADRIGAL VIDELA AL CARGO DE SEREMI DE SALUD DE LA REGIÓN DE ANTOFAGASTA
+Núm. 51.- Santiago, 2 de noviembre de 2011.- Vistos: Renuncia voluntaria presentada por D. Marcos Aurelio Madrigal Videla, al cargo de Secretario Regional Ministerial de Salud de la Región de Antofagasta; lo dispuesto en el art. 147º del DFL 29/2004 que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo, y teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile:
+Decreto:
