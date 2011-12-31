@@ -1,0 +1,2 @@
+Por resolución exenta Nº 3.521, de 27 de diciembre de 2011, de esta Subsecretaría, la distribución de la fracción artesanal de la pesquería artesanal Merluza común de la IV, V, VI, VII y VIII Regiones, correspondiente al período enero-diciembre de 2012, expresadas en toneladas, se efectuará conforme las áreas establecidas en el Régimen Artesanal de Extracción, de la siguiente manera:
+El texto íntegro de la presente resolución se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y del Servicio Nacional de Pesca.
