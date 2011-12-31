@@ -1,0 +1,1 @@
+Por resolución exenta Nº 3.315 de 12 de diciembre de 2011, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para ampliar actividades pesqueras extractivas con la nave en construcción "BEC 2563-07", en el área marítima comprendida entre la IV a IX Región, por fuera del área de reserva artesanal, con arrastre, sobre los recursos hidrobiológicos Jibia y Calamar.
