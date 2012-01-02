@@ -1,0 +1,1 @@
+2º El Secretario General de la Junta de Aeronáutica Civil, en su calidad de autoridad ejecutiva, resuelve mediante este acto, por el principio de economía procedimental, llevar a efecto el acuerdo de la Junta de Aeronáutica Civil, el que entrará en vigencia el 2 de enero de 2012.
