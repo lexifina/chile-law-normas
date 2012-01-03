@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta N° 3.018 (V. y U.), de 2011 en el resuelvo 1, en la fila correspondiente a la Sra. Luisa Fresia Huenumán Antipán, RUT 6.996.882-1, en la columna "Total subsidios" el guarismo "485,46" por "458,46" de tal manera que la fila correspondiente queda de la siguiente forma:
+2. Establécese, que la resolución exenta N° 3.018 (V. y U.), de 2011, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
