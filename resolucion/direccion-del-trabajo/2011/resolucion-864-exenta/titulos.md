@@ -4,4 +4,5 @@ Título I Disposiciones generales
 Título II De los mecanismos de participación ciudadana
 Del acceso a la información relevante
 De la cuenta pública participativa
-De los Consejos de la Sociedad Civil
+Del Consejo de la Sociedad Civil
+De los Consejos Tripartitos Regionales de Usuarios y Mesas de Trabajo
