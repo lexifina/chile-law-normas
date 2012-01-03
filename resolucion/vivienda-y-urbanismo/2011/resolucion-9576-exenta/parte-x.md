@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 1.820 (V. y U.), de 2003 , en el sentido de remplazar el penúltimo inciso del punto 9º por el siguiente:
+"El proceso de selección de proyectos realizado por el Encargado Regional del Programa deberá ser validado por una Comisión integrada por el Jefe del Departamento a cargo del Programa, un funcionario externo al Departamento a cargo del Programa designado por el respectivo Secretario(a) Regional Ministerial de Vivienda y Urbanismo y un funcionario del correspondiente Serviu, designado al efecto por su Director.".
