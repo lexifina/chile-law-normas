@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Sociedad de Criadores de Aves Finas Manuel Rodríguez", concedida por decreto Nº 980, de 13 de junio de 1972, del Ministerio de Justicia.
+2.- Pasen los bienes de la "Sociedad de Criadores de Aves Finas Manuel Rodríguez" a la "Sociedad Nacional de Agricultura", según lo dispuesto en el artículo cuadragésimo quinto de los estatutos sociales.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
