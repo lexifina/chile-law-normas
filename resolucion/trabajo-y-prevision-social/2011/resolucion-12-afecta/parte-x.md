@@ -1,0 +1,2 @@
+1.- Desígnase, en representación de las instituciones públicas del sistema de pensiones en la Comisión de Usuarios del Sistema de Pensiones, a la suplente doña Viviana Ituarte Valderrama, RUT 11.657.671-6, propuesta por el Instituto de Previsión Social, a contar del 18 de mayo de 2011.
+2.- Acéptase renuncia de doña Marina Donoso Sánchez, a contar del 11 de abril de 2011, al nombramiento en calidad de Suplente para participar en la Comisión de Usuarios del Sistema de Pensiones en representación de las instituciones públicas del Sistema de Pensiones.
