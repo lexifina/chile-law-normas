@@ -1,0 +1,1 @@
+Artículo único: Rectifícase la resolución exenta Nº 8.216, de 1 de diciembre de 2011 , publicada en el Diario Oficial el 9 de diciembre de 2011, en el sentido de corregir el error manifiesto contenido en su parte resolutiva, reemplazando en ésta el cuadro contenido en el Resuelvo 2 por el siguiente:
