@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta N° 7.768 (V. y U.), de 2011 , en el sentido de reemplazar:
+a) En la Tabla del Resuelvo 1. en la columna "Recursos (UF)", en la fila correspondiente a la Región Metropolitana el guarismo "909.979" por "911.045" y en la fila correspondiente a Total País el guarismo "2.106.265" por "2.107.331".
+b) En la Tabla incorporada en el Resuelvo 2., en la columna "N° de Postulantes Seleccionados", en la fila correspondiente a la Región Metropolitana, el guarismo "1.706" por "1.708" y en la fila correspondiente el "Total País", el guarismo "4.297" por "4.299".
+c) En la Tabla del Resuelvo 3. en las columnas "Subsidio Adquisición", "Asistencia Técnica" y "Total UF" en la fila correspondiente a la Región Metropolitana, los guarismos "889.507" por "890.549", "20.472" por "20.496" y "909.979" por "911.045" y en la fila correspondiente a "Total País" los guarismos "2.054.701" por "2.055.743", "51.564" por "51.588" y "2.106.265" por "2.107.331".
+2. Agréguense a la Nómina de Seleccionados señalada en el Resuelvo 2, a continuación de la última fila, a los siguientes postulantes seleccionados:
