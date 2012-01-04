@@ -1,5 +1,5 @@
 1º Déjase sin efecto la resolución exenta Nº 3.958, de fecha 10.06.09, de esta Subsecretaría de V. y U., que fija costos directos de reproducción para atender las solicitudes de acceso a la información y establece mecanismos para su cobro y registro.
-2º Establécense, en el marco de las disposiciones antes señaladas, los nuevos valores por los costos directos de reproducción que a continuación se indican:
+2º Establécense, en el marco de las disposiciones señaladas, los nuevos valores por los costos de reproducción que a continuación se indican:
 3º El mecanismo para el cobro y registro de las solicitudes de información será el siguiente:
 3.1. Recibida la solicitud de información por el SIAC, ésta será remitida a la Sección Partes y Archivos, la que calculará los costos involucrados en cada solicitud de información, debiendo emitirse un acto administrativo para notificar dicho valor al peticionario de la información, el que tendrá un plazo de 30 días contados desde la fecha de notificación, para efectuar el pago de dicho precio.
 3.2. Los costos deberán ser pagados directamente en la Sección Tesorería del Departamento de Contabilidad de esta Subsecretaría o depositados en la cuenta corriente Nº 900.383-5 del Banco Estado.
