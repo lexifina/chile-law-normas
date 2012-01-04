@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación, a contar del 1º de enero de 2012 de la Patente de Alcoholes que a continuación se individualiza, toda vez que su titular Sr. Julio Segundo Baeza Lorca, RUT Nº 6.103.242-8, no ejerce la actividad en el local de Alonso de Camargo Nº 7011 para la cual le fue otorgada la patente:
+Rol Nº 400775-1 Depósito de Bebidas Alcohólicas.
+2. El Departamento de Patentes Municipales practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, la patente de alcoholes singularizada en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, Ley de Bases de los Procedimientos administrativos que rigen los actos de los órganos de la Administración del Estado.
