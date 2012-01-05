@@ -1,0 +1,9 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2.702, DE 2011 Y APRUEBA REGLAMENTO DEL PROGRAMA DE FORMACIÓN PARA LA COMPETITIVIDAD
+Santiago, 22 de noviembre de 2011.- Hoy se resolvió lo que sigue:
+Núm. 414.- Visto:
+1. El Acuerdo de Consejo Nº 2.702, de 2011, que dejó sin efecto el Acuerdo de Consejo Nº 2.455, de 2007, modificado por el Acuerdo de Consejo Nº 2.544, de 2009 -que crearon el "Fondo para el Financiamiento de Programas de Formación para la Competitividad"- y que crea un nuevo instrumento denominado "Programa de Formación para la Competitividad".
+2. La resolución (A) Nº 342, de 2007, del Vicepresidente Ejecutivo de CORFO, que ejecutó el Acuerdo Nº 2.455, de 2007, y aprobó el Reglamento del "Fondo para el Financiamiento de Programas de Formación para la Competitividad", modificada por la resolución (A) Nº 75, de 2009; del Vicepresidente Ejecutivo de CORFO, que, además, puso en ejecución el Acuerdo Nº 2.544, de 2009.
+3. Que en virtud de lo señalado en los números precedentes, se hace necesario dejar sin efecto las resoluciones que aprobaron el Reglamento antes citado y sus modificaciones y aprobar un nuevo Reglamento para el "Programa de Formación para la Competitividad".
+4. Lo dispuesto en el artículo 3º de la ley Nº 19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dilación de una resolución de la autoridad ejecutiva competente.
+5. Las facultades que me otorga el Acuerdo de Consejo Nº 2.702, de 2011, citado precedentemente y el Reglamento General de la Corporación de Fomento de la Producción, aprobado por decreto Nº 360, de 1945, del Ministerio de Economía, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
