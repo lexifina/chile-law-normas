@@ -19,11 +19,11 @@ PARRAFO I Ambito de Aplicación y Normativa Supletoria
 PARRAFO II Ingreso a la Carrera Docente
 1. Forma de Ingreso y Disposiciones Generales
 De la Dotación Docente
-3. De los Concursos.
-A.- Normas generales.
-B.- Normas especiales para proveer el cargo de Director.
-C.- Normas especiales para proveer cargos Docente Directivos y Técnico-pedagógicos.
-D.- Normas especiales para proveer el cargo de Jefe de Departamento de Administración de Educación Municipal.
+3.- De los Concursos
+a. Normas generales
+b. Normas para proveer los cargos de Docentes.
+c. Normas para proveer el cargo de Director.
+d. Normas para proveer el cargo de Jefe del Departamento de Administración de Educación Municipal.
 PARRAFO III De los Derechos del Personal Docente del Sector Municipal
 1. ESTABILIDAD
 2. Accidentes en Actos de Servicios
