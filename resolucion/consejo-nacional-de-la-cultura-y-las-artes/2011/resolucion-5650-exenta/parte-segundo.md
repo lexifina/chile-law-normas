@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense por el (la) Subdirector(a) Nacional del Servicio las medidas que permitan poner a disposición del público, a través del sitio web del Servicio, www.consejodelacultura.cl, el Registro Nacional de Organizaciones Culturales, el formulario de Solicitud de Inscripción y la presente resolución.
