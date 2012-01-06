@@ -1,0 +1,4 @@
+Artículo único: Modifíquese la resolución exenta Nº 1.257, de 2008, de este Ministerio de Educación en el siguiente sentido:
+1. En el número 1º de la parte resolutiva reemplácese el guarismo "$83.999.930" y su descripción en letras entre paréntesis "(ochenta y tres millones novecientos noventa y nueve mil novecientos treinta)", por el siguiente guarismo "$30.433.601" y su expresión entre paréntesis "(treinta millones cuatrocientos treinta y tres mil seiscientos un pesos)."
+2. En el número 2º de la parte resolutiva reemplácese el cuadro que allí aparece por el siguiente:
+3. En el número 3º modifíquense los guarismos "180" y "$466.666" y su expresión entre paréntesis "(cuatrocientos sesenta y seis mil seiscientos sesenta y seis pesos)" por los guarismos "144" y "$211.344", respectivamente y por la expresión entre paréntesis de "(doscientos once mil trescientos cuarenta y cuatro pesos)".
