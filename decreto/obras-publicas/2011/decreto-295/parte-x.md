@@ -1,0 +1,3 @@
+I. Auméntase en 14 cupos, a contar del 1 de agosto de 2011, la dotación de personal de la Dirección de Obras Hidráulicas fijada por glosa número 02, letra a), de la partida 12 de la ley Nº 20.481 , quedando con una dotación máxima de 595 cupos.
+II. Disminúyase en 14 cupos, a contar del 1 de agosto de 2011, la dotación de personal de la Dirección de Vialidad fijada por glosa número 02, letra a) de la partida 12 de la ley Nº 20.481, quedando con una dotación máxima de 4.676 cupos.
+III. Establécese que mediante decreto del Ministerio de Hacienda se dispondrán las respectivas modificaciones presupuestarias, correspondientes a las reducciones e incrementos de los fondos de gastos en personal del subtítulo 21 de los servicios precitados, por un monto de M$40.000.-
