@@ -1,0 +1,1 @@
+Artículo tercero: Vélese a través del Departamento de Fomento de las Artes e Industrias Creativas y por el Gabinete del Ministro Presidente de este Servicio, el fiel cumplimiento de lo ordenado en el artículo precedente.
