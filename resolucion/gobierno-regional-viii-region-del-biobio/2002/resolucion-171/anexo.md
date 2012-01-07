@@ -526,7 +526,6 @@ ZTT - 11 AERODROMO I. SANTA CORONEL
 MARIA
 ZTT - 12 PUERTO SUR. I. SANTA CORONEL
 MARIA
-ZTT - 13 PUERTO DE LOTA LOTA
 ARTICULO 3.9.3.- Los destinos permitidos en esta zona son los siguientes:
 . Infraestructura de Transporte.
 . Equipamiento asociado a las actividades de transferencia y almacenaje.
