@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Vittorio Corbo Lioi, RUT N° 4.965.604-1, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Santiago de Chile.
