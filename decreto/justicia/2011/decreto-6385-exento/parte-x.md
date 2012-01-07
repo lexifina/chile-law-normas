@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo ex-Conscriptos y sus Familias", que podrá usar también el nombre de "ONG Apoyo ex-conscriptos y sus familias", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 508, con fecha 15 de junio de 2011, en la Notaría de Santiago, de don Clovis Toro Campos, y la escritura pública de fecha 22 de septiembre de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
