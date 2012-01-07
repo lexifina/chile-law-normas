@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta N° 2.968 (V. y U.), de 2010 , en el sentido de agregar el siguiente Resuelvo 9.:
+"9. En el caso que familias preseleccionadas renuncien a su beneficio, el Ministerio de Vivienda y Urbanismo podrá destinar los recursos provenientes de esos subsidios, a la preselección de una nueva familia en la modalidad de construcción de viviendas en sitio propio con proyecto tipo, del Programa Fondo Solidario de Vivienda.".
+2. Modifícase la resolución exenta N° 791 (V. y U.), de 2011 , en el sentido de agregar el siguiente Resuelvo 12.:
+"12. En el caso que familias seleccionadas, en la forma que indica la presente resolución, renuncien a su beneficio, el Ministerio de Vivienda y Urbanismo podrá destinar los recursos provenientes de esos subsidios, a la selección condicional de una nueva familia en la modalidad de construcción de viviendas en sitio propio con proyecto tipo, del Programa Fondo Solidario de Vivienda.".
