@@ -1,0 +1,4 @@
+Concédese por única vez, a contar del 1 de octubre y hasta el 31 de diciembre del año 2011, la autorización a la Dirección General de Carabineros, para otorgar la Gratificación Especial de Riesgo, no imponible, de acuerdo al porcentaje que a continuación se señala, a los Oficiales de Fila y Personal de Fila, de Orden y Seguridad, que presten servicios en los territorios jurisdiccionales de las regiones que se indican:
+- Regiones de Valparaíso, del Biobío y de la Araucanía, ascendente a un 15% del sueldo en posesión.
+- Regiones de Antofagasta, del Libertador Bernardo O'Higgins, del Maule y de Los Lagos, ascendente a un 10% del sueldo en posesión.
+- Regiones de Arica y Parinacota, de Tarapacá, de Atacama, de Coquimbo, de Los Ríos, Aysén del General Carlos Ibáñez del Campo y de Magallanes y Antártica Chilena, ascendente a un 5% del sueldo en posesión.
