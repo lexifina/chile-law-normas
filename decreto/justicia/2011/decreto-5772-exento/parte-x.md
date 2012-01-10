@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para el Desarrollo y la Integración Paso Agua Negra", que podrá usar también el nombre de "Corporación Paso Agua Negra, con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de octubre de 2010 y 22 de agosto de 2011, ambas otorgadas ante la Notario Público de La Serena, doña Elena Leyton Carvajal.
