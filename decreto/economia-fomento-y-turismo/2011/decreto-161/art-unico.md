@@ -1,0 +1,3 @@
+Artículo único: Desígnase, a contar del 23 de noviembre de 2011, como miembro del Consejo de la Corporación de Fomento de la Producción, en reemplazo de don Carlos Rodrigo Mladinic Alonso, al señor Rafael Guilisasti Gana, RUT Nº 6.067.826-K, quien cumple el requisito de disponer de una destacada trayectoria en el ámbito financiero.
+Por razones de buen servicio, el señor Guilisasti Gana asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+Don Carlos Rodrigo Mladinic Alonso cesará en su cargo de miembro del Consejo de la Corporación de Fomento de la Producción, a contar de la fecha señalada precedentemente.
