@@ -1,0 +1,1 @@
+Segundo: Desígnase a contar del 30 de noviembre de 2011 a don Eugenio Gustavo Cantuarias Larrondo, cédula nacional de identidad Nº 4.818.283-6, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería - ENAMI, quien por razones de buen servicio asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.

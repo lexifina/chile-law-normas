@@ -1,0 +1,1 @@
+Primero: Acéptase a contar del 30 de noviembre de 2011 la renuncia voluntaria presentada por don William Alejandro Díaz Román, cédula nacional de identidad Nº 9.403.893-6, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería - ENAMI, en el que fue designado por decreto supremo Nº 46, de 30 de marzo de 2010, del Ministerio de Minería .
