@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO QUE INDICA Y DESIGNA VICEPRESIDENTE EJECUTIVO DE LA EMPRESA NACIONAL DE MINERÍA A DON EUGENIO GUSTAVO CANTUARIAS LARRONDO
+Núm. 34.- Santiago, 30 de noviembre de 2011.- Visto: La carta de renuncia voluntaria de fecha 22 de noviembre de 2011 presentada por don William Alejandro Díaz Román al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería - ENAMI; lo dispuesto en los artículos 18 y 19 del decreto con fuerza de ley Nº 153, de 1960, del Ministerio de Hacienda y sus modificaciones posteriores; el artículo 32 Nº 10 de la Constitución Política de la República; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en uso de las facultades que me confiere la ley,
+Decreto:
