@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- Joaquín Lavín Infante, Ministro de Planificación.- Rodrigo Pérez Mackenna, Ministro de Vivienda y Urbanismo.- Catalina Parot Donoso, Ministra de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Rodrigo Ubilla Mackenney, Subsecretario del Interior.
