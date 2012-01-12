@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Nueva Agenda para la Cohesión Social en América Latina", suscrito en Santiago, con fechas 7 de julio y 23 de noviembre de 2010; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
