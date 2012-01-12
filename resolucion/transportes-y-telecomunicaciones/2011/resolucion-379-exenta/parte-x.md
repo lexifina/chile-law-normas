@@ -1,0 +1,2 @@
+1º Fíjanse al interior de la zona urbana de la ciudad de San Carlos, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural prestados con buses, minibuses y taxis colectivos, para ingresar y salir de los terminales que se señalan:
+2º Déjense sin efecto las resoluciones exentas Nº 34, de 2 de febrero de 2010 y Nº 117, de 14 de junio de 2010 , ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Biobío.
