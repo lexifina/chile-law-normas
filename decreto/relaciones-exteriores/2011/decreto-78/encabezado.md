@@ -1,0 +1,7 @@
+PROMULGA MODIFICACIONES Y RECTIFICACIONES A LA SECCIÓN A (LISTA DE CHILE) DEL ANEXO 15 BIS-01 (ENTIDADES), DEL PROTOCOLO POR EL QUE SE ADICIONA EL CAPÍTULO DE COMPRAS DEL SECTOR PÚBLICO AL TRATADO DE LIBRE COMERCIO ENTRE LA REPÚBLICA DE CHILE Y LOS ESTADOS UNIDOS MEXICANOS
+Núm. 78.- Santiago, 17 de mayo de 2011.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), incisos primero y noveno, de la Constitución Política de la República.
+Considerando:
+Que con fecha 28 de agosto de 2007, en Ciudad de México, el Gobierno de la República de Chile, y el de los Estados Unidos Mexicanos suscribieron el Protocolo por el que se Adiciona el Capítulo de Compras del Sector Público al Tratado de Libre Comercio celebrado entre ambos Estados, publicado en el Diario Oficial, con fecha 24 de noviembre de 2008 .
+Que el Gobierno de la República de Chile, en cumplimiento de lo previsto en el artículo 15 bis-25 del referido Protocolo, modificó y rectificó la Sección A (Lista de Chile) del Anexo 15 bis-01 (Entidades) del Protocolo por el que se Adiciona el Capítulo de Compras del Sector Público al Tratado de Libre Comercio entre la República de Chile y los Estados Unidos Mexicanos, lo que se notificó al Gobierno de los Estados Unidos Mexicanos por Nota de 4 de febrero de 2011, la que fue recepcionada el 10 de febrero de 2011, sin recibir oposición de éste.
+Que las rectificaciones y modificaciones a la aludida Sección A del Anexo 15-bis 01 del Protocolo, entraron en vigor el 12 de marzo de 2011, en virtud de lo dispuesto en el artículo ya mencionado.
+Decreto:
