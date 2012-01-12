@@ -1,0 +1,3 @@
+1.- Apruébese la modificación al Plan Regulador Comunal de San Joaquín, Plano Seccional Nº 04/11 "Avenida Salvador Allende Nº 76 y Nº 92", según lo acordado por el Honorable Concejo Municipal en Sesión Extraordinaria Nº 36 de fecha 22.12.2011.
+2.- Remítase copia del presente decreto y del Plano Seccional al Conservador de Bienes Raíces, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y a la Secretaría Regional del Ministerio de Vivienda y Urbanismo.
+3.- Publíquese el acuerdo del Concejo Comunal que sanciona el Plano Seccional, junto con este decreto, en el Diario Oficial.
