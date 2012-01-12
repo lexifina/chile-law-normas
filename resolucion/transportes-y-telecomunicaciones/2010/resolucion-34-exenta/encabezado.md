@@ -1,3 +1,0 @@
-FIJA TRAZADOS A LOS SERVICIOS DE LOCOMOCIÓN COLECTIVA RURAL AL INTERIOR DE LA ZONA URBANA DE LA CIUDAD DE SAN CARLOS
-Núm. 34 exenta.- Concepción, 2 de febrero de 2010.- Visto: Las facultades que me confiere el artículo 53º del DS Nº 212/92, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; el Oficio Nº 911/2009 de la Dirección de Tránsito de la I. Municipalidad de San Carlos, los Oficios 1.281/14.09.2009 y 1.321/23.11.2009, ambos de la Prefectura de Carabineros Ñuble Nº 17 y la resolución exenta Nº 286/23.10.2009 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región del Bío-Bío.
-Resuelvo:
