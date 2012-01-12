@@ -1,0 +1,2 @@
+Artículo único: Promúlganse la Convención Internacional contra el Dopaje en el Deporte y sus Anexos I y II, adoptados en la 33ª Reunión de la Conferencia General de la Organización de las Naciones Unidas para la Educación, la Ciencia y la Cultura, Unesco, celebrada en París, el 19 de octubre de 2005; cúmplanse y publíquese copia autorizada de su texto en el Diario Oficial.
+Los Anexos de la misma se publicarán en la forma establecida en la ley 18.158.
