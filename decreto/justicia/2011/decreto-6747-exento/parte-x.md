@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo FODEP", que podrá usar también el nombre de "O.N.G. FODEP", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 597, con fecha 8 de agosto de 2011, en la Notaría de Santiago, de don Raúl Iván Perry Pefaur y la escritura pública de fecha 17 de octubre de 2011, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
