@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Colegio San Marcos de Curicó", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 10 de noviembre de 2010, y 26 de julio de 2011, ambas otorgadas ante el Notario Público de Curicó, don René León Manieu.
