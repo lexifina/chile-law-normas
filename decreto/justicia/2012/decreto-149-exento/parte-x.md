@@ -1,0 +1,1 @@
+Rectifíquese el decreto exento de Justicia Nº 5.412, de 28 de noviembre de 2011 , en el sentido que el domicilio de la entidad es provincia de Concepción, Octava Región del Biobío, y no como se indicó en dicho decreto.
