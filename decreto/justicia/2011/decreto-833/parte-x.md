@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporacion Educacional Camino de Luz", concedida por decreto exento Nº 3.860, de 15 de diciembre de 2004, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Corporación Educacional Camino de Luz", al "Cuerpo de Bomberos de Chile", de acuerdo a lo dispuesto en el artículo Cuadragésimo Sexto de sus estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
