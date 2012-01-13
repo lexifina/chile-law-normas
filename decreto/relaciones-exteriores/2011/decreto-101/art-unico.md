@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Requisitos para el Etiquetado de Vinos y su Anexo I, suscrito por el Grupo Mundial del Comercio del Vino el 23 de enero de 2007, en Canberra, Australia; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
