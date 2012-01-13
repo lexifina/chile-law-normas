@@ -1,0 +1,6 @@
+COMPLEMENTA DECRETO Nº 409 EXENTO, DE 2011, QUE ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULOS QUE INDICA DE LA SUBSECRETARÍA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO
+Núm. 1 exento.- Santiago, 5 de enero de 2012.- Vistos: Lo dispuesto en el decreto ley Nº 799, de 1974, del Ministerio del Interior, sus modificaciones; en el decreto Nº 19, de 2001, de la Secretaría General de la Presidencia; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; en la circular Nº 26/2003 de los Ministerios de Hacienda e Interior; en el decreto exento Nº 1.242, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo y en el decreto exento Nº 409, de 2011, del Ministerio de Economía, Fomento y Turismo.
+Considerando:
+Que, la Subsecretaría de Economía y Empresas de Menor Tamaño ha asignado para uso de la Secretaría Regional Ministerial de la Región de Los Ríos un vehículo station wagon.
+Que, en razón de lo anterior, es necesario complementar el decreto Nº 409, de 2011, del Ministerio de Economía, Fomento y Turismo, mediante el cual se asignan vehículos a las Secretarías Regionales Ministeriales y se autoriza la circulación de los mismos.
+Decreto:
