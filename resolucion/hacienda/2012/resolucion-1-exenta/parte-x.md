@@ -1,0 +1,2 @@
+Establece formato e instrucciones de declaración jurada formulario Nº 1846, denominado "Declaración Jurada Anual Base Imponible y Datos Contables Balance", que deberán presentar los contribuyentes clasificados en el segmento gran empresa o pertenecientes a la nómina de grandes contribuyentes.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de enero de 2012.
