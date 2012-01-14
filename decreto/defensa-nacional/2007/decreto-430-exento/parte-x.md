@@ -8,7 +8,6 @@ Constancia Pérdida de Documento $ 500
 Certificado de Vigencia $ 800
 Certificado de Residencia $ 800
 Tarjeta Desembarque Tripulante Marítimo $ 800
-Tarjeta Tripulante Terrestre $ 800
 Tarjeta Extranjero Infractor $ 800
 Libreta Tripulante Terrestre $ 800
 Fotocopia Certificada $ 300
