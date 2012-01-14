@@ -1,0 +1,9 @@
+EJECUTA ACUERDO DE CONSEJO Nº 2.709, DE 2011; MODIFICA REGLAMENTO DEL PROGRAMA DE APOYO A LA INVERSIÓN EN ZONAS DE OPORTUNIDADES Y APRUEBA NUEVO TEXTO REFUNDIDO DE REGLAMENTO
+Santiago, 9 de enero de 2012.- Hoy se resolvió lo que sigue:
+Núm. 14.- Visto:
+1. El Acuerdo de Consejo Nº 2.675, de 2011, que creó el "Programa de Apoyo a la Inversión en Zonas de Oportunidades", y que puso término al "Fondo de Promoción de Inversiones para las Zonas Extremas y para las Zonas en Rezago Productivo".
+2. La resolución (E) Nº 1.932 de 2011, del Vicepresidente Ejecutivo de CORFO, que aprobó el Reglamento del "Programa de Apoyo a la Inversión en Zonas de Oportunidades".
+3. El Acuerdo de Consejo Nº 2.709 de 2011, que modificó el Acuerdo de Consejo Nº 2.675, de 2011, en virtud del cual las Zonas con Bajo Desempeño Económico que hayan obtenido esa calidad por haber sido decretadas anteriormente como Zonas en Rezago Productivo por la aplicación de la resolución (A) Nº 287, de 2010, de CORFO, y sus modificaciones, mantendrán esa calidad no obstante que la aplicación de la metodología de evaluación de zonas no las considere actualmente como zonas susceptibles de ser beneficiadas.
+4. Lo dispuesto en el artículo 3º de la ley Nº 19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben ejecutarse o llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+5. Las facultades que me otorga el Acuerdo de Consejo Nº 2.675, de 2011, citado precedentemente y el Reglamento General de la Corporación de Fomento de la Producción, aprobado por decreto Nº 360, de 1945, del Ministerio de Economía, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
