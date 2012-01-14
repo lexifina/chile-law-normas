@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 17 de octubre de 2011, a la señorita Ivonne Ulrike Mangelsdorff Galeb, RUT 12.913.235-3, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región Metropolitana, en el Estamento Directivo, grado 4º de la EUS, en la ciudad de Santiago.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16º de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al Ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2011.
