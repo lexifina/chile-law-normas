@@ -1,0 +1,1 @@
+Santiago, 27 de diciembre de 2011.- Por orden del Subscretario para las Fuerzas Armadas, Gonzalo Fuenzalida del Solar, Abogado División Jurídica.
