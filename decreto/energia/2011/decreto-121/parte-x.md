@@ -1,0 +1,3 @@
+1. Nómbrase, a contar del 16 de noviembre de 2011, al señor Octavio Adolfo Casas Cárdenas, RUT N° 6.316.096-2, ingeniero ejecución mecánico, grado 4° E.U.S., Planta de Directivos de la Subsecretaría de Energía, como Secretario Regional Ministerial de Energía en la Región de Magallanes y Antártica Chilena, con residencia en la ciudad de Punta Arenas.
+2. El señor Casas Cárdenas, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
