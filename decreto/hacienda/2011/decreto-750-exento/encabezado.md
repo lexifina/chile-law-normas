@@ -1,0 +1,7 @@
+AUTORIZA CIRCULACIÓN EN DÍAS QUE INDICA Y EXCEPTÚA DE USO DISTINTIVO ESTATAL A VEHÍCULOS QUE SEÑALA DEL SERVICIO DE IMPUESTOS INTERNOS
+Núm. 750 exento.- Santiago, 5 de septiembre de 2011.- Vistos: El decreto ley N° 799, de 1974; el decreto supremo del Ministerio Secretaría General de la Presidencia N° 19, de 22 de enero de 2001; la resolución N° 1.600, de la Contraloría General de la República, de 2008; el oficio ord. N° 1854, del Servicio de Impuestos Internos, de 16 de agosto de 2011; el oficio circular N° 26, de 15 de abril de 2003, de los Ministros de Hacienda y de interior, y
+Considerando:
+Que, de conformidad a su mandato legal, el Servicio de Impuestos Internos debe cumplir ininterrumpidamente sus labores de fiscalización, empleando los vehículos que cuenta para dicho efecto.
+Que, para la efectividad de las referidas labores inspectivas, es aconsejable que la presencia de los fiscalizadores no sea advertida previamente con la identificación de los vehículos que los transportan, reduciendo con ello, adicionalmente, el riesgo de daños, tanto de los funcionarios como de los móviles que los transporten, frente a eventuales actitudes antisociales en contra de la acción fiscalizadora que pudiese dirigirse contra aquellos.
+Que, por lo antes señalado, se hace necesario autorizar a vehículos del Servicio de Impuestos Internos para que puedan mantenerse en circulación durante los días sábados en la tarde, domingos y festivos, y, asimismo, exceptuarlos del uso del disco distintivo estatal, a que se refiere el DL 799, de 1974.
+Decreto:
