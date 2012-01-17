@@ -1,0 +1,4 @@
+1°.- Nómbrase, a contar del 10 de noviembre de 2011, a don Carlos Alberto Jerez Hernández (RUN Nº 5.938.730-8), ingeniero comercial y contador auditor, en el cargo de Director de la Dirección de Previsión de Carabineros de Chile, Grado 3º de la EUS, de primer Nivel Jerárquico.
+2º.- Establécese, que por razones impostergables de buen servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º.- Dispóngase que el señor Jerez Hernández tendrá derecho a percibir por sus servicios las remuneraciones y demás asignaciones establecidas en el Estatuto Administrativo.
+Asimismo, tendrá derecho a percibir la asignación de alta dirección pública, a que hace referencia el artículo sexagésimo quinto de la ley 19.882, la cual fue fijada mediante DS Nº 880, de 23 de junio de 2011, del Ministerio de Hacienda, en un 82%.
