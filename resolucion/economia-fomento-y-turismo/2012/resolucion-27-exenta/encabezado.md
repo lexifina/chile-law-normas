@@ -1,0 +1,6 @@
+PRORROGA VIGENCIA DE PESCAS DE INVESTIGACIÓN QUE INDICA, CONFORME LO DISPUESTO EN EL ARTÍCULO 1° TRANSITORIO DE LA LEY 20.560
+Núm. 27 exenta.- Valparaíso, 10 de enero de 2012.- Vistos: Lo informado por la División de Administración Pesquera mediante Memorándum (D.P.) N°515-2011 de fecha 29 de diciembre de 2011 y Nº14 de fecha 9 de enero de 2012; lo dispuesto en el DFL Nº5 de 1983; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones cuyo texto refundido fue fijado por el DS Nº430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº19.880 y Nº20.560; el decreto exento Nº1251 de 2011, del Ministerio de Economía, Fomento y Turismo.
+Considerando:
+Que el artículo 1º transitorio de la Ley Nº 20.560 dispone que las pescas de investigación en las pesquerías a que se refieren los artículo 1° y 2º de la misma ley, se entenderán prorrogadas hasta el 30 de junio de 2012, en los mismos términos autorizados, agregando que sólo podrán participar en ellas los pescadores artesanales y sus embarcaciones que se hayan encontrado operando en el marco del respectivo estudio con anterioridad al 1º de enero de 2012.
+Que la División de Administración Pesquera, mediante memorándum citado en Visto, ha informado las pescas de investigación que deben prorrogarse de conformidad con lo dispuesto en la citada norma transitoria.
+Resuelvo:
