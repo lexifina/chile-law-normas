@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Apoyo Técnico al Rediseño e Implementación del Plan de Cierre del ex Vertedero Lo Errázuriz", suscrito en Santiago, con fecha 13 de septiembre de 2011; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
