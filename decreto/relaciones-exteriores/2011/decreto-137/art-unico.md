@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre los Privilegios e Inmunidades de la Corte Penal Internacional, suscrito en Nueva York, el 9 de septiembre de 2002; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
