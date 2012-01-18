@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Gobernanza", que podrá usar también el nombre de "O.N.G. Gobernanza", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el N° 759, con fecha 25 de abril de 2011, en la Notaría de Santiago, de don Alberto Mozó Aguilar, y las escrituras públicas de fechas 13 de junio y 1 de agosto, ambas de 2011, otorgadas ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
