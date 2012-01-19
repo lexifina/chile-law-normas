@@ -1,0 +1,3 @@
+1.- Prohíbese, desde el 19.01.2012 hasta 19.02.2012, la circulación de todo tipo de vehículos motorizados por calle Miraflores, entre Av. Libertador Bernardo O'Higgins y Moneda, de la comuna de Santiago.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº18.290.
+3.- Adóptese, por parte del responsable de los trabajos, todas las medidas de seguridad y condiciones establecidas en el Anexo que se adjunta, el que se entiende forma parte integrante del presente instrumento.
