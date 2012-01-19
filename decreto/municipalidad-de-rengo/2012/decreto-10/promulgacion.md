@@ -1,0 +1,1 @@
+Anótese, transcríbase, comuníquese a Secretaria Municipal, Control, Secplan, Obras y Finanzas; realícense las publicaciones correspondientes, remítanse los antecedentes necesarios a las entidades descritas en la Ordenanza General de Urbanismo y Construcciones, y archívese.- Marcos Gatica Muñoz, Alcalde.- América Lizama Jiménez, Secretaria Municipal.
