@@ -1,0 +1,4 @@
+DELEGA FUNCIONES QUE INDICA EN FUNCIONARIO QUE SEÑALA
+Núm. 36 exenta.- Santiago, 12 de enero de 2012.- Visto: Lo dispuesto en el DFL Nº 88, de 1953, del Ministerio de Hacienda; en el DS Nº 747, de 1953, del Ministerio de Economía; la Ley Nº 20.557, de Presupuestos del Sector Público para el año 2012; la Ley Nº 20.416 que fija normas especiales para las Empresas de Menor Tamaño; la Ley Nº 20.423 que crea una nueva institucionalidad turística; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando: Que, de acuerdo lo dispone la Glosa 02 de la Partida 07, Capítulo 01, Programa 01, del presupuesto del Ministerio de Economía, Fomento y Turismo para el año 2012, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del jefe de servicio, en la que deberá precisarse las referidas funciones, no pudiendo dicho personal exceder de 18 funcionarios.
+Resuelvo:
