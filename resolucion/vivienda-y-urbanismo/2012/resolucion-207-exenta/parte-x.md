@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos el concurso público para proveer un cargo de Jefe de Departamento/Delegado/a Provincial del Biobío, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización de la Región del Biobío, con desempeño en la ciudad de Los Ángeles, cuya convocatoria se publicó en el Diario Oficial el día 15 de octubre de 2011.
