@@ -1,0 +1,1 @@
+Artículo único.- Derógase el decreto Nº 195 (V. y U.) de 2008 , que creó en el Ministerio de Vivienda y Urbanismo, la Comisión Asesora de Estudios Habitacionales y Urbanos, dependiente de la Subsecretaría de Vivienda y Urbanismo.
