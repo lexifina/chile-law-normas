@@ -1,0 +1,2 @@
+Artículo único.- Modifíquese el inciso final del artículo 12° del Plan Técnico Fundamental de Numeración Telefónica, aprobado por decreto supremo N° 747 , citado en la letra d) de los Vistos, en el siguiente sentido:
+- Reemplácese donde dice "emergencia" por "emergencia y para acceder a servicios de información y orientación de la ciudadanía por parte del Estado, para lo cual se empleará el número 101".
