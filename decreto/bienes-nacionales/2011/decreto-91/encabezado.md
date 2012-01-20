@@ -1,0 +1,4 @@
+NOMBRA A DON CHRISTIÁN BERNDT CASTIGLIONE COMO SECRETARIO REGIONAL MINISTERIAL DE ANTOFAGASTA
+Núm. 91.- Santiago, 15 de diciembre de 2011.- Vistos: Las necesidades del Servicio; el oficio reservado Nº 14, de 13 de diciembre de 2011, emitido por el Intendente Región de Antofagasta, el cual indica terna para el cargo de Secretario Regional Ministerial de Antofagasta.
+Teniendo presente: La ley Nº 19.548 que fija la planta del personal del Ministerio de Bienes Nacionales; la resolución Nº 38 de 1998, de Encasillamiento; lo dispuesto en el DFL Nº 29, de 2004 del Ministerio de Hacienda que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834 de 1989, sobre Estatuto Administrativo; en la ley Nº 19.175, de 1993, Orgánica Constitucional sobre Gobierno y Administración Regional,
+Decreto:
