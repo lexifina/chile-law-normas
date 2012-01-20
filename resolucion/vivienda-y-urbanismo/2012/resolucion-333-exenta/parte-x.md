@@ -1,0 +1,3 @@
+Modifícase la resolución exenta Nº 700 (V. y U.), de fecha 28 de enero de 2011 , y sus modificaciones, en el sentido de reemplazar el Resuelvo 23 por el siguiente:
+"Los beneficiarios de las regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule y de la Araucanía, podrán realizar compras asociadas a este subsidio hasta el día 30 de junio del año 2012 mientras que las familias beneficiadas de la Región del Biobío, podrán hacer uso de su tarjeta hasta el día 31 de marzo del año 2013.
+Después de esa fecha, toda autorización para el registro de las transacciones asociadas a este subsidio será deshabilitada por el Ministerio de Vivienda y Urbanismo y cualquier eventual saldo que quede a favor de los beneficiarios no podrá ser utilizado.".
