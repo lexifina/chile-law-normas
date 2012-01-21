@@ -1,0 +1,1 @@
+Rectifíquese el decreto supremo de Justicia N° 957, de 23 de julio de 1992 , en el sentido que el nombre de la entidad es "Corporación Iglesia de Jesucristo de los Santos de los Último Días", y no como se indicó en dicho decreto.
