@@ -1,0 +1,1 @@
+Artículo transitorio.- Mientras no se produzca la instalación de los juzgados de policía local creados por la presente ley, las causas que correspondan a la competencia de éstos, tanto las ya iniciadas como las que se promovieren, continuarán siendo de conocimiento de los actuales juzgados competentes para ello, hasta su total tramitación.".
