@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Servicio de Bienestar del Personal de Comercial Nuevo Milenio S.A.", concedida por decreto exento Nº 3.117, de 29 de agosto de 2008, del Ministerio de Justicia .
+2.- Pasen los bienes del "Servicio de Bienestar del Personal de Comercial Nuevo Milenio S.A." a la "Fundación de Beneficencia El Peregrino", de acuerdo a lo dispuesto en el artículo 61 de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
