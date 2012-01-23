@@ -3,6 +3,7 @@ TÍTULO I De los Objetivos
 TÍTULO II De los Requisitos y Limitaciones
 TÍTULO III De los Requisitos para la Autorización
 TÍTULO IV De las Patentes y Derechos Municipales
+TÍTULO V De los Horarios de Funcionamiento
 TÍTULO VI Del Funcionamiento y las Prohibiciones
 TÍTULO VII De las Fiscalizaciones y Sanciones
 ARTÍCULOS TRANSITORIOS
