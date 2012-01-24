@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Profesores Normalistas de Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de septiembre de 2010, 9 de junio y 3 de agosto, ambas de 2011, todas otorgadas ante la Notario Público de Santiago, doña María Soledad Santos Muñoz.
