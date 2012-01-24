@@ -1,0 +1,1 @@
+1º Déjese sin efecto, la resolución exenta Nº 1.733, de 2011, de esta autoridad regional, que llama a concurso público para proveer a funcionario(a) del Gobierno Regional Metropolitano y que aprueba sus respectivas bases.
