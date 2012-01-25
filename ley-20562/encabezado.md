@@ -1,0 +1,4 @@
+LEY NÚM. 20.562
+MODIFICA LA LEY N° 20.234, QUE ESTABLECE UN PROCEDIMIENTO DE SANEAMIENTO Y REGULARIZACIÓN DE LOTEOS IRREGULARES Y RENUEVA SU VIGENCIA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente:
+Proyecto de ley:
