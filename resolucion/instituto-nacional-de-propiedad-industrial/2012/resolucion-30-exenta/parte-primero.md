@@ -1,0 +1,1 @@
+Artículo primero: Concédese una ampliación de los plazos asociados a procedimientos administrativos llevados adelante ante este Servicio, en términos que todos aquellos plazos que venzan el día 27 de enero de 2012 se entenderá que vencen el día 30 del mismo mes y año, conforme lo autoriza el artículo 26º de la Ley Nº 19.880.
