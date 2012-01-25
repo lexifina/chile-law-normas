@@ -20,9 +20,9 @@ algunos de los cuales cumplen con los requisitos
 legales y otros no, sólo respecto de aquellos
 productos que originalmente cumplían con la
 normativa vigente.
-iii. Se solicita al usuario acompañe antecedentes nuevos
-relacionados con aspectos de forma, que no influyen
-en lo sustancial de la resolución.
+iii. Se solicita al usuario acompañe antecedentes
+nuevos relacionados con aspectos de forma, que
+no influyen en lo sustancial de la resolución.
 3.- Delégase en el Jefe del Subdepartamento de Recursos Financieros las siguientes facultades:
 a) Calificar, recibir, disponer la custodia, procesar, registrar y verificar con antelación los vencimientos de las cauciones que se exijan a proveedores y contratistas de obras o servicios, en conformidad con las resoluciones, convenios y bases de propuestas que correspondan.
 b) Proceder al cobro extrajudicial a los deudores del Instituto que no hayan cumplido sus obligaciones dentro de los plazos estipulados en la ley, en las disposiciones administrativas pertinentes o en el respectivo convenio, emitiendo los requerimientos y demás comunicaciones que fueren menester.
@@ -32,7 +32,7 @@ e) Aprobar los egresos de fondos de terceros que el Instituto tenga en su poder,
 f) Informar a la Dirección, a lo menos 60 días antes de su vencimiento, sobre las boletas de garantías que se encuentran vigentes, pero próximas a su expiración y que caucionan obligaciones aún pendientes, con indicación de las medidas que fueren pertinentes para exigir su renovación oportuna, de manera de proteger adecuadamente los intereses institucionales.
 g) Girar sobre las cuentas corrientes bancarias abiertas por el Instituto, en caso de ausencia o impedimento del Director Titular, cuando su subrogante carezca de firma autorizada por la Contraloría General de la República y acreditada ante las respectivas empresas bancarias, siempre que dicho impedimento o ausencia no se prolongue por más de treinta días, pero, en todo caso, los cheques respectivos deberán llevar, además, la firma del Tesorero del Instituto o su subrogante.
 h) Firmar cheques para el pago de las cotizaciones previsionales y de seguridad social, cualquiera sea su monto, que se paguen con cargo al subtítulo 21 del presupuesto institucional, pero los cheques respectivos deberán llevar, además, la firma del Tesorero del Instituto o su subrogante.
-4.- Previa autorización de la Contraloría General de la República y acreditación ante las respectivas empresas bancarias, sobre las cuentas corrientes bancarias abiertas por el Instituto podrán girar indistintamente su Director o los Jefes del Departamento de Administración y Finanzas y del Subdepartamento de Recursos Financieros, pero los cheques respectivos deberán llevar, además, la firma del Tesorero del Instituto o su subrogante. Sin embargo, los cheques cuyos montos excedan de 200 UF sólo podrán ser firmados por el Director del Instituto con el Tesorero o su subrogante.
+4.- Previa autorización de la Contraloría General de la República y acreditación ante las respectivas empresas bancarias, sobre las cuentas corrientes bancarias abiertas por el Instituto podrán girar indistintamente su Director o los Jefes del Departamento de Administración y Finanzas y del Subdepartamento de Recursos Financieros, pero los cheques respectivos deberán llevar, además, la firma del Tesorero del Instituto o su subrogante. Sin embargo, los cheques cuyos montos excedan de 200 UTM sólo podrán ser firmados por el Director del Instituto con el Tesorero o su subrogante.
 Asimismo, las jefaturas ya nombradas en el inciso anterior y con la misma limitación, podrán endosar, depositar, cobrar administrativamente, cancelar y protestar los cheques que se giren a la orden o a nombre del Instituto.
 5.- Delégase en la Jefatura del Subdepartamento de Abastecimiento las siguientes facultades:
 a) Aprobar la modificación de las fechas de entregas pactadas en los contratos de suministro y órdenes de compra.
@@ -120,6 +120,7 @@ La facultad que se delega comprende las comunicaciones, reservadas o no, que rem
 23.- Delégase en los jefes de Departamento la facultad de determinar que la información solicitada afecta derechos de terceros y de comunicarles tal decisión, para los efectos de lo previsto en el artículo 20 de la ley núm. 20.285.
 24.- Delégase en el Jefe de la Oficina de Informaciones, Reclamos y Sugerencias la facultad de derivar directamente a los Jefes de Departamento las solicitudes de acceso a la información que se presenten al Instituto, en conformidad a la ley núm. 20.285.
 25.- Delégase en la Jefatura de Gabinete la facultad de firmar providencias de mero trámite, fijar plazos a los requerimientos de la Dirección, fijar reuniones y requerir directamente a cualquier Departamento, Subdepartamento, Sección o Unidad del Instituto, informes, antecedentes u otros documentos que estime pertinente y fijar plazo para su respuesta.
+25 bis.- Delégase en todas las Jefaturas de este Instituto, ya sean de Departamento, Subdepartamento, Unidades, Secciones y Oficinas, la facultad de autorizar los permisos de salida de su(s) subordinado(s), sobre los que ejecuten supervisión directa
 26.- Déjanse sin efecto las resoluciones Nºs 110, 1275 y 1585 de 2005; 1236 y 2183, ambas de 2006; 447, 1038 de 2007; 1492, 1645, 1735 de 2008; 695, 789, 2215 y 2291, todas de 2009; 388 y 1246, ambas de 2010; sobre esta misma materia, de tal manera que a contar de esta fecha toda delegación de facultades se regirá por la presente resolución o por especial delegación.
 27.- Publíquese en la página web del Instituto de Salud Pública de Chile.
 28.- Publíquese en el Diario Oficial, fecha desde la cual comenzará a regir.
