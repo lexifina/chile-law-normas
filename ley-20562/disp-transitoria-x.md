@@ -1,0 +1,1 @@
+Artículo transitorio.- Tratándose de loteos a que se refieren los artículos 1° , 5° y 6° del texto original de la ley N°20.234, que se encuentren en trámite de regularización, les serán aplicables las nuevas disposiciones del artículo único de la presente ley, en todo aquello que les pudiere resultar favorable.".
