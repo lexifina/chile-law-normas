@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para la Conservación y Uso Sustentable de los Bosques de Alerce", que podrá también usar indistintamente el nombre de "Corporacion Alerce", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de octubre de 2009, 13 de octubre de 2011, otorgadas ante el Notario Público de Puerto Montt, don Hernán Tike Carrasco.
