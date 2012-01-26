@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Fotoespacio", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de julio de 2010, 24 de octubre y 17 de noviembre, ambas de 2011, todas otorgadas ante la Notario Público de Santiago, doña Olimpia Schneider Moenne-Loccoz.
