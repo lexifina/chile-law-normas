@@ -5,7 +5,7 @@ común vegetativos tiempo/año
 de calendario
 cuarentena
 de post-entrada
-Actinidia spp. Kiwi 1 1
+Actinidia spp. Kiwi 2 2
 Annona spp. Chirimoyo 2 2
 Asimina triloba Asimina 2 2
 Carica spp. Papayo 1 1
@@ -27,7 +27,7 @@ chinensis Litchi 2 2
 Macadamia spp. Macadamia 2 2
 Magnífera indica Mango 2 2
 Malus spp. Manzano 2 2
-Olea europaea Olivo 3 1,5
+Olea europaea Olivo 2 2
 Persea americana Palto 2 2
 Pistacia spp. Pistacho 1 1
 Poncirus
@@ -90,7 +90,7 @@ Chrysantemun
 spp. (*) Crisantemo 2 meses -
 Chionanthus
 virginicus - 1 1
-Dianthus spp. Clavel 4 meses 0,5
+Dianthus spp. Clavel 1 7 meses
 Dracaena spp. Dracenas 6 meses 0,5
 Forestiera spp. Olivo del 1 1
 desierto
@@ -116,23 +116,26 @@ de calendario
 cuarentena
 de post-entrada
 Cynara spp. Alcachofas 1 1
+Solanum Papa 1 3-6 meses
+tuberosum
 2. Se entenderá por período vegetativo de cuarentena, en especies de hoja caduca, al tiempo transcurrido entre el pleno receso hasta la nueva caída natural de hojas.
 En las especies de hoja perenne, el período vegetativo estará referido a los meses del año en que se produce un ciclo completo de crecimiento.
 3. Previo al ingreso de todo material vegetal que deba cumplir con régimen de cuarentena de post-entrada, el importador deberá presentar una Solicitud de Aprobación del Lugar de Cuarentena en la Oficina del Servicio bajo cuya jurisdicción se encuentra ubicado el predio propuesto por el importador, para establecer la cuarentena de post-entrada predial.
 Los antecedentes requeridos en la solicitud se encuentran detallados en un formulario del Servicio, específico para este propósito.
-4. El importador o su representante deberá ser un profesional del agro, con una carrera de 10 semestres, el que será el responsable técnico de las cuarentenas y actuará como contraparte técnica ante el Servicio.
-5. Las condiciones de aislamiento artificial son las que se describen a continuación:
+4. La Cuarentena de Post Entrada deberá contar con una contraparte técnica ante el Servicio, quien deberá ser un profesional del agro, con una carrera de a lo menos 10 semestres, el cual actuará como responsable técnico de la Cuarentena de Post Entrada. Será esta contraparte quien defina al personal de apoyo autorizado para ingresar al recinto de cuarentena y realizar las prácticas operativas a los materiales cuarentenados, quienes deberán tener conocimientos en el manejo y condiciones de aislamiento mínimas requeridas por el Servicio para la adecuada conducción de éstos
+5. Los materiales deberán estar establecidos en condiciones de aislamiento artificial, a objeto de contener las plagas reglamentadas asociadas a éstos, entendiéndose por contención las condiciones mínimas requeridas por el recinto de cuarentena y los alrededores inmediatos a éste de forma de evitar el escape de plagas reglamentadas asociadas a los materiales. El establecimiento y mantención durante todo el período de Cuarentena de Post Entrada de las referidas condiciones, serán responsabilidad exclusiva del importador; y son las que se describen a continuación:
 a) Estructura de confinamiento:
 . Deberá ser una estructura sólida, que asegure la hermeticidad y resistencia a las condiciones climáticas imperantes del lugar, durante todo el período de cuarentena.
 . El tamaño de la instalación deberá permitir el establecimiento de la totalidad del material a internar, de manera tal que las unidades de material vegetal autorizadas se encuentren con el distanciamiento y distribución que faciliten las labores de inspección a realizar por el personal del Servicio.
 . Además, deberá considerarse en el tamaño de la estructura, la cantidad del material resultante de la multiplicación o ampliación del material importado a realizar durante su establecimiento. Esta situación debe previamente haber sido señalada en la Solicitud de Aprobación del Lugar de Cuarentena.
-. La(s) estructura(s) de confinamiento del material cuarentenado deberá estar ubicada a una distancia mínima de 30 metros de especies vegetales fitosanitariamente afines.
+. La(s) estructura(s) de confinamiento del material cuarentenado deberá estar ubicada a una distancia mínima de 30 metros a la redonda respecto a cualquier especie vegetal. Para el caso de material gámico la distancia será evaluada y establecida caso a caso por la División de Protección Agrícola y Forestal.
 b) Material de aislamiento de las estructuras: . Deberá corresponder a malla antiáfido, de una densidad de malla de 50 mesh como mínimo (20x10 hebras por cm²), el que puede combinarse con otro material como polietileno o vidrio.
-c) Accesos . Deberán estar dotados de doble puerta, la exterior con llave, distanciadas entre ellas a lo menos por un espacio de 1,5 metros y contar con pediluvio o sistema de desinfección para los calzados, que contenga una sustancia desinfectante la que debe mantenerse activa durante todo el período de la cuarentena.
+c) Accesos . Deberán estar dotados de doble puerta, la exterior con llave, distanciadas entre ellas a lo menos por un espacio de 1,5 metros y contar con pediluvio o sistema de desinfección para los calzados, que contenga una solución desinfectante que permita el lavado de éstos, tanto al ingresar como al salir de la nave de cuarentena, la que debe mantenerse activa durante todo el período de la cuarentena.
 d) Informe Fitosanitario:
 . Deberá contar con un informe fitosanitario oficial, que califique al suelo o sustrato como apto nematológicamente, de acuerdo a la legislación de viveros vigente.
 e) Accesorios:
-. Se deberán utilizar delantales/guardapolvos, los cuales deberán ser de uso exclusivo del recinto.
+. Se deberán utilizar buzos desechables de uso exclusivo en el recinto de cuarentena, los cuales deberán ser usados por todo aquel personal autorizado que ingrese a la nave de cuarentena y durante toda su permanencia dentro de ésta.
+. Se deberá disponer de una solución desinfectante para manos, la cual debe ser siempre utilizada antes de salir de la nave de cuarentena.
 6. La emisión del informe de aislamiento será de responsabilidad de la Oficina del Servicio correspondiente, luego de verificado en terreno el cumplimiento de las condiciones de aislamiento, las condiciones fitosanitarias del suelo o sustrato y del material vegetal nacional que se usará como injerto/portainjerto.
 Este documento deberá ser emitido en un plazo no mayor de siete días hábiles después de realizada la visita por el inspector a terreno y/o a las instalaciones propuestas. Si el lugar de cuarentena es aprobado o rechazado, se deberá entregar el antecedente informando al importador el consentimiento o las condiciones y causales del rechazo.
 7. El material vegetal bajo régimen de cuarentena deberá cumplir su período de cuarentena en el lugar propuesto y aprobado en el informe de aislamiento y fijado en el permiso de importación.
@@ -161,7 +164,8 @@ El material rechazado será retenido en el puerto de ingreso y documentado por u
 17. En el establecimiento de la cuarentena de post-entrada predial se debe cumplir con las siguientes exigencias:
 . La plantación del material vegetal deberá realizarse sólo en condiciones de plantación de vivero que permita la inspección, desplazamiento y observación del material vegetal al inspector del Servicio.
 . Uso exclusivo de herramientas e implementos, los que deben estar debidamente identificados, inventariados y almacenados dentro del recinto de cuarentena. Las herramientas e implementos deberán someterse a desinfecciones periódicas, con hipoclorito de sodio al 2 o 3%, u otro desinfectante calificado, de manera de disminuir el riesgo de dispersión de plagas en el lugar de cuarentena.
-. Control permanente de malezas dentro del lugar de cuarentena, y en el perímetro externo, considerando una distancia de 30 m. en el aislamiento artificial. . Contar con un sistema de riego tecnificado u otro que evite el derrame de agua fuera del recinto, de manera de evitar la dispersión de plagas transmisibles por el agua de riego desde el área de cuarentena/infraestructura de confinamiento.
+. Control permanente de malezas dentro del lugar de cuarentena, y en el perímetro externo, considerando una distancia de 30 m. en el aislamiento artificial.
+. Contar con un sistema de riego tecnificado que evite el escurrimiento de agua sobre y dentro del perfil del suelo, de manera de evitar la dispersión de plagas transmisibles por el agua desde el recinto de cuarentena hacia territorio nacional.
 18. La infraestructura de aislamiento, podrá estar dividida en unidades de cuarentena, siempre y cuando se cumpla con las condiciones de aislamiento que permitan mantener su independencia. Los materiales que deberán utilizarse en estas divisiones deben ser impermeables, como polietileno o vidrio.
 Dentro de una infraestructura/unidad de cuarentena sólo se autorizará establecer material vegetal proveniente del mismo país de origen. Dentro de ella podrán compartir el espacio:
 . Especies no relacionadas fitosanitariamente. . Especies relacionadas fitosanitariamente, en este caso la detección de una plaga cuarentenaria que afecte al resto de las especies, motivará el rechazo y destrucción de toda la unidad de cuarentena.
