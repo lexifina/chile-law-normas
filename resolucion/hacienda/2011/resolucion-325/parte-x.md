@@ -1,0 +1,2 @@
+1º.- Acéptase a contar de 2 de enero de 2012, la renuncia no voluntaria presentada por doña Constanza María Bulacio Colomar, RUT Nº 12.129.843-0, al cargo de Jefe de la Unidad, de la Planta Directivos de Exclusiva Confianza, grado 3 de la Escala Única de Sueldos, de la Unidad Administradora de los Tribunales Tributarios y Aduaneros, de la Subsecretaría de Hacienda.
+2°.- Declárase que la señora Bulacio Colomar no se encuentra sometida a sumario administrativo ni tiene cargos pendientes.
