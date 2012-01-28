@@ -1,0 +1,3 @@
+APRUEBA NORMA TÉCNICA Nº 130 "NÓMINA DE COLORANTES PERMITIDOS EN PRODUCTOS FARMACÉUTICOS Y COSMÉTICOS"
+Núm. 31 exento.- Santiago, 18 de enero de 2012.- Visto: Lo dispuesto en el artículo 4º Libro I del decreto con fuerza de ley Nº 1 de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley 2.763, de 1979 y de las leyes 18.469 y 18.933; las disposiciones de letra f) del numeral primero del artículo 32º del decreto supremo Nº 3 de 2010, del Ministerio de Salud, mediante el cual se aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Humano, y teniendo presente las facultades concedidas en el decreto supremo Nº 28 de 2009, también del Ministerio de Salud, dicto el siguiente
+Decreto:
