@@ -1,0 +1,1 @@
+Artículo segundo: Modifíquese el número 1.15 de la norma aprobada, en el sentido de incorporar, a continuación de la frase "Instituto de Salud Pública", el siguiente texto, entre comas: "o en el extranjero en centros debidamente reconocidos y acreditados por dicha entidad".
