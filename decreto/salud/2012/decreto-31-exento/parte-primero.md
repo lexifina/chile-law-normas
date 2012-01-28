@@ -1,0 +1,1 @@
+Artículo primero.- Apruébase como norma técnica la "Nómina de Colorantes permitidos en Productos Farmacéuticos y Cosméticos", la que hubiera sido aprobada previamente mediante el decreto supremo Nº 405 de 1999, también del Ministerio de Salud.
