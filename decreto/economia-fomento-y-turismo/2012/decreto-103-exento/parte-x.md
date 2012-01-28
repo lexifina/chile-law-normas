@@ -1,0 +1,3 @@
+Por decreto exento Nº 103, de 25 de enero de 2012, de este Ministerio, establécese una veda extractiva para el recurso Raya volantín en el área marítima comprendida entre el paralelo 41º28,6' L.S. y el límite sur de la XII Región, la que regirá desde la fecha de publicación del presente decreto en el Diario Oficial y hasta el 31 de diciembre de 2014, ambas fechas inclusive.
+Autorízase durante la vigencia de veda extractiva la captura de Raya volantín, en calidad de fauna acompañante, en la pesca dirigida a los recursos que se indican en el decreto extractado.
+El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y del Servicio Nacional de Pesca.
