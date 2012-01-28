@@ -1,0 +1,1 @@
+Artículo primero.- Ratifíquese y téngase por aprobada la "Norma que Define los Criterios Destinados a Establecer la Equivalencia Terapéutica en Productos Farmacéuticos en Chile", aprobada previamente mediante la resolución exenta 727, de 14 de noviembre de 2005, del Ministerio de Salud .
