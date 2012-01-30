@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Club Social Peruano San Martín de Porres", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de mayo, 14 de julio y 2 de septiembre, todas de 20l0, otorgadas ante los Notarios Públicos, de Santiago, don Félix Jara Cadot, la primera, y de Viña del Mar, don Juan José Veloso Mora, la segunda y la tercera.
