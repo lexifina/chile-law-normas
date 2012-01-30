@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Colombia para la Cooperación en Asuntos Antárticos, suscrito en Santiago el 16 de agosto de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
