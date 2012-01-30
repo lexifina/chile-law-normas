@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal del Colegio Andrés Bello Pampa", con domicilio en la Provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de noviembre de 2010 y 20 de julio de 2011, otorgadas ante los Notarios Públicos de La Serena, don Óscar Fernández Mora, la primera y don Mauricio Gómez Jopia, suplente del titular don Óscar Fernández Mora, la segunda.
