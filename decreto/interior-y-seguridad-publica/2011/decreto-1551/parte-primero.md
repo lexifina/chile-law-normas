@@ -1,0 +1,1 @@
+Artículo primero: Declárase al sector geográfico en que se encuentra ubicado el Parque Nacional de Turismo Torres del Paine, en la comuna de Torres del Paine, de la Provincia de Última Esperanza, de la Región de Magallanes y Antártica Chilena, como afectado por la catástrofe derivada del incendio forestal que actualmente ocasiona graves daños a dicha área del territorio nacional.
