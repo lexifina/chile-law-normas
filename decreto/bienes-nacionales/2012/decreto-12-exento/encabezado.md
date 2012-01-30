@@ -1,0 +1,3 @@
+MODIFICA DECRETO Nº 290 EXENTO, DE 2011, EN FORMA QUE INDICA Y OTORGA NUEVO PLAZO PARA SUSCRIPCIÓN DE LA ESCRITURA PÚBLICA RESPECTIVA
+Núm. 12 exento, Santiago, 10 de enero de 2012.
+Que mediante decreto exento Nº 290, de 14 de abril de 2011, el Ministerio de Bienes Nacionales otorgó en concesión gratuita al Consejo local de Deportes de Linares, el inmueble fiscal ubicado en calle Lautaro Nº 774, comuna y provincia de Linares, Región del Maule. Posteriormente la Secretaría Regional Ministerial de Bienes Nacionales del Maule solicitó un nuevo plazo para suscribir la escritura pública de concesión en atención a que no se dio cumplimiento a la obligación de suscribir la escritura dentro del plazo indicado en el decreto autorizatorio, por ello:
