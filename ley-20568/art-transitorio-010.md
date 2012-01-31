@@ -1,0 +1,1 @@
+Artículo 10.- En las elecciones que deban efectuarse durante el primer año de aplicación de esta ley, las funciones conferidas al Servicio Electoral en virtud de los artículos 175 bis, 72, inciso sexto, y 76 bis de la ley N° 18.700, continuarán siendo ejercidas por el Ministerio del Interior y Seguridad Pública.

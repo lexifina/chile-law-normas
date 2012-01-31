@@ -1,0 +1,1 @@
+Artículo 11.- Para las elecciones que deban efectuarse desde la vigencia de esta ley y hasta el mes de noviembre del año 2012, el plazo de siete meses señalado en el inciso tercero del artículo 72 de la ley N° 18.695, orgánica constitucional de municipalidades, será de cinco meses.

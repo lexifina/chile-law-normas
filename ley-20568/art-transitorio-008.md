@@ -1,0 +1,1 @@
+Artículo 8°.- Durante los cinco primeros años de vigencia de esta ley las Juntas Electorales podrán designar como delegados a cargo de las oficinas electorales de los locales de votación a las personas que hubiesen integrado una Junta Inscriptora a la fecha de entrada en vigencia de esta ley.
