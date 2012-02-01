@@ -1,0 +1,1 @@
+Cuarto: Deróganse la resolución exenta Nº 164, de 2009; la resolución exenta Nº 700, de 2010; la resolución exenta Nº 61, de 2011 , que nombran peritos y actualizan registro de peritos. Derógase asimismo toda otra resolución anterior sobre la materia que haya sido dictada por el Jefe del Departamento de Propiedad Industrial.
