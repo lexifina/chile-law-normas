@@ -1,0 +1,2 @@
+Artículo Transitorio:
+Sin perjuicio de lo establecido en el artículo 6°, los operadores de estaciones de servicio podrán enrolarse y remitir a la Comisión los precios de venta de los combustibles que expendan, de acuerdo a los procedimientos establecidos en la presente resolución, en forma previa a la fecha de entrada en vigencia de la obligación establecida en el artículo 5°. Durante este período se entenderá que la estación de servicio está adscrita al Sistema en régimen de marcha blanca, no siéndole aplicable lo dispuesto en el artículo 11°.
