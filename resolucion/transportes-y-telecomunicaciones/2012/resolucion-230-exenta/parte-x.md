@@ -1,0 +1,2 @@
+1º Agréguese en los resuelvos 1º y 2° de la resolución exenta Nº 160, de 2012, del Ministerio de Transportes y Telecomunicaciones , a continuación de la frase "31 de enero de 2012 ", lo siguiente: ", a las 23:59:59".
+2º Instrúyese, a través de la presente resolución, al Administrador Financiero de Transantiago S.A., implementar el ajuste y aumento en el nivel de tarifas ordenados en las resoluciones Nºs 21, de 2011, 1 y 2 de 2012, del Panel de Expertos, a partir del 31 de enero de 2012, a las 23:59:59.
