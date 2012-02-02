@@ -1,0 +1,9 @@
+APRUEBA REGLAMENTO PARA LA TRAMITACIÓN DE LA SOLICITUD DE OPERACIÓN DE JUEGOS DE AZAR EN NAVES MERCANTES MAYORES EXTRANJERAS
+Núm. 1.536.- Santiago, 7 de noviembre de 2011.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República; la Ley Nº 19.995, que "Establece las Bases Generales para la Autorización, Funcionamiento y Fiscalización de Casinos de Juego", y su modificación mediante la ley Nº 20.549, publicada en el Diario Oficial de 2 de noviembre de 2011, que "Fomenta el Mercado de Cruceros Turísticos", la resolución Nº 1.600 de la Contraloría General de la República, de 2008, que fija Normas sobre Exención del Trámite de Toma de Razón; y
+Considerando:
+1.- Que el artículo 63 bis de la ley Nº 19.995 , en su inciso primero, faculta a las naves mercantes mayores extranjeras para operar y explotar juegos de azar en aguas sometidas a la jurisdicción nacional;
+2.- Que la precitada norma legal establece como una de las condicionantes para la referida explotación el que dichas naves estén incorporadas en el registro que llevará la Superintendencia de Casinos de Juego para este efecto y en el que, además, deberá inscribirse el operador de juegos de azar si es una sociedad distinta del propietario de la nave;
+3.- Que, asimismo, en la letra d) del referido artículo 63 bis dispone las únicas exigencias que pueden formularse al operador de juegos de azar de la nave, estableciéndose, además, que la forma de la solicitud de operación debe determinarse en un reglamento contenido en un decreto supremo expedido por el Ministerio de Hacienda,
+4.- Que, en esas circunstancias, con el fin de cumplir con el mandato legal contenido en el ya citado artículo 63 bis de dicha ley y en ejercicio de mis atribuciones, dicto el siguiente
+Decreto:
+Apruébase el siguiente Reglamento para la tramitación de la solicitud de operación de juegos de azar en naves mercantes mayores extranjeras:
