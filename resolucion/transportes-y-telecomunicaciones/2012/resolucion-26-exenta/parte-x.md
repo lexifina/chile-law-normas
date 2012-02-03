@@ -1,0 +1,5 @@
+1º.- Autorícese, de acuerdo al artículo 49º del DS 212/94, la variación de los trazados inscritos en los servicios de taxis colectivos urbanos de la comuna de Panguipulli, en las siguientes áreas situadas en los extremos de los trazados:
+a) Bernardo O'Higgins con Fernando Camino y Bernardo O'Higgins.
+b) Padre Sigisfredo final, Bernardo O'Higgins.
+c) Martínez de Rosas con Eduardo Bravo y Bernardo O'Higgins.
+d) Juan Pablo Segundo, calle Libertad final y Juan Pablo Segundo.
