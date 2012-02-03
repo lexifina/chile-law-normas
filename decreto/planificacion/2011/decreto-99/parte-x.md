@@ -1,0 +1,3 @@
+1º. Nómbrase, a contar del 11 de octubre del 2011, a don Luis Felipe San Martín Porter, RUN Nº 15.376.990-7 en el cargo de Director Nacional del Instituto Nacional de la Juventud, grado 2 Escala Única de Sueldos.
+2º. La persona nombrada, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada de conformidad a lo dispuesto el artículo Nº 16 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda sin esperar la total tramitación de este decreto.
+3º. Impútese el gasto que demande el presente decreto a la Partida 21-05-01, Subtítulo 21, "Gasto de Personal", ítem 1, del presupuesto vigente del Instituto Nacional de la Juventud.
