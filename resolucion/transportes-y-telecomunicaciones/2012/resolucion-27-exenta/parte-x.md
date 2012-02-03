@@ -1,0 +1,1 @@
+1. En las comunas distintas a Valdivia, los buses de locomoción colectiva urbana cuyo año de modelo sea 1989, a contar del día 1 de junio de 2012, no podrán utilizarse para realizar este tipo de servicio.
