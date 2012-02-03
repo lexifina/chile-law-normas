@@ -1,0 +1,6 @@
+# Resolución 597 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL LLAMADO ESPECIAL 2011 Y DISPONE ASIGNACIÓN DE RECURSOS POR REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS LAGOS Y METROPOLITANA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1036965&idVersion=2012-02-03>
+- Date: 2012-02-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de febrero de 2012 (2012-02-03); publicada en el Diario Oficial el 3 de febrero de 2012, promulgada el 25 de enero de 2012)
+- Text layer: html
+- Units: full text (no article headings found)
