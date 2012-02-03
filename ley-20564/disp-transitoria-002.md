@@ -1,0 +1,1 @@
+Artículo segundo.- Los Cuerpos de Bomberos deberán informar a la Junta Nacional de Cuerpos de Bomberos de Chile los vehículos motorizados de que dispongan y actualizarla al 31 de diciembre de cada año.
