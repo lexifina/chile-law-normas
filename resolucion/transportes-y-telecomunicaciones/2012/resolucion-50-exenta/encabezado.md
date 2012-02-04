@@ -1,0 +1,4 @@
+REGLAMENTA PUBLICIDAD EN SERVICIOS DE TRANSPORTE PÚBLICO DE LA CIUDAD DE PUNTA ARENAS
+Núm. 50 exenta.- Santiago, 9 de enero de 2012.- Visto: Lo dispuesto en los artículos 56º y 89º de la ley Nº 18.290, de Tránsito; en el artículo 30º de la ley Nº 18.696; en el artículo 29º del DS Nº 212 de 1992, y en la resolución exenta Nº 1 de 2001, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y la demás normativa que resulte aplicable.
+Considerando: Que la resolución exenta Nº 1 de 2001, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, reglamenta la publicidad en los servicios de transporte público de pasajeros, y se hace necesario establecer regulación adicional para los servicios de transporte público de la ciudad de Punta Arenas.
+Resuelvo:
