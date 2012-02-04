@@ -1,0 +1,2 @@
+1.- Declárase Oficial la Exposición Ganadera denominada "Expo Láctea Austral 2012", organizada por la Sociedad Agrícola y Ganadera de Valdivia F.G., que tendrá lugar en la Isla Teja, de la ciudad de Valdivia, desde el 10 al 12 de marzo de 2012, ambas fechas inclusive.
+2.- Se deja constancia que la exposición a que se refiere este decreto, gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1º de la ley Nº 11.534.
