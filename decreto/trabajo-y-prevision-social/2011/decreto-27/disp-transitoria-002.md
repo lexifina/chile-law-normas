@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- El requisito relativo a la obligación de cotizar para salud de aquellos trabajadores independientes que deseen afiliarse a una Caja de Compensación, será exigible a contar del 1º de enero del año 2018.
