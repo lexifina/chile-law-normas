@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de 7 piezas que se detallan a continuación, de propiedad del Museo Arqueológico de La Serena, para ser exhibidas en la Exposición "El Imperio Inka Revelado", que tendrá lugar en Japón, entre los días 10 de marzo de 2012 y el 2 de febrero de 2014:
