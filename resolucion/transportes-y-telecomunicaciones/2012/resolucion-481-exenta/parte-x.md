@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº888, de 28 de diciembre de 1999 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, reemplazando las vías señaladas en el Resuelvo Nº1 por las siguientes:
+Av. Nueva Imperial, Av. Portales, Av. Matucana, Av. Libertador Bernardo O'Higgins, Av. Exposición, calle Arica, Av. 5 de Abril, calle General Amengual, calle Blanco Garcés hasta Nueva Imperial.
