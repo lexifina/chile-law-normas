@@ -1,0 +1,1 @@
+Artículo 1º.- Los actuales locales a que se refiere esta ordenanza y que cuenten con patente vigente, deberán adecuarse a las nuevas disposiciones que ésta contempla, dentro de un plazo máximo de (60) sesenta días corridos, contado desde la fecha de su publicación en la página web de la Municipalidad. Si no lo hicieran, se procederá a la clausura de ellos.
