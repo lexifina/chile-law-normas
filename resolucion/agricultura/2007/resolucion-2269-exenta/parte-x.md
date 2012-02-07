@@ -4,6 +4,7 @@ Establécense las siguientes regulaciones de importación para plantas y ramilla
 1.2 El material se encuentra libre del siguiente artrópodo:
 Especie Familia Orden
 Pseudaulacaspis pentagona Diaspididae Hemiptera
+1.3 El material deriva de plantas madres que fueron inspeccionadas y analizadas (especificar el método de diagnóstico), en el momento óptimo y encontradas libres de Pseudomonas syringae pv. actinidiae
 2. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, con productos efectivos para estas plagas, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el ingrediente activo del producto, tiempo de exposición y dosis utilizada.
 3. Adicionalmente, el material deberá cumplir con los siguientes requisitos sanitarios que serán verificados en la inspección fitosanitaria en el Punto de Ingreso:
 * Libre de suelo y desprovisto de hojas, flores y
