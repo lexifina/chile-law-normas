@@ -1,0 +1,2 @@
+1.- Déjese constancia que con fecha 10 de enero de 2012 la señora Carolina Carrera Ferrer fue designada por el Honorable Senado de la República como integrante del Consejo del Instituto Nacional de Derechos Humanos, en la vacante que se produjo por la renuncia de doña Pamela Pereira Fernández, por el periodo que a ésta le restaba, fecha a partir de la cual se entiende formar parte del referido Consejo.
+2.- Notifíquese a todos/as los miembros del Instituto, la presente resolución para conocimiento.
