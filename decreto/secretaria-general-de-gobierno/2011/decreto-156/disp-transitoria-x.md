@@ -1,0 +1,1 @@
+Disposición transitoria: El presente Reglamento comenzará a regir a contar de su publicación en el Diario Oficial, y no afectará los trámites ya concluidos de los concursos en marcha al momento de dicha publicación.
