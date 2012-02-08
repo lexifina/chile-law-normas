@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Iguales", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de julio, 20 de octubre y 23 de noviembre, todas de 2011, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera y la segunda, y don Juan Eduardo Avello San Martín, suplente del titular, don Eduardo Avello Concha, la tercera.
