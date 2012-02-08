@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 78, DE 1986, QUE REGLAMENTA LEY Nº 18.455, QUE FIJA NORMAS SOBRE PRODUCCIÓN, ELABORACIÓN Y COMERCIALIZACIÓN DE ALCOHOLES ETÍLICOS, BEBIDAS ALCOHÓLICAS Y VINAGRES
+Núm. 59.- Santiago, 27 de diciembre de 2011.- Vistos: Lo dispuesto en la ley Nº 18.455 que fija normas sobre Producción, Elaboración y Comercialización de Alcoholes Etílicos, Bebidas Alcohólicas y Vinagres; en la ley Nº 18.755, orgánica del Servicio Agrícola y Ganadero; el decreto con fuerza de ley Nº 294, de 1960, Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; el decreto Nº 78, de 1986, del Ministerio de Agricultura, que reglamenta dicha ley y en el artículo 32º, Nº 8, de la Constitución Política de la República.
+Considerando: Que es necesario actualizar la regulación establecida en la legislación vigente, en materia de prácticas enológicas en vinos.
+Decreto:
