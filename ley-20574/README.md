@@ -1,0 +1,6 @@
+# Ley 20.574: RELATIVA AL FORTALECIMIENTO DE LA RADIODIFUSIÓN REGIONAL Y LOCAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1037065&idVersion=2012-02-08>
+- Date: 2012-02-08 (LeyChile (BCN), versión «Única» vigente desde el 8 de febrero de 2012 (2012-02-08); publicada en el Diario Oficial el 8 de febrero de 2012, promulgada el 31 de enero de 2012)
+- Text layer: html
+- Units: 1
