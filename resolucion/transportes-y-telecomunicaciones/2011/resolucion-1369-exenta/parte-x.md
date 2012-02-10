@@ -1,0 +1,2 @@
+1° Autorízase a los servicios inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros efectuados con taxis colectivos urbanos en la ciudad de Curicó, para desviarse de sus trazados habituales, utilizando las vías alternativas que se indican:
+2° Téngase presente que corresponde a Carabineros de Chile, Inspectores Fiscales y Municipales la fiscalización del cumplimiento de la presente resolución exenta.
