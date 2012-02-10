@@ -1,0 +1,4 @@
+1.- Desígnase a contar de esta fecha, por razones impostergables de buen servicio, a don Christián Schalper Schwencke, Director de la División de Administración y Finanzas, grado 2 de la EUR, como subrogante en el cargo de Director de la División de Organizaciones Sociales.
+2.- Desígnase a contar de esta fecha, por razones impostergables de buen servicio, a don Mauricio Lob de La Carrera, Director de la Secretaría de Comunicaciones, grado 2 de la EUR, como subrogante en el cargo de Director de la División de Administración y Finanzas.
+3.- Desígnase a contar de esta fecha, por razones impostergables de buen servicio, a don Christián Schalper Schwencke, Director de la División de Administración y Finanzas, grado 2 de la EUR, como subrogante en el cargo de Director de la Secretaría de Comunicaciones.
+4.- Déjase sin efecto el decreto exento Nº 476, de 7 de septiembre de 2011, de esta Secretaría de Estado, y todo otro acto administrativo contrario al presente decreto.
