@@ -1,0 +1,1 @@
+Autorízase la circulación los días sábados, domingos y festivos, de los vehículos que se indican a continuación, en atención a lo establecido en el artículo 1º del decreto ley Nº 799, de 1974, del Ministerio del Interior.
