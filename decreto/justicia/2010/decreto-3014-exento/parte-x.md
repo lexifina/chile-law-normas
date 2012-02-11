@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Privada sin fines de lucro Princesa Sofía", la que también podrá llamarse "Corporación Princesa Sofía", con domicilio en la provincia de Elquí, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de julio de 2008, 15 de julio de 2009, y 2 de febrero de 2010, otorgadas ante el Notario Público de Coquimbo, don Mariano Torrealba Ziliani.
