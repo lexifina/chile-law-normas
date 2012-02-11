@@ -1,0 +1,4 @@
+1.- Fíjase la siguiente tabla para el cobro máximo de bases administrativas por parte de los Organismos Intermedios para Capacitación, del Programa de Becas Franquicia Tributaria, contemplada en el artículo 16 del decreto supremo Nº 122 de 1998, del Ministerio del Trabajo y Previsión Social , Reglamento Especial de OTIC.
+2.- Déjase constancia que este valor será aplicable a cada licitación del programa de becas franquicia tributaria, tanto para aquellas provenientes de mandatos expresos de la cuenta de excedentes, como aquellas efectuadas con el fondo anual, proveniente de la cuenta de becas.
+3.- Esta resolución regirá a contar de su total tramitación, y será aplicable a todas aquellas licitaciones de becas franquicia que se inicien a partir de esa fecha.
+4.- Publíquese esta resolución en el Diario Oficial y en la página web del servicio, www.sence.cl
