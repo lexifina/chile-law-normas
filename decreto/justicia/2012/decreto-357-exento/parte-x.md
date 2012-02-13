@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Piedad y Letras", que también podrá usar el nombre de "Piedad y Letras", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de junio de 2010, 26 de abril y 13 de septiembre, ambas de 2011, todas otorgadas ante el Notario Público de Santiago, don Patricio Zaldívar Mackenna.
