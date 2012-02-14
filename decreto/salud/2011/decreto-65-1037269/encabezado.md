@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON CLAUDIO ANDRÉS VALLEJOS OLAVARRÍA AL CARGO DE SEREMI DE SALUD DE LA REGIÓN DE AYSÉN
+Núm. 65.- Santiago, 20 de diciembre de 2011.- Vistos: Renuncia voluntaria presentada por D. Claudio Andrés Vallejos Olavarría al cargo de Secretario Regional Ministerial de Salud de la Región de Aysén; lo dispuesto en el Art. 147º del DFL 29/2004, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo, y teniendo presente las facultades que me confiere el artículo 32 Nº10 de la Constitución Política de la República de Chile:
+Decreto:
