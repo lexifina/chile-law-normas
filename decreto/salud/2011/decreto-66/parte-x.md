@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 24 de noviembre de 2011, la renuncia voluntaria presentada por D. Francisco Javier Daniels Katz, RUT 6.285.761-7, al cargo de Secretario Regional Ministerial de Salud de la Región del Libertador General Bernardo O'Higgins, Titular, grado 2º EUS.
+2. Déjase establecido que la persona en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo.
