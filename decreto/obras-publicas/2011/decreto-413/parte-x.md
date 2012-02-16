@@ -1,0 +1,4 @@
+1° Desígnase, a contar del 28 de octubre de 2011, a don Marcelo Eduardo Robles Mery, RUN Nº 7.621.954-0, Abogado, en calidad transitoria y provisionalmente en el cargo de Fiscal Nacional del Ministerio de Obras Públicas, grado 1º C de la Escala Única de Sueldos, Jefe Superior de Servicio, con residencia en Santiago.
+2° Establécese que, por razones de imprescindible necesidad del Servicio, la señalada designación surtirá todos sus efectos a contar de la fecha indicada precedentemente.
+3° Declárase que el funcionario precitado conservará la propiedad del cargo que posee en calidad de titular en la Planta Profesional, grado 4º EUS, de la Subsecretaría de Obras Públicas.
+4° Páguense las remuneraciones correspondientes con cargo a los fondos de la Fiscalía de Obras Públicas, a través de la Dirección de Contabilidad y Finanzas.
