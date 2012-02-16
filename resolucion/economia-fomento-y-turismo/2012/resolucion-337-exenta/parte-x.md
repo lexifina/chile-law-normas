@@ -1,0 +1,5 @@
+1.- Rectifícase la resolución exenta N° 27 de 2012 , de esta Subsecretaría de Pesca, que prorrogó hasta el 30 de junio de 2012, inclusive, las pescas de investigación a que se refieren los artículos 1º y 2º de la ley 20.560, en el sentido de reemplazar el Nº 11 del numeral 1°, por el siguiente:
+11. Erizo, loco, huepo, caracol trofón, ostión del sur y ostión patagónico:
+a) XII Región, resolución exenta Nº 3.483 de 2010, Mares Chile Limitada.
+2.- La presente resolución podrá ser impugnada mediante la interposición del recurso de reposición contemplado en el artículo 59 de la ley 19.880, ante esta misma Subsecretaría y dentro del plazo de 5 días hábiles contados desde la respectiva notificación, sin perjuicio de la aclaración del acto dispuesta en el artículo 62 del citado cuerpo legal y de las demás acciones y recursos que correspondan de acuerdo con la normativa vigente.
+3.- Transcríbase copia de la presente resolución a la Dirección General del Territorio Marítimo y Marina Mercante, al Servicio Nacional de Pesca, a la División de Administración Pesquera y División Jurídica de esta Subsecretaría de Pesca.

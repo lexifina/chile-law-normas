@@ -1,0 +1,6 @@
+RECTIFICA RESOLUCIÓN Nº 27 EXENTA, DE 2012
+Núm. 337 exenta.- Valparaíso, 9 de febrero de 2012.- Vistos: Lo informado por la División de Administración Pesquera mediante memorándum (D.P.) Nº 050-2012 de fecha 31 de enero de 2012; lo dispuesto en el DFL Nº 5 de 1983; la Ley General de Pesca y Acuicultura N° 18.892, y sus modificaciones, cuyo texto refundido fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes N° 19.880 y N° 20.560; el decreto exento Nº 1.251 de 2011, del Ministerio de Economía, Fomento y Turismo; la resolución exenta N° 27 de 2012, de esta Subsecretaría de Pesca.
+Considerando:
+Que mediante resolución exenta N° 27 de 2012, de esta Subsecretaría de Pesca, se prorrogó hasta el 30 de junio de 2012, inclusive, las pescas de investigación a que se refieren los artículos 1º y 2° de la ley 20.560.
+Que la División de Administración Pesquera, mediante memorándum citado en Visto, ha informado que producto de un error de transcripción en el memorándum (D.P.) Nº 515-2011, se individualizó incorrectamente el número de la resolución de pesca de investigación a prorrogar para el caso de los recursos erizo, loco, huepo, caracol trofón, ostión del sur y ostión patagónico de la XII Región, recomendando rectificar la resolución exenta Nº 27 de 2012, antes individualizada.
+Resuelvo:
