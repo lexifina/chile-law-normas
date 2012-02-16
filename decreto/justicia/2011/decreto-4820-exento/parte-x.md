@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Costa Sur", la que podrá usar también el nombre de "O.N.G. Costa Sur", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de abril de 2010 y 14 de julio de 2011, otorgadas ante los Notarios Públicos de Santiago, don José Musalem Saffie, la primera, y don Gustavo Montero Martí, suplente del titular, don José Musalem Saffie, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
