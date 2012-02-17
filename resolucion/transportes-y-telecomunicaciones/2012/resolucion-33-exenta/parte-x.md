@@ -1,0 +1,3 @@
+1.- Establécese el plazo de vigencia del certificado de inscripción en el Registro Nacional de los Servicios de Transporte Remunerado de Pasajeros, en 36 meses para los servicios urbanos de transporte público prestados con buses y vehículos de alquiler en las modalidades de taxi básico, taxi colectivo, taxi de turismo y taxi ejecutivo; servicios rurales de transporte público de pasajeros prestados mediante minibuses, buses y taxis colectivos; servicios interurbanos de transporte público de pasajeros prestados con buses.
+2.- Déjese sin efecto la resolución exenta Nº 869 de 2006 , de esta Secretaría Regional.
+3.- La presente resolución regirá a contar de su publicación en el Diario Oficial.
