@@ -1,5 +1,5 @@
 1.- Apruébase el siguiente Programa del Fondo Único de Prestaciones Familiares y Subsidios de Cesantía para el ejercicio del año 2011.
-2.- De acuerdo con el artículo 21 del DFL Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social , el Fondo Único de Prestaciones Familiares y Subsidios de Cesantía se financia exclusivamente con los aportes fiscales contemplados en la Ley de Presupuestos.
+2.- De acuerdo con el artículo 21 del DFL Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social, el Fondo Único de Prestaciones Familiares y Subsidios de Cesantía se financia exclusivamente con los aportes fiscales contemplados en la Ley de Presupuestos.
 3.- Los montos de la asignación familiar para el año 2011 serán los establecidos en el artículo 2º de la ley Nº 20.449.
 4.- Los recursos para gastos de administración para el año 2011 serán los siguientes para las instituciones que se indican:
 (miles de pesos)
