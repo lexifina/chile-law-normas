@@ -1,0 +1,3 @@
+MODIFICA PROGRAMA DEL FONDO ÚNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTÍA, PARA EL EJERCICIO DEL AÑO 2011
+Núm. 183.- Santiago, 30 de diciembre del 2011.- Vistos: Lo dispuesto en los artículos 21 y 23 del D.F.L. Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social; el artículo 1º de la ley Nº 18.418; el artículo 16 de la ley Nº 19.429; el artículo 2º de la ley Nº 20.449; el artículo 2º de la ley Nº 20.524; la ley Nº 20.481 sobre Presupuestos del Sector Público para el año 2011; la ley N° 20.545 y el D.S. Nº 19, de 2001, del Ministerio de Secretaría General de la Presidencia, la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, y lo informado por la Superintendencia de Seguridad Social.
+Decreto:
