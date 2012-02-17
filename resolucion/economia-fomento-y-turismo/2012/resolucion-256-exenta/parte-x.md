@@ -1,0 +1,1 @@
+Por resolución exenta N° 256, de 3 de febrero de 2012, de esta Subsecretaría, modifícase la resolución exenta N° 83 de 2012 , de esta Subsecretaría de Pesca, que autorizó a PESCA CHILE para operar por sustitución la nave fábrica "Saint Pierre", en el sentido de reemplazar en su numeral 1° y en el extracto de la señalada resolución la expresión "BEC 2299/10" por "BEC 2291/11".
