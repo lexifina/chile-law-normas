@@ -1,0 +1,2 @@
+1. Declárese libre de la Mosca del Mediterráneo, Ceratitis capitata (Wied.), el Área Regulada de la comuna de Independencia, provincia de Santiago, Región Metropolitana, establecida por la resolución N° 1.715 de 2011, y suspéndase la disposición de medidas fitosanitarias establecidas por la resolución N° 1.715 de 2011, para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Derógase la resolución N° 1.715 de 2011 , a contar del 9 de febrero de 2012 y aplíquese lo establecido en la resolución de este Servicio N° 3.513 de 1995.
