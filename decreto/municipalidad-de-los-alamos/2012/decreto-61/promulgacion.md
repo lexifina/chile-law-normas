@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase a todas las unidades municipales, incluido el Juzgado de Policía Local; archívese y cúmplase.- Lautaro Melita Vinett, Alcalde.- María Angélica Ulloa Saravia, Secretario Municipal.
