@@ -1,0 +1,2 @@
+1º. Agrégase el siguiente inciso tercero, al artículo 1º, del decreto supremo Nº 754 de 1994, del Ministerio del Interior : "El Ministro del Interior y Seguridad Pública designará suplentes de los cuatro representantes de esta Cartera de Estado, a que se alude en el inciso primero del presente artículo, quienes los reemplazarán en sus funciones con derecho a voz y voto, en aquellos casos en que falte el titular".
+2º. En lo no modificado, se mantiene íntegramente vigente el decreto supremo N° 754 de 1994, de este Ministerio.
