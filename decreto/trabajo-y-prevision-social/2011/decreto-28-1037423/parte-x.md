@@ -1,0 +1,1 @@
+Desígnase integrante y Presidente de la Comisión de Usuarios, establecida en los artículos 55 a 58 de la ley Nº 19.728, a contar del 6 de diciembre del 2011 hasta el 6 de diciembre del 2014, a don Claudio Nelson Sapelli González, cédula de identidad Nº 14.458.950-5.
