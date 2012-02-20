@@ -1,0 +1,1 @@
+Segundo: Derógase el decreto exento Nº 3, de fecha 18 de enero de 2010, del Ministerio del Trabajo y Previsión Social , que Aprueba el Reglamento del Servicio de Bienestar de la Dirección de Compras y Contratación Pública.
