@@ -1,0 +1,1 @@
+Artículo único.- Los cargos de Secretario Ejecutivo de la Comisión y las Comisiones Regionales, y las personas que les subroguen, deberán ser nombrados, en su primera designación, dentro de los noventa días siguientes a la publicación del presente Reglamento.
