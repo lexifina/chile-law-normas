@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 1.874 de 12 de junio de 2009 y 1.928 de 7 de junio de 2010, del Consejo de Seguridad de la Organización de las Naciones Unidas, por las cuales se adoptan medidas contra la República Popular Democrática de Corea.
