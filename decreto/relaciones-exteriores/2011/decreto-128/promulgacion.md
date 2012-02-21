@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Fernando Schmidt Ariztía, Ministro de Relaciones Exteriores (S).- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- Andrés Allamand Zavala, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo a Us. para su conocimiento.- Frank Tressler Zamorano, Consejero, Director General Administrativo (S).
