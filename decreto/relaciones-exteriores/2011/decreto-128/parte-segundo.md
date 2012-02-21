@@ -1,0 +1,1 @@
+Artículo segundo: A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán para que en el ámbito de sus atribuciones, se dé cumplimiento a lo dispuesto en las resoluciones 1.970 y 1.973, ambas de 2011.

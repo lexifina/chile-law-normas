@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de las resoluciones 1.970 y 1.973 con fecha 26 de febrero y 17 de marzo, ambas de 2011, respectivamente, del Consejo de Seguridad de la Organización de Naciones Unidas, se publicarán en el Diario Oficial.
