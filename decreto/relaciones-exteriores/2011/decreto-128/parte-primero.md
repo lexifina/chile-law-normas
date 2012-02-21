@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a las resoluciones 1.970 y 1.973, con fecha 26 de febrero y 17 de marzo, ambas de 2011, respectivamente, del Consejo de Seguridad de la Organización de las Naciones Unidas, por las cuales se adoptan medidas contra la Jamahiriya Árabe Libia.
