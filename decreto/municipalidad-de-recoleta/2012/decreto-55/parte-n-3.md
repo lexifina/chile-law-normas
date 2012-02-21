@@ -1,0 +1,1 @@
+3.- Publíquese, en el Diario Oficial y en la página web de la Municipalidad de Recoleta la "Ordenanza que regula el cierre de calles y pasajes por motivos de seguridad ciudadana en la comuna de Recoleta", en conformidad a lo dispuesto en el artículo 48 de la ley N° 19.880.

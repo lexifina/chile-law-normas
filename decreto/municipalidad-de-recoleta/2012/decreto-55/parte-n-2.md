@@ -1,0 +1,1 @@
+2.- El plazo, desde el cual comenzará a regir la "Ordenanza que regula el cierre de calles y pasajes por motivos de seguridad ciudadana en la comuna de Recoleta", será la fecha de su publicación en el Diario Oficial.
