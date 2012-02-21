@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de las resoluciones 1.874 de 12 de junio de 2009 y 1.928 de 7 de junio de 2010, del Consejo de Seguridad de la Organización de Naciones Unidas, se publicarán en el Diario Oficial.
