@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Cultural, Económico, Social, Educacional y Político de la Cultura Mapuche", que podrá usar también el nombre de "O.N.G. Wall Pü Rauko", con domicilio en la provincia de Arauco, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el N°185, con fecha 25 de abril de 2011, en la Notaría de Arauco, de don Anfión Podlech Romero.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
