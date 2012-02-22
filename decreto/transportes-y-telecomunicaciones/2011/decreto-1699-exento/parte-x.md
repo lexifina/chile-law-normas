@@ -1,0 +1,6 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil, cuya actual titular es Telefónica Móviles Chile S.A., RUT Nº 87.845.500-2, con domicilio en Avda. Providencia Nº 111, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar el tipo de emisión del enlace denominado Sagrada Familia - Los Niches, autorizado por decreto supremo N° 445 de 2008 , quedando como sigue:
+2. Modificar las frecuencias de operación del enlace denominado Sagrada Familia - Los Niches, autorizado por decreto supremo N° 445 de 2008 , según se indica:
+3. Los plazos máximos se indican a continuación.
+4. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
