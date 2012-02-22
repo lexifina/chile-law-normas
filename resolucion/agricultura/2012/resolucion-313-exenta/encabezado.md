@@ -1,0 +1,8 @@
+COMPLEMENTA RESOLUCIÓN DE CONTROL OBLIGATORIO DE SIREX NOCTILIO EN LA REGIÓN DEL MAULE
+Talca, 8 de febrero de 2012.- Hoy se resolvió lo que sigue:
+Núm. 313 exenta.- Visto: Lo dispuesto en la ley N°18.755 Orgánica del Servicio Agrícola y Ganadero, y sus modificaciones posteriores; el decreto ley N°3.557, de 1980, sobre Protección Agrícola; la resolución N° 2.758 del 27.05.2009 que declara el Control Obligatorio de la avispa de la madera del pino Sirex noctilio Fabricius, modificada por la resolución exenta N°8.060 del 27.12.2010 y la resolución N° 97, del 21 de enero de 2011, todas del Director Nacional del Servicio Agrícola y Ganadero; la resolución N°2.153 de 14.11.2011 del Director Regional del Servicio Agrícola y Ganadero Región del Maule y lo señalado en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que, como resultado de las actividades de vigilancia fitosanitaria realizadas por el Servicio Agrícola y Ganadero, se ha detectado la presencia de árboles de Pinus radiata infestados en el área libre a la presencia de Sirex noctilio, en la comuna de Longaví de la Región del Maule.
+2.- Que, mediante la resolución N°2.153 de 14-11-2011, del Director Regional del Servicio Agrícola y Ganadero Región del Maule, se estableció el área bajo cuarentena y las medidas fitosanitarias para el control de Sirex noctilio en esta región.
+3.- Que, de acuerdo a las evaluaciones de la situación actual de Sirex noctilio en la Región, se hace necesario complementar las medidas fitosanitarias establecidas en las resoluciones señaladas en los vistos.
+Resuelvo:
