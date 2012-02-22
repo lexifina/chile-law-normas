@@ -1,0 +1,4 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil, cuya actual titular es Telefónica Móviles Chile S.A., RUT Nº 87.845.500-2, con domicilio en Avenida Providencia Nº 111, piso 23, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para eliminar una (1) estación base, autorizada por decreto exento Nº 702 de 2010 , según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
