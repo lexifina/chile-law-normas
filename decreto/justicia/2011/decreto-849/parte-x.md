@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Raúl Andrés Cornejo Mendoza, RUN N° 10.006.116-3, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio nacional, a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
