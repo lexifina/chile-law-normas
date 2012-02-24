@@ -1,0 +1,2 @@
+Prorrógase hasta el 29 de febrero de 2012 el uso de los sistemas Control DAPI y Control DAPTA en forma paralela al nuevo Sistema de Control de Regímenes Suspensivos.
+Conforme a lo anterior, se mantienen vigentes hasta dicha fecha las instrucciones respecto al abono o cancelación de los regímenes suspensivos contenidas en el Capítulo III del Compendio de Normas Aduaneras, como asimismo, las instrucciones relativas al registro de la información de los abonos o cancelaciones de las operaciones DAPI y DAPTA en los antiguos sistemas de control computacional.
