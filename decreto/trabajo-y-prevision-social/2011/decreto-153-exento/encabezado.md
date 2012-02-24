@@ -1,0 +1,3 @@
+APRUEBA PROGRAMA DEL FONDO ÚNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTÍA PARA EL EJERCICIO DEL AÑO 2012
+Núm. 153 exento.- Santiago, 21 de diciembre de 2011.- Vistos: Lo dispuesto en los artículos 21 y 23 del DFL N° 150, de 1981, del Ministerio del Trabajo y Previsión Social; el artículo 1° de la ley N° 18.418; el artículo 16 de la ley N° 19.429; el artículo 2° de la ley N° 20.524; la ley N°20.545; la ley N° 20.557, de Presupuestos del Sector Público para el año 2012; el DS N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución N° 1.600, de 30 de octubre de 2008, de la Contraloría General de la República, y lo informado por la Superintendencia de Seguridad Social,
+Decreto:
