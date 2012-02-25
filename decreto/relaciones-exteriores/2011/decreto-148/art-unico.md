@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención Conjunta sobre Seguridad en la Gestión del Combustible Gastado y sobre Seguridad en la Gestión de Desechos Radiactivos, aprobada en Viena, Austria, el 5 de septiembre de 1997, en la Conferencia Diplomática convocada por el Organismo Internacional de Energía Atómica; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
