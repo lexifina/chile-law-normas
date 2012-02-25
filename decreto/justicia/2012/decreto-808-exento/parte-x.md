@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Aysén Futuro", con domicilio en la provincia de Coyhaique, Décima Primera Región de Aisén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de marzo, 6 de septiembre y 15 de diciembre, todas de 2011, otorgadas ante el Notario Público de Santiago, don Cosme Fernando Gomila Gatica.
