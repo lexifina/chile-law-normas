@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- José Antonio Galilea Vidaurre, Ministro de Agricultura.
+Lo que transcribo a Ud. para su conocimiento.- Ricardo Irarrázabal Sánchez, Subsecretario del Medio Ambiente.
