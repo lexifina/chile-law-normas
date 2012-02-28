@@ -1,0 +1,2 @@
+Artículo segundo: Para efectos de establecer los puntos de embarque y desembarque que den cumplimiento a las condiciones enunciadas en el artículo primero precedente, los interesados deberán remitir a la Unidad de Salud Animal de la Dirección Nacional del Servicio Nacional de Pesca, la solicitud que se encuentra disponible en el sitio web institucional del Servicio, adjuntando los antecedentes que certifiquen el cumplimiento de las condiciones antes indicadas.
+El Servicio se pronunciará sobre dicha solicitud previa inspección y evaluación de los antecedentes.
