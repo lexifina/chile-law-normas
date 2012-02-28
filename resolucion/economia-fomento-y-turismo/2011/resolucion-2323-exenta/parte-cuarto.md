@@ -1,0 +1,1 @@
+Artículo cuarto: La infracción de lo dispuesto en la presente resolución se sancionará conforme a las disposiciones de los Títulos IX y X de la Ley General de Pesca y Acuicultura, en relación con el artículo 77 del DS 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo.
