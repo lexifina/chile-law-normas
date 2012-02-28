@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Asociación Chilena de Enseñanza de la Odontología" o "ACHEO", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto de 2009 y 20 de enero de 2011, otorgadas ante el Notario Público de Santiago, don Gastón Iván Santibáñez Soto.
