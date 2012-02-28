@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5° EUR, para el Departamento Técnico dependiente del Servicio de Vivienda y Urbanización de Los Lagos, con desempeño en la ciudad de Puerto Montt, cuya convocatoria se publicó en el Diario Oficial del 2 de enero de 2012.
