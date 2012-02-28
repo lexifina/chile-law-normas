@@ -1,0 +1,1 @@
+Artículo quinto: Las condiciones de manejo sanitario establecidas en la presente resolución serán exigibles a contar del 1 de marzo del año 2013, sin perjuicio de lo cual, aquellos puntos de embarque y/o desembarque que cumplan con esas condiciones podrán iniciar a contar de esta fecha su proceso de habilitación, conforme a lo dispuesto en el artículo segundo precedente.
