@@ -1,0 +1,3 @@
+1.- Agrégase el siguiente artículo transitorio único al decreto Nº41 de 28 de julio de 2011, del Ministerio de Agricultura , que fija tabla de valores para el año 2012:
+"Artículo transitorio único: Sin perjuicio de lo señalado en el número 4 del decreto Nº41 de 28 de julio de 2011, del Ministerio da Agricultura, los concursos públicos y asignaciones directas, correspondientes a los años 2009 a 2011, serán bonificados conforme a las tablas de valores fijadas por los decretos Nº 88 de 23 de octubre de 2008 y Nº 41 de 8 de mayo de 2009, ambos del Ministerio de Agricultura, respectivamente".
+2.- En todo lo demás se mantiene vigente el decreto Nº41, de 2011, del Ministerio de Agricultura.
