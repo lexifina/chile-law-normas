@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JORGE MARTÍNEZ JIMÉNEZ AL CARGO DE DIRECTOR DEL CENTRO DE REFERENCIA DE SALUD DE MAIPÚ
+Núm. 62.- Santiago, 29 de diciembre de 2011.- Visto: La renuncia voluntaria presentada por el Dr. Jorge Martínez Jiménez al cargo de Director del Centro de Referencia de Salud de Maipú que sirve en calidad de titular; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834; y teniendo presente las facultades que me confiere el artículo 32 N° 10 de la Constitución Política de la República de Chile,
+Decreto:
