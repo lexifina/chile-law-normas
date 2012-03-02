@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del 1 de febrero de 2012 y por un período de tres años, a doña María Francisca Florenzano Valdés (RUN Nº 7.047.502-2), socióloga, en el cargo de Directora Nacional del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol - Senda, Grado 1Cº de la EUS, de Primer Nivel Jerárquico, quien, por razones impostergables de buen servicio, asumirá sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+2.- Los antecedentes personales de la Sra. Florenzano Valdés se encuentran registrados en la Contraloría General de la República.
+3.- Déjese establecido que doña María Francisca Florenzano Valdés tendrá derecho a percibir la Asignación de Alta Dirección Pública de un 78%.
+4.- Impútese el gasto correspondiente al ítem 05.09.01.21.01 del Presupuesto del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol.
