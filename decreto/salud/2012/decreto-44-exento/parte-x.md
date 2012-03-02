@@ -1,0 +1,1 @@
+1º.- Dispónese la vacunación obligatoria contra el coqueluche con vacuna acelular (dpTa), de la madre y padre de los recién nacidos, así como de toda otra persona de 12 años o más (hermanos, familiares, otros), que habite en la casa de los niños que nazcan en las regiones Metropolitana, O'Higgins, de Valparaíso y del Biobío, durante el 2012, a contar de esta fecha.
