@@ -1,0 +1,1 @@
+Artículo segundo: Déjanse sin efecto las autorizaciones para circular en horarios inhábiles, dispuesta por decreto exento Nº 3.500 de 22 de octubre de 2008, del Ministerio del Interior, actual Ministerio del Interior y Seguridad Pública , en lo que se refiere a los vehículos arrendados para fiscalías de la IV Región de Coquimbo, por cuanto ellos han sido finiquitados.
