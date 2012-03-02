@@ -18,3 +18,4 @@ m) Atención de urgencia, primeros auxilios y enfermería;
 n) Atención obstétrica;
 ñ) Traslados de enfermos, y
 o) Insumos necesarios para el otorgamiento de las prestaciones de las letras b), d), g), h), i), j) y m), precedentes.
+p) El Servicio, en la medida que sus recursos lo permitan, podrá bonificar el copago de exámenes de salud preventivos no considerados en las instituciones de salud a las que perteneciera el afiliado. El porcentaje será fijado por el Consejo Administrativo.
