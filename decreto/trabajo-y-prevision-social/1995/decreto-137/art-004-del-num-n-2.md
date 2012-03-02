@@ -16,6 +16,9 @@ e) Jardín Infantil: Se otorgará mensualmente para ayudar a financiar gastos de
 Para solicitar esta ayuda el afiliado deberá presentar comprobante de pago de arancel mensual;
 f) Catástrofe: Se otorgará al
 afiliado por daños sufridos en su patrimonio, con ocasión de incendios, robos, movimientos sísmicos, inundaciones u otro tipo de catástrofes naturales.
-Para solicitar esta ayuda, deberá comprobarse la necesidad mediante un certificado extendido por el Servicio Público correspondiente, o el informe de la Asistente Social del Servicio, y g) Desgravamen: Al fallecimiento de un
-afiliado se entenderán condonadas automáticamente las deudas que tuviere pendientes con el Servicio, con excepción de préstamos habitacionales.
+Para solicitar esta ayuda, deberá comprobarse la necesidad mediante un certificado extendido por el Servicio Público correspondiente, o el informe de la Asistente Social del Servicio, y
+g) Desgravamen: Al fallecimiento de un afiliado se entenderán condonadas automáticamente las deudas que tuviere pendientes con el Servicio, con excepción de préstamos habitacionales.
+h) Incentivo al ahorro: El Servicio podrá abrir una libreta de ahorro en una institución financiera para sus afiliados, con un monto base que fijará su Consejo Administrativo, con el objeto que posteriormente los afiliados ahorren un monto mensual que libremente fijen y que será descontado por planilla de sueldos.
+i) Mérito académico: Podrá otorgar un incentivo al rendimiento académico de las cargas familiares de los afiliados que se encuentren en los niveles de enseñanza básica, media, técnica especializada y superior en establecimientos del Estado o reconocidos por éste. Dicho beneficio será fijado anualmente por el Consejo Administrativo, y su otorgamiento será regulado por un reglamento interno.
+j) Ayuda al duplo: Es una ayuda en dinero, no reembolsable, que beneficia a las cargas familiares reconocidas ante la Universidad y calificadas por la Comisión Médica, Preventiva e Invalidez (Compin), con invalidez absoluta. El monto lo fijará anualmente el Consejo Administrativo, de acuerdo a los recursos de que disponga.
 Los montos de los beneficios antes referidos, con excepción de la letra g), serán fijados a lo menos una vez al año por el Consejo Administrativo del Servicio.
