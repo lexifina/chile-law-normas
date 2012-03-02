@@ -50,7 +50,7 @@ II. Deléganse las facultades que a continuación se indican en las autoridades 
 5.22 Constituir comités de trabajo en su correspondiente jurisdicción.
 5.23 Conceder prórroga del plazo general de depósito establecido en el artículo 32 del decreto supremo Nº 1.114/97 del Ministerio de Hacienda.
 6. Deléganse en el Director Regional de la Aduana de Arica las siguientes facultades:
-6.1 Prorrogar plazo de almacenaje de mercancías en tránsito a Bolivia.
+6.1 Prorrogar el plazo de almacenaje de mercancías en tránsito, desde y hacia Bolivia.
 6.2 Autorizar la suscripción de declaración de tránsito de mercancías acogidas a Convenio Chile-Bolivia, contemplada en Convención de Tránsito de 1937.
 6.3 Autorizar la suscripción de declaración de tránsito o documento que haga sus veces; de mercancías acogidas a Convenio de Tránsito entre Chile y Perú.
 6.4 Otorgar prórrogas a la admisión temporal de vehículos amparados por pasavantes.
