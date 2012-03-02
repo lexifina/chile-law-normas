@@ -1,0 +1,7 @@
+MODIFICACIÓN DEL PLAN REGULADOR COMUNAL DE MELIPILLA PRÓRROGA DE DECLARATORIAS DE UTILIDAD PÚBLICA DE TERRENOS URBANOS CONSULTADOS EN EL PLAN REGULADOR COMUNAL DE MELIPILLA, DESTINADOS A VIALIDAD ESTRUCTURANTE
+TEXTO APROBATORIO
+Artículo único.- Modifíquese el Plan Regulador Comunal de Melipilla, aprobado por decreto supremo Minvu N° 77, de fecha 4 de mayo de 1988, y publicado en el Diario Oficial de la República de Chile el 6 de junio de 1988 , en los siguientes términos:
+1. Prorróguese por cinco años, a contar del 3 de marzo de 2012, la declaratoria de utilidad pública de los terrenos localizados en el área urbana de la ciudad de Melipilla, destinados a ensanches o aperturas de nuevas vías incluidas en los siguientes cuadros y que están graficadas en el Plano M.S.O.P.R.M.1. de la "Modificación al Plan Regulador Comunal de Melipilla Sector Oriente Sur", promulgada por decreto alcaldicio exento N° 242, de fecha 23 de febrero de 2007, publicada en el Diario Oficial el 3 de marzo de 2007 .
+.
+2. Prorróguese por cinco años, a contar del 19 de junio de 2012, la declaratoria de utilidad pública de los terrenos localizados en el área urbana de la ciudad de Melipilla, destinados a apertura de la nueva vía mencionada en el siguiente cuadro y que está graficada en el Plano M-PRCM-SN de la "Modificación al Plan Regulador Comunal de Melipilla, Sector Norte de la Ciudad de Melipilla", promulgada por decreto alcaldicio exento N° 692, de fecha 13 de junio de 2007, publicada en el Diario Oficial el 19 de junio de 2007 :
+Juan Pablo Sánchez Briceño, Asesor Urbanista.
