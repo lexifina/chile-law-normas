@@ -9,13 +9,15 @@ El subsidio se asignará a las familias que cumplan con todos los requisitos que
 5. La condición de propietario de la vivienda siniestrada, sea a título personal, a nombre de su cónyuge, o en comunidad, se acreditará mediante declaración jurada, en formato provisto por el SERVIU.
 6. Los postulantes deberán presentar a SERVIU una declaración jurada, como requisito previo para la asignación del subsidio y para que se les entregue la tarjeta para la compra de materiales, la que deberá contener las siguientes estipulaciones:
 i. Ser propietario o su cónyuge del terreno donde
-construirá la vivienda objeto de este programa y no
-poseer, ni él ni su cónyuge, una segunda vivienda.
-ii. Obligarse a utilizar los materiales adquiridos con
-el subsidio en la construcción de su vivienda.
-iii. Comprometerse a ejecutar las obras siguiendo las
-indicaciones técnicas que dé la EGIS o PSAT y
-conforme al proyecto correspondiente.
+construirá la vivienda objeto de este programa y
+no poseer, ni él ni su cónyuge, una segunda
+vivienda.
+ii. Obligarse a utilizar los materiales adquiridos
+con el subsidio en la construcción de su
+vivienda.
+iii. Comprometerse a ejecutar las obras siguiendo
+las indicaciones técnicas que dé la EGIS o PSAT
+y conforme al proyecto correspondiente.
 iv. DEROGADO.
 Las personas preseleccionadas en los llamados efectuados mediante las resoluciones exentas Nº 2.968 (V. y U,), de 2010, y Nº 791 (V. y U.), de 2011, podrán incorporarse al presente llamado, accediendo a la construcción de sus viviendas mediante la modalidad de autoconstrucción asistida, sin ser evaluadas nuevamente. Para ello eberán entregar la declaración señalada en este resuelvo, procediendo el Serviu a emitir la resolución de selección a que se refiere el inciso segundo del resuelvo 3. de esta resolución.
 7. No podrán postular a este llamado las personas que aun cuando tengan la calidad de damnificados, sean propietarios de otro u otros inmuebles de carácter habitacional o cuando lo fuere su cónyuge, salvo que ese o esos inmuebles se encuentren igualmente en estado inhabitable, situación que deberá ser acreditada con el correspondiente certificado emitido por la Dirección de Obras Municipales respectiva. Tampoco podrán postular las personas o sus cónyuges que cuenten con un certificado de subsidio habitacional vigente.
@@ -56,17 +58,18 @@ a) Luego de recibida la primera carga, la familia asesorada por la EGIS o PSAT p
 b) El proveedor deberá verificar la identidad del beneficiario con su Cédula Nacional de Identidad y entregará una factura o boleta con el detalle y cantidad de materiales adquiridos y el valor de cada uno de ellos, debiendo guardar como respaldo una copia firmada por el beneficiario en que conste que éste recibió los materiales a conformidad. Para verificar el saldo con que cuenta el beneficiario y la validez de la tarjeta, el proveedor deberá acceder a la página web del Ministerio de Vivienda y Urbanismo, en la que ingresará los datos de la operación y se generará un código de validación de la misma y un comprobante.
 c) Concluida la primera fase de ejecución de las obras, y habiendo utilizado los materiales adquiridos con la primera carga de la tarjeta, podrá hacerse efectiva la segunda carga de la misma, previa visación de la EGIS o PSAT del avance de obras, que indique que éstas se ejecutan correctamente y que los materiales adquiridos con la primera carga fueron empleados en ella. Este último informe se efectuará en un formato tipo que se proporcionará para estos efectos.
 22. Una vez terminadas las obras y para acreditar su finalización, se exigirán como respaldo los siguientes documentos:
-a) Informe final de la EGIS o PSAT que certifique que
-se utilizaron los materiales adquiridos en la obra,
-que éstas se desarrollaron de acuerdo al apoyo
-técnico que él proporcionó conforme al proyecto
-aprobado.
-b) Libro de Obras con las indicaciones de la EGIS o
-PSAT.
-c) Documento suscrito por el beneficiario que indique
-su conformidad con el trabajo realizado por la EGIS
-o PSAT, según documento tipo proporcionado por el
-SERVIU para estos efectos.
+a) Informe final de la EGIS o PSAT que certifique
+que se utilizaron los materiales adquiridos en
+la obra, que éstas se desarrollaron de acuerdo
+al apoyo técnico que él proporcionó conforme
+al proyecto aprobado.
+b) Libro de Obras con las indicaciones de la
+EGIS o PSAT.
+c) Documento suscrito por el beneficiario que
+indique su conformidad con el trabajo realizado
+por la EGIS o PSAT, según documento tipo
+proporcionado por el SERVIU para estos
+efectos.
 El SERVIU, una vez recibidos los antecedentes señalados, deberá efectuar una visita a la vivienda para recibir las obras.
 23. Opcionalmente, podrá financiarse con un subsidio adicional la contratación de mano de obra complementaria a la que aportará el beneficiario, por un monto de hasta 90 Unidades de Fomento, a pagar en dos parcialidades de igual monto, incluidas en las cargas 1 y 2 señaladas en el Resuelvo 19. de esta resolución.
 La mano de obra complementaria deberá ser contratada por la EGIS o PSAT, a quién se le pagará hasta el monto señalado en el inciso anterior, debiendo éste a su vez pagar íntegramente a quien se contrate para dicho efecto, cuando corresponda, dando cumplimiento en forma directa o indirecta, a todas las obligaciones emanadas de las leyes sociales respecto del personal que labora en las faenas, incluyendo el personal de las empresas subcontratistas.
