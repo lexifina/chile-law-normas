@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIÓN DEL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL MINISTERIO DE RELACIONES EXTERIORES
+Núm. 181 exento.- Santiago, 30 de diciembre de 2011.- Visto: Lo dispuesto en el artículo 134 de la ley N° 11.764; artículo 24 de la ley N°16.395; artículo único de la ley N°17.538; en los decretos supremos Nos 28, de 1994 y 51, de 1998, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social; el decreto supremo N°19, de 2001, del Ministerio Secretaría General de la Presidencia; la facultad que me confiere el artículo 32 N°6 de la Constitución Política de la República; y la resolución N°1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Decreto:
