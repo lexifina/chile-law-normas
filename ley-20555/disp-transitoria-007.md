@@ -1,0 +1,1 @@
+Artículo séptimo.- Las normas de esta ley entrarán en vigencia noventa días después de su publicación en el Diario Oficial, salvo el inciso tercero del artículo 55 A, que entrará en vigencia el 1° de julio de 2012.".
