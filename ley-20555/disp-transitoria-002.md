@@ -1,0 +1,1 @@
+Artículo segundo.- El cargo de jefe de división creado en el artículo 2°, podrá ser provisto transitoria y provisionalmente, en tanto se efectúe el proceso de selección pertinente de acuerdo con la ley N° 19.882, asumiendo de inmediato sus funciones.
