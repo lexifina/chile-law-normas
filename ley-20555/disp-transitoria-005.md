@@ -1,0 +1,1 @@
+Artículo quinto.- Los reglamentos indicados en el inciso segundo del artículo 62 de la ley N° 19.496, agregado por el numeral 11 del artículo 1° de la presente ley, deberán dictarse dentro del mes siguiente a la entrada en vigencia de esta ley.
