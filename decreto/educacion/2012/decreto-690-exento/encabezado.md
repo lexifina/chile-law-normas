@@ -1,0 +1,4 @@
+ESTABLECE ORDEN DE SUBROGANCIA DEL CARGO DE EXCLUSIVA CONFIANZA DE SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN, DE LA REGIÓN DE LOS LAGOS
+Núm. 690 exento.- Santiago, 27 de febrero de 2012.- Vistos: Estos antecedentes y lo dispuesto en los Arts. 79° al 81° del DFL Nº 29/2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834; el decreto supremo Nº 19/2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 1.600 de 2008, Contraloría General de la República.
+Considerando: Que, mediante ordinario Nº 2.799, del 16 de diciembre de 2011, de Secretaria Regional Ministerial de Educación de la Región de Los Lagos, solicita designar como subrogante del cargo de exclusiva confianza, a los funcionarios que se indican de acuerdo al orden que se señala a continuación.
+Decreto:
