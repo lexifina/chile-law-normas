@@ -1,0 +1,17 @@
+Modifíquese el decreto Nº 18 del 14 de enero de 2009, del Ministerio del Trabajo y Previsión Social , en lo siguiente:
+1.- Agréguese en el numeral 1 a continuación de la última frase, lo siguiente: "Se entiende por desarrollo de las relaciones socio-laborales, todas aquellas actividades realizadas por la Subsecretaría del Trabajo directamente o a través de entidades públicas o privadas enfocadas a:
+- Desarrollar instancias que permitan a los trabajadores y empleadores crear las condiciones necesarias para construir un ambiente de trabajo basado en el vínculo de la confianza, dirigidos a promover el desarrollo de relaciones y negociaciones de carácter constante y que tengan como resultados acuerdos y soluciones fundadas en el consenso, todo ello mediante mesas de trabajo.
+- Crear instancias de acercamiento entre el Gobierno, Empresas, Sindicatos, Asociaciones u otras agrupaciones de trabajadores, ya sea por medio de acciones bilaterales o multilaterales, de manera de diseñar políticas, programas y acuerdos dirigidos al beneficio de todos los participantes, todo ello mediante mesas de trabajo".
+2.- Deróguese íntegramente el numeral 2.
+3.- Reemplácese el numeral 3, por el siguiente: "Los componentes o líneas de acción a implementar mediante el Programa son los siguientes:
+a) Implementación de proyectos de promoción del Diálogo Social, necesariamente ligados a las realidades regionales, propendiendo a la descentralización de las actividades descritas en el N° 1 que se realicen dentro del marco del programa.
+b) Promoción, diseño y gestión de instancias bipartitas o tripartitas, nacionales, regionales o sectoriales.".
+4.- Reemplácese el numeral 5, por el siguiente: "La Subsecretaría del Trabajo podrá desarrollar el programa bajo las modalidades siguientes:
+a. Línea Regional/interregional
+Las Secretarías Regionales Ministeriales del Trabajo y Previsión Social deberán presentar a modo de propuesta y durante el primer mes del año al Subsecretario del Trabajo un diagnóstico de la realidad económica de su región y que refleje las áreas respecto de las cuales se considere necesario generar las instancias previamente descritas. Dichas propuestas deben necesariamente ser relativas a algún sector económico que según el levantamiento hecho por el Seremi correspondiente, presente la necesidad de ser auspiciadas por esta Subsecretaría, dentro del marco del presente programa.
+A partir de las propuestas presentadas, la Subsecretaría del Trabajo elaborará bases administrativas para concursar los fondos con los cuales se financiarán las mesas presentadas. El llamamiento y las bases mencionadas serán de carácter regional o interregional, de acuerdo a las propuestas presentadas.
+El desarrollo del proceso de licitación y la selección de los proyectos presentados por entidades públicas y privadas, es de competencia exclusiva de esta Subsecretaría, sin perjuicio del apoyo técnico que pueden otorgar las Secretarías Regionales Ministeriales.
+b. Línea Nacional
+La Subsecretaría del Trabajo deberá, dentro del primer semestre del año, elaborar bases de licitación y llamar a concurso público para la adjudicación de fondos para el desarrollo de las mesas de trabajo que presentarán las entidades públicas o privadas que acrediten experiencia en materias de relaciones laborales.
+Lo anterior es sin perjuicio de que se realice más de un llamado en el año.".
+5.- Todo lo no modificado por el presente acto se mantiene en idénticos términos.
