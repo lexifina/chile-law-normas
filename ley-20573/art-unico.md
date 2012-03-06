@@ -1,0 +1,2 @@
+"Artículo único.- Incorpórase, en el artículo 126 bis de la Constitución Política de la República , el siguiente inciso segundo, nuevo:
+"Los derechos a residir, permanecer y trasladarse hacia y desde cualquier lugar de la República, garantizados en el numeral 7º del artículo 19, se ejercerán en dichos territorios en la forma que determinen las leyes especiales que regulen su ejercicio, las que deberán ser de quórum calificado.".".
