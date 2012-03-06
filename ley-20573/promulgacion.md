@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del artículo 129 de este cuerpo constitucional.
+Santiago, 1 de febrero de 2012.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Ubilla Mackenney, Ministro del Interior y Seguridad Pública (S).- Claudio Alvarado Andrade, Ministro Secretario General de la Presidencia (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., María Claudia Alemparte Rodríguez, Subsecretaria del Interior Subrogante.
