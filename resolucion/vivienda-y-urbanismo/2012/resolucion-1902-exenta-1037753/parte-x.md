@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 658 (V. y U.), de 2011 , en el sentido de reemplazar en la nómina de beneficiarios, adjunta a dicha resolución, en la fila correspondiente a doña Elena Victoria Henríquez Vargas, Cédula Nacional de Identidad Nº 15.304.654-9, de la comuna de Aysén, en la celda concerniente a "Subsidio Saneamiento (UF)" el guarismo "70" por "0".
