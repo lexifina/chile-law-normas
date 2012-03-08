@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 8.289 (V. y U.), de 2011 , en el sentido de sustituir el cuadro inserto en el Resuelvo 3. por el siguiente:
+2. Modifícanse los montos de Asistencia técnica de los proyectos de la Región del Biobío correspondientes a los grupos Junta de Vecinos Ríos de Chile II, Código 69689, compuesto por 60 familias y Teniente Merino I, código 70035, compuesto por 11 familias, en el sentido de aumentar 1 UF por familia.
+3. Impútese la diferencia de 71 Unidades de Fomento asignados en el punto 1 de esta Resolución, a los recursos autorizados para la Región del Biobío para el Programa de Protección del Patrimonio Familiar, del año 2012.
