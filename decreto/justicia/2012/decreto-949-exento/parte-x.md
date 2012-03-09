@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la Fundación denominada "Observatorio Ciudadano", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de noviembre de 2010, 17 de agosto de 2011, y 6 de enero de 2012, otorgadas ante los Notarios Públicos de Santiago, don Iván Torrealba Acevedo, la primera, y doña María Gloria Acharán Toledo, la segunda y la tercera.
