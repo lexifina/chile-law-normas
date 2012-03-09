@@ -1,0 +1,1 @@
+Certifícase por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Público de Buscapersonas, otorgada por decreto supremo Nº 70, de 1986, del Ministerio de Transportes y Telecomunicaciones a doña María Patricia Mackenney Schmauk, RUT Nº 6.213.672-3, con domicilio en José Menéndez 177, comuna de Punta Arenas, XII Región.
