@@ -1,0 +1,1 @@
+1. Promúlgase la modificación del Plan Regulador Comunal de Santiago, aprobado por resolución Nº 26 de 7 de diciembre de 1989 de la Secretaría Regional Ministerial de la Vivienda y Urbanismo , y publicado en el Diario Oficial el día 27 de enero de 1990 y sus modificaciones posteriores, Sector 6 Club Hípico - Parque O'Higgins, de la siguiente forma:
