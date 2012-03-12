@@ -1,0 +1,2 @@
+3. Compleméntanse los recursos del proyecto "Parque la Ribera II" de la comuna de Chiguayante, seleccionado mediante resolución exenta Nº 6.143 (V. y U.), de 2011 , de acuerdo al siguiente cuadro:
+4. Los subsidios correspondientes a las familias incorporadas al proyecto señalado en el Resuelvo 1 de la presente resolución, ascendentes a un total de 17.298 Unidades de Fomento, se imputarán a los recursos dispuestos para el año 2012, para el Programa Fondo Solidario de Vivienda de la Región del Biobío.
