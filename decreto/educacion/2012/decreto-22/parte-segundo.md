@@ -1,0 +1,1 @@
+Artículo segundo: Señálese que la Sra. Claudia Reyes Gutiérrez, por razones impostergables de buen servicio, asumirá sus funciones a contar de la fecha indicada en el artículo precedente, sin esperar el total trámite del presente decreto.

@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 16 de enero de 2012, y por el plazo de 3 años, en calidad de titular, a la Sra. Claudia Reyes Gutiérrez, RUT: 9.078.169-3, en el cargo Secretaria General del Consejo de Rectores de las Universidades Chilenas, en calidad de Directivo grado 4º E.U.R., del 1º nivel jerárquico de Alta Dirección Pública.
