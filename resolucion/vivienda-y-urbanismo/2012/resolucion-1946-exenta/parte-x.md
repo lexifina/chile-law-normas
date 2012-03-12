@@ -1,0 +1,3 @@
+Modifícase la resolución exenta Nº 3.300 (V. y U.), de 2011 , en el sentido de reemplazar en la nómina de beneficiarios, adjunta a dicha resolución, lo siguiente:
+1. En las filas correspondientes a doña Clotilde Jara Contreras, Cédula Nacional de Identidad Nº 5.216.072-3 y a don Ismael Tabie Guaquel, Cédula Nacional de Identidad Nº 3.782.299-K, de la comuna de Coyhaique, en la celda correspondiente a "Subsidio Saneamiento (UF)" el guarismo "70" por "0".
+2. En las filas correspondientes a doña Domitila Águila Miranda, Cédula Nacional de Identidad Nº 2.679.433-1 y a don Camilo Enrique Guajardo Morales, Cédula Nacional de Identidad Nº 6.728.933-1, de la comuna de Río Ibáñez, en la celda correspondiente a "Subsidio Saneamiento (UF)" el guarismo "0" por "70".
