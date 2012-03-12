@@ -1,0 +1,1 @@
+Artículo tercero: La Sra. Claudia Reyes Gutiérrez tendrá derecho a un 40% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto supremo Nº 538 del 26 de abril de 2011, Ministerio de Hacienda.
