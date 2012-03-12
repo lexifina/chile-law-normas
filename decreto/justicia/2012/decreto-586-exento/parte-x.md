@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educar para Crecer", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de junio de 2010, 27 de octubre y 14 de diciembre, ambas de 2011, otorgadas ante los Notarios Públicos, de Valparaíso, don Marco Andrés Díaz León, la primera, y de Viña del Mar, don Luis Enrique Tavolari Oliveros, la segunda y la tercera.
