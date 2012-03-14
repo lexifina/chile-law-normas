@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Consejo Empresarial de la Educación", que podrá usar también el nombre de "O.N.G. CEE", con domicilio en la provincia de Llanquihue, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº592, con fecha 17 de diciembre de 2011, en la Notaría de Temuco, de don Hernán Tike Carrasco, bajo la suplencia de doña Claudia Lorena Brahm Bahamonde, y la escritura pública de fecha 15 de febrero de 2012, otorgada en la Notaría de Santiago, de don Iván Tamargo Barros.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
