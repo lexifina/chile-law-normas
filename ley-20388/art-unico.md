@@ -1,7 +1,7 @@
-"Artículo único.- Modifícase la ley N°18.290, de Tránsito , de la siguiente forma:
+"Artículo único.- Modifícase la ley N°18.290, de Tránsito, de la siguiente forma:
 1. Elimínanse en el N°3 del artículo 91, la expresión "desaseados," y la frase final "o cualquier clase de comercio en el vehículo".
-2. Incorpórase el siguiente artículo 91 bis, nuevo:
-"Artículo 91 bis.- Se podrá ejercer el comercio o actividades artísticas a bordo de vehículos de transporte urbano de pasajeros, en las siguientes condiciones:
+2. Incorpórase el siguiente artículo 87 bis, nuevo:
+"Artículo 87 bis.- Se podrá ejercer el comercio o actividades artísticas a bordo de vehículos de transporte urbano de pasajeros, en las siguientes condiciones:
 a) Los trabajadores vendedores ambulantes independientes del transporte deberán contar con iniciación de actividades como tales ante el Servicio de Impuestos Internos.
 b) En el caso de que dichos trabajadores se encuentren, además, organizados y registrados como sindicato de trabajadores independientes en la Dirección del Trabajo, podrán solicitar, a su costo, la emisión de una credencial que los acredite como tales.
 c) Los trabajadores que ejerzan este oficio deberán acreditar el origen de las mercaderías que expendan y exhibir la copia de su iniciación de actividades, ante el requerimiento que en cualquier momento efectúe la fuerza pública.
