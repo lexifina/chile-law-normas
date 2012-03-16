@@ -1,0 +1,2 @@
+Artículo segundo: Exímase de la obligación de portar disco distintivo fiscal, de conformidad a lo dispuesto en el artículo 3° del DL Nº 799 de 1974, a los vehículos de la Subsecretaría de Prevención del Delito individualizados en el artículo anterior.
+Anótese y comuníquese a la División de Administración Finanzas y Personas y al Departamento de Administración, todos de la Subsecretaría de Prevención del Delito, para su registro y control posterior.
