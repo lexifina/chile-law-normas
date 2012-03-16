@@ -1,0 +1,5 @@
+Rectifíquese, de conformidad con lo expuesto, el llamado a concurso público para el otorgamiento de concesiones de servicio público de transmisión de datos fijos y/o móvil en las bandas de frecuencias 2.505-2.565 MHz y 2.625-2685 MHz, el que fue publicado en las ediciones Nº 40.124, del día 1 de diciembre de 2011 y Nº 40.135, del día 15 de diciembre de 2011, ambas del Diario Oficial, en el siguiente sentido:
+1. Remplácese en el punto 2 relativo a la "Venta de las Bases" la frase "desde el 16 de diciembre del año 2011 hasta el 18 de abril del año 2012" por la siguiente:
+"desde el 16 de diciembre del año 2011 hasta el 09 de mayo del año 2012".
+2. Remplácese en el punto 5 relativo a "Recepción y Apertura de las Propuestas" la frase "La recepción y apertura de las propuestas se realizará el 19 de abril del año 2012, en calle Amunátegui Nº 139, piso 5, Santiago" por la siguiente:
+"La recepción y apertura de las propuestas se realizará el 10 de mayo del año 2012, en calle Amunátegui Nº 139, piso 5, Santiago".
