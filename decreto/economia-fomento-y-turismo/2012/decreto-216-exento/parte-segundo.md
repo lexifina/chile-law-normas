@@ -1,0 +1,1 @@
+Artículo segundo: Déjase constancia que el subrogante que corresponda, en caso de ser necesario y por razones de buen servicio, asumirá sus funciones el día 21 de febrero de 2012, sin esperar la total tramitación del presente acto administrativo.
