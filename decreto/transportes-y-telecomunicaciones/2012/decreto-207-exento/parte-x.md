@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Lanco, XIV Región, señal distintiva XQL-96, individualizada en la letra f) de los Vistos, cuyo titular era la Agrupación de Radios Comunitarias de Lanco, RUT N° 65.671.150-7.
