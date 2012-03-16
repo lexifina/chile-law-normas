@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Küme Mogen de Gestión para el Desarrollo Integral", que podrá usar también el nombre de "O.N.G. Küme Mogen", con domicilio en la Provincia de Malleco, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº30, con fecha 6 de enero de 2011, en la Notaría de Temuco, de don Juan Antonio Loyola Opazo, bajo la suplencia de don Rodrigo Sanhueza Ríos.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
