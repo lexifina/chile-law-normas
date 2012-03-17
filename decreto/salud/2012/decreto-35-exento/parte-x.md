@@ -1,0 +1,1 @@
+Modifícase el decreto Nº 6, de 2010, del Ministerio de Salud , que dispone la vacunación obligatoria de la población contra las enfermedades inmunoprevenibles que se indican, reemplazando en su punto 1º, los numerales 3, 4, 5 y 11, respectivamente, en la forma que a continuación se indica:
