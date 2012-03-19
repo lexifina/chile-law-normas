@@ -31,14 +31,11 @@ tan pronto les sea comunicado su nombramiento.
 1. Ignacio Irarrázaval Llona, del Centro de Políticas
 Públicas de la Pontificia Universidad Católica de
 Chile.
-2. Benito Baranda Ferrán, del Hogar de Cristo.
+2. Verónica Monroy Herrera, del Hogar de Cristo.
 3. Verónica Figueroa Huencho, de la CONADI.
-4. María Isabel Bastías Bermúdez, de la Federación
-Metropolitana de Uniones Comunales.
-5. Osmán Brichetto Aguilera, de la Confederación
-Nacional de Uniones Comunales de Juntas de Vecinos.
-6. María Inés de Ferrari Zaldívar, de la Corporación
-Participa.
+4. Olga San Martín Pulgar, Centro de Madres Santa Ana.
+5. Nayda Haydee Valdés Carvajal, Junta de Vecinos Villa Chiloé Puente Alto.
+6. José Manuel de Ferrari, Corporación Participa.
 7. Pablo Lira Rojas, del Instituto Libertad.
 8. Eugenio Guzmán Astete, de la Universidad del
 Desarrollo.
@@ -75,4 +72,4 @@ mediante decreto.
 1.5.- Quórum: El Consejo Nacional del Fondo de Fortalecimiento de organizaciones y Asociaciones de Interés Público, sesionará con un quórum mínimo de cinco integrantes, y los acuerdos se adoptarán por la mayoría absoluta de los miembros presentes. En caso de empate dirime la Presidenta del Consejo Nacional.
 1.6.- El Consejo Nacional dictará las normas para su funcionamiento interno.
 1.7.- Será incompatible ser miembro del Consejo del Fondo y miembro de las organizaciones que postulen proyectos a tal Fondo.
-3.- Deróganse los decretos 66, de 2006 ; 49, de 2007 , y 100, de 2009 , todos del Ministerio Secretaría General de Gobierno.
+3.- Deróganse los decretos 66, de 2006; 49, de 2007, y 100, de 2009, todos del Ministerio Secretaría General de Gobierno.
