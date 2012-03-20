@@ -1,0 +1,1 @@
+Artículo segundo: Fíjese el siguiente texto actualizado del decreto supremo N° 1.061, de 28 de diciembre de 2010, del Ministerio del Interior . APRUÉBENSE LAS NORMAS PARA EL FUNCIONAMIENTO DEL FONDO DE GESTIÓN EN SEGURIDAD CIUDADANA:
