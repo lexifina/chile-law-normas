@@ -1,0 +1,2 @@
+1.- Delégase en los Directores de la Escuela de Carabineros y Escuela de Formación de Carabineros, y en los Jefes de Zona de Carabineros, la facultad de firmar el "Contrato de Afiliación Provisoria" con los Aspirantes a Oficiales y Carabineros Alumnos, respectivamente, bajo la fórmula "Por orden del General Director".
+2.- Déjase sin efecto la resolución exenta N° 3, de 22.03.2002, de esta Dirección General.
