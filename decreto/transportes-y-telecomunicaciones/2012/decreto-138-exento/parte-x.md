@@ -1,0 +1,1 @@
+Certifícase, por renuncia presentada por la concesionaria, la extinción de la concesión de Servicio Intermedio de Telecomunicaciones, otorgada por el decreto supremo Nº 710, de 1998, del Ministerio de Transportes y Telecomunicaciones , a la empresa Ridercom S.A., RUT Nº 99.543.800-3, con domicilio en calle A. Riesco Nº 0223, G. 9, comuna de Huechuraba, Región Metropolitana.
