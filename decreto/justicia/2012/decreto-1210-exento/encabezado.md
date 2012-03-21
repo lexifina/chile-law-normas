@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURÍDICA Y APRUEBA ESTATUTOS A "FUNDACIÓN UNIVERSIDAD INTERNACIONAL DE LA EMPRESA", DE SANTIAGO
+Santiago, 1 de marzo de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.210 exento.- Vistos: Estos antecedentes, lo dispuesto en la cuarta disposición transitoria de la ley N° 20.500, sobre Asociaciones y Participación Ciudadana en la Gestión Pública, publicada en el Diario Oficial de 16 de febrero de 2011; en el decreto supremo de Justicia N° 924, de 1981, publicado en el Diario Oficial de 5 de agosto de 1981, y sus modificaciones, sobre materias que serán suscritas por las autoridades que se indican con la fórmula "Por orden del Presidente de la República"; en la resolución de la Contraloría General de la República N° 1.600, de 2008, publicada en el Diario Oficial de 6 de noviembre de 2008; y lo informado por el Consejo de Defensa del Estado,
+Decreto:
