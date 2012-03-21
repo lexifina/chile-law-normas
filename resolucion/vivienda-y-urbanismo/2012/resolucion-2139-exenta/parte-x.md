@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5° EUR, para el Departamento Fondo Concursable dependiente del Servicio de Vivienda y Urbanización Región Metropolitana, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial del 15 de febrero de 2010.
