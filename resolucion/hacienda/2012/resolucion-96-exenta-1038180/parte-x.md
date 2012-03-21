@@ -1,0 +1,2 @@
+1) Hágase extensiva y aplicable la resolución exenta Nº 549, de 23 de septiembre de 2005, y sus modificaciones, cuyo texto refundido está contenido en la resolución exenta Nº 298, de 17 de mayo de 2010 , publicada en el Diario Oficial de 26 de mayo de 2010, a todas las empresas a que se refiere el artículo cuarto transitorio de la ley Nº 20.469.
+2) Las referencias efectuadas en la resolución exenta Nº 549 antes individualizada, a la Norma de Carácter General Nº 117, deberán entenderse realizadas a la Norma de Carácter General Nº 314, y las que la modifiquen o reemplacen.
