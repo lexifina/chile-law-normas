@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Instituto Mérida", que podrá usar, también, el nombre distintivo de "Instituto Mérida", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de junio, 23 de septiembre y 16 de diciembre, todas de 2011 y otorgadas ante el Notario Público de Santiago, don Pablo Alberto González Caamaño.
