@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Ojos del Alma de la Patagonia", que podrá usar también el nombre de "O.N.G. Codap", con domicilio en la Provincia de General Carrera, Décimo Primera Región de Aisén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el N° 31, con fecha 11 de julio de 2011, en la Notaría de Chile Chico, de don Lorgio Oñate Herrera y la escritura pública de fecha 25 de enero de 2012, otorgada ante el Notario Público Interino de Chile Chico, don Sergio Richard Jiménez Díaz.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
