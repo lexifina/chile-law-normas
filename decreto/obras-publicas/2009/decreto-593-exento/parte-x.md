@@ -1,0 +1,2 @@
+1.- Déjase sin efecto el decreto supremo N° 749, de 2008, del Ministerio de Obras Públicas, sin tramitar por la Contraloría General de la República.
+2.- Apruébase, la reforma de estatutos de la "Asociación de Canalistas de los Canales Unidos del Norponiente del Río Cachapoal", domiciliada en la comuna de Rancagua, provincia de Cachapoal, Sexta Región del Libertador Bernardo O'Higgins, en la forma que da cuenta la escritura pública otorgada ante el Notario Público de Rancagua, don Eduardo de Rodt Espinosa, de fecha 29 de julio de 2008.
