@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo, Corporación Niño Leucémico y Oncológico Valdivia", que podrá usar también el nombre de "O.N.G. Conleoval", con domicilio en la provincia de Valdivia, Décimo Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de octubre de 2009, 8 de septiembre de 2010, y 7 de octubre de 2011, otorgadas ante los Notarios Públicos, de San José de la Mariquina, don Víctor Hugo Quiñones Sobarzo, la primera, y de Valdivia, doña María Inés Morales Guarda, la segunda y la tercera.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
