@@ -1,0 +1,8 @@
+MODIFICA RESOLUCIÓN Nº 2.758, DE 2009, QUE DECLARA EL CONTROL OBLIGATORIO DE LA AVISPA DE MADERA DEL PINO SIREX NOCTILIO FABRICIUS, EN SENTIDO QUE INDICA
+Núm. 1.407 exenta.- Santiago, 16 de marzo de 2012.- Vistos: Lo dispuesto en la Ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero, el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola, la resolución Nº 2.758 de 2009 del Servicio Agrícola y Ganadero.
+Considerando:
+1.- Que el Servicio Agrícola y Ganadero es la autoridad oficial encargada de velar por la protección del patrimonio fitosanitario del país.
+2.- Que desde que se establecieron las medidas de control obligatorio para la plaga Sirex noctilio en el año 2009, la situación de dispersión y prevalencia de la plaga ha cambiado de manera que se hace necesario establecer nuevas medidas fitosanitarias en el área bajo cuarentena.
+3.- Que, como resultado de las medidas de supresión y de contención implementadas por el Servicio, en el marco del control oficial de Sirex noctilio, la plaga presenta en la actualidad diferentes niveles de prevalencia y diferentes niveles de control biológico, haciendo necesario diferenciar áreas en base a estos criterios.
+4.- Que, para optimizar el uso de los recursos del Servicio y lograr una mayor eficacia y eficiencia en la aplicación del programa de Vigilancia y Control Oficial de Sirex noctilio, se considera necesario aplicar medidas fitosanitarias en las áreas bajo cuarentena, en relación al riesgo de dispersión de la plaga en productos forestales susceptibles de transportarla y que se movilizan hacia las áreas en peligro, los cuales a su vez, deberán basarse en la calificación de las diferentes áreas en función de los niveles de prevalencia y control biológico de la plaga en las mismas.
+Resuelvo:
