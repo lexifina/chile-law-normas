@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y el Reino de España sobre la Participación en las Elecciones Municipales de los Nacionales de cada País Residentes en el Territorio del Otro, adoptado por Cambio de Notas, fechadas el 12 de mayo de 2009 en Madrid y Santiago, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
