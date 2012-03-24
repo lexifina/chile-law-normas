@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JORGE IGNACIO DÍAZ CORTÉS AL CARGO DE DIRECTOR (S) DEL SERVICIO DE SALUD VALPARAÍSO SAN ANTONIO
+Núm. 63.- Santiago, 29 de diciembre de 2011.- Visto: La renuncia voluntaria presentada por el Dr. Jorge Ignacio Díaz Cortés al cargo de Director del Servicio de Salud Valparaíso San Antonio que sirve en calidad de suplente; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834; y teniendo presente las facultades que me confiere el artículo 32 N° 10 de la Constitución Política de la República de Chile,
+Decreto:
