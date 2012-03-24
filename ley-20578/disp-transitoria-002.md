@@ -1,0 +1,1 @@
+Artículo segundo.- Los órganos del Estado deberán adoptar todas las medidas necesarias para actualizar la información atingente a sus funciones que puedan ser afectadas por las modificaciones de límites dispuestas en virtud de este cuerpo legal.
