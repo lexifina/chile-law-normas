@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Rosario Orrego C.", que podrá usar también el nombre de "O.N.G. Rosario Orrego C.", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 14, con fecha 12 de septiembre de 2011, en la Notaría de Copiapó, de don Hernán Cañas Valdés, bajo la suplencia de don Carlos Pérez Saavedra.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
