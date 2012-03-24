@@ -1,0 +1,4 @@
+1.- Déjese constancia que con fecha 12 de marzo de 2012, el Consejo del INDH aceptó la renuncia del señor Eugenio Díaz Corvalán, como integrante del mismo.
+2.- Procédase solicitar al Ministerio de Educación el listado de todas las universidades integrantes del Consejo de Rectores y de las universidades autónomas, y de sus respectivas facultades de derecho y sus decanos.
+3.- Cítese, una vez recibida la información indicada en el punto anterior, mediante carta certificada a los decanos de las facultades de derecho de las universidades integrantes del Consejo de Rectores y de las universidades autónomas, a una asamblea en la que se deberá designar al consejero/a reemplazante de don Luis Eugenio Díaz Corvalán, por la mayoría simple de los asistentes.
+4.- Notifíquese a todos/as los miembros del Instituto, la presente resolución para conocimiento y publíquese en el Diario Oficial, para información de la comunidad.
