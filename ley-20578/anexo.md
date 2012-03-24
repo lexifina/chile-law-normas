@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que modifica los límites intercomunales entre Combarbalá y Punitaqui, en la Región de Coquimbo; entre Puerto Varas y Puerto Montt, en la Región de Los Lagos; entre Freire y Padre Las Casas, en la Región de la Araucanía; entre La Pintana y Puente Alto, así como los límites de las provincias de Santiago y Cordillera, en la Región Metropolitana de Santiago. (Boletín Nº 6733-06).
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Honorable Cámara de Diputados envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de las normas que regulan materias propias de ley orgánica constitucional que aquel contiene, y que por sentencia de 26 de enero de 2012 en los autos Rol Nº 2.174-12-CPR.
+Se resuelve:
+1) Que los artículos 1°, 2º, 3º y 4º, permanentes, y el artículo octavo transitorio, todos del proyecto de ley sometido a control, que modifica límites intercomunales entre Combarbalá y Punitaqui, en la Región de Coquimbo, y entre Puerto Varas y Puerto Montt, en la Región de Los Lagos, son constitucionales.
+2) Que este Tribunal no emitirá pronunciamiento acerca de los artículos cuarto y sexto transitorios del proyecto de ley sometido a control, por no versar sobre materias propias de ley orgánica constitucional.
+Santiago, 26 de enero de 2012.- Marta de la Fuente Olguín, Secretaria.
