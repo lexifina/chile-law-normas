@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Regional de Clubes de Cueca, Región de la Araucanía", pudiendo usar también el nombre "Asociación Regional de Clubes de Cueca, Región de la Araucanía", con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de junio y 4 de noviembre, ambas de 2011, otorgadas ante el Notario Público de Temuco, don Jorge Elías Tadres Hales.
