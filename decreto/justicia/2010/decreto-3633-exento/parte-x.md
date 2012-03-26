@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Chile Social", que podrá usar también el nombre de "O.N.G. Chile Social", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de marzo y 18 de diciembre, ambas de 2009, otorgadas ante el Notario Público Titular de la Agrupación de las comunas de Temuco, Padre Las Casas, Cunco, Vilcún, Freire y Melipeuco, don Jorge Elías Tadres Hales.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
