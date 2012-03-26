@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 633, de 2003, del Servicio Agrícola y Ganadero , que establece requisitos para la importación de material vegetal como cultivo de tejido in vitro, en lo siguiente:
+1. Agrégase en el número 4.3, Frutales, a continuación del registro "Prunus persica X Prunus davidiana", la especie "Prunus pumila X P. armeniaca X P. domestica" con los fitopatógenos a certificar que a continuación se indican, quedando de la manera que se señala:
