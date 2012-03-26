@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación José Luis Zabala Ponce", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de febrero de 2010 y 14 de septiembre de 2011, otorgadas ante los Notarios Públicos de Santiago, doña Margarita Moreno Zamorano, suplente del titular don Eduardo Avello Concha, la primera y don Eduardo Avello Concha, la segunda.
