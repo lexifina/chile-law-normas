@@ -1,0 +1,1 @@
+Exclúyase a don Jaime Wilson Ayala Ríos, RUN Nº 7.244.469-8, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto de Justicia Nº 518, de 1997, del Ministerio de Justicia .
