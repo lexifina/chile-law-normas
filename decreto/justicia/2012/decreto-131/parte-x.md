@@ -1,0 +1,1 @@
+Exclúyase a don Sergio Alberto Carrizo Inostroza, RUN Nº 2.068.447-K, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 1.068, de 2002, del Ministerio de Justicia .
