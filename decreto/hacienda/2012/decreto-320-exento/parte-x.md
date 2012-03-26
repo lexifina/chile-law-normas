@@ -1,0 +1,2 @@
+1.- Declárase oficial a la trigésima primera versión de la Expoloncoche 2012, organizada por la Asociación Gremial de Agricultores de Loncoche que se llevará a efecto en el Centro de Eventos Municipal Marcelo Fourcade Nambrant de la ciudad de Loncoche, que se llevará a efecto los días 22, 23, 24 y 25 de marzo de 2012.
+2.- Se deja constancia que la exposición a que se refiere este decreto, gozará de la exención de los impuestos fiscales y municipales que indica el artículo 1° de la ley N° 11.534.
