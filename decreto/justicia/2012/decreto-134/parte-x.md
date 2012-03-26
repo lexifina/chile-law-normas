@@ -1,0 +1,1 @@
+Exclúyase a doña María Gabriela Seguel Roa, RUN Nº 5.174.763-1, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto de Justicia Nº 250, de 1998, del Ministerio de justicia .
