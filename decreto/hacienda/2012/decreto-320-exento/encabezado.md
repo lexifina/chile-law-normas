@@ -1,0 +1,3 @@
+DECLARA OFICIAL LA "TRIGÉSIMA PRIMERA VERSIÓN DE LA EXPOLONCOCHE 2012"
+Núm. 320 exento.- Santiago, 20 de febrero de 2012.- Vistos: La solicitud de fecha 2 de enero de 2012, del Alcalde de la Ilustre Municipalidad de Loncoche y del Presidente de la Asociación Gremial de Agricultores de Loncoche; el Ord. N° 87, de 30 de enero de 2012, de jefe de Gabinete Subsecretario de Agricultura, y lo dispuesto en la ley N° 11.534; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
