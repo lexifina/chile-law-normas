@@ -1,0 +1,1 @@
+Autorízase, conforme lo dispuesto en el artículo 1° del decreto ley Nº 799, de 1974 , la circulación en horario inhábil y los días sábados en la tarde, domingos y festivos, de los vehículos de propiedad del Servicio de Salud Metropolitano Norte que se singularizan a continuación:
