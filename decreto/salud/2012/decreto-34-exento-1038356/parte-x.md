@@ -1,0 +1,2 @@
+1.- Asígnase al Director del Servicio de Salud Maule el automóvil marca Hyundai, modelo New Tucson GL 2.0, motor Nº G4KDBU576934, chasis Nº KMHJT81BCCU411897, color plateado, inscripción y patente DSDC.93-4.
+2.- Autorízase para circular durante los sábados en la tarde, domingos y festivos, y en horario no hábil, tanto dentro como fuera de la Región, desprovisto del correspondiente disco distintivo, a que se refiere el artículo 3° del decreto ley Nº 799, de 1974, al vehículo singularizado en el numeral anterior.
