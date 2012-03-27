@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA AL CARGO DE SUPERINTENDENTE DE SALUD
+Núm. 106 exento.- Santiago, 16 de marzo de 2012.- Visto: Lo solicitado en oficio Ord. Nº SS/391 de 29 de febrero de 2012 del Superintendente de Salud; lo dispuesto en el artículo 81 del decreto con fuerza de ley Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado del Estatuto Administrativo aprobado por la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1° del decreto Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia de la República y, teniendo presente las facultades que me confieren los artículos 24° y 32° Nº 10 de la Constitución Política de la República de Chile, dicto el siguiente
+Decreto:
