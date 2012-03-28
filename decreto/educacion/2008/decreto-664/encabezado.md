@@ -1,4 +1,4 @@
-ESTABLECE NORMAS SOBRE EL OTORGAMIENTO DE BECAS DEL PROGRAMA BECAS BICENTENARIO DE POSTGRADO PARA EL AÑO 2009
+ESTABLECE NORMAS SOBRE EL OTORGAMIENTO DE BECAS DEL PROGRAMA BECAS BICENTENARIO DE POSTGRADO
 Núm. 664.- Santiago, 29.12.2008.- Visto: Lo dispuesto en los artículos 32° Nº 6º y 35° de la Constitución Política de la República de Chile; la Ley Nº 20.314 de 2008, de Presupuestos del Sector Público para el año 2009, Partida 09, Capítulo 01, Programa 32, Subtítulo 24, ítem 02, Asignación 001, 002 y 005, Glosa 02 y Subtítulo 21, Ítem 01, Glosa 01; Instructivo Presidencial Nº 10 de 2008, y la Resolución Nº 1.600 de 2008, de la Contraloría General de la República.
 Considerando:
 Que la Ley Nº 20.314 de 2008, de Presupuestos del Sector Público para el año 2009, en la Partida 09, Capítulo 01, Programa 32, Subtítulo 24, Ítem 02, Asignación 001, 002 y 005, Glosa 02, consigna recursos destinados a financiar el Programa Becas Bicentenario de Postgrado;

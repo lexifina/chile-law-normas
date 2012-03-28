@@ -1,5 +1,5 @@
 Artículo 17º.- Curso de Idioma.-
-Para los estudios de Doctorado, Magíster, Magíster en Educación, Subespecialidades Médicas, Cotutelas de Doctorado y Pasantías para Técnicos de Nivel Superior; la beca otorgada contemplará, además del programa específico, un curso de idioma extranjero en Chile o en el país donde se impartirán los estudios, de acuerdo al nivel de idioma del becario, las exigencias del programa de estudios del país de destino y los convenios internacionales vigentes.
+Para los estudios de Doctorado, Doctorado con Acuerdo Bilateral, Magíster, Magíster en Educación, Subespecialidades Médicas, Cotutelas de Doctorado y Pasantías para Técnicos de Nivel Superior; la beca otorgada contemplará, además del programa específico, un curso de idioma extranjero en Chile o en el país donde se impartirán los estudios, de acuerdo al nivel de idioma del becario, las exigencias del programa de estudios del país de destino y los convenios internacionales vigentes.
 Para efectos del curso de idioma, los postulantes serán clasificados, por la entidad ejecutora correspondiente, en tres niveles, según el dominio del idioma que presenten y según la exigencia de cada tipo de estudio, definido en el artículo 4º: el Nivel 1 está definido como aquél en el cual el becario no requiere de un curso de idioma para realizar estudios en el extranjero; el Nivel 2 está definido como aquél en el cual el becario posee un dominio intermedio del idioma; y finalmente, el Nivel 3 está definido como aquél en el cual el becario posee un nivel insuficiente de dominio del idioma requerido para realizar estudios en el extranjero.
 a) Curso de idioma en Chile: Destinado a aquellos postulantes que posean un nivel de idioma correspondiente al Nivel 2 y 3.
 El curso contemplará los siguientes idiomas: alemán, francés o inglés.
@@ -13,6 +13,7 @@ Los becarios deberán cumplir con las condiciones exigidas para cada curso de id
 El período utilizado para este curso de idioma no será considerado para el cómputo del plazo previsto para la duración del programa de estudios.
 b) Curso de idioma en el país donde se impartirán los estudios: Destinado a aquellos becarios de nacionalidad chilena que se encuentren aceptados condicionalmente al nivel de idioma en instituciones educacionales extranjeras que tengan convenio vigente con el Gobierno de Chile, o que pertenezcan a una asociación de instituciones educacionales que tiene convenio vigente con el Gobierno de Chile, o se encuentran en un país que tiene convenio vigente con el Gobierno de Chile; y que poseen un dominio del idioma de Nivel 1 o 2 y considerado aún insuficiente para alcanzar los niveles de idioma requeridos por la institución a la cual postulan y así iniciar el programa de estudios respectivo.
 El curso tendrá una duración máxima de 800 horas cronológicas, por un período máximo de seis meses.
+En el caso de los beneficiarios de la Beca de Doctorado con Acuerdo Bilateral, el curso podrá tener una duración máxima de 1.200 horas cronológicas, por un período de hasta ocho meses, de acuerdo a lo establecido en las respectivas bases.
 El total de los recursos empleados para financiar el curso de nivelación en el extranjero no podría exceder de los US$ 4.500 (cuatro mil quinientos dólares).
 El período utilizado para este curso de idioma no será considerado para el cómputo del plazo previsto para la duración del programa de estudios.
 El curso de idioma efectuado en el país donde se impartirán los estudios contará con los siguientes beneficios:
@@ -38,7 +39,8 @@ deberán disponer el término
 anticipado de la beca.
 ii. Costos del curso intensivo de idioma
 para el becario en el país de
-destino por un máximo de 6 meses, de
+destino por un máximo de 6 meses u 8
+meses, según corresponda, de
 acuerdo al nivel de idioma del
 becario.
 iii. Asignación de manutención mensual para
@@ -47,7 +49,8 @@ artículo 18º, correspondiente al
 país y ciudad de destino, por el
 período de vigencia del curso de
 idioma y por un período máximo de 6
-meses contado desde el ingreso del
+meses u 8 meses, según corresponda,
+contado desde el ingreso del
 la becario al curso de idioma.
 Los beneficios de manutención durante
 este período no serán contabilizados
@@ -58,7 +61,8 @@ por el cónyuge, establecida en el
 artículo 18º, correspondiente al
 país y ciudad de destino, por el
 período de vigencia del curso de
-idioma que no exceda de 6 meses. En
+idioma que no exceda de 6 meses u
+8 meses, según corresponda. En
 caso que ambos cónyuges ostenten la
 calidad de becarios, se perderá este
 beneficio. Con todo, el cónyuge
@@ -76,7 +80,8 @@ establecida en el artículo 18º,
 correspondiente al país y ciudad de
 destino, por el período de vigencia
 del curso de idioma que no exceda de
-6 meses. En caso que ambos padres
+6 meses u 8 meses, según
+corresponda. En caso que ambos padres
 ostenten la calidad de becarios,
 sólo uno de ellos percibirá esta
 asignación. Con todo, los hijos
