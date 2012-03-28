@@ -12,3 +12,4 @@ i) Diplomado en el extranjero para académicos universitarios de pedagogía en i
 Tendrá un plazo máximo de 3 meses para retornar a Chile.
 j) Pasantías de Perfeccionamiento para Técnicos de Nivel Superior: Tendrá un plazo máximo de 3 meses para retornar a Chile.
 k) Cotutela de Doctorado: Tendrá un plazo máximo de 1 año para retornar a Chile.
+l) Doctorado con Acuerdo Bilateral: Tendrá un plazo máximo de 3 años para retornar a Chile.
