@@ -1,0 +1,1 @@
+Artículo tercero: Suprímese el artículo segundo del decreto supremo Nº 664 de 2008, del Ministerio de Educación , que establece normas sobre otorgamiento de becas del Programa Becas Bicentenario de Postgrado, pasando el actual artículo primero a ser artículo único.
