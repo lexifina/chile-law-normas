@@ -1,0 +1,1 @@
+Artículo primero: Suprímese la oración "para el año 2009" del encabezado del decreto supremo Nº 664 de 2008, del Ministerio de Educación , que establece normas sobre otorgamiento de becas del Programa Becas Bicentenario de Postgrado.
