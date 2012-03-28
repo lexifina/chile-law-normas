@@ -101,7 +101,7 @@ entidad ejecutora con el objeto de
 evaluar si se dan las condiciones
 exigidas en este literal para
 percibir el beneficio.
-2) Doctorado, Magíster, Magíster para Profesionales de la Educación, Subespecialidades Médicas, Pasantías para Técnicos de Nivel Superior y Cotutela de Doctorado:
+2) Doctorado, Doctorado con Acuerdo Bilateral, Magíster, Magíster para Profesionales de la Educación, Subespecialidades Médicas, Pasantías para Técnicos de Nivel Superior y Cotutela de Doctorado:
 i. Un pasaje de ida, en clase económica,
 desde el aeropuerto más cercano a la
 ciudad de residencia del

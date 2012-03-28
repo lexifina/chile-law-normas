@@ -171,3 +171,9 @@ ii. Ser alumno regular de un Programa de
 Doctorado de una universidad
 chilena acreditada en conformidad a
 lo establecido en la Ley Nº 20.129.
+12.- Doctorado con Acuerdo Bilateral:
+i. Ser chileno.
+ii. Poseer el grado de licenciado en
+carreras de al menos 8 semestres,
+o título profesional en carreras
+de al menos 10 semestres de duración.
