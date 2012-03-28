@@ -15,7 +15,8 @@ doctorado, magíster, magíster para
 profesionales de la educación,
 pasantías doctorales,
 subespecialidades médicas y cotutela
-de doctorado, entre otras.
+de doctorado y doctorado con acuerdo
+bilateral, entre otras.
 2) El Ministerio de Educación a través de los
 siguientes programas y/o unidades:
 a) La División de Educación Superior del
