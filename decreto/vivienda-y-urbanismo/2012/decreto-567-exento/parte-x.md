@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones en la Región de Valparaíso para la adquisición de 28 lotes ubicados en circuito Av. Concepción, Av. 12 de Febrero de la comuna de Limache, terrenos destinados al proyecto Código BIP Nº30069746-0, "Construcción Pavimentación Circuito Concepción-12 de Febrero, Limache", de la comuna de Limache, conforme Planos DRS-P, sobre Planta de Expropiación, Proyecto Diseño Pavimentación Avda. La Concepción - Calle 12 de Febrero, Limache, de septiembre de 2007 y abril de 2008, presentados por Serviu V Región.
+Superficie aproximada inmuebles a expropiar: 4.298,227 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Quillota, si lo hubiere.
