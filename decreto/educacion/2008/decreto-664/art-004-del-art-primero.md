@@ -13,3 +13,4 @@ Educación.
 10. Pasantías de Perfeccionamiento para
 Técnicos de Nivel Superior.
 11. Cotutela de Doctorado.
+12. Doctorado con Acuerdo Bilateral
