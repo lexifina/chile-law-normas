@@ -4,4 +4,4 @@ Artículo 6º: Las Secretarías Regionales Ministeriales de Educación seleccion
 - Que estén ubicados en sectores con mayor ruralidad.
 - Que atienda sectores con alto índice de pobreza.
 Las solicitudes serán resueltas por la autoridad regional, en el mes de junio, una vez conocida la cantidad de nuevos cupos de subvención de internados autorizados para su región, hecha por la División de Planificación y Presupuesto del Ministerio de Educación.
-Para el año 2011, los nuevos cupos de internado, a nivel nacional, no podrán exceder los 1.500.
+Para el año 2012, los nuevos cupos de internado, a nivel nacional, no podrán exceder los 1.600.
