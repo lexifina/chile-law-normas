@@ -1,0 +1,4 @@
+Declárense en abandono los vehículos, motos, bicicletas y triciclos que se encuentran depositados en los corralones municipales, ubicada en calle César Sepúlveda Labbé s/n, si no fueran reclamados y retirados previo pago de los derechos municipales por sus respectivos dueños, hasta las 13:00 horas del día lunes 9 de abril de 2012.
+Bicicletas: 52 de diferentes marcas y modelos.
+Triciclos: 10 de diferentes colores.
+Establécese que los vehículos que no fueren reclamados y retirados dentro del plazo indicado en el presente decreto, serán rematados en las condiciones que se encuentran (permisos de circulación impagos, no tener permiso de circulación, tener embargos, estar en prenda, tener prohibición de enajenar, multas de tránsito impagas, encargo ante Carabineros), en pública subasta que será ordenada por decreto de esta Municipalidad.- Sergio Zarzar Andonie, Alcalde.-
