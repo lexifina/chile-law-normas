@@ -1,0 +1,2 @@
+DECLARA EN ABANDONO VEHÍCULOS, MOTOS, BICICLETAS Y TRICICLOS QUE SE ENCUENTRAN DEPOSITADOS EN CORRALONES Y EN BODEGA MUNICIPAL
+Considerando el decreto Nº 908, de fecha 28 de febrero 2012, y vistos: ley Nº18.290, Arts. 50 y 161; decreto ley Nº 3.063 de 1979, sobre Rentas Municipales, Arts. 43 y 44; ley Nº 19.880, Art. 48; y las facultades que me confiere la Ley Nº18.695, "Orgánica Constitucional de Municipalidades".
