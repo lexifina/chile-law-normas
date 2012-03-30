@@ -1,0 +1,1 @@
+Anótese, tómese razón, publíquese y archívese.- Por orden del Presidente de la República, Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.
