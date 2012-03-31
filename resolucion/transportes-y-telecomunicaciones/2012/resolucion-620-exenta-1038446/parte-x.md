@@ -1,0 +1,6 @@
+1. Establécese un perímetro de exclusión comprendido por el área circunscrita por las siguientes vías, todas pertenecientes a la comuna de Estación Central:
+Av. Nueva Imperial, Av. Portales, Av. Matucana, Av. Libertador Bernardo O'Higgins, Av. Exposición, calle Arica, Av. 5 de Abril, calle General Amengual, calle Blanco Garcés hasta Nueva Imperial.
+2. Prohíbese en el perímetro comprendido en el resuelvo anterior, incluidas las vías que lo conforman, el ingreso y circulación de los siguientes vehículos:
+a) Los inscritos en el Registro Nacional de Servicios de Transporte Remunerado de Escolares, que cuenten con autorización especial de acuerdo a lo dispuesto en el artículo 4° del decreto supremo N° 80/2004, del Ministerio de Transportes y Telecomunicaciones.
+b) Los que cuenten con autorización general para efectuar transporte privado remunerado de pasajeros en viajes ocasionales de carácter no continuo, de acuerdo a lo dispuesto en el artículo 15°, inciso primero, del citado decreto supremo N° 80/2004.
+3. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N° 18.290.
