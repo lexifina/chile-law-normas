@@ -1,0 +1,4 @@
+MODIFICA DECRETO N° 153, DE 1996, QUE REGLAMENTA EL SERVICIO DE BIENESTAR DEL SERVICIO DE SALUD DEL MAULE
+Núm. 28 exento.- Santiago, 12 de marzo de 2012.- Visto: Lo dispuesto en artículo 134, ley Nº11.764, de 1954; en artículo 24, ley Nº16.395, de 1996; y artículo único, ley Nº 17.538; en el decreto ley Nº2.763, de 1979; en el decreto supremo Nº28, de 1994, que aprueba Reglamento General para los Servicios de Bienestar fiscalizados por la Superintendencia de Seguridad Social; y en el decreto supremo Nº153, de 1996, del Ministerio del Trabajo y Previsión Social, que aprueba el Reglamento del Servicio de Bienestar del Servicio de Salud del Maule; lo informado por la Superintendencia de Seguridad Social y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República.
+Considerando: La necesidad de modificar el Reglamento de Bienestar del Servicio de Salud del Maule.
+Decreto:
