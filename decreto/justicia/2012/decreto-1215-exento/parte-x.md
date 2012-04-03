@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo "Weyas de Cristo"", que podrá usar también el nombre de "O.N.G. Corporación Social "Weyas de Cristo"", con domicilio en la provincia de Chacabuco, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 880, con fecha 19 de octubre de 2011, en la Notaría de Colina, de doña María Isabel Zagal Cisternas.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
