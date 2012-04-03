@@ -1,0 +1,1 @@
+Artículo primero: Declárase a las comunas de Camiña y Huara, de la provincia del Tamarugal, de la Región de Tarapacá, incluyendo sus poblados, localidades y pueblos, a contar de esta fecha, como afectadas por la catástrofe derivada de las intensas y torrenciales lluvias que últimamente han asolado al extremo norte del país.
