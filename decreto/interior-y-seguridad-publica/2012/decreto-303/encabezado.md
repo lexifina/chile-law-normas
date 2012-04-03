@@ -1,0 +1,8 @@
+SEÑALA COMO ZONA AFECTADA POR CATÁSTROFE ÁREA DE LA COMUNA DE PUNTA ARENAS QUE INDICA, DE LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA
+Santiago, 20 de marzo de 2012.- Hoy se decretó lo que sigue:
+Núm. 303.- Vistos: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile; en el decreto supremo Nº 104, de 28 de enero de 1977, del Ministerio del Interior, que fijó el texto refundido, coordinado y sistematizado del Título I, de la ley Nº 16.282, sobre disposiciones permanentes para casos de sismos o catástrofes, y sus modificaciones; en la ley Nº 20.557, de Presupuestos para el Sector Público año 2012, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que como es de conocimiento público, el día 12 de marzo de 2012, a raíz de intensas precipitaciones, se produjo en la comuna de Punta Arenas una inundación catastrófica debido al desborde del río De Las Minas, que atraviesa esa zona geográfica.
+Que dicho fenómeno de la naturaleza provocó gravísimos daños materiales a la propiedad pública y privada, en gran parte de las edificaciones y viviendas, red vial, servicios básicos y red de comunicaciones, dejando un importante número de damnificados en un área acotada de la aludida comuna.
+Que los daños producidos por el fenómeno descrito son de una magnitud tal que afectan el normal desarrollo de las actividades en la comuna de Punta Arenas, lo que obliga a adoptar medidas de carácter extraordinario destinadas a enfrentar la situación de emergencia, así como aquellas soluciones que se requieran para el restablecimiento de la normalidad y la urgente protección de los ciudadanos.
+Decreto:
