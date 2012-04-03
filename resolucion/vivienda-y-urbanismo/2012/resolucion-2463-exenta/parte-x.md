@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5º EUR, para el Departamento Administración y Finanzas dependiente del Servicio de Vivienda y Urbanización de Coquimbo, con desempeño en la ciudad de La Serena, cuya convocatoria se publicó en el Diario Oficial del 1 de febrero de 2012.
