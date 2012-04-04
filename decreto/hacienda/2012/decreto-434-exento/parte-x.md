@@ -1,0 +1,2 @@
+1.- Determínase que el número de semanas para calcular el precio de paridad de importación, de acuerdo a los incisos octavo y décimo del artículo Nº 2 de la ley Nº 20.493 , será de una semana para la gasolina automotriz, para los precios que se establezcan al menos durante los próximos tres meses, a partir del día jueves 5 de abril de 2012.
+2.- Para los demás combustibles derivados del petróleo a los que se aplica la ley Nº 20.493, se mantiene el número de dos semanas, establecido en el inciso décimo del artículo Nº 2, de la ley Nº 20.493.
