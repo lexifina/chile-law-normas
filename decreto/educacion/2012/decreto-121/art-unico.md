@@ -1,0 +1,2 @@
+Artículo único: Sustitúyase en el Anexo del decreto supremo Nº 439, de 2011, del Ministerio de Educación , el Objetivo Nº 8 de las bases curriculares de 6º año básico en la asignatura de Historia, Geografía y Ciencias Sociales, por el siguiente:
+"Nº 8: Comparar diferentes visiones sobre el quiebre de la democracia en Chile, el régimen o dictadura militar y el proceso de recuperación de la democracia a fines del siglo XX, considerando los distintos actores, experiencias y puntos de vista, y el consenso actual con respecto al valor de la democracia".
