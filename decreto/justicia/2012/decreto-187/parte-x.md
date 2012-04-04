@@ -1,0 +1,1 @@
+Exclúyase a don Patricio Fernando Casagrande Ulloa, RUN Nº 8.705.003-3, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 473, de 2005, publicado en el Diario Oficial con fecha 23 de marzo de 2006 .
