@@ -1,0 +1,3 @@
+NOMBRA A DON GUSTAVO ANTONIO SOTO BRINGAS COMO RECTOR DE LA UNIVERSIDAD ARTURO PRAT
+Núm. 470.- Santiago, 27 de diciembre de 2011.- Visto: Lo dispuesto en los artículos 32 Nº 10 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia; ley Nº 19.305; DFL Nº 1, de 1985, del Ministerio de Educación; decreto supremo Nº 427, de 2007, del Ministerio de Educación; Oficio UNAP/SEG 023/2011, de 6 de diciembre de 2011 del Presidente de la H. Junta Directiva de la Universidad Arturo Prat,
+Decreto:
