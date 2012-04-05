@@ -1,0 +1,2 @@
+1.- Nómbrase a don Antonio Gonzalo Barna Legues, RUN Nº 12.087.807-7, como Síndico Privado de Quiebras, para que ejerza sus funciones en las Regiones Metropolitana y de Valparaíso.
+2.- Inclúyase a don Antonio Barna Legues, en la Tercera Nómina Nacional de Síndicos, fijada por el decreto Nº 1.071, de 10 de noviembre de 1983, del Ministerio de Justicia, publicada en el Diario Oficial el 10 diciembre del mismo año.
