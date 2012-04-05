@@ -1,0 +1,2 @@
+1.- Nómbrase a doña Daniela Paz Valdebenito Montenegro, RUN Nº 11.947.401-9, como Síndico Privado de Quiebras, para que ejerza sus funciones en todo el territorio nacional.
+2.- Inclúyase a doña Daniela Valdebenito Montenegro, en la Tercera Nómina Nacional de Síndicos, fijada por el decreto Nº 1.071, de 10 de noviembre de 1983, del Ministerio de Justicia , publicada en el Diario Oficial el 10 diciembre del mismo año.
