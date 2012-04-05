@@ -1,0 +1,1 @@
+Artículo transitorio: La presente ordenanza contempla un período de 90 días de información y difusión a la comunidad, por lo que su aplicación plena empezará a regir 90 días después de su publicación.
