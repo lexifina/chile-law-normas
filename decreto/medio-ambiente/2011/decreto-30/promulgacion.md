@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Ricardo Irarrázabal Sánchez, Subsecretario del Medio Ambiente.
