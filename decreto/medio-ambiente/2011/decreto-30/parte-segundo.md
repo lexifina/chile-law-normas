@@ -1,0 +1,1 @@
+Segundo.- Formatos. Corresponderá al Subsecretario del Ministerio del Medio Ambiente aprobar mediante resolución los modelos de Hoja de Vida, Hoja de Informes de Evaluación, Hoja de Precalificación, Hoja de Calificaciones y los Instrumentos Auxiliares del Sistema de Calificaciones.

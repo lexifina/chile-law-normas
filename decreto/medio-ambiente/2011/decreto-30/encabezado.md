@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA SUBSECRETARÍA DEL MINISTERIO DEL MEDIO AMBIENTE
+Núm. 30.- Santiago, 19 de agosto de 2011.- Vistos: Lo dispuesto en el artículo 47 del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 32 al 52 del DFL Nº 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el decreto Nº 1.825/1998, del Ministerio del Interior, que aprueba Reglamento General de Calificaciones del personal afecto al Estatuto Administrativo; la facultad que me confiere el artículo 32, Nº 6, de la Constitución Política de Chile; y, la resolución Nº 1.600, de 2008, de Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Considerando:
+Que, mediante ley Nº 20.417 , se crea el Ministerio del Medio Ambiente, el Servicio de Evaluación Ambiental y la Superintendencia del Medio Ambiente.
+Que, la Subsecretaría del Ministerio del Medio Ambiente necesita de un Reglamento Especial de Calificaciones para su personal orientado a organizar y objetivar el proceso de evaluación del desempeño de su personal.
+Decreto:
