@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Chilena del Charango", que podrá usar también el nombre de "S.C.C.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de enero y 30 de septiembre, ambas de 2011, otorgadas ante el Notario Público de Santiago, don Cosme Fernando Gomila Gatica.
