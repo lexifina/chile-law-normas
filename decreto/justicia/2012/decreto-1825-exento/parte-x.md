@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Mesa de la Amistad a las F.F.A.A., de Orden, PDI y Gendarmería de Chile", que podrá usar también el nombre de "O.N.G. Mesa de la Amistad", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 772, con fecha 8 de febrero de 2012, en la Notaría de Santiago, de don Raúl Iván Perry Pefaur, bajo la suplencia de don Ulises Aburto Spitzer.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
