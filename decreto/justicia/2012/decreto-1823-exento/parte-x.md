@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Armonía", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de septiembre de 2010 y 27 de octubre de 2011, otorgadas ante los Notarios Públicos de Santiago, don Pedro Ricardo Reveco Hormazábal, la primera, y don Néstor Riquelme Contreras, suplente del titular don Pedro Ricardo Reveco Hormazábal, la segunda.
