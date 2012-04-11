@@ -1,0 +1,1 @@
+Artículo cuarto: Autorízase la circulación de los vehículos señalados los días sábados por la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y sin el distintivo que señala el artículo tercero del decreto ley Nº 799, citado.
