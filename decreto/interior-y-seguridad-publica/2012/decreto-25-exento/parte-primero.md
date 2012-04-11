@@ -1,0 +1,1 @@
+Artículo primero: Destínanse para uso de las unidades dependientes de la Subsecretaría del Interior del Ministerio del Interior y Seguridad Pública, los vehículos que incluye la nómina que se señala a continuación, la cual forma parte integrante del presente decreto.
