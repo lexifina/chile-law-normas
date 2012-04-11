@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Futuro", que podrá usar también el nombre de "ONG Futuro", con domicilio en la provincia de Arica, Décimo Quinta Región de Arica y Parinacota.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el repertorio Nº 2.252, con fecha 8 de agosto de 2011, en la Notaría de Arica, de don Juan Antonio Retamal Concha, y la escritura pública de fecha 18 de octubre de 2011, otorgada ante la Notario Público de Arica, doña Patricia Vega Montecinos, suplente del titular, don Armando Sánchez Risi.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
