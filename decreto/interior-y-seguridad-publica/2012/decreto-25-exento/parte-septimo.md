@@ -1,0 +1,1 @@
+Artículo séptimo: Se deja establecido que los cuadros que se insertan en los artículos primero y segundo del presente decreto, sustituyen los listados que formaron parte del decreto exento Nº 2.239, de 26 de noviembre de 2007, del entonces Ministerio del Interior.

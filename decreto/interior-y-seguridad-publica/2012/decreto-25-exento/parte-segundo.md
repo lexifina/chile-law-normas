@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a los siguientes funcionarios de la Subsecretaría del Interior para hacer uso y conducir indistintamente cualquiera de los vehículos precedentemente indicados, de acuerdo al listado que se señala a continuación, el cual forma parte integrante del presente decreto.
