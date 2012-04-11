@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de 1996 relativo al Convenio sobre la Prevención de la Contaminación del Mar por Vertimiento de Desechos y Otras Materias, 1972, suscrito en Londres el 7 de noviembre de 1996; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
