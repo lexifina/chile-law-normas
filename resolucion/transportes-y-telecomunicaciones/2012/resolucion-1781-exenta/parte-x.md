@@ -1,0 +1,1 @@
+Modifícase el inciso segundo de la disposición primera transitoria de la resolución exenta Nº 5.400 de 2012 , en el sentido de ampliar hasta el 15 de mayo de 2012, el plazo para el ofrecimiento a usuarios y suscriptores de equipos terminales en las condiciones establecidas en la citada disposición transitoria.
