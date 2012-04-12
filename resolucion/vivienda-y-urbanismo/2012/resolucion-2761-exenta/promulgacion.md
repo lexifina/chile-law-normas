@@ -1,0 +1,1 @@
+- Bernardo Garrido Valenzuela, Ministro de Fe.
