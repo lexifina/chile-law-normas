@@ -1,0 +1,3 @@
+1º Desígnase, a contar del 3 de febrero de 2012, a don Franco José Devillaine Gómez, RUT Nº 10.357.251-7, abogado, en el cargo de Fiscal Nacional del Ministerio de Obras Públicas, grado 1º C de la Escala Única de Sueldos, Jefe Superior de Servicio, con residencia en Santiago.
+2º Establécese que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes con cargo a los fondos de la Fiscalía Nacional del Ministerio de Obras Públicas contemplados en la Ley de Presupuesto del año 2012, a través de la Dirección de Contabilidad y Finanzas.
