@@ -1,0 +1,2 @@
+1. Modifícase resolución exenta Nº 3.018 (V. y U.), de fecha 18 de mayo de 2011 , en el sentido de reemplazar en la nómina inserta en su Resuelvo 1, la fila correspondiente al proyecto individual código 60895 por la siguiente:
+2. Establécese que la resolución exenta Nº 3.018 (V. y U.), de fecha 18 de mayo de 2011, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
