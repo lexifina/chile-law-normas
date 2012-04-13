@@ -1,0 +1,3 @@
+1.- Asígnase a don Rodrigo Alejandro Infante Cotroneo, cédula nacional de identidad Nº 9.459.711-0, grado 2, titular, director Servicio de Salud Aconcagua, para el desempeño de sus funciones inherentes al cargo, el vehículo que se indica a continuación.
+2.- Autorízase conforme lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974 , la circulación en horario inhábil y los días sábado en la tarde, domingo y festivos, del vehículo de propiedad del Servicio de Salud Aconcagua singularizado anteriormente.
+3.- Exceptúase de la obligación contenida en el artículo 3º del decreto ley citado anteriormente, del Ministerio del Interior, sobre el uso del disco distintivo estatal al vehículo individualizado anteriormente.
