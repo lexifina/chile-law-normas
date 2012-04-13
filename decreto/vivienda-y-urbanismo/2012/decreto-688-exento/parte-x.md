@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones en la Región de Valparaíso para la adquisición de propiedades ubicadas en calles O'Higgins, Primera del Sur, y Obispo Valdés, todas de la localidad de Placilla, comuna de Valparaíso, terrenos destinados a la ejecución del Proyecto de Mejoramiento de Vialidad Placilla, de la comuna de Valparaíso, conforme Plano DRS-P, EXP 01 y Planos DRS-P, EXP 02-04 y 05, sobre plantas de expropiaciones, presentados por Serviu V Región.
+Superficie aproximada inmuebles a expropiar: 3.997,80 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso, si lo hubiere.
