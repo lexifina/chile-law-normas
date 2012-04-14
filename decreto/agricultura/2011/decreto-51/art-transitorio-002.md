@@ -1,0 +1,1 @@
+Artículo 2.- Los planes de manejo, cuya ejecución se encuentre pendiente al momento de entrar en vigencia el Reglamento que se aprueba en el numeral 1 de este secreto, seguirán estando regidos por el decreto Nº 59, de 2011, del Ministerio de Agricultura, para todos los efectos legales, hasta su total terminación.
