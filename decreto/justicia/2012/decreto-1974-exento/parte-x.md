@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Bosch Ostalé", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de octubre de 2011, 26 de enero y 14 de marzo, ambas de 2012, otorgadas ante los Notarios Públicos de Santiago, don Gustavo Montero Martí, suplente del titular don José Musalem Saffie, la primera y doña María Gloria Acharán Toledo, la segunda y la tercera.
