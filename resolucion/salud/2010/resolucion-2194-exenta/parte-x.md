@@ -64,7 +64,7 @@ i) Contestar demandas de reclamación de multas interpuestas en conformidad al a
 j) Resolver acerca de las solicitudes de suspensión de las resoluciones que dicten sentencia en los sumarios sanitarios instruidos por el Instituto.
 k) Deducir en representación del Instituto las demandas de cualquier clase que tengan por objeto el cobro de toda acreencia que exista en contra del Instituto.
 l) Ordenar instruir sumarios sanitarios.
-m) Asumir las funciones de Jefe de Gabinete en caso de ausencia de su titular.
+m) ELIMINADO.
 9.- Delégase en la Jefatura del Departamento de Control Nacional las siguientes facultades:
 a) Autorización de transferencias de registros sanitarios de los medicamentos, alimentos de uso médico, cosméticos y demás productos sujetos a control sanitario, previo los informes técnicos y jurídicos correspondientes.
 b) Emitir, según los antecedentes técnicos correspondientes, los informes y certificados relativos a análisis de productos estupefacientes y psicotrópicos y a la destrucción de las muestras respectivas.
