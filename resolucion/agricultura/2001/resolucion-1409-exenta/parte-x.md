@@ -6,7 +6,15 @@ a tratamiento cuarentenario oficialmente
 supervisado de fumigación con Bromuro de Metilo,
 en dosis de 48 gr/m3 de gas por 2-3 horas de
 exposición a 15,5 - 23,8° C contra Cnephasia
-Iongana.
+Iongana, Drosophila suzukii, y Epiphyas
+postvittana en el caso que provengan de
+áreas reglamentadas por USDA/APHIS para
+E. postvittana, el que deberá ser realizado
+en origen.
+* Finalizado el tratamiento, debe asegurarse
+que el envío mantenga el resguardo de
+posibles reinfestaciones en todo momento
+hasta su despacho a Chile.
 2.- Adicionalmente cada envío de frutillas frescas deberá cumplir con los siguientes requisitos fitosanitarios:
 * La partida deberá encontrarse libre de suelo.
 * La partida deberá estar desprovista de restos
