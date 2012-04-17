@@ -1,0 +1,1 @@
+Artículo segundo: La empresa GGE Chile SpA llevará a cabo actividades adicionales de geofísica, exploración directa y actividades complementarias, ascendentes a una inversión de US$84.516, en la concesión Puchuldiza Sur 2.
