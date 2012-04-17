@@ -4,7 +4,7 @@ Para los efectos de la presente resolución, se entenderá por:
 - Límite Máximo de Residuos Extraños (LMRE): es la concentración máxima de residuos de un plaguicida (expresada en mg/kg) permitida en productos alimenticios para consumo humano, en la superficie o su parte interna, según corresponda, que ha sido prohibido para uso agrícola, y que puede derivar de la contaminación del medio ambiente, incluida aquella que pudiera provenir de los usos agrícolas anteriores del plaguicida, o de la utilización de estos compuestos en usos distintos a los agrícolas.
 Los límites máximos de residuos de plaguicidas (LMR) y los límites máximos de residuos extraños de plaguicidas (LMRE) permitidos en alimentos, son los siguientes:
 I.- LÍMITES MÁXIMOS DE RESIDUOS (LMR)
-1) 2,4 - D
+2,4 - D
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -62,7 +62,7 @@ bovino y ovino) 0,2
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-2) ABAMECTINA
+ABAMECTINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -125,7 +125,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,005
 Huevo de Gallina 0,01
-3) ACEFATO
+ACEFATO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -188,7 +188,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,02
 Huevos (incluye entre otros huevo de gallina) 0,01
-4) ALDICARB
+ALDICARB
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -250,7 +250,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,01
 Huevo de Gallina 0,02
-5) AZINFÓS-METILO
+AZINFÓS-METILO
 ALIMENTO LMR
 (mg/kg)
 Frutas (a no ser que se indique otra cosa) 1
@@ -279,7 +279,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-6) AZOXISTROBINA
+AZOXISTROBINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -328,7 +328,7 @@ bovino y ovino) 0,05 (g)
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-7) BENALAXILO
+BENALAXILO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -391,7 +391,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-8) BENTAZONA
+BENTAZONA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,1
@@ -454,7 +454,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-9) BIFENAZATO
+BIFENAZATO
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -512,7 +512,7 @@ bovino y ovino) 0,05 (g)
 Carne de Ave 0,01 (g)
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-10) BIFENTRINA
+BIFENTRINA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -575,7 +575,7 @@ Carne de Ovino 0,5
 Carne de Pollo 0,05 (g)
 Leche de Vaca 0,05
 Huevo de Gallina 0,01
-11) BOSCALID
+BOSCALID
 ALIMENTO LMR
 (mg/kg)
 Frutas de hueso (incluye entre otras damasco,
@@ -636,7 +636,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,02
-12) BUPROFEZINA
+BUPROFEZINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -698,7 +698,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevo de Gallina 0,05
-13) CADUSAFÓS
+CADUSAFÓS
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,01
@@ -761,7 +761,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-14) CAPTAN
+CAPTAN
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -824,7 +824,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-15) CARBARILO
+CARBARILO
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -886,7 +886,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevo de Gallina 0,05
-16) CARBENDAZINA (Benomilo)
+CARBENDAZINA (Benomilo)
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -949,7 +949,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-17) CARBOFURANO
+CARBOFURANO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,3
@@ -1010,7 +1010,7 @@ Carne de vacuno, caprino, equino, porcino, ovino 0,05
 Carne de Ave 0,1
 Leche de Vaca 0,1
 Huevo de Gallina 0,1
-18) CIFLUTRIN /BETA CIFLUTRIN
+CIFLUTRIN /BETA CIFLUTRIN
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -1072,7 +1072,7 @@ bovino y ovino) 1
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,04
 Huevos (incluye entre otros huevos de gallina) 0,01
-19) CIHEXATINA/AZOCICLOTINA
+CIHEXATINA/AZOCICLOTINA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,2
@@ -1135,7 +1135,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-20) CIPERMETRINA
+CIPERMETRINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -1189,7 +1189,7 @@ bovino y ovino) 2
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,01
-21) CIPRODINILO
+CIPRODINILO
 ALIMENTO LMR
 (mg/kg)
 Frutas de hueso (incluye entre otras damasco,
@@ -1249,7 +1249,7 @@ bovino y ovino) 0,01 (g)
 Carne de Ave 0,01 (g)
 Leches (incluye entre otras leche de vaca) 0,0004
 Huevos (incluye entre otros huevo de gallina) 0,01
-22) CIROMAZINA
+CIROMAZINA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -1313,7 +1313,7 @@ bovino y ovino) 0,3
 Carne de Ave 0,1
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,3
-23) CLETODIM
+CLETODIM
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,1
@@ -1376,7 +1376,7 @@ bovino y ovino) 0,2
 Carne de Ave 0,2
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-24) CLOFENTEZINA
+CLOFENTEZINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -1435,7 +1435,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-25) CLORANTRANILIPROLE
+CLORANTRANILIPROLE
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas 0,4
@@ -1481,11 +1481,11 @@ Cereales de grano (incluye entre otros avena,
 arroz, trigo) 0,02
 Carne de mamíferos distintos de los mamíferos
 Marinos (incluye entre otras carne de porcino,
-bovino y ovino) 0,01 (g)
+bovino y ovino) 0,01(g)
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevos de gallina) 0,01
-26) CLOROTALONILO
+CLOROTALONILO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,01
@@ -1548,7 +1548,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-27) CLORPIRIFÓS
+CLORPIRIFÓS
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -1610,7 +1610,7 @@ Carne de Ovino 1 (g)
 Carne de Ave 0,01 (g)
 Leche de vaca, cabra y oveja 0,02
 Huevos (incluye entre otros huevo de gallina) 0,01
-28) CLORPIRIFÓS - METILO
+CLORPIRIFÓS - METILO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,5
@@ -1653,7 +1653,7 @@ Choclo (maíz dulce/maíz en mazorca) 0,05
 Brócoli 0,05
 Coliflor 0,05
 Repollo (col) 0,1
-Lechuga, excepto Lechugas arrepolladas (escarola) 0,05
+Lechuga, excepto Lechugas arrepolladas (escarola)0,05
 Lechugas arrepolladas (escarola) 0,1
 Espinaca 0,05
 Acelga 0,05
@@ -1674,7 +1674,7 @@ Carne de Ovino 0,05
 Carne de Pollo 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,05
-29) CLORPROFAM
+CLORPROFAM
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -1737,7 +1737,7 @@ Carne de Ovino 0,06
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevo de Gallina 0,01
-30) DELTAMETRINA
+DELTAMETRINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -1788,7 +1788,7 @@ bovino y ovino) 0,5 (g)
 Carne de Ave 0,1(g)
 Leches (incluye entre otras leche de vaca) 0,05 (F)
 Huevos (incluye entre otros huevo de gallina) 0,02
-31) DIAZINÓN
+DIAZINÓN
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -1847,9 +1847,9 @@ Arroz 0,02
 Trigo 0,02
 Carne de Vacuno,Porcino y Ovino 2 (g)
 Carne de Pollo 0,02
-Leches (incluye entre otras leche de vaca) 0,02 (F)
+Leches (incluye entre otras leche de vaca) 0,02(F)
 Huevo de Gallina 0,02
-32) DICLORÁN
+DICLORÁN
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,1
@@ -1912,7 +1912,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-33) DIFENILAMINA
+DIFENILAMINA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -1970,12 +1970,12 @@ Avena 0,05
 Arroz 0,05
 Trigo 0,05
 Carne de Porcino 0,01
-Carne de Bovino 0,01 (g)
+Carne de Bovino 0,01(g)
 Carne de Ovino 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevo de Gallina 0,01
-34) DIFENOCONAZOL
+DIFENOCONAZOL
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -2038,7 +2038,7 @@ bovino y ovino) 0,05 (g)
 Carne de Ave 0,01 (g)
 Leches (incluye entre otras leche de vaca) 0,005
 Huevos (incluye entre otros huevo de gallina) 0,01
-35) DIFLUBENZURÓN
+DIFLUBENZURÓN
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -2100,7 +2100,7 @@ bovino y ovino) 0,1 (g)
 Carne de Ave 0,05 (g)
 Leches (incluye entre otras leche de vaca) 0,02 (F)
 Huevos (incluye entre otros huevo de gallina) 0,05
-36) DIMETENAMID-P
+DIMETENAMID-P
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,01
@@ -2159,9 +2159,9 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-37) DIMETOATO
+DIMETOATO
 ALIMENTO LMR
-mg/kg )
+(mg/kg )
 Frutas cítricas
 (incluye entre otras naranja, limón, mandarina) 5
 Almendras 0,05
@@ -2220,7 +2220,7 @@ Carne de Bovino, Caprino, Equino, Porcino y Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca, Cabra y Oveja 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-38) DIMETOMORF
+DIMETOMORF
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -2282,7 +2282,7 @@ bovino y ovino) 0,01
 Carne de aves 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-39) DIQUAT
+DIQUAT
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -2320,7 +2320,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,05
-40) DITIANÓN
+DITIANÓN
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -2383,7 +2383,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-41) DODINA
+DODINA
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -2446,7 +2446,7 @@ Carne de Ovino 0,2
 Carne de Ave 0,2
 Leche de Vaca 0,2
 Huevo de Gallina 0,2
-42) ENDOSULFÁN
+ENDOSULFÁN
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -2508,8 +2508,8 @@ Marinos (incluye entre otras carne de porcino,
 bovino y ovino) 0,2 (g)
 Carne de Ave 0,03
 Leches (incluye entre otras leche de vaca) 0,01
-Huevos (incluye entre otros huevo de gallina) 0,03
-43) ESFENVALERATO
+Huevos (incluye entre otros huevo de gallina)0,03
+ESFENVALERATO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -2572,7 +2572,7 @@ Carne de Ovino 0,2
 Carne de Ave 0,01 (g)
 Leche de Vaca 0,02
 Huevos (incluye entre otros huevo de gallina) 0,01
-44) ETEFÓN
+ETEFÓN
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -2630,11 +2630,11 @@ Lenteja (seca) 0,05
 Avena 0,05
 Arroz 0,05
 Trigo 1
-Carne de vacuno, caprino, equino, porcino, ovino 0,1
+Carne de vacuno, caprino, equino, porcino,ovino 0,1
 Carne de Ave 0,1
 Leche de Vaca, Cabra y Oveja 0,05
 Huevo de Gallina 0,2
-45) ETOFENPROX
+ETOFENPROX
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -2697,7 +2697,7 @@ Carne de Ovino 0,5
 Carne de Ave 0,01
 Leche de Vaca 0,05
 Huevo de Gallina 0,01
-46) ETOPROFÓS
+ETOPROFÓS
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -2760,7 +2760,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevo de Gallina 0,01
-47) FENAMIFÓS
+FENAMIFÓS
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,5
@@ -2823,7 +2823,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,005
 Huevos (incluye entre otros huevo de gallina) 0,01
-48) FENARIMOL
+FENARIMOL
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -2886,7 +2886,7 @@ Carne de Ovino 0,02
 Carne de Ave 0,02
 Leche de Vaca 0,02
 Huevo de Gallina 0,02
-49) FENBUCONAZOL
+FENBUCONAZOL
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras
@@ -2948,8 +2948,8 @@ Carne de Bovino 0,05
 Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
-Huevos (incluye entre otros huevo de gallina) ,05
-50) FENHEXAMIDA
+Huevos (incluye entre otros huevo de gallina) 0,05
+FENHEXAMIDA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -3012,7 +3012,7 @@ bovino y ovino) 0,05 (g)
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01 (F)
 Huevo de Gallina 0,05
-51) FENPIROXIMATO
+FENPIROXIMATO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,2
@@ -3075,7 +3075,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,005
 Huevo de Gallina 0,01
-52) FENPROPATRINA
+FENPROPATRINA
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -3138,7 +3138,7 @@ Carne de Ovino 0,1
 Carne de Ave 0,02 (g)
 Leche de Vaca 0,1 (F)
 Huevos (incluye entre otros huevo de gallina) 0,01
-53) FENPROPIMORF
+FENPROPIMORF
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -3201,7 +3201,7 @@ bovino y ovino) 0,02
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-54) FIPRONIL
+FIPRONIL
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,005
@@ -3264,7 +3264,7 @@ Carne de Ovino 0,02
 Carne de Ave 0,01
 Leche de Vaca 0,02
 Huevos (incluye entre otros huevo de gallina) 0,02
-55) FLUDIOXONIL
+FLUDIOXONIL
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -3322,7 +3322,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,05
-56) FLUSILAZOL
+FLUSILAZOL
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -3384,7 +3384,7 @@ bovino y ovino) 1(g)
 Carne de Ave 0,2
 Leches (incluye entre otras leche de vaca) 0,05 (g)
 Huevos (incluye entre otros huevo de gallina) 0,1
-57) FLUTOLANIL
+FLUTOLANIL
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -3447,7 +3447,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-58) FOLPET
+FOLPET
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -3511,7 +3511,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-59) FOSFURO DE HIDRÓGENO
+FOSFURO DE HIDRÓGENO
 ALIMENTO LMR
 (mg/kg)
 Nueces de árbol (incluye entre otras almendra,
@@ -3573,7 +3573,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevo de Gallina 0,01
-60) FOSMET
+FOSMET
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -3635,7 +3635,7 @@ Carne de Ovino 0,1
 Carne de Ave 0,1
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-61) GLIFOSATO
+GLIFOSATO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,5
@@ -3697,7 +3697,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
-62) GLUFOSINATO - AMONIO
+GLUFOSINATO - AMONIO
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -3752,7 +3752,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,02
 Huevos (incluye entre otros huevo de gallina) 0,05
-63) HALOXIFOP
+HALOXIFOP
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -3814,7 +3814,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,1
 Leche de Vaca 0,01
 Huevo de Gallina 0,05
-64) HIDRAZIDA MALEICA
+HIDRAZIDA MALEICA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,2
@@ -3877,7 +3877,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,02
 Leche de Vaca 0,2
 Huevo de Gallina 0,1
-65) IMAZALIL
+IMAZALIL
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -3939,7 +3939,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,02
 Leche de Vaca 0,02
 Huevo de Gallina 0,02
-66) IMIDACLOPRID
+IMIDACLOPRID
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -3998,7 +3998,7 @@ bovino y ovino) 0,1
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,1
 Huevos (incluye entre otros huevo de gallina) 0,02
-67) INDOXACARB
+INDOXACARB
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -4064,7 +4064,7 @@ bovino y ovino) 1 (g)
 Carne de Ave 0,01 (g)
 Leches (incluye entre otras leche de vaca) 0,1
 Huevos (incluye entre otros huevo de gallina) 0,01
-68) IPRODIONA
+IPRODIONA
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -4130,7 +4130,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-69) KRESOXIM-METILO
+KRESOXIM-METILO
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -4193,7 +4193,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevo de Gallina 0,02
-70) MALATIÓN
+MALATIÓN
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -4254,7 +4254,7 @@ Carne de Ovino 0,02
 Carne de Ave 0,02
 Leche de Vaca 0,02
 Huevo de Gallina 0,02
-71) MANDIPROPAMID
+MANDIPROPAMID
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,01
@@ -4316,7 +4316,7 @@ Carne de Ovino 0,02
 Carne de Ave 0,02
 Leche de Vaca 0,02
 Huevo de Gallina 0,02
-72) METALAXILO
+METALAXILO
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -4378,7 +4378,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,02
 Huevo de Gallina 0,05
-73) METAMIDOFÓS
+METAMIDOFÓS
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,01
@@ -4441,7 +4441,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,02
 Huevos (incluye entre otros huevo de gallina) 0,01
-74) METIDATIÓN
+METIDATIÓN
 ALIMENTO LMR
 (mg/kg)
 Naranja 2
@@ -4502,7 +4502,7 @@ Carne de vacuno, porcino y ovino 0,02
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,001
 Huevos (incluye entre otros huevo de gallina) 0,02
-75) METOMILO
+METOMILO
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -4560,7 +4560,7 @@ bovino y ovino) 0,02
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,02
 Huevos (incluye entre otros huevo de gallina) 0,02
-76) METOXIFENOZIDA
+METOXIFENOZIDA
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -4618,12 +4618,12 @@ Avena 0,05
 Arroz 0,05
 Trigo 0,05
 Carne de mamíferos distintos de los mamíferos
-Marinos (incluye entre otras carne de porcino,
+Marinos (incluye entre otras carne de porcin,
 bovino y ovino) 0,05 (g)
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-77) MICLOBUTANILO
+MICLOBUTANILO
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -4684,7 +4684,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,01
 Leche de Vaca 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-78) NOVALURÓN
+NOVALURÓN
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -4743,13 +4743,13 @@ Arroz 0,01
 Trigo 0,01
 Carne de mamíferos distintos de los mamíferos
 Marinos (incluye entre otras carne de porcino,
-bovino y ovino) 10 (g)
-Carne de Ave 0,01 (g)
+bovino y ovino) 10(g)
+Carne de Ave 0,01(g)
 Leches (incluye entre otras leche de vaca) 0,4
 Huevos (incluye entre otros huevo de gallina) 0,01
-79) OXAMILO
+OXAMILO
 ALIMENTO LMR
-(mg/kg)
+mg/kg)
 Frutas cítricas
 (incluye entre otras naranja, limón, mandarina) 5
 Almendras 0,01
@@ -4809,7 +4809,7 @@ bovino y ovino) 0,02
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,02
 Huevos (incluye entre otros huevo de gallina) 0,02
-80) PARAQUAT
+PARAQUAT
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -4858,7 +4858,7 @@ bovino y ovino) 0,005
 Carne de Ave 0,005
 Leches (incluye entre otras leche de vaca) 0,005
 Huevos (incluye entre otros huevo de gallina) 0,005
-81) PENCONAZOL
+PENCONAZOL
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -4921,7 +4921,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,01
 Huevo de Gallina 0,05
-82) PERMETRINA
+PERMETRINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -4976,11 +4976,11 @@ Cereales de grano (incluye entre otros avena,
 arroz, trigo) 2
 Carne de mamíferos distintos de los mamíferos
 Marinos (incluye entre otras carne de porcino,
-bovino y ovino) 1 (g)
+bovino y ovino) 1(g)
 Carne de Ave 0,1
-Leches (incluye entre otras leche de vaca) 0,1 (F)
+Leches (incluye entre otras leche de vaca) 0,1(F)
 Huevos (incluye entre otros huevo de gallina) 0,1
-83) PIRACLOSTROBINA
+PIRACLOSTROBINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5040,7 +5040,7 @@ bovino y ovino) 0,5
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,03
 Huevos (incluye entre otros huevo de gallina) 0,05
-84) PIRIMETANIL
+PIRIMETANIL
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5102,7 +5102,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevo de Gallina 0,01
-85) PIRIMICARB
+PIRIMICARB
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5154,7 +5154,7 @@ Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
 86) PIRIMIFÓS-METILO
-ALIMENTO LMR
+ALIMENTO LM
 (mg/kg)
 Naranja 1
 Limón 1
@@ -5215,7 +5215,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-87) PROCIMIDONA
+PROCIMIDONA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -5278,7 +5278,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-88) PROCLORAZ
+PROCLORAZ
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5336,7 +5336,7 @@ bovino y ovino) 0,5 (g)
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,1
-89) PROFENOFÓS
+PROFENOFÓS
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -5399,7 +5399,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,02
-90) PROPAMOCARB
+PROPAMOCARB
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,1
@@ -5460,7 +5460,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-91) PROPARGITA
+PROPARGITA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5515,11 +5515,11 @@ Arroz 0,01
 Trigo 0,01
 Carne de mamíferos distintos de los mamíferos
 Marinos (incluye entre otras carne de porcino,
-bovino y ovino) 0,1 (g)
-Carne de Ave 0,1 (g)
-Leches (incluye entre otras leche de vaca) 0,1 (F)
+bovino y ovino) 0,1(g)
+Carne de Ave 0,1(g)
+Leches (incluye entre otras leche de vaca) 0,1(F)
 Huevos (incluye entre otros huevo de gallina) 0,1
-92) PROPICONAZOL
+PROPICONAZOL
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -5578,11 +5578,11 @@ Arroz 0,05
 Trigo 0,02
 Carne de mamíferos distintos de los mamíferos
 Marinos (incluye entre otras carne de porcino,
-bovino y ovino) 0,01 (g)
-Carne de Ave 0,01 (g)
+bovino y ovino) 0,01(g)
+Carne de Ave 0,01(g)
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-93) PROTIOCONAZOL
+PROTIOCONAZOL
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -5645,7 +5645,7 @@ bovino y ovino) 0,01
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,004
 Huevo de Gallina 0,05
-94) QUINOXIFENO
+QUINOXIFENO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,02
@@ -5711,7 +5711,7 @@ bovino y ovino) 0,2 (g)
 Carne de aves 0,02 (g)
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-95) SPINOSAD
+SPINOSAD
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5765,10 +5765,10 @@ Carne de Bovino 3 (g)
 Carne de Ave 0,2 (g)
 Leche de Vaca 1
 Huevos (incluye entre otros huevo de gallina) 0,01
-96) TEBUCONAZOL
+TEBUCONAZOL
 ALIMENTO LMR
 (mg/kg)
-Frutas pomáceas (incluye entre otras manzana y pera) 0,5
+Frutas pomáceas(incluye entre otras manzana y pera) 0,5
 Naranja 0,05
 Limón 0,05
 Mandarina 0,05
@@ -5827,7 +5827,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,05
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevos de gallina) 0,05
-97) TEBUFENOZIDA
+TEBUFENOZIDA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -5888,7 +5888,7 @@ bovino y ovino) 0,05 (g)
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,02
-98) TIACLOPRID
+TIACLOPRID
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana y
@@ -5898,7 +5898,7 @@ cereza, durazno, nectarín, ciruela) 0,5
 Berries (bayas) y otras frutas pequeñas
 (incluye entre otras uva, frutilla, frambuesa,
 arándano) 1
-Nueces de árbol (incluye entre otras almendra, nuez) 0,02
+Nueces de árbol (incluye entre otras almendra, nuez)0,02
 Naranja 0,02
 Limón 0,02
 Mandarina 0,02
@@ -5946,7 +5946,7 @@ bovino y ovino) 0,1
 Carne de Ave 0,02
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,02
-99) TIABENDAZOL
+TIABENDAZOL
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -6007,7 +6007,7 @@ Carne de Ovino 0,01
 Carne de Ave 0,05
 Leche de Vaca 0,2
 Huevos (incluye entre otros huevo de gallina) 0,1
-100) TOLCLOFÓS-METILO
+TOLCLOFÓS-METILO
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -6070,7 +6070,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-101) TRIADIMEFÓN
+TRIADIMEFÓN
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,1
@@ -6094,8 +6094,8 @@ Kiwi 0,1
 Palta (aguacate) 0,1
 Plátano (banano) 1
 Mango 0,1
-Chirimoya 0,1
 Piña 5
+Chirimoya 0,1
 Hortalizas de fruto, cucurbitáceas (incluye
 entre otras pepino, zapallo italiano, melón,
 zapallo, sandía) 0,2
@@ -6131,7 +6131,7 @@ bovino y ovino) 0,02 (g)
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-102) TRIADIMENOL
+TRIADIMENOL
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,1
@@ -6192,7 +6192,7 @@ bovino y ovino) 0,02 (g)
 Carne de Ave 0,01
 Leches (incluye entre otras leche de vaca) 0,01
 Huevos (incluye entre otros huevo de gallina) 0,01
-103) TRIFLOXISTROBINA
+TRIFLOXISTROBINA
 ALIMENTO LMR
 (mg/kg)
 Frutas cítricas
@@ -6249,7 +6249,7 @@ bovino y ovino) 0,05
 Carne de Ave 0,04
 Leches (incluye entre otras leche de vaca) 0,02
 Huevos (incluye entre otros huevo de gallina) 0,04
-104) TRIFORINA
+TRIFORINA
 ALIMENTO LMR
 (mg/kg)
 Naranja 0,05
@@ -6309,7 +6309,7 @@ Carne de Ovino 0,05
 Carne de Ave 0,05
 Leche de Vaca 0,05
 Huevo de Gallina 0,05
-105) DITIOCARBAMATOS
+DITIOCARBAMATOS
 ALIMENTO LMR
 (mg/kg)
 Frutas pomáceas (incluye entre otras manzana
@@ -6371,7 +6371,7 @@ Carne de Ave 0,1
 Leches (incluye entre otras leche de vaca) 0,05
 Huevos (incluye entre otros huevo de gallina) 0,05
 II.- LÍMITES MÁXIMOS DE RESIDUOS EXTRAÑOS (LMRE)
-1) ALDRIN Y DIELDRIN
+ALDRIN Y DIELDRIN
 ALIMENTO LMRE
 (mg/kg)
 Frutas cítricas
@@ -6398,7 +6398,7 @@ bovino y ovino) 0,2 (g)
 Carne de Ave 0,2 (g)
 Leches (incluye entre otras leche de vaca) 0,006 (F)
 Huevos (incluye entre otros huevo de gallina) 0,1
-2) CLORDANO
+CLORDANO
 ALIMENTO LMRE
 (mg/kg)
 Frutas y hortalizas 0,02
@@ -6408,7 +6408,7 @@ bovino y ovino) 0,05 (g)
 Carne de Ave 0,5 (g)
 Leches (incluye entre otras leche de vaca) 0,002 (F)
 Huevos (incluye entre otros huevo de gallina) 0,02
-3) DDT
+DDT
 ALIMENTO LMRE
 (mg/kg)
 Zanahoria 0,2
@@ -6420,14 +6420,14 @@ bovino y ovino) 5 (g)
 Carne de Ave 0,3
 Leches (incluye entre otras leche de vaca) 0,02 (F)
 Huevos (incluye entre otros huevo de gallina) 0,1
-4) ENDRIN
+ENDRIN
 ALIMENTO LMRE
 (mg/kg)
 Hortalizas de fruto, cucurbitáceas (incluye
 entre Otras pepino, zapallo italiano, melón,
 zapallo, sandía) 0,05
 Carne de Ave 0,1 (g)
-5) HEPTACLORO
+HEPTACLORO
 ALIMENTO LMRE
 (mg/kg)
 Piña 0,01
@@ -6445,6 +6445,7 @@ ANEXO 1
 "GLOSARIO"
 (g) : Los LMR/LMRE se aplican a la grasa de la carne.
 (F) : El residuo es liposoluble
+(Po): postcosecha.
 ANEXO 2
 "GRUPOS, CLASIFICACIÓN CODEX"
 Grupo Código
@@ -6463,7 +6464,8 @@ Hortalizas Tipo 2
 Hortalizas de bulbo VA 0381
 Hortalizas Brásicas VB 0040
 Hortalizas de fruto, cucurbitáceas VC 0045
-Hortalizas de fruto, distintas de las cucurbitáceas VO 0050
+Hortalizas de fruto, distintas de las cucurbitá-
+ceas VO 0050
 Hortalizas de hoja VL 0053
 Hortalizas leguminosas VP 0060
 Legumbres VD 0070

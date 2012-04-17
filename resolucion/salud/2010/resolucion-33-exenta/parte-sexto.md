@@ -1,1 +1,1 @@
-Sexto: La presente resolución entrará en vigencia 30 días después de su publicación en el Diario Oficial, fecha a contar de la cual quedará sin efecto la Resolución Exenta Nº 581, de 23 de febrero de 1999, del Ministerio de Salud , y sus modificaciones.
+Sexto: Las infracciones a las disposiciones de la presente resolución serán sancionadas por las Secretarías Regionales Ministeriales de Salud respectivas, en conformidad con lo establecido en el libro X del Código Sanitario.
