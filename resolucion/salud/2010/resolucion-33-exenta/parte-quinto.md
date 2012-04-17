@@ -1,1 +1,1 @@
-Quinto: Las infracciones a las disposiciones de la presente resolución serán sancionadas por las Secretarías Regionales Ministeriales de Salud respectivas, en conformidad con lo establecido en el libro X del Código Sanitario.
+Quinto: Adviértase que estas normas no son aplicables para comercio exterior de alimentos, el cual se regirá por las condiciones que en la materia acuerden el exportador nacional y el importador.
