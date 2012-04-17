@@ -1,0 +1,1 @@
+Exclúyase a don Ramón Luis Muñoz Olivares, R.U.N. Nº 6.885.651-5, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 489, de 2005, del Ministerio de Justicia, publicado en el Diario Oficial el 11 de octubre de 2007 .
