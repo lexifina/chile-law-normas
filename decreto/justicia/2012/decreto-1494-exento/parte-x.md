@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Convive", que podrá usar también el nombre de "O.N.G. Convive", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 51, con fecha 30 de septiembre de 2011, en la Notaría de Viña del Mar, de don Luis Enrique Tavolari Oliveros, y la escritura pública de fecha 6 de febrero de 2012, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
