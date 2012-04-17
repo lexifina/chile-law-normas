@@ -1,0 +1,1 @@
+Exclúyase a don Claudio Enrique Vallejos Burgos, R.U.N. Nº 6.114.263-0, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 891, de 2004, del Ministerio de Justicia .
