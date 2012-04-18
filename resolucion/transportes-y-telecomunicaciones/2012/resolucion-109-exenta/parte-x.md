@@ -1,0 +1,2 @@
+1°.- Apruébense los planes y programas de estudios de la Escuela de Conductores Profesionales denominada "Sociedad de Capacitación Escuela Profesional de Conductores Gran Vía Limitada", correspondientes a los cursos conducentes a la obtención de licencia profesional clases A2, A3, A4 y A5.
+2º.- Incorpórense los planes y programas aprobados al registro que para estos efectos llevará esta Secretaría Regional Ministerial.
