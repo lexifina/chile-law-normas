@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Julio Dittborn Cordua, Ministro de Hacienda (S).- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.- Luis Mayol Bouchon, Ministro de Agricultura.
+Lo que transcribo a Us. para su conocimiento.- Ignacio Larraín Arroyo, Embajador, Director General Administrativo.
