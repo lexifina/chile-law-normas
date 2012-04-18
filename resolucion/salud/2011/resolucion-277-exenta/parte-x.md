@@ -2107,14 +2107,14 @@ Esta prestación incluye visita del/la profesional universitario/a, supervisión
 29.2 PRESTACIONES DE NUTRICIONISTAS (Grupo 26, Subgrupo 02)
 a) Atención Integral de Nutricionistas (código 26-02-001)
 a.1 Es la atención otorgada a un beneficiario por un profesional nutricionista en su consulta privada o en un local destinado para estos efectos de un establecimiento asistencial privado (hospital, clínica o centro de salud), debiendo cumplir con los requisitos establecidos en la Resolución Exenta que regula el procedimiento de suscripción de convenios para la Modalidad Libre Elección.
-a.2 La atención integral de nutricionista, será indicada por médico tratante especialista en medicina interna o nutrición mediante prescripción médica. Las atenciones están destinadas a pacientes entre 15 y 35 años, con riesgo cardiovascular modificable con dieta, que presenten obesidad o sobrepeso según criterios de Indice de Masa Corporal (I.M.C.) y con valores de glicemia > 110 mg/dl (diabetes mellitus tipo II o pre-diabetes).
+a.2 La atención integral de nutricionista, será indicada por médico tratante mediante prescripción médica. Las atenciones están destinadas a pacientes entre 6 y 35 años, con riesgo cardiovascular modificable con dieta, que presenten obesidad o sobrepeso según criterios de Índice de Masa Corporal (I.M.C.) y según la edad con valores de glicemia > 110 mg/dl (diabetes mellitus tipo II o pre-diabetes).
 a.3 Requisitos técnico administrativos:
 Infraestructura:
 . Boxes de atención individual con lavamanos y
 muebles.
 . Equipos e instrumentos necesarios para realizar la
 calificación nutricional.
-a.4 Por el carácter integral de la atención de nutricionista, se entiende que la prestación incluye en su valor una evaluación al inicio, cuatro controles y una evaluación al término.
+a.4 Por el carácter integral de la atención de nutricionista, se entiende que la prestación incluye en su valor una evaluación al inicio, dos controles y una evaluación al término.
 . Evaluación de nutricionista (duración mínima 45
 minutos):
 - Anamnesis; nutricional y clínica.
