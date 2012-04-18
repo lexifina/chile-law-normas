@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Libre Comercio entre la República de Chile y Malasia, adoptado en Yokohama, Japón, el 13 de noviembre de 2010; cúmplase y publíquese en la forma establecida en la ley 18.158.
