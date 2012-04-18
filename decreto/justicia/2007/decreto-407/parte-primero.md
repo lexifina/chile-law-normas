@@ -20,11 +20,10 @@ IV.- CUARTA REGION:
 a) CENTRO PARA LA INTERNACION EN REGIMEN CERRADO: en el inmueble ubicado en Avenida Eduardo Sepúlveda Whittle Nº 4498, comuna de La Serena.
 b) CENTRO PARA LA INTERNACION EN REGIMEN SEMICERRADO: en el inmueble ubicado en calle Balmaceda Nº 319, comuna de La Serena.
 c) CENTRO DE INTERNACION PROVISORIA: en el inmueble ubicado en Avenida Eduardo Sepúlveda Whittle Nº 4498, comuna de La Serena.
-V.- QUINTA REGION:
-a) CENTRO PARA LA INTERNACION EN REGIMEN CERRADO: en el inmueble ubicado en Camino San Alfonso Nº 1000, Sector Camino Lliu Lliu, comuna de Limache.
-b) CENTRO PARA LA INTERNACION EN REGIMEN SEMICERRADO: los que se ubicarán en los siguientes domicilios. LIMACHE: Camino San Alfonso Nº 1000, Sector Camino Lliu Lliu, comuna de Limache.
-VALPARAISO: Calle Guacolda Nº 213, Cerro Lecheros, comuna de Valparaíso.
-c) CENTRO DE INTERNACION PROVISORIA: en el inmueble ubicado en Camino San Alfonso Nº 1000, Sector Camino Lliu Lliu, comuna de Limache.
+V.- Quinta Región
+a) Centro para la Internación en Régimen Cerrado: En el inmueble ubicado en Camino San Alfonso Nº 1000, Sector Camino Lliu Lliu, comuna de Limache.
+b) Centro para la Internación en Régimen Semicerrado: En el inmueble ubicado en Camino San Alfonso Nº 1000, Sector Camino Lliu Lliu, comuna de Limache.
+c) Centro de Internación Provisoria: En el inmueble ubicado en Camino San Alfonso Nº 1000, Sector Camino Lliu Lliu, comuna de Limache
 VI.- SEXTA REGION:
 a) CENTRO PARA LA INTERNACION EN REGIMEN CERRADO: en el inmueble ubicado en Camino Lo Romero sin número, Sector La Soledad, comuna de Graneros.
 b) CENTRO DE INTERNACION PROVISORIA: en el inmueble ubicado en Camino Lo Romero sin número, Sector La Soledad, comuna de Graneros.
@@ -56,15 +55,19 @@ a) CENTRO PARA LA INTERNACION EN REGIMEN CERRADO: en el inmueble ubicado en Kil�
 b) CENTRO PARA LA INTERNACION EN REGIMEN SEMICERRADO: en el inmueble ubicado en Kilómetro 5 y ½ Sur, Sector Río de los Ciervos, comuna de Punta Arenas.
 c) CENTRO DE INTERNACION PROVISORIA: en el inmueble ubicado en Kilómetro 5 y ½ Sur, Sector Río de los Ciervos, comuna de Punta Arenas.
 XIII.- REGION METROPOLITANA
-a) CENTROS PARA LA INTERNACION EN REGIMEN CERRADO: los que se ubicarán en los siguientes domicilios: SANTIAGO: calle San Francisco Nº 1152, comuna de Santiago.
-SAN JOAQUIN: calle Canadá Nº 5359, comuna de San Joaquín.
-SAN BERNARDO: calle San Francisco Nº 16361, comuna de San Bernardo.
-b) CENTROS PARA LA INTERNACION EN REGIMEN SEMICERRADO: los que se ubicarán en los siguientes domicilios:
-SANTIAGO: calle Santa Rosa Nº 1189, comuna de Santiago.
-LA CISTERNA: calle Goycolea Nº 144, comuna de La Cisterna.
-PUDAHUEL: calle El Cobre Nº 8605, comuna de Pudahuel.
-CALERA DE TANGO: Camino Santa Inés sin número, comuna de Calera de Tango.
-c) CENTROS DE INTERNACION PROVISORIA: los que se ubicarán en los siguientes domicilios:
-SANTIAGO: calle San Francisco Nº 1152, comuna de Santiago.
-SAN JOAQUIN: calle Canadá Nº 5359, comuna de San Joaquín.
-SAN BERNARDO: calle San Francisco Nº 16361, comuna de San Bernardo.
+a) Centros para la Internación en Régimen Cerrado: Los que se ubicarán en los siguientes domicilios:
+Santiago: Calle San Francisco Nº 1152, comuna de Santiago.
+San Joaquín: Calle Canadá Nº 5359, comuna de San Joaquín.
+San Bernardo: Calle San Francisco Nº 16361, comuna de San Bernardo.
+Til Til: Camino Quilapilún s/n, comuna de Til Til.
+b) Centros para la Internación en Régimen Semicerrado: Los que se ubicarán en los siguientes domicilios:
+Santiago: Calle Santa Rosa Nº 1189, comuna de Santiago.
+La Cisterna: Calle Goycolea Nº 144, comuna de La Cisterna.
+Pudahuel: Calle El Cobre Nº 8605, comuna de Pudahuel.
+Calera de Tango: Camino Santa Inés sin número, comuna de Calera de Tango.
+Ñuñoa: Avenida Grecia Nº 2298, comuna de Ñuñoa.
+c) Centros de Internación Provisoria: Los que se ubicarán en los siguientes domicilios:
+Santiago: Calle San Francisco Nº 1152, comuna de Santiago.
+San Joaquín: Calle Canadá Nº 5359, comuna de San Joaquín.
+San Bernardo: Calle San Francisco Nº 16361, comuna de San Bernardo.
+Til Til: Camino Quilapilún s/n, comuna de Til Til.
