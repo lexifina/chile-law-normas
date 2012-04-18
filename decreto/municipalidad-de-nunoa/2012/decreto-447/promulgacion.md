@@ -1,0 +1,1 @@
+Regístrese en Secretaría Municipal y publíquese por el departamento de comunicaciones en el Periódico Comunal "El Ñuñoíno" y en el Portal de la Municipalidad. Cúmplase y hecho, archívese.- Pedro Sabat Pietracaprina, Alcalde.- Gonzalo Zúñiga Hortuvia, Secretario Municipal (S).
