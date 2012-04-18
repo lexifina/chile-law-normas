@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN N° 277 EXENTA , DE 2011, QUE APROBÓ LAS NORMAS TÉCNICO ADMINISTRATIVAS PARA LA APLICACIÓN DEL ARANCEL DEL RÉGIMEN DE PRESTACIONES DE SALUD DEL LIBRO II DFL N° 1, DE 2005, DEL MINISTERIO DE SALUD EN MODALIDAD DE LIBRE ELECCIÓN
+Núm. 194 exenta.- Santiago, 5 de abril de 2012.- Visto: Lo establecido en el artículo 4° y 7° del Libro I, y en los artículos 142 y 143 del Libro II, todos del DFL N° 01 de 2005, del Ministerio de Salud y lo dispuesto en la resolución exenta N° 176/99 y sus modificaciones posteriores, de los Ministerios de Salud y de Hacienda, que aprobó el Arancel del Régimen de Prestaciones de Salud, dicto la siguiente:
+Resolución:
