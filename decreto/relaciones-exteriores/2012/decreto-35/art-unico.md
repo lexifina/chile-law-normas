@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Extradición entre los Estados Parte del Mercosur y la República de Bolivia y la República de Chile, suscrito en Río de Janeiro, República Federativa del Brasil, el 10 de diciembre de 1998; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
