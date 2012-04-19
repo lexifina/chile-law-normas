@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones en la Región de Valparaíso para la adquisición de los lotes A y B, terrenos ubicados en la comuna de La Ligua, destinados a la ejecución del Proyecto de Pavimentación calle Papudo, de la comuna de La Ligua, Programa de Vialidad Intermedia, Convenio Regional de Valparaíso, FNDR-Serviu, según se grafica en Plano DRS-P, sobre Planta de Expropiación, Proyecto de Pavimentación calle Papudo, comuna de La Ligua, de octubre de 2010, presentado por Serviu V Región.
+Superficie aproximada inmuebles a expropiar: 9.881 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Petorca, si lo hubiere.
