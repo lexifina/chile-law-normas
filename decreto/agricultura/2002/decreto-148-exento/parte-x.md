@@ -37,8 +37,7 @@ e) Análisis Indexaje Biológico 0,526
 Frutales menores (frutillas)
 f) Análisis Indexaje Biológico 0,526
 Herbáceos
-g) Análisis Indexaje Biológico 1,332
-Frutales Leñosos
+g) ELIMINADO.
 h) Análisis Indexaje Biológico
 Semillas cítrico:
 * Análisis Citrus Tristeza Virus-CTV 2,275
