@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo La Matriz", que podrá usar también el nombre de "O.N.G. La Matriz", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 1.195/2011, con fecha 21 de enero de 2011, en la Notaría de Valparaíso, de don Luis Enrique Fischer Yávar, y las escrituras públicas de fechas 25 de mayo y 9 de septiembre, ambas de 2011, otorgadas ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
