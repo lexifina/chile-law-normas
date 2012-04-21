@@ -1,1 +1,0 @@
-Vigésimo primero: Déjase sin efecto las resoluciones exentas Nºs. 306, de 2008 , y 2.310, de 2010 , ambas de esta Subsecretaría, y cualquier otro acto de delegación de facultades que se contraponga al presente.
