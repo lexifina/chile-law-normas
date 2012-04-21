@@ -1,0 +1,3 @@
+PONE TÉRMINO Y ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD AYSÉN
+Núm. 144 exento.- Santiago, 12 de abril de 2012.- Vistos: El ordinario Nº 420 del 09.03.2012 del Servicio de Salud Ñuble; el decreto exento Nº 365 de 2011, del Ministerio de Salud ; lo dispuesto en el artículo 81º del DFL 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; lo señalado en el Nº 22 del artículo 1º del DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nº 10 de la Constitución Política de la República de Chile,
+Decreto:
