@@ -1,0 +1,2 @@
+1.- Autorízase la ampliación del plazo para desarrollar actividades en Chile de la entidad extranjera denominada "National Outdoor Leadership School", conocida también con la sigla "NOLS", la que fue autorizada para desarrollar actividades en Chile mediante decreto supremo de Justicia Nº 725, de 4 de junio de 1992 , por término indefinido.
+2.- Tómese conocimiento del nuevo domicilio de la mandataria de la entidad en Chile, doña Rachel Howe Price, el que en lo sucesivo estará ubicado en Santiago, calle El Regidor Nº 66, piso 10, comuna de Las Condes.
