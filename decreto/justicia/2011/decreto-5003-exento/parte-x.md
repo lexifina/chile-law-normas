@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo de Jefes y Oficiales en Retiro de la Policía de Investigaciones de Chile, Aconcagua", con domicilio en la provincia de Los Andes, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de octubre de 2009, 14 de diciembre de 2010 y 9 de mayo de 2011, otorgadas ante la Notario Público de Los Andes, doña Marta Rivas Schulz.
