@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y la Organización Europea para la Investigación Astronómica en el Hemisferio Austral (ESO) relativo a la Instalación del European Extremely Large Telescope, suscrito en Santiago con fecha 13 de octubre de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
