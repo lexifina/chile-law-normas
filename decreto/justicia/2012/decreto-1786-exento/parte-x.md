@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Estudios Aplicados Sustenta", que podrá usar también el nombre de "ONG Sustenta", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 94, con fecha 28 de octubre de 2011, en la Notaría de Valparaíso, de don Alejandro Sepúlveda Valenzuela.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
