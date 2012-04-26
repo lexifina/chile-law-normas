@@ -1,0 +1,1 @@
+2.- Derógase la Ordenanza de Ferias Libres de la Comuna de Maipú, aprobada mediante el decreto alcaldicio 703, de 25 de marzo de 1999, y toda modificación posterior que se encuentre vigente al momento de la dictación del presente decreto.
