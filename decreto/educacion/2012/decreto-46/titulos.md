@@ -1,0 +1,1 @@
+Artículo primero: Reglaméntase la Asignación Presupuestaria denominada "Programa de Alianzas para el mejoramiento de la calidad de la Educación y Fomento de la Participación", de conformidad a las disposiciones siguientes:
