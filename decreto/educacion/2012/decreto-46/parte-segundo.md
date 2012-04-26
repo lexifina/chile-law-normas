@@ -1,0 +1,1 @@
+Artículo segundo: El Programa de Alianzas para el Mejoramiento de la Calidad de la Educación y Fomento de la Participación se ejecutará conforme a la partida 09, capítulo 01, programa 03, subtítulo 24, ítem 03, asignación 620 de la Ley Nº 20.557 de Presupuestos del Sector Público para el año 2012.
