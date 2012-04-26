@@ -1,0 +1,8 @@
+APRUEBA ORDENANZA LOCAL DE FERIAS LIBRES
+Maipú, 8 de marzo de 2012.- Con esta fecha se decreta lo que sigue:
+Núm. 1.611.- Vistos: El Acuerdo Nº 2.135 del H. Concejo Municipal de Maipú, tomado en sesión ordinaria Nº 858, celebrada el día 27 de enero de 2012; el informe Nº 11 de 19 de enero de 2012 de la Dirección de Asesoría Jurídica; el decreto alcaldicio Nº 6.539 de 3 de diciembre de 2007 que designa al señor Secretario Municipal; la sentencia de proclamación del señor Alcalde, del 25 de noviembre de 2008, dictada por el Primer Tribunal Electoral de la Región Metropolitana, y en virtud de las facultades conferidas en el artículo número 63° del DFL 1 de 2006, del Ministerio del Interior, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, y
+Considerando:
+1.- Que, mediante el decreto alcaldicio 703 de 25 de marzo de 1999, se aprobó la última ordenanza que regula el comercio en las ferias libres de la comuna y cuya última modificación introducida por el decreto alcaldicio 5.265 de 10 de septiembre de 2004, resulta insuficiente para que el Municipio cumpla adecuadamente con su rol fiscalizador de la actividad;
+2.- Que, distintas unidades municipales competentes han procedido a la elaboración de un nuevo proyecto de ordenanza en coordinación y apoyo con comerciantes del rubro;
+3.- Que, mediante el acuerdo Nº 2.135 del H. Concejo Municipal de Maipú, tomado en sesión ordinaria Nº 858, celebrada el día 27 de enero de 2012, se resolvió aprobar una nueva ordenanza local de Ferias Libres de la comuna de Maipú,
+Decreto:
