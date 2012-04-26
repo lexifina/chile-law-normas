@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 1 de diciembre de 2011, la renuncia voluntaria presentada por don Sergio Pablo Núñez Barruel, cédula de identidad Nº 9.261.524-3, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la IX Región, grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que don Sergio Pablo Núñez Barruel no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
