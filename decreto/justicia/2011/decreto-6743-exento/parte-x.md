@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Integral Motus", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de junio y 21 de septiembre, ambas de 2011, otorgadas ante los Notarios Públicos de Santiago, don Camilo Valenzuela Riveros, la primera y de Puerto Montt, doña Viviana Nicole Segura Donoso, suplente de la titular doña Carmen Raquel Ojeda Cáceres, la segunda.
