@@ -1,0 +1,4 @@
+INICIA ESTUDIO PARA EXPROPIACIÓN DE INMUEBLE QUE INDICA
+Calle Larga, 23 de marzo de 2012- Con esta fecha se dictó el siguiente decreto alcaldicio:
+Núm. 302.- Vistos: Ordinario 1940 de MOP Dirección de Vialidad Quinta; decreto 897 de la Dirección de MOP Vialidad Quinta Región; ordinario 185 de Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso; oficio 33 del Alcalde de la Ilustre Municipalidad de Calle Larga; oficio 66 del Alcalde de la Ilustre Municipalidad de Calle Larga; ordenanza de Plan Regulador Intercomunal del Valle de Auco; DL Nº2.186 de 1978, que aprueba Ley Orgánica de procedimiento de expropiaciones; facultades que confiere el DFL Nº 458, art. 33 de la Ley 18.695/88 Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado y sistematizado fue fijado por el DFL N° 1 del Ministerio del Interior; acuerdo de Concejo sesión ordinaria Nº9 de 2012, acta número 009;
+Decreto:

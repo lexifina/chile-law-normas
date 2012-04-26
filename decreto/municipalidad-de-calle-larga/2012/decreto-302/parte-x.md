@@ -1,0 +1,4 @@
+1.- Iníciese un estudio para la expropiación del siguiente inmueble: "Hijuela Tercera", ubicado en la comuna de Calle Larga, calle Alcalde Ramón Meneses, ubicado en el Dm. 3070 de la Ruta 57 CH Lado Derecho, rol de avalúo fiscal 17-136, inscrito a fojas 704 vta. Nº 1.004 del Registro de Propiedad del Conservador de Bienes Raíces de Los Andes del año 2006;
+2.- El objetivo del estudio será determinar con precisión la descripción y superficie de la propiedad, uso, emplazamiento y entorno, características constructivas, condiciones de habitabilidad y urbanización, valorización comercial y todo otro antecedente de relevancia para eventual expropiación que le pudiere afectar. El plazo para desarrollar el estudio será de noventa días contados desde la fecha de la total tramitación del presente decreto.
+3.- La Unidad Técnica responsable del estudio será el Secplac.
+4.- Publíquese un extracto de la presente resolución alcaldicia en el Diario Oficial.-
