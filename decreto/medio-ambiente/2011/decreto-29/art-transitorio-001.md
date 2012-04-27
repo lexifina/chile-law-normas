@@ -1,0 +1,1 @@
+Artículo 1º transitorio.- Los miembros del Comité de Clasificación que se encuentren en ejercicio de sus funciones a la entrada en vigencia de este reglamento, se mantendrán en sus cargos hasta el cese de sus respectivos períodos.
