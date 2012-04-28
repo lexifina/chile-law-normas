@@ -1,0 +1,1 @@
+Artículo 1° Transitorio.- La Mesa Técnica a que se refiere el artículo 14 del presente reglamento, estará integrada, además, por un representante del Ministerio del Medio Ambiente, en tanto no entre en funcionamiento el Servicio de Biodiversidad y Áreas Protegidas a que se refiere el artículo 8° Transitorio de la ley N° 20.417.
