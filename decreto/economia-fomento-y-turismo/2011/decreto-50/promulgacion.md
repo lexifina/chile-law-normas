@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- José Antonio Galilea Vidaurre, Ministro de Agricultura.- Catalina Parot Donoso, Ministra de Bienes Nacionales.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Tomás Flores Jaña, Subsecretario de Economía y Empresas de Menor Tamaño.
