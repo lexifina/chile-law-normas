@@ -1,0 +1,1 @@
+Artículo único: Fíjase, para el año 2012, el arancel de cobro de las copias de los certificados auténticos de calificación cinematográfica en $5.500.- (cinco mil quinientos pesos) por copia de certificado de película y $2.500.- (dos mil quinientos pesos) por copia de certificado correspondiente a sinopsis.
