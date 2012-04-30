@@ -1,0 +1,3 @@
+1. Actualízanse los montos anuales de subsidio por vehículo contenidos en el Resuelvo 1º de la resolución exenta Nº 2.656 de 2011, del Ministerio de Transportes y Telecomunicaciones , de acuerdo a lo siguiente:
+/a Para efectos de aplicación de la fórmula de cálculo, el Reglamento establece que se considerarán viajes urbanos y rurales menores a 50 kms.
+/b El monto de Subsidio Anual para los Servicios Urbanos no podrá ser menor a $404.496, que es el monto de subsidio a entregar en las zonas sin información de demanda urbana. El monto de Subsidio Anual para los Servicios Rurales no podrá ser menor a $263.532, que es el monto de subsidio a entregar en las zonas sin información de demanda rural.
