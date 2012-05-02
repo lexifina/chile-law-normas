@@ -1,0 +1,1 @@
+"Art. único. Se autoriza al Presidente de la República para que exonere de toda responsabilidad a los ministros tesoreros D. Ramon Vargas y D. Nicolas Marzan y a sus fiadores, siempre que no se puedan fenecer las cuentas de su administracion en el termino perentorio de un año."
