@@ -1,0 +1,1 @@
+1.- Declárese desierto, por falta de postulantes idóneos el concurso para proveer un cargo de Jefe de Departamento, grado 4° EUR para la Comisión Nacional de Riego, con desempeño en la ciudad de Santiago, cuya convocatoria se publicó en el Diario Oficial del 15 de enero de 2012.
