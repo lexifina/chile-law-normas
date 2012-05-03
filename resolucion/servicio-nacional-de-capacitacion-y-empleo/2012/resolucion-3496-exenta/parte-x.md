@@ -1,0 +1,5 @@
+1.- Acógese el recurso de reposición de fecha 5 de abril de 2012, interpuesto por el "Centro Capacitador de Comunicación y Expresión C "&" E Limitada" (Capacitadora C "&" E Ltda.), RUT Nº 76.348.120-4, en contra de la resolución exenta Nº 2.880, de fecha 23 de marzo de 2012, de esta Dirección Nacional, que puso término a su autorización para funcionar como Organismo Técnico de Capacitación, por dejar de cumplir con el requisito establecido en el numeral segundo del artículo 21 de la ley 19.518, en virtud de lo expuesto en los considerandos 2º al 4º de la presente resolución.
+2.- Restablécese su inscripción en el Registro Nacional de Organismos Técnicos de Capacitación, regulado por este Servicio Nacional, bajo el mismo registro.
+3.- En cuanto al recurso de revisión deducido y a la suspensión de la medida, que dan cuenta el primer y segundo otrosí de la presentación de fecha 5 de abril de 2012, estese a lo resuelto precedentemente.
+4.- Notifíquese la presente resolución al representante legal de la recurrente, conforme a lo dispuesto en el artículo 46 de la ley N° 19.880.
+5.- Publíquese en el Diario Oficial, la presente resolución íntegramente.
