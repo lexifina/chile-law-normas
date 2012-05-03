@@ -1,0 +1,4 @@
+FIJA MONTO DE COMPENSACIÓN COMUNA DE ISLA DE PASCUA, COMUNAS CON FLUJO SIGNIFICATIVO DE POBLACIÓN FLOTANTE POR RAZONES DE TURISMO, COEFICIENTES DE DISTRIBUCIÓN Y MONTOS DE COMPENSACIÓN ANUAL DEL FONDO COMÚN MUNICIPAL PARA EL PERÍODO 1º DE ENERO DE 2012 - 31 DE DICIEMBRE DE 2012
+Santiago, 28 de diciembre de 2011.- Hoy se decretó lo que sigue:
+Núm. 1.519.- Visto: Lo dispuesto en el artículo 38 del decreto ley Nº 3.063, de 1979, modificado por el artículo 1° de la ley Nº 20.237; el decreto supremo Nº 1.293, de 2007, del Ministerio del Interior, sobre Reglamento para la aplicación del artículo 38 del decreto ley Nº 3.063, de 1979 ; el decreto supremo Nº 888, de fecha 3 de noviembre de 2010, del Ministerio del Interior, y las facultades que me confiere el artículo 32, Nº 6 de la Constitución Política de la República.
+Decreto:
