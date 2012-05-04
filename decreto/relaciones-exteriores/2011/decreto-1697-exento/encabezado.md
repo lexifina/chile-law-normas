@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACIÓN EN HORAS INHÁBILES Y DÍAS QUE INDICA DE VEHÍCULOS DE LA DIRECCIÓN NACIONAL DE FRONTERAS Y LÍMITES DEL ESTADO
+Núm. 1.697 exento.- Santiago, 22 de diciembre de 2011.- Vistos: El memorándum ord. N° 169 de 14 de diciembre de 2011 del Director de Límites; lo dispuesto en el decreto ley N° 799 de 1974, del Ministerio del Interior, que regula uso y circulación de vehículos estatales; el oficio circular N° 35.593 de 1995, y la resolución N° 1.600 de 2008, de la Contraloría General de la República, y
+Considerando: Que atendidas las exigencias propias de la naturaleza de las funciones que debe desarrollar en terreno la Dirección Nacional de Fronteras y Límites del Estado de conformidad con su Estatuto Orgánico, muchas de las cuales se extienden habitualmente a días y horas inhábiles, y motivos de seguridad y libre desplazamiento en el ejercicio de dichas funciones,
+Decreto:
