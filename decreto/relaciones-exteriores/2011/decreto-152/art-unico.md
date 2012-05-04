@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Aplicación del Convenio Multilateral Iberoamericano de Seguridad Social, adoptado en Lisboa, Portugal, el 11 de septiembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
