@@ -1,0 +1,3 @@
+1.- Apruébanse las reformas que ha acordado introducir a sus estatutos la entidad denominada "Fundación Desafío", con domicilio en la provincia de Concepción, Octava Región del Biobío, y personalidad jurídica concedida por decreto exento Nº2.096, de 6 de junio de 2008 , en los términos que da testimonio la escritura pública de fecha 30 de mayo de 2011, otorgada ante el Notario Público de Santiago, don Jaime Morandé Orrego.
+2.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, la entidad en lo sucesivo se denominará "Fundación Desafío de Humanidad".
+3.- Declárese que de conformidad a las reformas aprobadas por el presente decreto, el domicilio de la entidad será la provincia de Santiago, Región Metropolitana de Santiago.
