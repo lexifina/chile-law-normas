@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Ministerio de Evangelización Radial y Televisiva", que podrá usar también el nombre de "O.N.G. Meryt", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº88, con fecha 7 de septiembre de 2009, en la Notaría de Antofagasta, de don José Luis Ayala Manríquez.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
