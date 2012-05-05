@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 3 de abril de 2012, como Ministro de Energía, a don Jorge Alberto Bunster Betteley (RUT Nº 6.066.143-K), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
