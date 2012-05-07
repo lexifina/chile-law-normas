@@ -49,15 +49,39 @@ b. Animales con destino a mataderos o CFA con inspección veterinaria del Servic
 c. Animales menores de 12 meses, siempre que cumplan con los requisitos:
 i. Predio se encuentre aplicando medidas de
 mitigación.
-ii. A los animales se les haya efectuado una prueba
-tuberculínica cervical simple (PCS), con
-resultado negativo, efectuado dentro de los
-últimos 30 días previos al ingreso.
+ii. A los animales se les haya efectuado una
+prueba tuberculínica cervical simple
+(PCS), con resultado negativo, efectuado
+dentro de los últimos 30 días previos
+al ingreso.
 iii. El resultado se haya informado al SAG
 previamente a la autorización.
-iv. En caso de animales menores de 6 semanas no será
-exigible la prueba tuberculínica, manteniéndose
+iv. En caso de animales menores de 6
+semanas no será exigible la prueba
+tuberculínica, manteniéndose
 la obligatoriedad del DIIO.
+d. Animales de la zona de control destinados a ferias de ganado debidamente autorizadas para efectuar remate de animales con destino a matadero, debiendo cumplir con los siguientes requisitos:
+i. Los animales deben provenir directamente de un
+predio.
+ii. Si el predio está clasificado como infectado
+debe estar aplicando medidas sanitarias
+de mitigación de riesgo de transmisión
+de la tuberculosis, especificado en el
+respectivo plan de saneamiento.
+iii. Los animales cuenten con una prueba
+tuberculínica negativa efectuada
+dentro de los últimos 90 días
+previo a la salida y se encuentre
+informada al SAG.
+iv. Estar identificados con DIIO e
+ingresados en SIPECweb.
+v. El formulario de movimiento animal
+debe ser autorizado por el SAG, el cual
+deberá indicar que los animales se
+rematarán en una feria autorizada
+especialmente para este fin y que
+concluido éste, estos animales tendrán
+como único destino matadero.
 6. Facúltese a las Direcciones Regionales del Servicio para notificar a los propietarios o tenedores de los animales que se encuentren dentro de las zonas de Control Obligatorio, las medidas sanitarias que regula la presente resolución, su forma de implementación en la oportunidad o eficiencias necesarias, los plazos para su cumplimiento y el medio de notificación. El costo de la aplicación de las medidas sanitarias será de cargo de los afectados.
 7. Serán declarados animales enfermos de tuberculosis bovina aquellos que sean reactores a las pruebas tuberculínicas aplicadas bajo los procedimientos oficiales o en los cuales se haya aislado o se haya detectado presencia de Mycobacterium bovis, y por consiguiente el predio será considerado como infectado.
 8. Todo animal que resulte reactor a las pruebas diagnósticas oficiales de campo, deberá enviarse en el plazo que determine el Servicio a matadero o centro de faenamiento de autoconsumo que cuente con inspección médico veterinaria del Servicio, o a un predio lazareto.
@@ -121,18 +145,72 @@ en pruebas tuberculínicas o cultivos, que los
 predios se encuentran infectados por
 Mycobacterium bovis.
 12.2 Todo animal sospechoso de tener tuberculosis
-de un predio cuarentenado, que el propietario
-o tenedor requiera eliminar del predio, deberá
-ser enviado a un matadero o CFA que cuente con
-inspección SAG o a un predio lazareto.
+en un predio cuarentenado, que el
+propietario o tenedor requiera eliminar
+del predio, deberá ser previamente autorizado
+por el Servicio para ser enviado a un
+matadero o CFA que cuente con inspección
+SAG, a un predio lazareto o a una feria
+especialmente autorizada para remates con
+destino a matadero. Excepcionalmente, se
+podrá autorizar el envío a un predio
+engordero terminal ubicado en la
+zona de control, las vaquillas y
+novillos negativos.
 12.3 El Servicio podrá autorizar un movimiento
-distinto a ser enviado a matadero, de animales
-menores de 12 meses provenientes de predios
-cuarentenados, cuando éstos hayan aplicado
-medidas sanitarias para la mitigación del
-riesgo de transmisión de la tuberculosis,
-especificado
-en el respectivo plan de saneamiento.
+distinto a ser enviado a matadero en las
+siguientes situaciones:
+a. Salida de animales menores de 12
+meses provenientes de predios
+cuarentenados, cuando éstos hayan
+aplicado medidas sanitarias de
+mitigación de riesgo de transmisión
+de la tuberculosis, especificado
+en el respectivo plan de saneamiento
+y los animales cuenten con una prueba
+tuberculínica anocaudal o cervical
+simple con resultado negativo, según
+corresponda, efectuadas dentro de
+los 30 o 90 días previos a la salida,
+respectivamente. Estas condiciones
+podrán ser modificadas por un análisis
+de riesgo de alcance territorial.
+b. Salida de animales mayores de 12 meses
+de las categorías vaquillas o novillos
+provenientes de predios cuarentenados,
+con destino a un predio engordero
+terminal ubicado en la zona de
+control, cuando los predios de origen
+se encuentren aplicando medidas
+sanitarias de mitigación de riesgo
+de transmisión de la tuberculosis,
+especificado en el respectivo plan de
+saneamiento y los animales cuenten
+con una prueba tuberculínica negativa
+efectuada dentro de los 30 días
+previos a la salida.
+c. Salida de vaquillas negativas de
+un predio cuarentenado a predios
+altamente infectados ubicados en
+la zona de control o de erradicación,
+cuando los predios de origen y
+destino se encuentren ejecutando
+un plan de saneamiento aprobado
+por el SAG.
+d. Salida de animales mayores de
+12 meses con destino a las ferias
+especialmente autorizadas para
+rematar animales de la zona de
+control o de predios cuarentenados,
+cuando los predios cuarentenados de
+origen, se encuentren aplicando
+medidas sanitarias de mitigación de
+riesgo de transmisión de la
+tuberculosis, especificado en el
+respectivo plan de saneamiento y los
+animales cuenten con una prueba
+tuberculínica negativa efectuada dentro
+de los 90 días previos a la salida
 12.4 Se levantará mediante una resolución emitida
 por la Dirección Regional, cuando el predio
 haya cumplido lo siguiente:
@@ -218,6 +296,47 @@ colocar en el formulario de movimiento animal
 (FMA) el timbre o etiqueta de color rojo con
 la leyenda: "Sólo con destino a matadero o CFA
 con inspección SAG.
+15.4 El Servicio podrá autorizar a las ferias de
+ganado para incluir en remates de rutina,
+la transacción de animales provenientes de
+la zona de control o de predios cuarentenados
+de la zona de erradicación, para lo cual
+deberán cumplir con lo siguiente:
+a. Solicitar al SAG una autorización por
+resolución que le permita incluir en sus
+remates animales provenientes de la
+zona de control o de predios
+cuarentenados.
+b. Entregar dentro del día hábil siguiente
+al sector SAG correspondiente, los
+FMA que respalden la transacción de
+animales provenientes de la zona de control
+o de predios cuarentenados rematados,
+con destino a matadero.
+c. Impedir el ingreso de todos los animales
+de la zona de control o de predios
+cuarentenados que no vengan con la
+autorización explícita del SAG para
+ser rematados con destino a matadero.
+d. Implementar medidas que garanticen
+que los animales provenientes de la
+zona de control o de predios
+cuarentenados, se mantendrán y
+circularán a más de 2 metros de
+los animales de la zona de erradicación
+o en instalaciones con paredes de
+superficies continuas que
+impidan el contacto con animales
+de la zona de erradicación.
+e. Al término de cada remate, las ferias
+deberán garantizar una efectiva
+limpieza e incorporar la aplicación
+de productos específicamente
+mycobactericidas en el proceso de
+desinfección del recinto.
+f. Lavar todos los medios de
+transporte de animales y desinfectar
+con productos mycobactericidas.
 16. Los mataderos o CFA tendrán las siguientes obligaciones:
 16.1 Proporcionar al Servicio, cuando lo requiera,
 los antecedentes en que conste la procedencia
@@ -230,7 +349,88 @@ entrega será diaria en el caso de los mataderos
 con equipos de inspección SAG y semanal en las
 oficinas del Servicio en los restantes casos.
 17. Los recintos de exposiciones, de exhibiciones o de muestras ganaderas deberán solicitar el certificado de predio libre de tuberculosis bovina o un certificado extendido por un MVA que señale que los animales que concurren al evento han sido tuberculinizados con resultado negativo, dentro de los 30 días previos al ingreso.
-18. Los recintos de rodeo de la zona I no podrán permitir la entrada de animales que hayan permanecido en predios infectados o cuarentenados. No obstante lo anterior, podrán concurrir animales de un predio infectado o cuarentenado, siempre que se trate de un único predio de origen y regresen posteriormente al mismo predio.
+18. Respecto de los eventos de rodeo, se deberán cumplir las siguientes obligaciones:
+18.1 Los recintos de rodeo deberán estar
+inscritos en el Registro Único
+Pecuario (RUP),
+18.2 Los recintos de rodeo deberán informar
+en su solicitud de autorización, el
+detalle del o los predios que aportarán
+animales, indicando aquellos que
+pertenecen a la zona de I de
+erradicación.
+18.3 Los recintos de rodeo de la zona I
+de erradicación no podrán permitir
+la entrada de animales que hayan
+permanecido en predios infectados o
+cuarentenados. No obstante lo
+anterior, podrán concurrir animales
+de un predio infectado o cuarentenado,
+siempre que se trate de un único
+predio de origen y regresen
+posteriormente al mismo predio.
+18.4 Los propietarios de un predio
+ubicado en la Zona I de
+erradicación que deseen movilizar
+animales para participar en
+actividades de rodeo ubicado en la
+Zona II de control y cuyos
+bovinos requieren sean devueltos
+a su predio de origen, estarán
+obligados a cumplir con lo
+siguiente:
+a. En el día que se realicen
+las actividades de rodeo sólo
+podrán concurrir al recinto
+animales bovinos provenientes
+de predios ubicados en la
+zona I de erradicación.
+b. El predio de origen de los
+animales deberá estar efectuando
+regularmente al menos una prueba
+tuberculínica anual a
+todos los animales susceptibles.
+c. Los animales que concurran
+al rodeo deberán contar con una
+prueba tuberculínica con
+resultado negativo efectuada
+dentro de los 30 días
+anteriores a la fecha del
+movimiento.
+d. El predio de origen debe
+tener la totalidad de sus
+animales identificados
+con el Dispositivo de
+Identificación Individual
+Oficial (DIIO) y registrados
+en el Servicio.
+e. La salida del recinto de rodeo
+de los animales de regreso a
+su predio de origen
+deberá ser expresamente
+autorizada por el
+Servicio.
+f. El traslado de los animales
+se efectuará de acuerdo a lo
+establecido en el
+programa de trazabilidad
+animal.
+g. El movimiento de ida y
+regreso de los animales deberá
+quedar registrado en el
+SIPECweb, dentro de las 24
+horas de efectuado el traslado
+o en la mañana del primer día
+hábil siguiente.
+h. Una vez que los animales
+retornen al predio de origen,
+se deberán mantener segregados o
+en pre-cuarentena hasta que
+se efectúe una prueba
+tuberculínica entre los 55 a 65
+días de su llegada, y comunicar
+su resultado a la oficina del
+SAG de la jurisdicción del predio.
 19. Los remates de animales en predio y remates virtuales o electrónicos deberán cumplir con las siguientes obligaciones:
 19.1 Exigir, cuando corresponda, la documentación
 que acredite que los animales cuentan con:
@@ -258,9 +458,8 @@ animales.
 21. Establécese la compartimentación como herramienta para avanzar en el reconocimiento oficial de una condición sanitaria de libre de tuberculosis en una determinada subpoblación animal, para lo cual, el Servicio emitirá un Certificado Oficial que señale dicha condición.
 Un compartimento estará conformado por la totalidad de predios que abastecen una planta receptora de materias primas.
 Una planta lechera podrá adscribirse voluntariamente a utilizar la compartimentación, pero una vez inscrito, las actividades son obligatorias.
-La adscripción a trabajar bajo los criterios de compartimento se efectuará a través de un convenio de trabajo con el Servicio, firmado por el representante de la entidad y el Servicio, y tendrá que dar cumplimiento a lo siguiente:
-21.1 Firmar con el Servicio su adscripción al
-programa.
+La adscripción a trabajar bajo los criterios del instrumento de gestión sanitaria de compartimento se efectuará de acuerdo lo establece el numeral 3 letra a de la resolución Nº 8.309 de 2011 y además dar cumplimiento a lo siguiente:
+21.1 ELIMINADO.
 21.2 Definición del compartimento: El compartimento
 se establecerá en relación a la tuberculosis
 bovina.
@@ -356,3 +555,42 @@ del país.
 Todos los predios colindantes a predios lecheros deberán efectuar un diagnóstico anual de tuberculosis, en los términos establecidos por el Servicio, de acuerdo a las etapas mencionadas precedentemente.
 23. El Servicio fiscalizará las obligaciones contenidas en la presente resolución, pudiendo requerir, en caso necesario el auxilio de la fuerza pública para cumplir su cometido.
 24. Las infracciones a las normas de la presente resolución serán sancionadas de acuerdo a lo dispuesto en la ley Nº 18.755, ley Nº 19.162 y decreto con fuerza de ley RRA Nº 16, de 1963.
+25. Establécese el mecanismo de adscripción de las plantas lecheras al plan de control y erradicación de tuberculosis bovina, en los siguientes términos:
+25.1 La adscripción de las plantas
+lecheras al plan será en forma
+voluntaria, mediante una solicitud
+de adscripción que el Servicio
+aprobará por resolución una vez
+que se verifique el cumplimiento
+de los siguientes requisitos:
+a. Solicitud del representante
+legal de la planta lechera
+dirigida al Director Nacional,
+en la cual, la planta se
+compromete a que en un plazo
+máximo de 90 días de terminado
+el levantamiento de
+caracterización de los predios
+colindantes de sus proveedores,
+presentará la solicitud de
+establecer un compartimento
+para la gestión sanitaria.
+b. Adjuntar un CD con la nómina
+actualizada de sus proveedores
+indicando: nombre completo,
+RUT, nombre del predio, RUP,
+Nº Proveedor, Georreferenciación
+y condición sanitaria oficial
+de libre o no de tuberculosis.
+25.2 La condición de planta lechera adscrita
+al plan de control y erradicación de
+tuberculosis bovina le permitirá
+participar en los llamados
+a concurso para financiamiento
+de actividades de vigilancia y
+diagnóstico en los predios
+colindantes a sus proveedores
+de leche.
+25.3 La solicitud de adscripción
+tipo se encontrará disponible
+en www.sag.gob.cl.
