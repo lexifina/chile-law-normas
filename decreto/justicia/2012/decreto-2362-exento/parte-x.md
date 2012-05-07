@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cultural Guardianes del Patrimonio, de la Naturaleza y la Vida Animal" o "Corporación Cultural Panavian", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 11 de abril y 28 de octubre, ambas de 2011 y 5 de enero de 2012, otorgadas ante el Notario Público de Valparaíso, don Rafael Guillermo Tejeda Naranjo.
