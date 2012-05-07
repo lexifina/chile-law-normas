@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Andrés Fontaine Talavera, Ministro de Economía, Fomento y Turismo.- Andrés Allamand Zavala, Ministro de Defensa Nacional.- Claudio Alvarado Andrade, Ministro Secretario General de la Presidencia (S).- José Antonio Galilea Vidaurre, Ministro de Agricultura.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.
+Lo que transcribo, para su conocimento.- Saluda atentamente a Ud., Pablo Galilea Carrillo, Subsecretario de Pesca.
