@@ -1,0 +1,3 @@
+FIJA LISTA DE MERCANCÍAS EXCLUIDAS DEL REINTEGRO A EXPORTACIONES DE LA LEY Nº 18.480 Y SEÑALA VALORES DE LOS MONTOS MÁXIMOS EXPORTADOS PARA EL AÑO 2011
+Núm. 40.- Santiago, 5 de marzo de 2012.- Vistos: Lo dispuesto en el artículo 3º de la ley Nº 18.480; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
