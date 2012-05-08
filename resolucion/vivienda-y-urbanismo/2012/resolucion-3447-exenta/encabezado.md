@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIONES EXENTAS Nº 8.272, Nº 9.892, Nº 9.897, Nº 10.057, Nº 7.203, Nº 9.535, Nº 9.946, Nº 5.663, Nº 4.972, Nº 4.880, Nº 8.944, Nº 8.291, Nº 9.888, Nº 9.991, Nº 9.896, Nº 9.985, Nº 9.908, Nº 10.010, Nº 10.021, Nº 9.957, TODAS DE VIVIENDA Y URBANISMO, DEL AÑO 2011, QUE ASIGNAN DIRECTAMENTE SUBSIDIO DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, AÑO 2011, PARA LAS REGIONES QUE INDICA
+Santiago, 2 de mayo de 2012.- Hoy se resolvió lo que sigue:
+Núm. 3.447 exenta.- Visto:
+a) El DS Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) Las resoluciones exentas Nº 8.272, Nº 9.892, Nº 9.897 (V. y U.), del año 2011 que asignan directamente subsidio del Programa de Protección del Patrimonio Familiar, para la Región del Libertador General Bernardo O'Higgins;
+c) Las resoluciones exentas Nº 10.057, Nº 7.203, Nº 9.535, Nº 9.946 (V. y U.), del año 2011, que asignan directamente subsidios del Programa de Protección del Patrimonio Familiar, para la Región del Maule;
+d) Las resoluciones exentas Nº 5.663, Nº 4.972, Nº 4.880, Nº 8.944, Nº 8.291, Nº 9.888, Nº 9.991, Nº 9.896, Nº 9.985, Nº 9.908, Nº 10.010, Nº 10.021, Nº 9.957 (V. y U.), de 2011, que asignan directamente subsidio del Programa de Protección del Patrimonio Familiar, para la Región del Biobío;
+e) El oficio ordinario Nº 3.066, del Serviu Región del Biobío, de fecha 15 de febrero de 2012, que solicita establecer plazos en el proceso de atención a damnificados con viviendas de valor patrimonial que han sido beneficiados en la región, y
+Considerando: La necesidad de definir los plazos de las dos etapas de evaluación, como el plazo para inicio de obras, de aquellos proyectos de reparación de inmuebles que se emplazan en áreas declaradas por la Seremi de Vivienda y Urbanismo, como Zonas de Conservación Histórica o Zonas Típicas o Pintorescas, o se trate de Inmuebles de Conservación Histórica o Monumento Histórico, o Zonas Patrimoniales, dicto la siguiente
+Resolución:
