@@ -1,4 +1,4 @@
-1 . Modifíquese la resolución exenta 564 de fecha 27 de abril de 2009 , de acuerdo a como se señala a continuación.
+1 . Déjense sin efecto las resoluciones exenta Nº 1.602 , 1.610 , 1.629 , 1.706 , 1.736 , 1.822, 1.865 , 186, 1.939 , 2.000 , 2.199 , del año 2008 y las resoluciones exentas Nº 79, 407 , 425 , 450 , 457 , 804, 1.059 , 1.598 del año 2009, todas de esta Dirección Regional de Valparaíso
 2. Establécese como nueva área regulada por la detección en la Región de Valparaíso para la plaga Lobesia botrana en la Región de Valparaíso, esta área está definida por 8 polígonos.
 3.- El polígono N° 1 incorpora parcialmente las comunas de Puchuncaví y Quintero. El polígono N° 1 está determinado por 51 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
 4.- El polígono N° 2 involucra parcialmente a las comunas de Nogales, La Calera, La Cruz e Hijuelas. El polígono N° 2 está determinado por 38 vértices, determinado por las siguientes coordenadas UTM señaladas a continuación.
