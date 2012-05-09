@@ -1,0 +1,3 @@
+1º. Autorízase a la empresa Ivonne Loo Vásquez Ingeniería y Certificación de Productos Combustibles EIRL - ICOMCER, representada legalmente por Ivonne Loo Vásquez, ambos con domicilio legal en Ignacio Carrera Pinto Nº 4265, departamento 43, comuna de Macul, como Organismo de Certificación para los productos señalados en la Tabla Nº 1 precedente.
+2º. La presente resolución será válida mientras el Organismo de Certificación cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes.
+3º. Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial por cuenta del interesado.
