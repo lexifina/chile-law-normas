@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese.- Por orden del Presidente de la República, Rodrigo Pérez Mackenna, Ministro de Vivienda y Urbanismo.- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.
