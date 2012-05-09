@@ -1,0 +1,1 @@
+Exclúyase a don Leonardo Máximo Schlesinger Nebenschoss, RUN Nº 4.189.026-6, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 159, de 2002, del Ministerio de Justicia .
