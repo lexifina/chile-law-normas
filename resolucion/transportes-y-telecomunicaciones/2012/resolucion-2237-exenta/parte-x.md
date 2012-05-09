@@ -1,4 +1,4 @@
-En el llamado a concurso público, se ha asignado a la sociedad Mauricio Flores Robles y Compañía Limitada, RUT N° 78.562.680-K, un permiso de Servicio Limitado de Radiocomunicaciones Multi-Frecuencias en la Banda 400 MHz, para la VIII Región, con las características técnicas siguientes:
+En el llamado a concurso público, se ha asignado a la sociedad Mauricio Robles y Compañía Limitada, RUT N° 78.562.680-K, un permiso de Servicio Limitado de Radiocomunicaciones Multi-Frecuencias en la Banda 400 MHz, para la VIII Región, con las características técnicas siguientes:
 .
 (*): Según resolución exenta N° 1.425 de 2008, que fijó la Norma Técnica para el Servicio Limitado de Radiocomunicaciones Multi-Frecuencias en la Banda de 400 MHz.
 (**): Está determinada por la zona de cobertura comprometida para las estaciones base señaladas anteriormente, de acuerdo al proyecto técnico presentado y a lo dispuesto en las bases del concurso, aprobadas mediante la resolución exenta N° 529, de 2011.
