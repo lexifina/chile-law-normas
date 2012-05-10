@@ -1,6 +1,6 @@
 # Resolución 3372 de 2008, Ministerio de Economía, publicado el 9 de enero de 2009
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=284750&idVersion=2009-01-09>
-- Date: 2009-01-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de enero de 2009 (2009-01-09); publicada en el Diario Oficial el 9 de enero de 2009, promulgada el 29 de diciembre de 2008)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=284750&idVersion=2012-05-10>
+- Date: 2012-05-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de mayo de 2012 (2012-05-10))
 - Text layer: html
 - Units: full text (no article headings found)
