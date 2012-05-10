@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Folklórica Huaso de Buena Cepa", que podrá usar también el nombre de "Corporación de Folklore Huaso de Buena Cepa", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de diciembre de 2010 y 7 de febrero de 2012, otorgadas ante el Notario Público de Talca, don Héctor Manuel Ferrada Escobar.
