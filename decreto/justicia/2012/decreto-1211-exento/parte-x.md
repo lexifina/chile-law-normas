@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro de Promoción de Derechos Ciudadanos de Valparaíso", que podrá usar también el nombre de "ONG Cenprod Valparaíso", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el repertorio Nº 03281, con fecha 9 de junio de 2011, en la Notaría de Viña del Mar de doña Eliana Gervasio Zamudio.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
