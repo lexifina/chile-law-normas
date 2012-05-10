@@ -49,6 +49,7 @@ Américo Vespucio hasta el límite urbano Surponiente; a través de Camino Lonqu
 . Sistema Oriente Poniente; el Sistema Vial Urbano que interconecta las Rutas 68 y G-21 a través de: Costanera Sur Río Mapocho, nueva conexión vial, Costanera Norte Río Mapocho, Costanera Norte, nueva conexión vial a través de un túnel en el cauce del Río Mapocho, Costanera Norte Río Mapocho Av. Santa María, Av. La Dehesa, San Antonio y Av. Las Condes. Y desde Puente Lo Saldes hasta Av. Santa María, a través de Av. Kennedy y Camino Los Trapenses Oriente - Tabancura.
 . Anillo Intermedio tramo El Salto - Kennedy, desde Av. Américo Vespucio hasta Av. Kennedy;
 a través de: Av. Dorsal, túneles y Comodoro Arturo Merino Benítez.
+- Costanera Sur Río Mapocho / Avenida Andrés Bello (T270), entre Av. Américo Vespucio y Av. Presidente Kennedy, y su prolongación al sur hasta el sector de calle Nueva Tajamar.
 4º Declárense Caminos Públicos en las áreas urbanas de los siguientes centros poblados, pueblos y ciudades, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Calera de Tango:
 . El tramo urbano de la Ruta G-34 desde el límite urbano Poniente hasta el límite urbano Oriente; a través de Av. Calera de Tango.
