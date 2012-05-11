@@ -1,6 +1,6 @@
 # Decreto 1251 EXENTO de 2011, Ministerio de Economía, Fomento y Turismo: ESTABLECE CUOTAS GLOBALES ANUALES DE CAPTURA PARA LAS UNIDADES DE PESQUERÍA SOMETIDAS A LÍMITE MÁXIMO DE CAPTURA, AÑO 2012
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1035605&idVersion=2012-04-23>
-- Date: 2012-04-23 (LeyChile (BCN), versión «Intermedio» vigente desde el 23 de abril de 2012 (2012-04-23))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1035605&idVersion=2012-05-11>
+- Date: 2012-05-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de mayo de 2012 (2012-05-11))
 - Text layer: html
 - Units: full text (no article headings found)
