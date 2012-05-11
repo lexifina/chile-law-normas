@@ -1,0 +1,2 @@
+1. Apruébase el siguiente programa de expropiaciones para los años 2012 y siguientes para la Región de Valparaíso, destinado a la adquisición de derechos equivalentes al 75,951% del Lote Nº 7 del terreno en que se construyó el Edificio Festival, ubicado en la calle 9 Norte Nº 455 y calle 8 Norte Nº 465, de la comuna de Viña del Mar.
+2. El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Valparaíso.
