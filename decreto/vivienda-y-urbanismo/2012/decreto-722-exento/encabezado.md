@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL MAULE PARA LA EJECUCIÓN DEL PLAN DE RECONSTRUCCIÓN "CONJUNTO HABITACIONAL DIONISIO ASTABURUAGA" Y "MONSEÑOR MANUEL LARRAÍN", DENTRO DEL PROGRAMA "CHILE UNIDO CONSTRUYE MEJOR", COMUNA DE TALCA, REGIÓN DEL MAULE
+Santiago, 7 de mayo de 2012.- Hoy se decretó lo que sigue:
+Núm. 722 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; los oficios Nos 352 y 361, de fechas 5 y 6 de marzo de 2012, respectivamente, ambos de la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Nº 1.583, de 4 de abril de 2012, del Director Serviu Región del Maule,
+Decreto:
