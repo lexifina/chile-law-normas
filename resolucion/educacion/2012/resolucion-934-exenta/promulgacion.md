@@ -1,0 +1,1 @@
+Anótese, comuníquese y notifíquese.- Por orden de la Secretaría Ministerial de Educación, Alfredo Villagrán Tapia, Jefe Unidad Regional de Subvenciones, Secretaría Ministerial de Educación Región de Coquimbo.
