@@ -1,0 +1,2 @@
+Cuarta
+Los operadores, al inicio del proceso de implementación de cada Medio de Difusión, deberán proporcionar a la Subsecretaría la información técnica de sus respectivos Medios de Difusión e interfaces con la PCU, relacionada con los protocolos de comunicación e información necesaria para lograr la compatibilidad de la PCU con cada Medio de Difusión, además de disponer los recursos profesionales necesarios para efectuar las adaptaciones que se requieran.
