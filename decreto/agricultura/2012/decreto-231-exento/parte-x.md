@@ -1,0 +1,6 @@
+1.- Autorízase la circulación de los vehículos de propiedad del Instituto de Desarrollo Agropecuario, en algunas Direcciones Regionales, en días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo, en las labores del Instituto de Desarrollo Agropecuario y se procede a sustituir las letras h), del decreto exento Nº 392, de 2009, y letra o) del decreto exento Nº 347, de 2011, ambos del Ministerio de Agricultura, por las siguientes:
+Decreto exento Nº 392, de 2009 :
+"h) Camioneta Chevrolet Modelo Dmax TH 3.0, doble cabina, año 2011, Nº de Motor 952153, color blanco, inscripción Registro Nacional de Vehículos Motorizados DBXZ-91-5, Inventario 4-604-1, se destina a la Dirección de la VIII Región del Instituto de Desarrollo Agropecuario.".
+Decreto exento Nº 347, de 2011 :
+"b) Camioneta Mazda modelo BT50, doble cabina, año 2012, Nº de Motor WLAT 1271057, color blanco, inscripción Registro Nacional de Vehículos Motorizados DLST-83-7, Patente DLST-83-7, Inventario 4-735-1, se destina a la Dirección de la XV Región del Instituto de Desarrollo Agropecuario.".
+2.- En todo lo no modificado de los decretos exentos Nº 392, de 2009 y Nº 347, de 2011, ambos del Ministerio de Agricultura, se mantienen vigentes.
