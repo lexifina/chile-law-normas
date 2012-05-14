@@ -1,7 +1,0 @@
-PÁRRAFO TERCERO
-De la metodología
-9.- El Programa Escuela de Formación Sindical, orientado tanto a dirigentes/as sindicales como también a todos los trabajadores/as interesados, deberá ofrecer una formación basada en competencias con miras al establecimiento de un programa de enseñanza.
-10.- El Programa deberá considerar los principios y modelos de formación continua que combinen formación y trabajo como un todo, permitiendo el tránsito de los trabajadores/as en los diferentes tipos de formación, de capacitación y de la propia experiencia que adquieren en el ejercicio de sus labores.
-11.- Las actividades de formación sindical a que hace referencia el número 4 del presente decreto comprenderán, a lo menos cursos de 120 horas pedagógicas, que se articularán y organizarán tomando como base los contenidos mínimos de la malla curricular que serán establecidos a través de las respectivas Bases Especiales, las que deberán contener a lo menos los siguientes niveles de formación:
-a) Nivel básico: se orienta al logro de un aprendizaje de formación general, que abarque aquellos contenidos que necesariamente se requieren para un buen ejercicio de la labor sindical.
-b) Nivel intermedio: incorpora aquellos contenidos que abarcan un grado de conocimiento mayor y de profundización de los contenidos mínimos orientados al logro de especializaciones en materias específicas que permitan abordar de manera más amplia aquellos contenidos que son necesarios para el ejercicio de la labor sindical en determinada área laboral.
