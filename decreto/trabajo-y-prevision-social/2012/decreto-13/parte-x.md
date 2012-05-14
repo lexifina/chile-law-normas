@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 1 de marzo de 2012, la renuncia voluntaria presentada por don Juan Cristóbal Silva Gutiérrez, cédula de identidad Nº 10.353.931-5, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la VI Región, grado 5º de EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que don Juan Cristóbal Silva Gutiérrez no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
