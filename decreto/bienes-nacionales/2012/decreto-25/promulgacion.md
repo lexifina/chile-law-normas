@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, publíquese y comuníquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Catalina Parot Donoso, Ministra de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Ud., Juan Carlos Bulnes Concha, Subsecretario de Bienes Nacionales.
