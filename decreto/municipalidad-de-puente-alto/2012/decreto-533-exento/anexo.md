@@ -1,0 +1,4 @@
+CERTIFICADO Nº 70 - C
+El Secretario Municipal, en calidad de Ministro de Fe de esta Corporación Edilicia que suscribe, viene en certificar que en la Sesión de fecha 1 de marzo de 2012, el Honorable Concejo Municipal adoptó el siguiente:
+Acuerdo: Modifíquese el Plan Regulador Comunal de Puente Alto, en los términos señalados en el Art. 2.1.14 de la Ordenanza General de Urbanismo y Construcciones, incorporando el Plano Seccional de Villa El Refugio (30.032 metros cuadrados) y parte de Villa Carol Urzúa (8.919,25 metros cuadrados), PRC-PSEC-02, y su Memoria Explicativa, de febrero de 2012, escala 1:2.000, el cual detalla el nuevo uso de suelo de los predios identificados en el citado instrumento y su gráfica, de Zona IM2 a Zona H2, y de Zona IM2 a Zona H6, respectivamente.
+Puente Alto, 22 de marzo de 2012.- Miguel Ángel Román Azar, Secretario Municipal.
