@@ -1,0 +1,2 @@
+Modifíquese el Plan Regulador Comunal de Puente Alto , en los términos señalados en el art. 2.1.14 de la Ordenanza General de Urbanismo y Construcciones, incorporando el Plano Seccional del Loteo Loma Oriente, Nº PRC - PSEC - 03, del mes de febrero de 2012, escala 1:2.000, el cual detalla el nuevo uso de suelo de los predios identificados en el citado instrumento y su gráfica.
+Efectúese la publicación legal en el Diario Oficial.-
