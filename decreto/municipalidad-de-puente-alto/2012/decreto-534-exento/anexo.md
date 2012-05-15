@@ -1,0 +1,4 @@
+CERTIFICADO Nº 69 - C
+El Secretario Municipal, en calidad de Ministro de Fe de esta Corporación Edilicia que suscribe, viene en certificar que en la Sesión de fecha 1 de marzo de 2012, el Honorable Concejo Municipal adoptó el siguiente:
+Acuerdo: Modifíquese el Plan Regulador Comunal de Puente Alto, en los términos señalados en el art. 2.1.14 de la Ordenanza General de Urbanismo y Construcciones, incorporando el Plano Seccional del sector Loteo Loma Oriente, PRC - PSEC - 03, y su Memoria Explicativa, de febrero de 2012, escala 1:2.000, que comprende una superficie predial 28.787.283 metros cuadrados, el cual detalla el nuevo uso de suelo de los predios identificados en el citado instrumento y su gráfica, de Zona IM, a Zona H2.-
+Puente Alto, 22 de marzo de 2012.- Miguel Ángel Román Azar, Secretario Municipal.
