@@ -1,0 +1,3 @@
+1.- Derógase el decreto exento (V. y U.) Nº 450, de 2010 .
+2.- Establécese que durante la ausencia o impedimento de don Mario Juan Pablo Bravo Rodríguez, RUN Nº 10.064.790-7, Secretario Regional Ministerial de la Región del Maule, grado 4 EUR, dicho cargo será subrogado por don José Alejandro Palavecino Aceitón, RUN Nº 7.521.339-5, Jefe Departamento suplente grado 5 EUR, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
