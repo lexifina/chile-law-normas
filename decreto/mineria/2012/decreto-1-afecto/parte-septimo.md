@@ -1,0 +1,1 @@
+Artículo séptimo: El funcionario, designado por la presente resolución, tendrá derecho a percibir el sueldo y las asignaciones establecidas en la resolución conjunta Nº 2, de 1981, y sus modificaciones posteriores del año 1987, de los Ministerios de Minería, Economía, Fomento y Reconstrucción y de Hacienda.
