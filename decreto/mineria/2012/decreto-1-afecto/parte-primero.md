@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del día 2 de enero de 2012, la renuncia voluntaria presentada por don Enrique Valdivieso Valdés, Ingeniero Civil Mecánico, Cédula Nacional de Identidad Nº 6.497.871-3, al cargo de Director Nacional del Servicio Nacional de Geología y Minería, en el que fue designado por decreto supremo Nº 2, de 20 de enero de 2011 .
