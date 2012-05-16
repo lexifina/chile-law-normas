@@ -1,6 +1,6 @@
 # Resolución 3795 EXENTA de 2010, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN AL SEGUNDO LLAMADO EXTRAORDINARIO 2010 DEL SISTEMA DE SUBSIDIO HABITACIONAL REGULADO POR EL DECRETO Nº40, DE 2004, EN SU CLASE REGULADA POR EL TÍTULO I, SUBSIDIO GENERAL, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE LAS REGIONES QUE INDICA, EN LAS CONDICIONES QUE SEÑALA; FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO Y SU FORMA DE DISTRIBUCIÓN REGIONAL, Y DISPONE APLICACIÓN DE MONTOS DE SUBSIDIO A POSTULANTES SELECCIONADOS DEL LLAMADO DISPUESTO POR RESOLUCIÓN Nº 2.185 EXENTA, DE 2010
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1014805&idVersion=2011-01-21>
-- Date: 2011-01-21 (LeyChile (BCN), versión «Intermedio» vigente desde el 21 de enero de 2011 (2011-01-21))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1014805&idVersion=2012-05-16>
+- Date: 2012-05-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de mayo de 2012 (2012-05-16))
 - Text layer: html
 - Units: full text (no article headings found)
