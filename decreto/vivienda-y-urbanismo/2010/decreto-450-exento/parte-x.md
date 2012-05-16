@@ -1,3 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) Nº 741, de 2008 .
-2.- Establécese que durante la ausencia o impedimento de doña Clarisa María Prosperina Ayala Arenas, RUN 6.984.786-2, Secretaria Regional Ministerial, de la Región del Maule, grado 4 EUR., dicho cargo será subrogado por doña Teresa del Carmen Ahumada Villarroel, RUN 5.312.366-K, Jefa de Departamento Desarrollo Urbano, grado 5 EUR., de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
