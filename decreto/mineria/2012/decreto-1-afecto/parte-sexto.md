@@ -1,0 +1,1 @@
+Artículo sexto: El funcionario nombrado tendrá derecho a percibir una asignación de alta dirección pública, ascendente a un 68%, en conformidad a lo señalado en el decreto supremo Nº 22, de 11 de enero de 2011, del Ministerio de Hacienda.
