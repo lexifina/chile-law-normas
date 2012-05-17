@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Servicio de Bienestar Comisionistas Independientes Providencia S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de agosto de 2010, 27 de abril y 1 de agosto, ambas de 2011, otorgadas ante los Notarios Públicos de Santiago, don Alberto Mozó Aguilar, la primera, y don Juan Ricardo San Martín Urrejola, la segunda y la tercera.
