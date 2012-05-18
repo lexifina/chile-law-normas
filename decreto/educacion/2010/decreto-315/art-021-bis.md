@@ -1,0 +1,1 @@
+Artículo 21 bis.- En caso de solicitarse un aumento en la capacidad máxima de atención del local escolar o anexo, dicha solicitud y toda la documentación exigida para tales efectos deberá presentarse a más tardar el 15 de marzo del año en que el establecimiento hará uso de esta nueva capacidad.
