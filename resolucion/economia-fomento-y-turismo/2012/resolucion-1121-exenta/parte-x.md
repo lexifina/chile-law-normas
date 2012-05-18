@@ -3,4 +3,4 @@ Este permiso extraordinario tendrá vigencia para las temporadas de pesca de la 
 El titular del presente permiso extraordinario deberá pagar en las fechas que a continuación se indican, los montos en dinero expresados en UTM que se señalan:
 Diciembre 2012 7,40 UTM
 Diciembre 2013 7,40 UTM.
-Déjase sin efecto resolución exenta Nº 12.542, de 2011, de esta Subsecretaría de Pesca.
+Déjase sin efecto resolución exenta N° 1.254, de 2011 , de esta Subsecretaría de Pesca.
