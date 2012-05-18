@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 599, de 2001, del Ministerio del Interior , que autorizó al vehículo placa patente UH-9005-8, de la dotación del Servicio Electoral a circular en horario inhábil y sábados en la tarde, domingos y festivos, por haber sido dado de baja por resolución del citado Servicio.
