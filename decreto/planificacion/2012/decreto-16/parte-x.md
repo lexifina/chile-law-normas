@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del día 5 de marzo de 2012, la renuncia voluntaria presentada por doña Danisa Alejandra Astudillo Peiretti, RUN N° 10.620.531-0, Profesional, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación, Región de Tarapacá.
+2°.- Déjase constancia que la señora Astudillo Peiretti está sujeta a sumario administrativo, ordenado e instruido por la Contraloría General de la República.
