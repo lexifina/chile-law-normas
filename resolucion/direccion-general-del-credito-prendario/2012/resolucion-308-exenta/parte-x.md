@@ -1,0 +1,5 @@
+1. Fíjanse, desde el lunes 14 de mayo de 2012 y hasta el viernes 25 del mismo mes, los valores utilizados en las Unidades de Crédito para el cálculo de los préstamos con garantía prendaria del rubro Alhajas, en los montos que se detallan a continuación:
+.
+2. Téngase presente que será responsabilidad de los Administradores/as la difusión de lo resuelto en los numerales precedentes entre el personal a su cargo, como así también será responsabilidad del Subdepartamento de Informática realizar los ajustes que correspondan al programa OCP, para la adecuada aplicación de las instrucciones impartidas.
+3.- Considérese que a contar del lunes 28 de mayo, la tabla a aplicar para el cálculo de los préstamos del rubro alhajas, será la utilizada en forma previa a esta modificación, es decir, valorizando el gramo de oro de 18 ktes. a $6.000.
+4.- Publíquese en el Diario Oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.880 sobre Procedimientos Administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
