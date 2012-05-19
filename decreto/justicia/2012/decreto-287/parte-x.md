@@ -1,0 +1,1 @@
+Exclúyase a don Marcos Sandoval Maldonado, RUN Nº 7.813.322-8, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 161, de 2005, del Ministerio de Justicia .
