@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Haimaitier Institute", que podrá usar también el nombre de "O.N.G. Haimaitier Institute", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 2511/2011, con fecha 5 de agosto de 2011, en la Notaría de Copiapó, de don Luis Contreras Fuentes, y la escritura pública de fecha 9 de enero de 2012, otorgada ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
