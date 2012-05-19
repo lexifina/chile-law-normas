@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Médica Althea", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de junio de 2010, 28 de abril y 21 de noviembre, ambas de 2011, otorgadas ante los Notarios Públicos de Santiago, don Enrique Tornero Figueroa, la primera y don Eduardo Avello Concha, la segunda y la tercera.
