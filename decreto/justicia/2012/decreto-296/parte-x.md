@@ -1,0 +1,1 @@
+Exclúyase a don Sergio Andrés Shipley Rubio, RUN Nº 10.271.349-4, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 431, de 1999, del Ministerio de Justicia .
