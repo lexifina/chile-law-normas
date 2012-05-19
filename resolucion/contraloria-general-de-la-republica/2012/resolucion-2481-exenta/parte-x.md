@@ -1,0 +1,2 @@
+1.- Desígnase a don Danny Sepúlveda Ramírez, Contralor Regional de Arica y Parinacota, para que conforme a lo dispuesto en el artículo 12 de la citada ley Nº 10.336, asista a las sesiones del Concejo Municipal de Arica que se desarrollen en el período comprendido entre el mes de mayo de 2012 y el cierre de la investigación penal mencionada en los considerandos del presente acto administrativo.
+2.- La Contraloría Regional notificará la presente resolución al Alcalde subrogante y al secretario municipal de Arica.
