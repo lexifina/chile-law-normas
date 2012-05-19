@@ -1,0 +1,1 @@
+Exclúyase a don Jesús Patricio Chirino Peralta, RUN Nº 7.340.733-8, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 432, de 1999, del Ministerio de Justicia .
