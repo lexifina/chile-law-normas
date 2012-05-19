@@ -1,0 +1,1 @@
+Exclúyase a don Patricio Octavio Fernando Díaz Puelma, RUN Nº 8.951.230-1, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 445, de 2002, del Ministerio de Justicia .
