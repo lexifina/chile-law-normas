@@ -1,2 +1,0 @@
-1.- Concédese personalidad jurídica a la corporación denominada "Circulo de Enseñanza Filosófica - Mística", con domicilio en el departamento de Santiago.
-2.- Apruébanse los.estatutos por los cuales se ha de regir la citada corporación, en los términos que dan testimonio las escrituras públicas de fechas 25 de Junio y 11 de Agosto de 1975, otorgadas ante el notario de Santiago don Demetrio Gutiérrez.
