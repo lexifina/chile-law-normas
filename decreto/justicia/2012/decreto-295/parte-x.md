@@ -1,0 +1,1 @@
+Exclúyase a don Víctor Emilio Luis Opazo González, RUN Nº 5.169.371-K, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto de Justicia Nº 250, de 2004, del Ministerio de Justicia .
