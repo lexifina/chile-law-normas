@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Integración Cinematográfica Iberoamericana, adoptado en Caracas, Venezuela, el 11 de noviembre de 1989; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
