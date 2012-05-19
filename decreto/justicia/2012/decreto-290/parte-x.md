@@ -1,0 +1,1 @@
+Exclúyase a don Ricardo Sergio Pellegrini García-Moreno, RUN Nº 6.372.840-3, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 203, de 1999, del Ministerio de Justicia .
