@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Desarrollo Social e Integral de la Comunidad Jezreel", que podrá usar también el nombre de "O.N.G. Jezreel", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 71, con fecha 3 de enero de 2012, en la Notaría de Santiago, de doña María Soledad Santos Muñoz, bajo la suplencia de doña Carmen Hortensia Soza Muñoz.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
