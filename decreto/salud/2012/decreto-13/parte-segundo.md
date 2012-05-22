@@ -1,0 +1,1 @@
+Artículo segundo: Los registros sanitarios de los productos farmacéuticos que se encuentren en la situación descrita en el artículo anterior se considerarán automáticamente modificados para incorporar los rótulos referidos en sus envases primarios o secundarios, según corresponda.
