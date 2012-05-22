@@ -1,0 +1,4 @@
+1.- Apruébase la siguiente fijación de nuevas normas urbanísticas en los tramos que indica para dos de las avenidas individualizadas originalmente en Plano Seccional Portuario de la Bahía de Mejillones y que se comuna de Mejillones:
+A.- Para la Avenida Octava Industrial entre las calles Puerto 1 y Puerto 2 se fija como nuevo uso de suelo el correspondiente a ZI2 Zona Industrial 2 del Plano Seccional Portuario de la Bahía de Mejillones, comuna de Mejillones.
+B.- Tratándose de la Avenida Vía Longitudinal entre las calles Séptima Industrial y Novena Industrial, se fija como nuevo uso de suelo el correspondiente a ZI2 Zona Industrial 2 del Plano Seccional Portuario de la Bahía de Mejillones, comuna de Mejillones.
+2.- La Dirección de Obras Municipales, de la Ilustre Municipalidad de Mejillones, deberá velar por la correcta aplicación de lo resuelto en el presente decreto.
