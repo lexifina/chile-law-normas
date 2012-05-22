@@ -1,0 +1,1 @@
+Artículo tercero: El presente decreto regirá desde la fecha de su publicación en el Diario Oficial y los titulares de registros sanitarios de productos farmacéuticos comprendidos en la presente modificación tendrán el plazo de 3 meses para reemplazar la rotulación de sus productos en la forma que se indica.
