@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012, en la Región del Maule, para la adquisición de los terrenos signados con los Roles de Avalúo 21-01, 21-06, 45-14, 21-07 y 21-08, todos ubicados en la comuna de Constitución, para la ejecución de un proyecto destinado a dar solución habitacional a los damnificados del Sector La Poza, comuna de Constitución, dentro del Plan de Reconstrucción "Chile Unido Reconstruye Mejor".
+Superficie total aproximada inmuebles a expropiar: 15.000 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
