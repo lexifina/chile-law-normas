@@ -1,6 +1,6 @@
 # Resolución 1891 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, AL PRIMER LLAMADO REGULAR 2012 PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR EL TÍTULO I, MEJORAMIENTO DEL ENTORNO Y DEL EQUIPAMIENTO COMUNITARIO; TÍTULO II, MEJORAMIENTO DE LA VIVIENDA; Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA Y FIJA LA DISTRIBUCIÓN DE RECURSOS A CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1037747&idVersion=2012-03-19>
-- Date: 2012-03-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de marzo de 2012 (2012-03-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1037747&idVersion=2012-05-22>
+- Date: 2012-05-22 (LeyChile (BCN), versión «Intermedio» vigente desde el 22 de mayo de 2012 (2012-05-22))
 - Text layer: html
 - Units: full text (no article headings found)
