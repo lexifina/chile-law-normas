@@ -12,7 +12,9 @@ Límite Comunal Viña del Mar.
 Salida : Límite Comunal Viña del Mar - Av. Los Carrera
 - San Martín - Blanco - Marga Marga- Límite
 Comunal Quilpué.
-3º Fíjanse al interior de la zona urbana de la comuna de Quilpué los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural provenientes de la Provincia de Quillota y que no cuentan con terminal o recinto para iniciar y terminar el servicio en la Comuna de Quilpué:
+3º Fíjanse al interior de la zona urbana de la comuna de Quilpué los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural provenientes de la Provincia de Quillota o de las comunas de Limache y Olmué, y que no cuentan con terminal o recinto
+para iniciar y terminar el servicio en la
+Comuna de Quilpué:
 Límite Comunal Villa Alemana - Av. Freire - Diego Portales - Av. Los Carrera - Circunvalación en Rotonda Los Lunes - Av. Los Carrera - Variante Los Carrera - Av. Freire - Límite Comunal Villa Alemana.
 4º Fíjanse al interior de la zona urbana de la comuna de Quilpué los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural provenientes de la Provincia de Quillota, para ingresar y salir del recinto ubicado en calle Los Lunes s/n, Quilpué.
 Ingreso: Límite Comunal Villa Alemana - Av. Freire -
