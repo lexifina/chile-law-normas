@@ -1,0 +1,2 @@
+1.- Autorízase la circulación en los días sábado en la tarde, domingo y festivos, con la obligación de llevar impreso el logo estatal, a los vehículos asignados a la Secretaría Regional Ministerial de Obras Públicas de la Región de Los Lagos y Direcciones Regionales dependientes, durante el período comprendido entre los meses de marzo a octubre de 2012, según nómina adjunta al Ord. Nº 0060/2012 indicado en los Vistos y que a continuación se indican:
+.
