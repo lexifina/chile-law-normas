@@ -1,0 +1,1 @@
+Artículo segundo: Declárase que el porcentaje de inversión materializada por la empresa Energía Andina S.A. durante el primer año y seis meses de vigencia de la concesión "Puchuldiza Sur 1", asciende a un 44,17%, equivalente a la suma de US$366.629,78.

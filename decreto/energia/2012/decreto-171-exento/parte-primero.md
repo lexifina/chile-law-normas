@@ -1,0 +1,1 @@
+Artículo primero: Acógese el recurso de reposición interpuesto con fecha 21 de marzo de 2012, por la empresa Energía Andina S.A., en contra del decreto supremo exento Nº 107, de fecha 15 de marzo de 2012, del Ministerio de Energía, por los fundamentos expuestos en la parte considerativa del presente decreto supremo.
