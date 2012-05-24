@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL MAULE PARA LA EJECUCIÓN DEL PROYECTO MEJORAMIENTO EJE AVENIDA PUENTE, COMUNA DE CAUQUENES, REGIÓN DEL MAULE
+Santiago, 17 de mayo de 2012.- Hoy se decretó lo que sigue:
+Núm. 750 exento.- Visto: El artículo 51 de la ley N° 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 535, de fecha 3 de abril de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región, el Informe Técnico Nº 6, de fecha 20 de abril de 2012, del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu VII Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Nº 1959, de 26 de abril de 2012, de la Directora Serviu Región del Maule,
+Decreto:
