@@ -1,0 +1,3 @@
+1º. Acéptase la renuncia voluntaria, a contar del 12 de abril de 2012, a don Alejandro Javier Sepúlveda Martin, RUN Nº 10.131.919-9, arquitecto, al cargo de Director Nacional de Arquitectura, Jefe Superior de Servicio, grado 1 C de la Escala Única de Sueldos, con residencia en Santiago.
+2º. Declárase que no se encuentra comprometida la responsabilidad administrativa del funcionario precedentemente indicado.
+3º. Comuníquese el presente decreto al Departamento de Remuneraciones de la Dirección de Contabilidad y Finanzas, al interesado, a la Dirección Nacional de Arquitectura y demás Servicios que correspondan.
