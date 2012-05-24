@@ -1,0 +1,2 @@
+Compleméntase la resolución exenta Nº 892, de 2004, del Ministerio de Transportes y Telecomunicaciones , en el sentido de agregar al numeral primero del resuelvo el siguiente inciso segundo:
+"Ante ausencia o impedimento de don Pablo Ortiz Méndez el ejercicio de las atribuciones y facultades, respecto de las materias relativas al transporte marítimo que se señalan en el inciso anterior, queda delegado en don Roberto Santana Muñoz grado 2º de la E.U.S., de la Subsecretaría de Transportes, por el tiempo que dure la ausencia o impedimento."
