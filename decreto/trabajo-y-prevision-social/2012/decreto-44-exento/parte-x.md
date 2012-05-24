@@ -1,0 +1,2 @@
+Apruébese la modificación introducida a los Estatutos de la Caja de Compensación de Asignación Familiar Los Héroes y su texto refundido, acordada por su H. Directorio en Sesión Ordinaria N° 718, de 20 de diciembre de 2011, reducida a escritura pública, en Repertorio N° 5.186, con fecha 31 de enero de 2012, ante el Notario Público de Santiago, don Raúl Iván Perry Pefaur.
+Asimismo, apruébese rectificación de texto reducido a escritura pública, en Repertorio N° 11.201, con fecha 13 de marzo de 2012, ante Notario Público de Santiago, don Raúl Iván Perry Pefaur.

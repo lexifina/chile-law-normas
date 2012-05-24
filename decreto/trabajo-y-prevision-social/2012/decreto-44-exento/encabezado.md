@@ -1,0 +1,3 @@
+APRUEBA MODIFICACIÓN DE LOS ESTATUTOS DE LA CAJA DE COMPENSACIÓN DE ASIGNACIÓN FAMILIAR LOS HÉROES
+Núm. 44 exento.- Santiago, 5 de abril de 2012.- Vistos: Los antecedentes adjuntos, lo informado por la Superintendencia de Seguridad Social en Oficio Ordinario N° 012421 de 20 de febrero de 2012, y de acuerdo con lo dispuesto en la ley N°18.833, en el artículo 90 de la ley N°20.255, en el DS N° 19, de 10 de febrero de 2001, del Ministerio Secretaría General de la Presidencia, en la resolución N° 1.600, de fecha 6 de noviembre de 2008, de la Contraloría General de la República, y en el DS Nº 5, de 11 de marzo de 2010, del Ministerio del Trabajo y Previsión Social.
+Decreto:
