@@ -1,0 +1,4 @@
+LLAMA A POSTULACIÓN NACIONAL AL SEGUNDO LLAMADO 2012 DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL DECRETO N° 1, DE 2011, EN SUS CLASES REGULADAS POR EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES; TÍTULO II, DEL SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO EN CADA TÍTULO Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 22 de mayo de 2012.- Hoy se resolvió lo que sigue:
+Núm. 4.029 exenta.- Visto: El DS N° 1 (V. y U.), de 2011, que regula el Sistema Integrado de Subsidio Habitacional; la resolución exenta N° 214, de fecha 9 de enero de 2012; la resolución exenta N° 843, de fecha 6 de abril de 1995, publicada en el Diario Oficial del 19 de abril de 1995, y sus modificaciones; la resolución exenta Nº 1.366, de fecha 12 de junio de 2001, publicada en el Diario Oficial del 28 de junio de 2001, y sus modificaciones, dicto la siguiente
+Resolución:
