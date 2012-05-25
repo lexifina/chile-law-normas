@@ -1,0 +1,7 @@
+FIJA EXIGENCIAS SANITARIAS PARA LA INTERNACIÓN DE HEMODERIVADOS A CHILE Y DEROGA RESOLUCIONES Nº 1.598 DE 1991 Y Nº 2.337 DE 2003
+Núm. 2.778 exenta.- Santiago, 16 de mayo de 2012.- Vistos: Lo dispuesto en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; la ley Nº 18.164, que introduce modificaciones a la legislación aduanera; DFL RRA. Nº 16, de 1963, de Sanidad y Protección Animal; decreto Nº 16, de 1995, del Ministerio de Relaciones Exteriores, que promulga el "Acuerdo de Marrakech", por el que se establece la Organización Mundial del Comercio, y los Acuerdos Anexos, entre ellos el de aplicación de medidas sanitarias y fitosanitarias; las recomendaciones del Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE), y las resoluciones del Servicio Agrícola y Ganadero Nos 1.598 de 1991, 3.138 de 1999, 1.150 de 2000, 2.337 de 2003 y 6.539 de 2011.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero (SAG) es el Organismo Público garante de la sanidad animal.
+2. Que es función del Servicio Agrícola y Ganadero adoptar las medidas tendientes a evitar la introducción de agentes infecto-contagiosos causantes de enfermedades infecciosas y parasitarias que afectan la salud animal.
+3. Que es necesario adecuar las regulaciones nacionales, producto del avance científico y el conocimiento de los estándares de producción de este tipo de productos.
+Resuelvo:
