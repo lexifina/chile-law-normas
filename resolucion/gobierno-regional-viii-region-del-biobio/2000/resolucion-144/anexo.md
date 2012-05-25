@@ -181,11 +181,9 @@ Artículo 14.- La aprobación de proyectos de urbanización, se regirán por las
 Artículo 15.- Los proyectos de construcción, reconstrucción, reparación, alteración y ampliación, que se emplacen en predios existentes que no cumplan con las superficies prediales mínimas establecidas en esta Ordenanza, se aprobarán dándose cumplimiento a las demás normas que se establecen en ella.
 La misma excepción de cumplir con la superficie predial mínima corresponderá o será aplicable para los predios en que se emplacen elementos de valor patrimonial (Gasómetro, Molino, Estación). Del mismo modo se deberá considerar la mantención de estos elementos como conjunto armónico.
 Artículo 16.- Quedan prohibidos dentro del área territorial reglamentada por el presente Plan Seccional, además de los establecidos como tales en el Artículo 21 de esta Ordenanza, los siguientes usos de suelo:
-a) Industrias, almacenamientos y talleres
-peligrosos, insalubres o contaminantes
+a) Industrias, almacenamientos y talleres peligrosos, insalubres o contaminantes
 b) Vertederos de residuos domésticos e industriales
-c) Instalaciones mineras, extracción de áridos y
-fabricación de ladrillos
+c) Instalaciones mineras, extracción de áridos y fabricación de ladrillos
 d) Cementerio
 e) Regimientos
 f) Cárceles y hogares de reclusión
@@ -352,14 +350,14 @@ Las zonas graficadas en el Plano lámina Nº 10, que se describen a continuació
 Artículo 21.- El presente Plan Seccional comprende las siguientes áreas atendiendo a su grado de consolidación:
 Areas consolidadas: Son aquellas áreas urbanas que cuentan con urbanización completa, entendiéndose por tal, la que ha capacitado al suelo para ser dividido y recibir edificación debidamente conectada a las redes de los servicios de utilidad pública. Esta área corresponde principalmente a las zonas 7. 1. y 6.3.
 Areas de renovación urbana: Son aquellas áreas urbanas constituidas que no se hallan consolidadas y que pueden ser transformadas en su carácter por la inclusión de nuevos programas sociales y económicos.
-Estas áreas corresponden a las zonas: 1.1, 1.2, 1.3, 1.4, 1.5, 3.1, 4.1, 4.2a, 4.2b, 4.3 y 6.4 Areas de extensión urbana: Son aquellas áreas urbanas planificadas, externas a las áreas consolidadas, capaces de recibir el crecimiento en extensión previsto en la propuesta urbana para el área territorial que norma este Plan Seccional.
+Estas áreas corresponden a las zonas: 1.1, 1.2, 1.3, 1.4, 1.5, 3.1, 4.1, 4.2a, 4.2b, 4.3 y 6.4
+Areas de extensión urbana: Son aquellas áreas urbanas planificadas, externas a las áreas consolidadas, capaces de recibir el crecimiento en extensión previsto en la propuesta urbana para el área territorial que norma este Plan Seccional.
 Estas áreas corresponden a las siguientes zonas 2.1, 2.2, 2.3, 2.4, 5.1, 5.2a, 5.2b. 6.1, 6.2 y 6.3.
 Areas especiales: Son aquellas áreas planificadas que en razón de su especial naturaleza, están destinadas a usos de suelo específicos y/o de restricciones de diverso grado en cuanto a los usos de suelo, urbanización y edificación. Se incluyen en estas zonas las siguientes áreas de restricción:
 a) Zona 8.1.
 b) Protección de líneas de alta tensión y líneas férreas.
 c) Parque Borde Río Bío Bío
-d) Ductos de servicio: Protección área no
-construible en una franja de 8 mts. al eje de la cañería de impulsión de Agua Potable y del emisario de alcantarillado.
+d) Ductos de servicio: Protección área no construible en una franja de 8 mts. al eje de la cañería de impulsión de Agua Potable y del emisario de alcantarillado.
 Pieza de Ensanche
 Zona 1.1.
 Está destinada preferentemente a edificación de altura media de carácter institucional que enmarca al edificio de la ex Estación de Ferrocarril, el cual se declara de conservación histórica para los efectos de aplicación del inciso 2º del Art. 60 del DFL 458 de 1975. Ley General de Urbanismo y Construcciones.
@@ -926,7 +924,8 @@ del PSRN.
 Zona 4.2.
 Está destinada preferentemente a edificación de media altura.
 Se divide en:
-- Zona 4.2.a. Boulevard semi circular - Zona 4.2.b. Frente al Parque.
+- Zona 4.2.a. Boulevard semi circular
+- Zona 4.2.b. Frente al Parque.
 Zona 4.2.a.
 Usos permitidos : Vivienda.
 Equipamiento de Servicios
