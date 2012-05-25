@@ -1,0 +1,1 @@
+Anótese, comuníquese, remítase copia al señor Secretario Regional Ministerial de Vivienda y Urbanismo y archívese.- Patricio Kuhn Artigues, Alcalde.- Fernanda Cabrera Carrera, Secretaria Municipal (S).
