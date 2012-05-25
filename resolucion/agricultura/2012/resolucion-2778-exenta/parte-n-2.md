@@ -1,0 +1,1 @@
+2. Deróganse las resoluciones Nº 1.598 de 1991 , que fija exigencias sanitarias para la internación de glándulas, harina de sangre o carne liofilizada o en polvo, y Nº 2.337 de 2003 , que fija exigencias sanitarias para la internación de harina de sangre, hemoglobina, plasma y otros hemoderivados en polvo.
