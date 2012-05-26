@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, inscríbase en el Conservador de Bienes Raíces de Chiguayante y archívese.- Tomás Solís Nova, Alcalde.- Lisandro Tapia Sandoval, Secretario Municipal.
