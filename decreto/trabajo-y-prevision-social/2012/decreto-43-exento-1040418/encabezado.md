@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DE LA SUBSECRETARÍA PARA LAS FUERZAS ARMADAS DEL MINISTERIO DE DEFENSA NACIONAL
+Núm. 43 exento.- Santiago, 5 de abril de 2012.- Visto: Lo dispuesto en la ley Nº 11.764 artículo 134; ley Nº 16.395 artículo 24; ley Nº 17.538 artículo único; en el decreto supremo Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social ; en la resolución Nº 1.600, de 30 de octubre de 2008, de la Contraloría General de la República; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Decreto:
+Apruébase el siguiente Reglamento del Servicio de Bienestar de los funcionarios de la Subsecretaría para las Fuerzas Armadas del Ministerio de Defensa Nacional.
