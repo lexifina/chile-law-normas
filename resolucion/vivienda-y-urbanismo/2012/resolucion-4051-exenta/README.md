@@ -1,0 +1,6 @@
+# Resolución 4051 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: APRUEBA SELECCIÓN DE PROYECTOS PARA LLAMADO EN CONDICIONES ESPECIALES DE PROYECTOS DE CONSTRUCCIÓN DEL PROGRAMA FONDO SOLIDARIO DE VIVIENDA EN SU CAPÍTULO PRIMERO, EFECTUADO MEDIANTE RESOLUCIÓN Nº 699 EXENTA, DE 2011
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1040443&idVersion=2012-05-28>
+- Date: 2012-05-28 (LeyChile (BCN), versión «Única» vigente desde el 28 de mayo de 2012 (2012-05-28); publicada en el Diario Oficial el 28 de mayo de 2012, promulgada el 23 de mayo de 2012)
+- Text layer: html
+- Units: full text (no article headings found)
