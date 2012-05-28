@@ -1,0 +1,1 @@
+Autorízase a don Jaime Iván Lagos Jara, RUT Nº 6.640.417-K, a cambiar la región de aplicación del subsidio obtenido según resolución exenta Nº 7.640 (V. y U.), de 2010 , quien, a contar de la fecha de la total tramitación de esta resolución, deberá aplicarlo en la Región del Biobío y dentro del actual plazo de vigencia del certificado de subsidio habitacional.
