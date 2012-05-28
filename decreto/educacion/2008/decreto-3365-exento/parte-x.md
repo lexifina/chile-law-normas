@@ -1,2 +1,2 @@
-Artículo único: Decláranse Monumento Nacional en la categoría de Monumento Histórico las Iglesias de Guañacagua, de Parcohailla, de Tulapalca y de Saguara, ubicadas en la Comuna de Camarones, Provincia de Parinacota, Región de Arica y Parinacota.
+Artículo único: Decláranse Monumento Nacional en la categoría de Monumento Histórico las Iglesias de Guañacagua, de Parcohailla, de Tulapalca y de Saguara, ubicadas en la Comuna de Camarones, Provincia de Arica, Región de Arica y Parinacota.
 Las áreas protegidas se determinan en los polígonos, que en cada caso se indican, en los planos que se adjuntan y que forman parte del correspondiente decreto.
