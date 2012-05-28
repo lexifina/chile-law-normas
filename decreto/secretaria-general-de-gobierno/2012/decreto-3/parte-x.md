@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de marzo de 2012, la renuncia voluntaria presentada por don Juan Carlos Fernández Ibarra, RUT 13.112.475-9, Secretario Regional Ministerial de Gobierno de la Región de la Araucanía, funcionario de planta, grado 6 de la EUS.
