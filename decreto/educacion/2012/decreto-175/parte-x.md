@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Andrés Ricardo Rojas Scheggia, RUT Nº 6.460.240-3, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Playa Ancha de Ciencias de la Educación.
