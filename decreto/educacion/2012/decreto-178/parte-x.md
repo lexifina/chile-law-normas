@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Leonardo Hermógenes Gálvez Castro, RUT Nº 6.381.191-2, como representante del Presidente de la República ante la Junta Directiva de la Universidad Arturo Prat.
