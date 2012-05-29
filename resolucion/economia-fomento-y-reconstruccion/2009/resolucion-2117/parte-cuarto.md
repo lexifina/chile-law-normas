@@ -1,1 +1,0 @@
-Artículo cuarto: El cumplimiento de las medidas, obligaciones y prohibiciones establecidas en el Programa Sanitario que se aprueba por esta resolución, se sujetará a lo dispuesto en el inciso final del artículo 11 del Reglamento sobre Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, citado en Vistos.

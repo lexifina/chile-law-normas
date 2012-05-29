@@ -1,1 +1,0 @@
-Artículo sexto: Déjanse sin efecto la resolución Nº 1.789, del 10 de agosto de 2007 , publicada en el Diario Oficial de 26 de octubre de 2007 y la resolución Nº 448, del 6 de febrero de 2008 , publicada en el Diario Oficial de 22 de febrero de 2008, ambas del Servicio Nacional de Pesca.
