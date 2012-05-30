@@ -169,16 +169,7 @@ Chasis Nº :
 I.R.N.V.M. : XB.4880-9
 Destinación : Servicio Nacional de Aduanas
 (Valparaíso)
-27.- Vehículo . Station Wagon
-Marca : Hyundai
-Modelo : Terracan F/L 2.9 GL
-Año : 2006
-Color : Azul
-Nº Motor : J3 919611
-Chasis Nº : KMHNM81XP6U202782
-I.R.N.V.M. : ZX.7956-6
-Destinación : Servicio Nacional de Aduanas
-(Valparaíso)
+27.- ELIMINADO
 28.- Vehículo . Station Wagon
 Marca : Hyundai
 Modelo : Terracan F/L GL 2900 CC M
@@ -245,16 +236,7 @@ Destinación : Servicio Nacional de Aduanas
 37.- ELIMINADO
 38.- ELIMINADO
 39.- ELIMINADO
-40.- Vehículo . Furgón
-Marca : Peugeot
-Modelo : Partner 1.9
-Año : 2006
-Color : Gris aluminium
-Nº Motor : 10DXFZ6035505
-Chasis Nº : 6JO25606
-I.R.N.V.M. : WG.7268-1
-Destinación : Servicio Nacional de Aduanas
-(SANTIAGO)
+40.- ELIMINADO
 41.- Vehículo . Minibús
 Marca : Hyundai
 Modelo : H1 SVX 2.5
@@ -295,16 +277,7 @@ Chasis Nº : KMJFD27FP2K514932
 I.R.N.V.M. : VB.7974-5
 Destinación : Servicio Nacional de Aduanas
 (SAN ANTONIO)
-45.- Vehículo . Furgón
-Marca : Peugeot
-Modelo : Partner 1.9
-Año : 2005
-Color : Gris aluminium
-Nº Motor : 10DXFZ6000585
-Chasis Nº : 5JO16671
-I.R.N.V.M. : YS.6742-K
-Destinación : Servicio Nacional de Aduanas
-(SAN ANTONIO)
+45.- ELIMINADO
 46.- Vehículo . Station Wagon
 Marca : Hyundai
 Modelo : Galloper II 2.5
@@ -317,16 +290,7 @@ Destinación : Servicio Nacional de Aduanas
 (TALCAHUANO)
 47.- ELIMINADO.
 48.- ELIMINADO.
-49.- Vehículo : Camioneta
-Marca : Nissan
-Modelo : Terrano DX A/A LA72
-Año : 2006
-Color : Blanco
-Nº Motor : QD32219969
-Chasis Nº : JN1CJUD22Z0743453
-I.R.N.V.M. : ZJ.6389-3
-Destinación : Servicio Nacional de Aduanas
-(TALCAHUANO)
+49.- ELIMINADO
 50.- Vehículo : Minibús
 Marca : Hyundai
 Modelo : Grace 12 DLX 2476
@@ -338,16 +302,7 @@ I.R.N.V.M. : RX.8373-6
 Destinación : Servicio Nacional de Aduanas
 (OSORNO)
 51.- ELIMINADO
-52.- Vehículo . Camioneta
-Marca : Nissan
-Modelo : Terrano DX A/A L472
-Año : 2006
-Color : Plateado metálico KY
-Nº Motor : QD3222O326
-Chasis Nº : JN1CJUD22Z0743578
-I.R.N.V.M. : ZT.6424-9
-Destinación : Servicio Nacional de Aduanas
-(OSORNO)
+52.- ELIMINADO
 53.- Vehículo . Camioneta
 Marca : Toyota
 Modelo : Hi Lux DLX D CAB 2.4
@@ -411,14 +366,5 @@ I.R.N.V.M. : VT.7703-5
 Destinación : Servicio Nacional de Aduanas
 (PUNTA ARENAS)
 61.- ELIMINADO.
-62.- Vehículo : Minibús
-Marca : Hyundai
-Modelo : H1 2.5
-Año : 2006
-Color : Beige
-Nº Motor : D4BH5-224955
-Chasis Nº : KMJWWH7HYP6U-714014
-I.R.N.V.M. : WL.3275-9
-Destinación : Servicio Nacional de Aduanas
-(PUNTA ARENAS)
+62.- ELIMINADO
 2.- Déjanse sin efecto los decretos supremos exentos Nº 658, de 21 de diciembre de 2001, Nº 355, de 2 de agosto de 2001, Nº 74, de 17 de marzo de 2000, y Nº 369, de 4 de noviembre de 1998, todos de este Ministerio de Hacienda.
