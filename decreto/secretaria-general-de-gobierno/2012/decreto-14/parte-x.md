@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 9 de abril de 2012, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de la Araucanía, de la planta Directivo del Ministerio Secretaría General de Gobierno, grado 6 de la EUS, a don Mauricio Antonio Ojeda Rebolledo, RUT: 15.256.333-7.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones antes de la total tramitación del presente decreto.
