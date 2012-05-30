@@ -1,0 +1,3 @@
+1° Ejecútase el Acuerdo de Consejo N° 2.728, de 2012.
+2° Pónese término al "Programa de Apoyo a Proyectos en Etapa de Preinversión", cuyo Reglamento fue aprobado por la resolución (E) N° 1.933, de 5 de octubre de 2012, de CORFO, a contar del 30 de junio de 2012.
+3° Podrán continuar con su ejecución cuando procediere, los proyectos que se encuentren en desarrollo al 30 de junio de 2012. Asimismo, continuarán con su tramitación las iniciativas ingresadas con anterioridad a dicha fecha. Estas solicitudes, así como los proyectos en ejecución, en su caso, se regirán por el reglamento vigente al momento en que se haya producido la respectiva postulación.
