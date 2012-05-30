@@ -1,0 +1,3 @@
+Modifícanse las concesiones de Servicio Intermedio de Telecomunicaciones, señaladas en la letra e) de los Vistos otorgadas a la empresa Telefónica del Sur Servicios Intermedios S.A., RUT Nº96.908.430-9, en el sentido que su nuevo titular es la empresa Blue Two Chile S.A., RUT N°99.505.690-9, ambos con domicilio en calle San Carlos N°107, comuna de Valdivia, XIV Región.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
