@@ -43,7 +43,7 @@ Año : 2009
 Color : Plateado
 Nº motor : YD25111710T
 Nº chasis : MNTCCUD40Z0002711
-I.R.N.V.M. : BZWJ-95-1
+I.R.N.V.M. : BZWJ-85-1
 Destinación : Director Regional Aduana
 Antofagasta
 Vehículo : Camioneta
@@ -100,5 +100,5 @@ Nº motor : YD2572461
 Nº chasis : MNTCCUD40Z0000419
 I.R.N.V.M. : BZTC-36-0
 Destinación : Administración de Aduana Osorno
-2.- Elimínase del listado de vehículos autorizados en el Nº 1 del decreto exento de Hacienda Nº 195, de 2007 , para transitar los días sábados en la tarde, domingos y festivos, y exceptuados de llevar pintado el disco distintivo estatal, los vehículos que se individualizan en los siguientes números: 3, 7, 8, 12, 16, 24, 32, 36, 37, 38, 39 y 51.
+2.- Elimínase del listado de vehículos autorizados en el Nº 1 del decreto exento de Hacienda Nº 195, de 2007, para transitar los días sábados en la tarde, domingos y festivos, y exceptuados de llevar pintado el disco distintivo estatal, los vehículos que se individualizan en los siguientes números: 3, 7, 8, 12, 16, 24, 32, 36, 37, 38, 39 y 51.
 3.- Elimínase del listado de vehículos autorizados en el Nº 1 del decreto exento de Hacienda Nº 912, de 2008, para transitar los días sábados en la tarde, domingos y festivos y exceptuados de llevar pintado el disco distintivo estatal, el vehículo que se individualiza en el lugar sexto.
