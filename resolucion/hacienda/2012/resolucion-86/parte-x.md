@@ -1,0 +1,3 @@
+1.- Acéptase a contar desde el 28 de marzo de 2012, la renuncia presentada por don Rodrigo Álvarez Zenteno, RUT Nº 8.283.133-9, al cargo de miembro del Consejo de la Agencia de Cooperación Internacional (AGCI), en representación del Ministro de Hacienda.
+2.- Nómbrase, a contar desde la fecha de la presente resolución, al Subsecretario de Hacienda, don Julio Dittborn Cordua, RUT Nº 5.922.894-3, como Consejero de la Agencia de Cooperación Internacional, en representación del Ministro de Hacienda.
+Por razones de buen servicio, la designación del señor Dittborn Cordua producirá sus efectos a contar desde la fecha de la presente resolución sin esperar su total tramitación.
