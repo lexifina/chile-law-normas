@@ -1,0 +1,1 @@
+Fíjese las 00:00 del día 1º de junio de 2012 como fecha de puesta en marcha de los servicios correspondientes al proceso de Licitación de Servicios de Taxis Colectivos en Vías de la Provincia de Santiago y las Comunas de Puente Alto y San Bernardo, Proceso 2010.
