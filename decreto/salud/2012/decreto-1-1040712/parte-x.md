@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. Beatriz del Carmen Bueno Espíndola, RUN 6.974.010-3, en el cargo de Director Primer Nivel de la Planta Directiva del Establecimiento de Salud de carácter experimental "Centro de Referencia de Salud de Maipú", en calidad de suplente, a contar del 2 de enero y hasta el 23 de febrero de 2012.
+2.- En el cumplimiento de sus funciones tendrá derecho a percibir un 45% de Asignación Especial, según lo establecido en el artículo cuarto transitorio de la resolución Nº 26 de 2004 del Ministerio de Salud, que Fija el Sistema de Remuneraciones del CRS Maipú.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Centro de Referencia de Salud de Maipú.
