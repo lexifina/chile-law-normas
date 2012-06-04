@@ -1,0 +1,4 @@
+1.- Ordénase la demolición, dentro del plazo de 30 días corridos, contados desde la fecha de notificación del presente decreto, de las ampliaciones ejecutadas sin Permiso Municipal, tanto en primer como en segundo piso, en la vivienda ubicada en calle Toconao N° 1222, de propiedad de la Sra. Patricia Bastías Barreau, Rut 10.554.628-4.
+2.- En caso de incumplimiento del presente decreto, la Municipalidad procederá, a la demolición sin más trámite y por cuenta del propietario. Requiérase el auxilio de la Fuerza Pública, en caso de que sea necesario, la que deberá ser facilitada al funcionario municipal encargado de ejecutarla con la sola exhibición de una copia autorizada del presente decreto.
+3. Notifíquese el presente decreto por el Secretario Municipal, de conformidad con lo dispuesto en el artículo 151 del DFL Nº 458/76 del MINVU.
+4.- Incorpórese el presente decreto en la página Web de la Municipalidad de Las Condes.
