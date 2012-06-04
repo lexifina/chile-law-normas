@@ -1,0 +1,1 @@
+1º.- Modifícase la resolución exenta Nº 10 de 2012, del Ministerio de Salud , Subsecretaría de Redes Asistenciales, que reconoce establecimientos urbanos y rurales de atención primaria de salud, agregando, en el punto 2º, entre los siguientes establecimientos rurales:
