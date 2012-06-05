@@ -1,0 +1,3 @@
+Modifícase la Concesión de Servicio Público de Telefonía Digital Avanzado, señalada en la letra e) de los Vistos, otorgada a VTR Móvil S.A., RUT Nº 76.060.983-8, en el sentido que su nuevo titular es la empresa VTR Wireless S.A., RUT Nº 76.114.143-0, ambas con domicilio para estos efectos en Reyes Lavalle Nº 3340, piso 10, comuna de Las Condes, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
