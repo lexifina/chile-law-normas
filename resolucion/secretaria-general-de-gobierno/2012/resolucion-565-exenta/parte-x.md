@@ -1,0 +1,11 @@
+1.- Apruébase el documento Bases Administrativas y Técnicas del "Fondo de Iniciativas Locales para Organizaciones Sociales, año 2012" y anexos, cuyos textos pasan a formar parte integrante de la presente resolución exenta, y llámase a participar del concurso a todas las organizaciones destinatarias señaladas en el documento aprobado, en los plazos y con las formalidades expresadas en los precitados documentos que se aprueban por este acto.
+2.- Deléganse en los Secretarios(as) Regionales Ministeriales de Gobierno de cada una de las regiones del país, las siguientes facultades, en relación al Concurso Público indicado en el Nº 1 de la parte resolutiva de la presente resolución exenta, respecto de proyectos de su respectiva región:
+a) Declarar inadmisibles las postulaciones.
+b) Firmar los convenios de ejecución de proyectos.
+e) Solicitar informes relacionados con la ejecución de los proyectos, realizar visitas e inspecciones en terreno y hacer observaciones.
+d) Hacer efectivas las garantías y enviar al Consejo de Defensa del Estado y al respectivo Director Regional de Impuestos Internos los antecedentes necesarios para iniciar las acciones que en derecho correspondan.
+e) Responder todas las solicitudes efectuadas por las organizaciones, y en especial aprobar las solicitudes de adecuación de la ejecución de determinados proyectos, incluida la modificación a la fecha de ejecución, su correspondiente rendición posterior y cambiar los gastos de una categoría de gastos financiables a otra, así como adecuar los presupuestos que formulen las organizaciones, siempre que no se alteren en lo sustancial los proyectos ya adjudicados.
+f) Facilitar el cierre de los proyectos adjudicados en los concursos, conjuntamente con todos los trámites necesarios para la rendición del fondo, y aceptar las solicitudes de renuncia a los saldos a favor de las organizaciones.
+3.- Impútase el gasto efectivamente irrogado al subtítulo 24, ítem 03, asignación 318, del presupuesto vigente de este Ministerio.
+4.- La presente resolución exenta deberá publicarse en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimare procedentes.
+Las bases administrativas, anexo y formato tipo de convenio que se aprueban por este acto estarán disponibles íntegramente en el sitio web www.fondodeiniciativaslocales.gob.cl.
