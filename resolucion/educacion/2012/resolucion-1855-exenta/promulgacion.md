@@ -1,0 +1,1 @@
+Anótese, notifíquese y comuníquese.- Por orden de la Secretaria Ministerial de Educación de la Región Metropolitana, Ingrid Contreras Morales, Jefe Regional de Inspección - Unidad de Subvenciones, Secretaría Ministerial de Educación Región Metropolitana.
