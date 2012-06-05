@@ -1,0 +1,3 @@
+ESTABLECE ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD ÑUBLE
+Núm. 182 exento.- Santiago, 18 de mayo de 2012.- Vistos: Ordinario Nº 428 de fecha 26 de abril 2012, del Director del Servicio de Salud Ñuble; lo dispuesto en el artículo 81° de la ley Nº 18.834; lo establecido en el artículo 9° del DS Nº 140, de 2004, del Ministerio de Salud; lo señalado en el Nº 22 del artículo 1° del DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24° y 32° Nos 8, 12 y 35 de la Constitución Política de la República de Chile.
+Decreto:
