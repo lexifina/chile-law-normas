@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante a contar del 18 al 20 de abril del año 2012, para que reemplace al señor Alfredo Moreno Charme, Ministro de Relaciones Exteriores, a don Cristian Larroulet Vignau, Ministro Secretario General de la Presidencia.
