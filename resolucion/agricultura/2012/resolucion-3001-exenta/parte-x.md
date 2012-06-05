@@ -1,0 +1,2 @@
+Modifícase el numeral 7 de la resolución Nº 1.254, de 1991, en el sentido de incorporar un nuevo inciso segundo:
+"No obstante que se otorgue la autorización indicada en el inciso anterior, los Centros Científicos y de Investigación podrán solicitar al Servicio que se autorice, mediante resolución del Director Regional respectivo, los lugares de cuarentena de manera permanente, debiendo cada 6 meses acreditarse que cumplen con las condiciones establecidas en la presente resolución".
