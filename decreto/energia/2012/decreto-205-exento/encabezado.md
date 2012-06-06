@@ -1,0 +1,3 @@
+FIJA PRECIOS DE REFERENCIA PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO Y DETERMINA EL COMPONENTE VARIABLE PARA EL CÁLCULO DE LOS IMPUESTOS ESPECÍFICOS ESTABLECIDOS EN LA LEY N° 18.502
+Núm. 205 exento.- Santiago, 5 de junio de 2012.- Vistos: Lo dispuesto en la ley N° 20.493; en el decreto supremo Nº 332, de 2011, del Ministerio de Hacienda, que aprueba reglamento para la aplicación del Sistema de Protección al Contribuyente ante las Variaciones en los Precios Internacionales de los Combustibles, creado por el Título II de la ley Nº 20.493, y otras materias; en el Of. Ord. N° 192, de 2012, de la Comisión Nacional de Energía, y en la Resolución N° 1600, de 2008, de la Contraloría General de la República, y en uso de las facultades que me confiere la ley,
+Decreto:
