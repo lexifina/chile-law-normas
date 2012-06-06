@@ -1,0 +1,1 @@
+Artículo tercero: Entiéndase incorporado al presente decreto y constituyente de esta norma técnica, un anexo que contiene las listas consolidadas de principios activos contenidos en productos farmacéuticos que deben establecer su equivalencia terapéutica mediante estudios in vivo o in vitro y las listas de productos farmacéuticos que servirán de referencia para los mismos.
