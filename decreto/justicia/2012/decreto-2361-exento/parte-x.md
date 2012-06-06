@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Medio Ambiental y de Desarrollo Social Camino de Montaña", la que podrá usar también el nombre de "Corporación Camino de Montaña", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de febrero y 3 de noviembre, ambas de 2011, otorgadas ante la Notario Público de Santiago, doña Nancy de la Fuente Hernández.
