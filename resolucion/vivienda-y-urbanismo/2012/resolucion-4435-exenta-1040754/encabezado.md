@@ -1,0 +1,12 @@
+LLAMA A POSTULACIÓN NACIONAL ESPECIAL PARA EL DESARROLLO DE PROYECTOS DEL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR PARA SISTEMAS SOLARES TÉRMICOS EN LAS VIVIENDAS SOCIALES, PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, VALPARAÍSO, O'HIGGINS, LA ARAUCANÍA, LOS RÍOS, LOS LAGOS, AYSÉN Y MAGALLANES; FIJA EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 31 de mayo de 2012.- Hoy se resolvió lo que sigue:
+Núm. 4.435 exenta.- Visto:
+1. El DS Nº 255, de 2006 (V. y U.) , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, en especial lo dispuesto en su artículo 5º, en su Título II, letra b.5, sobre Colectores Solares en las Viviendas y su artículo 13, sobre los Llamados a Postulación;
+2. La resolución exenta Nº 214, de fecha 9 enero de 2012, del Ministerio de Vivienda y Urbanismo, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2012 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+3. La circular Nº 2, de fecha 6 de enero de 2012, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi Minvu y Directores Serviu, de todas las Regiones, mediante la cual informa el Programa Habitacional del año 2012 y en especial lo que señala en punto 4. y en el párrafo 2º del punto 5.3.
+4. La resolución exenta Nº 3.418, de fecha 2 de mayo de 2012, que modifica la resolución exenta Nº 214 (V. y U.), de 2012, en el sentido de sustituir la Tabla inserta en su resuelvo, en especial, en lo referido sobre el aumento del monto de recursos destinados en el Programa de Protección del Patrimonio Familiar - Subsecretaría Energía, DS Nº 255 (V. y U.), de 2006, y
+Considerando:
+. La necesidad de atender a las familias que requieren mejorar su calidad de vida, incorporando energías renovables, que les permitirá el calentamiento de agua sanitaria, mediante el uso de sistemas solares térmicos, financiados por un subsidio del Programa de Protección del Patrimonio Familiar.
+. Que se ha estimado necesario establecer en casos excepcionales, condiciones especiales para el otorgamiento de dichos beneficios, las que serán calificadas por el Serviu respectivo, permitiéndoles cumplir sólo los principales requisitos de postulación del DS Nº 255 (V. y U.), de 2006.
+. Que se han aumentado los recursos destinados para Colectores Solares del presente año, dicto la siguiente
+Resolución:
