@@ -1,4 +1,4 @@
-SUSTITUYE DECRETO Nº297, DE 2002, QUE REGLAMENTA EL PROGRAMA DE PERFECCIONAMIENTO DOCENTE EN AREAS PRIORITARIAS DE LA ENSEÑANZA BASICA Y MEDIA, EN LA FORMA QUE SEÑALA
+SUSTITUYE DECRETO Nº297, DE 2002, QUE REGLAMENTA EL PROGRAMA DE PERFECCIONAMIENTO DOCENTE EN AREAS PRIORITARIAS DE LA EDUCACIÓN PARVULARIA PRIMER Y SEGUNDO NIVEL DE TRANSICION, BASICA Y MEDIA, EN LA FORMA QUE SEÑALA
 Núm. 113.- Santiago, 27 de abril de 2004.- Considerando:
 Que, el Ministerio de Educación ha estimado pertinente efectuar modificaciones de forma respecto de los procedimientos establecidos para las diferentes modalidades de perfeccionamiento que regulaba el decreto supremo de Educación Nº 297 de 2002,
 Que, el Supremo Gobierno, a través de esta Secretaría de Estado ha resuelto incorporar dos nuevas modalidades de perfeccionamiento destinadas a los profesionales de la educación,
