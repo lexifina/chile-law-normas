@@ -1,0 +1,1 @@
+Otórguese a los Tripulantes de Máquinas, titulados conforme a las normas del Reglamento aprobado por DS (M) Nº 90, de 1999 , que así lo soliciten, la matrícula de Tripulante de Máquinas de Naves Especiales de Pesca.
