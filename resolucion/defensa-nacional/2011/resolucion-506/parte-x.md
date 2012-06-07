@@ -1,0 +1,1 @@
+Otórguese a los Oficiales de Máquinas, titulados conforme a las normas del Reglamento aprobado por DS (M) Nº 90, de 1999, que así lo soliciten y que cumplan con los tiempos de embarco en las calidades respectivas, que en cada caso establece el Reglamento aprobado por DS (M) Nº 680, de 1985 , el título equivalente al que poseen, para embarcarse en naves o buques de pesca.
