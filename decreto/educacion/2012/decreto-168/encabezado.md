@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 113, DE 2004, QUE REGLAMENTA EL PROGRAMA DE PERFECCIONAMIENTO DOCENTE EN ÁREAS PRIORITARIAS DE LA ENSEÑANZA BÁSICA Y MEDIA EN LA FORMA QUE SEÑALA
+Núm. 168.- Santiago, 26 de marzo de 2012.- Considerando:
+Que el Ministerio de Educación estima pertinente efectuar modificaciones respecto de los procedimientos establecidos para las diferentes modalidades de perfeccionamiento que regula el decreto supremo Nº 113, de 2004, de Educación;
+Que esta Secretaría de Estado estima conveniente incorporar en el Programa de Perfeccionamiento Docente a los profesionales de la educación que se desempeñan en los establecimientos educacionales regidos por el DFL Nº 2, de 1998, del Ministerio de Educación, y por el DL Nº 3.166, de 1980, en el nivel de educación parvularia primer y segundo nivel de transición;
+Que el Supremo Gobierno, a través de esta Secretaría de Estado, ha resuelto suprimir una de las modalidades de perfeccionamiento establecidas en el mencionado decreto supremo;
+Que, en consecuencia, se hace necesario introducir diversas modificaciones a dicho cuerpo reglamentario, y
+Visto: Lo dispuesto en los artículos 1°, 2° y 4° de la ley Nº 18.956, que Reestructuró el Ministerio de Educación; Partida 09, Capítulo 01, Programa 04, Subtítulo 24, ítem 03, Asignación 133, Glosa 06, de la Ley Nº 20.481 de Presupuestos para el Sector Público del año 2011; Párrafo II, Título II, del DFL Nº 1, de 1996, del Ministerio de Educación, que fija el texto refundido, coordinado y sistematizado de la ley Nº 19.070, que aprobó el Estatuto de los Profesionales de la Educación; decreto supremo Nº 113, de 2004, del Ministerio de Educación, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
