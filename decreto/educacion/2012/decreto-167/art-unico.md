@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Harald Beyer Burgos, RUT Nº 8.994.421-K, como representante del Presidente de la República ante el Consejo Universitario de la Universidad de Chile.
