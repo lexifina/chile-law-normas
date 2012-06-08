@@ -1,0 +1,7 @@
+1. Modifícase la resolución exenta N° 5.094 (V. y U.), de fecha 24 de agosto de 2011 , en el siguiente sentido:
+a) Reemplázanse en cuadro inserto en el Resuelvo 1 las filas que a continuación se indican:
+2. De los subsidios asignados mediante la resolución citada en el Visto d) precedente, se imputarán 2.332,5 Unidades de Fomento a los recursos dispuestos para el Fondo Solidario de Vivienda del Programa de Reconstrucción de Viviendas, de la Región del Biobío, para el año 2011 y 60 Unidades de Fomento a los recursos dispuestos para el Fondo Solidario de Vivienda de la Región del Biobío, para el año 2012.
+3. Modifícase la resolución exenta N° 4.669 (V. y U.), de fecha 4 de agosto de 2011 , en el siguiente sentido:
+b) Reemplázanse en cuadro inserto en el Resuelvo 1 las filas que a continuación se indican:
+4. De los subsidios asignados mediante la resolución citada en el Visto e) precedente, se imputarán 1.397,5 Unidades de Fomento a los recursos dispuestos para el Fondo Solidario de Vivienda del Programa de Reconstrucción de Viviendas, de la Región del Biobío, para el año 2011 y 120 Unidades de Fomento a los recursos dispuestos para el Fondo Solidario de Vivienda de la Región del Biobío, para el año 2012.
+5. Establécese que las resoluciones exentas N° 5.094 (V. y U.), de fecha 24 de agosto de 2011 y N° 4.669 (V. y U.), de fecha 4 de agosto de 2011, se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
