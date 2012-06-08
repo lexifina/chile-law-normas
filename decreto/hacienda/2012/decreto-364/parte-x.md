@@ -1,0 +1,2 @@
+Nómbrase, a contar del 2 de abril de 2012, a don Cristián Daniel Muñoz Carreño, RUT N° 9.238.526-4, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4 de la Escala Única de Sueldos, destinado en la VIII Región del Biobío.
+El señor Muñoz Carreño, por razones impostergables de buen servicio, asumirá sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
