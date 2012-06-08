@@ -1,0 +1,5 @@
+AMPLÍA PLAZO DE POSTULACIÓN NACIONAL PARA SELECCIÓN DE PROYECTOS QUE SERÁN CALIFICADOS A TRAVÉS DEL SISTEMA DE CALIFICACIÓN ENERGÉTICA DE VIVIENDAS EN CHILE
+Santiago, 5 de junio de 2012.- Hoy se resolvió lo que sigue:
+Núm. 4.515 exenta.- Visto: Lo dispuesto en el DL Nº 1.305, de 1975; la resolución exenta Nº 1.798, del Ministerio de Vivienda y Urbanismo, de fecha 28 de febrero de 2012, que aprobó el Manual de Procedimientos del Sistema de Calificación Energética de Viviendas en Chile; la resolución exenta Nº 3.430, del Ministerio de Vivienda y Urbanismo, de fecha 2 de mayo de 2012, que llamó a Postulación Nacional para la Selección de Proyectos que deseen Calificarse a través del Sistema de Calificación Energética de Viviendas en Chile; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando: La necesidad planteada por los interesados de extender el plazo de recepción de antecedentes para proyectos que deseen ser calificados a través del Sistema de Calificación Energética de Viviendas en Chile.
+Resolución:
