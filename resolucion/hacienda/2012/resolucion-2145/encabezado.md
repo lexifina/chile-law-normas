@@ -1,0 +1,3 @@
+ASIGNA A DON ESTEBAN GONZALO RIOSECO BAUER COMO ABOGADO DEL SERVICIO DE TESORERÍAS
+Núm. 2.145.- Santiago, 15 de mayo de 2012.- Vistos: El art. 2°, N° 2, letra d) del DFL N° 1, de 1994, del Ministerio de Hacienda, Estatuto Orgánico del Servicio de Tesorerías, modificado por el art. 8° letra b) de la ley N° 19.506; el art. 5° letras g) y m) de este mismo DFL; los art. 61° letras e) y f), 79° y siguientes del DFL de Hacienda N° 29, de 2004, sobre texto refundido del Estatuto Administrativo; el Título V del Libro III del decreto ley N° 830, de 1974, sobre Código Tributario; la resolución N° 227, de 2000, de Tesorerías, y la resolución N° 1.600, de 2008, de la Contraloría General de la República, dicto la siguiente,
+Resolución:
