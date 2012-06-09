@@ -1,0 +1,2 @@
+Anótese y transcríbase a la Dirección de Control, Secretaría Municipal, Dirección de Asesoría Jurídica, Secretaría Comunal de Planificación, Dirección Coordinación de Área Urbana, Dirección de Obras Municipales, Dirección de Contabilidad y Finanzas, Dirección de Rentas, Inspector Técnico de Obra y pase al señor Secretario Municipal para su notificación al adjudicatario y publicación en el Diario Oficial.
+María Loreto Silva Rebeco, Alcaldesa (S).- Alfredo Egaña Respaldiza, Secretario Municipal.
