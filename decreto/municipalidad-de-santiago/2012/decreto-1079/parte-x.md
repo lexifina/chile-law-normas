@@ -1,0 +1,3 @@
+Suspéndase el calendario de pagos a favor de la Ilustre Municipalidad de Santiago, que Concesiones Santiago Sociedad Participante S.A., debe cumplir de acuerdo al "Contrato de Participación y Concesión del Proyecto Estacionamiento Subterráneo Plaza de la Justicia de Santiago", a partir de la cuota cuyo vencimiento estaba previsto para el día 25 de mayo de 2012, por la suma equivalente a 8.276 UF, hasta 60 días después de la fecha de aprobación del Proyecto por el Consejo de Monumentos Nacionales.
+Pasen los antecedentes a la Dirección de Asesoría Jurídica, la que deberá redactar la modificación del Contrato de Participación, según lo antes indicado.
+Notifíquese personalmente o por cédula, por el señor Secretario Municipal, el presente decreto a la empresa adjudicataria.
