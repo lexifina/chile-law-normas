@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos el concurso público para proveer un cargo de Jefe de Departamento, grado 5º EUR, para el Departamento de Desarrollo Urbano dependiente de la Secretaría Regional Ministerial Región de Tarapacá, con desempeño en la ciudad de Iquique, cuya convocatoria se publicó en el Diario Oficial del 1 de marzo de 2012.
