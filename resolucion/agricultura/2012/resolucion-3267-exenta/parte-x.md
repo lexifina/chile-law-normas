@@ -1,0 +1,1 @@
+1. Reconócese, para los efectos de intercambios comerciales de animales, productos y subproductos de origen porcino, al territorio de la República de México como "País Libre de Peste Porcina Clásica".
