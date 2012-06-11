@@ -1,0 +1,3 @@
+Modifícase la Concesión de Servicio Público Telefónico Local Inalámbrico, señalada en la letra e) de los Vistos, otorgada a la empresa Claro Servicios Empresariales S.A., RUT Nº95.714.000-9, en el sentido que su nuevo titular es la empresa Claro Comunicaciones S.A., RUT N°94.675.000-K, ambas con domicilio en Rinconada El Salto N°202, comuna de Huechuraba, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
