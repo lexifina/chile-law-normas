@@ -1,0 +1,1 @@
+Artículo 3º.- Para el cumplimiento de lo dispuesto en el inciso tercero del artículo 7º de la ley Nº 18.168, General de Telecomunicaciones, la Subsecretaría de Telecomunicaciones o el organismo que la reemplace contará con un plazo de 12 meses contado desde la publicación de esta ley en el Diario Oficial.
