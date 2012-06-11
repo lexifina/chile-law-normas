@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 31 de mayo de 2012.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- Rodrigo Pérez Mackenna, Ministro de Vivienda y Urbanismo.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Jorge Atton Palma, Subsecretario de Telecomunicaciones.
