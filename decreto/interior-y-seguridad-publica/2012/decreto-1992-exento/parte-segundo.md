@@ -1,0 +1,2 @@
+Artículo segundo: Hágase extensivo a este vehículo lo dispuesto respecto de estacionamiento en la resolución exenta Nº 6.423, de 31 de agosto de 2010, del Ministerio del Interior.
+En lo no modificado, se mantiene inalterable lo dispuesto en el decreto exento Nº 25, de 2012, y resolución exenta Nº 6.423, de 31 de agosto de 2010, ambos del Ministerio del Interior y Seguridad Pública. Acompáñese copia del presente decreto a los actos jurídicos individualizados.
