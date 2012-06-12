@@ -1,0 +1,1 @@
+Artículo primero: Agrega al artículo primero del decreto exento Nº 25, de 2012 , el vehículo Automóvil Hyundai Genesis GLS 3.3 Aut., color negro, año 2012, Placa Patente DWZC.67-1, cuya alta fue dispuesta por resolución exenta Nº 2.730, de 8 de mayo de 2012, del Ministerio del Interior y Seguridad Pública.
