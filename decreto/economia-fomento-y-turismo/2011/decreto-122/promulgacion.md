@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.- Andrés Allamand Zavala, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Evelyn Matthei Fornet, Ministra del Trabajo.
+Lo que transcribo a Ud. para su conocimiento.- Felipe Palacio Rives, Subsecretario de Pesca (S).
