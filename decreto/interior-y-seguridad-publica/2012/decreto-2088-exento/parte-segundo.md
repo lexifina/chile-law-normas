@@ -1,0 +1,1 @@
+Artículo segundo: Déjese sin efecto el decreto exento Nº 1.076, de 2009, del Ministerio del Interior , que autorizó el uso y la circulación en horario inhábil y sábados en la tarde, domingos y festivos a los vehículos que individualiza, arrendados para las Fiscalías de la X Región de Los Lagos, por haber caducado los correspondientes contratos de arrendamiento.
