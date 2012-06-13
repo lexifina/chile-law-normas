@@ -1,0 +1,4 @@
+1º.- Apruébase nuevo "Listado Oficial de Soluciones Constructivas para Aislamiento Acústico" en adelante Listado, documento que se entenderá forma parte integrante de la presente resolución.
+2º.- Derógase la resolución exenta Nº 245 (V. y U.), del 12 de enero de 2011 , que aprueba el "Listado Oficial de Soluciones Constructivas para Aislamiento Acústico".
+3º.- El presente listado considera la extensión de la vigencia hasta diciembre de 2012 de todas las soluciones constructivas para aislamiento acústico con vencimiento anterior a dicha fecha.
+4º.- Publíquese el listado que se aprueba en el número 1º de esta resolución en la página web del Ministerio de Vivienda y Urbanismo (www.minvu.cl), y manténganse ejemplares de éste a disposición de los interesados en el Departamento de Tecnologías de la Construcción, en el Centro de Documentación o Biblioteca del Sistema Integrado de Atención al Ciudadano y en la Oficina de Partes del Ministerio de Vivienda y Urbanismo.
