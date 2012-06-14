@@ -1,0 +1,1 @@
+Artículo 3°.- Los activos, pasivos y patrimonios finales de los Servicios de Bienestar que se extingan con ocasión de la implementación de la ley N° 20.424 y del presente Reglamento, constituirán los saldos iniciales del Servicio de Bienestar de la Subsecretaría para las Fuerzas Armadas del Ministerio de Defensa Nacional.
