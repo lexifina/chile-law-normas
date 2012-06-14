@@ -1,1 +1,0 @@
-Artículo 17º.- Corresponderá al Consejo Administrativo determinar los procedimientos o los documentos que los afiliados deberán presentar para la obtención de cualquier beneficio establecido en este Reglamento.
