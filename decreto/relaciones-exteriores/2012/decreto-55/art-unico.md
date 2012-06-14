@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortaleciendo la Democracia en Chile a través de la Producción de Conocimientos y el Diálogo", suscrito en Santiago, con fechas 13 y 22 de marzo de 2012; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
