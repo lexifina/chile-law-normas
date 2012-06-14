@@ -1,1 +1,0 @@
-1.- Derógase el Reglamento del Servicio de Bienestar de la Dirección Administrativa del Ministerio de Defensa Nacional, aprobado por el D. S. Nº 59 de 1995, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.

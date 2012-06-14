@@ -1,2 +1,0 @@
-Artículo 13º.- Para conceder un préstamo el Consejo Administrativo deberá considerar, especialmente, las posibilidades de recuperación de los dineros prestados. Además será requisito indispensable la constitución de la garantía de dos codeudores solidarios, que sean funcionarios de planta o a contrata de la institución y su solvencia será calificada por dicho Consejo Administrativo.
-Para solicitar cualquier tipo de préstamo el afiliado deberá tener por lo menos tres meses de afiliación ininterrumpida al Servicio, a excepción de los préstamos médicos.
