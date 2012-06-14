@@ -1,0 +1,4 @@
+DECLARA NORMA OFICIAL DE LA REPÚBLICA LAS NORMAS TÉCNICAS QUE INDICA
+Santiago, 11 de junio de 2012.- Hoy se decretó lo que sigue:
+Núm. 835 exento.- Visto: Lo solicitado por el Instituto Nacional de Normalización por Carta N° 3060-0238-11 de 22 de julio de 2011; el ord. N° 2138, de 18 de mayo de 2012, del Director (S) de Asuntos Económicos Bilaterales del Ministerio de Relaciones Exteriores; el oficio ord. N°369 de 28 de mayo de 2012, del Jefe de la División Técnica de Estudio y Fomento Habitacional del Minvu; el oficio N° 012691 de 20 de marzo de 2008, de la Contraloría General de la República, por el cual señaló que estos decretos no están afectos al trámite de toma de razón; el artículo 13º, letra c), del DL N° 1.305, de 1975; el artículo 3° del DFL N° 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones,
+Decreto:
