@@ -1,0 +1,2 @@
+Artículo 4°.- Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, conforme al artículo 14° del presente Reglamento, serán elegidos dentro del plazo de 45 días contados desde la fecha de publicación del presente Reglamento y asumirán a contar del día primero del mes siguiente a aquel en que se realice la votación.
+La Asociación de Funcionarios deberá designar al representante titular y suplente dentro del mismo plazo indicado en el inciso anterior, cuando proceda de acuerdo al artículo 13° del presente Reglamento.
