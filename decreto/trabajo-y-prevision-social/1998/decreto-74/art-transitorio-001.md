@@ -1,1 +1,0 @@
-Artículo 1º.- Mientras no se contemple en la Planta de la Subsecretaría de Aviación el cargo de Jefe del Servicio de Bienestar, las referencias que este Reglamento hace a aquel, se deberán entender efectuadas a quien el Jefe de la Organización asigne dichas funciones.
