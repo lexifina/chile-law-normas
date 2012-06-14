@@ -1,0 +1,2 @@
+Artículo 2°.- Los afiliados que con anterioridad a la entrada en vigencia del presente Reglamento, estuvieren disfrutando de algún préstamo u otro beneficio, estarán obligados a su restitución de acuerdo a las modalidades y condiciones establecidas al momento de su otorgamiento en sus respectivos Reglamentos de Servicios de Bienestar.
+El afiliado que presente su renuncia al Servicio de Bienestar, deberá pagar todas las obligaciones contraídas con anterioridad a la entrada en vigencia del presente Reglamento.
