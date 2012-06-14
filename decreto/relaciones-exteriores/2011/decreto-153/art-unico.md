@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Segundo Protocolo Adicional al Acuerdo de Complementación Económica Nº 42, suscrito entre la República de Chile y la República de Cuba, en Montevideo, el 11 de noviembre de 2010; cúmplase y publíquese en el Diario Oficial copia autorizada del Acuerdo. Los Anexos del Acuerdo se publicarán en la forma establecida en la ley 18.158.
