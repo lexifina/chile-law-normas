@@ -1,0 +1,5 @@
+Se deja sin efecto publicación del decreto exento N° 43, del Ministerio del Trabajo y Previsión Social, realizada en el Diario Oficial N° 40.271 de fecha 26 de mayo de 2012 , reemplazándose por la siguiente:
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DE LA SUBSECRETARÍA PARA LAS FUERZAS ARMADAS DEL MINISTERIO DE DEFENSA NACIONAL
+Núm. 43 exento.- Santiago, 5 de abril de 2012.- Visto: Lo dispuesto en la ley N° 11.764 artículo 134; ley N° 16.395 artículo 24; ley N° 17.538 artículo único, en el decreto supremo N° 28, de 1994, del Ministerio del Trabajo y Previsión Social; en la resolución N° 1.600, de 30 de octubre de 2008, de la Contraloría General de la República; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile.
+Decreto:
+Apruébase el siguiente Reglamento del Servicio de Bienestar de los funcionarios de la Subsecretaría para las Fuerzas Armadas del Ministerio de Defensa Nacional.
