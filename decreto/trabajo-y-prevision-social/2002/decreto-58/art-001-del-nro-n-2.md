@@ -1,2 +1,0 @@
-Artículo 1º.- El Servicio de Bienestar de la Dirección Administrativa del Ministerio de Defensa Nacional, en adelante "el Servicio", tiene por objeto contribuir al bienestar de sus afiliados y cargas familiares, cooperando a su adaptación al medio y a la elevación de sus condiciones de vida.
-El referido Servicio se regirá por el artículo 134 de la ley Nº 11.764, el artículo 24 de la ley Nº 16.395, la ley Nº 17.538, el D. S. Nº 28, de 1994, del Ministerio del Trabajo y Previsión Social, en adelante "El Reglamento General" y por el presente Reglamento.
