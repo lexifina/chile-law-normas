@@ -1,1 +1,0 @@
-Artículos Transitorios {ARTS. 1-3} Artículo 1°: Mientras no se contemple en la Planta de la Subsecretaría de Guerra el cargo de Jefe de Servicio de Bienestar, las referencias que este Reglamento hace a aquél se deberán entender efectuadas a quien el Jefe del Servicio asigne dichas funciones.
