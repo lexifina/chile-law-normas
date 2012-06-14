@@ -1,2 +1,0 @@
-Artículo 7º.- Los fondos del Servicio serán depositados en cuentas corrientes del Banco del Estado de Chile, las cuales deberán ser subsidiarias de la Cuenta Unica Fiscal y contra ellas podrán girar conjuntamente el Jefe del Servicio de Bienestar y el Jefe del Departamento de Recursos Económicos de la Dirección Administrativa.
-En caso de ausencia o impedimento de los giradores mencionados en el inciso primero, éstos serán reemplazados por los funcionarios que el Consejo Administrativo haya designado en calidad de suplentes.
