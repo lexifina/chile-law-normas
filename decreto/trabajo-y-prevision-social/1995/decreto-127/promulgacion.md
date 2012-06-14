@@ -1,2 +1,0 @@
-Tómese razón, comuníquese, publíquese e insértese en la Recopilación que corresponda de la Contraloría General de la República.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Jorge Arrate Mac-Niven, Ministro del Trabajo y Previsión Social.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.
-Lo que transcribo a US. para su conocimiento.- Saluda a US., Patricio Tombolini Véliz, Subsecretario de Previsión Social.
