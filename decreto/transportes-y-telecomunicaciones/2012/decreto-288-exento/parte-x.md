@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público Telefónico, otorgada a la empresa Telecomunicaciones Latinoamericanas S.A., RUT Nº 76.042.750-0, con domicilio en Avda. 11 de Septiembre Nº 2134, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos de inicio de obras, término de obras e inicio de servicio, autorizados mediante decreto supremo Nº 137 de 2007, del Ministerio de Transportes y Telecomunicaciones , según se indica a continuación.
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
