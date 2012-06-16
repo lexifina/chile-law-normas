@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Dharma Chile", con domicilio en la provincia de Osorno, Décima Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de junio de 2011 y 28 de febrero de 2012, otorgadas ante los Notarios Públicos de Santiago, don Rodrigo Patricio Ferrer Figueroa, la primera y don Roberto Loayza Casanova, suplente del titular don Alberto Mozó Aguilar, la segunda.
