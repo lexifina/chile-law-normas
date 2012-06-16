@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Boletín Oficial del Ejército y Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Allamand, Ministro de Defensa Nacional.
+Lo que se transcribe para su conocimiento.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
