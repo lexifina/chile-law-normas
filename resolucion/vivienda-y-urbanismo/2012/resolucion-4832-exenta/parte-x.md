@@ -1,0 +1,5 @@
+1º.- Apruébase la siguiente "Tabla de Espacios y Usos Mínimos para el Mobiliario del DS Nº 1 e Itemizado Técnico para Proyectos del Título I del DS Nº1":
+.
+2º.- La calidad tanto del proyecto como de las viviendas que lo conforman, será de exclusiva responsabilidad de la entidad patrocinante, quedando en consecuencia sujeta a lo establecido en el DFL Nº 458 de 1976, Ley General de Urbanismo y Construcciones, sobre Calidad de la Construcción.
+3º.- La "Tabla de Espacios y Usos Mínimos para el Mobiliario del DS Nº 1 e Itemizado Técnico para Proyectos del Título I del DS Nº1" que aprueba esta resolución, regirá a partir de la fecha de su publicación en el Diario Oficial, pudiendo aplicarse a proyectos ya ingresados al Serviu y/o en que la solicitud de permiso de edificación hubiere ingresado a la Dirección de Obras Municipales con anterioridad a su vigencia, por ser más favorables para el proyecto habitacional presentado, no siendo en ningún caso aplicable a proyectos ya aprobados por el Serviu.
+4º.- Deróguese la resolución exenta Nº 4.088 (V. y U.), de 2011 .
