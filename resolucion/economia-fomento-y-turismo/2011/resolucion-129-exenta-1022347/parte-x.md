@@ -1,2 +1,0 @@
-Artículo único: Modifíquese la resolución administrativa exenta N° 2.045, de 2010 , de esta Subsecretaría, en el sentido de insertar a continuación del inciso primero del artículo primero el siguiente inciso segundo:
-"En caso de ausencia o impedimento por cualquier causa de don Carlos Rodrigo Schultze Esturillo, ejercerá las funciones señaladas en la letra a. precedente, don Claudio Gonzalo Rubio Barrientos, funcionario del Departamento de Cooperativas, contratado asimilado a grado 7° EUS de la planta de profesionales de la Subsecretaría".
