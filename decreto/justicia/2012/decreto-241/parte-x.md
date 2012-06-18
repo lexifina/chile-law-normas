@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Deportes de la Municipalidad de Curicó", con domicilio en la comuna de Curicó, provincia de Curicó, Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 6 de abril, 2 de junio, ambas de 2011, y 5 de enero de 2012, otorgadas ante los Notarios Públicos de Curicó, don Fernando Salazar Sallorenzo, la primera y segunda, y don René León Manieu, la tercera.
