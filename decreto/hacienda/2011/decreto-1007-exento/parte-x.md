@@ -1,4 +1,4 @@
-Amplíase en los siguientes profesionales, la lista de peritos de las Regiones que se indican, de entre los cuales la entidad expropiante designará a los miembros de la Comisión encargada de determinar el monto provisional de la indemnización en un proceso expropiatorio, de conformidad a los decretos supremos Nos 692 y 540 , de Hacienda, de 1978:
+Amplíase en los siguientes profesionales, la lista de peritos de las Regiones que se indican, de entre los cuales la entidad expropiante designará a los miembros de la Comisión encargada de determinar el monto provisional de la indemnización en un proceso expropiatorio, de conformidad a los decretos supremos Nos 692 y 540, de Hacienda, de 1978:
 REGIÓN DE VALPARAÍSO
 Constructores Civiles:
 - Germán Andrés Pavez Muñoz
@@ -48,7 +48,7 @@ Arquitectos:
 - Ximena Susana Barrera Brito
 - Miguel Ángel Pérez Rojas
 - Pierre Henri Merlet Tassara
-- Andrés Aníbal Risco Caamaño.
+- Andrés Aníbal Risso Caamaño.
 REGIÓN DE ARICA Y PARINACOTA
 Constructores Civiles:
 - Germán Andrés Pavez Muñoz
