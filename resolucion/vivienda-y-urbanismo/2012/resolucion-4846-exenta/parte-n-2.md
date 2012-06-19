@@ -1,0 +1,4 @@
+2.- Modifícase la resolución exenta N° 1.108 (V. y U.), de 2012 , en el siguiente sentido:
+2.1.- Elimínase de la nómina de beneficiarios, al grupo código 79166, compuesto por 32 familias de la comuna de Coronel y un beneficio individual de la comuna de Hualqui, correspondiente a la siguiente persona:
+2.2.- Modifícanse en el resuelvo N° 1, correspondiente al número de postulantes seleccionados por región, las filas correspondientes a la Región del Biobío y al Total por las siguientes:
+2.3.- Reemplázanse en el resuelvo N° 2, correspondiente al monto de Unidades de Fomento comprometidas para el financiamiento de subsidios del Programa de Protección del Patrimonio Familiar, Título II, para la atención de los postulantes damnificados, las filas correspondientes a la Región del Biobío y al Total por las siguientes:
