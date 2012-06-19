@@ -1,0 +1,1 @@
+Exclúyase a don Pedro Jaime Bustamante Cortés, RUN Nº 3.567.543-4 de la Tercera Nómina Nacional de Síndicos, en la que fue incluida mediante decreto de Justicia Nº 98, de 2000, del Ministerio de Justicia .
