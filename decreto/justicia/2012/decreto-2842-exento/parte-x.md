@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Patagonia", con domicilio en la provincia de Coyhaique, Décimo Primera Región de Aysén del General Carlos Ibáñez del Campo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de mayo de 2011 y 12 de enero de 2012, otorgadas ante los Notarios Públicos de Valparaíso, doña Sonia Ravanal Toro, la primera, y de Santiago, don Félix Jara Cadot, la segunda.
