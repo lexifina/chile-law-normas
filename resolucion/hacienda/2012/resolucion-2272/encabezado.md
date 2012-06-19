@@ -1,0 +1,3 @@
+ASIGNA A PERSONA QUE INDICA EN LA FUNCIÓN DE ABOGADO DEL SERVICIO DE TESORERÍAS
+Núm. 2.272.- Santiago, 30 de mayo de 2012.- Vistos: El Art. 2°, N°2, letra d) del D.F.L. Nº 1, de 1994, del Ministerio de Hacienda, Estatuto Orgánico del Servicio de Tesorerías, modificado por el Art. 8º letra b) de la ley Nº 19.506; el Art. 5º letras g) y m) de este mismo D.F.L.; los Art. 61° letras e) y f), 79º y siguientes del DFL de Hacienda Nº 29, de 2004, sobre texto refundido del Estatuto Administrativo; el Título V del Libro III del decreto ley Nº 830, de 1974, sobre Código Tributario; la resolución Nº 227, de 2000, de Tesorerías, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, dicto la siguiente
+Resolución:
