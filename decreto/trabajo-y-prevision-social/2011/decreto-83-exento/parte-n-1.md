@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de la Dirección General de Deportes y Recreación (Digeder), aprobado por el DS Nº 73, de 27 de agosto de 1997, del Ministerio del Trabajo y Previsión Social , Subsecretaría de Previsión Social y su modificación, contenida en el DS Nº 20, de 16 de marzo de 1998 , de la misma Secretaría de Estado.
