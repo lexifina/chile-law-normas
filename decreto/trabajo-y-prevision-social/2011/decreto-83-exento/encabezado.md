@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO SERVICIO DE BIENESTAR DEL INSTITUTO NACIONAL DE DEPORTES DE CHILE Y DEROGA EL DECRETO Nº 73, DE 1997, Y SUS MODIFICACIONES
+Núm. 83 exento.- Santiago, 25 de julio de 2011.- Visto: Lo dispuesto en el artículo 134 de la ley Nº 11.764; artículo 24 de la ley Nº 16.395; artículo único de la ley Nº 17.538; en el DS Nº 28 de 1994, y en el DS Nº 73 de 1997, y sus modificaciones, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Decreto:
