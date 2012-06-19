@@ -1,0 +1,1 @@
+3.- Impútese la diferencia de 517 Unidades de Fomento asignadas en el punto 1 de esta Resolución, a los recursos autorizados para la Región de Valparaíso para el Programa de Protección del Patrimonio Familiar, del año 2012.
