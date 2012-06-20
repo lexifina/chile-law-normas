@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Voluntarios para Chile", que podrá usar también el nombre de "O.N.G. Voluntarios para Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº771, con fecha 8 de febrero de 2012, en la Notaría de Santiago, de don Raúl Iván Perry Pefaur, bajo la suplencia de don Ulises Aburto Spitzer.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
