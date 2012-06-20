@@ -11,8 +11,10 @@ baja densidad habitacional
 por Hectárea) 50.0 1/s/1000 hab
 Sectores con Alta
 Estacionalidad 30.0 1/s/1000 hab
-Sistemas de Agua Potable Rural 2.5 1/s/1000 hab
-Campamentos o faenas productivas 2.5 1/s/1000 hab
+Sistemas de Agua 2.5 1/s/1000 hab
+Potable Rural
+Campamentos o faenas 2.5 1/s/1000 hab
+productivas
 b) Fuentes Subterráneas
 Demanda Promedio Anual
 USOS VALOR UNIDAD
@@ -25,8 +27,10 @@ baja densidad habitacional
 por Hectárea) 650 m3/año/hab
 Sectores con Alta
 Estacionalidad 450 m3/año/hab
-Sistemas de Agua Potable Rural 79 m3/año/hab
-Campamentos o faenas productivas 79 m3/año/hab
+Sistemas de Agua 79 m3/año/hab
+Potable Rural
+Campamentos o 79 m3/año/hab
+faenas productivas
 Demanda Máxima Puntual
 USOS VALOR UNIDAD
 Sectores mixtos con
@@ -38,8 +42,10 @@ baja densidad habitacional
 por Hectárea) 50.0 1/s/1000 hab
 Sectores con Alta
 Estacionalidad 30.0 1/s/1000 hab
-Sistemas de Agua Potable Rural 2.5 1/s/1000 hab
-Campamentos o faenas productivas 2.5 1/s/1000 hab
+Sistemas de Agua 2.5 1/s/1000 hab
+Potable Rural
+Campamentos o 2.5 1/s/1000 hab
+faenas productivas
 B.- REQUERIMIENTO DE AGUA PARA RIEGO
 a) Fuentes Superficiales
 USOS VALOR UNIDAD
@@ -47,15 +53,19 @@ Demanda de agua para riego 2.5 1/s/Há
 b) Fuentes Subterráneas
 Demanda Promedio Anual
 USOS VALOR UNIDAD
-Demanda de agua para riego 15,000 m3/año/Há
+Demanda de agua 15,000 m3/año/Há
+para riego
 Demanda Máxima Puntual
 USOS VALOR UNIDAD
-Demanda de agua para riego 2.5 1/s/Há
+Demanda de agua 2.5 1/s/Há
+para riego
 C.- REQUERIMIENTO DE AGUA PARA MINERIA METALICA
 USOS VALOR UNIDAD
-Consumo en la Mina 0.10 m3 por Tonelada de
+Consumo en la Mina 0.10 m3 por
+Tonelada de
 Mineral
-Flotación 0.80 m3 por Tonelada de
+Flotación 0.80 m3 por
+Tonelada de
 Mineral para
 producción diaria
 menor o igual que
@@ -76,9 +86,8 @@ D.- REQUERIMIENTO DE AGUA PARA MINERIA NO METALICA
 USOS VALOR UNIDAD
 Producción de Nitrato 10.0 m3 por Tonelada
 Producida
-Producción de Carbonato de
-Litio 20.0 m3 por Tonelada
-Producida
+Producción de Carbonato 20.0 m3 por Tonelada
+de Litio Producida
 Producción de Yodo 1,400 m3 por Tonelada
 Producida
 Producción de Yodo 2.0 m3 por Tonelada de
@@ -224,7 +233,8 @@ Fabricación de Productos
 Metálicos, Maquinaria y
 Equipo
 Construcción maquinaria 6.0 m3/Ton
-Ñ.- REQUERIMIENTOS DE AGUA PARA CENTRALES HIDROELECTRICAS USOS VALOR UNIDAD
+Ñ.- REQUERIMIENTOS DE AGUA PARA CENTRALES HIDROELECTRICAS USOS
+VALOR UNIDAD
 Central hidroeléctrica de
 Pasada Q ≤ P/10*H m3/s
 El caudal debe mantener la relación indicada entre Potencia (KW) y la altura de caída H(m)
