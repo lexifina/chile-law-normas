@@ -1,0 +1,1 @@
+Por resolución SII Nº 12, de 24 de mayo de 2012, se designó a don Juan Carlos Pesce García, RUT Nº 5.728.719-5, como Secretario Titular en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie, con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Puerto Montt.
