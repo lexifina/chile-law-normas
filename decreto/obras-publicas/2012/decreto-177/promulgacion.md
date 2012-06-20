@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Laurence Golborne Riveros, Ministro de Obras Públicas.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.- Luis Mayol Bouchon, Ministro de Agricultura.- Hernán de Solminihac Tampier, Ministro de Minería.- Sergio del Campo Fayet, Ministro de Energía (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., María Loreto Silva Rojas, Subsecretaria de Obras Públicas.
