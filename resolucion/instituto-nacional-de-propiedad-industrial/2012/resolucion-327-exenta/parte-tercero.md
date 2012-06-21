@@ -1,0 +1,1 @@
+Artículo tercero: Concédese un término adicional de dos días hábiles para aquellos plazos asociados a procedimientos administrativos llevados adelante ante este Servicio, que se encontraren corriendo durante los días jueves 27 y/o viernes 28 de junio, conforme lo autoriza el artículo 26° de la ley Nº 19.880.
