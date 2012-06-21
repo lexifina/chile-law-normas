@@ -1,0 +1,1 @@
+Artículo segundo: Concédese una ampliación de los plazos asociados a procedimientos administrativos llevados adelante ante este Servicio, en términos que todos aquellos plazos que venzan los días jueves 27 y/o viernes 28 de junio de 2012, se entenderá que vencen el día 4 de julio del mismo año, conforme lo autoriza el artículo 26° de la ley Nº 19.880.
