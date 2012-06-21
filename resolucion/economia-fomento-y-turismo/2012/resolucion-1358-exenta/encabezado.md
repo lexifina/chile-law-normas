@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN Nº 3.013 EXENTA, DE 2011, QUE DELEGA FUNCIONES DIRECTIVAS QUE INDICA
+Núm. 1.358 exenta.- Santiago, 14 de junio de 2012.- Vistos: Las facultades que me confieren los artículos 5º y 41º del decreto con fuerza de ley Nº1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Nº 20.557; en la resolución administrativa exenta Nº 3.013, de 2011, de esta Subsecretaría, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando: Que, por razones de buen servicio, es necesario delegar a la señora Dinamarca Palma la función de efectuar, notificar y firmar el primer y segundo Informe de Desempeño y la Precalificación de los funcionarios asignados al Departamento Administrativo de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Resuelvo:
