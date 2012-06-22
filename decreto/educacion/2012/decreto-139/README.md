@@ -1,0 +1,6 @@
+# Decreto 139 de 2012, Ministerio de Educación: FIJA VALOR DE LA SUMA ADICIONAL A QUE SE REFIERE EL ARTÍCULO 17 DE LA LEY Nº 19.715 PARA EL AÑO 2012
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1041210&idVersion=2012-06-22>
+- Date: 2012-06-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de junio de 2012 (2012-06-22); publicada en el Diario Oficial el 22 de junio de 2012, promulgada el 5 de marzo de 2012)
+- Text layer: html
+- Units: 1
