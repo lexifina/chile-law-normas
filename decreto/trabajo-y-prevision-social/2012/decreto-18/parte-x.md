@@ -1,0 +1,6 @@
+1.- Nómbrase a don Juan Bennett Urrutia, RUT 5.611.976-0, en la Planta Directiva como Director Nacional Grado 2° EUS en forma provisional y transitoria del Servicio Nacional de Capacitación y Empleo, a contar del 9 de abril de 2012 o mientras no se nombre a un titular de conformidad al Art. 59° de la ley N°19.882.
+2.- Déjase establecido que el presente nombramiento provisional y transitorio, no podrá exceder del 9 de abril de 2013.
+3.- Se deja constancia que el señor Juan Bennett Urrutia tiene registrada su documentación en la Contraloría General de la República.
+4.- Por razones de buen servicio, la persona individualizada asumirá sus funciones sin esperar la total tramitación del presente decreto, de conformidad con lo dispuesto en el Art. 16 del decreto con fuerza de ley N°29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N°18.834.
+5.- Da cumplimiento a los artículos 12° y 13° del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N°18.834.
+6.- Impútese el gasto que demande la presente resolución al ítem 21.01.001, de Presupuesto vigente del Servicio Nacional de Capacitación y Empleo.
