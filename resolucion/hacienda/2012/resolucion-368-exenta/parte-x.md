@@ -1,0 +1,5 @@
+1.- Determínanse los siguientes valores como los costos directos de reproducción de la información solicitada a la Superintendencia de Casinos de Juego en el contexto de la Ley Nº 20.285:
+.
+2.- Establécese que tratándose del pago del soporte que se consigna en el literal a) del numeral precedente, la Superintendencia de Casinos de Juego hará entrega al solicitante de un recibo de pago que dé cuenta de ello. Respecto del cobro de los costos de las reproducciones consignadas en los literales b), c), d) y e) del aludido numeral, este organismo hará entrega al usuario de la boleta correspondiente al cliente, emitida por el proveedor que prestare el servicio de fotocopiado.
+3.- Déjase sin efecto la resolución exenta Nº 125, de 21 de marzo de 2011, de esta Superintendencia.
+4.- Publíquese la presente resolución en el Diario Oficial y en la página web: www.scj.cl, en la sección correspondiente al banner "Gobierno Transparente" y manténgase un ejemplar de ella a disposición del público, para su consulta, en las dependencias de esta Superintendencia.
