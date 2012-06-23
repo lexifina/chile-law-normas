@@ -1,0 +1,1 @@
+Artículo segundo: Modifícase el cuadro de períodos de descanso contenido en el artículo primero de la resolución exenta N° 2.082 , rectificada por la resolución exenta N° 2.302, citadas en Visto, en el sentido de sustituir el segundo período de descanso de la agrupación de concesiones N° 44 por el siguiente: "abril - junio 2014".
