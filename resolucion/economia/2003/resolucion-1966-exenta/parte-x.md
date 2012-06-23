@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.966, de 21 de agosto de 2003, de esta Subsecretaría, modifícanse los numerales 1º de las resoluciones Nº 1.891, de 1995, y Nº 1.758, de 2001, y el numeral Nº 2 de la resolución Nº 1.900, de 2001, todas de esta Subsecretaría, que autorizaron a PESQUERA ATITLAN S.A. para realizar actividades pesqueras extractivas con la nave "Don Roberto I", en el sentido de incorporar la siguiente característica náutica en esta última:
-Manga 10,40 m
