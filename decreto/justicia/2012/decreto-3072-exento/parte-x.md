@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Beneficencia Eliana Carrasco Bartet", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio la escritura pública de fecha 19 de agosto de 2011, otorgada ante el Notario Público de Santiago, doña Mercedes Moreno Guemes, suplente del titular don Camilo Valenzuela Riveros.
