@@ -1,0 +1,9 @@
+Por resolución exenta Nº 1.646, de 15 de junio de 2012, de esta Subsecretaría, autorízase a CAMANCHACA PESCA SUR S.A. para sustituir la nave "Don Roberto I", por una nave en construcción, cuyas características náuticas son las siguientes:
+Eslora de arqueo: 50,73 m.
+T.R.G.: 910,00
+Manga: 10,40 m3
+Capacidad de bodega: 1.248,00 m3
+Arte de Pesca: Cerco
+Fíjase como zona de operación de la nave reemplazante, individualizada precedentemente, las áreas marítimas que a continuación se indican, donde podrá capturar, por fuera del área de reserva artesanal, con red de cerco, los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre la III y IV Regiones: Jurel, Anchoveta, Sardina española; b) En el área marítima comprendida entre la V a VII y IX Regiones: Jurel; c) En el área marítima comprendida entre la XIV a X Regiones: Jurel; d) En el área marítima comprendida entre la V a VII y IX a X Regiones: Anchoveta, Sardina común, Merluza de cola.
+Autorízase a Camanchaca Pesca Sur S.A., para ampliar actividades pesqueras extractivas con la nave en construcción antes individualizada, en las áreas marítimas que se indican, donde podrá extraer, por fuera del área de reserva artesanal, con red de cerco, los siguientes recursos hidrobiológicos: a) En el área marítima comprendida entre la III y IV Regiones: Agujilla, Caballa, Cojinoba del norte, Machuelo o tritre, Merluza de cola, Sardina común, Jurel fino, Sardina redonda, Bonito, Cojinoba del sur, Dorado de altura; b) En el área marítima comprendida entre la V a VII y IX a X Regiones: Agujilla, Caballa, Cojinoba del norte, Machuelo o tritre, Sardina española, Bonito, Cojinoba del sur, Dorado de altura; c) En el área marítima correspondiente a Islas de Pascua, Salas y Gómez, Desventuradas y Archipiélago de Juan Fernández: Jurel de Juan Fernández, Jurelillo de Juan Fernández.
+Déjase sin efecto la resolución exenta citada en Visto, Nº 1.645, de 2012 , de esta Subsecretaría de Pesca.
