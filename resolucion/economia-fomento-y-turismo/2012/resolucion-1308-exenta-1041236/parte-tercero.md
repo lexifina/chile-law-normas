@@ -1,0 +1,1 @@
+Artículo tercero: En lo no modificado por la presente resolución permanece vigente lo dispuesto en la resolución N° 1.449, de 2009, y sus modificaciones, y N° 2.082, de 2011, del Servicio Nacional de Pesca.
