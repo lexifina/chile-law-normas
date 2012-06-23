@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 24 de abril de 2012, la renuncia voluntaria presentada por don César Jorge Barros Montero, RUT Nº 5.814.302-2, como representante del Presidente de la República ante el Consejo Superior de la Universidad de Los Lagos.
