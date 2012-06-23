@@ -1,0 +1,1 @@
+Tercera. Quienes comercialicen los equipos terminales de telefonía móvil aptos para el SAE, dispondrán de un plazo máximo de seis (6) meses contados desde la publicación de la presente norma, para adecuarse a ésta.
