@@ -1,0 +1,1 @@
+Sexta. Todos los equipos terminales de telefonía móvil, que se empiecen a comercializar en el país a partir del 1 de enero de 2014, y que fueren aptos para el SAE, deberán cumplir con la totalidad de los requisitos establecidos en el artículo 5º de la misma.
