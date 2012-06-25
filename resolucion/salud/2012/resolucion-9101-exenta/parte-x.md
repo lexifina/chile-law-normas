@@ -1,0 +1,5 @@
+1.- Otórgase nuevo plazo para efectuar declaración de artefactos a leña existentes en las comunas de Temuco y Padre Las Casas. El cual comprenderá el período desde el 1 de junio hasta el día 30 de septiembre de 2012.
+2.- La declaración establecida en el numeral precedente podrá efectuarse ingresando a la página web www.seremisalud9.cl, seleccionando el link Declaración de artefactos, o bien en dependencias del Departamento de Acción Sanitaria de esta Secretaría Regional Ministerial de Salud, oficina de atención de público, ubicada en calle Rodríguez Nº 1070, Temuco.
+3.- La Declaración de artefactos a leña podrá ser actualizada una sola vez cada año, en caso de existir alguna modificación, tales como cambio de artefactos en los sistemas de calefacción declarados.
+4.- Téngase presente que el no cumplimiento a la presente resolución, será sancionado por la Autoridad Sanitaria, de acuerdo a lo establecido en el libro X del Código Sanitario.
+5.- Publícase esta resolución en el Diario Oficial y en el Diario Austral de la comuna de Temuco.
