@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar de la fecha del presente decreto supremo, hasta 9 de junio de 2013, como Director de la Empresa Nacional de Minería en representación de S.E. el Presidente de la República, a don Guillermo Alfonso Ugarte Pérez de Arce, abogado, cédula nacional de identidad Nº 7.085.764-4.
