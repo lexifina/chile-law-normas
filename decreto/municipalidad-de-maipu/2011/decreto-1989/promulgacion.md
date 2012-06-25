@@ -1,0 +1,1 @@
+Transcríbase a las Direcciones de Obras Municipales, Control, Asesoría Jurídica, Operaciones, Inspección, Administración Municipal, Administración y Finanzas, Secpla, Secretaría Municipal, y hecho, archívese.- Santiago Bavestrello Cerda, Administrador Municipal.- José Gustavo Ojeda Espinoza, Secretario Municipal.
