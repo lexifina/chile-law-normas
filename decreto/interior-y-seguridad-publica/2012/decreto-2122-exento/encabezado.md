@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO EN LOS TÉRMINOS QUE SEÑALA Y MODIFICA DECRETO N° 2.226 EXENTO, DE 2007
+Santiago, 24 de mayo de 2012.- Hoy se decretó lo que sigue:
+Núm. 2.122 exento.- Visto: El oficio Nº 3.159 de 9 de mayo de 2012, del señor Gobernador Provincial de El Loa; la minuta interna de fecha 18 de mayo de 2012 del señor Jefe de la División de Gobierno Interior del Ministerio del Interior y Seguridad Pública; el decreto exento Nº 2.226, de 2007 del Ministerio del Interior; lo dispuesto en el decreto ley Nº 799, de 1974 y sus modificaciones, del Ministerio del Interior; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el oficio circular Nº 26, de abril de 2003, de Hacienda e Interior, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando: Que, atendidas las exigencias propias de la gestión de la Gobernación Provincial de El Loa, y los requerimientos de movilización para la realización de las labores propias de esa Gobernación, muchas de las cuales se desarrollan más allá del horario hábil y en días sábados en la tarde, domingos y festivos,
+Decreto:
