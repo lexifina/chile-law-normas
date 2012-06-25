@@ -1,0 +1,1 @@
+Artículo segundo: Modifícase el artículo primero del decreto exento Nº 2.226, de 2007, del Ministerio del Interior , en la parte que exime del uso de Disco Fiscal al vehículo asignado a la Gobernación de El Loa, Placa Patente BDDL.50-8, el que deberá circular con Disco Fiscal a que se refiere el artículo 3º del DL Nº 799, de 1974.
