@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Travolution", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de septiembre de 2011 y 29 de marzo de 2012, otorgadas ante los Notarios Públicos de Santiago, don Andrés Rubio Flores, la primera, y don Andrés Keller Quitral, suplente del titular don Andrés Rubio Flores, la segunda.
