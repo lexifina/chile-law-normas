@@ -1,0 +1,2 @@
+1. Compleméntase los recursos del proyecto "Mejor Vida I" de Los Ángeles, seleccionado mediante resolución exenta N° 8.460 (V. y U.), de 2011 y sus modificaciones, de acuerdo al siguiente cuadro:
+2. Los subsidios correspondientes a las familias incorporadas al proyecto señalado en el Resuelvo anterior, ascendentes a un total de 35.684,72 unidades de fomento, se imputarán a los recursos dispuestos para el año 2012, para el Programa Fondo Solidario de Vivienda de la Región del Biobío.
