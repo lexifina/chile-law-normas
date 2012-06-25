@@ -1,0 +1,3 @@
+1.- Acéptase, a contar del 1° de abril de 2012, la renuncia de doña Andrea Pinto-Agüero Corominas, RUT N° 11.476.783-2, al cargo de Consejero de la H. Junta General de Aduanas, de libre elección del Presidente de la República.
+2.- Nómbrase, a contar desde la fecha del presente decreto, a don Fernando Antonio Vargas Olivares, RUT 10.782.164-3, en el cargo de Consejero de la H. Junta General de Aduanas, de libre elección del Presidente de la República.
+Por razones impostergables de buen servicio, el señor Vargas Olivares asumirá sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
