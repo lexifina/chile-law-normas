@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 1 de abril de 2011, la renuncia presentada por don Rodrigo Luis de Aguirre Etcheberry, a su cargo de Director de la Empresa Nacional de Minería, en representación de S.E. el Presidente de la República, en el que fuera designado por decreto supremo Nº 72, de 9 de junio de 2010, del Ministerio de Minería .
