@@ -4,7 +4,7 @@ Estas áreas se subdividen a su vez por usos de suelo excluyentes en las siguien
 * Zona Residencial: ZH-1, ZH-2, ZH-3, ZH-4, ZH-5, ZH-
 6, ZH-7, ZH-8, ZH-9, ZH-10, ZH-11, ZH-12, ZH-13,
 ZH-14, ZH-1T, ZH-2T, ZH-3T- ZH-4T, ZH-5T, ZH-6T,
-ZH-7T.
+ZH-7T, ZH-8T.
 * Zona Residencial Equipamiento: ZHEQ-1.
 * Zona de Equipamiento: ZEQ-1, ZEQ-2, ZEQ-3, ZEQ-4,
 ZEQ-5, ZEQ-6, ZEQ-7.
