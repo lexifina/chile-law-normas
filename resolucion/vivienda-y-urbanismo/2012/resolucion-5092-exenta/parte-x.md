@@ -1,0 +1,5 @@
+Modifícase el resuelvo 8 de la resolución exenta N°701 (V. y U.), de 2011 , en el siguiente sentido:
+1. Sustitúyese en el inciso segundo la locución "el incremento de 3 UF señalado en la tabla precedente" por la expresión "el incremento de 3 UF señalado en la tabla contenida en inciso tercero".
+2. Agréganse, a continuación de la tabla inserta en el inciso tercero, los siguientes incisos, pasando los actuales incisos cuarto, quinto, sexto, a ser sexto, séptimo, octavo, respectivamente:
+"En casos excepcionales, previa resolución fundada, cada Serviu podrá reducir, reemplazar o establecer una o más de las actividades a que se refiere la tabla precedente, en atención a las particularidades propias del proyecto, manteniendo el monto máximo a asignar en un total de 11 UF.
+Con todo, el informe favorable del Revisor Estructural, aludido en el número 5 de la tabla precedente, no podrá en ningún caso eliminarse o reemplazarse, manteniéndose el honorario fijado en dicha tabla para esa actividad.".
