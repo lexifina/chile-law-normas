@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de abril de 2012, la renuncia voluntaria presentada por don Sergio Giacaman García, RUN Nº 14.354.950-K, Profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos del Ministerio de Planificación, en la Secretaría Regional Ministerial de Planificación y Coordinación Región del Biobío.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
