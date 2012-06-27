@@ -1,0 +1,5 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON SERGIO GIACAMAN GARCÍA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL REGIÓN DEL BIOBÍO
+Santiago, 18 de marzo de 2012.- Hoy se decretó lo que sigue:
+Núm. 17.- Visto: Lo dispuesto en la Ley 18.989, Orgánica del Ministerio de Planificación; en el decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, Estatuto Administrativo; en el decreto ley Nº 786, de 1974, en el cual se fijan normas para los nombramientos; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; las facultades que me concede el artículo 32º de la Constitución Política de la República y en los antecedentes adjuntos.
+Considerando: Que don Sergio Giacaman García ha presentado su renuncia voluntaria al cargo de Secretario Regional Ministerial de Planificación y Coordinación, Región del Biobío, a contar del 1 de abril de 2012, mediante carta de fecha 7 de marzo de 2012.
+Decreto:
