@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5º EUR, para el Departamento Técnico dependiente del Servicio de Vivienda y Urbanización Región del Bíobío, con desempeño en la ciudad de Concepción, cuya convocatoria se publicó en el Diario Oficial del 1 de marzo de 2012.
