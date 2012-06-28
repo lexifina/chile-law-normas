@@ -1,0 +1,1 @@
+Artículo único: Sustitúyese la lista de máquinas y equipos establecida por el decreto N° 370, de 2006, del Ministerio de Economía, Fomento y Reconstrucción por la contenida en el anexo del presente decreto que forma parte integrante de él.
