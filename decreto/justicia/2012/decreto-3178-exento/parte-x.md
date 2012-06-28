@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio Seminario San Rafael", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 30 de diciembre de 2010 y 4 de enero de 2012, otorgadas ante los Notarios Públicos de Valparaíso, doña Ana María Sordo Martínez, suplente del titular don Luis Enrique Fischer Yávar, la primera y don Luis Enrique Fischer Yávar, la segunda.
