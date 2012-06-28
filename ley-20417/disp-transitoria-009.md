@@ -1,1 +1,1 @@
-Artículo noveno.- Las normas establecidas en los Títulos II, salvo el párrafo 3º, y III del Artículo Segundo de la presente ley, que crean la Superintendencia del Medio Ambiente, entrarán en vigencia el mismo día que comience su funcionamiento el Tribunal Ambiental.
+Artículo noveno.- Las normas establecidas en los Títulos II, salvo el párrafo 3º, y III del Artículo Segundo de la presente ley, que crean la Superintendencia del Medio Ambiente, entrarán en vigencia el mismo día que comience su funcionamiento el Segundo Tribunal Ambiental.
