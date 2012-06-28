@@ -1,0 +1,4 @@
+I. Sustitúyese el párrafo 9 de la letra c) del numeral 10.1 del Capítulo III del Compendio de Normas Aduaneras por el siguiente:
+"También se podrá utilizar como documento de base, siempre y cuando correspondan a importaciones de mercancías de despacho especial y hasta por un valor facturado de US$ 1.000, aun cuando se trate de mercancías con carácter comercial, boletas de compraventa, facturas pro-forma, comprobante de la transacción emitido electrónicamente cuando la compraventa internacional se haya efectuado por este medio, en original, fotocopia o impresos computacionales, siempre que en dichos documentos se señale el tipo, descripción y cantidad de mercancías expedidas o enviadas, así como sus precios y los costos que origina su expedición".
+II. Como consecuencia de lo anterior, sustitúyase la página Cap. III-27 por la que se adjunta a esta resolución.
+III. La presente resolución empezará a regir a partir de la fecha de publicación en el Diario Oficial.
