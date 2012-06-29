@@ -1,0 +1,1 @@
+Artículo segundo.- Para el cumplimiento de lo dispuesto en el artículo 17 de la ley Nº 18.091, el decreto supremo que se dicte para fijar el porcentaje de esta asignación para el año 2012, producirá efectos a contar de la fecha de inicio de funciones de la Superintendencia de Educación, y se pagará en relación al período de trabajo de cada funcionario en la institución.
