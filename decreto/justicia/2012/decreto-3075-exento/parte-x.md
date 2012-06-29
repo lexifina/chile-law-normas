@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Fundación Arte Independiente "Cultura y Educación", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 13 de julio de 2011 y 22 de marzo de 2012, otorgadas ante la Notario Público de Santiago, doña María Gloria Acharán Toledo.
