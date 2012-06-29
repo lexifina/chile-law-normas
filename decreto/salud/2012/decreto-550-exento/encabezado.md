@@ -1,0 +1,3 @@
+DETERMINA NÓMINA DE EQUIPAMIENTOS Y MEDICAMENTOS CON QUE DEBE CONTAR EL BOTIQUÍN DE LAS ENTIDADES DEDICADAS AL TRANSPORTE AÉREO DE PERSONAS ENFERMAS Y ACCIDENTADAS
+Núm. 550 exento.- Santiago, 19 de junio de 2012.- Visto: El memorándum B 35/Nº 456 de 16 de mayo de 2012, del jefe (s) de la División de Políticas Públicas Saludables y Promoción; lo dispuesto en los artículos 7º y 8º del decreto Nº 83 de 10 de agosto de 2010 ; que aprueba el Reglamento para el Servicio de Transporte Aéreo de personas enfermas o accidentadas, y en los artículos 4º y 7º del decreto con fuerza de ley Nº 1 de 2005 , que fija el texto refundido coordinado y sistematizado del decreto ley Nº 2.763 de 1979 y de las Leyes Nº 18.933 y Nº 18.469, por lo que
+Decreto:
