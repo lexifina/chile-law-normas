@@ -1,0 +1,1 @@
+Artículo cuarto.- Para los efectos de los pagos mensuales del Subsidio a las trabajadoras, de conformidad al artículo 3° de la Ley N° 20.338, que se efectúen durante el año 2012, se considerará la información de las remuneraciones y cotizaciones previsionales pagadas correspondientes al cuarto mes anterior a la época en que se realice el pago del Subsidio.
