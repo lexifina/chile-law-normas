@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1° de mayo de 2012, la renuncia presentada por don Alejandro Fernando Román Díaz, Cédula Nacional de Identidad N° 4.500.248-9, al cargo de abogado integrante, en calidad de titular, del Tribunal de Contratación Pública, creado por el artículo 22 de la ley N° 19.866.
