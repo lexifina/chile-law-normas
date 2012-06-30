@@ -1,0 +1,3 @@
+Artículo tercero.- Durante los años 2012 y 2013, corresponderá a la SUSESO la fiscalización de la observancia de las disposiciones sobre el régimen del Subsidio, sin perjuicio de las atribuciones que corresponden a la Contraloría General de la República.
+Las instrucciones de la SUSESO serán obligatorias para todas las entidades que intervengan en las distintas actividades relacionadas con el Subsidio, durante el período referido en el inciso precedente.
+Durante el referido período, la Dirección del Trabajo deberá comunicar inmediatamente a la SUSESO y al SENCE, toda irregularidad que, en el ejercicio de sus funciones fiscalizadoras, observe en los contratos de trabajo y que se relacionen con el Subsidio.
