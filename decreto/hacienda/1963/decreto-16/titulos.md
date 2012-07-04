@@ -4,4 +4,4 @@ II.- De la declaración
 III.- De las medidas sanitarias y de desinfección
 IV.- De las penas y de su aplicación
 TITULO SEGUNDO De las marcas de animales vacunos y caballares
-TITULO TERCERO De las guías de libre tránsito de animales
+TITULO TERCERO De los documentos para el transporte de ganado
