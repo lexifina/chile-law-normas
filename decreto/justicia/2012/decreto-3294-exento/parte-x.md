@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Cuerpo de Bomberos de María Elena", con domicilio en la provincia de Tocopilla, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 17, con fecha 10 de junio de 2011, ante el Notario Público de María Elena, don Alejandro Gemmel Martínez.
