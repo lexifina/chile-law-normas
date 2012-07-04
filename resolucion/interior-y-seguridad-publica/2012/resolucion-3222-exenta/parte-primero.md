@@ -1,0 +1,1 @@
+Artículo primero: Rectifícase el error numérico en que se ha incurrido en el artículo primero del decreto Exento Nº 1.839, de 27 de abril de 2012, del Ministerio del Interior y Seguridad Pública , en el sentido que el número del motor del vehículo Placa Patente DRBZ.24-0 es YD25381268T y no el que se señalara YD253811268T en su texto.
