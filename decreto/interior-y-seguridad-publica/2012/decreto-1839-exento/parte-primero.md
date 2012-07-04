@@ -4,7 +4,7 @@ Marca : Nissan
 Modelo : Terrano DX D/C (D41205)
 Color : Plata
 Año : 2012
-Nº Motor : YD253811268T
+Nº Motor : YD25381268T
 Nº Chassis : 3N6PD23Y1ZK902823
 I.R.N.V.M. : DRBZ.24-0
 Placa Única : DRBZ.24-0.
