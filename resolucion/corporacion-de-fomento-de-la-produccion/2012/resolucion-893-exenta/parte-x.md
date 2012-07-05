@@ -1,0 +1,1 @@
+Prorrógase hasta el día 31 de diciembre de 2012, el plazo especial de cierre del Comité Centro Nacional de Productividad y Calidad, ChileCalidad, establecido en el numeral 2º de la parte resolutiva de la resolución exenta Nº2.674, de 27 de diciembre de 2011 , que ejecuta el Acuerdo de Consejo Nº2.710, adoptado en Sesión del día 16 de diciembre de 2011.
