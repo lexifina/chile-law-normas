@@ -1,0 +1,1 @@
+Autorízase a doña Marcela Patricia Aros Parra, RUT Nº 12.825.122-7, a cambiar la Región de aplicación del subsidio obtenido según resolución exenta Nº 5.115 (V. y U.), de 2010 , quien, a contar de la fecha de la total tramitación de esta resolución, deberá aplicarlo en la Región del Biobío y dentro del actual plazo de vigencia del certificado de subsidio habitacional.
