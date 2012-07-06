@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Banco Interamericano de Desarrollo (BID) Relativo al Desempeño de Actividades Remuneradas por Parte de Familiares Dependientes de sus Funcionarios en Chile, suscrito en Santiago el 6 de enero de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
