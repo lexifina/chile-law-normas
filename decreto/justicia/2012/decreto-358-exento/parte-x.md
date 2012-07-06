@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Fundación Educacional "Escuela Divina Providencia", con domicilio en la provincia de Choapa, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de diciembre de 2010 y 20 de julio de 2011, ambas otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
