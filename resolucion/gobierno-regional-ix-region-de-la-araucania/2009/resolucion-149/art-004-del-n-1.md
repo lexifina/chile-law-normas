@@ -1,3 +1,3 @@
 Artículo 4. Antejardines.
-El ancho mínimo de antejardín será el que se establezca para cada zona en el Artículo 16 de la presente Ordenanza.
-No obstante, cuando a lo menos en un 50 + 1% de los predios de la cuadra exista antejardín con un ancho diferente al establecido para el sector, el Director de Obras Municipales podrá exigir el ancho predominante. Para la aplicación de lo anterior, los sitios no construidos se consideran equivalentes a la exigencia de la norma midiéndose dicho porcentaje en metros lineales y no por número de predios.
+El ancho mínimo del antejardín será 5.0m. frente a las vías expresas, troncales y colectoras y de 3,0m. frente a las vías de servicio y locales, excepto para las zonas zhr1, zhr2, zm3, ze1, ze2, ze3, ze4, ze6, ze7; que se debe aplicar lo que se establezca para cada zona en el artículo 16 de la presente ordenanza.
+Se permitirán edificaciones en el antejardín solo del tipo caseta de portería, pérgola u otras de similar naturaleza según lo indicado en el articulo 2.5.8 de la oguc y se prohibirá el uso del antejardín para estacionamientos, excepto lo indicado en las tablas de uso de suelo.
