@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA CAROLINA CERÓN REYES AL CARGO DE DIRECTORA DEL SERVICIO DE SALUD METROPOLITANO OCCIDENTE
+Núm. 25.- Santiago, 16 de mayo de 2012.- Visto: La renuncia voluntaria presentada por la Dra. Carolina Cerón Reyes al cargo de Directora del Servicio de Salud Metropolitano Occidente que sirve en calidad de titular; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834; y teniendo presente las facultades que me confiere el artículo 32 N° 10 de la Constitución Política de la República de Chile,
+Decreto:
