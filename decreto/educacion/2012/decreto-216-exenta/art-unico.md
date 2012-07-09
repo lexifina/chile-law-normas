@@ -1,0 +1,1 @@
+Artículo único: Acéptase a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Sergio Rodrigo Mac-Lean Gómez, RUT Nº 7.344.364-4, como representante del Presidente de la República ante la Junta Directiva de la Universidad de Magallanes.
