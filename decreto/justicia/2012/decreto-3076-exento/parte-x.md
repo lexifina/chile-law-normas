@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Social Aires del Sur", con domicilio en la provincia de Cautín, Novena Región de La Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 17 de agosto de 2011 y 17 de febrero de 2012, otorgadas ante los Notarios Públicos de Temuco, don Carlos Alarcón Ramírez, la primera y don Jorge Elías Tadres Hales, la segunda.
