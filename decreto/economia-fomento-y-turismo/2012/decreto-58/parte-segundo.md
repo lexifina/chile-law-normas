@@ -1,0 +1,1 @@
+Artículo segundo: Establécese que los traspasos de cupos dispuestos en el artículo anterior no significan, en caso alguno, transferencias de presupuesto desde el Instituto Nacional de Estadísticas al Servicio Nacional del Consumidor.
