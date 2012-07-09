@@ -1,0 +1,8 @@
+I. Modifícase, como se indica, el Capítulo IV del Compendio de Normas Aduaneras :
+1. Agréguese en el inicio del primer párrafo del numeral 13.5, a continuación de las palabras "La exportación" la frase "y reexportación en los casos a que se refiere el párrafo tercero del numeral 13.5.1.1.".
+2. En el primer párrafo del numeral 13.5.1.1, elimínese la expresión "o reexportación" y reubíquese la frase "siempre que no corresponda a salida temporal" a continuación de la frase "hasta por un monto de US$2.000 facturado".
+3. Agréguese al numeral 13.5.1.1, el siguiente párrafo:
+"Estas empresas podrán tramitar un DUSSI de Reexportación, tratándose de mercancías que hubieren llegado al país por error o equivocación y, por tanto, no están amparadas en un documento de destinación aduanera, o, cuando se hubiere anulado la DIPS Courier que amparaba mercancías respecto a las cuales no se hubiere encontrado el consignatario o cuando éste se hubiere negado a recibirlas y las mercancías sean reenviadas al exterior. En estos casos se deberá señalar como Tipo de Operación el código 208, DUSSI Courier Reexportación. Estas mercancías quedarán sujetas, en lo que corresponda, a los procedimientos que se señalan en los numerales siguientes.".
+II. Como consecuencia de lo anterior, sustitúyase la página Cap. IV-40 por la que se adjunta a esta resolución.
+III. Las Empresas de Envíos de Entrega Rápida deberán presentar las DUSSI de Reexportación en forma manual, hasta que se señale la obligación de su presentación electrónica.
+IV. La presente resolución comenzará a regir a partir de la fecha de publicación en el Diario Oficial.
