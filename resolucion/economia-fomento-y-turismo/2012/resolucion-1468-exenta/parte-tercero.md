@@ -1,0 +1,1 @@
+Artículo tercero: Déjanse sin efecto las resoluciones exentas Nº 66, de 24 de enero de 2003 , y Nº 2.330, de 31 de diciembre de 2010 , ambas de este Servicio, publicadas en el Diario Oficial de 30 de enero de 2003 y 26 de enero de 2011, respectivamente.
