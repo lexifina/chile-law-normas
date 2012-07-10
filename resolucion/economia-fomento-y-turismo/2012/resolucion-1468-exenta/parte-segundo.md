@@ -1,0 +1,1 @@
+Artículo segundo: En el evento que el Servicio determine la existencia de mortalidades masivas, éste podrá ordenar otros sistemas de tratamiento y disposición final de mortalidad, los que deberán cumplir con las demás normativas vigentes.
