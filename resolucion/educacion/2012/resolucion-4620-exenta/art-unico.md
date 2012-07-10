@@ -1,0 +1,1 @@
+Artículo único: Delégase en los Secretarios Regionales Ministeriales de Educación de todo el país, la facultad de suscribir y aprobar los convenios de interoperabilidad para la verificación de datos educacionales que se celebren con los sostenedores de los establecimientos educacionales regidos por el DFL (Ed.) Nº 2, de 1998 y por el decreto ley Nº 3.166, de 1980.
