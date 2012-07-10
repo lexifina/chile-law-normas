@@ -48,7 +48,8 @@ Datum PSAD56.
 - Ubicación de la Planta Transmisora
 y Sistema Radiante : Fundo Esperanza, camino
 interior, San Pedro, comuna
-de Concepción, VIII Región.
+de San Pedro de la Paz,
+VIII Región.
 - Coordenadas geográficas : 36°51'10" Latitud Sur.
 73°04'29" Longitud Oeste.
 Datum PSAD56.
