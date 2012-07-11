@@ -1,0 +1,1 @@
+Artículo 3°: Con todo, el pago que se indica en el artículo anterior y que se refiere al pago como permiso por autorización por cada máquina de juego, se mantendrá vigente hasta que se introduzca su cobro en la Ordenanza de Derechos.
