@@ -1,0 +1,2 @@
+Artículo 2º: Los establecimientos que actualmente estén en funcionamiento sin patente comercial ni pago de derechos, deberán tramitar su patente respectiva sujeto al pago de una patente comercial conforme a las reglas de la Ley de Rentas Municipales y Ordenanza de Derechos.
+Además, los establecimientos de que trata esta ordenanza deberán pagar como permiso por autorización de máquinas de habilidad o destreza, por cada máquina, la cantidad de $7.000 semestrales.
