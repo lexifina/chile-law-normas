@@ -1,0 +1,1 @@
+Artículo primero.- El Ministerio de Transportes y Telecomunicaciones deberá emitir los decretos que aprueben los reglamentos que se establecen en la presente ley y los que aprueben las modificaciones correspondientes a reglamentos vigentes, dentro de los noventa días posteriores a la fecha de su publicación.
