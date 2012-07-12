@@ -1,0 +1,1 @@
+Segundo: Promúlguese el Plan Regional de Desarrollo Urbano de la Región del Libertador General Bernardo O'Higgins integrado por la Memoria Explicativa, los lineamientos de desarrollo urbano regional y Plano PRDU-1 que grafica el Plan de Desarrollo Urbano de la Región del Libertador General Bernardo O'Higgins.
