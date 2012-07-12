@@ -1,0 +1,1 @@
+Primero: Déjese sin efecto la resolución afecta Nº 15, de fecha 4 de febrero de 2009, del Gobierno Regional del Libertador General Bernardo O'Higgins que aprobó Plan Regional de Desarrollo Urbano Región de O'Higgins.
