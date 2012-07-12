@@ -1,0 +1,1 @@
+Artículo segundo: La Subsecretaría dictará una resolución aprobando los formatos de solicitud y modificación de concesión en el plazo máximo de 30 días contados desde la publicación del presente Reglamento en el Diario Oficial.
