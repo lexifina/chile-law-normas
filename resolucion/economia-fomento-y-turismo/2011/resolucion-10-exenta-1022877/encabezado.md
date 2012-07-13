@@ -1,3 +1,0 @@
-DELEGA FACULTAD DE FIRMA QUE INDICA
-Núm. 10 exenta.- Santiago, 4 de febrero de 2011.- Vistos: Las facultades que me confieren los artículos 5º y 41 de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; lo dispuesto en el decreto ley Nº 2.757, de 1979; en la ley Nº 19.496, que modifica la ley Nº 19.955, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la resolución administrativa exenta Nº 2.045, de 2010.
-Resuelvo:
