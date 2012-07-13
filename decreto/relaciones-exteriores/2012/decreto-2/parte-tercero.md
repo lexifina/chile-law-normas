@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la resolución 2020, de 22 de noviembre de 2011, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
