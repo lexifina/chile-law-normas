@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- Andrés Allamand Zavala, Ministro de Defensa Nacional.- Teodoro Ribera Neumann, Ministro de Justicia.
+Lo que transcribo a Us. para su conocimiento.- Ignacio Larraín Arroyo, Embajador, Director General Administrativo.

@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución 2020, aprobada por el Consejo de Seguridad de la Organización de las Naciones Unidas el 22 de noviembre de 2011.
