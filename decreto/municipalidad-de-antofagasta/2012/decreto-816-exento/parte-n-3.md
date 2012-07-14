@@ -1,0 +1,1 @@
+3. Desígnese al Departamento de Asesoría Urbana de la Secretaría Comunal de Planificación y a la Dirección de Obras Municipales mantener archivo del expediente técnico y copia de memoria explicativa, planos que grafiquen la ordenanza y texto técnico y texto aprobatorio, con el objeto que la comunidad pueda acceder a esta documentación.
