@@ -1,0 +1,2 @@
+Artículo 21º.- Interpretación de las normas reglamentarias.- La autoridad encargada de velar por el recto alcance y genuino sentido de las normas establecidas en el presente Reglamento, será el Intendente Regional, previa consulta vinculante al Consejo Regional.
+Lo anterior, es independiente y sin perjuicio de las prerrogativas y facultades de la Contraloría General de la República y de los tribunales de justicia.

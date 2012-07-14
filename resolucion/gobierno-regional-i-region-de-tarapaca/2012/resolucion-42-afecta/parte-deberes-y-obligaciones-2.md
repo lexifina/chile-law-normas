@@ -1,0 +1,1 @@
+Artículo 17º.- Del deber especial de difusión.- Las bases establecerán la obligación especial de los beneficiarios de difundir de manera destacada en sus iniciativas la fuente de financiamiento que otorga el Gobierno Regional.
