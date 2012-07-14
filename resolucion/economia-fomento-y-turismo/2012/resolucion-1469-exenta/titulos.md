@@ -1,0 +1,1 @@
+Primero: Establézcase el siguiente procedimiento de control para las naves pesqueras que operan sobre el recurso bacalao de profundidad y para la aplicación de las medidas de conservación de la CCRVMA:
