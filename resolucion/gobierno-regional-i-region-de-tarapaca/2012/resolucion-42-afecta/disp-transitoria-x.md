@@ -1,0 +1,1 @@
+Artículo transitorio.- El presente Reglamento regirá desde la fecha de publicación en el Diario Oficial de la resolución afecta del Intendente Regional que aprueba el texto de Reglamento, según acuerdo del Consejo Regional.
