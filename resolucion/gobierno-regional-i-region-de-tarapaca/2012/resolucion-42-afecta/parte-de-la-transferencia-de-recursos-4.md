@@ -1,0 +1,1 @@
+Artículo 14º.- Si los beneficiarios no cumplen en la ejecución con lo contemplado en el proyecto presentado y financiado, el Gobierno Regional podrá proceder de acuerdo a evaluación del caso a iniciar las acciones legales que correspondan.

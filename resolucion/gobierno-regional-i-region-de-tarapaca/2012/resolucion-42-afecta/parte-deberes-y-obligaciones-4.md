@@ -1,0 +1,2 @@
+Artículo 19º.- Incompatibilidades.- No podrán postular aquellas instituciones y/o ejecutores del sector público o privado, que posean proyectos de otros concursos con financiamiento FNDR, que no se encuentren finalizados en su ejecución dentro de plazos y/o rendidos y aprobados por el Gobierno Regional de Tarapacá.
+Los plazos de rendiciones quedan establecidos en el convenio respectivo que se suscribe entre el Gobierno Regional y la institución respectiva.
