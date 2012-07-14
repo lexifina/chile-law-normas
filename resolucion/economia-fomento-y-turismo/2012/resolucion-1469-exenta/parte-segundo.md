@@ -1,0 +1,1 @@
+Segundo: Déjase sin efecto la resolución Nº 507, de 23 de abril de 2001 , del Servicio Nacional de Pesca, que establece procedimientos para naves que operan en el recurso bacalao de profundidad y la aplicación de las medidas de conservación de CCRVMA.
