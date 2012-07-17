@@ -1,0 +1,1 @@
+1º Deróguese el decreto alcaldicio Nº 956, de fecha 24 de abril de 2012, y todas sus modificaciones posteriores, como asimismo cualquier disposición que se contraponga a la Ordenanza que a continuación se señala.
