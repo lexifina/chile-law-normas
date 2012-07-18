@@ -1,0 +1,4 @@
+1.- Desígnase, a contar de esta fecha, por razones impostergables de buen servicio, a don Christian Schalper Schwencke, Director de la División de Administración y Finanzas, funcionario de planta, grado 2 de la EUS, como subrogante en el cargo de Director de la División de Organizaciones Sociales.
+2.- Desígnase, a contar de esta fecha, por razones impostergables de buen servicio, a don Héctor Vargas Becerra, Jefe del Departamento de Recursos Humanos, funcionario de planta, grado 4 de la EUS, como subrogante en el cargo de Director de la División de Administración y Finanzas.
+3.- Desígnase, a contar de esta fecha, por razones impostergables de buen servicio, a don Claudio Cancino Vicente, Jefe de Departamento, funcionario de planta, grado 4 de la EUS, como subrogante en el cargo de Director de la Secretaría de Comunicaciones.
+4.- Déjase sin efecto el decreto exento Nº 502, de 26 de diciembre de 2011 , de esta Secretaría de Estado.
