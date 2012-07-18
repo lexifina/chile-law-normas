@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución Nº 2.002, aprobada por el Consejo de Seguridad de la Organización de las Naciones Unidas el 29 de julio de 2011.
