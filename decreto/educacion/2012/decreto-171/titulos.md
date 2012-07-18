@@ -1,0 +1,1 @@
+Artículo único: Establece los criterios, procedimientos y destino de los bienes adjudicados en el marco del Fondo de Equipamiento Científico y Tecnológico-Fondequip, de la Comisión Nacional de Investigación Científica y Tecnológica-Conicyt, al tenor del siguiente texto:
