@@ -1,0 +1,1 @@
+Cuatro. Incorpórese por la Asesoría Jurídica, la presente modificación en el texto de la resolución exenta Núm. 2.194, de 12 de noviembre de 2010, sobre delegación de facultades en el Instituto de Salud Pública de Chile.
