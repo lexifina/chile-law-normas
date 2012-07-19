@@ -1,0 +1,1 @@
+Artículo cuarto: Vélese por el Departamento de Fomento de las Artes e Industrias Creativas, en coordinación con la Secretaría del Fondo Nacional de Fomento del Libro y la Lectura, el fiel cumplimiento de lo ordenado en el artículo precedente.
