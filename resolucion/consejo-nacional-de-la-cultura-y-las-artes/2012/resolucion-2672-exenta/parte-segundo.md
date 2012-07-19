@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la consejera cuya designación se ha formalizado no percibirá remuneración en el ejercicio de sus funciones y se desempeñará en ellas hasta el mes de noviembre de 2013, en virtud de lo previsto en el artículo 5° de la ley Nº 19.227, que crea el Fondo Nacional de Fomento del Libro y la Lectura.
