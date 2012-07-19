@@ -1,0 +1,8 @@
+NOMBRA A DOÑA PATRICIA JAIME VÉLIZ EN EL CARGO DE DIRECTORA NACIONAL DEL INSTITUTO DE SEGURIDAD LABORAL
+Núm. 12.- Santiago, 8 de mayo de 2012.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; en el artículo 63 de la ley Nº 20.255; en el artículo 59 de la ley Nº 19.882; en el DFL Nº 4 de 2009, del Ministerio del Trabajo y Previsión Social; en el decreto supremo Nº 6, de 2009 del Ministerio del Trabajo y Previsión Social; en el DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834, Estatuto Administrativo; en la resolución Nº 1.600, de 2008 de la Contraloría General de la República, que establece normas sobre exención del trámite de Toma de Razón, y decreto supremo Nº 11, de 2012, ambos del Ministerio del Trabajo y Previsión Social.
+Considerando:
+1) Que, en virtud de renuncia no voluntaria tramitada mediante decreto supremo Nº 11, de 2012, del Ministerio del Trabajo y Previsión Social, se encuentra vacante el cargo de Director Nacional del Instituto de Seguridad Laboral, a contar del 1 de junio de 2012.
+2) Que se ha comunicado al Consejo de Alta Dirección Pública la vacancia de dicho cargo.
+3) Que procede la designación en el cargo de Director Nacional del Instituto de Seguridad Laboral, en calidad de transitorio y provisional, en tanto se efectúa el proceso de selección pertinente.
+4) Que la señora Patricia Jaime Véliz tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Tendrá derecho asimismo, a una asignación de Alta Dirección Pública en conformidad a lo dispuesto en la ley Nº 19.882, cuyo porcentaje ascenderá al 70% de las remuneraciones brutas de carácter permanente que perciba como funcionaria.
+Decreto:
