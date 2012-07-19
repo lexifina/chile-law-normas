@@ -1,0 +1,1 @@
+Aceptar, a contar del día 12 de agosto de 2011, la renuncia presentada por la señora Alejandra Candia Díaz, cédula nacional de identidad número 13.925.561-5, como Consejera del Consejo Consultivo Previsional a que se refiere la ley Nº 20.255.
