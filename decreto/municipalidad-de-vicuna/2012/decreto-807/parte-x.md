@@ -1,0 +1,1 @@
+2) Publíquese en el Diario Oficial extracto de la Ordenanza sobre "Cierre de Calles y Pasajes de la Comuna de Vicuña", aprobada con fecha 9 de enero de 2012, y de la misma forma y dese aviso mediante carteles en lugares de acceso público, para el adecuado conocimiento de los ciudadanos.
