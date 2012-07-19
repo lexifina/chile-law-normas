@@ -1,0 +1,1 @@
+Artículo tercero; Sin perjuicio del procedimiento establecido precedentemente, este Consejo podrá definir e implementar otro u otros procedimientos para inventariar expresiones o manifestaciones del patrimonio cultural inmaterial chileno.

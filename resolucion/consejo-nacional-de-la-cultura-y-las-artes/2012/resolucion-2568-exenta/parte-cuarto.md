@@ -1,0 +1,1 @@
+Artículo cuarto.- Adóptense por el Departamento de Ciudadanía y Cultura -o la dependencia que le suceda en sus funciones-, a través de su Sección de Patrimonio Cultural, las medidas de difusión y de salvaguardia encaminadas a identificar, definir y documentar los distintos elementos del patrimonio cultural inmaterial de Chile.
