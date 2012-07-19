@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 1 de junio de 2012, la renuncia no voluntaria que don Héctor Eduardo Jaramillo Gutiérrez, RUT 10.635.062-0, Grado 1C Jefe Superior de Servicio, formula a su cargo de Director Nacional del Instituto de Seguridad Laboral.
+2.- Déjase establecido que don Héctor Eduardo Jaramillo Gutiérrez no se encuentra sometido a investigación sumaria o sumario administrativo, y que no ha incurrido una causal derivada de su responsabilidad administrativa, civil o penal.
