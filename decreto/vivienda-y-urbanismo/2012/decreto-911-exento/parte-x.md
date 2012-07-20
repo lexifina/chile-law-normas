@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012, en la Región del Biobío, de los terrenos signados con los roles de avalúo 160-21 y 168-27, ubicados en la comuna de Cobquecura, para la ejecución del proyecto Código BIP 30104234-0 "Mejoramiento y Conservación Calle Independencia, Cobquecura", comuna de Cobquecura, el cual se enmarca dentro del Plan de Reconstrucción del Borde Costero (PRBC), conforme al Plano de Expropiaciones "Estudio Mejoramiento Eje Independencia entre Rehue y Costanera - Comuna de Cobquecura", del Serviu VIII Región.
+Superficie total terrenos a expropiar: 1.529 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Ñuble, si lo hubiere.
