@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación para Adelanto del Barrio Industrial El Salto", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 15 de julio de 2010 y 24 de agosto de 2011, otorgadas ante los Notarios Públicos de Valparaíso, doña Ana María Sordo Martínez, suplente del titular, don Luis Enrique Fischer Yávar, la primera, y don Luis Enrique Fischer Yávar, la segunda.
