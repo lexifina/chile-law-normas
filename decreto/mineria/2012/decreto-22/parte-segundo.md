@@ -1,0 +1,1 @@
+Artículo segundo: Por razones de necesidad del funcionamiento de la empresa, la persona precedentemente designada como director de la Empresa Codelco-Chile asumirá su cargo de inmediato, sin esperar la total tramitación del presente decreto.
