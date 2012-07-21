@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Territorio Cultural, Arte, Educación y Cultura", que podrá usar también el nombre de "ONG Territorio Cultural", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el repertorio N° 5.290-10, con fecha 12 de abril de 2010, en la Notaría de Santiago, de don Osvaldo Pereira González, y las escrituras públicas de fechas 11 de febrero, 12 de agosto y 18 de noviembre, todas de 2011, otorgadas ante el mismo Notario.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
