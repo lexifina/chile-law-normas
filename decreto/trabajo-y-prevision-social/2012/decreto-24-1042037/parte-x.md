@@ -1,0 +1,4 @@
+1. Adjudícase la administración del régimen de seguro de cesantía, establecido por la ley Nº19.728 , al "Grupo Nueva Providencia II", conformado por BBVA Rentas e Inversiones Limitada, AFP Planvital S.A., AFP Cuprum S.A y AFP Capital S.A.
+2. Declárase que forman parte integrante de este decreto supremo de adjudicación, las Bases de Licitación, las aclaraciones realizadas y la oferta del adjudicatario.
+3. El adjudicatario, dentro del término de 60 días contados desde la publicación en el Diario Oficial de la presente adjudicación, deberá cumplir con lo previsto en el párrafo segundo del artículo 33 de la ley Nº19.728.
+4. El plazo de duración de los servicios de administración del régimen de seguro de cesantía, establecido por la ley Nº19.728, será de 10 años, a contar de la fecha de suscripción del contrato de administración.
