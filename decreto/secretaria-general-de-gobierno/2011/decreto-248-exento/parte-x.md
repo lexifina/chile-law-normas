@@ -25,13 +25,13 @@ de Cautín).
 Justicia, Región de la Araucanía).
 3.- Álvaro Alexis Seguel Pérez (SEREMI del Trabajo
 y Previsión Social, Región de la Araucanía).
-e) Región de Los Ríos:
-1.- Paz Toledo Smith (SEREMI de Bienes Nacionales
-de la Región de Los Ríos).
-2.- Peter Zippel Herrera (SEREMI de Planificación
-de la Región de Los Ríos).
-3.- Alejandro Paredes Zieballe (SEREMI de Justicia
-de la Región de Los Ríos).
+e) Región de Los Ríos
+1.- Iñaki Larraza Alberdi (Seremi de Transportes y
+Telecomunicaciones, Región de Los Ríos).
+2.- Jorge Méndez Álvarez (Seremi de Trabajo y
+Previsión Social, Región de Los Ríos).
+3.- Alejandro Paredes Zieballe (Seremi de
+Justicia, Región de Los Ríos).
 f) Región de Magallanes y Antártica Chilena:
 1.- Pablo Ihnen Pervan (SEREMI de Economía,
 Región de Magallanes y Antártica Chilena).
