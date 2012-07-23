@@ -1,0 +1,1 @@
+Los servicios reglamentados en la resolución exenta Nº 2.246, de 2005 , y sus modificaciones deberán dar cumplimiento a las modificaciones realizadas por la resolución exenta Nº 1.410, de 14 de junio de 2012, del Ministerio de Transportes y Telecomunicaciones, transcurridos 2 días de la publicación en el Diario Oficial de la presente resolución.
