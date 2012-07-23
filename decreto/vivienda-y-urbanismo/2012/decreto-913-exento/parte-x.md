@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.), Nº 533, de 2010 .
+2.- Establécese que durante la ausencia o impedimento del Director del Parque Metropolitano de Santiago, dicho cargo será subrogado en primer lugar por don Hernán Merino Rollán, RUN 7.122.422-8, Jefe División Parques y Jardines, grado 5 EUR., en segundo lugar por don Manuel Muñoz Ventura, RUN 12.053.796-0, Jefe División Jurídica, grado 5 EUR., y en tercer lugar por don Gonzalo García Méndez, RUN 11.846.141-K, Jefe División Técnica, grado 5 EUR., todos de dotación de dicho Parque.
