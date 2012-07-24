@@ -1,1 +1,0 @@
-Artículo Vigésimo Primero: Los consejeros reunidos en la asamblea constitutiva, elegirán, por simple mayoría, de entre sus miembros, un Vicepresidente, un Secretario Técnico y un Relacionador Público. Sus funciones serán las establecidas en el presente Reglamento.
