@@ -1,0 +1,1 @@
+Disposición final.- Los infractores a las limitaciones y prohibiciones contenidas en la presente Ordenanza, serán denunciados al Juzgado de Policía Local de Peñalolén, el que podrá aplicar multas desde una hasta cinco Unidades Tributarias Mensuales. Lo anterior es sin perjuicio de las responsabilidades civiles y penales que correspondieren.
