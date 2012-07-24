@@ -1,0 +1,6 @@
+PROMULGA EL ACUERDO SOBRE LA REVISIÓN SUSTANTIVA DEL ACUERDO CON EL PROGRAMA DE LAS NACIONES UNIDAS PARA EL DESARROLLO Y EL FONDO FIDUCIARIO ESPAÑA-PNUD SOBRE EL PROYECTO: "POLÍTICAS DE IGUALDAD DE GÉNERO EN CHILE Y BUENAS PRÁCTICAS PARA LA GOBERNABILIDAD DEMOCRÁTICA"
+Núm. 30.- Santiago, 8 de febrero de 2012.- Vistos: Los artículos 32, N° 15, y 54, N° 1, inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 24 de noviembre y 2 de diciembre de 2011 y 18 de enero de 2012 se suscribió, en Santiago, entre el Gobierno de la República de Chile, el Programa de las Naciones Unidas para el Desarrollo y el Fondo Fiduciario España-PNUD el Acuerdo sobre la Revisión Sustantiva del Proyecto: " Políticas de Igualdad de Género en Chile y Buenas Prácticas para la Gobernabilidad Democrática ", que fuera publicado en el Diario Oficial el 30 de enero de 2010.
+Que dicho Acuerdo fue adoptado en el marco del Acuerdo Básico sobre Asistencia Técnica suscrito con las Naciones Unidas y diversas Agencias Especializadas de esa Organización , y del Acuerdo suscrito con el Fondo Especial de las Naciones Unidas sobre Asistencia del Fondo Especial , ambos publicados en el Diario Oficial de 24 de octubre de 1960.
+Decreto:
