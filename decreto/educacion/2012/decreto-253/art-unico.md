@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica o Pintoresca a la Población Errázuriz de Coya, ubicada en la comuna de Machalí, provincia de Cachapoal, Región del Libertador General Bernardo O'Higgins, cuyos límites se señalan a continuación, sobre la base del polígono propuesto:
+El área protegida comprende una superficie de 9.52 hectáreas, según se delimita por el polígono 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-1 del plano adjunto, que forma parte del presente decreto.
