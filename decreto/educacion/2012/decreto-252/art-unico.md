@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico la Casa de Administración del ex Recinto de Detención Tres y Cuatro Álamos, ubicada en calle Canadá N° 5351, Comuna de San Joaquín, Provincia de Santiago, Región Metropolitana.
+La superficie total protegida es de 359,94 m2, según se define en el polígono A-B-C-D-E-F-A del plano adjunto, el cual forma parte del presente decreto.
