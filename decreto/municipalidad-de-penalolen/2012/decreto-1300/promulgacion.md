@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y transcríbase el presente decreto a todas las direcciones y unidades municipales y al Juzgado de Policía Local de Peñalolén y hecho, archívese.- Claudio Orrego Larraín, Alcalde.- Fernando Salinas Espinoza, Secretario Municipal (S).
+Lo que comunico a Ud. para su conocimiento y fines pertinentes.- Fernando Salinas Espinoza, Secretario Municipal (S).
