@@ -1,0 +1,2 @@
+Anótese, regístrese, comuníquese y publíquese.- Por orden del Presidente de la República, Juan Carlos Bulnes Concha, Ministro de Bienes Nacionales (S).- Patricia Pérez Goldberg, Ministra de Justicia (S).- Rodrigo Pérez Mackenna, Ministro de Vivienda y Urbanismo.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Alfonso Domeyko Letelier, Subsecretario de Bienes Nacionales Subrogante.
