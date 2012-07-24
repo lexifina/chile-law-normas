@@ -1,0 +1,1 @@
+2. Deróguese el decreto N° 1100/4515, de 15 de noviembre de 1999 , a partir de la fecha de publicación en el Diario Oficial de esta nueva Ordenanza de Participación, Civismo y Corresponsabilidad de la comuna de Peñalolén.
