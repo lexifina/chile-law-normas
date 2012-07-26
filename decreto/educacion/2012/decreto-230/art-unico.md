@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Álvaro Saieh Bendeck, RUT Nº 5.911.895-1, como representante del Presidente de la República ante el Consejo Universitario de la Universidad de Chile.
