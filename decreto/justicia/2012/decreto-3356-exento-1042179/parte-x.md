@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Humanithas", que podrá usar también el nombre de "O.N.G. Humanithas", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 635, con fecha 2 de septiembre de 2011, en la Notaría de Chimbarongo, de don Guillermo Pérez Díaz.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
