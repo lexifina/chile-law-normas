@@ -1,0 +1,3 @@
+CONFIERE EL PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA FERIA DE EQUIPAMIENTO INDUSTRIAL PARA EL VINO, FRUTAS Y JUGOS DE FRUTAS "INTERVITIS INTERFRUCTA SUDAMÉRICA"
+Núm. 551 exento.- Santiago, 16 de mayo de 2012.- Vistos: La solicitud de fecha 2 de mayo de 2012, del Presidente de la Asociación Gremial Cámara de Comercio de Talca, y lo dispuesto en la ley N°11.534, en el decreto N°159, de 1979, del Ministerio de Hacienda, en el decreto N°19, de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución N°1.600, de 2008, de la Contraloría General de la República,
+Decreto:
