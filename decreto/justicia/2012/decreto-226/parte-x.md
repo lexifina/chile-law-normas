@@ -1,0 +1,2 @@
+1.- Nómbrase a don Humberto Arturo Vallejos Vásquez, RUN Nº 12.244.479-1, como Síndico Privado de Quiebras, para que ejerza sus funciones en Regiones de Valparaíso, del Libertador Bernardo O'Higgins, del Maule y Metropolitana.
+2.- Inclúyase a don Humberto Vallejos Vásquez en la Tercera Nómina Nacional de Síndicos, fijada por el decreto Nº 1.071, de 10 de noviembre de 1983, del Ministerio de Justicia , publicada en el Diario Oficial el 10 de diciembre del mismo año.
