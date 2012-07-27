@@ -98,10 +98,7 @@ oriente con eje de El Hueso de 535
 quebrada el Hueso. metros que une los
 puntos 12 y 13.
 13. Intersección de línea
-sinuosa por el eje
-quebrada El Hueso con
-la línea de más baja
-marea del mar chileno.
+sinuosa por el eje quebrada El Hueso con la línea de más baja marea del mar chileno.
 Límite Urbano Paposo
 Punto Descripción del punto Tramo Descripción del tramo
 1. Intersección línea de
@@ -146,10 +143,7 @@ el eje de quebrada
 norte en dirección
 poniente
 6. Intersección línea
-imaginaria trazada por
-el eje quebrada norte
-con línea de marea más
-baja de mar chileno.
+imaginaria trazada por el eje quebrada norte con línea de marea más baja de mar chileno.
 Límite Urbano Cifuncho
 Punto Descripción del punto Tramo Descripción del tramo
 1. Intersección de línea
@@ -305,12 +299,7 @@ punto coincide con
 la cota de nivel 135
 mts.)
 17. Intersección de la
-línea con sentido
-oriente poniente 80
-mts. al sur del punto
-16 con la línea de la
-baja marea del mar
-chileno.
+línea con sentido oriente poniente 80 mts. al sur del punto 16 con la línea de la baja marea del mar chileno.
 CAPITULO III
 Definiciones y normas generales
 1.- NORMAS GENERALES SOBRE LOTEAMIENTOS Y
@@ -319,8 +308,7 @@ Artículo 7.- La aprobación de proyectos de urbanización, producto de los proy
 Artículo 8.- Los antejardines mínimos serán los establecidos, en los planos de loteos y/o seccionales y de acuerdo con lo indicado en el Capítulo IV de la presente Ordenanza.
 Artículo 9.- Las obras de urbanización destinadas al servicio de un determinado proyecto deberán contar, además de las aprobaciones de los organismos competentes, con la autorización del Director de Obras Municipales, de acuerdo con lo señalado en el Artículo 3.2.1. de la Ordenanza General de Urbanismo y Construcciones.
 Artículo 10.- En conformidad a lo establecido en los Artículos 2.2.2., 2.2.3. y 2.2.4. de la Ordenanza General de Urbanismo y Construcciones, los proyectos de urbanización por extensión o por densificación sólo podrán desarrollarse en aquellas áreas en que las obras de urbanización del respectivo proyecto y las de vialidad, aguas lluvias, defensas y servicios sean suficientes o que el proyecto incluya las obras que resuelvan las insuficiencias en conformidad a lo establecido en la misma Ordenanza General de Urbanismo y Construcciones.
-Artículo 11.- Las áreas con insuficiencia de urbanización y/o equipamientos y servicios serán calificadas por el Director de obras Municipales en conformidad a las disposiciones del Artículo 2.2.4. de la Ordenanza General de Urbanismo y Construcciones.
-Para tales efectos, se entenderán insuficientes obras tales como: las obras de urbanización en las áreas en que aún no se ha materializado la vialidad y sus ensanches, debidamente conectada a las vías de servicio, colectoras, troncales o expresas de la red vial estructurante de la comuna, establecidas en el respectivo Plan Regulador; las obras de captación y aducción de aguas lluvias que no recogen la capacidad necesaria o que no están conectadas a colectores que las lleven a la red general; las redes de agua potable y alcantarillado que no cuentan con factibilidad de las empresas de servicio y las obras de defensa de cauces naturales que no hayan sido construidas de acuerdo a proyectos informados o aprobados por los organismos de utilidad pública competentes.
+Artículo 11.- Las áreas con insuficiencia de urbanización y/o equipamientos y servicios serán calificadas por el Director de obras Municipales en conformidad a las disposiciones del Artículo 2.2.4. de la Ordenanza General de Urbanismo y Construcciones. Para tales efectos, se entenderán insuficientes obras tales como: las obras de urbanización en las áreas en que aún no se ha materializado la vialidad y sus ensanches, debidamente conectada a las vías de servicio, colectoras, troncales o expresas de la red vial estructurante de la comuna, establecidas en el respectivo Plan Regulador; las obras de captación y aducción de aguas lluvias que no recogen la capacidad necesaria o que no están conectadas a colectores que las lleven a la red general; las redes de agua potable y alcantarillado que no cuentan con factibilidad de las empresas de servicio y las obras de defensa de cauces naturales que no hayan sido construidas de acuerdo a proyectos informados o aprobados por los organismos de utilidad pública competentes.
 Artículo 12.- Si como resultado de la subdivisión del suelo o de los proyectos de densificación, resultan áreas verdes públicas de superficie inferior a 1000 m2, éstas deberán concentrarse en un solo paño. Si superaren dicha dimensión, al menos el 70% deberá concentrarse en un paño de una superficie mínima de 1000 m2.
 2.- NORMAS GENERALES SOBRE EDIFICACION
 Artículo 13.- Los sitios eriazos deberán disponer de un cierro que no sea de carácter provisorio, que evite se utilicen como botaderos de basura y escombros y cuyas características aprobará la Dirección de Obras Municipales.
@@ -343,8 +331,7 @@ c) Industria y almacenamiento.
 d) Vialidad y transporte.
 2. Las actividades que corresponden a equipamientos se clasifican en escalas conforme al siguiente cuadro:
 Cuadro Nº 1
-Actividades comprendidas en cada tipo
-y escala de equipamiento.
+Actividades comprendidas en cada tipo y escala de equipamiento.
 TIPO ESCALA REGIONAL ESCALA ESCALA
 E INTERURBANA COMUNAL VECINAL
 Salud Hospitales Clínicas Dispensarios
@@ -547,14 +534,11 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Equipamiento: 1.000 m2 con un frente mínimo
-de 20 m.
-Comercio: 300 m2 con un frente mínimo de 10 m.
-Vivienda: 300 m2 con un frente mínimo de 10 m.
+Equipamiento: 700 m2 con un frente mínimo de 20 m. Comercio: 210 m2 con un frente mínimo de 10 m. Vivienda: 210 m2 con un frente mínimo de 10 m.
 b.2 Coeficiente de constructibilidad:
-Equipamiento: 1,5
-Comercio: 1,5
-Vivienda: 1,2
+Equipamiento: 1,95
+Comercio: 1,95
+Vivienda: 1,56
 b.3 Coeficiente de ocupación de suelo:75%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
@@ -598,27 +582,24 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Equipamiento:1000 m2 con un frente mínimo de
-20 m.
-Comercio: 300 m2 con un frente mínimo de 10 m.
-Vivienda: 300 m2 con un frente mínimo de 10 m.
+Equipamiento:700 m2 con un frente mínimo de 20 m. Comercio: 210 m2 con un frente mínimo de 10 m. Vivienda: 210 m2 con un frente mínimo de 10 m.
 b.2 Coeficiente de constructibilidad:
-Equipamiento:1,2
-Comercio: 1,2
-Vivienda: 1,0
-b.3 Coeficiente de ocupación de suelo: 60%
+Equipamiento:1,56
+Comercio: 1,56
+Vivienda: 1,3
+b.3 Coeficiente de ocupación de suelo: 78%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
 Equipamiento: Continuo y pareado con altura
-máxima de 2 pisos (7 mts.) con adosamiento
+máxima de 2 pisos (8,4 mts.) con adosamiento
 máximo del 50% y un distanciamiento mínimo
 de 3 mts.
 Comercio: Continuo y pareado con altura
-máxima de 2 pisos (7 mts.) con adosamiento
+máxima de 2 pisos (8,4 mts.) con adosamiento
 máximo del 50% y un distanciamiento mínimo
 de 3 mts.
 Vivienda: Continuo y pareado con altura
-máxima de 2 pisos (7 mts.) con adosamiento
+máxima de 2 pisos (8,4 mts.) con adosamiento
 máximo del 50% y un distanciamiento mínimo
 de 3 mts.
 b.5 Rasantes: se aplicará conforme al Artículo
@@ -650,29 +631,29 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Equipamiento: 2000 m2 con un frente mínimo
+Equipamiento: 1,400 m2 con un frente mínimo
 de 30 m.
-Comercio: 300 m2 con un frente mínimo de
+Comercio: 210 m2 con un frente mínimo de
 10 m.
-Vivienda: 300 m2 con un frente mínimo de
+Vivienda: 210 m2 con un frente mínimo de
 10 m.
 b.2 Coeficiente de constructibilidad:
-Equipamiento:1,0
-Comercio: 1,0
-Vivienda: 1,0
+Equipamiento:1,3
+Comercio: 1,3
+Vivienda: 1,3
 b.3 Coeficiente de ocupación de suelo:
-Equipamiento y Comercio: 60%
-Vivienda: 50%
+Equipamiento y Comercio: 78%
+Vivienda: 65%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
 Equipamiento: Continuo con altura máxima de
-2 pisos (7 mts.) con adosamiento máximo del
+2 pisos (8,4 mts.) con adosamiento máximo del
 50% y un distanciamiento mínimo de 3 mts.
 Comercio: Continuo con altura máxima de 2
-pisos (7 mts.) con adosamiento máximo del
+pisos (8,4 mts.) con adosamiento máximo del
 50% y un distanciamiento mínimo de 3 mts.
 Vivienda: Continuo con altura máxima de 2
-pisos (7 mts.) con adosamiento máximo del
+pisos (8,4 mts.) con adosamiento máximo del
 50% y un distanciamiento mínimo de 3 mts.
 b.5 Rasantes: se aplicará conforme al Artículo
 2.6.3. de la Ordenanza General de Urbanismo
@@ -699,14 +680,16 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Comercio: 300 m2 con un frente mínimo de
+Comercio: 210 m2 con un frente mínimo de
 10 m.
-Vivienda: 300 m2 con un frente mínimo de
+Vivienda: 210 m2 con un frente mínimo de
 10 m.
 b.2 Coeficiente de constructibilidad:
-Comercio: 1,0
-Vivienda: 1,0
-b.3 Coeficiente de ocupación de suelo: 50%
+Comercio: 1,2
+Vivienda: 1,2
+b.3 Coeficiente de ocupación de suelo:
+Comercio: 60%
+Vivienda: 60
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
 Comercio: Continuo, aislado y pareado
@@ -738,14 +721,14 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Comercio: 500 m2 con un frente mínimo de
+Comercio: 350 m2 con un frente mínimo de
 20 m.
-Vivienda: 300 m2 con un frente mínimo de
+Vivienda: 210 m2 con un frente mínimo de
 10 m.
 b.2 Coeficiente de constructibilidad:
-Comercio: 0,8
-Vivienda: 1,0
-b.3 Coeficiente de ocupación de suelo: 50%
+Comercio: 0,96
+Vivienda: 1,2
+b.3 Coeficiente de ocupación de suelo: 60%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
 Comercio: Continuo, aislado y pareado con
@@ -773,11 +756,11 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Vivienda: 300 m2 con un frente mínimo de
+Vivienda: 210 m2 con un frente mínimo de
 10 m.
 b.2 Coeficiente de constructibilidad:
-Vivienda: 0,9
-b.3 Coeficiente de ocupación de suelo: 50%
+Vivienda: 1,08
+b.3 Coeficiente de ocupación de suelo: 60%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
 Vivienda: Continuo con altura máxima de 2
@@ -802,16 +785,16 @@ a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
 b.1 Superficie predial mínima:
-Comercio: 200 m2 con un frente mínimo de
+Comercio: 140 m2 con un frente mínimo de
 10 m.
-Vivienda: 300 m2 con un frente mínimo de
+Vivienda: 210 m2 con un frente mínimo de
 10 m., para viviendas de uno o dos pisos
 aislado 100 m2 con un frente mínimo de
 5 m., para viviendas de 2 pisos pareados.
 b.2 Coeficiente de constructibilidad:
-Comercio: 0,8
-Vivienda: 1,0
-b.3 Coeficiente de ocupación de suelo: 50%
+Comercio: 0,96
+Vivienda: 1,08
+b.3 Coeficiente de ocupación de suelo: 60%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento:
 Comercio: Continuo, aislado y pareado
@@ -840,10 +823,10 @@ comunal
 a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
-b.1 Superficie predial mínima: 3000 m2 con
+b.1 Superficie predial mínima: 2.100 m2 con
 frente de 40 m.
-b.2 Coeficiente de constructibilidad: 0,4
-b.3 Coeficiente de ocupación de suelo: 20%
+b.2 Coeficiente de constructibilidad: 0,48
+b.3 Coeficiente de ocupación de suelo: 24%
 b.4 Sistema de Agrupamiento, Alturas y
 Distanciamiento: Aislado sin adosamiento
 con distanciamiento mínimo de 6 mts.
@@ -934,8 +917,7 @@ escala regional y comunal.
 a.2 Usos prohibidos:
 Todos lo no indicados precedentemente.
 b. CONDICIONES DE SUBDIVISION Y EDIFICACION:
-b.1 Superficie predial mínima: 1.000 m2 con
-frente de 20 m.
+b.1 Superficie predial mínima: 1.000 m2 con frente de 20 m.
 b.2 Coeficiente de constructibilidad: 0,4
 b.3 Coeficiente de ocupación de suelo: 20%
 b.4 Sistema de Agrupamiento, Alturas y
@@ -1032,13 +1014,11 @@ b.6 Antejardín mínimo: 2,5 mts.
 b.7 Estacionamientos: 1 cada 100 m2 útiles.
 b.8 Densidad máxima: sin norma
 ZR-2
-Zonas de restricción por riesgo de aluvión: uso
-exclusivo en Areas verdes.
+Zonas de restricción por riesgo de aluvión: uso exclusivo en Areas verdes.
 ZR3
 Zona correspondiente al Cementerio.
 ZR4
-Zona de restricción borde camino y pie de monte,
-uso exclusivo Areas verdes.
+Zona de restricción borde camino y pie de monte, uso exclusivo Areas verdes.
 ZR5
 Zona de restricción exclusivo servicio de electricidad.
 Zonas Industriales:
@@ -1189,10 +1169,8 @@ b.4 Antejardín mínimo: sin norma.
 ZONA URBANA CALETA CIFUNCHO
 ZU-1
 a. CONDICIONES DE USO DEL SUELO:
-Usos Permitidos: sólo vivienda temporal asociada
-a la pesca artesanal.
-Usos Prohibidos: todos los no indicados
-precedentemente.
+Usos Permitidos: sólo vivienda temporal asociada a la pesca artesanal.
+Usos Prohibidos: todos los no indicados precedentemente.
 ZR-1 (Zona de Restricción)
 a. CONDICIONES DE USO DEL SUELO:
 a.1 Usos permitidos:
