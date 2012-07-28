@@ -1,0 +1,7 @@
+AUTORIZA CAMBIO DE REPRESENTANTE LEGAL DE "POINTS - COEUR"
+Santiago, 14 de junio de 2012.- Hoy se decretó lo que sigue:
+Núm. 3.135 exento.- Vistos: Estos antecedentes, lo dispuesto en el artículo 34 del decreto supremo de Justicia Nº 110, de 1979; en decreto supremo de Justicia Nº 924 de 1981, sobre materias que serán suscritas por las autoridades que se indican con la fórmula "Por orden del Presidente de la República"; en resolución de Contraloría General de la República Nº 1.600, de 2008, y lo informado por el Consejo de Defensa del Estado,
+Considerando:
+1.- Que mediante decreto exento de Justicia Nº 2.131, de 9 de marzo de 2010, se autorizó a la entidad extranjera denominada "Points - Coeur", con domicilio en número 40 route Eugénie a Vieaux - Moulin (60350), rue de justice, Chiry-Ourscamp, República de Francia, para que desarrolle actividades en el país, de acuerdo a los objetivos señalados en sus estatutos, siempre que éstos se ajusten a las leyes chilenas, no contravengan las buenas costumbres y el orden público.
+2.- Que mediante presentación de fecha 23 de marzo de 2012, la entidad "Points - Coeur", informa del cambio de representante legal en beneficio de don Laurent Marie Pavec, según señala el poder otorgado en la ciudad de Nueva York, Estados Unidos de América, ante el Notario Público señor Perry E. Meltzer y debidamente legalizado en el Ministerio de Relaciones Exteriores el 14 de marzo de 2012, protocolizado bajo el Nº 1566, en la Notaría Pública de Santiago de don Raúl Iván Perry Pefaur con fecha 19 de marzo de 2012.
+Decreto:
