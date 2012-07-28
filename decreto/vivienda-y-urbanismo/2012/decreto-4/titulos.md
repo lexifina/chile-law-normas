@@ -1,0 +1,7 @@
+Artículo 3°: Apruébase la Ordenanza Local del Proyecto Parcial del Plan Regulador Comunal de Renaico, localidad de Tijeral, cuyo texto íntegro es el siguiente:
+CAPÍTULO I DISPOSICIONES GENERALES
+CAPÍTULO II LÍMITE URBANO
+CAPÍTULO III VIALIDAD ESTRUCTURANTE Y ESTACIONAMIENTOS
+CAPÍTULO IV NORMAS GENERALES Y ESPECÍFICAS
+CAPÍTULO V NORMAS URBANÍSTICAS
+CAPÍTULO VI NORMAS SUPLETORIAS
