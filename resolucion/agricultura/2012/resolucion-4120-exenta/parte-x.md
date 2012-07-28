@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 2.762, de 2011 , que establece control obligatorio y medidas sanitarias para el control y erradicación de Tuberculosis bovina, en el sentido de reemplazar el numeral 3.1 por el siguiente:
+"3.1 Zona I: Predios ubicados en las Regiones de la Araucanía, de Los Ríos, de Los Lagos, de Aysén del General Carlos Ibáñez del Campo, de Magallanes y Antártica Chilena y de la provincia de Arauco, de la Región del Biobío.".
