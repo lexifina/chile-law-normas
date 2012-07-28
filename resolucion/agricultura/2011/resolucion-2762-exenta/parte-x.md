@@ -37,9 +37,12 @@ veterinarios acreditados (MVA).
 2.15 Autorizar la entrada de animales de predios
 infectados o cuarentenados a recintos de rodeo.
 3. En el control obligatorio se aplicarán, según corresponda, las medidas sanitarias indicadas en el numeral anterior, considerando las siguientes zonas geográficas:
-3.1 Zona I: Predios ubicados en las regiones de la
-Araucanía, de Los Ríos, de Los Lagos, Aysén y
-Magallanes.
+3.1 Zona I: Predios ubicados en las Regiones
+de la Araucanía, de Los Ríos, de Los Lagos,
+de Aysén del General Carlos Ibáñez del
+Campo, de Magallanes y Antártica Chilena
+y de la provincia de Arauco, de la Región
+del Biobío.
 3.2 Zona II: Predios ubicados en las restantes
 regiones del país.
 4. Para efectos de la presente resolución se entenderá por predio, todo lugar físico, con límites definidos, que cuente con un RUP, donde exista una unidad o sistema productivo de animales, independiente de la cantidad y si éstos se encuentran en forma temporal o permanente.
