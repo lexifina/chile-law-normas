@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Centro Oceanográfico del Pacífico Sur", la que también podrá llamarse "O.N.G. del Pacífico Sur", con domicilio en la provincia de Copiapó, Tercera Región de Atacama.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de mayo y 11 de octubre, ambas de 2011, 10 de enero y 12 de marzo, ambas de 2012, otorgadas ante los Notarios Públicos de Copiapó, don Hernán Cañas Valdés, la primera, la segunda y la tercera y don Armando Mario Campos Ortega, suplente del titular don Hernán Cañas Valdés, la cuarta.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
