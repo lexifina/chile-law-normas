@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 700 (V. y U.), de fecha 28 de enero de 2011 , y sus modificaciones, en el sentido de intercalar en el resuelvo 23, el siguiente inciso segundo, pasando el actual inciso segundo, a ser inciso tercero:
+"No obstante lo señalado en el párrafo precedente, todas aquellas familias que resultaren seleccionadas durante los meses de septiembre, octubre, noviembre y diciembre del año 2011, que no correspondan a la Región de Biobío, podrán realizar compras hasta el día 31 de diciembre del año 2012.".
