@@ -1,0 +1,1 @@
+I.- Apruébese la siguiente ordenanza municipal Nº 22, denominada "Sobre Propiedades Abandonadas, con o sin edificaciones", para la comuna de Alto Hospicio, que es del siguiente tenor: ORDENANZA MUNICIPAL Nº 22 SOBRE PROPIEDADES ABANDONADAS, CON O SIN EDIFICACIONES
