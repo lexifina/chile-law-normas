@@ -1,0 +1,1 @@
+Artículo tercero: Si la cuantía de lo disputado está expresada en moneda nacional, se deberá convertir dicho monto a unidades de fomento, de acuerdo al valor de esta unidad a la fecha de la correspondiente aceptación del Mediador o del Árbitro Financiero, según corresponda.
