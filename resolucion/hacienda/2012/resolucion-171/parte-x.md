@@ -1,0 +1,3 @@
+Que se acordó disminuir el capital social en la suma de $15.737.143.664, tras lo cual el capital autorizado pasó de ser la cantidad de $50.453.624.742 a la cantidad de $34.716.481.078.
+Como consecuencia de la referida modificación, el capital autorizado del banco es la suma de $34.716.481.078 representado por 12.420 acciones nominativas, de una misma serie, sin valor nominal que se encuentran íntegramente suscritas y pagadas.
+Se deja constancia que la antedicha disminución de capital fue previamente autorizada por esta Superintendencia por carta Nº 8831, de fecha 25 de junio de 2012, de conformidad con lo dispuesto en el artículo 53 de la Ley General de Bancos.
