@@ -1,0 +1,1 @@
+Artículo segundo: Los honorarios de los Mediadores y de los Árbitros Financieros deberán calcularse en su equivalente en moneda nacional a la fecha de la liquidación que realiza el Servicio Nacional del Consumidor, de todas las mediaciones o arbitrajes finalizados en el semestre respectivo.
