@@ -1,0 +1,1 @@
+Artículo único: Promúlganse el Convenio entre el Gobierno de la República de Chile y el Gobierno de la Federación de Rusia para Evitar la Doble Imposición y para Prevenir la Evasión Fiscal en Relación al Impuesto a la Renta y al Patrimonio y su Protocolo, suscritos en Santiago, el 19 de noviembre de 2004; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
