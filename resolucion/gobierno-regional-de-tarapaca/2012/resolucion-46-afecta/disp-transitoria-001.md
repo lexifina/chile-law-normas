@@ -1,0 +1,1 @@
+Artículo primero transitorio.- De acuerdo a la experiencia exitosa obtenida con el apoyo a los jóvenes deportistas en el área del alto rendimiento, se acogerán iniciativas deportivas que vayan en el refuerzo y rescate de talento deportivos de niños(as) y jóvenes deportistas que tengan proyección nacional e internacional.
