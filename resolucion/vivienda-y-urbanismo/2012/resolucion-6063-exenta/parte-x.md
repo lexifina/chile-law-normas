@@ -1,0 +1,1 @@
+Modifícanse los Resuelvo 1 y 2 de la resolución exenta Nº 6.735 (V. y U.), de 2010 , en el sentido de reemplazar el nombre del Proyecto "La Candelaria" por "Comité de Vivienda La Candelaria", todas las veces que allí aparece, y en la tabla inserta en el Resuelvo 2, el guarismo "46610" por "46612".
