@@ -1,0 +1,1 @@
+Artículo 7º.- Los productos y/o servicios generados a través de este subsidio serán de distribución gratuita, la que deberá estar consignada en la presentación del proyecto, ello referente a los mecanismos de distribución y los destinatarios finales, a realizar por parte del ejecutor.
