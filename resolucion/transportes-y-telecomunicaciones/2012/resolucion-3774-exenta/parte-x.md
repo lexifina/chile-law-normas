@@ -1,0 +1,1 @@
+Apruébense los formatos de solicitud y modificación de concesión de servicios intermedios de telecomunicaciones que únicamente provean infraestructura física para telecomunicaciones, que se adjuntan a la presente resolución como Anexos Nos 1 y 2, respectivamente.
