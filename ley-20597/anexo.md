@@ -1,0 +1,8 @@
+Tribunal Constitucional
+Proyecto de ley sobre fomento de la pesca artesanal, Comisión Nacional de Acuicultura y Consejos Zonales de Pesca. (Boletín Nº 7947-03).
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que el Senado de la República envió el proyecto enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto de las normas que regulan materias propias de ley orgánica constitucional que aquel contiene, y que por sentencia de 3 de julio de 2012, en los autos rol Nº 2.245-12.
+Se resuelve:
+1º. Que este Tribunal Constitucional no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de las disposiciones contenidas en el artículo 1º, números 2), 3), 4), 5), 6), 7), 8) y 9); y en los artículos 2°; 3°; 4°; 5° y 6° del proyecto de ley remitido, en razón de que dichos preceptos no son propios de ley orgánica constitucional.
+2º. Que las disposiciones contenidas en el artículo 1º, números 10), 11), 12) y 13); y en los artículos primero y segundo transitorios del proyecto de ley remitido, son constitucionales.
+3º. Que la disposición contenida en el artículo 1°, número 1), del proyecto de ley remitido, es constitucional, en el entendido de que la sustitución de la letra e) del inciso segundo del artículo 59 de la Ley General de Pesca y Acuicultura, en la parte que conforme al texto del proyecto dispone "... Estos representantes deberán provenir de las siguientes macrozonas pesqueras del país: de la I a la IV Región;...", incluye también a los representantes que deberán provenir de la XV Región.
+Santiago, 3 de julio de 2012.- Marta de la Fuente Olguín, Secretaria.
