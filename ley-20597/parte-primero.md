@@ -1,0 +1,1 @@
+Artículo primero.- Las personas que a la fecha de publicación de esta ley integren los Consejos Zonales de Pesca de las Regiones V a IX e Islas Oceánicas, y los de las Regiones XIV a XI, continuarán integrando, respectivamente, los Consejos Zonales de Pesca de las Regiones VIII a IX y los de las Regiones XIV y X.
