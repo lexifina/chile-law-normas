@@ -1,0 +1,1 @@
+Apruébese la modificación introducida a los estatutos de la Caja de Compensación de Asignación Familiar Gabriela Mistral y su texto refundido, acordada por su H. Directorio en sesión ordinaria, de 25 de enero de 2012, reducida a escritura pública con fecha 27 de marzo y 8 de junio de 2012, ambas ante Notario Público de Santiago, don Sergio Carmona Barrales.
