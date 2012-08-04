@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de junio de 2012, la renuncia voluntaria presentada por don Jaime Alberto Brahm Barril, RUT 7.052.387-6, Secretario Regional Ministerial de Gobierno de la Región de Los Lagos, funcionario de planta, grado 4 de la EUS.
