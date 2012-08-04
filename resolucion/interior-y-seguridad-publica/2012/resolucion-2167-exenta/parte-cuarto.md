@@ -1,0 +1,1 @@
+Artículo cuarto: De conformidad con lo dispuesto en el inciso segundo del artículo 18 de la ley 20.285, el Servicio Nacional para la Prevención y Rehabilitación para el Consumo de Drogas y Alcohol podrá suspender la entrega de la información solicitada en tanto el interesado no cancele los costos y valores que regula esta resolución.
