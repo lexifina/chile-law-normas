@@ -1,0 +1,1 @@
+1º Deróguese el decreto alcaldicio Nº 788, de fecha 20 de mayo de 1994 , y todas sus modificaciones posteriores, como asimismo cualquier disposición que se contraponga a la Ordenanza que a continuación se señala.
