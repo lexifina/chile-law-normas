@@ -1,0 +1,1 @@
+Artículo primero: Establézcase en el Servicio Nacional para la Prevención y Rehabilitación para el Consumo de Drogas y Alcohol, a contar de la fecha de la presente resolución, la existencia de un procedimiento de cobro y registro de los costos directos de reproducción, para los efectos de las solicitudes de acceso a la información que se presenten amparadas en la ley 20.285.
