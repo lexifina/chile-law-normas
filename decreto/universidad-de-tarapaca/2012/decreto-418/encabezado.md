@@ -1,0 +1,8 @@
+APRUEBA NUEVA ORDENANZA PARA LA PROVISIÓN DE CARGOS ACADÉMICOS
+Arica, julio 23 de 2012.- Con esta fecha la Rectoría de la Universidad de Tarapacá ha expedido el siguiente decreto:
+Núm. 418.- Visto: Lo dispuesto en el DFL Nº 150, de 11 de diciembre de 1981, del Ministerio de Educación; resolución Nº 1.600, de noviembre 6 de 2008, de la Contraloría General de la República; decreto Nº 189/2002, de diciembre 10 de 2002; decreto N° 118/2004, de junio 2 de 2004; decreto Nº 9/2005; resoluciones exentas Contral. Nºs. 0.01 y 0.02/2002, ambas de fecha enero 14 de 2002; decreto Nº141/2012, de abril 24 de 2012; Acuerdo 1.534 de abril 23 de 2012; decreto N°399/2012, junio 20 de 2012; Acuerdo N° 1.568 de junio 20 de 2012; T/REC Nº768/2012 de fecha 27 de junio de 2012; los antecedentes adjuntos y las facultades que me confiere el Nº 2, del artículo 13º del DFL Nº 150, ya citado en relación con el decreto Nº 219/2010, de julio 19 de 2010.
+Considerando:
+1. Considerando decreto Nº 141/2012 de abril 24 de 2012, se Promulga Acuerdo N° 1.534 de fecha 23 de abril de 2012.
+2. Lo señalado en el oficio Nº 001482 de junio 11 de 2012, emitido por Contraloría Regional, que representa el decreto citado en el párrafo anterior.
+3. Decreto Nº 399/2012, de 20 de junio de 2012, se Promulga Acuerdo Nº 1.568 de 20 de junio de 2012; que señala realizar "Las modificaciones solicitadas en el Considerando Nº 2 y que la Junta Directiva autoriza para que el Sr. Rector efectúe todas aquellas modificaciones de forma que solicite Contraloría Regional, respetando lo señalado en el DFL Nº 150 y el Estatuto Administrativo".
+Decreto:
