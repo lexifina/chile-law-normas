@@ -14,9 +14,10 @@ a) Con medición planimétrica en el Plano, la superficie de cada lote o parcela
 b) Comprobar que los datos indicados en la rotulación del plano concuerden con la documentación solicitada.
 1.4.- Con todo, el plazo para emitir el certificado correspondiente no podrá exceder de 15 (quince) días corridos contados de la fecha de presentación de la solicitud.
 1.5.- La certificación se hará conforme al formato que a continuación se indica, numerado en forma anual y única, ordenado por región.
-.
-.
-.
+TIMBRE
+El Servicio Agrícola y Ganadero certifica que los lotes resultantes de la subdivisión y graficados en el presente plano representan una superficie igual o superior a 0,5 hectáreas, no significando este certificado autorización de cambio de uso de suelos, ni validación de los antecedentes de dominio y demarcatorios informados por el solicitante.
+Director Regional, Región....................".
+.................... de ........................ de 2....
 1.6.- Cada Dirección Regional deberá enviar, mensualmente al Departamento de Tenencia de Tierras y Aguas, una minuta resumen de cada solicitud y posterior certificado expedido indicando especialmente:
 a) Nombre y Número del Rol del predio.
 b) Número de parcela resultante.
