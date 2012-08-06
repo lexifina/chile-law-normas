@@ -1,0 +1,3 @@
+AUTORIZA REALIZAR COLECTA PÚBLICA A CORPORACIÓN DE PADRES DE NIÑOS ENFERMOS DE CÁNCER, V REGIÓN, "FE Y ESPERANZA"
+Núm. 4/1.990 exenta.- Valparaíso, 14 de mayo de 2012.- Vistos: La solicitud presentada por la presidenta de la Corporación de Padres de Niños Enfermos de Cáncer, V Región "Fe y Esperanza" con fecha 2 de enero de 2012; el decreto reglamentario Nº 955 de 1974, modificado por el DS Nº 1309 del mismo año; DS 969 de 1975, todos del Ministerio del Interior; artículo 2º letra o) de la ley Nº 19.175 y de conformidad con lo dispuesto en la resolución Nº 1600 de la Contraloría General de la República;
+Resuelvo:
