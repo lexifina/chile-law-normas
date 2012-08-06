@@ -1,0 +1,9 @@
+Otórgase concesión de Servicio Público de Transmisión de Datos Fijo por Satélite a la empresa Inversiones Belén S.A., RUT Nº 76.403.110-5, con domicilio en calle Rapa Nui N°356, comuna de Recoleta, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria a instalar, operar y explotar un sistema de Transmisión de Datos Fijo por Satélite, constituido por estaciones terrenas VSAT, que se comunicarán a través de satélites, en todo el territorio nacional.
+La conexión a las redes públicas existentes será a través de medios propios o de terceros debidamente autorizados.
+2. La zona de servicio comprenderá todo el territorio nacional.
+3. Los plazos serán los que se indican a continuación:
+4. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. La concesionaria deberá informar, dentro de los primeros 5 días hábiles de los meses de febrero, junio y octubre de cada año, el número de estaciones en el sistema hasta el último día hábil del mes inmediatamente anterior a la presentación. En caso de no hacerlo, la Subsecretaría procederá de acuerdo a los procedimientos de cálculo para el cobro de los derechos establecidos en el Reglamento respectivo, sobre la base de los antecedentes de que disponga u obtenga.
+6. El período de vigencia de la presente concesión será de 30 años, contados desde la publicación del presente decreto en el Diario Oficial.
+7. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
