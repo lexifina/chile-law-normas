@@ -7,7 +7,7 @@ Vértice C Lat. 54º28'58,50" S. Long. 71º27'27,50" W.
 Vértice D Lat. 54º29'03,50" S. Long. 71º27'32,00" W.
 Datum WGS-84
 Vértice A Lat. 54º29'00,93" S. Long. 71º28'41,22" W.
-Vértice B Lat. 54º29'55,55" S. Long. 71º28'38,19" W.
+Vértice B Lat. 54º28'55,55" S. Long. 71º28'38,19" W.
 Vértice C Lat. 54º29'00,20" S. Long. 71º28'13,81" W.
 Vértice D Lat. 54º29'05,58" S. Long. 71º28'16,83" W.
 3.- Esta concesión de acuicultura tiene por objeto único la realización de actividades de cultivo en el área concedida y deberá amparar la instalación y operación de un cultivo del grupo de especies salmónidos.
