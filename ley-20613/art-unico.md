@@ -1,0 +1,2 @@
+"Artículo único.- Incorpórase en el artículo 71 del Libro I del Código del Trabajo , cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1, de 2003, del Ministerio del Trabajo y Previsión Social, el siguiente inciso quinto, nuevo, pasando su actual inciso quinto a ser inciso final:
+"Asimismo, la remuneración íntegra durante el feriado deberá incluir la remuneración establecida en el inciso primero del artículo 45, según corresponda.".".
