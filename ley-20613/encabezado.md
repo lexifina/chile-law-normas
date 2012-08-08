@@ -1,0 +1,4 @@
+LEY NÚM. 20.613
+MODIFICA EL CÓDIGO DEL TRABAJO, INCLUYENDO LA REMUNERACIÓN DENOMINADA "SEMANA CORRIDA" DENTRO DE LA BASE DE CÁLCULO DEL FERIADO DE LOS TRABAJADORES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
