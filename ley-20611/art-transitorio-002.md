@@ -1,0 +1,1 @@
+Artículo 2º.- Las condiciones y plazos previstos en esta ley para el pago de comisiones, no modificarán aquellas condiciones y plazos que se hubieren pactado en un instrumento colectivo vigente a la fecha de publicación de esta ley. Con todo, si dicho instrumento se modificare en forma anticipada, el nuevo instrumento deberá considerar el referido ajuste.".
