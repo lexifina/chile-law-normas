@@ -1,0 +1,1 @@
+1. Reconócese, para los efectos de intercambios comerciales de aves, productos y subproductos de origen avícola, al Estado de Mato Grosso do Sul de la República Federativa del Brasil como "Zona libre de la Enfermedad de Newcastle".
