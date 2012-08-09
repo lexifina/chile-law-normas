@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Proyecto y Suministro - Acuerdo entre el Organismo Internacional de Energía Atómica, el Gobierno de Chile y el Gobierno de los Estados Unidos de América Relativo a la Transferencia de Uranio Enriquecido para Dos Reactores de Investigación, suscrito en Viena, Austria, con fechas 13 de julio y 16 de diciembre de 2011.
