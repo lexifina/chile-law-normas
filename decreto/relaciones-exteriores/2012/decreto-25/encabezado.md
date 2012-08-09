@@ -1,0 +1,7 @@
+PROMULGA ACUERDO DE PROYECTO Y SUMINISTRO - ACUERDO ENTRE EL ORGANISMO INTERNACIONAL DE ENERGÍA ATÓMICA, EL GOBIERNO DE CHILE Y EL GOBIERNO DE LOS ESTADOS UNIDOS DE AMÉRICA RELATIVO A LA TRANSFERENCIA DE URANIO ENRIQUECIDO PARA DOS REACTORES DE INVESTIGACIÓN
+Núm. 25.- Santiago, 7 de febrero de 2012.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 13 de julio y 16 de diciembre de 2011 se suscribió, en Viena, Austria, el Acuerdo de Proyecto y Suministro - Acuerdo entre el Organismo Internacional de Energía Atómica, el Gobierno de Chile y el Gobierno de los Estados Unidos de América Relativo a la Transferencia de Uranio Enriquecido para Dos Reactores de Investigación.
+Que dicho Acuerdo fue adoptado en el marco del Acuerdo Básico de Cooperación Científica y Tecnológica entre el Gobierno de la República de Chile y el Gobierno de los Estados Unidos de América, suscrito el 14 de mayo de 1992 y publicado en el Diario Oficial de 16 de abril de 1994 , y del Acuerdo entre la República de Chile y el Organismo Internacional de Energía Atómica para la Aplicación de Salvaguardias en relación con el Tratado para la Prohibición de las Armas Nucleares en América Latina y el Caribe, suscrito el 5 de abril de 1995 y publicado en el Diario Oficial de 19 de julio de 1995 .
+Que al tenor de lo dispuesto en el numeral 1. del artículo XI del Acuerdo, éste entró en vigor internacional el 16 de diciembre de 2011.
+Decreto:
