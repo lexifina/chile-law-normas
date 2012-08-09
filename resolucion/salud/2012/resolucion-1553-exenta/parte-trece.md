@@ -1,0 +1,5 @@
+Artículo trece: A las Secciones del Subdepartamento Laboratorio Nacional de Control le corresponderán las siguientes funciones:
+a) Sección Análisis Físicos y Químicos: Su función será realizar los controles físicos y químicos a las muestras de medicamentos y cosméticos que se derivan de los Programas de Control de Serie, Control de Estantería y Muestras Legales por denuncias a la calidad.
+b) Sección Pruebas Biológicas: Su función será realizar el control de calidad, mediante pruebas biológicas, a los productos biológicos que se derivan de los programas de Control de Serie, Control de Estantería y Muestras Legales por denuncias a la calidad.
+c) Sección Microbiología: Su función será realizar los controles microbiológicos a las muestras de medicamentos y cosméticos que se derivan de los programas de Control de Serie, Control de Estantería y Muestras Legales por denuncias.
+d) Unidad de Desarrollo Analítico: Su función será desarrollar e implementar nuevas metodologías analíticas de acuerdo a necesidades técnicas del Departamento Agencia Nacional de Medicamentos.
