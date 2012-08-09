@@ -1,0 +1,6 @@
+APRUEBA PLANES Y PROGRAMAS DE ENSEÑANZA DE ESCUELA DE CONDUCTORES PROFESIONALES CLASE A2 Y A4 A MAHIROS CAPACITA LTDA.
+Núm. 597 exenta.- Valdivia, 4 de julio de 2012.- Visto: Lo dispuesto en el DFL 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito N°18.290; el DS N° 251/98; resolución N° 249/98, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes y las solicitudes de la empresa "Escuela de Conductores Mahiros Capacita Ltda.".
+Considerando:
+1. Que la Escuela de Conductores Mahiros Capacita Ltda., mediante carta de fecha 16 de marzo de 2012 y 17 de mayo de 2012, solicita la aprobación de los planes y programas conducentes a la obtención de licencias clases A2 y A4 para su aprobación, en la comuna de Valdivia.
+2. Que una vez analizados los antecedentes presentados y realizadas las visitas inspectivas respectivas, corresponde a esta Secretaría Regional Ministerial pronunciarse acerca del programa de enseñanza a desarrollar en la formación de conductores de vehículos motorizados, de acuerdo a la Ley de Tránsito y al decreto supremo N° 251/98, ambos citados en los vistos.
+Resuelvo:
