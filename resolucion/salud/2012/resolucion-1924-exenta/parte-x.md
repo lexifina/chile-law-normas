@@ -1,0 +1,14 @@
+1.- Modifícase la condición de venta para todos los productos farmacéuticos que contienen Domperidona sola o asociada, pasando a tener en adelante la condición de "Venta bajo Receta Médica en Establecimientos de Tipo A".
+2.- Dispónese que la información de seguridad de los folletos de información al paciente y al profesional, deberán actualizarse de forma que contengan, al menos, la información que a continuación se indica:
+-------------------------------------------------
+1. Van Noord et al. Domperidone and ventricular arrhythmia or sudden cardiac death: a population-based case-control study in the Netherlands. Drug Safety 2010; 33: 1003-1014.
+2. Johannes C et al. Risk of serious ventricular arrhythmia and sudden cardiac death in a cohort of users of domperidone: a nested case-control study. Pharmacoepidemiology and Drug Safety 2010: 19: 881-888.
+FOLLETO DE INFORMACIÓN AL PROFESIONAL Y PACIENTE:
+ADVERTENCIAS / PRECAUCIONES
+Evaluar los antecedentes cardíacos de los pacientes antes de prescribir Domperidona, particularmente si existen antecedentes de prolongación de intervalos de la conducción cardiaca, en especial QTc (intervalo QT corregido), trastornos electrolíticos significativos, o enfermedades cardiacas subyacentes, como insuficiencia cardiaca congestiva.
+Se debe tener precaución al utilizar Domperidona en conjunto con medicamentos que prolonguen el intervalo QT, especialmente en los mismos pacientes descritos en el punto anterior.
+Iniciar los tratamientos con Domperidona a la menor dosis posible, tanto en adultos como en niños.
+Se debe tener especial cuidado con el uso de Domperidona en pacientes de edad avanzada o en aquellos que utilicen dosis altas de este medicamento (>30 mg al día).
+A los pacientes que estén usando Domperidona, se les recomienda consultar a su médico inmediatamente si presentan signos o síntomas de frecuencia cardiaca o ritmo anormal, los que incluyen mareos, palpitaciones, síncope (desmayos) o convulsiones.
+Los titulares de los registros sanitarios afectados tendrán un plazo de seis meses, a contar de la fecha de publicación de esta resolución en el Diario Oficial, para realizar los cambios dispuestos en los folletos al profesional y paciente y ajustar el rotulado del envase a la nueva condición de venta, sin ser necesario presentar dichos cambios a consideración de este Instituto.
+3.- Establécese que todos los productos que contienen Domperidona quedan en adelante sometidos a farmacovigilancia intensiva, consistente en un seguimiento activo de los pacientes sometidos a terapia con este medicamento, por parte de los titulares de los registros sanitarios y de los médicos tratantes, y cualquier sospecha de reacción adversa, especialmente de tipo cardiaco, debe ser comunicada al Subdepartamento Farmacovigilancia de acuerdo a los plazos establecidos por la normativa vigente.
