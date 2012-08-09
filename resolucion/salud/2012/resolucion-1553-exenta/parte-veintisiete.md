@@ -1,0 +1,2 @@
+Artículo veintisiete: Delégase en cada una de las jefaturas de las dependencias señaladas en los artículos uno y dos de la presente resolución, las facultades contenidas en los artículos 26, 31, 33, 35 y 43 inciso primero de la ley 19.880, en la tramitación de los procedimientos y expedientes que sean de su competencia.
+Con todo, las resoluciones que pongan término al procedimiento sólo podrán ser dictadas por la Jefatura del Subdepartamento de Registro y Autorizaciones Sanitarias, o por la Jefatura de la Agencia Nacional de Medicamentos, según corresponda.
