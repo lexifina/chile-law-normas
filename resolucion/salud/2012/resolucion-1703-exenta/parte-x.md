@@ -1,0 +1,5 @@
+1.- Las notificaciones de cambios de razón social de productos farmacéuticos se efectuarán en línea a través del sistema informático Gicona, el cual se encuentra operativo para todos los usuarios, debiendo completar el formulario electrónico que se encuentra disponible en dicho sistema, en el link www.gicona.ispch.cl/giconaweb.
+2.- Los cambios de titularidad del establecimiento productor que no modifiquen la ubicación del mismo, ni alteren las condiciones por las cuales se emitieron los certificados de buenas prácticas de manufactura, se tramitarán como cambios de razón social.
+3.- Los cambios de titularidad, licenciante, fabricante, procedente, distribuidor e importador, así como aquellos que afecten a la planta física, no constituyen cambios de razón social y por ende no pueden tramitarse como tales.
+4.- La presente resolución empezará a regir el día de su publicación en el Diario Oficial.
+5.- Déjase sin efecto la resolución exenta Nº 413, de 9 de febrero de 2012, del Instituto de Salud Pública de Chile.
