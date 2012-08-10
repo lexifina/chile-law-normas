@@ -1,0 +1,2 @@
+Artículo 5.4.1
+Los permisos de edificación de proyectos en predios colindantes, que resulten de la aplicación de normas de conjunto armónico, condominio, condominios con construcción por etapas u otros o proyectos que establezcan servidumbres entre ellos, para efecto de la aplicación de los umbrales de estacionamientos o carga de ocupación que determinan la exigencia de realizar estudios y obras viales, deberán atenerse a los requerimientos resultantes por la suma de los destinos o proyectos individuales.

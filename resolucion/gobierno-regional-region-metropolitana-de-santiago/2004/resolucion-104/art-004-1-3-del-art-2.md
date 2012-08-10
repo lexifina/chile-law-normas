@@ -1,7 +1,7 @@
 Artículo 4.1.3.- Límite entre zonas.
 Los límites de las Zonas de Uso de Suelo y Areas de Edificación se definirán conforme a lo graficado en los Planos PRR-01 y PRR-02, siguiendo el trazado de los ejes de las calles o los fondos de los predios que enfrentan la calle límite.
 Estos criterios se aplicarán respetando las Zonas Especiales y de Restricción graficadas en los mismos planos.
-Cuando el límite corresponde a los fondos de predios, se entenderá los predios constituidos a la fecha de entrada en vigencia de este PRC, o en el caso de fusiones, se extenderá la zona hasta una profundidad máxima de 50 mts. a partir de la calle límite.
+Cuando el límite corresponde a los fondos de predios, se entenderá los predios constituidos a la fecha de entrada en vigencia de este PRC, o en el caso de fusiones, se extenderá la zona hasta una profundidad máxima de 50 mts. medidos desde la línea oficial que enfrenta la calle límite.
 Cuando 2 predios contiguos pertenezcan a distintas zonas, respecto del uso del suelo, se aplicará en ambos predios, en una faja de 5 m. de ancho al deslinde común, la norma más restrictiva.
 En el caso de predios que colinden con viviendas existentes ubicadas en zonas preferentemente de vivienda, sí se contemplan los usos de suelo de equipamiento intercomunal, almacenamiento, actividades productivas o de transporte, esta faja deberá ser arborizada.
 En lo referente a las condiciones de edificación se aplicará lo establecido en el Art. 3.3.5 de esta Ordenanza.
@@ -127,17 +127,17 @@ VER DIARIO OFICIAL DE 08.01.2005, PÁGINA 18.
 a. Sistema de Agrupamiento:
 - Continua obligatoria hasta la altura máxima permitida y Aislada en los pisos superiores.
 b. Rasantes y Distanciamiento:
-Se regirán por lo establecido en el artículo 2.6.3 de la O.G.U.C.
+Se regirán por lo establecido en el artículo 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardín Mínimo: No se exige.
 d. Densidad Bruta Mínima: 100 hab/há.
-e. Densidad Bruta Máxima: 2.000 hab/há. f. Normas Especiales: En los edificios destinados a equipamiento se permitirá aumentar a 1,0 los coeficientes de ocupación del suelo y de los pisos superiores, en primero y segundo piso.
+e. Densidad Bruta Máxima: 2.000 hab/há. f. Normas Especiales: En los edificios destinados a equipamiento se permitirá aumentar a 1,0 el coeficiente de ocupación de suelo y el coeficiente de ocupación del piso 2.
 Se pueden acoger a la norma de excepción del artículo 3.3.6 de la presente Ordenanza.
 2. E-A2 FRANJA AVENIDA RECOLETA NORTE, AVENIDA EL SALTO, AVENIDA PERU Y AVENIDA AM. VESPUCIO.
 Condiciones de Edificación.
 VER DIARIO OFICIAL DE 08.01.2005, PÁGINA 18.
 a. Sistema de Agrupamiento: - Continua hasta la altura máxima permitida y Aislada en los pisos superiores. - Pareada hasta la altura máxima permitida y Aislada en pisos superiores. - Aislada.
 b. Rasantes y Distanciamiento:
-Se regirán por lo establecido en el artículo,2.6.3 de la O.G.U.C.
+Se regirán por lo establecido en el artículo, 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardín Mínimo:
 Recoleta y El Salto: No se exige.
 Américo Vespucio: 5,0 m
@@ -156,7 +156,7 @@ a. Sistema de Agrupamiento:
 - Pareada hasta la altura máxima permitida y Aislada en pisos superiores.
 - Aislada.
 b. Rasantes y Distanciamiento:
-Se regirá por el artículo 2.6.3 de la O.G.U.C.
+Se regirá por el artículo 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardin Mínimo: 3,0 m.
 e. Densidad Bruta Mínima: 100 hab/há.
 f. Densidad Bruta Máxima: 1.200 hab/há.
@@ -171,7 +171,7 @@ a. Sistema de Agrupamiento:
 - Pareada hasta altura máxima permitida y Aislada en pisos superiores.
 - Aislada.
 b. Rasantes y Distanciamiento:
-Se regirán por el artículo 2.6.3 de la O.G.U.C.
+Se regirán por el artículo 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardín Mínimo: No se exige.
 d. Densidad Bruta Mínima: 100 hab/há.
 e. Densidad Bruta Máxima: 1.200 hab/há.
@@ -187,7 +187,7 @@ a. Sistema de Agrupamiento:
 - Pareada hasta la altura máxima permitida y Aislada en pisos superiores.
 - Aislada.
 b. Rasantes y Distanciamiento:
-Se regirán por el artículo 2.6.3 de la O.G.U.C.
+Se regirán por el artículo 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardin Mínimo:
 Barrio Bellavista: No se exige, salvo cuando ellos ya existan en el mismo costado de la cuadra y en una longitud superior al 50% de ella.
 El resto del área: 3,0 m.
@@ -203,7 +203,7 @@ a. Sistema de Agrupamiento:
 - Aislada.
 - (1) En predios de frentes menores a 15 m la edificación podrá además ser continua o pareada, hasta una altura máxima de 6 m y de acuerdo a lo detallado el Art. 3.3.4 de esta Ordenanza.
 b. Rasantes y Distanciamiento:
-Se regirán según el artículo 2.6.3 de la O.G.U.C.
+Se regirán según el artículo 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardín Mínimo: 2,om en pasajes y 3,om en el resto del área.
 d. Densidad Bruta Mínima: 100 hab/há.
 e. Densidad Bruta Máxima: 450 hab/há.
@@ -213,7 +213,7 @@ Se pueden acoger a la norma de excepción del artículo 3.3.6 de la presente Ord
 Condiciones de Edificación.
 VER DIARIO OFICIAL DE 08.01.2005, PÁGINA 19.
 a. Sistema de Agrupamiento: Aislada.
-b. Alturas, Rasantes y Distanciamiento: Se regirán según el artículo 2.6.3 de la O.G.U.C.
+b. Alturas, Rasantes y Distanciamiento: Se regirán según el artículo 2.6.3 de la O.G.U.C. y en el artículo 3.3.5 de esta Ordenanza Local.
 c. Antejardín Mínimo: 10 m.
 Párrafo 4.4
 Zonas especiales
