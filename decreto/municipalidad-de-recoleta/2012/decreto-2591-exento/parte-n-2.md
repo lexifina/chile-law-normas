@@ -1,0 +1,1 @@
+2. La presente Modificación Nº1 al Plan Regulador Comunal de Recoleta se publicará y archivará de conformidad a lo dispuesto en el artículo 43 de la Ley General de Urbanismo y Construcciones y el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
