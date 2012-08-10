@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 1 del Plan Regulador Comunal de Recoleta, aprobado por resolución Nº 104, del 22 de noviembre de 2004, del Gobierno Regional Metropolitano de Santiago y publicado en el Diario Oficial el 8 de enero de 2005, de la siguiente forma:
