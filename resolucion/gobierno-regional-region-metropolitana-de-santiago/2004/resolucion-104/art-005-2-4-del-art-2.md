@@ -6,9 +6,9 @@ Estándares de Estacionamientos según Destinos.
 Destino Nºde Estacionamientos para
 todas las Zonas del PRC
 VIVIENDA 1).
-- Social No se exige
-- de 0 a 50 m². 1/5 viviendas
-- de 50 a 100 m². 1/3 viviendas
+- Social 1/5 viviendas
+- de 0 a 50 m². 1/4 viviendas
+- de 50 a 100 m². 1/2,5 viviendas
 - de 100 m² a 150 m². 1 / vivienda
 - más de 150 m² 2 / vivienda
 EQUIPAMIENTO.
