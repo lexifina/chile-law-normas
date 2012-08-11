@@ -1,6 +1,0 @@
-# Resolución 284 de 2011, Corporación de Fomento de la Producción: DEJA SIN EFECTO LA RESOLUCIÓN Nº 292 AFECTA, DE 2007 Y SUS MODIFICACIONES, Y LA RESOLUCIÓN Nº 760 EXENTA, DE 2005 Y SUS MODIFICACIONES, AMBAS DEL VICEPRESIDENTE EJECUTIVO DE CORFO Y APRUEBA REGLAMENTO DEL PROGRAMA DE APOYO A LA INVERSIÓN TECNOLÓGICA
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1030809&idVersion=2012-08-11>
-- Date: 2012-08-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de agosto de 2012 (2012-08-11))
-- Text layer: html
-- Units: full text (no article headings found)
