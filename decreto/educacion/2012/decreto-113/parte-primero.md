@@ -1,0 +1,1 @@
+Artículo primero: Se concederá bajo la denominación de "Beneficios de Asistencialidad Educación Superior Chaitén", una asignación que otorga el Estado, para estudiantes de Educación Superior, pertenecientes a las familias desplazadas de la comuna de Chaitén por la erupción del volcán de esa localidad durante el año 2008. Dicha asignación no constituirá ni remuneración ni renta.
