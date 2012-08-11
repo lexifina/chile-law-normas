@@ -1,0 +1,5 @@
+Artículo segundo: Los Beneficios de Asistencialidad Educación Superior Chaitén serán concedidos por la Junta Nacional de Auxilio Escolar y Becas, en adelante Junaeb, a los estudiantes que cumplan con los siguientes requisitos:
+1. Acreditar pertenecer a una familia en condición de desplazada de Chaitén, por la erupción del volcán durante el año 2008.
+2. Acreditar la calidad de alumno regular en carreras que tengan a lo menos dos años de duración, en alguna institución de Educación Superior reconocida por el Estado.
+La condición de desplazado, se acreditará mediante certificado que emita, para estos efectos, la Municipalidad de Chaitén. La calidad de alumno regular en carreras que tengan a lo menos dos años de duración, en alguna institución de educación superior reconocida por el Estado, se acreditará mediante certificado emitido por la respectiva institución.
+Los documentos antes señalados deberán ser presentados a Junaeb, ante su Dirección Regional, correspondiente al domicilio de estudio del beneficiario.
