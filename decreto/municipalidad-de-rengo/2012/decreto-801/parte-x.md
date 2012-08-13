@@ -1,0 +1,6 @@
+1.- Apruébese el Plano Seccional Nº 5 sobre el Plano Regulador Comunal de Rengo.
+2.- Fíjense con exactitud los perfiles transversales respectivos de las calles denominadas "Presidente Federico Errázuriz Echaurren", "Presidente Pedro Montt", "Presidente José Manuel Balmaceda" y "Arturo Alessandri Palma" del Plan Regulador Comunal de Rengo, según lo debidamente expresado en el Plano Seccional referido.
+3.- Publíquese en una sola ocasión en el diario El Rancagüino, mediante el procedimiento de contratación denominado "Convenio Marco", el acuerdo de Concejo correspondiente, dentro de los siguientes 15 días contados a partir de la fecha de la presente aprobación.
+4.- Publíquese en el Diario Oficial de la República de Chile el acuerdo de Concejo junto con el decreto alcaldicio que lo sanciona.
+6.- Impútense presupuestariamente las publicaciones, tanto del Diario Oficial como la que se efectúe en diario El Rancagüino, al ítem "Publicidad y Difusión Otros"; 215.22.07.001.099.001.01.01, la publicación en el Diario Oficial de la República de Chile.
+7.- Archívese en el Municipio, en el Conservador de Bienes Raíces de Rengo, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y en la Secretaría Regional Ministerial de Vivienda y Urbanismo un original del Plano Seccional Nº 4 con todos sus antecedentes.
