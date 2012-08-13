@@ -1,0 +1,2 @@
+Delégase en los Gobernadores Provinciales la atribución de acreditar en la oficina electoral de cada local de votación a las personas que deben llevar a cabo las funciones previstas en los artículos 72, inciso sexto, 76 bis, inciso primero y 175 bis, inciso segundo, todos de la ley Nº 18.700.
+En el caso de la provincia de Santiago, la facultad antes referida será ejercida por el Intendente de la Región Metropolitana, a quien se le delega expresamente por este acto dicha atribución.
