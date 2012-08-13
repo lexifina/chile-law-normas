@@ -1,0 +1,7 @@
+APRUEBA PLANO SECCIONAL Nº 5 SOBRE EL PLANO REGULADOR COMUNAL DE RENGO
+Núm. 801/(MD).- Rengo, 26 de julio de 2012.- Vistos: Lo señalado en el artículo 46 de la Ley General de Urbanismo y Construcciones; lo dispuesto en los incisos 1º, 2º numerales 1 al 5 y 5º, del artículo 2.1.14 de la Ordenanza General de Urbanismo y Construcciones; la resolución afecta Nº 6 Gobierno Regional Región del Libertador General Bernardo O'Higgins, de fecha 4 de febrero de 2009; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en uso de las facultades que me confiere la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, y sus modificaciones, texto refundido por el DFL Nº 1, del Ministerio del Interior, publicado en el Diario Oficial de 26 de julio de 2006.
+Considerando:
+El decreto alcaldicio Nº 617 (MD), del 21 de agosto de 2008, que aprobó el Plan Regulador de la comuna de Rengo, correspondiente a las localidades de Esmeralda, Rosario y la ciudad de Rengo.
+El memorándum Nº 147/2012 de la Dirección de Obras Municipales, donde se expone en detalle la naturaleza y sentido de las alteraciones a las cuatro vialidades proyectadas en el Plan Regulador Comunal de Rengo, denominadas "Presidente Federico Errázuriz Echaurren", "Presidente Pedro Montt ", "Presidente José Manuel Balmaceda" y "Arturo Alessandri Palma".
+El acuerdo aprobatorio del Honorable Concejo Comunal, concretado en la sesión ordinaria de Concejo Nº 132, del 23 de julio de 2012, acerca del Plano Seccional Nº 5.
+Decreto:
