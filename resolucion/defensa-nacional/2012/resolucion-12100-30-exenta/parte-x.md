@@ -1,0 +1,1 @@
+1.- Adiciónanse, a contar de esta fecha, a la tabla de tramos y factores establecida en el artículo 308 , letra b), del Reglamento de Tarifas y Derechos de la Dirección General de Territorio Marítimo y de Marina Mercante, los siguientes nuevos tramos, con sus respectivos factores multiplicadores:
