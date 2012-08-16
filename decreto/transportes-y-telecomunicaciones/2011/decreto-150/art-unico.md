@@ -1,6 +1,5 @@
 Artículo único.- Apruébase el Plan Trienal de Desarrollo 2011-2013 de la Empresa de los Ferrocarriles del Estado, cuyo texto se transcribe a continuación:
 El Programa de Inversiones, que forma parte del Plan Trienal 2011-2013 de la Empresa de los Ferrocarriles del Estado, tiene como principal objetivo desarrollar inversiones en infraestructura que permitan una mejor cobertura, capacidad y confiabilidad de los canales de circulación, mejorando la competitividad de los servicios de transporte de carga. Asimismo, el programa de inversiones considera la integración de los actuales servicios de pasajeros suburbanos con el transporte público en sus áreas de servicio, desarrollando adicionalmente, un nuevo servicio suburbano para la Región Metropolitana. El siguiente cuadro muestra el detalle de los cuatro programas de inversión de EFE y sus filiales.
-.
 1. PROGRAMA CONTINUIDAD Y SEGURIDAD OPERACIONAL
 El programa de Continuidad y Seguridad Operacional tiene como principal objetivo garantizar las condiciones necesarias de seguridad y de disponibilidad de los canales de circulación para la explotación comercial de los porteadores de carga y pasajeros, dando sustento a los ingresos de los servicios de infraestructura y cumplimiento a las obligaciones contractuales, lo cual requiere:
 - Inversiones en infraestructura: Necesarias para mantener las actuales condiciones de seguridad y disponibilidad de los canales de circulación para la explotación comercial de los porteadores de carga y pasajeros, sobre un total de más de 2.000 km de vías férreas y de más de 400 puentes (23 km).
@@ -157,19 +156,7 @@ Por seguridad en las circulaciones de los trenes de pasajeros, se hace imprescin
 Presupuesto y ejecución del Subprograma
 Este subprograma tiene el siguiente plan de inversión general:
 .
-1.9. Subprograma Confinamiento de Vías
-Descripción del Subprograma
-El proyecto busca la reparación del confinamiento de 300 Km. de vías, y la construcción de 500 km. de nuevo confinamiento, disminuyendo el número de accidentes en la vía, mejorando la velocidad y confiabilidad de los canales de circulación.
-El subprograma de Confinamiento de Vías Férreas se dirige a instalar y/o rehabilitar las vallas y protecciones que permiten cercar la vía, especialmente en las áreas urbanas y sus cercanías, de manera de prevenir que penetren accidentalmente peatones, vehículos o animales a la faja vía, dados los riesgos que esto provoca en presencia de circulación de trenes.
-Estadísticas de Accidentes
-- Durante el año 2010, se registraron 312 accidentes en la vía férrea, en los cuales se produjeron 37 muertes (35 en atropellos y 2 en colisiones).
-- Hubo 69 atropellos que representan 22% del total. Sin embargo, los tramos claramente identificados son: Alameda-Nos que representa el 30,4% de los atropellos, Nos-San Fernando representa el 26% de los atropellos.
-- En el tramo Alameda-San Fernando se registró el 56,4% de los atropellos.
-Las colisiones fueron 57, representando un 18,2% del total de accidentes.
-Presupuesto y ejecución del Subprograma
-Estos subprogramas tienen el siguiente plan de inversión general:
-.
-1.10. Subprograma Protección de Cruces
+1.9. Subprograma Protección de Cruces
 Los objetivos de este subprograma son la desnivelación de tres cruces e instalación de 22 barreras automáticas, aumentar la seguridad del tráfico ferroviario y disminuir los accidentes.
 Descripción del Subprograma
 Desnivelación Cruces Línea Central
@@ -187,7 +174,7 @@ La selección de los cruces se basaría de acuerdo a la relevancia de su índice
 .
 Presupuesto y ejecución del Subprograma
 .
-1.11. Subprograma Recuperación de Activos dañados en Terremoto
+1.10. Subprograma Recuperación de Activos dañados en Terremoto
 Descripción del Subprograma
 Este subprograma tiene como objetivo reconstruir y rehabilitar las estaciones que presentan daños provocados por el terremoto y contempla los siguientes proyectos: Maestranza San Eugenio, Mayor Estaciones LCS, Estación Talca, Estación Curicó, Estación El Arenal, Estación Hospital Barón, Estación Jumbel, Estación La Leonera, Estación Los Andes, Estación San Bernardo y Estación San Francisco.
 Producto del terremoto se necesitan reconstruir las estaciones afectadas, y que presentan un flujo de pasajeros importante. Se necesitan hacer los trabajos de reparación para dar seguridad a los pasajeros y trabajadores que utilizan el mobiliario, y, en consecuencia, mantener una operación.
@@ -197,7 +184,7 @@ La situación alternativa no existe, por lo que se hace imprescindible hacer las
 El proyecto implica reparar la maestranza y las estaciones que se encuentren con daños evidentes, para alcanzar un estándar de seguridad adecuado, y puedan cumplir con la función que cada una presta a la empresa.
 Presupuesto y ejecución del Subprograma
 .
-1.12. Subprograma Recuperación Líneas Clase 2
+1.11. Subprograma Recuperación Líneas Clase 2
 Descripción del Subprograma
 Considera recuperar las vías de carga Llay-Llay - Los Andes, Coronel - Horcones; para ello se necesitan recursos para mantener operativas las vías en cierto estándar.
 Presupuesto y ejecución del Subprograma
@@ -368,40 +355,7 @@ La Evaluación Social para la ampliación e integración del servicio, según la
 Lo anterior implica que el análisis de perfil realizado obtiene un VAN positivo y, por lo tanto, el proyecto es rentable.
 Presupuesto y Ejecución del Subprograma
 .
-4.2. Subprograma Integración Trenes Metropolitanos con Transporte Público
-Alcances Generales del Subprograma
-El análisis de integración de Trenes Metropolitanos, con el sistema de transporte público de Santiago, ya tuvo un análisis de nivel estratégico que mostró su bondad en términos de rentabilidad social y, además, dimensionó los efectos a nivel financiero derivados de la integración (estudio SDG: Evaluación Expost Servicios de Pasajeros Suburbanos EFE, Merval, Biotren y Metrotren, año 2009).
-El estudio de nivel estratégico tuvo auditoría independiente y un sistema de contrapartes conformado por EFE, Mideplan-Sectra y MTT. Los indicadores de rentabilidad social del "proyecto de integración", desarrollado por SDG superan el umbral definido por Mideplan, inclusive bajo dos consideraciones: evaluación social tradicional e incluyendo adicionalmente reducción de externalidades negativas completas atribuibles al proyecto. Siguiendo con esa línea de análisis, la Filial TMSA desarrolló un análisis más táctico, que identifica en mayor detalle el conjunto de acciones para operacionalización de la integración.
-Descripción del Subprograma
-Las actuales condiciones en las que opera la red Metrotren, con estaciones ubicadas distantes de los centros suburbanos que atiende, genera la necesidad de dar una respuesta a una demanda insatisfecha, como lo plantea gran parte de la población que utiliza el servicio en las estaciones de Rancagua, Nos, Paine, San Francisco y San Fernando.
-En efecto, debido a la dinámica urbana, los centros poblaciones de estas localidades se han alejado de las estaciones, que naturalmente continúan emplazadas en el trayecto original de la línea férrea, por lo que el grado de accesibilidad es complejo para los usuarios, ya que no cuentan con servicios de acercamiento.
-Una Estación de Metrotren tiene una afluencia promedio de 2.400 o más pasajeros en hora punta. En un día representativo, el servicio Metrotren capta alrededor de 20.000 pasajeros en el total de su red (contabilizados por venta de pasajes). Sin embargo, en las 5 estaciones mencionadas anteriormente, los pasajeros se encuentran debajo de la media, en al menos un 20% (promedio).
-El objetivo de este programa es analizar los posibles terminales de combinación en estaciones como Rancagua, Nos, Paine, San Francisco y San Fernando, y asimismo, los posibles puntos de combinación entre los servicios de Metro y Metrotren, considerando la oferta actual y la proyectada (nuevas líneas), con el fin de proveer una solución integrada de Transporte Público en la Región Metropolitana y el resto de las regiones que abarca el servicio.
-También se busca mejorar la oferta ferroviaria, a través de la coordinación con el modo de transporte bus o taxi en los horarios de salida/llegada del servicio Metrotren. Esto ayudará a acortar los tiempos de viaje y de traslado de los pasajeros que actualmente tienen poca accesibilidad y aumentará la participación de Metrotren en la demanda del transporte de pasajeros. El Proyecto busca consolidar un sistema que contemple la mayor accesibilidad de la población a un transporte que contribuya a lograr una mejor integración rural urbana con la ciudad, al reorientar y apoyar el desarrollo de éstas.
-Mejoramiento Calidad de Servicio en Estaciones TMSA
-El proyecto tiene como objetivo mejorar el estándar de calidad del servicio ofrecido a los clientes de Metrotren en la red de estaciones del tramo Alameda - San Fernando y considera al menos las siguientes mejoras:
-- Implementar un sistema de iluminación directa en el sector de andenes y torniquetes, de bajo costo operacional y de mantención, que entregue sensación de seguridad y confort a los clientes del servicio Metrotren.
-- Mejorar cobertizos y asientos, de modo tal de entregar niveles de comodidad y confort adecuados para el trasbordo y espera de pasajeros.
-- Entregar a los pasajeros información y comunicación visual, tanto de paneles electrónicos "video-wall" y mensajería, como de señalética, de manera que apoye la operación en la forma más eficiente posible y, así, que los usuarios no cometan errores o pierdan tiempo en informarse.
-- Facilitar la circulación peatonal y vehicular a los pasajeros que llegan o salen de las estaciones, mejorando las calzadas, calles de acceso y estacionamiento.
-Adquisición y Estrategia Mantenimiento de Trenes TMSA
-Definir el tipo de vehículo (capacidad; modularidad; líneas de producción; nuevos/usados, etc.) y la cantidad requerida (compra, arrendamiento, leasing, etc.), para cubrir la demanda estimada para el año 2014, incorporando eventualmente las nuevas líneas y estaciones.
-Indagar y definir las estrategias de mantenimiento acorde a las necesidades del servicio y del vehículo propuesto, considerando al 2013 el término del contrato con Temoinsa.
-Terminales de Combinación TMSA - Buses
-El proyecto tiene como objetivo diseñar, analizar y evaluar la implementación de Terminales de Combinación de Transporte Público y/o Privado en las Estaciones de Rancagua, Nos, Paine, San Francisco y San Fernando.
-Puntos de Combinación TMSA - Metro
-El proyecto tiene como objetivo coordinar los nuevos proyectos de TMSA con el Metro de Santiago, como una solución integrada de medios de transporte para la población del Gran Santiago.
-Sistema Medio de Pago Metrotren TMSA
-El proyecto tiene como objetivo disponer de un sistema de medio de pago mediante tarjeta sin contacto, compatible con el utilizado por el transporte público de la Región Metropolitana, que permita una mayor calidad del servicio, asegurar el control de evasión, obtener información detallada acerca de la demanda de transporte, mejorar la dinámica de los flujos de pasajeros en las estaciones, e implementar distintas reglas de negocio para una tarificación diferenciada por zona, horario, usuario, contrato.
-Nuevas Estaciones y Centros de Intercambio Modal de Metrotren
-Este proyecto busca identificar, localizar, dimensionar y diseñar posibles estaciones para el tramo Alameda - Rancagua, con el objeto de poder incorporarlas en el sistema Metrotren. Del mismo modo, se busca identificar y caracterizar las posibles actividades complementarias a las estaciones, que permitan la explotación comercial y hacer rentable la operación de éstas.
-Afluencia de Pasajeros
-La afluencia proyectada para el proyecto de integración del servicio:
-.
-Presupuesto y ejecución del Subprograma
-El Plan de inversiones para el período 2011-2013 es el que se presenta a continuación:
-.
-4.3. Subprograma de Sistema de Tranvía Urbano en Concepción
+4.2. Subprograma de Sistema de Tranvía Urbano en Concepción
 Alcances Generales del Subprograma
 El análisis del sistema Fesub ya tuvo un análisis de nivel estratégico que mostró que su operación no es rentable desde la perspectiva social y, además, es altamente deficitaria para EFE desde la perspectiva privada (estudio SDG: Evaluación Expost Servicios Suburbanos EFE, Merval, Biotren y Metrotren, año 2009). En la medida que la operación del servicio no se dé en el marco de un sistema integrado y regulado, tiene pocas posibilidades de resultar socialmente rentable y privadamente menos deficitario. El estudio que sustenta estos antecedentes tuvo auditoría independiente y un sistema de contrapartes conformado por EFE, Mideplan-Sectra y MTT.
 El análisis de alternativas distintas a las ya estudiadas y que podrían considerar otras tecnologías y trazados, debe ceñirse a un sistema de análisis similar al desarrollado en el estudio mencionado en el párrafo anterior, para evitar estimaciones que pudieran ser poco sustentables.
@@ -410,7 +364,7 @@ Este programa considera realizar durante el período 2011-2012 un estudio de pre
 Para el Plan Trienal 2011-2013 se considera realizar el estudio de prefactibilidad, y de esa forma tener una opinión más fundamentada respecto del proyecto.
 Presupuesto y ejecución del Proyecto
 .
-4.4. Subprograma Mejoramiento Corto Laja
+4.3. Subprograma Mejoramiento Corto Laja
 Alcances Generales del subprograma
 El servicio Corto Laja se realiza a través de la línea principal de EFE, en una extensión de 87.5 km, por la rivera norte del río Biobío, atendiendo las comunas de Talcahuano, Concepción, Hualqui, San Rosendo y Laja, considerando 8 servicios diarios de lunes a domingo.
 Las principales características del servicio son las siguientes:
@@ -426,7 +380,7 @@ Este proyecto considera la reparación, reacondicionamiento, equipamiento y tran
 Presupuesto y ejecución del Subprograma
 Los plazos e inversiones asociados al subprograma se presentan a continuación:
 .
-4.5. Subprograma Nuevo Trazado Santiago - Valparaíso
+4.4. Subprograma Nuevo Trazado Santiago - Valparaíso
 Alcances Generales del Programa
 El Libro Blanco (El Futuro del Sistema Ferroviario) consigna como una de sus directrices la modernización de la vía férrea para acortar las distancias entre Santiago y los dos centros urbanos más importantes de Chile: Valparaíso-Viña del Mar y el Gran Concepción. Explícitamente recomienda el análisis y reestudio de proyectos que han venido analizándose hace varios años, habida cuenta que los costos de construcción de túneles y de vías se ha reducido por razones tecnológicas.
 Actualmente, existe una iniciativa privada de Conexión Ferroviaria Santiago - V Región, que fue declarada de interés público por parte del MOP. Bajo el sistema de iniciativas privadas, la empresa titular de la iniciativa es la encargada de realizar los estudios.
@@ -435,20 +389,6 @@ Etapas e Inversiones del Subprograma
 Este proyecto considera que en el período 2011-2013 se desarrollen los estudios de perfil y prefactibilidad por un valor de US$0,48 MM, en tanto que en el período 2014-2017 se desarrolle el diseño y la construcción, cuyo valor total asciende en una primera estimación a US$717,50.
 De esta manera las inversiones que el Plan Trienal 2011-2013 considera para este proyecto son:
 .
-4.6. Subprograma de Inversión Adicional Servicio Rancagua Express
-El servicio Rancagua Express considera mejoras en el servicio entre Santiago y Rancagua, dividido en 2 tramos:
-- Servicio expreso Santiago - Rancagua en 50 min.
-- Servicios suburbanos Santiago - San Bernardo en 15 min., integrado al sistema de transporte público de la Región Metropolitana.
-Se considera que el servicio que se implementará será estándar wordclass en servicio FFCC de Pasajero, lo que contempla mejoras importantes respecto al servicio actual:
-- Ahorro de tiempo de pasajeros de una hora diaria en cada viaje vis à vis con bus.
-- Seguridad total en trayecto Rancagua - Santiago.
-- Confiabilidad en frecuencia y puntualidad.
-- Mayor confort en el servicio - aire acondicionado.
-La inversión estimada considera que se deben realizar obras en:
-- Renovar flota de trenes.
-- Resolver cruces a nivel y pasarelas peatonales.
-- Confinar la vía Santiago - Rancagua: seguridad y confiabilidad.
-- Considera vía férrea adicional para carga.
 Alcances Generales del subprograma
 Administración Ingeniería e Inspección Técnica de Obras
 La administración propia del proyecto considera establecer una PMO que cuente con cuatro áreas de especialidad para desarrollar el proyecto.
@@ -466,7 +406,109 @@ Construcción Confinamiento Alameda - Nos
 Presupuesto y ejecución del Subprograma
 .
 FINANCIAMIENTO
-Inversiones:
-.
-Fuentes de Financiamiento:
-.
+5. PROGRAMA PROYECTO RANCAGUA EXPRESS
+El análisis de integración de trenes metropolitanos con el sistema de transporte público de Santiago, ya tuvo un análisis de nivel estratégico que mostró su bondad en términos de rentabilidad social y además dimensionó los efectos a nivel financiero derivados de la integración (estudio SDG: Evaluación Expost Servicios de Pasajeros Suburbanos EFE, Merval, Biotren y Metrotren, año 2009).
+Las actuales condiciones en las que opera la red Metrotren, con estaciones ubicadas distantes de los centros suburbanos que atiende, genera la necesidad de dar una respuesta a una demanda insatisfecha, como lo plantea gran parte de la población que utiliza el servicio en las estaciones de Rancagua, Nos, Paine, San Francisco y San Fernando.
+El objetivo de este programa es analizar los posibles terminales de combinación en estaciones como Rancagua, Nos, Paine, San Francisco y San Fernando, y asimismo los posibles puntos de combinación entre los servicios de Metro y Metrotren, considerando la oferta actual y la proyectada (nuevas líneas), con el fin de proveer una solución integrada de Transporte Público en la Región Metropolitana y el resto de las regiones que abarca el servicio.
+También se busca mejorar la oferta ferroviaria, a través de la coordinación con el modo de transporte bus o taxi en los horarios de salida/llegada del servicio Metrotren. Esto ayudará a acortar los tiempos de viaje y de traslado de los pasajeros que actualmente tienen poca accesibilidad y aumentará la participación de Metrotren en la demanda del transporte de pasajeros. El Proyecto busca consolidar un sistema que contemple la mayor accesibilidad de la población a un transporte que contribuya a lograr una mejor integración rural - urbana con la ciudad, al reorientar y apoyar el desarrollo de éstas.
+Las inversiones que el Plan Trienal 2011 - 2013 considera para este programa son:
+5.1. Subprograma Confinamiento de Vías
+Este subprograma tiene el siguiente plan de inversión general:
+El proyecto busca la reparación del confinamiento de 300 Km. de vías, y la construcción de 500 km. de nuevo confinamiento, disminuyendo el número de accidentes en la vía, mejorando la velocidad y confiabilidad de los canales de circulación.
+El subprograma de Confinamiento de Vías Férreas se dirige a instalar y/o rehabilitar las vallas y protecciones que permiten cercar la vía, especialmente en las áreas urbanas y sus cercanías, de manera de prevenir que penetren accidentalmente peatones, vehículos o animales a la faja vía, dados los riesgos que esto provoca en presencia de circulación de trenes.
+5.2. Subprograma Protección de Cruces
+Este subprograma tiene el siguiente plan de inversión general:
+El objetivo de este subprograma es la desnivelación de cruces, con el fin de aumentar la seguridad del tráfico ferroviario y disminuir los accidentes.
+La Empresa de los Ferrocarriles del Estado está realizando un proceso de modernización de sus servicios de transporte tanto de carga como de pasajeros, a fin de adecuarlos a los nuevos requerimientos del mercado, mejorando su competitividad frente a otros modos. En este sentido existe una preocupación permanente de la empresa en mantener las ventajas comparativas del servicio ferroviario y reducir los riesgos de accidentabilidad en la prestación de dichos servicios.
+En este sentido, un tema particularmente importante es el de los cruces ferroviarios, donde las vías ferroviarias y viales se cruzan a un mismo nivel.
+El crecimiento económico y el consiguiente aumento de los flujos tanto viales como ferroviarios, han dado mayor relevancia a los problemas asociados a los cruces a nivel.
+" Su existencia implica un mayor riesgo de
+accidentes con todos los costos sociales
+y privados que ello significa.
+" Los cruces a nivel también implican
+detenciones y reducciones de velocidad
+de los servicios de pasajeros y de
+carga y aumento de costos operacionales
+para todos los vehículos que acceden
+a los cruces.
+5.3. Subprograma Integración TMSA con Transporte Público
+El Plan de inversiones para el período 2011-2013 es el que se presenta a continuación:
+El proyecto tiene como objetivo mejorar el estándar de calidad del servicio ofrecido a los clientes de Metrotren en la red de estaciones del tramo Alameda - San Fernando y considera al menos las siguientes mejoras:
+" Implementar un sistema de iluminación directa en
+el sector de andenes y torniquetes, de bajo
+costo operacional y de mantención, que entregue
+sensación de seguridad y confort a los clientes
+del servicio Metrotren.
+" Mejorar cobertizos y asientos, de modo tal de
+entregar niveles de comodidad y confort
+adecuados para el trasbordo y espera de
+pasajeros.
+" Entregar a los pasajeros información y
+comunicación visual, tanto de paneles
+electrónicos, "video-wall" y mensajería,
+como de señalética, de manera que
+apoye la operación en la forma más
+eficiente posible y así que los usuarios
+no cometan errores o pierdan tiempo en
+informarse.
+" Facilitar la circulación peatonal y
+vehicular a los pasajeros que llegan o
+salen de las estaciones, mejorando las
+calzadas, calles de acceso y
+estacionamiento.
+Terminales de Combinación TMSA-Buses
+El proyecto tiene como objetivo diseñar, analizar y evaluar la implementación de Terminales de Combinación de Transporte Público y/o Privado en las Estaciones de Rancagua, Nos, Paine, San Francisco y San Fernando.
+Puntos de Combinación TMSA-Metro
+El proyecto tiene como objetivo coordinar los nuevos proyectos de TMSA con el Metro de Santiago, como una solución integrada de medios de transporte para la población del Gran Santiago.
+Sistema Medio de Pago Metrotren TMSA
+El proyecto tiene como objetivo disponer de un sistema de medio de pago mediante tarjeta sin contacto, compatible con el utilizado por el transporte público de la Región Metropolitana, que permita una mayor calidad del servicio, asegurar el control de evasión, obtener información detallada acerca de la demanda de transporte, mejorar la dinámica de los flujos de pasajeros en las estaciones, e implementar distintas reglas de negocio para una tarificación diferenciada por zona, horario, usuario, contrato.
+Nuevas Estaciones y Centros de Intercambio Modal de Metrotren
+Este proyecto busca identificar, localizar, dimensionar y diseñar posibles estaciones para el tramo Alameda - Rancagua con el objeto de poder incorporarlas en el sistema Metrotren. Del mismo modo se busca identificar y caracterizar las posibles actividades complementarias a las estaciones, que permitan la explotación comercial y hacer rentable la operación de éstas.
+5.4. Subprograma de Inversiones Básicas Proyecto Servicio Rancagua Express
+El Plan de inversiones para el período 2011-2013 asociados al subprograma se presentan a continuación:
+Administración Ingeniería e Inspección Técnica de Obras
+La administración propia del proyecto considera establecer una PMO que cuente con cuatro áreas de especialidad para desarrollar el proyecto.
+Considera la realización de la Ingeniería de Detalle de las Obras Civiles a construir y las EETT del Material Rodante. Además incluye consultorías específicas e Inspección Técnica de Obras en la etapa de construcción.
+Construcción de Pasarelas y Pasos Peatonales
+Se estiman 25 pasarelas peatonales o pasos bajo nivel para prevenir los impactos del aumento de frecuencia.
+" Se considera la construcción de 20 pasarelas
+peatonales superiores con diseños tipo
+" Considera la construcción de 5 pasos inferiores
+adjunto a los cruces desnivelados para paso
+vehicular
+" Considera la construcción de 5 pasos inferiores
+peatonales al interior de las estaciones que
+comunican ambos andenes, dando seguridad a
+clientes del servicio Metrotren.
+Construcción Confinamiento Alameda-Nos
+" Considera la construcción de cerco confinado
+de hormigón compuesto por pilares metálicos
+y placa de hormigón armado (H30), que
+conforman un muro capaz de aislar y dar
+seguridad operacional en los 20,4
+Km. de vías
+" El cerco es tipo pantalla acústica, el
+cual tendrá una altura promedio de 3
+metros.
+5.5. Subprograma de Inversión Adicional Proyecto Servicio Rancagua Express
+El Plan de inversiones para el período 2011-2013 asociados al subprograma se presentan a continuación:
+El servicio Rancagua Express considera mejoras en el servicio entre Santiago y Rancagua, dividido en 2 tramos:
+" Servicio expreso Santiago - Rancagua en
+50 min.
+" Servicios suburbanos Santiago - San
+Bernardo en 15 min, integrado al
+sistema de transporte público de
+la Región Metropolitana.
+Se considera que el servicio que se implementará será estándar wordclass en servicio FFCC de Pasajero, lo que contempla mejoras importantes respecto al servicio actual.
+" Ahorro de tiempo de pasajeros de una hora diaria
+en cada viaje vis à vis con bus
+" Seguridad total en trayecto Rancagua - Santiago
+" Confiabilidad en frecuencia y puntualidad
+" Mayor confort en el servicio - aire acondicionado
+La inversión estimada considera que se debe realizar
+obras en:
+" Renovar flota de trenes
+" Resolver cruces a nivel y pasarelas peatonales
+" Confinar la vía Santiago - Rancagua: Seguridad y
+Confiabilidad
+" Considera vía férrea adicional para carga.
