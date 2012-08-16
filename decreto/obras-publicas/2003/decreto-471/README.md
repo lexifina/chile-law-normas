@@ -1,6 +1,0 @@
-# Decreto 471 de 2003, Ministerio de Obras Públicas, publicado el 17 de junio de 2003
-
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=211126&idVersion=2012-08-16>
-- Date: 2012-08-16 (LeyChile (BCN), versión «Última Versión» vigente desde el 16 de agosto de 2012 (2012-08-16))
-- Text layer: html
-- Units: full text (no article headings found)
