@@ -1,0 +1,7 @@
+DETERMINA VALORES MÍNIMOS A QUE HACE REFERENCIA LA RESOLUCIÓN Nº 511 EXENTA, DE 2012, EN LAS CIUDADES DE TALCA Y CURICÓ
+Núm. 959 exenta.- Talca, 12 de julio de 2012.- Visto: Lo dispuesto en el decreto Nº 83, de 1985; la resolución exenta Nº 511, de 2012, ambos del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; las resoluciones exentas Nº 211, de 1997, y Nº 9, de 1989, ambas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule, que establecen la Red Vial Básica en las ciudades de Talca y Curicó, respectivamente.
+Considerando:
+1.- Que la resolución exenta Nº 511/2012 , citada en el Visto, otorga facultades a los Secretarios Regionales Ministeriales de Transportes y Telecomunicaciones para determinar los valores mínimos, a partir de los cuales los proyectos que generen modificaciones a las características físicas u operacionales de las vías pertenecientes a la Red Vial Básica, podrán contar con un Informe Vial Básico.
+2.- Que el incremento de los flujos vehiculares y peatonales generado por nuevos proyectos hace necesario mitigar las externalidades negativas que producen y afectan el nivel de servicio de las vías pertenecientes a la Red Vial Básica.
+3.- Que la reciente aprobación de los nuevos planos reguladores de las ciudades de Talca y Curicó establecen criterios objetivos respecto del cumplimiento de, entre otros requisitos, las exigencias mínimas de estacionamiento.
+Resuelvo:
