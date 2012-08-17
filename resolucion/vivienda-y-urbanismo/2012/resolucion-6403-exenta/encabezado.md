@@ -1,0 +1,6 @@
+MODIFICA RESOLUCIÓN Nº 4.832 EXENTA, DE 2012, QUE APRUEBA "TABLA DE ESPACIOS Y USOS MÍNIMOS PARA EL MOBILIARIO DEL DS Nº 1 E ITEMIZADO TÉCNICO PARA PROYECTOS DEL TÍTULO I DEL DS Nº 1"
+Santiago, 13 de agosto de 2012.- Hoy se resolvió lo que sigue:
+Núm. 6.403 exenta.- Visto:
+a) El DS Nº 1 (V. y U.), de 2011, en especial lo previsto en sus artículos 42 y 43 de su Capítulo II, que señala que mediante resoluciones del Ministro de Vivienda y Urbanismo, se aprobará la Tabla y el Cuadro Normativo de Espacios y Usos Mínimos para el Mobiliario, que las viviendas deberán cumplir para cada Título de subsidio, y el Itemizado Técnico de Construcción, que las viviendas deberán cumplir como mínimo para su Título I; en el caso de proyectos habitacionales aprobados por el Serviu; la resolución exenta Nº4.832 (V. y U.), de 2012, publicada en el Diario Oficial del 18 de junio de 2012, que aprueba la "Tabla de espacios y usos mínimos para el mobiliario del DS Nº 1 e Itemizado Técnico para proyectos del Título I del DS Nº 1".
+b) La necesidad de modificar la Tabla y el Cuadro Normativo de Espacios y Usos Mínimos para el Mobiliario y el Itemizado Técnico de Construcción, aprobado por resolución exenta Nº 4.832 (V. y U.), de 2012, dicto la siguiente
+Resolución:
