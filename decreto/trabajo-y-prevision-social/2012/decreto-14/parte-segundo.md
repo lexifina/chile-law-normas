@@ -1,0 +1,3 @@
+Artículo segundo: Del objeto del Programa.
+El Programa tiene por objeto financiar el equipamiento de talleres de los Organismos Técnicos de Capacitación inscritos en el Registro Especial de Jóvenes, de manera de aumentar la capacidad de ejecución de sus programas de capacitación y formación de personas vulnerables.
+Para dar cumplimiento a lo anterior, este Programa contempla la asignación de recursos a los Organismos Técnicos inscritos en el Registro Especial de Jóvenes, para financiar e implementar talleres de oficios nuevos que consideren la tecnología más actualizada en equipamiento y maquinaria, de modo tal que el aprendizaje de cada tipo de oficio esté directamente vinculado con las tareas que se desarrollan actualmente en los puestos de trabajo.
