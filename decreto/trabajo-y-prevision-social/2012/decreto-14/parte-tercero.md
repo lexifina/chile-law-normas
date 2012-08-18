@@ -1,0 +1,2 @@
+Artículo tercero: De la administración y financiamiento de "el Programa".
+El Programa será administrado por el "SENCE" y financiado con cargo a los recursos dispuestos por la Ley de Presupuestos del Sector Público para el año 2012 (partida 15; capítulo 05; programa 01; subtítulo 24; ítem 01; asignación 091; glosas 12 y 14), destinados a financiar el Programa Organismos Técnicos de Capacitación Oficios mediante uno o más fondos concursables.

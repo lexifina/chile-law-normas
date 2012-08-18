@@ -1,0 +1,2 @@
+Artículo cuarto: De los beneficiarios de "el Programa".
+Serán beneficiarios de "el Programa" los Organismos Técnicos de Capacitación inscritos en el Registro Especial de Jóvenes, que consigna el artículo 19 de la ley N° 19.518, en la que se encuentran los organismos que desarrollan las actividades contempladas en el artículo 46 letra e) de la misma ley, que presenten junto a su Plan Anual de Capacitación, una propuesta de implementación de talleres de los oficios nuevos que contemple dicho Plan de Capacitación.
