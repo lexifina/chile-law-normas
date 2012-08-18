@@ -1,0 +1,2 @@
+Artículo sexto: Línea de acción de "el Programa".
+La línea de acción de este programa contempla el financiamiento de Equipamiento asociado a proyectos de implementación de talleres destinados a la ejecución de cursos del Programa de Capacitación en Oficio, o el que lo reemplace o complemente en el futuro y de acuerdo a lo señalado en los artículos contenidos en los títulos segundo y tercero del presente decreto.".
