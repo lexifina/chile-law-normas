@@ -1,0 +1,2 @@
+Artículo décimo: Fiscalización.
+"El SENCE" está facultado para fiscalizar permanentemente la existencia, estado de funcionamiento y uso del equipamiento adquirido con los fondos de este Programa en el momento que lo estime pertinente. En caso de incumplimiento del convenio, se exigirá el reintegro total de los fondos transferidos, de acuerdo a lo señalado en el presente decreto y lo que dispongan las respectivas pautas generales para fondos concursables y convenio respectivo.
