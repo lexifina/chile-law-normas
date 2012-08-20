@@ -1,0 +1,1 @@
+Artículo Nº 14: Los perros guardianes de obras, industrias u otros establecimientos, deberán estar bajo el control de su cuidador o propietario, a fin de que no puedan causar daño, perturbar la tranquilidad ciudadana, en especial en horas nocturnas. Podrán permanecer sueltos si el lugar, sitio, obra o industria, se encuentren debidamente cercado sin riesgo para las personas.

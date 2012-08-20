@@ -1,0 +1,1 @@
+Artículo Nº 6: La realización, promoción y apoyo de programas de educación sobre tenencia responsable de animales y de jornadas de esterilización y de adopción, con el objeto de evitar la sobrepoblación, el abandono, la alimentación y su cobijo en espacios públicos y sitios eriazos o baldíos.

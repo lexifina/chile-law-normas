@@ -1,0 +1,1 @@
+Artículo Nº 21: La identificación del animal con el dispositivo subcutáneo señalado precedentemente sólo podrá realizarse por la Municipalidad de Los Ángeles a través de sus médicos veterinarios o por médicos veterinarios externos al servicio municipal.
