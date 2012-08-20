@@ -1,0 +1,1 @@
+Artículo Nº 20: Con fines de control individual y de propiedad, todos los perros que se inscriban o catastren serán identificados mediante un código alfanumérico único contenido en un dispositivo electrónico (microchip) de tipo subcutáneo, que cumpla con la Norma ISO 11785, en lo que se refiere al sistema de intercambio de energía entre el dispositivo y el lector.

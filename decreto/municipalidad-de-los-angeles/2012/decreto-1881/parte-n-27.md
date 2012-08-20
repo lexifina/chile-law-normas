@@ -1,0 +1,1 @@
+Artículo Nº 27: Las personas que infrinjan alguna de las disposiciones de la presente Ordenanza Municipal serán denunciadas ante los Juzgados de Policía Local de Los Ángeles, sin perjuicio de que de inmediato deben regularizar la situación que motivó la denuncia.

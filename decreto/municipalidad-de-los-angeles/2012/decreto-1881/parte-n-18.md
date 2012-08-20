@@ -1,0 +1,1 @@
+Artículo Nº 18: Créase el "Registro Único Municipal de Tenencia Responsable de Mascotas", bajo la supervisión y responsabilidad de la Municipalidad de Los Ángeles, dependiente de la Unidad de Medio Ambiente Municipal. En este registro deberán inscribirse todos los perros existentes en el área urbana y centros poblados de Los Ángeles.
