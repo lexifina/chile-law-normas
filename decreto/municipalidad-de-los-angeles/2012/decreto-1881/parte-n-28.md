@@ -1,0 +1,1 @@
+Artículo Nº 28: Corresponderá a Carabineros de Chile e inspectores municipales, estos últimos debidamente acreditados, fiscalizar el cumplimiento de las disposiciones contenidas en la presente Ordenanza y denunciar su infracción al Juzgado de Policía Local.
