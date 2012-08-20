@@ -1,0 +1,3 @@
+1.- Prohíbese, desde el 19.08.2012 hasta 15.11.2012, la circulación de todo tipo de vehículo motorizado por calle Loreley, entre calle La Cañada y Av. Príncipe de Gales, comuna de La Reina.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº18.290.
+3.- Adóptense, por parte del responsable de los trabajos, todas las medidas de seguridad y condiciones establecidas en el Anexo que se adjunta, el que se entiende forma parte integrante del presente instrumento.
