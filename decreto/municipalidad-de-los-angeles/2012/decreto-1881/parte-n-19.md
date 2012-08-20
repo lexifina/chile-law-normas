@@ -1,0 +1,1 @@
+Artículo Nº 19: Será obligación de los tenedores de perros, inscribir sus animales en dicho Registro ante la Municipalidad de Los Ángeles; con el objeto de que ésta, a través del Departamento correspondiente, mantenga un catastro actualizado de todos los perros existentes en la comuna.
