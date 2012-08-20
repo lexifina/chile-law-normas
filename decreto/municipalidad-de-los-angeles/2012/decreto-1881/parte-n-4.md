@@ -1,0 +1,1 @@
+Artículo Nº 4: Se considerará tenedor de un animal, y por ende responsable del mismo, a su propietario, a su poseedor y a quien se desempeñe como cuidador transitorio de un animal; quien tendrá las mismas obligaciones de su propietario, mientras el animal se encuentre bajo su cuidado.

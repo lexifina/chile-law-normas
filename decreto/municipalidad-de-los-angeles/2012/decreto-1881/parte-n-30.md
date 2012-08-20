@@ -1,0 +1,1 @@
+Artículo Nº 30: Las infracciones a la presente Ordenanza, serán sancionadas con una multa que va de un mínimo de 1 UTM hasta 5 UTM como máximo, atendiendo a la gravedad y permanencia del hecho y el haber o no reincidencia.
