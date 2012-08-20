@@ -1,0 +1,1 @@
+Artículo Nº 12: Se prohíbe el ingreso de personas con animales en recintos de fabricación y/o expendio de alimentos, farmacias, locales de espectáculos públicos y en cualquier otro donde exista aglomeración de personas; con la excepción de perros guía para no videntes o de ayuda para otros discapacitados y de perros al servicio de la fuerza policial.

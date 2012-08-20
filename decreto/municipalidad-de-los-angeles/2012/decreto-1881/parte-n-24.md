@@ -1,0 +1,1 @@
+Artículo Nº 24: En el caso que el tenedor o dueño de un animal cambie de domicilio o residencia, deberá comunicarlo dentro de tres días al encargado municipal del Área y para obtener el salvoconducto que permite su mudanza, deberá demostrar que lo hace en compañía de su(s) animal(es).
