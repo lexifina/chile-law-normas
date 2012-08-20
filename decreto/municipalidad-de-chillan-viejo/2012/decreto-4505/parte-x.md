@@ -1,0 +1,3 @@
+1.- Apruébese el Plan Regulador Comunal de Chillán Viejo de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Informe Ambiental, Ordenanza Local y Plano PRCHV elaborado por la Secretaría Comunal de Planificación de la Municipalidad de Chillán Viejo, documentos que por el presente decreto se aprueban.
+2.- Publíquese el presente decreto y el texto completo de la Ordenanza local en el Diario Oficial de la República y un extracto de la misma en los diarios La Crónica de Chillán y La Discusión de Chillán.
+3.- Archívese el plano PRCHV denominado "Plan Regulador Comunal de Chillán Viejo" en el Conservador de Bienes Raíces de la comuna de Chillán.
