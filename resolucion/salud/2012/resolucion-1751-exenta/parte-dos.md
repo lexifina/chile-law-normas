@@ -1,1 +1,0 @@
-Dos. Corresponderá a la Unidad de Auditoría Interna del Instituto velar por la observancia del cumplimiento de este Procedimiento, así como de las normas legales que correspondan, sin perjuicio de las atribuciones y funciones que el ordenamiento jurídico encomienda a la Contraloría General de la República.
