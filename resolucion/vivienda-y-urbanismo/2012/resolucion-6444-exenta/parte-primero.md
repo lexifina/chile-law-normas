@@ -1,0 +1,1 @@
+Primero: Deléguese a contar de la fecha de total tramitación de la presente resolución, en el Jefe de la División de Finanzas de este Ministerio, la facultad de fijar mensualmente el Valor Provisional de la Cuota de Ahorro y el Valor Provisional de la Unidad Reajustable.
