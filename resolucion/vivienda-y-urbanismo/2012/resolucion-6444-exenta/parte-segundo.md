@@ -1,0 +1,1 @@
+Segundo: Instrúyase al referido Jefe de División y al funcionario que, cuando corresponda, lo subrogue, para que en cada resolución citen el número y fecha del presente acto administrativo, incorporando en su texto la frase: "Por orden del Subsecretario de Vivienda y Urbanismo".
