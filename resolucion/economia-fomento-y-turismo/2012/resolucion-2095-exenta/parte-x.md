@@ -1,0 +1,4 @@
+Por resolución exenta Nº 2.095, de 27 de julio de 2012, de esta Subsecretaría, autorízase a FUNDACIÓN CHINQUIHUE para efectuar una pesca de investigación de conformidad con los Términos Técnicos de Referencia del proyecto "Efecto de floraciones algales nocivas (VPM) en gastrópodos de importancia comercial para establecer medidas de mitigación".
+El objetivo consiste en evaluar los niveles de toxinas en gastrópodos de importancia comercial en el sur de Chile, expuestos a Floraciones Algales Nocivas (FAN) para generar herramientas de mitigación.
+La pesca de investigación se efectuará por el término de 6 meses, contados desde la fecha de la presente resolución, en la Isla Julia (43º56'S; 73º39'W) y Canal Puquitín (43º50'S; 73º45'W) en la Región de Aysén, donde podrá extraer el recurso Chorito (Mytilus chilensis) en los términos señalados en la resolución extractada.
+La peticionaria designa como persona responsable a don Carlos González Anativia.
