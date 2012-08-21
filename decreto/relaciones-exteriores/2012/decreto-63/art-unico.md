@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito en Singapur, el 13 de noviembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
