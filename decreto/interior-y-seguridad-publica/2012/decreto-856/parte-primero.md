@@ -1,0 +1,1 @@
+Artículo primero: Decláranse a la provincia de Limarí y a las comunas de Salamanca, Illapel, Canela, Andacollo y La Higuera, todas de la Región de Coquimbo, a contar de esta fecha, como afectadas por la catástrofe derivada de la prolongada sequía que ha asolado a dichas zonas.
