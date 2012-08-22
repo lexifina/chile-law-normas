@@ -1,0 +1,4 @@
+DETERMINA ÁREA QUE INDICA Y ENSAYOS MÍNIMOS PARA LA INSCRIPCIÓN EN EL REGISTRO OFICIAL DE LABORATORIOS DE CONTROL TÉCNICO DE CALIDAD DE CONSTRUCCIÓN Y DEJA SIN EFECTO RESOLUCIÓN N°5.188 EXENTA, DE 2011
+Santiago, 16 de agosto de 2012.- Hoy se resolvió lo que sigue:
+Núm. 6.509 exenta.- Vistos: Lo dispuesto en el artículo 16 letra h) del DL N° 1.305, de 1975; lo previsto en el DFL N° 458, de 1976, Ley General de Urbanismo y Construcciones y sus modificaciones; la Ordenanza General de Urbanismo y Construcciones, aprobada por DS N° 47 (V. y U.), de 1992, y sus modificaciones y en el artículo 6° del Reglamento del Registro Oficial de Laboratorios de Control Técnico de Calidad de Construcción del Ministerio de Vivienda y Urbanismo, aprobado por el DS N° 10 (V. y U.), de 2002, dicto la siguiente
+Resolución:
