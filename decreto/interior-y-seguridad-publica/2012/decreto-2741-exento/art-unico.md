@@ -1,0 +1,2 @@
+Artículo único: Agréguese al decreto exento N°348, de 25 de enero de 2012, del Ministerio del Interior y Seguridad Pública , la Región del Libertador General Bernardo O'Higgins, para efectuar una colecta pública el día viernes 5 de octubre de 2012.
+Manténgase, en lo demás, inalterable lo dispuesto mediante decreto exento N° 348, de 25 de enero de 2012, del Ministerio del Interior y Seguridad Pública.
