@@ -1,0 +1,1 @@
+Tercero: Déjase constancia que la Ficha de Protección Social a que se refiere el presente acto administrativo es aquella regulada en el DS N° 291, de 2006, del Ministerio de Planificación, actual Ministerio de Desarrollo Social, o el instrumento que la reemplace. Para poder calculársele PFSEjg, la mujer debe tener FPSg.
