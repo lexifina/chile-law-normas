@@ -1,8 +1,0 @@
-MODIFICA RESOLUCIÓN EXENTA Nº 1.379, DE 2010, QUE FIJÓ ESTRUCTURA ORGÁNICA DEL MINISTERIO DE VIVIENDA Y URBANISMO Y APRUEBA ESTRUCTURA ORGÁNICA DE LA DIVISIÓN DE FINANZAS
-Santiago, 27 de enero de 2011.- Hoy se resolvió lo que sigue:
-Núm. 541 exenta.- Vistos:
-La ley Nº 16.391; el decreto ley Nº 1.305 (V. y U.), de 1975; la resolución exenta Nº 1.379 (V. y U.), de 2010 que aprobó la estructura orgánica del Ministerio de Vivienda y Urbanismo, de las Secretarías Regionales Ministeriales, de los Servicios de Vivienda y Urbanización y del Parque Metropolitano de Santiago; la resolución exenta Nº 8.436 (V. y U.), de 2008, que determina las funciones del Departamento de Planificación y Control de Gestión; la resolución exenta Nº 0977 (V. y U.), de 2009, que crea oficina de Gestión de Procesos Estratégicos y Riesgos; la resolución exenta Nº 0978 (V. y U.), de 2009, que crea la Oficina de Asuntos Indígenas en el Departamento Planificación y Control de Gestión; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; y,
-Teniendo Presente:
-a) La necesidad de adecuar la estructura orgánica en la División de Finanzas, fundamentada en la conveniencia de incorporar la gestión financiera, separar las funciones de planificación de las de control de gestión, fortalecer el control de gestión y reagrupar funciones a nivel de secciones y equipos de trabajo en función de la nueva estructura departamental.
-b) El correo electrónico de 26 de diciembre de 2010 del Jefe División de Finanzas, dirigido al Jefe del Departamento de Estudios y Desarrollo DIVAD, a través del cual informa que aprueba las modificaciones del organigrama y funciones, dicto la siguiente,
-Resolución:
