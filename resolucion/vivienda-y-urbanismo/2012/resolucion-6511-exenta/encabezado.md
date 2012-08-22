@@ -1,0 +1,8 @@
+SELECCIONA A PROFESIONALES PARA PARTICIPAR DE LA PRIMERA CAPACITACIÓN PARA OPTAR A INSCRIPCIÓN COMO EVALUADOR ENERGÉTICO DEL SISTEMA DE CALIFICACIÓN ENERGÉTICA DE VIVIENDAS EN CHILE
+Santiago, 16 de agosto de 2012.- Hoy se resolvió lo que sigue:
+Núm. 6.511 exenta.- Visto: Lo dispuesto en el DL N° 1.305, de 1975; la resolución exenta N° 1.798, que aprueba el Manual de Procedimientos del Sistema de Calificación Energética de Viviendas en Chile; la resolución exenta N° 3.429, que aprueba el llamado a postulación nacional de profesionales que actúen como Evaluadores Energéticos del Sistema de Calificación Energética de Viviendas en Chile; la resolución exenta N°3.430, que aprueba el llamado a postulación nacional para la selección de proyectos que deseen calificarse a través del Sistema de Calificación Energética de Viviendas en Chile; la resolución exenta N°4.515, que amplía el plazo de postulación nacional para la selección de proyectos, todos actos administrativos del Ministerio de Vivienda y Urbanismo del año 2012; la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+a. Que durante el plazo previsto en la resolución exenta N° 3.429 (V. y U.), de 2012, ya singularizada, se recibieron un total de 88 postulaciones de diversos profesionales.
+b. Que una vez concluido el período de postulación, una comisión evaluadora se constituyó a fin de evaluar los antecedentes presentados, tal como consta en el acta de fecha 8 de junio del presente año.
+c. Que, efectuado el análisis de los antecedentes, se pudo determinar que un total de 49 postulantes de los 88 que ingresaron sus antecedentes, cumplen con las exigencias dispuestas, dicto la siguiente
+Resolución:
