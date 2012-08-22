@@ -1,0 +1,1 @@
+Artículo único: Modifíquese el decreto exento N° 866, de 23 de febrero de 2012, del Ministerio del Interior y Seguridad Pública , en el sentido de señalar que la fecha de la colecta pública de Fundación Las Rosas de Ayuda Fraterna, se realizará el día viernes 30 de noviembre de 2012.
