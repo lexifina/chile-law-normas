@@ -1,0 +1,1 @@
+Establécese para las ciudades de: Osorno, Puerto Montt y Castro, el cambio de modalidad de taxi colectivo a la submodalidad de taxi ejecutivo y viceversa, con vehículos de hasta cinco años de antigüedad.
