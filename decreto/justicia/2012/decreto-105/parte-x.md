@@ -1,0 +1,3 @@
+Modifícase el decreto supremo Nº 841, de 2005, del Ministerio de Justicia , que Aprueba Reglamento de la Ley Nº 20.032, que establece un Sistema de Atención a la Niñez y Adolescencia a través de la Red de Colaboradores Acreditados del Servicio Nacional de Menores, y su Régimen de Subvención, en la forma que indica:
+Agrégase un inciso final nuevo al artículo 30 del siguiente tenor:
+El valor base de la USS se incrementará progresivamente en un 7%, 10%, 10% y 10%, durante los años 2012, 2013, 2014 y 2015, respectivamente y en forma proporcional en sus valores fijo y variable, hasta completar el valor base indicado en conformidad con la siguiente tabla:
