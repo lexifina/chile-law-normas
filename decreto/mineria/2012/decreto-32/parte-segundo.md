@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, por un periodo de dos años, a contar de la fecha del presente decreto a don Aref Marcelo Awad Awad, ingeniero civil industrial, Cédula Nacional de Identidad número 6.374.984-2, como miembro integrante del Consejo de la Comisión Chilena del Cobre en representación de S.E. el Presidente de la República.

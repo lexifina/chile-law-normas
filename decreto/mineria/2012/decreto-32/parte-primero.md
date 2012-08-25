@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, por un periodo de dos años, a contar de la fecha de este decreto a don Víctor Guillermo Harold Renner Berry, ingeniero civil de minas, Cédula Nacional de Identidad número 5.110.301-7, como miembro integrante del Consejo de la Comisión Chilena del Cobre en representación de S.E. el Presidente de la República.
