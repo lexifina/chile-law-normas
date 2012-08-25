@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 78, DE 2009, QUE APRUEBA EL REGLAMENTO DE ALMACENAMIENTO DE SUSTANCIAS PELIGROSAS
+Núm. 60.- Santiago, 30 de noviembre de 2011.- Visto: lo dispuesto en los artículos 1º y 90 del Código Sanitario, aprobado por el decreto con fuerza de ley Nº 725, de 1967; en los artículos 4º y 7º del decreto con fuerza de ley Nº 1, de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes Nos 18.933 y 18.469; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; lo solicitado en el oficio Nº 12.996, de 2011, del Director del Servicio Agrícola y Ganadero, y teniendo presente las facultades que me confieren los artículos 24 y 32 Nº 6 de la Constitución Política de la República, y
+Considerando: La necesidad de efectuar modificaciones al Reglamento de Almacenamiento de Sustancias Peligrosas, aprobado por el decreto supremo Nº 78, de 2009, dicto el siguiente:
+Decreto:
