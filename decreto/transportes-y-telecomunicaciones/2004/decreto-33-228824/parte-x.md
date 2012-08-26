@@ -19,126 +19,14 @@ i) Certificación de sistemas de post tratamiento de emisiones: procedimiento t�
 j) Certificación de emisiones de camiones o tractocamiones, Decreto Supremo Nº 55, de 1994 del Ministerio de Transportes y Telecomunicaciones, procedimiento que comprende los procesos de:
 j1) Análisis de los antecedentes técnicos descriptivos del vehículo y del informe técnico de emisiones del motor emitido por una entidad extranjera que acredita que el motor cumple con las normas de emisión y de la descripción de componentes del motor y su sistema de control de emisiones.
 j2) Verificación física de los componentes del motor y su sistema de control de emisiones respecto a su correspondencia con los antecedentes técnicos descriptivos del vehículo y el motor.
+k) Certificación de convertidores catalíticos que establece el DS Nº 15 de 2000 del Ministerio de Transportes y Telecomunicaciones, dicha certificación comprende la evaluación de información técnica de características constructivas del convertidor, los resultados de los ensayos de emisiones para determinar su nivel de eficiencia y los modelos de vehículos a los cuales es aplicable el convertidor objeto de la certificación.
+l) Certificación de condiciones de seguridad y criterios de construcción de carrocerías para buses interurbanos que define el DS Nº 175 de 2006 del Ministerio de Transportes y Telecomunicaciones, certificación que comprende la evaluación de los antecedentes presentados para acreditar que la carrocería se encuentra construida con los elementos y sistemas de seguridad, además de la inspección física que realiza sobre un vehículo representativo para verificar sus principales características constructivas.
+m) Certificación de dispositivos electrónicos de registro para buses que prestan servicio interurbano de pasajeros, resolución Nº 100 de 2005 del Ministerio de Transportes y Telecomunicaciones, proceso que consiste en la evaluación de los antecedentes técnicos descriptivos del dispositivo electrónico, y una prueba del mismo instalado en un bus para proceder a su verificación operacional y correspondencia con los antecedentes técnicos descriptivos.
+n) Inspección para Autorización de Talleres, resolución Nº 65 de 2000 del Ministerio de Transportes y Telecomunicaciones, proceso que consiste en constatar en las instalaciones de un taller que solicita la autorización para adaptar vehículos al uso de gas como combustible que reúne los requisitos establecidos por las Normas Chilenas NCH 2102 ó 2109 para combustible gas licuado de petróleo (GLP) y gas natural comprimido (GNC) respectivamente.
 2.- Determínase, de cuerdo a la Tabla I, los valores que serán cobrados por la Subsecretaría de Transportes por los servicios que presta el Centro de Control y Certificación Vehicular en los procesos de homologación y certificación vehicular.
-TABLA I
-Servicio Valor
-1. Homologación de vehículos livianos,
-medianos y motocicletas con motor
-de gasolina. $ 815.614
-2. Homologación de vehículos livianos
-y medianos con motor de diesel. $ 1.973.874
-3. Homologación de vehículos livianos
-y medianos motor a gas, GNC o GLP. $ 1.406.917
-4. Homologación individual de emisiones
-y aspectos constructivos de vehículos
-livianos, medianos y motocicletas. $ 489.722
-5. Certificación de aptitud para
-adaptación de vehículos a gas, GNC
-o GLP. $ 755.134
-6. Certificación aptitud para adaptación
-de taxis a gas, GNC o GLP, para
-regiones distintas a R.M., V y VI. $ 163.829
-7. Certificación individual emisiones
-vehículos usados livianos, medianos. $ 303.627
-8. Certificación de emisiones vehículos
-pesados $ 104.237
-9. Certificación emisiones motor de
-vehículo pesado. $ 78.178
-10. Certificación de aplicación de motor
-ya certificado en vehículo pesado
-(D.S. 55/94, D.S. 130/2001 MTT). $ 26.059
-11. Certificación de emisiones de ruido
-de buses de locomoción colectiva
-urbana o rural. $ 55.889
-12. Acreditación de requisitos dimensionales
-y funcionales del artículo 7º del
-Decreto Supremo
-Nº 122 de 1991 del Ministerio de
-Transportes y Telecomunicaciones. $ 240.097
-13. Certificación de sistemas de
-post tratamiento de emisiones,
-Decreto Supremo Nº 65, de 2004 del
-Ministerio de Transportes y
-Telecomunicaciones. $ 944.110
-14. Certificación de emisiones
-de camiones o tractocamiones,
-Decreto Supremo Nº 55, de 1994 del
-Ministerio de Transportes y
-Telecomunicaciones. $ 163.829
-15. Certificación de aplicación
-de motor ya certificado en un
-camión o tractocamión, Decreto
-Supremo Nº 55, de 1994 del Ministerio
-de Transportes y Telecomunicaciones. $ 111.710
 3.- En caso de requerirse servicios adicionales para la homologación y certificación, por concepto de procesos rechazados o modificaciones en la configuración homologada o certificada, se utilizarán los valores de la Tabla II.
-TABLA II
-Servicio Valor
-1. HOMOLOGACION:
-a) Prueba homologación de emisiones
-vehículos livianos, medianos y
-motocicletas motor de gasolina. $ 325.892
-b) Prueba homologación de emisiones
-vehículos livianos, medianos motor
-diesel $ 322.349
-c) Prueba homologación de emisiones
-vehículos livianos y medianos a gas $ 295.652
-d) Prueba homologación aspectos
-constructivos y seguridad vehículos
-livianos, medianos o motocicletas. $ 85.651
-e) Revisión antecedentes técnicos
-descriptivos de la configuración a
-homologar vehículos livianos,
-medianos o motocicletas. $ 78.178
-2. CERTIFICACION:
-f) Prueba de emisiones para certificación
-de aptitud para adaptación vehículos
-a gas $ 295.652
-g) Prueba aspectos constructivos y
-seguridad para certificación de
-aptitud para adaptación vehículos
-a gas. $ 85.651
-h) Revisión antecedentes técnicos
-descriptivos de la configuración
-de certificación de aptitud para
-adaptación de vehículos a gas. $ 78.178
-3. ACREDITACIÓN ART. 7º D.S. 122/91
-MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES
-i) Verificación de requisitos dimensionales,
-funcionales, maniobrabilidad y
-componentes. $ 106.030
-j) Revisión antecedentes técnicos
-descriptivos del bus. $ 78.178
-k) Pruebas de nivel de ruido
-estático y dinámico. $ 55.889
-4.- CERTIFICACIÓN SISTEMAS DE POST TRATAMIENTO DE EMISIONES D.S. 65/2004 MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES
-l) Prueba de emisiones de gases y material
-particulado para determinar la
-eficiencia del sistema. $ 103.696
-ll) Seguimiento operacional para
-determinar compatibilidad del
-sistema. $ 36.364
-m) Revisión antecedentes
-técnicos descriptivos del
-sistema de posttratamiento. $ 78.178
-5.- CERTIFICACIÓN EMISIONES CAMIONES O TRACTOCAMIONES D.S. 55/94 MINISTERIO DE TRANSPORTES Y TELECOMUNICACIONES.
-n) Verificación de componentes del motor
-y sistema de control de emisiones de
-camión o tractocamión. $ 85.651
-ñ) Revisión antecedentes técnicos
-descriptivos de la
-aplicación de un camión o
-tractocamión. $ 78.178
 4.- En los servicios de homologación donde por motivos calificados por el Ministerio de Transportes y Telecomunicaciones se considere como alternativa de la homologación y/o certificación de emisiones homologaciones extranjeras se utilizarán los valores de la Tabla III.
-TABLA III
-Servicio Valor
-1. HOMOLOGACION:
-a) Prueba homologación aspectos
-constructivos y seguridad vehículos
-livianos, medianos o motocicletas. $ 85.651
-b) Revisión antecedentes técnicos
-descriptivos de la configuración
-a homologar vehículos livianos,
-medianos o motocicletas. $ 78.178
-5.- Los recursos que se generen por la aplicación de este decreto constituirán ingresos propios del Ministerio de Transportes y Telecomunicaciones y se incorporarán al presupuesto de la Secretaría y Administración General de la Subsecretaría de Transportes del Ministerio expresado.
-6.- El presente decreto regirá a contar de la fecha de su publicación en el Diario Oficial, y hasta el 31 de diciembre de 2004. No obstante lo anterior, esta vigencia se entenderá prorrogada en caso que las sucesivas Leyes de Presupuesto del Sector Público consideren la autorización al Ministerio de Transportes y Telecomunicaciones, a través de su Centro de Control y Certificación Vehicular, para cobrar por los servicios que preste, en los procesos de homologación y certificación vehicular que competen a dicho Centro.
-7.- El valor de los servicios señalados en las tablas DTO 147, TRANSPORTES I, II y III será reajustado automáticamente el primer día hábil de cada año, a contar del año 2006 de acuerdo a la variación que experimente el índice de precios al consumidor en los 12 meses anteriores y será el publicado por el Instituto Nacional de Estadísticas (INE).
+5.- Los valores por servicios de homologación y certificación vehicular mencionados en numerales anteriores no serán aplicables a vehículos con motor a gas, motor dual, tracción híbrida y/o eléctrica.
+6.- Los recursos que se generen por la aplicación de este decreto constituirán ingresos propios del Ministerio de Transportes y Telecomunicaciones y se incorporarán al presupuesto de la Secretaría y Administración General de la Subsecretaría de Transportes del Ministerio expresado.
+7.- El presente decreto regirá a contar de la fecha de su publicación en el Diario Oficial, y hasta el 31 de diciembre de 2004. No obstante lo anterior, esta vigencia se entenderá prorrogada en caso que las sucesivas Leyes de Presupuesto del Sector Público consideren la autorización al Ministerio de Transportes y Telecomunicaciones, a través de su Centro de Control y Certificación Vehicular, para cobrar por los servicios que preste, en los procesos de homologación y certificación vehicular que competen a dicho Centro.
+8.- El valor de los servicios señalados en las tablas I, II y III será reajustado automáticamente el primer día hábil de cada año, a contar del año 2006 de acuerdo a la variación que experimente el índice de precios al consumidor en los 12 meses anteriores y será el publicado por el Instituto Nacional de Estadísticas (INE).
