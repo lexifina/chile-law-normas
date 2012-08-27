@@ -1,0 +1,3 @@
+APRUEBA CIRCULAR QUE ESTABLECE PROCEDIMIENTO PARA LA SOLICITUD Y AUTORIZACIÓN DE EMPLEO DEL RELOJ DE MAREAS
+Núm. 12.600/90 Vrs.- Valparaíso, 20 de enero de 2012.- Visto: Lo dispuesto en el DFL N° 292, de 1953, que aprueba la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante; la resolución C.J.A. ord. N° 6.491/3 Vrs., del 25 de noviembre de 2002, que aprueba el Reglamento Orgánico Interno de funcionamiento de la Dirección General del Territorio Marítimo y de Marina Mercante; las facultades que me confiere el DL N°2.222 de 1978, Ley de Navegación y el DS (M) N° 1.340 bis de 1941, Reglamento General de Orden, Seguridad y Disciplina en las Naves y Litoral de la República,
+Resuelvo:
