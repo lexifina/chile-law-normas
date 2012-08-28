@@ -1,0 +1,2 @@
+1.- Téngase por designado, a partir del 21 de agosto de 2012, como consejero integrante del Consejo del Instituto Nacional de Derechos Humanos, a don Jorge Contesse Singh, en la vacante que se produjo por la renuncia de don Eugenio Díaz Corvalán, por el periodo que a éste restaba, en virtud de lo dispuesto en el artículo 6º letra d) de la ley Nº20.405 y en el artículo 8º de los Estatutos del INDH .
+2.- Comuníquese a los integrantes del Instituto la designación antes indicada y publíquese la presente resolución en el Diario Oficial.
