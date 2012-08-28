@@ -1,0 +1,1 @@
+Artículo segundo: Los gastos que irrogue la ejecución del presente acto administrativo se imputarán a la asignación: 09.09.02.24.03.167, Glosa Nº 03, de la Junta Nacional de Auxilio Escolar y Becas, para el año 2012.
