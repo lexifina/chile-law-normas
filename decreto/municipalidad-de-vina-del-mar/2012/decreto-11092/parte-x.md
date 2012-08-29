@@ -1,0 +1,3 @@
+I. Otórgase la aprobación definitiva a la Modificación al Plan Regulador Comunal Vigente, "Actualización de la Vialidad Estructurante", cuyo texto fue fijado por decreto alcaldicio Nº 9.953 de fecha 9 de julio de 2012 , cuya copia se adjunta a folios 01 a 23, dándose por expresa e íntegramente reproducido y que forma parte del presente decreto, para todos los efectos legales.
+II.- Publíquese el presente decreto y folios adjuntos, por una vez, en el Diario Oficial.
+III.- Pasen los antecedentes al Departamento de Asesoría Urbana, para la continuación del trámite legal previsto en la Ley y Ordenanza General de Urbanismo y Construcciones.
