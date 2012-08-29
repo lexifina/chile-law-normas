@@ -1,0 +1,3 @@
+Viña del Mar, 9 de julio de 2012.- Esta alcaldía decretó hoy lo que sigue:
+Núm. 9.953.- Vistos: estos antecedentes; los decretos alcaldicios 10.949/2002 y 3.994/2012; los ordinarios Nºs. 1.274/2012 y 1.356/2012 del Señor Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso; el memorando Nº 74/2012 del Director del Departamento de Asesoría Urbana; la providencia del Administrador Municipal de 4 de julio de 2012; el Ingreso Secretaría Abogado Nº 1.539/2012; lo dispuesto en el DFL 458/1975 Minvu y en el Art. 2.1.11. del DS Nº 47/1992, Minvu y los Arts. 56 y 65 de la ley Nº 18.695,
+Decreto:
