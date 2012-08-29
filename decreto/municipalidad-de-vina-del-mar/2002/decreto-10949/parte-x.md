@@ -142,9 +142,9 @@ De acuerdo a lo señalado anteriormente se consideran futuras áreas de extensi�
 Areas Especiales
 Las Areas Especiales que se han establecido son las siguientes:
 1) Las Areas AV, dentro de las cuales quedan incluidas todas las áreas verdes existentes, incluso las reguladas por el nivel intercomunal, distinguiéndose 3 tipos:
-· AV Areas Verdes; Principalmente corresponden a plazas y similares existentes generadas por cesiones de loteos aprobados.
-· EE 1 Corresponden a Parques recreacionales y deportivos.
-· EE 2 Corresponden principalmente a grandes parques.
+- AV Areas Verdes; Principalmente corresponden a plazas y similares existentes generadas por cesiones de loteos aprobados.
+- EE 1 Corresponden a Parques recreacionales y deportivos.
+- EE 2 Corresponden principalmente a grandes parques.
 2) El Borde Costero BC, que corresponde, al sector entre las vías que recorren el borde litoral y el mar, extendiéndose entre los límites Norte y Sur de la Comuna, se conservan las disposiciones establecidas para la Zona LM del Decreto Supremo 329/80 MINVU. Lo anterior teniendo presente que el borde costero deberá estudiarse integralmente a corto plazo.
 3) El Area Especial N que corresponde a los predios ocupados por los cementerios en los sectores de Recreo, Santa Inés y Santa Julia.
 4) El Area Especial M que comprende los predios destinados a las instalaciones y establecimientos militares de la Armada en el sector de Las Salinas.
@@ -187,21 +187,21 @@ Respecto de las condiciones de uso del suelo, subdivisión y edificación defini
 Corresponde a una parte de la propiedad de la "Hacienda de las Siete Hermanas", los usos del suelo y las condiciones de subdivisión y edificación aplicables en esta Zona son los establecidos en el Plan Seccional, Modificación al Plan Regulador de Valparaíso, Sector Sur de la Comuna de Viña del Mar, aprobado por Resolución Afecta Nº31-4/061 (V. y U.), de fecha 09 de Mayo de 2000 y publicado en el Diario Oficial de fecha 03 de Junio de 2000.
 2) Las Futuras Zonas de Extensión Urbana
 propuestas, son las siguientes.
-· Futura Extensión Industrial; Teniendo presente que la industria molesta actualmente se encuentra alojada en algunas pequeñas áreas de la ciudad y en El Salto principalmente, establecidas en el D.S. 329/80; la aspiración de la comuna es ampliar el área de industrias molestas de la ciudad, con el objetivo de satisfacer las demandas por localizaciones de este tipo que no tienen cabida en las zonas existentes, teniendo en cuenta la localización estratégica hacia el sector de Lajarilla al Nor-Oriente de la comuna, con acceso a la vía 2-A-3 P.IV. la conexión vial hacia Argentina y también desde y hacia las ciudades del interior.
-· Futura Zona de Extensión Urbana propuesta, de Uso Mixto; Interesa ampliar la Zona E5, establecida en la Ordenanza Local en el sector Norte de la comuna a ambos lados de la Vía 2-A-3 P.I.V., hacia el Oriente en 300 metros, el área corresponde a los corredores de equipamiento y vivienda junto a las grandes vías de acceso a la ciudad cuya normativa a aplicar será la misma de la zona E5. Esta determinación permite encauzar las tendencias de localización que se demandan en dichos lugares, además de producir una extensión espacial continua con los corredores existentes en el área urbana más consolidada. Cabe destacar, como se ha señalado más arriba, que la zona E5 es especialmente permisiva en lo que respecta al equipamiento urbano, incluyendo los establecimientos industriales inofensivos con condiciones de edificación de tratamiento especial para que no se produzcan interferencias con la habitación, propiciando una Zona de uso mixto de equipamiento y residencia.
-· Futura Zona de Extensión Urbana propuesta, Parque Reñaca Alto Santa Julia. Interesa a la comuna resguardar un área localizada en un sector de la hijuela Oriente de la parcelación Santa Julia que corresponde a un área de valor patrimonial de equipamiento recreacional y deportivo existente, por sus características se asimilaría al área especial EE-1.
-· Futura Zona de Extensión Urbana propuesta, de Uso preferentemente habitacional. Este aspecto es de una gran importancia para la comuna pues permite regularizar por una parte áreas construidas en la actualidad y al mismo tiempo propende a disponer de una oferta de terrenos de uso residencial para distintos estratos socioeconómicos.
+- Futura Extensión Industrial; Teniendo presente que la industria molesta actualmente se encuentra alojada en algunas pequeñas áreas de la ciudad y en El Salto principalmente, establecidas en el D.S. 329/80; la aspiración de la comuna es ampliar el área de industrias molestas de la ciudad, con el objetivo de satisfacer las demandas por localizaciones de este tipo que no tienen cabida en las zonas existentes, teniendo en cuenta la localización estratégica hacia el sector de Lajarilla al Nor-Oriente de la comuna, con acceso a la vía 2-A-3 P.IV. la conexión vial hacia Argentina y también desde y hacia las ciudades del interior.
+- Futura Zona de Extensión Urbana propuesta, de Uso Mixto; Interesa ampliar la Zona E5, establecida en la Ordenanza Local en el sector Norte de la comuna a ambos lados de la Vía 2-A-3 P.I.V., hacia el Oriente en 300 metros, el área corresponde a los corredores de equipamiento y vivienda junto a las grandes vías de acceso a la ciudad cuya normativa a aplicar será la misma de la zona E5. Esta determinación permite encauzar las tendencias de localización que se demandan en dichos lugares, además de producir una extensión espacial continua con los corredores existentes en el área urbana más consolidada. Cabe destacar, como se ha señalado más arriba, que la zona E5 es especialmente permisiva en lo que respecta al equipamiento urbano, incluyendo los establecimientos industriales inofensivos con condiciones de edificación de tratamiento especial para que no se produzcan interferencias con la habitación, propiciando una Zona de uso mixto de equipamiento y residencia.
+- Futura Zona de Extensión Urbana propuesta, Parque Reñaca Alto Santa Julia. Interesa a la comuna resguardar un área localizada en un sector de la hijuela Oriente de la parcelación Santa Julia que corresponde a un área de valor patrimonial de equipamiento recreacional y deportivo existente, por sus características se asimilaría al área especial EE-1.
+- Futura Zona de Extensión Urbana propuesta, de Uso preferentemente habitacional. Este aspecto es de una gran importancia para la comuna pues permite regularizar por una parte áreas construidas en la actualidad y al mismo tiempo propende a disponer de una oferta de terrenos de uso residencial para distintos estratos socioeconómicos.
 Para proponer la normativa a aplicar en las futuras zonas se deberá tener en cuenta la norma definida en la zona habitacional contigua;
-· Las áreas adyacentes a la zona V7, teniendo en consideración que cubre áreas que por su vecindad son la continuación lógica de ellas y por otra parte cumple el objetivo de cubrir demandas habitacionales futuras no cubiertas en las demás zonas de extensión urbanas establecidas.
-· Futuras zonas de extensión tales como la adyacente a la zona S13, que corresponde a una parte de las áreas de parcelación forestal en el sector de Reñaca; y otra área correspondiente a una parte de la propiedad fundo Las Cenizas (Curauma), ambas responden a las demandas por residir en un ambiente de baja densidad de edificación y un alto porcentaje de áreas destinadas a la vegetación, tanto en las propiedades privadas como en los espacios de uso público.
-· Respecto a la adyacencia con vialidad estructurante de la intercomuna, estas áreas deberán respetar el carácter de estas vías, estableciendo una vialidad de menor jerarquía para el desarrollo propio de sus actividades.
+- Las áreas adyacentes a la zona V7, teniendo en consideración que cubre áreas que por su vecindad son la continuación lógica de ellas y por otra parte cumple el objetivo de cubrir demandas habitacionales futuras no cubiertas en las demás zonas de extensión urbanas establecidas.
+- Futuras zonas de extensión tales como la adyacente a la zona S13, que corresponde a una parte de las áreas de parcelación forestal en el sector de Reñaca; y otra área correspondiente a una parte de la propiedad fundo Las Cenizas (Curauma), ambas responden a las demandas por residir en un ambiente de baja densidad de edificación y un alto porcentaje de áreas destinadas a la vegetación, tanto en las propiedades privadas como en los espacios de uso público.
+- Respecto a la adyacencia con vialidad estructurante de la intercomuna, estas áreas deberán respetar el carácter de estas vías, estableciendo una vialidad de menor jerarquía para el desarrollo propio de sus actividades.
 3.3.3. Areas Especiales
 1) Areas AV.
 Por la propia naturaleza y fragilidad de las áreas verdes, la normativa que se establece requiere ser muy restrictiva. Sin embargo, se hace imprescindible tener en cuenta un margen de flexibilidad, considerando el necesario equipamiento requerido para complementar su atractivo y su uso en plenitud, además de tener presente el dominio jurídico de ellas, dado que muchas de estas áreas son de dominio privado.
 Por la diferente naturaleza de las A.V. se definieron 3 tipos:
-· AV Areas Verdes Corresponden a las plazas y similares existentes y a aquellas generadas por loteos aprobados, el uso definido es el de Areas Verdes.
-· EE 1 Corresponden a Parques Recreacionales y deportivos. Atendiendo a su condición de propiedades municipales y particulares en su mayoría, los usos permitidos son más amplios que los de AV Areas Verdes, incorporando usos culturales, deportivos, de esparcimiento y comercio muy referido al de tipo social y de esparcimiento.
-· EE 2 Corresponden a Parques Urbanos que contienen recursos de valor natural o patrimonial. Los usos permitidos incorporan además de los contemplados en la zona EE 1, Velódromos, Hipódromos. Las condiciones de edificación serán las establecidas por el instrumento de Planificación Urbana Intercomunal vigente, atendiendo que se trata de áreas verdes reguladas por el nivel intercomunal.
+- AV Areas Verdes Corresponden a las plazas y similares existentes y a aquellas generadas por loteos aprobados, el uso definido es el de Areas Verdes.
+- EE 1 Corresponden a Parques Recreacionales y deportivos. Atendiendo a su condición de propiedades municipales y particulares en su mayoría, los usos permitidos son más amplios que los de AV Areas Verdes, incorporando usos culturales, deportivos, de esparcimiento y comercio muy referido al de tipo social y de esparcimiento.
+- EE 2 Corresponden a Parques Urbanos que contienen recursos de valor natural o patrimonial. Los usos permitidos incorporan además de los contemplados en la zona EE 1, Velódromos, Hipódromos. Las condiciones de edificación serán las establecidas por el instrumento de Planificación Urbana Intercomunal vigente, atendiendo que se trata de áreas verdes reguladas por el nivel intercomunal.
 2) Borde Costero BC.
 El área del borde costero y el contacto con el mar es de tal importancia para la ciudad que requiere, adicionalmente a la exposición de la normativa propuesta y sus objetivos, de una mención especial a sus aspectos históricos urbanos y a su situación actual.
 a) Aspectos históricos urbanos del Borde Costero Durante las décadas de los años 30 y 40 el borde costero comienza definitivamente a dejar de ser un deslinde posterior de la ciudad, en donde se construyen industrias e instalaciones de transferencia de carga, vestigios de lo cual aún pueden encontrarse en la playa por ejemplo detrás del Sanatorio Marítimo, y de la maestranza de Edwards y Cerutti. En ese momento se da inicio a un proceso dirigido a transformar el borde litoral en el frente o fachada de una ciudad turística, a través de las siguientes obras y acciones que dan cuenta de ello: construcción del Casino Municipal y luego de los jardines y la iluminación exterior que incluye la Avenida del Mar (actual Avenida Perú); construcción del Cap Ducal; compra por parte de la I. Municipalidad de los terrenos en que funcionó la maestranza de Lever y Murphy en Caleta Abarca; construcción de la Plaza Colombia;
@@ -213,11 +213,11 @@ Sin embargo, cabe destacar que tanto la erradicación de las actividades contrap
 Además de las normativas señaladas existe el Reglamento sobre Concesiones Marítimas del Ministerio de Defensa Nacional, que define los límites de las áreas de competencia de la Gobernación Marítima y comunales. Por otra parte, la publicación de fecha 29.07.98 que modifica la Ordenanza General de Urbanismo y Construcciones intercalándose los conceptos de: Línea de la Playa, Playa de Mar, Terreno de Playa, Zona de Protección Costera, otorgándole además facultades a los municipios para regular Zonas de Protección Costera Marítima, Fluvial o Lacustre.
 Del análisis de la Normativa de Concesiones; de la definición de los conceptos del borde, línea de la Playa, Playa de Mar, Terreno de Playa, Zona de protección Costera y de la situación en terreno del borde litoral; se concluye que la franja de borde costero es muy limitada en cuanto a su ancho, que prácticamente la vialidad se encuentra emplazada en los terrenos de playa, que debido a esto es imposible definir una zona de protección costera en esta franja ya que los asentamientos se encuentran en gran parte del borde costero dentro de los terrenos de playa.
 Tal como se señala más arriba, los instrumentos que sancionan legalmente el rol turístico del borde costero son los siguientes:
-· La Ley 13.364 de 1959,
-· El Plan Intercomunal de Valparaíso de 1965,
-· El Plan Regulador Comunal de Viña del Mar de
+- La Ley 13.364 de 1959,
+- El Plan Intercomunal de Valparaíso de 1965,
+- El Plan Regulador Comunal de Viña del Mar de
 1980 y
-· Reglamento sobre Concesiones Marítimas del
+- Reglamento sobre Concesiones Marítimas del
 Ministerio de Defensa Nacional.
 Dentro de ellos cabe hacer una distinción que se refiere a su incidencia en el desarrollo urbano.
 En términos generales, ambos planes reguladores, intercomunal y comunal, contienen medidas reglamentarias referidas al uso del suelo y las edificaciones requeridas por las actividades propias al desarrollo urbano y a la vialidad principal.
@@ -233,23 +233,23 @@ Cabe destacar que no siempre la condición de uso se encuentra relacionada homó
 Por último, desde el punto de vista de la condición física del bien natural, es posible distinguir características básicas que se relacionan entre sí, de manera variable en cada uno de los sectores del Borde Costero. Dichas características variables en cada sector son: interés escénico; superficie, morfología, dimensión; grado de accesibilidad permitido por la topografía; materialidad de suelo, arena, roqueríos, áreas ajardinadas.
 De acuerdo al análisis realizado del borde costero, es posible distinguir cuatro situaciones que se generan a partir de las características básicas señaladas anteriormente:
 SITUACION A: Corresponde a las playas de arenas y sectores de roqueríos, donde solamente se puede asociar con las actividades de playa y paseo; las que no tienen posibilidad de edificarse en el Borde Costero (teniendo presente las variables de superficie, morfología, dimensión, accesibilidad y materialidad), las que se enumeran de Norte a Sur a continuación:
-· Playas de arenas y sectores de roqueríos en general; Playa El Encanto; Playa Las Cañitas; Playa Bahamas; Playa Acapulco; Playa Los Artistas.
+- Playas de arenas y sectores de roqueríos en general; Playa El Encanto; Playa Las Cañitas; Playa Bahamas; Playa Acapulco; Playa Los Artistas.
 SITUACION B: Corresponde a los lugares que además de poseer playas, englobando la situación A, cuentan con terrenos adyacentes con características básicas que permiten la posibilidad de edificar construcciones que complementen las actividades de playa y paseo, tales como balnearios, restaurantes, fuentes de soda; y son las siguientes:
-· Cochoa; Reñaca; Salinas; Recta Salinas Jorge Montt; El Sol; Caleta Abarca.
+- Cochoa; Reñaca; Salinas; Recta Salinas Jorge Montt; El Sol; Caleta Abarca.
 SITUACION C: Corresponde a sectores con potencial escénico diferente al anterior en el borde, encontrándose construidos y en su mayoría acogiendo actividades de uso público; paradores, cafeterías, miradores, fuentes de soda, restaurantes, las que se enumeran a continuación de Norte a Sur:
-· Stella Maris; Puerto Madero; Mirador Cochoa; Roca Vial; Predio Rol 3001-5; Predio Rol 3001-4 Predio Rol Nº 3001-3 Salinas; Cap Ducal; Castillo Wulff; Club de Pesca y Caza.
+- Stella Maris; Puerto Madero; Mirador Cochoa; Roca Vial; Predio Rol 3001-5; Predio Rol 3001-4 Predio Rol Nº 3001-3 Salinas; Cap Ducal; Castillo Wulff; Club de Pesca y Caza.
 SITUACION D: Corresponde a zonas con potencial que supera las condiciones anteriores, cuentan con una influencia urbana sobresaliente respecto a su funcionalidad, requieren de estudios que dimensionen el impacto que generaría intervenir dichos lugares. Su solución debe estar asociada a estudios seccionales que involucren toda la zona relacionada. Por sus características permiten usos de suelo diversos, todos ellos asociados con las actividades que potencian el borde costero. Las principales preocupaciones en estas zonas son su impacto urbano, vial y ambiental. Dichas zonas involucran varios territorios y/o propiedades, además pueden incluir las SITUACIONES A, B y C según sea su emplazamiento. Son las siguientes:
-· Sistema Montemar
-· Sistema Punta Oceanic - Ex Curanurin
-· Sistema Punta Ossa - Playa Los Marineros y
+- Sistema Montemar
+- Sistema Punta Oceanic - Ex Curanurin
+- Sistema Punta Ossa - Playa Los Marineros y
 Playa Salinas
-· Sistema Sanatorio Marítimo
-· Sistema Desembocadura Estero Marga-Marga -
+- Sistema Sanatorio Marítimo
+- Sistema Desembocadura Estero Marga-Marga -
 Muelle Ocho Norte
-· Sistema Miramar - Caleta Abarca - Playa Los
+- Sistema Miramar - Caleta Abarca - Playa Los
 Artistas
-· Sistema Recreo - Capuchinos
-· Sistema Curva Los Mayos - Club de Yates Recreo
+- Sistema Recreo - Capuchinos
+- Sistema Curva Los Mayos - Club de Yates Recreo
 c) Normativa Propuesta
 La normativa propuesta establece una sola área para el borde costero, conservando las condiciones establecidas para la Zona LM del D.S. 329/80 atendiendo a la necesidad de efectuar un estudio integral para el desarrollo del borde.
 d) Futuro Estudio Integral del BC, consideraciones básicas.
@@ -325,18 +325,18 @@ Estudios Urbanos Especiales y Proyectos de
 Ingeniería Viales
 La ejecución de estos estudios es prioritaria, pues complementan los objetivos propuestos en el Plan Regulador Comunal, permitiendo mayor precisión para la aplicación de la normativa propuesta en algunos casos y en otros, los proyectos de ingeniería vial para proceder a la ejecución de obras básicas de uso público; de acuerdo a lo señalado, estos estudios se deben ejecutar en el más corto plazo, en los primeros tres años y son:
 a) Planos Seccionales y Modificaciones al PRC:
-· Precisión Miradores, Definición de Alturas
+- Precisión Miradores, Definición de Alturas
 de Edificación por catastro predial de las
 áreas involucradas en la restricción de
 miradores.
-· Precisión Areas de Edificación de Frente
+- Precisión Areas de Edificación de Frente
 Continuo en sectores consolidados de la
 comuna.
-· Areas de Interés Patrimonial, Definición de
+- Areas de Interés Patrimonial, Definición de
 condiciones de intervención y normativas para
 la consolidación y protección de las áreas de
 interés patrimonial.
-· 4ta Etapa. Definición de condiciones de
+- 4ta Etapa. Definición de condiciones de
 edificación y diseño de la conexión vial
 4ta Etapa y Troncal Sur, definir líneas de
 edificación de la vía y área de influencia
@@ -345,47 +345,47 @@ para el Subsuelo, a la vez que define las
 condicionantes que deberán darse en el sector
 estación de Viña para resolver diversas
 problemáticas urbanas.
-· Centro comercial 15 Norte - 13 Norte, Definir
+- Centro comercial 15 Norte - 13 Norte, Definir
 condiciones de Edificación y normativa para
 esta zona.
-· Desembocadura del Estero de Viña, Definir
+- Desembocadura del Estero de Viña, Definir
 usos de suelo, condiciones de edificación y
 normativa para esta zona.
 b) Estudios Urbanos:
-· Estudio de suficiencia de Urbanización,
+- Estudio de suficiencia de Urbanización,
 determinar diferentes zonas de la comuna
 que se encuentran con insuficiencia de
 urbanización, de acuerdo a lo establecido
 en la Ordenanza General de Urbanismo y
 Construcciones.
-· Estudio de Delimitación catastral entre
+- Estudio de Delimitación catastral entre
 zonas, Permite precisar la aplicación de
 la normativa para cada zona.
-· Elaboración del Catastro Urbano.
-· Declaración de Impacto Ambiental, Generar
+- Elaboración del Catastro Urbano.
+- Declaración de Impacto Ambiental, Generar
 línea base ambiental en virtud de la cual
 se regularán los futuros emplazamientos.
-· Estudio de la Capacidad Vial, Estructura
+- Estudio de la Capacidad Vial, Estructura
 Vial, Establecer nuevos estándares de la
 vialidad y ajustar constructibilidad y
 densidad conforme a la capacidad de la
 infraestructura.
-· Estudio Borde Costero
+- Estudio Borde Costero
 c) Proyectos de Ingeniería Vial:
 Su objetivo principal es dar continuidad y
 accesibilidad vial a los sectores urbanos
 donde se emplazan y al mismo tiempo ofrecer
 alternativas viales para evitar saturación
 de la estructura existente.
-· Ingeniería Vial Loteo El Encanto, Sector 5
+- Ingeniería Vial Loteo El Encanto, Sector 5
 Reñaca; hasta el límite comunal Norte.
-· Ingeniería Vial Dublé Almeyda entre O'Higgins
+- Ingeniería Vial Dublé Almeyda entre O'Higgins
 y Bulnes;
-· Ingeniería Vial Camino de Alto entre el
+- Ingeniería Vial Camino de Alto entre el
 límite Urbano Norte y su conexión con Dublé
 Almeyda, O'Higgins, Vicuña Mackenna , Los
 Sargazos, en Jardín del Mar.
-· Proyectos de Pre-ingeniería o ingeniería
+- Proyectos de Pre-ingeniería o ingeniería
 vial, según sea factible, de la vialidad
 de servicio mencionada en el artículo 20
 de la Ordenanza de esta Reformulación del
@@ -436,8 +436,8 @@ B. OTRAS OBRAS
 1. Programa de recuperación del Estero Viña del Mar
 De acuerdo a su situación fundacional, el estero es gravitante en el desarrollo y ordenamiento espacial. Consolidar el destino urbano del estero como la otra orilla o la continuidad del borde mar que se interna por el valle y establece un espesor para el área urbana, con una visión holística, definiéndolo como paisaje natural, es decir, la prolongación del área rural en la ciudad, comprometiendo además del cauce las quebradas y mesetas.
 Existen los siguientes estudios que dan avance al proyecto:
-· Mejoramiento desembocadura del Estero de Viña del Mar (Ministerio de Obras Públicas D.O.P.)
-· Plan Maestro de Aguas Lluvias de Viña del Mar (M.O.P.)
+- Mejoramiento desembocadura del Estero de Viña del Mar (Ministerio de Obras Públicas D.O.P.)
+- Plan Maestro de Aguas Lluvias de Viña del Mar (M.O.P.)
 1.1. Proyectos de mejoramiento Desembocadura
 Estero Viña del Mar
 El proyecto de mejoramiento de la desembocadura del Estero Viña del Mar, permite la generación de un espacio con espesor que amplía el sector borde mar hacia el interior del plan de la comuna, a través de una serie de obras que lo integrarán gradualmente. Este Estudio fue realizado por el Ministerio de Obras Públicas y permite el desarrollo de diferentes proyectos tales como: Marina Deportiva en la desembocadura del estero; la generación de un Estero de Mar entre la desembocadura actual y el Puente Villanelo, y la construcción de un Puente entre Avenida Marina y Avenida Los Héroes, que serviría como portal de acceso desde el mar hacia el interior, etc.
@@ -752,10 +752,10 @@ Locales comunitarios.
 Las Actividades Productivas, calificadas caso a caso como inofensivas, se localizarán en los emplazamientos que determina el Artículo 17 de esta Ordenanza. Las Actividades Productivas calificadas como molestas, podrán sólo localizarse en las zonas exclusivas para industria determinadas en el artículo 17 de esta ordenanza.
 Las Actividades Productivas calificadas como insalubres y/o peligrosas, no podrán localizarse dentro del Area Urbana Comunal.
 3.3.1. Para una mejor aplicación conforme a lo establecido en la Ordenanza General de Urbanismo y Construcciones, las Actividades Productivas se agrupan de la siguiente manera:
-· Industrias: Predios, recintos, instalaciones, construcciones y/o edificios en que se realizan actividades de producción, procesamiento y/o transformación de productos finales, intermedios o insumos, para las cuales se empleen más de diez personas.
-· Establecimientos de impacto similar al industrial: Predios, recintos, construcciones, y/o edificios en que se hace almacenamiento, acopio o bodegaje de cualquier tipo de productos
+- Industrias: Predios, recintos, instalaciones, construcciones y/o edificios en que se realizan actividades de producción, procesamiento y/o transformación de productos finales, intermedios o insumos, para las cuales se empleen más de diez personas.
+- Establecimientos de impacto similar al industrial: Predios, recintos, construcciones, y/o edificios en que se hace almacenamiento, acopio o bodegaje de cualquier tipo de productos
 Predios, recintos, construcciones y/o edificios donde se realizan actividades de ventas de maquinarias, agrícola e industrial; de materiales de construcción, de combustibles sólidos.
-· Talleres: Para la aplicación de la presente Ordenanza se incluirán también en este rubro los talleres mecánicos, los cuales no podrán asimilarse al uso de suelo de equipamiento de clase comercio o servicio.
+- Talleres: Para la aplicación de la presente Ordenanza se incluirán también en este rubro los talleres mecánicos, los cuales no podrán asimilarse al uso de suelo de equipamiento de clase comercio o servicio.
 3.4. TIPO DE USO INFRAESTRUCTURA, se clasifican en los siguientes aspectos:
 TRANSPORTE: Infraestructura vial, tal como:
 Ferroviaria, Portuaria, Aeroportuaria, Terminales de transporte terrestre: Terminales de locomoción colectiva, Estaciones Ferroviarias, Instalaciones para la aeronavegación, Recintos marítimos, Plantas de Revisión Técnica; Recintos destinados a Estacionamiento.
@@ -829,17 +829,17 @@ Para estos efectos se entenderá por área
 de valor ecológico y urbano paisajístico,
 aquella en la cual éste presente alguna de
 las siguientes condiciones:
-· Que esté emplazado en el borde costero.
-· Que corresponda a sector de dunas.
-· Que tenga atributos de mirador de vistas
+- Que esté emplazado en el borde costero.
+- Que corresponda a sector de dunas.
+- Que tenga atributos de mirador de vistas
 panorámicas.
-· Que esté libre de pinos, eucaliptos o
+- Que esté libre de pinos, eucaliptos o
 aromos y crezcan chaguales (género puya),
 cactos (familia cactáceas) o plantas de
 bulbo (familias amarildáceas,
 alstromeriáceas, orquidáceas, liliáceas
 e iridáceas).
-· Que cuente al menos con un ejemplar
+- Que cuente al menos con un ejemplar
 adulto, de alguna de las siguientes
 especies:
 Palma Chilena (Jubaea chilensis), Lingue
@@ -847,9 +847,9 @@ Palma Chilena (Jubaea chilensis), Lingue
 mucronata), Patagua (Crinodendron
 patagua), Canelo (Drimys winterii),Petra
 (Myrceugenia exsucca),
-· Que presente bosque o matorral
+- Que presente bosque o matorral
 esclerófilo nativo bien desarrollado.
-· Que estén presentes ejemplares de
+- Que estén presentes ejemplares de
 árboles nativos con diámetro basal
 superior o igual a 40cm.
 En todo caso, los terrenos destinados a Areas Verdes serán recepcionados una vez construidos, conforme diseño y especificaciones a incluir en el proyecto de Loteo respectivo que se apruebe.
@@ -885,8 +885,8 @@ Sobre 1.000 2,00 1.734 434
 (**) Se aplica sobre Zonas V7, E3, E5, E5E. Art. 17
 ARTICULO 7. TIPOS DE AGRUPAMIENTO DE LA EDIFICACION. Complementariamente a los tipos de agrupamiento señalados en la Ordenanza General de Urbanismo y Construcción, se entenderá por edificación escalonada aquella que por razones topográficas fraccione su fachada siguiendo la pendiente del terreno, generando como mínimo 2 retranqueos sucesivos en la ladera, con un retiro mínimo por retranqueo de 2,50 m. y una altura máxima de dos pisos por escalón.
 ARTICULO 8. ANTEJARDINES Y CIERROS. Las condiciones de antejardín establecidas en el Artículo 17 se encuentran referidas a los siguientes dos tipos de antejardín:
-· Tipo A. Antejardín de calidad vegetal en por lo menos un 50% de su superficie y con cierro transparente en línea oficial de la propiedad de un 70% de su longitud total, como mínimo, pudiendo materializarse como cierros vivos o arbustivos. Cuando se contemple edificación en el subsuelo, el antejardín deberá materializarse con una capa vegetal no menor de 0,30 metros mínimo de profundidad para este tipo de antejardín.
-· Tipo B. Antejardín pavimentado, con cierro en la línea de edificación o más al interior de la propiedad. En este antejardín, se autorizará la ocupación con mobiliario propio de las actividades gastronómicas y de esparcimiento y turismo. Cuando se contemple edificación en el subsuelo, el antejardín deberá materializarse con pavimento para este tipo de antejardín.
+- Tipo A. Antejardín de calidad vegetal en por lo menos un 50% de su superficie y con cierro transparente en línea oficial de la propiedad de un 70% de su longitud total, como mínimo, pudiendo materializarse como cierros vivos o arbustivos. Cuando se contemple edificación en el subsuelo, el antejardín deberá materializarse con una capa vegetal no menor de 0,30 metros mínimo de profundidad para este tipo de antejardín.
+- Tipo B. Antejardín pavimentado, con cierro en la línea de edificación o más al interior de la propiedad. En este antejardín, se autorizará la ocupación con mobiliario propio de las actividades gastronómicas y de esparcimiento y turismo. Cuando se contemple edificación en el subsuelo, el antejardín deberá materializarse con pavimento para este tipo de antejardín.
 8.1. Los antejardines de propiedades que enfrenten pasajes de ancho igual o inferior a 8 metros tendrán una profundidad mínima de 2 metros.
 8.2. El espacio de antejardín no podrá ser ocupado con productos, instalaciones u objetos en exposición o acopio.
 8.3. Los antejardines deberán materializarse en un nivel correspondiente al de la acera, salvo que los proyectos contemplen conservar el "suelo natural" manteniendo una capa vegetal de 0.30 metros de profundidad para el antejardín.
@@ -919,8 +919,8 @@ ARTICULO 14. AREAS DE CONSTRUCCION CONDICIONADA. Las edificaciones que se constr
 Las características y trazados de las áreas dibujadas en el plano son a modo de referencia, primará sobre éstas lo señalado en la normativa descrita precedentemente. Será responsabilidad del interesado informarse en dicha Dirección de las restricciones definitivas.
 14.3. Miradores: Frente a los espacios públicos con características de miradores panorámicos, graficados en el Plano PR-VM 02, no serán permitidas las edificaciones que sobresalgan por sobre una superficie rasante construida desde el borde del mirador hacia abajo. En estas áreas no será permitida la instalación de aviso o propaganda de ningún tipo, como tampoco antenas de telefonía móvil.
 Dicha superficie rasante consta de dos tramos:
-· El primer tramo se define por una superficie cónica que poseerá una cobertura horizontal de 100 metros con una pendiente negativa de 5% respecto de la horizontal y se aplicará y medirá a partir del perímetro del borde del suelo de cada mirador.
-· El segundo tramo definido por una superficie plana horizontal que poseerá una longitud de 500 metros y se aplica a la altura fijada por el límite inferior del primer tramo.
+- El primer tramo se define por una superficie cónica que poseerá una cobertura horizontal de 100 metros con una pendiente negativa de 5% respecto de la horizontal y se aplicará y medirá a partir del perímetro del borde del suelo de cada mirador.
+- El segundo tramo definido por una superficie plana horizontal que poseerá una longitud de 500 metros y se aplica a la altura fijada por el límite inferior del primer tramo.
 Esta superficie rasante posee una cobertura definida por sus generatrices en sus puntos extremos A y B del mirador, en la intersección de estas generatrices se ubica el eje de dicho cono; eje que se constituye en la referencia desde la cual se aplicarán las rasantes punto a punto en todo el tramo de cada mirador. La aplicación de esta norma tendrá como referencia geométrica lo especificado en el Plano PR-VM 02 y a lo definido en el Anexo Nº1 Precisión Miradores, el cual forma parte de la presente Ordenanza, documentos que precisan los siguientes aspectos:
 - Las áreas cubiertas por la restricción;
 - La definición topográfica de los puntos A y B de cada mirador como referencia.
@@ -1009,9 +1009,9 @@ El Salitre
 13 Iglesia de Piedra Subida 810 485-001
 Lusitania
 ARTICULO 15 ANTENAS. Para la instalación de antenas se deberá dar cumplimiento a:
-· Lo estipulado en la Ordenanza General de Urbanismo y Construcciones;
-· Lo señalado en la "Norma Técnica Sobre Requisitos de Seguridad Aplicables a las Instalaciones de Servicios de Telecomunicaciones que Generan Ondas Magnéticas". Resolución Nº505 Exenta; publicada en el Diario Oficial el día Lunes 08.05.de 2000;
-· Además deberá cumplir con toda la normativa relativa a telecomunicaciones vigente a la fecha de la solicitud y en especial las aprobaciones correspondientes del Ministerio de Transportes y Telecomunicaciones y Aeronáutica Civil.
+- Lo estipulado en la Ordenanza General de Urbanismo y Construcciones;
+- Lo señalado en la "Norma Técnica Sobre Requisitos de Seguridad Aplicables a las Instalaciones de Servicios de Telecomunicaciones que Generan Ondas Magnéticas". Resolución Nº505 Exenta; publicada en el Diario Oficial el día Lunes 08.05.de 2000;
+- Además deberá cumplir con toda la normativa relativa a telecomunicaciones vigente a la fecha de la solicitud y en especial las aprobaciones correspondientes del Ministerio de Transportes y Telecomunicaciones y Aeronáutica Civil.
 CAPITULO III
 ZONIFICACION, USOS DEL SUELO Y NORMAS ESPECIFICAS
 PARRAFO 1. Zonificación.
@@ -1111,7 +1111,7 @@ metros. Medidos verticalmente desde el
 suelo natural.
 2.8. Antejardín de Tipo A con los siguientes
 anchos mínimos:
-· 6 metros en propiedades con frente a las
+- 6 metros en propiedades con frente a las
 siguientes calles:
 En Miraflores: Los Acacios; Av.Los
 Plátanos; Av. Sporting Club; Los Fresnos;
@@ -1123,7 +1123,7 @@ Acacios; Los Abetos, desde el límite Sur
 de la Zona V1 hasta Calle del Puente.
 En Reñaca: Av. Edmundo Eluchans - Camino
 del Alto Reñaca-Concón.
-· 3 metros en propiedades con frente al resto
+- 3 metros en propiedades con frente al resto
 de las calles de esta zona.
 2.9. Densidad neta máxima: 200 habitantes por Há.
 2.10. Estacionamientos: Según se establece en
@@ -1189,10 +1189,10 @@ metros medidos verticalmente desde el
 suelo natural.
 2.8. Antejardín de Tipo A con los siguientes
 anchos mínimos:
-· En propiedades con frente a vías locales
+- En propiedades con frente a vías locales
 en general: 4 m.
-· Para el escalonado: 3 m.
-· En propiedades con frente a vías Troncales
+- Para el escalonado: 3 m.
+- En propiedades con frente a vías Troncales
 y Colectoras de la Vialidad Estructurante
 establecida en el Artículo 20 de la
 presente Ordenanza 6 m.
@@ -1284,9 +1284,9 @@ metros medidos verticalmente desde el suelo
 natural.
 2.8. Antejardín de Tipo A con los siguientes
 anchos mínimos:
-· 7 metros en propiedades con frente a
+- 7 metros en propiedades con frente a
 avenida Borgoño.
-· 6 metros en propiedades con frente al resto
+- 6 metros en propiedades con frente al resto
 de la vialidad.
 2.9. Densidad neta máxima: 1.300 habitantes por
 hectárea.
@@ -1360,9 +1360,9 @@ determinada por un plano paralelo a 9 m.
 medidos verticalmente desde el suelo natural.
 2.8. Antejardín de Tipo A con los siguientes
 anchos mínimos:
-· 3 metros en las propiedades que enfrenten
+- 3 metros en las propiedades que enfrenten
 calles u otros espacios públicos
-· 6 metros en las que enfrenten vías
+- 6 metros en las que enfrenten vías
 Troncales y Colectoras de la Vialidad
 Estructurante establecida en el Articulo
 20 de la presente Ordenanza.
@@ -1431,11 +1431,11 @@ determinada por un plano paralelo a 7 m.
 medidos verticalmente desde el suelo natural.
 2.8. Antejardín de Tipo A con los siguientes
 anchos mínimos:
-· 6 metros en las que enfrenten vías
+- 6 metros en las que enfrenten vías
 troncales y colectoras de la Vialidad
 Estructurante establecida en el artículo
 20 de la Presente Ordenanza.
-· En las propiedades que enfrenten al resto
+- En las propiedades que enfrenten al resto
 de las calles de la zona u otros espacios
 públicos. 4 metros; para edificación
 escalonada: 3 metros.
@@ -1613,9 +1613,9 @@ lo establecido en la Ordenanza de la Ley
 General de Urbanismo y Construcciones.
 2.8. Antejardín de Tipo A con los siguientes anchos
 mínimos:
-· Para edificaciones de hasta 9 metros de
+- Para edificaciones de hasta 9 metros de
 altura: 3 m
-· Para edificaciones de más de 9 metros de
+- Para edificaciones de más de 9 metros de
 altura: 6 m
 La aplicación de esta condición deberá impedir
 que edificaciones o parte de ellas con una
@@ -1728,8 +1728,8 @@ natural.
 lo establecido en la Ordenanza de la Ley
 General de Urbanismo y Construcciones.
 2.8. Antejardín:
-· de Tipo A con un ancho mínimo de 3 m.
-· Para los predios que enfrenten las vías
+- de Tipo A con un ancho mínimo de 3 m.
+- Para los predios que enfrenten las vías
 troncales y colectoras de la Comuna el
 antejardín mínimo será de 7 m.
 2.9. Densidad neta máxima: se determinará de
@@ -2060,10 +2060,10 @@ lo establecido en la Ordenanza de la Ley
 General de Urbanismo y Construcciones.
 2.8. Antejardín: de Tipo A con los siguientes
 anchos mínimos:
-· 7 m en las propiedades que enfrentan vías de
+- 7 m en las propiedades que enfrentan vías de
 la Vialidad Estructurante establecida en el
 Artículo 20 de la presente Ordenanza.
-· 3 m en las propiedades que enfrentan el
+- 3 m en las propiedades que enfrentan el
 resto de las calles u otros espacios
 públicos de la zona.
 2.9. Densidad neta máxima: se determinará de
@@ -2139,10 +2139,10 @@ lo establecido en la Ordenanza de la Ley
 General de Urbanismo y Construcciones.
 2.8. Antejardín: de Tipo A con los siguientes
 anchos mínimos:
-· 7 m en las propiedades que enfrentan vías de
+- 7 m en las propiedades que enfrentan vías de
 la Vialidad Estructurante establecida en el
 Artículo 20 de la presente Ordenanza.
-· 3m en las propiedades que enfrentan el resto
+- 3m en las propiedades que enfrentan el resto
 de las calles u otros espacios públicos de
 la zona.
 2.9. Densidad neta máxima: se determinará de
@@ -2226,10 +2226,10 @@ distanciará mínimo 3 metros del deslinde con
 excepción del área de edificación continua.
 2.8. Antejardín: de Tipo A con los siguientes
 anchos mínimos:
-· 7 m en las propiedades que enfrentan vías de
+- 7 m en las propiedades que enfrentan vías de
 la Vialidad Estructurante establecida en el
 Artículo 20 de la presente Ordenanza y
-· 3 m en las propiedades que enfrentan el
+- 3 m en las propiedades que enfrentan el
 resto de las calles u otros espacios
 públicos de la zona.
 2.9. Densidad neta máxima: se determinará de
@@ -2469,10 +2469,10 @@ Ley General de Urbanismo y Construcciones.
 lo establecido en la Ordenanza de la Ley
 General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo:
-· Vivienda: de Tipo A con un ancho mínimo de
+- Vivienda: de Tipo A con un ancho mínimo de
 6 metros frente a vías estructurantes, 3
 metros frente a vías secundarias.
-· Equipamiento en general: de tipo A o B con
+- Equipamiento en general: de tipo A o B con
 un ancho mínimo de 6 metros.
 De tipo A con un ancho mínimo de 6 m. para:
 Exhibición y/o ventas de vehículos livianos.
@@ -2585,13 +2585,13 @@ Discotecas; Grandes Supermercados (con 500 m2
 y más, construidos); Grandes Multitiendas (con
 500 m2 y más, construidos):2000 m2.
 2.1.2. Actividades productivas:
-· Industrias en general: 750 m2.
-· Talleres en general: 400 m2
-· Taller mecánico de vehículos: 1000 m2.
-· Almacenamiento en general 400m2.
-· Bodegas y Depósitos insumos o productos:
+- Industrias en general: 750 m2.
+- Talleres en general: 400 m2
+- Taller mecánico de vehículos: 1000 m2.
+- Almacenamiento en general 400m2.
+- Bodegas y Depósitos insumos o productos:
 2000 m2.
-· Establecimiento de Impacto Similar al
+- Establecimiento de Impacto Similar al
 Industrial:
 Exhibición y/o ventas de maquinarias y/o
 vehículos pesados (se exceptúan autos,
@@ -2708,9 +2708,9 @@ Ley General de Urbanismo y Construcciones.
 lo establecido en la Ordenanza de la Ley
 General de Urbanismo y Construcciones.
 2.8. Antejardín mínimo:
-· Equipamiento en general: de tipo A con un
+- Equipamiento en general: de tipo A con un
 ancho mínimo de 6 metros.
-· De tipo A con un ancho mínimo de 10 m. para:
+- De tipo A con un ancho mínimo de 10 m. para:
 Exhibición y/o ventas de vehículos livianos.
 Ventas de Combustibles, gaseosos y líquidos
 (no provistos al vehículo directamente para
@@ -2722,11 +2722,11 @@ Discotecas; Grandes Supermercados (con 500 m2
 y más, construidos); Grandes Multitiendas (con
 500 m2 y más, construidos).
 Actividades productivas e Infraestructura:
-· De Tipo A con un ancho mínimo de 10 metros
+- De Tipo A con un ancho mínimo de 10 metros
 para: Industrias, Almacenamiento,
 Establecimientos de Impacto Similar al
 Industrial
-· De Tipo A o B con un ancho mínimo de 6
+- De Tipo A o B con un ancho mínimo de 6
 metros para: Talleres y Servicios
 Artesanales.
 2.9. Estacionamientos: Según se establece en
@@ -2940,30 +2940,48 @@ Zona S16.
 Las condiciones aplicables en esta Zona corresponden a la vialidad de la Av. Padre Hurtado y son las establecidas en el Estudio Modificación Interconexión "Miraflores Alto - Plan de Viña del Mar", aprobado por decreto Nº 35 del MINISTERIO DE VIVIVENDA Y URBANISMO del 15 de febrero de1991 y publicada en el Diario Oficial con fecha de 19 de Marzo de 1991.
 CAPITULO IV
 VIALIDAD
-ARTICULO 18. Vías Urbanas. Las avenidas, calles, pasajes y, en general, todas las vías públicas del área urbana de Viña del Mar son las actualmente existentes, manteniendo sus anchos entre líneas oficiales, y tienen la calidad de bienes nacionales de uso público. También tendrán ese carácter las aprobadas en planos de loteo, y las proyectadas en el Plano PR VM-03; cuyas fajas se declaren de utilidad pública. Se exceptúan de mantener su ancho entre líneas aquellos casos en que se consideren ensanches o aperturas de nuevas vías, de acuerdo a lo que se establece en el Artículo 20 de la presente Ordenanza y aquellos casos de vías que no posean los anchos mínimos establecidos en la Ordenanza de la Ley General de Urbanismo y Construcciones.
+Artículo 18. Red Vial Pública. En general, todas las vías públicas del área urbana de Viña del Mar son las actualmente existentes manteniendo sus anchos entre líneas oficiales, y tienen la calidad de bienes nacionales de uso público. También tendrán ese carácter las generadas en loteos.
+Igualmente, forman parte de la red vial pública, las que se declaran de utilidad pública, en este instrumento, tanto los ensanches de las vías existentes, como las fajas de vías proyectadas.
+Se exceptúan de mantener su ancho entre líneas, aquellos casos en que se consideren ensanches de acuerdo a lo establecido en el artículo 20 de la presente Ordenanza y en el Plano PR-VM-03A.
 ARTICULO 19. Diseño de las Vías. Los perfiles geométricos de la vialidad, así como el ancho definitivo de sus calzadas, la forma de sus empalmes, cruces y demás elementos de diseño, serán definidos en los respectivos proyectos de loteo, en Planos Seccionales o en proyectos de vialidad, según corresponda.
 Para aquellas vías existentes en las que el presente Plan Regulador Comunal considera ensanches o aperturas de nuevas vías, la referencia para medir dichos ensanches será siempre el eje entre líneas oficiales, el cual deberá coincidir con el eje del nuevo ancho proyectado.
-El trazado de las vías emplazadas en las Zonas de Extensión Urbana graficadas en el plano PR-VM 03, en calidad de proyectadas, será definida mediante Planos Seccionales. En las propiedades afectadas por los trazados de las vías mencionadas, no podrán otorgarse permisos de edificación y/o subdivisiones hasta que se desarrollen y aprueben los Planos citados.
-ARTICULO 20. Vialidad Estructurante. La Vialidad Estructurante del área urbana de Viña del Mar es la conformada por las vías que se identifican en el Listado de Vialidad Estructurante que se incluye a continuación y que se encuentran graficadas en el Plano PR-VM 03 Vialidad Estructurante.
-La clasificación de las vías que integran la vialidad estructurante reconoce las siguientes categorías:
-a) troncal;
-b) colectora;
-c) de servicio y
-d) local.
-Las características de las vías mencionadas serán las definidas en la Ordenanza General de Urbanismo y Construcción.
-Para los casos de las vías que a continuación se describen, se debe tener presente lo siguiente:
-a) De Servicio: para todos los efectos, existirán dos tipos y sus características serán las siguientes:
-Tipo A: de acuerdo a lo señalado para vías de servicios en la Ordenanza General de Urbanismo y Construcción Tipo B: de acuerdo a lo señalado para vías de servicios en la Ordenanza General de Urbanismo y Construcción, debiendo sus especificaciones de diseño y operación favorecer el uso peatonal.
-b) Vía local: de acuerdo a lo señalado en la Ordenanza General de Urbanismo y Construcción, con excepción de las características señaladas a continuación:
-b.1 La distancia entre líneas oficiales no debe ser inferior a 12 metros;
-b.2.Deberán existir aceras a ambos costados de la calzada, cada una de ellas de 2,5 metros de ancho como mínimo.
-En la faja de terreno comprendida entre la Playa de Mar y los fondos de los predios que deslindan al Oriente de la vialidad que se emplaza en el borde costero, entre el límite Comunal Sur-Poniente (Punto 21) y el límite Comunal Nor-Poniente (Punto 1), No se permitirá ningún tipo de aviso o propaganda, ya sea esto en la vía misma, en terreno público o particular, salvo propaganda en locales comerciales que enfrenten la vialidad del Borde Costero.
-LISTADO VIALIDAD ESTRUCTURANTE
-VER DIARIO OFICIAL DE 13.12.2002, PAGINAS 24 - 27
-ARTICULO 21. Vías de Servicio. Los loteos de propiedades que enfrenten a las Vías Troncales, que se señalan a continuación, deberán incluir dentro de su vialidad, vías locales de 20 metros de ancho a ambos costados de ellas.
-1) Vía PIV 2-B-1, Camino troncal;
-2) Eje Conexión Rodelillo - El Salto - Villa Dulce / Camino Internacional / Av. Carlos Ibáñez del Campo / Camino Internacional;
-3) Vía Proyectada PIV 2-B-1 (Camino Troncal Sur), no podrán tener acceso directo a dichas vías, debiendo tenerlo hacia vías de servicio, las cuales sólo podrán empalmarse a las Vías Troncales en intersecciones establecidas a no menos de 500 metros de distancia entre ellas.
+El trazado de las vías emplazadas en las Zonas de Extensión Urbana graficadas en el plano Plano PR-VM-03A, en calidad de proyectadas, será definida mediante Planos Seccionales. En las propiedades afectadas por los trazados de las vías mencionadas, no podrán otorgarse permisos de edificación y/o subdivisiones hasta que se desarrollen y aprueben los Planos citados.
+Artículo 20. Clasificación de la Vialidad de la Red Vial Pública.
+a) Vías Proyectadas.
+Las vías que integrarán la vialidad pública se clasificarán y regirán por los estándares establecidos en la Ordenanza General de Urbanismo y Construcciones, con la siguiente excepción para las vías locales proyectadas:
+Vías locales proyectadas. Las condiciones y estándar de diseño, para las vías locales, se determinan según lo señalado en la Ordenanza General de Urbanismo y Construcciones, con excepción de las características indicadas a continuación:
+1) La distancia entre líneas oficiales no debe ser inferior a 12 metros;
+2) Deberán existir aceras a ambos costados de la calzada, cada una de ellas de 2,5 metros de ancho como mínimo.
+b) Vías Existentes.
+Todas las vías públicas existentes de la comuna con tránsito vehicular, que tengan un ancho entre líneas oficiales de menos de 12 metros y hasta 8 metros o aquellas cuya calzada no sea inferior a 6 metros, serán clasificadas como vías locales.
+c) Vialidad Estructurante.
+La clasificación de las vías que integran la vialidad estructurante reconoce las siguientes categorías definidas en la Ordenanza General de Urbanismo y Construcciones:
+a. Troncal, derivadas del instrumento de planificación territorial del nivel superior.
+b. Colectora, existentes, proyectadas y con ensanches.
+c. Servicio, existentes.
+Se declaran de utilidad pública los ensanches de las vías existentes y las fajas de vías proyectadas, las que en ambos casos se identifican en el listado de la Vialidad Estructurante de la comuna y en el Plano PR-VM-03A.
+En la faja de terreno comprendida entre la Playa de Mar y los fondos de los predios que deslindan al Oriente de la vialidad que se emplaza en el borde costero, entre el límite comunal Sur-Poniente (Punto 21) y el límite comunal Nor-Poniente (Punto 1), no se permitirá ningún tipo de aviso o propaganda, ya sea esto en la vía misma, en terreno público o particular, salvo propaganda en locales comerciales que enfrenten la vialidad del Borde Costero.
+La Vialidad Estructurante del área urbana de Viña del Mar es la conformada por las vías que se identifican en el Listado de Vialidad Estructurante que se incluye a continuación y que se encuentran graficadas en el Plano PR-VM-03A Vialidad Estructurante:
+.
+.
+.
+Artículo 21. Condiciones Especiales.
+a) Ensanche asimétrico de vías respecto al eje entre líneas oficiales.
+Se exceptúan de considerar la referencia al eje entre líneas oficiales, para medir los ensanches proyectados establecidos en el artículo 19 de esta ordenanza, las vías que mediante estudios especiales, señalen una referencia diferente al eje entre líneas oficiales, y las indicadas en la columna "Observaciones" del "Listado de la Vialidad Estructurante de la comuna", del artículo Nº 20 de esta Ordenanza.
+b) Borde Costero norte.
+Para los casos de las vías C-23.6, S-28.1, S-28.2, S-28.3, S-28.4, S-28.5, S-28.6, S-28.7, emplazadas a lo largo del borde costero, entre el Estero Viña del Mar y el límite comunal norte, se deberá contemplar, en sus futuras modificaciones, especificaciones de diseño y operación, que incluyan la circulación tipo paseo peatonal y de ciclo-vías, de acuerdo a los estándares mínimos exigidos por la norma vigente sobre la materia respectiva.
+c) Vías Caleteras.
+Las vías troncales y el camino troncal a Quilpué C-11.3, deben incluir como parte de su vialidad, vías caleteras paralelas a la vía principal, las que sólo podrán empalmarse en intersecciones establecidas a no menos de 500 metros de distancia entre ellas. Deberán existir aceras a ambos costados, cada una de ellas de 3,5 metros de ancho mínimo, en su condición más desfavorable. Deberán incluir arborización, para ello el proyectista deberá contemplar en su perfil transversal, al menos una franja destinada a arborización, especificando a lo menos un árbol con tronco libre de altura de 1.80 m., cada 8 metros.
+b) Modificaciones efectuadas al decreto alcaldicio 10.949/02.
+Atinentes a la vialidad pública de la comuna, que se prorrogan por el plazo dispuesto en el artículo 59º de la Ley General de Urbanismo y Construcciones:
+. Modificación al PRC "Sector Petroleras - Las
+Salinas", decreto alcaldicio Nº 1871/08,
+publicación D.O. 20.02.08.
+. Plano Seccional Vialidad Estructurante Sector Los
+Pinos, Reñaca, decreto alcaldicio Nº 783/08,
+publicación D.O. 31.01.08.
+. Modificación al PRC "Fundo Naval Las Salinas".
+D.A. Nº 783/11, D.O. 02.02.11.
 CAPITULO V
 ESTACIONAMIENTOS
 ARTICULO 22. Dotación mínima de estacionamientos. De acuerdo a lo establecido en la Ordenanza de la Ley General de Urbanismo y Construcciones, los edificios que se construyan, amplíen, cambien de destino o se regularicen, estén o no destinados a acogerse a la Ley de Copropiedad Inmobiliaria, deberán cumplir con la dotación mínima de estacionamientos que establece la presente Ordenanza Local para todas las zonas del Area Urbana Comunal, incluidas las Zonas de Extensión Urbana del Plan Regulador Intercomunal, salvo aquellas áreas reguladas por Planos Seccionales que contengan normas específicas sobre la materia, de acuerdo a la ubicación y destino de las edificaciones, considerando la superficie del edificio producto de la construcción, ampliación, cambio de destino o regularización entre otros.
@@ -3012,9 +3030,9 @@ VER DIARIO OFICIAL DE 13.12.2002, PAGINAS 28 - 29
 ARTICULO 30. Aplicación de la tabla de dotaciones mínimas de estacionamiento vehicular.
 30.1.- Para la aplicación de la tabla de estacionamiento vehicular, se entenderá que las superficies construidas allí referidas, corresponden a las superficies contenidas en la definición de la Ordenanza de la Ley General de Urbanismo y Construcciones.
 Del total de superficies construidas resultantes de la aplicación del Artículo citado se descontarán de acuerdo a las condiciones y usos descritos a continuación lo siguiente:
-· Area destinada a estacionamientos y sus propias circulaciones para todo tipo de edificios y usos.
-· La superficie construida destinada a espacios comunes como así también las unidades de bodega que se enajenen en forma conjunta con las unidades habitacionales, en edificios que se acojan a la Ley 19.537, lo que deberá manifestarse en planos de condominio que apruebe la Dirección de Obras.
-· Del total de superficies construidas resultantes para los establecimientos tales como restaurantes, clubes sociales, discotecas, cabaret, pubs, bares y fuentes de soda. Se descontarán las áreas de servicio e instalaciones.
+- Area destinada a estacionamientos y sus propias circulaciones para todo tipo de edificios y usos.
+- La superficie construida destinada a espacios comunes como así también las unidades de bodega que se enajenen en forma conjunta con las unidades habitacionales, en edificios que se acojan a la Ley 19.537, lo que deberá manifestarse en planos de condominio que apruebe la Dirección de Obras.
+- Del total de superficies construidas resultantes para los establecimientos tales como restaurantes, clubes sociales, discotecas, cabaret, pubs, bares y fuentes de soda. Se descontarán las áreas de servicio e instalaciones.
 Los proyectos que consulten dos o más usos, el número total de estacionamientos exigibles será igual a la cantidad que resulte de sumar los valores resultantes de aplicar los valores correspondientes a cada uno de los usos.
 Si de la aplicación de los valores antes mencionados, resultan números fraccionados de unidades de estacionamiento a construir, se aproximará al entero superior toda fracción igual o superior a 0,5, procediéndose por separado respecto de cada uso del suelo que se trate.
 30.2 Usos específicos.
@@ -3387,13 +3405,13 @@ deberá elaborar un plan de desarrollo
 y presentarlo ante la Superintendencia
 de Servicios Sanitarios para su aprobación.
 4. CONCLUSIONES.
-· De acuerdo a lo señalado en los acápites anteriores y la información disponible, es posible puntualizar las siguientes conclusiones:
-· El horizonte temporal de los planes de desarrollo de los servicios sanitarios elaborados por ESVAL S.A. es de 20 años a partir de 1990, lo cual señala que cubre el horizonte temporal del Plan Regulador que es de 10 a 15 años.
-· Las proyecciones de población realizadas en los Estudios del Plan Regulador son menores a las consideradas por ESVAL S.A. como demanda de los servicios sanitarios en la Comuna de Viña del Mar, lo cual muestra que el dimensionamiento de los sistemas de Agua Potable y Alcantarillado previstos cubrirán con cierta holgura las demandas futuras de servicio.
-· Existe disponibilidad de recursos para la futura población de la Comuna de Viña del Mar, dadas las proyecciones de población y consumo realizadas por ESVAL S.A. en sus Planes de Desarrollo del Sistema de Agua Potable y Alcantarillado de Aguas Servidas para el Gran Valparaíso, en base a las cuales se dimensionaron las obras de abastecimiento y saneamiento de la población, actualmente en ejecución de acuerdo a los programas aprobados.
-· Las áreas de expansión propuestas en el Plan Regulador de la Comuna de Viña del Mar, en un alto porcentaje son coincidentes con las áreas futuras de desarrollo consideradas en los Planes de Desarrollo de ESVAL S.A., lo que asegura desde ya la factibilidad de los servicios de agua potable y alcantarillado para la mayor parte de estas áreas.
-· Respecto de aquellas áreas dentro del límite urbano propuesto por el Plan Regulador pero fuera del territorio operacional de ESVAL S.A. , dicha empresa puede establecer convenios con los usuarios o urbanizadores con el objetivo de ampliar la cobertura hacia ellas, considerando la disponibilidad de agua prevista en el Plan de Desarrollo.
-· En relación con el sistema de alcantarillado de aguas servidas, cabe destacar que una vez en operación el colector intercomunal actualmente en construcción, los niveles de contaminación en el estero de Viña del Mar y las playas de la Comuna se reducirán al mínimo. A esto cabe agregar que respecto de las descargas de residuos industriales líquidos al colector intercomunal, es preciso señalar que esta situación quedará solucionada una vez que a la puesta en servicio del sistema se agregue la aprobación de la legislación reglamentaria respecto de la fiscalización de dichas descargas por parte de los organismos competentes.
+- De acuerdo a lo señalado en los acápites anteriores y la información disponible, es posible puntualizar las siguientes conclusiones:
+- El horizonte temporal de los planes de desarrollo de los servicios sanitarios elaborados por ESVAL S.A. es de 20 años a partir de 1990, lo cual señala que cubre el horizonte temporal del Plan Regulador que es de 10 a 15 años.
+- Las proyecciones de población realizadas en los Estudios del Plan Regulador son menores a las consideradas por ESVAL S.A. como demanda de los servicios sanitarios en la Comuna de Viña del Mar, lo cual muestra que el dimensionamiento de los sistemas de Agua Potable y Alcantarillado previstos cubrirán con cierta holgura las demandas futuras de servicio.
+- Existe disponibilidad de recursos para la futura población de la Comuna de Viña del Mar, dadas las proyecciones de población y consumo realizadas por ESVAL S.A. en sus Planes de Desarrollo del Sistema de Agua Potable y Alcantarillado de Aguas Servidas para el Gran Valparaíso, en base a las cuales se dimensionaron las obras de abastecimiento y saneamiento de la población, actualmente en ejecución de acuerdo a los programas aprobados.
+- Las áreas de expansión propuestas en el Plan Regulador de la Comuna de Viña del Mar, en un alto porcentaje son coincidentes con las áreas futuras de desarrollo consideradas en los Planes de Desarrollo de ESVAL S.A., lo que asegura desde ya la factibilidad de los servicios de agua potable y alcantarillado para la mayor parte de estas áreas.
+- Respecto de aquellas áreas dentro del límite urbano propuesto por el Plan Regulador pero fuera del territorio operacional de ESVAL S.A. , dicha empresa puede establecer convenios con los usuarios o urbanizadores con el objetivo de ampliar la cobertura hacia ellas, considerando la disponibilidad de agua prevista en el Plan de Desarrollo.
+- En relación con el sistema de alcantarillado de aguas servidas, cabe destacar que una vez en operación el colector intercomunal actualmente en construcción, los niveles de contaminación en el estero de Viña del Mar y las playas de la Comuna se reducirán al mínimo. A esto cabe agregar que respecto de las descargas de residuos industriales líquidos al colector intercomunal, es preciso señalar que esta situación quedará solucionada una vez que a la puesta en servicio del sistema se agregue la aprobación de la legislación reglamentaria respecto de la fiscalización de dichas descargas por parte de los organismos competentes.
 ANEXO
 MODALIDAD ADMINISTRATIVA Y LEGAL DE LA EMPRESA DE OBRAS SANITARIAS
 1. Ley General de Servicios Sanitarios.
