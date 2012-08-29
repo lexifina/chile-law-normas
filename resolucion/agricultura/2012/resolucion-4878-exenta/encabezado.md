@@ -1,0 +1,9 @@
+ESTABLECE FORMULARIO DE MOVIMIENTO ANIMAL, SUS ESPECIFICACIONES TÉCNICAS Y LA FORMA DE OBTENERLOS, DE ACUERDO A LA LEY Nº 20.596, DE 2012
+Núm. 4.878 exenta.- Santiago, 17 de agosto de 2012.- Vistos: La ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; DFL RRA Nº 16 de 1963, que establece normas sobre Sanidad y Protección Animal; ley N° 19.162 que establece Sistema Obligatorio de Clasificación de Ganado, Tipificación y Nomenclatura de sus Carnes y Regula funcionamiento de Mataderos, Frigoríficos y Establecimientos de la Industria de la Carne; ley 19.473, que sustituye texto de la ley 4.601, sobre caza y artículo 609 del Código Civil; ley Nº 20.596, que mejora la fiscalización para la prevención del delito de abigeato; decretos N° 240 de 1993, Reglamento General de Transporte de Ganado y Carne Bovina, N° 56 de 1983, Reglamento de Ferias de Animales, y Nº 46 de 1978, Reglamento para la prevención y control de la Fiebre Aftosa, todos del Ministerio de Agricultura; resolución Nº 3.423 de 2008, que Establece Programa Oficial de Trazabilidad Sanitaria Animal.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero es la autoridad oficial encargada de velar por el patrimonio zoosanitario del país.
+2. Que al Servicio le corresponde fiscalizar el funcionamiento de los medios de transporte de ganado y carnes.
+3. Que el Programa de Trazabilidad Animal considera mantener completa información de todos los establecimientos pecuarios, en consecuencia del movimiento del ganado.
+4. Que al Servicio se le han entregado nuevas atribuciones en virtud de la ley Nº 20.596 , que mejora la fiscalización para la prevención del delito de abigeato, el cual dispone la sustitución de la Guía de Libre Tránsito por el Formulario de Movimiento Animal.
+5. Que al Servicio le corresponde establecer los formularios de movimiento animal, sus especificaciones técnicas y la forma de obtenerlos.
+Resuelvo:
