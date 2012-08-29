@@ -1,0 +1,1 @@
+Artículo único: Prorrógase el plazo para que las cooperativas de ahorro y crédito den cumplimiento a las disposiciones contenidas en la resolución administrativa exenta (R.A.E.) N° 1.692, de 23 de julio de 2012 , hasta el 31 de diciembre de 2012.
