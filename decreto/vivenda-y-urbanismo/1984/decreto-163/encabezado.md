@@ -1,4 +1,0 @@
-FIJA LIMITE URBANO DE LA LOCALIDAD DE TIRUA
-Santiago, 1° de Octubre de 1984.- Hoy se decretó lo que sigue:
-Núm. 163.- Visto: Lo dispuesto en los artículos 2° y 9° de la Ley N° 16.391 y 12° letra i) del D.L. N° 1.305, de 1976; el artículo 53° del D.F.L. N° 458 (V. y U.) de 1975, Ley General de Urbanismo y Construcciones; el decreto alcaldicio N° 253, de 9 de Diciembre de 1983, de la I. Municipalidad de Tirúa; el ordinario N° 468, de 6 de Diciembre de 1983, de la Secretaría Ministerial de Agricultura VIII Región del Bío-Bío; el ordinario N° 1.296, de 21 de Diciembre de 1983, de la Secretaría Ministerial de Vivienda y Urbanismo VIII Región del Bío-Bío; el ordinario N° 262, de 24 de Agosto de 1984, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y los demás antecedentes que se acompañan,
-D e c r e t o:
