@@ -1,0 +1,5 @@
+OTORGA APROBACIÓN DEFINITIVA A LA MODIFICACIÓN AL PLAN REGULADOR COMUNAL VIGENTE, "ACTUALIZACIÓN DE LA VIALIDAD ESTRUCTURANTE"
+Viña del Mar, 7 de agosto de 2012.- Esta Alcaldía decretó hoy lo que sigue:
+Núm. 11.092.- Vistos: estos antecedentes; los decretos alcaldicios 10.949/2002 y 9.953/2012; los ordinarios Nºs. 1.274/2012, 1.356/2012 y 1.591/2012 del señor Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso; el Ingreso Alcaldía Nº 5.251/2012; la providencia del Administrador Municipal de 26 de julio de 2012; el memorando Nº 82/2012 del Director del Departamento Asesoría Urbana de la Secretaría Comunal de Planificación; la providencia del Administrador Municipal de 1 de agosto de 2012; el Ingreso Secretaría Abogado Nº 1.780/2012 y lo dispuesto en los artículos 56 y 63 de la Ley 18.695;
+Considerando: La revisión y el Informe Técnico favorable de la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso, contenido en ordinario Nº 1.591, de fecha 26 de junio de 2012;
+Decreto:
