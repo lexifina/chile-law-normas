@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que irrogue este decreto a la partida 07, capítulo 01, programa 01, subtítulo 24, ítem 03, asignación 472, del presupuesto de la Subsecretaría de Economía y Empresas de Menor Tamaño, correspondiente al año 2012.
