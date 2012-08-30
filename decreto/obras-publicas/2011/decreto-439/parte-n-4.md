@@ -1,0 +1,1 @@
+4. Declárase, que el lugar donde se ejecutará el Camino Bahía Talcahuano - Cruce estero Worsley, km 39.420 al km 44,440 - hasta Fiordo Staines, provincia de Última Esperanza, Región de Magallanes y Antártica Chilena, constituye un lugar alejado de centros de abastecimientos y por ende, procede que tales obras viales se ejecuten a través del Cuerpo Militar del Trabajo.
