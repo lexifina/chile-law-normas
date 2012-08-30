@@ -1,0 +1,1 @@
+3. Plazo: El plazo de ejecución para el camino indicado en el numeral 1 del presente decreto será de 570 días corridos. Las obras se iniciarán una vez que el presente acto administrativo se encuentre totalmente tramitado por la Contraloría General de la República.
