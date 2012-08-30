@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012 y siguientes en la Región del Biobío, para la adquisición de los inmuebles ubicados en las comunas de Los Álamos, Penco y Coronel, signados con los roles de avalúo: 208-162, 1280-0054 y 5015-004, respectivamente, para ser destinados a la ejecución de proyectos habitacionales u otras obras de inversión, para familias de campamentos que forman parte del catastro del Programa de Aldeas y Campamentos del Ministerio de Vivienda y Urbanismo, en la citada región.
+Superficie total aproximada de inmuebles a expropiar: 58.000 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de las provincias de Concepción y de Arauco, si lo hubiere.
