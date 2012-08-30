@@ -1,0 +1,1 @@
+2. Presupuesto: Apruébase el monto total de $2.377.026.101.- (dos mil trescientos setenta y siete millones, veintiséis mil ciento un pesos) para la ejecución de las Obras Viales indicadas en el número 1 del presente decreto.
