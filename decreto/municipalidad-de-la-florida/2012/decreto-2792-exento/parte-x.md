@@ -1,0 +1,8 @@
+Rectifícase el decreto exento Nº 374, de 26.01.2011 , publicado en el Diario Oficial con fecha 17.03.2011, por parte de la Municipalidad de La Florida en la forma que se indica a continuación:
+a) En Vistos y Considerando, el punto 3, decía: "El informe favorable de la Secretaría Regional Metropolitana de Vivienda y Urbanismo Nº 88 de fecha 10 de enero de 2010".
+Reemplázase la fecha 10 de enero de 2010, por: 10 de enero de 2011.
+b) Reemplázanse las filas descritas con los numerales veintinueve y treinta y seis, de la Tabla de asignación de normas urbanísticas, en el siguiente sentido:
+c) Incorpórese como nuevo numeral 2 del decreto, dejando el anterior 2 como 3 y el consiguiente numeral 3 como 4, indicando lo siguiente:
+"Los terrenos existentes, constituidos en plazas, terrenos eriazos y áreas libres sean bienes nacionales de uso público y en algunos casos singularizados como uso de Suelo Área Verde en el Plan Regulador Comunal de La Florida, que no se encuentran descritas en el Decreto Alcaldicio Exento Nº 374, de fecha 26.01.2011, publicado en el Diario Oficial con fecha 17.03.2011, se mantendrán normados por el art. 41º numeral 8, y en las disposiciones de Edificación señaladas en el artículo 21º, ambas de la Ordenanza Local del Plan Regulador Comunal de La Florida.".
+d) La Dirección de Comunicaciones arbitrará las medidas necesarias para la publicación del presente decreto en el Diario Oficial.
+e) Archívese copia del decreto alcaldicio y su publicación en el Diario Oficial, en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en el Municipio de La Florida.
