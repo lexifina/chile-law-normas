@@ -1,0 +1,2 @@
+Delégase, en los Directores Regionales del Servicio de Registro Civil e Identificación y en sus respectivos subrogantes legales, bajo la fórmula "Por orden del Director Nacional", la siguiente facultad:
+Dictar resoluciones exentas de rechazo, debidamente fundadas, a las solicitudes de duplicados de Placas Patentes Únicas (V.1) solo en el caso en que exista un motivo que impida o afecte completamente el desarrollo del proceso de emisión de listados de duplicados de placas patentes únicas.
