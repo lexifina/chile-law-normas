@@ -19,7 +19,7 @@ Acceso 2: Ruta 5 - Avda. León Bustos - Chorrillos - Avda. Presidente Ibáñez -
 Salida 2: Terminal - Januario Espinosa - Camilo Henríquez - Los Espinos - Avda. Presidente Ibáñez - Chorrillos - Avda. León Bustos - Ruta 5.
 II-. TERMINAL DE BUSES UBICADO EN JANUARIO ESPINOSA Nº 848
 1-. Servicios de locomoción colectiva provenientes de Colbún e intermedios.
-Acceso: Ruta L 35 - Arturo Prat - Maipú - Januario Espinosa - Carmen - Januario Espinosa - Terminal.
+Acceso: Ruta L 35 - Arturo Prat - Maipú - Januario Espinosa - Terminal.
 Salida: Terminal - Januario Espinosa - Avda. Presidente Ibáñez - Arturo Prat - Ruta L 35.
 2-. Servicios de locomoción colectiva provenientes de Yerbas Buenas e intermedios.
 Acceso: Ruta L 25 - Januario Espinosa - Terminal.
