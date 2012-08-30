@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Sociedad Odontológica de Chile Antofagasta", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 23 de julio de 2010 y 24 de febrero de 2011, otorgadas ante la Notario Público de Antofagasta, doña Estela Velásquez Miranda, suplente del titular, don Edmundo Dagoberto Devia Osorio.
