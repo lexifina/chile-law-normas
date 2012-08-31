@@ -1,0 +1,8 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Celular, cuyo actual titular es la empresa Claro Chile S.A., RUT Nº96.799.250-K, con domicilio en Av. Del Cóndor Nº820, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para cambiar los plazos de inicio de obras, término de obras e inicio de servicio de cuarenta y cuatro (44) estaciones base, según se indica a continuación:
+.
+Las ubicaciones y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad a los decretos señalados precedentemente, todos del Ministerio de Transportes y Telecomunicaciones.
+2. Los plazos máximos se indican a continuación:
+.
+3. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
