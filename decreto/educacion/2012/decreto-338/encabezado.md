@@ -1,0 +1,7 @@
+ENCASILLA Y TRASPASA PERSONAL ENTRE EL MINISTERIO DE EDUCACIÓN Y LA SUPERINTENDENCIA DE EDUCACIÓN
+Núm. 338.- Santiago, 6 de agosto de 2012.- Considerando:
+Que la ley Nº 20.529, en su artículo sexto transitorio, inciso final y en su parte pertinente, prescribe: "La individualización del personal traspasado se realizará a través de decretos expedidos bajo la fórmula "Por orden del Presidente de la República" por intermedio del Ministerio de Educación".
+Que, el artículo 6º del decreto con fuerza de ley Nº 4, de 2012, del Ministerio de Educación, que fija la planta de personal de la Superintendencia de Educación y regula materias señaladas en los artículos tercero, quinto y sexto transitorios de la ley Nº 20.529, dispone el traspaso desde el Ministerio de Educación a la Superintendencia de Educación de los funcionarios que tienen la calidad jurídica de planta o a contrata y pertenecen a los estamentos que en dicho articulado se indica, por desempeñar funciones que, en virtud de la citada ley, pasarán a ser desempeñadas íntegramente por la Superintendencia de Educación.
+Que dado lo anterior, se hace necesario individualizar el personal del Ministerio de Educación que será encasillado y traspasado en calidad de planta y/o contrata a la Superintendencia de Educación; y
+Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución de la República de Chile; en los artículos tercero transitorio y sexto transitorio de la ley Nº 20.529; y en el decreto con fuerza de ley N° 4, de 2012, del Ministerio de Educación, dicto el siguiente
+Decreto:
