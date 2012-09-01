@@ -1,6 +1,6 @@
 # Resolución 4783 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: ORDENA EXPROPIACIONES DE LOTES QUE INDICA; NOTIFICACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1042854&idVersion=2012-08-16>
-- Date: 2012-08-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de agosto de 2012 (2012-08-16); publicada en el Diario Oficial el 16 de agosto de 2012, promulgada el 10 de agosto de 2012)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1042854&idVersion=2012-09-01>
+- Date: 2012-09-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de septiembre de 2012 (2012-09-01))
 - Text layer: html
 - Units: full text (no article headings found)
