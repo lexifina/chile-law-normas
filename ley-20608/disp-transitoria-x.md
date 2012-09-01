@@ -1,0 +1,1 @@
+Artículo transitorio.- Las Cajas de Compensación de Asignación Familiar dispondrán de un plazo de 6 meses, a contar de la entrada en vigencia de la presente ley, para realizar las adecuaciones normativas que puedan requerir sus estatutos particulares para darle aplicación.".
