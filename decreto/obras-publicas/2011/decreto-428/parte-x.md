@@ -1,0 +1,6 @@
+1. Modifícase, a contar de la fecha del presente decreto, el trazado y denominación del Camino Nacional Ruta 45, "Cruce Ruta 5 (Socos) - Ovalle", rectificando su continuidad en el tramo final, el cual en adelante no comprenderá la denominada Cuesta La Chimba e incorporará el sector conocido como Variante La Chimba, manteniendo así la conectividad a la ciudad de Ovalle, capital de la provincia de Limarí, quedando el Camino Nacional Ruta 45 como se indica a continuación:
+- Ruta 45: Cruce Ruta 5 (Socos) - Ovalle (Variante La Chimba).
+2. Asígnase el Rol D-529 al antiguo tramo final de la Ruta 45, comprendido entre el km. 26.76 y el km. 32.00, correspondiente al sector Cuesta La Chimba, quedando el camino de la siguiente manera:
+- D-529: Cruce Ruta 45 - Cuesta La Chimba - Cruce Ruta 45 (Ovalle).
+3. Modifíquese el topónimo de inicio del camino D-605, denominado Cruce Ruta 45 (Ovalle) - Punitaqui - Cruce D-55 (Combarbalá), dejándose sin efecto su inicio en el sector de Ovalle, siendo su actual topónimo de inicio el sector denominado "El Reloj", correspondiente al cruce entre el sector conocido como Variante La Chimba de la Ruta 45 y el actual camino D-605, quedando el camino de la siguiente manera:
+- D-605: Cruce Ruta 45 (El Reloj) - Punitaqui - Cruce D-55 (Combarbalá).
