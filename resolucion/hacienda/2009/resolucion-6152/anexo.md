@@ -14,7 +14,7 @@ Herramienta online que se encuentra en la página Web del Servicio, que permite 
 4. SISTEMA SIROTE
 Herramienta informática interna del Servicio de Aduanas, que cumple con el objetivo, entre otros, de llevar un control de flujo de las operaciones amparadas por MIC/DTA.
 5. Leasing
-Contrato entre un arrendatario y un arrendador, en el cual el primero cede los derechos de uso de un bien al segundo, el cual le paga una cuota por su utilización, teniendo derecho de compra a la adquisición del elemento al finalizar el plazo convenido de uso.
+ELIMINADO.
 II DISPOSICIONES GENERALES
 El sistema de transmisión electrónica de los manifiestos de carga por vía terrestre, permite que el usuario autorizado envíe al Servicio Nacional de Aduanas los manifiestos, mediante diversos mensajes ya sea de registro, modificación, y/o anulación. El Servicio valida la información contenida en los mensajes y procede a responder al usuario la aceptación o rechazo del manifiesto, según corresponda.
 Para esta transmisión electrónica, el usuario de Aduanas deberá hacer uso del sistema MIC-WEB, digitando el documento en la misma interfaz del sistema o cargando el documento previamente digitado en sus sistemas, al sistema online. Luego envía al Servicio Nacional de Aduanas, mediante una orden de envío en el mismo sistema MIC-WEB, el respectivo documento.
@@ -405,7 +405,8 @@ Margen: Superior 10 mm. Izquierdo 20 mm.
 2) Los campos que no corresponda llenar serán inutilizados mediante "xxx" o bien con línea horizontal o diagonal.
 3) Cuando se utilice papel químico el sector reservado a la aduana del País de Partida, del País de Tránsito y del País de Destino, será impreso en forma separada, identificándoselo con el número del MIC/DTA (Campo 4).
 4) En todo caso, al utilizarse el sistema MIC-WEB para la confección de los formularios, estos se generarán en formato pdf el cual permitirá su impresión en papel blanco común y corriente con tamaño y especificaciones relativas a los márgenes variable dependiendo de la configuración del usuario. Estos formularios serán perfectamente válidos para Aduana siempre y cuando se guarde la debida preocupación de asemejarse lo más posible a lo señalado en el punto 1 anterior y que la información contenida en dichos documentos sea legible. Además, si los formularios de los MIC/DTA son obtenidos desde este sistema Web, no será necesario cumplir con lo especificado en el punto 2 anterior.
-VER DIARIO OFICIAL DE 28.09.2009, PÁGINA 10.
+ANVERSO MIC/DTA
+REVERSO MIC/DTA
 ANEXO 2
 Instrucciones de llenado del MIC/DTA por la empresa transportista o surepresentante legal en el país, en el sistema MIC WEB
 Al utilizar la aplicación MIC-WEB se debe tener en cuenta que los campos que aparecen con * en la pantalla de digitación son campos obligatorios, el resto es opcional.
