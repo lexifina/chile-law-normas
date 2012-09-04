@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Círculo del Personal de Fuerzas Especiales en Retiro de la Defensa Nacional", también denominado "CIRFER", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 3 de mayo de 2011 y 3 de julio de 2012, otorgadas ante la Notario Público de Santiago, doña Elena Torres Seguel.
