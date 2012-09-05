@@ -16,6 +16,37 @@ Deléganse específicamente en los Jefes de las Unidades que se indican las sigu
 Departamento Secretaría General
 1) Actuar como ministro de fe de la Institución, otorgando las certificaciones que fuere menester, en calidad de autoridad aeronáutica.
 2) Dictar Órdenes del Día, indicando al personal que integrará el turno semanal en la Región Metropolitana, para situaciones de emergencia, a proposición del Departamento respectivo.
+3) Adquirir, ejecutar actos y celebrar contratos en
+los términos previstos en la letra v) de la ley Nº
+16.752, hasta 400 UTM y dictar las resoluciones que
+aprueben dichos contratos, entendiéndose incluida
+en esta facultad todo el proceso de propuesta
+pública, privada o trato directo, según
+correspondiere; dictar las resoluciones que
+justifiquen la necesidad de recurrir a uno u otro
+sistema de contratación y la adjudicación de los
+respectivos contratos".
+4) Ejecutar los actos y celebrar los contratos que se
+requieran para la conservación, reparación y
+mantención de los bienes fiscales muebles e
+inmuebles; aseo; jardines y otros servicios
+auxiliares y dictar las resoluciones que aprueben
+dichos contratos, hasta 500 UTM, entendiéndose
+incluida en esta facultad todo el proceso de
+propuesta pública, privada o trato directo, según
+correspondiere; dictar las resoluciones que
+justifiquen la necesidad de recurrir a uno y otro
+sistema de contratación y la adjudicación de los
+respectivos contratos.
+5) Celebrar contratos de obra pública, entendiéndose
+incluido en esta facultad todo el proceso de
+propuesta pública, privada o trato directo, según
+correspondiere, y la adjudicación del contrato,
+hasta 200 UTM.
+6) Responder las solicitudes de información y dictar
+los demás actos administrativos durante el
+procedimiento de acceso a la información,
+establecido por la ley Nº 20.285
 Subdepartamento Museo Nacional Aeronáutico y del Espacio
 1) Adquirir, ejecutar actos y celebrar contratos en los términos previstos en la letra v) del artículo 3 de la ley Nº 16.752 hasta 400 UTM y dictar resoluciones aprobando dichos contratos.
 2) Ejecutar los actos y celebrar los contratos que se requieran para conservación, reparación y mantención de los bienes fiscales muebles e inmuebles; aseo; jardines y otros servicios auxiliares y dictar resoluciones aprobando dichos contratos hasta 200 UTM.
@@ -114,9 +145,9 @@ Dirección Meteorológica de Chile
 5) Ejecutar los actos y celebrar convenios o contratos por prestación de servicios meteorológicos hasta 2.000 UTM, como asimismo firmar las resoluciones aprobando dichos convenios.
 6) Celebrar convenios para el intercambio de datos meteorológicos con entidades públicas y privadas, para la operación de estaciones de observadores cooperativos, para el desarrollo de investigaciones con entidades universitarias y de colaboración científica con universidades y otras entidades de investigación.
 Departamento Recursos Humanos
-1) Administrar los recursos del Fondo de Salud DGAC. (art. 37 de la ley Nº 16.752).
+1) SUPRIMIDO.
 2) Ordenar la instrucción de Investigaciones Sumarias Administrativas, para verificar la ocurrencia de accidentes en acto de servicio, por lesiones leves de los funcionarios de la Región Metropolitana, con excepción de la Zona Aeroportuaria Central, y dictar las resoluciones correspondientes tendientes a afinar el procedimiento.
-3) Establecer, mediante resolución fundada, la participación en cursos nacionales e internacionales de los funcionarios del Servicio y comprometer mediante el mismo documento, cuando corresponda, los fondos necesarios para solventar las diferentes acciones de capacitación.
+3) SUPRIMIDO.
 4) Conceder feriado legal y permiso hasta por seis días con goce de remuneraciones y autorizar las licencias médicas de los Directores grado 2) de la Planta Directiva del Servicio.
 5) Disponer comisiones de servicio y cometidos funcionarios dentro del territorio nacional, con derecho al pago de viáticos, a cualquier funcionario del servicio que sea necesario para el cumplimiento de sus fines.
 6) Designar a los funcionarios que intervendrán en el proceso de calificaciones en calidad de jefe directo y precalificador, en conformidad al decreto supremo Nº 108 del 5 de julio de 2004 del Ministerio de Defensa Nacional.
@@ -129,6 +160,14 @@ c) Otorguen licencia maternal y de reconocimiento de estado civil y cargas famil
 d) Autoricen licencias médicas del personal.
 2) Celebrar contratos de trabajo del personal auxiliar o de servicios menores, conforme a las disposiciones del Código del Trabajo, quedando expresamente facultado para convenir y establecer niveles de remuneraciones, como asimismo, poner término a dichos contratos y suscribir los respectivos finiquitos.
 3) Disponer el reembolso de pasajes y fletes en los términos previstos por el artículo 32 del Reglamento de Pasajes y Fletes de las Fuerzas Armadas.
+4) Administrar los recursos del Fondo de Salud, creado
+por el artículo 37 de la ley Nº 16.752.
+5) Establecer mediante resolución fundada la
+participación en cursos nacionales e
+internacionales de los funcionarios del Servicio y
+comprometer mediante el mismo documento, cuando
+corresponda, los fondos necesarios para solventar
+las diferentes acciones de capacitación
 Escuela Técnica Aeronáutica
 1) Autorizar licencias médicas al personal de su dependencia.
 2) Otorgar los títulos, diplomas y certificados que deban entregarse por estudios formales que se realicen en la Escuela Técnica Aeronáutica o descentralizadamente dirigidos por dicho instituto.
