@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JAIME ALEX SUÁREZ PARRA AL CARGO DE SEREMI DEL TRABAJO Y PREVISIÓN SOCIAL DE LA VII REGIÓN
+Núm. 27.- Santiago, 30 de mayo de 2012.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República de Chile; en los artículos 146 y siguientes del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, aprobatoria del Estatuto Administrativo; el decreto supremo Nº 52, de 2010, del Ministerio del Trabajo y Previsión Social , que nombra al Secretario Regional Ministerial del Trabajo y Previsión Social en la VII Región, y la renuncia voluntaria presentada por don Jaime Alex Suárez Parra,
+Decreto:
