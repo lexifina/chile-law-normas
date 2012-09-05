@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 2 de mayo de 2012, la renuncia voluntaria presentada por don Jaime Alex Suárez Parra, cédula de identidad Nº 8.295.144-K, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la VII Región, grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que don Jaime Alex Suárez Parra no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
