@@ -894,8 +894,8 @@ URBANA DE LA
 CIUDAD DE
 SANTIAGO Area delimitada por el
 costado oeste del Cerro
-San Urbana de la Cristóbal
-hasta calle Schlack;
+San Cristóbal hasta
+calle Schlack;
 Avda. Perú; calle
 Dominica; calle Pío Nono;
 Avda. Vicuña Mackenna;
