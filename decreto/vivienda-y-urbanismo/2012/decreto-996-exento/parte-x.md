@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012, en la Región de Los Lagos para la adquisición de los siguientes terrenos: Parte de la Reserva de 47 has "Los Zanjones"; Lote 1B "Pisa Traiguén 1"; Parte del Lote de 2,37 has "Pisa Traiguén 2", todos de la comuna de Osorno y Lote Reserva Propietario B-05, B-06 y B-07 "Socovesa", comuna de Puerto Montt, para la construcción en ellos de conjuntos habitacionales y/o formación de áreas verdes.
+Superficie total aproximada inmuebles a expropiar: 110.844,03 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Osorno y de la provincia de Llanquihue, si lo hubiere.
