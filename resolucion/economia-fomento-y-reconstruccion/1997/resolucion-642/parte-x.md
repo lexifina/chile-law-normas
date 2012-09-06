@@ -1,1 +1,0 @@
-Por Resolución Nº 642, de 7 de mayo de 1997, de esta Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción; modifícase el numeral 1º de la Resolución Nº 1.541, de 1995, de esta Subsecretaría, que autorizó a Pesquera Santo Tomás S.A., hoy PESQUERA BIO BIO S.A., para continuar desarrollando actividades pesqueras con la nave "Pehuenco".
