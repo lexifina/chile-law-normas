@@ -1,1 +1,0 @@
-Por resolución exenta Nº 4.391, de 30 de diciembre de 2009, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para ampliar actividades pesqueras extractivas con la nave "Duqueco", en el área marítima de la III y IV Regiones, por fuera del área de reserva artesanal, con red de cerco, sobre el recurso hidrobiológico Merluza de cola Macruronus magellanicus.
