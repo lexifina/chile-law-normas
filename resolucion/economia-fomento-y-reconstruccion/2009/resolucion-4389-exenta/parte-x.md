@@ -1,1 +1,0 @@
-Por resolución exenta Nº 4.389, de 30 de diciembre de 2009, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para ampliar actividades pesqueras extractivas con la nave "Gardar", en el área marítima de la III Región, por fuera del área de reserva artesanal, con cerco, sobre el recurso Merluza de cola.
