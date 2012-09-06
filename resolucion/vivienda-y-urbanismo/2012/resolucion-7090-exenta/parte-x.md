@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 1.770 (V. y U.), de 2012 , y sus modificaciones, en el sentido de sustituir el cuadro inserto en el Resuelvo 2. por el siguiente:
+2. Reemplázase en la nómina de seleccionados código de grupo Nº 49357, de la comuna de Mariquina, de la Región de Los Ríos, lo siguiente: el monto de subsidio asignado a los 32 beneficiarios de 50 Unidades de Fomento por 55 Unidades de Fomento.
+3. Impútese la diferencia de 160 Unidades de Fomento asignados en el punto 1 de esta resolución, a los recursos autorizados para la Región de Los Ríos para el Programa de Protección del Patrimonio Familiar, del año 2012.
