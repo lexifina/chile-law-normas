@@ -1,1 +1,0 @@
-Por resolución exenta Nº 381, de 20 de enero de 2010, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para ampliar actividades pesqueras extractivas con la nave en construcción "Bec 2181/06", en el área marítima de la III Región, por fuera del área de reserva artesanal, con red de cerco, el recurso hidrobiológico Merluza de cola.
