@@ -1,0 +1,4 @@
+1º.- Modifícase la resolución exenta Nº 843 , de este Ministerio, de 1995, y sus modificaciones, en el sentido de incorporar el siguiente sector, de la comuna de La Florida que se señala, a las zonas de renovación urbana determinadas para la Región Metropolitana:
+El polígono para la nueva zona de renovación urbana de la comuna de La Florida queda delimitado por los siguientes puntos y tramos:
+2º.- La Secretaría Ministerial Metropolitana de Vivienda y Urbanismo pondrá a disposición del Serviu respectivo un plano en que se grafique la zona de renovación urbana determinada en la presente resolución, para que la misma pueda ser consultada por los interesados.
+3°.- La zona de renovación urbana que se determina en la presente resolución regirá a partir de la fecha de publicación de esta resolución en el Diario Oficial.
