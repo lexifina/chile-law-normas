@@ -1,2 +1,0 @@
-Por resolución Nº 2.365 de 8 de octubre de 2003 de esta Subsecretaría, modifícase el numeral 1.- de las resoluciones Nº1.928 de 1995, Nº 1.839 de 2000 y Nº 1.213 de 2001, y el numeral 2.- de las resoluciones Nº 441 de 1997 y Nº 1.371 de 2002, todas de esta Subsecretaría, y que autorizaron a PESQUERA BIO BIO S.A., para desarrollar actividades pesqueras con la nave "Duqueco", en el sentido de incorporar en ésta la siguiente característica náutica:
-Manga: 10,00 m.
