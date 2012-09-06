@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.981, de 21 de agosto de 2003, de esta Subsecretaría, modifícase el numeral 1º de las resoluciones Nº 1.541 de 1995 y Nº 391 de 2001, y el numeral 2º de la resolución Nº 643 de 1997, todas de esta Subsecretaría, que autorizaron a PESQUERA BIO BIO S.A. para realizar actividades pesqueras extractivas con la nave "Pehuenco", en el sentido de incorporar la siguiente característica náutica de ésta:
-Manga 12,00 m
