@@ -1,3 +1,0 @@
-Artículo transitorio: Las Plantas de GNL que se encuentren en etapa de diseño o construcción a la fecha de entrada en vigencia del presente Reglamento, deberán cumplir con lo indicado en el Artículo 11, en lo que sea aplicable, y las disposiciones del Título VI, VII, VIII, IX y X del presente Reglamento.
-Las modificaciones, renovaciones o ampliaciones deberán cumplir con todas las disposiciones del presente Reglamento.
-Las actividades de inspección periódicas señaladas en el inciso segundo del Artículo 17 del presente Reglamento serán exigibles a partir del segundo año después de la puesta en servicio de la Planta de GNL.
