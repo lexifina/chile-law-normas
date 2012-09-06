@@ -1,1 +1,0 @@
-Por resolución exenta Nº 4.387, de 30 de diciembre de 2009, de esta Subsecretaría, autorízase a PESQUERA BÍO BÍO S.A. para ampliar actividades pesqueras extractivas con la nave "Pehuenco", en el área marítima de las III y IV Regiones, por fuera del área de reserva artesanal, con cerco, sobre el recurso Merluza de cola.
