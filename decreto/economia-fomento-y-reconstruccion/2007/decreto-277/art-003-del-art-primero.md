@@ -1,2 +1,0 @@
-ARTÍCULO 3º. La Superintendencia de Electricidad y Combustibles, en adelante la Superintendencia, será la encargada de fiscalizar y supervigilar el cumplimiento del presente Reglamento.
-La Superintendencia podrá solicitar un informe de auditoría técnica independiente a los propietarios u operadores de las Plantas de GNL, cuyas instalaciones o actividades puedan comprometer la seguridad de las personas o cosas, ya sea por su diseño, construcción, ubicación, mantenimiento, inspección, o condición.
