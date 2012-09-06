@@ -1,2 +1,0 @@
-Por resolución exenta Nº 1.978, de 21 de agosto de 2003, de esta Subsecretaría, modifícase el numeral 1º de las resoluciones Nº 1.928 de 1995 y Nº 1.213 de 2001, y el numeral 2º de la resolución Nº 441 de 1997, todas de esta Subsecretaría, que autorizaron a PESQUERA BIO BIO S.A. para realizar actividades pesqueras extractivas con la nave "Duqueco", en el sentido de incorporar la siguiente característica náutica de ésta:
-Manga 10,00 m
