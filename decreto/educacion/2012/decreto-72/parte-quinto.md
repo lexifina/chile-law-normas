@@ -1,0 +1,1 @@
+Artículo quinto: La Beca tendrá una duración de 10 meses y podrá ser renovada para el siguiente año lectivo o académico a través de un proceso de renovación con requisitos específicos para los niveles educacionales de Enseñanza Media y Superior que se indican en el artículo siguiente.

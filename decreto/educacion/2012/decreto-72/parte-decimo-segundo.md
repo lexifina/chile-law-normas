@@ -1,0 +1,1 @@
+Artículo décimo segundo: El gasto que demande el cumplimiento del presente decreto se imputará a la asignación presupuestaria que corresponda, del presupuesto de la Junta Nacional de Auxilio Escolar y Becas.
