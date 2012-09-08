@@ -1,0 +1,3 @@
+1° Déjase sin efecto la resolución (E) N° 755, de 2012 , del Vicepresidente Ejecutivo de CORFO, que aprobó el Reglamento del Programa de Emprendimientos Locales.
+Los proyectos que se encuentren en ejecución o cuya iniciativa haya sido enviada por el Agente Operador Intermediario a Formulación previo a la publicación del presente Reglamento en el Diario Oficial, seguirán rigiéndose por los Reglamentos vigentes en dicho momento.
+Sin perjuicio de lo anterior, respecto de los Proyectos postulados y aquellos que no hubieren iniciado su ejecución, podrán solicitar regirse por este nuevo Reglamento, debiendo cumplir con todo el proceso contemplado en éste, desde la postulación.
