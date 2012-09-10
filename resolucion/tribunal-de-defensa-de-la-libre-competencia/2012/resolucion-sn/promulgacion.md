@@ -1,0 +1,1 @@
+Pronunciada por los Ministros Sr. Tomás Menchaca Olivares, Presidente, Sra. Andrea Butelmann Peisajoff, Sr. Radoslav Depolo Razmilic, Sr. Enrique Vergara Vial y Sra. María de la Luz Domper Rodríguez.- Alejandro Domic Seguich, Secretario Abogado.
