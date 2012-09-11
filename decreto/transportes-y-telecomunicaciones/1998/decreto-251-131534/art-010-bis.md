@@ -1,0 +1,2 @@
+Artículo 10º bis.- Las escuelas autorizadas para impartir el curso especial, a que hace referencia el artículo 13º número 5 de la Ley de Tránsito deberán tener acceso a un Simulador de Inmersión Total que cumpla con las características y especificaciones técnicas establecidas en el respectivo reglamento.
+Los simuladores podrán ser de propiedad de la escuela, arrendados o adquiridos a través de leasing o tomados en comodato.
