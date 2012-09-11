@@ -1,0 +1,1 @@
+Artículo transitorio: El requisito establecido en la letra e) Nº3 que se agrega al Artículo 17º, será exigible a contar del 1 de agosto de 2014. Antes de esa fecha los instructores de conducción en simulador deberán acreditar su formación como instructor con la aprobación de un curso impartido por el fabricante, importador o sus representantes.
