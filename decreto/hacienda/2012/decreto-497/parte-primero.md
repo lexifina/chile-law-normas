@@ -1,0 +1,1 @@
+Artículo primero: Sustitúyase en el numeral 1, la expresión: "hasta por la suma de US$50.000.000.- (Cincuenta millones de dólares de los Estados Unidos de América)" por la siguiente: "hasta por la suma de US$23.500.000.- (Veintitrés millones quinientos mil dólares de los Estados Unidos de América)".
