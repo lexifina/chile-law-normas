@@ -1,0 +1,1 @@
+Artículo final.- Las Direcciones Regionales de la Superintendencia y las Oficinas Macrozonas Regionales de la Agencia, entrarán en operaciones en la fecha establecida en los decretos con fuerza de ley Nos 3 y 4, ambos del año 2012 y del Ministerio de Educación.
