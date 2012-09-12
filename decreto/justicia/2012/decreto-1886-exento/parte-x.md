@@ -1,0 +1,2 @@
+1. Concédese personalidad jurídica a la entidad denominada "Fundación Cottolengo Don Orione", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de marzo de 2011 y 9 de enero de 2012, otorgadas ante los Notarios Públicos de Santiago, doña Verónica Torrealba Costabal, suplente del titular, don Iván Torrealba Acevedo, la primera, y don Iván Torrealba Acevedo, la segunda.
