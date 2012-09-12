@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y los Estados Unidos Mexicanos sobre Cooperación, Asistencia Administrativa Mutua e Intercambio de Información en Asuntos Aduaneros, suscrito en Ciudad de México el 8 de julio de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
