@@ -1,0 +1,7 @@
+1.- Ordénase a doña Hortensia de las Mercedes Monti Rodríguez, cédula de identidad N° 3.154.887-K, actual propietaria del inmueble ubicado en Gaspar de Espinoza N° 4344 de la comuna de San Joaquín, ejecutar las siguientes reparaciones en dicha propiedad:
+. Construir cierre perimetral de 2,00 metros de alto y 50% de transparencia, conforme a la Ley de Urbanismo y Construcciones, su ordenanza respectiva y al Plan Regulador Comunal de San Joaquín.
+. Mantener la higiene de la propiedad, retirar los escombros y basuras acumuladas.
+2.- Notifíquese el presente decreto a doña Hortensia de las Mercedes Monti Rodríguez, mediante su publicación en el Diario Oficial de conformidad al inciso 3° del artículo 45 de la Ley 19.880, remitiéndose copia de la solicitud de publicación en el Diario Oficial a Dirección Jurídica dentro de las 48 horas siguientes de realizado tal requerimiento.
+3.- Fíjase el plazo para ejecutar los cierres y lo ordenado por este decreto, en 45 días corridos, comenzando a regir desde la fecha de notificación del mismo.
+4.- Déjese presente que de no darse cumplimiento a lo ordenado en el punto N° 1, se procederá a la declaración de propiedad abandonada del inmueble.
+5.- Encárguese a Dirección de Obras Municipales la certificación de cumplimiento o incumplimiento del presente decreto dentro del plazo señalado en el punto N° 3, remitiéndose copia del acta a Dirección Jurídica a más tardar dentro de 48 horas.
