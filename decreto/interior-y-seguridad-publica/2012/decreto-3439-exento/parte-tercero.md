@@ -1,0 +1,1 @@
+Artículo Tercero: Facúltese a las personas y entidades particulares para izar durante dicho tiempo, el Pabellón Nacional, en igual forma y oportunidad, en todos los edificios, residencias o establecimientos de carácter privado.
