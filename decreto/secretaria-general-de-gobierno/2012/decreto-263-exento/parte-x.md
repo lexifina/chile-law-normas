@@ -1,0 +1,2 @@
+1.- Desígnase, exclusivamente por el período comprendido entre el 13 y el 20 de febrero de 2012, al Sr. Rodrigo Sandoval Terán, Director Regional de INJUV del Biobío, para que cumpla las funciones de subrogante en el cargo de Seremi de Gobierno de dicha Región.
+2.- En todo lo no modificado por el presente acto administrativo, se mantiene vigente lo dispuesto en el decreto exento Nº 46, de 27 de enero de 2011, referido.
