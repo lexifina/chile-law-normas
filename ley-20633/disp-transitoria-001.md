@@ -1,0 +1,1 @@
+Artículo primero.- Durante la primera semana desde la publicación de esta ley, se darán por cumplidas las vigencias mínimas exigidas por los incisos quinto y octavo del artículo 2° de la ley N° 20.493.
