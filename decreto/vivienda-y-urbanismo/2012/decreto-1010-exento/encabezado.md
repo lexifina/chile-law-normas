@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL MAULE PARA LA EJECUCIÓN DEL PROYECTO "ACCESO CONJUNTO HABITACIONAL QUINTA GAETE, DENTRO DEL PLAN "CHILE UNIDO RECONSTRUYE MEJOR", COMUNA DE CONSTITUCIÓN, REGIÓN DEL MAULE
+Santiago, 7 de septiembre de 2012.- Hoy se decreto lo que sigue:
+Núm. 1.010 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio ord. Nº 972, de 14 de junio de 2012, de la Secretaria Regional Ministerial de Vivienda y Urbanismo Región del Maule, que contiene Informe Técnico de 11 de junio de 2012, del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu Región del Maule, por el cual se informa favorablemente el plan de expropiaciones materia del presente decreto; y el oficio ord. Nº 3.394, de 4 de julio de 2012, corregido por el ord. Nº 4.215, de 8 de agosto de 2012, ambos de la Directora Serviu Región del Maule,
+Decreto:
