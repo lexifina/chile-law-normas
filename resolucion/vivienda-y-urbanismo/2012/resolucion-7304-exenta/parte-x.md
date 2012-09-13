@@ -1,0 +1,2 @@
+1. Exímase a los siguientes integrantes del "Comité Línea Férrea", de la comuna de Penco, de lo dispuesto en el artículo 9 del DS Nº 49 (V. y U.), de 2011, relativo a la obligación de haber enterado un ahorro mínimo de 10 Unidades de Fomento para poder postular:
+2. Establécese que de la nómina inserta en el Resuelvo 1. las siguientes personas deberán completar el ahorro mínimo de 10 Unidades de Fomento con fecha 7 de septiembre de 2012 como requisito previo para participar en el concurso llamado mediante resolución del Visto b).
