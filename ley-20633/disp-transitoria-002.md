@@ -1,0 +1,1 @@
+Artículo segundo.- El artículo 2° de esta ley entrará en vigencia sesenta días después de publicado el decreto a que se refiere el nuevo inciso sexto, que intercala dicho artículo en el artículo 1° de la ley N° 18.502, el cual deberá dictarse dentro de los ciento ochenta días siguientes a la publicación de esta ley.".
