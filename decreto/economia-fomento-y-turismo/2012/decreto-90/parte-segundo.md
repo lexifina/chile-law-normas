@@ -1,0 +1,1 @@
+Artículo segundo: Dejáse constancia que esta designación corresponde a la primera renovación del nombramiento que contiene el decreto supremo Nº 205, de 27 de julio de 2009, del Ministerio de Economía, Fomento y Turismo.
