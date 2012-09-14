@@ -1,0 +1,1 @@
+4.- La Secretaria de Planificación Comunal y la Dirección de Obras Municipales, deberán tomar todas las providencias necesarias para resguardar el fiel cumplimiento de lo aprobado en este instrumento.
