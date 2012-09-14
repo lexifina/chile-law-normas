@@ -1,0 +1,1 @@
+Artículo tercero: Apruébese el Apéndice del presente decreto, denominado "Manual de Señalización de Tránsito" y sus Anexos, el que deberá publicarse en la página web del Ministerio de Transportes y Telecomunicaciones: www.mtt.gob.cl.
