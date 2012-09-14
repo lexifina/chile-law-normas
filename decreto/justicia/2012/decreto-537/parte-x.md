@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación Mutual de Funcionarios de la Escuela América de Arica" concedida por decreto Nº 367, de 13 de abril de 1989, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Corporación Mutual de Funcionarios de la Escuela América de Arica" al Hogar de Ancianos de Arica, según lo dispuesto en el artículo 52 de los estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia de la Región de Arica y Parinacota, y al Gobernador Provincial respectivo, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
