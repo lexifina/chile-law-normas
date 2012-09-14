@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL BIOBÍO PARA LOS AÑOS 2012 Y SIGUIENTES PARA LA ADQUISICIÓN DE TERRENOS DESTINADOS A DAR SOLUCIÓN HABITACIONAL A 300 FAMILIAS DE ORIGEN MAPUCHE DE LA COMUNA DE TIRÚA
+Santiago, 11 de septiembre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.021 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Ord. Nº 1.640, de 10 de julio de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo VIII Región, que contiene el informe técnico del Departamento de Desarrollo Urbano e Infraestructura de dicha Seremi, por el cual se informa favorablemente el plan de expropiaciones, materia del presente decreto; y el oficio Nº 11.570, de 12 de julio de 2012, del Director Serviu Región del Biobío,
+Decreto:
