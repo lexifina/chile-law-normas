@@ -1,0 +1,4 @@
+APRUEBA MODIFICACIONES AL REGLAMENTO DEL SERVICIO DE BIENESTAR DEL INSTITUTO NACIONAL DE DEPORTES, APROBADO MEDIANTE DECRETO Nº 83 EXENTO, DE 2011
+Núm. 78 exento.- Santiago, 10 de agosto de 2012.- Visto: Lo dispuesto en el artículo 134 de la ley Nº 11.764; artículo 24 de la ley Nº 16.395; artículo único de la ley Nº 17.538; en el DS Nº 28, de 1994, y en el decreto exento Nº 83, de 2011, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Considerando: La necesidad de modificar el Reglamento del Servicio de Bienestar del Instituto Nacional de Deportes de Chile, aprobado por decreto exento Nº 83, de fecha 25 de julio de 2012, del Ministerio del Trabajo y Previsión Social.
+Decreto:
