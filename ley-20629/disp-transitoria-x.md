@@ -1,0 +1,1 @@
+Artículo transitorio.- Se entenderá cumplida la obligación del empleador de otorgar descanso durante el día 19 de septiembre conforme al artículo único de esta ley, en aquellas empresas que, a la fecha de publicación del presente cuerpo legal, ya hubiesen pactado individual o colectivamente otorgar descanso en dicho día.".
