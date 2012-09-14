@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Club Deportivo Santa Marta, de La Florida", concedida por decreto Nº 712, de 12 de septiembre de 1984, del Ministerio de Justicia .
+2.- Pasen los bienes del "Club Deportivo Santa Marta, de La Florida" a la "Asociación Nacional de Fútbol Amateur de Chile, ANFA", según lo dispuesto en el artículo cuadragésimo quinto de los estatutos sociales.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
