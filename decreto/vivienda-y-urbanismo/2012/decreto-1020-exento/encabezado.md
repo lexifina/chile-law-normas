@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE VALPARAÍSO DE PARTE DEL LOTE D-1, UBICADO EN SECTOR BELLOTO SUR DE LA COMUNA DE QUILPUÉ, DESTINADO AL PROYECTO DE CIERRE DEL CAMPAMENTO EL ALBA
+Santiago, 11 de septiembre de 2012.- Hoy se decreto lo que sigue:
+Núm. 1.020 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio ord. Nº 1.542, de 19 de julio de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, que adjunta el Certificado Nº 006, que contiene el Informe de Impacto Urbano del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu Región de Valparaíso, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto; y el oficio ord. Nº 6.580, de 6 de agosto de 2012, de la Directora Serviu Región de Valparaíso,
+Decreto:
