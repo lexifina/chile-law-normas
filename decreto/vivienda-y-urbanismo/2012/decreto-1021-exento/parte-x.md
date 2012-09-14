@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012 y siguientes en la Región del Biobío, para la adquisición de los inmuebles ubicados en el sector Dunas Nortes de Tirúa, Parcela 1, Rol de Avalúo Nº 162-16 y Sector Dunas Nortes de Tirúa, Parcela Nº 2, Rol de avalúo Nº 162.17, ambos de la comuna de Tirúa, provincia de Arauco, para ser destinados a la ejecución de proyectos habitacionales para 300 familias de origen mapuche de la comuna ya referida, en la citada región.
+Superficie total aproximada de inmuebles a expropiar: 80.000 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Arauco, si lo hubiere.
