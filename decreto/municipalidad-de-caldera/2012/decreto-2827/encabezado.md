@@ -1,0 +1,9 @@
+APRUEBA PLANO SECCIONAL Y ENMIENDAS AL PLAN REGULADOR COMUNAL
+Núm. 2.827.- Caldera, 16 de agosto de 2012.- Vistos: Acta de acuerdo Nºs. 1162 y 1171 hasta 1227, que define uno a uno los casos consultados que fueron aprobados mediante acta de acuerdo Nº 769 de fecha 2011 que aprueba la rectificación de una lista de casos consultados por la comunidad y propuestos por la Secretaria de Planificación Comunal y Dirección de Obras; decreto fuerza ley N° 458/75, que aprueba la Ley General de Urbanismo y Construcción y la Ordenanza General de Urbanismo y Construcción; decreto Nº 225 de fecha 9 de febrero de 2010, que aprueba la actualización del Plan Regulador Comunal; la publicación en el Diario Oficial de fecha sábado 13 de febrero de 2010, en relación a la entrada en vigencia de la actualización del Plan Regulador Comunal de Caldera; decreto N° 1.766 del 7 de julio de 2011, que delega funciones a la Administradora Municipal; el decreto 2.630 del 25 de octubre de 2011, que establece subrogancias y las atribuciones que me otorga la Ley N° 18.695 Orgánica Constitucional de Municipalidades y sus posteriores modificaciones.
+Considerando:
+1.- Que, el propósito de los instrumentos de planificación territorial, es entregar información actualizada para el desarrollo urbano de la comuna.
+2.- Que, la Secretaria de Planificación Comunal, junto a la Dirección de Obras Municipales, hace evidente la necesidad de rectificar el instrumento.
+3.- Que, la comunidad ha solicitado la rectificación de diversos temas dentro del instrumento de planificación.
+4.- Que, bajo este precepto, se impulsa el proceso de rectificación del instrumento.
+5.- La propuesta emanada de la Secretaria de Planificación Comunal, que corresponde al conjunto de documentos necesarios para esta rectificación y actualización del instrumento de planificación territorial.
+Decreto:
