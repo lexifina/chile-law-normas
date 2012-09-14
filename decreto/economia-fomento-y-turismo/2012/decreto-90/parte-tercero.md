@@ -1,0 +1,1 @@
+Artículo tercero: Establécese que por razones de buen servicio, don Maximiliano Santa Cruz Scantlebury deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
