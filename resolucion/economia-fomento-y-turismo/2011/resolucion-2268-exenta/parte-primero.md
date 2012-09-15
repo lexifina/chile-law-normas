@@ -1,1 +1,0 @@
-Artículo primero: Declárase emergencia sanitaria, en la agrupación de concesiones de salmónidos número 10, en todos sus literales, en aquellos centros que se encuentren afectados por la presencia de Caligus rogercresseyi.
