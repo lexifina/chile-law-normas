@@ -1,0 +1,1 @@
+Déjanse sin efecto las resoluciones exentas Nº 93 y Nº 1.739 , ambas de 2010, del Servicio Nacional de Pesca, publicadas en el Diario Oficial de fechas 16 de febrero de 2010 y 26 de octubre de 2010, respectivamente, en mérito de lo señalado en la parte considerativa de la presente resolución.
