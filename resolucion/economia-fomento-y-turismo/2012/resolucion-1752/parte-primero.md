@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto R.E. Nº 2.268 , citada en Vistos, que declaró emergencia sanitaria, en la agrupación de concesiones de salmónidos número 10, en aquellos centros afectados por la presencia de Caligus rogercresseyi.
