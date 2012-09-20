@@ -1,0 +1,1 @@
+Prorrógase el período de vigencia de las fórmulas tarifarias para calcular los precios máximos aplicables a los usuarios de los servicios de producción y distribución de agua potable y recolección y disposición de aguas servidas de la empresa Aguas de Las Lilas S.A. fijadas en el DS Minecon Nº 16/08, por otro período de cinco años contados a partir del 12 de julio de 2013.
