@@ -1,0 +1,10 @@
+APRUEBA LAS BASES ADMINISTRATIVAS, TÉCNICAS Y ANEXOS DEL CONCURSO PÚBLICO DENOMINADO "PLAN MAESTRO EJE BULNES" Y LLAMA A CONCURSO
+Santiago, 12 de septiembre de 2012.- Hoy se resolvió lo que sigue:
+Núm. 7.429 exenta.- Visto: Lo dispuesto en la ley Nº 16.391; el DL Nº 1.305, de 1975; la ley Nº 20.557, de Presupuestos del Sector Público para el año 2012; las Bases autorizadas por la Dipres, de conformidad con lo dispuesto en la glosa 01 del Presupuesto vigente del Ministerio de Vivienda y Urbanismo; la resolución Nº1.600, de 2008, de la Contraloría General de la República; y
+Teniendo presente:
+a. Que con motivo de la conmemoración del Bicentenario de la República de Chile, el Gobierno de S.E. el Presidente Sebastián Piñera Echenique se encuentra desarrollando el programa "Legado Bicentenario", iniciativa que incluye la generación, revitalización y consolidación de espacios públicos y edificaciones de trascendencia urbana y patrimonial para el país.
+b. Que como parte de este programa, la Presidencia de la República, en conjunto con el Ministerio de Vivienda y Urbanismo y el Ministerio de Obras Públicas, se han propuesto revitalizar el sector sur del Barrio Cívico de Santiago, especialmente el Paseo Bulnes y su área colindante.
+c. Que para lo anterior y en el marco de sus atribuciones, el Ministerio de Vivienda y Urbanismo convoca a un concurso público internacional de ideas con el fin de recibir propuestas urbanas y arquitectónicas para la conclusión, actualización y revitalización del Paseo Bulnes y su área colindante, a través de un Plan Maestro que aborde el conjunto de dichas tareas, el que se denominará "Plan Maestro Eje Bulnes".
+d. Que de conformidad con lo dispuesto en la glosa 01 del Presupuesto vigente del Ministerio de Vivienda y Urbanismo, la Dipres ha autorizado las Bases Administrativas, Técnicas y los Anexos del referido concurso.
+e. Que existe disponibilidad de fondos en el presupuesto vigente de la Subsecretaría de Vivienda y Urbanismo para llamar al concurso público denominado "Plan Maestro Eje Bulnes" a que alude la letra c) precedente, por lo que dicto la siguiente
+Resolución:
