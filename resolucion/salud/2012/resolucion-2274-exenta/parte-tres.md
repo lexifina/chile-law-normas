@@ -1,0 +1,1 @@
+Tres. El Subdepartamento de Biofarmacia y Bioequivalencia y el Subdepartamento de Inspecciones realizarán reuniones técnicas periódicas en las cuales se evaluarán estos antecedentes en forma conjunta. Los acuerdos quedarán refrendados en las actas respectivas, las cuales serán mencionadas en la resolución que autorice o rechace el estudio de equivalencia terapéutica.
