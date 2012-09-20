@@ -1,0 +1,1 @@
+Dos. El mencionado criterio técnico se aplicará para los trámites pendientes y en forma retroactiva para todas aquellas solicitudes que hubieren sido denegadas por falta de información que avale la validación del proceso productivo, previa solicitud escrita del interesado.
