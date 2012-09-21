@@ -1,0 +1,1 @@
+Exclúyase a don Andrés Guillermo Mackenna Echaurren, RUN Nº 4.815.659-2, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº 916, de 1998, del Ministerio de Justicia .
