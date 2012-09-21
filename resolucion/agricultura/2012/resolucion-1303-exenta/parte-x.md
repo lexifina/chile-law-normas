@@ -1,0 +1,2 @@
+I. Levántense las Medidas Cuarentenarias dispuestas para la Polilla del Racimo de la Vid (Lobesia botrana) y elimínese el polígono de 35 vértices, señalado en resolución exenta Nº 912 de fecha 13 de junio de 2008, que estableció Área Regulada por Polilla del Racimo de la Vid (Lobesia botrana) parcialmente en las comunas de Pencahue y de Maule.
+II.- Derógase resolución exenta Nº 912 de fecha 13 de junio de 2008 , que estableció Área Regulada por Polilla del Racimo de la Vid (Lobesia botrana), parcialmente en las comunas de Pencahue y de Maule.
