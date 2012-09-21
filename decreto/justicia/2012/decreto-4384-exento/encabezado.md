@@ -1,0 +1,4 @@
+APRUEBA REFORMAS DE ESTATUTOS A "SERVICIO DE BIENESTAR DEL MAGISTERIO Y DE LOS FUNCIONARIOS DEPENDIENTES DEL MINISTERIO DE EDUCACIÓN PÚBLICA", DE SANTIAGO
+Santiago, 6 de septiembre de 2012.- Hoy se decretó lo que sigue:
+Núm. 4.384 exento.- Vistos: Estos antecedentes, lo dispuesto en la cuarta disposición transitoria de la Ley Nº 20.500, sobre Asociaciones y Participación Ciudadana en la Gestión Pública; en la ley Nº 19.556, de 1998, que modifica la naturaleza jurídica del Servicio de Bienestar del Magisterio y deroga el artículo 47 de la ley Nº 16.617; en el decreto supremo de Justicia Nº 924, de 1981, sobre materias que serán suscritas por las autoridades que se indican con fórmula "Por orden del Presidente de la República"; en la resolución de la Contraloría General de la República Nº 1.600, de 2008; y lo informado por la Superintendencia de Seguridad Social y por el Consejo de Defensa del Estado,
+Decreto:
