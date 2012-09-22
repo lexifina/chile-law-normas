@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público Móvil de Radiocomunicaciones Especializado, a la Sociedad de Inversiones Santa Margarita Limitada, RUT Nº76.007.271-0, con domicilio en calle Bulnes Nº 720, comuna de Chillán, VIII Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria a trasladar la Estación Repetidora Cerro Punta Lavapié, en la banda UHF, para la comuna de Arauco, autorizada por decreto supremo N° 66 de 2009 , según se indica a continuación:
+La zona de servicio será el área definida por el contorno donde la intensidad de campo nominal sea igual o superior a 33,4 dB[uV/m] (47 uV/m) banda UHF, en torno a la estación repetidora.
+2. Los plazos serán los que se indican a continuación:
+3. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
