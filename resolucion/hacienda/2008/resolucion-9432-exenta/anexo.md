@@ -138,11 +138,11 @@ Servicio Nacional de Aduanas en los
 términos que establece la Resolución
 2.750 de 2008, según corresponda.
 4.2 El envío de los mensajes de los
-conocimientos de embarque se podrá
-efectuar desde que el encabezado del
-manifiesto haya sido numerado por el
-sistema de Aduanas, y a más tardar
-hasta las 48 horas siguientes al zarpe
+conocimientos de embarque se deberá
+efectuar desde que el encabezado
+del manifiesto haya sido numerado
+por el sistema y hasta el tercer
+día hábil siguiente al zarpe
 oficial de la nave.
 4.3 En los casos de carga consolidada en
 contenedores para uno o más
@@ -159,14 +159,14 @@ integran y que se haga referencia a
 él.
 Estos mensajes deberán ser
 transmitidos dentro del plazo señalado
-en el numeral anterior. En caso que no
-se pueda cumplir con este plazo debido
-a que no ha sido recibido por el
-sistema el mensaje del conocimiento de
-embarque al cual se integran, su
-transmisión se deberá efectuar dentro
-de las 24 horas siguientes al envío de
-éste.
+en el numeral anterior. En el caso
+que el mensaje del conocimiento de
+embarque al cual se integran, sea
+transmitido después del zarpe
+oficial de la nave, su transmisión
+se deberá efectuar dentro de los
+dos días hábiles siguientes al
+envío de éste.
 4.4 La carga en transbordo o tránsito
 deberá ser expresamente declarada como
 tal, señalando los puertos
@@ -200,8 +200,9 @@ b) La Lista de Contenedores Vacíos
 será transmitida electrónicamente
 mediante el mensaje de un
 conocimiento de embarque, dentro
-de las 48 horas siguientes al
-zarpe oficial de la nave.
+de los tres días hábiles
+siguientes al zarpe oficial de
+la nave.
 1 Cuando no se conozca el zarpe de la nave con la anticipación suficiente para cumplir con el plazo de presentación del encabezado del manifiesto, se deberá incorporar en el mensaje del encabezado el código de Observación 01
 6. Conformación del manifiesto
 6.1 Los mensajes de los conocimientos de
@@ -232,15 +233,16 @@ el receptor de naves de la Agencia que
 transmitió el encabezado del
 manifiesto respectivo, dentro de las
 24 horas siguientes a dicho zarpe.
-6.4 El manifiesto de carga de salida para
-cada puerto se entenderá conformado
-transcurridas 48 horas desde el zarpe
-oficial de la nave. En dicho momento,
-se le asignará al manifiesto la fecha
-de presentación oficial y el número
-provisorio otorgado al momento de la
-presentación del encabezado quedará
-como definitivo.
+6.4 El Manifiesto de Carga de Salida
+para cada puerto se entenderá
+conformado transcurridos tres
+días hábiles desde la fecha de
+zarpe oficial de la nave. En dicho
+momento, se le asignará al manifiesto
+la fecha de presentación oficial
+y el número provisorio otorgado al
+momento de la presentación del
+manifiesto quedará como definitivo.
 6.5 La conformación del manifiesto será
 comunicada por el Servicio Nacional de
 Aduanas, a través de su publicación en
