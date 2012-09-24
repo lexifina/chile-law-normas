@@ -1,0 +1,5 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULOS EN TÉRMINOS QUE SEÑALA
+Santiago, 27 de agosto de 2012.- Hoy se decretó lo que sigue:
+Núm. 3.209 exento.- Visto: El oficio ordinario N° 1.226, de 26 de julio de 2012, del señor Intendente (S) Región de Aysén; Memorando N° 144, de 22 de agosto de 2012, de Jefe División de Gobierno Interior del Ministerio del Interior y Seguridad Pública; lo dispuesto en el decreto ley N° 799, de 1974 y sus modificaciones, del Ministerio del Interior; el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; el oficio circular N° 26, de abril de 2003, de Hacienda e Interior; la resolución N° 1.600 de 2008, de la Contraloría General de la República, y
+Considerando: Que atendidas las exigencias propias de la gestión de la Intendencia Regional de Aysén y los requerimientos de movilización para la realización de las tareas propias de esa Intendencia, muchas de las cuales se desarrollan más allá del horario hábil y en días sábado en la tarde, domingo y festivos,
+Decreto:
