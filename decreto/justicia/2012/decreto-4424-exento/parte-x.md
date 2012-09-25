@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación por la Ilustración, el Laicismo y la Razón", que podrá usar también el nombre de "ILAYRA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de septiembre de 2011, 10 de mayo y 27 de julio, ambas de 2012, otorgadas ante el Notario Público de Santiago, don Pablo Alberto González Caamaño.
