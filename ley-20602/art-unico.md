@@ -1,0 +1,1 @@
+"Artículo único.- Derógase el inciso sexto del artículo primero transitorio de la ley Nº 20.422 , que Establece Normas sobre Igualdad de Oportunidades e Inclusión Social de Personas con Discapacidad.".
