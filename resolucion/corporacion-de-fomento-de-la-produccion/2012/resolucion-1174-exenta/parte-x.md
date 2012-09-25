@@ -1,0 +1,1 @@
+Déjanse sin efecto la resolución (E) Nº 1.064, de 2007, y la resolución (E) Nº 1.380, de 2009 , ambas del Gerente de Fomento de CORFO; y la resolución (E) Nº 990, de 2011 , del Gerente de Desarrollo Empresarial de CORFO.
