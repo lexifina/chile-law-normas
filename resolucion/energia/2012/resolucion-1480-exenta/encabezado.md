@@ -1,0 +1,6 @@
+APRUEBA PROTOCOLOS DE ENSAYOS PARA LA VERIFICACIÓN Y CALIBRACIÓN DE MEDIDORES DE ENERGÍA ELÉCTRICA QUE INDICA
+Núm. 1.480 exenta.- Santiago, 30 de agosto de 2012.- Visto: Lo dispuesto en la ley Nº 18.410, orgánica de esta Superintendencia, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º Que, mediante el artículo 124º del DS Nº 327/97, del Ministerio de Minería, se estableció que los medidores de energía eléctrica previo a su instalación deberán ser revisados, calibrados, sellados y certificados, por un organismo o laboratorio autorizado por la Superintendencia para tal efecto.
+2º Que, de acuerdo a lo dispuesto en el artículo 3º, Nº 14, de la ley Nº 18.410, corresponde a esta Superintendencia establecer las pruebas y ensayos que deben realizar los laboratorios o entidades de control, que acrediten que los productos eléctricos, de gas y de combustibles líquidos cumplan con las especificaciones de seguridad, eficiencia energética y/o calidad.
+Resuelvo:
