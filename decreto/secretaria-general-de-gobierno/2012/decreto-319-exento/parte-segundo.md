@@ -1,0 +1,1 @@
+Segundo: Dispónese que el vehículo indicado podrá ser conducido indistintamente por cualquier conductor autorizado por el Ministerio Secretaría General de Gobierno, debiendo éste ser guardado al término de la jornada diaria en el estacionamiento dispuesto por esta Secretaría de Estado.
