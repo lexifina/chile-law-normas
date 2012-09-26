@@ -1,0 +1,1 @@
+3º Apruébase el siguiente texto coordinado, actualizado y refundido de la resolución (A) Nº 18 de 1997, que puso en ejecución el acuerdo de Consejo Nº 1.879 de 1997, que creó y reglamentó el Comité Sistema de Empresas - SEP:
