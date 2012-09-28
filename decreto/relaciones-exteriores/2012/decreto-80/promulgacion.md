@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Teodoro Ribera Neumann, Ministro de Justicia.
+Lo que transcribo a Us. para su conocimiento.- Jaime Erpel Rademacher, Director General Administrativo (S).
