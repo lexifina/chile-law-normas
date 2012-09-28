@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado sobre Traslado de Personas Condenadas entre la República de Chile y la República del Perú, suscrito en Lima, Perú, el 25 de noviembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
