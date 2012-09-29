@@ -1,0 +1,1 @@
+Artículo Octavo.- Lo dispuesto en el artículo 16 del presente Reglamento, en relación al Consejo de la Sociedad Civil, comenzará a regir el 1º de enero de 2013. Dicho Consejo podrá ser oído en relación a las condicionantes establecidas en el presente Reglamento, todo ello de conformidad con lo dispuesto en el artículo Séptimo Transitorio de la ley.
