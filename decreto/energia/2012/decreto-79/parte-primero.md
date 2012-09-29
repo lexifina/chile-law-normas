@@ -1,0 +1,1 @@
+Primero: Fíjanse a Transelec S.A., en adelante la "Empresa Adjudicataria", los Derechos de Explotación y Ejecución de la Obra Nueva Instalación de un CER en Subestación Cardones, del Plan de Expansión del Sistema de Transmisión Troncal del SIC, establecido mediante decreto exento Nº 115, y fíjense las condiciones y términos para su ejecución y explotación.
