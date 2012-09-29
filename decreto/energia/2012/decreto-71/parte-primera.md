@@ -1,0 +1,1 @@
+Primera: Fíjanse a Transelec S.A. los Derechos de Explotación y Ejecución de la Obra Nueva Línea Subestación Seccionadora Lo Aguirre: Etapa I, del plan de expansión del Sistema de Transmisión Troncal del SIC, establecido mediante decreto exento Nº 115, y fíjense las condiciones y términos para su ejecución y explotación.
