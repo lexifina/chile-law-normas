@@ -1,0 +1,3 @@
+2.- Modifícase el artículo 4º del decreto supremo Nº 29 de 2011, del Ministerio de Planificación y sus modificaciones de la forma que sigue:
+i. Reemplázase en su inciso segundo la frase "y el 31 de diciembre de 2012" por la siguiente "de 2012 y hasta antes de la fecha que señala el inciso primero del artículo segundo transitorio de la ley Nº 20.595".
+ii. Agrégase el siguiente inciso final nuevo: "Con todo, el componente base de la bonificación y sus incrementos señalados en las letras a) y b) del artículo 8 se devengarán hasta que sus beneficiarios accedan a las transferencias monetarias establecidas en la ley Nº20.595. El incremento de la letra c) del artículo 8º se devengará hasta 30 de junio de 2012."

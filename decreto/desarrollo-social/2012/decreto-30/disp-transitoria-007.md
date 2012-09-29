@@ -1,0 +1,1 @@
+Artículo séptimo.- El primer reajuste anual a que se refiere el artículo 31 del presente Reglamento, se efectuará el 1º de febrero de 2013 según lo establecido en el artículo Sexto Transitorio de la ley.
