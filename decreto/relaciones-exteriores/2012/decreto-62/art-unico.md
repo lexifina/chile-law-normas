@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno del Estado de Israel para las Actividades de Cooperación Sur-Sur y Triangular, suscrito en la ciudad de Jerusalén, el 6 de marzo de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
