@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional, en la categoría de Monumento Histórico, al "Libro de Resepcion de Oficios de Cabildo la Billa de San Rafael de Rozas que da principio en el año 1787" (sic), denominado también "Libro Becerro de Illapel", ubicado en el Centro Cultural de la comuna de Illapel, provincia de Choapa, Región de Coquimbo.
