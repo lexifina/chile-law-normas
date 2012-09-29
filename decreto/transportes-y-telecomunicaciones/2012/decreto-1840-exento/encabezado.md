@@ -1,0 +1,7 @@
+ESTABLECE ORDEN DE SUBROGACIÓN DEL SECRETARIO REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE VALPARAÍSO
+Núm. 1.840 exento.- Santiago, 5 de septiembre de 2012.- Visto: Lo establecido en el artículo 81º del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el DFL Nº 1-19.175, de 2005, del Ministerio del Interior, que fija Texto Refundido, Coordinado, Sistematizado y Actualizado de la Ley Nº 19.254, de 1993, que fija Planta Única del Personal de la Subsecretaría de Transportes; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 1.470, de 29 de julio de 2011, del Ministro de Transportes y Telecomunicaciones; resolución Nº 1.600, de 2008, de la Contraloría General de la República; y en la demás normativa aplicable.
+Considerando:
+Que para efectos de la continuidad de la función pública, es necesario establecer el orden de subrogación del cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso.
+Que el artículo 81 del DFL Nº 29, de 2004, del Ministerio de Hacienda, dispone en su literal a) que "No obstante, la autoridad facultada para efectuar el nombramiento podrá determinar otro orden de subrogación, en los siguientes casos:
+a) En los cargos de exclusiva confianza"
+Decreto:
