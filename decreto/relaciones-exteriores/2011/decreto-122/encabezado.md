@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO DE CALIFICACIONES PARA EL PERSONAL DEL SERVICIO EXTERIOR DEL MINISTERIO DE RELACIONES EXTERIORES Y SU ANEXO
+Núm. 122.- Santiago, 12 de septiembre de 2011.- Vistos: Lo dispuesto en el Artículo 32 N° 6 de la Constitución Política de la República; en el Artículo 47 del DFL N° 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL N° 33, de 1979 y el decreto N° 220, de 11 de septiembre de 2002, ambos del Ministerio de Relaciones Exteriores y la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando: La necesidad de actualizar el proceso calificatorio del Personal del Servicio Exterior, a fin que guarde concordancia con las políticas de perfeccionamiento y modernización de las funciones diplomáticas que se están implementando en la Cancillería,
+Decreto:
+Apruébese el siguiente Reglamento de Calificaciones del Personal de la Planta del Servicio Exterior del Ministerio de Relaciones Exteriores y su Anexo
