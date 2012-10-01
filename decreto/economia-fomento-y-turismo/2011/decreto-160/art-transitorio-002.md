@@ -1,0 +1,1 @@
+Artículo 2° transitorio: El Consejo Nacional de Producción Limpia conservará su actual conformación mientras no se verifique el nombramiento de los nuevos Consejeros, conforme a las normas y procedimientos de este reglamento.
