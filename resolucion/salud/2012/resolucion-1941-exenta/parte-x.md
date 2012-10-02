@@ -11,5 +11,5 @@ e) Mantener y supervisar el sistema de calidad implementado en la sección.
 f) Coordinar y colaborar con instituciones públicas y privadas, en el desarrollo de soluciones y respuestas a sus requerimientos.
 g) Responder frente a emergencias sanitarias ambientales, apoyando a las autoridades sanitarias correspondientes.".
 3. Elimínase del artículo veintiocho, numeral 1. Química Ambiental, en la letra f), la expresión "Bajo NCh. 15.025".
-4. Incorpórense por la Asesoría Jurídica de este Instituto, los presentes cambios en el texto refundido de la resolución exenta N°335, de 25 de febrero de 2011 .
+4. Incorpórense por la Asesoría Jurídica de este Instituto, los presentes cambios en el texto refundido de la resolución exenta N°335, de 25 de febrero de 2011.
 5. Publíquese la presente resolución en el Diario Oficial y en la página web del Instituto de Salud Pública de Chile.
