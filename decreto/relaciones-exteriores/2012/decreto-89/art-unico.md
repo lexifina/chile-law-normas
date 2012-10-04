@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Convención sobre la Conservación y Ordenamiento de los Recursos Pesqueros en Alta Mar en el Océano Pacífico Sur, hecha en Auckland, el 14 de noviembre de 2009; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
