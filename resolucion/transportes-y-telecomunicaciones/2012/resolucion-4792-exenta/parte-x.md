@@ -1,0 +1,1 @@
+Suspéndanse los efectos del oficio circular Nº 103, de 2 de agosto de 2012, de la Subsecretaría de Telecomunicaciones, en tanto no se emita pronunciamiento definitivo por parte de la Contraloría General de la República.
