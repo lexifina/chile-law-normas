@@ -1,0 +1,1 @@
+Modifica resolución O Nº 1.277, de fecha 24 de agosto de 2012 , en el sentido que se determinan los siguientes límites de gastos electorales para los partidos políticos en las Elecciones Municipales a efectuarse el domingo 28 de octubre de 2012.
