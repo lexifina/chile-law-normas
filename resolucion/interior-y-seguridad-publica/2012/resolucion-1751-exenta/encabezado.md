@@ -1,0 +1,3 @@
+AUTORIZA A FUNDACIÓN PARA LA DIGNIDAD DEL HOMBRE PRO DIGNITATE HOMINIS PARA EFECTUAR COLECTA PÚBLICA
+Núm. 1.751 exenta.- Santiago, 8 de agosto de 2012.- Vistos: Lo solicitado por la entidad denominada Fundación para la Dignidad del Hombre Pro Dignitate Hominis, mediante presentaciones de 05.04.2012 y 26.07.2012; lo dispuesto en el DS N° 955 de 1974 de Interior, y sus modificaciones; la Ley N° 19.880, Sobre Nuevo Procedimiento Administrativo; Ley N° 20.285, Sobre Acceso a la Información Pública y su Reglamento; art. 2° de la ley N° 19.175, y resolución N° 1.600/08, de la Contraloría General de la República,
+Resuelvo:
