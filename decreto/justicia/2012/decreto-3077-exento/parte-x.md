@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Monferrato", con domicilio en la provincia de Linares, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de agosto de 2009, 16 de agosto de 2010 y 24 de marzo de 2011, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
