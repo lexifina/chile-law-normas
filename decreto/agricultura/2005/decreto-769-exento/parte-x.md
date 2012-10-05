@@ -131,12 +131,7 @@ Inoculación de Huevos Embrionados Primer
 Pasaje (órgano) U.T.M. 0,267
 Pruebas complementarias (Identificación) U.T.M. 0,171
 Pruebas complementarias (Patogenicidad) U.T.M. 3,051
-5.- Fíjase la siguiente tarifa a los análisis virológicos por técnica ELISA para bulbos lilium que practiquen los Laboratorios de Protección Agrícola del Servicio Agrícola y Ganadero, a solicitud de terceros, y que se indican a continuación:
-Valor por
-análisis
-en UTM
-- Análisis Virológico LVX (Lily virus X)
-y TBV (Tulip breaking virus type lili) 0,0417
+5.- ELIMINADO.
 6.- Las tarifas que se fijan en el presente decreto para los análisis indicados no incluyen el Impuesto al Valor Agregado (I.V.A.).
 7.- Derógase el decreto de Agricultura Nº 647, de 28 de diciembre de 2004.
 8.- El presente decreto regirá a contar de la fecha de su publicación en el Diario Oficial.
