@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Renacer 38", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 24 de mayo de 2011, 11 de mayo y 1 de agosto, ambas de 2012, otorgadas ante el Notario Público de Talca, don Ignacio Vidal Domínguez.
