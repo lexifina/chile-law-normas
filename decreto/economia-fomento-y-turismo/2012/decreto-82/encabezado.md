@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA MARÍA DE LA LUZ DOMPER RODRÍGUEZ AL CARGO DE MINISTRA SUPLENTE ECONOMISTA DEL TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA
+Núm. 82.- Santiago, 15 de junio de 2012.- Vistos: Lo dispuesto en el artículo 32 número 10 de la Constitución Política de la República; en el decreto con fuerza de ley Nº 1, de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 211, de 1973; en el decreto Nº 146, de 2009, de esta Secretaría de Estado; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en la carta-renuncia que se acompaña, presentada con fecha 5 de mayo de 2012.
+Decreto:
