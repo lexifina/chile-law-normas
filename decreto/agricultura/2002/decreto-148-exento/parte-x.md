@@ -17,13 +17,7 @@ meses 0,029
 - Producción herbácea 0,023
 * Forestales
 - Cuarentena forestal 0,052
-2.- Fíjanse las siguientes tarifas por los servicios que presten a terceros los Laboratorios de Protección Agrícola del Servicio Agrícola y Ganadero, en materia de Análisis Plum Pox Virus - PPV Técnica Elisa.
-Nº de muestras Valor por
-análisis
-UTM
-De 1 a 10 muestras 0,290
-De 11 a 48 muestras 0,180
-49 y más muestras 0,056
+2.- ELIMINADO.
 3.- Fíjanse las siguientes tarifas por los servicios que presten a terceros los Laboratorios de Protección Agrícola del Servicio Agrícola y Ganadero, en materia de los análisis que se indican:
 Valor por
 análisis
@@ -31,7 +25,7 @@ UTM
 a) Análisis Plum Pox Virus 0,561
 Polimerace Chain Reaction PPV-PCR
 b) Análisis de Fitoplasma 0,526
-c) Análisis de otros virus técnica Elisa 0,112
+c) ELIMINADO.
 d) Análisis de Hibridación Viroides 0,631
 e) Análisis Indexaje Biológico 0,526
 Frutales menores (frutillas)
