@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Antonio Gonzalo Barna Legües, RUN N°12.087.807-7, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio de la República, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
