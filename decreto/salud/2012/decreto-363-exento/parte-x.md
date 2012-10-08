@@ -1,0 +1,3 @@
+1º.- Pónese término, a contar del 28 de septiembre de 2012, al orden de subrogancia establecido por decreto exento Nº 433, de fecha 28 de diciembre de 2011 , para el cargo de Director del Servicio de Salud Metropolitano Central.
+2º.- Establécese que, a contar del 28 de septiembre de 2012, la subrogación del cargo de Director del Servicio de Salud Metropolitano Central, en caso de ausencia o impedimento del titular, será ejercida por D. Claudio Andrés Robles Tapia, RUT 9.902.479-8, Director del Hospital Clínico San Borja Arriarán, grado 3º EUS, Titular.
+3º.- Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
