@@ -1,0 +1,5 @@
+1.- Autorízase a la empresa "Luis Rodrigo Oyarzún Ríos" a efectuar recepción y trasvase de mezclas oleosas, sustancias nocivas líquidas y aguas sucias desde naves que atraquen en el Terminal Marítimo de Aysén.
+2.- La empresa "Luis Rodrigo Oyarzún Ríos", deberá informar a la Capitanía de Puerto que corresponde, el inicio y término de las faenas de recepción de mezclas oleosas, sustancias nocivas líquidas y aguas sucias, indicando los volúmenes recibidos y el lugar de disposición de ésta, obligándose además a entregar a la referida autoridad copia del recibo o factura emitida por el depósito final del contaminante.
+3.- La Autoridad Marítima será la responsable del control y fiscalización del cumplimiento de los aspectos y condiciones establecidas en la resolución de autorización, debiendo inspeccionar cada año a la empresa en comento.
+4.- La presente autorización es sin perjuicio de otras autorizaciones que la empresa requiera obtener de otros servicios públicos.
+5.- Que, esta resolución tendrá una vigencia de dos años (2) años, a contar de la fecha de su publicación.
