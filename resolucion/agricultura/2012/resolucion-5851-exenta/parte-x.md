@@ -1,0 +1,5 @@
+1. Apruébase el Sistema de Control, Inspección y Certificación de carnes de aves de los Estados Unidos de América, para exportar sus productos a Chile.
+2. Incorpórense los mataderos, frigoríficos y establecimientos procesadores de carne de aves domésticas considerados en el "Code of Federal Regulations" (CFR 9), comunicados oficialmente al SAG por el Servicio de Inspección y Seguridad Alimentaria (FSIS), en la nómina de establecimientos habilitados para exportar sus productos a Chile del sitio web institucional.
+3. Dispóngase la auditoría periódica del Sistema de Inspección, Control y Certificación de establecimientos productores de carnes de aves de los Estados Unidos de América, o en situaciones que la condición sanitaria lo amerite.
+4. Ríjase la internación de los productos para los cuales ha sido aprobado el Sistema, por las exigencias sanitarias específicas del Servicio Agrícola y Ganadero (SAG), y las regulaciones estipuladas por las autoridades competentes.
+5. Derógase la resolución de este Servicio Nº 441, de 2008 .
