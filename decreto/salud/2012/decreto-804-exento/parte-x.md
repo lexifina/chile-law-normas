@@ -1,0 +1,4 @@
+1. Apruébase, a contar de la fecha del presente decreto, el texto de la Norma Técnica de Identificación y Evaluación de Factores de Riesgo de Trastornos Musculoesqueléticos Relacionados al Trabajo (TMERT).
+2. La norma que se aprueba en virtud de este decreto, se expresa en un documento de 44 páginas, incluyendo siete anexos; cuyo original, visado por el Subsecretario de Salud Pública, se mantendrá en poder del Jefe de la División de Políticas Públicas Saludables y Promoción, del Ministerio de Salud.
+3. Remítase un ejemplar de la Norma Técnica de Identificación y Evaluación de Factores de Riesgo de Trastornos Musculoesqueléticos Relacionados al Trabajo (TMERT), a las Secretarías Regionales Ministeriales de Salud del país.
+4.- Manténgase el texto de la Norma Técnica de Identificación y Evaluación de Factores de Riesgo de Trastornos Musculoesqueléticos Relacionados al Trabajo (TMERT), en la página web del Ministerio de Salud.
