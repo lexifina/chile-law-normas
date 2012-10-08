@@ -1,0 +1,9 @@
+FIJA ARANCELES DE LOS ÁRBITROS LABORALES
+Núm. 172 exenta.- Santiago, 2 de octubre de 2012.- Vistos: Lo dispuesto en el número 16 del artículo 19 de la Constitución Política de la República; en los artículos 385 y 400 del Código del Trabajo; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1º Que según dispone el inciso cuarto, numeral 16, del artículo 19 de la Constitución Política de la República, la ley señalará casos en los que la negociación colectiva deberá someterse a arbitraje obligatorio.
+2º Que, de conformidad al inciso segundo del artículo 355 del Código del Trabajo, se encuentran dentro de dicha situación los casos en que estén prohibidos la huelga y cierre temporal de empresa o lock-out, y en la reanudación de faenas prevista en el artículo 385 del citado Código.
+3º Que de acuerdo a lo señalado en los artículos 385 y 400 del Código del Trabajo , el Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo, deberá fijar los aranceles de los árbitros laborales que resolverán los casos señalados.
+4º Que, según lo dispone el inciso final del artículo 363 del Código del Trabajo, las costas del arbitraje, en primera instancia, serán de cargo de ambas partes, por mitades; y según dispone el inciso final del artículo 365, las costas serán de cargo la parte vencida en segunda instancia.
+5º Que, en consecuencia, corresponde fijar los aranceles de los árbitros laborales, que permitan a los trabajadores acceder a la negociación colectiva, en términos que no afecten la garantía constitucional de libertad de trabajo y su protección, que establece el número 16 del artículo 19 de la Constitución Política de la República, para lo cual es necesario determinar aranceles graduales según el número de trabajadores de cada empresa.
+Resuelvo:
