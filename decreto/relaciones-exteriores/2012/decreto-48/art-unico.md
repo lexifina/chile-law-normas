@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina sobre el Establecimiento y Funcionamiento de un Control Integrado en el Paso Jama, adoptado en Santiago, por Cambio de Notas, de fecha 16 de marzo de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
