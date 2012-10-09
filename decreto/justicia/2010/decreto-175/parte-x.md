@@ -1,2 +1,2 @@
-1.- Nómbrase a don Tomás Lacámara De Camino (RUN Nº 09.858.374-2), como Síndico Privado de Quiebras, para que ejerza sus funciones en la Región Metropolitana, V Región de Valparaíso, VI Región del Libertador General Bernardo O'Higgis y VII Región del Maule.
-2.- Inclúyase en la Tercera Nómina Nacional de Síndicos, fijada por decreto Nº 1.071, de 10 de noviembre de 1983 , a don Tomás Lacámara De Camino.
+1.- Nómbrase a don Tomás Lacámara De Camino (RUN Nº 09.858.374-2), como Síndico Privado de Quiebras, para que ejerza sus funciones en la Región Metropolitana, V Región de Valparaíso, VI Región del Libertador General Bernardo O'Higgins y VII Región del Maule.
+2.- Inclúyase en la Tercera Nómina Nacional de Síndicos, fijada por decreto Nº 1.071, de 10 de noviembre de 1983, a don Tomás Lacámara De Camino.
