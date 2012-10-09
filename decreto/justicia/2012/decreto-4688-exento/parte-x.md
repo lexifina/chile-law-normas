@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Martín Lutero", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 1 de septiembre de 2011 y 23 de abril de 2012, otorgadas ante los Notarios Públicos, de Lota, doña Mariana Cristina Abuter Game, la primera, y de Santiago, don Raúl Perry Pefaur, la segunda.
