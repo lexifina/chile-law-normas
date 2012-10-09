@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Centro de Capacitación y Desarrollo Social Chile", pudiendo usar la denominación abreviada de "Fundación Cades Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2,.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de enero, 10 de mayo y 3 de agosto, todas de 2012, otorgadas ante el Notario Público de Santiago, don Pablo Alberto González Caamaño.
