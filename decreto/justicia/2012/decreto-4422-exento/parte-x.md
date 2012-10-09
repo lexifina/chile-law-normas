@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Colegio San Nicolás de Hijuelas", pudiendo ocupar en todas sus actuaciones la denominación "Colegio San Nicolás de Hijuelas", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de enero de 2011 y 23 de mayo de 2012, otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
