@@ -1,0 +1,1 @@
+Artículo 6º transitorio. Durante el año 2012 el proceso de selección de proyectos efectuado por las Secretarías Regionales Ministeriales de Vivienda y Urbanismo tendrá como fecha de cierre el día 30 de noviembre de 2012.
