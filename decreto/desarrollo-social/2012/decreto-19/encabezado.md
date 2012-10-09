@@ -1,0 +1,4 @@
+TRASPASA Y ENCASILLA PERSONAL DESDE EL MINISTERIO DE PLANIFICACIÓN A LA SUBSECRETARÍA DE SERVICIOS SOCIALES DEL MINISTERIO DE DESARROLLO SOCIAL
+Santiago, 30 de marzo de 2012.- Hoy se decretó lo que sigue:
+Núm. 19.- Visto: Lo dispuesto en la Ley N° 20.530, que crea el Ministerio de Desarrollo Social; en el decreto con fuerza de ley N° 1, de 2012, del Ministerio de Planificación, que Fija Planta de Personal de las Subsecretarías de Evaluación Social y de Servicios Sociales, determina fecha de iniciación de actividades del Ministerio de Desarrollo Social y regula demás materias a que se refiere el artículo primero transitorio de la ley N° 20.530; en el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834; y en la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón,
+Decreto:
