@@ -1,0 +1,3 @@
+Modíficanse las concesiones de Servicio Público de Transmisión de Datos y de Servicio Público de Telex y Telegrafía, señaladas en la letra e) de los Vistos, cuyo actual titular es la empresa Telefónica Empresas Chile S.A., RUT Nº 90.430.000-4, en el sentido que su nuevo titular es la empresa Telefónica Multimedia Chile S.A., RUT N° 78.703.410-1, ambas con domicilio en Avda. Providencia N° 111, comuna de Providencia, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
