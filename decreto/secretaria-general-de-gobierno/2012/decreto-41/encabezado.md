@@ -1,0 +1,3 @@
+DESIGNA AL TESORERO GENERAL DE LA REPÚBLICA, DON SERGIO GUILLERMO FRÍAS CERVANTES, COMO REPRESENTANTE DEL FISCO DE CHILE PARA SOLICITAR AL DIRECTORIO DE LA EMPRESA PERIODÍSTICA LA NACIÓN S.A. QUE CONVOQUE A JUNTA GENERAL EXTRAORDINARIA DE ACCIONISTAS
+Núm. 41.- Santiago, 4 de septiembre de 2012.- Visto: Lo establecido en el artículo 32 Nº 10, de la Constitución Política de la República; en el artículo 6º del DFL Nº 1-19.653, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la Ley Nº 18.046, sobre Sociedades Anónimas y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
