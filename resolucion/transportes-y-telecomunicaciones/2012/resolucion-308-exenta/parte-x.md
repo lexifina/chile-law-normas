@@ -1,0 +1,2 @@
+1.- Modifícase en las resoluciones exentas Nº 61, de 2004 y Nº 177, de 2012, de esta Secretaría Regional Ministerial, el número máximo de variantes denominadas nocturnas para cada recorrido troncal, de los taxis colectivos que prestan servicios en las vías de la ciudad de Concepción, aumentándolas a cinco (5).
+2.- En todo lo demás, se mantienen vigentes las resoluciones exentas Nº 61, de 2004 , y Nº 177, de 2012 , ambas de esta Secretaría Regional Ministerial.
