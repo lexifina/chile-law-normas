@@ -1,0 +1,4 @@
+1. Determínanse las siguientes vías para prestar servicios de transporte especial con taxis colectivos entre el centro histórico de la ciudad de Puerto Montt y el balneario Pelluco, de la misma comuna:
+Ida a Pelluco: Avda. Costanera Diego Portales, frente al Muelle de Paseo - Avda. Juan Soler Manfredini - Avda. España - Ruta 7, hasta el estacionamiento ubicado frente al cruce con Avda. Las Toninas.
+Retorno a Puerto Montt: Desde el estacionamiento ubicado frente al cruce de Ruta 7 con Avda. Las Toninas - Ruta 7 - Avda. España - Avda. Juan Soler Manfredini - Avda. Costanera Diego Portales - San Martín - Benavente - Guillermo Gallardo - Avda. Costanera Diego Portales, hasta su estacionamiento frente al Muelle de Paseo.
+2. El horario dentro del cual regirá la determinación de vías mencionada en el punto 1 anterior, estará comprendido entre las 23:30 horas y las 5:30 horas del día siguiente.
