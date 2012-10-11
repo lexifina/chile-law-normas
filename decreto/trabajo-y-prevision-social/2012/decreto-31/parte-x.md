@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 18 de junio de 2012, al señor Rolando Fuentes Andrade, RUT 10.979.348-5, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la VII Región, en el Estamento Directivo, grado 4 de la EUS, en la ciudad de Talca.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16º de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al Ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2012.
