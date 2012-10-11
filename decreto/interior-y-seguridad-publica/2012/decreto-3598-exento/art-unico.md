@@ -1,0 +1,2 @@
+Artículo único: Modifiquese el decreto exento N° 351, de 25 de enero de 2012, del Ministerio del Interior y Seguridad Pública , en el sentido de señalar que la fecha de la colecta pública de Ejército de Salvación, se realizará los días 12, 13 y 14 de octubre de 2012.
+Manténgase, en lo demás, inalterable lo dispuesto mediante decreto exento N° 351, de 25 de enero de 2012, del Ministerio del Interior y Seguridad Pública.
