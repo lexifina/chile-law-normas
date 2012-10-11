@@ -1,0 +1,1 @@
+Extíngase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada por el decreto supremo Nº 688, de 2004, del Ministerio de Transportes y Telecomunicaciones , a la empresa Smartel S.A., RUT Nº 99.564.750-8, con domicilio en calle Napoleón Nº 3565, oficina Nº 412, comuna de Las Condes, Región Metropolitana, en virtud de la renuncia presentada.
