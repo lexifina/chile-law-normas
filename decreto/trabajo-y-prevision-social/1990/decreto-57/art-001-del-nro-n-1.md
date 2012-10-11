@@ -9,7 +9,7 @@ Artículo 1°.- Para todos los efectos de este Reglamento se entenderá por:
 "Cotización Voluntaria": la que en forma voluntaria cada trabajador puede hacer en su cuenta de capitalización individual, de acuerdo a lo establecido en el primer inciso del artículo 20 de la Ley;
 "Depósitos Convenidos": la o las sumas que el trabajador hubiere convenido con su empleador, depositar en la cuenta de capitalización individual del primero, de acuerdo a lo establecido en el inciso tercero del artículo 20;
 "Aportes de Ahorro Previsional Voluntario Colectivo": aquéllos realizados por el trabajador y el empleador, de acuerdo a lo establecido en el párrafo 3 del Título III de la ley;
-"Depósitos Voluntarios": los montos destinados a ahorro por el afiliado, que se abonarán en la cuenta de Ahorro Voluntario que establece el artículo 21 de la Ley;
+"Depósitos de Ahorro Voluntario": los montos destinados a ahorro por los afiliados titulares de la Cuenta de Ahorro Voluntario a que se refiere el artículo 21 de la ley, los que serán abonados a dicha cuenta;
 "Cuentas Personales: todas aquellas cuentas que mantenga una persona en una o más Administradoras.
 "Instituciones de previsión": los organismos previsionales existentes a la fecha de la dictación de la Ley o sus continuadoras legales;
 "Sistema": al sistema de pensiones establecidos en la Ley;

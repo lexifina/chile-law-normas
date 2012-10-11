@@ -1,2 +1,2 @@
 Artículo 14.- Una norma de carácter general de la Superintendencia establecerá el número máximo de retiros que podrán efectuar los afiliados titulares de cuentas de ahorro voluntario en cada año calendario, el que no podrá ser inferior a cuatro. Los traspasos de saldo a otra Administradora o a otro Tipo de Fondo, no se considerarán retiros para los efectos de este límite.
-El retiro se entenderá realizado por el sólo hecho de quedar a disposición del afiliado los fondos correspondientes.
+El retiro se entenderá realizado por el sólo hecho de quedar a disposición del afiliado titular los fondos correspondientes.
