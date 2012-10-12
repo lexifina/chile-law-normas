@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Beagle", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de enero y 23 de mayo, ambas de 2012, otorgadas ante los Notarios Públicos de Santiago, doña Leonor Gutiérrez Gatica, suplente del titular don Cosme Gomila Gatica, la primera y don Cosme Gomila Gatica, la segunda.
