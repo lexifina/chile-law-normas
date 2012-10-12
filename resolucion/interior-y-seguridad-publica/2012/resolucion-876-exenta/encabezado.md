@@ -1,0 +1,3 @@
+AUTORIZA REALIZACIÓN DE RIFA A LA ESCUELA INDUSTRIAL SALESIANA CRISTO REDENTOR DE COPIAPÓ
+Núm. 876 exenta.- Copiapó, 30 de julio de 2012.- Vistos: Lo dispuesto en el decreto Nº 955 de 03.04.1974, del Ministerio del Interior, y sus posteriores modificaciones, reglamentario del Art. 1º de la ley Nº 10.262 y del Art. 1º, párrafo IV de la Ley Nº 16.436 para la realización de Rifas, Sorteos y Colectas; las facultades que me confiere el decreto supremo Nº 969, de 1975, del Ministerio del Interior; Art. 2º letra p) de la ley Nº 19.175; lo solicitado por la Escuela Industrial Salesiana Cristo Redentor, mediante cartas de fechas 11.06.2012 y 13.07.2012; y resolución Nº 1.600, de 30.10.2008, de la Contraloría General de la República.
+Resuelvo:
