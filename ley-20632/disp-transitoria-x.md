@@ -1,0 +1,1 @@
+Artículo transitorio.- Durante los tres primeros años de vigencia de esta ley, para establecer el acuerdo a que se refiere el artículo 5º, podrán participar todos los pescadores artesanales inscritos en el recurso Reineta en el Registro Artesanal en la X Región de Los Lagos.".
