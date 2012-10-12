@@ -1,4 +1,0 @@
-FIJA ORDEN DE SUBROGACIÓN DEL SUBSECRETARIO DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO
-Núm. 163 exento.- Santiago, 31 de enero de 2012.- Vistos: Lo dispuesto en los artículos 32 Nº 8 y 35, de la Constitución Política de la República de Chile; en el decreto con fuerza de ley Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; en el decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
-Considerando: Que, por razones de buen servicio es necesario fijar el orden de subrogación del cargo de Subsecretario de Economía y Empresas de Menor Tamaño, en caso de ausencia o impedimento de éste.
-Decreto:
