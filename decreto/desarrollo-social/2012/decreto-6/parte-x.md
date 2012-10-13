@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 2 de mayo de 2012, la renuncia voluntaria presentada por don Pedro Mora Valenzuela, RUN Nº 7.557.841-5, profesional, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región del Maule.
+2º.- Declárese que el señor Mora Valenzuela reasumirá su cargo grado 06 de la EUS, Planta de Profesionales de este Ministerio, a contar del 2 de mayo del presente año.
+3º.- Déjase constancia que la persona antes mencionada está sujeta a sumario administrativo ordenado e instruido por resolución exenta Nº 728, de 2011, de la Subsecretaría de Planificación actual Subsecretaría de Servicios Sociales.
