@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 9 de abril de 2012, la renuncia voluntaria presentada por don Rodrigo Carrasco Arata, RUN Nº 8.674.300-0, Profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región de Los Lagos.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
