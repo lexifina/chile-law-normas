@@ -1,0 +1,2 @@
+1. Compleméntanse los recursos del proyecto "Comité de Vivienda Hebrón" de Coronel, seleccionado mediante resolución exenta Nº 2.266 (V. y U.), de 2011, y sus modificaciones, de acuerdo al siguiente cuadro:
+2. Los subsidios correspondientes a las familias incorporadas al proyecto señalado en el resuelvo anterior, ascendentes a un total de 33.439 unidades de fomento, se imputarán a los recursos dispuestos para el año 2012, para el Programa Fondo Solidario de Vivienda de la Región del Biobío.
