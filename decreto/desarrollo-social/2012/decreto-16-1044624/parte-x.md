@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 10 de mayo de 2012, la renuncia voluntaria presentada por don Peter Zippel Herrera, RUN Nº 11.907.272-7, Profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región de Los Ríos.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
