@@ -1,0 +1,1 @@
+Artículo transitorio: La presente modificación de Reglamento entrará a regir 15 días corridos después de su publicación en el Diario Oficial, período en el cual los Gobiernos Regionales que se encuentren con procesos de convocatoria abiertos, deberán adecuar los términos y condiciones de las mismas a las disposiciones contenidas en este decreto.
