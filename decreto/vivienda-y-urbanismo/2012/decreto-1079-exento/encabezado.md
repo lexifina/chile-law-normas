@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE VALPARAÍSO DEL LOTE A-1, UBICADO EN SECTOR POMPEYA SUR DE LA COMUNA DE QUILPUÉ, DESTINADO AL PROYECTO DE CIERRE DEL CAMPAMENTO LOS FUNDADORES
+Santiago, 11 de octubre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.079 exento.- Visto: El artículo 51 de la ley N° 16.391; el N° 1.9 de la parte I del artículo 1° del DS N° 153 (V. y U.), de 1983; el oficio Ord. N°1875, de 23 de agosto de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, que adjunta el certificado N° 008, que contiene el Informe de Impacto Urbano del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu Región de Valparaíso, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto; y el oficio Ord. N° 67187, de 24 de agosto de 2012, de la Directora Serviu Región de Valparaíso,
+Decreto:
