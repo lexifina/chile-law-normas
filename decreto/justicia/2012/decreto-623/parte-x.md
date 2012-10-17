@@ -1,0 +1,1 @@
+Extiéndase, hasta el día 28 de octubre de 2012, inclusive, la fecha de vencimiento de las cédulas de identidad y pasaportes para chilenos, vencidos y de aquellos que expiren antes de dicha fecha, para el solo efecto de ejercer el derecho a sufragio en el proceso eleccionario municipal a llevarse a cabo en el día mencionado.
