@@ -1,0 +1,3 @@
+1º. Nómbrase a contar del 19 de agosto de 2012, a doña Tamara Nedjelka Agnic Martínez, RUT Nº 7.849.807-2, en el cargo de Director de la Unidad de Análisis Financiero (UAF), grado 1, de la Escala de Fiscalizadores de dicha repartición, transitoria y provisionalmente, hasta el 31 de diciembre de 2012, en tanto no se resuelva el proceso de selección correspondiente destinado a proveer dicho cargo con un titular.
+2º. Por necesidades del servicio, la señora Agnic Martínez asumirá las funciones del cargo en que se le nombra, a contar desde la fecha antes indicada, sin esperar la total tramitación del presente decreto.
+3º. Impútese el gasto que irroga el presente decreto al presupuesto vigente de la Unidad de Análisis Financiero: 08 16 01 21 01.
