@@ -1,0 +1,1 @@
+III. Derógase la resolución Nº 5.074, de 2012, que "Modifica resoluciones Nº 3.305 y Nº 3.306 de 2003 que establecen requisitos para el ingreso de semillas de especies frutales desde cualquier origen y desde Estados Unidos de Norteamérica, respectivamente".
