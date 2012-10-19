@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar de esta fecha, a doña Vania Sofía Cosin González, cédula nacional de identidad N° 19.656.486-1, como integrante del Consejo del Arte y la Industria Audiovisual, en calidad de reemplazante de don Rodrigo Fernández Fernández, de conformidad a lo dispuesto en el artículo 5° letra g) de la ley N° 19.981, sobre Fomento Audiovisual.
