@@ -1,0 +1,1 @@
+Artículo quinto: Notifíquese, dentro del plazo de 5 días hábiles administrativos a contar de la fecha de total tramitación del presente acto administrativo, por la Secretaría Administrativa y Documental, lo resuelto en esta resolución, a Asociación de Cortometrajistas de Chile A.G. (ACORCH) y a Vania Cosin González, vía carta certificada que contenga una copia de esta resolución.
