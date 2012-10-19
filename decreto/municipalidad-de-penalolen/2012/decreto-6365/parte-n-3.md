@@ -1,0 +1,1 @@
+3. Publíquese el presente decreto alcaldicio en el Diario Oficial y en la página web institucional, la Ordenanza local de alimentación saludable y promoción de la actividad física en la comuna de Peñalolén.
