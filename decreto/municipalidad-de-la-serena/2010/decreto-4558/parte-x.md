@@ -1,5 +1,5 @@
 1. Apruébese la enmienda Nº 8 al Plan Regulador Comunal de La Serena, conformado por su Memoria Explicativa, texto resolutivo que modifica la Ordenanza Local, tablas de normas urbanísticas de zonas enmendadas, que adjuntan y se entienden formar parte integrante del presente Decreto Alcaldicio.
-2. Modifíquese la Ordenanza Local del Plan Regulador Comunal de La Serena , de la manera que a continuación se expone:
+2. Modifíquese la Ordenanza Local del Plan Regulador Comunal de La Serena, de la manera que a continuación se expone:
 2.1 Modifíquese en el ARTICULO 74 Zonas Consolidadas,
 de Extensión y Productivas, Título V, Capítulo I,
 de la Ordenanza Local del Plan Regulador Comunal
@@ -196,11 +196,11 @@ Equipamiento, se exigirá antejardín de 10 mts min.
 en los sitios que enfrenten vías expresas.
 Se adjuntan las tablas al final del decreto.
 2.8 Modifíquese la tabla de condiciones urbanísticas
-de las Zonas ZC 8, ZC11-1, ZC 11-5, ZC 11-6, ZC
-11-9 del artículo 74, Título V, Capítulo I, de la
-Ordenanza Local del Plan Regulador Comunal de La
-Serena, rectificando el coeficiente máx. de
-constructibilidad y ocupación de suelo, como
+de las Zonas ZC 8, ZC 11-1, ZC 11-5, ZC 11-6,
+ZC 11-9 del artículo 74, Título V, Capítulo I,
+de la Ordenanza Local del Plan Regulador Comunal
+de La Serena, rectificando el coeficiente máximo
+de constructibilidad y ocupación de suelo, como
 sigue:
 3.- Apruébense las tablas que se adjuntan, relativas a las condiciones urbanísticas del artículo 74, Título V, Capítulo I, de la Ordenanza Local del Plan Regulador Comunal de La Serena, correspondientes a las zonas ZC4-1, ZC4-2, ZC-5, ZC-6, ZC-8, ZC11-1, ZC11-3, ZC11-5, ZC11-6, ZC11-9, ZC12-1, ZC12-2, ZC-13, ZC-14, ZEX-1, ZEX3-1, ZEX 3-3, ZEX 3-5, ZEX4-3, ZEX4-4 y ZEX 22, con las correspondientes modificaciones incorporadas, y reemplácese las tablas actualmente existentes en la Ordenanza Local del Plan Regulador, por las aprobadas mediante el presente Decreto Alcaldicio.
 4.- Publíquese en el Diario Oficial el presente Decreto Alcaldicio y las tablas correspondientes a las zonas modificadas ZC4-1, ZC4-2, ZC-5, ZC-6, ZC-8, ZC11-1, ZC11-3, ZC11-5, ZC11-6, ZC11-9, ZC12-1, ZC12-2, ZC-13, ZC-14, ZEX-1, ZEX3-1, ZEX 3-3, ZEX 3-5, ZEX4-3, ZEX4-4 y ZEX 22,
