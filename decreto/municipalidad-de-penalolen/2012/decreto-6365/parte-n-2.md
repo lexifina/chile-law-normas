@@ -1,0 +1,1 @@
+2. La Ordenanza local de alimentación saludable y promoción de la actividad física en la comuna de Peñalolén que se fijó en el numeral 1 de este decreto, entrará en vigencia a contar del día de su publicación en el Diario Oficial.
