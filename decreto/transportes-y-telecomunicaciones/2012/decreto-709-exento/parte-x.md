@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Antofagasta, II Región, señal distintiva XQI-11, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Easy Rider S.A., RUT Nº 96.837.380-3.
