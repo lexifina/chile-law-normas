@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE VALPARAÍSO DEL INMUEBLE UBICADO EN CALLE LAS BANDURRIAS Nº 302, SECTOR PARCELACIÓN BOSQUES DE SANTA JULIA DE REÑACA, DE LA COMUNA DE VIÑA DEL MAR, DESTINADO AL PROYECTO DE CIERRE DEL CAMPAMENTO AMANECER
+Santiago, 17 de octubre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.091 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Ord. Nº 1.852, de 17 de agosto de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, que adjunta el Certificado Nº 7, que contiene el Informe de Impacto Urbano del Departamento de Desarrollo Urbano e Infraestructura de la Seremi MINVU Región de Valparaíso, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto; y el oficio Ord. Nº 6.992, de 21 de agosto de 2012, de la Directora Serviu Región de Valparaíso,
+Decreto:
