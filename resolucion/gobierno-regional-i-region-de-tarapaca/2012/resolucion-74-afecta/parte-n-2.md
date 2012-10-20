@@ -1,0 +1,1 @@
+2º.- Téngase como parte integrante de la presente resolución el "Reglamento de Distribución y Operación Fondo Regional de Iniciativa Local (FRIL), del Gobierno Regional de Tarapacá", aprobado en el resuelvo Nº 1.
