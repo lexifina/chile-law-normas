@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante, a contar del 6 al 7 de septiembre del año 2012, para que reemplace al señor Alfredo Moreno Charme, Ministro de Relaciones Exteriores, a don Felipe Larraín Bascunán, Ministro de Hacienda.
