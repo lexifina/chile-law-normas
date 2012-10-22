@@ -1,0 +1,2 @@
+1.- Denomínase, a contar de esta fecha, el Puente "Choapa", de la comuna de Illapel, provincia de Choapa, Región de Coquimbo, de la siguiente manera: Puente "Limahuida"
+2. - Establécese que todos los antecedentes existentes en decretos, resoluciones, contratos y todo otro documento oficial que diga relación con la individualización del citado puente, se entenderán referidos a la denominación señalada en el resuelvo precedente.
