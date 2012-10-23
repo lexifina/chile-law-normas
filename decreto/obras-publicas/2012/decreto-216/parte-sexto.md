@@ -1,0 +1,1 @@
+SEXTO: En todo lo no modificado en el presente Convenio Complementario, rigen plenamente las estipulaciones del Decreto de Adjudicación contenidas en el decreto supremo Ministerio de Obras Públicas Nº 1.759, de fecha 22 de octubre de 2002, en las Bases de Licitación y demás instrumentos que forman parte del Contrato de Concesión.

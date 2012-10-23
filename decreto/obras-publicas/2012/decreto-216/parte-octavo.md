@@ -1,0 +1,1 @@
+OCTAVO: El presente Convenio Complementario tendrá plena validez y vigencia desde la publicación en el Diario Oficial del Decreto Supremo que lo apruebe, de conformidad con lo dispuesto por el artículo 20 de la Ley de Concesiones de Obras Públicas.
