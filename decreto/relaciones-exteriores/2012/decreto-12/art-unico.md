@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Inversión entre la República de Chile y la República Oriental del Uruguay y sus Anexos, suscrito en Montevideo, Uruguay, el 25 de marzo de 2010; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
