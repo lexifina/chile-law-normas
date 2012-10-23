@@ -43,9 +43,7 @@ sentidos
 Av. Los
 Pajaritos Anunciación 5 de Abril Ambos
 sentidos
-Av. Los
-Pajaritos 5 de Abril Camino
-Melipilla Sentido N-S
+ELIMINADA
 Av. Recoleta Av. Américo Mario Neira Sentido N-S
 Vespucio
 Av. Recoleta Av. Zapadores Av. Santa
@@ -97,6 +95,10 @@ Av. Libertador Av. Vicuña Av. Las Rejas Ambos
 Bernado. Mackenna sentidos
 O'Higgins
 (Alameda)
+Av. Vicuña Av. Carlos Av. Manuel Sur-Norte
+Mackenna Dittborn Antonio Matta
+Av. Vicuña Av. Manuel Ñuble Norte-Sur
+Mackenna Antonio Matta
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
