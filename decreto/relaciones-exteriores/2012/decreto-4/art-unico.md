@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y la República Argentina para la Creación del Comité de Integración Las Leñas, adoptado en Santiago por Cambio de Notas de fecha 17 de mayo de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
