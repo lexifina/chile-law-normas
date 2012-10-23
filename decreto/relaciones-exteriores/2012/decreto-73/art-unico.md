@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de los Emiratos Árabes Unidos sobre Servicios Aéreos, suscrito en Santiago, el 13 de diciembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
