@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 617 EXENTO, DE 2010
+Núm. 1.003 exento.- Santiago, 20 de julio de 2012.- Vistos: Lo dispuesto en el art. 32° Nº6 de la Constitución Política de la República de Chile; el Art. 49° de la ley Nº 18.575, en su texto refundido, coordinado y sistematizado fijado por el DFL Nº 1/19.653 de 2000, del Ministerio Secretaría General de la Presidencia; los art. 7º y 81º literal a) de la ley Nº 18.834, en su texto refundido, coordinado y sistematizado fijado por el DFL Nº 29, de 2004, del Ministerio de Hacienda; el art. 6° del DFL Nº 53 y el DFL Nº 105, ambos de 1979, del Ministerio de Relaciones Exteriores; el decreto supremo Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 617 de 2010, del Ministerio de Relaciones Exteriores y la resolución de la Contraloría General de la República Nº 1.600 de 2008.
+Considerando:
+a) Que el cargo de Director General de Relaciones Económicas Internacionales es de exclusiva confianza del Presidente de la República;
+b) Que de conformidad con lo establecido en literal a) del Art. 81° de la Ley Nº 18.834, la autoridad facultada para efectuar el nombramiento puede determinar el orden de subrogación en los cargos de exclusiva confianza;
+c) Que, en uso de dicha facultad, por decreto exento N° 617 de 2010, del Ministerio de Relaciones Exteriores, se fijó el orden de subrogación del Director General de Relaciones Económicas Internacionales, el cual es necesario modificar.
+Decreto:
