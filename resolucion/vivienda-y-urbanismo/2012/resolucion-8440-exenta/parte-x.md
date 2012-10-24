@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5º EUR, para el Departamento de Planes y Programas dependiente de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región del Maule, con desempeño en la ciudad de Talca, cuya convocatoria se publicó en el Diario Oficial del 2 de mayo de 2012.
