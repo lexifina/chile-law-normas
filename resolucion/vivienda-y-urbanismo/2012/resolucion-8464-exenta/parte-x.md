@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 587 (V. y U.), de 2012 , en el sentido de modificar la distribución de los montos asociados a la habilitación y adquisición del terreno para el proyecto "Comité de Allegados Estrella de Tocopilla", reemplazando de la nómina adjunta al Resuelvo 3, la fila correspondiente a dicho proyecto por la siguiente:
+2. Establécese que la resolución exenta Nº 587 (V. y U.), de fecha 25 de enero de 2012, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
