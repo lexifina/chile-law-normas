@@ -512,4 +512,8 @@ Inspección Provincial del Trabajo de Arica
 Ciudad : Arica
 Jurisdicción : Arica, Camarones, Putre, General Lagos
 Mod. atención : Permanente
+Inspección Comunal del Trabajo de Putre
+Ciudad : Putre
+Jurisdicción : Putre, General Lagos
+Mod. atención : Intermitente.
 3. Deróganse expresamente la resolución exenta Nº 954, de 6 de septiembre de 2001, y las resoluciones posteriores que la modificaron.
