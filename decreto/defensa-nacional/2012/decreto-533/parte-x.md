@@ -1,0 +1,4 @@
+1.- Desígnase al Sr. Coronado Rojo, Patricio, RUT 8.775.371-9, en el cargo de Vicepresidente Ejecutivo, en Nivel I Gr. 2 EUS y con 68% de Asignación de Alta Dirección Pública, en calidad de titular, y por un período de tres años, a contar del 09.Sep.2012.
+2.- Déjase constancia que esta designación corresponde a la primera renovación del nombramiento original que contiene decreto supremo Nº 126 del 06.Oct.2009, del Ministerio de Defensa Nacional.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones de buen servicio, la persona en referencia asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
+4.- Impútase el gasto correspondiente al Subtítulo 21-01-001, "Personal de Planta" del Presupuesto de la Caja de Previsión de la Defensa Nacional para el año 2012.
