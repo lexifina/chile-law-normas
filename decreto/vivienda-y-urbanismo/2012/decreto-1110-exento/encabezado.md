@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE LOS LAGOS PARA LA ADQUISICIÓN DE TERRENOS DESTINADOS A LA CONSTRUCCIÓN DE LA OBRA "MEJORAMIENTO AVDA. PRESIDENTE IBÁÑEZ 1ª ETAPA PUERTO MONTT (TRAMO AVDA. AUSTRAL - AVDA. EJÉRCITO)", COMUNA DE PUERTO MONTT
+Santiago, 19 de octubre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.110 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el ord. Nº 1.205, de fecha 13 de septiembre de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Los Lagos, que contiene informe técnico emitido por el Departamento de Desarrollo Urbano e Infraestructura de la región, por el cual se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Nº 3.590, de 13 de septiembre de 2012, de la Directora (S) Serviu Región de Los Lagos.
+Decreto:
