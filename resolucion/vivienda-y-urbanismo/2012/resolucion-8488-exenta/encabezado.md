@@ -1,0 +1,9 @@
+LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, AL TERCER LLAMADO REGULAR 2012, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR EL TÍTULO I, MEJORAMIENTO DEL ENTORNO Y DEL EQUIPAMIENTO COMUNITARIO; TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, Y FIJA LA DISTRIBUCIÓN DE RECURSOS A CADA REGIÓN
+Santiago, 19 de octubre de 2012.- Hoy se resolvió lo que sigue:
+Núm. 8.488 exenta.- Visto:
+1. El DS Nº 255 (V. y U.), de 2006, y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar y, en especial, lo dispuesto en la letra d) de su artículo 13.
+2. La resolución exenta Nº 214, de fecha 9 de enero de 2012, del Ministerio de Vivienda y Urbanismo, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2012 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+3. La circular Nº 2, de fecha 6 de enero de 2012, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi MINVU y Directores Serviu, de todas las regiones, mediante la cual informa el Programa Habitacional del año 2012.
+4. La circular Nº 18, de fecha 22 de mayo de 2012, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi MINVU y Directores Serviu, de todas las regiones, mediante la cual informa las nuevas metas asignadas a las Regiones y el Cronograma de Actividades para el año 2012; esta modificación se debe a variaciones menores en las metas asignadas a las Regiones por circular del Visto precedente, y
+Considerando: Lo señalado en punto 4. de la circular Nº 2; además, la circular Nº 18 en su punto 2.A. y en anexo que adjunta con el Cronograma de Actividades, circulares citadas en los Vistos 3 y 4, respectivamente, de la presente resolución, dicto la siguiente
+Resolución:
