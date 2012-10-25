@@ -1,0 +1,3 @@
+1. Declárese como territorio urbano saturado de estructuras de soporte de antenas y de sistemas radiantes de telecomunicaciones, la zona geográfica correspondiente a la siguiente área:
+.
+2. Las torres soporte de antenas y de sistemas radiantes de telecomunicaciones, de más de doce metros, no armonizadas con el entorno urbano y con la arquitectura del lugar de emplazamiento, y que correspondan a concesionarios de servicios públicos e intermedios de telecomunicaciones, que se encontraren instaladas en el territorio declarado como saturado en el numeral precedente, a la fecha de dictación de la presente resolución, deberán ajustarse al régimen establecido en el artículo 4º transitorio de la ley Nº20.599, de 2012.
