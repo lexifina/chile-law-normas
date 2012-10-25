@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES PARA LA EJECUCIÓN DEL PROYECTO "CONSTRUCCIÓN PARQUE DEL CARBÓN DE LEBU", DE LA COMUNA DE LEBU, REGIÓN DEL BIOBÍO
+Santiago, 19 de octubre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.111 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 2.235, de 6 de septiembre de 2012, del Secretario Regional Ministerial de Vivienda y Urbanismo Región del Bíobío, que adjunta Informe Técnico del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu VIII Región, y el oficio Ord. Nº 222, de 4 de octubre de 2012, del Jefe de la Dirección de Proyectos de Ciudad, del Ministerio de Vivienda y Urbanismo, por los cuales se informa favorablemente el plan de expropiaciones materia del presente
+Decreto:
