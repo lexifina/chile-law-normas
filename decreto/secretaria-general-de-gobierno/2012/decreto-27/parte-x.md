@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de julio de 2012, la renuncia voluntaria presentada por doña Luisa Pamela Medina Schulz, RUT: 11.484.217-6, Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, funcionaria de planta, grado 5 de la EUS.
