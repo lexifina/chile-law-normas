@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Herman Chadwick Larraín (RUN Nº 7.010.991-3), Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio nacional, a contar de la fecha de la publicación en el Diario Oficial del presente decreto.
