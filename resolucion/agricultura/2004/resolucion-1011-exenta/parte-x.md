@@ -30,13 +30,7 @@ napobrassica
 Brassica rapa Sin declaraciones adicionales
 var. rapa
 Bromus mollis Sin declaraciones adicionales
-Buchloe dactyloides La semilla ha sido tratada para
-el control de Tilletia buchleana
-con cualquiera de los siguientes
-productos fungicidas en forma
-alternativa: Benomyl, Thiram,
-Carbendazim, Tiabendazol, u
-otros debidamente calificados.
+Buchloe dactyloides Sin declaraciones adicionales
 Centrosema spp. La partida debe venir con
 tratamiento de fumigación contra
 insectos de la familia
@@ -117,14 +111,6 @@ Lupinus albus, La semilla ha sido sometida a
 L.angustifolius, L. tratamiento de fumigación
 parviflorus, contra insectos de la familia
 Lupinus luteus Bruchidae..
-La semilla ha sido tratada para
-el control de Diaporthe woodii
-con cualquiera de los siguientes
-productos fungicidas en forma
-alternativa: Benomyl, Carboxin,
-Tiabendazol, Benomyl + Thiram,
-Carbendazim, u otros debidamente
-calificados.
 Medicago sativa, La semilla proviene de semillero
 M. polymorpha, que fue oficialmente
 M. truncatula var. inspeccionado durante el
@@ -136,8 +122,6 @@ de Clavibacter michiganensis
 ssp. insidiosus, de acuerdo a
 resultado de análisis de
 laboratorio oficial.
-La partida se encuentra libre de
-Apion tenue (Col. Apionidae).
 La semilla ha sido sometida a
 tratamiento de fumigación contra
 Trogoderma granarium (Col.
@@ -267,9 +251,6 @@ de Clavibacter michiganensis
 ssp. insidiosus, de acuerdo a
 resultado de análisis de
 laboratorio oficial.
-La partida se encuentra libre de
-Apion africans, Apion aestivum
-y Apion virens (Col. Apionidae).
 Vicia spp. (excepto
 V. cracca La partida de semillas proviene
 y V. narbonensis) de cultivo libre o el
