@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación JM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de agosto de 2011, 13 de abril y 28 de agosto, ambas de 2012, otorgadas ante los Notarios Públicos de Santiago, don Arturo Barrios Arriagada, suplente del titular don Juan Facuse Heresi, la primera y la segunda y don Juan Facuse Heresi, la tercera.
