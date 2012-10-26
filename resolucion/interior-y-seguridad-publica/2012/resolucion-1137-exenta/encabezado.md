@@ -1,0 +1,3 @@
+AUTORIZA REALIZACIÓN DE RIFA A ESCUELA TÉCNICO PROFESIONAL DE COPIAPÓ
+Núm. 1.137 exenta.- Copiapó, 26 de septiembre de 2012.- Vistos: Lo dispuesto en el decreto N° 955 de 03.04.1974, del Ministerio del Interior, y sus posteriores modificaciones, reglamentario del art. 1° de la ley N° 10.262 y del artículo 1°, párrafo IV de la Ley N° 16.436 para la Realización de Rifas, Sorteos y Colectas; las facultades que me confiere el decreto supremo N° 969 de 1975, del Ministerio del Interior; artículo 2° letra p) de la ley N° 19.175; lo solicitado por la Escuela Técnico Profesional de Copiapó, mediante carta de fecha 29.08.2012 y oficio ord. N° 136, de 14.09.2012; y resolución N° 1.600, de 30.10.2008, de la Contraloría General de la República.
+Resuelvo:
