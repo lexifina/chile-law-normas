@@ -1,0 +1,1 @@
+Suspender, como medida provisional de conformidad con lo dispuesto en el artículo 32º de la ley Nº19.880, el Proceso Tarifario de la Concesionaria Fullcom S.A. correspondiente al periodo 2013-2018, en tanto no se resuelvan en definitiva las observaciones formuladas por la Contraloría General de la República en su dictamen indicado en literal c) de los considerandos.
