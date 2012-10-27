@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Hogar de Ancianos de Curepto", con domicilio en la provincia de Talca, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 27 de enero de 2011 y 22 de marzo de 2012, otorgadas ante los Notarios Públicos de Curepto, don Alejandro Lora Romero, la primera y de Santiago, don René Benavente Cash, la segunda.
