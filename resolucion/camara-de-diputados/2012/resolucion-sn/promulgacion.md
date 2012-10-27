@@ -1,0 +1,1 @@
+Téngase presente, comuníquese y publíquese esta resolución en el Diario Oficial.- Nicolás Monckeberg Díaz, Presidente de la Cámara de Diputados.- Adrián Álvarez Álvarez, Secretario General de la Cámara de Diputados.
