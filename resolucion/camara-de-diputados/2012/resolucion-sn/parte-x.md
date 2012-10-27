@@ -1,0 +1,3 @@
+1º.- Téngase por texto oficial del artículo 74 del Reglamento de la Cámara de Diputados así como su nuevo Libro Cuarto, "De la Comisión de Ética y Transparencia", pasando el actual Libro Cuarto a ser Quinto y los artículos 314 a 321 a ser 349 a 356 y del los nuevos artículos 1º y 2º transitorios, lo aprobado por ésta en las sesiones previamente indicadas.
+2º.- Sendos ejemplares del Reglamento con las modificaciones incorporadas, suscritos por el Presidente y el Secretario de la Cámara, se depositarán en la Secretaría de esta Corporación, en la Presidencia de la República y en el Senado.
+Al mencionado texto deberán conformarse las demás ediciones y publicaciones que se hagan del referido Reglamento.
