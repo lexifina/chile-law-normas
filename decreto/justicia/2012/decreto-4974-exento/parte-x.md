@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Chilena de las Artes", la que también podrá denominarse "CCA", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 20 de mayo de 2011, 26 de julio y 6 de septiembre, ambas de 2012, otorgadas ante los Notarios Públicos de Santiago, don Pablo Alberto González Caamaño, la primera y don Hernán Cuadra Gazmuri, la segunda y la tercera.
