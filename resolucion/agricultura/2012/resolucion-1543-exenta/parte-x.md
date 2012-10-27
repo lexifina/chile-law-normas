@@ -1,0 +1,2 @@
+I.- Levántense las medidas cuarentenarias dispuestas para la Polilla del Racimo de la Vid (Lobesia botrana) y elimínese el Polígono Nº 14, señalado en resolución exenta Nº 1.892, de fecha 3 de diciembre de 2010 , que Estableció Área Regulada por Polilla del Racimo de la Vid (Lobesia Botrana) en la Región del Maule.
+II.- En lo demás se encuentra plenamente vigente la resolución exenta Nº 1.892, de fecha 3 de diciembre de 2010, que Estableció Área Regulada por Polilla del Racimo de la Vid (Lobesia botrana) parcialmente en la Región del Maule.
