@@ -1,0 +1,2 @@
+"Artículo único.- Agrégase el siguiente inciso segundo al artículo 109 de la ley Nº 18.290, de Tránsito, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto con fuerza de ley Nº 1, de 2009, del Ministerio de Transportes y Telecomunicaciones :
+"No se entenderá, para efectos de esta ley, como condición física o psíquica deficiente, arrojar en el informe de alcoholemia o en el resultado de la prueba respiratoria que hubiere sido practicada por Carabineros de Chile, una dosificación igual o inferior a 0,3 gramos por mil de alcohol en la sangre.".".
