@@ -1,6 +1,6 @@
 # Decreto 1390 de 1990, Ministerio de Justicia: CONCEDE PERSONALIDAD JURIDICA Y APRUEBA ESTATUTOS A CORPORACION PRIVADA DE DESARROLLO SOCIAL ANTU, DE SANTIAGO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=160204&idVersion=1991-01-29>
-- Date: 1991-01-29 (LeyChile (BCN), versión «Texto Original» vigente desde el 29 de enero de 1991 (1991-01-29); publicada en el Diario Oficial el 29 de enero de 1991, promulgada el 31 de octubre de 1990)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=160204&idVersion=2012-10-29>
+- Date: 2012-10-29 (LeyChile (BCN), versión «Última Versión» vigente desde el 29 de octubre de 2012 (2012-10-29))
 - Text layer: html
 - Units: full text (no article headings found)
