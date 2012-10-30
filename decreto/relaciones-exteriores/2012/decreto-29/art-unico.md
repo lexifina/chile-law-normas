@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Materia de Cooperación en el Ámbito del Turismo entre el Gobierno de la República de Chile y el Gobierno de la República de Lituania, suscrito en Santiago, el 23 de julio de 2008; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
