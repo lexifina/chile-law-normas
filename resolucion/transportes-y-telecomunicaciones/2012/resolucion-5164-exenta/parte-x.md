@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra f) de los Vistos, en el sentido excluir de la misma la localidad de Coronel, VIII Región, la que en consecuencia, estará disponible en el concurso del tercer cuatrimestre de 2012.
