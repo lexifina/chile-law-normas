@@ -1,0 +1,5 @@
+1° Determínase, para los efectos previstos en el artículo 4º letra a) de la ley Nº 20.378 , que los montos diferenciados de subsidio a entregar por vehículo para el proceso de entrega 2012-2013, según zona de prestación de servicios e información disponible sobre tarifas y viajes, son los que constan en el cuadro siguiente:
+/a Para efectos de aplicación de la fórmula de cálculo, el Reglamento establece que se considerarán viajes urbanos y rurales menores a 50 kms.
+/b El monto de Subsidio Anual para los Servicios Urbanos no podrá ser menor a $457.036, que es el monto de subsidio a entregar en las zonas sin información de demanda urbana. El monto de Subsidio Anual para los Servicios Rurales no podrá ser menor a $370.785, que es el monto de subsidio a entregar en las zonas sin información de demanda rural.
+2º Publíquese la presente resolución en el Diario Oficial.
+3° Infórmese la presente resolución, mediante publicación en el sitio electrónico del Ministerio de Transportes y Telecomunicaciones, www.subtrans.cl.
