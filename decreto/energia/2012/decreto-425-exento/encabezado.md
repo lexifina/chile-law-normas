@@ -1,0 +1,3 @@
+FIJA PRECIOS DE PARIDAD PARA COMBUSTIBLES DERIVADOS DEL PETRÓLEO
+Núm. 425 exento.- Santiago, 30 de octubre de 2012.- Vistos: Lo dispuesto en la Ley Nº 20.402, que crea el Ministerio de Energía; en la ley Nº 20.493; en el decreto supremo Nº 332, de 2011, del Ministerio de Hacienda, que aprueba Reglamento para la aplicación del Sistema de Protección al Contribuyente ante las variaciones en los precios internacionales de los combustibles, creado por el Título II de la Ley Nº20.493, y otras materias; en el Oficio Ordinario Nº409/2012, de la Comisión Nacional de Energía; y en la resolución Nº 1600, de 2008, de la Contraloría General de la República.
+Decreto:
