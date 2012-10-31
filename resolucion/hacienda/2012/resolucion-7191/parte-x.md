@@ -1,0 +1,7 @@
+Modifícase la resolución Nº 2.675, de 03.06.10 , en los siguientes términos:
+1. Incorpórese el siguiente párrafo como último en el numeral 1.2:
+"Tratándose de vehículos tipo jeep, acogidos al inciso 2º de la regla 1 sobre Procedimiento de Aforo, procede su aplicación aun cuando el accesorio arribe al país con anterioridad o posterioridad a la llegada del vehículo." (Oficio circular Nº 236, de 11.06.87).
+2. Reemplázase el numeral 6.5.1 por el siguiente:
+"Cumplida la importación de todas las partes y piezas complementarias, el Despachador que intervenga en esta operación, dentro del plazo de 30 días hábiles, deberá comunicar dicha situación al Director Regional o Administrador de Aduana, correspondiente al lugar en que se encuentre depositada la máquina o aparato, con el objeto de verificar la exacta correspondencia de las diversas partes y piezas complementarias con la máquina incompleta a la cual será incorporada. La Aduana respectiva, deberá emitir el informe de afinamiento dentro del plazo de 15 días corridos, a contar de la fecha de solicitud de afinamiento.
+Las disposiciones contenidas en el numeral 6.5.1 no será aplicable a los vehículos tipo jeep que se acojan al inciso 2º de la Regla 1 sobre Procedimiento de Aforo, por encontrarse exceptuados del afinamiento contemplado para dicho procedimiento."
+La presente resolución empezará a regir cinco (5) días hábiles después de la fecha de su publicación en el Diario Oficial.
