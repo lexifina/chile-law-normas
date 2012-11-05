@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Patrimonio Etnográfico de Chile", que podrá usar también el nombre de "ONG Patrimonio Etnográfico de Chile", con domicilio en la provincia de Elqui, Cuarta Región de Coquimbo.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Nº 219, con fecha 23 de julio de 2010, en la Notaría de La Serena, de don Óscar Fernández Mora, bajo la suplencia de don Pedro Escandón Orellana, y la escritura pública de fecha 29 de agosto de 2011, otorgada ante el Notario Público titular de la citada Notaría.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
