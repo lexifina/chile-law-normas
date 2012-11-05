@@ -6,4 +6,5 @@ TÍTULO IV De las patentes y derechos municipales
 TÍTULO V De los horarios de funcionamiento
 TÍTULO VI Del funcionamiento y las prohibiciones
 TÍTULO VII De las fiscalizaciones y sanciones
+TÍTULO VIII Zonas limitadas para otorgamiento de patente
 Artículos Transitorios
