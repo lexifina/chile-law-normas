@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIONES EXENTAS Nos 2.186, 2.968, DE 2010, Y Nos 699 y 791, DE 2011, QUE LLAMAN A CONCURSO EN CONDICIONES ESPECIALES PARA PROYECTOS DE CONSTRUCCIÓN EN EL PROGRAMA FONDO SOLIDARIO DE VIVIENDA EN LAS REGIONES QUE INDICA
+Santiago, 30 de octubre de 2012.- Hoy se resolvió lo que sigue:
+Núm. 8.677 exenta.- Visto:
+a) El DS Nº 174 (V. y U.), de 2005, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Vivienda;
+b) El DS Nº 332 (V. y U.), de 2000, y sus modificaciones, que reglamenta Sistema de Atención Habitacional para Situaciones de Emergencia;
+c) La resolución exenta Nº 2.186 (V. y U.), de 2010, publicada en el Diario Oficial con fecha 12 de abril de 2010, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de construcción del Programa Fondo Solidario de Vivienda en su Capítulo Primero para las regiones que indica;
+d) La resolución exenta Nº 2.968 (V. y U.), de 2010, publicada en el Diario Oficial con fecha 22 de mayo de 2010, y sus modificaciones, que llama a concurso en condiciones especiales para Construcción de Viviendas en Sitio Propio con Proyecto Tipo, para el Programa Fondo Solidario de Vivienda para las regiones que indica;
+e) La resolución exenta Nº 699 (V. y U.), de 2011, publicada en el Diario Oficial con fecha 4 de febrero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para proyectos de construcción del Programa Fondo Solidario de Vivienda en su Capítulo Primero para las regiones que indica;
+f) La resolución exenta Nº 791 (V. y U.), de 2011, publicada en el Diario Oficial con fecha 10 de febrero de 2011, y sus modificaciones, que llama a concurso en condiciones especiales para Construcción de Viviendas en Sitio Propio con Proyecto Tipo, para el Programa Fondo Solidario de Vivienda, para las regiones que indica, y
+Considerando: La necesidad de agilizar los procedimientos de nuevas contrataciones de constructoras para retomar obras de construcción destinadas a beneficiarios con subsidios previamente asignados y con obras paralizadas o con contratos resciliados de manera anticipada por incumplimientos contractuales, y poder asignar recursos complementarios en los casos que sea necesario, dicto la siguiente
+Resolución:
