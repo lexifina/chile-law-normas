@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 2 de octubre de 2012, la renuncia voluntaria, presentada por don Pablo Wagner San Martín, RUT Nº 10.853.258-0, al cargo de Subsecretario de Minería, en el que fue designado mediante decreto supremo (A) Nº 41, de fecha 11 de marzo de 2010, del Ministerio de Minería .
