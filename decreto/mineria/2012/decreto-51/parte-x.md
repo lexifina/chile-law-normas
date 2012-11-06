@@ -1,0 +1,1 @@
+1º Desígnase, a contar del día 9 de octubre de 2012, al señor Francisco Orrego Bauzá, cédula nacional de identidad Nº 7.472.934-7, en el cargo de Subsecretario del Ministerio de Minería, quien por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
