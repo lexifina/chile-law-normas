@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 14 de septiembre de 2012, en el cargo de Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 5 de la E.U.S., a don Diego Roberto Ramírez Romero, RUT 11.527.950-5.
+2. Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
