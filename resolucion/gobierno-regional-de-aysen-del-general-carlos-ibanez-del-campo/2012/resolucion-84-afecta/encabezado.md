@@ -1,0 +1,13 @@
+APRUEBA REGLAMENTO REGIONAL, FONDO NACIONAL DE DESARROLLO REGIONAL PARA LAS ACTIVIDADES DE CARÁCTER SOCIAL Y DE REHABILITACIÓN DEL CONSUMO DE DROGAS LÍCITAS E ILÍCITAS
+Núm. 84 afecta.- Coyhaique, 10 de septiembre de 2012.- Vistos: Lo establecido en la Ley 19.175, sobre Gobierno y Administración Regional, modificada por la ley 19.194; ley 20.557 sobre Presupuesto del Sector Público para el presente año; en la partida 05 Ministerio del Interior-Gobiernos Regionales, glosa 02 numeral 2.1, común para todos los programas 02 de los Gobierno Regionales, y la resolución de la Contraloría General de la República N°1.600/2008, que fija normas sobre exención del trámite de Toma de Razón.
+Teniendo presente:
+1. La glosa 02, común para todos los programas 02 de las Gobiernos Regionales, numeral 2.1 de la Ley de Presupuestos del Sector Público del año 2012, que permite transferir recursos del Fondo Nacional de Desarrollo Regional (FNDR) a municipales o instituciones privadas sin fines de lucro.
+2. El Acuerdo N° 3242, de 8 de junio de 2012, que aprueba Reglamento "Para las Actividades de Carácter Social y de Rehabilitación del Consumo de Drogas Lícitas e Ilícitas".
+3. Que mediante el oficio N° 18.193, de fecha 29.03.12, de la Contraloría General de la República, ese Órgano de Control concluyó que este tipo de actos administrativos tenían la naturaleza de reglamentos regionales y, en consecuencia, debían ser enviados al trámite de toma de razón y posteriormente publicados en el Diario Oficial.
+4. El acuerdo del Consejo Regional de Aysén N° 3268, de 10 de julio de 2012, que aprueba Reglamento "Para las Actividades de Carácter Social y de Rehabilitación del Consumo de Drogas Lícitas e Ilícitas".
+5. Resolución exenta N° 9.886, de fecha 01.08.2012, de la Subsecretaría de Desarrollo Regional y Administrativo, que autoriza al Gobierno Regional de Aysén para subvencionar actividades de carácter social y de rehabilitación del consumo de drogas lícitas e ilícitas.
+6. La resolución N° 76, de fecha 08.08.2012, que aprueba Reglamento del Fondo Nacional de Desarrollo Regional para las Actividades de Carácter Social y de Rehabilitación del Consumo de Drogas Lícitas e Ilícitas.
+7. Oficio de la Contraloría Regional N° 002484, de fecha 23 de agosto de 2012, que representa resolución N° 76, de fecha 08.08.2012.
+8. El Acuerdo del Consejo Regional de Aysén N° 3313, de 31 de agosto de 2012, que aprueba modificaciones efectuadas al Reglamento "Para las Actividades de Carácter Social y de Rehabilitación del Consumo de Drogas Lícitas e Ilícitas".
+9. Las facultades que el ordenamiento jurídico me confiere.
+Resuelvo:
