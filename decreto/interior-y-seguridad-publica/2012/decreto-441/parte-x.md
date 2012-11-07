@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 24 de abril de 2012, como Intendente titular en la Región de Antofagasta, grado 1ºA EUR, del Escalafón del Servicio de Gobierno Interior, a don Pablo Antonio Toloza Fernández (11.736.541-7), quien por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales del Sr. Toloza Fernández se encuentran registrados en la Contraloría General de la República.
+4. Impútese el gasto correspondiente al 21.01.001, del Presupuesto del Servicio de Gobierno Interior.
