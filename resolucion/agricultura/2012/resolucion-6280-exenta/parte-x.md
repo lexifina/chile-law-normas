@@ -1,0 +1,1 @@
+1. Derógase la resolución Nº 1.999, de 2012 , que "Suspende en forma transitoria, la importación a Chile de animales vivos de las especies bovinas, ovinas y caprinas de los países afectados por el virus de Schmallenberg".
