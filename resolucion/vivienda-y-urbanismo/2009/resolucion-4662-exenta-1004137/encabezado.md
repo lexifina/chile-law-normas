@@ -1,4 +1,0 @@
-DELEGA FACULTAD DE ATENDER SOLICITUDES DE INFORMACIÓN FORMULADAS CONFORME AL TÍTULO IV DEL ARTÍCULO PRIMERO DE LA LEY Nº20.285 Y DEJA SIN EFECTO RESOLUCIÓN Nº4.402 EXENTA, DE 2009
-Santiago, 6 de julio de 2009.- Hoy se resolvió lo que sigue:
-Núm. 4.662 exenta.- Visto: Lo dispuesto en el Título IV del artículo primero de la ley Nº20.285, que aprobó la Ley de Transparencia de la Función Pública y de Acceso a la Información de la Administración del Estado; el decreto supremo Nº13, de 2009, del Ministerio Secretaría General de la Presidencia, que aprobó el Reglamento de la señalada ley; el artículo 41 de la ley Nº18.575, de Bases Generales de la Administración del Estado, en su texto refundido, coordinado y sistematizado, fijado por el DFL Nº1/19.653, de 2000, y la resolución Nº1.600, de 2008, de la Contraloría General de la República, dicto la siguiente
-Resolución:
