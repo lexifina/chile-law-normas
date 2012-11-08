@@ -1,0 +1,4 @@
+DEJA SIN EFECTO RESOLUCIÓN Nº 435 EXENTA, DE 2011, Y FIJA TRAZADOS A SERVICIOS DE LOCOMOCIÓN COLECTIVA RURAL E INTERURBANA AL INTERIOR DE LA ZONA URBANA DE LA COMUNA DE LOS LAGOS
+Núm. 821 exenta.- Valdivia, 12 de octubre de 2012.- Visto: Lo dispuesto en los artículos 53º y 57º del decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones; resolución exenta Nº435, de 2011, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Ríos; el oficio Ord. Nº 455, de 27 de julio de 2012, de la Ilustre Municipalidad de Los Lagos; el oficio Nº 527, de 8 de octubre de 2012, de la Segunda Comisaría de Carabineros Los Lagos, Prefectura Valdivia Nº 23 y la demás normativa aplicable.
+Considerando: Que resulta necesario efectuar un adecuado ordenamiento de los flujos de buses que operan en el Terminal de buses No Urbano de la comuna de Los Lagos y de aquellos que van en tránsito a otras comunas.
+Resuelvo:
