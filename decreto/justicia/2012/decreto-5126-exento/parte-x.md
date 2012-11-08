@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Pro Paciente Celíaco", con domicilio en la provincia de Concepción, Octava Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 12 de enero y 12 de junio, ambas de 2012, otorgadas ante el Notario Público de Concepción, don Ramón García Carrasco, la primera y la segunda.
