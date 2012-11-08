@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Eliminación Total del Consumo de Halones en Chile Fase II", suscrito en Santiago, con fechas 4 y 23 de abril de 2012, respectivamente; cúmplase y publíquese en la forma establecida en la ley 18.158.
