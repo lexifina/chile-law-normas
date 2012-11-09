@@ -1,0 +1,4 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico a la Base Militar Antártica Capitán General Bernardo O'Higgins Riquelme, conformada por el edificio de la antigua base y los vestigios de los cimientos de la Sala de Máquinas, por la Placa de los Caídos en Servicio, por el Busto a Bernardo O'Higgins, por la Gruta de la Virgen del Carmen y por la Primera Estación Sismográfica, todos ubicados en Tierra de O'Higgins, península Antártica, comuna Antártica, provincia de la Antártica Chilena, Región de Magallanes y de la Antártica Chilena.
+Los bienes y las áreas protegidas son las que se indican en el siguiente cuadro:
+.
+Los bienes y las áreas protegidas, cuyas superficies han sido detalladas en el cuadro precedente, se encuentran graficadas en los polígonos respectivos de los planos adjuntos, los cuales forman parte del presente acto administrativo.
