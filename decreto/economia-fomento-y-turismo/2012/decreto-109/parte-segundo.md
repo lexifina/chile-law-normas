@@ -1,0 +1,1 @@
+Artículo segundo: Impútese el gasto que irrogue la dictación del presente decreto a la partida 07, capítulo 01, programa 01, subtítulo 24, ítem 03 y asignación 472; del presupuesto de la Subsecretaría de Economía y Empresas de Menor Tamaño, del año que corresponda.
