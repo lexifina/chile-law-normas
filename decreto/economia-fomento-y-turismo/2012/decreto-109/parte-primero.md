@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar de la total tramitación de presente decreto y por un período de tres años, a doña Carmen Iglesias Muñoz abogado, cédula nacional de identidad Nº 8.619.096-6, como miembro titular del Tribunal de Propiedad Industrial.
