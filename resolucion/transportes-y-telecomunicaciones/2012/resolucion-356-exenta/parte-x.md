@@ -1,0 +1,3 @@
+1º Fíjanse en tres (3) el número máximo de variantes para cada recorrido troncal para los taxis colectivos que prestan servicios urbanos en las vías de la ciudad de Mulchén.
+2º Agréguese a la resolución exenta Nº 1, de 1992 , modificada por las resoluciones exentas Nº 53, de 1995, Nº 61, de 2004, Nº 123, de 2004, Nº 309, de 2009 y Nº 283, de 2010, todas citadas en el Visto, a continuación del punto aparte del resuelvo único, lo siguiente:
+"Respecto a los servicios de taxis colectivos que presten servicios en las vías de la ciudad de Mulchén, se fija en 50%, como mínimo, la coincidencia entre el trazado variante y el trazado troncal.".
