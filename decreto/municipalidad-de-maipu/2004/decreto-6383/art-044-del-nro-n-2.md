@@ -151,7 +151,7 @@ de Guatemala Germán Riesco 3315
 Vargas y Arcaya Asunción 1440
 64 Escuela Vicente
 Reyes Palazuelos Elizabeth Heisse 500
-65 Franz Liszt Carmen 1294
+65 Franz Liszt Diego de Almagro 351
 66 Industrial
 Domingo Matte Pérez Cuatro Alamos 215
 67 Instituto América Ordoñez 645
