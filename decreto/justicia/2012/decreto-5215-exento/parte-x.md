@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de las Mujeres Chinas Residentes en Chile", la que podrá usar también el nombre de "CMCRC", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de diciembre de 2011 y 22 de junio de 2012, otorgadas ante la Notario Público de Santiago, doña María Angélica Zagal Cisternas.
