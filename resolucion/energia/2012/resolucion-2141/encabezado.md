@@ -1,0 +1,6 @@
+DESIGNA JEFE DE LA UNIDAD DE EXPERIENCIA DEL CLIENTE Y ASIGNA FUNCIONES DE CARÁCTER DIRECTIVO A PROFESIONAL QUE INDICA
+Núm. 2.141.- Santiago, 31 de octubre de 2012.- Vistos: El DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; la ley Nº 18.410, orgánica de esta Superintendencia; lo previsto en la Glosa 2 de la Ley Nº 20.557, Presupuesto del Sector Público año 2012 atingente a la SEC, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º La reestructuración de los procesos de gestión de reclamos interpuestos por particulares consumidores y propietarios en cuestiones derivadas de los cuerpos legales y reglamentarios que a esta Superintendencia le corresponde fiscalizar.
+2º Que la citada reestructuración se ha realizado con el propósito de permitir, entre otras cosas, una gestión más eficiente y efectiva en el flujo y resolución final de los reclamos.
+Resuelvo:
