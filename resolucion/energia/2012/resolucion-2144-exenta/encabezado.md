@@ -1,0 +1,6 @@
+ESTABLECE UNIDAD DE COORDINACIÓN Y ASESORÍA
+Núm. 2.144 exenta.- Santiago, 5 de noviembre de 2012.- Vistos: El DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la ley Nº18.410, orgánica de esta Superintendencia, lo previsto en la glosa 2 de la ley Nº 20.557, Presupuesto del Sector Público año 2012 atingente a la SEC, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º Que a partir del año 2010, esta Superintendencia ha experimentado un incremento permanente en los reclamos interpuestos por consumidores y particulares, los que hasta la fecha, han sido resueltos por diferentes unidades de este organismo, aplicando un criterio en función de las materias reclamadas.
+2º Que dicho incremento requiere, en la actualidad, la adopción de una nueva estructura, que permita abordar de manera adecuada, eficiente y efectiva los reclamos recibidos.
+Resuelvo:
