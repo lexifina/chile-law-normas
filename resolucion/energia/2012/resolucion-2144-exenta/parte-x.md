@@ -1,0 +1,3 @@
+1º Incorpórase y establécese la siguiente unidad funcional:
+Unidad de Experiencia del Cliente, cuya función será asesorar y apoyar al Superintendente y a los Directores Regionales en la labor de velar por la calidad de los servicios que se entregue a los usuarios y consumidores que reclamen ante la Superintendencia. En particular, prestará asesoría y apoyo, en lo relativo a recibir, gestionar, responder y resolver de manera oportuna y clara todas las consultas, solicitudes, reclamos y recursos derivados de esos requerimientos, que realicen los usuarios a nivel nacional.
+2º Remítase copia del presente acto a todas las jefaturas del Servicio, sin perjuicio de que sea difundido a todo el personal a través de correo electrónico institucional.
