@@ -1,0 +1,2 @@
+ARTÍCULO 52º.- La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras, de servicio y locales graficadas en los planos PRCM-2A, PRCM-2B y PRCM-2C y cuya identificación, ancho entre líneas oficiales y demás características, se señalan más adelante.
+Sin perjuicio de lo anterior, en la zona excluida al desarrollo urbano la vialidad estructurante de la comuna será la que define el Plan Regulador Metropolitano de Santiago.
