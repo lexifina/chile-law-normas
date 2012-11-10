@@ -1,0 +1,1 @@
+2.- Apruébese el siguiente: "Texto Aprobatorio de la Modificación al Plan Regulador Comunal Nº 2: MPRCM-Nº 2 MODIFICACIÓN PLAN REGULADOR COMUNAL DE MAIPÚ ACTUALIZACIÓN, MODIFICACIÓN Y PRECISIÓN NORMATIVA
