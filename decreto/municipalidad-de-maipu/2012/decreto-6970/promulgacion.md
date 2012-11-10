@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a todas las Direcciones Municipales, al H. Concejo Municipal, Secretaría Municipal y archívese.- Alberto Undurraga Vicuña, Alcalde.- Gustavo Ojeda Espinoza, Secretario Municipal.
