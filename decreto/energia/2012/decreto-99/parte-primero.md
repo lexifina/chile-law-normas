@@ -1,0 +1,1 @@
+Primero: Fíjense a Eletrans S.A. los Derechos de Explotación y Ejecución del Proyecto "Nueva Línea Cardones - Diego de Almagro 2x220 kV: tendido del primer circuito", del plan de expansión del Sistema de Transmisión Troncal del SIC, establecido mediante decreto exento Nº 115, y fíjense las condiciones y términos para su ejecución y explotación.
