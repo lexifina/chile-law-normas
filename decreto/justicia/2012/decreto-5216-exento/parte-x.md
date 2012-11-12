@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Capacitación Filadelfia", pudiendo usar la denominación abreviada "Fundación Filadelfia", con domicilio en la provincia de Colchagua, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de enero y 27 de junio, ambas de 2012, otorgadas ante el Notario Público de San Fernando, don Carlos Guzmán Baigorria, la primera y la segunda.
