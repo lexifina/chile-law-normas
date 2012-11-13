@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 7.060 (V. y U.), de 2012 , en el sentido de agregar en su único Resuelvo, a continuación de "Comité", la expresión "de Vivienda Alto Refugio 2" y reemplazar la palabra "Peralillo" por "Pichilemu".
