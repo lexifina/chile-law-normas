@@ -1,2 +1,0 @@
-INSTRUYE SOBRE CAMBIO DE SUJETO DE DERECHO DEL IMPUESTO AL VALOR AGREGADO EN LAS VENTAS DE MEDIOS DE PREPAGO DE TELEFONIA E INTERNET QUE SEÑALA
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 109 del 25 de octubre de 2005 que establece:
