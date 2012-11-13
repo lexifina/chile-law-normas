@@ -1,0 +1,2 @@
+Modifícase la resolución exenta Nº 7.059 (V. y U.), de fecha 31 de agosto de 2012 , en el sentido de reemplazar su Resuelvo único por el siguiente:
+"Exímase a los Comités de Vivienda "Las Polillas del Desierto", de la comuna de Copiapó y "Juntos Creciendo", de la comuna de Diego de Almagro, del requisito de postulación a que se refiere la letra a) del inciso final del artículo 19, del DS Nº49 (V. y U.), de 2011.".
