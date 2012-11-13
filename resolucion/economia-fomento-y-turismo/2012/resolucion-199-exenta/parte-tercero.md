@@ -1,0 +1,1 @@
+Artículo tercero: Convalídense todos los actos comprendidos en los dos artículos anteriores, que hayan sido firmados por el Subsecretario de Economía y Empresas de Menor Tamaño entre los días 3 y 5 de octubre de 2012.
