@@ -1,0 +1,3 @@
+1.- Derógase resolución (V. y U.) Nº 610, de 2001.
+2.- Establécese que durante la ausencia o impedimento de don Julio Alberto Calderón Martínez, RUN Nº 6.930.524-5, Secretario Regional Ministerial de la Región de Antofagasta, grado 4 EUR, dicho cargo será subrogado en primer lugar por don Juan Gonzalo Godoy Barrientos, RUN Nº 5.278.288-0, Jefe del Departamento Desarrollo Urbano, y en segundo lugar por don Víctor Eduardo Gálvez Astudillo, RUN Nº 9.790.639-4, Jefe del Departamento Planes y Programas, ambos grado 5 EUR, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
+3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
