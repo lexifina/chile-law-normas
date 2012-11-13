@@ -1,4 +1,0 @@
-MODIFICA RESOLUCIÓN N° 10 EXENTA, DE 2011
-Núm. 180 exenta.- Santiago, 8 de octubre de 2012.- Vistos: Lo dispuesto en la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en el decreto ley N° 2.757, de 1979; en la resolución ministerial exenta N° 10, de 2011, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
-Considerando: Que mediante resolución ministerial exenta N° 10, de 2011, se delegó en don Rodrigo Humberto Hernández Benítez, y en ausencia de éste, en doña Carolina Ornela Morales Placencia y don Jaime Martínez Mardones, la facultad de firmar una serie de actos bajo la fórmula "Por orden del Ministro".
-Resuelvo:
