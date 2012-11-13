@@ -1,2 +1,0 @@
-Artículo primero: Reemplázase, en el inciso primero del artículo primero de la resolución ministerial exenta N° 10, de 2011 , la frase comprendida entre las expresiones "delégase" y "se indican:" por la siguiente nueva:
-"Delégase a don Tomás Flores Jaña, Subsecretario de Economía y Empresas de Menor Tamaño y, en caso de ausencia de éste, a doña Macarena Letelier Velasco, Jefa de la División Jurídica del Ministerio de Economía, Fomento y Turismo, en ese orden, la facultad de firmar bajo la fórmula "Por orden del Ministro", los actos que a continuación se indican:".
