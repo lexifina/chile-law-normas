@@ -1,0 +1,6 @@
+DELEGA FACULTAD DE FIRMA QUE INDICA
+Núm. 199 exenta.- Santiago, 8 de noviembre de 2012.- Vistos: Lo dispuesto en los artículos 5º y 41º del decreto con fuerza de ley Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; lo dispuesto en el decreto ley Nº 2.757, de 1979; en la ley Nº 19.496, modificada por la ley Nº 19.955; en la ley Nº 20.557; en la resolución ministerial exenta Nº 106, de 2012, de esta Secretaría de Estado, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que, de acuerdo con lo dispuesto en la Glosa 02 de la Partida 07, Capítulo 01, Programa 01, del Presupuesto de la Subsecretaría de Economía y Empresas de Menor Tamaño para el año 2012, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del Jefe de Servicio, en la que deberán precisarse las referidas funciones, no pudiendo dicho personal exceder de 18 funcionarios.
+Que entre los días 3 y 5 de octubre de 2012, el Subsecretario de Economía y Empresas de Menor Tamaño firmó, en nombre del Ministro, algunos de los actos que mediante la presente resolución se vienen en delegar.
+Resuelvo:
