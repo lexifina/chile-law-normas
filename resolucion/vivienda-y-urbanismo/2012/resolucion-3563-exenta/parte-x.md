@@ -1,4 +1,4 @@
-1. Establécese el siguiente Cuadro Normativo y Tabla de Espacios y Usos Mínimos para el Mobiliario que contempla las características, superficies, dimensiones y espacios de separación que deben cumplir como mínimo, las viviendas construidas o adquiridas a través del Programa Fondo Solidario de Elección de Vivienda, contenido en el DS Nº 49 (V. y U.), de 2011 :
+1. Establécese el siguiente Cuadro Normativo y Tabla de Espacios y Usos Mínimos para el Mobiliario que contempla las características, superficies, dimensiones y espacios de separación que deben cumplir como mínimo, las viviendas construidas o adquiridas a través del Programa Fondo Solidario de Elección de Vivienda, contenido en el DS Nº 49 (V. y U.), de 2011:
 CUADRO NORMATIVO Y TABLA DE ESPACIOS Y USOS MÍNIMOS PARA EL MOBILIARIO
 Para viviendas del Fondo Solidario de Elección de Vivienda regulado por el DS Nº 49 (V. y U.), 2011
 REQUERIMIENTOS GENERALES
