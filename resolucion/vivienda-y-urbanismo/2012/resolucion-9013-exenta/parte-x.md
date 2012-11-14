@@ -1,0 +1,1 @@
+1. Modifícase la resolución exenta Nº 3.563, de fecha 10 de mayo de 2012 , en el sentido de reemplazar en el Resuelvo 1, el Cuadro Normativo y Tabla de Espacios y Usos Mínimos para el Mobiliario del Programa Fondo Solidario de Elección de Vivienda, contenido en el DS Nº 49 (V. y U.), de 2011, por el siguiente:
