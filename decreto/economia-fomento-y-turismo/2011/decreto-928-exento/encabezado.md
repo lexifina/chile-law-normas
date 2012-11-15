@@ -1,3 +1,0 @@
-FIJA ORDEN DE SUBROGACIÓN DEL VICEPRESIDENTE EJECUTIVO DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN, Y DEROGA DECRETO N° 859 EXENTO, DE 2010
-Núm. 928 exento.- Santiago, 11 de octubre de 2011.- Vistos: Lo dispuesto en la letra a) del artículo 81 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto exento N° 859, de 2010, del Ministerio de Economía, Fomento y Turismo; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y en los demás antecedentes que se acompañan.
-Decreto:
