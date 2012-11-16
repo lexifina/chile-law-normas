@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 26 de septiembre de 2012, a don Jorge Ernesto Hermann Anguita, ingeniero comercial, cédula nacional de identidad Nº10.839.986-4, en el cargo de Ministro Suplente Economista, en el Tribunal de Defensa de la Libre Competencia y hasta el 12 de mayo de 2014.
