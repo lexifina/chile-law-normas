@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Carlos Antonio Parada Abate, RUN Nº 7.516.380-0, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio de la República, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
