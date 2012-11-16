@@ -1,0 +1,1 @@
+IV. No obstante lo señalado en el número III anterior, el oficio circular Nº 993 que se deroga, permanecerá vigente para el solo efecto de la tramitación de las observaciones que se hayan formulado con anterioridad a la publicación de la presente resolución en el Diario Oficial.
