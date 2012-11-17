@@ -1,8 +1,7 @@
 APÉNDICE
 Este apéndice es parte integrante de la norma técnica que establece la numeración para servicios de emergencia y el procedimiento de asignación correspondiente.
 .
-NÚMERO SERVICIO DE EMERGENCIA PARA TENER
-ACCESO A
+NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
 136 Cuerpo de Socorro La recepción de
 Andino de Chile llamadas
 Atendidas
@@ -38,3 +37,14 @@ para el servicio de
 atención de urgencia
 de dicha entidad a nivel
 nacional.
+Número Servicio de Para tener acceso a
+Emergencia
+1410 Fono Emergencia La recepción de llamadas
+Peñaflor atendidas por personal
+de la Oficina de Seguridad
+Ciudadana de la
+Municipalidad
+de Peñaflor, respecto de
+situaciones de emergencia
+que ocurran en dicha
+comuna.
