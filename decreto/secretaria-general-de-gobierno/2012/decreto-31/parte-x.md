@@ -1,0 +1,2 @@
+1. Nómbrase, a contar de esta fecha, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Atacama, de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 6 de la EUS, a don Carlos Ramón Salinas Holger, RUT: 7.052.955-6.
+2. Por razones de buen servicio, la persona antes mencionada deberá asumir en esta fecha sus funciones y no esperar la total tramitación del presente decreto.
