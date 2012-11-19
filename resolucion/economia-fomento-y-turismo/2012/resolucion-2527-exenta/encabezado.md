@@ -1,0 +1,6 @@
+FIJA PERÍODOS DE DESCANSO COORDINADO PARA LOS CENTROS DE CULTIVO DE PECES UBICADOS EN LOS RÍOS Y LAGOS QUE INDICA DE LA XIV REGIÓN DE LOS RÍOS
+Núm. 2.527 exenta.- Valparaíso, 8 de noviembre de 2012.- Visto: Lo informado por la Dirección Regional de Pesca y Acuicultura de la XIV Región de Los Ríos; lo dispuesto en el DFL Nº 5, de 1983; el DS 430, de 1991, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892, Ley General de Pesca y Acuicultura, del Ministerio de Economía, Fomento y Reconstrucción, actualmente Ministerio de Economía, Fomento y Turismo, y sus modificaciones; la ley Nº 19.880; el DS Nº 319, de 2001, del Ministerio antes citado, que aprueba el Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas y sus modificaciones; y, la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1º Que, de acuerdo a lo dispuesto en el inciso primero del artículo 23 Ñ del DS 319 , citado en Visto, cada doce meses los centros de cultivo de peces ubicados en ríos y lagos deberán retirar todos los ejemplares por el plazo mínimo de un mes.
+2º Que, la misma disposición agrega, que dicho descanso debe ser coordinado entre los centros de cultivo que se ubiquen en el mismo río o lago, lo que se determinará por resolución del Servicio.
+Resuelvo:
