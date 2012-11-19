@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 2 de septiembre de 2012, como Intendente titular en la Intendencia Región de Magallanes y Antártica Chilena, grado 1A EUR, del Escalafón del Servicio de Gobierno Interior, a don Mauricio Sergio Peña y Lillo Correa (8.340.343-8), quien, por razones impostergables de buen servicio, debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la Ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Impútese el gasto correspondiente al ítem 21.01.001, del Presupuesto del Servicio de Gobierno Interior.
