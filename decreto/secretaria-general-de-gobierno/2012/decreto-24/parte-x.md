@@ -1,0 +1,1 @@
+Acéptase, a contar del día 19 de junio de 2012, la renuncia voluntaria presentada por don Juan Antonio Pérez Marín, RUT: 12.710.607-K, Secretario Regional Ministerial de Gobierno de la Región de Atacama, funcionario de planta, grado 6 de la EUS.
