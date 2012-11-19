@@ -1,0 +1,1 @@
+Artículo tercero: Vélese por Departamento de Fomento de las Artes e Industrias Creativas, en coordinación con la Secretaría del Fondo de Fomento de la Música Nacional, y el Gabinete del Ministro Presidente de este Consejo, el fiel cumplimiento de lo ordenado en el artículo precedente.
