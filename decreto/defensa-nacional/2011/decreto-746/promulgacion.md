@@ -1,0 +1,2 @@
+Anótese, tómese razón, registrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Allamand, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.
+Lo que se transcribe para su conocimiento.- Gustavo Iván Arcaya Pizarro, Subsecretario para las Fuerzas Armadas Subrogante.
