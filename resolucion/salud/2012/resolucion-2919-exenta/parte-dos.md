@@ -1,0 +1,1 @@
+Dos. Los titulares de registros sanitarios de productos farmacéuticos concedidos antes del día 25 de diciembre de 2011 que hayan sido o tengan autorizados dos o más fabricantes de principios activos, deberán optar por uno solo de ellos, realizando la correspondiente declaración ante este Instituto dentro del plazo de un año contado desde el día 25 de diciembre de 2011.
