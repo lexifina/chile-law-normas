@@ -1,0 +1,7 @@
+ESTABLECE REQUISITOS PARA LA EXPORTACIÓN DE VINOS
+Núm. 6.570 exenta.- Santiago, 8 de noviembre de 2012.- Vistos: Lo dispuesto en la Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; lo dispuesto en la Ley N° 18.575, Orgánica Constitucional sobre Bases Generales de la Administración del Estado; en la ley N° 18.455 ; en el decreto supremo N° 78, de 1986, del Ministerio de Agricultura ; en la resolución exenta N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que el Servicio es la autoridad oficial encargada de establecer y velar por el cumplimiento de la normativa vigente en relación a la producción, elaboración, envasado, guarda, comercialización, importación, exportación y transporte de alcoholes etílicos, bebidas alcohólicas, subproductos alcohólicos y vinagres.
+2. Que los interesados podrán pedir que el Servicio o los laboratorios autorizados certifiquen la naturaleza, denominación, potabilidad, calidad, materias primas empleadas, procedimientos utilizados y otras características de los productos, para lo cual las muestras de las partidas que se amparen con la certificación deberán ser captadas directamente por la entidad que deba efectuar dicha certificación.
+3. Que es necesario que los vinos para la exportación cumplan con los requisitos y condiciones de inocuidad y trazabilidad exigidos por la normativa nacional y los países de destino del producto.
+Resuelvo:
