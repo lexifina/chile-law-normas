@@ -1,0 +1,8 @@
+NOMBRA A DON MAURICIO ANDRÉS FABRY OTTE EN LA PLANTA DE CARGOS DEL PARQUE METROPOLITANO DE SANTIAGO
+Santiago, 12 de septiembre de 2012.- Hoy se decretó lo que sigue:
+Núm. 47.- Visto: Lo dispuesto en los artículos 4° y 7° del DFL N° 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; art. 32 N° 10 del decreto N° 100, de 2005, de la Segpres que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; art. 40 del DFL N° 1, de 2000, de la Segpres, que fija el texto refundido, coordinado y sistematizado de la Ley 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley N° 19.179, Título II, que fija la Planta de Cargos del Parque Metropolitano de Santiago; el artículo quincuagésimo séptimo de la ley N° 19.882; el DS N° 42, de 2007, del Ministerio de Hacienda; la resolución (V. y U.) N° 8, de 2012; la resolución N° 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Teniendo presente:
+a) Que con arreglo a las disposiciones de la ley N° 19.882, sobre Selección de los Altos Directivos Públicos, el Director Nacional del Servicio Civil ha remitido la información para proceder a la tramitación del nombramiento en el cargo de Director Parque Metropolitano de Santiago grado 3 EUR.
+b) Que mediante decreto N° 904, de 16 de agosto de 2010, del Ministerio de Hacienda, se fijó el porcentaje de Asignación de Alta Dirección Pública para el Director del Parque Metropolitano de Santiago.
+c) Que el nombramiento que se dispone no excede la dotación de cargos que fijó el presupuesto de la Nación para el año 2012,
+Decreto:
