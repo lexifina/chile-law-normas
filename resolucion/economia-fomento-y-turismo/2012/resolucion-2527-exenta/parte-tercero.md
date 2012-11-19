@@ -1,0 +1,1 @@
+Artículo tercero: Los titulares de los centros de cultivo que no den cumplimiento a los períodos de descanso fijados en la presente resolución, serán sancionados de conformidad con lo dispuesto en el artículo 118 ter de la Ley General de Pesca y Acuicultura.
