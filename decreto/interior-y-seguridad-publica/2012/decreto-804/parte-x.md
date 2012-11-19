@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del 23 de julio de 2012, como Gobernadora Provincial titular de Huasco grado 3º EUR, en el Escalafón del Servicio de Gobierno Interior, a doña Berta Andrea Torres Licuime (5.187.620-2) quien, por razones impostergables de buen servicio, debió asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la Ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Los antecedentes personales de la Sra. Berta Andrea Torres Licuime se encuentran registrados en la Contraloría General de la República.
+4.- Impútese el gasto correspondiente al ítem 21.01.001, del Presupuesto del Servicio de Gobierno Interior.
