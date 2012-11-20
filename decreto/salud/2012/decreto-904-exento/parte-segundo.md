@@ -1,0 +1,1 @@
+Artículo segundo.- Sin perjuicio de lo dispuesto en el artículo anterior, dicho plazo no será aplicable a los productos farmacéuticos que contengan los principios activos listados en el artículo 1º letra a) del decreto exento Nº 864, de 24 de octubre de 2012, del Ministerio de Salud, los cuales se regirán por el plazo establecido en el artículo 4º del mismo decreto.
