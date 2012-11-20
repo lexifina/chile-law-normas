@@ -1,0 +1,1 @@
+Artículo tercero.- Déjase establecido que las listas de productos de referencia para los estudios de equivalencia terapéutica, aprobados por el artículo tercero del decreto exento Nº 500, de 2012, del Ministerio de Salud, y sus modificaciones, se encuentran vigentes y exigibles.
