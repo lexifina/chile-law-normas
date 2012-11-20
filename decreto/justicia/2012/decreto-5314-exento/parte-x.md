@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación de Capacitación San Vicente de Paul", pudiendo usar la denominación abreviada "SVPaulCapacita", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de enero, 5 de junio y 1 de agosto, todas de 2012, otorgadas ante la Notario Público de Santiago, doña María Loreto Zaldívar Grass, suplente del titular don Patricio Zaldívar Mackenna.
