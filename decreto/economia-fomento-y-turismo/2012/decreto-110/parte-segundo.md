@@ -1,0 +1,1 @@
+Artículo segundo: Compleméntese el artículo primero del decreto Nº 434, de 16 de agosto de 1979, del Ministerio de Economía, Fomento y Turismo , en el sentido de adicionar a las unidades señaladas en su artículo primero, las unidades indicadas en el artículo primero del presente decreto.
