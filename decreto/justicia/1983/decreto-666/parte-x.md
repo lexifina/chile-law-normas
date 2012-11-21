@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Centro de Padres Escuela Número 87 República del Ecuador", con domicilio en la ciudad de Santiago, provincia de Santiago, Región Metropolitana.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que da testimonio el instrumento protocolizado bajo el N° 11, con fecha 4 de Mayo de 1983, ante el Notario Público de Santiago, don Samuel Fuchs Brotfeld.
-3.- La corporación, cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
