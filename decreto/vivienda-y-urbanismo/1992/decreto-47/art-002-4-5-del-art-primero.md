@@ -1,1 +1,2 @@
 Artículo 2.4.5. Los edificios o instalaciones a que alude el artículo anterior, podrán tener sus accesos y salidas frente a vías expresas sólo a través de una calle de servicio o cuando no puedan comunicarse directamente con vías de menor categoría.
+En los casos en que un proyecto se emplace en un predio con frente a dos o más vías de distinta categoría, podrán contemplar sus accesos y salidas por la vía de menor categoría.
