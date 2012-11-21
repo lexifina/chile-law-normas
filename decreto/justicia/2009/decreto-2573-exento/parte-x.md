@@ -1,2 +1,0 @@
-l.- Concédese personalidad jurídica a la entidad denominada "Fundación Deportes para Todos", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de agosto y 14 de octubre de 2008 y 22 de abril de 2009, otorgadas ante los Notarios Públicos de Santiago, don René Benavente Cash, la primera y tercera y don Juan Francisco Álamos Ovejero, reemplazante del titular don René Benavente Cash, la segunda.
