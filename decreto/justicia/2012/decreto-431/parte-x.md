@@ -1,0 +1,1 @@
+Desígnase como integrantes del Consejo Directivo de la Academia Judicial, a don Humberto Raúl Ignacio Nogueira Alcalá, RUN Nº 5.869.169-0, y a don Jorge Miguel Otero Lathrop, RUN Nº 2.470.399-1, en conformidad a lo dispuesto en el artículo 2º letra h) de la ley Nº 19.346 , de 1994, y por el período que el mismo señala.
