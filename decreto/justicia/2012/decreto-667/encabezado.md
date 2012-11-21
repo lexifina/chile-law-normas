@@ -1,0 +1,4 @@
+CONCEDE PERSONALIDAD JURÍDICA Y APRUEBA ESTATUTOS A " CORPORACIÓN REGIONAL DE DESARROLLO, EMPRENDIMIENTO E INNOVACIÓN PARA LA COMPETITIVIDAD DE LA REGIÓN DEL BIOBÍO"
+Santiago, 10 de octubre de 2012.- Hoy se decretó lo que sigue:
+Núm. 667.- Vistos: Estos antecedentes, lo dispuesto en la cuarta disposición transitoria de la ley N° 20.500, de 2011, sobre Asociaciones y Participación Ciudadana en la Gestión Pública; en el DFL N° 1/ 19.175, de 2005, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N° 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el decreto supremo de Justicia N° 924, de 1981, y sus modificaciones, sobre materias que serán suscritas por las autoridades que se indican con la fórmula "Por orden del Presidente de la República"; en la resolución de la Contraloría General de la República N° 1.600, de 2008; y lo informado por el Consejo de Defensa del Estado,
+Decreto:
