@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 5 de noviembre de 2012, como Ministro del Interior y Seguridad Pública, a don Andrés Pío Bernardino Chadwick Piñera (RUT Nº 6.615.850-0), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
