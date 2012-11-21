@@ -1,0 +1,9 @@
+REGLAMENTO QUE FIJA PROCEDIMIENTO PARA SOLICITAR ANTECEDENTES DE QUE DISPONGA EL SERVICIO DE IMPUESTOS INTERNOS DE LOS DEUDORES DE CRÉDITO UNIVERSITARIO
+DECRETO SUPREMO Nº 333.- Santiago, 27. SET.2011.
+Considerando:
+Que, la Ley N° 19.287 faculta en su artículo noveno, inciso segundo, al Administrador General del Fondo Solidario de Crédito Universitario de las universidades establecidas en el artículo 1° del DFL N° 4 de 1981, del Ministerio de Educación para verificar la información suministrada por los deudores, con todos los antecedentes de que se disponga, entre otras instituciones, el Servicio de Impuestos Internos.
+Que, para implementar y para hacer posible la aplicación de la Ley, es necesario dictar el reglamento pertinente que regule el procedimiento aplicable para cumplir con el mandato del artículo noveno, inciso tercero de la Ley N° 19.287.
+Que el artículo 6° del Decreto Supremo N° 938 de 1995, del Ministerio de Educación, entrega al Ministerio de Educación la obligación de supervisar el proceso de verificación de información indicado en dicha norma.
+Vistos: Lo establecido por la Ley N° 19.628, sobre Protección de la vida privada, el Artículo 9° de la ley N° 19.287, la Ley N° 19.880, que establece Bases de los Procedimientos Administrativos que rigen los Actos de la Administración del Estado y el Artículo 5° de la Ley N° 18.575, sobre Bases Generales de la Administración del Estado, el artículo 6° del Decreto Supremo N° 938 de 1995, del Ministerio de Educación, y lo dispuesto en la Resolución N° 1.600 de 2008, de la Contraloría General de la República.
+Decreto:
+Apruébase el Reglamento del artículo 9° de Ley N° 19.287 , que regula el procedimiento mediante el cual, el Servicio de Impuestos Internos, proporcionará los antecedentes necesarios para verificar la información suministrada por los deudores de créditos universitarios, regulado por la ley N° 19.287 y modificaciones.
