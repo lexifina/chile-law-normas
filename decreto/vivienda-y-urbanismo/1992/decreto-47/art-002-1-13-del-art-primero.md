@@ -10,7 +10,7 @@ e) Fijar alturas de cierro en su frente hacia espacios públicos o disminuirlas 
 f) Disminuir los ochavos dentro de los márgenes establecidos en el artículo 2.5.4. de esta Ordenanza.
 g) Disminuir o incrementar las rasantes, dentro de los márgenes establecidos en el inciso sexto del artículo 2.6.3. de esta Ordenanza.
 h) Disminuir los distanciamientos mínimos a los medianeros hasta los márgenes establecidos en el inciso octavo del artículo 2.6.3. de esta Ordenanza.
-i) Incrementar o disminuir la dotación de estacionamientos hasta en un 30%.
+i) Incrementar o disminuir la dotación de estacionamientos.
 j) Fijar disposiciones relativas a cuerpos salientes de conformidad a lo establecido en el numeral 2 del artículo 2.7.1. de esta Ordenanza y disposiciones sobre los cuerpos salientes de la línea de edificación sobre los antejardines.
 Las enmiendas que alteren los márgenes en cada condición de edificación podrán ser ejercitadas en forma parcial, sucesiva o total dentro de la vigencia de cada Plan Regulador Comunal, pero en ningún caso la suma total de ellas podrá exceder los porcentajes antes indicados para cada condición. Las enmiendas que se aprueben conforme a este artículo deberán comprender, homogéneamente, zonas o subzonas del Plan, o bien, parte de ellas.
 Las enmiendas reglamentadas en el presente artículo se sujetarán al procedimiento previsto en los incisos segundo, tercero, cuarto y quinto del artículo 2.1.11. de la presente Ordenanza General.
