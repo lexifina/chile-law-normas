@@ -1,2 +1,0 @@
-1. Suspéndese, en forma transitoria y como medida preventiva, la internación a Chile de mercancías de origen animal que puedan portar el virus de Fiebre Aftosa, procedentes de la República del Paraguay.
-2. Esta medida tendrá vigencia hasta que el Servicio Veterinario Oficial de la República del Paraguay, acredite que el país no registra focos de enfermedad, y el análisis de riesgo efectuado por el Servicio Agrícola y Ganadero indique un resultado de bajo a muy bajo riesgo de transmisión del virus de Fiebre Aftosa, y se dé cumplimiento a las normas vigentes.
