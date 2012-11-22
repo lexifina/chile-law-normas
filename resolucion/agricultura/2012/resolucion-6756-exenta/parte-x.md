@@ -1,0 +1,1 @@
+Derógase la Resolución Nº 6.399, de 2011 , que suspende en forma transitoria la internación a Chile de mercancías de origen animal, que puedan portar el virus de Fiebre Aftosa, procedentes de la República del Paraguay.
