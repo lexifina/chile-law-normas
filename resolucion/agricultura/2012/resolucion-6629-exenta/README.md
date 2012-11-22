@@ -1,0 +1,6 @@
+# Resolución 6629 EXENTA de 2012, Ministerio de Agricultura: DECLARA PAÍS LIBRE DEL SÍNDROME DISGENÉSICO Y RESPIRATORIO DEL CERDO A LA REPÚBLICA DE CHILE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1045965&idVersion=2012-11-22>
+- Date: 2012-11-22 (LeyChile (BCN), versión «Texto Original» vigente desde el 22 de noviembre de 2012 (2012-11-22); publicada en el Diario Oficial el 22 de noviembre de 2012, promulgada el 13 de noviembre de 2012)
+- Text layer: html
+- Units: full text (no article headings found)
