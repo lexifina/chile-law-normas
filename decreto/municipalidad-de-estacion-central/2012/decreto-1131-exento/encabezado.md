@@ -1,0 +1,3 @@
+PROMULGA ACUERDO Nº 100, DE 2012, QUE APRUEBA CAMBIO DE USO DE SUELO DE TERRENO QUE INDICA
+Secc. 2ª Núm. 1.131 exento.- Estación Central, 9 de noviembre de 2012.- Vistos: Estos antecedentes: Acuerdo N°100 del Concejo Municipal de Estación Central de fecha 09.10.2012; notificación sesión ordinaria N°029/2012 de fecha 05.10.2012; proposición Sr. Alcalde N°064/2012 de fecha 09.10.2012; memorándum N°2501/59 de fecha 01.10.2012 de Asesoría Urbana; decreto exento sección 2da N°162 de fecha 16.02.2012 y demás antecedentes que rolan a fojas 11 y en virtud de las facultades que me confiere el artículo 63° de la Ley 18.695/88 Orgánica Constitucional de Municipalidades y sus modificaciones posteriores,
+Decreto:
