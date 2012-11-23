@@ -1,0 +1,3 @@
+1.- Declárese el congelamiento, por un período de tres meses y bajo las condiciones que establece el artículo Nº 117 de la Ley General de Urbanismo y Construcciones, del área comprendida dentro del polígono descrito como: A-B-C-D-E-F-G-H-A, graficado en la plancheta adjunta que forma parte del presente decreto alcaldicio.
+2.- Instrúyase a la Dirección de Relaciones Públicas y Comunicaciones, la publicación en el Diario Oficial y en el diario "El Rancagüino" del texto íntegro del presente decreto exento, incluido en Plano referencial expresado en plancheta que forma parte del presente decreto alcaldicio.
+3.- Considérese el inicio del período de Congelamiento la fecha en que se publique en el Diario Oficial el presente decreto.
