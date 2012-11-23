@@ -1,0 +1,1 @@
+Revócase el decreto N° 655, de 24 de julio de 2000, del Ministerio de Justicia, a través del cual se concedió personalidad jurídica y se aprobaron los estatutos de la "Organización No Gubernamental de Desarrollo Cristiano Vida".
