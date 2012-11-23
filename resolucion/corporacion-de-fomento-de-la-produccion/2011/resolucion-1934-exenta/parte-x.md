@@ -1,5 +1,5 @@
 1° Ejecútase el Acuerdo de Consejo N° 2.672, de 2011, en los términos que se indican en los numerales siguientes.
-2° Déjase sin efecto la Resolución (A) N° 272, de 2006 , y sus modificaciones, que aprobó el Reglamento para el "PROGRAMA DE PROMOCIÓN Y ATRACCIÓN DE INVERSIONES A REGIONES -TODOCHILE-" y sus modificaciones posteriores, a contar de la fecha de publicación en el Diario Oficial de la presente Resolución.
+2° Déjase sin efecto la Resolución (A) N° 272, de 2006, y sus modificaciones, que aprobó el Reglamento para el "PROGRAMA DE PROMOCIÓN Y ATRACCIÓN DE INVERSIONES A REGIONES -TODOCHILE-" y sus modificaciones posteriores, a contar de la fecha de publicación en el Diario Oficial de la presente Resolución.
 Sin perjuicio de lo anterior, podrán continuar, cuando procediere, los proyectos y programas que se encuentren en ejecución a la fecha de publicación en el Diario Oficial de la presente Resolución. Asimismo, continuarán con su tramitación las iniciativas ingresadas con anterioridad a dicha fecha. Estas solicitudes, así como los proyectos y programas en ejecución, en su caso, se regirán por el Reglamento vigente al momento en que se haya producido la respectiva postulación.
 3° Aprúebase el nuevo Reglamento del "PROGRAMA DE PROMOCIÓN Y ATRACCIÓN DE INVERSIONES A REGIONES -TODOCHILE-", cuyo texto es el siguiente:
 REGLAMENTO DEL PROGRAMA DE PROMOCIÓN Y ATRACCIÓN DE INVERSIONES A REGIONES -TODOCHILE-
@@ -35,15 +35,15 @@ IV.1 Programa de Inversión Regionales.
 a) Definición
 Bajo este concepto se enmarcan actividades de promoción, atracción y materialización de inversiones en un sector o área priorizada a nivel regional. Estas actividades contribuirán a generar carteras de proyectos de inversión y materializar inversiones en los sectores o áreas definidas a nivel regional.
 b) Postulación
-Los Programas serán presentados al CAZ respectivo por cada Director Regional, con la visación técnica de la gerencia de Desarrollo Empresarial de CORFO.
+INCISO ELIMINADO.
 Deberán contemplar a lo menos los siguientes aspectos:
 i) Las entidades públicas y/o privadas que apoyan el
 Programa de Inversión.
-ii) Antecedentes referidos al sector económico, rubro o
-área geográfica predeterminada para promover y
-atraer inversión, los objetivos del programa,
-estrategia, producto región, mercado meta y
-beneficio esperados.
+ii) Antecedentes referidos al sector económico,
+rubro o área geográfica predeterminada para
+promover y atraer inversión, los objetivos del
+programa, estrategia, producto región, mercado
+meta y beneficio esperados.
 iii) Plan de actividades, con su cronograma de
 actividades y presupuesto estimado para la fase a
 ejecutar, sea éste de carácter prospectivo,
@@ -51,63 +51,64 @@ comercial o de consolidación.
 iv) Fuentes de financiamiento u otros recursos,
 considerando aportes de CORFO y de otros entes
 públicos o privados.
-v) Indicadores de logro, señalando, entre otros, monto
-de inversión y cantidad de empleo.
+v) Indicadores de logro, señalando, entre otros,
+monto de inversión y cantidad de empleo.
 c) Evaluación
-La Gerencia de Desarrollo Empresarial evaluará el Programa considerando los siguientes criterios:
-i) Evaluación del Programa de Inversión: consistencia
-de las hipótesis competitivas y de la inteligencia
-de mercado desarrollada; pertinencia del plan de
-actividades, cronograma y costos; fortaleza del
-modelo de negocio y oportunidades de inversión
-regional.
+La Gerencia de Competitividad evaluará el Programa considerando los siguientes criterios:
+i) Evaluación del Programa de Inversión:
+consistencia de las hipótesis competitivas y de
+la inteligencia de mercado desarrollada;
+pertinencia del plan de actividades,
+cronograma y costos; fortaleza del modelo de
+negocio y oportunidades de inversión regional.
 ii) Impacto económico en la región o el país:
 generación de empleo, acceso a nuevos mercados,
 desarrollo de territorios y consistencia con la
 estrategia de desarrollo regional.
-iii) Pertinencia y mérito de la iniciativa en función de
-los focos de atracción de inversiones definidos por
-CORFO.
+iii) Pertinencia y mérito de la iniciativa en
+función de los focos de atracción de
+inversiones definidos por CORFO.
 d) Asignación de subsidio
-Corresponderá al Comité de Asignación de Fondos -CAF- la facultad de resolver la aprobación de los programas de Inversión regionales en las fases de pertinencia y asignación de fondos, previo conocimiento y recomendación del CAZ respectivo.
-Tratándose de modificaciones a Programas que hayan sido aprobados por el CAF, no se requerirá el conocimiento y recomendación previa del CAZ respectivo.
-Asimismo, no se requerirá nuevamente el conocimiento del CAF, cuando se trate de ampliaciones de plazo para la ejecución del Programa, y las siguientes modificaciones: reitemizaciones de recursos dentro del presupuesto general del Programa, reemplazo o supresión de actividades dentro de un determinado componente del mismo y la liberación de recursos no utilizados.
-Sin perjuicio de lo anterior, tales modificaciones deberán contar con la visación previa y por escrito de la Gerencia de Desarrollo Empresarial y la dictación del acto administrativo correspondiente por el Director Regional respectivo.
+Corresponderá al Comité de Asignación de Fondos -CAF- la facultad de resolver la aprobación de los programas de Inversión regionales en las fases de pertinencia y asignación de fondos.
+INCISO ELIMINADO.
+No se requerirá nuevamente el conocimiento del CAF, cuando se trate de ampliaciones de plazo para la ejecución del Programa, y las siguientes modificaciones: reitemizaciones de recursos dentro del presupuesto general del Programa, reemplazo o supresión de actividades dentro de un determinado componente del mismo y la liberación de recursos no utilizados.
+Sin perjuicio de lo anterior, tales modificaciones deberán contar con la visación previa y por escrito de la Gerencia de Competitividad y la dictación del acto administrativo correspondiente por el Director Regional respectivo.
 e) Ejecución
 Corresponderá a los Directores regionales correspondientes la facultad de dictar las resoluciones y suscribir los contratos que permitan su ejecución.
 IV.2 Programa de Inversión Transversales.
 a) Definición.
-Bajo este concepto se enmarcan actividades de promoción, atracción y materialización de inversiones en un sector o área priorizada a nivel nacional. La administración de estos programas estará a cargo de la Gerencia de Desarrollo Empresarial.
+Bajo este concepto se enmarcan actividades de promoción, atracción y materialización de inversiones en un sector o área priorizada a nivel nacional. La administración de estos programas estará a cargo de la Gerencia de Competitividad.
 b) Postulación.
-Serán presentados al CAF por el Gerente de Desarrollo Empresarial de CORFO.
+Serán presentados al CAF por el Gerente de Competitividad de CORFO.
 c) Evaluación
-La gerencia de Desarrollo Empresarial evaluará el Programa considerando, a lo menos, los siguientes criterios:
-i) Evaluación del Programa de Inversión: consistencia
-de las hipótesis competitivas y de la inteligencia
-de mercado desarrollada; pertinencia del plan de
-actividades, cronograma y costos; fortaleza del
-modelo de negocio y oportunidades de inversión a
-nivel nacional o sectorial.
+La Gerencia de Competitividad evaluará el Programa considerando, a lo menos, los siguientes criterios:
+i) Evaluación del Programa de Inversión:
+consistencia de las hipótesis competitivas y
+de la inteligencia de mercado desarrollada;
+pertinencia del plan de actividades, cronograma
+y costos; fortaleza del modelo de negocio y
+oportunidades de inversión a nivel nacional
+o sectorial.
 ii) Impacto económico en un sector de la actividad
 económica o en el país: generación de empleo,
 acceso a nuevos mercados y desarrollo de
 territorios.
-iii) Pertinencia y mérito de la iniciativa en función de
-los focos de atracción de inversiones definidos por
-CORFO.
+iii) Pertinencia y mérito de la iniciativa en
+función de los focos de atracción de inversiones
+definidos por CORFO.
 d) Asignación de subsidio.
 Corresponderá al Comité de Asignación de Fondos -CAF- la facultad de resolver la aprobación de los programas de Inversión Transversales, en las fases de pertinencia y asignación de fondos.
 Asimismo, no se requerirá nuevamente el conocimiento del CAF cuando se trate de ampliaciones de plazo para la ejecución del Programa, y las siguientes modificaciones: reitemizaciones de recursos dentro del presupuesto general del Programa, reemplazo o supresión de actividades dentro de un determinado componente del mismo y la liberación de recursos no utilizados.
-El Gerente de Desarrollo Empresarial dictará el acto administrativo correspondiente aprobando las referidas modificaciones.
+El Gerente de Competitividad dictará el acto administrativo correspondiente aprobando las referidas modificaciones.
 e) Ejecución.
-Corresponderá al Gerente de Desarrollo Empresarial de CORFO la facultad de dictar las resoluciones y suscribir los contratos que permitan la ejecución del Programa.
+Corresponderá al Gerente de Competitividad de CORFO la facultad de dictar las resoluciones y suscribir los contratos que permitan la ejecución del Programa.
 V. condiciones y pago
-Aprobado el Programa de Inversión por el Comité de Asignación de Fondos -CAF-, el Director Regional, o el Gerente de Desarrollo Empresarial en su caso, dictarán una Resolución que lo ponga en ejecución y se procederá a su aplicación en algunas de las formas que se indican a continuación:
+Aprobado el Programa de Inversión por el Comité de Asignación de Fondos -CAF-, el Director Regional, o el Gerente de Competitividad en su caso, dictarán una Resolución que lo ponga en ejecución y se procederá a su aplicación en algunas de las formas que se indican a continuación:
 a) Las actividades del Programa podrán encomendarse totalmente o parcialmente a un tercero, para lo cual deberá llamarse a propuesta pública o privada, pudiendo contratarse en forma directa sólo si por la naturaleza de la negociación corresponda, y previa autorización escrita del Vicepresidente Ejecutivo. Los Directores Regionales estarán facultados para efectuar este tipo de contrataciones y, en el caso de la contratación directa, podrán hacerlo sin necesidad de la autorización previa del Vicepresidente Ejecutivo, hasta por montos no superiores a 100 UTM.
-En todo caso, será de responsabilidad del Director Regional o el Gerente de Desarrollo Empresarial en su caso, velar por el cumplimiento de la normativa de CORFO, especialmente, en todo lo referente a los contratos que se celebren, giro de los recursos y exigencia de garantías.
+En todo caso, será de responsabilidad del Director Regional o el Gerente de Competitividad en su caso, velar por el cumplimiento de la normativa de CORFO, especialmente, en todo lo referente a los contratos que se celebren, giro de los recursos y exigencia de garantías.
 b) Sin perjuicio de lo anterior, las actividades del Programa podrán ejecutarse, de acuerdo a su naturaleza, directamente, sea en forma parcial o total. El gasto que se incurra se pagará contra entrega de facturas, boletas o la documentación correspondiente a nombre de CORFO e imputada a la Resolución que aprobó el Programa respectivo.
 c) Finalmente, para ejecutar las actividades del Programa se podrá también suscribir un convenio de colaboración con una entidad interesada en ejecutarlo, estableciéndose en ese convenio, a lo menos, las obligaciones correspondientes a cada una de las partes y los aportes financieros u otros recursos que cada uno disponga.
 VI. SUPERVISIÓN DEL PROGRAMA
-La supervisión, coordinación y orientación del Programa TODOCHILE será efectuada por la Gerencia de Desarrollo Empresarial de CORFO.
+La supervisión, coordinación y orientación del Programa TODOCHILE será efectuada por la Gerencia de Competitividad de CORFO.
 VII. VIGENCIA
 El Programa operará desde la fecha de total tramitación de la presente Resolución (publicación en el Diario Oficial), hasta el 31 de diciembre de 2014.
