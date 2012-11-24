@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A CONGREGACIÓN DE HERMANAS HOSPITALARIAS DEL SAGRADO CORAZÓN
+Núm. 2.648 exenta.- Santiago, 15 de noviembre de 2012.- Vistos: Lo solicitado por la entidad denominada Congregación de Hermanas Hospitalarias del Sagrado Corazón, mediante presentaciones de 04.11.2012 y 12.11.2012 y 28.05.2012; lo dispuesto en el DS Nº 955, de 1974, de Interior, y sus modificaciones; la Ley Nº 19.880, Sobre Nuevo Procedimiento Administrativo; Ley Nº 20.285, Sobre Acceso a la Información Pública y su Reglamento; Art. 2º de la Ley Nº 19.175; decreto Nº 1.210 de 06.11.2012 del Ministerio del Interior, que designa Intendenta suplente y resolución Nº 1.600/08 de la Contraloría General de la República,
+Resuelvo:
