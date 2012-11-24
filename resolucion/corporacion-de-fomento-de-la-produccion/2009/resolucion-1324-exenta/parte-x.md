@@ -20,10 +20,10 @@ Son beneficiarios del cofinanciamiento CORFO las Organizaciones de Pescadores Ar
 4.- ESTRUCTURA DE COFINANCIAMIENTO
 4.1. Etapa de Estudio de Situación Base:
 CORFO cofinanciará hasta un 70% del costo del Estudio de Situación Base (ESBA), con un tope hasta de $9.000.000.- (nueve millones de pesos).
-El cofinanciamiento CORFO para esta Etapa puede ser pagado al Consultor en dos parcialidades:
-40% se paga una vez que la Subsecretaría de Pesca (SUBPESCA) apruebe, mediante resolución, la Propuesta de Estudio de Situación Base.
-60% se paga una vez que la SUBPESCA apruebe, mediante resolución, el Plan de Manejo y Explotación de Recursos Bentónicos.
-El aporte empresarial de la Organización de pescadores artesanales puede ser hasta en un 50% en bienes y/o servicios, valorizados a precios de mercado, por el Agente Operador Intermediario. El saldo del aporte debe ser en dinero, el cual debe ser entregado por la Organización al Agente Operador Intermediario, conjuntamente con la firma del contrato de consultoría.
+El cofinanciamiento CORFO para esta Etapa, puede ser pagado al Consultor en dos parcialidades:
+50% una vez que la empresa consultora, con autorización previa de la organización de pescadores artesanales beneficiaria del instrumento, entrega a la Subsecretaría de Pesca (Subpesca) el Plan de Manejo y Explotación de Recursos Bentónicos.
+50% una vez que la Subpesca apruebe, mediante resolución, el Plan de Manejo y Explotación de Recursos Bentónicos.
+El aporte empresarial de la organización de pescadores artesanales puede ser hasta en un 50% en bienes y/o servicios, valorizados a precios de mercado, por el Agente Operador Intermediario. El saldo del aporte debe ser en dinero, el cual debe ser entregado por la Organización al Agente Operador Intermediario, conjuntamente con la firma del contrato de consultoría
 4.2. Etapa de Seguimiento:
 CORFO cofinanciará hasta un 50% del costo de cada Informe de Seguimiento, con un tope de $2.000.000.- (dos millones de pesos).
 El cofinanciamiento CORFO para los Informes de Seguimiento, se paga en su totalidad, una vez que la SUBPESCA apruebe, mediante resolución, dichos Informes.
