@@ -106,10 +106,10 @@ Párrafo I Disposiciones generales
 Párrafo II De las fórmulas para lactantes
 Párrafo III De las preparaciones comerciales de alimentos infantiles
 Párrafo IV De los alimentos para uso infantil procesados a base de cereales
-Párrafo V De los alimentos para regímenes de bajo contenido en sodio
+Párrafo V De los alimentos para uso médico o medicinal
 Párrafo VI De los alimentos para regímenes exentos de gluten
 Párrafo VII De los alimentos para regímenes de control de peso
-Párrafo VIII De los alimentos con bajo contenido de grasas y/o calorías
+Párrafo VIII De los alimentos con bajo contenido de grasas y/o calorías.- DEROGADO
 TÍTULO XXIX DE LOS SUPLEMENTOS ALIMENTARIOS Y DE LOS ALIMENTOS PARA DEPORTISTAS
 Párrafo I De los Suplementos Alimentarios
 Párrafo II, De los Alimentos para Deportistas
