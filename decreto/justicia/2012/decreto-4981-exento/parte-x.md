@@ -1,0 +1,1 @@
+1.- Rectifíquese el decreto exento de Justicia Nº 3.542, de 11 de julio de 2012 , en el sentido de incorporar, como antecedente, la escritura pública de fecha 8 de agosto de 2012, otorgada ante la Notario Público de Santiago, doña María Loreto Zaldívar Grass, suplente del titular don Patricio Zaldívar Mackenna.
