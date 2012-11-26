@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación de Ayuda al Disminuido Auditivo y/o Corporación Beethoven", con domicilio en la provincia de Antofagasta, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de diciembre de 2011 y 13 de junio de 2012, otorgadas ante el Notario Público de Antofagasta, don José Luis Ayala Manríquez, la primera y la segunda.
