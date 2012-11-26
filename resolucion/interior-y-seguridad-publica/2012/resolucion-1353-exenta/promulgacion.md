@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese.- Por orden de S.E. el Presidente de la República, Miguel Mellado Suazo, Intendente (S) Región de la Araucanía.- Enrique Besnier Jáuregui, Abogado, Departamento Jurídico.
