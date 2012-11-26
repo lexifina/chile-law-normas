@@ -1,0 +1,3 @@
+1º Modifícase el decreto exento Nº1.275, de 2008, del Ministerio de Relaciones Exteriores , en el sentido que el uso del vehículo institucional identificado en dicho decreto deberá entenderse asignado al actual Director Ejecutivo de AGCI, don Jorge Daccarett Bahna o a quien lo subrogue.
+2º En todo lo no modificado por el presente decreto, permanecerán vigentes las disposiciones contenidas en el decreto Nº 1.275, de 2008, del Ministerio de Relaciones Exteriores.
+3º Una copia del presente decreto deberá mantenerse en el vehículo, a fin de ser presentada a las autoridades, en el evento que así se requiera.
