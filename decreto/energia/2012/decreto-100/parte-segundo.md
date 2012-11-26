@@ -1,0 +1,1 @@
+Segundo: Modifíquese el guarismo "39" (treinta y nueve) por el guarismo "51" (cincuenta y uno) contemplado en los artículos segundo Nº 2 y tercero Nº 1 literal d) del decreto supremo Nº 34, de fecha 8 de marzo de 2010, del Ministerio de Energía .
