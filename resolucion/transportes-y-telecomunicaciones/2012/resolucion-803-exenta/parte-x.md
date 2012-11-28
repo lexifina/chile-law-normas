@@ -1,0 +1,6 @@
+1. Prohíbase la circulación de los vehículos de transporte público urbano del tipo taxi, que funcionan en las modalidades de básico, turismo y colectivo urbano, por las calles incluidas en la red vial básica de la ciudad de Arica, durante el período comprendido entre el 29 de octubre de 2012 y el 25 de octubre de 2013, de acuerdo al último dígito de su placa patente única, según el siguiente calendario:
+.
+2. La prohibición señalada regirá de lunes a viernes, excepto festivos, a contar de las 9:00 horas y hasta las 21:00 horas.
+3. Los representantes legales de cada servicio, por medio del certificado de viaje especial, regulado por el decreto supremo Nº 237/92, podrán autorizar, en casos justificados, la circulación de vehículos en día de restricción sólo con destino a talleres mecánicos o plantas de revisión técnica, con la ruta debidamente identificada y sólo por un día en cada autorización.
+4. La implementación práctica de esta prohibición será sometida a evaluaciones técnicas periódicas que permitan su mejor y más eficaz control a fin de efectuar, si fuere pertinente, las correcciones que eventualmente resulten necesarias.
+5. Carabineros de Chile, inspectores fiscales y municipales, fiscalizarán el cumplimiento de la presente resolución.
