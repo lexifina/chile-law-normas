@@ -1,4 +1,0 @@
-APRUEBA REGLAMENTO ORGÁNICO
-Núm. 3.- Santiago, 30 de septiembre de 2010.- Vistos: Lo dispuesto en el artículo 74 de la ley Nº 19.300 , Sobre Bases Generales del Medio Ambiente y sus modificaciones; en el decreto con fuerza de ley Nº 4, de 2010, del Ministerio Secretaría General de la Presidencia; en el artículo 27 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado mediante decreto con fuerza de ley Nº 1, de 2001, del Ministerio Secretaría General de la Presidencia; en el artículo 32 Nº 6 de la Constitución Política de la República; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y en la demás normativa aplicable.
-Decreto:
-Apruébase el siguiente Reglamento Orgánico del Ministerio del Medio Ambiente:
