@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 257, DE 2011, REEMPLAZANDO INTEGRANTE SUPLENTE DE REPRESENTANTES DEL MINISTRO DE HACIENDA EN EL COMITÉ INNOVA CHILE, DE CORFO
+Núm. 113.- Santiago, 18 de mayo de 2012.- Vistos: La resolución N° 42, de la Corporación de Fomento de la Producción, de 2011, que ejecuta acuerdos que indica y aprueba texto refundido del reglamento del Comité Innova Chile, y sus modificaciones; el decreto con fuerza de ley N° 1-19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; las resoluciones del Ministerio de Hacienda Nos 145 de 2010 y 257 de 2011; la resolución N° 1.600, de la Contraloría General de la República, de 2008, y
+Considerando:
+Que el artículo 3° del Reglamento del Comité Innova Chile, de la Corporación de Fomento de la Producción -CORFO- establece el Consejo Directivo de dicho Comité y señala sus integrantes, entre los cuales se contemplan dos representantes designados por el Ministro de Hacienda y, para el caso de ausencia o impedimento de ellos, se considera la nominación de suplentes, en el orden que se determine en el respectivo acto administrativo.
+Que por la resolución de Hacienda N° 257, de 2011, se designaron a los actuales representantes suplentes del Ministro de Hacienda en el referido Comité.
+Que el Ministro de Hacienda ha resuelto reemplazar al señor Gabriel Cestau Oliveri, considerado en el primer orden de suplencia, dicto la siguiente
+Resolución:
