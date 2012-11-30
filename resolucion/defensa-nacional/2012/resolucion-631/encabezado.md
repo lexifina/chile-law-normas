@@ -1,0 +1,3 @@
+APRUEBA CIRCULAR QUE ESTABLECE PROCEDIMIENTO PARA LA EMISIÓN DE CERTIFICADO DE PRE-EMBARQUE DE HARINA DE PESCADO
+Núm. 12.600/631 Vrs.- Valparaíso, 13 de noviembre de 2012.- Visto: El Título 6, del DL (M) Nº 2.222, del 21 de mayo de 1978, que aprueba la Ley de Navegación; el DFL Nº 292, del 25 de julio de 1953, que aprueba la Ley Orgánica de la Dirección General del Territorio Marítimo y de Marina Mercante; el artículo 345º del DS (M) Nº 1.340 bis, del 14 de junio de 1941; el Código Marítimo Internacional de Mercancías Peligrosas (IMDG) y lo dispuesto en la Directiva DGTM y MM Nº J-03/001, del 26 de junio de 2008,
+Resuelvo:
