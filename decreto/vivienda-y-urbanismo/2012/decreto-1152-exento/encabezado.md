@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL MAULE PARA LA EJECUCIÓN DE SOLUCIONES HABITACIONALES PARA LOS DAMNIFICADOS DE LA LOCALIDAD RURAL DE COLÍN, DENTRO DEL PLAN "CHILE UNIDO RECONSTRUYE MEJOR", COMUNA DE SAGRADA FAMILIA, REGIÓN DEL MAULE
+Santiago, 28 de noviembre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.152 exento.- Visto: El artículo 51 de la Ley N° 16.391; el N° 1.9 de la parte I del artículo 1° del D.S. N° 153 (V. y U.), de 1983; el oficio N° 1.916, de fecha 8 de noviembre de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región que contiene el informe N° 29, de fecha 5 de noviembre de la Jefa del Departamento de Desarrollo Urbano de la Seremi VII Región, por el cual se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio N° 6.118, de 13 de noviembre de 2012, de la Directora Serviu Región del Maule,
+Decreto:
