@@ -1,0 +1,1 @@
+Artículo séptimo: De la dictación de un decreto en los términos establecidos en los artículos Tercero y Cuarto de la presente Ordenanza y sus fundamentos, el Alcalde dará cuenta al Concejo Municipal y al Consejo de la Sociedad Civil en la primera sesión ordinaria que celebren dichos organismos.

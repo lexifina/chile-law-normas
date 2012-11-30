@@ -1,0 +1,11 @@
+Artículo décimo: Los bienes o especies inscritos en el Registro Cultural Municipal se catalogarán en alguno de los siguientes archivos:
+a) Archivo Fotográfico: Fotografías de actividades públicas; eventos sociales; familiares y personales; retratos de personalidades y autoridades públicas; celebraciones, efemérides, hechos o acontecimientos sociales o fenómenos naturales; actividades productivas e industriales; paisajes,
+b) Archivo documental: Actas, certificados, diplomas públicos y privados; planos, reconocimientos; certificados, títulos, escrituras públicas y títulos de dominio o de cualquier tipo; todo tipo registros públicos, avisos y notificaciones.
+c) Archivo Cartográfico: Planos de valor históricos y sus reproducciones; gráficos, bocetos; levantamientos planimétricos.
+d) Archivo Bibliográfico: Libros, textos, folletos, carteles, recortes de prensa, monografías, cuadernos, bitácoras.
+e) Archivo Histórico: Objetos o especies muebles, bienes tangibles e intangibles, hechos relevantes que se encuentren debidamente documentados o registrados y que tengan valor histórico, cultural, artístico, social o afectivo.
+f) Archivo de la Biodiversidad: Los objetos o especies de la flora o fauna característica de la zona que estén en condiciones de ser exhibidos, sometidos a algún proceso de conservación, momificación o disección.
+g) Archivo Patrimonial: Los objetos que sean obra de culturas ancestrales, precolombinas o coloniales; restos fósiles u objetos y especies petrificados; piezas cerámicas o de otra naturaleza, estén o no protegidos por la Ley de Monumentos Nacionales o por Tratados Internacionales.
+h) Archivo de Artístico: Obras de arte tales como cuadros, dibujos, grabados, galvanos, pergaminos, esculturas, artesanías; obras digitales
+i) Archivo Audiovisual: Filmaciones cinematográficas y grabaciones sonoras, presentaciones audiovisuales; láminas y transparencias; videos, personajes de caricaturas, archivos digitales y de otro formato que contengan expresiones o actividades artístico culturales.
+j) Archivo Monumental: Bienes muebles e inmuebles de carácter histórico, patrimonial o cultural, monumentos y objetos conmemorativos e históricos, emblemas, placas, escudos o símbolos públicos.
