@@ -1,0 +1,2 @@
+1. Acéptase la renuncia presentada por don Jorge Navarrete Poblete, cédula de identidad Nº 11.625.448-4, a su designación como integrante del Consejo Asesor del Servicio Nacional de la Mujer.
+2. Desígnase, por el presente decreto, a don Sergio Raúl Melnick Israel, Ingeniero Comercial, Cédula identidad Nº 6.051.406-2, como miembro del Consejo Asesor del Servicio Nacional de la Mujer, en reemplazo del integrante mencionado.
