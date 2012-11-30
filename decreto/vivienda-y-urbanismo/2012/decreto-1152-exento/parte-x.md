@@ -1,0 +1,3 @@
+1°.- Apruébase el siguiente programa de expropiaciones para el año 2012 y siguientes, en la Región del Maule para la adquisición de los siguientes terrenos: Lote N°3 y Lote N° 4, de la Parcela N° 7 y su anexo retazo N° 2 del Proyecto de Parcelación Colín, Roles de Avalúo 121-55 y 121-245, respectivamente, ambos de la comuna de Sagrada Familia para la ejecución de dos proyectos destinados a dar solución habitacional a los damnificados de la localidad rural de Colín, comuna de Sagrada Familia, dentro del Plan de Reconstrucción "Chile Unido Reconstruye Mejor".
+Superficie total aproximada inmuebles a expropiar: 39.000 metros cuadrados.
+2°.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Curicó, si lo hubiere.
