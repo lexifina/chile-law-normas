@@ -1,0 +1,1 @@
+Artículo segundo.- El decreto o acto respectivo, en virtud del cual se realice la primera designación de los miembros de la Comisión, efectuada una vez que se encuentre totalmente tramitado el presente reglamento, deberá indicar el período de duración en el cargo que corresponda en cada caso.
