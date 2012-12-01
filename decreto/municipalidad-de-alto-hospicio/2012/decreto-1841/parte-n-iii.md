@@ -1,0 +1,1 @@
+III.- Sin perjuicio de lo anterior, de conformidad a lo dispuesto en el artículo 42 de la Ley de Rentas, publíquese la presente ordenanza en la página web de Transparencia de la Municipalidad de Alto Hospicio.
