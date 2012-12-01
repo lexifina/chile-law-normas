@@ -1,0 +1,1 @@
+I.- Apruébese la siguiente Ordenanza Municipal Nº 24, denominada "Establece Exenciones al Cobro de Aseo Domiciliario" para la comuna de Alto Hospicio, que es del siguiente tenor: ORDENANZA MUNICIPAL Nº 24 ESTABLECE EXENCIONES AL COBRO DE ASEO DOMICILIARIO
