@@ -1,0 +1,7 @@
+Artículo único: Establézcanse las siguientes exenciones al cobro de los derechos municipales por los servicios de aseo domiciliario, fijados en el Título VII "Derechos Municipales por Servicios de Aseo y Ornato" de la Ordenanza de Derechos Municipales:
+1. Puntaje en Ficha de Protección Social igual o inferior a 8.500 puntos.
+2. Personas que presenten situaciones de discapacidad mayor a los dos tercios.
+3. Mujeres mayores de 60 años de edad y/o varones mayores de 65 años de edad, que se encuentren jubilados, que sean propietarios, cuando alguno de los integrantes del grupo familiar presente alguna enfermedad comprobable y, además, genere un gasto importante en el presupuesto familiar.
+4. Casos con existencia de VIF o alguna disfuncionalidad familiar de carácter grave, que afecte la dinámica familiar y su presupuesto, previo Informe Social.
+Las referidas causales deberán ser acreditadas documentalmente ante el Departamento de Rentas Municipales, mediante Informe Social que deberá contener mínimamente: 1º) Ficha de Protección Social; 2º) Domicilio al cual corresponde el pago de aseo; y 3º) Antecedentes de respaldo que acrediten las situaciones que se señalen.
+Luego de verificar que se cumple una cualquiera de las causales de exención, el Departamento de Rentas Municipales deberá remitir los antecedentes a la Dirección Jurídica para la elaboración del decreto respectivo para cada caso particular.
