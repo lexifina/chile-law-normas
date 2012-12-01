@@ -1,0 +1,6 @@
+I. Déjase sin efecto la delegación de facultades contenida en los numerales 5.4 y 5.5 resolución exenta Nº 3.829, de 18.08.2010, del Director Nacional de Aduanas .
+II. Delégase en los Directores Regionales y Administradores de Aduana la facultad de modificar o dejar sin efecto declaraciones de destinación aduaneras legalizadas, conforme a las causales establecidas en el artículo 92 de la Ordenanza de Aduanas, salvo de aquellas cuya modificación o anulación implique la devolución de tributos, derechos o cualquier otro pago cuyo monto sea superior al equivalente en dólares de los EE.UU. de América de 2.500 unidades tributarias mensuales UTM (aproximadamente US$210.000,00).
+III. La resolución respectiva deberá ser visada por los Departamentos Técnico, Jurídico y Fiscalización de la respectiva Aduana.
+IV. Como consecuencia de las modificaciones que anteceden, sustitúyese el numeral 5.4 y elimínese el numeral 5.5 de la resolución exenta Nº 3.829, de 18.08.2010, del Director Nacional de Aduanas.
+V. Incorpórese por la Subdirección Jurídica, en el anexo respectivo y apéndices de la resolución exenta Nº 3.829, de 18.08.2010, del Director Nacional de Aduanas, la presente modificación.
+VI. La presente resolución entrará en vigencia a contar del primer día hábil del mes siguiente a su publicación en el Diario Oficial.
