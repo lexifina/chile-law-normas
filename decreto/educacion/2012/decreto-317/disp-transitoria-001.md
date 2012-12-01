@@ -1,0 +1,1 @@
+Artículo primero.- La primera designación que se efectúe de los miembros indicados en las letras a), b), c), d), e) y f) del artículo 3º, una vez que se encuentre totalmente tramitado el presente reglamento, será de dos años y, podrán renovarse únicamente por cuatro años más.
