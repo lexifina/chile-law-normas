@@ -1,0 +1,1 @@
+Artículo primero: Desígnese, en calidad de ministro de fe, para certificar las actuaciones del Instituto, a don Esteban Figueroa Nagel, funcionario de la Planta Directiva, grado 2º E.F., en su calidad de Subdirector de Patentes.
