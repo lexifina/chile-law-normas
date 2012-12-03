@@ -1,1 +1,0 @@
-Artículo primero: Desígnese en calidad de ministro de fe de las actuaciones del Director Nacional del Instituto de Propiedad Industrial, a doña Marcela Carolina Belmar Gamboa, Planta Directiva, Grado 2º E.F., en su calidad de Subdirectora de Marcas.
