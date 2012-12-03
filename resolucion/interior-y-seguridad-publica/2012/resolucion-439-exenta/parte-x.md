@@ -1,0 +1,2 @@
+1.- Delégase en el Director Nacional de Personal de Carabineros la atribución de otorgar los subsidios de cesantía a los ex funcionarios de la Institución que se encuentren cesantes, conforme a las normas del DFL Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social, mediante resolución, firmando éstas bajo la fórmula "Por orden del General Director".
+2.- Pase a la Dirección Nacional de Personal de Carabineros para su conocimiento y trámites que sean procedentes.
