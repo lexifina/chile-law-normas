@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y remítase a la Contraloría Regional del Maule para su conocimiento y posterior control.- Raquel Canales Mardones, Alcaldesa.- María Magdalena Pavez Recabal, Secretaria Municipal (S).
