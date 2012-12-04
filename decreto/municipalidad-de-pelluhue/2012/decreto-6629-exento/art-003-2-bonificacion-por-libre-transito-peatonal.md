@@ -1,0 +1,3 @@
+Artículo 3.2 Bonificación por Libre Tránsito Peatonal
+Aquellos proyectos que permitan el libre tránsito peatonal conectando calles existentes y cuyas circulaciones representen un porcentaje de ocupación de suelo que supere el 20% de la superficie del predio respectivo, se permitirá aumentar la superficie construida por sobre el máximo que autoriza el coeficiente de constructibilidad de la zona, hasta en 5 m2 por cada m2 que supere lo correspondiente al 20% de la superficie del predio entregada a tránsito libre.
+En estos casos, estas mayores superficies se agregarán a la que permita el Coeficiente de Constructibilidad en Edificación Aislada.
