@@ -1,2 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Fundación Los Ancianos Desvalidos de Chile", la que podrá actuar con el nombre de fantasía de "Fundación Los Andes Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 28 de septiembre y 9 de noviembre de 2006, ambas otorgadas ante el Notario Público de Santiago, don Alberto Mozó Aguilar.
