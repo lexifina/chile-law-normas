@@ -1,1 +1,0 @@
-Por resolución exenta Nº 129, de 13 de enero de 2011, de esta Subsecretaría, autorízase a SOCIEDAD PESQUERA PESSUR LIMITADA para ampliar actividades pesqueras extractivas con la nave "Pesur I" en el área marítima comprendida entre los paralelos 33º L.S. y 40º L.S., por fuera del área de reserva artesanal, con arrastre, sobre el recurso hidrobiológico Jibia o Calamar rojo.
