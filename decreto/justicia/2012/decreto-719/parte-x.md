@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Centro de Padres, Apoderados y Amigos del Liceo Número Uno de Hombres Eduardo de la Barra, de Valparaíso", concedida por decreto supremo N°41, de 4 de enero de 1955, de este Ministerio.
+2.- Pasen los bienes al Liceo Número Uno de Hombres "Eduardo de la Barra", de Valparaíso, de acuerdo a lo dispuesto en el artículo trigésimo tercero de sus estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
