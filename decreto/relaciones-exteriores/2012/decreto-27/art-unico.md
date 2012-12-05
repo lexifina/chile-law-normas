@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Anexo I del Protocolo de 1978 relativo al Convenio Internacional para Prevenir la Contaminación por los Buques, 1973 (adición de un nuevo Capítulo 9 al Anexo I del Convenio MARPOL), adoptadas mediante la Resolución: MEPC.189 (60), de 26 de marzo de 2010; cúmplanse y publíquese copia autorizada de sus textos en el Diario Oficial.
