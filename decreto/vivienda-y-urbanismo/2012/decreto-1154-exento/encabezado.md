@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE ATACAMA PARA LA EJECUCIÓN DEL PROYECTO DE VIALIDAD URBANA "CONSTRUCCIÓN CICLOVÍAS URBANAS, COPIAPÓ", COMUNA DE COPIAPÓ
+Santiago, 29 de noviembre de 2012.- Hoy se decretó lo que sigue:
+Núm. 1.154 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 986, de 10 de octubre de 2012, de la Secretaria Ministerial de Vivienda y Urbanismo (S) Región de Atacama, que adjunta Informe Técnico del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu III Región, e Informe Nº 202/2012, de 10 de octubre de 2012, del Jefe Departamento Técnico Serviu Región de Atacama, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto,
+Decreto:
