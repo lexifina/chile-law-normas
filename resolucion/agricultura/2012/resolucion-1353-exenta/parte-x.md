@@ -1,0 +1,3 @@
+1. Establécese como área reglamentada para el control de la plaga Polilla del Racimo de la Vid (Lobesia botrana), parte de las comunas de Chillán y San Nicolás, provincia de Ñuble, Región del Biobío, inserta en el polígono de 36 vértices, determinado por las coordenadas UTM que se señalan a continuación:
+.
+2. Aplíquense en forma inmediata las regulaciones cuarentenarias y medidas fitosanitarias establecidas en la resolución Nº 2.109, de 24 de abril de 2008, en el área definida en la presente resolución y por los respectivos propietarios, arrendatarios o tenedores de los predios afectados, desde el momento de su notificación.
