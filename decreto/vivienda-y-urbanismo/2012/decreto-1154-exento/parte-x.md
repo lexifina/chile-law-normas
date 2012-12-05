@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012 y siguientes, en la Región de Atacama, para la adquisición de los siguientes terrenos: Lote 1, Rol de Avalúo 186-4, ubicado en calle Maipú Nº 887-B y Lote 2, Rol de Avalúo 188-2, ubicado en Pasaje Los Concejales Nº 531, ambos de la comuna de Copiapó, para la ejecución del proyecto de vialidad urbana denominado "Construcción Ciclovías Urbanas Copiapó", Código BIP 300114370-0, comuna de Copiapó, conforme al Plano 15.3-7 Expropiaciones, elaborado a escala 1:500, por Serviu Región de Atacama.
+Superficie total terrenos a expropiar: 251 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Copiapó, si lo hubiere.
