@@ -1,6 +1,6 @@
 # Resolución 3448 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: LLAMADO EXTRAORDINARIO 2012 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS RÍOS, LOS LAGOS Y METROPOLITANA. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1039719&idVersion=2012-09-29>
-- Date: 2012-09-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de septiembre de 2012 (2012-09-29))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1039719&idVersion=2012-12-05>
+- Date: 2012-12-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de diciembre de 2012 (2012-12-05))
 - Text layer: html
 - Units: full text (no article headings found)
