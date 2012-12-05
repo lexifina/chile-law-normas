@@ -1,6 +1,6 @@
 # Resolución 3937 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.891 EXENTA, DE 2012, QUE LLAMA A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, FIJA LA DISTRIBUCIÓN DE RECURSOS A CADA REGIÓN AL PRIMER LLAMADO REGULAR 2012 PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR EL TÍTULO I, MEJORAMIENTO DEL ENTORNO Y DEL EQUIPAMIENTO COMUNITARIO; TÍTULO II, MEJORAMIENTO DE LA VIVIENDA; Y TÍTULO III, AMPLIACIÓN DE LA VIVIENDA, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1040253&idVersion=2012-10-09>
-- Date: 2012-10-09 (LeyChile (BCN), versión «Intermedio» vigente desde el 9 de octubre de 2012 (2012-10-09))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1040253&idVersion=2012-12-05>
+- Date: 2012-12-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de diciembre de 2012 (2012-12-05))
 - Text layer: html
 - Units: full text (no article headings found)
