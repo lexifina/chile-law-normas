@@ -1,0 +1,2 @@
+1. Modifícase el cuadro inserto en el Resuelvo 2. de la resolución exenta Nº 7.662 (V. y U.), de fecha 14 de septiembre de 2012 , en el sentido de reemplazar el nombre del grupo correspondiente al Código 87630 de la Región de Arica y Parinacota, "Tarapacá Marca", debiendo decir "Taapaca Marca".
+2. Establécese que la resolución exenta Nº 7.662 (V. y U.), de fecha 14 de septiembre de 2012, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
