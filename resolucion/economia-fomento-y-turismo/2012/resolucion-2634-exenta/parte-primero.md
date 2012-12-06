@@ -1,0 +1,6 @@
+Artículo primero: Declaráse emergencia de plaga, por un período de treinta días corridos, contado desde la publicación de la presente resolución, el área de contención definida por los siguientes puntos geográficos, ubicados en la Región de la Araucanía, por haberse detectado sólo en el sector de Balsa Caracoles, comuna de Lonquimay, la presencia de la especie exótica invasiva Didymosphenia geminata:
+Punto 1: Localidad de Troyo, localizada en coordenadas geográficas de referencia Longitud: 71°18'45,18" W, Latitud: 38°10'18,08" S, Datum WGS 84, en adelante, referencia de toda coordenada geográfica indicada en la presente resolución.
+Punto 2: Paso fronterizo Pino Hachado, localizado en coordenadas geográficas de referencia Longitud: 70°54'16,57" W; Latitud: 38°39'13,38" S.
+Punto 3: Paso fronterizo Icalma, localizado en coordenadas geográficas de referencia Longitud: 71°16'3,7" W, Latitud: 38°49'39,33" S.
+Punto 4: Localidad Lonquimay, localizada en coordenadas geográficas de referencia Longitud: 71°23'56,99" W; Latitud: 38°25'19,23" S.
+En el área definida por los puntos geográficos antes indicados se realizará una intensa vigilancia para ratificar o descartar la posible expansión del foco de Didymosphenia geminata desde el sector de Balsa Caracoles.
