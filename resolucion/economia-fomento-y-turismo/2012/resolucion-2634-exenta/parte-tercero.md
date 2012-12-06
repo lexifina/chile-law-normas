@@ -1,0 +1,1 @@
+Artículo tercero: El cumplimiento de las medidas indicadas en el artículo precedente se sujetará a lo dispuesto en los incisos segundo y tercero del artículo 11 del Reglamento sobre Plagas Hidrobiológicas.
