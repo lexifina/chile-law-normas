@@ -1,0 +1,1 @@
+Artículo cuarto: La emergencia de plaga que se decreta por la presente resolución podrá prorrogarse por una sola vez por igual período, por resolución fundada y previo informe del Comité Consultivo a que hace referencia el Título VI del DS 345.
