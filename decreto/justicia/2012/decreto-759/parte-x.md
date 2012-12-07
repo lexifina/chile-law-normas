@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Fundación Gamaliel", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago, personalidad jurídica concedida por decreto supremo Nº 657, de 28 de julio de 1999, del Ministerio de Justicia .
+2.- Pasen los bienes de la citada entidad a la Parroquia de San Ramón y, en subsidio de ésta, al Arzobispado de Santiago, según lo dispuesto en el artículo 17º de sus estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
