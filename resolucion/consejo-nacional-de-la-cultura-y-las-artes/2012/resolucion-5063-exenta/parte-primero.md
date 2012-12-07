@@ -1,0 +1,1 @@
+Artículo primero: Formalízase, a contar de esta fecha, la designación realizada por el Ministerio de Relaciones Exteriores de don Eduardo Machuca Valiente, cédula de identidad Nº 8.001.054-0, como integrante del Consejo del Arte y la Industria Audiovisual, de conformidad a lo dispuesto en el artículo 5º letra b) de la ley Nº 19.981, sobre Fomento Audiovisual.
