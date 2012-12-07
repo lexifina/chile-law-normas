@@ -1,0 +1,4 @@
+Segundo transitorio: Antes de presentar la Etapa siguiente, los Titulares de los Proyectos de Desarrollo Urbano Condicionado, en actual tramitación, deberán solicitar a la CPT que revise los parámetros, criterios, aspectos metodológicos u otros, contenidos en las etapas aprobadas, para efectos de que la nueva etapa se adecue al texto modificado.
+La CPT tendrá un plazo de 60 días para efectuar su pronunciamiento, determinando en éste los parámetros actualizados, lo cual realizará mediante notificación conforme a lo prescrito en el artículo 46 de la ley N° 19.880.
+A partir de la notificación el Titular podrá ingresar la Etapa siguiente de acuerdo con el procedimiento indicado en el presente Reglamento.
+El plazo indicado anteriormente se computará desde su ingreso a la VU, y desde la misma fecha incluye cinco días corridos para que dicho organismo remita copias a los demás organismos públicos competentes, integrantes de la CPT.".
