@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Marisol Rojas Schwemmer, Secretaria Ministerial Metropolitana de Vivienda y Urbanismo.- Juan Antonio Muñoz Cornejo, Secretario Ministerial Metropolitano de Obras Públicas.- Sergio Stephan Orellana, Secretario Ministerial Metropolitano de Transportes y Telecomunicaciones.
