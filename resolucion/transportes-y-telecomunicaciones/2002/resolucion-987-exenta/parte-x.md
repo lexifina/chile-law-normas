@@ -1,15 +1,14 @@
 1º Fíjanse al interior de la zona urbana de la comuna de Viña del Mar, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural con destino a la comuna de Valparaíso:
 a) Servicios provenientes de las provincias de San Felipe, Los Andes y Quillota que utilizan la Ruta 60 CH (vía Camino Internacional o Ruta Torquemada):
 Ingreso:
-Ruta 60 CH - Rotonda Santa Julia - Camino Internacional - Av. Alessandri - Av. Benidorm - Av. Libertad - Av. 1 Norte - Puente Casino - Av. Marina - Caleta Abarca - Av. Escuadra Libertadora - Av. España (límite comunal).
+Ruta 60 CH - Vía Las Palmas - Limache - Viana - Av. Escuadra Libertadora - Av. España (límite comunal).
 Salida:
-Av. España (límite comunal)- Alvares - Quinta - Errázuriz - Montaña - Alcalde Prieto Nieto - Alvares
-- Plaza Sucre - Av. Valparaíso-Plaza J. Fco. Vergara - Arlegui - Latorre - Puente Libertad - Av. Libertad - Av. Benidorm - Av. Alessandri - Camino Internacional - Rotonda Santa Julia-Ruta 60 Ch (límite comunal)
+Av. España (límite comunal)- Álvares - Quinta - Errázuriz - Eduardo Grove - Álvares - Troncal Sur-Vía Las Palmas -Ruta 60 CH (límite comunal).
 b) Servicios provenientes de la provincia de Petorca y/o comunas de Quintero y Puchuncaví que utilizan la Ruta F-30E:
 Ingreso:
-Ruta F-30E (límite comunal) - Ruta 60 CH - Rotonda Santa Julia - Camino Internacional - Av. Alessandri - Av. Benidorm - Av. Libertad - Av. 1 Norte - Puente Casino - Av. Marina - Caleta Abarca - Av. Escuadra Libertadora - Av. España (límite comunal).
+Ruta 60 CH - Vía Las Palmas - Limache - Viana - Av. Escuadra Libertadora - Av. España (límite comunal).
 Salida:
-Av. España (límite comunal)- Alvares - Quinta - Errázuriz - Montaña - Alcalde Prieto Nieto - Alvares - Plaza Sucre - Av. Valparaíso-Plaza J. Fco. Vergara - Arlegui - Latorre - Puente Libertad - Av. Libertad - Av. Benidorm - Av. Alessandri - Camino Internacional - Rotonda Santa Julia-Ruta 60 Ch (límite comunal)
+Av. España (límite comunal) - Álvares - Quinta - Errázuriz - Eduardo Grove - Álvares - Troncal Sur - Vía Las Palmas - Ruta 60 CH (límite comunal).
 c) Servicios que ingresen desde la comuna de Quilpué utilizando la Ruta 62-CH (Camino Troncal):
 Ingreso:
 Camino Troncal (límite comunal) - Av. 1 Norte - Puente Casino - Av. Marina - Caleta Abarca - Av. Escuadra Libertadora - Av. España (límite comunal).
