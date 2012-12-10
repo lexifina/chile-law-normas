@@ -1,0 +1,1 @@
+Segundo: Reemplácese en el artículo segundo, número 3 "Actualización de los Valores de Inversión y del Costo de Operación, Mantenimiento y Administración referenciales de las Obras Nuevas", Tabla 8: Coeficientes, Obras Nuevas, Nº 3 del SING, la palabra "Crucero" por la palabra "Encuentro".
