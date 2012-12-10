@@ -79,9 +79,9 @@ El Proyecto deberá ser construido y entrar en operación, a más tardar, dentro
 2.2.4 Valor de Inversión (V.I.) y Costo de Operación, Mantenimiento y Administración (COMA) referenciales.
 El V.I. referencial del Proyecto es de 6,150 millones de dólares, moneda de los Estados Unidos de América.
 El COMA referencial se establece en 127 mil dólares (2,07% del V.I. referencial), moneda de los Estados Unidos de América.
-2.3 Nueva Línea 2x220 kV Crucero - Lagunas, primer circuito.
+2.3 Nueva Línea 2x220 kV Encuentro - Lagunas, primer circuito.
 2.3.1 Descripción General y Ubicación de la Obra.
-Este proyecto consiste en la construcción de una nueva línea de transmisión de 174 km entre las barras de 220 kV de las Subestaciones Crucero y Lagunas, con tendido inicial de un circuito de capacidad 290 MVA a 35°C con sol.
+Este proyecto consiste en la construcción de una nueva línea de transmisión de 174 km entre las barras de 220 kV de las Subestaciones Encuentro y Lagunas, con tendido inicial de un circuito de capacidad 290 MVA a 35°C con sol.
 Las respectivas bases de licitación podrán detallar y definir los requisitos mínimos con los cuales deberá cumplir el proyecto, y que no se han indicado en el presente decreto, tales como capacidad térmica, reactores de línea, cable de guardia y enlace con las subestaciones existentes, entre otras.
 2.3.2 Equipos de Alta Tensión.
 Los equipos, en cantidad y tipo, serán especificados de acuerdo al nivel de aislamiento, nivel de cortocircuito, grado de contaminación, tipo de servicio y su instalación. Las características se establecerán en el nivel de ingeniería básica según sean las exigencias del sistema en estos nudos.
