@@ -1,2 +1,0 @@
-1°- Concédese personalidad jurídica a la corporación denominada "CENTRO DE PADRES Y APODERADOS DEL LICEO RUIZ TAGLE", con domicilio en Santiago.
-2° Apruébanse los estatutos por los cuales se ha de regir dicho Centro en los términos en que dan testimonio las escrituras públicas de fechas cuatros de Febrero y veintidós de Noviembre de mil novecientos sesenta y seis, otorgadas ante el Notario de Santiago don Arturo Carvajal Escobar.
