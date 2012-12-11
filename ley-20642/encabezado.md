@@ -1,0 +1,4 @@
+LEY NÚM. 20.642
+OTORGA UN REAJUSTE DE REMUNERACIONES A LOS TRABAJADORES DEL SECTOR PÚBLICO, CONCEDE AGUINALDOS Y OTROS BENEFICIOS QUE INDICA Y MODIFICA NORMAS LEGALES QUE SEÑALA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley
+Proyecto de ley:
