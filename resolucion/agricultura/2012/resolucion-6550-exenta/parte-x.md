@@ -1,0 +1,2 @@
+Modifícase la resolución Nº 2.677, de 1999, del Servicio Agrícola y Ganadero , que establece regulaciones de importación para granos y otros productos destinados a consumo e industrialización, en lo siguiente:
+1. Intercálese en el número 3 de la parte resolutiva, a continuación de café sin tostar (Coffea arabica), la siguiente especie de granos para consumo, del origen que se indica y cuyo requisito de importación es el siguiente:
