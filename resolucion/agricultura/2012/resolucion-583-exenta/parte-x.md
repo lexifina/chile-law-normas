@@ -1,0 +1,2 @@
+1. Desígnase como representante alterno del Ministerio de Agricultura en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, creada por el artículo 11 de la ley Nº18.525 , a don Ignacio Pedro García León, RUT 15.379.158-9, Subdirector de la Oficina de Estudios y Políticas Agrarias, grado 2º de la EUR, en reemplazo de doña Cecilia Rojas Le-Bert.
+2. En todo lo no modificado de la resolución exenta Nº 282, de 2009, del Ministerio de Agricultura, ésta se mantiene vigente.
