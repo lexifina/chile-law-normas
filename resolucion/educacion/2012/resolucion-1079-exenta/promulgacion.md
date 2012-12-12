@@ -1,0 +1,1 @@
+Anótese y notifíquese.- Por orden de la Secretaria Regional Ministerial de Educación Región de Valparaíso, Alberto Zárate Joo, Jefe Unidad de Subvenciones Secretaría Regional Ministerial de Educación Región de Valparaíso.
