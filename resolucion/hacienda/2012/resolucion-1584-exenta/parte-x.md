@@ -1,0 +1,2 @@
+Desígnase, a contar desde esta fecha, a don Gonzalo José Carreño Pavez, RUT Nº 13.689.608-3, representante permanente del Ministro de Hacienda en el Consejo de Administración Pesquera, del Ministerio de Economía, Fomento y Turismo.
+La persona designada, por necesidades del servicio, deberá asumir sus funciones a contar desde la fecha que se le nombra, sin esperar la total tramitación de esta resolución.
