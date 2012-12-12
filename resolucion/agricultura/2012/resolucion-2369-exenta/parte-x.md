@@ -1,0 +1,2 @@
+1. Declárese libre de la Mosca del Mediterráneo, Ceratitis capitata (Wied.), el Área Regulada de la comuna de Pudahuel, provincia de Santiago, Región Metropolitana, establecida por la resolución Nº 502, de 2012 y suspéndase la disposición de medidas fitosanitarias establecidas por la resolución Nº 502, de 2012, para la erradicación del brote de Mosca del Mediterráneo en la misma.
+2. Derógase la resolución Nº 502, de 2012 , a contar del 3 de diciembre de 2012 y aplíquese lo establecido en la resolución de este Servicio Nº 3.513, de 1995.
