@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, la renuncia de don Alfredo Rates Salcedo al cargo de Consejero en el Consejo del Arte y la Industria Audiovisual, presentada mediante carta de fecha 16 de abril de 2012, a contar de dicha data.
