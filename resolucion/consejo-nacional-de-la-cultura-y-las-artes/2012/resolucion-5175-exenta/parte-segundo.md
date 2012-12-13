@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase, a contar de esta fecha, a don Rodrigo Mario Luis Ortúzar Lynch, cédula nacional de identidad Nº 7.055.423-2, como integrante del Consejo del Arte y la Industria Audiovisual, en calidad de remplazante de don Alfredo Rates Salcedo, de conformidad a lo dispuesto en el artículo 5º letra f) de la Ley Nº 19.981, sobre Fomento Audiovisual.
