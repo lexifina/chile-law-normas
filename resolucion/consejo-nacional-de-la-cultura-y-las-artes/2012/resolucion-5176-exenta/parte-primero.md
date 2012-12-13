@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar de esta fecha, a doña Paola Lagos Labbé, cédula nacional de identidad N° 13.116.812-8, como integrante del Consejo del Arte y la Industria Audiovisual, de conformidad a lo dispuesto en el artículo 5° letra h) de la Ley N° 19.981, sobre Fomento Audiovisual.
