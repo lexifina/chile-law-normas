@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas al Acuerdo Constitutivo de la Organización de Telecomunicaciones por Satélite , aprobadas en la Vigésimo Quinta Reunión de la Asamblea de las Partes de dicho Organismo, celebrada entre el 13 y 17 de noviembre de 2000 en Washington D.C., Estados Unidos de América; cúmplase y publíquese copia autorizada de sus textos en el Diario Oficial.
