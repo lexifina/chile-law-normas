@@ -1,0 +1,8 @@
+DECLARA ENFERMEDADES DE DENUNCIA OBLIGATORIA PARA LA APLICACIÓN DE MEDIDAS SANITARIAS
+Núm. 736 exento.- Santiago, 4 de diciembre de 2012.- Vistos: Lo dispuesto en el DFL RRA Nº 16 de 1963, que establece normas sobre Sanidad y Protección Animal; DFL Nº 294, de 1960, del Ministerio de Hacienda, que establece funciones y estructura del Ministerio de Agricultura; lo establecido en la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; y lo establecido en el artículo 32, Nº 8, de la Constitución Política del Estado.
+Considerando:
+1. Que corresponde al Ministerio de Agricultura adoptar las medidas que estime convenientes para evitar la introducción al país y la propagación dentro del territorio nacional, de las enfermedades de los animales, y combatir las existentes.
+2. Que existen diversas enfermedades infecto-contagiosas de los animales, tales como, Pleuroneumonía contagiosa caprina y Enfermedad hemorrágica epizoótica de los ciervos, que tienen carácter de exóticas para nuestro país, las que eventualmente podrían presentarse en el territorio nacional dado el creciente intercambio comercial de animales y productos a nivel mundial.
+3. Que existen enfermedades infecto-contagiosas de los animales, tales como, Psitacosis (Ornitosis o Clamidiosis aviar), Micoplasmosis aviar (Mycoplasma meleagridis) y Leucosis enzoótica bovina, que tienen carácter de endémicas en nuestro país y que deben ser notificadas regularmente a la Organización Mundial de Sanidad Animal (OIE).
+4. Que la declaración de denuncia obligatoria en las enfermedades indicadas en los considerandos 2 y 3 resulta necesaria para la aplicación de medidas sanitarias destinadas a su control y posterior erradicación.
+Decreto:
