@@ -3,8 +3,11 @@
 Especie Declaración adicional que debe
 ser especificada en el
 Certificado Fitosanitario
-Actinidia deliciosa Sin declaración adicional.
-(= A. chinensis)
+Actinidia spp. Países sin presencia de PSA:
+La plaga Pseudomonas syringae
+pv. actinidiae no está presente
+en (nombre del país de origen del
+envío)
 Aquilegia spp. Sin declaración adicional.
 Capsicum annum Sin declaración adicional.
 Corylus avellana Sin declaración adicional.
@@ -97,3 +100,7 @@ Vitis spp. Sin declaración adicional.
 2. Se aceptará como declaración adicional alternativa el que el polen proviene de un área o país libre de una plaga.
 3. Al arribo al país, la partida será inspeccionada por los profesionales del Servicio destacados en el puerto habilitado de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias y, con la documentación adjunta, resolverán su internación.
 4. Derógase la resolución Nº 937 de fecha 20 de junio de 1990.
+5.- Para países con presencia de Pseudomonas syringae pv. actinidiae, que deseen exportar polen de kiwi (Actinidia spp.) a Chile, se requerirá que:
+a. La Organización Nacional de Protección Fitosanitaria (ONPF) del país exportador interesado debe enviar información oficial relacionada a las medidas de control, vigilancia y regulaciones asociadas a la enfermedad en el país exportador, además de especificaciones sobre el método de obtención del polen y sobre algún tratamiento fitosanitario de control de la enfermedad para esta vía, en caso de existir alguno.
+b. El SAG autorizará el envío, si así corresponde, una vez evaluada la información entregada por la ONPF interesada.
+c. Podrán ingresar a Chile, sólo aquellos envíos de polen procedentes de orígenes con presencia de PSA que cuenten con autorización previa del envío, mediante resolución caso a caso.
