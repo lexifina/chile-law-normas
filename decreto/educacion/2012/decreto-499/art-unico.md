@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al "Cementerio Municipal de Punta Arenas Sara Braun", ubicado en Avenida Manuel Bulnes N° 029, de la comuna de Punta Arenas, Provincia de Magallanes, Región de Magallanes y de la Antártica Chilena.
+El área protegida tiene una superficie aproximada de 4 hectáreas, como se grafica en el polígono con las letras A-B-C-D-E-F-G-H-I-J-K-L-M-N-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
