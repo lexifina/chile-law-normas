@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil, otorgada a la empresa Sociedad Falabella Móvil SpA, RUT Nº76.179.527-9, con domicilio en Moneda Nº 970, piso 18, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos de inicio de obras, término de obras e inicio de servicio, autorizadas por decreto supremo Nº 47, de 2012, los plazos máximos se indican a continuación:
+2. Apruébase la solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
