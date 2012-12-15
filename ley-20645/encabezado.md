@@ -1,0 +1,4 @@
+LEY NÚM. 20.645
+CREA ASIGNACIÓN ASOCIADA AL MEJORAMIENTO DE LA CALIDAD DE TRATO AL USUARIO, PARA LOS FUNCIONARIOS REGIDOS POR EL ESTATUTO DE ATENCIÓN PRIMARIA DE SALUD MUNICIPAL
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley
+Proyecto de ley:
