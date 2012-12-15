@@ -1,0 +1,6 @@
+# Resolución 2781 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: PROCEDE A EXPROPIAR LOTE LOS ZANJONES, OVEJERÍA ALTO, EN COMUNA DE OSORNO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1046834&idVersion=2012-12-15>
+- Date: 2012-12-15 (LeyChile (BCN), versión «Única» vigente desde el 15 de diciembre de 2012 (2012-12-15); publicada en el Diario Oficial el 15 de diciembre de 2012, promulgada el 3 de diciembre de 2012)
+- Text layer: html
+- Units: full text (no article headings found)
