@@ -3,4 +3,4 @@ La expropiación ordenada se lleva a efecto por ser necesaria para construir la 
 2. Publíquese el presente decreto en el Diario Oficial y también, por una sola vez, en un diario o periódico de la Quinta Región y que circule en la comuna de Puchuncaví.
 3. Ofíciese a Carabineros de Chile de Puchuncaví, a fin de que un funcionario de su dependencia proceda a notificar de este decreto personalmente o por cédula al representante legal de la Sociedad Colectiva Civil Las Brisas de Horcón, domiciliado en camino proyectado Cau Cau, Horcón, comuna de Puchuncaví.
 4. Consígnese en la cuenta corriente del Juzgado de Letras de Quintero, la totalidad del monto provisional de la indemnización determinada por los peritos tasadores, esto es, la suma de $17.807.680, con el fin de solicitar la toma de posesión material del inmueble expropiado.
-5. Tómese un vale a la vista a nombre del Juzgado de Letras de Quintero por la suma antes indicada.
+5. Emítase cheque a nombre del Juzgado de Letras y Garantía de Quintero por la suma antes indicada.
