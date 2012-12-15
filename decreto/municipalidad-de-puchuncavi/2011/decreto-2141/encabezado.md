@@ -10,5 +10,5 @@ Considerando:
 6. Que la comisión estuvo integrada por los siguientes peritos: Álvaro Verdejo Vidal, Osvaldo Muñoz Quintana y Fernando Cerón Leiva.
 7. Que el informe de la comisión de peritos aparece datado con fecha ocho de febrero de 2011.
 8. Que la indemnización que corresponda será pagada de contado.
-9. Que el Municipio de Puchuncaví consignará el monto de la tasación a la orden del Tribunal competente, mediante depósito en su cuenta corriente, dentro de los 90 días siguientes a la publicación de este decreto en el Diario Oficial.
+9. Que el Municipio de Puchuncaví consignará el monto de la tasación a la orden del Tribunal competente, mediante depósito en su cuenta corriente, dentro de los 90 días siguientes a la publicación de este decreto en el Diario Oficial, o de la fecha de publicación en el Diario Oficial de sus eventuales modificaciones.
 Decreto:
