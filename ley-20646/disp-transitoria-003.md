@@ -1,0 +1,1 @@
+Artículo tercero.- El mayor gasto fiscal que signifique la aplicación de la presente ley durante su primer año de vigencia se financiará con cargo a los recursos establecidos en el presupuesto del Ministerio de Salud y, en lo que faltare, con cargo a la partida Tesoro Público.".
