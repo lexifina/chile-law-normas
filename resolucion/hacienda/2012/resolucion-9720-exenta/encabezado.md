@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIÓN Nº 2.629 DE 2012
+Núm. 9.720 exenta.- Valparaíso, 29 de noviembre de 2012.- Vistos: La resolución Nº 2.629 del 11 de abril de 2012 mediante la cual se estableció un nuevo documento de base en la importación de decodificadores.
+El oficio ordinario Nº 7762, del 30 de mayo de 2012, del Subdirector Jurídico.
+Considerando:
+Que mediante el oficio antes citado la Subdirección Jurídica ha precisado que, "en la importación de decodificadores FTA no hay infracción de marca o propiedad industrial si el aparato es legítimo y no tiene incorporado ningún software ilegalmente instalado o reproducido en forma ilegal".
+Que, por lo anterior se ha estimado conveniente modificar el segundo Considerando de la resolución Nº 2.629, de 2012, en el sentido de indicar que solamente algunos de los aparatos decodificadores podrían contar con un dispositivo descifrador que los haga aptos para desencriptar el contenido televisivo cifrado.
+Que, también se ha considerado necesario complementar el literal t) del numeral 10.1 del Capítulo III del Compendio de Normas Aduaneras, en el sentido que, en caso que el decodificador permita decodificar emisiones de operaciones de televisión pagada, en la declaración jurada se deberá individualizar la empresa que le otorgó la licencia para decodificar emisiones de operadores de televisión pagada.
+Que por otra parte, se ha estimado necesario que en las destinaciones aduaneras que amparen este tipo de productos, se incorpore la expresión FTA en la descripción de las mercancías, considerando que esta característica constituye un tipo o variedad de decodificador que permite distinguirlo de otros de la misma naturaleza.
+Que asimismo, es necesario precisar que las presentes instrucciones se emiten para fines administrativos y aduaneros, sin perjuicio de las acciones que pudieren corresponder a los titulares de derechos, por infracción del régimen jurídico que los protege, y
+Teniendo presente: Lo dispuesto en el artículo 4º, números 7 y 8 del DFL Nº 329/1979 del Ministerio de Hacienda, Ley Orgánica del Servicio Nacional de Aduanas y la resolución Nº 1.600 de 2008 de la Contraloría General de la República, sobre exención del trámite de Toma de Razón, dicto la siguiente:
+Resolución:
