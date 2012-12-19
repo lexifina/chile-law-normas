@@ -1,1 +1,0 @@
-Primero: Establécese como fecha de inicio de la exigencia de estudios de bioequivalencia el día 2 de julio del 2008, a los productos farmacéuticos monodroga que contienen los principios activos Carbamazepina en potencias de 200 y 400 mg comprimidos de liberación convencional y Clorfenamina Maleato en potencia de 4 mg comprimidos de liberación convencional.
