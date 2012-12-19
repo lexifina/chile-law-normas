@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Lorenzo Mondanelli", con domicilio en la provincia de Ñuble, Octava Región del Biobío.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 9 de septiembre de 2010, 29 de agosto de 2011 y 18 de abril de 2012, todas otorgadas ante el Notario Público de Chillán, don Joaquín Tejos Henríquez.
