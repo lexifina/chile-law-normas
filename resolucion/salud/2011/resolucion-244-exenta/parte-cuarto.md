@@ -1,1 +1,0 @@
-Cuarto: Los productos farmacéuticos similares con registro vigente que no presentaren estudios de equivalencia terapéutica en el plazo señalado en el inciso anterior, se exponen a la cancelación de su registro sanitario.
