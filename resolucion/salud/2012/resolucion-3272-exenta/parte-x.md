@@ -1,0 +1,1 @@
+Revócanse las resoluciones exentas Núms. 244, de 2011 ; 728 , 2.920 y 5.555 , todas de 2009; y 3.225, de 2008 , todas de este Instituto, que establecen la fecha de inicio de la exigencia de estudios de bioequivalencia a los productos farmacéuticos que en cada una de ellas se indican.
