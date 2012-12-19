@@ -1,2 +1,0 @@
-Cuarto: Para los productos farmacéuticos con registro vigente, los interesados podrán entregar una propuesta de cronograma para la realización de sus estudios de bioequivalencia respectivos, durante el mes siguiente de la vigencia de esta resolución.
-Sin perjuicio de lo anterior, establécese un plazo fatal de un año, a contar del 2 de julio de 2008, para la presentación del protocolo de estudios de bioequivalencia para los productos que contienen carbamazepina, y de 6 meses, a contar de la misma fecha, para los productos que contienen clorfenamina maleato.
