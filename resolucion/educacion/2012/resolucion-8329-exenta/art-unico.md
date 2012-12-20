@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don Pedro Larraín Aguirre, RUT Nº 13.832.880-5, Secretario Ministerial de Educación de la Región del Libertador General Bernardo O'Higgins, como representante del Ministerio de Educación ante el Consejo del Arte y la Industria Audiovisual.
