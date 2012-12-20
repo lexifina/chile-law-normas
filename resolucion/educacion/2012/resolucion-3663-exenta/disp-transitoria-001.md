@@ -1,0 +1,1 @@
+Artículo único: Manténgase la delegación efectuada por artículo uno letra a) N° 19 y letra b) N° 3, sólo respecto de los recursos interpuestos en contra de los procesos administrativos sancionatorios iniciados por infracción a la normativa educacional con anterioridad al día 1 de septiembre del año 2012.
