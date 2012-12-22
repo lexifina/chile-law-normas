@@ -1,0 +1,4 @@
+1. Desígnase a D. Giovanna Bellocchio Ibacache, RUT 8.557.117-6, en el cargo de Secretaria Regional Ministerial de Salud de la Región de Los Lagos, grado 2° EUS, 40% de asignación de responsabilidad superior, más la asignación profesional correspondiente, de acuerdo al artículo 19° de la ley N° 19.185, a contar del 1 de agosto de 2012.
+2. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. Déjase establecido que la persona individualizada anteriormente dio cumplimiento, en su oportunidad, al artículo 12° del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo.
+4. Impútese el gasto correspondiente a los ítem 21-01-001, del presupuesto del Ministerio de Salud.
