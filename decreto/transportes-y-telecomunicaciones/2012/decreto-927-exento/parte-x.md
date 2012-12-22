@@ -1,0 +1,4 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil Digital 1900, otorgadas a la empresa Entel PCS Telecomunicaciones S.A., RUT Nº96.806.980-2, con domicilio en Av. Andrés Bello Nº2711, piso 14, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para rectificar la dirección de seis (6) estaciones base, autorizadas por los decretos supremos Nº 93 y Nº 141 ambos de 2000, Nº 163 y Nº 325 ambos de 2004 y Nº 559 de 2008 , quedando según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
