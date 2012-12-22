@@ -1,0 +1,1 @@
+Tercero: En relación con aquellas situaciones ocasionadas como consecuencia de un accidente escolar, la Superintendencia de Educación Escolar deberá fiscalizar aquellos ámbitos que digan relación con la infraestructura del establecimiento educacional respectivo.
