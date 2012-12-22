@@ -12,11 +12,11 @@ h) Unidades de embalaje.
 1.2.1 DEL CENTRO PRODUCTOR DE SEMEN
 a) El país o la zona de procedencia está
 declarado oficialmente libre de Fiebre
-Aftosa sin vacunación, Peste Bovina,
+Aftosa (FA) con o sin vacunación,
 Fiebre del Valle del Rift, Dermatosis
 Nodular Contagiosa y Pleuroneumonía
 Contagiosa Bovina ante la Organización
-Mundial de Sanidad Animal y esta
+Mundial de Sanidad Animal y ésta
 condición sanitaria ha sido evaluada
 favorablemente por Chile.
 b) Los Servicios Veterinarios del país de
@@ -138,6 +138,19 @@ cultivo de muestras prepuciales.
 Intradermo-reacción simple con PPD
 mamífera de acuerdo a los estándares
 oficiales del país.
+d) Si el país o zona es libre de FA con
+vacunación, se debe certificar que
+los animales no vacunados son
+negativos a las pruebas de detección
+de anticuerpos contra el virus de la
+Fiebre Aftosa realizadas después de 21
+días de la recolección del semen, o si
+los animales fueron vacunados, deben
+haber recibido a lo menos dos dosis de
+vacuna antiaftosa, acreditando que la
+última dosis se les administró no más
+allá de 12 meses ni menos de 30 días
+previos a la recolección del semen.
 1.2.4 DEL ANIMAL DONADOR
 a) Cumple con los requisitos descritos en
 el punto 1.2.2 que dice relación a la
@@ -241,6 +254,18 @@ está libre de la(s) enfermedad(es)
 señalada(s) precedentemente, condición
 que deberá haber sido previamente
 evaluada favorablemente por Chile.
+f) Con respecto a Fiebre Aftosa con
+o sin vacunación, la autoridad
+competente del país de origen debe
+certificar al momento del embarque
+que los animales donantes no
+manifestaron ningún signo clínico
+de la enfermedad el día de la
+recolección del semen, ni durante los
+30 días posteriores, y permanecieron
+en ese país o zona durante por lo
+menos los 3 meses anteriores a la
+recolección del semen.
 1.2.5 DEL SEMEN
 a) El semen fue colectado, procesado y
 almacenado de acuerdo a lo establecido
@@ -256,12 +281,12 @@ c) Para el almacenamiento del semen sólo
 se han utilizado frascos esterilizados
 y nitrógeno fresco no usado para ningún
 otro propósito.
-d) El semen, después de su recolección y
-hasta su despacho, fue conservado en
-contenedores exclusivos para la
-exportación a Chile o con semen que
-cumple como mínimo las mismas
-exigencias que las que se deben
+d) El semen, después de su recolección
+y hasta su despacho, a lo menos por 30
+días, fue conservado en contenedores
+exclusivos para la exportación a Chile
+o con semen que cumple como mínimo las
+mismas exigencias que las que se deben
 alcanzar para exportar a Chile; y
 separado de cualquier otro semen.
 2. Las partidas deberán ser acompañadas del certificado sanitario oficial, el cual podrá ajustarse al siguiente modelo, o en su defecto deberá contener a lo menos toda la información que en el modelo se solicita. Asimismo, el certificado sanitario deberá ser extendido en la lengua oficial del país de origen y en español:
@@ -313,6 +338,14 @@ enfermedades: Brucelosis, Tuberculosis,
 Leucosis, Estomatitis Vesicular, Lengua Azul,
 IPV/IBR, Leptospirosis, Paratuberculosis y
 Tricomoniasis.
+Con respecto a Fiebre Aftosa con o sin
+vacunación, se certifica que al momento del
+embarque los animales donantes no manifestaron
+ningún signo clínico de la enfermedad el día
+de la recolección del semen, ni durante los
+30 días posteriores, y permanecieron en ese
+país o zona durante por lo menos los 3
+meses anteriores a la recolección del semen.
 4.2 Los animales residentes del
 Centro...................... fueron sometidos al
 programa de pruebas señaladas en la Resolución
@@ -342,6 +375,17 @@ Sanitaria Oficial del país de origen, y/o
 vacunaciones o tratamientos según corresponda:
 Tabla de enfermedades por animal:
 Estas pruebas nos serán exigibles si el Servicio Veterinario Oficial certifica que el país o la zona está libre de la(s) enfermedad (es) señalada (s) precedentemente, condición que deberá haber sido previamente evaluada favorablemente por Chile.
+5.5 Si el país o zona es libre de FA con vacunación
+(tachar a) o b) según corresponda):
+a) Los animales no vacunados son negativos a
+las pruebas de detección de anticuerpos contra
+el virus de la Fiebre Aftosa realizadas después
+de 21 días de la recolección del semen, o
+b) Los animales vacunados, recibieron a lo
+menos dos dosis de vacuna antiaftosa, acreditando
+que la última dosis se les administró no más
+allá de 12 meses ni menos de 30 días previos
+a la recolección del semen.
 6. DEL SEMEN
 6.1 El semen fue colectado, procesado y almacenado
 de acuerdo a lo establecido en el Código
@@ -358,13 +402,13 @@ utilizadas).
 6.3 Para el almacenamiento del semen sólo se han
 utilizado frascos esterilizados y nitrógeno
 fresco no usado para ningún otro propósito.
-6.4 El semen, después de su recolección y hasta su
-despacho, fue conservado en contenedores
-exclusivos para la exportación a Chile o con
-semen que cumple como mínimo las mismas
-exigencias que las que se deben alcanzar para
-exportar a Chile; y separado de cualquier otro
-semen.
+6.4. El semen, después de su recolección y hasta
+su despacho, a lo menos por 30 días, fue
+conservado en contenedores exclusivos para la
+exportación a Chile o con semen que cumple
+como mínimo las mismas exigencias que las que
+se deben alcanzar para exportar a Chile; y
+separados de cualquier otro semen.
 1 Escribir en mayúscula y negrita
 2 Sólo debe llenarse si la autorización para exportar a Chile está restringida a determinadas regiones del país autorizado.
 3 Tachar si no corresponde.
