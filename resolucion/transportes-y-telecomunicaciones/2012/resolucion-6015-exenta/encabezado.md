@@ -1,0 +1,7 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN TRAMO DE CALLE HANNOVER, EN LA COMUNA DE LA REINA
+Núm. 6.015 exenta.- Santiago, 7 de diciembre de 2012.- Vistos:La ley N° 18.059; los artículos 107 y 113 del DFL N°1 del año 2007, de los Ministerios de Transportes y Telecomunicaciones y Justicia, que fija texto refundido, coordinado y sistematizado de la Ley de Tránsito; las resoluciones N° 59/85 y 39/92, del Ministerio de Transportes y Telecomunicaciones; las solicitudes de Constructora FV Ltda., ingreso a oficina de partes N° 44.306, de fecha 16 de octubre de 2012; 48.503, de fecha 6 de noviembre de 2012 y N° 53.215, de fecha 3 de diciembre de 2012, y la demás normativa vigente que resulte aplicable.
+Considerando:
+1.- Que, mediante los ingresos a oficina de partes N° 44.306, de fecha 16 de octubre de 2012; N° 48.503, de fecha 6 de noviembre de 2012 y N° 53.215, de fecha 3 de diciembre de 2012, el Sr. Humberto Rivera Gago, de la Constructora Trébol, ha comunicado a esta Secretaría Regional la necesidad de efectuar trabajos asociados al proyecto "Mall Egaña", los que requieren para su ejecución el cierre de la calzada de calle Hannover, en el tramo y fechas que se indican.
+2.- Que, los aludidos trabajos forman parte de las medidas de mitigación a ejecutar producto del EISTU aprobado, asociado a proyecto "Mall Egaña".
+3.- Que, en consecuencia, existe una causa justificada en los términos del artículo 113 del DFL N°1 del año 2007, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito.
+Resuelvo:
