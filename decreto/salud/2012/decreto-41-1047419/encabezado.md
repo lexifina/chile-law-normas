@@ -1,0 +1,3 @@
+DESIGNA SECRETARIA REGIONAL MINISTERIAL DE SALUD DE LA REGIÓN DE LOS LAGOS A DOÑA GIOVANNA BELLOCCHIO IBACACHE
+Núm. 41.- Santiago, 20 de agosto de 2012.- Vistos: Lo dispuesto en los artículos 4° inciso primero, 7° letra b), y 14 del decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; artículo 62° del decreto con fuerza de ley N° 1-19.175, del Ministerio del Interior, que fija el texto refundido, coordinado, sistematizado y actualizado de la ley 19.175 y teniendo presente las facultades que me confiere el artículo 32° N° 10 de la Constitución Política de la República de Chile.
+Decreto:
