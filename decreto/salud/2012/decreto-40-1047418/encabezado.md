@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA MÓNICA PATRICIA WINKLER RIETZSCH AL CARGO DE SECRETARIA REGIONAL MINISTERIAL DE SALUD DE LA REGIÓN DE LOS LAGOS
+Núm. 40.- Santiago, 10 de agosto de 2012.- Vistos: Renuncia voluntaria presentada por D. Mónica Patricia Winkler Rietzsch, al cargo de Secretario Regional Ministerial de Salud de la Región de Los Lagos, designada por decreto N°48, de fecha 24 de marzo de 2010 ; lo dispuesto en el art. 147° del DFL 29/2004, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo y teniendo presente las facultades que me confiere el artículo 32 N°10 de la Constitución Política de la República de Chile:
+Decreto:
