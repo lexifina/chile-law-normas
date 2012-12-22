@@ -1,0 +1,2 @@
+1.- Modifíquese el plazo para la apertura de sobres de postulaciones al Consejo Nacional de Pesca en los cargos del sector laboral en representación de los oficiales y tripulantes, ambos de naves pesqueras, para el viernes 4 de enero de 2013 a las 10:00 hrs., a realizarse en las oficinas de la Subsecretaría de Pesca y Acuicultura, de conformidad con lo dispuesto en la parte considerativa de esta resolución y el artículo 26 de la ley Nº 19.880.
+2.- Transcríbase copia de la presente resolución a las Direcciones Zonales de Pesca y a la División Jurídica de esta Subsecretaría.
