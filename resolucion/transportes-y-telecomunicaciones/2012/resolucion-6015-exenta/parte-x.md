@@ -1,0 +1,3 @@
+1.- Prohíbese, entre el 10 de diciembre de 2012 y 2 de febrero de 2013, la circulación de todo tipo de vehículos motorizados en la calzada de calle Hannover entre Av. Ossa por el poniente y calle Güemes por el oriente, comuna de La Reina.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N° 18.290.
+3.- Adóptense, por parte del responsable del evento, todas las medidas de seguridad y condiciones establecidas en el Anexo N° 1, el que se entiende formar parte integrante del presente instrumento.
