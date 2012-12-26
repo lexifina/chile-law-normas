@@ -1,0 +1,1 @@
+Artículo cuarto: La responsabilidad por las decisiones administrativas que se adopten o por las actuaciones que se ejecuten se ajustará a lo dispuesto en el Art. 41° inciso final del DFL N°1/19653 que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.575 Orgánica Constitucional de Bases Generales de Administración del Estado.
