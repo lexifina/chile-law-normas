@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE HISTORIA 2012 A DON JORGE MANUEL PINTO RODRÍGUEZ
+Núm. 446.- Santiago, 18 de octubre de 2012.- Visto: Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; Ley N° 19.169 sobre Premios Nacionales; Ley N° 20.557 de Presupuestos del Sector Público para el año 2012; resolución N° 1.600, de 2008, de la Contraloría General de la República, y Acta de Sesión del Jurado de 27 de agosto de 2012.
+Decreto:
