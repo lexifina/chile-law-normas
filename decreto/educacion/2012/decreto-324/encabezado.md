@@ -1,0 +1,8 @@
+ESTABLECE CRITERIOS DE ASIGNACIÓN DE LOS RECURSOS DEL FONDO BASAL POR DESEMPEÑO PARA LAS UNIVERSIDADES DEL ARTÍCULO 1 DEL DFL N° 4, DE 1981
+Núm. 324.- Santiago, 30 de julio de 2012.- Considerando:
+Que, la Ley N° 20.557, de 2011, de Presupuestos del Sector Público para el año 2012, en su Partida 09, Capítulo 01, Programa 30, Subtítulo 24, Ítem 03, Asignación 218 y Subtítulo 33, Ítem 03, Asignación 409 consigna recursos basales por desempeño para las universidades del Art. 1° DFL (Ed.) N° 4 de 1981, por un monto total de M$ 11.800.000.
+Que dichos recursos serán distribuidos entre las instituciones de acuerdo a convenios de desempeño que suscribirán con el Ministerio de Educación, detallando metas de desempeño basadas en indicadores objetivos de resultados notables, de medición anual y plurianual.
+Que de conformidad a lo señalado por la propia ley N° 20.557, éstos recursos tendrán continuidad en el tiempo, quedando sujeta su renovación al cumplimiento por parte de las instituciones de educación superior de las metas convenidas, y a la disponibilidad presupuestaria del año respectivo.
+Que de conformidad a lo establecido por la ley N° 20.557, corresponde que esta Secretaría de Estado dicte el presente reglamento para establecer los criterios de asignación de dichos recursos.
+Visto: Lo dispuesto en el artículo 32 N° 6 y en el artículo 35 de la Constitución Política de la República de Chile; en la Ley N° 20.557, de 2011, de Presupuestos del Sector Público para el año 2012, Glosa 14, de la Partida 09, Capítulo 01, Programa 30, Asignaciones 24.03.218 y 33.03.409; y en la resolución N° 1.600, de 2008, de la Contraloría General de la República que fija Normas sobre Exención del Trámite de Toma de Razón.
+Decreto:
