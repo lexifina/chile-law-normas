@@ -1,0 +1,2 @@
+Artículo primero: Asígnase, para uso del Gabinete del Subsecretario de Economía y Empresas de Menor Tamaño, el vehículo que se señala, el cual circulará en días sábado en la tarde, domingo y festivos, sin restricciones de horarios y estará exento del uso del disco fiscal distintivo.
+La Subsecretaría de Economía y Empresas de Menor Tamaño establecerá los controles internos y resguardos que procedan respecto del vehículo asignado.
