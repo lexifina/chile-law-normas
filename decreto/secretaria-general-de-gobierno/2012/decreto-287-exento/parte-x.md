@@ -1,0 +1,2 @@
+1.- Desígnase, exclusivamente por el período comprendido entre el 4 y el 6 de junio de 2012, al Sr. Luis Oliva González, Director Regional del Instituto Nacional de Deportes de la Región de Atacama, para que cumpla las funciones de subrogante en el cargo de Seremi de Gobierno de dicha Región.
+2.- En todo lo no modificado por el presente acto administrativo, se mantiene vigente lo dispuesto en el decreto exento Nº 248, de 27 de enero de 2011, referido.
