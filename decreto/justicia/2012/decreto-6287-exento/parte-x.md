@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cordillera", con domicilio en la provincia de Iquique, Primera Región de Tarapacá.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 22 de octubre de 2010, 1 de julio de 2011 y 17 de agosto de 2012, otorgadas ante el Notario Público de Santiago, don Félix Jara Cadot.
