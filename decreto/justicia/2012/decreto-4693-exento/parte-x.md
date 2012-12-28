@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo para los Pueblos Indígenas Originarios de Chile", que podrá usar también el nombre de "O.N.G. Llajta Quechua", con domicilio en la provincia de Arica, Décimo Quinta Región de Arica y Parinacota.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 1694, con fecha 16 de diciembre de 2011, en la Notaría de Arica, de don Armando Sánchez Risi, bajo la suplencia de doña Patricia Vega Montecinos.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
