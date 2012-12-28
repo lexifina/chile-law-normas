@@ -1,0 +1,1 @@
+Artículo segundo. Plazo de entrega de la información requerida. La información requerida deberá ser remitida directamente a esta Superintendencia dentro del plazo de 15 días hábiles, contado desde la entrada en vigencia del presente Requerimiento e Instrucción.
