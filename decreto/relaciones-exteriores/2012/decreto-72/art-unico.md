@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Oriental del Uruguay sobre Nacionales Residentes en el Exterior, suscrito en Santiago, el 13 de mayo de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
