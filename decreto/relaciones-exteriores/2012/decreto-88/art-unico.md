@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorando de Entendimiento para la Asociación Estratégica entre la República de Chile y la República de Colombia, suscrito en Santiago, el 16 de agosto de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
