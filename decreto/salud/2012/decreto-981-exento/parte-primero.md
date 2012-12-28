@@ -1,0 +1,4 @@
+Artículo primero.- Modifícase el decreto exento Nº 500, de fecha 1 de junio de 2012, del Ministerio de Salud , publicado en el Diario Oficial de 6 de junio de 2012, mediante el cual se aprobó la Norma Técnica Nº 136, nominada "Norma que Determina los Principios Activos Contenidos en Productos Farmacéuticos que deben Demostrar su Equivalencia Terapéutica y Lista de Productos Farmacéuticos que sirven de Referencia de los Mismos" en la forma que a continuación se indica:
+a) Incorpórense a la "Lista de Principios Activos contenidos en Productos Farmacéuticos que deberán realizar Estudios Comparativos de Biodisponibilidad In Vivo para demostrar Equivalencia Terapéutica" los siguientes:
+b) Incorpórense a la "Lista de Productos de Referencia para los Estudios de Equivalencia Terapéutica", los siguientes:
+* = Producto designado como referente para estudios de Equivalencia Terapéutica, por la autoridad reguladora que se indica.
