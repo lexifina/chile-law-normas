@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del 1 de enero de 2013, la renuncia no voluntaria que don Fernando Gabriel Betteley Shaw, RUT 5.894.601-K, grado 1B EUS, Planta Jefe Superior de Servicio, del Primer Nivel Jerárquico Título VI, ley Nº 19.882, formula a su cargo de Director Nacional del Instituto de Previsión Social.
+2.- Déjase establecido que don Fernando Gabriel Betteley Shaw no se encuentra sometido a investigación sumaria o sumario administrativo, y que no ha incurrido una causal derivada de su responsabilidad administrativa, civil o penal.
