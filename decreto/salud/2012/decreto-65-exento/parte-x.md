@@ -47,7 +47,7 @@ regional en el dominio de las enfermedades raras.
 - Dra. Karin Kleinsteuber, neuróloga infantil del Hospital Roberto del Río.
 - Dra. Regina Moreno, genetista del Hospital de Temuco.
 - Dra. Carolina Cares, genetista del Hospital Luis Calvo Mackenna.
-- Dr. Thomas Leisewitz, médico cirujano, especialista en medicina familiar con mención en niños.
+- ELIMINADO.
 - Dra. Dolores Tohá, pediatra-neonatóloga, encargada de la Unidad Técnica AUGE de la División de Prevención y Control de Enfermedades del Ministerio de Salud.
 - Dr. Rodrigo Salinas Ríos, asesor del Gabinete del Sr. Ministro de Salud.
 - Se contará, además, con la asesoría jurídica y financiera de la Jefa del Departamento de Asesoría Jurídica del Ministerio de Salud, Sra. Adriana Maturana y de Pietro Cifuentes, Jefe del Subdepartamento de Plan de Beneficios del Departamento de Planificación Institucional del Fondo Nacional de Salud.
