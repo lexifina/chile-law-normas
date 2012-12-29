@@ -1,0 +1,8 @@
+Artículo primero: Declárase Emergencia de Plaga, por un período de treinta días corridos, contado desde la publicación de la presente resolución, en el área de la cuenca del río Valdivia, definida por los siguientes puntos geográficos, ubicados en la Región de Los Ríos, por haberse detectado en sectores de los ríos Fuy, Llanquihue y Enco, comuna de Panguipulli, y río San Pedro, comuna Los Lagos, la presencia de la especie exótica invasiva Didymosphenia geminata:
+Punto 1, cruce Ruta Ch-203 con Ruta Ch-201, localizado en las coordenadas geográficas de referencia Longitud: 72°13'57.54" W; Latitud: 39°36'20.41" S, Datum WGS 84, en adelante referencia de toda coordenada geográfica indicada en la presente resolución.
+Punto 2, paso fronterizo Carirriñe, localizado en las coordenadas geográficas de referencia Longitud: 71°40'29.67" W; Latitud: 39°48'04.41" S.
+Punto 3, paso fronterizo Huahum, localizado en las coordenadas geográficas de referencia Longitud: 71°41'15.49" W; Latitud: 40°06'53.32" S.
+Punto 4, cruce Ruta T-39 con Ruta T-45, localizado en las coordenadas geográficas de referencia Longitud: 72°44'45,86" W; Latitud: 39°50'57,74" S.
+Punto 5, localizado en las coordenadas geográficas de referencia Longitud: 72°43'51,68" W; Latitud: 39°47'37.70" S.
+Punto 6, localizado en las coordenadas geográficas de referencia Longitud: 72°40'23,30" W; Latitud: 39°43'31.82" S.
+En el área definida por los puntos geográficos antes indicados se realizará vigilancia para ratificar o descartar la posible expansión del foco de Didymosphenia geminata desde los ríos Fuy, Neltume, Llanquihue, Enco hasta San Pedro.
