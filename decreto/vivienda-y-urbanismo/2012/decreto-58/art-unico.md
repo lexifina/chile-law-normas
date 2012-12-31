@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 13 de noviembre de 2012, la renuncia voluntaria presentada por don Juan Carlos Jobet Eluchans, RUN 12.722.417-K, al cargo de Subsecretario de Vivienda y Urbanismo.
