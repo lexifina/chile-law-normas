@@ -1,0 +1,1 @@
+Artículo primero: Establécese que el Reglamento que Regula el Boletín Oficial de Minería como Suplemento Especial del Diario Oficial, aprobado mediante decreto supremo Nº 6, de 2005, del Ministerio de Minería , entrará en vigencia el día 1 de julio de 2013.
