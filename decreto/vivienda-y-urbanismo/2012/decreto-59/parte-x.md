@@ -1,0 +1,1 @@
+Desígnase, a contar del 13 de noviembre de 2012, a don Francisco Javier Irarrázaval Mena, RUN 12.854.914-5, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
