@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Memoria Campo de Prisioneros Políticos de Chacabuco", que podrá usar también el nombre de "O.N.G. Corporación Memorial Chacabuco", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Repertorio Nº 377-2011, con fecha 28 de abril de 2011, en la Notaría de San Miguel, de don Rodrigo Andrés Farías Picón, reemplazante del Notario Interino don Juan Carlos Álvarez D.
+3.- Remítase copia del presente decreto al Ministerio de Desarrollo Social.
