@@ -1,6 +1,0 @@
-Por decreto exento Nº 1.190 de fecha 29 de agosto de 2005 del Ministerio de Educación, se reconoce oficialmente al Centro de Formación Técnica San Alonso, inscrito en el registro correspondiente bajo el Nº 343 de fecha 8 de noviembre de 2004, con domicilio en calle O'Higgins Nº 980, 2º piso, Departamento E, de la ciudad de Concepción, organizado por la Sociedad Educacional Centro de Formación Técnica San Alonso Limitada o Centro de Formación Técnica San Alonso Ltda., representada legalmente por don Néstor Bello Estrada, cuyo fin es la docencia a nivel técnico para egresados de enseñanza media.
-Se aprueba el proyecto institucional del Centro de Formación Técnica San Alonso según lo dispuesto en el artículo 65º y 67º de la ley Nº 18.962, con la carrera y título técnico de nivel superior que se indica, la que podrá impartirse a contar de agosto del año 2005 en la Sede Central ubicada en calle O'Higgins Nº 980, 2º piso, Departamento E, de la ciudad de Concepción:
-Carrera : Técnico Jurídico
-Título : Técnico Jurídico de Nivel Superior
-El Ministerio de Educación hará seguimiento de su proyecto institucional y de su desarrollo progresivo, mediante el sistema de acreditación y el proceso de verificación de dicho proyecto.
-Por este mismo decreto, se aprueban las normas de evaluación, promoción y titulación para el Centro de Formación Técnica San Alonso.
