@@ -1,0 +1,1 @@
+Artículo cuarto.- El plazo de 4 años establecido en el inciso primero del artículo 3° de la ley N° 17.235 , sobre Impuesto Territorial, modificado por el artículo único de esta ley, comenzará a contarse, respecto de los bienes raíces señalados en la letra a) del artículo 7° de la referida ley, a partir del 1 de julio de 2014.".
