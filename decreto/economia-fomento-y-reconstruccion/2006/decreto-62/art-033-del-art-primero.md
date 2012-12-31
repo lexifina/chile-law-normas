@@ -1,1 +1,1 @@
-Artículo 33: Aquellos insumos de generación que se transan en mercados internacionales y que tienen más de un origen, tales como los derivados del petróleo, carbón térmico, petcoke y gas natural licuado, deberán considerarse de amplia disponibilidad y que, por ende, no presentan incertidumbre respecto de su disponibilidad futura. En virtud de lo anterior, la Potencia Inicial de las unidades generadoras que utilicen alguno de los insumos antes indicados se considerará igual a su Potencia Máxima.
+Artículo 33: DEROGADO.
