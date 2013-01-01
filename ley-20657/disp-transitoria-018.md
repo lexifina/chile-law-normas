@@ -1,0 +1,1 @@
+Artículo décimo octavo.- En el plazo de seis meses contado desde la entrada en vigencia de la presente ley, el Ministerio dictará el reglamento para el establecimiento de caladeros a que se refiere el artículo 67, inciso quinto, de la Ley General de Pesca y Acuicultura.
