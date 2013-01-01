@@ -1,0 +1,1 @@
+Artículo quinto.- En el plazo de dos años a contar de la entrada en vigencia de la presente ley, la Subsecretaría deberá determinar los puntos biológicos de referencia de las pesquerías que se administren con licencias transables de pesca.
