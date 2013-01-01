@@ -1,1 +1,0 @@
-Por Decreto Exento N° 474 de fecha 26 de agosto de 1996 del Ministerio de Educación, se reemplazaron a contar de agosto 1996, las normas de evaluación, promoción y titulación del Centro de Formación Técnica Inacap Tabancura, que fueran aprobadas por Decreto Exento de Educación N° 699 de 1995.
