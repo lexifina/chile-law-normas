@@ -1,0 +1,1 @@
+Artículo vigésimo.- Los planes de manejo respecto de las pesquerías que se encuentren en estado de sobreexplotación o colapso deberán estar aprobados 18 meses después de la entrada en vigencia de la presente ley.
