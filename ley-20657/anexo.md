@@ -1,0 +1,14 @@
+Tribunal Constitucional
+Proyecto de ley que modifica en el ámbito de la sustentabilidad de recursos hidrobiológicos, acceso a la actividad pesquera industrial y artesanal y regulaciones para la investigación y fiscalización, la Ley General de Pesca y Acuicultura correspondiente al Boletín Nº 8091-21
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control de constitucionalidad respecto del artículo 55 Q que incorpora en la Ley General de Pesca y Acuicultura el numeral 60), así como de los numerales 103), 107) letra a), 108) y 120) (en lo relativo a los artículos 153 y 154, que reemplaza, de la mencionada ley), todos ellos del artículo 1º permanente del proyecto por sentencia de 23 de enero de 2013 en los autos Rol Nº 2.390-12-CPR:
+Se declara:
+1º. Que este Tribunal Constitucional no emite pronunciamiento en examen preventivo de constitucionalidad, por no ser propias de ley orgánica constitucional, respecto de las siguientes disposiciones del proyecto de ley sometido a control:
+- el artículo 55 Q que el numeral 60) de su artículo 1º incorpora a la Ley Nº 18.892, General de Pesca y Acuicultura, excluidas las expresiones "...para reclamar de ella ante la Corte de Apelaciones que corresponda, ..." y "...recurso del que conocerá ... la Corte Suprema";
+- el numeral 107), letra a), de su artículo 1º, que modifica el inciso primero del artículo 129 de la Ley Nº 18.892, General de Pesca y Acuicultura; y
+- los incisos segundo, tercero, cuarto y quinto del nuevo artículo 153 y el inciso tercero del nuevo artículo 154 de la Ley Nº 18.892, General de Pesca y Acuicultura, que introduce el numeral 120) de su artículo 1º permanente.
+2º. Que son constitucionales las siguientes disposiciones del proyecto de ley remitido a control:
+- las expresiones "...para reclamar de ella ante la Corte de Apelaciones que corresponda, ..." y "...recurso del que conocerá ... la Corte Suprema", contenidas, respectivamente, en los incisos primero y cuarto del artículo 55 Q que el numeral 60) de su artículo 1º permanente introduce a la Ley Nº 18.892, General de Pesca y Acuicultura;
+- el numeral 103) de su artículo 1º permanente, que modifica el inciso final del artículo 124 de la Ley Nº 18.892, General de Pesca y Acuicultura;
+- el numeral 108) de su artículo 1º permanente, que reemplaza el artículo 130 de la Ley Nº 18.892, General de Pesca y Acuicultura;
+- el inciso primero del nuevo artículo 153 y los incisos primero y segundo del nuevo artículo 154 de la Ley Nº 18.892, General de Pesca y Acuicultura, que introduce el numeral 120) de su artículo 1º permanente.
+Santiago, 24 de enero de 2013.- Marta de la Fuente Olguín, Secretaria.
