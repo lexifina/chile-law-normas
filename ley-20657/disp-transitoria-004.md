@@ -1,0 +1,1 @@
+Artículo cuarto.- Las obligaciones establecidas en los artículos 50 C y 50 D de la Ley General de Pesca y Acuicultura para los pescadores artesanales, serán exigibles al cabo de dos años de la entrada en vigencia de la presente ley.
