@@ -1,0 +1,1 @@
+Artículo décimo tercero.- La obligación establecida en el artículo 64 B de la Ley General de Pesca y Acuicultura, modificado por esta ley, para las embarcaciones artesanales será exigible a contar de dos años a contar de la entrada en vigencia de la presente ley.
