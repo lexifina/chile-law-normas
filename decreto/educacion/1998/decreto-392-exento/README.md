@@ -1,6 +1,6 @@
 # Decreto 392 EXENTO de 1998, Ministerio de Educación: EXTRACTO DE DECRETO Nº 392 EXENTO, DE 1998
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121159&idVersion=1998-07-14>
-- Date: 1998-07-14 (LeyChile (BCN), versión «Texto Original» vigente desde el 14 de julio de 1998 (1998-07-14); publicada en el Diario Oficial el 14 de julio de 1998, promulgada el 12 de marzo de 1998)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=121159&idVersion=2013-01-01>
+- Date: 2013-01-01 (LeyChile (BCN), versión «Última Versión» vigente desde el 1 de enero de 2013 (2013-01-01))
 - Text layer: html
 - Units: full text (no article headings found)
