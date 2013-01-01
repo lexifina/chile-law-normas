@@ -1,0 +1,1 @@
+Artículo undécimo.- Dentro del plazo de seis meses a contar de la entrada en vigor de la presente ley, se deberá iniciar el procedimiento de modificación de los estatutos del Instituto de Fomento Pesquero, en el sentido de adecuarlo a las modificaciones contempladas en la presente ley.
