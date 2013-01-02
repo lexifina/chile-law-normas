@@ -1,7 +1,0 @@
-APRUEBA REGLAMENTO DEL PROGRAMA DE BECAS PARA DEPORTISTAS DE ALTO RENDIMIENTO DEL INSTITUTO NACIONAL DE DEPORTES DE CHILE
-Núm. 42.- Santiago, 27 de abril de 2005.- Visto: Lo dispuesto en artículos 32 Nº 8 y 35, de la Constitución Política de la República de Chile y la resolución Nº 520, de 1996, de la Contraloría General de la República,
-Considerando:
-Que, el artículo 8º de la ley Nº 19.712, señala que se considerarán deportistas de alto rendimiento aquellos que cumplan con las exigencias técnicas establecidas por el Instituto Nacional de Deportes de Chile con el Comité Olímpico de Chile y la federación nacional respectiva, afiliada a este último y, especialmente, quienes, además, integren las selecciones nacionales de cada federación;
-Que, el artículo 12 letra l) de la misma ley señala como una función especial del Instituto Nacional de Deportes de Chile, financiar o contribuir al financiamiento de becas a deportistas, profesionales de la educación física y del deporte y dirigentes de organizaciones deportivas, para su capacitación, perfeccionamiento y especialización, en la forma que determine el Reglamento, y
-Que, resulta conveniente que el otorgamiento de becas, en el caso de deportistas de alto rendimiento, sus técnicos y preparadores físicos, se efectúe por el Instituto Nacional de Deportes de Chile, en el marco de un programa especial para tales deportistas, sus técnicos y entrenadores,
-Decreto:
