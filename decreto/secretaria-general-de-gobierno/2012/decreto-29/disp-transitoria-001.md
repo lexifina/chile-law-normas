@@ -1,0 +1,1 @@
+Artículo primero transitorio: Los beneficios otorgados con sujeción al derogado Decreto Supremo N° 42, de 2005, mantendrán su vigencia hasta que concluya el pertinente proceso de evaluación de cada deportista, debiendo regirse en todo lo demás por las disposiciones del presente cuerpo reglamentario.
