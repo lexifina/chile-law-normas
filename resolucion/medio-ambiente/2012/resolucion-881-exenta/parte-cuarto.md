@@ -1,0 +1,2 @@
+Artículo cuarto. Pago de los valores. La obligación de la Superintendencia del Medio Ambiente de entregar la información solicitada por los usuarios se suspenderá en tanto el interesado no pague los valores que correspondan, de acuerdo con lo dispuesto en los artículos 18 de la ley Nº 20.285 y 20 de su Reglamento.
+El pago deberá realizarse en efectivo, en moneda nacional, ante el funcionario que para tales efectos designe el Superintendente, en el uso de las atribuciones que le confiere la ley.
