@@ -1,0 +1,3 @@
+Artículo Segundo. Valores de costos de reproducción de copias, documentos y discos compactos (CD). A contar de la fecha de la presente resolución la Superintendencia del Medio Ambiente podrá cobrar los siguientes valores por concepto de reproducción de documentos, y copias que obren en su poder y por discos compactos (CD), respectivamente:
+a) Fotocopias simples de documentos emitidos por la Superintendencia del Medio Ambiente o que se relacionen directamente con la Institución. Valor: $30. (treinta pesos) cada hoja.
+b) Discos compactos (CD) para entrega de información solicitada en respaldo digital. Valor: $400.- (cuatrocientos pesos) por cada uno.

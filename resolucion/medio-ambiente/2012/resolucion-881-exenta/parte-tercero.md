@@ -1,0 +1,1 @@
+Artículo Tercero. Destino de los recursos. Los recursos provenientes de estos cobros constituirán ingresos propios de la Superintendencia del Medio Ambiente, y se depositarán en su cuenta corriente del Banco del Estado de Chile.
