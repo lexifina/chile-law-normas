@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 5º EUR, Departamento Técnico dependiente del Servicio de Vivienda y Urbanización Región de Aysén del General Carlos Ibáñez del Campo, con desempeño en la ciudad de Coyhaique, cuya convocatoria se publicó en el Diario Oficial del 1 de octubre de 2012.
