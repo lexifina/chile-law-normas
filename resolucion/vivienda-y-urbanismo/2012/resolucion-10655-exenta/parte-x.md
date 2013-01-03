@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento grado 5° EUR, Departamento de Administración, dependiente del Servicio de Vivienda y Urbanización Región del Biobío, con desempeño en la ciudad de Concepción, cuya convocatoria se publicó en el Diario Oficial de 1 de octubre de 2012.
