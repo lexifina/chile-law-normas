@@ -1,0 +1,3 @@
+DESIGNA NUEVO ORDEN DE SUBROGACIÓN AL CARGO DE DIRECTOR NACIONAL DEL SERVICIO NACIONAL DEL CONSUMIDOR
+Núm. 1.316 exento.- Santiago, 20 de diciembre de 2012.- Vistos: Lo dispuesto en los artículos 57 y siguientes de la ley N° 19.496; el artículo 81 letra a) de la ley N° 18.834, cuyo texto refundido, coordinado y sistematizado fue fijado por DFL N° 29, de 2005, del Ministerio de Hacienda; el artículo 31 de la Constitución Política de la República; el artículo 1° del decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución N° 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
