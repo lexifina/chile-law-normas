@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 5° EUR, Departamento Control de Gestión dependiente del Servicio de Vivienda y Urbanización Región Valparaíso, con desempeño en la ciudad de Valparaíso, cuya convocatoria se publicó en el Diario Oficial del 16 octubre de 2012.
