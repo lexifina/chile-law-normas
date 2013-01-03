@@ -1,0 +1,1 @@
+ARTÍCULO FINAL. Vigencia. La ejecución del programa de fiscalización ambiental de Normas de Calidad corresponde al período equivalente al año presupuestario, es decir, el periodo de ejecución que corresponde desde el 01 de enero hasta el 31 de diciembre del año respectivo.
