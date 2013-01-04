@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre Gobierno de la República de Chile y el Gobierno de la República de Letonia sobre Exención del Requisito de Visa para los Titulares de Pasaportes Diplomáticos, Oficiales y de Servicio, suscrito en Nueva York, el 23 de septiembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
