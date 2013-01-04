@@ -1,0 +1,4 @@
+1.- Nómbrase, a contar del 15 de noviembre de 2012, como Intendente titular en la Intendencia Región de Los Ríos, grado 1A EUR, del Escalafón del Servicio de Gobierno Interior, a don Henry Patricio Azurmendi Toledo (12.106.314-K), quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- El Intendente percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19° de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Los antecedentes personales del Sr. Henry Patricio Azurmendi Toledo se encuentran registrados en la Contraloría General de la República.
+4.- Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
