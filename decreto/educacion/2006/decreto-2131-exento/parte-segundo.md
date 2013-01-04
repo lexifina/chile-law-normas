@@ -1,1 +1,0 @@
-Artículo Segundo: Según lo modificado por el artículo anterior la superficie total del área protegida que conforma el Campo Dunar de la Punta de Concón abarca 21,8 hás., de las cuales 2,3 hás. corresponden a la comuna de Viña del Mar y 19,5 hás. a la comuna de Concón, Región de Valparaíso.
