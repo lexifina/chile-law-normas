@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Museo de Pedro de Valdivia", que podrá usar también el nombre de "Corporación Pedro de Valdivia", con domicilio en la provincia de Tocopilla, Segunda Región de Antofagasta.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 7 de abril de 2010 y 13 de abril de 2012, otorgadas ante la Notario Público de Antofagasta, doña María Soledad Láscar Merino.
