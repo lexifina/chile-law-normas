@@ -1,0 +1,1 @@
+Artículo segundo: Agregase, en el artículo cuarto del mencionado decreto, luego de la palabra "Cultura" una coma (,) y sustitúyase la frase "entre los meses de septiembre y octubre de cada año" por la siguiente: "en los plazos establecidos en la convocatoria respectiva."
