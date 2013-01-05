@@ -2,10 +2,10 @@ Artículo tercero: Las condiciones financieras del préstamo serán las siguient
 Monto: EUR 28.838.756,43 dividido en dos tramos.
 Tramo I: EUR 9.612.918,81 Tramo II: EUR 19.225.837,62 Plazo total:
 Tramo I: no menor a 40 años.
-Tramo II: no menor a 10 años.
+Tramo II: no menor a 14 años
 Período de gracia:
 Tramo I: no menor a 10 años.
-Tramo II: no menor a 5 años.
+Tramo II: no o menor a 9 años.
 Amortización:
 Tramo I: no más de 61 cuotas semestrales.
 Tramo II: no más de 11 cuotas semestrales. Interés:
