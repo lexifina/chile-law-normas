@@ -1,0 +1,2 @@
+1°. Acéptase, a contar del 14 de septiembre de 2012, la renuncia presentada por don Miguel Quezada Torres, RUT N° 10.706.023-5, al cargo de Secretario Regional Ministerial, de la Planta Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, grado 4° de la Escala Única de Sueldos, destinado en la I Región de Tarapacá.
+2°. Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
