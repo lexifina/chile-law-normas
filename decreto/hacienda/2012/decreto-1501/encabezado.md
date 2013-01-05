@@ -1,0 +1,7 @@
+MODIFICA DECRETO N° 1.222, DE 13 DE NOVIEMBRE DE 2006, QUE AUTORIZA CONTRATACIÓN DE CRÉDITO EXTERNO CON EL BANCO KREDITANSTALT FÜR WIEDERAUFBAU (KFW) Y APRUEBA ADDENDUM Nº 1 AL CONVENIO DE PRÉSTAMO KFW, COMPONENTE DE INVERSIONES DEL PROYECTO "MANEJO SUSTENTABLE DE RESIDUOS SÓLIDOS X REGIÓN"
+Núm. 1.501.- Santiago, 16 de noviembre de 2012.- Vistos: El artículo 32 número 6 de la Constitución Política de la República de Chile; el DL N° 1.263, de 1975, y sus modificaciones; la ley N° 20.557; el artículo 8 número 8.3 de la resolución N° 1.600, de 2008, de la Contraloría General de la República; el DS N° 551, de 1982, modificado por los DS N° 1.231, de 1989 y N° 698, de 1997, todos del Ministerio de Hacienda; el DL N° 2.349, de 1978 y el DS N° 270, de 2006, del Ministerio de Relaciones Exteriores, y
+Considerando:
+1. Que, se hace necesario extender el plazo de desembolsos del préstamo en atención a que la ejecución del proyecto ha sufrido demoras; existiendo interés en continuar con la ejecución del mismo, por cuanto se han logrado superar las barreras que éste ha enfrentado en su fase de inicio;
+2. Que, se requiere ajustar el cronograma de amortizaciones del Tramo II del préstamo, para adecuarlo al nuevo período de desembolsos; y
+3. Que, es necesario cambiar el nombre del proyecto, con el objeto de reflejar lo dispuesto en la ley Nº 20.174, que subdividió la Región X de Los Lagos (destinataria original de las intervenciones del proyecto), creando la Región de Los Ríos en parte de lo que fuera su territorio,
+Decreto:
