@@ -1,1 +1,1 @@
-Artículo segundo: El Premio al Mérito Funcionario se otorgará anualmente, en la segunda semana del mes de diciembre y consistirá en un diploma firmado por el Ministro de Educación, el Subsecretario de Educación y el Presidente de la Asociación Nacional de Funcionarios del Ministerio de Educación.
+Artículo segundo: El Premio al Mérito Funcionario se otorgará anualmente, y consistirá en un diploma firmado por el Ministro de Educación, el Subsecretario de Educación y el Presidente de la Asociación Nacional de Funcionarios del Ministerio de Educación.
