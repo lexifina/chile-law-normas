@@ -1,0 +1,2 @@
+Artículo único.- Modifíquese la resolución exenta Nº 1.052, de 2012, del Ministerio de Educación, en el sentido de incorporar en su artículo 2°, las siguientes filas con el numeral 5699 y 5700, respectivamente, y transfiérase a los sostenedores municipales de los establecimientos educacionales que se indican, los montos para el pago, por una sola vez, de un bono de $50.000 (cincuenta mil pesos) a los profesionales de la educación que se individualiza a continuación:
+VER DIARIO OFICIAL 07.01.2013, PÁGINA 2, CUERPO II.
