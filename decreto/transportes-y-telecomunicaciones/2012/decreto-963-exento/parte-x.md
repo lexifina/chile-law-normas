@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público Telefónico, otorgada a la empresa Telefónica Chile S.A., RUT Nº 90.635.000-9, con domicilio en Avenida Providencia Nº 111, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar el radioenlace denominado Iquique - Cerro Pichalo, autorizado por el decreto supremo Nº 194 de 1995 , según se indica a continuación:
+Las demás características técnicas no señaladas en la presente modificación de concesión, se mantendrán inalterables de acuerdo a lo autorizado en el decreto supremo N°194 de 1995, del Ministerio de Transportes y Telecomunicaciones.
+2. Los plazos máximos se indican a continuación.
+3. Apruébase el proyecto técnico presentado por la concesionaria, en lo relacionado con los sistemas y equipos de telecomunicaciones autorizados en el presente decreto, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
