@@ -1,9 +1,0 @@
-1. Todos los animales bovinos aptos para la reproducción, hembras y machos enteros de dos dientes y más, deberán contar con un diagnóstico serológico efectuado mediante la prueba de Rosa de Bengala, al ingresar a feria y antes de ser objeto de cualquier acto de comercio.
-2. Estarán exentos de este requisito los animales que se transen directamente de predio a matadero y aquellos que acrediten proceder de un predio certificado libre de Brucelosis Bovina y esta certificación esté vigente.
-3. La prueba podrá ser efectuada en el predio de origen de los animales o en las dependencias de la feria ganadera, por un médico veterinario acreditado para estos efectos por el Servicio Agrícola y Ganadero.
-4. Las ferias deberán contar con servicio de muestreo para diagnóstico a cargo de un médico veterinario acreditado y proporcionar una sala que cumpla las condiciones mínimas fijadas para laboratorios tipo III. Esta sala será equipada por el médico veterinario acreditado.
-5. El médico veterinario acreditado a cargo deberá identificar los animales, tomar la muestra de sangre respectiva, hacer el análisis y comunicar el resultado antes del remate. Para este procedimiento se deberá seguir el instructivo oficial respectivo.
-6. Si los animales han sido muestreados en predio de origen, deben venir identificados y acompañados del certificado que para este efecto extenderá el médico veterinario acreditado. Este procedimiento debe ceñirse a lo establecido en el instructivo oficial respectivo.
-7. Todos los animales que resulten positivos a la prueba practicada, serán marcados en forma indeleble y sólo podrán ser objeto de acto de comercio con destino a matadero.
-8. Los costos derivados de este examen no importando el lugar donde se realice, serán de cargo del dueño de los animales.
-9. Las infracciones a esta resolución serán sancionadas según lo establecido en el decreto 56, de 1983, artículo Nº 16.
