@@ -32,12 +32,12 @@ Telecomunicaciones, Región de Los Ríos).
 Previsión Social, Región de Los Ríos).
 3.- Alejandro Paredes Zieballe (Seremi de
 Justicia, Región de Los Ríos).
-f) Región de Magallanes y Antártica Chilena:
-1.- Pablo Ihnen Pervan (SEREMI de Economía,
+f) Región de Magallanes y Antártica Chilena
+1.- María Isabel Iduya Landa (Seremi de Salud,
 Región de Magallanes y Antártica Chilena).
-2.- Sandra Amar Mancilla (SEREMI del Trabajo y
-Previsión Social, Región de Magallanes y
+2.- Alfonso Roux Pittet (Seremi de Bienes
+Nacionales, Región de Magallanes y
 Antártica Chilena).
-3.- María Isabel Iduya Landa (SEREMI de Salud,
+3.- Marco Mella Bórquez (Seremi de Economía,
 Región de Magallanes y Antártica Chilena).
 2) Déjase sin efecto cualquier otro orden de subrogación que se haya fijado con anterioridad respecto a las regiones referidas y que sea incompatible con lo señalado en el presente decreto exento.
