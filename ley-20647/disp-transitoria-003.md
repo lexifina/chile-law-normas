@@ -1,0 +1,1 @@
+Artículo tercero.- Si la municipalidad recibiese el aporte fiscal por un trabajador que ejerce posteriormente su opción de cambio entre los servicios de bienestar municipal y aquellos creados separadamente por las entidades administradoras, deberá destinar el saldo del aporte fiscal que corresponde a dicho trabajador a la nueva entidad de afiliación.
