@@ -1,0 +1,2 @@
+1. Apruébese una tasa única de las patentes municipales para todo el territorio comunal, de un monto equivalente al dos y medio por mil del capital propio de cada contribuyente, el que no podrá ser inferior a una unidad tributaria mensual, ni superior a ocho mil unidades tributarias mensuales.
+2. Modifíquese el decreto exento Nº 3.260 , el cual fija una tasa diferenciada dentro del territorio comunal.
