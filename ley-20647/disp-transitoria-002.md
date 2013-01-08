@@ -1,0 +1,2 @@
+Artículo segundo.- De constituirse un servicio de bienestar exclusivo en una entidad administradora de salud municipal de conformidad a esta ley, se procederá de igual forma a lo dispuesto en el artículo anterior; sin embargo, el plazo señalado en su letra a) se contará desde la constitución del mismo.
+En todo caso, el aporte fiscal en ningún caso podrá otorgarse más allá del 31 de diciembre de 2014 y para su determinación se considerarán los meses de afiliación efectiva, otorgándose en forma proporcional al máximo de 24 meses.
