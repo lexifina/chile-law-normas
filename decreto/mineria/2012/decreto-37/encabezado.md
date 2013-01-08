@@ -1,0 +1,7 @@
+AMPLÍA DESIGNACIÓN DE PERITOS MENSURADORES PARA EL AÑO 2012, COMPLEMENTANDO EL ARTÍCULO PRIMERO DEL DECRETO Nº 8, DE 2012
+Núm. 37.- Santiago, 23 de agosto de 2012.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; lo informado y propuesto por el Servicio Nacional de Geología y Minería en sus oficios ordinarios Nº 01338, de 16 de enero de 2012 y Nº04118, de 22 de junio de 2012; lo establecido en el inciso 2º del artículo 71 del Código de Minería; las solicitudes y antecedentes que se acompañan; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y,
+Considerando:
+1. Que, mediante decreto supremo Nº 8, de fecha 30 de enero de 2012, del Ministerio de Minería, se procedió, en su artículo primero, a designar a las personas que se desempeñarán como peritos mensuradores de pertenencias mineras para el año 2012.
+2. Que, mediante oficio ordinario Nº 04118, de fecha 22 de junio de 2012, del Servicio Nacional de Geología y Minería, se solicitó la ampliación de la nómina de peritos mensuradores, incorporando a la señora Amanda Angélica Schuler Rocco y a los señores Iván Patricio Pérez Lucar y Néstor Alejandro Ramírez Mondria.
+3. Que, en consideración a lo anterior, el Ministerio de Minería ha estimado procedente la designación de las personas indicadas precedentemente como peritos mensuradores de pertenencias mineras para el año 2012, complementando, de esta forma, el artículo primero del decreto supremo Nº 8 de 30 de enero de 2012, del Ministerio de Minería.
+Decreto:
