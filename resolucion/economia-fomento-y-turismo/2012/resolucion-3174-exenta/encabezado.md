@@ -1,0 +1,7 @@
+ESTABLECE PROGRAMA SANITARIO ESPECÍFICO DE VIGILANCIA Y CONTROL DE PISCIRICKETTSIOSIS (PSEVC-PISCIRICKETTSIOSIS)
+Núm. 3.174 exenta.- Valparaíso, 28 de diciembre de 2012.- Visto: El Informe Técnico emitido por la Unidad de Salud Animal del Servicio Nacional de Pesca y Acuicultura, del mes de diciembre del año 2012; lo dispuesto en el DFL Nº 5, de 1983, y sus modificaciones; el DS Nº 430, de 1991, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.892 y sus modificaciones, Ley General de Pesca y Acuicultura; el DS Nº 319, de 2001, que aprueba el Reglamento de Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas, todos del Ministerio de Economía, Fomento y Turismo; y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que la Piscirickettsiosis constituye una Enfermedad de Alto Riesgo, declarada en Lista 2, conforme a las disposiciones del Reglamento contenido en el DS Nº 319, citado en Vistos.
+Que el referido Reglamento estableció que los programas específicos comprenderán la vigilancia epidemiológica, control o erradicación de las enfermedades de alto riesgo de las especies hidrobiológicas en todos sus estados de desarrollo.
+Que, en virtud del Informe Técnico mencionado en Vistos, el Servicio Nacional de Pesca y Acuicultura ha considerado de relevancia, para efectos de disminuir el impacto de la enfermedad, elaborar un programa de vigilancia y control de ésta.
+Resuelvo:
