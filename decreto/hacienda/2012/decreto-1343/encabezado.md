@@ -1,0 +1,5 @@
+APRUEBA REGLAMENTO PARA SOLICITAR EL REEMBOLSO ESTABLECIDO EN EL ARTÍCULO 3° TRANSITORIO DE LA LEY N° 20.630, QUE PERFECCIONA LEGISLACIÓN TRIBUTARIA Y FINANCIA REFORMA EDUCACIONAL
+Núm. 1.343.- Santiago, 8 de octubre de 2012.- Vistos: Las facultades que me confieren los artículos 24 y 32 N° 6 de la Constitución Política; lo dispuesto en el artículo 3° transitorio de la ley N° 20.630, que Perfecciona la Legislación Tributaria y Financia la Reforma Educacional; el decreto supremo N° 212, de 1992, del Ministerio de Transportes y Telecomunicaciones; la resolución N° 1.600 de la Contraloría General de la República de 2008.
+Considerando: Que, es necesario reglamentar los términos y condiciones para efectuar el reembolso de cargo fiscal que concede el artículo tercero transitorio de la ley N° 20.630, a los beneficiarios que, en su caso, se indican.
+Decreto:
+Apruébase el siguiente Reglamento para solicitar el reembolso establecido en el artículo 3° transitorio de la ley N° 20.630 que Perfecciona la Legislación Tributaria y Financia la Reforma Educacional.
