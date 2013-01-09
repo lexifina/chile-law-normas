@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento grado 6º EUR, para la Delegación Provincial de Osorno, dependiente del Serviu Región de Los Lagos, cuya convocatoria se publicó en el Diario Oficial el 16 de octubre de 2012.
