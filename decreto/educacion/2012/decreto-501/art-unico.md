@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 31 de octubre de 2012, la renuncia voluntaria presentada por don Iñigo Alonso Díaz Cuevas, RUT N° 5.023.348-0, como Presidente de la Comisión Nacional de Acreditación.
