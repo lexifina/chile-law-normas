@@ -1,0 +1,1 @@
+Artículo quinto. El Programa de Cumplimiento. Se entenderá por programa de cumplimiento, el plan de acciones y metas presentado por el infractor, para que dentro de un plazo fijado por la Superintendencia, los responsables cumplan satisfactoriamente con la normativa ambiental que se indique.
