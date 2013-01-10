@@ -1,0 +1,6 @@
+# Resolución 16 EXENTA de 2013, Ministerio de Salud: ACTUALIZA VALORES DEL ARANCEL DE PRESTACIONES DE SALUD AMBIENTAL
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1048433&idVersion=2013-01-10>
+- Date: 2013-01-10 (LeyChile (BCN), versión «Única» vigente desde el 10 de enero de 2013 (2013-01-10); publicada en el Diario Oficial el 26 de enero de 2013, promulgada el 11 de enero de 2013)
+- Text layer: html
+- Units: full text (no article headings found)
