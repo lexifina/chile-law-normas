@@ -1,0 +1,1 @@
+Artículo décimo. Oportunidad Procesal de la Autodenuncia. La autodenuncia sólo producirá los efectos indicados en el artículo noveno anterior, si el infractor la realiza antes que la Superintendencia hubiese iniciado la investigación, en cualquiera de sus unidades, por los mismos hechos.

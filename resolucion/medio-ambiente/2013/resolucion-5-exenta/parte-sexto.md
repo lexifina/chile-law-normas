@@ -1,0 +1,1 @@
+Artículo sexto. Oportunidad Procesal del Programa de Cumplimiento. Iniciado un procedimiento administrativo sancionatorio, el infractor podrá presentar en el plazo de diez días, contados desde la notificación de la formulación de cargos, un programa de cumplimiento.

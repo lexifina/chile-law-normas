@@ -1,0 +1,1 @@
+Artículo tercero. Deber de reserva de la información. Los destinatarios de la presente instrucción deben guardar reserva de los documentos y antecedentes que conocieren en el ejercicio de sus funciones, conforme lo establecido en el artículo 6° de la Ley Orgánica de la Superintendencia del Medio Ambiente.
