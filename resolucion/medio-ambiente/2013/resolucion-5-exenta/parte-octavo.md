@@ -1,0 +1,6 @@
+Artículo octavo. Los Criterios para Aprobar un Programa de Cumplimiento. Los destinatarios de la presente instrucción, para la aprobación de un programa de cumplimiento, deberán atenerse a los siguientes criterios:
+a) Integridad: Las acciones y metas deben hacerse cargo de todas y cada una de las infracciones en que se ha incurrido y de sus efectos.
+b) Eficacia: Las acciones y metas del programa deben asegurar el cumplimiento de la normativa infringida, así como contener y reducir o eliminar los efectos de los hechos que constituyen la infracción.
+c) Verificabilidad: Las acciones y metas del programa de cumplimiento deben contemplar mecanismos que permitan acreditar su cumplimiento.
+En ningún caso se aprobarán programas de cumplimiento por medio de los cuales el infractor intente eximirse de responsabilidad, aprovecharse de su infracción, o bien, que sean manifiestamente dilatorios.
+El instructor del procedimiento sancionatorio se pronunciará respecto al programa de cumplimiento y notificará su decisión al infractor. En caso de ser favorable, la resolución establecerá los plazos dentro de los cuales deberá ejecutarse el programa y, asimismo, deberá indicar la suspensión del procedimiento administrativo sancionatorio. En caso contrario, se proseguirá con dicho procedimiento.

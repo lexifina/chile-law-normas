@@ -1,0 +1,1 @@
+Artículo décimo segundo. La Autodenuncia y la Presentación del Programa de Cumplimiento. Una vez efectuada la autodenuncia, el infractor deberá presentar el respectivo programa de cumplimiento, dentro del plazo de diez días contado desde la notificación de la formulación de cargos.
