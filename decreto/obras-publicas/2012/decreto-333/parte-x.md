@@ -1,0 +1,2 @@
+1º. Acéptase la renuncia, a contar del 5 de noviembre de 2012, a doña María Loreto Silva Rojas, RUN Nº 8.649.929-0, abogada, al cargo de Subsecretaria de Obras Públicas, Autoridad de Gobierno, grado "C" de la Escala Única de Sueldos, de la Planta de la Secretaría y Administración General de Obras Públicas, con residencia en Santiago.
+2º. Establécese que, por razones imprescindible necesidad del Servicio, el presente decreto surtirá efecto a contar de la fecha precedentemente señalada.
