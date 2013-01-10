@@ -1,0 +1,1 @@
+Prorrógase el periodo de presentación de las solicitudes para el otorgamiento del subsidio contemplado en el artículo 4º letra a) de la ley Nº 20.378 para el proceso 2012-2013, establecido en la resolución exenta Nº 2.300 de 2012 , de este Ministerio, hasta el día viernes 11 de enero del año 2013.
