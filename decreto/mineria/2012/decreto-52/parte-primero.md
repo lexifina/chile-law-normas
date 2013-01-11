@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 1º de noviembre de 2012, la renuncia voluntaria presentada por don Francisco Javier Salas Hodgson, RUT Nº 13.830.143-5, al cargo de Secretario Regional Ministerial de Minería de la Región Metropolitana, en el que fue designado mediante decreto supremo (A) Nº 25, de fecha 22 de agosto de 2011, del Ministerio de Minería.
