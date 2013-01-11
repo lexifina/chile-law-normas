@@ -1,0 +1,1 @@
+1º.- Déjase establecido que el cargo de Secretario Ministerial de Desarrollo Social de la Región de Valparaíso, a contar del 1 de septiembre de 2012, será subrogado, en caso de ausencia o impedimento del titular, por don Sebastián Nicolás Chahuán Chamy, CI 12.012.361-0, titular de un grado 5 de la EUS, Planta Profesional.
