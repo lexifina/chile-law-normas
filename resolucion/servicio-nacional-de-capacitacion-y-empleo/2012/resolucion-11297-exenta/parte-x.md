@@ -1,0 +1,1 @@
+Mediante resolución exenta N° 11.297, de fecha 28 de diciembre de 2012, el Servicio Nacional de Capacitación y Empleo fija en $4.000 el valor hora máximo por participante para franquiciar los cursos de capacitación para el año 2013.
