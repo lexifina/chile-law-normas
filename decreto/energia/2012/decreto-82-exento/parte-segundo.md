@@ -144,7 +144,7 @@ En todas las etapas de los procesos de licitación se deberá resguardar su tran
 4.1.2 Plazos de los Procesos de Licitación.
 Los llamados a licitación serán públicos e internacionales y se efectuarán por las Direcciones de Peaje, conforme a los términos que se fijen en las Bases. Asimismo, copia de los llamados a licitación serán publicadas también en los sitios de dominio electrónico del CDEC-SING, del CDEC-SIC y de la Comisión. Los plazos a considerar para los procesos de licitación serán los siguientes, expresados en días corridos:
 a) Plazo para el llamado a licitación: a más tardar 30 días contados desde la publicación del presente decreto en el Diario Oficial.
-b) Plazo para la adjudicación: a más tardar 360 días contados desde el inicio del Proceso de Licitación.
+b) Plazo para la adjudicación: a más tardar 420 días contados desde el inicio del Proceso de Licitación.
 c) Plazo de inicio de las obras: a más tardar 30 días contados desde la publicación en el Diario Oficial del respectivo decreto de adjudicación que establece el artículo 97° de la ley.
 d) Plazo para la entrada en operación de los proyectos: a más tardar el último día del mes del plazo indicado en los numerales 1 y 2 del presente artículo.
 En caso que alguno de los plazos anteriores termine en un día no hábil, entendiendo por tal un sábado, domingo o festivo, el correspondiente plazo se entenderá prorrogado hasta el día hábil inmediatamente siguiente.
