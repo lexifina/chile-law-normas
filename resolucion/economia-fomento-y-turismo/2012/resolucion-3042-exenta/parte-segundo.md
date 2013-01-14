@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado por la presente resolución, permanece vigente lo dispuesto en la resolución N° 1.449, de 2009, de este Servicio, modificada por las resoluciones exentas citadas en Visto.
