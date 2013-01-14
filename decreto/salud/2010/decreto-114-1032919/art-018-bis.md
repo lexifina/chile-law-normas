@@ -1,0 +1,2 @@
+Artículo 18 bis.- El Comité deberá solicitar a cada uno de sus miembros una declaración de los intereses que pudieren afectar su participación con el fin de evitar conflictos de interés. En caso que algún miembro declare un conflicto de interés respecto al protocolo que será evaluado, deberá retirarse de su revisión.
+Asimismo, al momento que un investigador o grupo de investigadores presente a revisión a un Comité un proyecto de investigación deberá revelar ante el mismo, potenciales o aparentes conflictos de intereses.
