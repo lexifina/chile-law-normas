@@ -1,7 +1,6 @@
 1.- Llámase a postulación especial para el otorgamiento de subsidios del Título II del Programa de Protección del Patrimonio Familiar, destinados al acondicionamiento térmico de la vivienda conforme, a lo indicado en el artículo 6º bis del DS Nº 255 (V. y U.), de 2006, en las regiones de: Coquimbo, donde será sólo para zona térmica 5 y 7; del L.B. O'Higgins, del Maule, del Biobío, de La Araucanía, de Los Ríos, de Los Lagos, y de Aysén, a proyectos a ser seleccionados cada dos meses si cuentan con Certificado de Calificación hasta el último día hábil de cada mes que precede a la selección del año 2012, a partir del mes de mayo y hasta el mes de diciembre o hasta agotar el número de subsidios disponibles.
 2.- Autorízase en el presente llamado a no cumplir con el plazo exigido en el inciso tercero del artículo 13º, del DS Nº 255, de (V. y U.), de 2006, referido a la publicación del llamado en el Diario Oficial con 30 días de anterioridad a la fecha de inicio del proceso de selección, debiendo esta publicación efectuarse con a lo menos 5 días de anticipación a la mencionada fecha.
 3.- Los recursos asignados para la selección de los proyectos que postulen a los concursos a que se refiere el resuelvo 1 de esta resolución, corresponden a 862.500 UF, distribuidas por región de acuerdo al siguiente cuadro:
-.
 4.- Conforme a lo indicado en el artículo 6º bis del DS Nº 255 (V. y U.), de 2006, el proyecto presentado debe considerar que la vivienda una vez intervenida cumpla con las exigencias de Acondicionamiento Térmico establecidas en el artículo 4.1.10 de la Ordenanza General de Urbanismo y Construcciones, para la zona térmica definida en la resolución Nº 482 (V. y U.), de 1999. No obstante lo anterior se permitirá que postulen a este llamado viviendas que hayan obtenido su recepción definitiva con posterioridad al 5 de enero de 2007, ya sea porque obtuvieron su permiso de edificación previo a la entrada en vigencia de esta norma y fueron recepcionadas con fecha posterior, o porque la Dirección de Obras Municipales mediante la aplicación de la ley Nº 20.251 hubiera regularizado el inmueble, no exigiéndole que cumpla con lo señalado en este artículo. Para acreditar el cumplimiento de la señalada exigencia de acondicionamiento térmico los proyectos presentados deben incluir el detalle de la vivienda sin intervenir y de la vivienda una vez intervenida, señalando la forma en que se da cumplimiento a la misma, según formato adjunto para tal efecto.
 El monto del subsidio solicitado deberá destinarse en un 100% a obras de acondicionamiento térmico de la vivienda (cumplimiento del artículo 4.1.10 de la Ordenanza General de Urbanismo y Construcciones y mejoras por sobre los estándares fijados por dicho artículo). Solo se permitirá invertir un porcentaje menor del monto del subsidio al pago de los permisos y/o obras necesarias para la regularización de la vivienda. Se deberá considerar como parte del proyecto la instalación de ventilación mecánica controlada en baño y cocina.
 Excepcionalmente y en los proyectos que presenten un presupuesto detallado que justifique que el monto del subsidio entregado no fuese suficiente para dar íntegro cumplimiento a lo establecido en el párrafo anterior, el SERVIU respectivo podrá aprobar proyectos que den cumplimiento parcial a las exigencias establecidas por el citado artículo 4.1.10. En estos casos se deberá considerar la siguiente priorización de intervención por tipo de elemento:
@@ -18,30 +17,32 @@ a) Puntaje adicional por ubicación del proyecto. Se
 otorgará un puntaje mayor a aquellos proyectos
 ubicados en zonas térmicas más desfavorables:
 .
-b) Puntaje adicional por grado de cumplimiento de las
-exigencias del artículo 4.1.10 de la Ordenanza
-General de Urbanismo y Construcciones, antes de la
-intervención proyectada.
+b) Puntaje adicional por grado de cumplimiento de
+las exigencias del artículo 4.1.10 de la
+Ordenanza General de Urbanismo y
+Construcciones, antes de la intervención
+proyectada.
 .
-En caso que la vivienda no cumpla las exigencias en
-más de un tipo de elemento se deben sumar los
+En caso que la vivienda no cumpla las exigencias
+en más de un tipo de elemento se deben sumar los
 puntajes asignados a cada elemento a que no da
 cumplimiento.
 7.2 Puntajes adicionales por mejoras por sobre lo establecido en el artículo 4.1.10 de la Ordenanza General de Urbanismo y Construcciones.
 a) Puntaje adicional por diseño higrotérmico de la
 solución a incorporar en los elementos de muro y
-piso ventilado. Se otorgarán 30 puntos adicionales
-si la aislación térmica considerada es proyectada
-por la cara exterior del elemento.
-b) Puntaje adicional por mejoras al proyecto por sobre
-lo establecido en el artículo 4.1.10 de la
-Ordenanza General de Urbanismo y Construcciones:
+piso ventilado. Se otorgarán 30 puntos
+adicionales si la aislación térmica considerada
+es proyectada por la cara exterior del elemento.
+b) Puntaje adicional por mejoras al proyecto por
+sobre lo establecido en el artículo 4.1.10
+de la Ordenanza General de Urbanismo y
+Construcciones:
 .
 En caso que la vivienda sea intervenida en más de
 un tipo de elemento por sobre las exigencias
-establecidas en la RT, se deben sumar los puntajes
-asignados a cada elemento, de acuerdo con la tabla
-anterior.
+establecidas en la RT, se deben sumar los
+puntajes asignados a cada elemento, de acuerdo
+con la tabla anterior.
 c) Ventanas: Priorización por cambio de ventana con
 vidrio monolítico a ventana de doble vidriado
 hermético (DVH) en recintos habitables (estar-
@@ -54,7 +55,8 @@ comedor, dormitorios):
 a).- Acondicionamiento térmico.
 b).- Ventilación de la vivienda.
 c).- Calefacción.
-d).- Producción de vapor de agua al interior de la vivienda.
+d).- Producción de vapor de agua al interior
+de la vivienda.
 e).- Uso eficiente de la energía.
 f).- Cuidado y mantención de la vivienda.
 12.- Mediante resoluciones del Ministro de Vivienda y Urbanismo, que se publicarán en el Diario Oficial, se aprobarán las nóminas de los postulantes seleccionados y los respectivos proyectos. La difusión de dichas nóminas se realizará por los SERVIU en los términos previstos en el DS Nº 255 (V. y U.), de 2006.
