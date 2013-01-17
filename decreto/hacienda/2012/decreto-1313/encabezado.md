@@ -1,0 +1,7 @@
+NOMBRA DIRECTOR NACIONAL DE LA DIRECCIÓN DE COMPRAS Y CONTRATACIÓN PÚBLICA A DON ROBERTO PINEDO BANDERAS
+Núm. 1.313.- Santiago, 28 de septiembre de 2012.- Vistos: Lo dispuesto en los artículos 24, 32 Nº 10 y 35, de la Constitución Política de la República; el artículo 31 del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 29 y 33 de la ley Nº 19.886; el DFL Nº 39, de Hacienda, de 2003; los decretos supremos de Hacienda Nos 308 de 2004 y 669 de 2009; los artículos cuadragésimo octavo y siguientes de la ley Nº 19.882; los artículos 7, 12, 13 y 16 inciso segundo del DFL Nº 29, del Ministerio de Hacienda, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la resolución Nº 1.600, de la Contraloría General de la República, de 2008; los antecedentes adjuntos, y
+Considerando:
+1) Que la Dirección Nacional del Servicio Civil ha convocado el concurso público para proveer el cargo de Director Nacional de la Dirección de Compras y Contratación Pública;
+2) Que, el referido concurso fue aprobado por dicha Dirección Nacional;
+3) Que, en uso de las facultades constitucionales y legales que me confiere el ordenamiento jurídico, he resuelto nombrar en el cargo señalado a la persona que más adelante se indica.
+Decreto:
