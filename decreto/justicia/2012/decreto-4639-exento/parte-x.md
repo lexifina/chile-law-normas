@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Repuyén", con domicilio en la provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 2 de febrero de 2011, 4 de enero y 31 de mayo, ambas de 2012, otorgadas ante el Notario Público de Puente Alto, don Jorge Rehbein Ohaco.
