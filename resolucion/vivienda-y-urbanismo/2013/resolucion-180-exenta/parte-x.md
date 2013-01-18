@@ -1,0 +1,3 @@
+Modifícase la resolución exenta Nº 5.803 (V. y U.), de 2012 , en la siguiente forma:
+1. Elimínase de la nómina inserta en el Resuelvo 2 la fila correspondiente al proyecto Migrado 174 Villa El Encanto, de la comuna de Hualañé y reemplázase en la fila Totales el guarismo "8.992" por "8.908" y el guarismo "5.080.342,5" por "5.036.500,5".
+2. Reemplázase en el cuadro inserto en el Resuelvo 3, en la fila correspondiente a la Región del Maule, el guarismo "693" por "609" y el guarismo "326.000" por "282.158" y en la fila Total País, el guarismo "8.922" por "8.908" y el guarismo "5.080.342,5" por "5.036.500,5".
