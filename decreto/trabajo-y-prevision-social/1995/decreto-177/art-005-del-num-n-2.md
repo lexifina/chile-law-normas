@@ -1,3 +1,3 @@
-Artículo 5°. A los efectos de la elección de sus representantes, cada afiliado votará por una sola persona y se elegirán como representantes los afiliados que obtengan las más altas mayorías. Ello es sin perjuicio de lo señalado en la parte final de la letra c) del artículo precedente respecto de la atribución de la asociación de funcionarios para designar, en su caso, un representante titular y uno suplente.
-En el caso de los representantes elegidos por los afiliados, los suplentes reemplazarán a los titulares de acuerdo al orden que resulte de las votaciones obtenidas.
-Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo durarán un año en sus funciones.
+Artículo 5º. Para la elección de los representantes de los afiliados, los funcionarios votarán por una sola persona, de entre las que se hubieren inscrito en el mes anterior al de las elecciones, resultando electo en calidad titular la primera mayoría y en calidad de suplente la segunda.
+Cuando proceda, un representante titular y suplente de los afiliados será designado por la Asociación de Funcionarios de AGCI.
+El representante de los afiliados durará dos años en sus funciones o hasta que se resuelva la elección siguiente, pudiendo ser reelegidos por una vez.
