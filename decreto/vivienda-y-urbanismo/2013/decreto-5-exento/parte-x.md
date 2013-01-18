@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones en la Región de Valparaíso para la adquisición del inmueble ubicado en Pasaje Yungay Nº 1445, block 6, departamento Nº 3, Rol de Avalúo 280-81, conforme al Plano SV-3082 de Loteo de la población José Miguel Carrera, archivado en el Registro de Documentos bajo el Nº 599, del año 1985, del Conservador de Bienes Raíces de Quillota, de propiedad de doña Edicta del Carmen Mella Moreno, conforme al título de dominio inscrito a fojas 1836, Nº 3233 del Registro de Propiedad del año 1985, del citado Conservador de Bienes Raíces.
+Superficie aproximada inmueble a expropiar: 35,43 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Quillota, si lo hubiere.
