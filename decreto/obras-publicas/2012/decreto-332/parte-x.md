@@ -1,0 +1,3 @@
+1°. Desígnase, a contar del 12 de noviembre de 2012, a don Lucas Patricio Palacios Covarrubias, RUN N° 10.883.471-4, ingeniero comercial, en el cargo de Subsecretario de Obras Públicas, autoridad de gobierno, grado "C" de la Escala Única de Sueldos, de la Planta de la Secretaría y Administración General de Obras Públicas, con residencia en Santiago.
+2°. Establécese, que por razones impostergables de buen servicio, el Sr. Palacios Covarrubias, deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3°. Páguense, las remuneraciones correspondientes por intermedio de la Dirección de Contabilidad y Finanzas con cargo Sub-Título 21, de la Ley de Presupuesto año 2012.
