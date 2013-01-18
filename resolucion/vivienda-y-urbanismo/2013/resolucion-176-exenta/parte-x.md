@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 5.426 (V. y U.), de 2009 , en el sentido de reemplazar en la tabla inserta en su Resuelvo 2, la fila correspondiente al Proyecto Padre Alberto Hurtado con Planin, por la siguiente:
