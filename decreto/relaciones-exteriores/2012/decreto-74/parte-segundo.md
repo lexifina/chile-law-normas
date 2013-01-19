@@ -1,0 +1,1 @@
+Artículo segundo: A los efectos de lo dispuesto en el artículo primero, las autoridades y órganos del Estado velarán para que el ámbito de sus atribuciones, se dé cumplimiento a lo dispuesto en la resolución N° 2.048, de 18 de mayo de 2012.
