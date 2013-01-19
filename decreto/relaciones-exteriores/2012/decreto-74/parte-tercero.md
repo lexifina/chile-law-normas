@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la resolución N° 2.048, de 18 de mayo de 2012, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
