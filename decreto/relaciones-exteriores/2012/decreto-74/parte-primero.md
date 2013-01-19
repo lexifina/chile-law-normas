@@ -1,0 +1,1 @@
+Artículo primero: El Gobierno de la República de Chile decide dar estricto y fiel cumplimiento a la resolución N° 2.048, aprobada por el Consejo de Seguridad de la Organización de las Naciones Unidas el 18 de mayo de 2012.
