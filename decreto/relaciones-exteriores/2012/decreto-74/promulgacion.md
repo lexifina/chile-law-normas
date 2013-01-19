@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Fernando Schmdit Ariztía, Ministro de Relaciones Exteriores (S).- Rodrigo Hinzpeter Kirberg, Ministro del Interior y Seguridad Pública.- Andrés Allamand Zavala, Ministro de Defensa Nacional.
+Lo que transcribo a Us. para su conocimiento.- Ignacio Larraín Arroyo, Embajador, Director General Administrativo.
