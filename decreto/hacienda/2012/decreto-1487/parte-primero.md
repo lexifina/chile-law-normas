@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el siguiente destino para la donación en especies efectuada al Fondo Nacional de la Reconstrucción por la empresa Fibrocementos Volcán Limitada, por un valor total de $34.377.148.
