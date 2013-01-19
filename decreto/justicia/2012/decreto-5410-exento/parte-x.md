@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la fundación denominada "Centro de Rehabilitación de Alcohol y Drogas: Paulfran", con domicilio en la provincia de Curicó, Séptima Región del Maule.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de julio de 2011, 5 de julio y 6 de noviembre, ambas de 2012, otorgadas ante el Notario Público de Curicó, don René León Manieu.
