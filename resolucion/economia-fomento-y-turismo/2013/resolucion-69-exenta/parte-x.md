@@ -1,0 +1,2 @@
+1º Modifícase el numeral 1º de la resolución exenta Nº 2.781, de 30 de noviembre de 2012 , de este Servicio, publicada en el Diario Oficial de 18 de diciembre de 2012, que fija el listado de países desde los cuales se podrá importar especies hidrobiológicas, ovas y/o gametos, en el sentido de incluir en el listado contenido en ese numeral a Dinamarca como país de origen para importar especies salmónidas:
+2º En lo no modificado por la presente resolución permanece vigente lo dispuesto en la resolución Nº 2.781, de 2012, de este Servicio.
