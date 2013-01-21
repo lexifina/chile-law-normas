@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que la autorización para comprar que se otorga por el presente decreto a la persona extranjera antes individualizada, sólo le habilitará para destinar el mueble como habitación familiar.
