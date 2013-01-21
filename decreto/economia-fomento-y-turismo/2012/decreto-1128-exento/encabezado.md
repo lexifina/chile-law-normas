@@ -1,0 +1,7 @@
+MODIFICA DECRETO N° 409 EXENTO, DE 2011, QUE ASIGNA VEHÍCULOS A LAS SECRETARÍAS REGIONALES MINISTERIALES DE ECONOMÍA Y AUTORIZA LA CIRCULACIÓN DE LOS MISMOS
+Núm. 1.128 exento.- Santiago, 15 de noviembre de 2012.- Vistos: Lo dispuesto en el decreto ley N° 799, de 1974, y sus modificaciones; en el decreto N° 19, de 2001, de la Secretaría General de la Presidencia; en la resolución N° 1.600, de 2008, de la Contraloría General de la República; en la circular N° 26, de 2003, de los Ministerios de Hacienda e Interior; en el decreto exento N° 409, de 2011, de este Ministerio, y en memorándum N° 470063812, de la Encargada de Servicios Generales.
+Considerando:
+1.- Que, mediante decreto exento N° 409, de 2011, del Ministerio de Economía, Fomento y Turismo, se asignó vehículos a las Secretarías Regionales Ministeriales de Economía y se autorizó la circulación de los mismos.
+2.- Que en el numeral 12 del artículo 1° del decreto citado en el Considerando anterior, se individualiza al vehículo asignado a la Secretaría Regional Ministerial de Economía de la Región de Aysén del General Carlos Ibáñez del Campo.
+3.- Que, de acuerdo a lo señalado en memorándum citado en Vistos, se ha solicitado modificar el decreto citado en el primer Considerando, toda vez que se adquirió en propiedad un nuevo vehículo, el cual será asignado a la Secretaría Regional Ministerial de Economía de la Región de Aysén del General Carlos Ibáñez del Campo.
+Decreto:
