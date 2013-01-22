@@ -1,0 +1,3 @@
+APRUEBA CIRCULAR ORDINARIA Nº A-63/003
+Núm. 12.600/677 Vrs exenta.- Valparaíso, 3 de diciembre de 2012.- Visto: Lo dispuesto en la ley Nº 20.509 de 2011, que modifica la Ley General de Pesca y Acuicultura, en el sentido de implementar la medida de conservación 10-08 (2006), de la Comisión para la Conservación de los Recursos Vivos Marinos Antárticos; el decreto supremo (RR.EE.) Nº 662, de 1981, que promulga la Convención para la Conservación de los Recursos Marinos Vivos Antárticos; la Directiva DGTM y MM Nº J-03/001, del 26 de junio de 2008, y teniendo presente las atribuciones que me confiere la reglamentación vigente,
+Resuelvo:
