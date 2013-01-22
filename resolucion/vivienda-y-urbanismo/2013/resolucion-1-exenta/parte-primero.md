@@ -1,0 +1,1 @@
+Primero.- Prorrógase a partir del 4 de enero de 2013, por nueve meses o hasta la fecha de entrada en vigencia de la Modificación al Plan Regulador Comunal en estudio, siempre que no exceda este plazo, la postergación de otorgamiento de permisos de edificación para los usos de suelo y en el área que se señalan en el decreto alcaldicio N° 3.582 de Cabrero, DO de 03.10.2012.
