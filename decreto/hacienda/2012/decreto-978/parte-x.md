@@ -1,0 +1,3 @@
+1.- Desígnase por un período de dos años a contar del 12 de agosto de 2012, a don Martín Costabal Llona, don Klaus Schmidt-Hebbel Dunker y don Eduardo Walker Hitschfeld, para continuar integrando el Comité Financiero señalado en el artículo 13 de la ley Nº 20.128 y creado por el decreto supremo Nº 621, de 2007, del Ministerio de Hacienda.
+2.- Asimismo, desígnase a don Klaus Schmidt-Hebbel Dunker para continuar presidiendo el Comité Financiero referido en el numeral anterior.
+3. Por razones de buen servicio, las personas mencionadas asumirán sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
