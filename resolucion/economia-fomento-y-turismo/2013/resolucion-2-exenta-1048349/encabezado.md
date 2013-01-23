@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 183 EXENTA, DE 2012, EN SENTIDO QUE INDICA
+Núm. 2 exenta.- Santiago, 17 de enero de 2013.- Visto: Lo dispuesto en el artículo 16 de la ley Nº 20.096 que establece mecanismos de control aplicables a las sustancias agotadoras de la capa de ozono; en el Protocolo de Montreal relativo a sustancias que agotan la capa de ozono; en la resolución ministerial exenta Nº 183, de 2012, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1º Que, mediante resolución ministerial exenta Nº 183 de este Ministerio, de fecha 8 de octubre de 2012, y publicada en el Diario Oficial el 12 de octubre de 2012, se estableció una normativa técnica que regula el contenido, forma, dimensiones y demás características del aviso de advertencia que debe exhibir el producto controlado comercializado o utilizado industrialmente que deteriora la capa de ozono.
+2º Que por un error involuntario, en el artículo 4º de la resolución ministerial indicada en el Considerando anterior, se especificó incorrectamente la unidad de medida establecida para el largo del aviso a que hace referencia dicho artículo, expresándose en milímetros en lugar de centímetros.
+3º Que, en consecuencia, se hace necesario rectificar el error indicado en el Considerando anterior, estableciéndose el centímetro como única unidad de medida a utilizar en la especificación del aviso a que se refiere el artículo 4º de la resolución ministerial indicada en el Considerando 1º anterior.
+Resuelvo:
