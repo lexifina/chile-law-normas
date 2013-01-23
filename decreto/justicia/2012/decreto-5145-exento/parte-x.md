@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Cultura de Vida", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 26 de agosto de 2011 y 5 de abril de 2012, ambas otorgadas ante el Notario Público de Santiago, don Manuel Ramírez Escobar, suplente del titular, don Eduardo Javier Diez Morello.
