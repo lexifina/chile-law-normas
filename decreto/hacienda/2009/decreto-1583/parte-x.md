@@ -1,10 +1,7 @@
-I) Modifícase el numeral 1) del decreto supremo (Hda.) Nº 1.745 de 2008, que autoriza a la Empresa de los Ferrocarriles del Estado para que contrate uno o más créditos externos y/o internos y otorga garantía del Estado, en los siguientes términos:
-Donde Dice: US$88.500.000 (Ochenta y ocho millones quinientos mil dólares de los Estados Unidos de América).
-Debe Decir: US$108.500.000 (Ciento ocho millones quinientos mil dólares de los Estados Unidos de América).
-II) Reemplázase en el numeral 1) el texto "El objetivo del o los créditos es financiar el "Plan Trienal de Desarrollo 2008-2010", de la Empresa de los Ferrocarriles del Estado", por el siguiente:
-"El objetivo del o de los créditos es financiar el "Plan Trienal de Desarrollo 2008-2010", por un total de US$88.500.000 (Ochenta y ocho millones quinientos mil dólares de los Estados Unidos de América) y financiar déficits transitorios de caja por un total de US$20.000.000 (Veinte millones de dólares de los Estados Unidos de América) ambos de la Empresa de los Ferrocarriles del Estado.
+I) DEROGADO.
+II) DEROGADO.
 III) Reemplázanse las letras a), b) y f) del numeral 2) del decreto supremo (Hda.) Nº 1.745 de 2008, que autoriza a la Empresa de los Ferrocarriles del Estado para que contrate uno o más créditos externos y/o internos y otorga garantía del Estado, por los siguientes:
-a) Monto: Hasta US$108.500.000 (Ciento ocho millones quinientos mil dólares de los Estados Unidos de América) o su equivalente en pesos o Unidades de Fomento.
+a) DEROGADO.
 b) Plazo Total del crédito: No menos de 5 años.
 f) Tasa de interés: (i) Tasa Fija, la cual no podrá superar el 7% anual; o bien (ii) tasa variable LIBOR Dólar de 6 meses más un margen aplicable que no podrá superar el 3,00% en el caso que el financiamiento esté denominado en dólares, ya sea parcial o totalmente; y en caso que el financiamiento esté denominado en pesos o Unidades de Fomento, de manera total o parcial, la tasa de interés será de TAB en pesos o Unidades de Fomento, según sea el caso, más un margen aplicable que no podrá superar el 4,00%.
 IV) Elimínese la letra g) del numeral 2) del decreto supremo (Hda.) Nº 1.745 de 2008, que autoriza a la Empresa de los Ferrocarriles del Estado para que contrate uno o más créditos externos y/o internos y otorga garantía del Estado.
