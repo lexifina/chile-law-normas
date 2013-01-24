@@ -1,0 +1,1 @@
+Cuatro. Apruébase el Anexo núm. 3 de la "Guía para la selección y control de cascos de protección de uso industrial" denominado "Ficha para la compra de cascos de protección", cuyo tenor es el siguiente:
