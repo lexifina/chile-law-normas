@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al "Teatro Cariola", ubicado en la calle San Diego N° 246, de la comuna de Santiago, provincia de Santiago, Región Metropolitana de Santiago.
+El área protegida tiene una superficie aproximada de 1.328,99 m², como se grafica en el polígono con las letras A-B-C-D-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
