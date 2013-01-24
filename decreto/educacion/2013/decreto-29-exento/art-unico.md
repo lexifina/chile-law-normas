@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción desde el territorio nacional por un plazo máximo de 10 meses, de 6 piezas óseas que se detallan a continuación, de propiedad del Museo Arqueológico de La Serena, para la reconstrucción de imágenes óseas humanas pertenecientes a individuos de lo etnia Diaguita, la que se llevará a cabo por el Atelier Daynes de París en Francia:
