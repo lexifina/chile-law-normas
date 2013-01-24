@@ -1,0 +1,3 @@
+Nómbrase, a contar desde esta fecha, a doña María Viviana Figueroa Jiménez, Cédula Nacional de Identidad Nº 5.321.634-K, en el cargo de abogado integrante del Tribunal de Contratación Pública, creado por el artículo 22 de la ley Nº 19.886, en calidad de titular, en reemplazo de don Alejandro Fernando Román Díaz, y por el tiempo que le restaba a éste para el ejercicio de dicho cargo.
+Por razones de buen servicio, el nombramiento regirá a contar desde la fecha que se indica, sin esperar la total tramitación del presente decreto.
+Cárguese el gasto correspondiente al ítem presupuestario: 08 07 01 24 03 032 de la Dirección de Compras y Contratación Pública.
