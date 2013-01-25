@@ -1,0 +1,1 @@
+Artículo 5º Bis: A contar de 6 meses de publicado en el Diario Oficial el DS Nº 2 de 26 de enero de 2012, del Ministerio del Medio Ambiente, los límites máximos permitidos en la Región Metropolitana, serán los siguientes:
