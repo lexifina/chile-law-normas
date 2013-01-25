@@ -1,0 +1,1 @@
+Artículo 5º Quáter: Cuando entren en operación las concesiones de Plantas de Revisión Técnica en la Región Metropolitana posteriores a la publicación en el Diario Oficial del DS Nº 2 de 26 de enero de 2012, del Ministerio del Medio Ambiente o a más tardar el día 1º de abril de 2015, los límites máximos permitidos en la Región Metropolitana, serán los siguientes:
