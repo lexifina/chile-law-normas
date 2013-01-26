@@ -1,0 +1,1 @@
+Artículo primero.- De acuerdo con lo dispuesto en el artículo 2° del DFL N°6, de 2010, del Ministerio Secretaría General de la Presidencia, los funcionarios de la Subsecretaría del Medio Ambiente actualmente afiliados al Servicio de Bienestar del Servicio de Evaluación Ambiental podrán permanecer en este Servicio hasta el 3 de mayo de 2014.
