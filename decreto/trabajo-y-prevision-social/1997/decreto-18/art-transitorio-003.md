@@ -1,1 +1,0 @@
-Artículo 3º.- El aporte mensual de los afiliados en servicio activo durante los dos primeros años de vigencia de este Reglamento, no podrá superar el 1% de sus remuneraciones imponibles para pensiones.
