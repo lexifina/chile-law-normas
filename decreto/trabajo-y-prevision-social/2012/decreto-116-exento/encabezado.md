@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO PARA EL SERVICIO DE BIENESTAR DEL SERVICIO DE EVALUACIÓN AMBIENTAL Y DEROGA DECRETO N°18, DE 1997
+Núm. 116 exento.- Santiago, 13 de diciembre de 2012.- Visto: Lo dispuesto en la ley N°11.764, artículo 134; en la ley N°16.395, artículo 24; y en la ley N°17.538, artículo único; en el DS N° 28, de 1994, y el DS N° 18, de 1997, ambos del Ministerio del Trabajo y Previsión Social; en el DFL N°6, de 2010, del Ministerio Secretaría General de la Presidencia; lo informado por la Superintendencia de Seguridad Social, y la facultad que confiere el artículo 32 N°6 de la Constitución Política de la República de Chile.
+Considerando: Que la Superintendencia de Seguridad Social aprobó el nuevo Reglamento para el Servicio de Bienestar del Servicio de Evaluación Ambiental, según consta en Ord. N°74477 de fecha 20 de noviembre de 2012.
+Decreto:
