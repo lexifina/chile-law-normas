@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 16 de noviembre de 2012, la renuncia voluntaria presentada por don Juan Antonio Peribonio Poduje al cargo de Director Nacional del Servicio Nacional del Consumidor.
