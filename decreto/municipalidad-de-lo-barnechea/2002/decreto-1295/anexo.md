@@ -324,7 +324,7 @@ L 14 Camino del Cielo
 Ejecución nudo con Vía Intermedia (Valle del
 Monasterio).
 TITULO III VIALIDAD
-ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los sigu ientes cuadros..
+ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros .
 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
 Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el Plano Regulador, en los loteos y en las subdivisiones incorporadas a éstos.
 Igualmente, en el Plano de Vialidad del Plan Regulador Comunal quedan expresadas las vías nuevas, cuyas características se establecen en los cuadros de vialidad de la presente Ordenanza.
