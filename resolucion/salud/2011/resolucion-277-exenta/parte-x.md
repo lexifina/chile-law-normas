@@ -192,9 +192,9 @@ de ellas, una retribución mayor a la del
 arancel. A contar de la vigencia de las
 presentes Normas, toda solicitud de convenio de
 inscripción en la Modalidad Libre Elección,
-se aprobará bajo régimen de emisión electrónica
-de Bonos, de acuerdo a las instrucciones que
-imparta el Fondo.
+de profesionales y entidades se aprobará bajo
+régimen de emisión electrónica de Bonos, de
+acuerdo a las instrucciones que imparta el Fondo.
 d) Los prestadores (profesionales y entidades) que
 tengan convenio de inscripción en el rol del
 Fondo, deberán cumplir con las instrucciones
@@ -315,6 +315,7 @@ constituirá infracción a la Modalidad Libre
 Elección.
 2.3 Inscripción de prestaciones de salud de especialidad.
 Podrán inscribir prestaciones de salud de especialidad, los profesionales médicos que cumplan las condiciones y requisitos que considera en su artículo segundo transitorio el D.S. N°57/2007 del Ministerio de Salud, publicado el 06 de noviembre de 2008, que aprobó el "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales y de las entidades que la otorgan"
+Para el caso de médicos cirujanos, que se encuentren entre aquellos que cita el artículo 7° del DS Nº 57/2007 del Ministerio de Salud, es decir, que forman parte del "registro público, de carácter nacional y regional", que mantiene la Intendencia de Prestadores de la Superintendencia de Salud, con las certificaciones de las especialidades o subespecialidades de dichos profesionales, y para efecto de inscripción de especialistas en la modalidad de libre elección, el Fondo Nacional de Salud verificará la información disponible en la página de internet de la Superintendencia de Salud, sin exigencia de adjuntar la documentación respectiva, salvo razón fundada que el servicio pueda tener.
 2.4 Inscripción de Entidades y Convenios.
 a) Las entidades al momento de solicitar la
 inscripción en el Rol que lleva el Fondo,
@@ -819,14 +820,18 @@ e) Las prestaciones del Grupo 04 Subgrupo 05, Resonancia Magnética (R.M.), adem
 04-05-001, 04-05-005 y 04-05-007, el límite financiero anual será de dos prestaciones por beneficiario.
 - El Fondo podrá autorizar la valorización de prestaciones adicionales para los casos especiales que se justifiquen técnicamente. Para este efecto, se confeccionará un Programa Complementario, el que se ajustará a la normativa específica de este tipo de programas, según lo establecido en el numeral 3.3 letra d).
 f) Normas específicas según prestación:
-. El valor de las prestaciones Estudio por RM de
-"Rodilla", "Extremidad Superior" y "Extremidad
-Inferior" incluye el estudio de toda la
-extremidad o el estudio de uno o mas segmentos
-y/o articulaciones de una misma extremidad o al
-estudio de segmentos y/o articulaciones de
-ambos lados del cuerpo, según se requiera o
-combinaciones de ellos."
+. El valor de la prestación 0405013 Rodilla,
+estudio por resonancia, considera el costo
+del examen para una rodilla, por lo que
+en caso de tratarse de prescripción médica
+para estudio bilateral, la prestación se
+valorizará uno para cada rodilla.
+El examen de resonancia en extremidad superior,
+código 0405014 y el examen de resonancia en
+extremidad inferior, código 0405015, incluyen
+en su valor, el estudio de toda la extremidad o
+el estudio de uno o más segmentos y/o articulaciones
+de una misma extremidad.
 . El Fondo podrá autorizar la valorización en
 forma conjunta de las prestaciones códigos
 0405001 y 0405008, para los casos especiales
@@ -1269,7 +1274,7 @@ Proyector o tabla de optotipos.
 c) Procederá el cobro del código 12-01-019, Exploración Vítreorretinal, sólo si la prestación se realiza en consultas dotadas con el equipamiento detallado en la letra b) de este punto. En caso de que el médico tratante no disponga de todos los instrumentos mencionados, en pleno funcionamiento, la atención oftalmológica será cancelada solamente con el código 01-01-001.
 d) Podrán inscribir prestaciones de salud de especialidad, los profesionales médicos que cumplan las condiciones y requisitos que considera en su artículo segundo transitorio el DS 57/2007 del Ministerio de Salud, publicado el 6 de noviembre de 2008, que aprobó el "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales y de las entidades que la otorgan".
 e) Examen Optométrico con Prescripción de Lentes (cód. 12-01-027).
-Es la atención oftalmológica integral otorgada por un profesional Tecnólogo Médico, con mención en Oftalmología, destinada a evaluar la existencia de vicios de refracción en un paciente, pudiendo prescribir, controlar y adaptar lentes para la corrección de esa patología, además de administrar fármacos del área oftalmológica de aplicación tópica que sean precisos. Podrán, asimismo, detectar alteraciones del globo ocular y disfunciones visuales, a fin de derivar oportunamente al médico cirujano especialista, que corresponda.
+Es la atención oftalmológica otorgada por un profesional Tecnólogo Médico, con mención en Oftalmología, cuyo carácter de integralidad de atención, considera evaluar la existencia de vicios de refracción en un paciente; prescribir, controlar y adaptar lentes para la corrección de esa patología, además de administrar dentro del ámbito de su competencia, fármacos del área oftalmológica de aplicación tópica que sean precisos. Podrán, asimismo, detectar alteraciones del globo ocular y disfunciones visuales, a fin de derivar los pacientes en forma oportuna, a la evaluación con médico cirujano especialista, que corresponda.
 Para la inscripción y cobro de la prestación 12-01-027, se estará a lo siguiente:
 e.1) Los Tecnólogos Médicos que deseen cobrar esta prestación, deben solicitarlo formalmente, a través del llenado de los formularios dispuestos para el efecto, incorporando la documentación que certifique estar en posesión de título profesional con mención en oftalmología.
 e.2) Los profesionales que se inscriban, deberán efectuar estas prestaciones, en consultorio individual o en centros médicos, debiendo disponer de implementación mínima de equipos e instrumentos para realizar el examen optométrico, prescribir lentes y determinar presión ocular, detallados a continuación:
@@ -1881,41 +1886,40 @@ El Ministerio de Salud efectuará la acreditación de las Unidades de Emergencia
 g) "Secuela funcional grave": Es la pérdida definitiva de la función del órgano o extremidad afectada.
 h) Tratándose de atenciones otorgadas por médico en un servicio de urgencia de establecimiento privado, en la que el profesional establece que la condición de salud o cuadro clínico del beneficiario no constituye riesgo vital y/o secuela funcional grave para la persona, se entenderá que el pago de la respectiva atención no corresponde al marco establecido por la Ley N° 18.469, modificada por la Ley N° 19.650, por lo que su cobro se realizará a través del código 01-01-001 consulta médica.
 En los casos de atención médica de emergencia o urgencia consideradas tales de conformidad con lo establecido en el artículo 3º del D.S. Nº 369 de 1985, el Fondo Nacional de Salud pagará directamente al prestador público o privado el valor de las prestaciones que haya otorgado a sus beneficiarios -, hasta que se encuentren estabilizados,- de acuerdo a los mecanismos dispuestos en los Libros I y II del DFL Nº1 de 2005, del Ministerio de Salud. De este modo, la atención de emergencia o urgencia se considerará otorgada en modalidad de libre elección o en modalidad institucional, según se trate de establecimiento privado o público, respectivamente, y según el tipo de convenio que mantenga vigente el prestador con FONASA o con los Servicios de Salud.
-28.2 Prestaciones de emergencia o urgencia.
-De acuerdo a la complejidad del cuadro clínico de emergencia o urgencia, las prestaciones se diferenciarán en los códigos que siguen:
-a) PAGO ASOCIADO ATENCIÓN EMERGENCIA DE MENOR COMPLEJIDAD (cód. 28-01-001 y 28-01-101).
-Es la atención que se otorga en un servicio de urgencia a un paciente cuyo diagnóstico debidamente certificado por un médico cirujano, requiere estabilización del cuadro clínico para evitar complicaciones que implica para el enfermo riesgo vital y/o secuela funcional grave, previo al traslado a otro establecimiento asistencial para su resolución definitiva o a su domicilio, sin poner en riesgo su vida o la evolución de la enfermedad. Los casos que requieran traslado, deberán coordinarse a través del Centro Regulador existente.
-El P.A.E. de Menor Complejidad, comprende dos tipos de prestaciones: 28-01-001 Pago Asociado a Atención Emergencia Menor Complejidad y 28-01-101 Pago Asociado a Atención Emergencia Menor Complejidad B. La codificación de una u otra, dependerá de las diferentes patologías presentadas por los enfermos y cuyos diagnósticos impliquen distintos niveles de resolución para lograr la estabilización de los pacientes.
-De esa forma, las prestaciones de este subgrupo, consideran incluido en su valor, al menos lo siguiente:
-. Para el código 28-01-001, incluye la consulta
-médica en el servicio de urgencia, exámenes
-básicos de laboratorio e imagenología,
-fleboclisis, hidratación, administración de
-medicamentos e insumos de uso corriente,
-instalación de sondas y algunos procedimientos
-tales como inmovilizaciones provisorias,
-curaciones, suturas, etc.
-. Para el código 28-01-101, además de las
-prestaciones básicas del código 28-01-001,
-incluye medicamentos, insumos, exámenes y
-procedimientos de mayor costo y
-en mayor frecuencia. Entre otras prestaciones,
-tomografía axial computarizada, exámenes de
-imagenología simples y complejos, procedimientos
-de cardiología, neumología, neurología, etc.,
-transfusiones, endoscopias, uso eventual de cama
-de hospitalización, intervenciones de cirugía
-menor.
-b) PAGO ASOCIADO ATENCIÓN EMERGENCIA DE MEDIANA COMPLEJIDAD. (cód. 28-01-002 y 28-01-102).
-Es el conjunto de prestaciones otorgadas en un servicio de urgencia a un paciente cuya condición de emergencia, debidamente certificada por un médico cirujano, está referida a pacientes graves con riesgo vital y/o riesgo de grave secuela funcional.
-El P.A.E. de Mediana Complejidad, comprende dos tipos de prestaciones: 28-01-002 Pago Asociado a Atención Emergencia Mediana Complejidad y 28-01-102 Pago Asociado a Atención Emergencia Mediana Complejidad B. La codificación de una u otra, dependerá del diferente grado de compromiso y de la severidad del cuadro clínico, lo que implica menores o mayores estadías, o diferentes tasas de uso de las prestaciones hasta lograr la estabilización de los pacientes.
-Las prestaciones de este subgrupo, consideran incluido además de la hospitalización y atención profesional especializada, considera incluido en su valor la realización de exámenes de laboratorio, de imagenología (radiológicos simples y complejos, ultrasonografia, tomografía axial computarizada, etc.); procedimientos diagnóstico terapéuticos tales como endoscopias, hemodiálisis, ultrafiltraciones, etc; eventualmente intervenciones quirúrgicas de mediana complejidad; insumos, medicamentos.
-Estas prestaciones están orientadas a la atención de pacientes graves que presentan cuadros clínicos tales como descompensaciones renales, coma diabético, peritonitis, pancreatitis aguda, heridas penetrantes de tórax y abdomen con compromiso de órganos, insuficiencia cardíaca descompensada, T.E.C. complicado que requiere tratamiento médico, hemorragias masivas, etc. y que de acuerdo a criterios técnicos, requieren habitualmente hospitalización en una Unidad de Intermedio o Servicio Clínico de Especialidad.
-Los diagnósticos precedentemente citados, tienen solamente carácter referencial, debiendo entenderse que patologías similares en complejidad a las detalladas, deberán ser clasificadas de la misma forma.
-c) PAGO ASOCIADO ATENCIÓN EMERGENCIA DE MAYOR COMPLEJIDAD (cód. 28-01-003).
-Es el conjunto de prestaciones otorgadas en un servicio de urgencia a un paciente que dada la condición de emergencia, debidamente certificado por un médico cirujano y que de acuerdo a criterios técnicos, requiere habitualmente hospitalización en una Unidad de Cuidado Intensivo o Servicio Clínico de Especialidad.
-Esta prestación está orientada a la atención de pacientes críticos que presentan cuadros clínicos tales como: shock séptico, politraumatismo, paciente gran quemado, aneurismas cerebrales, T.E.C. con hemorragia subdural, herida penetrante cardíaca, taponamiento cardíaco, traumatismos abdominales que requieren cirugías, Infarto Agudo de Miocardio con revascularización, tromboembolismo pulmonar, etc. Esta definición técnica, tiene solamente el carácter de referencia, debiendo entenderse que patologías similares en complejidad a las aquí detalladas, deberán ser clasificadas de la misma forma.
-La prestación 28-01-003, además de la hospitalización y atención profesional especializada, considera incluido en su valor la realización de: exámenes de laboratorio; exámenes de imagenología (radiológicos simples y complejos, ultrasonografía, Tomografía axial computarizada); procedimientos diagnósticos y terapéuticos tales como angioplastias, estudios hemodinámicos, hemodiálisis, ultrafiltraciones, etc.; intervenciones quirúrgicas de mayor complejidad, derechos de pabellón, utilización de insumos y soporte farmacológico avanzado; etc., que hayan sido necesarios de otorgar al paciente para alcanzar su estabilización.
+28.2 Prestaciones de Emergencia o Urgencia.
+El Grupo 28 del Arancel, Pago Asociado Atención de Emergencia (P.A.E.), considera los códigos siguientes:
+Las prestaciones del grupo P.A.E., tienen las características y condiciones siguientes:
+. Disponen de un valor único, y de acuerdo a lo señalado en los artículos
+7º y 10º del Arancel, no tienen derecho a recargo horario, ni son
+afectadas por el grupo de inscripción del prestador.
+. Corresponden al pago de las atenciones otorgadas, desde el día y hora en
+que se certificó la condición de emergencia riesgo vital y/o riesgo de
+secuela funcional grave, hasta el día y hora en que se logró la
+estabilización del paciente.
+. El precio de cada P.A.E., considera un conjunto de prestaciones
+estandarizadas, cuyo costo ponderado, permite otorgar la atención
+inmediata e impostergable al enfermo en condición de riesgo vital, hasta
+lograr su estabilización, de modo que aun cursando alguna patología no
+resuelta o parcialmente solucionada, está en condiciones de ser
+trasladado, dentro del establecimiento, a otro centro asistencial o a su
+domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
+Las prestaciones P.A.E. incluyen:
+- La primera atención de médico en servicio de urgencia.
+- Día cama de hospitalización y las diferencias informadas.
+- Exámenes de laboratorio.
+- Exámenes de imagenología.
+- Procedimientos diagnóstico terapéuticos.
+- Intervenciones quirúrgicas.
+- Derecho de pabellón y las diferencias informadas.
+- Atención de médicos, enfermeras u otros profesionales de salud.
+- Insumos y medicamentos.
+- Atención de especialistas y todo aquel servicio de salud que requiera
+el paciente hasta lograr su estabilización, ya sea en el servicio de
+urgencia o en otra sala de hospitalización.
+. El código de la prestación P.A.E., que corresponda al tipo de complejidad
+y precio asociado a las atenciones otorgadas, será incluido por el centro
+asistencial privado, en un programa médico, a fin de que se emita por
+parte del Fondo, la orden de atención y el préstamo médico respectivo.
 28.3 Coordinación con Servicio de Salud y Traslado.
 Se avisará inmediatamente, por el medio más expedito, al Servicio de Salud correspondiente, o a quien hubiese delegado la función, los casos de pacientes con certificación de urgencia y los enfermos con certificación de estabilización otorgados por el médico tratante, ya sea en la unidad de emergencia o en la de hospitalización a que hubiera sido ingresado, indicando la fecha y hora en que ello ha ocurrido, para coordinar el traslado dentro del establecimiento o a otro centro asistencial o a su domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
 Para efectos del traslado, se considerarán las siguientes alternativas:
@@ -2107,49 +2111,16 @@ Esta prestación incluye visita del/la profesional universitario/a, supervisión
 29.2 PRESTACIONES DE NUTRICIONISTAS (Grupo 26, Subgrupo 02)
 a) Atención Integral de Nutricionistas (código 26-02-001)
 a.1 Es la atención otorgada a un beneficiario por un profesional nutricionista en su consulta privada o en un local destinado para estos efectos de un establecimiento asistencial privado (hospital, clínica o centro de salud), debiendo cumplir con los requisitos establecidos en la Resolución Exenta que regula el procedimiento de suscripción de convenios para la Modalidad Libre Elección.
-a.2 La atención integral de nutricionista, será indicada por médico tratante mediante prescripción médica. Las atenciones están destinadas a pacientes entre 6 y 35 años, con riesgo cardiovascular modificable con dieta, que presenten obesidad o sobrepeso según criterios de Índice de Masa Corporal (I.M.C.) y según la edad con valores de glicemia > 110 mg/dl (diabetes mellitus tipo II o pre-diabetes).
+a.2.- La atención integral de nutricionista será indicada por médico tratante mediante prescripción médica, tratándose de segunda o tercera atención integral de nutricionistas, no requiere de orden médica dentro del año. Las atenciones están destinadas a pacientes sin restricción por edad, siempre que tengan riesgo cardiovascular modificable con dieta y que presenten obesidad o sobrepeso, según criterios de Índice de Masa Corporal (I.M.C.).
 a.3 Requisitos técnico administrativos:
 Infraestructura:
 . Boxes de atención individual con lavamanos y
 muebles.
 . Equipos e instrumentos necesarios para realizar la
 calificación nutricional.
-a.4 Por el carácter integral de la atención de nutricionista, se entiende que la prestación incluye en su valor una evaluación al inicio, dos controles y una evaluación al término.
-. Evaluación de nutricionista (duración mínima 45
-minutos):
-- Anamnesis; nutricional y clínica.
-- Estudio y evaluación dietética; encuesta
-alimentaria, hábitos y creencias, evaluación
-cuali-cuantitativa de la dieta.
-- Observación clínica; condiciones generales -
-búsqueda de signos carenciales nutricionales
-específicos.
-- Antropometría; peso, talla, circunferencia de
-cintura, pliegues cutáneos.
-- Calificación nutricional; según Indice Masa
-Corporal (IMC), según norma ministerial de salud
-vigente.
-- Diagnóstico alimentario/nutricional.
-- Indicaciones; formulación dietoterapéutica,
-prescripción dietética, otras indicaciones.
-. Controles (duración mínima de 30 mínutos -
-controles mensuales) :
-- Anamnesis.
-- Estudio y evaluación dietética; encuesta
-alimentaria, evaluación cuali-cuantitativa de la
-dieta.
-- Observación clínica.
-- Antropometría; peso, talla, circunferencia de
-cintura, pliegues cutáneos.
-- Recalificación nutricional; según IMC de acuerdo
-a norma del Ministerio de Salud vigente.
-- Nuevo diagnóstico alimentario/nutricional.
-- Indicaciones: formulación dietoterapéutica nueva
-y/o reforzamiento, indicaciones alimentarias,
-otros.
+a.4.- Por el carácter integral de la atención de nutricionista, se entiende que la prestación incluye en su valor una evaluación al inicio, un control y una evaluación al término.
 Límite Financiero:
-. Para la prestación 26-02-001, se aceptará un
-máximo de 2 prestaciones, al año, por beneficiario.
+Para la prestación 26-02-001, se aceptará un máximo de 3 prestaciones, al año, por beneficiario.
 a.5 Emisión, Valorización y Cobranza:
 . Para la emisión del BAS, el beneficiario deberá
 proporcionar, el nombre del profesional inscrito
