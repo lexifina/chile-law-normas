@@ -1,0 +1,5 @@
+Artículo primero: Renuévase la declaración de Emergencia de Plaga, por un período de treinta días corridos, contado desde la publicación de la presente resolución, el área de contención definida por los siguientes puntos geográficos, ubicados en la Región de La Araucanía, por haberse detectado la presencia de la especie exótica invasiva Didymosphenia geminata en la cuenca del Río Biobío, desde el sector El Tallón:
+Punto 1: Sector Puente Contraco, localizado en coordenadas geográficas de referencia Longitud: 71º19'27,93" W; Latitud: 38º09'10,35" S, Datum WGS 84, en adelante referencia de toda coordenada geográfica indicada en la presente resolución.
+Punto 2: Paso fronterizo Pino Hachado, localizado en coordenadas geográficas de referencia Longitud: 70º54'16,57" W; Latitud: 38º39'13,38" S.
+Punto 3: Paso fronterizo Icalma, localizado en coordenadas geográficas de referencia Longitud: 71º16'3,7" W; Latitud: 38º49'39,33" S.
+Punto 4: Localidad Lonquimay, localizado en coordenadas geográficas de referencia Longitud: 71º23'48,06" W; Latitud: 38º25'57,93" S.
