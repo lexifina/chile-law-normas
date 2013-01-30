@@ -1,0 +1,3 @@
+DETERMINA NÚMERO DE SEMANAS PARA EL CÁLCULO DEL PRECIO DE PARIDAD DE IMPORTACIÓN DEL GAS LICUADO DE PETRÓLEO DE CONSUMO VEHICULAR DE ACUERDO A LAS LEYES Nos 20.493 Y 20.633
+Núm. 41 exento.- Santiago, 28 de enero de 2013.- Vistos: Lo dispuesto en los incisos octavo y décimo del artículo N° 2 de la ley N° 20.493 y del artículo N° 1 número 5) de la ley N° 20.633 , que introdujo el artículo sexto transitorio de la ley N° 20.493; en el oficio Ord. N° 49, de 28 de enero de 2013, de la Comisión Nacional de Energía, y en la resolución N°1.600, de 2008, de la Contraloría General de la República, dicto el siguiente
+Decreto:
