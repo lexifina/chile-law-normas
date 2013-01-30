@@ -1,0 +1,5 @@
+1º.- Autorízase Trato Directo para la publicación en el Diario Oficial del decreto exento Nº 80, que modifica Reglamento Particular del Servicio de Bienestar del Servicio de Salud Arica, aprobado por decreto supremo Nº 42, de 1997, del Ministerio del Trabajo y Previsión Social, correspondiente a un valor que asciende a la suma de $265.626.- (doscientos sesenta y cinco mil seiscientos veintiséis pesos) IVA incluido.
+2º.- Adjudícase la adquisición del servicio antes señalado, a la Empresa Periodística La Nación S.A., RUT Nº 90.694.000-0, representada legalmente por D. Francisco Feres Nazarala, RUN Nº 6.498.018-1, ambos domiciliados en la ciudad de Santiago, Agustinas Nº 1269, Santiago Centro.
+3º.- Déjese constancia que el valor del servicio contratado es de $265.626.- (doscientos sesenta y cinco mil seiscientos veintiséis pesos) IVA incluido.
+4º.- Impútese el gasto que origine la adquisición del servicio antes señalado al ítem 5320701, del Presupuesto Vigente del Servicio de Salud Arica año 2013.
+5º.- Notifíquese la presente resolución por el portal y al adjudicatario, por funcionarios del Departamento de Recursos Físicos de este Servicio.
