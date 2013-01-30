@@ -96,13 +96,13 @@ DISPOSICIONES GENERALES
 ARTÍCULO 1.1. Sobre los Documentos que Componen el PRC de Collipulli
 La presente Ordenanza del Plan Regulador Comunal de Collipulli (En adelante el Plan), contiene las disposiciones normativas referentes a límite urbano, zonificación, usos de suelo, condiciones de subdivisión predial, de edificación, de urbanización y de vialidad, las que regirán dentro del área del Plan graficada en planos que se indican que comprende las localidades urbanas de Collipulli, Mininco y Villa Esperanza.
 El Plan está formado por los siguientes documentos que constituyen un solo cuerpo legal:
-• Memoria Explicativa
-• La presente Ordenanza
-• Planos:
+. Memoria Explicativa
+. La presente Ordenanza
+. Planos:
 PRC - Collipulli Localidad de Collipulli - 09202-01
 PRC - Collipulli Localidad de Mininco - 09202-02
 PRC - Collipulli Localidad de Villa Esperanza - 09202-03
-• Los Estudios de Factibilidad
+. Los Estudios de Factibilidad
 ARTÍCULO 1.2. Sobre el Territorio Normado por el PRC de Collipulli
 El área territorial de aplicación del presente Plan corresponde al área urbana determinada por un límite urbano constituido por una línea poligonal cerrada cuya descripción de puntos y tramos se incluye en el Capítulo 2 de la presente Ordenanza.
 ARTÍCULO 1.3. Sobre los Niveles de Aplicación del PRC de Collipulli
@@ -213,11 +213,11 @@ Uso de Suelo Actividades Productivas (Art. 2.1.28 Ordenanza General)
 VER DIARIO OFICIAL DE 02.07.2009, PAGINA 8.
 La única actividad productiva que se puede instalar en cualquier zona en que este uso de suelo esté permitido, es aquella calificada como inofensiva, que no produzca daño ni molestia al entorno vecino. En consecuencia, las actividades calificadas como molestas sólo pueden emplazarse en zonas industriales exclusivas, en que se restringe la localización de vivienda.
 La clasificación en el tipo Actividad Productiva comprenderá las actividades de industria y las actividades de Impacto Similar que corresponden a talleres, grandes depósitos y bodegas industriales de acuerdo a las siguientes características:
-• Industria
+- Industria
 Se clasifica como actividad industrial aquellas instalaciones que obedecen a las definiciones de Edificio Industrial o Maestranza contenidas en la Ordenanza General de Urbanismo y Construcciones y que presentan alguna de las siguientes características:
 - Que extiende sus actividades, sean éstas productivas o de carga y descarga de productos o insumos, a horarios nocturnos.
 - Que, conforme a las clasificaciones del Ministerio de Economía, corresponda a una categoría superior a Micro Empresa de acuerdo a sus ventas anuales.
-• Instalaciones de Impacto Similar
+- Instalaciones de Impacto Similar
 Taller. Establecimiento que desarrolla actividades similares a la industria o parte de ellas, como montaje y reparaciones y que no se clasifica como industria. Se incluye en esta clasificación las panaderías o amasanderías que desempeñen actividades en horario nocturno y sean clasificadas de acuerdo a sus ventas anuales como Micro Empresa.
 Grandes depósitos. Edificio en que se hace acopio o bodegaje de cualquier tipo de producto. Tal es el caso de los puntos de compraventa y acopio de chatarra, barracas, puntos de acopio de madera y picadurías de leña.
 Bodegas Industriales.
@@ -236,17 +236,17 @@ Las instalaciones y edificaciones en que se desarrollen actividades complementar
 Los terminales de carga y áreas de estacionamiento, deberán cumplir con lo establecido en la OGUC en su artículo 14 "Establecimientos Industriales o de Bodegaje".
 Las siguientes actividades deberán cumplir adicionalmente con las siguientes condiciones:
 Estacionamiento de Buses y Camiones:
-• Sólo podrán emplazarse en vías de ancho mínimo de 18 m.
-• Superficie mínima de terreno: 600 m²
-• Sistema de agrupamiento: Aislado
+. Sólo podrán emplazarse en vías de ancho mínimo de 18 m.
+. Superficie mínima de terreno: 600 m²
+. Sistema de agrupamiento: Aislado
 Terminales de Distribución Agropecuaria:
-• Deberá consultar un estacionamiento de 30 m², para camiones o similares por cada 200 m² edificados o 500 m² de recinto.
+. Deberá consultar un estacionamiento de 30 m², para camiones o similares por cada 200 m² edificados o 500 m² de recinto.
 Playas de Estacionamientos:
-• Sólo podrán emplazarse en vías de ancho mínimo de 15 m (en el caso de Collipulli) e igual o superior a 12 m. entre líneas oficiales para el resto de las localidades.
-• Tener superficie predial mínima de 1000 m².
-• El diseño de los accesos y de los espacios interiores regirse por los criterios técnicos contenidos en el Manual de Vialidad Urbana (REDEVU), de acuerdo a lo señalado en el artículo 4.13.3 de la O.G.U. y C.
-• Sistema de Agrupamiento: Aislado
-• Superficie arborizada: 10 % del predio. El tipo y número de especies que se requiere plantar deberá contar con la autorización de la Dirección de Obras de la Municipalidad, y para obtener la recepción final que otorga la Dirección de Obras Municipales, será previo haber implementado esta exigencia.
+. Sólo podrán emplazarse en vías de ancho mínimo de 15 m (en el caso de Collipulli) e igual o superior a 12 m. entre líneas oficiales para el resto de las localidades.
+. Tener superficie predial mínima de 1000 m².
+. El diseño de los accesos y de los espacios interiores regirse por los criterios técnicos contenidos en el Manual de Vialidad Urbana (REDEVU), de acuerdo a lo señalado en el artículo 4.13.3 de la O.G.U. y C.
+. Sistema de Agrupamiento: Aislado
+. Superficie arborizada: 10 % del predio. El tipo y número de especies que se requiere plantar deberá contar con la autorización de la Dirección de Obras de la Municipalidad, y para obtener la recepción final que otorga la Dirección de Obras Municipales, será previo haber implementado esta exigencia.
 ARTÍCULO 4.6. Terminales de Transporte
 Los terminales de transporte público o de servicios de locomoción colectiva urbana e interurbana, que incluyen las actividades de Terminales de Vehículos, Depósitos de Vehículos, Estaciones de Intercambio Modal y Terminales de Transporte Terrestre de Pasajeros, se podrán localizar en las zonas en que el Plan Regulador comunal admita como usos de suelo los correspondientes a infraestructura de Transporte y actividades productivas, de acuerdo a las categorías y condiciones establecidas en el título 4 "De la Arquitectura", Capítulo 13, de la Ordenanza General de Urbanismo y Construcciones.
 Específicamente, el emplazamiento de terminales de transporte terrestre de pasajeros ("terminales de buses") será permitido en todas las zonas del Plan, mientras éstos cumplan con las condiciones que se exigen en el presente artículo.
@@ -316,42 +316,43 @@ PRC - Collipulli Localidad de Collipulli - 09202-01
 PRC - Collipulli Localidad de Mininco - 09202-02
 PRC - Collipulli Localidad de Villa Esperanza - 09202-03
 Zonas Consolidadas y de Extensión
-• Zonas Mixtas
-ZM - 1: Zona Mixta Centro
-ZM - 2: Zona Mixta Pericentro
-ZM - 3: Zona Mixta Trama Fundacional
-ZM - 4: Zona Mixta del Ferrocarril
-ZM - 5: Zona Mixta Mesetas Río Malleco
-ZM - 6: Zona Mixta Ruta R - 22
-• Zonas Preferentemente Residenciales
+. Zonas Mixtas
+ZM - 1 : Zona Mixta Centro
+ZM - 2 : Zona Mixta Pericentro
+ZM - 2a: Zona Mixta Baja Intensidad de Uso
+ZM - 3 : Zona Mixta Trama Fundacional
+ZM - 4 : Zona Mixta del Ferrocarril
+ZM - 5 : Zona Mixta Mesetas Río Malleco
+ZM - 6 : Zona Mixta Ruta R - 22
+. Zonas Preferentemente Residenciales
 ZH - 1: Zona Preferentemente Residencial en Densidad Media
 ZH - 2: Zona Preferentemente Residencial en Densidad Baja
 ZH - 1a: Zona Condicionada Incendios Forestales
 ZH - 2a: Zona Condicionada Incendios Forestales
-• Zonas Industriales
+. Zonas Industriales
 ZI - 1: Zona Industrial Exclusiva de Actividades Productivas Molestas
 ZI - 2: Zona Industrial de Actividades Productivas Inofensivas
 ZI - 3: Zona Industrial Condicionada de Actividades Productivas Molestas
-• Zonas de Equipamiento
+. Zonas de Equipamiento
 ZE - 1: Zona de Equipamiento Especial Cementerio
 ZE - 2: Zona de Equipamiento Deportivo
-• Zonas de Áreas Verdes y Esparcimiento
+. Zonas de Áreas Verdes y Esparcimiento
 ZAV - 1: Zona de Áreas Verdes Cerro Santa Lucía
 ZAV - 2: Zona de Áreas Verdes Canales
 ZAV - 3: Zona de Áreas Verdes de Plazas y Parques
 ZAV - 4: Zona de Playa Borde Río
-• Zonas de Conservación Histórica
+. Zonas de Conservación Histórica
 ZCH - 1: Inmuebles de Conservación Histórica
 Zonas Restringidas por Riesgo y Protección
-• Áreas Especiales
+. Áreas Especiales
 ZP - 1: Zona Borde Meseta
 ZP - 2: Zona de Manejo de Cauce
-• Áreas de Restricción
+. Áreas de Restricción
 De origen Natural
 ZR - 1: Área de Riesgo por Anegamiento
 ZR - 2: Área de Riesgo por Inundación
 ZR - 3: Área de Resguardo en torno a Canales
-ZR - 4: Área de Riesgo por Procesos de Remoción en Masa
+ZR - 4: Área de Riesgo Propensa a Avalanchas, Rodados, Aluviones o Erosiones Acentuadas
 ZR - 5: Área de Restricción por Quebradas
 De origen Antrópico
 ZR - 6: Área de Resguardo Línea de Alta Tensión
@@ -364,6 +365,8 @@ ARTÍCULO 5.2.2. Zona ZM - 2: Zona Mixta Pericentro
 VER DIARIO OFICIAL DE 02.07.2009, PAGINA 10.
 Condiciones Especiales:
 - Para el caso de la instalación de la actividad de Equipamiento de la clase comercio de centros de servicio automotor y estaciones de servicio, ésta podrá localizarse sólo en aquellos predios cuyo frente y acceso esté dado por la ruta R 22 Camino a Villa Esperanza, en la localidad de Mininco.
+ARTÍCULO 5.2.2.1 Zona ZM - 2a: Zona Mixta Baja Intensidad de Uso
+Sub Zona ZM - 2a: Zona Mixta Baja Intensidad de Uso.
 ARTÍCULO 5.2.3. Zona ZM - 3: Zona Mixta Trama Fundacional
 VER DIARIO OFICIAL DE 02.07.2009, PAGINA 11.
 ARTÍCULO 5.2.4. ZM - 4: Zona Mixta del Ferrocarril
@@ -501,7 +504,7 @@ Estas zonas tienen como objetivo resguardar una franja de ancho adecuado que ase
 En estas zonas no se permitirán construcciones ni urbanizaciones a excepción que se presenten los estudios y proyectos que aseguren la normal infiltración de las aguas, lo anterior conforme a lo indicado en art. 5.1.15 de la Ordenanza General de Urbanismo y Construcciones
 Usos de suelo permitidos: Áreas Verdes y Espacios Públicos, vialidad, paseos peatonales, ciclovías y similares.
 Usos de suelo prohibidos: Todos los no indicados como permitidos, en especial los usos de suelo Residencial, equipamiento, actividades productivas e infraestructura.
-ARTÍCULO 5.3.2.4. ZR - 4: Área de Riesgo por Procesos de Remoción en Masa
+ARTÍCULO 5.3.2.4. ZR - 4: Área de Riesgo Propensa a Avalanchas, Rodados, Aluviones o Erosiones Acentuadas
 Corresponden aquellas áreas que presentan riesgo ante procesos de remoción en masa producto del manejo de variables como cobertura vegetal, grado de saturación del suelo, intensidad de las precipitaciones y por fenómenos sísmicos, además de la pendiente, características geomorfológicas del relieve, geología y tipos de material basal y superficial, grados de erosión y condiciones climáticas, entre las condiciones más relevantes.
 En el caso que el área afecta a riesgo en alguna de estas zonas sea precisada con estudios fundados y se incorporen las obras de ingeniería u otras suficientes para mitigar los efectos del riesgo, elaborados por profesional especialista y cumpla los requisitos y condiciones establecidas para ello, incluida la evaluación de impacto ambiental correspondiente, ésta podrá ser modificada. En tal situación asimilará los destinos, condiciones e intensidad de utilización del suelo de las zonas sobre las cuales se sobreponen.
 La ocupación de esta zona estará condicionada a la ejecución previa de obras de mitigación del riesgo, visadas y recepcionadas por la autoridad competente.
@@ -527,9 +530,9 @@ En pendientes inferiores a 30%, 10 m.
 En pendientes entre 30% y 45%, 15 m.
 En pendientes superiores a 45%, 20 m.
 Para que la superficie afectada sea rebajada y dependiendo del proyecto que se trate, la municipalidad podrá exigir la aprobación por parte de los organismos sectoriales competentes los estudios específicos referidos a:
-• Mecánica de suelos
-• Plan de manejo de corta y reforestación por obras civiles
-• Estudios de período de retorno de los cauces involucrados
+. Mecánica de suelos
+. Plan de manejo de corta y reforestación por obras civiles
+. Estudios de período de retorno de los cauces involucrados
 ARTÍCULO 5.3.2.6. ZR - 6: Área de Resguardo Línea de Alta Tensión
 Las redes de distribución, redes de comunicaciones y de servicios domiciliarios y en general los trazados de infraestructura se entenderán siempre admitidos y deberán cumplir con las exigencias de Antejardín establecidas para las zonas en que se emplacen y los distanciamientos conforme al Art. 2.6.3. de la Ordenanza General de Urbanismo y Construcciones. En particular se señala que:
 Para las líneas de Alta Tensión
