@@ -9,7 +9,9 @@ Asimismo, podrán postular al Fondo aquellos alumnos egresados de enseñanza med
 También podrán postular al Fondo aquellos alumnos egresados de enseñanza media de otras comunas, siempre y cuando hayan cursado parcialmente su enseñanza media en alguna de las comunas de la Zona de Arauco, y por causas de necesidad, no hayan podido culminarla, situación que deberá ser acreditada ante el CFT Lebu.
 Sin perjuicio de lo anterior, la cantidad de alumnos que se encuentren en alguna de las situaciones descritas en los dos párrafos anteriores no podrá exceder de veinte en total por período académico y deberán cumplir con todos los procesos y requisitos comunes exigibles a los postulantes.
 B.- Total de Subsidios al Semestre
-Con cargo al Fondo de subsidios de becas, CORFO financiará hasta 400 subsidios semestralmente, que beneficiarán a alumnos nuevos y a alumnos que asistan regularmente al Centro de Formación Técnica-CFT.
+Con cargo al Fondo de Subsidio de Becas, CORFO financiará hasta 400 subsidios semestralmente, que beneficiarán tanto a alumnos nuevos como a alumnos regulares.
+Para el caso en que la demanda no permitiere asignar el número de subsidios señalados, el saldo disponible de recursos podrá ser destinado a financiar un último semestre de titulación o un quinto semestre para cursar asignaturas pendientes, previa autorización del Director Regional del Biobío de CORFO.
+En ningún caso el número de subsidios otorgados podrá ser inferior a 300. Si la demanda no permitiere asignar este número, sólo podrá utilizarse para los fines señalados en el párrafo anterior, el saldo de recursos que exceda del cálculo del financiamiento de las 300 becas, o la matrícula real si ésta fuere superior a ese número, y los 400 subsidios contemplados, más los recursos derivados de deserciones u otra causa.
 C.- Tipo de Subsidios
 SUBSIDIOS PARA BECAS DE EXCELENCIA ACADÉMICA
 Se financiarán hasta 200 subsidios por semestre académico, equivalentes hasta al 100% del arancel fijado por el Centro de Formación Técnica, que beneficiarán a alumnos cuya excelencia académica lo amerite.
@@ -98,7 +100,7 @@ Los subsidios que procedan se entregarán a la entidad que opere el Centro de Fo
 IV.2. Financiamiento de las Subvenciones
 Los recursos para el financiamiento del programa provendrán del presupuesto de CORFO, conforme a los recursos disponibles que dispongan las leyes anuales de presupuestos del Sector Público.
 IV.3. Pago de las Subvenciones
-El pago de las subvenciones descritas en el presente Reglamento se efectuará al inicio de cada semestre académico, una vez que se encuentre totalmente tramitada la resolución del Director Regional de la Corporación en la Región del Bío-Bío, que identifique a los alumnos beneficiados y el tipo de beca asignada y disponga la transferencia de los subsidios que correspondan.
+El pago de las subvenciones descritas en el presente Reglamento, se efectuará una vez que se encuentre totalmente tramitada la resolución del Director Regional del Biobío de CORFO, en la que se identifique a los beneficiarios y el tipo de beca; otorgada y disponga la transferencia de los recursos.
 V. EVALUACIÓN DE LAS OPERACIONES
 La Dirección Regional de la CORFO tendrá las más amplias facultades para la evaluación de todas los operaciones involucradas en los programas contenidos en el Fondo de Subsidios para Becas y para verificar el cumplimiento de todas las obligaciones que el presente Reglamento establezca tanto a los postulantes, a los alumnos y a la entidad encargada de la administración del CFT Lebu. Asimismo CORFO podrá realizar, si lo estima pertinente, evaluaciones periódicas externas, para lo cual el CFT entregará toda la información solicitada.
 VI. ATRIBUCIONES DEL DIRECTOR REGIONAL
