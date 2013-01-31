@@ -26,12 +26,12 @@ Justicia, Región de la Araucanía).
 3.- Álvaro Alexis Seguel Pérez (SEREMI del Trabajo
 y Previsión Social, Región de la Araucanía).
 e) Región de Los Ríos
-1.- Iñaki Larraza Alberdi (Seremi de Transportes y
+1.- Juan Enrique Hoffmann Flandes (Seremi de
+Agricultura, Región de Los Ríos).
+2.- Iñaki Larraza Alberdi (Seremi de Transportes y
 Telecomunicaciones, Región de Los Ríos).
-2.- Jorge Méndez Álvarez (Seremi de Trabajo y
+3.- Jorge Méndez Álvarez (Seremi del Trabajo y
 Previsión Social, Región de Los Ríos).
-3.- Alejandro Paredes Zieballe (Seremi de
-Justicia, Región de Los Ríos).
 f) Región de Magallanes y Antártica Chilena
 1.- María Isabel Iduya Landa (Seremi de Salud,
 Región de Magallanes y Antártica Chilena).
