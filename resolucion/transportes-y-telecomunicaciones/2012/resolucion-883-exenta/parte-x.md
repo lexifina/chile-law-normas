@@ -1,0 +1,1 @@
+1.- Derógase la resolución exenta número 605, de 5 de septiembre de 2005, publicada en el Diario Oficial el día 20 de septiembre de 2005, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos .
