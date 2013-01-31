@@ -1,0 +1,11 @@
+1. Restríngese la circulación a media calzada de todo tipo de vehículos motorizados por la Ruta 60 CH, entre los Km. 95 y Km. 104,98 sector Cuesta Caracoles, a partir de las 00:00 hrs. del día martes 8 de enero y por un periodo de 146 días corridos.
+2. El horario de circulación de tránsito para el desplazamiento de los vehículos en el área intervenida por la pista habilitada será el siguiente:
+Desde Argentina a Chile: De las 8:00 hrs. a las 18:59 hrs.
+Desde Chile a Argentina: De las 20:00 hrs. a las 06:59 hrs.
+3. El desplazamiento de vehículos se realizará en media calzada con tránsito unidireccional para lo cual se dispondrá de una calzada de un ancho no inferior a 5,25 mts., con peralte de hasta un 7%, debiendo la empresa encargada de los trabajos disponer de los anchos necesarios en curvas y contracurvas a fin de entregar seguridad a la circulación de los vehículos.
+La pista de circulación habilitada deberá tener instalada sobre el centro de ella, tanto al inicio como al término de la obra, una luz de color verde, en tanto que la otra pista deberá tener una luz roja, conforme lo establece el artículo 105 del DFL Nº 1/07, que fija el texto refundido, coordinado y sistematizado de la Ley de Tránsito, citado en Visto.
+El desplazamiento de vehículos motorizados durante el horario de circulación se realizará en orden preferente: vehículos livianos, buses y camiones.
+4. La obra deberá permanecer debidamente señalizada de conformidad al Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones y Manual de Carreteras, de conformidad al artículo 96 del referido DFL 1/07.
+5. Prohíbase por tiempo que duren los trabajos el tránsito de vehículos sobredimensionados y tractocamiones con semirremolques especiales para el transporte de automóviles por la Ruta 60 CH en sector Juncal al Paso Los Libertadores.
+6. Carabineros de Chile dispondrá de las medidas de gestión necesarias que aseguren el buen desplazamiento de vehículos, así como del cumplimiento de las disposiciones contenidas en la presente resolución. También podrá disponer la ampliación o disminución de los horarios y tramos de corte de tránsito, en caso de que la situación del momento así lo amerite.
+7. La presente resolución producirá sus efectos desde la fecha de su dictación.
