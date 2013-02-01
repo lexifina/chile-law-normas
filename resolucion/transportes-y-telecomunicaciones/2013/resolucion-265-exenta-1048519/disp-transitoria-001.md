@@ -1,0 +1,1 @@
+Artículo único: La Subsecretaría de Telecomunicaciones, en coordinación con el Consejo Nacional de Televisión, establecerá el procedimiento aplicable para obtener el despeje de las frecuencias de los canales analógicos 54 (710 - 716 MHz) en Santiago y 57 (728 - 734 MHz) en Valparaíso, del Servicio de Radiodifusión Televisiva.
