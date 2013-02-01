@@ -1,0 +1,11 @@
+APRUEBA NUEVO TEXTO DEL MANUAL DE PAGOS, SUS APÉNDICES Y ANEXOS
+Núm. 347.- Valparaíso, 9 de enero de 2013.- Vistos: El Manual de Pagos aprobado por Resolución Nº 3256 de 1980 y sustituido por la Resolución N° 3282 de 16 de abril de 2008 .
+Considerando:
+Que, por Resolución N° 6730 de 30.12.2010 se puso en marcha el sistema de denuncias y cargos DECARE, en las Aduanas de Valparaíso, Iquique y Metropolitana.
+Que, por Resoluciones N° 2286, 2879, 3408 y 4117 todas del año 2011 entró en vigencia en todo el país el nuevo sistema electrónico de denuncias, cargos y reclamos DECARE, que instruye un modelo de proceso único, nacional y uniforme en esas materias, obligatorio para todas las aduanas.
+Que, por otra parte, a contar del 1 de febrero de 2013 rigen en todo el país los nuevos artículos 117 al 129 M de la Ordenanza de Aduanas, introducidos por la Ley 20.322, publicada en el Diario Oficial de fecha 27 de enero de 2009, que fortalece y perfecciona la jurisdicción tributaria y aduanera.
+Que, para adecuar la normativa reglamentaria a la entrada en vigencia de los Tribunales Tributarios y Aduaneros es preciso incorporar la normativa aplicable a los procesos electrónicos de denuncias, cargos, reclamos y giros F16 y F09, y definir de este modo las obligaciones de los diferentes actores de los mismos, actualizando la normativa reglamentaria relativa a los capítulos relacionados al proceso de emisión de cargos y denuncias, entregando una nueva estructura al texto, que ponga énfasis en las obligaciones y responsabilidades que le competen a los diferentes funcionarios que intervienen en los procesos respectivos
+Que, igualmente se hace menester regular los ámbitos de aplicación del nuevo procedimiento de reposición administrativa introducido por la ley antes citada, velando porque las actuaciones de los diferentes actores del proceso de formulación de cargos se ajusten a la nueva normativa, regulando las acciones del Servicio susceptibles de ser impugnadas por los recursos que introduce esta nueva ley.
+Que, por todo lo anterior, se hace necesario contar con un texto actualizado, sistematizado y coordinado de estas instrucciones, y
+Teniendo presente: Lo dispuesto en el artículo 4º números 7 y 8 del D.F.L. 329 de 1979, en el artículo 1º del D.L. 2554 de 1979 y en lo dispuesto en la Ley dicto la siguiente:
+Resolución:
