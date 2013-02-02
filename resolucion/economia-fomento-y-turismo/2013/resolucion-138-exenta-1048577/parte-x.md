@@ -1,0 +1,4 @@
+Por resolución exenta Nº 138, de 16 de enero de 2013, de esta Subsecretaría, la distribución de la fracción artesanal de la cuota global anual de captura de Anchoveta, Sardina común y Jurel, correspondiente a la X Región, sometida al régimen artesanal de extracción por organizaciones de pescadores artesanales, para el período comprendido entre la fecha de la presente resolución y el 31 de diciembre de 2013, expresada en toneladas, se efectuará de la siguiente manera:
+A) Pesquería artesanal de Anchoveta:
+B) Pesquería artesanal de Sardina común:
+C) Pesquería artesanal de Jurel:
