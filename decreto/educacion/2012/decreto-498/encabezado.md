@@ -1,0 +1,7 @@
+MODIFICA DECRETO N° 124, DE 2010
+Núm. 498.- Santiago, 26 de noviembre de 2012.- Considerando:
+Que, la resolución Nº 374, de 5 de junio de 2012, de la Corporación de Fomento de la Producción, aprueba el nuevo texto del Reglamento del Comité Innova Chile, que en su artículo 3º establece el Consejo Directivo de dicho Comité y señala sus integrantes, entre los cuales, se consideran un representante del Ministerio de Educación y un representante de la Comisión Nacional de Investigación Científica y Tecnológica, y para el caso de ausencia o impedimentos de ellos, se deben designar a sus reemplazantes en calidad de suplentes;
+Que, mediante resolución Nº 563 de 5 de octubre de 2012, del Ministerio de Educación, se aceptó la renuncia voluntaria al cargo que tenía en esta Secretaría de Estado a don Sebastián Izquierdo Ramírez;
+Que, el Ministro de Educación ha resuelto designar a un nuevo representante de esta Secretaría de Estado ante el Consejo Directivo del Comité Innova Chile, como asimismo, al suplente de éste, y
+Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado mediante decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; ley Nº 18.956; decreto supremo Nº 124, de 2010, del Ministerio de Educación; resolución Nº 374, de 5 de junio de 2012, de la Corporación de Fomento de la Producción y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
