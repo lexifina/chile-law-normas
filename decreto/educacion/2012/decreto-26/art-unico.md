@@ -1,1 +1,0 @@
-Artículo único: Modifícase el numeral 2. del artículo 1º del decreto supremo Nº 124, de 2010, del Ministerio de Educación , en el sentido de reemplazar como único suplente a don José Felipe Raddatz de la Cerda por doña María Loreto Cox Alcaíno, RUT Nº15.643.160-5.
