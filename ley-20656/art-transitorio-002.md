@@ -1,0 +1,1 @@
+Artículo 2º.- El reglamento que establecerá los requisitos para obtener la inscripción de los laboratorios en alguno de los registros a los que se refiere el artículo 7º de la presente ley deberá dictarse dentro del plazo de 120 días contado desde la fecha de publicación de este cuerpo legal en el Diario Oficial.".
