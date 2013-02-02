@@ -1,6 +1,0 @@
-MODIFICA DECRETO Nº 124, DE 2010
-Núm. 26.- Santiago, 19 de enero de 2012.- Considerando:
-Que la resolución Nº 42, de 2 de febrero de 2011, de la Corporación de Fomento de la Producción, Corfo, aprobó el texto refundido del Reglamento del Comité Innova Chile, que en su artículo 3º establece el Consejo Directivo de dicho Comité y señala sus integrantes, entre los cuales se consideran un representante del Ministerio de Educación y un representante de la Comisión Nacional de Investigación Científica y Tecnológica, y para el caso de ausencia o impedimentos de ellos, se debe designar a sus reemplazantes en calidad de suplentes;
-Que el Ministro de Educación ha resuelto reemplazar al suplente del representante de esta Secretaría de Estado ante el Consejo Directivo del Comité Innova Chile, y
-Visto: Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia; ley Nº18.956; resolución Nº 42, de 2011, de la Corporación de Fomento de la Producción; resolución Nº1.600, de 2008, de la Contraloría General de la República.
-Decreto:
