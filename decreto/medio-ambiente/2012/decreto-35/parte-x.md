@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia al cargo presentada por el integrante del Consejo Consultivo del Ministerio del Medio Ambiente, señor Francisco Veloso Barraza.
+2º.- Nómbrase al señor Jaime Dinamarca Gárate, RUT Nº 8.443.398-5, en calidad de miembro integrante del Consejo Consultivo del Ministerio del Medio Ambiente, en representación del empresariado, y en reemplazo del consejero renunciado.
+3º.- El consejero designado asumirá sus funciones en la sesión siguiente a la fecha de la publicación en el Diario Oficial del presente decreto, y durará en sus funciones el periodo que restare de los dos años para los cuales fue nombrado su antecesor.
