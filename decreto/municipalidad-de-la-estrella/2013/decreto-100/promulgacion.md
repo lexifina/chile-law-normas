@@ -1,0 +1,1 @@
+- Gastón Fernández Mori, Alcalde.- Alicia Abarzúa Camus, Secretaria Municipal (S).
