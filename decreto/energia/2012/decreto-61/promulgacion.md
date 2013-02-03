@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RODRIGO HINZPETER KIRBERG, Vicepresidente de la República.- Jorge Bunster Betteley, Ministro de Energía.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.- Ricardo Irarrázabal Sánchez, Ministro del Medio Ambiente (S).
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Hernán Moya Bruzzone, Jefe División Jurídica Subsecretaría de Energía.
