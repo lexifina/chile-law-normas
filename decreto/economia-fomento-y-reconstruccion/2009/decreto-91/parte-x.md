@@ -98,13 +98,13 @@ Grupo 5 5.855
 Grupo 6 5.497
 Grupo 7 14.666
 La definición de los grupos es la siguiente:
-• Grupo 1: PH y temperatura.
-• Grupo 2: sólidos suspendidos y sólidos sedimentables.
-• Grupo 3: DBO5, aceites y grasas, Cn y B.
-• Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
-• Grupo 5: PE.
-• Grupo 6: As y Hg.
-• Grupo 7: HC.
+. Grupo 1: PH y temperatura.
+. Grupo 2: sólidos suspendidos y sólidos sedimentables.
+. Grupo 3: DBO5, aceites y grasas, Cn y B.
+. Grupo 4: Cd, Ni, Pb, Zn, Cu, Al, Mn, Cr total, Cr+6, P total, nitrógeno amoniacal, sulfuros y sulfatos.
+. Grupo 5: PE.
+. Grupo 6: As y Hg.
+. Grupo 7: HC.
 3.1.2. Valor por costos administrativos
 Costo Administrativo $ / Control
 Cargo por Empresa 7.563
