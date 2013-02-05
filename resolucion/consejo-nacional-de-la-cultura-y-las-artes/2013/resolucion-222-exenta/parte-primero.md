@@ -1,0 +1,1 @@
+Artículo primero: Formalízase, a contar de la fecha de la presente resolución, la designación realizada por el Ministerio de Educación de don Pedro Larraín Aguirre, cédula de identidad Nº 13.832.880-5, como integrante del Consejo del Arte y la Industria Audiovisual, de conformidad a lo dispuesto en el artículo 5º letra c) de la ley Nº 19.981, sobre Fomento Audiovisual.
