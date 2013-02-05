@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico Palacio de la Moneda - Antigua "Real Casa de Moneda", el borde perimetral del edificio, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 11.610,61 mts.2 y una superficie aproximada construida de 20.559 mts.2, según se delimita por el polígono A-B-C-D-A del plano adjunto, que forma parte del presente decreto.
