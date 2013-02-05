@@ -1,0 +1,2 @@
+1.- Suprímese, a contar del día 28 de febrero de 2013, la Suboficina de Registro Civil e Identificación Hospital Félix Bulnes Cerda, ubicada dentro del territorio jurisdiccional de la Oficina Quinta Normal, en la comuna del mismo nombre, de la cual aquélla dependía.
+2.- Trasládense los Registros de la Suboficina que se suprime, previo inventario, a la Oficina de Registro Civil e Identificación de Quinta Normal, ubicada en Walker Martínez Nº 1811 de aquella comuna, encontrándose esta última con competencia para realizar todas las actuaciones y requerimientos de los usuarios.
