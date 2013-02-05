@@ -1,0 +1,2 @@
+1.- Suprimir, a contar del día 28 de febrero de 2013, la Suboficina del Registro Civil e Identificación del Hospital Ramón Barros Luco, ubicada dentro del territorio jurisdiccional de la Oficina de San Miguel, de la cual aquella dependía.
+2.- Que los registros de la suboficina que se suprime, previo inventario, se trasladaron a la Oficina del Registro Civil e Identificación de San Miguel, ubicada en Gran Avenida Nº 4610, de la citada comuna, encontrándose esta última con competencia para realizar todas las actuaciones y requerimientos de los usuarios.
