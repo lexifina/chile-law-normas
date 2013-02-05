@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON MICHAEL CASSON MÁRQUEZ AL CARGO DE SEREMI DE SALUD DE LA REGIÓN DE O'HIGGINS
+Núm. 64.- Santiago, 17 de diciembre de 2012.- Vistos: Renuncia voluntaria presentada por D. Michael Casson Márquez, al cargo de Secretario Regional Ministerial de Salud de la Región de O'Higgins, designado por decreto N°63, de fecha 14 de diciembre de 2011 ; teniendo presentes las facultades que me confiere el artículo 32 N°10 de la Constitución Política de la República de Chile; y la Ley 18.834 sobre Estatuto Administrativo, texto refundido, coordinado y sistematizado en el DFL 29/2004, Art. 147°:
+Decreto:
