@@ -1,0 +1,2 @@
+Artículo único.- Fíjase la tasa del impuesto territorial establecida en el artículo 7º de la ley Nº 17.235 , que corresponde aplicar sobre los avalúos de los bienes raíces no agrícolas, no habitacionales, con excepción de los estacionamientos y bodegas asociados a conjuntos habitacionales acogidos a la Ley Nº 19.537 sobre Copropiedad Inmobiliaria, en 1,2% sobre la base imponible.
+Esta tasa regirá durante todo el tiempo de vigencia de los nuevos avalúos.
