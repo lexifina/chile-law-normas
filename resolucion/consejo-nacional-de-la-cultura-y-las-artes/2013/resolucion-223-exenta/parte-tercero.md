@@ -1,0 +1,1 @@
+Artículo tercero: El Consejero deberá cumplir con las normas de probidad administrativa, velando por ello el Departamento de Fomento de las Artes e Industrias Creativas, en coordinación con la Secretaría del Fondo de Fomento de la Música Nacional.
