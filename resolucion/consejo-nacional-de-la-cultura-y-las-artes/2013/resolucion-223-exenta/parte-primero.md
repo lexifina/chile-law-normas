@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de doña María Ester Zamora Valenzuela al cargo de Consejera en el Consejo de Fomento de la Música Nacional, presentada mediante carta de fecha diciembre de 2012, a contar de dicha data.
