@@ -1,0 +1,1 @@
+Seis. Déjese sin efecto la resolución exenta Núm. 65, de 15 de enero de 2013, que aprueba "Instrumento de evaluación de medidas para la prevención de riesgos psicolaborales en el trabajo", de este Instituto.

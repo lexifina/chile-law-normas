@@ -1,0 +1,1 @@
+Dos. Apruébase el Anexo Núm. 1 del "Instrumento de evaluación de medidas para la prevención de riesgos psicosociales en el trabajo" denominado "Ficha de datos de la empresa", cuyo tenor es el siguiente:
