@@ -1,0 +1,15 @@
+APRUEBA PROTOCOLO PARA LA TOMA DE MUESTRA DE SÍLICE LIBRE CRISTALIZADA EN SU FRACCIÓN RESPIRABLE Y DE POLVO NO CLASIFICADO TOTAL Y FRACCIÓN RESPIRABLE, ELABORADO POR EL DEPARTAMENTO DE SALUD OCUPACIONAL
+Núm. 172 exenta.- Santiago, 25 de enero de 2013.- Vistos estos antecedentes: La providencia Núm. 1, de 2 de enero de 2013, de la Dirección de este Instituto; el memorándum Núm. 630, de 27 de diciembre de 2012, del Departamento Salud Ocupacional; el "Protocolo para la toma de muestra de sílice libre cristalizada en su fracción respirable y de polvo no clasificado total y fracción respirable", elaborada por el Departamento Salud Ocupacional, y
+Considerando:
+Primero: Que la metodología presentada en este protocolo para la toma de muestra de sílice libre cristalizada en fracción respirable y de polvo no clasificado total y en fracción respirable, se encuentra desarrollada de acuerdo a metodologías normalizadas internacionalmente para efectuar muestreos en ambientes laborales.
+Segundo: Que el decreto supremo Núm. 594, de 1999, del Ministerio de Salud , que aprueba el Reglamento sobre condiciones sanitarias y ambientales básicas en los lugares de trabajo, establece en su artículo 66º los límites permisibles ponderados (LPP) para los diferentes tipos de sílice libre cristalizada en fracción respirable y de polvo no clasificado total y fracción respirable:
+Observaciones:
+(1) El Límite Permisible Ponderado puede ser superado momentáneamente,
+pero en ningún caso superar cinco veces el valor del límite (exceso
+máximo permitido).
+(2) Límite para jornadas de 48 horas semanales y hasta una altura
+geográfica de 1.000 metros sobre el nivel del mar.
+(3) Fracción Respirable.
+Tercero: Que, con el objeto de establecer una metodología estandarizada para la toma de muestra de sílice libre cristalizada en fracción respirable y de polvo no clasificado total y fracción respirable, que permita conocer las concentraciones ambientales y personales presentes en los lugares de trabajo donde están presentes estas sustancias, el Departamento Salud Ocupacional de este Instituto, ha elaborado el presente protocolo, y
+Teniendo presente: Lo dispuesto en la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado; en la ley Núm. 19.880, que establece Bases de los procedimientos administrativos que rigen los actos de los Órganos de la Administración del Estado; en los artículos 60 y 61 letra a) del decreto con fuerza de ley Núm. 1, de 2005, que fija el texto refundido, coordinado y sistematizado del decreto ley Núm. 2.763, de 1979, y de las leyes Núm. 18.933 y Núm. 18.469; en el artículo 10 letra a) del decreto supremo Núm. 1.222, de 1996, de la misma Secretaría de Estado, que aprueba el Reglamento del Instituto de Salud Pública de Chile; en el artículo 117, del decreto supremo Núm. 594, de 15 de septiembre de 1999, del Ministerio de Salud; en el decreto supremo Núm. 122, de 28 de diciembre de 2010, del Ministerio de Salud; así como lo establecido en la resolución Núm. 1.600, de 2008, de la Contraloría General de la República, dicto la siguiente
+Resolución:
