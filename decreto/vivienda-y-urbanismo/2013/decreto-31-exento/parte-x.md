@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2012 y siguientes, en la Región del Biobío para la adquisición de los lotes ubicados en la comuna de Sta. María de Los Ángeles para la ejecución del proyecto "Mejoramiento Accesos a la ciudad de Sta. María de Los Ángeles Acceso Sur", comuna de Sta. María de Los Ángeles", conforme plano de Expropiación General "Mejoramiento Accesos a la ciudad de Sta. María de Los Ángeles Acceso Sur", de agosto de 2012, elaborado por Serviu Región del Biobío y que se singularizan a continuación:
+Superficie total aproximada inmuebles a expropiar: 3.071,16 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Biobío, si lo hubiere.
