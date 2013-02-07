@@ -1,0 +1,1 @@
+Artículo primero: Déjase sin efecto el artículo segundo del decreto exento Nº 1.347, de 13 de julio de 2009, del Ministerio de Educación , que autoriza al vehículo materia de este decreto a circular con el disco distintivo establecido en el artículo 3º del decreto ley Nº 799, de 1974.
