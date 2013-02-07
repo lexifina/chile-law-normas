@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.- Cristian Larroulet Vignau, Ministro Secretario General de la Presidencia.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Tomás Flores Jaña, Subsecretario de Economía y Empresas de Menor Tamaño.
