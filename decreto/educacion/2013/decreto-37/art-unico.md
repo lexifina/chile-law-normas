@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Palacio Baburizza", ubicado en el Cerro Alegre, Paseo Yugoeslavo Nº 176, comuna de Valparaíso, provincia y Región de Valparaíso, las líneas del borde perimetral del edificio, del borde exterior del muro de cierro y los deslindes del terreno en el que se emplaza el inmueble, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 1.417,99 mts.², según se delimita por el polígono A-B-C-D-E-F-G-H-I-J-K-L-A del plano adjunto, que forma parte del presente decreto.
