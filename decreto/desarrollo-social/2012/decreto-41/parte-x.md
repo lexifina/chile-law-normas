@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de septiembre de 2012, la renuncia voluntaria presentada por don Tomás Alberto Ochoa Capelli, RUN Nº 13.191.085-1, profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, planta de directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región de Valparaíso.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
