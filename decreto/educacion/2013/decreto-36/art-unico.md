@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Edificio del Palacio de los Tribunales de Justicia", ubicado en calle Compañía Nº 1140, entre las calles Morandé y Bandera, comuna de Santiago, provincia de Santiago, Región Metropolitana, las líneas del borde perimetral del edificio y los deslindes del terreno en el que se emplaza el inmueble, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 4.605,48 mts.², según se delimita por el polígono A-B-C-D-E-F-G-H-I-J-K-L-A, del plano adjunto, que forma parte del presente decreto.
