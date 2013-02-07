@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Correo Central", ubicado en la Plaza de Armas esquina de calle Puente, bajo la actual numeración Plaza de Armas Nº 989, comuna de Santiago, provincia de Santiago, Región Metropolitana, las líneas del borde perimetral del edificio y los deslindes del terreno en el que se emplaza, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 1.728,44 m², según se delimita por el polígono A-B-C-D-E-F-A del plano adjunto, que forma parte del presente decreto.
