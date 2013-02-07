@@ -1,0 +1,1 @@
+Desígnase a contar de esta fecha, por razones impostergables de buen servicio, a doña Daniela Tudela García, Jefa de la Unidad de Acceso a la Información, funcionaria de planta, grado 4 de la EUS como subrogante en el cargo de Jefe de la Unidad de Asesoría Jurídica.
