@@ -1,0 +1,6 @@
+AUTORIZA CIRCULACIÓN DEL VEHÍCULO QUE SEÑALA, EN LAS CONDICIONES QUE INDICA, PERTENECIENTE A LA UNIVERSIDAD DE LOS LAGOS
+Núm. 2.781 exento.- Santiago, 7 de diciembre de 2012.- Considerando:
+Que las autoridades de la Universidad de Los Lagos, desarrollan labores de alta importancia funcionaria, por lo que requieren disponer de vehículos motorizados que les permitan cumplir las funciones que les han sido encomendadas.
+Que, el cumplimiento de sus múltiples tareas exige que dichas autoridades, en el ejercicio de las funciones inherentes a su cargo, que normalmente exceden la jornada diaria semanal de trabajo, cuenten en forma permanente con un vehículo motorizado, permitiéndoles un desempeño eficiente y seguro.
+Visto: Lo dispuesto en el DL 799, de 1974, DFL Nº 12-2.345, de 1979, del Ministerio del Interior; artículo 14 de la ley Nº 18.267; decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; circular Nº 26, de Ministerio del Interior y Hacienda, de 15 de abril de 2003; oficio Ord. Nº D-18.667, de Jefe de División Jurídica Ministerio del Interior, de 29 de diciembre de 2008; ley Nº20.502; oficio Nº220, de 12 de octubre de 2012, del Sr. Rector de la Universidad de Los Lagos; resolución Nº1.600, de 2008, de la Contraloría General de la República y en los artículos 32 Nº 6 y 35 de la Constitución Política de la República.
+Decreto:
