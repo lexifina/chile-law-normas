@@ -1,0 +1,2 @@
+Artículo único: Autorízase la extracción desde el territorio nacional por un plazo máximo de cuatro meses, de la obra de Roberto Matta, denominada: "El día es un atentado", perteneciente a la colección del Museo Nacional de Bellas Artes, para su envío al Museo Cantini de Marsella en Francia, donde será exhibida en la exposición "Matta, le surréalisme et l' Historie", que se desarrollará entre los días 15 de febrero y 20 de mayo de 2013, en dicho museo.
+La obra cuya salida se autoriza se individualiza como a continuación se indica:
