@@ -1,0 +1,3 @@
+Artículo segundo. Calificación de fuente emisora. La Superintendencia del Medio Ambiente, de oficio o a solicitud del interesado, evaluará si los establecimientos califican como fuente emisora de residuos industriales líquidos.
+Para estos efectos, todo establecimiento que genere residuos industriales líquidos deberá presentar a la Superintendencia del Medio Ambiente, en la forma que ésta indique y con anterioridad al inicio de sus descargas, una caracterización de cada una de ellas.
+Los establecimientos que sean calificados como fuente emisora de residuos industriales líquidos no podrán dar inicio a sus descargas sin contar con un Programa de Monitoreo.

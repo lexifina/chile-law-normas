@@ -1,0 +1,1 @@
+Artículo primero: En el caso de las fuentes existentes, esto es, aquellas que hayan sido calificadas como fuente emisora por la autoridad competente con anterioridad a la entrada en funcionamiento de la Superintendencia del Medio Ambiente, y que cuente con un Programa de Monitoreo vigente, deberán cumplir las condiciones de monitoreo y análisis establecidos en ella.
