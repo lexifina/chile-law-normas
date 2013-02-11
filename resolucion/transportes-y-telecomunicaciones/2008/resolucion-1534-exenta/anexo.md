@@ -48,3 +48,13 @@ de Peñaflor, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
+1405 Fono Emergencia La recepción de llamadas
+Zapallar atendidas por personal
+del Servicio de Atención
+de Seguridad y Emergencia
+Ciudadana de la
+Municipalidad de
+Zapallar, respecto de
+situaciones de emergencia
+que ocurran en dicha
+comuna.
