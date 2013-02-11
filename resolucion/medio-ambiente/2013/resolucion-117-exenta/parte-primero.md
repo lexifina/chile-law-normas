@@ -1,0 +1,1 @@
+Artículo primero. Destinatarios. Los establecimientos que descarguen residuos industriales líquidos a aguas marinas, continentales superficiales o aguas subterráneas, o al estero Carén, como resultado de su proceso, actividad o servicio, deberán someter su actuar estrictamente a lo establecido en la presente Instrucción.
