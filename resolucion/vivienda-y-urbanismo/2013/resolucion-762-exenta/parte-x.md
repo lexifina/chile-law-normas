@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento grado 5° EUR, Departamento de Operaciones Habitacionales dependiente del Servicio de Vivienda y Urbanización Región de la Araucanía, con desempeño en la ciudad de Temuco, cuya convocatoria se publicó en el Diario Oficial del 15 de noviembre de 2012.
