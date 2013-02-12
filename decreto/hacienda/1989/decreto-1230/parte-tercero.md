@@ -539,12 +539,9 @@ operaciones aduaneras.
 4.Aeropuerto Permanente Paso de personas
 Internacional y todo tipo de
 El Tepual operaciones aduaneras.
-5.Paso Pérez Rosales Permanente Paso de personas y
-41º04'S operaciones de
-71º49'W admisión y salida
-temporal de
-mercancías por
-turistas.
+5. Aeródromo Permanente Paso de personas
+Balmaceda y todo tipo de
+operaciones aduaneras
 6.Paso Vuriloche Temporal Paso de personas y
 41º13'S operaciones de admisión
 71º51'W y salida temporal de
@@ -643,9 +640,9 @@ Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto Chacabuco Permanente Paso de personas y
 todo tipo de opera-
 ciones aduaneras.
-2. Puerto Cisnes Ocasional Paso de personas y
-todo tipo de opera-
-ciones aduaneras.
+2. Puerto Cisnes Permanente Paso de personas
+y todo tipo de
+operaciones aduaneras
 P. SUJETOS A LA JURISDICCION DE LA ADUANA DE PUNTA ARENAS:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Paso Río Permanente Paso de personas y
