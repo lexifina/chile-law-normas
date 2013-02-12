@@ -1,0 +1,6 @@
+FIJA ORDEN DE SUBROGACIÓN DEL SECRETARIO REGIONAL MINISTERIAL DE LA REGIÓN DEL LIBERTADOR BERNARDO O'HIGGINS
+Núm. 191 exento.- Santiago, 7 de febrero de 2013.- Vistos: Lo dispuesto en los artículos 32 Nº 8 y 35 de la Constitución Política de la República de Chile; la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto exento Nº 906, de 2010, del Ministerio de Economía, Fomento y Turismo; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que mediante ordinario Nº 119, de 2013, el Intendente y Presidente del Gobierno Regional del Libertador Bernardo O'Higgins ha solicitado la fijación del orden de subrogación del Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Libertador Bernardo O'Higgins.
+Que, por razones de buen servicio, es necesario fijar el orden de subrogación del cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región del Libertador Bernardo O'Higgins, en caso de ausencia o impedimento de éste.
+Decreto:
