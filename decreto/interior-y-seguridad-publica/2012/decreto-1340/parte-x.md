@@ -1,0 +1,4 @@
+1.- Nómbrase a contar del 20 de noviembre de 2012, como Gobernador Provincial titular de Choapa grado 3° EUR, en el Escalafón del Servicio de Gobierno Interior, a don Rodolfo Daniel Zúñiga Salinas (11.631.793-1) quien, por razones impostergables de buen servicio debió asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- El Gobernador percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19° de la Ley N° 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3.- Los antecedentes personales del Sr. Rodolfo Daniel Zúñiga Salinas se encuentran registrados en la Contraloría General de la República.
+4.- Impútese el gasto correspondiente al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
