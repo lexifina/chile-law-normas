@@ -1,0 +1,2 @@
+1° Acéptase la renuncia de don Carlos Patricio Llancaqueo Mellado, cédula de identidad N° 9.454.819-5, al cargo de consejero del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena.
+2° Desígnase, en su reemplazo, a don Marcelo Huenchuñir Gómez, cédula de identidad N° 10.969.056-2, en calidad de consejero del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena, en conformidad a lo dispuesto en la letra c) del artículo 41 de la ley N° 19.253, a contar del 25 de junio de 2012.
