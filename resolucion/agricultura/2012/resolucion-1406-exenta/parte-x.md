@@ -2,4 +2,5 @@
 .
 2.- Califíquense las áreas ya declaradas bajo cuarentena por el Servicio, en los siguientes niveles de riesgo de acuerdo a su ubicación geográfica, dentro de los cuadrantes identificados en el numeral 1 de la presente resolución:
 .
+Las nuevas áreas declaradas bajo cuarentena de Sirex noctilio serán preliminar y automáticamente calificadas por el Servicio con riesgo medio, hasta que sean calificadas según el resultado de las evaluaciones de prevalencia de la plaga y de los niveles de control biológico.
 3.- Aplíquense, a los productos forestales procedentes de los rodales ubicados en las áreas bajo cuarentena de Sirex noctilio, las regulaciones cuarentenarias y medidas fitosanitarias señaladas en la resolución Nº 2.758 de 2009 y sus modificaciones, de acuerdo a su ubicación en relación al cuadrante y la calificación de riesgo del mismo, indicado en el numeral 2 de la presente resolución.
