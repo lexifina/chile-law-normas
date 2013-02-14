@@ -1,0 +1,2 @@
+Modifica resolución Nº 1.406, de 2012 , que establece calificación de riesgo de dispersión de la avispa de madera del pino Sirex noctilio en áreas bajo cuarentena, en el sentido de agregar como segundo inciso, a continuación de la tabla del numeral 2, lo siguiente:
+"Las nuevas áreas declaradas bajo cuarentena de Sirex noctilio serán preliminar y automáticamente calificadas por el Servicio con riesgo medio, hasta que sean calificadas según el resultado de las evaluaciones de prevalencia de la plaga y de los niveles de control biológico".
