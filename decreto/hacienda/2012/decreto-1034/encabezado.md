@@ -1,0 +1,4 @@
+NOMBRA CONSEJERO DEL CONSEJO SUPERIOR DE LA HÍPICA NACIONAL, A DON JORGE CARDEMIL DE RURANGE
+Núm. 1.034.- Santiago, 10 de agosto de 2012.- Vistos: Lo dispuesto en el artículo 32 N° 10, de la Constitución Política de la República; lo dispuesto en el decreto supremo de Hacienda N° 1.588, de 1943, que creó el Consejo Superior de la Hípica Nacional; el decreto supremo de Hacienda N° 954, de 2010; la resolución N° 1.600, de la Contraloría General de la República, de 2008, y
+Considerando: Que, como consecuencia de la expiración del plazo de dos años de duración del nombramiento de don Jorge Cardemil de Rurange, en el cargo de Consejero del Consejo Superior de la Hípica Nacional, de representación del Presidente de la República, efectuado por el decreto supremo de Hacienda N° 954, de 25 de agosto de 2010 , es necesario proceder a una nueva designación en dicho cargo, dicto el siguiente,
+Decreto:
