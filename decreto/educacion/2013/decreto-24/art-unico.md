@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico del Edificio "Club de Septiembre", ubicado en calle Catedral N° 1183, de la comuna de Santiago, provincia de Santiago, Región Metropolitana, las líneas del borde perimetral del edificio y los deslindes del terreno en que se emplaza, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 1.853,16 mts2, según se delimita por el polígono A-B-C-D-E-F-G-A del plano adjunto, que forma parte del presente decreto.
