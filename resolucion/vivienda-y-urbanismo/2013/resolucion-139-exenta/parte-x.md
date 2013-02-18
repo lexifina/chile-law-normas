@@ -1,0 +1,1 @@
+Determina la siguiente agrupación de Comunas para aplicación del Subsidio Diferenciado a la Localización, en la Región del Biobío, a que se refiere el Art. 5 del DS 49 (V. y U.) de 2011 , del Programa Fondo Solidario de Elección de Vivienda:
