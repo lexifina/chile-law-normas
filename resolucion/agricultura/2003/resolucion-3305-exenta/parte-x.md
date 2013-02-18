@@ -5,7 +5,7 @@ Actinidia deliciosa
 Citrus spp. El envío proviene de áreas
 reconocidas oficialmente como
 libres de Xanthomonas
-axonopodis pv citri, o, el
+axonopodis pv. citri, o el
 envío ha sido sometido a un
 tratamiento de agua caliente a
 52 °C como mínimo por 10
@@ -13,9 +13,16 @@ minutos, seguido de una
 inmersión en solución de
 hipoclorito de sodio (200 ppm)
 por 2 minutos, con un pH de
-6.0 a 7.5. Posteriormente
-deben ser lavadas en agua y
-secadas
+6.0 a 7.5. Las semillas
+posteriormente deben ser lavadas
+en agua y secadas.
+El envío proviene de áreas
+reconocidas oficialmente como
+libres de Candidatus Liberibacter
+africanus, Candidatus
+Liberibacter americanus,
+Candidatus Liberibacter
+asiaticus, y Xylella fastidiosa.
 Corylus avellana La partida se encuentra libre
 de Curculio occidentalis (Col.
 Curculionidae).
@@ -169,7 +176,7 @@ cada caso) en el momento
 de Raspberry ringspot virus,
 Tomato black ring virus y
 Peach rosette mosaic virus.
-2. Se aceptará como declaración adicional alternativa, que la partida proviene de un área o país libre de una plaga.
+2. Se aceptará como declaración adicional alternativa, que "La(s) plaga(s)(especificar plaga(s)) no está(n) presente(s) en (indicar país de origen)".
 3. Se considerará como tratamiento cuarentenario para el control de las plagas mencionadas, lo siguiente:
 Producto Fitosanitario: Fosfina según el siguiente esquema :
 Dosis Tiempo de exposición Temperatura
