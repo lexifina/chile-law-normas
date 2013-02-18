@@ -5,7 +5,13 @@ Actinidia deliciosa
 Citrus spp El envío proviene de áreas
 reconocidas oficialmente como
 libres de Xanthomonas
-axonopodis pv citri, o,
+axonopodis pv. citri, y
+Candidatus Liberibacter
+asiaticus, indicando el
+Estado/Condado de procedencia
+de las semillas en el
+Certificado Fitosanitario.
+O
 El envío ha sido sometido a un
 tratamiento de agua caliente a
 52 °C como mínimo por 10
@@ -13,9 +19,10 @@ minutos, seguido de una
 inmersión en solución de
 hipoclorito de sodio (200 ppm)
 por 2 minutos, con un pH de
-6.0 a 7.5. Posteriormente
-deben ser lavadas en agua y
-secadas
+6.0 a 7.5. Las semillas
+posteriormente deben ser
+lavadas en agua y
+secadas.
 Corylus avellana La partida se encuentra libre
 de Curculio occidentalis (Col.
 Curculionidae).
