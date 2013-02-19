@@ -3,8 +3,9 @@ i) El envío se encuentra libre de Tetranychus
 mcdanieli, Tetranychus pacificus
 (Ac.Tetranychidae); Argyrotaenia citrana y
 Platynota stultana (Lep. Tortricidae);
-Homalodisca
-coagulata, Erythroneura spp. (Hem. Cicadellidae).
+Homalodisca coagulata, Erythroneura spp.
+(Hem. Cicadellidae), Planococcus ficus
+(Hem. Pseudococcidae)
 ii) El envío ha sido sometido a un tratamiento
 fitosanitario para el control de Drosophila
 suzukii (Dip.: Drosophilidae), indicando
