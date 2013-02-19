@@ -1,0 +1,1 @@
+Artículo segundo: Dispóngase el destino de los bienes de la entidad gremial ya individualizada, en lo que para efectos de sucesión legal señala expresamente el artículo 5º transitorio de la ley Nº 19.253.
