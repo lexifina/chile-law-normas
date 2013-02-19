@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase a don Carlos Francisco Charme Fuentes (RUT: 13.335.399-2), actual Jefe de División, grado 3º de la EUS, como Subsecretario de Prevención del Delito subrogante, en caso de ausencia o impedimento del titular, a contar del 18 de febrero de 2013.
