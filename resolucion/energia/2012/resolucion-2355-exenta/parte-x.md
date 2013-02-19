@@ -1,0 +1,5 @@
+1º Apruébase el Protocolo de Análisis y/o Ensayos que se indica en la Tabla I, para ser utilizado por los Organismos de Certificación y Laboratorios de Ensayos, en la certificación y ensayos de los productos de combustibles en cuestión, que anula y reemplaza al Protocolo de Análisis y/o Ensayos PC Nº 101, de fecha 08/01/2007, oficializado mediante la resolución exenta Nº 74, de fecha 16/01/2007 , de la Superintendencia de Electricidad y Combustibles.
+.
+2º El protocolo individualizado en la Tabla precedente y sus respectivos ensayos entrarán en vigencia de acuerdo a los períodos y fechas indicados en la Tabla II de la presente resolución, cuyos textos íntegros se encuentran en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio web www.sec.cl.
+.
+No obstante lo anterior, los fabricantes e importadores interesados en utilizar este protocolo, antes de su entrada en vigencia, podrán hacerlo cuando existan Organismos de Certificación y Laboratorios de Ensayos autorizados para tal efecto.
