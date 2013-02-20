@@ -1,0 +1,3 @@
+PROGRAMA DEL FONDO ÚNICO DE PRESTACIONES FAMILIARES Y SUBSIDIOS DE CESANTÍA, PARA EL EJERCICIO DEL AÑO 2013
+Núm. 124 exento.- Santiago, 27 de diciembre de 2012.- Vistos: Lo dispuesto en los artículos 21 y 23 del DFL Nº 150, de 1981, del Ministerio del Trabajo y Previsión Social ; el artículo 1º de la ley N° 18.418; el artículo 16 de la ley Nº 19.429; el artículo 2º de la ley Nº 20.614; la ley Nº 20.545; la ley Nº 20.641 de Presupuestos del Sector Público para el año 2013; el DS Nº19 de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 1.600 de 30 de octubre de 2008, y lo informado por la Superintendencia de Seguridad Social.
+Decreto:
