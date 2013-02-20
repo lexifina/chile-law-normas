@@ -1,0 +1,2 @@
+Modifíquese el artículo 29 de la Ordenanza sobre Cobro de Derechos Municipales por Permisos, Concesiones y Servicios que presta la Ilustre Municipalidad de Vallenar, modificando los valores de las letras a, b y c respectivamente de este artículo por los siguientes:
+Compleméntese el artículo 41 de la Ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios que presta la Ilustre Municipalidad de Vallenar, incorporando el cobro de los siguientes derechos:
