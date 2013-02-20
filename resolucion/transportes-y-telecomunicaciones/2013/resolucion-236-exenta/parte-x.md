@@ -1,0 +1,1 @@
+Se anuncia que, de acuerdo a lo informado mediante oficio Ord. N° 112, de 29 de enero de 2013, del Subsecretario de Energía, a contar del 1 de septiembre de 2013 existirá disponibilidad de diesel de 15 ppm de azufre máximo, en el territorio continental de la V Región y en las Regiones II a X, incluida la Región XIV.
