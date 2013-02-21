@@ -1,0 +1,18 @@
+FIJA PRECIOS DE NUDO PROMEDIO EN EL SISTEMA INTERCONECTADO CENTRAL Y SISTEMA INTERCONECTADO DEL NORTE GRANDE, CON MOTIVO DE LAS FIJACIONES DE PRECIOS SEÑALADAS EN EL ARTÍCULO 158º DE LA LEY GENERAL DE SERVICIOS ELÉCTRICOS
+Núm. 1.- Santiago, 17 de enero de 2013.- Vistos:
+1. Lo dispuesto en el artículo 35 de la Constitución Política de la República;
+2. Lo dispuesto en la ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al DL Nº 2.224, de 1978 y a otros cuerpos legales;
+3. Lo dispuesto en el decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de Energía Eléctrica, en adelante e indistintamente la "Ley", especialmente lo establecido en sus artículos 157º, 158º, 161º, 171º y 172º;
+4. Lo establecido en el decreto supremo Nº 320, de 10 de septiembre de 2008 , modificado mediante decreto supremo Nº 160, de 9 de junio de 2009, ambos del Ministerio de Economía, Fomento y Reconstrucción, que Fija las tarifas de subtransmisión y sus fórmulas de indexación;
+5. Lo dispuesto en el decreto supremo Nº 385, de 11 de noviembre de 2008, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "Decreto 385", que Fija fórmulas tarifarias aplicables a los suministros sujetos a precios regulados que se señalan, efectuados por las empresas concesionarias de distribución que indica;
+6. Lo dispuesto en el decreto supremo Nº 79, de 12 de marzo de 2009, del Ministerio de Economía, Fomento y Reconstrucción, en adelante "Decreto 79";
+7. Lo dispuesto en el decreto supremo Nº 107, de 30 de octubre de 2012, del Ministerio de Energía, en adelante "Decreto 107", que fija Precios de Nudo para Suministros de Electricidad;
+8. Lo informado por la Comisión Nacional de Energía, en adelante e indistintamente la "Comisión", en su oficio CNE Of. Ord. Nº 450, de fecha 26 de noviembre de 2012; y
+9. Lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que de conformidad a lo establecido en el artículo 158º de la ley, corresponde fijar por decreto del Ministerio de Energía los precios promedio que las concesionarias de servicio público de distribución, en adelante e indistintamente las "concesionarias", deben traspasar a sus clientes regulados;
+2. Que dicho decreto debe ser dictado con motivo de las fijaciones de precios señaladas en el artículo 171º de la ley, con ocasión de la entrada en vigencia de algún contrato de suministro licitado conforme al artículo 131º y siguientes de la ley, o cuando se indexe algún precio contenido en un contrato de suministro vigente, según lo dispuesto en los artículos 161º y 172º de la ley;
+3. Que con fecha 30 de octubre de 2012, el Ministerio de Energía dictó el decreto Nº 107 que fija los Precios de Nudo de Corto Plazo de acuerdo a lo establecido en el artículo 171º de la ley;
+4. Que de conformidad a lo establecido en el inciso tercero del artículo 157º de la ley, las reliquidaciones entre empresas concesionarias deberán ser calculadas por la Dirección de Peajes, en adelante e indistintamente "DP", del respectivo Centro de Despacho Económico de Carga, en adelante "CDEC"; y
+5. Que la Comisión, según lo dispuesto en el artículo 158º de la ley, remitió al Ministerio de Energía, mediante oficio CNE Of. Ord. Nº 450, de fecha 26 de noviembre de 2012, el Informe Técnico que contiene el cálculo de los nuevos precios de nudo promedio para cada empresa concesionaria de distribución, según lo establecido en el artículo 157º de la ley.
+Decreto:
