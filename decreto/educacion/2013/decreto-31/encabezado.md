@@ -1,5 +1,5 @@
 MODIFICA DECRETO Nº 80, DE 1983, EN EL SENTIDO DE AMPLIAR MONUMENTO HISTÓRICO "ACUEDUCTO DE AMOLANAS", UBICADO EN LA COMUNA DE TIERRA AMARILLA, PROVINCIA DE COPIAPÓ, REGIÓN DE ATACAMA
-Núm. 41.- Santiago, 18 de enero de 2013.- Considerando:
+Núm. 31.- Santiago, 18 de enero de 2013.- Considerando:
 Que, el Consejo de Monumentos Nacionales recibió la solicitud del Gobierno Regional de Atacama, para ampliar el monumento histórico "Acueducto de Amolanas" declarado como tal mediante el decreto supremo Nº 80, de 1983, de esta Secretaría de Estado, ubicado en la comuna de Tierra Amarilla, provincia de Copiapó, Región de Atacama;
 Que, el citado decreto protegió como monumento nacional en la categoría de monumento histórico los 13 arcos y 80 metros de longitud, es decir, el cuerpo construido del acueducto, notable por los materiales usados, piedra y argamasa de cal y arena;
 Que, en atención a lo anterior, a la valoración del acueducto, de su entorno y a la necesidad de contar con garantías para el correcto manejo del monumento en el futuro, en caso de ser traspasado su propiedad por el Fisco a la Asociación de Canalistas, se hace necesaria la ampliación del mismo;
