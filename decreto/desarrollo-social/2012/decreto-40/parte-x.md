@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 26 de octubre de 2012, la renuncia voluntaria presentada por don José Manuel Aguirre Tocornal, RUN Nº 13.434.741-4, Profesional, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región de Magallanes y la Antártica Chilena.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
