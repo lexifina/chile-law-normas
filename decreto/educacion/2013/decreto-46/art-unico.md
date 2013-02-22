@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al "Deportivo y Cine Bellavista - Tomé", ubicado en Avenida Los Cerezos Nº 240, comuna de Tomé, provincia de Concepción, Región del Biobío.
+El área protegida tiene una superficie aproximada de 1.575,05 mts² y una superficie construida de aproximadamente 1.365 mts², como se grafica en el polígono con las letras A-B-C-D-E-F-G-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
