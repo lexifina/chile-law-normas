@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Edificio del Cuerpo de Bomberos de Santiago", ubicado en calles Puente N° 551 y Nº 599 y Santo Domingo N° 984 y Nº 998, de la comuna de Santiago, provincia de Santiago, Región Metropolitana, las líneas del borde perimetral del edificio y los deslindes del terreno en el que se emplaza el inmueble, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 2.968,35 mts.2, según se delimita por el polígono A-B-C-D-E-F-G-H-I-A del plano adjunto, que forma parte del presente decreto.
