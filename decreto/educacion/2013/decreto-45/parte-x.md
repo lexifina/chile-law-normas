@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al Teatro Galia, ubicado en calle Prat N°139, de la comuna de Lanco, provincia de Valdivia, Región de Los Ríos.
+El área protegida tiene una superficie aproximada de 635,51 m2, como se grafica en el polígono con las letras A-B-C-D-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
