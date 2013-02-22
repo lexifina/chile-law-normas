@@ -37,6 +37,14 @@ Año : 2005
 Color : Plateado
 Conductor : Juan Carlos Campos
 Placa Patente : YZ-6259
+Tipo : Station Wagon.
+Marca : Hyundai.
+Modelo : New Tucson GL 2.0.
+Nº motor : G4KDCU790636.
+Nº chassis : KMHJT81BADU541591.
+Año : 2013.
+Color : Plateado.
+Placa patente : FHGX-74.
 3) Jefe de División de Administración y Finanzas
 Tipo : Camioneta
 Marca : Nissan
@@ -198,4 +206,4 @@ Año : 2005
 Color : Rojo
 Conductor : Carlos Paredes
 Placa Patente : ZD-9474
-2º.- Deróguese, a partir de la fecha de este acto, el decreto Nº 231, de fecha 6 de agosto del año 2009 , y todo acto administrativo que regule este tema y que sea anterior a la fecha de este decreto.
+2º.- Deróguese, a partir de la fecha de este acto, el decreto Nº 231, de fecha 6 de agosto del año 2009, y todo acto administrativo que regule este tema y que sea anterior a la fecha de este decreto.
