@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Edificio Comercial Edwards", ubicado en calle Estado esquina Merced, actualmente bajo la numeración de Paseo Estado N° 387, de Santiago, provincia de Santiago, Región Metropolitana, las líneas del borde perimetral del edificio y los deslindes del terreno en el que se emplaza, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 354,22 mts.2, según se delimita por el polígono A-B-C-D-E-F-G-H-A del plano adjunto, que forma parte del presente decreto.
