@@ -1,7 +1,7 @@
 1. Unidad objeto del programa
 Para efectos de la presente resolución, se entenderá por Unidad Mínima de Postulación, en adelante "UMP", al conjunto de propietarios de departamentos de blocks/naves ubicados en alguna de las zonas prioritarias establecidas por las resoluciones exentas citadas en los Vistos 3, 4, 5 y 6 precedentes y que comparten vías de evacuación (pasillos y escaleras).
 2. Llamado
-Llámese a postulación al Programa de Recuperación de Condominios Sociales: Segunda Oportunidad, a las UMP, desde el 25 de enero y hasta el 22 de febrero de 2013, ambos días inclusive.
+Llámese a postulación al Programa de Recuperación de Condominios Sociales: Segunda Oportunidad, a las UMP, desde el 25 de enero y hasta el 1 de marzo de 2013., ambos días inclusive.
 3. Condiciones de postulación
 Podrán participar del presente llamado los UMP que acrediten, como mínimo, el 95% de acuerdo de sus propietarios.
 Excepcionalmente, se aceptarán postulaciones que no reúnan el porcentaje mínimo de postulación, siempre que cuenten con la adhesión de al menos el 85% de los propietarios. En este caso, la postulación se entenderá condicionada, esto es, sólo será considerada en la medida que, atendidas las postulaciones que cumplen con el porcentaje mínimo de adhesión, existiere disponibilidad presupuestaria para su atención.
@@ -16,9 +16,9 @@ c) Escritura Pública de Adhesión al Programa y Mandato, según formato que ser
 d) Certificado de avalúo fiscal de cada uno de los departamentos de la UMP; y
 e) Comprobante que acredite que las cuentas de servicios domiciliarios de cada uno de los departamentos de la UMP no mantienen deuda vigente, como por ejemplo la boleta cancelada correspondiente al último mes.
 5. Procedimiento de postulación
-Los antecedentes de postulación deberán ser ingresados por el Delegado del Block/Nave en la oficina de partes del Serviu respectivo hasta las 12:00 hrs. del día 22 de febrero.
-Una vez ingresados, el Serviu dispondrá hasta el 8 de marzo de 2013 para evaluar los antecedentes de postulación y verificar el cumplimiento de los requisitos del Programa. Durante ese plazo el Serviu podrá, en un sólo acto y mediante documento suscrito por su Director, realizar observaciones al Delegado del Block/Nave, quien dispondrá hasta el 15 de marzo de 2013 para subsanar dichas observaciones y reingresar los documentos que sean necesarios.
-El resultado de la evaluación será informado por el Serviu a más tardar el 29 de marzo de 2013.
+Los antecedentes de postulación deberán ser ingresados por el Delegado del Block/Nave en la oficina de partes del Serviu respectivo hasta las 12:00 hrs. del día 1 de marzo.
+Una vez ingresados, el Serviu dispondrá hasta el 15 de marzo de 2013 para evaluar los antecedentes de postulación y verificar el cumplimiento de los requisitos del Programa. Durante ese plazo, el Serviu podrá, en un solo acto y mediante documento suscrito por su Director, realizar observaciones al Delegado del Block/Nave, quien dispondrá hasta el 22 de marzo de 2013 para subsanar dichas observaciones y reingresar los documentos que sean necesarios.
+El resultado de la evaluación será informado por el Serviu a más tardar el 5 de abril de 2013.
 6. Criterios de evaluación
 El criterio de selección corresponderá a la cantidad de propietarios residentes que adhirieron a Programa a través de la suscripción de la Adhesión correspondiente, en relación al número total de departamentos de la UMP, de acuerdo a la siguiente fórmula:
 Si los recursos permitieren atender las postulaciones condicionadas, el orden de prelación para su atención será posterior al de la UMP que cumplan con el requisito señalado en el párrafo primero del resuelvo 3.
