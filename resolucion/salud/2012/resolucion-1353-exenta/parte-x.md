@@ -25,4 +25,9 @@
 .
 .
 .
+.
+.
+.
+.
+.
 3º.- Derógase la resolución exenta Nº 10 de 2012 de la Subsecretaría de Redes Asistenciales del Ministerio de Salud y sus modificaciones.
