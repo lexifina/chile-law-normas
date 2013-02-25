@@ -43,7 +43,7 @@ Artículo primero: Asígnanse a doña Pamela Dinamarca Palma, cédula nacional d
 42) Firmar las resoluciones que fijan turnos y descansos complementarios para compensar trabajos extraordinarios.
 43) Firmar las resoluciones que ordenan descuento en las remuneraciones por tiempo efectivamente no trabajado.
 44) Firmar el informe sobre capacitación trimestral, sobre dotación de personal y horas extraordinarias dirigido al Ministerio de Hacienda y a la Contraloría General de la República.
-45) Suscribir las transcripciones de las copias de los actos administrativos dictados por esta Secretaría de Estado.
+45) ELIMINADO.
 46) Suscribir refrendaciones de aquellos actos administrativos que impliquen gasto para el presupuesto de la Subsecretaría.
 47) Firmar las resoluciones que aprueben contrataciones de bienes y servicios cuyos montos sean inferiores a 3 UTM (tres unidades tributarias mensuales).
 48) Efectuar, notificar y firmar el primer y segundo Informe de Desempeño y la Precalificación de los funcionarios asignados al Departamento Administrativo de la Subsecretaría de Economía y Empresas de Menor Tamaño.
