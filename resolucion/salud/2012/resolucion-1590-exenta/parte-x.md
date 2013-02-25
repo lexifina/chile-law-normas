@@ -1,0 +1,4 @@
+1. Deléguese en el Sub Director Administrativo del Servicio de Salud Atacama, o en quien lo subrogue, la facultad de autorizar el otorgamiento de ayuda económica para la realización de exámenes médicos, la compra de medicamentos destinados al tratamiento de la patología que padecen los beneficiarios, u otro beneficio de este tipo establecido en la ley, respecto de las personas beneficiadas con el Programa de Reparación y Atención Integral en Salud-PRAIS.
+2. Agréguese al pie de la firma del Sub Director Administrativo del Servicio de Salud Atacama la frase "Por Delegación de Facultades de la Directora del Servicio de Salud Atacama", cuando actúe en virtud de esta delegación.
+3. Publíquese el presente acto administrativo en el Diario Oficial, debiendo regir esta resolución desde la fecha de su dictación.
+4. La Directora del Servicio de Salud Atacama podrá reasumir la función delegada en cualquier momento, previa revocación del presente acto administrativo.
