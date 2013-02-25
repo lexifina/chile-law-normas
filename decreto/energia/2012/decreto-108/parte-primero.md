@@ -1,0 +1,1 @@
+Primero: Fíjanse a Elecnor S.A., los Derechos de Explotación y Ejecución de la Obra Nueva "Nueva Línea 2x500 Charrúa-Ancoa: Tendido del primer circuito", del plan de expansión del Sistema de Transmisión Troncal del SIC, establecido mediante decreto exento Nº 115, y fíjense las condiciones y términos para su ejecución y explotación.
