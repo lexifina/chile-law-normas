@@ -1,0 +1,2 @@
+1.- Desígnese a don José Pablo Ferdinand Velásquez, funcionario a contrata de este Ministerio, como Director Subrogante de la División de Organizaciones Sociales, exclusivamente para el período comprendido entre los días 4 y 8 de febrero de 2013, ambos inclusive, y a doña Ximena Andrea Mardones Taladriz, funcionaria de planta de esta Secretaría de Estado, como Directora Subrogante de la Secretaría de Comunicaciones, únicamente por el período comprendido entre los días 4 y 15 de febrero de 2013, ambos inclusive.
+2.- Manténgase vigente el decreto exento Nº302, de 2012 .
