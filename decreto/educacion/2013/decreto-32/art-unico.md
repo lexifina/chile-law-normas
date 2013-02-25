@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Inmueble del Museo Nacional Benjamín Vicuña Mackenna", ubicado en Avenida Vicuña Mackenna Nº 94, comuna de Providencia, provincia de Santiago, Región Metropolitana, las líneas del borde perimetral del edificio, del borde exterior del muro de cierro y los deslindes del terreno en el que se emplaza el inmueble, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 968,34 mts.², según se delimita por el polígono A-B-C-D-E-F-G-A del plano adjunto, que forma parte del presente decreto.
