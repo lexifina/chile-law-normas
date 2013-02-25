@@ -1,0 +1,1 @@
+Acéptase, a contar del día 5 de diciembre de 2012, la renuncia voluntaria presentada por don Diego Roberto Ramírez Romero, RUT 11.527.950-5, Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, funcionario de planta, grado 5 de la EUS.
