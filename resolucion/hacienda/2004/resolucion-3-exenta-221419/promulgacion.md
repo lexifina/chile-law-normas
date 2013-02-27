@@ -1,1 +1,0 @@
-- Juan Francisco Sánchez Sturmer, Director (S).
