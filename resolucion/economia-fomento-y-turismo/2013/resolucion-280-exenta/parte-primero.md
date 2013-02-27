@@ -1,0 +1,1 @@
+Artículo primero: Apruébanse las guías de evaluación, que se adjuntan a la presente resolución y se entienden formar parte de ella, que fijan el procedimiento de acreditación de prestadores de servicios de certificación de firma electrónica avanzada, firma móvil, biometría, sello de tiempo y de inspección anual de prestadores de certificación.
