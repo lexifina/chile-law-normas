@@ -1,0 +1,3 @@
+1.- Prohíbase la circulación de vehículos de carga de más de tres (3) ejes y sus combinaciones en calle Diego Portales, en el tramo comprendido desde la Ruta K-620 hasta la intersección de la caletera poniente de Ruta 5 con calle Diego Portales; calle Balmaceda, en el tramo desde la Ruta K-620 a Diego Portales, ambas de la comuna de Maule. La prohibición se aplicará tratándose de unidades que se encuentren circulando con y sin carga.
+2.- La Municipalidad de Maule y la Dirección Regional de Vialidad, cada una en el ámbito de sus competencias, deberán instalar y mantener la señalización de tránsito que corresponda.
+3.- El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, inspectores municipales y fiscales.
