@@ -1,0 +1,1 @@
+Artículo segundo. Excepcionalidad. En caso que no pueda cumplirse y/o verificarse alguno de los criterios señalados, la Superintendencia del Medio Ambiente podrá igualmente calificar, de forma excepcional, la respectiva estación de monitoreo como de representatividad poblacional, mediante resolución fundada.
