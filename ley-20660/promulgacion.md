@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el N° 1° del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
+Santiago, 1 de febrero de 2013.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.
+Transcribo para su conocimiento ley Nº 20.660/2013.- Saluda atentamente a Ud., Jorge Díaz Anaiz, Subsecretario de Salud Pública.
