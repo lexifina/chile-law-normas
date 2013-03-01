@@ -11,7 +11,7 @@ h. Pudrición húmeda: Los tejidos presentan necrosis de aspecto blando u acuoso
 i. Pudrición seca: Los tejidos presentan necrosis de aspecto deshidratado o seco.
 j. Semilla de papa: Se entiende como tubérculo de papas utilizado para plantación.
 k. Semilla corriente de papa: Es la que sin ser certificada cumple con los requisitos que establece el reglamento y normas pertinentes.
-3. Sólo se podrá producir, envasar y etiquetar semilla corriente de papa en las regiones donde se ha declarado área libre de plagas cuarentenarias de la papa y se cuente con análisis nematológico negativo a Ditylenchus destructor, Globodera pallida y Globodera rostochiensis.
+3.- Sólo se podrá producir, envasar y etiquetar semilla corriente de papa en las regiones donde se ha declarado área libre de plagas cuarentenarias de la papa.
 4. Los productores de semilla corriente de papa deberán inscribirse en el registro establecido por el Servicio para regular el área libre de plagas cuarentenarias de la papa.
 Los productores interesados deberán declarar domicilio comercial, en una de las regiones que constituyan el área libre de plagas cuarentenarias de la papa.
 5. Los productores inscritos en el registro de productores de semilla corriente de papa, deberán presentar anualmente la solicitud de inscripción de sus semilleros en la oficina SAG correspondiente a la ubicación del predio donde se establezcan estos semilleros. Los productores, además, deberán cumplir con la inscripción dispuesta en la resolución que regula el área libre de plagas cuarentenarias de la papa.
@@ -60,4 +60,4 @@ Tolerancia Máxima en Tubérculos
 . Virosis en plantas mayor a un 15%: hasta inicio de floración y siempre que el productor demuestre un adecuado control preventivo de vectores.
 . Pureza varietal inferior a 95%: hasta inicio de floración.
 13. El comercio de las semillas corrientes de papa estará sometido a los controles, fiscalizaciones y sanciones que corresponda de acuerdo a lo previsto en el decreto ley N° 1.764, de 1977, el decreto ley 3.557, de 1980, sobre Protección Agrícola y lo dispuesto en la ley N° 18.755.
-14. Deróguese la resolución N° 3.919, de 1997 , que establece requisitos para la comercialización de semillas corrientes de papa.
+14. Deróguese la resolución N° 3.919, de 1997, que establece requisitos para la comercialización de semillas corrientes de papa.
