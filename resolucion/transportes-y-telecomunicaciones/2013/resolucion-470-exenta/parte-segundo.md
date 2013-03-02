@@ -1,0 +1,1 @@
+Segundo: Delégase en el Jefe de la División Política Regulatoria y Estudios, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los oficios dirigidos a empresas, entidades o personas naturales solicitando información técnica, contable y financiera respecto de los procesos de fijación tarifaria.

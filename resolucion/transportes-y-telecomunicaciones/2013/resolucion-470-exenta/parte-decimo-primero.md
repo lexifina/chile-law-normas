@@ -1,0 +1,6 @@
+Décimo primero: Delégase en el Jefe de la División Jurídica, la facultad de suscribir bajo la fórmula "Por orden del Subsecretario de Telecomunicaciones", los documentos relativos a las materias que a continuación se señalan:
+1. Oficios requiriendo la representación judicial de la Subsecretaría al Consejo de Defensa del Estado, al tenor de lo dispuesto en el artículo 3º del decreto con fuerza de ley Nº 1 de 1993, del Ministerio de Hacienda, que fijó el texto refundido, coordinado y sistematizado de la Ley Orgánica del Consejo de Defensa del Estado.
+2. Oficios de reingreso y retiro de actos administrativos y demás documentos de la Contraloría General de la República, en aquellos casos que tenga interés esta Subsecretaría.
+3. Oficios de respuesta a los requerimientos de los Tribunales Ordinarios y Especiales del Poder Judicial y Fiscalía del Ministerio Público relativos a información asociada a numeración telefónica.
+4. Resoluciones que resuelvan en definitiva, los reclamos que se formulen por, entre o en contra de las concesionarias y los ISP, y particulares que no tengan la calidad de usuarios, en virtud de lo dispuesto en el Título III del Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones.
+5. Resoluciones de mero trámite y los oficios que procedan en el marco del procedimiento citado en el numeral anterior.

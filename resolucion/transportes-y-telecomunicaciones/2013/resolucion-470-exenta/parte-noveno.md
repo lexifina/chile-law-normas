@@ -1,0 +1,1 @@
+Noveno: Delégase en el Jefe del Departamento de Planificación y Análisis, la facultad de efectuar la liquidación de las multas ordenadas por el Ministerio de Transportes y Telecomunicaciones dentro del proceso de cargos a que se refiere el artículo 36 A de la ley Nº 18.168.
