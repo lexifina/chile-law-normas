@@ -1,6 +1,6 @@
 # Decreto 2272 EXENTO de 2007, Ministerio de Educación: APRUEBA PROCEDIMIENTOS PARA EL RECONOCIMIENTO DE ESTUDIOS DE ENSEÑANZA BÁSICA Y ENSEÑANZA MEDIA HUMANÍSTICO-CIENTÍFICA Y TÉCNICO-PROFESIONAL Y DE MODALIDAD EDUCACIÓN DE ADULTOS Y DE EDUCACIÓN ESPECIAL
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=267943&idVersion=2012-04-14>
-- Date: 2012-04-14 (LeyChile (BCN), versión «Intermedio» vigente desde el 14 de abril de 2012 (2012-04-14))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=267943&idVersion=2013-03-02>
+- Date: 2013-03-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de marzo de 2013 (2013-03-02))
 - Text layer: html
 - Units: 39
