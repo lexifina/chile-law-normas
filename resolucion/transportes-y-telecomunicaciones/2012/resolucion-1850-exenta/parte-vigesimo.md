@@ -1,1 +1,0 @@
-Vigésimo: La presente resolución entrará en vigencia el décimo día hábil desde su total tramitación, quedando sin efecto, a contar de la misma fecha, la resolución exenta Nº 4.484, de 2010 , de esta Subsecretaría, y cualquier otro acto de delegación de facultades que se contraponga al presente acto.
