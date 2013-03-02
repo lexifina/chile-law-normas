@@ -1,0 +1,1 @@
+Por resolución exenta N° 482, de 19 de febrero de 2013, de esta Subsecretaría, autorízase a PESCA CHILE S.A. para ampliar actividades pesqueras extractivas con la nave fábrica "Cabo de Hornos", en el área marítima comprendida entre los paralelos 44º30' LS y 57ºLS, por fuera de las líneas de base recta, con arrastre, el recurso hidrobiológico Pejerrata o Granadero.
