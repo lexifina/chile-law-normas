@@ -1,0 +1,1 @@
+Por resolución exenta N° 483, de 19 de febrero de 2013, de esta Subsecretaría, autorízase a PESCA CHILE S.A. para ampliar actividades pesqueras extractivas con la nave "Diego Ramírez", en el área marítima comprendida entre los paralelos 44º30' y 47º LS, por fuera de las líneas de base recta, con arrastre, sobre el siguiente recurso hidrobiológico: Cabrilla común.
