@@ -1,0 +1,3 @@
+ESTABLECE NUEVO ORDEN DE SUBROGANCIA DEL CARGO DE DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO ORIENTE
+Núm. 32 exento.- Santiago, 22 de febrero de 2013.- Vistos: Ordinario N°655 de fecha 7 de febrero de 2013, del Director (S) Servicio de Salud Metropolitano Oriente; lo dispuesto en el artículo 81° de la Ley N° 18.834; lo establecido en el artículo 9° del DS N° 140, de 2004, del Ministerio de Salud; lo señalado en el N° 22 del artículo 1° del DS N° 19, de 2001, del Ministerio Secretaría de la Presidencia de la República y teniendo presente las facultades que me confieren los artículos 24° y 32° Nos 8, 12 y 35 de la Constitución Política de la República de Chile.
+Decreto:
