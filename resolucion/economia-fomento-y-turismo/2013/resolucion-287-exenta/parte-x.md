@@ -1,0 +1,1 @@
+Por resolución exenta Nº 287, de 1 de febrero de 2013, de esta Subsecretaría, autorízase a PESQUERA ENFEMAR LTDA. para ampliar actividades pesqueras extractivas con la nave "Emperatriz III", en el área marítima correspondiente a la V Región, por fuera del área de reserva artesanal, con arrastre, el siguiente recurso hidrobiológico: Vinciguerria.
