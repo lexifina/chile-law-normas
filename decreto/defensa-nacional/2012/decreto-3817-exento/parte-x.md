@@ -1,0 +1,17 @@
+I. Reemplázase la cartografía y datum en el DS (M) Nº 208, de 21 de junio de 2005 , que modificó el DS (M) Nº 371 de 1993 , que fijó las áreas apropiadas para el ejercicio de la acuicultura en la X Región de Los Lagos y sus modificaciones contenidas en los DS (M) Nº 221 de 1996, DS (M) Nº 507 de 2002, DS (M) Nº 79 de 2004, DS (M) Nº 334 de 2004, DS (M) Nº 348 de 2004, DS (M) Nº 501 de 2005, DS (M) Nº 72 de 2006, DS (M) Nº 296 de 2006, DS (M) Nº 162 de 2007, DS (M) Nº 306 de 2007, DS (M) Nº 133 de 2009, todos del Ministerio de Defensa Nacional y traspásense dichas áreas al nuevo plano geográfico de referencia X-01-SSP, escala 1:20.000, referido al datum WGS-84, editado por la Subsecretaría de Pesca, revisado y aprobado por el Servicio Hidrográfico y Oceanográfico de la Armada de Chile, que forman parte integrante del presente decreto, de la siguiente forma:
+A. EN EL "ÁREA MAULLÍN" Y "ÁREA ACCESO RÍO MAULLÍN"
+a.1. Traspásense los sectores "Banco de las Nutrias", "Caleta Godoy a Punta Quillagua", "Noreste Banco Elisa" y "Ribera Este Río Cariquilda", referidos en la Carta SHOA Nº 7210, escala 1:50.000, 5ª edición 1993, datum SAD-69 al Plano X-01-SSP, en datum WGS-84.
+a.2. Traspásese el sector "Ríos Quenuir, Maullín y Cariquilda" referidos en la Carta SHOA Nº 7211, escala 1:20.000, 1ª edición 1987, datum SAD-69 al Plano X-01-SSP, en datum WGS-84.
+a.3. Reemplácense los sectores "Banco de las Nutrias", "Caleta Godoy a Punta Quillagua", "Noreste Banco Elisa", "Ribera Este Río Cariquilda" (todos de carta SHOA Nº 7210) y sector "Ríos Quenuir, Maullín y Cariquilda" (carta SHOA Nº 7211), por lo siguiente:
+Sector: Punta Quillahua, Caleta Godoy, Ríos Quenuir, Maullín y Cariquilda
+Plano X-01-SSP, escala 1:20.000, datum WGS-84
+a.4. En sector "Banco de las Nutrias", el traspaso al Plano X-01-SSP fue ejecutado sólo hasta el límite de restitución. La porción noreste de este sector pasa a denominarse "Saco Río Cululir", que permanece vigente y referido a la Carta SHOA 7210, 5ª edición de 1993, datum SAD-69, delimitada por las siguientes coordenadas referenciales:
+Carta SHOA 7210, 5ª edición de 1993 datum SAD-69
+a.5. En sector "Río Quenuir, Maullín y Cariquilda", el traspaso al Plano X-01-SSP fue ejecutado sólo hasta el límite de restitución. La porción noroeste de este sector, pasa a denominarse "Norte Río Las Lajas", que permanece vigente y referido hasta el límite norte de la Carta SHOA 7211, 1ª edición de 1997, datum SAD-69.
+B. EN EL "ÁREA ACCESO RÍO MAULLÍN" Y "ÁREA CANAL CHACAO"
+b.1. Traspásese el sector "Desembocadura Río San Pedro Nolasco" referido en la Carta SHOA Nº 7211, escala 1:20.000, 1a edición 1987, datum SAD-69 al Plano X-01-SSP, en datum WGS-84.
+b.2. Traspásense los sectores "Saco Río San Pedro Nolasco" y "Saco Río Cariquilda", referidos en la Carta SHOA Nº 7210, escala 1:50.000, 6ª edición 2002, datum WGS-84 al Plano X-01-SSP, en datum WGS-84.
+b.3. Reemplácense los sectores "Desembocadura Río San Pedro Nolasco", "Río San Pedro Nolasco" y "Saco Río Cariquilda", por lo siguiente:
+Sector: Acceso y saco Río San Pedro Nolasco
+Plano X-01-SSP, escala 1:20.000, datum WGS-84
+II. La cartografía de referencia utilizada en la fijación de las Áreas Apropiadas para el Ejercicio de la Acuicultura en la X Región de Los Lagos, establecida en el DS (M) Nº 208 de 2005, del Ministerio de Defensa Nacional, permanece vigente en todas aquellas áreas y sectores que no se traspasaron al Plano X-01-SSP, de la Subsecretaría de Pesca.
