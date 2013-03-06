@@ -1,0 +1,1 @@
+Artículo tercero: En lo no modificado por la presente resolución permanece vigente lo dispuesto en la resolución exenta N° 529, de 2009, modificada por la resolución exenta N° 2.558, de 2009, ambas de este Servicio.
