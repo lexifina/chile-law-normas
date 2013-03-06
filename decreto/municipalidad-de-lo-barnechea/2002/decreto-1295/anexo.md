@@ -324,7 +324,7 @@ L 14 Camino del Cielo
 Ejecución nudo con Vía Intermedia (Valle del
 Monasterio).
 TITULO III VIALIDAD
-ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás carac terísticas, se señalan en los siguientes cuadros.
+ARTICULO 11º La Vialidad Estructurante Metropolitana y la Red Vial Local del área urbana, reguladas en el presente Plan, están constituidas por el conjunto de vías expresas, troncales, colectoras y otras que se grafican en el Plano PRC-LB 2 y cuya identificación, ancho entre líneas oficiales y demás características, se señalan en los siguientes cuadros.
 ARTICULO 12º Todas las vías públicas existentes en la comuna se reconocen como bienes nacionales de uso público destinados a vialidad.
 Estas vías mantienen sus anchos existentes entre líneas oficiales, salvo aquellos casos en que expresamente se dispongan modificaciones como ensanches, ya sea en el Plano Regulador, en los loteos y en las subdivisiones incorporadas a éstos.
 Igualmente, en el Plano de Vialidad del Plan Regulador Comunal quedan expresadas las vías nuevas, cuyas características se establecen en los cuadros de vialidad de la presente Ordenanza.
@@ -906,7 +906,8 @@ RESTRICCIONES, CONDICIONES Y NOTAS
 (N2) En la aplicación de las densidades, las fracciones resultantes en la cantidad de viviendas, subirán al entero superior si son iguales o mayor a 0.5.
 (N3) Se prohíbe la localización de Equipamiento y
 Actividades Productivas en calles y pasajes cerrados y/o
-abiertos de ancho entre líneas oficiales inferior a 15 mts. y calzada menor a 7 mts. (N4) Los equipamientos que se desempeñen en uno o más locales diferentes deberán formar parte de un conjunto unitario de a lo menos 1.500 m² construidos.
+abiertos de ancho entre líneas oficiales inferior a 15 mts. y calzada menor a 7 mts.
+(N4) ELIMINADA.
 (N5) En la zona D, al oriente de la calle San José de la Sierra la rasante será de 46º y el distanciamiento de 20 metros, medidos desde el eje del deslinde con la Zona C2. (N6) Para el destino "Oficinas en general", se podrán utilizar las condiciones de edificación correspondientes
 al Uso Residencial.
 (N7) ELIMINADA.
@@ -1068,7 +1069,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 800 m2 800 m2
+Superficie de Subdivisión
+Predial Mínima 800 m2 800 m2
 Frente Predial mínimo 16 mts 16 mts
 Antejardín mínimo 5 mts 5 mts
 Coeficiente de ocupación
@@ -1159,7 +1161,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 800 m2 800 m2
+Superficie de Subdivisión
+Predial Mínima 800 m2 800 m2
 Frente Predial mínimo 20 mts 20 mts
 Antejardín mínimo 5 mts 5 mts
 Coeficiente de ocupación
@@ -1202,7 +1205,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 350 m2 350 m2
+Superficie de Subdivisión
+Predial Mínima 350 m2 350 m2
 Frente Predial mínimo 15 mts. 15 mts.
 Antejardín mínimo 5 mts. 5 mts.
 Coeficiente de ocupación
@@ -1251,7 +1255,7 @@ Bomberos
 Deportes Centros deportivos Piscinas
 Gimnasios
 Esparcimiento Casino
-Comercio (N4) Centros Comerciales
+Comercio Centros Comerciales
 Supermercados
 Locales comerciales
 Grandes tiendas
@@ -1273,7 +1277,7 @@ Hoteles
 Bares
 Fuentes de Soda
 Salón de té
-Servicios (N4) Municipios
+Servicios Municipios
 Juzgados
 Correos
 Telégrafos
@@ -1299,7 +1303,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 2.000 m2 2.000 m2
+Superficie de Subdivisión
+Predial Mínima 2.000 m2 2.000 m2
 Frente Predial mínimo 35 mts 35 mts
 Antejardín mínimo 7 mts 7 mts
 Coeficiente de ocupación
@@ -1321,17 +1326,17 @@ distanciamiento (N5) O. Gral de O. Gral de
 U. y C. U. y C.
 Adosamientos O. Gral de O. Gral de
 U. y C. U. y C.
-1. Aquellos terrenos que no cumplan con la superficie predial mínima de 2.000 m² y frente predial mínimo por no poder crecer al estar rodeados por espacios públicos (calles y/o áreas verdes), podrán acogerse al resto de las normas.
-2. Todas las calles existentes de ancho menor a 15 mts. , quedan afectadas a un ensanche hasta completar 7.5 mts. a ambos costados tomados desde el eje de la calzada.
+1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
+2. ELIMINADO.
 Zona E "Equipamiento Educacional"
-Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a continuación, los q ue se grafican en el plano MPRC-LB-16.
-EQUIPAMIENTO DE EDUCACIÓN
+Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
+EQUIPAMIENTO DE EDUCACI ÓN
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1 Equipamiento:
 Nota: Se permitirán todas aquellas actividades complementarias al destino educacional.
 b.) Usos Prohibidos
-Todos aquellos que no estén expr esamente permitidos.
+Tod os aquellos que no estén expresamente permitidos.
 CONDICIONES DE EDIFICACIÓN
 ZONA F "LA ERMITA DE SAN ANTONIO"
 CONDICIONES DE USO DE SUELO
@@ -1392,7 +1397,8 @@ b.) Usos Prohibidos
 Los no indicados expresamente. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 60 m2 800 m2 Frente predial mínimo No 15 mts. Antejardín mínimo No No Coeficiente de ocupación de suelo 0,6 0,7
+Superficie de Subdivisión
+Predial Mínima 60 m2 800 m2 Frente predial mínimo No 15 mts. Antejardín mínimo No No Coeficiente de ocupación de suelo 0,6 0,7
 Coeficiente de
 constructibilidad 1,5 0,8
 Sistema de
@@ -1454,7 +1460,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de las Aguas Servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 4.000 m2 4.000 m2
+Superficie de Subdivisión
+Predial Mínima 4.000 m2 4.000 m2
 Frente predial mínimo 30 mts 30 mts
 Antejardín mínimo 15 mts 15 mts
 Coeficiente de
@@ -1481,7 +1488,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de Aguas Servidas
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO Residencial
-Superficie predial mínima 2.000 m2
+Superficie de Subdivisión
+Predial Mínima 2.000 m2
 Frente Predial mínimo 20 mts
 Antejardín mínimo 5 mts
 Coeficiente de ocupación de
@@ -1498,7 +1506,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO Residencial
-Superficie predial mínima 4.000 m²
+Superficie de Subdivisión
+Predial Mínima 4.000 m²
 Frente Predial mínimo 30 mts
 Antejardín mínimo 15 mts
 Coeficiente de ocupación
@@ -1515,7 +1524,8 @@ a.) Usos Permitidos y Restringidos
 a.1) Residencial:
 CONDICIONES DE SUBDIVISIÓN Y EDIFICACION
 Clase Actividad
-Superficie Predial Mínima 900 m2
+Superficie de Subdivisión
+Predial Mínima 900 m2
 Frente Predial Mínimo 18 mts
 Un 15% del loteo
 puede tener frente
@@ -1532,38 +1542,9 @@ Rasante y Distanciamiento 70° y 3 mts con/sin
 vano en 1° y 2°
 pisos.
 Adosamiento O. Gral. de U. y C.
-a.1.1) Condiciones de excepción
-En el área denominada "La Dehesa Antigua", cuyos límite generales (excluida la zona M,N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, en tanto no se apruebe un Seccional de Renovación Urbana, se podrá:
-a.1.1.1) Autorizar subdivisiones de 480 m2 con uso residencial exclusivo y una vivienda por predio, bajo las siguientes condiciones:
-CONDICIONES DE SUBDIVISION Y EDIFICACION
-USO DE SUELO Residencial
-Superficie Predial Mínima 480 m2
-Frente Predial Mínimo 15 mts
-Antejardín Mínimo 5 mts
-Coeficiente de Ocupación de
-Suelo Máx. 0,4
-Coeficiente Constructibilidad
-Máxima 0,6
-Sistema de Agrupamiento Aislada
-Altura Máxima 10.50 mts (2 pisos)
-Densidad bruta máxima 92 h/h
-Rasante y Distanciamiento O. Gral. de U. y C.
-Adosamiento O. Gral. de U. y C.
-a.1.1.2) Edificar una altura máxima de 4 pisos (14 mts.) en sitios, existentes o fusionados, de superficie mínima 2.500 mts y con uso residencial exclusivo, bajo las siguientes condiciones:
-CONDICIONES DE SUBDIVISION Y EDIFICACION
-USO DE SUELO Residencial
-Superficie Predial Mínima 2.500 m2
-Frente Predial Mínimo 12 mts
-Antejardín Mínimo 5 mts
-Coeficiente de Ocupación de
-Suelo Máx. 0,25
-Coeficiente Constructibilidad
-Máxima 1,0
-Sistema de Agrupamiento Aislada
-Altura Máxima 14 mts (4 pisos)
-Densidad bruta máxima 304 h/h
-Rasante y Distanciamiento 60° y 6 mts
-Adosamiento No
+a.1.1) Condiciones de excepción - Sub-Zona J1 "La Dehesa Antigua"
+En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
+CONDICIONES DE EDIFICACIÓN
 a.2) Equipamiento:
 a.2.1) Equipamiento menor.
 Se aceptará equipamiento menor en todo loteo de superficie total igual o mayor a 20 hás., con la condición que forme parte de la planificación del loteo desde el momento en que se aprueba la urbanización, dentro de los siguientes tipos:
@@ -1584,7 +1565,8 @@ El uso de equipamiento quedará escrito, en cada sitio asignado, en el plano de 
 Estos equipamientos deberán distanciarse de las viviendas mediante una calle (pública o privada) o un área verde.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO EQUIPAMIENTO
-Superficie Predial Mínima 900 m2
+Superficie de Subdivisión
+Predial Mínima 900 m2
 Frente Predial Mínimo 18 mts
 Antejardín Mínimo 5 mts
 Coeficiente de Ocupación de
@@ -1612,7 +1594,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO Residencial
-Superficie predial mínima 4.000 m2
+Superficie de Subdivisión
+Predial Mínima 4.000 m2
 Frente predial mínimo 30 mts
 Antejardín mínimo 15 mts
 Coeficiente de ocupación
@@ -1629,10 +1612,10 @@ CONDICIONES DE USO DE SUELO
 a.) Usos permitidos y restringidos
 a.1) Residencial
 a.2) Equipamiento:
-El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
+El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, segú n los tramos que a continuación se indican:
 i) Camino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
 .
-ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo J osé Alcalde Délano - Valle La Unión:
+ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
 .
 La Zona L "Circunvalación Vial" se encuentra graficada en el plano MPRC-LB-18.
 a.3) Áreas verdes
@@ -1644,18 +1627,18 @@ a.6) Espacio Público
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISIÓN
-La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un determinad o predio.
+La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un deter minado predio.
 .
-CONDICIONES DE ED IFICACIÓN
+CONDICIONES DE EDIFICACIÓN
 .
 Sub-zona L1 "Densificación Circunvalación Vial"
 Corresponde al subsector residencial exclusivo dentro de la Circunvalación Vial, graficado en el Plano MPRC-LB-18.
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
 a.1) Residencial
-CONDICIONES DE SUB DIVISIÓN
+CONDICIONES D E SUBDIVISIÓN
 .
-CONDICIONES DE ED IFICACIÓN
+CONDICIONES DE EDIFICACIÓN
 .
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíbe el uso de suelo equipamiento.
@@ -1697,8 +1680,8 @@ Bomberos
 Deportes Centros deportivos
 Piscinas
 Gimnasios
-Esparcimiento (N4) Juegos electrónicos
-Comercio (N4) Centros Comerciales
+Esparcimiento Juegos electrónicos
+Comercio Centros Comerciales
 Supermercados
 Grandes Tiendas
 Locales de venta de combustibles
@@ -1709,7 +1692,7 @@ Hosterías
 Hoteles
 Fuentes de soda
 Salón de té
-Servicios (N4) Municipios
+Servicios Municipios
 Telégrafos
 Servicios de utilidad pública
 Oficinas en general
@@ -1728,7 +1711,8 @@ b.) Usos Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 2000 m2 2.500 m2
+Superficie de Subdivisión
+Predial Mínima 2000 m2 2.500 m2
 Frente predial mínimo 40 mts 40 mts
 Antejardín mínimo 7 mts 7 mts
 Coeficiente de ocupación
@@ -1745,6 +1729,7 @@ distanciamiento O.G. de
 U. y C. 60º y 10 mts
 Adosamientos O.G. de O.G. de
 U. y C. U. y C.
+1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
 Todo loteo , subdivisión, urbanización y/o edificación
 en general que enfrente Avda. La Dehesa deberá relacionarse con ésta mediante solución vial respetando la continuidad de la circulación peatonal.
 ZONA N "INTERES CULTURAL"
@@ -1781,7 +1766,8 @@ b.) Usos Prohibidos
 Los no indicados expresamente. En forma explícita se prohíben las plantas de tratamiento de aguas servidas
 CONDICIONES DE SUBDIVISION Y EDIFICACION
 USO DE SUELO RESIDENCIAL EQUIPAMIENTO
-Superficie predial mínima 2.500 m2 2.500 m2
+Superficie de Subdivisión
+Predial Mínima 2.500 m2 2.500 m2
 Frente predial mínimo 40 mts 40 mts
 Antejardín mínimo 5 mts 5 mts
 Coeficiente de ocupación
