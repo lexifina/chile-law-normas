@@ -1,1 +1,0 @@
-Por resolución exenta Nº 1.546, de 3 de julio de 2003, de esta Subsecretaría, rectifícase el numeral 1º de la resolución Nº 2.575 de 1999, de esta Subsecretaría, que autorizó a PESQUERA EL GOLFO S.A. para desarrollar actividades pesqueras con la nave "Mack", en orden a señalar que la capacidad de bodega de la nave es 980,00 m3, y no la que allí aparece.
