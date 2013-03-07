@@ -1,0 +1,1 @@
+Suspender, como medida provisional, de conformidad con lo dispuesto en el artículo 32º de la Ley Nº 19.880, el Proceso Tarifario de la concesionaria VTR Wireless S.A. correspondiente al Período 2014-2019, hasta que se resuelvan las controversias sometidas a peritaje por las restantes concesionarias sujetas a fijación tarifaria para el mismo período.
