@@ -1,0 +1,2 @@
+Artículo único.- Incorpórese en el punto 4 del Título III de la resolución exenta Nº 95, de 2001 , citada en la letra c) de los Vistos, el siguiente inciso segundo:
+"Solo en casos debidamente justificados la Subsecretaría podrá autorizar el empleo de más de 20 canales a una permisionaria de servicio limitado de telecomunicaciones, en la medida que haya disponibilidad de canales en la zona geográfica involucrada y se cumpla con los referidos criterios de carga.".
