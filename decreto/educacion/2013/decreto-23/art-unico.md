@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 14 de noviembre de 2012, por el período legal de tres (3) años, la designación de don Eugenio Cienfuegos Brunet, RUT N° 1.821.490-3, como representante del Instituto de Conmemoración Histórica de Chile ante el Consejo de Monumentos Nacionales.
