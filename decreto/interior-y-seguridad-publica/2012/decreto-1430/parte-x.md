@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 6 de diciembre de 2012, como Gobernadora Provincial titular de Tocopilla, grado 3° EUR, en el Escalafón del Servicio de Gobierno Interior, a doña Giovanna Francesca Rossi Bizjak (RUT 8.290.267-8) quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. Además, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19° de la ley N° 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales de la Sra. Giovanna Francesca Rossi Bizjak se encuentran registrados en la Contraloría General de la República.
+4. Impútese el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
