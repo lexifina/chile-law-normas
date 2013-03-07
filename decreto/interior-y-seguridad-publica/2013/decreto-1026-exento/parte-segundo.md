@@ -1,0 +1,1 @@
+Artículo segundo: Durante los días señalados se izará el Pabellón Nacional a media asta en las sedes del Gobierno, en las oficinas y reparticiones públicas y en las Unidades de las Fuerzas Armadas y de Orden y Seguridad Pública, y se suspenderán los actos y ceremonias de Gobierno que revistan el carácter de festejo, lo que no incluye aquellos que tengan naturaleza conmemorativa.
