@@ -1,0 +1,1 @@
+Artículo tercero: Archívese copia del presente acto administrativo, conjuntamente con el decreto supremo Nº 335, de 2010, modificado por decreto supremo Nº 325, de 2011, ambos del Ministerio de Educación.
