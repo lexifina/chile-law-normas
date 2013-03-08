@@ -1,6 +1,0 @@
-APRUEBA REGLAMENTO PARA LA APLICACION DE LA LEY Nº 19.657, SOBRE CONCESIONES DE EXPLORACION Y EXPLOTACION DE ENERGIA GEOTERMICA
-Núm. 32.- Santiago, 22 de abril de 2004.- Vistos: Lo dispuesto en la ley Nº 19.657, de fecha 7 de enero de 2000; el D.F.L. Nº 302, de 1960, del Ministerio de Hacienda; lo dispuesto en el DFL Nº1/ley 19.653, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; las normas contenidas en el artículo 32 Nº 8 de la Constitución Política de la República;
-Considerando: Que, para la aplicación de la ley Nº 19.657, sobre Concesiones de Exploración y Explotación de Energía Geotérmica, se hace indispensable la reglamentación de sus disposiciones, de manera tal, de facilitar los procedimientos y la obtención de una concesión de energía geotérmica, así como hacer eficiente la gestión del Ministerio, como órgano llamado a aplicar, controlar, fiscalizar, supervisar y cumplir con las disposiciones de la ley;
-Teniendo presente: La potestad entregada al Presidente de la República en el numeral octavo del artículo 32 de la Constitución Política de la República;
-Decreto:
-Apruébase el siguiente Reglamento para la aplicación de la ley Nº 19.657, sobre Concesiones de Exploración y Explotación de Energía Geotérmica.
