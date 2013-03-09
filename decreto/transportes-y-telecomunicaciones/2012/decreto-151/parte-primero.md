@@ -1,0 +1,1 @@
+Artículo primero: Renuévase la designación de don Jaime Binder Rosas, cédula de identidad N° 7.807.873-1, abogado, en el cargo de Secretario General de la Junta de Aeronáutica Civil, que corresponde al primer nivel jerárquico, grado 2° de la planta de dicho servicio, a contar del 1 de diciembre de 2012.
