@@ -1,0 +1,1 @@
+Artículo cuarto: Establécese que, por razones de buen servicio, don Jaime Binder Rosas deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
