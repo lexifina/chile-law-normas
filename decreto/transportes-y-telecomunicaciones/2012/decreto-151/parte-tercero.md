@@ -1,0 +1,1 @@
+Artículo tercero: Déjase constancia que esta designación corresponde a la primera renovación del nombramiento que contiene el decreto supremo N° 130, de 24 de noviembre de 2009, del Ministerio de Transportes y Telecomunicaciones.
