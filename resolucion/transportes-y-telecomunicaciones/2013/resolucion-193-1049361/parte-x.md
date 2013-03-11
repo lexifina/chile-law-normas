@@ -1,0 +1,3 @@
+1. Prohíbase la circulación buses, vehículos de carga de más de 3.500 kg y sus combinaciones por el camino Rol M 810 en el tramo comprendido entre el camino Rol M 50 (Cruce El Corte - Los Pequenes) y la intersección del camino Rol M 804 con calle Arturo Prat, de la comuna de Pelluhue. La prohibición se aplicará tratándose de unidades que se encuentren circulando con y sin carga.
+2. La Municipalidad de Pelluhue y la Dirección Regional de Vialidad, cada una en el ámbito de sus competencias, deberán instalar y mantener la señalización de tránsito que corresponda.
+3. El cumplimiento de la presente resolución deberá ser fiscalizado por Carabineros de Chile, Inspectores Municipales y Fiscales.
