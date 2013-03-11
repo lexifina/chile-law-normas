@@ -1,6 +1,9 @@
-1.- Modifíquese el decreto exento Nº 879, de 14 de octubre de 2010 , que establece la subrogancia para la Subsecretaría de Bienes Nacionales, para el caso de ausencia o impedimento, quedando en el siguiente orden:
-. En primer lugar, don Afonso Domeyko Letelier (10.675.751-8), Jefe de la División Jurídica, grado 3º EUR.
-. En segundo lugar, doña Maritza Urzúa Rodríguez (8.456.784-1), Jefa de la División Administrativa, grado 3º EUR.
-. En tercer lugar, don Nicolás Musalem Herrera (15.381.836-3), Jefe de la División de Planificación y Presupuesto, grado 3º EUR.
+1.- Modifíquese el decreto exento Nº 879, de 14 de octubre de 2010, que establece la subrogancia para la Subsecretaría de Bienes Nacionales, para el caso de ausencia o impedimento, quedando en el siguiente orden:
+. En primer lugar, Alfonso Domeyko Letelier (RUN 10.675.751-8) Jefe de la División Jurídica, Grado 3º EUR.
+. En segundo lugar, por doña Maritza Urzúa Rodríguez (RUN 8.456.784-1) Jefa de la División Administrativa, Grado 3º EUR.
+. En tercer lugar, por don Nicolás Musalem Herrera (RUN 15.381.836-3) Jefe de la División de Planificación y Presupuesto, Grado 3º EUR.
+. En cuarto lugar, por don Juan Gabriel Fernández García-Huidobro (RUN 13.435.200-8) Jefe de la División de Bienes Nacionales, Grado 3º EUR.
+. En quinto lugar, por don Mario Candia Falcón (RUN 15.341.810-1) Jefe de la División de Constitución Propiedad Raíz, Grado 3º EUR.
+. En sexto lugar, por doña Marcela Quezada Vio (RUN 7.579.952-7) Jefe de la División de Catastro, Grado 3º EUR.
 2.- Se deja expresa constancia que por razones de buen servicio, este orden de subrogancia regirá a contar de la fecha del presente decreto.
 3.- El presente decreto pasará a ser parte del que modifica, para todos los efectos legales.
