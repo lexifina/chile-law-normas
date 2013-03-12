@@ -1,2 +1,1 @@
-Artículo 14º.- Para conceder un préstamo el Consejo Administrativo deberá considerar especialmente la posibilidad de recuperación de los dineros prestados.
-Además, será requisito indispensable la constitución de la garantía de dos codeudores solidarios, afiliados a Bienestar y su solvencia será calificada por el Consejo Administrativo.
+Artículo 14º.- Se implementará un sistema de repactación de deudas provenientes de préstamos, con la aplicación de un interés fijado por el Consejo Administrativo del Bienestar, que en todo caso, no podrá superar el máximo convencional definido en la ley N° 18.010.
