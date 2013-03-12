@@ -8,5 +8,5 @@ d) Con un aporte mensual de parte de sus afiliados pasivos de hasta un 2% de sus
 En ningún caso el afiliado pasivo cotizará menos de un 1% de su pensión.
 e) Con los intereses de los préstamos que otorga Bienestar a sus afiliados;
 f) Con las bonificaciones o porcentajes provenientes de los convenios que se celebran con terceros para el otorgamiento de beneficios a los afiliados;
-g) Con las sumas provenientes de herencias, legados, donaciones y erogaciones voluntarias en su favor, y
+g) Con los excedentes que produzcan los servicios dependientes en su gestión, los que deberán ocuparse en mejorar el servicio administrado y en ayudar a financiar el Bienestar para el cumplimiento de los fines que le son propios.
 h) Los demás bienes y recursos que el Bienestar obtenga a cualquier título.
