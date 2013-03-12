@@ -1,0 +1,4 @@
+MODIFICA REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR SOCIAL DEL PERSONAL DE GENDARMERÍA DE CHILE, APROBADO POR DECRETO Nº 121, DE 1996
+Núm. 26 exento.- Santiago, 18 de enero de 2013.- Vistos: Lo dispuesto en la ley Nº 11.764 de 1954, artículo 134; ley Nº 16.395 de 1966, artículo 24; ley Nº 17.538 de 1971, artículo único; en el decreto ley Nº 2.589 de 1979; en el decreto con fuerza de ley Nº 1.791 de 1979; en el decreto supremo Nº 28 de 1994, en el decreto supremo Nº 121 de 1996, ambos del Ministerio del Trabajo y Previsión Social; lo informado por la Superintendencia de Seguridad Social y la facultad que me confiere el artículo 32, Nº 6 de la Constitución Política de la República.
+Considerando: Que es necesario modificar el Reglamento Particular del Servicio de Bienestar Social del Personal de Gendarmería de Chile.
+Decreto:
