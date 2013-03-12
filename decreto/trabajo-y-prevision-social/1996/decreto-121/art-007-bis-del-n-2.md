@@ -1,0 +1,1 @@
+Artículo 7º bis.- Para resguardo de patrimonio del Servicio, la última instancia de bonificación para los afiliados será el Bienestar, esto es, se recurrirá a los respectivos sistemas de salud, a los seguros particulares existentes y demás instancias disponibles para el afiliado y, finalmente, al Bienestar.
