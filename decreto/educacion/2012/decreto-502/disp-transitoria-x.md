@@ -1,0 +1,1 @@
+Artículo transitorio.- De acuerdo a lo que dispone la letra a) del artículo primero transitorio, de la ley N° 20.630, la cantidad que los contribuyentes señalados en el artículo 1° podrán imputar como crédito durante el año tributario 2013, será de 1,76 unidades de fomento por cada hijo, según su valor al término del ejercicio.
