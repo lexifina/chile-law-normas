@@ -1,0 +1,1 @@
+Delégase al Ministro de Obras Públicas la facultad específica de aprobar las Bases Especiales Administrativas y Técnicas de Licitación para llevar a cabo el proyecto "Diseño y Construcción Puente Chacao, Región de Los Lagos", así como también las adiciones, enmiendas y modificaciones a dichas bases especiales.
