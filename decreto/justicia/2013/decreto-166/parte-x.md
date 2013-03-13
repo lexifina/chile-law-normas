@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Servicio de Bienestar del Personal de Educación y Salud de la Corporación Municipal de Renca", concedida por decreto Nº 388, de 22 de febrero de 1990, del Ministerio de Justicia .
+2.- Pasen los bienes de la entidad denominada "Servicio de Bienestar del Personal de Educación y Salud de la Corporación Municipal de Renca" a la Corporación Municipal de Renca, según lo dispuesto en el artículo 59 de sus estatutos.
+3.- Remítase copia del presente decreto a la Secretaría Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el ar-tículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
