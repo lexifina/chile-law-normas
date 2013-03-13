@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Cedpas", que podrá usar también el nombre de "Cedpas", con domicilio en la provincia de Quillota, Quinta Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de octubre de 2010 y 4 de mayo de 2012, otorgadas ante el Notario Público de Valparaíso, don Marcos Andrés Díaz León.
