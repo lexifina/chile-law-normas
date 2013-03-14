@@ -1,0 +1,1 @@
+Reemplázase en la resolución exenta Nº 155, de fecha 3 de junio de 2010, del Ministerio del Trabajo y Previsión Social, en el componente "F", que describe el Factor de Transformación Monótona del Instrumento para dejarlo en términos de puntaje, el guarismo "155.366" por "161.437".
