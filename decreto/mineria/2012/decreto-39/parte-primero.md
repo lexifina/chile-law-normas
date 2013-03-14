@@ -1,0 +1,1 @@
+Artículo primero: Desígnase, por el periodo de cuatro (4) años a contar del 11 de mayo de 2011, como director de la Corporación Nacional de Cobre de Chile y en virtud de lo dispuesto en el artículo 8º letra (b) del decreto ley Nº 1.350, de 1976, al señor Augusto del Carmen González Aguirre, RUT Nº 6.826.386-7.
