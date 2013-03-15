@@ -1,0 +1,2 @@
+Anótese, publíquese en el Diario Oficial, comuníquese y transcríbase el presente decreto a todas las Direcciones y Unidades Municipales y al Juzgado de Policía Local de Peñalolén y, hecho, archívese.- Carolina Leitao Álvarez-Salamanca, Alcaldesa.- Fernando Salinas Espinoza, Secretario Municipal (S).
+Lo que comunico a Ud. para su conocimiento y fines pertinentes.- Fernando Salinas Espinoza, Secretario Municipal (S).
