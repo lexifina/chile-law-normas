@@ -1,0 +1,1 @@
+3.- Publíquese el presente decreto alcaldicio en el Diario Oficial y en la página web institucional la Ordenanza Local para el Otorgamiento de Patentes Provisorias en casos de excepción en la comuna de Peñalolén.

@@ -1,0 +1,1 @@
+2.- La Ordenanza Local para el Otorgamiento de Patentes Provisorias en casos de excepción en la comuna de Peñalolén, que se fijó en el numeral 1 de este decreto, entrará en vigencia a contar del día de su publicación en el Diario Oficial.
