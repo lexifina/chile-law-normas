@@ -1,0 +1,1 @@
+Modifíquese la resolución exenta Nº 6.367, de 2011 , en el sentido de fijar que la fecha de inicio de la portabilidad numérica de los Servicios Complementarios, se iniciará 60 días después de concluido el proceso de ampliación de numeración.
