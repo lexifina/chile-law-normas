@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Ninhue, VIII Región, señal distintiva XQK-214, individualizada en la letra f) de los Vistos, cuyo titular era la sociedad Comunicaciones José Gerardo Núñez Yáñez E.I.R.L., RUT N° 76.895.440-2.
