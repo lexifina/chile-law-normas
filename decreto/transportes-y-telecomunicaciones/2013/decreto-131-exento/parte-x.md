@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Pichilemu, VI Región, señal distintiva XQC-312, individualizada en la letra f) de los Vistos, cuyo titular era la Sociedad Comunicaciones Rapel Limitada, RUT Nº 78.760.700-4.
