@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en onda corta, señal distintiva CE-007, para la localidad de Santiago, Región Metropolitana, por renuncia de su titular, sociedad Voz Cristiana S.A., RUT Nº 96.791.010-4, de conformidad con lo dispuesto en el artículo 23º de la ley.
