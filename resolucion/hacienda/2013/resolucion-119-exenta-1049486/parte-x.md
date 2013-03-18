@@ -1,0 +1,3 @@
+1°. Desígnase a don Rodrigo Andrés Cerda Norambuena, RUT N° 12.454.621-4, subrogante del representante del Ministro de Hacienda, ante la Comisión creada por el artículo 9 de la ley N° 18.525 , encargada de investigar la existencia de distorsiones en el precio de las mercancías importadas.
+Por razones de buen servicio la designación del señor Cerda regirá a contar desde esta fecha sin esperar la total tramitación de la presente resolución.
+2°. La designación que da cuenta esta resolución es de carácter transitoria y durará mientras persista el impedimento de los actuales representantes permanentes, titular y subrogante, para ejercer sus funciones en dicha Comisión.
