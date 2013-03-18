@@ -1,0 +1,2 @@
+Anótese, comuníquese, notifíquese a la interesada y publíquese en el Diario Oficial.- Por orden del Presidente de la República, Gloria Hutt Hesse, Ministro de Transportes y Telecomunicaciones Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Enoc Araya Castillo, Jefe División Concesiones.
