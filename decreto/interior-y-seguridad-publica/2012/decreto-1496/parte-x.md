@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 17 de diciembre de 2012, como Ministra de Justicia, a doña Patricia Carolina Pérez Goldberg (RUT Nº 12.102.886-7), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
