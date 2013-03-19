@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Bilateral y sus Anexos al Tratado de Libre Comercio entre Chile y Centroamérica, suscrito entre los Gobiernos de la República de Chile y de Nicaragua, en la ciudad de Managua, el 22 de febrero de 2011; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
