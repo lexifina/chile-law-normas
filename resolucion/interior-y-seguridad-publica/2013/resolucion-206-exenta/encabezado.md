@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A FUNDACIÓN VILLA DE ANCIANOS PADRE ALBERTO HURTADO
+Núm. 206 exenta.- Santiago, 1 de febrero de 2013.- Vistos: Lo solicitado por la entidad denominada Fundación Villa de Ancianos Padre Alberto Hurtado, mediante presentación de 08.10.2012; lo dispuesto en el DS N° 955 de 1974 de Interior, y sus modificaciones; la Ley N° 19.880, sobre Nuevo Procedimiento Administrativo; Ley N° 20.285, sobre Acceso a la Información Pública y su Reglamento; Art. 2° de la ley N° 19.175; decreto N° 1.301 de 12.11.2012, que designa Intendente de la Región Metropolitana de Santiago; y resolución N° 1.600/08 de la Contraloría General de la República,
+Resuelvo:
