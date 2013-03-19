@@ -1,1 +1,1 @@
-Artículo 31. Gimnasios y Piscinas Públicas. Estos equipamientos se podrán ubicar en cualquier zona de la comuna en que el uso de suelo lo permita, siempre que el predio enfrente a una vía colectora de la red vial estructurante. Además, deberán cumplir con las normas mínimas definidas para los equipamientos de escala comunal que establezca la zona respectiva.
+Artículo 31. DEROGADO.
