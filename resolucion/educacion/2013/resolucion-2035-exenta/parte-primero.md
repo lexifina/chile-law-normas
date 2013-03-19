@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 13 de marzo de 2013, en calidad de Consejero del Consejo de Calificación Cinematográfica, en representación de la Asociación de Directores y Guionistas de Chile, el Sr. Andrés Rodrigo Waissbluth Weinstein, cédula nacional de identidad Nº 9.388.357-8.
