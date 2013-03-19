@@ -1,0 +1,1 @@
+Artículo primero: Renuévase, por un nuevo período de dos años, la designación de don Juan Francisco Lecaros Menéndez, Presidente de la Organización No Gubernamental de Desarrollo Simon de Cirene, como representante en el Consejo Nacional Consultivo de la Empresa de Menor Tamaño, en virtud de la letra h) del artículo cuarto de la ley Nº 20.416.
