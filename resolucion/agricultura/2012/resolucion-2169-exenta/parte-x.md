@@ -1,0 +1,2 @@
+1.- Modifíquese la resolución exenta Nº 2.030, de fecha 30 de diciembre de 2010 , de esta Dirección Regional, sólo en lo referente al cambio de nombre de la estación monitora de calidad de aire de representatividad de los recursos naturales, en el siguiente sentido: donde dice "GNL Quintero", debe decir "CENTRO - Quintero".
+2.- Déjase establecido que en lo no modificado por la presente resolución, rigen plenamente las estipulaciones contenidas en la resolución exenta Nº 2.030, de 30.12.2010, ya individualizada, para todos los efectos legales.
