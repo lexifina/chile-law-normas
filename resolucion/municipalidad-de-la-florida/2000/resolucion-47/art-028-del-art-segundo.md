@@ -1,1 +1,1 @@
-Artículo 28. Oficinas profesionales. Estos equipamientos podrán emplazarse en cualquier zona de la Comuna cuyo uso de suelo lo permita, en terrenos con frentes prediales mínimos de 15 m, con una superficie predial mínima de 300 m2 y que den a vías de 12 m entre líneas oficiales como mínimo.
+Artículo 28. DEROGADO.

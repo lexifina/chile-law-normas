@@ -1,1 +1,1 @@
-Artículo 26. Comisarías, Subcomisarías, Tenencias y Bomberos. Estos equipamientos se podrán ubicar en cualquier zona de la Comuna cuyo uso de suelo lo permita, siempre que el predio enfrente a una vía de la red vial estructurante, con excepción de las vías expresas. Además, deberán cumplir con las normas mínimas definidas para los equipamientos de escala vecinal de acuerdo al artículo 25 de esta Ordenanza.
+Artículo 26. DEROGADO.
