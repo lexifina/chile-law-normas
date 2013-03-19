@@ -1,0 +1,1 @@
+Artículo primero: Renuévase, por un nuevo período de dos años, la designación de don Álvaro Cuevas Manríquez, de la Escuela de Negocios de la Universidad Adolfo Ibáñez, como representante de las instituciones de educación superior, para integrar el Consejo Nacional Consultivo de la Empresa de Menor Tamaño, en virtud de la letra g) del artículo cuarto de la ley Nº 20.416.
