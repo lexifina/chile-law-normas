@@ -1,1 +1,1 @@
-Artículo 12. Adosamientos. En todos aquellos casos en que no se exprese una distancia específica en el capítulo IV de esta Ordenanza, se considerará que las edificaciones adosadas deberán tener 3 metros de distanciamiento mínimo con respecto a la línea de edificación.
+Artículo 12. Adosamientos. En todos aquellos casos en que no se exprese una distancia específica en el capítulo IV de esta Ordenanza, se aplicará OGUC.
