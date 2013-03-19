@@ -1,0 +1,3 @@
+1.- Modifíquese la resolución exenta Nº 2.040 de fecha 30 de diciembre de 2010 , de esta Dirección Regional, sólo en lo referente a la estación Quintero, respecto de la ubicación de dicha estación y el criterio de representatividad de los recursos naturales de la misma, en el siguiente sentido:
+2.- Se debe tener presente que, sin perjuicio de la modificación antes descrita, para efectos de la aplicación de las normas secundarias de calidad de aire en la estación Quintero, se considerará el período de medición a partir del 1º de enero de 2011.
+3.- Déjase establecido que, en lo no modificado por la presente resolución, rigen plenamente las estipulaciones contenidas en la resolución exenta Nº 2.040 de 30.12.2010, ya individualizada, para todos los efectos legales.
