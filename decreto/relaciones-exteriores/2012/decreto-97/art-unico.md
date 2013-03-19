@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Servicios Aéreos entre el Gobierno de la República de Chile y el Gobierno de Malasia y su Anexo, suscrito en Kuala Lumpur, el 14 de abril de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
