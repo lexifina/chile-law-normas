@@ -1,0 +1,7 @@
+NOMBRA A DON JAVIER ANDRÉS CRUZ TAMBURRINO COMO DIRECTOR DE LA UNIDAD DE ANÁLISIS FINANCIERO
+Núm. 16.- Santiago, 11 de enero de 2013.- Vistos: Lo dispuesto en los artículos 24, 32 N° 10 y 35 de la Constitución Política de la República; el artículo 31 del DFL N° 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que fija texto refundido, coordinado y sistematizado de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley N° 19.913; el DFL N° 39, de Hacienda, de 2003; los decretos supremos de Hacienda Nos. 322 y 775, ambos de 2009, y 983 de 2012; los artículos cuadragésimo octavo y siguientes de la ley N° 19.882; los artículos 7, 12, 13 y 16 inciso segundo, del DFL N° 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; la resolución N° 1.600, de la Contraloría General de la República, de 2008; los antecedentes adjuntos, y
+Considerando:
+1) Que la Dirección Nacional del Servicio Civil ha convocado el concurso público para proveer el cargo de Director de la Unidad de Análisis Financiero;
+2) Que el referido concurso fue aprobado por dicha Dirección Nacional;
+3) Que, en uso de las facultades constitucionales y legales que me confiere el ordenamiento jurídico, he resuelto nombrar en el cargo señalado a la persona que más adelante se indica.
+Decreto:
