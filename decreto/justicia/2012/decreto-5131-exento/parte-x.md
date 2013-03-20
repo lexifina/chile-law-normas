@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Ngen", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de febrero de 2011, 18 de mayo y 2 de agosto, ambas de 2012, otorgadas ante los Notarios Públicos de Temuco, don Carlos Ulloa González, suplente del titular don Carlos Alarcón Ramírez, la primera y don Carlos Alarcón Ramírez, la segunda y la tercera.
