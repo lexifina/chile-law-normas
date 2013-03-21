@@ -1,6 +1,46 @@
-Artículo segundo: Requisitos de los(as) beneficiarios(as)
-La asignación de los recursos del Programa se orientará a fomentar en las empresas la contratación de los siguientes grupos objetivos de personas:
-a) Hombres desempleados, o que buscan trabajo por primera vez, desde los 50 años de edad hasta los 65 años de edad, dada la necesidad de reincorporar al mercado del trabajo a este grupo, cuyas competencias laborales han ido quedando obsoletas.
-b) Mujeres desempleadas, o que buscan trabajo por primera vez, desde los 25 años de edad hasta los 60 años de edad, atendida la baja tasa de participación de este grupo en el mercado laboral.
-Los beneficiarios mencionados podrán postular a este Programa siempre que su desempleo sea de tres o más meses, contados hacia atrás desde la postulación.
-La calidad de desempleado de los(as) beneficiarios(as), se verificará mediante la certificación de los últimos 12 (doce) meses de cotizaciones previsionales por la entidad previsional que corresponda, o por la Administradora de Fondos de Cesantía (AFC), en el caso de quienes buscan trabajo por primera vez, conforme a las instrucciones generales que dicte el Director Nacional del Servicio Nacional de Capacitación y Empleo, en adelante SENCE.
+Artículo segundo: Requisitos de los(as) beneficiarios(as):
+La asignación de los recursos del Programa se orientará a fomentar la contratación de las siguientes personas:
+a) Hombres y mujeres, cesantes crónicos o
+desempleados que buscan trabajo por primera vez,
+de entre 25 y 65 años de edad y que pertenezcan
+al 60% de la población más vulnerable de acuerdo
+al instrumento de medición Ficha de Protección
+Social (FPS) u otro que lo reemplace.
+Se entenderá por cesantes crónicos a aquellas
+personas que cumplan copulativamente los
+siguientes requisitos:
+1. Que acrediten su situación de desempleados,
+por un mínimo de 12 (doce) meses de
+cesantía continuos, mediante la
+certificación de los últimos 12 (doce)
+meses de cotizaciones previsionales, por la
+entidad previsional que corresponda, o por
+la Administradora de Fondos de Cesantía
+(AFC), y
+2. Que se encuentren inscritos en alguna
+Oficina Municipal de Información Laboral
+(OMIL) o en la Bolsa Nacional de Empleo que
+establece la ley Nº 19.728.
+Se entenderá que buscan trabajo por primera vez, aquellas personas que no se encuentran afiliadas a ninguna Administradora de Fondos de Pensiones o régimen antiguo, o que estando afiliadas, no registran cotizaciones.
+b) Hombres y mujeres, de entre 25 y 65 años de
+edad, que se encuentren desempleados a
+consecuencia de:
+1. La quiebra judicialmente declarada de la
+empresa en que el trabajador se encontraba
+contratado. Lo anterior, siempre que dicho
+trabajador hubiere estado vinculado por un
+contrato regido por el Código del Trabajo.
+La situación de encontrarse declarada la
+quiebra, deberá ser certificada por la
+Superintendencia de Quiebras.
+2. Terminaciones masivas de contratos de
+trabajadores regidos por el Código del
+Trabajo en una empresa. Se entenderá que el
+despido ha sido masivo, si ha significado
+una disminución igual o superior al 10% de
+los trabajadores de la empresa. Para dicho
+cálculo, se comparará el número de
+trabajadores contratados en el mes en
+que se produjo el despido, con el número de
+trabajadores contratados en el mismo mes,
+pero del año anterior.
