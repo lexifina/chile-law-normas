@@ -1,0 +1,1 @@
+Artículo tercero. Plazo, frecuencia, forma y modo de entrega de la información requerida. La información requerida deberá ser remitida directamente a los órganos de la administración del Estado dispuestos en el artículo segundo de la presente instrucción, dentro del plazo, con la frecuencia, forma y modo de entrega establecidos en las respectivas normas de emisión que apliquen.
