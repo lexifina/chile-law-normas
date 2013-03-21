@@ -1,0 +1,3 @@
+FIJA ARANCELES POR LOS SERVICIOS QUE SE INDICAN DURANTE EL AÑO 2013
+Núm. 187 exento.- Santiago, 15 de marzo de 2013.- Visto: Lo dispuesto en el artículo 10° de la ley N° 18.267 ; en el artículo 19 de la ley N° 18.956; ley N° 20.129; decreto con fuerza de ley N° 2, de 2009, que fija texto refundido, coordinado y sistematizado de la ley N° 20.370 con las normas no derogadas del decreto con fuerza de ley N° 1, de 2005; decretos leyes Nos. 401, de 1974 y 2.136, de 1978; decreto supremo N° 19, de 2001, del Ministerio Secretaría General de la Presidencia; resolución N° 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
