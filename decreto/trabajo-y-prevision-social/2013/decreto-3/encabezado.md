@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 28, DE 2011, QUE ESTABLECE COMPONENTES, LÍNEAS DE ACCIÓN, PROCEDIMIENTOS, MODALIDADES Y MECANISMOS DE CONTROL DEL PROGRAMA DE FORMACIÓN EN EL PUESTO DE TRABAJO
+Núm. 3.- Santiago, 2 de enero de 2013.- Vistos: Lo dispuesto en el artículo 32 Nº6 de la Constitución Política de la República; decreto con fuerza de ley Nº1, de 1967, del Ministerio del Trabajo y Previsión Social, que establece la Reestructuración y Funciones de la Subsecretaría del Trabajo; las glosas 8, 13 y 16 asociadas a la partida 15-05-01-24-01-090 de la Ley Nº20.641, de Presupuestos del Sector Público para el año 2013 y la resolución Nº1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- El decreto supremo Nº28 de 12 de abril de 2011, del Ministerio del Trabajo y Previsión Social, tomado razón por la Contraloría General de la República el 10 de junio de 2011, que establece componentes, líneas de acción, procedimientos, modalidades y mecanismos de control del Programa de Formación en el Puesto de Trabajo.
+2.- Que se hace necesario modificar la población objetivo del programa y sus requisitos de acceso al mismo, para salvaguardar de esta manera el acceso a empleo de aquellas personas más vulnerables de la población, facilitándoles el acceso a un puesto de trabajo de calidad.
+Decreto:
