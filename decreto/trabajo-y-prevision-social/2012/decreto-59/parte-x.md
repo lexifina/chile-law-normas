@@ -1,0 +1,2 @@
+1.- Acéptase, a contar del día 28 de diciembre de 2012, la renuncia voluntaria presentada por doña Lorena María del Pilar Toro Espejo, cédula de identidad Nº 9.351.061-5, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la IV Región, grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjase establecido que doña Lorena María del Pilar Toro Espejo no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
