@@ -1,1 +1,0 @@
-Artículo tercero.- Las tareas que se asignan a la Comisión no podrán afectar ni interferir en modo alguno en las funciones que corresponden a la Contraloría General de la República y al Consejo de Auditoría Interna de Gobierno.
