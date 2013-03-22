@@ -1,0 +1,1 @@
+Artículo segundo: Los requisitos para el ingreso y promoción indicados en el artículo primero no serán exigibles al personal en servicio para el desempeño de los cargos y empleos que actualmente sirven.
