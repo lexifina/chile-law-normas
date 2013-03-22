@@ -1,0 +1,6 @@
+# Decreto 404 EXENTO de 2013, Ministerio de Bienes Nacionales: COMPLEMENTA DECRETO N° 1.122 EXENTO DE 2011 Y DECRETO N° 958 EXENTO DE 2012, EN PARTES QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1049604&idVersion=2013-03-22>
+- Date: 2013-03-22 (LeyChile (BCN), versión «Única» vigente desde el 22 de marzo de 2013 (2013-03-22); publicada en el Diario Oficial el 22 de marzo de 2013, promulgada el 13 de marzo de 2013)
+- Text layer: html
+- Units: full text (no article headings found)
