@@ -1,4 +1,4 @@
-1.- Modifíquese el numeral 2.- del D.S. MOP N° 567, de 9 de agosto de 2007 , en el siguiente sentido:
+1.- Modifíquese el numeral 2.- del D.S. MOP N° 567, de 9 de agosto de 2007, en el siguiente sentido:
 A.- Los regantes beneficiados con la obra embalse Santa Juana que aún no hayan suscrito la escritura de reembolso y que tengan sus derechos regularizados, dispondrán de 12 meses, contados desde la publicación del presente decreto, para hacerlo.
 B. Los regantes beneficiados con el embalse Santa Juana que aún no han suscrito la escritura de compromiso de reembolso porque no cuentan con sus derechos regularizados, dispondrán de un plazo de 12 meses, contados a partir de la publicación del presente decreto, para hacerlo. El plazo para regularizar sus derechos será de 5 años, contados de la misma forma, debiendo consignarse esta obligación en las respectivas escrituras de compromiso.
 2.- En todo aquello no modificado por el presente decreto supremo modificatorio, permanecerán plenamente vigentes todas y cada una de las disposiciones contenidas en el D.S. N° 192, de 28 de febrero de 2006, y D.S. N° 567, de 9 de agosto de 2007.
