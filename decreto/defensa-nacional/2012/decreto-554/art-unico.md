@@ -1,0 +1,1 @@
+Artículo único.- Elimínense las expresiones "homosexualismo" y "lesbianismo" del artículo 101 del decreto supremo Nº 928, de 1982, del Ministerio de Defensa Nacional, que aprueba el Reglamento para los Servicios de Medicina Preventiva de las Fuerzas Armadas.
