@@ -1,0 +1,2 @@
+APRUEBA "ORDENANZA MUNICIPAL DE RECINTOS ESPECIALMENTE HABILITADOS FUERA DE LA VÍA PÚBLICA PARA EL TRANSPORTE DE PASAJEROS MODALIDAD BUSES DE LA COMUNA DE COLINA"
+La I. Municipalidad de Colina, por acuerdo N° 128 del H. Concejo Municipal, promulgado por decreto alcaldicio N° E-2626/2012, de fecha 8 de noviembre, acordó aprobar la "Ordenanza Municipal de Recintos Especialmente Habilitados fuera de la vía pública para el Transporte de Pasajeros Modalidad Buses de la comuna de Colina".
