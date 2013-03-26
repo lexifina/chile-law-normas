@@ -1,0 +1,3 @@
+NOMBRA A DOÑA MARÍA ANGÉLICA SILVA TRONCOSO COMO INTENDENTE SUPLENTE EN LA REGIÓN DE VALPARAÍSO
+Núm. 1.423.- Santiago, 3 de diciembre de 2012.- Visto: Lo dispuesto en el artículo 32º, Nº 7 de la Constitución Política de la República de Chile; el artículo 1º de la ley Nº 19.175; el artículo 4º de la ley Nº 18.834, sobre Estatuto Administrativo; el decreto Nº 19 de 2001, del Ministerio Secretaría General de la Presidencia; lo informado por el Jefe del Departamento de Administración y Finanzas (S), en los antecedentes adjuntos, y teniendo presente que el Intendente Regional de Valparaíso, deberá ausentarse de su territorio jurisdiccional,
+Decreto:
