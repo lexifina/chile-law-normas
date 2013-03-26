@@ -1,0 +1,2 @@
+Artículo segundo: Las normas transitorias que por este decreto se aprueban podrán ser ejercidas por los interesados por un periodo de 3 años contados desde su publicación en el Diario Oficial; fecha esta última a la cual se deberá contar con el requerimiento de tiempo mínimo de desempeño al que se alude en el artículo precedente.
+Corresponderá a las Secretarías Regionales Ministeriales de Salud en cada región tomar el examen a lo menos una vez al año mientras dure este beneficio.

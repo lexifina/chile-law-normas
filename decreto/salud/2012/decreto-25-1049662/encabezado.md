@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 1.704, DE 1993, QUE APRUEBA EL REGLAMENTO PARA EL EJERCICIO DE LAS PROFESIONES AUXILIARES DE LA MEDICINA, ODONTOLOGÍA Y QUÍMICA Y FARMACIA
+Núm. 25.- Santiago, 13 de junio de 2012.- Visto: Lo dispuesto en el Código Sanitario aprobado por el decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en el decreto Nº 1.704, de 1993, del Ministerio de Salud que aprueba el Reglamento para el ejercicio de las profesiones auxiliares de la medicina, odontología y química y farmacia, en el decreto con fuerza de ley Nº 1 de 2005 del Ministerio de Salud que fija el texto refundido, coordinado y sistematizado del decreto ley Nº2.763, de 1979 y de las leyes Nº 18.933 y Nº 18.469; en la resolución Nº 892, de 23 de noviembre de 2011, del Ministerio de Salud que constituyó grupo para elaborar y revisar normas sobre Salas de Procedimientos Odontológicos; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y teniendo presente las facultades que me confieren los artículos 24 y 32 Nº 6 de la Constitución Política de la República, y
+Considerando:
+- Que, las consultas odontológicas son calificadas como salas de procedimientos odontológicos debiendo tener la autorización sanitaria respectiva.
+- Que, el país no cuenta con suficiente personal autorizado para desempeñarse como auxiliar paramédico de odontología, existiendo una amplia oferta de personas con experiencia e idoneidad en la materia.
+- Que, este Ministerio otorgará, transitoriamente, la posibilidad de regularizar la formación académica basado en el ejercicio satisfactorio de tales funciones.
+- Que, por las razones antes enunciadas, dicto el siguiente:
+Decreto:
