@@ -1,0 +1,1 @@
+Apruébase la zona prioritaria de intervención sector de la comuna de Cerro Navia de la Región Metropolitana adjunta, para efectos de lo dispuesto en el resuelvo 1, de la resolución exenta Nº 314 (V. y U.) de 2013, la que será publicada en la página web del Minvu.
