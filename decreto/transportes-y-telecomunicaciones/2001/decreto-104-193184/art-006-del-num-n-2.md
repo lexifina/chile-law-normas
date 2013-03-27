@@ -1,5 +1,0 @@
-Artículo 6º: Para la presentación del Plan de Gestión Anual cada empresa portuaria deberá establecer un valor presupuestado y otro valor meta para cada uno de los indicadores de gestión definidos en el artículo 4º, relativos a la Gestión de Servicios al Usuario, a la Gestión Económica y a la Gestión Estratégica. La determinación de dichos valores deberá ser debidamente fundada en informes técnicos y estadísticos.
-Se entenderá como valor presupuestado el valor del indicador resultante de los valores comprometidos en el Presupuesto Anual, sea del Balance Proyectado, del Estado de Resultado Proyectado o del Flujo Efectivo o de Caja Proyectado aprobado por el Ministerio de Hacienda.
-Se entenderá como valor meta el valor del indicador basado en cifras que representan el logro de mayores niveles de eficiencia que aquel para alcanzar el valor presupuestado, que propone la empresa para ser aprobado en forma simultánea al Proyecto de Presupuesto Anual.
-Se entenderá por Función Creciente aquella en que una gestión óptima genera valores mayores.
-Así mismo, se entenderá por Función Decreciente aquella en que una gestión óptima genera valores menores.

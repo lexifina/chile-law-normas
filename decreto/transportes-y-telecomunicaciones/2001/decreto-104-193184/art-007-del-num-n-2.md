@@ -1,1 +1,0 @@
-Artículo 7º: El Plan de Gestión Anual y sus respectivas modificaciones comprenderá un período de un año, contado desde su entrada en vigencia, esto es desde el 1º de enero al 31 de diciembre del año siguiente al de su presentación.
