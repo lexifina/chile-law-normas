@@ -1,1 +1,0 @@
-Artículo 1º: El Plan de Gestión Anual tiene como finalidad promover la calidad y eficiencia en la gestión estratégica, operacional y económica de las empresas portuarias estatales, así como mejorar continuamente la calidad de la prestación de los servicios portuarios.
