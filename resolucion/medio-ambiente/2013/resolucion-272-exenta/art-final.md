@@ -1,0 +1,1 @@
+Artículo final: Vigencia. La ejecución del Programa Integrado de Fiscalización para la Gestión de Episodios Críticos de Contaminación Ambiental del Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana, corresponde al período comprendido entre el 1 de abril al 31 de agosto del año 2013.
