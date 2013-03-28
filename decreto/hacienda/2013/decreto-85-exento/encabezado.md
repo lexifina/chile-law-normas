@@ -1,0 +1,4 @@
+DECLARA INTERNACIONAL Y HABILITA RECINTO FERIAL CORRESPONDIENTE AL "CONGRESO HIGHLIGHTS OF ASH"
+Núm. 85 exento.- Santiago, 11 de marzo de 2013.- Vistos: La solicitud de la Presidenta de la Sociedad Chilena de Hematología, de fecha 8 de marzo de 2013, y sus antecedentes; lo dispuesto en el decreto supremo de Hacienda N° 159, de 1979; en el decreto supremo N°19, del Ministerio Secretaría General de la Presidencia, de 2001; la resolución N°1.600, de la Contraloría General de la República, de 2008, y
+Considerando: La finalidad manifestada por la peticionaria en orden a que el congreso que organiza la Sociedad Chilena de Hematología constituya un espacio de intercambio de conocimientos, mercancías y servicios, facilitándose el ingreso temporal de muestras de los expositores extranjeros,
+Decreto:
