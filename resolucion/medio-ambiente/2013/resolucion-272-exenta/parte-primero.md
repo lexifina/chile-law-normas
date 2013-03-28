@@ -1,0 +1,6 @@
+Artículo primero: Ámbito de aplicación y organismos sectoriales que participan del Programa Integrado de Fiscalización. A la Superintendencia del Medio Ambiente le corresponde la coordinación de los distintos servicios públicos en la gestión de los episodios críticos de contaminación, en la forma definida en el respectivo Plan de Prevención y/o Descontaminación Ambiental.
+El presente Programa Integrado de Fiscalización aplica a la gestión de episodios críticos de contaminación ambiental contemplada en el Capítulo XI del decreto supremo Nº 66, de 3 de junio de 2009, del Ministerio Secretaría General de la Presidencia, que revisa, reformula y actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana.
+Los organismos sectoriales que participan del Programa Integrado de Fiscalización para la Gestión de Episodios Críticos, son:
+1.- Ministerio de Transportes y Telecomunicaciones, a través de su Secretaría Regional Ministerial de la Región Metropolitana;
+2.- Ministerio de Salud, a través de su Secretaría Regional Ministerial de la Región Metropolitana; y
+3.- Ministerio de Agricultura, a través de la Corporación Nacional Forestal, en especial, de su Dirección Regional de la Región Metropolitana.
