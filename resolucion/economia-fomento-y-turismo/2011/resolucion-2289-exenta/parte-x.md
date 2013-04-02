@@ -1,2 +1,0 @@
-Por resolución exenta Nº 2.289, de 25 de agosto de 2011, de esta Subsecretaría, autorízase a JAIME ROMÁN ÁLVAREZ ARMIJO, para ampliar actividades pesqueras extractivas, con la nave "Cazador", en el área marítima de la V Región, por fuera del área de reserva artesanal, con arrastre, sobre el recurso hidrobiológico Jibia o Calamar Rojo.
-Déjase sin efecto la resolución exenta Nº 1.664 de 2011, de esta Subsecretaría.
