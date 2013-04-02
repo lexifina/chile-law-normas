@@ -1,0 +1,1 @@
+Tercero: Los funcionarios individualizados en el artículo anterior, por razones de buen funcionamiento de la Secretaría Ejecutiva antes referida, asumirán sus funciones en la fecha indicada precedentemente, sin esperar la total tramitación del presente decreto.
