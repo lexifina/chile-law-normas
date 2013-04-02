@@ -1,1 +1,0 @@
-Por resolución exenta Nº 345, de 4 febrero 2011, de esta Subsecretaría, autorízase a JAIME ÁLVAREZ ARMIJO, para ampliar actividades pesqueras extractivas con la nave "Cazador" en el área marítima comprendida entre la V a VII Regiones, con poteras, por fuera del área de reserva artesanal, sobre el recurso hidrobiológico Jibia o Calamar rojo.
