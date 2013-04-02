@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educación para Chile", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 8 de febrero y 27 de septiembre, ambas de 2012, otorgadas ante los Notarios Públicos de Santiago, doña María José Huerta Valenzuela, suplente del titular don Iván Torrealba Acevedo, la primera y don Iván Torrealba Acevedo, la segunda.
