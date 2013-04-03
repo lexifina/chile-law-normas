@@ -1,0 +1,2 @@
+1.- Modifícase el decreto Nº 95, de 2006, del Ministerio de Agricultura , que creó la Comisión Asesora del Ministro de Agricultura para la Industria Alimentaria Chilena, en su artículo Nº 3º, complementándose, en el sentido de agregar entre sus componentes el siguiente nuevo numeral Nº 30 que establece: "30. Director Ejecutivo de la Agencia Chilena para la Calidad e Inocuidad Alimentaria, Achipia".
+2.- En lo no modificado del decreto Nº 95, de 2006, del Ministerio de Agricultura, éste se mantiene vigente.
