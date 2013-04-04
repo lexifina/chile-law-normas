@@ -1,0 +1,3 @@
+Artículo décimo sexto. Término de las actividades de Inspección Ambiental. Concluida la sub etapa de Inspección Ambiental propiamente tal, el encargado de las actividades de Inspección Ambiental levantará un Acta, y entregará al encargado o responsable del proyecto o actividad fiscalizada copia íntegra de ésta, haciéndole presente que la recepción de la misma no significa la aceptación de su contenido.
+Si el encargado o responsable del proyecto o actividad se negase a recibir la copia del Acta, se dejará constancia de ello en la misma.
+En caso de que no hubiese nadie en el lugar que pudiese o quiera recibir el Acta, se dejará constancia de ello.
