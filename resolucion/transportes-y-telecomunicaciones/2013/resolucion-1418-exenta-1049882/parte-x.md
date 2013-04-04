@@ -1,0 +1,4 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por Av. Las Rejas Norte de las comunas de Estación Central y Lo Prado entre Av. Ecuador por el sur y calle Dorsal por el norte a partir del 4 de abril de 2013 hasta el 31 de octubre de 2013.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley Nº 18.290.
+3.- Adóptense, por parte del responsable del evento, todas las medidas de seguridad y condiciones establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+4.- Notifíquese la presente resolución al Sr. Rómulo Bruna Morales, con domicilio en Augusto Leguía Sur Nº 160, Of. 51, comuna de Las Condes.
