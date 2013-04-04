@@ -1,1 +1,0 @@
-Artículo noveno. Instrucción del procedimiento de fiscalización ambiental. La instrucción del procedimiento de fiscalización ambiental se llevará siempre a cabo en conformidad con las directrices técnicas, los protocolos, procedimientos y métodos de análisis de carácter general y obligatorio, que en el uso de sus facultades imparta, fije o establezca la Superintendencia.
