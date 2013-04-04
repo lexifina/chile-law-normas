@@ -1,0 +1,10 @@
+Artículo segundo. Definiciones. Para efectos de esta Instrucción, se entenderá por:
+a) Acta: Documento elaborado por el Encargado de las Actividades de Inspección Ambiental, cuyos contenidos, requisitos, condiciones y formalidades serán fijados por la Superintendencia, la que se encontrará disponible en la página web del Sistema Nacional de Información de Fiscalización Ambiental (SNIFA).
+b) Procedimiento de Fiscalización Ambiental: Procedimiento administrativo por el cual la Superintendencia del Medio Ambiente, en el ejercicio de su potestad pública, verifica el constante cumplimiento de las Resoluciones de Calificación Ambiental, así como de los Programas de Cumplimiento y Planes de Reparación contemplados en los artículos 42 y 43 de la ley.
+c) Inspección Ambiental: Etapa del Procedimiento de Fiscalización Ambiental, conformada por el conjunto de actividades efectuadas por uno o varios fiscalizadores, que tiene por objeto constatar en terreno el cumplimiento de las Resoluciones de Calificación Ambiental, así como de los Programas de Cumplimiento y Planes de Reparación contemplados en los artículos 42 y 43 de la ley.
+d) Fiscalizador: Funcionario de la Superintendencia del Medio Ambiente, o de alguno de los Organismos Subprogramados.
+e) Encargado de las Actividades de Inspección Ambiental: Fiscalizador de la Superintendencia del Medio Ambiente, y a falta de éste, el fiscalizador de uno de los Organismos Subprogramados que la Superintendencia indique.
+f) Ley: Ley Orgánica de la Superintendencia del Medio Ambiente, cuyo texto fue fijado en el artículo segundo de la ley Nº 20.417.
+g) Organismo Subprogramado: Órgano sectorial con el cual la Superintendencia ha celebrado un convenio de encomendación de acciones, y le ha encomendado actividades de fiscalización por medio de un subprograma sectorial de fiscalización.
+h) Superintendencia: Superintendencia del Medio Ambiente.
+i) Sujeto Fiscalizado: Persona pública o privada titular de un proyecto, actividad, u obligación regulada en una Resolución de Calificación Ambiental, o que ejecuta, según la ley, un proyecto o actividad que debería contar con una evaluación ambiental previa.
