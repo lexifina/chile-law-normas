@@ -1,5 +1,0 @@
-Artículo décimo cuarto. Oposición al ingreso. La facultad dispuesta en el artículo 28 de la ley, que permite solicitar el auxilio a la fuerza pública, sólo puede ser ejercida por un funcionario de la Superintendencia.
-En el evento que se impida el ingreso, el funcionario de la Superintendencia deberá informar de ello, por cualquier medio, al Superintendente o en su defecto, al Fiscal de la Superintendencia, para solicitar el auxilio de la fuerza pública a la Unidad de Carabineros más próxima, o la autoridad que corresponda.
-El Superintendente o el Fiscal, atendiendo las circunstancias que le exprese el funcionario de la Superintendencia, autorizará que éste pida el auxilio de la fuerza pública.
-En el evento de ser imposible o muy difícil la comunicación con el Superintendente o el Fiscal, el funcionario de la Superintendencia podrá solicitar el auxilio de la fuerza pública sin su autorización, dejando en el Acta expresa mención de las causas que fundan su decisión.
-La oposición al ingreso siempre debe constar en Acta para efectos de determinar la circunstancia dispuesta en la letra e) del numeral 1.- del artículo 36 de la ley.
