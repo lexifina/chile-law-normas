@@ -23,6 +23,8 @@ San Martín - E. Riquelme.
 Prat - Alonso de Ercilla - Caupolicán - Renato Correa - Coronel Marzan - Carlos Condell - Diego Portales - O'Higgins - San Martín - M. Solís - Colo Colo - Elicura - Terminal.
 Salida:
 Elicura - San Martín - Egenau - A. Prat.
+Salida 2:
+Elicura - San Martín - Avenida La Piscina - Arturo Prat.
 5. Servicios desde y hacia el sector Oriente (Camino a Popeta) Acceso:
 Ladrón de Guevara - A. Prat - Alonso de Ercilla -
 Caupolicán - Renato Correa - Coronel Marzan -
