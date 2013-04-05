@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la corporación denominada "Misión Restaurada del Señor Monte Horeb", con domicilio en la provincia de Valdivia, Décimo Cuarta Región de Los Ríos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 29 de noviembre de 2011, 23 de agosto y 13 de noviembre, ambas de 2012, todas otorgadas ante el Notario Público de Valdivia, don Nazael Hernán Riquelme Espinoza.
