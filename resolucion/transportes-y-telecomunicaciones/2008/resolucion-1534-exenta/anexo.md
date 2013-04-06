@@ -48,13 +48,14 @@ de Peñaflor, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
-1405 Fono Emergencia La recepción de llamadas
-Zapallar atendidas por personal
+Número Servicio de Emergencia Para tener acceso a
+1408 Fono Emergencia Zapallar La recepción de llamadas
+atendidas por personal
 del Servicio de Atención
-de Seguridad y Emergencia
-Ciudadana de la
-Municipalidad de
+de Seguridad y
+Emergencia Ciudadana de
+la Municipalidad de
 Zapallar, respecto de
-situaciones de emergencia
-que ocurran en dicha
-comuna.
+situaciones de
+emergencia que ocurran
+en dicha comuna.
