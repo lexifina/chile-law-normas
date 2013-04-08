@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 30 de octubre de 2012, la renuncia presentada por don José Pedro Undurraga Izquierdo, a su cargo de Director de la Empresa Nacional de Minería, en representación de S.E. el Presidente de la República, en el que fuera designado por decreto supremo Nº 72, de 9 de junio de 2010, del Ministerio de Minería .
