@@ -1,0 +1,4 @@
+1) Déjase sin efecto resolución exenta Nº 2.765, de fecha 28 de diciembre de 2012, por no encontrarse legalmente notificada en el tiempo y forma indicados por el legislador.
+2) Iníciase procedimiento administrativo sancionatorio en contra de la PSAT Gloria Rojas Damm Gestión Inmobiliaria EIRL, o Construyendo Dignidad EIRL, RUT Nº 76.051.552-3, con domicilio en calle Serrano Nº 140, oficina 31, comuna de Santiago, de acuerdo a los antecedentes descritos en los considerandos precedentes.
+3) Desígnase instructor de este procedimiento a doña Marlenne Ivonne Parra Lara, asimilada a grado 12º EUR de esta Seremi.
+4) Notifíquese por carta publicación en el Diario Oficial al presunto infractor, quien tendrá un plazo de 10 días hábiles para formular sus descargos, contados desde la fecha de la publicación.
