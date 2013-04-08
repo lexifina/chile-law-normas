@@ -1,0 +1,2 @@
+1°.- Modifícase el decreto exento N° 6, de 2010, del Ministerio de Salud , que dispone la vacunación obligatoria de la población contra las enfermedades inmunoprevenibles, en términos de incorporar nuevas dosis, reemplazando en su punto 1º, los numerales 3, 4 y 5, en la forma que se señala a continuación:
+2º.- Este decreto exento entrará en vigencia desde su fecha de publicación en el Diario Oficial.
