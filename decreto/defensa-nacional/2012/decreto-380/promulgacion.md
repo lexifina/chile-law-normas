@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en el Boletín Oficial de la Fuerza Aérea.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Andrés Allamand, Ministro de Defensa Nacional.- Alfonso Vargas Lyng, Subsecretario para las Fuerzas Armadas.
