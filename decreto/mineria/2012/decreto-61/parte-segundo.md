@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar de la fecha del presente decreto supremo, hasta el 9 de junio de 2013, como Director de la Empresa Nacional de Minería en representación de S.E. el Presidente de la República, a don Rodolfo Ham Valdés, ingeniero civil, cédula nacional de identidad Nº 7.180.263-9.
