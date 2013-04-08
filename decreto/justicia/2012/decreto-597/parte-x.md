@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes de Puente Alto", con domicilio en la comuna de Puente Alto, provincia de Cordillera, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 14 de febrero de 2011 y 19 de marzo de 2012, otorgadas ante los Notarios Públicos de Puente Alto, don Gonzalo Cortés Yakcich, suplente del titular don Eugenio Camus Mesa, la primera y don Eugenio Camus Mesa, la segunda.
