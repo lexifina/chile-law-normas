@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 6.194 (V. y U.), de fecha 29 de septiembre de 2010 , en el sentido de reemplazar en la tabla inserta en el Resuelvo 2, la fila correspondiente al Proyecto "La Desilusión", de la comuna de Curanilahue, Región del Biobío, por la siguiente:
+2. Establécese que la resolución exenta Nº 6.194 (V. y U.), de fecha 29 de septiembre de 2010, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
