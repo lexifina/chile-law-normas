@@ -1,0 +1,1 @@
+Artículo segundo: Comuníquese la presente resolución al titular de los centros de cultivo que integran el área declarada de manejo sanitario coordinado, mediante carta certificada, sin perjuicio de su publicación en el Diario Oficial.
