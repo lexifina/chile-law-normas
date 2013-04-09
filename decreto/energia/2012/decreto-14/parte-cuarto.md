@@ -1,0 +1,1 @@
+Artículo cuarto: Las disposiciones contenidas en el presente decreto se aplicarán a partir de su publicación en el Diario Oficial. En todo caso se entenderá que los nuevos valores establecidos en él, entrarán en vigencia a contar del vencimiento de las tarifas del decreto anterior, esto es, el día 1° de enero de 2011.
