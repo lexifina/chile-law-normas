@@ -1,0 +1,2 @@
+1.- Apruébase el Arsenal Farmacológico y Terapéutico Básico para los Establecimientos de Atención Primaria de Salud, ubicados en el territorio de competencia del Servicio de Salud Metropolitano Oriente; documento que consta de siete páginas y que forma parte de la presente resolución, para todos los efectos que deriven de su aplicación.
+2.- Efectúese por el Servicio solicitante, a su costa, la publicación en el Diario Oficial del texto íntegro del Arsenal Farmacológico que se aprueba por la presente resolución.
