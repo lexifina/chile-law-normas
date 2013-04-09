@@ -1,0 +1,1 @@
+Artículo tercero: Las instalaciones troncales indicadas en el decreto supremo Nº 207, de 2007, del Ministerio de Economía, Fomento y Reconstrucción, se deberán considerar como tales, para los efectos de los cálculos de peajes y pagos de subtransmisión, mientras no entre en vigencia el presente decreto.
