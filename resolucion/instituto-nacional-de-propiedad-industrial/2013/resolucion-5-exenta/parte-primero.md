@@ -13,3 +13,4 @@ k.- Autorizaciones de uso de descanso complementario.
 l.- Evaluaciones de desempeños (I y II) y Precalificación.
 m.- Instrumentos de Diagnósticos de Brechas de Competencias.
 n.- Instrumentos de Detección de Necesidades de Capacitación.
+ñ) Autorización de descuento por concepto de inasistencias y/o atrasos injustificados.
