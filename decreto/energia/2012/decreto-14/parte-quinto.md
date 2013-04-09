@@ -1,0 +1,1 @@
+Artículo quinto: Los peajes a los que se refiere el presente decreto deberán ser incorporados en el cálculo de los precios a utilizar en las fórmulas tarifarias de concesionarios de servicio público de distribución que para esos efectos se establecen en el decreto de precios de nudo vigente, y conforme a los sectores de nudo definidos en el decreto señalado.
