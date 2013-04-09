@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Corporación Pensionados Mutuales "CPM", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de enero, 19 de junio y 2 de octubre, de 2012 y 10 de enero de 2013, todas otorgadas ante el Notario Público de Santiago, Humberto Quezada Moreno.
