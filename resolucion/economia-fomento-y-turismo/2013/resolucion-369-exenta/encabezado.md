@@ -1,0 +1,8 @@
+DELEGA FACULTADES QUE INDICA EN LA JEFATURA DE LA DIVISIÓN CONSUMO FINANCIERO DEL SERVICIO NACIONAL DEL CONSUMIDOR
+Núm. 369 exenta.- Santiago, 22 de marzo de 2013.- Vistos: Lo dispuesto en los artículos 57 y siguientes de la ley N° 19.496; lo establecido en el artículo 41 de la Ley N° 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto con fuerza de ley N° 1-19.653 de 2000, del Ministerio Secretaría General de la Presidencia; la resolución exenta N° 1.884 de 2012, de este Servicio Nacional del Consumidor; el decreto supremo N° 136, de 4 de diciembre de 2012, del Ministerio de Economía, Fomento y Turismo; y la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que, mediante resolución exenta N° 1.884, de fecha 28 de diciembre de 2012, se delegaron en algunos directivos de esta institución las facultades que se precisaron en su cuerpo resolutivo.
+2.- Que, por razones de buen servicio, se hace necesario ampliar la referida delegación, en el caso de la jefatura de la División de Consumo Financiero, en atención a las funciones estratégicas que debe cumplir en el marco de la normativa legal y reglamentaria actualmente vigentes, sobre protección de los derechos de los consumidores de productos y servicios financieros.
+3.- Que, el artículo 41 de la ley N° 18.575, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto con fuerza de ley N° 1-19.653 de 2000, autoriza la delegación de atribuciones y facultades propias de los cargos que se ejerzan en la Administración del Estado, bajo las condiciones que establece dicho precepto legal.
+4.- Las facultades que detenta este Director Nacional.
+Resuelvo:
