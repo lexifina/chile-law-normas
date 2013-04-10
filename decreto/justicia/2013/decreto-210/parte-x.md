@@ -1,0 +1,1 @@
+Exclúyase a don Álvaro Guillermo Astaburuaga Gatica, RUN N° 11.846.642-K, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto N° 670, de 2004, del Ministerio de Justicia .
