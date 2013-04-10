@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Antonio Schenone Hernández, RUN Nº 6.554.972-7, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio de la República, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
