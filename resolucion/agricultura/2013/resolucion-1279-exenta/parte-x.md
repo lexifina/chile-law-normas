@@ -1,0 +1,1 @@
+1. Reconócese como área libre de las Moscas de la Fruta: Ceratitis capitata, Anastrepha spp., Bactrocera spp., a la llamada Patagonia Argentina que comprenden las provincias de Neuquén, Río Negro, Chubut, Santa Cruz y Tierra del Fuego de la República Argentina, ubicadas aproximadamente entre los paralelos 37º y 55º de latitud sur.
