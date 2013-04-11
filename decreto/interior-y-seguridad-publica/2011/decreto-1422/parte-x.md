@@ -1,0 +1,1 @@
+Incorpórase al régimen de jornada continua de trabajo previsto en el decreto supremo 1.897, de 1965, del Ministerio del Interior , para los órganos y servicios públicos que integran la Administración Civil del Estado, a la comuna de Tiltil de la Región Metropolitana.
