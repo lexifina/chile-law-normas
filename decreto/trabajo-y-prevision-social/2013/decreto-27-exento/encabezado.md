@@ -1,0 +1,3 @@
+ESTABLECE ORDEN DE SUBROGACIÓN DEL DIRECTOR NACIONAL DEL SERVICIO NACIONAL DE CAPACITACIÓN Y EMPLEO
+Núm. 27 exento.- Santiago, 9 de abril de 2013.- Vistos: Lo dispuesto en los artículos 4, 79 y 81 letra b), todos del decreto con fuerza de ley N°29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N°18.834; el oficio N°9310, de 28 de febrero de 2008 de la Contraloría General de la República, y el decreto supremo N°19, de 22 de enero de 2001, del Ministerio Secretaría General de la Presidencia y la resolución N°1.600, de 2008, de la Contraloría General de la República.
+Decreto:
