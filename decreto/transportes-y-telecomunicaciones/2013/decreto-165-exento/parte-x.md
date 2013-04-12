@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQJ-101, para la comuna de Independencia, Región Metropolitana, por renuncia de su titular, la sociedad Broadcasting y Telecomunicaciones Limitada, RUT Nº 77.357.500-2, de conformidad con lo dispuesto en el artículo 23º de la ley.
