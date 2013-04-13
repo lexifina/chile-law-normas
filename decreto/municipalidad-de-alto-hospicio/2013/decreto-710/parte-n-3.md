@@ -1,0 +1,1 @@
+3.- Sin perjuicio de lo anterior, remítase por el Asesor Urbanista, copia fiel a la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Tarapacá, y a la División de Desarrollo Urbano del mismo Ministerio.
