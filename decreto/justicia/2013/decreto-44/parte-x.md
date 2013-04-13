@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Tomás Lacámara de Camino, RUN N°9.858.374-2, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio de la República, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
