@@ -1,0 +1,1 @@
+2.- Publíquese en extracto el presente Decreto junto con la respectiva Enmienda, por una sola vez en el Diario Oficial, a fin de dar cumplimiento a lo dispuesto en el inciso 14 del artículo 43 de la Ley General de Urbanismo y Construcciones y el inciso final del artículo 2.1.13 de la Ordenanza General de Urbanismo y Construcciones.
