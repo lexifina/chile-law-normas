@@ -1,0 +1,2 @@
+Anótese, notifíquese al correo electrónico indicado a los efectos del proceso tarifario por la interesada, publíquese en la página web de la Subsecretaría y en el Diario Oficial.- Roberto Von Bennewitz Álvarez, Subsecretario de Telecomunicaciones Subrogante.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Geraldine González Santibáñez, Jefa División Política Regulatoria y Estudios.
