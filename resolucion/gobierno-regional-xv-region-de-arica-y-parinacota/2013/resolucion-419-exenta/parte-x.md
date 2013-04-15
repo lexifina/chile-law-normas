@@ -1,0 +1,4 @@
+1. Invalídese la resolución exenta Nº 1.107 de fecha 9 de julio de 2012, que Convoca a concurso de ingreso a la planta de profesionales y Aprueba bases del concurso público de ingreso a la planta profesional al Servicio Administrativo del Gobierno Regional de Arica y Parinacota.
+2. Déjense sin efecto las resoluciones afectas Nos 190, 191, 192 y 193, todas de fecha 28 de agosto de 2012, del Gobierno Regional de Arica y Parinacota.
+3. Déjese sin efecto cualquier otro acto administrativo dictado con posterioridad y a consecuencia de la resolución exenta Nº 1.107, de fecha 9 de julio de 2012, que Convoca a concurso de ingreso a la planta de profesionales y Aprueba bases del concurso público de ingreso a la planta profesional al Servicio Administrativo del Gobierno Regional de Arica y Parinacota.
+4. Publíquese el presente acto administrativo en el Diario Oficial y página web del Gobierno Regional de Arica y Parinacota.
