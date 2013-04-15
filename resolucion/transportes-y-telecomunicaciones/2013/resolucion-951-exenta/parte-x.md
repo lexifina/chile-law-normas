@@ -1,0 +1,1 @@
+Suspender, como medida provisional de conformidad con lo dispuesto en el artículo 32º de la ley Nº 19.880, el Proceso Tarifario de la concesionaria Comunicación y Telefonía Rural S.A. correspondiente al periodo 2014-2019, hasta el 1 de junio de 2013.
