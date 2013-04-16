@@ -1,0 +1,5 @@
+1.- Apruébase la propuesta de Bases Administrativas y Técnicas, Anexos y formato tipo de convenio del "Fondo de Fomento de Medios de Comunicación Social Regionales, Provinciales y Comunales, Año 2013" que serán sometidos a la consideración y aprobación de los respectivos Consejos Regionales, cuyos textos pasan a formar parte integrante de la presente resolución exenta.
+2.- Los Secretarios(as) Regionales Ministeriales de Gobierno ejercerán las facultades que les entrega el Reglamento del Fondo de Fomento de Medios de Comunicación Social Regionales, Provinciales y Comunales, sin necesidad de actos delegatorios por parte de este Ministerio.
+3.- Impútase el gasto efectivamente irrogado al Subtítulo 24, Ítem 03, Asignación 316, del presupuesto vigente para este Ministerio.
+4.- Publíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimare procedentes.
+Las bases administrativas, anexos y formato tipo de convenios que se aprueban por este acto estarán disponibles íntegramente en el sitio web www.fondodemedios.gob.cl.
