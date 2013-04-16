@@ -1,0 +1,2 @@
+Artículo único: Fíjanse los límites del Monumento Histórico "Valle de El Encanto" ubicado a 19 km de la comuna de Ovalle, provincia de Limarí, Región de Coquimbo.
+El área protegida tiene una superficie aproximada de 104,6 hectáreas, como se grafica en el polígono con las letras A-B-C-D-E-F-G-H-I-J-K-L-M-N-Ñ-O-P-Q-R-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
