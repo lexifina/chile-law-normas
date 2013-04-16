@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación de Proyectos Solidarios "CALIZ" ", que podrá usar también el nombre de "O.N.G. Corporación de Proyectos Solidarios "CALIZ" ", con domicilio en la provincia de Arica, Décimo Quinta Región de Arica y Parinacota.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de agosto de 2009, y 8 de septiembre de 2010, otorgadas ante los Notarios Públicos de Arica, don Armando Sánchez Risi, la primera, y don Juan Antonio Retamal Concha, la segunda.
+3.- Remítase copia del presente decreto al Ministerio de Planificación.
