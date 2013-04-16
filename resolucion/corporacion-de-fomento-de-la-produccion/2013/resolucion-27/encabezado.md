@@ -1,0 +1,10 @@
+EJECUTA ACUERDOS DEL COMITÉ DE ASIGNACIÓN DE FONDOS, ADOPTADOS EN SESIONES Nº 3/2013, Nº 4/2013 Y Nº 6/2013; APRUEBA REGLAMENTO DEL "PROGRAMA DE PASANTÍAS ESCOLARES AL EXTRANJERO" Y DEJA SIN EFECTO (SIN TRAMITAR) RESOLUCIÓN (A) Nº 20, DE 2013
+Núm. 27.- Santiago, 5 de abril de 2013.- Visto:
+1. El Acuerdo de Consejo Nº 2.682, de 23 de junio de 2011, que aprobó las normas que regularán el Sistema de Fomento a la Calidad y a la Productividad, puesto en ejecución parcialmente por las resoluciones (E) Nº 2.352, de 2011 y (A) Nº 394, de 2011, ambas de la Vicepresidencia Ejecutiva de CORFO.
+2. Lo dispuesto en el numeral 17, del párrafo tercero, de la letra A, de la resolución (A) Nº 379, de 2011, modificada por la resolución (A) Nº 397, de 2012 y (A) Nº 4, de 2013, todas de la Vicepresidencia Ejecutiva de CORFO.
+3. El Acuerdo del Comité de Asignación de Fondos, adoptado en su sesión Nº 3-2013, celebrada el 21 de febrero de 2013, mediante el cual se aprobó la creación del "Programa de Pasantías Escolares al Extranjero".
+4. El Acuerdo del Comité de Asignación de Fondos, adoptado en su sesión Nº 4-2013, celebrada el 21 de marzo de 2013, mediante el cual se incorporaron modificaciones al Acuerdo individualizado en el Visto anterior.
+5. El Acuerdo del Comité de Asignación de Fondos, adoptado en su sesión Nº 6-2013, celebrada el 4 de abril de 2013, mediante el cual se incorporaron modificaciones al Acuerdo individualizado en el Visto Nº 3.
+6. Lo dispuesto en el artículo tercero inciso séptimo de la ley Nº 19.880, en orden a que las decisiones de los órganos administrativos pluripersonales deben llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+7. Las facultades que me otorga la resolución (A) Nº 379, de 2011, modificada por la resolución (A) Nº 397, de 2012 y (A) Nº 4, de 2013, todas de la Vicepresidencia Ejecutiva de CORFO, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
