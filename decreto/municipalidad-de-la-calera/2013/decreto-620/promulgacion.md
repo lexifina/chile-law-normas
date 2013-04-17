@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- Eduardo Ignacio Martínez Machuca, Alcalde.- Juana Olguín Gálvez, Contralor Municipal (S).- Pablo Prim Solervicens Mortara, Secretario Municipal (S).
