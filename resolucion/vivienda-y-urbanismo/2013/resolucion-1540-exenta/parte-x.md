@@ -1,4 +1,4 @@
-1. Llámase a postulación nacional en condiciones especiales, para el otorgamiento de los siguientes tipos de subsidios del Programa de Protección del Patrimonio Familiar, definidos en el DS N° 255 (V. y U.), de 2006 , y sus modificaciones, que regula ese Programa:
+1. Llámase a postulación nacional en condiciones especiales, para el otorgamiento de los siguientes tipos de subsidios del Programa de Protección del Patrimonio Familiar, definidos en el DS N° 255 (V. y U.), de 2006, y sus modificaciones, que regula ese Programa:
 1.1 Título I, Equipamiento Comunitario y/o
 Mejoramiento del Entorno.
 1.2 Título II, Mejoramiento de la Vivienda,
@@ -36,15 +36,12 @@ El número de proyectos seleccionados en cada Región alcanzará hasta la cantid
 3. Para los casos de Proyectos de Habitabilidad del Título II, Mejoramiento de la Vivienda, que tengan como fin el adaptarla para mejorar la calidad de vida e independencia de integrantes del grupo familiar con discapacidad y/o con movilidad reducida que requieran el uso permanente de silla de ruedas:
 3.1 Establécese un puntaje de 80 puntos adicionales
 a los ya establecidos en el DS N° 255 (V. y U.),
-de 2006, para los proyectos de ampliación de una
-vivienda que tengan por objeto acoger a un
-Adulto Mayor o sea éste quien desee integrar a
-uno o más familiares en su vivienda. Las obras
-podrán ser, entre otras, implementación de
-rampas de acceso, pasamanos, ampliación de vanos
-de puertas, adaptación de baños, ajuste de
-altura de mobiliario (closet, artefactos,
-interruptores, etc.).
+de 2006, para los proyectos de mejoramiento de
+una vivienda. Las obras odrán ser, entre otras,
+implementación de rampas de acceso, pasamanos,
+ampliación de vanos de puertas, adaptación de
+baños, ajuste de altura de mobiliario
+(closet, artefactos, interruptores, etc.).
 3.2 Para definir los estándares de estas obras se
 utilizará como referencia la resolución exenta
 N° 3.563 (V. y U.), de fecha 10 de mayo de 2012,
@@ -226,7 +223,7 @@ en el IT de SST Unifamiliares (5 años).
 5.5.11 Aquellos grupos que estén constituidos por
 hasta un máximo de 30 integrantes, se les
 premiará con 30 puntos adicionales.
-5.6 La obtención de un Subsidio destinado a la instalación de sistemas solares térmicos a través de este llamado, no será impedimento para obtener otros subsidios correspondientes al Título II, del Programa de Protección del Patrimonio Familiar.
+5.6 La obtención de un subsidio destinado a la instalación de sistemas solares térmicos a través de este llamado, no será impedimento para obtener otros subsidios correspondientes al Título II, del Programa de Protección del Patrimonio Familiar. Además, las personas que hayan sido beneficiadas anteriormente con un subsidio de Mejoramiento de la Vivienda, del Título II del Programa de Protección del Patrimonio Familiar, no tendrán impedimento para concursar y ser beneficiados en este llamado, siempre que no se trate del mismo tipo de obras.
 5.7 El Plan de Habilitación Social de los proyectos presentados deberá cumplir además de lo establecido en el DS N° 255 (V. y U.), de 2006, con los siguientes contenidos adicionales:
 5.7.1 Nociones básicas del sistema solar térmico.
 5.7.2 Uso eficiente de la instalación solar térmica.
