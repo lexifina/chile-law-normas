@@ -1,0 +1,3 @@
+1. Revóquese la resolución exenta Nº 254/2010, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Ríos , dejándose, en consecuencia, sin efecto la autorización de funcionamiento al Terminal de Taxis Colectivos Urbanos ubicado en Avda. Pedro Aguirre Cerda Nº 1389, sector Las Ánimas, comuna y ciudad de Valdivia.
+2. El número de vehículos oficialmente inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros en la línea 20 antes individualizada, corresponde a 67.
+3. A contar de esta fecha y hasta cuando el Sindicato de Trabajadores Independientes de Taxis Colectivos Nº 20-40 cuente con un nuevo terminal autorizado, el número máximo de vehículos con los cuales podrá contar el servicio será de 67.
