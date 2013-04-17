@@ -1,0 +1,3 @@
+1.- Nómbrase, a contar del 28 de diciembre de 2012, al señor Matías Villalobos Bottinelli, RUT 15.383.882-8, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la IV Región, en el Estamento Directivo, grado 5 de la EUS, en la ciudad de La Serena.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16° de la ley N° 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2012.
