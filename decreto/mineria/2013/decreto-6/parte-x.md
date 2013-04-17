@@ -1,0 +1,1 @@
+Nómbrase Ministra de Minería Subrogante, a la Ministra Secretaria General de Gobierno, doña Cecilia Pérez Jara, desde el día 11 de febrero de 2013 hasta el día 15 de febrero de 2013, ambas fechas incluidas.
