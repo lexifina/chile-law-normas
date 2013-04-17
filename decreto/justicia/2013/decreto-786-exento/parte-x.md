@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Artística y Cultural Butan", y que podrá usar también el nombre de "Fundación Butan", con domicilio en la provincia de Concepción, VIII Región del Biobío.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de agosto de 2011, 11 de julio y 19 de octubre, ambas de 2012, otorgadas todas ante la Notario Público de Coronel, doña Myriam Sánchez Sepúlveda.
