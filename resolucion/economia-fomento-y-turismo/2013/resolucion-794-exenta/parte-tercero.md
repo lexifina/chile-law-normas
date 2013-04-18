@@ -1,0 +1,1 @@
+Artículo tercero: Aplícase, en el Centro Garrao, inscrito en el Registro Nacional de Acuicultura con el Código 110620, titular la empresa Exportadora Los Fiordos Limitada, ubicada en la ACS 18D, de la Región de Aysén, la medida de cosecha anticipada o de eliminación de la totalidad del centro en un plazo no mayor a 30 días.
