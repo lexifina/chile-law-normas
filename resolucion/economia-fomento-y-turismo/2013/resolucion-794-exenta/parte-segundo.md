@@ -1,0 +1,1 @@
+Artículo segundo: Dispóngase, por el plazo de seis meses, en la macrozona declarada en emergencia sanitaria una o más de las medidas señaladas en el artículo 7 del referido decreto, conforme a las condiciones sanitarias que se presenten y al análisis de los riesgos que el Servicio realice.
