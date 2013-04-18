@@ -1,0 +1,1 @@
+Tercero: Publíquese por la Dirección de Administración y Finanzas, en forma íntegra el presente decreto que incluye la Ordenanza respectiva, en el Diario Oficial con cargo al ítem 22.07001 Servicios de Publicidad del Presupuesto Municipal, como también en la página web del Municipio;
