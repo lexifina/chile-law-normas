@@ -1,0 +1,1 @@
+Artículo segundo: Una vez tramitada, publíquese la presente resolución, por la Secretaría Administrativa y Documental, en el Diario Oficial, fecha desde lo ordenado en este acto administrativo entrará en vigencia, y caducará el 31 de diciembre de 2013.
