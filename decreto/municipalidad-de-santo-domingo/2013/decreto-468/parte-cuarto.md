@@ -1,0 +1,1 @@
+Cuarto: Archívense los originales de la Enmienda Nº 6 al Plan Regulador Comunal de Santo Domingo con todos sus antecedentes, en el Municipio; una copia oficial en el Conservador de Bienes Raíces, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, y en la Secretaría Regional de ese mismo Ministerio;
