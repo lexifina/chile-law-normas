@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 1.383, DE 2006
+Núm. 1.618.- Santiago, 6 de diciembre de 2012.- Vistos: El oficio Nº 9.814, de fecha 3 de diciembre de 2012, del Banco Central de Chile, referente a las funciones para la gestión de la Agencia Fiscal del Fondo de Estabilización Económica y Social y del Fondo de Reserva de Pensiones, y el decreto Nº 1.383, de 2006, del Ministerio de Hacienda, que delega la representación del Fisco para la inversión de los recursos fiscales que indica, designa al Banco Central de Chile en carácter de agente fiscal, y modifica el decreto Nº 1.009, de 1978, del Ministerio de Hacienda, y
+Considerando:
+1. Que, mediante el oficio mencionado en los Vistos, el Banco Central de Chile ha solicitado una modificación a la agencia fiscal referida al Fondo de Reserva de Pensiones (FRP) y al Fondo de Estabilización Económica y Social (FEES), que le fuera solicitada mediante el decreto Nº 1.383, de 2006, del Ministerio de Hacienda, y
+2. Que, para facilitar la lectura del texto resultante y la posterior ejecución de las modificaciones referidas, se ha considerado conveniente reemplazar íntegramente los artículos modificados del decreto mencionado en el Considerando anterior, que contienen la reglamentación de la agencia fiscal referida, dicto el siguiente
+Decreto:
