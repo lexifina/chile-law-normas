@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que la autorización que se otorga por el presente decreto, a la persona jurídica antes individualizada, sólo le habilitará para destinar el inmueble a la finalidad que fundamenta la solicitud.
