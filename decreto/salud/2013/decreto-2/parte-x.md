@@ -1,0 +1,3 @@
+1.- Desígnase a doña Rina Margot Cares Pinochet, RUN 8.145.611-9, en el cargo de Directora del Servicio de Salud Antofagasta, grado 2º EUS, 80% de Asignación de Alta Dirección Pública, en calidad de titular y por un periodo de tres años, a contar del 7 de enero de 2013.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Antofagasta".
