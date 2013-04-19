@@ -1,1 +1,0 @@
-Artículo quinto: Deróganse las resoluciones exentas Nº 38 de 1993, Nº 22 de 1994, Nº 63 de 1995, Nº 5 de 1998, Nº 3 de 1999, Nº 164 de 2002, Nos 393 y 488 de 2003, Nº 206 de 2004, Nos 401 y 822 de 2005, Nos 12 y 17, de 2008, del Jefe del Departamento de Propiedad Industrial, y la resolución exenta Nº 70, de 2009, del Instituto Nacional de Propiedad Industrial.
