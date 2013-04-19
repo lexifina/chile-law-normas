@@ -1,2 +1,0 @@
-Artículo tercero: En los procedimientos de nulidad de registro de patentes de invención, modelos de utilidad, dibujos industriales, diseños industriales, esquemas de trazado o topografías de circuitos integrados, el valor del arancel pericial corresponderá al doble del Arancel Total para cada una de dichas categorías de acuerdo al artículo segundo precedente.
-En este caso, el honorario pericial se pagará por INAPI al perito, después de la entrega del respectivo informe pericial en INAPI, en una cuota.
