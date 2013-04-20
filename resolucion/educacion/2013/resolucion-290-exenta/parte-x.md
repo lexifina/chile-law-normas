@@ -1,0 +1,4 @@
+1º Apruébase el Sistema de Estandarización de Infracciones a la normativa educacional, contenido en el Anexo Nº 1, el cual deberá ser utilizado en la fiscalización de la Superintendencia de Educación a los establecimientos educacionales.
+2º Establécese la tramitación acelerada de los procesos administrativos instruidos respecto de sustentos que admitan dicha aceleración, y en cuya tramitación el sostenedor haya manifestado formalmente su aceptación y allanamiento a todos los cargos formulados.
+3º Los programas de fiscalización, ya iniciados con anterioridad a la dictación del presente acto, continuarán aplicando el anterior Sistema de Estandarización de Infracciones a la normativa educacional, establecido por resolución exenta Nº 16, de 2012, de la Superintendencia de Educación .
+4º Déjese sin efecto la resolución exenta Nº 16, de 2012, de la Superintendencia de Educación , excepto para los efectos señalados en el numeral precedente.
