@@ -1,0 +1,3 @@
+AUTORIZA COLECTA REGIONAL A FUNDACIÓN PUENTE
+Núm. 444 exenta.- Santiago, 15 de marzo de 2013.- Vistos: Lo solicitado por la entidad denominada Fundación Puente, mediante presentaciones de 23.11.2012 y 13.03.2013; lo dispuesto en el DS Nº 955 de 1974 de Interior, y sus modificaciones; la Ley Nº 19.880, sobre Nuevo Procedimiento Administrativo; ley Nº 20.285, sobre Acceso a la Información Pública y su Reglamento; decreto Nº 1.301 de 12.11.2012, que designa Intendente de la Región Metropolitana de Santiago; Art. 2º de la Ley Nº 19.175; y resolución Nº 1.600/08 de la Contraloría General de la República,
+Resuelvo:
