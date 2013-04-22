@@ -1,4 +1,4 @@
-Amplíase, en los siguientes profesionales, la lista de peritos de las regiones que se indican, entre los cuales la entidad expropiante designará a los miembros de la Comisión encargada de determinar el monto provisional de la indemnización en un proceso expropiatorio, de conformidad al decreto supremo Nº 692, de Hacienda , publicado el 7 de diciembre de 1978:
+Amplíase, en los siguientes profesionales, la lista de peritos de las regiones que se indican, entre los cuales la entidad expropiante designará a los miembros de la Comisión encargada de determinar el monto provisional de la indemnización en un proceso expropiatorio, de conformidad al decreto supremo Nº 692, de Hacienda, publicado el 7 de diciembre de 1978:
 REGIÓN DEL BIOBÍO
 Ingenieros Agrónomos
 - Pablo Alex Mansilla Aravena
@@ -45,5 +45,5 @@ Arquitectos
 - Claudia Marcela Alegría Rojas
 - Rodrigo Andrés Muñoz Rojas
 - Bruno Patricio Henríquez Barrera
-- Manuel Enrique Rojas Ramírez
+- Manuel Enrique Rojas Martínez
 - Marilú Ana Burgos Muñoz.
