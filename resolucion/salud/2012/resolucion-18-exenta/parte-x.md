@@ -18,6 +18,9 @@ e) Resguardar como patrimonio de la institución todos los productos generados p
 f) Generar base de datos actualizadas con fondos concursables para investigación científica en el área de Salud Pública.
 g) Promover la evaluación de nuevas y existentes tecnologías en salud en el ámbito de acción del Instituto de Salud Pública de Chile; incluyendo la evaluación de medicamentos, vacunas o inmunógenos, biopreparados, kits de diagnóstico, reactivos, equipos de laboratorios, dispositivos médicos y elementos de protección personal.
 h) Desarrollar, implementar y mantener nuevas tecnologías de análisis informáticos en salud en el ámbito de acción del Instituto de Salud Pública.
+i) Revisar proyectos de investigación que se presenten que soliciten financiamiento interno o externo, que hayan sido previamente visados por la jefatura del respectivo Departamento;
+j) Llevar el registro y monitoreo de todos los estudios que se realicen en el Instituto, sea con financiamiento interno o externo.
+k) Ejercer las demás funciones que le encomiende la Dirección del Instituto.
 4. Incorpórese por la asesoría jurídica de este Instituto, el presente Departamento y sus funciones, en el texto refundido de la resolución exenta Nº335, de 25 de febrero de 2011.
 5.- La presente resolución comenzará a regir a contar del 1º de enero de 2012.
 6. Publíquese en el Diario Oficial y en la página web del Instituto de Salud Pública de Chile.
