@@ -1,0 +1,2 @@
+1. Autorízase a contar del 3 de abril de 2013, la utilización de la firma ológrafa digitalizada del Jefe del Departamento Archivo General o quien lo subrogue, y conjuntamente la impresión del Código de Seguridad denominado "Timbre Digital", en los certificados y documentos expedidos desde la Oficina de Internet.
+2. Déjanse sin efecto a contar del 3 de abril de 2013 las resoluciones exentas Nº 2.889 de 2002, Nº 1.760 de 2003 y Nº 1.759 de 2003.
