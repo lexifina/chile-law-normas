@@ -1,1 +1,0 @@
-Cuarto.- Los interesados podrán consultar y/o adquirir los antecedentes que conforman la presente modificación en el Departamento de Asesoría Urbana de la Ilustre Municipalidad de Coronel, o bien a través del Sitio web http://www.coronel.cl.
