@@ -541,7 +541,8 @@ Internacional y todo tipo de
 El Tepual operaciones aduaneras.
 5. Aeródromo Permanente Paso de personas
 Balmaceda y todo tipo de
-operaciones aduaneras
+operaciones
+aduaneras
 6.Paso Vuriloche Temporal Paso de personas y
 41º13'S operaciones de admisión
 71º51'W y salida temporal de
@@ -598,9 +599,10 @@ Appeleg todo tipo de opera-
 4.Paso Coihaique Permanente Paso de personas y
 45º31'S todo tipo de opera-
 71º33'W ciones aduaneras.
-5.Aeródromo Ocasional Paso de personas y
-Balmaceda todo tipo de opera-
-(Balmaceda) ciones aduaneras.
+5.Aeródromo Permanente Paso de personas
+Balmaceda y todo tipo
+de operaciones
+aduaneras
 6.Paso Huemules Permanente Paso de personas y
 45º55'S todo tipo de opera-
 71º39'W ciones aduaneras.
