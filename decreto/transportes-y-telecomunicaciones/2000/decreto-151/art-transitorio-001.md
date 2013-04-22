@@ -1,1 +1,0 @@
-Artículo 1º transitorio: Carabineros de Chile podrá seguir controlando, hasta el 31 de marzo del 2001, el cumplimiento de las normas de tránsito relativas al control de velocidad con los equipos que tenía en operación al día 29 de mayo del 2000.
