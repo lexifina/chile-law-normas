@@ -1,1 +1,0 @@
-Tercero.- Apruébense las modificaciones señaladas en los puntos anteriores de conformidad a lo indicado en los documentos Memoria Explicativa y Decreto, que conforman el expediente de la presente Modificación de la Ordenanza del Plan Regulador Comunal de Coronel y de la Ordenanza del Plan Seccional Puerto de Coronel, que por el presente decreto se aprueban.
