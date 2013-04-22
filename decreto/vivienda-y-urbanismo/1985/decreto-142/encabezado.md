@@ -1,4 +1,0 @@
-MODIFICA ORDENANZA LOCAL DEL PLAN REGULADOR COMUNAL DE CORONEL EN EL SENTIDO QUE INDICA
-Santiago, 2 Set. 1985.- Hoy se decretó lo siguiente:
-Núm. 142.- Visto: Lo dispuesto en los artículos 2º y 9º de la Ley No. 16.391 y 12º letra i) del DL No. 1.305 de 1976; los artículos 44º y 45º del DFL No. 458 (V. y U.), de 1975, Ley General de Urbanismo y Construcciones; el artículo 550 de la Ordenanza General de Construcciones y Urbanización; el Decreto Alcaldicio No. 223, de 08 de Abril de 1985, de la I. Municipalidad de Coronel; la Resolución Exenta No. 565, de 24 de Julio de 1985, del Sr. Intendente VIII Región del Bío-Bío; el Ordinario No. 815, de 30 de Julio de 1965, de la Secretaría Ministerial de Vivienda y Urbanismo VIII Región del Bío-Bío; el Ordinario No. 276, de 20 de Agosto de 1985, de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo; y, los demás antecedentes que se acompañan,
-Decreto:
