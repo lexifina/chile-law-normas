@@ -1,0 +1,4 @@
+1. Iníciese la elaboración de la Norma de Emisión para Calderas y Procesos de Combustión.
+2. Fórmese un expediente para la tramitación del proceso de elaboración de la referida norma.
+3. Fíjase como fecha límite para la recepción de antecedentes sobre el o los contaminantes a normar, el día hábil setenta, contado desde la fecha de publicación de la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional. Cualquier persona natural o jurídica podrá, dentro del plazo señalado precedentemente, aportar antecedentes técnicos, científicos y sociales sobre la materia a normar. Dichos antecedentes deberán ser fundados y entregarse por escrito en la Oficina de Partes del Ministerio del Medio Ambiente o de la Secretaría Regional Ministerial del Medio Ambiente respectiva.
+4. Publíquese la presente resolución en el Diario Oficial y en un diario o periódico de circulación nacional.
