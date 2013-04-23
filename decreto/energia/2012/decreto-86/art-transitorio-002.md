@@ -1,0 +1,1 @@
+Artículo 2° transitorio.- Lo dispuesto en el Título II del presente Reglamento se aplicará a partir del proceso de fijación de los Precios de Nudo de Corto Plazo que se inicie con posterioridad a la publicación en el Diario Oficial del presente Reglamento.
