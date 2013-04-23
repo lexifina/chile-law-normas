@@ -1,0 +1,2 @@
+Décimo.- La Unidad Centro de Atención Laboral estará bajo la dependencia funcional y jerárquica del Jefe del Departamento de Atención de Usuarios, y tendrá a su cargo las siguientes líneas de atención: Atención Telefónica; Consultas vía correo electrónico; Denuncias y Reclamos en Línea; Sistema de Apoyo al Cumplimiento (SAC).
+Además, le corresponderá realizar todas aquellas tareas que le sean asignadas por la Jefatura Institucional y Departamental.

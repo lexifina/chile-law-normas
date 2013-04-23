@@ -1,0 +1,2 @@
+Séptimo.- La Unidad de Atención Virtual estará bajo la dependencia funcional y jerárquica del Jefe del Departamento de Atención de Usuarios, y será responsable de las siguientes líneas de atención: Centro de Consultas del Sitio Web Institucional (Consulta Frecuente), OIRS Virtual, Terminales Auto Consulta. Asimismo, deberá brindar asistencia técnica a la Unidad Centro de Atención Laboral.
+Además, le corresponderá realizar todas aquellas tareas que le sean asignadas por la Jefatura Institucional y Departamental.
