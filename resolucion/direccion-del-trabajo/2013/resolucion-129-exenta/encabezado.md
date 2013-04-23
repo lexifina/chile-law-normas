@@ -1,0 +1,22 @@
+FIJA LA ESTRUCTURA, OBJETIVOS Y FUNCIONES DEL DEPARTAMENTO DE ATENCIÓN DE USUARIOS Y DEJA SIN EFECTO RESOLUCIÓN Nº 1.379 EXENTA, DE 2010
+Núm. 129 exenta.- Santiago, 25 de enero de 2013.- Vistos:
+1. Lo dispuesto en los artículos 3º, 5º, 11º y 31º, inciso segundo, de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado;
+2. Las facultades que me confiere lo dispuesto en el artículo 5º, letras f) y p), del DFL Nº 2, de 1967, del Ministerio del Trabajo y Previsión Social, Ley Orgánica de la Dirección del Trabajo;
+3. Las normas de la Ley Nº 19.880, sobre Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado;
+4. La resolución Nº 1.600, del año 2008, de la Contraloría General de la República;
+5. La resolución exenta Nº 1.379, del año 2010, de la Sra. Directora del Trabajo, que estableció el Departamento de Atención de Usuarios;
+6. La resolución exenta Nº 972, del año 2012, de la Sra. Directora del Trabajo, que deja sin efecto resolución que indica y fija la estructura, funciones y atribuciones de las Direcciones Regionales del Trabajo.
+Considerando:
+1. Que, mediante la resolución exenta Nº 1.379, de 26 de noviembre de 2010, de la señora Directora del Trabajo, se estableció en la organización interna de la Dirección del Trabajo, el Departamento de Atención de Usuarios.
+2. Que, en la citada norma se resolvió en su Resuelvo Primero, numeral 1, la Estructura Interna del Departamento de Atención de Usuarios.
+3. Que, se hace necesario contar con una Subjefatura del Departamento que subrogue al jefe con sus mismas atribuciones y facultades.
+4. Que, se requiere contar con una estructura organizativa interna que permita al Departamento de Atención a Usuarios contribuir de mejor manera al logro de la misión y objetivos estratégicos institucionales.
+5. Que, la estructura interna debe dar respuesta a las necesidades de todas las líneas de trabajo del Departamento, en sus funciones orientadas a mejorar la calidad de atención al usuario y, apoyar técnica y funcionalmente a los funcionarios de atención a usuarios.
+6. Los objetivos que se ha trazado la Dirección del Trabajo, en cuanto a optimizar sus procesos operativos y de gestión, apoyándose en el desarrollo tecnológico, mejorando continuamente la calidad, cobertura y oportunidad en la prestación de sus servicios a los ciudadanos, hace indispensable contar con un Departamento con una estructura que responda a estos objetivos.
+7. Los acuerdos de planificación estratégica adoptados por la autoridad nacional del Servicio y su equipo directivo, orientados a mejorar la coordinación institucional, a rediseñar la organización y dependencia funcional de determinadas áreas de trabajo, como asimismo, a elevar la calidad de las prestaciones que se entregan a los usuarios de la Dirección del Trabajo y a la ciudadanía en general, hacen indispensable que el Departamento de Atención de Usuarios entregue institucionalidad a la gestión de la atención de usuarios y unifique el diseño de políticas y actividades relacionadas con esta materia, centralizando las funciones actualmente ejecutadas por las distintas dependencias y unidades operativas del Servicio.
+8. La responsabilidad de la Dirección del Trabajo, como institución pública, de ir adecuando su actividad operativa a objeto de mejorar sustancialmente tanto la capacidad como la calidad de las respuestas y la atención a los usuarios.
+9. La obligación de otorgar una atención uniforme, eficiente y eficaz a nuestros usuarios, dando estricto cumplimiento a sus derechos como ciudadanos que interactúan con la administración.
+10. La necesidad de coordinar con los demás Departamentos y Oficinas del Servicio los diversos tópicos de interés del Usuario que son parte fundamental de la misión de esta institución, sin perjuicio de los productos, procesos y competencias propios de cada Departamento.
+11. Dados los objetivos que se han trazado, y la necesidad de cumplir sus funciones de manera descentralizada, el Departamento de Atención de Usuarios contará con la colaboración funcional y administrativa de los Coordinadores de Gestión y Desarrollo a lo largo del país.
+12. Que, en virtud de estos objetivos y obligaciones se hace necesario dejar sin efecto la resolución exenta Nº 1.379, del año 2010, de la Sra. Directora del Trabajo, que estableció el Departamento de Atención de Usuarios.
+Resuelvo:

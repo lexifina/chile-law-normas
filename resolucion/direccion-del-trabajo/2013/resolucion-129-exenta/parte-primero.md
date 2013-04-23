@@ -1,0 +1,1 @@
+Primero.- El "Departamento de Atención de Usuarios" tiene por misión fijar los lineamientos estratégicos y funcionales de la Institución en el ámbito de la atención a las personas, y ser la dependencia responsable de las distintas vías a través de las cuales los usuarios solicitan y/o reciban los servicios de la Dirección del Trabajo.
