@@ -1,0 +1,6 @@
+AMPLÍA TERRITORIO SUJETO A CONTROL OBLIGATORIO DE SIREX NOCTILIO FABRICIUS, EN LA COMUNA DE NACIMIENTO, DE LA REGIÓN DEL BIOBÍO
+Núm. 557 exenta.- Concepción, 11 de abril de 2013.- Vistos: Lo dispuesto en la Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley N° 3.557, de 1980, sobre Protección Agrícola; la resolución N° 2.758, de 27 de mayo de 2009, del señor Director Nacional del Servicio Agrícola y Ganadero, y sus modificaciones, que declara el Control Obligatorio de la avispa de la madera del pino Sirex noctilio Fabricius; la resolución N° 1.973, de 2011, de esta Dirección Regional; la resolución N° 1.406, de 16 de marzo de 2012, modificada por resolución N° 775, de 7 de febrero de 2013, ambas del señor Director Nacional; la resolución N° 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1.- Que, como resultado de actividades de vigilancia fitosanitaria realizadas por el Servicio, se ha detectado la presencia de árboles de Pinus radiata infestados por Sirex noctilio en el área libre, comuna de Nacimiento, de la Región del Biobío.
+2.- Que se hace necesario extender las medidas fitosanitarias establecidas en la resolución N° 1.973, de 2011, señalada en los vistos, a la nueva área en que se ha detectado el insecto.
+Resuelvo:
