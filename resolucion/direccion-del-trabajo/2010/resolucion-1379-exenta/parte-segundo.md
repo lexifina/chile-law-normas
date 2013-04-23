@@ -1,1 +1,0 @@
-Segundo.- El Departamento de Atención de Usuarios tendrá a su cargo la supervisión, monitoreo, control y mejora continua de las siguientes líneas de atención, a las que les corresponderán las funciones que en cada caso se indican:

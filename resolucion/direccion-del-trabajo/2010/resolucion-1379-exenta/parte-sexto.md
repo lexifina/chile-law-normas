@@ -1,1 +1,0 @@
-Sexto.- El Departamento de Atención de Usuarios, comenzará a ejercer las funciones administrativas y operativas que el presente acto administrativo le encomienda a contar del día 1º de diciembre de 2010.
