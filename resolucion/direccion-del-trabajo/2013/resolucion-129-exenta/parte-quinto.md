@@ -1,0 +1,1 @@
+Quinto.- La Subjefatura del Departamento de Atención de Usuarios tendrá como función subrogar al Jefe/a del Departamento, controlar y coordinar las tareas encomendadas a cada una de las Unidades del Departamento, como asimismo todas aquellas que le encomiende la Jefatura del Departamento y la Directora del Trabajo.
