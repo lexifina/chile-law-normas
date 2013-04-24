@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Nacional Amigos de la Flauta", concedida por decreto exento N° 1.072, de 26 de marzo de 2004, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Organización No Gubernamental de Desarrollo Corporación Nacional Amigos de la Flauta" al "Hogar de Cristo", según lo dispuesto en el artículo cuadragésimo sexto de los estatutos sociales.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispuesto por el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
