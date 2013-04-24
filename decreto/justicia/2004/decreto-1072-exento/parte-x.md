@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Organización No Gubernamental de Desarrollo Corporación Nacional Amigos de la Flauta", que podrá usar también el nombre "O.N.G. CORNAF", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 610-2000, con fecha 14 de enero de 2000, y las escrituras públicas de fechas 30 de julio de 2001 y 30 de septiembre de 2003, otorgadas en la Notaría Pública de Santiago de don René Benavente Cash.
-3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
