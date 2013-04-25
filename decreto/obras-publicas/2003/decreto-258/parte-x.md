@@ -58,6 +58,7 @@ Almagro:
 . El tramo urbano de la Ruta S-52, desde el límite urbano Norte hasta el límite urbano Sur; a través de Diego de Almagro.
 Barros Arana:
 . El tramo urbano de la Ruta S-60, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de 4 Sur.
+. El tramo urbano de la Ruta S-488, desde Calle 4 Sur hasta el límite urbano norte, a través de calle 3 Oriente.
 Capitán Pastene:
 . El tramo urbano de la Ruta R-90-P, desde el límite urbano Sur hasta el límite urbano Oriente; a través de: Camino a Tirúa, Av. Circunvalación, Manuel Rodríguez y Camino a Lumaco.
 Carahue:
@@ -85,7 +86,7 @@ Galvarino:
 General López:
 - El tramo urbano de la Ruta S-273, desde el límite urbano Sur hasta Ruta S-31, a través de Luis Cruz Martínez e Ignacio Carrera Pinto.
 Hualpín
-El tramo urbano de la Ruta S-60, desde el límite urbano norte hasta el límite urbano sur, a través de Avenida Esperanza, calles Manuel Plaza, Alessandri, Prat y Camino a Toltén.
+. El tramo urbano de la Ruta S-60, desde el límite urbano norte hasta el límite urbano sur, a través de Avenida Esperanza, calles Manuel Plaza, el par vial conformado por las calles Alessandri y O'Higgins, Prat y Camino a Toltén.
 Labranza:
 . El tramo urbano de la Ruta S-30-40, desde el límite urbano Poniente hasta el límite urbano Oriente; a través de 1 Norte.
 Las Hortensias:
