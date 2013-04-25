@@ -1,0 +1,3 @@
+1º Renuévase la designación de don Mario Fernández Rodríguez, RUN Nº 6.786.978-8, ingeniero civil, en el cargo de Director Nacional de Vialidad Ministerio de Obras Públicas, Jefe Superior de Servicios, grado 1ºC de la Escala Única de Sueldos, con residencia en Santiago, por un período de tres años, a contar del 26 de noviembre de 2012.
+2º Establécese, por razones de imprescindible necesidad del Servicio, que el Sr. Fernández Rodríguez deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3º Páguense las remuneraciones correspondientes, con cargo a los fondos de la Dirección Nacional de Vialidad, contemplados en la Ley de Presupuestos del año 2012, a través de la Dirección de Contabilidad y Finanzas.
