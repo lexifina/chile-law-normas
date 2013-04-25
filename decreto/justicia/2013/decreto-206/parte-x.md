@@ -1,0 +1,4 @@
+1.- Apruébase el acuerdo de disolución de la entidad denominada "Hogar Infantil Las Palmas", adoptado en reunión de Junta Directiva, efectuada el día 8 de noviembre de 2012, cuya acta fue reducida a escritura pública de fecha 9 de noviembre de 2012, otorgada ante el Notario Público de La Cisterna, doña Claudia Marcela Gómez Lucares.
+2.- Cancélese la personalidad jurídica de la entidad denominada "Hogar Infantil Las Palmas", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago y declárese disuelta la entidad.
+3.- Destínense los bienes y el patrimonio de la entidad disuelta al "Servicio Nacional de Menores".
+4.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, de conformidad a lo dispuesto en el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
