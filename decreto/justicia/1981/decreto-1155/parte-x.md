@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Hogar Infantil Las Palmas", con domicilio en la provincia de Santiago. Región Metropolitana de Santiago.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos de que dan testimonio las escrituras públicas de fechas 29 de Agosto de 1980 y 30 de Abril de 1981, otorgadas ante los notarios públicos de Santiago don Fernando Alzate Claro, suplente del titular don Bernardo Hojman Pezoa y ante este último, respectivamente.
-3.- La fundación cuya personalidad jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley Nº 349, y sus modificaciones.
