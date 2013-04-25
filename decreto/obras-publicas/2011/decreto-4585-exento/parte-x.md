@@ -1,4 +1,0 @@
-1.- Sustitúyase el acápite 12º (párrafo), del numeral 5º, del decreto Nº 258, de 2003, del Ministerio de Obras Públicas , por el siguiente tenor:
-. "Hualpín
-El tramo urbano de la Ruta S-60, desde el límite urbano norte hasta el límite urbano sur, a través de Avenida Esperanza, calles Manuel Plaza, Alessandri, Prat y Camino a Toltén".
-2.- Téngase presente que las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza y de los Planes Reguladores, como lo ha declarado la Contraloría General de la República en el dictamen Nº 5207, de 2001, entre otros.
