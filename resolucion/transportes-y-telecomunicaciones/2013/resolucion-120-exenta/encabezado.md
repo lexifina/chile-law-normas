@@ -1,0 +1,4 @@
+FIJA TRAZADOS DE INGRESO Y SALIDA DE BUSES RURALES DESDE Y HACIA LA CIUDAD DE RÍO NEGRO, POR VÍAS QUE INDICA
+Núm. 120 exenta.- Puerto Montt, 4 de abril de 2013.- Visto: Lo dispuesto en la ley Nº 18.059; el decreto supremo Nº 212/92, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, y la normativa vigente que le sea aplicable.
+Considerando: El oficio Ord. Nº Tra 581-011 de fecha 22.03.2013, del Sr. Carlos Schwalm Urzúa, Alcalde de la Ilustre Municipalidad de Río Negro, mediante el cual solicita a esta Secretaría, se establezcan los recorridos de ingreso y salida a dicha ciudad, de los buses rurales, solicitud que es apoyada por el Informe de Trazados de Ingreso y Salida de Locomoción Colectiva Rural, emitido por el Sr. Marcelo Alberto Lagos Adad, Comisario de Carabineros de Chile de la 2ª Comisaría de Río Negro.
+Resuelvo:
