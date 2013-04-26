@@ -1,0 +1,1 @@
+Artículo cuarto: El Sr. Poblete Aedo tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Tendrá derecho a un 89% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 539, de 2011, del Ministerio de Hacienda.
