@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona Infectada por el Virus de Anemia Infecciosa del Salmón (ISAv) el área que comprende un halo de 16,2 millas náuticas en torno al Centro Garrao, inscrito en el Registro Nacional de Acuicultura con el número 110620, cuyas coordenadas UTM son las siguientes: X 598635 Y 5082273 y la Agrupación de Concesiones de Acuicultura de Salmónidos número 20.
