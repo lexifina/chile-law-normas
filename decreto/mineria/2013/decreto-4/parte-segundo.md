@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, la persona recientemente designada asumirá sus funciones a contar del 3 de enero de 2013, sin esperar la total tramitación del presente decreto.
