@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 3 de enero de 2013, al ingeniero comercial don Julio Alfonso Poblete Costa, cédula nacional de identidad Nº 6.601.927-6, como Director Nacional del Servicio Nacional de Geología y Minería, categoría 1, en calidad de titular.
