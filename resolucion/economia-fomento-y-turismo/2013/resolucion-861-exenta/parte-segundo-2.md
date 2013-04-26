@@ -1,0 +1,1 @@
+Artículo segundo: Comuníquese la presente resolución a cada uno de los titulares de los centros de cultivo que integran el área declarada de emergencia sanitaria, sin perjuicio de su publicación en el Diario Oficial.
