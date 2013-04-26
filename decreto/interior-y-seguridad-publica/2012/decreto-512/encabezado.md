@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 196, DE 2011, QUE APROBÓ EL REGLAMENTO QUE REGULA LOS APORTES REEMBOLSABLES DESTINADOS A INICIATIVAS DE INVERSIÓN DE LAS MUNICIPALIDADES PARA EL DESARROLLO DE LAS CIUDADES
+Núm. 512.- Santiago, 18 de mayo de 2012.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile; en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en la Ley de Presupuestos del Sector Público 2012, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, la ley Nº 20.557, de Presupuestos del Sector Público 2012, considera recursos en el presupuesto de la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior y Seguridad Pública, destinados a la entrega de aportes reembolsables a las municipalidades que se determinen, para el financiamiento de iniciativas de inversión para el desarrollo de las ciudades.
+2. Que la citada ley en la Glosa Nº 05 del Programa 03 del presupuesto correspondiente a la Subsecretaría de Desarrollo Regional y Administrativo, dispone que la aplicación de los recursos que considera se regirá por lo establecido en el decreto supremo Nº 196, de 2011, del Ministerio del Interior y Seguridad Pública.
+3. Que, para agilizar el desarrollo del programa respectivo es necesario introducir modificaciones al decreto Nº 196, antes citado.
+Decreto:
