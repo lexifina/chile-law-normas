@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 18 de enero de 2013, en calidad de titular, a don Jorge Carlos Poblete Aedo, RUT Nº 12.862.375-2, de profesión ingeniero civil industrial, en el cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas (Junaeb), grado 4º EUS, 1º nivel jerárquico de alta dirección pública, con residencia en Santiago.
