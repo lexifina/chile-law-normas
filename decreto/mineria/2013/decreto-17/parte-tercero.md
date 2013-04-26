@@ -1,0 +1,1 @@
+Artículo tercero: Impútese el gasto correspondiente al Subtítulo 21, Ítem 01, Asignación 001, del presupuesto vigente de la Secretaría y Administración General del Ministerio de Minería para el año 2013.
