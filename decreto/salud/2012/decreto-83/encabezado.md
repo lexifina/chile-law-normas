@@ -1,0 +1,3 @@
+FIJA ESTABLECIMIENTOS RURALES DE DESEMPEÑO DIFÍCIL DE ATENCIÓN PRIMARIA DE SALUD, PERÍODO 2013 A 2017, Y MODIFICA DECRETO Nº 130, DE 2010
+Núm. 83.- Santiago, 27 de diciembre de 2012.- Visto: Lo dispuesto en los artículos 28 y 30 de la ley Nº 19.378; en los artículos 77 a 81 del Reglamento de Carrera Funcionaria del Personal Regido por el Estatuto de Atención Primaria de Salud Municipal, contenido en el decreto Nº 1.889, de 1995, del Ministerio de Salud; en los artículos 4º y 7º DFL Nº 1, de 2005, del Ministerio de Salud y teniendo presente las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República,
+Decreto:
