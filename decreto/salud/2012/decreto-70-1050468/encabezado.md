@@ -1,0 +1,3 @@
+DECLARA VACANTE CARGO DE DIRECTOR DEL SERVICIO DE SALUD CONCEPCIÓN
+Núm. 70.- Santiago, 15 de noviembre de 2012.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 148º del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; la carta de petición de renuncia notificada al Director del Servicio de Salud Concepción por el Subsecretario de Redes Asistenciales con fecha 13 de noviembre de 2012, y teniendo presente que dicha renuncia no voluntaria no fue presentada dentro del plazo a que se refiere el inciso segundo del citado artículo 148°,
+Decreto:
