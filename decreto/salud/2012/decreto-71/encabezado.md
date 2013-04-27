@@ -1,0 +1,3 @@
+DESIGNA COMO DIRECTOR SUPLENTE DEL SERVICIO DE SALUD CONCEPCIÓN A DON CARLOS MANUEL VERA BUGUEÑO
+Núm. 71.- Santiago, 15 de noviembre de 2012.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en los artículos 7º letra c) y 14º del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y el artículo quincuagésimo noveno de la ley Nº 19.882,
+Decreto:
