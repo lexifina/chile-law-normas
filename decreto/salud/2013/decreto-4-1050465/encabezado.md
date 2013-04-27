@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DE DON NIBALDO LIONEL MORA ORTEGA AL CARGO DE DIRECTOR DEL SERVICIO DE SALUD METROPOLITANO CENTRAL
+Núm. 4.- Santiago, 15 de enero de 2013.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en los artículos 148 y 154 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834; el artículo quincuagésimo octavo de la ley Nº19.882; y teniendo presente la renuncia no voluntaria presentada por el Sr. Nibaldo Lionel Mora Ortega al cargo de Director del Servicio de Salud Metropolitano Central,
+Decreto:
