@@ -1,0 +1,1 @@
+Artículo quinto: Vélese por el Departamento de Fomento de las Artes e Industrias Creativas, en coordinación con la Secretaría del Fondo de Fomento Audiovisual, el fiel cumplimiento de lo ordenado en el artículo precedente.
