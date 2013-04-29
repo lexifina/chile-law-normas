@@ -2907,12 +2907,14 @@ de transacción obtenido de la web del Servicio
 de Tesorerías, en caso de pago electrónico y
 una copia de la DIN con las modificaciones
 introducidas a través de la SMDA.
-O En caso que la devolución esté afecta al
-trámite de toma de razón por Contraloría
-(devoluciones sobre 400 UTM), se deberán
+O En caso que la devolución esté af eResolución 3928, HACIENDA
+Nº 1 1.1
+D.O. 16.05.2013cta al
+trámite de toma de razón por Contraloría,
+(devoluciones sobre 2.500 UTM), se deberán
 adjuntar los originales de los documentos de
-base para ser enviados a Contraloría General
-de la República.
+base para ser enviados a Contraloría
+General de la República
 b) La Aduana deberá:
 O Revisar si procede aceptar la solicitud.
 O Confirmar en el sistema computacional la
@@ -2952,54 +2954,99 @@ Subdirección de Fiscalización de esta
 Dirección Nacional.
 --------------------------------------------------------
 7El interés bancario por mercancías acogidas a almacén particular, código de cuenta 270, no puede ser objeto de devolución por este concepto.
-2.7.2 Devoluciones en que la DIN tramitada bajo
-régimen general cambia parcialmente al
-régimen del Acuerdo que se invoca
+2.7.2 Devoluciones en que la DIN tra mResolución 3928, HACIENDA
+Nº 1 1.2
+D.O. 16.05.2013itada
+bajo régimen general cambia
+parcialmente al régimen del Acuerdo
+que se invoca
 a) El Despachador deberá:
-O Presentar ante la Aduana de tramitación de la
-declaración de importación, dentro del plazo
-que permite el Acuerdo Comercial respectivo,
-una SMDA en forma manual, modificando sólo
-aquellos datos de la declaración de ingreso
-que correspondan al ítem beneficiado con el
-Acuerdo, sin modificar los datos Régimen de
-Importación, Acuerdo Comercial y Forma de
-Pago.
-O Adjuntar una copia del certificado de origen,
-copia de la declara-ción debidamente cancelada
-y cualquier otro antecedente que el Servicio
-le solicite.8
-b) El fiscalizador de la Aduana designado deberá:
+O Presentar ante la Aduana de tramitación de
+la declaración de importación, dentro del
+plazo que permite el Acuerdo Comercial
+respectivo, una SMDA por vía electrónica,
+una vez que cuente con el certificado de
+origen respectivo o documento que lo
+sustituya.
+Para la confección de estas SMDA se
+deberán tener presentes las siguientes
+instrucciones:
+i. Como régimen de importación se deberá
+señalar el Acuerdo Comercial al que
+se acoge parcialmente la importación.
+ii. En cada uno de los ítems beneficiados
+con el Acuerdo se deberán señalar los
+datos que se exigen en el ítem
+respectivo asociados a dicho Acuerdo,
+esto es, Código Arancelario del
+Tratado y Acuerdo Comercial, además
+de los restantes datos exigidos en el
+ítem.
+iii. En cada uno de los ítems en que se
+mantiene la aplicación de régimen
+general, se debe señalar el código de
+Acuerdo 890, con lo que el sistema
+aceptará la aplicación de los
+derechos e impuestos que afectan a
+las mercancías declaradas en dicho
+ítem, conforme a régimen general de
+importación.
+O Solicitar la emisión de la correspondiente
+resolución de devolución ante la Aduana de
+tramitación de la declaración de
+importación, una vez aprobada la SMDA por
+el sistema computacional. A esta solicitud
+se deberá adjuntar una copia de la DIN con
+la constancia del pago de los gravámenes o
+presentar la constancia del aviso de
+transacción obtenido de la web del
+Servicio de Tesorerías, en caso de pago
+electrónico, y una copia de la DIN con las
+modificaciones introducidas a través de la
+SMDA.
+O En caso que la devolución esté afecta al
+trámite de toma de razón por Contraloría,
+(devoluciones sobre 2.500 UTM), se deberán
+adjuntar los originales de los documentos
+de base para ser enviados a Contraloría
+General de la República.
+b) La Aduana deberá:
 O Revisar si procede aceptar la solicitud.
-O Verificar los antecedentes presentados y la
-correcta confección de la solicitud.
-O Aprobar la solicitud mediante su firma y
-timbre. Esta SMDA no deberá ser ingresada al
-sistema computacional.
+O Confirmar en el sistema computacional la
+aprobación de la SMDA.
+O Cuando lo estime pertinente, solicitar los
+antecedentes de respaldo de la operación,
+en forma previa a la emisión de la
+resolución de devolución.
 O Dictar una resolución de devolución en los
-términos establecidos en el numeral 3 de este
-Capítulo, ordenando la devolución de los
-montos correspondientes. Además, en estos
-casos se deberá señalar en forma destacada en
-su parte resolutiva, el siguiente párrafo: "Se
-hace presente que la modificación del
-documento de destinación aduanera que implica
-este reembolso de derechos no se encuentra
-registrada en el sistema informático de
-Aduana, para que el Servicio de Tesorerías
-excluya a estas operaciones de la validación
-computacional que se requiere para el
-procedimiento general de devoluciones".
-O Enviar una copia de la resolución de
-devolución a la Oficina de la Tesorería
-Provincial o Comunal que corresponda.
-O Entregar al interesado una copia de la SMDA y
-una copia de la resolución de devolución. El
-interesado deberá acudir ante el Servicio de
+términos establecidos en el numeral 3 de
+este Capítulo, ordenando la devolución de
+los montos cancelados en exceso. Para la
+emisión y notificación de la resolución de
+devolución, la Aduana dispondrá de un
+plazo máximo de 10 días hábiles, a contar
+de la fecha de recepción de la solicitud.
+O Entregar al interesado una copia de la
+resolución de devolución. El interesado
+deberá acudir ante el Servicio de
 Tesorerías para solicitar la devolución
-correspondiente, una vez transcurrido un plazo
-de 16 días hábiles contado desde la fecha de
-aceptación a trámite de la SMDA.
+correspondiente, una vez transcurrido un
+plazo de 16 días hábiles contado desde la
+fecha de aceptación a trámite de la SMDA.
+O Enviar una copia de la resolución de
+devolución a la oficina de la Tesorería
+Provincial o Comunal que corresponda.
+O Fiscalizar periódicamente, en forma
+selectiva en base a factores de riesgo,
+aquellas operaciones de importación
+respecto a las cuales se presentaron SMDA
+en forma electrónica para solicitar el
+reembolso de gravámenes aduaneros por
+modificación del régimen de importación.
+Los resultados de dicha fiscalización
+deberán ser informados al Departamento de
+Agentes Especiales de la Subdirección de
+Fiscalización de la Dirección Nacional.
 2.7.3 Devolución de derechos de productos
 afectos a contingentes arancelarios
 a) El Despachador deberá:
