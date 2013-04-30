@@ -1,2 +1,0 @@
-1.-. Concédese personalidad jurídica a la entidad denominada "Iglesia Apostólica Pentecostal Autónoma", con domicilio en la ciudad de Talca, provincia del mismo nombre, VII Región, del Maule.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 4 de Abril de 1979, otorgada ante el notario público interino de Talca, don Jorge Albornoz Sepúlveda, y de 13 de Agosto del mismo año, otorgada ante el notario público de Talca, don Ignacio Vidal Domínguez.
