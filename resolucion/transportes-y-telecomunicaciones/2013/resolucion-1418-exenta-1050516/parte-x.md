@@ -1,0 +1,1 @@
+Déjense sin efecto los oficios circulares Nº 37 de 16 de marzo y Nº 103 de 8 de octubre, todos ellos de 2012, de la Subsecretaría de Telecomunicaciones, individualizados en las letras h) e i) de los Vistos, en virtud de lo señalado en los considerandos anteriores.
