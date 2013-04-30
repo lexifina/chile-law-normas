@@ -1,2 +1,2 @@
-1º Prorrógase por un año lo dispuesto en el numeral 3.- de la resolución exenta Nº 850, de fecha 21 de abril de 2011 , del Servicio Nacional de Pesca, publicada en el Diario Oficial de 9 de mayo de 2011.
+1º Prorrógase por un año lo dispuesto en el numeral 3.- de la resolución exenta Nº 850, de fecha 21 de abril de 2011, del Servicio Nacional de Pesca, publicada en el Diario Oficial de 9 de mayo de 2011.
 2º Aquellas embarcaciones que se encuentren en la situación prevista en el numeral 3.- de la resolución exenta Nº 850 antes citada, deberán acreditarlo mediante un certificado expedido por la Capitanía de Puerto respectiva.
