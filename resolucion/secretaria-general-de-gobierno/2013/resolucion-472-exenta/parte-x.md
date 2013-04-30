@@ -1,0 +1,1 @@
+Desígnase como Secretario Ejecutivo del Fondo de Fortalecimiento de las Organizaciones de Interés Público a don Julio César Tolentino Toro, RUT 15.354.381-K, profesional contratado, grado 6 EUS, del Ministerio Secretaría General de Gobierno, a contar de esta fecha.
