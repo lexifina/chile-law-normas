@@ -1,0 +1,1 @@
+Artículo segundo: Los nuevos integrantes del Consejo de Calificación Cinematográfica, señalados en el artículo anterior, han jurado ser hábiles para desempeñar el cargo para el cual han sido designados.
