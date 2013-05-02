@@ -1,0 +1,1 @@
+Artículo transitorio: Sin perjuicio de lo dispuesto en este decreto, las personas que a la fecha de su entrada en vigencia cuenten con el calificativo de "Auxiliar de Farmacia" o el de "Práctico de Farmacia", mantendrán dicha condición.
