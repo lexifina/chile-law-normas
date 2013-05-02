@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Loreto Silva Rojas, Ministra de Obras Públicas.- Jaime Mañalich Muxi, Ministro de Salud.- Hernán de Solminihac Tampier, Ministro de Minería.
+Lo que comunico a Ud. para su conocimiento.- Ricardo Irarrázabal Sánchez, Subsecretario del Medio Ambiente.
