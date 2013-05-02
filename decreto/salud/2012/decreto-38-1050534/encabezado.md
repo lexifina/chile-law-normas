@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 466, DE 1984, REGLAMENTO DE FARMACIAS, DROGUERÍAS, ALMACENES FARMACÉUTICOS, BOTIQUINES Y DEPÓSITOS AUTORIZADOS
+Núm. 38.- Santiago, 2 de agosto de 2012.- Visto: Lo dispuesto en el Libro V del Código Sanitario, decreto con fuerza de ley Nº 725, de 1967, de este Ministerio de Salud, en especial, lo indicado en el inciso segundo de su artículo 112º; lo establecido en el decreto supremo Nº 466, de 1984, también de esta Cartera de Estado; lo solicitado mediante el oficio ordinario Nº 977, de 25 de julio de 2011, del Ministerio Secretaría General de la Presidencia; lo manifestado por la División de Políticas Públicas Saludables y Promoción de la Subsecretaría de Salud Pública, mediante sus memorandos Nos B35/694, de 8 de agosto de 2011, y B35/554, de fecha 15 de junio de 2012, y las facultades que me confiere el artículo 32 Nº 6, de la Constitución Política de la República.
+Considerando:
+- La necesidad de establecer un marco reglamentario apropiado y acorde con la realidad sanitaria actual, para los requisitos y el otorgamiento de la categoría de Auxiliar de Farmacia;
+- Que la venta de productos farmacéuticos para uso humano se realiza en farmacias, supervisada por el Químico Farmacéutico y asistida por el auxiliar de farmacias, quien para el adecuado desempeño de sus funciones, debe poseer requisitos mínimos de idoneidad;
+- Que se requiere acreditar fehacientemente el cumplimiento de requisitos básicos para desempeñar la labor de auxiliar de farmacia, controlando de esta forma los posibles riesgos asociados a su actividad;
+- Que, en mérito de lo anteriormente expuesto, dicto el siguiente
+Decreto:
