@@ -1,0 +1,6 @@
+1º. Declárese, a propuesta de la Corporación Nacional de Desarrollo Indígena, por medio del Consejo Nacional de la Corporación Nacional de Desarrollo Indígena, como Área de Desarrollo Indígena, conforme a lo dispuesto en el artículo 26º de la ley Nº 19.253 , al espacio territorial ubicado en la Región de la Araucanía, provincia de Malleco, comuna de Ercilla, entre los siguientes límites:
+Al Norte: Río Malleco;
+Al Oeste: Camino Colonia Lolenco Collipulli - por Chiguaigue, camino Colonia Lolenco - Colonia Manuel Rodríguez, camino Casas Alboyanco camino San Luis;
+Al Sur: Río Huequen, predio Pidenco lote B, estero Pidenco, límite comunas Ercilla y Traiguén, lote B Fundo Alaska, estero sin nombre, predio Santa Filomena, estero Dumo, estero Colo;
+Al Este: Estero Dumo, camino vecinal, camino a Ercilla - La Montaña, camino Red Pinoleo, título de merced Juan Pinoleo, título de merced Juan Pichilen.
+2º. La declaración del Área de Desarrollo Indígena, dispuesta por el presente decreto, tiene por finalidad la focalización de la acción que, de conformidad a la ley, corresponde desarrollar a los organismos de la Administración del Estado en beneficio del desarrollo armónico de los indígenas y sus comunidades.
