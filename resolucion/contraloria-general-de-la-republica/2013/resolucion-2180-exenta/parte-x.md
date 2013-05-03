@@ -1,0 +1,2 @@
+1) Autorízase que las resoluciones de la autoridad sanitaria que dispongan el traslado y la internación de una persona, sin su voluntad, en un centro asistencial, se cumplan antes de su toma de razón.
+2) Las resoluciones que se acojan a la autorización otorgada deberán expresar la circunstancia en que se fundan y ajustarse estrictamente a lo establecido en el artículo 10, inciso séptimo, de la ley Nº 10.336.
