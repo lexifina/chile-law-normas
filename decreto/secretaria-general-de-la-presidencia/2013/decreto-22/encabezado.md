@@ -1,0 +1,8 @@
+DESIGNA SUPLENTES DE MINISTRO DEL TRIBUNAL CONSTITUCIONAL
+Núm. 22.- Santiago, 4 de abril de 2013.- Vistos: Lo dispuesto en la Constitución Política de la República; en el decreto con fuerza de ley Nº 5, de 2010, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 17.997, Orgánica Constitucional del Tribunal Constitucional y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que en virtud del artículo 18, inciso segundo, del decreto con fuerza de ley Nº 5, de 2010, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 17.997, Orgánica Constitucional del Tribunal Constitucional, esta Magistratura, mediante el oficio Nº 8.065, de 21 de diciembre de 2013, ha propuesto la nómina para el nombramiento de Suplentes de Ministro.
+2.- Que la señalada disposición legal orgánica constitucional dispone que los Suplentes de Ministro del Tribunal Constitucional serán nombrados por el Presidente de la República, con acuerdo del Senado.
+3.- Que mediante el oficio Gab.Pres. Nº 249, del 5 de marzo de 2013, el Presidente de la República solicitó el acuerdo del H. Senado para nombrar como Suplentes de Ministro del Tribunal Constitucional, a los señores Alan Bronfman Vargas y Christian Suárez Crothers, por el período de tres años.
+4.- Que por oficio Nº 192/SEC/13, de 20 de marzo de 2013, el H. Senado ha comunicado su acuerdo a la proposición del Presidente de la República de designar como Suplentes de Ministro del Tribunal Constitucional a los señores Alan Bronfman Vargas y Christian Suárez Crothers.
+Decreto:
