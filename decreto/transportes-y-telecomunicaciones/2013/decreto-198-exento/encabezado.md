@@ -1,0 +1,14 @@
+MODIFICA CONCESIONES DE SERVICIO PÚBLICO DE TELEFONÍA MÓVIL CELULAR A LA EMPRESA CLARO CHILE S.A.
+Santiago, 10 de abril de 2013.- Con esta fecha se ha decretado lo que sigue:
+Núm. 198 exento.- Vistos:
+a) El decreto ley Nº1.762 de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría.
+b) La Ley Nº18.168, General de Telecomunicaciones, en adelante la ley.
+c) La resolución Nº1.600 de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón.
+d) El decreto supremo Nº103 de 2008, del Ministerio de Transportes y Telecomunicaciones.
+e) La resolución exenta Nº354 de 1988, que fija la norma técnica para el Servicio Público de Telefonía Móvil Celular que opera en la Banda de 800 MHz, modificada por la resolución exenta Nº643 de 1997, ambas de la Subsecretaría de Telecomunicaciones.
+f) Los decretos supremos Nº278 de 1981 , Nº223 de 1989 y Nº159 de 1993 , todos del Ministerio de Transportes y Telecomunicaciones, que otorgaron las concesiones y sus modificaciones posteriores.
+g) El decreto supremo N°312 de 2006, del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+a) Lo solicitado por la interesada mediante ingreso Subtel Nº10.516 de 03.01.2013.
+b) Que la solicitud modifica elementos de la concesión no contemplados en el inciso quinto del artículo 14º de la ley, por lo que en la especie no son aplicables las normas de los artículos 15º y 16º de la misma, es decir, no requiere de publicación del extracto de la solicitud.
+Decreto:
