@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Piloto Pardo", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 18 de enero y 23 de agosto, ambas de 2012, otorgadas ante los Notarios Públicos de Santiago, don Ulises Aburto Spitzer, suplente del titular don Raúl Iván Perry Pefaur, la primera, y don Raúl Iván Perry Pefaur, la segunda.
