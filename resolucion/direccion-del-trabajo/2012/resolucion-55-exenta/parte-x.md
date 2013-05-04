@@ -1,15 +1,19 @@
 1. Déjase sin efecto la resolución exenta Nº 1.681, de 20 de diciembre de 2011, de la Sra. Directora del Trabajo.
 2. Establécese que la denominación, sede, jurisdicción y modalidad de atención de las Inspecciones del Trabajo que componen las unidades operativas de esta Dirección, son las que a continuación se indican:
 I REGIÓN DE TARAPACÁ
-Inspección Provincial del Trabajo de Iquique
+INSPECCIÓN PROVINCIAL DEL TRABAJO DE IQUIQUE
 Ciudad : Iquique
-Jurisdicción : Iquique, Huara, Camiña, Colchane, Pica,
-Alto Hospicio
-Mod. atención : Permanente
-Inspección Comunal del Trabajo de Pozo Almonte
+Jurisdicción : Iquique, Huara, Camiña, Colchane,
+Pica
+Mod. Atención : Permanente
+INSPECCIÓN COMUNAL DEL TRABAJO DE POZO ALMONTE
 Ciudad : Pozo Almonte
 Jurisdicción : Pozo Almonte
-Mod. atención : Permanente
+Mod. Atención : Permanente
+INSPECCIÓN COMUNAL DEL TRABAJO DE ALTO HOSPICIO
+Ciudad : Alto Hospicio
+Jurisdicción : Alto Hospicio
+Mod. Atención : Permanente
 II REGIÓN DE ANTOFAGASTA
 Inspección Provincial del Trabajo de Antofagasta
 Ciudad : Antofagasta
