@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Asociación de Autodesarrollo Sostenible en Comunidades", la que podrá usar indistintamente y para todos los efectos legales el nombre "Asociación Sembra", con domicilio en la provincia de Quillota, Región de Valparaíso.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 31 de enero y 31 de agosto, ambas de 2012, otorgadas ante el Notario Público de Santiago, don Osvaldo Pereira González.
