@@ -1,0 +1,3 @@
+1. Nómbrese, a contar del 1 de mayo de 2013, a doña Pamela Rosa Chicaguala Velásquez, RUT N° 8.482.247-7, en el cargo de Jefe de la División de Estudios y Desarrollo del Servicio de Tesorerías, grado 3° Escala Única de Sueldos, Estamento Directivo, ubicación Tesorería General, en forma transitoria y provisoriamente, en tanto se efectúa el proceso de selección correspondiente destinado a proveer dicho cargo, y por el plazo máximo de un año.
+2. Por razones impostergables de buen servicio, la señora Chicaguala, deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de la presente resolución.
+3. Los antecedentes de la señora Chicaguala Velásquez, se encuentran registrados en la Contraloría General de la República.
