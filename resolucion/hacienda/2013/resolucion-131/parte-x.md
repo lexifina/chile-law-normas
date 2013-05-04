@@ -1,0 +1,4 @@
+1. Nómbrese, a contar del 1 de mayo de 2013, a don Víctor Domingo Vidal Gana, RUT N° 7.296.857- 3, en el cargo de Jefe de la División Jurídica del Servicio de Tesorerías, grado 3 Escala Única de Sueldos, estamento directivo, ubicación Tesorería General, en forma transitoria y provisoriamente, en tanto se efectúa el proceso de selección correspondiente destinado a proveer dicho cargo.
+2. Por razones impostergables de buen servicio, el señor Vidal Gana deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación de la presente resolución.
+3. Los antecedentes del señor Vidal Gana se encuentran registrados en la Contraloría General de la República.
+4. Déjese establecido que don Víctor Domingo Vidal Gana conserva el cargo de titular en la Planta Estamento Directivo, grado 8° EUS, conforme lo dispuesto en el artículo 87 del DFL N° 29, de 2004, del Ministerio de Hacienda.
