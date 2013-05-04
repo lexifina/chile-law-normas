@@ -1,0 +1,1 @@
+1) Apruébase el Plan Regulador Comunal de Conchalí, de conformidad al informe técnico favorable emitido por la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, contenido en el ordinario N° 5272 de 30 de noviembre de 2012, de la mencionada Secretaría Ministerial.
