@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y transcríbase el presente decreto a las Direcciones Municipales; hecho, archívese.- Carlos Sottolichio Urquiza, Alcalde.- Adela Fuentealba Labbé, Secretaria Municipal.
