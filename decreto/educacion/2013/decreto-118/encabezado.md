@@ -1,0 +1,9 @@
+NOMBRA A DON MANUEL JOSÉ CASANUEVA DE LANDA EN EL CARGO DE SUPERINTENDENTE DE EDUCACIÓN
+Núm. 118.- Santiago, 22 de marzo de 2013.- Visto: Lo dispuesto en el artículo 32° N° 10, de la Constitución Política de la República de Chile; artículos 48 y siguientes de la ley N° 19.882, que Regula Nueva Política de Personal a los Funcionarios Públicos que Indica, del Ministerio de Hacienda; ley N° 20.529, de 2011, sobre Sistema Nacional de Aseguramiento de la Calidad de la Educación Parvularia, Básica y Media y su Fiscalización, del Ministerio de Educación; lo dispuesto en el DFL N° 4, de 2012, del Ministerio de Educación, que fija la planta de personal de la Superintendencia de Educación; lo establecido en el DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, y la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1) Que el Consejo de Alta Dirección Pública, por intermedio de la Dirección Nacional del Servicio Civil, ha convocado a un proceso de selección pública, abierto y de amplia difusión, para proveer el cargo de Superintendente de Educación, de la Superintendencia de Educación.
+2) Que el referido proceso fue aprobado por dicha Dirección Nacional.
+3) Que, de los candidatos propuestos, S.E. el Presidente de la República ha resuelto nombrar Superintendente de Educación al señor Manuel José Casanueva de Landa, por cuanto cumple con los requisitos legales y el perfil exigido para el desempeño del cargo.
+4) Que a la fecha el Sr. Casanueva de Landa ejerce el cargo en forma transitoria y provisional, nombramiento efectuado mediante el decreto supremo N° 267, de fecha 28 de junio de 2012, del Ministerio de Educación.
+5) Que en mérito de lo expuesto corresponde efectuar el nombramiento del Sr. Manuel José Casanueva de Landa como Superintendente de Educación.
+Decreto:
