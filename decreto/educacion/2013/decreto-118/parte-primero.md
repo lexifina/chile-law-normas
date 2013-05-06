@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 11 de marzo de 2013, en calidad de titular, a don Manuel José Casanueva de Landa, RUT 10.188.766-9, de profesión Ingeniero Civil, en el cargo de Superintendente de Educación, grado 1° de la Escala de Remuneraciones de los Servicios Fiscalizadores, Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago.
