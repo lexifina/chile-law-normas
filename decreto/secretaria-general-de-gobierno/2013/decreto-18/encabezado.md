@@ -1,0 +1,3 @@
+DESIGNA A DON JUAN FRANCISCO ASENJO CHEYRE COMO REPRESENTANTE DEL FISCO DE CHILE EN LA JUNTA GENERAL EXTRAORDINARIA DE ACCIONISTAS DE LA EMPRESA PERIODÍSTICA LA NACIÓN S.A. EN LIQUIDACIÓN
+Núm. 18.- Santiago, 25 de febrero de 2013.- Visto: Lo establecido en el artículo 32 N° 10, de la Constitución Política de la República; en el artículo 6° del DFL N° 1-19.653, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
