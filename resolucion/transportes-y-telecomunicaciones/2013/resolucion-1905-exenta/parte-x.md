@@ -1,0 +1,4 @@
+1.- Prohíbese la circulación de todo tipo de vehículos motorizados por calle Moneda de la comuna de Santiago entre calle Morandé por el oriente y calle Teatinos por el poniente a partir del 6 de mayo de 2013 hasta el 6 de junio de 2013.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el citado DFL Nº 1/2007.
+3.- Adóptense, por parte del responsable del evento, todas las medidas de seguridad y condiciones establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+4.- Notifíquese la presente resolución al Sr. Rodrigo Carreño Castillo, con domicilio en Obispo Arturo Espinoza Campos Nº 2878, comuna de Macul.
