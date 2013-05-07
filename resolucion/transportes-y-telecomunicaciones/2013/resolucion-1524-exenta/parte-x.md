@@ -1,0 +1,2 @@
+Declárase desierto el concurso público para el otorgamiento de Concesión de Servicio Público de Transmisión de Datos en la Banda de Frecuencias 1.790 - 1.805 MHz.
+La presente resolución será reclamable de oposición por quien tenga interés en ello, dentro del plazo de 10 días contado desde la publicación de su extracto en el Diario Oficial. La reclamación deberá ser fundada, presentarse por escrito ante el Ministro, acompañar todos los medios de prueba que acrediten los hechos que la fundamentan y fijar domicilio dentro del radio urbano de la comuna de Santiago.
