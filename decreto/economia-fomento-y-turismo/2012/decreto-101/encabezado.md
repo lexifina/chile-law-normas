@@ -1,0 +1,9 @@
+ESTABLECE REGLAMENTO DE LOS REGISTROS DE CONSULTORES, COTOS DE PESCA Y OPERADORES DE PESCA Y DE LA FORMA DE ACREDITACIÓN DE LOS GUÍAS DE PESCA
+Núm. 101.- Santiago, 9 de agosto de 2012.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el DFL Nº 5, de 1983, del Ministerio de Economía, Fomento y Reconstrucción; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; las leyes Nº 19.880, Nº 20.256 y Nº 20.416.
+Considerando:
+Que mediante ley Nº 20.256, publicada en el Diario Oficial con fecha 12 de abril de 2008, se establecieron normas sobre pesca recreativa.
+Que la letra c) del artículo 40 de dicho cuerpo legal establece, que los guías de pesca deberán acreditar, en la forma que determine el reglamento, conocimientos sobre naturaleza, geografía e historia local, regulación de la pesca recreativa, seguridad y primeros auxilios, así como conocimientos y experiencia en la actividad.
+Que asimismo corresponderá al reglamento establecer el monto de los derechos de la credencial que el Servicio Nacional de Turismo otorgará a los guías de pesca que cumplan con los requisitos que establecen en el artículo 40 de la Ley Nº 20.256.
+Que el artículo 54 de la ley Nº 20.256 dispone que corresponderá al Servicio Nacional de Pesca y Acuicultura llevar un Registro de Consultores y de Cotos de Pesca, y al Servicio Nacional de Turismo llevar un registro de operadores de pesca, por Región.
+Que el mismo artículo establece que un reglamento del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo, determinará los antecedentes que deban acompañarse para solicitar la inscripción en alguno de los registros antes mencionados, así como los casos en que podrá ser dejada sin efecto la inscripción.
+Decreto:
