@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina sobre el Establecimiento y Funcionamiento de un Control Integrado de Frontera en el Paso Río Don Guillermo, adoptado en Buenos Aires, por Cambio de Notas, de fecha 8 de noviembre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
