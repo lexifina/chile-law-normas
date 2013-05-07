@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado por la presente resolución permanece vigente lo dispuesto en la resolución exenta Nº 2.082 de este Servicio, rectificada y modificada por las resoluciones exentas Nos 2.302, 1.308 y 235, respectivamente, todas citadas en Visto.
