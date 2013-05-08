@@ -1,0 +1,1 @@
+Fíjase, para los años 2012 y 2013, en $8.000 (ocho mil pesos) el monto máximo mensual de las transferencias monetarias condicionadas establecidas en la ley Nº 20.595, y reguladas en el decreto supremo Nº30, de 2012, del Ministerio de Desarrollo Social, por cada menor de edad que cumpla las condicionantes señaladas en el citado decreto supremo.
