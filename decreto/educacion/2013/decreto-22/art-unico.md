@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Marcelo Denis Tapia Tabilo, RUT N° 8.754.229-7, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Serena.
