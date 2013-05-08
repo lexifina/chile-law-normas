@@ -1,0 +1,1 @@
+Apruébase el informe de precios de referencia de las sustancias metálicas y no metálicas del trimestre que comprende los meses de enero, febrero y marzo de 2013, que se adjunta a la presente resolución.
