@@ -1,6 +1,0 @@
-ESTABLECE REQUISITOS FITOSANITARIOS PARA INTERNACION DE FRUTAS FRESCAS QUE INDICA DESDE EL ESTADO DE CALIFORNIA, ESTADOS UNIDOS DE NORTEAMÉRICA Y DEROGA RESOLUCIONES QUE SEÑALA
-Núm. 4.506 exenta.- Santiago, 25 de Septiembre de 2006.- Visto : Lo dispuesto en el Decreto Ley N.° 3.557 de 1980 sobre Protección Agrícola, la Ley N° 18.755 Orgánica del Servicio Agrícola y Ganadero, el Decreto N° 156 de 1998, modificado por el Decreto N.° 92 de 1999, ambos de Agricultura; las Resoluciones del Servicio Agrícola y Ganadero Nºs 1847, 1848, 2656 y 3815 del 2003 y 133 de 2005; y,
-Considerando:
-1. Que, se ha desarrollado el Análisis de Riesgo de Plagas, lo que ha permitido establecer los requisitos de importación para frutos frescos de carozo de las especies durazno (Prunus persicae), nectarin (Prunus persicae var. nucipersica), ciruela japonesa (Prunus salicina), ciruela europea (Prunus domestica), damasco (Prunus armeniaca) y cereza (Prunus avium), para consumo, procedentes del Estado de California de Estados Unidos de Norteamérica.
-2. Que, se ha reconocido oficialmente al Estado de California como área libre de moscas de la fruta de relevancia económica de los géneros Ceratitis, Bactrocera, Dacus, y Anastrepha y de área libre de Conotrachelus nenuphar,
-R e s u e l v o :
