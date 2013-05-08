@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Pablo Daud Saguer, RUT N° 3.102.658-K, como representante del Presidente de la República ante la Junta Directiva de la Universidad Arturo Prat.
