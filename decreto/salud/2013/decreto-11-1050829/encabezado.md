@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA PAOLA NEUMANN MOLINA AL CARGO DE DIRECTORA DEL SERVICIO DE SALUD ATACAMA
+Núm. 11.- Santiago, 15 de febrero de 2013.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, y teniendo presente la renuncia voluntaria presentada por la Dra. Paola Neumann Molina al cargo de Directora del Servicio de Salud Atacama,
+Decreto:
