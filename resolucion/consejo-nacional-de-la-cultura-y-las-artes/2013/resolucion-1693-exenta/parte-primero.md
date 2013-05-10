@@ -1,0 +1,3 @@
+Artículo primero: Desígnanse en calidad de integrantes del Consejo del Arte y la Industria Audiovisual, a los siguientes integrantes del Consejo del Arte y la Industria Audiovisual, en conformidad a lo dispuesto en el artículo 5º letra n) de la Ley 19.981 sobre Fomento Audiovisual, desde el día 16 de mayo de 2013 a 16 de mayo de 2015:
+1. Andrés Fernando Acuña Díaz, cédula de identidad Nº 9.912.372-3, académico de reconocido prestigio profesional en materias audiovisuales, en representación de los académicos de la Región Metropolitana.
+2. Roberto Andrés Paulsen Brito, cédula de identidad Nº 10.344.694-5, académico de reconocido prestigio profesional en materias audiovisuales, en representación de los académicos regionales.
