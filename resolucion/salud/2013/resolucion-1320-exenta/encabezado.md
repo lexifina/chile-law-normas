@@ -1,0 +1,5 @@
+ESTABLECE MEDIDAS EN CUANTO AL ROTULADO GRÁFICO DE ENVASES MULTIDOSIS DE PRODUCTOS FARMACÉUTICOS CLASIFICADOS COMO VACUNAS
+Núm. 1.320 exenta.- Santiago, 24 de abril de 2013.- Visto estos antecedentes: el oficio ordinario B 54 Nº 106, de fecha 9 de enero de 2013, del Subsecretario de Salud Pública, quien señala que se ha presentado una serie de errores programáticos en la administración de vacunas multidosis, al no poseer un rótulo que identifique con claridad que se trata de envases multidosis, por lo que instruye exigir a los titulares de estos registros sanitarios, contar con vacunas debidamente rotuladas como tal;
+Considerando: Que es necesario que el personal sanitario que administra vacunas, distinga con facilidad el producto a utilizar, especialmente si se trata de envases multidosis, y
+Teniendo presente: Las disposiciones del artículo 94° del Código Sanitario; del Reglamento del Sistema Nacional de Control de los Productos Farmacéuticos de Uso Humano, aprobado por decreto supremo Nº 3, de 2010, del Ministerio de Salud ; los artículos 59° letra b) y 61° letra b), del DFL Nº 1, de 2005, dicto la siguiente
+Resolución:
