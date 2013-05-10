@@ -1,2 +1,0 @@
-1. Suspéndase en forma transitoria y como medida preventiva la internación al territorio nacional de semen equino procedente de los Países Bajos.
-2. Esta medida tendrá vigencia hasta que el Servicio Veterinario Oficial de los Países Bajos ofrezca garantías de cumplimiento de los requisitos de exportación de semen de equino a Chile e informe las acciones y procedimientos implementados para prevención y control de Arteritis Viral Equina y que estas condiciones hayan sido evaluadas y aceptadas por la Autoridad Sanitaria Oficial de Chile.
