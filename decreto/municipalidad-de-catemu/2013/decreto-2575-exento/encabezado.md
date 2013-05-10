@@ -1,0 +1,3 @@
+APRUEBA ORDENANZA DE PARTICIPACIÓN CIUDADANA
+Núm. 2.575 exento.- Catemu, 18 de abril de 2013.- Vistos: Acta Nº 15, de fecha 17.04.2013; Certificado de Acuerdo Nº 42 del Honorable Concejo Municipal; Art. 93 de la ley 18.695; las facultades y atribuciones que me confiere la ley 18.695 "Orgánica Constitucional de Municipalidades"; la Sentencia de Proclamación del Tribunal Electoral Regional de Valparaíso, de fecha 06.12.2012; Acta de Constitución del Concejo Municipal de Catemu, de fecha 06.12.2012; decreto alcaldicio de nombramiento Nº 8.684, de fecha 06.12.2012, y en mi calidad de Alcalde de la Municipalidad de Catemu,
+Decreto:
