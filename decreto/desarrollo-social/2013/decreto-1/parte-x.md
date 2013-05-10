@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de enero de 2013, la renuncia voluntaria presentada por don Aliro Caimapo Oyarzo, RUN Nº 7.523.948-3, Profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región Metropolitana.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
