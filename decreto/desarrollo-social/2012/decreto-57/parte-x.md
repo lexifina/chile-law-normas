@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del 11 de diciembre de 2012, la renuncia voluntaria presentada por don Alejandro Xavier Cornejo Espinoza, RUN N° 10.881.361-K, profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social en la Secretaría Regional Ministerial de Desarrollo Social, Región de Coquimbo.
+2°.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
