@@ -1,0 +1,1 @@
+Acéptase, a contar del 1 de enero de 2013, la renuncia voluntaria a don Juan Manuel Fuenzalida Cobo, RUN: 9.494.837-1, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Coquimbo, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
