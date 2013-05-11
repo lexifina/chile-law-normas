@@ -1,0 +1,8 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS TRIBUNALES TRIBUTARIOS Y ADUANEROS
+Núm. 22 exento.- Santiago, 3 de enero de 2013.- Vistos: Lo dispuesto en las leyes Nos 11.764, artículo 134; 16.395, artículo 24 y 17.538, artículo único; en el decreto supremo N° 28, de 1994, del Ministerio del Trabajo y Previsión Social; el dictamen N° 13.357/12 de la Contraloría General de la República; la resolución N° 1.600, de 2008, de la Contraloría General de la República, y la facultad que me confiere el artículo 32 N° 6 de la Constitución Política de la República de Chile.
+Considerando:
+Que la ley N° 20.322 fortalece y perfecciona la jurisdicción tributaria y aduanera, estableciendo Tribunales Tributarios y Aduaneros especiales e independientes en el ejercicio de su ministerio.
+Que mediante Ord. N° 61, de fecha 21 de abril de 2012, de la Unidad Administradora de los Tribunales Tributarios y Aduaneros, se solicitó un pronunciamiento a la Contraloría General de la República en orden a emitir un pronunciamiento acerca de la factibilidad de constituir un Servicio de Bienestar para los funcionarios que se desempeñen en los referidos Tribunales.
+Que mediante dictamen N° 13.357/12 del ente Contralor, se dictaminó, en lo que interesa, que la Unidad Administradora es la empleadora de los funcionarios de los Tribunales, a quienes de acuerdo al artículo 17 de la ley N° 18.834, sobre Estatuto Administrativo, se les aplica supletoriamente dicha normativa, por lo que no habría inconvenientes respecto de la creación de un Servicio de Bienestar para estos servidores.
+Decreto:
+Apruébase el siguiente Reglamento del Servicio de Bienestar de los Tribunales Tributarios y Aduaneros, cuyo texto se transcribe:

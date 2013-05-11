@@ -1,0 +1,2 @@
+Artículo transitorio.- Para el primer período de funcionamiento del Consejo Administrativo del Servicio de Bienestar (dos años desde su inicio), no serán aplicables las disposiciones contenidas en las letras a) y d) del artículo 12, relativo al representante de los afiliados en esta instancia decidora.
+Del mismo modo, no será aplicable lo mencionado en el artículo 24, respecto de la antigüedad de los codeudores solidarios.".
