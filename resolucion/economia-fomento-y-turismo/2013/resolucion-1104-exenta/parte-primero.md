@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona Infectada por el virus de la Anemia Infecciosa del Salmón (ISAv) el área que comprende un halo de 5,4 millas náuticas en torno al Centro King, inscrito en el Registro Nacional de Acuicultura con el número 110375, cuyas coordenadas UTM son X 563399, Y 5065078.
