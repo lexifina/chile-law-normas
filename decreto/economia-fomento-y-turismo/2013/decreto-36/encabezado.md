@@ -1,0 +1,3 @@
+NOMBRA A DON ROLANDO MAURICIO GUTIÉRREZ BUSTOS COMO SECRETARIO REGIONAL MINISTERIAL REGIÓN DEL BIOBÍO
+Núm. 36.- Santiago, 13 de marzo de 2013.- Vistos: Ley N° 20.641; Arts. Nos 3°, 7° y 14 DFL N° 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, Estatuto Administrativo; Art. N° 19 de la ley N° 19.185; DFL N°1-18.834, de 1990, del Ministerio de Economía, Fomento y Reconstrucción; lo dispuesto en el DFL 1-19.175, de 2005, del Ministerio del Interior; el DFL N° 9, de 2007, del Ministerio de Hacienda; la resolución N° 1.600, de 2008, de la Contraloría General de la República y demás antecedentes que se acompañan.
+Decreto:
