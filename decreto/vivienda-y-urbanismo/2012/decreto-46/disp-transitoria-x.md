@@ -1,0 +1,1 @@
+Artículo transitorio: Los grupos organizados que hayan participado en el primer llamado a postulación efectuado mediante la resolución exenta Nº 3.909 (V. y U.), de 2012, podrán participar hasta en 4 procesos de postulación consecutivos, incluyendo el realizado por la resolución antes citada.
