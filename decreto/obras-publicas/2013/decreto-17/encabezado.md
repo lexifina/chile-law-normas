@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON ARNALDO RECABARREN PAU AL CARGO DE SECRETARIO REGIONAL MINISTERIAL REGIÓN DEL BIOBÍO
+Núm. 17.- Santiago, 21 de enero de 2013.- Visto: La renuncia adjunta, las facultades previstas en el art. 32º, Nº 10, de la Constitución Política del Estado; lo establecido en los Arts. 26º y 49º, incisos segundo y final, de la ley Nº 18.575; lo establecido en los Arts. 4º, 7º letra b) y 147º de la ley Nº 18.834, según textos fijados por el DFL Minsegpres Nº 1-19.653, de 2000, y DFL Nº 29, de 2004; lo señalado en el DFL MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas.
+Decreto:
