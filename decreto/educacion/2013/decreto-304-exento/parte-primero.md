@@ -1,0 +1,1 @@
+Artículo primero: Desígnese, por el lapso de cuatro años, a contar del 7 de marzo de 2013, en calidad de representante del Ministerio de Educación ante el H. Consejo de Calificación Cinematográfica, a doña Mónica Basaure Espinosa, educadora de párvulos, cédula nacional de identidad Nº 9.980.919-1.
