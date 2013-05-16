@@ -1,0 +1,1 @@
+Determínase, para las Elecciones Primarias que se celebrarán el domingo 30 de junio de 2013, el funcionamiento de 224 (doscientos veinticuatro) Colegios Escrutadores, que tendrán las sedes y escrutarán las Mesas Receptoras de Sufragios que se señalan en nómina anexa, ordenada por regiones, y que forma parte integrante de la presente resolución.
