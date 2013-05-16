@@ -1,0 +1,3 @@
+1º. Acéptase la renuncia voluntaria, a contar del 17 de enero de 2013, a don Arnaldo Recabarren Pau, RUN Nº 7.931.091-3, ingeniero civil, al cargo de Secretario Regional Ministerial de Obras Públicas de la Región del Biobío, Directivo grado 3º EUS, de la Planta de la Subsecretaría de Obras Públicas, con residencia en Concepción.
+2º. Establécese que no se encuentra comprometida la responsabilidad administrativa del profesional precitado.
+3º. Comuníquese el presente decreto a la Subsecretaría de Obras Públicas, Secretaría Regional Ministerial de Obras Públicas del Biobío, Dirección de Contabilidad y Finanzas, al afectado y demás Unidades que correspondan.
