@@ -1,4 +1,4 @@
-1º Déjese sin efecto el DS Nº110, del 12/05/1988 , en lo que compete a la Provincia de Valdivia; el DS Nº1.756, del 21/10/2002 ; DS Nº679, del 17/08/2004 , y DS Nº748, del 31/08/2005 .
+1º Déjese sin efecto el DS Nº110, del 12/05/1988, en lo que compete a la Provincia de Valdivia; el DS Nº1.756, del 21/10/2002; DS Nº679, del 17/08/2004, y DS Nº748, del 31/08/2005.
 2º Declárense caminos públicos en la Región de Los Ríos todos los tramos urbanos ubicados en los centros poblados, pueblos y ciudades de las siguientes rutas:
 Ruta 5, Longitudinal Sur - Puente Cruces - Puente Pilmaiquén.
 Ruta 201 CH, Cruce Ruta 203 CH (Pullingue) - Paso Carirriñe.
@@ -51,6 +51,8 @@ MÁFIL:
 PANGUIPULLI:
 a- El tramo urbano de la Ruta 203 CH, desde el límite urbano Norponiente hasta el límite urbano Oriente, a través de Bernardo O'Higgins, Etchegaray y Ramón Freire.
 b- El tramo urbano de la Ruta T-39, desde el límite urbano Poniente hasta Bernardo O'Higgins, a través de Juan Pablo II.
+RÍO BUENO
+. El sistema vial urbano que interconecta la Ruta T-71 con la Ruta T-85, desde el límite urbano norte al límite urbano oriente a través de: 2 puentes sobre el Río Bueno; Avenida Prat; calle Carlos Condell; sistema formado por las calles Camino a Lago Ranco, Riquelme, San Martín y Camino a Lago Ranco.
 5º Declárense Caminos Públicos en las áreas urbanas de las siguientes ciudades o pueblos, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 ANTILHUE:
 . El tramo urbano de la Ruta 204, desde el límite urbano Oriente hasta el límite urbano Poniente, a través de Av. Libertador Bernardo O'Higgins.
