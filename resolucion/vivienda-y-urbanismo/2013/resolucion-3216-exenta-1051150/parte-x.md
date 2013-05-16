@@ -1,0 +1,2 @@
+Modifícase resolución exenta N° 681, de este Ministerio, de 2013 , en el sentido de agregar al inciso segundo del resuelvo cuarto, luego del punto con que finaliza, la siguiente oración final:
+"No obstante lo señalado numeral iii, de la letra b) del artículo 7 del DS N° 49 referido, el Serviu podrá autorizar excepcionalmente y mediante resolución fundada del Director Serviu, que se modifique la superficie mínima exigida, no pudiendo ser inferior a 50 m2.".
