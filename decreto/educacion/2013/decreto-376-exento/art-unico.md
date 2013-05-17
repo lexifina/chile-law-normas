@@ -1,0 +1,1 @@
+Artículo único: Autorízase la extracción desde el territorio nacional de las 2 piezas que se detallan a continuación, para ser exhibidas en la XXVI Feria Internacional del Libro de Turín, Italia, específicamente en el Pabellón Chile, en la muestra "Biblioteca Nacional de Chile 200 años", desde el 10 al 27 de mayo de 2013:
