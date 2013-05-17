@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON ROBINSON RODRIGO RIVERA VICUÑA AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE LA I REGIÓN DE TARAPACÁ
+Núm. 153.- Santiago, 11 de marzo de 2013.- Visto: La renuncia voluntaria adjunta; lo dispuesto en los Arts. 146° y 147°, del DFL N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; en el DFL N° 291, de 1993, que fija el texto actualizado de la ley N° 19.175, del Ministerio del Interior, Orgánica Constitucional sobre Gobierno y Administración Regional; la ley N° 19.880 y en uso de las facultades que me confiere el DFL MOP N° 850, de 1997, que fija el texto actualizado de ley N° 15.840, de 1964,
+Decreto:
