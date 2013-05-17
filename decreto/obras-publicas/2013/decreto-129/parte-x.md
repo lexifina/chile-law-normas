@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 1 de febrero de 2013, a don James Robert Fry Carey, RUN N° 9.856.751-1, arquitecto, en el cargo de Director Nacional de Arquitectura, Jefe Superior de Servicio, grado 1° C de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del Subtítulo 21 de la Dirección Nacional de Arquitectura, contemplados en la Ley de Presupuestos año 2013.
