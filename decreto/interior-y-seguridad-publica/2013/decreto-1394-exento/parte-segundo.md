@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 479, de 2002 del Ministerio del Interior , por haberse dado de baja el vehículo placa patente VB 5194-8 por resolución exenta Nº 324, de 5 de marzo de 2013, del Servicio Electoral.
