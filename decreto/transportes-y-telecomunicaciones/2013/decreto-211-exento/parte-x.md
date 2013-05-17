@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público Telefónico Local Inalámbrico en la banda de frecuencias 3.400 - 3.600 MHz, cuyo actual titular es la empresa Claro Comunicaciones, RUT Nº94.675.000-K, con domicilio en Rinconada El Salto Nº202, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para eliminar cinco (5) radioestaciones, autorizadas mediante decreto supremo Nº63, de 2008, del Ministerio de Transportes y Telecomunicaciones , que modifica la concesión otorgada mediante decreto citado en la letra f) de los vistos, según se indica a continuación:
+.
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
