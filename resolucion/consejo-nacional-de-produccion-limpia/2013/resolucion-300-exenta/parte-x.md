@@ -1,0 +1,119 @@
+1.- Apruébanse la promoción, desarrollo y articulación de Núcleos para la Sustentabilidad Territorial.
+2.- Dispóngase la difusión, por los medios que se estimen apropiados, del "Instructivo Para la Creación de Núcleos para la Sustentabilidad Territorial" y su anexo, que constan en el instructivo de la Dirección Ejecutiva del CPL Nº 107/2013, cuyo contenido se inserta a continuación:
+INSTRUCTIVO PARA LA CREACIÓN DE NÚCLEOS PARA LA SUSTENTABILIDAD TERRITORIAL (NEST)
+1.- DE LOS NEST.
+Los NEST son una plataforma público-privada de trabajo, articulada por el Consejo Nacional de Producción Limpia (CPL), a la que concurren voluntariamente las empresas, las autoridades y los organismos intermedios, para promover la sustentabilidad social, económica y medioambiental en un territorio determinado.
+La promoción de la sustentabilidad medioambiental en un territorio determinado, puede realizarse sobre todos los componentes del medioambiente (agua, aire, tierra, biodiversidad, etc.) o en forma preferente sobre uno de ellos.
+Los actores que interactúan en un NEST son:
+- "Núcleo de Empresas para la Sustentabilidad Territorial" (NEST+E). Son la organización voluntaria de empresas con el objeto de fomentar, desarrollar e implementar acciones que apoyen la sustentabilidad territorial y la producción limpia, a través de la sinergia y coordinación de esfuerzos, en el desarrollo de ideas, proyectos e inversiones, en un territorio determinado.
+- El CPL. Es la institución publico-privada, integrante de la institucionalidad medioambiental, que cumpliendo el rol subsidiario del Estado, le corresponde la coordinación de los distintos actores del NEST, y
+- "El Consejo Consultivo para la Sustentabilidad Territorial" (Consejo Consultivo). Es la mesa conformada por las autoridades u organismos públicos, las organizaciones intermedias, el CPL y el NEST+E.
+2.- PRINCIPIOS DE LOS NEST.
+a) Ecología humana: Se busca promover una mejora en la calidad de vida y felicidad de las personas a través de la relación sustentable de la empresa con sus trabajadores y sus familias, como también con sus comunidades vecinas, barrios, ciudades y su área de acción territorial.
+b) Voluntariedad: Es libre y voluntaria, tanto la incorporación de una empresa a un NEST+E, como el retiro de la misma.
+c) Sustentabilidad o Sostenibilidad: Las acciones que se emprendan, buscarán el desarrollo económico, social y ambiental en el territorio, perdurable en el tiempo, a fin de asegurar el bienestar y la calidad de vida de las generaciones presentes y futuras.
+d) Territorialidad: Cada NEST realizará sus acciones en un "Área de Acción Territorial" determinada.
+Corresponderá al NEST+E, en conjunto con el CPL, definir el "Área de Acción Territorial", conforme a criterios medioambientales, geográficos, funcionales, administrativos, económicos y sociales.
+e) Cooperación público-privada: Es la participación conjunta y activa entre las empresas organizadas voluntariamente, la autoridad y los organismos públicos, para el fomento y promoción de la sustentabilidad social, económica y medioambiental.
+f) Promoción de la ecología y simbiosis industrial: Se busca la reducción del impacto ambiental en los procesos productivos (tales como industriales, agrícolas, mineros, etc.) a través de la sinergia y complementación entre empresas.
+Además, se busca fomentar la eco-innovación y el desarrollo de la industria verde y ambiental en el territorio, a través del emprendimiento privado y social y la promoción de nuevas oportunidades de negocios.
+g) Subsidiariedad: Se busca la promoción e impulso por parte del Estado y de sus organismos en las iniciativas de los particulares para el desarrollo sustentable con su gestión social, económica y medioambiental, buscando el bien común.
+h) Buena fe: Es el compromiso de los participantes de trabajar lealmente en la promoción del bien común y la sustentabilidad social, económica y medioambiental.
+g) Sinergia de acciones: Se fomentará la cooperación y coordinación entre los distintos actores del NEST para generar un mayor beneficio social, económico y medioambiental para la comunidad.
+i) Metodologías: Uso de herramientas científicas y técnicas para el análisis integral de la sustentabilidad, con la debida diligencia.
+3.- DE LAS EMPRESAS, EL CPL Y EL CONSEJO CONSULTIVO.
+3.1.- Núcleo de Empresas para la Sustentabilidad Territorial (NEST+E).
+3.1.1.- Integración y participación.
+Los NEST+E estarán integrados por las empresas participantes que se organizarán del modo que ellas estimen más conveniente, ya sea creando una organización jurídica adecuada o sólo coordinando sus acciones conjuntas.
+El NEST+E promoverá, en caso de ser necesario, la creación de las entidades jurídicas que permitan o faciliten el cumplimiento de sus fines, tales como fundaciones, corporaciones, etc.
+La constitución de un NEST+E se realiza mediante un documento, que considerará las mejores prácticas de buena gobernanza, suscrito por una o más empresas y el CPL, salvo en el caso señalado en el punto 3.2.2.
+La adhesión y retiro se producirá mediante la suscripción de un documento, en el que constará la voluntad de la empresa en tal sentido.
+Copia de la constitución, adhesión y desvinculación se enviará al CPL por correo electrónico.
+El NEST+E podrá establecer un fondo permanente de financiamiento, que contará con los recursos necesarios para diseñar e implementar un sistema que permita disponer de un organismo de apoyo permanente, personal calificado, recursos económicos y capacidad técnica.
+Cada empresa podrá participar en tantos NEST+E como considere conveniente.
+3.1.2.- Acciones que debería realizar un NEST+E:
+1.- Concurrir a la generación de un diagnóstico territorial, que sistematice la información, cuantitativa y cualitativa, referida a las dimensiones ambientales, sociales y económicas del Área de Acción Territorial del NEST.
+2.- Proponer y aplicar instrumentos metodológicos que permitan identificar y analizar la problemática de la o las comunidad(es) ubicadas en el Área de Acción Territorial del NEST.
+3.- Acordar un Plan Estratégico de Desarrollo Sustentable (Plan Estratégico y un Plan de Acción de Corto Plazo para la Sustentabilidad (PlanCP) con el CPL y el o los órgano(s) de la Administración del Estado competente.
+4.- Proponer un sistema de monitoreo y de seguimiento del Plan Estratégico y el PlanCP.
+5.- Concurrir a la elaboración de un catastro de todos los proyectos de inversión privada y pública para el Área de Acción Territorial del NEST.
+6.- Proponer un plan para priorizar los proyectos, según su nivel de impacto en la o las comunidad(es) ubicadas en el Área de Acción Territorial del NEST.
+7.- Colaborar en los proyectos públicos y privados, relacionados con el Plan Estratégico y el PlanCP, o que beneficien al Área de Acción del NEST.
+8.- Acordar una agenda de trabajo y reuniones de quienes participen en el NEST+E.
+9.- Nombrar representante(s) en el Consejo Consultivo.
+10.- Nombrar un director ejecutivo que lo represente, lleve la administración y concurra a las sesiones del Consejo Consultivo.
+11.- Dar cuenta tres veces al año ante el Consejo Consultivo del avance del Plan Estratégico y el PlanCP.
+3.1.3.- Rol de las empresas participantes en un NEST+E debería ser:
+1.- Evaluar y suscribir compromisos en materia de higiene y seguridad laboral a través de la suscripción y certificación de un APL u otro mecanismo de certificación.
+2.- Promover el uso de las mejores prácticas de "Responsabilidad Social Empresarial" (RSE).
+3.- Evaluar la suscripción de Acuerdos de Producción Limpia coherentes con el Plan Estratégico.
+4.- Participar en el diseño de programas, proyectos, actividades y/o planes de acción que permitan innovar en materia de Desarrollo Sustentable.
+5.- Colaborar y participar en la implementación de programas, proyectos y actividades, acordados por el correspondiente NEST+E.
+6.- Participar y asumir un rol activo en las reuniones, actividades y eventos de su respectivo NEST+E.
+7.- En la medida de sus posibilidades, y con el resguardo necesario de toda información confidencial o secreto comercial, proporcionar los antecedentes necesarios para que su NEST+E pueda realizar un diagnóstico territorial, programas, proyectos, actividades y/o planes de acción.
+8.- Facilitar aquellos medios necesarios y oportunos que las empresas, en la medida de sus posibilidades, puedan poner a disposición para el logro de los fines del NEST+E.
+3.2.- Consejo Nacional de Producción Limpia.
+3.2.1.- Relación del CPL con el NEST+E y el Consejo Consultivo:
+1.- Actuar como articulador entre los NEST+E y el Consejo Consultivo.
+2.- Actuar como articulador entre los NEST+E, la autoridad pública y los órganos de la Administración del Estado competentes, en aquellas materias que digan relación con el objeto del correspondiente NEST.
+3.- Apoyar técnicamente, en la medida de lo posible, en materia de sustentabilidad, la gestión del NEST.
+4.- Promover y facilitar el cumplimiento de los compromisos adquiridos por las partes.
+5.- Promover y difundir la labor realizada.
+6.- Concurrir a la elaboración del diagnóstico territorial en donde se ha constituido el NEST.
+7.- Concurrir a la elaboración de un catastro con todos los proyectos de inversión pública y privada planificados para el Área de Acción Territorial del NEST.
+8.- Concurrir, a través de su director ejecutivo o quien éste designe, a las sesiones de los NEST+E y a las del Consejo Consultivo para la Sustentabilidad Territorial, y
+9.- Promover y articular la participación de los NEST+E en la gestión social, económica y medioambiental, con miras a la consecución del bien común.
+3.2.2.- Si el CPL no puede realizar la coordinación y articulación.
+En el evento que el CPL no pueda asumir su rol de coordinador y articulador, por falta de disponibilidad administrativa o cualquier otra razón, las empresas podrán constituir el NEST+E; realizar la articulación con el Consejo Consultivo y las demás actuaciones que les correspondan, sin la presencia del CPL actuando para tal efecto en forma directa o a través de un tercero, definiendo su propia "Área de Acción Territorial".
+Este tercero podrá ser una entidad pública o privada y su función será la coordinación y articulación, tal como se señaló en los números 1 a 8 del punto 3.2.1 y del punto 3.3 que se señalará a continuación en este instructivo, en los mismos términos que el CPL.
+Quien actúe como coordinador informará una vez al año al CPL de la gestión del NEST.
+Se entiende que el CPL no puede realizar la coordinación y articulación, si solicitada su participación no concurre a la constitución del NEST.
+3.3.- Consejo Consultivo para la Sustentabilidad Territorial.
+El CPL promoverá la creación de una mesa de trabajo de alto nivel, que se denominará Consejo Consultivo para la Sustentabilidad Territorial o Consejo Consultivo, con el fin que los asistentes a ella tomen conocimiento de los proyectos, planes y estrategias presentadas por el NEST+E, y propongan acciones prioritarias para las comunidades que requieran el apoyo del Estado y/o de las empresas privadas.
+Estos Consejos Consultivos serán presididos por la autoridad de mayor rango y podrán integrarse, entre otros, por:
+El Intendente Regional;
+El Gobernador de la provincia;
+Los Alcaldes de las comunas del Área de Acción Territorial del NEST;
+Los representantes del NEST+E y su director ejecutivo;
+Los representantes de organizaciones intermedias de la comunidad, invitados por el CPL, y
+El Director Ejecutivo del CPL.
+Cada uno de los convocados a esta mesa de trabajo podrá designar un suplente que lo reemplazará en caso de no poder asistir a las sesiones de este Consejo Consultivo.
+El CPL podrá invitar a formar parte de la mesa a las autoridades regionales, ministeriales y/u organismos públicos, como también a las organizaciones o personas que estime conveniente o que esta mesa considere adecuado.
+El Consejo Nacional de Producción Limpia apoyará técnicamente, en la medida de sus posibilidades, a la gestión del Consejo Consultivo, articulando y coordinando las relaciones entre las partes.
+4.- TAREAS QUE DEBERÍA CONSIDERAR UN NEST.
+4.1 Tareas del NEST+E
+1.- Definir el "Área de Acción Territorial" del NEST.
+2.- Concurrir a la generación de un diagnóstico territorial, que sistematice la información, cuantitativa y cualitativa, referida a las dimensiones ambientales, sociales y económicas del Área de Acción Territorial del NEST.
+3.- Proponer y aplicar instrumentos metodológicos que permitan identificar y analizar la problemática de la o las comunidad(es) ubicadas en el Área de Acción Territorial del NEST.
+4.- Acordar un Plan Estratégico de Desarrollo Sustentable (Plan Estratégico) y un Plan de Acción de Corto Plazo para la Sustentabilidad (PlanCP) con el CPL y el o los órgano(s) de la Administración del Estado competente.
+5.- Proponer un sistema de monitoreo y de seguimiento del Plan Estratégico y el PlanCP.
+6.- Concurrir a la elaboración de un catastro de todos los proyectos de inversión privada y pública para el Área de Acción Territorial del NEST.
+7.- Proponer un plan para priorizar los proyectos, según su nivel de impacto en la o las comunidad(es) ubicadas en el Área de Acción Territorial del NEST.
+8.- Colaborar en los proyectos públicos y privados, relacionados con el Plan Estratégico y el PlanCP, o que beneficien al Área de Acción del NEST.
+9.- Acordar una agenda de trabajo y reuniones de quienes participen en el NEST+E.
+10.- Nombrar representante(s) en el Consejo Consultivo.
+11.- Nombrar un director ejecutivo que lo represente, lleve la administración y concurra a las sesiones del Consejo Consultivo.
+12.- Dar cuenta tres veces al año ante el Consejo Consultivo del avance del Plan Estratégico y el PlanCP.
+4.2.- Tareas que deberían realizar las Empresas:
+1.- Constituir el NEST+E.
+2.- Evaluar la suscripción de un APL que incluya compromisos en materia laboral y de higiene y seguridad.
+3.- Evaluar Acuerdos de Producción Limpia coherentes con el Plan Estratégico.
+4.3.- Tareas del Articulador o Coordinador
+El CPL, o quien lo reemplace, debe promover la creación de una mesa de trabajo de alto nivel, que se denominará Consejo Consultivo para la Sustentabilidad Territorial, con el fin que los asistentes a ella tomen conocimiento de los proyectos, planes y estrategias presentadas por el NEST+E, y propongan acciones prioritarias que requieran el apoyo del Estado y/o de las empresas privadas.
+ANEXO
+DE LAS DEFINICIONES COMUNES AL "INSTRUCTIVO PARA LA CREACIÓN DE NÚCLEOS PARA LA SUSTENTABILIDAD TERRITORIAL - NEST"
+Para los efectos de una mejor comprensión de este instrumento, los términos que a continuación se señalan deben entenderse en el sentido que se les da por: la ley, el acto administrativo o a falta de lo anterior, por la definición que se indica en este anexo.
+DEFINICIONES
+Acuerdos de Producción Limpia (APL): "El convenio celebrado entre un sector empresarial, empresa o empresas y el o los órganos de la Administración del Estado, con competencia en materias ambientales, sanitarias, de higiene y seguridad laboral, uso de la energía y de fomento productivo, cuyo objetivo es aplicar la producción limpia a través de metas y acciones específicas" (Ley 24.416 art. 2º inc. 1º, art. 10º).
+Consejo Nacional de Producción Limpia (CPL): Comité público-privado, dependiente del Ministerio de Economía, cuya finalidad es impulsar, desarrollar y ejecutar la Política de Producción Limpia y el Desarrollo Sustentable del país (punto 3.1.8 NCH 2796).
+Diagnóstico Territorial: Análisis detallado de los impactos ambientales, problemas productivos, de higiene y seguridad laboral, de eficiencia energética y los respectivos aspectos económicos, de un sector empresarial o grupo de empresas interesadas, que afecten una zona o territorio del país.
+Desarrollo social: "Un proceso de promoción del bienestar de las personas en conjunción con un proceso dinámico de desarrollo económico" (James Midgley, Social Development: The Developmental Perspective in Social Welfare, Londres, Sage, 1995, 8).
+Desarrollo Sostenible o Sustentable: "Desarrollo que satisface las necesidades del presente sin comprometer la capacidad de las generaciones futuras para satisfacer sus propias necesidades" (ISO 26.000 punto 2.23).
+Empresas: "Toda organización de medios personales, materiales e inmateriales, ordenados bajo una dirección, para el logro de fines económicos, sociales, culturales o benéficos, dotada de una individualidad legal determinada" (DFL Nº 1, de 2002, del Ministerio del Trabajo y Previsión Social, Art. 3º Inc. 6).
+Industrias Verdes: Todo tipo de servicios y tecnologías orientadas a mitigar el impacto ambiental y reducir el consumo de recursos. Ello incluye la recuperación de materiales, el reciclado, el tratamiento y la gestión de residuos, así como la prestación de asesoramiento y servicios ambientales y energéticos, como en el caso de las empresas de servicios energéticos y otras que ofrecen servicios de vigilancia, medición y análisis (Documento "Green Industry Initiative for Sustainable Industrial Development. (2011)" ONUDI).
+Industrias verdes en proceso: "Se denomina así a cualquier industria que se comprometa a reducir los impactos ambientales de sus procesos y productos a través de la eficiencia de sus recursos; tener un manejo de químicos cuidadoso del medio ambiente y un manejo integrado de desechos; sustituir combustibles fósiles a través de la energía renovable; eco-diseñar sus productos, y que esté realmente haciéndolo de manera continua. -Con esta definición, cualquier tipo de industria puede convertirse en verde-" (ONUDI).
+Innovación: La introducción de un nuevo producto, bien o servicio, de un proceso nuevo o significativamente mejorado, o la introducción de un método de comercialización o de organización nuevo, aplicado a las prácticas de negocios, a la organización del trabajo o las relaciones externas (OCDE).
+Organizaciones intermedias: Todos los entes colectivos que, por imperio de la naturaleza misma o del instinto social del hombre, conviven en el seno del Estado y cuya existencia y actuación no derivan exclusivamente de la voluntad de éste, aunque no se organicen de acuerdo con las normas jurídicas pertinentes a su respectiva índole" ("Proyección política de los cuerpos intermedios", actas de las VII Jornadas de Derecho Público, Ediciones Universitarias de Valparaíso, 1976, pág. 114).
+Producción Limpia: Es una estrategia de gestión ambiental preventiva aplicada a las actividades productivas, con el objeto de incrementar la eficiencia, la productividad, reducir los riesgos y minimizar los impactos para el ser humano y el medio ambiente (punto 3.1.12 NCH 2796).
+Sostenible: Dicho de un proceso: Que puede mantenerse por sí mismo (RAE). Para efectos de este Documento Sustentable es sinónimo de Sostenible.
+3.- Dispóngase que una copia del instructivo quede a disposición de quien lo solicite en la secretaría del CPL.
