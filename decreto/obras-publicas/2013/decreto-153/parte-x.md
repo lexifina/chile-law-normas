@@ -1,0 +1,3 @@
+1°.- Acéptase la renuncia voluntaria presentada a su cargo por don Robinson Rodrigo Rivera Vicuña, RUT N° 8.310.528-3, Directivo, Secretario Regional Ministerial de Obras Públicas de la I Región de Tarapacá, Grado 3° EUS, de la planta de la Subsecretaría de Obras Públicas, con residencia en Iquique, a contar del 20 de febrero de 2013.
+2°.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a Sumario Administrativo.
+3°.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon de la I Región de Tarapacá, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás Servicios que correspondan.
