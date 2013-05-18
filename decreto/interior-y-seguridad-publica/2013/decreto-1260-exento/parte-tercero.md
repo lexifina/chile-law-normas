@@ -1,0 +1,1 @@
+Artículo tercero: Rectifícase el decreto exento Nº 620, de 11 de febrero de 2013, del Ministerio del Interior y Seguridad Pública en lo que dice relación a la placa patente del vehículo asignado a la Fiscalía Local de Purén, donde dice FJKV debe decir FJKR.
