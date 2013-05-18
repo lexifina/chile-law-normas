@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento grado 7 EUR, función Delegado Provincial de Huasco, dependiente del Servicio de Vivienda y Urbanización Región de Atacama, con desempeño en la ciudad de Vallenar, cuya convocatoria se publicó en el Diario Oficial del 15 de marzo de 2013.
