@@ -1,0 +1,1 @@
+Artículo tercero. Accesibilidad. El texto original del anexo que se aprueba mediante la presente resolución será archivado en la Oficina de Partes de la Superintendencia del Medio Ambiente y además estará accesible al público en su página web: www.sma.gob.cl.
