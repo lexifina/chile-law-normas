@@ -1,0 +1,3 @@
+1. Determínese para efectos del artículo 6º del decreto supremo Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, el límite del radio urbano de la ciudad de Curicó el que regirá exclusivamente para los servicios urbanos de transporte público de pasajeros que se prestan en esta ciudad.
+2. El límite del radio urbano quedará determinado por la poligonal cerrada que resulta de la unión de los puntos 1, 2, 3, 4, 5, 6, 7 y 8 definidos en el numeral 5° del considerando.
+3. Déjese sin efecto la resolución exenta N° 45, de 1994 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones Región del Maule .
