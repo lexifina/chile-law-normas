@@ -48,7 +48,7 @@ Motor : KA24588535A
 Chasis : 3N6DD23W6ZK913723
 Color : Blanco
 IRNVM : FJKV.54-2
-Placa única : FJKV.54
+Placa única : FJKR.54
 Fiscalía Local de Victoria
 Vehículo : Camioneta
 Marca : Nissan
