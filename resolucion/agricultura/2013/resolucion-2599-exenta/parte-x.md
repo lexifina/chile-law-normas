@@ -1,0 +1,1 @@
+1. Deróganse la resolución Nº 1.309 de 2002 , que reconoce libre de Influenza Aviar altamente patógena a la República de México y la resolución Nº 1.364 de 2013, ambas del Servicio Agrícola y Ganadero.
