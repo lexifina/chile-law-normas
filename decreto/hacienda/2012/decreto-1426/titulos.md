@@ -1,0 +1,1 @@
+Artículo segundo: Atendidas sus sucesivas modificaciones, incluidas las dispuestas por el artículo precedente, apruébase un nuevo texto refundido del decreto supremo N° 793, de 2004, del Ministerio de Hacienda , y reemplazándolo a partir de su artículo 1°, por el siguiente:
