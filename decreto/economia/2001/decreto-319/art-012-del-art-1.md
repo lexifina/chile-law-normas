@@ -9,7 +9,7 @@ g) manejo de mortalidades y su sistema de clasificación estandarizado conforme 
 h) procedimiento de desinfección de ovas;
 i) procedimiento de transporte,
 j) sistema de registro de datos para las diversas actividades en que el reglamento establece esta exigencia.
-k) Monitoreo sanitario de especies silvestres que será realizado por el Servicio.
+k) ELIMINADO.
 l) procedimiento de aplicación y de control de los tratamientos terapéuticos y profilácticos, incluyendo las respectivas metodologías de análisis.
 m) Operación de centros de acopio.
 n) procedimientos de muestreo y transporte de
@@ -22,8 +22,7 @@ contingencias o emergencias sanitarias;
 o) técnicas y métodos de desinfección de afluentes y
 efluentes y sus modos de control;
 p) procedimiento para determinar la calidad de smolt;
-q) metodología para establecer la clasificación de
-los centros de cultivo y de las agrupaciones de concesiones; y
+q) ELIMINADO.
 r) información estrictamente necesaria que deban
 llevar los centros de cultivo y los prestadores de
 servicios sometidos al presente reglamento para

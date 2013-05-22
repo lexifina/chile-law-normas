@@ -1,2 +1,2 @@
-Artículo 21 bis. Todos los centros de cultivo deberán realizar el monitoreo de enfermedades de alto riesgo de Lista 2.
+Artículo 21 bis. Todos los centros de cultivo deberán realizar el monitoreo de enfermedades de alto riesgo de Lista 2 y 3, que no cuenten con un programa sanitario específico y que sean determinadas por resolución de la Subsecretaría.
 El monitoreo consistirá en la realización de muestreos de los ejemplares en cultivo, con una periodicidad a definir por enfermedad, previo informe técnico del Servicio, por resolución de la Subsecretaría, los que serán analizados por laboratorios de diagnóstico reconocidos y sus resultados serán informados al Servicio.
