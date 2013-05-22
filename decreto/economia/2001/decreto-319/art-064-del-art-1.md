@@ -1,2 +1,1 @@
-Artículo 64º. El Comité emitirá su pronunciamiento a través de informes técnicos, los que podrán ser evacuados en base a reuniones periódicas u observaciones escritas remitidas por cada uno de los integrantes.
-La inasistencia de un integrante del Comité o la falta de pronunciamiento escrito en el plazo de 30 días desde que hubiere sido requerido, determinará su prescindencia en el informe técnico respectivo. El mismo efecto producirá la falta de pronunciamiento dentro de dicho plazo requerida al experto respectivo.
+Artículo 64. DEROGADO.
