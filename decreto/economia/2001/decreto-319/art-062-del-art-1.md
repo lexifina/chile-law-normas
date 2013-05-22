@@ -1,1 +1,1 @@
-Artículo 62º. Cada una de las asociaciones de acuicultores deberá comunicar a la Subsecretaría, en el mes de diciembre de cada año, la designación de un profesional representante para efectos de la integración del Comité.
+Artículo 62. DEROGADO.

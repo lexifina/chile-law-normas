@@ -1,6 +1,6 @@
 Artículo 22 J. Deberá certificarse que el proceso de limpieza y desinfección ha sido realizado de acuerdo al procedimiento señalado en el programa sanitario general correspondiente, por un certificador de desinfección, en los siguientes casos:
-a) la desinfección que debe realizarse a las estructuras, equipos y redes peceras y loberas, inmediatamente después de producido el despoblamiento de los centros de cultivo que hayan sido declarados positivos a una enfermedad de lista 1 o de lista 2 sometida a un programa específico de control;
-b) la desinfección que debe realizarse en forma previa al inicio de los descansos sanitarios señalados en el presente reglamento;
+a) la desinfección que debe realizarse a las estructuras, equipos y redes peceras y loberas, inmediatamente después de producido el despoblamiento de los centros de cultivo que hayan sido declarados positivos a una infección o enfermedad de lista 1 o de lista 2 sometida a un programa específico de control;
+b) la desinfección que debe realizarse en forma previa al inicio de los descansos sanitarios coordinados señalados en el presente reglamento;
 c) la desinfección de los medios de transporte que hayan trasladado peces vivos, muertos por eliminación o cosechas de centros con diagnóstico de enfermedades lista 1 o lista 2 con programa sanitario específico, si así lo indica este último, y que con posterioridad requieran trasladar ejemplares libres de estas enfermedades;
 d) cada vez que lo señale un programa sanitario específico de control sanitario; y,
 e) cuando se requiera realizar la evaluación técnica de los sistemas de desinfección de afluentes y efluentes, en los casos que corresponda.

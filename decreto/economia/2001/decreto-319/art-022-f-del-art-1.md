@@ -1,5 +1,5 @@
 Artículo 22 F. El Servicio podrá exigir certificación sanitaria realizada por un certificador de la condición sanitaria de las especies hidrobiológicas en los siguientes casos:
-a) la ejecución de los programas de vigilancia epidemiológica activa;
+a) la ejecución de los programas de vigilancia epidemiológica;
 b) antes del transporte de peces obtenidos desde centros emplazados en mar que sean destinados a la reproducción; y,
 c) la realización de los muestreos que deban efectuarse de conformidad con los programas específicos de vigilancia y control.
 Para emitir la certificación, el certificador deberá al menos:
