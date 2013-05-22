@@ -16,13 +16,13 @@ TITULO VII De los centros de experimentación
 TITULO VIII DE LA COSECHA, DE LAS PLANTAS PROCESADORAS O REDUCTORAS Y DE LOS CENTROS DE FAENAMIENTO
 TITULO IX De la producción de ovas de peces (DEROGADO)
 TITULO IX De la introducción de enfermedades de alto riesgo
-Título X DE CENTROS DE ACOPIO
-TITULO XI Del transporte
-TITULO XII De los tratamientos terapéuticos
-TÍTULO XIII DE LA PROFILAXIS
-TÍTULO XIV DE LAS AGRUPACIONES DE CONCESIONES Y DE LAS MACROZONAS
-TITULO XV Del Comité Técnico
-TITULO XVI De los laboratorios de diagnóstico
-TÍTULO XVII DE LA INFORMACIÓN
-TITULO XVIII Disposiciones Varias
+TITULO X Del transporte
+TITULO XI De los tratamientos terapéuticos
+TÍTULO XII DE LA PROFILAXIS
+TÍTULO XIII DE LAS AGRUPACIONES DE CONCESIONES Y DE LAS MACROZONAS
+TÍTULO XV Del establecimiento de las densidades de cultivo para las agrupaciones de concesiones de salmónidos
+TITULO XVI De los expertos
+TITULO XVII De los laboratorios de diagnóstico
+TÍTULO XVIII DE LA INFORMACIÓN
+TITULO XIX Disposiciones Varias
 Disposiciones transitorias
