@@ -1,0 +1,1 @@
+Artículo 58 U. La Subsecretaría mantendrá en su sitio de dominio electrónico tablas que den cuenta de los valores que se obtengan como quiebres sanitarios, densidad de cultivo de las agrupaciones, número máximo de peces a ingresar en ellas y por centro de cultivo, de acuerdo a los diversos rangos de la clasificación de bioseguridad.

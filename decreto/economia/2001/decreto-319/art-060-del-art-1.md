@@ -1,1 +1,1 @@
-Artículo 60º. El Comité estará constituido por un representante de la Subsecretaría, del Servicio y de cada una de las asociaciones de acuicultores. Los informes del Comité comprenderán el pronunciamiento escrito emitido por expertos que provengan de universidades o personas jurídicas públicas o privadas dedicadas a la docencia o investigación de especies hidrobiológicas o a las ciencias del mar, que hubieren sido incluidos por el Servicio en un registro que llevará para tales efectos.
+Artículo 60. DEROGADO.
