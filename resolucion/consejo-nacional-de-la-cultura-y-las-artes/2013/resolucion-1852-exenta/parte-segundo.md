@@ -1,0 +1,1 @@
+Artículo segundo: Adóptense por el Departamento de Administración General, las medidas conducentes a la publicación de la presente resolución en el Diario Oficial, en cumplimiento de lo dispuesto en el artículo 48 de la Ley Nº 19.880, que establece las Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración Pública.
