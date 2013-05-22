@@ -1,2 +1,1 @@
-Artículo 63º. Cuando se requiera el pronunciamiento del Comité, éste deberá ser integrado por los representantes de la Subsecretaría, del Servicio y de la asociación o asociaciones de acuicultores sobre cuya actividad incida la clasificación o el programa.
-El pronunciamiento del Comité comprenderá el informe escrito del experto que hubiere sido designado por el Servicio en el año correspondiente, según su especialidad, dependiendo del grupo de especies hidrobiológicas en que incidan la clasificación o el programa. Si éstos afectan a más de un grupo de especies, se comprenderá el pronunciamiento de un experto por cada grupo incluido.
+Artículo 63. DEROGADO.

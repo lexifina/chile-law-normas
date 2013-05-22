@@ -1,8 +1,8 @@
-Artículo 7º. En caso de comprobarse la presencia de una infección o enfermedad de la Lista 1 el Servicio deberá, una vez obtenida la confirmación, establecer las acciones tendientes a su control. Las medidas adoptadas deberán ser comunicadas inmediatamente a los titulares del centro afectado y de aquellos ubicados en la la zona infectada y la de vigilancia. En este caso, el Servicio dispondrá por resolución una o más de las siguientes medidas, según corresponda:
+Artículo 7º. En caso de comprobarse la presencia de una infección o enfermedad de la Lista 1 el Servicio deberá, una vez obtenida la confirmación, dictar la resolución que declare la emergencia sanitaria, previo informe técnico y establecer las acciones tendientes a su control. Las medidas adoptadas deberán ser comunicadas inmediatamente a los titulares del centro afectado y de aquellos ubicados en la la zona infectada y la de vigilancia. En este caso, el Servicio dispondrá por resolución una o más de las siguientes medidas, según corresponda:
 a) determinar procedimientos de manejo, mantención en centros de acopio, centros de faenamiento, cosecha y procesamiento, que eviten la propagación de la enfermedad;
 b) requerir la desinfección de las instalaciones y equipos;
 c) restringir o prohibir el traslado de ejemplares desde el centro infectado;
-d) delimitar la zona infectada y zonas de vigilancia con respecto a esa enfermedad;
+d) delimitar la zona infectada y zonas de vigilancia con respecto a la infección o enfermedad, pudiendo incluir zonas vinculadas epidemiológicamente con el centro en el que se ha comprobado la infección o enfermedad.
 e) autorizar el procesamiento o la mantención de los organismos clínicamente sanos hasta que hayan alcanzado la talla comercial;
 f) requerir la destrucción de todos los ejemplares infectados o enfermos;
 g) disponer la destrucción de todas las especies hidrobiológicas cultivadas en los centros infectados;
