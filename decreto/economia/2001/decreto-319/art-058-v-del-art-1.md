@@ -1,0 +1,1 @@
+Artículo 58 V. Las disposiciones del presente Título, no se aplicarán a la especie Salmón rey Oncorhynchus tschawytscha y su cultivo se someterá a la densidad de cultivo fijada por resolución vigente del Servicio para centros de engorda.

@@ -6,7 +6,7 @@ En los casos que corresponda y dependiendo del tipo de producto almacenado, se d
 La limpieza y desinfección exigida en el presente reglamento, deberán ser realizadas de conformidad con el programa sanitario general respectivo, por personas debidamente capacitadas. Deberá dejarse constancia en un registro de los procesos de desinfección. El Servicio elaborará una nómina de los prestadores de servicios de desinfección, previa verificación del cumplimiento de los siguientes requisitos:
 a) Contar con personal capacitado cuyas labores deberán estar supervisadas por un "técnico responsable en terreno".
 b) Contar con equipos y materiales para llevar a cabo los procedimientos de desinfección previstos en los programas sanitarios y en sus manuales de procedimientos técnicos..
-c) Las dependencias de quienes presten servicios de limpieza y desinfección, deberán cumplir con las siguientes especificaciones:
+c) Las dependencias de quienes presten servicios de limpieza y desinfección de las instalaciones, deberán cumplir, además, las siguientes especificaciones:
 i. Dependencias de trabajo de uso exclusivo;
 ii. Construcción con piso y paredes sólidas, lavables y no porosas;
 iii. Conexión a la red de alcantarillado;

@@ -1,0 +1,1 @@
+Artículo 8º C. La Subsecretaría deberá establecer un programa de investigación de las especies silvestres, en base al cual deberá elaborar un informe anual de los resultados obtenidos, el que tendrá carácter público. Dichos resultados podrán ser considerados por el Servicio en la zonificación que realice y en las labores de control y fiscalización que lleve adelante.

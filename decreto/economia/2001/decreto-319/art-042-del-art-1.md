@@ -1,1 +1,1 @@
-Artículo 42º. La certificación sanitaria emitida por la Autoridad Oficial del país de origen deberá acreditar que las especies hidrobiológicas susceptibles se encuentran libres de las enfermedades de alto riesgo clasificadas en Lista 1 y 2 y de sus agentes causales, según corresponda.
+Artículo 42º. La certificación sanitaria emitida por la Autoridad Competente del país de origen deberá acreditar que las especies hidrobiológicas susceptibles se encuentran libres de las enfermedades de alto riesgo clasificadas en Lista 1 y 2 y de sus agentes causales, según corresponda.

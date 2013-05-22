@@ -1,3 +1,1 @@
-Artículo 61º. Para los efectos de designar a los expertos indicados en el artículo anterior, el Servicio llevará un registro con los profesionales que hubieren acreditado su experiencia en enfermedades de especies hidrobiológicas y su vinculación con la universidad o persona jurídica pública o privada dedicada a la docencia o investigación de especies hidrobiológicas o a las ciencias del mar de la que provengan. El registro se dividirá en categorías por grupos de especies hidrobiológicas.
-El Servicio designará en el mes de diciembre de cada año a un experto por cada una de las categorías contenidas en el registro. Tales designaciones deberá comunicarlas a la Subsecretaría en el mes de diciembre de cada año.
-El Servicio mantendrá en su página web el registro de los expertos a que se refiere el presente artículo.
+Artículo 61. DEROGADO.
