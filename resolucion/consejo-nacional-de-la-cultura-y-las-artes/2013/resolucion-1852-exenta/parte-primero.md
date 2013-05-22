@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de don Juan Mihovilovic Hernández, cédula de identidad Nº 5.364.364-7, al cargo de integrante del Consejo Regional de la Cultura y las Artes de la Región de Aysén, haciéndose efectiva a contar del 11 de abril de 2013.
