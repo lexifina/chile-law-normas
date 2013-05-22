@@ -1,1 +1,0 @@
-Deléganse en los directores regionales tesoreros y tesoreros provinciales del país, las funciones del Tesorero General de la República establecidas en los artículos 147 y 156 del Código de Minería, para ser ejercidas en el territorio jurisdiccional de las regiones, provincias, comunas y agrupaciones de provincias y comunas, según corresponda.
