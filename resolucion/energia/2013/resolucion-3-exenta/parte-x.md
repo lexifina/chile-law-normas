@@ -1,0 +1,5 @@
+1º Autorízase a la empresa Nicolás Orellana, Eduardo Cerda y Cía. Ltda. - Jucer Ltda., RUT 76.536.100-1, con domicilio en calle Del Estero Nº 110, comuna de Concón, Quinta Región, representada por el Sr. Nicolás Orellana, RUT 10.320.681-2, como Organismo Técnico de Inspección para los productos detallados en el Considerando 1º de la presente resolución.
+2º El profesional habilitado para firmar los informes de ensayo correspondientes, y que cumple con los requisitos establecidos en la reglamentación vigente, es el siguiente:
+. Sr. Nicolás Orellana de Camino, RUT: 10.320.681-2.
+3º La presente resolución sólo será válida mientras el Organismo Técnico de Inspección cumpla con los requisitos establecidos en las disposiciones reglamentarias vigentes y con los antecedentes tenidos a la vista por esta Superintendencia, y que se señalan en el cuerpo de ésta. Cualquier modificación sobre el particular deberá ser informada oportunamente a esta Superintendencia, por el interesado, para su evaluación.
+4° Esta resolución entrará en vigencia una vez que haya sido publicada en el Diario Oficial.
