@@ -1,0 +1,3 @@
+Artículo 16 B. El transporte de peces vivos desde el centro de cultivo hasta el centro de acopio, centro de faenamiento o planta de proceso, deberá someterse a las condiciones de traslado establecidas en el DS Nº 345, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el reglamento sobre plagas hidrobiológicas.
+Los medios de transporte de peces deberán llevar una bitácora por viaje, en la que se consigne cualquier anomalía observada durante el proceso de carga y descarga y el número de peces vivos cargados en el centro de cultivo y el número de peces vivos descargados, sea en el centro de acopio o por descarga directa a planta.
+La bitácora deberá estar disponible para su fiscalización por el Servicio.
