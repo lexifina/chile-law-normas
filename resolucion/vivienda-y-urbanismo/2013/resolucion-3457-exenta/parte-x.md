@@ -1,0 +1,2 @@
+1. Modifícase la resolución exenta Nº 700 (V. y U.), de fecha 28 de enero de 2011 , y sus modificaciones, en el sentido de sustituir en el Resuelvo 23, la locución "31 de marzo del año 2013" por la locución "30 de septiembre del año 2013".
+2. Establécese que la resolución exenta Nº 700 (V. y U.), de 2011, y sus modificaciones, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
