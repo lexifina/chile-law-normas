@@ -1,7 +1,11 @@
 Artículo 2º.-
 Para efectos de este reglamento se entenderá por:
-a) Vivero o centro de acopio: establecimiento que tiene por objeto la mantención temporal de recursos hidrobiológicos provenientes de centros de cultivo o actividades extractivas autorizados, para su posterior comercialización o transformación.
-b) Centro de matanza: establecimiento que tiene por objeto el sacrificio, desangrado y eventual eviscerado de recursos hidrobiológicos, para su posterior transformación. Se entenderá también por centro de matanza, los pontones destinados a los objetos antes indicados, sólo respecto de recursos hidrobiológicos provenientes de cultivo, quedando los demás sometidos a lo dispuesto en el artículo 162 de la Ley.
+a) centro de acopio: establecimiento que tiene por objeto la mantención temporal de recursos hidrobiológicos provenientes de centros de cultivo o actividades extractivas autorizados, para su posterior comercialización o transformación.
+Centros de acopio que utilicen tecnología o centros con tecnología: Centros de acopio cerrados, emplazados en terreno privado o artefactos navales que hayan sido construidos o modificados para el acopio de peces, sea que requieran o no de una concesión marítima.
+Centros de acopio que utilicen procedimiento o centro con procedimiento: Centros de acopio abiertos que están emplazados en bienes nacionales de uso público, cualquiera sea el título administrativo en virtud del cual ocupan estos últimos.
+b) Centro de faenamiento: establecimiento que tiene por objeto el sacrificio, desangrado y eventual eviscerado de recursos hidrobiológicos, para su posterior transformación. Se entenderá también por centro de faenamiento, los pontones destinados a los objetos antes indicados, sólo respecto de recursos hidrobiológicos provenientes de cultivo, quedando los demás sometidos a lo dispuesto en el artículo 162 de la Ley.
 c) Ley: la Ley General de Pesca y Acuicultura, Nº 18.892, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 430 de 1991, del Ministerio de Economía, Fomento y Reconstrucción.
-d) Servicio: el Servicio Nacional de Pesca, del Ministerio de Economía, Fomento y Reconstrucción.
-e) Subsecretaría: la Subsecretaría de Pesca, del Ministerio de Economía, Fomento y Reconstrucción.
+d) Servicio: el Servicio Nacional de Pesca y Acuicultura, del Ministerio de Economía, Fomento y Reconstrucción.
+e) Subsecretaría: la Subsecretaría de Pesca y de Acuicultura, del Ministerio de Economía, Fomento y Turismo.
+f) Planta de procesamiento: Establecimiento emplazado en tierra que tiene por objeto la elaboración de productos provenientes de cualquier especie hidrobiológica, mediante procesos de transformación total o parcial de la materia prima, incluyendo en ellos la congelación de las mismas. No se considerarán procesos de transformación la mera evisceración, su conservación en hielo, ni la aplicación de otras técnicas de mera preservación de especies hidrobiológicas.
+g) Reglamento sanitario: Reglamento establecido por DS Nº 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción.
