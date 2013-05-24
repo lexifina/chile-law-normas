@@ -1,6 +1,6 @@
 # Resolución 700 EXENTA de 2011, Ministerio de Vivienda y Urbanismo: LLAMA A POSTULACIÓN EXTRAORDINARIA Y SIMPLIFICADA PARA LA ASIGNACIÓN DE SUBSIDIOS DESTINADOS AL FINANCIAMIENTO DE PROYECTOS DE REPARACIÓN DE VIVIENDAS CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL D.S. N° 255, DE 2006, DESTINADO A LA ATENCIÓN DE LOS DAMNIFICADOS DE TODAS LAS COMUNAS DE LAS REGIONES DE O'HIGGINS Y DEL MAULE Y DE LAS COMUNAS CON POBLACIÓN MENOR DE 30.000 HABITANTES DE LAS REGIONES DE VALPARAÍSO Y DE LA ARAUCANÍA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1022791&idVersion=2012-08-01>
-- Date: 2012-08-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de agosto de 2012 (2012-08-01))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1022791&idVersion=2013-05-24>
+- Date: 2013-05-24 (LeyChile (BCN), versión «Intermedio» vigente desde el 24 de mayo de 2013 (2013-05-24))
 - Text layer: html
 - Units: full text (no article headings found)
