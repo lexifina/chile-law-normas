@@ -1,7 +1,8 @@
 Artículo 10.-
-Los titulares de centros de matanza, que no requieran de autorización de la Subsecretaría para su operación, deberán solicitar su inscripción ante la oficina del Servicio correspondiente al lugar en que se ubique el respectivo centro, acompañando o indicando lo siguiente:
+Los titulares de centros de faenamiento, que no requieran de autorización de la Subsecretaría para su operación, deberán solicitar su inscripción ante la oficina del Servicio correspondiente al lugar en que se ubique el respectivo centro, acompañando o indicando lo siguiente:
 a) Fotocopia del R.U.T. del solicitante o de la cédula nacional de identidad cuando se trate de personas naturales. En caso que el solicitante fuere una persona jurídica deberá acreditar su existencia legal, mediante copia autorizada ante Notario de sus estatutos, modificaciones pertinentes si las hubiere, e inscripciones en el registro respectivo. Asimismo, quien comparezca a su nombre acompañará copia de su cédula nacional de identidad y acreditará, además, la representación suficiente.
 En caso que el solicitante sea una persona jurídica inscrita en el registro a que se refiere el artículo 46 del D.S. Nº 290 de 1993, del Ministerio de Economía, Fomento y Reconstrucción, deberá señalarlo en su solicitud, y no requerirá acompañar los antecedentes señalados en el inciso anterior. En todo caso, la personería de quien comparece deberá constar en la inscripción, o en su defecto, acreditarse conforme a derecho.
-b) Ubicación del centro de matanza.
-c) Las especies o grupos de especies hidrobiológicas que se pretende sacrificar, desangrar o eviscerar en el centro de matanza.
+En los casos de personas jurídicas acogidas a la ley 20.659, deberán presentarse los instrumentos que se indican en dicho cuerpo legal.
+b) Ubicación del centro de faenamiento.
+c) Las especies o grupos de especies hidrobiológicas que se pretende sacrificar, desangrar o eviscerar en el centro de faenamiento.
 d) Documentos y antecedentes que acrediten el cumplimiento de los requisitos sanitarios y de protección ambiental contemplados en los reglamentos respectivos.
