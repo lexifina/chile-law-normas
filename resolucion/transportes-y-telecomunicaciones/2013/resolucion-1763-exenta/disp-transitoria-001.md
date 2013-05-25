@@ -1,0 +1,1 @@
+Artículo único.- Por razones de buena administración del espectro radioeléctrico y considerando que las concesiones para operar el servicio en la banda de 900 MHz, ya fueron otorgadas, el Ministerio de Transportes y Telecomunicaciones, de oficio, procederá a modificar las respectivas concesiones.
