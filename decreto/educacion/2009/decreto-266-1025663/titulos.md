@@ -9,3 +9,6 @@ TÍTULO IV Créditos garantizados
 Párrafo 1º Requisitos de los créditos
 Párrafo 2º Otorgamiento y pago de los créditos
 TÍTULO V De los planes de ahorro
+TÍTULO VI Subsidio a la tasa de interés de los créditos con garantía estatal y beneficio de contingencia a la Renta
+Párrafo 1º Subsidio a la tasa de interés de los créditos con Garantía Estatal
+Párrafo 2º Beneficio de Contingencia a la Renta
