@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 2 de marzo de 2013, por el período legal de tres (3) años, la designación de doña Virginia Vidal Vidal, RUT Nº 2.639.921-1, como representante de la Sociedad de Escritores de Chile ante el Consejo de Monumentos Nacionales.
