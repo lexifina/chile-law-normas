@@ -1,0 +1,2 @@
+1° Desígnase como integrante titular de la Comisión de Usuarios del Sistema de Pensiones a don José Miguel Lagos Serrano, RUN 10.058.810-2, en representación de las instituciones públicas del Sistema de Pensiones.
+2° El señor José Miguel Lagos Serrano, RUN 10.058.810-2, comenzará sus funciones a partir del día 22 de abril de 2013 y durará en su cargo hasta el día 2 de mayo de 2015, y su designación podrá renovarse por una sola vez.
