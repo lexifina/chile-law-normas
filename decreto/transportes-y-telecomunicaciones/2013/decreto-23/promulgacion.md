@@ -1,0 +1,2 @@
+Anótese, regístrese, tómese razón, publíquese en el Diario Oficial e insértese en la Recopilación Oficial de la Contraloría General de la República.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Jorge Atton Palma, Subsecretario de Telecomunicaciones.
