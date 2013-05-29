@@ -1,0 +1,3 @@
+1.- Autorízase, conforme lo dispuesto en el artículo 1º del decreto ley Nº 799, de 1974, la circulación en horario inhábil y los días sábados en la tarde, domingos y festivos, de los siguientes vehículos de propiedad de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud:
+2.- Modifícase el decreto exento Nº 68, de 24 de febrero de 2011 , de esta Secretaría de Estado, publicado en el Diario Oficial de 9 de julio de 2011, en el sentido que se elimina de la segunda tabla el vehículo marca Chevrolet, modelo NPR75P, año 2008, inscripción BGWJ 89-6, chasis Nº JAANPR75P87100099, motor Nº 4HK1545581 y se excluyen los siguientes vehículos:
+.
