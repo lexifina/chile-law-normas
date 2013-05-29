@@ -1,0 +1,2 @@
+Primero: Dispóngase, de acuerdo al Informe Técnico adjunto, la siguiente estación de monitoreo correspondiente a la red Cosayach - Reserva Pampa del Tamarugal, como estación monitora con representatividad de los recursos naturales (EMRRN), para efectos de evaluar el cumplimiento de la Norma de Calidad Secundaria de Aire para concentración ambiental de SO2 establecida en el DS Nº 22, de 2009, en el área circundante a la fuente fija proyecto "Planta de Producción de Yodo Soledad", de Cosayach S.A.
+.
