@@ -1,0 +1,1 @@
+Segundo: La medición de la concentración de SO2 en la estación de monitoreo de calidad del aire anteriormente indicada, deberá realizarse mediante uno de los métodos de medición establecidos en la Metodología de Medición de la Norma, en el artículo 8º del DS Nº 22, de 2009.
