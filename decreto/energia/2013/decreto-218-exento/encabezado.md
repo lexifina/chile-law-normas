@@ -1,0 +1,3 @@
+FIJA PRECIOS DE REFERENCIA Y PARIDAD PARA KEROSENE DOMÉSTICO
+Núm. 218 exento.- Santiago, 28 de mayo de 2013.- Vistos: Lo dispuesto en la Ley Nº 20.402, que Crea el Ministerio de Energía; en la Ley Nº 19.030 y sus modificaciones, en especial las introducidas por la Ley Nº 20.493; en el Decreto Supremo Nº 211, de 2000, que Aprueba nuevo Reglamento de la Ley Nº 19.030, que crea Fondo de Estabilización de Precios del Petróleo, modificado por Decreto Supremo Nº 97, de 2009, ambos del Ministerio de Minería; en el Oficio Ordinario Nº 214/2013, de la Comisión Nacional de Energía, en el cual informa al tenor de lo establecido en los artículos 6º y 7º del referido Reglamento; y en la Resolución Nº 1600, de 2008, de la Contraloría General de la República.
+Decreto:
