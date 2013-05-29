@@ -1,0 +1,1 @@
+Tercero: Los resultados de las mediciones de calidad del aire de la EMRRN Refresco deberán ser reportados por Cosayach S.A. a la Dirección Regional del SAG con una frecuencia mínima mensual, y dentro de los próximos 15 días del mes siguiente al del período que se informa.
