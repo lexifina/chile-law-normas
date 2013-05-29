@@ -1,0 +1,1 @@
+Artículo segundo: Comuníquese la presente resolución a cada uno de los titulares de los centros de cultivo que integran el área declarada como zona infectada, conforme resoluciones referidas en el resuelvo anterior.
