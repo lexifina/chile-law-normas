@@ -1,0 +1,1 @@
+Artículo cuarto: El incumplimiento de las medidas, prohibiciones y obligaciones dispuestas y aprobadas por la presente resolución, se sancionará conforme a las disposiciones de los Títulos IX y X de la Ley General de Pesca y Acuicultura, en relación al artículo 35 del Reglamento sobre Plagas Hidrobiológicas.
