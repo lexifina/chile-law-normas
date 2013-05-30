@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase en calidad de integrante del Consejo del Arte y la Industria Audiovisual, a don Ovidio Marcelo Rodríguez Cortés, cédula de identidad Nº 9.034.615-6, de acuerdo a lo establecido en la letra m) del artículo 5º de la Ley 19.981 , desde el día 19 de abril de 2013 al día 19 de abril de 2015.
