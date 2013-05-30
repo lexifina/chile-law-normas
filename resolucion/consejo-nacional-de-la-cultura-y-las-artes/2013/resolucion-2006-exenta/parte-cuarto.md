@@ -1,0 +1,1 @@
+Artículo cuarto: Infórmese por el Departamento de Fomento de las Artes e Industrias Creativas a la Secretaría Administrativa y Documental, el domicilio de la institución y de la persona señalada en el artículo anterior, para efectos que dicha Secretaría dé estricto cumplimiento a las notificaciones ordenadas.
