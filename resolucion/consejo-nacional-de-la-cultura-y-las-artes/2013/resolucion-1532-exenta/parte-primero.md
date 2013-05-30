@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de don Marcos de Aguirre Hoffa, cédula de identidad Nº 9.034.615-6, al cargo de integrante del Consejo del Arte y la Industria Audiovisual, quien fue designado como representante de los productores audiovisuales, haciéndose efectiva su renuncia a contar del día 12 de abril de 2013.
