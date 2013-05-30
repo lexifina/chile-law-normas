@@ -1,0 +1,7 @@
+Cuatro. Apruébase el Anexo C de la "Guía Técnica para la Evaluación Auditiva de los Trabajadores Expuestos Ocupacionalmente a Ruido" denominado "Simbología para representar gráficamente los niveles umbrales de audición en cada oído", cuyo tenor es el siguiente:
+Simbología para representar gráficamente los niveles umbrales de audición en cada oído24
+.
+--------------------------------------------------------
+24Guías de Evaluación Médico Ocupacional (GEMO-005). Guía para realizar audiometría ocupacional, Lima, Perú, 2008.
+Los símbolos se deben dibujar sobre la carta del audiograma, para que el punto medio del centro del símbolo quede en la intersección de la abscisa (frecuencia) y de la ordenada (nivel umbral de audición) para el nivel y frecuencia apropiada. Si los niveles umbrales de audición de ambos oídos son iguales para alguna frecuencia (ambos están representados en la misma carta), colocar el símbolo del oído izquierdo dentro de aquel del oído derecho. Con la excepción de los símbolos que representan la no obtención de respuesta, los símbolos de las frecuencias adyacentes pueden ser conectados con líneas rectas y líneas punteadas para unir los símbolos correspondientes a los umbrales de audición obtenidos por conducción ósea.
+Se deberá usar el color rojo para los símbolos y líneas conectadoras del oído derecho, y el azul para los símbolos y líneas conectadoras del oído izquierdo.
