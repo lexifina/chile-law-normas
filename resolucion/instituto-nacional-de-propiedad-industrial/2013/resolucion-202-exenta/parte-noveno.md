@@ -1,0 +1,3 @@
+Artículo noveno: Responsabilidad legal e inhabilidades.
+De conformidad con lo dispuesto en el artículo 9º de la ley Nº 20.254, que crea el Instituto Nacional de Propiedad Industrial, son aplicables a los Peritos los artículos 223º, Nº 2 y 224º Nº 6 del Código Penal, respecto de las solicitudes de derechos de propiedad industrial, relativos a patentes de invención, modelos de utilidad, dibujos y diseños industriales y esquemas de trazado o topografías de circuitos integrados, que deban informar en procedimientos contenciosos o no contenciosos.
+Asimismo, en cuanto les sean aplicables, los Peritos estarán sujetos a las causales de implicancia y recusación establecidas en los artículos 196º y 197º del Código Orgánico de Tribunales.
