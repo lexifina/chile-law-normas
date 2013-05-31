@@ -1,0 +1,6 @@
+Artículo cuarto: Aceptación del Cargo.
+De conformidad con lo dispuesto en el artículo 81 del Reglamento de la ley Nº 19.039, el Perito debe aceptar formalmente el cargo dentro del plazo de 20 días, lo cual deberá constar en el expediente de la solicitud respectiva.
+La aceptación del cargo se podrá efectuar mediante su firma en el expediente de la solicitud, firma electrónica, o cualquier otro mecanismo o sistema validado por Inapi, declarando en dicho acto, mediante declaración jurada simple, el compromiso formal de desempeñar el cargo con responsabilidad, de manera fiel y con estricta sujeción al ordenamiento legal y reglamentario vigente.
+La aceptación del cargo implica que el Perito adquiere una obligación hasta la resolución definitiva de primera instancia de la solicitud.
+Si vencido el plazo de 20 días, contado desde la notificación por el estado diario de la resolución de "nombramiento de Perito", esta designación no fuese formalmente aceptada, de acuerdo con lo dispuesto en el artículo 81 del Reglamento, se tendrá por rechazado el nombramiento y se procederá a la designación de otro Perito, quien gozará del mismo plazo para su aceptación o rechazo.
+La no aceptación del cargo deberá ser fundada y expresada por escrito.
