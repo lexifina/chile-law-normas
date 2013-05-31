@@ -1,0 +1,2 @@
+Artículo duodécimo: Evaluación.
+En uso de sus facultades el Instituto efectuará una evaluación, aleatoria y periódica, del trabajo desarrollado por los Peritos, poniendo especial énfasis en los estándares de calidad y oportunidad en la entrega de sus informes periciales, (Informe Pericial, Respuesta de Perito e Informe Pericial Complementario, según corresponda) y conforme a los criterios determinados por la Subdirección de Patentes.
