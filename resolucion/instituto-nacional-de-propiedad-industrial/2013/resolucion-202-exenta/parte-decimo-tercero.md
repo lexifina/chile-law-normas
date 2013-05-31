@@ -1,0 +1,2 @@
+Artículo décimo tercero: Comunicaciones Administrativas.
+Sin perjuicio de las notificaciones publicadas en el estado diario de las resoluciones dictadas en las solicitudes de derechos de propiedad industrial, relativos a patentes de invención, modelos de utilidad, dibujos y diseños industriales y esquemas de trazado o topografías de circuitos integrados, el Instituto podrá notificar a los Peritos de los asuntos administrativos relacionados con sus funciones, personalmente o mediante correo electrónico.
