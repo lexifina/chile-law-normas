@@ -1,0 +1,1 @@
+Artículo transitorio.- El mayor gasto que represente la aplicación de la facultad a que se refiere el artículo único se financiará con cargo a los recursos que consulta el presupuesto de Gendarmería de Chile.".
