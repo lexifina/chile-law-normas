@@ -1,0 +1,1 @@
+1.- Acéptase, a contar del día 12 de abril de 2013, la renuncia voluntaria presentada por don Luis Antonio Masferrer Farías, RUN Nº 12.159.301-7, al cargo de Director Nacional de Gendarmería de Chile, Directivo Superior, grado 1Cº, de la Escala Única de Sueldos de ese Servicio.
