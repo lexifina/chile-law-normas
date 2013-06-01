@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que la persona individualizada en la letra d) del artículo primero, en su calidad de reemplazante de don Marcos de Aguirre Hoffa, cumplirá sus funciones a contar de la tramitación de la presente resolución, hasta el día 22 de julio de 2013, no percibiendo remuneración alguna por el desempeño de su cargo.
