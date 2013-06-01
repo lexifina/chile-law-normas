@@ -1,0 +1,1 @@
+Artículo quinto: En cumplimiento de lo previsto en el artículo 48 de la Ley Nº 19.880 que establece las Bases de los Procedimientos Administrativos que rigen los Actos de la Administración del Estado, una vez que se encuentre totalmente tramitada, publíquese la presente resolución, por la Secretaría Administrativa y Documental, en el Diario Oficial.

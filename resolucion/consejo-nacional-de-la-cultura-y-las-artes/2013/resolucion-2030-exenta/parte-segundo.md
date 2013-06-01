@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que las personas individualizadas en las letras a), b) y c) del artículo precedente desempeñarán sus funciones por el período de dos años a contar de la dictación de la presente resolución y no percibirán remuneración en el ejercicio de sus funciones.
