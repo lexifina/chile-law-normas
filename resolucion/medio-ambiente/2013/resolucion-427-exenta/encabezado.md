@@ -1,0 +1,3 @@
+DA INICIO A LA REVISIÓN DEL DECRETO Nº39, DE 2011, Y CREA COMITÉ OPERATIVO
+Núm. 427 exenta.- Santiago, 24 de mayo de 2013.- Vistos y considerando: Lo dispuesto en la Ley Nº 19.300, sobre Bases Generales del Medio Ambiente; en el decreto supremo Nº 93, de 1995, del Ministerio Secretaría General de la Presidencia, que aprueba el Reglamento para la Dictación de Normas de Calidad Ambiental y de Emisión; en el DS Nº 39, de 2011, del Ministerio del Medio Ambiente; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón; el memorándum Nº 160, de 2013, del Jefe de la División de Calidad del Aire de este Ministerio,
+Resuelvo:
