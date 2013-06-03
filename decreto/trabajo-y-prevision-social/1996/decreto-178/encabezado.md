@@ -1,4 +1,4 @@
-APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DEL MINISTERIO DEL INTERIOR. DEROGA DECRETO QUE INDICA
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS FUNCIONARIOS DEL MINISTERIO DEL INTERIOR Y SEGURIDAD PÚBLICA. DEROGA DECRETO QUE INDICA
 Núm. 178.- Santiago, octubre 24 de 1996.- Visto: Los antecedentes adjuntos, lo informado por la Superintendencia de Seguridad Social y lo dispuesto en las Leyes Nºs 11.764, Artículo 134º; 16.395, Artículo 24º; 17.538, Artículo Unico; 18.035; 18.359 y 19.175, Artículos 1º al 12º, cuyo texto refundido, coordinado y sistematizado fue fijado por el D.S. Nº 291, del Ministerio del Interior, de 1993; 19.379, Artículo 4º;
 D.F.L. Nº 22, del Ministerio del Interior, de 1959, Artículos 1º y siguientes; en el D.S. Nº 28, del Ministerio del Trabajo y Previsión Social, de 1994; en el Artículo 32 Nº 8 de la Constitución Política de la República de Chile,
 D e c r e t o:
