@@ -1,0 +1,1 @@
+Artículo primero: La presente resolución entrará en vigencia conjuntamente con el Reglamento de Reclamos de Servicios de Telecomunicaciones, esto es, transcurridos seis (6) meses desde la fecha de la publicación en el Diario Oficial de dicho Reglamento, quedando derogada a partir de esa fecha la resolución exenta Nº 1.368, de 2007, de la Subsecretaría de Telecomunicaciones .
