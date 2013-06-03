@@ -1,0 +1,7 @@
+ESTABLECE RED VIAL BÁSICA DE LA CIUDAD DE COPIAPÓ
+Núm. 326 exenta.- Copiapó, 22 de mayo de 2013.- Visto: La ley de N° 18.059; el DS N° 83, de 1985, del Ministerio de Transportes y Telecomunicaciones; resolución exenta 511, de 2012, del Ministerio de Transportes y Telecomunicaciones; la resolución exenta 240, de 2005, de esta Secretaría Regional, que establece la Red Vial Básica de Copiapó; el ordinario N°194, de 20 de febrero de 2013, de esta Secretaría Regional, y la demás normativa que resulte aplicable.
+Considerando:
+1. Que el alto grado de saturación y el consecuente impacto negativo en los tiempos de desplazamiento urbano en las vías del centro de Copiapó, hace necesario optimizar la capacidad vial existente;
+2. Que, dando cumplimiento a lo dispuesto por el artículo 3° del DS N° 83, de 1985, citado en el visto, esta Secretaría Regional solicitó a la Ilustre Municipalidad de Copiapó, mediante ordinario N° 194, de 20 de febrero de 2013, que emitiera el informe técnico exigido por la norma antes citada; sin embargo, el referido municipio no emitió el informe requerido dentro del plazo que la misma disposición señala, por lo que este se ha tenido por evacuado.
+3. Que resulta fundamental optimizar la capacidad vial existente en las vías señaladas, de manera de obtener mejoras en la seguridad pública y vial como lo sugiere el estudio "Análisis y Mejoramiento de la Gestión de Tránsito e Infraestructura Vial en Copiapó", de 1999, elaborado por TRASA Ingenieros Consultores.
+Resuelvo:
