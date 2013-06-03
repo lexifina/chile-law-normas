@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- Por orden del Presidente de la República.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.- Alfredo Moreno Charme, Ministro de Relaciones Exteriores.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Bruno Baranda Ferrán, Ministro del Trabajo y Previsión Social (S).- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.
+Lo que transcribe para su conocimiento.- Saluda atentamente a Ud., María Macarena Letelier Velasco, Subsecretaria de Economía y Empresas de Menor Tamaño (S).
