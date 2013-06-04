@@ -1,0 +1,1 @@
+Artículo segundo: Los criterios descritos en la presente resolución entrarán en vigencia a partir del 4 de noviembre de 2013, fecha a partir de la cual se entenderá derogado todo otro documento de la CNA que se refiera a criterios de acreditación para Programas de Postgrados.
