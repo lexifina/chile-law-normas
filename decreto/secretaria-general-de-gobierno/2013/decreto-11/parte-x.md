@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 24 de enero de 2013, en el cargo de Secretario Regional Ministerial de Gobierno de la Región del Libertador Bernardo O'Higgins, de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 5 de la EUS, a don Marcelo Enrique Ramón Durán Arrate, RUT 4.666.463-9.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
