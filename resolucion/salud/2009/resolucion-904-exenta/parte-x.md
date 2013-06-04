@@ -1,13 +1,9 @@
 1º Autorizar la comercialización en el país de cigarrillos y tabaco picado o elaborado y de los siguientes cigarrillos:
 Marca:
 Apolo
-Barclay
 Belmont
-Bond
-Camel
 Derby
 Dunhill
-Gold Carlo
 Hilton
 Indy
 JL
@@ -15,24 +11,12 @@ Kent
 L&M
 Latino
 Lucky Stricke
-Málaga
 Malboro
-Muriel
-Next
-News
 Pacific
-Palermo
 Pall Mall
 Parliament
 Phillip Morris
-Rabi Ho
-Rabi Professional
-Ruta 69
-Salem
 Viceroy
-Vogue
-Winston
-Yves Saint Laurent.
 2º Ordenar a los fabricantes o importadores de los productos señalados en el punto anterior que deberán dar cumplimiento a la advertencia sanitaria y la información respecto a los componentes del producto, todo ello en conformidad con el decreto supremo Nº69 de 2008 del Ministerio de Salud o los sucesivos decretos supremos dictados en virtud del artículo 6º de la ley 19.419.
 3º Requerir de los fabricantes o importadores de los productos señalados en el punto Nº1 de la presente resolución que deberán hacer llegar al Ministerio de Salud, a más tardar el día 30 de diciembre de cada año, la siguiente información:
 . Listado de sustancias utilizadas o agregadas durante el proceso de elaboración de cada producto.
