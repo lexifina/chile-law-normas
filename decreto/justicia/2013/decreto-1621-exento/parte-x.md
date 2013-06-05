@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Educacional Alianza Cristiana y Misionera", con domicilio en la provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 4 de agosto de 2011, 27 de diciembre de 2012 y 7 de febrero de 2013, otorgadas ante los Notarios Públicos de Temuco, don Carlos Alarcón Ramírez, la primera, y de San Pedro de la Paz, don Héctor Sepúlveda Quintana, la segunda y la tercera.
