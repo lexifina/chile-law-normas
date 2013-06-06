@@ -1,0 +1,1 @@
+Artículo segundo: Las resoluciones que se dicten en virtud de la presente delegación por los Secretarios Regionales Ministeriales del país deberán ser suscritas bajo la fórmula "Por orden del Subsecretario de Educación".
