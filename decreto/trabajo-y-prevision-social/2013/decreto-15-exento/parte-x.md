@@ -1,0 +1,2 @@
+1.- Exceptúase el vehículo marca Hyundai, modelo Sonata YFGLS 2.400cc AT FWD, número placa patente única FFTK.30-8, de propiedad de la Dirección General del Crédito Prendario, de uso exclusivo del Director General de dicho Servicio, de la obligación contenida en el artículo 3º del decreto ley Nº 799, de 1974, sobre uso de disco distintivo.
+2.- Autorízase la circulación del vehículo individualizado anteriormente en los días sábado en la tarde, domingo y festivos.
