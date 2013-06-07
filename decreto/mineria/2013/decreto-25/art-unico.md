@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar de esta fecha al señor Felipe Barros Tocornal, abogado, cédula nacional de identidad Nº 6.379.077-K, en el cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería (ENAMI), quien por razones impostergables de buen servicio asumirá sus funciones con esta fecha, sin esperar la total tramitación del presente decreto.
