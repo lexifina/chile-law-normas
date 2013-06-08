@@ -99,6 +99,10 @@ Av. Vicuña Av. Carlos Av. Manuel Sur-Norte
 Mackenna Dittborn Antonio Matta
 Av. Vicuña Av. Manuel Ñuble Norte-Sur
 Mackenna Antonio Matta
+Lord Tarapacá General S-N
+Cochrane- Mackenna
+Hermanos
+Amunátegui
 2.- También podrán circular por estas pistas exclusivas, los siguientes vehículos:
 a) Taxis en cualquiera de sus modalidades, incluida la submodalidad de taxi ejecutivo, siempre y cuando lo hagan con pasajeros en su interior;
 b) Vehículos de emergencia, del Programa de Fiscalización de la Subsecretaría de Transportes y de los municipios, destinados a cumplir funciones de seguridad ciudadana, debidamente identificados como tales;
