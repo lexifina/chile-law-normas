@@ -1,0 +1,6 @@
+Modifícanse las concesiones de Servicio Público de Telefonía Móvil, cuya actual titular es Telefónica Móviles Chile S.A., RUT N° 87.845.500-2, con domicilio en Avda. Providencia N° 111, piso 23, comuna de Providencia, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para rectificar el nombre, dirección y coordenadas geográficas de ochenta y ocho (88) estaciones base, autorizadas mediante decretos supremos o exentos señalados en la tabla siguiente, todos del Ministerio de Transportes y Telecomunicaciones, que modifican las concesiones otorgadas mediante decretos citados en la letra f) de los Vistos, según se indica a continuación:
+.
+Los plazos y demás características técnicas, consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad a los decretos supremos o exentos señalados en la tabla anterior, todos del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
