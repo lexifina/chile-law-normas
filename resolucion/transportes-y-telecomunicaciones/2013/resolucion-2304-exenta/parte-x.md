@@ -1,0 +1,3 @@
+1.- Modifícase el cuadro contenido en el numeral 1.- de la resolución exenta N° 462, de 23 de febrero de 2007 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de agregar la siguiente fila al final de la tabla:
+2.- Modifícase el numeral 1.- de la resolución exenta N° 388, de 2 de febrero de 2007 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de eliminar el cuadro correspondiente al Eje San Diego-Bandera.
+3.- Por razones de buen servicio, la presente resolución entrará en vigencia a partir del 8 de junio de 2013, sin esperar su total tramitación.
