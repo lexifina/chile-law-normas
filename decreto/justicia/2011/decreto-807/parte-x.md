@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Iván Rodrigo Godoy Fuentes, RUN N° 9.830.414-2, Síndico Privado de Quiebras, quien ejercerá sus funciones en la Novena Región de La Araucanía, a contar de la fecha de la publicación en el Diario Oficial del presente decreto, además de las señaladas precedentemente.
