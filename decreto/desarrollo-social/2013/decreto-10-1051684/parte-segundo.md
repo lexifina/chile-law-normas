@@ -1,0 +1,1 @@
+Segundo.- En todo lo no modificado por el presente acto, permanecerá vigente lo dispuesto en el Decreto Supremo Nº 16, de 2012, del Ministerio de Desarrollo Social, Subsecretaría de Evaluación Social.
