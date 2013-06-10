@@ -1,0 +1,2 @@
+Artículo único: Introdúzcanse las siguientes modificaciones al decreto supremo Nº 216, de 2003 , del Ministerio de Educación, que Reglamenta Subvención Anual Educacional Pro-retención de alumnos que se señalan de 7º año básico a 4º año medio humanístico-científico o técnico-profesional matriculados en establecimientos educacionales subvencionados y regidos por el decreto ley Nº 3.166, de 1980:
+1. En el artículo 11 , reemplázase la frase "último día hábil del mes de octubre" por la siguiente: "primer día hábil del mes de marzo".
