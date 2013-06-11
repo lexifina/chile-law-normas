@@ -1,0 +1,1 @@
+Delégase en el Director de Fronteras y Servicios Especializados, General Sr. Bruno Arnoldo Villalobos Krumm, o en quien lo reemplace o subrogue legalmente, la facultad de suscribir en representación de Carabineros de Chile, convenios con las Sociedades Concesionarias de Autopistas Urbanas, en materia de cooperación mutua.
