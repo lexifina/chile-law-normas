@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 500 EXENTO, DE 2012, QUE APROBÓ LA NORMA TÉCNICA Nº 136, NOMINADA "NORMA QUE DETERMINA LOS PRINCIPIOS ACTIVOS CONTENIDOS EN PRODUCTOS FARMACÉUTICOS QUE DEBEN DEMOSTRAR SU EQUIVALENCIA TERAPÉUTICA Y LISTA DE PRODUCTOS FARMACÉUTICOS QUE SIRVEN DE REFERENCIA DE LOS MISMOS" Y FIJA SU TEXTO REFUNDIDO
+Núm. 633 exento.- Santiago, 7 de junio de 2013.- Visto: Lo dispuesto en el artículo 4º del Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley 2.763, de 1979 y de las leyes 18.469 y 18.933; las disposiciones del artículo 221º, del decreto supremo Nº 3, de 2010, también del Ministerio de Salud y mediante el cual se aprueba el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Humano; el dictamen Nº31.464, de 22 de mayo de 2013, de la Contraloría General de la República, y las disposiciones de su resolución Nº 1.600, de 2008.
+Considerando:
+1. Lo señalado por la Contraloría General de la República, mediante su dictamen Nº 31.464 de fecha 22 de mayo de 2013, en relación a los decretos exentos Nos 500 y 904, ambos de 2012, y evacuados por este Ministerio de Salud.
+2. La necesidad de impetrar medidas que promuevan la demostración de equivalencia terapéutica de productos farmacéuticos en Chile, actualizando las disposiciones relacionadas con las metodologías exigidas para su realización.
+3. El oficio ordinario Nº1.255, de fecha 30 de mayo de 2013, del Instituto de Salud Pública.
+Teniendo presente: Las facultades concedidas en el decreto supremo Nº 28, de 2009, del Ministerio de Salud, dicto el siguiente
+Decreto:
