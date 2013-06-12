@@ -1,0 +1,1 @@
+Artículo primero: Fíjase el nuevo texto del articulado de la resolución exenta Nº 4.810, de 14 de noviembre de 2008, que Crea en el Consejo Nacional de la Cultura y las Artes el Registro Nacional de Información de Artistas Populares Urbanos, reemplazándose por el siguiente:
