@@ -1,0 +1,1 @@
+Artículo quinto: Manténgase inalterada la inscripción de los/as artistas que a la fecha de entrada en vigencia de esta resolución forman parte del Registro Nacional de Información de Artistas Populares Urbanos y cuya inscripción se practicó conforme a lo dispuesto en la resolución exenta N° 4.810, de 14 de noviembre de 2008.
