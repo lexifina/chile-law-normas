@@ -1,0 +1,1 @@
+Artículo cuarto: Derógase la resolución exenta Nº 4.810, de 14 de noviembre de 2008, del Consejo Nacional de la Cultura y las Artes, a contar de la fecha de entrada en vigencia de la presente resolución.

@@ -1,0 +1,1 @@
+Artículo tercero: Adóptense, por las Direcciones Regionales del Consejo, todas las medidas conducentes para el adecuado desarrollo e implementación de los procesos de convocatoria e inscripción de los/as artistas populares urbanos.
