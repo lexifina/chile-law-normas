@@ -1,0 +1,1 @@
+Artículo segundo: Apruébanse el formulario de postulación y declaración jurada que deben acompañar los/as artistas postulantes, ya sea personalmente o patrocinados, para que sus datos personales sean incluidos en el Registro Nacional de Información de Artistas Populares Urbanos, cuyo texto es del siguiente tenor:
