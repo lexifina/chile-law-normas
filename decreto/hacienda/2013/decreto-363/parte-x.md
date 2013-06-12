@@ -1,0 +1,3 @@
+1.- Declárase vacante, a contar del día 6 de febrero de 2013, por causa de fallecimiento, el cargo de Director del Consejo Directivo del Banco del Estado de Chile, servido por don Héctor Juan Carlos Méndez González, RUT Nº4.402.519-1.
+2.- Nómbrase, a contar de la fecha del presente decreto, a don José Andrés Montero Jaramillo, RUT Nº 7.052.196-2, en el cargo de Director del Consejo Directivo del Banco del Estado de Chile.
+El señor Montero Jaramillo, por razones impostergables de buen servicio, asumirá sus funciones en la fecha a contar de la cual se le nombra, sin esperar la total tramitación de este decreto.
