@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Corporación Municipal de Deportes y Recreación de Curaco de Vélez", con domicilio en la comuna de Curaco de Vélez, provincia de Chiloé, Región de Los Lagos.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 25 de enero y 26 de octubre, ambas de 2011; 23 de enero, 31 de mayo y 13 de diciembre, todas de 2012, otorgadas ante el Notario Público de Achao, don Claudio Cabello Olavarría.
