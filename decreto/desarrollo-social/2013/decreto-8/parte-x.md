@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del 12 de febrero de 2013, la renuncia voluntaria presentada por don Cristián Ignacio Callejas Rodríguez, RUN N° 15.379.076-0, Profesional, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial de Desarrollo Social Región del Libertador Bernardo O'Higgins.
+2°.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
