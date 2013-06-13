@@ -1,0 +1,1 @@
+Anótese, notifíquese mediante la publicación de este acto en el Diario Oficial y distribúyase por el Departamento Transparencia y Documentación a las jefaturas de la Distribución a sus unidades dependientes y por los Directores Regionales a las unidades y Centros de Atención de su dependencia.- Eugenio Silva Ramos, Director Nacional (TP).
