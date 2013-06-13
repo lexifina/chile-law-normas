@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 681, de este Ministerio, de 2013 , en el sentido de reemplazar en el punto 5.4. de su resuelvo 5º, la locución "30 de abril de 2013" por la expresión "31 de mayo de 2013".
