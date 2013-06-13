@@ -1,0 +1,2 @@
+1.- Desígnase a doña María de los Ángeles de la Paz Riveros Secretaria Regional Ministerial de Desarrollo Social de la Región de Valparaíso, cédula de identidad N° 9.606.993-6, como representante del Ministerio de Desarrollo Social ante la Comisión de Desarrollo de Isla de Pascua, en reemplazo del integrante mencionado.
+2.- Remítase copia de este decreto al Gabinete del Ministro, a la Fiscalía, a la Subsecretaría de Servicios Sociales, a la Secretaría Regional Ministerial de Desarrollo Social de la Región de Valparaíso y a la Oficina de Partes.
