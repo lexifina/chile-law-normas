@@ -1,0 +1,1 @@
+Artículo segundo: De acuerdo a lo dispuesto en el artículo 2 del Memorándum de Entendimiento que se aprueba por esta resolución, adóptense, por la Jefatura de la Unidad de Asuntos Internacionales, todas las medidas conducentes a poner en práctica el referido Memorándum.
