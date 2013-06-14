@@ -1,0 +1,4 @@
+Artículo 609
+En toda mina subterránea deberán existir, a lo menos, dos labores de comunicación con la superficie cuando la distancia entre la superficie y el frente de trabajo más alejado sea superior a cincuenta (50) metros, sin perjuicio de la facultad del Servicio de autorizar distancias mayores, previa presentación de informe emitido por un profesional especialista.
+Estas labores, ya sean piques, chiflones o socavones, deberán estar separadas, al menos, por macizos de veinte (20) metros de espesor, contar con los elementos necesarios para una fácil circulación de las personas en caso de emergencia, y no salir a un mismo recinto o construcción exterior.
+Las labores en servicio activo de la mina deberán, a su vez, tener un acceso expedito con la(s) labor(es) de comunicación a la superficie.

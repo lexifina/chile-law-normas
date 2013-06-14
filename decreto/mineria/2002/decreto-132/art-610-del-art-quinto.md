@@ -1,0 +1,3 @@
+Artículo 610
+En la situación señalada en el artículo precedente, el Servicio podrá exigir también la construcción de refugios de acuerdo con el avance y características de la faena, pudiendo ser estocadas de seguridad, contenedores o construcciones similares.
+Estos refugios deberán contar con los elementos indispensables que garanticen la sobrevivencia de las personas afectadas por algún siniestro, por un período mínimo de 48 horas, tales como alimentos no perecibles, agua potable fresca, sistema de comunicación con la superficie o áreas contiguas, elementos de primeros auxilios y manuales explicativos para auxiliar a lesionados.

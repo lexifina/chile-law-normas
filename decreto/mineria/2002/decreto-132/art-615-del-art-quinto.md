@@ -1,0 +1,2 @@
+Artículo 615
+En aquellas labores cuya operación haya sido discontinuada por algún tiempo, el Responsable de la Faena dispondrá una exhaustiva inspección antes de reanudar los trabajos para cerciorarse que no existan condiciones de riesgos en la fortificación, sistemas de desagüe, superficies de tránsito, gases nocivos o deficiencias de oxígeno que pongan en peligro la vida o salud de las personas.
