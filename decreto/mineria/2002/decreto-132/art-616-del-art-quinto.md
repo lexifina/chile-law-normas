@@ -1,0 +1,3 @@
+Artículo 616
+Cada vez que, por estrictas razones de operación, el personal deba transitar o trabajar sobre mineral o material de relleno en caserones, piques, tolvas u otros, se deberá contar con las medidas de seguridad pertinentes para evitar que las personas sean succionadas por un eventual hundimiento del piso, tales como cinturón de seguridad con línea de vida, plataformas, tapados o pasarelas con sujeción independiente del mineral o material de relleno.
+Por ningún motivo se permitirá extraer material cuando exista personal parado sobre él. En tal caso, se deberá bloquear el acceso y dispositivo que controla la extracción del relleno o mineral, quedando el bloqueo bajo control del personal involucrado.
