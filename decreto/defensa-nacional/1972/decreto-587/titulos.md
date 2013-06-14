@@ -15,6 +15,6 @@ CAPITULO XII Asistencia Médica del Personal a Jornal
 CAPITULO XIII De los feriados
 CAPITULO XIV De la licencia maternal
 CAPITULO XV De las causales de retiro del Personal a Jornal
-CAPITULO XVI De los obreros a trato
+CAPITULO XVI De los trabjadores a trato
 CAPITULO XVII Disposiciones Generales
 CAPITULO XVIII Disposiciones transitorias
