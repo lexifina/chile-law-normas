@@ -1,0 +1,2 @@
+Artículo 606
+La Empresa Minera deberá velar por el cumplimiento de la normativa vigente y manejo de buenas prácticas en materia de instalación y mantención de sistemas eléctricos, de manera de resguardar la integridad de las personas, equipos e instalaciones. Con tal fin, deberá cumplir con las especificaciones que estarán contenidas en la correspondiente Guía de Operación que publicará el Servicio, la que formará parte del Reglamento Interno de la Empresa.

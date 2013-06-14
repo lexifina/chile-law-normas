@@ -1,0 +1,2 @@
+Artículo 603
+La Empresa Minera deberá velar por el cumplimiento de la normativa vigente y manejo de buenas prácticas en materia de disposición de residuos industriales y domésticos. Con tal propósito se deberá contar con los espacios, instalaciones y medios para realizar tal disposición en condiciones que resguarden la salud de los trabajadores y protejan el medio ambiente, para lo cual deberá cumplirse con las especificaciones que estarán contenidas en la correspondiente Guía de Operación que publicará el Servicio, la que formará parte del Reglamento Interno de la Empresa.
