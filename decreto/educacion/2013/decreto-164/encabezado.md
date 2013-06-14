@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 6.234, DE 1929, CON EL OBJETO DE INCENTIVAR LA LECTURA A DOMICILIO
+Núm. 164.- Santiago, 10 de abril de 2013.- Considerando:
+Que, el Título II del decreto supremo Nº 6.234, de 1929, del Ministerio de Educación, que Aprueba el Reglamento para la Dirección General de Bibliotecas, Archivos y Museos, contiene una serie de disposiciones especiales referidas a la lectura a domicilio;
+Que, con el objeto de brindar a todas las personas un acceso libre al conocimiento, el pensamiento, la cultura y la información, fomentando el aprendizaje permanente a través de las bibliotecas públicas del país, se ha estimado necesario introducir diversas modificaciones a dicho cuerpo normativo, que incluyen la posibilidad de acceder gratuitamente al fondo especial de obras destinadas a préstamos a domicilio; y
+Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile; en el decreto con fuerza de ley Nº 5.200, de 1929, del Ministerio de Educación; en el decreto supremo Nº 6.234, de 1929, del Ministerio de Educación; en la ley Nº 18.956, que reestructura el Ministerio de Educación Pública; en el oficio Ord. Nº 219, de 25 de marzo de 2013, de la Directora de Bibliotecas, Archivos y Museos; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
