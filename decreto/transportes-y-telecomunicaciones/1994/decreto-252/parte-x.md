@@ -705,6 +705,14 @@ Poniente R. Rucapequén/Concepción
 8,380 Buenuraqui Ramal San Rosendo/Talcahuano
 29,070 Unihue Ramal San Rosendo/Talcahuano
 34,100 Sin Nombre Ramal San Rosendo/Talcahuano
+39,065 Cruce Nº1 Ramal San Rosendo- Talcahuano
+Variante
+Hualqui -
+Quilacoya
+41,625 Cruce Nº2 Ramal San Rosendo- Talcahuano
+Variante
+Hualqui -
+Quilacoya
 45,500 Hualqui Ramal San Rosendo/Talcahuano
 51,630 Pablo Paip Ramal San Rosendo/Talcahuano
 59,835 Chiguayante Ramal San Rosendo/Talcahuano
@@ -721,6 +729,8 @@ Poniente R. Rucapequén/Concepción
 Coloradas Ramal Concepción/Curanilahue
 6,680 Bío Bío
 L. Coloradas Ramal Concepción/Curanilahue
+24,190 Los Molineros Ramal Concepción-
+Curanilahue
 26,615 Sin Nombre Ramal Concepción/Curanilahue
 27,260 Cruz Mora Ramal Concepción/Curanilahue
 27,800 Coronel Ramal Concepción/Curanilahue
