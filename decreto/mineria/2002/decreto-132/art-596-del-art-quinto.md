@@ -1,0 +1,6 @@
+Artículo 596
+Toda Empresa Minera que inicie o reinicie obras o actividades, deberá previamente informarlo por escrito al Servicio, señalando su ubicación, coordenadas UTM, el nombre del Propietario, del Arrendatario si procediera, y del Responsable de la Faena si fuera distinto a los anteriores, al menos con quince (15) días de anticipación al inicio de los trabajos.
+El traspaso de una faena minera o parte de ella a terceros, exime a la Empresa Minera que lo realiza, de sus obligaciones relacionadas con la conservación de la faena y de sus responsabilidades hacia terceros, con motivo de las labores que se realicen en dicha faena, en los siguientes casos:
+a) Cuando el título que sirve de causa al traspaso sea traslaticio de dominio, y
+b) Cuando el título que sirve de causa al traspaso sea de mera tenencia y previa verificación del cumplimiento de las normas de seguridad minera, otorgada por el Sernageomin. Para estos efectos, el Sernageomin levantará un acta donde dejará constancia de las condiciones de la faena, o de la parte de ella que corresponda, como asimismo, de los fundamentos que ha tenido en consideración para otorgar la referida certificación.
+Lo precedentemente dispuesto regirá sin perjuicio de las normas generales establecidas sobre responsabilidad respecto a terceros.

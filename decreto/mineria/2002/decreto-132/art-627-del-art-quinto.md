@@ -1,0 +1,2 @@
+Artículo 627
+Es obligación de cada trabajador respetar y cumplir todas las reglas que le conciernen directamente o afecten su conducta, prescritas en este Título y en el Reglamento Interno de la Empresa para la faena minera. El Responsable de la Faena deberá exigir el cumplimiento de tales reglas o instrucciones, de tal manera que el incumplimiento podrá ser sancionado por la Empresa Minera conforme a lo establecido por la ley Nº 16.744.
