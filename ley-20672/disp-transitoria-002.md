@@ -1,0 +1,1 @@
+Artículo segundo.- Sustitúyense en todos los cuerpos legales, las expresiones "obrero a trato" y "obreros a trato", todas las veces que aparezcan, por "trabajador a trato" y "trabajadores a trato", respectivamente, a contar de la fecha de vigencia de la presente ley.".
