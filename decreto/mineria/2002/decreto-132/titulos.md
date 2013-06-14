@@ -59,4 +59,11 @@ Capítulo Tercero Perforación y Tronadura
 TITULO XII PUERTOS DE EMBARQUE DE MINERALES
 TITULO XIII SANCIONES
 TITULO XIV DISPOSICIONES FINALES
+TÍTULO XV Normas de seguridad minera aplicables a faenas mineras que indica
+Capítulo primero Ámbito de aplicación y definiciones
+Capítulo segundo De las obligaciones de las empresas mineras
+Capítulo tercero De las obligaciones de los trabajadores
+Capítulo cuarto Reglamento Interno de la Empresa
+Capítulo quinto Sanciones
+Capítulo sexto Disposiciones finales
 ARTICULO TRANSITORIO

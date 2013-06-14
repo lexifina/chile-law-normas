@@ -1,0 +1,2 @@
+Artículo 608
+El (los) plano(s) con el avance de la explotación de la mina deberá(n) actualizarse anualmente, y deberá(n) mantenerse en la faena en poder del Responsable de la Faena y a disposición de los ingenieros del Servicio. Cuando esta información no se encuentre o no esté actualizada, el Director, a proposición del Subdirector de Minería, fijará un plazo para regularizar la situación, y en caso de incumplimiento podrá paralizar la faena.

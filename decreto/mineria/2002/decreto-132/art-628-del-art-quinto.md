@@ -1,0 +1,2 @@
+Artículo 628
+Es obligación de todo trabajador verificar, al inicio de su jornada de trabajo, el buen funcionamiento de los equipos, maquinarias y elementos de control con que deba efectuar su labor, así como las buenas condiciones de seguridad y limpieza del lugar donde realizará su trabajo. En caso de detectar defectos o fallas, debe dar cuenta de inmediato al Responsable de la Faena, sin perjuicio de las medidas que pueda tomar él mismo, conforme a lo que esté autorizado.
