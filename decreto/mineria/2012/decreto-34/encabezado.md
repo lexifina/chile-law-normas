@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 72, DE 1985, CUYO TEXTO REFUNDIDO, SISTEMATIZADO Y COORDINADO SE CONTIENE EN EL DECRETO Nº 132, DE 2004, AMBOS SOBRE REGLAMENTO DE SEGURIDAD MINERA, INCORPORANDO A SU TEXTO UN NUEVO TÍTULO XV
+Núm. (A) 34.- Santiago, 19 de julio de 2012.- Vistos: Lo dispuesto en el numeral 8 del artículo 2º y en el numeral 2 letra c) del artículo 9º del decreto ley Nº 3.525; las facultades que me confiere el Nº 6 del artículo 32 de la Constitución Política de la República; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1) Que los adelantos tecnológicos y las nuevas exigencias de la industria extractiva minera nacional, hacen necesario modernizar el Reglamento de Seguridad Minera aprobado por el decreto supremo Nº 72, de 1985, publicado en el Diario Oficial de 27 de enero de 1986, y sus modificaciones posteriores.
+2) Que esta modernización de esta normativa va en directo beneficio de los pequeños mineros y mineros artesanales, ya que la simplificación de los procesos para dar cumplimiento a las normas sobre seguridad en las faenas mineras, suple las dificultades que enfrenta este segmento para implementar las medidas de seguridad establecidas, concretando un mejoramiento en sus estándares de seguridad.
+3) Que la normativa del Reglamento de Seguridad Minera consagrada en el nuevo Título XV que a continuación se incorpora, incluidos sus respectivos anexos denominados Guías de Operación, pasan a formar parte de un solo todo.
+Decreto:
