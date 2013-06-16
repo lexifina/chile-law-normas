@@ -1,0 +1,1 @@
+Artículo 2º.- Las rebajas establecidas en el artículo precedente, en ningún caso podrán exceder al monto que corresponda pagar por concepto de derechos ad valórem del Arancel Aduanero por la importación de dichas mercancías, considerando cada operación de importación individualmente y teniendo como base el valor CIF de las mercancías comprendidas en la respectiva operación.
