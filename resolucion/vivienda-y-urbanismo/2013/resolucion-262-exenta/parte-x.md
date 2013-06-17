@@ -30,7 +30,15 @@ Beneficios para propietarios
 Con este subsidio no se podrán adquirir viviendas usadas en condominios sociales en altura, emplazados en las Zonas Prioritorias de Intervención para el Programa Recuperación de Condominios Sociales: Segunda Oportunidad.
 7.2. Los propietarios que sí son dueños de otra vivienda, o cuyos cónyuges sean dueños de otra vivienda, recibirán una compensación económica equivalente al valor de tasación de su propiedad, a ser pagada a través de un proceso expropiatorio.
 Beneficios para ocupantes
-7.3. Los ocupantes que no son dueños de otra vivienda recibirán un monto de UF 46 para solventar sus gastos de traslado y otros asociados a la obtención de una residencia transitoria. Este monto se pagará en 4 cuotas semestrales: la primera de ellas contra recepción conforme por parte del Serviu del inmueble, y corresponderá a UF 22; la segunda será de UF 12, y la tercera y cuarta cuotas, de UF 6 cada una. El Serviu podrá pagar el saldo total de este beneficio contra la presentación de una escritura de compraventa de una vivienda adquirida en virtud de este llamado.
+7.3. Los ocupantes que no son dueños de otra
+vivienda, recibirán un monto de UF 46 para
+solventar sus gastos de traslado y otros
+asociados a la obtención de una residencia
+transitoria. Corresponderá al Serviu respectivo
+determinar los mecanismos de pago de este
+subsidio con el fin de facilitar la adquisición
+de una nueva vivienda y el arriendo transitorio
+en su caso.
 Este beneficio será compatible con el regulado en el resuelvo 7.1.
 7.4. Los ocupantes que sí son dueños de otra vivienda podrán optar a UF 10 para solventar sus gastos de traslado, pagaderos al contado contra la recepción conforme por parte del Serviu del inmueble.
 Este beneficio será compatible con el regulado en el resuelvo 7.2.
