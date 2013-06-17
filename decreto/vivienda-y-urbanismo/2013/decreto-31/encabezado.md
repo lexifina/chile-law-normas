@@ -1,0 +1,4 @@
+DECLARA EN SITUACIÓN IRREGULAR LOTEO DE LA POBLACIÓN "LOS ESCRITORES DE PUNTA DE TRALCA", COMUNA DE EL QUISCO, PROVINCIA DE SAN ANTONIO, REGIÓN DE VALPARAÍSO
+Santiago, 3 de abril de 2013.- Hoy se decretó lo que sigue:
+Núm. 31.- Visto: La ley Nº 16.741 y sus modificaciones; el oficio ordinario Nº 8.594, de 8 de octubre de 2012, del Director (S) del Serviu Región de Valparaíso; el oficio ordinario Nº 4/410, de 28 de marzo de 2012, del Intendente de la Región de Valparaíso; el oficio ordinario Nº 2.101, de 24 de octubre de 2011, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Valparaíso; el oficio Nº 4.541, de 19 de mayo de 2011, de la Contraloría Regional de Valparaíso; el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y los demás antecedentes que se acompañan,
+Decreto:
