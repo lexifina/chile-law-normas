@@ -1,0 +1,1 @@
+Tercero: En episodios de Pre-emergencia y Emergencia Ambiental, prohíbase todo tipo de actividades deportivas masivas, las clases de educación física en los establecimientos educacionales y actividades físicas al aire libre.

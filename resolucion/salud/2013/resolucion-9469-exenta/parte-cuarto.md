@@ -1,0 +1,1 @@
+Cuarto: Establézcase que, en episodios de Pre-emergencia y Emergencia Ambiental, las prohibiciones establecidas precedentemente regirán desde las 18:00 hrs. hasta las 23:59 hrs. del día afectado. Para episodios continuos de Emergencia Ambiental, las prohibiciones comenzarán a regir desde las 00:00 hrs. del segundo día, hasta las 23:59 hrs. del mismo día.
