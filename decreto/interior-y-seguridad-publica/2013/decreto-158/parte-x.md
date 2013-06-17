@@ -1,0 +1,3 @@
+1. Nómbrase a contar del 1 de febrero de 2013, como Gobernador Provincial titular de Magallanes grado 3º EUR, en el Escalafón del Servicio de Gobierno Interior, a don Segundo del Carmen Álvarez Sánchez (4.701.324-0) quien, por razones impostergables de buen servicio, debió asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2. El Gobernador percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
