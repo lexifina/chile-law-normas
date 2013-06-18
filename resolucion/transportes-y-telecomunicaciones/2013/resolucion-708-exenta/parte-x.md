@@ -1,0 +1,3 @@
+1.- Autorízase el funcionamiento del Terminal de Buses No Urbano, denominado "Terminal de Buses San Pedro de Atacama", para servicios de locomoción colectiva interurbana y rural prestados mediante buses, de propiedad de la I. Municipalidad de San Pedro de Atacama, Rut Nº 69.252.500-0, representada por su Alcaldesa, ubicado en la comuna de San Pedro de Atacama, sector Pueblo de Artesano, calle Socaire Nº 602.
+2.- El recinto señalado precedentemente deberá dar cumplimiento a lo establecido en la ordenanza municipal Nº 1/2013, de 28 de febrero de 2013, de la I. Municipalidad de San Pedro de Atacama.
+3.- Manténgase el presente documento en lugar visible en el terminal, para cuando sea requerido por las autoridades competentes.
