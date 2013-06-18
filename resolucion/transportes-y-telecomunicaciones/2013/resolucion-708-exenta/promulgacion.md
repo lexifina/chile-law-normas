@@ -1,0 +1,1 @@
+Anótese, notifíquese y publíquese en extracto en el Diario Oficial a costa del solicitante.- Jaime Raúl L. Valdebenito Alcócer, Secretario Regional Ministerial de Transportes y Telecomunicaciones, Región de Antofagasta.
