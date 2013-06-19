@@ -1,0 +1,1 @@
+Artículo segundo.- Para efectos de la aplicación, en la primera elección de consejeros regionales, de lo señalado en el artículo 14 de la ley N°19.884, sobre Transparencia, Límite y Control del Gasto Electoral, se considerará como última elección de igual naturaleza a aquella que corresponda a la última elección de concejales.
