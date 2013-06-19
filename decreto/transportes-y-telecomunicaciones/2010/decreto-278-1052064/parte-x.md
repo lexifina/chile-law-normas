@@ -1,0 +1,3 @@
+Renuévase la concesión de Servicio Público de Radiocomunicación Buscapersona, a la empresa Gente de Comunicación Limitada, RUT Nº 89.945.000-0, con domicilio en San Antonio Nº 553, Of. 47, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Renuévase la concesión otorgada por decreto supremo señalado en letra g) de los Vistos, por un período de 30 años, contados desde la publicación del presente decreto en el Diario Oficial.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
