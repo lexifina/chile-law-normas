@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 5.127, de 25 de octubre de 2011 , que autorizó la circulación del vehículo Placa Patente WX-4751, de la dotación del Servicio de Gobierno Interior asignado a la Intendencia Regional del Maule, debido a que éste será dado de baja por el Ministerio del Interior y Seguridad Pública.
