@@ -1,0 +1,6 @@
+MODIFICA DECRETOS Nos 97, DE 1984 Y 170, DE 1985
+Núm. 216.- Santiago, 26 de diciembre de 2012.- Visto: Lo dispuesto en los artículos 32º Nº 6 y 35º de la Constitución Política de la República; la ley Nº 18.059; el decreto con fuerza de ley Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que contiene el texto refundido, coordinado y sistematizado de la Ley Nº 18.290, de Tránsito; la ley Nº 20.604; los decretos supremos Nos 97, de 1984, 170, de 1985 y 84, de 2012, todos del Ministerio de Transportes y Telecomunicaciones, y demás normativa aplicable.
+Considerando:
+1.- Que, la ley Nº 20.604 agregó un nuevo numeral (6), al artículo 13º de la Ley de Tránsito citada en el Visto, el cual exige que los postulantes a licencia de conductor profesional deben aprobar en la Municipalidad respectiva, un examen teórico correspondiente a la clase de licencia profesional a que se postula.
+2.- Que corresponde al Ministerio de Transportes y Telecomunicaciones, determinar los estándares para calificar la idoneidad moral, física y psíquica, la acreditación de los conocimientos teóricos y prácticos de conducción y de las disposiciones legales y reglamentarias que rigen al tránsito público.
+Decreto:
