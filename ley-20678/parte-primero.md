@@ -1,0 +1,1 @@
+Artículo primero.- La presente ley comenzará a regir a contar del día de su publicación, siempre que a esa fecha faltaren, al menos, 120 días para la realización de la próxima elección general de parlamentarios. De lo contrario, regirá a partir del primer día del mes siguiente de realizada dicha elección.
