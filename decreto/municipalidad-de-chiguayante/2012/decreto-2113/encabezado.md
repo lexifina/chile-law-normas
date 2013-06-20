@@ -1,0 +1,3 @@
+APRUEBA NUEVO TEXTO DE ORDENANZA SOBRE RUIDOS Y SONIDOS MOLESTOS
+Núm. 2.113.- Chiguayante, 7 de noviembre de 2012.- Vistos: La necesidad de regular la emisión de ruidos molestos en la comuna; lo establecido en artículo 3 letra c) de la Ley 18.695, Orgánica Constitucional de Municipalidades; el Acuerdo N° 101-28-2012, de fecha 1 de octubre de 2012, que aprueba en general y en particular el texto de la Ordenanza Municipal sobre Ruidos y Sonidos Molestos para la Comuna de Chiguayante, y en uso de las atribuciones que me confieren los artículos 12 y 65 letra k) de la citada Ley Orgánica Constitucional de Municipalidades, vengo en solicitar el siguiente acuerdo:
+Decreto:
