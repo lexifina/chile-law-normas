@@ -1,0 +1,11 @@
+1.- Establécese que las nuevas indicaciones aprobadas para los productos farmacéuticos que contienen Cilostazol son las siguientes: "para el alivio de la claudicación intermitente y otros síntomas relacionados a enfermedad arterial oclusiva crónica, en aquellos pacientes que no hayan respondido adecuadamente a cambios en el estilo de vida (incluyendo dejar de fumar y realizar programas de ejercicio físico) por sí solos".
+2.- Determínase que los folletos de información al paciente y al profesional de los productos farmacéuticos que contienen Cilostazol, deberán actualizar las indicaciones aprobadas según se señala en el punto 1, como también la información de seguridad según se indica a continuación:
+FOLLETO DE INFORMACIÓN AL PROFESIONAL Y PACIENTE:
+Contraindicaciones
+Este medicamento está contraindicado en pacientes con angina inestable o que hayan tenido infarto de miocardio o intervención coronaria en los últimos seis meses, pacientes con antecedentes de taquiarritmia severa y pacientes que utilicen dos o más antiagregantes plaquetarios o anticoagulantes.
+Advertencias
+La decisión de iniciar tratamiento con cilostazol deben adoptarla médicos con experiencia en el manejo de arteriopatía periférica, evaluando el beneficio a los tres meses y suspendiendo el tratamiento si no se observa un beneficio clínicamente relevante.
+Se debe estar atento a que, por su mecanismo de acción, cilostazol puede producir reacciones adversas cardiovasculares, como taquicardia, palpitaciones, taquiarritmia o hipotensión y, en pacientes de riesgo, puede inducir angina de pecho, por lo que los pacientes con este tipo de afecciones deben ser estrechamente vigilados.
+Posología y modo de administración
+Se recomienda reducir la dosis de cilostazol a 50 mg dos veces al día en aquellos pacientes que utilizan también otros medicamentos que son potentes inductores metabólicos (antibióticos macrólidos, antifúngicos azólicos, inhibidores de proteasa, inhibidores de la bomba de protones, entre otros).
+3.- Dispónese que los titulares de los registros sanitarios de productos farmacéuticos que contienen Cilostazol, deberán haber realizado los cambios dispuestos en los folletos en un plazo de tres meses a contar de la fecha de publicación en el Diario Oficial de la presente resolución, sin que sea necesario someter esos cambios a la aprobación de este Instituto.
