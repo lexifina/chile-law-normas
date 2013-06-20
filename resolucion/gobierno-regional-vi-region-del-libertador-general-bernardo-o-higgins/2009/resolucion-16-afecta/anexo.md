@@ -901,9 +901,8 @@ Ampliación: Son las obras que se realizan para aumentar el volumen construido d
 Entorno: Conjunto de elementos o rasgos de carácter físico o cultural y paisajistico que estén aledaños a un edificio o conjunto patrimonial cuya existencia es importante para mantener la relevancia cultural o natural de éstos.
 TÍTULO 3º
 Determinación de edificaciones con carácter patrimonial
-Artículo 90. Los inmuebles con valor patrimonial deberán estar identificados en el plano de zonificación del respectivo Plan Regulador Comunal. Asimismo, se cuenta con un inventarío de estos inmuebles con fichas y documentación gráfica (fotografías y planos) las cuales conforman el Estudio de Patrimonio realizado en junio del 2001 en la Etapa de Anteproyecto del Plan Regulador Comunal de Rengo. En base al Estudio de Patrimonio y al inventario realizado para la Comuna de Rengo se identifican las siguientes edificaciones con carácter patrimonial, las cuales se complementan con respectivos planos de ubicación.
+Artículo 90. Los inmuebles con valor patrimonial deberán estar identificados en el plano de zonificación del respectivo Plan Regulador Comunal. Asimismo, se cuenta con un inventario de estos inmuebles con fichas y documentación gráfica (fotografías y planos), las cuales conforman el Estudio de Patrimonio realizado en junio de 2001 en la Etapa de Anteproyecto del Plan Regulador Comunal de Rengo. En base al Estudio de Patrimonio y al inventario realizado para la Comuna de Rengo, se identifican las siguientes edificaciones con carácter patrimonial, las cuales se complementan con respectivos planos de ubicación.
 Las edificaciones con carácter patrimonial en la ciudad de Rengo son las siguientes:
-VER DIARIO OFICIAL DE 14.04.2009, PÁGINA 24.
 TÍTULO 4º
 Formas de intervención en los edificios patrimoniales
 Artículo 91. Todas las acciones de intervención descritas en el título I acerca de las definiciones tendrán que estar dirigidas por un Arquitecto y aprobadas por la D.O.M. de la respectiva municipalidad. En términos generales dichas intervenciones deberán considerar los aspectos detallados en los siguientes artículos.
