@@ -5,4 +5,5 @@ c) Aporte mensual de los afiliados, cuyo monto máximo o forma de determinación
 d) Intereses que generen los préstamos que puedan otorgar;
 e) Comisiones que perciban en virtud de los convenios que celebren con terceros para el otorgamiento de beneficios a los afiliados;
 f) Sumas provenientes de herencias, legados, donaciones y erogaciones voluntarias en su favor;
-g) Los demás bienes o recursos que obtengan a cualquier título.
+g) Los excedentes que genere la administración de los servicios dependientes, siempre que la Institución que concedió dicha administración lo hubiese autorizado en la resolución correspondiente.
+h) Los demás bienes o recursos que obtengan a cualquier título.
