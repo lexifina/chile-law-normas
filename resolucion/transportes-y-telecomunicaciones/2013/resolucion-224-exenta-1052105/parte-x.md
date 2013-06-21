@@ -1,0 +1,2 @@
+1. Autorízase la inscripción de minibuses en el Registro Nacional de Servicios de Transporte Público de Pasajeros, en la modalidad urbana, para cubrir la ruta de los sectores: La Aguada - Corral Centro - San Carlos, de la comuna de Corral.
+2.- Los minibuses cuyas inscripciones se autorizan en el presente acto administrativo, deben cumplir con las exigencias contenidas en el decreto supremo Nº 212/92, citado en el Visto, y aquella normativa que le sea aplicable, tanto en el proceso de inscripción en el Registro Nacional, como en la prestación del servicio en comento.
