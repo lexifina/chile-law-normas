@@ -1,0 +1,2 @@
+Artículo 31º bis. Estación de Radiobaliza o Radiofaro: Estación transmisora destinada para realizar estudios de propagación y cuyo funcionamiento se basa en la emisión automática y periódica de su señal distintiva e información técnica de dicha estación, entre otras, potencia, datos de antena y altura.
+La Subsecretaría, mediante norma técnica, establecerá las características técnicas que deberán emplear las estaciones de radiobaliza o radiofaro del servicio de radioaficionados.
