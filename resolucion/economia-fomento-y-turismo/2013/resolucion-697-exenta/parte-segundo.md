@@ -1,0 +1,1 @@
+Segundo: Elimínese del Registro de Árbitros financieros a don Alan Eugene Krausz Bitrán, árbitro financiero inscrito en la nómina de la Región Metropolitana con el Rol N° 0031-A, en virtud de su solicitud de fecha 3 de mayo de 2013.
