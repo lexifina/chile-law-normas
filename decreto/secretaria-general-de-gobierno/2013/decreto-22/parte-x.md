@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de abril de 2013, la renuncia voluntaria presentada por don Óscar Alejandro Aliaga Sáez, RUT 12.622.823-6, Secretario Regional Ministerial de Gobierno de la Región del Biobío, funcionario de planta, grado 4 de la EUS.
