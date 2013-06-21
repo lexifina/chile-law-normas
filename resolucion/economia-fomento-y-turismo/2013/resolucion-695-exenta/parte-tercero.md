@@ -1,0 +1,1 @@
+Tercero: Elimínese del Registro de Mediadores a doña Daniela Massiel Retamal Cáceres, mediadora inscrita en la nómina de la Región de la Araucanía, con el Rol Nº 0071-M, en virtud de su solicitud de fecha 9 de mayo de 2013.
