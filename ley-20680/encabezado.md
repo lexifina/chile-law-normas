@@ -1,0 +1,4 @@
+LEY NÚM. 20.680
+INTRODUCE MODIFICACIONES AL CÓDIGO CIVIL Y A OTROS CUERPOS LEGALES, CON EL OBJETO DE PROTEGER LA INTEGRIDAD DEL MENOR EN CASO DE QUE SUS PADRES VIVAN SEPARADOS
+Tengo a honra comunicar a V.E. que el Congreso Nacional ha dado su aprobación al siguiente proyecto de ley, iniciado en mociones refundidas, la primera, de los diputados señora Alejandra Sepúlveda Órbenes, y señores Ramón Barros Montero, Sergio Bobadilla Muñoz y Jorge Sabag Villalobos, y de los ex diputados señores Álvaro Escobar Rufatt, Esteban Valenzuela Van Treek, Juan Bustos Ramírez, Francisco Chahuán Chahuán, Eduardo Díaz del Río y señora Ximena Valcarce Becerra; y, la segunda, de los diputados señores Gabriel Ascencio Mansilla, Sergio Ojeda Uribe, Marcelo Schilling Rodríguez y Mario Venegas Cárdenas, y señoras Carolina Goic Boroevic, Adriana Muñoz D'Albora y María Antonieta Saa Díaz, correspondiente a los boletines Nos 5917-18 y 7007-18.
+Proyecto de ley:
