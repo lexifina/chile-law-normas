@@ -1,6 +1,6 @@
 Artículo 31°.- El Jefe del Bienestar tendrá las siguientes funciones:
 a) Ejecutar los acuerdos del Consejo Administrativo;
-b) Proponer al Consejo Administrativo el proyecto de presupuesto de ingresos y gastos anuales;
+b) Proponer al Consejo Administrativo el proyecto de presupuesto de ingresos y gastos anuales y las modificaciones presupuestarias que requieran efectuarse durante el ejercicio correspondiente;
 c) Someter a la aprobación del Consejo Administrativo el balance anual;
 d) Informar al Consejo Administrativo de las dificultades que se produzcan en la aplicación del Reglamento del Servicio de Bienestar;
 e) Proponer al Consejo Administrativo las medidas, proyectos, acuerdos, normas y procedimientos que requieran de su aprobación y que tiendan al mejor cumplimiento de los objetivos del Servicio de Bienestar;
