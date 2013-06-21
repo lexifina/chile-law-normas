@@ -1,0 +1,3 @@
+Artículo único: Autorízase a la persona jurídica de derecho privado sin fines de lucro, denominada "Corporación Educacional de la Sociedad Nacional de Agricultura FG-SNA Educa" para que administre conjuntamente los aportes que recibe por los establecimientos educacionales que se indican a continuación, regidos en virtud del decreto ley N° 3.166, de 1980, y redistribuir los recursos entre ellos:
+a) Liceo Industrial de Temuco (Ex A-27), Rol Base de Datos (RBD) 5.566, ubicado en calle Uruguay S/N°, comuna de Temuco, Región de la Araucanía, y
+b) Liceo Politécnico de Curacautín (Ex C-12), Rol Base de Datos (RBD) 5.343-0, ubicado en calle Prat N° 450, comuna de Curacautín, Región Metropolitana de la Araucanía.
