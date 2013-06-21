@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en frecuencia modulada, para la ciudad de Punta Arenas, señal distintiva XQD-6, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Publicidad Magallanes Limitada, RUT N° 81.578.300-K.
