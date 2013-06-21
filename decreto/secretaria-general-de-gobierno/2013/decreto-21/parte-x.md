@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de abril de 2013, la renuncia voluntaria presentada por don Claudio Marcelo Mancilla Alt, RUT 6.812.877-3, Secretario Regional Ministerial de Gobierno de la Región de Los Ríos, funcionario de planta, grado 4 de la EUS.
