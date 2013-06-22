@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo de Asunción sobre Restitución de Vehículos Automotores Terrestres y/o Embarcaciones que Trasponen Ilegalmente las Fronteras entre los Estados Partes del Mercosur, la República de Bolivia y la República de Chile, suscrito en Montevideo, con fecha 7 de diciembre de 1999; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
