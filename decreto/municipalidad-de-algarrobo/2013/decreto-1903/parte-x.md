@@ -1,0 +1,4 @@
+I. Aprueba la rebaja de la tasa de cobro de 5 por mil a 2.5 por mil anual de las patentes comerciales en todo el territorio comunal.
+II. La presente resolución será firmada por la Srta. Paulina Maldonado, Director Jurídico Municipal, en virtud de decreto alcaldicio N° 1.742, de fecha 27.05.2013.
+III. La presente resolución deberá ser publicada en el Diario Oficial a más tardar el 30 de junio del año 2013, entrando en vigencia la nueva tasa de 2.5 por mil anual en enero del año 2014.
+IV. En el mes de octubre del año 2013, conforme a lo preceptuado en el artículo 42, inciso 3, del decreto ley 2.385, fija texto refundido y sistematizado del decreto ley Nº 3.063, de 1979, sobre rentas comerciales, se deberá efectuar la correspondiente modificación a la Ordenanza Municipal vigente aprobada mediante D.A. Nº 3.072 de 31.10.2012 "Sobre derechos municipales por concesiones, permisos, servicios y otros.".
