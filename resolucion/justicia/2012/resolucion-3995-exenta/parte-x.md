@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Servicio de Bienestar del Personal de la Sociedad Tisal S.A.", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 4213-2012, con fecha 28 de mayo de 2012, en la Notaría de Santiago, de doña Nancy de la Fuente Hernández, bajo la suplencia de don Santiago Andrés Ruiz de la Fuente.
