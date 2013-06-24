@@ -1,0 +1,1 @@
+Rectifícase el decreto exento N° 340, de 28 de junio de 2011, del Ministerio de Agricultura , en el sentido de sustituir las expresiones del primer párrafo del numeral N°1 "abarcando una superficie de aproximadamente de 515 has" y del mismo numeral, párrafo cuarto "(coordenadas 57425.8464998109.01)" por la expresión "(coordenadas 257381.86498036.8)".
