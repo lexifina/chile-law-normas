@@ -1,0 +1,1 @@
+Artículo transitorio.- Para las elecciones primarias correspondientes al año 2013, la propaganda electoral señalada en el artículo anterior sólo tendrá lugar desde el octavo hasta el tercer día anterior al de la elección primaria.".
