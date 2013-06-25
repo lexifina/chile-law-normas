@@ -1,0 +1,1 @@
+Primero: A contar del 1 de enero del año 2014, la tasa a cobrar por impuestos de patentes Comerciales, Industriales, Profesionales y Alcoholes, será de un dos coma cinco mil del capital propio del contribuyente. Con un mínimo de una UTM anual.
