@@ -1,0 +1,1 @@
+Artículo tercero: Las personas precedentemente designadas asumirán sus cargos de inmediato, por razones de necesidad del funcionamiento de la empresa, sin esperar a la total tramitación del presente decreto.

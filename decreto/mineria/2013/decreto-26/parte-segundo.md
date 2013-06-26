@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase Presidente del Directorio de la Corporación Nacional del Cobre de Chile (Codelco), a contar de esta fecha, al señor Juan Gerardo Jofré Miranda, rol único nacional número 5.672.444-3.
