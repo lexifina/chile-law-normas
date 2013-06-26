@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 3.587 (V. y U.), de 2013 , en el sentido de incorporar el siguiente Resuelvo 10, pasando los actuales Resuelvos 10., 11., 12., 13., 14. y 15. a ser 11., 12., 13., 14., 15. y 16., respectivamente:
+"10. Exímase a los postulantes que formen parte del Catastro Nacional de Campamentos del Ministerio de Vivienda y Urbanismo del año 2011, de la obligación de declarar ingresos en el formulario "Declaración de Núcleo Familiar y de No Propiedad Habitacional".
+2. Establécese que la resolución exenta Nº 3.587, de Vivienda y Urbanismo, de fecha 24 de mayo de 2013, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
