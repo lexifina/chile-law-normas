@@ -1,0 +1,1 @@
+Artículo transitorio.- En el proceso eleccionario correspondiente al año 2012, la sanción establecida en el artículo 138 no se aplicará a quienes, teniendo una excusa válida de las señaladas en el artículo 44 o de las incorporadas por esta ley, no hubiesen podido presentarla oportunamente.".
