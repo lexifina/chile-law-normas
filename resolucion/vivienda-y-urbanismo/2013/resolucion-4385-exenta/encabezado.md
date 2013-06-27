@@ -1,0 +1,8 @@
+AUTORIZA A LLAMAR A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA PARA OPERACIONES DE CONSTRUCCIÓN EN NUEVOS TERRENOS DE LA REGIÓN DEL BIOBÍO
+Santiago, 21 de junio de 2013.- Hoy se resolvió lo que sigue:
+Núm. 4.385 exenta.- Visto:
+a) El DS Nº 49 (V. y U.), de 2011, que reglamenta el Programa Fondo Solidario de Elección de Vivienda, en especial lo dispuesto en el artículo 17, inciso cuarto, relativo a la realización de llamados a concurso en condiciones especiales;
+b) La resolución exenta Nº 32 (V. y U.), de fecha 4 de enero de 2013, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2013 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) El oficio Nº 5.132, de fecha 7 de mayo de 2013, del Director del Serviu de la Región del Biobío, en el que solicita se efectúe un llamado en condiciones especiales para Proyectos del Programa Fondo Solidario de Elección de Vivienda, en su modalidad de Construcción en Nuevos Terrenos, para la Región del Biobío;
+Considerando: Que existen familias en la Región del Biobío que presentan una urgente necesidad habitacional y que a la fecha no han podido ser beneficiados regularmente, porque sus condiciones sociales requieren la aplicación de exenciones, y/o debido a que los proyectos a los que se encuentran asociados, requieren condiciones especiales derivadas de su localización, características constructivas, montos y alternativas de financiamiento, dicto la siguiente
+Resolución:
