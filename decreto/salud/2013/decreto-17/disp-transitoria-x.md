@@ -1,0 +1,1 @@
+Artículo transitorio: Las credenciales expedidas con anterioridad por la autoridad podrán seguir siendo utilizadas válidamente por los ministros de culto, sacerdotes, rabinos, pastores y diáconos para ingresar a los recintos hospitalarios del Sistema Nacional de Servicios de Salud.
