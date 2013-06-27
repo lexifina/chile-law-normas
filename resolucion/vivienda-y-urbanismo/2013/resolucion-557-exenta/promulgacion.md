@@ -1,0 +1,1 @@
+Anótese, publíquese, transcríbase y cúmplase.- Por orden del Sr. Ministro de Vivienda y Urbanismo, Jorge Alejandro Silva Herreros, Secretario Regional Ministerial de Vivienda y Urbanismo del Libertador General Bernardo O'Higgins.
