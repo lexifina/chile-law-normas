@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra f) de los Vistos, en el sentido de excluir de la misma localidad de Santa Elisa, VIII Región, en la modalidad de frecuencia modulada, la que en consecuencia estará disponible en el concurso del segundo cuatrimestre de 2013.
