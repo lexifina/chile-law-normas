@@ -1,0 +1,3 @@
+DESIGNA DIRECTOR DEL FONDO NACIONAL DE SALUD A DON PATRICIO YORDANO MUÑOZ NAVARRO
+Núm. 10.- Santiago, 8 de abril de 2013.- Visto: Lo dispuesto en los artículos 4°, inciso primero, 7° letra c) y 14° del decreto con fuerza de ley N° 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley N° 18.834, sobre Estatuto Administrativo; lo establecido en el decreto con fuerza de ley N° 1, de 2005, del Ministerio de Salud, que fijó el texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979, y de las leyes N°18.933 y N° 18.469; y teniendo presente las facultades que me confiere el artículo 32, N° 10, de la Constitución Política de la República de Chile,
+Decreto:
