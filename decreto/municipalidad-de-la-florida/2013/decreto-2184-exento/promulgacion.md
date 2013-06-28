@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase al Concejo Municipal, a las Direcciones de Control, Administración y Finanzas, Secretaría Comunal de Planificación, manténgase una copia íntegra de este texto en la Oficina de Partes y Reclamos y, hecho, archívese.- Rodolfo Carter Fernández, Alcalde.- Marcelo San Martín Bravo, Secretario Municipal Subrogante.
