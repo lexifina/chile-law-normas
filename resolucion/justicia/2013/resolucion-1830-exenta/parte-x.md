@@ -1,0 +1,4 @@
+1º.- Fíjanse como límites, a las asociaciones y fundaciones, para someter su contabilidad, balance general y estados financieros al examen de auditores externos independientes, designados por la asamblea de asociados o por el directorio, según corresponda, de entre aquellos inscritos en el Registro de Auditores Externos de la Superintendencia de Valores y Seguros, los siguientes:
+a) Poseer un patrimonio igual o superior a $4.000.000.000.- (cuatro mil millones de pesos), a la fecha de cierre del ejercicio correspondiente; o
+b) Haber obtenido ingresos totales anuales por un monto igual o superior a $2.000.000.000.- (dos mil millones de pesos), a la fecha de cierre del ejercicio correspondiente.
+2º.- Remítase a este Ministerio, por parte de las asociaciones y fundaciones sujetas a la obligación a que se refiere el numeral precedente, copia del informe de auditoría externa que se efectúe anualmente, dentro de los diez días hábiles siguientes de haber sido evacuado.
