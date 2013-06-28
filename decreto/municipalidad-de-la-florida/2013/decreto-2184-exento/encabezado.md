@@ -1,0 +1,3 @@
+FIJA ZONIFICACIÓN PARA CONTRIBUYENTES QUE INDICA
+Núm. 2.184 exento.- La Florida, 24 de junio de 2013.- Vistos: El acuerdo del Concejo Municipal N° 156, adoptado en la sesión ordinaria N° 18, de 19 de junio de 2013; el ordinario N° 98, del Alcalde, de 17 de junio de 2013; los ordinarios números 411 y 415, de la Secretaría Comunal de Planificación de 13 y 17 de junio de 2013; lo dispuesto por la ley 19.880, sobre Bases de los Procedimientos Administrativos que rigen los Actos de los órganos de la Administración del Estado y las facultades conferidas por la ley 18.695, Orgánica Constitucional de Municipalidades.
+Decreto:
