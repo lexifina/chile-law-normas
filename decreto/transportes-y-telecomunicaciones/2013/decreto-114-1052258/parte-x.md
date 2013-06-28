@@ -1,0 +1,1 @@
+Acéptase a contar 9 de abril de 2013, la renuncia voluntaria a don Álvaro Waldemar Gómez Vega, RUN: 7.169.436-4, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá, grado 4º de la EUS, de la planta de la Subsecretaría de Transportes.
