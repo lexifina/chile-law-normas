@@ -1,0 +1,3 @@
+ASIGNA FUNCIONES A FUNCIONARIO ERNESTO SARIEGO GÓMEZ
+Núm. DAF 557 exenta.- Santiago, 17 de mayo de 2013.- Vistos: La ley N° 18.410, modificada por la ley N° 19.613; lo previsto en la ley Nº 20.557, Presupuesto del Sector Público año 2013 atingente a la SEC; lo establecido en los artículos 10º, 146º letra a) y 147° del DFL Nº 29/04 que fija texto refundido, coordinado y sistematizado de la Ley N° 18.834 Estatuto Administrativo; la resolución exenta N° 735, de 2009, que crea la Unidad de Normas y Estudios; la resolución exenta Nº 815, de 2012, que crea la Unidad de Leña; la resolución 1.600 de la Contraloría General de la República.
+Resuelvo:
