@@ -1,6 +1,6 @@
 # Decreto 313 de 1997, Ministerio de Relaciones Exteriores: ESTABLECE FACTOR ADICIONAL DE INCREMENTO DE REMUNERACIONES PARA EL PERSONAL DESTINADO EN EL EXTRANJERO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=70865&idVersion=2011-12-17>
-- Date: 2011-12-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de diciembre de 2011 (2011-12-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=70865&idVersion=2013-06-28>
+- Date: 2013-06-28 (LeyChile (BCN), versión «Intermedio» vigente desde el 28 de junio de 2013 (2013-06-28))
 - Text layer: html
 - Units: full text (no article headings found)
