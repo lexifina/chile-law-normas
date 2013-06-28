@@ -1,0 +1,3 @@
+Artículo único.- Modifíquese el Plan Regulador Comunal de Macul, aprobado mediante decreto alcaldicio Nº 552 del 22.04.2004, publicado en el Diario Oficial el 08.05.2004 y rectificado en el Diario Oficial del 21.06.2004 y sus modificaciones posteriores, en el sentido de eliminar el ensanche proyectado de la calle Luis Durand y de modificar el artículo 38º de la Ordenanza Local, conforme a la Memoria Explicativa y a lo graficado en el Plano "M-PRCMAC-Luis Durand", documentos que en este acto se aprueban.
+1.- Modifíquese el cuadro del artículo 38º "Vialidad Estructurante" de la Ordenanza Local, de la siguiente forma:
+Reemplázanse las características de la vía Luis Durand, en el tramo ubicado entre Av. El Líbano y Av. Macul, por los siguientes dos nuevos tramos:
