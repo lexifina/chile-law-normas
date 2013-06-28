@@ -1,0 +1,1 @@
+1).- Promúlgase la "Modificación al Plan Regulador Comunal de Macul, M-PRMAC-Luis Durand"; cuyo objetivo consiste en eliminar el ensanche proyectado de la calle Luis Durand, desde la Av. El Líbano hasta la calle Diego Dublé Urrutia.
