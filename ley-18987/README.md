@@ -1,6 +1,6 @@
 # Ley 18.987: INCREMENTA ASIGNACIONES, SUBSIDIO Y PENSIONES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30355&idVersion=2012-07-01>
-- Date: 2012-07-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de julio de 2012 (2012-07-01))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=30355&idVersion=2013-07-01>
+- Date: 2013-07-01 (LeyChile (BCN), versión «Intermedio» vigente desde el 1 de julio de 2013 (2013-07-01))
 - Text layer: html
 - Units: 8
