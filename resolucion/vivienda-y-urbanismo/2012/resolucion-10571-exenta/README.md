@@ -1,6 +1,6 @@
 # Resolución 10571 EXENTA de 2012, Ministerio de Vivienda y Urbanismo: APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTE AL MES DE NOVIEMBRE, DEL LLAMADO ESPECIAL 2012 Y DISPONE ASIGNACIÓN DE RECURSOS POR REGIÓN, QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS RÍOS, LOS LAGOS Y METROPOLITANA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1047672&idVersion=2013-01-03>
-- Date: 2013-01-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de enero de 2013 (2013-01-03); publicada en el Diario Oficial el 3 de enero de 2013, promulgada el 26 de diciembre de 2012)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1047672&idVersion=2013-07-02>
+- Date: 2013-07-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de julio de 2013 (2013-07-02))
 - Text layer: html
 - Units: full text (no article headings found)
