@@ -14,7 +14,7 @@ g) Subdepartamento de Inspecciones, compuesto por las siguientes secciones:
 2. Autorización Establecimientos.
 3. Denuncias.
 4. Vigilancia y programas especiales.
-5. Farmacia.
+5. Sección Cosméticos y Asuntos Especiales
 h) Subdepartamento de Laboratorio Nacional de Control, compuesto por las siguientes secciones:
 1. Fisicoquímica.
 2. Pruebas Biológicas.
@@ -27,4 +27,9 @@ j) Subdepartamento de Dispositivos Médicos, compuesto por las siguientes seccio
 1. Evaluación, Registro e Inspecciones.
 2. Tecnovigilancia.
 k) Subdepartamento de Estupefacientes y Psicotrópicos.
+a) Sección Importación, Exportación y Relaciones con Naciones Unidas
+b) Sección Estadística y Control.
 l) Subdepartamento de Biofarmacia y Bioequivalencia.
+a) Sección de Validación de Procesos.
+b) Sección de Biofarmacia.
+m) Subdepartamento de Farmacia.
