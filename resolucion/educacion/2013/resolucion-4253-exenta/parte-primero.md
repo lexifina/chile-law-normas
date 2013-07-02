@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 27 de mayo de 2013, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del Colegio de Periodistas de Chile A.G. y la Federación de Medios de Comunicación Social, la crítica de cine Sra. Luisa Ulibarri Lorenzini, cédula nacional de identidad Nº 5.920.572-2.
