@@ -1,0 +1,1 @@
+1. Reconócese en la República de Argentina, para los efectos de intercambios comerciales, como libre de Fiebre Aftosa donde no se aplica la vacunación, la zona de pastoreo de verano de los Altos Valles del Departamento de Calingasta, provincia de San Juan, según la delimitación indicada por la Autoridad Sanitaria de esa República en su solicitud.
