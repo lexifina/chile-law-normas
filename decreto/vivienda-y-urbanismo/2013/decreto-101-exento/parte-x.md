@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) N°89, de 2013 .
+2.- Establécese que durante la ausencia o impedimento del cargo de Director Serviu Región de Antofagasta, grado 4 EUR, dicho cargo será subrogado en primer lugar por el Jefe Departamento Jurídico, y en segundo lugar por el Jefe Departamento Programación y Control, ambos cargos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
