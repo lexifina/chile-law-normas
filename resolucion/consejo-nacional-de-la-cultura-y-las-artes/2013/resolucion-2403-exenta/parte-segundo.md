@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que los consejeros, cuya designación se ha formalizado, no percibirán remuneración en el ejercicio de sus funciones y se desempeñarán en ellas hasta el mes de noviembre de 2013, en virtud de lo previsto en el artículo 5º de la ley Nº 19.227, que crea el Fondo Nacional de Fomento del Libro y la Lectura.
