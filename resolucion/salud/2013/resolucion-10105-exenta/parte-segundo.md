@@ -1,0 +1,1 @@
+Segundo: Modifícase el horario en que regirá tanto la prohibición del numeral precedente como la establecida en resolución exenta Nº J1-9.469, de 17 de junio de 2013, rigiendo por tanto entre las 17:00 y las 23:00 horas.
