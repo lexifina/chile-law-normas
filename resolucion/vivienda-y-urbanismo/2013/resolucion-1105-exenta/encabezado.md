@@ -1,0 +1,13 @@
+DISPONE LLAMADO A CONCURSO REGIONAL EN CONDICIONES ESPECIALES DEL PROGRAMA FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, EN SU MODALIDAD DE CONSTRUCCIÓN EN NUEVOS TERRENOS, PARA FAMILIAS QUE INTEGREN GRUPOS CON PROYECTO EN LA REGIÓN DEL BIOBÍO, PARA EL MES DE JULIO DEL AÑO 2013
+Núm. 1.105 exenta.- Concepción, 28 de junio de 2013.- Visto:
+a) El DS 49 (V. y U.), de 2011, y sus modificaciones, que regula el Programa Fondo Solidario de Elección de Vivienda;
+b) El DS Nº 332 (V. y U.), de 2000, y sus modificaciones, que reglamenta sistema de atención habitacional para situaciones de emergencia;
+c) La resolución Nº 4.385, con fecha 21 de junio de 2013, del Ministro de Vivienda y Urbanismo , que autoriza efectuar un llamado Regional en Condiciones Especiales del Programa Fondo Solidario de Elección de Vivienda en su modalidad de Construcción para el mes de julio del presente año, destinado a atender a familias que se encuentran en situación de urgente necesidad habitacional y que conforman proyectos emblemáticos para la región;
+d) La resolución exenta Nº 4.519 (V. y U.), de 2012, y sus modificaciones, que exime de requisitos en los llamados a concurso para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda a familias damnificadas;
+e) Las facultades que me confiere el decreto supremo Nº 397 (V. y U.), de 1976, y el decreto supremo Nº 27/2011, que me designa como Secretario Regional Ministerial del Ministerio de Vivienda y Urbanismo, Región del Biobío.
+Considerando:
+a) Que a causa del terremoto y posterior tsunami, acaecidos con fecha 27 de febrero de 2010, en la Región del Biobío existe aún una gran cantidad de personas damnificadas, cuyas viviendas han resultado inhabitables, lo que hace imposible que mantengan la residencia en ellas, por lo que se encuentran en situación de urgente necesidad habitacional;
+b) Que es de extrema relevancia y urgente necesidad para esta Región implementar medidas de solución definitiva para los grupos de familias damnificadas que aún se encuentran sin atender;
+c) Que al Serviu Región del Biobío han ingresado proyectos que actualmente cuentan con aprobación técnica y administrativa, destinados a atender grupos organizados y conformados en su mayoría por familias damnificadas, los cuales no han podido ser seleccionados;
+d) Que es necesario beneficiar a familias y proyectos con condiciones especiales, pues los proyectos vinculados presentan una diversidad de tipologías y particularidades constructivas y de financiamiento, además de estar emplazados de manera dispersa a través de la región, dicto la siguiente
+Resolución:
