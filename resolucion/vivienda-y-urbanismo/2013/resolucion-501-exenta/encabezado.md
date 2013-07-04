@@ -1,0 +1,11 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL MES DE MAYO DE 2013 DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU TÍTULO II, PARA EL ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS EN LA REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
+Núm. 501 exenta.- Punta Arenas, 26 de junio de 2013.- Vistos:
+a) El DS Nº 255 (V. y U.), de 2006 , que regula el Programa de Protección del Patrimonio Familiar, y sus modificaciones;
+b) La resolución exenta Nº 739, del Ministerio de Vivienda y Urbanismo, de 05.02.2013, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2013 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006;
+c) El oficio Nº 117, del Sr. Ministro de Vivienda y Urbanismo, de fecha 15 de abril de 2013, que autoriza la realización de un llamado regional con condiciones especiales para el otorgamiento de subsidios de Acondicionamiento Térmicos del Título II del Programa de Protección del Patrimonio Familiar, estableciendo en 165.000 UF los recursos asignados para la selección de proyectos;
+d) Mi resolución exenta Nº 292, de 17.04.2013, publicada en el Diario Oficial el 24.04.2013, que llama a postulación, a partir de abril y hasta diciembre de 2013, para el otorgamiento de subsidios del Título II del Programa de Protección del Patrimonio Familiar, destinados al Acondicionamiento Térmico de Viviendas de la Región de Magallanes y Antártica Chilena y fija el monto de recursos disponibles;
+e) El oficio Ord. Nº 1.149, de 19.06.2013, del Director del Serviu Regional, que remite nómina de postulantes hábiles que se presentaron a postular en el mes de mayo y solicita su selección;
+f) El DS Nº 397 (V. y U.), de 1977, Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo;
+g) Las facultades que me confiere el DS Nº 68 (V. y U.), de 2012, y
+Considerando: Que se ha cerrado el proceso de postulación correspondiente al mes de mayo de 2013 y se ha realizado el proceso de selección conforme lo establece el DS Nº 255 (V. y U.), de 2006, dicto la siguiente
+Resolución:
