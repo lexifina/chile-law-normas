@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 7 de mayo de 2013, como Ministro de Economía, Fomento y Turismo, a don Félix de Vicente Mingo (RUT 9.359.341-3), quien, por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
