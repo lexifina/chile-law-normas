@@ -141,7 +141,7 @@ Mod. atención : Permanente
 Inspección Comunal del Trabajo de Casablanca
 Ciudad : Casablanca
 Jurisdicción : Casablanca
-Mod. atención : Permanente
+Mod. atención : Intermitente.
 Inspección Comunal del Trabajo de Limache
 Ciudad : Limache
 Jurisdicción : Limache, Olmué
