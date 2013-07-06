@@ -1,1 +1,6 @@
-Artículo 12º.- Sobre emplazamiento de cementerios: La ampliación del cementerio existente, deberá atenerse a lo dispuesto en el Libro Octavo del Código Sanitario, D.F.L. Nº 725/67 (D.O. de 31.01.68) y sus modificaciones posteriores y D.S. del Ministerio de Salud Nº 357/70 (D.O. de 18.06.70), "Reglamento General de Cementerios". Las nuevas sepulturas deberán emplazarse a una distancia mínima de 25 m. del deslinde del predio habitacional más cercano.
+Artículo 12º
+En los siguientes cuadros se indica la red vial estructurante del área urbana de la comuna de Juan Fernández.
+1. Sector San Juan Bautista
+.
+2. Sector Punta Isla
+.
