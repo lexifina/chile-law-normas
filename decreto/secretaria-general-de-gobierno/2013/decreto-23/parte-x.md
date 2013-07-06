@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 1 de abril de 2013, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Los Ríos, de la Planta Directivos del Ministerio Secretaría General de Gobierno, grado 4 de la EUS, a don Álvaro Gabriel Vargas Salas, RUT: 13.587.572-4.
+2.- Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación de presente decreto.
