@@ -1,0 +1,1 @@
+Artículo octavo: La Comisión formará nueve Registros de Usuarios e Instituciones Interesadas, uno por cada Sistema Mediano de Aysén, Palena, General Carrera, Punta Arenas, Puerto Natales, Porvenir, Puerto Williams, Cochamó y Hornopirén.

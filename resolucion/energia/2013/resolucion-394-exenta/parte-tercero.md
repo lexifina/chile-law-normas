@@ -1,0 +1,2 @@
+Artículo tercero: Los usuarios e instituciones interesadas en incorporarse al registro de que trata el artículo 85º de la ley y el artículo 8º del Reglamento de Sistemas Medianos, deberán cumplir con los requisitos, plazos y procedimientos de inscripción que se indican en la presente resolución.
+No podrán formar parte del o de los registros aquellas entidades que tengan el carácter de "participantes", entendiéndose por tales las empresas generadoras, transmisoras, distribuidoras y usuarios no sometidos a fijación de precios del sistema mediano sometido a tarificación.
