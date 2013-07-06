@@ -1,0 +1,1 @@
+Artículo segundo: Apruébase el llamado a inscripción al registro de usuarios e instituciones interesadas en el proceso de tarificación y expansión de los Sistemas Medianos ya individualizados precedentemente.
