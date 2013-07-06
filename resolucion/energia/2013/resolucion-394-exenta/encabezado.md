@@ -1,0 +1,10 @@
+DECLARA ABIERTO EL PROCESO PARA FORMAR EL REGISTRO DE USUARIOS E INSTITUCIONES INTERESADAS EN EL PROCESO DE TARIFICACIÓN EN GENERACIÓN Y TRANSMISIÓN DE LOS SISTEMAS MEDIANOS DE AYSÉN, PALENA, GENERAL CARRERA, PUNTA ARENAS, PUERTO NATALES, PORVENIR, PUERTO WILLIAMS, COCHAMÓ Y HORNOPIRÉN Y ESTABLECE SUS PLAZOS Y CONDICIONES
+Núm. 394 exenta.- Santiago, 2 de julio de 2013.- Vistos:
+a) Las facultades que me confieren los artículos 7º y 9º, letra h), del DL 2.224, de 1978, que crea la Comisión Nacional de Energía, en adelante la Comisión, modificado por ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al DL Nº 2.224, de 1978;
+b) Lo establecido en los artículos 85º y 173º al 180º, todos del decreto con fuerza de ley Nº 4, del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, del Ministerio de Minería, de 1982, Ley General de Servicios Eléctricos, en adelante "la Ley", y
+c) Lo dispuesto en el decreto supremo Nº 229, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento de Valorización y Expansión de los Sistemas Medianos establecidos en la Ley General de Servicios Eléctricos, en adelante "Reglamento de Sistemas Medianos".
+Considerando:
+a) Que, de conformidad a ley y al Reglamento de Sistemas Medianos, corresponde dar inicio al proceso de tarificación y expansión de los Sistemas Medianos de Aysén, Palena, General Carrera, Punta Arenas, Puerto Natales, Porvenir, Puerto Williams, Cochamó y Hornopirén;
+b) Que, conforme a lo dispuesto en la ley, la Comisión, a través del presente acto administrativo, debe proceder a la apertura del proceso de registro de usuarios e instituciones interesadas, en adelante e indistintamente el "Registro", tres meses antes de la publicación de las bases preliminares de los estudios vinculados a la fijación tarifaria de las instalaciones de generación y transmisión de cada Sistema Mediano, y
+c) Que, asimismo, le corresponde a la Comisión aprobar el llamado a inscripción en el citado registro de usuarios e instituciones interesadas.
+Resuelvo:

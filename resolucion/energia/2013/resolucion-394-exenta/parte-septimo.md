@@ -1,0 +1,1 @@
+Artículo séptimo: La Comisión, salvo que en la presente resolución se indique expresamente un medio diferente, informará todas las etapas, plazos y condiciones del proceso mediante su sitio de dominio electrónico: www.cne.cl.
