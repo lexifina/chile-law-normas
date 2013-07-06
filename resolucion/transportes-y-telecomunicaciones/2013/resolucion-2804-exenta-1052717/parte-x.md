@@ -1,0 +1,5 @@
+1.- Prohíbese, desde el 6 de julio de 2013 hasta el 6 de octubre de 2013, la circulación de todo tipo de vehículos motorizados por las siguientes vías y en los tramos que se indican:
+.
+Podrán circular, excepcionalmente en los tramos señalados, los vehículos de emergencia y los destinados a cumplir funciones en las obras relacionadas con la construcción del proyecto "Plaza de la Ciudadanía".
+2.- Sin perjuicio del cierre total de las vías señaladas en el número anterior, las intersecciones de las calles Morandé con Agustinas, Morandé con Moneda y Zenteno con Padre Alonso de Ovalle, permanecerán abiertas para el tránsito de todo tipo de vehículos que circulen por dichas vías, salvo entre las 21:00 horas del día 12 de julio de 2013 y hasta el día 16 de julio de 2013, en que se prohibirá totalmente el tránsito por las intersecciones señaladas.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la ley N° 18.290.
