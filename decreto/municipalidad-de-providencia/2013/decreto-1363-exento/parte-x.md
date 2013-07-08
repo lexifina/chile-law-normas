@@ -1,0 +1,6 @@
+1.- Apruébanse y promúlganse las nuevas normas urbanísticas asignadas a los ensanches y aperturas, cuyas declaratorias de utilidad pública caducaron el 13 de febrero de 2012, asimilándolas a las Zonas de Uso de Suelo y Edificación predominantes de las adyacentes al predio, de acuerdo a lo señalado en los cuadros que se grafican a continuación:
+CUADRO Nº 1: DE VIALIDAD (Ensanches y Aperturas)
+.
+Nota 1: No se le asignan Normas de Edificación a las Zonas e Inmuebles Patrimoniales ZT-Zonas Típicas, MH-Monumentos Históricos, ZCH-Zonas de Conservación Histórica e ICH-Inmuebles de Conservación Histórica, conforme al Art. 4.3.02 de la OL del PRCP 2007, sólo se desplaza la línea oficial según el ancho de la faja desafectada.
+Nota 2: Es importante señalar que la línea oficial contemplada para la calle Tobalaba es de 80 m según el PRMS, aplicándose en 40 m desde el eje del canal San Carlos, límite con la comuna de Providencia con Las Condes.
+2. Publíquese el presente decreto en el Diario Oficial y archívese en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en la Municipalidad de Providencia.
