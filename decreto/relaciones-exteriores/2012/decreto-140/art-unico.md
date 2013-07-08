@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Programa de Políticas Públicas de Empleo y Capacitación", suscrito en Santiago, con fechas 7 y 20 de noviembre de 2012; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
