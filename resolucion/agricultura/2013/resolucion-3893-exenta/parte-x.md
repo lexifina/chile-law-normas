@@ -1,0 +1,12 @@
+1. Establécense los siguientes requisitos fitosanitarios de importación para materiales de propagación vegetativa de especies de uso industrial, procedentes de los orígenes que indica:
+2. Para su ingreso al país el envío deberá estar amparado por un Certificado Fitosanitario Oficial emitido por la autoridad fitosanitaria del país de origen correspondiente, en el que consten los siguientes requisitos y declaraciones adicionales:
+2.1 El material procede de un programa de producción bajo Certificación Oficial o de Viveros o Centros Repositorios de Germoplasma, con supervisión oficial bajo el control de la Organización Nacional de Protección Fitosanitaria (ONPF) del país exportador.
+2.2 Se deben indicar en el Certificado Fitosanitario las siguientes Declaraciones Adicionales específicas para cada especie, tipo de material de propagación y origen, que a continuación se señalan:
+.
+3. El material debe haber sido sometido a un tratamiento de desinfestación por inmersión contra insectos y ácaros, señalando en el Certificado Fitosanitario, en la sección correspondiente a tratamiento, el producto, tipo de aplicación y dosis utilizadas.
+4. El envío deberá venir libre de: suelo, flores y restos vegetales.
+5. Los materiales acompañantes destinados a amortiguar o conservar la humedad, deben corresponder a materiales inertes, tales como turba, musgo esfangíneo, vermiculita, perlita o geles higroscópicos, de acuerdo a lo establecido en normativa vigente.
+6. Los envases deberán ser nuevos y de primer uso, cerrados, resistentes a la manipulación y etiquetados o rotulados de acuerdo a normativa vigente.
+7. La madera de los embalajes y pallets, como también la madera utilizada como material de acomodación, deberán cumplir con las regulaciones cuarentenarias para su ingreso al país.
+8. Para los Materiales Modificados Genéticamente por Biotecnología Moderna, el importador deberá declarar su condición genética y cumplir con las normativas del Servicio Agrícola y Ganadero, que establecen los requisitos para la internación e introducción al medio ambiente de estos materiales.
+9. Cada partida será inspeccionada por el Servicio en el puerto de ingreso para la verificación física y documental de los requisitos fitosanitarios establecidos. Si durante la inspección se detectan plagas distintas a las mencionadas en esta resolución, se aplicarán las medidas fitosanitarias de manejo de riesgo, acordes con el riesgo identificado.
