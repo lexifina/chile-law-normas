@@ -1,0 +1,1 @@
+2º.- Déjase sin efecto el decreto supremo Nº 411, de 2008, del Ministerio de Hacienda , que aprueba Reglamento del Registro de Centros para la Realización de Actividades de Investigación o Desarrollo.
