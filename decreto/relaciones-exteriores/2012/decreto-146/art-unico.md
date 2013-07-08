@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República de Suriname Relativo a la Exención del Requisito de Visa para los Titulares de Pasaportes Válidos Diplomáticos u Otros Similares, suscrito en Paramaribo, Suriname, el 28 de enero de 1994; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
