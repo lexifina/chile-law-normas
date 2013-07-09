@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2013 y siguientes, en la Región del Maule, para la adquisición de los inmuebles ubicados en la comuna de Talca, para la ejecución de las obras tendientes a abrir y conectar la Avenida 12 Norte con Avenida Circunvalación Norte, comuna de Talca, dentro del contexto del Programa de Reconstrucción Sustentable de la Región del Maule, y que se singularizan a continuación:
+Superficie total aproximada inmuebles a expropiar: 2.000 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
