@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL MAULE PARA LA EJECUCIÓN DE LAS OBRAS TENDIENTES A CONECTAR LA AVENIDA 12 NORTE CON AVENIDA CIRCUNVALACIÓN NORTE, COMUNA DE TALCA, DENTRO DEL PROGRAMA DE RECONSTRUCCIÓN SUSTENTABLE DE LA REGIÓN DEL MAULE
+Santiago, 4 de julio de 2013.- Hoy se decretó lo que sigue:
+Núm. 105 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 673, de fecha 11 de abril de 2013, de la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región; el Informe Técnico Nº 21, de fecha 8 de abril de 2013, del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu VII Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Nº 2.176, de 18 de abril de 2013, de la Directora Serviu Región del Maule,
+Decreto:
