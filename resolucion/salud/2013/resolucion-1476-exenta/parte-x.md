@@ -1,0 +1,3 @@
+1.- Apruébase el Reglamento Interno del Hospital de San Carlos, para las personas en relación con las acciones vinculadas a su atención de salud de la ley 20.584 , contenido en documento adjunto el cual consta de 17 páginas y que se entiende formar parte integrante de la presente resolución.
+2.- Publíquese la presente resolución en el Diario Oficial, de acuerdo a lo dispuesto en el artículo 48 de la ley 19.880, y en Transparencia Activa "Actos y documentos publicados en el Diario Oficial".
+3.- Dispóngase la publicación del Reglamento Interno en la página web del Hospital de San Carlos www.hospitalsancarlos.cl.
