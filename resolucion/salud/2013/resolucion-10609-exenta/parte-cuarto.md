@@ -1,0 +1,1 @@
+Cuarto: En episodios de Pre-Emergencia y Emergencia prohíbase todo tipo de actividades deportivas masivas, las clases de educación física en establecimientos educacionales y actividades físicas al aire libre.
