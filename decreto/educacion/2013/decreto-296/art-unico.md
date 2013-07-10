@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 13 de abril de 2013, por el período legal de tres (3) años, la designación de la abogada señora Ximena Teresa Silva Abranetto, RUT Nº 8.821.486-2, como representante del Consejo de Defensa del Estado ante el Consejo de Monumentos Nacionales.
