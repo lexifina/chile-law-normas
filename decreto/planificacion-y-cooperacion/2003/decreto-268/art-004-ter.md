@@ -1,1 +1,0 @@
-Artículo 4º Ter.- La Oficina de Asuntos Internacionales, dependiente del Ministro de Planificación, asesorará al Ministerio en la relación de éste con entidades externas, tanto nacionales como internacionales y coordinará las actividades de cooperación técnica en materias de competencia del Ministerio.
