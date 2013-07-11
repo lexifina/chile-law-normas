@@ -1,1 +1,0 @@
-Artículo 9º Bis: La Oficina de la Secretaría Ejecutiva del Sistema de Protección Social, tendrá como función primordial la administración y coordinación del Sistema de Protección Social, en especial lo establecido por la ley Nº 19.949 y en el decreto supremo Nº 235, del Ministerio de Planificación, de 2004.
