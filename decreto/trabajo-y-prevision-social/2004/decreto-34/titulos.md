@@ -7,7 +7,7 @@ TITULO III De los beneficios
 De los beneficios Párrafo I
 Párrafo II De los beneficios sociales, educacionales y económicos
 Párrafo III De los préstamos
-TITULO IV De otros beneficios
-TITULO V Del financiamiento, presupuesto y control de cuentas
+PÁRRAFO IV De los Beneficios Facultativos
+TITULO IV Del financiamiento, presupuesto y control de cuentas
 Disposiciones generales
 Artículos transitorios
