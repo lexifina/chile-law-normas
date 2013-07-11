@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase la circulación del vehículo precedentemente individualizado los sábados por la tarde, domingos y festivos y exímesele de la obligación de portar el disco distintivo fiscal.
