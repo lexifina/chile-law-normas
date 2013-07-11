@@ -1,1 +1,1 @@
-Artículo 16º: El Servicio de Bienestar, podrá celebrar y financiar las festividades navideñas para sus afiliados y causantes de asignación familiar, de acuerdo con los recursos presupuestarios disponibles.
+Artículo 16º: El Servicio de Bienestar, podrá celebrar y financiar actividades recreativas de integración familiar para sus afiliados y su grupo familiar, de acuerdo con los recursos presupuestarios que al efecto tenga disponibles.
