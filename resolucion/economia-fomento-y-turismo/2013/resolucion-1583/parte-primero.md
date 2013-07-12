@@ -1,0 +1,1 @@
+Artículo primero: Déjanse sin efecto artículo 1º , artículo 3º y artículo 4º de la R.E. Nº 450 , citada en Vistos, que declaró zonificación entre las regiones X y XII en función del estado sanitario respecto de la enfermedad Anemia Infecciosa del Salmón (ISA) y que establecen responsabilidades e infracciones a dicha resolución exenta.
