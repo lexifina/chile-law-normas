@@ -1,0 +1,1 @@
+Artículo segundo: En lo no modificado por la presente resolución permanece vigente lo dispuesto en la resolución exenta N° 2.082, y sus modificaciones, del Servicio Nacional de Pesca y Acuicultura, citada en Vistos.
