@@ -1,0 +1,2 @@
+1. Oficialízase el nombramiento de don Juan Carlos Castillo Ibáñez, como representante titular de la Corporación Nacional Forestal, ante el Comité de Clasificación de Especies, y de don Moisés Grimberg Pardo, como representante suplente del mismo servicio ante el señalado Comité.
+2. Publíquese la presente resolución en el Diario Oficial y en la página electrónica del Ministerio del Medio Ambiente. Comuníquese a la Corporación Nacional Forestal.
