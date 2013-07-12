@@ -1,0 +1,1 @@
+Artículo segundo: Déjase establecido que la autorización que se otorga por el presente decreto a las personas antes individualizadas, sólo les habilitará para destinar los inmuebles a la finalidad que fundamenta la solicitud, esto es, para fines vacacionales, de recreación y esparcimiento familiar.
