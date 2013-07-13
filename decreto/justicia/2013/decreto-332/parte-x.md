@@ -1,0 +1,1 @@
+Acéptase, a contar del día 17 de diciembre de 2012, la renuncia voluntaria presentada por Patricia Carolina Rosario Pérez Goldberg, RUN Nº 12.102.886-7, Subsecretaria de Justicia, Grado Cº de la EUS, de la Secretaría y Administración General del Ministerio de Justicia.
