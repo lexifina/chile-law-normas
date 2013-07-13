@@ -1,0 +1,1 @@
+Quinto: En el evento que la concesionaria optare por una prórroga de la concesión, haciendo uso de derecho establecido en el artículo 36 de la ley Nº 19.657, deberá acreditar un avance no inferior al 25% en la materialización de las inversiones proyectadas de acuerdo al programa de trabajo y monto consignados en el literal segundo anterior.
