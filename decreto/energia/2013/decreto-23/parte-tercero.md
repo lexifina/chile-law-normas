@@ -1,0 +1,1 @@
+Tercero: En atención a lo decretado precedentemente y lo dispuesto en el inciso tercero del artículo 28 de la ley Nº 19.657, se rechaza la solicitud efectuada por las reclamantes, Sociedad Contractual Minera Michincha, Teck Exploraciones Mineras Chile Limitada, Compañía Minera Doña Inés de Collahuasi SCM en cuanto a la reducción del área solicitada en concesión.
