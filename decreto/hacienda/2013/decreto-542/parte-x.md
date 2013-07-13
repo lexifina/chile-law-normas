@@ -1,0 +1,1 @@
+Dispónese el cese de funciones de don Eduardo José Manuel Urrejola González, RUT Nº 3.969.437-9, en el cargo de Abogado Consejero del Consejo de Defensa del Estado, a contar del día 19 de agosto de 2013, por cumplir 75 años de edad.
