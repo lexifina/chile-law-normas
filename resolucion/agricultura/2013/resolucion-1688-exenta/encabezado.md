@@ -1,0 +1,9 @@
+ESTABLECE REGULACIONES CUARENTENARIAS PARA EL CONTROL DE LA PLAGA "PUDRICIÓN PARDA DE LOS CAROZOS" CAUSADA POR MONILINIA FRUCTICOLA (WINTER) HONEY
+Núm. 1.688 exenta.- Santiago, 8 de julio de 2013.- Vistos: Lo dispuesto en el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola; la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero, modificada por la ley Nº 19.283 y sus modificaciones posteriores; la Res. Nº 3.080 de 2003, Res. Nº 6.412, de 31 de octubre 2012, y Res. Nº 2.234, de 16 de noviembre de 2012.
+Considerando:
+1. Que, por resolución exenta Nº 6.412 , citada en los vistos, se declara control obligatorio para la plaga "pudrición parda" de los carozos causada por el hongo Monilinia fructicola (Winter) Honey en todo el territorio nacional.
+2. El control obligatorio de la plaga se aplicará a todas las especies de frutales de carozos como duraznero (Prunus persica), nectarino (Prunus persica var.nucipersica), ciruelo europeo (Prunus domestica), ciruelo japonés (Prunus salicina), cereza (Prunus avium), damasco (Prunus armeniaca), almendro (Prunus dulcis) y sus respectivas variedades e híbridos interespecíficos.
+3. Que debe entenderse por área reglamentada, aquella en la que plantas, productos vegetales y otros artículos reglamentados, que ingresan a ella, se mueven dentro de ella y/o provienen de la misma, están sujetas a medidas fitosanitarias.
+4. Que para el caso de Monilinia fructicola (Winter) Honey, dicha área reglamentada, corresponde a una superficie cubierta por un radio de 3 km. a partir de cada predio con detección positiva.
+5. Que a la fecha se tienen 79 predios positivos estableciendo diez áreas reglamentadas que incorporan parcialmente a las siguientes comunas: Buin, Calera de Tango, Colina, Curacaví, El Bosque, Isla de Maipo, La Cisterna, La Florida, La Granja, La Pintana, Lampa, María Pinto, Melipilla, Padre Hurtado, Paine, Peñaflor, Pirque, Puente Alto, San Bernardo, San Ramón, Talagante y Til-Til.
+Resuelvo:
