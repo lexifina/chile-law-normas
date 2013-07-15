@@ -1,0 +1,1 @@
+Rectifícase la resolución exenta Nº 4.069 (V. y U.) , de 13 de junio de 2013, en el sentido de corregir el error manifiesto contenido en el Considerando letra b) y en los numerales 1 y 2 de su parte resolutiva, reemplazando la frase que dice "comuna de Valparaíso" por "comuna de Isla de Pascua.".
