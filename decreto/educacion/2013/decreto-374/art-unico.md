@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Zona Típica a "Las Casas del Ferrocarril de Antofagasta", ubicadas en la comuna, provincia y Región de Antofagasta.
+El área protegida de los dos polígonos de la Zona Típica tiene una superficie aproximada total de 9.050,80 mts.2, donde el polígono 1 consta de 2.830,14 mts.2 y el polígono 2 consta de 6.220,66 mts.2, como se grafica en el plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
