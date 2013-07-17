@@ -1,0 +1,1 @@
+Segundo: El proyecto de exploración tiene como objetivo realizar un conjunto de actividades en orden secuencial con el objeto de determinar la existencia de un recurso geotermal benigno, sus límites y tamaño, ubicación del upflow y outflow, los lugares de mayor interés para perforar, así como la viabilidad económica del mismo.
