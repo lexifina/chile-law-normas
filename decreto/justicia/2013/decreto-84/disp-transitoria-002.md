@@ -1,0 +1,1 @@
+Segunda: Dentro del mismo plazo, y con el mismo objeto que el señalado en el artículo precedente, los secretarios municipales deberán remitir al Servicio copia de los antecedentes contenidos en los registros públicos correspondientes a las juntas de vecinos, organizaciones comunitarias y uniones comunales constituidas en su territorio y que se encuentren vigentes.
