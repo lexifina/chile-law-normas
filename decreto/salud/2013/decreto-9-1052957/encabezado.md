@@ -1,0 +1,4 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON MIKEL URIARTE PLAZAOLA AL CARGO DE DIRECTOR DEL FONDO NACIONAL DE SALUD
+Núm. 9.- Santiago, 8 de abril de 2013.- Visto: La renuncia voluntaria presentada por D. Mikel Uriarte Plazaola al cargo de Director del Fondo Nacional de Salud (FONASA); lo dispuesto en el Art. 147° del DFL 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley 18.834, sobre Estatuto Administrativo; lo establecido en el decreto con fuerza de ley N° 1 de 2005, del Ministerio de Salud, que fijó el texto refundido, coordinado y sistematizado del decreto ley N° 2.763, de 1979, y de las leyes N° 18.933 y N° 18.469; y
+Teniendo presente: Las facultades que me confiere el artículo 32 N° 10 de la Constitución Política del Estado, dicto el siguiente
+Decreto:
