@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 3 de mayo de 2013, la renuncia voluntaria presentada por don Felipe De Mussy Hiriart, RUN Nº 15.382.097-K, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región de Los Lagos.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
