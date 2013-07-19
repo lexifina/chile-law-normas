@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 1 de mayo de 2013, la renuncia voluntaria presentada por don Juan Francisco Reyes Salgado, RUN Nº 15.124.593-5, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región de la Araucanía.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
