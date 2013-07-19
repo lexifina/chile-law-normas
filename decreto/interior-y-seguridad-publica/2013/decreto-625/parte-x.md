@@ -1,0 +1,1 @@
+1. Nómbrase, a contar de hoy, como Ministro de Estado, a don Bruno Antonio Baranda Ferrán (RUT Nº 7.563.445-5), en el Ministerio de Desarrollo Social, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
