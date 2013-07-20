@@ -1,0 +1,1 @@
+Segundo: En atención a lo decretado precedentemente y lo dispuesto en el inciso tercero del artículo 28 de la Ley N° 19.657, se rechaza la solicitud efectuada por la reclamante, Compañía Minera Doña Inés de Collahuasi SCM, en cuanto a la reducción del área solicitada en concesión.

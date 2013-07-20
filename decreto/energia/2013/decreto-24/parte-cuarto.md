@@ -1,0 +1,1 @@
+Cuarto: El plazo máximo de duración de la concesión de exploración de energía geotérmica recaída sobre el área denominada "Aucán V", será de dos años contados desde la fecha de publicación del presente decreto en el Diario Oficial, conforme a lo dispuesto en el artículo 21 de la Ley N° 19.657.
