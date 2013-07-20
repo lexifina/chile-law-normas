@@ -1,0 +1,1 @@
+Segundo: En atención a lo decretado precedentemente y lo dispuesto en el inciso tercero del artículo 28 de la ley N° 19.657, se rechaza la solicitud efectuada por las reclamantes, Compañía Minera Doña Inés de Collahuasi S.C.M. y Compañía Minera Teck Quebrada Blanca S.A., en cuanto a la reducción del área solicitada en concesión.
