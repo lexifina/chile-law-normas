@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto los decretos exento Nº 1032, de 13 de junio de 2003 y 1398, de 11 de septiembre de 2003, ambos del Ministerio del Interior, en la parte que autorizó la circulación y exención del disco fiscal del Ministerio Público asignado, entre otros, a la Fiscalía X Región de Los Lagos, vehículo que ha sido dado de baja.
