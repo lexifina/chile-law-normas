@@ -1,0 +1,1 @@
+Determínese que, para la próxima Elección de Consejeros Regionales 2013, el mínimo de patrocinantes que cualquier ciudadano requerirá para declarar una candidatura independiente, son las cantidades que se indican en el anexo adjunto, el que se entiende parte integrante de la presente resolución.
