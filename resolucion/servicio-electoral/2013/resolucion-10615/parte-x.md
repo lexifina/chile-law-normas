@@ -1,0 +1,1 @@
+Determínese el número total de Consejeros Regionales por circunscripción provincial, para la Elección de Consejeros Regionales a realizarse el día 17 de noviembre de 2013, según cantidades que se indican en el anexo adjunto, que forma parte integrante de la presente resolución.
