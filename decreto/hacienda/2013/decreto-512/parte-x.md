@@ -1,0 +1,6 @@
+1º.- Acéptase la renuncia presentada por don David Sebastián Lagos Fernández, RUT Nº 13.060.022-0, a contar del 15 de abril de 2013, al cargo de Juez Tributario y Aduanero de la Región de Antofagasta.
+2º.- Nómbrase a don Claudio Alberto Araya Salgado, RUT Nº 8.804.177-1, a contar del 16 de abril de 2013, en calidad de suplente, en el cargo de Juez Tributario y Aduanero, grado V de la Escala de Sueldos Base Mensuales del Personal del Poder Judicial, del Tribunal Tributario y Aduanero de la Región de Antofagasta.
+3º.- Nómbrase a don Marcelo Adrián Rocco Torrico, RUT Nº 12.840.954-8, a contar del 16 de abril de 2013, en calidad de suplente, en el cargo de Secretario Abogado, grado VII de la Escala de Sueldos Base Mensuales del Personal del Poder Judicial, del Tribunal Tributario y Aduanero de la Región de Antofagasta.
+4º.- Los referidos nombramientos se extenderán por el tiempo que medie entre el 16 de abril de 2013 y hasta que sea nombrado el Juez en calidad de Titular, no obstante los límites que establece la ley.
+Los señores Araya Salgado y Rocco Torrico, por razones impostergables de buen servicio, deberán asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de este decreto.
+5º.- Impútese el gasto que origina este decreto al ítem 08 01 06 21 01.
