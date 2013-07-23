@@ -1,0 +1,2 @@
+1º.- Modifícase el decreto exento Nº 1.111 (V. y U.), de fecha 19 de octubre de 2012 , que aprueba Programa de Expropiaciones para la ejecución del proyecto "Construcción Parque del Carbón de Lebu", de la comuna de Lebu, Región del Biobío, reemplazando en el decreto primero el rol de avalúo signado con el guarismo "260-21" por "230-21".
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Arauco, si lo hubiere.
