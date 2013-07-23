@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República de Sudáfrica sobre la Creación de una Comisión Conjunta de Comercio e Inversiones, suscrito en Pretoria, el 16 de julio de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
