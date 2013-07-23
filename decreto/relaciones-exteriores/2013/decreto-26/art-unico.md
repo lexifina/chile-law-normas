@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Relaciones de Socios entre la República de Chile y la Federación de Rusia, suscrito en Yokohama, Japón, el 13 de noviembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
