@@ -13,3 +13,4 @@ i) medidas de administración específicas a las que se someterá la organizaci�
 ii) reglas de comercialización de las capturas;
 iii) días de captura, sin perjuicio de la facultad del Subsecretario establecida en el artículo 48 A de la ley y de lo dispuesto en el artículo 16 del presente reglamento; y
 iv) las demás que no sean contrarias a la normativa vigente.
+En el evento que la resolución de distribución a que se refiere el artículo 12 incorpore alguna de las materias a que se refiere el presente artículo, prevalecerán dichas disposiciones sobre las normas propuestas en el programa de administración de capturas.
