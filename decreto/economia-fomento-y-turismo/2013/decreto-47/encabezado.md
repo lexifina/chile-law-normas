@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JUAN JOSÉ ROMERO GUZMÁN AL CARGO DE MINISTRO SUPLENTE ABOGADO DEL TRIBUNAL DE DEFENSA DE LA LIBRE COMPETENCIA
+Núm. 47.- Santiago, 27 de marzo de 2013.- Vistos: Lo dispuesto en el artículo 32 número 10 de la Constitución Política de la República, en el decreto con fuerza de ley N° 1, de 2004, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto ley N° 211, de 1973; en el decreto N° 146, de 2009, de esta Secretaría de Estado; en la resolución N° 1.600, de 2008, de la Contraloría General de la República, y en la carta-renuncia que se acompaña, presentada con fecha 8 de marzo de 2013.
+Decreto:
