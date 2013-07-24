@@ -1,1 +1,1 @@
-Artículo único: Institúyase desde el primer lunes de octubre de cada año, y durante 7 días, la "Semana de las Empresas de Menor Tamaño.".
+Artículo único: Institúyase la primera semana de octubre de cada año, como la "Semana de las Empresas de Menor Tamaño", la que podrá incluir los últimos días de septiembre para efectos de calcular su inicio.
