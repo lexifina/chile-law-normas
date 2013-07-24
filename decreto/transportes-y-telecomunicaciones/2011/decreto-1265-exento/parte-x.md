@@ -2,11 +2,11 @@
 2. Apruébase la solicitud de modificación presentada por la concesionaria, junto con los antecedentes técnicos que le sirven de fundamento. La documentación respectiva quedará archivada en la Subsecretaría.
 3. Autorízase a la concesionaria para cambiar de ubicación el estudio principal e incorporar estudio alternativo y radioenlace estudio principal - planta, en los términos que a continuación se señalan:
 Estudio Principal:
-- Dirección : Antonio Varas Nº 945, Temuco,
-X Región.
+- Dirección : Antonio Varas Nº 945,
+Temuco, X Región.
 - Coordenadas geográficas : 38°44'26" Latitud Sur;
 72°35'21" Longitud Oeste.
-Datum PSAD 56.
+Datum WGS 84.
 Estudio Alternativo:
 - Dirección : Pérez Valenzuela Nº 1620,
 Providencia, Región
@@ -19,12 +19,12 @@ Radioenlace Estudio Principal - Planta:
 - Potencia : 10 watts.
 - Tipo de emisión : 180KF8EHF.
 - Tipo de antena : Yagi de 5 elementos, abertura
-lóbulo principal 70°, con 10
-dBd de ganancia máxima y
-polarización vertical.
+lóbulo principal 70°, con
+10 dBd de ganancia máxima
+y polarización vertical.
 - Coordenadas Transmisor : 38°44'26" Latitud Sur;
 72°35'21" Longitud Oeste.
-Datum PSAD 56.
+Datum WGS 84.
 - Coordenadas Receptor : 38°42'44" Latitud Sur;
 72°34'48" Longitud Oeste.
 Datum PSAD 56.
