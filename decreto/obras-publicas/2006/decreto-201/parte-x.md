@@ -90,6 +90,8 @@ Pataguas.
 Ruta F-962-G, Cruce Ruta 78 (Malvilla) - Lo Zárate -
 Orrego Abajo, tramo: Camino Costero Interior
 Variante Las Pataguas - Orrego Abajo.
+Ruta F-210, Cruce F-30-E - Quintero
+Ruta F-218, Cruce F-210 - Ritoque
 3º Declárese Caminos Públicos en las áreas urbanas de las siguientes Capitales de provincia, dando continuidad a las rutas antes indicadas; a las calles o avenidas que a continuación se señalan en los tramos que se indican:
 Valparaíso:
 . El tramo urbano del Nuevo Camino La Pólvora, desde
@@ -172,4 +174,6 @@ Putaendo:
 Viña del Mar:
 . El tramo urbano de la Ruta 60 CH, desde el límite urbano Norte hasta el límite urbano Sur; a través de Gran Vía Las Palmas.
 . Calle Larga: El tramo urbano de la Ruta 57 CH, desde el límite urbano norte, hasta el límite urbano sur; a través de Calle Larga.
+VILLA ALEMANA
+. El tramo urbano de la Ruta F-560, desde Ruta 60-CH hasta el límite urbano sur; a través de calle Marga Marga.
 5º Las calles o avenidas declaradas caminos públicos en el presente decreto, sólo se considerarán como tales para los efectos de lo dispuesto en la legislación sobre caminos públicos, sin que por ello pierdan sus características de vías urbanas, sujetas a las disposiciones de la Ley General de Urbanismo y Construcciones y su Ordenanza, y de los Planes Reguladores.
