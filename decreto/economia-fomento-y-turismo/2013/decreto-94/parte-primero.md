@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 17 de junio de 2013, a don Críspulo Marmolejo González, abogado, cédula nacional de identidad N° 11.671.385-3, en el cargo de Ministro Suplente Abogado, en el Tribunal de Defensa de la Libre Competencia y hasta el 12 de mayo de 2014.
