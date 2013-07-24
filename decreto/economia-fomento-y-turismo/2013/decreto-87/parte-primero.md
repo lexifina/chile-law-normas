@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 12 de junio de 2013, a don Juan José Ossa Santa Cruz, CI N° 13.550.967-1, en el cargo de Director Nacional del Servicio Nacional del Consumidor, grado 3 EUR, de la Planta de Directivos de dicho Servicio.
