@@ -1,0 +1,1 @@
+Artículo único: Acéptase la renuncia voluntaria, a contar del 8 de marzo de 2013, presentada por don Juan José Romero Guzmán al cargo de Ministro Suplente Abogado del Tribunal de Defensa de la Libre Competencia, para el cual fue designado mediante decreto N° 146, de 2008 , de esta Cartera de Estado, por haber sido nombrado como Ministro Titular del H. Tribunal Constitucional.
