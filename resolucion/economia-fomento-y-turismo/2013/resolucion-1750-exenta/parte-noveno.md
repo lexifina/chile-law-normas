@@ -1,0 +1,1 @@
+Noveno: Las Entidades Auditoras serán acreditadas e incorporadas al Registro por resolución exenta del Servicio Nacional de Pesca y Acuicultura, lo cual será informado vía fax o correo electrónico a cada postulante.
