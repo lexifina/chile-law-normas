@@ -1,1 +1,0 @@
-Séptimo: Si una vez inscrita la Entidad en el Registro el Servicio detectare la falta de veracidad de alguno de los documentos presentados, dará motivo a la sanción de suspensión de su acreditación por un período de dos años a contar de la fecha de suspensión.
