@@ -1,0 +1,2 @@
+Artículo transitorio: Déjase establecido que para el proceso de acreditación, correspondiente al año 2013, la recepción de solicitudes se efectuará dentro de los diez días hábiles siguientes a la fecha de publicación de la presente resolución, período durante el cual se absolverán las consultas que se formulen en relación a dicho proceso.
+La incorporación al Registro se efectuará dentro de los diez días hábiles siguientes al vencimiento del plazo de recepción de solicitudes referido en el inciso precedente.

@@ -1,0 +1,1 @@
+Décimo primero: Déjense sin efecto, a partir de la fecha de publicación en el Diario Oficial del presente acto administrativo, la resolución N° 879, de 9 de agosto de 2005 , y la resolución N° 1.626, de 20 de junio de 2008 , ambas del entonces Servicio Nacional de Pesca, hoy Servicio Nacional de Pesca y Acuicultura.

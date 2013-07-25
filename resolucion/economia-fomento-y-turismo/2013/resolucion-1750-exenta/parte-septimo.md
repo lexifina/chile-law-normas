@@ -1,0 +1,1 @@
+Séptimo: Sólo se analizarán las solicitudes que hayan ingresado dentro del plazo de postulación establecido en el numeral tercero, y respecto de las cuales se haya dado cabal cumplimiento a lo señalado en los numerales precedentes de esta resolución.

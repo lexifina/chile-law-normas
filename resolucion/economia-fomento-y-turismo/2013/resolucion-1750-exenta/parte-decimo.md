@@ -1,0 +1,1 @@
+Décimo: La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial, sin perjuicio de su publicación en el sitio de dominio electrónico del Servicio Nacional de Pesca y Acuicultura.
