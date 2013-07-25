@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre la Revisión Sustantiva del Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fondo Chile Contra el Hambre y la Pobreza", suscrito en Santiago, con fechas 27 de marzo y 15 de abril de 2013; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
