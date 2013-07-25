@@ -1,0 +1,1 @@
+Sexto: La recepción de las solicitudes y el proceso de verificación de los antecedentes acompañados no podrán considerarse como juicio anticipado del Servicio acerca de la admisibilidad de las mismas, lo cual se resolverá después del análisis detallado de cada una de ellas.
