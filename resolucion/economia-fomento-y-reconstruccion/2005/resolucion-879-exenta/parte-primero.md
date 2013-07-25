@@ -1,1 +1,0 @@
-Primero: Créase el Registro Nacional de Entidades Auditoras para la certificación de la información de captura a que se refiere el artículo 63 de la Ley de Pesca, en adelante "el Registro", que será administrado por el Departamento de Fiscalización e Inspección Pesquera del Servicio Nacional de Pesca, en adelante "el Servicio".
