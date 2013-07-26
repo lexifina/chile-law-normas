@@ -1,3 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 89 del 26 de julio de 2006, que modifica resoluciones relacionadas con el Departamento Sudirección de Fiscalización y establece ámbitos de competencia de las unidades que conforman dicha Subdirección.
-Resolución reemplaza denominación de Departamentos y Oficinas que indica de la Subdirección de Fiscalización, suprime unidades que señala, crea Oficinas de Operaciones Selectiva y establece atribuciones, obligaciones, responsabilidades y funciones de las unidades que conforman la Subdirección de Fiscalización.
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII en julio de 2006.
