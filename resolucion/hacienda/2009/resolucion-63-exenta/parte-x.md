@@ -1,2 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 63 de 8 de mayo de 2009, que introduce modificaciones a la resolución Ex. Nº 379, de 4 de diciembre de 1991, creando la Oficina de Diseño de Productos de Fiscalización y la Oficina de Control de Proyectos, fijándoles las correspondientes atribuciones, obligaciones, responsabilidades y funciones.
-El texto íntegro de esta resolución está publicado en el sitio Web del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII en mayo de 2009.
