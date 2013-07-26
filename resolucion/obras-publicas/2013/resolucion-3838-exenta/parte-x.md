@@ -1,0 +1,1 @@
+1.- Declárase el camino "El Potrero - El Rincón", de la comuna de Paredones, provincia de Cardenal Caro, Sexta Región, público por presunción, en los términos señalados en el artículo 26 inciso 1º del decreto con fuerza de ley Nº 850, de 1997, del Ministerio de Obras Públicas .
