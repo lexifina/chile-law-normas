@@ -1,2 +1,0 @@
-Extracto de resolución exenta del Servicio de Impuestos Internos Nº 193 de 24 de diciembre de 2010, que modifica resolución Nº 379, de 4 de diciembre de 1991 , y fija atribuciones, obligaciones, responsabilidades y funciones del Departamento de Operaciones dependiente de la Subdirección de Fiscalización.
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2010.
