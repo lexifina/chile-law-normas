@@ -1,0 +1,1 @@
+Artículo primero: Desígnese, por el lapso de cuatro años, a contar del 30 de mayo de 2013, en calidad de representante del Ministerio de Educación ante el H. Consejo de Calificación Cinematográfica, a don Nicolás Casanova Graf, profesor de Historia, cédula nacional de identidad Nº 13.551.596-5.
