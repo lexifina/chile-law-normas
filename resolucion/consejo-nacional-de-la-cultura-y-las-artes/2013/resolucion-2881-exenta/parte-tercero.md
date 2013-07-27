@@ -1,0 +1,1 @@
+Artículo tercero: Derógase la resolución exenta Nº 1.714, de 20 de junio de 2008, del Consejo Nacional de la Cultura y las Artes, a contar de la fecha de entrada en vigencia de la presente resolución.

@@ -1,0 +1,1 @@
+Artículo cuarto: Manténgase inalterada la inscripción de los/as artesanos/as y organizaciones de artesanos/as que a la fecha de entrada en vigencia de esta resolución forman parte del Registro Nacional de Información de Artesanía y cuya inscripción se practicó conforme a lo dispuesto en la resolución exenta N° 1.714, de 20 de junio de 2008.
