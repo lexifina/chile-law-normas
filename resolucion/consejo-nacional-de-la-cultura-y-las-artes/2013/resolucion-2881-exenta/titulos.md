@@ -1,0 +1,1 @@
+Artículo primero: Fíjase el nuevo texto del articulado de la resolución exenta Nº 1.714, de 20 de junio de 2008, que creó en el Consejo Nacional de la Cultura y las Artes el Registro Nacional de Información de Artesanía, reemplazándose por el siguiente:
