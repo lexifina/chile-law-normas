@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Plan de Gestión para la Eliminación de HCFC en Chile (HPMP)", suscrito en Santiago, el 14 de diciembre de 2012; cúmplase y publíquese en la forma establecida en la ley N° 18.158.
