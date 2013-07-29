@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre la Revisión Sustantiva del Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Programa sobre Desarrollo Humano", suscrito en Santiago, con fechas 6 y 15 de febrero de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
