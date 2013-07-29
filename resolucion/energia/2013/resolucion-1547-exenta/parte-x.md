@@ -1,0 +1,5 @@
+1º Apruébese el Protocolo de Análisis y/o Ensayos que se indica en la Tabla I y que reemplaza el indicado en la Tabla II, de la presente resolución.
+.
+2º El texto íntegro del protocolo que entra en aplicación el 31.03.2014, individualizado en el Resuelvo 1º, Tabla I, de la presente resolución, se encuentra en esta Superintendencia, a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3º Los fabricantes nacionales, importadores y comercializadores del producto individualizado en el Resuelvo 1º de la presente resolución, previo a su comercialización en el país, deberán contar con los respectivos certificados de aprobación, a partir del 31.03.2014, de acuerdo con el nuevo protocolo de fecha 31.05.2013 señalado en el Resuelvo 1º, Tabla I, de la presente resolución.
+4º No obstante lo anterior, los fabricantes e importadores interesados en utilizar este nuevo protocolo, antes de su entrada en vigencia, podrán hacerlo a través de los Organismos de Certificación y Laboratorios de Ensayos autorizados para tal efecto.
