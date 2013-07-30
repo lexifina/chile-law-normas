@@ -1,0 +1,6 @@
+# Resolución 5340 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.968 EXENTA, DE 2013, Y SUS MODIFICACIONES, QUE LLAMA A POSTULACIÓN EXTRAORDINARIA, PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, DESTINADOS A LA ATENCIÓN DE CONDOMINIOS DE VIVIENDAS SOCIALES, EN SU TÍTULO I, MEJORAMIENTO DEL ENTORNO, PARA LA EJECUCIÓN DE PROYECTOS TIPO DE CIERROS PERIMETRALES EN TERRENOS DE LA COPROPIEDAD, PARA CONDOMINIOS DE VIVIENDAS SOCIALES EN REGIONES QUE INDICA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1053199&idVersion=2013-07-30>
+- Date: 2013-07-30 (LeyChile (BCN), versión «Única» vigente desde el 30 de julio de 2013 (2013-07-30); publicada en el Diario Oficial el 30 de julio de 2013, promulgada el 25 de julio de 2013)
+- Text layer: html
+- Units: full text (no article headings found)
