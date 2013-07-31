@@ -1,0 +1,8 @@
+Otórgase concesión de Servicio Intermedio de Telecomunicaciones, a la empresa Pronto Comunicaciones Ltda., RUT Nº76.826.870-3, con domicilio en Avenida Apoquindo Nº4700, piso 11, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para instalar, operar y explotar estaciones terminales VSAT para la banda Ku, como se indica a continuación:
+La zona de servicio comprende todo el territorio nacional.
+3. Los plazos máximos de inicio y término de obras, así como de inicio del servicio son los que a continuación se indican:
+4. Apruébase el proyecto técnico base de la solicitud presentada por la concesionaria conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+5. La concesionaria deberá informar, dentro de los primeros 5 días hábiles de los meses de febrero, junio y octubre de cada año, el número de estaciones en el sistema hasta el último día hábil del mes inmediatamente anterior a la presentación. En caso de no hacerlo, la Subsecretaría procederá de acuerdo a los procedimientos de cálculo para el cobro de los derechos establecidos en el Reglamento respectivo, sobre la base de los antecedentes de que disponga u obtenga.
+6. El periodo de vigencia de la presente concesión será de 30 años, contados desde la publicación de presente decreto en el Diario Oficial.
+7. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
