@@ -1,0 +1,8 @@
+MODIFICA REGLAMENTO DEL PLAN DE EQUIPAMIENTO DE ESTABLECIMIENTOS DE ENSEÑANZA MEDIA TÉCNICO PROFESIONAL DEL SECTOR MUNICIPAL CONTENIDO EN EL DECRETO Nº423, DE 2007
+Núm. 98.- Santiago, 22 de febrero de 2013.- Considerando:
+Que, la Ley Nº 20.641, de Presupuestos para el Sector Público para el año 2013, ha dispuesto fondos para financiar el equipamiento para el proceso de enseñanza y aprendizaje de todos los establecimientos educacionales técnico profesionales regidos por el decreto con fuerza de ley Nº 2, de 1998, del Ministerio de Educación;
+Que, además, el citado cuerpo legal dispone que dicho equipamiento se financiará con cargo a los señalados recursos conforme al decreto Nº 423, del Ministerio de Educación, de 2007, y sus modificaciones;
+Que, el mencionado decreto Nº 423, sólo permite financiar el equipamiento, para el proceso de enseñanza y aprendizaje en los establecimientos de enseñanza media técnico profesional del Sector Municipal (municipalidades y corporaciones municipales);
+Que, en consecuencia, para incluir a los establecimientos educacionales particulares subvencionados en el indicado Plan de Equipamiento, es necesario modificar el citado decreto Nº 423, y
+Visto: Lo dispuesto en la Ley Nº 20.641 de Presupuestos del Sector Público para el año 2013, Partida 09, Capítulo 01, Programa 02, Subtítulo 33, Ítem 03, Asignación 002, Glosa 09; la ley Nº 18.956; la Constitución Política de la República, artículos 32 Nº 6 y 35; los decretos supremos de Educación Nº 423, de 2007 y Nº 657, de 2008; y, la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
