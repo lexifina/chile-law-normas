@@ -1,0 +1,3 @@
+1° Renuévase la designación de don Juan Manuel Contreras Sepúlveda, RUN N° 7.462.332-8, ingeniero civil electricista, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Energía, con residencia en Santiago, por un período de tres años, a contar del 12 de agosto de 2013.
+2° Establécese, por razones impostergables de buen servicio, que el Sr. Contreras Sepúlveda deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3° Páguense las remuneraciones correspondientes con cargo a los fondos de la Comisión Nacional de Energía, contemplados en la Ley de Presupuestos del año 2013.
