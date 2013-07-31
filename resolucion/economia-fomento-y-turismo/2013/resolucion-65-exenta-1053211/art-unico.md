@@ -1,0 +1,1 @@
+Artículo único: Ejecútase el acuerdo del Comité de Ministros del Turismo convenido en sesión ordinaria Nº 6, de fecha 22 de abril de 2013, en virtud del cual se aprobó la "Estrategia Nacional de Turismo 2012- 2020".
