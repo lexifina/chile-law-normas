@@ -1,1 +1,0 @@
-Artículo 1°.- Para la revisión de las normas de calidad y de emisión vigentes a la época de promulgación de este reglamento, deberán considerarse las disposiciones contenidas en los Títulos Segundo y Tercero de este reglamento.
