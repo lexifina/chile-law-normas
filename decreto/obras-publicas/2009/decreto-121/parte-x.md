@@ -18,7 +18,7 @@ Ruta 118: Cruce Ruta 5 Talca
 Ruta 125: Cruce Ruta 5 Linares
 Ruta 128: Cruce Ruta 5 - Parral - Cauquenes
 VIII Región del Bío Bío
-Ruta 148: Bulnes - Concepción
+Ruta 148: DEROGADO.
 Ruta 150: Concepción - Tomé
 Ruta 54: Concepción - Talcahuano
 Ruta 160: Concepción - Tres Pinos - Lebu
