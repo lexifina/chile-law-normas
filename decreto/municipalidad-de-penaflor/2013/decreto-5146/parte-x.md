@@ -1,0 +1,5 @@
+1. Asígnanse nuevas normas urbanísticas a los predios que forman parte del territorio posteriormente individualizado, emplazados en el Área Urbana de la Comuna de Peñaflor, cuyas declaratorias de utilidad pública caducaron, en virtud de lo dispuesto en el Art. 59 de la Ley General de Urbanismo y Construcciones , de acuerdo al siguiente cuadro:
+(*) Los terrenos a los que se les asignó normas urbanísticas mantienen vigente las áreas de riesgo y/o restricción definidas en el Plan Regulador Metropolitano de Santiago.
+2. Publíquese en el Diario Oficial el presente decreto, en conformidad a lo dispuesto en el Artículo 43 de la Ley General de Urbanismo y Construcciones.
+3. Remítase copia del presente decreto al Conservador de Bienes Raíces de Peñaflor, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, a la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo, y a la oficina de partes de la Municipalidad de Peñaflor.
+4. Publíquese en el sitio web de la I. Municipalidad de Peñaflor.
