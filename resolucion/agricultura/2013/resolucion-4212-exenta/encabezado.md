@@ -1,0 +1,8 @@
+ESTABLECE EXIGENCIAS SANITARIAS PARA LA INTERNACIÓN DE SEMEN DE EQUINO CONGELADO A CHILE Y DEROGA RESOLUCIÓN N° 2.496, DE 1994
+Núm. 4.212 exenta.- Santiago, 18 de julio de 2013.- Vistos: Lo dispuesto en la Ley N° 18.755, Orgánica del Servicio Agrícola y Ganadero; la ley N°18.164, que introduce modificaciones a la legislación aduanera; DFL RRA N° 16, de 1963, de Sanidad y Protección Animal; decreto N° 16, de 1995, del Ministerio de Relaciones Exteriores que promulga el "Acuerdo de Marrakech", por el que se establece la Organización Mundial del Comercio, y los Acuerdos Anexos, entre ellos el de aplicación de medidas sanitarias y fitosanitarias; resoluciones del Servicio Agrícola y Ganadero Nos 2.496 de 1994, 3.138 de 1999, 1.150 de 2000, 6.539 de 2011 y las recomendaciones del Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE).
+Considerando:
+1. Que el Servicio Agrícola y Ganadero (SAG) es el organismo público garante de la sanidad animal.
+2. Que es función del Servicio Agrícola y Ganadero adoptar las medidas tendientes a evitar la introducción de agentes infecto-contagiosos causantes de enfermedades infecciosas y parasitarias que afectan la salud animal.
+3. Que el Servicio Agrícola y Ganadero ha evaluado las recomendaciones entregadas por la OIE, y ha tomado en consideración el manejo al que son sometidos los equinos, de manera de adaptar las exigencias sanitarias con el objeto de facilitar el comercio del semen de éstos.
+4. Que es necesario adecuar las regulaciones nacionales y que producto del avance científico, se dispone de nuevas pruebas diagnósticas.
+Resuelvo:
