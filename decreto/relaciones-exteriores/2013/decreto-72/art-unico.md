@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de Canadá respecto al Reconocimiento Mutuo de sus Sistemas de Clasificación de Carne de Bovino, suscrito en la ciudad de Ottawa el 30 de mayo de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
