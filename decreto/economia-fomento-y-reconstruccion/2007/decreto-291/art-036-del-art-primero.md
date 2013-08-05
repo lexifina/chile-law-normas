@@ -1,17 +1,19 @@
 Artículo 36.- La Dirección de Operación tendrá las siguientes funciones:
-a) Adoptar las decisiones y elaborar los
-Procedimientos DO conducentes al cumplimiento de las disposiciones legales, reglamentarias y del Reglamento Interno, en las tareas propias de esta Dirección;
+a) Adoptar las decisiones y elaborar los Procedimientos DO conducentes al cumplimiento de las disposiciones legales, reglamentarias y del Reglamento Interno, en las tareas propias de esta Dirección;
 b) Adoptar las decisiones que se requieran para la aplicación de las metodologías, modelos matemáticos, valores de parámetros, esquemas de medición u otras materias técnicas relativas a la operación del sistema;
-c) Decidir respecto del o los programas
-computacionales que se requiera para la adecuada modelación del respectivo sistema eléctrico y tareas propias de esta Dirección.
+c) Decidir respecto del o los programas computacionales que se requiera para la adecuada modelación del respectivo sistema eléctrico y tareas propias de esta Dirección.
 La DO deberá, sobre la base de comparaciones fundadas, justificar la elección o utilización de cada programa;
-d) Establecer, coordinar y preservar la seguridad de servicio global del sistema, conforme con las normas técnicas correspondientes;
-e) Efectuar la planificación de la operación de corto, mediano y largo plazo del respectivo sistema eléctrico, y comunicarlas oportunamente al respectivo Centro de Despacho y Control;
-f) Efectuar la planificación y coordinación de los mantenimientos de las instalaciones sujetas a coordinación;
-g) Controlar el cumplimiento de los programas establecidos en la planificación de la operación, tomar conocimiento de las desviaciones y sus causas y acordar las medidas conducentes a corregir las desviaciones indeseadas;
+d) Establecer, coordinar y preservar la seguridad de servicio global del sistema, conforme con las normas técnicas correspondientes e informar anualmente al Directorio el grado de cumplimiento de las exigencias de seguridad por parte de los Coordinados;
+e) Efectuar la programación y planificación de la operación de corto, mediano y largo plazo del respectivo sistema eléctrico, y comunicarlas oportunamente al respectivo Centro de Despacho y Control;
+f) Efectuar la programación y coordinación de los mantenimientos de las instalaciones sujetas a coordinación;
+g) Controlar el cumplimiento de la programación de la operación, tomar conocimiento de las desviaciones y sus causas y acordar las medidas conducentes a corregir las desviaciones indeseadas;
 h) Coordinar la desconexión de carga en barras de consumo, así como otras medidas que fueren necesarias para preservar la seguridad de servicio global del sistema eléctrico;
-i) Calcular los costos marginales instantáneos de energía eléctrica en todas las barras pertenecientes a los nudos del respectivo sistema eléctrico y verificar los respectivos balances entre empresas generadoras;
-j) Proponer al Directorio las normas del Reglamento Interno relacionadas con el funcionamiento de esta Dirección, y sus modificaciones;
-k) Elaborar los Procedimientos DO que la Comisión le requiera para su informe favorable, conforme se señala en el presente reglamento;
-l) Cumplir con las demás funciones y
-responsabilidades que la normativa eléctrica vigente le encomiendan a esta Dirección, y m) Elaborar y presentar a la DAP el presupuesto anual correspondiente a los gastos de esta Dirección y del Centro de Despacho y Control.
+i) Proponer al Directorio las normas del Reglamento Interno relacionadas con el funcionamiento de esta Dirección, y sus modificaciones;
+j) Elaborar los Procedimientos DO que la Comisión le requiera para su informe favorable, conforme se señala en el presente reglamento;
+k) Cumplir con las demás funciones y responsabilidades que la normativa eléctrica vigente le encomiendan a esta Dirección;
+l) Elaborar y presentar a la DAP el presupuesto anual correspondiente a los gastos de esta Dirección y del Centro de Despacho y Control;
+m) Efectuar las auditorías que sean necesarias para el cumplimiento de las funciones que la normativa eléctrica vigente encomienda a esta Dirección, como por ejemplo, auditorías a las instalaciones, a las fechas de entrada de nuevas obras de generación y transmisión, a los costos variables de las unidades generadoras declarados para efectos del despacho;
+n) Publicar con la periodicidad establecida en el inciso final del artículo 47 del presente reglamento, la información sobre la operación diaria del sistema eléctrico respectivo, la que debe incluir información sobre: los costos marginales horarios por barras y bloques; la producción de energía y potencia por barra y bloque de demanda; los flujos de potencia por las líneas de las instalaciones de transmisión; en caso que existan embalses, las cotas de operación efectivas; los mantenimientos de las unidades de generación y transmisión, y las medidas eléctricas que permiten realizar los cálculos, balances y transferencias indicados en los literales g), h), i) y s) del artículo 37 del presente reglamento. Este informe deberá publicarse en la página web del CDEC;
+o) Autorizar la conexión de las instalaciones de generación, transmisión y consumo;
+p) Elaborar un informe anual de los requerimientos de mejoras de las instalaciones de transmisión desde el punto de vista de la operación, informe que deberá ser considerado en los análisis de la expansión de la transmisión por la Dirección correspondiente, y
+q) Llevar un catastro público y actualizado de todas las instalaciones de generación y transmisión del sistema eléctrico, el que deberá señalar, a lo menos, las principales características técnicas de la respectiva instalación y su fecha de entrada en operación.
