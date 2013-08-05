@@ -1,0 +1,1 @@
+Cuatro. Sin perjuicio de lo señalado en el número anterior, el Departamento Agencia Nacional de Medicamentos deberá informar al Director del Instituto de Salud Pública de Chile, de inmediato y en calidad de urgente, cada vez que, conforme a lo información de que disponga, exista riesgo de desabastecimiento de un producto farmacéutico determinado en el mercado nacional.
