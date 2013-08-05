@@ -3,5 +3,6 @@ a) Preservar la seguridad global del sistema eléctrico;
 b) Garantizar la operación más económica para el conjunto de las instalaciones del sistema eléctrico;
 c) Garantizar el acceso abierto a los sistemas de transmisión troncal y de subtransmisión;
 d) Garantizar el acceso abierto a los sistemas de transmisión adicionales de acuerdo a lo establecido en el inciso final del artículo 77° de la Ley;
-e) Determinar las transferencias económicas entre los integrantes del CDEC, y
-f) Elaborar los estudios e informes requeridos por la Comisión Nacional de Energía, en adelante, la 'Comisión', la Superintendencia de Electricidad y Combustibles, en adelante, la 'Superintendencia' o el Ministerio de Economía, Fomento y Reconstrucción, en adelante, el 'Ministerio', dentro de la esfera de sus respectivas atribuciones, y las demás que establece la normativa vigente.
+e) Determinar las transferencias económicas entre los integrantes y/o coordinados del CDEC, según corresponda;
+f) Elaborar los estudios e informes requeridos por la Comisión Nacional de Energía, en adelante, la 'Comisión', la Superintendencia de Electricidad y Combustibles, en adelante, la 'Superintendencia' o el Ministerio de Energía, en adelante, el 'Ministerio', dentro de la esfera de sus respectivas atribuciones, y las demás que establece la normativa vigente, y
+g) Realizar periódicamente análisis y estudios sobre los requerimientos y recomendaciones de expansión de la transmisión de corto, mediano y largo plazo.

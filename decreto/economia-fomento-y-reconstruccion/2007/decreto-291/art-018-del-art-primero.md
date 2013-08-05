@@ -4,5 +4,5 @@ b) Empresas que posean la calidad de autoproductor, cuyos excedentes totales de 
 c) Empresas propietarias de instalaciones de transmisión troncal, cuyos tramos de líneas de transmisión troncal no superen, en total, los 100 kilómetros;
 d) Empresas propietarias de instalaciones de subtransmisión cuyos tramos de líneas de subtransmisión no superen, en total, los 100 kilómetros;
 e) Empresas propietarias de instalaciones de transmisión adicionales, cuyos tramos de líneas de transmisión adicional no superen, en total, 100 kilómetros, y
-f) Clientes libres cuyas barras de consumo por medio de la cual se conectan a un sistema de transporte tenga una potencia total en dicha barra inferior a 4 MW.
-Las empresas que se abstengan de ejercer su derecho a integrar el CDEC respectivo, deberán comunicarlo antes del 31 de diciembre del año anterior al que hará efectiva su abstención, y no podrá reintegrarse sino una vez transcurrido un año contado desde la fecha en que se hizo efectivo su retiro.
+f) Clientes libres, cuyas barras de consumo por medio de las cuales se conectan a un sistema de transporte, sumen una potencia conectada total inferior a 15 MW.
+Las empresas que se abstengan de ejercer su derecho a integrar el CDEC respectivo, deberán comunicarlo al momento de interconectarse al respectivo sistema o antes del 31 de diciembre del año anterior al que hará efectiva su abstención, y no podrá reintegrarse sino una vez transcurrido un año contado desde la fecha en que se hizo efectivo su retiro.
