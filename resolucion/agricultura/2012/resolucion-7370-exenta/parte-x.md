@@ -1,2 +1,0 @@
-1. Suspéndase en forma transitoria y como medida preventiva, la internación desde República Federativa de Brasil al territorio nacional, de harinas de carne y hueso de origen bovino y alimentos de mascotas que contengan dicho ingrediente.
-2. Esta medida tendrá vigencia hasta que el Servicio Veterinario Oficial de Brasil aporte la información requerida por el Servicio Agrícola y Ganadero de Chile, y se realice la evaluación de riesgo respectiva.
