@@ -12,7 +12,8 @@ CAPÍTULO 2 De los Informes del Directorio
 TÍTULO V DE LAS DIRECCIONES
 CAPÍTULO 1 De la Dirección de Operación
 CAPÍTULO 2 De la Dirección de Peajes
-CAPÍTULO 3 De la Dirección de Administración y Presupuesto
+CAPÍTULO 3 De la Dirección de Planificación y Desarrollo
+CAPÍTULO 4 De la Dirección de Administración y Presupuesto
 TÍTULO VI DEL CENTRO DE DESPACHO Y CONTROL
 TÍTULO VII DE LA PLANIFICACIÓN Y PROGRAMACIÓN DE LA OPERACIÓN
 CAPÍTULO 1 De la Programación de Corto Plazo

@@ -1,2 +1,3 @@
 Artículo 30.- Al Directorio le corresponderá la representación del CDEC ante la Comisión, la Superintendencia, demás organismos públicos y/o privados y ciudadanía en general, debiendo mantener debidamente informadas a cada una de las instancias señaladas, en las materias propias de dicho organismo.
+El Directorio podrá encomendar, total o parcialmente dicha representación, a su Presidente o en alguno de los Directores de las Direcciones Técnicas del CDEC.
 Lo anterior, es sin perjuicio al derecho que le compete a cada uno de los Integrantes de concurrir en representación de sus propios intereses ante la autoridad y demás organismos públicos y/o privados.
