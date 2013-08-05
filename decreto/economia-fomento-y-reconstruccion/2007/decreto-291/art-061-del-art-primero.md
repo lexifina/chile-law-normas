@@ -1,1 +1,2 @@
 Artículo 61.- Todo ingreso, cualquiera sea su naturaleza, que perciba el Directorio o sus Direcciones, será considerado como ingreso del CDEC y deberá destinarse al financiamiento del presupuesto anual del organismo.
+Sin perjuicio de lo anterior, la información pública que produzca el CDEC en cumplimiento de sus funciones deberá estar disponible al público gratuitamente, de acuerdo a lo señalado en el inciso final del artículo 9º del presente reglamento.
