@@ -1,0 +1,1 @@
+Tres. El Departamento Agencia Nacional de Medicamentos deberá informar al Director del Instituto de Salud Pública de Chile, dentro de los primeros diez días hábiles de los meses de febrero, mayo, agosto y noviembre de cada año, el resultado del cumplimiento de las instrucciones señaladas en los números que anteceden respecto del trimestre que corresponda.
