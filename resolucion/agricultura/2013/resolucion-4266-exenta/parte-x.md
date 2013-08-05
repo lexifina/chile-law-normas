@@ -1,0 +1,1 @@
+1. Derógase la resolución N° 7.370 de 2012 , que suspende en forma transitoria y como medida preventiva, la internación desde Brasil al territorio nacional, de harinas de carne y hueso de origen bovino y alimentos de mascotas que contengan dicho ingrediente.
