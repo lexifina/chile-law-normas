@@ -1,0 +1,1 @@
+Artículo único: Desígnase, a contar de esta fecha, a don Emilio Pablo De la Cerda Errázuriz, RUN Nº 13.456.750-3, como representante de la Ministra de Educación en la Comisión de Desarrollo de Isla de Pascua.
