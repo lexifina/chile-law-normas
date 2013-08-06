@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de San Carlos, VIII Región, señal distintiva XQK-153, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Urra y Rojas Limitada, RUT N° 76.227.780-8.
