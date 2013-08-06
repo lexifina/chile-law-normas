@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 19 de junio de 2013, la renuncia voluntaria presentada por don Andrés Pincheira Stambuk, RUN 8.682.542-2, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la XI Región de Aysén, grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Andrés Pincheira Stambuk no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
