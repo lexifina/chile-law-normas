@@ -1,0 +1,6 @@
+1.- Establécese el siguiente orden de subrogación del cargo de Tesorero General de la República, para el caso de ausencia o impedimento del titular:
+a) Primer subrogante: Don Víctor Domingo Vidal Gana, cédula nacional de identidad Nº 7.296.857-3, Jefe de la División Jurídica (T y P) del Servicio de Tesorerías, grado 3º Escala Única de Sueldos, estamento directivo.
+b) Segundo subrogante: Don Jaime Alberto Fuentes Palma, cédula nacional de identidad Nº 12.588.570-5, Jefe de la División de Cobranzas y Quiebras del Servicio de Tesorerías, grado 3º Escala Única de Sueldos, estamento directivo.
+c) Tercer subrogante: Don Walter Mauricio Ramón Luchsinger Lagos, cédula nacional de identidad Nº 8.040.202-3, Jefe de la División de Administración del Servicio de Tesorerías, grado 3º Escala Única de Sueldos, estamento directivo.
+2.- Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral anterior, regirá a contar de la fecha del presente decreto, sin esperar la total tramitación del mismo.
+3.- Déjese sin efecto el decreto supremo exento Nº 562, de 17 de mayo de 2012, del Ministerio de Hacienda , que establece el anterior orden de subrogación del cargo de Tesorero General de la República.
