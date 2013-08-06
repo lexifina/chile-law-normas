@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Villa Alegre, VII Región, señal distintiva XQK-209, individualizada en la letra f) de los Vistos, cuyo titular era Sociedad Broadcasting Comunicaciones Limitada, RUT N° 76.280.450-6.
