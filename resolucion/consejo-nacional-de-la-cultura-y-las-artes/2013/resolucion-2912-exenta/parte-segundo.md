@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente desempeñará sus funciones por el período de dos años a contar del día 23 de julio de 2013 hasta el día 23 de julio de 2015 y no percibirá remuneración en el ejercicio de sus funciones.

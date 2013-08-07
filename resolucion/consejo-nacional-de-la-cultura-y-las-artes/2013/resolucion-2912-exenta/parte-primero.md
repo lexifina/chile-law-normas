@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación en calidad de integrante del Consejo del Arte y la Industria Audiovisual y en conformidad a lo dispuesto en el artículo 5º letra i) de la ley 19.981 sobre Fomento Audiovisual, de don Felipe Alonso Schuster Pineda, cédula de identidad Nº 13.271.650-1, como representante de los productores de audiovisuales.
