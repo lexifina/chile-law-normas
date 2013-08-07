@@ -1,3 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) Nº 449, de 2010 .
-2.- Establécese que durante la ausencia o impedimento de don Carlos Roberto Alarcón Castro, RUN Nº 5.798.597-6, Secretario Regional Ministerial de la Región de Tarapacá, grado 4 EUR, dicho cargo será subrogado en primer lugar por doña Verónica Isabel Guajardo Contreras, RUN Nº 10.971.678-2, Profesional suplente grado 6 EUR, y en segundo lugar por don Juan Carlos Palape Soto, RUN Nº 9.023.408-0, Jefe Departamento grado 5 EUR, ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
