@@ -1,0 +1,3 @@
+1.- Apruébanse y promúlganse las nuevas normas urbanísticas asignadas a la apertura, cuya declaratoria a utilidad pública caducó el 13 de febrero de 2012, asimilándola a la Zonas de Uso de Suelo y Edificación predominante de las adyacentes al terreno, de acuerdo a lo señalado en los cuadros que se grafican a continuación:
+CUADRO N° 1: DE VIALIDAD (Ensanches y Aperturas)
+2.- Publíquese el presente decreto en el Diario Oficial y archívese en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en la Municipalidad de Providencia.
