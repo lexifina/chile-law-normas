@@ -1,0 +1,1 @@
+Anótese, comuníquese, transcríbase, publíquese lo que corresponda en la página web de la Municipalidad y en el Diario Oficial; hecho, archívese.- Carlos Adasme Godoy, Alcalde.- María Inés Soto Bradley, Secretaria Municipal.
