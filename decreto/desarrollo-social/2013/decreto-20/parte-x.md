@@ -1,0 +1,2 @@
+1°.- Acéptase, a contar del 22 de abril de 2013, la renuncia voluntaria presentada por doña Loreto Alejandra Seguel King, RUN N° 9.306.706-1, profesional, en el cargo de Subsecretaria de Servicios Sociales, grado C° Escala Única de Sueldos perteneciente al Ministerio de Desarrollo Social.
+2°.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
