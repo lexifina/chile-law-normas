@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Jorge Cardemil de Rurange, RUT N° 3.636.519-6, a contar del 1° de agosto de 2013, al cargo de Consejero del Consejo Superior de la Hípica Nacional, en representación del Presidente de la República.
