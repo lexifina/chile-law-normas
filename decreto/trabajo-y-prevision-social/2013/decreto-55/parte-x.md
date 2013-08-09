@@ -1,0 +1,2 @@
+1º.- Desígnase en calidad de representante del Ministerio del Trabajo y Previsión Social, en el Consejo Asesor del Ministro de Economía, Fomento y Turismo, denominado "Consejo de la Responsabilidad Social para el Desarrollo Sustentable", a don Rodrigo Zegers Quiroga, cédula de identidad Nº15.959.134-4, abogado, funcionario a honorarios grado 5º de la Subsecretaría del Trabajo.
+2º.- Establécese que el representante designado deberá asumir de inmediato sus funciones, sin esperar la total tramitación de este decreto.
