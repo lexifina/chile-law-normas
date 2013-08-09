@@ -1,0 +1,2 @@
+Anótese, tómese razón, notifíquese, publíquese en el Diario Oficial y archívese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Claudio Alvarado Andrade, Subsecretario General de la Presidencia.
