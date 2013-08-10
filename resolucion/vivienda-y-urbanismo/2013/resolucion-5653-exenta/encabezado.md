@@ -1,0 +1,12 @@
+ESTABLECE ZONA PRIORITARIA DE INTERVENCIÓN Y SELECCIONA AL BARRIO PUERTO WILLIAMS, DE LA COMUNA DE CABO DE HORNOS, REGIÓN DE MAGALLANES Y ANTÁRTICA CHILENA, PARA EL DESARROLLO DEL PROGRAMA DE RECUPERACIÓN DE BARRIOS
+Santiago, 6 de agosto de 2013.- Hoy se resolvió lo que sigue:
+Núm. 5.653 exenta.- Visto:
+a) Lo dispuesto en el decreto ley Nº 1.305, de 1975, que Reestructura y Regionaliza el Ministerio de Vivienda y Urbanismo.
+b) El decreto supremo Nº 14 (V. y U.), de 2007 , que reglamenta el Programa de Recuperación de Barrios, en especial lo señalado en su artículo 5º.
+c) El decreto Nº 608, de 2010, del Ministerio del Interior, que Establece Política Nacional de Desarrollo de las Localidades Aisladas, en especial lo dispuesto en su artículo 1º.
+d) El oficio Nº 369, de fecha 24 de julio de 2013, del Secretario Regional Ministerial de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, el cual remite Ficha de Interés Regional y propuesta de Polígono de Zona Prioritaria de Intervención para la comuna de Cabo de Hornos, Región de Magallanes y Antártica Chilena.
+Considerando:
+a) La necesidad de mejorar la calidad de vida de los habitantes de barrios que presentan graves problemas de deterioro urbano, segregación y vulnerabilidad social, a través de un proceso participativo que facilite la recuperación de sus espacios públicos y de los entornos urbanos de las familias.
+b) Que el Secretario Regional Ministerial de la Región de Magallanes y Antártica Chilena, mediante oficio señalado en la letra d) de los Vistos de esta resolución, ha manifestado la necesidad de establecer la zona prioritaria de intervención y el polígono ubicado para el Barrio Puerto Williams de la comuna de Cabo de Hornos, atendido a que este sector presenta altos niveles de deterioro urbano y vulnerabilidad social.
+c) Que mediante información estadística georreferenciada disponible a una escala territorial adecuada en virtud de un trabajo conjunto de la Secretaría Ejecutiva de Desarrollo de Barrios y la Secretaría Regional Ministerial de Vivienda y Urbanismo de la Región de Magallanes y Antártica Chilena, conforme a criterios objetivos y cuantificables de deterioro urbano y vulnerabilidad social, se ha definido como zona prioritaria de intervención un sector ubicado en la comuna de Cabo de Hornos, que presenta aislamiento geográfico, con su consecuente dificultad de accesibilidad y conectividad física, y un considerable deterioro medioambiental, lo que afecta el territorio y sus habitantes, por lo que dicto la siguiente
+Resolución:
