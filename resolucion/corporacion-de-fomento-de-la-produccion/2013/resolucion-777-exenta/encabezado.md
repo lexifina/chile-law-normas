@@ -1,0 +1,6 @@
+EJECUTA ACUERDO Nº27.963 DEL COMITÉ EJECUTIVO DE CRÉDITOS, ADOPTADO EN SESIÓN Nº 8 EFECTUADA EL 3 DE JUNIO DE 2013, QUE DEJA SIN EFECTO ACUERDO Nº27.901, DE 2012, QUE CONTIENE EL TEXTO ACTUALMENTE VIGENTE DE LAS NORMAS OPERATIVAS DEL "PROGRAMA DE LÍNEA DE CRÉDITO A FONDOS DE GARANTÍA - IGR III"
+Núm. 777 exenta.- Santiago, 5 de agosto de 2013.- Visto:
+1. Lo establecido en ley Nº 19.880, cuyo artículo 3º inciso séptimo establece que los acuerdos de los órganos pluripersonales se llevarán a efecto por medio de una resolución de la autoridad ejecutiva de la entidad correspondiente.
+2. La naturaleza de órgano administrativo pluripersonal del Comité Ejecutivo de Créditos, cuya reglamentación se encuentra aprobada por resolución (A) Nº 103, de 1985, y sus modificaciones posteriores, requiriéndose de una resolución para poner en ejecución los acuerdos adoptados por dicho Comité.
+3. Las facultades que me otorga la resolución (E) Nº 595, de 2003, del Vicepresidente Ejecutivo de la Corporación, para ejecutar los acuerdos allí indicados, así como lo señalado en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón.
+Resuelvo:
