@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada, Fuerza Aérea, Carabineros y de la Policía de Investigaciones de Chile.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Hinzpeter Kirberg, Ministro de Defensa Nacional.- Andrés Chadwick Piñera, Ministro del Interior.
+Lo que se transcribe para su conocimiento.- Óscar Izurieta Ferrer, Subsecretario para las Fuerzas Armadas (S).
