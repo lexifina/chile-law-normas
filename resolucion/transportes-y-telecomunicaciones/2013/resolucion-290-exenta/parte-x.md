@@ -1,0 +1,1 @@
+Modifícase la resolución Nº 154, de 2000 , de esta Secretaría Regional, publicada en el Diario Oficial de fecha 12 de octubre de 2000, en el sentido de fijar en "12 años" la antigüedad máxima para el ingreso de buses que se incorporen a prestar servicios urbanos de locomoción colectiva en la ciudad de Ovalle.
