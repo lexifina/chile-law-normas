@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Coproducción Cinematográfica entre el Gobierno de la República de Chile y el Gobierno de la República Italiana, suscrito en Roma, Italia, el 6 de octubre de 2004; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
