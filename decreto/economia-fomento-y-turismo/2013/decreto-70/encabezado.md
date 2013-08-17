@@ -1,0 +1,8 @@
+DESIGNA EN CALIDAD DE PROVISIONAL Y TRANSITORIO A DON JUAN EDUARDO COEYMANS AVARIA COMO DIRECTOR NACIONAL DEL INSTITUTO NACIONAL DE ESTADÍSTICAS, CONFORME AL ARTÍCULO QUINCUAGÉSIMO NOVENO DE LA LEY 19.882
+Núm. 70.- Santiago, 29 de abril de 2013.- Visto: Lo dispuesto en el artículo 32, N° 10, de la Constitución Política de la República de Chile; en el artículo quincuagésimo noveno de la ley N° 19.882; en el decreto ley N° 1.224, de 1975, del Ministerio de Economía, Fomento y Reconstrucción; en el decreto con fuerza de ley N° 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley N° 18.834, sobre Estatuto Administrativo; en el decreto N° 67, de 2013, del Ministerio de Economía, Fomento y Turismo, y en la resolución N° 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1.- Que, mediante decreto N° 67, de 29 de abril de 2013, del Ministerio de Economía, Fomento y Turismo, se aceptó la renuncia voluntaria presentada por don Francisco Javier Labbé Opazo, al cargo de Director Nacional del Instituto Nacional de Estadísticas, a partir del 26 de abril de 2013.
+2.- Que, en razón de lo anterior, se encuentra vacante el cargo de Director Nacional del Instituto Nacional de Estadísticas, a partir de dicha fecha.
+3.- Que, se encuentra aprobado el perfil del cargo de Director/a Nacional del Instituto Nacional de Estadísticas por el Consejo de Alta Dirección Pública, según consta en acuerdo N° 2381 de la sesión ordinaria N° 467, de 7 de diciembre de 2010.
+4.- Que, don Juan Eduardo Coeymans Avaria cumple los requisitos legales y el perfil exigido para el desempeño del cargo, conforme a lo dispuesto en el artículo quincuagésimo noveno de la ley N° 19.882.
+Decreto:
