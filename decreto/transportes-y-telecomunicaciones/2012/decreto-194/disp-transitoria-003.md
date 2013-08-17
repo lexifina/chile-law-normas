@@ -1,0 +1,1 @@
+Artículo tercero: El plazo de cinco (5) días hábiles previsto en el artículo 11° del presente Reglamento comenzará a regir a los tres (3) meses desde la entrada en vigencia del presente Reglamento. Durante el transcurso del término anterior, el plazo será de diez (10) días hábiles.
