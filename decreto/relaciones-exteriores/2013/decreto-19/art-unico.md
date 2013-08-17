@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Fortalecimiento del Ejercicio del Derecho al Acceso a la Información Pública en Chile", suscrito en Santiago, el 17 y 21 de diciembre de 2012; cúmplase y publíquese en la forma establecida en la Ley Nº 18.158.
