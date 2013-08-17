@@ -1,1 +1,0 @@
-2.- A más tardar el día 31 de marzo de 2008, los operadores deberán informar a la Subsecretaría los antecedentes mencionados en el artículo 12º. Además, deberán informar a la Subsecretaría, dentro de este mismo plazo, el o los procedimientos de validación que utilizarán para hacer efectivo lo indicado en el artículo 4º.
