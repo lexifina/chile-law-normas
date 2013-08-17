@@ -1,0 +1,1 @@
+Artículo primero: Suspéndanse las importaciones de ovas de especies salmónidas provenientes de Dinamarca e Islandia mientras dure la realización del análisis de riesgo en los términos referidos en los considerandos de la presente resolución, notificándoles a los referidos países conforme a derecho.
