@@ -1,0 +1,1 @@
+Artículo cuarto: La Norma Técnica a que se refiere el artículo 32°, será dictada por la Subsecretaría de Telecomunicaciones dentro del plazo de 60 días hábiles contados desde la publicación del presente Reglamento.
