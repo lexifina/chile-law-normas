@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 13 de agosto de 2013, por el período legal de tres (3) años, la designación de la arquitecta doña María Paz Valenzuela Blossin, RUT Nº 8.835.971-2, como representante de la Facultad de Arquitectura y Urbanismo de la Universidad de Chile ante el Consejo de Monumentos Nacionales.
