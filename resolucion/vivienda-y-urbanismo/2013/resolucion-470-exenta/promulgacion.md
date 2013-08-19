@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y archívese.- Juan Carlos Palape Soto, Secretario Regional Ministerial (S) de Vivienda y Urbanismo Región de Tarapacá; resolución íntegra se encuentra disponible en Link Gobierno Transparente de web www.minvu.cl.
