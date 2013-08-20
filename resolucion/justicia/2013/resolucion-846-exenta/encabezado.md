@@ -1,0 +1,9 @@
+SUPRIME LA OFICINA DE REGISTRO CIVIL E IDENTIFICACIÓN DE GUALLECO Y ANEXA TERRITORIO DE SU COMPETENCIA A LA CIRCUNSCRIPCIÓN DE CUREPTO, COMUNA DEL MISMO NOMBRE, REGIÓN DEL MAULE
+Santiago, 7 de agosto de 2013.- Hoy se resolvió lo que sigue:
+Núm. 846 exenta.- Vistos: Lo dispuesto en los artículos 7º letras c) y t), 21 y 22 de la Ley Nº 19.477 , Orgánica del Servicio de Registro Civil e Identificación; oficio Ord. Nº 2.483, del Instituto Nacional de Estadísticas, de fecha 30 de julio de 2013, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1.- Que la oficina de Gualleco, situada en la comuna de Curepto, se encuentra a corta distancia de la cabecera comunal, donde se concentran todos los servicios públicos de la comuna, incluida la Oficina de Registro Civil e Identificación de Curepto, ambas unidas por vías de comunicación expeditas y medios de transporte público permanentes, que facilitan a la población de la localidad de Gualleco el acceso a la comuna de Curepto.
+2.- Que, a consecuencia del sismo que afectara a la zona central el 27 de febrero de 2010, la oficina ubicada en la localidad de Gualleco resultó completamente dañada, manteniéndose el inmueble cerrado sin que a la fecha se haya podido proceder a su reparación.
+3.- Que la oficina de Gualleco, durante el período que media entre el año 2007 al mes de febrero de 2012, registró decrecientes índices de ingresos y actuaciones, lo cual no justifica la presencia permanente de un(a) funcionario(a) en dicha oficina, sin que resulte eficiente el uso de los recursos públicos en la referida comuna.
+4.- Lo informado por el Director de la Región del Maule a través de memorándum DR Nº 2.697, de fecha 18 de junio de 2013, y por el Alcalde de la I. Municipalidad de Curepto, mediante oficio Nº 400/2013, de 12 de junio de 2013.
+Resuelvo:
