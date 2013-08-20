@@ -1,0 +1,1 @@
+1.- Autorízase el traslado de los registros de nacimiento, matrimonio y defunción, previo inventario, desde la oficina de Reumén a la oficina de Paillaco, ambas de la Región de Los Ríos, a contar del 29 de julio de 2013, por razones de buen servicio.
