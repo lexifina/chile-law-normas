@@ -1,0 +1,2 @@
+"Artículo único.- Agrégase, en el artículo 1° de la ley Nº 20.340 , que regula los actos y contratos que se pueden celebrar respecto de viviendas adquiridas con el respaldo de los programas habitacionales estatales, el siguiente inciso segundo:
+"Lo dispuesto en el inciso anterior regirá en todos aquellos casos en que el Estado o sus organismos otorguen beneficios a los deudores habitacionales. No se podrán establecer requisitos adicionales que impidan la obtención de tales beneficios, que no se refieran a la focalización de los recursos.".".
