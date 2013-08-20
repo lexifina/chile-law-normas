@@ -1,0 +1,1 @@
+Artículo primero.- El requisito de antigüedad señalado en el artículo 4°, letra a), del presente Reglamento sólo será exigible a partir del tercer año contado desde el inicio de funciones de la Agencia de Calidad de la Educación.

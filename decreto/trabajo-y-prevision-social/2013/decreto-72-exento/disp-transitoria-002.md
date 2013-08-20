@@ -1,0 +1,2 @@
+Artículo segundo.- La elección de los representantes de los afiliados en el Consejo Administrativo, se efectuará dentro del plazo de 30 días contados desde la fecha de publicación del presente reglamento y asumirán a contar del día 1° del mes siguiente a aquel en que se realice la votación.
+La Asociación de Funcionarios deberá designar al representante titular y suplente dentro del mismo plazo indicado en el inciso anterior, cuando corresponda, conforme al artículo 18 inciso 3° del Reglamento General.
