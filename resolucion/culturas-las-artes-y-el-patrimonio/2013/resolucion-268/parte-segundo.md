@@ -1,0 +1,1 @@
+Artículo segundo: Para los efectos de la presente resolución se entenderá por "fondos de cultura" el conjunto constituido por el Fondo para el Fomento de la Música Nacional, el Fondo Nacional de Desarrollo Cultural y las Artes, el Fondo de Fomento Audiovisual y el Fondo Nacional de Fomento del Libro y la Lectura.
