@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral" en grado de Comendador, al pintor chileno radicado en Finlandia, don Héctor Wistuba Lorca, en reconocimiento a su brillante trayectoria artística reconocida nacional e internacionalmente.
