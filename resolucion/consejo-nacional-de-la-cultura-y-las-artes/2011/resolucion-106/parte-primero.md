@@ -1,1 +1,0 @@
-Artículo primero: Deróganse el artículo cuarto de la resolución Nº196, de 22 de septiembre de 2008 , la resolución exenta Nº 692, de 17 de febrero de 2010 , el artículo primero de la resolución Nº 161, de 9 de octubre de 2007 ; y el artículo primero de la resolución exenta Nº 1.630, de 16 de abril de 2009 , todas del Consejo Nacional de la Cultura y las Artes.
