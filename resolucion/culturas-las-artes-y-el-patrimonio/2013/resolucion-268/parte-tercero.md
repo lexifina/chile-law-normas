@@ -1,0 +1,1 @@
+Artículo tercero: Deróganse el artículo primero de la resolución Nº 161, de 2007 ; el artículo cuarto de la resolución Nº 196, de 2008 ; la resolución exenta Nº 692, de 2010 ; el artículo primero de la resolución exenta Nº 1.630, de 2009 ; y la resolución Nº 106, de 2011 , todas de este Servicio.
