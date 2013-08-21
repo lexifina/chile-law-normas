@@ -1,0 +1,4 @@
+LLAMA A POSTULACIÓN NACIONAL AL CUARTO LLAMADO 2013 DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL DECRETO Nº 1, DE 2011, EN SUS CLASES REGULADAS POR EL TÍTULO I, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES; TÍTULO II, DEL SUBSIDIO HABITACIONAL PARA SECTORES MEDIOS. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO DIRECTO EN CADA TÍTULO Y TRAMO CUANDO CORRESPONDA Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 14 de agosto de 2013.- Hoy se resolvió lo que sigue:
+Núm. 5.868 exenta.- Visto: El DS Nº 1 (V. y U.), de 2011, que regula el Sistema Integrado de Subsidio Habitacional; la resolución exenta Nº 32, de fecha 4 de enero de 2013; la resolución exenta Nº 843, de fecha 6 de abril de 1995, publicada en el Diario Oficial del 19 de abril de 1995; la resolución exenta Nº 1.366, de fecha 12 de junio de 2001, publicada en el Diario Oficial del 28 junio de 2001, dicto la siguiente
+Resolución:
