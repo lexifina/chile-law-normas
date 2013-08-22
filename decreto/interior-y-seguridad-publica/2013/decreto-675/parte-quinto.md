@@ -1,0 +1,1 @@
+Artículo quinto: Ratifícanse todas las medidas que con ocasión de la referida catástrofe, cuyos efectos subsisten hasta la fecha, hubieran tomado las autoridades administrativas regionales, provinciales o comunales al margen de normas legales y reglamentarias vigentes y hubieran requerido norma de excepción.
