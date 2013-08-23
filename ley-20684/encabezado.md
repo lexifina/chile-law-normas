@@ -1,0 +1,4 @@
+LEY NÚM. 20.684
+ESTABLECE PLAZO PARA OTORGAMIENTO DEL FINIQUITO DEL CONTRATO DE TRABAJO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley iniciado en mociones refundidas, la primera, de los diputados señores René Alinco Bustos, Enrique Accorsi Opazo, Sergio Aguiló Melo, Pedro Araya Guerrero, Gabriel Ascencio Mansilla, Alfonso De Urresti Longton, Tucapel Jiménez Fuentes, Luis Lemus Aracena, Miodrag Marinovic Solo de Zaldívar y Fernando Meza Moncada; y, la segunda, de los diputados señores Germán Verdugo Soto, Joaquín Godoy Ibáñez, Gaspar Rivas Sánchez, Frank Sauerbaum Muñoz, Pedro Browne Urrejola, señora Marcela Sabat Fernández, y señores Germán Becker Alvear, René Manuel García García, Nicolás Monckeberg Díaz y José Manuel Edwards Silva,
+Proyecto de ley:
