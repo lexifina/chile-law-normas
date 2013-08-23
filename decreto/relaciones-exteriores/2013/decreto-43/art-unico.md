@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio de Seguridad Social, entre la República de Chile y la República del Paraguay, suscrito en Santiago el 7 de junio de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
