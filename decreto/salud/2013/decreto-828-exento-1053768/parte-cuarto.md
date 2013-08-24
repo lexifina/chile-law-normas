@@ -1,0 +1,1 @@
+Artículo cuarto: Instrúyase a las Secretarías Regionales Ministeriales de Salud a difundir la norma técnica aprobada por este acto administrativo a todos los establecimientos de salud privados; las mutuales; los establecimientos de las Fuerzas Armadas, de Orden y Seguridad; y Gendarmería de Chile, que se encuentren emplazados en el territorio de su competencia.
