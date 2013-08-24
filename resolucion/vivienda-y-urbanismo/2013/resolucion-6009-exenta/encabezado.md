@@ -1,0 +1,10 @@
+AUTORIZA A LLAMAR A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA SIN PROYECTO ASOCIADO PARA OPERACIONES DE CONSTRUCCIÓN EN SITIO PROPIO DE LA REGIÓN METROPOLITANA
+Santiago, 20 de agosto de 2013.- Hoy se resolvió lo que sigue:
+Núm. 6.009 exenta.- Visto:
+a) El DS Nº 49 (V. y U.), de 2011 , que reglamenta el Programa Fondo Solidario de Elección de Vivienda, en especial lo dispuesto en el artículo 17, inciso cuarto, relativo a la realización de llamados a concurso en condiciones especiales;
+b) La resolución exenta Nº 32 (V. y U.), de fecha 4 de enero de 2013, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2013 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) El oficio Nº 7.042, de fecha 12 de julio de 2013, del Director del Serviu de la Región Metropolitana, en el que solicita se autorice la realización de un llamado especial del Programa Fondo Solidario de Elección de Vivienda, bajo la alternativa de postulación colectiva sin proyecto asociado, en condiciones especiales, para la tipología de Construcción en Sitio Propio, para la Región Metropolitana, y
+Considerando:
+a) Que según lo señalado en oficio citado en el Visto c) de la presente resolución, existe en la Región Metropolitana un número importante de postulantes hábiles, para la modalidad construcción en sitio propio, que no han resultado seleccionados en sucesivos llamados a postulación que se han dispuesto en el marco del Programa Fondo Solidario de Elección de Vivienda, por diversas razones, quedando al margen de una solución habitacional.
+b) Que el Director del Serviu de la Región Metropolitana, en su oficio citado en el Visto c), solicita que se autorice a efectuar un llamado especial dirigido a grupos sin proyecto, en la modalidad construcción en sitio propio, dicto la siguiente
+Resolución:
