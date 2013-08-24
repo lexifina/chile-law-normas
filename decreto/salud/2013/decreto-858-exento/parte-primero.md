@@ -1,0 +1,2 @@
+Artículo primero.- Modifícase el decreto exento Nº 27, de fecha 18 de enero de 2012, del Ministerio de Salud , publicado en el Diario Oficial de 28 del mismo mes y año, mediante el cual se aprobó la Norma Técnica Nº 131, nominada "Norma que Define los Criterios Destinados a Establecer la Equivalencia Terapéutica en Productos Farmacéuticos en Chile", en la forma que a continuación se indica:
+1.- Incorpórese un "ANEXO I"; denominado "Estudios de bioequivalencia para establecer Equivalencia Terapéutica en formas farmacéuticas sólidas orales de liberación no convencional".
