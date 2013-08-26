@@ -1,0 +1,3 @@
+Artículo segundo: Los costos directos de publicación se calcularán en base a los valores fijados en el artículo siguiente, y deberán ser pagados por el requirente.
+Estos costos deberán ser pagados directamente en las Oficinas del Departamento Diario Oficial, ubicadas en calle Dr. Torres Boonen N° 511, Comuna de Providencia, o bien, mediante depósito efectuado en la cuenta corriente de la Subsecretaría del Interior o a través de pago electrónico, en el sitio web del Departamento Diario Oficial, al momento de solicitar la publicación.
+El Departamento Diario Oficial deberá, en cualquier caso, entregar al solicitante un comprobante que indicará la fecha de pago, el monto pagado y el código de cotización.
