@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a don Lorenzo Leocadio Constans Gorrí (Cédula Nacional de Identidad Nº 5.816.225-6) para que, en calidad de Comisionado General, organice y lleve adelante la participación de Chile en la Exposición Mundial 2015 (Expo Milán 2015), a realizarse en la República Italiana, ciudad de Milán, entre los días 1º de mayo y 31 de octubre del año 2015.
