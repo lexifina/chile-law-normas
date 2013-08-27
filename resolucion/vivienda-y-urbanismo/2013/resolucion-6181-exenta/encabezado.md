@@ -1,0 +1,13 @@
+LLAMA A POSTULACIÓN EXTRAORDINARIA EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, REGULADO POR EL DECRETO Nº 255, DE 2006, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN, EN LAS COMUNAS QUE INDICA, PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ATACAMA, COQUIMBO, METROPOLITANA, LOS RÍOS, AYSÉN Y DE MAGALLANES Y LA ANTÁRTICA CHILENA, Y FIJA LA CANTIDAD DE RECURSOS
+Santiago, 22 de agosto de 2013.- Hoy se resolvió lo que sigue:
+Núm. 6.181 exenta.- Visto:
+a) El DS Nº 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar;
+b) La resolución exenta Nº 32, de fecha 4 de enero de 2013, del Ministerio de Vivienda y Urbanismo, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2013 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006;
+c) La circular Nº 2, de fecha 17 de enero de 2013, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi Minvu y Directores Serviu, de todas las regiones, mediante la cual informa el Programa Habitacional del año 2013;
+d) La resolución exenta Nº 7.080 (V. y U.), de 2008, que determina la metodología para definir los puntajes de corte para calificar a los Programas Habitacionales que indica, entre ellos, el Programa de Protección del Patrimonio Familiar, y
+Considerando:
+a) Lo dispuesto en la letra d) del artículo 13 del DS Nº 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan llamados, podrán fijar las condiciones de postulación y todas aquellas operaciones o actos que incidan directamente en la aplicación práctica de dicho reglamento.
+b) El interés del Ministerio de Vivienda y Urbanismo, de brindar atención a aquellas familias que tienen la necesidad de mejorar sus actuales condiciones habitacionales, pero cuya realidad social y geográfica no les ha permitido acceder regularmente a los llamados a postulación realizados por esta Secretaría de Estado, para la obtención de los beneficios del Programa de Protección del Patrimonio Familiar.
+c) La necesidad de implementar un Programa de mejoramiento y mantención de viviendas que se adapte a las necesidades de familias que, entre otras cosas, habitan en comunas alejadas de los principales centros urbanos del país.
+d) Que dichas necesidades no pueden ser cubiertas mediante el cumplimiento de todos y cada uno de los requisitos establecidos en el DS Nº 255 (V. y U.), de 2006, que regula el Programa de Protección al Patrimonio Familiar, dicto la siguiente
+Resolución:
