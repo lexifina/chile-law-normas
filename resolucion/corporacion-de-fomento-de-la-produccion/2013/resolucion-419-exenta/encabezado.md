@@ -1,0 +1,9 @@
+EJECUTA ACUERDO ADOPTADO EN SESIÓN Nº 07-2013, DEL COMITÉ DE ASIGNACIÓN DE FONDOS - CAF, QUE DEJA SIN EFECTO RESOLUCIÓN (E) Nº 145, DE 2013, Y APRUEBA EL TEXTO REFUNDIDO DEL REGLAMENTO DEL "PROGRAMA DE APOYO A CENTROS CHILEATIENDE PYME"
+Santiago, 25 de abril de 2013.- Hoy se resolvió lo que sigue:
+Núm. 419 exenta.- Visto:
+1. La resolución (A) Nº 379, de 2011, modificada por las resoluciones (A) Nº 397, de 2012 y (A) Nº 4, de 2013, todas del Vicepresidente Ejecutivo de CORFO, que aprueba el Reglamento del Comité de Asignación de Fondos - CAF y Comités de Asignación Zonal de Fondos - CAZ.
+2. Las resoluciones (E) Nº 144 y Nº 145, ambas de 2013, del Gerente de Competitividad, que ponen en ejecución el Acuerdo del Comité de Asignación Fondos - CAF, adoptado en sesión Nº 02-2013, de 11 de febrero de 2013, que crea el "Programa de Apoyo a Centros Chile Emprende" y que aprueba su reglamento, respectivamente.
+3. El Acuerdo adoptado en la sesión Nº 07-2013, de fecha 24 de abril de 2013, del Comité de Asignación de Fondos - CAF, que aprobó modificar el nombre del instrumento "Programa de Apoyo a Centros Chile Emprende" por el de "Programa de Apoyo a Centros ChileAtiende PYME" y su normativa.
+4. Lo dispuesto en el artículo 3º de la ley Nº 19.880, en orden a que las decisiones de los órganos administrativos colegiados deben llevarse a efecto mediante la dictación de una resolución de la autoridad ejecutiva competente.
+5. Las facultades que me confiere la resolución (A) Nº 379, de 2011, modificada por las resoluciones (A) Nº 397, de 2012 y (A) Nº 4, de 2013, todas del Vicepresidente Ejecutivo de esta Corporación, que aprobó el Reglamento del Comité de Asignación de Fondos - CAF y de los Comités de Asignación Zonal de Fondos - CAZ, y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
