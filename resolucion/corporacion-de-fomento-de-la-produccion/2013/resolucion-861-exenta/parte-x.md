@@ -1,0 +1,6 @@
+1º Ejecútase el Acuerdo del Comité de Asignación de Fondos - CAF, adoptado en la Sesión Nº 14-2013, celebrada el 14 de agosto de 2013.
+2º Modifícase el Reglamento del "Programa de Apoyo a Centros ChileAtiende PYME", aprobado por resolución (E) Nº 419, de 2013 , del Gerente de Competitividad de CORFO, reemplazando:
+a) Todas las referencias en el contenidas al "Programa de Apoyo a Centros ChileAtiende PYME" por "Programa de Apoyo a Centros Chile Emprende".
+b) Las referencias a la denominación "ChileAtiende PYME" por "Chile Emprende".
+3º Los Agentes Operadores Intermediarios que a la fecha de total tramitación de la presente resolución, se hubieren adjudicado un proyecto en el ámbito del "Programa de Apoyo a los Centros ChileAtiende PYME", podrán manifestar su voluntad de usar la nueva denominación de "Programa de Apoyo a Centros Chile Emprende", mediante comunicación escrita dirigida a la Gerencia de Competitividad.
+4º La presente modificación se aplicará a todos los proyectos que a la fecha de total tramitación de la presente resolución no se encuentren formalizados, entendiendo por tal, que la resolución que pone en ejecución el acuerdo que lo aprueba y ordena transferir los recursos para su ejecución, no se encuentre totalmente tramitada.
