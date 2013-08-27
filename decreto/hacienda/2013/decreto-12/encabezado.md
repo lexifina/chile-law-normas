@@ -1,0 +1,4 @@
+FIJA MONTO MÁXIMO PARA OBRAS SIN INTERVENCIÓN DEL MINISTERIO DE OBRAS PÚBLICAS
+Núm. 12.- Santiago, 11 de enero de 2013.- Vistos: Lo dispuesto en la ley Nº 20.530, que crea el Ministerio de Desarrollo Social y modifica cuerpos legales que indica; el decreto ley Nº 1.605, de 1976; el decreto supremo Nº 223, de 1999, del Ministerio de Hacienda; y la resolución Nº 1.600, de 2008, de Contraloría General de la República.
+Considerando: Que el artículo 10 del decreto ley Nº 1.605, de 1976 , establece que por decreto supremo del Ministerio de Hacienda, el que deberá llevar también la firma del Ministro de Obras Públicas, podrá fijarse y modificarse, el monto máximo de las obras, ampliaciones, reparaciones e instalaciones de cualquiera naturaleza que podrán contratar los servicios públicos, directamente, sin intervención del Ministerio de Obras Públicas.
+Decreto:
