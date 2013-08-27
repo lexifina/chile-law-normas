@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 312, DE 2006, QUE REGLAMENTA PROGRAMA DE ESPACIOS PÚBLICOS
+Núm. 23.- Santiago, 14 de marzo de 2013.- Vistos: El DS Nº 312 (V. y U.), de 2006, que reglamenta el Programa de Espacios Públicos, la ley Nº 16.391 y en especial lo dispuesto en su artículo 2º Nos 1º, 3º y 5º, artículos 13 y 34 Nos 10 y 12 y el artículo 58; el DL Nº 1.305 de 1975; el DS Nº 355 (V. y U.), de 1976; el DS Nº 397 (V. y U.), de 1976; la Ley Nº 18.695, Orgánica Constitucional de Municipalidades; la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional, y las facultades que me confiere el número 6º del artículo 32 de la Constitución Política de la República de Chile.
+Considerando: Que es necesario implementar mejoras al Programa Concursable de Espacios Públicos, especialmente en lo relativo a la respuesta a la ciudadanía de los procesos de postulación y selección de proyectos.
+Decreto:
