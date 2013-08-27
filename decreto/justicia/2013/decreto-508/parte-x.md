@@ -1,0 +1,1 @@
+Exclúyase a don Jorge Alejandro Figueroa Fernández, RUN Nº 8.462.198-6, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº 1.090, de 2009, del Ministerio de Justicia .
