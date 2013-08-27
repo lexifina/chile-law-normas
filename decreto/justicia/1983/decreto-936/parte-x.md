@@ -1,3 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Corporación Educacional y Cultural Santiago Escuti Orrego", con domicilio en la provincia de Valparaíso, Quinta Región de Valparaíso.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada corporación, en los términos de que dan testimonio las escrituras públicas de fechas 14 de Agosto de 1981 y 26 de Mayo de 1983, otorgadas ante los Notarios Públicos del departamento de Quillota, don Eugenio Alberto Gaete González y don Moisés Corvalán Vera, respectivamente.
-3.- La entidad cuya personalidad Jurídica se concede por este decreto, deberá dar cumplimiento a las disposiciones del decreto ley N° 349, de 1974, y sus modificaciones.
