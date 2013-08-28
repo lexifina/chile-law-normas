@@ -1,0 +1,1 @@
+1. Nómbrase, a contar del 24 de julio de 2013, como Ministro de Estado, a don Juan Carlos Jobet Eluchans (RUT Nº 12.722.417-K), en el Ministerio del Trabajo y Previsión Social, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
