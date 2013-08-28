@@ -1,0 +1,8 @@
+REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA SUBSECRETARÍA DE TELECOMUNICACIONES
+Núm. 25.- Santiago, 25 de enero de 2013.- Visto: Lo dispuesto en el artículo 32 N°6 de la Constitución Política de la República; en el DFL N°1/19.653, de 2001, que Aprueba el texto refundido, coordinado y sistematizado de la Ley Orgánica Constitucional sobre Bases Generales de la Administración del Estado; en los artículos 32 y siguientes de la Ley N°18.834, sobre Estatuto Administrativo, según texto refundido, coordinado y sistematizado fijado por el DFL N° 29, de 2005, del Ministerio de Hacienda; en el decreto ley N° 1.762, de 1977, que crea la Subsecretaría de Telecomunicaciones; en el decreto N°1.825, de 1998, que aprueba el Reglamento General de Calificaciones para los Funcionarios de la Administración Pública ; en la resolución N°1.600, de 2008 de la Contraloría General de la República y en la resolución Nº908, de 2011 de la Contraloría General de la República.
+Considerando:
+a) La necesidad de evaluar el desempeño del personal afecto al Estatuto Administrativo que prestan servicios a la Subsecretaría de Telecomunicaciones, estableciendo un sistema que potencie el mejoramiento de la gestión individual, grupal e institucional.
+b) Las particularidades que revisten las funciones que realiza la Subsecretaría de Telecomunicaciones y, en consecuencia, sus funcionarios.
+c) La necesidad de que en la Institución exista un proceso formal de Planificación del Desempeño relacionado con los objetivos estratégicos y el plan anual Institucional de cada período;
+Decreto:
+1.- Apruébese el siguiente Reglamento Especial de Calificaciones para el Personal de la Subsecretaría de Telecomunicaciones:
