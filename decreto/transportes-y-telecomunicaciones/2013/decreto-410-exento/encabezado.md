@@ -1,0 +1,6 @@
+MODIFICA CONCESIÓN DE SERVICIO PÚBLICO DE TRANSMISIÓN DE DATOS FIJO Y/O MÓVIL A LA EMPRESA CLARO SERVICIOS EMPRESARIALES S.A.
+Santiago, 4 de julio de 2013.- Con esta fecha se ha decretado lo que sigue:
+Núm. 410 exento.- Vistos: El decreto ley Nº 1.762, de 1977, que creó la Subsecretaría de Telecomunicaciones, en adelante la Subsecretaría. La Ley Nº 18.168, General de Telecomunicaciones, en adelante la ley. La resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija Normas sobre Exención del Trámite de Toma de Razón. El decreto supremo Nº 103, de 2008, del Ministerio de Transportes y Telecomunicaciones. El decreto supremo Nº 178, de 2012, del Ministerio de Transportes y Telecomunicaciones , que otorgó la concesión, y sus modificaciones posteriores.
+Considerando:
+Lo solicitado por la interesada mediante ingreso Subtel Nº 25.479 de 08.03.2013. La solicitud de autorización provisoria de la modificación de la concesión indicada en la letra precedente, ingreso Subtel Nº 29.721 de 27.03.2013, por cuyo intermedio la interesada expuso los fundamentos de su petición, en torno a la gravedad y urgencia que justifican acceder a ella. Que no se presentaron oposiciones a la publicación en extracto de la solicitud de modificación de concesión.
+Decreto:
