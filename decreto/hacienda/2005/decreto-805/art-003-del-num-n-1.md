@@ -1,1 +1,0 @@
-Artículo 3º: La Junta Calificadora estará compuesta por los cinco funcionarios de más alto nivel jerárquico, con excepción del Jefe Superior, y por un representante del personal elegido por éste según el estamento a calificar.
