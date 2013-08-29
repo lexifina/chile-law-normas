@@ -1,0 +1,2 @@
+1.- Elimínase del numeral 11.5.4 del Capítulo III de la resolución Nº 1.300, de 2006 , del Director Nacional de Aduanas, la frase final "firmada por el propio Despachador o su Apoderado, cuando corresponda".
+2.- Elimínase del numeral 4.3 del Capítulo IV de la resolución Nº 1.300, de 2006, del Director Nacional de Aduanas, la frase final "El documento impreso deberá ser suscrito por el despachador".
