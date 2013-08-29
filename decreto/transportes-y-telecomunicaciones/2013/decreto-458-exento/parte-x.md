@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Concón, V Región, señal distintiva XQB-099, individualizada en la letra f) de los Vistos, cuyo titular era la Sociedad Radiodifusora Némesis y Compañía Limitada, RUT N° 77.310.820-K.
