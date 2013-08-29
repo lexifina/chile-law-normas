@@ -1,0 +1,1 @@
+Artículo 2º transitorio: El Reglamento Especial de Calificaciones de la Dirección Nacional del Servicio Civil que se aprueba por el presente decreto, entrará en vigencia para el período calificatorio que se inicie con posterioridad a su publicación.
