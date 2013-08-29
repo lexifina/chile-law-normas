@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de doña Joanna Davidovich Gleiser, como miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 5 de junio de 2013.
