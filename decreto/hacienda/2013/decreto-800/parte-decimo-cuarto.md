@@ -1,0 +1,1 @@
+Décimo cuarto.- Derógase a contar de la fecha de publicación del presente decreto en el Diario Oficial, el decreto supremo Nº 805, de 2005, del Ministerio de Hacienda , que estableció el Reglamento Especial de Calificaciones del personal de la Dirección Nacional del Servicio Civil.
