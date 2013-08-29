@@ -1,1 +1,0 @@
-Artículo 1º: Las calificaciones de los funcionarios de la Dirección Nacional del Servicio Civil se regirán por el presente reglamento y supletoriamente por las disposiciones del Reglamento General de Calificaciones de los funcionarios afectos a la ley 18.834, Estatuto Administrativo.
