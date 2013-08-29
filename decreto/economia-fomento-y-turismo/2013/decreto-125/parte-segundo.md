@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar de esta fecha, a don Cristóbal Undurraga Vergara, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
