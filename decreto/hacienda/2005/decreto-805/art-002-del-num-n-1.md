@@ -1,1 +1,0 @@
-Artículo 2º: Corresponderá a la institución diseñar y aprobar por resolución del Jefe del Servicio los modelos de hoja de vida, de calificaciones, de precalificaciones, de informe de desempeño del funcionario con su respectiva hoja de observaciones y otros instrumentos auxiliares del proceso de calificaciones.
