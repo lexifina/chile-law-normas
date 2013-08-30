@@ -1,0 +1,1 @@
+Desígnase a contar del día 18 de junio del año 2013 a don Fernando Elías Arab Verdugo, RUN 15.335.179-1, abogado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
