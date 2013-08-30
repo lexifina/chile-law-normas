@@ -1,0 +1,2 @@
+Modifícase la resolución (E) Nº 205, de 2013 , de Corfo, que ejecuta Acuerdo de Consejo Nº 2.757, de 2012, y aprueba el Reglamento Operativo del Programa Transitorio 1.000 Créditos de Corfo para la rebaja de la tasa de interés, reemplazando el punto 7.2 "Plazo para el pago de las cuotas morosas" por el siguiente párrafo nuevo:
+"Con el propósito de promover el acceso de los deudores al beneficio de rebaja de tasa, éstos tendrán plazo hasta el 25 de octubre de 2013, para pagar las cuotas morosas del crédito y así poder acceder al beneficio.".
