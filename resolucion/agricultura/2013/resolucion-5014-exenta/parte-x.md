@@ -1,0 +1,3 @@
+1. Reconózcase como área libre de la Mosca Sudamericana de las Cucurbitáceas, Anastrepha grandis (Macquart), a los municipios de Mossoró, Açu, Areia Branca, Baraúna, Serra do Mel, Grossos, Porto do Mangue, Tibau, Carnaubais, Ipanguaçu, Alto do Rodrigues, Alfonso Bezerra y Upanema en el Estado de Río Grande do Norte y a los municipios de Icapuí, Aracati, Itaiçaba, Jaguaruana, Russas, Quixeré y Limoeiro do Norte en el Estado de Ceará, Brasil.
+2. El reconocimiento de área libre será revisado por el Servicio Agrícola y Ganadero cuando considere pertinente.
+3. Derógase la resolución Nº 4.857, del 19 de agosto de 2013.
