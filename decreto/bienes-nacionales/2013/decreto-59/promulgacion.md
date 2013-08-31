@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacinales, tómese razón, comuníquese y publíquese en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Pérez Mackenna, Ministro de Bienes Nacionales.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Ud., Alfonso Domeyko Letelier, Subsecretario de Bienes Nacionales Subrogante.
