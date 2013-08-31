@@ -1,0 +1,2 @@
+Artículo 1º Transitorio.- El primer período calificatorio que se evalúe de acuerdo a las normas del presente decreto incluirá, por única vez, un informe de desempeño que abarcará el período comprendido entre el 1 de septiembre de 2013 al último día del mes de febrero de 2014. Dicho informe será parte con el informe de evaluación del primer período calificatorio que funcione desde que rija este decreto.
+El presente reglamento entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
