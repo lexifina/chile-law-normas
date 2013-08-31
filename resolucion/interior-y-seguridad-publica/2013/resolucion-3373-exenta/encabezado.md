@@ -1,0 +1,3 @@
+AUTORIZA A "FUNDACIÓN NIÑOS EN LA HUELLA (MENORES DE LA CALLE)", DE IQUIQUE, PARA REALIZAR COLECTA PÚBLICA
+Núm. 3.373 exenta.- Iquique, 20 de agosto de 2013.- Vistos: Lo solicitado por la "Fundación Niños en la Huella (Menores de la Calle)" de Iquique, mediante sus presentaciones de 24 de julio y 20 de agosto de 2013; en uso de las facultades que me conceden el decreto supremo 955, de 3 de junio de 1974, en relación con el decreto supremo 969, de 1975, ambos del Ministerio del Interior; el DFL 22, de 1959, Ley de Régimen Interior; la ley 19.175 y lo señalado en la resolución 1.600, de 2008, de la Contraloría General de la República,
+Resuelvo:
