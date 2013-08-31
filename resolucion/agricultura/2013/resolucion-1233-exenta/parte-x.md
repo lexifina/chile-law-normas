@@ -7,7 +7,7 @@ b. Venir en sus envases originales, sellados y etiquetados, y previo a su comerc
 c. En aquellos alimentos completos o suplementos secos (extruidos o pelletizados) y semi-húmedos que contengan ingredientes de origen animal, la certificación sanitaria deberá además declarar lo siguiente:
 i. Que, en el caso de contener harina de carne y
 hueso de origen rumiante, dicho ingrediente es
-originario de un país libre de Scrapie y que es
+originario de un pa�s libre de Scrapie y que es
 reconocido por la OIE como de riesgo
 Insignificante respecto a BSE, acorde a lo
 establecido en el Código Sanitario de los
@@ -97,3 +97,4 @@ protocolos correspondientes.
 f. Los alimentos completos o suplementos que no contienen ingredientes de origen animal, deberán cumplir con los niveles de micotoxinas según la normativa vigente. Además, los productos que contengan semillas, deberán cumplir con las exigencias sanitarias vigentes para especies agrícolas.
 3. Al arribo al país, los productos podrán ser sometidos a controles, los cuales serán de costo del usuario.
 4. Derógase la resolución Nº 53, de 1999 , que fija exigencias sanitarias para la internación de alimentos para mascotas.
+5. La presente resolución entrará en vigencia a contar del 31 de agosto de 2013.
