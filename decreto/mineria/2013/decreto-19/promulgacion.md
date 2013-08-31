@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHEÑIQUE, Presidente de la República.- Hernán de Solminihac Tampier, Ministro de Minería.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Felipe Larraín Bascuñán, Ministro de Hacienda.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Francisco Orrego Bauzá, Subsecretario de Minería.
