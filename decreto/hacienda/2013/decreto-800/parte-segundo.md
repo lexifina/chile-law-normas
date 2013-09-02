@@ -1,1 +1,0 @@
-Segundo.- Corresponderá a la institución diseñar y al Director aprobar mediante resolución los modelos de hoja de vida, hoja de informes de evaluación, hoja de precalificación, hoja de calificaciones y los instrumentos auxiliares del Sistema de Calificaciones.
