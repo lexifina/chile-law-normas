@@ -1,6 +1,0 @@
-APRUEBA REGLAMENTO ESPECIAL DE CALIFICACIONES DEL PERSONAL DE LA DIRECCIÓN NACIONAL DEL SERVICIO CIVIL
-Núm. 800.- Santiago, 19 de junio de 2013.- Vistos: Lo dispuesto en el artículo 47 del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en los artículos 32 al 52 del DFL Nº 29/2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el decreto Nº 1.825/1998, del Ministerio del Interior, que aprueba Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo y la facultad que me confiere el artículo 32 Nº 6, de la Constitución Política de Chile, decreto supremo Nº 805, de 2005, del Ministerio de Hacienda;
-Considerando:
-El documento de orientaciones denominado Gestión del Desempeño en Servicios Públicos de junio de 2012 que emitió la Dirección Nacional del Servicio Civil.
-Que, la Dirección Nacional del Servicio Civil necesita de un Reglamento Especial de Calificaciones del Personal orientado a organizar y objetivar el proceso de evaluación del desempeño de sus funcionarios.
-Decreto:

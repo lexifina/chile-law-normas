@@ -1,1 +1,0 @@
-Décimo tercero.- En todo lo no previsto por el presente Reglamento Especial, se aplicarán las normas del Reglamento General de Calificaciones del Personal afecto al Estatuto Administrativo de la ley Nº 18.834, aprobado por el decreto supremo Nº 1.825, de 1998, del Ministerio del Interior.
