@@ -40,7 +40,6 @@ Semillas cítrico:
 - CE Vd 4,552
 * Análisis Xiloporosis o Citrus 5,463
 * Cachexia Viroide - CC Vd
-i) Análisis de Organismos Vegetales 1,718
-Vivos Modificados de Propagación
+i) ELIMINADO
 4.- Las tarifas fijadas en el presente decreto para los análisis indicados en los Nºs. 2 y 3 no incluyen el Impuesto al Valor Agregado (IVA).
 5.- El presente decreto regirá a contar de su publicación en el Diario Oficial.
