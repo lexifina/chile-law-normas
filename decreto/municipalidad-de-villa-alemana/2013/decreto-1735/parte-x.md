@@ -1,0 +1,2 @@
+Ordénase a la Dirección de Administración y Finanzas la publicación en el Diario Oficial de la República, del decreto alcaldicio Nº1.563, de fecha 2 de agosto de 2013 , a objeto de dar cumplimiento con la notificación de dicho documento, conforme lo establece el artículo 48º de la Ley Nº19.880 , sobre Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado.
+Establécese que dicha publicación deberá efectuarse los días 2 ó 16 de septiembre de 2013, de conformidad a lo dispuesto en el artículo 48º de la ley Nº19.880.
