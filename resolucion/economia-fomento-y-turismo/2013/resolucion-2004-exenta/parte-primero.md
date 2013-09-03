@@ -1,0 +1,10 @@
+Artículo primero: Delégase en doña Lorena Rodríguez Espinace, abogada, funcionaria a contrata asimilado a grado 4º EUS del Estamento Profesional de la Subsecretaría de Economía y Empresas de Menor Tamaño, la facultad de firmar bajo la fórmula "Por orden del Subsecretario" los actos que a continuación se indican:
+a) Elaborar informes, certificados y medidas de fiscalización administrativa recaídos en materias propias del Registro Nacional de Martilleros;
+b) Elaborar resoluciones fundadas que acepten o rechacen la solicitud formulada por el interesado para inscribirse en el Registro Nacional de Martilleros, de conformidad a lo dispuesto en el artículo 8º de la ley Nº 18.118;
+c) Elaborar resoluciones que acepten o rechacen la solicitud formulada por martilleros personas jurídicas de que se inscriba a personas naturales en el Registro Nacional de Martilleros en la calidad de martilleros dependientes;
+d) Denunciar al Ministerio Público o a los Juzgados de Policía Local, según corresponda, las infracciones a la ley Nº 18.118, de que tome conocimiento;
+e) Enviar a las Cortes de Apelaciones, en el mes de diciembre de cada año, las nóminas de martilleros inscritos a dicha fecha, que tengan su domicilio en la respectiva jurisdicción, de conformidad a lo dispuesto en la letra e) del artículo 10 de la ley Nº 18.118;
+f) Cancelar la inscripción de los martilleros, en los casos señalados en la letra b) del artículo 10 de la ley Nº 18.118, y
+g) Anotar la cancelación de la inscripción de los martilleros cuando ésta fuere judicialmente declarada.
+Por razones de buen servicio, la señora Rodríguez Espinace asumirá dichas funciones a contar de esta fecha sin esperar la total tramitación de esta resolución.
+En caso de ausencia o impedimento de la señora Rodríguez Espinace, ejercerá dichas funciones doña Carolina Ornela Morales Placencia, funcionaria de esta Subsecretaría, grado 7º EUS del Estamento Profesional, y don José Alberto Vásquez Cabrera, funcionario de esta Subsecretaría, grado 8º EUS del Estamento Profesional, en ese orden.
