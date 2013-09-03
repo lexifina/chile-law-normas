@@ -1,0 +1,6 @@
+# Resolución 6247 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 6.850 EXENTA, EN LA FORMA MODIFICADA POR LA RESOLUCIÓN Nº 8.770 EXENTA, Y SUS MODIFICACIONES, AMBAS DE VIVIENDA Y URBANISMO, DE 2012 QUE LLAMA A CONCURSO PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL PARA OPERACIONES DE CONSTRUCCIÓN EN SITIO PROPIO EN ZONAS RURALES, EN EL MES DE SEPTIEMBRE DEL AÑO 2012, APROBANDO ESTA ÚLTIMA LA NÓMINA DE BENEFICIADOS CORRESPONDIENTE
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1053999&idVersion=2013-09-03>
+- Date: 2013-09-03 (LeyChile (BCN), versión «Única» vigente desde el 3 de septiembre de 2013 (2013-09-03); publicada en el Diario Oficial el 3 de septiembre de 2013, promulgada el 27 de agosto de 2013)
+- Text layer: html
+- Units: full text (no article headings found)
