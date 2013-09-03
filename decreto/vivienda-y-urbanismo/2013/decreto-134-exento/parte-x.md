@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2013 y siguientes, en la Región del Maule, para la adquisición de un terreno de una superficie aproximada de 1.200 metros cuadrados, rol de avalúo Nº 272-1, ubicado en 14 Oriente 051, comuna de Talca, de propiedad de la Sucesión Venegas Mejías, para la ejecución del proyecto "Habilitación Parque Estero Piduco, comuna de Talca", Código IDI Nº 30106392-0, dentro del contexto del Plan de Reconstrucción Estratégica Sustentable (PRES) de la Región del Maule.
+Superficie total aproximada inmuebles a expropiar: 1.200 metros cuadrados.
+2º. El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Talca, si lo hubiere.
