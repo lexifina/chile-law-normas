@@ -1,0 +1,5 @@
+1. Modifícase la resolución exenta Nº6.850 en la forma modificada por la resolución exenta Nº 8.770, ambas de Vivienda y Urbanismo, de 2012, en el sentido de reemplazar en la Tabla inserta en el Resuelvo 1., la fila correspondiente a "Región de la Araucanía" y "Total País", por las siguientes:
+2. Modifícase la resolución exenta Nº 8.770 (V. y U.), de 2012 , en el sentido de reemplazar en la Tabla inserta en el Resuelvo 3., la fila correspondiente a la "Región de la Araucanía", y "Total País" por la siguiente
+3. Reemplázase en el lugar que corresponde la nómina aprobada por resolución exenta Nº 8.770 (V. y U.), de 2012, las filas relativas a los siguientes beneficiarios:
+4. Establécese que las resoluciones exentas Nº 6.850 y Nº 8.770, ambas de Vivienda y Urbanismo, de 2012, se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
+5. El mayor monto de subsidio asignado mediante esta resolución, ascendente a un total de 1.224 Unidades de Fomento, se imputará a los recursos dispuestos para el Fondo Solidario de Elección de Vivienda, de la Región de la Araucanía, para el año 2013.
