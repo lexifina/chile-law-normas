@@ -1,3 +1,1 @@
-ARTÍCULO DÉCIMO PRIMERO. Subprograma sectorial de fiscalización ambiental de Normas de Emisión de la Subsecretaría de Transportes. Durante el año 2013, la Subsecretaría de Transportes ejecutará el siguiente Subprograma sectorial de fiscalización de Normas de Emisión:
-.
-Para efectos de verificar el cumplimiento del presente Subprograma, se ha considerado como indicador de desempeño el porcentaje de cumplimiento del subprograma, el que se expresa como la razón entre las actividades de fiscalización ambiental realizadas, respecto de las actividades de fiscalización ambiental subprogramadas para el año 2013.
+ARTÍCULO DÉCIMO PRIMERO. ELIMINADO.
