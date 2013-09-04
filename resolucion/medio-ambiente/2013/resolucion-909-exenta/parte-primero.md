@@ -1,0 +1,2 @@
+Artículo primero. Modifíquese la resolución exenta Nº 876, de 24 de diciembre de 2012 , de la Superintendencia del Medio Ambiente, que instruye y fija Programa de fiscalización ambiental de Normas de Calidad del año 2013, sustituyéndose la tabla incluida en el artículo tercero por la siguiente:
+Sin perjuicio de lo anterior, los presupuestos totales asignados en la tabla original se mantienen inalterados.
