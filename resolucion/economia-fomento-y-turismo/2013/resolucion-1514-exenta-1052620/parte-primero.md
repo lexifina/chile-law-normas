@@ -8,7 +8,7 @@ Las condiciones antes mencionadas deberán ser verificadas por el responsable de
 2º VIGILANCIA MÉDICO VETERINARIA:
 Los médicos veterinarios de las empresas que forman parte de la respectiva agrupación deberán emitir un informe quincenal, con el objeto de evaluar su condición sanitaria, lo que deberá quedar registrado en la bitácora del médico veterinario. Además, el referido informe deberá enviarse, en un plazo no mayor a 72 horas de realizada la visita, al mail infsanitarioacs@sernapesca.cl.
 3º COSECHA ANTICIPADA:
-Se deberá cumplir la planificación coordinada de cosecha, de la ACS, considerando número de peces por centro y mes, según lo indica la siguiente tabla:
+Se deberá cumplir la planificación coordinada de cosecha de la ACS 16 considerando número de peces por centro y mes, según lo indica la siguiente tabla:
 4º CONSIDERACIONES EN EL USO DE ACOPIO:
 Los centros en cosecha que tengan la condición de CAD para el PSEVC - Caligidosis deberán presentar un plan de reducción de cargas de caligus adultos, previa a la descarga en acopio.
 5º PROCEDIMIENTOS ADMINISTRATIVOS:
