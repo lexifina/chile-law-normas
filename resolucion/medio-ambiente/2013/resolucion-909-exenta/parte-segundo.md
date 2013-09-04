@@ -1,0 +1,18 @@
+Artículo segundo. Modifíquese la resolución exenta Nº 877, de 24 de diciembre de 2012 , de la Superintendencia del Medio Ambiente, que instruye y fija Programa y subprogramas sectoriales de fiscalización ambiental de Normas de Emisión del año 2013, de la siguiente forma:
+a) Sustitúyase la tabla incluida en el artículo cuarto por la siguiente:
+* De acuerdo al tenor del artículo 18 del decreto supremo Nº 4, de 1992, del Minsal, y del artículo 4° de la resolución 15.027/94 del Ministerio de Salud, este número es una estimación, pues se realizarán tantos exámenes de información como declaraciones de misiones ingresen.
+** Este número no es determinable, pues corresponde a las actividades generadas en base a denuncias.
+*** En virtud de lo expuesto en el artículo 5.2 del DS 90 de 2010 del Minsegpres, del artículo 13 del DS 46 de 2010 del Minsegpres y en el artículo 5 del DS 80 de 2010 del Minsegpres, este número es variable, pues se realizarán tantos exámenes de información como reportes sean ingresados a la Superintendencia del Medio Ambiente por los titulares de instalaciones sujetos al cumplimiento de las normas de emisión.
+**** En virtud de lo expuesto en el artículo 13 del decreto supremo Nº 45/2007, del Minsegpres, este número es variable, pues se realizarán tantos exámenes de información como informes técnicos de instalaciones afectas ingresen a la Superintendencia del Medio Ambiente.
+***** Este número no es determinable, y corresponde a los exámenes de información de los informes de ensayos de validación de CEMS en termoeléctricas.
+b) Sustitúyase la tabla incluida en el artículo octavo por la siguiente:
+* En virtud de lo expuesto en el artículo 5.2 del DS 90, de 2010, del Minsegpres, este número es variable, pues se realizarán tantos exámenes de información como reportes sean ingresados a la Superintendencia del Medio Ambiente por los titulares de instalaciones sujetos al cumplimiento de la norma de emisión.
+c) Sustitúyase la tabla incluida en el artículo noveno por la siguiente:
+* En virtud de lo expuesto en el artículo 13 del decreto supremo Nº 45/2007, del Minsegpres, este número es variable, pues se realizarán tantos exámenes de información como informes técnicos de instalaciones afectas ingresen a la Superintendencia del Medio Ambiente.
+d) Sustitúyase la tabla incluida en el artículo décimo por la siguiente:
+* En virtud de lo expuesto en el artículo 18 del decreto supremo Nº 4 de 1992, del Minsegpres, y en el artículo 4° de la resolución 15.027/94 del Ministerio de Salud, este número es variable, pues se realizarán tantos exámenes de información como declaraciones de emisiones ingresen a la Superintendencia del Medio Ambiente.
+** En virtud de lo expuesto en el artículo 13 del decreto supremo Nº 45 de 2007, del Minsegpres, este número es variable, pues se realizarán tantos exámenes de información como informes técnicos de instalaciones afectas ingresen a la Superintendencia del Medio Ambiente.
+e) Elimínese el artículo décimo primero.
+f) Sustitúyase la tabla incluida en el artículo décimo segundo por la siguiente:
+* En virtud de lo expuesto en el artículo 5.2 del DS 90 de 2010, del Minsegpres; del artículo 13 del DS 46 de 2010, del Minsegpres, y en el artículo 5 del DS 80 de 2010, del Minsegpres, este número es variable, pues se realizarán tantos exámenes de información como reportes sean ingresados a la Superintendencia del Medio Ambiente por los titulares de instalaciones sujetos al cumplimiento de las normas de emisión.
+Sin perjuicio de lo anterior, los presupuestos totales asignados en las tablas originales se mantienen inalterados.
