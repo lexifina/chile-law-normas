@@ -1,0 +1,5 @@
+1. Modifícase el artículo 2º, de la resolución exenta Nº 2.507, de 6 de agosto de 2010 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, en el sentido de reemplazar la letra a) por lo siguiente:
+a) Servicios desde y hacia las comunas o localidades ubicadas al sur de la ciudad de Quillota: Ruta F-62, Alberdi, Hermano de la Fuente, Av. Condell, 21 de Mayo, Simón Álamos, Merced, M. Rodríguez, 21 de Mayo, Av. Condell, Hermano de la Fuente, Alberdi, Ruta F-62, o bien, Ruta F-62, Alberdi, Av. Valparaíso, Pudeto, Av. Condell, 21 de Mayo, Simón Álamos, Merced, Serrano, Molinare, 18 de Septiembre, Carrera, La Concepción, Av. Valparaíso, Ruta F-62.
+2. Las demás condiciones se entienden vigentes en lo no modificado por la presente resolución.
+3. Carabineros de Chile, inspectores fiscales y municipales, serán los encargados de fiscalizar el fiel cumplimiento de la presente resolución.
+4. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
