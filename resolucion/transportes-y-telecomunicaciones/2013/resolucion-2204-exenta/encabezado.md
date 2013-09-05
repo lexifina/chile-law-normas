@@ -1,0 +1,7 @@
+MODIFICA RESOLUCIÓN Nº 2.507 EXENTA, DE 2010, EN EL SENTIDO QUE INDICA
+Núm. 2.204 exenta.- Valparaíso, 22 de agosto de 2013.- Visto: Lo dispuesto en los artículos Nº 53 y 57 del DS Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes; la resolución exenta Nº 2.507, de fecha 6 de agosto de 2010, que fija trazados a servicios de locomoción colectiva interurbana y rural al interior de la zona urbana de la comuna de Quillota, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso; el ordinario Nº 115/13, de fecha 24 de julio de 2013, de la Dirección de Tránsito de la I. Municipalidad de Quillota; el certificado del Mayor de Carabineros y Comisario de la Cuarta Comisaría de Quillota, de fecha 24 de julio de 2013; las demás normativa aplicable, y
+Considerando:
+1. Que mediante resolución exenta Nº 2.507, de 6 de agosto de 2010, citada en el Visto, se fijaron trazados a los servicios de locomoción colectiva interurbana y rural al interior de la zona urbana de la comuna de Quillota.
+2. Que la Dirección de Tránsito Municipal de Quillota, mediante el ordinario Nº 115/13 citado en el Visto, solicita la modificación de la letra a) del artículo 2º de la resolución exenta Nº 2.507/2013.
+3. Que de acuerdo a lo señalado por el Mayor de Carabineros y Comisario de la Cuarta Comisaría de Quillota, concuerda con la solicitud de la Dirección de Tránsito Municipal de Quillota.
+Resuelvo:
