@@ -2,8 +2,7 @@
 Acceso: Ruta 60CH - Rotonda la Palma - Ariztía - Av. Condell - Ahumada - Freire - Rotonda San Isidro - Ruta 60CH.
 Salida: Ruta 60CH - Rotonda San Isidro - Freire - Arauco - Av. Condell - Herboso - Vicuña Mackenna - Ariztía - Rotonda la Palma - Ruta 60CH.
 2º Fíjanse al interior de la zona urbana de la comuna de Quillota, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural que no utilizan terminal o recinto para iniciar y/o finalizar el servicio en la comuna de Quillota:
-a) Servicios desde y hacia las comunas o localidades ubicadas al sur de la ciudad de Quillota:
-Ruta 62CH - Alberdi - Freire - Arauco - Av. Condell - 21 de Mayo - Simón Álamos - Merced - M. Rodríguez - 21 de Mayo - Av. Condell - Ahumada - Freire - Alberdi - Ruta 62CH.
+a) Servicios desde y hacia las comunas o localidades ubicadas al sur de la ciudad de Quillota: Ruta F-62, Alberdi, Hermano de la Fuente, Av. Condell, 21 de Mayo, Simón Álamos, Merced, M. Rodríguez, 21 de Mayo, Av. Condell, Hermano de la Fuente, Alberdi, Ruta F-62, o bien, Ruta F-62, Alberdi, Av. Valparaíso, Pudeto, Av. Condell, 21 de Mayo, Simón Álamos, Merced, Serrano, Molinare, 18 de Septiembre, Carrera, La Concepción, Av. Valparaíso, Ruta F-62.
 b) Servicios desde y hacia las comunas o localidades ubicadas al norte de la ciudad de Quillota:
 Ruta 62CH - 21 de Mayo - Simón Álamos - Merced - Serrano - Molinare - 18 de Septiembre - Carrera - La Concepción - Germán Riesco - Los Copihues - Hermanos Carrera - José Miguel Carrera - Agustín Avezón - Av. Valparaíso - Las Industrias - Salvador Said - Alberdi - Freire - Arauco - Av. Condell - 21 de Mayo - Ruta 62CH; o bien, Ruta 62CH - 21 de Mayo - Simón Álamos - Merced - M. Rodríguez - 21 de Mayo - Av. Condell - Ahumada - Freire - Alberdi - Av. Valparaíso - Pudeto - Av. Condell - 21 de Mayo - Ruta 62CH.
 c) Servicios que utilizan la ciudad de Quillota como vía de paso de Norte a Sur:
