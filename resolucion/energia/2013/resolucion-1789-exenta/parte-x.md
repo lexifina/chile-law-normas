@@ -1,0 +1,2 @@
+1º Establécese como requisito alternativo para el personal de los Organismos de Certificación y Laboratorios de Ensayo de artefactos para combustión de leña y otros productos dendroenergéticos, en los puntos 1.2, letra a), 2.2 letra a), y 2.4, letra a) de la resolución exenta Nº 1.092 antes mencionada, contar con la especialidad Medioambiental.
+2º La presente resolución entrará en vigencia a contar de su publicación en el Diario Oficial.
