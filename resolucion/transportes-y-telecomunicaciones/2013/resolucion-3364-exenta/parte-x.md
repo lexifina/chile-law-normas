@@ -1,0 +1,1 @@
+Autorizar a las concesionarias de servicio público telefónico local individualizadas en el literal f) de los Vistos, a cobrar la tarifa de tramo local con portabilidad establecida en sus respectivos decretos tarifarios.
