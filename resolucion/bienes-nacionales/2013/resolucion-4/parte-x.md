@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 7 de enero de 2013, a don Juan Gabriel Fernández García-Huidobro (RUT 13.435.200-0), ingeniero comercial, en el cargo de Jefe División, grado 3º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en Santiago.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº 19.185, de 1992.
+4. El gasto que demande este nombramiento deberá imputarse a la partida 14, capítulo 01, programa 01 del Ministerio de Bienes Nacionales, subtítulo 21 "Gastos de Personal", ítem 01 "Personal de Planta", del presupuesto vigente para el año 2013.
