@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en extracto en el Diario Oficial por cuenta del interesado.- Claudio Silva González, Secretario Regional Ministerial de Transportes y Telecomunicaciones Región del Biobío.
