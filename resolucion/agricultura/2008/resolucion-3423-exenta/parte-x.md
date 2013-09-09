@@ -50,3 +50,4 @@ PP-TZ-003, estará determinada por la normativa de los programas oficiales del S
 23. Las infracciones a las normas del Programa Oficial de Trazabilidad Animal serán sancionadas de acuerdo a lo indicado en la ley N° 18.755, el DFL RRA N° 16 de 1963 y la ley N° 19.162 de 1992.
 24. Derógase la resolución exenta Nº 4.578 de 2012, de la Dirección Nacional del Servicio Agrícola y Ganadero.
 25. Todos los bovinos y bubalinos que se trasladen en el territorio nacional, deberán estar identificados con el Dispositivo de Identificación Individual Oficial (DIIO), el cual deberá estar previamente registrado en el sistema de información pecuaria del SAG, SIPECweb.
+26. Todos los bovinos y bubalinos nacidos a partir del 1 de septiembre del año 2013 deberán ser identificados con el Dispositivo de Identificación Individual Oficial (DIIO) con radiofrecuencia (RFID) antes de los 6 meses de vida o antes de su salida del establecimiento de origen (nacimiento).
