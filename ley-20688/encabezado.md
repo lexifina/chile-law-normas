@@ -1,0 +1,4 @@
+LEY NÚM. 20.688
+INCREMENTA LAS REMUNERACIONES VARIABLES QUE INDICA, PARA EL PERSONAL DE LA JUNTA NACIONAL DE JARDINES INFANTILES Y OTORGA BONOS QUE INDICA
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
