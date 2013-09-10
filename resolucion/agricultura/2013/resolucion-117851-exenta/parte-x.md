@@ -1,0 +1,2 @@
+Desígnase como receptor judicial para practicar permanentemente las actuaciones inherentes a ese cargo, en las causas que se tramitan ante los Juzgados de Policía Local de la Región de Coquimbo, en conformidad a las disposiciones del decreto ley Nº 2.974, de 1979, al funcionario:
+1. José Eugenio Sepúlveda Lara, cédula de identidad Nº 7.557.973-K, profesional, planta, Grado 6º EUR, con desempeño en la Región de Coquimbo.
