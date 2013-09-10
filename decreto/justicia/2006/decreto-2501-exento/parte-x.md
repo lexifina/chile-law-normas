@@ -1,2 +1,0 @@
-1.- Concédese personalidad jurídica a la entidad denominada "Corporación Social de Curicó", con domicilio en la provincia de Curicó, Séptima Región del Maule.
-2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonios las escrituras públicas de fechas 27 de mayo de 2005 y 27 de junio de 2006, ambas otorgadas ante el Notario Público de Curicó, don René León Manieu.
