@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.771, de 18 de marzo de 2013, que autorizó la creación de un instrumento de cobertura o subsidio contingente consistente en el otorgamiento de una cobertura complementaria de riesgo para la emisión de Certificados de Fianza emitidos por las Instituciones de Garantía Recíproca creadas al amparo de la ley Nº 20.179 .
