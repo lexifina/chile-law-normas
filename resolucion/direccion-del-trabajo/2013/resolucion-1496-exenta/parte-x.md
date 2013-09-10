@@ -1,0 +1,4 @@
+1. Déjase sin efecto la resolución exenta Nº 4, de 12.01.1990, que autorizó al Jefe del Departamento Administrativo para dictar resoluciones que ordenan eliminar documentación;
+2. Delégase a la Jefatura del Departamento de Administración y Finanzas la facultad para dictar resoluciones exentas que dispongan la eliminación y/o enajenación de documentos en desuso y material de desecho, respecto de las oficinas del Nivel Central;
+3. Delégase a los directores regionales del Trabajo la facultad para dictar resoluciones exentas que dispongan la eliminación y/o enajenación de documentos en desuso y material de desecho, respecto de las oficinas de su jurisdicción;
+4. Responderán directa y personalmente del debido uso de la facultad que se les confiere, la Jefatura del Departamento de Administración y Finanzas y los Directores Regionales del Trabajo o quienes los subroguen legalmente en el cargo.
