@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Corporación Social de Curicó", concedida por decreto Nº 2.501, de 31 de julio de 2006, del Ministerio de Justicia .
+2.- Pasen los bienes de la "Corporación Social de Curicó" a la "Cooperativa Agrícola Vitivinícola de Curicó Limitada", según lo dispuesto en el artículo 36 de los estatutos sociales.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
