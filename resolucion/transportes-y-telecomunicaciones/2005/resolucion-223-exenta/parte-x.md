@@ -1,4 +1,4 @@
-1º Establécese la medida de gestión de tránsito en las comunas de Concepción, Chiguayante y San Pedro de la Paz, denominada Vías Exclusivas para el Transporte Público, consistente en un conjunto de vías, cuyo uso estará destinado únicamente a la circulación de los vehículos de locomoción colectiva urbana y rural prestada mediante buses, de acuerdo a la siguiente tabla ordenadora:
+1. Establécese la medida de gestión de tránsito en las comunas de Concepción, Chiguayante y San Pedro de la Paz, denominada Vías Exclusivas para el Transporte Público, consistente en un conjunto de vías, cuyo uso estará destinado únicamente a la circulación de los buses de locomoción colectiva urbana y rural en las comunas de Concepción y Chiguayante, y en el caso de la comuna de San Pedro de la Paz su uso podrá destinarse, además de la circulación de los buses de locomoción colectiva urbana y rural, a la circulación de buses interurbanos. Lo anterior, de acuerdo a la siguiente tabla ordenadora:
 EJE VIAL PAICAVI
 Vía Desde Hasta Sentido Vía
 Exclusiva
