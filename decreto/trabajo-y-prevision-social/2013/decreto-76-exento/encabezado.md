@@ -1,0 +1,3 @@
+MODIFICA REGLAMENTO PARTICULAR DEL SERVICIO DE BIENESTAR DEL PERSONAL DE LA DIRECCIÓN DE PREVISIÓN DE CARABINEROS DE CHILE, APROBADO POR DECRETO Nº 42, DE 2004
+Núm. 76 exento.- Santiago, 8 de julio de 2013.- Vistos: Lo dispuesto en las leyes Nos 11.764, artículo 134, 16.395, artículo 24, y 17.538, artículo único; en el decreto supremo Nº 28, de 1994; en el decreto supremo Nº 4, de 2013, ambos del Ministerio del Trabajo y Previsión Social; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile,
+Decreto:
