@@ -1,0 +1,4 @@
+ESTABLECE ORDEN DE SUBROGANCIA DEL CARGO DE EXCLUSIVA CONFIANZA DE SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN DE LOS LAGOS
+Núm. 934 exento.- Santiago, 3 de septiembre de 2013.- Vistos: Estos antecedentes y lo dispuesto en los Arts. 79º al 81º del DFL Nº 29/2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834; la ley Nº 18.956/90 y sus modificaciones; decreto Nº 19/2011, del Ministerio Secretaría General de la República; resolución Nº 1.600, de 2008, Contraloría General de la República.
+Considerando: Que, mediante ordinario Nº 1.090, del 6 agosto 2013, de Secretaría Ministerial de Los lagos, solicita designar como subrogante del cargo de exclusiva confianza, a los funcionarios que se señalan y de acuerdo al orden que se indica a continuación.
+Decreto:
