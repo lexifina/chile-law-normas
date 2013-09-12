@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Molina, VII Región, señal distintiva XQK-051, individualizada en la letra f) de los Vistos, cuyo titular era el Ministerio Misionero Alfa y Omega, RUT Nº 73.962.000-7.
