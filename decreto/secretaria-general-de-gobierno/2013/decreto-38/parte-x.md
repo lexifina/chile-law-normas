@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de junio de 2013, la renuncia voluntaria presentada por doña Paulina Andrea Núñez Urrutia, RUT 15.501.118-1, Secretaria Regional Ministerial de Gobierno de la Región de Antofagasta, funcionaria de planta, grado 5 de la EUS.
