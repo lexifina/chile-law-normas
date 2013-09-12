@@ -1,0 +1,1 @@
+Artículo 1º.- Pónese término, a contar del 23 de agosto de 2013 y en todas las regiones y provincias afectadas, de la Alerta Sanitaria declarada a través del decreto supremo Nº 47, del Ministerio de Salud, de 30 de julio de 2013 .
