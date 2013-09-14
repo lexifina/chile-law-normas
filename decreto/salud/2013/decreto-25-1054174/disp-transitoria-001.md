@@ -1,0 +1,1 @@
+Artículo primero.- Para el primer año de aplicación, corresponderá percibir esta asignación al personal cuyo establecimiento alcance un puntaje de 50% o su equivalente como mínimo en el instrumento de evaluación al año 2013.
