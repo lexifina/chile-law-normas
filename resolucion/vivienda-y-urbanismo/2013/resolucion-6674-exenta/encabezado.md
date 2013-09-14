@@ -1,0 +1,4 @@
+LLAMA A POSTULACIÓN NACIONAL AL QUINTO LLAMADO 2013 DEL SISTEMA INTEGRADO DE SUBSIDIO HABITACIONAL REGULADO POR EL DECRETO Nº 1, DE 2011, EN SU CLASE REGULADA POR EL TÍTULO I, TRAMO 1, ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, SUBSIDIO HABITACIONAL PARA GRUPOS EMERGENTES. FIJA EL MONTO DE RECURSOS QUE SE DESTINARÁN PARA EL SUBSIDIO Y SU FORMA DE DISTRIBUCIÓN
+Santiago, 10 de septiembre de 2013.- Hoy se resolvió lo que sigue:
+Núm. 6.674 exenta.- Visto: El DS Nº 1 (V. y U.), de 2011, que regula el Sistema Integrado de Subsidio Habitacional; la resolución exenta Nº 3.723, de fecha 21 de junio de 2011, publicada en el Diario Oficial del 23 de junio de 2011; la resolución exenta Nº 8.917, de fecha 6 de noviembre de 2012, publicada en el Diario Oficial del 10 de noviembre de 2012; la resolución exenta Nº 32, de fecha 4 de enero de 2013, todas resoluciones de este Ministerio, dicto la siguiente
+Resolución:
