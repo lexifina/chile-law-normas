@@ -1,0 +1,1 @@
+Artículo 17º bis: La Academia contará con el sitio web denominado "Apuntes Internacionales" y la Revista Diplomacia, para lo cual el Coordinador del Centro de Publicaciones podrá contar con apoyo externo profesional y técnico.
