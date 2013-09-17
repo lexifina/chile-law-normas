@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CD-151, para la localidad de Loncoche, IX Región, por renuncia de su titular, la sociedad Ronald Lee Ray Mc Nally y Compañía Limitada, RUT Nº 77.136.950-2, de conformidad con lo dispuesto en el artículo 23º de la Ley.
