@@ -1,0 +1,1 @@
+Artículo primero: Modifíquese el cuadro de períodos de descanso sanitario, contenido en el artículo primero de la RE Nº 2.527 , citada en Vistos, en el siguiente sentido: Al cuerpo de agua río Bueno le corresponde el período de descanso comprendido entre el 5 de agosto y el 5 de septiembre de 2013.
