@@ -1,0 +1,1 @@
+Artículo primero: Modifícase la RE Nº 2.302 , citada en Vistos, sólo en cuanto a que se fija como descanso sanitario para la ACS 48B entre los meses de agosto y octubre de 2016 el primero y entre marzo y mayo de 2019 el segundo.
