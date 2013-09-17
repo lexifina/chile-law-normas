@@ -1,0 +1,4 @@
+1. Dar inicio al Décimo Proceso de Clasificación de Especies, de acuerdo a lo dispuesto en el artículo 22 del Reglamento para la Clasificación de Especies Silvestres, contenido en el decreto supremo Nº 29, de 2011, del Ministerio del Medio Ambiente .
+2. Las especies a incluir en dicho proceso serán las priorizadas por el Ministerio del Medio Ambiente en el siguiente listado de especies a clasificar en este décimo proceso:
+.
+Total de taxa incluidas = 111 taxa
