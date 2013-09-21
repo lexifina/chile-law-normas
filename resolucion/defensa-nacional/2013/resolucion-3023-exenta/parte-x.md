@@ -664,6 +664,8 @@ pago de servicios básicos (gas, agua,
 electricidad, teléfono, etc.) y gastos comunes.
 Jefe del Departamento de Contabilidad Centros de
 Salud.
+i) Aprobar la versión vigente de los procedimientos e instructivos del Sistema de Gestión de Calidad (SGC) de Capredena, bajo la Norma ISO 9001:2008:
+i) Al Jefe de la División de Planificación y Desarrollo.
 34. Sin perjuicio de lo indicado en cada uno de los números precedentes, regirán simultáneamente las siguientes disposiciones:
 a) Las resoluciones exentas que despachen los delegados, serán firmadas bajo la fórmula "Por orden del Sr. Vicepresidente Ejecutivo".
 b) No se entiende delegada ninguna atribución que incida en materias sometidas al trámite de toma de razón.
