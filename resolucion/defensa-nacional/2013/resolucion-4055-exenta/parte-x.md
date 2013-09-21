@@ -1,0 +1,5 @@
+1.- Compleméntase la resolución exenta Nº 3.023, de fecha 1 de julio de 2013, en la cual se delegaron facultades y atribuciones de la Vicepresidencia Ejecutiva, a distintos directivos y funcionarios de la Institución, en el sentido de facultar a la Jefa de la División de Planificación y Desarrollo a aprobar por acto administrativo la versión vigente de los procedimientos e instructivos del Sistema de Gestión de Calidad (SGC) de Capredena, bajo la Norma ISO 9001:2008.
+2.- Producto de la complementación que por este acto se realiza, modifícase la resolución exenta Nº3.023, de fecha 01/07/2013 , que aprueba delegación de facultades y atribuciones de la Vicepresidencia Ejecutiva, a distintos directivos y funcionarios de la Institución, en los siguientes términos:
+Agréguese) al Punto 33 que delega en los funcionarios que se especifican, determinadas atribuciones o facultades la siguiente letra i) continuación de la letra h):
+"i) Aprobar la versión vigente de los procedimientos e instructivos del Sistema de Gestión de Calidad (SGC) de Capredena, bajo la Norma ISO 9001:2008:
+i) Al Jefe de la División de Planificación y Desarrollo.".
