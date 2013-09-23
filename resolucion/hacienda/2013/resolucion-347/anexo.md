@@ -871,12 +871,12 @@ Modificación a Documento Aduanero
 Oficina de Informaciones, Reclamos y Sugerencias
 Las Solicitudes de Modificación a Documento Aduanero deberán ser presentadas ante esta unidad entre las 8:30 y 9:30 horas, en original y una copia, mediante una GEMI. El funcionario aduanero que recibe esta documentación deberá numerar cada GEMI en forma correlativa y entregar la copia al interesado como constancia de ingreso.
 Unidad Técnica
-Las solicitudes presentadas deberán ser traspasadas a la Unidad Técnica, cuyos fiscalizadores deberán revisar si procede aceptar la solicitud y verificar la exactitud de los datos consignados en ella. Si las solicitudes fueren rechazadas, se deberá dejar constancia de las causales de rechazo en la GEMI. Las solicitudes aceptadas deberán ser ingresadas al sistema computacional por el fiscalizador que analiza la solicitud.
+Las solicitudes presentadas deberán ser traspasadas a la Unidad Técnica, cuyos fiscalizadores deberán revisar si procede aceptar la solicitud y verificar la exactitud de los datos consignados en ella. Los fiscalizadores tendrán 10 días hábiles de plazo como máximo para resolver las solicitudes que procedan. Si las solicitudes fueren rechazadas, se deberá dejar constancia de las causales de rechazo en la GEMI. Las solicitudes aceptadas deberán ser ingresadas al sistema computacional por el fiscalizador que analiza la solicitud
 Resolución
 Una vez que las modificaciones introducidas por la solicitud sean validadas y aprobadas por el sistema, éstas deberán ser verificadas por el fiscalizador a cargo de la modificación, quien deberá dictar la resolución en la misma solicitud, ordenando la corrección del documento de pago en los términos solicitados. Posteriormente, se deberá señalar el número y fecha de la resolución otorgado por el sistema computacional en los ejemplares de la SMDA.
 Distribución de ejemplares
 Las Solicitudes de Modificación a Documento Aduanero presentadas, tanto aceptadas como rechazadas, deberán ser notificadas a los interesados mediante su inclusión en el estado diario correspondiente.
-La notificación de estos documentos se deberá realizar a más tardar a las 16:30 horas del mismo día de su presentación. No obstante lo anterior, la notificación en las Aduanas de Arica, Iquique, Antofagasta, Los Andes, Valparaíso, Metropolitana, San Antonio y Talcahuano podrá efectuarse hasta las 17:18 horas del día de su presentación.
+La notificación de estos documentos se deberá realizar a más tardar a las 16:30 horas del mismo día en que se resolvió la solicitud. No obstante lo anterior, la notificación en las Aduanas de Arica, Iquique, Antofagasta, Los Andes, Valparaíso, Metropolitana, San Antonio y Talcahuano podrá efectuarse hasta las 17:18 horas del día en que se resolvió la solicitud
 La entrega de estos documentos se deberá realizar junto con la primera copia de la misma GEMI presentada por el Despachador, previa consignación de la fecha, firma y número de carnet de Aduanas de la persona autorizada por el Despachador para su retiro. Estos datos deberán ser consignados en el recuadro "Notificación" del original y primera copia de la GEMI.
 Archivo de las Solicitudes
 Las Solicitudes de Modificación a Documento Aduanero deberán ser archivadas por la Aduana de acuerdo a su número de resolución. Estas solicitudes deberán ser archivadas junto con la primera copia de la GEMI con la que fueron presentadas.
@@ -2907,9 +2907,7 @@ de transacción obtenido de la web del Servicio
 de Tesorerías, en caso de pago electrónico y
 una copia de la DIN con las modificaciones
 introducidas a través de la SMDA.
-O En caso que la devolución esté af eResolución 3928, HACIENDA
-Nº 1 1.1
-D.O. 16.05.2013cta al
+O En caso que la devolución esté afecta al
 trámite de toma de razón por Contraloría,
 (devoluciones sobre 2.500 UTM), se deberán
 adjuntar los originales de los documentos de
@@ -2954,12 +2952,9 @@ Subdirección de Fiscalización de esta
 Dirección Nacional.
 --------------------------------------------------------
 7El interés bancario por mercancías acogidas a almacén particular, código de cuenta 270, no puede ser objeto de devolución por este concepto.
-2.7.2 Devoluciones en que la DIN tra mResolución 3928, HACIENDA
-Nº 1 1.2
-D.O. 16.05.2013itada
-bajo régimen general cambia
-parcialmente al régimen del Acuerdo
-que se invoca
+2.7.2 Devoluciones en que la DIN tramitada bajo
+régimen general cambia parcialmente al
+régimen del Acuerdo que se invoca
 a) El Despachador deberá:
 O Presentar ante la Aduana de tramitación de
 la declaración de importación, dentro del
