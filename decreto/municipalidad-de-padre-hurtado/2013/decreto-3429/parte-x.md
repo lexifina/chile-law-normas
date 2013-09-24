@@ -1,0 +1,3 @@
+1.- Postérguense por un plazo de tres meses, a contar de la fecha de publicación de este decreto en el Diario Oficial, y en un diario de mayor circulación, los permisos de subdivisión, loteos o urbanización predial y de construcciones, al polígono c-d-f-a-c graficado en "Plano Nº AU-02-2013", que forma parte integrante de este decreto.
+2.- Desígnese a la Unidad de Adquisiciones de la DAF para tramitar las publicaciones y cancelaciones imputadas a la cuenta presupuestaria Nº 22.07.001.001 Gestión Interna.
+3.- Anótese, comuníquese, publíquese el presente decreto en el Diario Oficial, en un diario de mayor circulación de la comuna y en la página web municipal; hecho, archívese.-
