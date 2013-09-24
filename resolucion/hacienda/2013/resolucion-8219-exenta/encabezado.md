@@ -1,0 +1,7 @@
+APRUEBA NORMAS DE LA OBTENCIÓN DE CLAVE DE ACCESO A LOS SISTEMAS COMPUTACIONALES DEL SERVICIO, PARA OPERADORES EXTERNOS
+Núm. 8.219 exenta.- Valparaíso, 5 de agosto de 2013.- Vistos: Lo dispuesto en el decreto Nº 83 de 03.06.2004, del Ministerio Secretaría General de la Presidencia , que aprueba la norma técnica para los órganos de la Administración del Estado, sobre seguridad y confidencialidad de los documentos electrónicos; la Norma Chilena NCH ISO 27001/2009, y lo dispuesto en la resolución exenta Nº 8.331, de 23.10.2012, que aprueba el texto de la Política General de Seguridad de la Información.
+Considerando:
+Que de acuerdo a la Política General de Seguridad de la Información, aprobada mediante resolución exenta Nº 8.331, de 23.10.2012, constituyen objetivos de la misma resguardar la Información del Servicio e implementar medidas de seguridad en base a esta política.
+Que el otorgamiento de claves de acceso a los sistemas de Aduanas, así como el buen uso de éstas que den los usuarios del Servicio Nacional de Aduanas, constituyen un asunto crítico en materia de seguridad de la información, por lo que se hace necesario su regulación, y
+Teniendo presente: Las normas citadas, las facultades que me confieren los numerales 1 y 8 del artículo 4º del decreto con fuerza de ley Nº 329, de 1979, Ley Orgánica del Servicio Nacional de Aduanas y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón, dicto la siguiente,
+Resolución:
