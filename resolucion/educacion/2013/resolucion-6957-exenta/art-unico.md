@@ -1,0 +1,1 @@
+Artículo único: Elimínase del Libro de Registro de Centros de Formación Técnica en que se encuentra inscrito el Centro de Formación Técnica Escuela de Negocios Farmacéuticos (en formación), con el Nº 400, de fecha 24 de enero de 2013, organizado por la Sociedad Escuela de Negocios Farmacéuticos S.A. - Enfa S.A., ubicado en la calle Bellavista Nº 0379, de la ciudad de Santiago.
