@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase a contar del 4 de julio de 2013, como Subsecretario de Turismo, a don Daniel Pardo López, cédula nacional de identidad Nº 14.639.189-3, quien por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
