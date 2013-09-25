@@ -1,0 +1,1 @@
+Artículo segundo: Dispónese que el vehículo indicado podrá ser conducido indistintamente por cualquier conductor autorizado por el Ministerio Secretaría General de Gobierno, debiendo éste ser guardado al término de la jornada diaria en el estacionamiento dispuesto en la resolución exenta Nº 272/908, del 20 de agosto de 2012, de esta Secretaría de Estado.
