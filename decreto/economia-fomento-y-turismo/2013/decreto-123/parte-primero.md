@@ -1,0 +1,1 @@
+Artículo primero: Desígnase a don Bernabé Rivas Quiroz como integrante del Consejo Directivo de la Comisión Nacional de Iniciativas Científicas para el Milenio, en reemplazo de don Jaime Baeza Hernández (Q.E.P.D.).
