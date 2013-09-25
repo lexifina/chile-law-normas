@@ -1,0 +1,1 @@
+Artículo segundo: Por razones de buen servicio, el nuevo miembro del Consejo Directivo de la Comisión Nacional de Iniciativas Científicas para el Milenio asumirá su cargo a contar de la fecha del presente decreto, sin esperar su total tramitación.
