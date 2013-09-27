@@ -1,0 +1,2 @@
+Artículo transitorio.- Las exigencias establecidas en los ARTÍCULOS 6º, 7º y 8º nuevos del presente decreto deberán cumplirse, una vez que el Servicio de Registro Civil e Identificación informe al Ministerio de Transportes y Telecomunicaciones que las placas patentes con las características actuales se encuentren agotadas.
+El presente decreto entrará en vigencia a contar de su fecha de publicación en el Diario Oficial.
