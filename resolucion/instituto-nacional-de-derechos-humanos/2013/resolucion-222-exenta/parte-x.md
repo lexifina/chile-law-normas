@@ -1,0 +1,3 @@
+1.- Téngase por efectuado al INDH el traspaso de los antecedentes de la Comisión Valech I y de la Comisión Valech II, identificados en el Acta de Transferencia, señalada en el Considerando 4º y en el Informe a que se hace referencia en el Considerando 6º, respectivamente, para su depósito y custodia por parte del INDH.
+2.- Manténganse materialmente los antecedentes indicados en las bodegas especialmente habilitadas en el Museo de la Memoria y los Derechos Humanos.
+3.- Notifíquese a todos/as los miembros del Instituto la presente resolución para conocimiento y publíquese en el Diario Oficial, para información de la comunidad.
