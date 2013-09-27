@@ -1,7 +1,0 @@
-MODIFICA DECRETO Nº 41, DE 1998, QUE FIJA DELIMITACION DE RECINTO PORTUARIO DEL PUERTO DE IQUIQUE
-Núm. 45.- Santiago, 9 de abril de 1999.- Vistos: El oficio Nº 27, de fecha 29 de marzo de 1999, de la Empresa Portuaria Iquique; la inscripción de fs. 217 vta. Nº 223, Registro de Propiedad del Conservador de Bienes Raíces de Iquique, correspondiente al año 1962.
-Considerando:
-1. Que, dada la necesidad de adecuar la delimitación del recinto portuario a las áreas consideradas en el plan maestro formulado por la Empresa Portuaria Iquique, el Directorio de la misma, mediante acuerdo número 01.16.99, adoptado en su Sesión Ordinaria de Directorio Nº 16, de fecha 28 de enero de 1999, ha propuesto al Presidente de la República una modificación de recinto portuario del Puerto de Iquique, establecido por decreto supremo del Ministerio de Transportes y Telecomunicaciones Nº 41, de 12 de marzo de 1998, a fin de que sea determinado mediante decreto supremo expedido por el Ministerio de Transportes y Telecomunicaciones.
-2. Que, para los efectos antedichos, se ha comprendido en la delimitación bienes inmuebles de propiedad de la Empresa Portuaria Iquique, del Fisco de Chile y las áreas marítimas correspondientes.
-Y, teniendo presente lo dispuesto en el inciso primero, del artículo 11 de la ley Nº 19.542 y lo establecido en el artículo 32 Nº 8 de la Constitución Política del Estado, dicto el siguiente:
-D e c r e t o:
