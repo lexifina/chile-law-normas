@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 53, DE 1984
+Núm. 117.- Santiago, 28 de junio de 2012. Visto: Lo dispuesto en el artículo 52 del DFL Nº 1, de 2007, de los Ministerios de Justicia y Transportes y Telecomunicaciones, publicado en el Diario Oficial del 29 de octubre de 2009, que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.290, de Tránsito; el artículo 32 Nº 6 de la Constitución Política de la República de Chile; la ley Nº 18.059, y en el decreto supremo Nº 53, de 1984, del Ministerio de Transportes y Telecomunicaciones.
+Considerando:
+1.- Que, de conformidad a lo dispuesto en el artículo 52º del DFL Nº 1 de 2007, de Transportes y Telecomunicaciones y Justicia, que fijó el texto refundido, coordinado y sistematizado de la Ley Nº 18.290, de Tránsito, el Ministerio de Transportes y Telecomunicaciones fijará las letras o números o las combinaciones de ambos que tendrá la placa patente única. Asimismo, determinará los colores, formas y dimensiones, condiciones de mantención y visibilidad y demás características y especificaciones técnicas de las placas patentes de los diferentes tipos de vehículos.
+2.- Que, se hace necesario introducir nuevas características a las ya definidas para las placas patentes, que permitan incorporar nuevas tecnologías o mejorar la existente, para disminuir el riesgo de falsificación o adulteración;
+Decreto:
