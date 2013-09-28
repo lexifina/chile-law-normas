@@ -1,0 +1,1 @@
+Artículo transitorio. La presente resolución que aprueba el Reglamento del Consejo de la Sociedad Civil del Servicio Nacional de Aduanas, a saber, el Consejo Aduanero Publico Privado, entrará en vigencia 30 días después de su publicación en el Diario Oficial.
