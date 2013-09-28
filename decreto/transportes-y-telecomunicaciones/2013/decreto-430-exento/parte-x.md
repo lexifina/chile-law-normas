@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Intermedio de Telecomunicaciones, otorgada a la empresa Stel Chile S.A., RUT Nº 96.966.130-6, con domicilio en Agustinas Nº1490, piso 10, comuna de Santiago, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar los plazos de inicio de obras, término de obras y de inicio de servicios autorizados por decreto exento Nº1.067, de 2012 , según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria; la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+4. La presente modificación debe entenderse sin perjuicio de la aplicación al caso de la normativa de Vivienda y Urbanismo correspondiente y vigente al momento del presente acto administrativo
