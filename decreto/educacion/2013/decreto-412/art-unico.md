@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Roberto Luis Fantuzzi Hernández, RUT Nº 4.336.860-5, como representante del Presidente de la República ante el Consejo Superior de la Universidad Tecnológica Metropolitana.
