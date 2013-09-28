@@ -1,8 +1,0 @@
-DEJA SIN EFECTO DECRETO Nº 149 EXENTO, DE 2008. ASIGNA Y AUTORIZA CIRCULACIÓN DE VEHÍCULO DEL INSTITUTO NACIONAL DE ESTADÍSTICAS
-Núm. 1.313 exento.- Santiago, 26 de noviembre de 2010.- Vistos: Lo dispuesto en los artículos 1º, 2º, 3º y 6º del decreto ley Nº 799, de 1974; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el oficio circular Nº 26, de 2003, de los Ministerios de Hacienda e Interior; en el oficio circular Nº 3, de 2010, del Ministerio de Hacienda; en la resolución Nº 1.600 de 2008, de Contraloría General de la República; y
-Considerando:
-Que el Director Nacional de Estadísticas, ha solicitado que se deje sin efecto el decreto exento Nº149, de 2008, del Ministerio de Economía, Fomento y Reconstrucción, el que se denomina actualmente Ministerio de Economía, Fomento y Turismo, mediante el cual se asignaba un vehículo de ese Instituto para el uso privativo de doña Mariana Schkolnik Chamudes, en su calidad de Directora Nacional del Instituto Nacional de Estadísticas.
-Que, lo antes solicitado se funda en que por medio del decreto supremo Nº 215, de fecha 9 de agosto de 2010, del Ministerio de Economía, Fomento y Turismo, fue aceptada la renuncia no voluntaria de doña Mariana Schkolnik Chamudes al cargo de Directora Nacional de Estadísticas, a contar del día 23 de agosto del presente año.
-Que, a contar del 15 de octubre del año en curso, fue nombrado como Director Nacional de Estadísticas don Francisco Javier Labbé Opazo, en calidad de transitorio y provisional, mediante el decreto supremo Nº 242, de fecha 14 de octubre de 2010, del Ministerio de Economía, Fomento y Turismo.
-Que, por lo tanto, se debe asignar un vehículo para uso exclusivo del Director Nacional de Estadísticas,
-Decreto:
