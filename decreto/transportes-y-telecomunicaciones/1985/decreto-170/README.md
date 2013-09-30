@@ -1,6 +1,6 @@
 # Decreto 170 de 1985, Ministerio de Transportes y Telecomunicaciones: REGLAMENTO PARA EL OTORGAMIENTO DE LICENCIAS DE CONDUCTOR
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10426&idVersion=2013-06-19>
-- Date: 2013-06-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de junio de 2013 (2013-06-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=10426&idVersion=2013-09-30>
+- Date: 2013-09-30 (LeyChile (BCN), versión «Intermedio» vigente desde el 30 de septiembre de 2013 (2013-09-30))
 - Text layer: html
-- Units: 19
+- Units: 20
