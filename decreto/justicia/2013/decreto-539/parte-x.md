@@ -1,0 +1,1 @@
+Exclúyase o don José Augusto Molina Rivera, RUN Nº 2.700.460-1, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº 739, de 1988, del Ministerio de Justicia. Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la admnistración de las quiebras que mantenga vigentes a la fecha.
