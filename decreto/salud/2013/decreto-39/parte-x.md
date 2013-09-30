@@ -1,0 +1,3 @@
+1. Modifícase el decreto supremo Nº 4, de 5 de febrero de 2013, de los Ministerios de Salud y Hacienda , que aprueba Garantías Explícitas en Salud del Régimen General de Garantías en Salud, sustituyendo la tabla contenida en su artículo 1º , Problema de Salud Nº 59 "Hipoacusia Neurosensorial Bilateral del Prematuro", letra c) "Protección Financiera", por la siguiente:
+2. Modifícase el decreto supremo Nº 4, de 5 de febrero de 2013, de los Ministerios de Salud y Hacienda, que aprueba Garantías Explicitas en Salud del Régimen General de Garantías en Salud, sustituyendo la tabla contenida en su artículo 1º, Problema de Salud Nº 63 "Artritis Idiopática Juvenil", letra c) "Protección Financiera", por la siguiente:
+.
