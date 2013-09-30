@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que el Consejero designado deberá cumplir con las normas de probidad administrativa, velando por ello el Departamento de Fomento de las Artes y las Industrias Creativas, en coordinación con la Secretaría del Fondo de Fomento Audiovisual.
