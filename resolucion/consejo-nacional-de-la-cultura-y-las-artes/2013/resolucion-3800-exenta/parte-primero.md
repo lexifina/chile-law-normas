@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación, en calidad de integrante del Consejo del Arte y la Industria Audiovisual y en conformidad a lo dispuesto en el artículo 5º letra f) de la ley 19.981, sobre Fomento Audiovisual, de don Rodrigo Ortúzar Lynch, cédula de identidad Nº 7.055.423-2, como representante de los directores de largometraje de ficción.

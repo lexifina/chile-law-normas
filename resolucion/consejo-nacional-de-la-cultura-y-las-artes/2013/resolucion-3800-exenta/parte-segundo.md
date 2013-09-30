@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente desempeñará sus funciones por el período de dos años, a contar de la fecha de total tramitación del presente acto administrativo, y no percibirá remuneración en el ejercicio de sus funciones.
