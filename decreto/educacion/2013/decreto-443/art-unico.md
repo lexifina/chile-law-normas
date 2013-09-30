@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 2 de julio de 2013, por el período legal de tres (3) años, la designación del arquitecto don Enrique Fernando Vial Briceño, RUT Nº 6.655.388-4, como representante del Colegio de Arquitectos de Chile A.G. ante el Consejo de Monumentos Nacionales.
