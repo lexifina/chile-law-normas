@@ -1,0 +1,1 @@
+Artículo primero.- El Gobierno Regional, dentro de los 90 días siguientes al inicio de la vigencia de este Reglamento, llamará a concurso público para la elección de los signos identificatorios mencionados en los artículos 6 y 7, sobre las bases que previamente aprobará el Gobierno Regional.
