@@ -1,0 +1,2 @@
+1.- Desígnanse por un período de dos años, a contar del 13 de agosto de 2013, a don Eric Parrado Herrera, don Arturo Cifuentes Ovalle y don Cristián Eyzaguirre Johnston para continuar integrando el Comité Financiero señalado en el artículo 13 de la ley Nº 20.128 y creado por el decreto supremo Nº 621, de 2007, del Ministerio de Hacienda .
+2.- Por razones de buen servicio, las personas mencionadas asumirán sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
