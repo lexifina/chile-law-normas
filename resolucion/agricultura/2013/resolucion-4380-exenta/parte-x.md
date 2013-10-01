@@ -8,8 +8,10 @@ b. Incorporar destrezas o habilidades.
 c. Cambiar conductas o hábitos.
 II. Sobre las instituciones u organismos de capacitación y los cursos:
 a. Las instituciones u organismos de capacitación
-deberán estar reconocidos por el Ministerio de
-Educación.
+deberán estar reconocidos oficialmente de acuerdo
+a la legislación vigente por el Ministerio de
+Educación, Ministerio del Trabajo u otro
+organismo competente en la materia.
 b. Deberán demostrar que cuentan con laboratorios o
 salas para realizar actividades teórico-
 prácticas. Si no cuentan con instalaciones de
