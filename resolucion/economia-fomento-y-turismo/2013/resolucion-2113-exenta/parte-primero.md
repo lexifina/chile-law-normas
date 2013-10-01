@@ -1,0 +1,1 @@
+Artículo primero: Modifícase la RE Nº 1.381 , citada en Vistos, sólo en cuanto a que se fija como descanso sanitario para la agrupación de concesiones 22 C el período comprendido entre los meses de febrero y marzo de 2014.
