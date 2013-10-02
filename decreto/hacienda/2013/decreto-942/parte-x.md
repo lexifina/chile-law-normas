@@ -1,0 +1,2 @@
+Nómbrase, a contar desde la fecha del presente decreto y por el período legal de tres años, a don Manuel Eugenio Brito Viñales, RUT Nº 5.045.709-5, en el cargo de Consejero de la H. Junta General de Aduanas, de libre elección del Presidente de la República.
+Por razones impostergables de buen servicio, el señor Brito Viñales asumirá sus funciones en la fecha señalada, sin esperar la total tramitación de este decreto.
