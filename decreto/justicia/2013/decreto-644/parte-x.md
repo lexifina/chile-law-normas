@@ -1,0 +1,2 @@
+1º.- Suprímase el establecimiento penitenciario denominado "Centro de Cumplimiento Penitenciario Cordillera", ubicado en calle José Arrieta Nº 9600, comuna de Peñalolén, provincia de Santiago, Región Metropolitana.
+2º.- Derógase el decreto supremo Nº 956, de 2004, del Ministerio de Justicia , que creó en la comuna de Peñalolén, provincia de Santiago, Región Metropolitana, un establecimiento penal denominado "Centro de Cumplimiento Penitenciario Cordillera".
