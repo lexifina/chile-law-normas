@@ -1,0 +1,5 @@
+MODIFICA RESOLUCIÓN Nº 4.914 EXENTA, DE 2013, QUE ESTABLECE ZONA PRIORITARIA DE INTERVENCIÓN Y SELECCIONA AL BARRIO GLORIAS NAVALES, DE LA COMUNA DE VIÑA DEL MAR, REGIÓN DE VALPARAÍSO, PARA EL DESARROLLO DEL PROGRAMA DE RECUPERACIÓN DE BARRIOS
+Santiago, 27 de septiembre de 2013.- Hoy se resolvió lo que sigue:
+Núm. 6.973 exenta.- Visto: Lo dispuesto en el decreto ley Nº 1.305, de 1975, que Reestructura y Regionaliza el Ministerio de Vivienda y Urbanismo; el decreto supremo Nº 14 (V. y U.), de 2007, que reglamenta el Programa de Recuperación de Barrios y, en especial, lo señalado en su artículo 5º; la resolución exenta Nº 4.119 (V. y U.), de 2008, y sus modificaciones, que aprueba el Manual de Procedimiento del Programa de Recuperación de Barrios; la resolución exenta Nº 4.914 (V. y U.), de 2013, y
+Considerando: Que se ha estimado necesario modificar la resolución exenta Nº 4.914 (V. y U.), de 2013, citada precedentemente, a fin de adecuarla a las actuales necesidades del Programa, dicto la siguiente
+Resolución:
