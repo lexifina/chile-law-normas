@@ -1,0 +1,33 @@
+APRUEBA MODIFICACIÓN AL PLAN REGULADOR COMUNAL DE MEJILLONES, ZONA URBANA CONSOLIDADA Y PORTUARIA
+Núm. 445 exento.- Mejillones, 12 de septiembre 2013.- Vistos:
+1. El acta de proclamación del Tribunal Electoral Regional de Antofagasta, de fecha 06.12.2012. Lo resuelto en la Sentencia de Escrutinios y Calificación de la Elección Municipal de Alcalde, efectuada en la comuna de Mejillones el día 28 de octubre de 2012, Rol Electoral Nº57 de 2012.
+2. El convenio de colaboración técnica con la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Antofagasta, de fecha 12.08.2009, para la elaboración del estudio básico "Modificación Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria".
+3. El Ord Nº 634/2011, de fecha 21.06.2011, del Seremi Minvu Región de Antofagasta, que remite al Jefe de la Unidad de Evaluación Ambiental Estratégica del Ministerio del Medio Ambiente, que solicita pronunciamiento sobre el Informe de Evaluación Ambiental Estratégica.
+4. El Ord Nº 112546/2011, de fecha 22.08.2011, del Subsecretario del Ministerio del Medio Ambiente, que remite al Seremi Minvu Región de Antofagasta las observaciones al Informe Ambiental del proyecto "Modificación Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria".
+5. El Ord Nº 423/2011, de fecha 22.11.2011, del Alcalde de Mejillones, dirigido al Secretario Regional del Ministerio del Medio Ambiente, mediante el cual remite respuestas a observaciones al Informe Ambiental.
+6. El Ord Nº 74/2012, de fecha 01.03.2012, del Alcalde de Mejillones, dirigido al Subsecretario del Ministerio del Medio Ambiente, que acoge las observaciones formuladas al Informe Ambiental.
+7. El Ord Nº 1.293/2012, de fecha 10.10.2012, del Seremi del Minvu II Región, mediante el cual envía al Alcalde consideraciones a la Evaluación Ambiental Estratégica acerca de modificaciones a la Propuesta de Proyecto del Estudio.
+8. El Ord Nº 173/2013, de fecha 12.02.2013, del Alcalde de Mejillones, dirigido al Subsecretario del Ministerio del Medio Ambientes, mediante el cual le informa sobre modificación al Informe Ambiental.
+9. El Ord Nº 131032/2013, de fecha 22.03.2013, del Subsecretario del Ministerio del Medio Ambiente, mediante el cual da respuesta al Ord Nº 173/2013.
+10. El Ord Nº 434/2013, de fecha 06.09.2013, del Alcalde de Mejillones, dirigido al Subsecretario del Ministerio del Medio Ambiente, que da cuenta sobre el término del proceso de aprobación de "Modificación Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria".
+11. El certificado emitido por el Secretario Municipal que acredita que en la Sesión Nº10 del Concejo Municipal de fecha 5 de febrero de 2013 se les informó del inicio del proceso de Aprobación del Proyecto.
+12. El certificado emitido por el Secretario Municipal que acredita que en la Sesión Especial del Consejo Comunal de la Sociedad Civil de fecha 15 de febrero se les informe del inicio del proceso.
+13. El certificado emitido por el Secretario Municipal que acredita la publicación de 2 avisos de prensa en el diario El Mercurio de Antofagasta los días 8 y 15 de febrero de 2013, mediante el cual se comunica el inicio del proceso.
+14. Comprobante emitido por Correos de Chile de fecha 13.02.2013, que acredita envío de correspondencia certificada a diferentes organizaciones territoriales y comunitarias.
+15. El certificado emitido por el Secretario Municipal que acredita la realización de 2 Audiencias Públicas para la exposición del Proyecto "Modificación Plan Regulador Comunal, Zona Consolidada y Portuaria, Mejillones", realizadas los días 18 de febrero y 19 de marzo de 2013.
+16. El certificado emitido por el Secretario Municipal para informar a la Secretaria Ministerial de Medio Ambiente que se cumplió con el proceso informativo a la comunidad realizando 2 Audiencias Públicas para la exposición del Proyecto "Modificación Plan Regulador Comunal, Zona Consolidada y Portuaria, Mejillones", y del Informe de Evaluación Estratégica Ambiental, realizadas los días 18 de febrero y 19 de marzo de 2013.
+17. Acta de recepción firmada por el Director de Obras Municipales y el Secretario Municipal que acredita el ingreso de cinco cartas u oficios de observaciones ciudadanas, conforme al plazo legal de 15 días.
+18. Certificado emitido por el Secretario Municipal que acredita la recepción de cinco cartas u oficios de observaciones ciudadanas, conforme al plazo legal de 15 días entre el 20 de marzo y 3 de abril del presente.
+19. Certificado emitido por el Secretario Municipal que acredita la realización de la Segunda Exposición al Consejo Comunal de la Sociedad Civil, realizada con fecha 06.05.2013.
+20. Certificado emitido por el Secretario Municipal (S) que acredita la aprobación de proyecto "Modificación Plan Regulador Comunal, Zona Consolidada y Portuaria, Mejillones", por el Concejo Municipal en Sesión Nº 21/2013, de fecha 13.05.2013
+21. Acta de acuerdo del Concejo Municipal de Sesión Nº 21/2013, de fecha 13.05.2013, mediante el cual se pronuncia sobre respuestas a observaciones ciudadanas.
+22. Acta de acuerdo aprobación del proyecto "Modificación Plan Regulador Comunal, Zona Consolidada y Portuaria, Mejillones" de Sesión Nº 21/2013, de fecha 13.05.2013, aprobado por unanimidad de los concejales presentes.
+23. Certificado de fecha 24.05.2013 emitido por el Secretario Municipal que acredita el envío por carta certificada el día 17.05.2005 de las respuestas a las observaciones ciudadanas.
+24. El Ord Nº 121/2013, de fecha 02.08.2013, del Director de Obras Municipales que remite Informe Técnico sobre el cumplimiento de lo señalado en el artículo 2.1.12 de la OGUC.
+25. El Ord. Nº 396/2013 del Alcalde de Mejillones, mediante el cual remite al Seremi Minvu antecedentes del proyecto "Modificación Plan Regulador Comunal, Zona Consolidada y Portuaria, Mejillones", para que emita informe favorable conforme al artículo 2.1.11 de la OGUC,
+26. El Ord. Nº 1.108/2013 del Seremi Minvu, mediante el cual remite el informe final del expediente de la "Modificación Plan Regulador Comunal, Zona Consolidada y Portuaria, Mejillones", conforme al procedimiento de aprobación establecido en el artículo 2.1.11. de la OGUC.
+Considerando:
+1. El proyecto "Modificación Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria".
+2. El informe del Jefe de la División de Desarrollo Urbano del Minvu II Región, de fecha 10.09.2013.
+3. Las facultades legales que me confiere el DFL Nº 1, de fecha 9 mayo de 2006, del Ministerio del Interior, que fijó el texto refundido, coordinado, sistematizado y actualizado de la Ley Nº 18.695, dicto el siguiente:
+Decreto:
