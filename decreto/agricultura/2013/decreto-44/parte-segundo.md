@@ -1,0 +1,1 @@
+Artículo segundo: Las modificaciones que se realicen en el Reglamento Especial para el personal del Instituto de Desarrollo Agropecuario, que se aprueben por el presente decreto, entrarán en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
