@@ -1,0 +1,7 @@
+I.- Modifícase la resolución Nº 1.380 de 30.04.1981 en los siguientes términos:
+1.- Sustitúyase el numeral 2 por el siguiente:
+Los Directores Regionales y Administradores podrán conceder el régimen de Almacén Particular de Tramitación Simplificada por el plazo establecido en el artículo 109º de la Ordenanza de Aduanas, para las mercancías consignadas a personas con derecho a franquicias del Capítulo 0 del Arancel Aduanero; artículo 35º de la ley 13.039 y sus modificaciones; por el artículo 6 de la ley 17.238 y ley Nº 20.422 de 2010 (Discapacitados), o en conformidad al decreto Nº 403 del Ministerio de Relaciones Exteriores, de 1968 y sus modificaciones, y conceder prórrogas por el período necesario para el otorgamiento de la franquicia invocada.
+1. Agrégase al numeral 7 como documento de base la siguiente letra:
+Letra f) Tratándose de la internación de un vehículo acogido a la partida 0033 de la Sección 0 del Arancel Aduanero, se deberá exigir una Póliza de Seguro o Boleta Bancaria. No obstante lo anterior, los Directores Regionales y Administradores podrán calificar la exigencia de otro tipo de caución para las otras mercancías acogidas a alguna franquicia aduanera.
+II.- Finalmente, se derogan todas las instrucciones impartidas sobre esta materia que se contrapongan a estas instrucciones.
+III.- Estas instrucciones comenzarán a regir a contar de la fecha de publicación en el Diario Oficial.
