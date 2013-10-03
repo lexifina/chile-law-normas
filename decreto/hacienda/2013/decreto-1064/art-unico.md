@@ -1,0 +1,2 @@
+Artículo único.- Exímese a la Fundación Villa de Ancianos Padre Alberto Hurtado, Rol Único Tributario Nº 65.878.800-0, de la obligación de pagar el impuesto de primera categoría de la Ley sobre Impuesto a la Renta , de acuerdo a lo prescrito en el Nº 4º, del artículo 40 , de la referida ley.
+El Servicio de Impuestos Internos deberá verificar periódicamente si se mantienen las circunstancias que justifican la exención concedida.
