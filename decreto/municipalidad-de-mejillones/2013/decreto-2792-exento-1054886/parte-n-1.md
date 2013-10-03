@@ -1,0 +1,1 @@
+1. Apruébese la modificación del Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria, el cual está integrado por los siguientes documentos: Memoria Explicativa, Ordenanza, Estudios de Factibilidad y Planimetría Correspondiente.
