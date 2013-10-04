@@ -1,0 +1,1 @@
+4. Posterior a la publicación, los interesados podrán obtener la documentación del expediente, la que se encontrará archivada en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo y en la Asesoría Urbana de este Municipio.
