@@ -1,0 +1,1 @@
+3. Publíquese el presente decreto en el Diario Oficial, junto al Texto Aprobatorio de la Modificación Nº 28, aprobada por el decreto del punto 23 de los vistos, en conformidad a lo dispuesto en el artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones.
