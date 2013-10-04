@@ -1,0 +1,1 @@
+Tercero: Las embarcaciones utilizadas por los usuarios en la extracción del recurso licitado deberán ser previamente inscritas en el Servicio Nacional de Pesca y Acuicultura, en adelante "el Servicio", por los adjudicatarios de la cuota, previa presentación del Permiso Extraordinario de Pesca, en adelante "PEP".

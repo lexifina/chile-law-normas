@@ -1,0 +1,1 @@
+Octavo: La cuota del recurso bacalao de profundidad no autoriza la extracción de fauna acompañante. Por lo anterior, los armadores que desembarquen otros recursos hidrobiológicos, sin contar con inscripción vigente respecto de los mismos en el RPA regional, serán infraccionados por capturar un recurso no autorizado, en conformidad a la normativa pesquera vigente.
