@@ -1,0 +1,3 @@
+Séptimo: Aquellos usuarios que tengan PEP no podrán realizar operaciones extractivas en el área al norte del paralelo 47º LS y en el área al sur del mismo paralelo, en una misma marea, sin que previamente hayan sido autorizados por el Servicio y certificadas sus capturas.
+Las capturas obtenidas por los armadores en el área de pesca al norte del paralelo 47º LS se imputarán a la fracción de cuota establecida en el área o zona de operación efectiva.
+Cuando la embarcación de un usuario se desee trasladar de una zona de pesca a otra, deberá previamente coordinar con la oficina del Servicio más cercana, comunicando por escrito las capturas a bordo y recalar a un puerto de su conveniencia, donde el Servicio tenga oficina, con el propósito de acreditar las capturas a bordo.
