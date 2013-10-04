@@ -1,0 +1,1 @@
+Décimo: La infracción a lo dispuesto en la presente resolución será sancionada en conformidad con el procedimiento y las penas contempladas en la Ley General de Pesca y Acuicultura, y sus modificaciones.

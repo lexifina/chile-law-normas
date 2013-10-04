@@ -1,0 +1,2 @@
+Segundo: Los armadores podrán acceder a la cuota global establecida cada año para el recurso, la cual podrá ser extraída en el área ubicada al norte del paralelo 47º LS.
+Los usuarios que se adjudiquen una fracción de la cuota licitada en el proceso de subasta anual podrán acceder a la cuota subastada sólo para ser extraída al sur del paralelo 47º, pudiendo operar al norte de dicho paralelo en la medida que estén inscritos como armadores en el RPA y den cumplimiento al numeral séptimo de esta resolución.
