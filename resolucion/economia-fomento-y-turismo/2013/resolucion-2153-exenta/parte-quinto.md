@@ -1,0 +1,1 @@
+Quinto: Aquellos armadores y usuarios que deseen exportar el recurso o sus productos derivados, además de emitir la señal de VMS directamente al Centro de Monitoreo del Administrador del Sistema, deberán enviar la misma señal directamente a la Secretaría de la Convención para la Conservación de los Recursos Vivos Marinos Antárticos (CCRVMA).
