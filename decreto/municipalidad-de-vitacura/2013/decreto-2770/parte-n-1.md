@@ -1,0 +1,1 @@
+1. Promúlgase la Modificación Nº 28, al Plan Regulador Comunal de Vitacura denominada "Norma de Edificación Área R-5, Sector Lo Curro", que comprende la modificación del artículo Nº 35 numeral 1, letra h) de la ordenanza local y del Plano de Edificación (lámina 1) del Plan Regulador Comunal de Vitacura.
