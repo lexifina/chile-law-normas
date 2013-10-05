@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Organización No Gubernamental de Desarrollo Hatch", la cual puede usar indistintamente el nombre de "O.N.G. Hatch", concedida por decreto supremo Nº 764, de 21 de agosto de 2000 , de este Ministerio.
+2.- Pasen los bienes al "Cuerpo de Bomberos de Santiago", de acuerdo a lo dispuesto en el artículo cuadragésimo sexto de sus estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
