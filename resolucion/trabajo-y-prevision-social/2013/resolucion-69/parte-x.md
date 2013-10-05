@@ -1,0 +1,1 @@
+Autorízase el inicio de las operaciones de la Sociedad Administradora de Fondos de Cesantía de Chile II S.A., en conformidad a lo dispuesto en la ley Nº 19.728, lo que deberá ocurrir el primer lunes siguiente a la publicación de la presente resolución en el Diario Oficial.
