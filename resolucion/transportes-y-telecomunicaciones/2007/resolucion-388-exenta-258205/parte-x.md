@@ -66,11 +66,9 @@ AV. IRARRÁZAVAL Av. Ossa Av. General Sólo calzada
 Bustamante norte de
 O-P
 i) SAN MARTÍN
-Vía Desde Hasta Sentido Vía
+Vía Desde Hasta Sentido Pista
 Exclusiva
-San Martín Balmaceda Av. Libertador Habitual N-S
-Bernardo O'Higgins
-(Alameda)
+San Martín Balmaceda Catedral Habitual N-S
 2.- Los vehículos que podrán circular por estas
 vías exclusivas serán los siguientes:
 a) Buses de servicios de transporte público urbano
