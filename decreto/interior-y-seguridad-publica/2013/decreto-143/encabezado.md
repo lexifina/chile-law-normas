@@ -1,0 +1,7 @@
+OTORGA AUTORIZACIÓN ESTABLECIDA POR EL ARTÍCULO 7º DEL DECRETO LEY 1.939, DE 1977, MODIFICADO POR LA LEY 19.256
+Núm. 143.- Santiago, 4 de febrero de 2013.- Visto:
+Lo informado por la Dirección Nacional de Fronteras y Límites del Estado en sus Oficios Reservados RR.EE. (Difrol) Nos F-09, de 22 de marzo, y F-38, de 28 de agosto, ambos de 2012;
+Lo informado por el Estado Mayor Conjunto de la Defensa Nacional en su Oficio Res. EMCO DOPE 6800/7480 de 21 de agosto de 2012;
+Lo dispuesto por el artículo 32 Nº 6 de la Constitución Política de la República de Chile; en el artículo 7º del decreto ley Nº 1.939, de 1977, modificado por la ley 19.256, que regula la adquisición de derechos sobre inmuebles situados en zonas fronterizas; en el Reglamento para la aplicación de dicho artículo contenido en el decreto supremo Nº 232, de 1994, del Ministerio de Relaciones Exteriores, modificado por el decreto supremo Nº 1.583, de 1994, del mismo Ministerio; en el DFL Nº 4, de 1967, de Relaciones Exteriores, y
+La solicitud de fecha 7 de diciembre de 2011, planteada a S.E. el Presidente de la República, por la ciudadana argentina doña María Cristina Tapia, docente, soltera, Documento Nacional de Identidad Argentino Nº 5.723.131 y RUT Nº 48.124.318-1, mediante la cual solicita autorización para adquirir, mediante compra, el dominio de un terreno ubicado en Sector Caren, comuna de Curarrehue, IX Región de la Araucanía, que se individualizara, y considerando que la operación referida es plenamente compatible con el interés nacional y desarrollo turístico de la región,
+Decreto:
