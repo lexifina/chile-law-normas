@@ -1,0 +1,3 @@
+Modifícase la Concesión de Servicio Público de Transmisión de Datos, señalada en la letra e) de los Vistos, otorgada a la empresa Pronto Comunicaciones Ltda., RUT Nº 76.826.870-3, en el sentido que su nuevo titular es la empresa Axesat Chile S.A., RUT Nº 76.218.919-4, ambas con domicilio en Av. Apoquindo Nº 4700, piso 11, comuna de Las Condes, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
