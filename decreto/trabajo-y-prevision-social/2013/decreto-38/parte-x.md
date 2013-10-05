@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 1 de mayo de 2013, la renuncia voluntaria presentada por don Marcos Gómez Barrera, cédula de identidad Nº 9.854.708-8, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la I Región, grado 4º de la EUS de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Marcos Gómez Barrera no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
