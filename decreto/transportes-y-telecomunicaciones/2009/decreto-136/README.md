@@ -1,6 +1,6 @@
 # Decreto 136 de 2009, Ministerio de Transportes y Telecomunicaciones: DEFINE NORMA TÉCNICA OFICIAL QUE SE UTILIZARÁ EN LA REPÚBLICA DE CHILE PARA LAS TRANSMISIONES EN TECNOLOGÍA DIGITAL DEL SERVICIO DE RADIODIFUSIÓN TELEVISIVA DE LIBRE RECEPCIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1006991&idVersion=2012-10-04>
-- Date: 2012-10-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de octubre de 2012 (2012-10-04))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1006991&idVersion=2013-10-05>
+- Date: 2013-10-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de octubre de 2013 (2013-10-05))
 - Text layer: html
 - Units: full text (no article headings found)
