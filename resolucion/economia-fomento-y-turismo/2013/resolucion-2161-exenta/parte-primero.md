@@ -1,0 +1,1 @@
+Artículo primero: Modifíquese el cuadro de períodos de descanso sanitario contenido en la RE Nº 3.128, citada en Vistos, en el siguiente sentido: Al cuerpo de agua lago Chapo le corresponde el período de descanso comprendido entre el 1 de octubre y el 31 de octubre de 2013.
