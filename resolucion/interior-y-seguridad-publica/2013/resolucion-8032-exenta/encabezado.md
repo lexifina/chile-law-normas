@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 1.018, DE 2013
+Núm. 8.032 exenta.- Santiago, 16 de septiembre de 2013.- Vistos y considerando: Lo establecido en los artículos 111 y siguientes de la Constitución Política de la República; en la ley Nº 18.834, sobre Estatuto Administrativo; en la Ley Nº 19.175, Orgánica Constitucional sobre Gobierno y Administración Regional; en el artículo 1º, inciso segundo, del DFL Nº 22, de 1959, del Ministerio de Hacienda; en la ley Nº 20.502, que crea el Ministerio del Interior y Seguridad Pública; en el artículo 41, de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Resuelvo:
