@@ -1,0 +1,1 @@
+Desígnase, entre los días 12 y 16 de julio de 2013, como Ministro Secretario General de Gobierno Subrogante, a don Cristián Larroulet Vignau, actual Ministro Secretario General de la Presidencia, quien por razones de buen servicio asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
