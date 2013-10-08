@@ -1,0 +1,2 @@
+Desígnase como ministro de fe, quien se desempeñará en dicha función en las localidades de la Agencia de Área de Castro donde no haya notarios u oficiales del Servicio de Registro Civil e Identificación, en conformidad a las disposiciones del decreto ley Nº 2.974, de 1979, a la funcionaria:
+1. Alejandra Barría Ovando, cédula de identidad Nº 12.760.471-1, administrativo, asimilada al 14º EUR, con desempeño en la Región de Los Lagos.
