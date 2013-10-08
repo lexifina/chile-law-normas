@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL LIBERTADOR BERNARDO O'HIGGINS, DEL INMUEBLE UBICADO EN SECTOR RINCONADA DE MANANTIALES, COMUNA DE PLACILLA, DESTINADO AL PROYECTO DE CONSTRUCCIÓN DE VIVIENDAS SOCIALES PARA LA RADICACIÓN DEL CAMPAMENTO RINCONADA DE MANANTIALES
+Santiago, 3 de octubre de 2013.- Hoy se decretó lo que sigue:
+Núm. 151 exento.- Visto: El artículo 51 de la ley Nº 16.391 ; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Nº 2369 de fecha 23 de noviembre de 2012, de la Secretaría Regional Ministerial de Vivienda y Urbanismo VI Región; el informe técnico Nº 2/2013, de agosto de 2013, del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu VI Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Ord. Nº 2999, de fecha 21 de junio de 2013, del Director Serviu Región del Libertador General Bernardo O'Higgins.
+Decreto:
