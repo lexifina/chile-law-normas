@@ -7,11 +7,12 @@ Frecuencia Modulada.
 - Zona de servicio : San José de la Mariquina,
 comuna de Mariquina, XIV
 Región.
-Superficie delimitada por una
-intensidad de campo mayor o
-igual que 54 dB (µV/m),
-referida al punto de emisión
-de la señal.
+Superficie delimitada por
+una intensidad de campo
+mayor o igual que 54
+dB (µV/m), referida al
+punto de emisión de
+la señal.
 - Período de la concesión : 25 años.
 - Plazo de inicio de obras : 15 días.
 - Plazo de término de obras : 30 días.
@@ -26,32 +27,34 @@ CARACTERÍSTICAS TÉCNICAS DE LAS INSTALACIONES
 - Polarización : Vertical.
 - Nº Antenas : 2.
 - Tipo de antena : Dipolo de ½ onda.
-- Ganancia : 4,5 dBd de ganancia máxima y
-de 3,9 dBd en el plano
+- Ganancia : 4,5 dBd de ganancia
+máxima y de 3,9 dBd
+en el plano
 horizontal.
 - Tilt eléctrico : 6,7° bajo la horizontal.
 - Altura del centro de
 radiación : 30 metros.
 - Pérdidas en cables,
-conectores y otros : 0,9 dB (incluye divisor de
-potencia de 0,1 dB).
+conectores y otros : 0,9 dB (incluye divisor
+de potencia de 0,1 dB).
 - Diagrama de radiación horizontal, de acuerdo a la siguiente tabla:
 .
 UBICACIÓN DE INSTALACIONES
-- Estudio principal : Calle Independencia Nº 129,
-piso 3, comuna de
-Independencia, Región
-Metropolitana.
+- Estudio principal : Calle Independencia
+Nº 129, piso 3, comuna
+de Independencia,
+Región Metropolitana.
 - Coordenadas geográficas : 33°25'49" Latitud Sur,
 70°39'09" Longitud Oeste.
 Datum PSAD56.
 - Planta transmisora y
-sistema radiante : Sector San Humberto s/n, San
-José de la Mariquina, comuna
-de Mariquina, XIV Región.
-- Coordenadas geográficas : 39°31'57" Latitud Sur,
-72°57'40" Longitud Oeste.
-Datum WGS84.
+sistema radiante : Sector San Humberto s/n,
+San José de la Mariquina,
+comuna de Mariquina,
+XIV Región.
+- Coordenadas geográficas : 39º31'45,9" Latitud Sur,
+72º57'36,9" Longitud Oeste.
+Datum WGS 84.
 4.- Los plazos de inicio y término de obras, y de inicio de servicio, se contarán a partir de la publicación en el Diario Oficial del presente decreto.
 5.- El presente decreto de otorgamiento deberá publicarse en el Diario Oficial dentro del plazo de 30 días hábiles, contados desde que la Subsecretaría le notifique a la concesionaria que el decreto fue totalmente tramitado por la Contraloría General de la República. La no publicación de éste dentro del plazo indicado, producirá la extinción de la concesión por el solo ministerio de la ley.
 6.- La concesionaria no podrá iniciar servicios, sin que sus obras e instalaciones de las modificaciones hayan sido previamente autorizadas por la Subsecretaría. Para tales efectos, la concesionaria deberá solicitar por escrito la recepción de sus obras e instalaciones, la que se otorgará al comprobarse que éstas se encuentran correctamente ejecutadas y que corresponden al respectivo proyecto técnico aprobado.
