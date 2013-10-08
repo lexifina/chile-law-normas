@@ -1,0 +1,1 @@
+Nómbrase como Consejero del Instituto Nacional de Deportes de Chile, al General de Brigada, don Sergio Gómez Bannura, cédula de identidad Nº 6.394.664-8, a contar de la fecha del presente decreto y hasta el cumplimiento del tiempo que le restaba a su antecesor, don César Mac Namara Manríquez.
