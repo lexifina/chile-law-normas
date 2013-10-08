@@ -1,0 +1,1 @@
+Siete: Lo dispuesto en la presente resolución es sin perjuicio de la obligación de todo titular de registro sanitario de dar cumplimiento a lo ordenado por el artículo 71 Núm. 4 del decreto supremo Núm. 3, de 2010, del Ministerio de Salud, cuando corresponda.
