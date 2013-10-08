@@ -1,0 +1,1 @@
+Acéptase, a contar del día 1 de julio de 2013, la renuncia voluntaria presentada por don Mauricio Antonio Ojeda Rebolledo, RUT 15.256.333-7, Secretario Regional Ministerial de Gobierno de la Región de la Araucanía, funcionario de planta, grado 6 de la EUS.
