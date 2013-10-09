@@ -1,0 +1,1 @@
+Primero: Respecto de aquellos estudiantes que durante el año 2010 y anteriores hayan sido beneficiarios de la Beca para Estudiantes Destacados que Ingresen a Pedagogía, que deseen renovar dicha Beca deberán cumplir con los requisitos de renovación establecidos en el Reglamento vigente al momento de su otorgamiento.

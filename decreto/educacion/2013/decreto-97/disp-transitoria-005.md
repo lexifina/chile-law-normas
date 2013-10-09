@@ -1,0 +1,1 @@
+Quinto: Vigencia. El presente reglamento iniciará su vigencia a contar de su total tramitación, y no será aplicable a los alumnos que se encuentren con un proceso de postulación vigente durante 2013, siendo aplicable en estos casos el decreto Nº 116, de 2012.
