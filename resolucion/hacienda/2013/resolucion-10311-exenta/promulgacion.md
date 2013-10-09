@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en la página web del Servicio Nacional de Aduanas y la convocatoria en extracto en un diario de circulación nacional.- Rodolfo Álvarez Rapaport, Director Nacional de Aduanas.
