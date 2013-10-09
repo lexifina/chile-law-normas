@@ -1,0 +1,1 @@
+Tercero: Para los efectos del otorgamiento en el proceso de asignación 2013 de la Beca Nuevo Milenio, antes del 31 de junio de 2013, mediante resolución fundada, el Ministro de Educación podrá eximir por una sola vez, y sólo durante el año 2013, de la exigencia de la acreditación institucional requerida, a las instituciones que justificadamente así lo soliciten.
