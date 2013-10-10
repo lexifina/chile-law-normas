@@ -1,0 +1,2 @@
+Califícase de financiera la actividad de la sociedad De Lage Landen Chile S.A., Rol Único Tributario Nº 76.080.198-4, para efectos de lo dispuesto en el artículo 59, inciso cuarto, Nº 1, inciso final.
+La calificación anterior se otorga en el entendido que las actividades de carácter financiero indicadas en los estatutos de la empresa aludida se mantengan en el tiempo, perdiéndose por consiguiente la referida calificación cuando en cualquier momento dicha empresa desarrolle actividades ajenas a ese carácter.
