@@ -1,4 +1,0 @@
-FIJA EL NÚMERO DE SEMANAS A OBSERVAR PARA EFECTOS DE LA DETERMINACIÓN DE LAS PROPORCIONES REQUERIDAS PARA LA OPERACIÓN DE LO DISPUESTO EN LOS INCISOS QUINTO, SEXTO Y SÉPTIMO, DEL ARTÍCULO 1º DE LA LEY Nº18.502, Y OTRAS MATERIAS QUE INDICA
-Núm. 143 exento.- Santiago, 30 de abril de 2013.- Vistos: Lo dispuesto en la Ley Nº 18.502, que "Establece impuestos a combustibles que señala"; en la Ley Nº 20.633, que "Fortalece el carácter variable del impuesto específico sobre los combustibles de uso vehicular para reducir el impacto de las alzas en sus precios", que modifica la ley Nº 18.502, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
-Teniendo presente el oficio Nº24.958, de 24 de abril de 2013, de la Contraloría General de la República, mediante el cual dicha entidad de control comunicó al Ministerio de Hacienda que la materia contenida en el presente decreto se encuentra exenta del trámite de toma de razón.
-Decreto:
