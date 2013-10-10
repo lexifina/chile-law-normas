@@ -1,0 +1,2 @@
+1.- Apruébase la versión actualizada del "Formulario para la Notificación de Sospechas de Reacciones Adversas a Medicamentos", que se incluye como anexo a la presente resolución.
+2.- Autorízase la correspondiente actualización de los documentos "Instructivo para completar el formulario de notificación de RAM" e "Instructivo para la notificación de sospechas de Reacciones Adversas a Medicamentos" y la difusión de estos documentos a través del sitio web del Instituto de Salud Pública y otros medios que resulten pertinentes.
