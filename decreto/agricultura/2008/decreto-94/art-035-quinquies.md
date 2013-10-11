@@ -1,0 +1,3 @@
+Artículo 35 quinquies.- Además de los requisitos anteriores, las unidades de faena móvil deberán cumplir con lo dispuesto en las letras b), c), e) y f) del artículo 2; letra b) del artículo 3; letras d), l) y n) del artículo 4 y cumplir con los artículos 16, 19, letra a) del artículo 20 y artículos 30 y 31, todos de este mismo reglamento.
+En el área de faena las unidades de faena móvil deberán cumplir con lo dispuesto en el artículo 9 y artículo 11 de este mismo reglamento.
+A los mataderos móviles se les aplicarán las disposiciones del decreto Nº 239, de 1993, del Ministerio de Agricultura, y sus modificaciones, sobre clasificación de ganado, tipificación, marca y comercialización de carne bovina.
