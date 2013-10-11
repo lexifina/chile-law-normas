@@ -1,0 +1,1 @@
+Déjese sin efecto la resolución exenta Nº 3.991, de 2011, que Establece Bases Técnico Económicas Definitivas para el proceso tarifario de la concesionaria VTR Banda Ancha (Chile) S.A. correspondientes al periodo 2012-2017, y los antecedentes que la sustentan; y retrotráigase el procedimiento, a la propuesta de Bases Técnico Económicas de la concesionaria.
