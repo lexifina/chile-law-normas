@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 1º de julio de 2013, por un período de tres (3) años, a don Francisco Javier Echeverría Ellsworth, RUN Nº 13.050.304-7, Abogado, en el cargo de Director General de Aguas, Jefe Superior de Servicio, grado 1º B, de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese, que por razones de imprescindible necesidad del Servicio, la designación precitada surtirá todos sus efectos a contar de la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos del Subtítulo 21 de la Dirección General de Aguas, contemplados en la Ley de Presupuestos año 2013.
