@@ -1,0 +1,4 @@
+Prorrógase el nombramiento de don Eugenio Jesús Silva Ramos, Ingeniero Civil en Industrias Forestales, RUT 5.460.855-1, en el cargo de Director Nacional del Instituto de Previsión Social, grado 1B EUS, Planta Jefe Superior de Servicio del Instituto de Previsión Social.
+La presente prórroga tiene el carácter de transitoria y provisional y se mantendrá vigente mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder del 31 de diciembre de 2013, de conformidad a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882, de 2003.
+Por razones impostergables de buen servicio el señor Silva Ramos deberá mantenerse en sus funciones, aun cuando el presente decreto no esté totalmente tramitado.
+Impútense las remuneraciones que correspondan a este nombramiento a la partida 15.08.01, Subtítulo 21.01.001 "Personal de Planta" del presupuesto vigente del Instituto de Previsión Social.
