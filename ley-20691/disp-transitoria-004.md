@@ -1,0 +1,1 @@
+Artículo cuarto.- En tanto los cargos calificados como de Alta Dirección Pública no se provean conforme a las normas del Título VI de la ley N° 19.882, los funcionarios de la Superintendencia de Seguridad Social que los sirvan continuarán percibiendo las remuneraciones propias del régimen al que se encuentren afectos.".
