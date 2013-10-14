@@ -1,0 +1,1 @@
+Artículo primero.- El mayor gasto fiscal que represente la aplicación de esta ley se financiará con cargo al presupuesto vigente de la Superintendencia de Seguridad Social y, en lo que faltare, con los recursos que se traspasen desde la Partida Tesoro Público de la Ley de Presupuestos.
