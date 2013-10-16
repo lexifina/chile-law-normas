@@ -1,0 +1,3 @@
+1. Rectifícase el número de decreto alcaldicio Nº 445/2013 exento por lo siguiente: donde dice decreto alcaldicio Nº 445/2013, debe decir decreto alcaldicio Nº 2.792/2013.
+2. Apruébese la modificación del Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria, el cual está integrado por los siguientes documentos: Memoria Explicativa, Ordenanza, Estudios de Factibilidad y Planimetría Correspondiente, el Informe de Evaluación Ambiental Estratégico.
+3. Señálese que el texto íntegro de la Ordenanza de la Modificación del Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria, publicado en Diario Oficial con fecha 3 de octubre de 2013, no se modifica.
