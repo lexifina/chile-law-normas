@@ -1,5 +1,5 @@
 APRUEBA MODIFICACIÓN AL PLAN REGULADOR COMUNAL DE MEJILLONES, ZONA URBANA CONSOLIDADA Y PORTUARIA
-Núm. 445 exento.- Mejillones, 12 de septiembre 2013.- Vistos:
+Núm. 2.792 exento.- Mejillones, 12 de septiembre 2013.- Vistos:
 1. El acta de proclamación del Tribunal Electoral Regional de Antofagasta, de fecha 06.12.2012. Lo resuelto en la Sentencia de Escrutinios y Calificación de la Elección Municipal de Alcalde, efectuada en la comuna de Mejillones el día 28 de octubre de 2012, Rol Electoral Nº57 de 2012.
 2. El convenio de colaboración técnica con la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Antofagasta, de fecha 12.08.2009, para la elaboración del estudio básico "Modificación Plan Regulador Comunal de Mejillones, Zona Urbana Consolidada y Portuaria".
 3. El Ord Nº 634/2011, de fecha 21.06.2011, del Seremi Minvu Región de Antofagasta, que remite al Jefe de la Unidad de Evaluación Ambiental Estratégica del Ministerio del Medio Ambiente, que solicita pronunciamiento sobre el Informe de Evaluación Ambiental Estratégica.
