@@ -1,0 +1,9 @@
+DROGUERÍAS, ALMACENES FARMACÉUTICOS, BOTIQUINES Y DEPÓSITOS AUTORIZADOS, Y Nº 405, DE 1983, REGLAMENTO DE PRODUCTOS PSICOTRÓPICOS
+Núm. 46.- Santiago, 30 de julio de 2013.- Visto: Lo dispuesto en el Libro V del Código Sanitario, decreto con fuerza de ley Nº 725 de 1967, de este Ministerio de Salud, en especial lo indicado en su artículo 115º; lo establecido en los decretos supremos Nº 466 de 1984 y Nº 405 de 1983, ambos de esta Cartera de Estado; lo solicitado mediante el memo C57Nº01, de 7 de marzo de 2013, del Subsecretario de Redes Asistenciales y en el memo B35/Nº00335 de fecha 11 de abril de 2013, de la Jefa de la División de Políticas Públicas Saludables y Promoción de la Subsecretaría de Salud Pública, y las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República,
+Considerando:
+- Que de acuerdo a las disposiciones del artículo 115º del Código Sanitario, los cirujanos dentistas podrán adquirir o prescribir los medicamentos que sean necesarios para prestar atenciones odonto-estomatológicas.
+- La necesidad de ajustar las normas bajo los cuales los cirujanos dentistas acceden a medicamentos psicotrópicos que requieren para su práctica profesional.
+- Que actualmente los cirujanos dentistas pueden adquirir preparados hipnóticos directamente en las farmacias, por intermedio del uso de recetas cheques de emergencia, los cuales podrán emplearlos en sus atenciones profesionales.
+- Que de acuerdo al memo C57 Nº 1, de 2013, suscrito por el Subsecretario de Redes Asistenciales, existen problemas asociados a la prescripción, adquisición y uso de preparados hipnóticos por parte de los profesionales cirujanos dentistas, haciendo imprescindible modificar la regulación existente sobre la materia, a efectos de clarificarla.
+- Que, en mérito de lo anteriormente expuesto, dicto el siguiente
+Decreto:
