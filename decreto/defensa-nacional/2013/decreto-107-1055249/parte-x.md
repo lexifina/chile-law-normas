@@ -1,0 +1,3 @@
+1. Créase, a contar de la fecha de total tramitación del presente decreto supremo, la Jefatura de Administración del Patrimonio de Afectación Fiscal, con guarnición en Santiago, dependiente del Comando de Bienestar.
+2. La Jefatura de Administración del Patrimonio de Afectación Fiscal tendrá por misión asesorar al Comandante de Bienestar en la administración de los bienes muebles e inmuebles que integran el Patrimonio de Afectación Fiscal del Servicio de Bienestar Social del Ejército y proponer medidas para rentabilizar los bienes que lo componen, a través de una gestión eficiente de los mismos.
+3. Lo establecido en el presente decreto supremo no afectará las plantas autorizadas del Ejército y no irrogará mayores gastos.
