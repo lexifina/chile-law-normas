@@ -1,3 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) N° 632, de 2011 .
-2.- Establécese que durante la ausencia o impedimento del Director Serviu Región Metropolitana dicho cargo será subrogado en primer lugar por el Subdirector de Operaciones Habitacionales, en segundo lugar por el Subdirector de Vivienda y Equipamiento, y en tercer lugar por el Subdirector de Pavimentación y Obras Viales, todos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
