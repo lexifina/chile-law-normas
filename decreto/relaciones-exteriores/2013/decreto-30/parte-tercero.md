@@ -1,0 +1,1 @@
+Artículo tercero: Una copia íntegra y autorizada de la resolución Nº 2.094, de 7 de marzo de 2013, del Consejo de Seguridad de la Organización de las Naciones Unidas, se publicará en el Diario Oficial.
