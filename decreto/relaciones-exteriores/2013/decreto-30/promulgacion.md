@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República de Chile.- Óscar Alfonso Silva Navarro, Ministro de Relaciones Exteriores Subrogante.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Rodrigo Hinzpeter Kirberg, Ministro de Defensa Nacional.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Pablo Longueira Montes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atte. a Ud., Ignacio Larraín Arroyo, Embajador, Director General Administrativo
