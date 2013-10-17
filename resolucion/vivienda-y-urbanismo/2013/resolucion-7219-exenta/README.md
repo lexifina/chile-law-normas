@@ -1,0 +1,6 @@
+# Resolución 7219 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 8.442 EXENTA, DE 2010, Y RESOLUCIÓN Nº 700 EXENTA, DE 2011, Y SUS MODIFICACIONES, QUE LLAMA A POSTULACIÓN EXTRAORDINARIA Y SIMPLIFICADA PARA LA ASIGNACIÓN DE SUBSIDIOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, CORRESPONDIENTES AL TÍTULO II, MEJORAMIENTO DE LA VIVIENDA, DESTINADOS AL FINANCIAMIENTO DE MATERIALES DE CONSTRUCCIÓN PARA PROYECTOS DE REPARACIÓN DE VIVIENDAS, DE FAMILIAS DAMNIFICADAS EN LAS REGIONES DE VALPARAÍSO, O'HIGGINS, DEL MAULE, DEL BIOBÍO Y DE LA ARAUCANÍA
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1055262&idVersion=2013-10-17>
+- Date: 2013-10-17 (LeyChile (BCN), versión «Única» vigente desde el 17 de octubre de 2013 (2013-10-17); publicada en el Diario Oficial el 17 de octubre de 2013, promulgada el 10 de octubre de 2013)
+- Text layer: html
+- Units: full text (no article headings found)
