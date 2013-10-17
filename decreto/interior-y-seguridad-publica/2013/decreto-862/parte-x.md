@@ -1,0 +1,3 @@
+1. Nómbrase en calidad de suplente, a contar del 21 de agosto de 2013 y mientras se encuentre vacante el cargo de Gobernador Provincial Titular del Ranco, grado 3º EUR, en el Escalafón del Servicio de Gobierno Interior, a doña Loreto Cabezas Soto (Rut: 10.572.844-1), actual Secretaria Regional Ministerial de Desarrollo Social, Directivo, grado 4º EUS, en el Ministerio de Desarrollo Social.
+2. La persona antes mencionada debió, por razones impostergables de buen servicio, asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de la presente resolución.
+3. Impútese el gasto correspondiente al ítem 21.03.005 del Presupuesto del Servicio de Gobierno Interior.
