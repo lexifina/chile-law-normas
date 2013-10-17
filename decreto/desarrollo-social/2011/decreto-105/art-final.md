@@ -1,0 +1,1 @@
+Artículo final.- El presente reglamento comenzará a regir a contar de su fecha de publicación en el Diario Oficial. Sin perjuicio de lo anterior, este se aplicará al proceso de evaluación siguiente a la fecha de publicación.
