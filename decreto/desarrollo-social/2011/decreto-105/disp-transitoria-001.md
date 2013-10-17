@@ -1,0 +1,1 @@
+Artículo primero: En tanto no entre en vigencia el presente reglamento, y al no existir otro instrumento aplicable al personal del Servicio Nacional de la Discapacidad que permita evaluar su desempeño, se entenderá, para todos los efectos, que los funcionarios conservarán la nota final de la última evaluación de que fueron objeto.
