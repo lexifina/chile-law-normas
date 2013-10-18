@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo en Materia de Creación de una Comisión Conjunta de Cooperación entre el Gobierno de la República de Chile y el Gobierno del Estado de Kuwait, suscrito en Santiago, el 27 de julio de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
