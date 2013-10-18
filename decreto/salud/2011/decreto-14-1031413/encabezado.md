@@ -1,0 +1,5 @@
+MODIFICA DECRETO Nº 977, DE 1996, QUE APRUEBA EL REGLAMENTO SANITARIO DE LOS ALIMENTOS
+Núm. 14.- Santiago, 14 de abril de 2011.- Visto: Lo dispuesto en los artículos 2º, 9º letra c) y 109 y en el Título III del Libro Cuarto del Código Sanitario aprobado por decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en el artículo 4º Nº 2 y 7º del Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, entre otros, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Considerando: La necesidad de introducir actualizaciones al Título II del decreto supremo Nº 977/96, del Ministerio de Salud y avanzar en una mayor entrega de información nutricional a los consumidores, agregando a la declaración de nutrientes el azúcar y estableciendo la forma y orden de la declaración de nutrientes en el rótulo de los productos alimenticios, y
+Teniendo presente: Las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República,
+Decreto:
