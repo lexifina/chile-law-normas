@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden del Presidente de la República, Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Rodrigo Ubilla Mackenney, Subsecretario del Interior.
