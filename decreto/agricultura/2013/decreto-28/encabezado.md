@@ -1,0 +1,8 @@
+APRUEBA MODIFICACIÓN AL DECRETO Nº 96, DE 2008, QUE REGLAMENTA LOS RECURSOS DESTINADOS A LA INVESTIGACIÓN DEL BOSQUE NATIVO
+Núm. 28.- Santiago, 5 de abril de 2013.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el DFL Nº 294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura; el título VI de la ley Nº 20.283, sobre Recuperación del Bosque Nativo y Fomento Forestal; el decreto Nº 80, de 2008, del Ministerio de Agricultura; el decreto Nº 96, de 2008, del Ministerio de Agricultura, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que a base de lo dispuesto en el Título VI y en los artículos 42º, 43º y 44º de la ley Nº 20.283, sobre Recuperación del Bosque Nativo y Fomento Forestal, se fijó el Reglamento sobre el cual debía funcionar el Fondo de Investigación del Bosque Nativo.
+Que a través de decreto supremo Nº 96, del 26 de noviembre de 2008, del Ministerio de Agricultura, publicado en el Diario Oficial del 5 de octubre de 2009, se aprobó el Reglamento de los recursos destinados a la Investigación del Bosque Nativo.
+Que determinadas disposiciones del reglamento referido precedentemente, requieren ser adecuadas para dar estricto cumplimiento a lo establecido en el Título VI de la ley Nº 20.283.
+Que luego de haber transcurrido un período de tres años de vigencia y aplicación del referido reglamento, se hace necesario optimizar la aplicación de algunos procedimientos contenidos en sus normas, mejorías que han sido analizadas por el Consejo Consultivo del Bosque Nativo, en su Segunda Sesión Ordinaria realizada el 31 de octubre de 2012.
+Decreto:
