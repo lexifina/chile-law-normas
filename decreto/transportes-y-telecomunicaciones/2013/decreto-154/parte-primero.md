@@ -1,0 +1,1 @@
+Artículo primero: Déjanse sin efecto el decreto supremo Nº 110, de 13 de junio de 2006, y el decreto supremo Nº 139, de 28 de septiembre de 2006, ambos del Ministerio de Transportes y Telecomunicaciones.
