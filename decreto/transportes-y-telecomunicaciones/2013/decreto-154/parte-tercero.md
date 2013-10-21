@@ -1,0 +1,1 @@
+Artículo tercero: Desígnase, a contar de la fecha del presente decreto, como miembro de la Junta de Aeronáutica Civil a doña María Cecilia Godoy Cruz, RUT 9.908.047-7, Coordinadora de Planificación y Desarrollo de la Subsecretaria de Transportes.
