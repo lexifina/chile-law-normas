@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar de la fecha del presente decreto, como miembro de la Junta de Aeronáutica Civil a don Alexis Fernando Michea Acevedo, RUT 12.627.738-5, Coordinador General del Programa de Desarrollo Logístico de la Subsecretaría de Transportes.
