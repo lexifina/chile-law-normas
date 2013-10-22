@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 13 de mayo de 2013, la renuncia voluntaria presentada por doña Geoconda Navarrete Arratia, RUN Nº 11.408.389-5, al cargo de Secretaria Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región de Aysén del General Carlos Ibáñez del Campo.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
