@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de noventa días, contado desde la publicación de la presente ley en el Diario Oficial, se dictará un reglamento que establezca las condiciones del procedimiento de licitación que regula el artículo 150 ter de la Ley General de Servicios Eléctricos, y las demás normas necesarias para su implementación eficaz.".
