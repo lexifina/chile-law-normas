@@ -738,7 +738,7 @@ El proceso de licitación y adjudicación de las
 obras indicadas en los numerales 1 y 2 del
 presente artículo y en el numeral 1 del
 artículo tercero, deberá estar finalizado
-dentro de los siguientes 120 días corridos,
+dentro de los siguientes 154 días corridos,
 contados desde la fecha de publicación del
 presente decreto en el Diario Oficial.
 Las empresas responsables de las licitaciones
