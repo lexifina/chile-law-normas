@@ -1,0 +1,1 @@
+Certificase, de conformidad con lo dispuesto en el artículo 23º, de la ley, la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQB-80, para la ciudad de Valparaíso, V Región, cuyo titular fuera Sociedad Radiodifusora Los Alerces Limitada, RUT Nº 79.914.750-5, por vencimiento de plazo.
