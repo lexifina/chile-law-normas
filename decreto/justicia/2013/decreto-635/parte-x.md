@@ -1,0 +1,7 @@
+1. Renuévase el nombramiento de doña Josefina Teresita Montenegro Araneda, RUT Nº 10.780.138-3, en el cargo de Superintendenta de Quiebras, Directivo Superior, grado 1C, de la EUS, a contar del día 23 de noviembre de 2013, y por un período de tres años.
+2. Déjese constancia que esta designación corresponde a la primera renovación del nombramiento original contenido en el decreto supremo Nº 885, de 2010, del Ministerio de Justicia.
+3. Que por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4. Déjese establecido que la Sra. Montenegro tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Asimismo, tendrá derecho a una asignación de Alta Dirección Pública, en conformidad a lo dispuesto en el artículo sexagésimo quinto de la ley Nº 19.882, cuyo porcentaje no podrá significar en cada año calendario una cantidad superior al 100% de la suma de las remuneraciones brutas de carácter permanente que perciba como funcionario. Dicho porcentaje ha sido fijado en un 74%, conforme así se indica en el decreto supremo Nº 683, de 2010, del Ministerio de Hacienda.
+5. Déjese constancia que los antecedentes personales de la Sra. Montenegro se encuentran registrados en la Contraloría General de la República.
+6. Impútese el gasto que demande este nombramiento a la siguiente asignación:
+10-05-01-21-01-001
