@@ -1,0 +1,5 @@
+1. Nómbrase a don Juan Carlos Mönckeberg Fernández, RUT Nº 13.038.782-9, a contar de esta fecha, en el cargo de Superintendente del Medio Ambiente, Grado 1 de la Escala de Sueldos de Instituciones Fiscalizadoras, Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago.
+2. Establécese que por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
+3. Establécese que de conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº 19.882, el presente nombramiento se extenderá por un plazo de tres años, contados desde la fecha señalada anteriormente, sin perjuicio de la facultad de renovarlo en los términos previstos en el precepto citado.
+4. Termínase, a contar de esta fecha, la designación transitoria y provisional de don Juan Carlos Mönckeberg Fernández como Superintendente del Medio Ambiente, dispuesta por el decreto supremo Nº 24, de 2013, del Ministerio del Medio Ambiente.
+5. Impútese el gasto que demande el presente nombramiento al Subtítulo 21, Gastos en Personal, del Presupuesto de la Superintendencia del Medio Ambiente.
