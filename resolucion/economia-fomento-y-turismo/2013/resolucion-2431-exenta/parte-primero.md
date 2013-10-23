@@ -1,0 +1,1 @@
+Artículo primero: Modifíquese el artículo 1º de la resolución administrativa exenta Nº 408, de 2010, de la Subsecretaría de Economía y Empresas del Menor Tamaño , en el sentido de incluir entre los funcionarios a quienes se les ha delegado la facultad de firmar bajo la fórmula "Por orden del Subsecretario" al Secretario Regional Ministerial de Economía de la Región Metropolitana.
