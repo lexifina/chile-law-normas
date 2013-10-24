@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Reconocimiento Mutuo de Títulos Profesionales y Licenciaturas y Títulos de Grado Universitarios entre la República de Chile y la República Argentina, suscrito en Santiago el 16 de marzo de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
