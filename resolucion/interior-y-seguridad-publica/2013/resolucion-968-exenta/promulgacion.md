@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese e insérterse en los archivos de esta Intendencia Regional en su oportunidad.- Rafael Prohens Espinosa, Intendente.- Patricio Medina Cárdenas, Jefe Departamnetto Asesoría Jurídica.
