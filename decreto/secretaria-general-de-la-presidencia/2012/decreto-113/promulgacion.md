@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Harald Beyer Burgos, Ministro de Educación.- Jaime Mañalich Muxi, Ministro de Salud.- Rodrigo Pérez Mackenna, Ministro de Vivienda y Urbanismo y Bienes Nacionales.- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda Atte. a Ud., Claudio Alvarado Andrade, Subsecretario General de la Presidencia.
