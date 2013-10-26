@@ -1,0 +1,1 @@
+Modifíquese el resuelvo Nº 1 de la resolución exenta Nº 4.588, de 1 de octubre de 2013, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana , en el sentido de reemplazar en el cuadro inserto, el guarismo "19" por "26".
