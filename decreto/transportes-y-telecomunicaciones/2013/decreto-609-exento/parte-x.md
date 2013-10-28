@@ -1,0 +1,2 @@
+1. Modifícase de oficio la concesión de radiodifusión sonora en frecuencia modulada para la localidad de Pumanque, VI Región, señal distintiva XQC-526, cuyo titular es sociedad Nibaldo Fuenzalida Briones y Compañía Limitada, RUT Nº 76.518.130-5, según consta en la letra f) de los Vistos, en el sentido de cambiar la frecuencia de la concesión a la 99,9 MHz.
+2. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
