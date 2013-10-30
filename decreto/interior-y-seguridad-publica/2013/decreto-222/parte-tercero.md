@@ -1,0 +1,2 @@
+Artículo tercero: Las entidades obligadas deberán remitir a la autoridad fiscalizadora un listado con la ubicación y las medidas de seguridad aplicadas a cada cajero automático del que sean propietarias o administradoras al vencimiento de cada plazo parcial indicado en el artículo anterior.
+Estos listados serán incorporados a los estudios de seguridad vigentes para el efecto de fiscalizar el cumplimiento de los plazos y estándares exigidos por el presente decreto supremo.
