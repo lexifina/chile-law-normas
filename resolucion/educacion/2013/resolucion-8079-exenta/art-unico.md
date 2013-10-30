@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en grado de Comendador, a los chilenos señores Alberto Cañas Leiva, Andrés Saavedra Barahona y Jorge Ernesto González Contreras, en reconocimiento a sus brillantes trayectorias profesionales reconocidas nacional e internacionalmente.
