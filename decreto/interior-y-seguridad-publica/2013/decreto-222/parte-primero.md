@@ -1,0 +1,1 @@
+Artículo primero: Las disposiciones del presente decreto entrarán en vigencia desde su publicación en el Diario Oficial, respecto de los cajeros que se instalen, reinstalen o reemplacen a partir de dicha fecha.
