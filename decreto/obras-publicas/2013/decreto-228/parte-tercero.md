@@ -1,0 +1,1 @@
+Tercero: La autorización a la Ilustre Municipalidad de Llay Llay para instalar Plazas de Pesaje Fijas y/o Móviles se concederá por cinco años, pudiendo ser renovada por períodos iguales en virtud de un decreto supremo del Ministerio de Obras Públicas.
