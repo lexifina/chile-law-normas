@@ -1,0 +1,3 @@
+RENUEVA AUTORIZACIÓN A LA ILUSTRE MUNICIPALIDAD DE LLAY LLAY PARA INSTALAR PLAZAS DE PESAJE EN CAMINOS PÚBLICOS UBICADOS EN SU TERRITORIO JURISDICCIONAL
+Núm. 228.- Santiago, 9 de julio de 2013.- Vistos: La facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República; lo dispuesto en el artículo 53 del decreto con fuerza de ley Nº 850, de 1997, del Ministerio de Obras Públicas; el artículo octavo del decreto supremo Nº 498, de 2008, del Ministerio de Obras Públicas, y el oficio Nº 254, de 11 de abril de 2013, del Alcalde de la Ilustre Municipalidad de Llay Llay,
+Decreto:
