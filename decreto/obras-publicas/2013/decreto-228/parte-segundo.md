@@ -1,0 +1,1 @@
+Segundo: Las normas sobre la instalación de las Plazas de Pesaje Fijas y/o Móviles sobre los aspectos normativos, técnicos, operacionales y administrativos serán los contenidos en los artículos segundo a noveno del decreto supremo Nº 498, de 2008, del Ministerio de Obras Públicas.
