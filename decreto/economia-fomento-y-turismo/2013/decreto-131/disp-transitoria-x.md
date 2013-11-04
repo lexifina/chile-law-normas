@@ -1,0 +1,1 @@
+Artículo Transitorio: Para el año 2013 el Programa de Reinserción Laboral a que se refiere el presente reglamento se aplicará a los trabajadores del sector pesquero industrial que hayan perdido su empleo con posterioridad al 27 de febrero del año 2010 por causa no imputable a su voluntad.
