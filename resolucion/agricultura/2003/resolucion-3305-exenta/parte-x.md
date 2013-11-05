@@ -33,6 +33,9 @@ contra Cydia latiferreana
 La partida será sometida a
 cuarentena de post entrada
 Cydonia oblonga Sin declaraciones adicionales
+Diospyros lotus Sin declaraciones adicionales
+Diospyros kaki Sin declaraciones adicionales
+Diospyros virginiana Sin declaraciones adicionales
 Fragaria spp. El envío proviene de plantas
 madres que han sido
 inspeccionadas durante el
