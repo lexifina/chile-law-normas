@@ -1,0 +1,4 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2013 y siguientes, en la Región de Atacama para la adquisición de 27 terrenos que totalizan una superficie aproximada de 443.637 metros cuadrados, ubicados en la comuna de Copiapó para la ejecución de los proyectos "Construcción Parque Urbano Kaukari, 2a Etapa, Copiapó", Código BIP Nº 30126718-0, y "Construcción Parque Urbano Kaukari, 3a y 4a Etapas, Copiapó", Código BIP Nº 30134094-0, correspondiente al "Programa de Proyectos Urbanos integrales (PUI)", dentro del contexto del "Programa Legado Bicentenario, Plan Atacama", conforme a Plano de Expropiación Parque Urbano Kaukari EX 01, de agosto de 2013, elaborado a escala 1:5000, por el Serviu Región de Atacama, y que se singularizan a continuación:
+.
+Superficie total aproximada inmuebles a expropiar: 443.637 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Copiapó, si lo hubiere.
