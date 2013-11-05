@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE ATACAMA PARA LA EJECUCIÓN DEL PROYECTO "CONSTRUCCIÓN PARQUE URBANO KAUKARI, 2a ETAPA, COPIAPÓ", CÓDIGO BIP Nº 30126718-0, Y "CONSTRUCCIÓN PARQUE URBANO KAUKARI, 3a Y 4a ETAPAS, COPIAPÓ", CÓDIGO BIP Nº 30134094-0
+Santiago, 25 de octubre de 2013.- Hoy se decretó lo que sigue:
+Núm. 176 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153, (V. y U.), de 1983; el Oficio Nº 841, de fecha 13 de septiembre de 2013, de la Secretaría Regional Ministerial de Vivienda y Urbanismo III Región, el informe Técnico Nº 01/2013, del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu III Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y la Minuta DPC-Kaukari 015-01, de 2 de octubre de 2013, de la Dirección Proyectos de Ciudad del Minvu,
+Decreto:
