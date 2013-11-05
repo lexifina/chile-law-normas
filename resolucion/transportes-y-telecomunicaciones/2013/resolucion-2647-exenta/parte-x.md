@@ -1,0 +1,5 @@
+1. Prohíbese la circulación de vehículos motorizados que transporten carga sobredimensionada, ya sea por largo o por ancho, y de vehículos motorizados especiales para el transporte de automóviles por la Ruta 60 CH, entre los KM 95 y KM 104,98 sector Cuesta Caracoles, desde las 00:00 horas del 5 de octubre de 2013 y hasta las 23:59 horas del día 4 de abril de 2014, en ambos sentido de tránsito.
+2. Durante el tiempo que duren los trabajos, los vehículos motorizados motivo de la presente resolución deberán utilizar otro paso fronterizo debidamente autorizado por Difrol.
+3. La obra deberá permanecer debidamente señalizada de conformidad al Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones y Manual de Carreteras.
+4. Carabineros de Chile dispondrá de las medidas de gestión necesarias que aseguren el buen desplazamiento de vehículos, así como del cumplimiento de las disposiciones contenidas en la presente resolución. También podrá disponer la ampliación o disminución del corte de tránsito, en caso de que la situación del momento así lo amerite.
+5. La presente resolución producirá sus efectos desde la fecha de su dictación.
