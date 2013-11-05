@@ -1,0 +1,1 @@
+Modifícase el punto 5.4. de la resolución exenta Nº 8.916 , agregado por el punto 3.3 de la resolución exenta Nº 10.145, ambas de este Ministerio, de 2012, en el sentido de reemplazar la locución "28 de diciembre de 2012" por la expresión "momento de la adscripción al proyecto por el grupo.".
