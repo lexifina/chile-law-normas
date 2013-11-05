@@ -1,6 +1,6 @@
 # Decreto 1728 EXENTO de 2002, Ministerio de Obras Públicas: REGULA Y FIJA LIMITES MAXIMOS DE VELOCIDAD EN LAS OBRAS PUBLICAS CONCESIONADAS DENOMINADAS AUTOPISTA SANTIAGO - SAN ANTONIO", "CAMINO SANTIAGO - COLINA - LOS ANDES", "INTERCONEXION VIAL SANTIAGO - VALPARAISO - VIÑA DEL MAR", "ACCESO NORTE A CONCEPCION", "CONCESION INTERNACIONAL RUTA 5 TRAMO LOS VILOS - LA SERENA", "CONCESION INTERNACIONAL RUTA 5 TRAMO SANTIAGO - LOS VILOS", "CONCESION INTERNACIONAL RUTA 5 TRAMO SANTIAGO - TALCA", "CONCESION INTERNACIONAL RUTA 5 TRAMO TALCA - CHILLAN", "CONCESION INTERNACIONAL RUTA 5 TRAMO CHILLAN - COLLIPULLI", "CONCESION INTERNACIONAL RUTA 5 TRAMO COLLIPULLI - TEMUCO", "CONCESION INTERNACIONAL RUTA 5 TRAMO TEMUCO - RIO BUENO" Y "CONCESION INTERNACIONAL RUTA 5 TRAMO RIO BUENO - PUERTO MONTT" Y DEJA SIN EFECTO RESOLUCION Y DECRETOS QUE INDICA"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=206382&idVersion=2003-01-03>
-- Date: 2003-01-03 (LeyChile (BCN), versión «Texto Original» vigente desde el 3 de enero de 2003 (2003-01-03); publicada en el Diario Oficial el 3 de enero de 2003, promulgada el 19 de diciembre de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=206382&idVersion=2013-11-05>
+- Date: 2013-11-05 (LeyChile (BCN), versión «Última Versión» vigente desde el 5 de noviembre de 2013 (2013-11-05))
 - Text layer: html
 - Units: full text (no article headings found)
