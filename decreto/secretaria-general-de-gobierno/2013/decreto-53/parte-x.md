@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del día 12 de agosto de 2013, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de la Araucanía de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 6 de la EUS, a don Mauricio Alejandro Vial Gallardo, RUT 10.033.671-5.
+2. Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
