@@ -1,0 +1,1 @@
+Confiérese el patrocinio del Gobierno a la exposición "Expoláctea Austral", organizada por la Asociación de Productores de Leche de la Región de Los Ríos A.G., Aproval - Leche A.G., RUT Nº 75.482.400-K, que se llevará a efecto en el Parque Saval, de la ciudad de Valdivia, desde el día 17 al 19 de enero de 2014.
