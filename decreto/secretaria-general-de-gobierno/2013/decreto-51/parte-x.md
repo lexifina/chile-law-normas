@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del día 12 de agosto de 2013, en el cargo de Secretario Regional Ministerial de Gobierno de la Región de Antofagasta de la planta Directivos del Ministerio Secretaría General de Gobierno, grado 5 de la EUS, a don Juan Pablo Arriagada Campos, RUT 17.982.992-4.
+2. Por razones de buen servicio, la persona antes mencionada deberá asumir sus funciones en la fecha señalada y no esperar la total tramitación del presente decreto.
