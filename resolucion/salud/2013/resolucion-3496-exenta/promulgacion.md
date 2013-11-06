@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese la presente resolución en el Diario Oficial, sin perjuicio de su inclusión en la página web institucional por parte de la Unidad de Comunicaciones e Imagen Institucional.- Stephan Jarpa Cuadra, Director (S).
