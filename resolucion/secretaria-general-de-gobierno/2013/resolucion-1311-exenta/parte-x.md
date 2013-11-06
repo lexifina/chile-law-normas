@@ -1,0 +1,2 @@
+1.- Rectifíquese la resolución exenta Nº 272/1505, citada, la organización beneficiada Nº 02, "Club del Adulto Mayor Santa Lucía de Pirque", de la Región del Maule, en el sentido que respecto su RUT, donde dice "65.355.550-4", debe decir "65.514.950-3".
+2.- En todo lo no modificado por el presente acto administrativo, déjase vigente la resolución exenta Nº 272/1505, de 13 de diciembre de 2012, citada.
