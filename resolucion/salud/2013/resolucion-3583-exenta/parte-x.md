@@ -1,0 +1,6 @@
+1.- Establécese que los folletos de información al paciente y al profesional de los productos farmacéuticos que contienen Cilostazol deberán rectificar la información contenida en el apartado de Posología y Modo de Administración, según se indica a continuación:
+Donde dice:
+Se recomienda reducir la dosis de cilostazol a 50 mg dos veces al día en aquellos pacientes que utilizan también otros medicamentos que son potentes inductores metabólicos (antibióticos macrólidos, antifúngicos azólicos, inhibidores de proteasa, inhibidores de la bomba de protones, entre otros).
+Debe decir:
+Se recomienda reducir la dosis de cilostazol a 50 mg dos veces al día en aquellos pacientes que utilizan también otros medicamentos que son inhibidores potentes del CYP3A4 o CYP2C19.
+3.- Dispónese que los titulares de los registros sanitarios de productos farmacéuticos que contienen Cilostazol, deberán haber realizado los cambios dispuestos en los folletos en un plazo de tres meses a contar de la fecha de publicación en el Diario Oficial de la presente resolución, debiendo presentar en dicho plazo la nueva versión del folleto con los cambios señalados a los Subdepartamentos Registro y Farmacovigilancia, no siendo necesario someter previamente esos cambios a la aprobación de este Instituto.
