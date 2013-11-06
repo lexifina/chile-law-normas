@@ -1,0 +1,1 @@
+Acéptase, a contar del día 16 de agosto de 2013, la renuncia voluntaria presentada por doña Marcia Cecilia Raphael Mora, RUT 8.378.883-6, Secretaria Regional Ministerial de Gobierno de la Región de Aysén del General Carlos Ibáñez del Campo, funcionaria de planta, grado 6 de la EUS.
