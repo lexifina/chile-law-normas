@@ -1,0 +1,2 @@
+1º Déjase sin efecto la suspensión temporal para la incorporación de operaciones al Instrumento de Cobertura a Préstamos de largo plazo destinados a Reprogramación de Créditos, dispuesto por resolución (E) Nº 863, de 2013, de Corfo , a contar de la publicación de la presente resolución en el Diario Oficial.
+2º Póngase en conocimiento la presente resolución a los intermediarios que operan con el instrumento.
