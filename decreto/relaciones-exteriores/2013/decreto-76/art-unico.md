@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio Básico de Cooperación Técnica y Científica entre el Gobierno de la República de Chile y el Gobierno de la República de Guatemala, suscrito en Ciudad de Guatemala, el 30 de agosto de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
