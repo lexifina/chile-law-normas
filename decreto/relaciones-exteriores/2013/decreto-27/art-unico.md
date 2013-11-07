@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Medidas, Decisiones y Resoluciones adoptadas en la XXXV Reunión Consultiva del Tratado Antártico, celebrada entre el 11 y el 20 de junio de 2012, en Hobart, Australia; cúmplanse y publíquense en la forma establecida en la ley Nº 18.158.
