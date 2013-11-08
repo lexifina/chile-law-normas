@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto el decreto exento Nº 1.034, de 2003 del Ministerio del Interior , por haberse dado de baja el vehículo placa patente VT 2919-7 por resolución exenta Nº 914, de 14 de junio de 2013, del Servicio Electoral.
