@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 24 de julio de 2013, la renuncia voluntaria presentada por don Patricio Urquieta García, RUN 14.548.968-7, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la III Región de Atacama, Grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Patricio Urquieta García, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
