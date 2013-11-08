@@ -31,6 +31,7 @@ PARRAFO III De los Agentes Físicos
 7.4.- ULTRAVIOLETA DE ORIGEN SOLAR
 8.- DE LAS RADIACIONES IONIZANTES
 9.- De los Factores de Riesgo de Lesión Musculoesquelética de Extremidades Superiores
+10.- De la Hipobaria Intermitente Crónica por Gran Altitud
 TITULO V De los Límites de Tolerancia Biológica
 T I T U L O VI Del Laboratorio Nacional de Referencia
 TITULO VII NORMAS ESPECIALES PARA ACTIVIDADES PRIMARIAS AGRICOLAS, PECUARIAS Y FORESTALES A CAMPO ABIERTO
