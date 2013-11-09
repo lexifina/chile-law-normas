@@ -1,0 +1,2 @@
+Califícase de financiera la actividad del contribuyente DNB Group, Agencia en Chile, Rol Único Tributario Nº 59.141.000-8, para efectos de lo dispuesto en el artículo 59, inciso cuarto, Nº 1, párrafo final, de la Ley sobre Impuesto a la Renta.
+La calificación anterior se otorga en el entendido que las actividades de carácter financiero indicadas en los estatutos de la agencia aludida se mantengan en el tiempo, perdiéndose por consiguiente la referida calificación cuando en cualquier momento dicha agencia desarrolle actividades ajenas a ese carácter.
