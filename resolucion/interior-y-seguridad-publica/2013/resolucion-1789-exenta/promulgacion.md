@@ -1,0 +1,1 @@
+Anótese, regístrese, notifíquese y archívese.- Wladimir Román Miquel, Intendente Regional, Región del Libertador General Bernardo O'Higgins.- Gerardo Carvallo Castillo, Secretario Regional Ministerial de Bienes Nacionales, Región del Libertador General Bernardo O'Higgins.
