@@ -1,0 +1,1 @@
+Por resolución exenta Nº 192, de 30.04.2013, otórgase autorización a la Escuela de Conductores Profesionales denominada "Todo Transportes Ltda.", para impartir los cursos Especiales con Simulador de Inmersión Total conducentes a la obtención de licencias profesionales clases A3 y A5, en la comuna de Puerto Montt.
