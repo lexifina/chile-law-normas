@@ -1,0 +1,4 @@
+DETERMINA ORDEN DE SUBROGACIÓN QUE INDICA
+Núm. 352 exento.- Santiago, 24 de octubre de 2013.- Vistos: Lo dispuesto en el artículo 29 de la ley Nº19.886; los artículos 14, 16 inciso segundo, 81 y 82 del DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, que aprueba el Estatuto Administrativo; el artículo 32 Nº10 de la Constitución Política de la República de Chile; el artículo 1 Nº 22 del decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº1.600, de 2008, de la Contraloría General de la República, y
+Considerando: Lo solicitado en el oficio Nº 1.445-13, de 17 de octubre de 2013, del Director de Compras y Contratación Pública, sobre la tramitación del decreto de subrogación, y la normativa vigente correspondiente a la materia, dicto el siguiente
+Decreto:
