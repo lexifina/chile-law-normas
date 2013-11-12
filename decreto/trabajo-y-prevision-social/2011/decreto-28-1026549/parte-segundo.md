@@ -44,3 +44,21 @@ trabajadores contratados en el mes en
 que se produjo el despido, con el número de
 trabajadores contratados en el mismo mes,
 pero del año anterior.
+c) Hombres y Mujeres, de entre 18 y 65 años de edad,
+siempre que se cumplan los siguientes requisitos
+copulativos:
+1. Que entre el empleador y el trabajador
+contratado no haya existido una relación
+laboral con posterioridad al último día
+del mes de abril de 2013.
+2. Que el empleador desarrolle la actividad
+económica de "Agricultura, Ganadería, Caza
+y Silvicultura", conforme la clasificación
+de actividad económica asignada por el
+Servicio de Impuestos Internos (SII).
+3. Que se trate de un contrato de trabajo a
+plazo fijo o por obra o faena, cuya duración
+mínima sea un mes, y
+4. Que el contrato de trabajo contemple una
+remuneración mensual de hasta el equivalente
+a 1,5 Ingreso Mínimo Mensual.
