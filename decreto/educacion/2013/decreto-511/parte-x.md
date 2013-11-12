@@ -1,0 +1,2 @@
+Artículo único: Fíjense los límites de la Zona Típica "Pueblo de La Tirana", declarada como tal por el decreto supremo Nº 1.752, de 1971, del Ministerio de Educación Pública, y ubicada en la comuna de Pozo Almonte, provincia del Tamarugal, Región de Tarapacá, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 801.275 m2, según se delimita por el polígono 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-16-17-1 del plano adjunto, que forma parte del presente decreto.
