@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DOÑA ROSA ESTER OYARCE SUAZO AL CARGO DE SECRETARIA REGIONAL MINISTERIAL REGIÓN METROPOLITANA
+Núm. 58.- Santiago, 4 de septiembre de 2013.- Vistos: Renuncia Voluntaria presentada por D. Rosa Ester Oyarce Suazo, al cargo de Secretario Regional Ministerial de Salud de la Región Metropolitana; designada por decreto Nº 121 de fecha 24 de diciembre de 2010 ; teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile, y la Ley 18.834 sobre Estatuto Administrativo, texto refundido, coordinado y sistematizado en el DFL 29/2004, Art. 147º:
+Decreto:
