@@ -1,0 +1,14 @@
+APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS CORRESPONDIENTES AL MES DE SEPTIEMBRE, DEL LLAMADO EXTRAORDINARIO 2013 DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE SUBSIDIOS CORRESPONDIENTES AL CITADO PROGRAMA
+Núm. 910 exenta.- Punta Arenas, 30 de octubre de 2013.- Vistos:
+1. El DS Nº 255 (V. y U.), de 2006 , que regula el Programa de Protección del Patrimonio Familiar y sus modificaciones.
+2. La resolución Nº 533, de 1997, que fija Procedimiento para Prestación de Servicios de Asistencia Técnica a Programas de Viviendas que indica y deroga la resolución Nº 241 (V. y U.), de 1996.
+3. La resolución exenta Nº 32 (V. y U.), de fecha 4 de enero de 2013, que autoriza a efectuar llamados a postulación y/o comprometer recursos durante el año 2013 en el otorgamiento de subsidios habitacionales.
+4. La resolución exenta Nº 739 (V. y U.), de fecha 5 de febrero de 2013, y sus modificaciones, que dispone Llamado Extraordinario 2013 a postulación para el desarrollo de proyectos del Programa Protección del Patrimonio Familiar en su modalidad regulada por el Capítulo II, de la atención a Condominios de Viviendas Sociales.
+5. La resolución exenta Nº 428, de fecha 29 de mayo de 2013, de la Seremi de V. y U. Región de Magallanes y Antártica Chilena, que certifica como copropiedad objeto del Programa de Protección al Patrimonio Familiar, Capítulo II, de la atención a Condominios de Viviendas Sociales en el marco del llamado extraordinario 2013, al Condominio Social "Cardenal Raúl Silva Henríquez" de la comuna de Punta Arenas.
+6. La resolución exenta Nº 564, de fecha 25 de julio de 2013, de la Seremi de V. y U. Región de Magallanes y Antártica Chilena, que modifica la resolución exenta mencionada en el punto 5 de los Vistos.
+7. El oficio Nº 2.019, de fecha 25 de octubre de 2013, del Serviu Región de Magallanes y Antártica Chilena, donde se remite la Nómina de los Postulantes Hábiles del mes de septiembre.
+8. El decreto supremo Nº 397, de 1976, Reglamento Orgánico de las Secretarías Ministeriales de Vivienda y Urbanismo.
+9. El DS Nº 68 (V. y U.), de 2012, que nombra al suscrito como Secretario Regional Ministerial de Vivienda y Urbanismo Región de Magallanes y Antártica Chilena.
+10. Lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando: 1. Que cerrado el proceso de postulación del mes de septiembre de 2013 del llamado extraordinario de proyectos del Programa de Protección del Patrimonio Familiar, en su modalidad regulada por el Capítulo II, de la atención de Condominios de Viviendas Sociales, se procedió a seleccionar a los beneficiarios de acuerdo a lo señalado en la resolución exenta Nº 739 (V. y U.), de 2013, y al DS 255/2006, dicto la siguiente
+Resolución:
