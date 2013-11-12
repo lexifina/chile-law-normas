@@ -1,0 +1,1 @@
+Exímase para los llamados a concurso conforme a lo dispuesto en el DS 49 (V. y U.), a doña Angélica Beatriz García Jara, RUT 17.653.693-4, integrante del campamento San Francisco, de la comuna de Mariquina, Región de Los Ríos, de la exigencia establecida en el número 6 de la letra h) del artículo 14, permitiendo la postulación con una misma Ficha de Protección Social.
