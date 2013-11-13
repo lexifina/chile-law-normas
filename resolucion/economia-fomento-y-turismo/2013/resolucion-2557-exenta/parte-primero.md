@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la evaluación sanitaria de riesgo para la importación de ovas de especies salmónidas provenientes de Islandia, contenida en informe técnico, citado en Visto, cuyo texto forma parte integrante de la presente resolución.
