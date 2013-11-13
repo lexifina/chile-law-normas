@@ -1,0 +1,1 @@
+Artículo 7º transitorio. Durante el año 2013, el proceso de selección de proyectos efectuado por las Secretarías Regionales de Vivienda y Urbanismo tendrá como fecha de cierre el día 15 de noviembre de 2013.
