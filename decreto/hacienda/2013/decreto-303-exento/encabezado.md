@@ -1,0 +1,3 @@
+DECLARA INTERNACIONAL EL EVENTO "SALÓN DEL AUTOMÓVIL Y FERIA DEL TRANSPORTE TEMUCO 2013", CONFIRIENDO, ADEMÁS, EL CARÁCTER DE OFICIAL A LAS ACTIVIDADES DE LA FERIA RELACIONADAS CON EL TRANSPORTE
+Núm. 303 exento.- Santiago, 24 de septiembre de 2013.- Vistos: La solicitud del presidente de la "Sociedad de Fomento Agrícola de Temuco Asociación Gremial", y sus antecedentes; el oficio Ord. Nº 5.282, del Ministro de Transportes y Telecomunicaciones, de 14 de agosto de 2013; y lo dispuesto en la ley Nº 11.534; en el decreto supremo Nº 159, de 1979, del Ministerio de Hacienda; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
