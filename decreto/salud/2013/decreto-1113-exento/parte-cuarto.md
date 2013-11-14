@@ -1,0 +1,1 @@
+Artículo cuarto: Instrúyase a las Secretarías Regionales Ministeriales de Salud a difundir la norma técnica aprobada por este acto administrativo a todas las entidades que deberán cumplirla, especialmente a aquellas empresas que cumplen faenas en gran altura y a las mutualidades de empleados de la ley 16.744, que se encuentren emplazados en el territorio de su competencia.
