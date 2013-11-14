@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 11 de septiembre de 2013 como Intendente titular en la Intendencia Región de Magallanes y Antártica Chilena, grado 1º A EUR, del Escalafón del Servicio de Gobierno Interior, a don Claudio Andrés Radonich Jiménez (RUT 9.188.482-8), quien, por razones impostergables de buen servicio debe asumir sus funciones en la fecha antes citada, sin esperar la total tramitación del presente decreto.
+2.- El Intendente, percibirá por concepto de Asignación Profesional el monto asignado al grado correspondiente, de acuerdo al artículo 19º de la ley Nº 19.185 y la Asignación de Responsabilidad Superior de un 40%.
+3. Los antecedentes personales del Sr. Claudio Andrés Radonich Jiménez se encuentran registrados en la Contraloría General de la República.
+4. Impútese, el gasto correspondiente, al ítem 21.01.001, del Presupuesto vigente del Servicio de Gobierno Interior.
