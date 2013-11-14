@@ -1,0 +1,1 @@
+Artículo 1º Para ser elegido representante de los afiliados/as se requiere cumplir con los requisitos establecidos en el Art. 4 de este reglamento. Sin perjuicio de lo anterior, el requisito de tener al menos un año de antigüedad o afiliación al Servicio de Bienestar no se aplicará al primer proceso de constitución del Consejo Administrativo.
