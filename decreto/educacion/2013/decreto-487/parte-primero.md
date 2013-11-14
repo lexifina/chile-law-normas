@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese, a contar del 12 de agosto de 2013, en calidad de titular, a don Sebastián Izquierdo Ramírez, RUT 15.638.989-7, de profesión Ingeniero Comercial, en el cargo de Secretario Ejecutivo de la Agencia de Calidad de la Educación, Grado 1 C de la Escala Única de Sueldos de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago.
