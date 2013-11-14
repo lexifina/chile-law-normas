@@ -1,0 +1,1 @@
+Acéptase a contar del 19 de agosto de 2013, la renuncia voluntaria a don César Manuel Muñoz Vergara, RUN: 6.312.379-K, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Maule, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
