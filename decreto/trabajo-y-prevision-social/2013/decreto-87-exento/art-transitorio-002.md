@@ -1,0 +1,1 @@
+Artículo 2º Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, conforme a lo dispuesto en el artículo 2º, serán elegidos dentro del plazo de 90 días, contados desde la fecha de publicación del decreto supremo que aprueba el presente reglamento y asumirán a contar del primer día hábil del mes siguiente a aquel en que se realice la votación.
