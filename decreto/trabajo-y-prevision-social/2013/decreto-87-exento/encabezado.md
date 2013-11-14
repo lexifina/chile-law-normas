@@ -1,0 +1,3 @@
+APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL CONSEJO NACIONAL DE TELEVISIÓN
+Núm. 87 exento.- Santiago, 26 de agosto de 2013.- Vistos: Lo dispuesto en el artículo 134 de la ley Nº 11.764; en el artículo 24 de la ley Nº 16.395; en el artículo único de la ley Nº 17.538; en el decreto supremo Nº 28, de 1994 , en el decreto supremo Nº 4, de 2013, ambos del Ministerio del Trabajo y Previsión Social; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y la facultad que me confiere el artículo 32 Nº 6 de la Constitución Política de la República de Chile.
+Decreto:
