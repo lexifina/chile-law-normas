@@ -1,0 +1,1 @@
+Artículo cuarto: El Sr. Izquierdo Ramírez tendrá derecho a percibir los beneficios establecidos en el Estatuto Administrativo que correspondan. Tendrá derecho a un 85% de asignación de Alta Dirección Pública, de acuerdo a lo señalado en el decreto Nº 1.715, del año 2012, del Ministerio de Hacienda.
