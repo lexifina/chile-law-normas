@@ -1,0 +1,1 @@
+Exclúyase a don Cristián Rolf Arturo Heerwagen Guzmán, RUN Nº 7.658.058-8, de la Tercera Nómina Nacional de Síndicos en la que fue incluido mediante decreto Nº 50, de 2003, del Ministerio de Justicia.
