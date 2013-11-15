@@ -1,0 +1,1 @@
+Modifíquese el Resuelvo Nº 1 de la resolución exenta Nº 1.418, de 28 de marzo de 2013, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana , en el sentido de reemplazar la frase "31 de octubre de 2013" por "31 de diciembre de 2013".
