@@ -45,6 +45,15 @@ medios de transporte, deberán estar libres de
 restos vegetales de kiwi, y en el caso de
 camiones abiertos, deberán transportarse con la
 carga cubierta con malla u otro material.
+d. Los productores de kiwi deberán registrar en su
+cuaderno de campo los datos del prestador
+de servicio de polinización utilizados:
+nombre, RUT, fecha de ingreso y salida
+de las colmenas del huerto, y mantener
+diponible la guía de despacho u otro
+documento en el que se señale la
+procedencia de las colmenas para el
+control del SAG.
 1.3 Medidas fitosanitarias para plantas de embalaje o frigoríficos y centros de procesos agroindustriales de kiwi (Actinidia spp.) ubicados fuera de áreas reglamentadas.
 a. En las plantas de embalaje, frigoríficos y
 centros de procesos agroindustriales de kiwi, se
@@ -53,4 +62,117 @@ desinfección de bins y manejo de restos
 vegetales, bajo las mismas condiciones
 dispuestas para los establecimientos que se
 ubican dentro de las áreas reglamentadas.
+1.4 Medidas específicas para los procesos de polinización de huertos de kiwi.
+1.4.1: Prestadores de servicios de
+polinización con abejas:
+a. Los prestadores de servicios de
+polinización a huertos de kiwi
+deberán inscribirse en el Servicio
+según los procedimientos y formatos
+que éste establezca. Con esa
+información, el Servicio llevará
+un directorio, actualizado
+anualmente, de estos
+proveedores.
+b. Deberán declarar, anualmente, las
+prestaciones de servicio que se
+vayan a realizar a huertos de kiwi,
+antes del 30 de septiembre. Para el
+2013, esta declaración deberá
+presentarse en el Servicio
+antes del 25 de noviembre.
+c. Al iniciar los procesos de
+polinización en huertos de kiwi,
+las colmenas deben haber estado
+al menos a 10 km de distancia de
+un huerto de kiwi.
+d. Antes de efectuar un nuevo
+servicio en otros huertos de kiwi,
+las colmenas deben permanecer
+en descanso por a lo menos 15
+días después que se caigan las
+flores en el mismo huerto
+polinizado o trasladarlas a otro
+sitio o huerto de otra especie
+vegetal, para completar este
+período, pero a una distancia
+igual o superior a 10 km de un
+huerto de kiwi.
+e. Si se realiza más de un servicio
+de polinización en huerto de kiwi,
+en la temporada, deberá informar
+al Servicio los movimientos de
+colmenares, antes que se ejecuten.
+f. Para acreditar la procedencia y
+la ubicación de los colmenares,
+se deberá presentar a los
+productores de kiwi y al SAG,
+cuando corresponda, copia de
+las guías de despacho u otros
+sistemas o documentos que
+acrediten el movimiento de
+colmenares.
+1.4.2: Prestadores de servicios de
+polinización artificial:
+a. Los prestadores de servicios de
+polinización artificial en huertos
+de kiwi deberán inscribirse en el
+Servicio según los procedimientos y
+formatos que éste establezca. Con
+esa información, el Servicio
+llevará un directorio,
+actualizado anualmente, de
+estos proveedores.
+b. Para la producción de polen, éste
+o las flores se deberán colectar
+desde huertos encontrados negativos
+a Psa, en la misma temporada de la
+colecta. El recolector de flores o
+polen debe demostrar la condición
+fitosanitaria de los huertos donantes,
+el cual deberá acreditarse mediante
+muestreo y diagnóstico oficial.
+Se deberá mantener la
+documentación que acredite la
+procedencia del material colectado
+y de los análisis
+fitosanitarios.
+c. La empresa comercializadora de
+polen deberá enviar al SAG el listado
+de el o los huertos donde recolectará
+el polen, ya sea extrayéndolo
+o como botón floral, antes del 30
+de septiembre.
+d. Se deberá acreditar que el o los
+huertos están negativos a Psa como
+máximo 21 días después de haber
+entregado al SAG el listado y según
+las metodologías existentes.
+e. Durante el proceso de
+recolección-extracción, el
+productor debe realizar un análisis
+al polen extraído, filtrado o
+recolectado como botón
+floral, en un laboratorio oficial,
+el que puede corresponder a un
+tercero autorizado, si es que
+hubiera disponibles.
+f. Las empresas dedicadas a la venta
+de polen deberán declarar, ante el
+SAG, la existencia de polen de
+guarda, definiendo la procedencia y
+así asegurar que en el momento de
+la recolección los huertos estaban
+oficialmente declarados negativos
+por el SAG. Estas empresas podrán
+realizar el análisis de las
+partidas de polen señalado en el
+literal anterior con al menos un
+mes de anticipación a la fecha de
+polinización o uso.
+g. Los desechos vegetales resultantes
+del proceso de extracción de polen
+deberán ser eliminados mediante
+enterramiento, quema o enviado a
+rellenos sanitarios autorizados.
 2. El incumplimiento de las medidas que se disponen, será sancionado de acuerdo a lo indicado en el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola y según lo dispuesto en la ley Nº 18.755.
