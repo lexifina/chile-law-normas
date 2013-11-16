@@ -1,4 +1,7 @@
-1. Los embalajes de madera de un espesor superior a los 5 mm, utilizados para el transporte de cualquier envío procedentes del extranjero o en tránsito por el territorio nacional, incluida la madera de estiba de carga, deberán ser fabricados con madera descortezada y tratada en el país de origen de la madera con alguno de los tratamientos siguientes:
+1. Los embalajes de madera de un espesor superior a los 5 mm, utilizados para el transporte de cualquier envío, procedentes del extranjero o en tránsito por el territorio nacional, incluida la madera de estiba de carga, deberán ser fabricados con madera descortezada y tratada en el país de origen de la madera, independientemente del tipo de tratamiento que se aplique. A los efectos de esta resolución podrá quedar cualquier número de pedazos pequeños de corteza, visualmente separados y claramente distinguibles, que midan:
+- menos de 3 cm de ancho (sin importar la longitud) o
+- más de 3 cm de ancho, a condición de que la superficie total de cada trozo de corteza sea inferior a 50 cm2.
+Cualquiera de las siguientes alternativas de tratamiento será aceptada para tratar embalajes de madera:
 1.1 Tratamiento térmico, en adelante HT: El embalaje de madera deberá calentarse en horno conforme a una curva específica de tiempo/temperatura, mediante la cual el centro de la madera ha alcanzado una temperatura mínima de 56°C durante un período mínimo de 30 minutos.
 El Secado en Estufa, en adelante KD y la Impregnación Química a Presión podrá considerarse como tratamiento térmico, en la medida que cumpla con las especificaciones del HT.
 1.2 Fumigación con Bromuro de Metilo, en adelante MB: La norma mínima para el tratamiento de fumigación con Bromuro de Metilo aplicado a embalajes de madera es la siguiente:
@@ -9,6 +12,8 @@ concentración (g/m3) para:
 16° C o mayor 56 42 36 32 28
 10° C o mayor 64 48 42 36 32
 La temperatura mínima de la cámara de fumigación no deberá ser inferior a 10º C y el tiempo de exposición deberá ser 24 horas. La concentración deberá medirse como mínimo a las 2, 4 y 24 horas.
+1.3 Tratamiento térmico mediante calentamiento dieléctrico, en adelante DH: La norma mínima para el tratamiento aplicado a embalajes de madera es la siguiente:
+Cuando se utiliza calentamiento dieléctrico (por ejemplo microondas) el embalaje de madera compuesto de piezas que no excedan de 20 cm, medidos a través de la dimensión más pequeña de la pieza o de la pila, debe calentarse hasta alcanzar una temperatura mínima de 60ºC durante 1 minuto continuo en todo el perfil de la madera (incluida su superficie). La temperatura prescrita debe alcanzarse dentro de los 30 minutos a partir del comienzo del tratamiento.
 2. Todo embalaje de madera que ingrese al país deberá presentar la siguiente Marca para certificar que ha sido sometido a alguno de los tratamientos fitosanitarios aprobados, señalados precedentemente.
 VER DIARIO OFICIAL DE 26.01.2005, PÁGINA 4.
 La Marca deberá incluir:
