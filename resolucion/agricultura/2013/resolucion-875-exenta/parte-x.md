@@ -1,0 +1,2 @@
+1. Levántense las restricciones cuarentenarias por polilla del racimo de la vid (Lobesia botrana) en el área reglamentada que incorpora parcialmente la comuna de Monte Patria, Región de Coquimbo, establecida mediante resolución exenta Nº 915, del 10-11-2010 (El Maqui).
+2. Derógase la resolución exenta Nº 915, del 10-11-2013 , emitida por la Dirección Regional del Servicio Agrícola y Ganadero Región de Coquimbo, que estableció el área reglamentada en la comuna de Monte Patria (El Maqui).
