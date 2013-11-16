@@ -1,0 +1,3 @@
+MODIFICA RESOLUCIÓN Nº 473 EXENTA, DE 2008, QUE APRUEBA ARANCEL DE PRESTACIONES DE SALUD AMBIENTAL
+Núm. 755 exenta.- Santiago, 30 de octubre de 2013.- Visto: Estos antecedentes, lo establecido en el artículo 5º y 9º letra f) del Código Sanitario; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; decreto supremo Nº 230, de 2005, del Ministerio Relaciones Exteriores, que promulga el Reglamento Sanitario Internacional, y teniendo presente las facultades que me otorga el decreto fuerza de ley Nº 1, artículo 4º numeral 2, de 2005, del Ministerio de Salud, que fija texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes Nº 18.933 y Nº 18.469, dicto la siguiente
+Resolución:
