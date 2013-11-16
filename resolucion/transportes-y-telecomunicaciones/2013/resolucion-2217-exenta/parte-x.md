@@ -1,0 +1,6 @@
+1º Determínase, de acuerdo a lo dispuesto en los artículos 3º y 4º del decreto supremo Nº 1, de 2010, de los Ministerios de Transportes y Telecomunicaciones y de Hacienda , que los montos diferenciados de subsidio a entregar por vehículo para el proceso de entrega 2013-2014, según zona de prestación de servicios e información disponible sobre tarifas y viajes, son los que constan en el cuadro siguiente:
+/a Para efectos de aplicación de la fórmula de cálculo, el reglamento establece que se considerarán viajes urbanos y rurales menores a 50 km.
+/b El monto de Subsidio Anual para los Servicios Urbanos no podrá ser menor a $540.331, que es el monto de subsidio a entregar en las zonas sin información de demanda urbana. El monto de Subsidio Anual para los Servicios Rurales no podrá ser menor a $428.406, que es el monto de subsidio a entregar en las zonas sin información de demanda rural.
+/1 Zona cuyos servicios tienen origen o destino en las comunas de Traiguén, Victoria, Collipulli y Lautaro.
+2º Publíquese la presente resolución en el Diario Oficial.
+3º Infórmese la presente resolución, mediante publicación en el sitio electrónico del Ministerio de Transportes y Telecomunicaciones, www.subtrans.cl.
