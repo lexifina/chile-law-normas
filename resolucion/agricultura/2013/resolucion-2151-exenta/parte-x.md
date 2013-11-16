@@ -29,36 +29,49 @@ como Ac. peracético 1%, Dióxido de cloro al 2%,
 Glutaraldheido más amonio cuaternario (dilución
 1:200 a 1:400), Hipoclorito de sodio al 1% u
 otro apropiado para fines de sanitización.
-c. Cada huerto debe poseer una entrada con uso de
-rodiluvio obligatorio para todos los vehículos
-que ingresen a él, tanto de entrada como de
-salida del mismo, incluyendo maquinaria agrícola
-y vehículos particulares. En éste puede
-utilizarse el desinfectante que se estime
-conveniente, tales como Ac. peracético 1%,
-Dióxido de cloro al 2%, Glutaraldheido más
-amonio cuaternario (dilución 1:200 a 1:400),
-Hipoclorito de sodio al 1% u otro apropiado para
-fines de sanitización. Puede, alternativamente,
-disponer de un sistema de lavado de ruedas de
-los vehículos, al ingreso y la salida del
-predio. El lavado debe realizarse con aspersión
-que permita un total mojamiento y escurrimiento
-de la superficie a desinfectar.
-d. El desinfectante del pediluvio deberá ser
-renovado 2 veces al día y el rodiluvio debe ser
-reemplazado diariamente, lo cual debe quedar
-estipulado en el cuaderno de campo, de uso
-obligatorio.
-e. Todos los huertos deben contar con un programa
-de desinfección de herramientas para labores de
-campo y con todos los materiales disponibles
-para esta labor, utilizando los desinfectantes
-señalados anteriormente. Adicionalmente, cada
-trabajador que participe en labores de manejo,
-cosecha o control, debe poseer un rociador de
-desinfectante y hacer uso de él cada vez que
-realice labores de corte, entre plantas.
+c. Cada huerto debe poseer un sistema de
+sanitización o limpieza de ruedas
+para la maquinaria agrícola y medios
+de transporte, de manera de asegurarse
+de que éstos entren o salgan de los
+predios sin restos vegetales de kiwi
+que puedan dispersarse en nuevas
+áreas. En los sistemas a utilizar se
+pueden incluir: limpieza con
+desinfectantes utilizando bombas de
+espaldas, uso de rodiluvios activos
+u otro sistema complementario que
+cumpla tal función. Se podrá utilizar
+desinfectantes que se estimen
+convenientes, tales como Ac. Peracético
+1%, Dióxido de cloro al 2%,
+Glutaraldehído más amonio cuaternario
+(dilución 1:200 a 1:400), Hipoclorito
+de Sodio al 1% u otro apropiado para
+fines de sanitización. El lavado debe
+realizarse con aspersión que permita un
+total mojamiento y escurrimiento de la
+superficie a desinfectar.
+d. El desinfectante del pediluvio deberá
+ser renovado 2 veces al día, en las
+épocas de mayor temperatura, y el del
+rodiluvio y otros sistemas de
+sanitización o limpieza de ruedas, con
+una frecuencia que mantenga activa la
+función de sanitización.
+e. Todos los huertos deben contar con un
+programa de desinfección de herramientas
+para labores de campo, utilizando los
+desinfectantes señalados
+anteriormente. Adicionalmente, cada
+trabajador que participe en labores
+de manejo, poda, cosecha o control, debe
+poseer un sistema de desinfección y
+hacer uso de él cada vez que realice
+labores de corte, entre plantas,
+asegurándose de que exista un adecuado
+tiempo de exposición de las herramientas
+con el desinfectante.
 f. Cada huerto debe contar con productos
 desinfectantes para uso del personal que ingresa
 a los cuarteles, con sitios definidos para la
@@ -167,6 +180,15 @@ o. La detección de plantas con síntomas sospechosos
 a Psa deberá ser denunciada en la oficina del
 SAG correspondiente a la jurisdicción del
 huerto.
+p. Los productores de kiwi deberán seleccionar
+proveedores de servicios de polinización que
+estén inscritos en el SAG y cumplan con medidas
+de mitigación para minimizar la probabilidad
+de dispersión de Psa. Asimismo, deberán
+informar al SAG, anualmente, antes del 30 de
+septiembre y en la forma que el Servicio
+determine, el nombre y ubicación del proveedor
+de servicio de polinización.
 7.2 Medidas fitosanitarias adicionales para huertos de kiwi (Actinidia spp.) positivos a Psa.
 a. En el cuartel de kiwi con diagnóstico positivo a
 Psa, elimínense las plantas o partes de éstas,
@@ -183,20 +205,35 @@ ii. Eliminación de la planta completa, de raíz,
 si se observan en la madera síntomas
 secundarios de Psa, bajo los 75 cm. del
 nivel del suelo.
-b. Las plantas y partes de plantas deben ser
-destruidas dentro del mismo huerto, quemándolas
-o enterrándolas con cal, a una profundidad
-mínima de 50 cm., antes de los 15 días corridos,
-contados desde la fecha de la notificación de la
-condición de huerto positivo a Psa.
+b. Las plantas y partes de plantas deben
+ser destruidas dentro del mismo huerto,
+quemándolas o enterrándolas con cal a una
+profundidad mínima de 50 cm, en la época
+cuando hayan cesado las exudaciones
+saviales, para minimizar la probabilidad
+de dispersión.
 c. Prohíbase la movilización de todo material
-vegetal fuera del huerto, ya sean rastrojos,
-restos de poda, desechos, entre otros, a
-excepción de la fruta limpia. Éstos deben ser
-eliminados dentro del huerto, quemándolos en las
-fechas autorizadas o enterrándolos con cal,
-según corresponda, a una profundidad mínima de
-50 cm.
+vegetal fuera del huerto, ya sea
+rastrojos, restos de poda, desechos, entre
+otros, a excepción de la fruta limpia. Estos
+deben ser eliminados o tratados dentro
+del huerto. Los métodos de manejo de
+restos vegetales deben mitigar el riesgo
+de dispersión de la plaga y se considerarán
+como opciones las siguientes, en
+orden de eficacia: enterramiento
+con cal, a una profundidad mínima de
+50 cm; quema en las fechas autorizadas
+y en cumplimiento de las normas ambientales
+y de manejo del fuego; picado e
+incorporación en el mismo cuartel, pero
+con adición de acelerantes de
+descomposición. Por ejemplo productos
+nitrificados, cálcicos u otros. Otros
+métodos de eliminación de restos
+vegetales podrán autorizarse bajo
+evaluación de los riesgos de dispersión
+de la plaga.
 d. Prohíbase la utilización del material vegetal
 con fines de propagación, ya sean ramillas,
 yemas, brotes o polen; para ser utilizado tanto
@@ -308,5 +345,116 @@ cumplimiento de los requisitos del control
 obligatorio, así como la correspondiente a la
 venta o traspaso de material vegetal a otros
 viveristas.
+7.5 Medidas específicas para los procesos de polinización de huertos de kiwi.
+7.5.1: Prestadores de servicios de
+polinización con abejas:
+a. Los prestadores de servicios de
+polinización a huertos de kiwi
+deberán inscribirse en el Servicio
+según los procedimientos y formatos
+que éste establezca. Con esa
+información, el Servicio llevará un
+directorio, actualizado anualmente,
+de estos proveedores.
+b. Deberán declarar, anualmente, las
+prestaciones de servicio que se
+vayan a realizar a huertos de kiwi,
+antes del 30 de septiembre. Para el
+2013, esta declaración deberá
+presentarse en el Servicio
+antes del 25 de noviembre.
+c. Al iniciar los procesos de
+polinización en huertos de kiwi,
+las colmenas deben haber estado al
+menos a 10 km de distancia de un
+huerto de kiwi.
+d. Antes de efectuar un nuevo servicio
+en otros huertos de kiwi, las
+colmenas deben permanecer en
+descanso por a lo menos 15 días
+después que se caigan las flores en
+el mismo huerto polinizado o
+trasladarlas a otro sitio o huerto
+de otra especie vegetal, para
+completar este período, pero a una
+distancia igual o superior a 10 km
+de un huerto de kiwi.
+e. Si se realiza más de un servicio de
+polinización en huerto de kiwi, en
+la temporada, deberá informar al
+Servicio los movimientos de colmenares,
+antes que se ejecuten.
+f. Para acreditar la procedencia y la
+ubicación de los colmenares, se
+deberá presentar a los productores
+de kiwi y al SAG, cuando corresponda,
+copia de las guías de despacho u
+otros sistemas o documentos que
+acrediten el movimiento de
+colmenares.
+7.5.2 Prestadores de servicios de
+polinización artificial:
+a. Los prestadores de servicios de
+polinización artificial en huertos
+de kiwi deberán inscribirse
+en el Servicio según los
+procedimientos y formatos que éste
+establezca. Con esa información,
+el Servicio llevará un directorio,
+actualizado anualmente, de
+estos proveedores.
+b. Para la producción de polen, éste
+o las flores se deberán colectar
+desde huertos encontrados negativos
+a Psa, en la misma temporada de la
+colecta. El recolector de flores o
+polen debe demostrar la condición
+fitosanitana de los huertos donantes,
+el cual deberá acreditarse
+mediante muestreo y diagnóstico
+oficial. Se deberá mantener la
+documentación que acredite la
+procedencia del material colectado
+y de los análisis fitosanitarios.
+c. La empresa comercializadora de
+polen deberá enviar al SAG el
+listado de el o los huertos
+donde recolectará el polen,
+ya sea extrayéndolo o como
+botón floral antes del 30 de
+septiembre.
+d. Se deberá acreditar que el o los
+huertos están negativos a Psa como
+máximo 21 días después de haber
+entregado al SAG el listado y según
+las metodologías existentes.
+e. Durante el proceso de
+recolección-extracción, el
+productor debe realizar un
+análisis al polen extraído, filtrado
+o recolectado como botón floral,
+en un laboratorio oficial, el que
+puede corresponder a un tercero
+autorizado, si es que hubiera
+disponibles,
+f. Las empresas dedicadas a la venta
+de polen deberán declarar, ante el
+SAG, la existencia de polen de
+guarda, definiendo la procedencia
+y así asegurar que en el momento
+de la recolección los huertos
+estaban oficialmente declarados
+negativos por el SAG. Estas
+empresas podrán realizar el
+análisis de las partidas de
+polen señalado en el literal
+anterior con al menos un mes
+de anticipación a la fecha de
+polinización o uso.
+g. Los desechos vegetales resultantes
+del proceso de extracción de polen
+deberán ser eliminados mediante
+enterramiento, quema o enviado a
+rellenos sanitarios autorizados.
 8. El incumplimiento de las medidas que se disponen, será sancionado de acuerdo a lo indicado en el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, y según lo dispuesto en la ley Nº 18.755.
-9. Derógase la resolución Nº 5.655, de 2011 , que declara control obligatorio para la plaga "cancro bacteriano del kiwi" causada por Pseudomonas syringae pv. actinidiae.
+9. Derógase la resolución Nº 5.655, de 2011, que declara control obligatorio para la plaga "cancro bacteriano del kiwi" causada por Pseudomonas syringae pv. actinidiae.
