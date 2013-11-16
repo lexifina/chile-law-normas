@@ -1,0 +1,3 @@
+1.- Prohíbase, desde el día 9 de noviembre de 2013 hasta el día 2 de enero de 2014 inclusive, la circulación de todo tipo de vehículos motorizados por Av. Suecia, comuna de Providencia, entre calle General Adolfo Holley y Av. Providencia.
+Podrán circular excepcionalmente en los tramos señalados los vehículos de emergencia y los destinados a cumplir funciones en las obras relacionadas con la construcción de la Línea 6 del Metro de Santiago.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
