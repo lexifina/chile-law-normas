@@ -1,0 +1,1 @@
+Artículo único: Establécese que la Región de Aisén del General Carlos Ibáñez del Campo cumple con el requisito de región geográficamente aislada, habilitante para el establecimiento de una Zona Franca.
