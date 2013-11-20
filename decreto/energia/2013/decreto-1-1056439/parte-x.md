@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 1 de septiembre de 2013, al señor José Ignacio Alliende González, RUT 9.101.445-9, ingeniero civil de industrias, como Secretario Regional Ministerial de Energía de las regiones de Atacama y Coquimbo, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con residencia en la ciudad de La Serena.
+2.- El señor Alliende González, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
