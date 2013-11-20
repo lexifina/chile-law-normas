@@ -1,0 +1,1 @@
+Artículo primero: Apruébase la evaluación sanitaria del riesgo para la importación de ovas de especies salmónidas provenientes de Dinamarca, contenida en informe técnico, citado en Vistos, cuyo texto forma parte integrante de la presente resolución.
