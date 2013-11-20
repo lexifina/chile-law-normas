@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada Fundación Educacional "Liceo San José de Requínoa", con domicilio en la provincia de Cachapoal, Sexta Región del Libertador Gral. Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de agosto de 2010, 20 de julio y 26 de octubre, ambas de 2012 y 3 de octubre de 2013, todas otorgadas ante el Notario Público de Santiago, don Juan Ricardo San Martín Urrejola.
