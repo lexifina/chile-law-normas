@@ -1,0 +1,8 @@
+CREA EL DEPARTAMENTO DE DISEÑO Y DESARROLLO DE PROGRAMAS HABITACIONALES, MODIFICA RESOLUCIÓN Nº1.379 EXENTA, DE 2010, EN LO REFERIDO A LA ESTRUCTURA ORGÁNICA DE LA DIVISIÓN DE POLÍTICA HABITACIONAL Y DETERMINA FUNCIONES
+Santiago, 14 de noviembre de 2013.- Hoy se resolvió lo que sigue:
+Núm. 8.310 exenta.- Vistos: La ley Nº16.391; el decreto ley Nº1.305 (V. y U.), de 1975; la resolución exenta Nº4.761 (V. y U.), de 2008; la resolución exenta Nº1.379 (V. y U.), de 2010 que aprobó la estructura orgánica del Ministerio de Vivienda y Urbanismo, de las Secretarías Regionales Ministeriales, de los Servicios de Vivienda y Urbanización y del Parque Metropolitano de Santiago; la resolución exenta Nº5.494 (V. y U.), de 2012; la resolución Nº 1.600 de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón y,
+Considerando:
+a) El artículo 13 del decreto ley Nº1.305 (V. y U.), de 1975, que fija funciones y atribuciones de la División de Política Habitacional.
+b) La necesidad de adecuar la estructura orgánica en la División de Política Habitacional, de esta Secretaría de Estado, creando un nuevo departamento orientado al diseño y desarrollo de programas habitacionales, con el fin de generar programas focalizados a la atención de familias en distintas condiciones de vulnerabilidad social que no han podido ser atendidos con los programas vigentes.
+c) Que se dispone del correspondiente cargo en la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, para la creación del Departamento de Diseño y Desarrollo de Programas Habitacionales, dicto la siguiente:
+Resolución:
