@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2013 y siguientes, en la Región de Magallanes y Antártica Chilena para la adquisición parcial del inmueble Rol de Avalúo 5011-032, ubicado en calle Ignacio Carrera Pinto Nº 0398, comuna de Punta Arenas, correspondiente al lote Tres del plano archivado al final del Registro de Propiedad del año 1983 con el Nº 1, para la ejecución del proyecto "Construcción Avenida Costanera Río de las Minas, comuna de Punta Arenas", Código BIP Nº 3005921-0.
+Superficie total aproximada inmuebles a expropiar: 8.175 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario oficial y en un periódico de la provincia de Magallanes, si lo hubiere.
