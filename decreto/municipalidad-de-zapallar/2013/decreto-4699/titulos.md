@@ -1,0 +1,1 @@
+2º Apruébase el Texto definitivo de la Ordenanza Municipal sobre Cobro de Derechos por Servicio Domiciliario de Aseo, según las cláusulas que se pasan a exponer: Díctase la siguiente Ordenanza para la comuna de Zapallar sobre el cobro de los derechos por servicio domiciliario de aseo:
