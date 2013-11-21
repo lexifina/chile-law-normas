@@ -1,0 +1,1 @@
+Artículo tercero: Las disposiciones contenidas en el decreto exento Nº 2.516, de 2007, del Ministerio de Educación, se aplicarán respecto a los estudiantes que egresen de las especialidades contempladas en el decreto supremo Nº 220, de 1998, d Ministerio de Educación, mientras éstas se encuentren vigentes.
