@@ -1,0 +1,4 @@
+1º. Modifícase resolución exenta Nº 7.924, de este Ministerio, de 2012 , en el sentido agregar el siguiente inciso final a su número 5.3:
+"Si la operación de compraventa considera crédito hipotecario, excepcionalmente mediante resolución fundada del Director del Serviu, se podrá autorizar el pago, siempre que el precio de la vivienda no exceda del precio señalado en el inciso primero de este número.".
+2º. Modifícase resolución exenta Nº 715, de este Ministerio, de 2013 , en el sentido agregar el siguiente inciso final a su número 5.3:
+"Si la operación de compraventa considera crédito hipotecario, excepcionalmente mediante resolución fundada del Director del Serviu, se podrá autorizar el pago, siempre que el precio de la vivienda no exceda del precio señalado en el inciso primero de este número.".
