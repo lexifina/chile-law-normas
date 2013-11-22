@@ -4,5 +4,5 @@
 .
 .
 .
-3. Los recursos comprometidos conforme al Resuelvo 2. de la presente resolución, para los grupos seleccionados en el concurso cuyo cierre de postulación se efectuó el día 30 de mayo de 2013, establecido por resolución exenta Nº 2.671 (V. y U.), de 2013, se detallan en el siguiente cuadro, considerando un valor promedio regional:
+3. Los recursos comprometidos conforme al Resuelvo 2. de la presente resolución, para los grupos seleccionados en el concurso cuyo cierre de postulación se efectuó el día 30 de mayo de 2013, establecido por resolución exenta Nº 2.671 (V. y U.), de 2013, se detallan en el siguiente cuadro, considerando un valor promedio regional :
 4. El monto definitivo a considerar para la aplicación del subsidio será determinado al momento de la Calificación Definitiva del proyecto y la adscripción a éste por parte del grupo seleccionado.
