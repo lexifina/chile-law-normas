@@ -1,0 +1,1 @@
+Certificase la extinción de la concesión de radiodifusión sonora en amplitud modulada, señal distintiva CD-104, para la ciudad de Curacautín, IX Región, por vencimiento de plazo, cuyo titular era doña Marina Eugenia Sánchez Tapia, RUT Nº 5.297.433-K, de conformidad con lo dispuesto en el artículo 23º de la ley.
