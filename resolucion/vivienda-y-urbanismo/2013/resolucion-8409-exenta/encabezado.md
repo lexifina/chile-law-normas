@@ -1,0 +1,15 @@
+LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, SISTEMAS SOLARES TÉRMICOS, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD Y FIJA LA DISTRIBUCIÓN DE RECURSOS
+Santiago, 18 de noviembre de 2013.- Hoy se resolvió lo que sigue:
+Núm. 8.409 exenta.- Visto:
+1. El DS Nº 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar, y en especial lo dispuesto en la letra d) de su artículo 13.
+2. La resolución exenta Nº 32, de fecha 4 de enero de 2013, del Ministerio de Vivienda y Urbanismo, que autoriza el otorgamiento de subsidios habitacionales correspondientes a los llamados que se efectúen durante el año 2013 y señala el monto de los recursos destinados, entre otros, a la atención del Programa regulado por el DS Nº 255 (V. y U.), de 2006.
+3. La circular Nº 2, de fecha 17 de enero de 2013, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi Minvu y Directores Serviu, de todas las Regiones, mediante la cual informa el Programa Habitacional del año 2013, y
+Considerando:
+1. Lo señalado en la circular Nº 2, citada en el Visto 3 de la presente resolución y la letra e) de la Glosa 02 asociada a Subtítulo 33, del Ítem 01, de la Ley de Presupuestos del Sector Público (Ley 20.641), que establece que de los recursos considerados en el Título III del Programa de Protección del Patrimonio Familiar, deberá destinarse a lo menos un 10% para aquellos postulantes que desean ampliar su vivienda para recibir a un Adulto Mayor con dependencia económica y/o física.
+2. Lo dispuesto en la letra d) del artículo 13 del DS Nº 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan llamados especiales fijarán las condiciones o requisitos de postulación.
+3. La importancia que tiene para este Ministerio apoyar la Accesibilidad Universal de personas con discapacidad, en especial las que requieren el uso permanente de sillas de ruedas.
+4. Que se debe potenciar las obras de Eficiencia Energética, en especial aquellas destinadas a fomentar el ahorro energético.
+5. Que existen proyectos que han postulado en muchas oportunidades y que no han sido seleccionados a raíz de que el factor de puntaje por Antigüedad de la Postulación señalado en el DS Nº 255 (V. y U.) de 2006, entrega por una sola vez puntaje a los proyectos hábiles no seleccionados, y que este hecho ha generado un desencanto de las familias con el Programa.
+6. Que es importante diferenciar los montos de subsidio de acuerdo a los distintos tipos de obras en el Mejoramiento de la Vivienda y permitir que las familias puedan atender aquellas necesidades que les entreguen mejores condiciones de seguridad y habitabilidad en su vivienda, se ha estimado necesario establecer condiciones especiales.
+7. Que para facilitar la postulación de las familias, se requiere flexibilizar el valor de tasación de la Vivienda Objeto del Programa, dicto la siguiente
+Resolución:
