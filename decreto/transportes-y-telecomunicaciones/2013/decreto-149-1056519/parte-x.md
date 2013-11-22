@@ -1,0 +1,3 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos, señalada en la letra e) de los Vistos otorgada a la empresa Inalámbrica S.A., RUT Nº 99.505.080-K, en el sentido que su nuevo titular es la empresa Austro Internet S.A., RUT Nº 78.872.080-7, ambos con domicilio en Croacia Nº 680, 3º piso, comuna de Punta Arenas, XII Región.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión, de acuerdo a lo establecido en el decreto que otorgó la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
