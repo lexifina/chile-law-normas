@@ -206,23 +206,26 @@ Rubus sachalinensis Cherry leaf roll virus (CLRV)
 Raspberry ring spot virus (RpRSV)
 Vaccinium corymbosum Blueberry leaf mottle virus
 (Arándano Alto) (BLMV)
+Blueberry shock virus
 Blueberry stunt phytoplasma
 Blueberry scorch virus
 Vaccinium angustifolium Blueberry leaf mottle virus
 (Arándano Bajo) (BLMV)
+Blueberry shock virus
 Blueberry stunt phytoplasma
-Vaccinium altomontanum Blueberry stunt phytoplasma
-Vaccinium amoenum
-Vaccinium atrococcum
-Vaccinium ashei Reade
-(Arándano Ojo de Conejo)
-Vaccinium elliottii
-Vaccinium myrtilloides
-Vaccinium stamineum
+Vaccinium altomontanum Blueberry shock virus
+Vaccinium amoenum Blueberry stunt phytoplasma
+Blueberry shock virus
+Vaccinium atrococcum Blueberry shock virus
+Vaccinium ashei Reade Blueberry shock virus
+(Arándano Ojo de Conejo) Blueberry stunt phytoplasma
+Vaccinium elliottii Blueberry shock virus
+Vaccinium myrtilloides Blueberry shock virus
+Vaccinium stamineum Blueberry shock virus
 Vaccinium macrocarpon Sin Declaración Adicional
-(Cranberry)
+(Cranberry) Blueberry shock virus
 Vaccinium vitis-idaea
-(Lingonberry)
+(Lingonberry) Blueberry shock virus
 Vitis spp. Grapevine flavescence
 (Vid) dorée phytoplasma
 Xylella fastidiosa
@@ -322,19 +325,23 @@ Pinus taeda Sin Declaración Adicional
 ORNAMENTALES :
 A. CON DECLARACION ADICIONAL:
 Especie Fitopatógenos a Certificar
-Dianthus spp. Carnation necrotic fleck
-virus (CNFV)
-Carnation ringspot virus
+Dianthus spp. Carnation ringpot virus
 (CRSV)
+Miltoniopsis Cymbidium mosaic virus
+phalaenopsis Odontoglossum ringspot virus
+Zigopelatum Cymbium mosaic virus
+brachypetalum Odontoglossum ringspot virus
 Aronia melanocarpa Apple stem grooving virus
 (ASGV)
 B. SIN DECLARACION ADICIONAL:
 Aster spp. (Aster) Laelia spp. (Orquídea)
 Bletia spp. (Orquídea) Lavandula spp. (Lavándula)
-Bletilla spp. (Orquídea) Lilium spp. (Lilium) Brassolaeliocattleya spp.
+Bletilla spp. (Orquídea) Lilium spp. (Lilium)
+Brassolaeliocattleya spp.
 (Orquídea) Lobelia spp. (Lobelia)
-Catasetum spp. (Orquídea) Lycaste spp. (Orquídea) Cattleya spp. (Orquídea) Magnolia spp. (Magnolia)
-Chrysanthemun
+Catasetum spp. (Orquídea) Lycaste spp. (Orquídea)
+Cattleya spp. (Orquídea) Magnolia spp. (Magnolia)
+Chrysanthemun Miscanthus x giganteus
 morifolium,
 Ch. frutescens, Morus spp. (Morera)
 Ch. parthenium,
@@ -441,6 +448,7 @@ Bromelia spp. Nerine spp.
 Campanuda spp. Ornithogalum spp.
 Cannas pp. Paeonia spp.
 Cortederia spp. Pimpinela spp.
+Platycerium bifurcatum
 Digitalis spp. Podophyllum spp.
 Dracaena spp. Stokesia spp.
 Haemanthus spp. Thuja spp.
@@ -506,11 +514,7 @@ realizará una vez que las plantas se hayan
 desarrollado de tal forma que permita
 extraer parte de la planta como muestra.
 15. El material una vez muestreado deberá permanecer en el Depósito Particular a la espera de los resultados de los análisis.
-16. Los envíos que hayan sido muestreados y se
-encuentren cumpliendo régimen de Depósito
-Particular en un laboratorio, a la espera de
-los resultados de los análisis, podrán ser
-traslados, previa autorización del Servicio a una estructura de confinamiento, de acuerdo a lo establecido en el número 9 de la resolución Nº 633/2003.
+16. Los envíos que hayan sido muestreados y se encuentren cumpliendo régimen de Depósito Particular en un laboratorio, a la espera de los resultados de los análisis, podrán ser traslados, previa autorización del Servicio a una estructura de confinamiento, de acuerdo a lo establecido en el número 9 de la resolución Nº 633/2003.
 17. Si el Depósito Particular corresponde a una estructura de confinamiento, ésta deberá ser de uso exclusivo para el envío. Dentro de ella se deberá mantener el material separado e identificado por variedad/clon.
 Si los Depósitos Particulares corresponden a laboratorios, los materiales se deberán mantener en condiciones de resguardo, separados y claramente delimitados de cualquier otro material vegetal existente en él, debiéndose mantener el envío en bandejas o repisas de uso exclusivo, de manera de conservar la identificación del material. El envío deberá mantenerse separado por especie y variedad/clon y cada envase, tanto del material original como del derivado del mismo, rotulado e identificado. Los antecedentes requeridos para la identificación del material son: número del CDA, nombre o código de la variedad (ambos antecedentes deberán ir necesariamente en la etiqueta del frasco), fecha y número del repique, como mínimo.
 18. En los Depósitos Particulares no podrán realizarse multiplicaciones o repiques, destrucción de material u otras labores de manejo, sin la autorización del Servicio, para lo cual el importador o responsable técnico deberá solicitarlo a la Oficina del Servicio correspondiente, con 24 horas de anticipación. El importador deberá llevar un libro de registro foliado de todas las labores (multiplicaciones, repiques, destrucciones, etc.), el cual deberá contar con los siguientes antecedentes: Número de CDA, fecha de recepción, especie, variedad, cantidad inicial de plantas y envases, tipo de labor, fecha de ejecución de la labor, material resultante y nombre de la persona que registra el evento.
@@ -535,7 +539,6 @@ importador.
 Si el material corresponde a especies del género Prunus afectas al control obligatorio de Plum Pox Virus (PPV), deberá previo a su liberación, comunicar si el material ingresará a un Plantel de Plantas Madres libres de PPV, dando cumplimiento a la normativa vigente para esta plaga.
 23. Los envíos que provengan de Centros Reconocidos oficialmente por el Servicio, según lo establecido en la Res. Nº 2.863 de 2001, no cumplirán con régimen de Depósito Particular.
 24. A solicitud del importador se podrá conducir el Depósito Particular en forma conjunta con el sistema oficial de Certificación de Plantas Frutales dependiente del Departamento de Semillas del Servicio. En este caso, el sistema de certificación deberá atenerse a todas las normas dispuestas en esta resolución, teniendo prioridad las medidas de bioseguridad y los controles requeridos en el proceso de importación. Esta conducción conjunta deberá quedar establecida tanto en la solicitud de importación del material, como en la solicitud de inscripción de certificación de plantas frutales.
-25. Las plantas o partes de plantas cultivadas in
-vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
+25. Las plantas o partes de plantas cultivadas in vitro, que hayan sido modificadas genéticamente, deberán declarar tal condición y someterse a la normativa específica vigente.
 26. Derógase la resolución del Servicio Nº 1.717 de 5 de junio de 1998 y toda otra norma que trate sobre la materia contenida en la presente resolución.
 27. La presente resolución entrará en vigencia 60 días después de su publicación en el Diario Oficial.
