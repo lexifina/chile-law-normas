@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina sobre el Establecimiento y Funcionamiento de Controles Fronterizos Integrados en el Paso Sistema Cristo Redentor, adoptado en Santiago, por Cambio de Notas, de fecha 20 de mayo de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
