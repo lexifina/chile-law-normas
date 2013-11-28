@@ -1,0 +1,2 @@
+Artículo primero: Formalízase la designación de Judith Riquelme Ríos, RUT Nº 10.286.250-3, efectuada por el Colegio de Bibliotecarios de Chile AG, como integrante del Consejo Nacional del Libro y la Lectura, por el período legal de dos años, contados desde el 5 de noviembre de 2013, conforme lo contemplado en la letra i) del artículo 5 de la ley Nº 19.227.
+Se hace presente que, por razones impostergables de buen servicio, la persona cuya designación se formaliza ejercerá sus funciones desde la fecha señalada, sin esperar la total tramitación de la presente resolución.
