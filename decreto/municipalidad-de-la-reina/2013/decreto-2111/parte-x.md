@@ -1,0 +1,1 @@
+1. Apruébase la Ordenanza sobre Prestación de Servicios en Beneficio de la Comunidad para Cumplimiento de Sentencias o Salidas Alternativas, cuyo texto adjunto al presente decreto alcaldicio se entiende formar parte integrante del mismo.
