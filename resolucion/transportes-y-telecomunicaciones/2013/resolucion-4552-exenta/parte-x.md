@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra f) de los Vistos, en el sentido de incorporar en la misma la localidad de Punta Arenas, XII Región, en la modalidad de frecuencia modulada, frecuencias 99,1 y 99,7 MHz, la que, en consecuencia, no estará disponible en el concurso del tercer cuatrimestre de 2013.
