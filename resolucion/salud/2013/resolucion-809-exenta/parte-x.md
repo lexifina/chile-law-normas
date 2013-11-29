@@ -1,0 +1,2 @@
+1º Rectifícase el decreto supremo Nº 47, de 2012 , que aprueba el Reglamento para la Calificación y Certificación de la Discapacidad, del Ministerio de Salud, publicado en el Diario Oficial de fecha 16 de octubre de 2013, en el sentido de dejar establecido que el número "20.144", indicado en su artículo 3º, corresponde a "20.422".
+2º.- Envíese una copia de esta resolución a la Contraloría General de la República, para su debido registro y conocimiento correspondiente.
