@@ -1,0 +1,2 @@
+Artículo único: Fíjense como límites del Monumento Histórico "Iglesia Epifanía del Señor", ubicado en la comuna de Providencia, provincia de Santiago, Región Metropolitana, los correspondientes al predio ubicado en la actualidad, con las numeraciones 430, 470, 488 y 498 de la calle Bellavista, incluyendo desde la línea oficial al fondo del predio, como a continuación se indica:
+El área del polígono tiene una superficie aproximada de 1.015,38 m², según se delimita por el polígono A-B-C-D-E-A del plano adjunto, que forma parte del presente decreto.
