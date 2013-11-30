@@ -1,0 +1,1 @@
+Artículo primero: Renuévese el nombramiento de doña Magdalena Krebs Kaulen, RUT: 7.012.095-K en el cargo de Directora Nacional de la Dirección de Bibliotecas, Archivos y Museos -DIBAM- y Directora de la Biblioteca Nacional, en calidad de directivo grado 2 EUR, del 1º nivel jerárquico de alta dirección pública, a contar del día 1 de octubre de 2013, y por un período de tres años.
