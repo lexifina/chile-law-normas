@@ -1,0 +1,11 @@
+ESTABLECE LOS REQUISITOS PARA INGRESO DE MATERIAL VEGETAL A CUARENTENA POSENTRADA Y DEROGA RESOLUCIONES QUE INDICA
+Núm. 6.383 exenta.- Santiago, 17 de octubre de 2013.- Vistos: La Ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557, de 1980, del Ministerio de Agricultura, sobre Protección Agrícola; el decreto Nº 156, de 1998, del Ministerio de Agricultura, que habilita puertos para la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional; las resoluciones Nos 531, de 1992, 3.280, de 1999, 2.863, de 2001, 3.815, de 2003, 633, de 2003, y 2.878, de 2004, todas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero está facultado para establecer los requisitos fitosanitarios para la importación al país de artículos reglamentados, a fin de prevenir la introducción y dispersión de plagas reglamentadas.
+2. Que las plantas importadas, especialmente las plantas para plantar, son las que representan el mayor riesgo fitosanitario de introducción de plagas cuarentenarias.
+3. Que la Cuarentena Posentrada es una medida fitosanitaria efectiva para verificar la condición fitosanitaria de materiales vegetales, debido a la imposibilidad de verificar la presencia de plagas cuarentenarias en el punto de ingreso.
+4. Que las Estaciones Cuarentenarias son lugares que permiten mantener envíos de plantas importadas, principalmente las plantas para plantar en confinamiento, con el fin de verificar si están o no infestadas de plagas cuarentenarias.
+5. Que es necesario reforzar en forma periódica la conducción de la Cuarentena Posentrada, con los antecedentes técnicos obtenidos por este Servicio, en base a la experiencia adquirida en el manejo de los materiales que han ingresado bajo esta medida fitosanitaria y la operación de los lugares autorizados.
+6. Que es necesario armonizar las definiciones y conceptos de Cuarentena Posentrada con los establecidos por la Convención Internacional de Protección Fitosanitaria en las Normas Internacionales para Medidas Fitosanitarias relacionadas.
+7. Que el desarrollo de una agricultura y silvicultura dinámica y competitiva se basa en la importación de materiales vegetales de alta calidad genética y libres de plagas cuarentenarias.
+Resuelvo:
