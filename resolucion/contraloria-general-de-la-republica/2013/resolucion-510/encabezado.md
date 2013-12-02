@@ -1,0 +1,12 @@
+APRUEBA REGLAMENTO DE SUMARIOS INSTRUIDOS POR LA CONTRALORÍA GENERAL DE LA REPÚBLICA
+Santiago, 10 de octubre de 2013.- Con esta fecha se ha resuelto lo siguiente:
+Núm. 510.- Considerando:
+Que la función pública debe ejercerse con arreglo a los principios de probidad y legalidad consagrados en la Constitución Política de la República, lo que se concreta en el cumplimiento de los deberes u obligaciones y prohibiciones de los funcionarios que es indispensable para la buena marcha de la Administración.
+Que los principios generales de servicialidad, responsabilidad, eficacia, eficiencia e impulsión de oficio del procedimiento, consagrados en la Carta Fundamental y en la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, propenden a la buena administración.
+Que la transgresión a las reglas de la función pública atenta contra el correcto funcionamiento de la organización administrativa, compromete el cumplimiento de su misión de servicio al bien común y tiene como consecuencia jurídica el surgimiento de la correspondiente responsabilidad administrativa.
+Que la debida sanción a la infracción a los deberes estatutarios sólo puede imponerse fundada en un procedimiento disciplinario tramitado con eficacia que restablezca, con inmediatez, el adecuado funcionamiento de la Administración.
+Que el ejercicio de la potestad disciplinaria debe asegurar el derecho a un racional y justo procedimiento, con respeto a las correspondientes garantías individuales.
+Que la Contraloría General de la República está habilitada por su Ley Orgánica Constitucional Nº 10.336 , para incoar procedimientos disciplinarios con arreglo a las bases establecidas en el Título VIII de su referida Ley Orgánica, cuyo sentido y alcance han sido precisados a través de su labor dictaminadora, lo que hace necesario ordenarlas y sistematizarlas armónicamente en el presente reglamento, y
+Vistos: Lo dispuesto en los artículos 19, Nº 3, 98 y 99 de la Constitución Política de la República; en los artículos 15 y 18 de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; en el decreto ley Nº 1.263, de 1975, Orgánico de Administración Financiera del Estado, y las facultades que me confiere la Ley Nº 10.336, Orgánica Constitucional de esta Contraloría General.
+Resuelvo:
+Apruébase el siguiente reglamento de sumarios instruidos por la Contraloría General de la República:
