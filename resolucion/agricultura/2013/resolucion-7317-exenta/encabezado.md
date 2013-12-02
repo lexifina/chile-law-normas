@@ -1,0 +1,10 @@
+ESTABLECE REGULACIONES PARA INGRESO DE MATERIAL VEGETAL A NIVEL DE CUARENTENA POSENTRADA DE CENTROS
+Núm. 7.317 exenta.- Santiago, 25 de noviembre de 2013.- Vistos: La Ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola; el decreto Nº 156 de 1998, del Ministerio de Agricultura que habilita puertos para la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional; las resoluciones Nº 2.878 de 2004, Nº 3.815 de 2003 y Nº 6.383 de 2013 todas del Servicio Agrícola y Ganadero
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero está facultado para establecer los requisitos fitosanitarios para la importación al país de artículos reglamentados a fin de prevenir la introducción y dispersión de plagas reglamentadas.
+2. Que, las plantas para plantar importadas, son las que representan el mayor riesgo fitosanitario de introducción de plagas reglamentadas al Territorio Nacional.
+3. Que, las Estaciones Cuarentenarias, son lugares que permiten mantener envíos de plantas importados, principalmente las plantas para plantar en confinamiento, con el fin de verificar si están o no infestadas de plagas cuarentenarias.
+4. Que, se han revisado y evaluado los procesos dentro de los actuales niveles de confinamiento de las plagas reglamentadas potencialmente asociadas a las plantas que cumplen Cuarentena Posentrada, haciéndose necesario actualizar sus procedimientos.
+5. Que, los materiales que proceden de Centros de Producción Reconocidos en el extranjero, por su alto nivel de tecnología, calidad de sus plantas y buenas prácticas de manejo, mitigan el riesgo del ingreso de plagas, por lo que se ha evaluado como necesario establecer un nivel de Cuarentena Posentrada, diferenciado, respecto de materiales de otras procedencias.
+6. Que el Servicio, considera de alto interés la importación de materiales vegetales desde estos centros, como una medida de mitigación y manejo de riesgos para el desarrollo de una agricultura competitiva.
+Resuelvo:
