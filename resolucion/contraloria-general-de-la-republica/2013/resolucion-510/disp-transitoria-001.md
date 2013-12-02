@@ -1,0 +1,1 @@
+Artículo primero transitorio.- Los sumarios iniciados antes de la entrada en vigencia de la presente resolución, continuarán sustanciándose conforme al procedimiento bajo el cual se ordenó su instrucción. Sin perjuicio de proceder en ellos el recurso señalado en el artículo 38.
