@@ -1,0 +1,3 @@
+Modifícase la resolución exenta Nº 1.820 (V. y U.), de 2003 , que Fija Procedimiento Para Aplicación Práctica del Programa de Pavimentación Participativa, en los términos que se indican:
+1. Reemplázase el artículo 7º Transitorio por el siguiente artículo 7º Transitorio:
+"Durante el año 2013, el día 2 de diciembre será la fecha de cierre en los Servicios de Vivienda y Urbanización para recepción de postulaciones que participan del proceso de selección de proyectos para su visación técnica, y el día 13 de diciembre será la fecha de cierre para recepción de postulaciones en las Secretaría Regionales Ministeriales de Vivienda y Urbanismo.".
