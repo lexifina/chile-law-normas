@@ -1,0 +1,9 @@
+ESTABLECE REGULACIONES PARA INGRESO DE MATERIAL VEGETAL A NIVEL DE CUARENTENA POSENTRADA PREDIAL
+Núm. 7.315 exenta.- Santiago, 25 de noviembre de 2013.- Vistos: La ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola; el decreto Nº 156 de 1998, del Ministerio de Agricultura que habilita puertos para la importación de vegetales, animales, productos y subproductos e insumos agrícolas y pecuarios, al territorio nacional; las resoluciones del Servicio Agrícola y Ganadero Nº 3.815 de 2003 y Nº 6.383 de 2013.
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero está facultado para establecer los requisitos fitosanitarios para la importación al país de artículos reglamentados a fin de prevenir la introducción y dispersión de plagas reglamentadas.
+2. Que, es necesario reforzar en forma periódica la conducción de Cuarentena Posentrada, con los antecedentes técnicos obtenidos por este Servicio, en base a la experiencia adquirida en el manejo de los materiales que han ingresado bajo esta medida fitosanitaria y la operación de los lugares autorizados.
+3. Que, las Estaciones Cuarentenarias son lugares que permiten mantener envíos de plantas importados, principalmente las plantas para plantar en confinamiento, con el fin de verificar si están o no infestadas de plagas cuarentenarias.
+4. Que, se requiere mejorar los niveles de confinamiento de las plagas en las plantas para plantar basado en el comportamiento, biología y naturaleza de las plagas cuarentenarias que pudieran venir asociadas a este material.
+5. Que, derivado de la evaluación del proceso de cuarentena y su funcionamiento se ha hecho necesario establecer niveles de Cuarentena Posentrada, diferenciados en relación al riesgo que presenten los diversos materiales según sus orígenes, manejos y otros aspectos, favoreciendo además su mejor comprensión.
+Resuelvo:
