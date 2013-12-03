@@ -1,0 +1,1 @@
+Artículo 3º transitorio: Los beneficiarios de proyectos financiados con subsidios del DS Nº 174 (V. y U.), de 2005, podrán recibir los incrementos de subsidio que se otorguen de conformidad con lo dispuesto en el inciso quinto del artículo 17 del DS Nº 49 (V. y U.), de 2011.
