@@ -1,0 +1,1 @@
+Artículo 2º transitorio: Lo dispuesto en el número 10 del artículo único del presente decreto no será aplicable a las postulaciones que hayan ingresado al Banco de Grupos Organizados hasta el 31 de enero de 2013, ni a los postulantes individuales a llamados con sitio propio en áreas rurales que se efectúen hasta el 31 de diciembre de 2013.
