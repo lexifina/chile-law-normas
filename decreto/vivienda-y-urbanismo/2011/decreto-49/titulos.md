@@ -9,7 +9,7 @@ Párrafo VII De los reclamos, renuncias, reemplazos y fallecimientos
 Párrafo VIII Del certificado de Subsidio Habitacional
 Párrafo IX De la aplicación del ahorro
 Párrafo X De las obligaciones y prohibiciones que afectan a la vivienda construida o adquirida con aplicación del Subsidio Habitacional y medidas en caso de infracción
-Párrafo XI De los Proyectos de Integración Social
+Párrafo XI De los Proyectos de Integración Social -DEROGADO.
 CAPÍTULO II Estándar técnico de la vivienda y equipamiento en los proyectos habitacionales
 Párrafo I De los requisitos técnicos para los proyectos habitacionales
 CAPÍTULO III Del proceso de presentación y calificación de los proyectos habitacionales y adquisición de viviendas
