@@ -1,0 +1,1 @@
+Amplíase la jurisdicción de don Christian Anthony Olguín Julio, RUN Nº 10.342.364-3, Síndico Privado de Quiebras, quien ejercerá sus funciones en todo el territorio nacional, a contar de la fecha de la publicación del presente decreto en el Diario Oficial.
