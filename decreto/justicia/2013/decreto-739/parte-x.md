@@ -1,0 +1,1 @@
+Exclúyase a don Nicolás Montt Díaz, RUN Nº 4.461.318-2, de la Tercera Nómina Nacional de Síndicos, en la que fue incluido mediante decreto Nº 1.071, de 1983, del Ministerio de Justicia . Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
