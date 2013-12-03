@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Willimapu (Tierra del Sur)", con domicilio en la Provincia de Cautín, Novena Región de la Araucanía.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 16 de agosto de 2010, 26 de enero y 8 de junio, ambas de 2011; 18 de julio y 26 de noviembre, ambas de 2012, todas otorgadas ante el Notario Público de Temuco don Jorge Elías Tadres Hales.
