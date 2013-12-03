@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Modifícase el artículo 4º transitorio del DS Nº 49 (V. y U.), de 2011 , en el sentido de reemplazar la locución "llamados regulares y especiales" por la expresión "llamados regulares, especiales y asignaciones directas".
