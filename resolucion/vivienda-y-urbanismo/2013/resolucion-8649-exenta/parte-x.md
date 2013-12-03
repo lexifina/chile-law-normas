@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 6.606 (V. y U.), de fecha 6 de septiembre de 2013 , en el sentido de reemplazar en el resuelvo 3., la frase "al 30 de agosto de 2013" por la expresión "al 4 de diciembre de 2013".
+2. Modifícase la resolución exenta Nº 7.084 (V. y U.), de fecha 3 de octubre de 2013 , en el sentido de reemplazar en el resuelvo 3., la locución "al 30 de septiembre de 2013" por la expresión "al 29 de noviembre de 2013".
+3. Establécese que las resoluciones exentas Nº 6.606 y Nº 7.084, ambas (V. y U.), de 2013, se mantendrán vigentes en todo aquello que no ha sido modificado por la presente resolución.
