@@ -1,0 +1,1 @@
+Artículo único.- Para los efectos de acreditar que en el año 2013, se cumple con lo previsto en los artículos 3º y 7º del decreto supremo Nº 117, de 2001, los sostenedores tendrán un plazo de 30 días contados desde la fecha de publicación en el Diario Oficial del presente decreto.
