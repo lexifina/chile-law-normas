@@ -1,0 +1,1 @@
+Créase en Puente Alto una Quinta Notaría, para el servicio de las comunas que constituyen el territorio jurisdiccional del Juzgado Civil con ese asiento, la que deberá establecer su oficio en la comuna de Pirque.
