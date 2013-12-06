@@ -1,0 +1,7 @@
+PROHÍBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN LOS DÍAS QUE SE SEÑALAN POR RUTAS Nº 68 Y G-68
+Núm. 6.445 exenta.- Santiago, 2 de diciembre de 2013.- Visto: La ley Nº 18.059, de 1981, del Ministerio de Transportes y Telecomunicaciones; la resolución Nº 59, de 1985, de la misma Secretaría de Estado señalada; el artículo Nº 113 del DFL Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que fija texto refundido, coordinado y sistematizado de la Ley de Tránsito; el oficio Nº 1.561, de 18 de noviembre de 2013, del Jefe de Zona Metropolitana de Carabineros de Chile, y demás normativa que resulte aplicable.
+Considerando:
+1. Que mediante el oficio Nº 1.561, de 18 de noviembre de 2013, el Jefe de Zona Metropolitana de Carabineros de Chile solicita autorización de esta Secretaría Regional para suspender el tránsito en las rutas 68 (Santiago - Valparaíso) y G-68 (Cuesta Barriga), en las fechas y horarios que indica, con motivo del masivo desplazamiento que se producirá con ocasión de la peregrinación religiosa al "Santuario de Lo Vásquez".
+2. Que es necesario otorgar las mayores condiciones de seguridad posibles en el desplazamiento de vehículos y peatones por las rutas señaladas.
+3. Que por lo expuesto, existe una causa justificada en los términos del artículo 113 del DFL Nº 1/2007 citado en el Visto para disponer la medida que se establece en el resuelvo del presente acto administrativo.
+Resuelvo:
