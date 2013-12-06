@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 19 de agosto de 2013, la renuncia voluntaria presentada por doña Sandra Amar Mancilla, RUN Nº 7.164.804-4, al cargo de Secretaria Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial Región de Magallanes y Antártica Chilena.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo ni tiene cargos pendientes.
