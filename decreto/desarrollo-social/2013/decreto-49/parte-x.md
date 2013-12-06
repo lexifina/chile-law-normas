@@ -1,0 +1,2 @@
+1º. Acéptase, a contar del 13 de agosto de 2013, la renuncia voluntaria presentada por don Juan Manuel Fuenzalida Cobo, RUN Nº 9.494.837-1, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial Región de Coquimbo.
+2º. Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
