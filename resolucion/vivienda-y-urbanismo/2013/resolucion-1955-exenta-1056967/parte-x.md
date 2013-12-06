@@ -1,0 +1,5 @@
+1.- Instrúyase un procedimiento sancionatorio en contra de la Empresa Constructora, Inmobiliaria y Comercial Coninco Limitada, RUT 78.059.590-6, domiciliada en 1 Poniente número 18, población Vergara, Viña del Mar, representada por Miguel Ángel Herrera Atherton, del mismo domicilio que su representada, en virtud de lo dispuesto en el artículo 3 y letra d) del artículo 11 del decreto supremo Nº 63, de 1997, que aprueba el Reglamento del Registro Nacional de Constructores de Viviendas Sociales, Modalidad Privada.
+2.- Suspéndase provisoriamente del registro a la empresa individualizada en el resuelvo precedente, hasta el término del procedimiento sancionatorio, en virtud de la facultad establecida en el artículo 32 de la ley 19.880.
+3.- Desígnese a doña Kattia Cathalifaud Fernández, abogada de esta Seremi, cargo a Contrata, asimilado a grado 7 de la Escala Única de Sueldos, con este domicilio, a cargo de la instrucción del procedimiento.
+4.- Concédase un plazo de diez días hábiles a la empresa Constructora a fin de que efectúe sus descargos.
+5.- Notifíquese por carta certificada la presente resolución a la EGIS referida precedentemente.
