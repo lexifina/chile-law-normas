@@ -1,0 +1,1 @@
+1. Declárese, a contar del día 22 de octubre de 2013, la vacancia del cargo de Director Nacional del Servicio de Registro Civil e Identificación, Directivo, Grado 1ºC de la Escala Única de Sueldos de ese Servicio.
