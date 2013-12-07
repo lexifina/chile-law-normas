@@ -1,0 +1,1 @@
+Exclúyase a doña Elisabeth Sescovich Pequeño, RUN Nº 6.062.227-2, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto Nº 1.250, de 1999, del Ministerio de Justicia. Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
