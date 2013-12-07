@@ -1,0 +1,8 @@
+EXCLUYE A LA SÍNDICO DOÑA ELISABETH SESCOVICH PEQUEÑO DE LA TERCERA NÓMINA NACIONAL DE SÍNDICOS
+Santiago, 19 de noviembre de 2013.- Hoy se decretó lo que sigue:
+Núm. 781.- Vistos: Lo dispuesto en el artículo 32 Nº 10 de la Constitución Política de la República; en el Libro IV del Código de Comercio; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "por orden del Presidente de la República"; en el decreto Nº 1.250, de 1999, del Ministerio de Justicia, que nombra e incluye a doña Elisabeth Sescovich Pequeño en la Tercera Nómina Nacional de Síndicos; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; lo señalado en el oficio ord. S.Q. Nº 1951, de 2013, de la Superintendencia de Quiebras; y,
+Considerando:
+1.- Que, por decreto Nº 1.250, de 1999, del Ministerio de Justicia , se nombró a doña Elisabeth Sescovich Pequeño, RUN Nº 6.062.227-2, como Síndico Privado de Quiebras y se le incluyó en la Tercera Nómina Nacional de Síndicos, fijada por decreto Nº 1.071, de 1983, del Ministerio de Justicia .
+2.- Que, con fecha 22 de julio de 2013, la Sra. Sescovich Pequeño presentó su renuncia al cargo de Síndico Privado de Quiebras, la que fue informada favorablemente por la Superintendencia de Quiebras, según consta en oficio ord. S.Q. Nº 1.951, de 12 de septiembre de 2013.
+3.- Que, en atención a lo señalado precedentemente, los antecedentes acompañados y en la causal contemplada en el Nº 9 del artículo 22 del Libro Cuarto del Código de Comercio, corresponde excluir de la señalada nómina a la Sra. Sescovich Pequeño.
+Decreto:
