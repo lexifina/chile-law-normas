@@ -1,0 +1,2 @@
+Artículo único.- Apruébanse las adecuaciones al plan y programas de estudios de la carrera de Técnico en Enfermería del Centro de Formación Técnica Ceponal, que se encuentran anexas y forman parte del presente decreto. Modifícase, en consecuencia, el decreto exento Nº 1.485, de 23 de septiembre de 2010, de Educación , en el sentido de incorporar dichas adecuaciones.
+Las adecuaciones que se aprueban mediante este decreto, podrán aplicarse a contar de agosto del año 2014.
