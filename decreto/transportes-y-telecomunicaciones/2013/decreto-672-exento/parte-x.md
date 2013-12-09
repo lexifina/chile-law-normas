@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Onda Corta para la ciudad de Concepción, VIII Región, señal distintiva CE-606, individualizada en la letra f) de los Vistos, cuyo titular era la Universidad de Concepción, RUT Nº 81.494.400-K.
