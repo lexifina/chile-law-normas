@@ -1,0 +1,2 @@
+1º Prorrógase la vigencia de los certificados de aprobación de eficiencia energética para los productos refrigeradores, congeladores y refrigeradores-congeladores, con fecha de expiración en el tiempo que corre entre el 01.01.2013 y el 01.01.2015, por 12 meses contados desde una vez que ha transcurrido un año del certificado de tipo o seguimiento vigente, según sea el caso.
+2º La presente resolución anula y reemplaza la resolución de prórroga transitoria RE Nº1.650, de fecha 29.07.2013.
