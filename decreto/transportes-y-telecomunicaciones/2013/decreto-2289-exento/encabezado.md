@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 122, DE 1991
+Núm. 2.289 exento.- Santiago, 26 de noviembre de 2013.- Visto: Lo dispuesto en el artículo 3º de la ley Nº 18.696, el D.F.L. Nº1 de 2007 del Ministerio de Transportes y Telecomunicaciones y Ministerio de Justicia, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.290 de Tránsito; el decreto supremo Nº 122, de 1991, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, demás normas pertinentes.
+Considerando: Que, es necesario adecuar los términos del decreto supremo Nº 122, de 1991, del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes, para incorporar los requisitos de la normativa internacional aplicable a los buses en sus países de origen y hacerla compatible con la reglamentación local.
+Decreto:
