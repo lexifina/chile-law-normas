@@ -1,0 +1,4 @@
+LEY NÚM. 20.710
+REFORMA CONSTITUCIONAL QUE ESTABLECE LA OBLIGATORIEDAD DEL SEGUNDO NIVEL DE TRANSICIÓN Y CREA UN SISTEMA DE FINANCIAMIENTO GRATUITO DESDE EL NIVEL MEDIO MENOR
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de reforma constitucional:
