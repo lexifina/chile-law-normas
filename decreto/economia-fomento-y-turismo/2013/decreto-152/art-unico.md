@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 1 de octubre de 2013, la renuncia voluntaria presentada por don Matías Mori Arellano al cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras.
