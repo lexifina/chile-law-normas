@@ -1,2 +1,0 @@
-1.- Derógase el decreto exento (V. y U.), Nº 1.155, de 2012.
-2.- Establécese que durante la ausencia o impedimento del Secretario Regional Ministerial de la Región del Maule, grado 4 EUR, dicho cargo será subrogado en primer lugar por don José Alejandro Palavecino Aceitón, RUN Nº 7.521.339-5, en segundo lugar por Óscar Alberto Pennanen Solar, RUN Nº 12.150.380-8, y en tercer lugar por doña Teresa del Carmen Ahumada Villarroel, RUN Nº 5.312.366-K, todos ellos funcionarios de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
