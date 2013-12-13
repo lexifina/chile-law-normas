@@ -1,0 +1,2 @@
+10. INFORME TÉCNICO Y FINANCIERO Y RENDICIONES DE CUENTA
+El beneficiario deberá hacer entrega de un Informe Técnico y Financiero, cuyas especificaciones se contendrán en el Contrato de Subsidio, el que deberá dar cuenta de la ejecución de las actividades del Proyecto y contener la rendición de los recursos del subsidio invertidos en el proyecto, de conformidad con la resolución Nº 759, de 2003, de Contraloría General de la República, o de la norma que la reemplace.
