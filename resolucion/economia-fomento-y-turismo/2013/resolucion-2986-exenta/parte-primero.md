@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona Infectada por el Virus de la Anemia Infecciosa del Salmón (ISAv) el área que comprende un halo de 5 millas náuticas en torno al Centro de Cultivo Arbolito, que forma parte de la ACS 18B, inscrito en el Registro Nacional de Acuicultura con el número 110.492, cuyas coordenadas UTM son: X 608307,8457 Y 5088653,1174.
