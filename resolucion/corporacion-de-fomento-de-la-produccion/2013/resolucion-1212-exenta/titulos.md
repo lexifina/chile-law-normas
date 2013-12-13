@@ -1,0 +1,1 @@
+2º Aprúebase el texto refundido del Reglamento del "Programa de Apoyo a la Inversión en Zonas de Oportunidades", cuyo texto es el siguiente: REGLAMENTO DEL "PROGRAMA DE APOYO A LA INVERSIÓN EN ZONAS DE OPORTUNIDADES"
