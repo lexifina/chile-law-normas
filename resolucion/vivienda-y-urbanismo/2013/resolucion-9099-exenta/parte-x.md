@@ -1,0 +1,2 @@
+1. Modifícase el numeral V.2. de las Bases Administrativas del Concurso Público Internacional denominado "Torre Antena Santiago", que contiene el Cronograma General del Concurso, en lo que se refiere al lugar de acceso y fecha de la visita a terreno establecida, actividad que se realizará de acuerdo a lo indicado a continuación:
+2. Publíquese la presente resolución modificatoria en el Diario Oficial y en el sitio web del Ministerio de Vivienda y Urbanismo www.antenasantiago.cl.
