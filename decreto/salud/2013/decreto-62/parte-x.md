@@ -1,0 +1,4 @@
+1.- Desígnase a la Dra. María Angélica Barría Schulmeyer, RUN 6.772.207-8, en el cargo de Directora del Servicio de Salud Araucanía Sur, grado 2 EUS, 100% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años, a contar del 2 de diciembre de 2013.
+2.- Déjase constancia que esta designación corresponde a la primera renovación del nombramiento original contenido en el decreto supremo Nº 120, del 30 de noviembre de 2010, del Ministerio de Salud.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4.- Impútese el gasto correspondiente al Subtítulo 21, Gastos en Personal, del Presupuesto del Servicio de Salud Araucanía Sur.
