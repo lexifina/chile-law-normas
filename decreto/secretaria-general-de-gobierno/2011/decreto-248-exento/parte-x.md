@@ -26,12 +26,12 @@ Justicia, Región de la Araucanía).
 3.- Álvaro Alexis Seguel Pérez (SEREMI del Trabajo
 y Previsión Social, Región de la Araucanía).
 e) Región de Los Ríos:
-1. Cristhian Cancino Gunckel (Seremi de Bienes
+1.- Cristhian Cancino Gunckel (Seremi de Bienes
 Nacionales, Región de Los Ríos).
-2. Juan Enrique Hoffmann Flandes (Seremi de
-Agricultura, Región de Los Ríos).
-3. Jorge Méndez Álvarez (Seremi del Trabajo,
-Región de Los Ríos).
+2- lñaki Larraza Alberdi (Seremi de Transportes
+y Telecomunicaciones, Región de Los Ríos).
+3.- Jorge Méndez Álvarez (Seremi del Trabajo
+y Previsión Social, Región de Los Ríos).
 f) Región de Magallanes y Antártica Chilena
 1.- María Isabel Iduya Landa (Seremi de Salud,
 Región de Magallanes y Antártica Chilena).
