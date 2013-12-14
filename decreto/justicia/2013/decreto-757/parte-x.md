@@ -1,0 +1,3 @@
+1.- Cancélase la personalidad jurídica de la entidad denominada "Fundación para la Acción Vecinal y Comunal", la cual puede usar indistintamente el nombre de "Fundacion Avec", concedida por decreto supremo Nº 909, de 6 de julio de 1990 , de este Ministerio.
+2.- Pasen los bienes al Arzobispado de Santiago, de acuerdo a lo dispuesto en el artículo vigésimo tercero de sus estatutos.
+3.- Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, según lo dispone el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
