@@ -1,0 +1,1 @@
+Artículo único: Promúlganse las Enmiendas de 2010 que enmienda el Anexo VI del Protocolo de 1997 del Convenio Internacional para Prevenir la Contaminación por los Buques, 1973, (Marpol 73/78), adoptadas mediante las resoluciones: MEPC.190(60), de 26 de marzo de 2010, y MEPC.194(61), de 1 de octubre de 2010; cúmplanse y publíquense en la forma establecida en la ley Nº 18.158.
