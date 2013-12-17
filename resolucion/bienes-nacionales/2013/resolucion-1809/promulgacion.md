@@ -1,0 +1,1 @@
+Anótese, regístrese, notifíquese a los afectados y archívese.- Por orden del Subsecretario y a Requerimiento del Intendente Regional", Gerardo Carvallo Castillo, Secretario Regional Ministerial de Bienes Nacionales, Región del Libertador General Bernardo O'Higgins.- Wladimir Román Miquel, Intendente Regional, Región del Libertador General Bernardo O'Higgins.
