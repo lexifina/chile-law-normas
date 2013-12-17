@@ -1,0 +1,3 @@
+I.- Establécense las Normas Urbanísticas aplicables al área identificada en la Memoria Explicativa que se adjunta a folios 01 al 05 y graficadas en el Plano PRCQ - AU Nº 5, que constan en el expediente de esta resolución, todos los cuales forman parte del presente decreto y pasan a formar parte integrante del Plan Regulador de la comuna de Quilpué.
+II.- Remítase copia del expediente del presente decreto a la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, para lo cual pasen los antecedentes al Departamento de Asesoría Urbana.
+III.- Publíquese el presente decreto en el Diario Oficial.
