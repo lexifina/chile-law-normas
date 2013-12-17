@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 4 de julio de 2013, la renuncia voluntaria presentada por don Daniel Pardo López al cargo de Director Nacional Provisional y Transitorio del Servicio Nacional de Turismo.
