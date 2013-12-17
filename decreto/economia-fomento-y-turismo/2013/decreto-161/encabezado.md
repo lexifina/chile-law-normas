@@ -1,0 +1,7 @@
+CREA EL PREMIO NACIONAL DE INNOVACIÓN
+Núm. 161.- Santiago, 14 de octubre de 2013.- Visto: Lo dispuesto en los artículos 24 y 32 Nº 6 de la Constitución Política de la República; y en el resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que la innovación es un pilar fundamental para mejorar la productividad y competitividad de nuestra economía en pro de que Chile alcance el crecimiento y desarrollo necesario para derrotar la pobreza hacia fines de esta década.
+2. Que su Excelencia el Presidente de la República ha declarado el año 2013 como el Año de la Innovación.
+3. Que se ha estimado de toda conveniencia la institución de un premio destinado a reconocer a quienes se destaquen por su creatividad y aporte trascendente a la cultura innovadora; anunciado, además, por su Excelencia el Presidente de la República en su mensaje presidencial del año 2012.
+Decreto:
