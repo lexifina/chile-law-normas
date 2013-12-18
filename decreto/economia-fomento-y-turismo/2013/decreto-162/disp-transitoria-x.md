@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones reglamentarias establecidas en el numeral 2, del artículo único del presente decreto, entrarán en vigencia para las subastas que se realicen para el sector pesquero artesanal de la cuota global anual de la pesquería de Bacalao de profundidad a partir del año 2014.
