@@ -1,0 +1,1 @@
+Artículo primero: Declárase, conforme lo establecido en el punto 8.15.4.2 de la RE Nº 1577, citada en Vistos, como Zona de vigilancia por el Virus de la Anemia Infecciosa del Salmón (ISAv), a las Agrupaciones de Concesiones Números 2, 12A y 12B.
