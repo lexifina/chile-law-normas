@@ -1,0 +1,9 @@
+1º.- Establécese que el Núcleo Familiar postulante deberá tener un ingreso mínimo mensual promedio de 8 Unidades de Fomento y éste no podrá exceder de 25, según su valor vigente al último día del mes anterior al del periodo de postulación.
+2º.- El puntaje de la Ficha de Protección Social del Núcleo Familiar postulante no podrá exceder de 13.484 puntos.
+3º.- La fórmula para determinar el puntaje de vulnerabilidad social en la postulación es la siguiente:
+PtjeVS = (13.484 - PtjeFPS)
+100
+Donde:
+PtjeVS : Es el puntaje de vulnerabilidad social.
+PtjeFPS : Es el puntaje obtenido por la familia postulante en la Ficha de Protección Social.
+En caso que el producto del cálculo de la fórmula arriba descrita resultare un valor negativo, éste se deberá considerar como cero.
