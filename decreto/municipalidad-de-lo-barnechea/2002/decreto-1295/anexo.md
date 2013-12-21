@@ -1329,14 +1329,14 @@ U. y C. U. y C.
 1.- Aquellos terrenos que, por sus condiciones especiales, estén imposibilitados de cumplir con el tamaño mínimo predial, por estar limitados por vialidad o áreas verdes públicas o privadas, o estar rodeado por sitios consolidados con densificación, la superficie predial mínima será de 1.200 m² para todos los usos
 2. ELIMINADO.
 Zona E "Equipamiento Educacional"
-Esta zona está constituida por los sitios numerados del I. al VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
-EQUIPAMIENTO DE EDUCACI ÓN
+Esta zona está constituida por l os sitios numerados del I. al VIII. en el listado que se incluye a continuación, los que se grafican en el plano MPRC-LB-16.
+EQUIPAMIENTO DE EDUCACIÓN
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos y Restringidos
 a.1 Equipamiento:
 Nota: Se permitirán todas aquellas actividades complementarias al destino educacional.
 b.) Usos Prohibidos
-Tod os aquellos que no estén expresamente permitidos.
+Todos aquellos que no estén expresamente permitidos.
 CONDICIONES DE EDIFICACIÓN
 ZONA F "LA ERMITA DE SAN ANTONIO"
 CONDICIONES DE USO DE SUELO
@@ -1543,7 +1543,7 @@ vano en 1° y 2°
 pisos.
 Adosamiento O. Gral. de U. y C.
 a.1.1) Condiciones de excepción - Sub-Zona J1 "La Dehesa Antigua"
-En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Camino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
+En el área denominada "La Dehesa Antigua", cuyos límites generales (excluidas las zonas M, N y O del presente instrumento) son: Límite poniente del Pueblo de Lo Barnechea, Ejes de Avda. El Rodeo, Estero Las Hualtatas, Cam ino de la Villa, Camino Turístico Sur y calle Raúl Labbé, se podrá:
 CONDICIONES DE EDIFICACIÓN
 a.2) Equipamiento:
 a.2.1) Equipamiento menor.
@@ -1612,7 +1612,7 @@ CONDICIONES DE USO DE SUELO
 a.) Usos permitidos y restringidos
 a.1) Residencial
 a.2) Equipamiento:
-El equipamiento permitido en la Circunvalación Vial será de las siguientes clases y actividades, segú n los tramos que a continuación se indican:
+El equipamiento permitido en la Circun valación Vial será de las siguientes clases y actividades, según los tramos que a continuación se indican:
 i) Camino Los Trapenses, tramo Valle de la Unión - Av. Paseo Pie Andino:
 .
 ii) Av. Paseo Pie Andino tramo Camino Los Trapenses - El Rodeo; El Rodeo tramo Paseo Pie Andino - J.A. Délano; José Alcalde Délano tramo El Rodeo - Camino Los Trapenses; y Camino Los Trapenses, tramo José Alcalde Délano - Valle La Unión:
@@ -1627,18 +1627,18 @@ a.6) Espacio Público
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíben las plantas de tratamiento de aguas servidas.
 CONDICIONES DE SUBDIVISIÓN
-La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un deter minado predio.
+La superficie predial mínima establecida en el siguiente cuadro, es una norma urbanística aplicable solo a los procesos de urbanización del suelo, relativos a los casos en que se solicite la subdivisión, loteo o división afecta de un determinado predio.
 .
-CONDICIONES DE EDIFICACIÓN
+CON DICIONES DE EDIFICACIÓN
 .
 Sub-zona L1 "Densificación Circunvalación Vial"
 Corresponde al subsector residencial exclusivo dentro de la Circunvalación Vial, graficado en el Plano MPRC-LB-18.
 CONDICIONES DE USO DE SUELO
 a.) Usos Permitidos
 a.1) Residencial
-CONDICIONES D E SUBDIVISIÓN
+COND ICIONES DE SUBDIVISIÓN
 .
-CONDICIONES DE EDIFICACIÓN
+CON DICIONES DE EDIFICACIÓN
 .
 b.) Usos de Suelo Prohibidos
 Todos aquellos que no estén expresamente permitidos o que no cumplan con las exigencias establecidas para los usos restringidos. En forma explícita se prohíbe el uso de suelo equipamiento.
