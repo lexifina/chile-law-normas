@@ -1,0 +1,1 @@
+Artículo primero: Modifícase la R.E. Nº 1.626, citada en Vistos, sólo en cuanto a que se fija como segundo descanso sanitario para la ACS 45 el período comprendido entre los meses febrero y abril de 2015.
