@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 9.765 de 10 de diciembre de 2013 del Servicio Nacional de Capacitación y Empleo, se establece la obligatoriedad del uso del sistema de control de asistencia para cursos a distancia-elearning que se ejecuten por los organismos técnicos de capacitación.
