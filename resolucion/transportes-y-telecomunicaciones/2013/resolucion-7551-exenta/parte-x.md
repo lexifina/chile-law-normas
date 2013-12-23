@@ -1,0 +1,3 @@
+1.- Prohíbase, desde la publicación en el Diario Oficial de la presenta resolución y hasta el 30 de septiembre de 2015, inclusive, la circulación de todo tipo de vehículos motorizados por el Pasaje Vicuña Subercaseaux, desde calle Hermanos Amunátegui, hasta 41,80 metros hacia el Poniente.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
+3.- La presente resolución comenzará a regir desde su publicación en el Diario Oficial.
