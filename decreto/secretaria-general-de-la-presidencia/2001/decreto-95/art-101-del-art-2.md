@@ -1,2 +1,0 @@
-Artículo 101.- En el permiso para la construcción de las obras a que se refiere el artículo 294 del D.F.L. Nº 1.122 de 1981, del Ministerio de Justicia, Código de Aguas, los requisitos para su otorgamiento y los contenidos técnicos y formales necesarios para acreditar su cumplimiento, serán los que se señalan en el presente artículo.
-En el Estudio o Declaración de Impacto Ambiental, según sea el caso, se deberán señalar las medidas, condiciones y antecedentes que permitan comprobar que la obra no producirá la contaminación de las aguas.
