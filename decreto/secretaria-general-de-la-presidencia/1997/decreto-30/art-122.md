@@ -1,1 +1,0 @@
-Artículo 122.- Previo acuerdo adoptado por la respectiva Comisión Regional del Medio Ambiente, las resoluciones de mero trámite que incidan en procesos de evaluación de impacto ambiental que se promuevan ante ellas, serán dictadas por el Secretario.
