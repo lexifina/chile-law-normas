@@ -1,2 +1,0 @@
-Artículo 99.- En el permiso para la caza o captura de los ejemplares de animales de las especies protegidas, a que se refiere el artículo 9º de la Ley Nº 4.601, sobre Caza, los requisitos para su otorgamiento y los contenidos técnicos y formales necesarios para acreditar su cumplimiento, serán los que se señalan en el presente artículo.
-En el Estudio o Declaración de Impacto Ambiental, según sea el caso, se deberán señalar las medidas y/o condiciones ambientales adecuadas para la utilización sustentable de las especies protegidas.
