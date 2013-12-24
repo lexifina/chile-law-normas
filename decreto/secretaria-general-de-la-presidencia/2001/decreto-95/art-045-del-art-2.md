@@ -1,3 +1,0 @@
-Artículo 45.- Las organizaciones ciudadanas y las personas naturales a que se refiere el artículo 28 de la Ley, cuyas observaciones no hubieren sido debidamente ponderadas en los fundamentos de la respectiva resolución, podrán presentar recurso de reclamación ante la autoridad superior de la que la hubiere dictado, dentro de los quince días siguientes a su notificación.
-El recurso deberá indicar qué observaciones, de aquellas formuladas en la oportunidad legal, no fueron debidamente ponderadas, y los fundamentos de dicho reclamo.
-El recurso no suspenderá los efectos de la resolución recurrida.

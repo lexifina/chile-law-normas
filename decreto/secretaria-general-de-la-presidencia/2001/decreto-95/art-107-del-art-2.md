@@ -1,7 +1,0 @@
-Artículo 107.- Si el titular del proyecto o actividad, junto con la presentación del Estudio de Impacto Ambiental, presentare una póliza de seguro que cubra el riesgo por daño al medio ambiente, en el plazo a que se refiere el inciso primero del artículo 15 de la Ley, podrá obtener una autorización provisoria para iniciar el proyecto o actividad, bajo su propia responsabilidad, sin perjuicio de lo que la autoridad resuelva en definitiva en conformidad a la Ley y al presente Reglamento.
-Para tales efectos, el titular del proyecto o actividad deberá presentar una solicitud de autorización provisoria, la que deberá contener, a lo menos, lo siguiente:
-a) La identificación del proyecto y de su Estudio de Impacto Ambiental.
-b) La identificación y descripción pormenorizada de las obras respecto a las cuales se solicita autorización provisoria, y de las medidas que se adoptarán para hacerse cargo de los impactos ambientales asociados a dichas obras.
-c) Una lista de los permisos ambientales sectoriales que se requieren para ejecutar las obras respecto a las cuales se solicita autorización provisoria.
-d) La póliza de seguro a que se refiere el presente Título y los antecedentes que justifiquen el monto total asegurado que se indique en dicha póliza.
-Una vez presentada la solicitud a que se refiere el inciso anterior, no se aceptará posteriormente la inclusión en ésta, de partes, menciones, anexos u otros antecedentes, sin perjuicio de los requerimientos que la Comisión respectiva pudiere efectuar.

@@ -1,8 +1,0 @@
-Artículo 88.- En el permiso para establecer un apilamiento de residuos mineros a que se refiere el inciso 2º del artículo 233 y botaderos de estériles a que se refiere el artículo 318, ambos del D.S. Nº 72/85 del Ministerio de Minería, Reglamento de Seguridad Minera, los requisitos para su otorgamiento y los contenidos técnicos y formales necesarios para acreditar su cumplimiento, serán los que se señalan en el presente artículo.
-En el Estudio o Declaración de Impacto Ambiental, según sea el caso, se deberán señalar las medidas apropiadas para el adecuado drenaje natural o artificial, que evite el arrastre del material depositado, para lo que será necesario presentar la descripción del plan indicando:
-a) Suelo, considerando la descripción del uso del suelo, de su capacidad de uso, clasificación según aptitud y características edafológicas.
-Además deberá indicarse si se encuentra regulado por algún instrumento de planificación territorial o si forma parte de un área bajo protección oficial.
-b) Subsuelo, considerando su estratigrafía y permeabilidad.
-c) Calidad del aire, clima y/o meteorología, considerando niveles de material particulado y otros contaminantes atmosféricos relevantes, así como temperatura, humedad, precipitaciones y vientos.
-d) Geología y geomorfología, considerando riesgos de remoción en masa, volcánicos, geomorfológicos y sísmicos, en relación a estructuras geológicas, así como las condiciones de superficie.
-e) Hidrogeología e hidrología, considerando la eventual perturbación de flujos de agua subterránea o superficiales, ya sea por contaminación o por uso, incluyendo un plano de la hoya hidrográfica involucrada, que contenga la identificación de zonas habitadas.
