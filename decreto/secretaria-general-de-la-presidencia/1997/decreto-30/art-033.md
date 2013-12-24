@@ -1,1 +1,0 @@
-Artículo 33.- En casos calificados y debidamente fundados, el Presidente de la Comisión respectiva podrá, por una sola vez, ampliar el plazo a que se refiere el inciso tercero del artículo 18 de la Ley, hasta por treinta días. Dicha ampliación deberá ser notificada al titular del proyecto o actividad.
