@@ -1,1 +1,0 @@
-Artículo 14.- Las Declaraciones de Impacto Ambiental deberán presentarse bajo la forma de una declaración jurada, en la cual se expresará que se cumple con la legislación ambiental vigente, acompañando todos los antecedentes que permitan al órgano competente evaluar si su impacto ambiental se ajusta a las normas ambientales vigentes.

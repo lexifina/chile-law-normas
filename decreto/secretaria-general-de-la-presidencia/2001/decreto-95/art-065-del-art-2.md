@@ -1,2 +1,0 @@
-Artículo 65.- Todos los permisos o pronunciamientos de carácter ambiental, que de acuerdo con la legislación vigente deban o puedan emitir los organismos del Estado, respecto de proyectos o actividades sometidos al sistema de evaluación, serán otorgados a través de dicho sistema, de acuerdo a las normas de la Ley y de este Título.
-Los permisos ambientales sectoriales, los requisitos para su otorgamiento, y los contenidos técnicos y formales para acreditar su cumplimiento, son los que se señalan en el presente Título.

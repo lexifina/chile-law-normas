@@ -1,1 +1,0 @@
-Artículo 124.- Tratándose de modificaciones de proyectos o actividades, la calificación ambiental deberá recaer sobre aquéllas y no sobre los proyectos o actividades existentes, aunque la evaluación de impacto ambiental considerará la suma de los impactos provocados por las modificaciones y los proyectos o actividades existentes.
