@@ -1,1 +1,0 @@
-Artículo 110.- El seguro por daño ambiental será contratado en beneficio de la Comisión Nacional del Medio Ambiente, y la cantidad o suma asegurada ingresará al Fondo de Protección Ambiental, para reparar el daño al medio ambiente causado por el siniestro.
