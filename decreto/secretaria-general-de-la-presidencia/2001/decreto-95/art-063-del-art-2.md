@@ -1,1 +1,0 @@
-Artículo 63.- El Plan de Seguimiento Ambiental de un proyecto o actividad tiene por finalidad asegurar que las variables ambientales relevantes que dieron origen al Estudio de Impacto Ambiental evolucionan según lo establecido en la documentación que forma parte de la evaluación respectiva.

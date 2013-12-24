@@ -1,1 +1,0 @@
-Artículo 51.- Una vez publicado el extracto a que se refiere el artículo anterior, el titular del proyecto o actividad remitirá un ejemplar del diario o periódico de la capital de la región o de circulación nacional, según el caso, donde se hubiere realizado la publicación, para que sea incorporado al expediente.
