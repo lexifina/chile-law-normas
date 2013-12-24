@@ -1,8 +1,0 @@
-Artículo 2.- Para los efectos de este Reglamento se entenderá por:
-a) Area protegida: cualquier porción de territorio, delimitada geográficamente y establecida mediante acto de autoridad pública, colocada bajo protección oficial con la finalidad de asegurar la diversidad biológica, tutelar la preservación de la naturaleza y conservar el patrimonio ambiental.
-b) Ejecución de proyecto o actividad: realización de obras, acciones o medidas contenidas en un proyecto o actividad, y la adopción de medidas tendientes a materializar una o más de sus fases de construcción, aplicación u operación, y cierre y/o abandono.
-c) Ley: Ley Nº 19.300, sobre Bases Generales del Medio Ambiente.
-d) Modificación de proyecto o actividad: realización de obras, acciones o medidas tendientes a intervenir o complementar un proyecto o actividad ya ejecutado, de modo tal que éste sufra cambios de consideración.
-e) Órgano de la administración del Estado con competencia ambiental: Ministerio, servicio público, órgano o institución creado para el cumplimiento de una función pública, que otorgue algún permiso ambiental sectorial de los señalados en este Reglamento, o que posea atribuciones legales asociadas directamente con la protección del medio ambiente, la preservación de la naturaleza, el uso y manejo de algún recurso natural y/o la fiscalización del cumplimiento de las normas y condiciones en base a las cuales se dicta la resolución calificatoria de un proyecto o actividad.
-f) Zona con valor paisajístico: porción de
-territorio, perceptible visualmente, que posee singular belleza escénica derivada de la interacción de los elementos naturales que la componen.
