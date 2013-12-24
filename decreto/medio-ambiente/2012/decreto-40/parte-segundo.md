@@ -1,0 +1,1 @@
+Artículo segundo.- Deróguense, a partir de la plena entrada en vigencia del presente Reglamento, los Decretos Supremos N° 30, de 1997 y Nº 95 de 2001 , ambos del Ministerio Secretaría General de la Presidencia, Reglamento del Sistema de Evaluación de Impacto Ambiental.
