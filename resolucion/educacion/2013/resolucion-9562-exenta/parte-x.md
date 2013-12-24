@@ -1,0 +1,2 @@
+1º. Delégase en el Jefe de la División de Educación Superior la facultad de reconocer títulos de grado universitario obtenidos en universidades argentinas, en los términos del Acuerdo de Reconocimiento Mutuo entre la República de Chile y la República de Argentina.
+2º. Los actos administrativos que se dicten en virtud de la presente delegación por el Jefe de la División de Educación Superior, deberán ser suscritos bajo la fórmula "Por orden de la Ministra de Educación".
