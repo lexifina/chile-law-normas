@@ -1,1 +1,0 @@
-Artículo 66.- En los informes a que se refieren los artículos 25 y 30 de este Reglamento, los organismos del Estado se pronunciarán, según su competencia, acerca de los permisos ambientales sectoriales aplicables, los requisitos para su otorgamiento, y los contenidos técnicos y formales para acreditar su cumplimiento.
