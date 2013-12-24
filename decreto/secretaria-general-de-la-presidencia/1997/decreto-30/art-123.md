@@ -1,1 +1,0 @@
-Artículo 123.- De no recibirse los informes requeridos a que se refiere el Título IV del presente Reglamento, por parte de los órganos de la Administración del Estado competentes, en los plazos establecidos para tales efectos, se continuará con los actos administrativos siguientes que correspondan.
