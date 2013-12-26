@@ -1,0 +1,1 @@
+Regístrese y publíquese en el Repositorio Digital, incorpórase en el Portal de Ñuñoa, cúmplase, y hecho, archívese.- Pedro Sabat Pietracaprina, Alcalde.- Gonzalo Zúñiga Hortuvia, Secretario Municipal (S).
