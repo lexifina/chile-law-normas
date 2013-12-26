@@ -1,0 +1,8 @@
+1. Comprométanse los recursos para la selección del mes de noviembre de 2013 para el desarrollo de proyectos en Condominios de Viviendas sociales, que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que se señala a continuación:
+.
+* Valor base subsidio 90 UF, acogido a la indicación del resuelvo Nº 12 de la resolución 739, para comunas donde los efectos corrosivos del ambiente salino aceleran el deterioro de estructuras metálicas tales como escaleras, cierros perimetrales, celosías u otros.
+.
+2. Apruébense las nóminas de postulantes y copropiedades seleccionadas para el otorgamiento de subsidios habitacionales correspondientes al mes de noviembre de 2013, de acuerdo con lo dispuesto en el resuelvo Nº 1 de la resolución exenta Nº 739 (V. y U.) de 2013. Estas nóminas se adjuntan y se entenderán forman parte de la presente resolución.
+3. Fíjese el número de postulantes seleccionados para la Región del Biobío de acuerdo a la distribución regional de recursos consignada en el numeral Nº 7 para los proyectos que se financiarán conforme lo dispone el numeral Nº 8, ambos de la resolución Nº 739 (V. y U.), de 2013, según se Indica en la tabla que a continuación se inserta:
+.
+4. Publíquese, a lo menos en un periódico de circulación regional, un aviso que indique el lugar y fecha en que serán publicadas las nóminas de postulantes seleccionados y los respectivos proyectos, conforme el cuadro inserto en el resuelvo Nº 2 precedente, las que deberán contener a lo menos, la comuna, el Título y la modalidad de proyecto del cual se trate, nombre de cada postulante con su respectiva Cédula Nacional de Identidad y puntaje obtenido por el grupo o persona.
