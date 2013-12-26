@@ -119,20 +119,33 @@ artículo 42 de la Ley sobre Impuesto a la Renta)
 o que se encuentra exenta de ambos.
 b) BENEFICIARIOS/AS ATENDIDOS/AS
 Podrán ser Beneficiarios/as Atendidos/as:
-a) Empresas, entendiendo por tal a las personas
-naturales o jurídicas que sean contribuyentes
-del Impuesto de Primera Categoría de la Ley de
-Impuesto a la Renta o del Impuesto al Valor
-Agregado.
-b) Emprendedores y emprendedoras, que para los
+a) Empresas, entendiendo por tal a persona(s)
+natural(es) o jurídica(s) que sean
+contribuyentes del impuesto de Primera
+Categoría de la Ley de Impuesto a la Renta
+o del Impuesto al Valor Agregado, según
+la información disponible en el sitio
+web del Servicio de Impuestos Internos (SII).
+b) Personas naturales que desarrollen
+actividades como profesionales liberales o
+una profesión u ocupación lucrativa
+o sociedades de profesionales, y que se
+encontraren gravadas con el
+impuesto establecido en el artículo 42
+Nº 2 de la Ley de Impuesto a la
+Renta, según la información disponible en el
+sitio web del Servicio de Impuestos
+Internos (SII).
+c) Emprendedores y emprendedoras, que para los
 efectos de este instrumento, será toda persona
 natural que posea una idea de negocio que desee
 ejecutar.
 El cumplimiento de los requisitos para ser
-calificado como Beneficiario/a Atendido/a deberá
-ser realizada en forma previa a su incorporación
-al proyecto, por el Beneficiario/a Ejecutor/a,
-informándose dicha calificación a los Agentes en
+calificado como Beneficiario/a Atendido/a
+deberá ser realizada en forma previa a su
+incorporación al proyecto, por el
+Beneficiario/a Ejecutor/a, informándose
+dicha calificación a los Agentes en
 sus Informes de Avance y Final.
 El porcentaje de emprendedores y emprendedoras
 atendidos/as en un Proyecto no podrá superar el
