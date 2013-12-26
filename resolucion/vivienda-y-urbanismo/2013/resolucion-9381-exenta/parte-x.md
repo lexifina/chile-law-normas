@@ -1,0 +1,1 @@
+1. Modifícase la resolución exenta Nº 9.152 (V. y U.), de 2013 , en el sentido de reemplazar la tabla irserta en el resuelvo 2, en la que se indican los recursos involucrados por región del país para la selección de grupos postulantes, por la siguiente:
