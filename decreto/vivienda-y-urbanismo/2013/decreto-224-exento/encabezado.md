@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DEL MAULE PARA LA EJECUCIÓN DE LA PROLONGACIÓN DE CALLE O'HIGGINS", COMUNA DE PARRAL
+Santiago, 19 de diciembre de 2013.- Hoy se decretó lo que sigue:
+Núm. 224 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983 ; el oficio Nº 1.779, de fecha 25 de septiembre de 2013, de la Secretaría Regional Ministerial de Vivienda y Urbanismo VII Región; el informe técnico Nº 55, de fecha 10 de septiembre de 2013, del Departamento de Desarrollo Urbano e Infraestructura de la Seremi Minvu VII Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Nº 6.192, de 26 de noviembre de 2013, de la Directora Serviu Región del Maule,
+Decreto:
