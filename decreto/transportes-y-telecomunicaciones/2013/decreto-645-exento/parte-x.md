@@ -1,0 +1,1 @@
+Déjese sin efecto el decreto exento Nº 559 de 29.08.2013 , que modificó Concesión de Servicio Público de Telefonía Móvil Digital 1900, a la empresa Entel PCS Telecomunicaciones S.A., RUT Nº 96.806.980-2, con domicilio en Avda. Andrés Bello Nº 2711, piso 14, comuna de Las Condes, Región Metropolitana.
