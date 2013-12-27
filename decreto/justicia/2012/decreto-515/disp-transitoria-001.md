@@ -1,0 +1,1 @@
+Único.- El presente reglamento empezará a regir una vez que entren en vigencia las adecuaciones que, en virtud de la ley Nº 20.603, deban ser incorporadas en el decreto supremo Nº 1.120, de 1984, del Ministerio de Justicia , Reglamento de la Ley Nº 18.216.
