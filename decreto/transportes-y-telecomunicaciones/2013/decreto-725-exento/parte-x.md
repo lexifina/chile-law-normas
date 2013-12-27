@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQA-185, para la Ciudad de Potrerillos, III Región, por renuncia de su titular, don Luis Guillermo Morales Arcaíno, RUT Nº 5.462.265-1, de conformidad con lo dispuesto en el artículo 23º de la ley.
