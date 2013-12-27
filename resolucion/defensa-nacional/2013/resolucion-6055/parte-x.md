@@ -1,0 +1,2 @@
+Por resolución D.G.T.M. y M.M. Ord. Nº 6055/2 Vrs., del 10 de diciembre de 2013, se aprueba la Circular O-22/012, con la misma fecha, que "Establece procedimiento para denunciar ante los juzgados y Ministerio Público, a bañistas temerarios que quebrantan las reglas de seguridad, establecidas por la Autoridad Marítima".
+El texto íntegro de esta resolución está publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
