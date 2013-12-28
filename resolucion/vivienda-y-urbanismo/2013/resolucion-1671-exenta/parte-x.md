@@ -1,0 +1,1 @@
+1. Modifíquese la resolución exenta Nº 1.540, de fecha 30.10.2013, de la Seremi Minvu Región de la Araucanía, en el sentido de reemplazar la Empresa Constructora Magapa a cargo de los proyectos que se visualizan a continuación, por la Empresa Constructora Mahenco Ltda. En todo lo demás no modificado se mantiene vigente lo expresado en la resolución ad referéndum.
