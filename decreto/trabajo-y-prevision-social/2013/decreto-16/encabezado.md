@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 78, DE 2008, QUE CONTIENE EL REGLAMENTO DEL FONDO PARA LA EDUCACIÓN PREVISIONAL
+Núm. 16.- Santiago, 17 de septiembre de 2013.- Vistos: Lo dispuesto en los artículos 44º y 45º de la ley Nº 20.255, del año 2008; la facultad que me confiere el artículo 32º Nº 6 de la Constitución Política de la República; el decreto supremo Nº 78, de 14 de noviembre de 2008, del Ministerio del Trabajo y Previsión Social; y lo establecido en la resolución exenta Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+Que, en el año 2008 el Gobierno de Chile promulgó la Ley Nº 20.255 de Reforma Previsional, la que creó el Fondo para la Educación Previsional, cuyo propósito es apoyar financieramente proyectos, programas, actividades, medidas de promoción, educación previsional y difusión del sistema de pensiones.
+Que, la administración del Fondo y la asignación de los recursos que lo componen, corresponde a la Subsecretaría de Previsión Social, según lo estableció la ley Nº 20.255, del año 2008, y el Reglamento del Fondo para la Educación Previsional, el cual fue aprobado mediante decreto supremo Nº 78, de 14 de noviembre de 2008, del Ministerio del Trabajo y Previsión Social.
+Que, es necesario modificar el Reglamento del Fondo para la Educación Previsional, con el objeto de promover la mejora continua y el adecuado desarrollo de las políticas públicas sobre educación previsional.
+Decreto:
