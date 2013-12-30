@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección público, abierto y de amplia difusión, convocado con fecha 28 de abril de 2013, publicación ampliada con fecha 20 de mayo de 2013, por el Consejo de Alta Dirección Pública, para proveer el cargo de Director/a Serviu Región de Antofagasta.
