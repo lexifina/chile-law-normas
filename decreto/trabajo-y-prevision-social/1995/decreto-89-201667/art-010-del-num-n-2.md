@@ -1,1 +1,3 @@
-Artículo 10°. Las cuotas que el afiliado adeude al SERBICO por préstamos o por conceptos de crédito de casas comerciales, no podrán en ningún caso exceder del 30% de la remuneración imponible para pensiones o de la pensión de jubilación, según corresponda.
+Artículo 10°. Las cuotas que el afiliado adeude al SERBICO por préstamos o por conceptos de crédito de casas comerciales, no podrán en ningún caso exceder del 15% de la remuneración imponible para pensiones o de la pensión de jubilación, según corresponda.
+Para solicitar otorgamiento de cualquier tipo de préstamos, como asimismo, la concesión de créditos para casas comerciales, el afiliado deberá constituir dos codeudores afiliados al Servicio de Bienestar. Dicha garantía deberá renovarse en caso de que el aval deje de pertenecer al Servicio de Bienestar de la Comisión Nacional de Investigación Científica y Tecnológica.
+Toda otra normativa referente a los codeudores será fijada por el Consejo Administrativo.
