@@ -1,0 +1,2 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Fundación Andes con Jesús", con domicilio en la Provincia de Santiago, Región Metropolitana de Santiago.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio las escrituras públicas de fechas 19 de mayo de 2011 y 19 de marzo de 2012, otorgadas ante los Notarios Públicos de Santiago, don Fernando Celis Urrutia, la primera y doña María Soledad Santos Muñoz, la segunda.
