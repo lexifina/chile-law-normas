@@ -1,0 +1,1 @@
+Cuatro. Lo establecido en el Resuelvo número Tres de esta resolución es sin perjuicio de la facultad del Instituto de verificar el cumplimiento de lo señalado en el Resuelvo número Dos, a través de visitas a los laboratorios de ensayo involucrados, si lo estimare pertinente.
