@@ -1,1 +1,0 @@
-Artículo 12.- Corresponderá al Ministerio de Salud otorgar el reconocimiento de las entidades públicas o privadas destinadas a calificar, constatar, evaluar y declarar la condición de persona con discapacidad, conforme a las normas que dicte para ese fin.
