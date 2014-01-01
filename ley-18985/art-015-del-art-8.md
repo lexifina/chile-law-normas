@@ -1,0 +1,1 @@
+Artículo 15.- Incompatibilidad con otros beneficios. Las donaciones hechas en conformidad con esta ley no podrán acogerse a lo dispuesto en el artículo 69 de la ley N° 18.681, sobre normas complementarias de administración financiera.
