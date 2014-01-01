@@ -1,0 +1,1 @@
+Artículo 18 H.- Los permisos extraordinarios de pesca que provengan de la subasta para el sector artesanal, se deberán hacer efectivos con embarcaciones que califiquen de acuerdo a la ley como embarcación pesquera artesanal.
