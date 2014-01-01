@@ -1,0 +1,3 @@
+Artículo 18 F.- El monto total expresado en unidades tributarias mensuales de cada oferta adjudicada al sector pesquero artesanal se dividirá en diez anualidades iguales. Los pagos anuales se efectuarán en dos cuotas pagaderas en los meses de junio y diciembre, debiendo pagarse la primera cuota en el mes de junio del año siguiente a la subasta.
+Dentro de los 10 días contados de la fecha de la subasta, la Subsecretaría emitirá los permisos extraordinarios de pesca correspondientes a los adjudicatarios artesanales.
+El no pago de una de las cuotas constituirá causal de caducidad del permiso extraordinario de pesca y su titular no podrá participar en nuevas subastas.

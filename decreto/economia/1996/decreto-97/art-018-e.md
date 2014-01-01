@@ -1,0 +1,1 @@
+Artículo 18 E.- La garantía de seriedad de la oferta que entreguen los adjudicatarios correspondientes al sector pesquero artesanal deberá tener una vigencia de a lo menos un mes adicional a la época fijada para el pago de la primera cuota de la anualidad y será devuelta por la Subsecretaría, una vez que se reciba copia auténtica del comprobante de pago respectivo.
