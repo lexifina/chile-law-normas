@@ -1,0 +1,3 @@
+Dos. Determínase que los ensayos de eficacia realizados por los solicitantes de registros sanitarios deberán ser efectuados por:
+A. Un laboratorio que se encuentre autorizado para funcionar como laboratorio bromatológico de salud pública por la autoridad sanitaria competente, de acuerdo con las disposiciones del Reglamento de Laboratorios Bromatológicos Privados de Salud Pública aprobado por decreto supremo Núm. 707, de 1999, del Ministerio de Salud, o que se encuentre acreditado bajo la Norma ISO/IEC 17.025 vigente.
+B. En subsidio de lo señalado en la letra anterior, un laboratorio que cuente con un sistema de gestión de calidad, que demuestre su implementación y eficacia, y que dicho sistema incluya los ensayos indicados para desinfectantes y sanitizantes.

@@ -1,0 +1,1 @@
+Cinco. Déjase sin efecto la resolución exenta Núm. 307, de 13 de febrero de 2009 , de este Instituto, y todas aquellas que dispusieron su prórroga, a contar de la fecha de vigencia de la presente resolución.
