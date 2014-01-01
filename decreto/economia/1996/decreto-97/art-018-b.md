@@ -1,0 +1,1 @@
+Artículo 18 B.- Respecto a los cortes, las bases de subasta señalarán cuáles de ellos corresponderá subastar al sector artesanal y al sector industrial, debiendo existir para el sector artesanal, al menos dos cortes que no excedan cada uno el 0,5% de la cuota global de captura.
