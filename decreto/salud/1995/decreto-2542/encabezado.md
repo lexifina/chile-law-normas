@@ -1,2 +1,0 @@
-APRUEBA REGLAMENTO SOBRE RECONOCIMIENTO DE ENTIDADES CALIFICADORAS DE DISCAPACIDAD
-Núm. 2.542.- Santiago, 15 de diciembre de 1995.- Visto: Lo dispuesto en la Ley N° 19.284; en el decreto N° 2.505 de 1994, del Ministerio de Salud; en el artículo 129 del Código Sanitario, aprobado por decreto con fuerza de ley N° 725 de 1967, del Ministerio de Salud; en el decreto ley N° 2.763 de 1979 y teniendo presente las facultades que me confiere el artículo 32 N° 8 de la Constitución Política del Estado, Decreto:
