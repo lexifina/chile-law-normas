@@ -1,4 +1,5 @@
-1°.- Apruébase el siguiente Arancel para las prestaciones que otorga el Instituto de Salud Pública: ARANCEL DE PRESTACIONES DEL INSTITUTO DE SALUD PUBLICA DE CHILE
+1°.- Apruébase el siguiente Arancel para las prestaciones que otorga el Instituto de Salud Pública:
+ARANCEL DE PRESTACIONES DEL INSTITUTO DE SALUD PUBLICA DE CHILE
 I.- NORMAS GENERALES
 a) El pago de los derechos que se establecen en estos aranceles deberá efectuarse por el interesado al momento de solicitar la prestación, salvo que exista un convenio de facturación mensual o se trate de la renovación de registros, caso este último en que el Instituto podrá aceptar su pago en tres cuotas mensuales iguales, siempre que la primera sea anterior a la expiración y las restantes se enteren a 30 y 60 días, respectivamente.
 Por otra parte, los interesados podrán convenir con el Instituto que el pago del valor único anual de la inscripción en los programas de evaluación externa de la calidad, sea fraccionado en tres cuotas iguales, la primera previa a la inscripción y las dos siguientes en los meses de mayo y julio.
