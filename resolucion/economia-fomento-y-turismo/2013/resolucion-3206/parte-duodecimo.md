@@ -1,0 +1,1 @@
+Artículo duodécimo. La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial. Déjese sin efecto, a partir de la fecha de publicación en el Diario Oficial, la resolución Nº 2.982, de 20 de noviembre de 2008 .
