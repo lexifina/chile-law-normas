@@ -1,0 +1,1 @@
+Artículo transitorio.- Para efectos de lo señalado en el artículo 2º del presente reglamento, el decreto que establezca la primera nominación de los integrantes a que se refieren los literales b) a g) del artículo 94 de la ley, establecerá cuáles de ellos durarán dos y cuatro años en su cargo.
