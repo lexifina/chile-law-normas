@@ -1,0 +1,1 @@
+Artículo noveno: Calibración periódica: Los sistemas de pesaje deberán ser calibrados, al menos cada seis meses, para mantener vigente su inscripción en el Registro. Dicha calibración deberá ser efectuada por los organismos a que se refiere la letra e) del artículo cuarto.
