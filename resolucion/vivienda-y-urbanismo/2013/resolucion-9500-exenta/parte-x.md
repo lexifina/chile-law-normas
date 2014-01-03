@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5º EUR, Técnico, dependiente del Servicio de Vivienda y Urbanización Región del Libertador General Bernardo O'Higgins, con desempeño en la ciudad de Rancagua, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de octubre de 2013.
