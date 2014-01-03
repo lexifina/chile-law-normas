@@ -1,0 +1,2 @@
+Artículo segundo: Objeto del registro. Habilitar los Sistemas de Pesajes Electrónicos con la finalidad de ser utilizados por los armadores industriales, artesanales y los titulares de embarcaciones de transporte para la certificación de información de desembarque en los términos prescritos en el artículo 64 E de la Ley General de Pesca y Acuicultura.
+Sólo podrán utilizarse, para la certificación de desembarque, los sistemas de pesajes electrónicos habilitados.

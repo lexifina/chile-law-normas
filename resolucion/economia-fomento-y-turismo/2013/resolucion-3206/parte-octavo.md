@@ -1,0 +1,1 @@
+Artículo octavo. Actualización de la información para el registro. El peticionario tiene la obligación de informar por escrito al Servicio, cualquier cambio en los antecedentes de la inscripción del sistema de pesaje. El no aviso en los plazos señalados dará motivo a la suspensión mientras no se actualice la información.
