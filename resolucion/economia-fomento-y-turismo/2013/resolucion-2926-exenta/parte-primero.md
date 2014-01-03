@@ -1,0 +1,1 @@
+Artículo primero: Modifícase el período de descanso sanitario del Lago Natri contenido en la resolución exenta Nº 1.489 de este Servicio, citada en vistos, en el siguiente sentido: al cuerpo de agua Lago Natri le corresponde el período de descanso comprendido entre el 7 de enero al 7 de febrero de 2014.
