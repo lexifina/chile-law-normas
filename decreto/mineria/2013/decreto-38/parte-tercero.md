@@ -1,0 +1,1 @@
+Artículo tercero: Para poder ejecutar labores mineras en el lugar declarado como de interés científico para efectos mineros mediante el presente decreto, se requerirá contar con la autorización a que se refiere el artículo 17 Nº 6 del Código de Minería.
