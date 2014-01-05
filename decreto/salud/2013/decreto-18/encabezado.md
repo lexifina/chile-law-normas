@@ -1,0 +1,7 @@
+MODIFICA DECRETO Nº 977, DE 1996, REGLAMENTO SANITARIO DE LOS ALIMENTOS
+Núm. 18.- Santiago, 25 de abril de 2013.- Visto: Estos antecedentes; lo dispuesto en los artículos 2 y 109 del Código Sanitario, aprobado por decreto con fuerza de ley Nº 725, de 1967, del Ministerio de Salud; en el artículo 4 Nº 3, del Libro I del decreto con fuerza de ley Nº 1, de 2005, del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763, de 1979, y de las leyes Nos 18.933 y 18.469; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República; lo solicitado por la División de Políticas Públicas Saludables y Promoción, del Ministerio de Salud, mediante Memorando B34 / Nº 128, de 2013, y
+Considerando:
+- Que en los últimos años nuestro país se ha transformado en un importante productor de aceite de palta a nivel mundial y que el consumo interno de dicho fruto se ha incrementado notablemente.
+- Que el aceite de palta no está regulado en el Reglamento Sanitario de los Alimentos, aprobado por decreto supremo Nº 977, de 1996, del Ministerio de Salud, razón por la cual se hace necesaria su modificación en el sentido de incorporar parámetros que regulen dicho aceite, especialmente en cuanto a sus características físico-químicas.
+Y teniendo presente las facultades que me confiere el artículo 32 Nº 6 de la Constitución Política de la República,
+Decreto:
