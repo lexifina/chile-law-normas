@@ -1,6 +1,6 @@
 # Decreto 977 de 1996, Ministerio de Salud: APRUEBA REGLAMENTO SANITARIO DE LOS ALIMENTOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=71271&idVersion=2013-11-19>
-- Date: 2013-11-19 (LeyChile (BCN), versión «Intermedio» vigente desde el 19 de noviembre de 2013 (2013-11-19))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=71271&idVersion=2014-01-05>
+- Date: 2014-01-05 (LeyChile (BCN), versión «Intermedio» vigente desde el 5 de enero de 2014 (2014-01-05))
 - Text layer: html
 - Units: 553
