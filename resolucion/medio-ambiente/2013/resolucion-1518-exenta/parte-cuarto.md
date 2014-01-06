@@ -1,0 +1,1 @@
+Artículo cuarto. Forma y modos de entrega de la información requerida. La información requerida deberá ser ingresada en el formulario electrónico asociado a esta resolución, disponible en la página web http://www.sma.gob.cl, en la forma y modo que ahí se señale.
