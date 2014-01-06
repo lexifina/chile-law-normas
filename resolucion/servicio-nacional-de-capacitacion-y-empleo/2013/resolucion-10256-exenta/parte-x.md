@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 10.256, de 27 de diciembre de 2013, del Servicio Nacional de Capacitación y Empleo, se establece para el año 2014 el valor por concepto de inscripción y actualización de cursos en el Registro Nacional correspondiente.-
