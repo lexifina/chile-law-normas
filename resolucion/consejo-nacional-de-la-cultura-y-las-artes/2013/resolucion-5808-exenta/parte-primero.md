@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de don Carlos Zamora Pérez, al cargo de integrante del Consejo de Fomento de la Música Nacional, designado por los Rectores de Universidades Chilenas que gozan de plena autonomía, haciéndose efectiva a contar del día 30 de noviembre de 2013.
