@@ -13,6 +13,7 @@ b) Certificado de Antecedentes
 c) Certificados de Estudios
 - Para Asistente de Buzo, Buzo Mariscador o Contratista de Buzos Mariscadores, Licencia de Enseñanza General Básica.
 - Para todas las otras categorías, Licencia de Enseñanza Secundaria, Licencia de Enseñanza Media o su equivalente en la enseñanza Técnico Profesional.
+Los postulantes a las matrículas de Asistente de Buzo y Buzo Mariscador Básico, que no cumplan con la escolaridad mínima exigida, podrán postular a la obtención de tales matrículas, mientras se dé cumplimiento al resto de los requisitos reglamentarios y acrediten haber realizado un curso básico de seguridad de buceo bajo condiciones que establezca la Dirección General.
 d) Certificado que acredite haber cumplido con la Ley de Reclutamiento.
 e) Declaración Notarial en que conste que no ha sido eliminado de los registros de matrículas en ninguna sede de la Autoridad Marítima.
 f) Certificado Médico, que acredite estar apto para desempeñarse en la actividad de buceo profesional conforme a lo indicado en la Ficha Médica que figura como Anexo "A" del presente Reglamento.
