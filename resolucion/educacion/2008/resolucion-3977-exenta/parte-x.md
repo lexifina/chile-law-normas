@@ -1,2 +1,0 @@
-Por resolución exenta Nº 3.977, de fecha 2 de junio de 2008, del Ministerio de Educación, se amplía el período de acreditación del Centro de Formación Técnica Salesianos Don Bosco de Santiago, por un período de tres años, a contar de diciembre del año 2007.
-Se requiere del Centro de Formación Técnica Salesianos Don Bosco el cumplimiento de algunas acciones dentro del plazo señalado, lo que será verificado por el Consejo Superior de Educación, como condición previa para la obtención de la Plena Autonomía.
