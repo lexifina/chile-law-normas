@@ -1,0 +1,3 @@
+Artículo único: Fíjanse los siguientes límites del Monumento Nacional, categoría Zona Típica, sector constituido por la Iglesia Nuestra Señora del Rosario, Casa Parroquial y Plaza de Armas de la ciudad de Curepto, comuna de Curepto, Provincia de Talca, VII Región del Maule, declarado por decreto supremo Nº 803, de 21 de diciembre de 1990, del Ministerio de Educación :
+El área protegida del polígono 1-2-3-4-5-6-7-8-9-10-11-12-13-14-15-1 de la Zona Típica tiene una superficie de 6.950,53 m2, como se grafica en el plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
+.
