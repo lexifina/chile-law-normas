@@ -1,6 +1,6 @@
 # Decreto 20 EXENTO de 2003, Ministerio de Educación: EXTRACTO DE DECRETO Nº 20 EXENTO, DE 2003
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=207341&idVersion=2003-02-05>
-- Date: 2003-02-05 (LeyChile (BCN), versión «Texto Original» vigente desde el 5 de febrero de 2003 (2003-02-05); publicada en el Diario Oficial el 5 de febrero de 2003, promulgada el 9 de enero de 2003)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=207341&idVersion=2014-01-07>
+- Date: 2014-01-07 (LeyChile (BCN), versión «Última Versión» vigente desde el 7 de enero de 2014 (2014-01-07))
 - Text layer: html
 - Units: full text (no article headings found)
