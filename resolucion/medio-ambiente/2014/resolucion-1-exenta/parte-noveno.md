@@ -1,0 +1,1 @@
+Artículo noveno. De las actividades subprogramadas. Los subprogramas sectoriales de fiscalización ambiental de Normas de Emisión contemplan las actividades de fiscalización ambiental que llevará a cabo cada uno de los Organismos Subprogramados, así como los presupuestos estimados para la realización de dichas actividades.
