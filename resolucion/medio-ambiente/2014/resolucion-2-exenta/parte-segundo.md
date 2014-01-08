@@ -1,0 +1,4 @@
+Artículo Segundo. Definiciones. Para efectos de la presente resolución, se entenderá por:
+a) Programa de fiscalización ambiental de Normas de Calidad Ambiental: aquél que fija las actividades de fiscalización ambiental que deberá ejecutar directamente la Superintendencia, el presupuesto asignado a dichas actividades, así como el indicador de desempeño asociado.
+b) Fiscalización Ambiental: conjunto de procedimientos administrativos y técnicos por los cuales la Superintendencia verifica el cumplimiento de los instrumentos de carácter ambiental establecidos en el artículo 2º, los programas de cumplimiento, los planes de reparación y las medidas provisionales, de los artículos 42, 43 y 48, respectivamente, y las medidas urgentes y transitorias dispuestas en virtud de las letras g) y h) del artículo 3º, todos de la Ley Orgánica de la Superintendencia del Medio Ambiente.
+c) Superintendencia: Superintendencia del Medio Ambiente.
