@@ -1,0 +1,1 @@
+Artículo undécimo. Subprograma sectorial de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Comisión Chilena de Energía Nuclear. Durante el año 2014 las actividades de fiscalización ambiental subprogramadas para la Comisión Chilena de Energía Nuclear, serán realizadas según lo dispuesto en los artículos octavo y vigésimo quinto de la presente resolución.
