@@ -1,0 +1,3 @@
+Artículo decimoctavo. Subprograma sectorial de fiscalización ambiental de Resoluciones de Calificación Ambiental del Servicio Nacional de Geología y Minería. Durante el año 2014, el Servicio Nacional de Geología y Minería ejecutará el siguiente Subprograma sectorial de fiscalización ambiental de Resoluciones de Calificación Ambiental:
+.
+En cumplimiento de lo establecido en los artículos 70 letra I) de la Ley 19.300, sobre Bases Generales del Medio Ambiente, el inciso final del artículo 17 y el inciso final del artículo 23 de la Ley Orgánica de la Superintendencia del Medio Ambiente, el Servicio Nacional de Geología y Minería estableció un indicador que está considerado en el formulario H de la Institución.
