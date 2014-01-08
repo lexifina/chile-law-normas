@@ -1,0 +1,1 @@
+Artículo décimo. De las actividades subprogramadas. Los subprogramas sectoriales de fiscalización ambiental de Resoluciones de Calificación Ambiental contemplan las actividades de fiscalización ambiental que llevará a cabo cada uno de los Organismos Subprogramados, así como los presupuestos estimados para la realización de dichas actividades.

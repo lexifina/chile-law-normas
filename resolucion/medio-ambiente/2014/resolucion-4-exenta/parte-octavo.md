@@ -1,0 +1,1 @@
+Artículo octavo. Remisión de información para efectos de seguimiento y fiscalización. Los reportes que se reciban en virtud de la resolución exenta Nº 844, de 14 de diciembre de 2012, de esta Superintendencia, enviados por los titulares de Resoluciones de Calificación Ambiental, podrán ser encomendados a los organismos subprogramados para los fines que correspondan.
