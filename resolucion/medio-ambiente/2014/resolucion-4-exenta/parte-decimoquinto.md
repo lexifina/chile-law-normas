@@ -1,0 +1,1 @@
+Artículo decimoquinto. Subprograma sectorial de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Dirección General de Aguas. Durante el año 2014 las actividades de fiscalización ambiental subprogramadas para la Dirección General de Aguas, serán realizadas según lo dispuesto en los artículos octavo y vigésimo quinto de la presente resolución.
