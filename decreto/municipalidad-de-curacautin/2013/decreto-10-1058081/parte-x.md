@@ -1,0 +1,6 @@
+1.- Modifícase el decreto alcaldicio exento Nº 637, de 28.12.2001, que fija el texto de la ordenanza local sobre Derechos Municipales por Permisos, Concesiones y Servicios de la comuna de Curacautín, en el sentido que se incorporan los derechos municipales que se indican:
+1.- Incorpórase en el artículo 10, el numeral 31: "Permisos para ejercer comercio en la vía pública, por productos de temporada, entendiendo por tal aquellos que se comercializan en una estación específica del año, duración de cuatro meses", 10% UTM.
+2.- Incorpórase en el artículo 10, el numeral 32: "Permiso para ejercer comercio ambulante en la vía pública, valor semestral", 20% UTM.
+3.- El actual numeral 31 del artículo 10, pasa a ser numeral 33.
+2.- La modificación de la ordenanza local de derechos municipales de la comuna de Curacautín comenzará a regir a contar del día siguiente de su publicación en el Diario Oficial.
+3.- Publíquese la modificación a la citada ordenanza local sobre Derechos Municipales por Permisos, Concesiones y Servicios de la comuna de Curacautín en el Diario Oficial de la República, de acuerdo a lo dispuesto en el artículo 48º letra a) de la ley Nº 19.880 y en la página web institucional.
