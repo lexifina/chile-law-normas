@@ -1,2 +1,0 @@
-Artículo 2° El presente Reglamento comenzará a regir desde el día primero del mes siguiente a la fecha de publicación en el Diario Oficial del Decreto Supremo del Ministerio del Trabajo y Previsión Social que lo apruebe.
-Los beneficios otorgados bajo la vigencia del Reglamento aprobado por Decreto Supremo N° 56 del Ministerio del Trabajo y Previsión Social, de 11 de Junio de 1993, continuarán rigiendo en las condiciones en que fueron otorgados hasta su total extinción.
