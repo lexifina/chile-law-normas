@@ -1,1 +1,0 @@
-Artículo 2° Los afiliados al Servicio de Bienestar y sus cargas familiares legalmente acreditadas, de acuerdo a las disponibilidades presupuestarias, tendrán derecho a gozar de los beneficios, subsidios y préstamos sociales, en la forma que en cada caso se indica.

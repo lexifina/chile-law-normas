@@ -1,1 +1,0 @@
-Artículo 14° El Consejo Administrativo sesionará a lo menos una vez al mes, con la mayoría absoluta de sus miembros y sus decisiones se tomarán por simple mayoría, salvo las excepciones que se consignen en el presente Reglamento. En caso de empate decidirá el voto del Presidente.
