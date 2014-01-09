@@ -1,2 +1,0 @@
-APRUEBA REGLAMENTO DEL SERVICIO DE BIENESTAR DE LOS TRABAJADORES DE LA EMPRESA NACIONAL DE MINERIA Núm. 163.- Santiago, Octubre 31 de 1995.- Vistos: lo dispuesto en las Leyes N°s. 11.764, artículo 134;
-16.395, artículo 24; 17.538, artículo único; 18.469; en el D.S. N° 28 de 1994, del Ministerio del Trabajo y Previsión Social; en el artículo único de la Ley 19.125, y la facultad que me confiere el artículo 32, N° 8 de la Constitución Política de la República de Chile, Decreto:

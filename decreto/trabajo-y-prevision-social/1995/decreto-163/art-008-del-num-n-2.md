@@ -1,1 +1,0 @@
-Artículo 8° Las cuotas que el afiliado adeude al Servicio de Bienestar por préstamos, no podrán en ningún caso exceder del 30% de la remuneración imponible para pensiones del afiliado o de su pensión según corresponda.

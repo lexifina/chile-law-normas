@@ -1,2 +1,0 @@
-Artículo 3° Los representantes titulares y suplentes de los afiliados en el Consejo Administrativo, conforme a lo dispuesto en el artículo 9°, serán elegidos dentro del plazo de 60 días contados desde la fecha en que el presente Reglamento entre en vigencia, y asumirán a contar del día 1° del mes siguiente a aquél en que se realice la votación.
-El Sindicato de Trabajadores deberá designar los representantes titulares y suplentes, dentro del mismo plazo indicado en el inciso anterior, cuando proceda, de acuerdo al inciso 3° del artículo 18° del Reglamento General.
