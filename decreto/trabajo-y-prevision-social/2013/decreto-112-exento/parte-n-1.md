@@ -1,0 +1,1 @@
+1.- Derógase el Reglamento del Servicio de Bienestar de la Empresa Nacional de Minería, aprobado por DS Nº 163, del 31 de octubre de 1995 , modificado por DS Nº 2, del 4 de enero de 2005, y el decreto exento Nº 7 de 1 de febrero de 2010, todos del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
