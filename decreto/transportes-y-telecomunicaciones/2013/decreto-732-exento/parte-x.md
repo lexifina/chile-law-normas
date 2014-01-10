@@ -1,0 +1,4 @@
+Modifícase la concesión de Servicio Público de Voz Sobre Internet, a la empresa Servicios Internet Limitada, RUT Nº 77.409.600-0, con domicilio en Londres Nº 536, Caleta Abarca Alto, comuna de Viña del Mar, V Región, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar los plazos de inicio y término de obras e inicio de servicio, autorizados mediante decreto supremo Nº 274 de 2011, según se indica a continuación:
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
