@@ -52,6 +52,7 @@ salvo las materias señaladas en el punto 1. e)
 iii) precedente y aquellas cuyos destinatarios
 sean Organismos del Estado.
 c) Oficios para el retiro de resoluciones enviadas a la Contraloría General de la República, que ameritan nuevo análisis.
+d) Firmar las resoluciones exentas que recaigan sobre compras y contrataciones y sus correspondientes contratos, anexos, términos de referencia, pagos, órdenes de compra y demás actos accesorios, cuyos montos no superen las 1.000 UTM, con excepción de aquellas contrataciones que sean competencia de la Unidad Compras y Adquisiciones de Farmacia, e independiente de la modalidad a que se acuda.
 4. Deléganse en el Jefe División de Personas, las facultades que a continuación se indican:
 a) La concesión de las bonificaciones de permanencia que correspondan según la ley Nº 15.386 y de las cotizaciones adicionales de salud, conforme a la ley Nº 18.566.
 b) Firmar:
@@ -244,7 +245,7 @@ c) Órdenes de pago y facturas de concesionario de Jardín Infantil y Sala Cuna 
 d) Órdenes de pago y facturas de empresa externa que administra los servicios de Jardín y Sala Cuna externos.
 9. Delégase en el Jefe de la División de Informática y Computación, la facultad que a continuación se indica:
 a) La firma, en representación de Capredena, en planos eléctricos exclusivos de computación, los correspondientes a las redes Ethernet y documentos técnicos relacionados con las distintas especialidades de la electricidad y la electrónica relacionadas directa o indirectamente con la infraestructura informática y computacional, y otras que puedan requerirse de acuerdo a las características de cada proyecto.
-b) La firma en correspondencia a personas naturales o jurídicas, con que la Institución mantiene contratos supervisados por la División de Informática y Computación, que involucren gestiones para el cumplimiento de los mismos.
+b) La firma en correspondencia de la Institución dirigida a personas naturales o jurídicas, sobre materias relativas a informática y tecnologías de la información.
 c) Respecto de las contrataciones relativas a los Servicios de Administración de Data Center, Continuidad Operacional y Desarrollo y Mantención de Aplicaciones de Capredena:
 i) Dictar, previo informe favorable de Fiscalía,
 resoluciones exentas que apliquen multas por
@@ -413,6 +414,7 @@ cuentas corrientes señaladas; sin perjuicio de
 la firma de dos apoderados debidamente
 autorizados para girar contra las cuentas
 corrientes afectadas.
+g) Firmar las Resoluciones Exentas que recaigan sobre compras y contrataciones y sus correspondientes contratos, anexos, términos de referencia, pagos, órdenes de compra y demás actos accesorios, cuyos montos no superen las 700 UTM, con excepción de aquellas contrataciones que sean competencia de la Unidad Compras y Adquisiciones de Farmacia o cuya firma haya sido delegada en el Director de los Centros de Salud y Rehabilitación, e independiente de la modalidad a que se acuda.
 21. Deléganse en el Jefe del Departamento de Finanzas, las facultades que a continuación se indican:
 a) Firmar la correspondencia enviada a apoderados y/o familiares de pensionados fallecidos o montepiados, relativa a consultas por detalles de deudas por las cuales han sido citados.
 b) El despacho de oficios a diferentes instituciones, solicitando revalidar, rehacer o devolver cheques, informes relativos al atraso de rendiciones de cuentas, al envío de conciliaciones efectuadas en la Caja y en que se requieren saldos promedios o antecedentes por diferencias.
@@ -431,6 +433,7 @@ e) Dictar, previo informe favorable de Fiscalía, resoluciones exentas que apliq
 f) Oficiar al proveedor para notificarle de la aplicación multas por incumplimiento de contratos comunicados por la unidad requirente administradora del contrato.
 g) Dictar, previo informe favorable de Fiscalía, resoluciones exentas para cobro de boletas u otros documentos de garantías por incumplimiento de contratos comunicados por la unidad requirente administradora del contrato.
 h) Oficiar a la División de Administración y Finanzas para notificarle que inicie el cobro el procedimiento de cobro de boletas u otros documentos de garantía por incumplimiento de contratos comunicados por la unidad requirente administradora del contrato.
+i) Firmar las resoluciones exentas que recaigan sobre compras y contrataciones y sus correspondientes contratos, anexos, términos de referencia, pagos, órdenes de compra y demás actos accesorios, cuyos montos no superen las 350 UTM con excepción de aquellas contrataciones que sean competencia de la Unidad Compras y Adquisiciones de Farmacia o cuya firma haya sido delegada en el Director de los Centros de Salud y Rehabilitación, e independiente de la modalidad a que se acuda.
 24. Deléganse en el Jefe del Departamento de Servicios Generales, las facultades que a continuación se indican:
 a) La firma de los siguientes documentos:
 i) Correspondencia relativa al cobro de rentas de
@@ -503,6 +506,7 @@ i) Disponer la redistribución de oficinas y/o dependencias que sean necesarias 
 j) Formalizar las siguientes operaciones meramente administrativas, previamente autorizadas por el Sr. Vicepresidente Ejecutivo:
 Firmar las resoluciones exentas que formalizan mensualmente los gastos efectuados con Fondos Fijos y/o Fondos por Rendir, cuyo monto total mensual no exceda al equivalente de 15 (quince) UTM.
 k) Formular requerimientos de compras y de contrataciones para las unidades dependientes de la Subdirección de Administración y Finanzas, a través del sistema de compras en operación en esas instalaciones, que estén previamente autorizadas en el presupuesto de los Centros de Salud y Rehabilitación.
+l) Firmar las resoluciones exentas que recaigan sobre compras y contrataciones de bienes y servicios de los Centros de Salud y Rehabilitación de Capredena y sus correspondientes contratos, anexos, términos de referencia, pagos, órdenes de compra y demás actos accesorios, cuyos montos no superen las 700 UTM con excepción de aquellas contrataciones que sean competencia de la Unidad Compras y Adquisiciones de Farmacia, e independiente de la modalidad a que se acuda.
 28. Deléganse en el Jefe de la Subdirección de Gestión y Desarrollo de los Centros de Salud y Rehabilitación, las facultades que a continuación se indican:
 a) Formular y/o visar, según corresponda, los requerimientos de compras y de contrataciones para las unidades dependientes de la Subdirección de Operaciones (Administración Central de Farmacia, Administración Central de Óptica, Unidad de Comercialización y Ventas, Unidad de Calidad y Unidad de Administración y Logística), a través del sistema de compras en operación, que estén previamente autorizadas en el presupuesto de los Centros de Salud y Rehabilitación.
 b) Disponer movimientos internos del personal de la Subdirección que dirige, para su mejor funcionamiento, salvo aquellos casos dispuestos por el Director Nacional de los Centros de Salud y Rehabilitación, por el Gerente General o por el Sr. Vicepresidente Ejecutivo, o cuando dichos movimientos impliquen cambios de funciones afectas o aumentos de remuneraciones.
@@ -510,11 +514,12 @@ c) Disponer la redistribución de oficinas y/o espacios físicos, que sean neces
 d) Elaborar y firmar certificados de antigüedad que soliciten las empresas que han contratado con las Instalaciones de Salud de Capredena.
 e) Firmar las resoluciones exentas que recaigan sobre procedimientos de compras y de contrataciones, cualquiera sea la modalidad de contratación mientras sean menores a 1.000 UTM, que correspondan a medicamentos y suministros médicos de la Unidad de Compras y Adquisiciones de Farmacia, de los Centros Salud y Rehabilitación. Asimismo podrá firmar la correspondencia enviada a proveedores, por devolución de facturas mal emitidas.
 En ausencia del Jefe de la Subdirección de Gestión y Desarrollo esta facultad será ejercida por el Director Nacional.
-29. Deléganse en el Jefe de Finanzas de los Centros de Salud y Rehabilitación, las facultades que a continuación se indican:
+29. Deléganse en el Jefe de la Subdirección de Administración y Finanzas de los Centros de Salud y Rehabilitación, las facultades que a continuación se indican:
 La firma de los siguientes documentos:
 i) El despacho de oficios a diferentes Instituciones, solicitando revalidar, rehacer o devolver cheques y solicitud de aclaraciones de abonos o cargos en las cuentas corrientes bancarias de los Centros de Salud y Rehabilitación.
 ii) El despacho de oficios por requerimiento de pagos por servicios de atención efectuadas por los Centros de Salud y Rehabilitación a Instituciones con convenios, y organismos de las Fuerzas Armadas.
 iii) El despacho de oficios a diferentes bancos, para informar de firmas giradoras autorizadas y del poder de funcionarios de la Institución para retirar documentos relacionados con las inversiones financieras de los Centros de Salud y Rehabilitación en el mercado de capitales, previamente autorizadas por el Sr. Vicepresidente Ejecutivo.
+iv) Firmar las resoluciones exentas que recaigan sobre compras y contrataciones de bienes y servicios de los Centros de Salud y Rehabilitación de Capredena y sus correspondientes contratos, anexos, términos de referencia, pagos, órdenes de compra y demás actos accesorios, cuyos montos no superen las 500 UTM con excepción de aquellas contrataciones que sean competencia de la Unidad Compras y Adquisiciones de Farmacia, e independiente de la modalidad a que se acuda.
 30. Deléganse en los Directores Administrativos de los Centros de Salud y Rehabilitación, las facultades que a continuación se indican:
 a) Formular requerimientos de compras y de contrataciones para las unidades dependientes de la Dirección Administrativa, a través del sistema de compras en operación, que estén previamente autorizadas en el presupuesto de los Centros de Salud y Rehabilitación.
 b) Otorgar número a las resoluciones exentas, para todos aquellos actos administrativos propios de su cargo o por atribuciones delegadas por la Vicepresidencia Ejecutiva.
@@ -524,6 +529,7 @@ e) Disponer la redistribución de oficinas y/o espacios físicos, que sean neces
 f) Autorizar la contratación a honorarios de profesionales médicos, odontólogos, en caso de necesidad de aumento de la oferta de servicios, con cargo al Centro respectivo y sujeto a la disponibilidad presupuestaria y/o de las horas máximas autorizadas por ley.
 g) Autorizar la contratación a honorarios de químicos farmacéuticos para reemplazos temporales de los directores técnicos de farmacia titulares, con cargo al Centro respectivo y sujeto a la disponibilidad presupuestaria y/o de las horas máximas autorizadas por ley.
 h) Autorizar las modificaciones de horas médicas, en los convenios a Honorarios con renta variable de los profesionales médicos, odontólogos y químicos farmacéuticos, que se desempeñen en las Instalaciones de Salud de Capredena.
+i) Dar respuesta a las reclamaciones, consultas u observaciones que se recepcionen, en sus respectivas Instalaciones de Salud, en el marco de la Ley Nº 19.880, que Establece Bases de los Procedimientos Administrativos que rigen los Actos de los Órganos de la Administración del Estado y de la Ley Nº20.584, que Regula los Derechos y Deberes que tienen las Personas en Relación con Acciones Vinculadas a su Atención en Salud.
 31. Deléganse en el Jefe de la Unidad de Compras y Adquisiciones de Farmacias de los Centros de Salud, las facultades que a continuación se indican:
 a) Firmar las resoluciones exentas que recaigan sobre procedimientos de compras y de contrataciones, cualquiera sea la modalidad de contratación mientras sean menores a 100 UTM, que correspondan a medicamentos y suministros médicos de la Unidad de Compras y Adquisiciones de Farmacia, de los Centros de Salud y Rehabilitación.
 b) Formular requerimientos de compras y de contrataciones de medicamentos e insumos clínicos, a través del sistema de compras en operación, que estén previamente autorizados en el presupuesto de los Centros de Salud y Rehabilitación.
@@ -664,7 +670,7 @@ pago de servicios básicos (gas, agua,
 electricidad, teléfono, etc.) y gastos comunes.
 Jefe del Departamento de Contabilidad Centros de
 Salud.
-i) Aprobar la versión vigente de los procedimientos e instructivos del Sistema de Gestión de Calidad (SGC) de Capredena, bajo la Norma ISO 9001:2008:
+i) Aprobar por resolución los procedimientos e instructivos institucionales, tanto los comprendidos dentro del Sistema de Gestión de Calidad (SGC) de Capredena, bajo la Norma ISO 9001:2008, como aquellos fuera de dicho sistema.
 i) Al Jefe de la División de Planificación y Desarrollo.
 34. Sin perjuicio de lo indicado en cada uno de los números precedentes, regirán simultáneamente las siguientes disposiciones:
 a) Las resoluciones exentas que despachen los delegados, serán firmadas bajo la fórmula "Por orden del Sr. Vicepresidente Ejecutivo".
