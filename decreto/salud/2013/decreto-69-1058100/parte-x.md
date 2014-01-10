@@ -1,0 +1,4 @@
+1.- Desígnase al Sr. Fernando Benavente Undurraga, RUN 10.122.131-8, en el cargo de Director del Servicio de Salud Metropolitano Central, grado 2º EUS, 80% de Asignación de Alta Dirección Pública, en calidad de titular y por un período de tres años, a contar del 1 de noviembre de 2013.
+2.- A contar del 1 de noviembre de 2013 cesa en el cargo designado por decreto supremo Nº 48, de 2013, de la Subsecretaría de Redes Asistenciales, de este Ministerio de Salud.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona asumirá en la fecha indicada sin esperar la total tramitación de este decreto.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Metropolitano Central".
