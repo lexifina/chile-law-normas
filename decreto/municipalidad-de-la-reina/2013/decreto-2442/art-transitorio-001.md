@@ -1,0 +1,1 @@
+Artículo 1º transitorio: Las calles o pasajes ciegos que a la fecha de entrada en vigencia de esta Ordenanza se encontraren cerrados, tendrán un plazo de 90 días, a efectos de que los propietarios o sus representantes, soliciten la correspondiente autorización de acuerdo a estas disposiciones.
