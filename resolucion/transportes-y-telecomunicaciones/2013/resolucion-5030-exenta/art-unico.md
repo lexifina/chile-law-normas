@@ -1,0 +1,1 @@
+Artículo único: Para los efectos de lo previsto en el artículo 7º de la resolución citada en la letra g) de los Vistos, defínanse las Horas Cargadas para el año 2014 como aquellos periodos de 60 minutos comprendidos entre las 21:00 y las 21:59 horas, de todos los días de la semana.
