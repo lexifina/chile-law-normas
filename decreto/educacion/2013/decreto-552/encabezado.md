@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE HUMANIDADES Y CIENCIAS SOCIALES 2013 A DOÑA SONIA CRISTINA MONTECINO AGUIRRE
+Núm. 552.- Santiago, 5 de noviembre de 2013.- Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; ley Nº 19.169, sobre Premios Nacionales; ley Nº 20.641, de Presupuestos del Sector Público para el año 2013; resolución Nº 1.600, de 2008, de la Contraloría General de la República; oficio Ord. Nº 362, de 28 de octubre de 2013, de Jefe Gabinete Ministra de Educación, y Acta de Sesión del Jurado de 6 de septiembre de 2013.
+Decreto:
