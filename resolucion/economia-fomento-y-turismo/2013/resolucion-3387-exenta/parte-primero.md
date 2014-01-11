@@ -1,0 +1,1 @@
+Artículo primero: Apruébase el documento que contiene el procedimiento a aplicarse con motivo de la realización del Primer Campeonato Mundial de Mosca categoría Master, a realizarse en la Región de Aysén, los días 17 al 24 de enero de 2014.

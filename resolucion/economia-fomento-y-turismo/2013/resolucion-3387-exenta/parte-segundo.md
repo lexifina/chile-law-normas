@@ -1,0 +1,1 @@
+Artículo segundo: El Servicio Nacional de Pesca y Acuicultura fiscalizará el cumplimiento del referido procedimiento, el que se publicará en la web del Servicio y que se aplicará desde el día 13 al 26 de enero de 2014.
