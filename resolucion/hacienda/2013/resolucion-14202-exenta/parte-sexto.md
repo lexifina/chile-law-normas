@@ -1,0 +1,2 @@
+SEXTO: CONFIDENCIALIDAD DE LA INFORMACIÓN.
+Los funcionarios del Ministerio Secretaría General de la Presidencia y las personas contratadas por éste en actividades de apoyo al sistema tecnológico "SIMPLE", deberán guardar confidencialidad sobre toda información que de la institución y/o de sus usuarios lleguen a tener conocimiento con motivo del presente Convenio de Cooperación. Las solicitudes de acceso a la información relacionadas con este convenio deberán sujetarse al procedimiento establecido en la ley Nº 20.285.
