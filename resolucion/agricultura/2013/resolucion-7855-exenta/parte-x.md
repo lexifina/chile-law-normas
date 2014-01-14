@@ -1,0 +1,1 @@
+1. Derógase la resolución Nº 6.629, de 2012 , que declara País Libre del Síndrome Disgenésico y Respiratorio del Cerdo a la República de Chile, y establézcanse las medidas sanitarias para el control y erradicación del virus del territorio nacional.
