@@ -1,0 +1,3 @@
+SEGUNDO: OBJETO.
+Mediante el presente convenio, el Ministerio provee de forma gratuita la solución tecnológica "SIMPLE" descrita en la cláusula anterior a la Institución, para que esta última pueda digitalizar sus trámites.
+"SIMPLE" es una plataforma que facilita la realización de trámites que se ejecutan en los sistemas informáticos del Servicio Nacional de Aduanas, órgano público que, de acuerdo con la ley, le corresponde administrar, autorizar y fiscalizar todas las operaciones aduaneras. Consecuentemente, es el responsable de la operación de comercio exterior del país y, por consiguiente, de los sistemas que lo soportan.
