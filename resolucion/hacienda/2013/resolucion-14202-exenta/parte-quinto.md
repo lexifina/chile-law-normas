@@ -1,0 +1,4 @@
+QUINTO: RESPONSABILIDAD.
+La Institución reconoce que el Ministerio no puede asegurar la completa disponibilidad de la solución tecnológica que es objeto del presente convenio, pudiendo estar fuera de servicio debido a problemas técnicos. En dicho caso, el Ministerio adoptará las medidas especiales y razonables que estimare procedentes para enfrentar contingencias o situaciones extraordinarias que se generen.
+Por otra parte, el Ministerio no será responsable por daños directos o indirectos, ya sea en materia de responsabilidad contractual o extracontractual que de alguna manera puedan surgir del mal uso de esta solución tecnológica por parte de la Institución.
+Finalmente, la Institución es responsable del adecuado diseño de los procesos electrónicos y trámites que pone a disposición de las personas.

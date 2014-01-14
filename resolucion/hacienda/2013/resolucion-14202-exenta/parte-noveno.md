@@ -1,0 +1,5 @@
+NOVENO: VALIDEZ Y VIGENCIA.
+El presente convenio deberá aprobarse por cada parte mediante el correspondiente acto administrativo, debiendo insertarse en ésta el texto completo de aquél y ser notificada a la otra, y comenzará a regir a contar de la total tramitación y notificación del último acto administrativo que lo apruebe. Los instrumentos que modifiquen este convenio deberán sujetarse al mismo procedimiento para tener vigencia.
+El presente convenio tendrá una duración indefinida a contar de su vigencia, pudiendo las partes ponerle término de común acuerdo en las condiciones que determinen.
+Las partes podrán poner término unilateralmente al presente convenio, expresando causa y notificando a la otra parte con, a lo menos, 90 días de anticipación a la fecha que se establezca para el término.
+Para los efectos de lo dispuesto en el párrafo precedente, las notificaciones se realizarán por carta certificada dirigida al respectivo domicilio señalado en la comparecencia de este instrumento.
