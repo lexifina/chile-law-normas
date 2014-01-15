@@ -1,0 +1,1 @@
+Extiéndase hasta el día 31 de marzo de 2014, inclusive, la fecha de vencimiento de las cédulas de identidad para chilenos, vencidas y de aquellas que expiren antes de dicha fecha, que hayan sido extendidas a partir del 1 de enero de 2003, para ser utilizadas en diligencias, trámites y gestiones que requieran la exhibición de esta documentación.
