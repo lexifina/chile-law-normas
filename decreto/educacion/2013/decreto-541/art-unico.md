@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 30 de octubre de 2013, por el período legal de tres (3) años, la designación de don Gastón Fernández Montero, RUT Nº 2.800.554-7, como representante de la Sociedad Chilena de Historia y Geografía ante el Consejo de Monumentos Nacionales.
