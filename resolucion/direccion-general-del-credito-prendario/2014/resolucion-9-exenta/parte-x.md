@@ -1,0 +1,4 @@
+1. Fijase a contar del 15 de enero de 2014 y hasta que la Superioridad del Servicio así lo disponga, un nuevo avalúo por el gramo de metales nobles utilizado por las Unidades de Crédito en el cálculo de los préstamos con garantía prendaria del rubro Alhajas, conforme a la siguiente tabla:
+.
+2. Téngase presente, que será responsabilidad de los Administradores/as de las Unidades de Crédito la difusión de lo resuelto en los numerales precedentes entre el personal a su cargo, como así también será responsabilidad del Subdepartamento de Informática realizar los ajustes que correspondan al programa OCP, para la adecuada aplicación de las instrucciones impartidas en el presente documento.
+3. Publíquese en el Diario oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.880 sobre procedimientos administrativos, siendo responsabilidad el Departamento Administrativo el dar cumplimiento a esta obligación.
