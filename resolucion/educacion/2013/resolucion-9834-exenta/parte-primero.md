@@ -1,0 +1,1 @@
+Artículo primero: Integra, por el lapso de cuatro años, a contar del 10 de diciembre de 2013, en calidad de Consejera del Consejo de Calificación Cinematográfica, en representación del H. Consejo Nacional de la Cultura y las Artes la Sra. Tatiana Emden Chang, cédula nacional de identidad Nº 9.975.526-1.
