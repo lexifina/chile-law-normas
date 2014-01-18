@@ -1,0 +1,1 @@
+Artículo quinto: Adóptese por la Secretaria Administrativa, las medidas conducentes a la publicación de la presente resolución en el Diario Oficial, en cumplimiento de lo dispuesto en el artículo 48º de la Ley 19.880, que establece Bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado
