@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese.- En el Diario Oficial y en la página web ISP.- Q.F. Helen Rosenbluth López, Jefa Subdepartamento Registro y Autorizaciones Sanitarias, Agencia Nacional de Medicamentos, Instituto de Salud Pública de Chile.
