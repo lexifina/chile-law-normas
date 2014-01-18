@@ -93,7 +93,7 @@ V Región de Valparaíso
 Provincia Caleta
 Valparaíso El Membrillo
 Portales
-Sudamericana (ex Muelle)
+SUPRIMIDO
 Laguna Verde
 Quintay
 Bahía Cumberland (Robinson Crusoe)
@@ -378,6 +378,7 @@ Tenaun
 Queilén
 SUPRIMIDO
 Quellón
+San Pedro de Quellón
 Curanue
 Auchac
 Yaldad
@@ -479,6 +480,7 @@ Hueicolla
 Mississipi
 Maiquillahue
 Mehuín
+Tres Espinos
 Los Molinos
 El Piojo
 Niebla
