@@ -1,0 +1,3 @@
+1º. Acéptase la renuncia voluntaria presentada por don Ricardo Eduardo Irarrázabal Sánchez, cédula de identidad Nº 9.266.656-5, al cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, Grado C E.U.S., con residencia en la ciudad de Santiago, a contar del día 2 de octubre de 2013.
+2º. Establécese que don Ricardo Irarrázabal Sánchez no se encuentra sometido a investigaciones sumarias ni a sumarios administrativos y nada debe al Servicio.
+3º. Establécese que por razones impostergables de buen servicio, el presente acto entrada en vigencia desde su dictación, sin esperar su total tramitación.
