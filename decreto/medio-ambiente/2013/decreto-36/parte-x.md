@@ -1,0 +1,3 @@
+1º. Nómbrase a don Ricardo Eduardo Irarrázabal Sánchez, cédula nacional del identidad número 9.266.656-5, en el cargo de Director Ejecutivo del Servicio de Evaluación Ambiental, grado 1C EUS, Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago, en calidad transitoria y provisional, a contar del 2 de octubre de 2013.
+2º. Establécese que, el presente nombramiento se realiza por el plazo improrrogable de un año, contado desde la fecha de este decreto.
+3º. Establécese que, por razones impostergables de buen servicio, el funcionario designado anteriormente comenzará a desempeñar sus funciones, en calidad transitoria y provisional, a contar del día 2 de octubre de 2013, sin esperar la total tramitación de este decreto.
