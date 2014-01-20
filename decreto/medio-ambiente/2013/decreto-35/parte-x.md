@@ -1,0 +1,2 @@
+1º. Nómbrase a don Rodrigo Benítez Ureta, cédula de identidad Nº 14.121.022-K, en el cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, Grado C EUS, con residencia en la ciudad de Santiago, a contar del día 2 de octubre de 2013.
+2º. Establécese que por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
