@@ -1,0 +1,2 @@
+1. Levántense las restricciones cuarentenarias por polilla del racimo de la vid (Lobesia botrana) en el área reglamentada que incorporó parcialmente la comuna de Paihuano, Región de Coquimbo, establecida mediante resolución exenta Nº 102 del 12-01-2011 (Horcón) modificada mediante resolución exenta Nº 188 del 21-02-2011.
+2. Derógase, las resoluciones exentas Nº 102 del 12-01-2011 y Nº 188 del 21-02-2011, ambas emitidas por la Dirección Regional del Servicio Agrícola y Ganadero Región de Coquimbo, que establecieron el área reglamentada en la comuna de Paihuano.
