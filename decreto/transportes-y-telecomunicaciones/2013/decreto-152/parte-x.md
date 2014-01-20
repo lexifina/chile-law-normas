@@ -1,0 +1,3 @@
+Modifícanse las concesiones de Servicio Público Móvil de Radiocomunicaciones Especializado, señaladas en las letras e), f), g) y h) de los vistos otorgadas a la empresa Gallyas S.A., RUT Nº88.179.500-0, en el sentido que su nuevo titular es Gallyas Telecom S.A., RUT Nº79.913.320-2, ambos con domicilio en Américo Vespucio Norte Nº2680, piso 10, comuna de Conchalí, Región Metropolitana.
+1. La nueva concesionaria gozará de los mismos derechos y estará afecta a las mismas responsabilidades que su antecesora en la concesión.
+2. Es obligación de la nueva concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
