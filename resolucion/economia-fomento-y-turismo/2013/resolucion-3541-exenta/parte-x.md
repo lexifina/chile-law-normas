@@ -1,0 +1,8 @@
+Por resolución exenta Nº 3.541, de 20 de diciembre de 2013, de esta Subsecretaría, autorízase a PESQUERA ISLADAMAS S.A. para continuar desarrollando las actividades pesqueras extractivas con una nave en construcción, cuyas características náuticas son las siguientes:
+Eslora 27,00 m.
+T.R.G. 96,91
+Manga 5,70 m3
+Arte de pesca Palangre y Enmalle
+La peticionaria podrá desarrollar actividades extractivas con la nave en construcción individualizada precedentemente, en las áreas marítimas comprendidas desde la XV a X Regiones, Islas de Pascua, Salas y Gómez, Desventuradas y Archipiélago de Juan Fernández, por fuera del área de reserva artesanal, donde podrá capturar, con palangre y enmalle, el recurso hidrobiológico Albacora o Pez espada.
+Autorízase a Pesquera Isladamas S.A. para ampliar actividades pesqueras extractivas con la nave en construcción antes individualizada, en el área marítima comprendida entre la XV a X Regiones, Islas de Pascua, Salas y Gómez, Desventuradas y Archipiélago de Juan Fernández, por fuera del área de reserva artesanal, con palangre y enmalle, sobre los recursos hidrobiológicos Marlín azul, zuncho o agujas, Marlín negro, Marlín rayado, Marlín trompa corta, Marlín, pez vela o agujas, Atún aleta amarilla, Atún aleta larga, Atún chauchera, Atún de aleta azul, Atún de aleta azul amarilla, Atún ojos grandes, Peto, Tollo, tiburón o fume o peje humo o cazón, Marrajo dentudo, Tiburón sardinero, Azulejo, Pejezorro, Dorado de altura, Pez sol, Pez luna, Oilfish, Vidriola.
+Déjase sin efecto las resoluciones exentas Nº3.092 de 2011 , Nº166 de 2012 y Nº 1.033 de 2013 .
