@@ -1,2 +1,0 @@
-Por decreto exento Nº 1.033, de 3 de octubre de 2013, de este Ministerio, establécese una veda extractiva para el recurso Huiro negro, Huiro palo y Huiro macro, en el área marítima de la IV Región, desde la fecha de publicación del presente decreto de conformidad a lo dispuesto en la Ley General de Pesca y Acuicultura y hasta el 31 de diciembre de 2013, ambas fechas inclusive.
-El texto íntegro del presente decreto se publicará en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.
