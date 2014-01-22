@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania sobre una Actividad Laboral Remunerada de Familiares Dependientes de Miembros de una Representación Diplomática o Consular, suscrito en Berlín, el 22 de octubre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
