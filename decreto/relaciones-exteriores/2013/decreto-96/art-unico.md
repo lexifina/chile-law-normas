@@ -1,0 +1,1 @@
+Artículo único.- Promúlgase el Acuerdo para la Constitución de la Academia Internacional Contra la Corrupción como Organización Internacional, adoptado en Viena, con fecha 2 de septiembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
