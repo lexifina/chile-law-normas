@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 30 de septiembre de 2013, la renuncia voluntaria presentada por don Ernesto Andrés Laval Molkenbuhr, RUN Nº 8.533.089-6, como representante del Presidente de la República ante la Junta Directiva de la Universidad de La Frontera.
