@@ -89,6 +89,12 @@ embarque se podrá efectuar desde que el
 encabezado del manifiesto haya sido numerado por
 el sistema de Aduanas y, a lo menos, 48 horas
 corridas antes del arribo estimado de la nave.
+No obstante lo anterior, en caso que la nave
+recale en el puerto después del arribo
+estimado originalmente informado, para
+determinar los B/L presentados fuera de
+plazo se considerará la fecha y hora
+de arribo efectivo de la nave.
 4.3 Los plazos establecidos anteriormente no regirán
 tratándose de la situación señalada en el segundo
 párrafo del numeral 3.2 anterior, así como
@@ -101,28 +107,40 @@ horas corridas siguientes a la recepción efectiva
 de la nave al puerto. En estos casos se deberá
 incorporar en el mensaje del conocimiento de
 embarque el código de observación 01.
-4.4 En los casos de carga consolidada en contenedores
-para uno o más consignatarios o de bultos
-sueltos, por los que se hubieren emitido
-conocimientos de embarque "hijos" o "nietos", se
-deberá continuar con la presentación manual de
-estas aperturas, conforme al procedimiento
-establecido en el numeral 1.2.2 del Capítulo III
-del Compendio de Normas Aduaneras. Esta
-presentación deberá ser realizada por la Agencia
-de Naves o transportador efectivo que haya
-presentado el encabezado del respectivo
-Manifiesto, dentro del plazo máximo de 24 horas
-corridas, contado desde la fecha del arribo
-efectivo de la nave2.
+4.4 En los casos de carga consolidada en
+contenedores para uno o más consignatarios
+o de bultos sueltos, por los que se
+hubieren emitido conocimientos de embarque
+"hijos", o "nietos", será condición para
+aceptar el envío de los datos asociados a
+estos conocimientos de embarque que
+previamente se haya enviado el mensaje del
+conocimiento de embarque del cual derivan
+y que se haga referencia a él. Estos
+mensajes deberán ser transmitidos a lo
+menos, 24 horas corridas antes del arribo
+estimado de la nave. En caso que no se
+pueda cumplir con este plazo debido a
+que no ha sido recibido por el sistema
+el mensaje del conocimiento de embarque
+del cual deriva, su transmisión se
+deberá efectuar dentro de las 24 horas
+corridas siguientes al envío de éste.
+Los datos asociados a estos mensajes
+deberán ser transmitidos al sistema
+del Servicio de Aduanas por sus
+emisores o sus representantes en el
+país, debidamente registrados ante
+el Servicio de Aduanas.
 4.5 La carga en transbordo o tránsito deberá ser
 expresamente declarada como tal, señalando los
 puertos correspondientes en los recuadros del
 mensaje destinados para estos efectos.
 4.6 Tratándose de conocimientos de embarque que
-deriven de un B/L máster, sus emisores tendrán
-la obligación de entregar el original del
-conocimiento de embarque del cual derivan a su
+deriven de otro (B/L hijos, nietos, etc.),
+sus emisores tendrán la obligación de
+entregar el original del conocimiento de
+embarque del cual derivan a su
 respectivo emisor, antes del retiro de las
 mercancías desde zona primaria, contra entrega
 de un acuse de recibo del conocimiento de
@@ -131,6 +149,20 @@ facultada para recibirlo. El incumplimiento de
 esta obligación podrá dar lugar a responsabilidad
 disciplinaria en los términos del artículo 202
 de la Ordenanza de Aduanas.
+En caso que el emisor del conocimiento de
+embarque no disponga de oficinas en el
+puerto de descarga, se podrá hacer esta
+entrega por correo certificado al
+domicilio del emisor debidamente
+endosado, en cuyo caso la persona
+habilitada para recibirlo deberá cumplir
+con la instrucción señalada en el párrafo
+anterior, informando al remitente la
+recepción y canje del B/L al correo
+electrónico proporcionado por este
+último. Como fecha de canje se
+considerará la fecha de envío del
+correo certificado.
 El receptor del B/L original tendrá a su vez la
 obligación de informar al Servicio de Aduanas
 la recepción del documento, mediante un mensaje
@@ -332,39 +364,28 @@ estimado de la nave.
 un conocimiento de embarque, estando conformado
 el manifiesto, se deberán transmitir mediante un
 Mensaje de Aclaración.
-9.4 Las aclaraciones que se transmitan al sistema a
-los campos consignatario, embarcador, cantidad
-de bultos, tipo de bultos y peso (en todos sus
-niveles); cantidad y descripción de los productos
-(en todos sus niveles); fecha de zarpe,
-transbordo, sellos, marcas de los bultos y emisor
-del conocimiento de embarque deberán contar
-previamente con una aprobación de la Aduana de
-presentación del manifiesto, y sólo cuando ésta
-la haya autorizado se podrá realizar la
-transmisión electrónica de la misma. La Aduana
-otorgará un número y fecha de aceptación de la
-aclaración, datos que deberán ser señalados en
-el mensaje de la aclaración electrónica que se
-envíe, en un recuadro Observaciones del B/L
-asociado al código 04, con el formato Nº
-aclaración-día/mes/año. Ejemplo: la aclaración
-Nº 72 otorgada el día 21 de marzo de 2012
-deberá ser señalada como 72-21/03/2012. Las
-Aduanas deberán aprobar o rechazar las
-aclaraciones presentadas el mismo día o, a más
-tardar, el día corrido siguiente a su
-presentación.
-9.5 La solicitud de aclaración de un mensaje de
-conocimiento de embarque se deberá presentar a
-la Aduana respectiva dentro de los siete días
-corridos siguientes a la fecha de zarpe de la
-nave. Con posterioridad, estas aclaraciones
-estarán sujetas a sanción. Por su parte, la
-aclaración electrónica del conocimiento de
-embarque se deberá transmitir en forma inmediata
-o, a más tardar, el día corrido siguiente a la
-aceptación de dicha aclaración.
+9.4 Dependiendo del campo que se solicita
+aclarar y del estado de tramitación del
+documento de transporte, la aclaración
+podrá ser autorizada en forma automática
+por el sistema o quedará en espera de
+aprobación por parte de un funcionario
+de Aduana, quien podrá pedir mayores
+antecedentes para evaluar la
+petición. Las Aduanas deberán dar
+respuesta a estas solicitudes a más
+tardar, dentro de los dos días hábiles
+siguientes a la fecha de su presentación
+9.5 Las aclaraciones que se soliciten
+respecto de los campos Consignatario,
+Embarcador, Cantidad de Bultos, Tipo
+de bultos y peso (en todos sus niveles);
+Cantidad y Descripción de las mercancías
+(en todos sus niveles); Fecha de zarpe,
+Transbordo; Sellos, Marcas de los Bultos
+y Emisor del Conocimiento de Embarque,
+quedarán a la espera de la autorización
+por parte de un funcionario de Aduanas.
 9.6 Estando conformado el manifiesto, el campo
 "almacenista" sólo se podrá aclarar cuando la
 carga se haya entregado a un almacenista
@@ -435,7 +456,12 @@ anulación.
 embarque será informada en forma automática por
 el sistema a su emisor y actualizará de la misma
 forma el manifiesto publicado en la página web
-del Servicio.
+del Servicio. En caso que se anule el mensaje
+de un conocimiento de embarque "madre",
+automáticamente el sistema anulará todos
+los mensajes de los conocimientos de
+embarque que derivan de él, lo que
+quedará reflejado en el sistema.
 11. Entrega de la información del manifiesto a los
 almacenistas
 11.1 El manifiesto de carga, así como sus aclaraciones
@@ -460,22 +486,33 @@ la nave, información que también deberá ser
 entregada al emisor del B/L máster por parte de
 los transitarios. A falta de esta información
 el transportista señalará el almacenista donde
-se depositará la carga, que deberá corresponder
-al almacenista del sitio de atraque de la nave.
-Una vez recibida la carga por el almacenista, el
-consignatario podrá solicitar su traslado a otro
-almacén.
+se depositará la carga. Una vez recibida
+por el almacenista, el consignatario podrá
+solicitar su traslado a otro almacén.
+En la eventualidad que existan
+discrepancias respecto del almacenista
+señalado en los mensajes de los
+conocimientos de embarque "madres" e
+"hijos", prevalecerá la información
+consignada en el mensaje del conocimiento
+de embarque "madre", por lo que el sistema
+rechazará los B/L hijos que indiquen un
+almacenista distinto. En estos casos, a
+requerimiento de los emisores de los B/L
+hijos y en caso que corresponda, el
+emisor del B/L máster deberá transmitir
+un mensaje de modificación del campo
+Almacenista, dentro del plazo de 48
+horas corridas previas al arribo estimado
+de la nave, según lo dispuesto en el
+numeral 9.2 de estas instrucciones
 11.3 Para recibir la carga por parte del
 transportista, el almacenista deberá verificar
 en el portal del sistema del Servicio de Aduanas
 que el manifiesto de la nave se encuentre
 conformado. Asimismo, todo el control respecto a
 la recepción de la carga deberá estar basado en
-el manifiesto electrónico respectivo, con
-excepción de las aperturas de B/L en que se
-deberá considerar la información en soporte papel
-entregado por el Servicio de Aduanas a cada
-almacenista.
+el manifiesto electrónico respectivo.
 11.4 Al momento de recibir la carga, el almacenista
 deberá enviar un mensaje electrónico a la Aduana,
 ya sea mediante un WebService habilitado para
@@ -503,17 +540,18 @@ por medio de la utilización de un WebService
 diseñado para tales efectos.
 ANEXO Nº 1
 SITUACIONES ESPECIALES EN EL INGRESO DE MERCANCÍAS
-1. Mercancías desembarcadas por error en un puerto nacional distinto al consignado en el documento de transporte.
-En estos casos, el emisor del mensaje del conocimiento de embarque deberá enviar un mensaje de aclaración del B/L para excluirlo del manifiesto originalmente considerado, y asignarlo al encabezado de manifiesto que corresponda, señalando el código de observación 06. En el recuadro Referencias, se deberá señalar el número y fecha del manifiesto en el que fueron considerados originalmente, señalando como tipo de referencia, REFMANANT (Referencia Manifiesto Anterior).
-Este nuevo mensaje deberá ser transmitido, a más tardar, dentro de los siete días corridos siguientes a la fecha de zarpe de la nave desde el puerto originalmente considerado.
+1. En estos casos, el emisor del mensaje del conocimiento de embarque deberá:
+. Enviar un mensaje de anulación del B/L para excluirlo del manifiesto originalmente considerado. Este mensaje deberá ser enviado dentro de los siete días corridos siguientes al zarpe de la nave en la que había sido originalmente considerado.
+. Transmitir un nuevo mensaje del B/L asignándolo al encabezado del manifiesto correspondiente al puerto donde fueron desembarcadas las mercancías. En este nuevo mensaje de B/L se deberá señalar el código de observación 06, lo que permitirá su presentación extemporánea. En el recuadro Referencias, se deberá señalar el número y fecha del manifiesto en el que fue considerado originalmente, señalando como tipo de referencia, Refmanant (Referencia Manifiesto Anterior). Este nuevo mensaje deberá ser transmitido a más tardar, dentro de los siete días corridos siguientes a la fecha de zarpe de la nave desde el puerto en el que fueron desembarcadas las mercancías
 2. La nave queda a mitad de faena y se va a otro puerto. En el nuevo puerto no se ha presentado un Encabezado de Manifiesto para el mismo viaje.
 En estos casos, el emisor del encabezado del manifiesto deberá presentar un encabezado de manifiesto para el nuevo puerto, con un nuevo número.
 En este nuevo encabezado de manifiesto deberá señalar en el recuadro Observaciones, el código 01, mediante el cual se señalará que se trata de este tipo de situación y se indicará además como referencia, el número y fecha del encabezado del manifiesto que quedó a mitad de faena, indicando como tipo de referencia "REFMANANT" (Referencia Manifiesto Anterior).
 En esta situación no regirán los plazos para el envío del encabezado del manifiesto, el que podrá ser enviado hasta el momento de la recepción efectiva de la nave al nuevo puerto.
 Con respecto a los mensajes de los conocimientos de embarque se podrán dar dos situaciones:
 a) Que no se haya descargado bulto alguno del conocimiento de embarque.
-En estos casos, el emisor del mensaje del conocimiento de embarque deberá enviar un mensaje de aclaración del B/L para excluirlo del manifiesto originalmente considerado, señalando el código de observación 06, asignándolo al manifiesto del puerto al cual serán destinadas las mercancías. Este mensaje deberá ser transmitido, a más tardar, dentro de los siete días corridos siguientes a la fecha de zarpe de la nave desde el puerto en el que los B/L aclarados fueron originalmente considerados.
-En el recuadro Referencias, se deberá señalar el número y fecha del manifiesto en el que fueron considerados originalmente, señalando como tipo de referencia, REFMANANT (Referencia Manifiesto Anterior).
+En estos casos, el emisor del mensaje del conocimiento de embarque deberá:
+. Enviar un mensaje de anulación del B/L para excluirlo del manifiesto originalmente considerado. Este mensaje deberá ser enviado dentro de los siete días corridos siguientes al zarpe de la nave en la que había sido originalmente considerado.
+. Asignarlo al encabezado de manifiesto del puerto al cual serán destinadas las mercancías, a través de un nuevo mensaje de envío. En este nuevo mensaje de B/L se deberá señalar el código de observación 06, lo que permitirá su presentación extemporánea. En el recuadro Referencias, se deberá señalar el número y fecha del manifiesto en el que fue considerado originalmente, señalando como tipo de referencia, Refmanant (Referencia Manifiesto Anterior). Este nuevo mensaje deberá ser transmitido a más tardar, dentro de los siete días corridos siguientes a la fecha de zarpe de la nave desde el puerto en el que fueron desembarcadas las mercancías.
 b) Que se haya descargado una parte de los bultos amparados por el conocimiento de embarque.
 Se deberá enviar una aclaración a los mensajes de los conocimientos de embarque que amparen los bultos que fueron desembarcados parcialmente en el puerto original, cambiando los datos "cantidad de bultos" y "total peso", tanto a nivel global del B/L como en cada uno de los ítem que se vean afectados, los que deberán corresponder a la cantidad de bultos efectivamente descargados en el puerto original. Además, se deberá agregar el código de observación 03, mediante el cual se señalará que se trata de este tipo de situación.
 Asimismo, se deberá enviar un nuevo mensaje del conocimiento de embarque con cargo al encabezado del manifiesto para el nuevo puerto, manteniendo el número del B/L original. En este mensaje se deberán incluir los bultos no desembarcados en el puerto original, el nuevo almacenista y el nuevo puerto de desembarque. Este nuevo mensaje del B/L deberá hacer referencia al Encabezado del Manifiesto anterior indicado como Tipo de Referencia "REFMANANT" (Referencia Manifiesto Anterior) y se deberá señalar el código de observación 03. Estos mensajes deberán ser transmitidos a más tardar, dentro de los siete días corridos siguientes a la fecha de zarpe de la nave desde el puerto en el que se produjo el desembarque parcial de los bultos.
@@ -522,10 +560,9 @@ El emisor del encabezado del manifiesto deberá enviar una aclaración modifican
 No obstante lo señalado en el numeral 9.4 anterior, en estos casos se permitirá la modificación del almacenista aun cuando el manifiesto ya esté conformado.
 Para los efectos anteriores, los emisores de los mensajes de los conocimientos de embarque, cuya carga no hubiere sido desembarcada, deberán enviar un mensaje de aclaración al dato "Almacenista" de los documentos afectados. En esta aclaración se deberá señalar el código de observación 02, indicando las causas de la modificación al campo Almacenista.
 En caso que antes de que la nave saliera a la gira, se hubiere descargado una parcialidad de un conocimiento de embarque, no se podrá modificar el Almacenista y el saldo pendiente deberá ser entregado al Almacenista que recibió la primera parcialidad.
-4. La nave se va a otro puerto sin haber comenzado la faena. El manifiesto ya ha sido conformado. En el nuevo puerto de arribo existe un manifiesto numerado por la Aduana, asociado a la misma nave.
-En este caso, el emisor del Encabezado del Manifiesto deberá enviar un mensaje de anulación señalando como causal el cambio de puerto sin haber descargado mercancías, indicando el código de observación 07.
-Debido a que ya existe un Encabezado de Manifiesto para el nuevo puerto y para la misma nave, no se deberá enviar un nuevo mensaje de Encabezado.
-Los emisores de los mensajes de los conocimientos de embarque deberán enviar al sistema computacional un mensaje de aclaración cambiando el número del encabezado del manifiesto, puerto efectivo de desembarque y nuevo almacenista. En dicho mensaje se deberá señalar el código de observación 06, indicando que se trata de este tipo de situación y, además, hacer referencia al Encabezado del Manifiesto anterior indicado como Tipo de Referencia "REFMANANT" (Referencia Manifiesto Anterior).
+4. La nave se va a otro puerto sin haber comenzado la faena. El manifiesto ya ha sido conformado. En el nuevo puerto de arribo existe un manifiesto numerado por la Aduana, asociado a la misma nave" por el siguiente:
+En este caso, el emisor del Encabezado del Manifiesto deberá solicitar a la Aduana respectiva la anulación del encabezado indicando las causales. La Aduana, una vez comprobado que la nave se fue a otro puerto sin haber comenzado la faena, deberá anular el encabezado del manifiesto lo que provocará la anulación automática de todos los B/L que se hubieren aceptado con cargo a dicho encabezado. Debido a que ya existe un Encabezado de Manifiesto para el nuevo puerto y para la misma nave, no se deberá enviar un nuevo mensaje de Encabezado.
+Los emisores de los mensajes de los conocimientos de embarque deberán transmitir un nuevo mensaje del B/L, asignándolo al encabezado del manifiesto correspondiente al puerto donde serán desembarcadas las mercancías. En este nuevo mensaje de B/L se deberá señalar el código de observación 06, lo que permitirá su presentación extemporánea. En el recuadro Referencias, se deberá señalar el número y fecha del manifiesto en el que fue considerado originalmente, señalando como tipo de referencia, Refmanant (Referencia Manifiesto Anterior). Este nuevo mensaje deberá ser transmitido a más tardar, dentro de los siete días corridos siguientes a la fecha de zarpe de la nave desde el puerto en el que fueron desembarcadas las mercancías.
 5. Mensaje Cubre faltas
 En los casos en que en el extranjero se haya embarcado parcialmente la carga correspondiente a un conocimiento de embarque y se deba cubrir la diferencia de mercancías amparadas en dicho documento en un nuevo viaje, se enviará un nuevo mensaje del conocimiento de embarque por esta diferencia, el que se denomina "Cubre faltas".
 Los responsables del envío los mensajes de los conocimientos de embarque al sistema de Aduanas, cuando sepan que el B/L corresponde a un "Cubre faltas" deberán consignar en el mensaje la información que se describe a continuación:
