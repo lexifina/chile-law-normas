@@ -22,7 +22,7 @@ Día miércoles 17, desde las 15:00 a las 23:00 horas y jueves 18, desde las 9:0
 Día domingo 21, desde las 17:00 a las 23:00 horas, en dirección Sur.
 h. Mes de octubre de 2014:
 Día jueves 30 de octubre, desde las 15:00 a las 23:00 horas y viernes 31, desde las 9:00 a las 15:00 horas, en dirección Norte.
-i. Mes de noviembre de 2013:
+i. Mes de noviembre de 2014:
 Día domingo 2, desde las 17:00 a las 23:00 horas, en dirección Sur.
 2. La obra deberá permanecer debidamente señalizada de conformidad al Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones y Manual de Carreteras, de conformidad al artículo 96 del DFL 1/07, citado en Visto.
 3. Carabineros de Chile dispondrá de las medidas de gestión necesarias que aseguren el buen desplazamiento de vehículos, así como del cumplimiento de las disposiciones contenidas en la presente resolución. También podrá disponer la ampliación o disminución de los horarios y tramos de restricción de tránsito, en caso de que la situación del momento así lo amerite.
