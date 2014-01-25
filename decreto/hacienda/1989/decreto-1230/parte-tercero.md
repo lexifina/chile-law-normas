@@ -269,6 +269,9 @@ de Punta Loros,
 Comuna de Huasco,
 Tercera Región
 de Atacama.
+12. Puerto Punta Permanente Paso de Personas y todo
+Totoralillo tipo de operaciones
+aduaneras
 F. SUJETOS A LA JURISDICCION DE LA ADUANA DE COQUIMBO:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Coquimbo Permanente Paso de personas y
