@@ -1,0 +1,4 @@
+ESTABLECE ORDEN DE SUBROGANCIA PARA CARGO DE SECRETARIO REGIONAL MINISTERIAL DE EDUCACIÓN DE LA REGIÓN METROPOLITANA
+Núm. 24.- Santiago, 13 de enero de 2014.- Vistos: Estos antecedentes y lo dispuesto en los Arts. 79º al 81º del DFL Nº 29/2005, del Ministerio de Hacienda, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834; el decreto supremo Nº 19/2001, del Ministerio Secretaría General de la Presidencia; la ley Nº 18.956/1990 y sus modificaciones del Ministerio de Educación, y la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+Considerando: Que, se necesita designar como subrogane del cargo de exclusiva confianza de Secretario Regional Ministerial de Educación de la Región Metropolitana, a las personas que se indican de acuerdo al orden que se señala a continuación.
+Decreto:
