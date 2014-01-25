@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Jaime Mañalich Muxi, Ministro de Salud.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Felipe Larraín Bascuñán, Ministro de Hacienda.
+Transcribo para su conocimiento decreto afecto Nº94 20-12-2013.- Por orden del Subsecretario de Salud Pública, Sandra Riffo Oyarzún, Jefe Gabinete (S), Subsecretaría de Salud Pública.
