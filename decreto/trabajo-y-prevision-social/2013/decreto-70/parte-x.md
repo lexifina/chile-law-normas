@@ -1,0 +1,3 @@
+1.- Nómbrese, a contar del 16 de septiembre del año 2013, a don Anton Schwarze Luque, RUT 16.367.159-K, en el cargo de Secretario Regional Ministerial del Trabajo y Previsión Social en la III Región, en grado 5º planta de la EUS, del estamento Directivo de este servicio, quien realizará sus funciones en la ciudad de Copiapó.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16º de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2013.
