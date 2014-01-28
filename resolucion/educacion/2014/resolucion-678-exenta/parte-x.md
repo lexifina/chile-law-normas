@@ -1,0 +1,2 @@
+Por la presente resolución exenta se ha complementado la resolución exenta Nº 4.186, de 2006, del Ministerio de Educación , que aprobó planes y programas especiales de estudio de 1º a 4º año de Educación Media al Liceo Experimental "Manuel de Salas", comuna de Ñuñoa, provincia de Santiago, Región Metropolitana.
+Además, se aprueban programas de estudio de los Sectores de Literatura, Ficción y Realidad; Artes Escénicas; Creación Musical, y Ciencias de la Actividad Física para 3º y 4º año de Educación Media.
