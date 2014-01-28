@@ -1,0 +1,1 @@
+Artículo segundo: Se deja constancia, que en lo no modificado por el presente decreto, rige plenamente lo establecido en el decreto supremo Nº 335, de 2010, modificado por el decreto supremo Nº 325, de 2011 y Nº 516, de 2012, todos del Ministerio de Educación.
