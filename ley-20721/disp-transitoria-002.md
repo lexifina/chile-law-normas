@@ -1,0 +1,1 @@
+Artículo segundo.- Los organismos públicos deberán adoptar todas las medidas necesarias para actualizar la información atingente a sus funciones que pueda ser afectada por las modificaciones de límites dispuestas en virtud de este cuerpo legal.
