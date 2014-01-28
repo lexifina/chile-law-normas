@@ -1,0 +1,1 @@
+Artículo octavo.- Para efectos de actualizar el Registro Electoral, el Servicio Electoral procederá a realizar las modificaciones que correspondiere de aquellos domicilios electorales cuyas comunas cambian en virtud de las disposiciones de la presente ley.
