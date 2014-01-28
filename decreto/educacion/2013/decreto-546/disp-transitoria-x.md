@@ -1,0 +1,1 @@
+Artículo Transitorio: A los becarios de convocatorias anteriores a la fecha de total tramitación del presente decreto, y que reciban beneficios pecuniarios a esa fecha, se les homologarán las condiciones y los beneficios del presente reglamento, en el caso de resultar superiores a los que estén percibiendo, de acuerdo a la disponibilidad presupuestaria respectiva.
