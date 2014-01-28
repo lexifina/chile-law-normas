@@ -1,0 +1,1 @@
+Artículo tercero.- Las causas judiciales, de cualquier naturaleza, que se encuentren pendientes a la fecha de publicación de la presente ley, y que se sigan ante tribunales cuyos territorios jurisdiccionales comprendan el límite intercomunal modificado por ella, continuarán tramitándose ante aquellos hasta su total conclusión, en lo que correspondiere.
