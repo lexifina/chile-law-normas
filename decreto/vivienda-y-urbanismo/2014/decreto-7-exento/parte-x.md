@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 497, de 2011 .
+2.- Establécese que durante la ausencia o impedimento del Secretario Regional Ministerial de la Región de la Araucanía, grado 4 EUR., o en caso de vacancia de dicho cargo, éste será subrogado en primer lugar por el Jefe Departamento de Desarrollo Urbano, y en segundo lugar por el Jefe Departamento Planes y Programas, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
