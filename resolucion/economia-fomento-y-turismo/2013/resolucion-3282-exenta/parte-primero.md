@@ -1,0 +1,1 @@
+Artículo primero: Modificase la resolución exenta Nº 1.381 , citada en Vistos, sólo en cuanto a modificar el tercer período de descanso de la agrupación de concesiones número 11, a dos meses de descanso durante el verano; esto es, a febrero y marzo de 2014. Exceptúase sólo a aquellos centros de cultivo que, de no mediar el descanso, se encontrarían en causal de caducidad.
