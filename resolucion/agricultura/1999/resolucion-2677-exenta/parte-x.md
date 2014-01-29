@@ -22,7 +22,7 @@ adicionales
 (Pimpinella anisum)
 Arroz (paddy) Argentina, Sin declaraciones
 Paraguay adicionales
-Oryza sativa Uru guay
+Oryza sativa Uruguay
 Avena Argentina, Sin declaraciones
 adicionales
 (Avena sativa) Canadá
@@ -152,6 +152,8 @@ adicionales
 Quinoa Bolivia, Perú Sin declaraciones
 adicionales
 (Chenopodium quinoa)
+Schinus Cualquier Sin declaraciones
+terebinthifolius origen adicionales
 Sésamo Cualquier origen Sin declaraciones
 adicionales
 (Sesamun indicum)
@@ -210,6 +212,8 @@ Mexicali - México, área
 libre de Carbón Parcial
 del trigo (Tilletia indica
 Mitra.)
+Trigonella foenum- Cualquier Sin declaraciones
+graecum origen adicionales
 4. Los siguientes productos, cualquiera sea su origen, no requieren de declaraciones adicionales en el Certificado Fitosanitario: Anís estrella (Illicium verum), canela (Cinnamomum camphora), clavo de olor (Syzygium aromaticum), hojas prensadas de tabaco (Nicotiana tabacum), fibras prensada de algodón (Gossypium spp) y vainilla (Vanilla planifolia).
 5. Los tratamientos requeridos deberán estar detallados en la sección correspondiente del Certificado Fitosanitario, especificando el producto químico empleado, dosis, tiempo de exposición, temperatura y fecha de tratamiento.
 6. Se aceptarán como tratamientos de fumigación las siguientes alternativas:
