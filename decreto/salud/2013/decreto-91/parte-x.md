@@ -1,0 +1,3 @@
+Modifícase el decreto Nº 82, de 2012, del Ministerio de Salud , que determina el aporte estatal para las entidades administradoras de salud municipal por el período comprendido entre los meses de enero a diciembre de 2013, en la siguiente forma:
+1º.- Sustitúyese en su artículo 1º la cifra de $584.854.040.372 (quinientos ochenta y cuatro mil ochocientos cincuenta y cuatro millones cuarenta mil trescientos setenta y dos pesos) por la siguiente: "$586.815.381.036 (quinientos ochenta y seis mil ochocientos quince millones trescientos ochenta y un mil treinta y seis pesos)".
+2º.- Reemplazase en la letra a) de su artículo 2º la cifra "$3.509 (tres mil quinientos nueve pesos)" por la siguiente "$3.649 (tres mil seiscientos cuarenta y nueve pesos).".
