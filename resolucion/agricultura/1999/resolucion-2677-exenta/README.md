@@ -1,6 +1,6 @@
 # Resolución 2677 EXENTA de 1999, Ministerio de Agricultura: ESTABLECE REGULACIONES DE IMPORTACION PARA GRANOS Y OTROS PRODUCTOS DESTINADOS A CONSUMO E INDUSTRIALIZACION
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=143310&idVersion=2012-12-11>
-- Date: 2012-12-11 (LeyChile (BCN), versión «Intermedio» vigente desde el 11 de diciembre de 2012 (2012-12-11))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=143310&idVersion=2014-01-29>
+- Date: 2014-01-29 (LeyChile (BCN), versión «Intermedio» vigente desde el 29 de enero de 2014 (2014-01-29))
 - Text layer: html
 - Units: full text (no article headings found)
