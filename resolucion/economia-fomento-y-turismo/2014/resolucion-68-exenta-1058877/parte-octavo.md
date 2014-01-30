@@ -1,0 +1,1 @@
+Octavo: El Programa de Certificación de Desembarque deberá iniciarse a partir de las 00:00 hrs. del día 1 de enero de 2014, finalizando a las 24:00 hrs. del 31 de diciembre de 2017, prorrogable por un periodo adicional de 24 meses.
