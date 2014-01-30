@@ -1,0 +1,1 @@
+Artículo sexto.- El mayor gasto fiscal que represente la aplicación del artículo precedente se financiará con cargo al presupuesto de la Subsecretaría de Desarrollo Regional y Administrativo del Ministerio del Interior y Seguridad Pública.".
