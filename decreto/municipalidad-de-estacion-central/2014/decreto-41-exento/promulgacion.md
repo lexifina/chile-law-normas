@@ -1,0 +1,2 @@
+4º Anótese, comuníquese, publíquese y transcríbase Secretaría Municipal, Control, y pasen estos antecedentes a la Dirección de Obras Municipales y Asesoría Urbana para su conocimiento y fines procedentes.- Rodrigo Delgado Mocarquer, Alcalde.- Agustín Carricajo Castro, Secretario Municipal.
+Lo que transcribo a ustedes para conocimiento y fines procedentes.- Les saluda, Agustín Carricajo Castro, Secretario Municipal.
