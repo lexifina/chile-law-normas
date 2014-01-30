@@ -1,0 +1,3 @@
+Primero: Desígnase, para prestar servicios de certificación en las macrozonas que se señala, de conformidad al proceso de Licitación Pública para la selección de Entidades Auditoras, aprobadas por resolución Nº 2.928, citada en Vistos, ID Nº 701-75-LP13 del Portal Mercado Público, a las siguientes entidades auditoras:
+a) Intertek Caleb Brett Chile S.A. en la Macrozona Norte (A) y Centro Sur (B), las que abarcan desde la Región de Arica y Parinacota hasta la Región de la Araucanía.
+b) Alex Stewart Intercorp Chile y Cía. Ltda. en la Macrozona Sur Austral (C), la que abarca desde la Región de Los Ríos hasta la Región de Magallanes y la Antártica Chilena.
