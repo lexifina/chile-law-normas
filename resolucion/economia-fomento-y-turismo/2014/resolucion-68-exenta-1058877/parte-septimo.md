@@ -1,0 +1,3 @@
+Séptimo: Las tarifas por los servicios de certificación deberán ser pagadas por los armadores y los titulares de las embarcaciones transportadoras.
+Las tarifas deberán ser pagadas a las entidades auditoras, través del Servicio y de acuerdo con lo que se disponga en la resolución que establece el procedimiento de recaudación y pago de los servicios de certificación que dictará este Servicio.
+El cobro por certificación del desembarque de naves de pabellón extranjero se deberá efectuar de acuerdo con la tarifa establecida y de conformidad a lo establecido en las Bases Técnicas de Licitación, aprobadas por resolución Nº 2.928, de 2013, citada en Vistos, del Servicio Nacional de Pesca y Acuicultura, ID Nº 701-75-LP13 del Portal Mercado Público.
