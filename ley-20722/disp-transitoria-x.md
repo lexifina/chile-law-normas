@@ -1,0 +1,2 @@
+Artículo transitorio.- Para acogerse al régimen jurídico que establece esta ley, las asociaciones integrantes del Poder Judicial, cuyos estatutos se encontraren vigentes a la fecha de publicarse este texto legal, deberán adecuarlos en el plazo de dos años, contado desde la misma fecha. Durante dicho lapso gozarán de los derechos que la ley Nº 19.296 concede.".
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República.
