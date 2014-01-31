@@ -1,0 +1,2 @@
+Agréguese el siguiente nuevo inciso sexto al artículo 5º del decreto supremo Nº75, de 1974, del Ministerio del Trabajo y Previsión Social , pasando los actuales incisos sexto y séptimo, a ser séptimo y octavo, respectivamente:
+"No obstante, las personas cuya invalidez fuere declarada con la calidad de irreversible por resolución fundada del Servicio respectivo, no deberán someterse a los exámenes o controles trianuales del inciso anterior.".
