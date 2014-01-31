@@ -1,0 +1,5 @@
+1.- Desígnase a quienes sirvan en calidad de titular de los cargos que se indican, como subrogantes del Secretario Regional Ministerial de Justicia de la Región de Tarapacá, en caso de ausencia o impedimento del titular, a contar de la fecha de total tramitación del presente decreto exento:
+. 1er Subrogante: Quien sirva en calidad de titular el cargo de Director/a Regional del Servicio Nacional de Menores de la Región de Tarapacá, correspondiente al grado 7º de la EUS.
+. 2do Subrogante: Quien sirva en calidad de titular el cargo de Director/a Regional del Servicio de Registro Civil e Identificación de la Región de Tarapacá, correspondiente al grado 5º de la EUS.
+. 3er Subrogante: Quien sirva en calidad de titular el cargo de Director/a Regional de Gendarmería de Chile de la Región de Tarapacá, correspondiente al grado 4º de la EUS.
+2.- Déjase sin efecto el decreto exento Nº 6.496, de 9 de diciembre de 2010, de esta Cartera de Estado, que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región de Tarapacá.
