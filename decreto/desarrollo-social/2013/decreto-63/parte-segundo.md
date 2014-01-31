@@ -1,0 +1,1 @@
+Segundo.- En todo lo no modificado por el presente acto, permanecerá vigente lo dispuesto en el decreto supremo Nº 29, de 2013, del Ministerio de Desarrollo Social, de la Subsecretaría de Servicios Sociales, que Aprueba Reglamento del artículo 4º de la ley Nº 20.595, Sobre Otros Usuarios del Subsistema de Protección y Promoción Social "Seguridades y Oportunidades".
