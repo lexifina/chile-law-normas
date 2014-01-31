@@ -1,0 +1,1 @@
+Determínase que la fecha a partir de la cual empezarán a ejercerse las facultades delegadas en el Comité de Emprendimiento y en el Gerente de Emprendimiento de Corfo, mediante Acuerdo de Consejo Nº 2.765, de 2012, puesto en ejecución por la resolución (A) Nº 10, de 2013 , de Corfo, será el 1º de febrero de 2014.
