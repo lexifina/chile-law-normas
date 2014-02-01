@@ -1,0 +1,3 @@
+1.- Prohíbase, la circulación de todo tipo de vehículos motorizados por Avenida Los Leones, comuna de Providencia, en las fechas, tramos y sentido de tránsito que a continuación se indican:
+2. Podrán circular excepcionalmente en los tramos señalados, los vehículos de emergencia y los destinados a cumplir funciones en las obras que se desarrollarán y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual ubicados en dichos tramos.
+3. Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
