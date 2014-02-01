@@ -1,0 +1,3 @@
+Primera: Los pasajes y calles que se encuentran cerrados al momento de la entrada en vigencia del presente cuerpo normativo, tendrán un plazo de un año para regularizar las instalaciones y acoger las normas establecidas en esta ordenanza.
+Se le dará aviso del deber de regularizar el cierre a través de los Organismos de Fiscalización Municipal. Los pagos de derecho no serán retroactivos.
+La falta de regularización facultará a la Dirección de Obras para solicitar al Alcalde que decrete el retiro del cierre del pasaje o calle, según corresponda, procediendo a decretar su retiro, en conformidad a las reglas generales.
