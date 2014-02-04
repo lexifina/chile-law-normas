@@ -1,0 +1,4 @@
+1º Modifícase el protocolo PE Nº 5/17/2, de fecha 02.10.2006, individualizado en el Considerando 2º, por el siguiente:
+2º El texto íntegro del protocolo individualizado en la presente resolución se encuentra en esta Superintendencia a disposición de los interesados, y puede ser consultado en el sitio web www.sec.cl.
+3º Los Organismos de Certificación y Laboratorios de Ensayos que en la actualidad se encuentren autorizados por esta Superintendencia para el protocolo indicado en el Considerando 2º de la presente resolución, quedarán autorizados para certificar y ensayar con el protocolo señalado en el Resuelvo 1º de la presente resolución.
+4º Los fabricantes nacionales e importadores interesados en utilizar este nuevo protocolo, antes de su entrada en aplicación, podrán hacerlo a través de los Organismos de Certificación y Laboratorios de Ensayos autorizados para tal efecto.
