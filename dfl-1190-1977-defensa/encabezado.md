@@ -1,4 +1,4 @@
-ORGANIZA EL SERVICIO DE BUSQUEDA Y RESCATE MARITIMO DEPENDIENTE DE LA ARMADA DE CHILE
+ORGANIZA EL SERVICIO DE BUSQUEDA Y SALVAMENTO MARITIMO DEPENDIENTE DE LA ARMADA DE CHILE
 Núm. 1.190.- Santiago, 29 de Diciembre de 1976.
 Considerando:
 a) Lo establecido en el D.F.L. N° 292, de 1953, que dispone que es función de la Armada de Chile (Dirección del Litoral y de Marina Mercante) velar por la seguridad de la navegación y por la protección de la vida humana en el mar;
