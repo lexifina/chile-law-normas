@@ -1,0 +1,2 @@
+Anótese, tómese razón, regístrese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Alfedro Moreno Charme, Ministro de Relaciones Exteriores.- Felipe Larraín Bascuñán, Ministro de Hacienda.- Tomás Flores Jaña, Ministro de Economía, Fomento y Turismo (S). Luis Mayol Bouchon, Ministro de Agricultura.-
+Lo que transcribo a Us. para su conocimiento.- Ignacio Larraín Arroyo, Embajador, Director General Administrativo.
