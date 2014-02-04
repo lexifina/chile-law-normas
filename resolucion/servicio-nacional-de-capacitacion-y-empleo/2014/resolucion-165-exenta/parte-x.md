@@ -1,0 +1,4 @@
+Fíjase el siguiente cobro de $20.000.- bases administrativas, por parte de los organismos técnicos intermedios para capacitación, del Programa de Becas Franquicia Tributaria, contemplada en el artículo 16 del decreto supremo 122, de 1998, Ministerio del Trabajo y Previsión Social, Reglamento Especial de OTIC.
+2. Déjase constancia que este valor será aplicable a cada licitación del Programa de Becas Franquicia Tributaria, tanto para aquellas provenientes de mandatos expresos de la cuenta de excedentes, como aquellas efectuadas con el fondo anual, proveniente de la cuenta de becas.
+3. Esta resolución regirá a contar de su total tramitación, y será aplicable a todas aquellas licitaciones de Becas Franquicia Tributaria que se inicien a partir de esta fecha.
+4. Publíquese esta resolución en el Diario Oficial y en la página web del servicio, www.sence.cl.
