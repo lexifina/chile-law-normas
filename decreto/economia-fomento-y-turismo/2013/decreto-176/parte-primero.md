@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 18 de noviembre de 2013, a don Juan Eduardo Coeymans Avaria, cédula nacional de identidad Nº 4.871.720-9, en el cargo de Director Nacional del Instituto Nacional de Estadísticas, grado 2 EUS, de la Planta de Directivos de dicho Servicio.
