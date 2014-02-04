@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de la República Socialista de Vietnam, suscrito en Honolulu, Hawaii, Estados Unidos de América, el 11 de noviembre de 2011; cúmplase y publíquese en la forma establecida en la ley 18.158.
