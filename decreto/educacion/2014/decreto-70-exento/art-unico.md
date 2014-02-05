@@ -1,0 +1,1 @@
+Artículo único.- Introdúzcase en el inciso segundo del artículo 11 del decreto Nº 2.272, de 2007, del Ministerio de Educación , a continuación de la palabra "aprendizaje" la frase "o bien en un examen global por nivel o ciclo, el cual incluirá los subsectores del ámbito de Formación General".
