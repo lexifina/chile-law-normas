@@ -1,0 +1,3 @@
+1º.- Modifíquese el decreto supremo Nº 6, de 29 de enero de 2010, del Ministerio de Salud , que "Dispone la vacunación obligatoria contra enfermedades inmunoprevenibles de la población del país", publicado en el Diario Oficial de 19 de abril de 2010, en el sentido de sustituir la oración "Prematuros nacidos entre la 27a y 36a semanas de gestación y que tengan un peso mayor a 1.500 gramos", incluida como población objetivo en el numeral 11 de la tabla contenida en su Nº 1, por la siguiente:
+"Recién nacidos de menos de 37 semanas de gestación"
+2º.- El presente decreto regirá a contar de su fecha de publicación en el Diario Oficial.
