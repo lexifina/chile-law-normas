@@ -1,6 +1,6 @@
 # Resolución 8409 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, SISTEMAS SOLARES TÉRMICOS, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD Y FIJA LA DISTRIBUCIÓN DE RECURSOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056501&idVersion=2013-12-26>
-- Date: 2013-12-26 (LeyChile (BCN), versión «Intermedio» vigente desde el 26 de diciembre de 2013 (2013-12-26))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056501&idVersion=2014-02-06>
+- Date: 2014-02-06 (LeyChile (BCN), versión «Última Versión» vigente desde el 6 de febrero de 2014 (2014-02-06))
 - Text layer: html
 - Units: full text (no article headings found)
