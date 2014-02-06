@@ -1,0 +1,6 @@
+1. Compleméntase la nómina aprobada por resolución exenta Nº 339 (V. y U.), de 2014 , en el sentido de agregar a la tabla de grupos seleccionados, contenida en el resuelvo 2, la que se incluye a continuación, relativa al llamado efectuado por resolución exenta Nº 7.079 (V. y U.), de 2013:
+.
+2. El Serviu respectivo deberá verificar al momento de la adscripción al proyecto, que las personas que integran los grupos señalados que resulten beneficiados, acrediten el ahorro mínimo de 10 Unidades de Fomento a que alude el artículo 9 del D.S. Nº 49 (V. y U.), de 2011, de acuerdo a lo que se establece en los puntos 3 y 4 de la resolución exenta Nº 7.079 (V. y U.), de fecha 3 de octubre de 2013.
+3. El monto total de subsidios otorgados por la presente resolución ascendente a 313.284 Unidades de Fomento se imputará al programa del Fondo Solidario de Elección de Vivienda del año 2014 de las regiones de Valparaíso, O'Higgins, Biobío y Metropolitana, según el siguiente detalle:
+.
+4. El monto definitivo a considerar para cada postulante seleccionado, será determinado al momento de la Calificación Definitiva del proyecto y de la adscripción a éste por parte del postulante seleccionado, quedando reflejado en la resolución de cada Serviu respectivo.
