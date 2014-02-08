@@ -1,0 +1,6 @@
+1. Deléganse a doña Mary Iturra Hernández, profesional a contrata asimilada a grado 5º de la EUS, las siguientes funciones directivas en conformidad a lo dispuesto por la Glosa 03 de la Partida 07, Capítulo 02, Programa 01, del presupuesto del Servicio Nacional del Consumidor para el año 2014, en caso de ausencia o impedimento, por cualquier causa, del Director Nacional:
+1) La función de subrogar a los cargos de exclusiva confianza que las respectivas autoridades facultadas para efectuar los nombramientos estimen pertinentes.
+2) Ejercer todas las funciones de carácter directivo que correspondan al cargo que en su oportunidad subrogue, con excepción de aquellas que expresamente se le hubieren restringido y con las limitaciones que, en su caso, se hubieren establecido.
+2. Publíquese, por Oficina de Partes, la presente resolución exenta en el Diario Oficial, en atención a lo dispuesto por el artículo 48, letra a) de la ley 19.880.
+3. Encárgase a la Jefatura del Departamento de Gestión y Desarrollo de Personas la remisión de copia del presente acto administrativo a la División Jurídica de la Subsecretaría de Economía y Empresas de Menor Tamaño.
+4. Déjase expresa constancia que las funciones delegadas por el presente acto administrativo serán asumidas de inmediato por doña Mary Iturra Hernández.
