@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el cuadro de períodos de descansos contenido en el inciso final del artículo tercero de la resolución exenta Nº 1.449, de 2009, del Servicio Nacional de Pesca y Acuicultura , modificada por las resoluciones exentas Nº 2.273, de 2009, Nº 1.897, de 2010 y Nº 1.381 y 2.534, de 2011, y Nº 2.954, de 2013, todas de este Servicio, que estableció medidas de manejo sanitario por área, hoy agrupaciones de concesiones, en el sentido de establecer el período de descanso de la ACS 18A según se detalla en el cuadro siguiente:
+. .
