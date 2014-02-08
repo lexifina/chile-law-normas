@@ -1,0 +1,1 @@
+Artículo primero: Declárase como Zona Infectada por el Virus de la Anemia Infecciosa del Salmón (ISAv) el área que comprende un halo de 5 millas náuticas en torno al vértice A del Centro Traiguén 1, inscrito en el Registro Nacional de Acuicultura con el Número 102146.
