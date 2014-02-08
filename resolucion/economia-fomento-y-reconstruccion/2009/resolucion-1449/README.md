@@ -1,6 +1,6 @@
 # Resolución 1449 de 2009, Ministerio de Economía, Fomento y Reconstrucción: ESTABLECE MEDIDAS DE MANEJO SANITARIO POR ÁREA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1003741&idVersion=2013-01-17>
-- Date: 2013-01-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de enero de 2013 (2013-01-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1003741&idVersion=2014-02-08>
+- Date: 2014-02-08 (LeyChile (BCN), versión «Intermedio» vigente desde el 8 de febrero de 2014 (2014-02-08))
 - Text layer: html
 - Units: full text (no article headings found)
