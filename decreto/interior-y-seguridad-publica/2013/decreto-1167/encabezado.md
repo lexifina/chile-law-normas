@@ -1,0 +1,3 @@
+NOMBRA A DIRECTOR DE LA OFICINA NACIONAL DE EMERGENCIA
+Núm. 1.167.- Santiago, 20 de noviembre de 2013.- Visto: Los antecedentes adjuntos; lo dispuesto en el artículo 32º Nº 10 de la Constitución Política de la República de Chile; los artículos, 8º, 12º, 13º y 16º del DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, Estatuto Administrativo; los artículos 48º y siguientes de la ley Nº 19.882, sobre nuevo trato laboral, que regula nuevas políticas de personal a los Funcionarios Públicos; la resolución Nº1.600, de 2008, de la Contraloría General de la República,
+Decreto:
