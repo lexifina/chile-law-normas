@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 465, de 29 de enero de 2014, del Servicio Nacional de Capacitación y Empleo, se aprobó Manual de Procedimientos Autorización de Actividades de Capacitación a realizarse por Organismos Técnicos de Capacitación, OTEC, para el año 2014, y sus Anexos.
