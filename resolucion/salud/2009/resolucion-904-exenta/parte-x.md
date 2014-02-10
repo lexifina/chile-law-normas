@@ -4,19 +4,28 @@ Apolo
 Belmont
 Derby
 Dunhill
+- Golden Deer Azul
+- Golden Deer Rojo
 Hilton
 Indy
 JL
 Kent
 L&M
+- LM Silver Lave Ks Box 20.
 Latino
+- Liqun
 Lucky Stricke
 Lucky Strike Roll Your Own.
 Malboro
+- Marlboro Gold Original Ks Box 20
+- Marlboro Gold Original KS Box 10
+- Marlboro (Red) Ks Box 20
 Pacific
 Pall Mall
 Parliament
 Phillip Morris
+- Philip Morris (Blue) KS Box 20
+- Philip Morris (Red), LM Blue Label KS Box 20.
 Viceroy
 2º Ordenar a los fabricantes o importadores de los productos señalados en el punto anterior que deberán dar cumplimiento a la advertencia sanitaria y la información respecto a los componentes del producto, todo ello en conformidad con el decreto supremo Nº69 de 2008 del Ministerio de Salud o los sucesivos decretos supremos dictados en virtud del artículo 6º de la ley 19.419.
 3º Requerir de los fabricantes o importadores de los productos señalados en el punto Nº1 de la presente resolución que deberán hacer llegar al Ministerio de Salud, a más tardar el día 30 de diciembre de cada año, la siguiente información:
