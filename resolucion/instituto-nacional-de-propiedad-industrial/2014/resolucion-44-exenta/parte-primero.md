@@ -1,0 +1,8 @@
+Artículo primero: Deléguese en el Subdirector(a) Jurídico(a) del Instituto Nacional de Propiedad Industrial, o quien legalmente lo reemplace, la facultad de firmar "Por orden del Director Nacional" todos los actos administrativos que se dicten en cumplimiento de la ley Nº 20.285, de 2008 , sobre Acceso a la Información Pública, en adelante la ley, especialmente todos aquellos que deban dictarse con ocasión del procedimiento de acceso a la información, con expresa mención de aquellos actos relativos a las siguientes materias que se señalan a continuación:
+1. Solicitudes de subsanación y/o aclaración de los requerimientos de acceso a la información conforme lo dispuesto en el artículo 12 de la ley.
+2. Inadmisibilidades totales o parciales, y aquellas que establezcan que lo solicitado no corresponde al ámbito de la Ley de Transparencia.
+3. Respuestas que entreguen la información solicitada en forma completa o parcial; derivaciones al órgano competente y/o denegaciones, totales o parciales, ya sea por reserva o secreto, o por no disponibilidad.
+4. Notificaciones o comunicaciones a terceros de su derecho de oposición a la entrega de información, conforme lo dispuesto en el artículo 20 de la ley.
+5. Comunicaciones al solicitante respecto de aquellos casos en que no sea posible individualizar al órgano competente, conforme lo dispuesto en el artículo 13 de la ley.
+6. Disponer, antes del vencimiento del plazo para contestar una solicitud de transparencia, el uso de prórroga contenido en el artículo 14 de la ley.
+7. Actos administrativos dirigidos al Consejo para la Transparencia, relativos al ámbito de sus competencias.
