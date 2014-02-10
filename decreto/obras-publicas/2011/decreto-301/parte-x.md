@@ -11,15 +11,16 @@ Nacional, que no corresponda a Camino
 Longitudinal, con una capital provincial y
 capitales provinciales entre sí. Se incluyen en
 esta categoría, los que unen un Camino Nacional
-con un paso fronterizo, exceptuando los que hayan
-sido declarados como Nacional con carácter de
-Internacional por el Presidente de la República.
+con un paso fronterizo, exceptuando los que
+hayan sido declarados como Nacional con
+carácter de Internacional por el Presidente de
+la República.
 2.2.2 Caminos Regionales Provinciales: Caminos que
 presenten como función principal la conectividad
 dentro del territorio provincial y con la red de
-Caminos Regionales Principales, en cuanto unen un
-Camino Regional Principal con una capital comunal
-y capitales comunales entre sí.
+Caminos Regionales Principales, en cuanto unen
+un Camino Regional Principal con una capital
+comunal y capitales comunales entre sí.
 2.2.3 Caminos Regionales Comunales: Caminos que
 presenten como función principal la conectividad
 dentro del territorio comunal y con la red de
@@ -27,54 +28,56 @@ Caminos Regionales Provinciales, en cuanto unen
 Caminos Regionales Provinciales y lugares
 específicos entre sí.
 2.2.4 Caminos Regionales de Acceso: Caminos que
-presenten como función principal la accesibilidad
-a lugares específicos y no tengan otra conexión
-con el resto de la Red Vial. Quedan comprendidos
-en este grupo todos los demás caminos no incluidos
-en las categorías anteriores (puntos 2.1 y 2.2
-(2.2.1, 2.2.2 y 2.2.3)).
+presenten como función principal la
+accesibilidad a lugares específicos y no tengan
+otra conexión con el resto de la Red Vial.
+Quedan comprendidos en este grupo todos los
+demás caminos no incluidos en las categorías
+anteriores (puntos 2.1 y 2.2 (2.2.1, 2.2.2 y
+2.2.3)).
 3. Establézcanse las siguientes normas para la numeración de caminos:
 Todos los caminos comprendidos en la clasificación detallada en el punto anterior, deberán tener un número en conformidad a las reglas establecidas en este decreto. La colocación de estos números en el terreno se hará en la forma y lugar que indique la reglamentación aplicable para la señalización de caminos de la Dirección de Vialidad.
 3.1 Caminos Nacionales:
-3.1.1 Para los caminos Longitudinales se reservarán los
-siguientes números:
+3.1.1 Para los caminos Longitudinales se reservarán
+los siguientes números:
 Al camino Longitudinal de Arica a Quellón le
 corresponde el número 5, sin que esto excluya
 alguna denominación especial acordada por
 organismos internacionales y refrendadas por el
 Gobierno de Chile.
-Al camino Longitudinal Austral, de Puerto Montt a
-Puerto Yungay le corresponde el número 7, de
+Al camino Longitudinal Austral, de Puerto Montt
+a Puerto Yungay le corresponde el número 7, de
 acuerdo al DS Nº 61 de marzo de 1994.
 Al camino Longitudinal de Paso Baguales - Puerto
-Natales - Punta Arenas - Fuerte Bulnes - San Juan,
-de la Región de Magallanes y la Antártica Chilena,
-le corresponde el número 9, según DS Nº 940 de
-marzo de 2000.
-3.1.2 El resto de los Caminos Nacionales indicados en el
-punto 2.1. de esta norma, se identificarán de
-acuerdo a su ubicación geográfica, por un número
-que deberá estar comprendido entre los siguientes,
-ambos inclusive:
-El Rol Nº 66, corresponde a la Ruta Pelequén - San
-Antonio, declarado por DS N° 190 de agosto de
-1990. El Rol Nº 57 CH, corresponde a la Ruta
+Natales - Punta Arenas - Fuerte Bulnes - San
+Juan, de la Región de Magallanes y la Antártica
+Chilena, le corresponde el número 9, según DS
+Nº 940 de marzo de 2000.
+3.1.2 El resto de los Caminos Nacionales indicados en
+el punto 2.1. de esta norma, se identificarán
+de acuerdo a su ubicación geográfica, por
+un número que deberá estar comprendido
+entre los siguientes, ambos inclusive:
+El Rol Nº 66, corresponde a la Ruta Pelequén -
+San Antonio, declarado por DS N° 190 de agosto
+de 1990. El Rol Nº 57 CH, corresponde a la Ruta
 Santiago - Los Andes, declarado por DS Nº 85 de
 febrero de 1998.
 En el caso de que alguno de estos caminos cruce
 dos o más regiones se le colocará un solo número
-en toda su longitud, que será el correspondiente a
-la región donde comienza el camino y según el
+en toda su longitud, que será el correspondiente
+a la región donde comienza el camino y según el
 sentido de avance del kilometraje del mismo.
 Por su parte, los números 2, 3, 4, 6 y 8, se
-reservan para caminos nacionales que crucen dos o
-más regiones y sean declarados como tales de forma
-especial por el (la) Presidente(a) de la República
-dada su importancia y/o relevancia funcional.
+reservan para caminos nacionales que crucen dos
+o más regiones y sean declarados como tales de
+forma especial por el (la) Presidente(a) de la
+República dada su importancia y/o relevancia
+funcional.
 Al camino Cruce Ruta 5 - Taltal - Río Loa -
-Iquique, le corresponde el número 1, de acuerdo al
-DS Nº 2.164 de octubre de 1998, modificado por el
-DS Nº 126 de febrero de 2009.
+Iquique, le corresponde el número 1, de acuerdo
+al DS Nº 2.164 de octubre de 1998, modificado
+por el DS Nº 126 de febrero de 2009.
 Los Caminos Internacionales se numerarán de
 acuerdo con lo expuesto en este punto y se les
 agregará después del número, las letras CH.
@@ -83,48 +86,52 @@ Para los efectos de la numeración de estos caminos, el país quedará dividido 
 Los caminos situados al oeste de los Longitudinales llevarán un número par y los situados al este tendrán un número impar.
 3.2.1 La numeración de los Caminos Regionales
 Principales, Provinciales, Comunales y de Acceso
-llevarán además de los números, una letra que los
-identifique con la región y/o provincia en que
-están ubicados.
+llevarán además de los números, una letra que
+los identifique con la región y/o provincia en
+que están ubicados.
 3.2.1.1 Caminos Regionales Principales: Se
-numerarán en cada región y/o provincia con
-los números comprendidos entre el 10 y el
-99, ambos inclusive, respetando el acápite
-anterior y anteponiendo la letra
-correspondiente a la región y/o provincia,
-según lo estipulado en el punto 3.2.1. Por
-ejemplo, un camino regional principal de
-la provincia de Valparaíso podrá ser F-26.
+numerarán en cada región y/o provincia
+con los números comprendidos entre el 10
+y el 99, ambos inclusive, respetando el
+acápite anterior y anteponiendo la letra
+correspondiente a la región y/o
+provincia, según lo estipulado en el
+punto 3.2.1. Por ejemplo, un camino
+regional principal de la provincia de
+Valparaíso podrá ser F-26.
 En general se procurará asignar los
-números menores del intervalo 10 a 99, al
-sector norte de la región o provincia y se
-utilizará una numeración creciente a
-medida que se avanza hacia el sur.
-Si en dos regiones o provincias adyacentes
-que posean diferente letra identificadora,
-la Dirección de Vialidad juzga conveniente
-asignar Camino Regional Principal a una
-misma ruta que las atraviesa, esta ruta
+números menores del intervalo 10 a 99,
+al sector norte de la región o provincia
+y se utilizará una numeración creciente
+a medida que se avanza hacia el sur.
+Si en dos regiones o provincias
+adyacentes que posean diferente letra
+identificadora, la Dirección de Vialidad
+juzga conveniente asignar Camino
+Regional Principal a una misma
+ruta que las atraviesa, esta ruta
 conservará el mismo número mientras no
 cruce los Longitudinales de Arica
 (Chacalluta) a Punta Arenas (San Juan).
-Este número estará precedido por la letra
-correspondiente a la región o provincia
-por la cual se desarrolla y seguido de la
+Este número estará precedido por la
 letra correspondiente a la región o
-provincia a la que se dirige. Al pasar a
-la región o provincia vecina se conserva
-el número y se altera el orden de las
+provincia por la cual se desarrolla
+y seguido de la letra correspondiente
+a la región o provincia a la que se
+dirige. Al pasar a la región o
+provincia vecina se conserva el
+número y se altera el orden de las
 letras. Por ejemplo: un Camino Regional
 Principal Interprovincial entre Arauco y
 Malleco se numerará: P-60-R, en Arauco y
 R-60-P en Malleco.
-3.2.1.2 Caminos Regionales Provinciales, Comunales
-y de Acceso: Se numerarán en cada
-provincia con los números comprendidos
-entre 100 y 1999, ambos inclusive,
-anteponiendo la letra correspondiente a la
-región y/o provincia según lo estipulado
+3.2.1.2 Caminos Regionales Provinciales,
+Comunales y de Acceso: Se numerarán
+en cada provincia con los números
+comprendidos entre 100 y 1999, ambos
+inclusive, anteponiendo la letra
+correspondiente a la región
+y/o provincia según lo estipulado
 en el punto 3.2.1 de este decreto.
 El sistema para asignar los números será
 el mismo usado en los Caminos Regionales
@@ -132,12 +139,12 @@ Principales, vale decir, comenzando con
 cifras del orden de 100 por el norte y
 avanzando hacia el 1900 por el sur.
 El rol de los Caminos de las categorías
-incluidas en este punto, que cruzan a una
-provincia vecina que posea diferente letra
-identificadora, deberá estar precedido por
-la letra correspondiente a la provincia
-por la cual se desarrolla y seguido de la
-letra correspondiente a la provincia a que
-se dirige, de manera similar a lo
-establecido en el punto 3.2.1.1 de este
-decreto.
+incluidas en este punto, que cruzan a
+una provincia vecina que posea diferente
+letra identificadora, deberá estar
+precedido por la letra correspondiente
+a la provincia por la cual se desarrolla
+y seguido de la letra correspondiente a
+la provincia a que se dirige, de manera
+similar a lo establecido en el punto
+3.2.1.1 de este decreto.
