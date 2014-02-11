@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar del Personal del Servicio Nacional de Turismo, aprobado por DS Nº 75 de 1997 y sus modificaciones, DS Nº29 de 2002 , DS Nº51 de 2003 y DS Nº 29 de 2006 , todos del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
