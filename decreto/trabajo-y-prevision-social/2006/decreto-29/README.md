@@ -1,6 +1,6 @@
 # Decreto 29 de 2006, Ministerio del Trabajo y Previsión Social: MODIFICA REGLAMENTO DEL SERVICIO DE BIENESTAR DEL PERSONAL DEL SERVICIO NACIONAL DE TURISMO
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=259005&idVersion=2007-03-09>
-- Date: 2007-03-09 (LeyChile (BCN), versión «Texto Original» vigente desde el 9 de marzo de 2007 (2007-03-09); publicada en el Diario Oficial el 9 de marzo de 2007, promulgada el 16 de mayo de 2006)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=259005&idVersion=2014-02-11>
+- Date: 2014-02-11 (LeyChile (BCN), versión «Última Versión» vigente desde el 11 de febrero de 2014 (2014-02-11))
 - Text layer: html
 - Units: full text (no article headings found)
