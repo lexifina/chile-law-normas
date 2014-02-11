@@ -1,0 +1,4 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO QUE INDICA EN DÍAS QUE SE SEÑALAN SIN LA OBLIGACIÓN DE LLEVAR PINTADO DISCO ESTATAL
+Núm. 769 exento.- Santiago, 15 de mayo de 2013.- Vistos: Las necesidades del Servicio; el decreto exento MOP Nº 816 de 31.05.2010; los Arts. 1º, 3º y 10º del decreto ley Nº 799 de 1974; la resolución Nº 1.600 de 30.10.2008, de la Contraloría General de la República; el decreto supremo Nº 19 de 22.01.2001 del Minsegpres; el DFL Nº 850, de 1997, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 15.840 de 1964; y
+Considerando: Que, en cumplimiento de las funciones propias del cargo del Director Nacional de Arquitectura del Ministerio de Obras Públicas, es necesario que el vehículo fiscal asignado, pueda circular sin obligación de usar disco estatal, o sea, manteniendo las mismas condiciones del anterior vehículo el cual está propuesto para baja en el primer semestre del año 2013.
+Decreto:
