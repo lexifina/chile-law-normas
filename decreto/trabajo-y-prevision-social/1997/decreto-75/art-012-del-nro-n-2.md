@@ -1,1 +1,0 @@
-Artículo 12º Las citaciones a las sesiones ordinarias y extraordinarias del Consejo Administrativo, las efectuará el Secretario del mismo, por escrito, con una anterioridad a lo menos de tres días a la fecha de celebración de dichas sesiones.
