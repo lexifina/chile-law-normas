@@ -1,1 +1,0 @@
-Artículo 3º El Consejo Administrativo, mediante acuerdo, podrá establecer las exigencias relativas a certificados, comprobantes y/o antecedentes que estime necesarios para el otorgamiento de los beneficios que se indican en este Reglamento.
