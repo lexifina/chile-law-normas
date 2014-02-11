@@ -1,1 +1,0 @@
-Artículo 6º Para solicitar el otorgamiento de cualquier tipo de préstamo, como asimismo, la concesión de créditos para casas comerciales, el afiliado deberá constituir dos codeudores solidarios que sean afiliados al Servicio de Bienestar. Dicha garantía deberá renovarse anualmente y, cuando corresponda, en la forma establecida en el artículo 1749 del Código Civil.
