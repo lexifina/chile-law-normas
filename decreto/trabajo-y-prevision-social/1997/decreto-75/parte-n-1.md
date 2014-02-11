@@ -1,1 +1,0 @@
-1. Derógase el Reglamento del Servicio de Bienestar del Servicio Nacional de Turismo, aprobado por el D.S. Nº 43, de 1979, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social.
