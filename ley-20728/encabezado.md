@@ -1,0 +1,4 @@
+LEY NÚM. 20.728
+MODIFICA CUERPOS LEGALES QUE INDICA EN MATERIA DE SANCIONES A VEHÍCULOS IMPEDIDOS DE EFECTUAR TRANSPORTE PÚBLICO Y DE ESCOLARES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
