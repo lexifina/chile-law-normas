@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 25 de septiembre de 2013, la renuncia voluntaria presentada por don José Miguel Aguilera Radic, RUT Nº 5.122.132-K, como Presidente de la Comisión Nacional de Investigación Científica y Tecnológica (Conycit).
