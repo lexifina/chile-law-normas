@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de Algarrobo, V Región, señal distintiva XQJ-108, individualizada en la letra f) de los Vistos, cuyo titular era la Unión Comunal de Juntas de Vecinos Comuna de Algarrobo, RUT Nº 75.022.200-5.
