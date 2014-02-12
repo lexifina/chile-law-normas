@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Loncoche, IX Región, señal distintiva XQD-530, individualizada en la letra f) de los Vistos, cuyo titular era la sociedad Comunicaciones e Inversiones Limitada, RUT Nº 78.995.330-9.
