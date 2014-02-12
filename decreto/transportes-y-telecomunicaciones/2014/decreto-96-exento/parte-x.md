@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQL-83, para la comuna de Cochrane, XI Región, por renuncia de su titular la Ilustre Municipalidad de Cochrane, RUT Nº 69.254.500-1, de conformidad con lo dispuesto en el artículo 23º de la ley.
