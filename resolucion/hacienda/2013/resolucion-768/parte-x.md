@@ -1,0 +1,2 @@
+Desígnase, a contar del 1º de enero de 2014, a don José Domingo Peñafiel Zañartu, cédula nacional de identidad Nº 13.686.626-5, como representante del Ministro de Hacienda ante el Comité Calificador de Donaciones Privadas que señala el numeral 3., del artículo 1º, de la Ley sobre Donaciones con Fines Culturales, que se contiene en el artículo 8º, de la ley Nº 18.985, según su texto sustituido por el artículo único de la ley Nº 20.675.
+Por razones de buen servicio el nombramiento que se efectúa mediante la presente resolución, regirá a contar de la fecha antes señalada.
