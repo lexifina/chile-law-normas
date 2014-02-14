@@ -1,0 +1,4 @@
+Artículo único: Modifícase la resolución exenta Nº 9.850, de 24 de diciembre de 2013, del Ministerio de Educación , que fijó para el año 2014 el calendario nacional de examinación para las personas inscritas en los Programas de Modalidad Flexible de Nivelación de Estudios, Validación de Estudios, Examinación de Estudios realizados en Programas de Alfabetización y examen de equivalencia para fines laborales en los niveles de Educación Básica y Educación Media, considerando la simultaneidad en su aplicación a nivel nacional, en el sentido de sustituir el calendario nacional de examinación año 2014, por el siguiente:
+CALENDARIO NACIONAL DE EXAMINACIÓN AÑO 2014
+(*) Decreto supremo que modifica el decreto supremo Nº 40, de 1996, del Ministerio de Educación.
+(**) Decreto supremo que modifica el decreto supremo Nº 220, de 1998, del Ministerio de Educación.
