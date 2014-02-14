@@ -5,5 +5,5 @@ TÍTULO III De la tarifa diferenciada
 TÍTULO IV Del cobro de la tarifa de aseo
 TÍTULO V De los excedentes de basura
 TÍTULO VI Del recálculo de la tarifa
-TÍTULO VII De las exenciones y rebajas tarifarias
-TÍTULO VII De las sanciones
+TÍTULO VII De las exenciones y rebajas de tarifa
+Título VIII DE LAS SANCIONES
