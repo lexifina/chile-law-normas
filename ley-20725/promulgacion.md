@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese y llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del artículo 129 de este cuerpo constitucional.
+Santiago, 31 de enero de 2014.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Atentamente, Claudio Oliva Ekelund, Subsecretario General de la Presidencia (S).
