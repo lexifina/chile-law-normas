@@ -1,0 +1,1 @@
+Noveno: Las partes acuerdan resolver las dificultades de interpretación que se susciten con motivo de la aplicación del presente convenio de común acuerdo y, en su caso, someter a la consideración del Ministro de Salud las diferencias para la búsqueda de una solución adecuada.
