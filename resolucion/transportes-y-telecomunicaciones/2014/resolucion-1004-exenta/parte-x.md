@@ -1,0 +1,4 @@
+1.- Prohíbase la circulación de todo tipo de vehículos motorizados por la calzada oriente de Camino a Lonquén, desde Camino Público a calle El Mirador, así como por el paso bajo nivel Cerrillos-Lonquén, por un plazo de 45 días corridos, contados desde la fecha de publicación de la presente resolución en el Diario Oficial.
+2.- Podrán circular excepcionalmente en el tramo señalado los vehículos de emergencia, los destinados a cumplir funciones en las obras señaladas y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual, ubicado en dicho tramo.
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
+4.- La presente resolución entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
