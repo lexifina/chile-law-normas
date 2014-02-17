@@ -69,12 +69,10 @@ según NCh 2786 ponderado según ISO 717-1 y
 nivel de presión acústica de impacto
 normalizado según ISO 140-6, ponderado
 según ISO 717-2.
-. En Laboratorio de Control Técnico de
-Calidad de Construcción, informe de
-inspección de probeta
-índice de reducción acústica aparente según
-NCh 2785 ponderado según ISO 717-1 y nivel
-de presión acústica de impacto normalizado
+. Informe de Inspección de Probeta índice
+de reducción acústica aparente según NCh
+2785 ponderado según ISO 717-1 y nivel de
+presión acústica de impacto normalizado
 según ISO 140-7, ponderado según ISO 717-2.
 . Informe de inspección en terreno
 índice de reducción acústica aparente según
@@ -118,9 +116,9 @@ constructivos, manteniendo la misma
 configuración de la Solución Constructiva
 ensayada, y detallada en la Ficha, se estaría
 dando cumplimiento con los valores normativos.
-m. Tanto el índice de reducción acústica (R o R'),
+m. Tanto el índice de reducción acústica (R'w + C),
 como el nivel de presión acústica de impacto
-normalizado (IN o IN'), deberá ser declarado
+normalizado (L'n), deberá ser declarado
 según el tipo de ensayo realizado, sea éste
 bandas de frecuencia de tercios de octava o en
 bandas de octavo.
@@ -385,7 +383,7 @@ que serán publicados en la página web del MINVU
 o en otro medio que se determine al efecto.
 IV.- DE LA VIGENCIA DE LAS SOLUCIONES CONSTRUCTIVAS.
 a. Las Soluciones Constructivas tendrán una
-vigencia de 3 años, contados desde la fecha de
+vigencia de 5 años, contados desde la fecha de
 la resolución que sancione su inscripción al
 listado respectivo, ello sin perjuicio de las
 facultades de la DITEC, que se indican en el
