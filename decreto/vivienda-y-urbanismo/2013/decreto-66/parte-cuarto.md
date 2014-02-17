@@ -1,0 +1,1 @@
+Artículo cuarto: En el territorio del presente Plan Seccional podrá aplicarse el subsidio regulado por el D.S. Nº 1 (V. y U.), de 2011, Reglamento del Sistema Integrado de Subsidio Habitacional, en las condiciones señaladas en la letra d) de su artículo 67º.
