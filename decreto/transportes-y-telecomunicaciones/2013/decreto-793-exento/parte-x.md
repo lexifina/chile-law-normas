@@ -1,0 +1,5 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos fijo y/o móvil, otorgada a la empresa Will S.A., RUT Nº 96.833.480-8, con domicilio en Avenida Andrés Bello Nº 2711, comuna de Las Condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para rectificar las coordenadas geográficas de siete (7) Estaciones Base, autorizadas mediante decreto citado en la letra f) de los vistos, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación:
+Los plazos y demás características técnicas, consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad a decreto supremo Nº 177, de 2012, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase la solicitud presentada por la concesionaria. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
