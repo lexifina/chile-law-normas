@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN Nº 698 EXENTA, DE 2006, QUE DICTA NORMAS SOBRE CONDONACIÓN DE DEUDAS PARA CONTRIBUYENTES
+Núm. 49 exenta.- Santiago, 11 de febrero de 2014.- Vistos: Lo dispuesto en el artículo 192 del Código Tributario; en el artículo tercero transitorio de la ley Nº 20.727, que introduce modificaciones a la legislación tributaria en materia de factura electrónica y dispone otras medidas, y en artículo 5º de la ley Nº 20.630, que perfecciona la legislación tributaria y financia la reforma educacional, y
+Considerando: La necesidad de actualizar las prescripciones de la resolución exenta Nº 698, de 2006, del Ministerio de Hacienda, que dicta normas sobre condonación de deudas para contribuyentes, especialmente luego de la entrada en vigencia de la ley Nº 20.727, antes mencionada.
+Resuelvo:
