@@ -1,1 +1,0 @@
-Delégase en el Jefe de la División de Finanzas del Ministerio de Vivienda y Urbanismo la facultad de aprobar, por orden del Ministro de Vivienda y Urbanismo, las resoluciones que dispongan el pago de los subsidios otorgados en virtud del Programa de Subsidio de Arriendo de Vivienda a través de los medios que se dispongan al efecto.
