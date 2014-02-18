@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para los años 2014 y siguientes en la Región de Arica y Parinacota, para la ejecución del proyecto de macro urbanización "Nuevo Norte" de la ciudad de Arica, a emplazarse en el terreno denominado Lote H-4, ubicado en el Sector Punta Norte, Chacalluta, comuna de Arica, singularizado en el Plano SVU 1614 confeccionado por la Oficina de Gestión de Suelos del Serviu Región de Arica y Parinacota, destinado a dar solución habitacional a familias de sectores contaminados por polimetales:
+Superficie total inmuebles a expropiar: 20,432 hectáreas.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Arica.
