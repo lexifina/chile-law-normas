@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Klaus Schmidt-Hebbel Dunker, RUT Nº 6.376.300-4, a su calidad de miembro y Presidente del Comité Financiero establecido por el artículo 13 de la ley Nº 20.128, a contar del 1º de enero de 2014.
