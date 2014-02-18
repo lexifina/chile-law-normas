@@ -1,1 +1,0 @@
-Artículo segundo: Autorízase al Secretario Ministerial de Educación de la Región Metropolitana para guardar en su domicilio particular, en forma excepcional, el vehículo que ha sido asignado a la Secretaría Ministerial de Educación.
