@@ -1,0 +1,1 @@
+Artículo segundo: Se deja expresa constancia que el decreto exento Nº 538, de 2008, del Ministerio de Economía, Fomento y Reconstrucción, actual Ministerio de Economía, Fomento y Turismo, mantiene plena vigencia en todos aquellos aspectos en los cuales no ha sido expresamente modificado.
