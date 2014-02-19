@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar de esta fecha, a doña Carmen Gloria Olave Lavín, abogado, cédula nacional de identidad Nº 4.770.532-0, en el cargo de Ministro Suplente, en el Tribunal de Propiedad Industrial, quien durará en su cargo por el plazo de 3 años conforme a lo dispuesto en el inciso final del artículo 17 bis F.
