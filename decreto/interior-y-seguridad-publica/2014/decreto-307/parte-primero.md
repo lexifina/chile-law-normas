@@ -1,0 +1,2 @@
+Artículo primero: Modificase el decreto supremo Nº 1.489, de 1970, del Ministerio del Interior , en el siguiente sentido:
+Establécese que el adelanto de la hora oficial de Chile Continental dispuesto en el decreto supremo Nº 1.489, de 1970, del Ministerio del Interior, en lo que respecta al año 2014, se extenderá hasta las 24 horas del último sábado del mes de abril, reanudándose la vigencia de dicho adelanto a contar de las 24 horas del primer sábado del mes de septiembre.
