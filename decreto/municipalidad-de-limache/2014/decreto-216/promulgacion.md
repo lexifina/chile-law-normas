@@ -1,0 +1,1 @@
+Anótese, comuníquese y remítase este decreto con los antecedentes que correspondan a la Contraloría Regional de Valparaíso, para su registro y control posterior.- Alejandro Collao Reyes, Alcalde(S).- José Fernando Gómez, Secretario Municipal.
