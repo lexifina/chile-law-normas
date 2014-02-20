@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento en Materia de Asociación y Cooperación entre el Gobierno de la República de Chile y el Gobierno de la República de Croacia, suscrito en Santiago, el 25 de enero de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
