@@ -1,0 +1,1 @@
+Artículo segundo: Aplícase en el centro Traiguén 1, inscrito en el Registro Nacional de Acuicultura con el código 102146, cuyo titular es la empresa Invermar S.A., ubicado en la Agrupación de Concesiones 9A, la medida de cosecha anticipada o de eliminación de la totalidad del centro en un plazo de 30 días, a contar de la notificación de la presente resolución.
