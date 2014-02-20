@@ -10,12 +10,12 @@ Datum WGS 84.
 Estudio Alternativo:
 - Dirección : 12 de Febrero N° 953,
 Pitrufquén, IX Región.
-- Coordenadas geográficas : 38º59'34" Latitud Sur;
-72º38'21" Longitud Oeste.
+- Coordenadas geográficas : 38º59'22" Latitud Sur;
+72º38'11" Longitud Oeste.
 Datum WGS 84.
 Planta transmisora:
-- Coordenadas geográficas : 38º07'29" Latitud Sur;
-72º20'29" Longitud Oeste.
+- Coordenadas geográficas : 38º07'09" Latitud Sur;
+72º20'54" Longitud Oeste.
 Datum WGS 84.
 Radioenlace Estudio Principal - Planta:
 - Coordenadas Transmisor : 38º13'47" Latitud Sur;
