@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre la Revisión Sustantiva del Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Plan de gestión para la Eliminación de HCFC en Chile", suscrito en Santiago, el 25 y 30 de junio de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
