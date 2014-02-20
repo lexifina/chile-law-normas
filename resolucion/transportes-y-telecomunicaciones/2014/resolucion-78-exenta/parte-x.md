@@ -1,0 +1,3 @@
+1. Revóquese la resolución exenta Nº 128/2007, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, dejándose, en consecuencia, sin efecto la autorización de funcionamiento al Terminal de Taxis Colectivos Urbanos ubicado en Avda. Ramón Picarte Nº 3804, comuna y ciudad de Valdivia.
+2. El número de vehículos oficialmente inscritos en el Registro Nacional de Servicios de Transporte Público de Pasajeros en la línea Nº 110, antes individualizada, corresponde a 63.
+3. A contar de esta fecha y hasta cuando el Sindicato de Trabajadores Independientes Taxis Colectivos Nº 110 cuente con un nuevo terminal autorizado, el número máximo de vehículos con los cuales podrá contar el servicio será de 63.
