@@ -1,0 +1,1 @@
+Desde el 28 al 30 de enero de 2014 y mientras permanezca ausente del territorio nacional, me subrogará en el Mando Supremo de la Nación con el título de Vicepresidente de la República el señor Ministro del Interior y Seguridad Pública don Andrés Chadwick Piñera.
