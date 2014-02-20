@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo sobre Manejo Forestal Sustentable, Educación para la Sustentabilidad y Desarrollo Sustentable, suscrito por Canje de Notas entre la República de Chile y la República Argentina, en Buenos Aires, el 8 de noviembre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
