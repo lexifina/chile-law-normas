@@ -1,0 +1,3 @@
+1º Modifícase la resolución exenta Nº 553, de 2010, citada en el Visto, en el sentido de complementarla, agregando a continuación del literal c) el siguiente texto:
+"d) Secretario Regional Ministerial de Gobierno de la Región de Aysén del General Carlos Ibáñez del Campo."
+Por razones impostergables de buen servicio, los funcionarios que ocupan los cargos señalados en la resolución exenta Nº 553, de 2010, complementada por el presente acto administrativo, asumirán de inmediato sus funciones en caso de producirse algún impedimento para que el Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén del General Carlos Ibáñez del Campo desempeñe su cargo.
