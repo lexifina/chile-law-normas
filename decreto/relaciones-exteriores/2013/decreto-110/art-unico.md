@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el acuerdo entre la República de Chile y la República Argentina para la aplicación en los Controles Integrados de Frontera de Conectividad al Servicio de Internet, adoptado en Santiago y Buenos Aires, por cambio de notas, de fecha 23 de agosto de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
