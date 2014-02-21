@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON OSVALDO ANTONIO IRIBARREN BROWN AL CARGO DE SECRETARIO REGIONAL MINISTERIAL DE SALUD DE LA REGIÓN DE COQUIMBO
+Núm. 89.- Santiago, 24 de diciembre de 2013.- Vistos: Renuncia voluntaria presentada por D. Osvaldo Antonio Iribarren Brown al cargo de Secretario Regional Ministerial de Salud de la Región de Coquimbo, designado por decreto Nº 40, de fecha 22 de marzo de 2010; teniendo presente las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile. Y la Ley 18.834 sobre Estatuto Administrativo, texto refundido, coordinado y sistematizado en el DFL 29/2004, Art. 147º
+Decreto:
