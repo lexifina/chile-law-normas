@@ -1,0 +1,2 @@
+Artículo transitorio: El Superintendente de Seguridad Social, mediante resolución, designará los representantes a que se refiere la letra a) del artículo 2º del decreto supremo Nº121, de 1994, sustituido por el artículo único del presente acto administrativo.
+Los actuales integrantes del Consejo Administrativo, como asimismo, el representante de la asociación de Funcionarios designado de acuerdo al inciso tercero del artículo 18 del Reglamento General, continuarán actuando como tales hasta el término de sus respectivos mandatos.
