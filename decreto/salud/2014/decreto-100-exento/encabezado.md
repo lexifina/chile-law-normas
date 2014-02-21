@@ -1,0 +1,3 @@
+COMPLEMENTA DECRETO Nº 70 EXENTO, DE 2005
+Núm. 100 exento.- Santiago, 12 de febrero de 2014.- Vistos: Ordinario Nº 82, de fecha 13 de enero de 2014, del Director del Servicio de Salud Magallanes; lo dispuesto en el DFL Nº 5, de 2005, y el artículo 81º de la ley Nº 18.834; lo establecido en el artículo 9º del DS Nº 140, de 2004, del Ministerio de Salud; lo señalado en el Nº 22 del artículo 1º del DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República, y teniendo presente las facultades que me confieren los artículos 24º y 32º Nos 8, 12 y 35 de la Constitución Política de la República de Chile,
+Decreto:
