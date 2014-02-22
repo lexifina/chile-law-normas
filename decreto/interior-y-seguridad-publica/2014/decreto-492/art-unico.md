@@ -1,0 +1,1 @@
+Artículo único: Declárase zona seca el sector de "Limache Viejo" de la comuna de Limache, provincia de Marga Marga, Región de Valparaíso, entre las 00.00 y las 24:00 horas del día 23 de febrero del año 2014.
