@@ -1,0 +1,1 @@
+Artículo primero: Otórgase a los señores Nicolás Alejandro Massú Fried y Fernando Francisco González Ciuffardi la condecoración "Servicios Meritorios a la República", en el grado de Caballero, Estrella de Plata.
