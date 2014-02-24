@@ -1,0 +1,1 @@
+Artículo segundo transitorio. Vigencia. El Reglamento Especial de Calificaciones del Personal del Servicio de Tesorerías que se aprueba por el presente decreto, entrará en vigencia automáticamente desde su publicación en el Diario Oficial.
