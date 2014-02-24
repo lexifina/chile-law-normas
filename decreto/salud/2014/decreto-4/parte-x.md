@@ -1,0 +1,5 @@
+1.- Prorrógase la designación de doña Katia Guzmán Geissbühler, RUN 11.583.181-K, en el cargo de Directora de Primer Nivel de la Planta Directiva del Servicio de Salud Araucanía Norte, grado 2 EUS, en calidad de suplente, en forma provisional y transitoria mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un periodo de seis meses, a contar del 3 de enero de 2014.
+2.- En el cumplimiento de sus funciones tendrá derecho a percibir un 80% de Asignación de Alta Dirección.
+3.- Doña Katia Guzmán Geissbühler conserva la titularidad del cargo de Directora de Atención Primaria del Servicio de Salud Araucanía Norte, grado 5º EUS. Mientras se desempeñe como Directora Suplente percibirá las remuneraciones de este cargo.
+4.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+5.- Impútese el gasto correspondiente al Subtítulo 21, Gastos en Personal, del presupuesto del "Servicio de Salud Araucanía Norte".
