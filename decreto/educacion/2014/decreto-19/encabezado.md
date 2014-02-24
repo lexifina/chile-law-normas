@@ -1,0 +1,7 @@
+CREA COMISIÓN DE EXPERTOS PARA ASESORAR AL MINISTERIO DE EDUCACIÓN EN EL DESARROLLO DE LA EVALUACIÓN DIAGNÓSTICA PARA ESTUDIANTES DE PEDAGOGÍA A QUE SE REFIERE EL DECRETO Nº 96, DE 2009, O DE LA QUE EN EL FUTURO LA REEMPLACE
+Núm. 19.- Santiago, 10 de enero de 2014.- Considerando:
+Que es un deber del Estado velar por que todos los habitantes del país tengan acceso a una educación de calidad y fomentar el desarrollo de esta en todos los niveles;
+Que el fortalecimiento de la formación inicial docente que imparten las instituciones de educación superior constituye un objetivo trascendente para alcanzar los logros de una educación de calidad;
+Que con el objeto de contribuir a desarrollar de mejor forma la evaluación diagnóstica para estudiantes de pedagogía a que se refiere el decreto supremo Nº 96, de 2009, del Ministerio de Educación, se ha estimado conveniente crear una comisión de expertos para asesorar al Ministerio de Educación en esta materia, y
+Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile; en la ley Nº 18.956, que reestructura el Ministerio de Educación Pública; en la ley Nº 20.129, que establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior; en el decreto supremo Nº 96, de 2009, del Ministerio de Educación; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Decreto:
