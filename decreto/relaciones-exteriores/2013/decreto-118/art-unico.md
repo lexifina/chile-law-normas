@@ -1,0 +1,1 @@
+Artículo único: Promúlgase la Decisión Nº 1/2012 del Comité Especial UE-Chile de Cooperación Aduanera y Normas de Origen en el Marco del Acuerdo de Asociación Económica entre Chile y la Unión Europea, adoptada el 27 de marzo de 2012, en Santiago, relativa al Anexo III de dicho Acuerdo; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
