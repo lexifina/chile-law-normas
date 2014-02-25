@@ -1,0 +1,1 @@
+Artículo único: Promúlganse los Protocolos de Adhesión de la República de Panamá al Acuerdo Regional Nº 4 (AR.PAR Nº4), que Instituye la Preferencia Arancelaria Regional, y sus Protocolos Adicionales, y al Acuerdo Regional de Cooperación e Intercambio de Bienes en las Áreas Cultural, Educacional, y Científica (AR.CEYC Nº7), ambos suscritos en Montevideo, el 2 de febrero de 2012.
