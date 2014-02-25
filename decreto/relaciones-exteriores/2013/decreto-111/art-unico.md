@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Federal de Alemania, sobre Cooperación en Educación, Ciencia, Tecnología e Innovación suscrito en Santiago el 1 de octubre de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
