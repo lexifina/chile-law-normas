@@ -3,5 +3,5 @@ Fíjanse las fechas para las ciudades de Osorno y Puerto Montt, a contar de las 
 - Servicio de taxis colectivos: 31 de diciembre de 2010.
 - Servicio de buses: 30 de septiembre de 2011.
 2. Osorno:
-- Servicio de taxis colectivos: 30 de septiembre de 2013.
+- Servicio de taxis colectivos: 30 de junio de 2016
 - Servicio de buses: 30 de septiembre de 2011.
