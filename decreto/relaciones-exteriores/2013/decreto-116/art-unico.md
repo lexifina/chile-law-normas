@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Argentina referido al Estudio Binacional de Optimización del Paso de Frontera Sistema Cristo Redentor, adoptado en Santiago, por Cambio de Notas, de fecha 27 de enero de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
