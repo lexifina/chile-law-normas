@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Desigualdad y Desarrollo en Chile", suscrito en Santiago, el 21 de diciembre de 2012 y 21 de octubre de 2013; cúmplase y publíquese en la forma establecida en la ley Nº18.158.
