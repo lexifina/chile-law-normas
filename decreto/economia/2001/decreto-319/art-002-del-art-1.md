@@ -176,4 +176,4 @@ disposiciones del presente reglamento.
 68) INFA: Información ambiental de conformidad con el reglamento ambiental para la acuicultura, establecido por DS Nº 320, de 2001, del Ministerio de Economía, Fomento y Reconstrucción.
 69) Origen: Centro de cultivo en el que han sido mantenidos los ejemplares en forma previa a su traslado a un centro de engorda o de otro tipo.
 70) Período productivo: Período de tiempo comprendido entre la fecha de término de un descanso sanitario coordinado y el inicio del siguiente descanso sanitario coordinado de una agrupación de concesiones.
-71) Quiebre sanitario: Número de ejemplares a sembrar en una agrupación de concesiones y que se ha estimado, conforme a su desempeño sanitario, que ella puede soportar sin deteriorar su estatus sanitario
+71) ELIMINADO.
