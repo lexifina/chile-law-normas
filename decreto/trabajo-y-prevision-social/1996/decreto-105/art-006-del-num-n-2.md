@@ -1,7 +1,7 @@
 Artículo 6°.- El Departamento de Bienestar del Poder Judicial podrá proporcionar a sus afiliados, cuando las disponibilidades financieras lo permitan, los préstamos que a continuación se señalan:
 A.- Préstamos Personales: El Departamento de Bienestar podrá conceder a sus afiliados préstamos Personales para atender cualquier tipo de necesidad económica.
 B.- Préstamos Médicos: Se otorgarán como complemento para las prestaciones no cubiertas por el sistema de salud. Se comprenderán en estos préstamos aquellos para fines ópticos y/o dentales.
-C.- Préstamos de Vacaciones: El Departamento, con el propósito de fomentar el acceso, a la recreación, podrá conceder anualmente un préstamo para financiar las vacaciones del socio y sus cargas familiares, en cuyo caso se deberá acreditar la reserva en algún establecimiento del sector turismo y/o recreación y se pagará directamente al establecimiento.
+C.- Préstamos de Vacaciones: El Departamento, con el propósito de fomentar el acceso a la recreación, podrá conceder anualmente un préstamo para financiar las vacaciones del socio y sus cargas familiares, en cuyo caso deberá presentar copia de la solicitud de vacaciones autorizada por el jefe directo, junto a la solicitud del préstamo.
 Los montos máximos a otorgar para cada tipo de préstamo, los plazos de amortización de los mismos y la tasa de interés aplicable serán determinados anualmente por el Consejo Administrativo, de conformidad a las disposiciones contenidas en la Ley Nº18.010.
 El afiliado que solicite un préstamo deberá cumplir con los siguientes requisitos:
 1º) Tener 6 meses de afiliación al Departamento.
