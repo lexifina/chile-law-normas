@@ -1,0 +1,2 @@
+1. Autorízase al vehículo de la Superintendencia de Seguridad Social, singularizado en el Considerado Nº 2, del presente decreto, para eximirse de la obligación de portar el distintivo fiscal a que se refiere el artículo 3º, del DL Nº 799, de 1974, y circular los días sábados, domingos y festivos, sin restricción de horario.
+2. Dispónese que la Superintendencia de Seguridad Social deberá dar estricto cumplimiento a las obligaciones que sobre la materia establecen las obligaciones legales y reglamentarias que se citan en los Vistos, del presente decreto.
