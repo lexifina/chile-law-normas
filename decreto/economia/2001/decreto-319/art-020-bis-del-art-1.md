@@ -1,43 +1,8 @@
-Artículo 20 bis. La distancia entre los centros de cultivo integrantes de una agrupación de concesiones de acuicultura será de 1,5 millas náuticas. Esta distancia sólo podrá exceptuarse en el caso que una o más concesiones integrantes de la agrupación se relocalicen al interior de ella o se realicen fusiones de concesiones o de fracciones de concesiones integrantes de la misma agrupación, de conformidad con el artículo 5º de la ley Nº 20.434. Sólo procederá la aplicación de esta excepción si se cumplen los siguientes requisitos:
-a) La relocalización o fusión no podrá implicar un
-desplazamiento superior a 0,25 millas náuticas
-medidas desde su ubicación original;
-b) El desplazamiento no puede implicar en ningún
-caso disminuir la distancia existente entre
-agrupaciones de concesiones;
-c) El desplazamiento no puede implicar, en
-ningún caso, disminuir la distancia a menos
-de una milla náutica entre los centros de
-cultivo integrantes de la agrupación de
-concesiones;
-d) El desplazamiento no podrá realizarse para
-relocalizar o efectuar fusiones de concesiones
-o de fracciones de concesiones que provengan
-desde fuera de la agrupación de concesiones.
-Las concesiones que se acojan a la excepción indicada
-en el inciso anterior, quedarán sometidas a las siguientes
-condiciones de operación:
-i. Los peces que ingresen a los centros de cultivo
-deberán provenir de centros de origen libres de
-ISAv (Anemia Infecciosa del Salmón), lo que se
-acreditará de acuerdo a lo que establezca el
-Servicio en sus programas sanitarios de control
-de la enfermedad;
-ii. El ingreso de smolts o juveniles al centro de
-cultivo respectivo deberá considerar en cualquier
-caso un peso mínimo de 80 gramos;
-iii. Los centros de cultivo que operen sobre Salmo
-salar, deberán ingresar smolts vacunados al menos
-con antígenos ISAv (Anemia Infecciosa del
-Salmón), IPNv (Necrosis Pancreática Infecciosa) y
-SRS (Síndrome Ricketsial salmonideo o
-Piscirickettsiosis);
-iv. Los centros que operen con Oncorhynchus mykiss
-deberán ingresar peces vacunados con al menos
-antígenos para IPNv y SRS;
-v. Los centros que operen con Oncorhynchus kisutch
-deberán ingresar peces vacunados con al menos
-antígeno para SRS;
-vi. La densidad de cultivo en los centros que
-cultiven Salmo salar no deberá superar los
-12 kg/m³ a la cosecha.
+Artículo 20 bis. La distancia entre los centros de cultivo integrantes de una agrupación de concesiones de acuicultura será de 1,5 millas náuticas. Esta distancia podrá exceptuarse para relocalizar concesiones de conformidad con el artículo 5º de la ley 20.434, en los casos y sometidas a las condiciones que a continuación se indican y sin perjuicio de efectuar la relocalización en las demás formas previstas en la ley:
+a) Relocalizaciones de las concesiones integrantes de una agrupación de concesiones que se hayan originado en una propuesta de ordenamiento formulada por la Subsecretaría, conforme a los antecedentes oceanográficos y sanitarios del área en cuestión que funde el nuevo posicionamiento de las concesiones. Dicha propuesta de ordenamiento consistirá en un conjunto de propuestas de relocalización individual para las concesiones integrantes de la agrupación, debiendo indicarse las coordenadas geográficas del sector en que se propone se relocalice cada concesión y fundando, conforme a antecedentes técnicos, los casos en que no se requiera relocalizar alguna concesión de la agrupación en particular. Los titulares que acepten la propuesta formulada, deberán ingresar a tramitación la relocalización individual correspondiente.
+Esta facultad sólo podrá ser ejercida por una vez por cada agrupación de concesiones y en ningún caso las concesiones podrán quedar a una distancia inferior a 200 metros.
+b) Relocalización de una concesión integrante de una agrupación, al interior de ella o fusiones de concesiones o de fracciones de concesiones integrantes de la misma agrupación. Sólo procederá la aplicación de esta excepción si se cumplen los siguientes requisitos:
+i. La relocalización o fusión no podrá implicar un desplazamiento superior a 0,25 millas náuticas medidas desde su ubicación original;
+ii. El desplazamiento no puede implicar en ningún caso un acercamiento a otra agrupación de concesiones a menos de 3 millas náuticas;
+iii. El desplazamiento no puede implicar, en ningún caso, disminuir la distancia a menos de una milla náutica entre los centros de cultivo integrantes de la agrupación de concesiones;
+iv. El desplazamiento no podrá realizarse para relocalizar concesiones o efectuar fusiones con una o más concesiones que provengan desde fuera de la agrupación de concesiones.
