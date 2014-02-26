@@ -1,0 +1,1 @@
+Modifíquese el resuelvo Nº 1, de la resolución exenta Nº 1.418, de 28 de marzo de 2013 , modificada por las resoluciones exentas Nº 5.511 y Nº 7.663, de 29 de octubre de 2013 y 26 de diciembre de 2013, respectivamente, ambas de esta Secretaría Regional, en el sentido de reemplazar la frase "15 de febrero de 2014" por "15 de marzo de 2014".
