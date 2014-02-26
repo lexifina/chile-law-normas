@@ -1,0 +1,2 @@
+1.- Suprimir, a contar del día 28 de febrero de 2014, la Suboficina de Registro Civil e Identificación de Mall Plaza Antofagasta, ubicada dentro del territorio jurisdiccional de la Oficina que recibe el mismo nombre, respecto de la cual aquella depende.
+2.- Trasládense, previo inventario, los documentos valorados y no valorados, timbres y especies desde la Suboficina que se cierra definitivamente a la Oficina de Antofagasta, encontrándose esta última con competencia para realizar todas aquellas actuaciones de la Suboficina que por este acto se suprime.
