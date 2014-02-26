@@ -1,0 +1,2 @@
+1º.- Renuévase la designación de don Jaime Gabriel Salas Kurte, RUN Nº 8.336.189-1, ingeniero politécnico militar, en el cargo de Director Ejecutivo de la Comisión Chilena de Energía Nuclear, por un período de tres años, a contar del 18 de febrero de 2014 y hasta el 18 de febrero de 2017.
+2º.- Establécese, por razones impostergables de buen servicio, que el Sr. Salas Kurte deberá asumir a contar del 18 de febrero de 2014, sin esperar la total tramitación del presente acto administrativo.
