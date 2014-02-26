@@ -1,0 +1,3 @@
+Artículo Transitorio
+La licitación correspondiente al año 2013 de la cuota de reserva para consumo humano de las empresas de menor tamaño y de la reserva de cuota destinada a carnada, se deberá efectuar en el plazo de 30 días contados desde la fecha de publicación del presente Reglamento en el Diario Oficial.
+Sin perjuicio de lo anterior, para el año 2013, la Subsecretaría podrá no realizar la subasta de la cuota de reserva para consumo humano de uno o más recursos hidrobiológicos, en el caso que a la fecha de entrada en vigencia del presente reglamento no sea posible realizar la extracción de los recursos hidrobiológicos, por razones biológicas relacionadas con su falta de disponibilidad o por aplicación de alguna otra medida de administración contemplada en la ley.
