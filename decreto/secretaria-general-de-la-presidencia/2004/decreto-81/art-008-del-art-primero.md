@@ -1,1 +1,0 @@
-Artículo 8º.- El documento electrónico deberá ser codificado en formato XML v.1.0, y utilizar XML Schema para definir los esquemas de los distintos tipos de documento. Cada esquema definido debe ser público y de libre acceso.
