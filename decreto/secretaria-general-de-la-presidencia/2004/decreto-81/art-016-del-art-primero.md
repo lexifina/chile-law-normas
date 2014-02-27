@@ -1,4 +1,0 @@
-Artículo 16.- En el expediente electrónico se asentarán ordenadamente todos los documentos electrónicos relacionados con un procedimiento, provengan del órgano público ante quien se realiza, de otros servicios, del interesado o de terceros.
-Se deberán indicar, a lo menos, la fecha y hora de la recepción o envío del documento o actuación que lo integra, identificar al emisor y al destinatario del documento y al responsable de su registro, además de metadatos para identificar el expediente y el procedimiento.
-Deberá contemplarse un control de versiones de los documentos que contiene. Además, si un expediente electrónico está distribuido en más de un sistema, deberá contener referencias técnicas que permitan identificar donde se encuentra la información.
-Deberá garantizarse su autenticidad e integridad, como asimismo, su disponibilidad y el nivel de confidencialidad que corresponda.

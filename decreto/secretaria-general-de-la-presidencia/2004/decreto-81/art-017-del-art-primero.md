@@ -1,1 +1,0 @@
-Artículo 17.- Para conocer el estado de tramitación de un procedimiento, se deberá confeccionar una relación actualizada de los documentos y actuaciones del expediente, a disposición de quienes tengan derecho a consultarlo.

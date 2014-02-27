@@ -1,1 +1,0 @@
-Artículo tercero.- Los Subsecretarios y Jefes de Servicios de los órganos de la Administración del Estado deberán informar a la Secretaría Ejecutiva del Comité de Normas para el Documento Electrónico, dentro del plazo de 60 días contados desde la fecha del presente decreto, el nivel en que la institución a su cargo cumple actualmente la presente norma.

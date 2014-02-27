@@ -1,1 +1,0 @@
-Artículo 11.- Los documentos electrónicos diseñados para ser modificados, tales como Formularios, deberán utilizar XFORMS, con independencia de las herramientas empleadas para su implementación. Se deberá permitir el procesamiento automatizado de los documentos que se presten para este objetivo, utilizando Web Service.

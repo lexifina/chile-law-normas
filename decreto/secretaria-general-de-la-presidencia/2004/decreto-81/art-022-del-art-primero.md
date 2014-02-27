@@ -1,1 +1,0 @@
-Artículo 22.- Para facilitar el transporte de documento, se definirá un sobre electrónico como contenedor de documentos, el cual contendrá al menos los siguientes metadatos: fecha (y hora) de envío, remitente, destinatario(s), emisor (opcional).
