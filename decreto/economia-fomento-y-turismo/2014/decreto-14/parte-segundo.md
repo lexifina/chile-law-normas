@@ -1,0 +1,1 @@
+Artículo segundo: Los esquemas y metadatos creados en virtud del procedimiento establecido en el Decreto Supremo Nº 271, de 2009, del Ministerio de Economía Fomento y Reconstrucción, se mantendrán vigentes, sin perjuicio de lo establecido en inciso final del numeral 2) del artículo primero transitorio.
