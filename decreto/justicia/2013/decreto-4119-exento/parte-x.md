@@ -1,0 +1,2 @@
+1º. Asígnase a la Ministra de Justicia el vehículo de dotación de la Secretaría y Administración General del Ministerio de Justicia marca Toyota, modelo Camry 3.5, placa patente única Nº BWFH-80, año 2009, para el desempeño de las actividades y funciones propias de su cargo.
+2º. Asígnase al Subsecretario de Justicia el vehículo de dotación de la Secretaría y Administración General del Ministerio de Justicia marca Renault, modelo Latitude 3.5, placa patente única Nº DGSG-95, año 2011, para el desempeño de las actividades y funciones propias de su cargo.
