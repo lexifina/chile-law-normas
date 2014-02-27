@@ -1,1 +1,0 @@
-Artículo único: Dentro del plazo de 150 días contados desde la fecha de publicación del presente decreto, el Ministerio de Economía, Fomento y Reconstrucción deberá publicar y difundir, por una parte, la Guía de Desarrollo y Uso de Esquemas de Gobierno, referida en el numeral 3) del artículo 7º del presente reglamento, y, por otra, difundir la dirección Web del Repositorio.
