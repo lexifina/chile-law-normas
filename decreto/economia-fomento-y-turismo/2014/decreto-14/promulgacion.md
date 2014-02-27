@@ -1,0 +1,2 @@
+Tómese razón, regístrese, comuníquese y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Félix De Vicente Mingo, Ministro de Economía, Fomento y Turismo.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Cristián Larroulet Vignau, Ministro Secretario General de la Presidencia.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribe, para su conocimiento.- Saluda atentamente a Usted, Tomás Flores Jaña, Subsecretario de Economía, y Empresas de Menor Tamaño.
