@@ -1,3 +1,0 @@
-Artículo 2º.- La presente norma se cumplirá en dos etapas, de conformidad con los siguientes niveles:
-a) Nivel 1. Desarrollo de las tareas destinadas a que las personas que utilizan los sitios web accedan de manera rápida, efectiva y eficiente a los servicios, funciones y prestaciones ofrecidas por éstos, conforme lo previsto en el Título II del presente decreto.
-b) Nivel 2. Desarrollo de las tareas que permitan implementar en los sitios web, las directrices principales de las normas internacionales sobre accesibilidad, de manera de ir permitiendo un grado de acceso de las personas discapacitadas, conforme lo previsto en el Título III del presente decreto.
