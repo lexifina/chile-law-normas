@@ -1,1 +1,0 @@
-Artículo quinto: A lo menos cada dos años, a petición de parte o de oficio, el Comité iniciará un procedimiento de normalización en el que se tengan en consideración los planteamientos de los sectores público y privado, incluidas las universidades, con el objeto de sugerir al Presidente de la República la actualización de la norma fijada por este decreto.
