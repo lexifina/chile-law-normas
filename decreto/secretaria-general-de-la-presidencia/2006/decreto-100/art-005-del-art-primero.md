@@ -1,3 +1,0 @@
-Artículo 5º.- El código de despliegue del sitio web debe ser HTML o XML v. 1.0.
-Se recomienda que el sitio web cumpla con los estándares HTML 4.01 o XHTML 1.0 validados ante el W3C.
-Para asegurar que el código cumple con los estándares señalados, el respectivo órgano de la Administración del Estado deberá, por sí o a través de un tercero autorizado por éste, validar el HTML y las cascadas de estilo a través de las herramientas provistas por la W3C (World Wide Web Consortium, http://www.w3.org). Asimismo, se debe hacer dicha validación para detectar y corregir posibles enlaces rotos y la presencia de imágenes perdidas en el sitio web.
