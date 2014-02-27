@@ -1,1 +1,0 @@
-Artículo 2°.- Esta norma se aplica a los documentos electrónicos que se generen, intercambien, transporten y almacenen en o entre los diferentes organismos de la administración del Estado y en las relaciones de éstos con los particulares, cuando éstas tengan lugar utilizando técnicas y medios electrónicos.

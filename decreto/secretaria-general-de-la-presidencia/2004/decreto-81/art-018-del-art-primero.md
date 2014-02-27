@@ -1,1 +1,0 @@
-Artículo 18.- Deberá admitirse la presentación de documentos en soporte de papel, los que deberán ser digitalizados e incorporados al expediente electrónico o, en caso de no ser ello posible, darán lugar a la formación de una pieza separada con las respectivas referencias al expediente electrónico.
