@@ -1,1 +1,0 @@
-Artículo 7º.- Los órganos de la Administración del Estado deberán tener un plan de contingencia para cada sitio web que administren, el cual contemplará las medidas a ser ejecutadas en el caso de que el sitio web deje de estar disponible para el público, o que el nivel de acceso disminuya o sea intermitente, o que se vea comprometido por ataques externos.

@@ -1,1 +1,0 @@
-Artículo 12.- Los órganos de la Administración del Estado, en caso de emplear archivos que requieran de programas visualizadores especiales o plug-ins para su revisión, deberán poner dichos programas a disposición de los usuarios para ser bajados desde el propio sitio web, u ofrecer un enlace a lugares donde éstos puedan ser obtenidos.
