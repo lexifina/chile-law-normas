@@ -1,2 +1,0 @@
-Artículo 9°.- Cada documento deberá ser autocontenido. En particular, se deberá indicar los esquemas utilizados, los diccionarios de metadatos y las formas de presentación alternativas para los distintos medios.
-Para la codificación de caracteres, se utilizará preferentemente UTF-8. Para soportar el intercambio de documentos con caracteres UNICODE (ISO/IEC 10646), se deberá mantener un servicio de conversión de/a UNICODE.

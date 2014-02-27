@@ -1,1 +1,0 @@
-Artículo quinto.- El Comité de Normas para el Documento Electrónico podrá iniciar, de oficio o a petición de parte, un procedimiento normalización en el que se tengan en consideración los planteamientos del sector público, privado y de las Universidades, con el objeto de sugerir al Presidente de la República la actualización de la norma técnica fijada por este decreto.
