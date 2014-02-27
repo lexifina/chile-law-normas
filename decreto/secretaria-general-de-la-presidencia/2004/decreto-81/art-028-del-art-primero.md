@@ -1,1 +1,0 @@
-Artículo 28.- El manejo de los documentos electrónicos deberá hacerse teniendo en consideración condiciones mínimas de seguridad y, en todo caso, dando pleno cumplimiento a las normas técnicas especiales que se fijen para la seguridad y confidencialidad de éstos.
