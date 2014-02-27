@@ -1,0 +1,1 @@
+Delégase en el Ministro de Transportes y Telecomunicaciones la facultad de suscribir, bajo la fórmula "Por Orden del Presidente de la República", los decretos supremos relativos a la ejecución de los actos y celebración de los contratos de suministro de bienes y prestación de servicios necesarios para el cumplimiento de los fines propios de la Subsecretaría de Telecomunicaciones.
