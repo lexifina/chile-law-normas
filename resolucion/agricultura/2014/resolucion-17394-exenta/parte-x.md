@@ -1,0 +1,1 @@
+Desígnase como Receptor Judicial para que permanentemente practique las actuaciones inherentes a ese cargo en los juicios que se tramitan ante los Juzgados de Policía Local, en conformidad a las disposiciones del decreto ley citado, en la Región de Arica y Parinacota, al siguiente funcionario: Julio Ramón Olivares Vargas, RUN: 8.264.654-K.
