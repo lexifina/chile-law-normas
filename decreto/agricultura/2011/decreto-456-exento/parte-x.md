@@ -7,5 +7,5 @@ Año : 2008
 Chasis : KMHJM81VP68U830594
 Color : Plata
 Patente : BK DL 50 - 0
-2.- Complementa decreto exento Nº379, de 2008, del Ministerio de Agricultura , en cuanto, por razones de seguridad, se requiere autorizar la circulación sin el disco fiscal, que dispone el decreto Nº799, de 1974.
+2.- Complementa decreto exento Nº379, de 2008, del Ministerio de Agricultura, en cuanto, por razones de seguridad, se requiere autorizar la circulación sin el disco fiscal, que dispone el decreto Nº799, de 1974.
 3.- En lo no modificado del decreto Nº 379, de 2008, del Ministerio de Agricultura, se mantiene vigente.
