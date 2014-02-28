@@ -1,4 +1,4 @@
-1.- Modifícase el decreto exento Nº 355, de 2008, del Ministerio de Agricultura , respecto al vehículo de respaldo de la señora Ministra de Agricultura, que se individualiza:
+1.- Modifícase el decreto exento Nº 355, de 2008, del Ministerio de Agricultura, respecto al vehículo de respaldo de la señora Ministra de Agricultura, que se individualiza:
 Déjase sin efecto la autorización de circulación en horario inhábil, en días sábados en la tarde, domingos y festivos, sin sujeción a la jornada ordinaria de trabajo y sin distintivo estatal al vehículo que se individualiza:
 Vehículo de reemplazo o respaldo de la Sra. Ministra de Agricultura
 Tipo vehículo : Station Wagon
