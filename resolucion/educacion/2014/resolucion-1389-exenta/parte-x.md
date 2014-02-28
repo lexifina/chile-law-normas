@@ -1,0 +1,2 @@
+Por la presente resolución exenta se han aprobado planes y programas especiales de estudio para 1º a 4º año de Educación Media al Colegio Saint Gabriel's School, comuna de Providencia, provincia de Santiago, Región Metropolitana, y deroga resolución exenta Nº 4.075, de 1999, del Ministerio de Educación y su modificación .
+Además, se aprueban programas especiales de estudio del Plan de Formación General y del Programa de Bachillerato Internacional de los cursos que se señalan en la presente resolución exenta.
