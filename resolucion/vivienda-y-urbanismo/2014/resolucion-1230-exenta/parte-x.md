@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento Programación Física y Control, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización, Región de Atacama, con desempeño en la ciudad de Copiapó, cuya convocatoria se publicó en el Diario Oficial de fecha 2 de diciembre de 2013.
