@@ -1,0 +1,5 @@
+1.- Desígnase transitoria y provisionalmente, a contar del 1 de enero de 2014, en el cargo de Director Nacional del Servicio Agrícola y Ganadero, grado 3º de la escala única de remuneraciones, a don Horacio Orlando Bórquez Conti, RUT Nº4.496.141-5.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a percibir los beneficios del Estatuto Administrativo, cuando corresponda y la asignación de alta dirección pública, contemplada en la ley Nº19.882 y autorizada por decreto Nº747 de 2009, del Ministerio de Hacienda, que asciende a un 83% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Horacio Orlando Bórquez Conti.
+4.- Declárase que el señor Horacio Orlando Bórquez Conti deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Servicio Agrícola y Ganadero.
