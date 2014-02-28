@@ -1,4 +1,4 @@
-Autorízase la circulación en horario inhábil y en días sábado, domingo y festivos del vehículo de la dotación de la Subsecretaría de Agricultura, asignado a la Secretaría Ministerial de la Región de Tarapacá que se indica
+Autorízase la circulación en horario inhábil y en días sábado, domingo y festivos del vehículo de la dotación de la Subsecretaría de Agricultura, asignado a la Secretaría Ministerial de la Región de Tarapacá que se indica:
 Vehículo : Camioneta
 Modelo : Terrano D CAB 4x4 2.5
 Marca : Nissan
