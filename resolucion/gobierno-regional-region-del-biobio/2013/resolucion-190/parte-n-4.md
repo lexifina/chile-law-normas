@@ -1,0 +1,1 @@
+4. Archívense el Plano PRCP-01 y la presente resolución en el Conservador de Bienes Raíces respectivo, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Secretaría Regional Ministerial de Vivienda y Urbanismo correspondiente y en la Municipalidad de Pemuco.
