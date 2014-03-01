@@ -1,0 +1,1 @@
+2.- Promúlgase el Plan Regulador Comunal de Pemuco de conformidad a lo indicado en los siguientes documentos que lo conforman: Memoria Explicativa, Estudio de Factibilidad, Ordenanza Local y Plano PRCP-01 Centro Urbano Pemuco, confeccionado a escala 1:5.000 por la Municipalidad de Pemuco, documentos que por la presente resolución se aprueban.
