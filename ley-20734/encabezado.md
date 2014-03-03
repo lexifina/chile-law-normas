@@ -1,0 +1,4 @@
+LEY NÚM. 20.734
+FIJA CONDICIONES ESPECIALES PARA LA BONIFICACIÓN POR RETIRO VOLUNTARIO POR EL PERÍODO QUE INDICA Y OTORGA OTROS BENEFICIOS POR RETIRO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
