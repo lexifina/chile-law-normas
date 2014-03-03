@@ -1,0 +1,1 @@
+2º.- Díctense los actos administrativos necesarios con el fin de asegurar la oportuna y correcta implementación de cada uno de los mecanismos de participación señalados precedentemente, los que deberán ser difundidos ampliamente a través de los dispositivos de información contenidos en el artículo 9º de la Norma General de Participación Ciudadana.
