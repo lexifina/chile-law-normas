@@ -1,0 +1,3 @@
+I.- Llámese a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda, en la alternativa de postulación colectiva con proyecto vinculado, por un monto total de 327.200 Unidades de Fomento.
+II.- Exímase de lo dispuesto en la letra I) del artículo 14 del DS Nº 49 (V y U) de 2011, relativo a cumplir con el límite de ingresos para postular a este programa, ampliándose hasta un tope de 35 UF como ingreso promedio mensual familiar
+III. Establézcase como fecha de inicio para postular al concurso ya señalado, el día 3 de marzo del año 2014, finalizando el mismo con fecha 31 de marzo del presente año.
