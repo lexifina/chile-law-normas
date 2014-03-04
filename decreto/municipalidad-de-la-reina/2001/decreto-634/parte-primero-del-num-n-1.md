@@ -1,2 +1,0 @@
-Primero: Prohíbese la tala de "Quillay" (Quillaja Saponaria) y de "Guayacán o Palo Santo" (Porliería chilensis), ubicados en el área del Parque Municipal de La Reina.
-Cuando se trate de otras especies autóctonas, aisladas, tales como: Litre (Lithraea caustica), Espino (Acacia caven), Maitén (Maytenus boaria), Bollen o Guayo (Kagenekia oblonga), Colliguay (Colliguaya odorifera), etc., que sea imprescindible cortar para materializar algún proyecto, se deberá tener la aprobación previa y por escrito de la Dirección de Aseo, Ornato y Emergencia Municipal.
