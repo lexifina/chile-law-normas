@@ -1,2 +1,0 @@
-Tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Paula Quintana Meléndez, Ministra de Planificación.- José Antonio Viera-Gallo Quesney, Ministro Secretario General de la Presidencia.- Carolina Tohá Morales, Ministra Secretaria General de Gobierno.- Marigen Hornkohl Venegas, Ministra de Agricultura.- René Cortázar Sanz, Ministro de Educación (S).- Romy Schmidt Crnosija, Ministra de Bienes Nacionales.
-Lo que comunico a Ud. para su conocimiento.- Eduardo Abedrapo Bustos, Subsecretario de Planificación.
