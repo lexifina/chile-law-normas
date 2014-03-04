@@ -412,7 +412,7 @@ Z2 Zona Residencia Mixta
 Z3 Zona Residencial, en Densidad Alta
 Z3-1 Zona Residencial, en Densidad Alta
 Z4 Zona Residencial, en Densidad Media
-Z5 Zona Area Verde - Deporte
+Z5 Zona Deportiva - Industrial
 Z6 Zona Equipamiento y Parque
 Z7 Zona Industrial Exclusiva
 Z7-1 Zona Industrial Mixta. El Boro
@@ -873,7 +873,7 @@ Densidad Bruta Máxima:
 A.- Usos de Suelo Permitidos:
 - Residencial
 - Equipamiento de las siguientes clases: comercio, culto y cultura, deporte, educación, salud, seguridad, servicios, social.
-B.- Usos de Suelo Prohibidos: Todos aquellos no señalados com o permitidos.
+B.- Usos de Suelo Pro hibidos: Todos aquellos no señalados como permitidos.
 C.- Normas Urbanísticas:
 ARTICULO N° 61
 Z4 ZONA RESIDENCIAL EN DENSIDAD MEDIA
@@ -937,7 +937,7 @@ VER DIARIO OFICIAL DE 31.01.2002, PAGINA 13.
 C.3.2 Talleres de carácter inofensivo
 VER DIARIO OFICIAL DE 31.01.2002, PAGINA 13.
 ARTICULO N° 62
-Z5 ZONA AREA VERDE - DEPORTE
+Z5 ZONA DEPORTIVA - INDUSTRIAL
 A.- USOS DE SUELO PERMITIDOS
 - Vivienda Sólo cuidadores y
 guardaparques
