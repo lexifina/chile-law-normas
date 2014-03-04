@@ -1,0 +1,1 @@
+Artículo segundo.- Derógase el reglamento titulado "Reglamenta el artículo 34 de la ley Nº 19.253 a fin de regular la consulta y la participación de los pueblos indígenas", aprobado por el decreto supremo Nº 124, de 4 de septiembre de 2009, del Ministerio de Planificación .
