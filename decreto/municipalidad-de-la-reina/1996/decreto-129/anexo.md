@@ -8,33 +8,18 @@ Artículo 2°: En los predios edificados los cierros deberán tener como mínimo
 No obstante, la Dirección de Obras Municipales, por razones de seguridad, en casos calificados, podrá aprobar cierros de una mayor altura o de menor transparencia, a petición fundada del propietario.
 Los cierros que se ejecuten entre cierros existentes deberán ser armónicos con éstos, en altura, material y color.
 En caso que se diseñen zócalos, éstos deberán ser de 0.50 mts. de altura máxima, debiendo ser de albañilería de ladrillo, bloques de cemento u otro material sólido similar.
-Artículo 3°: Los sitios eriazos podrán tener dos tipos de cierros, según los siguientes casos:
-a) Cierros en la línea oficial:
-Pueden ser prefabricados (tipo bulldog o similar), de reja metálica, albañilería reforzada, de ladrillo, hormigón armado u otro material similar aprobado por la Dirección de Obras Municipales;
-Deberán cumplir con el 50% de transparencia mínima.
-b) Cierros fuera de la línea oficial, ya sea por estar afectos a antejardín o a declaración de utilidad pública:
-Podrán ser desmontables y/o prefabricados (reja metálica o similar) y cuyas características aprobará la Dirección de Obras Municipales.
-Deberán tener un 100% de transparencia mínima.
-En ambos casos deberán tener una altura de 2.50 mts. y deberán contar con un portón de 3.0 mts. de ancho.
-Los propietarios de sitios eriazos deberán cumplir con las disposiciones previstas al respecto en la Ordenanza General de Urbanismo y Construcciones, además de las siguientes obligaciones:
-- Mantener los predios limpios, sin acumulación de basura, escombros o residuos vegetales.
-- Mantener en perfectas condiciones el bandejón existente entre el cierro y la solera.
+Artículo 3° DEROGADO.
 Artículo 4°: Los cierros en las esquinas deberán formar ochavos de una longitud entre 4 y 8 mts. según sea la intensidad de tránsito y el ángulo y ancho de las calles en el crucero, conforme a las líneas de loteo y según lo establecido en la Ordenanza General de Urbanismo y Construcciones.
 Artículo 5°: Se prohíbe mantener como cierros las fachadas o los restos de fachadas de casas o edificios demolidos o derrumbados. No obstante, la Dirección de Obras Municipales podrá aprobar la mantención de fachadas como cierros en los casos de edificaciones declaradas monumentos nacionales, de interés histórico de conservación o en otros casos similares.
 Artículo 6°: Se prohíbe la construcción de cierros vegetales como zarzamoras, cañaverales y otras especies semejantes, a menos que tengan un máximo del 50% de transparencia y estén acompañados de una malla posterior infranqueable y además, cuando el bandejón que lo enfrenta esté cubierto con césped o especies florales con mantención periódica.
 Artículo 7°: Se prohíbe emplear como cierro el adobe, alambre de púa o liso y otros materiales que no ofrezcan las adecuadas condiciones de estabilidad, transparencia o aperturas, o que pueda ocasionar daños o molestias a los transeúntes.
-Artículo 8°: Los sitios eriazos no podrán ser destinados a usos comerciales o industriales sin autorización municipal y deberán mantenerse limpios.
+Artículo 8° DEROGADO.
 Artículo 9°: Se prohíbe la colocación de avisos, letreros, pinturas o dibujos murales en los cierros, sin autorización municipal.
 CAPITULO II De la limpieza y mantención de sitios eriazos y antejardines que enfrentan la propiedad
 Artículo 10°: La Municipalidad de La Reina no retirará escombros salvo por motivos de desastres naturales o situaciones de excepción calificada.
 Artículo 11°: Queda prohibido botar escombros, basuras de cualquier tipo, u otros materiales en los bienes nacionales de uso público. Esos elementos sólo podrán depositarse temporalmente en la vía pública, siempre que el responsable de ellos haya solicitado y obtenido previamente el respectivo permiso municipal.
-Artículo 12°: Queda también prohibido almacenar o arrojar basuras, escombros o desperdicios de cualquier tipo, ya sea orgánicos, inorgánicos o vegetales en los predios particulares, para evitar la creación de microbasurales, riesgos de incendios y de fuentes contaminantes.
-La basura que se deposite en sitios eriazos como consecuencia de no haber construido su propietario en forma oportuna los cierros reglamentarios, deberá ser retirada por éste a su costa.
-Artículo 13°: Los propietarios o sus representantes legales de sitios eriazos o terrenos que enfrenten veredas y/o bandejones, deberán cumplir con las siguientes obligaciones:
-a) Mantener los cierros en buen estado estructural y con una presentación decorosa;
-b) Los cierros deberán impedir la entrada a su interior. Por consiguiente, no deberán tener boquetes y su puerta deberá permanecer cerrada, sin que personas no autorizadas por el dueño puedan abrirla.
-c) Mantener los predios limpios, sin acumulación de basuras, escombros, pastos secos, malezas y desperdicios combustibles. Por ello, los propietarios, estarán obligados a limpiar, raspar o despejar de pastos, malezas, y cualquier otro elemento susceptible de quemarse o de provocar efectos nocivos a los vecinos, asumiendo la responsabilidad que pudiese derivarse del incumplimiento de esta disposición. Igual procedimiento deberá seguirse con especies vegetales secas que se estén utilizando como cierros rústicos en calles y avenidas de la comuna, tanto en su área urbana como en su área urbanizable.
-d) Ante inminentes riesgos de incendio, de contaminación ambiental o de otras situaciones similares, la municipalidad podrá desmalezar, retirar los desperdicios y basuras y despejar el terreno con cargo al dueño del predio; sin perjuicio de las multas que pueda aplicar.
+Artículo 12° DEROGADO.
+Artículo 13° DEROGADO.
 Artículo 14°: Los residuos de jardines, podas y otras especies vegetales, podrán dejarse en la vía pública que enfrente el respectivo domicilio, sólo los días programados para su retiro, por la empresa que tiene la concesión del servicio de extracción de residuos vegetales contratada por el Municipio para ello y siempre que se presenten en bolsas de polietileno de 70 por 90 centímetros o en atados perfectamente amarrados de hasta 45 centímetros de diámetro por 80 centímetros de largo.
 Por el retiro de volúmenes superiores a un atado o bolsa con ramas se pagará una tarifa municipal única de $300 por cada unidad adicional a la primera, cuyo retiro será sin costo. Las hojas y residuos de césped se retirarán sin costo para el vecino.
 En el caso del retiro de volúmenes no posibles de embolsar, los desechos deberán mantenerse dentro de la propiedad y se retirarán cuando el interesado lo solicite a la Empresa encargada de su retiro previo pago según su volumen a razón de $3.500 por cada metro cúbico.
