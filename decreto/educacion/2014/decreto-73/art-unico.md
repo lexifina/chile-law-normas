@@ -1,0 +1,1 @@
+Artículo único: Establécense los estándares indicativos de desempeño de los establecimientos educacionales y sus sostenedores a que se refiere el artículo 3º , letra a), de la ley Nº 20.529 , cuyo texto se contiene en el presente decreto.
