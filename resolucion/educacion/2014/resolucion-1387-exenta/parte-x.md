@@ -1,0 +1,1 @@
+Por la presente resolución exenta se ha modificado la resolución exenta Nº 7.479, de 2008, del Ministerio de Educación , que aprobó planes y programas especiales de estudio de 1º a 4º año de Educación Media, al Colegio Apoquindo Hombres, comuna de Lo Barnechea, provincia de Santiago, Región Metropolitana.
