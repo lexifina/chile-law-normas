@@ -1,1 +1,0 @@
-Quinto: La inobservancia de las normas contenidas en esta Ordenanza, se sancionará con multas de hasta 5 Unidades Tributarias Mensuales que serán aplicadas por el Juzgado de Policía Local correspondiente, de acuerdo a lo dispuesto en el artículo 12 de la Ley Orgánica Constitucional de Municipalidades.
