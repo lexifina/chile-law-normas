@@ -1,0 +1,1 @@
+Rectifícase el DS Nº 52, de Vivienda y Urbanismo, de 2013 , en el sentido de reemplazar el encabezamiento "Apruébase el siguiente Reglamento del Programa de Subsidio de Arriendo de Vivienda:", por el que se señala a continuación: " Primero : Apruébase el siguiente Reglamento del Programa de Subsidio de Arriendo de Vivienda:".
