@@ -1,0 +1,2 @@
+Declárase la renuncia total a la concesión de exploración de energía geotérmica denominada "Santa Edita", ubicada en las comunas de Linares, Longaví, Parral y Colbún, provincia de Linares, Región del Maule, de titularidad de la empresa Hot Rock Chile S.A., materializada mediante escritura pública otorgada con fecha 13 de diciembre de 2013.
+Anótese, notifíquese, publíquese y archívese.- Por orden del Presidente de la República, Jorge Bunster Betteley, Ministro de Energía.
