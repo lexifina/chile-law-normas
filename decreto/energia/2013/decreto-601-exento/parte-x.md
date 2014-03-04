@@ -1,0 +1,1 @@
+Declárase la renuncia total a la concesión de exploración de energía geotérmica denominada "Santa Sonia", ubicada en las comunas de Parral y San Fabián, provincias de Linares y Ñuble, regiones del Maule y del Biobío, de titularidad de la empresa Hot Rock Chile S.A., materializada mediante escritura pública otorgada con fecha 13 de diciembre de 2013.
