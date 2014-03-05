@@ -1,0 +1,1 @@
+4.- Archívese el presente decreto, los Planos y la Ordenanza Local en el Conservador de Bienes Raíces de Los Andes, en la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, en la Seremi de Vivienda y Urbanismo Región de Valparaíso, en el Ministerio del Medio Ambiente y en nuestra Municipalidad.
