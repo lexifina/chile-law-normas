@@ -1,0 +1,6 @@
+1. Que por el presente acto se fijan nuevas normas urbanísticas para los terrenos que coinciden la denominada calle 13 y con el área verde E3b conformada por el terreno resultante del encuentro entre la calle 13, su bifurcación y la calle 12, de propiedad de Inmobiliaria Puerto Nuevo Antofagasta S.A., señalada en este decreto.
+2. Que la asimilación de normas urbanísticas e interpretación de la zona E3b es exclusiva para el predio individualizado conforme a plano adjunto.
+3. Que las nuevas normas urbanísticas para los terrenos coincidentes con la calle 13 y con el área verde E3b conformada por el terreno resultante del encuentro entre la calle 13, su bifurcación y la calle 12, aplicando el principio de asimilación a las zonas predominantes de las adyacentes al terreno, serán las siguientes:
+El uso de suelo corresponde a Zona C1Bc, regulada por el artículo 55 de la Ordenanza del Plan Regulador Comunal de Antofagasta, que actualmente rige para la zona adyacente.
+4. Encomiéndese a la Secretaría Comunal de Planificación, a través de Asesoría Urbana, velar por el fiel cumplimiento de lo dispuesto en el presente instrumento, y a lo indicado por la Secretaría Regional Ministerial Minvu, en su Ord. Nº 21/14 de fecha 7 de enero del 2014.
+Atendido que la presente resolución pudiere afectar a terceros, procédase, además, a su publicación en el Diario Oficial.
