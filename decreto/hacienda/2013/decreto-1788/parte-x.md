@@ -1,4 +1,4 @@
-Establécense para el año 2014 las siguientes normas sobre modificaciones presupuestarias, sin perjuicio de las limitaciones establecidas en el artículo 7º de la ley Nº 20.713 .
+Establécense para el año 2014 las siguientes normas sobre modificaciones presupuestarias, sin perjuicio de las limitaciones establecidas en el artículo 7º de la ley Nº 20.713.
 I. PARTIDA 50 - TESORO PÚBLICO
 1. Sólo por decreto del Ministerio de Hacienda, se efectuarán:
 1.1 Traspasos entre subtítulos e ítems de los programas 02, 03 y 04, del capítulo 01, y del 04 al 05 cuando su aplicación en ambos programas corresponda a un mismo organismo.
@@ -43,6 +43,7 @@ III. PROGRAMAS DE INVERSIÓN REGIONAL DE LOS GOBIERNOS REGIONALES
 1. Por resolución del Subsecretario de Desarrollo Regional y Administrativo del Ministerio del Interior, la que deberá ser visada por la Dirección de Presupuestos, y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 1.1 Creaciones, supresiones, incrementos o reducciones de asignaciones identificatorias especiales de estudios básicos del ítem 01, de proyectos del ítem 02 y de programas de inversión del ítem 03, correspondientes al subtítulo 31 Iniciativas de Inversión, de los programas respectivos.
 1.2 Traspasos entre ítems del subtítulo 31, Iniciativas de Inversión.
+1.3 Para los fines señalados en el numeral 5.1 de la glosa 02 común para todos los Programas 02 de los Gobiernos Regionales y para el programa 03 del Gobierno Regional de Magallanes y la Antártica Chilena, las creaciones y modificaciones de ítem de transferencias y las correspondientes disminuciones o incrementos en otros ítems se podrán efectuar mediante resolución de la Subsecretaría de Desarrollo Regional y Administrativo, la que deberá ser visada por la Dirección de Presupuestos.
 2. Por resolución del Intendente, con comunicación a la Dirección de Presupuestos, dentro del plazo de 10 días de la dictación de la resolución y previa la aprobación que proceda por parte de la administración regional respectiva, se efectuarán:
 A. Normativa general:
 2.1 Traspasos entre asignaciones identificatorias especiales de un mismo ítem del subtítulo 31 Iniciativas de Inversión, del respectivo Programa. Por aplicación de esta norma, cada asignación identificatoria no podrá ser incrementada en una cantidad superior al 25% del monto inicial aprobado para el año 2014.
