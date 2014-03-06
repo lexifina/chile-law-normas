@@ -1,0 +1,14 @@
+PRIMER LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2014, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADA POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, ENTRE OTROS, Y FIJA LA DISTRIBUCIÓN DE RECURSOS
+Santiago, 28 de febrero de 2014.- Hoy se resolvió lo que sigue:
+Núm. 1.303 exenta.- Visto:
+1. El DS Nº 255 (V. y U.), de 2006 , y sus modificaciones, que regula el Programa de Protección del Patrimonio Familiar.
+2. La resolución exenta Nº 9.321 (V. y U.), de fecha 18 de diciembre de 2013, que autoriza Llamados a Postulación para Subsidios Habitacionales en Sistemas y Programas Habitacionales que indica, para el año 2014, entre otros, a la atención del programa regulado por el DS Nº 255 (V. y U.), de 2006.
+3. La circular Nº 3, de fecha 24 de enero de 2013, del Subsecretario de Vivienda y Urbanismo, dirigida a los Seremi Minvu y Directores Serviu, de todas las regiones, mediante la cual informa el Programa Habitacional del año 2014, y
+Considerando:
+1. Lo señalado en punto número 4 de la Circular Nº 3, citada en el Visto 3 de la presente resolución, donde se señala que está considerado realizar un primer llamado del Programa de Protección del Patrimonio Familiar durante el primer trimestre del presente año.
+2. Lo señalado en la letra e) de la Glosa 3 asociada a Subtítulo 33, del Ítem 1, de la Ley de Presupuestos del Sector Público (Ley 20.713), que establece que de los recursos considerados en el Título III del Programa de Protección del Patrimonio Familiar, deberá destinarse a lo menos un 10% para aquellos postulantes que desean ampliar su vivienda para recibir a un Adulto Mayor con dependencia económica y/o física.
+3. Lo dispuesto en la letra d) del artículo 13 del DS Nº 255 (V. y U.), de 2006, en cuanto a que las resoluciones que dispongan llamados especiales fijarán las condiciones o requisitos de postulación.
+4. La importancia que tiene para este Ministerio apoyar la Accesibilidad Universal de personas con discapacidad, en especial las que requieren el uso permanente de sillas de ruedas.
+5. Que se debe potenciar las obras de Eficiencia Energética, en especial aquellas destinadas a fomentar el ahorro energético.
+6. La necesidad de atender a las familias que requieren acondicionar térmicamente sus viviendas para mejorar su estándar de confort térmico y que con el objeto de asegurar la eficiente entrega de los subsidios asignados a cada región para este tipo de proyectos, se ha estimado necesario establecer, en casos excepcionales, condiciones especiales para el otorgamiento de dichos subsidios, las que serán calificadas por el Serviu respectivo, permitiéndoles cumplir sólo los principales requisitos de postulación del DS Nº 255 (V. y U.), de 2006, dicto la siguiente
+Resolución:
