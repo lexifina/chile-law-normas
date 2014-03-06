@@ -13,7 +13,7 @@ a) Nómina de propietarios y ocupantes de cada departamento que conforman la UMP
 b) Formulario de Inscripción del Programa, según formato establecido en el Anexo Nº2 de la presente resolución;
 c) Minuta firmada de Escritura Pública de Adhesión al Programa y Mandato, según formato establecido en el Anexo Nº 3 de la presente resolución, por el propietario y su respectivo ocupante (2 copias);
 d) Certificado de avalúo fiscal de cada uno de los departamentos de la UMP;
-e) Comprobante que acredite que las cuentas de servicios domiciliarios de cada uno de los departamentos de la UMP no mantienen deuda vigente o, en el caso de existir deudas, declaración del propietario que indique estar en conocimiento del monto de éstas y que este monto le será descontado del valor del subsidio, según el Anexo Nº 4.
+e) Comprobante que acredite que las cuentas de servicios domiciliarios de cada uno de los departamentos de la UMP no mantienen deuda vigente, o en el caso de existir deudas, declaración del propietario que indique estar en conocimiento del monto de éstas, y en caso que Serviu se haga cargo, aceptar su imputación al valor del inmueble determinado en conformidad al decreto ley Nº 2.186, Ley Orgánica de Procedimiento de Expropiaciones, según el Anexo Nº 4.
 5. Procedimiento difusión e ingreso de antecedentes
 Desde la fecha de publicación de la presente resolución, el equipo Regional del Programa informará a los delegados y a los potenciales beneficiados de las condiciones del Programa.
 Los antecedentes deberán ser ingresados por el delegado de la UMP en la Oficina de Partes del Serviu respectivo, desde el día 16 de diciembre al día 27 de diciembre de 2013, hasta las 13:00 hrs.
@@ -46,13 +46,12 @@ Tratándose de ocupantes irregulares se podrán destinar UF 10 para facilitar la
 Este beneficio sólo será compatible con el regulado en el resuelvo 8.2.
 Con posterioridad a la selección, el Serviu podrá asignar beneficios a los propietarios y/o residentes de departamentos ubicados en UMP seleccionadas que inicialmente no adhirieron al programa, pero que posterior a la selección decidieron participar de él.
 9. Obligación de entrega de los departamentos desocupados
-En cualquier caso, los departamentos de la UMP seleccionada deberán ser entregados al Serviu libres de todo ocupante en la fecha que éste lo indique, lo que será informado al delegado respectivo.
+En cualquier caso, los departamentos de la UMP seleccionada deberán ser entregados al Serviu libre de todo ocupante y sin deudas de servicios domiciliarios en la fecha que éste lo indique, lo que será informado al delegado respectivo.
 10. Asignatarios de viviendas Serviu
-Tratándose de asignatarios de una vivienda Serviu, entendiéndose como asignatario a toda persona beneficiaria de un subsidio habitacional cuya vivienda no ha sido inscrita a su nombre en el Conservador de Bienes Raíces, no obstante haberle sido asignada administrativamente por los Servicios de Vivienda y Urbanización, y que no hubiere sido escriturada por razones que no le son imputables, para el otorgamiento de los beneficios establecidos en la presente resolución serán considerados propietarios, situación que deberá ser corroborada por el mismo Serviu.
+Tratándose de asignatarios de una vivienda Serviu que no ha sido inscrita a su nombre en el Conservador de Bienes Raíces, no obstante haberle sido asignada administrativamente a cualquier título por los Servicios de Vivienda y Urbanización, serán considerados propietarios para el otorgamiento de los beneficios establecidos en la presente resolución, situación que deberá ser corroborada por el mismo Serviu.
 11. Asignación de subsidios
 Los subsidios habitacionales que se entreguen en virtud de la presente resolución serán asignados por el Serviu de la Región donde se encuentre emplazado el Condominio Social.
 12. Verificación de antecedentes de postulación
 Los Serviu podrán, a través de los profesionales que designe al efecto, verificar la veracidad de los antecedentes entregados en la postulación, tanto a través del examen de otros documentos públicos y/o privados, consulta con otras entidades públicas, visitas de inspección a terreno y cualquier otro método que los Serviu estimen conveniente y, en caso de faltar a la veracidad, estarán facultados para declarar sin efecto las postulaciones, seleccionando al siguiente en la priorización.
 13. Universo de inmuebles
-El número máximo de inmuebles que podrán ser seleccionados en este llamado por cada conjunto son los siguientes:
-. .
+El número máximo de inmuebles que podrán ser seleccionados en este llamado por cada región son los siguientes:
