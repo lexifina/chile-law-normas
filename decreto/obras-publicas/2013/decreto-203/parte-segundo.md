@@ -1,0 +1,2 @@
+Artículo segundo: Créase el Registro Público de Derechos de Aprovechamiento de Aguas de Carácter Provisional, que formará parte del Registro Público referido a las aguas subterráneas del Catastro Público de Aguas. Para efectos de lo anterior, agréguese el literal i) al artículo 16 del decreto supremo 1.220, de 1997, del Ministerio de Obras Públicas , que aprueba el Reglamento del Catastro Público de Aguas, con el siguiente texto:
+"i) Registro Público de Derechos de Aprovechamiento de Aguas de Carácter Provisional.".
