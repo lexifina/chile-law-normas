@@ -141,7 +141,7 @@ Mod. atención : Permanente
 Inspección Comunal del Trabajo de Casablanca
 Ciudad : Casablanca
 Jurisdicción : Casablanca
-Mod. atención : Intermitente.
+Mod. Atención : Permanente.
 Inspección Comunal del Trabajo de Limache
 Ciudad : Limache
 Jurisdicción : Limache, Olmué
@@ -150,6 +150,12 @@ Inspección Comunal del Trabajo de Hijuelas
 Ciudad : Hijuelas
 Jurisdicción : Hijuelas, Nogales
 Mod. atención : Intermitente
+CENTRO DE CONCILIACION Y MEDIACIÓN DE LA V REGIÓN
+Ciudad : Valparaíso
+Jurisdicción
+Conciliación : Concón, Quintero, Puchuncaví, Isla de Pascua, Juan Fernández, Valparaíso, Viña del Mar.
+Mediación : Todas las comunas de la región.
+Mod. atención : Permanente.
 VI REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS
 Inspección Provincial del Trabajo de Rancagua
 Ciudad : Rancagua
@@ -284,6 +290,12 @@ Inspección Comunal del Trabajo de Coelemu
 Ciudad : Coelemu
 Jurisdicción : Coelemu
 Mod. atención : Intermitente
+CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA VIII REGIÓN
+Ciudad : Concepción
+Jurisdicción
+Conciliación : Chiguayante, Concepción, Florida, Hualpén, Hualqui, San Pedro de la Paz, Talcahuano.
+Mediación : Todas las comunas de la región.
+Mod. atención : Permanente.
 IX REGIÓN DE LA ARAUCANÍA
 Inspección Provincial del Trabajo de Temuco
 Ciudad : Temuco
@@ -329,6 +341,12 @@ Inspección Comunal del Trabajo de Traiguén
 Ciudad : Traiguén
 Jurisdicción : Traiguén
 Mod. atención : Intermitente
+CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA IX REGIÓN
+Ciudad : Temuco
+Jurisdicción
+Conciliación : Carahue, Cholchol, Cunco, Melipeuco, Nueva Imperial, Padre Las Casas, Puerto Saavedra, Temuco, Vilcún.
+Mediación. Todas las comunas de la región.
+Mod. atención : Permanente.
 X REGIÓN DE LOS LAGOS
 Inspección Provincial del Trabajo de Puerto Montt
 Ciudad : Puerto Montt
@@ -451,6 +469,13 @@ Inspección Comunal del Trabajo Santiago Oriente
 Ciudad : Santiago
 Jurisdicción : Las Condes, Vitacura, Lo Barnechea
 Mod. atención : Permanente
+CENTRO DE CONCILIACION Y MEDIACIÓN DE LA REGIÓN METROPOLITANA ORIENTE
+Ciudad : Santiago
+Jurisdicción
+Conciliación : La Reina, Las Condes, Lo Barnechea, Macul, La Florida, Ñuñoa,
+Peñalolén, Providencia, Vitacura.
+Mediación : Todas las comunas de la Región Metropolitana Oriente.
+Mod. atención : Permanente.
 XIII REGIÓN METROPOLITANA PONIENTE
 Inspección Provincial Santiago Centro
 Ciudad : Santiago
@@ -488,6 +513,14 @@ Inspección Comunal del Trabajo de Curacaví
 Ciudad : Curacaví
 Jurisdicción : Curacaví
 Mod. atención : Intermitente
+CENTRO DE CONCILIACIÓN Y MEDIACIÓN DE LA REGIÓN METROPOLITANA PONIENTE
+Ciudad : Santiago
+Jurisdicción
+Conciliación : Cerro Navia, Colina, Conchalí, Estación Central, Huechuraba,
+Independencia, Lampa, Lo Prado, Pudahuel, Quilicura, Quinta
+Normal, Recoleta, Renca, Santiago, Tiltil.
+Mediación : Todas las comunas de la Región Metropolitana Poniente.
+Mod. atención : Permanente.
 XIV REGIÓN DE LOS RÍOS
 Inspección Provincial del Trabajo de Valdivia
 Ciudad : Valdivia
