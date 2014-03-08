@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Las modificaciones contenidas en las letras a), b), c), d), e), g), h), i), j), ñ) y t), del artículo único, entrarán en vigencia una vez que el país se constituya en una zona primaria de conformidad al artículo 4º transitorio de la ley Nº 19.302.
