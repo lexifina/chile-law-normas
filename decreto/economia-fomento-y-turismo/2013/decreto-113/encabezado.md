@@ -1,0 +1,6 @@
+APRUEBA REGLAMENTO DEL REGISTRO PÚBLICO DE CONCESIONES DE ACUICULTURA
+Núm. 113.- Santiago, 24 de julio de 2013.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; la Ley General de Pesca y Acuicultura Nº 18.892 y sus modificaciones, cuyo texto refundido, coordinado y sistematizado fue fijado por el DS Nº 430, de 1991, del Ministerio de Economía, Fomento y Reconstrucción; el DFL Nº 5 de 1983; las leyes Nº 10.336, Nº 20.434, Nº 20.583 y Nº 20.657.
+Considerando:
+Que por ley 20.657 se modificó la Ley General de Pesca y Acuicultura , citada en Visto, estableciéndose que el Registro de Concesiones de Acuicultura señalado en el artículo 81 de dicho cuerpo legal lo llevará a partir del 1 de julio de 2013 la Subsecretaría de Pesca y Acuicultura, indicándose además que este registro tendrá carácter público y deberá estar disponible para su consulta en la página de dominio electrónico del mismo órgano.
+Que en dicho Registro de Concesiones de Acuicultura se inscribirán las transferencias, arriendos y todo acto que implique una cesión de derechos o habilite el ejercicio de la actividad de acuicultura en ellas, por lo que se hace necesario establecer el reglamento que regirá la mencionada inscripción y el funcionamiento del registro.
+Decreto:
