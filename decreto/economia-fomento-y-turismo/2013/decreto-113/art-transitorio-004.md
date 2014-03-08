@@ -1,0 +1,1 @@
+Artículo 4º. Dentro del plazo de 6 meses contado desde la fecha de publicación de este Reglamento, se inscribirán en el Registro y a nombre de los adquirentes los casos de solicitudes de autorización de transferencia en actual tramitación ante la Subsecretaría para las Fuerzas Armadas, presentados antes del 8 de abril de 2010.
