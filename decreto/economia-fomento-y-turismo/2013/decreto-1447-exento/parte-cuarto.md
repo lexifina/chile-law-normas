@@ -1,0 +1,1 @@
+Artículo cuarto: La Subsecretaría de Economía y Empresas de Menor Tamaño deberá establecer los controles internos y resguardos que procedan, y determinar el lugar o los lugares en que el vehículo indicado en el artículo primero del presente decreto deba dejarse al término de la jornada de trabajo, de acuerdo a lo dispuesto en el artículo 6º del decreto ley Nº 799, de 1974.
