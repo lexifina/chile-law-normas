@@ -1,0 +1,1 @@
+Artículo tercero: Exímase de la obligación de usar el disco distintivo fiscal a que se refiere el artículo 3º del decreto ley Nº 799, de 1974, al vehículo indicado en el artículo primero del presente decreto.
