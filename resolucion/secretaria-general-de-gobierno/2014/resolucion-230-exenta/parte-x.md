@@ -1,0 +1,7 @@
+1º.- Proclámense, mediante la presente resolución, los representantes de las organizaciones de interés público electos para los Consejos Regionales, según la individualización que a continuación se detalla:
+.
+2º.- Asúmase las funciones del cargo de consejero titular vacante del Consejo Regional de la Región de Atacama, correspondiente al tipo de organización corporación y fundación, por el primer consejero suplente, Mario Leiva Silva, representante de la organización "Junta de Vecinos José Miguel Carrera", correspondiente al tipo de organización de interés público por el solo ministerio de la ley, cuya suplencia perdurará mientras no sea nombrado un reemplazante de la vacante generada.
+3º.- Confírmense las renuncias a los Consejos Regionales que se indican:
+a) Consejo Regional de la Región de Atacama: La consejero titular, Mabel Melia Crespo García, representante de la organización "Cruz Roja Chilena", correspondiente al tipo de organización Corporación y Fundación
+b) Consejo Regional de la Región del Libertador Bernardo O'Higgins: El consejero suplente, Rafael Humberto Orrego Quiroz, representante de la organización "Corporación Cultural de Rengo# correspondiente al tipo de organización Corporación y Fundación.
+c) Consejo Regional de la Región de Los Lagos: La primer consejero suplente, Anita Castaing Guzmán, representante de la organización "Voluntarias de Hospital Damas de Rojo", correspondiente al tipo de organización Corporación y Fundación.
