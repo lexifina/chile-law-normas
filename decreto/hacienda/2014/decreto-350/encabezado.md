@@ -1,0 +1,6 @@
+DESIGNA PRESIDENTE DEL CONSEJO DE DEFENSA DEL ESTADO A DON JUAN IGNACIO PIÑA ROCHEFORT
+Núm. 350.- Santiago, 5 de marzo de 2014.- Vistos: Lo dispuesto en los artículos 24 y 32 Nº 10, de la Constitución Política de la República; los artículos 1º y 17 inciso primero del decreto con fuerza de ley Nº 1, de Hacienda, publicado en el Diario Oficial de fecha 7 de agosto de 1993, que Fijó el Texto Refundido, Coordinado y Sistematizado de la Ley Orgánica del Consejo de Defensa del Estado; el decreto de hacienda Nº 348, de fecha 5 de marzo del 2014; el decreto de hacienda Nº 349 de fecha 5 de marzo del 2014; los artículos 4º, 14 y 16 del DFL Nº 29, del Ministerio de Hacienda, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y
+Considerando:
+1.- Que mediante decreto supremo de Hacienda, Nº 348, de fecha 5 de marzo del 2014, se aceptó la renuncia de don Sergio Urrejola Monckeberg, como Abogado Consejero.
+2.- Que mediante decreto supremo de Hacienda, Nº 348 de fecha 5 de marzo del 2014, don Juan Ignacio Piña Rochefort, fue nombrado abogado Consejero del Consejo de Defensa del Estado, reuniendo los requisitos para ser designado como Presidente de dicho organismo.
+Decreto:
