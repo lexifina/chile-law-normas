@@ -1,0 +1,6 @@
+1. Sanciónase, el llamado del segundo proceso de acreditación, publicado en la página web de este ministerio www.calificacionenergetica.cl, para profesionales externos que cumplan con los requisitos exigidos en el Manual.
+2. Apruébase los convenios celebrados entre el Ministerio de Vivienda y Urbanismo y los profesionales individualizados en las tablas insertas en los numerales 3 y 4 que a continuación se señalan.
+3. Desígnase a los siguientes profesionales contratados por el Ministerio de Vivienda y Urbanismo, que aprobaron el proceso de acreditación para actuar como "Evaluadores Energéticos Internos", por un período de cinco años, a contar de esta fecha, para que puedan realizar la calificación energética de proyectos que el Ministerio de Vivienda y Urbanismo les encargue, sin que dicha calidad los habilite para calificar energéticamente proyectos particulares.
+.
+4. Desígnase a los siguientes profesionales externos al Ministerio de Vivienda y Urbanismo, que aprobaron el proceso de acreditación para actuar como "Evaluadores Energéticos Externos", por un período de cinco años, a contar de esta fecha, para que puedan realizar la calificación energética de proyectos que el Ministerio de Vivienda y Urbanismo les encargue, como asimismo de proyectos particulares.
+.
