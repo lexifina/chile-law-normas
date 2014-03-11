@@ -1,0 +1,3 @@
+1º Desígnase, a contar de la fecha de la total tramitación del presente decreto, a don Juan Ignacio Piña Rochefort, cédula nacional de identidad Nº 10.032.728-7, como Abogado Consejero del Consejo de Defensa del Estado, grado 1ºC, de la EUS, de la Planta Directiva de dicho servicio, en la vacante producida por la renuncia de don Sergio Urrejola Monckeberg, dispuesto por decreto supremo Nº 348, de Hacienda, de fecha 5 de marzo del 2014.
+2º Por razones de buen servicio don Juan Ignacio Piña Rochefort asumirá sus funciones en la fecha señalada.
+Cárguese el gasto al ítem 08 30 0121 01 001, del presupuesto vigente del Consejo de Defensa del Estado.
