@@ -23,6 +23,8 @@ mediante técnicas de laboratorio
 adecuadas, las que deberán
 señalarse, y encontradas libres
 de Barley Stripe Mosaic Virus.
+Bituminaria Sin declaraciones adicionales.
+bituminosa
 Brassica oleracea Sin declaraciones adicionales
 var. AcephaIa
 Brassica napus var. Sin declaraciones adicionales
@@ -35,6 +37,8 @@ Centrosema spp. La partida debe venir con
 tratamiento de fumigación contra
 insectos de la familia
 Bruchidae.
+Cullen Sin declaraciones adicionales.
+australasicum
 Cynodon dactylon Sin declaraciones adicionales
 Chloris spp.
 (excepto C. chloridea,
@@ -51,6 +55,8 @@ en forma alternativa: Carboxin,
 Tiabendazol, Carboxin + Thiram,
 u otros debidamente calificados.
 Dichondra repens Sin declaraciones adicionales.
+Dorycnium Sin declaraciones adicionales.
+hirsutum
 Fagopyron spp. Sin declaraciones adicionales.
 Festuca spp. La partida de semillas se
 encuentra libre de Anguina
@@ -74,6 +80,7 @@ siguientes productos fungicidas
 en forma alternativa: Carboxin,
 Tiabendazol, Carboxin + Thiram,
 u otros debidamente calificados.
+Hedysarum coronarium Sin declaraciones adicionales.
 Holcus lanatus Sin declaraciones adicionales.
 Lablab purpureus (=L. La semilla proviene de semillero
 niger= Dolichos que fue oficialmente
