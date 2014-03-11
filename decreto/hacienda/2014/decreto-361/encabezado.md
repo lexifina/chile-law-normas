@@ -1,0 +1,3 @@
+DESIGNA A DON JUAN ANTONIO PERIBONIO PODUJE COMO ABOGADO CONSEJERO DEL CONSEJO DE DEFENSA DEL ESTADO
+Núm. 361.- Santiago, 6 de marzo de 2014.- Vistos: Lo dispuesto en los artículos 24 y 32 Nº 10, de la Constitución Política de la República; los artículos 1º y 12 del decreto con fuerza de ley Nº 1, de Hacienda, publicado en el Diario Oficial de fecha 7 de agosto de 1993, que Fijó el Texto Refundido, Coordinado y Sistematizado de la Ley Orgánica del Consejo de Defensa del Estado; el decreto Nº542, de 2013, los artículos 4º y 16 del DFL Nº 29, del Ministerio de Hacienda, que Fija Texto Refundido, Coordinado y Sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la resolución Nº 1.600, de 2008, de la Contraloría General de la República; y
+Decreto:
