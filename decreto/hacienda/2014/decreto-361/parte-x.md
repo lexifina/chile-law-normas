@@ -1,0 +1,3 @@
+1º Desígnase, a contar de la fecha del presente decreto, a don Juan Antonio Peribonio Poduje, cédula nacional de identidad Nº7.834.852-6, como Abogado Consejero del Consejo de Defensa del Estado, grado 1ºC, de la EUS, de la Planta Directiva de dicho servicio, en la vacante producida por cese de funciones de don Eduardo José Manuel Urrejola González dispuesto por decreto supremo Nº 542, de Hacienda, de 29 de abril de 2013, por cumplir 75 años de edad.
+2º Por razones de buen servicio don Juan Antonio Peribonio Poduje asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+Cárguese el gasto al ítem 08 30 0121 01 001, del presupuesto vigente del Consejo de Defensa del Estado.
