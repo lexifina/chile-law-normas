@@ -1,0 +1,1 @@
+Artículo segundo: Los montos por los servicios incorporados en el presente instrumento, vale decir, el costo de imagen (logo) del Suplemento Marcas, que asciende a la suma de $4.702 comenzará a regir a partir de su publicación en el Diario Oficial.
