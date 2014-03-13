@@ -1,0 +1,1 @@
+Artículo cuarto: Publíquense los anexos mencionados en los artículos precedentes en la página institucional, www.subturismo.cl, quedando a disposición al público para consulta a partir de la dictación del presente acto.
