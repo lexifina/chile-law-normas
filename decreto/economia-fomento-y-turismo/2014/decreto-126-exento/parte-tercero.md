@@ -1,0 +1,2 @@
+Artículo tercero: Declárase como Zona de Interés Turístico (ZOIT) el área denominada "Panguipulli", cuyos límites están determinados por los siguientes puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo Nº 3, denominado "Coordenadas ZOIT Panguipulli".
+Déjase constancia que se designa como entidad gestora "Corporación de Turismo Destino Siete Lagos - Panguipulli, Chile", cuya personalidad jurídica fue conferida con fecha 19 de abril de 2013, y anotada bajo el número 31.468 en el Servicio de Registro Civil e Identificación.
