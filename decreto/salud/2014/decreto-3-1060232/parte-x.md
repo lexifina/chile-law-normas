@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia voluntaria presentada por don Rodrigo Infante Cotroneo , RUN 9.459.711-0, al cargo de Director del Servicio de Salud Aconcagua, titular, grado 2 EUS a contar del 4 de diciembre de 2013.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo. Se deja sin efecto el decreto Nº 74, de 2013, del Ministerio de Salud .
