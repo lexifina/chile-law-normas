@@ -1,0 +1,5 @@
+1. Desígnase a doña María Liliana Escobar Alegría, RUN 6.555.926-9, en el cargo de Superintendente de Salud, directivo, grado 2º E.O.F., y con 1% de Asignación de Alta Dirección, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente.
+2. El nombramiento se extiende desde el 28 de diciembre de 2013 y hasta el 15 de febrero de 2014.
+3. El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4. Doña María Liliana Escobar Alegría conserva la titularidad de su cargo de Intendenta de Fondos y Seguros Previsionales de Salud, cargo directivo, grado 2º E.O.F., del que es titular en la Superintendencia de Salud. Mientras se desempeñe como Superintendente percibirá las remuneraciones del cargo que suple.
+5. Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto de la "Superintendencia de Salud".
