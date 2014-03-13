@@ -18,7 +18,7 @@ e) Comprobante que acredite que las cuentas de servicios domiciliarios de cada u
 Desde la fecha de publicación de la presente resolución, el equipo Regional del Programa informará a los delegados y a los potenciales beneficiados de las condiciones del Programa.
 Los antecedentes deberán ser ingresados por el delegado de la UMP en la Oficina de Partes del Serviu respectivo, desde el día 16 de diciembre al día 27 de diciembre de 2013, hasta las 13:00 hrs.
 Una vez ingresados los antecedentes, el Serviu dispondrá hasta el día 28 de enero de 2014 para realizar la evaluación y verificar el cumplimiento de los requisitos del Programa. Durante ese plazo el Serviu podrá, en un sólo acto y mediante documento suscrito por su Director, realizar observaciones al delegado de la UMP, quien dispondrá hasta el día 14 de febrero de 2014 para subsanar dichas observaciones.
-Se informará el resultado de las preselecciones de UMP por el Serviu a más tardar el día 26 de febrero de 2014, a través de resolución de preselección emitida por el Serviu respectivo.
+Se informará el resultado de las preselecciones de UMP por el Serviu a más tardar el día 27 de febrero de 2014 a través de resolución de preselección emitida por el Serviu respectivo.
 6. Criterios de evaluación
 Los criterios de selección serán los siguientes:
 a) Porcentaje de adhesión de la UMP; ante empate en este criterio define el criterio b);
