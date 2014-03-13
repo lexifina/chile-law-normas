@@ -1,6 +1,6 @@
 # Resolución 8761 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: LLAMA AL INGRESO DE ANTECEDENTES PARA ACOGERSE A LOS BENEFICIOS DEL PROGRAMA DE RECUPERACIÓN DE CONDOMINIOS SOCIALES: SEGUNDA OPORTUNIDAD, REGULADO POR RESOLUCIÓN Nº 7.663 EXENTA, DE 2012, A LAS UNIDADES MÍNIMAS DE POSTULACIÓN DE LOS CONJUNTOS HABITACIONALES BRISAS DEL MAR Y NUEVO HORIZONTE II, DE LA COMUNA DE VIÑA DEL MAR, REGIÓN DE VALPARAÍSO; VICUÑA MACKENNA, DE LA COMUNA DE RANCAGUA, REGIÓN DEL LIBERTADOR GENERAL BERNARDO O'HIGGINS; PARINACOTA, DE LA COMUNA DE QUILICURA, Y CERRO MORADO Y FRANCISCO COLOANE, DE LA COMUNA DE PUENTE ALTO, REGIÓN METROPOLITANA; FIJA CONDICIONES PARA SU APLICACIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056900&idVersion=2014-03-06>
-- Date: 2014-03-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de marzo de 2014 (2014-03-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1056900&idVersion=2014-03-13>
+- Date: 2014-03-13 (LeyChile (BCN), versión «Intermedio» vigente desde el 13 de marzo de 2014 (2014-03-13))
 - Text layer: html
 - Units: full text (no article headings found)
