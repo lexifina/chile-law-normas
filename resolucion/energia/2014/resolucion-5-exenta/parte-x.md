@@ -1,0 +1,6 @@
+I.- Autorízase a Empresa Eléctrica de Melipilla, Colchagua y Maule S.A. y a Empresa Eléctrica de Talca S.A. para que transfieran a CGE Distribución S.A. las concesiones de servicio público de distribución, otorgadas mediante los actos administrativos que a continuación se singularizan, incluidas las servidumbres, eléctricas y prediales, que dichos actos contemplen:
+.
+II. CGE Distribución S.A., dentro del plazo de seis meses, contado desde la fecha de publicación de la presente resolución en el Diario Oficial, deberá cumplir con todas las condiciones que la Ley General de Servicios Eléctricos establece para ser concesionario.
+III. Las concesiones indicadas continuarán sujetas al mismo régimen jurídico a que estaban sometidas con anterioridad al presente acto administrativo y su transferencia, salvo expresa autorización legal, no podrá significar alteración en las obligaciones de los usuarios.
+En particular, las concesiones de cuya transferencia se trata, seguirán rigiéndose por las tarifas que le eran aplicables a Emelectric y Emetal, respectivamente.
+IV.- La presente resolución deberá ser reducida a escritura pública por el interesado, antes de 15 días contados desde su publicación en el Diario Oficial.
