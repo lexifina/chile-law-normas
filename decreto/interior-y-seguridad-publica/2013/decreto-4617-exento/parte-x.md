@@ -1,0 +1,1 @@
+Establécese la subrogación del(a) Jefe(a) de la División de Programas y Estudios, por el(a) Jefe(a) de la División de Administración, Finanzas y Personas, de la Subsecretaría de Prevención del Delito, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto exento.
