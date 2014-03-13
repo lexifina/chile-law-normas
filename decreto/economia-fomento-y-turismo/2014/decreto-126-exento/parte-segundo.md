@@ -1,0 +1,2 @@
+Artículo segundo: Declárase como Zona de Interés Turístico (ZOIT) el área denominada "Lago Rapel", cuyos límites están determinados por los puntos y vértices que delimitan el polígono de la ZOIT, según detalle contenido en Anexo Nº 2, denominado "Coordenadas ZOIT Lago Rapel".
+Déjase constancia que se designa como entidad gestora a la "Corporación de Desarrollo y Protección del Lago Rapel - Codepra", inscrita con fecha 7 de mayo de 2013, y anotada bajo el número 33.767 en el Servicio de Registro Civil e Identificación.
