@@ -1,1 +1,1 @@
-Artículo transitorio. Las inscripciones y obligaciones de los sistemas de pesajes, en el marco de la resolución Nº 2.982 de 20 de noviembre de 2008, permanecerán vigentes por un período de dos meses a partir de la fecha de publicación de esta resolución en el Diario Oficial, período durante el cual estos titulares deberán inscribirse en este nuevo registro.
+Artículo transitorio. Derogado.
