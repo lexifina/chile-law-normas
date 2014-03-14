@@ -1,2 +1,0 @@
-Por resolución exenta Nº 2.051, de 21 de agosto de 2003, de esta Subsecretaría, modifícase el numeral 2º de la resolución Nº 330 de 1982, el numeral 1º de la resolución Nº 371 de 1998, y el numeral 6º de la resolución Nº 2.949 de 2002, todas de esta Subsecretaría, que autorizaron a MARIA BAYCIC BAYCIC para realizar actividades pesqueras extractivas con la nave "Don Mario", en el sentido de incorporar a esta última la siguiente característica náutica:
-Manga 6,20 m.
