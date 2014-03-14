@@ -1,0 +1,1 @@
+Artículo segundo. Las resoluciones exentas Nos 1.081 , 1.668 número 1), 1.739 y 1.763 artículo 1º , todas de 2005, de la Dirección del Trabajo, se mantendrán vigentes por el plazo indicado en el artículo anterior, sólo para aquellos operadores acreditados al momento de publicación de la presente resolución exenta. Vencido el plazo, quedarán sin efecto.
