@@ -1,0 +1,2 @@
+Artículo único: Amplíase el plazo otorgado mediante decreto exento Nº 670, de 12 de julio de 2013, del Ministerio de Educación , a contar de diciembre de 2013 y hasta julio de 2014, para la extracción desde el territorio nacional de treinta y seis grabados de Nemesio Antúnez que se indican a continuación, de propiedad del Museo Nacional de Bellas Artes, para ser exhibidos en Ecuador, de febrero a abril de 2014, y en Argentina de mayo a julio de 2014.
+Las treinta y seis obras del artista cuya salida se autoriza y que conformarán la exposición chilena son las siguientes:
