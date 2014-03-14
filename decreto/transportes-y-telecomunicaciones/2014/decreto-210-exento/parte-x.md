@@ -1,0 +1,2 @@
+1. Modifícase de oficio las concesiones de radiodifusión sonora en frecuencia modulada, cuyos titulares se indica, según consta en las letras f), g), h) e i) de los Vistos, en el sentido de cambiar las frecuencias de concesión según el siguiente detalle:
+2. Es obligación de las concesionarias el conocimiento y cumplimiento de las disposiciones de la ley, reglamentos, normas técnicas y sus modificaciones, en lo que le sean aplicables.
