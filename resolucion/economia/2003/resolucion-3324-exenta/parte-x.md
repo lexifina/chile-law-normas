@@ -1,2 +1,0 @@
-Por resolución exenta Nº 3.324, de 10 de diciembre de 2003, de esta Subsecretaría, modifícase el numeral 2º de las resoluciones Nº 174 de 1979, Nº 518 de 1993 y Nº 2.068 de 2003, todas de esta Subsecretaría, que autorizaron a MARIO MOROZIN YURECIC para realizar actividades pesqueras extractivas con la nave "Cucaña", en el sentido de actualizar la siguiente característica náutica de ésta:
-Eslora de arqueo 21,95 m.
