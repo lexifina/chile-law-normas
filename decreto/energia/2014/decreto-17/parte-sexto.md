@@ -1,0 +1,1 @@
+Sexto: De acuerdo a lo señalado en el considerando 15 del presente decreto, la empresa deberá adoptar especiales medidas de precaución respecto del tránsito de vehículos y personas, por cuanto el área se encuentra cercana al campo minado "Portezuelo Linzor", ubicado a 800 mts. al norte del extremo este del deslinde norte del área de exploración.

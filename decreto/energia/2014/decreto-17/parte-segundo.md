@@ -1,0 +1,1 @@
+Segundo: El proyecto de exploración tiene como objetivo desarrollar estudios geológicos, geoquímicos, geofísicos y actividades de exploración directa, con el fin de determinar la existencia de un reservorio geotérmico en el área solicitada, así como su posible extensión y potencial.
