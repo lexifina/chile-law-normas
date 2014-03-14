@@ -1,0 +1,1 @@
+Delégase en el Jefe de División del Departamento de Inspección de la Dirección del Trabajo, la facultad para aprobar, rechazar o revocar la acreditación del sistema obligatorio de registro y control de asistencia, horas de trabajo y descansos para el personal de choferes y auxiliares de la locomoción colectiva interurbana y de servicios interurbanos de transporte de pasajeros.
