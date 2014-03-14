@@ -1,6 +1,6 @@
 # Resolución 3324 EXENTA de 2003, Ministerio de Economía, publicado el 23 de diciembre de 2003
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=219317&idVersion=2003-12-23>
-- Date: 2003-12-23 (LeyChile (BCN), versión «Texto Original» vigente desde el 23 de diciembre de 2003 (2003-12-23); publicada en el Diario Oficial el 23 de diciembre de 2003, promulgada el 10 de diciembre de 2003)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=219317&idVersion=2014-03-14>
+- Date: 2014-03-14 (LeyChile (BCN), versión «Última Versión» vigente desde el 14 de marzo de 2014 (2014-03-14))
 - Text layer: html
 - Units: full text (no article headings found)
