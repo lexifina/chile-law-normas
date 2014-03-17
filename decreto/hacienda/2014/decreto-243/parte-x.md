@@ -1,0 +1,1 @@
+Acéptase la renuncia presentada por don Sergio Guillermo Frías Cervantes, RUT Nº 6.065.227-9, al cargo de Tesorero General, de la Planta de Directivos, grado 1B de la Escala Única de Sueldos, del Servicio de Tesorerías, para hacerse efectiva con fecha 10 de marzo de 2014.
