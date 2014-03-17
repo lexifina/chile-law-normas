@@ -314,8 +314,10 @@ cumplir con lo establecido en esta letra,
 constituirá infracción a la Modalidad Libre
 Elección.
 2.3 Inscripción de prestaciones de salud de especialidad.
-Podrán inscribir prestaciones de salud de especialidad, los profesionales médicos que cumplan las condiciones y requisitos que considera en su artículo segundo transitorio el D.S. N°57/2007 del Ministerio de Salud, publicado el 06 de noviembre de 2008, que aprobó el "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales y de las entidades que la otorgan"
-Para el caso de médicos cirujanos, que se encuentren entre aquellos que cita el artículo 7° del DS Nº 57/2007 del Ministerio de Salud, es decir, que forman parte del "registro público, de carácter nacional y regional", que mantiene la Intendencia de Prestadores de la Superintendencia de Salud, con las certificaciones de las especialidades o subespecialidades de dichos profesionales, y para efecto de inscripción de especialistas en la modalidad de libre elección, el Fondo Nacional de Salud verificará la información disponible en la página de internet de la Superintendencia de Salud, sin exigencia de adjuntar la documentación respectiva, salvo razón fundada que el servicio pueda tener.
+Podrán inscribir prestaciones en una determinada especialidad los médicos cirujanos y cirujanos dentistas que cuenten con la certificación de especialidad, otorgada en las condiciones y requisitos establecidos en la normativa vigente.
+El Fondo Nacional de Salud verificará la información de especialidad médica disponible en el registro público, de carácter nacional y regional, de la Superintendencia de Salud, sin exigencia de adjuntar la documentación respectiva, salvo razón fundada que el servicio pueda tener.
+En el evento que la especialidad que se postula a inscribir no figure en el listado a que alude el reglamento antes mencionado, el prestador deberá presentar ante el Fondo Nacional de Salud, una solicitud acompañando la documentación académica que respalde la capacitación y la idoneidad para realizar tales prestaciones.
+El Fondo Nacional de Salud previa verificación de antecedentes y calificación individual del caso, de acuerdo con la normativa vigente, podrá autorizar o rechazar dicha solicitud, la cual será comunicada por escrito al prestador.
 2.4 Inscripción de Entidades y Convenios.
 a) Las entidades al momento de solicitar la
 inscripción en el Rol que lleva el Fondo,
@@ -337,9 +339,8 @@ de profesionales que otorgarán dichas
 prestaciones, incluyendo los nombres de
 médicos certificados como especialistas,
 quienes cumplirán las condiciones y
-requisitos señalados en el artículo segundo
-transitorio el D.S. N°57/2007 del Ministerio
-de Salud.
+requisitos señalados en el numeral 2.3 de
+esta normativa.
 . Detalle de sucursales y lugares de atención,
 correo electrónico.
 . Equipamiento, instalaciones y servicios que
@@ -401,6 +402,7 @@ establecidos para ese efecto.
 Atendida la entrada en vigencia del D.S. Nº15 de 2007, publicado en el D.O. del 03.07.07 que dictó el Ministerio de Salud "Reglamento del sistema de acreditación para los prestadores institucionales", respecto de la evaluación del cumplimiento de los estándares fijados para velar porque las prestaciones que otorgan revistan la calidad necesaria para resguardar la seguridad de sus usuarios, por parte de los prestadores de salud públicos y privados que se sometan a dicho proceso, el Fondo emitirá las instrucciones que correspondan, una vez que se dicten los estándares de calidad, las condiciones y los plazos a partir de los cuales será exigible la aplicación del sistema de acreditación para dichos estándares.
 3. EMISIÓN DE ÓRDENES DE ATENCIÓN O BONOS Y PROGRAMAS DE ATENCIÓN.
 Los beneficiarios de FONASA que eligen atenderse con profesionales o entidades asistenciales inscritas en el rol de la modalidad, deberán adquirir la correspondiente orden o bono para el pago de las atenciones, el que se emite nominativamente al beneficiario y al prestador, y codifica las prestaciones a otorgar.
+El Arancel de la Modalidad de Libre Elección, señalado en el Libro II, del DFL Nº 1, de 2005, del Ministerio de Salud, sólo otorga financiamiento de las prestaciones de salud a través de la emisión de órdenes de atención. Quedan excluidos cualquier otro mecanismo de bonificación como los reembolsos que existan en otros sistemas previsionales de salud.
 Los prestadores para solicitar y/o respaldar atenciones de salud, pueden utilizar medios digitales para agendar las atenciones, mantener fichas médicas, pedir exámenes y/o procedimientos y emitir sus resultados, prescribir tratamientos, detallar cuentas y listas de prestaciones adjuntas a programas, todos estos instrumentos, a los que agregará firma manuscrita o firma digital simple, que asegure autenticidad y responsabilidad del prestador.
 En adelante, las citas de esta normativa en cuanto a órdenes o bonos, programas de atención, prescripciones, fichas médicas, resultados, etc., se entenderán referidos a la forma tradicional o electrónica de respaldo.
 3.1 Normas generales de prescripción y llenado de formularios.
@@ -562,22 +564,24 @@ l) El Fondo Nacional de Salud, no autorizará la inscripción de ningún prestad
 7.1 Prestaciones del Grupo 01 Atención Abierta.
 El Fondo no autorizará la emisión de Órdenes de Atención del Grupo 01, SubGrupo 01, para un mismo beneficiario, en número superior a 2 por día, para venta tradicional y de una orden de atención para venta a través de emisión electrónica.
 Asimismo, podrá definir otros límites máximos de emisión, de acuerdo a lo establecido en el punto 6.1 letra i) de estas normas.
-Para efectos del pago de las prestaciones 01-01-001, 01-01-002 y 01-01-003, los registros de respaldo corresponden a los siguientes: identificación del paciente, fecha de atención, identificación del médico que otorga la atención y el detalle que corresponda, según lo definido en el punto 4 letra c) de estas normas.
+Para efectos del pago de las prestaciones de consulta médica electiva y consulta médica de especialidad, los registros de respaldo corresponden a los siguientes: identificación del paciente, fecha de atención, identificación del médico que otorga la atención y el detalle que corresponda, según lo definido en el punto 4 letra c) de estas normas.
 7.1.1 "Definición de Consulta Médica":
 Es la atención profesional otorgada por el médico a un paciente en su Consultorio Privado o en un local destinado para estos efectos en un Hospital, Clínica o Centro de Salud, debiendo cumplir con los requisitos establecidos en la Resolución Exenta que regula el procedimiento de suscripción de convenios para la Modalidad de libre elección y con las presentes normas.
 Esta prestación incluye anamnesis, examen físico, diagnóstico, indicación terapéutica, solicitud de exámenes, siendo responsabilidad del prestador, la calidad y veracidad de la información en ella contenida. Las atenciones y sus fechas deberán registrarse siempre en una Ficha Clínica. En caso de no cumplirse este requisito, el Fondo tendrá las prestaciones por no efectuadas.
 Algunos procedimientos mínimos y habituales, como la esfigmomanometría, otoscopía, registro pondoestatural y otros que se efectúen durante una consulta médica, se entenderán incluidos en ella.
 7.1.2 "Especialidad Médica":
-Podrán inscribir prestaciones en una determinada especialidad, los médicos cirujanos que cuenten con la certificación de especialidad médica, otorgada en las condiciones y requisitos establecidos para ese efecto en el Reglamento que aprueben los Ministerios de Salud y de Educación conforme al artículo 4º Nº 13, del DFL Nº 1, de 2005, del Ministerio de Salud..
+Para efectos de la Modalidad Libre Elección las especialidades médicas deberán ser certificadas, de acuerdo a lo establecido en el numeral 2.3 de esta Normativa.
 7.1.3 "Consulta médica electiva" (cód. 01-01-001):
 Es la atención profesional otorgada por un médico a un paciente, en las condiciones establecidas en el punto 7.1.1 anterior.
 7.1.4 "Consulta Médica de Neurólogo, Neurocirujano, Otorrinolaringólogo, Geriatra u Oncólogo, Endocrinólogo, Reumatólogo y Dermatólogo" (cód. 01 01 002):
 Es la atención profesional otorgada a un paciente, por un médico que dispone de la acreditación de alguna de las especialidades explicitadas en esta prestación. El código 01-01-002, sólo podrá ser cobrado por médicos inscritos como especialistas en el Fondo Nacional de Salud, que hayan acreditado dicha condición de acuerdo a lo dispuesto en el punto 7.1.2 de estas Normas, o por una entidad que cuente con médicos especialistas acreditados ante el Fondo.
 La realización de una consulta médica por parte de estos especialistas, no permite el cobro de la prestación 01-01-002 en forma conjunta con los códigos 01-01-001 y/o 01-01-003.
 El valor de la prestación considera incluido, todo lo señalado en los párrafos segundo y tercero del punto 7.1.1 de estas normas.
+Iguales condiciones de acreditación, inscripción y cobro, serán exigidas para las prestaciones cuya apertura de especialistas, se incorpora en los códigos siguientes:
 7.1.5 "Consulta Médica de Especialidades" (cód. 01-01-003):
 Es la atención profesional otorgada a un paciente, por un médico cirujano que disponiendo de una especialidad médica certificada, según se establece en el punto 7.1.2 anterior, se encuentre inscrito como especialista en la Modalidad de Libre Elección del Fondo Nacional de Salud y que disponga a lo menos de una antigüedad de cinco años de ejercicio de su profesión, contados a partir de la fecha del título de profesión obtenido.
 Asimismo, podrán otorgar la prestación 01-01-003 consulta médica de especialidad, las entidades que cuenten con especialistas acreditados si estos últimos cumplen con la antigüedad exigida de cinco años de ejercicio profesional.
+Iguales condiciones de acreditación, inscripción y cobro, serán exigidas para las prestaciones cuya apertura de especialistas, se incorpora en los códigos siguientes:
 Tratándose de médicos especialistas, que hayan obtenido el título profesional en el extranjero, se exigirá requisito de antigüedad de cinco años, los que se contarán desde la fecha de título, en caso de profesionales que obtuvieren el reconocimiento automático de aquél, o desde la convalidación, conforme a las convenciones internacionales vigentes.
 La prestación 01-01-003, tendrá un valor único, siendo independiente del nivel en que esté inscrito el profesional y considera incluido en su valor, todo lo señalado en los incisos segundo y tercero del punto 7.1.1 anterior.
 7.1.6 "Visita Médica Domiciliaria en Horario Hábil" (cód. 01 01 004), "Visita Médica Domiciliaria en Horario Inhábil": (cód. 01 01 005):
@@ -1056,7 +1060,7 @@ Sólo podrá efectuarse como tratamiento de adicciones y con un máximo de 15 se
 i) Tratándose de desintoxicaciones o deshabituaciones (código 09-01-002), se aplicará lo establecido en la letra h) precedente.
 j) Electroshock (código 09-01-003):
 Esta prestación tendrá un límite máximo de 6 sesiones. Se entenderá que sólo puede efectuarse en atención cerrada Día Cama de Hospitalización Psiquiátrica (cód. 02-02-006) y Día Cama Psiquiátrica Diurna (código 02-02-007). No podrá repetirse antes de 6 meses.
-k) Podrán inscribir y acceder al cobro de las prestaciones contenidas en este punto, los médicos que cumplan las condiciones y requisitos que considera en su artículo segundo transitorio el DS 57/2007 del Ministerio de Salud, publicado el 6 de noviembre de 2008, que aprobó el "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales y de las entidades que la otorgan".
+k) Podrán inscribir y acceder al cobro de las prestaciones contenidas en este punto, los médicos que cumplan las condiciones y requisitos que considera el numeral 2.3 de esta normativa.
 15. PSICOLOGÍA CLÍNICA (GRUPO 09 SUB-GRUPO 02).
 15.1 Generalidades.
 a) Los profesionales acreditados como psicólogos clínicos, a través de certificación de la Comisión Nacional de Acreditación de Psicólogos Clínicos, o de post grados de universidades reconocidas por el Estado, y que deseen otorgar estas prestaciones en la Modalidad de Libre Elección, deberán inscribirse en el Rol de dicha modalidad, presentando la documentación que corresponda según lo dispuesto por el Fondo.
@@ -1264,8 +1268,9 @@ para la prestación 16-01-113 "Fototerapia UVB, Banda Angosta y UVA, por sesión
 . Para los códigos desde 16-01-110 y hasta el 16-01-126, que no cuenten con código de sala de procedimiento, y requieran intervenciones médicas terapéuticas, se entienden incluidos el uso del equipo médico involucrado, así como también ciertos materiales e insumos básicos, tales como, hojas de bisturí, guantes, gasa, algodón, apósitos, tela adhesiva y similares, agujas,
 jeringas desechables, antisépticos y desinfectantes.
 . Cuando se requiera la combinación de distintos códigos del subgrupo 16-01, con un límite máximo de 3 prestaciones, se deberá confeccionar un programa de atención de salud.
+- En los casos, en que por indicación médica deba retirarse un implante subcutáneo, el médico cirujano que efectúe el procedimiento, cobrará la prestación 16-01-115 valorizada en un 100%.
 18. OFTALMOLOGÍA (GRUPO 12)
-a) El Fondo pagará la consulta oftalmológica, con una Orden de Atención código 01-01-001 sumada a una Orden de Atención código 12-01-019, ambas valorizadas según grupo de inscripción del profesional. La consulta oftalmológica incluye procedimientos habituales, tales como tonometría, refracción, gonioscopía, fondo de ojo, etc.
+a) El Fondo pagará la consulta oftalmológica con la prestación 01-01-204 Consulta Médica de Especialidad en Oftalmología, o, con una Orden de Atención código 01-01-001 sumada a una Orden de Atención código 12-01-019, ambas valorizadas según grupo de inscripción del profesional. La consulta oftalmológica incluye procedimientos habituales, tales como tonometría, refracción, gonioscopía, fondo de ojo, etc.
 b) El consultorio del oftalmólogo, al momento de efectuar la prestación, deberá estar equipado con la implementación mínima que a continuación se indica:
 Microscopio corneal (lámpara de hendidura).
 Caja de lente con accesorios.
@@ -1274,7 +1279,7 @@ Oftalmoscopio.
 Proyector o tabla de optotipos.
 - Tonómetro.
 c) Procederá el cobro del código 12-01-019, Exploración Vítreorretinal, sólo si la prestación se realiza en consultas dotadas con el equipamiento detallado en la letra b) de este punto. En caso de que el médico tratante no disponga de todos los instrumentos mencionados, en pleno funcionamiento, la atención oftalmológica será cancelada solamente con el código 01-01-001.
-d) Podrán inscribir prestaciones de salud de especialidad, los profesionales médicos que cumplan las condiciones y requisitos que considera en su artículo segundo transitorio el DS 57/2007 del Ministerio de Salud, publicado el 6 de noviembre de 2008, que aprobó el "Reglamento de certificación de las especialidades y subespecialidades de los prestadores individuales y de las entidades que la otorgan".
+d) Podrán inscribir prestaciones en una determinada especialidad los médicos cirujanos que cuenten con certificación de especialidad médica de oftalmología, otorgada en las condiciones y requisitos establecidos en el numeral 2.3 de esta Normativa.
 e) Examen Optométrico con Prescripción de Lentes (cód. 12-01-027).
 Es la atención oftalmológica otorgada por un profesional Tecnólogo Médico, con mención en Oftalmología, cuyo carácter de integralidad de atención, considera evaluar la existencia de vicios de refracción en un paciente; prescribir, controlar y adaptar lentes para la corrección de esa patología, además de administrar dentro del ámbito de su competencia, fármacos del área oftalmológica de aplicación tópica que sean precisos. Podrán, asimismo, detectar alteraciones del globo ocular y disfunciones visuales, a fin de derivar los pacientes en forma oportuna, a la evaluación con médico cirujano especialista, que corresponda.
 Para la inscripción y cobro de la prestación 12-01-027, se estará a lo siguiente:
@@ -1758,7 +1763,7 @@ El derecho de pabellón, en los casos de cirugía bilateral de la misma prestaci
 i) En intervenciones simultáneas, el derecho de pabellón se valorizará en 100% para la operación de mayor valor y 50% de la de segundo mayor valor.
 j) En intervenciones sucesivas con participación de dos o más equipos de cirujanos, a través de la misma o diferentes incisiones, se cobrará el 100% del valor de la operación de mayor valor y el 100% de la de segundo mayor valor.
 k) Para derecho de pabellón por reintervenciones, o retratamiento de Litotripsia Extracorpórea, aplicar lo señalado en estas Normas, en los puntos número 19A letra n) y 19B letra f) respectivamente.
-27. PAGO ASOCIADO A DIAGNÓSTICO (P.A.D.) "CUENTA CONOCIDA" (códigos 25-01-001 al 25-01-036) (códigos 25-02-001 al 25-02-004).
+27. PAGO ASOCIADO A DIAGNÓSTICO (P.A.D.) "CUENTA CONOCIDA"
 27.1 Generalidades:
 a) Los prestadores, que deseen acceder al mecanismo de pago PAD, deberán inscribirse en el Rol de la Modalidad de libre elección y dar cumplimiento a los requisitos de calidad, técnica y de satisfacción usuaria, establecidos en la resolución que regula el procedimiento de convenios dictada por el Fondo Nacional de Salud.
 b) Se entiende por PAD, al conjunto de prestaciones previamente estandarizadas, que permiten resolver en forma integral un diagnóstico o patología determinada. La codificación arancelaria, se ha orientado a diferenciar por subgrupo, las prestaciones dirigidas a la atención cerrada (subgrupo 01) o atención ambulatoria (subgrupo 02).
@@ -1875,6 +1880,8 @@ Fotorefractiva
 25-01-35 Menisectomía 21-04-159
 25-01-36 Litotripsia
 extracorporea 19-02-090
+25-02-009 Tratamiento Baja Complejidad en Hombre.
+25-02-010 Tratamiento Baja Complejidad en Mujer.
 B. Prestaciones Grupo 25 Subgrupo 02
 a) Para efecto del cobro de este tipo de prestaciones PAD, en lo conceptual normativo y en lo que corresponda, le son aplicables las disposiciones generales desde los puntos 27.1 al 27.5.
 b) Para el otorgamiento de la prestación, se podrán inscribir entidades cuyos centros de atención de salud, cuenten al menos con los siguientes requisitos:
@@ -2101,7 +2108,7 @@ requieran y las complicaciones que
 deriven del tratamiento.
 27.6 Normas Específicas
 a) El PAD Parto considera la atención profesional del equipo completo incluyendo médico obstetra, matrona, anestesista, pediatra o neonatólogo.
-Para el precio de esta prestación se han considerado valores promedio de atención de parto incluidos la madre y el recién nacido, en embarazos con evolución y desarrollo que cursa en condiciones de normalidad y embarazos que presentan morbilidad cuyo manejo y control médico, dan mayor certeza de resolución de parto y atención del niño, sin uso de intervenciones sanitarias de mayor complejidad.
+Para el precio de esta prestación se han considerado valores promedio de atención de parto incluidos la madre y el recién nacido, en embarazos con evolución y desarrollo que cursa en condiciones de normalidad, excluyendo aquellos embarazos que cuenten con una ponderación de alto riesgo obstétrico y perinatal, debiendo recurrir en dichos casos a una atención integral en centros de alta complejidad tanto durante el embarazo como en el parto y post parto, dado que requieren intervenciones sanitarias de mayor complejidad. La inscripción para este programa se debe realizar a las 37 semanas de la edad gestacional.
 La prestación 25-01-009 además de las definiciones generales señaladas en el numeral 27.3 considera incluido en su valor:
 . Atención del parto cualquiera sea la forma de
 resolución y la atención materna durante su
@@ -2120,19 +2127,19 @@ de rutina, el uso de cuna de procedimientos y/o
 fototerapia sin exsanguíneo transfusión, el uso de
 sala cuna, administración de vacunas, vitamina K y
 medicamentos de uso general.
-La prestación 25-01-009 no incluye en su valor lo siguiente:
-. El tratamiento de problemas médicos presentados
-por la madre, tales como, embolia de líquido
-amniótico, coagulopatías de consumo, trombofilia,
-en cuyo caso se deberá confeccionar el programa
-complementario correspondiente.
-. El tratamiento de las complicaciones del recién
+La prestación 25-01-009 no incluye en su valor:
+- El tratamiento de problemas médicos presentados por
+la madre, tales como, embolia de líquido amniótico,
+coagulopatías de consumo, trombofilia, en cuyo caso
+se deberá confeccionar el programa complementario
+correspondiente.
+- El tratamiento de las complicaciones del recién
 nacido ocasionadas por prematurez (menor de 37
 semanas), malformaciones o patologías previas al
 nacimiento.
-. La atención médica y hospitalización del recién
-nacido, desde el segundo gemelo en adelante en
-caso de partos múltiples.
+- La atención médica y hospitalización en partos
+múltiples, por tratarse de embarazos con
+ponderación de alto riesgo obstétrico y perinatal.
 En estos casos se podrá efectuar un Programa Complementario que será visado por el Fondo, que en su parte superior señale "Programa Complementario al anterior Nº.... de fecha......". El profesional deberá fundamentar siempre en el Programa Complementario las razones que lo motivan, en el espacio destinado para ello. Para los casos que el Fondo Nacional de Salud estime pertinente, se solicitará al prestador el envío, en forma reservada, de los antecedentes clínicos.
 Si no se dispone del Nº del Programa original, de todas formas se deberá consignar en el recuadro destinado al informe fundado, que se trata de un Programa Complementario.
 b) El PAD Trasplante renal no incluye el estudio de histocompatibilidad, procuramiento de órganos ni el tratamiento inmunosupresor. Las dos últimas son de cargo del beneficiario.
@@ -2182,6 +2189,12 @@ f) Las prestaciones 25-01-031 y 25-01-032, accesos vasculares simples y complejo
 Las prestaciones 17-03-003 y 17-03-006, definidas como trazadoras de la prestación 25-01-032, deberán otorgarse en forma conjunta, ya que para su realización, además de la fístula arteriovenosa, se requiere efectuar una reparación de vasos arteriales o venosos, con o sin injerto. En caso de requerirse la instalación de prótesis vasculares, la prestación 25-01-032 no incluye el valor de la prótesis.
 g) La prestaciones códigos 25-01-033 Queratectomía Fotorrefractiva o Queratomileusis Fotorrefractiva (Lasik o PRK), 25-01-035 Menisectomía y 25-01-036 Litotripsia extracorpórea, corresponden a tratamientos unilaterales, por lo que en caso de efectuarse en forma bilateral en un mismo acto quirúrgico, se extenderá un programa médico complementario, con solo los honorarios médicos al 50% y el derecho de pabellón al 50%, de la prestación realizada (trazadora del PAD).
 h) El valor del PAD 25-01-033 Queratectomía Fotorrefractiva o Queratomileusis Fotorrefractiva (Lasik o PRK), incluye la prestación 12-02-047 Queratectomíalaminar, por lo que no corresponde cobro adicional si ésta se realizara. De la misma forma, no corresponde cobrar la prestación 21-04-030 Sinovectomía quirúrgica de rodilla, en conjunto con el PAD 25-01-035 Menisectomía, ya que éste la incluye.
+i) P.A.D. Fertilización Asistida de Baja Complejidad.
+Las prestaciones P.A.D. códigos 25-02-009 Tratamiento de Baja Complejidad en Hombre y 25-02-010 Tratamiento de Baja Complejidad en Mujer, incluyen la totalidad de las prestaciones requeridas para el tratamiento de infertilidad con inseminación artificial desde la pareja.
+Estas prestaciones serán otorgadas a beneficiarios que tengan entre 25 a 37 años de edad e incluyen las consultas de especialidad, exámenes de laboratorio e imagenología propios de este tratamiento, procedimiento de criopreservación, capacitación espermática, inseminación artificial y los fármacos e insumos requeridos para realizar el tratamiento señalado.
+Los PAD códigos 25-02-009 Tratamiento Baja Complejidad en Hombres y 25-02-010 Tratamiento Baja Complejidad en Mujeres, excluyen el tratamiento de inseminación artificial con espermios de donantes.
+El PAD código 25-02-010 no cubre las complicaciones que se puedan presentar en la ejecución de este tratamiento, entre ellas, el síndrome de hiperestimulación ovárica leve, moderado o severo y/o infecciones pelvianas.
+La frecuencia máxima para el tratamiento de baja complejidad, en el año calendario, es de 3 prestaciones para hombre y tres prestaciones para mujer.
 28. PAGO ASOCIADO ATENCIÓN EMERGENCIA (P.A.E.).
 28.1 Definiciones:
 a) "Atención Médica de Emergencia o Urgencia": Es toda prestación o conjunto de prestaciones que sean otorgadas, en atención cerrada o ambulatoria, a una persona que se encuentra en condición de salud o cuadro clínico de emergencia o urgencia hasta que se encuentre estabilizada.
@@ -2205,23 +2218,12 @@ g) "Secuela funcional grave": Es la pérdida definitiva de la función del órga
 h) Tratándose de atenciones otorgadas por médico en un servicio de urgencia de establecimiento privado, en la que el profesional establece que la condición de salud o cuadro clínico del beneficiario no constituye riesgo vital y/o secuela funcional grave para la persona, se entenderá que el pago de la respectiva atención no corresponde al marco establecido por la Ley N° 18.469, modificada por la Ley N° 19.650, por lo que su cobro se realizará a través del código 01-01-001 consulta médica.
 En los casos de atención médica de emergencia o urgencia consideradas tales de conformidad con lo establecido en el artículo 3º del D.S. Nº 369 de 1985, el Fondo Nacional de Salud pagará directamente al prestador público o privado el valor de las prestaciones que haya otorgado a sus beneficiarios -, hasta que se encuentren estabilizados,- de acuerdo a los mecanismos dispuestos en los Libros I y II del DFL Nº1 de 2005, del Ministerio de Salud. De este modo, la atención de emergencia o urgencia se considerará otorgada en modalidad de libre elección o en modalidad institucional, según se trate de establecimiento privado o público, respectivamente, y según el tipo de convenio que mantenga vigente el prestador con FONASA o con los Servicios de Salud.
 28.2 Prestaciones de Emergencia o Urgencia.
-El Grupo 28 del Arancel, Pago Asociado Atención de Emergencia (P.A.E.), considera los códigos siguientes:
-Las prestaciones del grupo P.A.E., tienen las características y condiciones siguientes:
-. Disponen de un valor único, y de acuerdo a lo señalado en los artículos
-7º y 10º del Arancel, no tienen derecho a recargo horario, ni son
-afectadas por el grupo de inscripción del prestador.
-. Corresponden al pago de las atenciones otorgadas, desde el día y hora en
-que se certificó la condición de emergencia riesgo vital y/o riesgo de
-secuela funcional grave, hasta el día y hora en que se logró la
-estabilización del paciente.
-. El precio de cada P.A.E., considera un conjunto de prestaciones
-estandarizadas, cuyo costo ponderado, permite otorgar la atención
-inmediata e impostergable al enfermo en condición de riesgo vital, hasta
-lograr su estabilización, de modo que aun cursando alguna patología no
-resuelta o parcialmente solucionada, está en condiciones de ser
-trasladado, dentro del establecimiento, a otro centro asistencial o a su
-domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
-Las prestaciones P.A.E. incluyen:
+Las prestaciones asociadas a la emergencia o urgencia por riesgo vital y/o riesgo de secuela funcional grave para la persona, permiten otorgar la atención inmediata e impostergable al enfermo hasta lograr su estabilización de modo que, aun cursando alguna patología no resuelta o parcialmente solucionada, está en condiciones de ser trasladado, dentro del establecimiento, a otro centro asistencial o a su domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
+Del análisis y revisión de costos, bajo la metodología de promedios ponderados y promedios simples de cada código existente, ha demostrado que en contexto de valores pecuniarios, la resolución médica no se asocia exclusivamente a niveles de complejidad resolutiva, sino más bien a un concepto estadístico de Clase cercano a los rangos más frecuentes de costo efectivo por las atenciones de salud otorgadas, debido a lo cual se reclasifican las prestaciones P.A.E., en los códigos siguientes:
+Estas prestaciones tienen las características y condiciones siguientes:
+. Disponen de un valor único, y de acuerdo a lo señalado en los artículos 7º y 10º del Arancel, no tienen derecho a recargo horario, ni son afectadas por el grupo de inscripción del prestador.
+. Corresponden al pago de las atenciones otorgadas, desde el día y hora en que se certificó la condición de emergencia riesgo vital y/o riesgo de secuela funcional grave, hasta el día y hora en que se logró la estabilización del paciente.
+. Las prestaciones P.A.E. incluyen en su valor:
 - La primera atención de médico en servicio de urgencia.
 - Día cama de hospitalización y las diferencias informadas.
 - Exámenes de laboratorio.
@@ -2231,13 +2233,8 @@ Las prestaciones P.A.E. incluyen:
 - Derecho de pabellón y las diferencias informadas.
 - Atención de médicos, enfermeras u otros profesionales de salud.
 - Insumos y medicamentos.
-- Atención de especialistas y todo aquel servicio de salud que requiera
-el paciente hasta lograr su estabilización, ya sea en el servicio de
-urgencia o en otra sala de hospitalización.
-. El código de la prestación P.A.E., que corresponda al tipo de complejidad
-y precio asociado a las atenciones otorgadas, será incluido por el centro
-asistencial privado, en un programa médico, a fin de que se emita por
-parte del Fondo, la orden de atención y el préstamo médico respectivo.
+- Atención de especialistas, y todo aquel servicio de salud que requiera el paciente hasta lograr su estabilización, ya sea en el servicio de urgencia o en otra sala de hospitalización.
+- Los códigos P.A.E., que correspondan a los precios asociados a las atenciones otorgadas, serán incluidos por el centro asistencial privado, en un programa médico, que será presentado ante el Fondo Nacional de Salud, para la emisión de la orden de atención de salud y el otorgamiento del préstamo médico respectivo.
 28.3 Coordinación con Servicio de Salud y Traslado.
 Se avisará inmediatamente, por el medio más expedito, al Servicio de Salud correspondiente, o a quien hubiese delegado la función, los casos de pacientes con certificación de urgencia y los enfermos con certificación de estabilización otorgados por el médico tratante, ya sea en la unidad de emergencia o en la de hospitalización a que hubiera sido ingresado, indicando la fecha y hora en que ello ha ocurrido, para coordinar el traslado dentro del establecimiento o a otro centro asistencial o a su domicilio, sin poner en riesgo su vida o la evolución de su enfermedad.
 Para efectos del traslado, se considerarán las siguientes alternativas:
