@@ -1,0 +1,2 @@
+Artículo único: Delégase, a partir del 5 de febrero de 2014, en don Ignacio Garay Pérez, abogado, funcionario a contrata asimilado a grado 4º EUS del Estamento Profesional de la Subsecretaría de Economía y Empresas de Menor Tamaño, la facultad de emitir los certificados a que alude la ley 20.659, y su reglamento, mediante firma electrónica.
+En caso de ausencia o impedimento de don Ignacio Garay Pérez, ejercerán dichas funciones el Jefe de la División Jurídica y el Jefe de la División de Empresas de Menor Tamaño, en ese orden.
