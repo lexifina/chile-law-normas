@@ -1,0 +1,1 @@
+1º.- Establécese que el cargo de Secretario Regional Ministerial de Desarrollo Social de la Región de Tarapacá, en caso de ausencia o impedimento del titular, será subrogado por doña Ana María Tiemann, Secretaria Regional Ministerial de Tarapacá, del Ministerio Secretaría General de Gobierno, grado 6 de la EUS, Planta Directiva, a contar del 2 de diciembre de 2013.
