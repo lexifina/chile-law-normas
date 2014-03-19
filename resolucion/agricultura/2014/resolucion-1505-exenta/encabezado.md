@@ -1,0 +1,11 @@
+MODIFICA RESOLUCIONES N°s 2.151, Y 2.152, DE 2013, EN RELACIÓN A REFORZAR LAS MEDIDAS FITOSANITARIAS EN LOS VIVEROS Y PLANTAS MADRES DE KIWI Y OTROS ASPECTOS QUE INDICA, PARA COMBATIR LA DISPERSIÓN DE LA PLAGA PV. ACTINIDIAE (PSA)
+Núm. 1.505 exenta.- Santiago, 5 de marzo de 2014.- Vistos: Lo dispuesto en la ley Nº 18.755 Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, y las resoluciones Nº 3.080, de 2003, Nº 2.151, de 2013, y Nº 2.152, de 2013, todas del Servicio Agrícola y Ganadero.
+Considerando:
+1. Que el Servicio Agrícola y Ganadero es la autoridad encargada de velar por el patrimonio fitosanitario del país.
+2. Que el Servicio Agrícola y Ganadero está facultado para determinar las medidas que se deben adoptar para prevenir, controlar, combatir y erradicar las plagas declaradas bajo control obligatorio.
+3. Que se ha establecido por resolución de este Servicio el control obligatorio de la plaga Pseudomonas syringae pv. actinidiae (Psa), en las especies de kiwi (Actinidae spp.), estableciéndose medidas de cumplimiento obligatorio en áreas declaradas como reglamentadas y medidas para combatir su dispersión fuera de las áreas reglamentadas.
+4. Que en el marco de estas acciones se ha determinado que al disminuir el tiempo entre el diagnóstico negativo de las plantas madres y la extracción del material de propagación para su uso en el vivero, decrecen las probabilidades de contaminación externa y de la dispersión de la bacteria.
+5. Que las técnicas de diagnóstico vigentes permiten identificar Psa en las plantas madres de kiwi en el período otoñal, por lo tanto es posible incluir esta época de muestreo para disponer de material vegetal sano en las injertaciones de invierno.
+6. Que un muestreo de partidas de plantas previo a la venta o a su transferencia aumenta las garantías de que éstas no se contaminaron durante el proceso de producción.
+7. Que es necesario reforzar las medidas fitosanitarias en los lugares destinados para viveros y establecer medidas fitosanitarias y de resguardo en los laboratorios u otros establecimientos que desarrollen trabajos de investigación con Psa, a objeto de mantener la plaga en condiciones de confinamiento y evitar su dispersión.
+Resuelvo:
