@@ -1,0 +1,1 @@
+Delégase en los Secretarios Regionales Ministeriales de Gobierno, la facultad de excluir los bienes muebles utilizables que no requieran para sus necesidades, solicitando a la Secretaría Regional Ministerial de Bienes Nacionales respectiva la autorización para la baja con enajenación de estos bienes.
