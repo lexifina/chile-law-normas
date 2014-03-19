@@ -1,0 +1,2 @@
+Artículo primero: Modifícase el cuadro de períodos de descanso contenido en el inciso final del artículo tercero de la resolución exenta Nº 1.449, de 2009 , modificada por las resoluciones exentas Nº 1.897, de 2010; Nº 2.534, de 2011, y Nº 1.308, de 2012, todas de este Servicio, que estableció medidas de manejo sanitario por área, hoy agrupaciones de concesiones, en el sentido de sustituir el primer período de descanso de la agrupación de concesiones Nº 25 B por el siguiente:
+.
