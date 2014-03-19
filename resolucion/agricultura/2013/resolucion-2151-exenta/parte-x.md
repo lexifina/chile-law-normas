@@ -188,7 +188,15 @@ de dispersión de Psa. Asimismo, deberán
 informar al SAG, anualmente, antes del 30 de
 septiembre y en la forma que el Servicio
 determine, el nombre y ubicación del proveedor
-de servicio de polinización.
+de servicio de polinización. Además, los
+productores de kiwi deberán registrar en su
+cuaderno de campo los datos del prestador del
+servicio de polinización utilizado: nombre,
+RUT, fecha de ingreso y salida de las colmenas
+del huerto y mantener disponible la guía de
+despacho u otro documento en el que señale la
+procedencia de las colmenas para el control
+del SAG.
 7.2 Medidas fitosanitarias adicionales para huertos de kiwi (Actinidia spp.) positivos a Psa.
 a. En el cuartel de kiwi con diagnóstico positivo a
 Psa, elimínense las plantas o partes de éstas,
@@ -268,83 +276,199 @@ depositen los bins limpios y desinfectados.
 e. Las labores anteriormente señaladas, deben
 quedar registradas en el cuaderno de registros
 de labores de Psa, cada vez que se realicen.
-7.4 Medidas específicas para los viveros y plantas madres de kiwi (Actinidia spp.).
-a. Los viveristas de plantas de kiwi (Actinidia
-spp.) deben adoptar las medidas de resguardo y
-profilaxis que el Servicio determine, tendientes
-a evitar la presencia o infestación con la
-plaga. Tales medidas, el viverista deberá
-indicarlas en el Plan Operacional del vivero.
-b. Todos los viveristas que propaguen la especie
-kiwi, deben iniciar la producción con material
-vegetal extraído de plantas madres muestreadas
-oficialmente y encontradas negativas a Psa, ya
-sea en viveros para autoabastecimiento o para
-propósitos comerciales.
-c. El material vegetal inicial utilizado para
-propagar plantas en viveros de kiwi, debe
-proceder de alguno de los orígenes siguientes:
-i. Plantas madres de huertos nacionales que se
-encuentren con diagnóstico oficial negativo
-a Psa.
-ii. Plantas procedentes del programa de
-cuarentena de post-entrada convencional en
-el que se haya verificado oficialmente la
-ausencia de Psa.
-iii. Plantas procedentes del Programa de
-Depósito Particular de plantas in vitro, en
-el que se haya verificado oficialmente la
-ausencia de la bacteria.
-iv. Plantas de otro vivero, previamente
-declaradas en los plazos establecidos y
-muestreadas oficialmente y encontradas
-negativas a Psa.
-d. Los huertos que hayan sido encontrados positivos
-a Psa no podrán ser declarados para muestreo de
-plantas madres.
-e. El viverista debe declarar anualmente el número
-de plantas madres a muestrear antes del 30 de
-septiembre, en la oficina SAG correspondiente a
-su jurisdicción.
-f. El muestreo de plantas madres de kiwi se debe
-realizar en primavera, desde el 1 de septiembre
-hasta el 30 de noviembre. Se podrá considerar
-una época de muestreo diferente, si las técnicas
-de diagnóstico vigentes y las estructuras
-vegetales disponibles, permiten lograr un
-diagnóstico confiable, y previa autorización de
-la declaración de muestreo, señalada
-precedentemente.
-g. Todos los viveristas que propaguen la especie
-kiwi (Actinidia spp.) deben declarar en la
-oficina SAG sectorial correspondiente, una
-estimación de producción de plantas por especie,
-variedad y uso al cual se destinarán, antes del
-1 de junio de cada año.
-h. La detección de la Psa en partidas de plantas de
-viveros y/o depósitos de plantas, será causal de
-destrucción de toda la partida de plantas.
-i. La detección por parte del SAG de plantas de
-kiwi en viveros y/o depósitos, sin respaldo de
-la trazabilidad o procedencia de material
-vegetal inicial utilizado, será causal de
-destrucción de dichas plantas.
-j. El muestreo y análisis de las plantas madres
-será efectuado por terceros autorizados por el
-SAG, sin perjuicio que el Servicio pueda
-realizar estas actividades cuando se requiera.
-k. Todos los costos asociados al muestreo de
-plantas madres serán de cargo del viverista
+7.4 Medidas específicas para los viveros y plantas madres de kiwi (Actinidia spp.) de áreas reglamentadas:
+7.4.1 Sobre la producción de plantas en viveros:
+a. Los viveristas que multipliquen kiwi deberán
+iniciar la producción con material vegetal
+extraído desde plantas madres diagnosticadas
+oficialmente como negativas a Psa, sean viveros
+para fines comerciales o de autoabastecimiento.
+Los requisitos de las plantas madres se
+señalan en el numeral 7.4.2.
+b. No se podrán establecer viveros al interior
+de huertos que estén positivos a Psa.
+c. En los viveros se deberán implementar medidas
+preventivas tendientes a minimizar la
+probabilidad de infección con la plaga,
+similares a las establecidas en los huertos,
+tales como:
+i. Realizar un programa de monitoreo o
+inspección visual de síntomas o signos en
+las plantas producidas, con una frecuencia
+mínima de 15 días durante el crecimiento
+activo y de receso.
+ii. Informar al SAG sobre la presencia de
+síntomas sospechosos a Psa, para la gestión
+del diagnóstico oficial que deberá realizarse
+en un laboratorio autorizado.
+iii. Incorporar un sistema de pediluvio activo
+para el ingreso, salida y tránsito de las
+personas, en el área donde se realizan las
+labores de injertación o estén las plantas.
+Los desinfectantes a utilizar podrán ser
+los mismos indicados para los huertos del
+área reglamentada.
+iv. Disponer de desinfectantes para el uso del
+personal y sitios definidos para la higiene
+de las personas.
+v. Implementar y mantener un sistema de
+sanitización o limpieza de ruedas, para la
+maquinaria y medios de transporte, en la
+zona de carga y descarga de plantas.
+vi. Ejecutar un plan de desinfección de
+herramientas de corte.
+vii. Disponer y aplicar un programa preventivo
+de aplicaciones con productos fitosanitarios,
+así como de protectores de heridas en las
+plantas, en base a cobre u otros productos
+autorizados.
+viii. Disponer ejecutar un programa de eliminación
+de restos vegetales dentro del mismo vivero.
+ix. Disponer de señalética que restrinja el
+acceso de personas no autorizadas.
+d. La forma de implementación de las medidas antes
+indicadas deberá documentarse en el Plan
+Operacional del Vivero, el que deberá renovarse
+anualmente antes del último día hábil de junio.
+e. Se deberá llevar registro de las fechas de
+ejecución de las labores en un cuaderno de campo,
+el que, junto al Plan Operacional, deberá estar
+disponible en las fiscalizaciones del SAG.
+f. Los viveristas que comercialicen la especie
+kiwi deben presentar anualmente, en la oficina
+SAG sectorial correspondiente, una declaración
+de existencia de plantas frutales al expendio,
+antes del 1 de diciembre o en los plazos
+establecidos por la División Semillas.
+g. Antes de la época de venta o transferencia de
+las plantas, los viveristas deberán contratar los
+servicios de muestreo y diagnóstico oficial en
+laboratorios autorizados para acreditar que las
+plantas producidas se encuentran negativas a Psa.
+h. El muestreo de las plantas en el vivero se
+deberá realizar por partida de plantas,
+entendiéndose como tal el grupo de plantas de
+una misma variedad, injertadas o plantadas en
+una época similar y sometida al mismo manejo
+en relación a su grado de confinamiento.
+i. Considerando que las plantas madres son
+analizadas para Psa, el muestreo de plantas en
+un vivero de propagación tradicional se regirá
+con una tabla de muestreo referencial indicada
+en el cuadro inferior, donde cada muestra estará
+compuesta de material vegetal de al menos 5
+plantas asintomáticas (submuestras) cuando en la
+inspección no se hayan detectado síntomas. De
+existir sintomatología sospechosa a Psa, tal
+material debe incluirse en el muestreo y de no
+existir material suficiente, se deberá completar
+el número de muestras con material asintomático.
+.
+j. La detección de la Psa en partidas de plantas
+de viveros y/o depósitos de plantas será causal
+de destrucción de la partida afectada y del
+resto de la existencia, si es que no se pueden
+excluir de la probabilidad de contaminación
+con Psa.
+k. Los viveros que resultaren con partidas de
+plantas positivas a Psa se mantendrán como
+viveros positivos mientras permanezcan en el
+mismo predio y no se hayan eliminado las
+fuentes de inóculo de Psa y se incluirán
+como cuarteles que generan o modifican áreas
+reglamentadas.
+l. Los propietarios o tenedores de los viveros
+positivos deberán informar al SAG la lista
+de sus clientes con el objetivo de evaluar
+el riesgo de dispersión involucrado.
+m. Los propietarios o tenedores de depósitos
+de plantas de kiwi deberán adquirir las
+plantas en viveros autorizados. La
+detección, por parte del SAG, de plantas
+de kiwi en viveros y/o depósitos, sin
+respaldo de la trazabilidad o procedencia
+de material vegetal inicial utilizado, será
+causal de eliminación de tales plantas.
+n. Los viveristas deberán mantener los registros
+y la documentación que acredite la adquisición,
+la venta o traspaso de material vegetal a
+otros viveristas.
+7.4.2 Sobre las plantas madres de kiwi:
+a. Podrán considerarse como plantas madres de
+kiwi las plantas que se encuentran ubicadas
+fuera de áreas reglamentadas, que cuentan
+con diagnóstico vigente negativo Psa y
+provienen de los siguientes sistemas:
+i. Plantas de Cuarentena de Posentrada.
+ii. Plantas de Cuarentena In Vitro.
+iii. Plantas juveniles de vivero.
+iv. Plantas de huertos nacionales.
+v. Plantas procedentes de otro sistema,
+previa evaluación de los casos por
+parte del SAG.
+b. Excepcionalmente, el SAG podrá evaluar la
+inclusión de plantas ubicadas dentro de las
+áreas reglamentadas, si es que provienen de
+los sistemas señalados en el literal
+precedente, subnumerales i y ii.
+c. Para demostrar la condición de plantas
+madres negativas a Psa, éstas se deberán
+muestrear anualmente, de acuerdo al
+procedimiento oficial y previo a la extracción
+de material vegetal: en otoño, si el período
+de extracción de material vegetal es en
+invierno, o en primavera, cuando la fecha de
+extracción de material se realice en verano o
+se desee incluir variedades que no fueron
+incluidas en el muestreo de otoño.
+d. Una época de muestreo diferente podrá ser
+considerada si las técnicas de diagnóstico
+vigentes y las estructuras vegetales
+disponibles permiten lograr un diagnóstico
+confiable, y previa autorización de la
+declaración de muestreo.
+e. Para optar al muestreo oficial, el
+viverista deberá presentar en la oficina
+SAG correspondiente a su jurisdicción una
+declaración para muestreo de plantas madres
+en el formulario establecido para este
+efecto, indicando el nombre, la ubicación y
+la cantidad de plantas por cada variedad
+que se desea multiplicar y las fechas probables
+de extracción de material vegetal. A efectos
+de organizar el proceso de muestreo y
+diagnóstico, considérese el calendario de
+actividades indicado en la tabla siguiente:
+Tabla: Plazo para declarar plantas madres de
+kiwi y período de muestreo para detección
+de Psa, según fecha de extracción de
+material vegetal.
+f. El muestreo y diagnóstico oficial de las plantas
+madres deberá ser efectuado por terceros
+autorizados por el SAG, sin perjuicio que el
+Servicio pueda realizar estas actividades cuando
+sea necesario. Los costos asociados al muestreo
+de plantas madres serán de cargo del viverista
 interesado.
-l. La vigencia del análisis de plantas madres será
-de un año desde el momento de la notificación de
-su diagnóstico negativo a Psa.
-m. Los viveristas deberán mantener a disposición
-del Servicio la documentación que acredite el
-cumplimiento de los requisitos del control
-obligatorio, así como la correspondiente a la
-venta o traspaso de material vegetal a otros
-viveristas.
+g. En el muestreo de plantas madres se deberá
+colectar material vegetal, ramillas con hojas
+o madera, según corresponda a la época y por
+cada variedad declarada. Cada muestra debe
+estar constituida de tres submuestras de
+diferentes plantas. Se debe utilizar en
+referencia la siguiente tabla de muestreo:
+h. La vigencia del análisis de plantas madres
+será de aproximadamente un año, contado desde
+el momento de la notificación del diagnóstico
+negativo a Psa hasta la fecha que inicia la
+época de muestreo en el año siguiente.
+i. La detección de Psa en plantas madres
+ubicadas en los huertos, dará origen al
+establecimiento o modificación de áreas
+reglamentadas y se deberán implementar las
+medidas dispuestas para huertos positivos,
+descritas en el numeral 7.2 de esta
+resolución.
 7.5 Medidas específicas para los procesos de polinización de huertos de kiwi.
 7.5.1: Prestadores de servicios de
 polinización con abejas:
@@ -456,5 +580,20 @@ del proceso de extracción de polen
 deberán ser eliminados mediante
 enterramiento, quema o enviado a
 rellenos sanitarios autorizados.
+7.6 Medidas para laboratorios u otros
+establecimientos que requieran utilizar
+la Psa con fines de investigación".
+a. Los establecimientos deberán solicitar
+en el SAG una autorización para obtener,
+almacenar, multiplicar o manipular
+aislados de Psa o muestras vegetales
+infectadas con ésta. Tal autorización
+deberá entregarse caso a caso, mediante
+resolución exenta de la División de
+Protección Agrícola y Forestal del SAG,
+previa evaluación y verificación de las
+condiciones de bioseguridad que ofrezcan
+los recintos, de manera que se minimice
+la posibilidad de dispersión.
 8. El incumplimiento de las medidas que se disponen, será sancionado de acuerdo a lo indicado en el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola, y según lo dispuesto en la ley Nº 18.755.
 9. Derógase la resolución Nº 5.655, de 2011, que declara control obligatorio para la plaga "cancro bacteriano del kiwi" causada por Pseudomonas syringae pv. actinidiae.
