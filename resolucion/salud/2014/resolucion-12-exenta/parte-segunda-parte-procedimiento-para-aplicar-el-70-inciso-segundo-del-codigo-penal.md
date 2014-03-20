@@ -1,0 +1,6 @@
+SEGUNDA PARTE: PROCEDIMIENTO PARA APLICAR EL ARTÍCULO 70 INCISO SEGUNDO DEL CÓDIGO PENAL
+En la tramitación de las solicitudes de aplicación del artículo 70 inciso segundo del Código Penal para el pago de multas de las sentencias dictadas en sumarios sanitarios, se observarán las siguientes reglas:
+1. La Unidad de Asesoría Jurídica resolverá acerca de la necesidad de decretar diligencias para la debida resolución de la solicitud dentro del plazo de dos días hábiles, disponiéndolas desde luego, en el mismo plazo de estimarlo procedente.
+2. Los informes que se soliciten a cualquier dependencia, así como cualquier otra diligencia probatoria, deberán ser evacuados dentro del plazo de diez días hábiles, contado desde la recepción del memorando que así lo requiere. En dicho documento deberá señalarse expresamente el plazo para efectuar el trámite, con indicación de que si no se evacuare dentro de dicho plazo, se resolverá la solicitud sin dicho informe o medida probatoria.
+3. Vencido el plazo para evacuar las medidas probatorias decretadas, practicadas o no éstas, la Asesoría Jurídica deberá proponer el proyecto de resolución a la jefatura superior del Servicio, dentro del plazo de diez días hábiles.
+4. La tramitación total de la solicitud no podrá exceder de treinta días hábiles.
