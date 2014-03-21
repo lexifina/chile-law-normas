@@ -1,0 +1,1 @@
+Mediante resolución exenta Nº 1.156, de 10 de marzo de 2014, del Servicio Nacional de Capacitación y Empleo, se aprueba nuevo texto del "Manual de Procedimientos para Organismos Técnicos Intermedios para Capacitación OTIC".
