@@ -1,0 +1,1 @@
+Artículo primero: Autorízase al vehículo asignado al Sr. Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, marca Mazda 6, 2.0 Aut, año 2014, Nº de motor PE20266593, color gris grafito, para que en el cumplimiento de sus funciones pueda circular los sábados en la tarde, domingos y festivos.
