@@ -1,0 +1,1 @@
+Artículo segundo: Exceptúase al vehículo asignado al Sr. Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, marca Mazda 6, 2.0 Aut, año 2014, Nº de motor PE20266593, color gris grafito, del uso del disco distintivo obligatorio para los vehículos de propiedad fiscal.
