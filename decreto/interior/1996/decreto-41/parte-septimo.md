@@ -1,0 +1,1 @@
+Artículo séptimo: Las falsas alarmas reiteradas generadas por una misma empresa podrán ser consideradas por la Autoridad Fiscalizadora respectiva como antecedente suficiente para decidir la aplicación de lo previsto en el artículo 17º del decreto supremo Nº 93, de 1985, del Ministerio de Defensa Nacional.
