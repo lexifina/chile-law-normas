@@ -1,0 +1,4 @@
+ORDENA ESTUDIOS PARA LA MODIFICACIÓN DEL PLAN REGULADOR COMUNAL, Y POSTERGA PERMISOS QUE INDICA
+Tomé, 5 de marzo de 2014.- Esta Ilustre Municipalidad decretó hoy lo siguiente:
+Núm. 1.799.- Vistos estos antecedentes: El acuerdo Nº 341 de sesión extraordinaria Nº 17 del Concejo Municipal de fecha 28 de enero de 2014, donde se aprueba por unanimidad el inicio de los estudios de modificación del Plan Regulador Comunal de Tomé; el Informe Técnico Municipal de fecha 3 de febrero de 2014 y su correspondiente plano Nº 1 de fecha enero 2014; el Ord. Nº 568, de fecha 3 de marzo de 2014, del Ministerio de Vivienda y Urbanismo, que informa favorable la postergación de permisos. Las facultades que me otorga la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, cuyo texto refundido, coordinado, sistematizado y actualizado fue fijado mediante el DFL Nº 1-19.704, año 2002.
+Decreto:
