@@ -1,0 +1,4 @@
+LEY NÚM. 20.739
+PRORROGA COTIZACIÓN EXTRAORDINARIA, PARA EL SEGURO SOCIAL CONTRA RIESGOS DE ACCIDENTES DEL TRABAJO Y ENFERMEDADES PROFESIONALES Y MODIFICA LEY Nº 19.578
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley,
+Proyecto de ley:
