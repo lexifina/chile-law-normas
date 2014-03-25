@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQA-558, para la localidad de La Escondida, II Región, por renuncia de su titular, sociedad Comunicaciones Radiales Cordillera S.A., RUT Nº 96.592.050-1, de conformidad con lo dispuesto en el artículo 23º de la ley.
