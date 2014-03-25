@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQK-89, para la comuna de Bulnes, VIII Región, por renuncia de su titular, sociedad Centro Cultural y de Comunicaciones Israel, RUT Nº 74.784.400-3, de conformidad con lo dispuesto en el artículo 23º de la ley.
