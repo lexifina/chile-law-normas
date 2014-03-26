@@ -1,0 +1,1 @@
+Artículo tercero: En conformidad a lo dispuesto en el artículo quincuagésimo séptimo de la ley Nº19.882, la presente renovación de nombramiento se extenderá por un plazo de tres años contados desde la fecha señalada anteriormente, sin perjuicio de la facultad de renovarlo, por una vez más, en los términos previstos en el precepto citado.
