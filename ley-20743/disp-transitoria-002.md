@@ -1,0 +1,1 @@
+Artículo segundo.- El primer reajuste del monto del aporte familiar permanente se efectuará el 1 de marzo de 2015, según la variación que experimente el Índice de Precios al Consumidor determinado por el Instituto Nacional de Estadísticas entre los meses de abril y diciembre de 2014.
