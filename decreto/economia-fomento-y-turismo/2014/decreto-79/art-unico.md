@@ -1,0 +1,1 @@
+Artículo único: Deróguese el decreto supremo Nº 153, de 2013, del Ministerio de Economía, Fomento y Turismo , que Aprueba Reglamento sobre sobre Manifestación Expresa de la Aceptación del Consumidor en Contratos de Adhesión de Productos y Servicios Financieros.
