@@ -1,0 +1,1 @@
+Artículo primero: Renuévese el nombramiento de don Mateo Fernando Budinich Diez, RUT 6.522.204-3 en el cargo de Director Ejecutivo de la Comisión Nacional de Investigación Científica y Tecnológica (Conicyt), en calidad de directivo grado 3 EUR, del 1º nivel jerárquico de alta dirección pública, a contar del día 1 de marzo de 2014, y por un período de tres años.
