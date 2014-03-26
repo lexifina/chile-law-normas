@@ -1,0 +1,3 @@
+1. Sustitúyese la letra d) del numeral 2.- del Resuelvo de la resolución exenta Nº 462, de 23 de febrero de 2007, de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana , por la siguiente:
+"d) Buses de transporte público rural e interurbano que utilicen Av. Libertador Bernardo O'Higgins (Alameda) y, buses de transporte público rural que usen calle San Diego, siempre y cuando dichas vías se encuentren incorporadas en los respectivos certificados de inscripción en el Registro Nacional de Servicios de Transporte de Pasajeros, como parte de sus trazados".
+2. La presente resolución entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial.
