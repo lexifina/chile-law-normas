@@ -1,6 +1,6 @@
 # Decreto 923 de 1981, Ministerio de Justicia: DELEGA FUNCIONES, ATRIBUCIONES Y FIRMAS EN LOS SECRETARIOS REGIONALES MINISTERIALES DE JUSTICIA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=203843&idVersion=1993-08-17>
-- Date: 1993-08-17 (LeyChile (BCN), versión «Intermedio» vigente desde el 17 de agosto de 1993 (1993-08-17))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=203843&idVersion=2014-03-26>
+- Date: 2014-03-26 (LeyChile (BCN), versión «Última Versión» vigente desde el 26 de marzo de 2014 (2014-03-26))
 - Text layer: html
 - Units: 7
