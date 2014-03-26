@@ -1,0 +1,1 @@
+Artículo segundo: Por razones impostergables de buen servicio, don Mateo Fernando Budinich Diez deberá continuar sus funciones en la fecha indicada sin esperar la total tramitación del presente decreto.
