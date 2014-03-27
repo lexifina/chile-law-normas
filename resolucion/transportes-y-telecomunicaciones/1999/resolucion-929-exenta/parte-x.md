@@ -1,1 +1,0 @@
-Apruébase el Reglamento de Uso de Frentes de Atraque propuesto por la Empresa Portuaria Iquique cuyo texto, se adjunta a la presente resolución, para los efectos que se disponga su publicación en el Diario Oficial.
