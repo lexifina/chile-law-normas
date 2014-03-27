@@ -1,0 +1,3 @@
+Artículo único.- Modifícase el decreto exento Nº 42, de 18 de febrero de 1983 , modificado por decreto exento Nº 2.193, de 4 de septiembre de 2012, ambos de Educación, que autorizó el funcionamiento al Centro de Formación Técnica Alexander von Humboldt, organizado por la Sociedad Centro de Formación Técnica Los Lagos Limitada, por cambio de nombre de la institución, quedando como a continuación se indica:
+Nombre de la institución: Centro de Formación Técnica Los Lagos Organizador: Sociedad Centro de Formación Técnica Los Lagos Limitada o Centro de Formación Técnica Alexander von Humboldt Ltda.
+Representante legal: Presidente de Directorio.
