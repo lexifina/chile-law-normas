@@ -1,0 +1,1 @@
+Desígnase, entre los días 3 y 7 de febrero de 2014, ambos inclusive, como Ministro Secretario General de Gobierno Subrogante, a don Andrés Chadwick Piñera, actual Ministro del Interior y Seguridad Pública, quien por razones de buen servicio asumirá sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
