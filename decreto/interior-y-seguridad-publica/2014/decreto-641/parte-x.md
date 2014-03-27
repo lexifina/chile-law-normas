@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada a su cargo de Subsecretario de Desarrollo Regional y Administrativo, Grado C de la EUR, por don Miguel Flores Vargas (RUT Nº 8.929.175-5).
