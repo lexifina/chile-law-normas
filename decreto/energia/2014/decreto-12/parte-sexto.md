@@ -1,0 +1,1 @@
+Sexto: De acuerdo a lo indicado en el considerando 12 del presente decreto, la concesionaria deberá adoptar especiales medidas de precaución por cuanto el vértice 2 del área solicitada en concesión, se encuentra a 1.180 mts. del Límite Político Internacional.
