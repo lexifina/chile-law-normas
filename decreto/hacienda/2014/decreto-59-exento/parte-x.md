@@ -1,0 +1,1 @@
+Modifícase el decreto exento Nº 389, del Ministerio de Hacienda , en el sentido que la feria "Expo Hospital 2014" se llevará a efecto desde el día 23 al 25 de julio de 2014, y no desde el día 24 al 26 de julio de 2014, como se menciona en el decreto referido.
