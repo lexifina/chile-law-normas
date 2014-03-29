@@ -1,0 +1,1 @@
+Artículo primero: Declárase a las comunas de La Ligua, Cabildo y Petorca de la provincia del mismo nombre de la Región de Valparaíso, a contar de esta fecha, como afectadas por la catástrofe derivada de la prolongada sequía que han asolado a dichas zonas.
