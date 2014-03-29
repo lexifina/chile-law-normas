@@ -1,2 +1,0 @@
-Tómese razón, comuníquese y publíquese.- RICARDO LAGOS ESCOBAR, Presidente de la República.- Mario Fernández Baeza, Ministro de Defensa Nacional.- María Soledad Alvear Valenzuela, Ministra de Relaciones Exteriores.- Alvaro García Hurtado, Ministro Secretario General de la Presidencia.- Alejandra Krauss Valle, Ministra de Planificación y Cooperación.- Mariana Aylwin Oyarzún, Ministra de Educación.- Carlos Cruz Lorenzen, Ministro de Transportes y Telecomunicaciones.
-Lo que se transcribe para su conocimiento.- Nelson Hadad Heresy, Subsecretario de Aviación.
