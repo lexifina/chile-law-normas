@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria, presentada por don Emil Jorge Namur Yunis, RUT Nº 15.383.881-K, al cargo de Secretario Regional Ministerial de Minería de la Región Metropolitana, en el que fue designado mediante decreto supremo (A) Nº 53, de fecha 31 de octubre de 2012, del Ministerio de Minería .
