@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia no voluntaria, presentada por don Ariel Pliscoff Castillo, RUT Nº15.373.293-0, al cargo de Secretario Regional Ministerial de Minería de la I Región de Tarapacá, en el que fue designado mediante decreto supremo (A) Nº24, de fecha 9 de mayo de 2013 , del Ministerio de Minería.
