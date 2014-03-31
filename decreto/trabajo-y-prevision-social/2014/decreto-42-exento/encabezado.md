@@ -1,0 +1,4 @@
+DEROGA DECRETO Nº 28 EXENTO, DE 2014, Y ESTABLECE ORDEN DE SUBROGACIÓN EN EL CARGO DE SUBSECRETARIO DE PREVISIÓN SOCIAL
+Núm. 42 exento.- Santiago, 13 de marzo de 2014.- Vistos: Lo dispuesto en el DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; lo señalado en el DFL 1/19.653, de 2001, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 1, de 2008, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; el DS Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; el decreto exento Nº 28, de 2014, y el DS Nº 5, de 2014, ambos del Ministerio del Trabajo y Previsión Social.
+Teniendo presente: Que por razones de buen servicio es necesario establecer un nuevo orden de subrogación en el cargo de Subsecretario de Previsión Social.
+Decreto:
