@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia no voluntaria, presentada por don Omar Muñoz Sierra, RUT Nº10.126.031-3, al cargo de Secretario Regional Ministerial de Minería de la XI Región de Aysén del General Carlos Ibáñez, en el que fue designado mediante decreto supremo (A) Nº17, de fecha 5 de marzo de 2013, del Ministerio de Minería .
