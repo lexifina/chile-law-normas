@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria, presentada por don Francisco Orrego Bauzá, RUT Nº 7.472.934-7, al cargo de Subsecretario de Minería, en el que fue designado mediante decreto supremo (A) Nº 51, de fecha 9 de octubre de 2012, del Ministerio de Minería .
