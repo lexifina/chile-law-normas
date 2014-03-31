@@ -1,0 +1,1 @@
+Artículo segundo: Declárase que el funcionario se encuentra sujeto a sumario administrativo, el que resolvió aplicar la medida disciplinaria de censura, mediante resolución exenta Nº 571, de 28 de febrero de 2014, la que se notificó al sancionado el día 28 de febrero de 2014.
