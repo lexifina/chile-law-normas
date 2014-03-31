@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria, presentada por doña Marcela Kehr Schuster, RUT Nº 13.315.410-8, al cargo de Secretaria Regional Ministerial de Minería de la XIV Región de Los Ríos, en el que fue designada mediante decreto supremo (A) Nº 64, de fecha 26 de abril de 2010, del Ministerio de Minería .
