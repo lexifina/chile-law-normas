@@ -1,4 +1,0 @@
-DEROGA DECRETO N°64 EXENTO, DE 2013, Y ESTABLECE ORDEN DE SUBROGACIÓN EN EL CARGO DE SUBSECRETARIO DE PREVISIÓN SOCIAL
-Núm. 28 exento.- Santiago, 17 de enero de 2014.- Vistos: Lo dispuesto en el DFL Nº29, de 2004, que fija el texto refundido, coordinado y sistematizado, de la Ley Nº18.834, sobre Estatuto Administrativo; lo señalado en el DFL 1/19.653 de 2001, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº1, de 2008, del Ministerio del Trabajo y Previsión Social, Subsecretaría de Previsión Social; el DS Nº19, de 2001 del Ministerio Secretaría General de la Presidencia; el decreto exento Nº64, de 2013 y el DS Nº5, de 2010, ambos del Ministerio del Trabajo y Previsión Social.
-Teniendo presente: Que por razones de buen servicio es necesario establecer un nuevo orden de subrogación en el cargo de Subsecretario de Previsión Social.
-Decreto:
