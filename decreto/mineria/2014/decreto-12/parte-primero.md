@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia no voluntaria, presentada por don Tomás Alberto Ochoa Capelli, RUT Nº13.191.085-1, al cargo de Secretario Regional Ministerial de Minería de la V Región de Valparaíso, en el que fue designado mediante decreto supremo (A) Nº38, de fecha 24 de agosto de 2012, del Ministerio de Minería .
