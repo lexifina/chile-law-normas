@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia no voluntaria presentada por don Luis Hernán Ulloa Bellemans, RUT Nº 15.175.799-5, al cargo de Secretario Regional Ministerial de Minería de la VIII Región del Biobío, en el que fue designado mediante decreto supremo (A) Nº 56, de fecha 23 de abril de 2010, del Ministerio de Minería .
