@@ -1,0 +1,2 @@
+1.- A partir del 1 de abril de 2014, los taxis básicos y ejecutivos que cuenten con motor eléctrico puro y que se encuentren inscritos en el Registro Regional de Servicios de Transportes de Pasajeros de la Región Metropolitana, deberán estar pintados de color blanco, con puertas y cubierta de motor (capó) de color verde.
+2.- Ofíciese al Programa Nacional de Fiscalización de la Subsecretaría de Transportes y a Carabineros de Chile, a fin de darle cabal cumplimiento al presente acto administrativo.
