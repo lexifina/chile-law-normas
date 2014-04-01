@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que perfecciona el rol fiscalizador del concejo; fortalece la transparencia y probidad en las municipalidades; crea cargos y modifica normas sobre personal y finanzas municipales, contenido en el Boletín Nº 8210-06
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control preventivo de constitucionalidad respecto de los artículos 1º, 9º y 11, permanentes, y primero y tercero transitorios del proyecto y que por sentencia de 11 de marzo de 2014, en los autos Rol Nº 2623-14-CPR,
+Se declara:
+1º. Que las disposiciones contenidas en los numerales 1), 2), 3), 4), 5), 6), 7), 8), 9), 10), 11), 12), 13), 14), 15), 16), 17), 18), 19), 20), 22), 23) y 24) del artículo 1º y en los artículos 9º, 10 -en la parte que modifica el inciso segundo del artículo 38 de la ley Nº 19.418, sobre Juntas de Vecinos y demás Organizaciones Comunitarias- y 11 permanentes, así como en los artículos primero y tercero transitorios del proyecto de ley remitido, son propias de ley orgánica constitucional, y constitucionales.
+2º. Que este Tribunal Constitucional no emite pronunciamiento, en examen preventivo de constitucionalidad, respecto de la disposición contenida en el numeral 21) del artículo 1º del proyecto de ley remitido, por no ser propia de ley orgánica constitucional.
+Santiago, 11 de marzo de 2014.- Marta de la Fuente Olguín, Secretaria.
