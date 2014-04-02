@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Marco para la Implementación de Sistemas de Control Integrado y de Cooperación para la Facilitación del Tránsito en los Pasos de Frontera Habilitados, entre la República de Chile y la República del Perú, suscrito en Santiago, República de Chile, el 19 de enero de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
