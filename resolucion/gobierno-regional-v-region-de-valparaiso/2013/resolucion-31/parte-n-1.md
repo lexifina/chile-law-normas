@@ -1,0 +1,1 @@
+1º. Téngase por aprobado el Plan Regulador Metropolitano de Valparaíso, con su Memoria Explicativa, Ordenanza y Plano, conformado por la Hoja 1 y Hoja 2, a escala 1:50.000, identificado como PREMVAL de Zonificación, Vialidad y Áreas Restringidas al Desarrollo Urbano.
