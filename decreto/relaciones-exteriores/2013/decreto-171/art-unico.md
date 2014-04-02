@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Suplementario sobre Inversiones del Tratado de Libre Comercio entre el Gobierno de la República de Chile y el Gobierno de la República Popular China, suscrito en Vladivostok, Federación Rusa, el 9 de septiembre de 2012; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
