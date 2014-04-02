@@ -1,0 +1,1 @@
+Artículo Nº2 transitorio: Se considerará, excepcionalmente, en el primer año de aplicación de este Reglamento un informe de desempeño que evaluará desde el 1 de septiembre del año que entra en vigencia al 28 de febrero del año siguiente, debiendo emitirse por única vez un informe adicional de desempeño que contemple estos meses.
