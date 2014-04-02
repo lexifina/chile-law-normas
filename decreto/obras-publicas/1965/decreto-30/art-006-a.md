@@ -1,1 +1,0 @@
-Artículo 6-A: El Satélite Borde Costero Norte, se encuentra encerrado entre los límites comunales, la Ruta F-220 (Nogales-Puchuncaví) y el mar; está constituido por la totalidad del territorio de las comunas de Puchuncaví, excluida la localidad de Ventana; Zapallar; Papudo y La Ligua.
