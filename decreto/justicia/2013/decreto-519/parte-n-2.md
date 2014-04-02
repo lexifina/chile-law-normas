@@ -1,0 +1,1 @@
+2.- Déjase sin efecto el decreto supremo Nº 963, de 2001, del Ministerio de Justicia , que Aprueba Reglamento Especial de Calificaciones para el Personal de la Secretaría y Administración General del Ministerio de Justicia, a contar de la entrada en vigencia del presente acto administrativo.
