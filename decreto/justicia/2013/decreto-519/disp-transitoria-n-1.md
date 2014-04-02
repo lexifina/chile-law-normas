@@ -1,0 +1,1 @@
+Artículo Nº1 transitorio: El presente decreto que Aprueba el Reglamento Especial de Calificaciones para los/as Funcionarios/as de la Secretaría y Administración General del Ministerio de Justicia, entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
