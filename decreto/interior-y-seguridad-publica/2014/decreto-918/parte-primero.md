@@ -1,0 +1,1 @@
+Artículo primero: Señálase a las Regiones de Arica y Parinacota y de Tarapacá, como afectadas por la catástrofe derivada del sismo con características de terremoto ocurrido en dichas Regiones en el día de 1 de abril del presente.
