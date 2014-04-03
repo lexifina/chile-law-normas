@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 3 de noviembre de 2013, por el período legal de tres (3) años, la designación de don Luis Eduardo Cornejo Bustamante, RUT Nº 8.175.603-1, como representante de la Sociedad Chilena de Arqueología ante el Consejo de Monumentos Nacionales.
