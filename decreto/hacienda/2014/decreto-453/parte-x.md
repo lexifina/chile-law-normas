@@ -1,0 +1,3 @@
+Nómbrase, a contar de la fecha del presente decreto, a don Michel Jorratt de Luis, RUT Nº 10.632.183-3, en el cargo de Director Nacional del Servicio de Impuestos Internos, transitoria y provisoriamente, en tanto no se resuelva el proceso de selección correspondiente destinado a proveer dicho cargo con un titular.
+Por razones impostergables de buen servicio, Michel Jorratt de Luis deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que irroga el presente decreto a la Partida 08, Capítulo 03, Programa 01, Subtítulo 21 "Gastos en Personal", del Presupuesto del Servicio de Impuestos Internos.
