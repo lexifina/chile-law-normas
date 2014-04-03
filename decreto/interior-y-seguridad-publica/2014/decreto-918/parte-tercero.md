@@ -1,0 +1,1 @@
+Artículo tercero: Excepciónase al Ministerio de Obras Públicas del trámite de propuesta o subasta pública o privada, para la contratación de estudios y obras que se relacionen con la finalidad señalada en los considerandos del presente decreto. Lo dispuesto en el presente artículo regirá únicamente en las regiones señaladas en el antecedente como afectadas por la catástrofe.
