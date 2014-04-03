@@ -1,0 +1,1 @@
+Nómbrase, a contar del 8 de marzo de 2014, como Subsecretario del Interior a don Mahmud Segundo Aleuy Peña y Lillo (RUT: 8.773.305-K), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
