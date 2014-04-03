@@ -1,0 +1,4 @@
+Artículo primero: Modifícase el artículo 4º de la resolución administrativa exenta Nº 408, de 2010 , en el sentido de reemplazarlo por el siguiente:
+"Artículo 4º.- Delégase en los Secretarios Regionales Ministeriales de Economía, Fomento y Turismo, a excepción del de la Región Metropolitana, la facultad de suscribir, bajo la fórmula "Por orden del Subsecretario", los siguientes actos administrativos:
+a) La visación referida en el artículo 5º de la ley 19.896, respecto de los decretos o resoluciones que aprueben contratación de personas naturales a honorarios en los órganos y servicios públicos incluidos en la Ley de Presupuestos;
+b) Las resoluciones que asignen viviendas fiscales destinadas al Ministerio de Economía, Fomento y Turismo a los funcionarios de la respectiva Secretaría Regional o de los servicios dependientes o que se relacionen con el Gobierno a través de esta Secretaría de Estado.".
