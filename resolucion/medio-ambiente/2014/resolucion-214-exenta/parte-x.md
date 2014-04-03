@@ -1,0 +1,1 @@
+Prorrógase, por 180 días corridos los plazos establecidos en los artículos 31 , numerales 4, 5, 6 y 7; 34 , 35 y 40 del decreto supremo Nº 113, de 29 de noviembre de 2012, del Ministerio Secretaría General de la Presidencia , que aprueba el Reglamento de la Ley Nº 20.590, que Establece un Programa de Intervención en Zonas con Presencia de Polimetales en la comuna de Arica.
