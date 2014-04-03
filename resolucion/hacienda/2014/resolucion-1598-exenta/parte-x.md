@@ -1,0 +1,1 @@
+Prorrógase el plazo de entrada en funcionamiento para el día 1 de mayo de 2014 de la aplicación del sistema computacional establecido en la resolución Nº 14.239/2013 , para el cálculo del almacenaje fiscal en las Declaraciones de Ingreso en el sistema Sicoweb, como asimismo la aplicación automática en el sistema informático GCP-F09 WEB.
