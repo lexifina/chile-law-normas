@@ -1,0 +1,1 @@
+Aceptar a contar del día 11 de marzo de 2014, la renuncia voluntaria que don Augusto Iglesias Palau, cédula nacional de identidad 7.003.777-7, grado "C" E.U.S., formula a su cargo de Subsecretario de Previsión Social.
