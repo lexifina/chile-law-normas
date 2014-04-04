@@ -1,5 +1,0 @@
-1.- Desígnanse como representantes del Ministro de Economía, Fomento y Reconstrucción en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas a los siguientes profesionales:
-a) Don José Tomás Morel Lara, Jefe de División de Política Comercial e Industrial, domiciliado para estos efectos en Avenida Libertador Bernardo O'Higgins Nº 1449, torre II, piso 12, en calidad de titular;
-b) Don Jorge Gerardo Soto Solar, profesional de la Subsecretaría de Economía, Fomento y Reconstrucción, domiciliado para estos efectos en Avenida Libertador Bernardo O'Higgins Nº 1449, torre II, piso 12, en calidad de subrogante.
-2.- Déjanse sin efecto las resoluciones exentas Nºs 79, de 6 de agosto de 1992; 45, de 11 de abril de 1996, y 83, de 28 de octubre de 2003, todas del Ministerio de Economía, Fomento y Reconstrucción.
-3.- Impútese el gasto de la publicación de la presente resolución ministerial exenta a la Partida 07, Capítulo 01, Programa 01, Subtítulo 22, Ítem 07 y Asignación 001 del presupuesto de la Subsecretaría de Economía, Fomento y Reconstrucción del año 2009.
