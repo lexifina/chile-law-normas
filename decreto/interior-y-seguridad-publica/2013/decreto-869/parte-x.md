@@ -1,0 +1,3 @@
+1. Nómbrase en calidad de suplente, a contar del 14 de agosto de 2013 y hasta el 29 de agosto de 2013, al cargo de Gobernador Provincial de Concepción, grado 3º EUR, del Escalafón del Servicio de Gobierno Interior, a don Luis Hernán Ulloa Bellemans (RUT 15.175.799-5), actual Secretario Regional Ministerial de Minería de la Región del Biobío.
+2. La persona antes mencionada debió, por razones impostergables de buen servicio, asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3. Impútese el gasto correspondiente al ítem 21.03.005 del Presupuesto del Servicio de Gobierno Interior.
