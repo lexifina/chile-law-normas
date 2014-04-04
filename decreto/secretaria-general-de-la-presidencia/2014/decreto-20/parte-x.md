@@ -1,0 +1,1 @@
+Desígnase, a contar del día 11 de marzo de 2014, a doña Patricia Silva Meléndez, cédula nacional de identidad Nº 8.944.520-5, en el cargo de Subsecretaria General de la Presidencia, quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
