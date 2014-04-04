@@ -1,0 +1,3 @@
+Artículo primero: Desígnanse como representantes del Ministro de Economía, Fomento y Turismo en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas a los siguientes profesionales:
+a) Don Jorge David Grunberg Pilowsky, Asesor del Gabinete del Ministro, domiciliado para estos efectos en Avenida Libertador Bernardo O'Higgins Nº 1449, torre II, piso 12, en calidad de titular;
+b) Don Jorge Gerardo Soto Solar, profesional de la Subsecretaría de Economía, Fomento y Reconstrucción, domiciliado para estos efectos en Avenida Libertador Bernardo O'Higgins Nº 1449, torre II, piso 12, en calidad de subrogante.
