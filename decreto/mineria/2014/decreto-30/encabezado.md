@@ -1,0 +1,3 @@
+DESIGNA EN EL CARGO DE SUBSECRETARIO DE MINERÍA, AL SEÑOR IGNACIO MORENO FERNÁNDEZ
+Núm. 30 (A).- Santiago, 11 de marzo de 2014.- Visto: Lo dispuesto en el artículo 7º del DFL Nº29, de 16 de junio de 2004, que fija el texto refundido, coordinado y sistematizado de la Ley Nº18.834, sobre Estatuto Administrativo; en el artículo 32, Nº7 de la Constitución Política de la República; en la ley Nº20.713 de Presupuestos para el Sector Público, correspondiente al año 2014; en la resolución Nº 1.600, de fecha 30 de octubre de 2008, de la Contraloría General de la República, y en uso de las facultades que me confiere la ley,
+Decreto:
