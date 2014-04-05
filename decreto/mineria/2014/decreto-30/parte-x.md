@@ -1,0 +1,1 @@
+1º Desígnase, a contar del día 11 de marzo de 2014, al señor Ignacio Moreno Fernández, cédula nacional de identidad Nº8.369.910-8, en el cargo de Subsecretario del Ministerio de Minería, quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
