@@ -1,0 +1,1 @@
+Segundo. Ámbito de aplicación. El presente programa aplica a la gestión de episodios críticos de contaminación ambiental contemplada en el decreto supremo Nº 66, de 3 de junio de 2009, del Ministerio Secretaría General de la Presidencia, que revisa, reformula y actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana;
