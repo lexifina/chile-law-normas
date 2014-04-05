@@ -1,0 +1,1 @@
+Artículo único: Revócase el reconocimiento como Laboratorio Nacional de Referencia en el ámbito de la Metrología Química a la Fundación Chile, otorgado mediante decreto supremo Nº 84, de 6 de marzo de 2007 .
