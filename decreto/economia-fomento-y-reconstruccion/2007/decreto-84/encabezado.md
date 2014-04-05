@@ -1,7 +1,0 @@
-NOMBRA LABORATORIO NACIONAL DE REFERENCIA EN EL AMBITO DE LA METROLOGIA QUIMICA
-Núm. 84.- Santiago, 6 de marzo de 2007.- Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República de Chile; en la Ley de Pesos y Medidas, de fecha 29 de enero de 1848; en el decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda, y en la resolución Nº 55, de 1992, de la Contraloría General de la República, y los documentos que se acompañan.
-Considerando:
-Que el reconocimiento y designación de un Laboratorio Nacional de Referencia, en el ámbito de las determinaciones químico analíticas es de gran importancia para asegurar la trazabilidad y comparabilidad de las mediciones realizadas por laboratorios de ensayo y, a través de éstos, asegurar el debido reconocimiento internacional de los productos de exportación.
-Que el Centro de Metrología Química de la Fundación Chile ha desarrollado capacidades en el ámbito de la metrología química y éstas han sido reconocidas conforme al proceso de acreditación bajo la NCh-ISO 17025.
-Que el laboratorio cuenta con un Sistema de Calidad y de Aseguramiento Metrológico que fue evaluado por pares, bajo los acuerdos del Consejo Internacional de Pesos y Medidas (CIPM) - Acuerdos de Reconocimiento Mutuo (MRA),
-Decreto:
