@@ -1,0 +1,1 @@
+Modifíquese la resolución exenta Nº 6.367, de 2011 , individualizada en la letra g) de los Vistos, en el sentido de fijar como fecha de implementación de la portabilidad de los Servicios Complementarios el día 13 de octubre de 2014.
