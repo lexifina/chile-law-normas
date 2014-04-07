@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia presentada por don Fernando Rafael Coloma Correa, RUT Nº 6.598.134-3, al cargo de Superintendente de Valores y Seguros, grado 1 de la Escala de Fiscalizadores de dicho organismo.
