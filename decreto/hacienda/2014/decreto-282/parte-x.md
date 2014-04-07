@@ -1,0 +1,2 @@
+1.- Desígnase a don Rodrigo Valdés Pulido, RUT Nº 8.267.804-2, como miembro del Comité Financiero contemplado en el artículo 13 de la ley Nº 20.128, del Ministerio de Hacienda, en reemplazo de don Klaus Schmidt-Hebbel Dunker, a contar de la fecha de este decreto y hasta el 12 de agosto de 2014.
+2.- Por razones de buen servicio, el Sr. Valdés asumirá sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
