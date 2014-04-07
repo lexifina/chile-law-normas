@@ -1,0 +1,2 @@
+1.- Desígnase a don Arturo Cifuentes Ovalle, RUT Nº 6.570.089-1, como Presidente del Comité Financiero contemplado en el artículo 13 de la ley Nº 20.128 , del Ministerio de Hacienda, a contar de la fecha de este decreto y hasta que complete su período como miembro del referido Comité.
+2.- Por razones de buen servicio, el Sr. Cifuentes asumirá sus funciones en la fecha señalada sin esperar la total tramitación del presente decreto.
