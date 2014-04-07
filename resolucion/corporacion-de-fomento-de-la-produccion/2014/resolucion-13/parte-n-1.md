@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.784, de 25 de julio de 2013, que "Delega Facultad en el Comité Ejecutivo de Créditos de CORFO y modifica Acuerdo de Consejo Nº 2.042, de 1999, modificado por Acuerdos de Consejo Nº 2.450, de 2007, y Nº 2.617, de 2010".
