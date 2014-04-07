@@ -38,6 +38,33 @@ FRUTALES:
 Especie Fitopatógenos a Certificar
 Actinidia spp. Pseudomonas syringae pv.
 (Kiwi) actinidiae
+Una vez aprobada la
+inspección en el Punto
+de Ingreso quedará
+sometida a Cuarentena
+Posentrada para Material
+Vegetal como Cultivo de
+Tejido In Vitro en una
+Estación Cuarentenaria 2
+(estructura de
+confinamiento), en
+condiciones ex vitro. De
+ser necesario, puede
+ingresar previamente a
+una Estación Cuarentenaria
+3 (laboratorio)para su
+aclimatización.
+La duración del período
+de cuarentena dependerá
+del tiempo necesario para
+que el material vegetal
+alcance el desarrollo
+vegetativo adecuado y
+necesario para realizar
+las pruebas de diagnóstico
+de laboratorio para la
+detección de Pseudomonas
+syringae pv. actinidiae.
 Ananas spp. Sin Declaración Adicional
 (Piña)
 Carica spp. Sin Declaración Adicional
@@ -83,11 +110,13 @@ Prunus armeniaca Apricot chlorotic leaf roll
 (Damasco) phytoplasma
 Peach X disease phytoplasma
 Peach yellows phytoplasma
+ELIMINADA
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus avium Cherry leaf roll virus (CLRV)
 (Cerezo dulce) Cherry necrotic rusty mottle
 disease
+ELIMINADA
 Peach X disease phytoplasma
 Plum pox virus (PPV)
 Tomato bushy stunt virus
@@ -96,7 +125,8 @@ Prunus cerasifera Cherry leaf roll virus (CLRV)
 (Ciruelo Myrobalan) Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus cerasus Cherry leaf roll virus (CLRV)
-(Cerezo ácido - Guindo) Peach X disease phytoplasma
+(Cerezo ácido - Guindo) ELIMINADA
+Peach X disease phytoplasma
 Plum pox virus (PPV)
 Prunus dulcis Peach X disease phytoplasma
 (Almendro) Peach yellows phytoplasma
@@ -104,7 +134,7 @@ Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus domestica Apricot chlorotic leaf roll
 phytoplasma
-Prunus domestica sub sp.
+Prunus domestica sub sp. ELIMINADA
 Insititia
 (Ciruelo europeo) Plum pox virus (PPV)
 Xylella fastidiosa
@@ -113,11 +143,13 @@ Prunus mahaleb Peach X disease phytoplasma
 Prunus persica Peach X disease phytoplasma
 Prunus persica var Peach yellows phytoplasma
 nucipersica
-(Duraznero - Nectarino) Plum pox virus (PPV)
+(Duraznero - Nectarino) ELIMINADA
+Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus salicina Apricot chlorotic leaf roll
 (Ciruelo japonés) phytoplasma
 Peach X disease phytoplasma
+ELIMINADA
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus serotina Cherry leaf roll virus (CLRV)
@@ -128,11 +160,13 @@ Prunus armeniaca X P. Apricot chlorotic leaf roll
 domestica (Plumcot) phytoplasma
 Peach X disease phytoplasma
 Peach yellows phytoplasma
+ELIMINADA
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus avium X P. Cherry leaf roll virus (CLRV)
 canescens X P. tomentosa Cherry necrotic rusty mottle
 disase
+ELIMINADA
 Peach X disease phytoplasma
 Plum pox virus (PPV)
 Tomato bushy stunt virus
@@ -140,6 +174,7 @@ Tomato bushy stunt virus
 Prunus avium X P. Cherry leaf roll virus (CLRV)
 canescens X P. kurilensis Cherry necrotic rusty mottle
 disase
+ELIMINADA
 Peach X disease phytoplasma
 Plum pox virus (PPV)
 Tomato bushy stunt virus
@@ -147,29 +182,34 @@ Tomato bushy stunt virus
 Prunus besseyi X P.
 salicina Apricot chlorotic leaf roll
 phytoplasma
+ELIMINADA
 Plum pox virus (PPV)
 Peach X disease phytoplasma
 Xylella fastidiosa
 Prunus cerasus X P. Cherry leaf roll virus (CLRV)
-kursar Peach X disease phytoplasma
+kursar ELIMINADA
+Peach X disease phytoplasma
 Plum pox virus (PPV)
 Prunus cerasifera X P. Cherry leaf roll virus (CLRV)
 munsoniana Plum pox virus (PPV)
 (Híbrido Maridon) Xylella fastidiosa
 Prunus cerasifera X P. Cherry leaf roll virus (CLRV)
-dulcis X P. persica Peach X disease phytoplasma
+dulcis X P. persica ELIMINADA
+Peach X disease phytoplasma
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus dulcis X P.
-persica Peach X disease phytoplasma
+persica ELIMINADA
+Peach X disease phytoplasma
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
 Prunus mahaleb X P. Peach X diasease phytoplasma
 serrulata Plum pox virus (PPV)
 Prunus persica X P. Cherry leaf roll virus (CLRV)
-cerasifera Peach X disease phytoplasma
+cerasifera ELIMINADA
+Peach X disease phytoplasma
 Peach yellows phytoplasma
 Plum pox virus (PPV)
 Xylella fastidiosa
@@ -237,12 +277,14 @@ Juglans major,
 Juglans nigra.
 Prunus cerasus X
 Prunus Cherry leaf roll virus (CLRV)
-canescens Plum pox virus (PPV)
+canescens ELIMINADA
+Plum pox virus (PPV)
 Peach X disease phytoplasma
 Prunus persica
 X Prunus Peach X disease phytoplasma
 davidiana Plum pox virus (PPV)
 (Nemaguard) Peach yellows phytoplasma
+ELIMINADA
 Xylella fastidiosa
 Prunus pumila X P. Apricot chlorotic leaf roll
 armeniaca X phythoplasma
