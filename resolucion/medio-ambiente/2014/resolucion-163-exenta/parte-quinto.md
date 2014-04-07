@@ -1,0 +1,1 @@
+Quinto. Prórroga de plazo. Dado lo señalado en el número 2) del resuelvo segundo de esta resolución, se prorroga el plazo de 30 días hábiles señalado en la resolución exenta Nº 36, de 28 de enero de 2014 , de esta Superintendencia, extendiéndose hasta el 30 de abril de 2014.

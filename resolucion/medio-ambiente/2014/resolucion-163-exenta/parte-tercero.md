@@ -1,0 +1,1 @@
+Tercero. Incumplimiento. El incumplimiento de la presente instrucción configurará la infracción de la letra e) del artículo 35 de la Ley Orgánica de la Superintendencia del Medio Ambiente, facultándola para ejercer su potestad sancionadora de conformidad a la dicha ley.
