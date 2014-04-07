@@ -1,0 +1,1 @@
+Primero. Destinatarios. Se aplicará la presente instrucción a los titulares actuales y futuros de las fuentes emisoras sujetas al cumplimiento del decreto supremo Nº 13, de 18 de enero de 2011, del Ministerio del Medio Ambiente.
