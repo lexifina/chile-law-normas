@@ -1,0 +1,1 @@
+Acéptase, a contar del 12 de marzo de 2014, la renuncia no voluntaria presentada por don Roberto Pinedo Banderas, RUT Nº 10.161.240-6, al cargo de Director de la Dirección de Compras y Contratación Pública.
