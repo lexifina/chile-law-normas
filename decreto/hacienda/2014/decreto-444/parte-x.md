@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia presentada por don Carlos Williamson Benaprés, RUT Nº 6.065.778-5, al cargo de Director Nacional de la Dirección Nacional del Servicio Civil, grado 1º C, de la Escala Única de Sueldos.
