@@ -3,7 +3,7 @@ La Municipalidad podrá autorizar determinadas construcciones en las áreas verd
 1º: Se trate de edificaciones con destinos complementarios al área verde o destinadas a equipamiento,
 2º: El área destinada a estos usos no sea superior al 5% del total del área verde o parque, y
 3º: Se ejecuten o garanticen las obras paisajísticas que establezca la respectiva Municipalidad, incluyendo la mantención de las mismas.
-El porcentaje antes indicado se calculará respecto de la superficie del área verde o parque ocupada por las construcciones, según el coeficiente de ocupación de suelo de las edificaciones, tanto existentes como proyectadas, sumada a la superficie ocupada por las circulaciones vehiculares y estacionamientos sobre el terreno.
+Se deberá incluir en el porcentaje recién indicado todas las edificaciones proyectadas y existentes, las vías vehiculares internas necesarias para estos usos, con excepción de la definida en el instrumento de planificación territorial, si la hubiere, y las superficies destinadas a estacionamientos sobre el terreno y cualquier otro porcentaje admitido previamente por el instrumento de planificación territorial.
 En las áreas verdes o parques que correspondan a bienes nacionales de uso público y que no se hubieren materializado como tales, la Municipalidad podrá autorizar construcciones de hasta un 10% del total del área verde o parque, siempre que:
 a) Se trate de las edificaciones señaladas en el numeral 1º del inciso segundo de este artículo, y
 b) Simultáneamente se materialice una parte del área verde no menor a 10 veces la superficie ocupada por la edificación, conforme a las condiciones de mantención y las especificaciones que para la nueva área verde determine el Municipio.
