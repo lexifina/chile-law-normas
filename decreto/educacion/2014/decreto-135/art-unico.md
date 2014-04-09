@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico, al Teatro Parque Cousiño (Ex Humoresque), ubicado en calle San Ignacio Nº 1249, de la comuna y provincia de Santiago, Región Metropolitana.
+El área protegida tiene una superficie aproximada de 551,05 m2, como se grafica en el polígono con las letras A-B-C-D-E-F-G-H-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
