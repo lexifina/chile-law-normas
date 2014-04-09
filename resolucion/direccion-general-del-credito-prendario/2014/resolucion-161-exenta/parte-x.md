@@ -1,0 +1,6 @@
+1. Modifícase lo dispuesto en la resolución exenta Nº 114, de fecha 11 de marzo de 2014 , en lo que respecta al período de vigencia del nuevo avalúo por gramo de oro, conforme a lo siguiente:
+. Dice: hasta el viernes 11 de abril de 2014.
+. Debe decir: hasta el lunes 21 de abril de 2014.
+.
+4. Tengase presente, que será responsabilidad de los administradores/as la difusión de lo resuelto en los numerales precedentes entre el personal a su cargo, como así también será responsabilidad del Subdepartamento de Informática realizar los ajustes que correspondan al programa OCP, para la adecuada aplicación de las instrucciones impartidas, debiendo considerar fundamentalmente que el alza en cuestión es una medida transitoria que será aplicada durante el período estipulado en el resuelvo que precede. Por consiguiente, al término de dicho período, los valores del recuadro más arriba inserto, deberán volver a los contenidos en la resolución Nº 596, del 12 de septiembre de 2012.
+5. Publíquese en el Diario Oficial en conformidad a lo dispuesto en el artículo 48 letra a) de la ley 19.880 sobre procedimientos administrativos, siendo responsabilidad del Departamento Administrativo el dar cumplimiento a esta obligación.
