@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al "Cementerio de Forrahue", ubicado en la comuna y provincia de Osorno, Región de Los Lagos.
+El área protegida del polígono A del monumento histórico tiene una superficie aproximada total de 4.743,78 m2, en tanto que el polígono B del monumento histórico tiene una superficie aproximada total de 1.164,94 m2 como se grafica en el plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
