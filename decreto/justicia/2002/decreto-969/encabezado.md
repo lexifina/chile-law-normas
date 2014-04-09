@@ -1,4 +1,0 @@
-CREA ESTABLECIMIENTO PENITENCIARIO EN COMUNA DE SANTIAGO CON DENOMINACION DE "CENTRO DE REINSERCION SOCIAL SANTIAGO PONIENTE"
-Santiago, 23 de octubre de 2002.- Hoy se decretó lo que sigue:
-Núm. 969.- Vistos: Lo dispuesto en el artículo 32 Nº 8 de la Constitución Política de la República, lo prescrito en el artículo 86 del Código Penal; lo establecido en el decreto ley Nº 2.859, de 1979, del Ministerio de Justicia, que fijó la "Ley Orgánica de Gendarmería de Chile"; lo consignado por el artículo 12 del decreto supremo Nº 518, de 1998, que aprobó el nuevo "Reglamento de Establecimientos Penitenciarios"; lo prescrito en el decreto ley Nº 3.346, de 1980, del Ministerio de Justicia; las normas de la resolución Nº 520, de 1996, de la Contraloría General de la República, y lo informado por el Sr. Director Nacional de Gendarmería,
-D e c r e t o:
