@@ -1,0 +1,2 @@
+1º.- Derógase, el decreto supremo Nº 969, de 2002, del Ministerio de Justicia , que creó en la comuna de Santiago, provincia de Santiago, Región Metropolitana, un establecimiento penitenciario denominado "Centro de Reinserción Social Santiago Poniente".
+2º.- Suprímase, el establecimiento penitenciario denominado "Centro de Reinserción Social Santiago Poniente", ubicado en la comuna de Santiago, provincia de Santiago, Región Metropolitana.
