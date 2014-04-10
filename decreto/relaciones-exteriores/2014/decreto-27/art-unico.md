@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la Organización para la Prohibición de las Armas Químicas (OPAQ) sobre los Privilegios e Inmunidades de la OPAQ, suscrito en La Haya, Países Bajos, el 30 de octubre de 2007; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
