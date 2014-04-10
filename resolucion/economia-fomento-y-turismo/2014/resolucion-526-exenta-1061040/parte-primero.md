@@ -1,0 +1,1 @@
+Artículo primero: Modifícase, a contar de esta fecha, el artículo 4º de la resolución administrativa exenta Nº 408, de 2010 , modificada por la resolución administrativa exenta Nº 170, de 2014, ambas de esta Subsecretaría, en el sentido de eliminar la expresión "a excepción del de la Región Metropolitana,".
