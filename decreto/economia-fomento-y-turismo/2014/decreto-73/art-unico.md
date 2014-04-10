@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 12 de marzo de 2014, la renuncia no voluntaria presentada al cargo de Director Nacional del Instituto Nacional de Estadísticas, grado 2 EUS, de la Planta de Directivos de dicho Servicio, formulada por don Juan Eduardo Coeymans Avaria, cédula nacional de identidad Nº 4.871.720-9.
