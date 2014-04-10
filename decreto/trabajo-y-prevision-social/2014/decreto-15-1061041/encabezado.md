@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE LA DIRECTORA DEL TRABAJO, DOÑA MARÍA CECILIA SÁNCHEZ TORO
+Núm. 15.- Santiago, 11 de marzo de 2014.- Visto: Lo dispuesto en el DFL Nº 2, de 1967, del Ministerio del Trabajo y Previsión Social; en el artículo 3º del DL Nº 1.608 de 1976; en los artículos 7º letra c) y 16º del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el artículo 1º de la ley Nº 19.240; decreto Nº 63 de fecha 31 de marzo de 2010, del Ministerio del Trabajo y Previsión Social , que designa a doña María Cecilia Sánchez Toro, como Directora del Trabajo; y la renuncia que se adjunta.
+Decreto:
