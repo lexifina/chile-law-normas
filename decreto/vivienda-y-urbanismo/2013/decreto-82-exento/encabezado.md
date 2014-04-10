@@ -1,8 +1,0 @@
-DEROGA DECRETO Nº 35 EXENTO, DE 2013, Y FIJA ORDEN DE SUBROGACIÓN DEL CARGO DE SUBSECRETARIO DE VIVIENDA Y URBANISMO
-Santiago, 31 de mayo de 2013.- Hoy se decretó lo que sigue:
-Núm. 82 exento.- Visto: Lo dispuesto en la ley Nº 16.391, que crea el Ministerio de la Vivienda y Urbanismo; el decreto ley Nº 1.305, de 1975, del Ministerio de la Vivienda y Urbanismo, que reestructura y regionaliza el Ministerio de la Vivienda y Urbanismo; la ley Nº 19.179, que modifica planta nacional de cargos del Ministerio de Vivienda y Urbanismo y Servicios Dependientes; lo dispuesto en los artículos 79 y siguientes del DFL Nº 29, de Hacienda, de 2004, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el Nº 22 del Párrafo I del artículo 1º del decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; decreto exento (V. y U.) Nº 35, de 2013; el DS (V. y U.) Nº 59, de 2012; la resolución (V. y U.) Nº 709, de 2012; la resolución (V. y U.) Nº 839, de 2011; la resolución (V. y U.) Nº 276, de 2012; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y
-Teniendo presente:
-a) Que mediante decreto exento (V. y U.) Nº 35, de 31 de enero de 2013, se estableció por razones de servicio, orden especial de subrogación para el cargo de Subsecretario de Vivienda y Urbanismo.
-b) El decreto (V. y U.) Nº 59, de 15 de noviembre de 2012, por el que se nombró a don Francisco Javier Irarrázaval Mena como Subsecretario de Vivienda y Urbanismo.
-c) Lo solicitado mediante correo electrónico de 22 de mayo de 2013, del Subsecretario de Vivienda y Urbanismo, a la Jefa de la División Administrativa.
-Decreto:
