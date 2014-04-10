@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 12 de marzo de 2014, la renuncia no voluntaria presentada al cargo de Director Nacional del Servicio Nacional de Turismo, grado 2 EUS, de la Planta de Directivos de dicho Servicio, formulada por don Javier Vergara Navarro, cédula nacional de identidad Nº 11.849.620-5.
