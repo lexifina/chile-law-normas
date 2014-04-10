@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 10 de marzo del año 2014, la renuncia voluntaria de don Hernán Cheyre Valenzuela, cédula nacional de identidad Nº 6.375.408-0, al cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
