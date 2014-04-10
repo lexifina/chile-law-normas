@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del día 13 de marzo de 2014, la renuncia no voluntaria presentada al cargo de Director Nacional del Servicio Nacional del Consumidor, grado 3 EUR, de la Planta de Directivos de dicho Servicio, formulada por don Juan José Ossa Santa Cruz, cédula nacional de identidad Nº 13.550.967-1.
