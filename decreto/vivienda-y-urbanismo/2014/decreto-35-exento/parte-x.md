@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 82, de 2013 .
+2.- Establécese que durante la ausencia o impedimento del Subsecretario de Vivienda y Urbanismo, grado C EUR, dicho cargo será subrogado en primer lugar por la Jefatura titular de la División Política Habitacional, en segundo lugar por la Jefatura titular de la División Técnica de Estudio y Fomento Habitacional, y, en tercer lugar por la Jefatura titular de la División Jurídica, todos grado 3 EUR, de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo.
