@@ -1,0 +1,1 @@
+Artículo tercero: El orden de subrogancia que se establece en el artículo precedente operará automáticamente, cualquiera sea el período de ausencia del Subsecretario de Prevención del Delito, y se ejercerá con todas las atribuciones y potestades del subrogado.
