@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del 11 de marzo de 2014, como Subsecretario de Desarrollo Regional y Administrativo a don Ricardo Cifuentes Lillo (RUT Nº 9.195.802-3), quien, por razones impostergables de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+2.- Sus antecedentes se encuentran registrados en la Contraloría General de la República.
