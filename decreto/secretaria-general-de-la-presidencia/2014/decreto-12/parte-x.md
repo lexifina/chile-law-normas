@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por doña Fernanda Garcés Ramírez, RUT Nº 12.057.013-7, al cargo de Consejera del Consejo de Auditoría Interna General de Gobierno.
+2. Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don José Monsalve Assef, RUT 6.485.396-1, al cargo de Consejero del Consejo de Auditoría Interna General de Gobierno, del Ministerio Secretaría General de la Presidencia.
+3. Se deja constancia que las personas antes citadas no se encuentran sometidas a investigación sumaria ni a sumario administrativo.
