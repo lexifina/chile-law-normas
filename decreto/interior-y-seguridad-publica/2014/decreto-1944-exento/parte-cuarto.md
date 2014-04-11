@@ -1,0 +1,1 @@
+Artículo cuarto: Por razones impostergables de buen servicio, en caso de ausencia o impedimento del titular, la presente subrogancia operará a partir del 27 de marzo de 2014, sin esperar la total tramitación del presente decreto exento.
