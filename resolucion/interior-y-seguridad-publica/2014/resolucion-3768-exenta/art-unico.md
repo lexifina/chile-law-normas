@@ -1,0 +1,1 @@
+Artículo único: Apruébese el documento que contiene el denominado Programa "Asistencia para Inmigrantes Vulnerables", elaborado por el Ministerio del Interior y Seguridad Pública, el cual se adjunta como anexo a la presente resolución y, por tanto, se entiende que forma parte integrante de la misma.
