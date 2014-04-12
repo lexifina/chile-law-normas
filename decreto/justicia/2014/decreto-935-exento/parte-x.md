@@ -1,0 +1,3 @@
+1º Sepárase el cargo de Notario de la Novena Notaría de Concepción con Asiento en la comuna de San Pedro de La Paz, del cargo de Conservador de San Pedro de La Paz, actualmente servido por don Héctor Jaime Sepúlveda Quintana, RUN Nº 4.118.879-0.
+2º Don Héctor Jaime Sepúlveda Quintana deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo Nº 465, de 26 de abril de 1993, del Ministerio de Justicia.
+3º El Conservador de San Pedro de La Paz tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
