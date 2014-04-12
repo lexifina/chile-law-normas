@@ -1,0 +1,1 @@
+Artículo Primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria, presentada por doña Jocelyn Lizana Muñoz, RUT Nº13.911.057-9, al cargo de Secretaria Regional Ministerial de Minería de la IV Región de Coquimbo, en el que fue designada mediante decreto supremo (A) Nº55, de fecha 23 de abril de 2010, del Ministerio de Minería.
