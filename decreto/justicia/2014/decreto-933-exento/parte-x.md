@@ -1,0 +1,3 @@
+1º Sepárase el cargo de Notario de la Octava Notaría de Concepción con asiento en la comuna de Chiguayante, del cargo de Conservador de Chiguayante, actualmente servido por doña Guacolda Elizabeth Aedo Ormeño, RUN Nº 7.509.312-8.
+2º Doña Guacolda Elizabeth Aedo Ormeño deberá ejercer el derecho de opción a que se refiere el artículo 450 del Código Orgánico de Tribunales, en el plazo que señala el decreto supremo Nº 465, de 26 de abril de 1993, del Ministerio de Justicia.
+3º El Conservador de Chiguayante tendrá a su cargo todos los registros que señala el artículo 446 del Código Orgánico de Tribunales.
