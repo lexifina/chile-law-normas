@@ -1,0 +1,11 @@
+1. Apruébase la propuesta de bases administrativas y técnicas, anexos y formato tipo de convenio del "Fondo de iniciativas Locales, año 2014", cuyos textos pasan a formar parte integrante de la presente resolución exenta, y llámese a concurso a todas las organizaciones destinatarias señaladas en el documento aprobado, en los plazos y con las formalidades expresadas en los documentos que se aprueban por este acto.
+2. Deléganse, en los Secretarios(as) Regionales Ministeriales de Gobierno, las siguientes facultades, en relación al concurso público que se refiere en el Resuelvo 1º, del presente acto administrativo, en relación a los proyectos presentados en su respectiva región:
+a. Declarar inadmisibles las postulaciones.
+b. Firmar convenios de ejecución de proyectos.
+c. Solicitar informes relacionados con la ejecución de los proyectos, realizar visitas e inspecciones en terreno y hacer observaciones.
+d. Hacer efectivas las garantías y enviar el Consejo de Defensa del Estado y al respectivo Director Regional de Impuestos Internos los antecedentes necesarios para iniciar las acciones que en derecho correspondan.
+e. Responder todas las solicitudes efectuadas por las organizaciones y, en especial, aprobar las solicitudes de adecuación de la ejecución de determinados proyectos, incluida la modificación a la fecha de ejecución, su correspondiente rendición posterior y a cambiar los gastos de una categoría de gastos financiables a otra, así como adecuar los presupuestos que formulen las organizaciones, siempre que no se altere en lo sustancial aquellos proyectos fa adjudicados.
+f. Facilitar el cierre de los proyectos adjudicados en los concursos conjuntamente con todos los trámites necesarios para la rendición del fondo y aceptar las solicitudes de renuncia a los saldos a favor de las organizaciones.
+3. Impútase el gasto efectivamente irrogado al Subtítulo 24, Ítem 03, Asignación 318, del presupuesto vigente para este Ministerio.
+4. Publíquese la presente resolución exenta en el Diario Oficial y en el sitio web institucional, sin desmedro de otras medidas de publicidad que se estimaren procedentes.
+Las bases administrativas, anexos y formatos tipo de convenios que se aprueban por este acto estarán disponibles, íntegramente, en el sitio web www.fondodeiniciativaslocales.gob.cl.
