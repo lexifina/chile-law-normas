@@ -1,0 +1,2 @@
+Apruébase la selección de grupos organizados del llamado regional en condiciones especiales conforme con la resolución exenta Nº 105 de Seremi de V. y U. Región del Biobío, de 31-01-2014, para el otorgamiento de subsidios habitacionales del Programa del Fondo Solidario de Elección de Vivienda, regulado por el DS 49, en la modalidad con proyecto habitacional, de acuerdo con el siguiente listado:
+2.- Los montos comprometidos en la presente selección, corresponden un total de 244.734 UF, los cuales se desglosan conforme con el siguiente cuadro.
