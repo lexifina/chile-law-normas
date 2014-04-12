@@ -1,0 +1,2 @@
+Compleméntase la resolución exenta Nº215 de Seremi de V. y U. Región del Biobío, de 10 de marzo de 2014 , que aprobó selección de grupos organizados del llamado regional en condiciones especiales, regulado por el DS Nº 49, en la modalidad con proyecto habitacional, en el sentido de incorporar el siguiente resuelvo:
+2.- Los montos comprometidos en la presente selección, corresponden un total de 244.734 UF, los cuales se desglosan conforme con el siguiente cuadro.
