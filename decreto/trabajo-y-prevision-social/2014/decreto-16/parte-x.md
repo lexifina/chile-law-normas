@@ -1,0 +1,2 @@
+1.- Nómbrase, a contar del 11 de marzo de 2014, a don Christian Sergio Melis Valencia, abogado, RUT Nº 9.496.152-1, en el cargo de Director del Trabajo, grado 1º, Jefe Superior del Servicio, en calidad de Titular.
+2.- Se deja constancia que por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, sin necesidad de esperar la total tramitación del presente decreto.
