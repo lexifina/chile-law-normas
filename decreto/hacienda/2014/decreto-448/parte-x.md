@@ -1,0 +1,2 @@
+Nómbrase a contar del 11 de marzo de 2014 a don Rodrigo Egaña Baraona, RUT Nº 4.895.827-3, en el cargo de Director Nacional de la Dirección Nacional del Servido Civil, Grado 1 C, de la Escala Única de Sueldos, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que irroga el presente decreto al presupuesto de la Dirección Nacional del Servicio Civil: Partida 08, Capítulo 15, Programa 01, Subtítulo 21, Ítem 01, Asignación 001.
