@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por doña Lavinia Ceballos Díaz, cédula de identidad Nº 9.144.284-1, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Valparaíso, grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Lavinia Ceballos Díaz no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
