@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 10 de marzo de 2014, la renuncia voluntaria presentada por don Jorge Méndez Álvarez, cédula de identidad Nº 7.289.069-8, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Los Ríos, grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Jorge Méndez Álvarez no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
