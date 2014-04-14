@@ -1,0 +1,2 @@
+1. Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por doña Cecilia Silva Herrera, cédula de identidad Nº 7.257.466-4, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de Región de Arica y Parinacota, Grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2. Déjese establecido que doña Cecilia Silva Herrera, no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
