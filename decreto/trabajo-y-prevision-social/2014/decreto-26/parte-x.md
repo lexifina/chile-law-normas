@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por don Fabián Rojas Muñoz, cédula de identidad Nº 15.433.553-6, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Aysén, Grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Fabián Rojas Muñoz, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
