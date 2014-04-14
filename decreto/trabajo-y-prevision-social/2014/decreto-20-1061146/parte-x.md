@@ -1,0 +1,2 @@
+1. Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por don Anton Schwarze Luque, cédula de identidad Nº 16.367.159-K, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Atacama, grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2. Déjese establecido que don Anton Schwarze Luque, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
