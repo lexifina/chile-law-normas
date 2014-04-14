@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por don Matías Villalobos Botinelli, cédula de identidad Nº 15.383.882-8, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Coquimbo, grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Matías Villalobos Bottinelli no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
