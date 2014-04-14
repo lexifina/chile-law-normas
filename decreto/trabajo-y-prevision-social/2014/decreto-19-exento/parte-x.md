@@ -1,0 +1,1 @@
+Autorízase a los vehículos fiscales asignados a la señora Ministra del Trabajo y Previsión Social, y al señor Subsecretario del Trabajo que se individualizan a continuación, a circular en días sábados en la tarde, domingos y festivos, en conformidad al artículo 2º del decreto ley Nº 799, del año 1974.
