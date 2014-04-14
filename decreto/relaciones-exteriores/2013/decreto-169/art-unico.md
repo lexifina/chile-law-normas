@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno del Reino de Tailandia en Materia de Cooperación Agrícola, suscrito en Bangkok el 15 de agosto de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
