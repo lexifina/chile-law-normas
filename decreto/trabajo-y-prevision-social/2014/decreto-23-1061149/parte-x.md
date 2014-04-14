@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 10 de marzo de 2014, la renuncia voluntaria presentada por don Rolando Fuentes Andrade, cédula de identidad Nº 10.979.348-5, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región del Maule, grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Rolando Fuentes Andrade no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
