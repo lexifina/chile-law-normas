@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por doña Andrea Rosmanich Rojas, cédula de identidad Nº 8.660.574-0, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región de Los Lagos, Grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Andrea Rosmanich Rojas, no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
