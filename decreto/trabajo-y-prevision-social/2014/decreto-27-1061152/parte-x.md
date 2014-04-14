@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 10 de marzo de 2014, la renuncia voluntaria presentada por don Víctor Haro Bustamante, cédula de identidad Nº 10.307.961-6, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Magallanes y la Antártica Chilena, grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que don Víctor Haro Bustamante no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
