@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Puerto Chacabuco, XI Región, señal distintiva XQD-374, individualizada en la letra f) de los Vistos, cuyo titular era el Vicariato Apostólico de Aysén, RUT Nº 81.576.300-9.
