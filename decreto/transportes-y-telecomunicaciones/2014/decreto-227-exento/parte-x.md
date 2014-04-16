@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Teno, VII Región, señal distintiva XQC-505, individualizada en la letra f) de los Vistos, cuyo titular era sociedad A & F Broadcast System Limitada, RUT Nº 77.732.690-2.
