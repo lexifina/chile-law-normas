@@ -1,0 +1,1 @@
+Artículo octavo: Desígnase, a contar de esta fecha, a doña María Estela Ortiz Rojas, cédula de identidad Nº 5.715.837-9, en el cargo de Secretaria Ejecutiva de la Comisión quien, por estrictas razones de buen servicio, asumirá sus funciones a partir de este día.
