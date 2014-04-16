@@ -1,0 +1,1 @@
+Artículo séptimo: Las autoridades y directivos de los órganos de la Administración del Estado deberán prestar al Consejo, dentro del ámbito de sus competencias, toda la colaboración que éste les solicite.

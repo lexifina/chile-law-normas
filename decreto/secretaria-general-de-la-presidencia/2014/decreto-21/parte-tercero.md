@@ -1,0 +1,1 @@
+Artículo tercero: El Consejo velará porque las propuestas que formule sean relevantes, concretas, eficaces, eficientes y viables, y porque este?n organizadas en la forma de un sistema coherente de protección de los derechos de los niños, niñas y adolescentes.
