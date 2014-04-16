@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en frecuencia modulada, señal distintiva XQA-490, para la localidad de Huentelauquén, IV Región, por renuncia de su titular, sociedad Altronix Comunicaciones Limitada, RUT Nº 76.181.320-K, de conformidad con lo dispuesto en el artículo 23º de la ley.
