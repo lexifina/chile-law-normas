@@ -1,0 +1,1 @@
+Por decreto supremo Nº 45, de 28 de febrero de 2014, de este Ministerio, se declara vacante el cargo en el Consejo Zonal de Pesca de la X Región en representación de las plantas procesadoras pesqueras. Se abre período extraordinario para cargo declarado vacante por el mismo decreto.
