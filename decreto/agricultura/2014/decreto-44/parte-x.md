@@ -1,0 +1,1 @@
+Acepta renuncia no voluntaria a contar del 14 de marzo de 2014, de don Felipe Osvaldo Martin Cuadrado, designado por decreto Nº 60, de 2011, del Ministerio de Agricultura , como Secretario Ejecutivo de la Comisión Nacional de Riego.
