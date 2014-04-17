@@ -1,0 +1,1 @@
+1º Compleméntese el nombramiento en el cuarto orden de subrogancia del Servicio de Salud Magallanes de D. María Cristina Díaz Muñoz, estableciéndose la calidad jurídica titular de 33 horas y 11 horas contratada.
