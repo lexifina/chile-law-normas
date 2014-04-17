@@ -1,0 +1,2 @@
+Regístrese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República, Victor Osorio Reyes, Ministro de Bienes Nacionales.
+Lo que transcribo a Ud. para su conocimiento.- Jorge Maldonado Contreras, Subsecretario de Bienes Nacionales.
