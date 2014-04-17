@@ -1,0 +1,3 @@
+Nómbrase, a contar de la fecha del presente decreto, a doña Trinidad Inostroza Castro, RUT Nº 8.854.801-9, en el cargo de Directora de la Dirección de Compras y Contratación Pública, transitoria y provisoriamente, en tanto no se resuelva el proceso de selección correspondiente destinado a proveer dicho cargo con un titular.
+Por razones impostergables de buen servicio, doña Trinidad Inostroza Castro deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que irroga el presente decreto a la Partida 08, Capítulo 07, Programa 01, Subtítulo 21 "Gastos en Personal", del Presupuesto de la Dirección de Compras y Contratación Pública.
