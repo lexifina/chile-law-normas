@@ -1,0 +1,2 @@
+Nómbrase a contar del 11 de marzo de 2014 a don Carlos Pavez Tolosa, RUT Nº9.829.898-3, en el cargo de Superintendente de Valores y Seguros, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que irroga el presente decreto al presupuesto de la Superintendencia de Valores y Seguros: Partida 08, Capítulo 08, Programa 01, Subtítulo 21, Ítem 01, Asignación 001.
