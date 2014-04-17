@@ -1,3 +1,3 @@
 1.- Desígnase, a contar desde la fecha del presente decreto, a don Julio Dittborn Cordua, RUT Nº 5.922.894-3, Subsecretario de Hacienda, como Gobernador Suplente de Chile ante el Banco Interamericano de Desarrollo y Corporación Interamericana de Inversiones.
-2.- Déjase sin efecto el decreto supremo de Hacienda Nº 336, de 2010 , en la parte que designa a don Rodrigo Álvarez Zenteno, como Gobernador Suplente de Chile ante el Banco Interamericano de Desarrollo y Corporación Interamericana de Inversiones.
+2.- Déjase sin efecto el decreto supremo de Hacienda Nº 336, de 2010, en la parte que designa a don Rodrigo Álvarez Zenteno, como Gobernador Suplente de Chile ante el Banco Interamericano de Desarrollo y Corporación Interamericana de Inversiones.
 3.- Por razones impostergables de buen servicio, la persona que se designa deberá asumir sus funciones en la fecha que se señala, sin esperar la total tramitación del presente decreto.
