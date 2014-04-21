@@ -1,0 +1,2 @@
+1. Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Chile Independiente".
+2. Requiérase a don Alberto Eduardo Rojas López, abogado, Notario Público, Titular de la Sexta Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución de la entidad denominada "Chile Independiente", en formación, otorgada en esa Notaría con fecha 8 de abril de 2013 y modificada por escritura pública de fecha 1 de julio de 2013.
