@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar del 11 de marzo de 2014, como Subsecretaria de Turismo a doña Javiera Montes Cruz, cédula nacional de identidad Nº 9.766.337-8, quien por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
