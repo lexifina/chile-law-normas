@@ -1,0 +1,10 @@
+MODIFICA RESOLUCIÓN Nº341 EXENTA, DE 2014, QUE LLAMA A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN INDIVIDUAL, CON SELECCIÓN EN EL MES DE FEBRERO DE 2014 Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS
+Santiago, 14 de abril de 2014.- Hoy se resolvió lo que sigue:
+Núm. 2.226 exenta.- Visto:
+a) El DS Nº 49 (V. y U.), de 2011, que reglamenta el Programa Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 9.321 (V. y U.), de fecha 18 de diciembre de 2013, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2014 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) La resolución exenta Nº 341 (V. y U.), de fecha 14 de enero de 2014, que llama a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación individual, con selección en el mes de febrero de 2014.
+Considerando:
+a) Que mediante la resolución señalada en el visto c) precedente, se llamó a concurso en condiciones especiales para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación individual, para todas las personas de las regiones del Biobío y Metropolitana, que forman parte del Catastro Nacional de Campamentos del Ministerio de Vivienda y Urbanismo del año 2011 y que se encontraban ingresadas en el período comprendido entre los días 3 y 10 de febrero de 2014, en el módulo de asignación directa del Sistema Informático Umbr@l;
+b) La necesidad de ajustar los recursos dispuestos en el llamado a que se convocó mediante la resolución indicada en el visto c) precedente, para la selección de los postulantes, dicto la siguiente
+Resolución:
