@@ -1,0 +1,7 @@
+APRUEBA CRITERIOS GENERALES DE EVALUACIÓN PARA LA ACREDITACIÓN DE ESPECIALIDADES MÉDICAS
+Núm. DJ 001-4 exenta.- Santiago, 2 de abril de 2014.- Vistos: Lo dispuesto en la ley Nº 20.129, de 2006, que establece un Sistema Nacional de Aseguramiento de la Calidad de la Educación Superior y crea la Comisión Nacional de Acreditación; lo acordado en las sesiones de la CNA Nos 747 y 752, de 28 de febrero y 12 de marzo, ambas de 2014, respectivamente, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+Que de acuerdo al artículo 44º de la ley Nº 20.129 , la acreditación de programas de postgrado correspondientes a especialidades en el área de la salud tiene por objeto certificar la calidad de dichas especialidades ofrecidas por instituciones autónomas de educación superior, en función de los propósitos declarados por la institución que los imparta y los criterios o estándares establecidos para este fin por la comunidad científica o disciplinaria correspondiente.
+Que de acuerdo a lo previsto en el artículo 45º de la ley 20.129, corresponde a la Comisión Nacional de Acreditación fijar y revisar periódicamente los criterios de evaluación para la acreditación de tales programas, a propuesta de un comité consultivo de acreditación de postgrado, en la especie, el Comité Consultivo de Especialidades Médicas.
+Que los Criterios de Evaluación para la Acreditación de Especialidades Médicas fueron aprobados por la CNA en sus sesiones Nos 747 y 752, de 28 de febrero y 12 de marzo, ambas de 2014, respectivamente.
+Resuelvo:
