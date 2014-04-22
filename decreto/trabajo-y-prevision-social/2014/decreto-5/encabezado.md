@@ -1,0 +1,3 @@
+DESIGNA A DON MARCOS PATRICIO BARRAZA GÓMEZ EN EL CARGO DE SUBSECRETARIO DE PREVISIÓN SOCIAL
+Núm. 5.- Santiago, 11 de marzo de 2014.- Vistos: Lo dispuesto en el artículo 32 Nº 7 de la Constitución Política de la República; lo dispuesto en el DFL Nº 25, de 1959, Orgánica del Ministerio del Trabajo y Previsión Social; en el DFL Nº 29, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; lo señalado en el DFL 1/19.653, de 2001, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado.
+Decreto:
