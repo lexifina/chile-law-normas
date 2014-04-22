@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada para la localidad de Santa Bárbara, VIII Región, señal distintiva XQC-400, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Broadcasting y Telecomunicaciones Limitada, RUT Nº 77.357.500-2.
