@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Pedro Pablo Errázuriz Domínguez, Ministro de Transportes y Telecomunicaciones.- Andrés Chadwick Piñera, Ministro del Interior y Seguridad Pública.- Felipe Larraín Bascuñán, Ministro de Hacienda.
+Lo que transcribo para su conocimiento.- Saluda atte. a Ud., Juan Matías Sime Zegarra, Jefe División Administración y Finanzas.
