@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria al cargo de Director Ejecutivo de la Corporación Nacional Forestal, para el cual fue designado por decreto Nº 41, de 2010, del Ministerio de Agricultura .
