@@ -1,0 +1,3 @@
+ESTABLECE LA REESTRUCTURACIÓN DEL SERVICIO NACIONAL DE PESCA Y ACUICULTURA Y LAS FUNCIONES DE LOS SUBDIRECTORES
+DFL Núm. 1.- Santiago, 6 de enero de 2014.- Visto: Lo dispuesto en el artículo 64 de la Constitución Política de la República; en el decreto con fuerza de ley Nº 5, de 1983, del Ministerio de Economía, Fomento y Reconstrucción, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley 34, de 1931, que legisla sobre la industria pesquera y sus derivados; ley Nº 20.434; el artículo 2 y la facultad que me ha conferido el artículo noveno transitorio de la ley Nº 20.657 , dicto el siguiente,
+Decreto con fuerza de ley:
