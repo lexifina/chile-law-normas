@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN Nº 2.194 EXENTA, DE 2010, SOBRE DELEGACIÓN DE FACULTADES
+Núm. 786 exenta.- Santiago, 15 de abril de 2014.- Visto y considerando: Estos antecedentes; la resolución exenta Nº 2.194, del 12 de noviembre de 2010, de la Dirección de este Instituto, que delega facultades en las jefaturas que indica; la necesidad de agilizar el proceso de firma de cheques que se giran en la Institución, cuyos montos exceden las 200 unidades tributarias mensuales, y
+Teniendo presente: Las facultades que me confieren los artículos 59, 60 y 61 del decreto con fuerza de ley Nº 1, del año 2005, del Ministerio de Salud; los artículos 4º letra f), 10º letras a) y f), 42º letra b) y 47º letra k) del decreto supremo Nº 1.222, de 1996, del Ministerio de Salud; la resolución Nº 1.600, del año 2008, de la Contraloría General de la República, y en el decreto supremo Nº 51, de 1 de abril de 2014, del Ministerio de Salud, dicto la siguiente:
+Resolución:
