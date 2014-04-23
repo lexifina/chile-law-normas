@@ -1,0 +1,3 @@
+NOMBRA A DON CRISTIAN ANDRÉS BOWEN GARFIAS EN EL CARGO DE SUBSECRETARIO DE TRANSPORTES
+Núm. 60.- Santiago, 11 de marzo de 2014.- Visto: Lo establecido en el artículo 32º Nº 7 de la Constitución Política de la República de Chile; los artículos 4º y 16º del DFL Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; el artículo 68º y siguientes, del decreto Nº 2.421 de 1964, que fija el texto refundido de la Ley de Organizaciones y Atribuciones de la Contraloría General de la República; Ley Nº 10.336; la resolución Nº 1.600 de 2008, de la Contraloría General de la República, y demás normativa aplicable.
+Decreto:
