@@ -1,0 +1,1 @@
+Artículo único: Desígnase a contar del 11 de marzo de 2014, a don Pedro Mariano Huichalaf Roa, RUN 13.021.045-7, en el cargo de Subsecretario de Telecomunicaciones, quien por razones impostergables de buen servicio asumirá de inmediato sus funciones.
