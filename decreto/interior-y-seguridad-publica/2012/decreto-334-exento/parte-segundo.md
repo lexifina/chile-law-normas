@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto las autorizaciones para circular en horarios inhábiles, dispuesta por decreto exento Nº 4.339 de 1 de diciembre de 2009, del Ministerio del Interior, actual Ministerio del Interior y Seguridad Pública , para vehículos arrendados para Fiscalías de la III Región de Atacama.
