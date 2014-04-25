@@ -1,0 +1,1 @@
+Artículo único: Nómbrase a contar del 11 de marzo de 2014, como Subsecretario de Pesca y Acuicultura, a don Raúl Súnico Galdames, cédula nacional de identidad Nº9.331.921-4, quien por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
