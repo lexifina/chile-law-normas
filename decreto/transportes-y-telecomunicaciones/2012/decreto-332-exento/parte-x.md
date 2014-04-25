@@ -2,8 +2,8 @@
 2. Apruébase la solicitud de modificación presentada por la concesionaria, junto con los antecedentes técnicos que le sirven de fundamento. La documentación respectiva quedará archivada en la Subsecretaría.
 3. Autorízase a la concesionaria para cambiar de ubicación el estudio y el transmisor del radioenlace estudio-planta, en los términos que a continuación se señalan:
 Estudio:
-- Dirección : Yungay N° 121, San Felipe,
-V Región.
+- Dirección : Yungay N° 1031, San
+Felipe, V Región.
 - Coordenadas Geográficas : 32º44'58" Latitud Sur;
 70º43'11" Longitud Oeste.
 Datum WGS-84.
