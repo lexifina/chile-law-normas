@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto el decreto exento N° 1.113, de 23 de octubre de 2002, del Ministerio del Interior, que autorizó la circulación y exención del disco fiscal de los vehículos de Ministerio Público placas patentes VF-6748-6, US-3994-3 y VE-1209-1, por cuanto estos vehículos han sido dados de baja.
