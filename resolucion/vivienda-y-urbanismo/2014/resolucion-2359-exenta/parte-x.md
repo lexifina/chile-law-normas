@@ -1,0 +1,1 @@
+Modifícase la resolución exenta Nº 2.030 (V. y U.), de fecha 7 de abril de 2014 , en el sentido de reemplazar el punto final (.) del Resuelvo 1., por una coma (,) y agregando a continuación la siguiente locución "exceptuando a los grupos de las Regiones de Arica y Parinacota, de Tarapacá y de Valparaíso, que podrán obtenerlo hasta el día 15 de mayo de 2014.".
