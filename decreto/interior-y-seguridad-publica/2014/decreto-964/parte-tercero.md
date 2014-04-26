@@ -1,0 +1,1 @@
+Artículo tercero: El delegado señalado con motivo de la designación dispuesta, tendrá derecho a que se le pague las remuneraciones correspondientes y se le otorgue los viáticos en los términos que dispone la legalidad vigente.
