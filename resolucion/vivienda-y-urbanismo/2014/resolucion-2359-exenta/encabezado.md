@@ -1,0 +1,7 @@
+MODIFICA LA RESOLUCIÓN Nº 2.030 EXENTA, DE 2014, QUE LLAMA A CONCURSO PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA CON PROYECTO HABITACIONAL, EN EL MES DE ABRIL DEL AÑO 2014
+Núm. 2.359 exenta.- Santiago, 23 de abril de 2014.- Visto:
+a) El DS Nº 49 (V. y U.), de 2011, y sus modificaciones, que reglamenta el Programa Fondo Solidario de Elección de Vivienda;
+b) La resolución exenta Nº 9.321 (V. y U.), de fecha 18 de diciembre de 2013, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2014 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) La resolución exenta Nº 2.030 (V. y U.), de fecha 7 de abril de 2014, que llama a concurso para el otorgamiento de subsidios habitacionales del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 (V. y U.), de 2011, en la alternativa de postulación colectiva con proyecto habitacional, en el mes de abril del año 2014, y
+Considerando: Que producto del sismo del día 1 de abril pasado, que afectó a las Regiones de Arica y Parinacota y de Tarapacá, y de los incendios ocurridos en la Región de Valparaíso, los funcionarios de los Serviu de dichas regiones han debido desplazarse en forma recurrente a las zonas afectadas, lo que ha impedido el normal funcionamiento de esos Servicios, dicto la siguiente
+Resolución:
