@@ -1,0 +1,3 @@
+1º.- Acéptase la renuncia voluntaria presentada a su cargo, por Don Sergio Pablo Núñez Barruel, RUT Nº 9.261.524-3, Directivo, Secretario Regional Ministerial de Obras Públicas de la Novena Región de la Araucanía, grado 3º EUS., de la planta de la Subsecretaría de Obras Públicas, con residencia en Temuco, a contar del 1 de diciembre de 2013.
+2º.- Establécese que el funcionario precedentemente indicado no se encuentra sometido a sumario administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon de la Novena Región de la Araucanía, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesado y demás servicios que correspondan.
