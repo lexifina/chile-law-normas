@@ -1,4 +1,4 @@
-1º Déjese sin efecto el DS N°110 del 12/05/1988 en lo que compete a las Provincias de Osorno, Llanquihue, Chiloé y Palena; el DS N°383 del 24/05/2005, DS N°1252 del 18/11/2005 y DS N°218 del 30/03/2007 .
+1º Déjese sin efecto el DS N°110 del 12/05/1988 en lo que compete a las Provincias de Osorno, Llanquihue, Chiloé y Palena; el DS N°383 del 24/05/2005, DS N°1252 del 18/11/2005 y DS N°218 del 30/03/2007.
 2º Declárese Caminos Públicos en la Región de Los Lagos, todos los tramos urbanos ubicados en los centros poblados, pueblos y ciudades, de las siguientes rutas:
 Ruta 5, Longitudinal Sur, sector: Límite Regional - Quellón.
 Ruta 7, Longitudinal Austral, sector: Puerto Montt - Chaitén - Límite Regional.
@@ -22,6 +22,7 @@ Ruta U-99-V, Nochaco - Ensenada.
 Ruta V-46, Tegualda - Fresia - Lolcura.
 Ruta V-60, Cruce Ruta 226 (El Tepual) - Los Muermos.
 Ruta V-69, Ensenada - Cochamó - Puelto Alto, sector: Ensenada - Cochamó.
+Ruta V-86, Olmopulli - Las Quemas - Llanquihue.
 Ruta W-45, Cruce Longitudinal - Dalcahue.
 Ruta W-55, Cruce Longitudinal (Pid Pid) - Dalcahue.
 Ruta W-59, Dalcahue - Achao.
