@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia, a contar del 11 de marzo de 2014, a don Lucas Patricio Palacios Covarrubias, RUN Nº 10.883.471-4, Ingeniero Comercial, al cargo de Subsecretario de Obras Públicas, Autoridad de Gobierno, Grado "C" de la Escala Única de Sueldos, de la Planta de la Secretaría y Administración General de Obras Públicas, con residencia en Santiago.
+2.- Establécese que por razones de imprescindible necesidad del Servicio, el presente decreto surtirá su efecto a contar de la fecha señalada precedentemente.
