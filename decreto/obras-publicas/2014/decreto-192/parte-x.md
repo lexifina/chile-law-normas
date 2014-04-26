@@ -1,0 +1,3 @@
+1. Desígnase, a contar del 11 de marzo de 2014, a don Sergio Galilea Ocon, RUN Nº 5.589.154-0, Ingeniero Civil, en el cargo de Subsecretario de Obras Públicas, Autoridad de Gobierno, Grado "C" de la Escala Única de Sueldos, de la Planta de la Secretaría y Administración General de Obras Públicas, con residencia en Santiago.
+2. Establécese, que por razones impostergables de buen servicio, el Sr. Galilea Ocon deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3. Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo al Sub-Título 21, de la Ley de Presupuestos año 2014.
