@@ -1,0 +1,1 @@
+Artículo único: Otórgase la Orden al Mérito Docente y Cultural "Gabriela Mistral", en grado de Comendador, al ciudadano chileno radicado en Australia, don Miguel Alfonso Santana Nyborg, en reconocimiento a su brillante labor de promoción de la cultura chilena y latinoamericana.
