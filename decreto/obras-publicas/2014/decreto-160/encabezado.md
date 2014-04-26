@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA DE DON LUCAS PATRICIO PALACIOS COVARRUBIAS AL CARGO DE SUBSECRETARIO DE OBRAS PÚBLICAS
+Núm. 160.- Santiago, 3 de marzo de 2014.- Visto: La renuncia adjunta; las facultades previstas en el Art. 32º, Nº 7, de la Constitución Política de la República; lo establecido en los Arts. 24º y 40º, de la Ley Nº 18.575; lo estatuido en los Arts. 4º y 147º, de la Ley Nº 18.834, según textos fijados por el DFL Minsegpres Nº 1-19.653 de 2000, y el DFL Nº 29, de 2004, del Ministerio de Hacienda, respectivamente, y lo preceptuado en el DFL MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas.
+Decreto:
