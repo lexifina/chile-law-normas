@@ -1,0 +1,3 @@
+Desígnase como ministros de fe a los funcionarios que más abajo se indica, quienes se desempeñarán en dicha función en las localidades de Cisne Medio, Alto Mañihuales y El Gato, de la Región de Aysén, en que no haya notarios u oficiales del Servicio de Registro Civil e Identificación.
+1. María Luisa Patricia Suárez Núñez, cédula nacional de identidad Nº 9.178.077-1, profesional, asimilada al grado 13º EUR, con desempeño en la Dirección Regional de Aysén.
+2. Jorge Rebolledo Palacios, cédula nacional de identidad Nº 6.398.655-0, Jefe de Oficina, grado 9º EUR, Planta Directiva, con desempeño en la Dirección Regional de Aysén.
