@@ -1,0 +1,3 @@
+FIJA ORDEN DE SUBROGACIÓN DEL CARGO DE SUBSECRETARIO DE OBRAS PÚBLICAS
+Núm. 236.- Santiago, 16 de abril de 2014.- Visto: Las necesidades del Servicio, lo previsto en el Art. 35º, inciso segundo, de la Constitución Política del Estado; lo establecido en los Arts. 23º, 24º y 40º, de la ley Nº 18.575, lo estatuido en los Arts. 16º, inciso segundo, 79º, 81º, letra a) y 87º, letra d), de la ley Nº 18.834, según textos fijados por el DFL Minsegpres Nº 1-19.653, de 2000, y el DFL Nº 29, de 2004, del Ministerio de Hacienda, respectivamente; las facultades señaladas en el Art. 1º, Párrafo 1, númeral 22, del decreto supremo Minsegpres Nº 19, de 2001, y el DFL MOP Nº 850, de 1977, Orgánica del Ministerio de Obras Públicas.
+Decreto:
