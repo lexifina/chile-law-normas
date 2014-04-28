@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por Rolando Eugenio Melo Latorre, RUN Nº 10.403.306-7, al cargo de Director Nacional del Servicio Nacional de Menores, Directivo Superior, grado 2º de la Escala Única de Sueldos de ese Servicio.
