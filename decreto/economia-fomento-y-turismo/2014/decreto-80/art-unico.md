@@ -1,0 +1,1 @@
+Artículo único: Nómbrase a contar del 18 de marzo de 2014, a don Jorge Ignacio Pizarro Cristi, cédula nacional de identidad Nº 10.724.826-9, en el cargo de Vicepresidente Ejecutivo del Comité de Inversiones Extranjeras, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
