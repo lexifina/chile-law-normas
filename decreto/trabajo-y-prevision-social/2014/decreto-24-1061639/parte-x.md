@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por don Patricio Sáenz Cofré, cédula de identidad Nº 9.442.921-8, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de la Araucanía, Grado 4º de la E.U.S, de la Subsecretaría del Trabajo.
+2. Déjese establecido que don Patricio Sáenz Cofré, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
