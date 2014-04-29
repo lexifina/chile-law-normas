@@ -1,0 +1,1 @@
+Artículo décimo. Pago mediante transferencia electrónica bancaria. El pago efectuado mediante transferencia electrónica de fondos, se considerará efectuado en la fecha en que haya tenido entrada el importe correspondiente en la entidad que, en su caso, preste el servicio de caja, quedando liberado desde ese momento el obligado al pago frente al Servicio por la cantidad ingresada.
