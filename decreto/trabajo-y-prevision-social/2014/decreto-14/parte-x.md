@@ -1,0 +1,1 @@
+Desígnase a contar del día 11 de marzo del año 2014, a don Francisco Javier Díaz Verdugo, RUN Nº 8.865.870-1, abogado, en el cargo de Subsecretario del Trabajo, quien por razones impostergables de buen sercicio, deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
