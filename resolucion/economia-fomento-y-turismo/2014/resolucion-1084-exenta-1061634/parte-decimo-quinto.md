@@ -1,0 +1,3 @@
+Artículo décimo quinto. Aceptación y justificantes del pago. El pago consignado ante el Servicio o ante las entidades recaudadoras, se aceptará previa validación de su importe contra la factura emitida por la entidad certificadora. Por la aceptación, quedará liberado desde ese momento el obligado al pago frente al Servicio por la cantidad ingresada.
+El Servicio, a requerimiento del armador, emitirá el comprobante de pago, el cual le será entregado personalmente o remitido a la cuenta de correo electrónico que hubiere informado o, en su defecto, por carta certificada dirigida a su domicilio.
+Para estos efectos, la remisión del comprobante, vía correo electrónico, sólo se efectuará previa autorización y a solicitud del armador.

@@ -1,0 +1,1 @@
+Artículo vigésimo quinto. Resolución de suspensión. Con los antecedentes proporcionados por la entidad certificadora, previa audiencia del armador moroso, y aquellos que obren en poder del Servicio, el Director Nacional de Pesca y Acuicultura ordenará, a través de una resolución exenta, la suspensión de la certificación al armador deudor.
