@@ -1,0 +1,1 @@
+Artículo único: Dese término, a contar de la fecha de publicación del presente decreto en el Diario Oficial, al estado de excepción constitucional de catástrofe, por calamidad pública, declarado mediante decreto supremo Nº 910, de 2 de abril de 2014, de esta Secretaría de Estado, en la Región de Arica y Parinacota.
