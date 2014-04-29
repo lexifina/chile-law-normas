@@ -1,0 +1,2 @@
+II. ÁMBITO DE APLICACIÓN
+Las disposiciones establecidas en el presente programa se aplicarán a todas las actividades de traslado de organismos hidrobiológicos, su medio acuoso, estructuras de cultivo, artes, aparejos y equipos de pesca recreativa, embarcaciones, las actividades de pesca de investigación en cuerpos de agua terrestres y las demás actividades reguladas en el Reglamento sobre Plagas Hidrobiológicas, REPLA (DS Nº 345, de 2005, y sus modificaciones) y en la Ley de Pesca Recreativa (ley Nº 20.256 y sus modificaciones).
