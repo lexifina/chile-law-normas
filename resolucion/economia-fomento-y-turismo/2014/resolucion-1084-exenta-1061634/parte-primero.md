@@ -1,0 +1,1 @@
+Artículo primero. Ámbito de aplicación. La presente resolución tiene por objeto regular el procedimiento de recaudación y pago de los servicios de certificación de desembarque, prestados por las entidades certificadoras, acreditadas por el Servicio, de acuerdo con el artículo 64 E de la Ley General de Pesca y Acuicultura.
