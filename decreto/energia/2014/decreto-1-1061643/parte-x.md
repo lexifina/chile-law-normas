@@ -1,0 +1,1 @@
+Desígnase, a contar del 11 de marzo de 2014, a doña Jimena Alejandra Jara Quilodrán, cédula nacional de identidad Nº 12.325.879-7, en el cargo de Subsecretaria de Energía, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
