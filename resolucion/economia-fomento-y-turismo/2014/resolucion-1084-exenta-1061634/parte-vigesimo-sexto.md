@@ -1,0 +1,1 @@
+Artículo vigésimo sexto. Alcance de la suspensión. El armador que mantenga facturas impagas con una macrozona, y la empresa auditora, solicite al Sernapesca la suspensión de certificación, dicha suspensión será efectiva para todas las macrozonas.

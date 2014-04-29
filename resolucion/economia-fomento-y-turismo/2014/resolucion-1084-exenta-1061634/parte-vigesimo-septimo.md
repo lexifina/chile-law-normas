@@ -1,0 +1,2 @@
+Artículo vigésimo séptimo. Notificación y Recursos. La notificación de las resoluciones que se dicten en el procedimiento administrativo y la que ordene la suspensión será notificada mediante carta certificada o personalmente al armador deudor, salvo que el Armador, en su solicitud de descargos o en actuación posterior, solicite que se le notifique la referida resolución a la dirección de correo electrónico que indique.
+Asimismo, respecto de la resolución que impone la sanción, procederán los recursos administrativos que al efecto dispone la ley Nº 19.880.
