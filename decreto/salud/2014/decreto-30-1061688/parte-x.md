@@ -1,0 +1,3 @@
+1. Acéptase, a contar del 14 de marzo de 2014, la renuncia no voluntaria presentada por Dn. Valentín Alfonso Díaz Gracia, RUN 7.796.664-1, al cargo de Director de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud, titular, grado 2 EUS.
+2. Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo ni acogido a reposo preventivo y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3. Los gastos que demande lo señalado en el párrafo precedente se cargarán al Presupuesto de la Central de Abastecimiento del Sistema Nacional de Servicios de Salud.
