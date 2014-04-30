@@ -1,0 +1,1 @@
+Artículo primero: Acéptase la renuncia de don Cristóbal Undurraga Vergara, como miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción, a contar del 27 de marzo de 2014.
