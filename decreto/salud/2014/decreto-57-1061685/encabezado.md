@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE SEREMI DE SALUD DE LA REGIÓN DE ARICA Y PARINACOTA
+Núm. 57.- Santiago, 2 de abril de 2014.- Vistos: Renuncia Voluntaria presentada por D. Luis Víctor Sandrock Hildebrandt, al cargo de Secretario Regional Ministerial de Salud de la Región de Arica y Parinacota; designado por decreto Nº68 de fecha 27 de mayo de 2010; teniendo presente las facultades que me confiere el artículo 32 Nº10 de la Constitución Política de la República de Chile. Y la Ley 18.834 sobre Estatuto Administrativo, texto refundido, coordinado y sistematizado en el DFL 29/2004, art. 147º:
+Decreto:
