@@ -1,0 +1,3 @@
+1. Acéptase la renuncia no voluntaria presentada por la Dra. María Angélica Silva Duarte, RUN 6.916.128-6, al cargo de Directora del Servicio de Salud Metropolitano Oriente, titular, grado 2 EUS, 100% de asignación de Alta Dirección Pública, a contar del 1 de abril de 2014.
+2. Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo, y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº29, de 2004.
+3. Los gastos que demande lo señalado en el párrafo precedente se cargarán al Presupuesto del Servicio de Salud Metropolitano Oriente.
