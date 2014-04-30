@@ -1,0 +1,1 @@
+Artículo único: Dese término, a contar de la fecha de publicación del presente decreto en el Diario Oficial, al estado de excepción constitucional de catástrofe, por calamidad pública, declarado mediante decreto supremo Nº 909, de 2014, del Ministerio del Interior y Seguridad Pública , en la Región de Tarapacá.
