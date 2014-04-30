@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DE LA DIRECTORA DEL SERVICIO DE SALUD VIÑA DEL MAR - QUILLOTA
+Núm. 55.- Santiago, 21 de marzo de 2014.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834; el decreto Nº 55, de 2013, del Ministerio de Salud y, teniendo presente la renuncia no voluntaria presentada por la Dra. Elba Margarita Estefan Sagua al cargo de Directora del Servicio de Salud Viña del Mar - Quillota,
+Decreto:
