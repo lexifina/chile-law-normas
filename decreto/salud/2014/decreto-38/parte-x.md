@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Sr. Eugenio de la Cerda Rodríguez, RUN 6.978.095-4, al cargo de Director del Servicio de Salud Valparaíso - San Antonio, titular, grado 2º E.U.S., 90% de asignación de Alta Dirección Pública, a contar del 13 de marzo de 2014.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo, y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº 29, de 2004.
+3.- Los gastos que demande lo señalado en el párrafo precedente se cargarán al Presupuesto del Servicio de Salud Valparaíso - San Antonio.
