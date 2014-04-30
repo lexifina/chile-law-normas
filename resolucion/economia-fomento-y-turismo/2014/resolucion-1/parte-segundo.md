@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar del 28 de marzo de 2014, a don Juan Luis Monsalve Egaña, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
