@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Jaime Alex Suárez Parra, RUN Nº 8.295.144-K, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región del Maule.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
