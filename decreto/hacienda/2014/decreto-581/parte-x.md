@@ -1,0 +1,1 @@
+Fíjase, en una hora el plazo mínimo que debe mediar entre la adquisición y enajenación de los instrumentos a que se refiere el texto del artículo 104 de la Ley Sobre Impuesto a la Renta, contenida en el artículo 1º, del decreto ley Nº 824, de 1974 , que es reemplazado por el Nº 7 del artículo 3º de la ley Nº 20.712 .
