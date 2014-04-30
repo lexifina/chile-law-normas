@@ -1,0 +1,3 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Juan Manuel Toso Loyola, RUN 6.378.574-1, al cargo de Director del Servicio de Salud Metropolitano Sur, titular, grado 2º EUS, 100% de asignación de Alta Dirección Pública, a contar del 1 de abril de 2014.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo, y que tendrá derecho a la indemnización contemplada en el artículo 154 del referido decreto con fuerza de ley Nº29, de 2004.
+3.- Los gastos que demande lo señalado en el párrafo precedente se cargarán al Presupuesto del Servicio de Salud Metropolitano Sur.
