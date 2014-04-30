@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA DEL DIRECTOR DEL SERVICIO DE SALUD ATACAMA
+Núm. 36.- Santiago, 19 de marzo de 2014.- Vistos: Las facutades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834; el decreto Nº 70, de 2013, del Ministerio de Salud y, teniendo presente la renuncia no voluntaria presentada por el Sr. Haroldo Faúndez Romero al cargo de Director del Servicio de Salud Atacama,
+Decreto:
