@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Gastón Escala Garcés, RUN Nº 15.377.057-3, al cargo de Secretario Regional Ministerial, grado 4 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial, Región de Los Lagos.
+2º.- Dejase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
