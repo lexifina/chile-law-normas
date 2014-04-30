@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por doña Luz Elena Granier Bulnes, RUN Nº 7.040.317-K, profesional, en el cargo de Subsecretaria de Servicios Sociales, grado Cº Escala Única de Sueldos perteneciente al Ministerio de Desarrollo Social.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
