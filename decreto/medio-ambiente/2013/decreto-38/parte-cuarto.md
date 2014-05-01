@@ -1,0 +1,2 @@
+Artículo cuarto. Durante el régimen transitorio, la Superintendencia establecerá el procedimiento para que las Entidades Técnicas de Fiscalización Ambiental que tengan autorización provisoria, pasen al régimen normal.
+Caducará la autorización provisoria de una Entidad Técnica de Fiscalización Ambiental, que cumpliendo los requisitos para participar en el proceso de tránsito al régimen normal, no participa en él. La autorización provisoria así caducada, no podrá ser renovada ni siquiera en el caso de lo establecido en el artículo tercero transitorio.
