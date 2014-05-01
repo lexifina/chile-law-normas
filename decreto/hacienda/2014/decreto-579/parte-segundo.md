@@ -1,0 +1,1 @@
+Artículo segundo.- Derógase, a contar de la fecha de entrada en vigencia de la ley Nº 20.712, Ley de Administración de Fondos de Terceros y Carteras Individuales, el decreto supremo Nº 414, de 2012, del Ministerio de Hacienda , que establece nómina de instrumentos de deuda que se acogen a lo dispuesto en el artículo 104 de la Ley sobre Impuesto a la Renta.
