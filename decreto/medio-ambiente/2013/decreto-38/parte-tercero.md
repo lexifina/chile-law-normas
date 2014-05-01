@@ -1,0 +1,1 @@
+Artículo tercero. Sin perjuicio de lo señalado en los artículos transitorios anteriores, el Superintendente, mediante resolución fundada, podrá prorrogar en forma extraordinaria y por una sola vez, el plazo de autorización provisoria de una Entidad Técnica de Fiscalización Ambiental, por un plazo que no podrá exceder de dos años.
