@@ -1,2 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) Nº 1.097, de 2011 .
-2.- Establécese que durante la ausencia o impedimento de doña Moyra Alejandra Rojas Tamborino, RUN 12.440.252-2, Secretario Regional Ministerial de la Región de Tarapacá, grado 4 EUR, dicho cargo será subrogado en primer lugar por el Secretario Regional Ministerial de Bienes Nacionales Región de Tarapacá, y en segundo lugar por don Juan Carlos Palape Soto, RUN Nº 9.023.408-0, Jefe Departamento grado 5 EUR, de dotación de la Seremi Región de Tarapacá.
