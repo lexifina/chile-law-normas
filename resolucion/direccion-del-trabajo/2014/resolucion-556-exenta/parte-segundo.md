@@ -1,0 +1,1 @@
+Segundo.- Créase un Comité de gestión, el cual estará presidido por la Jefatura del Departamento Jurídico e integrado por la Subjefatura y las Jefaturas de Unidades. Este Comité constituirá una instancia de coordinación, de consulta y apoyo a la labor de la Jefatura del Departamento en materia de planificación, seguimiento y evaluación de las tareas propias del área.
