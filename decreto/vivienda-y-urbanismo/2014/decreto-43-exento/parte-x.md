@@ -1,0 +1,2 @@
+1. Derógase el decreto exento (V. y U.) Nº 325, de 2011 .
+2. Establécese que durante la ausencia o impedimento de don Omar Fernando Gutiérrez Mesina, RUN 7.910.754-9, Director Serviu (P. y T.) Región del Maule, grado 4 EUR, dicho cargo será subrogado en primer lugar por el/la Jefe/a del Departamento Administración y Finanzas, y en segundo lugar por el/la Jefe/a del Departamento Programación y Control, ambos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
