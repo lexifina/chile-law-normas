@@ -1,2 +1,0 @@
-Establece formato e instrucciones de declaración jurada formulario Nº 1872, denominado "Declaración Jurada Anual sobre Diferencia de Valores Financieros y Tributarios", que deberán presentar los contribuyentes que se encuentren calificados como Grandes Contribuyentes, por resolución del Director.
-El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en Internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de enero de 2012.
