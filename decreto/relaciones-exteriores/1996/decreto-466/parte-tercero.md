@@ -1,1 +1,0 @@
-Artículo tercero: Facúltase al Presidente del Comité para, previa consulta con los demás miembros del mismo, resolver respecto de la participación de representantes de instituciones u organismos privados que se interesen en colaborar con el Comité y cuya incorporación a sus trabajos se considere pertinente y necesaria.
