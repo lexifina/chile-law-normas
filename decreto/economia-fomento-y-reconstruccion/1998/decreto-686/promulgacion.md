@@ -1,2 +1,0 @@
-Anótese, tómese razón, comuníquese, publíquese y archívese.- EDUARDO FREI RUIZ-TAGLE, Presidente de la República.- Jorge Leiva Lavalle, Ministro de Economía, Fomento y Reconstrucción.- John Biehl del Río, Ministro Secretario General de la Presidencia.
-Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a usted, Luis Sánchez Castellón, Subsecretario de Economía, Fomento y Reconstrucción.
