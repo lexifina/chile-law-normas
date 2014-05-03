@@ -1,3 +1,0 @@
-1.- Derógase la resolución (V. y U.) Nº 885, de 2000.
-2.- Establécese que durante la ausencia o impedimento de don Matías Avsolomovich Falcón, RUN Nº 12.079.598-8, Secretario Regional Ministerial de la Región de Valparaíso, grado 3 EUR, dicho cargo será subrogado por don Manuel Andrés Pedreros Reyes, RUN Nº 14.107.843-7, Jefe del Departamento Desarrollo Urbano, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
-3.- Por razones de buen servicio, el presente decreto producirá sus efectos de inmediato, sin esperar el término de su total tramitación.
