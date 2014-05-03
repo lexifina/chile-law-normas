@@ -1,0 +1,1 @@
+Artículo único: Derógase el decreto supremo Nº 466, de 8 de abril de 1996, del Ministerio de Relaciones Exteriores , publicado en el Diario Oficial el 29 de mayo de 1996, que creó el Comité Nacional Asesor sobre Cambio Global.
