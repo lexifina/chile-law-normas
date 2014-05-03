@@ -1,1 +1,0 @@
-Artículo primero: Créase el Comité Nacional sobre Cambio Global, en adelante "el Comité", con el objeto de asesorar y coordinar a las distintas instituciones vinculadas a los temas de cambio climático y de cambio global, y en especial al Ministerio de Relaciones Exteriores y a la Comisión Nacional del Medio Ambiente.
