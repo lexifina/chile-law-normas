@@ -1,7 +1,0 @@
-DEROGA RESOLUCIÓN Nº 885, DE 2000, Y FIJA ORDEN DE SUBROGACIÓN DE CARGO QUE INDICA
-Santiago, 14 de enero de 2013.- Hoy se decretó lo que sigue:
-Núm. 4 exento.- Visto: Lo dispuesto en la ley Nº 16.391, que crea el Ministerio de la Vivienda y Urbanismo; el decreto ley Nº 1.305, de 1975, del Ministerio de la Vivienda y Urbanismo, que reestructura y regionaliza el Ministerio de la Vivienda y Urbanismo; la ley Nº 19.179, que modifica planta nacional de cargos del Ministerio de Vivienda y Urbanismo y Servicios Dependientes; lo dispuesto en los artículos 79 y siguientes del DFL Nº 29, de Hacienda, de 2004 que fija texto refundido, coordinado y sistematizado de la Ley Nº 18.834 sobre Estatuto Administrativo; el Nº 22 del Título I del artículo 1º del decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; la resolución (V. y U.) Nº 885, de 2000; el decreto (V. y U.) Nº 50, de 2010; la resolución (V. y U.) Nº 536, de 2011; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón, y
-Teniendo presente:
-a) El decreto (V. y U.) Nº 50, de 28 de abril de 2010, por el cual se nombró a don Matías Avsolomovich Falcón como Seremi Región de Valparaíso.
-b) Lo solicitado mediante correo electrónico de 19 de diciembre de 2012 del Seremi Región de Valparaíso, dirigido a la Jefa de la División Administrativa.
-Decreto:
