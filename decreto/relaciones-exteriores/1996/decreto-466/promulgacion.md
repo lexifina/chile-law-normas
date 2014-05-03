@@ -1,2 +1,0 @@
-Anótese, tómese razón, notifíquese y publíquese.- Por orden del Presidente de la República, José Miguel Insulza, Ministro de Relaciones Exteriores.- Edmundo Pérez Yoma, Ministro de Defensa Nacional.- Genaro Arriagada Herrera, Ministro Secretario General de la Presidencia.- Alvaro García Hurtado, Ministro de Economía, Fomento y Reconstrucción.- Sergio Molina Silva, Ministro de Educación.
-Lo que transcribo a US. para su conocimiento.- Cristián Barros Melet, Embajador, Director General Administrativo.
