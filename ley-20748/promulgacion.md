@@ -1,0 +1,3 @@
+Y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto promúlguese, llévese a efecto como Ley de la República y ténganse por incorporadas sus disposiciones a la Constitución Política de la República, de conformidad con lo dispuesto en el inciso final del Artículo 129 de este cuerpo constitucional.
+Santiago, 30 de abril de 2014.- MICHELLE BACHELET JERIA, Presidenta de la República- Ximena Rincón González, Ministra Secretaria General de la Presidencia.- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.
+Lo que transcribo a Ud. para su conocimiento.- Saluda atentamente a Ud., Patricia Silva Meléndez, Subsecretaria General de la Presidencia.
