@@ -1,1 +1,0 @@
-Artículo noveno: Modificaciones y reparaciones. La modificación o reparación de un sistema de pesaje habilitado que pueda afectar los parámetros de la calibración del sistema de pasaje deberá ser informada previamente al Servicio.
