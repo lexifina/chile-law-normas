@@ -1,1 +1,0 @@
-Artículo undécimo. Eliminación del Registro de sistemas de pasaje. Aquellos sistemas de pesaje que por cualesquiera circunstancias queden fuera de servicio con carácter definitivo, serán eliminados del Registro una vez recibida la notificación correspondiente.
