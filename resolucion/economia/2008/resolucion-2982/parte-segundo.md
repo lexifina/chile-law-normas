@@ -1,1 +1,0 @@
-Artículo segundo: Objeto del registro. Los sistemas de pesaje electrónicos inscritos en el Registro quedarán habilitados para ser utilizados por los armadores industriales para la certificación de las capturas por viaje de pesca. Sólo podrán utilizarse, para la certificación de capturas, los sistemas de pesajes electrónicos habilitados, conforme a la presente resolución.
