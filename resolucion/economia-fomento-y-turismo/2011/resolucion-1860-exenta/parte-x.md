@@ -1,1 +1,0 @@
-Por resolución exenta Nº 1.860, de 8 de julio de 2011, de esta Subsecretaría, autorízase a PESCA CHILE S.A. para ampliar actividades pesqueras extractivas con la nave "Cote Saint Jacques", en el área marítima correspondiente a Islas de Pascua, Salas y Gómez, Desventuradas y Archipiélago de Juan Fernández, con red de arrastre, sobre el recurso hidriobiológico Jibia o Calamar rojo.
