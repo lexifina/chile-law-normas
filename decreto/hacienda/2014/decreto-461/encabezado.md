@@ -1,0 +1,4 @@
+PONE TÉRMINO A DESIGNACIÓN DE DELEGADO PRESIDENCIAL PARA LA GESTIÓN PÚBLICA
+Núm. 461.- Santiago, 14 de marzo de 2014.- Vistos: Lo dispuesto en los artículos 24, 32 Nº 10 y 35 de la Constitución Política de la República; la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado se encuentra fijado por el decreto con fuerza de ley Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000; el decreto supremo Nº 1.118, del Ministerio de Hacienda, de 2013; la resolución Nº 1.600, de la Contraloría General de la República, de 2008; la carta del señor Salvador Valdés Prieto, de fecha 11 de marzo de 2014, y
+Considerando: Que el señor Salvador Valdés Prieto ha puesto a disposición la designación de Delegado Presidencial para la Gestión Pública, que se le efectuara mediante el decreto supremo de Hacienda Nº 1.539, de 2013 ,
+Decreto:
