@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria a doña Gloria de los Ángeles Hutt Hesse, RUN: 6.069.264-5, al cargo de Subsecretaria de Transportes, grado Cº de la EUS, de la Planta de la Subsecretaria de Transportes.
