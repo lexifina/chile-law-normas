@@ -1,0 +1,4 @@
+FIJA ORDEN DE SUBROGACIÓN DE LA SUBSECRETARIA DE ECONOMÍA Y EMPRESAS DE MENOR TAMAÑO Y DEJA SIN EFECTO DECRETO N° 1.005 EXENTO, DE 2012
+Núm. 215 exento.- Santiago, 25 de abril de 2014.- Visto: Lo dispuesto en los artículos 32 Nº6 y 35 de la Constitución Política de la República de Chile; el DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley 18.834, sobre Estatuto Administrativo; el decreto con fuerza de ley Nº 88, de 1953, del Ministerio de Hacienda; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención de trámite de toma de razón.
+Considerando: Que por razones de buen servicio es necesario fijar el orden de subrogación del cargo de Subsecretaria/o de Economía y Empresas de Menor Tamaño, en caso de ausencia o impedimento de éste/a.
+Decreto:
