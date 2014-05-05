@@ -1,0 +1,6 @@
+FIJA ORDEN DE SUBROGACIÓN DEL VICEPRESIDENTE EJECUTIVO DE LA CORPORACIÓN DE FOMENTO DE LA PRODUCCIÓN Y DEROGA DECRETO Nº 1.099 EXENTO, DE 2012
+Núm. 214 exento.- Santiago, 25 de abril de 2014.- Visto: Lo dispuesto en la letra a) del artículo 81 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia; en el decreto exento Nº 1.099, de 2012, del Ministerio de Economía, Fomento y Turismo; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en los demás antecedentes que se acompañan.
+Considerando:
+1. Que atendido el oficio Nº 191, de 2014, de la Corporación de Fomento de la Producción, que señala que debido a los cambios en los cargos directivos de la institución, se hace necesario fijar un nuevo orden de subrogación para el cargo de Vicepresidente Ejecutivo de la Corporación.
+2. Y atendida la facultad contemplada en el artículo 81 del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, que permite a la autoridad determinar el orden de subrogación en los casos de cargos de exclusiva confianza,
+Decreto:
