@@ -1,0 +1,1 @@
+Declárase vacante el cargo de Director Nacional del Instituto de Desarrollo Agropecuario, grado 3º de la E.U.R., servido por don Ricardo Ariztía de Castro, RUT Nº 5.035.698-1, a contar del 15 de marzo de 2014.
