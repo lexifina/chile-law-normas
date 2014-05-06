@@ -1,0 +1,1 @@
+Acéptase renuncia voluntaria, a contar del 11 de marzo de 2014, presentada por don Gustavo Rojas Le-Bert, RUT Nº 5.199.683-6, al cargo de Director Nacional de la Oficina de Estudios y Políticas Agrarias.
