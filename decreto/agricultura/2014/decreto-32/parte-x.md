@@ -1,0 +1,2 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia presentada por don Iván Infante Chacón, RUT Nº 8.597.481-5 a su cargo de Secretario Regional Ministerial de Agricultura de la Región de Tarapacá, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 5º de la EUS.
+La persona antes citada no se encuentra sometida a sumario administrativo.
