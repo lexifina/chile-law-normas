@@ -1,0 +1,1 @@
+Fíjase el uso de suelo y normas urbanísticas correspondientes a la Zona Habitacional "A" a los predios Roles de Avalúo Nos 221-1 y 2, 224-1; Habitacional "B" a los predios Roles de Avalúo Nos 220-1 y 2, 60-1 al 10, 80-1 y 2, 99-1 al 4, 100-1 al 3, 212-2 al 7, 216-1 al 18, de la comuna de Quilpué.
