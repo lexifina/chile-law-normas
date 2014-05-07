@@ -1,0 +1,1 @@
+Desígnase, a contar del 11 de marzo de 2014, a don Jaime Rodrigo Romero Álvarez, RUN 13.838.776-3, en el cargo de Subsecretario de Vivienda y Urbanismo, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones.
