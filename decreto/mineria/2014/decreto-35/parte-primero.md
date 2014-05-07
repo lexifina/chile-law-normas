@@ -1,0 +1,1 @@
+Artículo primero: Acéptase a contar del 1º de abril de 2014, la renuncia no voluntaria presentada por don Andrés Mac-Lean Vergara, RUT Nº 5.592.455-4, al cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, categoría 1º de la Planta Directiva.
