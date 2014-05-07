@@ -1,2 +1,0 @@
-Modifícase la resolución (E) Nº 419 , modificada por la resolución (E) Nº 861, ambas de la Gerencia de Competitividad y de 2013, que regula el "Programa de Apoyo a los Centros Chile Emprende", reemplazando el segundo párrafo de su numeral 3, denominado "Costo de Administración", por el siguiente:
-"Se considerarán gastos asociados la adquisición y arrendamiento de bienes muebles, salvo vehículos motorizados, así como la habilitación de bienes inmuebles asociados al funcionamiento del programa."
