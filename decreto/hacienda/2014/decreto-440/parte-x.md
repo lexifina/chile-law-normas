@@ -1,0 +1,2 @@
+1º.- Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Erwin Gudenschwager Jiménez, RUT Nº 8.742.947-4, al cargo de Secretario Regional Ministerial, de la Planta Directiva de la Secretaría y Administración General del Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la IX Región de la Araucanía.
+2º.- Declárase que el funcionario antes mencionado no se encuentra sujeto a sumario administrativo, ni tiene cargos pendientes.
