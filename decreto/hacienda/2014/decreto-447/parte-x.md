@@ -1,0 +1,2 @@
+Nómbrase a contar del 11 de marzo de 2014 a don Eric Parrado Herrera, RUT Nº 7.966.683-1, en el cargo de Superintendente de Bancos e Instituciones Financieras, quien por razones impostergables de buen servicio deberá asumir de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que irroga el presente decreto al presupuesto de la Superintendencia de Bancos e Instituciones Financieras: Partida 08, Capítulo 11, Programa 01, Subtítulo 21, Ítem 01, Asignación 001.
