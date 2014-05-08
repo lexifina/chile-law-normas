@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Arauco, VIII Región, señal distintiva XQC-494, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Compañía de Radio y Televisión Nuevo Mundo S.A., RUT Nº 99.510.820-8.
