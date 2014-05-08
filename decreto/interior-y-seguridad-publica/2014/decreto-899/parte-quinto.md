@@ -1,0 +1,1 @@
+Artículo quinto. El Delegado Presidencial cumplirá las labores encomendadas sin perjuicio de las atribuciones legales de los respectivos ministerios, subsecretarías, organismos o servicios públicos involucrados.
