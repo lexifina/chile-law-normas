@@ -1,0 +1,1 @@
+Artículo primero. Desígnase, a contar del 19 de marzo de 2014, como Delegado Presidencial para los Recursos Hídricos a don Reinaldo Ruiz Valdés, cédula nacional de identidad Nº 5.794.184-7, en adelante el "Delegado Presidencial", quien por razones impostergables de buen servicio asumirá sus funciones desde la fecha señalada, sin esperar la total tramitación del presente decreto.
