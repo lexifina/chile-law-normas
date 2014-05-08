@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Los Vilos, IV Región, señal distintiva XQA-313, individualizada en la letra f) de los Vistos, cuyo titular era Sociedad Radiodifusora El Choapa Limitada, RUT Nº 78.620.750-9.
