@@ -1,0 +1,1 @@
+Artículo sexto. Los órganos de la Administración del Estado y sus funcionarios podrán prestar, dentro del ámbito de sus respectivas competencias y atribuciones, la colaboración que el Delegado Presidencial requiera para el cumplimiento de su cometido.
