@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por D. Pablo Rolando Mardones Hennicke, RUN: 8.255.186-7, al cargo de Secretario Regional Ministerial de Salud de la Región de Aysén del General Carlos Ibáñez del Campo, Titular, grado 2º EUS.
+2. Déjase establecido que la persona en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo.
