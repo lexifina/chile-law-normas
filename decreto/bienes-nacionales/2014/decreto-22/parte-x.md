@@ -1,0 +1,2 @@
+Acéptase a contar del 11 de marzo de 2014, la renuncia voluntaria de doña María del Pilar Barrientos Hernández (RUN 9.225.586-7), a su cargo de Secretaria Regional Ministerial, grado 4º EUR, de la Planta de Directivos de este Ministerio, con residencia en Iquique.
+Se deja constancia que doña María del Pilar Barrientos Hernández no se encuentra sujeta a investigación sumaria ni sumario administrativo.
