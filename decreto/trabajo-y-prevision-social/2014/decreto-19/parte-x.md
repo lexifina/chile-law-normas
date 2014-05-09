@@ -1,0 +1,2 @@
+1. Acéptese, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por don Pablo Ignacio García Gajardo, cédula de identidad Nº 13.014.478-0, al cargo de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región de Antofagasta, Grado 4º de la EUS, de la Subsecretaría del Trabajo.
+2. Déjese establecido que don Pablo Ignacio García Gajardo, no se encuentra sometido a sumario administrativo ni a medida disciplinaria alguna.
