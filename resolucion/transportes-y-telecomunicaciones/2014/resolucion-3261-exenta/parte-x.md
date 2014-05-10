@@ -1,0 +1,4 @@
+1.- Prohíbase, desde el día 9 de mayo de 2014, hasta el día 23 de septiembre de 2014, la circulación de todo tipo de vehículos motorizados por la calzada oriente de Av. Santa Rosa, entre Thomas Sommerscales y Av. Chiloé, de las comunas de Puente Alto, La Pintana y San Bernardo.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia, los destinados a cumplir funciones en las obras relacionadas con la construcción del proyecto "Habilitación Corredor Transporte Público Santa Rosa Sur Extensión" y, aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
+3.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
