@@ -1,0 +1,1 @@
+Déjase sin efecto, a contar del 11 de marzo de 2014, el decreto Nº 40, de 2011, del Ministerio de Agricultura , que designó Director Nacional del Instituto de Investigaciones Agropecuarias a don Pedro Bustos Valdivia.
