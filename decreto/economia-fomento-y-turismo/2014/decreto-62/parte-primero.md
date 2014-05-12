@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Pablo Galilea Carrillo, RUT Nº 7.726.389-6, al cargo de Subsecretario de Pesca y Acuicultura, el que fue designado mediante decreto supremo Nº 119, de fecha 11 de marzo de 2010, del Ministerio de Economía, Fomento y Turismo .
