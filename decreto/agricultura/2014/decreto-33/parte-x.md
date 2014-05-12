@@ -1,0 +1,2 @@
+Acéptase a contar del 11 de marzo de 2014, la renuncia presentada por don Raúl Rudolphi Altaner, RUT Nº 10.883.798-K, a su cargo de Secretario Regional Ministerial de Agricultura de la Región de Aysén del General Carlos Ibáñez del Campo, titular de la planta de Directivos de la Subsecretaría de Agricultura, en el grado 5º de la EUS.
+La persona antes citada no se encuentra sometida a sumario administrativo.
