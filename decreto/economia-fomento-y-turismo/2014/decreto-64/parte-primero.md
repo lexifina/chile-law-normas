@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria, presentada por don Tomás Flores Jaña, RUT Nº 10.010.774-0, al cargo de Subsecretario de Economía y Empresas de Menor Tamaño, en el que fue designado mediante decreto supremo Nº118, de fecha 11 de marzo de 2010 .
