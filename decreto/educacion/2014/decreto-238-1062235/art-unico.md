@@ -1,0 +1,2 @@
+Artículo único: Autorízase la extracción desde el territorio nacional, por un plazo máximo de 8 meses, de la "Cápsula Fénix 2", perteneciente a la colección del Museo Regional de Atacama, para su exhibición en Italia en la "XIV Bienal de Arquitectura en Venecia", entre los días 7 de junio y 23 de noviembre de 2014.
+La cápsula, cuya salida se autoriza, se individualiza como a continuación se indica:
