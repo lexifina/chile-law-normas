@@ -1,0 +1,1 @@
+Artículo tercero: El listado de instalaciones de subtransmisión determinadas conforme al artículo primero del presente decreto, deberá estar disponible a más tardar el siguiente día hábil despúes de publicado el presente decreto, en forma permanente y gratuita para todos los interesados, en formato Excel (*.xls), en el sitio web de la Comisión Nacional de Energía, www.cne.cl.
