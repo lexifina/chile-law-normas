@@ -1,0 +1,2 @@
+1.- Derógase el decreto exento (V. y U.) Nº 1.001, de 2012 .
+2.- Establécese que durante la ausencia o impedimento del Secretario Regional Ministerial de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4 EUR, éste será subrogado por don José Daniel Sanhueza Moneva, RUN Nº 6.777.235-0, profesional grado 8 EUR, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
