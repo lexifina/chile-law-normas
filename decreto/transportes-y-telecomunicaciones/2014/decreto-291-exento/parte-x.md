@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la ciudad de Tocopilla, II Región, señal distintiva XQA-42, individualizada en la letra f) de los Vistos, cuyo titular era don Ernesto Troncoso Alballay, RUT Nº 7.462.388-3.
