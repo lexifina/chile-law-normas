@@ -1,0 +1,2 @@
+1.- Prorrógase la fecha de cumplimiento del artículo 45 del decreto supremo 212/1992 Subtrans, establecida por resolución exenta 3.583/2007 , modificada por las resoluciones Nos 1.480/2009, 620/2010, 2.738/2010, 491/2012, 3.461/2012 y 967/2013, todas de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, hasta el 1 de noviembre de 2015.
+2.- La presente resolución entrará en vigencia a contar desde la fecha de su publicación.
