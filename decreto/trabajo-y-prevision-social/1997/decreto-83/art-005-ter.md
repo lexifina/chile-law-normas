@@ -1,0 +1,1 @@
+Artículo 5º ter.- El Consejo Administrativo del Servicio de Bienestar, podrá implementar una política que permita tramitar, gestionar y recibir ingresos a través de donaciones y/o legados al Servicio de Bienestar, con el fin de aumentar sus ingresos.
