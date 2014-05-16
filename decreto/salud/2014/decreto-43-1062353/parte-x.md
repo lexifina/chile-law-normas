@@ -1,0 +1,2 @@
+1º Acéptase la renuncia voluntaria presentada por D. María Soledad Velásquez Urrutia, CI Nº 9.445.810-2, a contar del 11 de marzo de 2014, en el cargo de Superintendente de Salud, directivo, grado 1º E.O.F. y con 1% de Asignación de Alta Dirección Pública, que servía en calidad de suplente, en forma transitoria y provisional.
+2º Déjase establecido que la profesional en referencia no se encuentra sujeta a sumario administrativo ni acogida a reposo preventivo.
