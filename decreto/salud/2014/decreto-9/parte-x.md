@@ -1,0 +1,2 @@
+1.- Pone término a la designación de don Carlos Vera Bugueño, RUN 10.556.926-2, en el cargo de Director de Primer Nivel de la Planta Directiva del Servicio de Salud Concepción, grado 2 EUS, designado en calidad provisional y transitoria, a contar del 21 de noviembre 2013, por renuncia voluntaria.
+2.- El Sr. Carlos Vera Bugueño asume su cargo titular de Director del Servicio de Salud Biobío, grado 2 EUS, 80% asignación de Alta Dirección Pública, a contar del 4 de febrero de 2014.
