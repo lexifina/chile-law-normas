@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 1 día, el 19 de febrero del año 2014, para que reemplace al señor Alfredo Moreno Charme, Ministro de Relaciones Exteriores, a don Cristian Larroulet Vignau, Ministro Secretario General de la Presidencia.
