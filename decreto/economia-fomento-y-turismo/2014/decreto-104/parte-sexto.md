@@ -1,0 +1,1 @@
+Artículo sexto: Desígnase, a contar del 28 de marzo de 2014, a don Juan Carlos Latorre Carmona, RUT Nº 5.864.125-1, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
