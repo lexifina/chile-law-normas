@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 1 de abril de 2014, la renuncia no voluntaria presentada por don Julio Poblete Costa, RUT Nº 6.601.927-6, al cargo de Director Nacional del Servicio Nacional de Geología y Minería, Categoría 1º de la Planta Directiva.
