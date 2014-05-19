@@ -1,0 +1,1 @@
+Artículo quinto: Desígnase, a contar del 28 de marzo de 2014, a don Christian Larraín Pizarro, RUT Nº 7.015.275-4, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
