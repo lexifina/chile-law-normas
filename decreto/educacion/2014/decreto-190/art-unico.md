@@ -1,0 +1,1 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico los archivos documentales, fotográficos y de prensa del diario La Nación, ubicados en la Biblioteca Nicanor Parra de la Universidad Diego Portales, situada en calle Vergara 324, de la comuna y provincia de Santiago, Región Metropolitana.
