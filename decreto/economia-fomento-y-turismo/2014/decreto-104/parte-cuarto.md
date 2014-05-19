@@ -1,0 +1,2 @@
+Artículo cuarto: Desígnase, a contar del 28 de marzo de 2014, a don Carlos Álvarez Voullieme, RUT Nº 8.970.274-7, en calidad de miembro del Consejo Directivo del Sistema de Empresas -SEP- de la Corporación de Fomento de la Producción.
+Don Carlos Álvarez Voullieme reemplazará a don Domingo Cruzat Amunátegui y será el Presidente de dicho Comité, de acuerdo a lo dispuesto en el 2A, letra a) de la citada resolución Nº 381, de 2012, del Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción.
