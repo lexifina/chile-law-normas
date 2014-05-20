@@ -1,0 +1,2 @@
+1. Nómbrase, a contar del 11 de abril de 2014, a don Ricardo Alejandro Solari Saavedra, RUT Nº 7.104.027-5, como Presidente del Directorio de la Empresa Televisión Nacional de Chile, de acuerdo a lo establecido en el literal a) del artículo 4º de la ley Nº 19.132.
+2. Por razones de buen servicio, quien por este acto se nombra deberá asumir en la fecha indicada, sin esperar la total tramitación del presente decreto.
