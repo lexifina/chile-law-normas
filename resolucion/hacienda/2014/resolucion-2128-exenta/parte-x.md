@@ -1,0 +1,2 @@
+1. Delégase en los Directores Regionales Tesoreros y Tesoreros Provinciales del país las funciones del Tesorero General de la República establecidas en los artículos 147 y 156 del Código de Minería y la establecida en el artículo 129 bis 12 del Código de Aguas, para ser ejercidas en el territorio jurisdiccional de sus regiones, provincias, comunas y agrupaciones de provincias y comunas, según corresponda.
+2. Déjese sin efecto la resolución exenta Nº 127, de 15 de enero de 2013 .
