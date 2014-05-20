@@ -1,0 +1,1 @@
+Certifícase la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQK-207, para la comuna de Peumo, VI Región, por renuncia de su titular, sociedad A&F Broadcast System Limitada, RUT Nº 77.732.690-2, de conformidad con lo dispuesto en el artículo 23º de la ley.
