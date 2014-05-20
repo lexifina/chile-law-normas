@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Emilio René Rodríguez Ponce, RUT Nº 9.070.708-6, al cargo de Rector de la Universidad de Tarapacá.
