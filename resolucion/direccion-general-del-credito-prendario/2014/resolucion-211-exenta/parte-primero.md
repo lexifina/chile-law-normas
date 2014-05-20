@@ -1,0 +1,1 @@
+Primero: Créase la Unidad de Crédito de Quilpué de la Dirección General del Crédito Prendario, que funcionará en las dependencias ubicadas en calle Freire número mil doscientos ochenta y cuatro, de dicha comuna.
