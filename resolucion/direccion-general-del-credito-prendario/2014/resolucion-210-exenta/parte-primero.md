@@ -1,0 +1,1 @@
+Primero: Créase la Unidad de Crédito de Puente Alto de la Dirección General del Crédito Prendario, que funcionará en las dependencias ubicadas en los locales 103 a 108 y 201 a 203 del inmueble ubicado en calle Manuel Rodríguez número 53, de dicha comuna.
