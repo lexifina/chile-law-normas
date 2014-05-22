@@ -1,0 +1,7 @@
+ACEPTA RENUNCIA VOLUNTARIA DE DON JUAN IGNACIO PIÑA ROCHEFORT AL CARGO DE SUBSECRETARIO DE JUSTICIA
+Santiago, 11 de marzo de 2014.- Hoy se decretó lo que sigue:
+Núm. 184.- Vistos: Estos antecedentes y lo dispuesto en el decreto Nº 100, de 2005, que fija el texto refundido, coordinado y sistematizado de la Constitución Política de la República de Chile; en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; en el decreto Nº 83, de 1 de febrero de 2013, del Ministerio de Justicia; en el decreto ley Nº 3.346, de 1980, que fija el texto de la Ley Orgánica del Ministerio de Justicia; en el decreto Nº 1.597, de 1980, Reglamento Orgánico del Ministerio de Justicia; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y en la carta de renuncia voluntaria de Juan Ignacio Piña Rochefort, de 5 de marzo de 2014.
+Considerando:
+1. Que mediante decreto Nº 83, de 1 de febrero de 2013, del Ministerio de Justicia, se decretó el nombramiento de Juan Ignacio Piña Rochefort, RUN Nº 10.032.728-7, en el cargo de Subsecretario de Justicia, grado Cº de la EUS, de la Secretaría y Administración General del Ministerio de Justicia, a contar del 17 de enero de 2013.
+2. Que la autoridad antes individualizada presentó su renuncia voluntaria al cargo señalado precedentemente a contar del día 11 de marzo de 2014.
+Decreto:
