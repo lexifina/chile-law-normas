@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2014, como Subsecretario de Prevención del Delito a don Antonio Frey Valdés (RUT 15.320.344-K), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
