@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria, presentada por don Daniel Pardo López, RUT Nº 14.639.189-3, al cargo de Subsecretario de Turismo, en el que fue designado mediante decreto supremo Nº 107, de fecha 4 de julio de 2013 .
