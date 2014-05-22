@@ -1,0 +1,1 @@
+Acéptase, a contar del día 11 de marzo de 2014, la renuncia voluntaria presentada por Juan Ignacio Piña Rochefort, RUN Nº 10.032.728-7, Subsecretario de Justicia, grado Cº de la EUS, de la Secretaría y Administración General del Ministerio de Justicia.
