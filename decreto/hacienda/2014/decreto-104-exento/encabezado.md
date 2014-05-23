@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO Y DECLARA INTERNACIONAL LA "LXXXIV EXPOSICIÓN AGRÍCOLA, GANADERA, INDUSTRIAL Y COMERCIAL DE TEMUCO, EXPOSOFO 2014 - FERIA INTERNACIONAL AGROALIMENTARIA DE LA ARAUCANÍA"
+Núm. 104 exento.- Santiago, 25 de marzo de 2014.- Vistos: La solicitud del Presidente de la Sociedad de Fomento Agrícola de Temuco, Asociación Gremial, y sus antecedentes, y lo dispuesto en la ley Nº 11.534; en el decreto Nº 159, de 1979, del Ministerio de Hacienda; en el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
