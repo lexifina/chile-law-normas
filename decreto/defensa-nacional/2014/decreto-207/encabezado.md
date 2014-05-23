@@ -1,0 +1,5 @@
+NOMBRA EN CARÁCTER DE TRANSITORIO Y PROVISIONAL A DON CRISTIAN ALFONSO ROJAS GRUZMACHER EN EL CARGO DE VICEPRESIDENTE EJECUTIVO DE LA CAJA DE PREVISIÓN DE LA DEFENSA NACIONAL
+Santiago, 14 de marzo de 2014.- Con esta fecha S.E. ha decretado lo siguiente:
+Núm. 207.- Vistos: La Constitución Política de la República de Chile (Art. 32 Nº 10); ley Nº 19.882; el DFL (H) Nº 29, de 2004; el DFL (H) Nº 48, de 2003; el DFL (G) Nº 31, de 1953; el DS (H) Nº 86, de 2007; el DS (MDN) Nº 206, de 2014; la resolución 1.600, de 30.Oct.2008, de la Contraloría General de la República, y
+Considerando: Que conforme a lo preceptuado en el artículo quincuagésimo noveno de la ley Nº 19.882, de haber cargos de alta dirección vacantes, cualquiera sea el número de los que se encuentren en esta condición, la autoridad facultada para hacer el nombramiento podrá proveerlos transitoria y provisoriamente, en tanto se efectúe el proceso de selección pertinente, con personas que cumplan con los requisitos legales y los perfiles exigidos para desempeñarlos.
+Decreto:
