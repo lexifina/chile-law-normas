@@ -1,0 +1,2 @@
+Acéptase, a contar del 1 de abril de 2014, la renuncia voluntaria presentada por don Hugo Eduardo Portilla Rodríguez, RUT 5.890.301-9, a su contratación asimilada a grado 2º de la EUS, en el Ministerio de Agricultura, autorizada según decreto exento Nº 33 y prorrogada según lo establecido en los decretos exentos Nº 657, de 2010, Nº 663, de 2010, Nº 15 y Nº 260, de 2013, Nº 456, de 2013, del Ministerio de Agricultura.
+La persona antes citada no se encuentra sometida a sumario administrativo.
