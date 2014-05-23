@@ -1,0 +1,2 @@
+1.- Apruébase "Formulario Electrónico de Notificación en Línea de Farmacovigilancia", el que se incluye en formato impreso como anexo a la presente resolución.
+2.- Téngase el "Formulario Electrónico de Notificación en Línea de Farmacovigilancia" como parte integrante del Instructivo para la Notificación de Sospechas de Reacciones Adversas a Medicamentos, aprobado por resolución exenta Nº 2.298, de fecha 6 de septiembre de 2012, del Instituto de Salud Pública de Chile .
