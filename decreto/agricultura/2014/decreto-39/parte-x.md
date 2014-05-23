@@ -1,0 +1,5 @@
+1.- Desígnase transitoria y provisionalmente, a contar del 11 de marzo de 2014, en el cargo de Director Nacional del Servicio Agrícola y Ganadero, grado 3º de la Escala Única de Remuneraciones, a don Ángel José del Tránsito Sartori Arellano, RUT Nº 5.925.028-0, quien asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a percibir los beneficios del Estatuto Administrativo, cuando correspondan, y la asignación de alta dirección pública, contemplada en la ley Nº 19.882 y autorizada por decreto con fuerza de ley Nº 10, de 2003, del Ministerio de Hacienda, que asciende a un 83% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Sartori.
+4.- Declárase que el señor Sartori deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Servicio Agrícola y Ganadero.
