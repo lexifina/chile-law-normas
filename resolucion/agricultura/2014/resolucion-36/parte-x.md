@@ -1,0 +1,5 @@
+1. Nómbrase a don Francisco Rojas Díaz, RUT 13.358.213-4, a contar del 17 de marzo de 2014 y hasta el 17 de septiembre del mismo año, en calidad de suplente en el cargo de Secretario Regional de Agricultura, Región de Coquimbo, grado 4º de la Escala Única de Sueldos.
+2. La persona que se contrata se desempeñará en la Secretaría Regional Ministerial de Agricultura de la Región de Coquimbo y asumirá sus funciones a contar de la fecha establecida en el Nº 1 de esta resolución, sin esperar la total tramitación de ésta.
+3. El Sr. Francisco Rojas Díaz deberá rendir la fianza correspondiente.
+4. Déjase establecido que don Francisco Rojas Díaz percibirá, además de las remuneraciones correspondientes al grado que se le asimila su contratación, la asignación de responsabilidad superior a que se refieren los artículos 6º y 7º del decreto ley Nº 1.770, de 1977, y la Asignación Profesional estipulada en la ley Nº 19.185, de 1992, ambas del Ministerio de Hacienda.
+5. El gasto que demande el cumplimiento de esta resolución se imputará al presupuesto de la Subsecretaría de Agricultura, para el año 2014, Subtítulo 21, Ítem 03, Asignación 005.
