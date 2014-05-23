@@ -1,0 +1,3 @@
+Nómbrase, a contar de la fecha del presente decreto, a don Hernán Frigolett Córdova, RUT Nº 6.367.513-K, en el cargo de Tesorero General, de la Planta de Directivos del Servicio de Tesorerías, grado 1B de la Escala Única de Sueldos, transitoria y provisoriamente, en tanto no se resuelva el proceso de selección correspondiente destinado a proveer dicho cargo con un titular.
+Por razones impostergables de buen servicio, don Hernán Frigolett Córdova deberá asumir sus funciones en la fecha indicada, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que irroga el presente decreto a la Partida 08, Capítulo 05, Programa 01, Subtítulo 21 "Gastos en Personal", del Presupuesto del Servicio de Tesorerías.
