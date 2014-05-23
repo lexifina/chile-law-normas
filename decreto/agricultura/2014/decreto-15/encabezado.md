@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA PRESENTADA POR DON HUGO EDUARDO PORTILLA RODRÍGUEZ A SU CONTRATACIÓN ASIMILADA A GRADO 2º EUR EN LA SUBSECRETARÍA DE AGRICULTURA
+Núm. 15.- Santiago, 6 de marzo de 2014.- Visto: El decreto Nº 33; los decretos exentos Nº 657, de 2010, Nº 663, de 2011, Nº 15 y Nº 260, de 2013, Nº 456, de 2013, todos del Ministerio de Agricultura; el DFL Nº 294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura; lo dispuesto en el Nº 7 del artículo 32º de la Constitución Política de la República, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
