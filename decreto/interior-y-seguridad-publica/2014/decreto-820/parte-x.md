@@ -1,0 +1,1 @@
+Declárase vacante, a contar de esta fecha, el cargo de Director Nacional del Servicio para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol, grado 1º C EUS, del ya mencionado organismo, que sirvió hasta hoy doña María Francisca Florenzano Valdés (RUT: 7.047.502-2).
