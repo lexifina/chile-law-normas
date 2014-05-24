@@ -1,0 +1,3 @@
+DESIGNA VICEPRESIDENTE EJECUTIVO DE LA EMPRESA NACIONAL DE MINERÍA A DON ROBERTO DE GROOTE GONZÁLEZ
+Núm. 33.- Santiago, 26 de marzo de 2014.- Vistos: La renuncia presentada a S.E. la Presidenta de la República con fecha 21 de marzo de 2014; lo dispuesto en el DFL Nº 153, de 1960, del Ministerio de Hacienda, y sus modificaciones; el artículo 32 número 10 de la Constitución Política de la República de Chile; el decreto supremo Nº 25, de 9 de mayo de 2013, y la resolución Nº 1.600, de fecha 30 de octubre de 2008, de la Contraloría General de la República, y en uso de las facultades que me confiere la ley,
+Decreto:
