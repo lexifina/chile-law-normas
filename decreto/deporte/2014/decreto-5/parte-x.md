@@ -1,0 +1,2 @@
+Nómbrase, a contar del 11 de marzo de 2014, a doña Nicole Alejandra Sáez Pañero, RUN 16.096.287-9, en el cargo de Subsecretaria, grado C - EUS, quien por razones de buen servicio deberá asumir de inmediato sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01 (Sueldos y Sobresueldos) del Presupuesto de Entradas y Gastos de esta Institución.
