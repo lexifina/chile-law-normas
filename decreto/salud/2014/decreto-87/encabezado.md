@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA DE LA DIRECTORA SUPLENTE DEL SERVICIO DE SALUD COQUIMBO DRA. ANA FARÍAS ASTUDILLO
+Núm. 87.- Santiago, 21 de abril de 2014.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; el artículo 52 de la ley Nº 19.880, y con el objeto de regularizar la situación administrativa y teniendo presente la renuncia voluntaria presentada por la Dra. Ana Farías Astudillo al cargo de Directora Suplente, provisional y transitoria, del Servicio de Salud Coquimbo,
+Decreto:
