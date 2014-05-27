@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la ciudad de Licanray, IX Región, señal distintiva XQD-196, individualizada en la letra f) de los Vistos, cuyo titular era sociedad Comunicaciones Felipe Arturo Lagos Contreras Empresa Individual de Responsabilidad Limitada, RUT Nº 76.646.930-2.
