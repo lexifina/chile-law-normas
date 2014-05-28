@@ -1,0 +1,5 @@
+1. Autorízase a la entidad denominada "Fundación Nuestros Hijos", para realizar una colecta pública en todo el territorio nacional, los días 29 y 30 de agosto de 2014.
+2. Las utilidades producto de esta colecta, servirán para financiar los programas de ayuda a los niños enfermos de cáncer de escasos recursos y la construcción de infraestructura médica.
+3. Las erogaciones sólo podrán recibirse en alcancías numeradas y controladas por el Intendente o Gobernador respectivo o las personas que se designen en su representación.
+4. La referida institución deberá remitir al Ministerio del Interior y Seguridad Pública, dentro del plazo de sesenta días, contados desde la fecha de realización de la colecta, un informe detallado y documentado de los ingresos obtenidos y de su inversión, en cumplimiento de lo establecido en el artículo 3º letra c), del DS Nº 955 y adjuntando a este el acta referida en el artículo 27º del mismo decreto.
+5. La autorización que se concede mediante el presente decreto exento a la entidad recurrente, la obliga a cumplir con las disposiciones que establece el DS Nº 955, de 1974, del Ministerio del Interior.
