@@ -1,0 +1,1 @@
+Artículo tercero.- La opción a que se refieren los números 3) y 4) del artículo 1º sólo podrá ser ejercida dentro de los cuatro meses siguientes a la fecha de publicación de la presente ley en el Diario Oficial.".
