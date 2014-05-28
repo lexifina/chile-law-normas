@@ -1,0 +1,3 @@
+1.- Desígnase, a contar del 1 de abril de 2014, a don Ulises Retamal Casanova, RUN Nº 6.509.977-2, Ingeniero Comercial, en calidad Transitoria y Provisionalmente, en el cargo de Director Ejecutivo del Instituto Nacional de Hidráulica del Ministerio de Obras Públicas, Jefe Superior de Servicio, Grado 2º de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Establécese que por razones impostergables de buen servicio, el profesional precitado deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+3.- Páguense las remuneraciones correspondientes con cargo al Subtítulo 21 de la Ley de Presupuestos año 2014, asignados al Instituto Nacional de Hidráulica.
