@@ -1,0 +1,2 @@
+Por resolución DGTM. y MM Ord. Nº 8330/3 Vrs., del 6 de mayo de 2014, se aprueba la Circular A-42/007, de la misma fecha, que aprueba programa de curso de técnicas de primeros auxilios orientado al buceo deportivo y profesional, dirigido a instituciones de educación reconocidas por el Estado y Organismos Técnicos de Capacitación (OTEC) que cumplan con los requisitos.
+El texto íntegro de esta Circular está publicado en la página web de la Dirección General del Territorio Marítimo y de Marina Mercante (www.directemar.cl).
