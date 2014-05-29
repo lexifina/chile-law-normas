@@ -1,0 +1,3 @@
+Habiéndose cumplido con lo establecido en el Nº 1º del Artículo 93 de la Constitución Política de la República y por cuanto he tenido a bien aprobarlo y sancionarlo; por tanto, promúlguese y llévese a efecto como Ley de la República.
+Santiago, 22 de mayo de 2014.- MICHELLE BACHELET JERIA, Presidenta de la República.- Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicacione.- Alberto Arenas De Mesa, Ministro de Hacienda.- Ximena Rincón González, Ministra Secretaria General de la Presidencia.- Álvaro Elizalde Soto, Ministro Secretario General de Gobierno.
+Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Pedro Huichalaf Roa, Subsecretario de Telecomunicaciones.
