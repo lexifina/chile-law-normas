@@ -1,0 +1,1 @@
+Artículo quinto.- En el caso de las concesiones no contempladas en el artículo 3° transitorio de la ley N°19.131, el primer periodo de vigencia de las concesiones otorgadas en virtud del proceso a que se refiere el artículo tercero transitorio, será el tiempo que reste para el vencimiento del plazo original de la concesión transformada.
