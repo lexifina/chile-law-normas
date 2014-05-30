@@ -1,5 +1,5 @@
 I. Aplíquense los días viernes 23 y sábado 24 de mayo de 2014, las medidas sanitarias extraordinarias para la ciudad de Osorno, establecidas por resolución sanitaria Nº 611 de fecha 19 de mayo de 2014, por existir superación en los niveles de emisión MP 2.5, constituyendo episodio de Pre-Emergencia Ambiental.
-II. Modifíquese la letra c), del numeral II en lo resolutivo de la resolución sanitaria Nº 611 de fecha 19 de mayo de 2014, en el siguiente tenor:
+II. Modifíquese la letra c), del numeral II en lo resolutivo de la resolución sanitaria Nº 611 de fecha 19 de mayo de 2014 , en el siguiente tenor:
 c) Prohibición de funcionamiento de fuentes fijas industriales que usen como combustible leña y otros derivados, tales como aserrín, chips, despuntes, etc., y carbón dentro del radio urbano, entre las 18:00 y 24:00 hrs.
 III. Se mantiene vigente en todo lo demás, la resolución sanitaria Nº 611 de fecha 19 de mayo de 2014, en todo lo no modificado por la presente resolución.
 IV. Publíquese la presente resolución sanitaria en el Diario Oficial, Diario Austral de Osorno y en la página web de esta Autoridad Sanitaria.
