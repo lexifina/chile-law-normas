@@ -1,0 +1,3 @@
+I.- Modifíquese la resolución exenta Nº 620, de fecha 22 de mayo de 2014 , en su numeral I, en el sentido de que se pone término anticipado a las medidas sanitarias de Pre-Emergencia aplicadas para el día sábado 24 de mayo de 2014.
+II.- Se mantiene vigente la aplicación de las medidas sanitarias extraordinarias para el día viernes 23 de mayo de 2014, de acuerdo a lo resuelto por la resolución sanitaria Nº 620, de fecha 22 de mayo de 2014, por constituir un episodio de Pre-Emergencia Ambiental.
+III.- Publíquese la presente resolución sanitaria en el Diario Oficial y en la página web de esta Autoridad Sanitaria
