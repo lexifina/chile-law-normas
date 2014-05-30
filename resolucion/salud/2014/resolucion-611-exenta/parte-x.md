@@ -8,7 +8,7 @@ f) Se exceptúan de la prohibición de funcionamiento, dentro del perímetro def
 II.- Aplíquense las siguientes medidas sanitarias extraordinarias para la ciudad de Osorno, en episodios de Emergencia Ambiental:
 a) Prohibición de funcionamiento de todo tipo de quemas dentro del radio urbano y en un radio de 1 km. desde el límite urbano.
 b) Prohibición de funcionamiento de chimeneas de hogar abierto dentro del radio urbano.
-c) Prohibición de funcionamiento de fuentes fijas industriales que usen como combustible leña y carbón dentro del radio urbano, entre las 18:00 y 24:00 hrs.
+c) Prohibición de funcionamiento de fuentes fijas industriales que usen como combustible leña y otros derivados, tales como aserrín, chips, despuntes, etc., y carbón dentro del radio urbano, entre las 18:00 y 24:00 hrs.
 d) Prohibición de funcionamiento de fuentes fijas comerciales y de edificios comunitarios que utilicen como combustible leña, entre las 18:00 y las 24:00 hrs, en el perímetro definido por esta Autoridad Sanitaria en el considerando cuarto del presente acto administrativo.
 e) Prohibición de funcionamiento de artefactos unitarios a leña (cocinas, estufas, salamandras, etc.), entre las 18.00 y 24.00 hrs., en el perímetro definido por esta Autoridad Sanitaria en el considerando cuarto del presente acto administrativo.
 f) Se exceptúan de la prohibición de funcionamiento los establecimientos asistenciales, establecimientos educacionales y Establecimientos de Larga Estadía para Adultos Mayores (ELEAM).
