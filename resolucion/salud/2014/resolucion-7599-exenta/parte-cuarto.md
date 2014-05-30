@@ -1,0 +1,1 @@
+Cuarto: Establézcase que en periodos de Preemergencia, habrá alternancia de las Macro Zonas respecto de la prohibición señala en el Resuelvo Segundo, iniciándose ésta en la Macro Zona 1. En periodos de Emergencia, las prohibiciones regirán para ambas Macro Zonas, conjuntamente.
