@@ -1,0 +1,9 @@
+Tercero: En episodios de Preemergencia y Emergencia Ambiental, la prohibición señalada en el Resuelvo Segundo, es decir, el uso de calefactores, calderas y artefactos residenciales particulares, regirán en las siguientes Macro Zonas Urbanas de las comunas de Temuco y Padre Las Casas:
+. Macro Zona 1: Compuesta por el siguiente polígono:
+Avda. San Martín - Avda. Barros Arana - Avda. Balmaceda- Avda. Caupolicán - calle Bascuñan Santa María - Avda. Barros Arana - Camino Pumalal - Panamericana 5 Sur, Sector Los Cántaros - Hacienda Las Mariposas - todo el borde Sur-Este Cerro Ñielol - calle Monte Ararat - Avda. Gabriela Mistral - calle Chivilcán - Avda. Prieto Norte - Avda. Pedro de Valdivia - Avda. Gabriela Mistral - Avda. Andes - Avda. Luis Durand - calle Los Físicos - calle Los Músicos - calle Los Compositores - Avda. Los Creadores - Avda. Lomas del Carmen, continuando por el perímetro de este condominio hasta Avda. Gabriela Mistral. San Martín.
+. Macro Zona 2: Compuesta por los siguientes polígonos:
+1. Calle Los Músicos - calle Los Compositores - Avda. Los Creadores - Avda. Luis Durand - Camino Tromen Oeste kilómetro 2 - Estero Raluncoyán - calle Los Músicos.
+2. Avda. Gabriela Mistral - Avda. Inés de Suárez - Avda. Pablo Neruda - calle Arauco (Villa Santa Teresa) - Ciclo Vía - Avda. Caupolicán - Avda. Manuel Recabarren - proyección Camino Botrolhue. Se exceptúa Villa Vista Verde.
+3. Barrio Cautín, ubicado al norte de la Avda. Guido Beck de Ramberga (entre pasaje Huenalihuen - Avda. Costanera y pasaje Cheuque), incluida Población Indus, de la comuna de Padre Las Casas.
+4. Villa Parque Pilmaiquén y Villa Parque Pilmaiquén Oriente.
+5. Villa Santa Catalina, Villa Pulmahue II, Villa Pulmahue III, Villa Pulmahue IV, Villa Pulmahue V, Villa Pulmahue VI, Villa Pulmahue VII, Villa Pulmahue VIII, Villa Pulmahue IX, Villa Pulmahue X, Villa Pulmahue XI y Villa Pulmahue XII.
