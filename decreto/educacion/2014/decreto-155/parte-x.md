@@ -1,0 +1,3 @@
+1. Desígnase, en forma transitoria y provisional, en conformidad a lo dispuesto en el artículo quincuagésimo noveno de la ley Nº 19.882, a contar del 18 de marzo de 2014 y por el tiempo necesario, mientras se desarrolla y finaliza el concurso público que tendrá lugar para la provisión definitiva, a don Alan Trampe Torrejón, RUT 9.583.373-K, en el cargo de Director Nacional de Bibliotecas, Archivos y Museos, Directivo, grado 2º EUR.
+2. Señálese que el señor Trampe Torrejón, por razones impostergables de buen servicio, asumirá de inmediato sus funciones, sin esperar el total trámite del presente decreto.
+3. Impútense las remuneraciones correspondientes con cargo al Subtítulo 21, Gastos en Personal, de la Dirección de Bibliotecas, Archivos y Museos.
