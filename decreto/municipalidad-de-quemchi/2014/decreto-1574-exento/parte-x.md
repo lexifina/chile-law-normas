@@ -1,0 +1,4 @@
+Modifíquese Ordenanza de Derechos Municipales por Concesiones, Permisos, Servicios y Normas aprobada por decreto exento Nº 2.610, con fecha 25 de noviembre de 2003, en los siguientes términos:
+Cámbiese en el Título X "Derechos Municipales sobre el Transporte Público y Vehículos Particulares", en el número 10 letra a) por el siguiente texto:
+Nº 10: Los ingresos del recinto de inicio y término del Servicio de Locomoción Colectiva Rural de Quemchi, estarán constituidos por los siguientes derechos:
+a. Derecho a uso de losa por buses de pasajeros: 1,2 % de la UTM por cada ocasión que se utilice la losa del terminal, lo cual deberá ser cancelado en su totalidad a más tardar el último día hábil de cada mes, lo que será comprobado por un Fiscalizador Municipal los primeros días del mes siguiente, mediante copia de la Orden de Ingreso Municipal.
