@@ -1,0 +1,1 @@
+Artículo octavo: Las autoridades y directivos de los órganos de la Administración del Estado prestarán a la Comisión, dentro del ámbito de sus respectivas competencias, toda la colaboración e información que éste les solicite.
