@@ -1,0 +1,1 @@
+Artículo séptimo: El Ministerio de Hacienda y de Trabajo y Previsión Social, prestarán el apoyo técnico que sea necesario para el funcionamiento de la Comisión. Con todo, los actos administrativos que se requieran para el adecuado funcionamiento de la Comisión serán emitidos a través del Ministerio del Trabajo y Previsión Social.
