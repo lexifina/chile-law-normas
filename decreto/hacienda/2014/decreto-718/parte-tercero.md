@@ -1,0 +1,1 @@
+Artículo tercero: La Comisión deberá velar porque las propuestas que formule sean relevantes, concretas, eficaces, eficientes y viables, y por la coherencia interna de todas ellas, precisando la gradualidad para su implementación. Asimismo, deberá velar porque ellas cuenten con viabilidad financiera, política e institucional.
