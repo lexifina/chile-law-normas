@@ -1,0 +1,3 @@
+Modifíquese Ordenanza Municipal de los Derechos Municipales por Concesiones, Permisos, Servicios y Normas, aprobada por decreto exento Nº 2.610, con fecha 25 de noviembre de 2003, en los siguientes términos:
+1º) Agréguese en el Título IV Derechos Municipales sobre Rentas y Patentes, artículo 5º, punto Nº 17 uso local comercial en feria campesina, posterior a la letra c), después del punto aparte, un párrafo con el siguiente texto:
+"Sin embargo, entre los meses de abril a octubre se cancelará solo el 60% de los montos establecidos en los puntos a), b) y c), situación que se aplicará solo a los locatarios que accedan al arriendo de la feria campesina".
