@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de abril de 2014, la renuncia presentada por don Rodrigo Valdés Pulido, RUT Nº 8.267.804-2, a su calidad de miembro del Comité Financiero establecido por el artículo 13 de la Ley Nº 20.128, en el que fuera designado por el decreto supremo de Hacienda Nº 282 , de 2014, en reemplazo de don Klaus Schmidt-Hebbel Dunker, hasta el 12 de agosto de 2014.
