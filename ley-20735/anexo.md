@@ -1,0 +1,7 @@
+Tribunal Constitucional
+Proyecto de ley que modifica algunos aspectos previsionales de las Fuerzas Armadas, Fuerzas de Orden y Seguridad Pública y Gendarmería de Chile, contenido en el Boletín Nº 8643-02
+La Secretaria del Tribunal Constitucional, quien suscribe, certifica que la Cámara de Diputados envió el proyecto de ley enunciado en el rubro, aprobado por el Congreso Nacional, a fin de que este Tribunal ejerciera el control preventivo de constitucionalidad respecto del artículo 23, contenido artículo primero y del tercero del mismo y que por sentencia de 31 de enero de 2014, en los autos Rol Nº 2621-14-CPR,
+Se declara:
+1º. Que los artículos 5º; 7º; inciso primero del artículo 8º hasta el punto seguido que figura a continuación de las expresiones "según corresponda"; artículo 9º; inciso primero del artículo 12º hasta el punto seguido que aparece a continuación de las expresiones "según corresponda"; inciso primero del artículo 14º hasta el punto seguido que figura a continuación de las expresiones "según corresponda"; inciso primero del artículo segundo transitorio y artículo quinto transitorio son normas orgánicas y constitucionales.
+2º. Que no se emitirá pronunciamiento respecto de las demás normas del proyecto examinado, por no referirse a materias propias de ley orgánica constitucional, conforme se ha razonado en el considerando decimoprimero.
+Santiago, 31 de enero de 2014.- Marta de la Fuente Olguín, Secretaria.
