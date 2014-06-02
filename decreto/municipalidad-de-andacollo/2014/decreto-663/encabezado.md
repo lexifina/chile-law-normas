@@ -1,0 +1,3 @@
+ORDENA EXPROPIACIÓN Y APRUEBA PLANO Y CUADRO DE EXPROPIACIÓN EN QUE SE REFIERE AL LOTE Nº 1; SECTOR BELLAVISTA, UBICADO EN ANDACOLLO, NECESARIO PARA LA OBRA: PAVIMENTACIÓN PASAJE SUBIDA CEMENTERIO NORTE
+Núm. 663.- Andacollo, 12 de mayo de 2014.- Vistos: Lo dispuesto en el artículo 19 Nº 24 de la Constitución Política de la República; artículo 4º del decreto ley 2.168 de 1978 Ley Orgánica de Procedimiento de Expropiaciones; artículo 3 letra c) y 27 de la Ley Orgánica Constitucional de Municipalidades; artículo 59 y sgtes. 83 y sgtes. de la Ley General de Urbanismo y Construcción; Plan Regulador de la comuna de Andacollo, publicado en el D.O. de 28 de abril de 1993,
+Decreto:
