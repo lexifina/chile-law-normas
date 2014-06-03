@@ -1,0 +1,3 @@
+1º Desígnase a D. Sebastián Ignacio Pavlovic Jeldres, C.I. Nº 12.862.681-6, en el cargo de Superintendente de Salud, directivo, grado 1º E.O.F. y con 1% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder de un período de un año, a contar del 11 de marzo de 2014, ambas fechas inclusive.
+2º El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3º Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto de la "Superintendencia de Salud".
