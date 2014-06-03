@@ -1,0 +1,1 @@
+Artículo único.- La obligación de utilizar una numeración única y correlativa para los decretos alcaldicios que se refieran a las materias indicadas en el artículo 2 de la resolución Nº 323, de 2013, de esta Contraloría General, regirá para la Municipalidad de Hualqui a contar del 1 de marzo de 2014.
