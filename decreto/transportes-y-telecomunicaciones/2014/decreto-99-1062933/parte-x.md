@@ -1,0 +1,1 @@
+Acéptase a contar 11 de marzo de 2014, la renuncia voluntaria a don Alberto Fernando Barrionuevo Pinto, RUN: 8.765.191-6, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Atacama, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
