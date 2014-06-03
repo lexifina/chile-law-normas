@@ -1,0 +1,1 @@
+Acéptase a contar 12 de marzo de 2014, la renuncia voluntaria a don Claudio Patricio Silva González, RUN 7.233.257-1, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Biobío, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
