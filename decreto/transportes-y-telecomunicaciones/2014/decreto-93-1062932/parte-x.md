@@ -1,0 +1,1 @@
+Acéptase a contar 11 de marzo de 2014, la renuncia voluntaria a don Alex Alfonso Bartsch Bórquez, RUN 6.919.936-4 al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Lagos, Grado 4º de la EUS de la Planta de la Subsecretaría de Transportes.
