@@ -1,0 +1,1 @@
+Acéptase a contar 11 de marzo de 2014, la renuncia voluntaria a doña Gloria del Carmen Basualto Mateluna, RUN: 6.853.666-9, al cargo de Secretaria Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
