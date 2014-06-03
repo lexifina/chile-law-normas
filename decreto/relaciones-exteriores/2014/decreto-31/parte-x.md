@@ -1,0 +1,1 @@
+1. Acéptase a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por el señor Ignacio Alejandro Larraín Arroyo (RUN Nº 7.013.734-8), al cargo de Director General Administrativo, con rango de Embajador grado 03 de la EUS, de la Planta de Secretaría y Administración General del Ministerio de Relaciones Exteriores.
