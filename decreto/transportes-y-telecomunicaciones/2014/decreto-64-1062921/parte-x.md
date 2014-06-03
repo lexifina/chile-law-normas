@@ -1,0 +1,1 @@
+Acéptase a contar 11 de marzo de 2014, la renuncia voluntaria a don Patricio Alejandro Escobar Neumann, RUN: 13.323.570-1 al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén del General Carlos Ibáñez del Campo, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
