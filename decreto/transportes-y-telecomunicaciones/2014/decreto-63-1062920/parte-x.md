@@ -1,0 +1,1 @@
+Acéptase a contar 11 de marzo de 2014, la renuncia voluntaria a don José Emilio Guzmán Cepeda, RUN: 6.611.151-2, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Arica y Parinacota, grado 4º de la E.U.S. de la Planta de la Subsecretaría de Transportes.
