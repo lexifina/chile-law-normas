@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria a don Sebastián José Camiruaga Marshall, RUN 9.989.317-6, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región del Libertador General Bernardo O'Higgins, grado 4º de la EUS, de la Planta de la Subsecretaria de Transportes.
