@@ -1,0 +1,1 @@
+Acéptase contar 11 de marzo de 2014, la renuncia voluntaria a don Jaime Raúl Valdebenito Alcocer, RUN: 6.437.974-7, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Antofagasta, grado 4º de la E.U.S., de la Planta de la Subsecretaría de Transportes.
