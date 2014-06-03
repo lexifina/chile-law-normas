@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria a don Carlos Fernando Navarrete Cortés, RUN 10.980.131-3, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Tarapacá, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
