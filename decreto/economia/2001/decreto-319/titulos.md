@@ -20,9 +20,9 @@ TITULO X Del transporte
 TITULO XI De los tratamientos terapéuticos
 TÍTULO XII DE LA PROFILAXIS
 TÍTULO XIII DE LAS AGRUPACIONES DE CONCESIONES Y DE LAS MACROZONAS
-TÍTULO XV Del establecimiento de las densidades de cultivo para las agrupaciones de concesiones de salmónidos
-TITULO XVI De los expertos
-TITULO XVII De los laboratorios de diagnóstico
-TÍTULO XVIII DE LA INFORMACIÓN
-TITULO XIX Disposiciones Varias
+TÍTULO XIV Del establecimiento de las densidades de cultivo para las agrupaciones de concesiones de salmónidos
+TITULO XV De los expertos
+TITULO XVI De los laboratorios de diagnóstico
+TÍTULO XVII DE LA INFORMACIÓN
+TITULO XVIII Disposiciones Varias
 Disposiciones transitorias
