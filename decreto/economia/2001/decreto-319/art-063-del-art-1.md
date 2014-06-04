@@ -1,1 +1,2 @@
-Artículo 63. DEROGADO.
+Artículo 63. El Servicio comunicará a la Subsecretaría la circunstancia de no haber aprobado el porcentaje de reducción de siembra incorporada al plan de manejo por ser inferior al propuesto, no contar con el quórum exigido, haber sido presentado el plan de manejo fuera de plazo o por el incumplimiento de cualquier otro requisito.
+De verificarse la condición indicada en el inciso anterior, la Subsecretaría deberá dictar la resolución de densidad de cultivo de la agrupación, quedando los titulares de los centros integrantes de la agrupación sometidos a ella, sin perjuicio de la reclamación que sea procedente de conformidad con el artículo 86 bis de la ley.
