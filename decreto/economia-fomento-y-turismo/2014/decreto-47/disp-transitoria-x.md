@@ -1,0 +1,1 @@
+Artículo transitorio. El porcentaje de reducción de siembra podrá ser aplicado a las agrupaciones de concesiones que inicien un nuevo período productivo tres meses después de la publicación de este decreto en el Diario Oficial.
