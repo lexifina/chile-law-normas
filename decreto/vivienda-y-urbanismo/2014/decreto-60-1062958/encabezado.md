@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA EXPROPIACIONES EN LA VIII REGIÓN DEL BIOBÍO, PARA LOS AÑOS 2014 Y SIGUIENTES, PARA LA EJECUCIÓN DEL PROYECTO MEJORAMIENTO COSTANERA COMUNA DE TIRÚA
+Santiago, 30 de mayo de 2014.- Hoy se decretó lo que sigue:
+Núm. 60.- Visto: El artículo 51 de la ley Nº 16.391, este último en su texto reemplazado por el artículo único del DL Nº 1.523, de 1976; el Nº 1.9 de la Parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983, agregado por la letra d) del artículo único del DS Nº 91 (V. y U.), de 1994; el Ordinario Nº 278, de 15 de mayo de 2014, del Jefe de la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo, que adjunta Informe Técnico de la Seremi Minvu y Plano de Expropiación del Serviu, ambos de la Región del Biobío, y demás antecedentes que se acompañan,
+Decreto:
