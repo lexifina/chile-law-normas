@@ -1,0 +1,35 @@
+FIJA ESTRUCTURA, NIVEL Y MECANISMO DE INDEXACIÓN DE LAS TARIFAS DE LOS SERVICIOS SUMINISTRADOS A TRAVÉS DE LAS INTERCONEXIONES POR VTR WIRELESS S.A.
+Santiago, 9 de enero de 2014.- Con esta fecha se ha decretado lo que sigue:
+Núm. 19.- Vistos:
+a) Lo dispuesto en el artículo 32º Nº 6 de la Constitución Política de la República;
+b) La Ley Nº 18.168, General de Telecomunicaciones, y sus modificaciones, en adelante e indistintamente la ley; particularmente, lo previsto en los artículos 24º bis, 25º y en su Título V;
+c) La ley 20.599, que regula la Instalación de Antenas Emisoras y Transmisoras de Servicios de Telecomunicaciones;
+d) La ley 20.285, sobre Acceso a la Información Pública;
+e) El decreto supremo Nº 4, de 2003, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción , que aprueba Reglamento que Regula el Procedimiento, Publicidad y Participación del Proceso de Fijación Tarifaria Establecido en el Título V de la Ley Nº 18.168, General de Telecomunicaciones;
+f) El decreto supremo Nº 381, de 1998, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que aprueba Reglamento para las Comisiones de Peritos constituidas de conformidad al Título V de la ley Nº 18.168;
+g) El decreto supremo Nº 50, de 1988, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Señalización Telefónica, y sus modificaciones;
+h) El decreto supremo Nº 45, de 1988, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Transmisión Telefónica, y sus modificaciones;
+i) El decreto supremo Nº 746, de 1999, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Encaminamiento Telefónico y sus modificaciones;
+j) El decreto supremo Nº 747, de 1999, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Plan Técnico Fundamental de Numeración Telefónica, y sus modificaciones;
+k) Lo dispuesto en el decreto supremo Nº 189, de 1994, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que aprueba Reglamento para el Sistema de Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia Nacional e Internacional, y sus modificaciones;
+l) Lo dispuesto en el decreto supremo Nº 425, de 1996, del Ministerio de Transportes y Telecomunicaciones, que aprueba el Reglamento del Servicio Público Telefónico, y sus modificaciones;
+m) Lo dispuesto en el decreto supremo Nº 510, de 2004, de los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Reconstrucción, que Establece el Contenido Mínimo y Otros Elementos de la Cuenta Única Telefónica, y Modifica Reglamento del Servicio Público Telefónico, y Reglamento para el Sistema Multiportador Discado y Contratado del Servicio Telefónico de Larga Distancia Nacional e Internacional, y sus modificaciones;
+n) Lo dispuesto en el decreto supremo Nº 379, de 2010, del Ministerio de Transportes y Telecomunicaciones, que aprueba Reglamento que Establece las Obligaciones para el Adecuado Funcionamiento del Sistema de Portabilidad de Números Telefónicos, y sus modificaciones;
+o) Lo dispuesto en el decreto Nº 157, de 2011, de los Ministerios de Transportes y Telecomunicaciones y de Interior y Seguridad Pública, que Establece el Procedimiento que Regula el Bloqueo de Equipos Terminales Robados, Hurtados y Extraviados;
+p) Lo dispuesto en el decreto supremo Nº 60, de 2012, del Ministerio de Transportes y Telecomunicaciones, que aprueba Reglamento para la Interoperación y Difusión de la Mensajería de Alerta, Declaración y Resguardo de la Infraestructura Crítica de Telecomunicaciones e Información sobre Fallas Significativas en los Sistemas de Telecomunicaciones;
+q) Lo dispuesto en el decreto supremo Nº 194, de 2012, del Ministerio de Transportes y Telecomunicaciones, que aprueba Reglamento sobre Tramitación y Resolución de Reclamos de Servicios de Telecomunicaciones;
+r) Lo dispuesto en las resoluciones exentas Nº 1.007, de 1995; Nº 188, de 1999; Nº 817, de 2000; Nº 1.319, de 2004; Nº 29, de 2005; Nº 159, de 2006; Nº 403, de 2008; Nº 4.477, de 2010; Nº 6.260, de 2010; Nº 1.825, de 2011; Nº 6.028, de 2011; Nº 2.539, de 2012; Nº 3.261, de 2012; Nº 3.685, de 2012; Nº 4.264, de 2012, y sus respectivas modificaciones, todas de la Subsecretaría de Telecomunicaciones, y demás normas técnicas que sean aplicables de acuerdo a la naturaleza del servicio regulado;
+s) El decreto supremo Nº 67, de 2010, del Ministerio de Transportes y Telecomunicaciones, que otorgó concesión de Servicio Público de Telefonía Móvil Digital Avanzado a VTR Móvil S.A., hoy VTR Wireless S.A., en adelante e indistintamente la concesionaria;
+t) La resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fijó normas sobre exención del trámite de toma de razón.
+Considerando:
+a) Que corresponde a los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo fijar, de conformidad a lo dispuesto en los artículos 30º a 30º J de la ley, la estructura, nivel y mecanismo de indexación tarifaria de los servicios señalados en los artículos 24º bis y 25º, inciso final, de la ley;
+b) Las Instrucciones de Carácter General Nº 2, de 2012, del Honorable Tribunal de Defensa de la Libre Competencia, dictadas en causa Rol NC 386-10, Procedimiento para la Dictación de Instrucción General sobre los Efectos en la Libre Competencia de la Diferenciación de Precios en los Servicios Públicos de Telefonía "Tarifas On-Net / Off-Net" y de las Ofertas Conjuntas de Servicios de Telecomunicaciones;
+c) La proposición de Bases Técnico Económicas presentada por la Concesionaria, recibido en la casilla electrónica tarifas@subtel.cl el día 18 de enero de 2013;
+d) Las Bases Técnico Económicas Preliminares, evacuadas por la Subsecretaría de Telecomunicaciones, remitidas mediante correo electrónico el día 17 de febrero de 2013;
+e) El escrito de controversias a las Bases Técnico Económicas Preliminares presentado por la Concesionaria, recibido en la casilla electrónica tarifas@subtel.cl el día 22 de febrero de 2013;
+f) La suspensión del proceso tarifario de la concesionaria, dispuesto por la Subsecretaría de Telecomunicaciones, mediante la resolución exenta Nº 635, de 27 de febrero de 2013;
+g) Las Bases Técnico Económicas Definitivas que fueron establecidas por la Subsecretaría de Telecomunicaciones, mediante la resolución exenta Nº 1.235, de 12 de abril de 2013;
+h) La proposición tarifaria y el Estudio que la fundamenta, presentado por la Concesionaria, recibido en la casilla electrónica tarifas@subtel.cl el día 28 de julio de 2013;
+i) El Informe de Objeciones y Contraproposiciones evacuado por los Ministerios de Transportes y Telecomunicaciones y de Economía, Fomento y Turismo, remitido mediante correo electrónico el día 14 de noviembre de 2013;
+j) El Informe de Modificaciones e Insistencias presentado por la Concesionaria respecto de las tarifas propuestas, recibido en la casilla electrónica tarifas@subtel.cl el día 14 de diciembre de 2013, y en uso de mis atribuciones,
+Decreto:
