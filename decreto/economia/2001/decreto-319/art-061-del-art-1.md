@@ -1,1 +1,3 @@
-Artículo 61. DEROGADO.
+Artículo 61. La distribución del porcentaje de reducción de siembra entre los centros de cultivo integrantes de la agrupación será determinada por sus titulares e incorporada en el plan de manejo. En ningún caso dicha distribución podrá vulnerar, cuando corresponda, la operación máxima prevista para cada año en la resolución de calificación ambiental del centro de cultivo respectivo.
+No podrá incorporarse al plan de manejo un porcentaje de reducción de siembra menor al propuesto por la Subsecretaría que tenga el efecto de reemplazar la medida de densidad de cultivo de la agrupación.
+En todo caso, todos los centros de cultivo integrantes de la agrupación quedarán sometidos a la densidad de cultivo para centros de engorda establecida por resolución vigente del Servicio.
