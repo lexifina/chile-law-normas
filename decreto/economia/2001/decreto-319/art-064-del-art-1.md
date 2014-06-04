@@ -1,1 +1,1 @@
-Artículo 64. DEROGADO.
+Artículo 64. En el evento que el plan de manejo que incorpore la medida de porcentaje de reducción de siembra o su modificación para tal efecto, sea aprobado por el Servicio, se comunicará a la Subsecretaría, quedando los titulares de los centros integrantes de la agrupación sometidos a ella.
