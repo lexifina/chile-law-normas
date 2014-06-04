@@ -1,0 +1,4 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.813, de 2014.
+2º Póngase término al instrumento de Cobertura para Reprogramación de Créditos, autorizado por Acuerdo de Consejo Nº 2.627, de 2010, que reemplazó al Acuerdo Nº 2.534, de 2008, modificado por Acuerdo de Consejo Nº 2.649, de 2010, que aprobó la creación de un instrumento de Cobertura o Subsidio Contingente a Préstamos Destinados a Reprogramación de Créditos, a contar del 30 de junio de 2014.
+3º Las operaciones que hayan incorporado los intermediarios que participan del Programa con anterioridad a la fecha señalada en el numeral anterior, seguirán su proceso de análisis de elegibilidad conforme a las disposiciones del Reglamento y les serán exigibles los requisitos y aplicables las disposiciones establecidas en ese instrumento.
+4º Notifíquese la presente resolución a los actuales intermediarios que operan con el instrumento.
