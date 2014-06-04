@@ -1,1 +1,1 @@
-Artículo 59. DEROGADO.
+Artículo 59. La densidad de cultivo no se aplicará en los casos en que los titulares de las concesiones integrantes de la agrupación de concesiones hubieren acordado incorporar la medida de porcentaje de reducción de siembra en el plan de manejo aprobado por el Servicio o presentar uno para establecer dicha medida, de conformidad con las disposiciones siguientes.
