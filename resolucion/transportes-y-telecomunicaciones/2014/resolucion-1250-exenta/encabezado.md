@@ -1,0 +1,4 @@
+MODIFICA RESOLUCIÓN Nº 48, DE 2000, SOBRE ELEMENTOS DE SEGURIDAD DE LOS VEHÍCULOS LIVIANOS DE PASAJEROS Y LIVIANOS COMERCIALES
+Núm. 1.250 exenta.- Santiago, 20 de mayo de 2014.- Visto: Lo dispuesto por el artículo 7º de la ley Nº19.633, y por los artículos 6º, 7º y 8º del decreto supremo Nº 26, del año 2000, de este Ministerio; las resoluciones Nº 48, del año 2000, Nº 35, del año 2002; Nº 2.933, del año 2009, y Nº 2.833, del año 2013, todas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes.
+Considerando: Que se hace necesario normar los requisitos técnicos de los anclajes destinados a la sujeción de las sillas de niños que portan los vehículos motorizados livianos, por ser estos un complemento que permite optimizar la eficacia de las sillas reglamentadas por el decreto número 176, de 2006, del Ministerio de Transportes y Telecomunicaciones.
+Resuelvo:
