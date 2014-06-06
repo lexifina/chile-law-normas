@@ -1,0 +1,3 @@
+PROHIBE CIRCULACIÓN DE VEHÍCULOS MOTORIZADOS EN TRAMO DE AVENIDA JUAN MACKENNA, OSORNO
+Núm. 252 exenta.- Puerto Montt, 20 de mayo de 2014.- Visto: La ley Nº 18.059; artículos 96, 107 y 113 del DFL Nº 1 de 2007, que fija texto refundido, coordinado y sistematizado de la Ley de Tránsito Nº 18.290; las resoluciones Nº 59/85 y 39/92; el DS Nº 83 de 1985 y modificaciones, todas del Ministerio de Transportes y Telecomunicaciones, Subsecretaría de Transportes relativo a las redes viales básicas; el Of Nº 364 de 26.03.2014 de la Directora de Tránsito (S) de la I. Municipalidad de Osorno; la carta de la Empresa Constructora Cosal del 28.04.2014; el Of Nº 410 de 12.05.2014 de la Prefectura de Osorno Nº24; y las demás normativa aplicable.
+Resuelvo:
