@@ -1,0 +1,4 @@
+1.- Desígnase transitoria y provisionalmente, a contar del 24 de marzo de 2014, en el cargo de Director Nacional del Instituto de Desarrollo Agropecuario, grado 3º de la Escala Única de Remuneraciones, a don Octavio Sotomayor Echenique, RUT Nº 7.558.747-3, quien asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+2.- El presente nombramiento otorga el derecho a percibir los beneficios del Estatuto Administrativo, cuando correspondan, y la asignación de alta dirección pública, contemplada en la ley Nº 19.882 y autorizada por decreto con fuerza de ley Nº 10, de 2003, del Ministerio de Hacienda, que asciende a un 83% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Sotomayor.
+3.- Declárase que el señor Sotomayor deberá rendir la fianza correspondiente.
+4.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente del Instituto de Desarrollo Agropecuario.
