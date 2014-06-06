@@ -1,0 +1,1 @@
+Acéptase a contar 11 de marzo de 2014, la renuncia voluntaria a don Iñaki Larraza Alberdi, RUN 8.291.789-6, al cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Los Ríos, grado 4º de la EUS, de la Planta de la Subsecretaría de Transportes.
