@@ -437,6 +437,7 @@ Preventivos
 005 Subsidios de Reposo Maternal y
 Cuidado del Niño
 006 Subsidio de Cesantía
+012 Aporte Familiar Permanente de marzo
 03 Prestaciones Sociales del
 Empleador
 001 Indemnización de Cargo Fiscal
@@ -444,6 +445,7 @@ Empleador
 003 Fondo Retiro Funcionarios
 Públicos Ley Nº 19.882
 004 Otras indemnizaciones
+012 Aporte Familiar Permanente de marzo
 24 TRANSFERENCIAS CORRIENTES
 01 Al Sector Privado
 02 Al Gobierno Central
@@ -828,7 +830,8 @@ MUNICIPAL - ART. 38 DL. N° 3.063, de 1979
 Comprende el ingreso por concepto de la
 participación que se determine del "Fondo
 Común Municipal", en conformidad a lo
-dispuesto en el artículo 38 del DL. N° 3.063, de 1979.
+dispuesto en el artículo 38 del DL.
+N° 3.063, de 1979.
 Comprende las siguientes asignaciones:
 001 Participación Anual
 002 Compensaciones Fondo Común Municipal
