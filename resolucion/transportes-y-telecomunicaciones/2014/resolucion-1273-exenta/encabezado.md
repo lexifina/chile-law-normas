@@ -1,0 +1,6 @@
+FIJA TRAZADOS A SERVICIOS DE LOCOMOCIÓN COLECTIVA RURAL E INTERURBANA AL INTERIOR DE LA ZONA URBANA DE LA COMUNA DE CABILDO
+Núm. 1.273 exenta.- Valparaíso, 29 de abril de 2014.- Visto: Lo dispuesto en los artículos Nos 53 y 57 del DS Nº 212, de 1992, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes; el ordinario Nº 129, de fecha 7 de marzo de 2014, de la Dirección de Tránsito de la I. Municipalidad de Valparaíso; el oficio Nº 63, de fecha 26 de marzo de 2014, de la Tenencia de Cabildo, Primera Comisaría de La Ligua; la demás normativa aplicable, y
+Considerando:
+1. Que la Dirección de Tránsito Municipal de Cabildo, mediante el ordinario Nº 129/2014, citado en el Visto, solicita a la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Valparaíso fijar trazados a los servicios de locomoción colectiva rural e interurbana que ingresa a la zona urbana de la comuna.
+2. Que de acuerdo a lo señalado en el oficio Nº 63/2014, citado en el Visto, de la Tenencia de Cabildo, Primera Comisaría de La Ligua, no existen inconvenientes en los trazados propuestos por la Dirección de Tránsito de la I. Municipalidad de Cabildo para fijar trazados a los servicios de locomoción colectiva rural e interurbana.
+Resuelvo:
