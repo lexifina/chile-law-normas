@@ -1,0 +1,2 @@
+1.- Acógese la solicitud de inscripción de la entidad denominada "Igualdad" en las Regiones XV de Arica y Parinacota, I de Tarapacá, II de Antofagasta, IV de Coquimbo, V de Valparaíso, Región Metropolitana, VIII del Biobío y XI de Aysén del General Carlos Ibáñez del Campo.
+2.- Inscríbase al partido en el Registro de Partidos Políticos una vez transcurrido el plazo contemplado en el artículo 14 de la mencionada ley.
