@@ -242,19 +242,20 @@ Certificado de mantención anual, de acuerdo a las instrucciones de los fabrican
 La evaluación de las variables exigidas en las distintas categorías deberán cumplir con los siguientes límites de aceptabilidad, para evaluar el centro en condición aeróbica. El no cumplimiento de cualquiera de los límites de aceptabilidad de una variable implicará que el centro de cultivo se encuentra en condición anaeróbica:
 Variable Límite aceptabilidad
 Materia Orgánica ≤ 9%
-pH ≥ 6,8
+pH ≥ 7,1
 Eh (Redox) ≥ 50 mV
 Oxígeno disuelto (1 m fondo) ≥ 2,5 mg/L
 Registro visual Ausencia de cubiertas de
 Microorganismos
 visibles y/o burbujas de gas
+En el caso del pH y Eh (Redox), la infracción al límite de aceptabilidad se configurará por el incumplimiento conjunto de los valores asignados a las dos variables indicadas.
 En el caso de la CPS, la condición anaeróbica se constatará si se incumplen los límites de aceptabilidad de cualquiera de las variables en a lo menos el 30% de las estaciones determinadas para el sector solicitado o modificación, según corresponda.
-En la evaluación de la INFA, la condición anaeróbica se constatará si se incumplen los límites de aceptabilidad de cualquiera de las variables en tres de las ocho estaciones de muestreo. El valor en cada estación corresponderá al promedio de las tres réplicas establecidas por estación.
+En la evaluación de la INFA, la condición anaeróbica se constatará si se incumplen los límites de aceptabilidad de cualquiera de las variables en tres de las ocho estaciones de muestreo. El valor en cada estación corresponderá al promedio de las tres réplicas establecidas por estación. En el caso de los centros de cultivo con sistemas de producción extensiva de moluscos y algas, cuya concesión autorizada tenga un área igual o menor a 6 hectáreas, la condición anaeróbica se constatará si se incumplen los límites de aceptabilidad de cualquiera de las variables de sedimento en dos de las seis estaciones de muestreo.
 Para el caso del oxígeno disuelto, la condición anaeróbica se constatará si se incumple el límite de aceptabilidad en a lo menos el 30% de los perfiles.
 En el caso que un centro de cultivo sea evaluado en condición anaeróbica, sólo podrá reanudar sus operaciones si se demuestra a través de una INFA, tomando las muestras en las mismas estaciones donde se realizó la última de éstas, que se restablecieron las condiciones aeróbicas de las variables cuyos límites se hayan incumplido, de conformidad con los siguientes valores:
 Variable Límite aceptabilidad
 Materia Orgánica ≤ 8%
-pH ≥ 7.0
+pH ≥ 7,1
 Eh (Redox) ≥ 75 mV
 Oxígeno disuelto
 (1 m del fondo) ≥ 3,0 mg/L
@@ -262,6 +263,7 @@ Registro visual Ausencia de cubiertas
 de microorganismos
 visibles y/o burbujas de gas
 El oxígeno disuelto no se considerará dentro de los límites de aceptabilidad para los centros de cultivo emplazados en las regiones XV, I, II, III y IV. En tales casos, si el centro de cultivo es de categoría 5, el oxígeno como límite de aceptabilidad será reemplazado por las variables de los sedimentos en fondos blandos, hasta una profundidad de 100 metros, debiendo aplicarse los límites de aceptabilidad previstos para dichas variables.
+En el caso del pH y Eh (Redox), la infracción al límite de aceptabilidad se configurará por el incumplimiento conjunto de los valores asignados a las dos variables indicadas.
 32.- Todos los centros de cultivo con sistemas de producción extensivo de recursos hidrobiológicos bentónicos exóticos o con sistemas de producción intensivo que se alimenten exclusiva y permanentemente en base a macroalgas, deberán entregar en la INFA, cada dos años, los siguientes antecedentes:
 Un programa de seguimiento de especies bentónicas exóticas, el que se realizará a partir del segundo año que comience el cultivo, o en la siguiente INFA, en el caso de los centros que llevan más de dos años cultivándola. Posteriormente, debe ejecutar este seguimiento cada dos años.
 Los centros que tengan autorizado el cultivo de algunas de estas especies, pero que al momento de realizar la INFA no han comenzado a cultivarla, deben presentar una declaración simple indicando esta situación. El formato estará disponible en los sitios electrónicos de la Subsecretaría y del Servicio.
