@@ -1,0 +1,1 @@
+Renuévase la designación de don Luis Rodolfo Ávila Bravo, RUN Nº 8.476.675-5, ingeniero comercial, en el cargo de Superintendente de Electricidad y Combustibles, con residencia en Santiago, por un período de tres años, a contar del 8 de abril de 2014.
