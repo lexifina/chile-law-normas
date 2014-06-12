@@ -1,0 +1,4 @@
+NOMBRA SUBSECRETARIO DE SERVICIOS SOCIALES A DON JUAN EDUARDO FAÚNDEZ MOLINA
+Santiago, 20 de marzo de 2014.- Hoy se decretó lo que sigue:
+Núm. 30.- Visto: Lo dispuesto en la ley Nº 20.530 de 2011, Crea el Ministerio de Desarrollo Social y Modifica Cuerpos Legales que indica; en el decreto con fuerza de ley Nº 29 de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, Estatuto Administrativo; el DFL Nº1, de 2012, del Ministerio de Planificación, que fija plantas de personal de la Subsecretaría de Servicios Sociales; en la ley Nº 20.713, de Presupuesto del Sector Público para el año 2014; en la resolución Nº 1.600 de 2008, de la Contraloría General de la República; y las facultades que me confiere el artículo Nº 32 de la Constitución Política de la República;
+Decreto:
