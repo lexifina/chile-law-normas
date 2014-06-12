@@ -1,0 +1,5 @@
+1.- Desígnase al Dr. Francisco Acevedo Toro, RUN 4.013.788-2, en el cargo de Director de Primer Nivel de la Planta Directiva del Servicio de Salud Viña del Mar - Quillota, en calidad de suplente, grado 2º EUS, en forma provisional y transitoria, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un periodo de seis meses, a contar del 13 de abril de 2014.
+2.- En el cumplimiento de sus funciones tendrá derecho a percibir un 100% de Asignación de Alta Dirección.
+3.- Establécese que el Dr. Acevedo Toro conserva la titularidad del cargo de Médico Pediatra, titular, 22 horas, que desempeña en ese Servicio de Salud.
+4.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+5.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Viña del Mar - Quillota".
