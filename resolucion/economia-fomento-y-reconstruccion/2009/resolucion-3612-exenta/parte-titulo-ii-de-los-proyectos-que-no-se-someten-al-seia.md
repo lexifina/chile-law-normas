@@ -1,8 +1,9 @@
 TÍTULO II
 De los proyectos que no se someten al SEIA
-10.- Las solicitudes y modificaciones de centros de cultivo, en porción de agua y fondo, que no deban someterse al SEIA, deberán presentar a la Subsecretaría, en el plazo indicado en el artículo 14 del DS Nº 290, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, lo siguiente:
+10.- Las solicitudes de centros de cultivo, en porción de agua y fondo, que no deban someterse al SEIA, deberán presentar a la Subsecretaría, en el plazo indicado en el artículo 14 del DS Nº 290, de 1993, del Ministerio de Economía, Fomento y Reconstrucción, lo siguiente:
 A. Centros de cultivo de macroalgas con sistemas de producción de fondo, un plano batimétrico y de sustrato con la ubicación de las estaciones de acuerdo con la metodología indicada en el numeral 11 de la presente resolución.
 B. Los demás centros de cultivo, un plano batimétrico y de sustrato con la ubicación de las estaciones y una tabla con el contenido de materia orgánica total del sedimento de acuerdo con las metodologías indicadas en los numerales 11 y 27 de la presente resolución.
+C. En el caso de modificaciones de proyectos, se deberá presentar el análisis integrado de la CPS original del proyecto y las INFAs elaboradas a la fecha de la solicitud de modificación. No se someterán a estas exigencias las modificaciones de proyectos que no consideren aumento de biomasa o ampliación de área, tales como modificaciones de estructuras de cultivo o la inclusión del grupo de especies al que pertenece la o las especies que ya se encuentren autorizadas en el proyecto técnico.
 11.- La ubicación y número de las estaciones de muestreo se someterán a los procedimientos que se indican a continuación:
 A. Se ubicará una estación de muestreo en cada vértice del sector solicitado en concesión.
 B. Además de las estaciones de los vértices, se ubicarán estaciones de muestreo distribuidas uniformemente en el interior del sector solicitado:
