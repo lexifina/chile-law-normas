@@ -2,7 +2,7 @@ Párrafo IV
 Del muestreo de la INFA
 16.- La ubicación y número de las estaciones de muestreo se someterá a los procedimientos que se indican a continuación:
 a) Las estaciones de muestreo bentónico se ubicarán en el o los dos módulos de cultivo con máxima biomasa acumulada durante el año calendario o ciclo productivo, según corresponda.
-b) El número de estaciones de muestreo bentónico corresponderá a cuatro por cada módulo seleccionado de acuerdo a lo señalado en el literal anterior. En todo caso, aquellos centros que dispongan de un solo módulo, deberán contar un total de ocho estaciones de muestreo.
+b) El número de estaciones de muestreo bentónico corresponderá a cuatro por cada módulo seleccionado de acuerdo a lo señalado en el literal anterior. En todo caso, aquellos centros que dispongan de un solo módulo, deberán contar un total de ocho estaciones de muestreo, salvo en el caso de los centros de cultivo con sistemas de producción extensiva de moluscos y algas, cuya concesión autorizada tenga un área igual o menor a 6 hectáreas, en que el número de estaciones será de seis.
 c) Las estaciones de muestreo bentónico deberán ubicarse de manera uniforme por todo el perímetro del o los módulos seleccionados.
 d) En cada estación de muestreo bentónico se deberán tomar tres réplicas.
 e) En cada centro de cultivo se deberán establecer dos estaciones de referencia para el muestreo bentónico.
