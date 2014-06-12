@@ -1,0 +1,3 @@
+1.- Desígnase al Dr. Luis López Cabrera, RUN 9.202.553-5, en el cargo de Director de Primer Nivel de la Planta Directiva del Servicio de Salud Iquique, grado 2 EUS, 70% de Asignación de Alta Dirección, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un periodo de seis meses a contar del 1 de abril de 2014.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Iquique".
