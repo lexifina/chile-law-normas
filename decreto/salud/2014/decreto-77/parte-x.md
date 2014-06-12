@@ -1,0 +1,4 @@
+1.- Desígnase al Sr. Víctor Valenzuela Álvarez, RUN 8.729.473-0, en el cargo de Director de Primer Nivel de la Planta Directiva del Servicio de Salud Arauco, grado 2º EUS, 70% de Asignación de Alta Dirección, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un periodo de seis meses a contar del 1 de abril de 2014.
+2.- Establécese que el Sr. Víctor Valenzuela Álvarez conserva la titularidad del cargo de Jefe de Departamento de Recursos Humanos, titular, grado 5º EUS, de ese Servicio de Salud.
+3.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+4.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del "Servicio de Salud Arauco".
