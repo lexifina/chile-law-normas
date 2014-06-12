@@ -1,0 +1,3 @@
+1.- Desígnase a D. Ricardo Manuel Fábrega Lacoa, RUN 10.275.449-2, en el cargo de Director del Instituto de Salud Pública de Chile, grado 2º EUS, con 70% de Asignación de Alta Dirección Pública, en calidad de suplente, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder de un período de un año, a contar del 1 de abril de 2014, ambas fechas inclusive.
+2.- El desempeño de estas funciones está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona en referencia asumirá en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- Impútese el gasto correspondiente al Subtítulo 21 Gastos en Personal del Presupuesto del Instituto de Salud Pública de Chile.
