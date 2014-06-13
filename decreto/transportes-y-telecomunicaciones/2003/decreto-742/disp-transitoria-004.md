@@ -1,1 +1,0 @@
-Cuarta: Mientras no se dicten los reglamentos aludidos en el inciso final del artículo 11º, los concesionarios podrán establecer o no condiciones de reventa, pero de hacerlo, éstas sólo podrán pactarse con duración hasta dicho evento, a menos que sean compatibles con la señalada reglamentación.
