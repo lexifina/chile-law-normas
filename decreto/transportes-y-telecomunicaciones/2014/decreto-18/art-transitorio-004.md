@@ -1,0 +1,1 @@
+Artículo 4º. En tanto los proveedores de servicios públicos de voz diferencien en sus planes precios o prestaciones según red de destino de la comunicación, deberán informar en cada una de dichas comunicaciones si el número de destino corresponde a la misma red u otra.
