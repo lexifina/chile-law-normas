@@ -1,0 +1,1 @@
+Artículo segundo: Nómbrase, a contar del día 12 de mayo de 2014 por el plazo de 6 años, a don Javier Alonso Tapia Canales, abogado, cédula nacional de identidad Nº 13.028.243-1, en el cargo de Ministro Titular Abogado, en el Tribunal de Defensa de la Libre Competencia.

@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del día 12 de mayo de 2014, por el plazo de 6 años, a don Eduardo Humberto Saavedra Parra, ingeniero comercial, cédula nacional de identidad Nº 8.133.993-7, en el cargo de Ministro Titular Economista, en el Tribunal de Defensa de la Libre Competencia.
