@@ -69,16 +69,7 @@ General de Urbanismo y
 Construcciones.
 Densidad bruta mínima : 56 hab/há.
 Densidad bruta máxima : 800 hab/há.
-ZONA Z-2.A. RESIDENCIAL
-Condiciones de edificación y uso del suelo similares a la Zona Z-2, más los siguientes incentivos a la densificación.
-Porcentaje de ocupación
-de suelo : 72%
-Coeficiente de
-constructibilidad : 2,4
-Superficie predial mínima : 200 m²
-Frente predial mínimo : 10 m.
-Densidad bruta mínima : 150 hab/há.
-Densidad bruta máxima : 900 hab/há.
+ZONA Z-2.A. RESIDENCIAL CON DENSIFICACIÓN
 ZONA Z - 2B
 Tipo Residencial con densificación Alta
 Usos permitidos Residencial: de acuerdo a lo
