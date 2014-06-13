@@ -1,0 +1,1 @@
+Artículo 3º. Los proveedores de servicios de telecomunicaciones que hayan incluido mecanismos de control de gasto en sus contratos, sin autorización expresa del suscriptor, deberán recabar dicha autorización dentro de los 120 días establecidos en el artículo 1º transitorio.
