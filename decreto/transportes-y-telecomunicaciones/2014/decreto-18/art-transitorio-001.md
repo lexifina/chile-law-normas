@@ -1,0 +1,1 @@
+Artículo 1º. Sin perjuicio de lo establecido en los artículos siguientes, el presente reglamento comenzará a regir transcurridos 120 días corridos, contados desde la fecha de su publicación en el Diario Oficial.
