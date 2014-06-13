@@ -1,0 +1,1 @@
+Artículo único: Nómbrase en el carácter de titular y a contar del 18 de marzo de 2014, a don Eduardo Bitrán Colodro, cédula nacional de identidad Nº 7.950.535-8, en el cargo de Vicepresidente Ejecutivo de la Corporación de Fomento de la Producción, quien por razones de buen servicio deberá asumir sus funciones sin esperar la total tramitación de este decreto.
