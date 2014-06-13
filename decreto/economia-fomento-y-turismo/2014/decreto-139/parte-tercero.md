@@ -1,0 +1,1 @@
+Artículo tercero: Las personas nombradas precedentemente asumirán su cargo el día 12 de mayo de 2014, sin esperar el término de la tramitación del presente decreto, por razones impostergables de buen servicio.
