@@ -1,0 +1,5 @@
+NOMBRA SECRETARIO REGIONAL MINISTERIAL DE TRANSPORTES Y TELECOMUNICACIONES DE LA REGIÓN DE ANTOFAGASTA A DON WALDO FRANCISCO VALDERRAMA SALAZAR
+Núm. 74.- Santiago, 24 de marzo de 2014.- Visto: Lo establecido en el artículo 32º Nº 10 de la Constitución Política de la República de Chile; los artículos 4º, 7º, 12º, 13º y 16º del DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; Ley Nº 20.713, de Presupuesto para el Sector Público; los artículos 2º, letra k), 61º y 62º del DFL Nº 1/19.175, que fija el texto refundido, coordinado y sistematizado de la Ley Orgánica Constitucional sobre Gobierno y Administración Regional; la resolución Nº 1.600, de 2008, de !a Contraloría General de la República, y demás normativa aplicable.
+Considerando:
+Que el Intendente de la Región de Antofagasta, Sr. Valentín Volta Valencia, ha propuesto la terna para proveer el cargo de Secretario Regional Ministerial de Transportes y Telecomunicaciones de la Región de Antofagasta, a través de Reservado Nº 002, de fecha 17 de marzo de 2014.
+Decreto:
