@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Adicional al Tratado Constitutivo de Unasur sobre Compromiso con la Democracia, suscrito en Georgetown, República Cooperativa de Guyana, el 26 de noviembre de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
