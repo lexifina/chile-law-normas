@@ -496,45 +496,61 @@ entre otros, el documento de transporte,
 factura, contrato de seguro, packing list,
 fotocopia del RUT.
 b) La Aduana deberá:
-O Revisar si procede aceptar la solicitud.
-Para estos efectos, se deberá tener
-presente que mediante una SMDA sólo se
-pueden corregir errores de tipo formal, es
-decir, que no incidan en la valoración o en
-la clasificación de las mercancías, salvo
+O Revisar si procede aceptar la
+solicitud. Para estos efectos,
+se deberá tener presente que
+mediante una SMDA sólo se pueden
+corregir errores de tipo formal,
+es decir, que no incidan en la
+valoración o en la clasificación
+de las mercancías, salvo
 un caso de error manifiesto.
-O Verificar la correcta confección de la
-solicitud e ingresar sus datos al sistema
-computacional, para la validación
-correspondiente. El ingreso de la solicitud
-se deberá realizar de acuerdo al
-procedimiento establecido en el Apéndice Nº
-1 de este Capítulo.
-O Una vez que las modificaciones introducidas
-sean validadas y aprobadas por el sistema
-computacional, éste asignará de manera
-automática el número de la resolución que
-ordena la corrección del documento de pago
-en los términos solicitados, el que deberá
-ser señalado en los ejemplares de la SMDA
-por el fiscalizador a cargo de la
-modificación.
-O Ingresar al sistema electrónico de
-denuncias, con perfil Funcionario y
-registrar un formulario denuncia, cuando
+O Verificar la correcta confección
+de la solicitud e ingresar sus
+datos al sistema computacional,
+para la validación
+correspondiente. El ingreso de
+la solicitud se deberá realizar
+de acuerdo al procedimiento
+establecido en el Apéndice Nº 1
+de este Capítulo.
+O Una vez que las modificaciones
+introducidas sean validadas y
+aprobadas por el sistema
+computacional, éste asignará
+de manera automática el número
+de la resolución que ordena la
+corrección del documento de
+pago en los términos
+solicitados, el que deberá ser
+señalado en los ejemplares de
+la SMDA por el fiscalizador a
+cargo de la modificación.
+O Ingresar al sistema electrónico
+de denuncias, con perfil
+Funcionario y registrar un
+formulario denuncia, cuando
 corresponda.
-O Conservar un ejemplar del documento
-corregido y archivarlo con la SMDA.
-O Tratándose de correcciones en el RUT del
-consignatario, la Aduana deberá enviar a la
-oficina del Servicio de Impuestos Internos
-respectiva, una copia de la declaración de
-ingreso y de la SMDA, para los fines
-pertinentes.
-O Al momento de la notificación, entregar al
-Despachador los ejemplares correspondientes
-del documento corregido y de la SMDA
-aceptada.
+O Conservar un ejemplar del
+documento corregido y
+archivarlo con la SMDA.
+O Tratándose de correcciones en el
+Rut del consignatario, la Aduana
+deberá enviar a la oficina del
+Servicio de Impuestos Internos
+respectiva, una copia de la
+Declaración de Ingreso y de la
+SMDA para los fines pertinentes,
+y adicionalmente, copia de ambos
+documentos a la Tesorería General
+de la República, Sección
+Recaudación, Teatinos 20, piso
+8, Santiago.
+O Al momento de la notificación,
+entregar al Despachador los
+ejemplares correspondientes del
+documento corregido y de la
+SMDA aceptada.
 Posteriormente, el interesado deberá concurrir
 personalmente a la oficina de la Tesorería de su
 jurisdicción, presentando copia de la DIN y de la
