@@ -152,7 +152,7 @@ capacitaciones y acompañarán a los emprendedores
 en todas aquellas actividades previas a la
 inversión.
 D. DELEGACIÓN DE FACULTADES
-El Gerente de Competitividad estará facultado para dictar las resoluciones que aprueben los Convenios Marcos Nacionales suscritos por el Vicepresidente Ejecutivo de la Corporación y los Agentes Operadores Intermediarios.
+El Gerente de Competitividad estará facultado para suscribir los Convenios Marco Nacionales con los Agentes Operadores Intermediarios, así como para dictar las resoluciones que los aprueben.
 Los Directores Regionales de la Corporación estarán facultados, en el marco de este Acuerdo y de su región, para:
 1. Suscribir Convenios de Desempeño con los Agentes
 Operadores Intermediarios y dictar las
