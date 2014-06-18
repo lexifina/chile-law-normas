@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Sergio Alfredo del Campo Fayet, cédula nacional de identidad Nº 6.663.578-3, al cargo de Subsecretario de Energía.
