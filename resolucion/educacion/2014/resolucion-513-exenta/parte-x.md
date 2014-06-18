@@ -1,0 +1,7 @@
+1º Deléguense en los Directores Regionales de la Superintendencia de Educación Escolar, o en sus subrogantes legales, las siguientes facultades señaladas en el decreto supremo Nº 538, de 2014, para que las ejerzan en sus respectivos territorios jurisdiccionales:
+1.1.- Aprobar o rechazar la solicitud de inscripción en el Registro Público de Administradores Provisionales de la Superintendencia de Educación a través de resolución fundada.
+1.2.- Aprobar los informes trimestrales de su gestión y dar cuenta documentada de ella al Superintendente al término de la misma. Dichos informes serán incorporados en el Registro.
+1.3.- Notificar y cesar en el cargo al administrador provisional mediante resolución fundada.
+2º Establézcase que la responsabilidad por las decisiones administrativas que se adopten o por las actuaciones que se ejecuten se ajustará a lo dispuesto en el Art. 41 letra d) de DFL Nº 1/19.653, que fija texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases de la Administración del Estado y en todo lo no previsto por la ley 19.880, sobre Bases de los Procedimientos Administrativos.
+3º Suscríbanse los actos administrativos celebrados en virtud de la presente delegación bajo la fórmula "Por orden del Superintendente de Educación".
+4º Publíquese la presente resolución, la que entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
