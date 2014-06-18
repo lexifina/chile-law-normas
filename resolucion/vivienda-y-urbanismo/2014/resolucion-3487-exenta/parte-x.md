@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 714 (V. y U.), de fecha 5 de febrero de 2013 , en el sentido de sustituir en la tabla inserta en el resuelvo 3 lo siguiente:
+2. Establécese que la resolución exenta Nº 714 (V. y U.), de 2013, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
+3. Impútase la diferencia de 5 unidades de fomento otorgadas mediante la presente resolución en favor de doña Eva del Carmen Vidal Rivera, cédula de identidad Nº 8.568.540-6, perteneciente a la Junta de Vecinos Villa Pablo Neruda, código de grupo 89312, de la comuna de Coronel, a los recursos autorizados a la Región del Biobío para el Programa de Protección del Patrimonio Familiar del año 2014.
