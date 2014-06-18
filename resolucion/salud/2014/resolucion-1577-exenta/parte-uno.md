@@ -1,0 +1,1 @@
+Uno. Acógese el recurso de reposición deducido con fecha 29 de noviembre de 2013, CMPC Tissue S.A., en contra de la resolución exenta Núm. 3.589, de 24 de octubre de 2013 , en el sentido que se deja sin efecto dicho acto administrativo.
