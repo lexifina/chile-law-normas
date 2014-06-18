@@ -1,0 +1,3 @@
+1. Cancélase la personalidad jurídica de la entidad denominada "Fundación Edward Wale Rosales", concedida por decreto exento Nº 3.042, de 4 de octubre de 2005, del Ministerio de Justicia .
+2. Pasen los bienes de la "Fundación Edward Wale Rosales" a la "Corporación de Ayuda al Niño Quemado (Coaniquern)", según lo dispuesto en el artículo 21 de los estatutos sociales.
+3. Remítase copia del presente decreto al Secretario Regional Ministerial de Justicia y al Gobernador Provincial respectivos, conforme con el artículo 28 del Reglamento sobre Concesión de Personalidad Jurídica a Corporaciones y Fundaciones.
