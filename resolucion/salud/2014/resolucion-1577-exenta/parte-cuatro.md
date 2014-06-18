@@ -1,0 +1,1 @@
+Cuatro: Devuélvanse los antecedentes al Departamento Agencia Nacional de Medicamentos para que continúe con la tramitación de la solicitud de determinación del régimen de control aplicable de los productos "Toallas Higiénicas y protectores diarios", ingresados a esta Unidad bajo la referencia 6504/13.

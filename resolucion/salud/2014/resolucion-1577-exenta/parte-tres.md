@@ -1,0 +1,1 @@
+Tres: Retrotráigase el procedimiento administrativo iniciado y tramitado bajo la referencia 6504/13 al momento de pronunciarse el Departamento Agencia Nacional de Medicamentos en relación al acto de evaluación que determine la calidad o el régimen de control aplicable de los productos de que se trata.
