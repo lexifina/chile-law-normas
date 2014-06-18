@@ -1,0 +1,4 @@
+Dos. Compleméntase la parte resolutiva de la resolución exenta número 1.577, de 7 de mayo de 2014 , por la que se dejó sin efecto la resolución exenta número 3.589, de 24 de octubre de 2013, en el siguiente tenor:
+" Tres : Retrotráigase el procedimiento administrativo iniciado y tramitado bajo la referencia 6504/13 al momento de pronunciarse el Departamento Agencia Nacional de Medicamentos en relación al acto de evaluación que determine la calidad o el régimen de control aplicable de los productos de que se trata.
+Cuatro : Devuélvanse los antecedentes al Departamento Agencia Nacional de Medicamentos para que continúe con la tramitación de la solicitud de determinación del régimen de control aplicable de los productos "Toallas Higiénicas y protectores diarios", ingresados a esta Unidad bajo la referencia 6504/13.
+Cinco : Dispóngase la publicación en el Diario Oficial de la presente resolución."
