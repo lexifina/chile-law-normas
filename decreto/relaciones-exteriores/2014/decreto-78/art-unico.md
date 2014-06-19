@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y la República Federal de Alemania sobre el proyecto "Fomento de la energía solar en Chile", adoptado por Cambio de Notas, fechadas en Santiago, el 5 de diciembre de 2013 y el 14 de marzo de 2014, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
