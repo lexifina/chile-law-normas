@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Memorándum de Entendimiento entre el Gobierno de la República de Chile y el Gobierno de la República Argentina para la Evacuación Médica de Emergencia en Tareas de Desminado Humanitario, suscrito en Santiago, el 27 de marzo de 2012; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
