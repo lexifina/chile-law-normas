@@ -1,0 +1,7 @@
+PROMULGA EL MEMORÁNDUM DE ENTENDIMIENTO CON LA REPÚBLICA ARGENTINA PARA LA EVACUACIÓN MÉDICA DE EMERGENCIA EN TAREAS DE DESMINADO HUMANITARIO
+Núm. 59.- Santiago, 20 de marzo de 2014.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fecha 27 de marzo de 2012, en Santiago, el Gobierno de la República de Chile y el Gobierno de la República Argentina suscribieron el Memorándum de Entendimiento para la Evacuación Médica de Emergencia en Tareas de Desminado Humanitario.
+Que dicho Memorándum fue suscrito en el marco de la Convención sobre la Prohibición de Empleo, Almacenamiento, Producción y Transferencia de Minas Antipersonal y sobre su Destrucción ("Convención de Ottawa") , adoptada el 18 de septiembre de 1997, publicada en el Diario Oficial de 9 de marzo de 2002 ; del Acuerdo Relativo a Vuelos Humanitarios entre la República de Chile y la República de Argentina , suscrito el 20 de agosto de 1999, publicado en el Diario Oficial de 25 de abril de 2006; del Tratado de Maipú de Integración y Cooperación entre la República de Chile y la República Argentina , suscrito el 30 de octubre de 2009, publicado en el Diario Oficial de 2 de marzo de 2010; y del Comité Permanente de Seguridad (COMPERSEG).
+Que se dio cumplimiento a lo dispuesto en el artículo 7 del referido memorándum y, en consecuencia, éste entró en vigor internacional el 9 de enero de 2014.
+Decreto:
