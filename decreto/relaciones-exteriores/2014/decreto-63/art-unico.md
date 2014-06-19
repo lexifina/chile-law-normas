@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo de Participación de Costos Compartidos con un Tercero entre el Gobierno de Chile y el Programa de Naciones Unidas para el Desarrollo (PNUD), suscrito en Santiago, el 3 de septiembre de 2013.
