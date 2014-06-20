@@ -1,0 +1,1 @@
+Artículo tercero: Las personas precedentemente designadas como directores de la empresa Codelco-Chile, por razones de necesidad del funcionamiento de la misma, asumirán en sus cargos en la fecha referida, sin esperar la total tramitación del presente decreto.
