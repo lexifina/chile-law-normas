@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura para la comuna de El Bosque, Región Metropolitana, señal distintiva XQJ-200, individualizada en la letra f) de los Vistos, cuyo titular era el Centro Cultural Peumayen, RUT Nº 65.399.490-7.
