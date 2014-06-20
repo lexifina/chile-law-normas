@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase a los vehículos antes citados para circular en días sábados en la tarde, domingos y festivos, sin sujeción de horarios, con la obligación de portar el disco fiscal distintivo, de acuerdo a las instrucciones impartidas por los organismos competentes y la legislación vigente sobre la materia.
