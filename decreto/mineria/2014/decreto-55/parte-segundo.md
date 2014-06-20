@@ -1,0 +1,1 @@
+Artículo segundo: Desígnase, a contar del 11 de mayo de 2014, de entre los directores de la Corporación Nacional del Cobre de Chile, en calidad de Presidente del Directorio de la misma, al señor Oscar Landerretche Moreno, cédula nacional de identidad Nº 8.366.611-0.
