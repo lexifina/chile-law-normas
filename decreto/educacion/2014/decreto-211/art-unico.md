@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a partir del 1º de enero de 2014, la renuncia voluntaria presentada por doña Claudia Reyes Gutiérrez, RUT Nº 9.078.169-3, al cargo de Secretaria General del Consejo de Rectores de las Universidades Chilenas.
