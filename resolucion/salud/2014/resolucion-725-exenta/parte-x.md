@@ -1,0 +1,4 @@
+I.- Aplíquense los días lunes 16, martes 17 y miércoles 18 de junio de 2014, las medidas sanitarias extraordinarias para la ciudad de Osorno, establecidas por resolución sanitaria Nº 611 de fecha 19 de mayo de 2014 , por existir superación en los niveles de emisión MP 2.5, constituyendo episodio de Pre-Emergencia Ambiental.
+II.- Publíquese la presente resolución sanitaria en el Diario Oficial, y en la página web de esta autoridad sanitaria.
+III.- Las medidas sanitarias decretadas en la presente resolución sanitaria, serán fiscalizadas por personal inspectivo de esta autoridad sanitaria, aplicándose el procedimiento de sanción establecido en el Libro Décimo del Código Sanitario.
+IV.- La presente resolución sanitaria tendrá vigencia hasta el día jueves 19 de junio de 2014, sin perjuicio de la facultad de esta autoridad sanitaria de modificar o de poner término anticipado, si las condiciones sanitarias así lo permiten.
