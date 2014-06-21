@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 1 de abril de 2014, a doña Claudia Andrea Guajardo Valenzuela (RUT 15.992.164-6), Abogada, en el cargo de Secretaria Regional Ministerial de la Región del Libertador Bernardo O'Higgins, Grado 5º EUR, de la Planta de Directivos de esta Secretaría de Estado, con residencia en Rancagua.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº19.185, de 1992.
+4. El gasto que demande este nombramiento deberá imputarse a la Partida 14, Capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21 "Gastos de Personal", Ítem 01 "Personal de Planta", del presupuesto vigente para el año 2014.
