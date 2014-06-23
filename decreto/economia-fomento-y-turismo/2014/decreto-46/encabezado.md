@@ -1,0 +1,9 @@
+FIJA LISTA DE MERCANCIAS EXCLUIDAS DEL REINTEGRO A EXPORTACIONES DE LA LEY Nº 18.480 Y SEÑALA VALORES DE LOS MONTOS MAXIMOS EXPORTADOS PARA EL AÑO 2013
+Núm. 46.- Santiago, 5 de marzo de 2014.- Visto: Lo dispuesto en el Artículo 3º de la Ley Nº18.480; en el artículo 2º, del decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia y en la Resolución Nº 1600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, la Ley Nº 18.480, establece un sistema simplificado de reintegro de gravámenes que inciden en el costo de los insumos de exportaciones menores no tradicionales.
+2. Que, el beneficio del reintegro, ascendente al 3% del valor de los correspondientes productos exportados y calculado de acuerdo a las normas indicadas en la ley referida, rige respecto de todas las mercancías susceptibles de acogerse a ésta, hasta la fecha de la vigencia de la lista que las excluya, establecida en el Artículo 3º de la Ley Nº 18.480.
+3. Que, conforme dispone el Artículo 3º precedentemente citado, antes del 31 de marzo de cada año, el Ministerio de Economía, Fomento y Turismo debe fijar, mediante decreto suscrito además por el Ministerio de Hacienda, una lista de las mercancías excluidas, clasificadas según las posiciones arancelarias vigentes en la fecha de confección de la misma.
+4. Que, para la elaboración de la lista antes referida, se observó lo señalado en la minuta técnica explicativa confeccionada por el Departamento de Comercio Exterior, del Ministerio de Economía, Fomento y Turismo.
+5. Que, a su vez, para la confección de la citada minuta, se tuvo en consideración lo señalado por el Banco Central de Chile, en Oficio Ord. Nº 682, de 4 de febrero de 2014 y por el Servicio Nacional de Aduanas, en Oficio Ord. Nº 2217, de 19 de febrero de 2014 y sus antecedentes adjuntos.
+Decreto:
