@@ -1,0 +1,2 @@
+1.- Prorrógase hasta el día 30 de junio de 2014, inclusive, el Período de Capacitación Obligatorio del personal de conducción y cobro de vehículos de transporte público remunerado de pasajeros prestado mediante buses, establecido en el resuelvo Nº 2 de la resolución exenta Nº 421, de 2013 .
+2.- Prorrógase hasta el 10 de julio de 2014, inclusive, el plazo establecido en el resuelvo Nº 6 de la resolución exenta Nº 241, de 2013, para que las empresas acrediten el cumplimiento de la capacitación obligatoria.
