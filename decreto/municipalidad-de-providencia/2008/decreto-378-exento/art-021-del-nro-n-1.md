@@ -156,7 +156,7 @@ D. CALIDAD LUMÍNICA
 Podrán estar iluminados con lámparas interiores indirectas ocultas.
 E. TIPO DE PUBLICIDAD
 Directa.
-21.2.2.3. PUBLICIDAD EN CORTINAS DE ANDAMIOS DE OBRAS DE REPARACIÓN O MANTENCIÓN.
+21.2.2.3. Publicidad en cortinas de andamios de obras de reparación o mantención en edificios de comunidades socialmente vulnerables y edificios patrimoniales.
 DESCRIPCIÓN:
 Son avisos publicitarios aplicados a las telas de protección de los andamios empleados en obras exteriores o interiores de reparación y/o mantención de elementos arquitectónicos, constructivos o de instalaciones y redes que se ubican en los espacios comunes de edificios existentes en la comuna de Providencia, conforme a lo definido en la Ley de Copropiedad Inmobiliaria y cuya autorización se otorgará tanto a edificios de comunidades calificadas como socialmente vulnerables que cuentan con régimen de Copropiedad Inmobiliaria, como a edificios patrimoniales que cuentan con declaratoria del Consejo de Monumentos Nacionales o del Plan Regulador Comunal de Providencia vigente.
 Como un modo de contribuir a mejorar las condiciones de vida de los residentes o comunidades socialmente vulnerables que ocupan los inmuebles citados y/o preservar el patrimonio comunal, la Municipalidad de Providencia, a través de la Dirección de Desarrollo Comunitario, ha implementado el "Programa de Ayuda Social para la Reparación y/o Mantención de Edificios", el cual contempla la autorización excepcional de permisos para avisos publicitarios aplicados a las telas de protección de los andamios empleados en las obras de reparación y/o mantención de los edificios mencionados, por un plazo determinado, previa postulación de los interesados y la aprobación del proyecto correspondiente.
@@ -215,5 +215,24 @@ C.- CALIDAD LUMÍNICA
 Iluminados.
 D.- DIMENSIONES
 La que resuelva el interesado; con un máximo del tamaño del andamio o del cierro, según corresponda.
+E.- TIPO DE PUBLICIDAD
+Directa o Indirecta.
+21.2.2.5 Publicidad en cierros provisorios de obras de construcción nueva, mantención, reparación y/o restauración en bienes nacionales de uso público e inmuebles municipales.
+REQUISITOS:
+A.- LOCALIZACIÓN
+Instalados sobre un solo plano formado por cierros provisorios de las faenas correspondientes a obras de construcción nueva, mantención, reparación y/o restauración en bienes nacionales de uso público e inmuebles municipales, aprobados por la Dirección de Obras Municipales.
+Estos avisos son esencialmente transitorios y no se podrá desplegar en ellos iconografías o mensajes que relacionen a una o más empresas privadas con la Municipalidad de Providencia.
+B.- MATERIALIDAD
+1.0.- En Bienes Inmuebles Municipales
+1.- Emplazamiento y Diseño: El interesado presentará un proyecto de emplazamiento y diseño de acuerdo a las condiciones fijadas en la OGUC. Con todo, las estructuras de andamios propuestas garantizarán el ingreso expedito de bomberos, así como la evacuación de los residentes en caso de incendio u otras emergencias. Asimismo, el proyecto propondrá medidas adicionales que impidan el ingreso y escalamiento de extraños al inmueble.
+2. Materialidad de las cortinas: Tela liviana, flexible y semitransparente.
+3. Contenido: En el diseño del aviso publicitario tanto las imágenes como los textos se ajustarán a las normas que resguardan el orden público, la moral y las buenas costumbres.
+4. Cronograma: El proyecto incluirá cronograma en el que se detallará las fechas de inicio y término de cada una de las obras de intervención consideradas en el o en los inmuebles postulados. Con todo, el o los avisos publicitarios sólo podrán ser instalados al inicio de las obras.
+2.0.- En Bienes Nacionales de Uso Público.
+La que apruebe el Director de Obras Municipales.
+C.- CALIDAD LUMÍNICA
+Iluminados.
+D.- DIMENSIONES
+Máximo del tamaño del andamio o del cierro, según corresponda.
 E.- TIPO DE PUBLICIDAD
 Directa o Indirecta.
