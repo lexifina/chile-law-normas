@@ -1,0 +1,5 @@
+1.- Nómbrase transitoria y provisionalmente, a contar del 14 de marzo de 2014, en el cargo de Secretario Ejecutivo de la Comisión Nacional de Riego, grado 3º de la escala única de remuneraciones, a don Hugo Patricio Grez Marchant, RUT Nº 6.760.684-1, quien asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+2.- Por razones impostergables de buen servicio, el funcionario nombrado precedentemente asumirá sus funciones en la fecha indicada, sin esperar la total tramitación de este decreto.
+3.- El presente nombramiento otorga el derecho a percibir los beneficios del Estatuto Administrativo, cuando correspondan y la asignación de alta dirección pública, contemplada en la ley Nº19.882 y autorizada por decreto con fuerza de ley Nº10, de 2003, del Ministerio de Hacienda, que asciende a un 70% de la suma de las remuneraciones brutas de carácter permanente que le corresponda percibir al señor Sotomayor.
+4.- Declárase que el señor Grez deberá rendir la fianza correspondiente.
+5.- El gasto que irrogue el presente decreto se imputará al presupuesto vigente de la Comisión Nacional de Riego.
