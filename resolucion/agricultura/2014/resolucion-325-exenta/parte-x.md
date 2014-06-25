@@ -1,0 +1,4 @@
+1. Desígnase como representantes Ministerio de Agricultura en la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas, a los siguientes funcionarios:
+a) Sr. Rodrigo Contreras Álvarez, cédula de identidad Nº 8.186.161-7, funcionario a contrata grado 4º de la EUR, de la Oficina de Estudios y Políticas Agrarias, en la calidad de representante titular.
+b) Sr. Teodoro Rivas Sius, cédula de identidad Nº 9.328.918-8, funcionario de la planta directiva grado 2º de la EUR, de la Oficina de Estudios y Políticas Agrarias, en la calidad de representante subrogante.
+2. Déjase sin efecto las designaciones dispuestas con anterioridad a esta fecha de los representantes titular y subrogante del Ministerio de Agricultura ante la Comisión Nacional encargada de investigar la existencia de distorsiones en el precio de las mercaderías importadas.
