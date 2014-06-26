@@ -1,0 +1,1 @@
+Artículo primero: Señálase a las provincias de Chiloé, Llanquihue y Osorno como afectadas por catástrofe derivada del frente de mal tiempo que ha afectado la zona centro sur del país durante los días anteriores a la dictación del presente decreto.
