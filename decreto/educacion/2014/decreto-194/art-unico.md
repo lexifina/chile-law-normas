@@ -1,0 +1,2 @@
+Artículo único: Declárase Monumento Nacional en la categoría de Monumento Histórico al Puente Colonial en el Canal San Carlos Viejo", ubicado en la comuna de Puente Alto, provincia de Cordillera, Región Metropolitana;
+El área protegida tiene una superficie aproximada de 1.755,28 mts.², como se grafica en el polígono con las letras A-B-C-D-A, del plano adjunto, que forma parte del presente decreto y cuyos límites son los siguientes:
