@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don Patricio Armando Ojeda Pérez de Arce, RUT Nº 6.412.004-2, como representante del Presidente de la República ante la Junta Directiva de la Universidad del Bío-Bío.
