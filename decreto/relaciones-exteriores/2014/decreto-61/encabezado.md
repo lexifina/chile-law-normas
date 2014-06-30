@@ -1,0 +1,6 @@
+PROMULGA LA REVISIÓN SUSTANTIVA DEL ACUERDO CON EL PROGRAMA DE LAS NACIONES UNIDAS PARA EL DESARROLLO SOBRE EL PROYECTO: "FORTALECIMIENTO DE CAPACIDADES PARA EL DESARROLLO DE POLÍTICAS PÚBLICAS DE GÉNERO EN PARTICIPACIÓN DE LAS MUJERES Y PREVENCIÓN DE LA VIOLENCIA INTRAFAMILIAR"
+Núm. 61.- Santiago, 20 de marzo de 2014.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1, inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 11 de diciembre de 2013 y 8 de enero de 2014, se suscribió, en Santiago, entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo, el Acuerdo relativo a la Revisión Sustantiva del Acuerdo sobre el Proyecto: "Fortalecimiento de Capacidades para el Desarrollo de Políticas Públicas de Género en Participación de las Mujeres y Prevención de la Violencia Intrafamiliar" , el que fuera publicado en el Diario Oficial el 22 de febrero de 2012.
+Que dicho Acuerdo fue adoptado en el marco del Acuerdo Básico sobre Asistencia Técnica , suscrito con las Naciones Unidas y diversas Agencias Especializadas de esa Organización, y del Acuerdo suscrito con el Fondo Especial de las Naciones Unidas sobre Asistencia del Fondo Especial , ambos publicados en el Diario Oficial de 24 de octubre de 1960.
+Decreto:
