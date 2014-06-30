@@ -1,0 +1,3 @@
+CONFIERE PATROCINIO DEL GOBIERNO A LA EXPOSICIÓN XIX VERSIÓN DE LA SEMANA DE LAS TRADICIONES CHILENAS "AIRES DEL ÑIELOL"
+Núm. 133 exento.- Santiago, 1 de abril de 2014.- Vistos: La solicitud del Presidente de la Sociedad de Fomento Agrícola de Temuco -Asociación Gremial- y sus antecedentes, efectuada por oficio Ord. Nº 2/2014, de 4 de marzo de 2014; la providencia Nº 658, del Ministerio de Agricultura, de 24 de marzo de 2014; la ley Nº11.534; el decreto supremo Nº19, de 2001, del Ministerio Secretaría General de la Presidencia, y la resolución Nº1.600, de 2008, de la Contraloría General de la República,
+Decreto:
