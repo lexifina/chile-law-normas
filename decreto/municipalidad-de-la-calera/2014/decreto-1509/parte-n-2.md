@@ -1,0 +1,1 @@
+2. Publíquese el texto de la Ordenanza Feria Minorista, en la página web de la municipalidad, www.lacalera.cl, dando con ello cumplimiento a lo establecido en el artículo 42, de la actual Ley de Rentas Municipales.
