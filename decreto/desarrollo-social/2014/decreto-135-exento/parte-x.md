@@ -1,0 +1,1 @@
+1º.- Derógase a contar del 7 de abril de 2014 el decreto exento Nº 470 de fecha 4 de septiembre de 2013, de esta Subsecretaría, que fijó orden de subrogancia para el cargo de Secretario Regional Ministerial Región de Magallanes.
