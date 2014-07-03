@@ -1,0 +1,1 @@
+ARTÍCULO TRANSITORIO: El Reglamento Especial de Calificaciones para el Personal del Instituto Nacional de Propiedad Industrial que se aprueba por el presente decreto, entrará en vigencia automáticamente para el período calificatorio que se inicie con posterioridad a su publicación en el Diario Oficial.
