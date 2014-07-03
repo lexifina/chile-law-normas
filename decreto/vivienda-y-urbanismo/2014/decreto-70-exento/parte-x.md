@@ -1,0 +1,3 @@
+1º.- Apruébase el siguiente programa de expropiaciones para el año 2014 y siguientes, en la Región Metropolitana, para la adquisición de los inmuebles ubicados en calle Capitán Avalos Nº 104 (ex 120), y Nº 140, de la comuna de La Granja, provincia de Santiago, Región Metropolitana, Rol de Avalúo 6006-12 y 6006-13, respectivamente, de conformidad a los Planos elaborados a escala 2:500 por Serviu Metropolitano, para destinarlo a la materialización del Proyecto Habitacional "Salvador Allende G.".
+Superficie total aproximada inmuebles a expropiar: 5.562,2 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Santiago, si lo hubiere.
