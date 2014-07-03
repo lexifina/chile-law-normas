@@ -1,0 +1,8 @@
+ESTABLECE LAS BASES DE LA POLÍTICA FISCAL, DE ACUERDO A LO DISPUESTO EN EL ARTÍCULO 1º DE LA LEY Nº 20.128
+Núm. 892.- Santiago, 3 de junio de 2014.- Vistos: El artículo 32 Nº6 de la Constitución Política de la República, y el artículo 1º de la ley Nº 20.128; la resolución Nº 1.600, de la Contraloría General de la República, de 2008, y
+Considerando:
+Que la política fiscal que se llevará a cabo durante la presente administración presidencial tendrá por objetivo contribuir a la estabilidad macroeconómica del país y a proveer de manera eficiente y eficaz bienes públicos que incrementen las oportunidades y la protección social de los ciudadanos;
+Que esta política garantizará un desempeño fiscal responsable, manteniendo la acción del Estado sobre bases financieras sólidas y sostenibles en el tiempo, estimulando así el crecimiento económico del país y mejorando el bienestar de las chilenas y chilenos;
+Que para efectos de cumplir los objetivos de la referida política fiscal, ésta pondrá un énfasis en la prudencia presupuestaria y en un manejo responsable de la deuda pública y de los activos financieros del Tesoro Público, así como en el uso eficiente de los recursos públicos y en la transparencia y rendición de cuentas sobre la gestión de los mismos, y
+Que de acuerdo a lo dispuesto en el artículo 1º de la ley Nº 20.128 , sobre responsabilidad fiscal, el Presidente de la República debe establecer las bases de la política fiscal que se aplicará durante su administración, incluyendo un pronunciamiento explícito acerca de las implicancias y efectos que tendrá dicha política sobre el balance estructural del Gobierno Central, dicto el siguiente
+Decreto:
