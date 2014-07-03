@@ -1,0 +1,1 @@
+Artículo único: Nómbrase, a contar del 11 de marzo de 2014, como Subsecretaria de Economía y Empresas de Menor Tamaño a doña Katia Trusich Ortiz, cédula nacional de identidad Nº 9.858.933-3, quien por razones de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
