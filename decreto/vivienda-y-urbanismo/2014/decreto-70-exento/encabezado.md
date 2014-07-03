@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN METROPOLITANA DE TERRENOS UBICADOS EN LA COMUNA DE LA GRANJA, DESTINADOS A LA EJECUCIÓN DEL PROYECTO HABITACIONAL "SALVADOR ALLENDE G."
+Santiago, 26 de junio de 2014.- Hoy se decretó lo que sigue:
+Núm. 70 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del D.S. Nº 153 (V. y U.), de 1983; el oficio Nº 2.852, de fecha 25 de junio de 2014, de la Secretaría Ministerial Metropolitana de Vivienda y Urbanismo; el informe técnico Nº 46, de junio de 2014, del Departamento de Desarrollo Urbano e Infraestructura de la referida Secretaría Ministerial, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto, y el oficio Ord. Nº 6.763, de fecha 13 de junio de 2014, del Director Serviu (PT) Región Metropolitana.
+Decreto:
