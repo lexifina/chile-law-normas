@@ -1,0 +1,6 @@
+AMPLÍA TERRITORIO SUJETO A CONTROL OBLIGATORIO DE SIREX NOCTILIO FABRICIUS EN LAS COMUNAS DE CAÑETE Y CONTULMO, DE LA REGIÓN DEL BIOBÍO
+Núm. 742 exenta.- Concepción, 25 de junio de 2014.- Vistos: Lo dispuesto en la ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero; el decreto ley Nº 3.557, de 1980, sobre Protección Agrícola; la resolución Nº 2.758, de 27 de mayo de 2009, del señor Director Nacional del Servicio Agrícola y Ganadero, y sus modificaciones, que declara el control obligatorio de la avispa de la madera del pino Sirex noctilio Fabricius; la resolución Nº 1.406, de 16 de marzo de 2012, y sus modificaciones, del señor Director Nacional; el Ord. Nº 3.469, de 2014, del Jefe de la División Protección Agrícola y Forestal; la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Que como resultado de actividades de vigilancia fitosanitaria realizadas por el Servicio, se ha detectado la presencia de árboles de Pinus radiata infestados por Sirex noctilio en el área libre, en la comuna de Los Sauces, de la Región de la Araucanía.
+2. Que se hace necesario extender las medidas fitosanitarias a la nueva área en que se ha detectado el insecto, en cuanto involucra territorio de las comunas de Cañete y Contulmo, de la Región del Biobío.
+Resuelvo:
