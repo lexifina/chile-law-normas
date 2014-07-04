@@ -7,7 +7,7 @@ Curacautín, IX Región.
 - Coordenadas geográficas : 38º25'39" Latitud Sur;
 71º54'23" Longitud Oeste.
 Estudio Alternativo:
-- Dirección : Manuel Rodríguez Nº 885,
+- Dirección : Manuel Rodríguez Nº 893,
 Curacautín, IX Región.
 - Coordenadas geográficas : 38º26'12" Latitud Sur;
 71º53'12" Longitud Oeste.
@@ -21,7 +21,8 @@ sin tilt y 3,48 dBd en el
 plano horizontal.
 - Nº antenas : 3.
 - Altura centro de radiación : 39,3 metros.
-- Pérdidas (cables, conectores) : 0,8 dB.
+- Pérdidas (cables,
+conectores) : 0,8 dB.
 - Pérdidas (divisor potencia) : 0,1 dB.
 - Acimut : 152º, 158º y 326º.
 - Diagrama de radiación horizontal, de acuerdo a la siguiente tabla:
