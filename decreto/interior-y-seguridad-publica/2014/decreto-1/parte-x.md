@@ -1,0 +1,5 @@
+1. Autorízase a la entidad denominada Agrupación de Dializados y Trasplantados - ASODI, Filial Punta Arenas, para realizar una colecta pública en la comuna de Punta Arenas, Región de Magallanes y Antártica Chilena, el día martes 19 de agosto de 2014.
+1. Las utilidades producto de esta colecta, serán destinadas para apoyar a los pacientes con Insuficiencia Renal Crónica.
+2. Las personas que tendrán a su cargo la referida colecta son el Sr. Luis Ritter Muñoz, Representante Legal de la Institución, RUT 5.053.597-5, domiciliado en Enrique Abello Nº 169, ciudad de Punta Arenas y la señora Delfina de Lourdes Oyarzo Bórquez, RUT 5.367.504-2, domiciliada en calle Argentina Nº 434, Población Williams, ciudad de Punta Arenas.
+3. La referida institución deberá remitir a esta Intendencia Regional, dentro del plazo de sesenta días, contados desde la fecha de la realización de la colecta, un informe detallado y documentado de los ingresos obtenidos y de su inversión.
+4. La autorización que se concede mediante el presente decreto, obliga a ASODI a cumplir con las disposiciones que establece el decreto Nº 955, de 03.06.74.
