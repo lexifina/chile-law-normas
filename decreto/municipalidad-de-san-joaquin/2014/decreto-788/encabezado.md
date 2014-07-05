@@ -1,4 +1,4 @@
-APRUEBA MODIFICACIÓN AL PLAN REGULADOR COMUNAL
+TEXTO APROBATORIO DE LA MODIFICACIÓN AL PLAN REGULADOR COMUNA DE SAN JOAQUÍN "MODIFICACIÓN ZONA Z-2A
 San Joaquín, 14 de mayo de 2014.- Hoy se decretó lo siguiente:
 Núm. 788 Sección 1era.- Vistos:
 1) La publicación en el Diario Oficial del 13 de junio 2013 del decreto alcaldicio Nº 914, de fecha 27.05.2013;
