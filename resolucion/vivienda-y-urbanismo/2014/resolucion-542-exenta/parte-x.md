@@ -1,0 +1,3 @@
+1. Apruébase el ltemizado Técnico Regional, para Proyectos del Fondo Solidario de Elección de Vivienda, regulado por el DS Nº 49 de 2011 de V. y U., en la Región del Biobío, el cual se entenderá como parte integrante de la presente resolución y será el instrumento que define los estándares mínimos que deben cumplir las especificaciones técnicas, de los proyectos habitacionales o proyectos de construcción del citado programa.
+2. Infórmase a la División Técnica de Estudio y Fomento Habitacional del Ministerio de Vivienda y Urbanismo, de conformidad a lo preceptuado en el artículo 45 del DS 49 de 2006 (V. y U.).
+3.- Publíquese la presente resolución en el Diario Oficial, la cual entrará en vigencia a contar de la fecha de publicación.
