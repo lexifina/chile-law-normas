@@ -1,0 +1,3 @@
+1. Infórmese el otorgamiento del Premio Nacional de los Derechos Humanos 2014, por parte del Consejo del Instituto Nacional de Derechos Humanos, a doña María Soledad Cisternas Reyes, RUT 7.108.437-K.
+2. Determínase que el Servicio de Tesorerías, conforme al programa de caja, cargará al ítem 50.01.03-23.01.001 del Tesoro Público, la cantidad destinada al pago de la pensión vitalicia señalada en el apartado c) del Considerando 5º de la presente resolución, a doña María Soledad Cisternas Reyes, RUT 7.108.437-K, en su calidad de ganadora del Premio Nacional a los Derechos Humanos 2014, de acuerdo con lo dispuesto en el artículo 14 de la ley Nº 20.405.
+3. Publíquese la presente resolución para conocimiento e información.
