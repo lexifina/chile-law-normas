@@ -1,0 +1,1 @@
+Por decreto supremo Nº 126 de 24 de abril de 2014, de este Ministerio, se declara vacante el cargo en representación de los pequeños armadores industriales, en el Consejo Zonal de Pesca de la XV-II Regiones.
