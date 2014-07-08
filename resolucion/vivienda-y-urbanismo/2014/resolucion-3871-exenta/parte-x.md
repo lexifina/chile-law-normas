@@ -1,0 +1,8 @@
+1. Modifícase la resolución exenta Nº 2.030 (V. y U.), de 2014 , en el sentido de reemplazar la tabla inserta en el Resuelvo 2., por la siguiente:
+.
+2. Apruébase la nómina de grupos seleccionados para el otorgamiento de subsidios habitacionales del Programa Fondo Solidario de Elección de Vivienda en la alternativa de postulación colectiva, en la tipología de postulación con proyecto habitacional, y los recursos referenciales de sus proyectos a los que están vinculados, para las Regiones de Coquimbo, Valparaíso, L. B. O'Higgins, Maule, Biobío, La Araucanía, Los Ríos, Los Lagos, Aysén, Magallanes y Metropolitana, correspondiente al concurso cuyo cierre de postulación se efectuó el día 15 de mayo de 2014, en el llamado efectuado por resolución exenta Nº 2.030 (V. y U.), de 2014, nómina que se adjunta y se entenderá que forma parte integrante de la presente resolución.
+Nómina de Grupos con Proyecto Habitacional Seleccionados
+.
+3. Los recursos comprometidos conforme al Resuelvo 2. de la presente resolución, para los postulantes seleccionados en el concurso a que se llamó por resolución exenta Nº 2.030 (V. y U.), de 2014, cuyo cierre de postulación se efectuó el día 15 de mayo de 2014, se detallan en el siguiente cuadro para cada región del país, considerando los montos de subsidio referenciales de los proyectos a los cuales se encuentran vinculados, incluidos sus respectivos servicios de asistencia técnica e inspección técnica de obras:
+.
+El monto definitivo a considerar para cada postulante seleccionado, será determinado al momento de la adscripción al proyecto, por parte del postulante seleccionado.
