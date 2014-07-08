@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial y archívese.- Por orden del señor Alcalde, Nancy Farfán Riveros, Secretaria Municipal, Ministro de Fe.- Karina Zárate Rodríguez, Administradora Municipal.
