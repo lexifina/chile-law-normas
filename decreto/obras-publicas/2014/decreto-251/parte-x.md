@@ -1,0 +1,3 @@
+1º.- Acéptase, la renuncia voluntaria presentada a su cargo, por doña Heidi Ivonne Machmar Hernández, RUT Nº 13.320.645-0, Directivo, Secretaria Regional Ministerial de Obras Públicas de la XIV Región de Los Ríos, Grado 3º EUS., de la planta de la Subsecretaría de Obras Públicas, con residencia en Santiago, a contar del 1 de abril de 2014.
+2º.- Establécese, que la funcionaria precedentemente indicada no se encuentra sometida a Sumario Administrativo.
+3º.- Comuníquese el presente decreto al Depto. de Remuneraciones de la Dirección de Contabilidad y Finanzas, Seremi y Dircon de la XIV Región de Los Ríos, Depto. de Presupuesto y Depto. de Personal de la Subsecretaría de Obras Públicas, interesada y demás servicios que correspondan.
