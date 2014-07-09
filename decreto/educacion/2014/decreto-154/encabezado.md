@@ -1,0 +1,7 @@
+DESIGNA EN FORMA TRANSITORIA Y PROVISIONAL A DON JUAN BRAVO MIRANDA COMO SECRETARIO EJECUTIVO DE LA AGENCIA DE CALIDAD DE LA EDUCACIÓN
+Núm. 154.- Santiago, 20 de marzo de 2014.- Vistos: Lo dispuesto en los artículos 32 Nos 6 y 10, de la Constitución Política de la República; Ley Nº 19.882 que Regula Nueva Política de Personal a los Funcionarios Públicos que Indica, del Ministerio de Hacienda; en la Ley Nº 20.529, de 2011, sobre Sistema Nacional de Aseguramiento de la Calidad de la Educación Parvulario, Básica y Media y su Fiscalización, del Ministerio de Educación; lo dispuesto en el DFL Nº 3, de 2012, del Ministerio de Educación, que fija la planta de personal de la Agencia de Calidad de la Educación; lo establecido en el DFL Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834 y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+La vacancia del cargo de Secretario Ejecutivo de la Agencia de Calidad de la Educación, a partir del 20 de marzo de 2014.
+La aprobación del perfil del cargo de Secretario Ejecutivo de la Agencia de Calidad de la Educación, por el Consejo de Alta Dirección Pública, según consta en Acuerdo Nº 3264, adoptado en sesión ordinaria Nº 642, de fecha 28 de agosto de 2012.
+Que, don Juan Bravo Miranda, cumple los requisitos legales y el perfil exigido para el desempeño del cargo, según lo dispone el artículo quincuagésimo noveno de la ley Nº 19.882.
+Decreto:
