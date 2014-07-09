@@ -1,0 +1,1 @@
+Modifíquese el resuelvo 1º de la resolución exenta Nº88 de 2014 de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de Aysén , intercalándose tras la expresión "para los servicios" la siguiente expresión "de taxis colectivos".
