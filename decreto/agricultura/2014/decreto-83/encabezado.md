@@ -1,0 +1,6 @@
+MODIFICA DECRETO Nº 51, DE 2012, QUE FIJA EL REGLAMENTO DE LA LEY Nº 20.412, QUE ESTABLECE UN SISTEMA DE INCENTIVOS PARA LA SUSTENTABILIDAD AGROAMBIENTAL DE LOS SUELOS AGROPECUARIOS
+Núm. 83.- Santiago, 13 de mayo de 2014.- Visto: Lo dispuesto en el artículo 32 Nº 6 de la Constitución Política de la República; el DFL Nº 294, de 1960, del Ministerio de Hacienda, Orgánico del Ministerio de Agricultura; el DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, que fijó el texto refundido, coordinado y sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; la ley Nº 20.412, que establece un Sistema de Incentivos para la Sustentabilidad Agroambiental de los Suelos Agropecuarios y el DS Nº 51, de 2012, del Ministerio de Agricultura, que fija el Reglamento de la ley Nº 20.412.
+Considerando:
+Que el DS Nº 51, de 2012, del Ministerio de Agricultura, fijó el Reglamento de la ley Nº 20.412, que establece un Sistema de Incentivos para la Sustentabilidad Agroambiental de los Suelos Agropecuarios.
+Que producto de un análisis técnico practicado al cuerpo normativo aludido precedentemente, se ha resuelto incorporar algunas modificaciones que se estiman necesarias para su perfeccionamiento.
+Decreto:
