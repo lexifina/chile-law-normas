@@ -1,0 +1,4 @@
+1. Asígnanse nuevas normas urbanísticas a los predios ubicados en Av. Presidente Kennedy, en el tramo entre calles Las Catalpas y El Pangue, cuya declaratoria de utilidad pública caducó, asimilándolos a la zona predominante de las adyacentes al terreno, individualizados en la tabla incluida a continuación:
+.
+2. Publíquese el presente decreto en el Diario Oficial, junto a la Tabla de declaratorias de utilidad pública caducadas, aprobada por el Informe Técnico del punto 13 de los Vistos, de conformidad a lo dispuesto en el artículo 59º de la Ley General de Urbanismo y Construcciones.
+3. Archívese el presente decreto y su publicación en el Conservador de Bienes Raíces de Santiago, en la División de Desarrollo Urbano del Ministerio de la Vivienda y Urbanismo, en la Secretaría Regional de ese mismo Ministerio y en la Municipalidad de Vitacura.
