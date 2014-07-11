@@ -1,0 +1,2 @@
+Anótese, tómese razón, comuníquese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Helia Molina Milman, Ministra de Salud.- Alberto Arenas de Mesa, Ministro de Hacienda.- Ximena Rincón González, Ministra Secretaria General de la Presidencia.
+Transcribo para su conocimiento decreto afecto Nº 71 de 14-04-2014.- Saluda atentamente a Ud., Pedro Crocco Ábalos, Subsecretario de Salud Pública (S).
