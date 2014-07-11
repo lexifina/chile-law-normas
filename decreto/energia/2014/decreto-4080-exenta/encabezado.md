@@ -1,0 +1,3 @@
+DELEGA FIRMA EN FUNCIONARIO QUE INDICA
+Núm. 4.080 exenta.- Santiago, 4 de julio de 2014.- Vistos: El DFL Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; el DFL Nº 29, de 2005, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo; la Ley Nº 18.410, orgánica de esta Superintendencia; y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Resuelvo:
