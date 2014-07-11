@@ -1,0 +1,2 @@
+Nómbrase a contar de la fecha del presente decreto al señor Pedro Fernando Millapán Fajardo, RUT Nº 13.515.789-9, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la Región de la Araucanía.
+El señor Millapán Fajardo, por razones impostergables de buen servicio, asume sus funciones a contar de esta fecha, sin esperar la total tramitación de este decreto.
