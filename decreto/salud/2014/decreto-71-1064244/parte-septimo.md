@@ -1,0 +1,1 @@
+Artículo séptimo: Las autoridades y directivos de los órganos de la Administración del Estado prestarán a la Comisión Asesora, dentro del ámbito de sus respectivas competencias, toda la colaboración e información que ésta les solicite.
