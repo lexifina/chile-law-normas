@@ -1,0 +1,1 @@
+Artículo único: Modifícase la resolución ministerial exenta Nº40, de 1992 , en el sentido de designar como integrante de la comisión técnica a que se refiere el artículo 6º de la ley 18.840, a don Javier Eduardo Alarcón Rojas, en calidad de titular, en representación del Ministerio de Hacienda.
