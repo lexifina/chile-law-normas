@@ -1,0 +1,2 @@
+Artículo tercero: La Comisión Asesora Presidencial velará porque las propuestas que formule sean relevantes, concretas, eficaces, eficientes, viables, y porque sean acordes con el funcionamiento global del sistema de seguridad social en el ámbito de la salud, precisando la gradualidad que sugiere para su aplicación.
+La Comisión resumirá su trabajo en un informe final, el que deberá ser entregado a la Presidenta de la República a más tardar en el mes de noviembre de 2014.
