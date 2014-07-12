@@ -1,0 +1,4 @@
+AUTORIZA A LA FUNDACIÓN HERMANITAS DE LOS POBRES PARA REALIZAR COLECTA PÚBLICA REGIONAL
+Núm. 855 exenta.- Concepción, 19 de junio de 2014.- Considerando: Las cartas del 29 de mayo de 2014 y 16 de junio de 2014, ambas de Sor María Assumpta, Madre Superiora de la Fundación Hermanitas de los Pobres.
+Vistos: Lo dispuesto en la ley Nº 10.262 de 1952; en la ley Nº 16.436 de 1966; en el decreto supremo del Ministerio del Interior Nº 955, publicado en el Diario Oficial del 24 de junio de 1974 y sus modificaciones; la facultad que me otorga el decreto supremo del Ministerio del Interior Nº 969, publicado en el Diario Oficial de 22 de agosto de 1975; lo señalado en la resolución Nº 1.600 de 2008, de la Contraloría General de la República y lo establecido en el decreto supremo Nº 670 del 11.03.2014, del Ministerio del Interior y Seguridad Pública.
+Resuelvo:
