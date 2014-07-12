@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y la Organización para la Cooperación y el Desarrollo Económico (OCDE) para el desarrollo del Proyecto: "Special Review: Cooperación para el Desarrollo del Gobierno de Chile", suscrito el 12 y 17 de diciembre de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
