@@ -1,0 +1,1 @@
+Artículo 1º.- Otórgase a Sistema de Transmisión del Sur S.A., concesión definitiva para establecer en la Región de Los Lagos, provincia de Osorno, comuna de Puyehue, la línea de transmisión "Correntoso - Pulelfu", cuyo trazado se describe en el plano general de obra Nº STS-08-10-12-06-01:
