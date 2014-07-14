@@ -1,0 +1,3 @@
+DESIGNA COMO DIRECTORA SUPLENTE EN EL SERVICIO DE SALUD COQUIMBO A DOÑA LÍA PATRICIA VILLARROEL SALINAS
+Núm. 27.- Santiago, 10 de marzo de 2014.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de República de Chile; lo dispuesto en los artículos 4º, 7º letra c) y 14º del decreto con fuerza de ley Nº 29, de 2004 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el Libro I del decreto con fuerza de ley Nº 1, de 2005 del Ministerio de Salud, que fija el texto refundido, coordinado y sistematizado del decreto ley Nº 2.763 de 1979; el Título VI de la ley Nº 19.882 y la resolución Nº 1.600, de 2008, de la Contraloría General de la República,
+Decreto:
