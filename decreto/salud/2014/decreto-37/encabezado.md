@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA NO VOLUNTARIA A DOÑA LÍA PATRICIA VILLARROEL SALINAS AL CARGO DE DIRECTORA SUPLENTE DEL SERVICIO DE SALUD COQUIMBO
+Núm. 37.- Santiago, 19 de marzo de 2014.- Visto: Las facultades que me confiere el artículo 32 Nº 10 de la Constitución Política de la República de Chile; lo dispuesto en el artículo 146 letra a) del decreto con fuerza de ley Nº 29, de 2004, del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; el decreto Nº 27, de 2014, del Ministerio de Salud y, teniendo presente la renuncia no voluntaria presentada por doña Lía Patricia Villarroel Salinas al cargo de Directora Suplente, provisional y transitoria del Servicio de Salud Coquimbo,
+Decreto:
