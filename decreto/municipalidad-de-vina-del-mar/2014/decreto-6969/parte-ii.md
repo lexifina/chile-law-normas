@@ -1,0 +1,1 @@
+II.- Notifíquese el presente decreto por el Secretario Municipal de conformidad a las normas vigentes y remítase copia al Departamento Asesoría Urbana, a fin se proceda a dar cumplimiento a lo dispuesto en la Ley y Ordenanza General de Urbanismo y Construcciones, sin perjuicio de la distribución correspondiente.
