@@ -5,4 +5,4 @@ Este: Terreno Fiscal que lo separa de Postación Fibra Óptica, Tendido Eléctri
 Sur: Terreno Fiscal, en línea quebrada de tres parcialidades comprendidas entre los vértices D (N: 7.652.539,00; E: 443.319,33), E (N: 7.652.313,14; E: 442.693,84), F: (N: 7.644.953,00; E: 440.635,00) y G (N: 7.641.660,14; E: 434.788,13) respectivamente.
 Oeste: Terreno Fiscal, en línea quebrada de tres parcialidades comprendidas entre los vértices G (N: 7.641.660,14; E: 434.788,13), H (N: 7.649.997,24; E: 428.448,70), I (N: 7.652.994,97; E: 427.424,33) y A (N: 7.660.031,02; E: 426.944,36), respectivamente.
 II.- El plano oficial de la Ampliación de la Reserva Nacional Pampa del Tamarugal quedará archivado en los Ministerios de Bienes Nacionales y de Medio Ambiente y copia del mismo en la Corporación Nacional Forestal (CONAF).
-Se deja expresa constancia que el Cuadro de Coordenadas UTM contenido el Plano Oficial, fue confeccionado en base al Datum Sirgas "WGS 84" Huso 18.
+Se deja expresa constancia que el Cuadro de Coordenadas UTM contenido el Plano Oficial, fue confeccionado en base al Datum Sirgas "WGS 84" Huso 19.
