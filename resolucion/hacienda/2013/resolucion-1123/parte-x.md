@@ -9,6 +9,6 @@ Estamento : Directivo
 Cargo : Jefe de Oficina
 Grado : 13 EU
 Función : Abogado
-Fecha inicio: 01/04/2013
-Jurisdicción: Todas las comunas de la Duodécima Región.
-Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los abogados del Servicio de Tesorerías, dependientes de la Tesorería Regional de Punta Arenas.
+Fecha inicio: 16/06/2014
+Jurisdicción: Todas las comunas de la Undécima Región.
+Establécese la subrogancia recíproca en caso de ausencia o impedimento, por cualquier causa, entre los Abogados del Servicio de Tesorerías, dependientes de las Tesorerías de la Duodécima y Undécima Región.
