@@ -1,0 +1,1 @@
+Artículo segundo: Durante el período señalado en el artículo precedente, actuará como Ministro del Interior y Seguridad Pública Subrogante, don Álvaro Elizalde Soto, quien durante el lapso del ejercicio de la referida subrogación, continuará ejerciendo conjuntamente la titularidad del Ministerio Secretaría General de Gobierno.
