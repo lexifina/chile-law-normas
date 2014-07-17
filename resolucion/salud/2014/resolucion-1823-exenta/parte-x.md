@@ -1,0 +1,5 @@
+1.- Modifícase las resoluciones, dictadas con fecha 1 de marzo o anteriores que, otorgaron plazo de sesenta días, desde la fecha de cierre de los datos del informe anterior, para el cumplimiento de la obligación de presentación de los Informes Periódicos de Seguridad, para los productos farmacéuticos que hayan sido sometidos a esta obligación, conforme al número siguiente.
+2.- Otórgase, plazo de noventa días para el cumplimiento de la obligación de presentación de los Informes Periódicos de Seguridad para los productos farmacéuticos que hayan sido sometidos a esta obligación y que se indican en nómina adjunta.
+3.- Téngase, como parte integrante de la presente resolución la lista de productos farmacéuticos sujetos a obligación de presentación de Informes Periódicos de Seguridad, en la que se indica número de Registro, resolución que otorga plazo de 60 días, nombre de producto farmacéutico, principio activo, Titular del registro. Nómina que consta de seis páginas.
+4.- Téngase presente, que en el texto no modificado, continúan vigente las resoluciones que por este acto se modifican.
+5.- Rige, la presente resolución desde su publicación en el Diario Oficial.
