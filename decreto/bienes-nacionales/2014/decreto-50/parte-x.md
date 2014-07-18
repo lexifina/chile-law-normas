@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 21 de marzo del año 2014, a don(doña) Claudio Antonio Ferrada Sepúlveda (RUT 12.010.705-4), Administrador Público, en el cargo de Secretario(a) Regional Ministerial de la Región de Los Lagos, Grado 4º EUR, de la Planta de Directivos, con residencia en Puerto Montt.
+2. Por razones impostergables de buen servicio, la persona antes individualizada, deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada, tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº19.185 de 1992.
+4. El gasto que demande este nombramiento, deberá imputarse a la partida 14, capítulo 01, Programa 01 del Ministerio de Bienes Nacionales, Subtítulo 21, "Gastos de Personal", Ítem 01 "Personal de Planta", del presupuesto vigente para el año 2014.
