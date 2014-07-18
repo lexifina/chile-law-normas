@@ -1,0 +1,2 @@
+1. Acéptase, a contar del 9 de mayo de 2014, la renuncia voluntaria presentada a su cargo de Directora Transitoria y Provisional del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol, grado 1Cº de la EUR, de la planta del citado organismo, por doña Paulina Saavedra Arellano (RUT 12.381.810-5).
+2. Se deja constancia, que la persona antes mencionada no se encuentra sometida a Sumario Administrativo.
