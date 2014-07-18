@@ -1,0 +1,3 @@
+ASUME VICEPRESIDENCIA DE LA REPÚBLICA
+Núm. 1.248.- Santiago, 18 de junio de 2014.- Visto: Lo dispuesto en los artículo 29º y 32º Nº 6 de la Constitución Política de la República, el decreto Nº 1.247, del 18 de junio de 2014, del Ministerio del Interior y Seguridad Pública; y teniendo presente que S.E. la Presidenta de la República se ausentó con esta fecha del territorio nacional.
+Decreto:
