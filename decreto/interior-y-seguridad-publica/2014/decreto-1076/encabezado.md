@@ -1,0 +1,3 @@
+ACEPTA RENUNCIA VOLUNTARIA AL CARGO DE DIRECTORA TP SERVICIO NACIONAL PARA LA PREVENCIÓN Y REHABILITACIÓN DEL CONSUMO DE DROGAS Y ALCOHOL
+Núm. 1.076.- Santiago, 9 de mayo de 2014.- Vistos: Lo dispuesto en el artículo 32º, Nº 10 de la Constitución Política de la República; los artículos 146º letra a) y 147º del decreto con fuerza de ley Nº 29 que fijó el texto refundido coordinado y sistematizado de la Ley Nº 18.834, sobre Estatuto Administrativo y, teniendo presente la renuncia voluntaria presentada por doña Paulina Saavedra Arellano a su cargo de Directora Transitoria y Provisional del Servicio Nacional para la Prevención del Consumo de Drogas y Alcohol.
+Decreto:
