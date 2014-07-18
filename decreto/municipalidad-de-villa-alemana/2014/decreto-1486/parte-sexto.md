@@ -1,0 +1,1 @@
+SEXTO: Los contribuyentes que hayan suscrito convenios de pago antes del 1º de abril del año 2014, tendrán derecho a que se les reliquide la deuda insoluta después de la firma del convenio, y se les condone las multas e intereses generadas a la fecha del nuevo Convenio Especial de Pago.

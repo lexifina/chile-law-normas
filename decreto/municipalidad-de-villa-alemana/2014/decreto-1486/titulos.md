@@ -1,0 +1,2 @@
+1.- Apruébese la siguiente Ordenanza Municipal "Sobre Condonación de Multas e Intereses de Derechos de Aseo y Celebración de Convenios - Artículo 11 de la Ley Nº 20.742 ", que a continuación se transcribe: ORDENANZA MUNICIPAL SOBRE CONDONACIÓN DE MULTAS E INTERESES DE DERECHOS DE ASEO Y CELEBRACIÓN DE CONVENIOS - ARTÍCULO 11 DE LA LEY Nº 20.742
+Especiales de Pago, en los términos establecido en esta ordenanza municipal.
