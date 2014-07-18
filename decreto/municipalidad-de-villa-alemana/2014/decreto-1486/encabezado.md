@@ -1,0 +1,6 @@
+APRUEBA ORDENANZA MUNICIPAL SOBRE CONDONACIÓN DE MULTAS E INTERESES DE DERECHOS DE ASEO Y CELEBRACIÓN DE CONVENIOS
+Núm. 1.486.- Villa Alemana, 7 de julio de 2014.- Vistos: El Acuerdo del H. Concejo Municipal, adoptado en la Sesión Ordinaria Nº 57 de fecha 20 de junio del año 2014, por medio del cual se aprobó por la unanimidad de sus miembros la Ordenanza Municipal "Sobre Condonación de Multas e Intereses de Derechos de Aseo y Celebración de Convenios - Artículo 11 de la ley Nº 20.742", propuesta por el Alcalde.
+El certificado Nº 76 de fecha 20 de junio del año 2014, del Secretario Municipal, que da cuenta del Acuerdo referido precedentemente.
+Lo prescrito en el artículo 11 de la Ley Nº 20.742, que "Perfecciona el Rol Fiscalizador del Concejo, Fortalece la Transparencia y Probidad en las Municipalidades; crea Cargos y Modifica Normas sobre Personal y Finanzas Municipales", del Ministerio del Interior y Seguridad Pública, Subsecretaría de Desarrollo Regional y Administrativo, publicada en el Diario Oficial con fecha 1 de abril del año 2014, la que modifica diversas disposiciones de la Ley Nº 18.695, Orgánica Constitucional de Municipalidades, y faculta para dictar una ordenanza sobre la materia.
+Las facultades que me confiere la Ley Nº 18.695, Orgánica Constitucional de Municipalidades,
+Decreto:

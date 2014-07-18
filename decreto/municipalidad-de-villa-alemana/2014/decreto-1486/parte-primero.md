@@ -1,0 +1,1 @@
+PRIMERO: La Municipalidad condona las multas e intereses provenientes de deudas por derechos de aseo, a los contribuyentes que den cumplimiento a la presente ordenanza municipal. De mismo modo, la Municipalidad faculta a su Departamento de Administración y Finanzas, para celebrar Convenios Especiales de Pago con los deudores de los mencionados derechos.
