@@ -1,0 +1,1 @@
+SEGUNDO: El derecho a condonación y suscripción de Convenios Especiales de Pago, podrá ejercerse desde el primer día hábil siguiente al mes de la publicación de la presente ordenanza, en la página web municipal y hasta el 31 de diciembre del año 2016.
