@@ -1,0 +1,1 @@
+TERCERO: Quienes se acojan al beneficio de condonación, dentro de los seis primeros meses, a partir de la fecha de publicación mencionada en el Artículo 2º, no requerirán cancelar un abono a la deuda para pactar en un Convenio de Pago.
