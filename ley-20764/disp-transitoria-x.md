@@ -1,0 +1,1 @@
+Artículo transitorio.- Los días de permiso por matrimonio del trabajador, pactados individual o colectivamente a la fecha de publicación de esta ley, serán imputables a los contemplados en el artículo 207 bis del Código del Trabajo .".
