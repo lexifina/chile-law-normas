@@ -1,0 +1,1 @@
+SÉPTIMO: No tendrán derecho a condonación de multas e intereses, los contribuyentes que hayan demandado por prescripción a la Municipalidad, salvo que renuncien a sus acciones judiciales, o a los efectos de las sentencias respectivas. Podrán no obstante, suscribir Convenios
