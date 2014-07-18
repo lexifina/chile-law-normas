@@ -1,0 +1,1 @@
+Nómbrase, a contar del 11 de marzo de 2014, como Director Administrativo grado 2º EUR, en la planta de la Presidencia de la República, a don Cristian Gonzalo Riquelme Urra (RUT 12.305.666-3), quien por razones impostergables de buen servicio deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
