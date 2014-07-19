@@ -1,1 +1,0 @@
-Artículo segundo: El cumplimiento de las medidas, obligaciones y prohibiciones establecidas en el Programa que por esta resolución se aprueba, se sujetará a lo dispuesto en el inciso final del artículo 11 del Reglamento sobre Medidas de Protección, Control y Erradicación de Enfermedades de Alto Riesgo para las Especies Hidrobiológicas.
