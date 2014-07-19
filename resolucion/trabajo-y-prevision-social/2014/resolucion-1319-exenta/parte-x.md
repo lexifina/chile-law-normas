@@ -1,0 +1,1 @@
+Rectifícase la resolución Nº 917, de fecha 9 de mayo de 2014 , en su Considerando Nº 3, sustituyéndose la oración "10 de junio de 2014" por la oración "10 de junio de 2016", ratificándose, en consecuencia, la designación del Consejero don Rodrigo Andrés Cerda Norambuena por el período que termina el 10 de junio de 2016.
