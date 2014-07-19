@@ -1,0 +1,2 @@
+Artículo único: Promúlgase el Acuerdo entre la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre la Revisión Sustantiva del Acuerdo adoptado entre las mismas Partes relativo al Proyecto:
+"Fortaleciendo la Democracia en Chile a través de la producción de conocimientos y el diálogo", suscrito en Santiago, con fechas 11 de diciembre de 2013 y 7 de febrero de 2014, respectivamente; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
