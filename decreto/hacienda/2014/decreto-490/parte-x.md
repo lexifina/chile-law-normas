@@ -1,0 +1,2 @@
+Nómbrase a contar de la fecha del presente decreto, al señor Christian García Castillo, RUT Nº 12.226.320-7, en el cargo de Secretario Regional Ministerial, de la Planta de Directivos, de la Secretaría y Administración General del Ministerio de Hacienda, Grado 4º de la Escala Única de Sueldos, destinado en la XII Región de Magallanes y Antártica Chilena.
+El señor García Castillo por razones impostergables de buen servicio, asumió sus funciones en la fecha que se señala, sin esperar la total tramitación de este decreto.
