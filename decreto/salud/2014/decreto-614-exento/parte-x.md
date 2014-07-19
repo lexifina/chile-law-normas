@@ -1,0 +1,3 @@
+1º Apruébase la Norma Técnica Nº 169 sobre vacunación antirrábica en humanos.
+2º Establézcase que el texto que se aprueba en virtud del presente acto administrativo consta en un documento de diecinueve (19) páginas que forma parte integrante del presente decreto, cuyo original será visado por el Jefe de la División de Prevención y Control de Enfermedades.
+3º Publíquese, para su adecuado conocimiento y difusión, en la página web del Ministerio de Salud, www.minsal.cl, el texto que contiene la Norma Técnica sobre vacunación antirrábica en humanos, debiendo además la Subsecretaría de Salud Pública asegurar que sus copias y reproducciones sean idénticas al texto original que se aprueba por este acto.
