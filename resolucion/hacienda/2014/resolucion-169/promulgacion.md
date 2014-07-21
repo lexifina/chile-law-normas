@@ -1,0 +1,1 @@
+Santiago, 12 de junio de 2014.- Eric Parrado Herrera, Superintendente de Bancos e Instituciones Finacieras
