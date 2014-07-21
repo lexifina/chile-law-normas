@@ -1,0 +1,9 @@
+MODIFICA RESOLUCIÓN Nº 6.150, DE 1995
+Núm. 3.809 exenta.- Valparaíso, 4 de julio de 2014.- Vistos y considerando: La resolución Nº 6.150/21.08.1995, del Director Nacional de Aduanas, que puso en vigencia el Sistema de Visación Remota (SVR) en Zona Franca de Iquique.
+La resolución Nº 907/24.03.2003, del Director Nacional de Aduanas, mediante la cual se incorporaron los incisos 4º y 5º al numeral 1.12 de la resolución Nº 6.150/1995, que estableció el bloqueo de las operaciones para aquellos usuarios que no den cumplimiento con la entrega del ejemplar "Aduana-Zofri" dentro del plazo de 3 días a la Sociedad Administradora para la actualización definitiva de su inventario.
+La resolución Nº 28/02.01.2004, del Director Nacional de Aduanas, mediante la cual se reemplazó el inciso 4º del numeral 1.12 de la resolución Nº 6.150/95, ampliando el plazo señalado precedentemente de 3 a 10 días.
+El oficio Ord. Nº 409, de fecha 11.11.2013, del Director Regional de la Aduana de Iquique, mediante el cual solicita extender el autobloqueo de las operaciones contemplado en el inciso 4º del numeral 1.12 de la resolución Nº 6.150/95, para todos los usuarios del sistema franco, debido al gran número de documentos sin actualizar que aún se mantienen en el Sistema de Visación Remota de Zofri S.A.
+La conveniencia de acceder a lo solicitado, atendiendo, por un lado, el alto número de documentos que aún permanecen sin actualizar en el S.V.R. y, por otro, como una forma de impedir que este número siga incrementándose en el tiempo.
+Que, para los fines de efectuar las labores de fiscalización que competen a nuestro Servicio, resulta imprescindible mantener actualizadas las operaciones que se tramitan a través del Sistema de Visación Remota.
+Teniendo presente: Las facultades que me confiere el artículo 1º del DL Nº 2.554/1979; lo dispuesto en los artículos 4º, Nº 7 y 8 del DFL Nº 329/1979, dicto la siguiente
+Resolución:
