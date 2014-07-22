@@ -1,0 +1,1 @@
+Declárase a contar del día 14 de marzo del presente, la vacancia del cargo, de Secretario Regional Ministerial del Trabajo y Previsión Social de la Región del Libertador Bernardo O'Higgins, por la no presentación de renuncia, de don Raúl Montes de Oca Cordero, CI Nº 5.970.162-2, Planta Directivo, grado 5º de la Escala Única de Sueldo, a contar del 14 de marzo de 2014.
