@@ -1,0 +1,2 @@
+1.- Acéptese a contar del día 1 de abril de 2014, la renuncia voluntaria presentada por doña Ivonne Mangeldorff Galeb, cédula de identidad Nº 12.913.235-3, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región Metropolitana, grado 4º de la EUS de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Ivonne Mangeldorff Gaieb no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
