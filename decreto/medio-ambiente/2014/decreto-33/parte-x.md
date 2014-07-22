@@ -1,0 +1,4 @@
+1º. Nómbrase a don Jorge Gilberto Troncoso Contreras, cédula nacional de identidad número 9.250.542-1, en el cargo de Director Ejecutivo del Servicio de Evaluación Ambiental, Grado 1C E.U.S., Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago, en calidad transitoria y provisional, a contar del 12 de marzo de 2014.
+2º. Establécese que, el presente nombramiento se realiza por el plazo improrrogable de un año, contado desde la fecha de este decreto.
+3º. Establécese que el presente nombramiento está afecto a rendición de fianza y por razones impostergables de buen servicio, la persona nombrada anteriormente comenzará a desempeñar sus funciones, en calidad transitoria y provisional, a contar del día 12 de marzo de 2014, sin esperar la total tramitación de este decreto.
+4º. Impútese el gasto asociado al presente nombramiento con cargo al Subtítulo 21 Gastos en Personal del Presupuesto del Servicio de Evaluación Ambiental.
