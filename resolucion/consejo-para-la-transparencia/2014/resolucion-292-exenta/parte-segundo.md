@@ -1,0 +1,1 @@
+Artículo segundo: La facultad de firma antes delegada deberá ser ejercida con estricta sujeción a la normativa vigente en materia acceso a la información pública y a las instrucciones que para este efecto se impartan.
