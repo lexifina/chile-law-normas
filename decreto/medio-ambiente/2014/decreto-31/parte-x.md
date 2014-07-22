@@ -1,0 +1,2 @@
+1º. Nómbrase, a don Marcelo Andrés Mena Carrasco, cédula de identidad Nº 10.289.036-1, en el cargo de Subsecretario del Medio Ambiente, Autoridad de Gobierno, Grado C E.U.S., con residencia en la ciudad de Santiago, a contar del día 11 de marzo de 2014.
+2º. Establécese que por razones impostergables de buen servicio, la persona antes señalada deberá asumir sus funciones sin esperar la total tramitación del presente decreto.
