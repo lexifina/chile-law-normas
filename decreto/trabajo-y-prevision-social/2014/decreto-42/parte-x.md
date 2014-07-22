@@ -1,0 +1,3 @@
+1.- Nómbrese, a contar del 1 de abril del año 2014, a doña María Eugenia Puelma Alfaro, RUN 6.229.227-K, en el cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social en la Región Metropolitana, en grado 4º EUS, planta del estamento directivo de este servicio, quien realizará sus funciones en la ciudad de Santiago.
+2.- Por razones impostergables de buen servicio, la persona que se nombra asumirá sus funciones en la fecha antes señalada, de conformidad con lo dispuesto por el artículo 16º de la ley Nº 18.834, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto que demande el presente decreto al ítem 15.01.01.21.01.001 "Personal de Planta", del presupuesto vigente de la Subsecretaría del Trabajo para el año 2014.
