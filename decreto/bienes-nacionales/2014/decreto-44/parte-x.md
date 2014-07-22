@@ -1,0 +1,4 @@
+1. Nómbrase, a contar del 18 de marzo del año 2014, a don Eric Mariano Aedo Jeldres (RUT 10.242.670-3), Magíster en Política y Gobierno, en el cargo de Secretario Regional Ministerial de la Región del Biobío, grado 5º EUR, de la Planta de Directivos, con residencia en Concepción.
+2. Por razones impostergables de buen servicio, la persona antes individualizada deberá asumir sus funciones en la fecha señalada, sin esperar la total tramitación del presente decreto.
+3. Asimismo, la persona antes señalada tendrá derecho a percibir el monto establecido en el artículo 19º de la ley Nº 19.185, de 1992.
+4. El gasto que demande este nombramiento deberá imputarse a la partida 14, capítulo 01, programa 01 del Ministerio de Bienes Nacionales, subtítulo 21, "Gastos de Personal", Ítem 01 "Personal de Planta", del presupuesto vigente para el año 2014.
