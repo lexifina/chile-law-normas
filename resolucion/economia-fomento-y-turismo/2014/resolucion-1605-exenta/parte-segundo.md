@@ -1,0 +1,1 @@
+Artículo segundo: La asignación de funciones comenzará a regir a contar de esta fecha, sin esperar la total tramitación de la presente resolución, por razones de buen servicio y expirará una vez que asuma el Jefe del Departamento Administrativo en el carácter de titular o subrogante.
