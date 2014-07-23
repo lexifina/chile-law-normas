@@ -1,0 +1,1 @@
+Tres. Publíquese la presente resolución en el Diario Oficial. No obstante, este acto administrativo entrará en vigencia desde la fecha de la resolución exenta 4A/Nº1.816, de 6 de junio de 2014, de este Servicio.
