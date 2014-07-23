@@ -74,6 +74,7 @@ En el caso que la RDAT resulte cero o negativa, debe asignarse el porcentaje de 
 7. Porcentaje total de Condonación MAI asignado: Corresponde a la suma del porcentaje de condonación asignado de acuerdo a la Tabla y el porcentaje adicional asignado por el evaluador en el Ítem Nº 8.
 8. Justificación condonación adicional al monto determinado según Tabla: Corresponde a la justificación detallada del evaluador respecto de antecedentes que, a juicio de éste, deben considerarse. El porcentaje máximo posible de asignar es de un 15%, y debe ser respaldado con los documentos correspondientes.
 En este espacio el evaluador debe proponer el porcentaje adicional (e identificarse con nombre y firma).
+En el caso que el interesado sea parte del Directorio de una Junta de Vecinos constituida conforme a la ley Nº 19.418 y detente en dicha calidad los cargos de Presidente, Secretario, Tesorero, primer o segundo Director, todos ellos titulares, lo que se acreditará con la nómina enviada por la Dirección de Organizaciones Sociales del Ministerio Secretaría General de Gobierno al Fonasa o el correspondiente certificado emitido por la Municipalidad respectiva, se bonificará su postulación con 50 puntos adicionales.
 5. ANTECEDENTES ADICIONALES:
 5.1.- En el caso que el evaluador requiera antecedentes adicionales, se procederá de la siguiente manera:
 . Los antecedentes deben ser requeridos vía contacto
@@ -118,5 +119,5 @@ Anexo Nº 4 Formatos de resoluciones:
 . Resolución de Condonación Total
 . Resolución de Condonación Parcial
 . Resolución de Condonación que no es posible acoger.
-2.- Derógase, a contar de esta fecha, la resolución exenta 2E/Nº 4.385 de fecha 24 de septiembre de 2010, del Fondo Nacional de Salud .
+2.- Derógase, a contar de esta fecha, la resolución exenta 2E/Nº 4.385 de fecha 24 de septiembre de 2010, del Fondo Nacional de Salud.
 3.- La presente resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial, sin perjuicio del envío de copia de la misma a las autoridades y organismos que se señalan en la distribución.
