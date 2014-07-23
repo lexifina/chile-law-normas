@@ -1,0 +1,6 @@
+1. Fíjanse las nuevas normas urbanísticas para todos los terrenos relacionados con la faja de ensanche poniente de la vía expresa E1N, Carretera Panamericana Norte / Ruta 5 / Av. Presidente Eduardo Frei Montalva, que caducaron sus declaratorias de utilidad pública en conformidad a lo dispuesto en el artículo 59 de la Ley General de Urbanismo y Construcciones de acuerdo al siguiente cuadro que se detalla a continuación:
+ASIGNACIÓN DE NUEVAS NORMAS URBANÍSTICAS TERRENOS RELACIONADOS CON LA FAJA DE ENSANCHE PONIENTE DE LA VÍA EXPRESA E1N, CARRETERA PANAMERICANA NORTE / RUTA 5 / AV. PRESIDENTE EDUARDO FREI, QUE CADUCARON
+.
+2. Apruébense las nuevas normas urbanísticas para cada uno de los terrenos que perdieron su declaratoria de utilidad pública de acuerdo al detalle señalado en el cuadro anterior, asimilándolos a las zona que correspondan.
+3. Infórmese por el Asesor Urbanista a la Dirección de Obras Municipales de Renca, al Conservador de Bienes Raíces de Santiago, a la División de Desarrollo Urbano del Ministerio de Vivienda y Urbanismo y a la Secretaría Ministerial Metropolitana del Minvu.
+4. Publíquese por la Secpla en el Diario Oficial y elabórese por el Asesor Urbanista el aviso que debe ser publicado en un diario de circulación nacional.
