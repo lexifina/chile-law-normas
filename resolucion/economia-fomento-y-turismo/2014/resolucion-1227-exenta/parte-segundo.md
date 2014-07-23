@@ -1,1 +1,0 @@
-Artículo segundo: La asignación de funciones comenzará a regir a contar del día 23 de mayo de 2014, sin esperar la total tramitación de la presente resolución, por razones de buen servicio y expirará una vez que asuma el Jefe del Departamento Administrativo en el carácter de titular o subrogarte.
