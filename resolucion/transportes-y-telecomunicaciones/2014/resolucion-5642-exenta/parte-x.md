@@ -1,0 +1,3 @@
+1.- Prohíbase, la circulación de todo tipo de vehículos motorizados, entre la caletera norte de Américo Vespucio y 460 metros hacia el norte, de Av. Pedro Fontova, a partir del sábado 19 de julio de 2014 hasta el 27 de octubre de 2014.
+2.- Podrán ingresar excepcionalmente en el tramo señalado, los vehículos de emergencia y los destinados a cumplir funciones en las obras relacionadas con el proyecto "Ampliación Av. Pedro Fontova".
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
