@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a todas las Direcciones, Departamentos, Oficinas y Secciones Municipales, a los Juzgados de Policía Local de Maipú, a Carabineros de Chile, Secretaría Ministerial de Salud de la Región Metropolitana, Secretaría Municipal y, hecho, archívese.- Christian Vittori Muñoz, Alcalde.- José Gustavo Ojeda Espinoza, Secretario Municipal.
