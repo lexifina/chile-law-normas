@@ -1,0 +1,6 @@
+1.- Establézcase un área bajo cuarentena, para el control obligatorio de la plaga Leptocybe Invasa, en un radio de 10 kilómetros respecto de los lugares de detección de la plaga que se indican:
+.
+Datum WGS 84
+2. Aplíquense en forma inmediata las regulaciones cuarentenarias, medidas fitosanitarias y demás disposiciones establecidas en la resolución exenta Nº 3.526, de 14 de mayo de 2014, del Director Nacional del SAG, en el área definida en la presente resolución y por los respectivos propietarios, arrendatarios o tenedores. La ejecución de las medidas fitosanitarias será de responsabilidad y cargo de los afectados.
+3. Los propietarios, arrendatarios o tenedores de los predios involucrados, deberán permitir el ingreso a los inspectores del SAG para realizar, supervisar o fiscalizar las actividades de vigilancia fitosanitaria, control cuarentenario, control biológico u otro que el SAG establezca, orientado a la detección y/o control de la plaga.
+4. Las transgresiones o incumplimientos de las medidas dispuestas por esta resolución serán sancionadas de acuerdo a lo dispuesto por el decreto ley Nº 3.557 de 1980, sobre Protección Agrícola y por la Ley 18.755, Orgánica del Servicio Agrícola y Ganadero.
