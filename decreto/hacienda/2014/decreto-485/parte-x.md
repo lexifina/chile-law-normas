@@ -1,0 +1,1 @@
+Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Arturo Lillo Díaz, RUT Nº 5.334.072-5, al cargo de Secretario Regional Ministerial de la Planta Directiva de la Secretaría y Administración General de Ministerio de Hacienda, grado 4º de la Escala Única de Sueldos, destinado en la Región de Magallanes y Antártica Chilena.
