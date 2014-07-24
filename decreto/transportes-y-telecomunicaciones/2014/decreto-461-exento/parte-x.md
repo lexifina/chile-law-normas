@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Copiulemu, VIII Región, serial distintiva XQC-575, individualizada en la letra f) de los Vistos, cuyo titular era el Centro Cultural Artístico y de Comunicación Radiofónica Baden Powell, RUT Nº 73.778.400-2.
