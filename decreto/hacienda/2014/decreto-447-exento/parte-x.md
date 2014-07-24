@@ -1,0 +1,1 @@
+Derógase a contar de esta fecha, los decretos supremos exentos números 286 y 313 , ambos de 2013, del Ministerio de Hacienda, que establecen nuevos órdenes de Subrogancia en la Dirección de Presupuestos del Ministerio de Hacienda.
