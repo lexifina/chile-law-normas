@@ -1,0 +1,1 @@
+Artículo segundo transitorio: Toda conducta sancionada y descrita en el artículo 14º quedará condicionada a la implementación y disponibilidad del refugio o centro de rescate de animales, que se describe en el artículo 4º Nº 11.
