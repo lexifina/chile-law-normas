@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en amplitud modulada, serial distintiva CB-154, para la ciudad de Santiago, Región Metropolitana, por disolución de la sociedad titular, Casabianca Porcile Limitada, RUT Nº 78.619.070-3, de conformidad con lo dispuesto en el artículo 23º de la ley,
