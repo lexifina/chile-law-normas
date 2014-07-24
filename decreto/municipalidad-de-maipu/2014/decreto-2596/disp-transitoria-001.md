@@ -1,0 +1,1 @@
+Artículo primero transitorio: La presente Ordenanza entrará en vigencia una vez transcurridos sesenta días, contados desde la fecha de su publicación en medios digitales municipales y un diario de circulación comunal.
