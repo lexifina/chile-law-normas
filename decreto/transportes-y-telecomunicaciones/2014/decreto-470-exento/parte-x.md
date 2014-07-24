@@ -1,0 +1,1 @@
+Certifícase, la extinción de la concesión de radiodifusión sonora en mínima cobertura, señal distintiva XQK-190, para la comuna de Malloa, VI Región, por expiración de su plazo de vigencia, cuyo titular era la Unión Comunal del Adulto Mayor de Malloa, R.U.T. Nº 65.299.530-6, de conformidad con lo dispuesto en el artículo 23º de la ley.
