@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Buin, Región Metropolitana, señal distintiva XQJ-179, individualizada en la letra f) de los Vistos, cuyo titular era la Junta de Vecinos Población Santa Rita Alto Jahuel, RUT Nº 75.973.010-0.
