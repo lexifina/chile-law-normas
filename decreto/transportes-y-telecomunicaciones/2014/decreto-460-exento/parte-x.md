@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en mínima cobertura, para la comuna de Graneros, VI Región, señal distintiva XQK-65, individualizada en la letra f) de los Vistos, cuyo titular era la Organización de Radioaficionados y Comunicaciones de la Radio Comunitaria de Graneros, RUT Nº 65.033.546-5.
