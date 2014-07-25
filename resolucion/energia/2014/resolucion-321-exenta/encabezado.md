@@ -1,0 +1,11 @@
+DICTA NORMA TÉCNICA CON EXIGENCIAS DE SEGURIDAD Y CALIDAD DE SERVICIO PARA EL SISTEMA INTERCONECTADO DEL NORTE GRANDE Y PARA EL SISTEMA INTERCONECTADO CENTRAL
+Núm. 321 exenta.- Santiago, 21 de julio de 2014.- Vistos:
+1.- Lo dispuesto en el artículo 7º y 9º letra h) del DL Nº2.224 de 1978, que crea la Comisión Nacional de Energía, en adelante e indistintamente "la Comisión", modificado por la ley Nº20.402, que crea el Ministerio de Energía;
+2. Lo dispuesto en el artículo 150º del decreto con fuerza de ley Nº4 del Ministerio de Economía, Fomento y Reconstrucción, de 2006, que fija el texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº1 del Ministerio de Minería, de 1982, Ley General de Servicios Eléctricos, en adelante e indistintamente "la Ley";
+3. La resolución ministerial exenta Nº9, de 14 de marzo de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que dictó la Norma Técnica con exigencias de Seguridad y Calidad de Servicio para el Sistema Interconectado del Norte Grande y Sistema Interconectado Central, publicada en el Diario Oficial con fecha 21 de marzo de 2005, y sus modificaciones posteriores, y
+4. Lo establecido en la resolución Nº1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, de conformidad al artículo 150º de la ley, las exigencias de seguridad y calidad de servicio para cada sistema serán establecidas en la norma técnica que al efecto dicte la Comisión;
+2. Que, es necesario unificar la normativa aplicable a los Centros de Despacho Económico de Carga, en adelante e indistintamente CDEC, del Sistema Interconectado Central y del Norte Grande y reunir en un único instrumento la normativa relativa a las exigencias de seguridad y calidad de servicio que deba regir la operación de ambos sistemas interconectados, y
+3. Que, en el marco de la revisión cuadrienal de la Norma Técnica de Seguridad y Calidad de Servicio establecida mediante resolución ministerial exenta Nº9, de 14 de marzo de 2005, del Ministerio de Economía, Fomento y Reconstrucción, y sus modificaciones posteriores, resulta necesario efectuar perfeccionamientos, adecuaciones mayores y establecer nuevas materias que fijen las exigencias en materia de seguridad y calidad de servicio.
+Resuelvo:

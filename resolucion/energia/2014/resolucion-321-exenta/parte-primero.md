@@ -1,0 +1,1 @@
+Artículo primero: Díctase la Norma Técnica de Seguridad y Calidad de Servicio para el Sistema Interconectado del Norte Grande y para el Sistema Interconectado Central, cuyo texto se adjunta a la presente resolución y que se publicará de acuerdo al mecanismo señalado en el artículo 2º.
