@@ -1,0 +1,1 @@
+Asígnase normas urbanísticas a los terrenos destinados a vialidad, cuya declaratoria de utilidad pública caducó el día 13 de febrero de 2014. Esta zonificación, se establece mediante la asignación de zonas del Plan Regulador Comunal de Santiago, conforme a los planos ilustrativos del Anexo 2 de la Memoria Explicativa que lo complementa, según se detalla a continuación.
