@@ -1,0 +1,1 @@
+Anótese y transcríbase a la Secretaría Municipal, Dirección Asesoría Jurídica, Secretaria Comunal de Planificación, Dirección de Control, Departamento Asuntos Concejo, Dirección de Obras Municipales, y pase Asesoría Urbana, para su conocimiento y fines consiguientes.- Marcela Hales Hales, Alcaldesa de Santiago (S).- Alfredo Egaña Respaldiza, Secretario Municipal.
