@@ -35,11 +35,10 @@ c. Fecha de vencimiento.
 Las fechas se personalizarán en formato "DD MMMM) AAAA".
 2.2 Zona de Datos Opcionales (reverso)
 a. Código de respuesta rápida (código QR)
-b. Lugar de nacimiento
-c. Profesión con un máximo de tres
-d. ELIMINADO.
-e. Impresión dactilar plana digitalizada de pulgar derecho, por defecto o texto "SIN IMPRESIÓN", según corresponda
-f. Código de lote de producción, personalizado en forma vertical y en relieve.
+b. Lugar de nacimiento: circunscripción de nacimiento y la comuna correspondiente. En el evento que, el nombre de la circunscripción sea coincidente con el nombre de la comuna, se registrará sólo una vez.
+c. Profesión con un máximo de dos
+d. Impresión dactilar plana digitalizada de pulgar derecho, por defecto o texto "SIN IMPRESIÓN", según corresponda
+e. Código de lote de producción, personalizado en forma vertical y en relieve
 2.3 Zona de Lectura Mecánica (reverso)
 Conformada por tres líneas de 30 caracteres para reconocimiento óptico OCR-B, con la siguiente información:
 Línea superior:
