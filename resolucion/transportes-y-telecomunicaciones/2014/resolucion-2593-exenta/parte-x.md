@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de excluir en la misma la comuna de Malloa, VI Región, en la modalidad de Radiodifusión Comunitaria Ciudadana, la que, en consecuencia, estará disponible en el concurso del segundo cuatrimestre de 2014.
