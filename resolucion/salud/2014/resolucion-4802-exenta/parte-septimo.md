@@ -1,0 +1,1 @@
+Séptimo: La vigencia de las medidas extraordinarias establecidas en el presente acto administrativo se extenderá hasta el día 31 de agosto del año 2014, sin perjuicio de poner término anticipado si las condiciones así lo permiten.
