@@ -1,0 +1,1 @@
+Segundo: En episodios de preemergencia y emergencia por MP 2,5 prohíbase, durante todo el periodo que abarca dicho episodio, todo tipo de actividades deportivas masivas y las clases de educación física en cualquier establecimiento de educación, ya sean realizadas en un recinto cerrado o al aire libre, en las comunas de Machalí y Rancagua.
