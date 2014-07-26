@@ -1,2 +1,0 @@
-Anótese, publíquese, comuníquese y remítase esta resolución, con los antecedentes que correspondan, a la Contraloría General de la República para su registro y control posterior.- Jorge Rodríguez Grossi, Ministro de Economía, Fomento y Reconstrucción.
-Lo que transcribo a Ud., para su conocimiento.- Saluda atentamente a Ud., Carlos Alvarez Voullieme, Subsecretario de Economía, Fomento y Reconstrucción.
