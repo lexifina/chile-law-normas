@@ -43,6 +43,24 @@ con cualquiera de los siguientes
 productos fungicidas en forma
 alternativa: Carboxín + Thiram
 o Chlorothalonil.
+Triticum spelta El lugar de producción fue
+inspeccionado durante
+(especificar el periodo) y las
+muestras extraídas fueron
+sometidas a análisis oficial
+de laboratorio, encontrándose
+libre Xanthomonas translucens
+pv. translucens Barley stripe
+mosaic virus.
+El envió se encuentra libre
+de Tilletia indica, de acuerdo
+con el resultado del análisis
+oficial de laboratorio.
+El envió se encuentra libre
+de nematodo Anguina tritici,
+de acuerdo con el resultado
+del análisis oficial de
+laboratorio
 Triticum x Secale La semilla ha sido tratada
 (triticale) para el control de Tilletia
 indica con cualquiera de los
