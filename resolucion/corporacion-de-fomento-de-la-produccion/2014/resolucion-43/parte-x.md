@@ -1,0 +1,65 @@
+1º Déjase sin efecto la resolución (A) Nº 386, de 2012 , de la Vicepresidencia Ejecutiva de Corfo, que "Ejecuta Acuerdo de Consejo Nº 2.740, de 2012; deja sin efecto resoluciones que indica, y aprueba texto del reglamento de los Comités de Asignación Regional - CAR".
+2º Ejecútase el Acuerdo de Consejo Nº 2.815, de 2014, que "Deja sin efecto Acuerdos de Consejo Nº 2.740, de 2012, y Nº 2.785 y Nº 2.810, ambos de 2013; crea Comités de Asignación Regional;,y Faculta al Vicepresidente Ejecutivo para Fijar su Reglamento".
+3º Apruébase el siguiente texto del Reglamento por el cual deberá regirse el funcionamiento de los Comités de Asignación Regional - CAR:
+REGLAMENTO
+COMITÉS DE ASIGNACIÓN REGIONAL - CAR
+1. Créanse cuatro "Comités de Asignación Regional", en adelante e indistintamente "CAR" o "Comités". Cada uno de estos Comités tendrá un ámbito de acción definido por el territorio de la división político administrativa del país, sobre el cual ejercen sus funciones los Directores Regionales de Corfo que los componen.
+1.1 Estos Comités son:
+a. Comité de Asignación Regional Norte.
+b. Comité de Asignación Regional Centro.
+c. Comité de Asignación Regional Sur.
+d. Comité de Asignación Regional Austral.
+1.2 Los CAR estarán integrados como se indica a continuación:
+a. CAR Norte:
+i. Director Regional de Corfo, Región de Arica y Parinacota.
+ii. Director Regional de Corfo, Región de Tarapacá.
+iii. Director Regional de Corfo, Región de Antofagasta.
+iv. Director Regional de Corfo, Región de Atacama.
+v. Director Regional de Corfo, Región de Coquimbo.
+vi. Tres miembros designados por el Vicepresidente Ejecutivo de Corfo, que tengan la calidad de Consejeros de los Comités Corfo, o de funcionarios de la Corporación, de sus Comités o de otros servicios públicos, o de empresarios, profesionales y/o académicos, de alguna de las regiones correspondientes a su ámbito de acción. Los funcionarios de otros servicios públicos, deberán ser designados por la autoridad competente.
+b. CAR Centro:
+i. Director Regional de Corfo, Región de Valparaíso.
+ii. Director Regional de Corfo, Región Metropolitana de Santiago.
+iii. Director Regional de Corfo, Región del Libertador General Bernardo O'Higgins.
+iv. Director Regional de Corfo, Región del Maule.
+v. Dos miembros designados por el Vicepresidente Ejecutivo de Corfo, que tengan la calidad de Consejeros de los Comités Corfo, o de funcionarios de la Corporación, de sus Comités o de otros servicios públicos, o de empresarios, profesionales y/o académicos, de alguna de las regiones correspondientes a su ámbito de acción. Los funcionarios de otros servicios públicos, deberán ser designados por la autoridad competente.
+c. CAR Sur:
+i. Director Regional de Corfo, Región del Biobío.
+ii. Director Regional de Corfo, Región de La Araucanía.
+iii. Director Regional de Corfo, Región de Los Ríos.
+iv. Dos miembros designados por el Vicepresidente Ejecutivo de Corfo, que tengan la calidad de Consejeros de los Comités Corfo, o de funcionarios de la Corporación, de sus Comités o de otros servicios públicos, o de empresarios, profesionales y/o académicos, de alguna de las regiones correspondiente a su ámbito de acción. Los funcionarios de otros servicios públicos, deberán ser designados por la autoridad competente.
+d. CAR Austral:
+i. Director Regional de Corfo, Región de Los Lagos.
+ii. Director Regional de Corfo, Región de Aisén del General Carlos Ibáñez del Campo
+iii. Director Regional de Corfo, Región de Magallanes y de la Antártica Chilena.
+iv. Dos miembros designados por el Vicepresidente Ejecutivo de Corfo, que tengan la calidad de Consejeros de los Comités Corfo, o de funcionarios de la Corporación, de sus Comités o de otros servicios públicos, o de empresarios, profesionales y/o académicos, de alguna de las regiones correspondientes a su ámbito de acción. Los funcionarios de otros servicios públicos, deberán ser designados por la autoridad competente.
+Los integrantes mencionados serán reemplazados, en caso de ausencia o impedimento, por las personas designadas por el Vicepresidente Ejecutivo de Corfo para tal efecto, si se tratare de designaciones efectuadas por éste. Subrogarán a los Directores Regionales de Corfo, los Jefes de Departamento de planta que se desempeñan en las Direcciones Regionales. Los reemplazantes de funcionarios de otros órganos de la Administración del Estado, deberán ser designados por la autoridad competente.
+Con todo, si por inhabilidad de alguno de los miembros titulares y de su(s) reemplazante(s), quedare alguno de los CAR sin el número de consejeros necesario para el conocimiento y resolución de las solicitudes que les estuvieren sometidas, se integrará con algún(os) miembro(s) no inhabilitado(s) del CAR que siga en el orden establecido en el numeral 1.1 precedente.
+2. Delégase en los Comités de Asignación Regional, la facultad de aprobar y asignar recursos, respecto de proyectos que cumplan las siguientes condiciones copulativas:
+2.1 Que tengan ámbito de aplicación o ejecución en alguna(s) de las Regiones comprendidas dentro de su ámbito de acción.
+2.2 Que la postulación se haya realizado a un Programa, Convocatoria, Concurso o Línea de Financiamiento de postulación permanente de alguna de las Gerencias de Corfo o de su Comité lnnovaChile, o se trate de carteras de proyectos provenientes de dichos procesos, en ambos casos, definida por la autoridad que se indica en el párrafo subsiguiente como de competencia de alguno de estos Comités, mediante el acto administrativo respectivo.
+Sin perjuicio de lo señalado en el párrafo anterior, de los Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente, determinadas de acuerdo al párrafo anterior, la autoridad competente podrá excluir, mediante acto administrativo, carteras de proyectos provenientes de llamados especiales, temáticos o territoriales, o que por su naturaleza resulte conveniente asignar de manera centralizada o a través de un órgano distinto del CAR.
+Respecto del Comité lnnovaChile, la autoridad competente para definir los proyectos postulados a Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente de los que conocerá el CAR, o para determinar o excluir carteras de proyectos en los términos señalados en los párrafos anteriores, será su Director Ejecutivo. Respecto de las Gerencias de Corfo, la autoridad competente para definir los Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente que conocerá el CAR, o para determinar o excluir carteras de proyectos, será el Gerente respectivo.
+El CAR también conocerá de la revisión de los informes de hito crítico que se establezca en el acto de asignación, salvo que en ese mismo acto se encomiende la verificación a otro órgano o autoridad, y de aquellos informes de hito crítico que las respectivas Bases señalen que deben ser conocidos por el mismo órgano de asignación.
+3. Los Acuerdos adoptados por el CAR, serán ejecutados por el Director Regional de Corfo correspondiente a la región en que tenga ámbito de aplicación o ejecución el proyecto o programa respectivo.
+4. Los proyectos o programas cuya decisión se ha delegado en el CAR, deberán seguir los procedimientos establecidos para ellos en la normativa pertinente, tanto en lo que concierne a la etapa anterior al conocimiento del CAR (ingreso y evaluación), como en las etapas posteriores a la decisión (comunicación, seguimiento, control y cierre).
+5. El CAR Norte sesionará con la asistencia de a lo menos seis de sus miembros, y se reunirá cada vez que sea convocado por su Presidente o por al menos cuatro de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de al menos seis de sus miembros.
+El CAR Centro sesionará con la asistencia de a lo menos cinco de sus miembros, y se reunirá cada vez que sea convocado por su Presidente o por al menos cuatro de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de al menos cinco de sus miembros.
+Los CAR Sur y Austral sesionarán con la asistencia de a lo menos cuatro de sus miembros, y se reunirán cada vez que sean convocados por su Presidente o por al menos tres de sus miembros, y la aprobación de los proyectos o programas deberá adoptarse con los votos de al menos cuatro de sus miembros.
+Sin prejuicio de lo anterior, en caso de concurrir las condiciones copulativas que se señalarán, la decisión acerca de su aprobación o rechazo deberá ser adoptada por el Comité. Subcomité de Área de Negocios u órgano competente correspondientes al nivel central:
+a) Que los votos de los miembros presentes por aprobar el proyecto representen a lo menos la mayoría simple.
+b) Que los votos de los miembros presentes por aprobar el proyecto sean inferiores, a lo menos, en una unidad al quórum mínimo de aprobación señalado en los tres primeros párrafos de este numeral.
+La aplicación de las reglas anteriores se desarrolla en la siguiente tabla:
+IMAGEN
+6. Cada CAR tendrá un Presidente y un Secretario.
+7. La Presidencia de cada CAR será ejercida por los Directores Regionales de Corfo que lo integren, en el orden establecido en el numeral 1., por períodos de tres meses a contar de la fecha de inicio de funciones de cada uno, reiniciándose el ciclo establecido una vez finalizada la presidencia del último de los Directores Regionales integrantes.
+Será función de cada Presidente dirigir las sesiones y ejercer las demás facultades y cumplir con las obligaciones que el CAR le encomiende.
+El Presidente de cada CAR, será subrogado por los demás Directores Regionales de Corfo integrantes del CAR, en el orden establecido en el numeral 1, y a falta de todos ellos, presidirá la reunión el Consejero que los miembros presentes en la sesión designen al efecto.
+8. La Secretaría será ejercida por el abogado de la Dirección Regional de Corfo, de aquella región a la cual corresponda presidir el CAR durante el período respectivo. Asimismo, le corresponderá a cada Secretario, prestar asesoría jurídica en las materias que estos Comités aborden; asistir a las sesiones; certificar la asistencia a éstas de sus miembros; levantar Actas de las mismas y certificar los Acuerdos que el CAR adopte en dichas sesiones.
+9. Podrá subrogar al Secretario, para el desempeño de las funciones indicadas, cualquiera de los abogados de las restantes Direcciones Regionales de Corfo integrantes del respectivo CAR, en el orden establecido en el numeral 1., y a falta de todos ellos, subrogarán, en el mismo orden señalado, los abogados de las Direcciones Regionales de Corfo que integren el siguiente CAR, reiniciándose el ciclo establecido en el caso del CAR Austral. También corresponderá a cada Secretario, la función de custodiar, si correspondiere, las Actas originales y los documentos anexados en cada sesión. Estas Actas y documentos deberán ser debidamente archivados.
+10. Convocado el CAR, las citaciones se realizarán a través del Secretario.
+11. La Unidad de Coordinación Regional, dependiente de la Gerencia Corporativa de Corfo, en coordinación con el Presidente, tendrá las facultades de programar las sesiones, fijar sus sedes, convocarlas y, en general, realizar todas las gestiones para que la sesión se realice con el apoyo técnico y profesional necesario. Le corresponderá a esta Unidad, además, gestionar los insumos adecuados para el buen funcionamiento de los CAR, coordinando el apoyo técnico necesario al interior de Corfo, con las distintas Gerencias.
+12. Se entenderá que participan en las sesiones de estos órganos, aquellos miembros que, a pesar de no encontrarse presentes, estén comunicados simultánea y permanentemente a través de conferencia telefónica o de video conferencia, debiendo dejarse constancia de dicha forma de participación en el Acta correspondiente, bajo certificación de quien presidió la sesión y del Secretario o quien lo subrogue.
+13. Normas transitorias:
+13.1 Para todos los efectos legales, los CAR que se crean por el Acuerdo que se ejecuta mediante este acto administrativo serán continuadores de los CAR creados por el Acuerdo de Consejo Nº 2.740, de 2012, actualmente en funcionamiento, debiendo mantenerse la continuidad de funciones.
+13.2 Se mantienen vigentes las determinaciones realizadas por el Director Ejecutivo de InnovaChile, respecto de los Programas, Convocatorias, Concursos y Líneas de Financiamiento de postulación permanente de que conocerán los CAR, a la fecha de entrada en vigencia del Acuerdo de Consejo que se ejecuta, el que comenzará a regir a contar de la total tramitación del presente acto administrativo.
