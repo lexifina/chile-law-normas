@@ -1,1 +1,0 @@
-Artículo tercero: Derógase el decreto exento Nº 749, de 2010, del Ministerio de Economía, Fomento y Turismo, que establece orden de subrogación del cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de la Araucanía.
