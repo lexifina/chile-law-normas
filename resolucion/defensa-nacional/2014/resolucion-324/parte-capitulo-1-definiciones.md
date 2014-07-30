@@ -1,0 +1,3 @@
+CAPÍTULO 1.
+DEFINICIONES
+1.1 Definiciones. Marcas de Posición de Referencia: Señales pintadas a la izquierda de una calle de rodaje en un aeropuerto, consistente en un número de color negro sobre un círculo rosado de 3 metros de diámetro y delimitado por un anillo negro y otro blanco, que cuentan además con iluminación, consistente en tres luces de color amarillo dispuestas en forma perpendicular a las luces de eje de calle de rodaje, usadas para reportes de posición de aeronaves que operan en condiciones de visibilidad reducida. Procedimiento de Baja Visibilidad (LVP): Es aquel que se utiliza en un aeródromo/aeropuerto que cuenta con aproximación ILS CAT II o III y que opera con una visibilidad horizontal inferior a 550 m.
