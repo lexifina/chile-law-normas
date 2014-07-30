@@ -1,0 +1,3 @@
+1º. Desígnase, a doña Laura Carolina Pizarro Flores, RUN Nº 13.662.331-1 Psicóloga, a contar del 21 de abril de 2014, en el cargo de Secretaria Regional Ministerial del Deporte de Los Ríos, en el grado 5 planta de la EUS, del Estamento Directivo de Exclusiva Confianza de este servicio.
+2º. Por razones impostergables de buen servicio, la persona que se designa por este acto asumirá sus funciones en la fecha antes indicada, de conformidad con lo dispuesto por el artículo 16º del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3º. Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, asignación 001 (Sueldos y Sobresueldos) del Presupuesto de Entradas y Gastos de esta Institución.
