@@ -1,0 +1,2 @@
+1. Derógase el decreto (V. y U.) Nº 201, de 2007.
+2. Establécese que durante la ausencia o impedimento del Secretario Regional Ministerial de la Región del Biobío, grado 4 EUR, éste será subrogado por don Miguel Ángel Hernández Aguayo, RUN Nº 9.014.919-9, Jefe Departamento Desarrollo Urbano, grado 5 EUR, de la Planta Nacional de cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicha Seremi.
