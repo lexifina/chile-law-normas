@@ -1,0 +1,1 @@
+Artículo segundo: La infracción de las prohibiciones e incumplimiento de las obligaciones y medidas establecidas en la presente resolución serán sancionados conforme a las normas de los Títulos IX y X de la Ley General de Pesca y Acuicultura.
