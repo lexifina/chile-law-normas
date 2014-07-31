@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Por orden de S.E. la Presidenta de la República.- Aurora Williams Baussa, Ministra de Minería.- Álvaro Elizalde Soto, Ministro Secretario General de Gobierno.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Máximo Pacheco M., Ministro de Energía.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Ignacio Moreno Fernández, Subsecretario de Minería.
