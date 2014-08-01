@@ -1,0 +1,1 @@
+Por Decreto Exento MOP Nº 534, de 30 de junio de 2014, se desistió la expropiación del lote de terreno Nº 163L3, ordenada por Decreto Exento MOP Nº 1356, de 30 de agosto de 2013 , necesario para la obra "PROYECTO LINEA 3 LA REINA - HUECHURABA, SECTOR: AV. MANUEL ANTONIO MATTA".
