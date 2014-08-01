@@ -1,6 +1,0 @@
-DELEGA FACULTAD DE FIRMA QUE INDICA
-Núm. 3.030 exenta.- Santiago, 24 de diciembre de 2013.- Visto: Las facultades que me confieren los artículos 5º y 41º de la Ley Nº 18.575, Orgánica Constitucional de Bases de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado se fijó por decreto con fuerza de ley Nº 1-19.653, de 2000, del Ministerio Secretaría General de la Presidencia; en la Ley Nº 20.713, de Presupuestos del Sector Público para el año 2014; en el decreto con fuerza de ley Nº 1-18.834, de 1990, de esta Secretaría de Estado, y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
-Considerando:
-1. Que de acuerdo a lo dispuesto en la Glosa 03 de la Partida 07, Capítulo 01, Programa 01, del Presupuesto del Ministerio de Economía, Fomento y Turismo para el año 2014, el personal a contrata podrá desempeñar funciones de carácter directivo que se le asignen o deleguen mediante resolución fundada del Jefe de Servicio, en la que deberá precisarse las referidas funciones, no pudiendo dicho personal exceder de 18 funcionarios.
-2. Que don Claudio Ragni Vargas es funcionario a contrata asimilado a grado 2º EUS del Estamento Profesional de la Subsecretaría de Economía y Empresas de Menor tamaño.
-Resuelvo:
