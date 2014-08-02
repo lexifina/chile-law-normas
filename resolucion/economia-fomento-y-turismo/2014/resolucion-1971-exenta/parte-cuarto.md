@@ -1,0 +1,1 @@
+Artículo cuarto: El Sistema de Visación Anticipada SIVAX, aplicado bajo la resolución 1.930 , citada en Vistos, del Servicio Nacional de Pesca y Acuicultura y la visación presencial, permanece vigente para todas las especie de cultivo distintas a Salmónidos.

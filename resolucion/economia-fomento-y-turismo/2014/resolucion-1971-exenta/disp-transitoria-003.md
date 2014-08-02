@@ -1,0 +1,1 @@
+Tercero: Las empresas de cultivo de salmónidos que a la entrada en vigencia de la presente resolución se encuentran incorporadas al sistema SIVAX, previa a la operación en SIFA, deberán entregar la rendición mensual del uso de etiquetas SIVAX.
