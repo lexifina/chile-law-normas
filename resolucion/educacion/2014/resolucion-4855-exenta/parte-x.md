@@ -1,0 +1,3 @@
+1º Déjese sin efecto el concurso público para proveer el cargo de jefe/a de departamento grado 8º E.U.R., directivo tercer nivel jerárquico, con funciones en el Departamento de Educación Regional de las Secretarías Ministeriales de Educación de las regiones de Coquimbo, Libertador General Bernardo O'Higgins, del Biobío, Aysén y Metropolitana del Ministerio de Educación; y,
+2º Déjese sin efecto las respectivas bases administrativas y anexos, las cuales fueron aprobadas por la resolución exenta Nº 9.226 de 2013, del Ministerio de Educación.
+3º Procédase a efectuar nueva convocatoria y elaboración de las pautas respectivas, dándose cumplimiento a lo ordenado por la Contraloría General en los dictámenes ya invocados.
