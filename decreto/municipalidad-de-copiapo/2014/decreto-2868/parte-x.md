@@ -1,0 +1,4 @@
+1.- Apruébase la "Declaración de Utilidad Pública de la Vía de Servicio correspondiente a la Avda. Henríquez, entre Avda. Circunvalación Ignacio Carrera Pinto y la calle Algarrobo", de acuerdo a lo dispuesto en el inciso segundo del artículo 33º Ley Orgánica Constitucional de Municipalidades, para la ejecución del proyecto "Construcción Prolongación Avenida Henríquez, Copiapó y Mejoramiento Complejo Deportivo Pedro León Gallo", conforme a Plano de Declaración de Utilidad Pública Avenida Henríquez entre Circunvalación y Algarrobo, de fecha febrero de 2014, elaborado a escala 1:1000, por la Secretaría Comunal de planificación, y que singulariza las siguientes propiedades:
+. Polígono A-B-C-D-G Bienes Nacionales = 4.969,23 m2
+. Polígono D-E-F-G IND = 5.810,37 m2
+2.- Publícase en Diario Oficial la presente "Declaración de Utilidad Pública de la Vía de Servicio correspondiente a la Avda. Henríquez, entre Avda. Circunvalación Ignacio Carrera Pinto y la calle Algarrobo".
