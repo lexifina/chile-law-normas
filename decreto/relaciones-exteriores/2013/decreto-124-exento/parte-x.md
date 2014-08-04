@@ -1,4 +1,4 @@
-1. Déjase sin efecto el decreto exento Nº 1.275, de 2008, del Ministerio de Relaciones Exteriores , modificado a través de decreto exento Nº 229 de 2012.
+1. Déjase sin efecto el decreto exento Nº 1.275, de 2008, del Ministerio de Relaciones Exteriores, modificado a través de decreto exento Nº 229 de 2012.
 2. Autorízase a circular todos los días del año, incluidos los sábados en la tarde, domingos y festivos, al vehículo de la Agencia de Cooperación Internacional de Chile, el cual se asigna a su Director Ejecutivo, don Jorge Daccarett Bahna o de quien le subrogue y que a continuación se singulariza:
 Tipo de vehículo : Station Wagon
 Marca : Hyundai
