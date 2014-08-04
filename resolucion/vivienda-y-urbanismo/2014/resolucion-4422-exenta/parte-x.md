@@ -1,0 +1,4 @@
+1. Modifícase la resolución exenta Nº 4.019 (V. y U.), de fecha 10 de junio de 2013 , en el sentido de sustituir en la tabla inserta en el resuelvo 4 lo siguiente:
+2. Instrúyase al Serviu y a la Seremi de la Región del Biobío, para que realice evaluación de lo descrito por medio de oficio señalado en visto d), de la presente resolución.
+3. Establécese que la resolución exenta Nº 4.019 (V. y U.), de 2013, y sus modificaciones, se mantendrá vigente en todo aquello que no ha sido modificado por la presente resolución.
+4. Impútase la diferencia de 160 Unidades de Fomento otorgadas mediante la presente resolución en favor de las familias, pertenecientes a la "Junta de Vecinos Los Regidores, Grupo 3", código de grupo 87695, de la comuna de Coihueco, a los recursos autorizados a la región del Biobío para el Programa de Protección del Patrimonio Familiar del año 2014.
