@@ -1,6 +1,6 @@
 # Resolución 4019 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN N° 1.540 EXENTA, DE 2013, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL MES DE ABRIL, DEL LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, SISTEMAS SOLARES TÉRMICOS, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD O ACONDICIONAMIENTO TÉRMICO DE VIVIENDAS, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1051784&idVersion=2014-03-06>
-- Date: 2014-03-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de marzo de 2014 (2014-03-06))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1051784&idVersion=2014-08-04>
+- Date: 2014-08-04 (LeyChile (BCN), versión «Intermedio» vigente desde el 4 de agosto de 2014 (2014-08-04))
 - Text layer: html
 - Units: full text (no article headings found)
