@@ -1,0 +1,3 @@
+1º Modifícase el decreto exento Nº124, de 2013, del Ministerio de Relaciones Exteriores , en el sentido que el uso del vehículo institucional identificado en el Considerando a) de este decreto, deberá entenderse asignado, a contar del 1º de junio de 2014, al Director Ejecutivo Transitorio y Provisional de AGCI, don Ricardo Antonio Herrera Saldías o a quien lo subrogue.
+2º En todo lo no modificado por el presente decreto, permanecerán vigentes las disposiciones contenidas en el decreto Nº 124, de 2013, del Ministerio de Relaciones Exteriores.
+3º Una copia del presente decreto deberá mantenerse en el vehículo, a fin de ser presentada a las autoridades, en el evento que así se requiera.
