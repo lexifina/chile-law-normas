@@ -1,0 +1,4 @@
+Artículo 51 A.- Tratándose de proyectos para establecer líneas de transmisión de energía eléctrica, el solicitante podrá dividir en cualquier momento la concesión que solicita en dos o más tramos. Las notificaciones practicadas con anterioridad a la división de la solicitud de concesión se entenderán válidas para todos los efectos, siempre y cuando el trazado en el predio afectado y notificado no haya variado a propósito de dicha división.
+El decreto que se pronuncie sobre cada tramo señalará la concesión a la que pertenece.
+El decreto también consignará que, si por cualquiera circunstancia, alguno de los tramos no pudiere ejecutarse, el retiro de las instalaciones que ocupen bienes nacionales de uso público, terrenos fiscales o particulares, deberá hacerse dentro del plazo y en las condiciones que fije la Superintendencia.
+La división a que se refiere este artículo no afectará en modo alguno la prohibición de fraccionamiento contemplada en la ley Nº 19.300.
