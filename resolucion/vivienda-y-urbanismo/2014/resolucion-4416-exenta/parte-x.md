@@ -1,0 +1,1 @@
+1º.- Modifícase la Tabla del Resuelvo 1º de la resolución exenta Nº 2.346 , de este Ministerio, de 2014, en el sentido de reemplazar en la fila de la "Región de O'Higgins", la frase "I. Municipalidad de San Fernando", por la locución "Inmobiliaria Carlos Urzúa y Compañía Limitada".
