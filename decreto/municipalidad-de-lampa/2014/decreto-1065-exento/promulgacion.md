@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese y transcríbase a departamentos y/o unidades municipales que corresponda. Hecho, archívese.- Graciela Ortúzar Novoa, Alcaldesa.- Alejandra Calderón Dote, Secretaria Municipal.
