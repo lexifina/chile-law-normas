@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribo para su conocimiento.- Saluda atentamente a usted, Katia Trusich Ortiz, Subsecretaria de Economía y Empresa de Menor Tamaño.
