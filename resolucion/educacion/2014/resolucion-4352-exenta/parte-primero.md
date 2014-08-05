@@ -1,0 +1,1 @@
+Artículo primero: Integra, hasta el 10 de diciembre de 2017, en representación del H. Consejo Nacional de la Cultura y las Artes ante el Consejo de Calificación Cinematográfica, el Sr. Carlos Federico Rammsy Villablanca, cédula nacional de identidad Nº 5.160.611-6.
