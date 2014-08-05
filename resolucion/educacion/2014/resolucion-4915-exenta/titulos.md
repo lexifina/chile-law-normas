@@ -1,0 +1,1 @@
+Artículo único: Apruébanse áreas financiables y procedimiento de rendición de cuentas en el marco de la asignación presupuestaria Fondo Apoyo para la Educación Pública Municipal, en el siguiente sentido:
