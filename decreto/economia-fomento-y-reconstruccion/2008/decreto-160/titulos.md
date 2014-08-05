@@ -6,7 +6,7 @@ CAPÍTULO 3 Terminología
 CAPÍTULO 4 De las responsabilidades
 TÍTULO III De la seguridad de las instalaciones de CL
 CAPÍTULO 1 Aspectos básicos sobre seguridad
-§ 1. Programa de Seguridad
+§ 1. Sistema de Gestión de Seguridad y Riesgo
 § 2. Manual de Seguridad de Combustibles Líquidos (MSCL)
 § 3. Planes de Emergencia y Accidentes
 § 4. Accidentes a Informar
@@ -56,7 +56,7 @@ TÍTULO VI Del transporte
 CAPÍTULO 1 Del transporte en camiones tanques
 § 1. Alcance
 § 2. Diseño y Construcción de Camiones Tanques
-§ 3. Operación de Camiones-Tanques
+§ 3. Operación de Camiones-Tanques y Transporte de Envases de hasta 227 I. de CL en Vehículos
 CAPÍTULO 2 Transporte por oleoductos
 § 1. Generalidades
 § 2. Diseño y Construcción del Oleoducto
