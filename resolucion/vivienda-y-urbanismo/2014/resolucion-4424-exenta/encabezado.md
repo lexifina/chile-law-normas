@@ -1,0 +1,4 @@
+LLAMADO ESPECIAL PARA LA SELECCIÓN DE PROYECTOS HABITACIONALES DESTINADOS A LA ATENCIÓN DE LOS DAMNIFICADOS POR EL SISMO OCURRIDO EN LAS REGIONES DE ARICA Y PARINACOTA Y DE TARAPACÁ EN EL MES DE ABRIL DE 2014. FIJA EL NÚMERO DE VIVIENDAS QUE SE DESTINARÁN PARA LOS PROYECTOS
+Santiago, 30 de julio de 2014.- Hoy se resolvió lo que sigue:
+Núm. 4.424 exenta.- Visto: El DS Nº 104, de Interior, de 1977, que fija el texto refundido, coordinado y sistematizado del Título I de la ley 16.282; el DS Nº 1 (V. y U.), de 2011 , que regula el Sistema Integrado Subsidio Habitacional; el DS Nº 918, del Ministerio del Interior y Seguridad Pública, de fecha 2 de abril de 2014, publicado en el Diario Oficial del 3 de abril de 2014 , que señala como zona afectada por catástrofe derivada del sismo de gran magnitud a las Regiones de Arica y Parinacota y de Tarapacá y dispone medidas que indica; la resolución exenta Nº 9.321, de fecha 18 de diciembre de 2013, dicto la siguiente
+Resolución:
