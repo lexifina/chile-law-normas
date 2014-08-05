@@ -1,0 +1,3 @@
+1. Acéptase a contar desde la fecha de la presente resolución, la renuncia presentada por don Julio Dittborn Cordua, RUT Nº 5.922.894-3, al cargo de miembro del Consejo de la Agencia de Cooperación Internacional (AGCI), en representación del Ministro de Hacienda.
+2. Nómbrase, a contar desde la fecha de la presente resolución, a don Juan Araya Allende, RUT Nº 10.854.084-2, como Consejero de la Agencia de Cooperación Internacional, en representación del Ministro de Hacienda.
+Por razones de buen servicio, la designación del señor Araya Allende producirá sus efectos a contar desde la fecha de la presente resolución sin esperar su total tramitación.
