@@ -1,0 +1,2 @@
+I. Modifíquese la resolución exenta Nº 821, de fecha 24 de julio de 2014 , en su numeral I, en el sentido de poner término anticipado a las medidas sanitarias de pre-emergencia aplicadas para el día de hoy viernes 25 de julio de 2014, por encontrase los niveles de MP 2.5 dentro de los límites permisibles en la normativa ambiental.
+II. Publíquese la presente resolución sanitaria en el Diario Oficial y en la página web de esta autoridad sanitaria.
