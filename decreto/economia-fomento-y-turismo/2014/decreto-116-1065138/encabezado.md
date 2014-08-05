@@ -1,0 +1,3 @@
+NOMBRA A DON PAUL CHRISTIAN GNADT OLIVARES COMO SECRETARIO REGIONAL MINISTERIAL DE ECONOMÍA, FOMENTO Y TURISMO DE LA REGIÓN DE MAGALLANES Y LA ANTÁRTICA CHILENA
+Núm. 116.- Santiago, 11 de abril de 2014.- Visto: Ley Nº 20.713; Arts. Nºs 3º, 7º y 14º DFL Nº 29, de 2004, del Ministerio de Hacienda que fiJa el texto refundido, coordinado y sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; DFL Nº 1/18.834 de 1990 del Ministerio de Economía, Fomento y Reconstrucción, lo dispuesto en el DFL 1-19.175, de 2005 del Ministerio del Interior; oficio Nº 18, de 4 de abril de 2014, del Intendente de la Región de Magallanes y Antártica Chilena; resolución Nº 1.600, de 2008, de la Contraloría General de la República y antecedentes que se acompañan,
+Decreto:
