@@ -1,0 +1,6 @@
+EXTIENDE VIGENCIA DE LOS CERTIFICADOS DE REVISIÓN TÉCNICA Y DE VERIFICACIÓN DE EMISIONES EN LOS CASOS QUE INDICA
+Núm. 110.- Santiago, 9 de abril de 2014.- Visto: Lo dispuesto en el artículo 32º Nº 6, de la Constitución Política de la República; el artículo 89º del DFL Nº 1, de 2007, de Transportes y Justicia, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.290, de Tránsito; la ley Nº 18.059; el artículo 4º de la ley Nº 18.696; los decretos Nº 909 y 910 , ambos de 2014, de los Ministerios del Interior y Seguridad Pública y Defensa Nacional; y el decreto Nº 156, de 1990, del Ministerio de Transportes y Telecomunicaciones , Subsecretaría de Transportes y demás normativa aplicable.
+Considerando:
+1. Que, el sismo de gran intensidad, con características de terremoto que afectó a las regiones de Arica y Parinacota y de Tarapacá, ha impedido el normal funcionamiento de las plantas revisoras de vehículos de dichas regiones, disminuyendo drásticamente la oferta por dichos servicios.
+2. Que, producto del sismo se han cortado los caminos de acceso a las comunas de Arica, Iquique y Alto Hospicio, impidiendo que muchos vehículos puedan llegar a los locales de las plantas revisoras a que se les realice su revisión técnica de reglamento.
+Decreto:
