@@ -1,0 +1,2 @@
+Anótese, regístrese en el Ministerio de Bienes Nacionales, tómese razón, notifíquese y publíquese en extracto en el Diario Oficial.- SEBASTIÁN PIÑERA ECHENIQUE, Presidente de la República.- Juan Carlos Bulnes Concha, Ministro de Bienes Nacionales (S).- María Ignacia Benítez Pereira, Ministra del Medio Ambiente.
+Lo que transcribo a Ud. para su conocimiento.- Saluda a Ud., Juan Carlos Bulnes Concha, Subsecretario de Bienes Nacionales.
