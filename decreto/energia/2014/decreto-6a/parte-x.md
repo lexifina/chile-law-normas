@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 19 de marzo de 2014, a don Alejandro Patricio Fernández Navarrete, cédula nacional de identidad Nº 12.716.567-K, ingeniero de ejecución en química, mención petroquímica, como Secretario Regional Ministerial de Energía de la Región de Magallanes y de la Antártica Chilena, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Punta Arenas.
+2.- Don Alejandro Patricio Fernández Navarrete, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
