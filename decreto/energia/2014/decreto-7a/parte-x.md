@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 24 de marzo de 2014, a don Marcelo Alejandro Salazar Pérez, cédula nacional de Identidad Nº 10.720.904-2, ingeniero agrónomo, como Secretario Regional Ministerial de Energía de las regiones de Atacama y de Coquimbo, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de La Serena.
+2.- Don Marcelo Alejandro Salazar Pérez, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al Ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
