@@ -1,0 +1,1 @@
+Anótese, tómese razón, regístrese, comuníquese y publíquese en el Diario Oficial y en los Boletines Oficiales del Ejército, Armada y Fuerza Aérea.- SEBASTIAN PIÑERA ECHENIQUE, Presidente de la República.- Rodrigo Hinzpeter Kirberg, Ministro de Defensa Nacional.
