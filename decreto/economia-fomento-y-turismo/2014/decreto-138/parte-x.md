@@ -1,0 +1,3 @@
+Acéptase la renuncia voluntaria, a contar del 2 de abril de 2014, presentada por don Bernardo Troncoso Narváez, RUT Nº 9.400.812-3, al nombramiento dispuesto por decreto Nº 99, de 21 de marzo de 2014, al cargo de Secretario Regional Ministerial de Economía, Fomento y Turismo de la Región de Magallanes y la Antártica Chilena, grado 5º EUS, de la planta de Directivos en la Subsecretaría de Economía y Empresas de Menor Tamaño.
+Déjase constancia que don Bernardo Troncoso Narváez no se encuentra sometido a investigación sumaria ni a sumario administrativo en trámite.
+La persona anteriormente individualizada no presenta cargos pecuniarios con el Servicio al momento de su renuncia, según consta en certificado adjunto.
