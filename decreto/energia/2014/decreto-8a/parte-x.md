@@ -1,0 +1,3 @@
+1.- Nómbrase a contar del 17 de marzo de 2014, a don Arturo Rosamel Molina Henríquez, cédula nacional de identidad Nº 6.251.099-4, ingeniero de ejecución industrial, como Secretario Regional Ministerial de Energía de las regiones de Arica y Parinacota, de Tarapacá y de Antofagasta, grado 4º EUS, de la Planta de Directivos de la Subsecretaría de Energía, con asiento en la ciudad de Antofagasta.
+2.- Don Arturo Rosamel Molina Henríquez, por razones impostergables de buen servicio, asumirá sus funciones en la fecha antes señalada, sin esperar la total tramitación del presente decreto.
+3.- Impútese el gasto correspondiente con cargo al ítem 21-01-001, del presupuesto vigente de la Subsecretaría de Energía.
