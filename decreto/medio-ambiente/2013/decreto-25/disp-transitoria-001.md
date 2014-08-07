@@ -1,0 +1,2 @@
+Artículo único transitorio.- Este Reglamento Especial de Calificaciones del Personal del Servicio de Evaluación Ambiental se aplicará al período calificatorio que se inicie con posterioridad a la publicación de este decreto en el Diario Oficial.
+En la aplicación del Primer Informe de Desempeño y por única vez, la fecha del período de evaluación comenzará el 1 de septiembre hasta el 31 de marzo del año siguiente.
