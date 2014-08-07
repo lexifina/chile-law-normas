@@ -1,0 +1,2 @@
+1.- Otórgase a la empresa Alto Jahuel Transmisora de Energía S.A. la prórroga contenida en el número 3.2.2 del artículo segundo, del decreto exento Nº 642, de fecha 28 de abril de 2009, del Ministerio de Economía, Fomento y Reconstrucción, que fija Plan de Expansión del Sistema de Transmisión Troncal del Sistema Interconectado Central.
+2.- Reemplázase el guarismo "51" (cincuenta y uno) por el guarismo "66" (sesenta y seis) contemplado en los artículos segundo Nº 2 y tercero Nº 1 literal d) del decreto supremo Nº 34, de fecha 8 de marzo de 2010, del Ministerio de Energía .
