@@ -58,7 +58,7 @@ a la construcción de al menos de un 50% de las
 fundaciones de las estructuras de la línea.
 d) Hito Relevante Nº 4: Entrada en operación del
 proyecto: Corresponde a la finalización de la
-puesta en servicio de la línea, a más tardar 51
+puesta en servicio de la línea, a más tardar 66
 meses contados desde la publicación del presente
 Decreto en el Diario Oficial, sin perjuicio de
 la excepción establecida en el Decreto Exento Nº
