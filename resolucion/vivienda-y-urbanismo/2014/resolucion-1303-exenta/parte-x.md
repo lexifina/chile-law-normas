@@ -1,9 +1,10 @@
 1. Llámase a postulación nacional en condiciones especiales para el otorgamiento de los siguientes tipos de subsidios del Programa de Protección del Patrimonio Familiar, definidos en el DS Nº 255 (V. y U.), de 2006, y sus modificaciones que regula ese Programa:
 1.1 Título I, Equipamiento Comunitario y/o
 Mejoramiento del Entorno.
-1.2 Título II, Mejoramiento de la Vivienda, incluidos
-los Proyectos de Habitabilidad que digan relación
-con facilitar el desplazamiento al interior de la
+1.2 Título II, Mejoramiento de la Vivienda,
+incluidos los Proyectos de Habitabilidad
+que digan relación con facilitar
+el desplazamiento al interior de la
 vivienda de personas con discapacidad que
 requieran del uso permanente de silla de
 ruedas que se regirán por lo indicado
@@ -13,9 +14,10 @@ Energética", que tengan como fin el instalar un
 Sistema Solar Térmico (colector solar) en la
 Vivienda que se regirá por lo indicado en
 el resuelvo 6 de esta resolución.
-1.3 Título III, Ampliación de la Vivienda, incluyendo
-proyectos especiales definidos en el resuelvo 5
-de esta resolución, destinados a acoger a un
+1.3 Título III, Ampliación de la Vivienda,
+incluyendo proyectos especiales
+definidos en el resuelvo 5 de esta
+resolución, destinados a acoger a un
 Adulto Mayor, o en caso de ser este último
 el propietario de la vivienda a intervenir,
 a albergar a uno o más familiares que
