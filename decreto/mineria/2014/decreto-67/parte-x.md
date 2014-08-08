@@ -1,0 +1,1 @@
+Acéptase, a contar del día 8 de julio de 2014, la renuncia voluntaria presentada por el señor Roberto Alejandro Víctor De Groote González, cédula de identidad Nº 5.523.984-3, al cargo de Vicepresidente Ejecutivo de la Empresa Nacional de Minería (Enami), en el que fue designado por decreto supremo Nº 33, de 26 de marzo de 2014, del Ministerio de Minería.
