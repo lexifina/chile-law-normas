@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Por orden de S.E. la Presidenta de la República, Aurora Williams Baussa, Ministra de Minería.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.- Andrés Gomez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.-
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Ignacio Moreno Fernández, Subsecretario de Minería.
