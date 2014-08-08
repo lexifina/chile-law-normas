@@ -1,5 +1,0 @@
-Artículo único.- Modifíquese la resolución exenta Nº 3.103, de fecha 12 de junio de 2012 , de la Subsecretaría de Telecomunicaciones, que fija texto refundido de la resolución exenta Nº 403, de 2008, norma técnica sobre requisitos de seguridad aplicables a las instalaciones y equipos que indica, de servicios de telecomunicaciones que generan ondas electromagnéticas, en el siguiente sentido:
-1.- Agréguese en el artículo 5º , el siguiente inciso final:
-"El presente artículo no será aplicable a las antenas de las concesionarias de servicios comunitarios y ciudadanos de radiodifusión de libre recepción.".
-2.- Incorpórese una disposición transitoria en el siguiente sentido:
-"El primer informe de medición, a que se refiere el artículo 5° de la presente norma, deberá remitirse a la Subsecretaría por las concesionarias de radiodifusión sonora y televisiva, en el mes de julio de 2013, e incluir todas las antenas ubicadas en localidades urbanas. Para las antenas de localidades rurales, el plazo para remitir dicho informe, será el mes de julio de 2014.".
