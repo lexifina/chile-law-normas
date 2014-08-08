@@ -1,0 +1,1 @@
+Los antecedentes antes mencionados que conforman la presente modificación del Plan Regulador vigente, vía Enmienda, estarán a disposición de los interesados, para su adquisición, a partir de la fecha de publicación en el Diario Oficial, en la Dirección de Obras Municipales de Curicó.- Javier Muñoz Riquelme, Alcalde.
