@@ -1,0 +1,1 @@
+1) Modifícase, a contar de la fecha de la presente resolución, la estructura y organización interna del Fondo Nacional de Salud, establecida en la resolución exenta 3A/Nº 1.455, de 2002 , y sus modificaciones posteriores, en el sentido de suprimir el Departamento Gestión de Clientes y consecuentemente sus Subdepartamentos dependientes.
