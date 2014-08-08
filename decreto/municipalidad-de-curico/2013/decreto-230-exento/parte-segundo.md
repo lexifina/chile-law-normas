@@ -1,0 +1,1 @@
+Segundo: Procédase a través de la Dirección de Obras Municipales, realizar todos los trámites administrativos pertinentes, con la finalidad que dichas modificaciones entren en vigencia a la brevedad posible.
