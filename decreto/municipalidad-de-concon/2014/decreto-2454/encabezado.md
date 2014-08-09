@@ -1,0 +1,11 @@
+POSTERGA POR TRES MESES PERMISOS DE SUBDIVISIÓN, LOTEO O URBANIZACIÓN PREDIAL Y DE CONSTRUCCIONES QUE SEÑALA
+Núm. 2.454.- Concón, 5 de agosto de 2014.- Vistos:
+a) El decreto alcaldicio Nº 2.509, de fecha 30.12.11, que adjudica y da inicio a la Modificación del I.P.T. "Actualización y Desarrollo del Plan Regulador Comunal de Concón".
+b) El ordinario Nº 101/2014, de fecha 18 de junio de 2014, de la Sra. Secretaria Municipal a Srs. Concejales, informando acuerdos de Concejo tomados en reunión ordinaria Nº 17 de fecha 18 de junio 2014 que consigna el acuerdo de Concejo Nº 134: Se aprueba la postergación de permisos de construcciones de una altura superior a 15 metros medidos desde el suelo natural al polígono 1 de vértice A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-A, de la zona H-2 vigente en plano A.U.03/2014, correspondiente a los derechos loteos Concón Sur, Villa Concón 2, Villa Aconcagua y Las Gaviotas.
+c) El Ord. alcaldicio Nº 852, de fecha 19.06.14, que solicita autorización previa de la Seremi de Vivienda y Urbanismo de la V Región para iniciar aplicación del Art. 117º de la LGUC y Art. 1.4.18º de la OGUC al polígono A-B-C-D-E-F-G-H-I-J-K-L-M-N-O-A inscrito en la zona H-2 graficado en el plano A.U.03/2014.
+d) El Ord. alcaldicio Nº 951 de fecha 14.07.14, que anexa copia del Ord. Nº 424/14, que remite el Informe Ambiental del estudio "Actualización y Desarrollo del Plan Regulador Comunal de Concón".
+e) El Ord. Nº 1.935 del Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, de fecha 21.07.14, que responde solicitud de informe favorable, según el artículo 117º LGUC sobre postergación de permisos en polígono de la Zona H-2 del Plan Regulador Comunal Vigente comuna de Concón.
+f) El Ord. Nº 2.052 del Secretario Regional Ministerial de Vivienda y Urbanismo Región de Valparaíso, de fecha 29.07.2014, que se pronuncia en relación a solicitud de informe favorable, según el artículo 117º LGUC sobre postergación de permisos en polígono de la Zona H-2 del Plan Regulador Comunal Vigente comuna de Concón.
+g) Las facultades que otorga el artículo 117º del DFL 458/75 (MINVU) de la Ley General de Urbanismo y Construcciones.
+h) Las facultades establecidas en la Ley Nº 18.695 Orgánica Constitucional de Municipalidades,
+Decreto:
