@@ -1,0 +1,2 @@
+Mediante resolución exenta Nº 3.806, de fecha 29 de julio de 2014, el Director Regional (s) de la XVI Dirección Regional Metropolitana Santiago Sur, delegó en los funcionarios que indica la facultad de otorgar certificados que señala, en materia de Impuesto a las Herencias, Asignaciones y Donaciones. Deroga resoluciones dictadas con anterioridad.
+El texto íntegro de este documento, está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl).
