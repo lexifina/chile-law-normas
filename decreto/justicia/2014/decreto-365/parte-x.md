@@ -1,0 +1,3 @@
+1. Desígnase a doña Claudia Gallardo Latsague, RUN Nº 8.979.812-4, en el cargo de Directora Nacional del Servicio de Registro Civil e Identificación, en forma transitoria y provisional, mientras se efectúa el proceso de selección pertinente, nombramiento que no podrá exceder un período improrrogable de 6 meses, a contar del 25 de abril del presente.
+2. Déjese constancia que el desempeño de estas funciones está afecto a rendición de fianza, y por razones impostergables de buen servicio la persona en referencia asumió en la fecha indicada, sin esperar la total tramitación de este decreto.
+3. Impútese el gasto correspondiente a la partida 10, capítulo 02, programa 01, subtítulo 21 Gastos en Personal de Planta del Presupuesto del Servicio de Registro Civil e Identificación.
