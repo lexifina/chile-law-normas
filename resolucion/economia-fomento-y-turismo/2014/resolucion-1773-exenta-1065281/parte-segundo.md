@@ -1,0 +1,1 @@
+Artículo segundo: Déjase sin efecto, a contar del 1 de agosto de 2014, la resolución administrativa exenta Nº 3.030, de 24 de diciembre de 2013 , de la Subsecretaría de Economía y Empresas de Menor Tamaño.
