@@ -1,0 +1,2 @@
+Anótese, notifíquese y publíquese.- Por orden de S.E. la Presidenta de la República, Aurora Williams Baussa, Ministra de Minería.- Álvaro Elizalde Soto, Ministro Secretario General de Gobierno.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Natalia Riffo Alonso, Ministra del Deporte.
+Lo que transcribo a usted para su conocimiento.- Saluda atentamente a usted, Guido Manríquez Valenzuela Secretario de Minería.
