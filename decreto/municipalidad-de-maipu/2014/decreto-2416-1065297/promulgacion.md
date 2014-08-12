@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a las Direcciones de Control, Asesoría Jurídica, Administración y Finanzas, Secretaría Comunal de Planificación, Administración Municipal, Dirección de Obras, Secretaría Municipal, y hecho archívese.-Christian Vittori Muñoz, Alcalde.-José Gustavo Ojeda Espinoza, Secretario Municipal.
