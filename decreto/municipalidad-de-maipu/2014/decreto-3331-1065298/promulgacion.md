@@ -1,0 +1,1 @@
+Comuníquese, transcríbase a las Direcciones de Control, Asesoría Jurídica, Administración y Finanzas, Secretaría Comunal de Planificación, Administración Municipal, Dirección de Obras, Secretaría Municipal, y hecho archívese.- Alejandro Bustamante Neira, Alcalde (S).- José Gustavo Ojeda Espinoza, Secretario Municipal.
