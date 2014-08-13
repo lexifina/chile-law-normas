@@ -1,0 +1,6 @@
+# Resolución 6588 EXENTA de 2014, Ministerio de Transportes y Telecomunicaciones: AUTORIZA CIERRE Y/O USO DE CALLES POR REALIZACIÓN DE ACTIVIDAD DEPORTIVA, EN VÍAS DE LA RED VIAL BÁSICA DE SANTIAGO
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1065371&idVersion=2014-08-13>
+- Date: 2014-08-13 (LeyChile (BCN), versión «Única» vigente desde el 13 de agosto de 2014 (2014-08-13); publicada en el Diario Oficial el 13 de agosto de 2014, promulgada el 8 de agosto de 2014)
+- Text layer: html
+- Units: full text (no article headings found)
