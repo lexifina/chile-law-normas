@@ -1,0 +1,6 @@
+# Decreto 849 de 2014, Ministerio del Interior y Seguridad Pública: DECLARA VACANTE Y NOMBRA GOBERNADORA PROVINCIAL TITULAR EN ANTOFAGASTA A DOÑA FABIOLA ANDREA RIVERO ROJAS
+
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1065357&idVersion=2014-08-13>
+- Date: 2014-08-13 (LeyChile (BCN), versión «Única» vigente desde el 13 de agosto de 2014 (2014-08-13); publicada en el Diario Oficial el 13 de agosto de 2014, promulgada el 24 de marzo de 2014)
+- Text layer: html
+- Units: full text (no article headings found)
