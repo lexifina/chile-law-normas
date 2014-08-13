@@ -1,0 +1,7 @@
+1.- Autorízase la realización del evento deportivo denominado "Ciclorecreovía" a efectuarse durante todos los días domingo a partir del 20 de julio de 2014 y hasta el 19 de julio de 2015, entre las 9:00 y las 14:00 horas, utilizándose para ello las siguientes vías:
+Santa Amalia entre Av. La Florida y Santa Raquel.
+2.- Prohíbase, desde las 9:00 hasta las 14:00 horas, durante todos los días domingo, a partir del 20 de julio de 2014 y hasta el 19 de julio de 2015, la circulación de todo tipo de vehículos motorizados por Santa Amalia, entre Av. La Florida y Santa Raquel, en la comuna de La Florida.
+3.- Adóptense, por parte del responsable del evento, todas las medidas de seguridad y condiciones especiales establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+4.- La entidad organizadora deberá adoptar y/o coordinar con Carabineros de Chile todas las medidas de seguridad para la realización del evento.
+5.- La entidad organizadora y el municipio involucrado deberán informar en forma oportuna y completa a todos los vecinos y personas que pudieren verse afectados por esta actividad, acerca de su extensión, tramos de cierre, desvíos, horarios y demás condiciones relevantes.
+6.- La actividad que por este acto se autoriza podrá ser suspendida o modificada, en forma total o parcial, en caso de que exista incumplimiento de las medidas y condiciones exigidas, por razones de seguridad vial o para compatibilizar el desarrollo de otras actividades en la vía pública.
