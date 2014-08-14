@@ -1,0 +1,1 @@
+1.- Extiéndase el plazo para la entrega del Formulario de Declaración de Existencia Animal hasta el 30 de septiembre del presente año en todo el territorio de la Región de Aysén del General Carlos Ibáñez del Campo, por razones geográficas y climáticas que dificultan su entrega durante el mes de julio.
