@@ -1,0 +1,2 @@
+1º Agréguese el siguiente inciso segundo al resuelvo 2º de la resolución exenta Nº 2.781, de fecha 07.03.2014 , de esta Superintendencia:
+Los certificados de Eficiencia Energética para el producto Motor Trifásico de Inducción Jaula de Ardilla, basados en informes de entidades acreditadas, emitidos con anterioridad al 07.03.2014, tendrán vigencia hasta el sexto mes posterior a su fecha de vencimiento.
