@@ -1,0 +1,1 @@
+Primero. Acéptese la renuncia voluntaria presentada por don Julio Andrés Salas Gutiérrez, RUN 8.536.442-1 al cargo de Director Nacional del Servicio de Capacitación y Empleo (T y P), a contar del 1º de julio de 2014.
