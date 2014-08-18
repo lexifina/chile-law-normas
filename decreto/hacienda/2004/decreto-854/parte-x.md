@@ -47,7 +47,7 @@ AFECTACION: Corresponde a las decisiones que importan el establecimiento de obli
 COMPROMISO CIERTO: Corresponde a las decisiones de gasto que, por el avance en su concreción, dan origen a obligaciones recíprocas con terceros contratantes, tales como la emisión de órdenes de compra por la contratación del suministro de bienes o servicios o la ejecución de obras, según corresponda. Se incluyen en esta etapa las obligaciones de carácter legal y contractual asociadas al personal de planta y a contrata.
 COMPROMISO IMPLICITO: Corresponde a aquellos gastos que por su naturaleza o convención, no pasan previamente por alguna de las etapas de afectación antes establecidas y se originan en forma simultánea al devengamiento, como es el caso de los servicios básicos, peajes, permisos de circulación de vehículos y similares.
 CLASIFICADOR DE INGRESOS Y GASTOS
-2.Apruébase el siguiente Clasificador de Ingresos y Gastos, que para los efectos de la ejecución presupuestaria e información mensual pertinente, deberán utilizar todos los organismos del sector público, a que se refiere el decreto ley N° 1.263, de 1975.
+2. Apruébase el siguiente Clasificador de Ingresos y Gastos, que para los efectos de la ejecución presupuestaria e información mensual pertinente, deberán utilizar todos los organismos del sector público, a que se refiere el decreto ley N° 1.263, de 1975.
 Subt. Item Asig.
 INGRESOS
 01 IMPUESTOS
@@ -72,6 +72,7 @@ Subt. Item Asig.
 001 Tabacos, Cigarros y Cigarrillos
 002 Derechos de Explotación ENAP
 003 Gasolinas, Petróleo Diesel y Otros
+01 03 004 Derechos de Extracción Ley de Pesca
 04 Impuestos a los Actos Jurídicos
 05 Impuestos al Comercio Exterior
 001 Derechos Específicos de
@@ -278,6 +279,8 @@ el Código del Trabajo
 002 Dieta Parlamentaria
 003 Dietas a Juntas, Consejos
 y Comisiones
+004 Prestaciones de Servicios
+en Programas Comunitarios.
 22 BIENES Y SERVICIOS DE CONSUMO
 01 Alimentos y Bebidas
 001 Para Personas
@@ -372,6 +375,8 @@ Infantiles
 009 Servicios de Pago y Cobranza
 010 Servicios de Suscripción y
 Similares.
+011 Servicios de Producción y
+Desarrollo de Eventos.
 999 Otros
 09 Arriendos
 001 Arriendo de Terrenos
@@ -1219,6 +1224,23 @@ fallos, audiencias, reuniones y
 sesiones, y la entrega de fondos para
 fines específicos, de acuerdo con las
 disposiciones legales vigentes
+004 Prestaciones de Servicios en
+Programas Comunitarios
+Comprende la contratación de
+personas naturales sobre la
+base de honorarios, para la
+prestación de servicios
+ocasionales y/o transitorios,
+ajenos a la gestión administrativa
+interna de las respectivas
+municipalidades, que estén
+directamente asociados al
+desarrollo de programas en
+beneficio de la comunidad, en
+materias de carácter social,
+cultural, deportivo, de
+rehabilitación o para enfrentar
+situaciones de emergencia
 22 BIENES Y SERVICIOS DE CONSUMO
 Comprende los gastos por adquisiciones de
 bienes de consumo y servicios no
@@ -1789,6 +1811,14 @@ servicios nacionales e internacionales
 de información por medios
 electrónicos de transmisión de datos,
 textos o similares.
+011 Servicios de Producción y Desarrollo
+de Eventos
+Son los gastos por concepto de
+contratación de personas jurídicas,
+para la producción y desarrollo integral
+de eventos sociales, culturales
+y deportivos, que realizan en beneficio
+de la comunidad las municipalidades.
 999 Otros
 Son los gastos por concepto de otros
 servicios generales no contemplados
