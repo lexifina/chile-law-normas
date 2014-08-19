@@ -1,0 +1,1 @@
+Rectifíquese, la resolución exenta Nº 4.857, de 28 de julio de 2014, del Ministerio de Educación , en el siguiente sentido; la referencia a Concurso Interno efectuada en los Vistos y en el numeral 1º del Resuelvo de dicha resolución debe entenderse hecha a: "Concurso Público".
