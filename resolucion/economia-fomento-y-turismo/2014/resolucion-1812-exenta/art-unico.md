@@ -1,0 +1,2 @@
+Artículo único: Rectifícase la parte dispositiva del decreto exento Nº397, de fecha 22 de julio de 2014, del Ministerio de Economía, Fomento y Turismo , en su artículo primero, número 1, en el sentido que el primer apellido del Secretario Regional Ministerial de Hacienda, Región de la Araucanía, es Millapan.
+La presente resolución debe entenderse parte integrante del decreto que parcialmente se rectifica, para todos los efectos legales, el que mantendrá su vigencia en todo lo demás.
