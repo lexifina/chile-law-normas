@@ -1,5 +1,0 @@
-1.- Desígnase a las personas que se indican, como subrogantes del Secretario Regional Ministerial de Justicia de la Región de Aysén del General Carlos Ibáñez del Campo, en caso de ausencia o impedimento del titular, a contar del 16 de noviembre de 2010:
-1er. Subrogante: Quien sirva en calidad de titular el cargo de Director/a Regional del Servicio Nacional de Menores, Región de Aysén del General Carlos Ibáñez del Campo, correspondiente al grado 7º de la E.U.S.
-2º. Subrogante: Quien sirva en calidad de titular el cargo de Director/a Regional del Servicio Médico Legal, Región de Aysén del General Carlos Ibáñez del Campo, correspondiente al grado 5º de la E.U.S.
-3er. Subrogante: Quien sirva en calidad de titular el cargo de Director/a Regional del Servicio de Registro Civil e Identificación, Región de Aysén del General Carlos Ibáñez del Campo, correspondiente al grado 5º de la E.U.S.
-2.- Déjase sin efecto el decreto exento Nº 479, de 27 de enero de 2010, del Ministerio de Justicia, que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región de Aysén.
