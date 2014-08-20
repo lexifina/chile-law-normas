@@ -1,0 +1,7 @@
+1.- Autorízase, la realización de la actividad deportiva-recreativa denominada "Ciclorecreovía" durante todos los días domingo a partir del 17 de agosto de 2014 y hasta el 9 de agosto de 2015 entre las 9:00 y las 14:00 horas, utilizándose para ello las siguientes vías:
+Mariano Sánchez Fontecilla entre Av. Quilín y José Arrieta, comuna de Peñalolén.
+2.- Prohíbase, desde las 9:00 horas hasta las 14:00 horas, durante todos los días domingo, a partir del 17 de agosto de 2014 y hasta el 9 de agosto de 2015, la circulación de todo tipo de vehículos motorizados por Mariano Sánchez Fontecilla entre Av. Quilín y José Arrieta.
+3.- Adóptense, por parte del responsable del evento, todas las medidas de seguridad y condiciones establecidas en el Anexo Nº 1, el que se entiende formar parte integrante del presente instrumento.
+4.- La entidad organizadora deberá adoptar y/o coordinar con Carabineros de Chile todas las medidas de seguridad para la realización del evento.
+5.- La entidad organizadora y el municipio involucrado, deberán informar en forma oportuna y completa a todos los vecinos y personas que pudieren verse afectadas por esta actividad, acerca de su extensión, tramos de cierre, desvíos, horarios y demás condiciones relevantes.
+6.- La actividad que por este acto se autoriza podrá ser suspendida o modificada, en forma total o parcial, en caso de que exista incumplimiento de las medidas y condiciones exigidas, por razones de seguridad vial o para compatibilizar el desarrollo de otras actividades en la vía pública.
