@@ -1,2 +1,0 @@
-1. Modifícase la resolución Nº 1.011 de 2004 , que establece requisitos fitosanitarios de ingreso para semillas forrajeras o césped, del Servicio Agrícola y Ganadero, en lo siguiente:
-1.1 Agréganse al resuelvo Nº 1 las especies de semillas forrajeras provenientes de cualquier origen y declaraciones adicionales que se listan a continuación, en el orden que alfabéticamente corresponda a cada semilla con su respectiva declaración adicional:
