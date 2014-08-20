@@ -1,0 +1,5 @@
+1.- Desígnase, a quienes sirvan en calidad de titular los cargos que se indican, como subrogantes del Secretario Regional Ministerial de Justicia de la Región del Biobío, en caso de ausencia o impedimento del titular, a contar de la fecha de total tramitación del presente decreto exento:
+. 1º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional del Servicio de Registro Civil e Identificación, correspondiente al Grado 4º de la E.U.S., de la Región del Biobío.
+. 2º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional de Gendarmería de Chile, correspondiente al Grado 4º de la E.U.S., de la Región del Biobío.
+. 3º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional del Servicio Nacional de Menores, correspondiente al Grado 6º de la E.U.S., de la Región del Biobio.
+2.- Déjase sin efecto el decreto exento Nº 451, de 26 de enero de 2011 , de esta Cartera de Estado, que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región del Biobío.
