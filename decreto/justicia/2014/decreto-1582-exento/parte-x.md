@@ -1,0 +1,5 @@
+1.- Desígnase, a quienes sirvan en calidad de titular los cargos que se indican, como subrogantes del Secretario Regional Ministerial de Justicia de la Región del Maule, en caso de ausencia o impedimento del titular, a contar de la fecha de total tramitación del presente decreto exento:
+. 1º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional del Servicio Médico Legal, correspondiente al Grado 5º de la E.U.S., de la Región del Maule.
+. 2º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional del Servicio Nacional de Menores, correspondiente al Grado 7º de la E.U.S., de la Región del Maule.
+. 3º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional de Gendarmería de Chile, correspondiente al Grado 4º de la E.U.S., de la Región del Maule.
+2.- Déjase sin efecto el decreto exento Nº 3.159, de 6 de julio de 2011 , de esta Cartera de Estado, que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región del Maule.
