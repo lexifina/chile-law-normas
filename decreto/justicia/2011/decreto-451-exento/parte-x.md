@@ -1,6 +1,0 @@
-1.- Desígnase, a contar del 14 de octubre de 2010, a las personas que se indican, como subrogantes al cargo de Secretario Regional Ministerial de Justicia de la Región del Biobío, en caso de ausencia o impedimento del titular:
-1er. Subrogante: Quien sirva en calidad de titular el cargo de Defensor Regional de la Defensoría Penal Pública de la Región del Biobío, correspondiente al grado 3º de la E.U.S.
-2do. Subrogante: Quien sirva en calidad de titular el cargo de Director Regional del Servicio Médico Legal de la Región del Biobío, correspondiente al grado 5º de la E.U.S.
-3er. Subrogante: Quien sirva en calidad de titular el cargo de Director Regional del Servicio de Registro Civil e Identificación de la Región del Biobío, correspondiente al grado 4º de la E.U.S.
-2.- Déjase establecido que las personas individualizadas precedentemente se encuentran facultadas para asumir la señalada subrogancia a contar de la fecha indicada en este acto administrativo por razones de buen servicio, sin esperar la total tramitación del presente decreto exento.
-3.- Déjase sin efecto el decreto exento Nº 437, de 20 de junio de 2007, del Ministerio de Justicia, que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región del Biobío.
