@@ -1,0 +1,5 @@
+1.- Desígnase, a quienes sirvan en calidad de titular los cargos que se indican, como subrogantes del Secretario Regional Ministerial de Justicia de la Región del Atacama, en caso de ausencia o impedimento del titular, a contar de la fecha de total tramitación del presente decreto exento:
+. 1º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional del Servicio de Registro Civil e Identificación, correspondiente al grado 5º de la EUS, de la Región de Atacama.
+. 2º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional del Servicio Nacional de Menores, correspondiente al grado 7 de la EUS, de la Región de Atacama.
+. 3º Subrogante: Quien sirva en calidad de titular, al cargo de Director/a Regional de Gendarmería de Chile, correspondiente al grado 4º de la EUS, de la Región de Atacama.
+2.- Déjase sin efecto el decreto exento Nº 3.932, de 9 de agosto de 2012, de esta Cartera de Estado, que designaba subrogantes en el cargo de Secretario Regional Ministerial de Justicia de la Región de Atacama.
