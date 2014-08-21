@@ -3,7 +3,6 @@ Mayor monto anual Porcentaje máximo
 de energía respecto a
 requerido en mayor monto anual
 licitación, entre de energía
-3.000 GWh/año ó menos 100%
-3.001 a 6.000 GWh/año 50%
-6.001 a 9.000 GWh/año 34%
-9.001 GWh/año ó más 25%
+5.000 GWh/año o menos 100%
+5.001 a 10.000 GWh/año 50%
+10.001 GWh/año o más 34%

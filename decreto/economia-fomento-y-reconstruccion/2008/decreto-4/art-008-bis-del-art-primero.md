@@ -1,0 +1,1 @@
+Artículo 8º bis.- Las Bases deberán establecer las causales bajo las cuales las partes del contrato podrán declarar el término anticipado del mismo. En especial, entre dichas causales se deberán contemplar las situaciones establecidas en el artículo 146 ter de la Ley y cualquier otra situación que pueda poner en riesgo la cadena de pagos en el sistema.
