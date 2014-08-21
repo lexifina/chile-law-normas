@@ -1,4 +1,4 @@
-Artículo 9º.- Las etapas del proceso de licitación consideradas como contenido mínimo de las Bases, a que se refiere el literal c) del Artículo 8° precedente, deberán contemplar al menos los siguientes hitos:
+Artículo 9º.- Las etapas y fechas del proceso de licitación consideradas como contenido mínimo de las Bases, a que se refiere el literal c) del Artículo 8° precedente, deberán contemplar al menos los siguientes hitos:
 a) Llamado a Licitación;
 b) Período de publicidad de la Licitación;
 c) Venta de las Bases Técnicas y Administrativas de Licitación;
