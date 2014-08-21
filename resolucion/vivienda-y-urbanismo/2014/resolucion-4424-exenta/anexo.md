@@ -8,6 +8,7 @@ b. Que el establecimiento de nivel parvulario más cercano se encuentre ubicado 
 c. Que el establecimiento de salud primaria o de nivel superior de atención más cercano, se encuentre ubicado a una distancia recorrible peatonalmente no mayor a 2.500 metros, medidos desde el punto más cercano del terreno.
 d. Que la vía más cercana al terreno por la cual circula un servicio de transporte público, se encuentre a una distancia recorrible peatonalmente no mayor a 500 metros, medidos desde el punto más cercano del terreno.
 e. Que el equipamiento comercial, deportivo o cultural existente, de escala mediana o mayor más cercano, según los artículos 2.1.33 y 2.1.36 de la Ordenanza General de Urbanismo y Construcciones, se encuentre ubicado a una distancia recorrible peatonalmente no mayor a 2.500 metros, medidos desde el punto más cercano del terreno.
+A consideración de la Comisión Evaluadora, se podrán aprobar proyectos que no cumplan totalmente con algunas de las condiciones mínimas señaladas anteriormente.
 2. Cumplir con lo señalado en el artículo 47 del DS Nº 1 (V. y U.), de 2011, que se transcribe a continuación:
 "a) Estar ubicado dentro del límite urbano fijado por el
 respectivo instrumento de planificación
