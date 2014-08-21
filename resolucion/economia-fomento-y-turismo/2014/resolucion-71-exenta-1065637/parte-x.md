@@ -1,0 +1,9 @@
+Resolución exenta 71 del 15 de mayo de 2014, de la Superintendencia de Insolvencia y Reemprendimiento, asigna a los/as funcionarios/as a Contrata del estamento Profesional de la Superintendencia de Insolvencia y Reemprendimiento que se indican a continuación, las funciones de jefatura que se señalan, a contar del 16 de mayo de 2014, en virtud de lo dispuesto en la letra a) de la Glosa 02 de la Partida 50, Capítulo 01, Programa 03 del decreto Nº 679 de 24 de abril de 2014 y deléguese las facultades de carácter directivo y resolutivo que en la misma se indican:
+I. Katia Valentina Soto Cárcamo, funcionaria a contrata asimilada a grado 6º de la E.O.F., en calidad de Jefa del Subdepartamento de Fiscalización Jurídica.
+II. Jaime Ernesto Pino Baquedano, funcionario a contrata asimilado a grado 6º de la E.O.F., en calidad de Jefe del Subdepartamento de Recursos Financieros.
+III. Carolina Amalia Pino Baquedano, funcionaria a contrata asimilada a grado 6º de la E.O.F., en calidad de Jefa del Subdepartamento de Fiscalización Contable.
+III. Úrsula Andrea Retamal Márquez, 2, funcionaria a contrata asimilada a grado 9º de la E.O.F., en calidad de Jefa del Subdepartamento de Empresas de Menor Tamaño.
+IV. Julieta Florentina Cruz Figueroa, funcionaria a contrata asimilada a grado 6º de la E.O.F., en calidad de Jefa del Subdepartamento de Servicios Generales.
+V. Ximena Deborah Guzmán Riveros, funcionaria a contrata asimilada a grado 7º de la E.O.F., en calidad de Jefa del Subdepartamento de Informática.
+VI. Lorena del Pilar Norambuena Garrido, funcionaria a contrata asimilada a grado 6º de la E.O.F., en calidad de Jefa de Gabinete y Comunicaciones.
+VII. Gladys Leonor Aliaga Figueroa, funcionaria a contrata asimilada a grado 6º de la E.O.F., en calidad de Jefa del Subdepartamento de Recursos Humanos.
