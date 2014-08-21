@@ -1,3 +1,3 @@
 Artículo 52.- Las fórmulas de indexación del precio de la energía y de la potencia deberán ser elaboradas utilizando los índices y definiciones que establezca la Comisión, conforme al Artículo 13 del presente reglamento.
-La primera indexación del precio de la energía y la potencia se efectuará en concordancia con el decreto que será publicado para estos efectos según lo señalado en el Artículo 158º letra c) de la Ley General de Servicios Eléctricos.
+La primera indexación del precio de la energía y la potencia se efectuará en concordancia con el decreto que será publicado para estos efectos según lo señalado en el Artículo 158º letra b) de la Ley General de Servicios Eléctricos.
 Sin perjuicio de lo anterior, los precios de energía y potencia establecidos en los respectivos contratos, se reajustarán conforme al Artículo 161º de la Ley General de Servicios Eléctricos y de acuerdo a lo dispuesto en este reglamento.
