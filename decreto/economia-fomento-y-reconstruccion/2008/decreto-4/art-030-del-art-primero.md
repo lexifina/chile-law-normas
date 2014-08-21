@@ -1,1 +1,1 @@
-Artículo 30.- Las Licitaciones deberán efectuarse de modo que medie un plazo no inferior a 42 ni superior a 60 meses entre la fecha de adjudicación de la Licitación y la fecha de inicio del Suministro.
+Artículo 30.- Las Concesionarias deberán realizar los correspondientes llamados a licitación durante el mes de enero del año que corresponda, de acuerdo al período de antelación señalado en el artículo 4º del presente reglamento.
