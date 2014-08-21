@@ -1,2 +1,0 @@
-Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, María Soledad Barría Iroumé, Ministra de Salud.- Edmundo Pérez Yoma, Ministro del Interior.
-Lo que transcribo para su conocimiento.- Saluda atentamente a Ud., Cecilia Morales Veloso, Subsecretaria de Salud (S).
