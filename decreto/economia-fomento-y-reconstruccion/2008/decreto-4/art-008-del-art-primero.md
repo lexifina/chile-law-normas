@@ -2,7 +2,7 @@ Artículo 8º.- Las Bases deberán incluir los siguientes contenidos mínimos:
 a) Marco Normativo de la Ley General de Servicios Eléctricos;
 b) Definiciones y abreviaturas;
 c) Etapas y fechas del Proceso de Licitación;
-d) Condiciones y Características del Suministro de Energía y Potencia, incluyendo:
+d) Condiciones y Características del Suministro de Energía y Potencia, incluyendo al menos las siguientes:
 d-1) Puntos de Oferta y Puntos de Suministro o
 Compra;
 d-2) Estructura de Bloques y Cantidad a Licitar;
@@ -15,13 +15,15 @@ d-8) Asignación de Variaciones de Demanda;
 d-9) Tratamiento para cargos por uso de los
 sistemas de transmisión;
 d-10) Exigencias de seguridad y calidad de
-servicio; y
-d-11) Otras condiciones del contrato.
+servicio;
+d-11) Otras condiciones del contrato; y
+d-12) Información histórica del consumo de
+suministro de los últimos 5 años.
 e) Aspectos Generales del Proceso de Licitación, incluyendo: Domicilio y Responsable del Proceso, Publicidad y Llamado a Licitación, Adquisición de las Bases, Información mínima a disposición de los Proponentes, y publicación de la Información contenida en las Propuestas;
 f) Condiciones y requisitos para los Oferentes o Proponentes, incluyendo: Características de los consorcios o asociaciones; Garantías, informe de clasificación de riesgo institucional e Información a presentar por los oferentes;
 g) Características de las Propuestas, incluyendo:
 Precio máximo de las ofertas de energía, precio de la potencia, costos, moneda, idioma de las propuestas, validez de la propuesta;
-h) Características de la Oferta Administrativa, incluyendo los siguientes documentos:
+h) Características de la Oferta Administrativa, incluyendo al menos los siguientes documentos:
 h-1) Documento 1: "Declaración de aceptación de
 las Bases y sus documentos anexos";
 h-2) Documento 2: "Descripción e individualización
