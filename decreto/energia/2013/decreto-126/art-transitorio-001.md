@@ -1,0 +1,1 @@
+Artículo 1º transitorio. Las disposiciones contenidas en el presente decreto supremo serán aplicables a los procesos de licitación de suministro que se hayan convocado con anterioridad a la entrada en vigencia del mismo y cuyo plazo máximo para la modificación de bases del respectivo proceso licitatorio no haya vencido.
