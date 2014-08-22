@@ -1,0 +1,1 @@
+Modifícase el decreto Nº621, de 2007, del Ministerio de Hacienda , agregando al último inciso de su artículo 4º, a continuación de su punto final, que pasa a ser punto seguido, la siguiente frase: "Sin perjuicio de lo anterior cualquier integrante del Comité cesará en el cargo por disposición del Ministro de Hacienda manifestada mediante resolución.".
