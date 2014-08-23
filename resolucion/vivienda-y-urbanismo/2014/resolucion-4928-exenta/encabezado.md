@@ -1,0 +1,8 @@
+DECLARA DESIERTO CONCURSO INTERNO DE JEFE DE DEPARTAMENTO JURÍDICO DEPENDIENTE DEL SERVICIO DE VIVIENDA Y URBANIZACIÓN REGIÓN DE VALPARAÍSO
+Santiago, 19 de agosto de 2014.- Hoy se resolvió lo que sigue:
+Núm. 4.928 exenta.- Visto: El artículo 21º del DFL Nº29, de Hacienda, de 2004, que fija el texto refundido, coordinado y sistematizado de la ley Nº18.834, sobre Estatuto Administrativo; el artículo 4º del decreto supremo Nº69, del Ministerio de Hacienda de 2004, que aprueba el Reglamento sobre Concursos del Estatuto Administrativo; y la resolución Nº1.600 de la Contraloría General de la República, de 30 de octubre de 2008, que fija normas sobre exención del trámite de toma de razón; y,
+Teniendo presente:
+a) La publicación efectuada en el Diario Oficial del 2 de junio de 2014, mediante la cual se realizó el llamado a concurso interno para proveer, entre otros, un cargo de Jefe de Departamento Jurídico, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización Región de Valparaíso.
+b) La publicación y difusión de dicho concurso en la página www.minvu.cl y correo electrónico Minvu Empleos, ambos del Ministerio de Vivienda y Urbanismo.
+c) El Acta de fecha 11 de agosto de 2014, elaborada por el Comité de Selección conformado según lo dispuesto por la normativa legal y reglamentaria sobre la materia, mediante la cual se deja constancia del proceso de evaluación y selección del citado concurso, estableciéndose que no hubo postulantes idóneos, dicto la siguiente:
+Resolución:
