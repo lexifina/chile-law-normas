@@ -1,0 +1,1 @@
+Dos. Publíquese la presente resolución en el Diario Oficial, fecha desde la cual entrará en vigencia, debiendo aplicarse la nueva "Tabla de evaluación y ponderación de la solicitud de condonación MAI" tanto a las solicitudes que se ingresen a contar de la vigencia de esta resolución, como a aquellas que, a tal data, se encuentren pendientes de resolver.
