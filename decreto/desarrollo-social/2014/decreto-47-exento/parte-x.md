@@ -1,0 +1,3 @@
+1º.- Autorízase la circulación en días sábados en la tarde, domingos y festivos del vehículo que se individualiza a continuación, perteneciente a la dotación del Ministerio de Desarrollo Social y destinado al Nivel Central, por el período de un año a contar de la total tramitación del presente decreto.
+Vehículo todo terreno Nissan XTrail S 6 MT, color plateado plata, P.P.U. DTDH. 18-7, año 2013.
+2º.- Remítase copia del presente decreto a la Fiscalía, a la División de Administración y Finanzas, al Departamento de Administración Interna, a la Sección de Recursos Físicos y Servicios Generales, y Oficina de Partes.
