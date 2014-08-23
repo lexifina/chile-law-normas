@@ -1,6 +1,5 @@
 1.- Delégase, en el Director Zonal Centro Norte; en el Director Zonal Norte; en el Director Zonal Centro Sur; en el Director Zonal Sur; sus subrogantes o suplentes, según corresponda, la facultad prevista en el inciso sexto del artículo 161 del DFL Nº 1, de 2005, del Ministerio de Salud, de condonar total o parcialmente, en casos excepcionales y por motivos fundados, la diferencia de cargo del afiliado, por concepto de pago de prestaciones médicas otorgadas en la Modalidad Institucional, en los casos que se presenten en el respectivo territorio de su jurisdicción; respecto del territorio correspondiente a la Región Metropolitana y a la VI Región, esta facultad queda radicada en el Director Nacional.
-2.- Los Directores Zonales, en quienes se delega la facultad de condonación, deberán suscribir el correspondiente acto administrativo que resuelve la solicitud de condonación, bajo la fórmula "Por orden del Director del Fondo Nacional de Salud".
-3.- Apruébase el siguiente procedimiento con arreglo al cual deberán tramitarse y resolverse las solicitudes de condonación de copagos por prestaciones otorgadas en la Modalidad de Atención Institucional.
+2.- Apruébase el siguiente procedimiento con arreglo al cual deberán tramitarse y resolverse las solicitudes de condonación de copagos por prestaciones otorgadas en la Modalidad de Atención Institucional.
 PROCEDIMIENTO DE CONDONACIÓN MAI
 I.- INTRODUCCIÓN
 De acuerdo al inciso sexto del artículo 161 del DFL Nº 1, de 2005, del Ministerio de Salud, se faculta al Director del Fondo Nacional de Salud, en casos excepcionales y por motivos fundados, condonar total o parcialmente, el copago de cargo del afiliado y que corresponde a la diferencia entre el valor asignado por arancel a la prestación, y la bonificación con que concurre el Fondo Nacional de Salud a través de la Modalidad de Atención Institucional.
@@ -63,18 +62,16 @@ Una vez recepcionado el comprobante de pago, se confeccionará la resolución ex
 La resolución exenta debe ajustarse a los formatos del Anexo Nº 4 según se trate de una condonación total, condonación parcial y condonación que no es posible acoger.
 El encargado debe resguardar toda la documentación que recibe, en caso de futuras auditorías.
 4.- TABLA DE EVALUACIÓN Y PONDERACIÓN DE LA SOLICITUD DE CONDONACIÓN MAI
-Aspectos evaluados en la Tabla de ponderación:
-1. Situación laboral del afiliado titular: Otorga porcentaje de condonación de acuerdo a si el titular de la deuda está activo con licencia médica o desempleado.
-2. Situación de salud del grupo familiar: Consideran todas enfermedades de alto costo del grupo familiar, incluida la que da origen a la solicitud de condonación.
-3. Composición etaria del grupo familiar: Evalúa el porcentaje de integrantes del grupo familiar menores de 18 años y mayores de 60 años.
-4. Relación entre la deuda que solicita condonar y la renta disponible acreditada del titular (D/RDAT): Representa las veces que la deuda es mayor que RDAT.
-En el caso que la RDAT resulte cero o negativa, debe asignarse el porcentaje de 30%.
-5. Porcentaje a condonar según Tabla: Corresponde a la suma de los porcentajes asignados en cada ítem evaluado en la Tabla. El máximo porcentaje corresponde al 85%.
-6. Porcentaje Adicional de Condonación sujeto a antecedentes de la presentación: Corresponde al porcentaje adicional asignado por el evaluador en el punto 8 de la Tabla.
-7. Porcentaje total de Condonación MAI asignado: Corresponde a la suma del porcentaje de condonación asignado de acuerdo a la Tabla y el porcentaje adicional asignado por el evaluador en el Ítem Nº 8.
-8. Justificación condonación adicional al monto determinado según Tabla: Corresponde a la justificación detallada del evaluador respecto de antecedentes que, a juicio de éste, deben considerarse. El porcentaje máximo posible de asignar es de un 15%, y debe ser respaldado con los documentos correspondientes.
-En este espacio el evaluador debe proponer el porcentaje adicional (e identificarse con nombre y firma).
-En el caso que el interesado sea parte del Directorio de una Junta de Vecinos constituida conforme a la ley Nº 19.418 y detente en dicha calidad los cargos de Presidente, Secretario, Tesorero, primer o segundo Director, todos ellos titulares, lo que se acreditará con la nómina enviada por la Dirección de Organizaciones Sociales del Ministerio Secretaría General de Gobierno al Fonasa o el correspondiente certificado emitido por la Municipalidad respectiva, se bonificará su postulación con 50 puntos adicionales.
+.
+ASPECTOS EVALUADOS EN LA TABLA DE PONDERACIÓN:
+1. Situación laboral del afiliado titular: Otorga porcentaje de condonación de acuerdo a si el titular de la deuda está activo, con licencia médica o desempleado.
+2. Situación de salud del grupo familiar: Consideran todas las enfermedades, sean de alto costo o no, que afecten al grupo familiar, incluida la que da origen a la solicitud de condonación.
+3. Composición etaria del grupo familiar: Evalúa el porcentaje de integrantes del grupo familiar menores de 18 años y mayores de 60 años. Se considerarán como menores de 18 años aquellos integrantes del grupo familiar mayores de esa edad que se encuentren cursando estudios regulares en cualquiera de los niveles de enseñanza y vivan a expensas del afiliado.
+4. Relación entre la deuda que solicita condonar y la renta disponible acreditada del titular (D/RDAT): Representa las veces que la deuda es mayor que la renta disponible acreditada del titular. En el caso que la renta disponible acreditada del titular resulte cero o negativa, debe asignarse el porcentaje de 60%.
+El Director Nacional o los funcionarios que ejerzan la facultad de condonación por delegación de tal atribución de conformidad con el Resuelvo 1.- del presente acto administrativo, podrán bonificar la postulación hasta en 50 puntos cuando existan circunstancias adicionales a las señaladas en la tabla, debidamente acreditadas, que justifiquen el otorgamiento de dicha bonificación. Los fundamentos de esta decisión deberán quedar expresados en la resolución respectiva.
+En el caso que el interesado sea parte del Directorio de una Junta de Vecinos constituida conforme a la ley Nº19.418 y detente en dicha calidad los cargos de Presidente, Secretario, Tesorero, primer o segundo Director, todos ellos titulares, lo que se acreditará con la nómina enviada por la Dirección de Organizaciones Sociales del Ministerio Secretaría General de Gobierno al Fonasa o el correspondiente certificado emitido por la Municipalidad respectiva, se bonificará su postulación con 50 puntos adicionales.
+Si el resultado ponderado final de la evaluación de las solicitudes de condonación es superior a 100%, deberá otorgarse la condonación total del copago correspondiente.
+El resultado final de la evaluación podrá ser considerado como fundamento suficiente para resolver nuevas solicitudes de condonación de copagos, presentadas por el mismo afiliado hasta el plazo máximo de un año contado desde la fecha de la primera resolución que la tuvo como fundamento. En tal caso, las resoluciones posteriores deberán señalar expresamente que la nueva condonación se otorga teniendo como fundamento la evaluación practicada en el procedimiento administrativo que dio origen a la señalada primera resolución, individualizándola por su número y fecha, debiendo agregarse una copia de la misma a los antecedentes de la solicitud que se resuelve.
 5. ANTECEDENTES ADICIONALES:
 5.1.- En el caso que el evaluador requiera antecedentes adicionales, se procederá de la siguiente manera:
 . Los antecedentes deben ser requeridos vía contacto
@@ -119,5 +116,5 @@ Anexo Nº 4 Formatos de resoluciones:
 . Resolución de Condonación Total
 . Resolución de Condonación Parcial
 . Resolución de Condonación que no es posible acoger.
-2.- Derógase, a contar de esta fecha, la resolución exenta 2E/Nº 4.385 de fecha 24 de septiembre de 2010, del Fondo Nacional de Salud.
-3.- La presente resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial, sin perjuicio del envío de copia de la misma a las autoridades y organismos que se señalan en la distribución.
+3.- Derógase, a contar de esta fecha, la resolución exenta 2E/Nº 4.385 de fecha 24 de septiembre de 2010, del Fondo Nacional de Salud.
+4.- La presente resolución comenzará a regir a contar de la fecha de su publicación en el Diario Oficial, sin perjuicio del envío de copia de la misma a las autoridades y organismos que se señalan en la distribución.
