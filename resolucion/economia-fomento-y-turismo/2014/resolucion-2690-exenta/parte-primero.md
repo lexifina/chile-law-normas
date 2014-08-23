@@ -1,0 +1,3 @@
+Artículo primero: Modifícase la resolución exenta número 2.265 , citada en Vistos, solo en cuanto a la ventana coordinada de la X Región de Los Lagos en los términos que se indica:
+1º.- La primera ventana de tratamiento para la X Región tendrá lugar entre los días 13 y 22 de agosto de 2014. Los centros de cultivo que deberán realizar el tratamiento coordinado de invierno, son aquellos que reporten un número promedio de Hembras Ovígeras (HO) ? 1.5 durante la semana 32.
+2º.- La segunda ventana de tratamiento para la X Región tendrá lugar entre los días 22 de septiembre y 1 de octubre de 2014. Los centros de cultivo que deberán realizar el tratamiento coordinado de invierno, son aquellos que reporten un número promedio de Hembras Ovígeras (HO) ? 1.5 durante la semana 38.
