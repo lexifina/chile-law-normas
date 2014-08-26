@@ -1,0 +1,1 @@
+2º. Déjase sin efecto la resolución (A) Nº 383, de 2012 , que "Pone en Ejecución acuerdo de Consejo Nº 2.735, de 2012, que modificó acuerdo de Consejo Nº 2.084, de 2000, y aprueba nuevo texto del Reglamento del Comité de Seguro Agrícola, COMSA", modificada por las resoluciones (A) Nº 45, de 2013 y (A) Nº 45, de 2014, todas de Corfo.
