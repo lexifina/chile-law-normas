@@ -8,8 +8,9 @@ Datum PSAD 56.
 Planta Transmisora:
 - Dirección : Cerro Mackenna, Los Ángeles,
 VIII Región.
-- Coordenadas geográficas : 37°26'15" Latitud Sur; 72°
-22' 30" Longitud Oeste.
+- Coordenadas geográficas : 37° 26' 18" Latitud Sur;
+72° 22' 57,4" Longitud
+Oeste.
 Datum PSAD 56.
 Características Técnicas del Sistema Radiante que cambia:
 - Tipo de antena : Yagi 4 elementos, con tilt
