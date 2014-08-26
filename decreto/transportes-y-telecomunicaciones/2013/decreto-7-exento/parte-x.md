@@ -4,13 +4,15 @@
 Estudio.
 - Dirección : Avda. Los Leones N° 1285, Providencia,
 Región Metropolitana.
-- Coordenadas Geográficas : 33° 26' 04" Latitud Sur; 70° 35' 58"
-Longitud Oeste. Datum PSAD 56.
+- Coordenadas Geográficas : 33° 26' 04" Latitud Sur;
+70° 35' 58" Longitud Oeste.
+Datum PSAD 56.
 Planta Transmisora.
 - Dirección : Cerro Mackenna, Los Ángeles, VIII
 Región.
-- Coordenadas Geográficas : 37° 26' 15" Latitud Sur; 72° 22' 30"
-Longitud Oeste. Datum PSAD 56.
+- Coordenadas Geográficas : 37° 26' 18" Latitud Sur;
+72° 22' 57,4" Longitud Oeste.
+Datum PSAD 56.
 Características Técnicas del Sistema Radiante que Cambia:
 - Tipo de antena : Anillo terminado en barras.
 - Ganancia antena : 5,49 dBd.
