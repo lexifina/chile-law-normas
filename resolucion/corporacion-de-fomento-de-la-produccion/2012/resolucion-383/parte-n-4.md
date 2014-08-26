@@ -1,1 +1,0 @@
-4°. Déjense sin efecto las resoluciones (A) N° 299, de 2010 y (A) N° 373, de 2012 , ambas de CORFO, sin perjuicio de que los subsidios a las primas de seguro agrícola solicitados a COMSA con anterioridad a la fecha de publicación en el Diario Oficial de la presente resolución se regirán por las normas contenidas por la Reglamentación vigente al momento de solicitar el subsidio.

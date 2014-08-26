@@ -1,1 +1,0 @@
-2°. Apruébase el texto refundido del "Reglamento para la Administración del Comité de Seguro Agrícola y el Otorgamiento del Subsidio a las Primas de Seguro Agrícola", cuyo tenor es el siguiente: "REGLAMENTO PARA LA ADMINISTRACIÓN DEL COMITÉ DE SEGURO AGRÍCOLA Y EL OTORGAMIENTO DEL SUBSIDIO A LAS PRIMAS DE INSTRUMENTOS DE COBERTURA DE RIESGOS PARA EL AGRO
