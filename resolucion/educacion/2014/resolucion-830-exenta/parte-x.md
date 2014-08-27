@@ -1,0 +1,11 @@
+1º Compleméntese, la resolución exenta Nº 630, de fecha 24 de junio de 2014 , que Delega Facultades del Superintendente de Educación, en los Directores Regionales de la Superintendencia de Educación, agregando al artículo primero, numeral 1, las siguientes facultades:
+p. Reconocer y conceder el derecho a sala cuna y/o el beneficio de jardín infantil a las(os) funcionarios de la Dirección Regional respectiva, dictando el acto administrativo correspondiente.
+q. Suscribir los Convenios de Prestación de Servicios, con las salas cunas y/o jardines infantiles, según corresponda, además de dictar los actos administrativos aprobatorios.
+r. Dictar los actos administrativos referidos a la alta, baja (con o sin enajenación) y/o traslado de los bienes muebles destinados a la Dirección Regional respectiva.
+s. Dictar los actos administrativos que asignen los vehículos fiscales destinados a la Dirección Regional respectiva, y aquellos que dispongan el aparcamiento de los mismos.
+t. Autorizar prácticas profesionales y el reembolso de los gastos establecidos en el Convenio de práctica profesional con la Dirección Regional respectiva.
+u. Dictar el acto administrativo que nombra a los miembros del Comité Paritario de Higiene y Seguridad en la Dirección regional respectiva y las modificaciones relacionadas con nombramiento de los representantes de la autoridad en caso de renuncia y/o retiro de alguno de los integrantes.
+v. Aprobar el Plan de Emergencia de la Dirección Regional, dictar el correspondiente acto administrativo como asimismo aprobar la capacitación y la participación de monitores y brigadistas en las actividades que programe el Comité Paritario/Comité Voluntario de la Dirección Regional.
+w. Dictar los actos administrativos que otorgan permisos a los dirigentes de la Asociación de Funcionarios, según lo dispuesto en la letra b) del artículo 32, de la ley Nº 19.296, de 1994, que Establece normas sobre Asociación de Funcionarios de la Administración del Estado.
+2º Establézcase, que las facultades delegadas tanto en la resolución exenta Nº 630, de fecha 24 de junio de 2014 como en ésta, que la complementa, comprenden la facultad de dictar, rectificar, complementar y/o dejar sin efecto, los actos administrativos que suscriba el Director Regional respectivo.
+3º Publíquese, la presente resolución exenta en el Diario Oficial.
