@@ -1,0 +1,3 @@
+1º) Desígnase, a doña Amanda Alejandra Sotomayor Pereira, RUN. Nº 10.406.259-8, educadora de párvulos, a contar del 1 de abril de 2014, en el cargo de Secretaria Regional Ministerial del Deporte de Arica y Parinacota, en el grado 5 Planta de la E.U.S., del Estamento Directivo de Exclusiva Confianza de este Servicio.
+2º) Por razones impostergables de buen servicio, la persona que se designa por este acto asumirá sus funciones en la fecha antes indicada, de conformidad con lo dispuesto por el artículo 16º del Estatuto Administrativo, sin esperar la total tramitación del presente decreto.
+3º) Impútese el gasto que demande el presente decreto al Subtítulo 21, Ítem 01, asignación 001 (Sueldos y Sobresueldos) del Presupuesto de Entradas y Gastos de esta Institución.
