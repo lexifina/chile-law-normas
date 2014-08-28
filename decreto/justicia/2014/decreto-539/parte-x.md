@@ -1,0 +1,1 @@
+Exclúyase a don Alberto Octavio Hugo Gigli Cave, RUN Nº 3.133.311-3, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto Nº 1.151, de 1989, del Ministerio de Justicia. Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
