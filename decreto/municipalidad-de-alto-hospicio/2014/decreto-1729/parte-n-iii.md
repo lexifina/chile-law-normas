@@ -1,0 +1,1 @@
+III.- La presente ordenanza comenzará a regir a contar del primer día hábil siguiente a su publicación en el Diario Oficial, sin perjuicio que para su divulgación se practique la respectiva publicación en un diario de circulación regional, y en la página web de Transparencia de la Municipalidad de Alto Hospicio.
