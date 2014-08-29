@@ -37,7 +37,7 @@ c.1. Préstamos médicos: Se otorgarán como complemento de las prestaciones que
 c.2. Préstamos habitacionales: Se otorgarán para complementar ahorro previo, reparación y u o ampliación de viviendas;
 c.3. Préstamos de emergencia: Se otorgarán por necesidades sociales debidamente calificadas por el Trabajador Social y autorizada Consejo Administrativo.
 c.4. Préstamos para vacaciones: Se otorgarán para el financiamiento parcial de gastos de vacaciones o feriado legal de los afiliados.
-c.5. SUPRIMIDO.
+c.5. Préstamos personales: Se otorgarán una vez al año con el objeto de propender al mejoramiento de las condiciones familiares y u o de trabajo de los afiliados
 Los préstamos serán reintegrados en un plazo no superior a 12 meses. El Consejo Administrativo fijará anualmente el porcentaje de reajustabilidad e interés que se aplicarán a estos préstamos. Para este efecto se utilizará el interés corriente para operaciones reajustables, fijado de acuerdo a la Ley N° 18.010 por la Superintendencia de Bancos e Instituciones Financieras, vigente al día primero del mes en que se otorga el préstamo.
 Para solicitar un nuevo préstamo de aquéllos señalados en los literales c.1 y c.3, será necesario haber servido como mínimo el 75% de la deuda por el mismo concepto, en los demás casos, el afiliado deberá haber reintegrado la totalidad del préstamo obtenido.
 El Servicio podrá otorgar los préstamos indicados a partir del segundo mes de afiliación. Cada uno de estos préstamos se concederá por una sola vez en el año y tendrán prioridad los socios que soliciten su primer préstamo anual. Será requisito indispensable la constitución de caución mediante dos codeudores solidarios que sean afiliados al Servicio de Bienestar.
