@@ -1,0 +1,1 @@
+Artículo tercero.- El Consejo Administrativo deberá celebrar su primera sesión ordinaria dentro de los 15 primeros días del mes siguiente en que haya sido efectuada la votación que designa a los representantes de los afiliados.
