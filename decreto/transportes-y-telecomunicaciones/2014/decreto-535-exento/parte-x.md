@@ -1,0 +1,6 @@
+Modifícase la concesión de Servicio Público de Transmisión de Datos Fijo y/o Móvil en la banda de frecuencias de 2600 MHz, otorgada a la empresa Will S.A., RUT Nº96.833.480-8, con domicilio en Av. Costanera Sur Río Mapocho Nº2760, Torre C, Parque Titanium, piso 2, comuna de Las condes, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes.
+1. Autorízase a la concesionaria para modificar el nombre de diecisiete (17) estaciones base, autorizadas mediante el decreto supremo Nº177 de 2012, del Ministerio de Transportes y Telecomunicaciones, según se indica a continuación.
+.
+Las ubicaciones, plazos y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad al decreto supremo Nº177, de 2012, del Ministerio de Transportes y Telecomunicaciones.
+2. Apruébase la solicitud presentada por la concesionaria, la documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+3. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
