@@ -1,0 +1,3 @@
+1º.- Aplícase, a partir del 31 de agosto de 2014, a las 23:59:59 horas, el ajuste de tarifas del sistema de transporte público de la provincia de Santiago y las comunas de San Bernardo y Puente Alto, determinado por el Panel de Expertos, en la resolución Nº 3, de 2014, de forma que la tarifa de servicios puro será la que se indica a continuación:
+.
+2º.- Instrúyese, a través de la presente resolución, al correspondiente prestador de servicios complementarios, implementar el ajuste de tarifas ordenado en la resolución Nº 3, de 2014, del Panel de Expertos, señalado en el considerando 3º de la presente resolución, a partir del 31 de agosto de 2014, a las 23:59:59 horas.
