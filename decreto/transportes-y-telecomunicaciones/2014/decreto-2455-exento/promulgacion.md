@@ -1,0 +1,2 @@
+Anótese, comuníquese y publíquese.- Por orden de la Presidenta de la República, Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.- Álvaro Elizaldo Soto, Ministro Secretaría General de Gobierno.- María Fernanda Villegas Acevedo, Ministra de Desarrollo Social.- Alberto Undurraga Vicuña, Ministro de Obras Públicas.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Juan Matías Sime Zegarra, Jefe División Administración y Finanzas.
