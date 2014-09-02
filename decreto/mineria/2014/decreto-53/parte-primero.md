@@ -1,0 +1,1 @@
+Artículo primero: Acéptanse, a contar del 11 de marzo de 2014, las renuncias presentadas por don Arnaldo del Campo Arias, por don Rodolfo Ham Valdés y por don Javier Bosch Mitjans a sus respectivos cargos de Directores de la Empresa Nacional de Minería, en representación de S.E. el Presidente de la República, en los que fueron designados.
