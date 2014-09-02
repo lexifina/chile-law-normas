@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de esta fecha, la renuncia voluntaria presentada por don Ricardo Reich Albertz, RUT Nº 4.398.551-5, como representante del Ministro de Educación en el Consejo Directivo del Comité Centro de Energías Renovables, de la Corporación de Fomento de la Producción.
