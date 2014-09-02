@@ -1,0 +1,1 @@
+Artículo único: Renuévase, a contar del 24 de julio de 2014, por el período legal de tres (3) años, la designación de doña María Loreto Torres Alcoholado, RUN Nº 6.866.130-7, como representante del Ministerio de la Vivienda y Urbanismo ante el Consejo de Monumentos Nacionales.
