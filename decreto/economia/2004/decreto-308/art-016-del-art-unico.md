@@ -1,1 +1,0 @@
-Artículo 16. Las disposiciones del presente reglamento no modifican las facultades de fiscalización y de resguardo del cumplimiento de la normativa pesquera que corresponden a los funcionarios inspectores y fiscalizadores del Servicio Nacional de Pesca y de otros organismos de la Administración del Estado competentes.
