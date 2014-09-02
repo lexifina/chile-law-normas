@@ -1,1 +1,0 @@
-Javier Etcheberry Celhay, Director.
