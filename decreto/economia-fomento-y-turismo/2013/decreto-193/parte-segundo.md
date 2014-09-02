@@ -1,0 +1,1 @@
+Artículo segundo.- Déjase sin efecto el DS Nº 308, de 2004 , modificado mediante DS Nº 139, de 2007 , ambos del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo, en virtud de lo dispuesto en el presente Reglamento.
