@@ -1,1 +1,0 @@
-Artículo 13. La Subsecretaría informará oportunamente a la Dirección General del Territorio Marítimo y Marina Mercante respecto de la nómina de observadores y las embarcaciones pesqueras a las que éstos han sido asignados, según lo dispuesto en el artículo 7 letra g) del presente reglamento.
