@@ -1,1 +1,0 @@
-Artículo 10. Los observadores tendrán como únicas funciones las de recopilar, registrar y dar cuenta de los datos e información biológico- pesquera de las operaciones de pesca industrial y procesamiento de recursos pesqueros, según corresponda.
