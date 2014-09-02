@@ -1,0 +1,3 @@
+1º.- Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por doña María Soledad Arellano Schmidt, R.U.N. Nº10.745.775-5, Profesional, en el cargo de Subsecretaria de Evaluación Social, grado Cº de la Escala Única de Sueldos en la Subsecretaría de Evaluación Social.
+2º.- Déjase constancia que la persona antes mencionada no está sujeta a Sumario Administrativo, ni tiene cargos pendientes.
+3º.- Rebájese el menor gasto que demande el cumplimiento del presente acto administrativo a la Partida 21, Capítulo 09, Programa 01, Subtítulo 21-01 "Personal de Planta" del Presupuesto del Ministerio de Desarrollo Social para el año 2014.
