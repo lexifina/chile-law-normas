@@ -1,0 +1,1 @@
+Artículo único: a) Rectifícase la suma de la resolución exenta Nº 4.914 (V. y U.), de 2013 , la letra c) de los considerandos y su parte resolutiva, en el sentido de corregir el error manifiesto contenido en dicha resolución reemplazando la frase "Barrio Glorias Navales" por "Barrio Emblemático Expresos Viña del Mar - Glorias Navales.".
