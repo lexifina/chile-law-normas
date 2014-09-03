@@ -1,6 +1,6 @@
 # Resolución 1820 EXENTA de 2003, Ministerio de Vivienda y Urbanismo: FIJA PROCEDIMIENTO PARA APLICACION PRACTICA DEL PROGRAMA DE PAVIMENTACION PARTICIPATIVA, REGLAMENTADO POR DECRETO Nº 114 (V. y U.), DE 1994
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=211439&idVersion=2013-12-02>
-- Date: 2013-12-02 (LeyChile (BCN), versión «Intermedio» vigente desde el 2 de diciembre de 2013 (2013-12-02))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=211439&idVersion=2014-09-03>
+- Date: 2014-09-03 (LeyChile (BCN), versión «Intermedio» vigente desde el 3 de septiembre de 2014 (2014-09-03))
 - Text layer: html
 - Units: 7
