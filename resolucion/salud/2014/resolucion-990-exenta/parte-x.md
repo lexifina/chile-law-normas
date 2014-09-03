@@ -1,0 +1,2 @@
+I.- Modifíquese la resolución exenta Nº 972 de fecha 25 de agosto de 2014 , en su numeral I, en el sentido de poner término anticipado a las medidas sanitarias de Pre-Emergencia aplicadas para el día de hoy martes 26 de agosto de 2014, por encontrarse los niveles de MP 2.5 dentro de los límites permisibles en la normativa ambiental.
+II.- Publíquese la presente resolución sanitaria en el Diario Oficial y en la página web de esta Autoridad Sanitaria.
