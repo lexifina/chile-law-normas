@@ -1,0 +1,1 @@
+Promúlgase el Acuerdo Nº 30 (período 2012-2016), adoptado por el H. Concejo Municipal en Sesión Ordinaria Nº09 de fecha 20 de marzo de 2014, SE ACUERDA: Aprobar las Enmiendas al Plan Regulador de Colina Zona A2 por el Norte frente a calle Alpatacal, entre calle Pedro Aguirre Cerda por el poniente, Pasaje Oriente por el Oriente y Pasaje 1 Sur por el Sur.
