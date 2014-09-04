@@ -1,0 +1,17 @@
+MODIFICA REGLAMENTO SOBRE INTEGRACIÓN Y FUNCIONAMIENTO DE LA COMISIÓN DE HOMBRES BUENOS ESTABLECIDA EN LOS ARTÍCULOS 63, 64 y 65 DEL DECRETO CON FUERZA DE LEY Nº 4/20.018, DE 2006
+Núm. 52.- Santiago, 7 de abril de 2014.- Vistos:
+1. Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República;
+2. La ley Nº 20.402, que crea el Ministerio de Energía, estableciendo modificaciones al DL Nº 2.224, de 1978 y a otros cuerpos legales;
+3. El decreto con fuerza de ley Nº 4/20.018, de 2006, del Ministerio de Economía, Fomento y Reconstrucción, que fija texto refundido, coordinado y sistematizado del decreto con fuerza de ley Nº 1, de Minería, de 1982, Ley General de Servicios Eléctricos, en materia de energía eléctrica, en adelante e indistintamente la "Ley General de Servicios Eléctricos";
+4. La ley Nº 20.701, sobre Procedimiento para Otorgar Concesiones Eléctricas;
+5. Lo dispuesto en el artículo 19 de la ley Nº 19.880, que establece Bases de los Procedimientos Administrativos que rigen los actos de los Órganos de la Administración del Estado;
+6. Lo dispuesto en los artículos 3º, 6º, 7º y 8º de la ley Nº 19.799, sobre Documentos Electrónicos y Firma Electrónica y Servicios de Certificación de dicha Firma;
+7. El decreto supremo Nº 113, de 2007, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba Reglamento sobre integración y funcionamiento de la Comisión de Hombres Buenos establecida en los artículos 63, 64 y 65 del decreto con fuerza de ley Nº 4/20.018, de 2006;
+8. La resolución Nº 1.600, de 2008, de la Contraloría General de la República; y
+Considerando:
+1. Que la ley Nº 20.701, sobre Procedimiento para Otorgar Concesiones Eléctricas, modificó los artículos 63 y siguientes de la Ley General de Servicios Eléctricos, referidos a la integración y funcionamiento de las Comisiones de Hombres Buenos, pasando éstas a denominarse Comisiones Tasadoras y estableciendo cambios respecto a los procedimiento para integrarlas y para efectuar la avaluación de los perjuicios causados por la imposición forzosa de servidumbres eléctricas.
+2. Que la ley señalada en el considerando anterior, junto con modificar la denominación de las Comisiones Tasadoras cambió el procedimiento para elaborar el registro de las personas habilitadas para integrarlas. Asimismo, se modificaron las reglas procedimentales para designar a los integrantes de dichas comisiones y se establecieron normas que promueven la transparencia en la designación de sus miembros, mediante el empleo de mecanismos electrónicos, además de regular los honorarios de sus integrantes.
+3. Que el decreto supremo Nº 113, de 2007, del Ministerio de Economía, Fomento y Reconstrucción, aprobó el Reglamento sobre integración y funcionamiento de la Comisión de Hombres Buenos establecida en los artículos 63, 64 y 65 del decreto con fuerza de ley Nº 4/20.018, de 2006.
+4. Que resulta necesario modificar las disposiciones contenidas en el reglamento indicado en el considerando precedente, a fin de dar un debido cumplimiento a lo dispuesto en la ley Nº 20.701.
+5. Que el ejercicio de la potestad reglamentaria de ejecución implica dictar las disposiciones que se consideren necesarias para la plena aplicación de las leyes, potestad que se ejerce complementando las materias que han sido expresamente remitidas a un reglamento por la ley citada en los considerandos precedentes y colaborando para que todas sus disposiciones sean coherentes y armónicas entre sí, en un mismo acto administrativo para facilitar su comprensión y aplicación.
+Decreto:
