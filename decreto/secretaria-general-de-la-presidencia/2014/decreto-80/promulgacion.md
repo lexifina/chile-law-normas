@@ -1,0 +1,2 @@
+Tómese razón, comuníquese y publíquese.- RODRIGO PEÑAILILLO BRICEÑO, Vicepresidente de la República.- Ximena Rincón González, Ministra Secretaria General de la Presidencia.- Nicolás Eyzaguirre Guzmán, Ministro de Educación.- Helia Molina Milman, Ministra de Salud.- Pablo Badenier Martínez, Ministro del Medio Ambiente.- María Paulina Saball, Ministra de Vivienda y Urbanismo.
+Lo que transcribo a Ud., para su conocimiento.- Saluda Atte. a Ud., Patricia Silva Meléndez, Subsecretaria General de la Presidencia.
