@@ -493,12 +493,17 @@ aduaneras de graneles
 líquidos y rancho de
 naves.
 23.Paso Buta Mallin Permanente Paso de personas e
-37º12'24" importación, exportación
-71º07'06" y tránsito de graneles
+37º12'24" importación,
+71º07'06" exportación y
+tránsito de graneles
 líquidos y gaseosos.
 24. Paso de Reigolil Temporal Paso de Personas
 39°07' S (Rogativas Indígenas)
 71°25' W"
+25. Aeródromo La Permanente Paso de personas y
+Araucanía todo tipo de
+38º55'33.24" S operaciones
+72º39'05.73" W aduaneras
 L. SUJETOS A LA JURISDICCION DE LA ADUANA DE VALDIVIA:
 Punto Habilitado Habilitación Operaciones aduaneras
 1.Puerto de Valdivia Permanente Paso de personas y
