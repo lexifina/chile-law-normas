@@ -1,0 +1,2 @@
+1.- Modifícase el artículo 1º transitorio de la Ordenanza Municipal Nº 11 sobre Explotación Comercial de Máquinas de Habilidad, Destreza o Juegos Similares, en el sentido que se aumenta el plazo de 45 a 80 días para su reacreditación, quedando el plazo inicial que vencía el 10 de septiembre de 2014, para el día 3 de noviembre de 2014.
+2.- La presente modificación será publicada en el Diario Oficial y en la página web del Municipio.
