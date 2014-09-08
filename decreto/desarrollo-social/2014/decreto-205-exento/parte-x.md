@@ -1,0 +1,1 @@
+Elimínase del Registro Público de Ejecutores y Consultores del Fosis a la sociedad Celsus Management Ltda., RUT Nº 76.366.680-8, por incumplimiento grave del contrato, de conformidad con lo dispuesto en el artículo 12 letra c) del Reglamento del Registro Público del Fosis.
