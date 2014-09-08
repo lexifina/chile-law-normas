@@ -1,2 +1,0 @@
-Artículo primero: Delégase, a partir del 4 de junio de 2014, en don Diego Ricardo Castro Amenábar, abogado, funcionario a contrata asimilado a grado 9º EUS del Estamento Profesional de la Subsecretaría de Economía y Empresas de Menor Tamaño, la facultad de suscribir los certificados a que alude la ley Nº 20.659, y su reglamento, mediante firma electrónica.
-En caso de ausencia o impedimento de don Diego Ricardo Castro Amenábar, ejercerá dicha función el Jefe de la División Jurídico.
