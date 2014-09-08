@@ -1,0 +1,1 @@
+Reemplázase, en el párrafo segundo del numeral 4.1.1 "Condiciones Generales del Proceso de Licitación", del numeral 4 "Condiciones y Términos para la Licitación, Ejecución y Explotación de las Obras de Ampliación", del artículo primero del decreto exento Nº 201, de fecha 4 de junio de 2014, del Ministerio de Energía , el guarismo "120" por "150".
