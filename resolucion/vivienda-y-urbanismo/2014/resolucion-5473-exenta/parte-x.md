@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento con función Delegado Provincial de Arauco, grado 7º EUR, dependiente del Servicio de Vivienda y Urbanización, Región del Biobío, con desempeño en la ciudad de Lebu, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de enero de 2014.
