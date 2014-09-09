@@ -1,0 +1,1 @@
+1.- Reemplácese, al señor Gonzalo Alejandro Malhue Fernández en su calidad de representante suplente del Servicio Nacional de Pesca y Acuicultura ante el Comité de Clasificación de Especies, por el señor Antonio Palma Inostroza.
