@@ -1,0 +1,1 @@
+Desígnase en calidad de subrogante por el término de 1 día, el 12 de mayo del año 2014, para que reemplace al señor Heraldo Muñoz Valenzuela, Ministro de Relaciones Exteriores, a don Jorge Alfonso Burgos Varela, Ministro de Defensa Nacional.
