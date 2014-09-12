@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Gobierno de la República Popular de Bangladesh sobre Exención del Requisito de Visa para los Titulares de Pasaportes Diplomáticos y Oficiales, suscrito en Santiago, el 28 de julio de 2011; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
