@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento Técnico, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización Región de Atacama, con desempeño en la ciudad de Copiapó, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de julio de 2014.
