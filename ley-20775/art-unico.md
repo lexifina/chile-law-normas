@@ -1,0 +1,1 @@
+"Artículo único.- Establécese el 1 de octubre de cada año como Día Nacional del Adulto Mayor. En ese día se programarán diversas actividades en todo el país para celebrar y realzar los principios y derechos de los adultos mayores.".
