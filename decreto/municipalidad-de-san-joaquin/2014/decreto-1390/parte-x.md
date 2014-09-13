@@ -1,0 +1,7 @@
+1.- Ordénase a Luis Alberto, Darío del Carmen, Jaime del Carmen, Gilda Bernardet, Nelly del Rosario, todos de apellidos Barraza Galleguillos, y a doña Gabriela Galleguillos, actuales propietarios del inmueble ubicado en Pasaje Antillas Nº 6276 de la Comuna de San Joaquín, ejecutar las siguientes reparaciones en dicha propiedad.
+. Construir cierre perimetral de 2,00 metros de alto y 50% de transparencia, conforme a la Ley de Urbanismo y Construcción, su ordenanza respectiva y al Plan Regulador Comunal de San Joaquín.
+. Mantener la higiene de la propiedad, retirar los escombros y basuras acumuladas.
+2. Notifíquese el presente decreto a los propietarios del inmueble, mediante su publicación en el Diario Oficial de conformidad al inciso 3º del artículo 45 de la ley 19.880. Encárguese dicha gestión a Dirección Jurídica, quien deberá remitir copia de la publicación a Dirección de Obras Municipales, para que esta última proceda con lo instruido en el punto Nº 5 de este decreto.
+3. Fíjase el plazo para ejecutar los cierres y lo ordenado por este decreto, en 15 días corridos, comenzando a regir desde la fecha de notificación del mismo.
+4,- Déjese presente que de no darse cumplimiento a lo ordenado en el Punto Nº 1, se procederá a la declaración de propiedad abandonada del inmueble.
+5.- Encárguese a Dirección de Obras Municipales la certificación de cumplimiento o incumplimiento del presente decreto dentro del plazo señalado en el punto Nº 3, remitiéndose copia del acta a Dirección Jurídica a más tardar dentro de 48 horas.
