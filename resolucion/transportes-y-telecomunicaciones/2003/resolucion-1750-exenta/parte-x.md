@@ -28,7 +28,7 @@ c) Servicios desde y hacia San Esteban (continúen o no hacia San Felipe):
 Acceso: Puente David García, Av. Hermanos Clark, Av. Argentina, Membrillar hasta el recinto; o bien, Puente David García, Av. Argentina, Carlos Díaz, Av. Argentina, Membrillar hasta el recinto.
 Salida: Desde el recinto continúa por Membrillar, O'Higgins, Av. Independencia, Av. Argentina, Av.
 Hermanos Clark, Puente David García.
-3º Fíjanse al interior de la zona urbana de la comuna de Los Andes los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural para ingresar o salir del recinto ubicado en calle Esmeralda Nº 231 de Los Andes:
+3º Fíjanse al interior de la zona urbana de la comuna de Los Andes, los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural, para ingresar o salir del recinto ubicado en calle Esmeralda Nº145 de Los Andes:
 a) Servicios desde y hacia San Felipe:
 Acceso: Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Argentina, Rancagua, Esmeralda hasta el recinto.
 Salida: Desde el recinto continúa por Esmeralda, Av. Santa Teresa de Los Andes, Av. Argentina Poniente, San Rafael, Ruta 60 Ch.
@@ -40,17 +40,12 @@ Acceso: Ruta 57 Ch, Av. Santa Teresa de Los Andes, Av. Argentina, Rancagua, Esme
 Independencia, Esmeralda hasta el recinto.
 Salida: Desde el recinto continúa por Esmeralda, Av. Santa Teresa de Los Andes, Ruta 57 Ch; o bien, Esmeralda, Papudo, Av. Argentina, Rancagua, Av.
 Chacabuco, Av. Pascual Baburizza.
-d) Servicios desde y hacia el Sector Oriente de la
-comuna de Los Andes:
-Acceso: Ruta 60 Ch, General del Canto, Av.
-Argentina Oriente, Av. Argentina, Rancagua, Esmeralda hasta el recinto.
-Salida: Desde el recinto continúa por Esmeralda, Santa Rosa, O'Higgins, Av. Independencia, General del Canto, Ruta 60 Ch; o bien, desde el recinto continúa por Esmeralda, Papudo, Av. Argentina, Av.
-Argentina Oriente, Ruta 60 Ch.
+d) Servicios desde y hacia el sector Oriente de la comuna de Los Andes:
+Acceso: Ruta 60 Ch, General del Canto, Av. Argentina Oriente, Av. Argentina, Rancagua, Esmeralda hasta el recinto.
+Salida: Desde el recinto continúa por Esmeralda, Santa Rosa, O'Higgins, Av. Independencia, General Del Canto, Ruta 60 Ch; o bien, desde el recinto continúa por Esmeralda, Papudo, Av. Argentina, Av. Argentina Oriente, Ruta 60 CH, o bien, Esmeralda, Membrillar, O'Higgins, Independencia, Av. Argentina Oriente, Ruta 60 Ch.
 e) Servicios desde y hacia San Esteban (continúen o no hacia San Felipe):
-Acceso: Puente David García, Hermanos Clark, Av.
-Argentina, Rancagua, Esmeralda hasta el recinto; o bien, Puente David García, Hermanos Clark, Av.
-Argentina, Carlos Díaz, Av. Argentina, Rancagua, Esmeralda hasta el recinto.
-Salida: Desde el recinto continúa por Esmeralda, Papudo, Av. Argentina, Av. Hermanos Clark, Puente David García.
+Acceso: Puente David García, Hermanos Clark, Av. Argentina, Rancagua, Esmeralda hasta el recinto; o bien, Puente David García, Hermanos Clark, Av. Argentina, Carlos Díaz, Av. Argentina, Rancagua, Esmeralda hasta el recinto.
+Salida: Desde el recinto continúa por Esmeralda, Papudo, Av. Argentina, Av. Hermanos Clark, Puente David García, o bien, Esmeralda, Membrillar, O'Higgins, Independencia, Av. Argentina Oriente, Av. Argentina, Av. Hermanos Clark, Puente David García
 4º Fíjanse al interior de la zona urbana de la comuna de Los Andes los siguientes trazados que deberán utilizar los servicios de locomoción colectiva rural para ingresar o salir del recinto ubicado en Elías Foncea S/Nº esquina de Raúl Vargas de Los Andes:
 a) Servicios desde y hacia San Felipe:
 Acceso: Ruta 60 Ch, San Rafael, Av. Argentina Poniente, Av. Argentina, Membrillar, Av. Chacabuco, República Argentina, Arturo Prat, Raúl Vargas, Elías Foncea hasta el recinto.
