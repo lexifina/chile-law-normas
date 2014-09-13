@@ -1,0 +1,4 @@
+I. Déjase sin efecto la resolución exenta Nº 729, de 9 de septiembre de 2014, de esta Secretaría Regional Ministerial de Vivienda y Urbanismo, de la Región del Libertador General Bernardo O'Higgins, en virtud de lo dispuesto en el artículo 53 de la ley Nº 19.880.
+II. Autorízase, por este acto, la prórroga del plazo de tres meses otorgado para la postergación, o congelamiento, de los permisos de construcción, subdivisión, loteo o urbanización predial, en el sector de Punta de Lobos, comuna de Pichilemu, en virtud de los argumentos contenidos en la presente resolución exenta.
+III. Publíquese el presente acto administrativo en el Diario Oficial, de acuerdo a lo dispuesto en el inciso segundo del artículo 117º de la Ley General de Urbanismo y Construcciones.
+IV. Dése copia a la Ilustre Municipalidad de Pichilemu de la presente resolución exenta, debidamente autorizada por Ministro de fe.
