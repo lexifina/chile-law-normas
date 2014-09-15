@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese el presente decreto a los Departamentos Municipales, hecho, archívese.- El presente documento es extracto del decreto alcaldicio Nº2.366 de 8 de septiembre 2014, para publicación en Diario Oficial.- Carlos Tapia Siegltz, Secretario Municipal.
