@@ -1,0 +1,4 @@
+APRUEBA REGLAMENTO DEL ARTÍCULO 9º TRANSITORIO DE LA LEY Nº20.712, LEY SOBRE ADMINISTRACIÓN DE FONDOS DE TERCEROS Y CARTERAS INDIVIDUALES
+Núm. 651.- Santiago, 21 de abril de 2014.- Vistos: El artículo 32 Nº 6 de la Constitución Política de la República; lo dispuesto en el artículo 9º transitorio de la ley Nº 20.712, Ley sobre Administración de Fondos de Terceros y Carteras Individuales; el informe de la Superintendencia de Valores y Seguros, remitido mediante oficio ord. Nº 10.226, de fecha 16 de abril de 2014; el informe del Servicio de Impuestos Internos, remitido mediante oficio ord. Nº 450, de fecha 20 de marzo de 2014, y la demás normativa aplicable, dicto el siguiente
+Decreto:
+Apruébese el siguiente reglamento del artículo 9º transitorio de la ley Nº 20.712 , Ley sobre Administración de Fondos de Terceros y Carteras Individuales:
