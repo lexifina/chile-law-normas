@@ -1,0 +1,3 @@
+Delégase la facultad conferida al Director General de Asuntos Consulares y de Inmigración, en el artículo 3º del Reglamento de Pasaportes Diplomáticos y Oficiales, aprobado por decreto supremo Nº 232, de 2004, del Ministerio de Relaciones Exteriores; de otorgar los pasaportes a que se refiere dicho decreto, en los siguientes funcionarios:
+1. Don Frank Peter Sinclair Manley, RUN Nº 6.379.749-9, Ministro Consejero o Cónsul General de 1ª Clase, 2ª Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores.
+2. Doña Constanza Mabel Figueroa Sepúlveda, RUN Nº 10.167.345-6, Primer Secretario o Cónsul de 1ª Clase, 4ª Categoría Exterior, de la Planta de Servicio Exterior del Ministerio de Relaciones Exteriores.
