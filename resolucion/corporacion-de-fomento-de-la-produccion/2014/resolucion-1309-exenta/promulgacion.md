@@ -1,0 +1,2 @@
+Anótese y publíquese en el Diario Oficial.- Eduardo Bitrán Colodro, Vicepresidente Ejecutivo; Pablo Lagos Pucci, Fiscal; María José Gatica López, Secretario General.
+Lo que transcribo a Ud. para su conocimiento.- María José Gatica López, Secretario General.
