@@ -1,0 +1,4 @@
+LEY NÚM. 20.770
+MODIFICA LA LEY DEL TRÁNSITO, EN LO QUE SE REFIERE AL DELITO DE MANEJO EN ESTADO DE EBRIEDAD, CAUSANDO LESIONES GRAVES, GRAVÍSIMAS O, CON RESULTADO DE MUERTE
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
