@@ -1,0 +1,1 @@
+Rectifícase el decreto supremo Nº 470, de 24 de marzo de 2014 , en el sentido de reemplazar en su parte resolutiva y en las dos oportunidades en que se menciona, la frase "24 de marzo de 2013", por la frase "1 de abril de 2014".
