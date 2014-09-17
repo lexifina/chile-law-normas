@@ -1,0 +1,1 @@
+Artículo cuarto.- La modificación de la garantía prevista en la letra a) del artículo 142 del Código del Trabajo no afectará a los Convenios de Provisión de Puestos de Trabajo que hayan sido depositados en la Inspección del Trabajo con anterioridad a la entrada en vigencia de las modificaciones que esta ley introduce en el Código del Trabajo.
