@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese en extracto en el Diario Oficial y a texto íntegro en el sitio de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.- MICHELLE BACHELET JERIA, Presidenta de la República.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Pablo Trejo Carmona, Subsecretario de Pesca y Acuicultura (S).
