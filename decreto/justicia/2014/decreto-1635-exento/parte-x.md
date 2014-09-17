@@ -1,0 +1,1 @@
+Exceptúase de la utilización del distintivo que señala el artículo 3º del citado decreto ley Nº 799, de 1974, del Ministerio del Interior, al vehículo del Servicio Nacional de Menores asignado a su Directora Nacional, marca Samsung, modelo SM7 3.5 AUT, año 2013, número de patente FLCC-93-K.
