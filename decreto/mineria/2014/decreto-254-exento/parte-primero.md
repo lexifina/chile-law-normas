@@ -1,0 +1,1 @@
+Artículo primero: Autorízase a Compañía Minera Chipana S.A., R.U.T: 76.149.798-7, para ejecutar labores mineras en covaderas de guano rojo, amparadas en la concesión minera de explotación "Paraíso Segunda 1 al 6", ubicadas en Punta Patache, Comuna y Provincia de Iquique, Primera Región de Tarapacá.
