@@ -1,0 +1,4 @@
+LEY NÚM. 20.779
+MODIFICA ART. 391, Nº2 DEL CÓDIGO PENAL, CON EL OBJETO DE AUMENTAR LA PENALIDAD AL DELITO DE HOMICIDIO SIMPLE
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley correspondiente a los boletines Nºs 8.216-07 y 8.609-07, refundidos, originados en mociones de los exdiputados señores Marcelo Díaz Díaz, Jorge Burgos Varela y Felipe Harboe Bascuñán, y diputado señor Cristián Monckeberg Bruner, la primera iniciativa; y del exdiputado señor Cristián Letelier Aguilar, las diputadas señoras Andrea Molina Oliva y Claudia Nogueira Fernández, las exdiputadas señoras María Angélica Cristi Marfil y Mónica Zalaquett Said, y los diputados señores Arturo Squella Ovalle, Jorge Ulloa Aguillón e Ignacio Urrutia Bonilla, la segunda de ellas
+Proyecto de ley:
