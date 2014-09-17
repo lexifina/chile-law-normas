@@ -1,0 +1,9 @@
+Modifícase la concesión de Servicio Público de Telefonía Móvil Digital 1900, otorgada a la empresa Claro Chile S.A., RUT Nº 96.799.250-K, con domicilio en Av. Del Cóndor Nº 820, comuna de Huechuraba, Región Metropolitana, en adelante la concesionaria, en el sentido que se indica en los numerandos siguientes:
+1. Autorízase a la concesionaria para modificar los plazos de inicio y término de obras e inicio de servicio, de diez (10) estaciones base autorizadas mediante decretos supremo y decretos exentos, todos del Ministerio de Transportes y Telecomunicaciones, según se indica continuación:
+.
+2. Los plazos máximos se indican a continuación.
+.
+Las ubicaciones y demás características técnicas, no consideradas en la presente solicitud de modificación, permanecerán inalterables, de conformidad a los decretos señalados precedentemente, todos del Ministerio de Transportes y Telecomunicaciones.
+3. La solicitud presentada por la concesionaria, conforme a las disposiciones técnico legales que rigen el servicio de telecomunicaciones concedido. La documentación respectiva quedará archivada en la Subsecretaría de Telecomunicaciones.
+4. Es obligación de la concesionaria el conocimiento y cumplimiento de las disposiciones legales, reglamentarias y técnicas que regulan las telecomunicaciones, en lo que le sean aplicables.
+5. La presente modificación lo es sin perjuicio de la aplicación que corresponde de la legislación urbanística vigente al momento de dictación del presente acto administrativo relativa a la autorización para la instalación de la infraestructura soporte de la antena y sistema radiante, producto de las modificaciones introducidas por la ley Nº 20.599 a la Ley General de Urbanismo y Construcciones, y ello precisamente por el hecho de no haberse dado inicio a las obras en el plazo establecido originalmente en el acto administrativo que autorizó la instalación de las estaciones cuyos plazos se modifican mediante este decreto.
