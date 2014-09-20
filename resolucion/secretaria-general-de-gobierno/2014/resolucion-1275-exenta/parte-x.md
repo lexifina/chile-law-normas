@@ -1,0 +1,2 @@
+1.- Desígnase como suplente del Subsecretario General de Gobierno ante el Consejo Nacional del Fondo de Fortalecimiento de las Organizaciones de Interés Público a don Dagoberto Alejandro Hernández Romero, cédula nacional de identidad número 14.308.813-8.
+2.- Por razones impostergables de buen servicio, la persona designada debe asumir sus funciones a contar de esta fecha, sin esperar la total tramitación de la presente resolución.
