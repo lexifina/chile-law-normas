@@ -1,0 +1,1 @@
+Artículo cuarto.- Durante el año 2014, mediante decreto fundado del Ministro de Energía, se podrá establecer el orden de subrogación legal del cargo de Secretario Ejecutivo de la Comisión Nacional de Energía en funcionarios contratados que se encuentren desempeñando funciones de carácter directivo.
