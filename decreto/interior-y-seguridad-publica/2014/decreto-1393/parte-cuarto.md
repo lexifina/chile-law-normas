@@ -1,0 +1,1 @@
+Artículo cuarto: El Consejo contará con una Secretaría Técnica, a cargo del Jefe del Departamento de Extranjería y Migración del Ministerio del Interior y Seguridad Pública, que actuará como apoyo técnico y administrativo. Asimismo, la Secretaría Técnica asesorará el debido seguimiento del cumplimiento de la Política Nacional Migratoria y de los acuerdos del Consejo.
