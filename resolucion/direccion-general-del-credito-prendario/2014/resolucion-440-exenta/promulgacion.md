@@ -1,0 +1,2 @@
+Anótese, comuníquese y archívese.- Luis Acevedo Quintanilla, Director General (TP).
+Lo que comunico a Ud., José Zuleta Bové, Jefe Departamento Administrativo.
