@@ -1,0 +1,1 @@
+Artículo primero: Créase una comisión asesora del Presidente de la República denominada "Consejo de Política Migratoria", en adelante el "Consejo", de carácter permanente, que tendrá como objetivo elaborar la Política Nacional Migratoria y coordinar las acciones, planes y programas de los distintos actores institucionales en materia migratoria.
