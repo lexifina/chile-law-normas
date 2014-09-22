@@ -1,0 +1,7 @@
+DISPONE DELEGACIÓN DE FIRMA QUE INDICA, EN EL JEFE DE LA OFICINA DE EXONERADOS POLÍTICOS, DE LA SUBSECRETARÍA DEL INTERIOR
+Núm. 1.402.- Santiago, 19 de julio de 2014.- Visto: Lo dispuesto en el artículo 32 Nº 6, de la Constitución Política de la República; el artículo 41, de la ley Nº 18.575; la ley Nº 19.234 ; el decreto supremo Nº 39 de 1999, del Ministerio del Trabajo y Previsión Social, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón y,
+Considerando:
+a) Que, la ley Nº 19.234, cuyo Reglamento fue aprobado por el decreto supremo Nº 39, de 1999, del Ministerio del Trabajo y Previsión Social, estableció beneficios previsionales por gracia para personas exoneradas políticas entre el 11 de septiembre de 1973 y 10 de marzo de 1990, encomendando la calificación como tal y el otorgamiento de las franquicias que pudieran corresponderles, al Presidente de la República mediante la dictación del correspondiente acto administrativo por intermedio del Ministerio del Interior y Seguridad Pública;
+b) Que, a fin de hacer más ágil y expedito el otorgamiento de los beneficios previstos en la ley Nº 19.234, se hace necesario que, sin perjuicio de las delegaciones de firma previstas en el decreto supremo Nº 725, de 1995, del entonces Ministerio del Interior, se habilite, en los mismos términos, al Jefe de la Oficina de Exonerados Políticos.
+c) Que, en consecuencia, vengo en dictar el siguiente,
+Decreto :
