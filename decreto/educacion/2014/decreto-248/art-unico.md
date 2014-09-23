@@ -1,0 +1,1 @@
+Artículo único: Suprímase la frase final del artículo 1º , inciso segundo, del decreto supremo Nº 44, de 2011, del Ministerio de Educación , que determina Forma de Ejecución del Plan de Formación de Directores.
