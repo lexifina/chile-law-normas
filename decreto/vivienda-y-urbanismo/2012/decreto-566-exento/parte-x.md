@@ -1,2 +1,0 @@
-1.- Derógase el decreto exento (V. y U.) Nº 1.143, de 2011 .
-2.- Establécese que durante la ausencia o impedimento de la Directora Serviu Región del Valparaíso grado 3 EUR., dicho cargo será subrogado en primer lugar por don José Roberto Herrera Toro, RUN 12.847.125-1, Jefe Departamento Jurídico grado 5 EUR., y en segundo lugar por don Matías Eyzaguirre Croxatto, RUN 13.455.851-2, Jefe Departamento/Delegado Provincial San Antonio, grado 5 EUR., todos de la Planta Nacional de Cargos del Ministerio de Vivienda y Urbanismo, de dotación de dicho Serviu.
