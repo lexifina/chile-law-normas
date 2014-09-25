@@ -1,0 +1,1 @@
+Primero: Exímase del Pago del "Derecho de Duplicado" a los usuarios que así lo soliciten expresamente y en casos debidamente justificados y excepcionales, en que el extravío de la póliza ha ocurrido por un hecho no imputable a ellos, tales como robo, hurto, incendio u otros de esa índole;
