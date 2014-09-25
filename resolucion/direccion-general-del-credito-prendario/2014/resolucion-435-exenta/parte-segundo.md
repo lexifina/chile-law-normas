@@ -1,0 +1,1 @@
+Segundo: Establécese como forma de acreditar la situación excepcional, no imputable al usuario, cualquier medio de prueba, admisible en derecho, el cual deberá apreciarse en conciencia por el Administrador de acuerdo a lo establecido en el artículo 35 de la ley 19.880 sobre Procedimiento Administrativo;
