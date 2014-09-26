@@ -1,0 +1,1 @@
+Artículo único: Exímase de la obligación de uso de disco fiscal al vehículo alternativo de la Subsecretaría de Economía y Empresas de Menor Tamaño, Hyundai, modelo Sonata color Plateado, placa patente única GD PY 41.
