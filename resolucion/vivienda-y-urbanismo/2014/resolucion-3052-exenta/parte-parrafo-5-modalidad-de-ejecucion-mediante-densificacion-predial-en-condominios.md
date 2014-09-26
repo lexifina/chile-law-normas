@@ -1,5 +1,5 @@
 Párrafo 5º: Modalidad de ejecución mediante Densificación Predial en Condominios.
-21. La presente modalidad corresponderá a proyectos de reposición de la vivienda del damnificado, en el sitio acreditado de acuerdo a la letra d) del Resuelvo 2., y de hasta dos viviendas adicionales en el mismo terreno, conformando una copropiedad de acuerdo a la ley Nº 19.537, sobre copropiedad inmobiliaria, mediante el programa regulado por el DS Nº 49 (V. y U.), de 2011.
+21. La presente modalidad corresponderá a proyectos de construcción de la vivienda del damnificado, en el sitio acreditado de acuerdo a la letra d) del Resuelvo 2., y de hasta dos viviendas adicionales en el mismo terreno, conformando una copropiedad de acuerdo a la ley Nº 19.537, sobre copropiedad inmobiliaria, mediante el programa regulado por el DS Nº 49 (V. y U.), de 2011.
 22. En esta alternativa, el valor de las viviendas a construir corresponderá al monto de los subsidios obtenidos por cada una de las familias más los aportes adicionales, si los hubiere. No se considerará crédito hipotecario para el financiamiento de las viviendas.
 23. El monto de subsidio a que podrá optar el damnificado para financiar la construcción de la vivienda será de hasta 600 Unidades de Fomento.
 Adicionalmente, cada damnificado podrá optar a los siguientes subsidios en los casos que corresponda:
