@@ -1,5 +1,5 @@
 Párrafo 4º: Modalidad de ejecución mediante Construcción en Sitio Propio con pago por avance de obras.
-15. La presente modalidad corresponderá a proyectos de reposición de la vivienda del damnificado, en el sitio acreditado de acuerdo a la letra d) del Resuelvo 2., mediante el programa regulado por el DS Nº 49 (V. y U.), de 2011.
+15. La presente modalidad corresponderá a proyectos de construcción de la vivienda del damnificado, en el sitio acreditado de acuerdo a la letra d) del Resuelvo 2., mediante el programa regulado por el DS Nº 49 (V. y U.), de 2011.
 16. En esta alternativa, el valor de la vivienda a construir corresponderá al valor de los subsidios obtenidos más el valor de aportes adicionales en caso que corresponda. No se considerará la opción a crédito hipotecario.
 17. El monto de subsidio a que podrá optar el damnificado para financiar la construcción de la vivienda será de hasta 600 Unidades de Fomento.
 Adicionalmente, el damnificado podrá optar a los siguientes subsidios en los casos que corresponda:
