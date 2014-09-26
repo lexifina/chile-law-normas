@@ -1,0 +1,1 @@
+Desígnase a contar de esta fecha, a doña Verónica Pilar Monroy Herrera, cédula de identidad número 6.061.182-3, como integrante del Consejo Nacional del Fondo de Fortalecimiento de Organizaciones de Interés Público, de acuerdo a lo establecido en la letra d) del artículo 22 de la ley Nº 20.500.
