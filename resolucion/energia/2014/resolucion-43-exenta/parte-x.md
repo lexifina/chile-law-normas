@@ -1,0 +1,2 @@
+I. Téngase por acreditada la personería del señor José Ramón Palma M. para actuar en representación de Cooperativa Eléctrica Curicó Limitada, por cumplirse los requisitos establecidos en el artículo 22 de la ley Nº 19.880 .
+II. Téngase por ratificada la presentación efectuada por el señor José Ramón Palma M. en representación de Cooperativa Eléctrica Curicó Limitada, ingresada al Ministerio de Energía con fecha 19 de mayo de 2014.
