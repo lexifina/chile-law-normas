@@ -1,0 +1,3 @@
+1º Modifícase la resolución Nº 22, de fecha 27 de enero de 1984, del Ministerio de Salud, en el numerando 1 letra c) de su parte resolutiva, en orden a derogar del apartado, la clasificación de "Posta Rural de Salud" al establecimiento de atención primaria denominado "Pueblo Seco", determinándose por el presente acto, su clasificación como "Consultorio General Rural de Pueblo Seco".
+2º Déjase constancia, que el referido establecimiento de atención primaria de salud, se encuentra bajo administración municipal.
+3º La presente resolución entrará en vigencia a contar de la fecha de su total tramitación.
