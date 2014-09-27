@@ -1,0 +1,2 @@
+1. Oficialízase el nombramiento de don Juan Conrado González Fritz, como representante titular de la Corporación Nacional Forestal, designa al nuevo representante de dicha institución ante el Comité de Clasificación de Especies, y de Claudio Cunazza Paliuri, como representante suplente del mismo servicio ante el señalado comité.
+2. Publíquese la presente resolución en el Diario Oficial y en la Página Electrónica del Ministerio del Medio Ambiente. Comuníquese a la Corporación Nacional Forestal.
