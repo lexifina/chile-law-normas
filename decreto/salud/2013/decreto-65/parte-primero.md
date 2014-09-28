@@ -1,0 +1,5 @@
+Artículo primero: Modifíquese el decreto supremo Nº 3, de 2010, del Ministerio de Salud , mediante el cual se aprobó el Reglamento del Sistema Nacional de Control de Productos Farmacéuticos de Uso Humano, publicado en el Diario Oficial de fecha 25 de junio de 2011, en la siguiente forma:
+1) Agréguese un inciso segundo al numeral 6º del artículo 5º , del siguiente tenor:
+"Atendida la naturaleza y empleo de los productos farmacéuticos destinados a su uso en investigaciones científicas en seres humanos, se dictarán normas específicas en relación a su manufactura, las que serán aprobadas como normas técnicas, por decreto supremo del Ministerio de Salud, a propuesta del Instituto".
+2) Agréguese al artículo 23º , la siguiente frase final:
+"Asimismo, las solicitudes deberán acompañar un certificado oficial emitido por la autoridad competente del país donde se sitúe el establecimiento productor, emitido en los términos señalados en el numeral 10.a.4 del artículo 29 del presente reglamento, en lo que corresponda.".
