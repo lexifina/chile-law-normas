@@ -1,0 +1,1 @@
+2. Modificase la resolución exenta Nº 8.024 (V. y U.), de fecha 7 de noviembre de 2013 , en el sentido de reemplazar en el resuelvo 22, la locución "14 meses a contar de la fecha de la presente resolución" por la locución "14 meses a contar de la fecha de la resolución de selección respectiva."
