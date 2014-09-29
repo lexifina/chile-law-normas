@@ -1,0 +1,1 @@
+1. Modifícase la resolución exenta Nº 6.181 (V. y U.), de fecha 22 de agosto de 2013 , en el sentido de reemplazar en el resuelvo 21, la locución "14 meses a contar de la fecha de la presente resolución" por la locución "14 meses a contar de la fecha de la resolución de selección respectiva."
