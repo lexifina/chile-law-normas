@@ -1,0 +1,2 @@
+Segundo: En el desembarque cuando la materia prima haya perdido su estado natural por motivos de conservación, para la certificación de la información de desembarque y contar con un cálculo aproximado de la materia prima capturada y debidamente informada por el armador, el certificador deberá utilizar en el cálculo el factor de rendimiento por especie y tipo de producto que se señala en la siguiente tabla:
+.
