@@ -1,1 +1,0 @@
-Por resolución exenta Nº 391, de 8 de febrero de 2013, de esta Subsecretaría, autorízase a PESQUERA BLUMAR S.A., para ampliar actividades pesqueras extractivas con la nave "Leopardo", en el área marítima correspondiente a la VIII Región, por fuera del área de reserva artesanal, con arrastre de media agua, donde podrá capturar el siguiente recurso hidrobiológico: Vinciguerria.
