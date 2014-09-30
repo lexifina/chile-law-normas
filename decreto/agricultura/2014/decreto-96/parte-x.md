@@ -1,0 +1,1 @@
+Déjase sin efecto el decreto Nº44, de 2013, del Ministerio de Agricultura , que modifica el Reglamento Especial de Calificaciones para el Personal del Instituto de Desarrollo Agropecuario contenido en el decreto Nº326, de 1998 , de igual Ministerio.
