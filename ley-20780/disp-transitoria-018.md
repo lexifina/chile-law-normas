@@ -1,0 +1,1 @@
+Artículo decimoctavo.- No obstante lo dispuesto en el inciso primero del artículo 17, las modificaciones introducidas por sus números 3) y 12) entrarán en vigencia a contar del primer día del mes siguiente al de su publicación.
