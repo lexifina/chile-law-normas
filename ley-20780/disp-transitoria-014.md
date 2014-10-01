@@ -1,0 +1,1 @@
+Artículo decimocuarto.- El impuesto establecido en el artículo 8° se aplicará a contar del año 2017, considerando las emisiones generadas durante dicho año y deberá ser pagado por primera vez el año 2018.
