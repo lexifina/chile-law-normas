@@ -1,0 +1,1 @@
+Artículo décimo primero: Reparaciones. Las reparaciones que se efectúen a un sistema de pesaje habilitado, que pueda afectar sus parámetros metrológicos o el software, deberá ser autorizada previamente por el Director Regional de Pesca y Acuicultura respectivo.
