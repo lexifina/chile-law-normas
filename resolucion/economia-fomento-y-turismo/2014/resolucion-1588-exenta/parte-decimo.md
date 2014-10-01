@@ -1,0 +1,3 @@
+Artículo décimo: Control del funcionamiento de los sistemas de pesaje. El servicio, en el ejercicio de su rol fiscalizador y conforme lo establecido en el artículo 64 F de la Ley General de Pesca y Acuicultura, efectuará el control de los sistemas de pesaje electrónicos habilitados mediante la verificación de su funcionamiento y constatación de sus parámetros metrológicos, así como de los antecedentes y datos entregados para su inscripción.
+La verificación podrá considerar aspectos mecánicos, electrónicos e informáticos.
+Dentro del proceso de verificación, Sernapesca podrá solicitar informes técnicos específicos a las entidades referidas en la letra c) del artículo cuarto.
