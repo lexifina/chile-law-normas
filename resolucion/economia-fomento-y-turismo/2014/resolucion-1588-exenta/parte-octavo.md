@@ -1,0 +1,1 @@
+Artículo octavo: Actualización de la información para el registro. El peticionario tiene la obligación de informar por escrito al servicio cualquier cambio en los antecedentes y datos considerados en la inscripción del sistema de pesaje electrónico. Esta información debe ser entregada en un plazo no superior a 5 días hábiles después de haberse efectuado la modificación.
