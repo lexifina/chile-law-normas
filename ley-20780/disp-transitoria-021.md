@@ -1,0 +1,1 @@
+Artículo vigesimoprimero.- Las disposiciones contenidas en la presente ley que no tengan una regla especial de vigencia, conforme a los artículos precedentes, entrarán en vigencia a contar del primer día del mes siguiente al de su publicación.
