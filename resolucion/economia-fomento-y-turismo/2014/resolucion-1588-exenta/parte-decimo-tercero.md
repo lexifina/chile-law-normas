@@ -1,0 +1,3 @@
+Artículo décimo tercero: De la caducidad de la inscripción. La inscripción de un sistema de pesaje electrónico será caducada en el registro cuando se constate por el servicio que sus parámetros metrológicos han sido adulterados.
+Decretada la caducidad, ésta surtirá efectos una vez que sea notificada a su titular, en conformidad a lo dispuesto en los artículos 45 y 46 de la ley Nº 19.880.
+El sistema de pesaje electrónico, cuya inscripción ha sido caducada, no podrá volver a ser inscrito en el Registro de Sistemas de Pesaje Electrónicos Habilitados, sino transcurridos dos años desde la fecha del acto administrativo que declara la caducidad.

@@ -1,0 +1,2 @@
+Artículo segundo: Objeto del Registro. La inscripción en el registro tiene por objeto habilitar los Sistemas de Pesaje Electrónicos con que se medirán los volúmenes desembarcados, a fin que puedan ser utilizados en el proceso de certificación de la información de desembarque, regulado en el artículo 64 E de la Ley General de Pesca y Acuicultura.
+Sólo podrán utilizarse, en la certificación a que se ha hecho referencia, los sistemas de pesajes electrónicos habilitados en conformidad a la presente resolución.
