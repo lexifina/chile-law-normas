@@ -1,0 +1,1 @@
+Por resolución exenta Nº 190 de 26 de agosto de 2014, Superintendencia de Casinos de Juego autorizó a sociedad operadora Operaciones El Escorial S.A. la ampliación de sus servicios anexos de sala de espectáculos, bar y cafetería.
