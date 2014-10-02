@@ -1,0 +1,4 @@
+1º Rechácense las impugnaciones presentadas por los Señores Daniel Carrasco Escobar, RUT 12.864.291-9, Oliver Carrasco Valencia, RUT 12.493.809-0, Maycoll Ojeda Miranda, RUT 16.239.922-5 y Juan Valenzuela Sepúlveda, RUT 10.503.429-6, en virtud de que los antecedentes tenidos a la vista no desvirtúan la existencia del vicio que afecta la validez del proceso concursal en el cual participaron.
+2º Invalídese la resolución exenta Nº 2.550 de 12 de noviembre de 2013 de la Subsecretaría de Prevención del Delito, publicada en el Diario Oficial el 15 de noviembre del mismo año, que aprueba bases y llama a concurso para proveer cargos de directivos y profesionales para la Subsecretaría de Prevención del Delito.
+3º Déjese sin efecto todo lo obrado en el citado proceso concursal.
+4º Notifíquese esta resolución a los interesados y publíquese en el Diario Oficial y la página web del Servicio.
