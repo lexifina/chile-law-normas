@@ -1,0 +1,1 @@
+Por resolución exenta Nº 196, de 29 de agosto de 2014, Superintendencia de Casinos de Juego autorizó a sociedad operadora Rantrur S.A. la ampliación de su servicio anexo de sala de espectáculos o eventos.
