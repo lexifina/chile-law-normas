@@ -1,0 +1,1 @@
+Artículo 19 A.- Para los proyectos que se emplacen en las áreas de riesgo de inundación y de remoción en masa definidas en el Plano MH-02, será exigible las condiciones señaladas en el artículo 2.1.17 de la Ordenanza General de Urbanismo y Construcciones. Cumplida dichas condiciones, las normas urbanísticas serán las establecidas para las zonas respectivas.
