@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE LOS LAGOS PARA LA EJECUCIÓN DEL PROYECTO "MEJORAMIENTO AVDA. JUAN MACKENNA, COMUNA DE OSORNO", REGIÓN DE LOS LAGOS
+Santiago, 26 de septiembre de 2014.- Hoy se decretó lo que sigue:
+Núm. 113 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Ord. Nº 1174, de 31 de julio de 2014, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Los Lagos; que adjunta el Informe Programa de Expropiaciones Serviu 2014, de 29 de julio de 2014, del Jefe Departamento de Desarrollo Urbano e Infraestructura de esa Seremi Minvu X Región, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto; y el oficio Ord. Nº 2601, de 04 de agosto de 2014, del Director Serviu (S) X Región,
+Decreto:
