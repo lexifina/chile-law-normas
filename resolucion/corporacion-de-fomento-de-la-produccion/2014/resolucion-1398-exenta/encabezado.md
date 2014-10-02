@@ -1,0 +1,9 @@
+EJECUTA ACUERDO QUE INDICA Y APRUEBA REGLAMENTO DEL PROGRAMA DE APOYO A LA REACTIVACIÓN - PAR
+Santiago, 24 de septiembre de 2014.- Hoy se resolvió lo que sigue:
+Núm.- 1.398 exenta.- Visto:
+1. El Acuerdo de Consejo Nº 2.770, de 2013, que modifica el Acuerdo de Consejo Nº 2.681, de 2011, puesto en ejecución por la resolución (A) Nº 28, de 2013, del Vicepresidente Ejecutivo de CORFO, que faculta al Comité de Asignación de Fondos-CAF para aprobar la creación de los instrumentos de financiamiento, programas, concursos; establecer sus objetivos generales, montos y porcentajes máximos de cofinanciamiento, plazos máximos de ejecución, definición de potenciales beneficiarios y criterios de evaluación, así como la modificación de alguno de estos elementos, previa propuesta del Gerente respectivo, a quien le corresponderá dictar el acto administrativo aprobatorio del texto definitivo del correspondiente Reglamento o Bases.
+2. El Acuerdo de Consejo Nº 2.769, de 2013, que modifica el Acuerdo de Consejo Nº 2.682, de 2011, que regula el Sistema de Fomento a la Calidad y a la Productividad, puesto en ejecución por resolución (A) Nº 30, de 2013, de CORFO, que aprueba el texto refundido que regulará el mencionado Sistema.
+3. El Acuerdo adoptado en Sesión Nº 10/2014, de 1 de septiembre de 2014, de Comité de Asignación de Fondos - CAF, en el que se acordó aprobar la creación del instrumento "Programa de Apoyo a la Reactivación - PAR".
+4. Que, las asignaciones para estos proyectos son inferiores a 5.000 Unidades Tributarias Mensuales.
+5. Las facultades que me otorga el Acuerdo citado en el Visto Nº 1, el Reglamento General de la Corporación, aprobado por decreto Nº 360, de 1945, del Ministerio de Economía, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de toma de razón.
+Resuelvo:
