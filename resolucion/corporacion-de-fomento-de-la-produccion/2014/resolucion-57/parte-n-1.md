@@ -1,0 +1,1 @@
+1º Ejecútase el Acuerdo de Consejo Nº 2.830, de 2014, que "Modifica Acuerdo de Consejo Nº 2.042, de 1999, modificado por Acuerdos de Consejo Nº 2.450, de 2007, Nº 2.617, de 2010 y Nº 2.784, de 2013; e incorpora facultad que indica para los "Comités de Créditos" de la Corporación".
