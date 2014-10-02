@@ -1,0 +1,1 @@
+Artículo 19 B.- En las zonas del presente plan en que se permite la actividad de industria se prohíbe la aplicación del inciso tercero del artículo 2.1.21 y del inciso tercero del artículo 2.1.28 de la Ordenanza General de Urbanismo y Construcciones.
