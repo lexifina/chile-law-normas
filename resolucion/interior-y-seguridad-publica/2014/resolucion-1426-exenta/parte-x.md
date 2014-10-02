@@ -1,0 +1,4 @@
+1º Rechácense las impugnaciones presentadas por el Señor Francisco Jarpa Rojas, RUT 12.444.506-K y la Señora Viviana Navarro Gutiérrez, RUT 13.383.564-4, en virtud de que los antecedentes tenidos a la vista no desvirtúan la existencia del vicio que afecta la validez del proceso concursal en el cual participaron.
+2º Invalídese la resolución exenta Nº 2.530 del 11 de noviembre de 2013, de la Subsecretaría de Prevención del Delito, publicada en el Diario Oficial el 15 de noviembre del mismo año, que aprueba bases y llama a concurso para proveer cargos de la planta de técnicos, administrativos y auxiliares de la Subsecretaría de Prevención del Delito.
+3º Déjese sin efecto todo lo obrado en el citado proceso concursal.
+4º Notifíquese esta resolución a los interesados y publíquese en el Diario Oficial y la página web del Servicio.
