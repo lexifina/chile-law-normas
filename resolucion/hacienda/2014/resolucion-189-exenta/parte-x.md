@@ -1,0 +1,1 @@
+Por resolución exenta Nº 189, de 26 de agosto de 2014, Superintendencia de Casinos de Juego autorizó a sociedad operadora Casino de Juegos Coyhaique S.A. la ampliación de su servicio anexo de sala de espectáculos.
