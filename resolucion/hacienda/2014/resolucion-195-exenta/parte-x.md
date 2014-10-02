@@ -1,0 +1,1 @@
+Por resolución exenta Nº 195, de 29 de agosto de 2014, Superintendencia de Casinos de Juego autorizó a sociedad operadora Casino de Juegos Punta Arenas S.A. la ampliación de su servicio anexo de sala de espectáculos o eventos.
