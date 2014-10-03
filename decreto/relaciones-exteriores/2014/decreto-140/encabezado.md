@@ -1,0 +1,7 @@
+PROMULGA EL ACUERDO Y SU ANEXO QUE MODIFICA EL ANEXO 2 DEL MEMORÁNDUM DE ENTENDIMIENTO SOBRE EL RECONOCIMIENTO DEL ESQUEMA AUSTRALIANO DE TIPIFICACIÓN DE CARNE DE VACUNO
+Núm. 140.- Santiago, 13 de mayo de 2014.- Vistos: Los artículos 32, Nº 15, y 54, Nº 1), inciso cuarto, de la Constitución Política de la República.
+Considerando:
+Que con fechas 13 de diciembre de 2013 y 4 de marzo de 2014, se adoptó por cambio de Notas entre el Gobierno de la República de Chile y el Gobierno de Australia, el Acuerdo y su Anexo que Modifica el Anexo 2 del Memorándum de Entendimiento, suscrito entre las mismas partes, sobre el Reconocimiento del Esquema Australiano de Tipificación de Carne de Vacuno.
+Que dicho Acuerdo y su Anexo fueron adoptados en el marco del Tratado de Libre Comercio entre el Gobierno de la República de Chile y de Australia sus Anexos y Cartas Complementarias, suscrito el 30 de julio de 2008, y publicado en el Diario Oficial de 6 de marzo de 2009; y del Memorándum de Entendimiento entre la República de Chile y Australia sobre el Reconocimiento del Esquema Australiano de Tipificación de Carne de Vacuno , suscrito el 15 de abril de 2010, y publicado en el Diario Oficial de 6 de julio de 2010.
+Que se dio cumplimiento a lo dispuesto en el segundo párrafo de las Notas que constituyen el referido Acuerdo y, en consecuencia, éste entró en vigor internacional el 4 de marzo de 2014.
+Decreto:
