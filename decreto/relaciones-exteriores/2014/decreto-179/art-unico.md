@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo Integral de Asociación entre la República de Chile y la República de El Salvador, suscrito en San Salvador, el 4 de junio de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
