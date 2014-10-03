@@ -534,27 +534,28 @@ corresponda.
 O Conservar un ejemplar del
 documento corregido y
 archivarlo con la SMDA.
-O Tratándose de correcciones en el
-Rut del consignatario, la Aduana
-deberá enviar a la oficina del
-Servicio de Impuestos Internos
-respectiva, una copia de la
-Declaración de Ingreso y de la
-SMDA para los fines pertinentes,
-y adicionalmente, copia de ambos
-documentos a la Tesorería General
-de la República, Sección
-Recaudación, Teatinos 20, piso
-8, Santiago.
+O Tratándose de correcciones
+en el RUT del consignatario,
+la Aduana deberá enviar a
+la oficina del Servicio de
+Impuestos Internos respectiva,
+una copia de la Declaración
+de Ingreso y de la SMDA para
+los fines pertinentes, y,
+adicionalmente, copia de
+ambos documentos al Servicio
+de Tesorería de su respectiva
+jurisdicción.
 O Al momento de la notificación,
 entregar al Despachador los
 ejemplares correspondientes del
 documento corregido y de la
 SMDA aceptada.
-Posteriormente, el interesado deberá concurrir
-personalmente a la oficina de la Tesorería de su
-jurisdicción, presentando copia de la DIN y de la
-SMDA para efectuar el desabono y abono respectivo.
+El interesado podrá concurrir
+personalmente a la oficina de la
+Tesorería de su jurisdicción, presentando
+copia de la DIN y de la SMDA para efectuar
+el desabono y abono respectivo.
 2.1.2 Errores que implican modificación en el total
 Pagado
 Sumas pagadas en exceso:
