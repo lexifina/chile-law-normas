@@ -1,0 +1,1 @@
+Por resolución exenta Nº 2.493, de 26 de septiembre de 2014, de esta Subsecretaría, recházanse solicitudes números 210103213 y 208106062, señaladas en la resolución extractada, y publicada en la página web www.subpesca.cl, en virtud del artículo 78 de la Ley General de Pesca y Acuicultura y artículo 14 bis del DS Nº 290 de 1993, de este Ministerio.
