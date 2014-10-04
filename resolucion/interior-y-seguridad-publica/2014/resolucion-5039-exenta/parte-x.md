@@ -1,0 +1,6 @@
+I. Modifíquese el numeral 4 de la parte considerativa y el numeral 1 de la parte resolutiva de la resolución exenta Nº 4.919 de fecha 9 de septiembre de 2014 , dictada por la Gobernación de la provincia de Copiapó, en el siguiente sentido: que donde dice 91321959.52 m E, 7010494.06 m S y 191322101.57 m E 7010381.85 m S. debe decir: Este 321727 Norte 7010749.
+II. Se deja expresa constancia que la presente resolución es parte integrante de la que se rectifica, la que se mantiene inalterable y vigente en todo lo demás no modificado por esta resolución.
+II. Notifíquese, la presente resolución modificatoria en conformidad a lo establecido en el artículo 48 letra b la ley 19.880.
+III. Notifíquese, a la Secretaría Regional Ministerial de Bienes Nacionales Región Atacama, para que preste la colaboración y facilite los medios materiales adecuados y necesarios para proceder al desalojo decretado.
+IV. Notifíquese, a la Ilustre Municipalidad de Caldera, para que preste la colaboración y facilite los medios materiales adecuados y necesarios para proceder al desalojo decretado.
+V. Ofíciese, a este respecto a Carabineros de Chile, Prefectura de Copiapó y Sub-Comisaría de Caldera, para que proceda a cumplir forzadamente, en su caso, con el desalojo requerido, si hubiere lugar.
