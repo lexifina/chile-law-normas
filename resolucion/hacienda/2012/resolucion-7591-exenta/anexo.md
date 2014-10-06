@@ -95,18 +95,31 @@ estimado originalmente informado, para
 determinar los B/L presentados fuera de
 plazo se considerará la fecha y hora
 de arribo efectivo de la nave.
-4.3 Los plazos establecidos anteriormente no regirán
-tratándose de la situación señalada en el segundo
-párrafo del numeral 3.2 anterior, así como
-tampoco en el caso de cargas embarcadas en
-puertos peruanos con destino a Arica, en
-particular desde Ilo, en cuyo caso los mensajes
-de los conocimientos de embarque deberán ser
-transmitidos, a más tardar, dentro de las 24
-horas corridas siguientes a la recepción efectiva
-de la nave al puerto. En estos casos se deberá
-incorporar en el mensaje del conocimiento de
-embarque el código de observación 01.
+4.3 Los plazos establecidos anteriormente
+no regirán, tratándose de la situación
+señalada en el segundo párrafo del
+numeral 3.2 anterior, en cuyo caso los
+mensajes de los conocimientos de
+embarque deberán ser transmitidos a
+más tardar, dentro de las 24 horas
+corridas siguientes a la recepción
+efectiva de la nave al puerto. Tampoco
+regirán tratándose de cargas embarcadas
+en los puertos peruanos de Callao, Ilo
+y Matarani cuando su puerto de
+desembarque sea Arica, Iquique o
+Antofagasta, o los puertos que dependen
+de dichas Aduanas, evento en el cual
+los mensajes deberán ser transmitidos
+a lo menos, con 24 horas de anticipación
+al arribo estimado de la nave,
+tratándose de cargas embarcadas en
+Callao, o con 10 horas de anticipación,
+para cargas embarcadas en Ilo o
+Matarani. En todos estos casos, se
+deberá incorporar en el mensaje del
+conocimiento de embarque el código
+de observación 01.
 4.4 En los casos de carga consolidada en
 contenedores para uno o más consignatarios
 o de bultos sueltos, por los que se
@@ -375,17 +388,24 @@ antecedentes para evaluar la
 petición. Las Aduanas deberán dar
 respuesta a estas solicitudes a más
 tardar, dentro de los dos días hábiles
-siguientes a la fecha de su presentación
-9.5 Las aclaraciones que se soliciten
-respecto de los campos Consignatario,
-Embarcador, Cantidad de Bultos, Tipo
-de bultos y peso (en todos sus niveles);
-Cantidad y Descripción de las mercancías
+siguientes a la fecha de su presentación.
+Las aclaraciones que se soliciten respecto
+de los campos Consignatario, Embarcador,
+Cantidad de Bultos, Tipo de bultos y
+peso (en todos sus niveles); Cantidad
+y Descripción de las mercancías
 (en todos sus niveles); Fecha de zarpe,
-Transbordo; Sellos, Marcas de los Bultos
-y Emisor del Conocimiento de Embarque,
-quedarán a la espera de la autorización
-por parte de un funcionario de Aduanas.
+Transbordo; Sellos, Marcas de los
+Bultos y Emisor del Conocimiento de
+Embarque, quedarán a la espera de la
+autorización por parte de un
+funcionario de Aduanas.
+9.5 La solicitud de aclaración de un mensaje de
+conocimiento de embarque se deberá presentar a
+la Aduana respectiva dentro de los siete días
+corridos siguientes a la fecha de zarpe de la
+nave. Con posterioridad, estas aclaraciones
+estarán sujetas a sanción.
 9.6 Estando conformado el manifiesto, el campo
 "almacenista" sólo se podrá aclarar cuando la
 carga se haya entregado a un almacenista
@@ -431,27 +451,27 @@ haya cometido un error al indicar el dato
 "Identificación del emisor del documento" y, por
 tanto, se deba reemplazar el mensaje de acuerdo
 a lo señalado en el numeral 9.2 anterior.
-10.3 La anulación de un mensaje de conocimiento de
-embarque, estando conformado el manifiesto,
-deberá contar previamente con una aprobación de
-la Aduana de presentación del manifiesto, y sólo
-cuando ésta la haya autorizado se podrá realizar
-la transmisión electrónica de la misma. La Aduana
-otorgará un número y fecha de aceptación de la
-anulación, los que deberán ser señalados en el
-mensaje de la anulación electrónica que se envíe,
-en el recuadro Observaciones del B/L asociado
-al código 09.
+10.3 La anulación de un mensaje de conocimiento
+de embarque estando conformado el
+manifiesto, deberá ser solicitada por vía
+electrónica mediante un Mensaje de
+Anulación. Estos mensajes de anulación
+quedarán a la espera de una aprobación o
+rechazo por parte de la Aduana de
+tramitación del Manifiesto, la que podrá
+pedir mayores antecedentes para evaluar
+la petición, debiendo dar respuesta a estas
+solicitudes dentro de los dos días hábiles
+siguientes a la fecha de su presentación,
+o de la presentación de los antecedentes
+que hubieren sido requeridos, según
+corresponda.
 10.4 La solicitud de anulación de un mensaje de
 conocimiento de embarque se deberá presentar a
 la Aduana respectiva dentro de los siete días
 corridos siguientes a la fecha de zarpe de la
 nave. Con posterioridad, estas anulaciones
-estarán sujetas a sanción. Por su parte, el
-mensaje de anulación del conocimiento de
-embarque se deberá transmitir a más tardar el
-día hábil siguiente a la aceptación de dicha
-anulación.
+estarán sujetas a sanción.
 10.5 La anulación del mensaje de un conocimiento de
 embarque será informada en forma automática por
 el sistema a su emisor y actualizará de la misma
