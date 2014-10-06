@@ -1,0 +1,8 @@
+AUTORIZA A LLAMAR A CONCURSO EN CONDICIONES ESPECIALES PARA EL OTORGAMIENTO DE SUBSIDIOS HABITACIONALES DEL FONDO SOLIDARIO DE ELECCIÓN DE VIVIENDA, REGULADO POR EL DECRETO Nº 49, DE 2011, EN LA ALTERNATIVA DE POSTULACIÓN COLECTIVA CON PROYECTO EN LA REGIÓN DE ANTOFAGASTA
+Santiago, 30 de septiembre de 2014.- Hoy se resolvió lo que sigue:
+Núm. 6.065 exenta.- Visto:
+a) El DS. Nº 49, (V. y U.), de 2011 , que reglamenta el Programa Fondo Solidario de Elección de Vivienda, en especial lo dispuesto en el Artículo 17, inciso cuarto, relativo a la realización de llamados a concurso en condiciones especiales;
+b) La resolución exenta Nº 9.321 (V. y U.), de fecha 18 de diciembre de 2013, que autoriza efectuar llamados a postulación y/o comprometer recursos durante el año 2014 en el otorgamiento de subsidios habitacionales y señala el monto de los recursos destinados, entre otros, a la atención a través del programa regulado por el DS Nº 49 (V. y U.), de 2011;
+c) El Oficio Nº 2.778, de fecha 4 de septiembre de 2014, del Director (S) del Serviu de la Región de Antofagasta, en el que solicita se efectúe un llamado en condiciones especiales del Programa Fondo Solidario de Elección de Vivienda, para grupos con proyecto de la Región de Antofagasta;
+Considerando: Que existen familias de distintas comunas de la Región de Antofagasta con grupos organizados asociados a proyectos, que a la fecha no han podido ser beneficiados, siendo necesario dar una nueva oportunidad para que puedan obtener un subsidio habitacional, y dar una respuesta a la situación de urgente necesidad habitacional en que se encuentran, dicto la siguiente
+Resolución:
