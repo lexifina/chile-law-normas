@@ -1,0 +1,9 @@
+ESTABLECE ZONA DE CONTROL SANITARIO DE ARTERITIS VIRAL EQUINA EN POBLACIÓN DE ÉQUIDOS
+Núm. 4.138 exenta.- Santiago, 5 de junio de 2014.- Vistos: Lo dispuesto en la ley Nº 18.755, Orgánica del Servido Agrícola y Ganadero; en el DFL R.R.A. Nº 16 de 1963, del Ministerio de Hacienda, sobre Sanidad y Protección Animal; el decreto Nº 318, de 1925, que establece el Reglamento para la aplicación de la Ley de Policía Sanitaria Animal; el decreto Nº 244 de 2007, del Ministerio de Agricultura , que declara la Arteritis Viral Equina enfermedad de denuncia obligatoria; la resolución Nº 1.546 de 2014, del Servicio Agrícola y Ganadero, que Actualiza Programa Oficial de Trazabilidad Animal, ambas del Servicio Agrícola y Ganadero; y lo establecido en el Código Sanitario para los Animales Terrestres de la Organización Mundial de Sanidad Animal (OIE), de la cual Chile es Estado Miembro mediante adhesión del 28 de marzo de 1962.
+Considerando:
+1. Que, el Servicio Agrícola y Ganadero es el Organismo Público garante de la sanidad animal.
+2. Que, los propietarios o tenedores de animales tienen la obligación de prevenir las enfermedades con los tratamientos y las medidas sanitarias que disponga el Servicio en los plazos que éste determine.
+3. Que, el Laboratorio de Referencia de la Organización Mundial de Sanidad (OIE), ha confirmado el aislamiento e identificación del virus que causa la enfermedad denominada Arteritis Viral Equina, en una población de burros silvestres de la Región de Atacama.
+4. Que, para prevenir la difusión de enfermedades a nivel país, se hace necesario establecer medidas sanitarias de control de movimiento de équidos desde áreas infectadas.
+5. Que, el país ha desarrollado los procedimientos mencionados por el Código Sanitario para los Animales Terrestres de la OIE, en lo pertinente a Zonificación y Compartimentación.
+Resuelvo:
