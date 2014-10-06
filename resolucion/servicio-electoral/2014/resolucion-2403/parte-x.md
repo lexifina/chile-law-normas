@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Partido Copihue".
+2.- Requiérase a doña Valeria Ronchera Flores, Notario Público Titular de la 10º Notaría de Santiago, para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución de la entidad denominada "Partido Copihue", en formación, otorgada en esa Notaría con fecha 6 de diciembre de 2013 y modificada por escrituras públicas de fechas 8 de enero de 2014 y 23 de enero de 2014, respectivamente.
