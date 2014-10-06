@@ -1,0 +1,1 @@
+Por resolución SII Nº 24, de 18 de agosto de 2014, se designó a doña Lorena Águila Díaz, RUT Nº 9.315.753-2, como Secretaria Titular, y a doña Fernanda Vera Tapia, RUT Nº 15.614.711-7, como Secretaria Suplente, en el Tribunal Especial de Alzada de los Bienes Raíces de la Segunda Serie con jurisdicción en el territorio de la Ilustrísima Corte de Apelaciones de Puerto Montt.
