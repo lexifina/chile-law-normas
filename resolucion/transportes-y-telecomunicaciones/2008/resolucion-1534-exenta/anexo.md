@@ -73,3 +73,13 @@ Huechuraba, respecto de
 situaciones de emergencia
 que ocurran en dicha
 comuna.
+NÚMERO SERVICIO DE EMERGENCIA PARA TENER ACCESO A
+1412 FONODROGAS de SENDA La recepción de llamadas
+atendidas por personal
+del Servicio Nacional
+para la Prevención y
+Rehabilitación del
+Consumo de Drogas y
+Alcohol - SENDA, en
+todas las regiones
+del país.
