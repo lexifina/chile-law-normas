@@ -1,0 +1,5 @@
+Artículo único: Introdúcense las siguientes modificaciones al decreto supremo Nº 1.470, del Ministerio de Hacienda , de 1995:
+1.- Al artículo 2º : Agréguese el siguiente inciso final:
+"Para tal efecto, Polla Chilena de Beneficencia S.A podrá efectuar emisiones de boletos en papel determinados, definidos y autorizados previamente por Polla Chilena de Beneficencia S.A. Asimismo, el apostador podrá jugar a través de boletos virtuales determinados, definidos y autorizados previamente por Polla Chilena de Beneficencia S.A., interactuando directamente con el sistema informático de dicha empresa. En ambos casos, los premios serán descubiertos en su zona de premiación a través de la mecánica que Polla Chilena de Beneficencia S.A. determine, apareciendo o descubriéndose el resultado de la apuesta.".
+2.- Al artículo 3º : Intercálase, a continuación de la coma (,) que sigue al vocablo "boletos", la expresión "de papel y/o virtuales,".
+3.- Al artículo 5º : Agrégase, a continuación de la expresión "boletos" la expresión "de papel y/o virtuales," antecedida de una coma (,).
