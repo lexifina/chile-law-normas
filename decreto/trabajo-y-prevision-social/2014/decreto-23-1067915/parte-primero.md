@@ -1,0 +1,1 @@
+Primero: Establécese que el Ministerio del Trabajo y Previsión Social se relacionará con la Comisión Asesora Presidencial sobre el Sistema de Pensiones a través de la Subsecretaría de Previsión Social.
