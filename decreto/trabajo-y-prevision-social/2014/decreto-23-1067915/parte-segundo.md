@@ -1,0 +1,1 @@
+Segundo: Por lo anterior, la Subsecretaría de Previsión Social deberá prestar el apoyo técnico y administrativo que requiera la Comisión Asesora Presidencial sobre el Sistema de Pensiones, para su adecuado funcionamiento.
