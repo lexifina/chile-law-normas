@@ -1,0 +1,4 @@
+Primero: Fíjase como Tasa de Interés y de Derechos Anexos al Préstamo una tasa única equivalente al porcentaje de variación del Índice de Precios al Consumidor desde la obtención del crédito hasta su liquidación, cuando por cualquier razón fuese imposible devolver las especies empeñadas, ya sea por extravío, hurto, robo o cualquier otro caso fortuito o de fuerza mayor;
+Segundo: Aplíquese en forma retroactiva lo resuelto anteriormente a todos los usuarios afectados por el robo sufrido por la Unidad de Crédito de Matucana de la Dirección General del Crédito Prendario con fecha 22 de septiembre de 2014, conforme a la norma del artículo 52 de la Ley 19.880 sobre Procedimiento Administrativo;
+Tercero: Contrólese la implementación de lo resuelto en el presente acto administrativo, por parte de la Jefatura del Departamento de Crédito;
+Cuarto: Publíquese en el Diario Oficial, conforme a lo dispuesto en la letra a) del artículo 48 de la ley 19.880.
