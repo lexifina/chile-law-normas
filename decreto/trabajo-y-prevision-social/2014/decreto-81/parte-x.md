@@ -1,0 +1,2 @@
+1.- Acéptese, a contar del día 1 de abril de 2014, la renuncia voluntaria presentada por doña Karina Vera Peña, cédula de identidad Nº 14.392.377-0, al cargo de Secretaria Regional Ministerial del Trabajo y Previsión Social de la Región del Biobío, Grado 5º de la EUS, de la Subsecretaría del Trabajo.
+2.- Déjese establecido que doña Karina Vera Peña, no se encuentra sometida a sumario administrativo ni a medida disciplinaria alguna.
