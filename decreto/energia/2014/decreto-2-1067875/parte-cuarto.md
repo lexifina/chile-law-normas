@@ -1,4 +1,4 @@
-ARTÍCULO CUARTO: Actualícense en el numeral 2.1 del Decreto Nº 38, de 8 de abril de 2011, del Ministerio de Energía , la estructura tarifaria y los valores allí indicados de acuerdo a lo señalado en la siguiente tabla, según lo informado por la Comisión en su Informe Técnico:
+ARTÍCULO CUARTO: Actualícense en el numeral 2.1 del Decreto Nº 38, de 8 de abril de 2011, del Ministerio de Energía, la estructura tarifaria y los valores allí indicados de acuerdo a lo señalado en la siguiente tabla, según lo informado por la Comisión en su Informe Técnico:
 .
 Donde:
 Pe : Precio de nudo de la energía en nivel de distribución, en [$/kWh].
