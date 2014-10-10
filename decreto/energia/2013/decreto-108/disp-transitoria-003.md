@@ -1,0 +1,1 @@
+Artículo tercero transitorio.- Las obligaciones contenidas en el artículo 25 del presente reglamento, serán exigibles sesenta días después de autorizado el primer Organismo de Certificación a que dicha disposición se refiere.

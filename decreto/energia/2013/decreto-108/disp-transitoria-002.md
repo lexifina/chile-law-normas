@@ -1,0 +1,1 @@
+Artículo segundo transitorio.- La obligación relativa al SGSR en los términos establecidos en el artículo 59 del presente reglamento, sólo será exigible un año después de su publicación en el Diario Oficial.
