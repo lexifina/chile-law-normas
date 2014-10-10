@@ -1,0 +1,2 @@
+1.- Declárase caducado el derecho a inscripción en el Registro de Partidos Políticos, de la entidad denominada "Movimiento Amplio Social del Sur".
+2.- Requiérase a don Ramón García Carrasco, Notario Público Titular de Concepción para que haga constar la caducidad del derecho a inscripción, al margen de la escritura pública de constitución de la entidad denominada "Movimiento Amplio Social del Sur", en formación, otorgada en esa Notaría con fecha 11 de febrero de 2014 y modificada por escritura pública de fecha 21 de febrero del mismo año.
