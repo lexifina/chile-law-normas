@@ -1,6 +1,6 @@
 # DFL 10: CREA LA EMPRESA DE CORREOS DE CHILE, DISPONE LA CONSTITUCION DE TELEX CHILE COMUNICACIONES TELEGRAFICAS S.A. Y PONE TERMINO A LA EXISTENCIA LEGAL DEL SERVICIO DE CORREOS Y TELEGRAFOS A CONTAR DE LA FECHA QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3837&idVersion=1982-01-30>
-- Date: 1982-01-30 (LeyChile (BCN), versión «Texto Original» vigente desde el 30 de enero de 1982 (1982-01-30); publicada en el Diario Oficial el 30 de enero de 1982, promulgada el 24 de diciembre de 1981)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=3837&idVersion=2014-10-10>
+- Date: 2014-10-10 (LeyChile (BCN), versión «Última Versión» vigente desde el 10 de octubre de 2014 (2014-10-10))
 - Text layer: html
-- Units: 32
+- Units: 34
