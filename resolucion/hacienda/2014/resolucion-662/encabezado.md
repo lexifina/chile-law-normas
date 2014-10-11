@@ -1,0 +1,4 @@
+DESIGNA REPRESENTANTE DEL MINISTRO HACIENDA ANTE EL COMITÉ CALIFICADOR DE DONACIONES PRIVADAS
+Núm. 662.- Santiago, 4 de agosto de 2014.- Vistos: Lo dispuesto en el numeral 3º, del artículo 1º de la Ley sobre Donaciones con Fines Culturales, contenida en el artículo 8º de la ley Nº 19.885, cuyo texto fue sustituido por el artículo único de la ley Nº 20.675; el oficio ord. Nº 422, de 17 de abril de 2014, del Secretario Ejecutivo del Comité de Donaciones Culturales del Consejo Nacional de Cultura y de las Artes, y la resolución Nº 1.600, de 30 de octubre 2008, que fija normas sobre exención del trámite de toma de razón de la Contraloría General de la República,
+Considerando: Que, el Comité Calificador de Donaciones Privadas estará integrado, entre otras autoridades y personeros, por un representante del Ministro de Hacienda,
+Resuelvo:
