@@ -1,0 +1,1 @@
+Artículo tercero: Ordénase oficiar al efecto, al H. Consejo de Rectores de las Universidades Chilenas, a fin que proceda a designar a su nuevo/a representante ante el H. Consejo de Calificación Cinematográfica.
