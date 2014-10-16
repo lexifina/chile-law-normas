@@ -7,7 +7,7 @@ Marca del taxímetro : EKO MAIKO
 Modelo : EM-700
 Fabricante o prove
 edor : Electrónica SAM.
-Dirección : Fermín Vivaceta 467.
+Direcci�n : Fermín Vivaceta 467.
 Comuna : Santiago.
 Teléfono : 7322422.
 Marca del Taxímetro : SAM.
@@ -56,3 +56,8 @@ Comuna : Santiago
 Teléfono : 7322422
 Marca del taxímetro : SAM
 Modelo : SC-122
+Fabri
+cante : Industria Electrónica Eko-Maiko Limitada.
+Dirección : Rengo 538, Ñuñoa, Santiago, Chile. Teléfono: 2-2205-2115.
+Marca y modelo del Taxímetro: Eko-Maiko, modelo EM-800.
+Código de Acreditación: 3CV-ATX-EM-EM8-2014-001.
