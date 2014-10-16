@@ -3,6 +3,6 @@
 2) Análisis de admisibilidad.
 3) Dictación del acto administrativo que declare inadmisible o desierto un concurso.
 4) Evaluación de las propuestas.
-5) Dictación del acto administrativo que adjudique cada uno de los concursos por un monto total de hasta 500 Unidades Tributarias Mensuales (UTM) por adjudicatario de concurso.
+5) Dictación del acto administrativo que adjudique cada uno de los concursos por un monto total de hasta 5.000 Unidades Tributarias Mensuales (UTM) por adjudicatario de concurso.
 2º La presente resolución empezará a regir una vez que se encuentre totalmente tramitada.
 3º Remítase copia del presente acto administrativo al Gabinete de la Subsecretaría de Servicios Sociales, a la División de Promoción y Protección Social de la Subsecretaría de Servicios Sociales, a las Secretarías Regionales Ministeriales de Desarrollo Social del país, a la Fiscalía y a la Oficina de Partes.
