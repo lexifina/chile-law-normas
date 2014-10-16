@@ -1,0 +1,1 @@
+Declárase la caducidad de la concesión de radiodifusión sonora en Frecuencia Modulada, para la localidad de Santa Juana, VIII Región, señal distintiva XQC-303, individualizada en la letra f) de los Vistos, cuyo titular era la Sociedad Giro Comunicaciones Limitada, RUT Nº 76.012.912-7.
