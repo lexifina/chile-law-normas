@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, por el periodo de seis años y a contar del día 13 de mayo 2014, a don Jaime Gustavo Arancibia Mattar, abogado, cédula nacional de identidad Nº 10.448.842-0, en el cargo de Ministro Suplente Abogado, en el Tribunal de Defensa de la Libre Competencia.
