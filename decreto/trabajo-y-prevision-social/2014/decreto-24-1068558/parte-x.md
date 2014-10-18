@@ -1,0 +1,2 @@
+Primero: Nómbrase a contar del día 1 de agosto de 2014, a doña Tamara Nedjelka Agnic Martínez, ingeniera comercial y MBA, RUT 7.849.807-2, en el cargo de Superintendenta de la Superintendencia de Pensiones, Grado 1º E.F. Planta Jefe Superior de Servicio, de dicha Institución, quien por razones impostergables de buen servicio asumirá sus funciones en la fecha indicada sin esperar la total tramitación del presente decreto.
+Segundo: Doña Tamara Nedjelka Agnic Martínez tendrá derecho a un 1% de la asignación de Alta Dirección Pública.
