@@ -1,0 +1,1 @@
+Artículo transitorio.- Dentro del plazo de 180 días, contado desde la publicación de la presente ley, deberán efectuarse las adecuaciones que se deriven de la aplicación de este cuerpo legal en los textos reglamentarios de Carabineros de Chile.".
