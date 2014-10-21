@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese e insértese en los archivos de esta Intendencia Regional en su oportunidad.- Miguel Eduardo Vargas Correa, Intendente.- Patricio Medina Cárdenas, Jefe Departamento Asesoría Jurídica.
