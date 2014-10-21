@@ -226,10 +226,10 @@ b) Otros productos de Tabaco:
 - Comercial Cigar Chile Ltda. VEGAS ROBAINAS, Únicos. Caja x 25.
 - Comercial Pinares: Purito Café Crème Arome con filtro.
 - Comercial Pinares: Purito Café Crème Arome sin filtro.
-- Comercial Pinares: Punto Café Crème Blue.
+- Comercial Pinares: Purito Café Crème Blue.
 - Comercial Pinares: Purito Café Crème French Vanilla.
 - Comercial Pinares: Purito Café Crème Italian Machiato.
-- Comercial Pinares: Punto Café Crème.
+- Comercial Pinares: Purito Café Crème
 - Euromaxx Ltda. Cigarrillos Jaisalmer Blue Caja x 20 Cigarrillos
 - Euromaxx Ltda. Cigarrillos Jaisalmer Menthol Caja x 20 Cigarrillos
 - Euromaxx Ltda. Cigarrillos Jaisalmer Red Caja x 20 Cigarrillos
