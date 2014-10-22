@@ -1,0 +1,5 @@
+1.- Acéptase la renuncia voluntaria, a contar del 1 de julio de 2014, presentada por doña Vivien Alejandra Villagrán Acuña, RUN Nº 6.384.467-5, Geógrafa, al cargo de Directora Nacional de Planeamiento, Jefa Superior de Servicio, grado 1ºC de la Escala Única de Sueldos, con residencia en Santiago.
+2.- Declárase que no se encuentra comprometida la responsabilidad administrativa en el Servicio de la funcionaria precitada.
+3.- Desígnase, a contar del 9 de julio de 2014, a don Juan Manuel Sánchez Medioli, RUN Nº 12.017.085-6, Arquitecto, en el cargo de Director Nacional de Planeamiento, Jefe Superior de Servicio, Grado 1ºC de la Escala Única de Sueldos, de la Planta de la Dirección Nacional de Planeamiento, con residencia en Santiago.
+4.- Establécese que, por razones impostergables de buen servicio, el Sr. Sánchez Medioli deberá asumir sus funciones en la fecha señalada precedentemente, sin esperar la total tramitación del presente decreto.
+5.- Páguense las remuneraciones correspondientes, por intermedio de la Dirección de Contabilidad y Finanzas, con cargo a los fondos de la Dirección de Planeamiento, Subtítulo 21, contemplados en la Ley de Presupuestos año 2014.
