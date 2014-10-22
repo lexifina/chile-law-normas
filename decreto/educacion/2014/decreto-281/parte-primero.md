@@ -1,0 +1,1 @@
+Artículo primero: Acéptase, a contar de 1 julio de 2014, la renuncia voluntaria presentada por don Ulises Nolberto Jaque Carreño, RUN Nº 10.450.593-7, al cargo de Secretario General de la Junta Nacional de Auxilio Escolar y Becas, provisto en forma provisional y transitoria mediante decreto Nº 209, de 2014, de Educación.
