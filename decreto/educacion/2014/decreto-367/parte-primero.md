@@ -1,0 +1,1 @@
+Artículo primero: Delégase en el Ministro de Educación, la facultad de suscribir, bajo la fórmula "Por orden de la Presidenta de la República", los actos administrativos que distribuyan el aporte fiscal directo, para efectos de lo dispuesto en el artículo 2º del DFL Nº 4, de 1981, del Ministerio de Educación.
