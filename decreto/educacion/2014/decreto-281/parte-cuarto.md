@@ -1,0 +1,1 @@
+Artículo cuarto: Por razones impostergables de buen servicio, el funcionario ya individualizado, deberá asumir sus funciones en la fecha antes citada sin esperar la total tramitación del presente decreto.
