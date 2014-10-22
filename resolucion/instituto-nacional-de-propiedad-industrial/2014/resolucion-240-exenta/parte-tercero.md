@@ -1,0 +1,1 @@
+Tercero. La presente resolución entrará en vigencia a contar del primer día que INAPI comience sus funciones como Administración Encargada de Búsqueda y Examen Preliminar Internacional (ISA/IPEA por su sigla en inglés) y siempre después de su publicación en el Diario Oficial.
