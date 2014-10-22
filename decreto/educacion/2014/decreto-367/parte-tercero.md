@@ -1,0 +1,1 @@
+Artículo tercero: Delégase en el Ministro de Educación, la facultad de suscribir, bajo la fórmula "Por orden de la Presidenta de la República", los actos administrativos que distribuyan el fondo Basal por Desempeño Universidades Art. 1º DFL (Ed), Nº 4 de 1981.
