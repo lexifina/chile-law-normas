@@ -1,0 +1,2 @@
+1ºAcéptase la renuncia voluntaria indeclinable de don Francisco Agüero Vargas, al cargo de Secretario Abogado del Panel de Expertos de la Ley General de Servicios Eléctricos, la que se hará efectiva a partir del día 15 de diciembre de 2014.
+2º Notifíquese al Panel de Expertos de la Ley General de Servicios Eléctricos y al Tribunal de Defensa de la Libre Competencia, con el objeto de que se provea el cargo vacante.
