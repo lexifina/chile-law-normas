@@ -1,0 +1,1 @@
+1. Modifícase el Resuelvo 1.- de la resolución exenta Nº 335, de fecha 13 de mayo de 2014 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región de O'Higgins, en el sentido de sustituir el cuadro inserto por el siguiente:
