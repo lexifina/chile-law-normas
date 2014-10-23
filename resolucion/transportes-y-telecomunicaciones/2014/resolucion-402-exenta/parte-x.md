@@ -1,0 +1,5 @@
+1º Prorróguese la vigencia de la resolución exenta Nº 124, de 2006 , modificada por las resoluciones exentas Nº 2, Nº 54 y 73, todas del 2007, resolución exenta Nº 86 de 2008 y las resoluciones exentas Nº 84, Nº 288, Nº 343 de 2009, Nº 185, Nº 288 de 2010, Nº 165 de 2011, Nº 208, Nº 278, Nº 476 de 2012 y Nº 332 de 2013, todas de esta Secretaría Regional Ministerial, a partir del 1º de octubre de 2014 hasta el 30 de septiembre de 2016, ambas fechas inclusive.
+2º Modifíquese el calendario de restricción vehicular establecido en el numeral 1º de la resolución exenta Nº 124, de 2006, por el siguiente, quedando afectos dos dígitos a un horario de restricción vehicular a partir de las 9:30 horas hasta las 18:00 horas, y que corresponderá a su último dígito de su placa patente única:
+.
+3º Exceptúase de las prohibiciones anteriores a los vehículos que circulen en la condición de fuera de servicio o servicio especial en viajes que no signifiquen transporte público de pasajeros, debiendo estos últimos portar letrero que así lo indique.
+4º En todo lo demás se mantiene vigente la resolución exenta Nº 124, de 2006, de esta Secretaría Regional Ministerial.
