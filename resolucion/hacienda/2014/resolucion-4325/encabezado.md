@@ -1,0 +1,12 @@
+REEMPLAZA EL NUMERAL 5, DEL CAPÍTULO III-13, DE LA RESOLUCIÓN Nº 6.415, DE 2009
+Núm. 4.325.- Santiago, 30 de julio de 2014.- Vistos:
+El DFL Nº 30, DO 04.06.2005 con el texto refundido de la Ordenanza de Aduanas, Libro II, Título VIII, "Subasta de mercancías abandonadas, incautadas o decomisadas".
+La resolución Nº 1.300/14.03.2006, que aprobó el texto del Compendio de Normas Aduaneras, Capítulo VI, "Subasta Aduanera de Mercancías".
+El numeral 5, del Capítulo III-13, del Manual de Procedimientos para Subastas Aduaneras, resolución Nº 6.415 de 23.09.2009, modificada por resolución Nº 4.151 de 01.09.2010, ambas del Director Nacional de Aduanas relativo al "Rescate de Mercancías".
+La resolución 14.218 del 30/12/2013, que estableció la Agenda Normativa 2014, Medida Nº 4, relativa a "Procedimiento para el rescate de mercancías de Subasta Aduaneras".
+Considerando:
+La necesidad de complementar las actuales instrucciones operativas de rescate, contenidas en el Manual de Procedimientos de Subasta, numeral 5, del Capítulo III-13, previniendo que mercancía rescatada sea incluida en Subasta Aduanera.
+La oportuna y eficaz coordinación interna que debe existir en cada Aduana, de modo que la Unidad que recibe a trámite la documentación exigida para el rescate de las mercancías y la Unidad de Subastas, realicen las comunicaciones formales, que incluye consultas en los sistemas informáticos que se dispone, a fin de evitar que mercancía ya rescatada, sea incluida en subasta.
+Que, es necesario reforzar como elemento importante que define el rescate, el pago del recargo, señalado en el artículo 154, de la Ordenanza de Aduanas, que prescribe "las mercancías en presunción de abandono quedarán afectas a un recargo a contar del día hábil siguiente al vencimiento del plazo de depósito o admisión temporal autorizada. Para estos efectos el día sábado será considerado inhábil", incorporando al texto que modifica el actual numeral 5 del Manual de Procedimientos de Subastas la parte final del inciso segundo de este artículo de la Ordenanza de Aduanas, que señala: "Las mercancías no se considerarán nacionalizadas mientras no se pague este recargo".
+Teniendo presente: Las normas citadas de la Ordenanza de Aduanas, decreto con fuerza de ley Nº 30, de 2005, del Ministerio de Hacienda, artículo 4 del decreto con fuerza de ley Nº 329 de 1979, Ley Orgánica del Servicio, y la resolución Nº 1600, de 2008 de la Contraloría General de la República, sobre exención de toma de razón, dicto la siguiente:
+Resolución:
