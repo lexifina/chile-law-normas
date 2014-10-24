@@ -1,0 +1,1 @@
+Artículo décimo: El informe financiero será entregado al Comité de Pares Evaluadores como insumo para la visita de evaluación externa. También será enviado, para efectos de conocimiento, a la institución evaluada.
