@@ -1,0 +1,3 @@
+1º Apruébase la Instrucción Técnica RGR Nº02/2014, de diseño, ejecución, inspección y mantención de instalaciones fotovoltaicas conectadas a red.
+2º El texto íntegro de la Instrucción Técnica RGR Nº 02/2014 para el diseño, ejecución, inspección y mantención de instalaciones fotovoltaicas conectadas a red, forma parte de este documento y se encuentran en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio Web www.sec.cl.
+3º La aplicación de la instrucción general señalada en el Resuelvo 1º de la presente resolución comenzará a regir a partir de su fecha de publicación en el Diario Oficial.
