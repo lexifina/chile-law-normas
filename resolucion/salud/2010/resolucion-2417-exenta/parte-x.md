@@ -321,14 +321,14 @@ e) Emitir certificados de antigüedad,
 relación de servicios y otros
 atingentes al personal de la
 Dirección de Servicio.
-8º.- Jefe del Depto. Desarrollo de las Personas
-a) En base a los procedimientos de
-selección vigentes, autorizar la
-asistencia y/o participación del
-personal de la Dirección de
+8º JEFA DEL DEPARTAMENTO DE FORMACIÓN Y CAPACITACIÓN
+a) En base a los procedimientos
+de selección vigentes, autorizar
+la asistencia y/o participación
+del personal de la Dirección de
 Servicio, a las actividades de
 capacitación, incluidas aquellas
-del art. 46 inciso 2º de la
+del artículo 46 inciso 2º de la
 ley 19.664.
 9º.- Jefe de Remuneraciones
 a) Suscribir certificados con
