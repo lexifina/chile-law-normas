@@ -1,0 +1,1 @@
+Artículo único: Deróguese el decreto Nº 438, de 2003, del Ministerio de Economía, Fomento y Reconstrucción , actual Ministerio de Economía, Fomento y Turismo, que Fija Valores de Actuaciones del Departamento de Cooperativas de la Subsecretaría de Economía, Fomento y Reconstrucción, actual Subsecretaría de Economía y Empresas de Menor Tamaño.
