@@ -1,0 +1,1 @@
+Artículo décimo cuarto: En el caso de los programas de doctorado, la evaluación se realizará con la participación de dos evaluadores externos, uno de ellos del ámbito nacional y otro del ámbito internacional. En el caso de los programas de magíster, la evaluación será realizado por, a lo menos, un evaluador nacional.
