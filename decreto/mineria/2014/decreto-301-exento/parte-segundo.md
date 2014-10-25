@@ -1,0 +1,1 @@
+Artículo segundo: Los vehículos individualizados en el artículo primero del presente decreto deberán llevar el disco distintivo fiscal de conformidad con lo dispuesto en el artículo 4º del decreto ley Nº 799, de 1974.
