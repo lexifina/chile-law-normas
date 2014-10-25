@@ -9,7 +9,8 @@ A.- Los Departamentos Subdirecciones de la Dirección Nacional que se indican, t
 Tributarios.
 4.- Departamento Subdirección de Fiscalización:
 4.1. Departamento de Coordinación Interna;
-4.2. Departamento de Fiscalización Operativa, y 4.3. Departamento de Planificación y Control de Fiscalización.
+4.2. Departamento de Fiscalización Operativa, y
+4.3. Departamento de Planificación y Control de Fiscalización.
 5.- Departamento Subdirección de Informática:
 5.1. Departamento de Control de Información;
 5.2. Departamento de Ingeniería y Desarrollo, y 5.3. Departamento de Procesamiento de Información.
