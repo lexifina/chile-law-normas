@@ -1,0 +1,1 @@
+Derógase el decreto exento Nº 11, de 2002 , que exime la obligación del uso del disco distintivo estatal en los vehículos asignados a las regiones Quinta, Décima y Décima Primera de la Subsecretaría del Trabajo.
