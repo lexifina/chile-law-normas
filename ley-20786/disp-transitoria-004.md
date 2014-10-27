@@ -1,0 +1,1 @@
+Artículo cuarto.- Respecto de los contratos de trabajo celebrados con anterioridad a la fecha de entrada en vigencia de lo preceptuado en la letra b) artículo 150 del Código del Trabajo, los días o fracciones de días de descanso que hubieren sido convenidos por las partes se imputarán al descanso semanal que allí se establece.".
