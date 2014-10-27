@@ -1,0 +1,1 @@
+Artículo primero.- Las modificaciones introducidas en el Código del Trabajo por el artículo único de la presente ley comenzarán a regir a contar del primer día del tercer mes posterior a su publicación en el Diario Oficial, con excepción de lo dispuesto en el artículo siguiente.
