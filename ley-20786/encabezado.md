@@ -1,0 +1,4 @@
+LEY NÚM. 20.786
+MODIFICA LA JORNADA, DESCANSO Y COMPOSICIÓN DE LA REMUNERACIÓN DE LOS TRABAJADORES DE CASA PARTICULAR, Y PROHÍBE LA EXIGENCIA DE UNIFORME EN LUGARES PÚBLICOS
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente proyecto de ley originado en mensaje y mociones refundidas, de la diputada señora Alejandra Sepúlveda Orbenes, de los diputados señores Tucapel Jiménez Fuentes, Osvaldo Andrade Lara, Cristian Campos Jara, Marcos Espinosa Monardes, Manuel Monsalve Benavides, Sergio Aguiló Melo, Pepe Auth Stewart, René Saffirio Espinoza, Matías Walker Prieto, de las exdiputadas señoras Carolina Goic Boroevic y Adriana Muñoz D'Albora, y de los exdiputados señores René Alinco Bustos, Pedro Araya Guerrero, Alfonso De Urresti Longton y Miodrag Marinovic Solo de Zaldívar.
+PROYECTO DE LEY:

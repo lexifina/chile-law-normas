@@ -1,0 +1,2 @@
+Artículo tercero.- El empleador no podrá rebajar unilateralmente la remuneración como consecuencia de la reducción de jornada de trabajo o aumento de días de descanso dispuestos en esta ley.
+Cuando por aplicación de lo dispuesto en la letra a) del inciso primero del artículo 149 del Código del Trabajo, modificado por la presente ley, se reduzca la jornada ordinaria de dichos trabajadores de casa particular, el empleador no podrá imputar unilateralmente a la retribución de esa jornada el pago por las horas adicionales a que se refiere la letra d) del mencionado inciso.
