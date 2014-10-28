@@ -1,0 +1,1 @@
+Exclúyase a don Mauricio Edmundo Izquierdo Páez, RUN Nº 8.684.456-7, de la Tercera Nómina Nacional de Síndicos en la que fue incluida mediante decreto Nº 734, 2004, del Ministerio de Justicia. Sin perjuicio de lo anterior, la persona excluida deberá rendir cuenta definitiva de la administración de las quiebras que mantenga vigentes a la fecha.
