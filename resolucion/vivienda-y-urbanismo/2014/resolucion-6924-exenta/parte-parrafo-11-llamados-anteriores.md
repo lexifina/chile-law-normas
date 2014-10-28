@@ -1,0 +1,2 @@
+Párrafo 11°: Llamados anteriores
+18.- Las entidades patrocinantes que presentaron proyectos en el llamado dispuesto por la resolución exenta Nº 7.081 de 2013, de este Ministerio y que fueron aprobados técnicamente por la Comisión Evaluadora, pero que no cumplieron con los porcentajes mínimos de postulantes exigidos, tendrán plazo hasta el 30 de abril de 2015 para presentarlos, al Serviu respectivo, en un solo acto.
