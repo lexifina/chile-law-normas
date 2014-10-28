@@ -1,0 +1,1 @@
+Artículo tercero: Déjase sin efecto el artículo primero del decreto exento Nº 1.302, de fecha 18 de marzo 2009 , que autorizó la circulación en días sábados en la tarde, domingos y festivos, exento del uso de disco fiscal, al vehículo de propiedad del Ministerio Público y asignado al uso del Fiscal Regional de la Región Metropolitana Oriente, placa patente BZDP.38.
