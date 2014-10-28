@@ -1,0 +1,3 @@
+Párrafo 4º: Asesoría Social y Plan de Integración Social
+7.- Los Proyectos de Integración Social considerarán Asesoría Social, de acuerdo a lo establecido en el artículo 62 del DS Nº 1 (V. y U.), de 2011, y a la resolución exenta Nº 620 (V. y U.), de 2011, para todas las familias beneficiadas que apliquen su subsidio habitacional en este tipo de proyectos.
+Adicionalmente, las entidades patrocinantes podrán desarrollar un Plan de Integración Social, posterior a la entrega de la vivienda que incluya a todas las familias del proyecto, el cual deberá ser aprobado previamente por Serviu. Para el desarrollo de dicho Plan se pagará a la entidad patrocinante, un valor de 2 UF por beneficiario de subsidio habitacional.
