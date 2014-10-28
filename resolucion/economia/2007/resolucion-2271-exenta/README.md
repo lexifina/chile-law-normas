@@ -1,6 +1,6 @@
 # Resolución 2271 EXENTA de 2007, Ministerio de Economía, publicado el 18 de agosto de 2007
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=263967&idVersion=2007-08-18>
-- Date: 2007-08-18 (LeyChile (BCN), versión «Texto Original» vigente desde el 18 de agosto de 2007 (2007-08-18); publicada en el Diario Oficial el 18 de agosto de 2007, promulgada el 31 de julio de 2007)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=263967&idVersion=2014-10-28>
+- Date: 2014-10-28 (LeyChile (BCN), versión «Última Versión» vigente desde el 28 de octubre de 2014 (2014-10-28))
 - Text layer: html
 - Units: full text (no article headings found)
