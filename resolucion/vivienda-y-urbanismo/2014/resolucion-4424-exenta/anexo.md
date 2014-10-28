@@ -9,22 +9,10 @@ c. Que el establecimiento de salud primaria o de nivel superior de atención má
 d. Que la vía más cercana al terreno por la cual circula un servicio de transporte público, se encuentre a una distancia recorrible peatonalmente no mayor a 500 metros, medidos desde el punto más cercano del terreno.
 e. Que el equipamiento comercial, deportivo o cultural existente, de escala mediana o mayor más cercano, según los artículos 2.1.33 y 2.1.36 de la Ordenanza General de Urbanismo y Construcciones, se encuentre ubicado a una distancia recorrible peatonalmente no mayor a 2.500 metros, medidos desde el punto más cercano del terreno.
 A consideración de la Comisión Evaluadora, se podrán aprobar proyectos que no cumplan totalmente con algunas de las condiciones mínimas señaladas anteriormente.
-2. Cumplir con lo señalado en el artículo 47 del DS Nº 1 (V. y U.), de 2011, que se transcribe a continuación:
-"a) Estar ubicado dentro del límite urbano fijado por el
-respectivo instrumento de planificación
-territorial, o contar con la aprobación
-de la Secretaría Regional Ministerial de Vivienda y Urbanismo de
-acuerdo a lo señalado en el Artículo 55 de la Ley General de
-Urbanismo y Construcciones.".
-"b) Estar ubicado dentro del territorio operacional de la empresa
-sanitaria correspondiente y/o presentar Convenio de Prestación de
-Servicios otorgado por la empresa sanitaria, salvo que se trate de
-un proyecto aprobado conforme a lo señalado en el artículo 55 de
-la Ley General de Urbanismo y Construcciones.".
-"c) Que el terreno donde se emplaza el loteo posea al menos un
-frente con acceso directo a una vía local o de categoría mayor
-existente.".
-Todos los requisitos antes mencionados, deberán ser acreditados por la entidad patrocinante mediante certificados o documentos emitidos por algún organismo público competente o, en casos debidamente justificados, por un organismo privado.
+2. Los proyectos presentados en este llamado, deberán cumplir como mínimo con lo siguiente:
+2.1. Estar ubicado dentro del límite urbano fijado por el respectivo instrumento de planificación territorial, o contar con la aprobación de la Secretaría Regional Ministerial de Vivienda y Urbanismo de acuerdo a lo señalado en el Artículo 55 de la Ley General de Urbanismo y Construcciones.
+2.2. Que el terreno donde se emplaza el loteo posea al menos un frente con acceso directo a una vía local o de categoría mayor existente.
+Todos los requisitos antes mencionados deberán ser acreditados por la entidad patrocinante mediante certificados o documentos emitidos por algún organismo público competente o, en casos debidamente justificados, por un organismo privado.
 3. Todas las viviendas del proyecto deberán cumplir con lo establecido en la resolución exenta Nº 4.832 (V. y U.), de 2012, en relación a espacios y usos mínimos para el mobiliario e Itemizado Técnico.
 4. Cuando se trate de edificios colectivos de vivienda, todas las fachadas del edificio, así como las escaleras cuando se encuentren adosadas exteriormente al volumen del edificio, deberán contener vanos y/o aperturas que permitan el control visual hacia el exterior. Además, deben evitarse obstáculos o barreras arquitectónicas en el acceso a cada departamento.
 5. El equipamiento mínimo exigido para los proyectos habitacionales, será el establecido en el Artículo 46 del DS Nº 1 (V. y U.), de 2011.
