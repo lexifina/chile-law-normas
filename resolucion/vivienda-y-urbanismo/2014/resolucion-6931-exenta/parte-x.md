@@ -1,0 +1,7 @@
+1.- Modifícase la resolución exenta Nº 955, de fecha 12 de febrero de 2014, de Vivienda y Urbanismo , en la siguiente forma:
+1.1. Inclúyase en la letra a) del Resuelvo 4, luego del punto, la siguiente frase: "Excepcionalmente la Seremi por causa justificada, podrá aceptar postulaciones de inmuebles que posean una antigüedad inferior a 5 años.".
+1.2. Reemplázase el cuadro inserto en el Resuelvo 14, relativo a la distribución regional de los recursos, por el siguiente:
+.
+1.3. Inclúyase en el párrafo segundo del Resuelvo 22, luego de la frase: "previa entrega de una boleta de garantía," la siguiente expresión: "por fiel cumplimiento de contrato,". Y agrégase luego del punto final la locución siguiente: "El último pago de ejecución de obras y Asistencia Técnica asociada a proyectos del Título III, del DS 255 (V. y U.), de 2006, se verificará una vez acompañado el certificado de recepción municipal.".
+1.4. Incorpórase en el Resuelvo 22, el siguiente párrafo final: "Las boletas de garantía por fiel cumplimiento del contrato serán devueltas una vez terminada la ejecución de las obras, previa entrega de una boleta que garantice la calidad de las obras ejecutadas, por un monto equivalente al 2% del valor del contrato y cuyo plazo no sea inferior a un año.".
+2.- Establécese que la resolución exenta Nº 955 (V. y U.), de 2014, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución.
