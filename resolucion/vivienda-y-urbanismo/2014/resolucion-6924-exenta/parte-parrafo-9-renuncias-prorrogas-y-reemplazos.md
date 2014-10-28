@@ -1,0 +1,4 @@
+Párrafo 9º: Renuncias, Prórrogas y Reemplazos
+14.- Si un beneficiario renuncia al proyecto, se producirá la renuncia automática al subsidio. Dicha renuncia se acreditará con la carta de renuncia del interesado firmada ante notario.
+15.- Si el proyecto no se ejecuta o no llega a término, las familias postuladas y asociadas al proyecto podrán aplicar el subsidio a la adquisición de viviendas en el mercado inmobiliario o a una vivienda que forme parte de un proyecto incluido en la Nómina de Oferta. En caso que los Certificados de Subsidio no se encuentren vigentes, se prorrogarán automáticamente por 18 meses, desde la fecha de término de vigencia indicada en éstos.
+16.- Para cada Programa de Subsidio, se podrá reemplazar hasta un 30% de las familias presentadas al momento de postular. La familia reemplazante, deberá cumplir con los requisitos y condiciones del Programa de Subsidio y Título según corresponda, de la familia a reemplazar.
