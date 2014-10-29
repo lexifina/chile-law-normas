@@ -1,0 +1,1 @@
+Rectifíquese la resolución citada en la letra g) de los Vistos, en el sentido de excluir en la misma la localidad de Concepción, VIII Región, en la modalidad de amplitud modulada y Puerto Montt, X Región, en la modalidad de frecuencia modulada, las que en consecuencia, estarán disponibles en el concurso del Tercer Cuatrimestre de 2014.
