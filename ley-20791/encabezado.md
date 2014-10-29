@@ -1,0 +1,4 @@
+LEY NÚM. 20.791
+MODIFICA LA LEY GENERAL DE URBANISMO Y CONSTRUCCIONES EN MATERIA DE AFECTACIONES DE UTILIDAD PÚBLICA DE LOS PLANES REGULADORES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
