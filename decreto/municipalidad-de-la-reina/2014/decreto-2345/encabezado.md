@@ -1,0 +1,3 @@
+MODIFICA ORDENANZA SOBRE DERECHOS, CONCESIONES, PERMISOS Y SERVICIOS
+Núm. 2.345.- La Reina, 28 de octubre de 2014.- Vistos: Los Acuerdos Nos 2.792, 2.793 y 2.794 de fecha 28 de octubre de 2014, del Concejo Municipal, que aprueba modificación a la Ordenanza de la comuna de La Reina sobre derechos, concesiones, permisos y servicios; el decreto alcaldicio Nº 2.170, de fecha 25 de noviembre de 2013, que fija texto refundido de la ordenanza mencionada; lo dispuesto en los artículos 41 y 42 del DL Nº 3.063, de 1979, sobre Rentas Municipales; y en uso de las atribuciones que me confieren los artículos 20, 63 y 65, de la Ley Nº 18.695, Ley Orgánica Constitucional de Municipalidades.
+Decreto:
