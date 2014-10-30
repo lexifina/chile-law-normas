@@ -1,0 +1,4 @@
+LEY NÚM. 20.790
+ESTABLECE APORTE DE CAPITAL EXTRAORDINARIO PARA LA CORPORACIÓN NACIONAL DEL COBRE DE CHILE Y LA AUTORIZA A CONTRAER ENDEUDAMIENTO
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
