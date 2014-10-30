@@ -1,0 +1,2 @@
+Uno. Modifícase la resolución exenta 3E/Nº 4.618, de 2 de agosto de 2012 , de este Servicio, en los siguientes términos:
+A. Sustitúyase en su resuelvo 1.- el texto que dice: "respecto del territorio correspondiente a la Región Metropolitana y a la VI Región, esta facultad queda radicada en el Director Nacional", por el siguiente texto: "y en el Jefe del Departamento Gestión Financiera del Seguro, su subrogante o suplente, según corresponda, respecto del territorio correspondiente a la Región Metropolitana y a la VI Región".
