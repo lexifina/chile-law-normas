@@ -62,24 +62,8 @@ Nº Motor : D4BH9049484
 Nº Chasis : KMJWA37HAA196110
 I.R.N.V.M. : CGJR. 29-K
 Ciudad : Valparaíso.
-8.-Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : D-MAX THCC 3.0D 4WD DAB
-Año : 2010
-Color : Blanco
-Nº Motor : 856540
-Nº Chasis : MPATFS77HAT100234
-I.R.N.V.M. : CHBV. 31-2
-Ciudad : Talcahuano.
-9.-Vehículo : Camioneta
-Marca : Chevrolet
-Modelo : D-MAX TH 3.0D 4WD DAB
-Año : 2010
-Color : Blanco
-Nº Motor : 856512
-Nº Chasis : MPATFS77HAT100233
-I.R.N.V.M. : CKKS. 70-8
-Ciudad : Talcahuano.
+8.- ELIMINADO.
+9.- ELIMINADO.
 10.Vehículo : Station Wagon
 Marca : Nissan
 Modelo : X-Trail 4X4 2.5
@@ -126,6 +110,6 @@ Nº Chasis : MNTCCUD40Z0007107
 I.R.N.V.M. : CSLP. 37-K
 Ciudad : Punta Arenas.
 2.- Elimínanse los vehículos que se individualizan en los siguientes lugares de los listados que se indican, que fueran autorizados para transitar los días sábados en la tarde, domingos y festivos y exceptuados de llevar pintado el disco distintivo estatal:
-a) Nºs 13, 18, 20, 21, 33, 47, 48, 58, 59 y 61 del listado contenido en el número 1, del decreto exento Nº 195, del Ministerio de Hacienda, de 2007 , y
+a) Nºs 13, 18, 20, 21, 33, 47, 48, 58, 59 y 61 del listado contenido en el número 1, del decreto exento Nº 195, del Ministerio de Hacienda, de 2007, y
 b) Nº 24 del listado contenido en el número 1, del decreto exento Nº 912, del Ministerio de Hacienda, de 2008.
 3.- Rectifícase el número de inscripción del vehículo especificado en el lugar Nº 7 del listado contenido en el número 1, del decreto exento Nº 912, del Ministerio de Hacienda, de 2008, en el sentido de que la inscripción en el Registro Nacional de Vehículos Motorizados es BJCH-92 y no BJCH-97, como allí se indica.
