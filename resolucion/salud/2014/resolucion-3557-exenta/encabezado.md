@@ -1,0 +1,9 @@
+INSTRUYE RESPECTO DE LA RESPONSABILIDAD FINANCIERA DEL FONASA EN SITUACIONES DE URGENCIA VITAL O CON RIESGO DE SECUELA FUNCIONAL GRAVE Y DE ATENCIONES POST ESTABILIZACIÓN Y DEJA SIN EFECTO R.E. 2C/Nº 4553, DE 18 DE OCTUBRE DE 2010
+Núm. 4A/3.557 exenta.- Santiago, 24 de octubre de 2014.- Visto: Lo dispuesto en el DFL Nº 1, de 2005, en el DS Nº 369, de 1985, ambos del Ministerio de Salud; la ley Nº 19.880; el DFL Nº 1-19.653, de la Secretaría General de la Presidencia, de 2001; la resolución exenta 3A/Nº 1.455, de 2002 y sus modificaciones, todas del Fondo Nacional de Salud; el nombramiento contenido en el decreto supremo Nº 46, de 2014, del Ministerio de Salud, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+1. Que la ley y Nº 19.650 tuvo por objeto garantizar el acceso a las prestaciones de salud, en situaciones de emergencia o urgencia de riesgo vital o de secuela funcional grave, sin condicionar dichas atenciones a las garantías de pago.
+2. La necesidad de facilitar el acceso a las prestaciones de salud a los afiliados y beneficiarios del Libro II del DFL Nº 1, de 2005, del Ministerio de Salud, en situaciones excepcionales y transitorias que afecten su salud.
+3. Que el artículo 141 inciso 3º del DFL Nº 1, de 2005, del Ministerio de Salud, señala expresamente la responsabilidad legal del Fondo Nacional de Salud, de pagar al prestador, la totalidad de las atenciones médicas otorgadas durante una situación de urgencia o emergencia vital o de secuela funcional grave.
+4. Que, por su parte, el artículo 29 del ya referido DFL Nº 1, establece que los Servicios de Salud se financiarán con los aportes y pagos que efectúe el Fondo Nacional de Salud.
+5. Que, lo expuesto, constituye fundamento suficiente para dictar la siguiente:
+Resolución:
