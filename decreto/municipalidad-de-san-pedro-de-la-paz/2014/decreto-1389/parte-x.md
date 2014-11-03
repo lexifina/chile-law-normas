@@ -1,0 +1,1 @@
+Revócase autorización para funcionamiento Escuela Conductores No Profesionales otorgada a "Sociedad Nova y Landaur Ltda.", nombre de fantasía "Escuela de Conductores Bío Sur", ubicada en Los Aromos Nº 1501, San Pedro de la Paz, por haberse constatado que no funciona en el lugar donde originalmente fue autorizada desde marzo de 2014, ignorándose su actual domicilio.
