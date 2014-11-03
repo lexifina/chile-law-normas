@@ -1,0 +1,1 @@
+1.- Rectifícase el decreto exento Nº 3.517, de fecha 1 de agosto de 2014 , en el monto de la indemnización provisional de la obra "Mejoramiento Calle Los Pinos", de la comuna de Futrono, Región de Los Ríos, referido al Lote Nº 18 que dice: "de $604.400 para el Lote Nº 18;" debe decir: "de $606.400 para el Lote Nº 18".
