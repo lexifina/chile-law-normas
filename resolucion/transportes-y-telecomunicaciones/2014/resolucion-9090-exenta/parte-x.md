@@ -1,0 +1,2 @@
+1. Modifícase el resuelvo Nº1 de la resolución exenta Nº1.928, de 24 de marzo de 2014 , de la Secretaría Regional Ministerial de Transportes y Telecomunicaciones de la Región Metropolitana, en el sentido de reemplazar, en el cuadro inserto, la frase "30 de octubre de 2014" por "30 de enero de 2015".
+2. En todo lo no modificado por el presente acto administrativo, manténgase vigente la resolución exenta Nº1.928, de 24 de marzo de 2014, de esta Secretaría Regional.
