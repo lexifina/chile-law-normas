@@ -1,0 +1,6 @@
+DEJA SIN EFECTO DECRETOS MOP QUE SE INDICAN Y ACEPTA RENUNCIAS VOLUNTARIAS PRESENTADAS A SUS CARGOS DE SECRETARIOS REGIONALES MINISTERIALES DE OBRAS PÚBLICAS QUE A CONTINUACIÓN SE SEÑALAN
+Núm. 204.- Santiago, 19 de marzo de 2014.- Visto: Los decretos MOP y renuncias voluntarias que se adjuntan; lo estatuido en los Arts. 146º y 147º, de la ley Nº 18.834, según texto fijado por el DFL de Hacienda Nº 29, de 2004; lo previsto en los Arts. 26º y 49º, inciso segundo, del DFL Minsegpres Nº 1-19.653, de 2000; en el DFL Nº 1-19.175, de 2005, del Ministerio del Interior, Orgánica Constitucional sobre Gobierno y Administración Regional, en la ley Nº 19.880, y las facultades que me confiere el DFL MOP Nº 850, de 1997, Orgánica del Ministerio de Obras Públicas, y
+Considerando:
+Que, mediante determinados decretos supremos de esta Secretaría de Estado, todos de fecha 7 de marzo de 2014, fueron aceptadas las renuncias voluntarias presentadas a sus cargos por los Secretarios Regionales Ministeriales, a contar del 11 de marzo de 2014, cuyos actos administrativos no fue factible que fueran sancionados por el Sr. Ex - Presidente de la República, dado el breve plazo de tiempo hábil existente para dicha gestión.
+Que, consecuente con lo señalado, se estima legalmente necesario regularizar institucionalmente la tramitación de los actos administrativos en comento.
+Decreto:
