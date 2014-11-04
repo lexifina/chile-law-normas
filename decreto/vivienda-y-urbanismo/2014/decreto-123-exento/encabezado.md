@@ -1,0 +1,4 @@
+APRUEBA PLAN DE EXPROPIACIONES EN LA REGIÓN DEL LIBERTADOR BERNARDO O'HIGGINS PARA CONSTRUIR UN PARQUE EN EL MARCO DEL PROGRAMA DE RECUPERACIÓN DE BARRIOS
+Santiago, 27 de octubre de 2014.- Hoy se decretó lo que sigue:
+Núm. 123 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153, (V. y U.), de 1983; el oficio Ord. Nº 5005, de 29 de septiembre de 2014, del Director (P. y T.) del Serviu de la Región del Libertador Bernardo O'Higgins, que solicita se apruebe el Plan de Expropiaciones que adjunta; el informe favorable de fecha 17 de septiembre de 2014 del Jefe Departamento de Desarrollo Urbano e Infraestructura de esa Seremi Minvu, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto; y el oficio Ord. Nº 1508, de 11 de julio de 2014, del Seremi Minvu, de la VI Región.
+Decreto:
