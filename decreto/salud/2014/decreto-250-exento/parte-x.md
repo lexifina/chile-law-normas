@@ -11,4 +11,8 @@ Tercer Orden de Subrogancia
 Dra. Juana Aurora Silva Opazo
 Rut: 6.714.897-5
 Directora del Instituto de Geriatría.
+Cuarto Orden de Subrogancia
+Dr. Marcos Guillermo Vergara Iturriaga
+Rut: 7.403.542-6.
+Director Instituto de Neurocirugía Dr. Asenjo.
 2º Declárase que el Director subrogante asumirá sus funciones, en caso de ser necesario, a contar de la fecha indicada, sin esperar la total tramitación de este decreto.
