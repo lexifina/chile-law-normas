@@ -18,6 +18,7 @@ Párrafo 2º De las becas concedidas en virtud de la ley Nº 19.992
 TÍTULO X Beca de Excelencia Académica
 TÍTULO XI Beca de Nivelación Académica
 TÍTULO XII De la Beca de Articulación
+TÍTULO XII-A De la Beca de Reubicación
 TÍTULO XIII De la Renovación del Beneficio
 TÍTULO XIV Del cambio de carrera y/o institución
 TÍTULO XV Suspensiones y otras situaciones de excepción
