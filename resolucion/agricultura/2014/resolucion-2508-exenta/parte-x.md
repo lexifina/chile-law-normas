@@ -1,4 +1,4 @@
-1. Modifíquese la resolución exenta 2.210 de fecha 14 de noviembre de 2012 , de acuerdo a lo siguiente:
+1. Modifíquese la resolución exenta 2.210 de fecha 14 de noviembre de 2012, de acuerdo a lo siguiente:
 2. Establézcase que la Región Metropolitana para efectos del Control Oficial de Lobesia botrana será considerada como un área de supresión y contención.
 3. Establézcase área regulada por Polilla del Racimo de la Vid (Lobesia botrana) en la Región Metropolitana, la cual se aplicará a todas las variedades de la especie vid (Vitis vinifera), ciruelo europeo (Prunus domestica) y ciruelo japonés (Prunus salicina).
 4. Que en este contexto se establece la cuarentena y que el área regulada para el control obligatorio de la plaga Lobesia botrana en la Región, estará constituida por los polígonos que se detallan a continuación.
