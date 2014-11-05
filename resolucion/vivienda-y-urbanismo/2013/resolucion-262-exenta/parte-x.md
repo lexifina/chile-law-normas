@@ -42,6 +42,7 @@ en su caso.
 Este beneficio será compatible con el regulado en el resuelvo 7.1.
 7.4. Los ocupantes que sí son dueños de otra vivienda podrán optar a UF 10 para solventar sus gastos de traslado, pagaderos al contado contra la recepción conforme por parte del Serviu del inmueble.
 Este beneficio será compatible con el regulado en el resuelvo 7.2.
+7.5. Los permutantes recibirán UF 10 para solventar gastos de escrituración e inscripción.
 8. Obligación de entrega de los departamentos desocupados
 En todo caso, los departamentos de la UMP seleccionada deberán ser entregados al Serviu libres de todo ocupante y con el pago de servicios domiciliarios al día en la fecha que éste lo indique, la que no podrá exceder de 60 días corridos desde su selección.
 9. Asignatarios de viviendas Serviu
