@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso público para proveer un cargo de Jefe de Departamento en la Delegación Provincial de Calama, grado 5º EUR, dependiente del Servicio de Vivienda y Urbanización, Región de Antofagasta, con desempeño en la ciudad de Calama, cuya convocatoria se publicó en el Diario Oficial de fecha 1 de febrero de 2014.
