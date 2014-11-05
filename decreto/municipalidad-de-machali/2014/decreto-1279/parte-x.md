@@ -1,0 +1,5 @@
+1. Apruébese la Modificación Nº 5 al PRC de Coya "Modifica el Trazado Vial de Camino Existente Nº 7 para dar lugar a emplazamiento de Planta de Tratamiento de Aguas Servidas en la Localidad de Coya".
+2. Apruébese el Plano PRC-COY-Modificación Nº5, el cual grafica y modifica el trazado de camino existente Nº 7, desplazándose su salida hacia camino Las Termas, unos 150 mts. aproximadamente en dirección al sur poniente, dicho camino conserva el ancho original proyectado de 11 metros, según perfil adjunto a lámina.
+3. Publíquese en el Diario Oficial el presente decreto Alcaldicio de la Modificación Nº 5 al PRC de Coya "Modifica el Trazado Vial de Camino Existente Nº7 para dar Lugar a Emplazamiento de Planta de Tratamiento de Aguas Servidas en la Localidad de Coya".
+4. Publíquese en el diario de mayor circulación en la comuna y en la página web www.machali.cl el presente decreto Alcaldicio y texto resolutivo de la Modificación Nº 5.
+5. Archívese Planimetría en el Conservador de Bienes Raíces según lo indica artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciónes.
