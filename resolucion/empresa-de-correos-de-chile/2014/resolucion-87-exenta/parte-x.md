@@ -9,6 +9,7 @@ a) Courier Nacional de CorreosChile:
 Destino: La Serena / Puerto Montt y viceversa.
 . Courier Paquetes: corresponde a aquellos paquetes, bultos o cajas, cuya medida (la suma de sus lados) no puede ser mayor a 3 mts., y con un peso no superior a 50 kilos físicos y 250 kilos volumétricos.
 .
+. Para calcular el valor del envío, se considera su peso, siempre y cuando uno de los lados no supere los 59 cm.
 - Tarifas exentas de IVA
 - Para calcular el valor del envío, se considera el peso mayor ente el peso físico y el peso volumétrico
 - Servicio adicional 11 AM, recargo del 50%
@@ -50,5 +51,5 @@ h) Servicio Adicional de Presentación a Aduana:
 .
 Tarifas exentas de IVA
 La tarifa antes referida será reajustada anualmente en $200, hasta completar el máximo permitido por el Convenio de la Unión Postal Universal.
-II.- Deróguese en lo pertinente, las resoluciones exentas Nº 25 de 2012 y Nº 10 de 2014 , y deróguese completamente la resolución exenta Nº 66 de 2013 , todas de la Empresa de Correos de Chile.
+II.- Deróguese en lo pertinente, las resoluciones exentas Nº 25 de 2012 y Nº 10 de 2014, y deróguese completamente la resolución exenta Nº 66 de 2013, todas de la Empresa de Correos de Chile.
 III.- Las tarifas aprobadas por la presente resolución exenta se encuentran exentas de IVA, y comenzarán a regir a contar del día de publicación de la presente resolución en el Diario Oficial.
