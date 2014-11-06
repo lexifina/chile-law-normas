@@ -1,0 +1,1 @@
+Artículo primero.- El Consejo celebrará su primera sesión dentro del mes calendario siguiente a la publicación de la presente ley, y en ella acordará el reglamento interno a que se refiere el artículo 5º de esta ley.
