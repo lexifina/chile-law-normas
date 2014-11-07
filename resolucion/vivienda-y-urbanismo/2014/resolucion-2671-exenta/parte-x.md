@@ -1,9 +1,10 @@
 1.- Llámase a partir de la fecha de publicación en el Diario Oficial de la presente resolución y hasta el día 22 de diciembre ambas fechas inclusive, o hasta que se agoten los recursos disponibles en cada región, a postulación extraordinaria de proyectos del Programa de Protección del Patrimonio Familiar en sus Títulos II y III, para la reparación de viviendas de familias damnificados por los sismos ocurridos el 1 y 2 de abril de 2014, en las regiones de Tarapacá y de Arica y Parinacota, conforme a las disposiciones del DS Nº 255 (V. y U.), de 2006, y sus modificaciones, y del DS Nº 332 (V. y U.), de 2000, y sus modificaciones. Sólo podrán postular a las respectivas selecciones de este llamado los proyectos que cuenten con Certificado de Calificación otorgado por el Serviu, antes de las siguientes fechas de cierre de los procesos de postulación:
 Primera selección: 30 de junio de 2014
-Segunda selección: 29 de agosto de 2014
-Tercera selección: 3 de Octubre de 2014
-Cuarta selección: 30 de octubre de 2014
-Quinta selección: 22 de diciembre de 2014
+Segunda selección: 2 de septiembre de 2014
+Tercera selección: 3 de octubre de 2014
+Cuarta selección: 7 de noviembre de 2014
+Quinta selección: 28 de noviembre de 2014
+Sexta selección: 22 de diciembre de 2014.
 2. La postulación a este llamado se podrá realizar en forma colectiva o individual.
 3. Se podrán presentar proyectos en las siguientes modalidades:
 3.1 Proyecto de Reparación de Daños Mayores: Subsidios de Mejoramiento del Título II, en sus modalidades de Seguridad de la Vivienda y de Bienes Comunes Edificados y/o subsidios de Ampliación del Título III, ambos Títulos del DS Nº 255, de (V. y U.), de 2006. Ambos Títulos se aplicarán a reparar daños estructurales severos que merman la capacidad de resistencia del inmueble, quedando comprometida su estabilidad, a reponer recintos de la vivienda que han debido o deban ser demolidos, o en el caso de Condominios de Vivienda Social a reparar además de la estructura, sus instalaciones.
