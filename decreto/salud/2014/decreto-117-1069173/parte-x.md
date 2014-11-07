@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº86, de 2014, del Ministerio de Salud , que designa como Directora Suplente del Servicio de Salud Magallanes a D. Pamela Franzi Pirozzi, en el sentido de dejar establecido que el cargo que conserva en titularidad es profesional grado 13, y no grado 5, como se menciona en el decreto antes indicado.
