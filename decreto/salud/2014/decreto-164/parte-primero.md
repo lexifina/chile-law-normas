@@ -1,0 +1,1 @@
+Primero. Créase una Comisión Asesora, en adelante "la Comisión", cuyo objetivo será asesorar técnicamente a la Ministra de Salud en la correcta y oportuna toma de decisiones en materias relativas al virus Ébola.
