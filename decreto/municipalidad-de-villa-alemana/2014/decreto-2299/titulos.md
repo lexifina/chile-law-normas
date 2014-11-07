@@ -1,0 +1,1 @@
+1.- Apruébese el siguiente texto refundido, coordinado y sistematizado de la Ordenanza Municipal: "Ordenanza sobre Derechos Municipales por Permisos, Concesiones y Servicios Municipales, comuna de Villa Alemana" que a continuación se transcribe:
