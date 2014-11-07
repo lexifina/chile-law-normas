@@ -1,0 +1,1 @@
+Quinto. La Comisión elaborará informes respecto de las materias que se le consulte en el plazo que le señale la Ministra de Salud, para lo cual funcionará con la periodicidad necesaria para cumplir dicha labor, según el programa de trabajo que se acuerde.
