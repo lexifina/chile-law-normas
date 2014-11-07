@@ -1,0 +1,1 @@
+Octavo. La Subsecretaría de Salud Pública proveerá las instalaciones, el equipamiento y el apoyo logístico necesario para la coordinación y la celebración de las sesiones de la Comisión, ya sea en dependencias del Ministerio de Salud o fuera de ellas.
