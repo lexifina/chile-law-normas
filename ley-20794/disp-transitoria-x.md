@@ -1,0 +1,1 @@
+Artículo transitorio.- Las modificaciones introducidas por esta ley entrarán en vigencia el jueves siguiente a aquel en que se haya publicado en el Diario Oficial el decreto modificatorio del reglamento de la ley Nº 20.765.".
