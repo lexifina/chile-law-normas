@@ -1,0 +1,1 @@
+Artículo quinto: Páguense las remuneraciones correspondientes con cargo a los fondos de la Agencia de Calidad de la Educación, contemplados en la ley Nº 20.713, de Presupuestos del Sector Público para el año 2014.
