@@ -1,0 +1,1 @@
+Artículo primero: Nómbrese a contar del 18 de agosto de 2014, en calidad de titular, a don Carlos Rodrigo Henríquez Calderón, RUT 14.357.412-1, de profesión Ingeniero Comercial, en el cargo de Secretario Ejecutivo de la Agencia de Calidad de la Educación, grado 1 C de la Escala Única de Sueldos de Primer Nivel Jerárquico de Alta Dirección Pública, con residencia en Santiago.
