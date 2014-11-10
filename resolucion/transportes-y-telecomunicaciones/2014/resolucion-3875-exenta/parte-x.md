@@ -1,0 +1,1 @@
+Déjese sin efecto la publicación efectuada en la edición 40.980 del Diario Oficial de fecha 11.10.2014, del decreto supremo Nº 159, de 22.09.2014, del Ministerio de Transportes y Telecomunicaciones , que otorga concesión de radiodifusión sonora en frecuencia modulada para la localidad de Contao a Sociedad de Comunicaciones el Shaddai Limitada.
