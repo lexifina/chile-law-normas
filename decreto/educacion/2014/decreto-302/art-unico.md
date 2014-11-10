@@ -1,0 +1,1 @@
+Artículo único: Modifícase el artículo transitorio del decreto supremo Nº 17, de 9 de enero de 2014, del Ministerio de Educación , que aprobó la metodología de ordenación de todos los establecimientos educacionales reconocidos por el Estado, conforme a lo dispuesto en el inciso cuarto del artículo 17 de la ley Nº 20.529, en el sentido de sustituir el año "2014" por el año "2015".
