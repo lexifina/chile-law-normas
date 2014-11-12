@@ -1,6 +1,6 @@
 # Resolución 739 EXENTA de 2013, Ministerio de Vivienda y Urbanismo: LLAMADO EXTRAORDINARIO 2013 A POSTULACIÓN PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SU MODALIDAD REGULADA POR EL CAPÍTULO II, DE LA ATENCIÓN A CONDOMINIOS DE VIVIENDAS SOCIALES PARA LAS REGIONES DE ARICA Y PARINACOTA, TARAPACÁ, ANTOFAGASTA, ATACAMA, VALPARAÍSO, O'HIGGINS, MAULE, BIOBÍO, ARAUCANÍA, LOS RÍOS, LOS LAGOS, MAGALLANES Y METROPOLITANA. FIJA CONDICIONES PARA SU APLICACIÓN, EL MONTO DE RECURSOS DISPONIBLES Y SU FORMA DE DISTRIBUCIÓN PARA CADA REGIÓN
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1048767&idVersion=2013-12-27>
-- Date: 2013-12-27 (LeyChile (BCN), versión «Intermedio» vigente desde el 27 de diciembre de 2013 (2013-12-27))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1048767&idVersion=2014-11-12>
+- Date: 2014-11-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de noviembre de 2014 (2014-11-12))
 - Text layer: html
 - Units: full text (no article headings found)
