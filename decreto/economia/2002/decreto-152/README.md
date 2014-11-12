@@ -1,6 +1,6 @@
 # Decreto 152 de 2002, Ministerio de Economía: ESTABLECE PORCENTAJE DE DESEMBARQUE DE PEJERREY DE MAR COMO FAUNA ACOMPAÑANTE DE ESPECIES QUE INDICA
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200030&idVersion=2002-07-04>
-- Date: 2002-07-04 (LeyChile (BCN), versión «Texto Original» vigente desde el 4 de julio de 2002 (2002-07-04); publicada en el Diario Oficial el 4 de julio de 2002, promulgada el 31 de mayo de 2002)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=200030&idVersion=2014-11-12>
+- Date: 2014-11-12 (LeyChile (BCN), versión «Última Versión» vigente desde el 12 de noviembre de 2014 (2014-11-12))
 - Text layer: html
 - Units: 2
