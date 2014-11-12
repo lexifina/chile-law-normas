@@ -1,0 +1,1 @@
+Artículo 2º: Los estudios de seguridad actualmente vigentes, a que se refiere el Art. 4 del presente decreto, deberán renovarse dentro del plazo de 45 días, contados desde la publicación del presente decreto.
