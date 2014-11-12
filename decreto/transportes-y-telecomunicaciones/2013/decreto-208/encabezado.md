@@ -1,0 +1,4 @@
+MODIFICA DECRETO Nº 170, DE 1985
+Núm. 208.- Santiago, 21 de noviembre de 2013.- Visto: Lo dispuesto en los artículos 32º Nº 6 y 35º de la Constitución Política de la República; la ley Nº 18.059; el decreto con fuerza de ley Nº 1, de 2007, de los Ministerios de Transportes y Telecomunicaciones y de Justicia, que contiene el texto refundido, coordinado y sistematizado de la ley Nº 18.290, de Tránsito; la ley Nº 20.604; el decreto supremo Nº 170, de 1985, del Ministerio de Transportes y Telecomunicaciones, y demás normativa aplicable.
+Considerando: Que es necesario posibilitar que postulantes a licencia de conductor Clase B, que por no entender bien el idioma español no están en condiciones de rendir un examen teórico de conducción satisfactorio, puedan rendir el examen en idioma inglés.
+Decreto:
