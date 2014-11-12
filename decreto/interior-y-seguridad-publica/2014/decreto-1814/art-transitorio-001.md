@@ -1,0 +1,1 @@
+Artículo 1º: Lo dispuesto en los artículos 8 y 10 del párrafo 1º del Título III y del párrafo 2º de este mismo título, deberá ser implementado dentro del plazo de seis meses, contados desde que se publique el presente decreto.
