@@ -1,0 +1,2 @@
+1. Desígnase, a contar de esta fecha, a don Óscar Alfredo Reyes Peña, cédula de identidad número 7.266.223-7, como Presidente del Consejo Nacional de Televisión, de acuerdo a lo establecido en la letra a) del artículo 2º de la ley Nº 18.838.
+2. Por razones impostergables de buen servicio, la persona designada asumirá de inmediato sus funciones, sin esperar la total tramitación del presente decreto.
