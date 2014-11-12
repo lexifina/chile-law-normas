@@ -1,0 +1,3 @@
+1. Modifícase la resolución exenta Nº 739 (V. y U.), de 5 de febrero de 2013 , y sus modificaciones, en la siguiente forma:
+Intercálese en el resuelvo 15, a continuación de la frase "Si el subsidio es a la comunidad de copropietarios" y antes de la frase "los pagos de asistencia técnica y de obras se podrán efectuar contra avance físico en hasta cuatro cuotas de montos iguales, al 25%, 50%, 75% y 100% de la ejecución del proyecto", lo siguiente: "y en casos de subsidios correspondientes al Título III".
+2. Establécese que la resolución exenta Nº 739 (V. y U.), de 2013, se mantendrá vigente en todo lo que no ha sido modificado por la presente resolución.
