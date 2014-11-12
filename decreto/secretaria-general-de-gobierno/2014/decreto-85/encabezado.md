@@ -1,0 +1,4 @@
+DESIGNA A DON ÓSCAR ALFREDO REYES PEÑA COMO PRESIDENTE DEL CONSEJO NACIONAL DE TELEVISIÓN
+Núm. 85.- Santiago, 8 de septiembre de 2014.- Visto: Lo establecido en el artículo 32 Nº 10, de la Constitución Política de la República de Chile; en el artículo 2º, letra a) de la ley Nº 18.838, que crea el Consejo Nacional de Televisión; en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y reuniéndose los requisitos establecidos en la ley.
+Considerando: Que en conformidad a lo establecido en la letra a) del artículo 2º de la ley Nº 18.838, que crea el Consejo Nacional de Televisión, corresponde a la Presidenta de la República la designación del Presidente del Consejo Nacional de Televisión, quien deberá ser una persona cuya idoneidad garantice el debido pluralismo y adecuado funcionamiento del Consejo.
+Decreto:
