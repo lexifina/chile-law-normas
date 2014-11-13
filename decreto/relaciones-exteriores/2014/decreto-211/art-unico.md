@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Convenio entre el Gobierno de la República de Chile y el Gobierno de la República de El Salvador sobre Transporte Aéreo, suscrito en Santiago, el 27 de enero de 2013; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
