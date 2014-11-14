@@ -1,0 +1,1 @@
+1. Acéptase, a contar del 31 de julio de 2014, la renuncia voluntaria presentada por don Álvaro Luis Gallegos Alfonso, RUT 7.487.375-8, en el cargo de Superintendente de la Superintendencia de Pensiones, grado 1° E.F., Planta Jefe Superior del Servicio.
