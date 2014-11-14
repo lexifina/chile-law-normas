@@ -83,3 +83,13 @@ Consumo de Drogas y
 Alcohol - SENDA, en
 todas las regiones
 del país.
+Número Servicio de Emergencia Para tener acceso a
+1413 Fono Emergencia Talagante La recepción de llamadas
+Atendidas por personal
+del Departamento de
+Seguridad e Información
+de la Municipalidad de
+Talagante, respecto de
+situaciones de
+emergencia que ocurran
+en dicha comuna.
