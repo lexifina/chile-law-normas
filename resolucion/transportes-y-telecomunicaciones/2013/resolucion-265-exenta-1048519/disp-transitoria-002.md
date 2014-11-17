@@ -1,0 +1,1 @@
+Artículo Segundo: La Subsecretaría de Telecomunicaciones, mediante estudios teóricos o pruebas experimentales realizadas directamente u obtenidas de la comunidad internacional, de ser necesario podrá establecer medidas de mitigación para prevenir eventuales interferencias.
