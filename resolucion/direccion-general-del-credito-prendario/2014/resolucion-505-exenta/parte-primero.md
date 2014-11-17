@@ -1,0 +1,1 @@
+Primero: Decláranse suspendidas las operaciones de crédito prendario en la Unidad de Matucana a partir del 17 de septiembre de 2014, al ser el último día en que operó con normalidad dicha Unidad, como consecuencia del robo ocurrido en la misma, el día 22 de dicho mes;

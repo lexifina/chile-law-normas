@@ -1,0 +1,1 @@
+Quinto: Téngase presente además, que para los casos en que se debió sustituir la entrega de la especie por la indemnización reglamentaria, se ha considerado como fecha para la correspondiente liquidación el mismo día 17 de septiembre de 2014;
