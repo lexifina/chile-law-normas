@@ -1,0 +1,3 @@
+OTORGA PREMIO NACIONAL DE LITERATURA 2014 A DON ESTEBAN ANTONIO SKARMETA VRANICIC
+Núm. 396.- Santiago, 7 de octubre de 2014.- Visto: Lo dispuesto en los artículos 32 N° 6 y 35 de la Constitución Política de la República de Chile, cuyo texto refundido, coordinado y sistematizado fue fijado por el decreto supremo N° 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; la Ley N° 19.169, sobre Premios Nacionales; la Ley N° 20.713, de Presupuestos del Sector Público para el año 2014; la resolución N° 1.600, de 2008, de la Contraloría General de la República y el Acta de Sesión del Jurado de 22 de agosto de 2014.
+Decreto:
