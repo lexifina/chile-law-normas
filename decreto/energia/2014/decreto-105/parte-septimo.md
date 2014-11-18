@@ -1,0 +1,1 @@
+Séptimo: Las modificaciones introducidas mediante el presente decreto, sólo regirán respecto de los aspectos mencionados, por lo que las demás materias contenidas en el DS Nº 337, de 1997, del Ministerio de Economía, Fomento y Reconstrucción y que no han sido abordadas en este acto administrativo conservarán su plena validez.
