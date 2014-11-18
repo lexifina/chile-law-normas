@@ -1,0 +1,1 @@
+Artículo primero: Desígnase como director de la Empresa Nacional de Minería, en representación de S.E. la Presidenta de la República, por el periodo de tres años a contar de esta fecha, a don Jorge Patricio Palma Cousiño, Ingeniero Civil Industrial, cédula nacional de identidad número 4.336.418-9.
