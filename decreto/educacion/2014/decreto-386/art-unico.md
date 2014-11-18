@@ -1,0 +1,1 @@
+Artículo único: Acéptase, a contar de la fecha del presente decreto, la renuncia voluntaria presentada por don César Andrés Bernasconi Ramírez, RUT N° 6.493.004-4, como representante del Presidente de la República ante el Consejo Superior de la Universidad Tecnológica Metropolitana.
