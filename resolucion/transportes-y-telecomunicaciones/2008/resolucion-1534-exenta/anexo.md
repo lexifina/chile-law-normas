@@ -93,3 +93,11 @@ Talagante, respecto de
 situaciones de
 emergencia que ocurran
 en dicha comuna.
+1409 Fono Emergencia Temuco La recepción de llamadas
+atendidas por personal del
+Departamento de Seguridad
+e Información de la
+Municipalidad de Temuco,
+respecto de situaciones
+de emergencia que ocurran
+en dicha comuna.
