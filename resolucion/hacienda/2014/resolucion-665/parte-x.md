@@ -1,0 +1,2 @@
+Desígnase, a contar desde esta fecha, a don Guillermo Schultz Zambrano, RUT Nº 12.037.066-9, representante permanente del Ministerio de Hacienda en el Consejo de Administración Pesquera, del Ministerio de Economía, Fomento y Turismo.
+La persona designada, por necesidades del Servicio, deberá asumir sus funciones a contar desde la fecha que se le nombra, sin esperar la total tramitación de esta resolución.
