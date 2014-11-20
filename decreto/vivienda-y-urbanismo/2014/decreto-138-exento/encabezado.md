@@ -1,0 +1,4 @@
+APRUEBA PROGRAMA DE EXPROPIACIONES EN LA REGIÓN DE ARICA Y PARINACOTA PARA LA EJECUCIÓN DEL PROYECTO "CONSTRUCCIÓN PUENTE LAS ACACIAS Y VÍAS DE EMPALME, COMUNA DE ARICA", REGIÓN DE ARICA Y PARINACOTA
+Santiago, 13 de noviembre de 2014.- Hoy se decretó lo que sigue:
+Núm. 138 exento.- Visto: El artículo 51 de la ley Nº 16.391; el Nº 1.9 de la parte I del artículo 1º del DS Nº 153 (V. y U.), de 1983; el oficio Ord. Nº 836, de 16 de septiembre de 2014, de la Secretaría Regional Ministerial de Vivienda y Urbanismo Región de Arica y Parinacota; que adjunta el Informe Nº 4, de 15 de septiembre de 2014, de la Jefa Departamento de Desarrollo Urbano e Infraestructura de esa Seremi Minvu, por los cuales se informa favorablemente el plan de expropiaciones materia del presente decreto; y los oficios Ord. Nº 4009/2014, de 25 de septiembre de 2014, y Nº 4243/2014, de 16 de octubre de 2014, ambos del Director (P. y T.) Serviu Región de Arica y Parinacota
+Decreto:
