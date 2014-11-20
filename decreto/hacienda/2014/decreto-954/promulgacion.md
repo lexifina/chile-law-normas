@@ -1,0 +1,2 @@
+Tómese razón, anótese y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Alberto Arenas de Mesa, Ministro de Hacienda.- Luis Felipe Céspedes, Ministro de Economía, Fomento y Turismo.- María Fernanda Villegas Acevedo, Ministra de Desarrollo Social.- Nicolás Eyzaguirre Guzmán, Ministro de Educación.- Javiera Blanco Suárez, Ministra del Trabajo y Previsión Social.
+Lo que transcribo a usted para su conocimiento.- Saluda atte. a usted, Alejandro Micco Aguayo, Subsecretario de Hacienda.
