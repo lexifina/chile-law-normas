@@ -1,0 +1,1 @@
+Modifícase el decreto supremo Nº72, de 2014, del Ministerio de Salud , que designa como Director del Servicio de Salud Antofagasta al Dr. Waldo Bustos Streeter, en el sentido de dejar establecido que la fecha de inicio de su nombramiento es a contar del 24 de marzo de 2014, y no como se menciona en el decreto antes indicado.
