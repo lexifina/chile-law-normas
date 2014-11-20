@@ -1,0 +1,2 @@
+1.- Acéptase la renuncia no voluntaria presentada por el Dr. Ramón Segundo García Gómez, RUN 6.040.943-9, al cargo de Director del Servicio de Salud Valparaíso-San Antonio, Suplente en forma transitoria y provisional, grado 2º EUS, a contar del 1 de agosto de 2014.
+2.- Déjase establecido que el profesional en referencia no se encuentra sujeto a sumario administrativo, ni acogido a reposo preventivo.
