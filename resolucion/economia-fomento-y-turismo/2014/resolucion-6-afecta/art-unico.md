@@ -1,0 +1,1 @@
+Artículo único: Desígnase como integrante del Consejo Directivo del Consejo Nacional de Producción Limpia a doña Ana María Muñoz, Cédula Nacional de Identidad Nº 5.710.471-6, como representante de una Organización de Trabajadores de mayor representatividad del país, conforme al artículo 4º letra g) del decreto Nº 160, de 2012, del Ministerio de Economía, Fomento y Turismo .
