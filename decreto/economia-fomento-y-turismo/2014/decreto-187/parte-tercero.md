@@ -1,0 +1,1 @@
+Artículo tercero: Para efectos de determinar el modo específico de uso del clasificador y para resolver dudas sobre su aplicación, el Instituto Nacional de Estadísticas será el organismo encargado de esta función, para lo cual tendrá todas las atribuciones que le otorga el ordenamiento jurídico, especialmente la ley 17.374.
