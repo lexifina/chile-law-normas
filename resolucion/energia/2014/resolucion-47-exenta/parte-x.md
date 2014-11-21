@@ -1,0 +1,3 @@
+1º Establécese que los calefactores a leña deberán contar con una etiqueta de consumo energético para su comercialización, la cual deberá elaborarse en base a las especificaciones técnicas aprobadas mediante resolución exenta Nº 81, de 27 de octubre de 2014, de la Subsecretaría de Energía, siguiendo la siguiente estructura:
+.
+2º Infórmese a la Superintendencia de Electricidad y Combustibles lo dispuesto en la presente resolución, en atención a lo señalado en el artículo 9º del decreto Nº 64, de 6 de junio de 2013, del Ministerio de Energía, que aprueba reglamento que establece el procedimiento para la elaboración de las especificaciones técnicas de las etiquetas de consumo energético y normas para su aplicación.
