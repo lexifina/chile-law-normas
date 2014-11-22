@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente, en su calidad de reemplazante de doña Bettina Bettati Salvo, ejercerá sus funciones a contar de la dictación del presente acto administrativo, hasta el día 24 de mayo de 2015, no percibiendo remuneración en el ejercicio de sus funciones.
