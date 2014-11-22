@@ -1,0 +1,1 @@
+Artículo tercero: Derógase, una vez publicado el presente acto administrativo, la resolución exenta Nº 2.568, de 19 de junio de 2012, del Consejo Nacional de la Cultura y las Artes , publicada en el Diario Oficial de 19 de julio de 2012.
