@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que, por razones impostergables de buen servicio, las personas designadas, ejercerán sus funciones desde la fecha de dictación de la presente resolución, sin esperar su total tramitación.
