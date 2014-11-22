@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación en calidad de integrante del Consejo del Arte y la Industria Audiovisual y en conformidad a lo dispuesto en el artículo 5º letra l) de la ley 19.981 sobre Fomento Audiovisual, de don Matías Uribe Villarroel, cédula de identidad Nº 14.280.660-6, como representante de la actividad audiovisual regional.
