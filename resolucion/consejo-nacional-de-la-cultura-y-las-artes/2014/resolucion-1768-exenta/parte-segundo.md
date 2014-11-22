@@ -1,0 +1,1 @@
+Artículo segundo: Una vez tramitada, publíquese la presente resolución, por la Secretaría Administrativa y Documental, en el Diario Oficial, fecha en que lo ordenado en el presente acto administrativo entrará en vigencia.
