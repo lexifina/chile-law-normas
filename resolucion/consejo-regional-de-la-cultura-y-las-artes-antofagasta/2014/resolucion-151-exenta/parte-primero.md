@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la renuncia de doña Carla Redlich Herrera, al cargo de integrante del Consejo Regional de Antofagasta, quien fue designada por el Directorio Nacional de este Servicio, formalizado en resolución exenta Nº 824, de 2012, de este Servicio, haciéndose efectiva a contar del día 14 de marzo de 2014.
