@@ -1,0 +1,1 @@
+Artículo primero: Formalízase la designación en calidad de integrante del Consejo del Arte y la Industria Audiovisual y en conformidad a lo dispuesto en el artículo 5º letra d) de la Ley 19.981 sobre Fomento Audiovisual, de don Nicolás Marcos Mladinic Draguicevic, cédula de identidad Nº 15.580.232-4, como representante de la Corporación de Fomento de la Producción (Corfo).
