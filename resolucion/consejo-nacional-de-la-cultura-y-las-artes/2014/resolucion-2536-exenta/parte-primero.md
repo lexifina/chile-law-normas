@@ -1,0 +1,2 @@
+Artículo primero: Desígnase a los siguientes integrantes del Consejo de Fomento de la Música Nacional, en virtud de las propuestas realizadas por las respectivas entidades de carácter nacional más representativas, de conformidad a lo dispuesto en el artículo 4º numerales 7), 8) y 10), de la ley 19.928 sobre Fomento de la Música Chilena, quienes asumen en virtud de las respectivas designaciones por el período legal de dos años contados desde la dictación de la presente resolución:
+.
