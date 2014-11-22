@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que, por razones impostergables de buen servicio, la persona designada ejercerá sus funciones desde la fecha de la respectiva asamblea de rectores, sin perjuicio de la dictación de la presente resolución.
