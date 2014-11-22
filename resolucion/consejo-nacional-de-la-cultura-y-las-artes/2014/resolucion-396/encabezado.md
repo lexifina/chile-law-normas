@@ -1,0 +1,3 @@
+MODIFICA DELEGACIÓN DE FACULTADES QUE INDICA
+Núm. 396.- Valparaíso, 6 de agosto de 2014.- Visto: Las facultades que me confieren la ley Nº 19.891; los artículos 5º y 41 de la Ley Orgánica Constitucional de Bases Generales de la Administración del Estado, cuyo texto refundido, coordinado y sistematizado fue fijado en el decreto con fuerza de ley Nº 1/19.653, de 2000, del Ministerio Secretaría General de la Presidencia; la Ley Nº 19.880; la resolución Nº 268, de 2013, del Consejo Nacional de la Cultura y las Artes, y lo dispuesto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Resuelvo:
