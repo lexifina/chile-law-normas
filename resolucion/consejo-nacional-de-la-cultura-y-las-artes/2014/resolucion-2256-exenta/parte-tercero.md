@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que, por razones impostergables de buen servicio, la persona designada, en el artículo precedente, ejercerá sus funciones desde la fecha de dictación de la presente resolución, sin esperar su publicación en el Diario Oficial.
