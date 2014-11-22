@@ -1,0 +1,1 @@
+Artículo cuarto: Cúmplase por las personas mencionadas en el artículo primero y segundo, con las normas de probidad administrativa, velando por ello el Departamento de Fomento de las Artes y las Industrias Creativas, en coordinación con la Secretaría del Fondo para el Fomento de la Música Nacional.
