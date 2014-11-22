@@ -1,0 +1,2 @@
+I. Dispónese, que la aplicación o programa informático "Sistema Integrado de Gestión Administrativa, SIGA", desarrollado por la Presidencia de la República, se integre al Software Público, www.softwarepublico.gob.cl, administrado por la Unidad de Modernización del Estado y Gobierno Electrónico, dependiente del Ministerio Secretaría General de la Presidencia.
+II. Publíquese la presente resolución en el Diario Oficial de la República, atendido que lo dispuesto en este acto administrativo es de alcance general y tiene efectos sobre terceros.
