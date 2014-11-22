@@ -1,0 +1,1 @@
+Artículo segundo: Cúmplase por las personas mencionadas en el artículo precedente, con las normas de probidad administrativa, velando por ello el Departamento de Fomento de las Artes e Industrias Creativas, en coordinación con la Secretaría del Fondo Nacional de Fomento del Libro y la Lectura.
