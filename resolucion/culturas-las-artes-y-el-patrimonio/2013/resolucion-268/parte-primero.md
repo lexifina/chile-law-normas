@@ -124,19 +124,7 @@ suscripción y aprobación hayan sido delegados en
 los Directores Regionales de este Servicio, de
 conformidad con el literal F), numeral 30), del
 presente artículo;
-21) Suscribir, aprobar, modificar y poner término a
-convenios de colaboración cultural o artística
-relativos a actividades propias del Consejo
-Nacional de la Cultura y las Artes o auspiciadas
-o financiadas por éste, con o sin transferencia
-de recursos, con personas naturales o jurídicas
-de derecho público o privado, tanto nacionales
-como de otros países o con organismos
-internacionales; así como girar letras de cambios
-referidas a estos convenios en caso de extenderse
-este tipo de documentos; y ejecutar las acciones
-que deriven del seguimiento, supervisión y
-control de cumplimiento de estos convenios;
+21) Derogado;
 22) Autorizar fundadamente el pago de pasajes y
 estadías de expertos chilenos y extranjeros, por
 viajes desde y hacia el país, en virtud de
