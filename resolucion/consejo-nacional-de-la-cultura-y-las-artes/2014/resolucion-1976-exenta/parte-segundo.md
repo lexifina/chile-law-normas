@@ -1,0 +1,1 @@
+Artículo segundo: Téngase presente que la persona individualizada en el artículo precedente desempeñará las funciones como consejero titular del Consejo del Arte y la Industria Audiovisual a contar de la fecha de la dictación del presente acto administrativo.
