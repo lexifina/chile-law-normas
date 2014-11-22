@@ -1,0 +1,1 @@
+Artículo tercero: Cúmplase por la persona designada en el artículo primero, con las normas de probidad administrativa, velando por ello el Departamento de Fomento de las Artes e Industrias Creativas, en coordinación con la Secretaría del Fondo de Fomento Audiovisual.
