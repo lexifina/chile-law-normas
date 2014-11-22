@@ -1,0 +1,1 @@
+Artículo tercero: Téngase presente que la persona individualizada en el artículo precedente, en su calidad de reemplazante de Paola Soledad Lagos Labbé, ejercerá sus funciones a contar de la dictación del presente acto administrativo, hasta el día 11 de mayo de 2015, no percibiendo remuneración por parte de este servicio, en el ejercicio de sus funciones.
