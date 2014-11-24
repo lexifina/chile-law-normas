@@ -1,0 +1,1 @@
+Artículo segundo: Una vez publicada en el Diario Oficial la presente resolución y contenido de la Norma Técnica con Exigencias de Seguridad y Calidad de Servicio para el Sistema Interconectado del Norte Grande y Sistema Interconectado Central, publíquese en el sitio web de la Comisión Nacional de Energía.
