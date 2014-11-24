@@ -1,0 +1,1 @@
+Artículo segundo: Las medidas dispuestas en los artículos segundo, cuarto, quinto, sexto y séptimo, del decreto supremo Nº 1.422, de 2014, y en todos los artículos del decreto supremo Nº 1.523, de 2014, serán igualmente aplicables a las comunas de Papudo y Zapallar, de la provincia de Petorca.

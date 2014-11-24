@@ -1,0 +1,1 @@
+Artículo primero: Amplíese la declaración de zonas afectadas por la catástrofe, contenida en el artículo primero del decreto supremo Nº 1.422, de fecha 29 de julio de 2014, del Ministerio del Interior y Seguridad Pública , a contar de la fecha allí señalada, a las comunas de Papudo y Zapallar, de la provincia de Petorca, de la Región de Valparaíso
