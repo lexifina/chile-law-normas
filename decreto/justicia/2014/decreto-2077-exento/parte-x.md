@@ -1,0 +1,1 @@
+Revoca autorización para circular en horas inhábiles, los días sábados en la tarde, domingos y festivos, así como exento de disco distintivo, al automóvil marca Mazda, Modelo Mazda 6 2.0 Sedan AV T, año 2008, placa patente BHRS 19-2, Nº Chasis JM7GG42F581555637, Nº motor LF10432802.
