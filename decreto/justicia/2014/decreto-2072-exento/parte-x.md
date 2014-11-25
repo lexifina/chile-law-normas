@@ -1,0 +1,1 @@
+Revoca autorización para circular en horas inhábiles, los días sábado en la tarde, domingo y festivos, así como exento de disco distintivo, al vehículo Station Wagon marca Suzuki, Modelo Grand Nomade 2.0 GLX Sport, año 2006, Placa patente ZT 5384-0, Nº chasis JS3TD54V174100617, Nº motor J20A-327829.
