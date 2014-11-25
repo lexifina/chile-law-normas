@@ -1,0 +1,2 @@
+1º.- Autorízase la circulación en los días sábado en la tarde, domingo y festivos del vehículo de la Defensoría Penal Pública asignado a la Región de Atacama, marca Hyundai, modelo Sonata YF GLS 2.0 Automático, año 2014, número de patente GTGW-25-8.
+2º.- Exceptúase de la utilización del distintivo que señala el artículo 3º del citado decreto ley Nº 799, de 1974, del Ministerio del Interior, al vehículo de la Defensoría Penal Pública individualizado precedentemente.
