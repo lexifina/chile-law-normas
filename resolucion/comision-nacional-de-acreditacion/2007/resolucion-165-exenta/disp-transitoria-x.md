@@ -1,2 +1,0 @@
-Artículo transitorio.
-Sin perjuicio de la autorización con que cuenten las agencias, durante el año 2008 deberán aplicar en los procedimientos de acreditación los criterios y estándares fijados por la Comisión. A partir del año 2009, entrarán en plena vigencia los procedimientos, criterios y estándares de evaluación diseñados por las agencias y aprobados por la Comisión al autorizar su funcionamiento los que, en todo caso, deberán haber sido comunicados y difundidos ampliamente a las instituciones, con a lo menos seis meses de anticipación.
