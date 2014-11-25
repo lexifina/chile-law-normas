@@ -1,0 +1,1 @@
+Artículo segundo: El presente Reglamento entrará en vigencia a partir de la fecha de su publicación en el Diario Oficial. Se deja sin efecto la resolución exenta Nº 165-3, de 14 de noviembre de 2007 .
