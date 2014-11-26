@@ -1,0 +1,3 @@
+1°.- Acéptase, a contar del 11 de marzo de 2014, la renuncia voluntaria presentada por don Miguel Alberto Araviri Cárcamo, RUN Nº6.565.200-5, al cargo de Secretario Regional Ministerial, grado 04 Escala Única de Sueldos, Planta de Directivos de la Subsecretaría de Servicios Sociales del Ministerio de Desarrollo Social, en la Secretaría Regional Ministerial de Región de Antofagasta.
+2°.- Déjase constancia que la persona antes mencionada no está sujeta a sumario administrativo, ni tiene cargos pendientes.
+3°.- Libéranse los recursos correspondientes de la Partida 21, Capítulo 01, Programa 01, Subtítulo 21-01 "Personal de Planta", del Presupuesto del Ministerio Desarrollo Social para el año 2014.
