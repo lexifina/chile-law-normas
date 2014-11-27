@@ -1,0 +1,1 @@
+Artículo único: Modifícase el Art. 3º del decreto Nº 17, de 2013, del Ministerio de Educación , en el siguiente sentido:En el inciso primero, reemplázase el guarismo "2015" por "2018" y suprímase la frase "y por una sola vez".
