@@ -1,0 +1,2 @@
+Artículo único.- Incorpórese en el Artículo 7° de la resolución Nº1.600, de 2008 , que fija normas sobre exención del trámite de toma de razón, de la Contraloría General de la República, el siguiente numeral nuevo, a continuación del 7.3.3.:
+"7.3.4.- Aprobación de bases de concursos para el ingreso o promoción, en calidad de titular, incluyendo aquellos correspondientes al artículo 8° del Estatuto Administrativo, y exceptuando los referidos a cargos de Alta Dirección Pública.".

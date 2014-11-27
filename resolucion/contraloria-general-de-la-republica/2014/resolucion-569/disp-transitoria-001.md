@@ -1,0 +1,1 @@
+Artículo primero transitorio.- El nuevo artículo 7.3.4. entrará a regir a contar del día de la publicación en el Diario Oficial del presente acto, para los Servicios que indica el artículo primero transitorio de la resolución Nº554, de 2014, de esta Contraloría General.
