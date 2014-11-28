@@ -1,0 +1,1 @@
+Artículo tercero: Por razones impostergables de buen servicio, don Rodrigo Francisco Álvarez Seguel asumirá sus funciones a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.
