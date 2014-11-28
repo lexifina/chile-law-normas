@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 10 de octubre de 2014, a don Rodrigo Francisco Álvarez Seguel, cédula nacional de identidad Nº 12.813.844-7, en el cargo de Director Nacional del Servicio Nacional de Geología y Minería, categoría 1, en calidad de titular.
