@@ -1,0 +1,3 @@
+1º.- Apruébese el siguiente programa de expropiación genérico para el año 2014 y siguientes, en la Región de Los Lagos, en la comuna de Puerto Montt, para la adquisición de terrenos destinados a la materialización del proyecto "Mejoramiento Interconexión Vial Alerce - Puerto Montt, tramo Salvador Zurita - Senda Central" (Código BIP Nº 30108458-0), conforme a Planos elaborados por el Serviu de la Región de Los Lagos, por una superficie aproximada de 93.439,5 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Llanquihue, si lo hubiere.
+3º.- A contar de la referida publicación, el Programa de Expropiaciones que por este acto se aprueba tendrá una vigencia de dos años.
