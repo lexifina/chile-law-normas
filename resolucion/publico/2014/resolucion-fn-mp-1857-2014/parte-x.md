@@ -1,0 +1,1 @@
+Aprobar y poner en vigencia a contar de esta fecha, el nuevo "Reglamento sobre Ley de Lobby del Ministerio Público", texto adjunto a la presente resolución, que se encontrará disponible a contar de esta misma fecha en la página web institucional "Fiscaliadechile.cl".
