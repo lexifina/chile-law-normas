@@ -1,0 +1,3 @@
+1. Concédese personalidad jurídica a la corporación denominada "Organización No Gubernamental de Desarrollo Ahora Idear", que podrá usar también el nombre de "O.N.G. Ahora Idear", con domicilio en la provincia de Santiago, Región Metropolitana de Santiago.
+2. Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que dan testimonio el instrumento protocolizado bajo el Repertorio Nº 15.817-2010, con fecha 17 de agosto de 2010, en la Notaría de Santiago de don Félix Jara Cadot y la escritura pública de fecha 16 de agosto de 2012, otorgada ante el mismo Notario.
+3. Remítase copia del presente decreto al Ministerio de Desarrollo Social.
