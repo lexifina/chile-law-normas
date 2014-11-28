@@ -1,0 +1,3 @@
+1º.- Apruébese el siguiente programa de expropiación genérico para el año 2014 y siguientes, en la Región de Los Lagos, en la comuna de Osorno, para la adquisición de terrenos destinados a la materialización del proyecto "Mejoramiento Avenida Juan Mackenna - Osorno" (Código BIP Nº 30072264-0), conforme a planos elaborados por el Serviu de la Región de Los Lagos, por una superficie aproximada de 11.991 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Osorno, si lo hubiere.
+3º.- A contar de la referida publicación el Programa de Expropiaciones que por este acto se aprueba tendrá una vigencia de dos años.
