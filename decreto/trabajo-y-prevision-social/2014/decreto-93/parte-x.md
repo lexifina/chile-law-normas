@@ -1,0 +1,2 @@
+Primero: Nómbrase, a contar del día 24 de octubre de 2014, a don Pedro Tomás Goic Boroevic, magíster en gestión y políticas públicas, RUT 8.124.186-4, en el cargo de Director Nacional del Servicio Nacional de Capacitación y Empleo, grado 2º de la EUS de la Planta de dicha institución, quien por razones impostergables de buen servicio asumirá sus funciones en la fecha indicada sin esperar la total tramitación del presente decreto.
+Segundo: Don Pedro Tomás Goic Boroevic tendrá derecho a un 90% de asignación de Alta Dirección Pública.
