@@ -1,0 +1,1 @@
+Artículo tercero: Por razones de buen servicio las personas designadas en el artículo anterior deberán asumir sus funciones en la fecha del presente decreto, sin esperar la total tramitación del mismo.
