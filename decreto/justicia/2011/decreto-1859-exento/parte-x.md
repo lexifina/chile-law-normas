@@ -1,0 +1,3 @@
+1.- Concédese personalidad jurídica a la entidad denominada "Organización no Gubernamental de Desarrollo Corporación de Acción Social y Cultural Fénix", que podrá usar también el nombre de "O.N.G. Fénix", con domicilio en la Provincia de Cachapoal, Sexta Región del Libertador General Bernardo O'Higgins.
+2.- Apruébanse los estatutos por los cuales se ha de regir la citada entidad, en los términos que da testimonio el instrumento protocolizado bajo el Nº 3.985-2010, con fecha 25 de noviembre de 2010, en la Notaría de Rancagua, de don Eduardo de Rodt Espinosa.
+3.- Remítase copia del presente decreto al Ministerio de Planificación y Cooperación.
