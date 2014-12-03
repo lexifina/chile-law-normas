@@ -1,0 +1,7 @@
+1.- Asígnense los recursos para la selección del mes de agosto de 2014, según presupuesto establecido en el resuelvo 14 de resolución exenta Nº955, individualizada en el visto 11 y sus posteriores modificaciones y/o aumentos, para el desarrollo de proyectos en Condominios de Viviendas Sociales, que se destinarán al financiamiento de los subsidios y al pago de los servicios de asistencia técnica, según la distribución que a continuación se señala:
+.
+2.- Apruébense las nóminas de postulantes seleccionados para el otorgamiento de subsidios habitacionales correspondientes al mes de septiembre de 2014, de acuerdo a lo dispuesto en el resuelvo número 1 de la resolución exenta Nº955 (V. y U.) de 2014. Estas nóminas se adjuntan y se entenderán formar parte de la presente resolución.
+3.- Fíjase el número de postulantes seleccionados en la Región del Libertador General Bernardo O'Higgins de acuerdo a la distribución regional de recursos consignada en el resuelvo número 14 de la resolución exenta Nº 955, individualizada en el visto 11 del presente acto.
+.
+4.- Publíquese el aviso señalado en el artículo 27 del decreto supremo Nº255 del Ministerio de Vivienda y Urbanismo de 2006 en los términos allí indicados.
+5.- Ofíciese a Serviu Región del Libertador General Bernardo O'Higgins a fin de que proceda a la publicación, según lo señalado en la parte final del artículo 27 del D.S. 255 del Ministerio de Vivienda y Urbanismo del año 2006.
