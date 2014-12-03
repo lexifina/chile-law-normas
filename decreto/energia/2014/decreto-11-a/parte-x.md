@@ -1,0 +1,2 @@
+1º Desígnase, a contar de la fecha del presente decreto supremo, al Sr. Jaime Manuel Tohá González, RUT Nº 4.093.207-0, como Presidente del Consejo Directivo de la Comisión Chilena de Energía Nuclear, de acuerdo a lo dispuesto en la letra a) del artículo 9º de la ley Nº 16.319.
+2º La persona designada anteriormente, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
