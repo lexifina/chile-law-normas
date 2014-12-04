@@ -1,0 +1,7 @@
+APRUEBA MODIFICACIONES AL REGLAMENTO PARA LA APLICACIÓN DEL MECANISMO DE ESTABILIZACIÓN DE PRECIOS DE LOS COMBUSTIBLES, CREADO POR LA LEY Nº 20.765, APROBADO POR DECRETO Nº 1.119, DE 2014
+Núm. 1.790.- Santiago, 7 de noviembre de 2014.- Vistos: Lo dispuesto en los artículos 32 Nº 6 y 35, de la Constitución Política de la República de Chile; en el decreto ley Nº 2.224, de 1978, que crea el Ministerio de Energía y la Comisión Nacional de Energía; en la Ley Nº 20.765, que crea un Mecanismo de Estabilización de Precios de los Combustibles; en la Ley Nº 20.794 que extiende la cobertura del Mecanismo de Estabilización de Precios de los Combustibles, creado por la ley Nº 20.765; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado a firmar "Por orden del Presidente de la República" y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, que fija normas sobre exención del trámite de Toma de Razón, y
+Considerando:
+1. Que, la Ley Nº 20.794 extiende la cobertura del Mecanismo de Estabilización de Precios de los Combustibles creado por la ley Nº 20.765;
+2. Que es necesario adecuar la normativa reglamentaria contenida en el decreto supremo Nº 1.119, de 2014, del Ministerio de Hacienda, a fin de que sea consistente con la extensión de cobertura del Mecanismo de Estabilización de Precios de los Combustibles, y
+3. Que para que opere la extensión de cobertura se requiere reglamentación complementaria que permita su adecuada implementación.
+Decreto:
