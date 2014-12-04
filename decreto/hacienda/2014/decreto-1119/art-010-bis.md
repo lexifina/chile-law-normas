@@ -1,0 +1,1 @@
+Artículo 10º bis.- Sin perjuicio de lo dispuesto en el inciso tercero del artículo 3º de la ley, para el cálculo de la base imponible del impuesto al valor agregado, en el caso de mezclas de gasolina automotriz, se estará, respecto al componente variable del impuesto específico, a lo dispuesto en el número 7) del inciso primero del artículo 8º del presente reglamento.
