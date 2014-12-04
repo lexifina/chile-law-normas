@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre los Gobiernos de la República de Chile y de los Estados Unidos de América relativo a la Asistencia Mutua entre sus Administraciones Aduaneras, suscrito en Washington, D.C., el 30 de junio de 2014; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
