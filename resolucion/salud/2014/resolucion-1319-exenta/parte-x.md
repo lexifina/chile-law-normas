@@ -1,0 +1,6 @@
+I.- Aplíquese restricción de consumo de agua proveniente de la fuente de abastecimiento cuestionada, mientras no se determine la inocuidad de dicha fuente.
+II. Notifíquese a la Ilustre Municipalidad de Quemchi para que abastezca con el vital elemento (agua potable) mientras dure esta emergencia o hasta que se acredite que la fuente elegida para el abastecimiento de la isla esté exenta de riesgo sanitario.
+III.- Difúndase a la población de la isla Tac por parte del personal Municipal y de la Seremi de Salud, las medidas preventivas que incluyan recomendaciones sobre el consumo y uso adecuado de una fuente segura de abastecimiento de agua potable.
+IV.- Envíese copia de la presente resolución a todas las Corporaciones y Departamentos de Salud Municipales de la provincia de Chiloé, como un recordatorio de la obligación de notificar a esta Seremi de Salud, lo establecido en el DS 158 del 2004, sobre enfermedades de notificación obligatoria.
+III.- Publíquese la presente Resolución Sanitaria en el Diario Oficial, y en la página web de esta Autoridad Sanitaria.
+IV.- Las medidas sanitarias decretas en la presente Resolución Sanitaria, serán fiscalizadas por personal inspectivo de esta Autoridad Sanitaria, aplicándose el procedimiento de sanción establecido en el Libro Décimo del Código Sanitario.
