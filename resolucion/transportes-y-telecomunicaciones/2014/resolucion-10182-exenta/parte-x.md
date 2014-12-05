@@ -1,0 +1,3 @@
+1.- Prohíbase, la circulación de todo tipo de vehículos motorizados, desde el 9 de diciembre de 2014 hasta el 9 de septiembre de 2015, en la vía, tramo y sentido de tránsito que a continuación se indica:
+2.- Podrán ingresar excepcionalmente en el tramo señalado, los vehículos de emergencia y los destinados a cumplir funciones en las obras relacionadas con el proyecto "Mejoramiento Integral Infraestructura Ferroviaria, tramo Santiago - Rancagua, Paso Nos, comuna de San Bernardo".
+3.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en la Ley de Tránsito.
