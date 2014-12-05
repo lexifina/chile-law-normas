@@ -1,0 +1,1 @@
+Anótese, publíquese en el Diario Oficial y en los sitios de dominio electrónico de la Subsecretaría de Pesca y Acuicultura y del Servicio Nacional de Pesca y Acuicultura.- Raúl Súnico Galdames, Subsecretario de Pesca y Acuicultura.
