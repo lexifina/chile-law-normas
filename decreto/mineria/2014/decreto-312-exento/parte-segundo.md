@@ -1,0 +1,1 @@
+Artículo segundo: Autorízase al vehículo señalado en el artículo primero del presente decreto para que pueda circular los días sábado, domingo y festivos, de acuerdo a lo establecido en la parte considerativa del presente decreto.
