@@ -1,0 +1,4 @@
+1.- Prohíbase desde las 15:00 hrs. del día 6 de diciembre de 2014 hasta las 00:30 hrs. del día 25 de diciembre de 2014, la circulación de todo tipo de vehículos motorizados en calle Ferrocarril, entre Padre Vicente Irarrázaval y Diagonal Santiago, comuna de Estación Central.
+Podrán circular excepcionalmente en el tramo señalado, los vehículos de emergencia y aquellos vehículos que requieran ingresar o egresar desde su lugar de residencia o estacionamiento habitual.
+2.- Carabineros de Chile, inspectores municipales e inspectores del Ministerio de Transportes y Telecomunicaciones, son los encargados de fiscalizar el estricto cumplimiento de la medida precedentemente descrita, de conformidad a lo dispuesto en el DFL Nº 1, de 2007, citado en Vistos.
+3.- La presente resolución entrará en vigencia a partir de su publicación en el Diario Oficial.
