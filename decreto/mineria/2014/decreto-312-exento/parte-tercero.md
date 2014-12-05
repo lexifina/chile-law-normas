@@ -1,0 +1,1 @@
+Artículo tercero: El vehículo señalado en el artículo primero del presente decreto deberá llevar el disco distintivo fiscal de conformidad a lo dispuesto en el artículo 4º del decreto ley Nº 799, de fecha 6 de diciembre de 1974.
