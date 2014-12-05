@@ -1,1 +1,0 @@
-Artículo segundo: Déjase sin efecto el decreto exento Nº 809, de 29 de mayo de 2006, del Ministerio del Interior, en la parte que autorizó la circulación del vehículo del Ministerio Público asignado a la Fiscalía XI Región de Aysén, vehículo que será dado de baja.
