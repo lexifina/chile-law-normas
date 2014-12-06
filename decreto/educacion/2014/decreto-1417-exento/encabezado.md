@@ -1,0 +1,7 @@
+AUTORIZA CIRCULACIÓN DE VEHÍCULO QUE INDICA, EN TÉRMINOS QUE SEÑALA
+Núm. 1.417 exento.- Santiago, 2 de diciembre de 2014.- Visto: El Ord. Nº 506 de 24 de julio de 2014, del Superintendente de Educación Escolar; el decreto ley Nº 799, de 1974, y sus modificaciones; el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República"; oficio Ord. Nº 779, de 2001, del Ministerio del Interior, que imparte instrucciones sobre autorización de circulación de vehículos, en días y horas inhábiles, y sobre exención de uso de disco distintivo fiscal; oficio circular Nº 26, de 15 de abril de 2003, de los Ministerios de Hacienda e Interior, que imparte instrucciones sobre dotaciones máximas y uso de vehículos institucionales en la Administración del Estado, y la resolución Nº 1.600, de 2008, de la Contraloría General de la República, y
+Considerando:
+- Que, mediante Ord. Nº506, de fecha 24 de julio de 2014, el Superintendente de Educación Escolar, ha solicitado al Ministro de Educación, autorización para que uno de los vehículos de propiedad de dicho Servicio pueda circular sin utilizar el disco distintivo estatal y en días y horas inhábiles.
+- Que, la mencionada solicitud es del todo atendible a fin de que dicha autoridad pueda satisfacer las necesidades de transporte inherentes a las funciones del cargo que desempeña.
+- Que, en virtud de lo anterior, dicto el siguiente:
+Decreto:
