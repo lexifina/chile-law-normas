@@ -1,1 +1,0 @@
-Por resolución exenta Nº 3.385, de 28 de noviembre de 2007, de esta Subsecretaría, rectifícase el numeral 1º de la resolución exenta Nº 2.833 de 2007, de esta Subsecretaría, que autorizó a PESCA CHILE S.A. para continuar desarrollando actividades pesqueras con la nave "Isla Camila" en el sentido de indicar que la referida nave califica como buque fábrica.
