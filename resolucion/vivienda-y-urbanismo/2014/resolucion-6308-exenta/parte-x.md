@@ -1,4 +1,4 @@
-1. Modifícase el resuelvo 1. de la resolución exenta Nº 3.853 (V. y U.), de 2014 , en el sentido de agregar en el punto 1.3, la letra c) siguiente:
+1. Modifícase el resuelvo 1. de la resolución exenta Nº 3.853 (V. y U.), de 2014, en el sentido de agregar en el punto 1.3, la letra c) siguiente:
 c) Para tercera selección, hasta el 12 de diciembre de 2014.
 2. Modifícase el resuelvo 2. de la resolución exenta Nº 3.853 (V. y U.), de 2014, en el sentido de sustituir la tabla inserta en dicho resuelvo, por la siguiente:
 .
