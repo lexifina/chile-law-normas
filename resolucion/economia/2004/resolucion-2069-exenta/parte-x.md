@@ -1,1 +1,0 @@
-Por resolución exenta Nº 2.069, de 4 de agosto de 2004, de esta Subsecretaría, autorízase a PESCA CHILE S.A., para ampliar actividades pesqueras extractivas con la nave "Cote Saint Jacques", en el área marítima comprendida entre el 41°28,6' L.S. y el 57° L.S., donde podrá capturar, por fuera del área de reserva artesanal, con arrastre, el recurso hidrobiológico Cojinoba moteada.
