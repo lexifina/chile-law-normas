@@ -1,6 +1,6 @@
 # Resolución 6308 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 3.853 EXENTA, DE 2014 Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL MES DE AGOSTO, DEL SEGUNDO LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES AÑO 2014, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR, EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, EFICIENCIA ENERGÉTICA, ACONDICIONAMIENTO TÉRMICO, ENTRE OTROS, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1068040&idVersion=2014-10-13>
-- Date: 2014-10-13 (LeyChile (BCN), versión «Texto Original» vigente desde el 13 de octubre de 2014 (2014-10-13); publicada en el Diario Oficial el 13 de octubre de 2014, promulgada el 8 de octubre de 2014)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1068040&idVersion=2014-12-06>
+- Date: 2014-12-06 (LeyChile (BCN), versión «Intermedio» vigente desde el 6 de diciembre de 2014 (2014-12-06))
 - Text layer: html
 - Units: full text (no article headings found)
