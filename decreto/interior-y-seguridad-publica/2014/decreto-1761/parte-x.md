@@ -1,0 +1,1 @@
+Desde el 25 al 31 de octubre de 2014 y mientras permanezca ausente del territorio nacional, me subrogará en el mando supremo de la Nación con el título de Vicepresidente de la República don Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.
