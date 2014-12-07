@@ -1,0 +1,1 @@
+Segundo: Establézcase que la dosis máxima absorbida deberá ser igual o inferior a las dosis máximas especificadas, según la finalidad tecnológica y el tipo de alimento sometido a tratamiento, de modo que ninguna parte del mismo reciba dosis más altas que las señaladas en la tabla incluida en el numerando anterior.
