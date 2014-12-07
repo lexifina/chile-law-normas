@@ -1,0 +1,1 @@
+Tercero: Establézcase que una excepción a lo dispuesto en el numerando anterior lo constituye el límite indicado para reducir el número de ciertos microorganismos patógenos en alimentos pertenecientes a la Clase 6 de la citada tabla, en el que se definió como límite máximo la dosis máxima total media.
