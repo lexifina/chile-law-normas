@@ -1,0 +1,1 @@
+Artículo primero: Créase una Comisión Asesora Ministerial, en adelante también "la Comisión", para analizar propuestas para gravar con impuestos otros alimentos con alto contenido de azúcar, distintos a las bebidas.
