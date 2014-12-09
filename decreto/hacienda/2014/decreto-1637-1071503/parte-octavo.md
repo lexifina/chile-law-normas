@@ -1,0 +1,1 @@
+Artículo octavo: La Comisión fijará, en su sesión constitutiva, las normas necesarias para su funcionamiento. Deberá establecer, a lo menos, un quórum mínimo para su funcionamiento y fijar un calendario para sus sesiones. Los integrantes de la Comisión desempeñarán sus funciones ad honórem.

@@ -1,0 +1,2 @@
+Artículo cuarto: La Comisión será coordinada por el Ministerio de Hacienda, con el apoyo técnico del Ministerio de Salud.
+El Secretario Ejecutivo de la Comisión será don Fernando Dazarola Leichtle, Coordinador Jurídico del Ministerio de Hacienda, quien estará a cargo de conducir el debate, levantar acta de las sesiones que celebre la Comisión, gestionar los acuerdos que esta adopte y brindar el apoyo administrativo que requiera la Comisión.
