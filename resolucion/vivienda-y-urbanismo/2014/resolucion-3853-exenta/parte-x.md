@@ -33,7 +33,7 @@ en el resuelvo 7 de la presente resolución.
 1.3 Título III, Ampliación de la Vivienda, incluyendo proyectos especiales definidos en el resuelvo 5 de esta resolución, destinados a acoger a un Adulto Mayor, o en caso de ser este último el propietario de la vivienda a intervenir, a albergar a uno o más familiares que vengan a residir con él.
 Para participar de este llamado los proyectos deben contar con Certificado de Calificación:
 a) Para primera selección, hasta el 14 de agosto de 2014.
-b) Para segunda selección, hasta el 30 de octubre de 2014.
+b) Para segunda selección, hasta el 10 de noviembre de 2014.
 c) Para tercera selección, hasta el 12 de diciembre de 2014.
 2. Los recursos involucrados para este llamado ser la primera selección de los proyectos postulantes al concurso dispuesto en el resuelvo número 1 de esta resolución, se distribuyen regionalmente según el siguiente cuadro:
 .
