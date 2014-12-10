@@ -69,11 +69,11 @@ origen de las aguas de riego, de los sustratos y
 del material de propagación. Con la información
 precedente el Servicio mantendrá un Registro o
 Lista de viveros y depósitos inscritos.
-2.3 La Solicitud de Inscripción de viveros y depósitos
-deberá presentarse antes del 30 de septiembre en
-el año de establecimiento del vivero y antes de
-iniciar la comercialización de las plantas, para
-los depósitos de plantas.
+2.3 La Solicitud de inscripción de viveros y
+depósitos deberá presentarse antes del último
+día hábil del año de establecimiento del vivero
+y antes de iniciar la comercialización de las
+plantas, para los depósitos de plantas.
 2.4 Los propietarios de viveros y depósitos inscritos
 recibirán de parte del Servicio un código de
 identificación y un documento que acredita la
@@ -218,4 +218,4 @@ Ministerio de Agricultura Nº 195, de 1979, que
 aprueba el Reglamento del decreto ley 1.764, de
 1977, para semillas y plantas frutales; y las
 resoluciones específicas que las regulen.
-5. Deróganse las resoluciones del Servicio Agrícola Nº 1.910, de 1982 , que establece normas para los criaderos, viveros y depósitos de plantas, Nº 1.045, de 1984, que dispone medidas que indica contra bacteriosis en plantas ornamentales, Nº 231, de 1996 , que deroga resoluciones sobre declaración de existencia de plantas y dispone obligación que indica, y Nº 2.954, de 1996 , que modifica la resolución 1.910 sobre normas para criaderos, viveros y depósitos de plantas y deroga resolución 760, de 1989.
+5. Deróganse las resoluciones del Servicio Agrícola Nº 1.910, de 1982, que establece normas para los criaderos, viveros y depósitos de plantas, Nº 1.045, de 1984, que dispone medidas que indica contra bacteriosis en plantas ornamentales, Nº 231, de 1996, que deroga resoluciones sobre declaración de existencia de plantas y dispone obligación que indica, y Nº 2.954, de 1996, que modifica la resolución 1.910 sobre normas para criaderos, viveros y depósitos de plantas y deroga resolución 760, de 1989.
