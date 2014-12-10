@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a la Secretaría Ministerial de Vivienda y Urbanismo y a los Departamentos Municipales respectivos.- Cúmplase y hecho, archívese.- María Luisa España Le-Feuvre, Alcalde.- Sonia Pérez Sepúlveda, Secretario Municipal.
