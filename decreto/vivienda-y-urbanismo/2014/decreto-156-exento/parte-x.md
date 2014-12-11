@@ -1,0 +1,4 @@
+1º.- Compleméntese el decreto exento Nº 176 (V. y U.), de 25 de octubre de 2013 , en el sentido de incorporar dentro del programa de expropiaciones por él aprobado, los siguientes nuevos inmuebles a expropiar para la ejecución del Proyecto "Construcción Parque Urbano Kaukari, 2º Etapa, Copiapó", Código BIP Nº 30126718-0, de conformidad al Plano de Expropiación "Expropiaciones Rivera Río Copiapó", láminas 1 y 2, elaborado a escala 1:1000, por el Serviu Región de Atacama, y que se singularizan a continuación:
+Superficie total aproximada inmuebles a expropiar: 1.826,49 metros cuadrados.
+2º.- El presente decreto se publicará en el Diario Oficial y en un periódico de la provincia de Copiapó, si lo hubiere.
+3º.- A contar de la referida publicación el Programa de Expropiaciones que por este acto se aprueba tendrá una vigencia de dos años.
