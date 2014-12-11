@@ -1,0 +1,1 @@
+1.- Declárase desierto por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 5 EUR- Técnico, dependiente del Servicio de Vivienda y Urbanización, Región de Magallanes y de la Antártica Chilena, con desempeño en la ciudad de Punta Arenas, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de octubre de 2014.
