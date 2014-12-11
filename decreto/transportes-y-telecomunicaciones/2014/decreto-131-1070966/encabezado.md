@@ -1,0 +1,4 @@
+APRUEBA PROCEDIMIENTO Y LAS CONDICIONES PARA SOLICITAR BONO "TARJETA NACIONAL DEL ESTUDIANTE" (TNE) DE LA LEY Nº20.696
+Núm. 131.- Santiago, 28 de abril de 2014.- Visto: Las facultades que me confieren los artículos 24 y 32 Nº6 de la Constitución Política; lo dispuesto en el artículo sexto transitorio de la ley Nº20.696 , que modifica la ley Nº20.378, incrementando los recursos del subsidio y creando el Fondo de Apoyo Regional (FAR); la ley Nº19.477; el decreto supremo Nº212, de 1992, del Ministerio de Transportes y Telecomunicaciones; la resolución Nº1.600, de 2008, de la Contraloría General de la República, y la demás normativa aplicable.
+Considerando: Que es necesario reglamentar el procedimiento y las condiciones para el pago del bono "Tarjeta Nacional del Estudiante (TNE)", establecido en el artículo sexto transitorio de la ley Nº20.696, que modificó la ley Nº20.378, incrementando los recursos del subsidio y creando el Fondo de Apoyo Regional, FAR.
+Decreto:
