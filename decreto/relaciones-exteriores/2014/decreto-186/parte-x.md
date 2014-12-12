@@ -1,0 +1,1 @@
+Acéptase, a contar del 16 de junio de 2014, la renuncia voluntaria presentada por doña María Teresa de Jesús Infante Caffi (RUN Nº 5.027.293-1), al cargo de Directora Nacional de Fronteras y Límites del Estado, con rango de Embajador grado 2º de la EUS, de la Planta de la Dirección Nacional de Fronteras y Límites del Estado.
