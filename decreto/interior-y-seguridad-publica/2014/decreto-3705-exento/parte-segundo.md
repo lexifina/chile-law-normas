@@ -250,15 +250,7 @@ Color Rojo
 I.N.R.V.M. GBLY.26-7
 Patente GBLY.26
 26.- Fiscalía Regional y Fiscalías Locales Región Metropolitana Centro Norte
-Vehículo Automóvil
-Marca Chevrolet
-Modelo SAIL II NB 1.4 LT
-Año 2013
-Motor LCU130720462
-Chassis LSGSA52M7DY159807
-Color Blanco
-I.N.R.V.M. FCGJ.62-6
-Patente FCGJ.62
+Derogado.
 27.- Fiscalía Regional y Fiscalías Locales Región Metropolitana Centro Norte
 Vehículo Minibús
 Marca Mercedes Benz
