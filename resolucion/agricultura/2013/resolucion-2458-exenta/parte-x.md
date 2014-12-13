@@ -8,11 +8,7 @@ nenuphar (Co.: Curculionidae).
 . El envío se encuentra libre de Cydia packardii,
 C. prunivora (Lep.: Tortricidae) y Anarsia
 lineatella (Lep.: Gelechiidae).
-. El envío ha sido sometido a un tratamiento
-fungicida en pre y post cosecha contra Monilinia
-fructicola según el Procedimiento Operacional
-Estándar definido por USDA/APHIS para el control
-de esta plaga.
+. Eliminado.
 . El envío ha sido sometido a un tratamiento
 fitosanitario para el control de Drosophila
 suzukii (Dip.: Drosophilidae).
@@ -41,11 +37,7 @@ resolución.
 . El envío se encuentra libre de Cydia packardii,
 C. prunivora (Lep.: Tortricidae) y Anarsia
 lineatella (Lep.: Gelechiidae).
-. El envío ha sido sometido a un tratamiento
-fungicida en pre y post cosecha contra Monilinia
-fructicola según el Procedimiento Operacional
-Estándar definido por USDA/APHIS para el control
-de esta plaga.
+. Eliminado.
 . El envío ha sido sometido a un tratamiento
 fitosanitario para el control de Drosophila
 suzukii (Dip.: Drosophilidae).
@@ -79,4 +71,4 @@ Además, las instalaciones que realicen el tratamiento cuarentenario, deberán e
 16. El USDA/APHIS deberá comunicar al SAG la aparición en el Estado de California de cualquier brote de Ceratitis spp., Bactrocera spp., Dacus spp., Anastrepha spp., Conotrachelus nenuphar, Rhagoletis indifferens, Rhagoletis fausta y Epiphyas postvittana, y el establecimiento de áreas reglamentadas o áreas bajo cuarentena, en un período no superior a las 96 horas de sucedido el evento.
 17. Los envíos serán inspeccionados a su arribo al país por los profesionales del Servicio Agrícola y Ganadero destacados en el punto de ingreso, quienes verificarán el cumplimiento de los requisitos y condiciones fitosanitarias y, con la documentación adjunta, resolverán su internación.
 18. La infracción a las normas contenidas en esta resolución, será sancionada conforme a lo establecido en el decreto ley Nº 3.557, de 1980, de Protección Agrícola, y por la Ley Nº 18.755, Orgánica del Servicio Agrícola y Ganadero.
-19. Derógase la resolución Nº 4.506, de 2006 , que "Establece requisitos fitosanitarios para internación de frutas frescas que indica desde el Estado de California, Estados Unidos de Norteamérica y deroga resoluciones que señala".
+19. Derógase la resolución Nº 4.506, de 2006, que "Establece requisitos fitosanitarios para internación de frutas frescas que indica desde el Estado de California, Estados Unidos de Norteamérica y deroga resoluciones que señala".
