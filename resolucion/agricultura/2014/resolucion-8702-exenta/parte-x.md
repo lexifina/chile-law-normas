@@ -1,0 +1,3 @@
+1. Modifícase el resuelvo número 2.2. de la resolución Nº 1.295, de 2014 , de este Servicio, que establece requisitos fitosanitarios de importación para material de propagación de las especies que indica, procedentes de Australia, de la siguiente manera:
+a) Elimínase en la parte correspondiente a la especie manzano (Malus spp.), en la letra a. de la columna Declaración Adicional, la frase "y Monilinia fructicola".
+b) Elimínase en la parte correspondiente a las especies duraznero (Prunus persica) y nectarino (Prunus persica var. nucipersica), la letra a. de la columna Declaración Adicional, pasando las actuales letras b, c y d a ser, respectivamente, letras a, b y c.
