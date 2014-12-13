@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº 5.073, de 2012 , que establece requisitos fitosanitarios de importación para material de propagación de las especies que indica, procedentes de Estados Unidos de Norteamérica, en lo siguiente:
+1.1 Elimínase del resuelvo número 1.2, especie cerezo japonés (Prunus serrulata), la segunda viñeta, correspondiente a la declaración adicional establecida para la plaga Monilinia fructicola.
