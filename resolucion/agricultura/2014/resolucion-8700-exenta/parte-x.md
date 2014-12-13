@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº 6.315, de 2013 , de este Servicio, que establece requisitos fitosanitarios de importación de plantas, estacas y ramillas de cerezo (Prunus avium), procedentes de Canadá, en el sentido de eliminar en su resuelvo número 2.2., primer párrafo de la columna Declaración Adicional, la siguiente frase "y Monilinia fructicola", quedando su texto de la siguiente manera:
+"Las plantas fueron inspeccionadas durante la última temporada de crecimiento y encontradas libres de Colletotrichum acutatum".
