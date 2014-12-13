@@ -1,1 +1,0 @@
-Mediante resolución exenta Nº 5.796, de 15 de octubre de 2014, del Servicio Nacional de Capacitación y Empleo, se canceló del Registro de Organismos Técnicos de Capacitación, "Siglo Ltda." RUT Nº 76.010.411-6 y, por ende, quedó sin efecto su correspondiente personalidad jurídica, en virtud de lo dispuesto en el artículo 78 letra c) de la Ley Nº 19.518.
