@@ -1,0 +1,2 @@
+1. Modifícase la resolución Nº 4.214, de 2012 , de este Servicio, que establece requisitos fitosanitarios de importación para plantas, estacas o ramillas de Prunus salicina (ciruelo japonés), Punica granatum (granado) y Pyrus communis (peral europeo), procedentes de Israel, en el sentido de eliminar del cuadro contenido en su resuelvo número 1.2., la siguiente declaración adicional para la especie ciruelo japonés (Prunus salicina):
+"Las plantas derivan de plantas madres que fueron inspeccionadas en el momento óptimo y encontradas libres de Monilinia fructicola".
