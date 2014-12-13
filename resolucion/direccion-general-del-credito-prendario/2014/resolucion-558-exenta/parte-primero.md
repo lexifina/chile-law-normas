@@ -1,0 +1,1 @@
+Primero: Decláranse suspendidas las Operaciones de Crédito Prendario en la Unidad de Rancagua a partir del 7 de noviembre de 2014, al ser el último día en que operó con normalidad dicha Unidad, como consecuencia de los hechos previamente descritos;
