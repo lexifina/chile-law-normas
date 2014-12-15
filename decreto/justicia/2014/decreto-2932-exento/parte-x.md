@@ -1,0 +1,1 @@
+Pónese término al funcionamiento provisional en la comuna de Futaleufú de la Notaría, Conservador y Archivero Judicial de Chaitén, cuyo actual titular es don Jaime Andrés Silva Sciberras, dispuesto mediante decreto Nº 606, de 29 de agosto de 2008 , de este Ministerio, y ordénase su reinstalación en la comuna de Chaitén.
