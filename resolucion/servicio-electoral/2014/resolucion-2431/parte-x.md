@@ -1,0 +1,4 @@
+1º Créase la Circunscripción Electoral denominada "Bajos de Mena" en la comuna de Puente Alto, provincia de Cordillera, Región Metropolitana, cuyo territorio jurisdiccional está delimitado al Norte: por el límite comunal de la comuna La Pintana; al Sur y al Este: por la autopista acceso sur, y al Oeste: por la Av. Santa Rosa.
+2º Modifícase el territorio jurisdiccional de la Circunscripción Electoral de Puente Alto, en el sentido que éste alcanza a todo el territorio comunal, excepto el asignado a la Circunscripción Electoral de Bajos de Mena.
+3º Procédase a la incorporación automática de todos los electores con domicilio electoral en el sector Bajos de Mena, a la Circunscripción Electoral Bajos de Mena.
+4º Publíquese dentro de 5º día en el Diario Oficial y en un periódico de la localidad respectiva.
