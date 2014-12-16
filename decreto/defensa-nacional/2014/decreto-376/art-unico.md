@@ -1,0 +1,2 @@
+Artículo único: Modifícase el decreto supremo (MDN) Nº 203 de 07.Nov.2005, que Aprueba Reglamento de Especialidades para el Personal de la Fuerza Aérea de Chile, en la forma que se señala:
+Agrégase en el artículo 18, letra A.- Oficiales de Línea, Nº 1.- Escalafones de Armas, letra a.- Escalafón del Aire, a continuación de la especialidad "- Oficial Piloto de Guerra", la especialidad "- Oficial Piloto de Aeronaves No Tripuladas".
