@@ -1,6 +1,6 @@
 # Decreto 1887 EXENTO de 2014, Municipalidad de Providencia: AUTORIZA POSTERGACIÓN SELECTIVA DE PERMISOS DE CONSTRUCCIÓN PARA PROYECTOS QUE SE PRESENTEN EN LA DIRECCIÓN DE OBRAS MUNICIPALES Y QUE CONTEMPLEN ALTURAS DE EDIFICACIÓN MAYORES QUE LAS GRAFICADAS EN LOS SIETE PLANOS CORRESPONDIENTES A CADA UNO DE LOS BARRIOS CONTEMPLADOS EN LA MODIFICACIÓN Nº2 EDIFICACIÓN AL PLAN REGULADOR COMUNAL DE PROVIDENCIA 2007 Y DENOMINADOS SEGÚN EL BARRIO "PLANO DE POSTERGACIÓN SELECTIVA DE PERMISOS DE CONSTRUCCIÓN SEGÚN ALTURAS DE LA EDIFICACIÓN EN PISOS Y EN METROS"
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1066803&idVersion=2014-09-16>
-- Date: 2014-09-16 (LeyChile (BCN), versión «Texto Original» vigente desde el 16 de septiembre de 2014 (2014-09-16); publicada en el Diario Oficial el 16 de septiembre de 2014, promulgada el 10 de septiembre de 2014)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1066803&idVersion=2014-12-16>
+- Date: 2014-12-16 (LeyChile (BCN), versión «Intermedio» vigente desde el 16 de diciembre de 2014 (2014-12-16))
 - Text layer: html
 - Units: full text (no article headings found)
