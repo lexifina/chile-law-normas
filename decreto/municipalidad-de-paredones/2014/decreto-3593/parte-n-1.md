@@ -1,0 +1,1 @@
+1. Apruébase el "Plan Regulador de la Comuna de Paredones", en conformidad a lo indicado en la Ordenanza y los Planos PRCP - 01 de la localidad de Paredones, PRCP - 02 de Bucalemu y PRCP - 03 de San Pedro de Alcántara.
