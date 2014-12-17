@@ -1,0 +1,1 @@
+Anótese, comuníquese y transcríbase el presente decreto a las Direcciones y Departamentos Municipales correspondientes y archívese.- Jorge Sammy Ormazábal López, Alcalde.- Patricia Isabel Lorca López, Secretario Municipal.
