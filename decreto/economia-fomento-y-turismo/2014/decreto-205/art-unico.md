@@ -1,0 +1,2 @@
+Artículo único: Sustitúyase el artículo único del decreto Nº 107, de 2012, del Ministerio de Economía, Fomento y Turismo , que instituyó la "Semana de las Empresas de Menor Tamaño" por el siguiente:
+"Institúyese durante el mes de octubre de cada año la "Semana de las Empresas de Menor Tamaño", la que podrá incluir los últimos días de septiembre o comienzos de noviembre para efectos de su cálculo.".
