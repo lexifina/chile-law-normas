@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- RODRIGO JULIÁN PEÑAILILLO BRICEÑO, Vicepresidente de la República.- Katia Trusich Ortiz, Ministra de Economía, Fomento y Turismo Subrogante.- Mahmud Aleuy Peña y Lillo, Ministro del Interior y Seguridad Pública Subrogante.
+Lo que transcribe para su conocimiento.- Saluda atentamente a usted, Katia Trusich Ortiz, Subsecretaria de Economía y Empresas de Menor Tamaño.
