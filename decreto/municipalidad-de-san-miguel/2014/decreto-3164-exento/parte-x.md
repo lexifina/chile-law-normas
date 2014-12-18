@@ -1,0 +1,9 @@
+1º Modifícase el Plan Regulador Comunal de San Miguel, aprobado por decreto exento Nº 2.401, de fecha 16 de noviembre de 2005, publicado en el Diario Oficial del 28 de noviembre de 2005 , y modificaciones posteriores, en el sentido de modificar el artículo 25º de la Ordenanza Local, en lo referente a las normas de la Zona ZU-2 Residencial de Renovación, de la siguiente forma:
+1. Modifíquese el artículo 25º de la Ordenanza Local del Plan Regulador Comunal de San Miguel, en el sentido de agregar luego del último inciso de la Zona ZU-2 la siguiente Norma:
+DISPOSICIÓN ESPECIAL:
+Conforme con las facultades delegadas por la Ordenanza General de Urbanismo y Construcciones, en el polígono delimitado por las calles Soto Aguilar al sur, Ramón Subercaseaux al norte, Ricardo Morales al oriente y Los Castaños al poniente, se podrán emplazar equipamientos medianos de educación superior en predios que enfrentan vías de servicio, colectoras, troncales o expresas.
+2. Elimínese del artículo 25º de la Ordenanza Local del Plan Regulador de San Miguel, la 8ª Disposición complementaria relativa a la zona ZU-2 que señala "Se aplicará, para todos los sistemas de agrupamiento, cuando sea el caso, el inciso tercero del artículo 8º de la presente Ordenanza.".
+2º La modificación al Plan Regulador Comunal de San Miguel, promulgada por el presente decreto, entrará en vigencia a contar de la fecha de su publicación en el Diario Oficial.
+3º La comunidad puede obtener la documentación del expediente de la presente modificación del Plan Regulador Comunal de San Miguel en la Asesoría Urbana, ubicada en el Edificio Consistorial, Gran Avenida 3418, segundo piso.
+4º Publíquese y archívese la presente modificación al Plan Regulador Comunal de conformidad a lo dispuesto en el artículo 2.1.11 de la Ordenanza General de Urbanismo y Construcciones.
+5º Publíquese en la página web de la Municipalidad.
