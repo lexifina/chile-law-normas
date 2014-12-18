@@ -1,0 +1,1 @@
+Anótese, comuníquese y publíquese en el Diario Oficial y en la página web del Servicio de Aduanas.- Gonzalo Pereira P., Director Nacional de Aduanas.- María Paz Mendia Ramírez, Secretaria General de Aduanas.
