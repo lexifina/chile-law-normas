@@ -1,2 +1,0 @@
-Por decreto exento de Educación Nº 1.281 de 13 de septiembre de 2005, se ha aprobado al Colegio Antártica Chilena, comuna de Vitacura, Región Metropolitana, un plan de estudio bilingüe para los cursos de 1º a 8º año (NB.1, NB.2, NB.3, NB.4, NB.5 y NB.6) de Enseñanza Básica, el que se aplicará a contar del año escolar 2006.
-Además, se aprueba el programa de estudio del Subsector de Aprendizaje de Filosofía para niños de 1º a 8º año de Enseñanza Básica.
