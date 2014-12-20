@@ -1,0 +1,1 @@
+Artículo 24º transitorio: Las agencias acreditadoras cuya autorización de funcionamiento expira dentro del primer semestre del año 2015, podrán iniciar un nuevo proceso de autorización, hasta tres meses antes de que ésta termine.
