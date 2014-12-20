@@ -1,6 +1,6 @@
 # Resolución 1608 EXENTA de 2007, Ministerio de Economía, publicado el 31 de mayo de 2007
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=261241&idVersion=2007-05-31>
-- Date: 2007-05-31 (LeyChile (BCN), versión «Texto Original» vigente desde el 31 de mayo de 2007 (2007-05-31); publicada en el Diario Oficial el 31 de mayo de 2007, promulgada el 23 de mayo de 2007)
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=261241&idVersion=2014-12-20>
+- Date: 2014-12-20 (LeyChile (BCN), versión «Última Versión» vigente desde el 20 de diciembre de 2014 (2014-12-20))
 - Text layer: html
 - Units: full text (no article headings found)
