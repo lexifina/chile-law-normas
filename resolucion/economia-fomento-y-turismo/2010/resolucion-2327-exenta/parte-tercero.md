@@ -1,1 +1,0 @@
-Artículo tercero: El incumplimiento de la presente resolución será sancionado con arreglo a lo dispuesto en los Títulos IX y X de la Ley General de Pesca y Acuicultura, en relación al artículo 77 del DS Nº 319, de 2001, del Ministerio de Economía, Fomento y Reconstrucción, hoy Ministerio de Economía, Fomento y Turismo.
