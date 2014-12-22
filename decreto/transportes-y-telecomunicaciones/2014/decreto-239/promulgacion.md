@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Nicolás Eyzaguirre Guzmán, Ministro de Educación.- Luis Felipe Céspedes Cifuentes, Ministro de Economía, Fomento y Turismo.- Andrés Gómez-Lobo Echenique, Ministro de Transportes y Telecomunicaciones.
+Lo que transcribo para su conocimiento.- Saluda a Ud., Juan Matías Sime Zegarra, Jefe División Administración y Finanzas.
