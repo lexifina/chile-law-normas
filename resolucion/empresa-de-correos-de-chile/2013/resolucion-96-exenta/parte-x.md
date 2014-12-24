@@ -53,15 +53,14 @@ g) Condiciones:
 . Para la contratación de este servicio, el Cliente deberá aceptar los
 Términos y Condiciones señalados en www.micitybox.cl.
 h) Indemnizaciones:
-. Cuando un envío se extravíe, sufra averías o sea despojado de su
-contenido o de parte de él, el cliente, entendiendo por tal, quien
-arrienda el apartado postal, tendrá derecho a que la Empresa de Correos
-de Chile le pague una indemnización de 100% del monto real de la
-pérdida, avería o despojo, con tope de 35 UF, siempre que el cliente
-haya pre alertado el envío, conforme a lo señalado en los "términos y
-condiciones del servicio" y acredite el contenido y su valor.
-. En cualquier otro caso, el extravío, avería o despojo del contenido
-del envío o de parte de él se indemnizará con 3 UF.
+. Indemnizaciones: Cuando un
+envío se extravíe, sufra averías o
+sea despojado de su contenido o de parte de él, el cliente,
+entendiendo por tal, quien arrienda el apartado postal,
+tendrá derecho a que la Empresa de Correos de Chile le
+pague una indemnización, de acuerdo a las condiciones
+estipuladas en la normativa de cada servicio postal con
+el cual fue despachado el envío desde el origen.
 i) Prohibiciones y Restricciones:
 Quedan excluidos de los servicios de la Empresa de Correos Chile todos aquellos envíos cuyo contenido esté prohibido, según lo expuesto en el artículo 73 del decreto supremo Nº 5.037, de 1960, del Ministerio del Interior:
 . Los envíos que por su texto, forma, mecanismo o aplicación, sean
