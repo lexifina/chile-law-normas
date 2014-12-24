@@ -1,0 +1,7 @@
+NOMBRA A DON HERNÁN ANDRÉS FRIGOLETT CÓRDOVA EN CARGO DE TESORERO GENERAL DEL SERVICIO DE TESORERÍAS
+Núm. 1.600.- Santiago, 13 de octubre de 2014.- Vistos: Lo dispuesto en los artículos 24, 32 Nº 10 y 35 de la Constitución Política de la República; el artículo 31 del DFL Nº 1/19.653, del Ministerio Secretaría General de la Presidencia, de 2000, que Fija Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.575, Orgánica Constitucional de Bases Generales de la Administración del Estado; los artículos 4 y 14, del DFL Nº 1, de Hacienda, de 1994; los artículos 7, 12 y 13 del DFL Nº 29, de 2004, del Ministerio de Hacienda, que Fija Texto Refundido, Coordinado y Sistematizado de la ley Nº 18.834, sobre Estatuto Administrativo; el DFL Nº 39, del Ministerio de Hacienda, de 2003; los artículos cuadragésimo octavo y siguientes de la ley Nº 19.882; los decretos supremos de Hacienda Nos 39 de 2003, 1.005 de 2007 y 450 de 2014; el oficio Gab. Pres. Nº 1.662, de 10 de septiembre de 2014; la resolución Nº 1.600, de la Contraloría General de la República, de 2008; y
+Considerando:
+1.- Que, la Dirección Nacional del Servicio Civil ha convocado el concurso público para proveer el cargo de Tesorero General del Servicio de Tesorerías;
+2.- Que, el referido concurso fue aprobado por dicha Dirección Nacional;
+3.- Que, en uso de las facultades constitucionales y legales que me confiere el ordenamiento jurídico, he resuelto nombrar en el cargo señalado, a la persona que más adelante se indica, dicto el siguiente,
+Decreto:
