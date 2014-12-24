@@ -1,0 +1,1 @@
+PRIMERO: Otorgase un plazo de tres meses a contar de la fecha de publicación de esta ordenanza en la página web del municipio, para que los habitantes de la comuna tomen conocimiento de la nueva normativa comunal en materia de regulación de sonidos y ruidos molestos.
