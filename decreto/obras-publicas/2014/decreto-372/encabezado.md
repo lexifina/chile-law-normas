@@ -1,0 +1,17 @@
+DECLARA ZONA DE ESCASEZ A LAS COMUNAS DE LA HIGUERA, LA SERENA, COQUIMBO, PAIHUANO, VICUÑA, RÍO HURTADO, OVALLE, PUNITAQUI, COMBARBALÁ, ILLAPEL, LOS VILOS, CANELA Y SALAMANCA, REGIÓN DE COQUIMBO
+Núm. 372.- Santiago, 6 de agosto de 2014.- Vistos:
+1) El oficio Ord. Nº 683, de 28 de julio de 2014, de la Intendenta de la Región de Coquimbo;
+2) El Informe Técnico denominado "Informe Condiciones Hidrometeorológicas Comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Ovalle, Punitaqui, Combarbalá, Illapel, Los Vilos, Canela y Salamanca", de 4 de agosto de 2014, de la Dirección General de Aguas;
+3) El decreto MOP Nº 154, de 27 de febrero de 2014, que declara como zonas de escasez hídrica a la comuna de Monte Patria, provincia de Limarí, Región de Coquimbo;
+4) El oficio Ord. DGA Nº 371, de 5 de agosto de 2014, del Director General de Aguas;
+5) El decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República";
+6) La resolución DGA Nº 1.674, de 12 de junio de 2012, que deja sin efecto la resolución DGA Nº 39, de 1984 y establece los criterios para calificar épocas de extraordinaria sequía;
+7) Las facultades que me concede el artículo 314 inciso 1º del Código de Aguas, y
+Considerando:
+1.- Que, por medio del oficio Ord. Nº 683, de 28 de julio de 2014, la Intendenta de la Región de Coquimbo, solicita declarar zona de escasez a las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Ovalle, Punitaqui, Combarbalá, Illapel, Los Vilos, Canela, Salamanca y Monte Patria, Región de Coquimbo, con el propósito de dotar de agua potable a la población de 50 localidades dispersas en las comunas señaladas precedentemente, mediante la implementación de planes y medidas de excepción, para reducir al mínimo los daños generales de la escasez hídrica.
+2.- Que, mediante decreto MOP Nº 154, de 27 de febrero de 2014, se declaró como zonas de escasez hídrica a la comuna de Monte Patria, provincia de Limarí, Región de Coquimbo, decreto que a la fecha aún se encuentra vigente, razón por la cual no se incluirá en el presente decreto.
+3.- Que, según la calificación previa realizada en el Informe Técnico denominado "Informe Condiciones Hidrometeorológicas Comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Ovalle, Punitaqui, Combarbalá, Illapel, Los Vilos, Canela y Salamanca", de 4 de agosto de 2014, de la Dirección General de Aguas, se concluye que las comunas analizadas se encuentran afectadas por una sequía de carácter extraordinaria.
+4.- Que, el Director General de Aguas mediante el oficio Ord. DGA Nº 371, de 5 de agosto de 2014, solicita se declare zona de escasez a las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Ovalle, Punitaqui, Combarbalá, Illapel, Los Vilos, Canela y Salamanca, Región de Coquimbo.
+5.- Que, el artículo 314 inciso 1º del Código de Aguas , dispone que el Presidente de la República, a petición o con informe de la Dirección General de Aguas, podrá, en épocas de extraordinaria sequía, declarar zonas de escasez por períodos máximos de seis meses, no prorrogables.
+6.- Que, teniendo presente los antecedentes previamente indicados, procede declarar zona de escasez a las comunas de La Higuera, La Serena, Coquimbo, Paihuano, Vicuña, Río Hurtado, Ovalle, Punitaqui, Combarbalá, Illapel, Los Vilos, Canela y Salamanca, Región de Coquimbo.
+Decreto:
