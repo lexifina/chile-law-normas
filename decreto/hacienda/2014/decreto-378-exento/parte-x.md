@@ -1,0 +1,3 @@
+1.- Establécese como subrogante en el cargo de Tesorero General de la República, para el caso de ausencia o impedimento del titular al Sr. Sergio Cristián Palma Arancibia, cédula nacional de identidad Nº 7.016.527-9, Jefe de la División Finanzas Públicas, grado 3 de la Escala Única de Sueldos, estamento directivo.
+2.- Por razones impostergables de buen servicio, el orden de subrogación que se establece en el numeral anterior, regirá a contar de la fecha del presente decreto, sin esperar la total tramitación del mismo.
+3.- Déjese sin efecto el decreto exento Nº 230, de 15 de noviembre de 2013, del Ministerio de Hacienda , que establece el anterior orden de subrogación del cargo de Tesorero General de la República.
