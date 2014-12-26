@@ -1,0 +1,1 @@
+3º Publíquese la presente resolución, una vez totalmente tramitada, en la página web institucional para así dar cumplimiento a la normativa de transparencia activa contenida en la ley Nº 20.285, sobre Acceso a la Información Pública.
