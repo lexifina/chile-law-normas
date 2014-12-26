@@ -1,0 +1,4 @@
+Primero.- Modifíquese la resolución exenta Nº 544, de fecha 03.10.2014 , de esta Seremi, en la siguiente forma:
+Reemplázase en el resuelvo 1. la oración "Los postulantes serán seleccionados por la Secretaría Regional Ministerial de Vivienda y Urbanismo (Seremi) mensualmente, mediante resolución, a partir del mes de noviembre de 2014, si cuentan con calificación hasta el último día hábil del mes que precede la selección. La primera selección se realizará con los proyectos que cuenten con calificación respectiva al 30 de octubre de 2014.", por el siguiente: "Sólo podrán postular a las respectivas selecciones de este llamado los proyectos que cuenten con Certificado de Calificación otorgado por el Serviu, antes de las siguientes fechas de cierre de los procesos de postulación:
+Primera selección: 05 de diciembre de 2014.
+Segunda selección: 19 de diciembre de 2014".
