@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación, a contar del 1º de enero de 2015 de la Patente de Alcoholes que a continuación se individualiza, toda vez, que su titular la sociedad Areas S.A. Chile Limitada, Rut Nº 77.535.730-4, no ejerce la actividad en el local de Av. Presidente Kennedy Nº 5413, local 53 (Mall Parque Arauco) para la cual le fue otorgada la patente:
+Rol Nº 400888- K Expendio de Cerveza
+2. El Departamento de Patentes Municipales, practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, las patentes de alcoholes singularizadas en el Nº 1 precedente.
+3. Publíquese, el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, ley de bases de los procedimientos administrativos que rigen los actos de los Órganos de la Administración del Estado.
