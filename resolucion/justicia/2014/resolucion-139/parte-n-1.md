@@ -1,0 +1,1 @@
+1º Formalízase el acuerdo del Consejo Nacional de Licitaciones de la Defensa Penal Pública de sesión Nº 74ª, de fecha 17 de octubre de 2014, que aprueba las modificaciones a las actuales bases de licitación de defensa penal para las licitaciones públicas del servicio de defensa penal.
