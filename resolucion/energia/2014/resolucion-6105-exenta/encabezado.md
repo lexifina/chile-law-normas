@@ -1,0 +1,13 @@
+APRUEBA MODIFICACIÓN DE PROTOCOLO DE ANÁLISIS Y/O ENSAYOS PARA CERTIFICAR EL PRODUCTO ELÉCTRICO QUE INDICA
+Núm. 6.105 exenta.- Santiago, 1 de diciembre de 2014.- Visto: Lo dispuesto en la Ley Nº 18.410, Orgánica de esta Superintendencia; el decreto supremo Nº 298, de 2005, del Ministerio de Economía, Fomento y Reconstrucción, que aprueba el Reglamento para la Certificación de Productos Eléctricos y de Combustibles; y en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón.
+Considerando:
+1º Que, mediante la resolución exenta Nº 32, de fecha 04.02.1988, del Ministerio de Economía, Fomento y Reconstrucción, se estableció, entre otros, que el producto eléctrico que se indica a continuación, para su comercialización en el país, debe contar con su respectivo Certificado de Aprobación, otorgado por un Organismo de Certificación autorizado por esta Superintendencia:
+. Plancha
+2º Que mediante la resolución exenta Nº 74, de fecha 16.01.2007, se aprobó el protocolo de ensayos correspondiente a la certificación del siguiente producto eléctrico:
+Protocolo Área Producto Normas de Referencia
+PE Nº 1/02
+Fecha 08.01.2007 Seguridad Plancha IEC 60335-2-3
+3º Que, de acuerdo a lo dispuesto en el artículo 3º, Nº 14, de la ley Nº 18.410, corresponde a esta Superintendencia establecer las pruebas y ensayos, señaladas en los protocolos, que deben realizar los laboratorios o entidades de control de seguridad y calidad, para otorgar los Certificados de Aprobación a los productos, máquinas e instrumentos, equipos, artefactos, aparatos y materiales eléctricos, de gas y de combustibles líquidos que cumplan con las especificaciones de seguridad, eficiencia energética y/o calidad establecidas y no constituyan peligro para las personas o cosas.
+4º Que, en la tramitación de las modificaciones del presente protocolo de ensayos se ha dado cumplimiento a lo dispuesto en el decreto supremo Nº 77, de 2004, del Ministerio de Economía, Fomento y Reconstrucción; por lo que los protocolos de ensayos fueron puestos en consulta pública nacional e internacional, por un período de tiempo comprendido entre el 28.07.2014 y el 30.09.2014, recibiéndose observaciones y comentarios que fueron analizados en el Comité Técnico realizado por esta Superintendencia el día 04.11.2014.
+5º Atendido que las exigencias sobre los productos no se alteran, modificándose únicamente cuestiones de control y seguimiento, esta Superintendencia definió modificar el citado Protocolo, con el objetivo de dar una mayor Seguridad y que estos productos no constituyan peligro para las personas o cosas.
+Resuelvo:
