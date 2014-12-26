@@ -1,0 +1,4 @@
+1. Procédase en los registros del Departamento de Patentes Municipales a la anotación de No Renovación, a contar del 1º de enero de 2015 de la Patente de Alcoholes que a continuación se individualiza, toda vez, que su titular la sociedad Comercial Bahamondes y Compañía Limitada, Rut Nº 76.096.606-1, no ejerce la actividad en el local de Av. Apoquindo Nº 4400, local 105 (Subcentro Metro Escuela Militar), para la cual le fue otorgada la patente:
+Rol Nº 401389- 1 Expendio de Cerveza
+2. El Departamento de Patentes Municipales, practicará las anotaciones correspondientes, procediendo a retirar del rol respectivo, las patentes de alcoholes singularizadas en el Nº 1 precedente.
+3. Publíquese el presente decreto en el Diario Oficial de acuerdo a lo establecido en los artículos 45 y 48 letra c) de la ley Nº 19.880, ley de bases de los procedimientos administrativos que rigen los actos de los órganos de la administración del Estado.
