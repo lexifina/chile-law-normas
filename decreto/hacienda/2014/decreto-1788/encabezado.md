@@ -1,0 +1,7 @@
+DECLARA PROCEDENCIA DEL CRÉDITO FISCAL QUE INDICA
+Núm. 1.788.- Santiago, 5 de noviembre de 2014.- Vistos: La solicitud del Cuerpo de Bomberos de Ñuñoa, de 14 de agosto de 2014; lo dispuesto en el inciso segundo del artículo 21 del decreto ley Nº 910, de 1975; lo informado por el Servicio de Impuestos Internos mediante oficio ordinario Nº 1.919, de 23 de octubre de 2014; lo establecido en el artículo 1º, numeral VI, del decreto supremo Nº 19, del Ministerio Secretaría General de la Presidencia de 2001; los demás antecedentes acompañados, y
+Considerando:
+Que, el "Cuerpo de Bomberos de Chile", es de aquellas instituciones que menciona expresamente el inciso segundo del artículo 21 del decreto ley Nº 910, de 1975.
+Que, el inmueble cuya construcción se ha contratado, corresponde a la construcción de la "Ampliación y Remodelación del Cuartel de la Quinta Compañía del Cuerpo de Bomberos de Ñuñoa", destinado a los fines propios de la institución en el inmueble ubicado en calle Avenida Grecia Nº 2483, Comuna de Ñuñoa, Santiago.
+Que, el contrato de construcción acompañado, celebrado con fecha 5 de mayo de 2014, entre don Denis Cohn Malschafsky, en representación del Cuerpo de Bomberos de Ñuñoa y don José Manuel Ramsay Pons, en representación de la Sociedad Constructora e Inmobiliaria SYR Ltda., es un contrato general de construcción a suma alzada, de aquellos a que se refiere el inciso segundo del artículo 21 del decreto ley Nº 910, de 1975, para el otorgamiento del beneficio que contempla dicha norma legal.
+Decreto:
