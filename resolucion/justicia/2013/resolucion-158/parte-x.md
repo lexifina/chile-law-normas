@@ -11,11 +11,11 @@ a) Mediante funcionarios pertenecientes al servicio, denominados
 b) Mediante defensores, que tengan la calidad de tales, en virtud de
 los procesos de licitación, que hayan suscrito el contrato
 respectivo con la Defensoría.
-A ellos corresponde la calidad de defensores penales públicos y les compete efectuar la defensa de los derechos de las personas imputadas de la comisión de hechos ilícitos, asegurando que la persecución y enjuiciamiento criminal se realicen bajo los principios del debido proceso y la presunción de inocencia.
+A ellos corresponde la calidad de defensores penales públicos y les compete efectuar la defensa de los derechos de las personas imputadas de la comisión de hechos ilícitos, asegurando que la persecución y enjuiciamiento criminal se realicen bajo los principios del debido proceso y la presunción de inocencia, como asimismo, velando por que el cumplimiento de las eventuales condenas se verifique bajo estricto respeto a las condiciones impuestas por ésta y la legalidad que debe guiar su efectiva ejecución
 1.2. DE LA DEFENSORIA PENAL PÚBLICA
 La Defensoría Penal Pública es un servicio público descentralizado funcionalmente y desconcentrado territorialmente, dotado de personalidad jurídica y patrimonio propio, sometido a la supervigilancia del Presidente de la República a través del Ministerio de Justicia, que tiene por finalidad proporcionar defensa penal a los imputados o acusados por un crimen, simple delito o falta que sea de competencia de un juzgado de garantía o de un tribunal de juicio oral en lo penal y de las respectivas cortes, en su caso, y que carezcan de abogado.
 1.3. DE LA NATURALEZA Y ALCANCE DE LAS PRESENTES BASES
-El presente marco administrativo, constituye las Bases Administrativas y Técnicas para las licitaciones establecidas en la Ley N° 19.718, las que han sido aprobadas por el Consejo de Licitaciones de la Defensa Penal Pública, las que deben ser complementadas para cada licitación de acuerdo al formato y la información señalada en el Anexo N°1 de las presentes.
+El presente marco administrativo, constituye las Bases Administrativas y Técnicas para las licitaciones establecidas en la ley Nº 19.718, las que han sido aprobadas por el Consejo de Licitaciones de la Defensa Penal Pública, las que deben ser complementadas para cada licitación de acuerdo al formato y la información señalada en el Anexo Nº 1 de las presentes bases.
 Las Defensorías Regionales efectuarán sus llamados conforme a estas Bases.
 Toda referencia a las "bases", se entiende efectuada tanto a las Bases Administrativas como a las Bases Técnicas.
 II. DISPOSICIONES GENERALES
@@ -82,8 +82,10 @@ turnos, cobertura u otras similares;
 d) La posibilidad de efectuar ofertas parciales sobre el porcentaje
 señalado en la letra anterior y la exigencia de mínimos o máximos en
 los abogados a proponer;
-e) Indicación de si en la localidad que se licita el servicio, éste se
-extenderá desde la primera audiencia judicial;
+e) Indicación de si en la localidad que se licita el servicio, éste
+se extenderá desde primera audiencia judicial, o, en su caso,
+indicación de la etapa procesal que se licita en la localidad
+correspondiente;
 f) El monto de recursos disponibles para la adjudicación y posterior
 pago del contrato.
 g) El monto de recursos que se reserva para el pago variable trimestral;
@@ -119,8 +121,10 @@ La publicación de este llamado se efectuará en el Sistema de Información de C
 3.2. DEL CALENDARIO DE LA LICITACIÓN
 La licitación de defensa penal pública se sujetará al siguiente calendario tipo:
 .
+(*) Fecha estimativa de conformidad con lo previsto por la resolución Nº 1.600 de 2008, de la Contraloría General de la República.
+(**) Fecha estimativa, según lo dispuesto en el punto 6.13 de las presentes bases.
 3.3. DE LA REUNIÓN INFORMATIVA Y TÉCNICA
-A fin de entregar información sobre el proceso licitatorio, la preparación de ofertas y la ejecución del contrato, de modo de asistir a una mejor formulación de las mismas, el Anexo 1 señalará la fecha y hora de una reunión informativa y técnica a realizarse en el marco del proceso.
+A fin de entregar información sobre el proceso licitatorio, la preparación de ofertas y la ejecución del contrato, de modo de asistir a una mejor formulación de las mismas, el Anexo 1 señalará la fecha y el lugar de una reunión informativa y técnica a realizarse en el marco del proceso.
 3.4. DE LAS CONSULTAS, RESPUESTAS Y ACLARACIONES
 Los oferentes podrán formular consultas a las bases a través del foro que estará habilitado en el portal de ChileCompra, www.mercadopublico.cl, dentro del plazo señalado en el calendario de la licitación.
 No se aceptarán ni se responderán consultas planteadas por un conducto diferente, o fuera del plazo señalado.
@@ -130,7 +134,7 @@ Las respuestas y aclaraciones que se formulen no podrán modificar lo dispuesto 
 Todas las comunicaciones que deban efectuarse con motivo de esta licitación pública, se harán por medio del portal de internet de ChileCompra, www.mercadopublico.cl.
 Los plazos de días establecidos en las presentes bases son de carácter hábil. Así, se considerarán inhábiles los sábado, domingo y festivos. Los plazos que se cumplieren en día inhábil, se prorrogarán al día hábil siguiente.
 3.6.DE LA RECEPCIÓN Y APERTURAS DE LAS OFERTAS
-Las ofertas deberán presentarse en formato electrónico a través del portal de Internet de ChileCompra, www.mercadopublico.cl, no estarán sujetas a condición alguna y serán de carácter irrevocable. Excepcionalmente, la Garantía de Seriedad de la Oferta a que se refiere el punto 4.3. de estas bases podrá entregarse materialmente en soporte papel, dentro del plazo para el cierre de recepción de ofertas, de acuerdo al calendario señalado en el punto 3.2. de estas bases, en la Oficina de Partes de la Defensoría Regional respectiva, hasta la hora del cierre de recepción de ofertas señalada en el calendario.
+Las ofertas deberán presentarse en formato electrónico a través del portal de internet de ChileCompra, www.mercadopublico.cl, no estarán sujetas a condición alguna y serán de carácter irrevocable. Excepcionalmente, la Garantía de Seriedad de la Oferta a que se refiere el punto 4.3. de estas bases podrá entregarse materialmente en soporte papel, dentro del plazo la recepción de ofertas, de acuerdo al calendario señalado en el punto 3.2. de estas bases, en la Oficina de Partes de la Defensoría Regional respectiva.
 La Defensoría podrá aumentar el plazo para el cierre de la recepción de las ofertas cuando el número de oferentes recibidos fuere inferior a tres. Dicha extensión se hará mediante resolución del Defensor Nacional publicada en el portal de internet de ChileCompra al menos 24 horas antes del cierre inicial programado. La prolongación de cierre será de 5 días y significará un aumento equivalente para los plazos de apertura de la oferta técnica y económica.
 La apertura de las ofertas se hará en dos etapas, liberándose primero la oferta técnica y en una fecha posterior la oferta económica, la que sólo se efectuará en relación a los oferentes que hubiesen calificado su oferta técnica, conforme lo indicado en los números 5.2. y 5.5. de estas bases, y en las fechas señaladas en el calendario de la licitación.
 3.7. DE LA EVALUACIÓN GENERAL DE LOS DEFENSORES PENALES PÚBLICOS
@@ -172,7 +176,7 @@ f. No inscripción en el Registro Electrónico Oficial de Proveedores del
 Estado dentro del plazo señalado en el punto 7.4. de estas bases.
 La garantía de seriedad de la oferta entregada por el oferente cuya oferta haya sido aceptada, se le devolverá una vez que suscriba el contrato correspondiente y contra la recepción conforme de la garantía de fiel cumplimiento del contrato.
 A los participantes no adjudicados, se les devolverá la garantía una vez suscrito el respectivo contrato con el adjudicatario, pudiendo ser retirada por quienes no les haya sido adjudicada la licitación, dentro de los 10 días posteriores a la fecha de la total tramitación de la resolución que apruebe el contrato con el adjudicatario, en la misma dirección en que fue ingresada. Respecto de los oferentes que hubieren sido eliminados en la etapa de evaluación general y rechazo inmediato de las ofertas a que se refiere el punto 5.4. de estas bases, la boleta podrá ser retirada dentro de los 10 días posteriores a la fecha de la notificación del Acta del Comité que los excluye de la licitación.
-En caso que la licitación sea declarada desierta, las garantías de seriedad que se hubieran entregado se devolverán una vez que se encuentre totalmente tramitada la respectiva resolución que declara la deserción.
+En caso que la licitación sea declarada desierta, las garantías de seriedad que se hubieran entregado se devolverán una vez que se encuentre totalmente tramitada la respectiva resolución que declara desierta la licitación.
 Será obligación de los proponentes el retiro dentro del plazo establecido. La Defensoría Penal Pública no se responsabilizará por la tenencia de los documentos con posterioridad a dicho plazo.
 4.4. DE LOS ANTECEDENTES GENERALES
 Conjuntamente con la oferta técnica, el proponente deberá incluir en formato electrónico o digital los siguientes antecedentes:
@@ -198,7 +202,7 @@ c2) Rol Único Tributario.
 c3) Antecedentes que acrediten la representación legal de la persona jurídica.
 c4) Todos los antecedentes señalados en el punto 4.4.A precedente respecto de cada uno de los abogados que figuren en la propuesta.
 c5) Cartas compromiso de cada uno de los abogados presentados en el equipo propuesto, en que estos señalan comprometerse a prestar los servicios de defensa penal pública en las condiciones de estas bases, y la regulación jurídica respectiva, así como comprometen su dedicación y tiempo a la prestación de defensa penal pública, en los términos de la propuesta, según formato contenido en el Anexo 11
-c6) Certificados emanados de la Dirección del Trabajo competente, que acredite la existencia o no de deudas previsionales o de remuneraciones pendientes.
+c6) Certificados Oficiales emanados de la Dirección del Trabajo competente, que acredite la existencia o no de deudas previsionales o de remuneraciones pendientes
 c7) Declaración jurada según Anexo 8 de estas bases.
 Los participantes que se encuentren inscritos en estado "Hábil" en el Registro de Proveedores del Estado, www.chileproveedores.cl, al tiempo de la postulación, podrán exceptuarse de informar en el Portal los documentos señalados en los numerales a3), b5) y c6), respectivamente, si ellos se encuentran disponibles en el portal en las condiciones y con los plazos que establece estas bases.
 Los documentos solicitados en los numerales a1), b1), b2), b3), c1), c2) y c3), deberán informarse en el Sistema de Información de ChileCompra, www.mercadopublico.cl, en los antecedentes administrativos de su oferta, siempre que éstos no estuvieren disponibles en forma electrónica al momento de la apertura en el Registro de Chileproveedores, y cumplan con las condiciones y con los plazos que establecen estas Bases. En el Anexo 8 de estas bases administrativas y técnicas se incluyen los formatos de presentación de los documentos señalados en los puntos a4), b7) y c7).
@@ -223,13 +227,10 @@ Las ofertas tendrán una validez mínima de seis meses, a contar de la fecha del
 Si dentro de ese plazo no se puede efectuar la adjudicación, la Defensoría se reserva el derecho de solicitar a los proponentes que prorroguen la validez de su oferta y la renovación de las garantías respectivas. Si alguno de ellos no lo hiciere, dicha oferta no será considerada.
 V. PRESENTACIÓN Y APERTURA DE LA OFERTA
 5.1. DE LA PRESENTACIÓN DE LAS OFERTAS
-Las ofertas deberán presentarse electrónicamente en el Sistema de Información de ChileCompra, a través del portal www.mercadopublico.cl, en forma separada la oferta técnica de la oferta económica:
-a) La Oferta Técnica se denominará "Antecedentes Generales y Oferta
-Técnica. Licitación Servicio de Defensa Penal Pública", según el
-contenido señalado en el punto 4 precedente.
-b) La Oferta Económica se denominará "Oferta Económica. Licitación
-Servicio de Defensa Penal Pública", y deberá presentarse al tenor de
-lo señalado en el punto 4.6 de estas bases.
+Las ofertas deberán presentarse electrónicamente en el Sistema de Información de ChileCompra, a través del portal www.mercadopublico.cl, de acuerdo con los componentes siguientes:
+a) Antecedentes Administrativos, según lo indicado en el punto 4.4.
+b) Propuesta Técnica Licitación Servicio de Defensa Penal Pública, según el contenido señalado en el punto 4.5 precedente.
+c) La Oferta Económica de Licitación Servicio de Defensa Penal Pública, al tenor de lo señalado en el punto 4.6 de estas bases.
 5.2. DE LA APERTURA DE LAS OFERTAS TÉCNICAS
 La apertura electrónica de la Oferta Técnica, denominada "Antecedentes Generales y Oferta Técnica. Licitación Servicio de Defensa Penal Pública" se hará a través del Sistema de Información de ChileCompra, liberándose automáticamente las ofertas en el día y hora señalados en el calendario de licitación.
 Dentro de las 24 horas siguientes a la apertura de las ofertas, los oferentes podrán formular observaciones a la misma a través del Sistema de Información de ChileCompra.
@@ -298,24 +299,8 @@ factor Apoyo Administrativo:
 - Mecanismos de control interno y sistemas de registros
 - Apoyo de personal administrativo de los oferentes
 Efectuada esta evaluación, sólo se continuará evaluando aquellas propuestas que cumplen con el nivel satisfactorio exigido para cada uno de los subfactores antes detallados. Las ofertas que no satisfagan dichos niveles quedarán fuera del proceso, de lo que se dejará constancia en el acta respectiva.
-b. En segundo lugar, se analizará si el abogado que participa como
-persona natural, o todos los abogados integrantes de la propuesta
-presentada por una persona jurídica, cumplen con los requerimientos
-establecidos en el factor "Número y Dedicación de abogados
-disponibles", de acuerdo a las bases técnicas. Efectuada esta
-evaluación, sólo se continuará evaluando aquellas propuestas que
-cumplen con el nivel satisfactorio exigido para cada este factor.
-Las ofertas que no satisfagan dichos niveles quedarán fuera del
-proceso, de lo que se dejará constancia en el acta respectiva.
-c. En tercer término, se analizará si el abogado que participa como
-persona natural, o a lo menos uno de los abogados integrantes de la
-propuesta presentada por una persona jurídica, cumple con el
-requerimiento establecido en el factor "Permanencia y habitualidad
-en el ejercicio de la profesión en la región respectiva". Efectuada
-esta evaluación, sólo se continuará evaluando aquellas propuestas
-que cumplen con el nivel satisfactorio exigido para cada este
-factor. Las ofertas que no satisfagan dichos niveles quedarán fuera
-del proceso, de lo que se dejará constancia en el acta respectiva.
+b. En segundo lugar, se analizará si el abogado que participa como persona natural, o todos los abogados integrantes de la propuesta presentada por una persona jurídica, cumplen con los requerimientos establecidos en el factor "Número y Dedicación de abogados disponibles", de acuerdo a las bases técnicas. Efectuada esta evaluación, sólo se continuará evaluando aquellas propuestas que cumplen con el nivel satisfactorio exigido para este factor. Las ofertas que no satisfagan dichos niveles quedarán fuera del proceso, de lo que se dejará constancia en el acta respectiva.
+c. En tercer término, se analizará si el abogado que participa como persona natural, o a lo menos uno de los abogados integrantes de la propuesta presentada por una persona jurídica, cumple con el requerimiento establecido en el factor "Permanencia y habitualidad en el ejercicio de la profesión en la región respectiva". Efectuada esta evaluación, sólo se continuará evaluando aquellas propuestas que cumplen con el nivel satisfactorio exigido para este factor. Las ofertas que no satisfagan dichos niveles quedarán fuera del proceso, de lo que se dejará constancia en el acta respectiva.
 d. En cuarto término y respecto de aquellas ofertas que pasaron la
 etapa anterior, se puntuarán las ofertas técnicas en cuanto al
 puntaje que obtengan en el subfactor:
@@ -339,6 +324,7 @@ f. Finalmente, se ponderarán los puntajes obtenidos en el subfactor
 y Calificación de los profesionales que postulan", de conformidad
 con sus pesos relativos de cada factor. Este valor resultará en el
 puntaje final de la oferta técnica.
+El puntaje mínimo para superar la evaluación técnica será de 35 puntos, considerando el puntaje obtenido a partir de los pasos señalados aplicada la ponderación de 70% que corresponde a ésta.
 6.3. DE LA EVALUACIÓN DE LA OFERTA ECONÓMICA
 Elaborada la lista de propuestas que continúan en el procedimiento de selección y producida la apertura de las ofertas económicas, se inicia la etapa de evaluación económica.
 Dicho puntaje ponderará un 30% de la evaluación final de la oferta.
@@ -368,12 +354,12 @@ Estos descuentos de puntajes se realizarán respecto del contratado o abogado in
 Los descuentos indicados no podrán ser acumulativos, por lo que sólo procederá el mayor descuento de la escala señalada por alguna sanción que le hubiere sido aplicada al prestador o en atención al abogado integrante de la nómina de defensores que se oferta.
 Aquel contratado al que se le hubiere puesto término al contrato por causales de término anticipado culpable o con cargos tendrá un descuento correspondiente a la proporción que resulte de dividir 50 puntos entre el número total de abogados de la nómina del contrato terminado anticipadamente que hubiere dado origen a la sanción de término anticipado, por cada abogado de dicha nómina incluido en su propuesta.
 Tratándose de aquellos que lo hubieren prestado, el descuento procederá respecto de cualquier llamado que se efectúe dentro de los tres años posteriores al término ejecutoriado del contrato.
-Para efectos del descuento sólo se considerará la ejecución del contrato inmediatamente anterior a la nueva licitación que se convoca y en la región de que se trata, y el descuento sólo será procedente respecto de la sanción que figure en el Registro a que se refiere el 8.11 de estas bases.
+Para efectos del descuento se considerará la ejecución de cualquier contrato anterior a la nueva licitación que se convoca en cualquier localidad del país, y sólo será procedente respecto de la o las sanciones que figuren en el Registro a que se refiere el 8.11 de estas bases por el lapso de tres años.
 6.6. DE LA ADICIÓN DE PUNTAJES
 En el caso de personas naturales o jurídicas que se encontraren prestando servicios de defensa penal pública o lo hubieren prestado con anterioridad, bajo el régimen contractual establecido por las presentes bases o por el regido por las bases y anexos aprobados y formalizados por Resolución Afecta N°135/2010, de la Defensoría Nacional, éstos tendrán derecho a que se adicione a su puntaje de oferta de acuerdo a la siguiente escala:
 Si de los pagos variables trimestrales que corresponden a la prestadora, según el punto 7.9. b) de estas bases, a ésta le hubiere correspondido percibirlos al menos en el 75% de los trimestres con un 100% de cumplimiento, corresponderá agregar 3 puntos.
 Si de los pagos variables trimestrales que corresponden a la prestadora, según el punto 7.9. b) de estas bases, a ésta le hubiere correspondido percibirlos al menos en el 50% de los trimestres en que fueron repartidos con un 100% de cumplimiento, corresponderá agregar 2 puntos.
-La adición indicada, no será acumulativa, considerando sólo la ejecución del contrato originado en la licitación inmediatamente anterior a la nueva licitación que se convoca y en la región y zona de que se trata, que haya estado vigente por al menos dos años en los últimos tres años.
+La adición indicada considerará la ejecución de cualquier contrato anterior a la nueva licitación que se convoca en cualquier localidad del país, y no será acumulativa, por lo que podrá ser alegada solo una vez por cada contrato, y siempre que haya estado vigente dentro de los últimos tres años.
 6.7. DEL RECHAZO DE PROPUESTAS
 El Comité de Adjudicación Regional, tendrá la facultad de rechazar fundadamente cualquier oferta que no se ajuste a las bases o no se estime conveniente para los intereses de la Institución. Se considerarán, especialmente como inconvenientes, las siguientes ofertas:
 1. Aquella oferta económica cuyo VPA sea anormalmente bajo y haga
@@ -434,7 +420,7 @@ Sin perjuicio de lo dispuesto en el punto siguiente, el incumplimiento al moment
 Al momento de la suscripción del contrato el adjudicatario deberá manifestar a la Defensoría cuales aspectos de su oferta relativa al apoyo administrativo, de los contenidos en el punto 3.1. de las bases técnicas, se encuentran en etapa de ejecución, pudiendo el Defensor Regional, a tal efecto, diferir la entrada en vigencia del contrato por un plazo no superior a 30 días.
 La Defensoría Regional respectiva tendrá amplias facultades para determinar en qué aspectos autoriza la prórroga de la entrada en vigencia y para efectuar la verificación en terreno del cumplimiento de los compromisos adoptados en esta materia por la prestadora.
 Bajo ninguna circunstancia podrá darse inicio a la ejecución del contrato si no se encuentran en operación todas las condiciones de carácter material y humanas incluidas en la oferta.
-En todo caso, transcurridos 30 días desde la firma de contrato, sin que se haya dado inicio a la ejecución del mismo, por causales imputables a la prestadora, habilitará la solicitud de término de contrato, conforme lo establece el punto 8.8 letra B.1.5 de las presentes Bases Administrativas.
+En todo caso, el transcurso de 30 días desde la firma de contrato, sin que se haya dado inicio a la ejecución del mismo por causales imputables a la prestadora, habilitará la solicitud de término de contrato, conforme lo establece el punto 8.8 letra B.1.5 de las presentes Bases Administrativas.
 7.3. DE LAS INHABILIDADES E INCOMPATIBILIDADES
 Quedarán excluidas las personas naturales o jurídicas que, al momento de presentación de la oferta hayan sido condenadas por prácticas antisindicales o infracción a los derechos fundamentales del trabajador dentro de los anteriores dos años.
 Será requisito para celebrar contrato para prestación de defensa penal pública, con la Defensoría, además de no haber sido excluidas por la causal precedente, el que las personas naturales o jurídicas no invistan algunas de las calidades que a continuación se detallan:
@@ -487,7 +473,7 @@ Esta garantía será devuelta dentro de los tres meses siguientes a la aprobaci�
 7.7. DEL INCUMPLIMIENTO DEL ADJUDICATARIO
 Si por cualquier causa imputable al adjudicatario, no se suscribe el contrato dentro del plazo establecido en las presentes bases, la Defensoría Nacional quedará facultada para dejar sin efecto la adjudicación del oferente incumplidor y para cobrar la boleta de garantía de seriedad de la oferta.
 En estos casos la Defensoría Regional respectiva deberá informar al Comité de Adjudicación Regional correspondiente, dentro del plazo de 10 días, para que de acuerdo al mérito del procedimiento y al listado de ofertas a que se refiere el número 6.8., proceda a seleccionar la o las propuestas que reemplazarán aquella cuya adjudicación fue dejada sin efecto. Se procederá a la nueva adjudicación en conformidad a las normas generales establecidas en estas bases, debiendo dejarse constancia de todo lo obrado en el acto de adjudicación respectivo.
-De no ser posible la adjudicación, deberá declararse la deserción sobre el porcentaje asignado al contrato que no fue posible suscribir.
+De no ser posible la adjudicación, deberá declararse desierta la licitación sobre el porcentaje asignado al contrato que no fue posible suscribir.
 7.8. DE LA DEVOLUCION DE LA GARANTIA DE SERIEDAD DE LA OFERTA
 Con posterioridad a la total tramitación de la resolución que aprueba los contratos, la Defensoría deberá devolver las boletas de garantías de seriedad de la oferta a todos los proponentes que participaron en el proceso licitatorio, tanto los que resultaron adjudicados como los que no.
 Para tales efectos se pondrán tales documentos a disposición de los licitantes en las dependencias de la Defensoría Regional respectiva, para ser retirados dentro de los 10 días siguientes a la fecha de total tramitación de la resolución aprobatoria de los contratos con los adjudicados.
@@ -653,8 +639,8 @@ bases
 El contratante deberá mantener durante toda la vigencia del contrato cada una de las condiciones establecidas en su propuesta, especialmente en lo que se refiere a infraestructura de atención de usuarios conforme a las bases técnicas, número de abogados disponibles y servicios ofrecidos para una adecuada prestación de defensa.
 Si durante la ejecución del contrato, la prestadora necesita introducir cambios en la infraestructura de atención de usuarios, deberá solicitar autorización previa a la Defensoría Regional respectiva. Ésta los autorizará si se fundan en causales no imputables a la prestadora y si, previa verificación en terreno del cumplimiento de los compromisos adoptados en esta materia, determina que la nueva infraestructura es equiparable a la contenida en la oferta.
 8.4.C) DE LA OBLIGACIÓN DE CUMPLIMIENTO DE NORMATIVAS LABORALES Y PREVISIONALES
-Los contratantes deberán dar cumplimiento a la normativa laboral y previsional, respecto del personal propuesto para la licitación, cuando procediere, incluyendo la suscripción de los respectivos contratos con los abogados de la propuesta cuando éstos no fueren socios administradores de la persona jurídica adjudicada. En cada liquidación de pago, la Defensoría Regional respectiva exigirá al contratante la acreditación de haber dado oportuno y cabal cumplimiento a sus obligaciones previsionales y laborales, conforme a la modalidad y procedimientos exigidos en el Reglamento del artículo 183 C del Código del Trabajo.
-Dentro de estas obligaciones se encontrará la de cumplimiento de las condiciones de remuneración y empleo ofertadas, a que se refiere el punto 6.1.A. de estas bases.
+Los contratantes deberán dar cumplimiento a la normativa laboral y previsional, respecto del personal propuesto para la licitación, cuando procediere, incluyendo la suscripción de los respectivos contratos con los abogados de la propuesta cuando éstos no fueren socios administradores de la persona jurídica adjudicada. Dentro de estas obligaciones se encontrará la de cumplimiento de las condiciones de remuneración y empleo ofertadas por la prestadora, las cuales se verificarán de acuerdo con las instrucciones del Defensor Nacional.
+La Defensoría Regional respectiva exigirá al contratante la acreditación de haber dado oportuno y cabal cumplimiento a sus obligaciones previsionales y laborales, conforme a la modalidad y procedimientos exigidos en el Reglamento del artículo 183 C del Código del Trabajo.
 OTRAS OBLIGACIONES DEL CONTRATO
 8.4.D) DE LA OBLIGACIÓN DE INFORMAR Y DE LLEVAR REGISTRO COMPLETO Y OPORTUNO DE CAUSAS
 Sin perjuicio de la emisión de los informes regulados en el número 9.2 de las presentes bases y del cumplimiento de los instructivos vigentes que regulan procesos que influyen en la prestación de defensa (Modelo de Operación Eficiente, MOE, disponible en www.dpp.cl), los contratantes tendrán la obligación de entregar información para mantener actualizado permanentemente el sistema informático de seguimiento de causas generado por la Defensoría Penal Pública. Para ello deberán incorporar la información con la periodicidad y modalidades de transferencia de datos que el Defensor Nacional determine y comunique mediante instrucciones y circulares al efecto.
@@ -861,10 +847,11 @@ a los abogados personas naturales o al representante del prestador
 persona jurídica, según corresponda. En caso de no hallarse en dos
 días distintos, se procederá a la notificación por carta
 certificada;
-d) La formalización del acuerdo de término anticipado de un contrato,
-acarrea necesariamente el que se hagan efectivas las garantías de
-adecuada prestación de los servicios licitados y de fiel
-cumplimiento del contrato;
+d) La formalización del acuerdo de término anticipado de un
+contrato, acarrea necesariamente el que se hagan efectivas
+las garantías de adecuada prestación de los servicios licitados
+y de fiel cumplimiento del contrato, contenidas en el numeral 10
+de las presentes bases
 e) Sin perjuicio de lo señalado en la letra a) precedente, se exigirá
 la devolución de los casos encomendados, en un plazo no superior a
 30 días contados desde la notificación de la resolución del Defensor
@@ -1035,7 +1022,7 @@ Para dicho plazo el Anexo señalará la proyección de causas (imputados) que se
 Se señalará asimismo, el número mínimo de abogados requeridos para cubrir los requerimientos de demanda. Si la oferta fuere parcial, se reducirá proporcionalmente el número de jornadas necesarias. Con todo, la oferta no podrá ser inferior al número de abogados que se señale en el Anexo 1.
 El Anexo deberá indicar también el número máximo de causas año por cada abogado integrante de la nómina. En dicho límite de causas año no se considerarán las causas vigentes iniciadas con anterioridad a la fecha de inicio del contrato.
 1.2.3. Cobertura
-Cuando por necesidades de cobertura de defensa, en todas las localidades en que incida el llamado, los servicios que se contraten a través de la licitación y la prestación de defensa asociada se extiendan desde la primera audiencia judicial, el Anexo 1 lo señalará claramente.
+Por necesidades de cobertura de defensa, en todas las localidades en que incida el llamado, los servicios que se contraten a través de la licitación y la prestación de defensa asociada se extenderán a la prestación completa o a una etapa procesal específica, la que se señalará claramente en el Anexo 1.
 1.2.4. Fondos disponibles
 El Anexo 1 indicará, también, lo recursos totales con que se cuenta para la licitación, en pesos.
 De dicho monto se reservará un porcentaje para el pago variable del servicio de que trata el numeral 7.9.B de las bases administrativas. Por consiguiente, las ofertas que se presenten deberán ajustarse a este monto total de recursos, una vez deducido el monto de recursos para el pago variable, monto que también señalará el Anexo 1.
@@ -1102,6 +1089,7 @@ Asimismo, la Defensoría tendrá disponible en su sitio WEB información relacio
 Los puntajes que entrega este subfactor se indican a continuación, conjuntamente con la especificación genérica del criterio para la asignación del puntaje. El Anexo 1 contiene las cantidades específicas que determinan los diversos percentiles, según se señala a continuación:
 .
 Si el abogado que forma parte de la propuesta no cumpliere con el nivel mínimo señalado en el cuadro precedente, se entenderá que su puntaje es cero, para el tipo de audiencia respectivo.
+Se homologarán para estos efectos, las gestiones consistentes en audiencias preparadas por egresados de derecho en el marco de la práctica profesional desarrollada en la Defensoría Penal Pública, otorgándoseles el puntaje respectivo según sea el número de audiencias consignadas en su informe de práctica, siempre que ésta haya sido aprobada con calificación "sobresaliente" o "muy buena" por la Corporación de Asistencia Judicial
 3.3.2. Subfactor calificación de los profesionales que postulan
 Este subfactor pondera el 35% del factor Experiencia y Calificación, y se mide en base a dos subfactores: el rendimiento en el examen de evaluación técnica conforme se exige en el literal D.2 del número 6.1.D de las bases administrativas, y los antecedentes de postítulos con que cuentan los profesionales.
 El rendimiento en la prueba habilitante se acreditará mediante el competente certificado emanado de la Defensoría Nacional.
@@ -1242,8 +1230,9 @@ a) Obligación de informar y de llevar registro completo y oportuno de causas
 Sin perjuicio de la emisión de los informes regulados en el número 9.2 de las bases y del cumplimiento de los instructivos vigentes que regulan procesos que influyen en la prestación de defensa (Modelo de Operación Eficiente, MOE), los contratantes tendrán la obligación de entregar información para mantener actualizado permanentemente el sistema informático de seguimiento de causas generado por la Defensoría Penal Pública. Lo anterior, se deberá cumplir conforme a lo establecido en el punto 8.4.D de las Bases de Licitación respectivas.
 b) Obligación de preparación y capacitación permanente
 Los contratantes deberán asistir a las jornadas de preparación que la Defensoría Penal Pública imparta y que se consideren necesarias para el adecuado desarrollo de su cometido. Esta obligación deberá cumplirse conforme lo establecen los puntos 8.4.E y 4, de las Bases Administrativas y Técnicas, respectivamente.
-c) Obligación de comparecencia y cumplimiento de instrucciones de delegación
-Es una obligación del contrato, la comparecencia personal del abogado contratante o integrante de la propuesta de una persona jurídica contratante, a las audiencias y demás diligencias y actuaciones que así lo requieran y en las que haya sido designado o delegado para la defensa en las respectivas causas. Lo anterior deberá ceñirse a lo dispuesto en el punto 8.4.F de las Bases.
+c) Obligación de cumplimiento de normativas laborales y previsionales
+Los contratantes deberán dar cumplimiento a la normativa laboral y previsional, respecto del personal propuesto para la licitación, cuando procediere, incluyendo la suscripción de los respectivos contratos con los abogados de la propuesta cuando éstos no fueren socios administradores de la persona jurídica adjudicada. Dentro de estas obligaciones se encontrará la de cumplimiento de las condiciones de remuneración y empleo ofertadas por la prestadora, las cuales se verificarán de acuerdo con las instrucciones del Defensor Nacional.
+La Defensoría Regional respectiva exigirá al contratante la acreditación de haber dado oportuno y cabal cumplimiento a sus obligaciones previsionales y laborales, conforme a la modalidad y procedimientos exigidos en el Reglamento del artículo 183 C del Código del Trabajo.
 d) Obligación de cumplir instructivos
 Los contratantes deberán dar estricto cumplimento a los instructivos dictados por la Defensoría Nacional y por la Defensoría Regional respectiva, en las materias relativas al servicio de prestación de defensa penal pública y la administración y ejecución de los contratos.
 e) Obligación de entrega de carpetas de causas terminadas
