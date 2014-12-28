@@ -24,7 +24,7 @@ Cuando un envío se extravíe, sufra averías o sea despojado de su contenido o 
 . Se indemnizará el 100% del monto real de la pérdida, avería o despojo, con un tope de 25 UF, siempre que en la guía de admisión del envío haya sido declarado fehacientemente su contenido y su valor.
 . En cualquier otro caso, el extravío, avería o despojo del contenido del envío o de parte de él, se indemnizará con 3 UF.
 i) Prohibiciones y restricciones:
-Quedan excluidos de los servicios de la Empresa de Correos de Chile, todos aquellos envíos cuyo contenido esté prohibido, según lo expuesto en el artículo 73 del decreto supremo Nº 5.037, de 1960, del Ministerio del Interior :
+Quedan excluidos de los servicios de la Empresa de Correos de Chile, todos aquellos envíos cuyo contenido esté prohibido, según lo expuesto en el artículo 73 del decreto supremo Nº 5.037, de 1960, del Ministerio del Interior:
 . Los envíos que por su texto, forma, mecanismo o aplicación, sean inmorales o atenten contra las buenas costumbres o que ostentes signos, dibujos o inscripciones de naturaleza injuriosa o calumniosa para la Nación o las personas, o inciten a la comisión de un delito.
 . Las materias corrosivas, inflamables, explosivas o de fácil descomposición, o que expidan mal olor, o cualesquiera otras que puedan dañar a los empleados o a los objetos postales.
 . El opio, morfina, cocaína u otros estupefacientes, en cualquier forma, salvo que se establezca que están a fines exclusivamente medicinales.
@@ -34,4 +34,5 @@ Quedan excluidos de los servicios de la Empresa de Correos de Chile, todos aquel
 II. El servicio CityBox admisión sucursal personas se implementará en calidad de piloto, por el plazo de 60 días contados desde la publicación en el Diario Oficial de la presente resolución exenta.
 III. Fíjense las tarifas que a continuación se señalan, para el plan piloto "CityBox admisión sucursal personas":
 .
-IV.- La presente resolución exenta comenzará a regir a contar del día de su publicación en el Diario Oficial de la República de Chile.
+IV.- La presente resolución exenta comenzará a regir a contar del día de su publicación en el Diario Oficial de la República de
+Chile.
