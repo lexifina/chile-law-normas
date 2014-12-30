@@ -1,0 +1,1 @@
+Artículo 2º: Los actuales representantes Titulares y Suplentes de los afiliados en el Consejo Administrativo, conforme a lo dispuesto en el artículo 1º, se mantendrán en funciones hasta el término de su periodo, sin modificación.

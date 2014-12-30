@@ -1,0 +1,1 @@
+1. Derógase el Reglamento del Servicio de Bienestar de los Funcionarios del Servicio de Impuestos Internos, aprobado por el decreto supremo Nº 22, de 1998, del Ministerio del Trabajo y Previsión Social .
