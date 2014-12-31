@@ -1,0 +1,1 @@
+Primero: Modifíquese el artículo 4º del decreto exento Nº 981, de 2012 , de esta Cartera, en el sentido de reemplazar el plazo de demostración de equivalencia terapéutica fijado para los productos farmacéuticos comprendidos en el Grupo C del mismo artículo para el día 31 de diciembre de 2015.

@@ -1,0 +1,1 @@
+Segundo: La obligación señalada en el artículo anterior se entenderá cumplida una vez que el titular del registro presente ante el Instituto de Salud Pública de Chile el Informe Final del Estudio de Bioequivalencia o Bioexención.
