@@ -1,0 +1,1 @@
+Octavo: Téngase presente que el Procedimiento anteriormente señalado es sin perjuicio de las obligaciones y requisitos establecidos por otras autoridades como la Dirección General de Territorio Marítimo y/o Sanitaria, en cuyo caso, el Servicio velará por el debido cumplimiento de las obligaciones que dichas autoridades impongan.

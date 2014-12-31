@@ -1,0 +1,2 @@
+Sexto: Cúmplase, por parte de las embarcaciones transportadoras con el sistema de control de la Bitácora de Pesca Electrónica.
+Las embarcaciones de pesca sujetas a la declaración de sus capturas mediante una bitácora de pesca electrónica, deberán cumplir con los procedimientos establecidos por el Servicio, salvo situación de fuerza mayor inherente a la operación con la intermediación con embarcaciones de transporte, en cuyo caso el armador deberá proponer procedimiento alternativo que debe ser validado por el Servicio.

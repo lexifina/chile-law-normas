@@ -1,0 +1,1 @@
+Séptimo: Autorízase la operación de embarcaciones transportadoras en las pesquerías de la anchoveta, sardina española y jurel, solo en el área marítima comprendida entre el límite norte de la XV Región de Arica y Parinacota y el límite sur de la II Región de Antofagasta.
