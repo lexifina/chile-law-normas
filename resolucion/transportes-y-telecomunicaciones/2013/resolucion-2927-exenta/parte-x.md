@@ -28,7 +28,6 @@ j) Mes de diciembre de 2014
 Día viernes 5, desde las 15:00 a las 23:00 hrs, en dirección al Norte.
 Día sábado 6, desde las 07:00 a las 15:00 hrs., en dirección Norte.
 Día lunes 8, desde las 17:00 a las 23:00 hrs., en dirección Sur.
-Día miércoles 31, desde las 15:00 a las 23:00 hrs., en dirección al Norte.
 k) Mes de enero de 2015
 Día domingo 4, desde las 17:00 a las 23:00 hrs., en dirección Sur.
 2. La obra deberá permanecer debidamente señalizada de conformidad al Manual de Señalización de Tránsito del Ministerio de Transportes y Telecomunicaciones y Manual de Carreteras, de conformidad al artículo 96 del DFL 1/07, citado en Visto.
