@@ -1,0 +1,1 @@
+Exceptúase de la utilización del distintivo que señala el artículo 3º del decreto ley Nº 799, de 1974, del Ministerio del Interior, al vehículo del Ministerio de Justicia, del automóvil marca Hyundai, modelo Sonata YF GL 2.0, año 2014, número de patente GTGR.38-4.
