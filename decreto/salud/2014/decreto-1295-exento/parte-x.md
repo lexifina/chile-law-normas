@@ -1,0 +1,3 @@
+1º Declárase "Fuente Curativa" el agua mineral termal proveniente de la fuente denominada "Termas Quimey-co", ubicadas en la comuna de Pucón, Región de la Araucanía, a una altura de 460 m.s.n.m., sector Huife, predio Quimey-co, cuyas coordenadas UTM son N 5.655.90, E 267.30, de propiedad de Valeria Gutiérrez Pareja, cédula nacional de identidad Nº 8.875.448-4.
+2º Las aguas minerales de las fuentes curativas señaladas podrán ser empleadas para el baño.
+3º El perímetro de protección de la fuente será fijado por la Dirección de Aguas, en conformidad a sus facultades, una vez que el presente decreto se encuentre totalmente tramitado.
