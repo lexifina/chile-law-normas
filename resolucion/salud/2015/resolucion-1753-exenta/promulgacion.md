@@ -1,0 +1,1 @@
+Anótese, comuníquese, publíquese en el Diario Oficial, incorpórese en el portal del Fondo Nacional de Salud (www.fonasa.cl) para su permanente consulta, y archívese.- Jeanette Vega Morales, Directora Nacional Fondo Nacional de Salud.
