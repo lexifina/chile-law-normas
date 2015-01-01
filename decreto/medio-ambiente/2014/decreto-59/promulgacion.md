@@ -1,0 +1,2 @@
+Anótese, tómese razón y publíquese.- MICHELLE BACHELET JERIA, Presidenta de la República.- Pablo Badenier Martínez, Ministro del Medio Ambiente.- Rodrigo Peñailillo Briceño, Ministro del Interior y Seguridad Pública.- Helia Molina Milman, Ministra de Salud.- Aurora Williams Baussa, Ministra de Minería.
+Lo que comunico a Ud. para los fines que estime pertinentes.- Jorge Cash Sáez, Subsecretario (S) del Medio Ambiente.
