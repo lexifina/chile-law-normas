@@ -1,0 +1,1 @@
+Artículo sexto.- El reglamento a que se refiere el artículo 2º, número 3), de esta ley, deberá ser publicado en el Diario Oficial dentro de un año contado desde la fecha indicada en el artículo primero transitorio.
