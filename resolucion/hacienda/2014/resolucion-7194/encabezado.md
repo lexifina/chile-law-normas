@@ -1,0 +1,9 @@
+MODIFICA COMPENDIO DE NORMAS ADUANERAS
+Núm. 7.194.- Valparaíso, 22 de diciembre de 2014.- Vistos:
+El número 2, del artículo 11, de la Ley Nº 20.780, de 01.10.2014, sobre Reforma Tributaria, que modifica el artículo Nº 69 de la Ordenanza de Aduanas.
+Los numerales 5.2 y 5.5 del Capítulo II del Compendio de Normas Aduaneras, sobre procedimiento para resolver las dudas razonables, mecanismo establecido en la Decisión Nº 6.1 del Comité del Valor de la Organización Mundial de Comercio y en el artículo 69 de la Ordenanza de Aduanas.
+El oficio ordinario Nº 12.999, de 30.10.2014, de la Subdirección Jurídica, complementado por el oficio ordinario Nº 13.926, de 21.11.2014 de esa misma Subdirección, en respuesta a diversas consultas sobre el alcance de las modificaciones introducidas al artículo 69 de la Ordenanza de Aduanas, por el número 2 del artículo 11 de la Ley Nº 20.780, de 01.10.2014, sobre Reforma Tributaria, y
+Las normas contenidas en los artículos 69, 92 y 94 de la Ordenanza de Aduanas, sobre formulación de cargos.
+Considerando: Que, se hace necesario complementar el numeral 5.2 del Capítulo II del Compendio de Normas Aduaneras y modificar el actual procedimiento para resolver la duda razonable sobre valoración aduanera de las mercancías, contenido en el numeral 5.5 del citado Capítulo y Compendio de Normas Aduaneras, incorporando las modificaciones introducidas al artículo 69 de la Ordenanza de Aduanas, por el número 2, del artículo 11, de la Ley Nº 20.780, de 01.10.2014, sobre Reforma Tributaria, y
+Teniendo presente: Lo dispuesto en los números 7 y 8 del artículo 4º del DFL Nº 329, de 1979, sobre Ley Orgánica del Servicio Nacional de Aduanas; el artículo 46 de la ley Nº 19.880, y la resolución Nº 1.600 de 2008, de la Contraloría General de la República, sobre exención de trámite de toma de razón, dicto la siguiente:
+Resolución:
