@@ -1,0 +1,2 @@
+Artículo cuarto. Actividades de Fiscalización Ambiental comprendidas en el programa y subprogramas de Planes de Prevención y/o Descontaminación Ambiental. Durante el año 2015, se ejecutarán las siguientes actividades de fiscalización ambiental respecto de aquellas medidas asociadas al control de emisiones de fuentes fijas y comercialización de leña, según sea el caso, en las regiones del país en las cuales se encuentra vigente un Plan de Prevención y/o Descontaminación.
+.

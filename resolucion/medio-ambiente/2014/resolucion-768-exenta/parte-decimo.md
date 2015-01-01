@@ -1,0 +1,2 @@
+Artículo décimo. Actividades no programadas. Las denuncias que admita a trámite la Superintendencia del Medio Ambiente de conformidad a la ley, las autodenuncias formuladas por los sujetos fiscalizados y los programas de cumplimiento aprobados por la Superintendencia, podrán dar origen a actividades de fiscalización en los términos establecidos en el artículo 19 de la ley orgánica de la Superintendencia del Medio Ambiente.
+Para ello, la Superintendencia podrá realizar directamente actividades no programadas o encomendarlas a organismos sectoriales.
