@@ -1,0 +1,2 @@
+Artículo sexto. Sectores económicos potencialmente fiscalizados mediante el programa y los subprogramas de fiscalización ambiental de Resoluciones de Calificación Ambiental del año 2015. Como resultado del proceso de priorización de proyectos o actividades que potencialmente serán fiscalizados durante el año 2015, el porcentaje de tipologías de Resoluciones de Calificación Ambiental asociados a las actividades de fiscalización ambiental se encuentran representados de acuerdo a lo señalado en la siguiente tabla.
+.
