@@ -1,0 +1,3 @@
+Artículo séptimo. Programa de fiscalización ambiental de Resoluciones de Calificación Ambiental de la Superintendencia del Medio Ambiente. Durante el año 2015, la Superintendencia ejecutará directamente en cada región del país el siguiente número de actividades de fiscalización ambiental, como asimismo la elaboración de los informes técnicos de fiscalización respectivos, todo ello sobre la base de la siguiente asignación presupuestaria.
+.
+Los informes técnicos de fiscalización ambiental que establece el artículo 26 de la Ley Orgánica de la Superintendencia del Medio Ambiente, serán elaborados por dicho organismo, en base a los registros, evidencia y análisis proporcionados por sus fiscalizadores o los de Organismos Sectoriales, según corresponda.
