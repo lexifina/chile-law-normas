@@ -1,0 +1,6 @@
+Artículo segundo. Definiciones. Para efectos de la presente resolución, se entenderá por:
+a) Programa de Fiscalización Ambiental: Instrumento de gestión administrativa donde, en función del presupuesto asignado a la Superintendencia del Medio Ambiente, se definen el número de actividades de fiscalización ambiental que se ejecutarán en un año calendario junto al indicador de desempeño respectivo;
+b) Subprograma de Fiscalización Ambiental: Instrumento por medio del cual se formaliza la encomendación de actividades de fiscalización ambiental de la Superintendencia del Medio Ambiente a Organismos Sectoriales, en función del presupuesto asignado a cada uno de ellos para esta materia y el indicador de desempeño respectivo;
+c) Organismo Sectorial: Órgano de la Administración del Estado al cual la Superintendencia le ha encomendado actividades de fiscalización ambiental por medio de un subprograma de fiscalización ambiental;
+d) Actividad de Fiscalización Ambiental: Conjunto de acciones realizadas, por uno o varios fiscalizadores, con la finalidad de hacer constatar el estado y circunstancias de la actividad fiscalizada, tales como inspección ambiental, examen de información, y/o medición y análisis;
+e) Superintendencia: Superintendencia del Medio Ambiente.
