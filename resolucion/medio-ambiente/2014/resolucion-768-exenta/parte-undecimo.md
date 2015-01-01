@@ -1,0 +1,6 @@
+Artículo undécimo. Verificación del estado de avance de planes urbanos. La Superintendencia elaborará un Informe Anual del Estado de Avance de cada uno de los siguientes planes:
+. Decreto 66, de 2009, del Ministerio Secretaría General de la Presidencia. Revisa, reformula y actualiza Plan de Prevención y Descontaminación Atmosférica para la Región Metropolitana.
+. Decreto 15, de 2013, del Ministerio del Medio Ambiente. Establece Plan de Descontaminación Atmosférica para el valle central de la Región del Libertador General Bernardo O'Higgins.
+. Decreto 78, de 2009, del Ministerio Secretaría General de la Presidencia. Plan de Descontaminación Atmosférica de Temuco y Padre Las Casas.
+Para ello, los organismos públicos que participan en la implementación de medidas de cada plan por medio del ejercicio de atribuciones legales propias, registrarán e informarán periódicamente a la Superintendencia sobre el estado de avance, como asimismo, cualquier dificultad detectada en ello.
+En base a la información proporcionada por dichos organismos, la Superintedencia elaborará un Informe de cada plan de prevención y/o descontaminación urbano, consolidando los registros de actividades de los servicios que tienen a su cargo una o más medidas.
