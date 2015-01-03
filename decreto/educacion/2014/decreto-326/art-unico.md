@@ -1,0 +1,1 @@
+Artículo único: Declárase finalizado el receso del Consejo de la Comisión Nacional de Investigación Científica y Tecnológica, a contar de la total tramitación del presente decreto, dispuesto por los decretos leyes Nºs. 116, de 1973 y 668, de 1974 , ambos del Ministerio de Educación Pública.
