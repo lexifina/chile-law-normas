@@ -1,0 +1,1 @@
+Artículo quinto: Dispóngase que las delegaciones materia del presente acto administrativo comenzarán a regir desde la fecha de su publicación en el Diario Oficial, con excepción de las señaladas en el artículo cuarto que empezarán a regir a contar del primer día hábil del mes siguiente a la referida publicación.
