@@ -1,0 +1,8 @@
+MODIFICA DECRETO Nº 60, DE 2014, Y NOMBRA INVITADOS PERMANENTES EN LA COMISIÓN NACIONAL DEL LITIO
+Núm. 88.- Santiago, 14 de octubre de 2014.- Visto: Lo dispuesto en el artículo 32 Nº 6 y 35 de la Constitución Política de la República de Chile; en el DFL Nº 302, de 1960, del Ministerio de Hacienda, que aprueba disposiciones orgánicas y reglamentarias del Ministerio de Minería; en el decreto supremo Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia, que faculta a los Ministros de Estado para firmar "Por orden del Presidente de la República", y lo establecido en la resolución Nº 1.600, de 2008, de la Contraloría General de la República.
+Considerando:
+1. Que, mediante decreto supremo Nº 60, de fecha 11 de junio de 2014 del Ministerio de Minería, que creó la Comisión Asesora Ministerial denominada "Comisión Nacional del Litio", se designó entre sus integrantes a la Sra. Ana Lya Uriarte Rodríguez.
+2. Que, con fecha 14 de julio de 2014, la Sra. Ana Lya Uriarte Rodríguez, presentó la renuncia a su participación en la "Comisión Nacional del Litio", por motivos de la asunción de nuevos compromisos de carácter profesional en el ámbito de la gestión pública.
+3. Que, atendido lo señalado en el considerando anterior, se hace necesario proceder a la designación de un nuevo integrante para la "Comisión Nacional del Litio".
+4. Que, mediante memorándum Nº 98, de 2014, del Subsecretario de Minería, quien obra como Secretario Ejecutivo de la Comisión, se informa sobre la situación detallada en el segundo considerando, y se comunica la decisión de incorporar como invitados permanentes a un representante de la Central Unitaria de Trabajadores (CUT), y a un representante del Consejo de Pueblos Atacameños.
+Decreto:
