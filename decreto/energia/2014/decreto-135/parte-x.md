@@ -1,0 +1,1 @@
+Artículo 1º.- Otórgase a la empresa Interchile S.A. concesión definitiva para establecer en la Región de Atacama, provincia de Huasco, comuna de Freirina, la subestación eléctrica denominada "Subestación Nueva Maitencillo 500/220 kV", constitutiva del siguiente proyecto:
