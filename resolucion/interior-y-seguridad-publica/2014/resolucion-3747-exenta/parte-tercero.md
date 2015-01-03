@@ -1,0 +1,7 @@
+Artículo tercero: Deléguese en don Solá Felipe Ancelovici Valle, grado 4º EUS, contrata, con desempeño en la División de Administración y Finanzas, Jefe (s) del Departamento de Gestión de Personas de este Servicio, el ejercicio de la facultad de firmar, por orden de la Directora Nacional, los actos referentes a las siguientes materias:
+I.- En materias de personal:
+1.- Contratos a honorarios a suma alzada, asimilados a grado o cualquier otra modalidad de pago, con personas naturales, y sus modificaciones, siempre que el acto administrativo aprobatorio se encuentre exento del trámite de toma de razón.
+2.- Reconocimientos y ceses de asignación familiar.
+3.- Actos administrativos que rectifiquen o modifiquen los actos señalados en los números anteriores, siempre que se encuentren exentos del trámite de toma de razón.
+Dispóngase que, en los casos que don Solá Felipe Ancelovici Valle, no se encuentre desempeñando efectivamente el cargo de Jefe del Departamento de Gestión de Personas de este Servicio, las facultades señaladas en el presente artículo serán ejercidas por doña Paloma Cea Cea, grado 3º EUS, de la planta directiva del Servicio Nacional para la Prevención y Rehabilitación del Consumo de Drogas y Alcohol, Jefa (TP) de la División de Administración y Finanzas de este Servicio.
+En caso que doña Paloma Cea Cea no se encuentre desempeñando efectivamente el cargo de Jefa de la División de Administración y Finanzas de este Servicio, el Jefe Superior del Servicio suscribirá los documentos materia de esta delegación sin necesidad de revocación previa.
