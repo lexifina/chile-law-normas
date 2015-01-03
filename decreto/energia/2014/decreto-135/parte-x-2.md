@@ -1,0 +1,1 @@
+Artículo 11º.- El inicio de las obras será a partir de la fecha de reducción a escritura pública del decreto de concesión, y la terminación total de las obras se estima en 24 meses a contar de la fecha anterior. El cronograma de las actividades del proyecto es el siguiente:
