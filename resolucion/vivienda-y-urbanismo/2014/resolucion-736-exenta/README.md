@@ -1,6 +1,6 @@
 # Resolución 736 EXENTA de 2014, Ministerio de Vivienda y Urbanismo: MODIFICA RESOLUCIÓN Nº 8.409 EXENTA, DE 2013, Y APRUEBA NÓMINA DE POSTULANTES SELECCIONADOS DEL MES DE NOVIEMBRE, DEL LLAMADO A POSTULACIÓN NACIONAL EN CONDICIONES ESPECIALES, PARA EL DESARROLLO DE PROYECTOS DEL PROGRAMA DE PROTECCIÓN DEL PATRIMONIO FAMILIAR EN SUS CLASES REGULADAS POR LOS TÍTULOS I, II Y III, ESPECIALMENTE PARA PROYECTOS QUE CONSIDEREN AMPLIACIONES PARA ADULTOS MAYORES, SISTEMAS SOLARES TÉRMICOS, MEJORAMIENTO DE VIVIENDAS DE PERSONAS CON DISCAPACIDAD, Y APRUEBA RECURSOS QUE SE DESTINARÁN AL FINANCIAMIENTO DE DICHOS SUBSIDIOS
 
-- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1059327&idVersion=2014-09-10>
-- Date: 2014-09-10 (LeyChile (BCN), versión «Intermedio» vigente desde el 10 de septiembre de 2014 (2014-09-10))
+- Source: Biblioteca del Congreso Nacional de Chile (LeyChile), <https://www.bcn.cl/leychile/navegar?idNorma=1059327&idVersion=2015-01-03>
+- Date: 2015-01-03 (LeyChile (BCN), versión «Última Versión» vigente desde el 3 de enero de 2015 (2015-01-03))
 - Text layer: html
 - Units: full text (no article headings found)
