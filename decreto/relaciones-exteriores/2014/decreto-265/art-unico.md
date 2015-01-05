@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Implementación de la Política Nacional de Desarrollo Urbano", suscrito en Santiago, con fechas 14 de noviembre y 1 de diciembre de 2014; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
