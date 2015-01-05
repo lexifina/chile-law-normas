@@ -1,0 +1,4 @@
+1.- Declárese como zonas No afectadas por la presencia del Hidrozoo Physalia physalis todas las playas y bahías de las comunas de Carahue y Saavedra, de la Región de la Araucanía.
+2.- Álcese la prohibición de baño y de actividades de recreación en las playas y bahías de las comunas de Carahue y Saavedra, de la Región de la Araucanía, decretada mediante resolución exenta Nº J1-015147 de fecha 17.10.2014 , de esta Secretaría Regional Ministerial de Salud.
+3. Téngase presente, que la Gobernación Marítima, las Capitanías de Puerto y Alcaldías de Mar, deberán comunicar de inmediato a la Seremi de Salud y a la Municipalidad respectiva, la presencia del hidrozoo Physalia physalis, indicando el lugar exacto (coordenadas) de su hallazgo, con el fin de adoptar las medidas que sean pertinentes.
+4.- Publíquese la presente resolución en el Diario Oficial, en el diario Austral de Temuco y en página web de esta Secretaría Regional Ministerial de Salud.
