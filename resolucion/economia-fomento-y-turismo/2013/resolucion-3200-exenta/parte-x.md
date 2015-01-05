@@ -17,7 +17,6 @@ a) Proporciones de recursos pelágicos en LTP como especie asociada, para cada r
 b) Proporciones de recursos demersales y aguas profundas en LTP o PEP como especie asociada, para cada recurso objetivo, por arte de pesca, expresado en porcentaje:
 .
 c) Proporciones de crustáceos demersales en LTP o PEP como especie asociada, para cada recurso objetivo, por arte de pesca, expresado en porcentaje:
-.
 En el evento que la unidad de pesquería de las especies asociadas no sea equivalente al área de la unidad de pesquería de la especie objetivo, la proporción sólo será exigible para operar en las áreas donde exista sobreposición de la especie objetivo y asociada.
 En el caso que dentro del área de la unidad de pesquería de la especie objetivo, una especie asociada esté administrada por regímenes distintos, ya sea permisos extraordinarios o licencias transables de pesca o ambos, para que el titular de la LTP o PEP efectúe operaciones de pesca deberá, dependiendo del área en la que opere, acreditar ser titular de la especie asociada en los porcentajes requeridos.
 Las proporciones de especies asociadas regulado en los párrafos anteriores, no son exigibles en áreas donde el recurso cuente con cuotas globales de captura fuera de la unidad de pesquería, según se indica:
