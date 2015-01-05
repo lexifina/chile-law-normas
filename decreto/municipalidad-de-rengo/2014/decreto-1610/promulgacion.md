@@ -1,0 +1,2 @@
+Anótese, transcríbase, comuníquese mediante sistema de gestión documentaria a Secretaria Municipal, Control, Secplan, Obras y Finanzas; realícense las publicaciones correspondientes en el Diario Oficial de la República de Chile, remítanse los antecedentes a las entidades descritas en el inciso duodécimo del artículo 2.1.11. de la Ordenanza General de Urbanismo y Construcciones y archívese.
+Carlos Soto González, Alcalde.- Geraldine Montoya M., Secretario Municipal.
