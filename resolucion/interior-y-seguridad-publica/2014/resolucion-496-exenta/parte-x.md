@@ -1,0 +1,2 @@
+1.- Delégase en el Director de Educación, Doctrina e Historia la facultad de firmar Convenios Educacionales de interés para Carabineros de Chile.
+2.- Precísase que la presente delegación de facultades regirá a contar del 1 de enero hasta el 31 de diciembre del año 2015, y que antes de la caducidad de este acto administrativo deberá recabarse nueva delegación de facultades, en caso de corresponder.
