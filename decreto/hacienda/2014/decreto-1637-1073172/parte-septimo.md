@@ -1,0 +1,1 @@
+Artículo séptimo: El Ministerio de Salud prestará el apoyo técnico que sea necesario para el funcionamiento de la Comisión. Con todo, los actos administrativos que se requieran para el adecuado funcionamiento de la Comisión serán emitidos a través de resolución del Ministro de Hacienda.
