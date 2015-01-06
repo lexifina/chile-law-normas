@@ -1,0 +1,1 @@
+1.- Declárase desierto, por falta de postulantes idóneos, el concurso interno para proveer un cargo de Jefe de Departamento, grado 7 EUR, Delegado Provincial de Chiloé, dependiente del Servicio de Vivienda y Urbanización Región de Los Lagos, con desempeño en la ciudad de Castro, cuya convocatoria se publicó en el Diario Oficial de fecha 15 de octubre de 2014.
