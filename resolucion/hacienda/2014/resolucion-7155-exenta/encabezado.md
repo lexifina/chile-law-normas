@@ -1,0 +1,6 @@
+MODIFICA MANUAL DE PAGOS, COMO INDICA
+Núm. 7.155 exenta.- Valparaíso, 19 de diciembre de 2014.- Vistos: Las normas contenidas en el Capítulo III del Manual de Pagos, aprobado por resolución exenta Nº 347 de fecha 09.01.13 , de esta Dirección Nacional.
+Considerando: Que, se hace necesario modificar la disposición contenida en el Capítulo III, del texto normativo precitado, relativa a la presentación de las SMDA por parte de los despachadores de aduana, en caso de cargos no reclamados ni repuestos dentro del plazo legal, cuando se constate incumplimiento de la presentación dentro del plazo establecido, a objeto de adecuar la actuación de la Subdirección de Fiscalización en el control del comportamiento de los agentes de aduana.
+Que, por lo tanto, resulta conveniente readecuar la normativa referida con el propósito de que la Subdirección de Fiscalización pueda efectuar un trabajo de análisis con una mirada integral acerca del desempeño de los agentes de aduana.
+Teniendo presente: Estos antecedentes; lo dispuesto en el artículo 4º, números 7 y 8 del D.F.L. Nº 329 de 1979, del Ministerio de Hacienda, sobre Estatuto Orgánico del Servicio, y en el artículo 1º del D.L. Nº 2.554 de 1979, dicto la siguiente:
+Resolución
