@@ -1,0 +1,5 @@
+1º Apruébese el Protocolo de Análisis y/o Ensayos que se indica en la Tabla I, de la presente resolución, para ser utilizado por los Organismos de Certificación y Laboratorios de Ensayos, en la certificación y ensayo de los productos de combustibles en cuestión, que reemplaza a los Protocolos de Análisis y/o Ensayos PC Nº 43/1; PC Nº 43/2; PC Nº 43/3; PC Nº 43/4; PC Nº 43/5; PC Nº 43/6; PC Nº 43/7; PC Nº 43/8 y PC Nº 43/9, todos del 08.01.2007, oficializados mediante la resolución exenta Nº 74, de fecha 16.01.2007, de la Superintendencia de Electricidad y Combustibles.
+.
+2º El protocolo individualizado en la Tabla I y sus respectivos ensayos, entrarán en vigencia de acuerdo a los períodos y fechas indicado en la Tabla II, de la presente resolución, cuyos textos íntegros se encuentran en esta Superintendencia a disposición de los interesados y pueden ser consultados en el sitio web www.sec.cl.
+.
+No obstante lo anterior, los fabricantes e importadores interesados en utilizar este protocolo, antes de su entrada en vigencia, podrán hacerlo cuando existan Organismos de Certificación autorizados para tales efectos.
