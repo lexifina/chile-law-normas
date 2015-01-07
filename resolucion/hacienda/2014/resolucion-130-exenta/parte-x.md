@@ -1,0 +1,3 @@
+Extracto de resolución exenta del Servicio de Impuestos Internos Nº 130, de 31 de diciembre de 2014.
+Establece Declaración Jurada Anual Nº 1914, que deben presentar las entidades facultadas para emitir productos financieros acogidos al artículo 54 bis de la Ley sobre Impuesto a la Renta . Fija la forma y plazo de presentación de esta Declaración y de emisión del Certificado a que se refiere el inciso undécimo del citado artículo 54 bis.
+El texto íntegro de esta resolución está publicado en la Oficina Virtual del Servicio de Impuestos Internos en internet (www.sii.cl) y, además, aparecerá en el Boletín del SII del mes de diciembre de 2014.
