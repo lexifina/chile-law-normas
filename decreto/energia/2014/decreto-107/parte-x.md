@@ -1,0 +1,2 @@
+1º Desígnase, a contar de la fecha del presente decreto supremo, al Dr. Tito Pizarro Quevedo, RUT Nº 9.396.135-8, en representación de la Ministra de Salud, como miembro integrante del Consejo Directivo de la Comisión Chilena de Energía Nuclear, de acuerdo a lo dispuesto en la letra c) del artículo 9º de la ley Nº 16.319 .
+2º La persona designada anteriormente, por razones de buen servicio, asumirá sus funciones en la fecha antes indicada, sin esperar la total tramitación del presente acto administrativo.
