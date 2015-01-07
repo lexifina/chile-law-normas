@@ -1,0 +1,7 @@
+ESTABLECE UNIDAD DE FISCALIZACIÓN DE ENERGÍAS RENOVABLES NO CONVENCIONALES (ERNC)
+Núm. DAF 503 exenta.- Santiago, 26 de diciembre de 2014.- Vistos: La ley Nº 18.410, orgánica de la Superintendencia de Electricidad y Combustibles, en especial las facultades conferidas por su artículo 7º; la ley Nº 20.285, sobre acceso a la información pública; en el DFL y lo previsto en la resolución Nº 1.600, de 2008, de la Contraloría General de la República, sobre exención del trámite de toma de razón, y
+Considerando:
+1º Las modificaciones incorporadas en la ley Nº 20.571 , que permite a los clientes del sistema de distribución inyectar sus excedentes de energía hasta 100 Kw a partir de Energías Renovables No Convencionales, en adelante ERNC, otorgando a esta Superintendencia, en dicho ámbito, responsabilidades de fiscalización y resolución de discrepancias.
+2º Las definiciones realizadas por el Ministerio de Energía en el documento Agenda de Energía, entre las cuales se incluye la creación durante el año 2014 de una unidad especializada en la fiscalización y seguimiento de las alternativas de autogeneración de energía.
+3º La suscripción de un convenio de transferencia de recursos con el Ministerio de Energía, mediante resolución exenta Nº 5.897, cuyo objetivo es, entre otros, apoyar las actividades relacionadas con la fiscalización y la disminución de asimetrías entre clientes regulados y empresas eléctricas en el desarrollo de proyectos de ERNC.
+Resuelvo:
