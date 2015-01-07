@@ -1,6 +1,0 @@
-MODIFICA DECRETO Nº 44 EXENTO, DE 2014, QUE ESTABLECE ORDEN DE SUBROGANCIA PARA EL CARGO DE SUBSECRETARIO DE EDUCACIÓN
-Núm. 1.030 exento.- Santiago, 28 de octubre de 2014.- Considerando:
-Que, mediante el decreto exento Nº 44, de 2014, del Ministerio de Educación , se modificó el orden establecido para la subrogación del cargo de Subsecretario de Educación;
-Que, se hace necesario reformular este último orden vigente, para el caso que el o la titular de la Subsecretaría de Educación, no esté desempeñando efectivamente el cargo, en razón de ausencia, impedimento u otras causas y
-Visto: Lo dispuesto en los artículos 32 Nº 6 y 35 de la Constitución Política de la República, cuyo texto fue refundido, coordinado y sistematizado por el decreto supremo Nº 100, de 2005, del Ministerio Secretaría General de la Presidencia de la República; el DFL Nº 29, de 2005 del Ministerio de Hacienda, que fija el texto refundido, coordinado y sistematizado de la ley Nº 18.834; la ley Nº 18.956, del Ministerio de Educación; el decreto Nº 19, de 2001, del Ministerio Secretaría General de la Presidencia de la República y la resolución Nº 1.600 de 2008, de la Contraloría General de la República de Chile,
-Decreto:
