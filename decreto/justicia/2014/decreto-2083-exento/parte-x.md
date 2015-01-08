@@ -1,0 +1,1 @@
+Revoca autorización para circular en horas inhábiles, los días sábados en la tarde, domingos y festivos, al vehículo de la Defensoría Penal Pública de la Región de Antofagasta, automóvil marca Mazda, modelo 6, 2.0, Sedán V AT, año 2007, número de patente ZW 3503-2.
