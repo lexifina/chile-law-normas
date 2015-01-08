@@ -1,0 +1,1 @@
+Autorízase a los servicios de taxis colectivos urbanos de la comuna de Talca para variar sus trazados en el área delimitada por las siguientes calles: 9 Norte, 17 Oriente, Avda Circunvalación Norte y 16 Oriente.
