@@ -1,0 +1,1 @@
+Revoca autorización para circular en horas inhábiles, los días sábado en la tarde, domingo y festivos, al vehículo de la Defensoría Penal Pública de la Región de Atacama, automóvil marca Mazda, modelo 6, 2.0, Sedán V AT, año 2007, número de patente ZW.6666-3.
