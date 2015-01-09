@@ -1,0 +1,2 @@
+Décimo primero: No existen obras mayores ni instalaciones existentes que se verán afectadas por los trabajos a desarrollar, por lo tanto, no se requieren servidumbres de paso en predios fiscales, municipales o particulares.
+Los trabajos a ejecutar en la red de distribución terciaria de gas natural para la zona de concesión solicitada, serán tendidos de redes subterráneas con ocupación o cruzamiento de bienes nacionales de uso público y se ajustarán a la legislación vigente sobre pago de derechos municipales y reposición de pavimentos.
