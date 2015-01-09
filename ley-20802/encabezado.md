@@ -1,0 +1,4 @@
+LEY NÚM. 20.802
+MODIFICA LA LEY Nº 19.718, QUE CREA LA DEFENSORÍA PENAL PÚBLICA, CON EL OBJETO DE CREAR CARGOS PARA LA DEFENSA PENAL ESPECIALIZADA DE ADOLESCENTES
+Teniendo presente que el H. Congreso Nacional ha dado su aprobación al siguiente
+Proyecto de ley:
