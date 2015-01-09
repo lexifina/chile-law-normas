@@ -1,0 +1,1 @@
+Declárase desierto el proceso de selección pública, abierto y de amplia difusión, convocado para proveer el cargo de Secretario Abogado Aduanero del Tribunal Tributario y Aduanero de la Región de Tarapacá.
