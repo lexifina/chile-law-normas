@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Acuerdo entre el Gobierno de la República de Chile y el Programa de las Naciones Unidas para el Desarrollo sobre el Proyecto: "Programa Piloto de Articulación Estratégica Territorial para la Gestión Municipal", suscrito en Santiago, con fechas 22 de abril y 6 de junio de 2014; cúmplase y publíquese en la forma establecida en la ley Nº 18.158.
