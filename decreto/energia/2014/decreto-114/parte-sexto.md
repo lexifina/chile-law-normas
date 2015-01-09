@@ -1,0 +1,2 @@
+Sexto: La red de distribución terciaria, considera la instalación de tuberías de polietileno de 160 mm, 110 mm, 90 mm y 50 mm, la cual operará a una presión máxima de 4 barg, de acuerdo a lo definido en la Norma Chilena NCh2296/1:2002 "Tuberías de polietileno (PE) enterradas para redes de distribución de combustibles gaseosos - Requisitos - Parte 1: Serie métrica".
+GasValpo S.A. mantendrá equipos técnicos para patrullaje, mantenimiento y operación de estas nuevas redes.
