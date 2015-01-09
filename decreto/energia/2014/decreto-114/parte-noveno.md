@@ -1,0 +1,4 @@
+Noveno: La red de distribución terciaria se construirá de acuerdo a la normativa legal y reglamentaria vigente, relacionada con paralelismos y cruzamientos de caminos públicos, calles, etc. y ocupación de cualquier bien nacional de uso público. El detalle de cortes típicos para paralelismo y cruce de calles, tanto en acero como en polietileno, se indican en los siguientes planos:
+a) Plano esquema zanja para tendido de cañerías de acero y/o polietileno en diferentes diámetros, denominado "Suministro Gas Natural Esquema Típico de Zanjas para tendido de redes y válvulas de sectorización"; Plano PL-ING2013-854, Rev. 2.
+b) Plano esquema Cruce de cursos de agua, denominado "Suministro Esquema Típico Cruces Cauces de Agua"; Plano PL-ING2013-855, Rev. 2.
+c) Plano esquema Cruce de carreteras con encamisado, denominado "Suministro Gas Natural Esquema Típico Cruces de Carreteras y Caminos", Plano PL-ING2013-853, Rev. 1.
