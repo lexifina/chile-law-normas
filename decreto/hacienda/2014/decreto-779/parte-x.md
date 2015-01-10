@@ -1,0 +1,3 @@
+1º.- Nómbrase, a don Pablo Alonso Arias Palacios, RUT Nº 13.112.409-0, a contar de la fecha del presente decreto, en carácter de titular, en el cargo de Secretario Abogado del Tribunal Tributario y Aduanero de la Región de Aysén del General Carlos Ibáñez del Campo, con asiento en la ciudad de Coyhaique, grado VII equivalente a la Escala de Sueldos Bases Mensuales del Personal del Poder Judicial.
+El señor Pablo Alonso Arias Palacios, por razones de buen servicio, deberá asumir sus funciones a partir del décimo día hábil de notificado el presente nombramiento, sin esperar la total tramitación de este decreto.
+2º.- Impútese el gasto que origina este decreto al ítem 08 01 06 24 03 001.
