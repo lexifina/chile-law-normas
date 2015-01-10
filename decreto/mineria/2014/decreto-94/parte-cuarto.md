@@ -1,0 +1,1 @@
+Artículo cuarto: Por razones impostergables de buen servicio, don Sergio Enrique Hernández Núñez asumirá sus funciones a contar de la fecha indicada, sin esperar la total tramitación del presente decreto.

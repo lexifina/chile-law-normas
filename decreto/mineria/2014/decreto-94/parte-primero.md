@@ -1,0 +1,1 @@
+Artículo primero: Nómbrase, a contar del 10 de octubre de 2014, a don Sergio Enrique Hernández Núñez, cédula nacional de identidad Nº 7.022.095-4, en el cargo de Vicepresidente Ejecutivo de la Comisión Chilena del Cobre, categoría 1, en calidad de titular.
