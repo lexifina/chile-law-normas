@@ -1,0 +1,3 @@
+1º.- Nómbrase, a don José Antonio Guerrero Uriarte, R.U.T Nº 08.951.489-4, a contar de la fecha del presente decreto, en carácter de titular, en el cargo de Secretario Abogado del Segundo Tribunal Tributario y Aduanero de la Región Metropolitana de Santiago, con asiento en la comuna de Santiago, grado VII equivalente de la Escala de Sueldos Bases Mensuales del Personal del Poder Judicial.
+El señor José Antonio Guerrero Uriarte, por razones de buen servicio, deberá asumir sus funciones en la fecha antes señalada, sin esperar la total tramitación de este decreto.
+2º.- Impútese el gasto que origina este decreto a la asignación 08 01 06 24 03 001.
