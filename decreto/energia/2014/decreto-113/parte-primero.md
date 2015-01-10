@@ -1,0 +1,1 @@
+Primero: Otórgase a GasValpo S.A., RUT 96.960.800-6, la concesión definitiva para establecer, operar y explotar el servicio público de distribución de gas de red para gas natural en la comuna de Los Andes, Región de Valparaíso, en la zona definida en el artículo quinto de este decreto.
