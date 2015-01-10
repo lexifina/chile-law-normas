@@ -1,0 +1,1 @@
+Artículo único: Promúlgase el Protocolo Modificatorio del Tratado entre la República de Chile y la República Argentina sobre Traslado de Nacionales Condenados y Cumplimiento de Sentencias Penales , suscrito entre las mismas Partes, en Santiago, Chile, el 28 de mayo de 2010; cúmplase y publíquese copia autorizada de su texto en el Diario Oficial.
